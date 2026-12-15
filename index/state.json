@@ -1,12 +1,22 @@
 {
   "unhedged": {
-    "lastPage": 31,
+    "lastPage": 50,
     "done": true,
-    "since": "2024-01-01"
+    "since": "2021-12-01"
   },
   "equities": {
-    "lastPage": 27,
+    "lastPage": 201,
     "done": false,
-    "since": "2024-01-01"
+    "since": "2021-12-01"
+  },
+  "alphaville": {
+    "lastPage": 192,
+    "done": false,
+    "since": "2021-12-01"
+  },
+  "markets": {
+    "lastPage": 202,
+    "done": false,
+    "since": "2021-12-01"
   }
 }
