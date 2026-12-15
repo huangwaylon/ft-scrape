@@ -7,7 +7,7 @@
 //                             [--delay 4000] [--max-pages 400]
 // Output: index/<section>.jsonl (one item per line, deduped by url), index/state.json (resume point)
 // Safe to re-run: resumes each section from its last completed page.
-import { readFileSync, writeFileSync, appendFileSync, existsSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, renameSync, appendFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { HERE, CDP, sleep, ensureBrave } from './ft_lib.mjs';
 import { loadStream } from './stream_probe.mjs';
@@ -24,7 +24,11 @@ const DIR = join(HERE, 'index');
 mkdirSync(DIR, { recursive: true });
 const STATE_FILE = join(DIR, 'state.json');
 const state = existsSync(STATE_FILE) ? JSON.parse(readFileSync(STATE_FILE, 'utf8')) : {};
-const saveState = () => writeFileSync(STATE_FILE, JSON.stringify(state, null, 2));
+// Atomic write: a kill mid-write must not corrupt the resume state.
+const saveState = () => {
+  writeFileSync(STATE_FILE + '.tmp', JSON.stringify(state, null, 2));
+  renameSync(STATE_FILE + '.tmp', STATE_FILE);
+};
 
 // Clean profile, no unlock extension (FT_NO_EXTENSION=1). Locally this launches
 // Brave via FT_BROWSER_BIN default; on CI set FT_BROWSER_BIN=/usr/bin/google-chrome.
@@ -45,8 +49,11 @@ const log = (m) => console.log(`${new Date().toISOString()} ${m}`);
 
 for (const section of SECTIONS) {
   const file = join(DIR, `${section}.jsonl`);
+  // Skip lines that fail to parse (partial writes, corruption) instead of dying.
   const seen = new Set(existsSync(file)
-    ? readFileSync(file, 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l).url) : []);
+    ? readFileSync(file, 'utf8').split('\n').filter(Boolean).flatMap((l) => {
+        try { return [JSON.parse(l).url]; } catch { return []; }
+      }) : []);
   const st = state[section] ??= { lastPage: 0, done: false, since: SINCE };
   if (st.done && st.since <= SINCE) {
     // Head refresh: the archive is complete; pick up articles published since
@@ -84,6 +91,12 @@ for (const section of SECTIONS) {
     if (dated.length && dated[0] < SINCE) { st.done = true; saveState(); log(`${section}: reached ${SINCE}`); break; }
     page++;
     await sleep(DELAY);
+  }
+  if (!st.done && page > MAX_PAGES) {
+    // Hit the page cap without reaching SINCE or exhausting the stream: mark
+    // done so self-chained runs terminate instead of no-oping forever.
+    st.done = true; st.cappedAt = page; saveState();
+    log(`${section}: hit page cap (${MAX_PAGES}), marking done (cappedAt ${page})`);
   }
 }
 cdp.close();

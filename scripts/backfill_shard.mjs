@@ -12,14 +12,14 @@
 //
 // Writes into --staging (default backfill-out/shard-<k>/):
 //   articles/YYYY-MM-DD/<slug>.md     fetched articles (markdown corpus format)
-//   state.json                        slug -> {status, at} for every attempted slug
+//   state.json                        slug -> {status, attempts, at, section, title} for every attempted slug
 //   summary.json                      counts for the merge job's report
 //
 // Skips slugs already handled: this shard's state.json (resume), the poll's
 // state/seen.json (rolling corpus), and any existing articles/*/<slug>.md.
 // Logs counts only, never article text.
 
-import { appendFileSync, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { appendFileSync, existsSync, mkdirSync, readFileSync, readdirSync, renameSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { CDP, ensureBrave, fetchArticleWithRetry, ftSlug, sleep } from '../ft_lib.mjs';
@@ -66,8 +66,14 @@ slice.sort((a, b) => (a.datetime < b.datetime ? 1 : -1)); // newest first
 
 // ---------- skip already-handled slugs ----------
 const done = new Set();
+// The poll's seen.json only counts as done when the article was actually
+// fetched OK; barrier/failed/gaveup entries there are retryable.
 const pollSeen = join(HERE, 'state', 'seen.json');
-if (existsSync(pollSeen)) for (const k of Object.keys(JSON.parse(readFileSync(pollSeen, 'utf8')))) done.add(k);
+if (existsSync(pollSeen)) {
+  for (const [k, v] of Object.entries(JSON.parse(readFileSync(pollSeen, 'utf8')))) {
+    if (v?.ok === true && !v.barrier) done.add(k);
+  }
+}
 // Resume: union of every committed shard state (state/backfill-shard-*.json,
 // written by earlier rounds' merge jobs — robust to a changed shard count)
 // plus this run's staging state. The staging state.json is written back as
@@ -84,7 +90,9 @@ if (existsSync(stateDir)) {
   }
 }
 if (existsSync(stateFile)) Object.assign(state, JSON.parse(readFileSync(stateFile, 'utf8')));
-for (const [slug, v] of Object.entries(state)) if (v.status !== 'failed') done.add(slug);
+// Only terminal states count as done; 'barrier'/'failed' entries are retried
+// (their attempts counter carries over until it reaches 5 -> 'gaveup').
+for (const [slug, v] of Object.entries(state)) if (v.status === 'ok' || v.status === 'gaveup') done.add(slug);
 const articlesDir = join(HERE, 'articles');
 if (existsSync(articlesDir)) {
   for (const d of readdirSync(articlesDir)) {
@@ -99,34 +107,68 @@ console.log(`[shard ${SHARD}] slice ${slice.length}, done ${slice.length - todo.
 
 // ---------- fetch ----------
 mkdirSync(join(STAGING, 'articles'), { recursive: true });
-const saveState = () => writeFileSync(stateFile, JSON.stringify(state, null, 2));
+// Atomic writes: a kill mid-write must not corrupt state.json/summary.json.
+const writeJsonAtomic = (file, obj) => {
+  writeFileSync(file + '.tmp', JSON.stringify(obj, null, 2));
+  renameSync(file + '.tmp', file);
+};
+const saveState = () => writeJsonAtomic(stateFile, state);
 const startedAt = Date.now();
-const counts = { fetched: 0, barrier: 0, failed: 0, skippedDone: slice.length - todo.length, remaining: 0 };
+const counts = { fetched: 0, barrier: 0, failed: 0, gaveup: 0, skippedDone: slice.length - todo.length, remaining: todo.length };
+const saveSummary = () => writeJsonAtomic(join(STAGING, 'summary.json'), { shard: SHARD, of: OF, ...counts });
 
-if (todo.length > 0) {
-  const wsUrl = await ensureBrave({ port: 9222 });
-  const cdp = new CDP(wsUrl);
-  await cdp.open();
-  for (const it of todo) {
-    if (Date.now() - startedAt > BUDGET_MS) { console.log(`[shard ${SHARD}] budget exhausted`); break; }
-    const res = await fetchArticleWithRetry(cdp, it.url, 3, { spoofHeaders: true });
-    const status = !res.ok ? 'failed' : res.article?.barrier ? 'barrier' : 'ok';
-    if (status === 'ok') {
-      const a = res.article;
-      const rss = { feed: it.section, title: it.title, pubDate: it.datetime };
-      const dir = join(STAGING, 'articles', pubDateDir(a, rss)); // filed by publication date
-      mkdirSync(dir, { recursive: true });
-      writeFileSync(join(dir, `${it.slug}.md`), articleToMarkdown(a, rss));
-    }
-    state[it.slug] = { status, at: new Date().toISOString(), section: it.section, title: it.title };
-    counts[status === 'ok' ? 'fetched' : status]++;
-    saveState();
-    console.log(`[shard ${SHARD}] ${status} ${it.slug} ${it.section} "${(it.title ?? '').slice(0, 60)}"`);
-    await sleep(1500);
-  }
-  cdp.close();
+// Status mapping (ft_lib contract): 'ok' only for a full article; a content
+// barrier is 'barrier'; everything else (fetch errors, empty shells, truncated
+// teasers) is 'failed'. Only 'ok' writes an article file.
+const statusOf = (res) =>
+  res.ok && res.article && res.article.paragraphCount > 0 && !res.article.barrier && !res.article.truncated ? 'ok'
+  : res.ok && res.article?.barrier ? 'barrier'
+  : 'failed';
+
+let cdp = null;
+// fetchArticleWithRetry calls this between attempts on CDP/socket errors:
+// drop the dead connection, re-attach (or relaunch) Brave, hand back a new CDP.
+async function reconnect() {
+  cdp?.close();
+  const next = new CDP(await ensureBrave({ port: 9222 }));
+  await next.open();
+  cdp = next;
+  return next;
 }
-counts.remaining = todo.length - (counts.fetched + counts.barrier + counts.failed);
-writeFileSync(join(STAGING, 'summary.json'), JSON.stringify({ shard: SHARD, of: OF, ...counts }, null, 2));
-saveState();
+
+try {
+  if (todo.length > 0) {
+    const wsUrl = await ensureBrave({ port: 9222 });
+    cdp = new CDP(wsUrl);
+    await cdp.open();
+    for (const it of todo) {
+      if (Date.now() - startedAt > BUDGET_MS) { console.log(`[shard ${SHARD}] budget exhausted`); break; }
+      const res = await fetchArticleWithRetry(cdp, it.url, 3, { spoofHeaders: true, reconnect });
+      if (res.cdp) cdp = res.cdp; // reconnect swaps in a fresh connection
+      let status = statusOf(res);
+      // 'barrier'/'failed' are retryable: count attempts across runs; at 5 the
+      // slug becomes 'gaveup' — kept in state, never retried, counted separately.
+      const attempts = status === 'ok' ? (state[it.slug]?.attempts ?? 0) : (state[it.slug]?.attempts ?? 0) + 1;
+      if (status !== 'ok' && attempts >= 5) status = 'gaveup';
+      if (status === 'ok') {
+        const a = res.article;
+        const rss = { feed: it.section, title: it.title, pubDate: it.datetime };
+        const dir = join(STAGING, 'articles', pubDateDir(a, rss)); // filed by publication date
+        mkdirSync(dir, { recursive: true });
+        writeFileSync(join(dir, `${it.slug}.md`), articleToMarkdown(a, rss));
+      }
+      state[it.slug] = { status, attempts, at: new Date().toISOString(), section: it.section, title: it.title };
+      counts[status === 'ok' ? 'fetched' : status]++;
+      saveState();
+      console.log(`[shard ${SHARD}] ${status} ${it.slug} ${it.section} "${(it.title ?? '').slice(0, 60)}"`);
+      await sleep(1500);
+    }
+  }
+} finally {
+  // A crash/kill mid-loop must still leave a summary and a consistent state.
+  cdp?.close();
+  counts.remaining = todo.length - (counts.fetched + counts.barrier + counts.failed + counts.gaveup);
+  saveSummary();
+  saveState();
+}
 console.log(`[shard ${SHARD}] done: ${JSON.stringify(counts)}`);

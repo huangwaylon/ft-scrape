@@ -23,7 +23,7 @@ export function articleToMarkdown(article, rss = {}) {
     `rss_title: ${yamlStr(rss.title)}`,
     `rss_pub_date: ${yamlStr(rss.pubDate)}`,
     `barrier: ${a.barrier === null || a.barrier === undefined ? 'null' : yamlStr(a.barrier)}`,
-    `word_count: ${a.jsonld?.wordCount ?? 'null'}`,
+    `word_count: ${a.jsonld?.wordCount === null || a.jsonld?.wordCount === undefined ? 'null' : yamlStr(a.jsonld.wordCount)}`,
     `paragraphs: ${a.paragraphCount ?? 0}`,
     `fetched_at: ${yamlStr(a.fetchedAt)}`,
     '---',
@@ -52,10 +52,10 @@ export function articleToMarkdown(article, rss = {}) {
 // Publication-date directory for an article: articles/<YYYY-MM-DD>/.
 export function pubDateDir(article, rss = {}, fallback = new Date()) {
   const d = article?.published || rss?.pubDate || '';
-  const iso = /^\d{4}-\d{2}-\d{2}/.test(d) ? d.slice(0, 10)
-    : !Number.isNaN(Date.parse(d)) ? new Date(d).toISOString().slice(0, 10)
+  // Always normalize through Date parsing so offset timestamps like
+  // '2024-03-06T00:30:00+01:00' file under the UTC date, same as the RSS path.
+  return !Number.isNaN(Date.parse(d)) ? new Date(d).toISOString().slice(0, 10)
     : fallback.toISOString().slice(0, 10);
-  return iso;
 }
 
 // Rebuild the corpus index:
@@ -77,7 +77,7 @@ export function rebuildIndex(outDir) {
     const dir = join(outDir, date);
     for (const f of readdirSync(dir).filter((f) => f.endsWith('.md')).sort()) {
       const text = readFileSync(join(dir, f), 'utf8');
-      const title = (text.match(/^# (.+)$/m)?.[1] ?? f).replace(/[\[\]]/g, '');
+      const title = (text.match(/^# (.+)$/m)?.[1] ?? f).replace(/[\[\]\\]/g, '');
       const feed = text.match(/^feed: "(.*)"$/m)?.[1] ?? '';
       const m = date.slice(0, 7);
       if (!months.has(m)) months.set(m, []);

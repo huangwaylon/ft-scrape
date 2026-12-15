@@ -68,14 +68,38 @@ export class CDP {
     return new Promise((res, rej) => {
       this.ws.onopen = res;
       this.ws.onerror = () => rej(new Error('CDP websocket error'));
+      // Chrome died / socket dropped: fail every in-flight call instead of hanging forever.
+      this.ws.onclose = () => {
+        this.closed = true;
+        for (const { reject } of this.pending.values()) reject(new Error('CDP connection closed'));
+        this.pending.clear();
+      };
     });
   }
-  send(method, params = {}, sessionId = undefined) {
+  send(method, params = {}, sessionId = undefined, timeoutMs = 60000) {
+    if (this.closed) return Promise.reject(new Error('CDP connection closed'));
     const id = this.nextId++;
-    this.ws.send(JSON.stringify({ id, method, params, ...(sessionId ? { sessionId } : {}) }));
-    return new Promise((resolve, reject) => this.pending.set(id, { resolve, reject }));
+    return new Promise((resolve, reject) => {
+      const timer = setTimeout(() => {
+        this.pending.delete(id);
+        reject(new Error(`CDP ${method} timed out after ${timeoutMs}ms`));
+      }, timeoutMs);
+      this.pending.set(id, {
+        resolve: (v) => { clearTimeout(timer); resolve(v); },
+        reject: (e) => { clearTimeout(timer); reject(e); },
+      });
+      try {
+        this.ws.send(JSON.stringify({ id, method, params, ...(sessionId ? { sessionId } : {}) }));
+      } catch (e) {
+        this.pending.delete(id); clearTimeout(timer); reject(e);
+      }
+    });
   }
-  on(fn) { this.listeners.push(fn); }
+  // Returns an unsubscribe function (listeners used to leak one per attempt).
+  on(fn) {
+    this.listeners.push(fn);
+    return () => { this.listeners = this.listeners.filter((f) => f !== fn); };
+  }
   close() { try { this.ws.close(); } catch {} }
 }
 
@@ -132,7 +156,7 @@ export const EXTRACT_JS = `(() => {
   const barrierText = document.body.innerText.slice(0, 3000);
   const barrier = /register to unlock this article/i.test(barrierText) ? 'register'
     : /subscribe to read/i.test(document.title) ? 'subscribe'
-    : /security verification|just a moment/i.test(document.title) ? 'challenge-stuck'
+    : /security verification|just a moment|attention required/i.test(document.title) ? 'challenge-stuck'
     : null;
   return {
     url: location.href,
@@ -150,6 +174,9 @@ export const EXTRACT_JS = `(() => {
       hasArticleBody: typeof jsonld.articleBody === 'string' && jsonld.articleBody.length > 400,
     } : null,
     paragraphCount: paragraphs.length,
+    // a paywalled teaser: body far shorter than the article's declared length
+    truncated: !!(jsonld && jsonld.wordCount > 150 &&
+      paragraphs.join(' ').split(/\\s+/).length < jsonld.wordCount * 0.5),
     body: paragraphs.join('\\n\\n'),
     media,
     fetchedAt: new Date().toISOString(),
@@ -158,9 +185,9 @@ export const EXTRACT_JS = `(() => {
 
 export async function fetchArticle(cdp, url, { spoofHeaders = false } = {}) {
   const { targetId } = await cdp.send('Target.createTarget', { url: 'about:blank' });
-  const { sessionId } = await cdp.send('Target.attachToTarget', { targetId, flatten: true });
-  const s = sessionId;
+  let s;
   try {
+    s = (await cdp.send('Target.attachToTarget', { targetId, flatten: true })).sessionId;
     await cdp.send('Page.enable', {}, s);
     await cdp.send('Runtime.enable', {}, s);
     if (spoofHeaders) {
@@ -171,14 +198,18 @@ export async function fetchArticle(cdp, url, { spoofHeaders = false } = {}) {
         headers: { 'Referer': 'https://twitter.com', 'Cookie': 'FTCookieConsentGDPR=true' },
       }, s);
     }
+    let off = () => {}, loadTimer;
     const loaded = new Promise((res) => {
-      cdp.on((msg) => {
+      off = cdp.on((msg) => {
         if (msg.method === 'Page.loadEventFired' && msg.sessionId === s) res();
       });
-      setTimeout(res, 45000); // don't hang forever
+      loadTimer = setTimeout(res, 45000); // don't hang forever
     });
-    await cdp.send('Page.navigate', { url }, s);
-    await loaded;
+    try {
+      const nav = await cdp.send('Page.navigate', { url }, s);
+      if (nav?.errorText) throw new Error(`navigation failed: ${nav.errorText}`);
+      await loaded;
+    } finally { off(); clearTimeout(loadTimer); }
 
     // Wait for the security-verification challenge to clear (it auto-submits and reloads).
     let info = null;
@@ -219,24 +250,32 @@ export async function fetchArticle(cdp, url, { spoofHeaders = false } = {}) {
   }
 }
 
+// Contract (callers in poll.mjs / backfill_shard.mjs rely on it):
+//  - never returns ok:true for an empty shell: after the last attempt -> { ok:false, error:'empty-shell' }
+//  - 'challenge-stuck' is transient: retried like a failure, never surfaced as a barrier
+//  - opts.reconnect() (optional) is awaited after a CDP/socket error and must return a fresh open CDP
+//  - result.cdp is the CDP to keep using (it changes after a reconnect)
 export async function fetchArticleWithRetry(cdp, url, attempts = 3, opts = {}) {
+  let last = 'unknown';
   for (let attempt = 1; attempt <= attempts; attempt++) {
     try {
       const res = await fetchArticle(cdp, url, opts);
-      // An "ok" extraction with no paragraphs and no barrier is a lost race
-      // (empty app shell), not a real article — retry it like a failure.
-      if (res.ok && res.article && res.article.paragraphCount === 0 && !res.article.barrier && attempt < attempts) {
-        console.error(`[ft_lib] attempt ${attempt} extracted empty shell for ${url}; retrying`);
-        await sleep(2000 * attempt);
-        continue;
-      }
-      return res;
+      const a = res.article;
+      if (!a) last = 'no-article';
+      else if (a.barrier === 'challenge-stuck') last = 'challenge-stuck';
+      else if (a.paragraphCount === 0 && !a.barrier) last = 'empty-shell';
+      else return { ...res, cdp };
+      console.error(`[ft_lib] attempt ${attempt}/${attempts} ${last} for ${url}`);
     } catch (e) {
-      console.error(`[ft_lib] attempt ${attempt} failed for ${url}: ${e.message || e}`);
-      if (attempt === attempts) return { ok: false, error: String(e.message || e) };
-      await sleep(2000 * attempt);
+      last = String(e.message || e);
+      console.error(`[ft_lib] attempt ${attempt}/${attempts} failed for ${url}: ${last}`);
+      if (opts.reconnect && /closed|websocket|timed out/i.test(last)) {
+        try { cdp = await opts.reconnect(); } catch (re) { last = `reconnect failed: ${re.message}`; }
+      }
     }
+    if (attempt < attempts) await sleep(2000 * attempt);
   }
+  return { ok: false, error: last, cdp };
 }
 
 export const ftSlug = (url) =>

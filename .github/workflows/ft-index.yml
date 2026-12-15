@@ -38,31 +38,42 @@ jobs:
         with:
           node-version: 22
       - name: Crawl stream pages
+        id: crawl
         env:
           FT_BROWSER_BIN: /usr/bin/google-chrome
           FT_PROFILE_DIR: /tmp/ft-index-profile
           FT_NO_EXTENSION: '1'
-        run: >-
-          xvfb-run -a node index_crawl.mjs
-          --sections '${{ inputs.sections || 'alphaville,unhedged,markets,equities' }}'
-          --since '${{ inputs.since || '2021-12-01' }}'
-          --max-pages '${{ inputs.max_pages || '600' }}'
+        run: |
+          cp index/state.json /tmp/state-before.json
+          xvfb-run -a node index_crawl.mjs \
+            --sections '${{ inputs.sections || 'alphaville,unhedged,markets,equities' }}' \
+            --since '${{ inputs.since || '2021-12-01' }}' \
+            --max-pages '${{ inputs.max_pages || '600' }}'
       - name: Commit the index
         if: always() # partial progress resumes next run
         run: |
           .github/scripts/commit-corpus.sh "index: $(date -u +'%Y-%m-%d %H:%MZ')" index
       - name: Continue while any section is incomplete
-        if: always() && vars.FT_CHAIN != 'off' && github.ref == 'refs/heads/main'
+        if: always() && !cancelled() && vars.FT_CHAIN != 'off' && github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          left=$(node -e "const s=require('./index/state.json'); console.log(Object.entries(s).filter(([,v])=>!v.done).map(([k])=>k).join(','))")
-          if [ -n "$left" ]; then
-            echo "incomplete: $left — dispatching the next crawl"
-            gh workflow run ft-index.yml --ref main \
-              -f sections='${{ inputs.sections || 'alphaville,unhedged,markets,equities' }}' \
-              -f since='${{ inputs.since || '2021-12-01' }}' \
-              -f max_pages='${{ inputs.max_pages || '600' }}'
-          else
-            echo 'all sections complete'
+          sections='${{ inputs.sections || 'alphaville,unhedged,markets,equities' }}'
+          left=$(node -e "const s=require('./index/state.json'); const req='$sections'.split(',').map(x=>x.trim()).filter(Boolean); console.log(req.filter(k=>!(s[k]&&s[k].done)).join(','))")
+          if [ -z "$left" ]; then
+            echo 'all requested sections complete'
+            exit 0
           fi
+          if [ '${{ steps.crawl.outcome }}' != 'success' ]; then
+            echo 'crawl step did not succeed, stopping chain'
+            exit 0
+          fi
+          if cmp -s index/state.json /tmp/state-before.json; then
+            echo 'no progress, stopping chain'
+            exit 0
+          fi
+          echo "incomplete: $left — dispatching the next crawl"
+          gh workflow run ft-index.yml --ref main \
+            -f sections='${{ inputs.sections || 'alphaville,unhedged,markets,equities' }}' \
+            -f since='${{ inputs.since || '2021-12-01' }}' \
+            -f max_pages='${{ inputs.max_pages || '600' }}'

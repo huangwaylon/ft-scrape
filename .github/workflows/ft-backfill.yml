@@ -113,16 +113,20 @@ jobs:
         run: |
           .github/scripts/commit-corpus.sh "backfill: $(date -u +'%Y-%m-%d %H:%MZ')" articles state
       - name: Next round while articles remain
-        if: always() && vars.FT_CHAIN != 'off' && github.ref == 'refs/heads/main'
+        if: always() && !cancelled() && vars.FT_CHAIN != 'off' && github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          remaining=$(cat /tmp/shards/shard-*/summary.json 2>/dev/null | node -e "let d='';process.stdin.on('data',c=>d+=c).on('end',()=>{let n=0;for(const m of d.matchAll(/\"remaining\":\s*(\d+)/g))n+=+m[1];console.log(n)})")
-          echo "remaining across shards: ${remaining:-0}"
-          if [ "${remaining:-0}" -gt 0 ]; then
+          counts=$({ cat /tmp/shards/shard-*/summary.json 2>/dev/null || true; } | node -e "let d='';process.stdin.on('data',c=>d+=c).on('end',()=>{let rem=0,att=0;for(const m of d.matchAll(/\"(remaining|fetched|barrier|failed)\":\s*(\d+)/g)){if(m[1]==='remaining')rem+=+m[2];else att+=+m[2]}console.log(rem+' '+att)})")
+          remaining=${counts% *}
+          attempted=${counts#* }
+          echo "remaining across shards: ${remaining:-0}, attempted (fetched+barrier+failed): ${attempted:-0}"
+          if [ "${remaining:-0}" -gt 0 ] && [ "${attempted:-0}" -gt 0 ]; then
             gh workflow run ft-backfill.yml --ref main \
               -f sections='${{ inputs.sections || 'alphaville,unhedged,markets,equities' }}' \
               -f since='${{ inputs.since || '2021-12-01' }}' \
               -f shards='${{ inputs.shards || '8' }}' \
               -f budget_minutes='${{ inputs.budget_minutes || '320' }}'
+          else
+            echo 'nothing left or no progress this round, stopping chain'
           fi

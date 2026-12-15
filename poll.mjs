@@ -11,7 +11,7 @@
 // + <out>/README.md index when --format md)
 // --spoof uses the CDP header override (Chrome/CI); default is the extension path (Brave).
 
-import { existsSync, mkdirSync, readFileSync, writeFileSync, appendFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, writeFileSync, appendFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { CDP, ensureBrave, fetchArticleWithRetry, ftSlug, HERE, sleep } from './ft_lib.mjs';
 import { articleToMarkdown, pubDateDir, rebuildIndex } from './md.mjs';
@@ -73,7 +73,30 @@ async function fetchFeed(feed) {
 
 // ---------- state ----------
 const seen = existsSync(stateFile) ? JSON.parse(readFileSync(stateFile, 'utf8')) : {};
-const saveState = () => writeFileSync(stateFile, JSON.stringify(seen, null, 2));
+// Atomic write: a kill mid-write must not corrupt seen.json.
+const saveState = () => {
+  writeFileSync(stateFile + '.tmp', JSON.stringify(seen, null, 2));
+  renameSync(stateFile + '.tmp', stateFile);
+};
+
+// Status mapping for fetchArticleWithRetry results (ft_lib contract): 'ok'
+// only for a full article; a content barrier (register/subscribe) is 'barrier';
+// everything else — fetch errors, empty shells, truncated paywalled teasers —
+// is 'failed'. Only 'ok' ever writes an article file.
+const statusOf = (res) =>
+  res.ok && res.article && res.article.paragraphCount > 0 && !res.article.barrier && !res.article.truncated ? 'ok'
+  : res.ok && res.article?.barrier ? 'barrier'
+  : 'failed';
+
+// Slugs with a file anywhere under articles/<date>/ — backfill may already
+// have a good copy there; never overwrite it.
+const existingSlugs = new Set();
+for (const d of readdirSync(outDir)) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) continue;
+  for (const f of readdirSync(join(outDir, d))) {
+    if (f.endsWith('.md') || f.endsWith('.json')) existingSlugs.add(f.replace(/\.(md|json)$/, ''));
+  }
+}
 
 // ---------- main ----------
 const startedAt = new Date();
@@ -91,7 +114,14 @@ for (const f of feeds) {
   }
   await sleep(400);
 }
-const newItems = [...allItems.values()].filter((it) => !seen[it.slug]).slice(0, max);
+// Skip only articles already fetched OK, or ones that exhausted 5 attempts
+// (gaveup); barrier/failed entries are retried.
+const newItems = [...allItems.values()]
+  .filter((it) => {
+    const s = seen[it.slug];
+    return !s || !((s.ok === true && !s.barrier) || (s.attempts ?? 0) >= 5);
+  })
+  .slice(0, max);
 console.error(`[poll] ${allItems.size} items across ${feeds.length} feeds, ${newItems.length} new (cap ${max === Infinity ? 'none' : max})`);
 for (const e of feedErrors) console.error(`[poll] feed error: ${e}`);
 
@@ -103,6 +133,16 @@ if (dryRun) {
 // 2. fetch new articles via Brave CDP
 let cdp = null;
 const results = [];
+// fetchArticleWithRetry calls this between attempts on CDP/socket errors:
+// drop the dead connection, re-attach (or relaunch) Brave, hand back a new CDP.
+async function reconnect() {
+  cdp?.close();
+  const wsUrl = await ensureBrave({ port, headless });
+  const next = new CDP(wsUrl);
+  await next.open();
+  cdp = next;
+  return next;
+}
 if (newItems.length > 0) {
   const wsUrl = await ensureBrave({ port, headless });
   cdp = new CDP(wsUrl);
@@ -111,30 +151,48 @@ if (newItems.length > 0) {
 }
 
 for (const item of newItems) {
-  const res = await fetchArticleWithRetry(cdp, item.url, 3, { spoofHeaders: spoof });
+  const res = await fetchArticleWithRetry(cdp, item.url, 3, { spoofHeaders: spoof, reconnect });
+  if (res.cdp) cdp = res.cdp; // reconnect swaps in a fresh connection
+  const status = statusOf(res);
+  const prev = seen[item.slug];
   const record = {
     slug: item.slug, url: item.url, feed: item.feed, rssTitle: item.title,
-    rssPubDate: item.pubDate, ok: res.ok,
+    rssPubDate: item.pubDate, ok: res.ok, status,
   };
-  if (res.ok) {
-    const a = res.article ?? {};
+  if (status === 'ok') {
+    const a = res.article;
     record.title = a.title;
-    record.barrier = a.barrier;
     record.paragraphs = a.paragraphCount;
     record.bodyChars = a.body?.length ?? 0;
-    const rss = { feed: item.feed, title: item.title, pubDate: item.pubDate };
-    const dir = join(outDir, pubDateDir(a, rss, startedAt)); // filed by publication date
-    mkdirSync(dir, { recursive: true });
-    const file = join(dir, `${item.slug}.${format}`);
-    writeFileSync(file, format === 'md' ? articleToMarkdown(a, rss) : JSON.stringify({ ...a, rss }, null, 2));
-    record.file = file;
+    if (existingSlugs.has(item.slug)) {
+      record.skippedExisting = true; // a good copy already exists (e.g. from backfill)
+    } else {
+      const rss = { feed: item.feed, title: item.title, pubDate: item.pubDate };
+      const dir = join(outDir, pubDateDir(a, rss, startedAt)); // filed by publication date
+      mkdirSync(dir, { recursive: true });
+      const file = join(dir, `${item.slug}.${format}`);
+      writeFileSync(file, format === 'md' ? articleToMarkdown(a, rss) : JSON.stringify({ ...a, rss }, null, 2));
+      record.file = file;
+      existingSlugs.add(item.slug);
+    }
   } else {
-    record.error = res.error;
+    record.barrier = res.article?.barrier ?? null;
+    if (res.article?.truncated) record.truncated = true;
+    if (!res.ok) record.error = res.error;
   }
+  // Retryable state: non-ok outcomes increment the attempt counter (at 5 the
+  // article is gaveup and skipped for good); ok just records ok:true,
+  // barrier:null and resets nothing else.
+  const attempts = status === 'ok' ? (prev?.attempts ?? 0) : (prev?.attempts ?? 0) + 1;
+  record.attempts = attempts;
+  seen[item.slug] = {
+    firstSeen: prev?.firstSeen ?? startedAt.toISOString(),
+    feed: item.feed, title: item.title,
+    ok: status === 'ok',
+    barrier: status === 'ok' ? null : (record.barrier ?? null),
+    attempts,
+  };
   results.push(record);
-  // Mark as seen regardless of barrier/failure so we don't hammer the same article every poll;
-  // barriered ones can be re-attempted with tools/retry_barriered if desired.
-  seen[item.slug] = { firstSeen: startedAt.toISOString(), feed: item.feed, title: item.title, ok: res.ok, barrier: record.barrier ?? null };
   saveState(); // incremental: a killed run must not re-fetch everything next time
   await sleep(1500); // be polite
 }
@@ -143,14 +201,16 @@ cdp?.close();
 if (format === 'md') rebuildIndex(outDir);
 
 // 3. summary
+const gaveup = (r) => r.status !== 'ok' && (r.attempts ?? 0) >= 5;
 const summary = {
   ranAt: startedAt.toISOString(),
   feeds, feedErrors,
   items: allItems.size, new: newItems.length,
-  fetched: results.filter((r) => r.ok && !r.barrier).length,
-  barriered: results.filter((r) => r.barrier).length,
-  failed: results.filter((r) => !r.ok).length,
+  fetched: results.filter((r) => r.status === 'ok').length,
+  barriered: results.filter((r) => r.status === 'barrier' && !gaveup(r)).length,
+  failed: results.filter((r) => r.status === 'failed' && !gaveup(r)).length,
+  gaveup: results.filter(gaveup).length,
 };
 appendFileSync(join(outDir, 'latest.log'), JSON.stringify(summary) + '\n');
 for (const r of results) console.log(JSON.stringify(r));
-console.error(`[poll] done: ${JSON.stringify({ fetched: summary.fetched, barriered: summary.barriered, failed: summary.failed })}`);
+console.error(`[poll] done: ${JSON.stringify({ fetched: summary.fetched, barriered: summary.barriered, failed: summary.failed, gaveup: summary.gaveup })}`);
