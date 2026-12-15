@@ -3,7 +3,10 @@
 # the committed index, fetches bodies (Chrome + CDP header spoof under Xvfb),
 # and uploads its markdown + state fragment as an artifact. The merge job
 # collects all shards and makes one corpus commit (no parallel-push races).
-# Resume-safe: re-dispatch rounds until the report says remaining == 0.
+# Cadence: the merge job re-dispatches the next round while any shard reports
+# remaining > 0 (GitHub fired none of the cron runs; GITHUB_TOKEN may trigger
+# workflow_dispatch). The 6-hourly cron is a backstop that also picks up newly
+# indexed articles once the chain stops. Kill switch: repo variable FT_CHAIN=off.
 # Logs counts only, never article text (this repo is public).
 name: FT backfill
 
@@ -29,6 +32,7 @@ on:
 
 permissions:
   contents: write # the merge job's corpus commit
+  actions: write  # the self-dispatch
 
 concurrency:
   group: ft-backfill
@@ -107,10 +111,18 @@ jobs:
           node --input-type=module -e "import { rebuildIndex } from './md.mjs'; console.log('index:', rebuildIndex('articles'), 'articles')"
       - name: Commit the corpus
         run: |
-          git config user.name 'ft-scrape-bot'
-          git config user.email 'ft-scrape-bot@users.noreply.github.com'
-          git add articles state/
-          git diff --cached --quiet && { echo 'no corpus changes'; exit 0; }
-          git commit -m "backfill: $(date -u +'%Y-%m-%d %H:%MZ')"
-          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done
-          exit 1
+          .github/scripts/commit-corpus.sh "backfill: $(date -u +'%Y-%m-%d %H:%MZ')" articles state
+      - name: Next round while articles remain
+        if: always() && vars.FT_CHAIN != 'off' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          remaining=$(cat /tmp/shards/shard-*/summary.json 2>/dev/null | node -e "let d='';process.stdin.on('data',c=>d+=c).on('end',()=>{let n=0;for(const m of d.matchAll(/\"remaining\":\s*(\d+)/g))n+=+m[1];console.log(n)})")
+          echo "remaining across shards: ${remaining:-0}"
+          if [ "${remaining:-0}" -gt 0 ]; then
+            gh workflow run ft-backfill.yml --ref main \
+              -f sections='${{ inputs.sections || 'alphaville,unhedged,markets,equities' }}' \
+              -f since='${{ inputs.since || '2021-12-01' }}' \
+              -f shards='${{ inputs.shards || '8' }}' \
+              -f budget_minutes='${{ inputs.budget_minutes || '320' }}'
+          fi

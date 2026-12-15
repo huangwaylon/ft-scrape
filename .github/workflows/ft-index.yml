@@ -22,6 +22,7 @@ on:
 
 permissions:
   contents: write # the index commit
+  actions: write  # the self-dispatch
 
 concurrency:
   group: ft-index
@@ -49,10 +50,19 @@ jobs:
       - name: Commit the index
         if: always() # partial progress resumes next run
         run: |
-          git config user.name 'ft-scrape-bot'
-          git config user.email 'ft-scrape-bot@users.noreply.github.com'
-          git add index/
-          git diff --cached --quiet && { echo 'no index changes'; exit 0; }
-          git commit -m "index: $(date -u +'%Y-%m-%d %H:%MZ')"
-          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done
-          exit 1
+          .github/scripts/commit-corpus.sh "index: $(date -u +'%Y-%m-%d %H:%MZ')" index
+      - name: Continue while any section is incomplete
+        if: always() && vars.FT_CHAIN != 'off' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          left=$(node -e "const s=require('./index/state.json'); console.log(Object.entries(s).filter(([,v])=>!v.done).map(([k])=>k).join(','))")
+          if [ -n "$left" ]; then
+            echo "incomplete: $left — dispatching the next crawl"
+            gh workflow run ft-index.yml --ref main \
+              -f sections='${{ inputs.sections || 'alphaville,unhedged,markets,equities' }}' \
+              -f since='${{ inputs.since || '2021-12-01' }}' \
+              -f max_pages='${{ inputs.max_pages || '600' }}'
+          else
+            echo 'all sections complete'
+          fi

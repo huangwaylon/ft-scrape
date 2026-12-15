@@ -5,7 +5,7 @@
 // the metadata, the body is plain paragraphs, figures are hotlinked to
 // imgs.ft.com (GitHub renders them via its image proxy).
 
-import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readdirSync, readFileSync, unlinkSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 // JSON.stringify gives a safe YAML double-quoted scalar.
@@ -49,31 +49,59 @@ export function articleToMarkdown(article, rss = {}) {
   return lines.join('\n');
 }
 
-// Rebuild articles/README.md: newest-first index of every .md in date dirs.
+// Publication-date directory for an article: articles/<YYYY-MM-DD>/.
+export function pubDateDir(article, rss = {}, fallback = new Date()) {
+  const d = article?.published || rss?.pubDate || '';
+  const iso = /^\d{4}-\d{2}-\d{2}/.test(d) ? d.slice(0, 10)
+    : !Number.isNaN(Date.parse(d)) ? new Date(d).toISOString().slice(0, 10)
+    : fallback.toISOString().slice(0, 10);
+  return iso;
+}
+
+// Rebuild the corpus index:
+//   articles/README.md          months, newest first, with counts
+//   articles/index/YYYY-MM.md   that month's articles by day: title, section
+// (one flat list of a 5-year archive is too big for GitHub to render)
 export function rebuildIndex(outDir) {
-  const entries = [];
   let dates = [];
   try {
     dates = readdirSync(outDir, { withFileTypes: true })
       .filter((d) => d.isDirectory() && /^\d{4}-\d{2}-\d{2}$/.test(d.name))
-      .map((d) => d.name)
-      .sort()
-      .reverse();
+      .map((d) => d.name).sort().reverse();
   } catch {
-    return;
+    return 0;
   }
+  const months = new Map(); // YYYY-MM -> [{date, line}]
+  let total = 0;
   for (const date of dates) {
     const dir = join(outDir, date);
     for (const f of readdirSync(dir).filter((f) => f.endsWith('.md')).sort()) {
       const text = readFileSync(join(dir, f), 'utf8');
-      const title = text.match(/^# (.+)$/m)?.[1] ?? f;
+      const title = (text.match(/^# (.+)$/m)?.[1] ?? f).replace(/[\[\]]/g, '');
       const feed = text.match(/^feed: "(.*)"$/m)?.[1] ?? '';
-      entries.push(`- [${title}](${date}/${f}) — ${date}${feed ? ` · ${feed}` : ''}`);
+      const m = date.slice(0, 7);
+      if (!months.has(m)) months.set(m, []);
+      months.get(m).push({ date, line: `- [${title}](../${date}/${f})${feed ? ` · *${feed}*` : ''}` });
+      total++;
     }
   }
-  writeFileSync(
-    join(outDir, 'README.md'),
-    ['# FT article corpus', '', `${entries.length} articles, newest first.`, '', ...entries, ''].join('\n'),
-  );
-  return entries.length;
+  const idxDir = join(outDir, 'index');
+  mkdirSync(idxDir, { recursive: true });
+  const keep = new Set();
+  for (const [m, items] of months) {
+    const out = [`# ${m}`, '', `${items.length} articles · [all months](../README.md)`, ''];
+    let day = '';
+    for (const it of items) {
+      if (it.date !== day) { day = it.date; out.push('', `## ${day}`, ''); }
+      out.push(it.line);
+    }
+    writeFileSync(join(idxDir, `${m}.md`), out.join('\n') + '\n');
+    keep.add(`${m}.md`);
+  }
+  for (const f of readdirSync(idxDir)) if (!keep.has(f)) unlinkSync(join(idxDir, f));
+  const lines = ['# FT article corpus', '', `${total} articles across ${months.size} months, newest first.`, '',
+    '| Month | Articles |', '|---|---|',
+    ...[...months].map(([m, items]) => `| [${m}](index/${m}.md) | ${items.length} |`), ''];
+  writeFileSync(join(outDir, 'README.md'), lines.join('\n'));
+  return total;
 }

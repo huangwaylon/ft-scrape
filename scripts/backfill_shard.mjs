@@ -23,7 +23,7 @@ import { appendFileSync, existsSync, mkdirSync, readFileSync, readdirSync, write
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { CDP, ensureBrave, fetchArticleWithRetry, ftSlug, sleep } from '../ft_lib.mjs';
-import { articleToMarkdown } from '../md.mjs';
+import { articleToMarkdown, pubDateDir } from '../md.mjs';
 
 const HERE = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -68,8 +68,22 @@ slice.sort((a, b) => (a.datetime < b.datetime ? 1 : -1)); // newest first
 const done = new Set();
 const pollSeen = join(HERE, 'state', 'seen.json');
 if (existsSync(pollSeen)) for (const k of Object.keys(JSON.parse(readFileSync(pollSeen, 'utf8')))) done.add(k);
+// Resume: union of every committed shard state (state/backfill-shard-*.json,
+// written by earlier rounds' merge jobs — robust to a changed shard count)
+// plus this run's staging state. The staging state.json is written back as
+// this slice's full state, which the merge job commits.
 const stateFile = join(STAGING, 'state.json');
-const state = existsSync(stateFile) ? JSON.parse(readFileSync(stateFile, 'utf8')) : {};
+const state = {};
+const sliceSlugs = new Set(slice.map((it) => it.slug));
+const stateDir = join(HERE, 'state');
+if (existsSync(stateDir)) {
+  for (const f of readdirSync(stateDir).filter((f) => /^backfill-shard-\d+\.json$/.test(f))) {
+    for (const [slug, v] of Object.entries(JSON.parse(readFileSync(join(stateDir, f), 'utf8')))) {
+      if (sliceSlugs.has(slug)) state[slug] = v;
+    }
+  }
+}
+if (existsSync(stateFile)) Object.assign(state, JSON.parse(readFileSync(stateFile, 'utf8')));
 for (const [slug, v] of Object.entries(state)) if (v.status !== 'failed') done.add(slug);
 const articlesDir = join(HERE, 'articles');
 if (existsSync(articlesDir)) {
@@ -93,17 +107,16 @@ if (todo.length > 0) {
   const wsUrl = await ensureBrave({ port: 9222 });
   const cdp = new CDP(wsUrl);
   await cdp.open();
-  const dateDir = new Date().toISOString().slice(0, 10);
-
   for (const it of todo) {
     if (Date.now() - startedAt > BUDGET_MS) { console.log(`[shard ${SHARD}] budget exhausted`); break; }
     const res = await fetchArticleWithRetry(cdp, it.url, 3, { spoofHeaders: true });
     const status = !res.ok ? 'failed' : res.article?.barrier ? 'barrier' : 'ok';
     if (status === 'ok') {
       const a = res.article;
-      const dir = join(STAGING, 'articles', dateDir);
+      const rss = { feed: it.section, title: it.title, pubDate: it.datetime };
+      const dir = join(STAGING, 'articles', pubDateDir(a, rss)); // filed by publication date
       mkdirSync(dir, { recursive: true });
-      writeFileSync(join(dir, `${it.slug}.md`), articleToMarkdown(a, { feed: it.section, title: it.title, pubDate: it.datetime }));
+      writeFileSync(join(dir, `${it.slug}.md`), articleToMarkdown(a, rss));
     }
     state[it.slug] = { status, at: new Date().toISOString(), section: it.section, title: it.title };
     counts[status === 'ok' ? 'fetched' : status]++;

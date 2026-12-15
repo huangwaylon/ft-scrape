@@ -48,39 +48,39 @@ for (const section of SECTIONS) {
   const seen = new Set(existsSync(file)
     ? readFileSync(file, 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l).url) : []);
   const st = state[section] ??= { lastPage: 0, done: false, since: SINCE };
-  if (st.done && st.since <= SINCE) { log(`${section}: already complete back to ${st.since}`); continue; }
+  if (st.done && st.since <= SINCE) {
+    // Head refresh: the archive is complete; pick up articles published since
+    // the last crawl by paging from the top until a page adds nothing new.
+    for (let page = 1; page <= 20; page++) {
+      const v = await loadPage(section, page);
+      if (!v) break;
+      const { added } = record(section, page, v, file, seen);
+      log(`${section} head p${page}: ${added} new`);
+      if (added === 0) break;
+      await sleep(DELAY);
+    }
+    continue;
+  }
   if (st.since > SINCE) st.done = false; // extending further back
   st.since = SINCE;
 
   let page = st.lastPage + 1, emptyStreak = 0;
   while (page <= MAX_PAGES) {
-    const url = `https://www.ft.com/${section}${page > 1 ? `?page=${page}` : ''}`;
-    let v = null;
-    for (let attempt = 1; attempt <= 3 && !v; attempt++) {
-      try { v = await withTimeout(loadStream(cdp, url), 90000); }
-      catch (e) {
-        log(`${section} p${page} attempt ${attempt} failed: ${e.message}`);
-        await sleep(5000 * attempt);
-        await reconnect().catch((err) => log(`reconnect failed: ${err.message}`));
-      }
-    }
+    const v = await loadPage(section, page);
     if (!v) { log(`${section} p${page}: giving up for now (re-run to resume)`); break; }
-
-    const items = v.items.filter((x) => /\/content\/[0-9a-f-]{36}$/.test(x.url));
-    let added = 0;
-    for (const it of items) {
-      if (seen.has(it.url)) continue;
-      seen.add(it.url);
-      appendFileSync(file, JSON.stringify({ section, page, ...it }) + '\n');
-      added++;
-    }
+    const { items, added } = record(section, page, v, file, seen);
     const dated = items.map((x) => x.datetime).filter(Boolean).sort();
     log(`${section} p${page}: ${items.length} items, ${added} new, ${dated[0] ?? '?'} .. ${dated.at(-1) ?? '?'}`);
     st.lastPage = page;
     saveState();
 
     emptyStreak = items.length ? 0 : emptyStreak + 1;
-    if (emptyStreak >= 2) { log(`${section}: two empty pages, stopping`); break; }
+    if (emptyStreak >= 2) {
+      // Empty even after retries, twice running: the stream ends (or FT caps
+      // pagination) here. Mark done so self-chained runs terminate.
+      st.done = true; st.exhaustedAt = page; saveState();
+      log(`${section}: stream exhausted at p${page} (oldest ${oldest(file)}), stopping`); break;
+    }
     if (dated.length && dated[0] < SINCE) { st.done = true; saveState(); log(`${section}: reached ${SINCE}`); break; }
     page++;
     await sleep(DELAY);
@@ -88,3 +88,41 @@ for (const section of SECTIONS) {
 }
 cdp.close();
 process.exit(0);
+
+async function loadPage(section, page) {
+    const url = `https://www.ft.com/${section}${page > 1 ? `?page=${page}` : ''}`;
+    // An empty page on CI is almost always a CF challenge that didn't clear in
+    // time (it alternated with good pages ~every other page), not the end of
+    // the stream: retry it in a fresh tab before believing it.
+    let v = null;
+    for (let attempt = 1; attempt <= 5; attempt++) {
+      try {
+        v = await withTimeout(loadStream(cdp, url), 120000);
+        if (v.items.length > 0) break;
+        log(`${section} p${page} attempt ${attempt}: empty ("${v.title}"), retrying`);
+      } catch (e) {
+        log(`${section} p${page} attempt ${attempt} failed: ${e.message}`);
+        v = null;
+        await reconnect().catch((err) => log(`reconnect failed: ${err.message}`));
+      }
+      await sleep(5000 * attempt);
+    }
+    return v;
+}
+
+function record(section, page, v, file, seen) {
+  const items = v.items.filter((x) => /\/content\/[0-9a-f-]{36}$/.test(x.url));
+  let added = 0;
+  for (const it of items) {
+    if (seen.has(it.url)) continue;
+    seen.add(it.url);
+    appendFileSync(file, JSON.stringify({ section, page, ...it }) + '\n');
+    added++;
+  }
+  return { items, added };
+}
+
+function oldest(file) {
+  return readFileSync(file, 'utf8').split('\n').filter(Boolean)
+    .map((l) => JSON.parse(l).datetime).filter(Boolean).sort()[0] ?? '?';
+}

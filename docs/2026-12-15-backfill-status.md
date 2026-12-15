@@ -53,3 +53,20 @@ Backfill (numerator): smoke round 10/10 ok, 0 barriers, 0 failures
 
 Known wart: one transient `digest-mismatch` on artifact upload in the smoke
 round; both shards still merged. Watch for recurrence.
+
+---
+
+## Update 12:30 UTC — pipeline was stalled; four fixes
+
+Status check found nothing had progressed since the 05:07 smoke round.
+
+| Problem | Evidence | Fix |
+|---|---|---|
+| **Zero cron runs ever fired** (7.5 h, three workflows) | `gh run list --event schedule` empty | Self-chaining: each workflow re-dispatches itself via `workflow_dispatch` (GITHUB_TOKEN's documented exception). Poll: next run ~60 min after start. Index: while any section incomplete. Backfill: while any shard reports `remaining > 0`. Crons kept as backstops. Kill switch: repo variable `FT_CHAIN=off`. |
+| **Index ~40% holes** | ~every other stream page returned 0 items on CI (CF challenge not cleared in loadStream's 40 s); the "two empty pages" stop then fired on transient empties | Empty page → up to 5 retries in fresh tabs; loadStream polls up to ~90 s for teasers. State reset to re-walk all sections (URL dedup makes it safe). Exhaustion now marks the section done (so chains terminate); done sections get a cheap head refresh (pages from 1 until nothing new). |
+| **Poll lost 20 fetched articles** | `CONFLICT (content): Merge conflict in articles/README.md` on push | `.github/scripts/commit-corpus.sh`: rebase `-X theirs`, regenerate the index from the merged tree, push-retry ×5. Used by all three workflows. |
+| **Archive filed by fetch date** | would put ~30K files in one dir | Articles filed under **publication** date; index split into `articles/README.md` (month table) + `articles/index/YYYY-MM.md`. Existing 30 articles migrated (`scripts/refile_by_pubdate.mjs`). Shards also now resume from committed `state/backfill-shard-*.json`. |
+
+Index at the time (with holes): alphaville 2,726 (→2022-08), equities 3,650
+(→2022-02), markets 2,970 (→2026-02, likely a ~200-page pagination cap — may
+need date-sliced search for older markets articles), unhedged 1,075 (→2021-10).

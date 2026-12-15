@@ -45,14 +45,17 @@ export async function loadStream(cdp, url) {
   try {
     await cdp.send('Page.enable', {}, s);
     await cdp.send('Page.navigate', { url }, s);
-    for (let i = 0; i < 20; i++) {
+    // Wait out the CF challenge, then poll until teasers render (up to ~90s).
+    let v = null;
+    for (let i = 0; i < 45; i++) {
       await sleep(2000);
-      const r = await cdp.send('Runtime.evaluate', { expression: 'document.title', returnByValue: true }, s);
-      if (r.result.value && !/security verification|just a moment/i.test(r.result.value)) break;
+      const t = await cdp.send('Runtime.evaluate', { expression: 'document.title', returnByValue: true }, s);
+      if (!t.result.value || /security verification|just a moment/i.test(t.result.value)) continue;
+      const r = await cdp.send('Runtime.evaluate', { expression: LIST_JS, returnByValue: true }, s);
+      v = r.result.value;
+      if (v?.items?.length) break;
     }
-    await sleep(1500);
-    const r = await cdp.send('Runtime.evaluate', { expression: LIST_JS, returnByValue: true }, s);
-    return r.result.value;
+    return v ?? { title: '', n: 0, items: [], next: null, bodyStart: '' };
   } finally { await cdp.send('Target.closeTarget', { targetId }).catch(() => {}); }
 }
 

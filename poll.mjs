@@ -14,7 +14,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync, appendFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { CDP, ensureBrave, fetchArticleWithRetry, ftSlug, HERE, sleep } from './ft_lib.mjs';
-import { articleToMarkdown, rebuildIndex } from './md.mjs';
+import { articleToMarkdown, pubDateDir, rebuildIndex } from './md.mjs';
 
 const BROWSER_UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 const DEFAULT_FEEDS = ['home', 'world', 'companies', 'technology', 'markets', 'opinion', 'lex'];
@@ -77,8 +77,6 @@ const saveState = () => writeFileSync(stateFile, JSON.stringify(seen, null, 2));
 
 // ---------- main ----------
 const startedAt = new Date();
-const dateDir = startedAt.toISOString().slice(0, 10);
-const dayDir = join(outDir, dateDir);
 
 // 1. gather new items across feeds (dedupe by slug)
 const allItems = new Map();
@@ -106,7 +104,6 @@ if (dryRun) {
 let cdp = null;
 const results = [];
 if (newItems.length > 0) {
-  mkdirSync(dayDir, { recursive: true });
   const wsUrl = await ensureBrave({ port, headless });
   cdp = new CDP(wsUrl);
   await cdp.open();
@@ -126,7 +123,9 @@ for (const item of newItems) {
     record.paragraphs = a.paragraphCount;
     record.bodyChars = a.body?.length ?? 0;
     const rss = { feed: item.feed, title: item.title, pubDate: item.pubDate };
-    const file = join(dayDir, `${item.slug}.${format}`);
+    const dir = join(outDir, pubDateDir(a, rss, startedAt)); // filed by publication date
+    mkdirSync(dir, { recursive: true });
+    const file = join(dir, `${item.slug}.${format}`);
     writeFileSync(file, format === 'md' ? articleToMarkdown(a, rss) : JSON.stringify({ ...a, rss }, null, 2));
     record.file = file;
   } else {
