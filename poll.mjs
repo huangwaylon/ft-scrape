@@ -4,13 +4,17 @@
 // Usage:
 //   node poll.mjs [--feeds home,world,companies,technology,markets,opinion,lex]
 //                 [--max N] [--out dir] [--state file] [--port 9222] [--headless] [--dry-run]
+//                 [--format json|md] [--spoof]
 //
 // State file tracks seen article UUIDs so only new articles are fetched.
-// Output layout: <out>/<YYYY-MM-DD>/<uuid>.json  (+ <out>/latest.log summary lines)
+// Output layout: <out>/<YYYY-MM-DD>/<uuid>.{json,md}  (+ <out>/latest.log summary lines,
+// + <out>/README.md index when --format md)
+// --spoof uses the CDP header override (Chrome/CI); default is the extension path (Brave).
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync, appendFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { CDP, ensureBrave, fetchArticleWithRetry, ftSlug, HERE, sleep } from './ft_lib.mjs';
+import { articleToMarkdown, rebuildIndex } from './md.mjs';
 
 const BROWSER_UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 const DEFAULT_FEEDS = ['home', 'world', 'companies', 'technology', 'markets', 'opinion', 'lex'];
@@ -24,6 +28,8 @@ let stateFile = join(HERE, 'state', 'seen.json');
 let port = 9222;
 let headless = false;
 let dryRun = false;
+let format = 'json';
+let spoof = false;
 for (let i = 0; i < args.length; i++) {
   if (args[i] === '--feeds') feeds = args[++i].split(',').map((s) => s.trim()).filter(Boolean);
   else if (args[i] === '--max') max = Number(args[++i]);
@@ -32,6 +38,8 @@ for (let i = 0; i < args.length; i++) {
   else if (args[i] === '--port') port = Number(args[++i]);
   else if (args[i] === '--headless') headless = true;
   else if (args[i] === '--dry-run') dryRun = true;
+  else if (args[i] === '--format') format = args[++i];
+  else if (args[i] === '--spoof') spoof = true;
 }
 mkdirSync(outDir, { recursive: true });
 mkdirSync(join(stateFile, '..'), { recursive: true });
@@ -106,7 +114,7 @@ if (newItems.length > 0) {
 }
 
 for (const item of newItems) {
-  const res = await fetchArticleWithRetry(cdp, item.url);
+  const res = await fetchArticleWithRetry(cdp, item.url, 3, { spoofHeaders: spoof });
   const record = {
     slug: item.slug, url: item.url, feed: item.feed, rssTitle: item.title,
     rssPubDate: item.pubDate, ok: res.ok,
@@ -117,8 +125,9 @@ for (const item of newItems) {
     record.barrier = a.barrier;
     record.paragraphs = a.paragraphCount;
     record.bodyChars = a.body?.length ?? 0;
-    const file = join(dayDir, `${item.slug}.json`);
-    writeFileSync(file, JSON.stringify({ ...a, rss: { feed: item.feed, title: item.title, pubDate: item.pubDate } }, null, 2));
+    const rss = { feed: item.feed, title: item.title, pubDate: item.pubDate };
+    const file = join(dayDir, `${item.slug}.${format}`);
+    writeFileSync(file, format === 'md' ? articleToMarkdown(a, rss) : JSON.stringify({ ...a, rss }, null, 2));
     record.file = file;
   } else {
     record.error = res.error;
@@ -131,6 +140,7 @@ for (const item of newItems) {
 }
 saveState();
 cdp?.close();
+if (format === 'md') rebuildIndex(outDir);
 
 // 3. summary
 const summary = {

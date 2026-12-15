@@ -98,11 +98,11 @@ export const EXTRACT_JS = `(() => {
   let bodyEl = null;
   for (const s of sel) { bodyEl = document.querySelector(s); if (bodyEl && bodyEl.innerText.trim().length > 400) break; }
   const NOISE = [
-    /^published\\s/i,
+    /^published/i, // covers both "Published 13 hours ago" and "Published13 HOURS AGO"
     /^recommended$/i,
     /^©\\s?/,
     /Editor of the FT, selects (her|his) favourite stories/i,
-    /^Sign up (to|for) /i,
+    /^(Simply )?[Ss]ign up (to|for) /i,
     /^This article is an on-site version/i,
   ];
   const paragraphs = bodyEl
@@ -111,6 +111,23 @@ export const EXTRACT_JS = `(() => {
         .filter((t) => t.length > 0 && !NOISE.some((re) => re.test(t)))
     : [];
   const paywalled = !!document.querySelector('[class*="paywall"], [id*="paywall"], .barrier-page, [data-component="paywall"], [data-component="heroOffer"], [data-component="subscriptionOptions"]');
+  const media = [];
+  {
+    const scope = bodyEl ?? document.querySelector('article') ?? document;
+    for (const img of scope.querySelectorAll('img')) {
+      const src = img.currentSrc || img.src || '';
+      if (!src.startsWith('https://')) continue;
+      const w = img.naturalWidth || 0;
+      if (w && w < 200) continue; // icons / tracking pixels
+      if (media.some((m) => m.src === src)) continue;
+      const fig = img.closest('figure');
+      media.push({
+        src,
+        alt: (img.alt || '').trim(),
+        caption: ((fig && fig.querySelector('figcaption')?.innerText) || '').trim(),
+      });
+    }
+  }
   const barrierText = document.body.innerText.slice(0, 3000);
   const barrier = /register to unlock this article/i.test(barrierText) ? 'register'
     : /subscribe to read/i.test(document.title) ? 'subscribe'
@@ -133,6 +150,7 @@ export const EXTRACT_JS = `(() => {
     } : null,
     paragraphCount: paragraphs.length,
     body: paragraphs.join('\\n\\n'),
+    media,
     fetchedAt: new Date().toISOString(),
   };
 })()`;
@@ -178,12 +196,21 @@ export async function fetchArticle(cdp, url, { spoofHeaders = false } = {}) {
     // Poll extraction until the article body hydrates (the challenge swaps the
     // article into the same document; a fixed sleep loses races on slow
     // machines/datacenter IPs). Stop early on a detected barrier.
+    // Once the body exists, scroll the page so lazy-loaded figures resolve.
     let article = null;
+    let scrolled = false;
     for (let i = 0; i < 16; i++) {
       await sleep(2500);
       const r = await cdp.send('Runtime.evaluate', { expression: EXTRACT_JS, returnByValue: true }, s);
       article = r.result.value;
-      if (article && (article.paragraphCount > 0 || article.barrier)) break;
+      if (article && (article.paragraphCount > 0 || article.barrier)) {
+        if (scrolled) break;
+        scrolled = true;
+        await cdp.send('Runtime.evaluate', {
+          expression: 'window.scrollTo(0, document.body.scrollHeight); new Promise((res) => setTimeout(res, 2000)).then(() => window.scrollTo(0, 0))',
+          awaitPromise: true,
+        }, s).catch(() => {});
+      }
     }
     return { ok: true, challengeCleared: !!info, article };
   } finally {

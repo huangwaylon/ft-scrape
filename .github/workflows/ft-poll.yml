@@ -1,0 +1,41 @@
+# FT poll: hourly RSS poll -> fetch new articles (Chrome + CDP header spoof
+# under Xvfb) -> write markdown corpus -> commit back to the repo.
+# GitHub drops some scheduled runs; the next hour's run catches up (state is
+# committed in state/seen.json). Logs show counts only, never article text.
+name: FT poll
+
+on:
+  schedule:
+    # hourly at :23, an odd minute (GitHub drops scheduled runs under load)
+    - cron: '23 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write # the corpus commit
+
+concurrency:
+  group: ft-poll
+  cancel-in-progress: false
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
+        with:
+          node-version: 22
+      - name: Poll feeds and fetch new articles
+        env:
+          FT_BROWSER_BIN: /usr/bin/google-chrome
+          FT_PROFILE_DIR: /tmp/ft-poll-profile
+        run: xvfb-run -a node poll.mjs --format md --spoof --max 25
+      - name: Commit the corpus
+        run: |
+          git config user.name 'ft-scrape-bot'
+          git config user.email 'ft-scrape-bot@users.noreply.github.com'
+          git add articles state/seen.json
+          git diff --cached --quiet && { echo 'no new articles'; exit 0; }
+          git commit -m "corpus: $(date -u +'%Y-%m-%d %H:%MZ')"
+          git push

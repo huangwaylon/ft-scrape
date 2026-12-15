@@ -7,9 +7,9 @@ ua-test-profile/
 index-profile/
 # cloudflare oauth/config backup dir
 .wrangler-home/
-# local state and collected corpus (copyrighted full text stays local)
-state/
-articles/
+# local raw JSON fetches stay local (the repo corpus is markdown)
+articles/**/*.json
+# browser profile state (cookies)
 .env
 
 # wrangler local cache
