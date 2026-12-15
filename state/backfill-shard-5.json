@@ -1,0 +1,44 @@
+{
+  "7ef50d1c-613e-4f11-9077-e7ef73b3245b": {
+    "status": "ok",
+    "at": "2026-12-15T05:04:29.568Z",
+    "section": "unhedged",
+    "title": "Hawks, flying in unison"
+  },
+  "aa064e99-6c4b-4173-bdac-d3c1f9fa7070": {
+    "status": "ok",
+    "at": "2026-12-15T12:36:20.390Z",
+    "section": "equities",
+    "title": "US stocks sink as ‘Santa rally’ fades"
+  },
+  "edff627c-f6c5-44bb-9bd1-9abda7748310": {
+    "status": "ok",
+    "at": "2026-12-15T12:39:49.858Z",
+    "section": "markets",
+    "title": "Vistry shareholders balk at housebuilder’s £500mn cash call"
+  },
+  "37fd131b-aa5e-4ce3-923a-0e01fcc0209d": {
+    "status": "ok",
+    "at": "2026-12-15T12:43:40.057Z",
+    "section": "markets",
+    "title": "Dude, where’s my Santa rally?"
+  },
+  "961e70ee-49ee-44bf-9d5c-062046b17938": {
+    "status": "ok",
+    "at": "2026-12-15T12:47:30.139Z",
+    "section": "markets",
+    "title": "The Big Read. Emerging markets aren’t what you think"
+  },
+  "edb12fca-f58b-43ff-a5d4-6df387aa4862": {
+    "status": "ok",
+    "at": "2026-12-15T12:49:24.659Z",
+    "section": "markets",
+    "title": "AI is telling us the truth about cryptography"
+  },
+  "ee3919a8-f814-4628-9fb5-b79d3eef8852": {
+    "status": "ok",
+    "at": "2026-12-15T12:51:19.473Z",
+    "section": "equities",
+    "title": "Chinese chip smugglers look to Europe"
+  }
+}
