@@ -8,6 +8,15 @@
 export default {
   async fetch(request) {
     const reqUrl = new URL(request.url);
+
+    // /echo — return the request headers as the server saw them (used to
+    // verify what a browser/extension actually sent).
+    if (reqUrl.pathname === '/echo') {
+      const headers = {};
+      for (const [k, v] of request.headers) headers[k] = v;
+      return Response.json({ headers });
+    }
+
     const target = reqUrl.searchParams.get('url');
 
     const results = {};

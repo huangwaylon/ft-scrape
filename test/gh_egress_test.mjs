@@ -40,13 +40,14 @@ const stageA = {
 };
 console.log('STAGE_A ' + JSON.stringify(stageA));
 
-// Stage B
+// Stage B (spoofHeaders: Chrome ignores the extension's DNR rules — the
+// Twitterbot headers go on the CDP session instead)
 const wsUrl = await ensureBrave({ port: 9222 });
 const cdp = new CDP(wsUrl);
 await cdp.open();
 const stageB = [];
 for (const url of urls.slice(0, 3)) {
-  const res = await fetchArticleWithRetry(cdp, url);
+  const res = await fetchArticleWithRetry(cdp, url, 3, { spoofHeaders: true });
   const line = res.ok
     ? { url, ok: true, challengeCleared: res.challengeCleared, paragraphs: res.article?.paragraphCount, bodyChars: res.article?.body?.length ?? 0, barrier: res.article?.barrier ?? null }
     : { url, ok: false, error: res.error };

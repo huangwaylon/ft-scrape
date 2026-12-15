@@ -137,13 +137,21 @@ export const EXTRACT_JS = `(() => {
   };
 })()`;
 
-export async function fetchArticle(cdp, url) {
+export async function fetchArticle(cdp, url, { spoofHeaders = false } = {}) {
   const { targetId } = await cdp.send('Target.createTarget', { url: 'about:blank' });
   const { sessionId } = await cdp.send('Target.attachToTarget', { targetId, flatten: true });
   const s = sessionId;
   try {
     await cdp.send('Page.enable', {}, s);
     await cdp.send('Runtime.enable', {}, s);
+    if (spoofHeaders) {
+      // Extension-free header spoof (Chrome ignores the DNR rules; Brave doesn't).
+      await cdp.send('Network.enable', {}, s);
+      await cdp.send('Network.setUserAgentOverride', { userAgent: 'Twitterbot/1.0' }, s);
+      await cdp.send('Network.setExtraHTTPHeaders', {
+        headers: { 'Referer': 'https://twitter.com', 'Cookie': 'FTCookieConsentGDPR=true' },
+      }, s);
+    }
     const loaded = new Promise((res) => {
       cdp.on((msg) => {
         if (msg.method === 'Page.loadEventFired' && msg.sessionId === s) res();
@@ -176,10 +184,10 @@ export async function fetchArticle(cdp, url) {
   }
 }
 
-export async function fetchArticleWithRetry(cdp, url, attempts = 3) {
+export async function fetchArticleWithRetry(cdp, url, attempts = 3, opts = {}) {
   for (let attempt = 1; attempt <= attempts; attempt++) {
     try {
-      return await fetchArticle(cdp, url);
+      return await fetchArticle(cdp, url, opts);
     } catch (e) {
       console.error(`[ft_lib] attempt ${attempt} failed for ${url}: ${e.message || e}`);
       if (attempt === attempts) return { ok: false, error: String(e.message || e) };
