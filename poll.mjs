@@ -136,6 +136,7 @@ for (const item of newItems) {
   // Mark as seen regardless of barrier/failure so we don't hammer the same article every poll;
   // barriered ones can be re-attempted with tools/retry_barriered if desired.
   seen[item.slug] = { firstSeen: startedAt.toISOString(), feed: item.feed, title: item.title, ok: res.ok, barrier: record.barrier ?? null };
+  saveState(); // incremental: a killed run must not re-fetch everything next time
   await sleep(1500); // be polite
 }
 saveState();
