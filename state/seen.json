@@ -187,5 +187,165 @@
     "title": "Nvidia gives Amazon ‘buy now, pay later’ deal on chips",
     "ok": true,
     "barrier": null
+  },
+  "2bc5c5c0-c12e-4c1e-934d-6b792bec5f3c": {
+    "firstSeen": "2026-12-15T13:04:45.856Z",
+    "feed": "home",
+    "title": "Whoever masters AI phobia will succeed Trump",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "3282de62-6bba-4295-81b0-ea9ff4e54ca6": {
+    "firstSeen": "2026-12-15T13:04:45.856Z",
+    "feed": "home",
+    "title": "IMF to approve fresh funding for Ukraine",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "b421feec-566b-4545-9dbc-60070c3d5aaf": {
+    "firstSeen": "2026-12-15T13:04:45.856Z",
+    "feed": "home",
+    "title": "Burnham denies weakening British support for Ukraine",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "d260038e-c603-47e5-bbc9-25c2d569dbb2": {
+    "firstSeen": "2026-12-15T13:04:45.856Z",
+    "feed": "world",
+    "title": "Tesla gets EU approval for ‘hands-off’ driving technology",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "d6a21f28-5ab1-4731-bed5-9d1cd9525148": {
+    "firstSeen": "2026-12-15T13:04:45.856Z",
+    "feed": "world",
+    "title": "Fed independence triumphs over Trump",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "87b6050f-ad26-45c4-859d-98ab80e9c55d": {
+    "firstSeen": "2026-12-15T13:04:45.856Z",
+    "feed": "world",
+    "title": "India’s top court asks government for Air India crash report",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "86456843-6a53-4517-b295-d653ebf0b906": {
+    "firstSeen": "2026-12-15T13:04:45.856Z",
+    "feed": "world",
+    "title": "BlackRock-backed US utility seeks 18% rate rise after price freeze expires",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "9dee9393-969e-438e-bc1d-5d38dcf11190": {
+    "firstSeen": "2026-12-15T13:04:45.856Z",
+    "feed": "world",
+    "title": "US probes food and agricultural producers over surging prices",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "19ee0877-5519-4e18-8754-fd62da70e088": {
+    "firstSeen": "2026-12-15T13:04:45.856Z",
+    "feed": "world",
+    "title": "FirstFT: State Street explores deals for UBS businesses",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "ed44fc87-7f44-49fb-ae80-bea4d91fd530": {
+    "firstSeen": "2026-12-15T13:04:45.856Z",
+    "feed": "world",
+    "title": "UK wage growth fails to keep up with inflation for the first time since 2023",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "d5b70dfe-88df-47dd-a58a-b8472af7054f": {
+    "firstSeen": "2026-12-15T13:04:45.856Z",
+    "feed": "world",
+    "title": "European Central Bank’s last rate rise under Lagarde",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "b07a4ca6-6039-485a-8ceb-5f51c7cbdb9d": {
+    "firstSeen": "2026-12-15T13:04:45.856Z",
+    "feed": "world",
+    "title": "Burnham promises chip investment as part of AI plan",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "564f67c9-1b47-464a-a7f4-4f64daa6fe71": {
+    "firstSeen": "2026-12-15T13:04:45.856Z",
+    "feed": "world",
+    "title": "UK regulator ditches £9.1bn car finance compensation scheme",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "2719ff8e-631a-4804-90eb-3d317019585e": {
+    "firstSeen": "2026-12-15T13:04:45.856Z",
+    "feed": "world",
+    "title": "Reform’s very bad year",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "d0378c81-d13d-4bcb-ba99-caa34ac629cc": {
+    "firstSeen": "2026-12-15T13:04:45.856Z",
+    "feed": "world",
+    "title": "Berlin police start evicting historic squat after battle with UK landlord",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "b4cdd186-40ce-4828-99c4-399121632a14": {
+    "firstSeen": "2026-12-15T13:04:45.856Z",
+    "feed": "world",
+    "title": "Mixed UK labour market does not require an imminent rate rise",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "afccdd30-4dc7-4f22-91e4-2749d60fc13e": {
+    "firstSeen": "2026-12-15T13:04:45.856Z",
+    "feed": "world",
+    "title": "South Korea takes on ChatGPT with its own free AI service",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "4528dfb5-4061-4600-88ee-2ae4cc3f2235": {
+    "firstSeen": "2026-12-15T13:04:45.856Z",
+    "feed": "world",
+    "title": "The rise of the chip-dollar",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "592e170a-c2da-4a43-b930-d650252471ad": {
+    "firstSeen": "2026-12-15T13:04:45.856Z",
+    "feed": "world",
+    "title": "How Europe turned the tables on Putin’s scene-stealing G20 return",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "95e9dc76-f8d5-45ae-92b4-8e3656eda078": {
+    "firstSeen": "2026-12-15T13:04:45.856Z",
+    "feed": "world",
+    "title": "Serbia blast intensifies Europe’s ammunition shortage",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
