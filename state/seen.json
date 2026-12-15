@@ -234,7 +234,7 @@
     "title": "India’s top court asks government for Air India crash report",
     "ok": false,
     "barrier": null,
-    "attempts": 1
+    "attempts": 2
   },
   "86456843-6a53-4517-b295-d653ebf0b906": {
     "firstSeen": "2026-12-15T13:04:45.856Z",
@@ -250,7 +250,7 @@
     "title": "US probes food and agricultural producers over surging prices",
     "ok": false,
     "barrier": null,
-    "attempts": 1
+    "attempts": 2
   },
   "19ee0877-5519-4e18-8754-fd62da70e088": {
     "firstSeen": "2026-12-15T13:04:45.856Z",
@@ -322,7 +322,7 @@
     "title": "South Korea takes on ChatGPT with its own free AI service",
     "ok": false,
     "barrier": null,
-    "attempts": 1
+    "attempts": 2
   },
   "4528dfb5-4061-4600-88ee-2ae4cc3f2235": {
     "firstSeen": "2026-12-15T13:04:45.856Z",
@@ -347,5 +347,93 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "20c8b381-cea0-4ad4-b26b-02fd89c126af": {
+    "firstSeen": "2026-12-15T13:56:37.394Z",
+    "feed": "home",
+    "title": "Trump to meet Xi at G20 in Miami",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "37fa2e9c-9074-439f-bc87-785448890f1d": {
+    "firstSeen": "2026-12-15T13:56:37.394Z",
+    "feed": "home",
+    "title": "BP pledges to cut costs and borrowing in strategy overhaul",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "6bdd1028-e80d-47cd-80bb-2c6d2d996441": {
+    "firstSeen": "2026-12-15T13:56:37.394Z",
+    "feed": "world",
+    "title": "Westminster’s renovation debate is an unholy mess",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "28a8f10a-e0d0-45af-b111-14c6f3314020": {
+    "firstSeen": "2026-12-15T13:56:37.394Z",
+    "feed": "world",
+    "title": "Masa Son’s AI stress test",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "63b71a67-05fb-4e45-a589-b53c3253a746": {
+    "firstSeen": "2026-12-15T13:56:37.394Z",
+    "feed": "world",
+    "title": "Burnham’s devolution plan will be undermined by lack of local skills, warns business",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "18d3cba8-6c01-4108-9828-909259d719fa": {
+    "firstSeen": "2026-12-15T13:56:37.394Z",
+    "feed": "companies",
+    "title": "Armani nears stake sale deal valuing group at up to €5.5bn",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "14e73304-ea6a-46d6-b638-52a7d205f52f": {
+    "firstSeen": "2026-12-15T13:56:37.394Z",
+    "feed": "companies",
+    "title": "Europe’s power solidarity put to the test",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "8e13df01-23dc-4d41-8c51-4fbf6e4e135f": {
+    "firstSeen": "2026-12-15T13:56:37.394Z",
+    "feed": "companies",
+    "title": "PwC International hits roadblock in bid to escape $8.4bn Evergrande claim",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "bee788d5-43d1-455b-bb65-fca571c01a8f": {
+    "firstSeen": "2026-12-15T13:56:37.394Z",
+    "feed": "companies",
+    "title": "AstraZeneca to buy biotech Rhythm for $11.2bn",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "87e9d3b1-e293-48aa-bb46-1cba41f74101": {
+    "firstSeen": "2026-12-15T13:56:37.394Z",
+    "feed": "companies",
+    "title": "Hargreaves Lansdown delays plans for new ‘Platinum’ service after hack",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "8bc3759a-70f8-4ce7-8bcd-cda83a6b3dc9": {
+    "firstSeen": "2026-12-15T13:56:37.394Z",
+    "feed": "companies",
+    "title": "Sensodyne maker Haleon needs a minty-fresh new approach",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
   }
 }
