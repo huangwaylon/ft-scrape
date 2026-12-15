@@ -175,10 +175,17 @@ export async function fetchArticle(cdp, url, { spoofHeaders = false } = {}) {
         break;
       }
     }
-    // Give the article app a moment to hydrate after challenge redirect.
-    await sleep(3000);
-    const r = await cdp.send('Runtime.evaluate', { expression: EXTRACT_JS, returnByValue: true }, s);
-    return { ok: true, challengeCleared: !!info, article: r.result.value };
+    // Poll extraction until the article body hydrates (the challenge swaps the
+    // article into the same document; a fixed sleep loses races on slow
+    // machines/datacenter IPs). Stop early on a detected barrier.
+    let article = null;
+    for (let i = 0; i < 16; i++) {
+      await sleep(2500);
+      const r = await cdp.send('Runtime.evaluate', { expression: EXTRACT_JS, returnByValue: true }, s);
+      article = r.result.value;
+      if (article && (article.paragraphCount > 0 || article.barrier)) break;
+    }
+    return { ok: true, challengeCleared: !!info, article };
   } finally {
     await cdp.send('Target.closeTarget', { targetId }).catch(() => {});
   }
@@ -187,7 +194,15 @@ export async function fetchArticle(cdp, url, { spoofHeaders = false } = {}) {
 export async function fetchArticleWithRetry(cdp, url, attempts = 3, opts = {}) {
   for (let attempt = 1; attempt <= attempts; attempt++) {
     try {
-      return await fetchArticle(cdp, url, opts);
+      const res = await fetchArticle(cdp, url, opts);
+      // An "ok" extraction with no paragraphs and no barrier is a lost race
+      // (empty app shell), not a real article — retry it like a failure.
+      if (res.ok && res.article && res.article.paragraphCount === 0 && !res.article.barrier && attempt < attempts) {
+        console.error(`[ft_lib] attempt ${attempt} extracted empty shell for ${url}; retrying`);
+        await sleep(2000 * attempt);
+        continue;
+      }
+      return res;
     } catch (e) {
       console.error(`[ft_lib] attempt ${attempt} failed for ${url}: ${e.message || e}`);
       if (attempt === attempts) return { ok: false, error: String(e.message || e) };
