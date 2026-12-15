@@ -1,10 +1,10 @@
 # FT article corpus
 
-248 articles across 8 months, newest first.
+252 articles across 8 months, newest first.
 
 | Month | Articles |
 |---|---|
-| [2026-12](index/2026-12.md) | 184 |
+| [2026-12](index/2026-12.md) | 188 |
 | [2026-11](index/2026-11.md) | 30 |
 | [2026-10](index/2026-10.md) | 11 |
 | [2026-09](index/2026-09.md) | 5 |
