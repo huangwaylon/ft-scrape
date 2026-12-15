@@ -351,18 +351,18 @@
   "20c8b381-cea0-4ad4-b26b-02fd89c126af": {
     "firstSeen": "2026-12-15T13:56:37.394Z",
     "feed": "home",
-    "title": "Trump says he will discuss AI ‘guardrails’ with China’s Xi",
+    "title": "G20: Trump says he will discuss AI ‘guardrails’ with China’s Xi",
     "ok": false,
     "barrier": null,
-    "attempts": 4
+    "attempts": 5
   },
   "37fa2e9c-9074-439f-bc87-785448890f1d": {
     "firstSeen": "2026-12-15T13:56:37.394Z",
     "feed": "home",
-    "title": "BP shrinks oil output in CEO’s strategy overhaul",
+    "title": "BP to shrink oil output in chief O’Neill’s strategy overhaul",
     "ok": false,
     "barrier": null,
-    "attempts": 4
+    "attempts": 5
   },
   "6bdd1028-e80d-47cd-80bb-2c6d2d996441": {
     "firstSeen": "2026-12-15T13:56:37.394Z",
@@ -394,7 +394,7 @@
     "title": "Armani nears stake sale deal valuing group at up to €5.5bn",
     "ok": false,
     "barrier": null,
-    "attempts": 4
+    "attempts": 5
   },
   "14e73304-ea6a-46d6-b638-52a7d205f52f": {
     "firstSeen": "2026-12-15T13:56:37.394Z",
@@ -402,7 +402,7 @@
     "title": "Europe’s power solidarity put to the test",
     "ok": false,
     "barrier": null,
-    "attempts": 3
+    "attempts": 4
   },
   "8e13df01-23dc-4d41-8c51-4fbf6e4e135f": {
     "firstSeen": "2026-12-15T13:56:37.394Z",
@@ -442,7 +442,7 @@
     "title": "UK government scraps low-emissions hydrogen target",
     "ok": false,
     "barrier": null,
-    "attempts": 3
+    "attempts": 4
   },
   "b72c579c-a827-40da-ba04-028646159bb4": {
     "firstSeen": "2026-12-15T14:58:21.962Z",
@@ -450,7 +450,7 @@
     "title": "Putin steals Trump’s thunder in Miami",
     "ok": false,
     "barrier": null,
-    "attempts": 3
+    "attempts": 4
   },
   "b3f71542-b225-49a4-9b1a-b551458f5f6e": {
     "firstSeen": "2026-12-15T14:58:21.962Z",
@@ -458,7 +458,7 @@
     "title": "Thames Water falls behind on critical infrastructure upgrades",
     "ok": false,
     "barrier": null,
-    "attempts": 3
+    "attempts": 4
   },
   "c72d8afa-3b3f-46ad-a738-8876381d3fcf": {
     "firstSeen": "2026-12-15T14:58:21.962Z",
@@ -466,7 +466,7 @@
     "title": "Punting on a Santa rally?",
     "ok": false,
     "barrier": null,
-    "attempts": 3
+    "attempts": 4
   },
   "b6ecc1ef-71db-4ef8-8a90-401f9779d58a": {
     "firstSeen": "2026-12-15T14:58:21.962Z",
@@ -474,7 +474,7 @@
     "title": "UK state pension may be too low due to pay data errors",
     "ok": false,
     "barrier": null,
-    "attempts": 3
+    "attempts": 4
   },
   "f704b453-3781-4075-9f4a-dc639f801972": {
     "firstSeen": "2026-12-15T16:56:11.219Z",
@@ -482,7 +482,7 @@
     "title": "Trump-Xi bonhomie conceals deep US-China tensions",
     "ok": false,
     "barrier": null,
-    "attempts": 1
+    "attempts": 2
   },
   "ff6fa6e4-b69a-413f-be3f-40e61c688275": {
     "firstSeen": "2026-12-15T16:56:11.219Z",
@@ -490,12 +490,28 @@
     "title": "Italian judge censured for using AI to help write rulings",
     "ok": false,
     "barrier": null,
-    "attempts": 1
+    "attempts": 2
   },
   "0310604e-8473-45c9-a5a6-9ad4ee3adf57": {
     "firstSeen": "2026-12-15T16:56:11.219Z",
     "feed": "companies",
     "title": "Nvidia’s weak governance should act as a warning",
+    "ok": false,
+    "barrier": null,
+    "attempts": 2
+  },
+  "07757606-68df-40fc-9aae-0c331deec4f7": {
+    "firstSeen": "2026-12-15T17:56:41.473Z",
+    "feed": "home",
+    "title": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "0dfa0c53-0383-49e6-823b-84b350960e45": {
+    "firstSeen": "2026-12-15T17:56:41.473Z",
+    "feed": "world",
+    "title": "Mercuria loses court claim against ‘Dow Jones of shipping’ over Hormuz losses",
     "ok": false,
     "barrier": null,
     "attempts": 1
