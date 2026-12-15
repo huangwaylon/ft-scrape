@@ -27,15 +27,17 @@ for i in 1 2 3 4 5; do
           [ -n "$f" ] || continue
           case "$f" in
             *.jsonl|*/latest.log)
-              git checkout --theirs -- "$f"
-              cp "$f" /tmp/theirs-conflict
-              git checkout --ours -- "$f"
-              cat "$f" /tmp/theirs-conflict | sort -u > "$f.tmp" && mv "$f.tmp" "$f"
+              # union of both sides from the index stages (:2: upstream, :3:
+              # this run); either may be absent (modify/delete), awk 1 restores
+              # a missing trailing newline so lines never fuse
+              { git show ":2:$f" 2>/dev/null | awk 1 || true; git show ":3:$f" 2>/dev/null | awk 1 || true; } \
+                | LC_ALL=C sort -u > "$f.tmp"
+              mv "$f.tmp" "$f"
               git add -- "$f"
               ;;
             *)
-              git checkout --theirs -- "$f"
-              git add -- "$f"
+              # this run's side; if this run deleted it, keep it deleted
+              if git checkout --theirs -- "$f" 2>/dev/null; then git add -- "$f"; else git rm -q -- "$f"; fi
               ;;
           esac
         done <<< "$unmerged"
@@ -58,9 +60,11 @@ for i in 1 2 3 4 5; do
       # HEAD == origin/main: amending would rewrite someone else's commit
       git commit -q -m "index: regenerate from corpus"
     else
-      git commit -q --amend --no-edit
+      # --allow-empty: the regen can revert this run's only change
+      git commit -q --amend --no-edit --allow-empty
     fi
   fi
+  if git diff --quiet origin/main HEAD; then echo 'nothing to push (already upstream)'; exit 0; fi
   if git push -q origin HEAD:main; then echo "pushed: $msg"; exit 0; fi
   sleep $((i * 10))
 done

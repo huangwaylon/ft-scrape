@@ -9,7 +9,7 @@
 // Safe to re-run: resumes each section from its last completed page.
 import { readFileSync, writeFileSync, renameSync, appendFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { HERE, CDP, sleep, ensureBrave } from './ft_lib.mjs';
+import { HERE, CDP, sleep, ensureBrave, readJsonl } from './ft_lib.mjs';
 import { loadStream } from './stream_probe.mjs';
 
 const args = Object.fromEntries(process.argv.slice(2).reduce((acc, a, i, arr) =>
@@ -49,11 +49,8 @@ const log = (m) => console.log(`${new Date().toISOString()} ${m}`);
 
 for (const section of SECTIONS) {
   const file = join(DIR, `${section}.jsonl`);
-  // Skip lines that fail to parse (partial writes, corruption) instead of dying.
-  const seen = new Set(existsSync(file)
-    ? readFileSync(file, 'utf8').split('\n').filter(Boolean).flatMap((l) => {
-        try { return [JSON.parse(l).url]; } catch { return []; }
-      }) : []);
+  // readJsonl skips lines that fail to parse (partial writes, corruption).
+  const seen = new Set(readJsonl(file).map((x) => x.url));
   const st = state[section] ??= { lastPage: 0, done: false, since: SINCE };
   if (st.done && st.since <= SINCE) {
     // Head refresh: the archive is complete; pick up articles published since
@@ -136,6 +133,5 @@ function record(section, page, v, file, seen) {
 }
 
 function oldest(file) {
-  return readFileSync(file, 'utf8').split('\n').filter(Boolean)
-    .map((l) => JSON.parse(l).datetime).filter(Boolean).sort()[0] ?? '?';
+  return readJsonl(file).map((x) => x.datetime).filter(Boolean).sort()[0] ?? '?';
 }

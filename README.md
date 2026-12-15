@@ -30,6 +30,12 @@ which plain curl can fetch.
 - `articles/latest.log` — one summary line per poll run
 - `state/seen.json` — dedupe store (uuid → first-seen metadata)
 
+## Tests
+
+```sh
+node --test test/*.test.mjs   # pure helpers + commit-corpus.sh against temp git repos
+```
+
 ## Usage
 
 ```sh

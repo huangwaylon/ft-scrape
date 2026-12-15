@@ -13,7 +13,7 @@
 
 import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, writeFileSync, appendFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { CDP, ensureBrave, fetchArticleWithRetry, ftSlug, HERE, sleep } from './ft_lib.mjs';
+import { articleStatus, CDP, ensureBrave, fetchArticleWithRetry, ftSlug, HERE, sleep } from './ft_lib.mjs';
 import { articleToMarkdown, pubDateDir, rebuildIndex } from './md.mjs';
 
 const BROWSER_UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
@@ -79,15 +79,6 @@ const saveState = () => {
   renameSync(stateFile + '.tmp', stateFile);
 };
 
-// Status mapping for fetchArticleWithRetry results (ft_lib contract): 'ok'
-// only for a full article; a content barrier (register/subscribe) is 'barrier';
-// everything else — fetch errors, empty shells, truncated paywalled teasers —
-// is 'failed'. Only 'ok' ever writes an article file.
-const statusOf = (res) =>
-  res.ok && res.article && res.article.paragraphCount > 0 && !res.article.barrier && !res.article.truncated ? 'ok'
-  : res.ok && res.article?.barrier ? 'barrier'
-  : 'failed';
-
 // Slugs with a file anywhere under articles/<date>/ — backfill may already
 // have a good copy there; never overwrite it.
 const existingSlugs = new Set();
@@ -114,10 +105,12 @@ for (const f of feeds) {
   }
   await sleep(400);
 }
-// Skip only articles already fetched OK, or ones that exhausted 5 attempts
-// (gaveup); barrier/failed entries are retried.
+// Skip articles already on disk (e.g. from backfill — fetching them would
+// only be discarded and would eat the --max cap), already fetched OK, or that
+// exhausted 5 attempts (gaveup); barrier/failed entries are retried.
 const newItems = [...allItems.values()]
   .filter((it) => {
+    if (existingSlugs.has(it.slug)) return false;
     const s = seen[it.slug];
     return !s || !((s.ok === true && !s.barrier) || (s.attempts ?? 0) >= 5);
   })
@@ -153,7 +146,7 @@ if (newItems.length > 0) {
 for (const item of newItems) {
   const res = await fetchArticleWithRetry(cdp, item.url, 3, { spoofHeaders: spoof, reconnect });
   if (res.cdp) cdp = res.cdp; // reconnect swaps in a fresh connection
-  const status = statusOf(res);
+  const status = articleStatus(res);
   const prev = seen[item.slug];
   const record = {
     slug: item.slug, url: item.url, feed: item.feed, rssTitle: item.title,

@@ -1,0 +1,108 @@
+// Unit tests for the pure parts of the pipeline. Run: node --test test/*.test.mjs
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, existsSync, readdirSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { articleStatus, ftSlug, readJsonl } from '../ft_lib.mjs';
+import { articleToMarkdown, pubDateDir, rebuildIndex } from '../md.mjs';
+import { buildSlice, fnv1a, mergeShardStates } from '../scripts/backfill_lib.mjs';
+
+const U = (n) => `https://www.ft.com/content/${String(n).padStart(8, '0')}-0000-4000-8000-000000000000`;
+
+test('articleStatus: only a full, unbarriered, untruncated article is ok', () => {
+  const art = (o) => ({ ok: true, article: { paragraphCount: 5, barrier: null, truncated: false, ...o } });
+  assert.equal(articleStatus(art({})), 'ok');
+  assert.equal(articleStatus(art({ truncated: true })), 'failed');
+  assert.equal(articleStatus(art({ paragraphCount: 0 })), 'failed');
+  assert.equal(articleStatus(art({ barrier: 'register' })), 'barrier');
+  assert.equal(articleStatus(art({ barrier: 'register', paragraphCount: 0 })), 'barrier');
+  assert.equal(articleStatus({ ok: false, error: 'empty-shell' }), 'failed');
+  assert.equal(articleStatus({ ok: true, article: null }), 'failed');
+});
+
+test('ftSlug extracts the content uuid', () => {
+  assert.equal(ftSlug(U(1) + '?x=1'), '00000001-0000-4000-8000-000000000000');
+});
+
+test('readJsonl skips blank and corrupt lines; missing file is empty', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'ft-'));
+  const f = join(dir, 'x.jsonl');
+  writeFileSync(f, '{"a":1}\n\n{"a":2\n{"a":3}\n');
+  assert.deepEqual(readJsonl(f), [{ a: 1 }, { a: 3 }]);
+  assert.deepEqual(readJsonl(join(dir, 'nope.jsonl')), []);
+});
+
+test('fnv1a matches the reference FNV-1a 32-bit values', () => {
+  assert.equal(fnv1a(''), 0x811c9dc5);
+  assert.equal(fnv1a('a'), 0xe40c292c);
+  assert.equal(fnv1a('foobar'), 0xbf9cf968);
+});
+
+test('buildSlice: dedupes articles listed in several sections, filters by date, sorts newest first', () => {
+  const entries = [
+    { section: 'markets', item: { url: U(1), title: 'one', datetime: '2024-01-02' } },
+    { section: 'equities', item: { url: U(1) + '?ref=x', title: 'one', datetime: '2024-01-02' } },
+    { section: 'markets', item: { url: U(2), title: 'two', datetime: '2024-03-01' } },
+    { section: 'markets', item: { url: U(3), title: 'old', datetime: '2020-01-01' } },
+    { section: 'markets', item: { url: U(4), title: 'undated' } },
+  ];
+  const slice = buildSlice(entries, { since: '2021-12-01', shard: 0, of: 1 });
+  assert.deepEqual(slice.map((x) => [x.slug.slice(0, 8), x.section]), [['00000002', 'markets'], ['00000001', 'markets']]);
+  assert.ok(!slice[1].url.includes('?'));
+});
+
+test('buildSlice: shards partition the index exactly once', () => {
+  const entries = Array.from({ length: 200 }, (_, i) => ({ section: 's', item: { url: U(i), datetime: '2024-01-01' } }));
+  const all = [0, 1, 2, 3, 4].flatMap((shard) => buildSlice(entries, { since: '2021-12-01', shard, of: 5 }).map((x) => x.slug));
+  assert.equal(all.length, 200);
+  assert.equal(new Set(all).size, 200);
+});
+
+test('mergeShardStates: newest entry wins regardless of file order; restricted to slice', () => {
+  const stale = { a: { status: 'failed', attempts: 2, at: '2026-12-01T00:00:00Z' }, z: { status: 'ok', at: '2026-12-01' } };
+  const fresh = { a: { status: 'ok', attempts: 2, at: '2026-12-10T00:00:00Z' } };
+  const slugs = new Set(['a']);
+  assert.deepEqual(mergeShardStates([fresh, stale], slugs), { a: fresh.a });
+  assert.deepEqual(mergeShardStates([stale, fresh], slugs), { a: fresh.a });
+});
+
+test('pubDateDir normalizes offsets to the UTC date and falls back to rss/now', () => {
+  assert.equal(pubDateDir({ published: '2024-03-06T00:30:00+01:00' }), '2024-03-05');
+  assert.equal(pubDateDir({}, { pubDate: 'Tue, 15 Dec 2026 10:00:00 GMT' }), '2026-12-15');
+  assert.equal(pubDateDir({}, {}, new Date('2025-01-02T03:00:00Z')), '2025-01-02');
+});
+
+test('articleToMarkdown: safe frontmatter, title, media, body paragraphs', () => {
+  const md = articleToMarkdown({
+    title: 'He said "hi"', url: U(1), published: '2024-01-01T00:00:00Z', barrier: null,
+    jsonld: { wordCount: 900 }, paragraphCount: 2, body: 'First.\n\nSecond.',
+    media: [{ src: 'https://images.ft.com/x.jpg', alt: 'chart', caption: 'Source: FT' }],
+    fetchedAt: '2024-01-01T01:00:00Z',
+  }, { feed: 'markets' });
+  assert.match(md, /^title: "He said \\"hi\\""$/m);
+  assert.match(md, /^barrier: null$/m);
+  assert.match(md, /^feed: "markets"$/m);
+  assert.match(md, /^# He said "hi"$/m);
+  assert.match(md, /!\[chart\]\(https:\/\/images\.ft\.com\/x\.jpg\)\n\*Source: FT\*/);
+  assert.match(md, /First\.\n\nSecond\.\n/);
+});
+
+test('rebuildIndex: month files + README counts, stale month files removed', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'ft-'));
+  for (const [d, f, title] of [['2024-01-05', 'a', 'Alpha [x]'], ['2024-01-07', 'b', 'Beta'], ['2024-02-01', 'c', 'Gamma']]) {
+    mkdirSync(join(dir, d), { recursive: true });
+    writeFileSync(join(dir, d, `${f}.md`), articleToMarkdown({ title }, { feed: 'markets' }));
+  }
+  mkdirSync(join(dir, 'index'));
+  writeFileSync(join(dir, 'index', '2019-01.md'), 'stale');
+  assert.equal(rebuildIndex(dir), 3);
+  assert.deepEqual(readdirSync(join(dir, 'index')).sort(), ['2024-01.md', '2024-02.md']);
+  const jan = readFileSync(join(dir, 'index', '2024-01.md'), 'utf8');
+  assert.match(jan, /^2 articles/m);
+  assert.match(jan, /- \[Alpha x\]\(\.\.\/2024-01-05\/a\.md\) · \*markets\*/);
+  assert.ok(jan.indexOf('## 2024-01-07') < jan.indexOf('## 2024-01-05'), 'days newest first');
+  const readme = readFileSync(join(dir, 'README.md'), 'utf8');
+  assert.match(readme, /3 articles across 2 months/);
+  assert.ok(!existsSync(join(dir, 'index', '2019-01.md')));
+});

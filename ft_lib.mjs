@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // ft_lib.mjs — shared CDP/Brave plumbing for FT scraping. No npm dependencies (Node >= 22).
 import { spawn } from 'node:child_process';
+import { existsSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -71,6 +72,8 @@ export class CDP {
       // Chrome died / socket dropped: fail every in-flight call instead of hanging forever.
       this.ws.onclose = () => {
         this.closed = true;
+        rej(new Error('CDP connection closed before open')); // no-op once open
+
         for (const { reject } of this.pending.values()) reject(new Error('CDP connection closed'));
         this.pending.clear();
       };
@@ -280,3 +283,22 @@ export async function fetchArticleWithRetry(cdp, url, attempts = 3, opts = {}) {
 
 export const ftSlug = (url) =>
   url.match(/content\/([0-9a-f-]{36})/)?.[1] ?? url.replace(/[^a-z0-9]+/gi, '_').slice(-60);
+
+// Outcome of a fetchArticleWithRetry result (callers in poll.mjs / backfill_shard.mjs):
+// 'ok' only for a full article; a content barrier (register/subscribe) is
+// 'barrier'; everything else (fetch errors, empty shells, truncated paywalled
+// teasers) is 'failed'. Only 'ok' ever writes an article file.
+export const articleStatus = (res) =>
+  res.ok && res.article && res.article.paragraphCount > 0 && !res.article.barrier && !res.article.truncated ? 'ok'
+  : res.ok && res.article?.barrier ? 'barrier'
+  : 'failed';
+
+// Parse a .jsonl file, skipping blank and unparseable lines (partial writes,
+// merge damage) instead of dying on them. Missing file -> [].
+export function readJsonl(file) {
+  if (!existsSync(file)) return [];
+  return readFileSync(file, 'utf8').split('\n').flatMap((l) => {
+    if (!l.trim()) return [];
+    try { return [JSON.parse(l)]; } catch { return []; }
+  });
+}
