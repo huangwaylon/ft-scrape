@@ -26,7 +26,8 @@ export async function ensureBrave({ port = 9222, headless = false } = {}) {
   const braveArgs = [
     `--remote-debugging-port=${port}`,
     `--user-data-dir=${PROFILE_DIR}`,
-    `--load-extension=${EXTENSION_DIR}`,
+    // FT_NO_EXTENSION=1 for clean-profile work (index/stream crawling)
+    ...(process.env.FT_NO_EXTENSION === '1' ? [] : [`--load-extension=${EXTENSION_DIR}`]),
     '--no-first-run',
     '--no-default-browser-check',
     '--disable-session-crashed-bubble',

@@ -1,6 +1,7 @@
 .DS_Store
 node_modules/
 out/
+backfill-out/
 # browser profiles (accumulate cookies)
 brave-profile/
 ua-test-profile/

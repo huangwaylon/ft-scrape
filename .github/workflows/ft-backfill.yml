@@ -1,0 +1,112 @@
+# FT backfill: fetch the 5-year archive (index-driven) in parallel shards.
+# Each shard computes its deterministic slice (fnv1a(slug) % of == shard) from
+# the committed index, fetches bodies (Chrome + CDP header spoof under Xvfb),
+# and uploads its markdown + state fragment as an artifact. The merge job
+# collects all shards and makes one corpus commit (no parallel-push races).
+# Resume-safe: re-dispatch rounds until the report says remaining == 0.
+# Logs counts only, never article text (this repo is public).
+name: FT backfill
+
+on:
+  workflow_dispatch:
+    inputs:
+      sections:
+        description: 'Comma-separated sections (must be indexed already)'
+        default: 'alphaville,unhedged,markets,equities'
+      since:
+        description: 'Fetch articles published since this ISO date'
+        default: '2021-12-01'
+      shards:
+        description: 'Number of parallel shards'
+        default: '8'
+      budget_minutes:
+        description: "A shard's fetch budget (job limit 350)"
+        default: '320'
+
+permissions:
+  contents: write # the merge job's corpus commit
+
+concurrency:
+  group: ft-backfill
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      shards: ${{ steps.s.outputs.shards }}
+    steps:
+      - id: s
+        run: |
+          N=${{ inputs.shards || '8' }}
+          echo "shards=$(node -e "console.log(JSON.stringify([...Array(Number('$N')).keys()]))")" >> "$GITHUB_OUTPUT"
+
+  fetch:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
+        with:
+          node-version: 22
+      - name: Fetch shard ${{ matrix.shard }}
+        env:
+          FT_BROWSER_BIN: /usr/bin/google-chrome
+          FT_PROFILE_DIR: /tmp/ft-backfill-profile
+        run: >-
+          xvfb-run -a node scripts/backfill_shard.mjs
+          --shard ${{ matrix.shard }}
+          --of ${{ inputs.shards || '8' }}
+          --sections '${{ inputs.sections || 'alphaville,unhedged,markets,equities' }}'
+          --since '${{ inputs.since || '2021-12-01' }}'
+          --budget-minutes '${{ inputs.budget_minutes || '320' }}'
+      - name: Upload shard result
+        if: always() # state fragment matters even when the fetch was killed
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: shard-${{ matrix.shard }}
+          path: backfill-out/shard-${{ matrix.shard }}/
+          retention-days: 1
+          if-no-files-found: ignore
+
+  merge:
+    needs: fetch
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: shard-*
+          path: /tmp/shards
+      - name: Merge shards and report
+        run: |
+          found=0
+          for d in /tmp/shards/shard-*/; do
+            [ -d "$d" ] || continue
+            found=1
+            cp -r "$d"articles/. articles/ 2>/dev/null || true
+            k=$(basename "$d")
+            [ -f "$d/state.json" ] && cp "$d/state.json" "state/backfill-$k.json"
+            [ -f "$d/summary.json" ] && cat "$d/summary.json"
+          done
+          [ "$found" = 1 ] || echo 'no shard artifacts'
+          node --input-type=module -e "import { rebuildIndex } from './md.mjs'; console.log('index:', rebuildIndex('articles'), 'articles')"
+      - name: Commit the corpus
+        run: |
+          git config user.name 'ft-scrape-bot'
+          git config user.email 'ft-scrape-bot@users.noreply.github.com'
+          git add articles state/
+          git diff --cached --quiet && { echo 'no corpus changes'; exit 0; }
+          git commit -m "backfill: $(date -u +'%Y-%m-%d %H:%MZ')"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done
+          exit 1

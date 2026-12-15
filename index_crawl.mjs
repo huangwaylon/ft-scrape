@@ -9,7 +9,7 @@
 // Safe to re-run: resumes each section from its last completed page.
 import { readFileSync, writeFileSync, appendFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { HERE, CDP, sleep } from './ft_lib.mjs';
+import { HERE, CDP, sleep, ensureBrave } from './ft_lib.mjs';
 import { loadStream } from './stream_probe.mjs';
 
 const args = Object.fromEntries(process.argv.slice(2).reduce((acc, a, i, arr) =>
@@ -26,13 +26,10 @@ const STATE_FILE = join(DIR, 'state.json');
 const state = existsSync(STATE_FILE) ? JSON.parse(readFileSync(STATE_FILE, 'utf8')) : {};
 const saveState = () => writeFileSync(STATE_FILE, JSON.stringify(state, null, 2));
 
-// ensure the clean-profile Brave from stream_probe.mjs is up (importing it doesn't launch)
+// Clean profile, no unlock extension (FT_NO_EXTENSION=1). Locally this launches
+// Brave via FT_BROWSER_BIN default; on CI set FT_BROWSER_BIN=/usr/bin/google-chrome.
 async function wsUrl() {
-  for (let i = 0; i < 3; i++) {
-    try { return (await (await fetch(`http://127.0.0.1:${PORT}/json/version`)).json()).webSocketDebuggerUrl; }
-    catch { await sleep(1000); }
-  }
-  throw new Error(`no Brave on port ${PORT}: run "node stream_probe.mjs https://www.ft.com/equities" once to launch it`);
+  return ensureBrave({ port: PORT });
 }
 
 let cdp = new CDP(await wsUrl());

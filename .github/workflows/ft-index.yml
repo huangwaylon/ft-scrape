@@ -1,0 +1,58 @@
+# FT index crawl: build the article URL index (metadata only, no bodies) by
+# paging FT stream pages in a clean Chrome profile (no unlock extension —
+# stream pages need no unlock). Resumable via index/state.json, committed
+# after every run, so a run that hits the 330-min budget continues next time.
+name: FT index crawl
+
+on:
+  workflow_dispatch:
+    inputs:
+      sections:
+        description: 'Comma-separated stream sections'
+        default: 'alphaville,unhedged,markets,equities'
+      since:
+        description: 'Crawl back to this ISO date'
+        default: '2021-12-01'
+      max_pages:
+        description: 'Page cap per section'
+        default: '600'
+  schedule:
+    # nightly top-up; a no-op once every section is done
+    - cron: '47 3 * * *'
+
+permissions:
+  contents: write # the index commit
+
+concurrency:
+  group: ft-index
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
+        with:
+          node-version: 22
+      - name: Crawl stream pages
+        env:
+          FT_BROWSER_BIN: /usr/bin/google-chrome
+          FT_PROFILE_DIR: /tmp/ft-index-profile
+          FT_NO_EXTENSION: '1'
+        run: >-
+          xvfb-run -a node index_crawl.mjs
+          --sections '${{ inputs.sections || 'alphaville,unhedged,markets,equities' }}'
+          --since '${{ inputs.since || '2021-12-01' }}'
+          --max-pages '${{ inputs.max_pages || '600' }}'
+      - name: Commit the index
+        if: always() # partial progress resumes next run
+        run: |
+          git config user.name 'ft-scrape-bot'
+          git config user.email 'ft-scrape-bot@users.noreply.github.com'
+          git add index/
+          git diff --cached --quiet && { echo 'no index changes'; exit 0; }
+          git commit -m "index: $(date -u +'%Y-%m-%d %H:%MZ')"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done
+          exit 1
