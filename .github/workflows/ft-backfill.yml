@@ -8,6 +8,10 @@
 name: FT backfill
 
 on:
+  schedule:
+    # a round every 6 hours (all inputs fall back to defaults); resume-safe,
+    # so dropped scheduled runs just delay the round
+    - cron: '11 */6 * * *'
   workflow_dispatch:
     inputs:
       sections:
