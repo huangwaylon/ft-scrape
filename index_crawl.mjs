@@ -107,7 +107,7 @@ async function loadPage(section, page) {
     let v = null;
     for (let attempt = 1; attempt <= 5; attempt++) {
       try {
-        v = await withTimeout(loadStream(cdp, url), 120000);
+        v = await withTimeout(loadStream(cdp, url, { freshContext: true }), 120000);
         if (v.items.length > 0) break;
         log(`${section} p${page} attempt ${attempt}: empty ("${v.title}"), retrying`);
       } catch (e) {

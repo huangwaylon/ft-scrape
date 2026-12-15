@@ -186,10 +186,20 @@ export const EXTRACT_JS = `(() => {
   };
 })()`;
 
-export async function fetchArticle(cdp, url, { spoofHeaders = false } = {}) {
-  const { targetId } = await cdp.send('Target.createTarget', { url: 'about:blank' });
-  let s;
+const CHALLENGE_RE = /security verification|just a moment|attention required/i;
+const FETCH_DEADLINE_MS = 75000; // per attempt: challenge + hydration
+const SHELL_GRACE_MS = 10000;    // page ready but no body for this long -> empty shell
+
+export async function fetchArticle(cdp, url, { spoofHeaders = false, freshContext = false } = {}) {
+  // freshContext: a throwaway incognito-style browser context (own cookie
+  // jar) per fetch. Cloudflare lets a clean jar's first navigation straight
+  // through but challenges (~60s) most later ones from the same jar.
+  const browserContextId = freshContext
+    ? (await cdp.send('Target.createBrowserContext', { disposeOnDetach: true })).browserContextId
+    : undefined;
+  let targetId, s;
   try {
+    ({ targetId } = await cdp.send('Target.createTarget', { url: 'about:blank', ...(browserContextId ? { browserContextId } : {}) }));
     s = (await cdp.send('Target.attachToTarget', { targetId, flatten: true })).sessionId;
     await cdp.send('Page.enable', {}, s);
     await cdp.send('Runtime.enable', {}, s);
@@ -201,55 +211,58 @@ export async function fetchArticle(cdp, url, { spoofHeaders = false } = {}) {
         headers: { 'Referer': 'https://twitter.com', 'Cookie': 'FTCookieConsentGDPR=true' },
       }, s);
     }
-    let off = () => {}, loadTimer;
-    const loaded = new Promise((res) => {
-      off = cdp.on((msg) => {
-        if (msg.method === 'Page.loadEventFired' && msg.sessionId === s) res();
-      });
-      loadTimer = setTimeout(res, 45000); // don't hang forever
-    });
-    try {
-      const nav = await cdp.send('Page.navigate', { url }, s);
-      if (nav?.errorText) throw new Error(`navigation failed: ${nav.errorText}`);
-      await loaded;
-    } finally { off(); clearTimeout(loadTimer); }
+    const t0 = Date.now();
+    const nav = await cdp.send('Page.navigate', { url }, s);
+    if (nav?.errorText) throw new Error(`navigation failed: ${nav.errorText}`);
 
-    // Wait for the security-verification challenge to clear (it auto-submits and reloads).
-    let info = null;
-    for (let i = 0; i < 24; i++) {
-      await sleep(2500);
-      const r = await cdp.send('Runtime.evaluate', {
-        expression: 'document.title + "\\u0000" + location.href',
+    // One 1s polling loop, no wait for the load event (ads/trackers delay it
+    // by tens of seconds and the article doesn't need it):
+    //  - challenge title -> keep waiting (the CF challenge auto-submits and
+    //    swaps the article into the same document)
+    //  - body paragraphs or a content barrier -> done
+    //  - page ready but still empty after SHELL_GRACE_MS -> give up this attempt.
+    //    On CI the first navigation to an article is usually an empty shell
+    //    that never hydrates (measured: 0 paragraphs for the full 40s the old
+    //    loop waited) while the retry hydrates within seconds, so waiting
+    //    longer only burns time.
+    const timing = { challengeMs: null, readyMs: null, hydratedMs: null };
+    let article = null, readyAt = null, challengeSeen = false;
+    while (Date.now() - t0 < FETCH_DEADLINE_MS) {
+      await sleep(1000);
+      const p = await cdp.send('Runtime.evaluate', {
+        expression: 'document.title + "\\u0000" + document.readyState',
         returnByValue: true,
       }, s);
-      const [title, href] = String(r.result.value ?? '').split('\u0000');
-      if (title && !/security verification|just a moment|attention required/i.test(title)) {
-        info = { title, href };
-        break;
+      const [title, ready] = String(p.result.value ?? '').split('\u0000');
+      if (!title || CHALLENGE_RE.test(title)) { if (title) challengeSeen = true; continue; }
+      if (ready === 'loading') continue;
+      if (readyAt === null) {
+        readyAt = Date.now();
+        timing.readyMs = readyAt - t0;
+        if (challengeSeen) timing.challengeMs = timing.readyMs;
       }
-    }
-    // Poll extraction until the article body hydrates (the challenge swaps the
-    // article into the same document; a fixed sleep loses races on slow
-    // machines/datacenter IPs). Stop early on a detected barrier.
-    // Once the body exists, scroll the page so lazy-loaded figures resolve.
-    let article = null;
-    let scrolled = false;
-    for (let i = 0; i < 16; i++) {
-      await sleep(2500);
       const r = await cdp.send('Runtime.evaluate', { expression: EXTRACT_JS, returnByValue: true }, s);
       article = r.result.value;
-      if (article && (article.paragraphCount > 0 || article.barrier)) {
-        if (scrolled) break;
-        scrolled = true;
-        await cdp.send('Runtime.evaluate', {
-          expression: 'window.scrollTo(0, document.body.scrollHeight); new Promise((res) => setTimeout(res, 2000)).then(() => window.scrollTo(0, 0))',
-          awaitPromise: true,
-        }, s).catch(() => {});
-      }
+      if (article && (article.paragraphCount > 0 || article.barrier)) { timing.hydratedMs = Date.now() - t0; break; }
+      if (Date.now() - readyAt > SHELL_GRACE_MS) break; // empty shell: retry instead
     }
-    return { ok: true, challengeCleared: !!info, article };
+    if (!article) {
+      // challenge never cleared within the deadline: report what the page is
+      article = (await cdp.send('Runtime.evaluate', { expression: EXTRACT_JS, returnByValue: true }, s)).result.value;
+    } else if (article.paragraphCount > 0) {
+      // scroll so lazy-loaded figures resolve, then re-extract for their URLs
+      await cdp.send('Runtime.evaluate', {
+        expression: 'window.scrollTo(0, document.body.scrollHeight); new Promise((res) => setTimeout(res, 1500)).then(() => window.scrollTo(0, 0))',
+        awaitPromise: true,
+      }, s).catch(() => {});
+      const r = await cdp.send('Runtime.evaluate', { expression: EXTRACT_JS, returnByValue: true }, s);
+      if (r.result.value?.paragraphCount >= article.paragraphCount) article = r.result.value;
+    }
+    timing.totalMs = Date.now() - t0;
+    return { ok: true, challengeCleared: readyAt !== null, article, timing };
   } finally {
-    await cdp.send('Target.closeTarget', { targetId }).catch(() => {});
+    if (targetId) await cdp.send('Target.closeTarget', { targetId }).catch(() => {});
+    if (browserContextId) await cdp.send('Target.disposeBrowserContext', { browserContextId }).catch(() => {});
   }
 }
 
@@ -258,6 +271,11 @@ export async function fetchArticle(cdp, url, { spoofHeaders = false } = {}) {
 //  - 'challenge-stuck' is transient: retried like a failure, never surfaced as a barrier
 //  - opts.reconnect() (optional) is awaited after a CDP/socket error and must return a fresh open CDP
 //  - result.cdp is the CDP to keep using (it changes after a reconnect)
+const fmtTiming = (t) => !t ? '?' : `${(t.totalMs / 1000).toFixed(1)}s`
+  + ` (ready ${t.readyMs === null ? '-' : (t.readyMs / 1000).toFixed(1) + 's'}`
+  + `${t.challengeMs !== null ? ', after challenge' : ''}`
+  + `, body ${t.hydratedMs === null ? '-' : (t.hydratedMs / 1000).toFixed(1) + 's'})`;
+
 export async function fetchArticleWithRetry(cdp, url, attempts = 3, opts = {}) {
   let last = 'unknown';
   for (let attempt = 1; attempt <= attempts; attempt++) {
@@ -267,8 +285,11 @@ export async function fetchArticleWithRetry(cdp, url, attempts = 3, opts = {}) {
       if (!a) last = 'no-article';
       else if (a.barrier === 'challenge-stuck') last = 'challenge-stuck';
       else if (a.paragraphCount === 0 && !a.barrier) last = 'empty-shell';
-      else return { ...res, cdp };
-      console.error(`[ft_lib] attempt ${attempt}/${attempts} ${last} for ${url}`);
+      else {
+        console.error(`[ft_lib] attempt ${attempt}/${attempts} ok in ${fmtTiming(res.timing)}`);
+        return { ...res, cdp };
+      }
+      console.error(`[ft_lib] attempt ${attempt}/${attempts} ${last} for ${url} (${fmtTiming(res.timing)})`);
     } catch (e) {
       last = String(e.message || e);
       console.error(`[ft_lib] attempt ${attempt}/${attempts} failed for ${url}: ${last}`);

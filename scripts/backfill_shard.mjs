@@ -6,7 +6,7 @@
 // needed; every runner computes the same split from the committed index.
 //
 // Usage:
-//   node scripts/backfill_shard.mjs --shard 0 --of 8 \
+//   node scripts/backfill_shard.mjs --shard 0 --of 16 \
 //       [--sections alphaville,unhedged,markets,equities] [--since 2021-12-01] \
 //       [--budget-minutes 320] [--staging dir]
 //
@@ -119,7 +119,7 @@ try {
     await cdp.open();
     for (const it of todo) {
       if (Date.now() - startedAt > BUDGET_MS) { console.log(`[shard ${SHARD}] budget exhausted`); break; }
-      const res = await fetchArticleWithRetry(cdp, it.url, 3, { spoofHeaders: true, reconnect });
+      const res = await fetchArticleWithRetry(cdp, it.url, 3, { spoofHeaders: true, freshContext: true, reconnect });
       if (res.cdp) cdp = res.cdp; // reconnect swaps in a fresh connection
       let status = articleStatus(res);
       // 'barrier'/'failed' are retryable: count attempts across runs; at 5 the

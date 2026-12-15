@@ -4,12 +4,13 @@
 // Usage:
 //   node poll.mjs [--feeds home,world,companies,technology,markets,opinion,lex]
 //                 [--max N] [--out dir] [--state file] [--port 9222] [--headless] [--dry-run]
-//                 [--format json|md] [--spoof]
+//                 [--format json|md] [--spoof] [--budget-minutes N]
 //
 // State file tracks seen article UUIDs so only new articles are fetched.
 // Output layout: <out>/<YYYY-MM-DD>/<uuid>.{json,md}  (+ <out>/latest.log summary lines,
 // + <out>/README.md index when --format md)
-// --spoof uses the CDP header override (Chrome/CI); default is the extension path (Brave).
+// --spoof uses the CDP header override in a throwaway browser context per article
+// (Chrome/CI); default is the extension path (Brave; extensions do not run in fresh contexts).
 
 import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, writeFileSync, appendFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -30,6 +31,7 @@ let headless = false;
 let dryRun = false;
 let format = 'json';
 let spoof = false;
+let budgetMs = Infinity; // stop starting new fetches after this long
 for (let i = 0; i < args.length; i++) {
   if (args[i] === '--feeds') feeds = args[++i].split(',').map((s) => s.trim()).filter(Boolean);
   else if (args[i] === '--max') max = Number(args[++i]);
@@ -40,6 +42,7 @@ for (let i = 0; i < args.length; i++) {
   else if (args[i] === '--dry-run') dryRun = true;
   else if (args[i] === '--format') format = args[++i];
   else if (args[i] === '--spoof') spoof = true;
+  else if (args[i] === '--budget-minutes') budgetMs = Number(args[++i]) * 60_000;
 }
 mkdirSync(outDir, { recursive: true });
 mkdirSync(join(stateFile, '..'), { recursive: true });
@@ -144,7 +147,8 @@ if (newItems.length > 0) {
 }
 
 for (const item of newItems) {
-  const res = await fetchArticleWithRetry(cdp, item.url, 3, { spoofHeaders: spoof, reconnect });
+  if (Date.now() - startedAt > budgetMs) { console.error('[poll] budget exhausted, rest next run'); break; }
+  const res = await fetchArticleWithRetry(cdp, item.url, 3, { spoofHeaders: spoof, freshContext: spoof, reconnect });
   if (res.cdp) cdp = res.cdp; // reconnect swaps in a fresh connection
   const status = articleStatus(res);
   const prev = seen[item.slug];

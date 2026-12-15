@@ -39,10 +39,16 @@ export const LIST_JS = `(() => {
     bodyStart: document.body.innerText.slice(0, 300) };
 })()`;
 
-export async function loadStream(cdp, url) {
-  const { targetId } = await cdp.send('Target.createTarget', { url: 'about:blank' });
-  const { sessionId: s } = await cdp.send('Target.attachToTarget', { targetId, flatten: true });
+// freshContext: throwaway browser context (own cookie jar) per page — a clean
+// jar's first navigation skips the Cloudflare challenge most later ones get.
+export async function loadStream(cdp, url, { freshContext = false } = {}) {
+  const browserContextId = freshContext
+    ? (await cdp.send('Target.createBrowserContext', { disposeOnDetach: true })).browserContextId
+    : undefined;
+  let targetId;
   try {
+    ({ targetId } = await cdp.send('Target.createTarget', { url: 'about:blank', ...(browserContextId ? { browserContextId } : {}) }));
+    const { sessionId: s } = await cdp.send('Target.attachToTarget', { targetId, flatten: true });
     await cdp.send('Page.enable', {}, s);
     await cdp.send('Page.navigate', { url }, s);
     // Wait out the CF challenge, then poll until teasers render (up to ~90s).
@@ -56,7 +62,10 @@ export async function loadStream(cdp, url) {
       if (v?.items?.length) break;
     }
     return v ?? { title: '', n: 0, items: [], next: null, bodyStart: '' };
-  } finally { await cdp.send('Target.closeTarget', { targetId }).catch(() => {}); }
+  } finally {
+    if (targetId) await cdp.send('Target.closeTarget', { targetId }).catch(() => {});
+    if (browserContextId) await cdp.send('Target.disposeBrowserContext', { browserContextId }).catch(() => {});
+  }
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {

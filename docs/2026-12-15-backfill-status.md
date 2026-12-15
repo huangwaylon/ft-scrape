@@ -70,3 +70,23 @@ Status check found nothing had progressed since the 05:07 smoke round.
 Index at the time (with holes): alphaville 2,726 (→2022-08), equities 3,650
 (→2022-02), markets 2,970 (→2026-02, likely a ~200-page pagination cap — may
 need date-sliced search for older markets articles), unhedged 1,075 (→2021-10).
+
+## 2026-12-15 update: ~15x faster per article (fresh browser contexts)
+
+Measured (CI logs + local headless Chrome with the Twitterbot header spoof):
+
+- Old path, one shared cookie jar: Cloudflare challenges most navigations
+  (~50-60 s, fixed), the post-challenge document is an empty shell that never
+  hydrates, and the immediate retry passes in ~4 s. CI: ~100 s wasted attempt 1
+  + ~14 s attempt 2 per article (~115 s total; ~75 s/article earlier estimate).
+- Only one navigation passes after each challenge. Parallel tabs in one browser
+  fight over it (4 tabs: 4/8 articles failed all attempts).
+- A clean cookie jar's first navigation is never challenged. So every fetch now
+  runs in a throwaway `Target.createBrowserContext` (`freshContext: true`):
+  7/7 sequential articles first-try OK in 4-6 s each, full text, not truncated.
+- Also: 1 s polling with no wait for the load event; an empty shell gives up
+  after 10 s instead of 40 s.
+
+Defaults now: backfill 16 shards (20 concurrent jobs on the free plan; poll +
+index use 2), poll `--max 50 --budget-minutes 40`. Index crawl pages also use
+fresh contexts (aimed at the ~40% empty/challenged pages seen on CI).

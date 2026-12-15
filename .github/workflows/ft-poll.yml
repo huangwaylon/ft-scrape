@@ -24,7 +24,7 @@ concurrency:
 jobs:
   poll:
     runs-on: ubuntu-latest
-    # poll (a 20-article backlog ~25 min, steady state a few min) + the sleep
+    # poll (a 50-article backlog ~25 min at ~30s/article, steady state a few min) + the sleep
     # until the next hour's dispatch
     timeout-minutes: 100
     steps:
@@ -36,7 +36,7 @@ jobs:
         env:
           FT_BROWSER_BIN: /usr/bin/google-chrome
           FT_PROFILE_DIR: /tmp/ft-poll-profile
-        run: xvfb-run -a node poll.mjs --format md --spoof --max 20
+        run: xvfb-run -a node poll.mjs --format md --spoof --max 50 --budget-minutes 40
       - name: Commit the corpus
         if: always() # partial progress (files + incremental seen.json) still lands
         run: |
