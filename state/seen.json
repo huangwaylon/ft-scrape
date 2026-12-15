@@ -378,7 +378,7 @@
     "title": "Masa Son’s AI stress test",
     "ok": false,
     "barrier": null,
-    "attempts": 3
+    "attempts": 4
   },
   "63b71a67-05fb-4e45-a589-b53c3253a746": {
     "firstSeen": "2026-12-15T13:56:37.394Z",
@@ -426,7 +426,7 @@
     "title": "Hargreaves Lansdown delays plans for new ‘Platinum’ service after hack",
     "ok": false,
     "barrier": null,
-    "attempts": 4
+    "attempts": 5
   },
   "8bc3759a-70f8-4ce7-8bcd-cda83a6b3dc9": {
     "firstSeen": "2026-12-15T13:56:37.394Z",
@@ -506,7 +506,7 @@
     "title": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco",
     "ok": false,
     "barrier": null,
-    "attempts": 4
+    "attempts": 5
   },
   "0dfa0c53-0383-49e6-823b-84b350960e45": {
     "firstSeen": "2026-12-15T17:56:41.473Z",
@@ -530,7 +530,7 @@
     "title": "Trump’s Triumphal Arch is a matter of life or death, administration says",
     "ok": false,
     "barrier": null,
-    "attempts": 2
+    "attempts": 3
   },
   "74e50af6-c43e-48f6-be0c-379688fde6ea": {
     "firstSeen": "2026-12-15T20:05:33.629Z",
@@ -538,7 +538,7 @@
     "title": "Giorgia Meloni’s government dilutes unpopular ‘exit tax’",
     "ok": false,
     "barrier": null,
-    "attempts": 2
+    "attempts": 3
   },
   "89d4acd9-e09f-41d9-8bc7-6ae5b8d41123": {
     "firstSeen": "2026-12-15T20:05:33.629Z",
@@ -546,7 +546,7 @@
     "title": "Argentine ‘WWIII refuge’ owners buy one of country’s largest estates",
     "ok": false,
     "barrier": null,
-    "attempts": 2
+    "attempts": 3
   },
   "46fd1786-fe39-4d01-a3e2-d5081d69dc32": {
     "firstSeen": "2026-12-15T20:05:33.629Z",
@@ -554,15 +554,15 @@
     "title": "How Africa could grow faster",
     "ok": false,
     "barrier": null,
-    "attempts": 2
+    "attempts": 3
   },
   "cbe4e120-977d-48a1-b307-1ff53b30118a": {
     "firstSeen": "2026-12-15T20:05:33.629Z",
-    "feed": "world",
+    "feed": "home",
     "title": "If the AI boom is going to unravel, now would be a good time",
     "ok": false,
     "barrier": null,
-    "attempts": 2
+    "attempts": 3
   },
   "f9a3b43d-1c54-4f65-985f-c29d946cca8e": {
     "firstSeen": "2026-12-15T21:05:37.025Z",
@@ -578,7 +578,7 @@
     "title": "Nigeria conducting ‘witch-hunt’ against ex-petroleum minister, UK court told",
     "ok": false,
     "barrier": null,
-    "attempts": 1
+    "attempts": 2
   },
   "e55a7887-0280-4ea6-bdd3-0df68a28480b": {
     "firstSeen": "2026-12-15T21:05:37.025Z",
@@ -594,12 +594,36 @@
     "title": "Has Japan missed a chance to create a chip industry champion?",
     "ok": false,
     "barrier": null,
-    "attempts": 1
+    "attempts": 2
   },
   "36fb060d-0837-4387-87a8-8ddd108de413": {
     "firstSeen": "2026-12-15T21:05:37.025Z",
     "feed": "technology",
     "title": "AJ Bell hit by cyber attack",
+    "ok": false,
+    "barrier": null,
+    "attempts": 2
+  },
+  "70246e0d-d604-4bed-be41-e77c4bc28509": {
+    "firstSeen": "2026-12-15T22:13:51.904Z",
+    "feed": "home",
+    "title": "UN readies caretaker secretary-general after election deadlock",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "1501859f-84c3-4fab-89f7-c89cb2a98079": {
+    "firstSeen": "2026-12-15T22:13:51.904Z",
+    "feed": "world",
+    "title": "FirstFT: Trump and Xi cap G20 with fourth meeting of 2026",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "d4057925-6f9e-44a5-9596-9017963f7dd1": {
+    "firstSeen": "2026-12-15T22:13:51.904Z",
+    "feed": "companies",
+    "title": "We wish you a miserable Christmas",
     "ok": false,
     "barrier": null,
     "attempts": 1
