@@ -234,7 +234,7 @@
     "title": "India’s top court asks government for Air India crash report",
     "ok": false,
     "barrier": null,
-    "attempts": 2
+    "attempts": 3
   },
   "86456843-6a53-4517-b295-d653ebf0b906": {
     "firstSeen": "2026-12-15T13:04:45.856Z",
@@ -250,7 +250,7 @@
     "title": "US probes food and agricultural producers over surging prices",
     "ok": false,
     "barrier": null,
-    "attempts": 2
+    "attempts": 3
   },
   "19ee0877-5519-4e18-8754-fd62da70e088": {
     "firstSeen": "2026-12-15T13:04:45.856Z",
@@ -322,7 +322,7 @@
     "title": "South Korea takes on ChatGPT with its own free AI service",
     "ok": false,
     "barrier": null,
-    "attempts": 2
+    "attempts": 3
   },
   "4528dfb5-4061-4600-88ee-2ae4cc3f2235": {
     "firstSeen": "2026-12-15T13:04:45.856Z",
@@ -354,7 +354,7 @@
     "title": "Trump to meet Xi at G20 in Miami",
     "ok": false,
     "barrier": null,
-    "attempts": 1
+    "attempts": 2
   },
   "37fa2e9c-9074-439f-bc87-785448890f1d": {
     "firstSeen": "2026-12-15T13:56:37.394Z",
@@ -362,7 +362,7 @@
     "title": "BP pledges to cut costs and borrowing in strategy overhaul",
     "ok": false,
     "barrier": null,
-    "attempts": 1
+    "attempts": 2
   },
   "6bdd1028-e80d-47cd-80bb-2c6d2d996441": {
     "firstSeen": "2026-12-15T13:56:37.394Z",
@@ -394,7 +394,7 @@
     "title": "Armani nears stake sale deal valuing group at up to €5.5bn",
     "ok": false,
     "barrier": null,
-    "attempts": 1
+    "attempts": 2
   },
   "14e73304-ea6a-46d6-b638-52a7d205f52f": {
     "firstSeen": "2026-12-15T13:56:37.394Z",
@@ -402,7 +402,7 @@
     "title": "Europe’s power solidarity put to the test",
     "ok": false,
     "barrier": null,
-    "attempts": 1
+    "attempts": 2
   },
   "8e13df01-23dc-4d41-8c51-4fbf6e4e135f": {
     "firstSeen": "2026-12-15T13:56:37.394Z",
@@ -410,7 +410,7 @@
     "title": "PwC International hits roadblock in bid to escape $8.4bn Evergrande claim",
     "ok": false,
     "barrier": null,
-    "attempts": 1
+    "attempts": 2
   },
   "bee788d5-43d1-455b-bb65-fca571c01a8f": {
     "firstSeen": "2026-12-15T13:56:37.394Z",
@@ -418,7 +418,7 @@
     "title": "AstraZeneca to buy biotech Rhythm for $11.2bn",
     "ok": false,
     "barrier": null,
-    "attempts": 1
+    "attempts": 2
   },
   "87e9d3b1-e293-48aa-bb46-1cba41f74101": {
     "firstSeen": "2026-12-15T13:56:37.394Z",
@@ -432,6 +432,46 @@
     "firstSeen": "2026-12-15T13:56:37.394Z",
     "feed": "companies",
     "title": "Sensodyne maker Haleon needs a minty-fresh new approach",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "9de985f7-928a-463c-b9b4-49e2168f38da": {
+    "firstSeen": "2026-12-15T14:58:21.962Z",
+    "feed": "world",
+    "title": "UK government scraps low-emissions hydrogen target",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "b72c579c-a827-40da-ba04-028646159bb4": {
+    "firstSeen": "2026-12-15T14:58:21.962Z",
+    "feed": "world",
+    "title": "Putin steals Trump’s thunder in Miami",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "b3f71542-b225-49a4-9b1a-b551458f5f6e": {
+    "firstSeen": "2026-12-15T14:58:21.962Z",
+    "feed": "world",
+    "title": "Thames Water falls behind on critical infrastructure upgrades",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "c72d8afa-3b3f-46ad-a738-8876381d3fcf": {
+    "firstSeen": "2026-12-15T14:58:21.962Z",
+    "feed": "world",
+    "title": "Punting on a Santa rally?",
+    "ok": false,
+    "barrier": null,
+    "attempts": 1
+  },
+  "b6ecc1ef-71db-4ef8-8a90-401f9779d58a": {
+    "firstSeen": "2026-12-15T14:58:21.962Z",
+    "feed": "world",
+    "title": "UK state pension may be too low due to pay data errors",
     "ok": false,
     "barrier": null,
     "attempts": 1
