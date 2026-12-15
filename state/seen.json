@@ -402,7 +402,7 @@
     "title": "Europe’s power solidarity put to the test",
     "ok": false,
     "barrier": null,
-    "attempts": 4
+    "attempts": 5
   },
   "8e13df01-23dc-4d41-8c51-4fbf6e4e135f": {
     "firstSeen": "2026-12-15T13:56:37.394Z",
@@ -410,7 +410,7 @@
     "title": "PwC International hits roadblock in bid to escape $8.4bn Evergrande claim",
     "ok": false,
     "barrier": null,
-    "attempts": 3
+    "attempts": 4
   },
   "bee788d5-43d1-455b-bb65-fca571c01a8f": {
     "firstSeen": "2026-12-15T13:56:37.394Z",
@@ -418,7 +418,7 @@
     "title": "AstraZeneca to buy biotech Rhythm for $11.2bn",
     "ok": false,
     "barrier": null,
-    "attempts": 3
+    "attempts": 4
   },
   "87e9d3b1-e293-48aa-bb46-1cba41f74101": {
     "firstSeen": "2026-12-15T13:56:37.394Z",
@@ -426,7 +426,7 @@
     "title": "Hargreaves Lansdown delays plans for new ‘Platinum’ service after hack",
     "ok": false,
     "barrier": null,
-    "attempts": 1
+    "attempts": 2
   },
   "8bc3759a-70f8-4ce7-8bcd-cda83a6b3dc9": {
     "firstSeen": "2026-12-15T13:56:37.394Z",
@@ -434,7 +434,7 @@
     "title": "Sensodyne maker Haleon needs a minty-fresh new approach",
     "ok": false,
     "barrier": null,
-    "attempts": 1
+    "attempts": 2
   },
   "9de985f7-928a-463c-b9b4-49e2168f38da": {
     "firstSeen": "2026-12-15T14:58:21.962Z",
@@ -442,13 +442,13 @@
     "title": "UK government scraps low-emissions hydrogen target",
     "ok": false,
     "barrier": null,
-    "attempts": 4
+    "attempts": 5
   },
   "b72c579c-a827-40da-ba04-028646159bb4": {
     "firstSeen": "2026-12-15T14:58:21.962Z",
     "feed": "world",
     "title": "Putin steals Trump’s thunder in Miami",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 4
   },
@@ -458,7 +458,7 @@
     "title": "Thames Water falls behind on critical infrastructure upgrades",
     "ok": false,
     "barrier": null,
-    "attempts": 4
+    "attempts": 5
   },
   "c72d8afa-3b3f-46ad-a738-8876381d3fcf": {
     "firstSeen": "2026-12-15T14:58:21.962Z",
@@ -466,7 +466,7 @@
     "title": "Punting on a Santa rally?",
     "ok": false,
     "barrier": null,
-    "attempts": 4
+    "attempts": 5
   },
   "b6ecc1ef-71db-4ef8-8a90-401f9779d58a": {
     "firstSeen": "2026-12-15T14:58:21.962Z",
@@ -474,7 +474,7 @@
     "title": "UK state pension may be too low due to pay data errors",
     "ok": false,
     "barrier": null,
-    "attempts": 4
+    "attempts": 5
   },
   "f704b453-3781-4075-9f4a-dc639f801972": {
     "firstSeen": "2026-12-15T16:56:11.219Z",
@@ -482,7 +482,7 @@
     "title": "Trump-Xi bonhomie conceals deep US-China tensions",
     "ok": false,
     "barrier": null,
-    "attempts": 2
+    "attempts": 3
   },
   "ff6fa6e4-b69a-413f-be3f-40e61c688275": {
     "firstSeen": "2026-12-15T16:56:11.219Z",
@@ -490,15 +490,15 @@
     "title": "Italian judge censured for using AI to help write rulings",
     "ok": false,
     "barrier": null,
-    "attempts": 2
+    "attempts": 3
   },
   "0310604e-8473-45c9-a5a6-9ad4ee3adf57": {
     "firstSeen": "2026-12-15T16:56:11.219Z",
-    "feed": "companies",
+    "feed": "home",
     "title": "Nvidia’s weak governance should act as a warning",
     "ok": false,
     "barrier": null,
-    "attempts": 2
+    "attempts": 3
   },
   "07757606-68df-40fc-9aae-0c331deec4f7": {
     "firstSeen": "2026-12-15T17:56:41.473Z",
@@ -506,13 +506,13 @@
     "title": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco",
     "ok": false,
     "barrier": null,
-    "attempts": 1
+    "attempts": 2
   },
   "0dfa0c53-0383-49e6-823b-84b350960e45": {
     "firstSeen": "2026-12-15T17:56:41.473Z",
     "feed": "world",
     "title": "Mercuria loses court claim against ‘Dow Jones of shipping’ over Hormuz losses",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 1
   }
