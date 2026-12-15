@@ -1,0 +1,12 @@
+{
+  "unhedged": {
+    "lastPage": 31,
+    "done": true,
+    "since": "2024-01-01"
+  },
+  "equities": {
+    "lastPage": 27,
+    "done": false,
+    "since": "2024-01-01"
+  }
+}

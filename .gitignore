@@ -1,0 +1,16 @@
+.DS_Store
+node_modules/
+out/
+# browser profiles (accumulate cookies)
+brave-profile/
+ua-test-profile/
+index-profile/
+# cloudflare oauth/config backup dir
+.wrangler-home/
+# local state and collected corpus (copyrighted full text stays local)
+state/
+articles/
+.env
+
+# wrangler local cache
+.wrangler/

@@ -1,0 +1,28 @@
+# FT egress test: can a GitHub runner fetch FT article bodies?
+# Stage A: plain fetch with the Twitterbot header set (the Cloudflare Worker
+# got the managed challenge from CF egress; GH runners are fresh Azure IPs).
+# Stage B: the local pipeline verbatim — real Chrome + extension-ft-login over
+# CDP under Xvfb. Logs counts and HTTP codes only, never article content.
+name: FT egress test
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
+        with:
+          node-version: 22
+      - name: Egress test (Chrome + extension under Xvfb)
+        env:
+          FT_BROWSER_BIN: /usr/bin/google-chrome
+          FT_PROFILE_DIR: /tmp/ft-gh-profile
+        run: xvfb-run -a node test/gh_egress_test.mjs
