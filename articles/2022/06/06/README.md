@@ -1,6 +1,6 @@
 # 2022-06-06
 
-111 articles · [June 2022](../README.md)
+122 articles · [June 2022](../README.md)
 
 - [Letter: Disruption — the world’s looming existential threat](6e5c867d-1b66-40ff-a4ce-db57be950e16.md) · *martin-wolf*
 - [South Korean steelmaker warns green push will benefit China and India](714208c6-32f4-4973-a398-6a730d54d59e.md) · *markets*
@@ -12,8 +12,10 @@
 - [The great Tokyo exodus](17cdcb73-bbf0-45f9-984c-fdeba3b1d45c.md) · *ft*
 - [UK sales of low-alcohol and no-alcohol beers almost double in 5 years](e7ff0844-06f3-4b6a-89d8-ea2f2a329cff.md) · *ft*
 - [More air travel chaos looms and UK rail passengers face prospect of disruption](9d9eb622-fcf6-4933-95b2-464c06ff3906.md) · *ft*
+- [US investors rebel against high executive pay](a7674cca-1cfb-419f-af5f-b05bbb5b2644.md) · *markets*
 - [How to be a good middle manager](fbbe93d7-12e6-4e27-abc7-7b19e5ac9f15.md) · *ft*
 - [Caw blimey! Behind the wheel of a legendary Gullwing](f8ecf1fc-f93f-4992-aba0-9ec025607309.md) · *ft*
+- [Letter: Inflation, oil price and why US must return to JCPOA](eeb1cc9d-293f-4711-a9f7-c8fa85492b11.md) · *ft*
 - [Letter: The four steps that clear a political path to EU banking union](3bf203f8-37bb-4e08-8198-aab0d7d31c4d.md) · *ft*
 - [Slow Burn review — podcast exploring flashpoints in history turns to abortion](18942132-72fc-4464-89b4-b6c79b6fad1a.md) · *ft*
 - [How ESG investing came to a reckoning](5ec1dfcf-eea3-42af-aea2-19d739ef8a55.md) · *markets*
@@ -25,9 +27,12 @@
 - [LNG revolution: Germany’s plan to wean itself off Russian gas takes shape](6c6352c3-cb60-48e5-aa5e-7cf02328f544.md) · *markets*
 - [Passive fund ownership of US stocks overtakes active for first time](27b5e047-5080-4ebb-b02a-0bf4a3b9bc08.md) · *markets* (equities)
 - [ECB to firm up plans to ward off bond market stress](e14d4cba-10a4-49f5-a4f2-dd14b65f5dd2.md) · *markets*
+- [The war on ‘woke’ capitalism](f4b5aced-388d-4442-bf0c-3c1a30c29289.md) · *ft*
 - [We Own This City — The Wire creator David Simon puts Baltimore cops in the dock](0c2424ff-33fb-4297-9073-72a176108166.md) · *ft*
 - [The war on ‘woke’ capitalism](e952d6bf-d00e-433c-baf3-2673f925a229.md) · *ft*
 - [Jobs data and the soft landing](6aacff56-678f-45ac-8abb-78cde2f13f68.md) · *unhedged* (markets)
+- [Why rushing to document war crimes in Ukraine poses problems](2b9d6787-0a2b-4ec9-af16-1b9d4a04a699.md) · *technology*
+- [LME hit by $450mn lawsuit from Elliott Management over nickel market chaos](f032093b-dc47-403e-9c9d-f2a3615dd6bf.md) · *markets*
 - [Boris Johnson faces vote of no confidence in his leadership](c7dcd52f-9c8d-40e5-badd-7aceb3043565.md) · *ft*
 - [Further reading](55ac6f67-4f0e-424d-8d92-ca07101ced72.md) · *alphaville*
 - [Global stocks rise as Beijing eases Covid restrictions](67fe20fc-b951-46ed-b655-9cf8d5988aa6.md) · *markets* (equities)
@@ -54,7 +59,9 @@
 - [The Siege of Loyalty House by Jessie Childs — a most uncivil war](f534da7d-30a2-417b-be68-7f4ca3e8b77d.md) · *ft*
 - [Bias in public debt forecasts spells danger](b7383fea-435d-46ad-ae91-b041068f2347.md) · *ft*
 - [J Sainsbury/wages: business case for higher wages weaker than moral one](43b02300-d2dc-4c7e-b2ce-9b284369fed7.md) · *lex*
+- [DP World/CDPQ: value of Dubai deal is beyond dubiety](b6c0072c-52d0-4f4f-8807-c8fc9d013680.md) · *lex*
 - [China allows tech trio to resume business after cyber probe](25d515df-da4a-4613-ba54-8784804641c5.md) · *technology*
+- [Countryside/In-Cap: friendly capitalism goes hostile in pursuit of housebuilder](dac66f47-1ba9-4c0c-a80c-83c05bff06fc.md) · *lex*
 - [Thousands of university students face disruption as staff strikes continue](8fe696d5-2498-4efa-a7d3-7925bf2459d1.md) · *ft*
 - [US gives solar projects reprieve by suspending SE Asian import tariffs](b7ec1ce6-42f4-4bd9-841a-02c175d2b4b0.md) · *ft*
 - [Thousands of UK holidaymakers stranded as disruption grows](633965b4-4c08-4c74-bb3f-130fa6986080.md) · *ft*
@@ -89,9 +96,11 @@
 - [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](4132bde3-3a0a-4b50-95b5-3c82e46dc1f6.md) · *ft*
 - [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](4a3bd3a4-83a1-47f4-af7e-d03c4b5732f7.md) · *ft*
 - [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](4a9010fe-ac58-41bd-9cdd-6ee7a1e842e1.md) · *ft*
+- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](4ff0104b-741e-4b35-8a47-f95e6247e076.md) · *ft*
 - [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](5b9b2c6a-635a-4e6c-8ec9-9e2ef9240a01.md) · *ft*
 - [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](5c24f8a3-8499-470e-81c1-b69beb4cf3eb.md) · *ft*
 - [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](645ceb72-8de6-463d-8df5-f0594517602c.md) · *ft*
+- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](686994cf-1071-4f8b-933e-2fee2f2f4f59.md) · *ft*
 - [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](77cd9133-8e17-4bfe-84af-b932338d4041.md) · *ft*
 - [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](8abaf64a-e3f0-4267-94ed-d80d540ff045.md) · *ft*
 - [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](9bc11a26-84e5-4fd7-b37c-3089a2fe0779.md) · *ft*
@@ -103,10 +112,12 @@
 - [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](c0e9ab17-7d6a-4333-9586-c063cd3a40a2.md) · *ft*
 - [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](c2869d58-c770-4047-b4dd-28774f5453a1.md) · *ft*
 - [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](d5198c77-1fde-4d60-9d4b-71c2dfcd993c.md) · *ft*
+- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](d51ea208-e204-4686-a908-d544f6049755.md) · *ft*
 - [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](decdb16a-2532-4ff7-9f96-5b240741b70d.md) · *ft*
 - [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](e707115c-2c2b-45cd-9d11-78e04cc94294.md) · *ft*
 - [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](f3f3a6e2-27c8-4d48-81d1-68fb74211838.md) · *ft*
 - [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](f6676450-300c-4a6f-9ccf-19fae55f0a6f.md) · *ft*
+- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](fc5a2d8a-2270-4220-966a-e3cfd792c8b9.md) · *ft*
 - [SEC chair Gary Gensler to set out overhaul of US equity market](0b70572f-2968-4a96-a0e8-d2f76dc62d95.md) · *markets* (equities)
 - [Letter: Why Waitrose Woman is not for turning](23e12659-d2d1-4fa1-b648-874b52804d6c.md) · *ft*
 - [FT Crossword: Number 17,114](89fa7206-3c61-443b-a5b3-119e08bff386.md) · *ft*

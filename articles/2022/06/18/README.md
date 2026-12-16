@@ -1,21 +1,42 @@
 # 2022-06-18
 
-17 articles · [June 2022](../README.md)
+38 articles · [June 2022](../README.md)
 
+- [Freed but frustrated: Chinese tourists struggle to clear Covid travel hurdles](d4fc6034-806a-4590-837a-3923bc7a9ce1.md) · *ft*
+- [The power of twelve](cb818afb-4ac3-430b-8e17-2de9129f5ac7.md) · *alphaville* (markets)
 - [The HTSI Escape issue 2022](d58a00b1-e170-4d7d-9d0c-f730e042502d.md) · *ft*
 - [Something for the weekend: a few of our favourite things](98833b3d-336b-470a-9af1-5933ed08ffea.md) · *ft*
+- [Germany is a hotbed of young wine talent](2e630c1e-9e2d-4d5b-be70-d93af7a75ae5.md) · *ft*
 - [Paul Thompson: ‘New York taught me the local art of interrupting people’](43160495-fa5c-47b7-b15d-280ae8e075ab.md) · *ft*
+- [How Mike Pence’s final act of defiance could reshape his political future](bbddd3f6-0ad3-4cda-8e5c-bc4ab0118257.md) · *ft*
+- [Photographer Justine Kurland has repurposed classic male works to dazzling effect](2ed16638-43f2-4631-9105-54b8dd12a478.md) · *ft*
+- [Banks are still not your friends](ad53c76c-b6f7-4394-9a47-027138449297.md) · *markets*
 - [Bitcoin mining: surging production costs crimp crypto margins](5eddeebe-d7a6-4ae6-bcce-c5fb71f4e969.md) · *markets* (lex)
+- [Ella Risbridger’s fantasy dinner party: Nancy Mitford, Lord Peter Wimsey, Madhur Jaffrey and Nina Simone](5421480d-3a23-43d6-be31-b1bbec5bcdf8.md) · *ft*
 - [Boris Johnson’s Northern Ireland plan - is it just a bluff?](9cb8c919-edfb-4779-ac5f-d85b69a27105.md) · *ft*
 - [FT Weekend: What Warhol’s Marilyn tells us about the art market](c7c20331-41e4-43a4-a486-406eaa2c3b67.md) · *ft*
 - [What Warhol’s Marilyn tells us about the art market](bd7ff4dc-bebc-4223-be1e-cb44bcbdaf3a.md) · *ft*
 - [Business travel jackets for a flying start](c6685486-f5a0-4a48-91af-445ce25bf169.md) · *ft*
 - [Tanzanian Maasai battle eviction from ancestral land](1fbcc5c4-579a-47db-b736-cf368ccee40a.md) · *ft*
+- [The Murdoch going big on India’s favourite sport](ab7aab4a-653c-4706-8bd7-b189489a919c.md) · *ft*
 - [Bitcoin drops below key $20,000 threshold](97b5a774-d817-4d3b-82b2-6bbe22c3d59b.md) · *markets*
+- [Rail union warns disruption could last all year after pay talks fail](490d46e3-d4d8-4f2c-83d0-abb55aced77e.md) · *ft*
+- [HTSI editor’s letter: how to escape this summer](019ae3e6-d482-47f9-aa64-221a0c515384.md) · *ft*
 - [The EU’s uneasy steps in securing judicial reform in Poland](2d9d05fe-1d7f-444f-a857-a39bbc2228a0.md) · *ft*
+- [Japan ‘odd one out’ in pursuing vast bond-buying programme](101c1504-93a7-4dd2-8876-d2b1f0709be1.md) · *markets*
+- [Private equity chiefs fear waking up with ‘a terrible hangover’](24e4a1d2-ee85-40b9-9a11-7538e9d71b56.md) · *markets*
 - [Universities accused of misleading claims over UK staff pension reforms](a7937ee8-d075-414d-a313-429de3b0a7b2.md) · *ft*
 - [Rising rates, big losses but so far little sign of panic in the markets](eb643be2-a3c9-49f9-815b-795449ccea44.md) · *markets* (equities)
+- [Ukraine weighs up impact of EU leaders’ trip to Kyiv](783cfe4f-80be-4220-80ac-fd6037d7af72.md) · *ft*
+- [Boris Johnson risks London electoral backlash over levelling up, mayor warns](1f195a39-bee9-45f8-bbe1-99473dc4d22e.md) · *ft*
 - [Lunch with Warren Buffett sells for $19mn at auction](b560a96b-7cdd-467d-97d3-03869dfb6228.md) · *ft*
+- [Corporate America seeks to halt SEC climate rule](9391e853-7b6d-41ca-85a8-49e67ed7e683.md) · *ft*
+- [BioNTech chief calls for speedy ruling on Covid vaccines that target latest strains](1c1bcc16-afe6-4a13-8278-b2ee925f7f75.md) · *ft*
 - [Jeff Bezos vs the bridge: Rotterdam’s dilemma over billionaire’s superyacht](680a7fbc-401b-4489-a667-f185178c891a.md) · *ft*
 - [Mast-er pieces – the ‘niche niche’ world of yacht art](866b213e-5464-4d3f-b416-f2a0bed08b24.md) · *ft*
+- [Channel 4 privatisation is a solution in search of a problem](e0db1487-287f-4d99-9973-f8c8ecc448b6.md) · *ft*
+- [Politics class: Tories take an unconservative approach to conservatism](bcb74886-9adb-4fbe-bafa-6881842a7071.md) · *ft*
+- [Politics class: What does Northern Ireland protocol bill do and why is it contentious?](fb37efef-f991-49ca-b47e-22e394959b5e.md) · *ft*
+- [US CDC recommends Covid vaccines for children under 5](c8b71940-5750-4b9c-9430-31d9f35c1488.md) · *ft*
+- [Fed official supports 0.75 percentage point rate rise in July](85f9d719-ed62-451b-9506-f3f0eb559874.md) · *ft*
 - [Ransomware gangs target Japan as a feeding ground](0ba75750-c951-4e60-94b6-ccb12cbda809.md) · *technology*

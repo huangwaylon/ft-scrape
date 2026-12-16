@@ -1,29 +1,120 @@
 # 2022-07-11
 
-25 articles · [July 2022](../README.md)
+116 articles · [July 2022](../README.md)
 
+- [Letter: Cruise ship sector faces a sinking feeling](1fe68bd4-015f-4b13-bba0-c0a79f3df940.md) · *ft*
+- [Letter: Diagnostics solidarity is best early warning system](b7fda073-4216-46cf-9d0c-631aacb63ac4.md) · *ft*
+- [Ukraine war offers South Korea’s Hanwha opportunity to break into Nato defence market](c2d11ae9-a385-418c-aa18-e517992743a7.md) · *technology*
+- [BoE under pressure as UK companies plan for extended period of inflation](978002ed-4425-4e04-a80d-bc31eace90d0.md) · *ft*
+- [How women broke into the boardroom](488e1854-b9d0-4e63-9ea7-85f926248df3.md) · *ft*
+- [Gulf of Mexico’s oil riches pose climate question for Biden](9aec9ce7-29a9-4f4e-ac24-a5ff55012344.md) · *markets*
+- [Letter: Let’s heed the fall of Rome, Athens and Carthage](e5224890-3237-423c-ae6e-963c31246442.md) · *ft*
+- [Crypto collapse hits black Americans hard](a1b91f7f-13f6-459e-a7a8-ab952ffdd4fb.md) · *markets* (technology)
+- [Wealth management booms as the rich get richer but markets get choppy](60e4f4b3-3311-49aa-950b-01948e5c28fb.md) · *markets*
+- [Amazon banks on strong Prime Day sales extravaganza](a7d1e34d-f339-4fd4-8157-154cf3135037.md) · *technology*
 - [FBI director warns China espionage is greatest threat to US and allies](283a306e-94d2-421b-9241-644296d9bf7d.md) · *ft*
+- [Military briefing: is the west running out of ammunition to supply Ukraine?](d413576c-c4d5-4ca6-9050-58f3f8dc3c00.md) · *technology*
+- [Pressure grows on regulators to scrutinise ESG data providers](b388a52c-78cc-40ac-b911-dae6a519f279.md) · *markets*
+- [Destination dressing is booming](e9ed0750-61b1-4224-bd46-0546c4c7ce7f.md) · *ft*
+- [Experiences of stalking laid bare in eye-opening podcast The Followers](b1044462-6f2f-4150-b1d0-930e05def40e.md) · *ft*
+- [Crypto collapse hits black Americans hard](336c5f5c-fc20-4e33-8132-5cc2d0796102.md) · *ft*
+- [Joe Biden seeks reset on Saudi Arabia as oil tensions flare](7ec74a81-45c9-4e38-947a-fa5609f29a0e.md) · *markets*
+- [The Girl from Plainville, TV review — Elle Fanning is outstanding as a violent narcissist](a7b7141e-7787-4c2b-b46e-8a9b048f0485.md) · *ft*
+- [Is the US starting to resemble an emerging market?](7b40420e-c678-4400-a4bd-ccdbbc44557e.md) · *ft*
 - [FT interview: Brazil’s Lula on the prospects of an extraordinary comeback](228e0615-0dae-4ba6-afdb-c3db0fcdd15a.md) · *ft*
 - [Ten of the best pubs for a pint in the City of London](71b8218b-80a4-4265-9f39-2c48075be05b.md) · *ft*
 - [Shell takes to TikTok as oil groups try to boost credentials during energy crisis](1cfd639d-e5d9-40fc-b548-63573b898d98.md) · *markets* (technology)
+- [Advice for the wealthy is set to surge](8dfa5882-e399-48f6-82eb-6b2c606d5138.md) · *martin-wolf*
+- [Eurogroup to look at ways of curbing inflation hazards](2fb57c4e-3a35-4d87-b8e6-a9c58c33b7d8.md) · *ft*
+- [Chinese stocks drop on threat of renewed Covid lockdowns](7418e982-5132-49c6-b3d6-abca50473316.md) · *markets* (equities)
+- [Further reading](cca299df-e5bb-414a-b10d-0cf424abb378.md) · *alphaville*
+- [Chinese bank fraud protest turns violent after police step in](b813d7dd-2c42-4b96-9377-ae4b09d3950a.md) · *ft*
 - [Dufry agrees to buy Autogrill to form world’s largest travel stores group](4fb7a250-ed00-4e14-b522-a6a50bd469ce.md) · *ft*
 - [Rightwing Tories in race against Rishi Sunak](4e0f2774-941a-4763-949b-010745160d98.md) · *ft*
+- [Private equity: capital call financing speeds up deals](9dc1791e-ff43-488a-b4b3-d2cf7041eed4.md) · *markets* (lex)
+- [STMicro and GlobalFoundries to build chip factory in EU tech independence push](ad626e25-8bed-499a-9440-f5e4c3ff0b67.md) · *technology*
+- [Heathrow warns of more flight cancellations as disruption continues](60fbaf9e-73df-4435-ae2c-cbe3835ca844.md) · *ft*
+- [Chess arrives free in Trafalgar Square next Sunday](de7b923f-3d20-478b-9a34-47ccfef99852.md) · *ft*
+- [Johnson, Trump and how to get rid of a strongman leader](5ed38ce1-000c-40c4-a7df-260902f40cfb.md) · *ft*
 - [European ESG funds buy up defence and energy stocks](7968cbda-b55d-4303-a801-8d2b6602bda8.md) · *markets* (gillian-tett)
 - [Geopolitical own goals](ce97f710-4f8d-43ed-8d1a-8b9bd36cd77d.md) · *ft*
 - [Valentino pays spectacular tribute to its heritage with a show of beauty in Rome](ddced149-c226-4649-969d-a3d360a86445.md) · *ft*
 - [James Caan obituary — actor whose thrilling presence lit up The Godfather](ad0a7beb-bb51-479b-b5b8-90eaa1fff0cf.md) · *ft*
+- [Frontline and Euronav tweak $4bn merger terms in face of opposition](0a2066c8-4f2a-4243-abea-4e38fe53f7e3.md) · *markets*
+- [Webb telescope images reveal dance of ancient galaxies](043c5790-bbae-4493-9da3-2bece7def43d.md) · *ft*
 - [Airbus raises outlook for global jet demand](b633b685-1079-4ba4-a016-18efaf7d242f.md) · *ft*
+- [Did central bank balance sheets really need to get so big?](d86f459d-8516-43df-a251-39427c0ad29b.md) · *alphaville* (markets)
+- [China tech stocks: M&A goes on the chopping block](c57a9dce-fd20-4c54-aa95-f33310814190.md) · *lex* (technology)
+- [Klarna’s valuation crashes to under $7bn in tough funding round](66b65d68-d62e-4aec-a1ad-a7d9e2ba0435.md) · *markets*
+- [Sri Lanka prime minister confirms besieged president Rajapaksa to resign](ec562556-5288-404a-aa3a-87fdc34b12bc.md) · *ft*
+- [Business groups frustrated at UK-EU gridlock on post-Brexit trade](66d76172-54b6-4a33-af18-e819f7a5ad20.md) · *ft*
+- [Klarna: buy now, pay 85% less a year later](3e3df9c7-9002-469a-91d0-b0e09e4e9758.md) · *alphaville*
+- [Russia turns off gas pipeline to Germany for repairs](c01bd8c0-e7e4-4149-a10f-6373cb71c704.md) · *markets* (technology)
 - [Killing of Shinzo Abe shines spotlight on politicians’ links with Moonies](a31f0f6d-39c9-4990-9081-057f773d56d4.md) · *ft*
+- [Morgan Stanley reshuffles investment bank leadership](87a2dac8-d499-49f1-87ed-5bd241a3cd64.md) · *ft*
+- [The climate crisis is no excuse for backsliding on democracy](75c8d3e4-f400-4bbf-9c92-e0536efc1e2e.md) · *markets*
+- [Ericsson, Qualcomm and Thales to trial 5G from space](ff0189bf-202e-4361-a0d2-e6fbb6bf6c99.md) · *technology*
+- [European travel/Dufry: investors should pack lightly in this sector](77ca696e-b6f7-47f2-b96c-97a3d224a91b.md) · *lex*
 - [Pratt & Whitney capture a London bus](1936d0a7-dea9-49fb-ba88-4a4cfcba48ef.md) · *alphaville*
 - [Boris Johnson puts on hold plans for windfall levy on UK electricity generators](9657ce7b-fbb0-44fe-867e-284a8ad7dfb1.md) · *ft*
 - [Emerging markets: inflation, shortages and interest rates cripple economies](d9621c33-f564-4002-a235-1ee4ed47efa3.md) · *markets* (lex)
 - [OECD wants key part of global tax deal signed off by mid-2023](3c94769c-f601-47c5-be60-3ac761019911.md) · *ft*
 - [The changing face of gun owners in the US](62944d7f-6a26-4716-89d4-d0efa7937236.md) · *ft*
 - [How To Give It this summer… with Quentin Blake, rare watches and a Ukrainian restaurant](a9067084-f29e-40c2-a51c-7bf8a36b54b3.md) · *ft*
+- [China’s Ganfeng Lithium buys lithium mines in Argentina](b71beaf3-b4fe-40d1-876b-e8d03bb9a5de.md) · *markets*
+- [Zahawi promises to abolish planned corporation tax increase](55dc235c-dcf7-49b7-a74e-fae1dd656aed.md) · *ft*
+- [The Supreme Court has weakened legal predictability in America](b21ecbdd-ba39-4652-bdec-0be919dede70.md) · *ft-view*
+- [These apps have eyes on your work emails](4c3556cc-42bb-4a89-877e-3df401f93fa2.md) · *markets* (technology)
+- [UK trains face further disruption as drivers vote to strike](a90f8bd0-456d-47fc-8286-719c085e30f8.md) · *ft*
+- [While politics fragments, Europe is falling into line on trade](555e8788-ae4b-4c37-aaf2-fafc74a1d406.md) · *ft*
+- [Global business faces perfect storm](e18501ae-8e27-400b-87a8-be1c5b19f703.md) · *martin-wolf*
+- [Twitter: Musk tries to hit edit button on deal](d96170df-ebbd-4f82-b055-e17c8a5e1a05.md) · *lex* (technology)
+- [Russian court allows Kazakh oil exports via key pipeline to continue](22821ad5-fc78-4b37-8995-df113b340473.md) · *markets*
 - [Octopus Energy rescues customers of collapsed smaller supplier](8d938d98-07b1-4fc9-a781-26867d7c104e.md) · *ft*
+- [Musk stirs up a legal Twitterstorm](93c9181f-de0c-431e-852e-30c22800f107.md) · *technology*
+- [Ministers set to back next wave of City of London reforms](28a932cb-f99d-40fc-b220-418863eec695.md) · *ft*
+- [Keir Starmer adjusts to life after Boris Johnson as Tories pick leader](b75667a4-229a-4c8a-9d34-65d5373b216b.md) · *ft*
+- [ESCP builds bridges to business](7046b723-6da5-4606-9fad-670429188f99.md) · *ft*
 - [Rishi Sunak to stand firm on taxes until he has ‘gripped inflation’](585f5421-d920-4bd9-8051-625b47ac67d4.md) · *ft*
+- [FirstFT: US accuses Iran of supplying Russia with drones](040385e4-15dc-460e-8a8c-bdf702a9edad.md) · *ft*
 - [Twitter calls Musk’s bid to scuttle $44bn deal ‘invalid and wrongful’](bb398102-7175-4c7b-89c0-a1c951b41d25.md) · *technology*
+- [Iran plans to provide drones to Russia for Ukraine war, says US](75225ea1-7fae-48bc-a3d4-ecae65e9fb4b.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](104dab9a-7a4f-4819-b1cf-813285bcc803.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](127f1e9c-1f64-4f18-b80c-6c5b53d3f338.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](1589071a-fe56-4656-a7a0-3c2feb9b983d.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](19760751-5dda-4ff8-b398-cbbe7a7a09ab.md) · *ft*
 - [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](1b92747d-deb5-47b8-bd31-419e8f92b7e6.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](259adb1b-9fc6-4ddb-a7e5-a5e4eb96ddf1.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](2f416b0a-4dea-4329-a445-0bcbf0998065.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](313f0ea8-905a-484e-9e50-a245c6cb336b.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](33b8ea7c-b2b9-4c71-955e-0bb4f86ec1c3.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](33f14af7-18fa-4843-ad4c-b139e82039d3.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](3b6ddcf7-5faa-405d-b8ce-cf06375e93d8.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](40474bdf-43b0-44a1-886b-2fe3194bf118.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](44b09363-57fb-4bda-8cc1-26fb83c59648.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](4f7b9b47-a4d7-47a3-bf31-a7adae2b7883.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](65d20971-f359-4f4a-b95b-ac42e17dbe96.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](718fde2c-8b71-4853-9cb3-3702c30df2fc.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](81ad2923-e2fe-499e-a376-473b489c6105.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](9b5c0041-28c6-4949-90dd-544f12921b86.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](9c69994b-0563-477e-8a54-d464dcd6e5cf.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](aa9f55a7-c5f8-40c9-a784-d8d55c7fbd7e.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](b26871bf-b3f1-4716-bc74-9be53e37b31f.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](b3d685fb-cebf-4fb7-bb2b-b48e6b3722e7.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](bc82cd2b-2b6f-4ca2-9413-67770d5ee289.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](ccb186e5-1b16-409b-af2a-40a34b0d2e1b.md) · *ft*
 - [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](d79743a8-f20d-4f0e-8d0b-4d24cfe6d371.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](de550785-b985-4949-a972-f83829a6e203.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](e3b83074-1cc3-4834-a768-771de5b1158a.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](e884a3ef-bc54-461f-a6c6-a9998c594950.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](eb3df1f3-0a22-4aab-9e28-1d051da9796d.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](ebf43ad0-d146-4487-8361-7e78f0184915.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](fc8163c5-ee22-4122-9bbd-f833aa6a433f.md) · *ft*
 - [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](ff173e74-ceec-4b3a-bc67-c872923b0345.md) · *ft*
+- [Letter: At last some recognition for the housewife](babd0a13-59ac-49a0-b2c9-ce6d2541f18c.md) · *ft*
 - [Letter: Tory leader dilemma isn’t so straightforward](0e18a243-c57f-4d48-a553-3a0cf9408b9c.md) · *ft*
+- [FT Crossword: Number 17,144](ccd7c2e2-ea41-47d9-bbbc-5e501022466e.md) · *ft*
+- [Letter: Easyjet model shows it’s in it for the long haul](3768b0ea-f0df-4a95-a9fc-f36a53c728be.md) · *ft*
+- [Audit watchdog to overhaul UK corporate governance code](dc84f982-f38f-4937-8377-a632cf941118.md) · *markets*
+- [UK retail sales fall as inflation hits consumers](d5b7092f-23b0-4299-9d2d-83dd17d64d37.md) · *ft*
+- [Letter: Sustain rail network through development not retrenchment](15a9be5a-0ab3-4ca2-ba2f-8845933b8609.md) · *ft*

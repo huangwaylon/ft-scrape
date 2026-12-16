@@ -1,6 +1,6 @@
 # 2022-06-05
 
-70 articles · [June 2022](../README.md)
+72 articles · [June 2022](../README.md)
 
 - [China’s international school sector threatened by Covid and crackdown](2ae60e40-2c95-47ad-9c97-47ef643fad80.md) · *ft*
 - [Cassandra Ellis sets the tone](f6c9961c-9795-4c07-a2fd-7fb152d97a5e.md) · *ft*
@@ -55,6 +55,7 @@
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](86a46eee-61b7-45d5-bd61-fd1a24d54bb7.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](94f71f9b-3ada-49f8-a953-548f5e98db22.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](ad941fa0-58fd-4ba0-80d8-5644b08524b3.md) · *ft*
+- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](af87f10b-441e-4fe0-8986-4bb88fb671f5.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](afc856e9-ad9b-42eb-a35b-fb4be86d05fc.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](b2c04ac1-5dba-4638-beb3-c0055ca86ea3.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](b59be929-765c-4164-8fc1-bb44629e01d9.md) · *ft*
@@ -66,6 +67,7 @@
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](d386baf4-383e-4314-9813-cedbeb69fc08.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](dddcf8fd-50fc-40a0-a129-af64798d10aa.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](e5248d16-6301-49dc-ba5d-de4cb305f1c0.md) · *ft*
+- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](f1b1423b-2300-4c82-9b05-17bf3aaf093b.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](f220ea24-28e8-429a-b187-a5032c7283b2.md) · *ft*
 - [FT Crossword: Number 17,113](cbed5414-500c-4da5-9fff-509e1349ca7d.md) · *ft*
 - [UK companies trial four-day working week with same pay](c514b446-7316-449f-9f2b-317721b10141.md) · *ft*

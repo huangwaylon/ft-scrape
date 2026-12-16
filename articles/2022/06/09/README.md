@@ -1,9 +1,10 @@
 # 2022-06-09
 
-112 articles · [June 2022](../README.md)
+119 articles · [June 2022](../README.md)
 
 - [Runs on Chinese local banks spur fears over health of regional lenders](fc0ba3e7-605f-46c3-b388-6bc44968cdda.md) · *ft*
 - [South Korea launches investigations into company behind luna crypto crash](a8319c03-3d49-4923-a51a-fc403dcce58a.md) · *markets* (technology)
+- [China digs in for permanent zero-Covid with testing and quarantine regime](d3f3b52c-e4bb-40c2-b2e9-afc2b22f0c19.md) · *ft*
 - [European gas prices surge after fire at Texas LNG plant](d89b4b3d-1503-4d6f-b83a-9a17b0ec318f.md) · *markets*
 - [Cazoo car crash should spell an end to companies’ American dreams](9b3be670-f224-4072-a832-4b9ba5b3267f.md) · *markets* (equities)
 - [UK set for highest inflation among G7 until 2024, say economists](4f55f312-6478-4920-a911-ac023ae006aa.md) · *ft*
@@ -41,6 +42,7 @@
 - [Why ending energy imports from Russia remains essential](b5c73ea9-f0c7-4bd8-afb6-1570bdf0e9ae.md) · *markets*
 - [A Bloomsday odyssey to Ulysses Rare Books](be67f8ac-196a-41c3-baa1-e230bc74bac1.md) · *ft*
 - [DFS warns of falling sofa demand as cost of living crisis bites](8b00b74e-663d-47e8-9e8e-73b3ddab17b5.md) · *ft*
+- [The Sidekick by Benjamin Markovits — high-school hoop dreams](a03c256c-b9ab-46c8-b86c-19717e77949d.md) · *ft*
 - [You’ll love this little French bistro. Especially if you order the pouffe-sized croque](ebe8f45d-99bf-4ccc-a92a-31ff2fad072e.md) · *ft*
 - [Elite football is a meritocracy. Why can’t politics be?](4638ad2d-6609-4406-8fa3-f0c6055ef0ec.md) · *ft*
 - [Singapore’s wealthy pursue luxury cars even as inflation drives up prices](66f7e845-6e68-431c-b102-af4c0ab8faf7.md) · *ft*
@@ -75,12 +77,14 @@
 - [Swan Song — Udo Kier spreads his wings as a madcap agent of camp](c00ce978-3082-46c0-9e16-ede821e8d8be.md) · *ft*
 - [The global race for supercomputing power](d6e387a8-17a3-45fd-b5f4-6e509fe02586.md) · *technology*
 - [City economist picked to be lord mayor of London in 2023](a0a8054b-7a71-4d9f-9cd3-40edd7e2edc1.md) · *ft*
+- [Russia-backed court sentences British and Moroccan ‘mercenaries’ to death](cb605b33-2839-4003-a412-df02461056d2.md) · *ft*
 - [Palantir seeks blockbuster NHS deal](450ee015-2263-42e7-beca-48182cd09426.md) · *technology*
 - [Airlines have made promises they are unable to deliver](faf3109e-5397-4543-8a22-c3c3c06264e6.md) · *ft-view*
 - [Big Tech tiptoes to the metaverse](96b3b762-061c-4e41-a720-2bc88612d10c.md) · *technology*
 - [Pilot unions hit back at Wizz’s call for staff to go the ‘extra mile’ when tired](174b83cc-9df3-4f8d-9c08-450e228c6b3e.md) · *ft*
 - [Food stocks: price rises keep inflationary pressure at bay, for now](f90245be-74ea-492e-9550-58457af3e417.md) · *lex*
 - [Centrica applies to reopen Britain’s biggest gas storage site](950c866f-434e-4ecd-8cb3-b83f0ecba58c.md) · *markets*
+- [Boris Johnson faces Eurosceptic revolt over Northern Ireland protocol bill](ce88e147-53b9-4621-8d17-54a708459b46.md) · *ft*
 - [Boris Johnson proposes allowing housing benefits to pay for a mortgage](594630fe-fa63-4f9b-8899-ea72d3f066ff.md) · *ft*
 - [Disney sacks top TV executive as board rallies around Bob Chapek](3a0c0ba0-028b-4175-bed1-76e5f94ae571.md) · *ft*
 - [US energy envoy asks India to restrain Russian oil purchases](5285f212-5971-4711-867e-6a3693e7b2eb.md) · *markets*
@@ -103,14 +107,17 @@
 - [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](98f7277c-34f6-478d-bd06-a031abf1d51e.md) · *ft*
 - [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](9922b865-e1d7-4086-aeac-edac3ba9c70a.md) · *ft*
 - [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](9e3d3983-7125-4630-acd3-39cf2cc77507.md) · *ft*
+- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](b1a29981-6eb5-49dd-aee6-29259198a242.md) · *ft*
 - [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](b256b324-e58a-443a-abfc-f34e20630625.md) · *ft*
 - [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](b5fe1111-7ec7-438d-96ae-7c5e46eaafac.md) · *ft*
 - [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](c68c826e-fb15-4267-91ca-d075989860cd.md) · *ft*
 - [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](cbf47d26-9f6e-487f-af91-6f6870a8d423.md) · *ft*
 - [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](d4285dea-c925-445c-8d60-04f69ec122ce.md) · *ft*
+- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](e7d17f72-3331-46a5-b068-be5c67626552.md) · *ft*
 - [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](efde34e8-1a70-4953-bdaa-287f30e607ab.md) · *ft*
 - [FT Crossword: Number 17,117](692dfc9d-d4ae-4a63-a22b-47aaea4a5aa8.md) · *ft*
 - [Letter: Imagine the fuss if London sought to exit the UK](57212555-acc4-4954-bdf9-a0bdb33fd6dc.md) · *ft*
 - [Letter: Blame senior management for why we work so hard](cb6fc25e-7410-4fd5-96c0-ca0418580f09.md) · *ft*
 - [Letter: Beijing is wrong to ignore Taiwanese aspirations](27242cb3-7235-4bad-a33e-2dec47336a4d.md) · *ft*
+- [Plans to curb corporate crime put forward to UK government](c3586bc3-af24-41c9-a3bf-1aecd1e8d227.md) · *ft*
 - [Congressional hearings into January 6 insurrections commence](454430d1-d268-47d9-83d1-9af449b84cf7.md) · *ft*

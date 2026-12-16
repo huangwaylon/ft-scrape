@@ -1,6 +1,6 @@
 # 2022-05-19
 
-152 articles · [May 2022](../README.md)
+157 articles · [May 2022](../README.md)
 
 - [Inflation at 40-year high as cost of living crisis cuts deep](a7b6f3bd-3a18-42fc-9a2b-338ada340c01.md) · *ft*
 - [China’s chaotic regulatory crackdown reflects splits among policymakers](3a21d88c-1d63-497e-ad10-aa7a5b14052f.md) · *ft*
@@ -19,15 +19,18 @@
 - [Sweden ‘must cut ties’ with Kurdish militia in Syria, says Turkish envoy](d4fbc603-dae5-4a65-8c8f-093d6f8da918.md) · *ft*
 - [Punk reflections: ‘It was as if pop culture had gone back in time with a pair of scissors’](1c62345e-fd38-4b3f-a6e7-02dc6dd6eeaf.md) · *ft*
 - [Defiant Chinese netizens skirt lockdown censorship using blockchain](3bbb2af3-e934-4603-8aae-26b758140c65.md) · *markets* (technology)
+- [Hollywood braced for new age of austerity after streaming splurge](c385d236-75a9-467c-86d4-5768e6b21324.md) · *technology*
 - [Global insecurity is no reason to divest from the WTO](bb1fab70-02e0-4392-8fa5-e88c03398d44.md) · *ft*
 - [The House of Shades review — Anne-Marie Duff is magnificent](57930a59-75f7-40ef-8fb4-59d52d1ffd4d.md) · *ft*
 - [Death of the master stockpicker](fcf7a6d2-f368-4322-9913-2084226c24bc.md) · *ft*
+- [How the Colombia election could change Latin America](b91ef3e6-6969-40de-84db-26e220ddf18a.md) · *ft*
 - [There is a moral case against crypto](446e0e6a-6858-4e33-a6cf-8c2e302dc75d.md) · *markets*
 - [The Russian network helping Ukrainians flee the country](33cf825c-da9e-4464-81a7-3bba31f5be8a.md) · *ft*
 - [Twitter deal leaves Elon Musk with no easy way out](7fd36ef6-b29f-45a3-91ed-172459110879.md) · *technology*
 - [So long, 60/40, and thanks for all the returns](faf91453-7d3d-4327-8cb6-127b784a27a0.md) · *alphaville* (markets, equities)
 - [Now and Then review — polished, racy thriller on Apple TV Plus](a994066d-935f-4bed-9193-61a70f842066.md) · *ft*
 - [Ukraine’s nationalists and the Azov battalion](9f9a7aee-04e7-45ce-871c-f5d157e08d08.md) · *ft*
+- [New York auctions shine — but the future looks dimmer](00304422-a378-4f4b-be2b-26387ec830e1.md) · *ft*
 - [U-turn on audit reform is bad for British capitalism](7afea69e-c924-4863-a595-a45cbfba419e.md) · *markets*
 - [Marsh revealed in oil pipeline project shunned by leading banks and insurers](597a2b01-fb54-4fd3-b326-dadf52dc250a.md) · *markets*
 - [Shuttle company Blade Air Mobility swoops on luxe Riviera helicopter routes](d52dcb00-d1c5-4c50-8a5f-26aebe9c8ca2.md) · *ft*
@@ -98,6 +101,7 @@
 - [Fixing the Northern Ireland protocol needs UK-EU trust](caa570b0-6201-4d28-8915-2095335e0c35.md) · *ft-view*
 - [Hungary’s MOL prepares to move away from Russian oil](87308996-a5a0-4e6f-acbd-7c69cc019e8c.md) · *markets*
 - [Court reverses liquidation of Sanjeev Gupta’s Liberty operations in Belgium](7b6b3271-5b8c-45e9-a71d-d2f35b8b1fa1.md) · *ft*
+- [Private equity: Kanter must make a better case that roll-ups are bad](cb2974f9-a9b8-405c-ad9a-1909d4f903da.md) · *markets* (lex)
 - [UK’s autumn Covid booster campaign could exclude most Britons](df603124-f669-45c7-9848-bbb6c0e7b532.md) · *ft*
 - [Northern Ireland’s DUP stakes its future on Brexit battle with London](1738957b-41d0-46f0-a8bb-fa7b3979dda5.md) · *ft*
 - [Pressure mounts on Sunak to cut taxes as living costs soar](44e9933d-0841-4a6f-8e8e-967b6a876a8d.md) · *ft*
@@ -133,6 +137,7 @@
 - [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](bb19b01e-82a3-41e9-bb32-76801adbb770.md) · *ft*
 - [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](bd689130-711a-4775-a305-dd89dc8e1d20.md) · *ft*
 - [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](c42dfdbc-989d-4318-a2c6-633a9241fbd2.md) · *ft*
+- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](c6308d5d-d28b-4ecc-9098-5a061814a06d.md) · *ft*
 - [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](c932674a-f5d5-4512-9a50-1bd2eaf46176.md) · *ft*
 - [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](d040705f-340b-4409-b89b-a22f9e85a84d.md) · *ft*
 - [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](d2f1531b-4619-414e-8434-1b0843bdcbf5.md) · *ft*

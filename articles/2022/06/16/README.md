@@ -1,6 +1,6 @@
 # 2022-06-16
 
-135 articles · [June 2022](../README.md)
+144 articles · [June 2022](../README.md)
 
 - [Bitcoin value plunges](5e7db070-dcb0-43dd-8cd1-59a40260d977.md) · *ft*
 - [‘Let it rot’: China’s tech workers struggle to find jobs](cc3e25c3-a8a4-4b4c-9f0c-77cf0777fd4b.md) · *technology*
@@ -45,6 +45,7 @@
 - [BHP winding down thermal coal mine after failing to find a buyer](a03afba9-6eb7-43ae-a11a-4068275d68ac.md) · *markets*
 - [Further reading](5463d080-b2a8-443a-b160-29f3cc91ed76.md) · *alphaville*
 - [Asos warns on profits as customers send back more purchases](33bc6b46-d23f-4178-94bf-4e7fbfb6a84c.md) · *ft*
+- [Inflation is not the only demon](8c6481d5-4511-459e-af92-2d13277c8650.md) · *alphaville*
 - [European leaders back Ukraine’s bid to apply for EU membership](bb506967-b56d-4513-9cde-331aa00bfe1e.md) · *ft*
 - [US stocks sink after UK and Switzerland follow Fed in raising rates](8a778aaa-5dfd-440c-954c-d1f3c1d4cd42.md) · *markets* (equities)
 - [Artist Nadia Kaabi-Linke on recovering Ukrainian stories suppressed by Russia](205ac33b-c87f-4c41-82a8-f4ee717a1049.md) · *ft*
@@ -65,6 +66,7 @@
 - [Swiss central bank surprises with first interest rate rise since 2007](f9c5fc13-3101-4046-984b-c9fa3a5daabc.md) · *markets*
 - [What crisis? Inflation and EU funds help Italy’s debt to ‘fall like a rock’](f63b8aa4-9dd4-4287-b834-124e828a44e9.md) · *markets*
 - [Ferrari to make almost half of its models fully electric by 2030](a5b1da85-30f7-4d6f-b669-3836c89a32c9.md) · *ft*
+- [Halfords’ shares tumble 27% after warning on inflation](9ba0371d-2871-40b5-8d3e-b9aacd17b317.md) · *ft*
 - [Two potential bidders for THG walk away from online retailer](c144e05c-2565-4649-ad68-995006296ec6.md) · *ft*
 - [Putin’s aggressive autocracy reduces Russian soft power to ashes](f9bcb5ac-ab05-4630-b641-ca3dbdbe4666.md) · *ft*
 - [Will the real net zero please stand up?](e130dc54-4370-4a3e-b16f-09b8a7693e5e.md) · *ft*
@@ -99,6 +101,7 @@
 - [Crypto’s turbulence teaches hard, but not new, lessons](f15ed364-ea62-40f0-ab7e-395b29e4b23a.md) · *markets* (ft-view)
 - [UK commits to overhaul of consumer credit legislation](6679950f-9e0f-4240-aad2-28aa3d47c8a2.md) · *markets*
 - [UK plans to prevent Strasbourg court from Rwanda-style interventions](2c09f5cb-3ac9-4444-8262-06f7bc3e70da.md) · *ft*
+- [Beleaguered Credit Suisse to pay almost 10% rate on bonds](7ff9ccba-1384-48d3-90f1-ee6b96288ade.md) · *markets*
 - [Revlon: Chapter 11 marks end of easy money era for US financiers](2445e5c8-de46-4b32-8685-f8ae9571613f.md) · *lex*
 - [Emerging markets: rising rates will add to debt pressures](187c1d61-78b1-4b9e-88a2-2d07db0127ad.md) · *lex*
 - [Andy Bell to step down from his investment platform after 27 years](6929af0b-8ba0-4155-b452-1c4f9996b497.md) · *ft*
@@ -112,6 +115,7 @@
 - [WHO set to back use of Covid variant-specific vaccines as third shot](a7cca391-0976-44a6-ac0e-b614395dea02.md) · *ft*
 - [FirstFT: ‘We are fortunate for Mr Pence’s courage’](7cfca1b2-4063-44c9-95a5-ba7b2fe61ea9.md) · *gillian-tett*
 - [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](14a3d57d-82a2-45d7-827e-e81a37340a9b.md) · *ft*
+- [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](15f9b769-1f0e-4aea-a7f5-aff0dda7ad0c.md) · *ft*
 - [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](19112ea2-4a32-4b25-8b4b-3209869db9f2.md) · *ft*
 - [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](1b168256-3c98-4898-a3f5-0103e656cbdb.md) · *ft*
 - [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](1c5c34af-55ce-4a1c-875d-cac0a391e2c8.md) · *ft*
@@ -124,14 +128,19 @@
 - [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](72aef4f3-f4f8-4231-87f2-95676e2a720d.md) · *ft*
 - [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](79bb11a6-a51c-4042-afd1-0ddf50bcf9dc.md) · *ft*
 - [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](821d5717-3334-4682-9def-5e9b254ee4d8.md) · *ft*
+- [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](8c4ebccc-b46d-4bd1-8b6e-38a24a8195fb.md) · *ft*
 - [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](9d0b0348-9b72-40c4-81b4-225b9c6a3f82.md) · *ft*
 - [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](a75286cc-e351-4ee5-ba20-488677d314ea.md) · *ft*
 - [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](a7d2f8a0-8819-4cf7-85f6-17e2e0bbbeff.md) · *ft*
 - [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](a99b1448-765c-467b-8201-6ee6eb56cf0a.md) · *ft*
 - [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](c8957b76-78e7-4c37-b12c-8ec28816af8d.md) · *ft*
+- [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](d38e7b98-0ce1-4e5e-a4b5-cfdc6a94535e.md) · *ft*
 - [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](d63d9a42-a4e5-46bd-8032-e9c8051dc6e0.md) · *ft*
 - [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](dffd6600-0531-4d17-b2fd-f25c7d43cc08.md) · *ft*
+- [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](eb6d13f0-4ed8-4095-8234-b95a770b4169.md) · *ft*
 - [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](eba76a13-3172-4472-9364-41b88c46ae51.md) · *ft*
+- [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](f88e7801-0936-403a-8223-8489749ba08e.md) · *ft*
+- [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](fccf28d7-986d-4771-b1ef-90b204db56f0.md) · *ft*
 - [Letter: The Bank of England’s QE portfolio is next big story](73920d5f-91d8-4de4-b312-5ece3a633e99.md) · *ft*
 - [Letter: Eat meat, but don’t claim it’s good for the planet](63fba7ee-9bfa-40d0-9760-78f1af337a3c.md) · *ft*
 - [Gatwick to cancel hundreds of flights over staff shortages](983ba62a-d9b5-4e56-b9d6-945350f225f6.md) · *ft*

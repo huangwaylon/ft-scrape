@@ -1,5 +1,50 @@
 # 2022-07-15
 
-1 articles · [July 2022](../README.md)
+46 articles · [July 2022](../README.md)
 
+- [Where do Tory candidates stand on UK’s net zero pledge?](7985a47e-2eb1-4d3b-8ad3-ac35c511e10c.md) · *ft*
+- [Sun-soaked culture: seven new art books to celebrate summer](8086904c-1d33-4f20-82ad-3332e8f4215c.md) · *ft*
+- [Take cover and look for dividends](3651147b-e1d7-44e8-aa1e-a862e3348eee.md) · *markets* (equities)
+- [Kyiv quells fears of weapons smuggling from Ukraine](a37997ff-1128-416c-ad1f-0ad157004dd2.md) · *ft*
+- [Investors need to prepare for stagflation](29028ec6-0fc3-40ed-a6bf-64c5cfca835f.md) · *markets* (equities)
+- [A political addiction to cheap Russian gas has brought Uniper low](41849b77-782d-4a53-82a6-2295c3ccccc7.md) · *ft*
+- [Italian political drama weighs on markets](26d712b0-7e5c-4dd6-b283-0f7d88b2a115.md) · *martin-wolf*
 - [Further reading](073812fd-13ac-46d3-9594-6792bafb6652.md) · *alphaville*
+- [JPMorgan and the never-ending non-recession](94e75ce5-dea8-4514-ba40-2d97d7d41577.md) · *unhedged* (markets)
+- [Liz Truss promises tax cuts worth £30bn in bid to win over Tory rightwingers](233b692e-39be-4175-90e3-1253418203b0.md) · *ft*
+- [Fever-Tree shares plunge after it slashes profit forecast](023c7f74-2a62-48ec-92d6-b4cfbbbf9157.md) · *ft*
+- [How to pack for a hiking trip](8a3e28a8-bf50-45d2-be75-aca9b628f062.md) · *ft*
+- [Five great gadgets for the beach](43cd2989-c523-4b8d-af11-43bbaf3d4ef0.md) · *technology*
+- [How to pack for a family holiday in Tuscany](bcacdc0a-ccce-4ca2-9df7-f60399b327ab.md) · *ft*
+- [Stakes have never been higher as Conservative leadership hopefuls face TV spotlight](85b008a2-820e-49b7-bcc2-4d9f057e3611.md) · *ft*
+- [How to pack for a destination wedding](796a132d-a0a0-40ac-acd8-363dd143ca66.md) · *ft*
+- [Saudi Arabia opens airspace to Israeli flights](1c3ec6d1-4391-41e7-b37f-f191c8d8e683.md) · *markets*
+- [Tami Neilson: Kingmaker review — knockout singing in a unique country-soul-gospel mix](b2d9aea8-f07d-494e-8325-13f1031e1ab6.md) · *ft*
+- [It’s not time to log off from reality yet](9e2d885d-ba67-4253-8d3d-2d8993701889.md) · *technology*
+- [How to curate a mantelpiece](a8ef1d05-6ac0-44b2-bbd1-a2d2fa2f084e.md) · *ft*
+- [Ancestry by Simon Mawer — out of the ordinary](30bee014-46ad-4d93-a146-b71108544d3d.md) · *ft*
+- [A Woman’s Battles and Transformations — all about my mother](c620c0af-929f-4a70-9b60-5934be0b0d03.md) · *ft*
+- [FT Weekend Quiz: ‘James and the Giant Peach’, Andalucía and ‘Seinfeld’](1d482a24-0e22-4a51-ba39-5a6e1dda73f5.md) · *ft*
+- [FT Weekend Magazine Crossword Number 598](7b4b62db-9371-447a-a5bf-3d29d953edc5.md) · *ft*
+- [BlackRock’s Fink blames investment climate ‘not seen in decades’ for profit miss](70b6ded7-ac65-4d1a-ae87-4a58d26215f3.md) · *markets*
+- [MTN in talks to buy Telkom as South Africa’s telecoms market consolidates](64e479c5-243a-4c7a-a15a-8f31ab41809e.md) · *ft*
+- [Copper rout worsens as recession fears hammer commodities markets](63c35adc-ef87-44d9-a349-e8521715ee27.md) · *markets*
+- [Debt sell-off intensifies strains for more than a dozen emerging markets](5c948d5f-6822-4852-ac18-3fe24c60eade.md) · *markets*
+- [Copper: long-term promise cannot overcome bearish tone](8c4cb888-4f8f-44ef-81ed-7e8a28dbc9c4.md) · *markets* (lex)
+- [Tories must rein in magical thinking or face years in the wilderness](6e1bd0b7-e3f2-4d71-949d-77362cbb5b50.md) · *ft*
+- [Jeff Beck and Johnny Depp’s album 18 review — dated and self-pitying](253d5343-7ef8-429b-a1ca-c51f1865c1a1.md) · *ft*
+- [A deepening digital divide requires us all to challenge Big Tech](5d0f920d-48f5-4b34-9160-af90d0632701.md) · *technology*
+- [National health alert issued after Met Office’s ‘red’ risk-to-life heat warning](90cbe3ad-eb04-4aa3-bf66-33dea4490be5.md) · *ft*
+- [Lily Safra, philanthropist and art collector, 1934-2022](72e2da69-7897-4a77-8a50-04bdd0c69c7c.md) · *ft*
+- [Almost 40,000 BT staff set to strike as union attacks imposed pay deal](bc38e244-0384-4d37-aa8a-47ebd9311118.md) · *ft*
+- [Mario Draghi struggles through mire of Italy’s turbulent politics](b8665c4f-fe66-4e27-847c-166881a22700.md) · *ft*
+- [Directors’ Deals: Wolfson charity goes on Next shopping spree](8a76f3e6-8465-4581-84e5-ccb8fe829b12.md) · *ft*
+- [Russia bears ‘full responsibility’ for death of Briton in Ukraine, UK says](8c043371-a846-41b0-a1ff-d846788e691e.md) · *ft*
+- [Landmark English court ruling finds contractor liable for cost of removing unsafe cladding](bb964f0e-dad9-46ad-a872-8e80ea8fad9c.md) · *ft*
+- [What Sri Lanka reveals about the risks in emerging markets](5ac44901-e989-42d6-ab4f-c168cd13196d.md) · *ft*
+- [Letter: The banished worshippers who helped the war effort](3bbff354-e983-4b79-88a2-918d998769b4.md) · *ft*
+- [Of American angels and British brats](31907276-aa5b-4a1b-a820-3403fb63d955.md) · *ft*
+- [US tourists drive rebound in foreign visitors to London’s top attractions](7e420e8f-ae6c-4809-a8ca-6ae7792fa260.md) · *ft*
+- [Freelance sports broadcasters hit out at pay rates as wage-fixing probe launched](47dc6255-c95a-47e6-aacd-2e7f5d26f14b.md) · *ft*
+- [End of cheap money era scuppers dozens of corporate bond deals](4a145840-7cb2-4f42-b83a-bd1a69e71eef.md) · *markets*
+- [FT Crossword: Number 17,148](46fc666f-08e2-4132-ac93-c7e37ff6fa92.md) · *ft*

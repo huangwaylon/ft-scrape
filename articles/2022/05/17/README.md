@@ -1,11 +1,12 @@
 # 2022-05-17
 
-151 articles · [May 2022](../README.md)
+165 articles · [May 2022](../README.md)
 
 - [Johnson threatens unilateral action on NI protocol](592ee0c9-f22c-44ea-a33d-63125b78f121.md) · *ft*
 - [US eases Cuba policy to allow more travel and remittances](16142e35-0a50-4d06-810b-c962cf296533.md) · *ft*
 - [Leaders learn tough lessons about resilience](24705583-249b-4938-aa38-3c7458648fd3.md) · *ft*
 - [ADM partners with lab-grown meat start-up Eat Just](4a035bbf-78dc-4a11-b66d-b9696543694c.md) · *ft*
+- [Crypto’s collapse highlights UK policy tensions](6376116f-16c1-440f-aba1-befdf71bbb9c.md) · *markets*
 - [Could cyber stalking be over for the rich and famous?](72d779b9-ee9d-420c-b9b8-05a485f7fa2c.md) · *technology*
 - [Qantas says synthetic fuel could power long flights by mid-2030s](59b535db-8f5a-450a-ac5c-95f5f1645938.md) · *ft*
 - [Letter: Ditch social mobility for schools that nurture talent](ee0f3650-cda8-4f19-8d61-d3349088cd63.md) · *ft*
@@ -32,6 +33,7 @@
 - [Deutsche Bank looks to escape a decade of scandal and strife](06158598-daa0-4560-b072-a57bcbd7697c.md) · *ft*
 - [A new bikepacking adventure — on London’s doorstep](fbd432c2-1bbf-44ae-b01d-a227fe068f58.md) · *ft*
 - [Military briefing: why Russia and Ukraine are fighting over Snake Island](057578d2-52e2-411f-a38f-45828c0aa3d5.md) · *ft*
+- [Lombard Street 2.0](57d2bf8a-b617-4d29-921f-88aa90c8ae1d.md) · *alphaville*
 - [Value stocks shield investors from worst of 2022 market storm](b7ee2c90-3aa1-4087-b221-4ef7682c5110.md) · *markets* (equities)
 - [Constellations, Gate Theatre review — melodrama in the multiverse](62c50359-c7af-4320-a50a-f3f8582eeb59.md) · *ft*
 - [Al desko to alfresco: three of London’s most fascinating lunch-break walks](cfe22552-b030-437c-8888-1e98729215ac.md) · *markets*
@@ -40,6 +42,8 @@
 - [Elon’s going to do whatever he wants](5ee60db9-72cd-403b-b18d-ee4fa74ef612.md) · *technology*
 - [Musk toys with Twitter deal at lower price](20af53d6-406e-41e6-8808-38b9445ad09f.md) · *ft*
 - [Macklowe art collection brings in record $922mn haul at auction](20c72868-937c-4dbb-bd3b-6ffeddc045c5.md) · *ft*
+- [Countdown to EU’s independence from Russian gas](02299753-c913-4764-949d-2d229ccee96c.md) · *ft*
+- [China: worse](850a6ffa-fc4e-412c-a4b8-205785a85b31.md) · *unhedged* (markets)
 - [Further reading](aca96db3-cf5e-4c7f-b01b-9281880fb7de.md) · *alphaville*
 - [UK unemployment falls to lowest level in nearly 50 years](8015b43f-5cdd-443e-bdcc-3079d4582e48.md) · *ft*
 - [Vodafone targets deals as it warns on inflation hit](c74aab35-d9fe-4cff-a065-5ab43651a103.md) · *ft*
@@ -65,6 +69,7 @@
 - [Austria reverts to type as microscandals proliferate](f460d8d6-d5bd-4817-b2f8-156f82835962.md) · *ft*
 - [The Penguin Book of Indian Poets — a feast of literature](a29f27dc-cb1d-4fc0-bcdd-05f576ccef1a.md) · *ft*
 - [ECB hawk raises prospect of steeper rate increase in July](672f7a64-561c-4ce4-b008-6ca5b9013fdf.md) · *ft*
+- [‘It’s like the devil came to town’: Buffalo grieves after America’s latest racist attack](65c00f37-f699-4e3d-942e-89354140d4de.md) · *ft*
 - [Walmart shares suffer biggest drop since 1987 after guidance cut](6bd41174-6f7c-4152-9fa0-4a11f2a0ed05.md) · *ft*
 - [Elon Musk raised prospect of Twitter takeover as early as March](dbdee721-3b46-4738-a534-ee0187340520.md) · *technology*
 - [UK will legislate to ‘fix’ N Ireland trade problems, says Truss](28c63082-5160-42b9-a393-be3da8651534.md) · *ft*
@@ -131,23 +136,32 @@
 - [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](88d9f4e6-ef65-4d32-b052-0ee3bc55485e.md) · *ft*
 - [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](8a9b1132-45cd-4444-b6c8-cdbc9329ca8d.md) · *ft*
 - [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](91b255fb-68d3-4f0d-801b-f78dd4d1f03a.md) · *ft*
+- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](91ba85aa-7a9c-483b-857a-f23461b9fcb8.md) · *ft*
 - [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](951f5ba2-0a0e-40ea-b7e7-ec5f6846ff0f.md) · *ft*
 - [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](96abd4c5-4d8b-4e3e-807b-39a28c5b8053.md) · *ft*
 - [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](a7663723-a490-451c-a17f-b6f60c41fff4.md) · *ft*
+- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](a80c6efb-3aa7-4c5e-9cd3-12bd217fe0b9.md) · *ft*
+- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](b5b026d5-e233-427f-9174-b5c6d890c92d.md) · *ft*
 - [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](bbcd51f1-5ab4-4e33-9c9a-974ba0f70e57.md) · *ft*
+- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](be2790bf-69ed-452c-8e3b-158975517e64.md) · *ft*
 - [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](bef57040-0727-4c96-815c-8b73432b01e4.md) · *ft*
+- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](c1f92cc3-871e-41f6-8ce3-0013e64c5536.md) · *ft*
 - [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](c21bfea0-efd9-4f47-91cf-335725a61078.md) · *ft*
 - [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](c7f11fb3-477a-4e3b-874d-6854395bae10.md) · *ft*
+- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](d6cdcc5b-33a4-4629-8f51-67d8b1b9e615.md) · *ft*
 - [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](d9120475-0145-4bdd-8e1c-6723347496d7.md) · *ft*
 - [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](df51dada-660c-41cb-824e-79a572217b16.md) · *ft*
 - [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](e3ce01c1-9c71-425c-ae62-a1df7eaa9791.md) · *ft*
+- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](e62bb9a7-c27e-4a7f-91e9-f41d17620ab7.md) · *ft*
 - [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](ea707973-9116-4b75-baae-8d7ce495805d.md) · *ft*
 - [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](eaec18b2-4e24-4efb-9374-bcf0d49293a4.md) · *ft*
+- [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](ebcfa8c3-5bc7-4708-a743-b4b29760783d.md) · *ft*
 - [Live news updates from May 18: US stocks suffer worst day since 2020, Turkey forces Nato to postpone Nordic membership talks](f583dc72-98de-4f05-ba32-e1eede320907.md) · *ft*
 - [Letter: It’s possible Ukraine could retake all of its territories](cd503513-4dea-48d1-b1fb-25f9ad902c14.md) · *ft*
 - [FT Crossword: Number 17,097](8da98673-f85b-4eeb-a610-e55783649a68.md) · *ft*
 - [Letter: Invoking Pushkin’s words to make sense of conflict](61197586-87c6-468f-9bac-8dd05d97c597.md) · *ft*
 - [Letter: Cutting civil service jobs will enrich the consultants](a5e4faea-00ad-4e7b-acb4-9eb1e148b265.md) · *ft*
+- [Covid fraudsters and embezzlers given ‘open goal’, say MPs](7d44fd6e-f9b0-47b9-b1f0-577ba5670988.md) · *ft*
 - [China relationship looms over Australian assets](74eed358-a636-4bcc-abbb-163c4d8057bd.md) · *markets*
 - [Monaco shipping group takes stake in battery start-up Britishvolt](f8ed0c25-a052-459c-8898-ca3e2b92d78a.md) · *markets*
 - [UK regulators struggle to recruit staff for post-Brexit roles](7227a6dd-3ab9-49db-9577-339e238afbc7.md) · *markets*

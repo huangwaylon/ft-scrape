@@ -1,6 +1,6 @@
 # 2022-06-25
 
-28 articles · [June 2022](../README.md)
+31 articles · [June 2022](../README.md)
 
 - [Abortion battle shifts to US Congress and midterm elections](f42d6a68-c7bf-48b6-bf1c-e024195910a8.md) · *ft*
 - [Travel chaos and cost of living leave Britons holidaying at home](6fd45ffd-463c-4d83-8993-f1a8dd1982f8.md) · *ft*
@@ -12,6 +12,7 @@
 - [Fourteen hours, 48 wines. Lessons from my longest-ever tasting](71e1c09e-535a-4d32-9b2d-b556190d8838.md) · *ft*
 - [A new chapter for New York’s Morgan Library](144bd9f5-8804-4e52-86c7-fba3973b7032.md) · *ft*
 - [Tofu is a cornucopia of taste. No really](ea3d24e8-fd27-42e8-8f9d-805da91769d1.md) · *ft*
+- [Best summer books of 2022: Pop music](0b01283e-8787-4d7e-971f-09c26ea3ae82.md) · *ft*
 - [Artist Markus Selg: ‘We’re further in the metaverse than most of us think’](1efba8e4-4283-4be8-afa1-c64aa776d084.md) · *technology*
 - [Best summer books of 2022: Critics’ picks](b82aee21-566c-49d4-b1f4-bee777bc2f60.md) · *martin-wolf* (gillian-tett)
 - [Wages: data measurement encourages its weaponisation](27371981-d9a1-4a2b-94bb-6e510ffe05e3.md) · *lex*
@@ -28,5 +29,7 @@
 - [History says US stock market has further to fall](0ea7bcc1-d3a6-4897-8da3-98798c3be487.md) · *markets* (equities)
 - [Economics class video: The extraordinary Toshiba saga](06c4b294-9374-4633-af67-e433c07393bf.md) · *ft*
 - [Iran and EU herald fresh talks to revive nuclear accord in ‘coming days’](d7849747-8320-442a-8ba1-a7bc053ea7d9.md) · *ft*
+- [BioNTech/Pfizer say Omicron-targeting boosters elicit strong immune response](16fcb36b-493d-4ada-9f88-0f664102a58b.md) · *ft*
 - [Baby plus-one? Welcome to the child-friendly members’ clubs](75608a63-551e-4169-9136-87ed6f583c29.md) · *ft*
+- [Russia fires volley of missile strikes at targets across Ukraine](85a9e191-2d54-4efa-a2c1-e87962c07cdb.md) · *ft*
 - [Global financial centres: where hustle’s the name of the game](b1968091-8ffd-4222-ac9e-e3e13eb19402.md) · *ft*

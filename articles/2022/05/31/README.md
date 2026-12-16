@@ -1,6 +1,6 @@
 # 2022-05-31
 
-138 articles · [May 2022](../README.md)
+142 articles · [May 2022](../README.md)
 
 - [BlackRock’s Asia-Pacific boss confident brain drain is temporary](ad4a55c9-8204-4771-9970-eb4c2046242c.md) · *markets*
 - [Boris Johnson talks of reviving imperial measures](b7a5d650-6e0d-4766-834d-99da1efed434.md) · *ft*
@@ -19,6 +19,7 @@
 - [Airbus jet production boost tests health of straining supply chain](f2c8b0c5-4a21-49fc-84c1-2932e46a4246.md) · *ft*
 - [Deglobalisation is boosting foreign exchange volatility](3cdd02e5-45c5-4820-a631-0d43f6663870.md) · *markets*
 - [Iranian anger at corruption intensifies after fatal building collapse](4f2909b0-1194-4c7b-b41f-26d4d06b970d.md) · *ft*
+- [Banks warn of grim prospects for pound as economy slows](0a3327bd-b6dc-41e9-8a64-1ad82802d5da.md) · *markets*
 - [Is America heading for civil war?](9c237473-603d-4196-8a32-0f135c900612.md) · *ft*
 - [Race at work since George Floyd](4fd9d549-d564-44f6-8a2c-327658332bc6.md) · *ft*
 - [Rising rates test the fintechs that have shaken up Brazilian banking](5db29f5c-aaa6-49c3-8829-7c7f6d0ab743.md) · *markets*
@@ -78,6 +79,8 @@
 - [Citi may retain Russian banking licence despite trying to sell commercial arm](c2d9c16c-5e3d-41d3-aea1-002e06f8cfe1.md) · *ft*
 - [Elliott to sell Italy’s AC Milan football club to RedBird for €1.2bn](89d6336f-a0e1-434a-aa05-cf0fcccd7190.md) · *ft*
 - [Credit specialist CQS shuts internal fund following outflows](68119851-91e8-4a70-b554-d1c2128c5c1c.md) · *markets*
+- [UAE eyes ‘new paradigm’ for region with Israel trade deal](78ee71a3-0b77-4b85-9b34-1057594862d8.md) · *ft*
+- [African Union warns of ‘collateral impact’ as EU’s Russia sanctions hit food supplies](e558de33-6064-4b10-a784-eb344cb17915.md) · *ft*
 - [Chip games without frontiers](7376d377-66b6-4126-b7f8-daadf6c5daf7.md) · *technology*
 - [Gold Fields/Yamana: gyrating gold price holds no fears for acquirer](5e295355-f8f8-42e8-9278-21313d2dc8c8.md) · *markets* (lex)
 - [An opportunity for China to improve ties with foreign investors](f71be63a-54fc-447a-9033-a3d23333ca59.md) · *ft-view*
@@ -137,6 +140,7 @@
 - [FT Crossword: Number 17,109](8375caa9-049c-4ce7-813a-884ad48d21e4.md) · *ft*
 - [Letter: A cost-effective solution to fight rising energy bills](ada318c9-3b3e-4525-a49d-a5d1c79d5dfc.md) · *ft*
 - [Letter: Last thing the North Pole needs is cruise ship tourists](aee536d8-220b-4b8e-aaef-9dfcd925e3b3.md) · *ft*
+- [Letter: Don’t misconstrue ‘fair value’ as a buy opportunity](079ac374-6658-4284-b43a-7a5e0122a5f2.md) · *ft*
 - [Letter: West seems hamstrung by fears of humiliating Putin](b918362d-9fa6-4dcd-a3c2-077e6709f536.md) · *ft*
 - [Mexico’s Pemex plans to repay $2bn to suppliers by offering new debt](4b66e5e3-2dfb-484f-b42e-b487bd8f09fb.md) · *markets*
 - [US to provide Ukraine with longer-range rocket systems](45a705fc-6e38-4652-a0a6-5d6783c503c7.md) · *ft*

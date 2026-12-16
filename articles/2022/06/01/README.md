@@ -1,8 +1,9 @@
 # 2022-06-01
 
-117 articles · [June 2022](../README.md)
+119 articles · [June 2022](../README.md)
 
 - [Letter: Unite pension plan had me choking on my porridge](1ae2cceb-b976-4dbb-bcee-e6e2366d59ab.md) · *ft*
+- [Letter: Dumping on Boeing ignores its great history](8255aef9-1fea-48ac-bc32-f72815ca28ac.md) · *ft*
 - [Letter: Winter could prove boon for London office landlords](c0400dab-b7c2-4897-982d-c1c10fb634d4.md) · *ft*
 - [Kishida capitalises on changing mood to shift Japan’s stance on defence](d08d6a19-8077-449d-b823-3d667baa308b.md) · *ft*
 - [Sri Lanka appeals for food aid as debt crisis worsens](c89a972c-df31-449c-a824-ba3ccd54a4da.md) · *ft*
@@ -10,6 +11,7 @@
 - [Why banning directors is a feeble fallback, even at P&O](ff4105e1-47dd-4d7d-90e3-01879cb290dc.md) · *ft*
 - [Further reading](19460286-4252-4166-8287-933e0dcb6189.md) · *alphaville* (markets)
 - [Ukraine war sparks rush for potash as global food fears grow](ed442384-8ede-4e47-98f6-9788d27fc6d3.md) · *markets*
+- [If my employer floats, how can I make sure my career will benefit?](9634df91-2420-462f-9827-e3c83a10c2a4.md) · *ft*
 - [Can HR executives make good CEOs?](38f762cf-d3f1-439e-b348-4c432cd54018.md) · *ft*
 - [Cool of the wild: how to style it this summer](93749d9b-7b15-4bd2-bf7c-9b4d6c106f5b.md) · *ft*
 - [Letter: Let fund managers spend a day with Africa’s farmers](30081f20-1eff-49ba-a20a-ed596eaf98cc.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-05-15
 
-83 articles · [May 2022](../README.md)
+84 articles · [May 2022](../README.md)
 
 - [Narendra Modi secures diplomatic wins despite refusing to break with Russia](c48463a4-0ecd-4aa2-8e2b-915e7a426a4f.md) · *ft*
 - [UK ahead of European peers on shift to working from home](81d6bc21-b010-4861-912c-db5ffa999c50.md) · *ft*
@@ -41,6 +41,7 @@
 - [‘The president should resign’: Sri Lanka’s Rajapaksa clings to power as crisis mounts](297276f6-5f21-4f65-9c8e-33154d00e785.md) · *ft*
 - [The real metaverse was the fun we had along the way](40f545c1-178e-43ef-8bac-6010c7781a77.md) · *alphaville* (technology)
 - [Live news updates from May 16: Putin signals acceptance of Nordic Nato agreements, China economic activity slows on Covid lockdowns](0477a4bb-6aca-4fe6-9000-cb8f74712bc1.md) · *ft*
+- [Live news updates from May 16: Putin signals acceptance of Nordic Nato agreements, China economic activity slows on Covid lockdowns](19388049-f378-4791-bfd5-0267416db5ea.md) · *ft*
 - [Live news updates from May 16: Putin signals acceptance of Nordic Nato agreements, China economic activity slows on Covid lockdowns](41486262-7c82-446d-bc52-eb3919820b84.md) · *ft*
 - [Live news updates from May 16: Putin signals acceptance of Nordic Nato agreements, China economic activity slows on Covid lockdowns](4351dc35-7650-4bf9-a9f8-98da22491415.md) · *ft*
 - [Live news updates from May 16: Putin signals acceptance of Nordic Nato agreements, China economic activity slows on Covid lockdowns](4619ed0f-bb7b-4889-bbca-0f173301fbc8.md) · *ft*

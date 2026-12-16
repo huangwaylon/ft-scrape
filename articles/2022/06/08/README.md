@@ -1,11 +1,12 @@
 # 2022-06-08
 
-143 articles · [June 2022](../README.md)
+154 articles · [June 2022](../README.md)
 
 - [Letter: Rallying to the defence of under-fire economists](0f5e7bb0-cb71-4994-a752-ab48106d565a.md) · *gillian-tett*
 - [‘Now or never’: Japan and South Korea seek a relationship reset](b430ea7a-1827-4ee7-b548-fe9b064d4e2b.md) · *ft*
 - [Letter: Climate impact rating can help tackle greenwashing](2adecce9-2564-4d7e-9787-237433c28feb.md) · *ft*
 - [Letter: Britons with Irish passports would face awkward test](20c3fcd5-46ac-4921-8b44-12c3bcce7d06.md) · *ft*
+- [Letter: USSR reminds us of the fate of work-shy societies](83259adb-0b4d-45e3-a69f-c32f270fa230.md) · *ft*
 - [Netflix: de-Faanged but still spending](4d947e5a-c57c-42cb-a4c6-e97ef7f1aed8.md) · *lex* (technology)
 - [Business needs a better childcare system](675ca153-f15f-4418-9e4c-0ab01efb4555.md) · *ft*
 - [B&B Italia owner sketches out plan to become ‘LVMH of design’](e2094520-3852-443f-b3f2-464a671942ba.md) · *ft*
@@ -29,6 +30,7 @@
 - [My fight with my family over a PS5](b0cbba6b-798a-461f-96a7-822a56f59ebc.md) · *technology*
 - [The Man Who Broke Capitalism — did Jack Welch destroy corporate America?](3f1ac0e6-f204-478d-8b64-54a699a12518.md) · *ft*
 - [History tells us UK interest rates will go up and up](e7829146-620f-434b-951c-176cb7036f06.md) · *ft*
+- [Under the covers of an industry no one talks about](6d2d7fde-5625-4192-9921-3d1cf1c8c77e.md) · *ft*
 - [Macron is playing a risky game on Ukraine](33040cd9-e0d5-4423-9bf5-7c971309b4b4.md) · *ft*
 - [Critics take aim at ‘wild west’ carbon offset market](9b02fcf7-9e04-4b71-ad14-251552d5a78e.md) · *markets*
 - [The making of caving film Il buco: ‘Maybe only God has been there’](b401717a-d7df-4483-b20c-32ff801035fd.md) · *ft*
@@ -61,6 +63,7 @@
 - [BoJ’s Kuroda forced to retract claim consumers tolerant of price rises](6e92fb44-e8cf-4c3c-994e-be0a07bbd5a1.md) · *markets* (martin-wolf)
 - [Moderna reports positive data for new Covid booster targeting Omicron variant](ce0597bd-70ee-4857-be6b-ccdb20bd71a0.md) · *ft*
 - [Saudi wealth fund takes $1bn stake in gaming group Embracer](2d25c368-f64f-4c4c-b5ae-a6c4da95d676.md) · *technology*
+- [The Lex Newsletter: why football fans lose their shirts buying shirts](7ad28fc1-d675-449f-b7db-e92fad8f19e2.md) · *lex*
 - [Spaghetti alle vongole — a Rowley Leigh recipe](9688dcc5-40df-46cd-af35-f89b71d9379e.md) · *ft*
 - [Ms Marvel, Disney Plus review — the franchise unveils its first Muslim superhero](1ca71894-4a1b-4ab7-9b19-63147a6b7778.md) · *ft*
 - [Older women wrongly denied more than £4,000 in state pension](7986972c-fad3-4283-987c-10d9b9a7fd12.md) · *ft*
@@ -68,10 +71,12 @@
 - [America is two nations barely on speaking terms](aa1fe12c-d5a2-4a1a-b6df-70b38894c4fd.md) · *ft*
 - [Europe faces a miserable few months ahead](c842f939-4011-47fb-a47c-bcd8b15ee27b.md) · *ft*
 - [Hedge funds file complaint to LME over cancelled nickel trades](e727e618-4c62-4428-8314-48b7b751cc91.md) · *markets*
+- [Mishcon IPO stalled for the ‘foreseeable future’](7a3438e9-c5c7-4d04-908b-0edb3b1511de.md) · *markets*
 - [Investors’ enthusiasm for the metaverse remains overheated](587d1d4f-6215-47af-92ff-07cc27ab4625.md) · *technology*
 - [End of ECB stimulus to leave demand ‘void’ in corporate bond market](c7f1c176-3e19-45fe-958c-a02ef5bcea1a.md) · *markets*
 - [Credit Suisse: chaotic drift requires a steer from Gottstein](b3b8e2a8-36c9-4c2c-906f-3c07082fde3b.md) · *lex*
 - [TikTok executive to ‘step back’ following FT probe into aggressive work culture](174ed2e2-f88e-4759-9a7f-133629aab94a.md) · *technology*
+- [UK’s biggest fertiliser producer CF Industries to shut plant as energy costs bite](736739a3-780d-4480-a398-37ce1edf99e8.md) · *markets*
 - [BioNTech/pancreatic cancer: mRNA jabs may tame a savage disease](5caa2228-e4f5-49b3-8136-a89ed5655b5b.md) · *lex*
 - [Iran criticised by UN watchdog members over nuclear activity](a6de3477-4c70-4aed-a40f-f64238a9b8fa.md) · *ft*
 - [Introducing: Hot Money](0bf44bd8-40a7-425b-8ec0-474686bac184.md) · *ft*
@@ -82,6 +87,7 @@
 - [Film-maker Cooper Raiff on going from Uber Eats to delivering a Sundance hit](46c031c7-c63f-46bc-b5e0-ee5d5e685da1.md) · *ft*
 - [Is the global housing market heading for a downturn?](0a10c833-ccc7-45ec-b2a6-3449b50ffaed.md) · *ft*
 - [The US’s lack of ambition risks losing Latin America](5e579b12-e0c1-41c0-8600-ae394ef48c8f.md) · *ft-view*
+- [Nigeria’s presidential election to be fought by wealthy political insiders](1cf1cb8a-eb2f-475a-88a0-f49b2e845ffc.md) · *ft*
 - [UK generators warn windfall tax threatens green investment](63c29b10-2aba-45d6-9c53-73f6ae15ebfc.md) · *markets*
 - [Time to lift Trump’s tariffs on China to fight inflation](30b10942-7d43-4d7b-ba74-925fb167d043.md) · *ft*
 - [Euan Blair start-up valued at more than $1.7bn](9276fe5f-e3a3-48e4-9635-b3ca63d99e80.md) · *ft*
@@ -106,6 +112,7 @@
 - [Cabinet divisions break out over UK plan to override Brexit treaty](1acd84fe-bac8-4e16-b4b7-750016d37ee8.md) · *ft*
 - [Boris Johnson makes boosting economic growth his top priority](ddb9cebc-6aae-42c5-b103-8bd57c149f41.md) · *ft*
 - [Apple to shift some iPad production to Vietnam amid China supply chain woes](b98cd2ae-6908-4763-b57d-fee1a95af69e.md) · *technology*
+- [FirstFT: Apple sidelines Goldman with new lending service](ccff0709-3bb5-4e55-8a19-ff8808ba3656.md) · *ft*
 - [SoftBank-backed warehouse robotics group doubles on trading debut](fbbd2b79-495d-41a3-a433-4cd63da0f2f9.md) · *markets* (technology)
 - [Fintechs paying later for early promise](262c1ac3-afba-4f66-8a48-9fbf2983b625.md) · *technology*
 - [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](01fcda83-1b59-430f-966e-a8fbce9a9b50.md) · *ft*
@@ -131,12 +138,16 @@
 - [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](9f6aa302-e477-4fc5-af9c-f06f99dd385a.md) · *ft*
 - [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](a97e9565-a501-4b32-9187-6b30ebb0a699.md) · *ft*
 - [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](ae45ac97-3ec3-4f59-98c2-2fceabaa1992.md) · *ft*
+- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](bf6c85da-fc22-4372-9b58-235bdd941007.md) · *ft*
 - [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](c1e4355f-afee-4cd1-9b71-cff097f4a16a.md) · *ft*
 - [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](c3d34839-fd25-4299-bc18-c40ffbe4c3e8.md) · *ft*
 - [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](d16aafd1-9c3f-4c23-b967-467ca18f97ce.md) · *ft*
+- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](d4b2735f-0cdb-48f8-a301-0564b8822087.md) · *ft*
 - [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](d6cca9a3-62e8-4913-bcbf-0f5616d2700e.md) · *ft*
 - [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](d90dc529-4e25-4dc1-a5d5-7074eb4e128d.md) · *ft*
 - [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](ed50265d-8864-4877-a6dc-127089f9a224.md) · *ft*
+- [Brookings Institution places president John Allen on leave amid FBI probe](8030d63d-51ef-4793-9de6-4d461d147d9d.md) · *ft*
+- [Letter: France’s capitulation in 1940 has Ukraine parallel](69b9b897-a4e3-4a3f-9831-3fef6dbb09f9.md) · *ft*
 - [Letter: What manufacturing input prices say about the future](bc9e9282-c45f-412f-9b0b-5face3ad3765.md) · *ft*
 - [FT Crossword: Number 17,116](1b7f71b9-77f6-4d20-8b25-a545059070aa.md) · *ft*
 - [Letter: Global upheavals demand greater human solidarity](dc2ecb50-e263-4eca-85d8-277776997d59.md) · *ft*

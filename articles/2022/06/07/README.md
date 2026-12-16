@@ -1,6 +1,6 @@
 # 2022-06-07
 
-145 articles · [June 2022](../README.md)
+151 articles · [June 2022](../README.md)
 
 - [Letter: Tether shows there’s no such thing as a free lunch](ca8ecdc3-61c3-4047-8d0f-8ba56b41da4f.md) · *ft*
 - [BYD pollution probe heaps pressure on China’s stuttering electric vehicle sector](1b61d2e2-c635-46b4-9e21-3a1ea0a5fecf.md) · *ft*
@@ -29,6 +29,7 @@
 - [Taiwan: preparing for a potential Chinese invasion](0850eb67-1700-47c0-9dbf-3395b4e905fd.md) · *ft*
 - [Cosmos launches ethereum ETF in Australia](b534fb11-a716-49e3-835d-5d9e81f57fb7.md) · *markets*
 - [American Symphony Orchestra review — superb soloists in a mixed evening](59bc8b44-cf74-4ff7-b4f9-ccd2433e0223.md) · *ft*
+- [Inventive opera Violet launches Aldeburgh Festival — review](567f80c2-4ce1-4fa0-a1b5-2b4c3e4f5673.md) · *ft*
 - [EU’s strategic autonomy requires new investment momentum](40756ab8-7307-45d7-aaee-eb33efe16f37.md) · *markets*
 - [Buy now, pay later must be regulated — now](c8496683-f7c6-4ac8-9a56-afab237ebcb1.md) · *ft*
 - [Making money from screen time](13d456a0-2572-42dd-ad2c-a68d21724dbf.md) · *technology*
@@ -59,6 +60,7 @@
 - [Lessons from a backlash over a CEO’s sexist comments](edf8f66c-b14e-48d1-b83d-039f602b5d05.md) · *ft*
 - [Biden offers US solar industry a ray of relief](aafbcb54-2e47-48c0-8814-a30cd3033968.md) · *ft*
 - [Class war > rate hikes](4e3327f5-473a-4e76-b04d-e5d884219deb.md) · *alphaville*
+- [Hot Money: porn, power and profit](762e4648-06d7-4abd-8d1e-ccefb74b3244.md) · *ft*
 - [From new headsets to a VR bar — fantasy meets reality](12b7e642-cd54-4b2c-aae5-f2b42c1543f7.md) · *technology*
 - [There will be blood](0239a35f-53f7-4d96-b39a-417ff2bc7db7.md) · *alphaville* (markets)
 - [Dolly Alderton’s Everything I Know About Love on BBC1 is a raucous portrayal of early adulthood](dfde8ccc-b393-4976-b03a-7799c2299175.md) · *ft*
@@ -69,6 +71,7 @@
 - [Turkish lira’s slide accelerates as Erdoğan vows to continue slashing rates](4f56465e-d315-4502-b117-6dbd833e02e7.md) · *markets*
 - [Germany backs Baltic demands for more Nato troops](1b1dde56-15d5-4e72-973e-70db963df43f.md) · *ft*
 - [Boris Johnson’s hollow victory is a bad outcome for Britain](cb180dfd-8c86-47a6-9339-1cacbb7ae4a3.md) · *ft-view*
+- [The awkward silences in our cities’ streets](6a485573-f871-4f2b-8de3-a082a8bdc057.md) · *ft*
 - [EU agrees deal to ensure fair minimum wages for workers](88a27533-d187-4a45-a088-6da1c55b3a51.md) · *ft*
 - [Financial advice for young adults — FT readers share their tips](1d71cdc1-5a7d-464a-9d82-bbf7b29a4656.md) · *ft*
 - [The Facemaker — how plastic surgery emerged from the horror of WWI](1752dcc8-9189-483e-adee-ca33a098e230.md) · *ft*
@@ -122,6 +125,8 @@
 - [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](5359d1b4-5643-4a19-85c1-a474a413c25b.md) · *ft*
 - [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](57398e27-ab8a-4297-8e78-712bf28696a4.md) · *ft*
 - [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](5773c8a9-8c93-461d-882d-552c44272aec.md) · *ft*
+- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](64e1ca0d-38d4-4e21-9c1a-45fd7a46cd89.md) · *ft*
+- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](669c111e-ea31-4a6b-81a8-fd631f6f26b3.md) · *ft*
 - [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](74d6344c-d62b-485c-b7ed-152e292b2ac2.md) · *ft*
 - [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](886c4b4f-e6fc-4eb9-a19b-355169d803da.md) · *ft*
 - [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](903ab429-b605-4eb7-9380-0380b3611018.md) · *ft*
@@ -144,6 +149,7 @@
 - [Letter: China irked by Taiwan title](f07eefbf-fabd-4833-8e5e-0f6c6870e985.md) · *ft*
 - [Letter: Making Russia pay — politically and legally](d097799d-cb37-46b0-a6bf-9e768104fb6d.md) · *ft*
 - [FT Crossword: Number 17,115](3218870f-09c6-4fcd-bd72-e6ef8cec77cc.md) · *ft*
+- [UK ‘gambling’ with financing of its flagship levelling up fund, MPs warn](5cfbfe9d-767f-4ffb-99f7-7981c2cfde32.md) · *ft*
 - [UK ministers’ attacks on judges undermine constitution, MPs and peers find](2bcfd512-6d88-41f3-a4b4-bdaaee0e8d01.md) · *ft*
 - [NHS to face biggest shake-up of leadership in decades](a0275b92-e507-4f4c-8367-a47a787e423b.md) · *ft*
 - [Tesco rebuked over greenwashing in adverts for plant-based food](262012c0-9781-4d02-82af-bf575d9a8c6d.md) · *ft*

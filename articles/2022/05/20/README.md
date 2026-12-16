@@ -1,6 +1,6 @@
 # 2022-05-20
 
-136 articles · [May 2022](../README.md)
+142 articles · [May 2022](../README.md)
 
 - [Letter: If a housewife can see rising prices, why can’t the BoE?](f682ba11-d7dc-4ff5-b2e0-f337c5ddcc51.md) · *ft*
 - [Letter: Online sales tax is a good way to raise revenue](7e5f5a58-b1b3-4d6f-a7ab-323f4b65d61b.md) · *ft*
@@ -10,7 +10,9 @@
 - [Why superyachts are still a buoyant business](81b138e0-d706-4ba4-b3b8-15cc635a3d9f.md) · *ft*
 - [UK government is in semiconductor mess of its own making](5813c978-0a87-44ce-9335-b7c382d842c8.md) · *technology*
 - [Letter: The framework to make aviation take off](5ef2224f-81d3-4775-becd-08577a4565e2.md) · *ft*
+- [Letter: Nixon’s trip to China did not pass in silence](d321c42b-46d2-457e-ad88-98ccff9a9acc.md) · *ft*
 - [Letter: A ‘just culture’ approach will result in lower audit failure rates](39d8c3be-eece-4c28-b55a-6acffa4f9829.md) · *ft*
+- [A Warhol, a wild back-story and today’s art market](bc61a96c-2f12-409d-b9fe-ed0c63a42960.md) · *ft*
 - [What are investors supposed to trust in now?](caf34f2c-f826-4015-ac2e-cfaac7429a8e.md) · *markets*
 - [Luna collapse highlights crypto exchanges’ role as gatekeepers](5a3b6fe9-329c-4c97-9f2b-3b00edeb0618.md) · *markets*
 - [Death notices for the city are premature](d4700dba-e875-4283-b5af-8ef27d24f203.md) · *ft*
@@ -35,6 +37,7 @@
 - [Behind the Money is back!](21a53635-d72e-44ed-8b94-f49ef574dcd6.md) · *ft*
 - [Singapore’s Grab cuts losses as region lifts pandemic restrictions](e407aa44-5874-4d63-9ba0-038dadf70635.md) · *technology*
 - [Joe Biden waters down Indo-Pacific Economic Framework to win more support](91207c37-c9bd-4737-abf5-afc71200f8a1.md) · *ft*
+- [Ukraine war gathers support for Balkans’ EU membership bids](d9b8ab87-29d5-45a5-9d98-53f38cb40110.md) · *technology*
 - [UK retail sales jump despite surge in inflation](2194567a-31c1-4a34-827e-032dcd96ff1f.md) · *ft*
 - [M&C Saatchi agrees £310mn takeover by Next Fifteen](75dc227d-de36-49cf-92d2-7e48124e5c14.md) · *ft*
 - [US law firm denounced for joining event to mark Hong Kong security law](efc91e6f-b990-40bb-bab0-6ff1dfbea5ee.md) · *ft*
@@ -45,8 +48,10 @@
 - [Elon Musk denies harassment allegations](236f55ef-13e8-4c12-9472-d3e91312a497.md) · *technology*
 - [Wall Street stocks flirt with bear market as growth concerns mount](5ab84b8f-61a3-4c04-a9e6-bae91e98e49d.md) · *markets* (equities)
 - [Stylish travel accessories to take you ahead of the pack](3f0831b6-071f-4089-b3da-245254880a8a.md) · *ft*
+- [Outback and beyond in Australia](d9ecc318-8090-4516-b046-9f301acd4c58.md) · *ft*
 - [Who said camping gear can’t be sexy?](431a80d9-3dbf-48ed-9a8c-af7d4000e615.md) · *ft*
 - [Boris Johnson’s Downing Street shake-up needs to succeed — and fast](705bc3b0-17db-49b6-9735-c697b367ed51.md) · *ft*
+- [McDonald’s departure from Moscow marks the end of an era](d7b9fd01-3273-4c0b-839d-97d5f2003256.md) · *ft*
 - [Italy imports more Russian oil to feed refineries](83fa3e90-e36d-463a-a4db-9ea24f22964f.md) · *markets*
 - [Bank of England chief economist warns on UK’s strong ‘inflationary momentum’](f79eb176-9ec9-47da-b293-b08a9fbd85ef.md) · *ft*
 - [Note to central banks: keep it simple, stupid](b58afd5b-e74c-4497-bc1a-d78f83670eaa.md) · *alphaville*
@@ -59,6 +64,7 @@
 - [Authenticity by Alice Sherwood — the fight against fakery](a3e879df-416f-43a3-a723-4778a13f8932.md) · *ft*
 - [The home in 50 objects from around the world #30: a Dutch doll’s house](76b5c6db-75d1-427b-9e11-3679a4d5d6d4.md) · *ft*
 - [Mary Halvorson explores sonic extremes in Amaryllis and Belladonna](eb06fefa-1598-4d76-9333-5c6d1d29e2ce.md) · *ft*
+- [Chums by Simon Kuper — the Oxford breed of political bluff and banter](ce9c0387-89d3-407e-b50e-bcf127f7a292.md) · *ft*
 - [I’m worried about Gove’s ‘street votes’ plan. There’s enough tension over the jubilee street party](6358af55-11c3-4270-a9cb-2abf682e58aa.md) · *ft*
 - [Harry Styles’ boy-next-door appeal persists with new album Harry’s House](fe7daea1-253f-468e-b3e6-c9e3aaebdb1b.md) · *ft*
 - [The coolest kit for a summer garden party](5e20dae4-120c-473f-b475-285fc0baa06e.md) · *ft*

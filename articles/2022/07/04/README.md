@@ -1,31 +1,116 @@
 # 2022-07-04
 
-27 articles · [July 2022](../README.md)
+112 articles · [July 2022](../README.md)
 
 - [Letter: Pension schemes damaged by bond market valuations](ab694d8a-da43-4d2e-9ead-5ff1353cda3d.md) · *ft*
+- [Letter: Truss plays blame game over Northern Ireland](460a83c1-ae58-41f2-a360-11278443dca6.md) · *ft*
 - [Meet the founders with the boomerang factor](62d23954-cc4c-4f2e-ac84-fcec8b2a60f6.md) · *ft*
+- [UK motor insurers headed for underwriting losses as inflation bites](5dca87fb-1e03-4309-8a4a-01dee4fe4748.md) · *ft*
+- [Crackdown on UK company directors who abused Covid support schemes](a71e21a6-b07e-47c4-a1e0-e85c751eff0e.md) · *ft*
+- [Credit Suisse struggles with backlog of new wealthy client accounts in Asia](e02c676f-0d62-4fad-811e-4b308f3c64f6.md) · *ft*
+- [Michael Lewis: ‘The thing that really works for Trump is: the system’s rigged’](af3448b7-3908-4a24-85a1-1ec4dea55390.md) · *ft*
 - [Pop-up leaders and flexible staff are ready for a new crisis](c317ebc6-5930-485b-b9b2-8fc95406a65a.md) · *ft*
+- [British Rail: A New History — a timely reminder of how to run a railway](f97bc627-bf5a-4094-ab9b-7e0430f9afed.md) · *ft*
+- [Aurora James has changed the way America shops](d9553ac6-a727-4ce3-b93d-5de082006035.md) · *ft*
+- [Letter: Xi’s visit to Hong Kong will scare off businesses](b7d108b1-2000-486b-811f-ca555c1030cc.md) · *ft*
+- [Letter: Energy crisis could be spur to much-needed EU integration](b1c45f7b-89a7-43a9-a4b3-c1b03d1d4616.md) · *ft*
+- [Music executive Amanda Ghost: she’s the boss — and no mistake](016c55ae-5e9f-44ff-8c8e-b5a164253c95.md) · *ft*
+- [Banks cannot escape a gloomy economic outlook](45bb3a26-c4e0-4afb-9b86-f5574d2462f8.md) · *ft*
+- [Black Bird, TV review — true story of a convict trying to catch a killer](15c9b374-d838-48c7-b017-d51b36c18dfc.md) · *ft*
+- [The inflation blame-game will lead to bad outcomes](feabcdca-8f7d-47ee-8bc1-dd30c23b9354.md) · *markets*
+- [Serving for the scoop: tennis as a journalistic tool](23026baf-8532-4a98-8ea4-a9aab4b2a632.md) · *ft*
+- [The best new science fiction books — carry on screaming](45be842e-8645-40ac-8a9f-4944b7656449.md) · *ft*
+- [ECB to warn eurozone countries over crypto regulation](50388307-08a8-4330-be8e-ff17f41e8e13.md) · *markets*
+- [Japanese court ruling poised to make Big Tech open up on algorithms](f360f766-7865-4821-b740-ca0276efec19.md) · *technology*
+- [Emerging markets are in better shape than you think](25701623-8322-4af8-a34a-bb7f289bb846.md) · *ft*
+- [Economist’s arrest ends last vestige of liberal influence in Putin’s Russia](76feacd1-235b-4b7f-990a-0ea75069614e.md) · *ft*
+- [Wirecard’s former top accountant admits forging documents for KPMG special audit](04e53da2-e9ea-4b8f-89ab-de8bcd965805.md) · *ft*
+- [Bitcoin fund fees tumble amid ‘crypto winter’](dc1cf04a-fd07-42a9-94e6-c302a1d655f7.md) · *markets*
+- [Podcast review — Edge of Reality shines a light on a troubling genre](f133f472-8304-4414-9795-e5e76a13b30c.md) · *ft*
+- [Conservative proposals flop at US AGMs](a387e305-6592-41f9-9ef4-8e4170042154.md) · *ft*
 - [Ukraine prepares for reconstruction talks with international partners](dc16961e-96ff-4688-82cf-4c7672659c1a.md) · *ft*
 - [Beijing announces interest rate swaps with Hong Kong after Xi Jinping visit](7e7bd3b4-10e7-496f-b0b6-e613a2415da0.md) · *markets*
+- [Further reading](edec7e09-6ce0-4d23-9f2c-a1da6415792c.md) · *alphaville*
+- [Beijing silent over Xi Jinping’s brush with Covid-19 in Hong Kong](5dea4ed7-5370-4679-b3ca-d2745c03d5fb.md) · *ft*
 - [European stocks rise as traders assess health of global economy](69541f92-636b-458c-be8f-b79d6e1371d6.md) · *markets* (equities)
 - [Poor census turnout in Scotland harms those in deepest need of public services](a3d11dee-9bda-47e6-b05a-4dbab68fe90d.md) · *ft*
+- [Turkish inflation nears 80% as Erdoğan’s monetary policy takes toll](20f4ee66-8a1a-406a-85ff-9d755fdc9c9b.md) · *ft*
 - [AustralianSuper adopts ‘defensive’ strategy after first loss since 2009](8ffd8a8b-1583-43bd-8f15-d7e7242874d2.md) · *markets*
+- [UK faces first national train drivers’ strike in 27 years](4203c6db-0c98-44c4-9a91-acfa227c313a.md) · *ft*
+- [Where US green policy goes next](19d90922-ead9-42bb-9b66-ebaa40055dc5.md) · *markets* (gillian-tett)
 - [Erdoğan is an infuriating but indispensable ally](c6300920-f8ed-4897-99bc-fa9e749de3cd.md) · *ft*
+- [Emmanuel Macron reshuffles cabinet to prepare for difficult second term](519bf8aa-5882-42cf-b531-5f1a76efe2c7.md) · *ft*
+- [Global ‘carbon club’ that dare not talk of tariffs](1cf362d4-18e0-4163-b749-c86b1f8714b0.md) · *ft*
+- [Abducted Canadian billionaire Xiao Jianhua faces trial in Shanghai court](c79b4813-6701-4d5b-8321-4af5ed413488.md) · *ft*
+- [EasyJet executive quits over flight chaos](626b8875-5c52-4831-97c4-e53fa1cfb54c.md) · *ft*
+- [Five stars for Adele in Hyde Park — showstopper triumphs in hometown return](3fb0db67-6a4d-4817-8961-7d4f06494fc4.md) · *ft*
+- [Germany warns of ‘historic challenge’ as trade slides into deficit](6f325773-bf8a-4e28-9fc1-6bc986ee90fa.md) · *ft*
 - [Alibaba: Ant listing approval would help China stocks return to normality](2eed3b83-b076-4fd0-901a-3676a923327b.md) · *markets* (equities, lex, technology)
+- [Levelling up needs Conservatives to go back to the future](18172bd2-f954-4039-856c-d030dcf21ecc.md) · *ft*
+- [Property magnate Cevdet Caner joins Aggregate as chief executive](7c2ccf73-97e3-4b9e-9cc0-470e037b6de0.md) · *ft*
+- [The inflation-proof economics of drug dealing](b615c37b-7da1-4b94-934d-b68a261e6f6a.md) · *alphaville*
+- [Overturning Roe will deny women life-saving treatment for late miscarriages like my own](68dd2cc2-828d-4d00-8ccf-176dbb56d25f.md) · *ft*
 - [Uniper: the pain from Germany’s gas crisis will be widely shared](542e4679-1315-413b-a493-4675d5ef213f.md) · *lex*
 - [Kellogg’s loses UK legal challenge over new government sugar rules](345601b6-7729-46a6-925d-4a487ad3a39c.md) · *ft*
+- [UK Power Networks: inflation prompts bout of vendor remorse from Hong Kong investor](a0e45ca1-a73d-408f-a9e5-925cb215a0d5.md) · *lex*
+- [Should you brave fuel queues and blackouts to keep holidaying in Sri Lanka?](5c209576-8385-4eec-916f-ff3bde22b9f3.md) · *ft*
+- [Italy glacier collapse triggers avalanche killing seven climbers](3b1b5047-4a98-4e67-bb77-ca9399d379da.md) · *ft*
 - [Vladimir Putin urges generals to carry on into Donetsk after fall of Luhansk](97b5befe-be56-4377-a359-4a72ba8ed33a.md) · *ft*
+- [UK politicians raise alarm over Chinese CCTV providers](dc74d6ea-8238-456f-9512-931a8cd0656e.md) · *technology*
 - [FT North America Innovative Lawyers 2022 open for submissions](c839cf6f-bb68-4189-b512-984c7b042d8b.md) · *ft*
+- [Draft Chile constitution puts environment and indigenous rights at its core](25a20fc7-ae6e-4fe7-82a4-26635b3e96b8.md) · *ft*
 - [Obituary: ground-breaking theatre director Peter Brook dies at 97](2be5d583-2af6-4573-9f82-491f95ebd742.md) · *ft*
+- [Financial services and augmented reality](9fd75817-1ee1-4a44-8d77-bc26a5747aed.md) · *ft*
+- [Ukraine says national recovery plan to cost $750bn](aa657002-2269-433f-a1e3-cbf98b0aec27.md) · *ft*
+- [US probe concludes unintentional Israeli fire probably killed Al Jazeera journalist](a1fdea5c-a4da-4734-8fd3-ea3cd14c7187.md) · *ft*
+- [UK ministers rebuff request for help in reopening fertiliser plant](c2cccaa6-57cf-4734-a6a5-e542b861af89.md) · *ft*
 - [Intensive industrial energy users to warn UK ministers over gas rationing](81132bbe-2b8f-4a14-ba82-f0235ea135cb.md) · *ft*
 - [Boris Johnson knew about misconduct allegations against disgraced MP](8f9034da-7582-47dd-abeb-20f386b1e87a.md) · *ft*
 - [Keir Starmer criticised for ruling out UK return to EU](f91a57d4-fc92-4054-97d8-f5d19e0b606a.md) · *ft*
+- [EY boosts accountancy title inflation by dubbing senior staff ‘partner’](27af43aa-121c-4dae-a086-ea9f7d5a2b31.md) · *ft*
 - [Vauld vault empties in crypto crisis](4f545a7e-bbc6-491e-af1a-eea7609212c4.md) · *markets* (technology)
+- [As Silicon Valley welcomed Vietnam leader, Hanoi tightened tech laws](d1f8a529-02d0-42b5-bf72-b838618584ad.md) · *technology*
+- [FT Crossword: Number 17,138](02414102-7b5e-448b-bba2-43da545b8f80.md) · *ft*
+- [Letter: Why stay-at-home option can end the holiday blues](4939e1c8-873a-4ecc-bcf0-ef4bd0408c8c.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](08612602-51da-44fb-a3d6-6db19a575bbe.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](0a2cc77a-31fd-4045-817f-4c5e0efec796.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](14c3376c-162e-46b8-8d4b-36f84964c6c4.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](167b5380-ea04-4155-9081-5cfbbda8d21c.md) · *ft*
 - [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](173ebdaa-591e-41db-b114-351c66976f42.md) · *ft*
 - [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](1a5df735-9b91-4012-a9e7-3660badd42b9.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](2672350f-a076-4738-b017-7d332e30ab74.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](26af8c06-812c-4812-98e9-5e748539872e.md) · *ft*
 - [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](3674d938-dd3a-4df7-9c16-214b5f847273.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](394fbb6e-845e-413d-a8fb-0de7eff01046.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](3d7b31fe-e316-47da-ab64-41633a14e43d.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](49b2222b-c055-4c5c-ba17-a27d71ec2ec7.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](54498d95-3def-428f-a890-9568e88e793a.md) · *ft*
 - [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](59d4aaa7-9b61-4dde-ac74-d672ac51063a.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](5d76afb8-db8f-4617-8bd6-152fdbaf0f45.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](6079a074-478b-4866-9670-b5ae68168169.md) · *ft*
 - [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](6a4dd218-7fbf-48a0-98a2-685a4467359a.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](813bb7b0-5936-4ad5-8b75-3d95a349bd6b.md) · *ft*
 - [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](84486581-3c29-4ada-a530-bb27f3a8ceea.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](8999440a-e1a7-459c-8850-2fc5e5ec4923.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](90571455-4682-421a-b9ae-106ae015abf8.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](93458858-0102-4664-8bf1-6e87508a9011.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](9c13506f-816f-42eb-bed0-8552e7eba445.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](9c436099-7615-4f31-83d5-46fb01f02f00.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](a4095dea-6149-4b62-ac8c-3ee66b22f67d.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](a4e93aae-1ed8-4707-b1c0-51b744bc54ea.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](a54be72b-f771-4b72-8fd5-f589869fc7fe.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](a5e98de0-f2e8-46d8-951b-78e1d6d68ef1.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](abe6103a-ad98-4a94-8b1c-764174c9bca9.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](abf77fee-7894-4471-bbd6-65ff0b4f2974.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](ad7088f5-08f8-4e91-9319-50fec6886b4e.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](ae43529f-a849-483c-a1e1-2ddecdebb7c4.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](b9176727-6b94-439b-a5c8-ed06ff2dcc11.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](bd2ccc2c-1bc2-48d0-ad25-859ade7f6170.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](cbacf339-8c1d-417d-8204-104f2a2fa607.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](d12017c7-c32a-4783-9073-4c00513778c7.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](d49c211a-52c5-47f3-bab5-1d2fd2154685.md) · *ft*
 - [Universities in England to crack down on degrees grade inflation](334bbc66-3ccb-4f6c-986b-a8d46f3801b0.md) · *ft*
+- [Letter: Fifty years is an eternity in America’s abortion debate](5405d517-10ad-4d1e-b8f6-61f795126196.md) · *ft*
+- [Hong Kong’s IPO market still lags behind other exchanges](54ab01ca-2d2c-413f-8eb5-c3d1380c9282.md) · *markets* (equities)
 - [Letter: Franz Joseph’s warning applies to Moscow today](c203bd7f-4604-4edc-84d4-bb6736f7a3fe.md) · *ft*
+- [Letter: Value of Britain’s EU membership becomes clearer by the day](1a3feacd-5aaa-435f-992d-0986ffe31f4e.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-05-25
 
-140 articles · [May 2022](../README.md)
+151 articles · [May 2022](../README.md)
 
 - [Letter: Big companies should pay suppliers more promptly](5fa1bde9-c257-447f-af9f-a90b3176d25f.md) · *ft*
 - [Letter: How setting targets for business has Soviet echoes](5b6e9880-1d17-4276-9edc-2e432352566f.md) · *ft*
@@ -8,15 +8,19 @@
 - [Beijing clamps down on elite students after lockdown protests](5cc39f12-0a34-4059-ac88-a5a6f2a85554.md) · *ft*
 - [Welcome to your office in the metaverse](3040952c-b107-46bf-94a2-afc3e8bf61ce.md) · *ft*
 - [Stellantis and Samsung to build $2.5bn battery factory in Indiana](01fc7b9c-dc91-4f6a-bcd1-a8f87749c79f.md) · *ft*
+- [Don’t hope for simplicity from the City’s Russia export ban](2db0fc72-4f0c-49d8-819f-920df27b608f.md) · *ft*
 - [Kylie Minogue, uncorked](b450dae5-e8f9-42d5-b1ca-ea214046c13e.md) · *ft*
+- [Letter: City real estate holds key to future of urban transit](39419b55-8adf-4e39-bd32-15122605d100.md) · *ft*
 - [Letter: As a schoolboy I witnessed a wartime Boeing disaster](b76a2c72-b4e8-4681-afae-edbc89e74b03.md) · *ft*
 - [Letter: Western arms transfers risk fuelling Ukraine corruption](dce6c908-ce3c-4565-87d7-dda72ccaf99a.md) · *ft*
 - [A crypto vibe shift?](4e7f507c-c467-4863-bb69-92fbed6a3d7c.md) · *markets*
+- [Can engineers find a magic formula for investors?](1c854ec7-28fe-45d2-b322-5b3b9dc555b2.md) · *ft*
 - [Prologue pushes ahead with start-up accelerator despite tech sell-off](a43ad15d-6f74-4af6-880e-8b8956269ee3.md) · *technology*
 - [German companies struggle to be heard above the noise](2709ed82-2976-488e-9772-e3fc86bec1c1.md) · *ft*
 - [From The Simpsons to Bob’s Burgers, voice actors are the unseen stars of the screen](f11026e0-79db-4888-8c49-b53cc608c678.md) · *ft*
 - [Two years since George Floyd’s murder, healing remains elusive for Minneapolis](7802afe1-ca09-4aef-8485-0c9d8cdea980.md) · *ft*
 - [Kazuko Miyamoto’s highly strung New York show leaves us wanting more](0cec3a93-b4ba-4fcd-bbf4-a13fe2691e17.md) · *ft*
+- [Only 10% of German ESG funds shun controversial assets, activists claim](372c9402-4702-4a45-940e-02d60f7d79d6.md) · *markets*
 - [Where are all the workers? The US states and sectors with the tightest jobs markets](9c5b5025-a995-494c-83a5-65ef04952a1a.md) · *ft*
 - [Military briefing: battle for Sievierodonetsk shows Russian strategy in Donbas](551a56d8-8cce-480d-b222-b0ef137bbacd.md) · *technology*
 - [UK energy suppliers braced for backlash as bills set to soar again](d0014b13-93a6-4154-b43d-2875d4084cf2.md) · *markets*
@@ -39,6 +43,7 @@
 - [Are consumers . . . just fine?](8837cf10-51ab-4808-9d70-134d25de76ef.md) · *unhedged* (markets)
 - [EU seeks new legal pathways for Russian asset confiscation](6722b6c2-b915-4488-a72d-56e286e7df87.md) · *ft*
 - [UK government clears £4.25bn Chelsea FC sale to Todd Boehly](7257acdb-d96d-491c-8e68-82e11d8e424d.md) · *ft*
+- [Tech stocks: savvy short sellers make 34 per cent profit from the rout](2e980265-8122-4c72-98b1-6fc68588c076.md) · *markets* (equities, lex, technology)
 - [Further reading](4f84d4e3-8b47-4183-858f-4f9c0672a726.md) · *alphaville*
 - [M&S warns consumer squeeze will hit profit growth](38ea1d0b-9cc8-4aca-bebe-e445b53ff6d1.md) · *ft*
 - [Pfizer warns of ‘constant waves’ of Covid as complacency grows](8244af52-26ba-4676-961a-c57f1d4892e8.md) · *ft*
@@ -62,8 +67,11 @@
 - [Crypto/Luna: exchanges are likely to be the only winners](f4667f0d-4dab-4f5b-a906-9afc332bb1d8.md) · *markets* (lex)
 - [The Terra/Luna hall of shame](40c06a4f-3586-40be-b5ad-b836b5dcdc0d.md) · *alphaville* (markets)
 - [Boris Johnson should heed warnings from the Australian election](9041dd37-8845-4602-b0a6-138450c4988b.md) · *ft*
+- [The Men by Sandra Newman — a world without the Y chromosome](31549ed3-a546-4ba6-965e-af793e22837e.md) · *ft*
+- [China’s premier issues stark warning on economy as growth stalls](14f6651f-b727-45e5-8370-7dfb245381a7.md) · *ft*
 - [Total takes 50% stake in wind and solar developer Clearway with $2.4bn deal](c5149ac6-ef18-45e1-90a9-2cb1e7a83d97.md) · *markets*
 - [Venture Global to build $13bn LNG plant on US Gulf coast](ef4a6f6d-5bb7-4760-8992-a8cdcd065574.md) · *markets*
+- [Even Sue Gray’s scathing verdict is little threat to this prime minister](27b5070f-1f1e-40e2-bb4c-a4acfd831e13.md) · *ft*
 - [Crickonomics by Stefan Szymanski and Tim Wigmore — stumped by the data](84b955a4-4e50-44f9-a793-cd1dbffb81df.md) · *ft*
 - [ECB warns a house price correction is looming as interest rates rise](4ca7ff91-35bc-428e-8690-e3617afab47c.md) · *ft*
 - [TotalEnergies: renewable deal puts French major further ahead](4923ff01-9a79-4576-947c-8a4b0e34d54f.md) · *markets* (lex)
@@ -71,9 +79,11 @@
 - [The popularity of Paxos puts pressure on paradise](f9c752b5-f369-41be-b7b3-dc51ef755bea.md) · *ft*
 - [Glencore: re-rating beckons after closing the book on past malfeasance](3e5298c7-412f-41ad-a2aa-9c02a68aa8d7.md) · *lex*
 - [Boris Johnson tries to shift the focus from partygate](56716d7c-337c-4db7-bca7-4d2ff45be1d4.md) · *ft*
+- [France breathes a sigh of relief as Kylian Mbappé chooses to stay](213255bd-11b5-4c04-af77-763e6c609628.md) · *ft*
 - [Sophie Ashby brings her interiors ‘mothership’ to Blewcoat](b80f8019-9d39-41e9-ad31-002a7ca775f8.md) · *ft*
 - [The coming wave of ‘boss loss’](e5b36517-337e-47c3-a9dd-bd8c89dcef71.md) · *ft*
 - [People Person by Candice Carty-Williams — gone missing](7930cef0-8976-41f9-896b-fc0efee626a5.md) · *ft*
+- [When it comes to monkeypox, we must look to history](2067e6bc-6056-460f-a79e-12fdd3685ec3.md) · *ft*
 - [How Covid wrecked UK railway finances and sparked strike threat](f3dabbcb-141d-4f02-b136-a00cb82a0ad2.md) · *ft*
 - [Brussels outlines plan to facilitate seizure of Russian oligarchs’ frozen assets](f42ecbba-9404-4d0f-b844-d5221e748a1f.md) · *ft*
 - [Beto O’Rourke interrupts press conference on Texas school massacre](a68b3c15-6c79-4d34-a4db-8cf054eb20e3.md) · *ft*
@@ -123,6 +133,7 @@
 - [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](926cdbed-f80e-4506-961e-9a4c3812983c.md) · *ft*
 - [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](962f24bd-3aac-41e2-9a53-89f78ca7632b.md) · *ft*
 - [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](993bac9e-7b44-479c-944f-a7c8ae4958b3.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](9b3285f0-f783-4c25-98b6-00e751a8517c.md) · *ft*
 - [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](a1be93ae-b326-41a6-a4f8-bbc94db27109.md) · *ft*
 - [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](b8d072d3-5a63-4302-a081-d88f8b6eb2cd.md) · *ft*
 - [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](b93d51ce-3775-414e-9158-d425f7fb27cb.md) · *ft*

@@ -1,24 +1,115 @@
 # 2022-07-05
 
-20 articles · [July 2022](../README.md)
+111 articles · [July 2022](../README.md)
 
+- [Foreign investors dump record $33bn of Indian stocks since October](64f98078-da93-4068-95c0-7dea4b18475a.md) · *markets* (equities)
+- [Chinese property developers accept garlic for homes in market crisis](2eef1d78-3c38-4065-b6dc-a8ba061d3483.md) · *ft*
+- [In gambling regulation, the house shouldn’t win](d9c59ae1-e95c-450b-94d8-333fe6afd86f.md) · *ft*
+- [Gulf oil cash becomes a magnet for global money managers](74cea0f9-a0a8-4f54-9e05-045cce76e823.md) · *markets*
+- [How the man behind the Apple Store presided over a Spac catastrophe](a7a7b073-123b-4ec9-a45a-d6df4d530f46.md) · *technology*
+- [Give charities same help as small businesses to boost UK productivity, ministers urged](659f8d88-5224-4c73-a09f-67e377aef95e.md) · *ft*
+- [Defence group chief urges lending shake-up at European Investment Bank](9fc0642f-c1db-4864-8c50-ef6efcdfcad1.md) · *ft*
+- [The west looks like a political risk to Asian allies](7e537f34-0b5a-418b-bc82-a5d3e24b805f.md) · *ft*
+- [What to wear to the office when it’s too hot to wear anything](63dc4671-0484-4987-ab78-484b389bb363.md) · *ft*
 - [Focus on emerging markets’ long-term winners](113448a2-8581-4e5c-9af7-a957fc91e7b4.md) · *ft*
+- [Europe power prices hit new high in wake of Russian gas supply cuts](c0398409-56f7-4924-a4cb-dfb0860c447d.md) · *markets*
+- [Rule, Nostalgia — a sharp new history of longing for the good old days](b9259d5e-84f9-4ae3-b428-0eaf39039316.md) · *ft*
+- [Balkrishna Doshi: ‘My architecture is a fusion of Greek and Hindu, western and eastern’](0e89f5ed-9534-4fe8-8e0c-cfd56b422b0a.md) · *ft*
+- [Liquidity strains in markets need structural fixes](8bf44db8-8c6b-4376-b11c-b59422c0604e.md) · *markets*
+- [‘Afraid for the freedoms’: Opposition warns over Tunisia’s new constitution](62087d7b-7a5b-4954-a0cf-4018f529bf93.md) · *ft*
+- [Crypto collapse reverberates widely among black American investors](47d338e2-3d3c-40ce-8a09-abfa25c16a7f.md) · *markets*
 - [DIY divorces ‘a concern to women in retirement’](32724d24-1246-44d7-859d-ed3ec4a4f7f1.md) · *ft*
+- [String theory: the evolution of the tennis racket](864a051b-06c8-4d4e-8e72-65effba3d5e8.md) · *ft*
 - [First female chair of Herbert Smith Freehills says flexible working made role attractive](614a9194-4445-4258-a2d9-801f8525575d.md) · *ft*
+- [TikTok abandons ecommerce expansion in Europe and US](07b75caf-b2ab-4ace-9bb8-68d42f1da823.md) · *technology*
+- [UBS sublets London office ‘grey space’ as more staff work from home](7809d637-f5a2-4933-a41e-c94e0441df6f.md) · *ft*
+- [Repeat: I lost £17,000 to a fraudster](b3a21b85-cef0-4f1a-8f69-b9178c3dd7f7.md) · *ft*
+- [Warren Buffett-backed Chinese group BYD overtakes Tesla in global electric vehicle sales](b600a20f-562e-4b4d-bf45-c32e8a0dd03a.md) · *ft*
 - [Oil refiner Varo aims to stop selling carbon products by 2040](4637e9d7-b8cf-47fe-a64a-1eb008a54add.md) · *markets*
+- [Macquarie and Moelis hired to raise $20bn for world’s longest undersea power line](ab2fdcb3-3d5b-4734-8245-adb001533720.md) · *ft*
 - [Sainsbury’s sales fall as customers cut back spending](16038a16-d0f6-471c-a651-2b477d60b599.md) · *ft*
+- [Further reading](60461b75-f022-4613-9628-5f59e85d45c5.md) · *alphaville*
 - [SAS files for bankruptcy protection as pilot strike grounds flights](79fd34b2-b7ac-48c8-a301-602e6c131189.md) · *ft*
+- [US bond market flashes warning signal of economic slowdown](5795f52f-36e0-45a5-bed6-f939e5535814.md) · *markets* (equities)
+- [South Korean consumer prices rise at quickest rate since 1998](f0f8cc03-fa41-4d3c-b17a-c25ee10468b7.md) · *ft*
+- [Economics class: Would carbon food labels change the way you shop?](40cd639b-b69f-4fad-8fa6-e8d8ef704683.md) · *ft*
+- [Downing Street says Boris Johnson forgot he was briefed about disgraced MP Chris Pincher](7bb5570f-88ef-4875-a6b7-c853efb7949d.md) · *ft*
+- [Sequoia targets $9bn China fundraising despite tech crackdown](151384c9-f93d-40a8-a4b7-7c473fe86a48.md) · *technology*
+- [Tory MPs abandon Boris Johnson’s sinking ship](43e02036-fb65-407d-9b58-10dfcbc571ed.md) · *ft*
+- [Money Clinic podcast: I lost £17,000 to a fraudster](6429bde8-7f6e-4acb-8a24-a70d43eb139d.md) · *markets* (technology)
+- [Bank of England warns UK economic outlook has ‘deteriorated markedly’](80be2f66-b8da-4a44-9e7d-cf0c0cc58cef.md) · *ft*
+- [Military briefing: how close is Russia to taking Donbas after the fall of Luhansk?](84d79a0a-98b2-4e2c-a21f-b97e76ca0391.md) · *ft*
+- [Russia is waging war on Ukrainian healthcare](87c0e3c4-8e4b-4c85-b5b3-ef5c180369e3.md) · *ft*
+- [China censors news of alleged hacking of Shanghai police database](b47c9b0b-9b5c-47fc-aedf-9285bb56553a.md) · *technology*
+- [Norway strikes threaten to cut off gas supplies to UK within days](bd5a3c33-03bc-4434-8465-9d306b8885da.md) · *markets*
+- [Police forces urged by government to crack down on UK fuel protests](a10be2fe-e1d4-4c19-a50d-19e374f6a496.md) · *ft*
+- [Oil could be weaponised next](93dd5f0d-a39e-4701-849b-9a45c0875d3a.md) · *markets*
+- [Oberammergau’s passion play evolves to shed its dark legacy](8c6c970f-b24c-4b7d-b395-a5af8daafa9a.md) · *ft*
+- [A divided America can still lead the west](e190d8cd-9e1a-4cc7-9fb3-66b2fa3066ad.md) · *ft*
 - [CureVac sues BioNTech over mRNA patents](84d1cff7-0319-42c8-8170-0bcdee7a5a38.md) · *ft*
+- [Twitter launches legal challenge to Indian government blocking orders](6c70f822-7f98-4009-9a64-e93226d2e992.md) · *technology*
+- [Chess: Nepo wins Candidates again as Carlsen asks for new world title format](b7b721e3-1e07-4901-97a0-f2fb15b1685b.md) · *ft*
+- [BA flight cancellations and refuelling strikes set to bring more travel chaos](df59d400-aeab-4f2d-9de9-1400887753f0.md) · *ft*
+- [Norilsk and Rusal in talks to forge $60bn Russian metals champion](41da9fd1-029d-4177-b1b9-fa9fc0442388.md) · *markets*
+- [BYD/Tesla: China’s carmakers gain ground as profitability is stretched](d1d4b2df-fb01-4371-b74c-16e3614620b6.md) · *lex*
+- [Norilsk/Rusal: odd pairing hints at peak for industrial metal prices](4309f378-10c6-4c33-8b76-1f7bd1944afa.md) · *markets* (lex)
+- [Cryptocurrencies are not the new monetary system we need](f2faeec9-6d42-4d78-9c68-1f59795789a7.md) · *markets* (martin-wolf)
+- [How games creators are using fantasy as a force for liberation](2527ed6b-7538-44e3-92d9-42feaa50e39c.md) · *technology*
+- [A Fed funds rate dislocation](29b568b6-83c5-4c52-a288-78894448386c.md) · *alphaville*
+- [Shell signs up to Qatar project as LNG demand booms](6987c1b4-93ed-4024-96b1-e46dfe22e7ad.md) · *markets*
+- [EY/partners: A growing band of titled partners dilutes the cachet](711d45e5-5420-4954-b9e7-145554584542.md) · *lex*
+- [Martin Gilbert’s AssetCo cancels controversial bonus scheme](3f2dbe81-afd9-43cd-a71d-1309ad21d3f8.md) · *ft*
+- [Royal Mail managers to strike over proposed job and pay cuts](ddcdfe13-5236-40a1-9482-f701dc113017.md) · *ft*
+- [Contract bridge: overtrick gains much at duplicate, and declarer must play for it](a81caefa-6395-4f2b-86f7-93f0305d4846.md) · *ft*
+- [Should tenants be able to ask landlords for references?](2898fffb-177a-4788-88a9-a4d41d77c036.md) · *ft*
 - [Sats results in England suggest children fell behind during pandemic](25528331-3dd9-4f40-a105-4dfad3cca1c2.md) · *ft*
+- [UK Treasury plans to levy more corporation tax from sovereign funds](b9de1835-9af7-4e2e-8ded-2dceffa203b1.md) · *ft*
+- [Think you know Sangria?](4fc56fa8-4916-4e98-9fd1-38171a89c5ab.md) · *ft*
+- [Israel needs to break the cycle of elections](d1cd6357-d7f6-4568-aee1-21ecd0638213.md) · *ft-view*
 - [Suspect in Chicago suburb parade massacre charged with murder](62420d75-af71-4e23-87f4-b38ffa374e66.md) · *ft*
+- [Barrister strikes are symptom of Britain’s crumbling criminal justice system](55317bbb-706f-40b5-8125-3ee2f023816f.md) · *ft*
 - [Tesco squares up to Mars Petcare over price of Whiskas](70c95791-0938-45a4-be7d-f4e9aca6501c.md) · *ft*
+- [Boris Johnson on the brink after Rishi Sunak and Sajid Javid quit UK cabinet](2cb6646e-6d58-40a9-9f36-7ec1ccf9363c.md) · *ft*
+- [AMC/cinema: debts cloud the big picture](5a377281-192f-4b32-ae02-b413c9c2a1f7.md) · *lex*
+- [Archegos founder’s charity was financial ‘escape pod’, suit alleges](d05c97e0-4ab5-4ccf-8339-ffebbb33752d.md) · *ft*
+- [Ebitda: creative accounting did not end when debt was initially sold](92486983-09c3-4949-b466-4ffd55c6e2e3.md) · *markets* (lex)
+- [Rishi Sunak and Sajid Javid: the resignation letters that left Boris Johnson reeling](9392e001-c54a-44d6-ba54-935250d94e2c.md) · *ft*
+- [The truth starts to catch up with Boris Johnson](12e81def-d76a-4f56-84a4-3dd2f4c95e33.md) · *ft*
+- [This is the endgame for Boris Johnson — but it may not be quick](a9249a30-189f-4421-9b67-0ce7581928d3.md) · *ft*
 - [Oil prices turn sharply lower on fears recession will undercut demand](27d22d4f-c848-4767-acd0-a1da38d37e8b.md) · *markets*
+- [Norway’s government halts oil and gas strike](a714dcdd-ed07-4a6f-9ad4-be824da967a3.md) · *markets*
+- [Correction: Europe’s luxury carmakers](a001ec6e-bc2e-4003-83cb-4f12a6d77350.md) · *ft*
+- [Correction: Banks’ exposure to riskier crypto assets](2ec6dffa-6bc5-41b7-b73c-f3475c2a41ac.md) · *ft*
+- [FirstFT: UK to review proposed tax rises](b536be9c-e401-4625-9194-ad75a427c112.md) · *martin-wolf*
+- [Is hybrid work a trap for women?](404b508b-8c46-445d-a50d-698a0409bf96.md) · *ft*
+- [Is hybrid work a trap for women?](f0824cef-ae2d-41ec-94db-134e0b099fbe.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](0f9cd75b-2321-4229-9ee2-1fe9c78b3a6f.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](1036acbf-74ae-4483-8dc4-994b868c72b4.md) · *ft*
+- [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](43bee034-fcfa-4261-befe-9c4dcdd7faee.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](44956931-7dd3-4e9f-826b-e19f9188d984.md) · *ft*
+- [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](44c6c719-a259-4dd5-8133-dd21f8cda1aa.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](48ed700a-7478-4927-86b1-17b58a3b6811.md) · *ft*
+- [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](4d69e8c7-ebb2-4a3e-95d4-9e4b9befe5d2.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](54d14d6b-4cb3-4972-b22d-397b8ea3fdd5.md) · *ft*
+- [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](5c79a143-17d3-4434-95c9-b474673f38a2.md) · *ft*
+- [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](5da17b35-68c8-4c49-952c-6bf44acfff73.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](62f71f3f-a6de-4f27-83c9-0207ddc889a2.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](78513f41-51db-4186-96a1-63f2253cdb84.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](9fc4db4d-acfd-40cf-b507-23977de97360.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](a9d0a857-dd9d-4ba7-97b1-d4d0c46a671b.md) · *ft*
+- [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](b1b25d89-cfa9-4259-bfeb-a2ebb465e65e.md) · *ft*
+- [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](b4a7c527-4405-4964-8ada-0379752dd174.md) · *ft*
+- [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](c0760fcc-c7ec-4028-b87b-3ea7f4ee8fd1.md) · *ft*
+- [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](c1866707-aad7-48ac-8adb-ee99dc535c8e.md) · *ft*
+- [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](c35bc24a-9444-4594-a91e-b46f0c8e6f05.md) · *ft*
+- [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](d85ccd78-1c71-4881-98db-3b93f4f040d2.md) · *ft*
+- [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](def950cc-e63e-49fb-8f21-26a6f9e54914.md) · *ft*
+- [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](e0a5f400-512e-461e-9000-ec23206291b6.md) · *ft*
+- [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](e110f7b4-5bb1-4ddf-922f-de9717c25150.md) · *ft*
+- [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](f45d73fd-3a7a-48b4-aa1d-0746357fcab2.md) · *ft*
+- [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](f792d33a-c665-4e02-a25a-d523ef29cfb4.md) · *ft*
+- [Letter: Swiss sanctions stance is big break with tradition](305c0d1b-dcff-4304-8eaa-a62a8daa0b06.md) · *ft*
+- [FT Crossword: Number 17,139](c8472976-716f-4395-8fd3-e8fa118b1942.md) · *ft*
+- [Letter: Global standardisation is what crypto now requires](273dfea4-472f-4af4-961f-9ccb7f26d6f9.md) · *ft*
+- [Letter: A misleading take on the Northern Ireland protocol](8d7b0649-b7c0-4da9-b13b-d1e8e76e62f5.md) · *ft*
+- [Boris Johnson overselling benefits of post-Brexit trade deals, say MPs](86a76122-8e12-433a-a0fd-003e39ba50b4.md) · *ft*

@@ -1,8 +1,9 @@
 # 2022-06-26
 
-62 articles · [June 2022](../README.md)
+74 articles · [June 2022](../README.md)
 
 - [Japan’s biggest chipmakers from Toshiba to Sony brace for engineer shortage](b90da329-a2e5-486a-860f-a20a3afc707a.md) · *technology*
+- [Malaysia’s $30bn wealth fund to stand by carbon-emitting state companies](549c3bee-adc2-451d-9488-e99b3314a60e.md) · *ft*
 - [Time is ripe to snap up bargains, says debt investor Howard Marks](a3f14c51-0b1c-416e-84db-0fa0fc842f1f.md) · *markets* (equities)
 - [If you want to be more likeable, try showing more stress](e29805d9-2d28-4ba0-a5e9-506f56f4c58c.md) · *ft*
 - [European energy crisis reignites debate over closure of Groningen reserve](8edef067-f4d8-4cc8-8265-965676c00095.md) · *markets*
@@ -29,6 +30,7 @@
 - [Gatherings for central bankers and military chiefs](0bf549cb-8a7b-417c-bd84-6df1b1bf7845.md) · *ft*
 - [RWE warns UK tax on electricity generators would risk £15bn investment in renewables](fd114fd5-0750-40db-bd55-5d726d86a31b.md) · *ft*
 - [Philosophy class: A tale of two Facebook whistleblowers](2ae1af7d-f16b-4129-9da9-f12aaf316ffb.md) · *ft*
+- [Philosophy class: Crucial passages from the US Supreme Court on abortion rights](374a3897-a297-4fda-8e17-9591e34c9621.md) · *ft*
 - [Politics class: New bill of rights would allow UK courts to diverge from ECHR rulings](0e265db5-898a-4cd0-ac8f-89aadc869e34.md) · *ft*
 - [UK proceeds with legislation to change Northern Ireland trading regime](4a3cbecb-ce3f-49fb-b012-d534a5b9fc22.md) · *ft*
 - [FirstFT: Abortion battle shifts to states](25801d0b-81ff-45f8-ad08-39acc4a7115a.md) · *martin-wolf*
@@ -38,12 +40,16 @@
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](1e46bfc0-3ad7-4c06-8097-6058e9c41df7.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](21c20df5-c488-4c0a-8da3-3591b9b86d46.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](3a27fbd1-c800-4364-bee5-855244f58954.md) · *ft*
+- [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](3b810973-2d22-4c8d-bbc5-960c30bf985d.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](4418ceaf-4de5-4c27-8992-5d056bbfeaf9.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](45ae7a92-927a-42c1-bbbc-3e33f4609242.md) · *ft*
+- [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](4dca89e1-1669-4dfd-ba76-a1a63db43315.md) · *ft*
+- [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](532230ce-26db-4d83-9f82-0c5c87b90351.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](53ead96a-23d3-4a68-9f30-bc8102c2f92e.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](55d58ebe-3e44-45e6-9e0e-c7bd3f16bc2d.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](5eef63ad-10f0-4638-b31f-85eeeaea83eb.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](61c84fde-c940-49c5-ba35-d2b76a7579c5.md) · *ft*
+- [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](667a247e-bfce-4972-8afe-abdc776c49ab.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](70c1bc43-5190-43f4-b79a-ae7595c1f8ed.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](71b78b5f-4875-439f-81f7-968b392b0469.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](799823ca-4e3e-4377-8827-9dbff7bd8647.md) · *ft*
@@ -53,12 +59,18 @@
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](8e3a8593-b6d5-4657-a488-6a8bdc8d9c21.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](96c46592-179d-4732-a280-f15537eba3c9.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](a3343907-c233-4df1-962a-b10700dd5828.md) · *ft*
+- [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](a6d99d33-5375-4b4e-96c4-dc5f58e1a6a0.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](ad189570-1729-4862-a4f2-6dc4e7efa58b.md) · *ft*
+- [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](b63f6759-fed1-4b37-b697-adca0d104b3b.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](bf26999e-7bdd-41af-be06-97de92789f25.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](c2bb6d65-caf2-42de-9d66-e3b14bc5dd7a.md) · *ft*
+- [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](c73f73e6-e586-4144-b893-22545a307ce7.md) · *ft*
+- [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](cc88e1c9-1e0a-4171-b0e5-f0646a055c13.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](d3328506-7cbe-4d88-8326-2530d55c0be6.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](e3df611e-0743-424b-a70e-350f37c39afc.md) · *ft*
+- [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](e7649d10-01bc-4b78-bc60-857e6dfe723a.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](e99657a5-c86f-4d18-9df2-b7d7d52f4a84.md) · *ft*
+- [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](f8e8fe11-7ee4-43c1-bb77-000048d7b403.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](fb11fe97-b623-46c0-8dea-f3eb30b63e06.md) · *ft*
 - [FT Crossword: Number 17,131](1af660bf-f3e7-42da-8ae7-fb289ff5a352.md) · *ft*
 - [Letter: Student loan forgiveness will earn Biden votes](391335ab-58f5-4a45-afb9-23ca6d7f93df.md) · *ft*

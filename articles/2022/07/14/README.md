@@ -1,30 +1,72 @@
 # 2022-07-14
 
-26 articles · [July 2022](../README.md)
+68 articles · [July 2022](../README.md)
 
 - [China second-quarter GDP: five things to watch](e775f1e6-010d-4089-9c03-69ff86e385ac.md) · *ft*
 - [UK lags behind EU in authorising new medicines after Brexit](75679552-8dba-4993-9b4d-ce0c5302928d.md) · *ft*
+- [Russia’s future: a giant Iran of Eurasia](9fe8d00f-ca21-43bc-bf7a-bf765c493044.md) · *ft*
 - [Ukraine: can Russia still win the war?](d60ef086-a252-4d6d-8534-e39ccd541926.md) · *ft*
+- [Labour shortages in southern Europe threaten post-Covid building boom](5a9919be-85ea-4c05-b978-65e91307771b.md) · *ft*
 - [Web3 is just a fresh serving of the same old crypto nonsense](bb53f8d8-a4bc-4ab0-8a81-e8befe7e31d1.md) · *markets* (technology)
 - [Soaring US inflation puts pressure on Fed to abandon guidance again](fabe5b47-afea-4557-adac-ce4ddeb4c206.md) · *ft*
+- [Deutsche Bank turnaround plan hit by costly tech delay](039cacda-c86a-4ef5-a9db-9fd304618708.md) · *ft*
+- [How to beat travel chaos and enjoy your summer holiday](0044cce2-d9e3-4599-9615-5c2546830071.md) · *ft*
 - [‘Dr Copper’ has a worrying message about the energy transition](f199cd8e-a5aa-4202-9965-3c71748401eb.md) · *markets*
+- [The Metaverse by Matthew Ball — a glimpse of the future](2258dda9-af91-46ba-b56b-08c790f1d47b.md) · *technology*
 - [‘Mission impossible’: the problem with Biden’s plan to keep oil prices low](c00a3d09-02d1-444b-827a-edf90ef300c1.md) · *markets*
+- [Russia’s future: a giant Iran of Eurasia](51eca13e-49b2-40c0-ab03-95294c09d65f.md) · *ft*
+- [Australia’s near-record low unemployment stokes staffing crisis](0292ff07-ff1c-47ff-8236-47b2109d4132.md) · *ft*
+- [Mario Draghi’s government under threat as Italy’s Five Star boycotts vote](40f034cc-127e-497d-9033-5b119f302a44.md) · *ft*
+- [Big Tech’s taxpayer backstopped multi-billion dollar debt subsidy](266b15f9-f7ed-4b14-b308-a262cc764c72.md) · *alphaville* (markets, technology)
 - [India’s ultrafast delivery apps and Samsung’s slow decline in market share](f550a92c-aa42-4769-83f4-216ab832f947.md) · *technology*
+- [Stocks and oil under pressure as markets contemplate US rate rises](6311d325-9ac7-4cc8-979f-6e5f8847e167.md) · *markets* (equities)
+- [Monzo chief vows to scale up business despite fintech turmoil](3ff0fd2c-c371-4bc4-8350-6a92aabf03d0.md) · *markets*
+- [Ericsson shares fall as inflation and supply woes weigh on margins](c6c3583f-90ba-443b-afdf-f8513028b503.md) · *technology*
 - [Brussels lifts eurozone inflation forecast to 7.6% as energy crisis takes toll](a97c3d4a-faf7-4c00-bff1-bf7264d6522a.md) · *ft*
+- [US and Israel pledge to stop Iran developing nuclear weapon](44ca7e19-b34e-46d6-9d5a-28bc03bad8ad.md) · *ft*
 - [Why a price cap on Russian oil is a bad idea](e4bd3554-2047-4614-8926-d0b9b674f32c.md) · *markets*
 - [Saipem gets the wrong end of the stick](aac9e842-1d2b-43b2-8865-4eaefdaf44a2.md) · *alphaville* (markets, equities)
+- [Putin’s stamina for war will test the west’s resolve](60656703-32ac-4715-a513-14c54ecae13a.md) · *ft*
+- [Chipmaker TSMC raises revenue outlook but warns of inflation pressure](818e8d23-6d9e-4793-bd69-35e9f5dc49a9.md) · *technology*
 - [New York auctions dominate record first half of 2022](a6de973f-b127-41bd-aa00-b3beeb013806.md) · *ft*
 - [Amazon offers concessions to close EU antitrust probes](694af829-56e5-4b1c-933e-0a312ea72a44.md) · *technology*
+- [Morgan Stanley profits hit by investment banking slowdown](7b2d6cf8-c6e0-423b-b0e9-5681340da4d1.md) · *ft*
 - [Twitter may beat Elon Musk in court and still lose](6d4db881-0442-4b62-b809-70c9bad9918d.md) · *technology*
+- [Black Midi at Somerset House — prog and punk collide boisterously](0dcc07ad-d6be-4289-a353-ad66bbe3b356.md) · *ft*
 - [China hotpot chain Haidilao spins off overseas unit](ac274be9-0fc8-4e9c-9aab-0b76ec26227a.md) · *ft*
 - [Deutsche Telekom/towers: deal structure forces out buyers](9c2b23be-f3b4-4d3b-9c20-1e4d75ccc44f.md) · *lex*
+- [Swatch: demand for tangible assets will support shares](0dba5e6f-aaae-4432-b5f4-b358af738386.md) · *lex*
 - [Rising food costs force England’s school caterers to cut meal standards](9052f2a6-b115-4e3b-ac6f-bbda990302af.md) · *ft*
 - [The Good Boss film review — Javier Bardem is grandly magnetic in Spanish corporate satire](837abcc2-780b-4f0a-8178-d2822b5d8c8f.md) · *ft*
 - [Success for FT writers at Headline Money Awards](cadcc563-9336-4157-82cd-ee70a78f2ff5.md) · *markets*
 - [The wonders of Wiltshire draw London homebuyers](a8bffeea-b269-46f7-86b5-3c53e5c2cf99.md) · *ft*
+- [The most interesting candidates in the Tory leadership race won’t win](53f468cc-939b-4d0b-9d13-b15d8cb07c53.md) · *ft*
 - [US recession is a smaller danger than long-term inflation](db0a2535-7292-4c84-9015-0d9c4af67713.md) · *ft-view*
+- [Aston Martin to raise more than £500mn through Saudi fund and rights issue](1ec233e4-02a7-4824-9923-266cbd55fead.md) · *ft*
+- [Libya’s new oil chief promises to lift blockades](7a96ce04-4642-43a7-9610-b5b0b8965540.md) · *markets*
+- [JPMorgan: rebound in consumer lending fails to allay recession fears](2c36d886-195a-4d99-a663-5d5687b0a2bb.md) · *lex*
 - [Lenders take control of Vue cinema chain in £1bn restructuring](cbb2dd27-9631-4a53-8d82-467befae9cd5.md) · *ft*
+- [SEC scrutinises Elon Musk tweet over $44bn Twitter takeover bid](1e30a8d6-1793-466a-af59-d661ead04721.md) · *technology*
+- [Crypto bankruptcies: pressure builds on US courts to investigate circumstances of blow-ups](b271b7e2-a97c-40cc-889b-67d9a3157b3e.md) · *lex*
 - [Liz Truss struggles for momentum in Conservative leadership race](cc08349b-3073-4fdf-a517-bd93abfa7d09.md) · *ft*
+- [UK judge halts trial of two defendants in Saudi bribery case](15219d46-58f1-4d3b-918d-ee198d7a6f81.md) · *ft*
+- [Fed watchdog clears top officials in trading investigation](202a6949-22ad-4118-8ced-99eb0b7c3d99.md) · *markets*
+- [Celsius Network reveals $1.2bn shortfall in bankruptcy filing](0babff4f-2212-41a4-844e-bbd09b1ef245.md) · *markets*
+- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](1282b738-415d-4559-ae62-76ca529e9ae0.md) · *ft*
+- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](23bf4941-4f48-4360-a079-e4f29bd8a8cf.md) · *ft*
+- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](27f97130-9703-4ae5-abde-ba7d041e70f7.md) · *ft*
+- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](29e69296-20e5-40d6-8049-b13f1c42b263.md) · *ft*
+- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](5b813d82-8019-46ed-8ee2-d4b6e285b4a9.md) · *ft*
+- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](65ae2691-86ce-46c6-b738-b53714c237d2.md) · *ft*
 - [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](65be6ff8-ea51-49e3-8d67-3cbd61330d22.md) · *ft*
+- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](69f018ac-6095-4851-aa99-5604152d0574.md) · *ft*
+- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](6e8053be-42f2-4b2f-962e-7f88427426aa.md) · *ft*
+- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](71453bb9-e324-4691-9914-a4622c240720.md) · *ft*
+- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](7c0d8b58-0218-489b-b3ed-b8e8fb9a8d12.md) · *ft*
+- [Live news updates from July 15: Copper rout worsens on recession fears, Sri Lankan president resigns](89e1ced6-5129-4e36-978b-47a60de86eff.md) · *ft*
+- [Letter: Missed message on not throwing money away](0f2f5a9c-9a08-401d-a218-828f9679481e.md) · *martin-wolf*
 - [Letter: Why business leaders need to champion democracy](b79654de-4680-467b-a97e-5d381b5febfc.md) · *gillian-tett*
+- [Letter: Let’s be optimistic about a 13.8bn-year-old problem](8e1454e6-268c-4bea-9805-c07902627f2d.md) · *ft*
+- [Amazon plans further 4,000 UK jobs despite global slowdown](372a363a-39de-4dea-9113-1a062b8d0ce4.md) · *technology*
+- [‘Red alert’ on global child health issued after drop in vaccinations](8d2e800a-1495-4bd1-9721-3ef656d25c79.md) · *ft*
 - [Chinese drone maker lobbies to defeat US national security ban](8636c764-40ea-4544-8b1f-0b2f1bb417a8.md) · *technology*

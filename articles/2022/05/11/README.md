@@ -1,6 +1,6 @@
 # 2022-05-11
 
-182 articles · [May 2022](../README.md)
+183 articles · [May 2022](../README.md)
 
 - [Letter: Why capitalism with a conscience is here to stay](e49e6021-4385-46c7-a737-f5d945570e5e.md) · *ft*
 - [Letter: What’s fashionable is often good for growth](a999d93d-c794-402e-ae46-64c2063eeb46.md) · *ft*
@@ -145,6 +145,7 @@
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](67439c36-abc9-4876-b5b6-3fb17ee1ce00.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](67dab761-f014-4713-88b4-7d383e99bb51.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](6d38a322-7bc1-48e9-8ada-68617b9b6c66.md) · *ft*
+- [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](7891c26d-5dcf-4d82-ae0b-da8eceeef311.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](7bf99105-109a-47fa-a33c-00a9c0dabb09.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](813902bc-8311-4a91-a93e-5b85e4a44493.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](845d3ad0-a5a3-4a9e-804e-107f9774788d.md) · *ft*

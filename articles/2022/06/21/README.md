@@ -1,32 +1,39 @@
 # 2022-06-21
 
-114 articles · [June 2022](../README.md)
+138 articles · [June 2022](../README.md)
 
 - [Macau’s Covid crackdown leaves Stanley Ho’s SJM casino group burning cash](83a6b9a0-de6a-49d6-8176-3ff34d55caec.md) · *ft*
 - [Elon Musk’s Starlink aid to Ukraine triggers scrutiny in China over US military links](df032357-51e7-4635-baaa-f053dcc0c4c1.md) · *technology*
 - [UK rail workers set for strike action this week](be474cee-fd13-4376-8a35-79b33ecb8799.md) · *ft*
 - [South-east Asia bucks global stagflation trend as tourism and exports climb](d1d5f596-d8af-4fcf-a01a-25b9fec8e245.md) · *ft*
 - [Losing money is par for the course with experienced investors](1d3f4e0a-9130-4197-a630-06b1bb52ff51.md) · *markets*
+- [Can the ECB prevent a second euro crisis?](7cfb85d3-c77a-496f-9934-450f2314d311.md) · *markets*
 - [The best summer hiking kit](67d7672f-f38a-4da8-ac1d-1b6f2ce72f74.md) · *ft*
+- [US banks’ ability to ride out downturn in spotlight as recession fears grow](c4dda7ee-a5b9-4d33-b27c-06067a4a5f34.md) · *ft*
 - [‘Right now we don’t need luxury’ — Chinese consumers re-evaluate their spending](8f8a06a4-fdfe-4060-833e-66ee138c5d08.md) · *ft*
 - [ProShares set to launch first short bitcoin ETF in the US](c515e391-848c-4b6a-8694-90b231687e76.md) · *markets*
 - [Cash transfers work. So why don’t states do more of them?](2925da6a-20fa-466a-9b2e-d6c87a0a9470.md) · *ft*
+- [Should we take out a bridging loan to buy our new property?](e304e0bf-caa0-4e37-8121-48dba94dd3d7.md) · *ft*
 - [Summer books of 2022: Business](625e084a-dc48-4253-b098-cf8a910aed5a.md) · *ft*
 - [Illinois governor’s race shapes up to be a battle of the billionaires](5b9a2c74-aa63-4579-b349-e6d2c72af18e.md) · *ft*
+- [Anglian Water pays £92mn dividend to owners as customer bills rise](a5669358-bc40-4065-a864-88fa671e71d4.md) · *ft*
 - [It’s all in the mix: five London restaurants marrying very different global cuisines](e6629232-83c3-4610-8595-f7392476d972.md) · *ft*
 - [Electoral breakthrough puts far-right leader Marine Le Pen ‘back in the game’](3c8fa016-912f-4f91-bf9c-ff2aa348c383.md) · *ft*
 - [Brazil’s Nubank plots consolidation in Latin America’s booming fintech sector](61432e87-9e74-4d28-9a45-6310070ad4eb.md) · *markets*
 - [Jeff Bezos vs the bridge](a47d4109-d325-401e-bf46-93190c9d5547.md) · *ft*
 - [US retailers face shake-up as consumers trade down to beat rising prices](649fa385-8862-420c-bf2b-cb5f509e007d.md) · *ft*
+- [Ex-spymaster’s claims threaten Cyril Ramaphosa’s image as South Africa’s reformer](7821465e-ee5d-4e51-a8e1-9c0729e8baa7.md) · *ft*
 - [Making sense of the meltdown in markets](fb93bdbe-957f-4e50-97f5-840d800ddbeb.md) · *markets* (equities)
 - [Jeff Bezos vs the bridge](cba3e4b0-620d-4ec2-b2aa-bad4272570aa.md) · *markets*
 - [The real winner from China’s IPO crackdown](77aca4d9-3e6c-4506-b125-a484ee3b4fce.md) · *ft*
 - [The ‘cultural lightning rod’ taking over at Supreme](72fd070c-b7a4-4a2a-891e-1f9775151113.md) · *ft*
 - [Staff at crypto operator Terraform Labs hit with flight ban](19c27ae1-ae72-4668-b3a9-162adc27dffc.md) · *markets* (technology)
 - [UK rail bosses push for job cuts as strike talks resume](be98128c-b70f-4dc6-8321-15ae6fe069e6.md) · *ft*
+- [Monetary policy on the cheap? Let’s reserve judgement](e363d342-6cb8-4d44-83ae-17ca0f64c879.md) · *alphaville*
 - [Why EU enlargement debate remains fraught ahead of summit](cedd1eec-4940-43dc-9109-2e6394bc6c85.md) · *ft*
 - [Has the credit sell-off overshot?](2f5bd7df-35aa-4df6-b3d1-b37d4af1bff1.md) · *unhedged* (markets)
 - [Selling to yourself: the private equity groups that buy companies they own](11549c33-b97d-468b-8990-e6fd64294f85.md) · *markets*
+- [Further reading](c6c24eab-ee5b-4d10-8530-cc7b41d16057.md) · *alphaville*
 - [Global steelmakers face $518bn in stranded asset risk](d1a7ecf0-7f10-4faa-94cf-8a6a8cf3feb7.md) · *markets*
 - [Glencore and BHP say methane from ‘gassy’ open-cut coal mines cannot be captured](387accfa-03ec-4103-9623-98ad174abb38.md) · *markets* (technology)
 - [S&P 500 bounces 2.4% after sharp weekly decline](fbbc1666-5d9b-4b55-bbb2-e0f4350f479b.md) · *markets* (equities)
@@ -35,12 +42,19 @@
 - [UK payment regulator to probe post-Brexit card charges](b3d4c697-4c7b-4a06-ac25-112b64e5f553.md) · *markets*
 - [Singaporean fund GIC strikes €2.1bn deal with The Student Hotel](32071726-c468-41d4-823a-864b056024c9.md) · *ft*
 - [Money Clinic podcast: Making sense of the market meltdown](15df2bce-559e-456d-8dec-1722a88fd9f1.md) · *markets* (equities)
+- [Summer books of 2022: Environment](6c53ed9f-a8f0-4b09-ba30-0336c1ca5e05.md) · *ft*
 - [The danger of a US fossil fuel export ban](c540438a-2b53-4104-b159-3a065d118d19.md) · *markets*
 - [There’s something devilish about Diablo Immortal’s business model](30cce46b-463c-4ade-b2ab-d8adcd188e56.md) · *technology*
+- [Sam Smith to step down as FinnCap chief](e0438f5b-85d6-47d9-bec8-f9d33a66d01b.md) · *ft*
 - [He’s the King in disguise — seven of the best Elvis-inspired film performances](b9249d1a-70b0-4037-a73f-dc5b860b68e2.md) · *ft*
 - [Terraform: crypto collapses lessen pressure on banks and regulators](91f0cc78-d267-4853-a8c5-1705d7590487.md) · *markets* (lex)
+- [Kellogg’s to split into three separate food businesses](b4c29328-c912-4eec-be19-e26f07bb0148.md) · *ft*
 - [Merkel’s lack of regrets illustrates the fallacies of Germany’s Russia policy](7a6365c3-9102-4fb1-b87c-f3c301dbfacb.md) · *ft*
+- [Chess: England over-50s bid for world gold, while seven-year-old duo eye records](e0b4e137-ceed-42a0-9848-c1c1954d719f.md) · *ft*
 - [Glencore admits bribery after UK corruption probe](560aaa64-a232-4159-9a1f-b9af7e8b239e.md) · *markets*
+- [North American entrepreneurs in talks to buy Lyon in €800mn deal](60edd262-a16d-4036-b706-636ef6a312a1.md) · *ft*
+- [Best summer books of 2022: Literary non-fiction](5fcf5e6e-7055-4cad-b785-bea0f8ab8555.md) · *ft*
+- [Russia warns Lithuania of serious consequences over Kaliningrad rail ‘blockade’](4e211784-83eb-49a2-ba39-8976345a88d5.md) · *ft*
 - [‘The world has changed’: rail strike’s uneven impact on Britain’s workers](d044c714-c0e6-4ab0-9a19-55bf7008eb80.md) · *ft*
 - [Anarchy is a likelier future for the west than tyranny](38dfc217-742e-4d7e-b926-0fdc937f9be4.md) · *ft*
 - [Inflation to raise UK food bills by £380 this year, data show](4bb7d839-0327-411e-8c93-9f9d58003dc3.md) · *ft*
@@ -49,8 +63,10 @@
 - [Speedrunning the GFC](6febff08-6873-4476-8112-89c9890e12f3.md) · *alphaville* (markets)
 - [Baaba Maal at London’s Royal Festival Hall — ‘It’s a Senegalese party!’](0ed2a05c-1cd0-4c3d-98ba-81e21a893d03.md) · *ft*
 - [Military recruitment reform sparks furious protests across India](3bfb5571-ca7e-448b-a8fc-82f939d6a4ae.md) · *ft*
+- [Eurozone’s shoppers to swallow more supersized food price rises, warns ECB](8068a46a-6257-49a5-978f-b33e5c02c043.md) · *markets*
 - [Germany/coal: rising emissions leave politicians doubly compromised](2f34952a-0d4f-4d3f-be94-515a99ab29e2.md) · *lex*
 - [Regrets? We’ve all had a few but they can help your career](a1cb0994-c69f-473d-bdc5-9c4cb9151d49.md) · *ft*
+- [Hot property: five homes for sale in Sicily](edac7747-357f-47d8-8897-cbdfa178518c.md) · *ft*
 - [Rail strikes: remote working dents union power](a215002c-4eb0-42c5-8a81-6a3c000c1418.md) · *lex*
 - [The big mistakes of the anti-globalisers](fa1f3a82-99c5-4fb2-8bff-a7e8d3f65849.md) · *martin-wolf*
 - [A rare Lamborghini – and other summer auction highlights](22929700-4ac1-4d8a-99d7-a2731dd45b51.md) · *ft*
@@ -60,14 +76,19 @@
 - [How boards can keep up with climate action expectations](a47c884a-f141-4252-84fe-08ffdf79a6df.md) · *ft*
 - [Union rejects Rolls-Royce’s pay offer and £2,000 cost-of-living bonus](39bc3679-0cac-4495-a084-ef66e0d1044c.md) · *ft*
 - [German finance minister rejects 2035 combustion engine ban](fdf77aaf-9798-4a64-a041-95762d72d14b.md) · *ft*
+- [Britain’s northern rail project is running out of steam](438f54a6-df65-4999-8cef-5cd7fe224852.md) · *ft*
+- [Crypto exchange FTX bails out lending platform BlockFi](69ab1469-df01-4ea2-a015-b0e9904af4cc.md) · *markets*
 - [Accor and Hoxton boutique hotel venture valued at more than €2bn ahead of deal](014e9dcb-b8b0-4339-b233-c91ff34a5dc4.md) · *ft*
 - [Kellogg: split-up creates opportunity for hungry PE firms](31c39731-8760-445c-beed-e460d5c752e7.md) · *lex*
 - [Labour frontbenchers defy Starmer’s rail strike picket line ban](d870f6e1-f60e-466a-8ba5-faa33e648755.md) · *ft*
 - [Donald Trump pressed state officials to overturn election, committee says](b6a3bcff-6d57-468a-b1da-354dbabb1c28.md) · *ft*
 - [Students call for better pandemic teaching methods and learning materials](882970a5-cc53-4ff1-9678-503ee0559238.md) · *ft*
+- [Olaf Scholz aide’s comments on future links with Russia trigger dismay](e1deaa1d-e87f-49c9-8db2-34728155a284.md) · *ft*
 - [Sunak to meet oil groups protesting against windfall tax](a9d57a6c-952e-4edd-8143-a4f044c1c34e.md) · *markets*
+- [UK seeks Gulf trade boost as talks start to secure deal](aa6b3790-f964-4cfe-9ceb-b326530c98f1.md) · *ft*
 - [New bill of rights would allow UK courts to diverge from ECHR rulings](83873ee8-eaba-4cd2-ad89-0d319fb67f7a.md) · *ft*
 - [FirstFT: Biden to call for ‘gas tax holiday’](19c9bef1-e544-4b00-8d55-07289416e116.md) · *martin-wolf*
+- [Major metaverse movers talk standards](18192c04-0944-4372-8123-dc2a87f725aa.md) · *technology*
 - [Regrets? We’ve all had a few but they can help your career](957c05e6-d2aa-4024-84e2-f495fb94fce3.md) · *ft*
 - [Pornhub owner MindGeek loses top two executives](4881e8d7-751e-4316-a1aa-63eaae890566.md) · *technology*
 - [Correction: Datawatch graphic](4df1d837-de74-43ad-abd3-6f2bfc9dc6a1.md) · *ft*
@@ -79,7 +100,9 @@
 - [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](21c0e381-ed7b-4ed9-8583-05f46a253b43.md) · *ft*
 - [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](25491b20-6288-40c7-bcfd-8711196883ef.md) · *ft*
 - [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](258fad21-8454-45c7-8031-f81e44b15051.md) · *ft*
+- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](26f5d3d5-e47d-4587-b75a-2aa2e36d036e.md) · *ft*
 - [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](2ccf7db6-2c7a-483d-8bc9-fa32bad482b9.md) · *ft*
+- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](3415feed-0e0e-4511-add3-522e6be570ca.md) · *ft*
 - [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](3bcfcba0-94b7-4280-bbf9-6d5c15a1d8f4.md) · *ft*
 - [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](491edd1b-fd95-48c7-ba44-24542920d141.md) · *ft*
 - [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](541be84c-a13d-4cba-bbe7-cb7cdb897837.md) · *ft*
@@ -115,4 +138,5 @@
 - [Letter: How to avoid going bust during private debt boom](03d70211-8d24-4b1a-9be0-dce30fc2e26f.md) · *ft*
 - [UK signs £1bn deal with Moderna for new vaccine centre](aab5de46-6a30-44fb-9e9d-08b915059b6f.md) · *ft*
 - [Delhi’s heatwaves carry a warning for the rest of the world](3ff4d106-4baf-4aad-85d2-e591a723cd74.md) · *ft*
+- [UK state-backed development bank prepares for tech valuation falls](e2912c4f-d2db-4abf-9d1f-c836a30a608e.md) · *markets*
 - [UK energy customers have ‘borne brunt’ of supplier failures](b643c909-b537-4fa0-8602-e1d16e7a4fba.md) · *markets*

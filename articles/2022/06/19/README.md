@@ -1,6 +1,6 @@
 # 2022-06-19
 
-71 articles · [June 2022](../README.md)
+86 articles · [June 2022](../README.md)
 
 - [Japan’s largest ¥100 discount store Daiso besieged by sinking yen](acae6e37-3b4f-4c6a-ab96-7dd91516c60b.md) · *markets*
 - [Chinese state-owned company accused of endangering rare orang-utans](b15d75ea-cced-4204-8540-912f9e693a5e.md) · *markets*
@@ -22,7 +22,9 @@
 - [Broadband market inequalities test Westminster’s hopes of levelling up](8eb92be4-cceb-4c78-829e-ae02573b4411.md) · *ft*
 - [Fear of recession will not stop deals, says Centerview’s Blair Effron](99cc54ed-c337-4d5e-ab9e-0e892e39e5c8.md) · *technology*
 - [UK ministers urged to hold last-ditch talks to avert mass rail strike](2e8be350-553e-4e7a-b3b1-fd3b7d9bf805.md) · *ft*
+- [Emmanuel Macron faces battle to retain control of French parliament](028faa02-dfd5-4518-9f36-8b7a01963893.md) · *ft*
 - [Bankers’ beach holidays threatened by market turmoil](75ba0d5d-f540-4482-9881-42e2185606ea.md) · *markets*
+- [When trying to predict inflation in the US, remember the wild cards](781803dd-6573-4211-b3eb-1a1a125f4bbb.md) · *ft*
 - [Crypto industry braced for fallout after weekend meltdown](0d5062a5-65c5-400a-98f4-f77492a47b75.md) · *markets*
 - [Geography class: Overweight England struggles to break the ‘junk food cycle’](f44ed295-47d2-4960-94c8-eb9a91f74e38.md) · *ft*
 - [Fed’s Mester warns returning inflation to 2% will take ‘a couple of years’](17eac72f-bd54-490a-9a4d-845952d9d666.md) · *ft*
@@ -36,10 +38,15 @@
 - [Philosophy class: ‘This might be a watershed for American feminism’: Amia Srinivasan on repealing Roe vs Wade](d073feb2-50df-4e0b-a430-41690f6eac98.md) · *ft*
 - [Philosophy class: Why we trust fraudsters](8d45c553-8226-4d90-97fc-2f84fa90b688.md) · *ft*
 - [Talent war in the funds industry is driving a ‘great negotiation’](c7608e79-16b2-41cb-9ce6-aadd409e0c17.md) · *markets*
+- [A British remake of planes, trains and automobiles](06db3b0b-6072-4901-bf31-40ccd19186c2.md) · *ft*
 - [EU plans sanctions if partner countries breach labour and sustainability rules](9bce0d92-4b9f-49da-9963-6ef9fc708d28.md) · *ft*
+- [Emmanuel Macron loses majority in French assembly](822d003c-028e-4a6b-9e10-97f809ca4f7b.md) · *ft*
 - [UK property company insolvencies soar as interest rates rise](481412c6-2f7e-4bad-a11f-46fd4ad4ed5a.md) · *ft*
+- [Global trade is not going into reverse, says Maersk boss](1674cdce-24a9-4266-9083-8275ac0712b9.md) · *ft*
 - [City bosses warn of UK recession this year](46be2022-d9ad-4b4f-a189-1f58c1759fc1.md) · *ft*
+- [Emmanuel Macron crashes to earth after losing his hold on parliament](594a1d27-53f9-4409-b97f-e6de9e4c6fe1.md) · *ft*
 - [FirstFT: Colombia ushers in the most leftwing government in its history](5a7ddce2-e177-44a9-8e11-1d4741e50087.md) · *martin-wolf*
+- [Leftist Gustavo Petro wins Colombian presidency](33d30a93-0f48-41ee-9847-4503c79ca7d9.md) · *ft*
 - [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](001d07c3-2c59-4fd0-ac55-ed3277c8491a.md) · *ft*
 - [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](0f2f4e5d-cf86-4ace-8df2-c2de377846db.md) · *ft*
 - [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](13118914-3428-4b36-a637-75462fe6fd14.md) · *ft*
@@ -47,17 +54,24 @@
 - [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](234920f3-83aa-4a7b-b10f-fe1f989330fd.md) · *ft*
 - [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](25ffab14-7276-474b-8ef2-422b75d4eb4d.md) · *ft*
 - [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](2f0622fd-8a27-4575-bf85-60c1c353e560.md) · *ft*
+- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](40618baa-99a5-4cdd-8779-ff1adca30912.md) · *ft*
 - [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](4b7da2cb-ba5c-45e1-ad2d-be6e5a4eaa0d.md) · *ft*
 - [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](4bdfd7d3-356e-420d-a678-0e2dcfe4647c.md) · *ft*
+- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](5dcc12b6-1480-426e-9243-f4f7fa6118e6.md) · *ft*
 - [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](5e0634cf-34a6-4094-bdbc-5f47ed2afaa4.md) · *ft*
 - [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](60836a20-2de4-4dd4-9d44-0469c1d3b232.md) · *ft*
+- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](61b16655-5bca-46e0-9b0e-0080c2a91166.md) · *ft*
+- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](61f88b48-9e01-4018-a02d-9b9ac2e00bbd.md) · *ft*
 - [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](63d09be7-ea05-4a0f-9c8c-7a50bb96b61c.md) · *ft*
 - [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](66a79c32-a633-40c1-87f9-5694dff11db9.md) · *ft*
+- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](66ac82f4-a6a2-401d-bfe5-e054b28a1756.md) · *ft*
 - [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](67c5bde6-5997-4ab1-a513-7f3e7c3bd50b.md) · *ft*
 - [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](6f96dfe0-71c9-46f1-80c8-a6547de6e081.md) · *ft*
 - [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](9512862c-5b05-4d1e-a838-0a4f746a9396.md) · *ft*
+- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](a5f84b41-5ffe-4240-abe1-4be830cd77af.md) · *ft*
 - [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](b7d0dd2e-585b-4768-a928-372bced8d648.md) · *ft*
 - [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](bb89ce01-2e77-4544-b526-2445c31ee742.md) · *ft*
+- [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](cb396535-9ec8-43e5-a49f-79521517f109.md) · *ft*
 - [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](d7d70243-ad1f-477a-8f9e-d3abc82497b9.md) · *ft*
 - [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](e027ac90-1030-46f0-bfdc-4413e6c57760.md) · *ft*
 - [Live news updates from June 20: UK rail strikes to go ahead, Russia threatens retaliation against Lithuania following rail ‘blockade’](e32bf670-a379-4d80-b808-3e1ccba47235.md) · *ft*
@@ -73,3 +87,4 @@
 - [UK manufacturers call for end to destabilising gesture politics](95801b35-248b-4a54-bb71-b5dab67afd45.md) · *ft*
 - [UK outlines plans to tighten ‘buy now pay later’ rules](d6ea8502-f17b-435a-9081-7ed8cc4a83a5.md) · *markets*
 - [Rise in UK state pension age has doubled poverty rates among 65-year-olds, says think-tank](0466980f-8d92-425c-9930-8014a1c85da6.md) · *ft*
+- [China denies building naval bases but fear of its military reach grows](f3687d1d-6cff-407a-917f-994dbd3da120.md) · *ft*

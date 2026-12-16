@@ -1,16 +1,19 @@
 # 2022-05-23
 
-156 articles · [May 2022](../README.md)
+166 articles · [May 2022](../README.md)
 
 - [Letter: The reason Vienna is such a liveable city](97753df9-f5cf-48b1-9b7e-e76a90144d9f.md) · *ft*
 - [Letter: Taiwanese need to be prepared for China threat](4a85214d-b61a-405b-9499-20077ba7e5b0.md) · *ft*
 - [Letter: Assertions on free trade are worth some scrutiny](163a1df4-856c-4b4f-98f3-1571a9046e50.md) · *ft*
 - [Short seller attack as instructive as ‘lost Champions League final’, says Grenke](ca8d18fe-2753-405b-98d8-17b881937985.md) · *ft*
+- [Vive la différence between work and play](a552b919-16ef-453d-a0f1-3725d168fe9c.md) · *ft*
 - [Why presenteeism is an enduring corporate narcotic](70092322-5670-438f-a98d-de295464d5b2.md) · *ft*
 - [BSG Resources won Guinea mining rights through bribery, arbiter says](81af7257-ebb7-48f8-832e-4263414e4eb6.md) · *markets*
 - [Chipmaker Broadcom in talks to buy VMware for up to $50bn](b0978baf-cb16-4603-8019-a2a802c8e7e6.md) · *technology*
+- [Hubert de Givenchy, master of le grand goût français](965e66b4-8283-4d64-8934-9dac8ae85f03.md) · *ft*
 - [Letter: Truss will never shake off ‘turnips in a truck’ quip](87a8162f-bafd-4147-ae3c-8cf63328c5ca.md) · *ft*
 - [Letter: Heed the lessons from genetic modification](d7900205-9687-4362-90c7-6f884edbdf67.md) · *ft*
+- [Letter: Why Boeing is looking homeless and clueless](b6f1fb39-d52d-4741-859d-4bb32d0b8345.md) · *ft*
 - [Nations in need seek more help on ‘green deal’ loans](6cc3db13-de3f-483b-8c5f-ee3f9ccd6d5f.md) · *markets*
 - [Gazprom’s UK energy supply business considers rebrand](43aef0cc-341d-48ac-b1b4-2402cc4dffeb.md) · *ft*
 - [Overdue reality check for Fed and markets has barely begun](6b164dc7-0329-4efc-b19d-efe000831792.md) · *markets* (equities)
@@ -19,6 +22,7 @@
 - [How shadow banks threaten the global economy](d22ec352-a4a4-4f4c-832a-cb05af5110f1.md) · *markets*
 - [‘A bonfire of the decencies’: Peter Hennessy on Boris Johnson’s government](37a5b18a-77d0-4f17-ae0a-99802396ff36.md) · *ft*
 - [How war in Ukraine convinced Germany to rebuild its army](a9045654-f378-4f42-a012-e35f9e43b135.md) · *ft*
+- [Environmental activists focus on debt and equity](953b0336-21d7-410b-b579-46b22d132e61.md) · *markets*
 - [‘Do-good’ measures don’t do at all](cab5e194-2f0e-4b77-b8ed-24aba0de9dc3.md) · *markets*
 - [Radioman review — an immersive new crime drama podcast](7f01187c-349e-4135-8eed-8a8ebf4eab25.md) · *ft*
 - [Four of London’s most majestic Platinum Jubilee afternoon teas](39582c94-34c1-48e7-92a3-cc4c421ca4b0.md) · *ft*
@@ -28,8 +32,10 @@
 - [Ukraine war creates new tensions for ESG investors](b2869451-0899-4e02-8fc8-23d6d2ba9d17.md) · *markets*
 - [How The Flight Attendant was cleared for take-off](2672262f-42d0-495c-a144-54b7439acdda.md) · *ft*
 - [Private equity moves into the antitrust spotlight](f222e618-dc96-4204-8a27-00e0a9316236.md) · *markets*
+- [Best new books on climate and the environment](af48bb60-9a7d-4c31-911a-f0520e128148.md) · *ft*
 - [Russia threat deters bond investors from Baltics and Finland](9a9c9c25-819e-408c-a15f-51c3dc25fc05.md) · *markets*
 - [Can Boeing’s move towards the Pentagon solve its problems?](0f1bb40a-bb76-408e-b768-54483bd1630e.md) · *ft*
+- [The future of crypto trading is futures](b4fa13c7-7b4b-469b-8401-638c85e79289.md) · *markets*
 - [Watchdogs tackle the murky world of greenwash](85ca91c0-036f-47a1-9a76-3da48caf6851.md) · *markets*
 - [Investors seek out ‘S’ factor in ESG](a5e8b3f0-41a6-443d-a290-f794f7e9df93.md) · *markets*
 - [IMF chief warns global economy faces ‘biggest test since second world war’](1216689a-bd18-4254-bc7c-8a9c5d25cbc3.md) · *ft*
@@ -37,8 +43,10 @@
 - [Government faces High Court trial over £854mn supercomputer contract](c5acd2b1-3ce2-4b06-a298-b704070fad3a.md) · *technology*
 - [EU aims to unify capital markets with live trading databases](0d975632-34c0-4f80-a6da-846a441bab6c.md) · *markets*
 - [Italy’s economic prospects sour as inflation bites](8dd69dbb-b476-4192-9db2-944f7e937f8f.md) · *ft*
+- [UK must ‘come clean’ on cost of nuclear to consumers, says infrastructure chief](945d8b79-ba82-4ebc-894e-73eec3892e46.md) · *ft*
 - [Can Boeing’s move towards the Pentagon solve its problems?](982f1a29-4748-4c8a-b518-af51a46ef41a.md) · *markets*
 - [Pimco and the end of the bond bull market](8bc577b0-4394-4ef6-9814-ab3d757d2655.md) · *markets*
+- [Behind the Money is back!](a379b11d-109e-4479-8e93-b5ce6eff2197.md) · *ft*
 - [What a bear market means](a9654ca8-1bbe-4192-8f6e-f270856785e9.md) · *unhedged* (markets, equities)
 - [Further reading](859c9156-1f2a-4084-83df-c03b1487f2a3.md) · *alphaville*
 - [Why seizing and selling Russian assets is dogged by legal issues](9ee7309b-6bc0-4401-8280-3b6103e14b53.md) · *ft*
@@ -71,6 +79,7 @@
 - [Siemens Energy warns on wind costs ahead of Gamesa acquisition](83ca7343-6852-4490-9adf-4ae40f5dad3e.md) · *ft*
 - [North Sea’s biggest oil and gas producer warns against UK windfall tax](1ae8c2fc-6e9b-40f8-ad13-84451828004c.md) · *markets*
 - [FT Executive Education rankings 2022: top schools for management courses](acb6cfbd-f464-4085-ba68-310ebe23dff8.md) · *ft*
+- [More British high earners plan to work mostly at home, official data show](9d481954-80e5-406b-8ad3-608ce316eca2.md) · *ft*
 - [Volodymyr Zelensky calls for global plan to rebuild Ukraine after war](f625893a-4377-44f1-b100-47ee07b794ef.md) · *ft*
 - [Fintech/Klarna: their stars wane amid rising credit costs](595f91a3-8052-4f74-b73b-2c3cc710e6ce.md) · *markets* (lex, technology)
 - [Europe must put more pressure on Russian oil exports](9099df64-a7ec-4f73-b4f5-7221148d6420.md) · *markets*
@@ -99,6 +108,7 @@
 - [Clifford Chance raises pay for newly qualified lawyers to £125,000 a year](de8c79d4-0d9a-4901-bf43-7251838007a5.md) · *ft*
 - [Partygate photos prompt renewed criticism of Boris Johnson](f2a05be6-8a3d-4f10-bcdc-7595fe4c4536.md) · *ft*
 - [Banks and funds stash record $2tn overnight at Fed facility](903e4b43-d6c3-4d00-9323-023b071dcdcb.md) · *markets*
+- [Binance said terra was ‘safe’](8e372f20-89a4-43a3-b1f5-f869d11d7eca.md) · *markets* (technology)
 - [Former São Paulo governor withdraws from Brazil election race](1acded00-7555-4278-a142-53fee19ade20.md) · *ft*
 - [Chelsea Football Club sale set for UK approval after Abramovich meets ‘red lines’](b72d9946-de2a-450d-906c-9d9ad7d786d3.md) · *ft*
 - [Sunak orders plan for windfall tax on electricity generators](ddbde592-a4e0-465a-9dd2-d6566790403f.md) · *markets*

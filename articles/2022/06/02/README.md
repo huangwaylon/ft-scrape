@@ -1,6 +1,6 @@
 # 2022-06-02
 
-88 articles · [June 2022](../README.md)
+92 articles · [June 2022](../README.md)
 
 - [Taiwan’s opposition tries to claw back America’s trust](84a80906-5bb5-44b0-867c-4c4894af0af8.md) · *ft*
 - [Meta: Sheryl Sandberg exits the metaverse](a8f89315-a6a0-4148-ac54-18925e5d7cf5.md) · *lex* (technology)
@@ -26,6 +26,7 @@
 - [Has private equity become a Ponzi scheme?](e7ff0c3b-892c-4604-b477-eb28ea0b647b.md) · *ft*
 - [‘Everything is gone’: Russian business hit hard by tech sanctions](caf2cd3c-1f42-4e4a-b24b-c0ed803a6245.md) · *technology*
 - [Hedge funds turn more bearish on stocks even after rough start to 2022](5b50ffb2-4310-4c88-80c9-f2db7420e733.md) · *markets* (equities)
+- [Poverty and inequality drive change in Latin America](edf677cf-0002-49ee-a1b6-8ff24bd538b6.md) · *ft*
 - [KraneShares launches electric vehicle ETF in Europe](b354992e-3a54-4e0e-a18b-edc48a1f8af0.md) · *markets*
 - [We all need to stop talking about imposter ‘syndrome’](9aec0ec1-a2c3-4b7f-a5d0-b70218de5cc1.md) · *ft*
 - [Joe Biden fights to close ‘credibility gap’ on inflation](013877fc-334e-4c4e-8f70-991b5f1b7b47.md) · *ft*
@@ -58,6 +59,7 @@
 - [JD Sports: Cowgill’s exit will be a fitness test in a consumer slowdown](3f41d24e-2c3b-4c87-abd9-eba25d156ee0.md) · *lex*
 - [Men review — Jessie Buckley stars in a man’s-eye view of violent misogyny](9e3b0d39-7449-4a97-af82-6100dbb50475.md) · *ft*
 - [Bergman Island review — scenes from a cinephile marriage](6ca823f2-3251-4bbd-92fa-2215090240ed.md) · *ft*
+- [Fire Island — Disney’s gay romcom comes loaded with controversy](3795fca6-3158-4674-a06d-638752e63f16.md) · *ft*
 - [How the Conservatives can win back ‘Waitrose Woman’](4d907ce4-f74e-4c53-93c2-9e085ef1b7ec.md) · *ft*
 - [Ukraine’s fight for freedom exposes ‘sovereign Europe’ as a delusion](a0cb0186-6596-447b-b1e6-261704b3ff73.md) · *ft*
 - [UK anti-corruption chief warns on need for independent oversight of ministers](103a1d11-ad2b-4e3e-9b03-60a713be01c3.md) · *ft*
@@ -66,12 +68,14 @@
 - [Eurozone producer prices hit record as inflation spreads beyond energy](e1708b97-24e7-4fa9-9f1f-866efd9a8154.md) · *ft*
 - [Opec agrees to accelerate oil production following US pressure](bb130bb9-4b75-4626-961a-2c1ed9b0e7f9.md) · *markets*
 - [Don’t look for the bullet holes](18e550ba-bde5-4721-b7e5-fd3ddfbb43be.md) · *alphaville*
+- [CFTC sues Gemini Trust over statements ahead of bitcoin futures launch](f931ab0a-72e0-47f0-a343-5f0711dba521.md) · *markets*
 - [Travellers told to arrive at UK airports no more than three hours before flights](eb0fb94b-b120-40cc-a792-6aaef6655fcd.md) · *ft*
 - [Australia’s AGL Energy case shows the growing power of green capital](c8c8e920-3585-4597-bd7e-68149ba4b794.md) · *markets* (ft-view)
 - [Convertible bonds: growth darlings of 2021 smartly raised cash through hybrid securities](34ca58ce-2dfc-432e-85ef-e6d1d239d87a.md) · *markets* (lex)
 - [Ford to invest $3.7bn in Midwest US manufacturing amid electric vehicle push](501a49a2-3a8b-48af-b3c3-2879afe09608.md) · *ft*
 - [CBDCs now hold wholesale appeal for central bankers](3810bc35-b9da-47b2-93ad-2ec2899c869b.md) · *markets* (gillian-tett)
 - [US imposes sanctions on middlemen and yachts linked to Vladimir Putin](807f2126-1032-4d37-bc16-c1af07865849.md) · *ft*
+- [Ukraine’s central bank raises rates to 25%](b175b76b-4f3c-4dff-afa8-e61518dbc93f.md) · *markets*
 - [Meet the women making mezcal with a truly feminist spirit](a7a6c144-64bc-474e-8c12-39741178ff45.md) · *ft*
 - [Police complaints data highlight widespread misconduct claims](d24e9405-e904-42b9-b383-a7048e778b97.md) · *ft*
 - [Top Fed official warns half-point rate rise may be needed in September](d2d43d94-0e41-49ef-a750-2f5c0a802fa4.md) · *ft*

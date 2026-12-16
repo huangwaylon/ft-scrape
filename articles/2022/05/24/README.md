@@ -1,6 +1,6 @@
 # 2022-05-24
 
-146 articles · [May 2022](../README.md)
+148 articles · [May 2022](../README.md)
 
 - [Soaring steel prices hit South Korean shipbuilders’ turnround hopes](28641d68-5987-4be8-8c58-f25b7ac5969a.md) · *markets*
 - [Sue Gray report into partygate will show Boris Johnson partying](5436ece6-54fc-49a1-b6b9-6352644d8335.md) · *ft*
@@ -106,10 +106,12 @@
 - [UK rail workers vote in favour of nationwide strike](7e4caa97-1e5c-46c8-9a5c-af112389030b.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](033d9feb-d095-4ea6-b99b-95189787843e.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](046acbf8-3794-4e80-be23-3e482ab5f5f8.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](16a51976-0c6c-4f47-a896-78b28a9bed6a.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](1e5a5813-f779-438b-89cb-9597c2c24745.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](213358b6-471a-4c11-8efa-6ff853f05fd8.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](309bbfde-21f0-44c6-a06d-7995d964ab2e.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](393f0744-33bc-4e98-8920-a94043df3660.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](3a150f53-4ee9-4f65-b037-99b58038274c.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](40aaf5d0-c276-4b1f-938f-51e1f65ef1ba.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](486ff49d-3dd5-449e-b9c0-42031e6985e7.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](593ac415-7289-4ac2-9376-ae8e4134e4d2.md) · *ft*

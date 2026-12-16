@@ -1,6 +1,6 @@
 # 2022-06-10
 
-151 articles · [June 2022](../README.md)
+166 articles · [June 2022](../README.md)
 
 - [Letter: Tech groups offer investors sanctuary in IPO tempest](55f840a6-eaad-4d1a-ba5c-6c4fc7802e8e.md) · *ft*
 - [Letter: Kitten committee for head of state, now that’s an idea](10c5b390-659c-41bc-8692-612ba785b47c.md) · *ft*
@@ -25,15 +25,21 @@
 - [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](9a565c01-d07e-4ce0-8f4c-91c0a229ccae.md) · *ft*
 - [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](a8a3540b-963a-49e5-a18a-f688d3e31e1d.md) · *ft*
 - [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](ae0e230e-09f5-4119-ba09-f2ed8f5cae95.md) · *ft*
+- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](ae47e4b0-3f0d-42e0-a511-a56e5fb2d9ae.md) · *ft*
+- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](b25f78b7-e6de-48cc-b6b4-0ed3bb4291b6.md) · *ft*
+- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](bcc93608-6ae8-421b-be22-9c471db92886.md) · *ft*
+- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](d021ebc6-9e93-4efe-b0cb-d0ca80ac6779.md) · *ft*
 - [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](d221d7a5-7012-4879-801e-598b204cd3b7.md) · *ft*
 - [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](d2780528-4e11-41be-9971-da69547eda50.md) · *ft*
 - [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](db6d812f-2e84-4bfb-8bc8-cc57b061f447.md) · *ft*
 - [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](ed07de97-a9e5-446f-9334-9ddc4bec9d2e.md) · *ft*
+- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](fa414fb3-27e4-45d0-9ed7-482a8bfdd28c.md) · *ft*
 - [Japan to tap vast pension fund in drive to create more start-ups](c8d88d08-ff3c-43f2-af43-e7ea6642d865.md) · *technology*
 - [How to help girls stay in education](3e0c9628-a034-412b-8bfb-7d98f06dc195.md) · *ft*
 - [Martha Freud: ‘The best advice I ever received? ‘Go to bed!’](3ca0803c-cf9c-4bac-991e-f5d7925e6554.md) · *ft*
 - [Letter: Shelley’s dystopian fiction is recognisable today](5bedb49c-4302-459e-8709-e246956b9812.md) · *ft*
 - [Letter: A peace dividend, but not as McNamara envisaged](82656deb-ea09-4628-9f31-e0a9826a6a91.md) · *ft*
+- [Letter: Europe needs to attract migrants and persuade them to stay](a9162cd2-3b1d-4450-8425-cb8cf24b365c.md) · *ft*
 - [ECB to raise interest rates for first time since 2011](1e156bb5-6a0f-43be-aa4b-89b016218610.md) · *ft*
 - [ETFs play leading role as investment platforms slash costs](d9eec772-cbf2-47a5-a303-39bedb551c7a.md) · *markets*
 - [Oil and gas back in vogue for retail investors](3488236e-ff3b-47ad-9482-296c2f64a1f1.md) · *markets*
@@ -41,6 +47,8 @@
 - [Learning how to think well involves hearts as well as minds](7570657a-a633-40eb-844a-f85b16cc9bbe.md) · *ft*
 - [Ukraine and allies must target Russian assets, says Zelenskyy adviser](b154cbc6-bc85-4274-9391-afa2cb23cc36.md) · *ft*
 - [The Fiat dynasty’s Ginevra Elkann on why her artworks are always in motion](490b6812-80dd-49e1-b1dc-3e5090c02dee.md) · *ft*
+- [Private equity companies can’t catch a break](fe8d5696-d906-41c1-9bda-a132b92a1e6e.md) · *ft*
+- [London’s Open Gardens reveal havens of calm and community hubs](111e81cb-808b-4abd-9375-f764d4ec42e5.md) · *ft*
 - [ECB doves disheartened by plans to hasten pace of rate rises](db40b88e-950a-4b28-839a-2b7cf1bfacd4.md) · *markets*
 - [Artist Tatiana Trouvé makes monuments from memories](b815ebb0-21a7-4c76-8d97-f536407caf01.md) · *ft*
 - [Sleepless in Singapore: the challenges facing Hong Kong expats](4166e6ec-03ac-44f8-9937-ec7824e21c6e.md) · *ft*
@@ -49,15 +57,19 @@
 - [Preventing another Covid-19: Ugandan lab leads hunt for zoonotic diseases](5a09992d-aa18-4092-b8de-bb1f3bbc3ccc.md) · *ft*
 - [ECB to raise interest rates for first time since 2011](258d1804-895c-4a3b-be3a-841240fb6eb1.md) · *ft*
 - [Regulate stablecoins. Please!](981c380f-bb1c-45bd-8d0d-a95b15d96a00.md) · *markets*
+- [To investors seeking income — there’s still plenty of it about](c589603c-1fab-4c75-a7a2-6b0e1eb1b3a8.md) · *markets* (equities)
 - [Investors bet against pound over ‘dire’ threat of stagflation](0f4dc49f-070e-455b-b441-cbfd395fe4d7.md) · *markets*
 - [Art Basel welcomes newcomers as art-world power shifts](61b55e0d-d9fd-4bf6-9c4b-494a27bf0d86.md) · *ft*
 - [US gas heartland woos foreign buyers as Europe’s energy crisis deepens](08af2fc4-2fcc-4f0a-b817-b611ce4fffdd.md) · *markets*
+- [How cutting-edge drama Rock / Paper / Scissors makes theatre 3D](9b2f225d-8f05-45c6-b088-84bdfd84f842.md) · *ft*
 - [Former Nato chief calls for economic version of Article 5 defence pledge](1831d0f6-8ce0-47e2-9730-e73c0afe6e73.md) · *ft*
 - [Artist Leonardo Drew’s explosive sculptures draw order from chaos](d91767ea-9dff-48fe-a185-ed5ddef34b12.md) · *ft*
 - [A tangle of cables is the price for Apple’s innovation](f09b4848-b20e-4090-8fca-19f95e3ef9d5.md) · *technology*
 - [Liste art fair is driving towards the digital](7962f353-cf90-4a78-8a5c-c9874281b661.md) · *ft*
 - [‘Delectable Foods’: this 13th-century cookbook reveals a world of delicious recipes](4f902bf3-49c4-4227-bac4-d590c5a03516.md) · *ft*
+- [The world must brace itself for a further surge in oil prices](99cac5d0-bf6e-45ac-8e18-14267dab85f4.md) · *markets*
 - [Hauser & Wirth puts education alongside exhibition](2adea157-2d91-4430-b669-a54574b3da8e.md) · *ft*
+- [Gallerist Johann König: ‘The art market is progressive in its content, but conservative in its performance’](e3d75f8e-e441-432f-96bb-aac57ba073bd.md) · *ft*
 - [Liz Cheney: a Republican profile in courage after the Capitol attack](978cc5d6-bf7f-4318-b175-6efc2fd5f23d.md) · *ft*
 - [How bad is Big Tech’s hiring freeze?](a4aade28-566f-4b29-bf9e-664d3dbb835f.md) · *technology*
 - [Shanghai reimposes lockdowns after detecting 11 Covid cases](ebdbc1cf-5cfd-42ac-a4fa-1e928eb702ff.md) · *ft*
@@ -105,7 +117,9 @@
 - [Apple and Google face UK probe over mobile browser dominance](c30c260e-e2ba-4a91-b969-7c42a7fedf00.md) · *technology*
 - [Boris Johnson’s plan to cut civil service risks ‘adverse impacts’, memo says](f01eac26-b9e0-42fd-b9f8-615302759b2e.md) · *ft*
 - [Public satisfaction with Bank of England falls to lowest on record](dde04841-1acf-4af8-877e-858469535ad1.md) · *ft*
+- [The Swiss blogger with the market-moving story of the week](c5c1a169-f060-4f75-a479-ccd1e77fe503.md) · *ft*
 - [UK housing market: few will gain from benefits-to-bricks plan](e619d613-6d4a-4bfb-8d97-1e544362ec96.md) · *lex*
+- [Bus journeys and cycling surge as UK drivers try to cut fuel use](b540a307-e258-412a-8ccd-2dd22ede86a2.md) · *ft*
 - [New technologies need political help to become the Model Ts of tomorrow](64ab152b-f5a1-4b33-a6c3-bbd94e42d0ea.md) · *technology*
 - [European Space Agency offers UK alternative to EU’s Copernicus project](55f3b5d3-e0f4-438b-ba2b-37ddf558681d.md) · *ft*
 - [Tidjane Thiam’s Spac replaces Pimco with ‘better fit’ Edward Zeng](37a4249c-c512-42a7-bdcf-4417d455477d.md) · *markets*
@@ -126,6 +140,7 @@
 - [US business should battle for soul of the Republican party](630378ff-5a48-4c2c-9f61-8f3fb7b2e418.md) · *ft-view*
 - [UK minister describes Birmingham and Blackpool as ‘godawful’](3cadfd59-06ad-4579-afc7-1cf6604c6b9e.md) · *ft*
 - [Space on the outer limits of finance](e0ade1b5-4c6f-4341-b658-6259fb6ff79e.md) · *technology*
+- [UK judge refuses injunction against Rwanda deportation flights](c9da3b67-8ae4-4478-8383-94f2460b64c7.md) · *ft*
 - [Ministers poised to reject key proposals from food strategy review](15a1648d-2c1c-490f-8357-56cb89185567.md) · *ft*
 - [LME boss may need all his mettle to survive as investors launch law suits](292273f5-416b-4413-af6a-dfe062924801.md) · *markets*
 - [Harrowing plight of Britain’s prepayment energy users left sitting in the dark](1cbab4d8-2b64-493f-afca-c688d9d7fc00.md) · *ft*

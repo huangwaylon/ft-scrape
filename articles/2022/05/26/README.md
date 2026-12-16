@@ -1,6 +1,6 @@
 # 2022-05-26
 
-147 articles · [May 2022](../README.md)
+155 articles · [May 2022](../README.md)
 
 - [China turns a blind eye to labour violations to spur economy](95eef31a-eb04-40e2-8fad-5dc38a0d6cb7.md) · *ft*
 - [Letter: If FT Letters can do it, why can’t the BoE?](2de22ce0-34b5-4783-8dbd-51c287e979ea.md) · *ft*
@@ -39,6 +39,7 @@
 - [Military briefing: Ukraine’s battlefield agility pays off](9618df65-3551-4d52-ad79-494db908d53b.md) · *ft*
 - [Tackling the root cause of energy bills could help us all on inflation](8ce45a30-b7cb-485b-b595-5ac5c46ba58f.md) · *ft*
 - [Meet the whale of European banking](57410f34-a597-487b-9afb-78e8ac878292.md) · *ft*
+- [NRA to press on with Houston conference despite Texas school shooting](aa5fe164-bae9-4293-97b0-78f8369aadd6.md) · *ft*
 - [Klarna CEO says fintech will focus less on growth and more on ‘short-term profitability’](b5b7d26c-2407-4845-8276-ef5da20f778a.md) · *markets*
 - [On the waterfront: the political fight over organised crime at the Port of New York](f2d12689-411c-4bbd-a475-4c8254568ee4.md) · *ft*
 - [New York auction season ends with record $2.5bn total](f11e5bcd-a8ef-48e5-8f08-43ffde668475.md) · *ft*
@@ -49,6 +50,7 @@
 - [State Street launches ETF portal in Singapore](13246866-697f-4485-bac6-ef06ec6d93af.md) · *markets*
 - [Apple raises pay as inflation climbs and labour competitiveness grows](a9190b53-9f85-4362-ae95-1cf42473fdd3.md) · *technology*
 - [Letter: US market must be part of Biden’s Indo-Pacific trade initiative](253c6b81-1fdc-493a-92e3-ab1b0bacfda3.md) · *ft*
+- [Further reading](d8163a78-ff56-4a58-8aa0-4b1ddea84128.md) · *alphaville*
 - [Australia and US move to shore up Pacific support after China’s overtures](804eee9a-834d-41a4-9226-e5a1c91e2633.md) · *ft*
 - [US house prices never go down](21322e5b-96ce-467a-a4fb-f42970b76fd8.md) · *unhedged* (markets)
 - [Apple’s Shanghai headache and a battle for batteries](8702dea9-97fe-4fee-b21f-00733429fec4.md) · *technology*
@@ -68,6 +70,7 @@
 - [UK sets out plans to simplify listing rules to attract more start-ups](346a2c89-523a-4f1e-8175-61e27dabe5ae.md) · *markets* (equities, technology)
 - [Toshiba shakes up board by agreeing to appoint activist-backed directors](995bddb8-c310-466b-82e1-119c4414a392.md) · *markets*
 - [British businessman investigated over alleged Malawi corruption](31034a9b-c9f6-4387-a636-bd60d856bcad.md) · *ft*
+- [Is the Davos crowd serious about climate action?](e0aecfa2-e300-44e6-b288-06849bd231f6.md) · *markets* (gillian-tett)
 - [Race at work: how hard are companies really trying?](212d3b1c-a207-4740-b752-267218493c17.md) · *ft*
 - [Water shoes are now streetwear](e200824c-1940-46a0-ae4d-9ddba28d890b.md) · *ft*
 - [The American fossil fuel armada just got bigger](8c60829f-3572-4077-9866-1c2d19228a59.md) · *markets*
@@ -85,6 +88,7 @@
 - [Bankrupt former KPMG partner sues law firm over job loss](977d5856-c731-4882-8a99-9436e782161b.md) · *ft*
 - [BT/Altice: Drahi stakebuilding is worthy of M&A watchdog’s scrutiny](6fb407e8-4758-4dc9-a609-12e01b99ca31.md) · *lex*
 - [J Smith Esq, the Hackney hatmaker who can’t be topped](47d908b5-15e1-41ac-9740-54ab2d31fa32.md) · *ft*
+- [Using Russian assets to rebuild Ukraine won’t be easy](b77aa49d-1af6-4d2f-b509-ed302411f129.md) · *gillian-tett*
 - [The Last Days of Roger Federer — Geoff Dyer on age and creative decline](15bae710-5932-447a-9365-daa32767e101.md) · *ft*
 - [Elizabeth: A Portrait in Parts paints the Queen as a faultless professional](13acfc3f-1bf8-45e9-8c7f-932c4ff1b4fe.md) · *ft*
 - [Juliette Binoche stars in social-realist drama Between Two Worlds](25382f3e-f869-497a-983c-1044f0d724e4.md) · *ft*
@@ -96,6 +100,7 @@
 - [Police defend integrity of probe into Downing Street lockdown breaches](4da25740-12ce-4a2f-ac35-4eb452fb006f.md) · *ft*
 - [China’s central bank faces a delicate balancing act](e66c51cd-0414-4d72-8cfa-1cbc94dcb1f5.md) · *ft*
 - [BBC to cut output and 1,000 jobs in response to licence fee squeeze](63ce435a-bfdb-49e1-abb6-3b0d90807a8b.md) · *ft*
+- [NS&I to increase Premium Bonds prize fund](cb0618e6-721e-4fa1-a2c2-587506a09394.md) · *ft*
 - [Central African Republic’s adoption of bitcoin is mostly about geopolitics](8b68b0cd-230c-4e9b-aa66-84bdbe98c9e0.md) · *markets*
 - [James Gorman says he has no plans to retire from Morgan Stanley soon](9a796f22-d592-4196-9b50-f591ee731c33.md) · *ft*
 - [Cost of living crisis: Sunak engages in ‘serious redistribution’ to help UK’s poorest](8a56a22e-bcbe-4d7f-82ca-ebf2c8350a6e.md) · *ft*
@@ -130,6 +135,7 @@
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](62de8720-77eb-4983-91ef-497afeb2ed6d.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](66c00b51-d2a2-40c9-a97e-7fef37a7ee56.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](6b5c186e-cc33-4044-b9c4-9f3d7db6a607.md) · *ft*
+- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](6ee3fcf8-dd77-48c7-a07a-43f11925e663.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](7009d0b8-3cd5-47ad-b02e-8fc6b9e568cb.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](8c42acad-1067-4618-b828-27e9138426a2.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](9dc3a542-8c13-4ed2-b753-0f529eec0d1e.md) · *ft*
@@ -142,10 +148,12 @@
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](bf118781-6e27-4da9-ad2f-95a54c72b29a.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](cbff8102-43ad-4ede-a39a-aeb1c12fe550.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](cde8ca5e-c210-48b5-a64f-000558c9d35f.md) · *ft*
+- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](d0fb3021-8356-4eca-843f-4d1dfd3c8985.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](d5201025-38a5-4a24-9cb9-9c3aa9fbe2d9.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](d69575c3-d3c1-4db1-9da9-d10b38b71b7d.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](db13db93-2fe9-4db7-8fbe-b21941202b77.md) · *ft*
 - [FT Crossword: Number 17,105](71e3b000-0809-461c-92f3-e62df7c7780d.md) · *ft*
+- [Letter: Developing Cumbrian coal is plain common sense](aaaa8649-1e0f-4ff6-9fa5-d4876f989a8a.md) · *ft*
 - [Letter: HSBC contrarian sticks to ‘markets know best’ mantra](8912276a-aeaf-474f-881d-c3d34c3f39a3.md) · *ft*
 - [Letter: BoE’s lack of curiosity just adds to fiscal policy strains](cfc4ca19-c207-4b46-88f9-cee6ee1c00e7.md) · *ft*
 - [Texas police defend handling of school shooting in face of mounting criticism](fb55303c-7548-4c18-ab03-eb4078601fd9.md) · *ft*

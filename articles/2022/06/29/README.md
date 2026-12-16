@@ -1,33 +1,47 @@
 # 2022-06-29
 
-93 articles · [June 2022](../README.md)
+143 articles · [June 2022](../README.md)
 
 - [Letter: We have not yet overcome elites’ self-serving interests](952ddcb2-a297-43b0-a0e9-dcbafbb7f5ca.md) · *ft*
+- [Letter: Multi-option voting would better serve the masses](e8a1bffe-fe0d-4259-aec0-6556848dc608.md) · *ft*
 - [Hong Kong elite descends on Tokyo for bargain property buys](27236717-8ffb-45dd-ba7a-55a0933cdd8a.md) · *ft*
 - [China’s Marxism majors prosper amid labour market woes](36d34b2f-7f69-4224-8322-87d99a820f64.md) · *ft*
 - [Nicola Sturgeon announces her second Scottish independence referendum](3c3bb466-f763-484b-8794-de769b65f0a1.md) · *ft*
+- [Donald Trump-endorsed candidate clinches Republican nomination for Illinois governor](621c72df-57d7-42c4-b427-96433071f6cf.md) · *ft*
 - [Is Mackenzie Scott’s ‘hands off’ approach paving a new way for rich donors’?](35f00c25-3b4c-42a6-b69f-bef0d71dc7ef.md) · *ft*
 - [German arms companies fear for their slice of defence windfall](fc8012bf-f6fe-4737-935e-e59425b0ef9d.md) · *ft*
+- [Northern Irish businesses fear effects of rewriting Brexit trade deal](96096b2a-bdac-490c-9a46-97a7f69b924d.md) · *ft*
 - [Are we protecting airlines from their own shortcomings?](f8d761be-b079-4736-8dd6-7b5bcfc32aac.md) · *ft*
 - [How can I move from being a specialist police detective to financial services?](671fb8c6-dac7-4289-b5df-e63e9a78d63d.md) · *ft*
 - [Letter: Focus on global warming has led to pollution rise](f19b1d9e-4de6-47d0-be2f-459beb503524.md) · *ft*
 - [Letter: Net zero for airlines is not a flight of fancy](1087a7e8-adfe-45fb-8bb7-0d32a2adb29d.md) · *ft*
 - [How tea plantations are testing private equity](440e3637-4985-49f4-95ca-ab5db5fdcc95.md) · *ft*
+- [A new legal battleground in US abortion wars](fd7b2a85-0919-4314-9375-7556d2bbb5d9.md) · *ft*
 - [Best of new summer beauty](f68f42eb-b96a-4b3f-b11e-5aff2f42a6bd.md) · *ft*
 - [Meta sparks anger by charging for VR apps](e8910bad-b873-407d-b1ca-46eb4ceb3db2.md) · *technology*
 - [Etel Adnan, Van Gogh Museum review — bold colours blaze from the walls](d7c3f123-b807-464b-a391-b7ca441901cd.md) · *ft*
+- [Lasting Power of Attorney: questions of trust](6a1726ff-cc25-4c21-878b-e689e3694024.md) · *ft*
 - [Nestlé and Unilever CEOs: we will make our supply chains deforestation-free](d0224863-6071-436d-a628-d7f3a71cb36f.md) · *ft*
 - [The A to Z of tennis](40a11660-b3a0-49ba-bb33-794e9f4fcec8.md) · *ft*
 - [The risk of a flip-flopping Fed](23c3a3a7-b2da-412c-8050-bdad986fde21.md) · *ft*
+- [The 30-year-old comic book that became a Silicon Valley bible](2b178ba0-92c5-4648-8905-876fcb77466f.md) · *technology*
+- [Ships going dark: Russia’s grain smuggling in the Black Sea](86d2be80-d69c-4b93-b448-dd006b070854.md) · *markets*
+- [UK plans to cut pipelines to EU if Russia gas crisis intensifies](175ef927-efa2-439e-8ede-1dfc7edd23a6.md) · *ft*
+- [Boots proves too bitter a pill to swallow](917c7d06-4757-4f1c-ac96-7fd6c30f3f1a.md) · *ft*
 - [Ghislaine Maxwell sidesteps responsibility in sentencing comments](a28421dc-9553-47f8-bcf5-852df480cdff.md) · *ft*
+- [Hedge fund manager Jim Chanos’s next ‘big short’ is data centres](e89e7071-0f1d-4bea-a857-a6fce236d776.md) · *technology*
+- [Cairo houseboats adrift in storm over development](d8321056-f9c0-4750-9fea-fb0eff39b0ff.md) · *ft*
 - [Nocturnal enigma targeted by ETF launches](e64bd276-c58f-441e-8cea-dccf58bbf46f.md) · *markets* (equities)
 - [Dramatic testimony sheds damning light on Donald Trump’s actions on January 6](0e729df8-cd60-409a-8d72-b49c23b712ba.md) · *ft*
+- [DWS woes put spotlight on the limits of its independence](9aa2b1d2-58e6-41f1-a850-dc7424973e81.md) · *markets*
+- [A new legal battleground in US abortion wars](e2f112fb-83a6-417f-a570-01a86aa5016c.md) · *ft*
 - [The health of nations — a forensic look at the NHS](7fbc4138-44ba-42fd-aeca-88750ce0ff8e.md) · *ft*
 - [US blacklists Chinese companies for allegedly supporting Russian military](a866bf53-ed1a-4329-aa01-2d7c1fcf305d.md) · *ft*
 - [From the Alps to Madrid: western allies meet again, for Nato summit](4bb53c8f-da31-4841-acc3-3b0683ceea96.md) · *ft*
 - [How tea plantations are testing private equity](d86de1c8-5968-4445-8a56-bb2f7ab2cc53.md) · *ft*
 - [Value in the short(er) end](3f149d19-557b-45e3-b42c-6ee9c3f9eb23.md) · *unhedged* (markets)
 - [H&M beats profit expectations after cutting back on discounts](a1400151-fe59-4525-864a-27e51acbf2e4.md) · *ft*
+- [Australian lender Volt collapses in blow to ‘neobank’ experiment](bce8146e-46c5-496e-b71c-4fe625916617.md) · *markets*
 - [Further reading](5f0623a2-a51d-4fd1-809a-1fef3e5c5b44.md) · *alphaville*
 - [US stocks struggle for direction as traders weigh signs of slowdown](ab5dc713-f9a9-4fb8-80cf-ae5b58d783b1.md) · *markets* (equities)
 - [UK energy regulator to limit profits at electricity distributors](cc010e84-5b2a-46bf-98fc-be8592837941.md) · *ft*
@@ -40,38 +54,59 @@
 - [Whitbread hires Domino’s Pizza boss as new chief executive](3a01e4a2-77c8-4a85-850e-258755ef0268.md) · *ft*
 - [Girolle cassoulet — a Rowley Leigh recipe](1a093f78-32a8-4112-b1b6-4a7014e662ca.md) · *ft*
 - [Retailers B&M and Moonpig play down UK consumer squeeze](2700996d-d469-4999-9674-ec81fcf18a35.md) · *ft*
+- [The sustainable clothing movement thrown into turmoil](47e5aacc-8ac4-43f4-a9d1-27937d1c538f.md) · *markets*
 - [The Climate Graphic: Explained](1f5cdbff-8937-47f7-a3d8-67a4d336cf80.md) · *ft*
 - [The Lex Newsletter: US airline merger fight mirrors travel complexities](cf998945-2daa-43a5-8a41-9a570ea29c4b.md) · *lex*
 - [Lorde at Alexandra Palace, review — a captivating performer](a87f8b2e-fa35-4409-b044-265df56ef1ea.md) · *ft*
+- [Contract bridge: eschewing usual precepts, imaginative defence wins the day](8c132751-c00e-4163-b38f-e689d2298252.md) · *ft*
 - [Childcare is a looming political battle that is long overdue](530eda38-1038-4405-915c-e7c1909ec0f8.md) · *ft*
 - [Armed robbery shocks Tefaf art fair in Maastricht](decd36b3-d1ee-4d42-8b72-b5144976fa99.md) · *ft*
 - [Tata/Renesas: Indian electric cars as the new hedge](e055377f-b179-4b22-bb8a-f6d68515cbb8.md) · *lex* (technology)
+- [UK imposes sanctions on Russian oligarch Vladimir Potanin](681cbb78-95d5-428e-85b0-00abf2383e42.md) · *markets*
 - [EU states agree deal to push for tougher climate measures](0c4acd43-5d55-4920-a50e-2e8019a5d4e3.md) · *ft*
 - [UK to extend steel import quotas and tariffs for two years](1915f7f1-2fc6-4dd2-bbcb-cf6970b8ea35.md) · *markets*
 - [All-inclusive debt relief will store up trouble in central and eastern Europe](a1a2bcea-3cc5-4931-873b-51eac324c723.md) · *ft*
+- [‘Roman empire’ alliance would strengthen European unity, says Boris Johnson](dc5e1b27-f2ae-42f3-ac00-c40a411e33e1.md) · *ft*
+- [Lloyds reshuffles bankers as part of chief’s new strategy](ef8c5d05-4f0e-4f45-abe8-fec9f00ff5d7.md) · *ft*
+- [Citi’s missing €10bn that wasn’t](22693f2e-aff2-415c-8e47-17b6a80fcda7.md) · *alphaville*
 - [Camelot loses legal bid to stop UK lottery licence handover to Allwyn](60c45c3c-d4d5-464d-a78c-381a92ca4d6e.md) · *ft*
 - [French star Kylian Mbappé backs NFT fantasy football start-up Sorare](5bbe35b8-ee1e-4623-abd7-022dfb578d08.md) · *markets*
 - [Ibiza — for a city break?](dc01c4ae-9091-454f-88da-93195de2ec5e.md) · *ft*
+- [Introducing: Hot Money](95f10c23-db9a-4a5a-84e6-3a604af1c6e4.md) · *ft*
 - [How do you persuade Republicans to save the planet?](0becfebb-a15c-435f-86a5-64178884efb9.md) · *gillian-tett*
 - [Royal Mail: a more efficient service is needed to finance bigger pay](6763f284-19b4-431c-b6c1-17ef8d65e829.md) · *lex*
 - [Donald Trump’s legal adviser Pat Cipollone receives subpoena from January 6 committee](c9bc6ff2-bddb-470f-887c-215d1a7c4515.md) · *ft*
+- [Diana documentary The Princess takes the airbrushing out of history](37b616a2-5e91-40f9-8035-caf49f7c7653.md) · *ft*
+- [Could graduate salary stagnation finally be coming to an end?](7c12ff8b-dff0-457e-873f-fa553283fde7.md) · *ft*
+- [It’s time to call a truce in the ‘war for talent’](a18bc11c-678f-4ec5-b24a-909326a73275.md) · *ft*
 - [Deadline for applications to UK’s flagship levelling-up fund postponed](73926477-4676-42a5-b210-438ef3c142a6.md) · *ft*
+- [Pinterest: pinning ecommerce hopes on new CEO](e7ed6a5b-80ce-4b62-98d5-ea7a790c1e8e.md) · *lex* (technology)
 - [Central bank chiefs call end to era of low rates and moderate inflation](0c686df6-823b-49c2-bf0e-80e119d9e80a.md) · *ft*
 - [Low inflation era is over, says ECB chief](a3d314ee-8744-4323-a2a2-e4fde8862b53.md) · *martin-wolf*
+- [Bed Bath & Beyond ousts chief as home-goods retailer’s sales drop 25%](17e53e8e-7560-4224-9d15-9f8f57c1637a.md) · *ft*
 - [Joe Biden’s administration offers support for Turkish F-16 deal](1dc8f0b5-84c8-4452-897f-edc2dae7e528.md) · *ft*
 - [Ben & Jerry’s sales to continue in Israel after Unilever sells licence](de298bbf-305f-4d20-ab8c-74d0ec841317.md) · *ft*
+- [Emma Raducanu follows Serena Williams with early Wimbledon exit](203463da-3bb1-404d-a454-37051a70c0ef.md) · *ft*
 - [The west must work with Russia to save the Arctic](c0c3e911-407c-4a93-8258-bd3ed8f43f45.md) · *ft*
+- [Crypto hedge fund Three Arrows falls into liquidation](2a250cc7-34df-481c-83f2-7c637165811c.md) · *markets*
+- [Terrorists behind 2015 Bataclan attack sentenced to life by Paris court](6ac6e6a5-8c39-43b8-95aa-ab0c7df54240.md) · *ft*
 - [Staffing agencies attack UK government’s strikebreaking plans](ec2e5427-5d5f-4419-b4d7-cfc50f866c28.md) · *ft*
+- [FirstFT: $9tn wiped off the value of US stocks this year](4664d399-36f1-4044-ad24-9c95c79a1855.md) · *ft*
+- [Lancet study links NHS privatisation with decline in patient care](b0661cfe-3cf7-447f-862e-312f78aba36a.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](013efbc7-29ae-4821-8b31-fe729fff69e6.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](047399f7-f823-42ea-8e4d-4afbe3e0eb1f.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](073b0bd3-b93f-4546-8ab3-c46d1428e919.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](0d0ab3e0-9f38-4872-9a72-dfb3c289e16f.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](0e3dffe5-076e-452a-a069-9d07a1865a3b.md) · *ft*
+- [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](116e4d73-8ee6-4d52-bfa2-f6a05b61c6ca.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](126c76c2-2c09-42c2-945f-7b687ddbc639.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](1a6f4b0d-45f8-4223-afb4-ffd92d1651ef.md) · *ft*
+- [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](1abe7578-853c-4f4d-baef-f5a9d92b9e6f.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](246b5684-72e3-41e3-8add-c2e01b10b811.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](27011be4-2153-4c6c-8824-df93bc4872f3.md) · *ft*
+- [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](2a653f01-85bb-4e1a-b2cb-b95564445237.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](2b2bea0d-e8f3-44ec-82d5-833cb9523c6d.md) · *ft*
+- [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](2bf9e3b1-32e4-40eb-a3e4-23024384b4c0.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](3092c1f9-64fb-436c-b3c3-b84bb4b6c214.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](32c0f814-48a1-4d84-a4d9-ac9bd98440a8.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](33efd254-e307-4377-aed9-17e49df94aa8.md) · *ft*
@@ -79,19 +114,34 @@
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](45207c3a-c41f-440d-b2be-b9f06afe1b82.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](46b3296a-27e2-4a59-94a5-9c424ac3f66f.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](4bddb797-7d06-442c-a585-b19c3d2a4e9e.md) · *ft*
+- [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](4d9cd512-aa11-4f2c-9a36-ac1e39d060cb.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](53c6f692-9214-4820-ae4f-512102dee1ae.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](68cf0f67-7129-4329-934c-306894ab78b4.md) · *ft*
+- [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](6d22301f-a4d2-4019-9f5b-9e4769ac7492.md) · *ft*
+- [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](8518340e-efa1-4c31-9336-3cc79ee78285.md) · *ft*
+- [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](8975be47-bb37-431e-8af7-162bc484768b.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](955f0b18-3a08-4aaa-b689-ed60fd0c31ad.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](a17711dc-6f08-4ed9-929b-8faa60f72d23.md) · *ft*
+- [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](ac63ac78-b0ca-40d6-b3a0-7e87b825b1ac.md) · *ft*
+- [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](ad2ec464-8d27-4655-a778-d77f60c9e131.md) · *ft*
+- [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](b0621eda-13b1-42dd-a5b0-53a43f2ff999.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](b07cd789-82b5-4b95-a5a4-5773ab5d24b7.md) · *ft*
+- [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](ba910bb0-0e5f-42bd-a5c7-7aefca0915ac.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](c5c83b6b-ea62-4954-9333-ab261d1810a3.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](ddbdaf6e-8aac-41ad-baea-4a87baf6ccca.md) · *ft*
+- [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](dea3fd77-b335-4c8f-8a23-b85fce16831f.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](e32534a1-ecbd-41ec-a97a-07f8782cb07b.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](e57868be-7729-4048-aa2a-0960b3094808.md) · *ft*
+- [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](ead36a38-55e0-4004-9698-dbcd3cf055bb.md) · *ft*
+- [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](f571f30a-80c8-4a86-ab20-e1a4fb1048ad.md) · *ft*
+- [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](fe56fde6-0ff0-4ece-9b78-81fb4bb5675d.md) · *ft*
 - [Letter: Traits of Russian elites](565c3a5c-2b21-4783-bf1b-a835c2d44f8d.md) · *ft*
 - [Finland and Sweden to join Nato](b3705167-2846-4fda-8e5a-c5f8e8262a36.md) · *ft*
 - [FT Crossword: Number 17,134](b35df004-c0e5-4adf-aa8c-1457964e919c.md) · *ft*
+- [Letter: Media’s EU propaganda will cast a long shadow](ab3627f3-aa72-4dd5-b287-941ff7e835e5.md) · *ft*
 - [Inquiry launched into Captain Tom charity](3735cc17-35ec-4d06-90ea-c4456ec64b49.md) · *ft*
+- [Chinese stocks set for largest monthly rise since 2020](8739e5e0-104a-4458-8389-d25c5adc019e.md) · *markets* (equities)
 - [Letter: US advice on Northern Ireland seems hypocritical](d6e0e0da-723b-4a6e-8d79-2ee0d178d566.md) · *ft*
+- [Letter: A Labour government could still scrap Brexit](3a5ac78a-6653-4ed4-b9cb-bbc7f3bfb172.md) · *ft*
 - [Letter: How to reduce domestic energy use without curtailing freedom](172958bb-627e-44da-b78a-83deb62bdc28.md) · *ft*
 - [R&B singer R Kelly sentenced to 30 years in prison](fd72c2e1-b516-4ce5-bff4-900892aba7c6.md) · *ft*

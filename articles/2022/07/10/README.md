@@ -1,19 +1,72 @@
 # 2022-07-10
 
-15 articles · [July 2022](../README.md)
+68 articles · [July 2022](../README.md)
 
+- [Australian pension funds will keep relying on miners for returns, says ex-minister](50b038cb-a8fd-4d0a-b5db-29eba7be6ade.md) · *markets*
+- [‘This is all because of the politicians’: rising prices anger Indians](229af9f4-3e00-41f9-9fb5-df54df9e9f4f.md) · *ft*
+- [Our summer books and films special: what to read and watch](a66b3e9a-eb82-4df0-ac74-51a7abdc0092.md) · *martin-wolf*
+- [Escapes with the focus on eco](1eb82ec5-51d8-4683-8f7f-9ca7763bc502.md) · *ft*
+- [UK risks falling behind EU on hazardous chemicals standards](22f0c812-3ad4-45b6-b93a-0758625fd4ab.md) · *ft*
+- [Investors pull $50bn from emerging market bond funds in 2022](563d679c-a14a-42d8-bdf0-29cddfd94fc2.md) · *markets*
+- [Get ready for salaries to become more public](009c6492-796f-4bf5-971b-de49bc662f23.md) · *ft*
+- [Why a higher inflation regime will eventually be good for investors](3f8efd9a-d68f-45b6-a3e1-d31b11eea0a2.md) · *markets* (equities)
 - [Reconstruction: cost to rebuild Ukraine could exceed previous wars](94c97ce4-3849-4465-8d4b-95f59588be42.md) · *lex*
+- [Japan’s ruling LDP wins landslide victory after Shinzo Abe’s assassination](83d2ed2a-3399-4777-9bc9-87d7558954e0.md) · *ft*
+- [Did US inflation accelerate again in June?](1f41cea7-efb0-4785-bb65-d3551f52506e.md) · *ft*
+- [The commodities slump muddies an already complex picture](a43390e2-77ff-44ba-a933-d7f544df33a2.md) · *markets* (ft-view)
+- [Whatever happened to the wild strawberry?](a72e3b12-4600-4c3a-8001-f7b275f8a6fa.md) · *ft*
+- [Liz Cheney faces Wyoming showdown over stand against Donald Trump](b6a78254-6547-4e15-8f64-eeb9632e70ea.md) · *ft*
 - [Economic fallout from abortion bans will hit the poor hardest](83da246a-7d33-4453-9015-d1789726af2c.md) · *ft*
 - [More than 1bn Covid vaccine jabs wasted in pandemic, data analysis suggests](b2267d3a-ef24-4f96-9c02-7a057d80b3e6.md) · *ft*
+- [Tories seek to narrow leadership field quickly as rancour grows](51138078-4da2-4af7-95a8-f181cce49548.md) · *ft*
+- [UK companies braced for recession as spending slows and costs soar](9ab6fc4a-b05e-44e0-b07f-c02d3350ec28.md) · *ft*
 - [England’s bus network faces 30% cuts as Covid subsidies end](eb1cabdb-7329-4e8a-82a4-fdeba2bac83b.md) · *ft*
+- [Canada waives Russia sanctions to ease Germany’s gas shortage](9b5079e9-7a84-4386-995a-99b79703e909.md) · *markets*
+- [Sri Lankan opposition parties in talks after protesters ransack capital](1353f1a5-378a-47b4-91ef-32545b1433be.md) · *ft*
 - [Buyers challenge UK government’s decision to block Truphone deal](fa7b7adb-9160-4292-9ce1-df2aad948ea1.md) · *ft*
+- [What Shinzo Abe’s assassination means for ‘Pax Japonica’](c0ce3d2d-43b7-4d46-82e8-258a92151cfd.md) · *ft*
+- [Calls for a just energy transition in Africa carry echoes of elite panic](817a5868-872d-401a-802a-ce7ef3465e0c.md) · *markets*
+- [The joyous appeal of Niki de Saint Phalle](4d8b9a8f-6f2c-424a-8a4a-9bcf648a8cf1.md) · *ft*
+- [Commerce secretary warns cutting China tariffs will not significantly ease inflation](3df28a89-1f5e-4d4b-b4fa-8702aa8abfc0.md) · *ft*
+- [A very British election begins](1fecf14b-aff0-42e1-bb61-0d32bd146b41.md) · *ft*
+- [Pressure builds on Nadhim Zahawi to explain his finances](a57b6f7d-003f-4651-a6b8-3e880293efc1.md) · *ft*
+- [US banks set for lending earnings boost as Fed lifts rates](75411394-29b2-4ff3-84ef-a6cc2d56824b.md) · *ft*
+- [Wirecard forged client details to secure €900mn investment from SoftBank](996c3c9b-c095-42c9-baf9-d07b1b319c9d.md) · *ft*
+- [Twitter hires US law firm Wachtell to sue Elon Musk for ending $44bn takeover](158eb253-08e0-4af2-bedd-840c819333b2.md) · *technology*
+- [Ex-Donald Trump adviser Steve Bannon willing to testify to January 6 panel](15f8c305-b9cc-4587-b163-7726cc3d857b.md) · *ft*
 - [Economics class: China’s ice cream brands outpace inflation with soaring prices](94d041da-ccec-4713-ad02-ee85fb0dac8c.md) · *ft*
+- [Economics class video: Can we avoid climate-related food shocks?](0454ad1e-0f52-4563-a000-ece3cd670a04.md) · *ft*
+- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](03455ee4-ad59-4520-93de-ab1e2793d30b.md) · *ft*
+- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](21d9a729-6e34-4c4a-a877-0db47ca4b96e.md) · *ft*
 - [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](25b285e9-3f68-4b78-8b24-bd65cb32ee8f.md) · *ft*
+- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](291c63ee-a79f-4c33-a5d0-fdece49203fb.md) · *ft*
 - [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](3200ed00-4b94-4833-8653-4ac84ba84267.md) · *ft*
+- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](32c79ee4-59ff-4c5a-94e7-c45f0e5fb14b.md) · *ft*
 - [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](3d57f2c2-1441-4e25-8cae-722aecbd3d14.md) · *ft*
+- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](3df9d784-592c-423f-87c2-beb47aa8e344.md) · *ft*
+- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](4e17f1a1-96b1-49ac-936f-8fdb71cbba0f.md) · *ft*
 - [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](4ef58217-0c56-4f06-b69a-1b266dc12e12.md) · *ft*
 - [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](50c7e100-76a8-42cb-b7d6-975ad1d92cc8.md) · *ft*
 - [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](59177e08-233e-4709-a5e5-c3e73017e143.md) · *ft*
+- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](5bc68a5a-cf9d-4d4c-808a-657200b229e2.md) · *ft*
+- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](6583022c-50c4-4c81-83fb-164ed6a3884c.md) · *ft*
+- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](6832d12c-b27c-406e-98e7-eebba2665c7d.md) · *ft*
+- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](68c87500-b25e-4156-a288-07ea828f26e4.md) · *ft*
+- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](74b4046a-b9b9-4652-a852-6718ac4d0fe2.md) · *ft*
+- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](778b5220-23fa-4041-9f80-7fa29ee27906.md) · *ft*
+- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](7a263727-93be-4a17-b31c-8c0f5e777a33.md) · *ft*
+- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](7b351dfc-2319-4f3d-a8a3-edf9dabeb6c7.md) · *ft*
+- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](827023b9-775b-41be-8c74-21e55979337b.md) · *ft*
 - [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](b175487c-a606-4157-bb46-44664b96bda0.md) · *ft*
+- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](c0a79d36-dea5-4407-b65a-d4f1d62c2731.md) · *ft*
 - [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](cafe1ddb-5959-4468-9bcb-9e75067287cf.md) · *ft*
+- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](d04687c1-4bed-4bcb-9936-8b22099f421a.md) · *ft*
+- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](dff9fbde-c86f-4e0a-89c3-ca104c998376.md) · *ft*
+- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](edddc74f-b156-4a0c-93f0-95e2f2c36505.md) · *ft*
+- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](ee90dd44-c9e8-406a-bd42-0e398613d8e9.md) · *ft*
+- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](eecb7ff7-41dd-4799-841f-f843adfbb7cf.md) · *ft*
 - [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](ff392f18-1b60-4423-b6a7-76c847844da4.md) · *ft*
+- [Live news updates from July 11: Klarna valuation cut to less than $7bn in funding round, Sri Lanka’s president to quit after mass protests](ffc224c5-159d-4ade-9ee2-2eea6d104878.md) · *ft*
+- [Letter: Challenge assumptions, don’t rely on groupthink](9dde2083-d3d3-4c91-97f4-24b79b72efc6.md) · *ft*
+- [Letter: Board diversity should be a win-win for companies](53aa0996-210e-4848-9b91-d807fc8bba17.md) · *ft*
+- [UK households charged £164 to pay for energy supplier failures](43acd434-d66a-41a3-b3b3-de8cffe4757a.md) · *ft*

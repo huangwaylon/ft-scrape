@@ -1,18 +1,22 @@
 # 2022-06-12
 
-77 articles · [June 2022](../README.md)
+100 articles · [June 2022](../README.md)
 
 - [Five small hotels with outsize style](0435c90a-a9f6-4957-9997-f24c70131e1c.md) · *ft*
 - [How Xi Jinping is reshaping China’s capital markets](d5b81ea0-5955-414c-b2eb-886dfed4dffe.md) · *markets* (equities)
 - [Wakefield’s ‘red wall’ voters turn their backs on Boris Johnson](f2ee4e82-2969-45e6-8c0e-a47b6bf03bc3.md) · *ft*
 - [A new wave of tech work is too baffling for too many](44c4f987-67c0-425f-9b2e-b8233e4f2836.md) · *technology*
+- [Macron’s missteps obscure France’s support for Ukraine](65aa6437-1d15-4149-8766-e2e871de6677.md) · *ft*
+- [Food vs fuel: Ukraine war sharpens debate on use of crops for energy](b424067e-f56b-4e49-ac34-5b3de07e7f08.md) · *markets*
 - [Mexico elections chief sounds alarm over López Obrador’s ‘reform’ plan](4996621e-e277-45fb-b553-7456fe12c500.md) · *ft*
 - [BoE could exceed rate expectations to show it is serious on inflation](623adc28-9873-4779-9e81-107784f9c2de.md) · *ft*
 - [McKinsey’s Bob Sternfels: ‘We’re OK if you don’t agree with us’](9f122565-5c0c-41c6-85f0-6e11eaa4c2f4.md) · *ft*
+- [China fires back at US claims of aggression as it admits to developing new weapons](8e3fbe0e-e47e-4f34-a3bf-0074341998cd.md) · *ft*
 - [US education: soaring costs will curb recessionary admissions surge](3435486f-7503-4a28-a4b0-fa96b1d30330.md) · *lex*
 - [Iraq bans citizens from interactions with Israel](77d60298-e393-4e3d-ab7e-3014c2ba87e6.md) · *ft*
 - [Will the Fed signal a slower pace of rate rises this autumn?](8f4000e2-8511-464a-9c8a-ce2c31cc5b5e.md) · *ft*
 - [This is no time for western resolve to ebb over Ukraine](1ae8186a-e693-4057-a23b-ea69cf15fe57.md) · *ft-view*
+- [Restaurant attack on female diners in China sparks outrage over gender violence](4f36a2aa-cfe8-4e1e-870a-760cd1390138.md) · *ft*
 - [Do or dye – the shibori crew leading the Japanese youthquake](3c090b12-6eee-4c7f-9529-0e4c595f7ab8.md) · *ft*
 - [Brush up on your eco-paints](f6e5fa1c-63d7-48af-a6de-10b195d889ce.md) · *ft*
 - [Foreign suitors for Credit Suisse face high hurdles](ab8c5d01-2789-4319-a08d-9b94e6d414f2.md) · *ft*
@@ -33,43 +37,60 @@
 - [Fintechs seek graduates who can straddle specialisms](567500a1-b8c1-4322-8a4e-d3f0ad314375.md) · *markets*
 - [Financial course leaders want more time to fight crime](5e174cec-5013-4ce7-b655-c1001e1f9cc4.md) · *ft*
 - [How company finance chiefs can prepare for the worst](4255c0f0-c00f-4cf3-b145-16c55e390239.md) · *ft*
+- [Masters in Finance ranking 2022: The trends to watch](ffd458f6-e8dd-40c2-ada3-1aecaa20d8a3.md) · *ft*
+- [Climate change climbs the business school curriculum](bef4699a-1ce7-47e8-b696-40bdc1eb1449.md) · *ft*
 - [Banking hubs retain allure amid shocks](149f0dfe-11ea-478b-b2dd-d39273d722ad.md) · *ft*
 - [Teaching virtues and values to accountants](4bad312c-95b8-4dfc-b00c-7abe049ddd35.md) · *ft*
 - [Anniversaries of events that remain unresolved to dominate the week](43b9d40b-7ec9-4126-bf9a-0f25472b6f33.md) · *ft*
 - [Tory MPs attack Boris Johnson over plan to rip up Northern Ireland Brexit deal](2286f0f5-4f6e-4cf9-91e5-2ea2d6e782ee.md) · *ft*
+- [Leftwing alliance makes strong first-round showing in French election](40a67c61-8cb7-48b6-b1b3-9be905d67bf9.md) · *ft*
 - [US set for recession next year, economists predict](53fcbbf1-39e3-483c-a6f2-b0de432ed5a3.md) · *ft*
 - [UK regulator puts Credit Suisse on watchlist after scandals](442f0e26-05c7-4464-8b85-52af3f14199e.md) · *markets*
 - [Google agrees $118mn settlement over claim it underpaid women](20be9187-fc4d-488a-83a4-ca0d4c893e39.md) · *technology*
+- [European pension funds attack Toyota for not going ‘all in’ on electric cars](dfb0b5c9-4c74-4d67-995d-83556980b7c3.md) · *ft*
 - [Disappearance of China’s online sales king is blow to Alibaba](469aa407-9f0e-48a8-8f21-1e78267b3d92.md) · *ft*
+- [Correction: Gerald Ratner](d8cc82bd-26ea-4e3e-b6f8-8ffe771c3b30.md) · *ft*
+- [Economics class: Boris Johnson makes boosting economic growth his top priority](5a543a5c-5a78-49ca-b9b2-a69be346f0aa.md) · *ft*
 - [Correction: Potash consumption](08b1d727-f165-4cd6-83eb-dd60ea2961da.md) · *ft*
+- [Politics class: How will Boris Johnson govern after his leadership challenge?](ba18ec4c-a025-4fb3-bb15-ff83fa857c5b.md) · *ft*
 - [IB TOK class: Balenciaga’s trashed trainers tap into fashion controversy](b14717e3-a9f8-4cd1-9ce7-d09767eb6526.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](03d304c1-d3f2-4fb8-8dcb-44de3ff0e31a.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](0ad77e41-8e1d-4fe7-91fa-a588c1710e2a.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](0c93ce45-add3-4b1f-a54f-ee5a32a5ff49.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](1981c9e4-39e9-49ec-9509-f72dc1182397.md) · *ft*
+- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](30879136-7688-494f-81ad-0472dfd13a8c.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](31dc1f42-d305-4569-93d7-1e2b5d0e0eb9.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](32726c97-d4cc-4141-8dc8-441751d469db.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](3e252145-9d91-4b81-8777-2e1548d4d0a9.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](3fcad2f4-5dc5-4185-993c-adab668c464f.md) · *ft*
+- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](421b1a97-62f4-400b-8530-8f56a3796231.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](4769dcb8-df0a-4e3c-bb24-1724b1d676c9.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](707474f6-2836-49c6-ac73-594f2c455945.md) · *ft*
+- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](74b6ec9a-1859-4e99-b763-dacbb3426725.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](758b76ac-c7b7-44f9-b557-7b2a180660c9.md) · *ft*
+- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](75ec8fc0-dce3-4f4a-a9ee-1de870d54cfd.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](76d038c1-5bb6-475a-a9d2-cef6a6cbc860.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](7be96001-4c49-4813-bbe1-57b94f8d65d1.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](7ed2b7be-2094-4609-aaeb-1c3a5c93a411.md) · *ft*
+- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](7f8bdde1-e962-4e79-b82f-571b644f1c01.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](850875f0-f8e2-46f3-8a85-74a64997c228.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](8a08f605-08ad-4094-b016-2109681d3a40.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](8d2637f1-6603-496b-b6c9-4f3f088691c1.md) · *ft*
+- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](8dfcfd41-37c6-4297-be77-0900597ef571.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](928c36cf-9b82-4770-9170-f9e5a5668207.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](996731e0-f1a4-49b7-8d1b-e87c42f05d86.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](a26fe787-5843-492a-b294-3029e544dc60.md) · *ft*
+- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](a87529a8-135a-418e-8aa4-78e99b24616a.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](ab282154-dafb-4bf6-a387-06e1b1e30203.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](c16fa92e-dda0-4623-8f08-1561c9493813.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](c4089fd4-4899-47ab-bcb3-de495a303a4f.md) · *ft*
+- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](d61ae2d5-9292-4403-9738-5221c7e29131.md) · *ft*
+- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](db5cd4c3-a279-4d8e-b307-a83bf50c0498.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](e2a7dc09-aa19-4588-b587-ad8d1d38e022.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](ea640d27-2f57-429a-95c1-bc7ecd65e90b.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](ecb740b5-8006-488d-a157-4c9839d505df.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](f131bfd4-97bb-4069-9560-071c6ba2b733.md) · *ft*
+- [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](f805d11b-090c-4cf6-b6a1-279a0012728f.md) · *ft*
 - [Live news updates from June 13: US stocks enter bear market, UK economy unexpectedly shrinks](ffd35e75-36c5-4abd-820d-91bb25ace7a4.md) · *ft*
 - [Google places engineer on leave after he claims group’s chatbot is ‘sentient’](bedd75a8-3068-49f0-b5bc-e691b28a1d1b.md) · *technology*
 - [Letter: Perhaps Macron can offer Putin Alsace or Lorraine](7aaf1a9b-b8bd-478f-b081-273192058563.md) · *ft*
@@ -78,4 +99,6 @@
 - [Letter: A negotiated settlement is always how conflicts end](2c91c46d-b5e1-402c-89cc-676e5592b57a.md) · *ft*
 - [Investor flight from China reverses as Beijing shifts sentiment](b16bfc4b-8631-4cbc-948a-6748481bd056.md) · *markets* (equities)
 - [UK food review head calls for ‘much bolder’ action on climate change and obesity](817bc3aa-0e57-4416-ad9f-00a82c37905e.md) · *ft*
+- [Plan to compel English universities to report overseas funding](4e2de69c-7eee-4898-b46d-b6c1432e64cf.md) · *ft*
 - [Mental ill health drives worklessness among UK young men, research finds](fc4107c4-d83e-44f8-8695-197e22082b01.md) · *ft*
+- [China vows to ‘crush’ any attempt by Taiwan to pursue independence](342d53cf-4a88-4a01-85be-017b1db57693.md) · *ft*

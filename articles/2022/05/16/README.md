@@ -1,6 +1,6 @@
 # 2022-05-16
 
-143 articles · [May 2022](../README.md)
+155 articles · [May 2022](../README.md)
 
 - [Letter: Nato must consider risks of Arctic expansion](d02c83a0-e50c-452f-9fb2-a1fc023e2036.md) · *ft*
 - [Harrow Beijing school loses its hallowed British branding](848bd279-0039-487c-9100-6ee47446df7d.md) · *ft*
@@ -18,6 +18,7 @@
 - [Burnout and America’s great resignation: how employers can help](4a8d5979-41fb-47c7-a47e-44c9f977453a.md) · *ft*
 - [Northvolt and Norsk Hydro to expand battery recycling JV in Europe](8cfd8e43-f4d6-446d-81ee-dc274e1cfacf.md) · *ft*
 - [Lake Como’s latest hotel is an 18th-century gem](46b0da9c-4bf6-4e32-9e9f-3792ab3a1071.md) · *ft*
+- [Letter: Pink Floyd makes a stash of money in catalogue sale](f96c7b4d-0a5a-4dfa-9ae7-45334d149ee0.md) · *ft*
 - [Letter: Seeking asylum is a human right — and Britons agree](9bde8c36-6df2-4e13-bf76-a145b9e9e3d7.md) · *ft*
 - [Letter: Protectionists misunderstand the benefits of liberalised trade](cad521bb-d119-40f2-a714-cce97c2e6ac5.md) · *ft*
 - [Francesca McDonagh heads to Credit Suisse](8d27793c-92b4-4b85-a7df-2d249a160bba.md) · *ft*
@@ -33,12 +34,14 @@
 - [Pimco’s Dan Ivascyn says bonds becoming a bargain after sell-off](91a6137f-ddbb-4e6c-99b5-58fdd0e1eef5.md) · *markets*
 - [The new ESG realpolitik and the fossil fuel bonanza](217b6462-f977-4075-a236-ef96fac91505.md) · *markets*
 - [Interior designer Kit Kemp’s London](491558ee-d60a-43c8-b4c2-3e3cd8d46111.md) · *ft*
+- [The rise, fall and rebirth of the shopping centre](1f024fd8-ade5-4468-9cb0-0a73d2a66364.md) · *ft*
 - [Francesca McDonagh heads to Credit Suisse](36c8b7dd-c066-4420-82d0-c5dea9339192.md) · *ft*
 - [The top 10 classical music festivals in the US this summer](872c184a-b4e2-4363-a057-06a7daa2b2d5.md) · *ft*
 - [Finland and Sweden signal paradigm shift with push to join Nato](69a64500-1ff6-4003-9bd9-bc28bb8580bb.md) · *ft*
 - [Mark Kermode and Simon Mayo’s podcast review — new platform, old magic](081bee68-9146-4f0c-8cee-b00fe4638cc9.md) · *ft*
 - [A pilot’s paean to the great cities of the world](31e6ff4c-37e9-441b-a0c4-82b021829d25.md) · *ft*
 - [Amy Schumer writes, directs and stars in Life & Beth on Disney Plus](2ad487e7-c6e7-4cd1-9436-a2035e39ca4c.md) · *ft*
+- [Wheat prices rise almost 6% as India export ban shakes markets](226f3f09-33ff-40c8-b439-08a36c515aba.md) · *markets*
 - [China’s economic activity plummets as Covid lockdowns hit growth](41f80bad-0eca-445a-a7fb-922262611311.md) · *ft*
 - [The crypto faithful’s philosopher king](06cb5b3b-558c-4526-975d-7674910054b5.md) · *markets*
 - [EU and Nato allies seek to overcome internal divisions this week](44c0282b-44fd-4e06-bfe6-50bdddffec0d.md) · *ft*
@@ -62,6 +65,7 @@
 - [Chess: candidates for Carlsen's crown stumble as teens surge](c26acf8d-7b37-4197-a540-3e80acbb0f9b.md) · *ft*
 - [Russia learns a hard lesson about the folly of war](0d827181-1e19-4148-b1f6-2e80dc233ff7.md) · *ft*
 - [Cardinal Zen will not fear the fate that awaits him in Hong Kong](35774ef0-a0d0-45ba-acc9-fa909053dcc7.md) · *ft*
+- [Brambles opens talks with CVC over A$20bn takeover](a7dc1e14-cc3f-4a6e-8a28-7237f4ba50f6.md) · *markets*
 - [Brussels and Washington aim to be flexible friends](4f0efe18-b6b6-4d93-af99-ad96d1254111.md) · *ft*
 - [Boris Johnson in stand-off with unionists over N Ireland protocol](0672dec7-ef91-410a-9da6-aa93e9d635ae.md) · *ft*
 - [The ECB’s unappreciated flexibility](4b7e56f6-c140-45ad-8a1d-93f5c3b64265.md) · *alphaville* (markets)
@@ -70,6 +74,7 @@
 - [Holcim/Adani Group: rich deal helps chart a course out of concrete jungle](e0ad804d-bb60-4f7a-a4d1-f93bffa66d22.md) · *lex*
 - [Vodafone/e&: new investor fortifies chief’s hand in scrap with activist](22379e34-6eca-40f6-a714-2ce69311055b.md) · *lex*
 - [Putin signals acceptance of Finland and Sweden joining Nato](b3f29756-06e1-443d-8364-bd98c7cd19d4.md) · *ft*
+- [Bank of England governor says he is unable to stop inflation hitting 10%](0a8f0465-12ed-412b-94cb-571f9fb6f0d4.md) · *ft*
 - [Uber adds charter buses to its US transport roster](3c32a4cf-2d62-4479-ae70-cf325d9e530c.md) · *technology*
 - [Diversity courses, ‘halo effect’ updated, best for law](485cc3f6-e6ef-4f53-ab63-dc3d0c018033.md) · *ft*
 - [Beyond the kebab in Istanbul](77507a55-b605-4d38-a103-39a1884b5954.md) · *ft*
@@ -83,6 +88,8 @@
 - [EY accused of basic failings in $2.7bn claim over NMC collapse](a26a4c0e-71cb-48f4-903f-97c4763af9e5.md) · *ft*
 - [Macron picks Élisabeth Borne as France’s new prime minister](3aaf7bee-04c4-4c20-a338-98d9505995a1.md) · *ft*
 - [China’s extreme Covid lockdowns drag down economic activity](257acffd-909b-4c80-88e0-46961ef0e71d.md) · *markets*
+- [Ukraine will need massive economic support, too](69687d5f-28b6-4bea-8b6a-5bb5374f48ad.md) · *ft-view*
+- [JetBlue/Spirit: hostile feint cannot overcome antitrust worries](11be725f-7ef4-4ca2-9f95-c46947f37cd1.md) · *lex*
 - [Buffalo shooting suspect planned to continue ‘rampage’, police say](53ad03c7-4c83-49f6-9c9b-38fb9576bbf2.md) · *ft*
 - [Inside India’s complex relationship with crypto](896352bb-a2e3-49f7-a407-8683943a4e6e.md) · *markets*
 - [Uncertain market offers buying opportunity, Nick Train tells investors](76bd6eb3-b59c-43d7-93a1-45d9f8b81fc1.md) · *markets* (equities)
@@ -102,6 +109,7 @@
 - [Twitter/Elon Musk: fake accounts are old news](20eec9e3-cb81-4218-81ed-61f7b033efc3.md) · *lex* (technology)
 - [Chip giant TSMC plans further price rises amid inflation concerns](a5b1b807-1975-4bcb-be82-b894f56be40c.md) · *technology*
 - [UK plans law to offer amnesty to perpetrators of the Troubles](b3b06c82-7e97-464a-8e30-cc14cb8b64a6.md) · *ft*
+- [Crypto world howls over luna eclipse](158ff1c0-af38-4b59-8a2f-e9a96c37b20c.md) · *markets* (technology)
 - [Donald Trump’s media venture warns of bankruptcy risk tied to ex-president](5c92c5e5-3bba-4f78-b8ca-2280a14c2bcf.md) · *technology*
 - [California’s gender diversity board mandate struck down in court](d89c0adc-52f5-4151-a344-fa25ab4b4178.md) · *ft*
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](06f2d779-37da-488d-8d63-e069e3deaea6.md) · *ft*
@@ -117,12 +125,16 @@
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](33c0653e-4d95-4bf5-b832-0700dae0cd2a.md) · *ft*
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](33dcebf4-38d1-4a48-ac24-6a1322a91c11.md) · *ft*
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](398505e5-3192-4f02-89c8-fc66888842dc.md) · *ft*
+- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](3d803b3c-3b43-4141-85b6-67f35ce5ce34.md) · *ft*
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](40771799-db01-448c-9a91-3e9515e5b898.md) · *ft*
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](4b02d508-8011-4e3b-baec-f65cdc031837.md) · *ft*
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](59036388-7442-4514-bfea-d93c16b0caae.md) · *ft*
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](597c9946-6252-4650-bf68-0c436ae9caa8.md) · *ft*
+- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](5ce36ac5-f7b4-4158-a565-e7eff4122bec.md) · *ft*
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](5e05538d-a77a-47ee-b9d1-60db1aa56543.md) · *ft*
+- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](76ac9b01-f64f-4e64-955d-1ccbf10ab1a9.md) · *ft*
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](77f24db0-84ab-469e-8ab9-01a689d28fae.md) · *ft*
+- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](80ba0c39-dc72-47d8-9e00-f51d6b3cbba1.md) · *ft*
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](8e9771ab-7892-4105-a69a-de945d96ce7c.md) · *ft*
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](90729d7d-f380-4526-8606-80344c79b2ed.md) · *ft*
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](9d57b5fb-9ea2-4e79-866d-c84580986485.md) · *ft*

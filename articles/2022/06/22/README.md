@@ -1,13 +1,15 @@
 # 2022-06-22
 
-135 articles · [June 2022](../README.md)
+143 articles · [June 2022](../README.md)
 
 - [Letter: Look elsewhere before targeting civil servants](85c0c0bd-feb4-4989-8877-e044f750a0c7.md) · *ft*
 - [Letter: Fed can navigate choppy waters on food supplies](a2fb924f-2cb0-4485-a1b9-e7dbc2393873.md) · *martin-wolf*
 - [Letter: UK childcare system in desperate need of TLC](a50f743d-e19c-4b1d-84fc-896a8067e836.md) · *ft*
+- [From nappies to cricket: China’s Alibaba targets South Asia](2284ab4e-72b6-4858-a20c-a3567f324318.md) · *technology*
 - [Supercar makers start to go electric](59f93e6a-56b0-461a-89fd-e20e3b81ff85.md) · *markets* (technology)
 - [The world’s most wonderful libraries: the readers’ picks](78a94e33-4c02-4731-a032-3abef6c3c9d4.md) · *ft*
 - [Letter: Airlines should focus on passenger comfort](0e6067ce-1725-432f-b30c-9444d615b049.md) · *ft*
+- [Letter: Norway’s relationship with the EU offers model for Britain](ea92b0eb-0487-42f9-9dde-7232162d377a.md) · *ft*
 - [Jay Powell faces test of Fed’s ‘unconditional’ resolve to tame inflation](64295857-45a5-4885-a2a9-344e7f249761.md) · *ft*
 - [Biotechs face ‘funding Sahara’ as easy money runs dry](09c3a606-d195-4f41-b69b-83a59c9e4806.md) · *markets* (equities)
 - [Georgians turn against government after being put in EU accession slow lane](af56fc79-b477-4541-8543-c994f5e1c41a.md) · *ft*
@@ -45,10 +47,12 @@
 - [Democrats question Reckitt Benckiser’s plan to sell baby formula unit](69df9ca6-9ac0-4f8c-833b-01f6eaff3200.md) · *ft*
 - [Push to halt biodiversity loss with legally binding EU targets](5331e44d-4ff9-4e23-803a-261bcc5f031a.md) · *ft*
 - [Rail chief threatens to go over union’s head on UK strikes](732484ad-7657-4d77-bef4-78dead94cdc5.md) · *ft*
+- [Index regulation is tricky but necessary](894cc4d4-8811-48e1-a158-47a186a1075e.md) · *alphaville* (markets)
 - [Best summer books of 2022: Thrillers](16de69a2-50a1-4f74-9f40-6b94fd19bc92.md) · *ft*
 - [Blackened lamb rump with peas – a Honey & Co recipe](586b1dd9-5aab-4279-be80-c6e2806b7ce7.md) · *ft*
 - [Mars reveals bigger revenues than Coca-Cola as it appoints new chief executive](302b67a6-5979-49f6-aa55-f288d5baee60.md) · *ft*
 - [Latin America’s political tumult will last until its economies reform](fc1a17ba-959d-420f-9ab4-e86330a05ccc.md) · *ft-view*
+- [‘Kamikaze’ drone strike hits oil refinery in southern Russia](acf08f11-a8a4-48b6-a880-073eac84d6a1.md) · *technology*
 - [Cryptocurrency fallout delivers sharp kick to decentralised finance dreams](3d1a2409-4030-4a26-be27-dbcb25f6fd75.md) · *markets*
 - [Sturgeon is spoiling for a fight on independence for Scotland](ca2c446b-3f6f-46c9-b46a-70ea392d37d3.md) · *ft*
 - [Britain’s trade relationship with the EU is needlessly dysfunctional](795cc16a-e4a8-471c-9b8e-a4689075a96a.md) · *ft*
@@ -65,11 +69,13 @@
 - [Best summer books of 2022: Technology](0988ac97-536f-4126-822c-0a841721b68e.md) · *ft*
 - [Shopify makes B2B push in attempt to regain momentum](3b6a3a85-8336-49ca-97fc-9ff01d8a5b22.md) · *technology*
 - [Bulgarian government ousted in blow to EU enlargement hopes](c8fe88a3-df24-4b44-b8bb-64df547f12fb.md) · *ft*
+- [Are commodities an inflation hedge or the opposite?](d572994d-f692-4de1-9bd4-1e8a3326a307.md) · *alphaville*
 - [Jay Powell warns US recession is ‘certainly a possibility’](3e3dedc4-5ece-4a35-84c7-e3e670c29c72.md) · *ft*
 - [Amundi: Europe’s heavyweight champ can make right connections](998460c1-534b-4dd0-8501-4fdcb3de4066.md) · *markets* (lex)
 - [The not-so-Great Gatsby. Why there’s no such thing as an accidental plagiarist](c3df1717-7c18-446f-a648-125d9908e57d.md) · *ft*
 - [Frasers/Mike Ashley: options deal may leave Hugo Boss feeling put out](f6a6c480-2f87-4367-9adb-8791cf563b7b.md) · *lex*
 - [FT innovation award picks three winners from 15 top collaborative legal initiatives](cf75a111-a7ab-4fd1-8176-febd79fa8c6b.md) · *technology*
+- [Voyager Digital shares crash after warning of Three Arrows crypto loss](d75801c9-b9dd-4f90-b012-6948cca680d0.md) · *markets*
 - [Best summer books of 2022: Travel](6480a558-c8f6-4f92-8f55-9fa19a930d49.md) · *martin-wolf*
 - [What does employee ‘engagement’ really mean?](9856fee7-4b26-46fc-89b6-043fdbd6eeca.md) · *ft*
 - [US gas exporters sign flurry of deals as Europe searches for supply](c1b8c308-b189-4a24-af67-6d18902e42c8.md) · *markets*
@@ -118,12 +124,14 @@
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](a89a6027-a687-489d-8096-138ac3599387.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](b1a733a7-6762-4e09-97e1-4aedacd4bf93.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](bf563f9e-b1fa-4aec-9b60-33c326eb25f8.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](c2d9204d-cf73-424f-847a-bee646b4fdbb.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](c3474eed-6b2d-40d8-9cd1-2c1e8fd37eb2.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](c71b019f-74b5-4595-bc9e-a52f1490b3d6.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](ca2d2456-d84b-4300-b116-84f703e5ca7e.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](cb5a100d-0ef5-46b0-9179-7e6597043b43.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](cc6e8fa9-5fae-41e6-95b6-807383d75903.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](cf573a69-08d4-4dc8-beba-8603e9947635.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](d23e15e6-a0ea-4999-91ab-593cebc7b01e.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](da522797-fa1c-40a9-a1dd-48f82c599677.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](dc72502e-3f0c-427f-9b46-af0788e7a7d4.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](dedbef0d-30d4-4c51-bfa2-61b7c8752ef8.md) · *ft*

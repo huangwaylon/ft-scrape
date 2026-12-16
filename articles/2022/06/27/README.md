@@ -1,20 +1,28 @@
 # 2022-06-27
 
-98 articles · [June 2022](../README.md)
+145 articles · [June 2022](../README.md)
 
+- [Letter: Holding a referendum on a complex matter is flawed](94bdd074-7bbf-48b0-a25f-bc4fb9602732.md) · *ft*
 - [Letter: Individuality can detract from the common good](ffeddb75-bdfe-4166-9e8c-354804b68ce8.md) · *ft*
 - [Letter: Cash transfers work to pull children out of poverty](bcc41a57-a59a-4ac8-8fc8-d7bf44a3d6e1.md) · *ft*
+- [A Strange Loop, the Tony-winning queer black best new musical](efbab270-36af-47ec-a29a-5210d5239b02.md) · *ft*
+- [Crypto swindlers prey on ethnic Chinese women looking for love](b325b37a-ae62-4af1-ba56-568598d2dbe7.md) · *markets*
 - [What history and Covid tell us about building healthy cities](e35770d3-74ef-45d6-a9d8-08940cf96379.md) · *ft*
 - [New York landmark is reinvented for the interactive age](9967f81b-9ef2-4b57-a181-cd70c48fd186.md) · *ft*
 - [‘Exactly how much virtue do you really want to signal?’](68d060fa-e8d1-43d8-9416-ec34ffb26789.md) · *ft*
 - [Philippines tycoon targets control of nation’s biggest gasfield](2bb8df98-0615-41c3-9ca7-20e6fb23ec6d.md) · *markets*
+- [San Francisco’s battle to bring a digital city back to real life](cddf3fe9-ce31-48fc-b74b-363773b1828c.md) · *ft*
 - [All change for the future of urban transport](3407ad97-a212-4063-8a44-c16aed845a9d.md) · *ft*
+- [Car charging start-up EO dumps Spac for private funding](c1b8b60d-3ddb-4f95-b7df-7a43654adf95.md) · *ft*
+- [Record number of companies sign first London office leases](56c884ee-8def-4b89-8b64-d7f321d82154.md) · *ft*
 - [Radical neighbourhood redevelopment model splits opinion in Tokyo](7f17ba8c-4a45-46a3-aaf8-41b3d6cecae0.md) · *ft*
 - [What’s a good (and bad) way to leave your job?](616a0df1-64b9-42d9-9ed1-e48c8b116b37.md) · *ft*
 - [Africa’s looming urban population explosion](4be3e836-557d-4a11-8575-d2ccdfd9682b.md) · *ft*
 - [We need ‘loose-fit’ architecture that adapts to the times](4c31f495-a8be-4e54-9135-865ec826f4bd.md) · *ft*
+- [Do boot camps deliver the best vocational training?](96e8099a-0154-4f31-beb1-d66ffa9837d6.md) · *ft*
 - [America Inc steps up training to solve staff shortfalls](70c10759-50d9-41f2-b35c-dfb705de92a7.md) · *ft*
 - [Business leaders feel pressure to keep their skills up to date](0a8d6167-0f51-41f2-9493-cf4e3135d32d.md) · *ft*
+- [The Onassis Foundation cultural director’s guide to Athens](7acdf372-d09a-47d1-8e8c-73c8b8c3fa46.md) · *ft*
 - [Letter: Updated Lenin quote for our violent present](15355846-ca01-4a97-896d-c1993797910d.md) · *ft*
 - [Letter: Raising a family is economically productive](bdd760ff-48c9-41b2-888b-1d5597be3eae.md) · *ft*
 - [Listener question: Should the UK cut arts funding?](fb7c704f-6249-4e3e-90af-e8b96d13d200.md) · *ft*
@@ -22,13 +30,20 @@
 - [The Undeclared War, Channel 4 review — secret service thriller stars Mark Rylance and Simon Pegg](2fecc213-855f-4e50-88aa-17309471bff2.md) · *ft*
 - [Hajj flights from Israel to Saudi Arabia included in talks to improve ties](0ec338ba-d73c-464a-9caf-5d4f3dc6d711.md) · *ft*
 - [Brazil is letting the Amazon rainforest become lawless](aec97647-9961-45bc-9a57-b10bcdc1bc0b.md) · *ft*
+- [Genre round-up — the best fiction debuts](45e4f770-2f1b-49d9-9d72-e74966902b29.md) · *ft*
 - [EY valued NSO Group at $2.3bn months before emergency bailout](057cece3-eb81-42b8-9a27-e295c61e76b3.md) · *technology*
 - [A pilot’s guide to beating jet lag](4d83d166-b48d-4177-af1f-11391ffa2031.md) · *ft*
+- [Hedge funds braced for further stock market turmoil](c62fab98-c27a-41a4-9f19-5fcd770021f2.md) · *markets* (equities)
 - [The high cost of producing cheap food](f04e9e61-4a12-409a-a457-fbda710e9418.md) · *markets*
 - [Welcome to Provincetown podcast review — compelling New England character studies](26cde5a3-8d5d-4b3f-9b9e-9709cd95e5d3.md) · *ft*
 - [Democrats create ‘sanctuary states’ for abortion as legal battles loom](eb3ff442-7151-4b74-ac45-d5a264128599.md) · *ft*
+- [US companies face rising battle to fend off vilification over ‘excess’ profits](45b80dac-2160-4fb3-b9d9-5b7618af5175.md) · *markets*
+- [UBS courts US investment heavyweights to boost valuation](9b391249-f2e3-453e-bcdc-ed4e59a9b8c7.md) · *ft*
 - [UK Treasury takes a stake in sex party planner Killing Kittens](7186f89a-8953-46ea-85d3-208e9b5cfe8f.md) · *ft*
+- [Biden’s about-turn on Saudi war in Yemen](ae4db53a-a17e-4c9d-ae40-ff0c00d3fcf9.md) · *ft*
 - [Listener question: Should the UK cut arts funding?](f68ddb42-b216-4a99-9afe-15875376b899.md) · *ft*
+- [The wonder of Wimbledon](28d677f3-a86d-4b4e-a44f-238dd35a0c5c.md) · *ft*
+- [Severodonetsk retreat ‘tactical’, Ukraine military spy chief says](db19d87e-3c76-4f06-8b74-d62e784e17ad.md) · *ft*
 - [Covid in China: Xi’s fraying relationship with the middle class](8f4b6e8b-9b59-433e-b862-425c78a378b4.md) · *ft*
 - [‘We will humble them’: four fuel traders took on Wall Street and saved $1.2bn](0d5c60fd-ccba-4c69-bbfd-0b7591651771.md) · *markets*
 - [Rise of ETFs ‘destabilising’ emerging markets](66c70d86-9333-4e06-b3b8-5b4da27710ab.md) · *markets* (equities)
@@ -38,21 +53,33 @@
 - [Russia set for first debt default since 1998 as payment deadline passes](28817b4e-427c-44c1-88b4-38b79e3da7f0.md) · *markets*
 - [Further reading](6dcde169-0872-444e-abbe-4a8f7eae1255.md) · *alphaville*
 - [UK financial watchdog investigates Wise chief over tax default](45ee4fe8-05aa-4b7d-a6cf-22c05b5d160d.md) · *ft*
+- [Centre ground politics helps keep Boris Johnson safe in office](e5d2db1a-8423-40df-9e60-5f155ebb1f29.md) · *martin-wolf*
 - [Japan tells business and public to save power to avert Tokyo blackout](5756305e-5f06-4fec-ac07-c117c45cada0.md) · *ft*
 - [Inside New York’s dining revolution](9bbd0dbc-b9f0-44a6-ac3d-6047ceea970a.md) · *ft*
 - [Naspers to sell more of Tencent stake in bid to revive shares](1270c7e4-95e4-406f-b712-c3234152437f.md) · *technology*
 - [Lithium producer Lake Resources downplays short selling bonanza](ab1c3457-b07c-45fa-8651-8f8c2b43299a.md) · *markets*
+- [Why the US could be the real winner in the energy wars](ceb6fa1f-27a8-4674-a19b-c17a48333eb9.md) · *markets*
+- [Luxottica founder Leonardo Del Vecchio dies aged 87](b6bfc138-625f-426c-9482-7e0a3ca67402.md) · *ft*
 - [A groundbreaking argument in climate litigation](f9beee07-9261-4abd-983c-ef8f6a5cd094.md) · *markets* (gillian-tett)
 - [Elton John wows Hyde Park as his long goodbye reaches London — review](90b7b826-6e20-4bcd-bfb1-22029a11c6f3.md) · *ft*
+- [America alone on abortion](ae630af8-564a-41db-acc8-b4e1fd35c1aa.md) · *martin-wolf*
 - [G7 countries to hit Russia with new sanctions](522a1894-155c-4234-860d-b4cf5c965376.md) · *ft*
 - [How much does it cost to orchestrate a cyber attack in 2022?](2b8dbbb3-ff4b-49bf-8b2a-1d149103abcf.md) · *alphaville* (technology)
+- [The new recessionary threat to global trade](baebb435-d304-4ff9-97a2-230b34327a6c.md) · *ft*
 - [Russian espionage ‘booming’ in Switzerland, intelligence chiefs warn](1d184ebe-2bbf-4976-8c1f-2b16d61d58da.md) · *ft*
+- [CareTech to be taken private by founders in £1.2bn deal](895486d1-d7f7-46f2-83d1-c2c86cf96ee0.md) · *ft*
+- [Donald Trump’s plans for Spac deal suffer further blow after subpoenas](bb350803-1045-4410-be98-ec001d6d982a.md) · *technology*
 - [Prosus/Tencent: reducing stake further would close valuation gap](2a3f44fd-5d1b-43ea-892e-c3c05ba199f3.md) · *lex* (technology)
 - [Herbie Hancock at the Barbican, review — a gripping crowd-raiser](406dea73-786e-4db9-88f8-70ee2e457f5d.md) · *ft*
+- [Ukraine’s richest oligarch launches lawsuit against Russia](f2a2366e-ea9e-49a2-9d06-db76369e0134.md) · *markets*
+- [Food deserts deepen urban America’s racial disparities](e5848038-d7d4-458d-955b-610bf606d890.md) · *ft*
 - [Opera North’s Parsifal, review — Wagner’s music casts its spell](c271b645-2046-4182-a399-f5e3bd45a333.md) · *ft*
 - [Credit Suisse found guilty over Bulgarian drug money failings](58b59fde-0f4a-4da2-b68e-e824eee9380e.md) · *ft*
 - [London: global city status is hard to burnish by prescription](3cfb59c4-a679-4d95-8d4b-451aa3a5ee18.md) · *lex*
 - [France’s approval of crypto exchange Binance branded ‘incomprehensible’ by MEP](559d6a48-83f8-48c8-89a1-c5414d6f599a.md) · *markets*
+- [Russia/sanctions: G7 seeks more damage to the war machine, less to its own economies](fe54d9e1-286b-4ccf-a5e1-d3b47a7840c2.md) · *markets* (lex)
+- [Bob Diamond’s private equity firm raises funding from Qatar](de416134-35a6-4329-87c4-2243d80ad2d1.md) · *markets*
+- [Sunday at Glastonbury — a next-level performance from Kendrick Lamar closes the festival](3efc0e3a-e70f-48d3-9d66-224df96dd7f7.md) · *ft*
 - [Can we avoid disasters, and should we even bother trying?](e82a6d21-7d14-4ce7-9dc2-4eb29ef87c02.md) · *ft*
 - [Big Tech: bloated overheads mean earnings risk ahead](64447173-ef23-4042-b15e-b7d58c54e616.md) · *lex* (technology)
 - [UK food standards bodies warn ministers over checks for EU imports](fabb9bc3-52ac-4878-86ec-e64a6937ac6f.md) · *ft*
@@ -65,14 +92,21 @@
 - [Barrister walkouts over pay disrupt crown courts](cd28670c-2580-4628-9339-9fc74a2a21b8.md) · *ft*
 - [Boris Johnson wins Commons vote on bill to rip up N Ireland protocol](2a91e6b2-808a-4b17-96e4-3391dc2dca39.md) · *ft*
 - [Sri Lanka halts fuel supplies for private vehicles](7b166a66-ce36-41c2-b799-fcaa32e5f3a6.md) · *ft*
+- [Russian missile strike on Ukrainian shopping mall draws outcry](ae925212-c363-439e-8b37-99ebd58cb960.md) · *ft*
 - [Tech’s uninspiring hiring and firing](5c9a850e-8ce6-4e0b-b238-d950a0612e2a.md) · *technology*
+- [ExxonMobil chief predicts continuing surge in oil markets](a99918de-35dc-4be5-8a91-1763ee681c6b.md) · *markets*
 - [Will SBF go Robin Hood on Robinhood?](300f7070-2463-4e26-84e3-268e7a1b04ab.md) · *alphaville*
+- [US company spending on private jets for personal use hits 10-year high](acc17817-e14c-443c-91f4-b1e611de2dbf.md) · *ft*
 - [FirstFT: G7 explores energy price caps](7c41883f-e67c-4f7b-b2b0-926b52c4974b.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](02e4cb95-6efb-4b4a-afda-da74caa9f5aa.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](0ad0bc7f-0acc-4a4f-8ef3-371f47991cc6.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](13c857ef-0e9a-4611-846e-a4e7b73409cf.md) · *ft*
+- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](1652c951-0730-4d93-964c-af8cd5f6a8a3.md) · *ft*
+- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](16cc35f9-5e42-40cd-b294-e966434f7c24.md) · *ft*
+- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](1d7ec1cb-6b11-498f-8dbe-0678cb7a7011.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](1db4af77-d7a6-4b17-ac0f-989f0d83ad9e.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](2ca3fa89-c5a6-47db-b411-a12cdec6f890.md) · *ft*
+- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](45118f0e-ba8f-4c8c-be70-49311107f59b.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](464316e6-22ae-4e10-bea3-9d40c3123c1a.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](46c923dd-3c6f-4379-9bf6-25ecb27fa468.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](4a0935c2-0cb2-4cc2-af35-a71360c52457.md) · *ft*
@@ -80,8 +114,13 @@
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](53434572-07d3-4b16-9f39-7e66e97f9362.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](541e86eb-8239-472a-a605-8894d37c4047.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](5c4dc67b-fabc-41e3-ad56-23cde2d481c4.md) · *ft*
+- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](7327f09b-fa1f-42fb-8604-03d1f6b00ece.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](739cf9d7-3369-4198-8306-2321c305d8c5.md) · *ft*
+- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](7ce41ab5-353c-4c39-a1a8-2d41046881cc.md) · *ft*
+- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](846fb865-8ab1-4f08-a77e-b8c88b87ce0a.md) · *ft*
+- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](8b0b6749-4c12-49ba-8471-3bad6a4a46c3.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](8bc02cdb-ccfa-41ac-a845-9bd578095005.md) · *ft*
+- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](979ddf48-b860-4d93-8d49-fc16e82915cb.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](98f32647-5ae8-44d6-ad79-e813b265dd3a.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](a07ebb08-ed7d-4c79-9757-1e7039416765.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](b24bf9b4-55ed-4a84-96ba-5ed39838fb3d.md) · *ft*
@@ -89,14 +128,22 @@
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](babcd338-8e40-4561-ad09-7fd91a2755bc.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](beffe937-558b-44dc-8cff-85cc764721ca.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](cb48ee78-cc86-4809-8b68-cc2733621301.md) · *ft*
+- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](d3bcfa47-64b0-45b6-bf18-443395b2a6c6.md) · *ft*
+- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](d51c2511-d499-4f5c-92b3-72b2d3debfbc.md) · *ft*
+- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](d71b9fd8-9f10-4ced-9bbf-0476bbe044ee.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](e7d8b40f-74e2-47de-a07c-ea458bea3ffa.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](ea397ecc-180e-4068-91c4-876c8d23480d.md) · *ft*
+- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](ebc047cf-5405-447e-92c6-449261b85fe2.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](f2d6ce83-a102-474b-80f8-56468daf9f52.md) · *ft*
+- [Pause in medication would improve Covid jab response for millions, study shows](9ff9047b-00ff-46a2-b308-de0fa3a0f935.md) · *ft*
 - [Stress tests drive higher capital requirements at 3 biggest US banks](a0cc4418-a16f-4e1a-9f84-b0dc6f4adbf0.md) · *markets* (equities)
+- [Letter: Britain must re-evaluate its position in the world](e42bd78c-c734-4a92-a3af-568fa26e2bbe.md) · *ft*
 - [FT Crossword: Number 17,132](7e2ce5a5-7895-4ddf-af88-29cd0171c576.md) · *ft*
 - [Foreign business in Hong Kong looks to the long term](467311e6-28f4-44be-a297-9ddb41d8ca89.md) · *ft*
 - [Plural launches €250mn entrepreneur-led fund for European tech start-ups](9e3eaca6-5949-4791-931f-7c703f796843.md) · *technology*
 - [US government to invest up to $75mn in new Croda factory](2a6e1725-ebdc-4066-a450-7df8812c46ce.md) · *ft*
 - [Letter: More wind and solar are key to reducing emissions](78400772-2948-4225-a2a5-74734fa00ac2.md) · *ft*
 - [Letter: Barristers are fighting to save the justice system](75119205-c023-41f3-842f-def275085953.md) · *ft*
+- [Letter: Change in attitudes to age needs to come after pension reform](bffd99dc-234d-4a6a-93f4-873ebecf5cec.md) · *ft*
 - [White House weighs helping women cross state lines to access abortions](11dc4b5b-015f-4710-bab0-3ae9d1b99d90.md) · *ft*
+- [US Supreme Court overturns Roe v Wade ruling on abortion](f033873d-81ba-4733-b210-45dc49a4407f.md) · *ft*

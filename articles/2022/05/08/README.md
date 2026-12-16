@@ -1,6 +1,6 @@
 # 2022-05-08
 
-81 articles · [May 2022](../README.md)
+82 articles · [May 2022](../README.md)
 
 - [Shanghai lockdown tests Xi Jinping’s loyalties in China’s Communist party](143b3b48-e5b0-46e7-aeed-ee0a403c8487.md) · *ft*
 - [Lex in depth: why the luxury market needs to hedge against China](314bb4c9-cb47-4678-971a-5ae6fcf00d9b.md) · *ft*
@@ -59,6 +59,7 @@
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](5d90c116-4aa5-48c2-9401-856138f3ec7e.md) · *ft*
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](7b35e078-0f1d-4929-bcd0-33647b3e0c21.md) · *ft*
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](85ef930c-e013-4fcd-909c-9f6571779167.md) · *ft*
+- [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](8651326e-f57c-4803-bcc3-08cd9f0333d4.md) · *ft*
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](89a7e5dd-4ea0-4d0a-8e0b-bd1770756971.md) · *ft*
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](8e155a53-345f-41d6-94bb-e70aa173f4c1.md) · *ft*
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](a053ecc5-f602-4d29-a121-e7f970aed357.md) · *ft*
