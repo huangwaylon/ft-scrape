@@ -1,6 +1,6 @@
 # 2026-05-11
 
-28 articles · [May 2026](../README.md)
+29 articles · [May 2026](../README.md)
 
 - [We cannot have the AI model advising clients. They might think they don’t need us](4511349d-06c4-440a-8eb0-c3f5a53b62ef.md) · *technology*
 - [China fixes currency at 3-year high ahead of Trump-Xi meeting](37fa551b-c4b3-44fb-ad71-3ba4aa448e50.md) · *markets*
@@ -8,6 +8,7 @@
 - [How the UK can use the bond markets’ ‘kindness of strangers’](e709d898-5d0c-4b3c-b0c7-81631c81be0d.md) · *markets*
 - [Life without US tech](4c3aad70-e0cb-46a2-95d5-15d11b6bf818.md) · *technology*
 - [How AI mania is disguising big companies’ hit from Iran war — in charts](5e9008e6-75dc-438d-8eb0-1b507c426847.md) · *markets*
+- [We need to protect Britain against the tyranny of the minority](1a5a4a3d-06d7-42fe-b738-a6ff892b5f67.md) · *martin-wolf*
 - [Will the ECB shift tack on the digital euro?](f466b87e-688e-42e9-9987-cc9d28257e2c.md) · *markets*
 - [Coal shipments jump as countries seek alternatives to disrupted gas supplies](94346fc1-ab8b-4113-98dd-0045bddb391f.md) · *markets*
 - [India drives global rise in coal-based steel capacity](334f0fc5-5335-4a23-a424-5a186e81cd0b.md) · *markets*

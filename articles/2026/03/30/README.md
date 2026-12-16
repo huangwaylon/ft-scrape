@@ -1,6 +1,6 @@
 # 2026-03-30
 
-36 articles · [March 2026](../README.md)
+38 articles · [March 2026](../README.md)
 
 - [Pro-AI group to spend $100mn on US midterm elections as backlash grows](6a3f1938-759d-4ae4-924e-6a0feac14e24.md) · *technology*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](dcf55026-1c12-4643-84c2-d68f86b012eb.md) · *markets*
@@ -19,6 +19,7 @@
 - [FTAV’s further reading](081d2be7-73bd-4a33-93dd-d2e33749523d.md) · *alphaville*
 - [Short rates have overshot](bebc453a-b6ed-44a0-8b0a-e1c641c94682.md) · *unhedged*
 - [Mistral raises $830mn to build Nvidia-powered AI centres in Europe](229f4f59-d518-4e00-abd6-5a5b727cd2aa.md) · *technology*
+- [UK fines Apple subsidiary for breaching Russian sanctions](915ac02f-96f8-4224-b2ab-10d83e5afd92.md) · *technology*
 - [AI satellite start-ups gain traction with investors ahead of SpaceX IPO](c6b73b3b-b04f-44bd-8d69-0694d3ae815c.md) · *technology*
 - [Iran shocks make their way inexorably to the grocery aisle](e00a3762-98db-466a-a115-f9f6b2fe1635.md) · *markets*
 - [Why food prices are resisting the oil and fertiliser shock — for now](63c1ce93-c514-43b7-aea4-e94e4f7eebbd.md) · *markets*
@@ -34,6 +35,7 @@
 - [You can’t blame AI for mistakes, regulator tells auditors](f39c0d8d-c15a-4143-9baf-464d7c5e5b01.md) · *technology*
 - [The missing middle in the defence of global trade](0ed61c9e-03f1-4ab8-9403-7b6d752d246b.md) · *ft-view*
 - [Fermi shares plunge 13% on $486mn net loss](49a8b5c8-d655-4eb8-b0dc-6bd403860925.md) · *technology*
+- [Burford’s court loss shows risk in listed litigation funders](a3d90230-594a-4670-ba94-246b49954ce0.md) · *lex*
 - [Asia turns to coal as Iran war chokes off gas supplies](f33e75a0-e64d-4736-867f-e08c741de6ab.md) · *markets*
 - [Donald Trump could ask Gulf states to contribute to war costs, says White House](b948ad9a-2219-46d6-ad46-8e7abe51b764.md) · *markets*
 - [Pete Hegseth’s broker looked to buy defence fund before Iran attack](744ea8dc-6d93-4fe9-a5e3-36de4f5d06db.md) · *markets*

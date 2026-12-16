@@ -1,6 +1,6 @@
 # 2026-07-01
 
-30 articles · [July 2026](../README.md)
+31 articles · [July 2026](../README.md)
 
 - [White House lifts ban on Anthropic models](137ddb71-852f-438c-ad76-25e2dc43486b.md) · *technology*
 - [Chinese carmakers’ hunger for chips boosts national self-reliance drive](dc7b4dfb-b279-4740-ae71-862a9e267aa9.md) · *technology*
@@ -27,6 +27,7 @@
 - [Self-drive start-up Wayve to be first big test of London’s Pisces market](10c0f880-7727-4f65-96c0-a4307e450fc9.md) · *technology*
 - [Scientists unveil synthetic cells to power low-carbon factories](7ccf2008-24b0-40ff-a910-ade5a239810c.md) · *technology*
 - [Saks’ retail rebirth depends more on Gucci than Wall Street](e175afe0-4220-4ba0-8cb9-ab2985a3dd88.md) · *lex*
+- [Sam Altman: This is how we can make AI safe for everyone](0c2e1077-f658-4b3d-9040-602615c961ca.md) · *technology*
 - [Supreme Court checks Trump, but empowers the presidency](5627d320-920b-4527-8b52-71f7d182d968.md) · *ft-view*
 - [AOL and Eventbrite owner Bending Spoons soars 40% on Nasdaq debut](aebe2dbb-6d8b-4b3d-82c8-e64aebd4ef70.md) · *markets*
 - [KNDS postpones IPO after investors balk at €12bn-plus valuation](5ed2a5a2-7c56-4961-83c9-fff48aa82194.md) · *markets*

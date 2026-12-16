@@ -1,7 +1,8 @@
 # 2026-03-04
 
-36 articles · [March 2026](../README.md)
+42 articles · [March 2026](../README.md)
 
+- [Trump administration debates allowing Tencent to keep its gaming investments](dc140eb8-77e5-4b54-b643-637f66371ec2.md) · *technology*
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](9a9b0127-1014-4186-99e3-893603011cef.md) · *markets*
 - [US shale bosses warn they cannot replace war-hit Middle East oil](7af02521-2861-4299-962d-5f731ed0a0ad.md) · *markets*
 - [China to lean on Russian oil as Iran crisis chokes supply](114997aa-7d7c-4d85-b696-bc5123ade6cb.md) · *markets*
@@ -10,11 +11,14 @@
 - [Artificial Intimacy: The AI therapist that ended a marriage](6832045f-5613-4f9d-ab4a-47ceeaaca1d6.md) · *technology*
 - [Less radical, more profitable: here come Europe’s new fintech unicorns](46c09576-5440-4907-abf2-9bf671280891.md) · *markets*
 - [What if AI just makes us work harder?](e8bb5ab1-4b4d-473e-8f76-e690443e9fb4.md) · *technology*
+- [European broadcasters need to look to Paramount-style M&A](c34ba5b3-cb5d-41a9-a96c-2ff5b105f3b9.md) · *lex*
 - [Investors ditch private credit funds on rising worries over bad loans](346815bb-7dff-4c97-9568-7ab2432c661d.md) · *markets*
 - [Military briefing: how Iran could wage a new ‘tanker war’](e0066ca6-81ac-443f-93c0-f3bc3a2cf4f1.md) · *markets*
 - [Strait of Hormuz disruption threatens Middle East food imports](1ede5591-54f3-4589-8aec-109772635262.md) · *markets*
 - [Private capital’s stress test](99432519-2907-4bbd-8690-0d349116fa2d.md) · *markets*
+- [UK bets £40mn on frontier AI research lab in push for tech independence](41f522fc-10f5-4e5e-b64a-eb515799c265.md) · *technology*
 - [Gold and silver flows disrupted as Iran war grounds flights](96b41e64-5a34-477f-ab03-d2da7a3a443e.md) · *markets*
+- [A contentious climate fix gathers pace](5c9bb1c9-4c8d-4edb-a4d4-04e227e06f6b.md) · *markets*
 - [The cynical opportunities of ‘Epic Fury’](ff712094-c211-428e-aaca-c8a60d7c7de2.md) · *markets*
 - [You probably can’t afford to visit the Moon, sorry](890b1cfb-c2b3-4fbd-9a4e-c56bf5f96951.md) · *alphaville*
 - [FTAV’s further reading](f9179e01-c80e-4de2-a4bd-2562489a0e29.md) · *alphaville*
@@ -23,6 +27,8 @@
 - [Millions face longer waits for payouts from £11bn UK motor finance redress scheme](31057adc-5b02-4778-82c5-f95ce2824918.md) · *markets*
 - [Can Big Tech deliver on Trump’s pledge to shield consumers from higher energy bills?](b0f83b19-1cd6-4876-b2dd-88c331d7744a.md) · *technology*
 - [Start your digital detox with this smartwatch case](5ace2685-71b2-4607-b4ff-b51f6fd2ceb5.md) · *technology*
+- [No one wins in Anthropic’s fight against the Pentagon](89ae173c-9afa-4882-9a65-c9d5581fed8a.md) · *technology*
+- [How to dodge the next Sam Bankman-Fried](d51bf527-20b6-4a47-9730-59f050a1717c.md) · *technology*
 - [Wood Group fined £13mn for overstating three years of profits](1fbcfde8-2e67-4481-9ddb-3d07559ca55d.md) · *markets*
 - [Charting inflation fears](ed5278ff-8883-493f-935f-a7b929502641.md) · *alphaville*
 - [AI disruption, wage deflation, research abundance](9f7de5f0-8a60-44be-90d2-621ab03d7b7b.md) · *alphaville*

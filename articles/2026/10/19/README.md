@@ -1,11 +1,15 @@
 # 2026-10-19
 
-27 articles · [October 2026](../README.md)
+32 articles · [October 2026](../README.md)
 
+- [Private equity looks to South Korea as next Asian frontier](0f857d6a-646d-4d19-bcdd-a0f0b4e8585c.md) · *markets*
 - [Anthropic commits 5% of shares to ‘public benefit’ fund](3beab58d-4269-4722-b299-8fa5a93f5a52.md) · *technology*
 - [French government in crisis mode after a weekend of riots](f4e863f3-e23f-4f0f-a693-f4c3f5d9cda2.md) · *technology*
+- [Rise of crypto vaults channels billions of dollars into risky lending](997a975e-dd70-4935-b2b8-2ba5bafa62d5.md) · *markets*
 - [How to downsize your kitchen](ffb638bf-6b1d-4b16-bdd2-ddfb89103d1b.md) · *technology*
+- [Hollywood recasts tech tycoons as bad billionaires](5483aa1b-7380-45d6-be0f-1a4b2098c903.md) · *technology*
 - [BoE scrutinises Barclays over claim traders misrepresented private credit exposure](f3127b4f-d33a-4431-acff-021829f3aa72.md) · *markets*
+- [Private equity group Charlesbank closes one of the biggest law firm deals](f7b5695c-d326-427c-91a5-18b5a9e4567f.md) · *markets*
 - [Has America’s wave of anti-globalisation populism peaked?](ba3b9244-bf94-4c3f-a89b-b761488fd71d.md) · *alphaville*
 - [Investors turn on data centres](5970614a-b1f7-4b4e-b1e5-6038e1dde654.md) · *markets*
 - [‘Frenzy’ in Australian deals as investors swoop on cheap assets](c5bbb2a7-e00e-4e20-9db3-f4d00504857a.md) · *markets*
@@ -26,6 +30,7 @@
 - [EU drops push for global ban on Arctic drilling](8b1990d1-b4b2-4147-ba4b-76d1869ee2db.md) · *markets*
 - [Indonesia expels tightly held companies from Jakarta index in bid to avoid MSCI downgrade](472ad6cf-438f-4d62-a41c-8725cbf53383.md) · *markets*
 - [OpenAI employee accused of bugging had links to Saudi royals, prosecutors claim](9e10eaa4-ed5e-417b-85c5-b5003b064017.md) · *technology*
+- [France’s riots expose the impotence of its political class](388569e9-3936-4359-8856-48b006587fb7.md) · *ft-view*
 - [Digital gold market triples to $55bn as younger investors pile in](ec362974-2f42-4938-84e6-f8c1e72c256a.md) · *markets*
 - [New York pensions chief says private equity firm sought to expense jet use](97643fcb-46f8-43dc-b559-c33709f37866.md) · *markets*
 - [Anthropic and Nscale in talks for second multibillion-dollar deal](26a604d8-1a9d-4801-bd73-6ac588b63bdc.md) · *technology*

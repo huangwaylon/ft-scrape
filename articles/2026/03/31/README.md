@@ -1,12 +1,13 @@
 # 2026-03-31
 
-30 articles · [March 2026](../README.md)
+31 articles · [March 2026](../README.md)
 
 - [Middle East war as it happened day 32: US stocks post best day in 10 months as Donald Trump says ‘hard part is done’ in Iran](b2c83041-9291-41ac-9377-257d8b1b53ad.md) · *markets*
 - [India struggles to stem the rupee’s fall](480a835a-0ba8-4670-bc60-702cec5000f6.md) · *markets*
 - [Fallen hedge fund Pelham Capital plots back-to-basics comeback](5d5badd0-3a5f-48e8-867c-8b6659bf410a.md) · *markets*
 - [Top energy developer warns on overbuilding power supplies for AI](8f7bf88b-95f1-4304-8e6e-8c5a28f9b654.md) · *technology*
 - [‘C-Reit’ gives global investors a route out of Chinese property](4ab40778-e59b-4619-af6f-9904a487c0f0.md) · *markets*
+- [Iran’s hackers go to war](f2562e46-2b23-4553-9488-6c7549207539.md) · *technology*
 - [When did democracy become an investment bubble?](b6388546-8487-42df-9fbe-f9fb6ac6f98c.md) · *markets*
 - [UK chip start-up Fractile seeks to raise $200mn to challenge Nvidia](07590da1-ee27-421f-b60a-387f8c6f4b61.md) · *technology*
 - [BlackRock to boost investment in NHS property](1cdcf217-2fb3-4ccb-aacf-08295403f6c4.md) · *markets*

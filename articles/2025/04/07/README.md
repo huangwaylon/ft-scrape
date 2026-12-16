@@ -1,7 +1,8 @@
 # 2025-04-07
 
-13 articles · [April 2025](../README.md)
+14 articles · [April 2025](../README.md)
 
+- [Defence sector laggards are still waiting to be called up](f74b7dcf-6ed6-4c7a-954b-149780cbcd21.md) · *lex*
 - [Goldman Sachs sees US recession if full tariffs go into effect](b33323ee-af23-4289-9dec-2a78ad7630b7.md) · *alphaville*
 - [Hedge funds hit with steep margin calls](2e88e9ef-5026-44e3-89f9-c7a09ae7eefe.md) · *equities*
 - [Solving for three variables with markets in chaos](ce09bfcc-f84e-4c26-b1c4-616fc23daacb.md) · *unhedged*

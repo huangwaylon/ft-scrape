@@ -1,7 +1,8 @@
 # 2026-04-01
 
-35 articles · [April 2026](../README.md)
+36 articles · [April 2026](../README.md)
 
+- [Donald Trump says US could withdraw from Iran ‘whether we have a deal or not’](77e5184d-9854-4a30-b53c-498223b436a5.md) · *markets*
 - [Chinese government bonds emerge as lone war haven](72215587-4b6c-454c-85ff-6956132705d9.md) · *markets*
 - [Inside the German state trying to break free from Microsoft](95bd87c8-a112-49a5-9b80-c280a6bb4283.md) · *technology*
 - [Apple at 50: the roots of a tech revolution](080062ff-e555-4e88-860c-a693b2148259.md) · *technology*

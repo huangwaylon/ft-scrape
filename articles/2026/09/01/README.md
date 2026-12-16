@@ -1,6 +1,6 @@
 # 2026-09-01
 
-41 articles · [September 2026](../README.md)
+42 articles · [September 2026](../README.md)
 
 - [Shein shares slide as much as 10% in Hong Kong debut](06e22622-3e92-46a5-842f-bfa269687aaa.md) · *markets*
 - [Business schools face demand for higher, ‘human’ skills](537709b9-6ddb-4eb6-bf3d-09d89c1817f0.md) · *technology*
@@ -30,6 +30,7 @@
 - [Shein’s unhappy IPO](66df7f0e-ce6a-4619-8044-fa23423db3e7.md) · *alphaville*
 - [Why Andy Burnham should say: Jackdaw yes, Rosebank no](cb0c4fc2-29d6-4465-83a1-7d26fbadff3e.md) · *markets*
 - [Oil supertankers hit in Strait of Hormuz](bbbce2e1-6542-4806-9c26-d35e8c3b702e.md) · *markets*
+- [US diesel prices soar as Donald Trump hauls in refiners](697253e0-01d3-44fe-85e5-d4d9af207a3c.md) · *markets*
 - [Action camera maker GoPro to be acquired after decade-long decline](5f643674-bf2b-48f1-bc3e-a7fe54820c99.md) · *technology*
 - [America can’t win the AI race if the rollout lacks public support](1edf7290-1289-459f-9f72-2a7d7c3da381.md) · *technology*
 - [Politics keeps European stocks in America’s shadow](066b0d08-421b-46a1-8bf1-7698aec161d2.md) · *equities*

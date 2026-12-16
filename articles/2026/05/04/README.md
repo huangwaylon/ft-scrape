@@ -1,11 +1,12 @@
 # 2026-05-04
 
-37 articles · [May 2026](../README.md)
+38 articles · [May 2026](../README.md)
 
 - [Ebay weighs GameStop’s unsolicited $56bn offer for online marketplace](31bfd02e-a02e-45fd-ad46-51544b1a3a8a.md) · *technology*
 - [Global industries squeezed as Iran war enters third month](bdcee180-3e4e-4f3e-8548-ce7a0f874492.md) · *markets*
 - [Restaurants lean on AI to cut waste and reduce costs](2e42518a-fca1-482e-9aed-4cfebe53e6ae.md) · *technology*
 - [Start-ups move fast with AI-generated code](72df4c85-2451-4c9a-a28f-fea9426747b6.md) · *technology*
+- [Recruiters turn to AI in quest to find the perfect connection](192fdb74-3a8e-4871-a156-9389b68b1fa2.md) · *technology*
 - [Hedge funds seek an edge by using AI’s speed](0feb5743-ecf3-48f3-8425-faabea4b6f86.md) · *technology*
 - [Wealth managers insist AI can work in their favour](3e043e10-b1a9-4923-8d82-1233f0af32c3.md) · *markets*
 - [Saudi Arabia touts new use for Neom port after Iran war](5a92811f-bd14-4be3-8b77-5edc12461cf5.md) · *markets*

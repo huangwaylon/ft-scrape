@@ -1,6 +1,6 @@
 # 2025-05-02
 
-11 articles · [May 2025](../README.md)
+12 articles · [May 2025](../README.md)
 
 - [Get ready for a corporate rush for cash](564ab812-4950-4997-86aa-1f6b66d9114e.md) · *gillian-tett*
 - [Investing is a long-term game, but hours can matter too](f576193e-09e4-405a-8b24-86a7272d2c4b.md) · *equities*
@@ -12,4 +12,5 @@
 - [Hedge funds > private equity](9777f1b2-fc62-4f62-aad0-f0e3022a22f3.md) · *alphaville*
 - [FTAV’s Friday charts quiz](46be5fe6-3191-4242-b1d8-659f3d33b3a0.md) · *alphaville*
 - [Uh-oh, the Taiwanese dollar is having a mad one](88e0c39f-3411-483a-afc2-233f18e555d4.md) · *alphaville*
+- [How much exposure to US stocks is too much?](66f99788-2226-4d76-9dd0-f8f4d667276e.md) · *equities*
 - [An unwelcome surge of rightwing populism in Britain](dd6dff7d-c2c4-49ec-a11e-eb9e2130ccbb.md) · *ft-view*

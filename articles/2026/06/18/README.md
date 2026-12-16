@@ -1,6 +1,6 @@
 # 2026-06-18
 
-34 articles · [June 2026](../README.md)
+35 articles · [June 2026](../README.md)
 
 - [Meta’s AI gamble: Dina Powell McCormick opens door to Wall Street](c9523494-db86-4e9d-858a-d7f39d5bde45.md) · *technology*
 - [Ships hunt far and wide for fuel after Iran war hits supplies](1a54013e-57f4-43a2-8f1c-47dc45f258c3.md) · *markets*
@@ -33,6 +33,7 @@
 - [CME sues US derivatives regulator over crypto contract approval](5e90353f-cefd-4f3d-aaf9-830244bd5b20.md) · *markets*
 - [Rape convictions under review after UK detective allegedly used AI chatbot for paperwork](4d1db23d-7747-4e8a-a95f-d63af64458c2.md) · *technology*
 - [Kevin Warsh’s first remarks](0c09984c-8c4a-4c5f-9aa2-d96ee765ac32.md) · *markets*
+- [SpaceX warns EU satellite plan risks undermining connectivity in Ukraine](0b012610-8132-4549-afd9-14bacd9db8cb.md) · *technology*
 - [Elon Musk’s SpaceX plots $20bn bond deal after record IPO](8b73b4ce-3855-4b89-9110-3d892567f28a.md) · *markets*
 - [EU set to remove barriers to banks’ cross-border capital flows](bec1c122-04d6-4eab-b69c-c33d874cfa5b.md) · *markets*
 - [Asics could run faster if it unshackled Onitsuka Tiger](21de3c07-86b2-4cf9-b7f9-879ae5fd27aa.md) · *lex*

@@ -1,6 +1,6 @@
 # 2026-02-06
 
-29 articles · [February 2026](../README.md)
+30 articles · [February 2026](../README.md)
 
 - [Big Tech’s ‘breathtaking’ $660bn spending spree reignites AI bubble fears](0e7f6374-3fd5-46ce-a538-e4b0b8b6e6cd.md) · *technology*
 - [What do Chinese gold traders want? Three more years of Donald Trump](936e6679-a773-4d06-a6cc-fbf99e7eecd1.md) · *markets*
@@ -26,6 +26,7 @@
 - [Funding the Muskverse will require ever more audacious moves](282c3faa-f0ab-4a9f-b6f7-698c6baab6ae.md) · *technology*
 - [Why Rio Tinto walked away from Glencore](610363bf-3fcf-4f9d-8531-fb35424d5ed4.md) · *markets*
 - [Rio Tinto and Glencore may yet get their happy ending](09948511-8e9e-4f40-9aec-50c428e1771c.md) · *lex*
+- [Keir Starmer’s weakening grip on power](dcfda2fa-67d4-4858-b16a-b82352b5f7e3.md) · *ft-view*
 - [AI.com bought by Crypto.com founder for $70mn in biggest-ever website name deal](83488628-8dfd-4060-a7b0-71b1bb012785.md) · *markets*
 - [The disappointing randomness of currency hegemony](6b4ffb57-8e96-4efe-9c87-485dff0e72b0.md) · *markets*
 - [Prediction markets’ warp-speed growth is their biggest risk](58bd3c02-def3-4ff9-9ae4-c89a6413dd55.md) · *markets*

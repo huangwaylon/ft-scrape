@@ -1,11 +1,13 @@
 # 2026-03-03
 
-25 articles · [March 2026](../README.md)
+27 articles · [March 2026](../README.md)
 
 - [US LNG producers rush to seize on surging gas prices triggered by Iran conflict](fb837a9d-6334-43da-a58d-cb9830dc68fe.md) · *markets*
 - [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](459a0b0a-4f8c-44ff-bcd2-473701313353.md) · *markets*
 - [China’s high-rise hog farms go international](28608509-8378-465e-a58d-b92775ce7e5d.md) · *markets*
+- [OpenAI makes changes to ‘opportunistic and sloppy’ Pentagon deal](653fabd7-03da-467a-b2bf-03f226fe2a29.md) · *technology*
 - [Polymarket users won big with unusual bets on US attack on Iran](2883d3d4-aea2-4984-b994-4640593eed55.md) · *markets*
+- [The transatlantic battle over free speech](37d47387-7e31-484a-8c8a-f01efbeb4151.md) · *technology*
 - [Biggest energy traders use windfall gains to tighten grip on market](6f1466bf-30f4-4c7e-af3c-bda5be7b1855.md) · *markets*
 - [In charts: How serious is the Middle East gas price shock?](78fb84bb-0884-412b-b317-1ac3dbcb060a.md) · *markets*
 - [Lengthy Iran war could cause inflation ‘spike’, warns ECB’s top economist](529b22dc-2707-48f8-b19c-510dee176e30.md) · *markets*

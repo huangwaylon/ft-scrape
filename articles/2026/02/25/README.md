@@ -1,6 +1,6 @@
 # 2026-02-25
 
-27 articles · [February 2026](../README.md)
+31 articles · [February 2026](../README.md)
 
 - [UK AI start-up Wayve raises $1.2bn from carmakers and Big Tech](181aee87-4815-4a0e-805f-c1d04f0c2f36.md) · *technology*
 - [Amazon AI lab chief to depart amid leadership shake-up](d72bde2b-4f1a-4f0a-a747-03244c4d06ac.md) · *technology*
@@ -21,11 +21,15 @@
 - [The Bank of England does not need to ‘follow the Fed’](fa994b39-1f06-4464-8373-c96699921764.md) · *markets*
 - [Catastrophising credit?](62d922c9-bac8-4de5-bda9-55bfc29919bc.md) · *alphaville*
 - [Private equity makes risky $1.1bn bet on hospice care](24aab74f-b4d4-4712-995f-d4ff82bc3745.md) · *markets*
+- [German MPs cut contracts for kamikaze drones backed by Peter Thiel and Daniel Ek](22f01b30-3a9f-468f-baa7-1021e4c86e56.md) · *technology*
 - [Revolut wins FCA backing for stablecoin testing despite licence limbo](a164de2e-ce89-4893-87a9-dd563089018f.md) · *markets*
 - [Putting data centres in space is even harder than it sounds](e82fe86c-058c-4175-ac57-f6976d6e0329.md) · *technology*
 - [Sort your people out — before you spend big on AI](df90949e-92a3-4922-bbe8-daf7ff3ea315.md) · *technology*
 - [First Solar shares slide as tariff and demand woes bite](ecebdbcf-b2a7-431d-81ae-9fe491f76539.md) · *markets*
+- [UK investors unable to put crypto products in Isas from April](1445c7b3-dfcc-4c12-b23c-550c4a4845d8.md) · *markets*
 - [Mexico’s biggest battle in the drug war is yet to come](876d2595-7988-4a8c-b71d-5c43eff9419e.md) · *ft-view*
 - [Memory chip boom leaves PC and smartphone makers in the cold](5ea536ac-85a7-4e42-ab4f-2c6b6fd3d7e2.md) · *lex*
 - [Defence and AI spending sends global debt to record $348tn](1308bb13-d67e-4541-8e8c-48eba49127d3.md) · *markets*
 - [CME halts trading on flagship metals market for more than an hour](d3fe28d9-ec71-45fb-8574-de4922d04482.md) · *markets*
+- [Salesforce chief dismisses ‘SaaS-pocalypse’ fears of AI overtaking business software](b74b8227-d7cb-4976-ba95-a3a27b79cbdd.md) · *technology*
+- [Nvidia shares fall as blockbuster results fail to dazzle](f4cda766-5650-4a97-a84f-24d3cfbeddd6.md) · *technology*

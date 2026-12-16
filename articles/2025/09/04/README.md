@@ -1,7 +1,8 @@
 # 2025-09-04
 
-7 articles · [September 2025](../README.md)
+8 articles · [September 2025](../README.md)
 
+- [Drax juggles two problems: pellets and unpopularity](fd744786-4c99-4c28-86c1-966856f68148.md) · *lex*
 - [Nasdaq to tighten rules on small stocks after suspected ‘pump and dump’ scams](955a8008-6657-4049-b190-4a92c5ad9fcc.md) · *equities*
 - [Long bonds’ synchronised decline](e3fca1f2-973d-40cb-baea-319c91e9501d.md) · *unhedged*
 - [Chinese stocks slide the most in five months](2b17ec91-a0a7-4e19-b3fa-7db7f65ea96f.md) · *equities*

@@ -1,8 +1,10 @@
 # 2025-10-12
 
-8 articles · [October 2025](../README.md)
+10 articles · [October 2025](../README.md)
 
 - [Chinese stocks race ahead as reforms take hold](69ed9631-1a69-43fd-a455-89fe2b19a30d.md) · *equities*
+- [Doge has failed; bring on the anti-graft bounty hunters](307a9cbd-f08d-48d4-8ea2-f64153521ab7.md) · *lex*
+- [Elon Musk’s xAI joins race to build ‘world models’ to power video games](ac566346-53dd-4490-8d4c-5269906c64ee.md) · *technology*
 - [Technological sovereignty with American characteristics](caf2f510-e311-4fe1-a450-36dd1f244c46.md) · *technology*
 - [Hackers targeted JLR months before cyber attack that halted production](49a49961-0dc9-4d19-bb26-7020e07e465c.md) · *technology*
 - [A rare moment of hope in the Middle East](8bdc97d9-d8d5-4651-97a4-08d10850e059.md) · *ft-view*

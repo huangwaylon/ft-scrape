@@ -1,6 +1,6 @@
 # 2026-02-05
 
-45 articles · [February 2026](../README.md)
+48 articles · [February 2026](../README.md)
 
 - [Leapmotor: China’s no-frills EV maker aiming to become the next BYD](15e2364e-6ad0-4b28-90b7-7dc43412edd3.md) · *technology*
 - [Inside the Russian Monopoly money network moving billions over borders](8ea9eb6d-736a-4ccf-aa6b-3f9a9fb81294.md) · *markets*
@@ -9,6 +9,7 @@
 - [Where is AI showing up in the productivity data?](d6fdc04f-85cf-4358-a686-298c3de0e25b.md) · *technology*
 - [China has seized Sony’s television halo](283ed0a2-48d1-4358-9021-decae9a61541.md) · *technology*
 - [The beauty of friction](f9d6e097-93b9-4a8a-9c7a-1b78fdc1e095.md) · *technology*
+- [Kevin Warsh channels Alan Greenspan in AI productivity bet](9b9cd6e6-a0b9-453f-b293-975a486a925d.md) · *technology*
 - [KKR to buy sports investment group Arctos for $1.4bn](7aed77e5-9d48-4ea4-aa1c-0c101918f9c6.md) · *markets*
 - [Software sell-off threatens to delay London’s €19bn Visma float](17154e7d-234a-45e5-b272-e6d4d5cbbd97.md) · *markets*
 - [Kevin Warsh will struggle to shrink Fed’s balance sheet](f4b18f01-fb90-4ef7-a26b-2bdb16734a5d.md) · *markets*
@@ -30,6 +31,8 @@
 - [Starmer under mounting pressure as it happened — prime minister apologises to Epstein victims](7742a227-eefd-401b-ab00-41b71ae161ef.md) · *markets*
 - [Russia-linked hackers target Winter Olympics in Italy](ad09fe83-abfa-425a-9bb4-5b67ca107c82.md) · *technology*
 - [Niche gas engines fill power gap for data centres and solar farms](5c2d47e8-ce31-4eac-84e9-5b3486b84ed8.md) · *markets*
+- [Barrick to pursue IPO of North American gold-mining business](b04ce034-f074-4cfe-b4d0-6e8b08cd4c2f.md) · *markets*
+- [The AI Shift: Is this the ‘take off’ moment for AI agents?](5ac2ee5f-f8bd-4f39-a759-3c5c50c8b37e.md) · *technology*
 - [ECB holds rates and confirms inflation on track](6b1554e1-92a6-4011-a94c-f4444076691a.md) · *markets*
 - [Cuba ready for US talks ‘with no preconditions’ as energy shortages bite](5b4f0c9f-83b5-45ed-afe0-5e2dda75dcc4.md) · *markets*
 - [Bitcoin falls below $65,000 to wipe out ‘Trump rally’](f0184274-1ece-4827-add1-e96a870efa53.md) · *markets*

@@ -1,7 +1,8 @@
 # 2026-03-12
 
-43 articles · [March 2026](../README.md)
+46 articles · [March 2026](../README.md)
 
+- [Inside the AI labs training China’s humanoid robots](85bca5c7-f64b-4011-bc7c-9ce3254a2b78.md) · *technology*
 - [Atlassian cuts 10% of workforce to adapt to AI threat](cc10adff-7043-4471-bf13-94e9a694613f.md) · *technology*
 - [Hold on — tech stocks are a safe haven now?](be80ae87-6bd2-4006-bede-e3386a1085ab.md) · *markets*
 - [Is AI (finally) making us more productive? With John Burn-Murdoch and Sarah O’Connor](e36c7521-9ff6-4ff1-97a0-30c179eb0760.md) · *technology*
@@ -15,6 +16,7 @@
 - [Supertankers rush to Red Sea port as Iran war chokes Gulf oil exports](87c3dc86-052c-4fb1-b03e-2987ae79bcd7.md) · *markets*
 - [The AI-driven ‘kill chain’ transforming how the US wages war](fedb262e-e6db-40bc-a4d0-080812f0f82b.md) · *technology*
 - [EU’s six biggest economies push for single markets watchdog](cd69d82a-d2cd-44b0-8dea-d73472325a8c.md) · *markets*
+- [Water takeovers to be referred to UK government for national security screening](a5691f00-7202-4749-868d-01021fc422b4.md) · *technology*
 - [Private credit gets a shoulder tap](f83098c4-382b-4f4f-a31c-2643f18ae02c.md) · *markets*
 - [Brussels dusts off 2022 playbook in bid to tackle yet another energy crisis](0c099eb1-574b-411d-91c8-b3cefd76ae57.md) · *markets*
 - [Middle East energy shock revives interest in nuclear power](694d1009-95b6-4cb8-ac3b-3fa639c826d3.md) · *markets*
@@ -22,6 +24,7 @@
 - [China’s forgotten consumers](cfffa58d-83a2-41de-b2aa-dd94e19d0c87.md) · *unhedged*
 - [Hong Kong arrests hedge fund and brokerage staff in $300mn insider trading probe](f3c781d9-72e9-413e-a255-de3e75f13717.md) · *markets*
 - [PC price rises and a test for Taiwan](3cf40ec8-4ded-4089-b38b-4d62345c020c.md) · *technology*
+- [Oil surges back past $100 as Iran disrupts shipping in Gulf](524462de-174c-4f0e-a0c7-e7bfaf647867.md) · *markets*
 - [FCA warns it will take action on mis-selling of ‘second charge’ mortgages](a983951a-31ba-4d3d-9a57-b7076cde7ae9.md) · *markets*
 - [Iran war is causing largest disruption in history to oil supplies, says IEA](32726bce-ec4e-4251-8f33-10c15806fbc6.md) · *markets*
 - [Thanks for playing the Brent](54d6eb37-cbe6-4640-976b-c525803597f1.md) · *alphaville*

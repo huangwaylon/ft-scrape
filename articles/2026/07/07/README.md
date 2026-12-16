@@ -1,12 +1,13 @@
 # 2026-07-07
 
-25 articles · [July 2026](../README.md)
+26 articles · [July 2026](../README.md)
 
 - [The Big Four’s problems Down Under](5329dfac-62c0-4702-ac6f-59cc219aebdf.md) · *markets*
 - [How to manage the next emerging markets capital flows boom](4354655f-460a-45c3-83d4-63dbb2c4b191.md) · *markets*
 - [Greek shipping companies made almost $4bn carrying Russian oil in past three years](d8518934-3618-43dc-af91-63a948c9bae3.md) · *markets*
 - [HSBC pulls back from riskier private credit lending](08a93f45-24fe-4ea3-9b1e-ecfb68ee309d.md) · *markets*
 - [Roadside rescuers may still bump up against a driverless future](0f13c84f-915c-4abf-9b7b-6f8a97b960ec.md) · *markets*
+- [Growing UK pension surpluses fuel debate over what to do with excess funds](e7b9bc92-671e-45a9-a2f1-e156707d1432.md) · *markets*
 - [How to stop AI becoming the enemy of younger workers](0b67e331-4ff0-4af6-85b7-0d7d6710d603.md) · *technology*
 - [Masa Son’s greatest gamble](5e411ac1-3759-4ef4-be7a-4c61adeb815c.md) · *technology*
 - [UAE’s Adnoc strikes $1bn deal for Shell’s South African fuels business](c9774e9d-27c4-4a75-93ab-f8c99d0c4a51.md) · *markets*

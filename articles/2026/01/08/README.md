@@ -1,12 +1,14 @@
 # 2026-01-08
 
-18 articles · [January 2026](../README.md)
+20 articles · [January 2026](../README.md)
 
 - [China hacked email systems of US congressional committee staff](44f730c4-7de3-4a09-88dd-41ea9c373dcb.md) · *technology*
 - [Samsung forecasts record profit and signals sustained AI boom](6deae58c-29ae-4a52-b42b-0f41802edccf.md) · *technology*
 - [Self-employed and landlords not ready for new tax rules, warn experts](3ba19a4f-81c1-42eb-b435-7891ec28256d.md) · *technology*
 - [Trump cuts to academia risk ceding AI lead, warns Microsoft scientist](3cf97a0b-b194-4d72-9dee-f8710b2d7476.md) · *technology*
+- [Berlin in the dark: a power outage shakes Germany](c91dee2f-7cbd-47e0-bba7-15b8c7e8b83e.md) · *technology*
 - [Stablecoins could shake up global payments — but not with technology](a7472a61-0ad5-4207-aece-796a01f4b74b.md) · *lex*
+- [Investors ditch proxy advisers at their own risk](be7594d4-ea1e-4432-8b5e-cb288184b353.md) · *lex*
 - [FTAV’s further reading](160bba99-c493-4a7e-93c3-d75ad7045d24.md) · *alphaville*
 - [Bank mergers reconsidered](a58beb6f-7534-4fbb-ae8a-778356a9d00e.md) · *unhedged*
 - [Nvidia on China and Asia’s data centre financing](d2c00415-e5bb-4704-a6c7-1e97831a0b61.md) · *technology*

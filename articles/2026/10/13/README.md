@@ -1,6 +1,6 @@
 # 2026-10-13
 
-31 articles · [October 2026](../README.md)
+33 articles · [October 2026](../README.md)
 
 - [China faces uphill battle to wean tech firms off Nvidia chips](9dbd99db-6b0c-43bd-b7be-849f129df098.md) · *technology*
 - [IMF upgrades outlook for UK as AI drives growth spurt](4a7a7282-74a5-4d12-8294-6dd0d4802d88.md) · *technology*
@@ -30,6 +30,8 @@
 - [London Stock Exchange owner in talks to buy credit specialist Octus](fbaeca48-5f50-40ca-b45e-5de62ad52b83.md) · *markets*
 - [The ‘ungodly spending’ behind the creator economy](dbef1d8b-6bf7-4cc2-b2b7-e000eb101057.md) · *technology*
 - [Will bank earnings growth become a thing of the past?](9f6ec5b2-4f0b-4ed3-9541-588d49e3ad7e.md) · *equities*
+- [Modi cannot silence India’s disaffected youth](9c5501bc-7297-4864-a5a7-b2f2001e2dd9.md) · *ft-view*
 - [Houthis attack Saudi Aramco headquarters](a25417b3-d4e4-4b89-b14d-6370a85ce3c4.md) · *markets*
 - [Mortgages, diesel and the US midterms](68bf1530-801b-4f1b-9673-d430841d2a0f.md) · *markets*
 - [Bank of America fined $1.2bn over money laundering failures](c08dd4a1-74a4-49f2-90f7-0857c6e87868.md) · *markets*
+- [US arrests Saudi employee of OpenAI for allegedly bugging its offices](2c3b583a-3ddc-4920-a350-9698c119435c.md) · *technology*

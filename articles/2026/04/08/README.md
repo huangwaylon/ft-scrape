@@ -1,13 +1,15 @@
 # 2026-04-08
 
-37 articles · [April 2026](../README.md)
+39 articles · [April 2026](../README.md)
 
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](2868ed5b-865f-4491-a78e-c84967d50c34.md) · *markets*
 - [The south-east Asian country at the sharp end of the energy crisis](09ef1a28-36a0-49d9-8428-4c79218eb277.md) · *markets*
 - [US and Iran agree to two-week ceasefire talks](a7aaaf9c-6a19-45a9-8644-0de41c284f9e.md) · *markets*
 - [The dystopian fantasy of uselessness](28dfa485-3c88-4963-82f8-5530a72792fe.md) · *technology*
 - [Will the Iran war derail the energy transition?](1ede9e81-6d4d-49cc-95f7-b733776ff9ae.md) · *markets*
+- [How private equity became hooked on second-hand deals](d1343e8c-2515-4749-9125-c00e938e76f0.md) · *markets*
 - [Freedom itself is at stake in Hungary](eecc0afe-3042-403e-8844-a9898eca7cf3.md) · *martin-wolf*
+- [Perplexity monthly revenue jumps 50% in pivot from search to AI agents](e9c28d31-a962-4684-8b58-c9e6bc68401f.md) · *technology*
 - [Turkey’s gold sales deepen bullion slump](6c931469-495c-4860-a455-4888af072f58.md) · *markets*
 - [Private equity’s secondaries magic](6b3b61a9-7df0-4880-8a0b-9be22aa6931e.md) · *markets*
 - [US and Iran agree 2-week ceasefire that will open Strait of Hormuz](d8e9e0e9-9417-47ad-a915-ba08049d643f.md) · *markets*

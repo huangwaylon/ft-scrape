@@ -1,8 +1,9 @@
 # 2026-06-19
 
-27 articles · [June 2026](../README.md)
+28 articles · [June 2026](../README.md)
 
 - [China wanted western tech. Now, the tables have turned. With John Minnich](4ca2cc65-7488-4e82-bcae-bd81a4b87e55.md) · *technology*
+- [‘We created a monster’: companies rein in AI usage as costs strain budgets](1d37cc08-e0aa-45a4-a45d-4ad282529314.md) · *technology*
 - [‘Hawkish shift’ in US rates upends global currency bets](9d0f7f40-0a65-4188-9752-a69baab12176.md) · *markets*
 - [Tower Research Capital muscles in on fast-growing fixed-income ETFs](ac9b1a01-16fb-43e0-9e6d-1bb5037d180c.md) · *markets*
 - [AI is turning Nintendo and Sony products into accidental luxury goods](c1d00925-39b9-43ac-88c7-abe13d1d3f84.md) · *lex*

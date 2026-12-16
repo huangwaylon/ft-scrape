@@ -1,6 +1,6 @@
 # 2026-07-24
 
-35 articles · [July 2026](../README.md)
+38 articles · [July 2026](../README.md)
 
 - [Meta faces higher borrowing costs in latest $12bn data centre financing](822628c5-4f9c-47db-bd27-f3ad7f841700.md) · *markets*
 - [Is AI killing critical thinking in the classroom?](decf11c3-d217-4c91-a238-0c67f419336c.md) · *technology*
@@ -37,3 +37,6 @@
 - [Yang Zhilin, the rock star founder behind China’s Moonshot AI](4730ad91-66aa-477c-9246-6d946afb0c8c.md) · *technology*
 - [Nvidia and Palantir urge US not to ban ‘open’ AI models after China scare](3203fc9a-2321-44f8-8093-b7e16c8fc6d7.md) · *technology*
 - [Ship insurers restrict war coverage for Saudi Arabian cargoes in Red Sea](52aa89e9-f014-498e-8415-2c435a1c858d.md) · *markets*
+- [Donald Trump threatens new EU tariffs in retaliation for fines on US tech groups](9b819dfc-8248-4aa5-b670-3a14d05f252e.md) · *technology*
+- [Waymo explores split with Uber as robotaxi tensions deepen](9dcb5d72-13aa-4f9c-ac6d-e022860df5ea.md) · *technology*
+- [US tech groups cut 140,000 jobs despite AI spending boom](96a33881-27fd-42cf-8cff-4cbc87fc835f.md) · *technology*

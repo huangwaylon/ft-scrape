@@ -1,6 +1,6 @@
 # 2026-09-13
 
-19 articles · [September 2026](../README.md)
+20 articles · [September 2026](../README.md)
 
 - [Private equity plans to put the swing back into Japan’s golf tour](4dbba9b1-26ab-448c-acb3-215ecd9609ca.md) · *markets*
 - [US-listed Equinix faces challenge over South African hyperscale data centre](2f3d996e-b320-48c5-b4a7-967ddffeb360.md) · *technology*
@@ -17,6 +17,7 @@
 - [GE HealthCare in talks over $1bn deal for maker of cancer scan chemicals](21b663e4-60ee-4937-a561-5b0f505676a2.md) · *markets*
 - [Russia strikes Ukraine train line moments after foreign dignitaries pass](cdce9cd6-4857-4332-af34-ffc9ce45eadf.md) · *technology*
 - [Donald Trump rejects calls from tech bosses for AI slowdown](cae60732-f929-4735-a627-db8c14e7c7ed.md) · *technology*
+- [Trump calls on Ukraine to stop striking Russian oil refineries](e3ba3f9a-9312-4d0b-99fd-2c80728f2dcd.md) · *markets*
 - [Dutch start-up completes funding round for encrypted silicon technology](a6574d9d-5e75-4b9c-b4d7-b05f7008e48e.md) · *technology*
 - [Oil hits $109 after Saudi Arabia closes vital export pipeline](4845a503-3ddd-4bb7-a469-c51f275bc873.md) · *markets*
 - [Michael Dell’s family office leads $7.7bn deal to take insurance broker private](5495d88b-b457-498a-bedd-64a954b538cd.md) · *markets*

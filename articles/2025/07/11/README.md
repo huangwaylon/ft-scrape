@@ -1,7 +1,9 @@
 # 2025-07-11
 
-7 articles · [July 2025](../README.md)
+9 articles · [July 2025](../README.md)
 
+- [US needs to prepare markets for the risk of a Chinese invasion of Taiwan](0a9c0367-aec8-4abe-ae80-670d3b1bc8f7.md) · *equities*
+- [Trump is sowing confusion in the markets](d09c9b3e-2ccc-473d-8c3e-feb933e231b7.md) · *equities*
 - [Why copper tariffs are different](b4c23713-4d50-4779-bba7-53194992f52c.md) · *unhedged*
 - [FTAV Q&A: Steve Berkley](13560631-452f-4c61-bca7-44b07755a469.md) · *alphaville*
 - [FTAV’s further reading](bd040ac2-e3bd-4906-bf94-6f360b165f6a.md) · *alphaville*

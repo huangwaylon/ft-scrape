@@ -1,6 +1,6 @@
 # 2026-07-13
 
-25 articles · [July 2026](../README.md)
+27 articles · [July 2026](../README.md)
 
 - [Traders braced for won volatility after blockbuster SK Hynix listing](b433644d-caba-4962-8d60-f46fcd9716f9.md) · *markets*
 - [EU buys record amount of gas from Russia’s flagship plant](de9bbc3a-c317-4e5f-a324-6ec0dde45722.md) · *markets*
@@ -12,9 +12,11 @@
 - [Wall Street feasts on fees from SpaceX IPO and mega-mergers](98207dc6-4deb-47c4-bbc6-8b1dd6c3b18c.md) · *markets*
 - [Speeding up digital finance shift ‘could deliver £33bn boost’ to UK economy](d4b379c0-9fd1-4364-b787-6457223391b2.md) · *markets*
 - [Why global investors are tussling over UK companies](7a065b4e-64b5-433a-9dc7-1061bb5e0e25.md) · *markets*
+- [EU urged to follow its own rules and ban trade with Israeli settlements](6db0a5eb-5a00-4683-9542-c53e349d507d.md) · *technology*
 - [Stocks and bonds drop as mounting US-Iran tensions spook investors](54be872f-c0a2-46dd-9337-5cad9124e734.md) · *markets*
 - [FTAV’s further reading](23f78667-04ee-4998-8fbb-90083aa69aee.md) · *alphaville*
 - [In defence of . . . prediction markets?](77a62c1a-b05e-4846-b20e-5bfe9f410a07.md) · *unhedged*
+- [A global supermarket chain remains retail’s great white whale](140fafde-8fea-40b3-92ce-7459f2e6b0c2.md) · *lex*
 - [Moneybox picks London’s Pisces market for employee share sale](38781019-31bb-4dac-a397-b80ef00aaaa8.md) · *markets*
 - [EU moves towards social media ban for children](b3d94d79-e045-40bd-a1f3-4df0c365ce9a.md) · *technology*
 - [And the FTAV chart quiz winner isn’t . . .](893e1970-dd77-4d37-b392-e049a7e5c961.md) · *alphaville*

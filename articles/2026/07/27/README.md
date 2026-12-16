@@ -1,12 +1,15 @@
 # 2026-07-27
 
-28 articles · [July 2026](../README.md)
+31 articles · [July 2026](../README.md)
 
+- [Asian private credit fundraising sinks to 12-year low amid bankruptcy fears](b52ce5ba-6493-4c0c-9395-c227b9937a71.md) · *markets*
 - [Chinese chip champion CXMT soars 466% in market debut](8e82e939-908b-42bf-a314-0bb02a3f1b07.md) · *markets*
 - [Indonesia’s central bank chief resigns](f9abab6b-964c-4dae-ba41-4c20fa71c2e0.md) · *markets*
 - [Digital advertising founder David Jones: ‘Why not do 95% of it with fast, efficient machines?’](30148bfe-3628-4072-a973-facce5ca564e.md) · *technology*
 - [The rare-earth stockpile below a sacred Kenyan hill](35b60d3e-2c41-4384-8db9-683120c307e7.md) · *markets*
 - [TeamSystem’s private equity owners discuss stake sale at €8bn valuation](83a61cac-204f-4140-a599-010a569b4a7f.md) · *markets*
+- [Does Yamaha’s silent violin really work?](a3d8c0f9-daeb-4dee-8367-ac6628e6f089.md) · *technology*
+- [The new premium product: books written by people](6b52ecb8-f7dd-45f0-8beb-d60c15bc5ebf.md) · *technology*
 - [Beware the shimmer of holographic markets](e76f5ce3-3bd6-4793-87d9-071ecd75f0bb.md) · *markets*
 - [France raises questions over UK participation in EU’s €5bn tech start-up fund](c9b1bdd5-a994-4a4a-b462-89aa486c2508.md) · *technology*
 - [AI companies spend record sums on Washington lobbying](d8a5f95e-3b6d-463a-a848-c9ef8e2394db.md) · *technology*

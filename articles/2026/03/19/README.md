@@ -1,11 +1,13 @@
 # 2026-03-19
 
-33 articles · [March 2026](../README.md)
+36 articles · [March 2026](../README.md)
 
 - [UK to protect steel industry with new import tariffs](3b82ca8e-e6c9-4beb-a334-b1c8a0dea297.md) · *markets*
+- [AI is moving from answering questions to taking action](b58742fc-19be-437e-96f7-31508dc317bc.md) · *technology*
 - [Indonesia faces fuel fears as half its population travels for Eid](628f8749-f7ec-4bf1-8856-e0d72c8bab4a.md) · *markets*
 - [European manufacturing misery? Some sectors have never had it so good](a892277b-e419-4543-bea8-04cfdd052856.md) · *alphaville*
 - [Apple supplier Murata starts US-China rare earths decoupling](42252fe0-008d-48e1-912e-b925a382c70e.md) · *markets*
+- [Tired of sports betting? Take a punt on babies](392782fe-78e7-4cfd-8ebc-c0a4b89cf1ea.md) · *technology*
 - [When it comes to your pension, don’t believe the hype about private equity](b7f146ad-3f78-4190-ab0d-e706fd9a0ce4.md) · *markets*
 - [Scale is not everything in asset management](5769bfab-e672-44bd-a6cf-286bf93f7e62.md) · *markets*
 - [Economists have caught the AI bug](b46fa7c5-1dcd-4d08-96fd-7d5ef7915524.md) · *technology*
@@ -17,6 +19,7 @@
 - [FTAV’s further reading](bff83115-50f9-4f45-84be-17d2cc88648a.md) · *alphaville*
 - [Net zero expectations slip to 2070 for some energy executives](d4a12a72-18d0-4bd6-bd83-b6a98bcab9c7.md) · *markets*
 - [Gilts sell off after Bank of England warns of inflation risks](c0a967b6-19d0-4e50-9a8e-8ae510d43d08.md) · *markets*
+- [BofA apologises for bet against European private credit](363a2bc3-566a-4cc2-b69c-28db1782816e.md) · *markets*
 - [The ‘great sucking sound’ of AI brain drain](11f193a2-d878-4552-b59c-6b782747b2fa.md) · *technology*
 - [‘Demand destruction has begun’](205bf040-cc91-40ac-a0fa-f43cd8fa9f99.md) · *alphaville*
 - [Stocks and bonds tumble as investors price in ‘protracted energy shock’](3f4a6ad4-9216-4b5c-830f-11854787bb52.md) · *equities*

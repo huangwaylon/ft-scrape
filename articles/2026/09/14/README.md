@@ -1,6 +1,6 @@
 # 2026-09-14
 
-37 articles · [September 2026](../README.md)
+38 articles · [September 2026](../README.md)
 
 - [Podcaster Steven Bartlett: ‘You’d be shocked how little time I spend on the internet’](20b9d88c-076e-4a7b-8f3f-6a593a351d95.md) · *technology*
 - [Fed and BoJ expect rate hikes as US bond market flails](76a24fc8-b521-47d6-aec9-1bf6666afd60.md) · *markets*
@@ -32,6 +32,7 @@
 - [AI companies must relinquish some of the power at their disposal](7bc5ed85-47db-400c-b5c2-7b403d7e4608.md) · *technology*
 - [Ten-year Treasury yield hits 5% for first time since 2023](06cb850d-089a-4318-88d7-a410e9766b89.md) · *markets*
 - [How much should lenders charge hyperscalers?](ba38df40-9898-48a0-bc9e-39d8a3da4305.md) · *alphaville*
+- [Despite high-end holiday boom, Club Med investors have a lot to unpack](4618a2e9-b080-43c7-aeea-d31c6c23caae.md) · *lex*
 - [Brain implant lets paralysed patients speak via digital avatar](a5cbdc0a-3345-4930-a0a6-93caf1106b83.md) · *technology*
 - [Syrians take to the streets over fuel price rise](b78370c8-dc35-47ea-a254-a75421a46a85.md) · *markets*
 - [Time for a pause on cutting-edge AI](b132d848-7d0b-4938-81ee-3683ef2004db.md) · *ft-view*

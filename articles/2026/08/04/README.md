@@ -1,6 +1,6 @@
 # 2026-08-04
 
-30 articles · [August 2026](../README.md)
+31 articles · [August 2026](../README.md)
 
 - [South Korea’s president wanted a hot stock market. He got more than he bargained for](2682798b-580d-4ab6-872e-72acac8a861b.md) · *markets*
 - [Scott Bessent’s yen intervention signals new era of US ‘currency activism’](1be83506-b897-4c26-97cc-445d7354ee6f.md) · *markets*
@@ -27,6 +27,7 @@
 - [Japan LLC trading update](7ff5dd5c-dc45-4db3-ab75-8ab1c844f7be.md) · *alphaville*
 - [Wall Street’s insurance takeover presents circular risks and rewards](ac4b294d-36db-4e6d-aafe-663ce20cb658.md) · *markets*
 - [Palantir rides high on greed and fear — but mostly fear](6183a03c-4766-43e7-9392-cacd9a6545f8.md) · *lex*
+- [An overdue show of EU solidarity with Spain](e8f58a9c-0166-4a81-b970-b070d3dbc122.md) · *ft-view*
 - [US diesel prices overtake Biden-era average in blow to Trump](8d421d44-862d-4942-99ae-568bad4900c2.md) · *markets*
 - [P&G seals $3.8bn deal for supplements company Thorne](237bfa1a-e1af-493c-a6a6-ef2f36b519f8.md) · *markets*
 - [Elon Musk’s SpaceX unnerves investors with lavish AI spending plans](41f7963b-dd50-4f27-a085-771ddec4a8ca.md) · *markets*

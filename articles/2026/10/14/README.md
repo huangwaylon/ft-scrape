@@ -1,21 +1,27 @@
 # 2026-10-14
 
-31 articles · [October 2026](../README.md)
+37 articles · [October 2026](../README.md)
 
+- [FT Weekend Fest: Could AI make us happier?](1435c4e4-6931-49a4-bd6f-9fd7efd82c39.md) · *technology*
 - [Workplaces are bracing for the smart glasses era](bb6f87df-f523-40d6-91c2-20f4b298eb4d.md) · *technology*
 - [How I used AI to become a chess grandmaster at 16](8267236e-f4bb-4d7b-9ed7-6ec0a9867b94.md) · *technology*
 - [Japanese banks and insurers return to domestic bonds as yields surge](8c7ded63-6232-44df-98ba-25a46422e56f.md) · *markets*
 - [CoreWeave targets ‘unlimited’ insurance money to fund AI build-out](4ffa1853-0e2c-424f-b941-88c6bcac5765.md) · *technology*
 - [Nostalgia puts Harley-Davidson back in the fast lane](04bda62b-4de2-4cc4-b427-d4b9538e2f7d.md) · *lex*
 - [The battle over the AI-led future of banking has begun](8c6a7595-9403-44f3-81ac-a2e5ceb37459.md) · *technology*
+- [The global economy’s art of living dangerously](5e6d1d30-0934-4fda-b2c0-27b0d96aeba3.md) · *martin-wolf*
 - [How Ukraine’s data centre strikes have thrown Russia into turmoil](dc21da0b-25b7-402e-8dbe-e7d9f7431b93.md) · *technology*
 - [German prosecutors accuse Ukraine of Nord Stream sabotage](8c3c631c-e37f-4209-aefd-112c4c58020c.md) · *markets*
+- [By going private, Bumble may finally make a good match](eba64db2-1df1-4141-a1c1-724f549fe8ff.md) · *lex*
+- [Patrick Drahi’s creditors strike back](cd8b1aaf-abd8-4c75-afb2-11683c675016.md) · *markets*
+- [Gold Fields mounts charm offensive to woo Northern Star investors](3cad49d9-4c88-46bc-bddd-7b237a399a7b.md) · *markets*
 - [Maybe R-star never even existed?](76cd58f0-3a5c-4715-8879-d83c90ab6f2c.md) · *alphaville*
 - [The rollout of 24-hour* trading](694aa230-fbad-40f2-b2dc-e663f24583d1.md) · *unhedged*
 - [FTAV’s further reading](fa1aae13-a352-47cb-97aa-6667c070f308.md) · *alphaville*
 - [AI demand to exceed supply for 2 more years, says ASML](2fc239ae-b0d4-41e8-81d0-cc2c0b3aba01.md) · *technology*
 - [Government finally signals action on AI](04ceedc2-8ec0-481f-8982-6bb331f11e41.md) · *technology*
 - [European oil refineries’ margins collapse as input costs soar](c69ef2f5-0644-4ec3-accb-cbc8d633e008.md) · *markets*
+- [Crypto exchange Kraken owner to buy European bank](8e82ae33-cc11-4731-826a-bcd0752f79bf.md) · *markets*
 - [General Atlantic plans early 2027 IPO at up to $10bn valuation](0f7511ee-efb1-4bf0-8f87-67f572193fd3.md) · *markets*
 - [BlackRock pulls in $205bn to take assets to record high](63e3c39b-357f-4a87-adf0-090c60c929a7.md) · *markets*
 - [Europe’s defence stocks send a geopolitical distress signal](c5fb2ea9-9a41-416a-90b8-337936ec4971.md) · *lex*

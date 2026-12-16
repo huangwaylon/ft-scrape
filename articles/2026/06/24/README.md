@@ -1,6 +1,6 @@
 # 2026-06-24
 
-40 articles · [June 2026](../README.md)
+41 articles · [June 2026](../README.md)
 
 - [Nvidia’s banned AI chips double in price on China’s black market](57fcd3ce-464f-4dc2-8ea2-5712d4972c69.md) · *technology*
 - [MSCI delays Indonesia downgrade verdict and frustrates South Korea](e97addaa-6000-427d-b171-c4e27f1b862e.md) · *markets*
@@ -21,6 +21,7 @@
 - [Nationalising Thames Water can be easier than it looks](2789b036-f847-4d79-a1ba-829444a99a7e.md) · *alphaville*
 - [Euro sinks to one-year low as falling oil prices ease pressure on ECB](b241ba6b-3025-4821-a90c-97bdaccb8fcb.md) · *markets*
 - [Hyundai workers in South Korea vote to strike over fears of robots replacing them](e5f2892a-d3b1-4779-88db-8d3b034b078a.md) · *technology*
+- [SK Hynix bets on AI demand with bumper $29bn US listing](3f052dba-78a4-43bb-af45-9af2f3441fd5.md) · *technology*
 - [The Indian entrepreneur who will lead WhatsApp](442bdba8-6f7e-4ddf-a99b-a8ba102d247f.md) · *markets*
 - [How AI is transforming natural disaster prediction](347a6679-8301-4f89-8b5a-dffc54c7ea27.md) · *technology*
 - [How to power data centres](99ce2860-42ce-4396-8d76-68dee3ac1c9b.md) · *technology*

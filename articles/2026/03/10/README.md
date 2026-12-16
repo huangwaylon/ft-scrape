@@ -1,19 +1,24 @@
 # 2026-03-10
 
-37 articles · [March 2026](../README.md)
+47 articles · [March 2026](../README.md)
 
 - [Mongolia presses Rio Tinto to rewrite ‘unfair’ terms of $18bn Oyu Tolgoi mine](b4586b9e-1143-4729-ac9d-2b32aa983e6f.md) · *markets*
 - [Middle East war day 11 as it happened: Oil swings as traders parse mixed messages on Strait of Hormuz](6fda3451-8fd3-4ec1-8ab2-17f33291ec5e.md) · *markets*
 - [Donald Trump says Iran war will end ‘very soon’](e6f166b1-c5a1-49bb-9dd5-2d0200f8afca.md) · *markets*
+- [Donald Trump’s Russian oil waiver offers little relief for India](926b1bc3-4810-4b81-9c88-50a4b4015295.md) · *markets*
+- [India cuts telecom spectrum prices as operator interest dries up](1183774f-73b7-47d9-b47b-9fa51b131350.md) · *technology*
 - [The US is leaving an Iranian island untouched](2c414a56-e1f5-4570-8950-c1ecad4848ef.md) · *markets*
 - [Europe and Asia battle for LNG as Iran war chokes supply](4bb22e06-0e5c-4d36-8449-b986e4357862.md) · *markets*
 - [Amazon holds engineering meeting following AI-related outages](7cab4ec7-4712-4137-b602-119a44f771de.md) · *technology*
+- [Poland to build EU’s first anti-drone shield](1e3915d7-f9b4-4890-8069-c9e313ec8b3e.md) · *technology*
+- [The world’s most expensive properties are supercharging their security](0bc47501-b348-49dd-9865-d5698f715018.md) · *technology*
 - [Hinge CEO: Our algorithm doesn’t judge on attractiveness](32af07ca-213c-422b-a7a4-a1ae04e023d0.md) · *technology*
 - [What the UK should learn from this energy crisis](d5093203-a1f3-4756-96c7-173668735647.md) · *markets*
 - [Board games maker to be first private company traded under UK’s ‘Pisces’ system](b212d3f8-7107-4e01-8e8f-cf152ee8940c.md) · *markets*
 - [FTAV’s further reading](c69a4c26-e9b9-4c94-8b10-228c0f6a5368.md) · *alphaville*
 - [Can the G7 release enough oil to calm the market?](2ac57d2f-213f-42ee-98a9-a1e14e819915.md) · *markets*
 - [Yann LeCun’s AI start-up raises more than $1bn in Europe’s largest seed round](e5245ec3-1a58-4eff-ab58-480b6259aaf1.md) · *technology*
+- [Oil price surge puts Sanae Takaichi’s honeymoon at risk](283235bb-5d2a-4c5c-9865-b9224537ebc4.md) · *markets*
 - [Europe considers tapping oil reserves as G7 seeks to smother energy crisis](6a1822c9-a1fd-406f-aca1-cba1b4b4384c.md) · *markets*
 - [Convenient dollars, inconvenient Treasuries?](ec27f938-7e79-492b-916e-7bc50c6332c8.md) · *alphaville*
 - [The thing that everyone expected to happen has happened](4629b1a0-be76-4ccb-830f-678696395fd9.md) · *unhedged*
@@ -31,11 +36,16 @@
 - [Creditors of collapsed MFS claim £1.3bn shortfall](f722869d-9b2c-4f3a-b77b-01d9dcd3e75a.md) · *markets*
 - [Citadel and ExodusPoint stung by Iran war turmoil](f06dd0e6-7617-43ae-9283-0bd4fe633c3c.md) · *markets*
 - [America has become an agent of chaos in world energy markets](4cfd839b-37b0-4614-812a-928cbda7d2f3.md) · *markets*
+- [UK government consults on scaled-back digital ID plan](afc9ac8a-9541-4b7c-b482-e7d7d7ad0fbd.md) · *technology*
 - [There is no return to normal on oil any time soon](b33b5ff1-7a92-4d0f-a4e7-dfa70d17e739.md) · *markets*
 - [Amazon leads record US corporate borrowing rush with nearly $50bn bond sales](6a509e25-e8bc-41cb-a727-6b7b2bc387e0.md) · *markets*
 - [Short sellers target Wizz Air as Iran war wipes out profit](f851211d-0464-4865-8dc0-6747f4f1ebe5.md) · *markets*
 - [Pandemic oil traders are the GOATs](735afa95-db5b-4bcd-9e24-9d609713644d.md) · *alphaville*
+- [The ‘number station’ sending mystery messages to Iran](86c4a4ca-ca06-4fc8-90fe-4f46357b804f.md) · *technology*
 - [There is no easy exit to Trump’s war](b9c7ff46-a3bc-4b64-b8e6-b88a08d7d022.md) · *ft-view*
+- [No snow, no refund: weird weather tests Big Ski’s business model](cae72736-d790-413d-b85f-c9c8fba2af52.md) · *lex*
 - [Wildest day for oil ever](90b65eb5-fa46-4005-81fe-af384c4a027e.md) · *markets*
+- [Soaring fuel prices to cast long shadow across US economy](4b55d2eb-7231-4229-931f-0930d118f350.md) · *markets*
+- [Oracle shares rally as it reassures investors over its AI data centres bet](fc6db12e-4518-4515-b278-22f37605bfff.md) · *technology*
 - [Microsoft backs Anthropic in legal fight with Pentagon](4efa382a-3c77-4515-bb0f-ab5f0450037e.md) · *technology*
 - [Middle East war day 12 as it happened: IEA releases record oil reserves to counter energy price shock](ad111a3e-ee44-4614-8be1-bef695cdc51b.md) · *markets*

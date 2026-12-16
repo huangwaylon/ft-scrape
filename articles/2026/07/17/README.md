@@ -1,6 +1,6 @@
 # 2026-07-17
 
-31 articles · [July 2026](../README.md)
+33 articles · [July 2026](../README.md)
 
 - [India eyes market comeback with $1bn IPO for SBI Funds Management](fac7a8cc-f7b9-4183-b338-f217e0a66d81.md) · *markets*
 - [Xi Jinping sets out China’s goal to be global AI leader](ddb316b4-c6ae-4b9b-9d4a-63d63201d4fc.md) · *technology*
@@ -24,8 +24,10 @@
 - [How smart tech is being weaponised in the home](8a424dc2-13cb-4eb6-86d0-a3193d710359.md) · *technology*
 - [I’m suddenly not loving my UK shares like I used to](478fe638-84d5-4eab-a2c5-5b43ec106bdf.md) · *equities*
 - [ConocoPhillips joins BP on redevelopment of supergiant Kirkuk oilfield](8f8f57eb-1ec2-4a07-917c-0c646569ee7f.md) · *markets*
+- [Chinese AI models narrow cyber gap with US rivals](21c10336-61bc-4743-82e3-acabfc7d540d.md) · *technology*
 - [Apple briefly leapfrogs Nvidia as world’s most valuable company](9586223a-8339-4a57-9e2f-251899ebd211.md) · *equities*
 - [Reformation IPO bets fast fashion can keep up with Big Fashion](e26c1356-9e14-40f9-8c07-8833a74aa120.md) · *markets*
+- [Trump Media pitched $100,000 monthly fee for fast feed of president’s posts](e466df85-fa3b-4a7f-a4a1-ae04d66db99f.md) · *markets*
 - [SpaceX and the myth of independent Wall St research](ce345155-d897-4f49-b7c8-13680e3b5434.md) · *markets*
 - [Directors’ Deals: Middle East conflict casts shadow over Energean](662e7dd6-5fda-4fad-a6e8-cf69ee97cd96.md) · *markets*
 - [EU set to delay fines for breaking methane rules after US pressure](e121d6ad-6d5f-4895-bacf-aff56d5a2eeb.md) · *markets*

@@ -1,10 +1,12 @@
 # 2026-02-04
 
-37 articles · [February 2026](../README.md)
+40 articles · [February 2026](../README.md)
 
 - [Can Tesla make its own chips?](51ea8ce1-e088-4c37-bcc5-8dd2edacda94.md) · *technology*
 - [India hails Donald Trump ‘deal’ but ducks discussing Russian oil ban](aaa9b02a-584a-43c4-8cba-f3b5409e1bf5.md) · *markets*
+- [Nvidia AI chip sales to China stalled by US security review](d963c6c9-3618-4d83-8efe-eccf74cd637f.md) · *technology*
 - [Coming soon: Artificial intimacy](1902ce5a-0b47-46f3-84b2-29111a66f921.md) · *technology*
+- [01.ai's Kai-Fu Lee: Why China will beat the US in consumer AI](5d71bb69-25e0-4425-8ac8-635b7a8abb68.md) · *technology*
 - [Rare earths customers in rush to find alternatives to Chinese suppliers](cf4625ec-e679-4505-86e4-b20a132a574f.md) · *markets*
 - [Russian spy spacecraft have intercepted Europe’s key satellites, officials believe](cd08c49c-658e-49c9-9a15-234f2bfc2074.md) · *technology*
 - [Why absolutely everyone is peddling an AI application](837b4b5d-a67b-4fde-98d9-e4c3a516f8d0.md) · *technology*
@@ -30,6 +32,7 @@
 - [Chile aims for growth surge as copper booms](3292d9e9-e9f1-4cdf-9666-c345612aae31.md) · *markets*
 - [Santander’s Ana Botín gets back to the family business: dealmaking](258fce5b-285b-49d3-b8b8-3aeac4520321.md) · *lex*
 - [How the Bank of England can improve its decision-making](2da25d99-54dc-440d-b416-d0d0aef5c799.md) · *markets*
+- [How Anthropic achieved AI coding breakthroughs — and rattled business](fd134065-c2c6-4a99-99df-404d658127e6.md) · *technology*
 - [Not all software faces the same threat from AI](b5d423fc-7dcd-4711-9303-ef2102684c5e.md) · *lex*
 - [Ron DeSantis lashes out at ‘harmful’ AI in break with Trump’s White House](3a9d14fc-004a-4713-a834-b16d0779a2ac.md) · *technology*
 - [Extreme views on the next US jobs report](3b9b9cbb-61d3-4a56-8c7a-b802ea17455c.md) · *alphaville*

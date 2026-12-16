@@ -1,6 +1,6 @@
 # 2026-10-09
 
-32 articles · [October 2026](../README.md)
+39 articles · [October 2026](../README.md)
 
 - [Australian data centre operator pulls $5bn IPO](205ef7a5-321f-46e3-8097-d055bf1f6b3b.md) · *markets*
 - [SoftBank wants Gulf money to expand AI bet](f9b00f7e-874a-44f5-9344-6fc262fa90bc.md) · *markets*
@@ -15,11 +15,15 @@
 - [Some much-needed American optimism on Europe](c0bec605-c948-4249-be2d-a76e0e60203b.md) · *markets*
 - [The energy crisis is changing what investors want from oil majors](7b354a5d-9702-407a-a4bc-8703c6ba7b72.md) · *markets*
 - [Five ways to tell if market trouble lies ahead](7acb5862-cde5-49b4-a5f1-5f6e6977a9c7.md) · *equities*
+- [Why Starbucks and Chipotle really don’t belong together](4dabb3fd-70fd-46f1-9773-f38411ecb162.md) · *lex*
+- [SoftBank seeks $100bn from Gulf investors to expand AI bet](3bc0eaa5-a8d4-47e8-903c-7dd762d947dd.md) · *technology*
 - [Is Warhammer still winning?](42a5c77c-d09c-40b3-8ad2-4a01633dd6a0.md) · *alphaville*
 - [FTAV’s further reading](b2efb147-5380-4d78-b648-cc5e442d1ce1.md) · *alphaville*
 - [Hedge funds as systemic risks](c1a8b8f4-7508-49bc-990b-3ecc5a4f20ee.md) · *unhedged*
+- [Most countries unprepared for bank failures, watchdog warns](ca31d01f-d5a0-4bd4-bcc2-4aaa68f4ca22.md) · *markets*
 - [FTAV’s Friday charts quiz](4597f34b-f376-4c45-9379-24e79a724053.md) · *alphaville*
 - [EU countries to overhaul financial market supervision](77b79f83-9dd1-49b1-be59-b5ca3c2ad5fd.md) · *markets*
+- [Japan declares cyber space emergency as attacks soar](2d4333d1-8119-44a4-a5a5-2ee9ef2544fa.md) · *technology*
 - [The struggle to fix Africa’s debt crisis](78cfa32b-b117-4c49-b061-72519878cd54.md) · *markets*
 - [*SOLD OUT* The FT Alphaville Pub Quiz returns to New York City on 17 November](bf03380a-3193-4342-b300-bcbfd8f51187.md) · *alphaville*
 - [Former Deutsche Bank star trader has rate-rigging conviction quashed](d16e8abb-ce63-4ed4-b2f2-3a0805e9cab1.md) · *markets*
@@ -28,9 +32,12 @@
 - [Death-spiral finance: altcoin edition](c84a0307-714c-4279-9073-caad985cce63.md) · *alphaville*
 - [The ECB will sit on the sidelines during France’s debt sell-off](084bf164-ee7b-4744-a869-4dea488459f8.md) · *markets*
 - [How to shield your portfolio if AI goes ka-boom](ee329e29-aec9-4876-829e-022683f425f8.md) · *equities*
+- [Iran attacks tankers beyond Strait of Hormuz](83b817d5-df71-41a6-bef5-3db55a3a89cf.md) · *markets*
 - [The wisdom of prediction markets](88485f17-cb90-46cc-a302-6c87b29622c1.md) · *equities*
 - [Stockpickers: Avingtrans, Tesco, JD Wetherspoon](873b1b9c-5e5c-4f34-9b96-6250ffd26783.md) · *equities*
 - [Donald Trump pressures Mexico for energy deals in crunch trade talks](dda61be8-88bd-4ebc-bde5-ba440308d518.md) · *markets*
 - [The remarkable resilience of the global economy](af3454c2-c425-4d4f-bac9-3e073bbfc1a7.md) · *ft-view*
 - [Hurricane Isaias kills at least two and disrupts US oil and gas production](f7d90625-0d78-44b2-927f-d63f4dbc5e8d.md) · *markets*
+- [Trump agrees deal with Putin for Russia to release diesel on to global market](84ca76fd-0eed-4fb6-aea4-f72638a9d9c8.md) · *markets*
 - [The hazy OpenAI growth metric driving Wall Street](62653892-2333-4953-a8d5-cfd760ae3257.md) · *technology*
+- [Why OpenAI’s revenue numbers really matter](58e684a0-b8ed-4d7a-a2d6-6bf739cb2fa2.md) · *lex*

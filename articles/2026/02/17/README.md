@@ -1,12 +1,16 @@
 # 2026-02-17
 
-25 articles · [February 2026](../README.md)
+29 articles · [February 2026](../README.md)
 
+- [EU privacy watchdog opens probe into Elon Musk’s X over sexualised AI images](3c720c9b-d2b6-41b3-a7b7-960b5f1fb94b.md) · *technology*
 - [Danaher strikes $10bn deal for medical device maker Masimo](da25dd17-0e28-4ad1-bc38-a8be2ab88368.md) · *technology*
+- [Orbán draws US support ahead of Hungary’s election](43b8ca28-51e1-4445-b2ae-3469fb02b9a0.md) · *markets*
 - [Software isn’t dead, but its cosy business model might be](8784de75-861f-4460-b8c3-6937f626dbd1.md) · *lex*
+- [From cats and dogs to Erdős: AI groups chase progress through maths](cf0d9308-03d2-4e2c-bc03-d73b0bf9f71a.md) · *technology*
 - [US markets and the economy are heading into uncharted territory](94112b05-ac15-4ab2-89d4-c546f597e5b0.md) · *markets*
 - [Big Oil executives under pressure to spell out growth plans](f0a90353-811a-48c5-b6c7-12d8091e897e.md) · *markets*
 - [We have to stop calling some jobs ‘low skilled’](0409a7b4-8a23-4a3a-bf31-f7aba9c9b606.md) · *technology*
+- [Perhaps we should all be banned from social media](8c37e33a-3e3b-4f5e-bb17-ea66c996f236.md) · *technology*
 - [Bank CEOs party like it’s 2007](77a57b48-a5f4-46d6-bfd7-7f88f6ac3256.md) · *markets*
 - [AI’s electricity demand is fuelling inflation, crimping consumer spending and slowing economic growth](a644bdcf-cbbe-427b-883c-3ad034353bbb.md) · *alphaville*
 - [The housing market is not getting much better](6b0c1115-3bea-4198-bcc0-919f6245e258.md) · *unhedged*

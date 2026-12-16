@@ -1,6 +1,6 @@
 # 2026-08-13
 
-32 articles · [August 2026](../README.md)
+33 articles · [August 2026](../README.md)
 
 - [Digital gold, copper and uranium: prospectors stake bets on metals-crypto fusion](de7ded5c-23d4-44ac-8b21-bf7f5cdfefda.md) · *markets*
 - [Rio Tinto gets $1.8bn bailout for Australia’s biggest aluminium smelter](92f69c81-f15f-409f-877d-0cc61f4ef697.md) · *markets*
@@ -14,6 +14,7 @@
 - [A reality check is needed on Arctic shipping](531b41af-3913-4ad4-baa2-7f0f55188bf8.md) · *markets*
 - [Everybody loves Nvidia — but then, they can’t afford not to](8cd394ef-c829-4905-bced-33250966c70b.md) · *lex*
 - [Legal AI start-up Legora seeks funds at more than $10bn valuation](8202960d-ec90-4709-96e0-ab9cbddb5258.md) · *technology*
+- [Russian ghost fleet tankers use ‘Mad Max’ nets to fend off Ukraine’s drones](f2f2a881-1d4d-47db-a7d9-c6c50ee29a6a.md) · *technology*
 - [The hyperscalers’ exploding ‘purchase commitments’ reach $1.5tn](1fbe47a6-bbf1-4de1-973b-8ce5baea591d.md) · *alphaville*
 - [FTAV’s further reading](3fc16b44-8463-4235-87e8-057a350397a8.md) · *alphaville*
 - [‘The most difficult dilemma’](d8b52073-c847-48c9-b432-50e989c4b8f0.md) · *unhedged*

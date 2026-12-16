@@ -1,6 +1,6 @@
 # 2026-02-16
 
-22 articles · [February 2026](../README.md)
+24 articles · [February 2026](../README.md)
 
 - [OpenAI hires OpenClaw founder Peter Steinberger](45b172e6-df8c-41a7-bba9-3e21e361d3aa.md) · *technology*
 - [KPMG partner fined over using AI to pass AI test](c30ded60-bece-45e0-981d-653e1e3e9818.md) · *technology*
@@ -21,6 +21,8 @@
 - [Carillion’s ex-CEO drops challenge to his fine for misleading investors](ee7d9153-26ef-4d7a-8a40-d7a24f875c5d.md) · *markets*
 - [Software group Pinewood plummets after AI sell-off scuppers £575mn deal](438b5e5e-7a4e-4add-b68b-927837bc2269.md) · *markets*
 - [And the FTAV charts quiz winner is…](b62ed01b-580c-4b47-b13f-4dc8322a1162.md) · *alphaville*
+- [It’s time for the great and mostly pointless yearly analyst bake-off](adeb9e6b-aa2b-48e7-9b3c-86fb921fe639.md) · *lex*
 - [Federal Reserve set to loosen US bank rules in attempt to boost mortgage lending](b36ca89c-39d6-47b6-9f62-0389ec8dda9d.md) · *markets*
+- [Europe’s path to security without the US](3a33572c-3ec2-4024-942b-f73399add9d6.md) · *ft-view*
 - [Brussels to tie EV subsidies to 70% local content rule](02beec7f-9c29-4743-8041-ea5685fa0ae0.md) · *markets*
 - [World’s largest miner BHP profits from pivot towards copper](40d04677-2137-465c-a7c5-4b82a3e51a83.md) · *markets*

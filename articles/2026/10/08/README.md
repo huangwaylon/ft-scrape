@@ -1,6 +1,6 @@
 # 2026-10-08
 
-36 articles · [October 2026](../README.md)
+38 articles · [October 2026](../README.md)
 
 - [Voice of experience: in-house legal teams face pros and cons of AI](e69c1760-be9d-40c5-b114-73c6e1d5ff11.md) · *technology*
 - [Oil companies are full speed ahead in the Middle East](6b7e335c-1ce9-48fa-87b0-d5fb91f00135.md) · *markets*
@@ -37,4 +37,6 @@
 - [Boots buyout proves old age can be an asset on the UK high street](fe8f1772-efd3-4b2f-9289-ee23b095159e.md) · *lex*
 - [Setting up an African rating agency is the easy part](30034598-7ca3-4379-b91c-dc7ef419ad40.md) · *ft-view*
 - [Is France too blasé about borrowing costs?](67a64928-6278-4a83-8f9c-4ec9dcf26039.md) · *markets*
+- [Burnham pledges to end use of non-compete clauses](297ca864-737c-4112-b368-f21a20cc78d2.md) · *technology*
 - [Amex fined $350mn for failing to flag suspected money laundering](6777c34c-876f-4f72-9eec-d3cddb2f1f45.md) · *markets*
+- [US telcos shed $60bn in value after SpaceX announces spectrum purchase](8c3f95ec-2428-4102-9f67-b707f1264c69.md) · *technology*

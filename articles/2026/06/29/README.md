@@ -1,6 +1,6 @@
 # 2026-06-29
 
-27 articles · [June 2026](../README.md)
+31 articles · [June 2026](../README.md)
 
 - [Japan IPOs fall to 15-year low with no rapid rebound in sight](5e016bbc-b09e-4423-a6fb-588abda72cf7.md) · *markets*
 - [AI wakes up the sleepy US power sector](6511c0de-6baf-4592-a3ab-b6fdfa7e7ff6.md) · *technology*
@@ -10,6 +10,8 @@
 - [The leap of faith behind SpaceX’s mega bond deal](93fc9630-c199-4350-85ba-9323fe04f24c.md) · *markets*
 - [The new AI-based world order](ce505663-9567-40a1-ab9d-91b6bdb90a17.md) · *markets*
 - [Virgin Media O2 bonds slide as broadband rivals squeeze cash flow](25d510cc-366e-4938-be2b-1553e587684d.md) · *markets*
+- [Europe risks starting winter with gas stocks at 15-year low](06304ad6-3841-4d5a-933a-6e750f536eaf.md) · *markets*
+- [Stray Ukraine drones worth the price of hitting Russia, says Estonian minister](f487526b-9646-456b-bccb-001f31090919.md) · *technology*
 - [FTAV’s further reading](c65d2176-fafe-4ffc-8db0-19606155a70c.md) · *alphaville*
 - [How Citadel became an energy giant](0a2000cb-beb4-4535-bc30-5704d492fec9.md) · *markets*
 - [Artificial intelligence and Engels’ Pause](daab10e0-fde8-4de0-9d46-a597d59b503d.md) · *alphaville*
@@ -17,6 +19,8 @@
 - [Samsung and SK Hynix plan $600bn chipmaking expansion](86013b7e-41da-445a-981c-075a701dccf6.md) · *technology*
 - [China grounds light aircraft after Beijing tower crash](343d5926-cfc3-43af-8cbe-3d3b3d194cf1.md) · *technology*
 - [And the FTAV charts quiz winner is . . .](46b7e298-0567-4886-818b-2485fd0c7514.md) · *alphaville*
+- [AI money is going to swamp the midterms this year](8f872761-76d9-43c7-bbcd-d313c4732e81.md) · *technology*
+- [Atom Bank sale on cusp of collapse](acfc4ad4-447c-4bb6-aa46-608d5c829943.md) · *markets*
 - [‘The risk of a deleveraging event is rising’](45a7e7b1-1064-4efe-b5a2-01499f24a1eb.md) · *alphaville*
 - [Burnham’s devolution plan fits the corporate zeitgeist](2136eb2e-1518-467b-8af6-b523c433262e.md) · *lex*
 - [Argentina’s warning for Venezuela on debt restructuring](9c15e960-a74b-4ac2-8776-29bda8fe5bed.md) · *markets*

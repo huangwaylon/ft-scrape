@@ -1,6 +1,6 @@
 # 2026-03-09
 
-35 articles · [March 2026](../README.md)
+38 articles · [March 2026](../README.md)
 
 - [Middle East war day 10 as it happened: Trump says Iran conflict will be over ‘very soon’](56dd339c-51ea-41b0-983a-fe13c0d5ab54.md) · *markets*
 - [Oil price surge risks upending global economy](080d116e-cad9-4afd-8941-b5803f55b0ba.md) · *markets*
@@ -30,10 +30,13 @@
 - [G7 ‘stands ready’ to release emergency oil reserves](bc3179f5-5591-489e-8ff3-179c4d1242b1.md) · *markets*
 - [Investors reverse bets on central bank rate cuts as oil crisis deepens](4e9160b1-62ae-41f8-b73e-7727ad018032.md) · *markets*
 - [Darktrace names third chief in 18 months amid US expansion drive](9689526b-42a9-48ca-990a-0d8152c952fa.md) · *technology*
+- [Anthropic sues Pentagon claiming supply chain risk label could cost billions in revenue](af404e0a-7abc-49bc-9584-cd4690152f86.md) · *technology*
 - [Trump sons back launch of new military drone company](ab78c37c-8791-474e-b057-bf8f33d21118.md) · *technology*
 - [Crude oil price shock inflicts pain on motorists around world](cb65e2c4-f6eb-4316-8dad-b8774a9955c5.md) · *markets*
 - [Middle East crisis ‘likely’ to push UK inflation up, Rachel Reeves tells MPs](ac1d15a1-f312-40b5-abd0-0a6fb12ad031.md) · *markets*
 - [The déjà vu of Europe’s energy shock](254bd858-de9c-4e86-942d-0467fce5142c.md) · *markets*
+- [SoftBank’s bet on OpenAI is starting to weigh](d7dc7ba4-66d3-4e31-83cb-44efdd00c67c.md) · *lex*
+- [Japan’s playbook on raw materials security is worth taking global](80299fdf-e575-484b-87c1-a7a93be1e3fc.md) · *markets*
 - [Odey executive ‘felt physically threatened’ by former financier, court told](4b617195-a6c8-43e8-bbd4-4014df6239b7.md) · *markets*
 - [Goldman pitches hedge funds on strategies to bet against corporate loans](52c4f129-891f-4afe-9cf4-3934630a50ad.md) · *markets*
 - [Trump family-linked financial group probed by congressional committee over Chinese stock scams](49f541f8-c73d-4268-9621-f8604f1a8141.md) · *markets*

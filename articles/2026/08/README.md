@@ -1,6 +1,6 @@
 # August 2026
 
-731 articles · [2026](../README.md) · [manifest.jsonl](manifest.jsonl)
+736 articles · [2026](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -22,7 +22,7 @@
 | [2026-08-16](16/) | 8 |
 | [2026-08-15](15/) | 8 |
 | [2026-08-14](14/) | 29 |
-| [2026-08-13](13/) | 32 |
+| [2026-08-13](13/) | 33 |
 | [2026-08-12](12/) | 31 |
 | [2026-08-11](11/) | 22 |
 | [2026-08-10](10/) | 26 |
@@ -30,12 +30,12 @@
 | [2026-08-08](08/) | 8 |
 | [2026-08-07](07/) | 30 |
 | [2026-08-06](06/) | 36 |
-| [2026-08-05](05/) | 30 |
-| [2026-08-04](04/) | 30 |
+| [2026-08-05](05/) | 33 |
+| [2026-08-04](04/) | 31 |
 | [2026-08-03](03/) | 24 |
 | [2026-08-02](02/) | 10 |
 | [2026-08-01](01/) | 10 |
 
-**By section** (an article can be in several): markets 356 · technology 193 · alphaville 82 · lex 47 · unhedged 25 · ft-view 20 · gillian-tett 6 · martin-wolf 1 · equities 1
+**By section** (an article can be in several): markets 357 · technology 194 · alphaville 82 · lex 49 · unhedged 25 · ft-view 21 · gillian-tett 6 · martin-wolf 1 · equities 1
 
-**By source**: listing 731
+**By source**: listing 736

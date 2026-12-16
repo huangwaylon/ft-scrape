@@ -1,8 +1,9 @@
 # 2026-01-20
 
-16 articles · [January 2026](../README.md)
+19 articles · [January 2026](../README.md)
 
 - [TikTok owner ByteDance targets Alibaba with AI-led cloud drive](3732a646-da35-4437-bfde-7f9efc2725ff.md) · *technology*
+- [European defence newbies come to market at sky-high valuations](138e4015-5a8b-4802-8e45-3a76ba399bc5.md) · *equities*
 - [Greenland: Taco or Fafo?](2b63ca10-66fb-4d92-b75b-93ba48e11668.md) · *unhedged*
 - [FTAV’s further reading](b19275be-243f-4651-9353-a283e2aeb4d7.md) · *alphaville*
 - [Renault to team up with French defence group to make drones for Ukraine](6474a1a9-4a88-4f76-9685-f8ccb080d5d9.md) · *technology*
@@ -14,6 +15,8 @@
 - [Trump is erasing the global economic order](0a2fadfe-db3e-40c9-8711-4c4072ce3559.md) · *martin-wolf*
 - [Ukraine offers allies combat data to train AI](ab121d67-c823-40d4-808f-861f42145404.md) · *technology*
 - [Neither Musk nor WiFi would improve Ryanair](32abe3b5-4771-480a-9721-b1bc7a4ba347.md) · *lex*
+- [Dollar and US stocks fall as Donald Trump says ‘no going back’ on move for Greenland](6292304a-b4b3-4f04-89bb-f05861b40cb8.md) · *equities*
+- [UK government plunges into deep waters with Kraken investment](aa2f6750-6854-44e6-adbf-a31cb80ba7f1.md) · *lex*
 - [Takaichi’s electoral roll of the dice](34f882cc-0f3c-4844-9723-f674a754e2bf.md) · *ft-view*
 - [Paramount needs a cash spoiler to clinch Warner Bros](dbcb3b85-b891-4e9f-8e36-9628f000125c.md) · *lex*
 - [Netflix highlights industry competition as it seeks Warner Bros deal approval](def024d2-1e44-4912-b79f-891b3eefa440.md) · *technology*

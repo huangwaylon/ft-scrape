@@ -1,6 +1,6 @@
 # 2026-07-02
 
-40 articles · [July 2026](../README.md)
+42 articles · [July 2026](../README.md)
 
 - [‘China’s Instagram’ targets male users as RedNote readies for IPO](bed4b1c8-6345-4a89-b356-4479783a9157.md) · *markets*
 - [Sony is first console giant to stop making physical games](c1a7b7de-2d82-469b-80d5-0f9ef0e95420.md) · *technology*
@@ -12,6 +12,7 @@
 - [Battery start-ups see ‘crazy’ demand to smooth power surges in data centres](55c10ef1-1589-47b2-9fa8-a2a04f5cf316.md) · *technology*
 - [How to lift Europe out of high-tech mediocrity](07e842e2-3f37-4539-b69a-a3d778e83e0c.md) · *lex*
 - [EU weighs weaker data centre climate rules in win for Big Tech](21358a9a-b93b-443c-8a68-6fed89c8b3a6.md) · *technology*
+- [Bending Spoons takes private equity public](9134dd39-7dcb-4903-9adb-50ae137c633a.md) · *markets*
 - [Bank of England to push ahead with plan to limit hedge fund leverage](ea2f743d-c98e-4ae8-882a-a49bce5fae08.md) · *markets*
 - [Andy Burnham’s team looks to revamp UK’s AI strategy](5f2fce3c-7ae7-48e6-9d95-5ad7f49328df.md) · *technology*
 - [OpenAI proposes handing Trump administration 5% stake](7c803eab-8e80-4431-9a87-e943bf00e00b.md) · *technology*
@@ -36,6 +37,7 @@
 - [FCA criticises investment firms for unintelligible disclosure documents](18ead4af-5dfc-4a49-83e0-2e69ee28023b.md) · *markets*
 - [Spotify deletes streams of chart-topping song after suspicious Kalshi bets](2e10851c-9f47-410d-b46e-2a617118b05a.md) · *technology*
 - [Apollo struggles to sell Hispanic grocer after US immigration raids hit sales](556a939d-b080-4fc4-a799-2807c465ea29.md) · *markets*
+- [The chip rally is tightening tech’s grip on Wall Street](3b44b33f-40da-43e4-98a7-10658e82a781.md) · *technology*
 - [The faltering engine of Germany’s auto industry](f97cb278-be62-41b0-9d14-c8acb2d77f5f.md) · *ft-view*
 - [Sandwich chain Jersey Mike’s files for IPO as Blackstone eyes windfall](e6a97eaf-b19f-4016-827b-ae069f0ce08a.md) · *markets*
 - [Healthcare group owned by Ardian has its bank accounts seized](6673250d-3bef-4429-b092-418ab01ccb1f.md) · *markets*

@@ -1,10 +1,12 @@
 # 2026-03-02
 
-27 articles · [March 2026](../README.md)
+29 articles · [March 2026](../README.md)
 
 - [Africa should not pick sides in minerals race, says Zambia](c41f101a-fdfa-4cb4-ab58-a9d82e146a7b.md) · *markets*
 - [Blacklisting Russian paramilitaries will not work on its own](58f862ae-b4a9-4d92-ad9b-835d9e79424d.md) · *markets*
+- [Sony battles £2bn lawsuit claiming UK PlayStation users are overcharged for games](264e27d9-04bc-4e99-b66b-f3838835d7c3.md) · *technology*
 - [Retail investors shun private credit funds after Blue Owl gating](ea11d307-73af-4403-840d-b47dffce9cd0.md) · *markets*
+- [The great British electricity puzzle](86fdb9e4-3db4-4e4f-8e47-580a1fad231d.md) · *martin-wolf*
 - [FTAV’s further reading](41c23153-b74c-4f0a-a0a0-0c00196f8a54.md) · *alphaville*
 - [The war and markets](460a7be0-e391-46f4-9182-a2cabc7d2e93.md) · *unhedged*
 - [Gas prices soar as Iranian attacks force shutdown of Qatari production](dac7a77d-e0f4-4f52-a3d4-55b145e67347.md) · *markets*

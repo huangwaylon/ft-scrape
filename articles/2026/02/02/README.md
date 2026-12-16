@@ -1,8 +1,9 @@
 # 2026-02-02
 
-11 articles · [February 2026](../README.md)
+12 articles · [February 2026](../README.md)
 
 - [Gold and silver deepen historic slump](e830a2cd-604f-4207-8ab8-fefafc6b5d70.md) · *markets*
+- [The dilemmas for the UK created by a rupturing world](a8705e20-1c99-47a3-b86c-4346db79a8a3.md) · *martin-wolf*
 - [Europe’s oil majors prepare to cut billions in shareholder payouts](b4f22a34-8ad1-4062-b395-aa71cd7be130.md) · *equities*
 - [The ‘deep-fried’ stocks that spurred a market meltdown](e96efe7b-5fd4-4a66-a898-b529b23e2642.md) · *equities*
 - [An oral history of the Fed’s Covid-19 crisis](cb9a5177-3933-4fe8-9fa0-dbcb6f1fa274.md) · *alphaville*

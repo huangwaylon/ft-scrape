@@ -1,6 +1,6 @@
 # 2025-11-28
 
-14 articles · [November 2025](../README.md)
+15 articles · [November 2025](../README.md)
 
 - [The Clock of the Long Now is a 10,000-year-long timepiece backed by Jeff Bezos](22c024b6-1963-45d6-90bc-e19192d0faaa.md) · *technology*
 - [Why I couldn’t help torching my equity funds](81fde5a1-5ece-4b1e-9819-08c780f537b8.md) · *equities*
@@ -15,4 +15,5 @@
 - [Krugman vs Wolf, vibecessions and the US economy’s ‘weird shadows’](4cf8be28-b06e-495f-940e-c40ff5b88c08.md) · *alphaville*
 - [Where will DMGT find £500mn to pay for the Telegraph?](d32aee7a-f64a-4f9a-8614-6ba538a0b028.md) · *alphaville*
 - [FTAV’s Friday chart quiz](453eb4d4-8330-47b3-ab77-3fab7e7ef765.md) · *alphaville*
+- [Trial by jury is a right that needs protecting](786f8412-641e-4029-aafe-5d74f6744980.md) · *ft-view*
 - [Stockpickers: Halma, easyJet, Renew Holdings](ae717ea5-3e15-4ad3-ae7f-059ef996cbb7.md) · *technology*

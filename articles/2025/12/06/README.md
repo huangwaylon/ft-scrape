@@ -1,7 +1,8 @@
 # 2025-12-06
 
-7 articles · [December 2025](../README.md)
+8 articles · [December 2025](../README.md)
 
+- [Netflix leans on $59bn bank loan to fund Warner Bros takeover](f82583ba-03ec-4cca-9560-a7a2e1d55574.md) · *technology*
 - [Can Wayve make London a self-driving city?](67c3cbad-330d-4dfa-8483-2b96c5b36430.md) · *technology*
 - [I’ve been caught out by a Ring doorbell — have you?](34377e07-8032-4037-8c26-e357b0dfe082.md) · *technology*
 - [Mega is trumping Maga in stocks](6a0859c0-91e1-4c3d-bd38-741a34ffe8da.md) · *equities*

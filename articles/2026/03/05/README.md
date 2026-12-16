@@ -1,7 +1,8 @@
 # 2026-03-05
 
-50 articles · [March 2026](../README.md)
+51 articles · [March 2026](../README.md)
 
+- [Can Nvidia’s margins last?](ae8dc056-1613-414b-ba75-c34aba0056f2.md) · *technology*
 - [South Korea’s astounding market ride](7529506e-a47e-40a0-b158-355f9845da49.md) · *markets*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](923c67e7-99d0-4044-9228-8ae381369822.md) · *markets*
 - [OpenAI pushes to add surveillance safeguards following Pentagon deal](f8592f27-a1be-4299-8c76-6e1947d5beb6.md) · *technology*

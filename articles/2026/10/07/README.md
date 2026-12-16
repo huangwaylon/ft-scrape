@@ -1,6 +1,6 @@
 # 2026-10-07
 
-36 articles · [October 2026](../README.md)
+37 articles · [October 2026](../README.md)
 
 - [How the US financed World War I using Charlie Chaplin and Girl Scouts](8257827b-e6e5-4e07-9592-9047c894bd09.md) · *markets*
 - [Aramco weighs its options for Saudi Arabia’s growing gas surplus](7d14f690-e980-4dd2-87ad-1d28658beb00.md) · *markets*
@@ -9,6 +9,7 @@
 - [Russian hostile activity costs UK up to £2.5bn a year, report warns](bd20289f-2d51-4b3d-9eb9-68945f9ae309.md) · *technology*
 - [Brussels looks to capture Big Tech through tax on large corporations](ad06ed89-f600-4694-8c95-7d53b6d3315b.md) · *technology*
 - [How AI tempts the lazy mind](f5d01c83-6133-4a01-a9c7-f8a2067b7c32.md) · *technology*
+- [Blue Owl to launch ‘big push’ into insurance](47c82e53-aa63-4b0d-95fd-ecc04d81e6ab.md) · *markets*
 - [Bank mergers arrive in Europe with a whimper rather than a bang](8178bed1-ef14-4ebc-b291-921cef8866e7.md) · *lex*
 - [AI boom puts US earnings on course for third quarter of 25% growth](7c38e8e3-8035-4036-8bc0-5fba2fbf77cb.md) · *equities*
 - [If supermarket M&A is back, Sainsbury’s is in a sweet spot](86bcbc9c-bc46-47fe-871c-20e6369231b9.md) · *lex*

@@ -1,6 +1,6 @@
 # 2026-04-30
 
-36 articles · [April 2026](../README.md)
+37 articles · [April 2026](../README.md)
 
 - [Starwood real estate fund halts redemptions as bet on lower interest rates bites](19cf1211-f2b7-48bc-ae8b-8c36c8d3da40.md) · *markets*
 - [Google outpaces rivals as Big Tech’s AI spending plans rise to $725bn](2138e81c-4d86-46f4-8ca0-287f8b737cdf.md) · *equities*
@@ -35,6 +35,7 @@
 - [US stocks hit record highs in Wall Street’s best month since 2020](63133c10-dac7-41f0-8c9f-831fc5f9ebf6.md) · *markets*
 - [Jay Powell’s defiant curtain call](184f1dce-7ee5-4796-ae82-e18250737815.md) · *ft-view*
 - [First Brands’ creditor sues BDO over car parts maker’s collapse](87c0873a-cf48-4801-98f0-24cb8b53013a.md) · *markets*
+- [Trump’s sons to take stake in Kazakh miner that won $1.6bn US backing](d99f6f75-931a-42e5-9111-0dc0acc4368c.md) · *markets*
 - [Israel rushed laser system to UAE to fend off Iran’s missiles](6247449b-5a73-47a8-8cd4-c8ef295e6776.md) · *technology*
 - [Apple credits ‘most popular’ ever iPhone for booming sales](9215954c-47d0-4a59-8ffe-bf49f8ef9a97.md) · *technology*
 - [South East Water’s management should be sacked, MPs say](a6229f38-9a32-4d74-9dcb-49121d2c6aba.md) · *markets*

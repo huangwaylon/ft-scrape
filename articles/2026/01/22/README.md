@@ -1,6 +1,6 @@
 # 2026-01-22
 
-16 articles · [January 2026](../README.md)
+17 articles · [January 2026](../README.md)
 
 - [South Korean leader celebrates ‘Kospi 5,000’ moment as stock market soars](238f5fd4-e8f6-4eb0-9e3d-78066d6ccbe8.md) · *equities*
 - [Mukesh Ambani’s Jio listing set to headline record year for Indian IPOs](1fceb9aa-8f32-4095-a115-aa490898b0e2.md) · *equities*
@@ -11,6 +11,7 @@
 - [The case for higher inflation in 2026](685ea881-657b-4741-a12c-5f027bb44d02.md) · *unhedged*
 - [FTAV’s further reading](b9fc40d7-151a-4bf1-81f7-cc6c32a7ba2f.md) · *alphaville*
 - [Surprise, surprise and supply chain shifts](ee710a36-00c4-4635-9c14-5d438e4e2281.md) · *technology*
+- [Thoma Bravo doles out hard truths about software pay](2dd141c5-570e-40ee-a29f-e54b8449c2f7.md) · *lex*
 - [No FT, No Index (part 2)](fc504668-caef-473e-a0b0-c21b45a03b44.md) · *alphaville*
 - [Vanguard cuts UK exposure across £52bn fund range](7d52615d-8abc-42a9-9dcc-111b10c15319.md) · *equities*
 - [The AI Shift: What millions of job ads reveal about AI displacement](7fbc1871-2b84-4973-813b-b48a1c097a69.md) · *technology*

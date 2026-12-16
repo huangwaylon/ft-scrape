@@ -1,11 +1,14 @@
 # 2026-04-13
 
-29 articles · [April 2026](../README.md)
+33 articles · [April 2026](../README.md)
 
 - [Breaking cover: the future of the business book](4651ae29-51b2-416c-89bd-3427617b131a.md) · *technology*
 - [The less technically literate might be a touch concerned that your AI escaped](75efd2ab-9576-42e7-a3f8-2fea6ba5958b.md) · *technology*
+- [Meta builds AI version of Mark Zuckerberg to interact with staff](02107c23-6c7a-4c19-b8e2-b45f4bb9ce5f.md) · *technology*
+- [UK state-backed fund Nest invests £450mn in US private credit](bfe772e3-1a6f-426c-af9a-53432e5d5d85.md) · *markets*
 - [Bets against US stocks will have ‘wind at their backs’, says Carson Block](83b4d584-686b-4228-a59e-79f15c7510b7.md) · *equities*
 - [Who lost the UK bond market?](4b258818-4935-4507-b554-bccc5fd05b66.md) · *markets*
+- [We are stuck in a currency doom loop](5cf684f1-d198-40aa-8d4c-2e2bbb5873f0.md) · *markets*
 - [The risks of Donald Trump’s Strait of Hormuz blockade plan](54003e09-03dd-4a45-90d3-98354f8aadfb.md) · *markets*
 - [Bill Ackman plays to the market](1bc0c71c-6e1d-418d-8cde-bc8412419c40.md) · *equities*
 - [Private credit has calmed the credit cycle](616b55d5-219b-49bf-906b-3d8e479f8d13.md) · *alphaville*
@@ -13,6 +16,7 @@
 - [FTAV’s further reading](38c697a2-9c2c-425a-a195-f9ef158caffd.md) · *alphaville*
 - [New EU competition official to hold line on Big Tech despite Trump pressure](5781c054-9190-4ed0-8f91-3af94a6c313e.md) · *technology*
 - [Why time is on Iran’s side](2f1cbc7d-eeab-40e4-b940-61bf8b1e7959.md) · *markets*
+- [The AI build-out is powering global goods trade](ad169119-4a62-437b-b6ec-70819b1e8b4f.md) · *technology*
 - [Battery giant CATL is no longer just a play on electric vehicles](561260cd-bea0-421c-bbce-babed3d4cf7b.md) · *lex*
 - [Bank of England wins US approval for new way to rescue failed lenders](4a07d101-38f6-4ae3-8bcd-011b0b7370a1.md) · *markets*
 - [And the FTAV charts quiz winner is…](c259a034-5905-4983-b12d-a6a1a1c892c7.md) · *alphaville*

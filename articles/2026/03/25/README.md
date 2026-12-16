@@ -1,6 +1,6 @@
 # 2026-03-25
 
-37 articles · [March 2026](../README.md)
+45 articles · [March 2026](../README.md)
 
 - [Pentagon appears to be ‘punishing’ Anthropic in violation of free speech, judge says](68f6a495-72a5-4dad-9696-8f7a893e3569.md) · *technology*
 - [Canada and Norway move to capitalise on Iran war oil price surge](982bc5d7-e539-45ce-8e28-52b604790d83.md) · *markets*
@@ -25,17 +25,25 @@
 - [African economies brace for fuel shortages as Iran conflict hits energy](25959ede-3d9b-4d3e-8218-b878cc2f9a32.md) · *markets*
 - [Hedge fund Caxton extends losses to $1.3bn as Iran war rocks markets](21191b60-c5fc-4c49-be1f-87c0beafb016.md) · *markets*
 - [This is nuts, when’s the crash — AI cow collar edition](a299f667-8448-45e7-a040-17091f9139b7.md) · *alphaville*
+- [Russia reaps fertiliser windfall from Iran war](615309d5-5aa1-42a7-bb34-09d7f29c7d79.md) · *markets*
+- [The ever-changing tune of BlackRock’s Larry Fink](d8f32e06-2618-4c9a-96f5-ce9d3f60ba52.md) · *markets*
 - [Apple rolls out UK age checks for iPhone users](c36dc645-8cd4-4e69-a9ce-3a0ac4071264.md) · *technology*
+- [Accountancy regulator eases supervision of UK audit firms](fff404a2-cc61-4189-8210-d712ec53cccc.md) · *markets*
 - [PDD’s magic money machine keeps turning](5a75ee7c-101f-468e-bd2b-d2bf35caf71f.md) · *alphaville*
 - [Crispin Odey says he was ‘the victim’ and denies trying to silence woman he groped](8997e030-bc94-4a69-a38a-c93c5f75f07e.md) · *markets*
 - [Donald Trump taps Silicon Valley billionaires for policy advice](339d236b-0a60-4250-a4b5-25e2de51cee9.md) · *technology*
 - [KKR and GIP among bidders for Patrick Drahi’s multibillion French fibre network](b8424c5e-74e8-405b-97d3-387c34af5641.md) · *markets*
+- [ECB warns Hungary’s seizure of Ukraine cash risks euro credibility](71982da9-c7b3-472c-9260-8402648bfa4b.md) · *markets*
 - [Markets were not made for Trump’s never-ending ping-pong](ccdbf058-c395-416a-9e69-212cd52463d3.md) · *markets*
+- [Germany’s Uniper warns EU methane rules will hit Europe’s energy supplies](b8de67ac-b245-4a01-8211-af56d4f3a21a.md) · *markets*
+- [How the pandemic changed work](58db8cdd-dbf5-436d-be03-ecb487548e55.md) · *technology*
 - [UK carbon dioxide plant to reopen over fears of shortages linked to Iran war](802d0319-21ea-4793-a0f3-5fcc0b5cd5c8.md) · *markets*
+- [Meta and Google liable for social media harm to children’s mental health in landmark US case](d3d80bd4-d2b1-4522-9752-4071df5b4c0a.md) · *technology*
 - [Tokenised stocks are coming, and ideally nobody will notice](8dcec0bf-69d5-4847-bf3f-65a58e5ab725.md) · *markets*
 - [Elliott offers Synopsys a masterclass in throwing its weight around](d85e6147-2373-4bea-8e3b-3169e1a15213.md) · *lex*
 - [Senegal defends use of derivatives in €650mn of undisclosed borrowing](dafe4ced-857e-4045-b0ca-fa941f49affe.md) · *markets*
 - [The other Strait of Hormuz shock](de9ada11-81be-4d31-825b-54d72bdef03b.md) · *markets*
+- [Russia sending drones to Iran, western intelligence says](d5d7291b-8a53-42cd-b10a-4e02fbcf9047.md) · *technology*
 - [Republicans back Iran war even as voters feel ‘Biden-level’ petrol price pain](44d96671-06bf-4279-beb5-c2796fa3e383.md) · *markets*
 - [SpaceX boosts IPO ambition with plans to raise $75bn](37a14f36-77f6-413e-a4d5-b05cefbddfb1.md) · *markets*
 - [Middle East war day 27 as it happened: Trump extends Iran talks deadline after oil price jump; US stocks hit 6-month low](1d92ecc5-f810-41f3-9dc1-465acbdd9a5b.md) · *markets*

@@ -1,6 +1,6 @@
 # 2025-10-17
 
-21 articles · [October 2025](../README.md)
+25 articles · [October 2025](../README.md)
 
 - [Google’s data centre push in India exposes gaps in AI safeguards](d69a16b5-8088-411f-bfe2-d26e990108c5.md) · *technology*
 - [Silverines cash in on a dysfunctional market](129eac2f-bb5f-400f-bd3a-b0a8e2a148ad.md) · *lex*
@@ -22,4 +22,8 @@
 - [The kaleidoscopic global economy: resilient, lucky and fragile](50dc5f55-4391-4530-8a02-023288b4d3ae.md) · *ft-view*
 - [A CoComedy of Errors](0093ecbe-8fd5-4e2d-bc82-9d5581df0740.md) · *alphaville*
 - [16 sustainable ways to upgrade your tech](bd6e09d0-bc57-4680-a2c6-1a11667194be.md) · *technology*
+- [Smiths shows conglomerates aren’t all bad](5a556c96-21bd-4239-b391-0541fb707ef5.md) · *lex*
+- [Ex-Builder.ai CFO subpoenaed as US authorities probe its collapse](177dd03a-bffe-4248-9c75-db2f54dd35a4.md) · *technology*
 - [Fraud fears give financiers an unexpected stress test](2846f1be-50d6-447c-b241-9a8fe9e12ea1.md) · *lex*
+- [Proxy adviser ISS says Tesla investors should oppose $1tn Elon Musk pay deal](3f63106a-5dc0-4413-8eac-41ca29f214e1.md) · *technology*
+- [Salesforce boss Marc Benioff walks back Trump praise after widespread backlash](b5984f0b-e809-4f01-bca2-79a4027bd1c7.md) · *technology*

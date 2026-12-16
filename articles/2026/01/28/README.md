@@ -1,6 +1,6 @@
 # 2026-01-28
 
-31 articles · [January 2026](../README.md)
+32 articles · [January 2026](../README.md)
 
 - [AI will not lead to mass layoffs, says head of India’s largest IT services company](bb33580f-143e-47a3-9a9e-34fe2045dba6.md) · *technology*
 - [Indonesian shares plunge after MSCI warns on market’s investability](baf0b704-dd86-42e1-a6c3-d6bbba94fc3c.md) · *equities*
@@ -19,6 +19,7 @@
 - [SOFAZ so good](bf549476-f313-48db-b592-73f81693b742.md) · *alphaville*
 - [Uber invests $500mn in Canada’s Waabi to accelerate robotaxi push](de1c4b96-3015-4f32-8e44-fb475a7deb87.md) · *technology*
 - [CMA targets Google AI overviews in move to loosen search dominance](5b6881e5-81a6-4497-928e-58b3706bb2eb.md) · *technology*
+- [What’s the cost to Mark Carney of defying The Donald?](78c55823-4c1d-43f6-b1ac-6ce72c0c0e27.md) · *lex*
 - [Termites are slowly feasting away at the foundations of the dollar’s dominance](093332b0-1502-4668-b4e1-32b7e30cb172.md) · *alphaville*
 - [S&P 500 tops 7,000 for first time](321eb05e-47a5-454c-8c46-fa22b4296957.md) · *equities*
 - [Protecting children from social media is not moral panic](a240caf9-f45e-48a2-8d26-dfda1dd171dc.md) · *technology*

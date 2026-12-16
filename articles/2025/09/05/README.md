@@ -1,7 +1,9 @@
 # 2025-09-05
 
-5 articles · [September 2025](../README.md)
+7 articles · [September 2025](../README.md)
 
+- [London needs more than one new exchange](f244ddb4-d05d-415e-b2a5-4f760612e230.md) · *lex*
+- [When does it pay to hedge FX?](3967248e-8638-4876-bc4e-8d11b6f918bd.md) · *alphaville*
 - [AI boom, AI bust?](c81df3e5-7d0e-4089-adc0-b3edc5f90eab.md) · *unhedged*
 - [US’s largest active ETF issuer brings funds to Europe](9523ebbc-bc37-4175-87bc-13590de8bd3d.md) · *equities*
 - [FTAV’s further reading](adf75412-73b7-42a6-81c3-5f427c78ef04.md) · *alphaville*

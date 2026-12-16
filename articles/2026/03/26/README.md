@@ -1,12 +1,16 @@
 # 2026-03-26
 
-43 articles · [March 2026](../README.md)
+49 articles · [March 2026](../README.md)
 
 - [The rise of China’s hottest new commodity: AI tokens](2567877b-9acc-4cf3-a9e5-5f46c1abd13e.md) · *technology*
 - [Hong Kong weighs ‘big bang’ tax cuts for asset managers](b018d802-a7d1-4853-9acd-d3007a61cf72.md) · *markets*
+- [Self-driving will not make Nissan a commodity, says CEO](4b584311-8bcc-4e75-96ec-477310aa382c.md) · *technology*
 - [Investors try to stay ahead of Trump’s Iran moves](c3b972a5-ccd2-4424-9727-7b146c09cf33.md) · *markets*
 - [IT and software groups dominate the FT1000 ranking](62520b83-f507-4896-b67e-211bdba50a6a.md) · *technology*
+- [Venture capital: a crucial backer of fast-growing businesses](a6884ea1-eb46-4593-b507-30fbd70b8c98.md) · *technology*
+- [FT1000: Europe’s Fastest-Growing Companies 2026 ranking](44186dcd-1e58-43eb-ae0a-c841e9d0ebde.md) · *technology*
 - [Financial services helps London retain title of top hub](80dac606-8123-4e33-8600-c3f15385a86a.md) · *markets*
+- [France leads the pack in the fastest-growing companies ranking](278bb3db-c660-4494-b8d7-dc4359c52712.md) · *technology*
 - [How to survive an energy crunch](7cd2d15b-89d3-4baa-b56a-eb80f3546e6a.md) · *markets*
 - [Stagflation is back](fe6d2cd9-0e4d-4b84-a882-869a673fcd32.md) · *markets*
 - [Iraq’s economy teeters as oil sales collapse](5b1270c9-85ae-4d41-a28b-9f09ceb0af0d.md) · *markets*
@@ -24,6 +28,7 @@
 - [It turns out that legalising gambling is bad](a8fbf1ac-7fc7-4015-b2ad-929df645e79b.md) · *alphaville*
 - [Central bank governance reform for the lols](bae51752-cea1-4d23-b000-4b9b9e5580a2.md) · *alphaville*
 - [Fertiliser price surge due to Iran war coincides with US planting season](d64b579c-eb86-43eb-a541-3b40c01613e7.md) · *markets*
+- [Brussels targets big porn platforms over child safety concerns](f1250594-80e3-46cd-9969-676ce7bd1aa8.md) · *technology*
 - [Private credit rating agency hits back at ‘incendiary allegation’ by SEC](496c4218-aa1d-4d9e-b83b-2ce6581395e8.md) · *markets*
 - [Could New York’s climate rethink spread to other blue states?](9fb06092-8733-4394-b32b-22b99ea77b88.md) · *markets*
 - [Barrick delays Pakistan mega mine as Iran conflict rattles region](3b175490-d91e-46c1-b7f8-56b23f176afb.md) · *markets*
@@ -33,6 +38,7 @@
 - [Should Sweden finally adopt the euro?](009cdd0f-1ed4-42f7-a661-813544e0a869.md) · *markets*
 - [Donald Trump’s policy swings are creating instability, energy chiefs say](2959129d-3823-4f08-8b28-f99b5b5bafc5.md) · *markets*
 - [UBS gates €400mn property fund for up to 3 years](67d6e6ab-724c-4e23-b806-51fed911b766.md) · *markets*
+- [Apple to source US-made parts from Japan’s TDK under reshoring push](712814d1-65e8-4c83-bf4d-8414e473ba32.md) · *technology*
 - [The relentless march of the omniscalers](0eaa8134-fafe-4405-98a3-540abcad6a3d.md) · *technology*
 - [Odey fired executives for telling him to ‘sit in dungeons’ to protect women](aa02ff6d-9690-4947-9d88-cc85c6293129.md) · *markets*
 - [OpenAI makes a ‘Code Red’ turn in strategy](f2b478a5-d7e0-48f6-bdb4-f9df90f4c7e0.md) · *technology*

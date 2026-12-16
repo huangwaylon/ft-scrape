@@ -1,8 +1,17 @@
 # 2025-04-09
 
-4 articles · [April 2025](../README.md)
+13 articles · [April 2025](../README.md)
 
 - [FTAV’s further reading](15e6fe3e-4b49-45f2-8f27-8e7461337c2b.md) · *alphaville*
 - [An emergency rate cut from the Fed?](e8b55c84-aadc-49fa-9746-8e9d23b5bef8.md) · *alphaville*
 - [Do Treasuries hedge stocks right now?](7b73b386-d517-4cab-9aa2-7bbf3cc3a7d6.md) · *unhedged*
+- [Has America discovered its ‘moron risk premium’?](e4c937a8-209c-449d-b7c0-82811e5c151b.md) · *alphaville*
+- [Goldman’s anatomy of a bear market](3c581d9e-efd4-433f-bc3e-b467895700c6.md) · *alphaville*
+- [Five books to boost your understanding of tariffs and trade wars](a5dda44b-a1ed-405c-9180-6af2ed4bd449.md) · *martin-wolf*
+- [Uh oh, 30-year gilts are being weird again](0ad5062c-d45c-471e-8efe-8356dd6ce3f0.md) · *alphaville*
+- [What is behind the Treasury sell-off?](d5986c38-6c60-4869-b28a-f1dfb0868c3e.md) · *gillian-tett*
 - [Grocers can provide shelter from tariff storm](be8c7e1a-f1fe-47d2-9187-f8c9a955ebf6.md) · *lex*
+- [How Britain misuses its fiscal watchdog](56e13ac8-55c1-460e-b920-4455e82061e6.md) · *ft-view*
+- [Global stocks soar as Donald Trump backs down from trade war](82e5a5c0-3e7b-419d-92f9-7b84475af2c9.md) · *equities*
+- [Markets calling off America’s Greatest Depression](51cd9673-d808-43de-a0e0-de8131912fe2.md) · *alphaville*
+- [An apology to the bond vigilantes](905ca7f1-837c-49c7-ac2b-daef1e1309b4.md) · *alphaville*

@@ -1,8 +1,9 @@
 # 2026-05-12
 
-38 articles · [May 2026](../README.md)
+42 articles · [May 2026](../README.md)
 
 - [India’s workers quit city life over impact of Iran war on gas prices](06830b71-0142-4da0-adb6-454be8b7fa7c.md) · *markets*
+- [Will investors embrace China’s humanoid robot champion?](721e3bed-285b-46d4-8151-8cf28cb5ef50.md) · *technology*
 - [Amazon staff use AI tool for unnecessary tasks to inflate usage scores](8ee0d3ef-9548-422d-8ff1-ebd48ad4b2ca.md) · *technology*
 - [The boss of Italy’s defence champion fell foul of politics — and the army](84d40adf-17ac-42d0-bf6e-2ed56f11c892.md) · *technology*
 - [HSBC convenes meeting of UK banks over climate risk](1719802c-4d7e-41d8-8d9a-64e9dcbacdc8.md) · *markets*
@@ -23,6 +24,7 @@
 - [Japanese snack maker goes black and white on Iran war supply crunch](3b40f017-16c7-4540-874a-58227071f636.md) · *markets*
 - [UK borrowing costs surge as Starmer leadership crisis rattles bond markets](4bd1dadd-3a1c-4adf-b255-0b03f7e8c36d.md) · *markets*
 - [Investment group EQT submits ‘final’ £10.6bn offer for Intertek](508bd294-0abb-4d26-8e94-6a87ea4da58b.md) · *markets*
+- [Chipmaker Cerebras joins OpenAI’s inner circle — for a price](3f77f8ad-16b8-4f97-ae55-0bd2e31122fa.md) · *lex*
 - [Ebay rejects $56bn GameStop bid as ‘neither credible nor attractive’](554f76a6-218d-4f88-bcad-9c52623ef533.md) · *technology*
 - [Pimco vs Apollo: public aggro over private prices](0ddb7022-ddf2-40bc-8fd3-9a9f11010202.md) · *alphaville*
 - [Why Americans dread AI](637f5664-44eb-4527-8369-9eec320cfdf0.md) · *technology*
@@ -35,8 +37,10 @@
 - [CME plans to launch futures market for AI computing power](3e6b81e3-954d-4ac1-936b-00ea865bc98d.md) · *markets*
 - [Donald Trump postpones beef tariff cuts over fears of hitting US cattle farmers](a2ccb28b-8f85-4d09-a241-2076ca8cd789.md) · *markets*
 - [Group linked to Trump sons asks US for extra $400mn for tungsten mine](80b47fe6-f752-4f5e-9507-fe0d14934e72.md) · *markets*
+- [The Iran war dilemma for central bankers](71a233c3-cfea-41e8-860e-69df8de96c1f.md) · *ft-view*
 - [Blue Owl retail fundraising evaporates amid private credit concerns](d04547c7-6315-4998-928d-2708670f4e01.md) · *markets*
 - [A reluctant Intertek risks testing investors’ patience](5fb83d49-c051-46f1-bb76-6431a9ff51fb.md) · *lex*
+- [Elon Musk made ‘hair-raising’ demands for control of OpenAI, Sam Altman testifies](e3341337-a598-49f3-9593-f2f326e048ae.md) · *technology*
 - [Can GameStop buy eBay?](050e68b0-cca3-4d07-9c66-fedd22fd4cdd.md) · *markets*
 - [China’s big tech groups miss out on AI stock market frenzy](cba72e03-e47d-4d59-b59b-7dc4259b1265.md) · *markets*
 - [Ad ban for lab gems is diamonds’ best friend](e23897ed-dad0-4e7f-9e58-a80b3038e355.md) · *markets*

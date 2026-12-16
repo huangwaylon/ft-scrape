@@ -1,6 +1,6 @@
 # 2026-03-06
 
-44 articles · [March 2026](../README.md)
+46 articles · [March 2026](../README.md)
 
 - [Middle East war day 7 as it happened: Trump says no deal with Iran except ‘unconditional surrender’, Oil prices notch historic weekly gains](95d840fe-9838-4b52-8f81-464fe7c52902.md) · *markets*
 - [India’s energy conundrum as Middle East war hits supply](be1cdbb0-003d-42ed-bc03-2b552cdf3a00.md) · *markets*
@@ -12,6 +12,7 @@
 - [Iran hits Amazon data centres in jolt to Gulf AI drive](09fa5c20-2c8f-4f41-9d91-c78476eaac20.md) · *technology*
 - [Lloyds strives to be ‘UK’s biggest fintech’ by selling more customer data](f32cd6ce-0c99-4180-a977-c2cb420159a3.md) · *markets*
 - [UBS fee-sharing deals with Carlyle and CVC spark conflict of interest fears](2a1805a1-45ce-4811-9575-1dced18a2305.md) · *markets*
+- [Why oil at $200 a barrel is no longer unthinkable](8d8c337f-e3a7-4fa5-8e9f-749a24fe3eb9.md) · *markets*
 - [The Iran war presents a ‘guns and butter’ nightmare for investors](6863cb17-a70a-43bd-b3b7-8cffb9aa24f8.md) · *markets*
 - [Why Trump won’t clean up his own mess](0a318f39-b85b-4da7-b22f-243dc97fca80.md) · *gillian-tett*
 - [UK to delay difficult decisions on AI copyright rules](e759a712-eddf-4bdd-b4d9-03446f8c6545.md) · *technology*
@@ -45,4 +46,5 @@
 - [Investors are not ready for a true shock](d1f70afe-61f9-4993-9413-00463a60fe61.md) · *markets*
 - [US agency to create $20bn reinsurance facility for Gulf shipping](d1d68d91-0d2c-4682-9204-01320a9320d4.md) · *markets*
 - [Is the nightmare scenario for global energy here?](5a74c0f8-1cf2-4a6b-9339-a098fcbeb100.md) · *markets*
+- [A turbulent week for financial markets](3b9d23b2-1049-4eb5-88c9-92bb72fe0aa1.md) · *markets*
 - [Oracle and OpenAI scrap deal to expand flagship Texas data centre](2fa83bbf-abf2-43f1-b2f0-84a1391150b9.md) · *technology*

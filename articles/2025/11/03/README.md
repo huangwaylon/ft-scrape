@@ -1,12 +1,13 @@
 # 2025-11-03
 
-15 articles · [November 2025](../README.md)
+16 articles · [November 2025](../README.md)
 
 - [Pearson chief: ‘The majority of kids are not supported sufficiently’](749312b3-5339-41d8-85b0-22a8b1fc7ab1.md) · *technology*
 - [Investors need to look beyond the ‘bragawatts’ in AI infrastructure boom](bf687d99-f373-4a41-8651-fca9dba83aa0.md) · *technology*
 - [FTAV’s further reading](0d8ecba5-ceb4-4804-9a73-84197cbeada3.md) · *alphaville*
 - [Lay-offs and AI](2402d659-9bcf-4036-9593-ec69fc9c45ba.md) · *unhedged*
 - [Don’t mess with the Fed](497d9021-c1f9-4d75-8df7-242aaee5a5f2.md) · *alphaville*
+- [Apple Watch data teamed with AI reveals heart damage](4766c95e-9a87-4ec8-9f18-1f54df0ba713.md) · *technology*
 - [London needs new listings, but Princes’ float just kicks the can](4141d8b3-5dbf-40c7-8860-14adc6c1ca81.md) · *alphaville*
 - [And the FTAV chart quiz winner is . . .](39987c60-6060-43ca-ba43-bceda5ae98e6.md) · *alphaville*
 - [Systematic credit is still small, but hot](5673b1d6-5500-4c83-9108-a4ecdc3470ed.md) · *alphaville*

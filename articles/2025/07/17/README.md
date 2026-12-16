@@ -1,7 +1,8 @@
 # 2025-07-17
 
-8 articles · [July 2025](../README.md)
+9 articles · [July 2025](../README.md)
 
+- [Down in one: how private equity swallowed the BrewDog Unicorn](5da2dc2e-8791-421a-bf60-0de83de6d961.md) · *alphaville*
 - [The bitcoin rally](cf2a71bf-aa20-4f33-a54a-9fa5b4edb9ea.md) · *unhedged*
 - [FTAV’s further reading](fa78c45b-7e1b-4fd3-8afc-aa7da0749955.md) · *alphaville*
 - [Broadband’s tiny barbarians gather at BT’s gate](d815fd46-44fe-4b92-bc24-9eb468718b59.md) · *lex*

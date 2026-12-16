@@ -1,6 +1,6 @@
 # 2026-06-23
 
-35 articles · [June 2026](../README.md)
+36 articles · [June 2026](../README.md)
 
 - [Apollo’s flagship private credit fund hit by 17% redemption requests](0fa4c280-2fa0-4be0-9fac-054cd49e87fa.md) · *markets*
 - [KPMG Australia’s chair and senior partners to depart in wake of audit scandal](83998a0d-5c6a-47cb-913d-6a76f0ca40bd.md) · *technology*
@@ -15,6 +15,7 @@
 - [Private equity bosses turn to carried interest loans as payouts stall](1fe784c5-f52c-48c0-a99e-4d1b83546c32.md) · *markets*
 - [Private equity-owned vet group IVC spends £34mn on UK competition probe](05a0ed7c-ec9f-4344-92cd-904611076f89.md) · *markets*
 - [OpenAI pitches ChatGPT ads to Cannes marketers ahead of IPO](9717a042-fd09-4d08-972d-29b68f7985a4.md) · *technology*
+- [Private equity’s new vibe check](cc095686-ae83-48c7-9eb3-7dfedd51b653.md) · *markets*
 - [Getty Images shows the inimitable value of an OpenAI photobomb](8bf60277-d0c0-4ed8-b9b0-5fd3ec640f6b.md) · *lex*
 - [Kevin Warsh is throwing the reaction-function baby out with the dot-plot bathwater](8d6ab8b6-e4ce-4103-9f99-6cb2cb63a3fe.md) · *alphaville*
 - [Higher rates and US stocks](7076c493-7cc7-48df-b5ca-fadd3dd90b6d.md) · *unhedged*

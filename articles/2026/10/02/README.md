@@ -1,7 +1,8 @@
 # 2026-10-02
 
-28 articles · [October 2026](../README.md)
+29 articles · [October 2026](../README.md)
 
+- [Foreign bid highlights Australia’s battle to forge a gold champion](d86adc71-a942-4512-87a0-ac7853880692.md) · *markets*
 - [Why Big Tech wants more economists](b3b198c3-f991-4428-b33f-88e3b84bf479.md) · *technology*
 - [EG Group delays IPO plans and draws takeover interest](d1c24326-5a0f-4bae-b034-f27c16156a86.md) · *markets*
 - [Emerging markets outperform developed markets as bond rout deepens](0f69e39e-b41f-4cfe-9c25-f0e1e05a1198.md) · *markets*

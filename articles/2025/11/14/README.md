@@ -1,8 +1,9 @@
 # 2025-11-14
 
-16 articles · [November 2025](../README.md)
+18 articles · [November 2025](../README.md)
 
 - [US stocks steady after global tech rout](fa9b11c5-187e-449c-b227-a75c56d1a152.md) · *equities*
+- [Football investors face gruelling second half](ddda91bd-403f-4942-86dc-f5ab52074293.md) · *lex*
 - [Why Trump’s team is betting on stablecoins](c8bb4f97-02c3-4b4e-8cf6-94587254b292.md) · *gillian-tett*
 - [That’s annoying — Japan is no longer cheap](7797b21e-de62-402a-a8fc-de6db94268fa.md) · *equities*
 - [Oracle hit hard in Wall Street’s tech sell-off over its huge AI bet](583e9391-bdd0-433e-91e0-b1b93038d51e.md) · *equities*
@@ -14,6 +15,7 @@
 - [Of Tether, Cantor, and Satoshi statue soft-power diplomacy . . .](57dd63c5-4633-4c10-ba76-aea3a82d26b3.md) · *alphaville*
 - [Michael Burry, the short seller who bet against AI](7fe1362b-d696-4334-86ef-607b80f1739f.md) · *equities*
 - [FTAV’s Friday charts quiz](27b8f476-17f0-4168-a32e-fcfaf96ada63.md) · *alphaville*
+- [White House memo claims Alibaba is helping Chinese military target US](30fb83a0-8cb9-4805-b5d2-19b5ef510043.md) · *technology*
 - [Labour has shredded its claim to competence](31286d89-6b3d-4b2e-8fdd-80ed4ab1283f.md) · *ft-view*
 - [Tether eyes €1bn funding deal with AI robotics start-up Neura](a96098ca-3893-4608-85fa-d84790e3c374.md) · *technology*
 - [Who’s funding Silicon Valley’s data-centre dream? It might be you.](30162671-4366-40af-9519-1a02c3f1e1f5.md) · *lex*

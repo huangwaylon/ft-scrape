@@ -1,6 +1,6 @@
 # 2026-05-13
 
-37 articles · [May 2026](../README.md)
+39 articles · [May 2026](../README.md)
 
 - [Will Chinese companies still move to Singapore after Manus crackdown?](8774ab60-e94e-4386-b8f9-e89caaa5d11f.md) · *technology*
 - [AI Labs: Google DeepMind plans its comeback](139a9794-5a23-435f-9564-9bea54ae9114.md) · *technology*
@@ -14,6 +14,7 @@
 - [Private credit isn’t the problem — concentration is](a3409d5d-4e75-4a3b-9f4d-6791c0118c2b.md) · *markets*
 - [Jeff Bezos’s Blue Origin weighs first external fundraising](3715879c-35ac-400d-9e01-7171fd76b86c.md) · *technology*
 - [Europe’s few AI plays soar as US tech frenzy goes global](adabe0fe-3418-4f06-8c08-98db21250a49.md) · *equities*
+- [Nintendo needs Super Mario once again](aab871cf-5dcd-4698-a4fe-8de3230c0fdb.md) · *technology*
 - [Who do gilt investors want to lead Britain?](3e1c5173-bdb0-456c-9d00-398ccf0d5a60.md) · *markets*
 - [MUFG seeks to offload risk tied to $2bn of private credit loans](580f7625-56a0-4858-91da-f7698bd7e672.md) · *markets*
 - [Why global imbalances matter](1bbd3463-1022-4c98-9840-df9b671a3d41.md) · *martin-wolf*
@@ -23,6 +24,7 @@
 - [FTAV’s further reading](1a560812-3372-43c7-9dd9-5c81ba0b1f44.md) · *alphaville*
 - [Disinflation disappears](2e3f38a8-4415-4349-845f-c67425178863.md) · *unhedged*
 - [Intertek set to agree £10.6bn takeover by private equity group EQT](eed61c87-d37d-4a05-8239-c814165688c1.md) · *markets*
+- [Defence tech start-up Anduril doubles valuation to over $60bn](000673dd-1832-438d-b5e7-b3ec17944b17.md) · *technology*
 - [IEA warns of further ‘price spikes’ as oil inventories plunge at record pace](c5ac196f-d141-4710-ab54-4c50216ab900.md) · *markets*
 - [BYD says ‘flash-charging’ will help its EVs take market share from petrol models](ce9a2318-287c-4c07-89ae-3d8582ed5501.md) · *technology*
 - [GameStop makes big bet that governance doesn’t matter](374419d6-78a2-4f0e-b030-484a87c02bea.md) · *lex*

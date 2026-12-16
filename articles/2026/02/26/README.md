@@ -1,11 +1,13 @@
 # 2026-02-26
 
-41 articles · [February 2026](../README.md)
+50 articles · [February 2026](../README.md)
 
 - [Iran to offer ‘commercial bonanza’ to US companies](27f02d44-a223-4934-8f2b-7cfd8772b181.md) · *markets*
 - [Japan is the ultimate Halo trade](30b29435-dacf-40d9-b5fc-4ca9ec598fe9.md) · *markets*
 - [Drone swarms and deal fever: consultants cash in on Europe’s defence pivot](2dedb65f-fecc-4a86-9b38-0cf604b5dbd0.md) · *technology*
+- [AI consultancy start-ups cut ‘red tape’ to speed up tasks](df068853-4bb9-4c5d-8aeb-f3d4b04157d1.md) · *technology*
 - [Consultancies prioritise the human touch](a7efddbd-05b5-4c2a-bd52-083f19fc6dd8.md) · *technology*
+- [Consultancies give police a hand to tackle new forms of crimes](3602d559-1b10-4ae6-8f37-0159d1ddeebb.md) · *technology*
 - [The Silicon Valley billionaires spending big to write America’s AI rules](c1823595-d0f6-49a4-8a10-3d91c92da8f6.md) · *technology*
 - [US should not be the default IPO choice](b5f81c59-3c2c-4fff-9e17-4bc4c4e5558f.md) · *markets*
 - [Volkswagen in robotaxi push to challenge Waymo and Tesla in self-driving race](8ee5c17c-1eb2-41d6-9a7f-288ea9e66a45.md) · *technology*
@@ -13,6 +15,7 @@
 - [Italy pitches a nifty idea to cut power prices](d4a61122-cb00-41fe-844f-a68f3a872cc5.md) · *lex*
 - [How Blue Owl’s battles sparked a chill for private credit](f2deb825-86d3-4b5d-805b-aee77e0b8384.md) · *markets*
 - [Tech groups turn to more chip-backed loans to fund AI arms race](3ea1c95d-468e-4cc6-a221-492243e48a5b.md) · *markets*
+- [PayPal’s plunge makes it a tempting takeover target](a0f9fc64-df7d-4667-b29a-3d6ea25964f6.md) · *lex*
 - [Black and Blue Owl](4f57094c-6255-431b-a711-8112e49725bb.md) · *markets*
 - [UK’s first commercial lithium plant opens in boost to domestic metals mining](0df5dee8-6d4b-41e1-b2a0-929e1023c5f8.md) · *markets*
 - [FTAV’s further reading](40d73f06-67e3-4b8f-88a0-c8c24f1b7abb.md) · *alphaville*
@@ -22,6 +25,8 @@
 - [China’s latest chip push and AI fever in India](4a0d4199-735f-420c-a466-c2674817c786.md) · *technology*
 - [Rolls-Royce boss defends state aid bid for new engine despite share buyback](4b1a2538-f86a-4509-8cad-ee1a82856de2.md) · *equities*
 - [Jupiter posts first annual net inflow since 2017](e09d37d9-2f99-410f-a0e7-f25699642d20.md) · *markets*
+- [A new Fed-Treasury accord is already under way](6589d251-efa7-41d8-8c06-cb958c77b95c.md) · *markets*
+- [Ocado plans to cut 1,000 jobs and restructure technology unit](794fd9ce-d657-4ad1-abc8-6a50a221887f.md) · *technology*
 - [UK media groups unite to tackle AI ‘scraping’ of journalism](2622f8d7-9564-434c-bae6-a0c4c254be49.md) · *technology*
 - [Can drones be stockpiled? Europe wrestles with weapons dilemma](b5ee2129-8f6f-493b-aa33-c593f3c5bb6a.md) · *technology*
 - [What is AI ‘distillation’?](4ee94860-d8e6-4f99-b59b-899e89ede5d5.md) · *technology*
@@ -34,12 +39,16 @@
 - [The challenge of pricing AI’s impact](599fb2c0-67fa-4d43-9efb-0da3c63dc660.md) · *markets*
 - [Tech stocks dip as Nvidia results fail to quell AI spending fears](62e713ad-ffdc-4898-8492-481815d1aff0.md) · *markets*
 - [AI and the crisis of confidence in the British state](fb52e81c-237f-43d0-a07d-3bd5580ca518.md) · *technology*
+- [Trafigura award climbs to $700mn after court victory against Prateek Gupta](1aaa5069-e5a8-4a57-b3b7-1bd3fdff1fed.md) · *markets*
 - [The little-known commodity fuelling Sudan’s civil war](ec8a3b7b-d5bb-4ba3-9d50-a6bfd54953b8.md) · *markets*
 - [Britain’s great data centre balancing act](05f182a9-7402-4613-9ef3-eea9a5d9f543.md) · *ft-view*
 - [What went wrong at PayPal](fde9504e-39ad-421e-a715-9db34d7e7067.md) · *technology*
 - [Vanguard reaches settlement with Texas in key case on ESG investing](b619bf8f-d23e-4e58-a1c9-536fd979a81a.md) · *markets*
 - [US regulator scrutinised over bank licence sought by Trump crypto venture](d43bee0f-d187-4d3a-814a-0a160876fbc8.md) · *markets*
 - [Hedge fund Millennium poaches Goldman’s equities co-chief](6554d91e-c2b7-4510-9db7-2ac4bd62469e.md) · *markets*
+- [What the actual tariff?](3342e303-e6b6-4521-a608-3f58932722ff.md) · *markets*
 - [Sales fall short of expectations at online betting group Flutter](7fca5686-882b-4b2a-8915-fdc25fefa115.md) · *technology*
 - [Paramount clinches Warner Bros deal after Netflix walks away](fdb3478b-a124-403e-ab39-0d0b33493294.md) · *markets*
+- [US warns it will axe all Anthropic agreements without Pentagon deal](11d27612-d6c5-4cf7-94dd-f65603549b7f.md) · *technology*
 - [Jack Dorsey’s Block to cut workforce by ‘nearly half’ as it leans on AI tools](50b9952e-ec3b-4fae-874f-c5e8424fcb96.md) · *technology*
+- [Private credit fund managed by KKR reports jump in troubled loans](06213ba6-5634-4c1c-b949-07013824c79f.md) · *markets*

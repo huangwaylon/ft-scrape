@@ -1,6 +1,6 @@
 # 2026-03-18
 
-40 articles · [March 2026](../README.md)
+42 articles · [March 2026](../README.md)
 
 - [Oil price surge from Iran war will hurt US growth and fuel inflation, say economists](d4c3f857-eb50-47c5-a109-050a8c2f2346.md) · *markets*
 - [The AI craze that has its claws into China](e242006d-1a8b-403e-9977-74693f7339a9.md) · *technology*
@@ -23,6 +23,7 @@
 - [K-shaped consumer credit](f207718d-c2eb-4c4a-a372-22a3cf05cc48.md) · *unhedged*
 - [FTAV’s further reading](010d27c5-8c3c-4e0a-9390-3057efc3695e.md) · *alphaville*
 - [‘Steroid Olympics’ company to start selling peptides after Kennedy signals deregulation](2b5f7c5b-2da2-4a2e-99cc-0afac175473c.md) · *technology*
+- [Cyborg cockroaches are coming to a pipeline near you](f2f31c54-9b97-4211-9cfa-a8ee6df04f4d.md) · *technology*
 - [Trump’s war will boost the clean energy sector he despises](11aaacc8-cb88-4880-94f5-7d85922ffbf3.md) · *markets*
 - [Can AI help me find a home?](9aea2fb8-07e0-4a95-b260-e1c85af0350d.md) · *technology*
 - [Kirkland defies private equity downturn with record $11mn partner pay](a3bf1469-5e4f-4e1d-b76a-d74b6bd6e3ab.md) · *markets*
@@ -37,6 +38,7 @@
 - [French music streamer Deezer battles deluge of AI fraud](8a47191f-db35-4145-a8f3-a80e36bf2ca4.md) · *technology*
 - [How hard will war hit the Gulf’s economies?](e7af75dd-0c5b-4597-9bef-114aea34d77c.md) · *markets*
 - [Silver linings to the heavy cloud of higher energy prices](f44ae39b-1e73-406e-9e12-c9045dedf0cb.md) · *markets*
+- [BofA pitches bets against European private credit](9719a659-083d-4605-9238-4292b851439a.md) · *markets*
 - [US relaxes sanctions on Venezuela’s PDVSA amid global energy squeeze](18a2f7dd-c0f6-4ced-8355-cada07d7dd41.md) · *markets*
 - [Lex Greensill fails to persuade court to throw out UK director ban case](7270444b-a713-4311-8d81-f83d46b6efd0.md) · *markets*
 - [America’s war on Iran is a gift to Vladimir Putin](0fabaafb-3668-4f97-8418-bc11c06ccbff.md) · *markets*

@@ -1,6 +1,6 @@
 # 2026-07-10
 
-41 articles · [July 2026](../README.md)
+43 articles · [July 2026](../README.md)
 
 - [Meta runs afoul of the Indian government](5ce70e5e-6146-444e-a772-55a55ccb89d2.md) · *technology*
 - [Tencent leads deal to unwind Meta’s $2bn Manus acquisition](0d04378d-d71b-4225-b31a-70504e358480.md) · *technology*
@@ -28,6 +28,7 @@
 - [EU warns Meta over Facebook and Instagram’s addictive feeds](e5afb1d5-d9e9-4b55-951f-6285e01ab716.md) · *technology*
 - [The fastest way to find out the World Cup score? Old-fashioned radio](7f2f6140-2db7-4fa8-a78e-88f0cbe441e3.md) · *technology*
 - [The billionaire dreaming of AI data centres in the desert](2f46b60d-fef3-48bb-93ba-45bc71df8703.md) · *markets*
+- [China claims rocket first as it catches booster in floating sea net](211f093c-2666-4f6c-a7fe-ee92f6f78795.md) · *technology*
 - [Passive flows -> active woes?](2f744d02-cf06-4fec-b4d1-271854270da7.md) · *alphaville*
 - [What are Nigel Farage’s allies doing in ‘beautiful’ and ‘cheap’ Montenegro?](d6cb1fbf-0bf9-4219-9593-50c79348caa4.md) · *markets*
 - [Shein wins Chinese approval for long-awaited IPO](ccf814fb-d8fe-46f0-b6e4-de8cbe06e028.md) · *markets*
@@ -39,6 +40,7 @@
 - [Investors sell longer-dated AI debt amid Big Tech borrowing spree](28380abc-72f9-4287-8d36-2823c73358ce.md) · *markets*
 - [Apollo’s profitability challenge: turn easyJet into Ryanair](ae1663ce-7487-4844-ba05-70933a42e3ff.md) · *markets*
 - [The superpower of public equity](ff1a4f4f-5b19-4ee4-9f5d-e59511d84644.md) · *markets*
+- [Billionaire Xavier Niel could be the jolt Vodafone needs](b93b6144-4e80-43f2-a368-a58bf663b309.md) · *lex*
 - [‘It’s all about the number’: how Apollo gazumped Castlelake’s easyJet bid](3ed65968-cca2-4e13-aaa7-298a0ffacf44.md) · *markets*
 - [Jeff Bezos-backed fusion start-up to become first to go public](1f0bdc93-5ee8-41d7-aaf8-11df73a9847c.md) · *markets*
 - [Apple sues OpenAI alleging theft of top-secret information](5054739e-7f97-455c-910a-dd8a8150fed2.md) · *technology*

@@ -1,10 +1,12 @@
 # 2026-10-05
 
-36 articles · [October 2026](../README.md)
+38 articles · [October 2026](../README.md)
 
+- [Shipping groups seek counter-drone protection after wave of attacks](8da80a16-6c9c-4422-92e0-856c7df3d8bf.md) · *technology*
 - [Why a booming economy is not helping Trump](8f4525eb-ce7c-4323-9dda-698aa1e8521a.md) · *technology*
 - [Global pension funds cut US equities over AI concentration risk](18e475be-1012-43e9-a0ff-ef0181b772ad.md) · *equities*
 - [Audit watchdog reviews rules to guard against private equity conflicts](01b55406-0d07-4e88-ba6e-5b478b32b1f1.md) · *markets*
+- [Sony Music steps up fight against streaming fraud](51aed058-f8e0-4426-b92a-790b7863d350.md) · *technology*
 - [UK urged to embrace cheaper AI models](5008b743-8af5-460f-a950-54aa80989f23.md) · *technology*
 - [Banks will lobby Healey for capital rules cut, says senior MP](6296da53-a9e3-4441-ae6d-f579b3c1b414.md) · *markets*
 - [What’s really going on with AI token price deflation?](96184ef4-05be-467c-9d9c-745e21dad31a.md) · *alphaville*

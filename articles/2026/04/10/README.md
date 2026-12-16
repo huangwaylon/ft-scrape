@@ -1,6 +1,6 @@
 # 2026-04-10
 
-35 articles · [April 2026](../README.md)
+36 articles · [April 2026](../README.md)
 
 - [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](ffef195c-8b3c-48fc-bddd-64036880dc6f.md) · *markets*
 - [Is Trump’s $300bn Ambani’s $40mn?](7e3a68ab-5789-4bc3-aed3-fb9a9dae0041.md) · *markets*
@@ -36,4 +36,5 @@
 - [Partners Group backs gating as private credit redemptions test liquidity](04be1b18-53db-48c2-97bd-3731851f6d65.md) · *markets*
 - [Iran-linked ships dominate Hormuz traffic after ceasefire](6c8d6519-a085-406e-bbcc-ea1f0d95eabd.md) · *markets*
 - [Lloyds will not take legal action against UK’s £9bn car finance redress scheme](5d234027-2b6a-478a-9a0a-7eda0d8d6ad6.md) · *markets*
+- [Molotov cocktail thrown at home of OpenAI chief executive Sam Altman](46ec2fa5-834d-4e49-81ef-6fb736b7e81d.md) · *technology*
 - [Cyber security stocks fall on worries over Anthropic’s advanced AI tool](f1205b22-ad87-43bb-bc63-da5b69a942ef.md) · *markets*

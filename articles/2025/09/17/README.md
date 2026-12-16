@@ -1,7 +1,8 @@
 # 2025-09-17
 
-10 articles · [September 2025](../README.md)
+11 articles · [September 2025](../README.md)
 
+- [Exxon takes a novel approach to the lazy shareholder problem](cd1e82fb-69df-446f-9c7a-561fc32048ea.md) · *lex*
 - [Why are some non-competes being tightened when finance job turnover has collapsed?](ab62464b-ef61-4b05-bf84-2be4ab9ab275.md) · *alphaville*
 - [FTAV’s further reading](5d27c03f-29c3-4c3f-9ce1-ccd79c0288c8.md) · *alphaville*
 - [The scariest bits of the job market](0a5f44f9-ea13-41fd-b6a1-d1e4765cde10.md) · *unhedged*

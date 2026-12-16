@@ -1,8 +1,10 @@
 # 2026-05-02
 
-14 articles · [May 2026](../README.md)
+16 articles · [May 2026](../README.md)
 
+- [Why markets are surging in spite of war](286f4b2c-27a6-4f99-a62c-8ec092823483.md) · *markets*
 - [How safe is your money from cyber attack?](f0d82544-7e08-4718-88c9-4774ae5c8cb7.md) · *technology*
+- [The fight over data centres at the heart of Japanese cities](2ea1ab0e-fe66-4b84-abe1-8ebd9a06cb47.md) · *technology*
 - [Q&A: Am I a professional investor?](dafdbaf7-1fbc-487a-a5a7-a6cb93d7e239.md) · *markets*
 - [Libya reaps oil bonanza from Iran war price surge](99bc2349-5991-4d9a-8453-9246c666a24d.md) · *markets*
 - [‘I’m fighting two wars. One against the Russians. And one inside myself.’](95f501d0-1493-47b0-8ada-dc7c942036c9.md) · *technology*

@@ -1,6 +1,6 @@
 # 2026-09-30
 
-41 articles · [September 2026](../README.md)
+42 articles · [September 2026](../README.md)
 
 - [South Korea’s AI-supercharged stock market is world’s worst in third quarter](7fb7147a-ec36-4de4-b563-a4ca796fc3b2.md) · *markets*
 - [The bloody birth of the bond market](03d54d79-a4df-44a2-9cf0-089998bea31b.md) · *gillian-tett*
@@ -12,6 +12,7 @@
 - [Armani’s last wishes may sell his fashion empire short](7801306d-9141-4def-8b80-80358ee5d3d9.md) · *lex*
 - [EU markets watchdog warns carve-outs risk integration push](9e374fbf-5bed-4452-8fa1-5f91ff4bd7bc.md) · *markets*
 - [Fintech Zilch taps banks for IPO next year](7f0d7725-b010-4af1-8fc5-56c88fe5ffc4.md) · *markets*
+- [Is Anthropic losing its Oura?](9dd08562-20f9-4646-b7e8-7c824edec2ec.md) · *technology*
 - [White House holds crunch talks on diesel export ban as midterms near](562f2988-0c04-4669-b0b7-2c16d3821926.md) · *markets*
 - [Is the world really drowning in debt?](a1202ae1-0324-4383-a082-4cc522a8fdbc.md) · *markets*
 - [The crucial things Anthropic’s jumbo ‘risk factors’ won’t tell you](ef6c9b07-0a02-4cb2-aa91-e486846e6ce0.md) · *markets*

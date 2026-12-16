@@ -1,6 +1,6 @@
 # 2026-03-24
 
-41 articles · [March 2026](../README.md)
+42 articles · [March 2026](../README.md)
 
 - [AI child abuse images surge as watchdog warns of criminal misuse](db51695c-5757-498b-b702-1de3786ca04b.md) · *technology*
 - [SoftBank tests its own borrowing limits with $30bn bet on OpenAI](021d360f-23eb-469e-8894-14ac93fb7718.md) · *technology*
@@ -42,4 +42,5 @@
 - [Why are markets listening to Trump?](2612d909-b013-4fe3-b0c3-e698196b8666.md) · *markets*
 - [Charting the OpenAI ‘ecosystem’](c26d916c-ca1a-4fbe-9b17-6f94d14f222a.md) · *alphaville*
 - [OpenAI to end Disney deal and Sora video app](7087e252-0c24-4ba3-b64e-d1633a7692f0.md) · *technology*
+- [Middle East war day 26 as it happened: Oil volatile as Iran rejects US peace plan and lays out own terms to end conflict](e35ce13e-0e11-4363-9e6c-bcdd963404fb.md) · *markets*
 - [Investors snap up debt to finance Electronic Arts’ $55bn take-private](e27a4caf-9b70-4a3f-a2ca-2d555b7f0a0a.md) · *markets*

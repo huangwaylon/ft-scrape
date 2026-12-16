@@ -1,6 +1,6 @@
 # 2026-06-09
 
-37 articles · [June 2026](../README.md)
+38 articles · [June 2026](../README.md)
 
 - [Has India lost the AI race? Not entirely](1f456605-4d56-40d3-a3f7-16ad75045f27.md) · *technology*
 - [Israel’s war strategy strains relations with US](c82cd896-7a95-465c-a0a6-3fce3faa9df9.md) · *markets*
@@ -31,6 +31,7 @@
 - [How Poland’s Orlen kept supplies flowing during the Middle East war](aa40de26-9424-40e1-a02f-dc8097745357.md) · *markets*
 - [Neil Woodford’s W4.0 hits out at FCA’s legal threat](21ee53bb-21e2-4553-801a-418c6a0fcfde.md) · *markets*
 - [How to Rule the World — Stanford’s lucrative bond with Silicon Valley](8897224a-dbe4-4616-a48e-fd7a77e1985c.md) · *technology*
+- [EU considers suspending rise in Russian oil price cap](a61e339d-7387-4f21-acb0-851732f2d6f5.md) · *markets*
 - [Brussels orders Meta to open WhatsApp to rival AI agents](dda5bc48-d2ef-40ce-98f7-920bb8cf65ca.md) · *technology*
 - [Nasdaq slips in volatile trading as 2026 high-flyers pull back](13d4845a-f278-489b-ab89-a2e9e6a79ede.md) · *equities*
 - [Space strawberry grower grows share count before strawberries](53318958-c788-4713-958f-b57e1b62def7.md) · *alphaville*

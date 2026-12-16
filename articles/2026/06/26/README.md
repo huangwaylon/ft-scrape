@@ -1,6 +1,6 @@
 # 2026-06-26
 
-34 articles · [June 2026](../README.md)
+35 articles · [June 2026](../README.md)
 
 - [Trump administration asks OpenAI to stagger release of new model to vet users](0580e5c9-75b8-4cc5-803d-fbb4e82bb3ad.md) · *technology*
 - [How to win at AI (if you’re not the US or China), with AI minister Kanishka Narayan](528aa9fe-0276-4ee4-a53d-5e331f49f8b7.md) · *technology*
@@ -15,6 +15,7 @@
 - [The leadership change in US stocks](42420d57-f466-4b01-bc4a-4d68f9e0b6c0.md) · *unhedged*
 - [FTAV’s further reading](ddd37a73-add5-46e9-b83f-cf4384d8c42a.md) · *alphaville*
 - [Why poor countries won’t restructure](784c43af-7a68-4ca5-aa24-49704c567ebb.md) · *alphaville*
+- [How quickly should a battered Venezuela restructure its debt?](85178ab9-978a-4e4e-b494-c4936f2445e3.md) · *markets*
 - [US imposes sanctions on Rwanda gold refinery](a16d4b42-079f-418f-a792-1c9acd9ece12.md) · *markets*
 - [Your summer holiday is a retirement killer](50d18d45-b103-4f01-aff7-02083d532aed.md) · *equities*
 - [Unilever explores bid for $4bn supplement maker Thorne](cf6eb185-4976-4484-80ff-793aaff2f439.md) · *markets*

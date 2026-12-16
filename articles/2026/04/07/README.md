@@ -1,6 +1,6 @@
 # 2026-04-07
 
-28 articles · [April 2026](../README.md)
+29 articles · [April 2026](../README.md)
 
 - [Anthropic in chips deals with Google and Broadcom worth hundreds of billions](28757ce7-0d9f-4ffb-bb91-16dc83f2cf6a.md) · *technology*
 - [Samsung forecasts record profit on AI boom](82f8d137-49db-446a-8945-f98bcda42628.md) · *technology*
@@ -26,6 +26,7 @@
 - [Why an airport water-art display may spark US airline consolidation](12ee7791-b3b0-437a-911e-1bfc3e5b7ea4.md) · *lex*
 - [Oil shock sorts cruise lines into the hedged and hedged nots](ddb0ca75-1dc3-42da-b907-e0aed5b571c3.md) · *markets*
 - [Russian military hackers reroute British internet users’ traffic](d7e3294c-0a0e-4598-8687-93f5490d0cc5.md) · *technology*
+- [Sudan’s grassroots groups — a model in the midst of war](e9fcf5ce-dbb1-4fa7-b7e1-827fb1845f6d.md) · *ft-view*
 - [Bill Ackman strikes a chord with Universal bid](8a78a437-0741-4b81-b386-90bcb33c9553.md) · *lex*
 - [Anthropic rolls out cyber AI model days after source code leak](59249643-a221-4494-bcb5-62e5f4fedc8e.md) · *technology*
 - [Guns and butter and credit](8f321444-2927-40df-89cd-12d437077cf9.md) · *markets*

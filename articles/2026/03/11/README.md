@@ -1,15 +1,22 @@
 # 2026-03-11
 
-37 articles · [March 2026](../README.md)
+49 articles · [March 2026](../README.md)
 
 - [How a US official’s deleted post sent oil markets on a wild ride](26f34fbf-226e-4957-beda-a9dbd2e0477a.md) · *markets*
+- [Trump says India’s Reliance will back first new US oil refinery in 50 years](9ead6309-ca6d-4f24-b765-360b840bc01b.md) · *markets*
 - [Oil-poor Asian countries push 4-day weeks and car pooling](a46b54e4-7d52-4aa6-b5c3-8217d3ee536d.md) · *markets*
+- [Wall Street and crypto battle over the future of money](3f7f13fc-7032-4b35-8967-0aa376ef7b1f.md) · *markets*
+- [Corporate America grapples with huge oil price swings](c3027686-cc40-4dce-b540-cbef651632a4.md) · *markets*
 - [Artificial intimacy: Prescribing robots to combat loneliness](feea43cd-0b54-4029-918d-fea2c2405a8c.md) · *technology*
 - [Good pay and prospects enhance tech sector’s pulling power](3ee0589e-49d7-4313-83d7-19b84a57a082.md) · *technology*
 - [Enabling autonomy and creativity in the age of AI](c8eaac63-c68a-4975-adee-f0e443944f26.md) · *technology*
 - [Pushing private assets: are Europe’s investors at risk of a mis-selling scandal?](1d4e689d-9876-446f-8e81-6400bcf8d5f0.md) · *markets*
+- [Rising sulphur prices carry whiff of unintended consequences](fe806576-66a4-49a5-9e4a-ddece14aad00.md) · *markets*
+- [How lenders missed red flags on MFS’s ‘refinancing merry-go-round’](1c1144d1-bad1-4575-a00e-0431dbab0c8f.md) · *markets*
+- [Drones, lasers and radars: Middle East war spurs hunt for cheaper air defence](1d283f95-0f06-48be-8181-a79e254e0faf.md) · *technology*
 - [JPMorgan marking down loan portfolios of private credit groups](389a0003-d8de-4afd-9de9-be6e9fc6888c.md) · *markets*
 - [How to fight deepfakes](dd95e880-241a-4fd6-9f83-b49176b005e7.md) · *technology*
+- [Gulf disruption chokes sulphur flows supporting swaths of global industry](dd2498cc-d221-4645-9fae-34d1d832c15d.md) · *markets*
 - [The economic consequences of war with Iran](dab7d625-77f8-40ff-aeb9-451f81772125.md) · *markets*
 - [FTAV’s further reading](f982f7c2-aa8c-4e2f-922a-5c13f539d958.md) · *alphaville*
 - [The UK lender that spun the titans of finance](7177140f-58ea-45e5-950e-5f9076b09f29.md) · *markets*
@@ -21,6 +28,9 @@
 - [Europe explores capping natural gas prices](52d1bc56-d998-429e-b0c7-0260c94645b2.md) · *markets*
 - [CVC warns of lower performance fees after flagship fund struggles](52fdb7e2-2b7d-4ac3-90d5-21446b5f16f3.md) · *markets*
 - [Met will call for new laws unless tech groups do more to combat phone theft](cfa7a108-6e0a-430b-be9b-e2d8cd0ee59c.md) · *technology*
+- [What the Iran war will mean for emerging market economies](6e6c6f0f-6ca1-4f5e-9035-9b49928c1e5e.md) · *markets*
+- [Bank of England fines Direct Line £10mn for overstating capital](42691d7b-bf8c-41be-a4ef-3f6c8d40740a.md) · *markets*
+- [Nvidia strikes $2bn deal with AI cloud provider Nebius](6552f428-31ec-4132-bc42-8cba1e1a08cb.md) · *technology*
 - [It’s IPF takeover voting day. Do you know where your shares are?](707f1b94-4f14-47fc-9903-fda8af0a0124.md) · *alphaville*
 - [US inflation holds steady at 2.4% in February](0cfb0ab4-07d0-4d92-a544-cdff09f532b4.md) · *markets*
 - [Investors seek shelter from Iran war in US tech stocks](fdcb1506-cba9-4cb1-bdfb-6c892d143e27.md) · *equities*
@@ -28,8 +38,10 @@
 - [Revolut secures full UK banking licence after four-year wait](b4df4126-351e-4424-9707-8a12ca6b79a6.md) · *markets*
 - [Japan to ‘act first’ to release oil reserves over Iran war fears](ffc35d71-2596-4472-9332-1fcaa123eeae.md) · *markets*
 - [The lucrative private equity pay scheme under challenge](e318bd2c-256c-45b0-8613-d261e7f39855.md) · *markets*
+- [China and Russia are capturing the global space sector](5b35fcb0-d51b-4cc7-a5ae-ffa883bd933f.md) · *technology*
 - [IEA releases record oil reserves to counter Iran war energy shock](9b623bca-bc3a-4081-b1c7-f57d83ea225e.md) · *markets*
 - [Goldman executive says private markets clients ‘glad’ about Iran war ‘distraction’](9232dbce-0255-4949-8c4c-ea58d86a4166.md) · *markets*
+- [Intel shareholder claims board gave US a stake to avoid Trump’s social media attacks](55069559-56da-4468-9151-70872f66203a.md) · *technology*
 - [Turbulence tests South Korea’s stock market revival](b159b1da-946e-4e0c-91f0-cb430ac8d0a0.md) · *markets*
 - [Nasdaq finds SpaceX’s gravitational pull hard to resist](f11082cb-02ac-4840-a1f7-5c43597eab3f.md) · *markets*
 - [Energy shock will force business rethink, says State Street chief](d2142fe3-7f59-4018-b25a-9003d552dfdf.md) · *markets*
