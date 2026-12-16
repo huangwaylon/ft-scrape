@@ -1,0 +1,82 @@
+# 2022-05-18
+
+78 articles · [May 2022](../README.md)
+
+- [Letter: China’s progress is not only reason to develop a CBDC](acf24bff-5d58-42a3-9bf2-91c862ceba52.md) · *ft*
+- [Letter: Scrap monthly pay cheque to ease cost of living crisis](bb99803e-31c4-4fae-8f88-96fc58e8d328.md) · *ft*
+- [China’s lockdowns hammer consumer spending](39dcf374-27de-4d7a-9fcf-09a049637286.md) · *ft*
+- [Australia’s ‘khaki’ election campaign centres on fears of China](f8e0026d-9963-404b-82b4-cf1a69469305.md) · *ft*
+- [Are universities suffering from management bloat?](338d7321-bc87-4573-885e-565f34a80b30.md) · *ft*
+- [Robert Armstrong is cast away in Colombia](4fca6c79-4d1d-4fc6-9f68-a4d6a4de3ecf.md) · *ft*
+- [Château living for Bordeaux wine buffs](b7b6ff02-8c53-4af3-b855-7b8434c898c5.md) · *ft*
+- [Letter: Australian policy risks shift to the left with rise of independents](54bb72cb-7495-49a6-9db9-63e0479316c9.md) · *ft*
+- [Salary advancements: a double-edged sword?](a61f0a79-9a88-4e37-9f0c-b6679442bb8d.md) · *ft*
+- [US summit struggles in Latin America are a boon to China](0ed19f1d-243f-4d93-af69-e424fcf690f7.md) · *ft*
+- [Turkey’s Erdoğan plays hardball over Nordics’ Nato bid](fdbcbbbe-ef57-4f47-bc60-0c0ff9efb968.md) · *ft*
+- [How can Covid-19 affect the human brain?](37b00a84-5937-4137-ba5f-5aee20bc133c.md) · *ft*
+- [Boeing needs a stronger vision to bounce back from crisis](2d20df8e-aad9-4968-815a-113193bcd312.md) · *ft*
+- [Economic distress lifts stigma of discussing money troubles](18faa28b-7948-494e-b21b-d71a360145de.md) · *ft*
+- [All the world’s a stage: Gucci, Louis Vuitton and Chanel go global for cruise](1ce50c53-0e61-4deb-a63e-244a9bb273db.md) · *ft*
+- [Alternative investments: how should you plan for a bear market?](8f52fe7d-9f8b-4667-99be-ddde9d680792.md) · *markets*
+- [Peloton loan draws strong demand from private and public lenders](1556db17-8b2a-4b87-b749-f874a0ecf024.md) · *markets*
+- [Nike’s diversity head to leave company after two years](30467987-add6-4d61-b7eb-a2b88f0a3099.md) · *ft*
+- [Why don’t computers work?](0a87229a-0c21-4994-a3ec-d62fb28b0b27.md) · *alphaville* (technology)
+- [Shipping group CMA CGM to take Air France-KLM stake under cargo tie-up](bfa89791-9933-43b3-8a95-ba29462ad7ba.md) · *ft*
+- [Sunak warns of ‘tough’ few months as UK inflation hits 40-year high](53999287-fb75-4da2-883c-bae1782354b9.md) · *ft*
+- [US stocks suffer worst day since early months of pandemic](464ab1a0-620d-46ff-8b44-251470625186.md) · *markets* (equities)
+- [Inflation and wage pressures will squeeze already stretched public services](0d564211-550d-46b0-9bf9-3102ad38c128.md) · *ft*
+- [Erdoğan blocks Nato accession talks with Sweden and Finland](3d1ab5d0-19a6-41bd-83a4-7c7b9e2be141.md) · *ft*
+- [In the Shadow of the Gods — when emperors claimed a divine right to rule](f122741d-f15b-4bbf-8e29-104a48391445.md) · *ft*
+- [Aviva chief Amanda Blanc says sexist investor comments could prompt wider AGM rethink](f6c059ec-b284-4a8d-b546-82652792d0fa.md) · *ft*
+- [Behind the Money is back!](9ae2ae2d-0c48-47f3-b4f1-fbb3b35d9104.md) · *ft*
+- [Pork steamed in lotus leaves — a Fuchsia Dunlop recipe](f133482c-aabb-41b2-9df6-c96e4ce1d625.md) · *ft*
+- [Why buying a flat might not be such a good idea](febf2512-675a-463e-8876-b5347135dbf6.md) · *ft*
+- [The Lex Newsletter: wind power is booming but Europe’s turbine industry has been blown off course](99682943-f141-47c1-8cdf-eb3362d0f786.md) · *lex*
+- [Burberry shrugs off China lockdowns to stick by growth targets](68b51cd9-3884-4e40-a3fc-2a593cd96192.md) · *ft*
+- [Microsoft relaxes cloud terms to avoid full EU antitrust probe](8f1eb683-282c-43cf-8df5-f9bc5d526ef4.md) · *technology*
+- [Siemens Energy considers full takeover of Siemens Gamesa](35699633-94fc-4a9c-bbdd-97fc654ea815.md) · *ft*
+- [A Brexit opportunity worth grasping](22a5d459-7b36-4f76-86db-861cca3d6b76.md) · *ft*
+- [International investors sell Chinese debt at record pace](f0f85629-11e6-442c-b264-55b1cafcce36.md) · *markets*
+- [China electric vehicles: fresh grants would provide a welcome recharge](1b2bbbea-1867-4dd1-97e4-5cb0b9708e0c.md) · *lex*
+- [India’s export shock exacerbates a global food crisis](d4e11493-6735-4e7f-b3da-55505452c355.md) · *ft*
+- [What the digital front lines in Ukraine say about the future of war](2fa90482-bb5f-486e-b04e-878bafe4c5c6.md) · *gillian-tett* (technology)
+- [US baby formula crisis highlights risk of reshoring](67a769ee-ecee-4c3d-8e60-4417bf2ef7df.md) · *ft*
+- [UniCommerz: Russian threat could catalyse merger war has interrupted](ee39d697-70fe-420e-a97a-a36073b7e98b.md) · *lex*
+- [Contract bridge: before tackling each suit, analyse possible outcomes — and pick the best](2e236a60-cf92-4a3d-90c1-b9860b0524e8.md) · *ft*
+- [Why Britain has the highest inflation in the G7](12ecd537-06bb-483c-8b1d-137ac63e106d.md) · *ft*
+- [UK squeezed by inflation at 40-year high](f8b43235-deca-464c-8c10-81c84735beed.md) · *ft*
+- [Donald Trump’s star power yields uneven results in Republican primaries](e34ebf3a-1238-4ca4-8dcf-878045fc5077.md) · *ft*
+- [French court upholds charges against Lafarge over activities in Syria](5347f304-bebf-4971-bed3-c07ed2ad368d.md) · *ft*
+- [Big Four accountancy fines could in future go to UK state coffers](3663452b-5e1b-47f4-a0a1-58fb2ecf216d.md) · *markets*
+- [World’s poorest nations to receive aid amid soaring food prices](c9e42dde-5375-47ed-af8e-10bee33101a4.md) · *markets*
+- [Former Metro Bank boss Vernon Hill fights ousting at US lender](65b34666-da65-4e08-8316-2832b4586240.md) · *ft*
+- [EU ready to turn measures targeting fears over Northern Ireland protocol into draft law](f696f99a-5eb9-41bb-850d-7c7d6cbdc9aa.md) · *ft*
+- [Evgeny Prigozhin’s libel lawsuit against Bellingcat founder thrown out of UK court](553f8a2e-4642-4f83-9476-926cb05ad69f.md) · *ft*
+- [FCA to gain new powers to protect UK communities’ access to cash](561c0607-3c9a-4cd8-bbe0-295f08d091a3.md) · *markets*
+- [FirstFT: Reality bites for US retailers](d1d4fffa-3c8e-4d94-bedb-73c48a04dd83.md) · *ft*
+- [Gabe Plotkin’s Melvin Capital to wind down funds](74ee1f19-1cdc-4cb8-941e-7d035cf86faf.md) · *markets*
+- [Live news updates from May 19: Over 8,000 civilians killed or injured in Ukraine war, THG rejects £2bn bid](0193dbe2-0d92-462b-bb02-c9e56a8a146b.md) · *ft*
+- [Live news updates from May 19: Over 8,000 civilians killed or injured in Ukraine war, THG rejects £2bn bid](13bee8bb-af13-4dff-bfab-e7aa6f79d214.md) · *ft*
+- [Live news updates from May 19: Over 8,000 civilians killed or injured in Ukraine war, THG rejects £2bn bid](17edc3ad-3abc-4f4f-9e45-dc63e3371840.md) · *ft*
+- [Live news updates from May 19: Over 8,000 civilians killed or injured in Ukraine war, THG rejects £2bn bid](1aa23a93-7002-449d-8cb1-f56fe684cf4c.md) · *ft*
+- [Live news updates from May 19: Over 8,000 civilians killed or injured in Ukraine war, THG rejects £2bn bid](1c4f3060-05a1-4c48-985f-46268da4acdc.md) · *ft*
+- [Live news updates from May 19: Over 8,000 civilians killed or injured in Ukraine war, THG rejects £2bn bid](1d537c2a-0736-46b5-a67f-404121572f5e.md) · *ft*
+- [Live news updates from May 19: Over 8,000 civilians killed or injured in Ukraine war, THG rejects £2bn bid](1e7d3c7f-d9de-4b7b-83bc-672606d8adfb.md) · *ft*
+- [Live news updates from May 19: Over 8,000 civilians killed or injured in Ukraine war, THG rejects £2bn bid](1ec2a016-6a16-4c68-b131-b3d472654d05.md) · *ft*
+- [Live news updates from May 19: Over 8,000 civilians killed or injured in Ukraine war, THG rejects £2bn bid](3106b123-a16e-463b-959d-292f80da6936.md) · *ft*
+- [Live news updates from May 19: Over 8,000 civilians killed or injured in Ukraine war, THG rejects £2bn bid](34fbc603-918d-40e1-bf41-d89eb05b9cc0.md) · *ft*
+- [Live news updates from May 19: Over 8,000 civilians killed or injured in Ukraine war, THG rejects £2bn bid](49b42cf8-df4f-4cc8-a208-99db26cfb9b9.md) · *ft*
+- [Live news updates from May 19: Over 8,000 civilians killed or injured in Ukraine war, THG rejects £2bn bid](565eb245-a90a-4a4c-a4d2-fa25de97b270.md) · *ft*
+- [Live news updates from May 19: Over 8,000 civilians killed or injured in Ukraine war, THG rejects £2bn bid](6270a385-ad77-4d28-84b7-d9f8a3010ec7.md) · *ft*
+- [Live news updates from May 19: Over 8,000 civilians killed or injured in Ukraine war, THG rejects £2bn bid](6b8cd284-d099-458e-a57e-3c451c91d3c5.md) · *ft*
+- [Live news updates from May 19: Over 8,000 civilians killed or injured in Ukraine war, THG rejects £2bn bid](7259c81e-0633-4425-8d8b-71520bb4b33a.md) · *ft*
+- [Live news updates from May 19: Over 8,000 civilians killed or injured in Ukraine war, THG rejects £2bn bid](74962bfb-abdf-46a3-96d0-2b034c04f1a6.md) · *ft*
+- [Live news updates from May 19: Over 8,000 civilians killed or injured in Ukraine war, THG rejects £2bn bid](7cc5bfa4-4943-456d-a06c-cf6229c9fedc.md) · *ft*
+- [Live news updates from May 19: Over 8,000 civilians killed or injured in Ukraine war, THG rejects £2bn bid](805ca48b-fd10-4aac-8854-41284af8960b.md) · *ft*
+- [Live news updates from May 19: Over 8,000 civilians killed or injured in Ukraine war, THG rejects £2bn bid](93eb5315-b0f9-4324-84b2-ff14e6ef0678.md) · *ft*
+- [Live news updates from May 19: Over 8,000 civilians killed or injured in Ukraine war, THG rejects £2bn bid](a6a7ff2f-9301-42c7-9329-3e35360dbaf4.md) · *ft*
+- [Live news updates from May 19: Over 8,000 civilians killed or injured in Ukraine war, THG rejects £2bn bid](bb7fe220-6227-43b8-b7a5-e5db1ec9e13c.md) · *ft*
+- [Live news updates from May 19: Over 8,000 civilians killed or injured in Ukraine war, THG rejects £2bn bid](cec8e593-43f9-4dc1-b213-f99628b5b718.md) · *ft*
+- [Live news updates from May 19: Over 8,000 civilians killed or injured in Ukraine war, THG rejects £2bn bid](d301e2e4-e7a8-484f-b49f-e6c23e0a832f.md) · *ft*
+- [Live news updates from May 19: Over 8,000 civilians killed or injured in Ukraine war, THG rejects £2bn bid](f6d74b56-31e1-4e47-8ad7-82076bf1c0f6.md) · *ft*
+- [Corporate Japan wary of the sliding yen](0167a3a3-4bad-4086-b96f-4b3961b13055.md) · *markets*

@@ -1,0 +1,58 @@
+# 2022-05-20
+
+54 articles · [May 2022](../README.md)
+
+- [Letter: Online sales tax is a good way to raise revenue](7e5f5a58-b1b3-4d6f-a7ab-323f4b65d61b.md) · *ft*
+- [Unvaccinated and unprepared, North Korea faces Covid catastrophe](9b0ab399-b545-4433-81a7-bfd710598760.md) · *ft*
+- [Partygate investigation ends with 126 fines](89f26ec9-34aa-40fd-9be5-5bb964133f7d.md) · *ft*
+- [Business schools rethink what the campus is for](e7e8bd21-df15-436e-82d7-1dfbe7a037c9.md) · *ft*
+- [UK government is in semiconductor mess of its own making](5813c978-0a87-44ce-9335-b7c382d842c8.md) · *technology*
+- [Luna collapse highlights crypto exchanges’ role as gatekeepers](5a3b6fe9-329c-4c97-9f2b-3b00edeb0618.md) · *markets*
+- [Donald Trump risks coming up short in Georgia grudge match: ‘People are moving on’](a5795fd4-ebaa-42a9-ab71-e3368072ec51.md) · *ft*
+- [The truckers who keep our world moving](b31d2354-9038-46c3-a367-20807b2791d9.md) · *ft*
+- [Retailers meet the bear market](6a74ca00-8e14-425f-80ae-de3b14908311.md) · *unhedged*
+- [Smart, co-operative, emotional: what cutting-edge science tells us about pigs](8f50f2da-2862-4ec1-977f-2eda85890402.md) · *ft*
+- [Under pressure Vodafone chief given ‘breathing space’ by new investor](175bde76-1f3c-4e64-90c2-d35260d1a5c2.md) · *ft*
+- [The man standing in private equity’s way](983b3467-30db-4bf4-a725-45e57176f056.md) · *ft*
+- [Sweden’s Nato ambitions run into Kurdish row](7defc9ce-d6d6-4485-94df-ca79eb37fa13.md) · *ft*
+- [Military briefing: Ukraine seeks way to break Russia’s Black Sea blockade](8151ba97-5c07-4cef-9ad9-234c532b2481.md) · *ft*
+- [Joe Biden waters down Indo-Pacific Economic Framework to win more support](91207c37-c9bd-4737-abf5-afc71200f8a1.md) · *ft*
+- [UK retail sales jump despite surge in inflation](2194567a-31c1-4a34-827e-032dcd96ff1f.md) · *ft*
+- [Surf’s up at the auction house](6156f514-8ab0-4986-acda-15e44665e8a0.md) · *ft*
+- [Nationwide warns inflation surge will hit house prices](1d0174a0-0770-4143-a36a-43bb1d8a0a80.md) · *ft*
+- [Elon Musk denies harassment allegations](236f55ef-13e8-4c12-9472-d3e91312a497.md) · *technology*
+- [Wall Street stocks flirt with bear market as growth concerns mount](5ab84b8f-61a3-4c04-a9e6-bae91e98e49d.md) · *markets* (equities)
+- [Italy imports more Russian oil to feed refineries](83fa3e90-e36d-463a-a4db-9ea24f22964f.md) · *markets*
+- [Authenticity by Alice Sherwood — the fight against fakery](a3e879df-416f-43a3-a723-4778a13f8932.md) · *ft*
+- [I’m worried about Gove’s ‘street votes’ plan. There’s enough tension over the jubilee street party](6358af55-11c3-4270-a9cb-2abf682e58aa.md) · *ft*
+- [The coolest kit for a summer garden party](5e20dae4-120c-473f-b475-285fc0baa06e.md) · *ft*
+- [UK hopes to conclude deal with Pacific trade bloc this year](e667e5cf-cea7-4a1a-a4b1-f009a93190f9.md) · *ft*
+- [Ukraine’s ex-president Petro Poroshenko: ‘The army is like my child, and I am very proud’](39356ee4-a505-4391-a7a9-998252cb67ee.md) · *ft*
+- [The football brotherhood must rally around gay players](b375cf2f-422d-4f20-99f6-52b8470d4d5e.md) · *ft*
+- [Tech stocks: record buybacks cannot stop market sell-off](0e0a2dd9-1327-4643-a132-7bb6bd5c9d86.md) · *markets* (equities, lex, technology)
+- [Investors spooked as gloom grips markets](3a58b9e6-39bc-4850-99d4-d7cc76118f8f.md) · *markets* (equities)
+- [HSBC banker draws fire after accusing policymakers of climate change hyperbole](1716d9fb-4c8f-4d05-a6b4-bb02a48a73a4.md) · *markets*
+- [Calculating the real cost of the graveyard shift](e8145b6e-1a60-49f3-86b2-d80633bd85c1.md) · *ft*
+- [Financial regulator cautions UK against rushing to create ‘crypto hub’](69965f02-bfd0-45a4-b5de-b962884ab99e.md) · *markets*
+- [G7 pledges $20bn to prop up Ukraine budget](0da38a78-2fb3-43d2-ad26-334838956ecc.md) · *ft*
+- [A tale of a temple and the heaven-sent fragrance of honeysuckle](2e303157-57bd-4d83-b403-0b521f3a26c9.md) · *ft*
+- [Allianz funds scandal hands US prosecutors a $6bn scalp](30b67db7-556d-4cad-af18-7d898718687b.md) · *markets*
+- [Macron sticks by loyalists in new French government](f5640fca-dfb6-4df3-bc33-e4015bb0d098.md) · *ft*
+- [Directors’ Deals: Ocado directors snap up cut-price shares](647e0043-fd29-48a1-8b7e-bf2405540884.md) · *ft*
+- [Deere: tractor maker cannot escape market sell-off](de1e13e3-b03b-4968-a251-da162f9ae444.md) · *lex*
+- [Why Goldman staff should not bank on limitless holidays](7a8c1ca9-75ac-4958-8e67-c0268a416065.md) · *ft-view*
+- [Climate graphic of the week: Historic blaze in New Mexico as extreme global weather events rise](86a714e7-1513-489b-8318-7f167c5e51d0.md) · *ft*
+- [Boris Johnson and Simon Case braced for criticism in partygate report](b3e50cde-8d1c-4364-81d5-2baa71a679c9.md) · *ft*
+- [Tennis governing bodies strip Wimbledon of ranking points over Russia ban](2601e35f-1fad-4f74-969b-c0d9cb48b8ba.md) · *ft*
+- [Slowdown ahead for UK housing market](bf71ff1b-ef3e-46dd-9f94-134775c296ce.md) · *ft*
+- [Letter: Fiddling as housing problems remain](8743142b-7965-4904-b605-bd702d075adc.md) · *ft*
+- [Letter: Here’s the rationale for working from home](c781622c-6a11-48ed-8a08-059485477546.md) · *ft*
+- [Letter: Getting married isn’t all about forever fulfilment](a4229a6c-4a9b-46ce-8c96-474ebcc25508.md) · *ft*
+- [Letter: Train trip with sublime pleasure by the last stop](a55f7cf9-109a-4540-880a-3b16128c751b.md) · *ft*
+- [Letter: Taking care of garden pests at a snail’s pace](1a81b213-39ec-465f-9a10-99aa8ae24179.md) · *ft*
+- [Letter: Will cryptos ever be as reliable as Adam Smith’s butcher?](7d3de326-60d0-4006-9547-07108bac8b5c.md) · *ft*
+- [Decisions and the bigger picture](7ca96de2-d6d2-4610-bd30-bc9d57c0aec4.md) · *ft*
+- [China seeks more island security pacts to boost clout in Pacific](e2116b29-e58b-4fa0-8003-d28d18ddf06f.md) · *ft*
+- [FT Crossword: Polymath number 1179](80066650-9194-4243-aace-39b2e9cf640a.md) · *ft*
+- [FT Crossword: Number 17,100](1e8bf7f7-06d1-49c8-bd32-6b82ae0dfca6.md) · *ft*
+- [Australians cast votes as Morrison and Albanese make final election push](2cbf3e4e-9d41-4a3c-a56e-45c8069e94c3.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-03-09
 
-177 articles · [March 2022](../README.md)
+178 articles · [March 2022](../README.md)
 
 - [Letter: Europe’s leaders have two tasks at Versailles meeting](8cac1c1f-63da-4487-a7bf-0b35523fbb05.md) · *ft*
 - [FT Crossword: Number 17,038](faf6efeb-086f-4333-bf67-e7d96290e138.md) · *ft*
@@ -37,6 +37,7 @@
 - [Credit Suisse under investor pressure on fossil fuel finance](a885232e-4a4e-438a-b285-cce12a1a7c0c.md) · *ft*
 - [Virtual Veronese at London’s National Gallery — miracles of art and technology](3012b87f-87c0-461e-ad08-07ff2431848a.md) · *ft*
 - [Further reading](b2b82743-6384-4559-9f6a-772f0392bc88.md) · *alphaville*
+- [Europe’s unwanted — what it’s really like to be a refugee](f29f3456-03f0-4926-826a-5671a30ff377.md) · *ft*
 - [Think big — there’s a lot to like about oversized jackets](302ee462-dbd6-41f6-bf70-ac70a7fad7d4.md) · *ft*
 - [‘Tech wreck’ looks more like another dotcom bubble bursting](74171839-0892-4270-b4b4-abea037ea0c4.md) · *markets* (equities, technology)
 - [What’s going on at Tiger Global?](9f9f44da-c511-42f9-b610-9ed23b9c9559.md) · *ft*

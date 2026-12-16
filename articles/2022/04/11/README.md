@@ -1,12 +1,13 @@
 # 2022-04-11
 
-139 articles · [April 2022](../README.md)
+144 articles · [April 2022](../README.md)
 
 - [Letter: Orban’s grand old party playbook is Putinesque](bc5da9aa-8259-4d46-9da2-cb6e85e67fdd.md) · *ft*
 - [Letter: Defending poorest against destitution requires funds](da962861-c87b-46cd-9bf0-791a76df7050.md) · *ft*
 - [Seoul’s lure as financial centre impeded by heavy-handed regulation, says mayor](79706166-2d57-442b-a246-81ae1e1b4ea7.md) · *markets*
 - [Electric vehicle targets ‘impossible’ without changes to lithium pipeline](7beef24f-29a2-4683-8b30-b076528416c1.md) · *markets*
 - [Eon rules out German nuclear power plant extension](9a3228bd-6927-4d46-aa20-4c693811e720.md) · *ft*
+- [Canadian banks double financing of highly polluting oil sands](970e5b5d-74c7-4cc9-84a0-732da35769d5.md) · *markets*
 - [Growth is still the answer to the world’s economic problems](e1242c8e-e918-4eb5-9bf1-33d32c098b65.md) · *ft*
 - [Asking the right questions is crucial when computer evidence is disputed](9c20e13e-10fc-46b3-bf92-6b728635261c.md) · *technology*
 - [Publisher Future forges ahead with marriage of media and ecommerce](38cf4509-49e7-4853-b8ec-4dc812d3e08b.md) · *ft*
@@ -42,6 +43,7 @@
 - [Elon Musk decides against joining Twitter board](13b749d5-9434-4a07-88e3-92eb42eeb749.md) · *technology*
 - [The widening gap between hedge fund winners and losers](99eafdd2-df2b-48fb-bafe-59ef8be1ce05.md) · *markets*
 - [Why Didn’t They Ask Evans? — Hugh Laurie takes on Agatha Christie](066276d6-8b08-4f9c-8c2c-9cf2bf002d8c.md) · *ft*
+- [Macron heads into tight run-off with Marine Le Pen](fe9f87c1-05bb-4968-bb3c-ab611fa83d6c.md) · *ft*
 - [Shanghai unveils limited easing of Covid lockdown as Chinese markets fall](4d9799f7-bcaf-4de8-9319-61d8da361bf0.md) · *ft*
 - [Recession whispers, part 2](17d0709a-fc5a-4783-938b-1c757929844e.md) · *unhedged*
 - [Mexico’s López Obrador declares victory in recall referendum](21adc541-5659-40ca-ba65-0faab35e4e1e.md) · *ft*
@@ -92,6 +94,7 @@
 - [Tory MP convicted of sexual assault of 15-year-old boy should resign, says Labour](30b1f4da-b7d3-4582-a3f3-215cd1eb31dc.md) · *ft*
 - [Tories fear Sunak tax row will hurt party at local elections](4fa92fad-a7e7-497b-95a3-9e95f14241a3.md) · *ft*
 - [Ukraine appeals for financial support to ensure country’s ‘survival’](46622383-d75c-4a08-b909-fbf1279b3814.md) · *ft*
+- [FirstFT: Ukraine’s finance minister calls for ‘immediate’ support](23dc799e-3d5e-4156-b177-83c0209155f3.md) · *ft*
 - [Correction: Constellation Hotels](498dacf6-37bc-4d8b-a32a-ea3f4cfc66dd.md) · *ft*
 - [Letter: A few crocodile tears for investors hit by the war](eeb7d6c5-fa2c-40f4-bcf6-88732fd1cb96.md) · *ft*
 - [Letter: Linking debt relief to climate change is way to go](302ec691-a960-4ab4-9ffc-ed152d22cf20.md) · *ft*
@@ -109,6 +112,8 @@
 - [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](380d5924-bff1-4488-b9d7-a17b006fb856.md) · *ft*
 - [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](3ca4edba-76d7-4792-93ea-78334525ce37.md) · *ft*
 - [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](3cd52811-b1a0-4eff-95b9-48debd6d5269.md) · *ft*
+- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](473f8efd-2e82-49e0-b2b0-4fae884cb5ed.md) · *ft*
+- [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](550d8f41-2b1d-41ce-ad5d-547b2aa801b9.md) · *ft*
 - [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](551ab627-6648-4463-8df4-fb7d643c6380.md) · *ft*
 - [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](5cafcc44-b502-4772-a38c-5641ecea51cb.md) · *ft*
 - [Live news updates from April 12: Putin says peace talks with Kyiv at ‘dead end’, Johnson and Sunak fined for lockdown breaches](5f79d912-f1ae-4bbd-96b0-0ceb41cc9f91.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-03-24
 
-147 articles · [March 2022](../README.md)
+154 articles · [March 2022](../README.md)
 
 - [Letter: Trump’s analysis of Nato was right on the money](206eac78-c2d8-4621-aefd-b91e65da7ea0.md) · *ft*
 - [Letter: Churchill saw a role for Russia in the new Europe](97820230-5cd4-4649-9603-858a4d74ef32.md) · *ft*
@@ -44,14 +44,17 @@
 - [China under pressure, a debate](b491c216-c72c-4579-99da-676aacd48d37.md) · *martin-wolf*
 - [Lloyd’s of London predicts Ukraine war will represent ‘major claim’](a5446afa-a53e-44c6-97f3-95a88524a91b.md) · *ft*
 - [Russian shares rise as Moscow’s stock market reopens](ad1b2b36-5f86-4854-b904-3a92a87bc8b0.md) · *markets* (equities)
+- [Nato steps up defence against chemical and nuclear attacks in response to Russian threats](737584c8-3dfb-43f2-b6be-e5fcd2bd1cc5.md) · *ft*
 - [Next cuts outlook as Ukraine war weighs on profit](d6d265f9-a821-4a7c-a695-2e40ca3873d5.md) · *ft*
 - [ECB to oversee wind-down of Russia-linked bank in Cyprus](b8d1cf4f-5160-4666-aae3-73f9d9ae7c0f.md) · *ft*
 - [US stocks rise and government bonds slip as Biden meets western allies](a5476a61-98ad-4f82-be1a-12eaabdd911a.md) · *markets* (equities)
 - [Christie’s offers Warhol Marilyn for $200mn](74dd33a1-6739-4777-bacb-73767fa98cf7.md) · *ft*
 - [Nato extends Jens Stoltenberg’s term as secretary-general for extra year](b68dc390-273d-4c8a-a460-f241e5d286d7.md) · *ft*
 - [Sunak hints at more UK energy bills relief in the autumn](02b54b19-0538-45f9-9ea5-eb855352ece3.md) · *ft*
+- [How to pay for the war in Ukraine](7107a0f8-a497-45c0-bdfc-300f8f3424d1.md) · *ft*
 - [Rooms with an oooh](cb109922-7df0-4e26-9da5-9faea7f8d0d5.md) · *ft*
 - [We are living in an era of global fragility](603fdc58-0d4c-4f59-8733-3451dd2c5c95.md) · *ft*
+- [Energy execs pin slow growth on Wall Street](f5afc728-cc44-441d-b800-c6f77adbe8c1.md) · *ft*
 - [Hot property: five homes for sale near surfing hot spots](be51f1bc-c792-461b-b8d5-7f82ebf198a7.md) · *ft*
 - [Hedge funds search for bargains in Russian and Ukrainian bonds](9df98c0d-fa91-4fd0-867f-3fb1d959bad2.md) · *markets*
 - [Spring Statement: Sunak misses an opportunity to help households out of a hole](1922012f-ad94-4b03-b521-6b2593b32ce0.md) · *ft*
@@ -140,8 +143,12 @@
 - [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](9ed76ae2-2842-4154-8d89-8ac0b45546aa.md) · *ft*
 - [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](a1367c6d-a731-4fc7-945d-420e79ef010f.md) · *ft*
 - [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](a336cc89-2061-4e93-8497-fd982de720ef.md) · *ft*
+- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](a3999493-a491-41c3-824c-c60d4686f81f.md) · *ft*
 - [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](a85c4c51-455b-4fa7-b4c5-a5516915d8f4.md) · *ft*
+- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](ad27773b-7593-4914-aacf-c944aa4fb0a5.md) · *ft*
+- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](af3adb31-0757-4d33-a6be-1ae0247ffbac.md) · *ft*
 - [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](c6f072cf-e3f7-4a04-94f3-83c24a80f8fd.md) · *ft*
+- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](ca1c05ef-e6f0-49ba-8e47-d539dc885e10.md) · *ft*
 - [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](cea57072-1a4d-4f87-91a5-63cc6a9b7d53.md) · *ft*
 - [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](d11cf297-13f2-4b40-bc0b-3731ad57d71d.md) · *ft*
 - [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](d676bb95-2e08-488e-aa97-78f257b8f3e0.md) · *ft*

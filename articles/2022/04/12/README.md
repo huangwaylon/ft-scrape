@@ -1,6 +1,6 @@
 # 2022-04-12
 
-131 articles · [April 2022](../README.md)
+151 articles · [April 2022](../README.md)
 
 - [Letter: NHS is not run for patients and, sadly, ’twas ever thus](660926ac-339c-43c5-a03a-4887460ab633.md) · *ft*
 - [Letter: Another reading of origins of the non-dom exemption](17c41e9f-c9a3-4c5c-8ba4-fada88af9bdb.md) · *ft*
@@ -10,6 +10,7 @@
 - [The great medicines migration: how China controls key drug supplies](10ffe24b-9637-462b-9f91-2c85fa03cf5f.md) · *ft*
 - [Belgian shipping heir hits out at plan to create world’s largest oil tanker group](e4b8d708-5ebe-4322-9552-05a35cf30983.md) · *ft*
 - [BA and easyJet can’t play blame game over flights chaos](6fcb215c-6941-44d6-b64e-14d349e585da.md) · *ft*
+- [Fanatics plans more deals as it seeks complete sports experience](4fa72ae8-7fd5-4412-bf21-1f2dc5574776.md) · *ft*
 - [Tech stocks: cash, not growth, leads share prices](a526b822-8e60-4bdd-b6f2-2da00ab618af.md) · *lex* (technology)
 - [US orders non-essential consulate staff to leave Shanghai](a5fa8730-0e36-4a77-97cf-718b7f9d4266.md) · *ft*
 - [The glow getter behind cult brand Ami Colé](367587e7-680e-42ce-baab-3a1b00adbb8e.md) · *ft*
@@ -19,12 +20,14 @@
 - [Letter: Act now on food stocks to avert famine](4700b156-c024-4322-93fe-d31bb52e7940.md) · *ft*
 - [The rise of conservative shareholder activism](96d7a20d-2962-4d00-9d06-f0d8fb2e9bcd.md) · *ft*
 - [Weak yen hits demand for Treasuries as traders weigh up hedging costs](befedfdf-6738-48e4-9b00-56879485e05d.md) · *markets*
+- [Must love dogs, and other lessons for the return to real-life dating](0dcb13de-a70a-4abf-9031-608067d9e2fc.md) · *ft*
 - [Higher ground: a taste of the coffee revolution brewing in Miami Beach](413ea6a6-4483-4012-aec6-40f1a8e79403.md) · *ft*
 - [The rise of conservative shareholder activism](b8096a7c-781e-483d-873a-67e8feda2c72.md) · *ft*
 - [Further reading](4fbf54d8-2380-44df-9aaf-13b66a0ad221.md) · *alphaville* (markets)
 - [Leveraged buyouts are back, baby](2ef1752e-226d-4dc1-a604-8d8661a28898.md) · *markets*
 - [King Dollar is in no danger of losing its world financial crown](dec25b43-3548-4be6-9a7c-57286b266dcc.md) · *markets*
 - [The oil giants drilling among the giraffes in Uganda](e1670042-11bd-4c68-9bde-a599d94bd8c0.md) · *markets*
+- [A Brief History of Equality — the newly optimistic Thomas Piketty](5875912b-6ea5-4dbe-af9f-6ea1591a5499.md) · *ft*
 - [iShares trims management fees on $200bn in emerging market and bond ETFs](34a4e9a4-1285-4686-aad1-bf43de327aab.md) · *markets*
 - [Hedge fund trader who won big on GameStop backs energy stocks](27fed2a8-7a3e-4cd6-81e5-04e20eb337ec.md) · *markets* (equities)
 - [Zurich Ballet relishes Crystal Pite’s gift for collective emotion](ee9c2b62-665d-45ba-bcdd-6b6389378b4d.md) · *ft*
@@ -33,11 +36,13 @@
 - [JPMorgan succession rekindles US debate over ‘imperial’ CEOs](a4703c18-8ed2-457c-8120-d995e46fac7d.md) · *ft*
 - [Mélenchon the kingmaker: Macron and Le Pen count on far-left votes in battle for French presidency](d85546db-9b52-4aa4-a017-0368a104895b.md) · *ft*
 - [US airlines seek end to Covid mask mandate despite passenger wariness](f66513ae-182e-4e3d-bd2b-b71447de2931.md) · *ft*
+- [Dutch seek more support for ICC’s probe into Russian war crimes](5dab1dcf-2add-4a65-a156-7511e8ff5854.md) · *ft*
 - [Why retail investors shouldn’t overdiversify](663c0166-270a-4442-beb9-11468f5eb1a0.md) · *markets* (equities)
 - [Why the middle-class capture of apprenticeship matters](a90913f1-9f05-46a3-a3b3-e7dd4752ed38.md) · *ft*
 - [What the Rolling Stones roadies can teach you about money](80642963-f978-4868-a1b5-e7769b80cc3b.md) · *ft*
 - [Sanctions bite Russia, hard](4f2e7d17-9f09-48af-900c-4b149e1f9c4e.md) · *unhedged*
 - [Austrian chancellor tells Putin his soldiers commit war crimes](57070835-d327-4470-a6b3-a38866e0c105.md) · *ft*
+- [Honda defies electric vehicle mania to bet on hybrid cars](313cd95e-4ded-47a9-a06b-50e8e520e714.md) · *ft*
 - [UK unemployment drops to pre-pandemic levels](c1145c4c-f1a1-4309-a231-37676ec3ce6e.md) · *ft*
 - [Deloitte under investigation by UK accounting regulator over Go-Ahead audits](7c4979df-1fc5-419d-80ec-241a97da381f.md) · *markets*
 - [EasyJet hit by wave of staff sickness as pressure grows on travel industry](7d2239fc-c6ae-4b6f-ac0a-39a648819ea1.md) · *ft*
@@ -62,6 +67,7 @@
 - [Boris Johnson, wife Carrie and Rishi Sunak fined over Covid lockdown breaches](d37b20a6-04f4-47af-9d37-a81157ba173f.md) · *ft*
 - [What can the Rolling Stones teach us about financial literacy?](f69c06d1-c8f4-4fcd-a965-1090fbe850c7.md) · *ft*
 - [Lloyd’s of London shuts headquarters after fossil fuel protest](ee7cdb7c-43cd-497e-9786-cfd5f2eeac7d.md) · *ft*
+- [The private market “supercycle”](c0253473-1996-4240-91a3-08a90cb89100.md) · *alphaville* (markets)
 - [Deutsche Bank/Commerzbank: shareholder sale raises questions about German risk](e9f66942-a441-4ce6-a9c4-2f58b5610439.md) · *markets* (equities, lex)
 - [Australian minister flies to Solomon Islands for urgent talks on China pact](9da02244-2a10-4f18-a5c5-e88b14a2530b.md) · *ft*
 - [Glencore’s $5.2bn round trip to nowhere](87a87e84-f342-407f-a0da-ea9441ffb03e.md) · *alphaville* (markets, equities)
@@ -83,12 +89,14 @@
 - [Credit Suisse investors advised against absolving executives after year of scandals](e62a80ae-73d3-4545-96b2-191d800691b9.md) · *ft*
 - [Celebrities backed by private equity to build consumer and tech brands](c39708bd-1328-4a8f-94a2-2b857e48ef40.md) · *markets*
 - [Frances O’Grady to retire as general secretary of UK’s Trades Union Congress](a355b10f-cece-4766-8710-a7e54832e12b.md) · *ft*
+- [German president scraps Ukraine visit after admitting he would not be welcome](eac064fe-713a-4a4d-ab70-e9cba835c355.md) · *ft*
 - [Ignore the metaverse. The real value in gaming is intellectual property](e156c39a-fc8c-4970-8318-ec307d0bee5f.md) · *technology*
 - [Unite members back strike action at FCA in dispute over pay](6e5d024d-fcf7-4a63-983d-6f1f79fff74c.md) · *markets*
 - [LBO finance: buyout groups push into lucrative private credit](29f6cf4b-72ac-486d-a7cc-d772e92f5569.md) · *markets* (lex)
 - [How will UK’s fixed-fee scheme for antibiotics help tackle the growing health crisis?](e191f6cd-7af3-4baa-894d-b2ccf240f891.md) · *ft*
 - [LVMH sales jump despite fresh Covid-19 lockdowns in China](a3808171-2934-407c-a21a-b06660e8c7ac.md) · *ft*
 - [A British government squanders its legitimacy](252d07fc-5d56-4365-9ce2-8c6a5c32b58d.md) · *ft-view*
+- [UK prime minister and his chancellor humbled by ‘partygate’ scandal](f2a85ca3-be2d-4148-9945-e1b2b864bece.md) · *ft*
 - [FirstFT: Fed official says it is ‘fantasy’ to think modest rate rises will tame inflation](e3386d99-80f8-4c5c-9368-fa5763ad8413.md) · *ft*
 - [Pentagon to meet top arms makers to discuss stepping up aid to Ukraine](cd705814-287d-44aa-a5d6-05bc99b81ea5.md) · *ft*
 - [Breaking the silence on disability in the workplace](1a5a5f37-4036-483d-9985-15e59daf9f75.md) · *ft*
@@ -98,14 +106,24 @@
 - [Letter: Boards must act on carbon emissions disclosure now](9ad3d96c-4138-48a8-b2c2-82a12e515520.md) · *ft*
 - [FT Crossword: Number 17,068](77de2229-ced1-46cd-9c6f-9bef6d624880.md) · *ft*
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](03297a47-4265-4e2b-9717-db75c00efc8a.md) · *ft*
+- [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](0acbf243-30ba-462b-a804-93a355e8be13.md) · *ft*
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](0ef3bdb8-7f0c-47b6-b7d0-72399520d5fc.md) · *ft*
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](124163d3-dfb2-4854-933c-5b6eeed2ebba.md) · *ft*
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](128d35cc-5a0f-4c6e-810e-6819ea835e07.md) · *ft*
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](16ab216e-878d-4a2d-8ee1-0fc25720a0b5.md) · *ft*
+- [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](18e4b0e6-7878-454b-90b0-b7115f18e77d.md) · *ft*
+- [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](1a92df12-fcf4-487e-b474-fba2b3043cc8.md) · *ft*
+- [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](1ccf96d1-6715-4065-9295-319915dc421e.md) · *ft*
+- [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](1fe5964a-e310-4824-b019-85cdb13fd124.md) · *ft*
+- [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](20520a00-1017-401b-9c8c-394961be243f.md) · *ft*
+- [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](2068f8f2-a4df-459c-aefb-dfd1fdaf0901.md) · *ft*
+- [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](2619e1fc-1cc9-4dd6-a266-70723c15f536.md) · *ft*
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](2c77210e-5068-4bad-bd48-2ed63e210692.md) · *ft*
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](2c8e66f6-b660-4c30-af63-843efe2f31ea.md) · *ft*
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](2f0c4131-886c-483b-8af5-c1aa18e1e7ba.md) · *ft*
+- [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](2f324702-3c02-49d3-b08b-3177479e7c51.md) · *ft*
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](3367e7a9-3968-4554-8ca0-0714962c3d29.md) · *ft*
+- [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](37c1f679-f84a-4d55-9386-5a920eff8663.md) · *ft*
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](3acbc616-80c4-4bc1-93e0-10f2736e555f.md) · *ft*
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](3bfd6d85-4196-4ed8-92f8-797ce7bb0c0d.md) · *ft*
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](452f1219-0d72-4425-87fa-c2076402496c.md) · *ft*
@@ -122,9 +140,11 @@
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](a070b772-91ef-4360-a4d3-7bb94ec66886.md) · *ft*
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](a648d15a-9776-4c58-acf9-e48118e96f5a.md) · *ft*
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](acac2b25-a544-4eee-bb31-3ebde302c654.md) · *ft*
+- [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](ad1f142b-1664-48c5-893b-ac3f248284dd.md) · *ft*
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](ad9fe5ee-9467-4e66-81f7-5d1ee1af5a60.md) · *ft*
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](ae00c168-ea75-4815-a494-9c7ef9881f74.md) · *ft*
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](ba86b916-e5a4-4d17-ae5c-12dc14d7320e.md) · *ft*
+- [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](cb60f369-68ef-4d52-8f4b-075596f2a69d.md) · *ft*
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](cbfe40b2-0afb-4b45-bb58-48fb6fe6522e.md) · *ft*
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](d1f24179-9928-4c30-ae17-575168b956b0.md) · *ft*
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](dbb1a80a-40d0-4716-b4c5-60baec6543c7.md) · *ft*

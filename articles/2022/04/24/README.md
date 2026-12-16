@@ -1,6 +1,6 @@
 # 2022-04-24
 
-63 articles · [April 2022](../README.md)
+79 articles · [April 2022](../README.md)
 
 - [‘Squid Game’ and K-pop fuel South Korean marketing push in Japan](a959375c-49b1-4f5f-9828-9440db2a2d2e.md) · *ft*
 - [Why it took the UK a long time to become a Russia hawk](d71cefb5-17e3-454c-b3fd-5acaea7f0834.md) · *ft*
@@ -23,6 +23,7 @@
 - [Elliott investment in travel group is rare bright spot for Spacs](a0add787-c308-4172-a341-f2db1fe48341.md) · *markets*
 - [How Amazon’s unlikely union reflects the changing face of US labour movement](52d94def-fe4a-487e-af87-1807232ed377.md) · *ft*
 - [Germany has a special responsibility to stop Putin’s evil](c76fa2e0-984a-4206-8207-b0f7b68432e0.md) · *ft*
+- [Crypto industry’s Super Bowl ad blitz comes up short](feb76586-065e-41a7-9903-de5e62aec2fd.md) · *markets*
 - [Did US economic growth slow at the start of 2022?](51453e09-4678-4801-9146-5b037d58b6f0.md) · *ft*
 - [Fundraising takes Cambridge venture investor to $1bn of assets under management](50ea6aa7-c6c9-4c61-9327-f1f81a9c3201.md) · *technology*
 - [Politics class: Why does it matter if a PM lies to Parliament?](d77a4fc6-0dc4-4944-a69a-196cc8898b36.md) · *ft*
@@ -38,6 +39,7 @@
 - [Tower block developers scale back London projects over higher costs](4c83a869-9606-4478-b794-86211ad59ce1.md) · *ft*
 - [Economics class: Pound slides to weakest level since 2020 as British retail sales fall](e927fceb-67bc-40f1-9a1f-755b563bb722.md) · *ft*
 - [Victory for Macron is not an instant cure for all France’s ills](b3750b6a-c3c6-45b9-9f73-df9b168d07ad.md) · *ft*
+- [FirstFT: Macron vows to heal divisions after winning second term](71b1c688-4a93-43ed-897b-4a0f62ac47cd.md) · *ft*
 - [Letter: Trump influence wanes as clamour over election fades](27d7f2be-7a07-4ac1-a81f-946d7528df08.md) · *ft*
 - [Letter: Applause for a columnist who knows her subject](2c2f86e2-4c5b-470e-8129-33308de280dc.md) · *ft*
 - [Letter: Population politics from Black Death to the present](2d365175-b092-4d6a-8eb8-c32759709e22.md) · *ft*
@@ -46,20 +48,34 @@
 - [Sri Lankan businesses struggle to remain open as fuel prices surge](413a7878-17e9-4d8c-ae2c-193f55048d40.md) · *ft*
 - [Half of UK small companies say rising costs will hit growth](b4f75596-4fa8-4d92-989d-088413aa3a72.md) · *ft*
 - [UK travel rules to curb Covid were ‘disproportionate’, say MPs](69245956-1038-4df5-a2b9-fe8315c3caab.md) · *ft*
+- [Emmanuel Macron’s victory masks France’s ‘fragility’](b9f41cef-f5f8-4013-bdc2-196990b5f840.md) · *ft*
+- [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](02a31161-20ac-488a-a743-5ab37ff1117a.md) · *ft*
 - [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](15875cb4-73a2-4f44-b910-944eb02e24c6.md) · *ft*
 - [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](1d49374d-104c-425e-b53d-06a353a63a5d.md) · *ft*
 - [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](1f0b79d3-ea11-438f-a1ba-33bbd6e49ad9.md) · *ft*
 - [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](1f294003-665f-471a-863a-93cc987bc13e.md) · *ft*
 - [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](2158e022-efaa-4dfd-9be7-454ce2a2fa88.md) · *ft*
 - [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](3197c4cd-7e3c-4245-8924-c8beb00a397b.md) · *ft*
+- [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](31bda378-6f90-4f80-acad-7620dad6a548.md) · *ft*
+- [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](3649b100-0911-4a12-9d0b-8e0bb6d93f9d.md) · *ft*
 - [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](3ab8b37e-c5fd-4686-9673-0e0b6dee9ce1.md) · *ft*
+- [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](3b0e64fd-886d-499d-be9f-e56bc80678f2.md) · *ft*
+- [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](441fa0be-6ae2-4b83-bff9-471f505da082.md) · *ft*
+- [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](48d48d1b-d3ab-441b-be73-83ce37f627a2.md) · *ft*
 - [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](5478d0ba-84d6-451e-8394-d958110dce98.md) · *ft*
+- [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](5593dc9e-5ca4-4165-80a8-92662b3cf8bf.md) · *ft*
+- [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](689fc030-cc50-448e-b264-4e4f4dae2710.md) · *ft*
+- [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](692a16c6-6558-449f-8653-c91fb8ec411e.md) · *ft*
+- [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](7e736b37-fbd3-44e5-baa6-475519b94b53.md) · *ft*
 - [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](95d88078-6fbd-4dac-b62c-15ba37008a23.md) · *ft*
+- [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](98f85fc0-9834-491a-9ea2-b625b7f6f077.md) · *ft*
 - [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](a20a13cc-7404-4357-88de-f39f5e9f628f.md) · *ft*
 - [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](a8594e68-d23a-49ab-b33f-af894afcddd2.md) · *ft*
 - [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](a97583f5-9b2c-41f0-ae83-11f769d3fef2.md) · *ft*
 - [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](adda51f8-64b3-4321-a753-01f864f863b2.md) · *ft*
+- [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](b0f56030-5fa2-4fe5-95d9-4c1b1e69caf6.md) · *ft*
 - [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](b1440003-aab8-4358-bb72-ac1354882c64.md) · *ft*
+- [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](b3fd6edb-995c-4bdd-891e-c58f9c0f64db.md) · *ft*
 - [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](b9988a0d-0290-4055-bedc-598e393180ef.md) · *ft*
 - [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](c4d95c77-82f1-47c0-a966-22c7c96a46a6.md) · *ft*
 - [Live news updates from April 25: Twitter accepts Elon Musk’s $44bn takeover offer, US pledges further military funding to Ukraine](ceed6d09-734c-4e87-bb8d-62c8c3d37723.md) · *ft*

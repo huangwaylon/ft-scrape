@@ -1,40 +1,59 @@
 # 2022-05-03
 
-99 articles · [May 2022](../README.md)
+143 articles · [May 2022](../README.md)
 
+- [Shipping heavyweight Japan tables carbon tax proposal for the industry](ae5893a1-4a7e-4152-8fb2-65679ebc73c4.md) · *ft*
+- [Qantas announces direct 20-hour flights from London to Sydney](d5bbfe7a-ac75-4a96-a597-1f57310076cc.md) · *ft*
 - [Singapore’s next leader faces challenge to be friend of both east and west](f5f2cb75-b4c2-4839-8942-63ec2a14a366.md) · *ft*
+- [Citi acknowledges trading error after flash fall in some European shares](65b2e34e-3b30-4f1d-ad59-67f9d91d83a4.md) · *markets* (equities)
 - [Can the Conservatives hold on to their flagship London council?](0bd76e3e-719e-42ff-b30a-a33083e14e32.md) · *ft*
 - [UK ministers ditch plans to empower tech regulator](bc4cc9d4-3ff8-49da-9279-2dba23b54ec0.md) · *technology*
+- [Fusion start-up Tokamak Energy calls for investment into nascent sector](df82003b-d831-4147-865b-5c4d636d2b9d.md) · *ft*
 - [CEOs get a taste for the frontline experience](72988bd0-c705-4ad3-a62a-7984575ed01a.md) · *technology*
+- [US Supreme Court set to upend abortion rights, leaked document suggests](3f1abbd8-4eb8-41c5-8fdf-784c8298d980.md) · *ft*
 - [How to manage stress and anxiety at work](b1df2042-7a74-487c-a340-c00bf901b934.md) · *ft*
+- [Letter: Energy efficient consumer behaviour ticks the boxes](ea1d7fe7-bec8-456f-a9c7-8415cb3510d7.md) · *ft*
 - [Letter: Reading the FT taught me China was not investable](9b60eb6a-ec19-42cc-9577-b874100d18ef.md) · *ft*
 - [Letter: Auto enrolment’s success is down to Adair Turner](eaac850f-8fb2-43fb-bccb-39965f648f21.md) · *ft*
+- [Letter: BoE needs a textbook for policy in time of inflation](5b217ad6-8669-4cf5-9669-b2f9b7e435a9.md) · *ft*
 - [Letter: Covid loan fraud has lessons for future stimulus initiatives](16715c9e-d1a6-4897-8864-184cef1cb615.md) · *ft*
 - [Mortgage basics: how do we buy our first property?](04fb845f-cda7-4329-859d-a3d5a931ce2f.md) · *ft*
 - [Federal Reserve poised to raise rates a half-percent](9523df31-1abc-443d-b0b1-ca1c06d705b5.md) · *ft*
 - [Austria says EU must consider radical treaty change over Ukraine](b5f055f4-af8a-467f-8f49-ffeebc829efe.md) · *ft*
 - [Ukraine war casts shadow over Transnistria as security alerts sow fear](cb2169d3-7335-4e82-906e-10b1d47d1aa5.md) · *ft*
 - [Coffee: frothy latte prices still add up to small beans for growers](6a0af98c-471e-42de-ac56-1fe7d127802b.md) · *markets* (lex)
+- [Would a Sinn Féin victory open the door to a united Ireland?](d69b1aa0-e4db-432b-99df-1936be33f790.md) · *ft*
 - [Federal Reserve poised to raise rates a half-per cent](154d6aac-cd5b-447b-97b4-60df4601d62a.md) · *ft*
 - [ProSieben chief makes light of German media consolidation talk](b1fd1b19-60d8-482f-83fb-2f12ad906ccf.md) · *technology*
+- [Oilfield services bounce back as US drilling boom gathers pace](8ef3bde4-2ebb-4eb8-bf8e-bb8f43f9a2fc.md) · *markets*
 - [The consequences of a marked-to-market world](e52800cf-0457-4bd6-a9e3-dd822000574b.md) · *markets* (equities)
 - [Rarities delight as Rattle dusts off Weill treasures and Uchida champions Kurtág](19a8b16f-649b-423f-b08d-6fc3e31216ea.md) · *ft*
+- [Rot festers in the lower depths of the British labour market](207d0fc4-7044-494e-ad83-65a312b20be3.md) · *ft*
 - [Fed reaches for its ‘hatchet’ to attack galloping inflation](d7f8eac6-40c4-4d0c-a9ee-e45d8f8b3472.md) · *ft*
 - [Further reading](2434fc82-a502-4565-a5b1-1c7572db2552.md) · *alphaville*
 - [Ofgem spends millions on advice as it battles soaring UK energy costs](cda3eabc-001a-481c-8969-ce52bf1c873e.md) · *ft*
+- [Horn of Africa ravaged by worst drought in four decades](081ac952-48a0-4f67-a597-16b4a98921ba.md) · *markets*
 - [Guyana aims to avoid oil curse by spending on health and education](cc2642c5-7779-41c8-adb1-d86c1f01b6f1.md) · *ft*
 - [US regulatory scrutiny of ‘complex’ ETFs prompts fears of crackdown](dc010d13-8f96-4eb5-b229-8a17fe397c06.md) · *markets* (equities)
 - [Buffett casts a long shadow over Berkshire](d209aec7-6486-46ca-be89-c3215b77865f.md) · *technology*
+- [Stonepeak invests €1bn in private schools operator Inspired](5f8ee1ed-b229-4bb1-a9ae-bf96f6c6159d.md) · *markets*
 - [Deana Lawson at MoMA PS1 — spellbinding images of imagined lives](6169fc48-9fb2-4826-90d5-c376616db5fd.md) · *ft*
 - [China’s Xiaomi shares dip after Indian authorities seize almost $730mn](1aedc7bc-71e2-4eee-96ad-26d8846b7c20.md) · *technology*
+- [EU inches towards end-of-year oil embargo on Russia](5417e701-48ec-4e69-aa02-f8f125d0b389.md) · *ft*
 - [Chinese state media report on ‘Ma’ detention sparks Alibaba sell-off](3d039e4c-a3bd-4df3-a8b2-edebd04cfb2c.md) · *markets* (equities, technology)
 - [Searching for the bottom](d24fffdc-7126-4158-a911-8aade4f9e90c.md) · *unhedged* (markets)
+- [BNP Paribas benefits from trading surge as profits jump](9892647d-c4ca-431d-b315-7c232d859730.md) · *ft*
+- [Australia raises interest rates to tame inflation ahead of general election](d2fa0b37-6fd9-4b70-a39c-fbb80f0e16a2.md) · *ft*
+- [BP’s bumper earnings stoke new calls for windfall tax](6f584312-d760-4978-9be0-4897cbc8b172.md) · *markets*
+- [Raising Arizona (rescue debt)](22fc7a64-344b-4dce-a300-29bbfeeb3489.md) · *alphaville*
 - [Elon Musk: The Boring Company’s plan for high-speed travel is off to a slow start](c1215bce-4b9b-48c2-9061-e98343a47545.md) · *lex* (technology)
+- [The forthcoming by-elections could unravel the Conservatives’ game plan](b3e92bc4-0b78-4186-b2c3-98b641ef717d.md) · *ft*
 - [US stocks rise and Treasury yields mixed ahead of Fed move](af61ea0d-bddd-437f-8963-12a7bdd51c32.md) · *markets* (equities)
 - [Donald Trump-backed candidate wins Ohio Republican Senate primary](e66fb87d-dd75-4cea-83ff-eeef986b0944.md) · *ft*
 - [Money Clinic podcast: How to buy your first property](1349a9d4-c059-43b5-b75c-03626f4396b0.md) · *ft*
 - [Fjord focus: exploring Norway’s Sunnmore Alps](ba36eb1f-e06e-4fd7-a9ff-9bbf87f00960.md) · *ft*
 - [Morrisons takeover set for approval from regulator](7fb5f5d7-a397-4300-b0f3-90387ddb292a.md) · *markets*
+- [Boris Johnson admits government ‘can do more’ to help with rising bills](5fecc1cc-8619-4b31-9890-6cbf16388d6d.md) · *ft*
 - [Adventure game Norco draws on life in the American South post-Katrina](0326d115-c124-425f-8b3a-8325d57973a2.md) · *technology*
 - [Can the west choke Putin's petrodollar pipeline?](e18dcd63-67e7-4e24-b744-99af6e77524a.md) · *markets*
 - [How the Fed lost the plot](53358427-a244-4a1c-9ab6-3706f7ebda6c.md) · *ft*
@@ -43,6 +62,7 @@
 - [Mercedes and BMW offload car-sharing venture to Stellantis](5a5351eb-3007-4268-8636-6a4f42ee9a57.md) · *ft*
 - [Contract bridge: ambitious slam contract relies on close count of opponent’s hand](2e395c28-bf9a-4711-acee-79a64102b33b.md) · *ft*
 - [Met Gala — pure-gold looks on New York’s glitziest night](ac489504-db96-486c-9a00-7766ebee1d70.md) · *ft*
+- [Mario Draghi urges EU to deepen economic integration in response to war](17276897-970f-4451-85bd-7a685cec0894.md) · *ft*
 - [Hong Kong loosens Covid rules after sharp economic contraction](f369920b-1873-437a-a412-994bec50b8fb.md) · *ft*
 - [Inflationary pressures take toll on British manufacturers](ca77dfd1-d379-47af-b99a-ebf026730825.md) · *ft*
 - [Amazon growth warning hits shares of warehouse owners](bb3e1b85-6a22-4c73-830a-664e6b7c60b4.md) · *ft*
@@ -54,19 +74,27 @@
 - [Beware malaria risk from efforts to cool the planet](dfa25b5e-3df0-4ec3-8fb1-dce0de9364e7.md) · *ft*
 - [Joe Biden calls on US Supreme Court to uphold Roe vs Wade following leak](56a5de0c-cbda-46dd-b6f0-939591b25346.md) · *ft*
 - [BrewDog chief to hand £100mn of his personal stake to staff](134f78ef-1291-4bb4-af0f-75ef99994a5d.md) · *ft*
+- [Russia’s war tests Europe’s moral mettle as much as its economy](380482b2-6d25-4cc9-a3cc-7c8c832a46ef.md) · *martin-wolf*
 - [Why Burgundy is becoming laissez-terre](730a3060-33c2-4eaa-865b-576cb7191199.md) · *ft*
 - [Dua Lipa dials up the disco escapism at pulsating O2 Arena show](e2ee54d7-2393-4680-b6cc-531969a72f39.md) · *ft*
 - [Bounceback UK Covid loans used to fund Isis, court told](00cce9e9-9252-466a-8001-3ca68d920247.md) · *ft*
 - [Record 4.5mn US workers quit jobs in March as labour market tightens](3a16e4e9-3bbd-4715-b29d-abc36abacbf0.md) · *ft*
 - [BNP Paribas: investment banking leads the way on profits](a1dee62e-fdcb-45f4-a2ee-936524e090a8.md) · *lex*
 - [That Citi flash crash revisited](3089d32b-1535-4f13-9411-c31b12486e4d.md) · *alphaville*
+- [Office housework, statistics teaching, MBA careers advice](36320d56-15ef-4126-ba72-ec20ed263a4f.md) · *ft*
 - [Estée Lauder cuts sales forecast because of China lockdowns](fd0b1f23-3f59-4ed0-bb15-198d0a40181f.md) · *ft*
 - [Yorkshire gold dealer helped launder £266mn in cash, trial told](118b44d8-6a2a-4498-979c-9a72ca53c97b.md) · *markets*
 - [Apple gets tap from EU on payments](a1a57d1f-68f2-48c2-a3a1-d8d4b9d71ccb.md) · *technology*
+- [Estée Lauder: cosmetic company faces more bad news](106f404e-23a6-45fc-978d-385613c41c3a.md) · *lex*
 - [Elliott/ Western Digital: private equity megafunds leave tech laggards vulnerable](734bcb3d-68fd-42dc-8e15-e2c9c585d0c6.md) · *markets* (lex, technology)
+- [An EU oil ban is a tightening noose on Russia’s economy](7505525e-55c3-48d2-bb0b-e6d3f3e952b2.md) · *markets* (ft-view)
+- [Tiger Global slumps more than 40% in first four months of 2022](31ff7d44-f8a4-4cde-989e-50aa08301155.md) · *markets*
 - [Starmer dismisses Covid rule breach claims as political mud-slinging](df79f28e-1b9e-42a5-82c4-19871850d430.md) · *ft*
 - [Basketball star Brittney Griner ‘wrongfully detained’ in Russia, US says](cfd055c6-caf8-4a6c-8936-2243355c5237.md) · *ft*
+- [China’s independent refiners start buying Russian oil at steep discounts](4f277a24-d681-421a-9c94-29d6fd448b20.md) · *markets*
 - [Backlash over Supreme Court’s draft abortion ruling offers opportunity for Democrats](aa6eb683-7caa-44bc-a4af-1a2617ebfdf7.md) · *ft*
+- [Aston Martin to replace chief executive with ex-Ferrari boss](23f86720-8209-40b3-8e82-04c707de9c33.md) · *ft*
+- [FirstFT: EU proposes ban on all Russian oil imports](f53b0563-4093-43ca-a5cc-39fc4b9def02.md) · *ft*
 - [Help! How can I make the office more enticing for my staff?](b1c2410f-0f10-4e65-8391-d07979c459f0.md) · *ft*
 - [BMW and Audi suspend shipments by train to China](0985b322-c2b3-4148-9815-699fc1e3a18e.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](154f8408-c7b2-4a32-b3d3-f560805fd440.md) · *ft*
@@ -80,24 +108,40 @@
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](46e13325-43a5-4601-bd46-1b21235d9a87.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](4c34c850-c653-4e4f-b2b6-70eaa0cf4ce1.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](53d3c076-041f-48fa-b84d-eedc710ad849.md) · *ft*
+- [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](5860cea3-42f7-4042-aa04-e66fd11177e6.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](5a6747ea-261c-4fb4-8905-7e5bb1157290.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](5e94a236-de77-48c7-a8b9-835a98a02614.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](6239dc6d-464e-452c-bdcc-0c1d8b46eeff.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](66f26b40-956c-4347-a0f9-fa2ff3e9b7e1.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](69efca97-400b-442a-961f-353e83328794.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](6b1c8426-2a1f-4861-881c-9e308e0a4355.md) · *ft*
+- [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](6bc936e2-ba31-41ff-82b2-577b4423d4f9.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](6d0f81ca-5f1b-4980-8f05-9e4f9b884348.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](72328647-341f-45f9-9866-6d704c6cdce1.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](7ca0e791-2d47-4c79-ab6a-16d840143e22.md) · *ft*
+- [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](7d2e9b9c-a777-487a-bc51-11b66e9cf907.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](7ed4b806-1bf7-4d4a-845c-692994f1fc8f.md) · *ft*
+- [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](7fbe561c-a1fa-4b6e-9924-d77c22b7f57d.md) · *ft*
+- [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](8a090b05-a285-4952-8212-b528ae86712a.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](8e711d67-6100-46df-bd2f-6abbd69d8b2f.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](8f7fd1cc-0dc4-477e-97b4-dcde06becb64.md) · *ft*
+- [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](b354a14b-7d91-4146-8519-010a3f005933.md) · *ft*
+- [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](c38ba958-ae3a-4359-801f-f449082e66d7.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](ce1a5dcd-8adb-4218-abc2-0302df8471fe.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](d2772dc2-fd29-433a-9285-c677902757af.md) · *ft*
+- [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](d6f7714b-47ee-4201-9287-4789e3daf7c5.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](d88727f8-d4cb-4fb6-9d72-2131bb5b84ae.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](dd7805b4-2490-422b-8c54-463dacab60a7.md) · *ft*
+- [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](de861a59-42f8-46fe-b7eb-e1ae26cb0691.md) · *ft*
+- [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](e03c388f-8033-4e78-8080-d07a1d903a6c.md) · *ft*
+- [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](e1d73a97-888c-43bc-a171-bfc242337f93.md) · *ft*
+- [Letter: Here’s an investment tip for these volatile times](86ab0e6f-23d5-4f83-9e5f-fb40d55f4c3b.md) · *ft*
 - [Letter: Namibia’s shifting sands reveal its troubled past](7d1df3a2-0359-4294-8844-defca93cd83a.md) · *ft*
 - [FT Crossword: Number 17,085](d6d920a6-1d30-4dab-8696-fb429bc6e212.md) · *ft*
 - [Letter: Why is it there are so few FT letters by women?](85529bbc-ab03-4fd5-ab86-db7308c1ea2a.md) · *ft*
+- [K-pop’s big corporate showdown boosts Korean activists](5202ee36-e2a3-45ee-a920-d91e0951e2bc.md) · *markets*
+- [Correction: Russian payment](12c9e0ec-4dd9-48ef-a4c9-1d11d74b260f.md) · *ft*
+- [The ghost of Marcos looms over a pivotal Philippine election](22a201b7-b0d5-49c3-8bb5-0dc848f0fead.md) · *ft*
+- [Correction: Chris Hare](8c14596d-9b5b-42b2-ae23-8b104208a140.md) · *ft*
 - [Correction: Money & Co](f46e3189-1651-4d64-b2c0-017c3f4f4e3d.md) · *ft*
 - [Correction: Luke Titus](a0495b8e-71dd-41bc-a8a1-65bfb108e398.md) · *ft*

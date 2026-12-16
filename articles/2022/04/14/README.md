@@ -1,6 +1,6 @@
 # 2022-04-14
 
-96 articles · [April 2022](../README.md)
+99 articles · [April 2022](../README.md)
 
 - [CLSA proposes moving flagship investor forum from Hong Kong to Singapore](787daf3f-a0da-4647-a269-c5c79b23f352.md) · *ft*
 - [Letter: How the NHS handles scandal is the real problem](d5a907e9-7256-4442-9668-30d135eb9fd9.md) · *ft*
@@ -58,6 +58,7 @@
 - [Venice Biennale: how do countries get a pavilion?](dbe8d297-113a-4202-99b1-ee6c49ca58d2.md) · *ft*
 - [Venice Biennale’s Cecilia Alemani on her female-led show and turning nationalism upside down](bee20ec4-e93c-40f8-bf41-57297cd74c5d.md) · *ft*
 - [Should Russian composers be banned in the wake of the war?](df30d89b-7333-4327-8fde-59e7dd0e1b14.md) · *gillian-tett*
+- [The viscerally thrilling cooking of Sessions Arts Club, London](7291a5d7-e426-400b-a943-0684c219af11.md) · *ft*
 - [Elon Musk’s $43bn Twitter offensive](94ae9101-05bb-4544-96cd-0ad54d217b68.md) · *alphaville* (technology)
 - [Elon Musk launches hostile bid for Twitter at $43bn valuation](e1b87776-2f7d-459d-9671-f3e58f79fc73.md) · *technology*
 - [The Age of the Strongman — Gideon Rachman on Putin, Trump and the rise of the autocrat](e9e73db0-4f21-4eb0-84b9-a528702fbe99.md) · *ft*
@@ -71,6 +72,7 @@
 - [Ericsson admits US fines ‘likely’ over possible Isis payments](7338a0f3-54d2-41f7-9e35-356bad48a5a8.md) · *ft*
 - [Morgan Stanley beats expectations as M&A and trading cushion impact of war in Ukraine](e8dd8edc-8ecb-49ce-b501-b364a1b56e11.md) · *ft*
 - [Barry Callebaut: shockproof chocs should egg on investors](8beac7da-14d6-4b21-9293-52bac3856634.md) · *lex*
+- [VW China sales hit by lockdowns and semiconductor supply problems](6f0d4a7c-d864-409d-8ce3-65f4dc997c89.md) · *ft*
 - [Ukraine war is ‘massive setback’ for global economic recovery, says IMF chief](945d68f2-dca6-4198-8475-fa254ad79545.md) · *ft*
 - [TSMC raises revenue forecast as global chip shortage persists](b2a2ae22-ab5f-4503-95c4-dd903576b585.md) · *technology*
 - [It makes sense to engage Putin’s tech exodus](4cc6f9dd-6265-4b7b-9a62-d0f48f4a905c.md) · *ft*
@@ -90,6 +92,7 @@
 - [Ashmore warns of growing inflation risks as clients pull $3.7bn](e01e56e1-82b0-40e1-b88e-fce1cc7c1323.md) · *markets*
 - [Ofgem warns UK energy suppliers over unjustified increases in direct debits](05570c88-2a77-4bd3-909a-80d993b7df8c.md) · *markets*
 - [US banks: Morgan’s solid virtues outshine Goldman’s glitz](adb1e914-6ac3-4f40-95ef-41d244ec70c7.md) · *lex*
+- [The big tech players are muscling into AI](6b8f92b5-97e5-4ef3-9f6d-fb0146bb8e70.md) · *technology*
 - [Elon Musk bids for Twitter: what happens next?](8c691cf6-742a-4d4f-b12a-8af42e6ec1d5.md) · *technology*
 - [Pakistan army dismisses Imran Khan’s US conspiracy claim](68e0e88a-8765-47c8-a925-4a5aaa23bc86.md) · *ft*
 - [Isis ‘Beatles’ member convicted in connection with hostage killings](74d611b8-97b4-4d19-93ac-48ca7af0b74f.md) · *ft*

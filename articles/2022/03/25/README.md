@@ -1,6 +1,6 @@
 # 2022-03-25
 
-136 articles · [March 2022](../README.md)
+145 articles · [March 2022](../README.md)
 
 - [Letter: Volume of mispriced debt recalls the crash of 2007](d1707e87-383b-4974-894c-4299f48bb7bd.md) · *ft*
 - [FT Crossword: Number 17,052](cc27e68d-b85e-46a4-937e-b40a798b53c3.md) · *ft*
@@ -9,6 +9,7 @@
 - [China factories set up ‘bubbles’ to ride out Covid lockdowns](e5966ff4-a084-4d21-9d1f-8221d191e9d8.md) · *technology*
 - [Rallying Chinese markets will not be a quick fix for Beijing](d6f412c8-1c5c-441c-99a6-67af903febb2.md) · *markets* (equities)
 - [Google/Apple: app fee changes do not mean lost profits](93d61ede-d640-4fc1-883c-53b587162075.md) · *lex* (technology)
+- [Letter: Crisis may prove Macron’s chance to reshape Nato](e8912868-d167-45c8-812b-acba8d1e80a6.md) · *ft*
 - [Letter: Refugee response is UK exceptionalism at its worst](7197a22f-1366-406c-851e-f9174d4a8fb8.md) · *ft*
 - [Letter: For easy familiarity, no one beats the Australians](47a43968-4de0-4d5e-9b2e-9d7e57ef9655.md) · *ft*
 - [Rishi Sunak accused of letting down poorest households](b905bfcb-5ffa-4ed4-9433-42da25a37637.md) · *ft*
@@ -41,6 +42,7 @@
 - [Muni bonds are suddenly not boring](474cc5fc-439d-45e6-99ac-2d40b57e219c.md) · *unhedged* (markets)
 - [North Korea claims successful launch of ‘monster missile’](b2602d01-86d3-47c6-b891-0358645da3d3.md) · *ft*
 - [EU leaders split on where to go next on Russia sanctions](c16578ea-d886-4eb0-9a00-ed101e97ebc6.md) · *technology*
+- [Rival top team at Generali sets out alternative plan to investors](d9f92ee0-feb7-4064-b139-56615cf48931.md) · *ft*
 - [Putin approved Abramovich’s role in Russia-Ukraine talks](260fb656-4010-4ffe-96be-a273ec87792b.md) · *ft*
 - [Zelensky urges EU to do more after warning of renewed offensive on Kyiv](8c4652e8-1892-4540-80c1-9d9c0de5fe57.md) · *ft*
 - [UK retail sales drop as shoppers hit by inflationary fears](16fb1921-022a-4960-a089-cdb9e1fb12d2.md) · *ft*
@@ -57,6 +59,7 @@
 - [Denzel Curry reaches for the prize with Melt My Eyez See Your Future](d0a8b7a3-9acf-4a6b-8683-ecd77957b306.md) · *ft*
 - [África Negra: Antologia Vol. 1 — riotous delights from São Tomé and Principe](624f1ad4-ebf0-41c4-9d1d-ba223a56bb08.md) · *ft*
 - [Pressure grows on P&O after ship held for being ‘unfit to sail’](fb4fb83a-f564-45c3-9178-5591c1858f4a.md) · *ft*
+- [No winners in Rishi Sunak’s fiscal drag race](daa853e0-29fd-4962-8be9-7b36dbbb70f0.md) · *ft-view*
 - [18 chic ballet-inspired buys](f1cfb050-2ec6-4636-81b7-a77ded245493.md) · *ft*
 - [This is Covid calling. We’d like to schedule an appointment](820b6b10-1946-44c5-916d-fa54a6fa9e49.md) · *ft*
 - [Why ruin a beautiful garden with evil, grey, synthetic furniture?](b07999ab-2fdf-4fbe-b6f9-e355d2b92d51.md) · *ft*
@@ -83,11 +86,13 @@
 - [What on Earth is Djeco Group?](63c80363-644d-4981-a144-c618144845e6.md) · *alphaville*
 - [Biden steers away from big change to US nuclear weapons policy](4c72b45d-37ac-431f-838c-cf8704cad6c3.md) · *ft*
 - [A tough test on Russia for the man who turned round Nestlé](f4394e53-0560-4f9f-b604-16d0a4484eaa.md) · *ft*
+- [Former boss of world’s largest sovereign wealth fund to join Deutsche Bank’s board](b1d10afb-211d-446f-8da3-9d303574e37c.md) · *markets*
 - [Sense and sensitivity: why books need to unsettle us](98717cb3-1fe8-4972-a561-a21d042eefa3.md) · *ft*
 - [Chinese foreign minister makes first visit to India since deadly border clashes](16172508-1f72-42f7-b7fa-7d8b3e896787.md) · *ft*
 - [UK Covid infections jump by a million in a week](03beeabd-427e-4c22-a79f-74e57a129c6c.md) · *ft*
 - [SoftBank finalising loans of up to $10bn from banks before Arm IPO](4f6f0f6c-5154-4dee-87db-9d72a5a06854.md) · *markets* (technology)
 - [Ferretti: yachtmaker is setting sail against political headwinds](a0a9efb2-2969-4ea9-a01a-4469ca6ad1d2.md) · *lex*
+- [SAP chair’s charity emerges as top investor in software giant spinout](ecaec3af-105f-44dd-b903-2db219f49ee6.md) · *technology*
 - [Coming soon, season 3, The US/China Tech Race](685ebe68-9991-4b90-8787-0e002431fe65.md) · *technology*
 - [The home in 50 objects from around the world #22: Welsh lovespoons](5baddac0-48c6-4cbf-8b6e-6802f689d654.md) · *ft*
 - [UK consumer: dropping not shopping as sentiment wanes amid higher living costs](47cb89d4-388d-457a-88db-12cb45ed539f.md) · *lex*
@@ -103,8 +108,10 @@
 - [Poland urges EU to unlock funding as cost of housing refugees soars](8620df84-9634-4404-9083-cf86e89a1f23.md) · *ft*
 - [A gardener nostalgic for lockdown](6abb2556-3f33-4425-bc52-2c02a0e7f32d.md) · *ft*
 - [US threatens to punish third parties helping Moscow evade sanctions](867dc0d2-fb7b-461e-9e54-0c545ccd8c47.md) · *ft*
+- [US Supreme Court justice Clarence Thomas under pressure over wife’s texts to Trump aide](ee4f93e5-9d6f-4ab1-ba47-34853d8c1f2f.md) · *ft*
 - [Elizabeth Finch by Julian Barnes — notebooks on a scandal](1ded5ad1-229c-43cf-b352-0c6100bbf03e.md) · *ft*
 - [Polina Kovaleva’s London flat and the task of tracing Russia’s dirty money](5bdcf1fc-eb26-42eb-95d2-8595efb20af3.md) · *ft*
+- [Russia says new ‘phase’ of Ukraine offensive to focus on Donbas](dd0a68fb-f52d-49b1-b514-ee0a8031a823.md) · *ft*
 - [Directors’ Deals: Is Purplebricks a ‘doer upper’?](5e731e3d-aae6-481f-9d70-5ebe85ca587f.md) · *ft*
 - [Investors’ Chronicle: Kingfisher, Saga, Dignity](0c02bd48-1c53-481a-a4c2-bc6e98294b98.md) · *ft*
 - [Postcard from Lake Como: a taste of la dolce vita](2d24f1d6-9d0d-454a-b19b-490b7d1f6559.md) · *ft*
@@ -113,6 +120,7 @@
 - [Spring Statement: Sunak misfires](f350328c-6363-4b85-b8de-41202d0cc421.md) · *ft*
 - [Brexit blamed as UK misses out on global trade rebound](021c629d-5853-4111-9600-ab5f0eb65a35.md) · *ft*
 - [Ukraine’s violent stalemate: how Russia’s offensive became a war of attrition](9e3711d5-c809-4164-8daf-616fc818196b.md) · *ft*
+- [‘No one is winning’: Ukraine war sparks tensions in Florida’s ‘little Moscow’](bb175d11-c4c1-4a38-90d0-f845b0d5cd3a.md) · *ft*
 - [Saudi Arabian comedy breaks new ground in portrayal of women](174a97ef-68e8-46d3-aae2-0bf091293381.md) · *ft*
 - [Italian authorities search for clues about superyacht linked to Putin](489e20e9-8bca-48e6-b840-806a890632c3.md) · *ft*
 - [Letter: Dressing girls in pink is older than you think](4064965e-f4cd-4df1-b7ee-a9cb8f0ca29a.md) · *ft*
@@ -128,6 +136,7 @@
 - [Letter: Recalling Putin’s Syria disinformation campaign](29fa29f9-8d14-474e-afcb-b8127f4b0d5e.md) · *ft*
 - [Letter: There’s still a price to pay for cosmopolitanism](92074641-8b84-4035-817d-ba7c7a07f04e.md) · *ft*
 - [P&O in dispute with pension fund over value of ships guaranteeing debt](3b00d18d-7525-4370-9b7b-bac713b685ff.md) · *ft*
+- [Boris Johnson’s carbon-cutting ambitions tested by cost of living crisis](b20b7c79-457e-4ba1-a6fe-ed2900f6d902.md) · *markets*
 - [The connection between SAP chairman’s charity and company spinout](aeda1e4f-ac98-43a3-b101-a6458847292a.md) · *technology*
 - [Soviet writer Vasily Grossman and the ‘ruthless truth’ of war](90f28261-6e19-4d4b-b1ce-e8b99a5a40fe.md) · *ft*
 - [The war that put Silicon Valley in its place](0c76474f-ece6-4395-80b7-18cc5df481e0.md) · *markets* (technology)

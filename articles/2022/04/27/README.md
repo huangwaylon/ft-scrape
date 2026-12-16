@@ -1,12 +1,17 @@
 # 2022-04-27
 
-114 articles · [April 2022](../README.md)
+148 articles · [April 2022](../README.md)
 
 - [Letter: Only Labour can change Geneva convention stance](719164b1-e7b8-42ef-a15e-291c45b06aa0.md) · *ft*
+- [Letter: Perhaps taxing billionaires can end the housing crisis?](f987c71b-dd68-4e08-8340-f0d2555743ab.md) · *gillian-tett*
 - [China policymakers clash over how to counter property slump](81f56d32-67fc-4dca-9591-e0add4dd9d67.md) · *ft*
 - [Private equity firms discuss potential buyout of toy maker Mattel](4f6b5ace-a10e-4cc7-8737-220a3ebc363a.md) · *markets*
+- [Ukraine war derails eastern Europe’s growth prospects](a9f4348e-2c0a-4803-95bf-a171bbf51254.md) · *ft*
+- [Alphabet: YouTube advertising miss presses pause on stock comeback](d61bc4bb-2748-4e4d-939e-b93ac3b15980.md) · *lex* (technology)
+- [Can Boris Johnson ‘level up’ England’s regions by improving bus services?](cce1749f-c50f-4ca6-af59-0cf33c2363b2.md) · *ft*
 - [Letter: Clamour to ban Russian culture has eerie echoes](df7e0f5c-a72e-49bc-b27a-7f3dbc1ac671.md) · *gillian-tett*
 - [Letter: Why UK should stick to Northern Ireland protocol](1e072be2-5df0-4191-aaf6-45a01f109e96.md) · *ft*
+- [Letter: Macron must harness social mobility to end populism’s appeal](1af8c8fb-6e15-4a5a-80d3-59594dc45056.md) · *ft*
 - [China’s moves in the South Pacific](b5e7ee61-06d9-4faa-b10e-92bbcd555d3f.md) · *markets*
 - [ECB opens door to July rate rise while stressing contrast with US](a4b63bca-252f-4a77-9415-a898975a0c81.md) · *ft*
 - [Melvin Capital’s U-turn reignites debate over hedge fund fees](8a6eb556-1b06-4a19-bbaf-7bb1e0e97c10.md) · *markets*
@@ -27,9 +32,11 @@
 - [Further reading](2f216955-684d-42b8-9a20-4e722fe21fed.md) · *alphaville*
 - [Germany accelerates decoupling from Russian oil](87fb223b-18d8-43a5-97cb-98b131744f1e.md) · *technology*
 - [North Korea’s ‘nascent hacker underground’ playing ‘cat and mouse’ with regime](e0dd3609-2b6d-45de-897b-39b153a5257a.md) · *technology*
+- [Credit Suisse overhauls top executive team](ef2dbc9d-e65b-49fa-91bb-0a4b2cf69bfa.md) · *ft*
 - [GSK beats forecasts on back of Covid and shingles treatments](808a428b-8a8c-4ff6-9e54-a6f2e9ed4cad.md) · *ft*
 - [Lloyds profits fall less than expected as revenue from rising interest rates boosts bank](17d92560-e07f-4ec4-87d5-9349ba3567d8.md) · *ft*
 - [Deutsche Bank profits hit highest level in almost a decade](e56c7094-91d3-48e5-b243-1f870a893491.md) · *ft*
+- [Soaring dollar pushes euro to five-year low](b81f2134-5fca-4447-8a46-3c86cb0da4c7.md) · *markets*
 - [M&G chief executive John Foley to retire](37a2b66e-9693-4fb1-a224-efa704bf8972.md) · *markets*
 - [European gas prices soar after Gazprom halts supplies to Poland and Bulgaria](a2eea1a1-f72a-43c4-aa93-4e5477b5ead4.md) · *markets*
 - [Wall Street stocks inch higher as Microsoft gains on earnings beat](39aacef9-24ba-4340-ae1d-34a171893589.md) · *markets* (equities)
@@ -40,6 +47,7 @@
 - [Indian government slashes LIC IPO by more than half to less than $3bn](2b3f7b62-f35f-416c-9633-0d9b2ecbc0fa.md) · *markets*
 - [Whitney Biennial review — quiet works triumph over noise and obsession](69240134-dc49-42b7-ac71-a125aa2878c3.md) · *ft*
 - [WPP offloads Russian business as sales rise](582961ec-68df-4468-8219-626c1a199510.md) · *ft*
+- [Kellogg to launch legal challenge against new UK rules on food advertising](c21a42c7-fbac-4d0b-a995-b4d8ff805bea.md) · *ft*
 - [Watches that start with the call of the wild](21a2f7e9-2487-4c4c-89b8-45c57318b087.md) · *ft*
 - [James Wong Howe — unsung hero of Golden Age Hollywood](c1973b97-6d41-4f5b-b752-066d83832547.md) · *ft*
 - [BASF to wind down in Russia and Belarus](20e53545-f70b-43fa-a265-98eb35d64136.md) · *markets*
@@ -56,43 +64,65 @@
 - [Denmark to send foreign criminals to Kosovo](42e396a5-82df-4e44-a883-18883fb880c3.md) · *ft*
 - [Russian gas/Poland: energy war slips toward mutually-assured debilitation](b5112167-fdd4-49fa-acd1-bf9bba95b68d.md) · *markets* (lex)
 - [UK government’s Covid care home policies were unlawful, High Court rules](4b0d9459-e9b8-47e8-96cc-0840a3051e25.md) · *ft*
+- [Spotify chief distances music streaming group from Netflix](9b5aac6f-c37f-4748-854a-83410cab24fa.md) · *technology*
 - [The populist strongmen who are strangely keen on globalisation](c27439d3-53ba-4854-b0d8-8c56c6fde079.md) · *ft*
 - [Nordic streamer Viaplay snaps up football rights ahead of UK push](d21e3d4b-7162-4565-9e5e-e60e3d560074.md) · *technology*
 - [The Marshall Plan is no longer niche history](d29856b8-2a5f-4936-b5bb-4c62ff734819.md) · *gillian-tett*
 - [UK fraud agency intensifies probe into Sanjeev Gupta’s GFG Alliance](cee5f81f-1559-4d85-9e94-e1af4df85a6a.md) · *ft*
+- [Vinyl, the music format that came back from the dead](ecaa8824-d88a-4bd4-b1e7-eabffeb5540d.md) · *technology*
+- [What’s causing the global rental squeeze?](ef99cac4-9115-4934-989d-fb05091ae988.md) · *ft*
+- [Boeing losses mount in $1.2bn hit from Ukraine and Air Force One](0ceb16ac-0207-42e1-918c-fed34bc3cb6a.md) · *ft*
 - [Apollo and Mukesh Ambani’s Reliance plan joint bid for Boots](0603d48d-c008-4a76-9d78-74aa72dd0bb3.md) · *markets*
 - [Easing UK immigration rules will not solve care crisis, says advisory group](90f24a0a-dd38-4b10-8a2a-62f2f559f570.md) · *ft*
 - [Egypt’s president calls for listing of army-owned companies this year](b4175e93-bd67-4ef4-8776-d08c62e8a1d5.md) · *markets*
 - [EU triggers rule of law procedure against Hungary](3377409d-5f54-4d00-bc7c-e4e099bf8f51.md) · *ft*
+- [How to liberate yourself from repetitive emails](c1a36c26-066e-4a5e-82b7-35ac543d1264.md) · *ft*
 - [Preventable — how we can stop the next world-changing pandemic](eeaae875-8804-49a5-86e7-1a97c8d1563d.md) · *ft*
 - [Ten Percent has nothing to offer Call My Agent! fans](66bcd394-8f02-44c0-b74f-5282d17c52e6.md) · *ft*
+- [LME chief to stay put after ditching move to crypto start-up](d6fd3356-6a58-4547-9685-54b67f6278e9.md) · *markets*
 - [Go-Ahead hastens renewal of audit contract after Deloitte probe announced](af61b177-1a1f-4023-8e22-42e5ed99e3de.md) · *ft*
+- [Why I’m still not taking crypto seriously](f220f44f-3627-4797-b6fe-9253563db49d.md) · *markets*
+- [We need new savings options to ward off retirement funding crisis](f736d593-4a5f-4ad5-a9a7-9510fe166b2e.md) · *markets*
+- [Grayscale targets European financial hub for crypto expansion](dea87860-db58-4ad1-b628-e431d3e4d74f.md) · *markets*
 - [UK public sector wages lag behind private sector as cost of living crisis bites](48dafbb9-371d-4683-9afb-26652add888c.md) · *ft*
 - [Kavala case shows Turkey’s lamentable march to autocracy](a64d445e-ec9d-40b4-ac6b-00ec4894c572.md) · *ft-view*
+- [As farmlands become battlefields the world goes hungry](24b308c6-6d1f-4d9e-901b-6b21021cd9df.md) · *martin-wolf*
+- [Archegos: alleged deceptions and oversight failings soured this dough](df40fd47-acd7-4192-833c-48d18828a014.md) · *lex*
 - [Elon Musk wins SolarCity case but fails to escape SEC ‘funding secured’ deal](79d15600-0367-4b8b-bda9-fb45d0c28aff.md) · *technology*
 - [Boeing: aerospace group has industrial strength headaches](4e4c2787-4147-41dc-b98d-cc7191670fee.md) · *lex*
 - [Tory party investigates report of MP watching porn in Commons](4d7c5f3f-555e-46f4-9d4f-7175e75c38ec.md) · *ft*
 - [UK launches fraud squad to hunt down lost Covid billions](c99eceb9-0570-4520-83f3-213fc62999af.md) · *ft*
+- [A bad day for Bill](f632c459-c127-4df7-b840-f4a5d6f6de49.md) · *alphaville*
 - [New legislation to spur UK’s switch to low-carbon economy](e211708d-c4e5-48c4-8c09-a4debed2554b.md) · *ft*
 - [Tech earnings season and the ‘acceptance of pessimism’](4c8a9fe4-f053-4c74-b7f6-e3e21b1ee000.md) · *technology*
 - [Facebook parent Meta’s shares rally despite slowing revenue growth](417c5c7b-6ba1-4414-ad1b-f939b82755d7.md) · *technology*
+- [Truss warns China to ‘play by the rules’ or face consequences](d699254d-4e1b-4cd9-85f3-a785a7381aa9.md) · *ft*
 - [TV rules revamp offers more bargaining power to BBC, ITV and C4](e849fb82-4cd7-4c1c-9ab0-87dc8c960d19.md) · *technology*
 - [FirstFT: Hwang arrest poses fresh questions for Wall Street](d2f68cf6-9af1-4d70-881e-9a0a47c8f79c.md) · *gillian-tett*
 - [Rishi Sunak hints at U-turn on UK windfall tax for oil and gas industry](80978fd1-d954-4cf2-835c-8806148f798f.md) · *markets*
+- [Letter: The boss’s assistant saved my expenses claim blushes](cf1d7cfd-45e7-4805-9fd9-c123ce484a61.md) · *ft*
+- [Letter: UK housing policy is vital to success of levelling up](fde4a4c0-3114-4c79-b7b8-a9db7886e9b6.md) · *ft*
 - [FT Crossword: Number 17,080](55f418e3-ae07-4014-a9f2-b41d27447544.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](01b45cb7-5052-4b21-bf56-6b1bb1d44b0c.md) · *ft*
+- [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](06ceb317-f7ab-49ff-8392-3ae0e996e452.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](12e991e1-d275-4589-9f2c-e74481a2b406.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](142a5d09-2b2c-4f89-8434-f05cd90f1d34.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](14c2c036-2be3-419f-8463-afed5e3fd1d2.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](184c66ca-6cf1-417a-a1bc-b56189a61413.md) · *ft*
+- [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](1a23e5d6-78fc-4cfc-a224-ec34e507d40d.md) · *ft*
+- [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](1a801a49-263b-4255-bb56-92c6b143e2bb.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](2187d82d-af2b-4964-b2da-cc66200c7f97.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](244d93e0-99f9-4027-a5ef-f339eccf37f2.md) · *ft*
+- [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](2732ceaa-a979-4313-b940-ef72ae9414ec.md) · *ft*
+- [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](29f997ed-5be0-4b58-8a86-796c0f1ab77d.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](2ac7282c-7a88-4b3b-b9a9-c86f1d8ef9ae.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](33d3df64-3d0f-4cb9-8183-b4cce41a64d7.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](359c7b43-3833-48e3-bb29-d0a0d26618f7.md) · *ft*
+- [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](3b3ca57f-5c82-466f-adca-bbc22ea5572a.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](3e41f265-3fe3-485a-8cfb-94993b1d3ff6.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](3f878d51-d396-4adc-a267-f0a941915714.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](45cd2c34-01db-4929-940a-ac923322ed51.md) · *ft*
+- [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](4b7fd6a8-5be2-4522-862f-49164793593c.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](4dd19bd9-8382-446a-9529-7b5a1de85bf7.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](53ede92e-32db-4cf3-b717-4d81cccbec56.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](5860865b-068d-4040-8a3a-6f5452407997.md) · *ft*
@@ -105,11 +135,15 @@
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](7a692417-b309-467e-b514-cf1447879fd5.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](7afee29e-9d8d-440a-8717-25f9a17f0a58.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](7dbf4f00-31ce-4ea2-9dcf-8cb851db9c61.md) · *ft*
+- [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](8720ba6e-ad33-45ef-913f-44ae70cfe20b.md) · *ft*
+- [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](a5018f54-e4e5-47b9-b58e-0a70c9309e76.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](bd0b7e7c-0fee-4064-a77d-5889e810547f.md) · *ft*
+- [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](c297e9db-88c2-4319-afdc-82ab61fb5b65.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](c30a5985-844d-4ad8-874d-2e48ac5d6b89.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](ccf253e4-74b0-4bcc-aa39-7430a596f1b3.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](d326d02b-8ab1-4514-8993-9d1cf68af19e.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](db825d93-7e84-4372-b994-f175cb17f4a3.md) · *ft*
+- [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](dbedd7ab-3082-4eca-844c-9cc518a30f28.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](e41cc551-2d9f-4ca1-8414-9e8619a1d4be.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](ec324ba0-db54-4d30-9ff2-c39bf0aafb56.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](f1211f2e-7483-4ede-8e1f-40f53559f164.md) · *ft*

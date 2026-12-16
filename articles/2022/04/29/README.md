@@ -1,22 +1,34 @@
 # 2022-04-29
 
-85 articles · [April 2022](../README.md)
+128 articles · [April 2022](../README.md)
 
+- [Letter: Why corporate initiatives in Japan can look suspect](364c7bbf-48bb-41a0-95d7-7e9654e256fc.md) · *ft*
+- [Letter: The west still attracts those from the ‘indifferent south’](9ab6a7e6-71ea-4fe7-b8d8-488be3e8f44b.md) · *ft*
 - [Consumers hit by high inflationary price rises](256e12e0-9209-4c6a-92f0-c59bc17f1721.md) · *ft*
 - [‘Politics has been turned on its head’: India reels from wave of religious violence](cb195e8b-8a7f-4a2d-ba6e-7d4654973ede.md) · *ft*
 - [Letter: Grifters, gongorists — whatever next?](a8184af1-2f18-4cd2-9a4b-cd700b352398.md) · *ft*
 - [Labour looks to kick-start its Scottish fortunes in Glasgow](382d99ea-bb99-4203-957c-eb24d24fa34e.md) · *ft*
+- [Elon Musk sold $8.5bn in Tesla stock after agreeing $44bn Twitter deal](592900af-d963-450d-b8e5-1404e271f853.md) · *technology*
 - [Lee Miller and the nurses of the Second World War](1a5ecaa1-cf59-4030-ab0f-b42a446087cc.md) · *ft*
+- [Letter: Remember, the Red Army learnt from its mistakes](4e8969a5-925a-4a96-9546-ec13c674fe6c.md) · *ft*
 - [Letter: Linking a chancellor’s wife and Labour’s rich donors](1185b34f-cbf2-4b82-bc0e-a9829a7b5d63.md) · *ft*
 - [Letter: Policymakers should recall the lessons of the 1970s oil crisis](8b237789-dcfa-4499-bfb7-f52ac9dc4ad1.md) · *ft*
 - [Trespasses — politics made personal amid Northern Ireland’s Troubles](f311b87b-a408-416d-bc72-dae11e3f59e4.md) · *ft*
 - [The billable hour is a trap more and more of us are falling into](3d4e70e2-43db-4180-add8-4656b42189bd.md) · *ft*
+- [‘Charlie probably knew far better than the rest of us that death was coming’](b2e9e0fd-b5fb-4a9e-91b6-f6b137e5a512.md) · *ft*
+- [Battle for Namibia reparations: German deal ‘was never about us’](ab289014-0414-4514-a77e-a3f030505e0f.md) · *ft*
 - [Hong Kong, my vanishing city](1878a8f3-fbd4-4539-b07f-d8ab60df42df.md) · *ft*
+- [Artists Jane and Louise Wilson on the duality of experience](c358aee8-f388-4754-9017-634694d517ce.md) · *ft*
+- [World’s biggest property investors buy into ‘science superpower’ UK](d5dc0dda-b9d2-4ec1-bce4-cf3d0693a4ff.md) · *ft*
 - [UK farmers gamble on an uncertain harvest of returns](4e6db880-0c5b-4d7c-8f15-f763c9b71445.md) · *markets*
+- [Scientists puzzle over Covid pandemic link to child hepatitis cases](acbe4762-4e91-48dc-8880-b758aff43183.md) · *ft*
+- [Bill Hwang case puts prosecutors’ market manipulation claim to the test](eae52748-9c26-4d03-91ba-c423741d1547.md) · *markets*
 - [ESG demand drops among European ETF investors](3a0c8855-5aa9-4861-ba3a-9138059c9180.md) · *markets*
 - [Q&A: A guide for Ukrainian refugees and their UK hosts](732a2cb2-3160-4f4a-b736-dc282ccbdd83.md) · *ft*
 - [Strife over Ukraine conflict pulls Russian families apart](fd7f001f-70c1-424b-92b0-98a5d7b211be.md) · *ft*
 - [HSBC faces greenwashing accusations from UK advertising watchdog](6c08ae5f-214f-4a5f-801e-6c849a3e517d.md) · *ft*
+- [Inheritance tax: the good, the bad and what to do about it](7a1d657a-c7d4-47b1-8bc9-03b5a0a47bdf.md) · *ft*
+- [What does Elon Musk’s Twitter deal mean for Tesla?](2f75923e-2df9-46f0-9b34-9137085a5918.md) · *ft*
 - [Yen sinks as dollar rises to 20-year high](14d8c040-bd63-4e97-99ce-516ec4c9f606.md) · *ft*
 - [Yen sinks as dollar rises to 20-year high](feef4870-f1bf-4a70-971a-326c8a1fe074.md) · *ft*
 - [An ill omen from Amazon?](5263a2ec-bfce-48c7-99fd-4f6e0d5ef4ab.md) · *unhedged* (markets)
@@ -24,8 +36,12 @@
 - [Renminbi on course for steepest monthly fall as China’s economy slows](7a2c9e7f-9a36-482e-876f-5e755ce23eb6.md) · *markets*
 - [Jasdeep Singh Degun modernises Indian classical music on Anomaly](8b213c3e-2003-4285-84dd-d6393f51fad9.md) · *ft*
 - [Christian Gerhaher tackles Schoeck’s feverish song cycle Elegie](1e267b40-3eec-4fab-9a0b-eec24b0449fa.md) · *ft*
+- [A new box-set captures the fierce energy of saxophonist Albert Ayler](fde5ef57-c661-482c-99a4-4f6b78a52dcc.md) · *ft*
 - [Indian private markets brace for correction](5f729e6a-7e00-488e-91b5-69c4ec084bf9.md) · *markets*
+- [Weak EU growth and Covid-hit China raise prospect of global downturn](ecb7263c-ed10-44fb-b7d5-85ab21a12583.md) · *ft*
 - [NatWest cautious about inflation as quarterly profits hit £1.2bn](1c46c750-94f8-45ab-8994-401fceb0ab32.md) · *ft*
+- [Nasdaq index marks worst monthly drop since 2008 financial crisis](fa46a15f-9144-4e7c-a86f-7c75c87611aa.md) · *markets* (equities)
+- [AstraZeneca sales beat forecasts on Covid jab demand](55a28845-7361-4c4f-ba79-673cf73b561c.md) · *ft*
 - [Eni sets out plan to diversify Europe’s gas supply as profits soar](435986db-79b0-4a63-a6de-d029c33f9507.md) · *markets*
 - [The UK’s next general election hangs on NHS waiting lists](9458cc6f-85a0-4ccb-8e1f-9889bc8eb796.md) · *ft*
 - [Reckitt Benckiser price rises help offset falling demand for disinfectants](c57904c9-31b5-40b1-9dcf-fdc4436b6b8d.md) · *ft*
@@ -35,55 +51,82 @@
 - [The home in 50 objects from around the world #27: the rag rug](d6a2db39-65eb-4f91-a95d-3e8c7e14bdd7.md) · *ft*
 - [Al-Namrood release a sonic assault in Worship the Degenerate](6417b971-b980-494c-bd0f-8788465b4fa4.md) · *ft*
 - [Shadowlands — a 5,000-year journey through Britain’s lost settlements](627138d5-c813-4c03-b183-7f20618a6eb7.md) · *ft*
+- [Kelly Lee Owens’s LP.8 combines floaty mysticism with heavy industrial beats](3cb9dc9c-f2df-461e-a239-c080d33feabc.md) · *ft*
 - [The Geometer Lobachevsky — mapping out the mind’s eye](c26505ef-a09c-45f1-9289-2359746e344b.md) · *ft*
 - [Further reading (Jamie Powell edition)](33affd17-d713-4ac7-87ab-e5eaf18263b9.md) · *alphaville*
+- [The Chosen — an evocation of Thomas Hardy’s widowed grief](b3e1cc28-55c0-4d48-8d92-750029ecb541.md) · *ft*
 - [FT Weekend Magazine Crossword Number 587](95820a55-09ff-4721-bd3e-b47d7b1b9afe.md) · *ft*
 - [FT Weekend Quiz solutions](4d90ee0a-f40e-4a65-9631-8030ac594629.md) · *ft*
 - [FT Weekend Quiz: Unesco headquarters, ‘Simpsons’ and calcaneal tendon](5c586370-5697-414f-bc01-048de9b44b09.md) · *ft*
 - [America’s imperial farewell to Madeleine Albright](0e16c509-6f4d-472f-99ee-3c7694c305ff.md) · *ft*
 - [Carl Icahn wades into the ESG debate](69cc964c-6684-41bd-a87d-df5e06ba8b09.md) · *markets*
 - [German authorities raid Deutsche Bank in money laundering investigation](9fd8a476-d023-4cc7-9598-32b3b4654162.md) · *ft*
+- [Less work for EY auditors? What about more accountability](f8b900ca-0b9e-4f79-8a1a-1fde5d367acd.md) · *ft*
+- [A fine vintage: home accessories with the patina of age](397b031c-e362-42f5-8364-d13a635f0ea8.md) · *ft*
 - [Jonathan Haidt: ‘We got fooled into thinking liberal democracy is easy’](c59f57c1-ba79-4856-a322-81a8f68df1b7.md) · *technology*
 - [The Lex Newsletter: roubles, LBOs and the end of the pandemic](f60b276e-8a96-4fd2-bfad-8a3355aa992b.md) · *lex*
 - [Four in 10 Britons struggling to pay energy bills, official data show](5f39e88d-7a62-4fcc-a607-e7eca8d542df.md) · *ft*
 - [Exxon triples buybacks and Chevron posts best profits since 2012](7b959614-b404-4d05-8f9f-e809b62e6ccf.md) · *markets*
+- [Elon Musk’s public spat with Twitter bosses exposes unease over future](6d7a179b-5868-4453-aa34-b7c9ddb453b5.md) · *technology*
 - [Barclays suspends new sales and trading in its own debt after US error](6d6ba3de-3410-4e06-b2e9-6c7f460406a5.md) · *ft*
+- [Generali shareholders back management after fight with rebel investors](d2a12c23-b15b-444b-b3a7-7c6fcfa4f3ca.md) · *ft*
 - [Weijian Shan: the private equity chief who dared to criticise Beijing](3cd2de31-7101-4544-9667-60ed5435da90.md) · *ft*
+- [There is far too much groupthink in ESG investing](f6fcf08c-294f-4953-8bc5-7b98426a2b8c.md) · *markets*
+- [NatWest: the bank’s strength in numbers should hold](f2fcabd6-f456-4c1d-a095-3fbb54de261e.md) · *lex*
 - [Magical thinking on fossil fuels endangers safety](2a60efb2-04e7-4b88-b477-c797bc8776e4.md) · *markets*
+- [Bulgaria says Putin’s new gas terms entailed too many legal risks](92b47756-b76f-42f0-bc75-3d49fe6492fe.md) · *markets*
 - [Rate rises risk killing profits for higher-rate landlords](22ce2339-47b5-4df9-9b4a-9387d211029b.md) · *ft*
 - [China’s biggest insurer Ping An calls for HSBC break-up](63e7df2e-6d22-440d-b540-8c8af902a83a.md) · *ft*
+- [Former South African leader Zuma handed control of Eskom to Guptas, says inquiry](6ea582f8-3734-4830-b817-b8cf957381fa.md) · *ft*
 - [Boehly leads race for Chelsea after Jim Ratcliffe tries to gatecrash deal](62008757-5358-4e1f-845e-e830c38b8020.md) · *ft*
 - [Neil Parish resigns after admitting watching porn in parliament](6a534dbb-441f-4e0a-af97-43602a3afba9.md) · *ft*
 - [Obesity treatments: hunger-suppressing drugs whet investors’ appetite](1a2c5890-612c-42a1-b29b-5837e3ae0bf7.md) · *lex*
 - [Properties linked to Tory peer Michelle Mone raided in PPE contracts probe](8b1500b5-e2ca-4a69-9e39-68c487d278bc.md) · *ft*
+- [Credit Suisse shareholders refuse to absolve bosses over Archegos losses](28a09f0f-8f68-4e00-95e8-81c432e26b0c.md) · *ft*
 - [The Russian bond rollercoaster](28ac4a23-8432-4e53-a2cb-294fc94c5f39.md) · *alphaville* (markets)
+- [UK report into BVI slams ‘appalling’ governance after premier arrested](fca4bd25-a302-449a-9c85-ee9161de9edc.md) · *ft*
 - [EY faces $2.5bn lawsuit over NMC Health audits](4314e1e2-3418-48b9-bd86-49f1c2c1a7ce.md) · *ft*
 - [Bored Ape start-up set to make $300mn in metaverse land sales](f34c15c1-8bd4-481f-82a4-15428c185f13.md) · *markets* (technology)
 - [Russia bids to avoid dollar debt default with last-minute payment](b0d6d631-79ad-4bc4-8641-b59f200d9ad5.md) · *markets*
+- [Russia running short of precision missiles, say western officials](f81234cc-cd05-45e8-9dc0-3219b8886490.md) · *ft*
 - [The great British policy bodge](39091d70-21bc-4eaf-92d7-0582397c0457.md) · *ft*
 - [Accelerating the end of Europe’s Russian gas habit](203a32ec-284a-423b-afea-c12354114752.md) · *markets* (ft-view)
 - [Russian central bank backs plan to merge second-largest lender](9c04efc7-9406-4c2e-ba03-0b822d28ac5a.md) · *ft*
+- [The Fed’s balance sheet is normal and political](e4755fd5-81de-4aa6-8241-ca8973c37811.md) · *markets*
 - [No Country for Old Tech Either](5be3b6fd-da1a-45da-ad74-298a46f0477d.md) · *alphaville* (markets, equities, technology)
 - [Directors’ Deals: Hilton Food chair slims down stake](2508df41-da44-427e-84e3-01eb950a139c.md) · *ft*
 - [JD Vance, foe turned fan of Donald Trump](ffa01c05-4e11-4e30-af69-90f540dfe562.md) · *ft*
+- [Parliament must be made a workplace fit for the 21st century](b822ec55-d1ca-4971-ba0e-c5278bdc0d22.md) · *ft*
+- [Pandemic disruption to global business is far from over](bf5c94ed-d9a7-4543-8571-8d71a1a2bf95.md) · *ft*
+- [Fresh demands for UK windfall tax on energy companies](bf2c2518-c977-4dd8-8014-ef4284936cb2.md) · *markets*
 - [Big Oil: companies have chosen not to spend big on investment](0c309ca9-867a-416a-8cde-b292d35c3d3e.md) · *markets* (lex)
 - [Musk takes aim at Biden’s counter-disinformation board](0521159c-ab0b-47ba-ad9d-2f5078fc127b.md) · *technology*
+- [Europe’s efforts to wean itself off Russian energy a ‘game-changer’, says top US official](24d5b140-f245-4de7-bd6c-fe865a6b68e9.md) · *markets*
 - [Musk the media mogul: he likes Twitter so much, he is buying it](eb238ff0-0559-4ce2-9f15-e5ac12fdbc21.md) · *technology*
+- [Ukrainians journey ‘into wolf’s mouth’ to rescue orphaned grandchildren](276fffea-c91f-412f-8065-afea58b37409.md) · *ft*
 - [Rich Russians consider London-Dubai property swap to avoid financial scrutiny](72549746-f46f-4b91-a588-576dd928e362.md) · *ft*
 - [We have been Big Food’s lab rats for too long](56fe8c61-bd2d-4d6e-ae51-171657b472c8.md) · *ft*
 - [Climate graphic of the week: Record India heatwave raises power cut fears](b0b7bf33-f38d-4c90-a198-e7a542bc4e6e.md) · *ft*
+- [Letter: Marriage and cohabitation — why legal rights are the key](9a1b8193-a8c8-4055-aa97-e35efdab062f.md) · *ft*
 - [Growth stock stars of pandemic tumble into bear market](6211eadb-c101-46d1-98b2-95347bd9d413.md) · *markets* (equities)
+- [Letter: Spurning the FT Lunch’s usual bevvy gets my vote](ef288481-510b-419f-954d-4fc03933979a.md) · *ft*
+- [Letter: The preppy look once denoted an Ivy League CV](d44f9310-9646-4efb-89c4-4d1a3ff56540.md) · *ft*
 - [Letter: How Brexit gave licence to cheap designer knock-offs](32d02a46-d611-42ac-99d1-dea7e7fe093a.md) · *ft*
+- [Letter: Merkel’s failings as a crisis manager are clear to see](49dfb0bc-d1d6-455d-9e7d-dc412c9cacfc.md) · *ft*
 - [Letter: You can’t blame Modi for policies others introduced](02e358ce-a9cd-4147-bda6-ccdeb02bbacb.md) · *ft*
 - [Letter: Some necessary levity in an otherwise hairy campaign](26abe713-0e24-47cd-9576-492a37722003.md) · *ft*
 - [Letter: Sadly, nothing has changed about the nature of war](b0ea2e02-77cc-422d-8e45-f0c763f490b2.md) · *gillian-tett*
 - [Letter: Election shows France has yet to reckon with its past](a1d343c8-3b41-463e-ae40-6575594949e5.md) · *ft*
 - [Letter: Wimbledon ban provides ammunition for Putin apologists](7504ca60-38c2-402e-b916-2b1f6ef22bc2.md) · *ft*
 - [Correction: French presidential term and standard of living](42d460ef-63e5-4746-945e-5955935433e3.md) · *ft*
+- [Len Blavatnik to provide further funding for lossmaking DAZN](649e7502-a631-4a41-93fc-9079b137139f.md) · *technology*
 - [City of London’s top official calls for closer UK-EU co-operation](0e807c9f-bf53-4797-a8fe-011524aa59f0.md) · *ft*
 - [Moldova diary: will the war come here?](00050fd8-04e0-4576-bc95-42a2f866bda7.md) · *ft*
 - [Great cities are wasted on the rich](22e3be1b-ce6f-4903-af0f-9fe88c381277.md) · *ft*
 - [A natural history of friendship](8da18f94-8e83-41a7-b2fc-a9ba5f884908.md) · *ft*
+- [KPMG refuses audit opinion on embattled real estate group Adler](bab94fc9-1d70-4d6a-93dd-642853fee677.md) · *markets*
+- [Walt Disney chief’s top lieutenant departs after Florida’s ‘Don’t Say Gay’ controversy](97576f86-9876-45fa-b5f0-b377ca106802.md) · *ft*
 - [FT Crossword: Number 17,082](1df22298-2e00-40d0-9e5a-abd0de950993.md) · *ft*
 - [FT Crossword: Polymath number 1176](75417204-999c-4c2b-858a-d60b05d78b4d.md) · *ft*
+- [Scammers target travellers as holiday spending returns](2b0ff65b-1765-44bb-bf70-cb49439c1514.md) · *technology*
 - [British farmers hold ‘bizarre’ views on free trade, says Australia’s envoy](4605d16f-9149-4cb2-8ba1-26594e8aaecb.md) · *ft*

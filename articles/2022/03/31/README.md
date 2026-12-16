@@ -1,6 +1,6 @@
 # 2022-03-31
 
-144 articles · [March 2022](../README.md)
+154 articles · [March 2022](../README.md)
 
 - [Letter: Any trial would easily establish Russian guilt](1fe9e053-46ff-456b-ac82-5342d93c797a.md) · *ft*
 - [Letter: Finding a single point of failure in GPS signal](c033750a-8880-4ead-a57d-c117c982a638.md) · *ft*
@@ -10,6 +10,8 @@
 - [Letter: Could fertiliser prices really be inflationary?](b551624a-79a1-4894-8243-282311e8d36f.md) · *ft*
 - [Letter: West should look at its own violation of the law](d74eea6e-d9a5-4c9d-a5bf-6204ab816253.md) · *ft*
 - [Joe Biden set to announce biggest ever release of US oil reserves](c1440a89-5575-4ccb-9dbd-293dab8a4048.md) · *markets*
+- [Western powers oppose linking Ukraine peace talks to sanctions relief for Russia](a3c13f6d-3924-4abd-aa00-b29f1d65e0cf.md) · *ft*
+- [How mobile apps help bring financial literacy skills to overlooked groups](a2a81b73-035a-4dc1-b2e2-fcfcf8476741.md) · *markets*
 - [Breakfast, lunch and dinner… Why Tiffany’s is hungry for more](d9572159-989f-43d1-8629-5ec7f2a8ee0a.md) · *ft*
 - [Letter: Hong Kongers feel the strain of strict Covid rules](ece85983-7ca4-4886-af89-9b7ee6486e3b.md) · *ft*
 - [Letter: Following Chile’s lead is a no-brainer](02dbaef7-2b4d-4ef6-97f9-6ebbf33a186b.md) · *ft*
@@ -24,12 +26,14 @@
 - [Hacks — a well-timed comedy series about jokes that turn sour](473f5c20-e917-46c3-b31b-259ac50449de.md) · *ft*
 - [Russia-focused hedge fund takes stock after ‘inconceivable’ Ukraine invasion](807a661f-7cbc-4b66-bddd-483dc190263e.md) · *ft*
 - [Russia sanctions threaten to erode dominance of US dollar, says IMF](3e0760d4-8127-41db-9546-e62b6f8f5773.md) · *markets*
+- [Poroshenko: How the west can help Ukraine next](b9b13e94-8a01-4b0c-bc28-cb7297b94981.md) · *ft*
 - [Emmanuel Macron struggles to rediscover winning campaign spirit](8b729c12-0b54-4665-ad2d-663b0c763c1a.md) · *ft*
 - [Telecom Italia looks to put troubled past behind it with break-up](5b3db5d0-aff6-4c75-94ab-b83fe234cc84.md) · *ft*
 - [Higher UK rates? Not so fast.](e8ad11a7-b675-4918-8a96-9f1df4d8563c.md) · *alphaville*
 - [The West Coast designers making waves in fashion](e0ca16b0-b1bb-4fe0-9eb5-63f59d72c8ef.md) · *ft*
 - [The National Theatre’s trimmed-down Hamlet for children is vivid and intelligent](195e42bd-a851-4776-85b8-0ddcfa3a790a.md) · *ft*
 - [21 days in Ukraine: a diary](391232c8-b05c-480f-a189-4e9e21d1bd4a.md) · *ft*
+- [Why does Netflix cancel so many shows?](c7d9da39-c626-425f-976f-712e5543c289.md) · *technology*
 - [China ETF investors endure ‘dark’ month as macro factors take over](8468a49f-0086-438c-bfa0-145fdc61c038.md) · *markets* (equities)
 - [Europe’s workers face bigger squeeze from real wage cuts](ed477fe9-46fa-43d0-b315-4170763261c2.md) · *ft*
 - [What happens at SoftBank . . . ends up in DD](005574bc-1702-4da4-8ae3-6c569e7d0672.md) · *technology*
@@ -65,10 +69,14 @@
 - [Russian sanctions: start-ups feel the freeze](d3e7e101-99ec-4d76-8dcb-2dd9885cf434.md) · *lex* (technology)
 - [The Candy House by Jennifer Egan — a stylish follow-up to the Goon Squad](e092aed0-afcf-42b9-adc6-fd7db2b98adc.md) · *ft*
 - [The investigation that threatens to sink US solar](cb81f579-29c1-4836-a047-6d78404dd66a.md) · *markets*
+- [Memories of Lithuania’s Bloody Sunday remind the west to guard its democratic freedoms](9d6d0b03-36e1-4dda-86b3-3ba8f6e1dfff.md) · *ft*
+- [Provident Financial returns to profit despite closure of consumer credit unit](af6d6d82-0935-4a51-b705-8cea86814812.md) · *ft*
 - [Holland & Barrett makes delayed loan payment after sanctions assurances](4acfbff2-92bf-44f6-a3fa-5a383fd5b322.md) · *ft*
 - [Turkish prosecutor asks court to transfer Khashoggi case to Saudi Arabia](2d56d39d-e1c0-4397-997f-d0c6728d8d3d.md) · *ft*
+- [UK businesses face April ‘cliff edge’ as most pandemic support ends](ad8daea4-9097-41dc-9884-0c558dd41587.md) · *ft*
 - [ESG: investors must stop trying to do the right thing for the wrong reasons](f4f884b7-feb5-4552-978a-6bc70030279e.md) · *markets* (lex)
 - [CNOOC/China oil: asset sales and dividends will add to gains](cc3b741e-69c0-43b8-b101-99906c713a3b.md) · *markets* (lex)
+- [S4 share price falls further prompting concerns over accounts](c65dbc9f-4a85-4493-bfde-c4647bf61b46.md) · *ft*
 - [Tunisia’s political crisis worsens as president dissolves parliament](72f58982-3e44-4ec8-b087-51a50dc0813c.md) · *ft*
 - [Randstad axed from government’s flagship Covid catch-up scheme](71c3d2fb-7a5b-42fa-b1af-c0bd47166107.md) · *ft*
 - [Kyōsai at the Royal Academy — meet Japan’s drunken demon painter](04925ea5-ed10-4608-b0bb-37f77092408c.md) · *ft*
@@ -93,6 +101,7 @@
 - [UK or EU law? Time to decide](82dabc0f-80e9-40af-b322-ce8c8cd97173.md) · *ft*
 - [Morale falling among Russian troops in Ukraine, says British military chief](8dec0226-bef9-40c9-88e1-7894e88f6be2.md) · *ft*
 - [China’s Indo-Pacific fears show need for diplomacy](1abd8d31-fad3-43a9-81cc-6654a0adcbba.md) · *ft-view*
+- [UK civil servants face real terms pay cut in 2022-23 as living costs soar](c532ab2d-50d3-43b9-8448-5726cd2e7061.md) · *ft*
 - [Spacs: after the boom come the lawsuits](18bd5988-30e5-4603-922e-74c1e0cb1960.md) · *lex* (technology)
 - [Hungarian election authorities report suspected voter fraud](ed569a82-8317-48f3-83f7-21f72da6a3ee.md) · *ft*
 - [UK egg farmers face crisis as Ukraine war raises input costs](f42432cf-9cdb-48ee-abd5-d0f31428632c.md) · *ft*
@@ -105,6 +114,7 @@
 - [FirstFT: Historic oil release pushes prices lower](ff54687a-f6ea-4bdf-8933-1aadb470e1ed.md) · *gillian-tett*
 - [Amazon workers in Staten Island vote to form first US union](7c9fe555-6ac7-47ff-bff2-877a43b0b871.md) · *technology*
 - [FT Crossword: Number 17,058](3e0dec6d-6fa4-41fa-829c-270c92b46149.md) · *ft*
+- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](14180888-1bb1-4d3b-a243-802527214018.md) · *ft*
 - [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](1c016350-effb-4ad3-9252-2fc64601a9f6.md) · *ft*
 - [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](21c9c524-fc96-4cf8-9edc-7c201bd827cf.md) · *ft*
 - [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](28907858-89f8-4d15-92f5-18615050f30a.md) · *ft*

@@ -1,17 +1,66 @@
 # 2022-05-08
 
-13 articles · [May 2022](../README.md)
+62 articles · [May 2022](../README.md)
 
+- [Shanghai lockdown tests Xi Jinping’s loyalties in China’s Communist party](143b3b48-e5b0-46e7-aeed-ee0a403c8487.md) · *ft*
+- [Lex in depth: why the luxury market needs to hedge against China](314bb4c9-cb47-4678-971a-5ae6fcf00d9b.md) · *ft*
 - [How a City of London sheriff uses soft power to promote the capital](38d8d717-9f6e-4d53-b0bd-931a10ae64d3.md) · *ft*
+- [Virtue at work is never its own reward: celebrate with a treat](d3040cb4-2fbe-4fff-af63-71437caf796a.md) · *ft*
+- [US-China Tech Race: The great decoupling](4d487375-341a-48a5-ab6a-8654abea3690.md) · *ft*
+- [Finance sector pay: M&A boom boosts bankers’ bonuses](8f04d653-ac71-4a49-a9ad-9588d0da4933.md) · *lex*
+- [Taliban order Afghan women to cover faces in public](ab8a4008-a6f5-4276-87e7-3fb91edd60c7.md) · *ft*
+- [Has US inflation finally started to slow?](e8b00e3e-d153-4799-8a0e-45ab0b2ac21d.md) · *markets*
 - [Ukrainian commanders lash out at Kyiv over Mariupol resistance](2a4960cf-2975-41c0-99da-f7b6fcc1cd3a.md) · *ft*
+- [Support slips for Chile’s Boric as pandemic aid winds down](7e815895-db44-4fcf-abf3-6cf3b518baa3.md) · *ft*
 - [World poised to scan Putin’s military showcase for clues to Kremlin intent](94410e6a-3e4d-49c9-af97-992263f039fc.md) · *ft*
+- [Europe must seize this moment for deeper unity](2b1ad571-490c-4cb6-bf92-2f7152895a6b.md) · *ft*
+- [CFA Institute calls for tougher disclosure rules for Spac sponsors](ea34b82c-4820-4274-8357-35cb54868197.md) · *markets*
 - [Rocketing prices at the pump fuel surge in profits at US refiners](5cb00ec5-581e-4e1c-8465-cbf94f6a5c36.md) · *markets*
+- [Streaming services battle for India’s value-conscious consumers](a559cb29-d266-4323-ae2f-96f0d15ff77a.md) · *technology*
+- [Queen’s Speech to include long-awaited protections for tenants](1964aae0-d2c6-45e6-bcf5-42cab1e2a28f.md) · *ft*
+- [The world needs a 12-step programme for better trade](38595c58-535e-49fe-8696-d9150de2b074.md) · *ft*
+- [A historic election that leaves Northern Ireland where it was](50da8293-fd86-4f3d-b8f7-e97545d8e120.md) · *ft-view*
+- [Six chic basecamps where a great walk starts on the doorstep](d93bd490-4964-4334-90e0-2a091bf14dca.md) · *ft*
+- [US hits Gazprombank executives with sanctions for first time](398aa2f1-1f4c-46b2-a5f0-f5c84913b362.md) · *ft*
+- [UK households resort to ‘buy now pay later’ loans to cover energy bills](e0b0959b-97cf-41f5-91db-413dd16b45cb.md) · *ft*
+- [Keir Starmer has ‘questions to answer’ as beer-drinking probe is reopened](566e6a4c-de91-4d9f-a6ed-1fa1175fffd5.md) · *ft*
+- [Renewables projects face 10-year wait to connect to electricity grid](7c674f56-9028-48a3-8cbf-c1c8b10868ba.md) · *ft*
+- [Transcript: Vladimir Putin ‘doesn’t believe he can afford to lose’ — William Burns, CIA director](bd87fafd-1f9c-4dcd-af64-940cf9495ce5.md) · *ft*
+- [Olaf Scholz vows to continue sending heavy weapons to Ukraine](87b2296b-6d2d-4411-b177-f7bcfc10bdeb.md) · *ft*
+- [Prospect of a united Ireland comes into sharp focus](53592270-98aa-4030-812a-dc019461b8d7.md) · *ft*
+- [Watching two sides of Europe unfold](edb1aab9-e3e4-4c62-9bed-2b40ecab4a96.md) · *ft*
+- [Morrisons and EG make last-ditch bids for McColl’s](e1508918-1f04-4cae-b220-ce1b0a54f042.md) · *ft*
 - [Investors take stock of tech](8cbf295c-9c05-47e5-87a6-8a194f8beff6.md) · *technology*
+- [Ministers reject claims of impending UK break-up after Northern Ireland polls](cbc5b704-ce4d-4346-895d-4611f8ac0522.md) · *ft*
+- [Boris Johnson tries to regain initiative with new legislative programme](4adacfd8-0ec8-43c4-abea-27d8a7dbe47d.md) · *ft*
 - [Economics class: Bank of England faces its biggest inflation challenge since independence](bcefb279-b2bd-44e8-bc86-468979d98bc7.md) · *ft*
+- [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](0a9a880c-4ab8-4e87-9a43-7ab28eee0322.md) · *ft*
+- [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](2537b148-4f51-4b53-b17d-cd0f530c7ce4.md) · *ft*
+- [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](3198b43d-6075-4917-a489-4d8ac1a1109f.md) · *ft*
+- [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](3d194aed-7678-430f-b0f7-c4a54accbe5a.md) · *ft*
+- [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](475797da-2936-44d1-bea0-440e651d5e44.md) · *ft*
+- [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](505dfafb-11ff-4976-96b8-e5086db53311.md) · *ft*
+- [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](587e766f-decb-4269-99ac-1d57a0834c0f.md) · *ft*
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](5c127e94-a765-41f7-a6c8-8631f0dcedfc.md) · *ft*
+- [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](89a7e5dd-4ea0-4d0a-8e0b-bd1770756971.md) · *ft*
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](a053ecc5-f602-4d29-a121-e7f970aed357.md) · *ft*
+- [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](a0814d2f-bbca-4332-9a91-13fd687d4260.md) · *ft*
+- [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](a6f4fadb-9f27-4e9d-a382-2d29dfeed8f2.md) · *ft*
+- [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](a87e3710-1c29-4329-bd54-61debfaadc13.md) · *ft*
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](a96831f4-a732-41d3-8ddc-fceef10d50da.md) · *ft*
+- [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](b8440b2e-cdf3-4361-b2e9-ef46b92ac442.md) · *ft*
+- [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](bab70935-942d-44f6-9db9-d7fa4fb975cc.md) · *ft*
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](bb86d9fb-32d8-4e06-bfc4-0f8cc6283261.md) · *ft*
+- [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](c6972bcf-51cc-49a8-bb52-cc772e902ae0.md) · *ft*
+- [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](d2b063f9-8d63-4a3c-88ee-d2d5ca78d719.md) · *ft*
+- [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](e4aadd8f-e262-4c58-850f-d96d31a8f332.md) · *ft*
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](ea06a3b5-46a8-4000-88d0-e5b6a0e5d67b.md) · *ft*
+- [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](eb8da698-0710-471d-988b-27c9aa4d71a8.md) · *ft*
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](fd4a4c38-5c21-45f5-97d5-607f02757548.md) · *ft*
+- [Letter: Older workers are leery of employers’ behaviour too](50fcbc27-f744-4e2b-bf6f-304d4674ddc4.md) · *ft*
 - [Letter: There’s no mistaking Macron’s grand ambition](a8b438b9-9400-4786-8017-d535a5cdbcc7.md) · *ft*
+- [Letter: NHS specialists are lured away by US predators](f51e7a94-5346-4bf2-859f-55d93ec00663.md) · *ft*
+- [Letter: Now is as good a time as any to alter capital buffers](58443d93-bd95-4a6d-9128-d0ec4e84397f.md) · *ft*
+- [FT Crossword: Number 17,089](efa72f77-6507-425b-957b-37e03578dada.md) · *ft*
+- [ScottishPower calls for state action as it warns of £900 October bill rise](1fcef432-1b7a-4331-b603-4b8cf696d7e5.md) · *ft*
+- [Number of UK households cutting back on meals jumps 57%](f532ab57-a66d-46de-86f9-48dc857ede3d.md) · *ft*

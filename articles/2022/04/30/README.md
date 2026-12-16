@@ -1,6 +1,6 @@
 # 2022-04-30
 
-25 articles · [April 2022](../README.md)
+27 articles · [April 2022](../README.md)
 
 - [Karen Elson: a supermodel’s guide to Nashville](a1ba36df-2000-4bf4-8810-b5d9d27cd193.md) · *ft*
 - [Morality in the Twitter era. Plus: China’s language revolution](084ad3d0-dcb4-41aa-9427-2339706327d2.md) · *technology*
@@ -9,6 +9,8 @@
 - [Bad weather has hit New Zealand again. But other Sauvignon Blancs are available](900e28ac-c4f0-489c-b414-ff835e23ac72.md) · *ft*
 - [Shaun Keaveny on his latest broadcasting project, being a lapsed Olympian and what he’d really like to own](cd064fb9-fb52-416e-bc6e-63882ca3cbae.md) · *ft*
 - [Big Tech trims its sails as it braces for a bruising quarter](3058b25b-0452-4afa-85d2-a6861221904f.md) · *technology*
+- [Motherhood and washing up: Caroline Walker’s paintings of ‘women’s work’](04dd2331-529d-4633-8396-7b6075d2d0fc.md) · *ft*
+- [Elon Musk’s bank loans show the divide in American finance](0547de21-113a-4e65-9095-fda013914159.md) · *ft*
 - [Mark Rylance’s Rooster makes a stunning return in Jerusalem](9d8c8c77-f34e-4eba-857c-9412e5ac27d4.md) · *ft*
 - [Stress emerges again in Treasuries market](0ecb9244-46e8-4feb-b4c2-d9b277140d4f.md) · *markets*
 - [Inflation: low expectations set the stage for further surprise](78d57446-0b7f-474c-998e-ccdff5ff81ea.md) · *lex*

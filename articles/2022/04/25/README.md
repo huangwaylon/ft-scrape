@@ -1,36 +1,52 @@
 # 2022-04-25
 
-97 articles · [April 2022](../README.md)
+140 articles · [April 2022](../README.md)
 
+- [Letter: Time lost at the doctor’s is not same with teleworking](9f3af09e-9fee-4e2c-9e86-fce9f72a1c82.md) · *ft*
+- [Letter: In the clash of civilisations, all claim to have a theory](9c877003-b2e7-48aa-b3b4-d7662f331e06.md) · *ft*
 - [China Covid-19 tsar pushed treatments without revealing business ties](fcac2cbc-4bff-44f5-81bf-66db32b99fca.md) · *ft*
+- [Central bankers agree: the dollar’s still the top dog](ca117296-c776-4f66-bcee-2732678486e1.md) · *alphaville* (markets)
 - [How to handle a narcissist in the workplace](eab55621-5a6e-4176-bcb9-c451417db328.md) · *ft*
 - [Workplace anxiety — and how to overcome it](0239be22-a04a-4d80-9490-180484f4f9cf.md) · *ft*
+- [Balfour Beatty chief predicts decade of UK ‘infrastructure growth’](845ac944-d404-4f58-993c-16707f8cc15d.md) · *ft*
 - [US stocks rebound after China lockdowns triggered growth fears](b393d41f-2690-47a2-9c54-20bd146e8309.md) · *markets* (equities)
 - [Five great gadgets for hybrid working](244d950b-d852-43bb-a319-c61fd4b4ff9e.md) · *technology*
 - [Letter: What Keynes said at first IMF-World Bank meeting](e3a0a838-efd7-454a-99f1-bd2b64e84ccc.md) · *ft*
 - [Letter: Only a new asylum convention can thwart the people smugglers](99324195-4f11-444f-9e57-2cf2d931a5c1.md) · *ft*
 - [US-China Tech Race: brave new world](33ef2363-6f97-43dd-8b59-7fca025684cc.md) · *technology*
 - [Fresh starts — a round-up of the best debut fiction](2f6d399c-6d47-4663-b9d2-42dc2413d89f.md) · *ft*
+- [Italy can deal with higher interest rates](c4d5bb2c-60bf-40c0-a1d5-16797ced4835.md) · *markets*
+- [Elon Musk blazes trail for new-model investor activism](6e3a56e1-e3aa-4f13-82f6-4217a16fbf55.md) · *ft*
 - [Portland chill: a slick new retreat atop a Dorset cliff](c13f263c-36f3-49ea-8838-7f45bb91f898.md) · *ft*
 - [Hotel groups under renewed pressure to cut Russia contracts](5d48c55c-ce3d-471e-81db-98492094b675.md) · *ft*
 - [The battle for Donbas: ‘the real test of this war’](f299cb83-9f12-484b-8839-12ec96c87a72.md) · *ft*
 - [Hopin: virtual events start-up struggles as real gatherings return](312acbb3-eb72-4d2f-b81f-649dcb3583ca.md) · *technology*
+- [The threat of a global ‘buying strike’ rises as cost-of-living hits](0fd8fae7-c2a6-4428-83ca-a532ea402d8e.md) · *ft*
+- [Bill Gates-backed company accused of firing whistleblowers who flagged misconduct](6dbe8c74-82c9-4a0b-b9d9-3f362722cb82.md) · *technology*
 - [Elisabeth Moss is brilliant in serial-killer thriller Shining Girls](4e7c3c7d-6627-4d02-87ef-c05a3a7c7562.md) · *ft*
 - [US-China Tech Race: brave new world](ad8fa1ce-247b-48b7-a17a-87a368186c31.md) · *ft*
 - [Emmanuel Macron elected to second term as French president](d7ca369e-d900-492b-97f1-07d96c2cd936.md) · *ft*
 - [Tiffany Dover Is Dead — podcast explores how a conspiracy theory gained traction](dc33bbc6-cca6-461d-9c3d-c96c9cb9e1b0.md) · *ft*
 - [Unlike Finland, Sweden inches reluctantly towards Nato](992c18d8-ab1e-4ef1-bd87-89527374f38b.md) · *ft*
+- [Emmanuel Macron elected to second term as French president](3a27345e-6e35-42b5-8f92-0dbb254d5960.md) · *technology*
 - [Baillie Gifford’s Renaissance man](140379d6-ee74-4f95-b649-7554eca22b80.md) · *ft*
 - [Activist urges investors to move against Just Eat Takeaway’s board](9d2e1ad6-a973-4135-903c-5742569ea518.md) · *technology*
+- [Europe dodges populist bullet in French vote](dbe3c61e-8d65-4013-9def-bab65b4ae3b2.md) · *ft*
+- [Investors brace for the Fed’s slowdown](3276a8fd-63f3-4028-95dd-4248841fe28b.md) · *unhedged* (markets, equities)
+- [Beijing gripped by panic buying as Covid cases rise](3d63ad95-6f6e-48ff-843d-dfb8f0aae207.md) · *ft*
 - [US to return diplomats to Ukraine and seeks a ‘weakened’ Russia](eb22d9fb-e242-4812-a2be-50d6309e15a7.md) · *ft*
 - [Roche sales boosted by North American demand for Covid tests](ed5f4f64-4fa6-4663-bc75-8860bb1ad997.md) · *ft*
 - [This is Macron’s chance to shape Europe’s future](088bc91c-edf5-472d-800c-75d0421d9fd5.md) · *ft*
 - [Democratic politics has always had a hybrid workplace](ab6e31e1-5b29-4631-b38a-e3a33bb0a0dd.md) · *ft*
 - [Labour government would scrap UK’s ‘non-dom’ tax status](f22035ed-f357-45a2-89dd-492649973e30.md) · *ft*
+- [Corporate America and investors square off over SEC proposal](2f7678b6-b66b-4bd2-9e9a-38521f25ef75.md) · *markets*
 - [The fat French state is about to get fatter](e67f429c-ce85-4fac-9a2a-326f3c1a8b67.md) · *ft*
 - [DWS whistleblower: ‘ESG today is meaningless’](45004c31-3888-4fe0-b18a-c79466ea8ee5.md) · *markets*
 - [The cognitive dissonance of corporate life](a5069579-5150-45fe-9fb5-0d39c978b4bd.md) · *ft*
+- [Normalité, familiarité, continuité after Macron’s re-election](6d0a92fa-2c0c-4bfb-88c9-5e67bb8974b0.md) · *martin-wolf*
 - [Indonesia palm oil export ban fuels global food inflation threat](38b6df62-e863-4ba1-8274-138ccb2b061b.md) · *markets*
+- [Singapore’s sovereign wealth fund snaps up Paddington office estate](55db8951-b3dc-4019-b643-54e7b6c50f95.md) · *ft*
+- [Lucia di Lammermoor — the Metropolitan Opera deserves better than this dud](a651322b-126e-4915-8ac9-4600babdb3b1.md) · *ft*
 - [Melvin Capital backtracks on plan to reinstate performance fees](77d85908-c17e-4588-ade4-a4d513c4b781.md) · *markets*
 - [Chapel Down returns to profit as Britons snap up English sparkling wine](c266af67-f614-4f83-84b8-90f16e283573.md) · *ft*
 - [Emmanuel Macron’s election victory over Marine Le Pen in charts](f9f5009b-9f67-4d16-920e-22e91449a031.md) · *ft*
@@ -38,20 +54,31 @@
 - [Ride-hailing apps should work with taxis to reduce the price of anarchy](a04c4603-1867-473b-9df9-0f7bca30a589.md) · *technology*
 - [Unfair university entries, women leaders, work behaviour](fd75eefb-5137-4fef-8b15-b14d31ca4fa1.md) · *ft*
 - [Slovenians hand resounding election victory to liberal Robert Golob](185e2923-dd5d-4953-bc58-0a3073ead886.md) · *ft*
+- [Roche/diagnostics: Covid vaccine victory means test makers take a rest](5c8d65e2-4e6f-410d-8a4b-51421f03c3eb.md) · *lex*
+- [UK regulator invokes emergency powers to address steelworker pension scandal](6622d063-88aa-4179-b62f-768b0561d72c.md) · *markets*
+- [A #MeToo commissioner grapples with Dutch equality](665785a5-8db8-4e80-8d31-15259d072b0a.md) · *ft*
+- [UK infrastructure: shaky foundations need to be fixed first](92839990-97b9-4da4-be39-2d4f5f1e7add.md) · *lex*
 - [Hong Kong human rights awards suspended over security law fears](5943e267-de53-4e62-9587-fcab068b0586.md) · *ft*
 - [Marine Le Pen vows to stick around despite third failed presidential bid](033f20ca-99ba-4822-b756-00fcd616288b.md) · *ft*
 - [Gold/Polymetal: rising real rates would halt metal’s advance](d8cfb7c5-f09c-4f38-9ef5-370767ecc276.md) · *markets* (lex)
 - [BlackRock Throgmorton gets thumped](dd19de4e-4d24-4aad-bc72-86115aedfe90.md) · *alphaville*
 - [Marian Anderson String Quartet honour their namesake in New York](94c656ae-568f-4e0e-b4f5-425a7f86bad1.md) · *ft*
+- [Europe faces critical shortage of metals needed for clean energy](72400b96-4c67-4a7f-9a98-53371f5ab421.md) · *markets*
 - [French overseas territories show their dissatisfaction by pivoting to Le Pen](b6320f67-3203-4d89-b853-d60c13e41178.md) · *ft*
 - [Whatever happens, the Netflix effect is here to stay](bf3ec21b-06e6-421a-9cd2-80912c0beb8a.md) · *ft*
 - [Minister raises doubts about FA being English football’s new regulator](504ad1f7-e31e-463f-a3c6-362f31917efd.md) · *ft*
 - [Coca-Cola: investors gulp down a defensive play](dbf59b7b-ce70-403a-9c42-9de062dd0d75.md) · *lex*
+- [Energy companies are learning the lessons of the banking crisis](15bab6fc-c26b-49e0-b9a7-dfbc6c5e20ca.md) · *markets*
+- [Airlines take bullish turn after pandemic turbulence eases](4827781b-9435-4e5b-9416-d441d94fdf4b.md) · *ft*
+- [Could Russian sanctions trigger the ‘splinternet’?](35c92148-7f72-4065-86bd-f2ab28801cae.md) · *technology*
 - [Russia’s top fintech faces trouble](d5e1e774-8e92-4553-9e38-6a457b09b2ac.md) · *markets*
 - [Private equity: maturing sector is increasingly adding shadow leverage](b1685865-ed62-40a7-90b0-a5d0d2edb02e.md) · *markets* (lex)
 - [Chancellor set to double support for UK sectors hit by energy crisis](b6ac8920-8293-4bf7-b0a3-b1f2ca93d328.md) · *ft*
+- [Explosions hit state security building in Transnistria](1e811d5d-3972-4bde-abc5-acac7dd4832b.md) · *ft*
 - [UK pensions regulator enters dispute over £12mn surplus in water sector scheme](05e144d9-2cbf-4a54-af28-6c10bcd7d412.md) · *ft*
+- [ECB executive calls for clampdown on ‘lawless frenzy’ of crypto trading](669fd346-13ff-4c7b-9597-f829b1ad567d.md) · *markets*
 - [Tory MPs braced for loss of hundreds of seats in local elections](603a9b54-8caa-4187-bc1b-0b58b9ae535e.md) · *ft*
+- [Donald Trump found in contempt of court by New York judge](8a8cd6ad-b28e-470f-8e0d-d618c98e6436.md) · *ft*
 - [UK MPs criticise ‘misogynistic’ story about deputy Labour leader Angela Rayner](87cf3a46-f2ce-478d-8ace-dfd10074428d.md) · *ft*
 - [Boris Johnson hopes for reset of UK-France relations in wake of Emmanuel Macron’s victory](5a1b7b46-14bc-4135-9af6-c0cf190c39d3.md) · *ft*
 - [Turkish philanthropist Osman Kavala jailed for life without parole](d5c473f2-8cfd-464f-b492-e90431655ea0.md) · *ft*
@@ -61,6 +88,7 @@
 - [US dollar hits highest level in more than 2 years](7928db39-8a5b-4963-bea5-80714143c8fd.md) · *markets*
 - [FirstFT: Musk victory triggers debate on Twitter’s future](656fcea2-5f17-473b-9cd8-bfa6c560ff8d.md) · *ft*
 - [FT Crossword: Number 17,078](3e78f04b-b5c2-465c-abb4-35fa2fb7945c.md) · *ft*
+- [Wall Street’s Shanghai problem](ca999419-f017-4269-a715-7424baa18df5.md) · *ft*
 - [UK-EU trade relationships tumble after Brexit](b0860ee6-e06e-4fc4-bd87-d56dcc7ee946.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](081f43c4-7635-49d7-95fc-9b0d485c7f23.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](091729be-1d28-4721-b595-d128c3587a29.md) · *ft*
@@ -71,21 +99,34 @@
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](1b1a03fe-46f4-4671-99a0-0e3c005eec14.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](1cfb88a4-9aaa-4c57-bd6e-796aba555a37.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](23bc91bf-e8a7-477f-a14e-38a1315d33eb.md) · *ft*
+- [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](2c1cd9c8-7c60-40c0-a199-dc020bf2fbf1.md) · *ft*
+- [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](34e9f24e-ab11-4ea8-9712-d10f745c1cb0.md) · *ft*
+- [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](38811f67-ba3a-4866-b2bd-060ea0a01405.md) · *ft*
+- [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](3a536c87-d5c9-4270-afcb-45c7682340e5.md) · *ft*
+- [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](402ec80e-3104-4959-9bf1-8ead5d096f48.md) · *ft*
+- [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](41a45fad-7b7b-47b5-b2fa-d3a60867e1ec.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](45835d8c-5bb4-448d-8a16-0da642a2b01a.md) · *ft*
+- [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](5707acfe-889e-45fe-96fe-161770973f9d.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](5cec5348-bb0c-403d-b318-2cb070bb41f6.md) · *ft*
+- [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](5d538919-fd43-4648-afcf-27116d13aeea.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](661aabb9-ed07-4bef-a2fd-ffc1faa8afe3.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](68d14d45-08e7-4793-94b0-ea42b5fbc689.md) · *ft*
+- [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](69019a48-2172-43d2-acc9-b4d8b43680b3.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](6bab4bf3-a97b-419f-b3c7-8467ec82d934.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](6be0878d-9418-4668-ae6b-bd41a8c76c5d.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](6c16b73d-7b62-44d8-a353-a7f8f3ace274.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](6f5120c6-bc79-45ea-b2cc-47c622e8982f.md) · *ft*
+- [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](7838765c-bc94-439d-a6bf-08699412240b.md) · *ft*
+- [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](79684ddd-4d96-479b-be5d-17ed935a2fc3.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](7c6eccac-d69f-4a3a-92f3-c567fb523ef3.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](7f1c6f08-cacc-4e66-b20b-e34335994220.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](881e719d-2f46-41cd-b9ed-c0f7c69a1389.md) · *ft*
+- [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](8c6859ec-d5bd-457d-a7f0-1450bde3c177.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](8cfa50a9-1bc0-4e76-ab3a-a12d8091f940.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](8fdb7a9e-0067-41f0-9bd5-5cad0720bd22.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](a054b563-da16-4840-8001-04e1cf4aa703.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](a3e2cc82-c494-435c-a5ef-110c6df0b850.md) · *ft*
+- [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](a4333eef-b491-453d-9432-d5432a060f27.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](a8631805-af90-4faa-b869-845409b1031b.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](a9e4d334-4c6e-4e3b-9b72-0877a0c1f920.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](af32aff6-b846-413f-ae24-6e8ee5973a06.md) · *ft*
@@ -99,3 +140,5 @@
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](e093902f-20e8-49f2-a243-e22a60f09bc8.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](f4af2bae-ae49-4098-865a-b81f177b21bd.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](f6f4b2e6-7c71-4ac1-b7cd-dd6e49385f11.md) · *ft*
+- [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](f85f83b8-a955-4901-ac65-cec7f31ca284.md) · *ft*
+- [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](ffa1dafa-70b5-49ce-afe2-5cbaa152efb9.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-03-27
 
-84 articles · [March 2022](../README.md)
+85 articles · [March 2022](../README.md)
 
 - [Broker scandal to put Tokyo’s culture of trading floor bravado in the dock](e87d798b-c8eb-4fc0-bcaf-c601ce940236.md) · *ft*
 - [Temasek bows to activist shareholders on real estate fund plans](eae4929a-2eeb-4b39-b9e3-78641b55dce1.md) · *markets*
@@ -14,6 +14,7 @@
 - [Living with Covid does not mean pretending it no longer exists](6a57710f-a158-4bb7-a2e0-a56b50f042ef.md) · *ft*
 - [In the Highlands, a lonely bothy begins a new life](b88abb8d-6383-48f4-95db-3c0dda12ff7c.md) · *ft*
 - [Birmingham looks for £1bn boost from hosting Commonwealth Games](7aa107d3-f2a5-499b-8381-a13663209301.md) · *ft*
+- [A ‘$200mn gamble’: UAE Space Agency chair on its mission to Mars](88aa5ce5-333c-4a54-9380-4b83d928592f.md) · *technology*
 - [Junk bonds sold by energy companies boosted by oil surge](ea6dcb73-2046-43c6-b081-b73c7f2f65b8.md) · *markets*
 - [Ukraine conflict sparks biggest influx of immigrants to Israel in decades](d019c33a-c5b2-4f6f-85b2-2a4b1c084474.md) · *ft*
 - [Shareholders pressure Credit Suisse over absolving executives on Greensill](543fad89-50fe-4528-a87a-cccacfa69936.md) · *ft*

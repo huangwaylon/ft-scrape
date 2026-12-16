@@ -1,6 +1,6 @@
 # 2022-04-18
 
-108 articles · [April 2022](../README.md)
+127 articles · [April 2022](../README.md)
 
 - [Letter: Now Marie Antoinette, she knew how to party](ecd003d0-3d94-4cb9-a04e-e0d4404838ae.md) · *ft*
 - [Letter: Cost of living is a health, not just a wealth crisis](f506c986-c5a0-4642-8d42-508d010b0e66.md) · *ft*
@@ -19,13 +19,20 @@
 - [The best new crime books — a peril-packed round-up](57558433-55f0-4be5-938a-3a60225c8fb2.md) · *ft*
 - [Baby bust: economic stimulus helps births rebound from pandemic](32436917-00b8-447d-8d6c-41f4be72b03f.md) · *ft*
 - [‘Destructive hunger’: South America’s farmers seek to head off global food crisis](4b134651-1b88-4ad8-9756-96074db66ff1.md) · *markets*
+- [A court battle that has raised concerns about Spacs](fd4547e3-2079-4e8f-a862-5ef84999cab9.md) · *ft*
 - [UK construction and outsourcing groups still prone to audit failures](58f912ab-a083-4450-b76f-1f96b475ead1.md) · *ft*
+- [‘Silver lining’ to pandemic for ageing Americans](d78ba549-bc10-43f7-9f10-a56379f30768.md) · *ft*
+- [M&A law/Newport Wafer: efforts of enforcers are far from fab](c19441fd-9a10-4040-8df1-f4372de73a31.md) · *lex* (technology)
 - [Taking on Putin — John Sweeney’s podcast on his pursuit of the president](7f2448df-c0f2-4f64-8fa4-9508f81511b7.md) · *ft*
 - [Donald Trump and the Republicans’ midterm dilemma](8980c08b-f36b-41af-bf56-bf32abeeea55.md) · *ft*
+- [Meet the women changing the face of Brooklyn’s craft drinks scene](b38722bf-32b1-46aa-a105-b8b7e4a6229f.md) · *ft*
+- [A year after Greensill Capital’s collapse](6dd0d242-24e3-41de-bd72-601e7956ceaa.md) · *ft*
 - [FTSE 100 chief executive pay recovers to pre-pandemic levels](1fd0a151-cde9-4e14-b359-310ba23e2e5c.md) · *ft*
 - [Steve Coogan and Sarah Solemani delight in unexpected comedy Chivalry](795c681b-687f-4745-a7cf-1602b19a1040.md) · *ft*
 - [Investors seeking havens must weigh geopolitical risks of China versus US](0603172c-7eae-4e18-ad80-a21b3559f18d.md) · *markets*
+- [It’s time for a new Bretton Woods](b437fd60-7817-490e-b456-eb7ef1565f13.md) · *ft*
 - [A year after Greensill Capital’s collapse](06b73683-440a-4c65-9000-d6c23b868fd1.md) · *ft*
+- [Alphaville’s Twitter LBO model](c52aea67-9e6a-4e04-adc2-744bc4e0b738.md) · *alphaville* (technology)
 - [US-China Tech Race: Shock and Awe](f6898cba-0b45-420c-9a55-96461767c6a0.md) · *ft*
 - [Russian missile strikes on Lviv leave 7 dead, say Ukrainian officials](eff53942-938f-4d53-b619-48db8915446a.md) · *ft*
 - [America is struggling to counter China’s intellectual property theft](1d13ab71-bffd-4d63-a0bf-9e9bdfc33c39.md) · *ft-view*
@@ -36,6 +43,7 @@
 - [Easter concerts deliver joyful and surprising sounds](04f24847-5440-4d0d-be24-b22d0a30bb26.md) · *ft*
 - [Ukraine war offers Malaysia a chance to reduce debts, says finance minister](53555493-3781-4aa3-9e54-ab8000a4495d.md) · *markets*
 - [Bank of America offers rosy revenue outlook as lending rebound boosts results](72565872-30c2-4b98-aa27-48758ee0359e.md) · *ft*
+- [Spring jackets to wear now](e60434dd-3788-4b22-9db6-1a67386f416d.md) · *ft*
 - [Gold retreats after reaching highest level in a month](31cd538a-5f31-4c00-a7fd-493dc7752c28.md) · *markets* (equities)
 - [Tractor Supply: how the yee-haw store became a draw for urbanites](b4ecd9bf-b4de-4d4d-9560-055819feb166.md) · *lex*
 - [Patriots vs globalists replaces the left-right divide](c2a1f0eb-cb31-4f7c-a445-f06ff0974942.md) · *ft*
@@ -53,33 +61,42 @@
 - [Live news updates from April 18: Zelensky says Russia has started major new offensive in eastern Ukraine, Biden’s mask mandate overturned](bb429bcc-899b-47f6-b1b5-e8e95b38f8e8.md) · *ft*
 - [Live news updates from April 18: Zelensky says Russia has started major new offensive in eastern Ukraine, Biden’s mask mandate overturned](d97cc0ab-ebe4-482a-aeab-00125a93f291.md) · *ft*
 - [Live news updates from April 18: Zelensky says Russia has started major new offensive in eastern Ukraine, Biden’s mask mandate overturned](dd44bb07-f11f-4db5-9386-6855b400e073.md) · *ft*
+- [Live news updates from April 18: Zelensky says Russia has started major new offensive in eastern Ukraine, Biden’s mask mandate overturned](e23e009b-99eb-494c-902b-6d27d2fe8fb8.md) · *ft*
 - [Live news updates from April 18: Zelensky says Russia has started major new offensive in eastern Ukraine, Biden’s mask mandate overturned](ec08d990-9c15-410f-aa7f-ade83333839f.md) · *ft*
 - [Live news updates from April 18: Zelensky says Russia has started major new offensive in eastern Ukraine, Biden’s mask mandate overturned](f0e330fb-ea3f-405e-80d8-10355872371f.md) · *ft*
 - [Live news updates from April 18: Zelensky says Russia has started major new offensive in eastern Ukraine, Biden’s mask mandate overturned](feabe7ec-cb20-47d2-9e6b-62e91f1c8d7a.md) · *ft*
 - [Marine Le Pen rejects reports of EU funds misuse as French election looms](26dca79e-5a87-4b34-95d8-ba9178c00ce2.md) · *ft*
+- [Gyms snap up prime spots in UK’s retail centres](c285db4f-e53a-44a6-950e-84e8f1aab628.md) · *ft*
 - [Antibiotics: new incentives needed to fight superbugs](954d5e13-884e-4090-afca-378993510558.md) · *lex*
 - [US stocks drift as investors eye earnings, Fed commentary](78f1413e-f207-4632-abdb-89e3790a481c.md) · *ft*
 - [23 ways to earn your stripes](0e1a7604-8a57-472b-b52c-6536e2bd24c2.md) · *ft*
+- [Alex Jones’s InfoWars files for bankruptcy protection](a70bd816-69f7-41fb-9e0c-9c44be1c6b87.md) · *ft*
 - [Boris Johnson to brush aside ‘partygate’ fine when he faces parliament](9d24616c-5936-456d-ad43-904e7491b84b.md) · *ft*
 - [Rebuilding trust over the Falkland Islands](9d920c4c-2e52-4d2d-9947-bc1a4818ae29.md) · *ft-view*
 - [The UK must urgently ratchet up its sanctions pressure on Russia](958a3d82-af88-4659-9f51-2f32ec44e70c.md) · *ft*
 - [French music streaming group Deezer to go public via Spac deal](51f4a558-8044-4e49-86f5-734589280518.md) · *technology*
 - [Asda’s private equity buyer records 20-fold return from debt-laden deal](c21f0550-4f8d-4ea8-9fba-872eb174ba99.md) · *markets*
 - [Whisky on the table as Boris Johnson heads to New Delhi](aadc0260-bf54-4184-b9cc-a35420f713b9.md) · *ft*
+- [US Treasury insists Russia sanctions will not fragment the global economy](aef95593-3ef5-413f-bc63-4186c556ba2c.md) · *ft*
 - [US will not enforce travel mask mandate after legal defeat](2f18e7af-6d60-41f3-9218-532c217ffebc.md) · *ft*
 - [Zelensky says Russia has begun renewed offensive in eastern Ukraine](e5ab2805-8cb8-4f09-be18-b4c544fbb4c9.md) · *ft*
 - [Amazon to conduct US racial equity audit after facing shareholder pressure](2117d8e0-4f4e-4724-b9db-eca418ed13f9.md) · *ft*
+- [FirstFT: Russia begins new offensive in Ukraine’s east](190405fc-824a-4e87-89f2-8fde064492e1.md) · *ft*
 - [A culinary tour of Hong Kong with chef Simon Rogan](2b078b0c-f2b7-4626-846e-77fc35b00688.md) · *ft*
 - [Letter: Last thing managers want is for staff to be honest](1d492fe1-6bd2-4cc8-bc46-e5edb750cde0.md) · *ft*
 - [Letter: Moscow tech exodus is not just a business opportunity](94088da9-73f4-4974-9477-d41447637213.md) · *ft*
 - [FT Crossword: Number 17,072](ff8f9e11-1a53-4c86-8d2e-57d7d0be3ee8.md) · *ft*
 - [Letter: Arming Kyiv is the way to rain on Putin’s parade](73633092-c63d-42c8-b0bf-d387617a5e27.md) · *ft*
 - [Civil servants under pressure to get back to desks](b16a5854-a0d9-424e-9966-e62ddded11e8.md) · *ft*
+- [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](06a7f588-19b1-4a26-bb0c-5929c344d04e.md) · *ft*
+- [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](073b00be-abc7-451b-9804-30d05e6e07ca.md) · *ft*
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](0fab3089-8564-4f64-b008-bb65fd66f584.md) · *ft*
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](140db8c1-e8a8-48f4-acb6-266a49284d56.md) · *ft*
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](1996eb3c-0db3-41cc-82c4-1d0bcd2a4901.md) · *ft*
+- [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](1a593dba-ec77-4abc-81a6-f6b9791b2512.md) · *ft*
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](1a5f6ca1-9cd5-472d-9910-7b9796df3cc5.md) · *ft*
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](1d99a6b6-70de-4438-b331-e93581675dcf.md) · *ft*
+- [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](1eb46718-3726-4420-8ba7-dcf9219073e1.md) · *ft*
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](220bd2a9-b646-4ff2-8327-6c3c1ac90886.md) · *ft*
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](2761b6e9-c22a-413b-bdcb-33e59b25e5b7.md) · *ft*
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](2ae7b5b9-7254-422e-9750-64e6453eaeb2.md) · *ft*
@@ -99,6 +116,7 @@
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](7e891590-8e18-4a89-80d6-a9a46f63222c.md) · *ft*
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](8813a840-3433-4a33-8fec-eb17841c027f.md) · *ft*
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](8d777d86-2f25-4d4a-a926-070262cfcddb.md) · *ft*
+- [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](9cd03b3d-8bd0-4de6-a038-bc0a3ec88f3f.md) · *ft*
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](9ee17f26-1ee5-4b05-9957-ae3b8913666b.md) · *ft*
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](a80c2bf5-aeda-4638-b4cf-573b597c362c.md) · *ft*
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](abb72eec-3586-413d-a399-f70764306772.md) · *ft*
@@ -108,5 +126,6 @@
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](cbcebdfa-ec1c-493b-8b66-5950e7527bc2.md) · *ft*
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](d0d0d212-17b7-48c9-83f3-5294833958a3.md) · *ft*
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](de47111d-6256-4a86-9a7f-de0267cd0af3.md) · *ft*
+- [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](e2ce205c-65be-4862-b3db-70c513847b5c.md) · *ft*
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](e8270e56-4928-419c-ad75-a11acb23a7d5.md) · *ft*
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](f3515b23-86c6-421b-a713-9f77c4a709bf.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-03-28
 
-153 articles · [March 2022](../README.md)
+154 articles · [March 2022](../README.md)
 
 - [Letter: Saluting Ukraine and its legendary Cossack spirit](def82b45-334e-47aa-9400-52765e3f8bbb.md) · *ft*
 - [Letter: Zelensky’s digital soapbox sets dangerous precedent](10f707b8-a7f5-45b8-8fbd-409fde4ef8c6.md) · *ft*
@@ -49,6 +49,7 @@
 - [Ukraine war accelerates the stealth erosion of dollar dominance](5f13270f-9293-42f9-a4f0-13290109ea02.md) · *markets*
 - [Ethical hackers ‘hit the jackpot’ as tech groups pay for protection](b329db30-ca6e-437e-b36d-0ebc6eff39f1.md) · *technology*
 - [Banks stuck in legal tangle over Russian corporate bond payments](b9539513-1a73-4951-8ca6-7c7f2268acd0.md) · *markets*
+- [Political proxies: conservative activists file record shareholder proposals](827f1510-8494-4736-a0dc-e5cdcd0e9a64.md) · *markets*
 - [War with Russia? Finland has a plan for that](c5e376f9-7351-40d3-b058-1873b2ef1924.md) · *ft*
 - [US and Australia boost space and cyber co-operation to counter China](a6efecd9-8f7f-4072-ba86-f405c03bc005.md) · *technology*
 - [Ukraine, supply chains and the end of globalisation](bec75c62-a0e6-4ad1-8365-2671d40ef48e.md) · *ft*

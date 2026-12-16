@@ -1,6 +1,6 @@
 # 2022-05-01
 
-38 articles · [May 2022](../README.md)
+40 articles · [May 2022](../README.md)
 
 - [Zero-Covid pride of China’s ‘big leader’ Xi Jinping threatens economic fall](33b7fcb2-bc88-4a76-9b81-d561deaabc5c.md) · *ft*
 - [Robotic surgery group CMR urges more UK support for high-tech manufacturing](21d31df4-be22-4701-a800-9f4fe51a5376.md) · *technology*
@@ -10,6 +10,7 @@
 - [Expedia’s Peter Kern: ‘Be straight with your people about how you feel’](5cc16f32-6ced-4e63-9235-e25eadcde419.md) · *ft*
 - [Africa’s top Covid vaccine plant faces uncertain future after production halted](ffaaff95-1c1d-41df-b02e-f7c31acdcadf.md) · *ft*
 - [It’s OK to be quiet in meetings](6d5942a2-a13a-49ea-a833-a6d5ce780ae3.md) · *ft*
+- [Israel’s ‘King Bibi’ plots his comeback](6902bd0f-3116-43ea-a90b-a98d6bad4db8.md) · *ft*
 - [US-China Tech Race: brave new world](4c6dd34b-d3f4-47ed-a0f8-1dc2a3632b00.md) · *ft*
 - [Bill Gates calls for global surveillance team to spot pandemic threats](c8896c10-35da-46aa-957f-cf2b4e18cfce.md) · *ft*
 - [UK talent visas: governments vie to turn brain drains into brain gains](9c2b4039-e0b5-43c5-9394-06f60b847fc7.md) · *lex*
@@ -27,6 +28,7 @@
 - [Cutting China tariffs will offer no respite from rising prices](37b2bff4-fdd9-4a52-ad4c-8be51e583a10.md) · *ft*
 - [British Virgin Islands premier rejects direct rule from London](dbed9bda-8ceb-4d02-b668-1d5fef90dd6a.md) · *ft*
 - [Mino Raiola, football agent, 1967-2022](cec54696-c96f-4292-aecd-a94591e0742f.md) · *ft*
+- [Five high-style city stays](e33e26bc-a0f9-45e1-a20b-d539ca87e059.md) · *ft*
 - [French May Day marches raise heat on Emmanuel Macron after election](ddfa3d82-8615-4ed7-b076-fc31055efda5.md) · *ft*
 - [Shortage of anaesthetists endangers NHS recovery](7f2676a2-9a6a-443f-b7b6-88644553c8b1.md) · *ft*
 - [Local elections with a national significance](b0f6f666-e1ad-490d-950c-8732489b2a4d.md) · *ft*

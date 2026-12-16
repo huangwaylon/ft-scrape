@@ -1,6 +1,6 @@
 # 2022-04-22
 
-110 articles · [April 2022](../README.md)
+118 articles · [April 2022](../README.md)
 
 - [Letter: Governments must back plug-in hybrids, not EVs](3afe9f8d-6dca-474f-a8e0-7fa5b7691890.md) · *ft*
 - [Letter: Focusing on fertility risks missing the bigger picture](4b625233-107d-46e9-a997-b1212d17d6eb.md) · *ft*
@@ -9,6 +9,7 @@
 - [Letter: Another reason Rwanda policy makes no sense](5522a37c-7fca-4b13-b012-b1cd954fa12d.md) · *ft*
 - [Letter: Where the population pyramid is coffin-shaped](e6728cc7-09c6-47a1-b864-db43a8699963.md) · *ft*
 - [Introducing: the FT Climate Game](bef6596b-716a-4124-9e07-dee615b0c684.md) · *ft*
+- [A requiem to the great age of automobiles is . . . absolutely gorgeous](95653b7a-c4a6-44d5-8d57-2945aba25243.md) · *ft*
 - [Global ETF and digital asset industry salaries jump 10% in a year](af82988b-2d1d-4260-8cc0-b6957f697b72.md) · *markets*
 - [English cities warn ‘unrealistic’ housing targets threaten economic growth](f5186935-aec3-4e16-b5ba-a29d4a1b6af7.md) · *ft*
 - [The fun way to predict the unpredictable](76222711-2cbe-4148-abc4-c57fa031c9ee.md) · *ft*
@@ -19,6 +20,7 @@
 - [Bank of England’s remit needs a fundamental rethink](4ec112f6-be69-4931-b15f-f965d03e50c7.md) · *ft*
 - [Twitter board in a bind as Elon Musk makes his move](23de4578-a760-4568-8f70-21fb96bc7f7f.md) · *technology*
 - [Introducing: the FT Climate Game](079ccde2-0771-4cbc-8338-6fbe0f584d2c.md) · *ft*
+- [Oleg Tinkov, the Russian tycoon who denounced ‘crazy war’ in Ukraine](f5e9e5e8-5f84-4923-b810-5df86a6fa7c6.md) · *ft*
 - [Letter: Africa wants more of a voice in decisions shaping world finance](ef07d1ad-6d12-43d4-86e8-9ebb1e103367.md) · *ft*
 - [Better pensions await generation rent](510a29fb-e9ae-4f8f-859a-947d19f9be40.md) · *ft*
 - [Missing sailors’ families seek answers over sinking of Russia’s flagship Moskva](15e8c768-a4c7-407b-8561-70bea8dfc5a8.md) · *ft*
@@ -28,11 +30,14 @@
 - [Activists vs the SEC](ff185ac0-0d1e-42bd-8053-5435b91247d2.md) · *unhedged* (markets)
 - [Oumou Sangaré celebrates regional and national pride in Timbuktu](6b3c8176-2a99-431d-9e77-b86cf8c594cb.md) · *ft*
 - [English Concert offers no weak links in Handel’s La resurrezione](09b708a7-dc86-4c82-a5cc-1d3b8c056647.md) · *ft*
+- [Jazz legend Charles Mingus’s centenary celebrated with two albums](7cf10b46-02ec-497f-ab93-39a219508d3d.md) · *ft*
+- [Kim Jong Un tones down rhetoric in rare friendly exchange with South Korea](697a47d3-5b06-42d6-81fc-6e5d88051f70.md) · *ft*
 - [Further reading](0f3eb029-377c-486e-a17f-5f0f4d54da9f.md) · *alphaville*
 - [Rising US rates and China’s slowdown hit renminbi](6c3638cd-d6eb-481d-afbf-1287eb8ca96e.md) · *markets*
 - [Pound slides to weakest level since 2020 as British retail sales fall](5e15eaaf-e987-4263-979c-81330035b152.md) · *markets*
 - [FCA flags concerns over challenger banks’ financial crime defences](4111cb33-4b42-4ddc-b2da-129fd0fde53a.md) · *markets*
 - [AB InBev warns of $1bn hit from Russia exit](8620d021-cb90-47c4-b738-316a58dc092e.md) · *ft*
+- [US stocks tumble 2.8% as investors gird for higher interest rates](9c9e1211-4864-4965-a916-4a633a37bbf7.md) · *markets* (equities)
 - [An abbey to call home](d1a0cdc8-653c-4dda-929e-9e0f73ee6b6f.md) · *ft*
 - [Rooms of their own](74c530ac-304f-4905-a457-d0bb5837007f.md) · *ft*
 - [Eat like a Venetian](429a912a-8a3d-43fd-bdbb-655759a34f53.md) · *ft*
@@ -53,6 +58,7 @@
 - [Boris Johnson pushes for UK-India trade deal by October](9dc65ff3-03e4-4513-b515-ee7820b8ad73.md) · *ft*
 - [Surging US inflation expectations defy Fed’s efforts to tame price growth](58427935-5d13-45f1-b8ed-91d793c68bec.md) · *ft*
 - [A quarter of young people trust scam messages](5fb0f315-23b0-4f7f-b909-cbce1954a03f.md) · *technology*
+- [Putin’s other war on behalf of ‘men’](930cb841-064d-4f66-8b26-03c9369223eb.md) · *ft*
 - [FT Weekend Quiz: Soufiane El Bakkali, ‘Twelfth Night’ and Operation Chastise](c6ae3a78-dadd-4f93-968f-a9fb2fa9d2b9.md) · *ft*
 - [Macron’s unbuttoned shirt begs the question: how low can you go?](6360ce19-bd6d-4cba-9b4c-c8cb70ece118.md) · *ft*
 - [FT Weekend Quiz solutions](fcb53442-2153-4c3b-aaca-00c9fb55ab11.md) · *ft*
@@ -78,6 +84,7 @@
 - [Ferrexpo: iron ore producer holds its mettle during Ukraine conflict](565a0f32-252d-42da-8740-4e0a93c3f183.md) · *lex*
 - [Alpines with attitude: mountain plants that thrive at low altitude](b4c2bc24-c61b-4578-a469-08805277d672.md) · *ft*
 - [Sara Baume on being a champion dog walker and losing faith in politics](dee1a4dc-aba3-4ac9-b0bd-6cd7feaf1328.md) · *ft*
+- [UK Covid infection rate declines sharply from recent peak](982ae2b9-e74d-4d23-800f-1a0c3b226389.md) · *ft*
 - [IMF walkout and downgrades underscore bleak economic outlook](b17fac55-f92a-4a44-a553-23e7c5aa8d74.md) · *ft*
 - [The age taboo in workplaces means we miss out on talent](1a72ed42-6d96-4ed5-9528-fb4810b0dbd6.md) · *ft*
 - [Are you still watching? Netflix and the future of streaming](fd376c16-f8d7-49fd-9b13-9ed2f001eaa1.md) · *technology*
@@ -108,6 +115,7 @@
 - [Letter: Why change the reading habits of a lifetime!](3bd1cce7-1056-4718-b4ec-792111b48a6e.md) · *ft*
 - [Letter: Ghosts of Katyn massacre haunt Ukraine’s battlefield](1f6cbce2-1926-4017-b6f8-bad4fd1a6f52.md) · *ft*
 - [Letter: New York mayor strikes a different chord from his predecessor](0205a0e8-36d4-4cc3-8a7e-3350a7005139.md) · *ft*
+- [What do we want from a work of art?](a04def95-d208-43ec-99a0-e1b8856f8912.md) · *ft*
 - [We need to talk about anger](759609a6-9f6f-47ee-8a0d-441a538f1705.md) · *ft*
 - [No country for young men](40a09d8c-b2a8-4413-92a4-274b6270b2c5.md) · *ft*
 - [To isolate Russia is not in the west’s power or interest](5e357d9e-6717-4091-a7db-fe43bdbdab1d.md) · *ft*

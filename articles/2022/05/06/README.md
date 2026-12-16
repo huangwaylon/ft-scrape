@@ -1,36 +1,115 @@
 # 2022-05-06
 
-32 articles · [May 2022](../README.md)
+111 articles · [May 2022](../README.md)
 
 - [Letter: Plaudits for mining rich seam of puns](2cb2d623-2708-4d93-9446-3bfc89019ec1.md) · *ft*
 - [Chinese social media groups reveal nationalist influencers blogging from abroad](bd9b6cbe-b817-4f26-8d0d-5d40c6b72a34.md) · *technology*
+- [Further reading](07dc7d6b-c1d3-40ad-9304-2d8cf7e2175a.md) · *alphaville* (markets, equities)
+- [Letter: What links Steve Bannon, Archegos and Wirecard?](2d0d70ff-bc73-4894-adf1-4b4bf2e11ada.md) · *ft*
+- [Letter: Why breaking up HSBC should not be hard to do](3e651b1d-a427-4e14-86f5-473d1d01f7fa.md) · *ft*
 - [London’s push to control the British Virgin Islands](da700d60-5708-49e3-b0f1-8885979c4465.md) · *ft*
 - [Nasa tests new spacecraft to guard Earth against asteroid strikes](0512837d-259c-4836-b3d0-842dad122a21.md) · *ft*
+- [Uranium ETF launches follow frenetic fund activity in the sector](73b256db-3b82-42fa-83ae-555cebd07ba0.md) · *markets*
+- [Claudia Rankine: ‘We are inside a culture that’s dedicated to whiteness’](1353904c-affa-4bdc-9b0b-14bf5a7eb475.md) · *ft*
 - [The trials of owning an illegal dog in Beijing](c9738fd8-338e-4d63-9e67-0e1dd6df8c51.md) · *ft*
+- [Plant-based meat groups in court battle over taste of their products](43912436-e579-4756-9795-b78fb4457c7a.md) · *ft*
+- [Elon Musk rallies wealthy friends and true believers to his side on Twitter deal](7b53cfeb-f886-4b66-9bd9-75801816e71e.md) · *technology*
+- [Either/Or by Elif Batuman — a complex coming of age](4a7ea925-c2b0-4e8b-89da-e875aa27cd8f.md) · *ft*
+- [What nudge theory got wrong](a23e808b-e293-4cc0-b077-9168cff135e4.md) · *ft*
+- [Francesca McDonagh: banker with ‘steel in her spine’ heads to Credit Suisse](43a66093-a086-4aa1-b2d7-ba5d1b0ee3da.md) · *ft*
+- [ECB doves put to flight as interest rates set to rise in July](273d2613-93b8-4224-8f81-7281337ab618.md) · *ft*
+- [What just happened?](4eed5127-d0b7-47ad-8a29-939fd80d3144.md) · *unhedged* (markets, equities)
+- [£7.1bn withdrawn from UK investment funds so far in 2022](599cc995-bd51-4d3f-925a-5889f37e21cb.md) · *markets* (equities)
+- [Rising mortgage rates force US homebuyers to stretch their budgets](5ce4a288-c829-4a44-8522-c92961f1bb8a.md) · *ft*
 - [Russia pummelled by pro-Ukrainian hackers following invasion](3391bf8c-e431-415c-b7c5-9eeee08b3374.md) · *technology*
+- [‘Bad things will happen’ if stablecoins are not regulated soon](e88d46c8-a897-4cfc-8a68-e5370e6242d0.md) · *markets*
+- [How the west became less anxious about Russia’s nuclear threat](41fc6e5d-6e39-440d-97f2-cf7c517fc99b.md) · *ft*
 - [Elon Musk taps his billionaire social network](104b823d-0e58-4352-a62e-d39d10d0f15d.md) · *technology*
 - [London’s push to control the British Virgin Islands](989248e7-2698-4e69-988c-d694a1073150.md) · *ft*
+- [AQR regains its mojo as Tiger swoons](65ceb7c3-22dc-41eb-8134-db3719b9e9a2.md) · *alphaville*
+- [Pressure on Boris Johnson as Tories suffer losses in UK local elections](d92acacb-ac53-4505-aa88-eae4b42de994.md) · *ft*
+- [Ukraine to receive financial aid, but more is needed](a60a7c1a-c0cf-43c7-8591-c3cb16572e4d.md) · *ft*
+- [Tigran Hamasyan: StandArt — vivid imagination](887d5a45-cbb3-4380-a670-0a622cc56199.md) · *ft*
+- [Andris Nelsons’s Strauss Alliance — lush playing from two orchestras under one conductor](4e8b2bb5-8638-4011-a6b7-1c5762ad7049.md) · *ft*
+- [Leyla McCalla: Breaking The Thermometer — an album of Haitian history and rhythms](29514d49-0f1d-4dd1-8ea4-7aa2fbe45ff1.md) · *ft*
+- [Martin Sorrell says S4 results delay ‘unacceptable and embarrassing’](725eb3a9-a13d-496f-9354-504e7b30b464.md) · *ft*
+- [Hard-hitting drama Oussekine follows the aftermath of a murder](cec46a28-3cdb-4f92-ac9f-8a41f486e910.md) · *ft*
+- [BA cuts flights as it struggles to rehire after axing 10,000 staff](e3e3757c-90a0-4c39-ab21-0526a584be22.md) · *ft*
+- [Roadblocks remain for both Labour and Conservatives in path to Commons majority](40ebb999-d839-47ca-9f14-1aa8f41b8b20.md) · *ft*
+- [Adidas cuts guidance as China lockdowns bite](80b934e9-9cfa-445f-b919-eba1b3b19667.md) · *ft*
 - [Introducing the Jony Ive guest edit](f0f192d6-6ecf-4090-a881-573545f11dff.md) · *ft*
+- [Yo-Yo Ma, Lily Allen and Trombone Shorty on why their fingers do the talking](308ea211-b023-48d6-aae3-4c55e3664574.md) · *ft*
+- [The magic of silver](e2d4edaf-4bbe-49a3-86e8-298477496d76.md) · *ft*
+- [Jony Ive’s guide to Jackson Square](b59a4a4a-1d92-44d4-8eda-039065a32dde.md) · *ft*
 - [US economy added 428,000 jobs in April despite worker shortages](3f068499-ce61-4626-88a9-de3b38a74dcf.md) · *ft*
+- [Too rich and too thin? Welcome to Manhattan’s newest ‘skinnyscraper’](7e149591-036c-412d-bd1e-8d483af3d990.md) · *ft*
 - [Macquarie profits hit record on market volatility and M&A boom](052d64b3-6c6c-4ce0-be80-b5b539e4e454.md) · *markets*
 - [Binance’s warm welcome in France draws stark divide with UK](141408bb-3833-43c5-853b-a68d4fdaa330.md) · *ft*
+- [The surprises and seductions of London Craft Week](d02f8f8c-b80c-4357-ad47-4d67810b37df.md) · *ft*
+- [Lula falters as former Brazil president prepares to launch re-election bid](f9fa1223-2645-433b-bf16-d564926e1d3b.md) · *ft*
 - [Outdoor lighting, seen in a new light](091bab2d-0c0b-4262-ad73-6c99bc7da2ff.md) · *ft*
+- [Soft Cell’s *Happiness Not Included defies the cynic and rewards the romantic](6d8bb5e6-a000-4ac3-b23f-3e268705797f.md) · *ft*
 - [The home in 50 objects from around the world #28: the air-conditioning unit](e7a73fcc-1b8b-428e-a16e-ef8ce2da376d.md) · *ft*
+- [Enough Star Wars and Marvel spin-offs: here are seven worth making](6651e36d-1626-4d3c-af28-d8af83a4b387.md) · *ft*
 - [Two stars for Arcade Fire’s baggy and bombastic new album WE](2c575721-c802-401b-bfd0-8cf5bf7b5497.md) · *ft*
+- [The female gaze and its empowering transformation of mythology](bc10c6df-52c8-44ff-a01c-4fa8fff194a1.md) · *ft*
 - [EU could offer Hungary more time and money to agree to Russia oil ban](402eeaf9-bd2b-4d61-80ea-a42d31810dad.md) · *ft*
+- [Postcard from Cornwall: the mysterious ‘ancient’ stone monument — built in 1999](34dd98b9-c608-4f42-a00b-6fb43c77c128.md) · *ft*
+- [UK local elections: four key takeaways](b82127f8-c30e-4783-acdc-e2294eee60aa.md) · *ft*
 - [Russian troops step up Azovstal assault in bid for Victory Day success](bdb644a6-c10d-4a50-b51c-6f666b4068d8.md) · *ft*
+- [The recession is coming — and CEOs feel fine](2c8f5b1e-0b6b-4cf1-9646-41a02bf93da5.md) · *ft*
 - [FT Weekend Quiz solutions](da707851-8081-4663-9ef7-d13b31d4e6d3.md) · *ft*
+- [Arm China’s renegade chief makes his last stand](48baeb67-2d3c-41c3-8645-e89ac69a985a.md) · *technology*
 - [America is learning that history also goes backwards](38efd26b-28fe-445a-aa07-b286ee296656.md) · *ft*
+- [Kicking the tyres on rising ESG scores](8afc89d0-94fc-4e43-a2bd-a3aaaaff0e59.md) · *markets*
 - [Sparks fly in battle for control of WisdomTree](9173b4a1-b898-49e8-babc-d3b4b0b841ab.md) · *markets*
+- [Digital markets regulation: Big Tech means big problems](81ec4b69-5866-4b53-9142-4a8ae9b812e5.md) · *lex* (technology)
+- [US and Chinese accounting regulators discuss potential audit deal](771ada55-2c1f-4145-a069-2c5b3f65aa0e.md) · *markets*
+- [Sanity appears to be returning to central bank policymaking](24aeec82-b856-45f0-a8a8-f18fdad41882.md) · *markets* (equities)
+- [The Lex Newsletter: tech stocks slide as Musk raises money for Twitter](52c8227d-f87e-421a-be43-395c37f17eab.md) · *lex*
 - [Writer Ocean Vuong: ‘Beauty is medicinal to me. It’s not useless’](8eb0c7cf-08e1-449c-8e02-87900c28b318.md) · *ft*
+- [The ‘Pret tax’ will keep me away from the office](f0d33873-895f-417b-93a4-a7eb10896058.md) · *ft*
+- [Putin’s Red Square parade will be a squalid spectacle](d51be26d-dc0b-4b5d-ad80-8015a41207e1.md) · *ft*
+- [The Elizabeth Line is much more than a feat of engineering](da5e9cab-69f1-4ef8-97a5-476228dd0da4.md) · *ft*
 - [Vale strikes nickel supply deal with Tesla](352129a3-9d77-4a0d-9ce2-4d385cb1ce27.md) · *markets*
 - [We need to revitalise the world economy in inclusive ways](04e11f5c-0c93-4b58-9671-4dd6327379d0.md) · *ft*
+- [Times Square tower set for $500mn renovation in neighbourhood revival](2c4a20e2-f487-4e83-b06b-d8290f8904bf.md) · *ft*
 - [Maverick artist Alexander Archipenko rediscovered at the Estorick Collection](3dff7023-6e18-4028-9250-62b01b186f5d.md) · *ft*
+- [Buckle up](70bdf249-1d07-4d33-b0f5-71093628db1f.md) · *alphaville* (markets, equities)
 - [Petrol station group EG attempts to buy McColl’s out of administration](104e10d9-983f-483e-b5ae-fd91302aad27.md) · *ft*
+- [Central banks must play economic manoeuvres in the dark](4a7bd35b-de69-4527-aa05-712e387b88d5.md) · *ft-view*
+- [Threat grows of UK housing market slowdown](c8d99fa4-7d72-4f90-80f1-1a62db9cf371.md) · *ft*
+- [UK rate rise expectations pared back after Bank of England warning](71151ad4-982f-4873-a5d5-984a816ac6d0.md) · *ft*
+- [Ron Galella, trailblazing paparazzo, 1931 — 2022](8d3c774a-3bae-43f4-a3ad-d5e2a9bb9671.md) · *ft*
+- [If Keir Starmer can’t enthuse voters now, he might never beat Boris Johnson](3376cc5c-10f0-49b0-a9a4-637b11ccabfd.md) · *ft*
+- [Peter Ma: China’s shy insurance tycoon bursts into the limelight](28a50e79-16a7-4e31-a7d4-d4bc1a2e4bda.md) · *ft*
+- [Directors’ Deals: Genuit chief executive begins to fill share pipeline](ef51e398-44e9-4017-9b4b-3d24b060bc60.md) · *ft*
 - [Investors’ Chronicle: Trainline, Boohoo, Card Factory](b9635aed-76f5-4fae-bf81-1bda0a5a77e4.md) · *markets*
+- [The southern discomfort of Boris Johnson’s Conservatives](90839a60-ff48-48e9-b016-f903e2de0fa1.md) · *ft-view*
+- [Sinn Féin on track to pull off historic victory in Northern Ireland](89539087-5330-4811-9e20-2e19a04696cf.md) · *ft*
+- [US imposes sanctions on ‘crypto mixer’ used in N Korea-backed heist](795892b3-806b-4079-8bc9-6cf75dc074f4.md) · *markets*
 - [Cash buyers drive sales and prices in UK housing boom](e0ad2830-094f-4e61-acaa-d77457e2edbb.md) · *ft*
+- [Abortion: what reversing Roe vs Wade would mean for American women](92042f8d-7954-4ffa-a0f5-b0fae12f7da3.md) · *ft*
+- [Boris Johnson seeks to make best of a bad set of poll results](351c5a67-d2a1-48f1-870f-914d5563949c.md) · *ft*
 - [Letter: Old dogs can’t learn new tricks, but old people can](d036f153-9ff7-421a-9491-77762ec23a57.md) · *ft*
+- [Letter: Sugar should have no role in breaded fish or mince](f6c8b54b-dfdc-4bd4-91fe-2a9321d6c985.md) · *ft*
+- [Letter: Avoid the trap of managing only what you can measure](7b7008b0-5a99-4955-8fa9-139b97bda163.md) · *ft*
+- [Letter: Pithy Q&A advice on a pet conference peeve](2e829291-286b-4f1b-a573-4001ba353da7.md) · *ft*
+- [Letter: Great art is like a shot to the brain with a silencer](5d27924b-8703-40e3-9b85-4e138a0ea90a.md) · *ft*
 - [Letter: Why do institutions still resist fossil fuel reductions?](229cf0a2-10ca-429b-969a-ac232ae38426.md) · *ft*
+- [Letter: Here’s a statistic that would shame any Victorian head](50986ff2-3de4-4713-8f1f-b178c36033dd.md) · *ft*
+- [Letter: You can’t judge a book by its contents either](d17360a5-e165-4821-8789-dfc57f1ecb97.md) · *ft*
+- [Letter: EU rules on plurality of the media can put manners on Musk](bb4c75e4-d371-438b-806e-4132b9a0da5f.md) · *ft*
 - [Correction: Robert Joseph Scaringe and Baillie Gifford’s investment](90f3e863-e939-41e4-85d0-099da23dff4c.md) · *ft*
+- [British Virgin Islands politicians close ranks to resist London rule](d3ad4f76-8864-406d-ac99-6a0b3b173e4d.md) · *ft*
+- [Soaring dollar raises spectre of ‘reverse currency wars’](2eca224f-7923-4f9b-ba11-6c8832768edf.md) · *markets*
 - [Western banks prepare for $10bn hit in retreat from Russia](0b500683-5dd9-4c4b-897a-9231181c808e.md) · *ft*
+- [Italy freezes superyacht with alleged links to Putin](b061dd59-b78a-413e-b27c-efee858bc2ea.md) · *ft*
+- [The holding power of Ruth Rogers](df3b50b5-8994-421f-b954-6d8edf55233b.md) · *ft*
+- [Jony Ive chooses the 12 tools of his trade](b73731f5-7563-4ff3-9c78-a226643b4648.md) · *ft*
 - [Makers and creators: guest edited by Jony Ive](01ce4d84-d7bd-4bd0-b04a-bc009a4d37a5.md) · *ft*
+- [The intimate business of sex on screen](792b7b11-767a-4962-bcaa-5f389ed56b6e.md) · *ft*
+- [Anna Wintour, the Windsors and the wisdom of keeping schtum](50581070-5a84-4b69-af8f-f741890fc117.md) · *ft*
+- [FT Crossword: Polymath number 1177](fb69c89e-b909-4e41-938a-38c0c901b166.md) · *ft*
+- [Private equity titans dance until the music stops under the California sun](ebefa5d6-c0a3-4589-8e7a-389d24eed4fe.md) · *markets*
+- [Todd Boehly agrees £4.25bn deal for Chelsea FC](7e665bbd-034f-4c21-b4a8-eb5a91999763.md) · *ft*

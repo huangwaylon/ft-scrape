@@ -1,20 +1,25 @@
 # 2022-03-30
 
-142 articles · [March 2022](../README.md)
+163 articles · [March 2022](../README.md)
 
 - [Letter: ECB inflation policy faces the horns of a dilemma](a2176f6c-7320-41d7-822a-641ba0224c2f.md) · *ft*
 - [Letter: Abiy might have won the war but must win peace](888cf503-c2f6-42b8-b0c1-de283fdfe159.md) · *ft*
+- [Letter: Biden should remember Teddy Roosevelt’s maxim](3c81b25d-d855-4084-aac2-d8eba622737f.md) · *ft*
 - [Two P&O ferries detained in wake of sackings and safety inspection](f86d1b61-e853-4f91-93e6-3a2666522ac5.md) · *ft*
 - [Letter: Which law has priority in the P&O scandal?](73910a08-acb7-4b40-8225-ef6c27b11034.md) · *ft*
 - [Letter: Please end the trauma of battlefield visa applications](300362ae-b83b-42d6-9568-26cdd9c3b064.md) · *ft*
 - [Instacart: slashed valuation is not just the market’s fault](a106f0e5-bd29-4684-9dd8-dea318139a33.md) · *markets* (lex, technology)
 - [Farage lined up for €18.5mn carbon windfall despite climate scepticism](fa209e51-7738-4e2e-97fa-293d5832b012.md) · *ft*
 - [Help us find Britain’s healthiest workplace](d3fc7d0e-c940-48df-916e-9e573c84e6ab.md) · *ft*
+- [P&O Ferries sackings prompt push to plug UK employment law loopholes](6938f889-0984-43ed-a9d2-5f65371136e1.md) · *ft*
 - [The secret to making your brain work better](08078211-638b-4326-ac2e-92ae2cdf65c9.md) · *ft*
 - [Letter: How an oligarch can travel in London for free](f556e49a-fd8f-4fe1-b6cf-13b19918e23b.md) · *ft*
+- [Letter: Italian proverb told the story of toxic fertilisers](9b47ca34-a7ef-4d52-b49c-7571c4deb4c9.md) · *ft*
 - [Letter: Putin’s legacy will be lower living standards for ordinary citizens](4c2adf12-80a8-4dba-8e4b-6d8427ba4dbb.md) · *martin-wolf*
 - [The global impact of Putin’s war](b0402750-2580-48db-9a07-bf0386ffff13.md) · *markets* (martin-wolf)
 - [Franklin Templeton launches Taiwan ETF for European investors](8d528556-65a3-4bbd-ad4a-d062f28437b6.md) · *markets*
+- [Hermès rethinks time travel](3aebc712-a516-491d-819e-2f188f27564e.md) · *ft*
+- [Is mediation the answer to my dispute with HMRC?](6ab6e81e-2874-4448-ae9e-9797ef497951.md) · *ft*
 - [UK airline investors have an ESG problem](91b077a3-c1ca-408d-a2a8-efe12712bf17.md) · *markets*
 - [How would Joe Biden’s proposed ‘billionaire tax’ work?](d5147f06-83a8-488a-a1f6-711717704050.md) · *ft*
 - [OakNorth enjoys 73% jump in profits as digital bank recovers bad loans](cb157e08-37f2-456b-ae7b-7843aa3c3b62.md) · *markets*
@@ -33,6 +38,7 @@
 - [Divisions risk undermining windfall for Europe’s defence industry](ac1a8318-9e3c-4ee9-9fce-c9a7d5cadda8.md) · *ft*
 - [War in Ukraine: what explains the calm in global stock markets?](4c4c4c04-151c-467c-b011-136d56546da9.md) · *markets*
 - [Ackman says he’s retiring from activist campaigns](2ceebb9f-9cb4-4e9e-9c5b-7db4d64a79c8.md) · *ft*
+- [Global banks keep up pace with $742bn in fossil fuel finance despite climate pledges](3eeee0f7-bb02-4950-a6d6-49da39c3cc41.md) · *markets*
 - [Luxury yachtmaker Ferretti launches €890mn Hong Kong IPO](a13429b9-632c-4a0e-b05a-3256ec294fca.md) · *markets*
 - [Brussels plays down ECB ambitions on refugee currency exchange](9811d989-6c5d-4b54-af4b-8d8f62bac3e9.md) · *ft*
 - [ESG, Russia, and the SEC](e818361b-2109-4747-b656-be0fac37cb91.md) · *unhedged* (markets)
@@ -44,6 +50,7 @@
 - [Australia to pass cyber laws to protect critical networks against foreign attacks](e552819e-e3ea-47a9-ad5e-bf826481fd33.md) · *technology*
 - [Germany and Austria plan for gas rationing over payment stand-off with Russia](0706d6f4-6668-4f67-ab1c-d535d847caf7.md) · *markets*
 - [US and European shares pull back as traders weigh Russia-Ukraine developments](42a56cdd-faa4-416a-88df-7b967e4c633f.md) · *markets* (equities)
+- [Bloomsbury pushes up guidance for second time this year](8ad3928a-43ab-4459-8c0c-5636c7bc01e0.md) · *ft*
 - [Ukraine troops upbeat on repelling Russia’s assault](efc8c2a6-615f-4615-b8a4-7a3628ed0c73.md) · *ft*
 - [Why are women voters moving to the left?](d90378ca-efe8-4c6b-b269-f4ce2d031827.md) · *ft*
 - [Strains in $23tn US government debt market intensify as Fed tightens monetary policy](3494abc9-0b87-4206-8ad3-9e09b5e11730.md) · *markets*
@@ -51,8 +58,11 @@
 - [Ballet Black and BalletBoyz — small companies making a big impact](c1c4e07f-d113-456f-b5bd-910cadb26588.md) · *ft*
 - [Two senior UK judges resign from Hong Kong’s top court](85702128-e2d6-488e-9e78-4e99f2cdd6f0.md) · *ft*
 - [This crisis could be the making of Europe’s carbon market](06d1cf79-3e49-4167-8a7f-42e20dd31fbc.md) · *ft*
+- [Apollo drops plans to buy Pearson after £7bn bid rejected](3271a40f-1de9-4c64-a941-aba19e73a157.md) · *markets*
 - [Week-night mackerel and potato bake — a Honey & Co recipe](146ebfb0-c90b-49b5-a743-abb0fa7bdce8.md) · *ft*
 - [What you thought you knew about interest rates and the market is wrong](7c95b82b-7494-4455-942c-46c04b0cf748.md) · *markets*
+- [Training with a virtual Rocky has knockout potential](a2555783-9dee-495d-8672-fb1d9d977864.md) · *technology*
+- [Matching tops and trousers with flair](9746f57b-37f3-47a0-90e5-0e2123dadeb8.md) · *ft*
 - [Pulling back the curtain on private equity’s ESG impact](c326c6aa-2d97-4f2d-9822-b21067266770.md) · *markets*
 - [Berkshire Hathaway remains lowly rated on climate action](9ed603c4-ecbb-4181-a78b-f3b9f16703a8.md) · *ft*
 - [Five killed in Israel by Palestinian gunman](e3594dd4-6b09-4802-b952-78ca1dbd38e4.md) · *ft*
@@ -65,8 +75,11 @@
 - [Health experts warn end of mass Covid testing in UK may be premature](4eb3c01c-0f0d-45a0-856d-3d75f92619fe.md) · *ft*
 - [BioNTech to return almost €2bn to shareholders after Covid vaccine success](db1c6786-6707-4d22-bf43-9c7686cbe97b.md) · *ft*
 - [Swiss Re investors urged to oppose Ermotti’s re-election over lack of gender diversity](5adca7b8-5c7b-4398-ae63-99bffb6f3add.md) · *ft*
+- [Jamie Wallis comes out as UK’s first trans MP](71e97403-0c4b-4617-952c-14604ab4411e.md) · *ft*
 - [Climate graphic of the week: Clean energy pushes ahead of coal](f4c3f541-4fd3-4ca0-b79b-0fcacd27f851.md) · *ft*
 - [Contract bridge: condescending declarer fails to trip up thoughtful bridge students](4272ce09-41b7-4016-b6a0-9d60db515eaf.md) · *ft*
+- [Arm/SoftBank: China unit share shunt will not fix IPO discount](87e7c904-f2e7-4f97-acba-f78028799c51.md) · *markets* (lex)
+- [Truckmaker MAN furloughs 11,000 staff as Ukrainian supplies run dry](393b9396-ac39-447b-941d-639a618337a3.md) · *ft*
 - [Ukraine war is an opportunity for Europe to reform itself](c4888dbc-b64e-4dd7-9205-996ab9987c9b.md) · *ft*
 - [Boris Johnson and Dominic Raab at odds over partygate scandal](e40e9e69-7938-4198-9098-21067ca7b6fd.md) · *ft*
 - [Russian gas: Putin’s rouble move will damage the currency long term](ebd35e20-895e-4a00-b0ab-b98fa00cc69f.md) · *markets* (lex)
@@ -83,6 +96,8 @@
 - [The true cost of the west’s attention deficit](a53bbedd-3f19-4e61-8a20-a5d945378113.md) · *gillian-tett*
 - [Grant Shapps fails to win industry support for plan to hit P&O Ferries](60eecfb1-20d9-45d6-b49a-b9841517f486.md) · *ft*
 - [Hot property: five homes for sale in southern Spain](c392c7c9-d8a1-4e17-9661-1b2fb5926ab9.md) · *ft*
+- [Biggest jet leasing company lodges $3.5bn claim for aircraft stuck in Russia](8aeb8e76-6a9e-4bc0-9cca-7b224e5d2093.md) · *ft*
+- [Martin Sorrell’s S4 delays results after PwC unable to complete audit](a6e9b957-8d40-461b-a1f1-4eb88a034bdd.md) · *ft*
 - [Beijing moves to strengthen Moscow ties in wake of Ukraine invasion](4ff67d49-d367-4338-9cb8-8bdaab2b4894.md) · *ft*
 - [P&O/UK employment law: flexibility is no excuse for poor enforcement](fb14b43e-edf5-44a2-8b05-83b70cb04e70.md) · *lex*
 - [Citigroup to sell Indian retail business to Axis Bank for $1.6bn](609cc831-8bb2-4da4-8d54-99d71cf47465.md) · *ft*
@@ -102,6 +117,7 @@
 - [Eight oligarchs under sanctions hold ‘golden visas’ granted by UK](502aee37-4101-4938-a5c3-56099ed31f5b.md) · *ft*
 - [Australian groups pledge to invest £28.5bn in UK over next decade](7b85e974-2ce7-4b8f-893b-5d466242ad0b.md) · *ft*
 - [FirstFT: Putin ‘massively misjudged’ Ukraine war](d0a7ec4a-76c2-4c4c-9a79-21960df5210d.md) · *ft*
+- [FT Crossword: Number 17,057](97166fc8-f81c-4d2f-a6e3-dd1956fdeef5.md) · *ft*
 - [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](00096e61-1c82-4a8a-8b8f-f36223c25029.md) · *ft*
 - [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](09623f69-31ad-4fd2-bae6-b995ba06ebff.md) · *ft*
 - [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](0f9d4d8d-8ad4-4671-aa14-80cbfdbf09d2.md) · *ft*
@@ -111,6 +127,7 @@
 - [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](23bae17b-7bc4-4f45-af26-7100e2ffdb21.md) · *ft*
 - [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](29fb387f-801d-4c82-a9e8-65bfaa38fd91.md) · *ft*
 - [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](3528581a-1763-4eb9-8ef6-cea098791c6c.md) · *ft*
+- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](35b4bc83-43e5-4ee4-a56d-229ff710813b.md) · *ft*
 - [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](3ce0851a-d5c3-44ad-b149-b086d3344ee1.md) · *ft*
 - [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](40c09438-1a24-4cd2-86b4-dce560bd779f.md) · *ft*
 - [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](426fe13d-ecfe-407f-9b3d-32671b9dc18f.md) · *ft*
@@ -133,9 +150,13 @@
 - [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](90e10336-8feb-46fd-a895-3a475cc22323.md) · *ft*
 - [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](96321aff-6275-4d26-8684-06096cd70312.md) · *ft*
 - [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](9b901f0b-8033-439b-93f5-7f944757e0c6.md) · *ft*
+- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](9d24fa81-c72c-408b-adc8-750d98a4dc01.md) · *ft*
 - [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](9eab9039-6b57-4611-a352-61d9f027886c.md) · *ft*
+- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](ac3c96e5-baf5-419e-8d32-293531465588.md) · *ft*
 - [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](ac64953a-a9ea-4911-be6d-87d5f1b46865.md) · *ft*
 - [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](ba323e4d-a0bd-4071-8337-fb9513385c0f.md) · *ft*
+- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](bd17f94b-aeef-4873-a3eb-0311e704a9e3.md) · *ft*
+- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](cb025546-1454-4686-8329-a4270ad13c1f.md) · *ft*
 - [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](cb49f453-1c93-4915-9893-d89d2059a009.md) · *ft*
 - [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](cc8d8cdc-864d-456c-9c0b-26a902d47a87.md) · *ft*
 - [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](ce1f2af0-4915-4c39-9388-4dd43b0c5156.md) · *ft*

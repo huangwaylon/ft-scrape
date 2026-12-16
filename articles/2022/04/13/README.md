@@ -1,11 +1,12 @@
 # 2022-04-13
 
-127 articles · [April 2022](../README.md)
+142 articles · [April 2022](../README.md)
 
 - [Letter: Don’t misconstrue military aid as imperial ambition](c24494aa-3eab-409e-a856-3e2a2df58353.md) · *ft*
 - [Letter: Focus on apprenticeships, not on low-value degrees](840eb2ba-16df-4581-b1e4-b22c5dd7c23a.md) · *ft*
 - [Sri Lanka’s economic crisis humbles the house of Rajapaksa](70dd2610-14f4-4144-87bb-739da2f6647a.md) · *ft*
 - [TikTok: never-ending scroll and young audience boost advertising gains](0e5d09be-6212-4152-8ced-ca9678603c8f.md) · *lex* (technology)
+- [Rishi Sunak in tax row over wife’s non-dom arrangements](3de0fdeb-1ab8-440c-918a-d9532620ac19.md) · *ft*
 - [The space(port) race: Asia jostles for rocket launch business](bb5566e6-125f-437c-b63b-7946a98b2c21.md) · *ft*
 - [Biomass industry lobbies to weaken proposed EU woodland protection](f138e738-b32f-4768-a1dd-36444fdb7d24.md) · *ft*
 - [Drug pollution in rivers raises risks of antibiotic resistance](4fafa106-03e5-490c-adf8-902a2f1b4fcb.md) · *ft*
@@ -25,24 +26,33 @@
 - [Bertie Carvel is a jaw-droppingly good Donald Trump in The 47th at the Old Vic](74d63e29-7c9e-4867-a312-fde5a95ebdba.md) · *ft*
 - [Metal stockpiles shrink as energy prices hit production](8172498a-30f4-4c37-a621-9571042be5ee.md) · *markets*
 - [The US investment giant ditching Deutsche Bank](b37532bc-4874-4099-ba3a-e13c89dd7d6c.md) · *ft*
+- [Chernihiv picks up the pieces after Russian assault and blockade](1786957f-4872-41df-9f30-5d718ef0a0ef.md) · *ft*
 - [Volkswagen’s U-turn](63c5bc23-ba76-4a2c-9cb0-09878f0be4fe.md) · *ft*
+- [Microsoft’s tactics to win cloud battle lead to new antitrust scrutiny](350e7fed-cd52-4a0a-9902-5f2d9ebc3fe7.md) · *technology*
 - [‘Green colonialism’ and government threats provoke Sámi artists](481d0534-4155-48f4-bb92-996da968deaf.md) · *ft*
+- [EU and Nato keep nervous eye on Marine Le Pen’s bid for French presidency](aea77380-08c0-4f57-80ff-0121d0646ee8.md) · *ft*
 - [Biden and Ukraine: from climate champion to oil price panic](048ea270-cdd8-4c77-a8d4-0c67e2f9b921.md) · *markets*
 - [Brutal murder highlights rise of South Africa’s xenophobic vigilantes](d4462fc7-a12c-419c-b149-93f1faf2bedc.md) · *ft*
 - [Generali/Caltagirone: blurred lines bring voting practices under scrutiny](c435473e-59cf-4182-9c64-fc5598740b34.md) · *lex*
 - [Central bankers cannot afford to ignore the pain in commodities](f7945950-e02e-4064-b7f7-3846dd19675f.md) · *markets*
 - [Overlong sleeves — or how to keep vulgar practicality at arm’s length](153824dc-87f4-4b70-bdc9-314ee2fa0bae.md) · *ft*
 - [Further reading](a05fc7b0-ecd7-44a1-affd-04a18786aafc.md) · *alphaville*
+- [Shanghai lockdown stokes global supply chains anxiety](368121b2-5e44-4393-9ff8-f5b4fc40ba2b.md) · *technology*
 - [New Zealand raises rates by most in 22 years on surging inflation](96dae810-f0e4-4356-8d46-7ca30525b84f.md) · *ft*
 - [A fleck of good inflation news](7347f726-33f4-41fc-b133-7e8bd8bd6802.md) · *unhedged* (markets)
 - [Ukraine war compounds WTO internal issues](2dfe78ce-4747-4699-a8f2-1030904464c3.md) · *ft*
+- [UK inflation hits 7% as fuel prices surge](1e659559-c9b8-48fe-9f8f-590ae1cfed3b.md) · *ft*
 - [South Korea signals nuclear fuel U-turn as global energy crisis looms](6329e02a-d3e9-4812-9062-d5fda8ad7c61.md) · *ft*
 - [Russian gold producer Polymetal postpones dividend vote as sanctions bite](3790f293-515d-4e8b-b877-d1e4e7c01768.md) · *ft*
 - [Tesco warns on profit hit as it keeps prices low](790f22eb-b74c-4966-9445-40a5b8467a07.md) · *ft*
+- [Treasuries extend rally as traders weigh future direction of monetary policy](3062e515-85bd-4747-82fc-2ef6809157c6.md) · *markets* (equities)
+- [IEA forecasts global oil market will avoid a ‘sharp’ deficit in 2022](d0c6862a-7e8f-4446-a54a-050373cc4cfa.md) · *markets*
 - [Gove sets out new £3bn tax to fund UK cladding repairs](eadc6036-7f6a-483b-9b4a-fa6ccd8ba076.md) · *ft*
 - [GlaxoSmithKline to buy Sierra Oncology for £1.5bn to boost cancer drug pipeline](d26ea24f-1ea9-4b09-842d-4708090bfe42.md) · *ft*
 - [EU ban on Russian energy would spark ‘sharp recession’ in Germany](2f5d17aa-fc3d-4184-ba83-3fea862a3875.md) · *ft*
+- [Yen falls to 20-year low as Bank of Japan holds fast to stimulus pledge](a8ee0130-f20e-4230-935c-cd30cb2ffeec.md) · *markets*
 - [Introducing Tech Tonic: The US/China Tech Race](946be654-c3e8-4f14-abe6-16acbac11add.md) · *ft*
+- [Activist investor in Peloton takes aim at new chief executive](1e63b737-2a48-4fe3-9759-98d14c30498b.md) · *ft*
 - [P&O suffers setback after second Dover-Calais ferry barred from sailing](ce24ee3a-dc73-454b-a6e9-a689b2215bbb.md) · *ft*
 - [Slow-cooked sardines in spicy tomato sauce — a Honey & Co recipe](1c8bd3fb-1ca9-4227-85e1-3add360e3094.md) · *ft*
 - [Delta Air Lines chief says ticket sales are surging despite inflation concerns](2782ba89-c02b-4bf8-819e-7669ecce2548.md) · *ft*
@@ -55,6 +65,7 @@
 - [Art collector Dimitris Daskalopoulos on giving hundreds of works to world museums](3eb12bd1-7909-4046-915b-2d57bac857cf.md) · *ft*
 - [BlackRock’s Fink predicts renewable ‘investment boom’ as Ukraine war accelerates energy transition](b4a4facf-3bf9-4b28-8264-d5231d4ea9db.md) · *markets*
 - [Finland to decide within ‘weeks’ whether to join Nato](dc70777f-05d9-4e44-8217-30f448e2b64f.md) · *ft*
+- [The necessary hypocrisy of a geopolitical Europe](158c5af4-79a0-46f2-91e5-35e4ca20abcd.md) · *ft*
 - [Tories must learn from Donald Trump and call time on Boris Johnson’s lawbreaking](fc81ec3c-c327-46d9-af86-0fe890855204.md) · *ft*
 - [UK fund fails to match EU development money, say Scotland and Wales](d7f8c09a-23f4-4a3e-8fbc-31c0c251257b.md) · *ft*
 - [New Zealand court rules man accused of murder can be extradited to China](587daae0-58c4-4d0c-a705-15d4e47c6462.md) · *ft*
@@ -83,6 +94,7 @@
 - [Inflation surges heap pressure on global policymakers](376fad05-20a4-4e5c-8b51-fc4227f9f1bb.md) · *ft*
 - [Support Ukraine by helping the poorest at home](251e1ec2-3f52-4650-9c13-d376b3d222af.md) · *ft-view*
 - [JPMorgan: main street strength could not salvage first-quarter earnings](55903290-5933-4569-99e1-43a4c3be6122.md) · *lex*
+- [Microsoft: beware the ‘friendly’ tech giant](c00d326d-f2c0-4eda-a440-2053aa6b79d7.md) · *technology*
 - [Geography class: Trouble in Costa Rica’s eco-paradise as homebuyers heat up market](6be76a56-804c-4cc4-a44d-7e91c3a1ef0c.md) · *ft*
 - [Shareholders in carmaker Stellantis reject Tavares pay plan](0fd33ef5-9c42-4208-bd4f-a051a432fa43.md) · *ft*
 - [Barclays in BoE crosshairs over ‘gaming the rules’ with pension deals](2f372921-7df1-4735-841e-6167a91a54a6.md) · *markets*
@@ -90,9 +102,12 @@
 - [Texts reveal UK traders exulting over negative oil price in 2020](304b03cc-f5fa-4c36-b60b-5641cb199ef9.md) · *markets*
 - [Boris Johnson loses justice minister over ‘partygate’ scandal](35dd7c8a-4be5-43ef-b6e2-7e80d03525a1.md) · *ft*
 - [Imran Khan launches campaign against his removal as Pakistan prime minister](8d9169ee-0fe2-4772-804e-d30683275f87.md) · *ft*
+- [UK to unveil deal with Rwanda to hold cross-Channel migrants](3a8a5411-ad30-44aa-8059-72f7d8ab95e2.md) · *ft*
 - [Texas relents on some Mexico truck checks amid border protests](d34d45a7-9adb-4e30-94da-88a3fa53f8b5.md) · *ft*
+- [Letter: Sanctions play to China’s advantage in telecoms](c25b9832-983c-4298-b327-e205e5c9c907.md) · *ft*
 - [Letter: Polish plea for other states to assist the refugee effort](3220679f-6e9d-41fc-9957-9c2eb3a066a0.md) · *ft*
 - [Letter: Russia assets freeze shows need for a global enforcer](2a1b0f24-a8d6-4bb6-952a-04cff04fa5f2.md) · *ft*
+- [The tortuous route of Toshiba’s path to auction](1b0522a8-149f-463e-94c9-0b778ee631ce.md) · *technology*
 - [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](0124a366-5734-4d0e-8adf-cd9a96761815.md) · *ft*
 - [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](083254b8-0cca-49b0-8ba6-b43893725b0e.md) · *ft*
 - [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](0d9e779a-08ab-4f9f-8655-229eb1b5628d.md) · *ft*

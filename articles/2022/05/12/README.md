@@ -1,0 +1,116 @@
+# 2022-05-12
+
+112 articles · [May 2022](../README.md)
+
+- [Bumble: dating app is no Match for Tinder](e38c0396-455c-4db1-ba96-fc8bebb33772.md) · *lex* (technology)
+- [Taliban force women to wear burka](d25ccd49-e8fe-4ff6-b2be-75d541d32089.md) · *ft*
+- [Albanese edges closer to becoming Australia’s prime minister after tricky campaign](4b7f6ac7-c109-4cdf-976d-1affdebd95be.md) · *ft*
+- [The influencers who founded a refugee network in Ukraine](d36719aa-d465-4897-8f83-2832b14a3ef6.md) · *ft*
+- [Letter: BoE policymaking has to be more pragmatic](00e48a62-a6c4-4cab-8709-67d72a4dcb3a.md) · *ft*
+- [Letter: My favourite rabbi’s to-do list observation](0aafa001-439f-4bbb-84b2-98dff27c70a7.md) · *ft*
+- [Ping An calls for HSBC break-up](a2b9ea02-0a5d-4a07-a43e-ae00c6255af6.md) · *ft*
+- [Oklahoma! is stunningly reimagined at the Young Vic — plus more London theatre reviews](a3198a7c-549a-4d42-925b-df567eceea1f.md) · *ft*
+- [Russia accused of industrial-scale farm plunder in Ukraine](d28cc77d-9de3-4988-bdba-cfab77268ea3.md) · *ft*
+- [Ping An calls for HSBC break-up](6b46154f-b178-4226-8262-f3392f4ba726.md) · *ft*
+- [Monte dei Paschi battle rumbles on after verdicts quashed](439c8fc7-c8be-4953-87ea-b44448e4c1ae.md) · *ft*
+- [Warhol’s $195mn Marilyn kicks off epic New York auction season](f1995900-6259-4f90-8080-a4fc0e1e6369.md) · *ft*
+- [Why do some countries remain poor?](b9365cab-195b-40f8-ab92-5dfd3ee00817.md) · *ft*
+- [Elliott to close Tokyo office and shift Asia investing to London](f30e0c01-1f32-4c86-bbf1-3c20f1798426.md) · *markets*
+- [The mystery of the mogul, the casino and the heist that rocked Mayfair](a3e2f875-5080-408b-ba56-0a7428bab2b1.md) · *ft*
+- [The little-known billionaires behind the Chelsea deal](e7666330-731f-4915-aa4f-d887d19b4f4b.md) · *ft*
+- [Food stocks defy the downtrend](d3367949-e9a0-4432-92e9-eecc6aa28851.md) · *unhedged* (markets)
+- [SoftBank suffers historic loss with $27bn blow to Vision Fund](507e3c7f-c7da-43a5-857f-64a1fc9f1591.md) · *markets* (technology)
+- [Europe’s green energy plans face uphill struggle](b6e9dfa5-90ac-4a85-bbac-827f07895790.md) · *ft*
+- [First crypto ETFs to launch in Australia underwhelm on debut](536c4e3f-bb25-4137-884e-5a7273b02865.md) · *markets*
+- [Stagflation looms in UK as economic growth grinds to a halt](9880c4cd-033f-40c9-85c8-580d4c344439.md) · *ft*
+- [BT signs sports deal with Warner Bros Discovery](0d7f4598-4f7d-4a08-a7ed-e76b494dbdd7.md) · *ft*
+- [Finland’s president and prime minister back Nato membership](4783d924-9a22-4e6c-a59b-b10496b8d755.md) · *ft*
+- [Chinese property developer Sunac defaults as lockdowns hit house sales](a12ad63f-4f39-4d68-9dee-d3a45ed03dac.md) · *ft*
+- [Dollar strengthens as global growth and inflation fears mount](d6f44436-ae09-40a9-9140-05a0cb316a32.md) · *markets* (equities)
+- [TSMC price hike and a bargain-hunting Alibaba](a65af892-f303-4cbf-80f5-e489d811d9da.md) · *technology*
+- [Michael Gove’s scheme to hand planning powers to residents is lovely, but unworkable](4b90ae11-dbd1-4b9a-b755-310c2b047437.md) · *ft*
+- [Why I am a climate techno-optimist](1425206b-0019-4bb0-8309-5defb5db8057.md) · *ft*
+- [When it comes to eyes, green is good](4f5077ce-4ed3-4a03-9377-7771151de7d2.md) · *ft*
+- [Florence + the Machine’s new album Dance Fever is a winner](c1e98052-bfe0-4444-8cf5-bb84e1cabd9b.md) · *ft*
+- [Democracy might be in crisis. But autocracy certainly is](9f5227ab-c362-4693-828c-d1a7adce0223.md) · *ft*
+- [Fight Night — a visceral yet witty foray into family trauma](a4577c82-e078-4fd8-b2cb-8fbf41834bd4.md) · *ft*
+- [Shell agrees to sell Russia retail business to Lukoil](8703492a-1f01-427c-a899-94fa00e421e9.md) · *markets*
+- [Carlyle merges energy and infrastructure units ahead of investment push](29037912-f329-463b-9647-92a63d5816c2.md) · *markets*
+- [Foxconn outshines rivals hit hard by China’s Covid-19 lockdowns](79d9f86f-1794-4e40-8f3c-251e76b6f94b.md) · *technology*
+- [Everything Everywhere All At Once review — wildly ambitious, furiously original](df24772e-0c4a-4d1e-9df7-b50f38c01038.md) · *ft*
+- [Wakefield shows that ‘levelling up’ must be more than a buzzword](cc5838f4-196c-4edf-90aa-b8e670df2adf.md) · *ft*
+- [What happens in crypto may not stay in crypto this time around](6dcd0263-f974-4833-97a9-93b05be74f6e.md) · *markets*
+- [SoftBank: more buybacks and less investing the answer for Son](98c6e033-bfb5-49d0-b052-110e71df0038.md) · *lex* (technology)
+- [Neptune Energy reports sixfold rise in first-quarter profit](45ef5151-9e4b-41bb-bb71-fb2525ecde85.md) · *markets*
+- [Police issue 50 more fines over Westminster ‘partygate’ breaches](6f07d209-d9e4-4a8d-8e54-64645f50d917.md) · *ft*
+- [Nine Quarters of Jerusalem — a cycle of destruction and reconstruction](cc459fe6-9300-4dea-ba99-62b2b9ca024c.md) · *ft*
+- [KPMG faces £14.4mn fine for misleading UK regulators over Carillion audit](ab3a30c6-4491-46fc-83cd-812c777c337a.md) · *markets*
+- [BP’s investment pledge fails to quell calls for UK windfall tax](41852bd1-4f24-4dce-a914-afd7f0bb0bda.md) · *markets*
+- [Twitter announces hiring freeze and departure of two senior leaders](c3a01dd5-0d85-4bae-a472-083d52e5f712.md) · *technology*
+- [European gas prices soar after Moscow imposes sanctions on EU energy companies](d5e42eae-2387-4893-ab4e-7b58478f23e0.md) · *markets*
+- [Astronomers release first image of supermassive black hole at centre of Milky Way](ff1d0535-96d4-48b4-9996-5a76230c7c51.md) · *ft*
+- [European banks: rate rises are going to be a tightrope walk](a668f271-1a66-46b3-97d1-4a5954aef3ab.md) · *lex*
+- [Diplomats face one last chance to revive Iran’s troubled nuclear deal](c878b763-f0ae-4bc0-bb38-0e0a95fb4d3d.md) · *ft*
+- [Vodafone/Three: consolidation is needed to dial up improvements](987a81f6-b90c-4ee8-a88f-b416bdbc476f.md) · *lex*
+- [Privilege by Guinevere Glasfurd — the fight for freedom of expression](11220880-f98c-4519-9760-a599fe8567b6.md) · *ft*
+- [China says it will ‘strictly limit’ citizens from going abroad](b91c64e9-d67c-46e7-8923-69de55f5c38b.md) · *ft*
+- [Vortex review — portrait of a dying couple has huge emotional power](776a49b1-da0d-495a-98f1-bd35179b9070.md) · *ft*
+- [Father Stu review — Mark Wahlberg hangs up his gloves for God](053482b1-7aba-4051-a07d-74bdd57ac632.md) · *ft*
+- [The Drover’s Wife review — an Australian period drama of widescreen confidence](8bb9b03a-2a3b-4b9b-9fa6-fec31be08645.md) · *ft*
+- [How stablecoins are destabilising crypto](0a70d30b-9dec-4b33-aebc-75f7a0f11900.md) · *alphaville* (markets)
+- [What is a stablecoin and why is tether central to the global crypto market?](6a5d9bfe-721a-4b08-8e16-8bcc1e6336dc.md) · *markets*
+- [Jay Powell warns that taming US inflation will cause ‘some pain’](ad46e534-166b-4a2f-8841-5e17e109122b.md) · *ft*
+- [Britain is now a high-immigration country and most are fine with that](f2d72f42-af5f-4922-8fcb-f50a32f37afc.md) · *ft*
+- [Africa’s most wanted man confirmed dead by UN](1cbe90bd-130b-4ebd-bb18-f2a5b367ca1f.md) · *ft*
+- [Three-Vodafone may become third UK option](cc1a032e-f068-4be4-9cc4-ce52513113aa.md) · *technology*
+- [Bank of England censured by senior Tories over soaring inflation](7de093ac-0c68-4af8-aa9d-35312dfe8590.md) · *ft*
+- [US to share Covid vaccine technology with poorer nations, says Biden](ec6b5b3a-7cff-4aa9-8e68-cba3bbaae06f.md) · *ft*
+- [US to increase baby formula imports to tackle national shortage](b407687c-43e4-4f11-964a-fe8c1f09507a.md) · *ft*
+- [Warner Music and BMG battle it out for Pink Floyd’s back catalogue](ac4a857a-c45f-4916-95ac-de2f1e03093d.md) · *ft*
+- [Global wheat crop likely to fall for first time in four years, US forecasts](23e3d8ed-dbfa-4823-a237-a67a65255834.md) · *markets*
+- [FTX chief takes stake in online brokerage Robinhood](bc8b24b6-2f25-42b6-bf82-bcaf7d698a0d.md) · *markets*
+- [US-China rift becomes a legal feud](b1bff631-5fcb-4e96-a33a-5dbcdd224d2b.md) · *ft*
+- [Ukraine war puts Japan’s clean energy transition at risk](9e59de66-4fe1-4728-8d43-bf5d456ea3f7.md) · *ft*
+- [Law firms challenged to take political stance on clients](197f0e8e-9861-4085-b4c6-7828b3b5cbbe.md) · *ft*
+- [Asia-Pacific Innovative Lawyers Awards 2022: the winners](b841d95c-6ea6-4196-8692-2d193aff3ff3.md) · *technology*
+- [Australia’s bank probe spurs digital mission](f1f1f649-5a18-4e98-aba1-a0d6afe81e52.md) · *ft*
+- [Can blockchain smooth global supply chains?](0064e0a2-2210-45de-b366-b0439cb575a2.md) · *markets*
+- [Legal practitioners’ ideas boost business in the Asia-Pacific region](c5de7004-70bb-4ec0-80f6-73db7ae47a7f.md) · *ft*
+- [Tech-savvy legal professionals transform working habits](f8fdd5f3-dbbe-45f3-b93b-2cad23dc5931.md) · *technology*
+- [China’s ‘homecomers’ herald flow of deals](280d4f1f-66f3-4614-89e9-b83ad826dc87.md) · *ft*
+- [‘Future-ready’ in-house legal teams hone strategy roles](8fcc428b-a577-43fa-8af7-a597a6f089fd.md) · *technology*
+- [FirstFT: Musk puts Twitter deal ‘on hold’](620f11ba-9676-4677-b104-026ae0eb171b.md) · *ft*
+- [US to invest $150mn in south-east Asia in attempt to counter China](f2f67214-64a1-40a4-92b9-63a343cf7f97.md) · *ft*
+- [Transcript: FT interview with Elon Musk](697d8d32-6ef9-4b4c-835a-3e9dcbdb431a.md) · *technology*
+- [FT Crossword: Number 17,093](75cfa507-9177-4881-9117-04b3e05dadca.md) · *ft*
+- [Letter: Education and training are key to fixing inequality](b389e6b1-a6c2-4734-80c5-f80caeea1337.md) · *ft*
+- [Letter: NHS raids staff from other states’ healthcare systems](ad4a4fe8-d1c8-4198-9211-fc4dd1bb108a.md) · *ft*
+- [Letter: Logic of the constitution applies to bearing arms too](5fd8756f-d3a9-44fa-9b93-202e43974e67.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](0143f1bb-5a91-4990-9007-99267ee7ac10.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](03382a94-753e-4523-bfca-d1e54c717481.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](1160b047-dd3d-4a33-b1f6-4895501b69d7.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](1c6d6a16-0cd6-4210-afe9-23537f6a75dc.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](1ce1f6d0-04b2-4b6f-800b-8abe7daea583.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](236afdfd-f3fa-4430-ac94-e4f827626130.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](35524c36-13fe-4fcd-b45f-76e8533a290c.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](42d9638e-0574-4743-b09a-b84d6185b5e5.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](44f15af2-ca03-4ad1-a435-8dabc19598b1.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](464f45a8-97fa-4973-97af-5d3abf8822bf.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](4d2bed32-a1ac-4451-8356-c02d12bf5cd5.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](512f07ba-dc18-4c97-aa06-9ab7e725bdae.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](587d312a-e1f0-4e0d-ba34-4163a886dcc1.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](6e35f42c-1867-48cb-ae75-ade96f5ea577.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](89bf578d-f24e-4769-9cee-c0c9902b95eb.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](8bcf70eb-c4e3-4621-a4a7-fa574e9f98ea.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](928a55cc-fbc2-4b17-ad29-c2f37c5aa0f9.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](b4d1b3a1-c175-436a-8c4d-fe9c35ce5602.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](b512a749-c0e9-4fd1-860c-b9d94ae69e0f.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](b6daa95e-4d59-4eb8-b1c5-7e549e88db58.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](b73b0b65-8319-4819-80d9-f4491b981d84.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](cf486612-53a1-4668-9058-316a17c0fde1.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](e5bb4e22-1457-4c5d-8d90-d79b9a03be27.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](e63aa59f-1643-4fca-8e5d-2acb7cb6984f.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](e967c0d0-192a-4d57-add7-b040d0585fb5.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](fbb05115-ee41-400e-a105-33c9f6141a89.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](fe90fca1-c3e6-4c8a-8e5e-dd75768b8909.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](feb8b624-b7d5-4948-9cd1-a7d50af0d1ca.md) · *ft*

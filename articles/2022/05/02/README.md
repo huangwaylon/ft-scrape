@@ -1,7 +1,9 @@
 # 2022-05-02
 
-90 articles · [May 2022](../README.md)
+109 articles · [May 2022](../README.md)
 
+- [Letter: West must exploit its own rare earths deposits](3e9bb611-e128-4c59-8c7d-c32e2b690102.md) · *ft*
+- [Letter: A few pieces are missing in the auto enrolment story](8ee5b206-928f-4961-b083-fe48eea6638a.md) · *ft*
 - [Letter: Business needs audit reform to be accelerated](864730b8-7d64-4d77-882a-a47336d31c9d.md) · *ft*
 - [Australian island draws gas prospectors seeking pot of ‘gold’ hydrogen](7d02ded4-e15c-4669-8396-cc206901be6b.md) · *ft*
 - [Letter: Remember US soldiers died in Solomon Islands](010e908b-ae74-438f-a6b1-4f539de2e5b9.md) · *ft*
@@ -24,6 +26,7 @@
 - [Republicans try to prove they are not the party of climate denial](6089c82b-4cb7-462e-84fa-5fe5312d842e.md) · *ft*
 - [Surge of investment into carbon credits creates boom time for brokers](739a5517-4de6-43f7-ae47-1ce8d4774d50.md) · *markets*
 - [Colin Firth stars in suspenseful murder trial saga The Staircase](b948c011-993a-41b0-920e-3dda67d27cee.md) · *ft*
+- [Homesick Ukrainians flood back to their war-torn country](41484813-0336-4253-8e87-f7c019291477.md) · *ft*
 - [How cross-Channel routes became a huge challenge for P&O](e5b941bf-ed76-44bd-8c62-bf67667bd100.md) · *ft*
 - [Lego to expand online ambitions by tripling total of software engineers](23b8225c-0abe-477a-a26a-21d048b8430d.md) · *technology*
 - [Revulsion at Ukraine war ends Rome’s old amity with Moscow](70d99402-98c4-4f1b-a693-2f25739b2455.md) · *ft*
@@ -32,6 +35,7 @@
 - [William Jackson Harper brings starlike charisma to Love Life series 2](c9b32a68-bd4f-4aa2-8872-bbee631b35d7.md) · *ft*
 - [ArcelorMittal successfully tests use of green hydrogen at Canadian plant](cce5439a-3c26-4331-9455-094edb638df4.md) · *markets*
 - [The global stagflation shock of 2022: how bad could it get?](d490ef4e-3187-471e-84ff-9c065871a1a5.md) · *ft*
+- [Italy’s tough new approach to Russia](4a797509-d187-4a83-a349-722ad0bd6833.md) · *ft*
 - [Further reading](db26c142-73aa-4276-b525-1f768921fdeb.md) · *alphaville* (technology)
 - [Dollar-denominated trade is the devil’s doughnut](e6e845a5-861b-4496-a93a-a29297196297.md) · *alphaville* (markets)
 - [Divergent views on China’s investment landscape](72a16c35-79a5-4cb1-9ee4-b34fbb4be3d6.md) · *ft*
@@ -77,18 +81,33 @@
 - [HSBC to leave longtime New York headquarters for new west side tower](4a5f8800-baf0-4823-a06d-30397f6b9bb4.md) · *ft*
 - [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](05d3083a-1ee6-4b82-a9cf-a1e57846bca6.md) · *ft*
 - [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](066b3f1a-780d-474e-b8e0-f94611761376.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](0c3e5088-310b-435f-9345-afacaf64ad89.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](30498d10-d27d-4578-91c2-f5b8a5550ddc.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](30e589d8-5708-460f-bbc8-3dba654019ad.md) · *ft*
 - [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](33a5443a-583b-4372-87c1-d90165088513.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](35da15ce-2239-48b6-a0b5-969b943d19fb.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](37b3be41-3890-4365-bcb6-5296c9ee990c.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](3858a960-3925-4fbd-9882-e7a02a5f2751.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](3997a858-3a9a-42a6-8c13-40e3db2001cc.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](46f7afb4-fef5-4fc3-ad30-e1f9761b2fbf.md) · *ft*
 - [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](59ae15f3-3b0f-48ed-ada7-1be1549ab029.md) · *ft*
 - [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](6edf26f1-68f0-444f-bfdb-0aea8b3e5a80.md) · *ft*
 - [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](895421f3-b1a2-4acf-a511-47617328a3e7.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](9248b7eb-d6ba-477d-a566-032a64fbc8cb.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](964aa0cb-a02e-41de-a1c5-fa99132bac05.md) · *ft*
 - [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](a1cdab87-43cf-4552-9199-2afe53e7a65a.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](a89b3269-7a88-482f-933a-6caba4b06c1e.md) · *ft*
 - [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](b0319336-aa47-4637-877c-d190a53099f1.md) · *ft*
 - [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](ba2f0e87-79ff-40a2-ab44-00bc871c975c.md) · *ft*
 - [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](ba70e78a-d743-4ea4-9e88-d2b83b095814.md) · *ft*
 - [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](bea7170b-13c9-4110-955e-ac1ab3a43df8.md) · *ft*
 - [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](e3f77cc6-9b33-4826-b4a9-647f710035f9.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](ea1bb754-f72b-476e-bf0d-7bbbdfe2b2b8.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](f35a35c1-90fe-438c-a124-417022ce0c8d.md) · *ft*
 - [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](f49b2c72-55fd-4874-ad2f-afdc19d3baf9.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](f5d99d40-60b7-4bf4-a84c-f7fe95f75f13.md) · *ft*
 - [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](fb2a9f7d-263d-4723-9b2d-5cd9e524ea6a.md) · *ft*
 - [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](fb424f18-8d58-4a5b-a557-b073ff42f54d.md) · *ft*
 - [FT Crossword: Number 17,084](97ffd40b-f52f-4eff-b21a-39beef69e3b5.md) · *ft*
+- [Business class: Lego to expand online ambitions by tripling total of software engineers](54597477-a84c-4577-b907-f7da6390d3fc.md) · *ft*
 - [Politics class: The UK’s next general election hangs on NHS waiting lists](968853f2-fab8-4d1e-b4a6-82dd7771f022.md) · *ft*
