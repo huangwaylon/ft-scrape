@@ -11,7 +11,7 @@ word_count: "212"
 paragraphs: 15
 fetched_at: "2026-12-16T03:24:54.309Z"
 sections: ["martin-wolf"]
-concepts: ["e609bfe0-9deb-4deb-ac65-135da462ffd8","53f66214-279f-4011-82ee-43953b586c44","6f7d5d90-ac15-41fe-9e31-e69b42a013c6","e7515914-a84f-465c-b2ab-ae86bc088771"]
+tags: ["e609bfe0-9deb-4deb-ac65-135da462ffd8","53f66214-279f-4011-82ee-43953b586c44","6f7d5d90-ac15-41fe-9e31-e69b42a013c6","e7515914-a84f-465c-b2ab-ae86bc088771"]
 source: "listing"
 ---
 

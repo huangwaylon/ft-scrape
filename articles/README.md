@@ -1,6 +1,6 @@
 # FT article corpus
 
-9582 articles, filed by publication date (UTC) as `YYYY/MM/DD/<ft-content-uuid>.md`.
+9582 articles, filed by publication date (UTC) as `YYYY/MM/DD/<id>.md`.
 
 | Year | Articles |
 |---|---|
@@ -13,11 +13,11 @@
 Every month has a `manifest.jsonl` (one JSON object per article): `id`, `date`, `published`, `title`,
 `feed`, `sections`, `source`, `words`, `paragraphs`, `bytes`. The article file is `YYYY/MM/DD/<id>.md`.
 
-- `sections`: which of the tracked sections (`sections.txt`) the article belongs to. Listing articles
+- `sections`: which of the tracked sections (the site profile) the article belongs to. Listing articles
   have their section; sweep articles list every tracked section whose id appears on the page
   (may include sidebar links); `[]` = none; `null` = not recorded (older files).
-- `source`: `listing` (section stream page), `sweep` (FT archive sitemaps), `poll` (RSS), `null` = older files.
-- Article frontmatter also has `concepts` (the FT concept ids tagged on the page), the stricter signal.
+- `source`: `listing` (section listing page), `sweep` (archive sitemaps), `poll` (RSS), `null` = older files.
+- Article frontmatter also has `tags` (the topic/section ids tagged on the page), the stricter signal.
 
 ```sh
 cat articles/*/*/manifest.jsonl | jq -c 'select(.sections != null and (.sections | index("markets")))'

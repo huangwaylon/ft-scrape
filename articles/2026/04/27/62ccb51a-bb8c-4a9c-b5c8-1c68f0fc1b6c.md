@@ -11,7 +11,7 @@ word_count: "1559"
 paragraphs: 37
 fetched_at: "2026-12-16T03:48:40.337Z"
 sections: ["alphaville"]
-concepts: ["11ae579e-a7a1-4ffd-9cf2-af496b1e74bf","366b53c1-4db3-4d11-b8d8-01df1833a01f","0a52af95-3428-48c6-b72a-f5041919fcee","89d15f70-640d-11e4-9803-0800200c9a66","f080030a-68ff-47cd-a6c5-3d9ad4fd3465"]
+tags: ["11ae579e-a7a1-4ffd-9cf2-af496b1e74bf","366b53c1-4db3-4d11-b8d8-01df1833a01f","0a52af95-3428-48c6-b72a-f5041919fcee","89d15f70-640d-11e4-9803-0800200c9a66","f080030a-68ff-47cd-a6c5-3d9ad4fd3465"]
 source: "listing"
 ---
 

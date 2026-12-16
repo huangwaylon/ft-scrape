@@ -11,7 +11,7 @@ word_count: "696"
 paragraphs: 21
 fetched_at: "2026-12-16T03:29:30.850Z"
 sections: ["markets"]
-concepts: ["f2693ebe-70d7-4a30-83ac-c8ae8fcca71b","6b32f2c1-da43-4e19-80b9-8aef4ab640d7","a829e170-bd47-44e2-b504-bafcd70f1d38","d2e5aa89-e168-416d-b41b-af8e847fb3cd","9ca95260-8287-4805-8f98-47c449f214a8"]
+tags: ["f2693ebe-70d7-4a30-83ac-c8ae8fcca71b","6b32f2c1-da43-4e19-80b9-8aef4ab640d7","a829e170-bd47-44e2-b504-bafcd70f1d38","d2e5aa89-e168-416d-b41b-af8e847fb3cd","9ca95260-8287-4805-8f98-47c449f214a8"]
 source: "listing"
 ---
 

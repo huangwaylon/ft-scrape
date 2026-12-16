@@ -11,7 +11,7 @@ word_count: "617"
 paragraphs: 11
 fetched_at: "2026-12-16T03:56:46.716Z"
 sections: ["ft-view"]
-concepts: ["0dd94bc1-6873-44d5-9ca4-7d4be69acb3c","741cc381-76a8-382b-a621-fc8eca53d69f","291a1033-fa0d-4807-b601-162101f04347","d645fe71-259a-4192-83b0-d687b4a474fb","21fc64fc-efde-49de-a1c3-2d140463cc8c"]
+tags: ["0dd94bc1-6873-44d5-9ca4-7d4be69acb3c","741cc381-76a8-382b-a621-fc8eca53d69f","291a1033-fa0d-4807-b601-162101f04347","d645fe71-259a-4192-83b0-d687b4a474fb","21fc64fc-efde-49de-a1c3-2d140463cc8c"]
 source: "listing"
 ---
 

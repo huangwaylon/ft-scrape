@@ -11,7 +11,7 @@ word_count: "342"
 paragraphs: 13
 fetched_at: "2026-12-16T03:49:20.642Z"
 sections: ["technology"]
-concepts: ["7d63e57e-25d0-4925-bff7-6c35af845012","1248b3d3-1d4c-4454-af23-c0b4707ed412","6a112bc2-de49-4956-be12-c835b7eab4a6","6b32f2c1-da43-4e19-80b9-8aef4ab640d7","8b010053-6a9c-4c39-be1e-28856e47b874","35edec46-ef7b-4f9b-b85a-25174e6e07fa"]
+tags: ["7d63e57e-25d0-4925-bff7-6c35af845012","1248b3d3-1d4c-4454-af23-c0b4707ed412","6a112bc2-de49-4956-be12-c835b7eab4a6","6b32f2c1-da43-4e19-80b9-8aef4ab640d7","8b010053-6a9c-4c39-be1e-28856e47b874","35edec46-ef7b-4f9b-b85a-25174e6e07fa"]
 source: "listing"
 ---
 

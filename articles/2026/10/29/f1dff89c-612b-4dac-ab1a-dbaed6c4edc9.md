@@ -11,7 +11,7 @@ word_count: "543"
 paragraphs: 11
 fetched_at: "2026-12-16T03:24:53.712Z"
 sections: ["lex"]
-concepts: ["2d3e16e0-61cb-4322-8aff-3b01c59f4daa","55519dcc-8291-433c-b589-e3021ae5612f","45c34a4b-8c55-4535-b308-fb4bf52f2833","738ba631-9a48-4b3f-9c5f-02a7cb9639d8","155f69d8-9bdd-4354-935a-6a0647a92f90"]
+tags: ["2d3e16e0-61cb-4322-8aff-3b01c59f4daa","55519dcc-8291-433c-b589-e3021ae5612f","45c34a4b-8c55-4535-b308-fb4bf52f2833","738ba631-9a48-4b3f-9c5f-02a7cb9639d8","155f69d8-9bdd-4354-935a-6a0647a92f90"]
 source: "listing"
 ---
 
