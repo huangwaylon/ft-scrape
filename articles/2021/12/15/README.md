@@ -1,0 +1,121 @@
+# 2021-12-15
+
+117 articles · [December 2021](../README.md)
+
+- [Letter: English could do with a neuter pronoun too](54782e1e-bfab-41a2-81c0-943100e9bf24.md) · *ft*
+- [Letter: Extrapolating infection rates produces odd results](199207f8-6da4-45f1-8585-085d6a3d8f15.md) · *ft*
+- [Letter: A simple solution to easing inflation woes](cdf5f9c6-2ee8-49f7-b56c-2994d69f3bd5.md) · *ft*
+- [FT Crossword: Number 16,969](20aff8e5-ded6-4c45-b5e9-036ac605c1b5.md) · *ft*
+- [Letter: Trade deals have a role in making planet habitable](3800657e-dda9-48ea-bd80-8fb01d73413b.md) · *ft*
+- [China offshore listings clampdown threatens Wall Street](30d0d084-eb0d-4b68-a982-dfe24554a1ad.md) · *markets*
+- [Insights from China on the art of restructurings](94ddfc66-45b4-4f82-bc3f-29534ee3276b.md) · *ft*
+- [Letter: Bond markets are stuck in old ways for a reason](63afb2b4-b0eb-41a2-b10d-c97524bfabae.md) · *ft*
+- [UK banks back rollout of shared branches](f217604d-b125-4fcf-a6a1-41d7e7063095.md) · *ft*
+- [Lithuania shows China’s coercive trade tactics are hard to counter](3aac7a5f-7a1e-42f7-9c9b-22a5859d0669.md) · *ft*
+- [House price push by Bank of England is oddly timed](424ccc54-b689-4537-91f9-d4cee3a8a956.md) · *ft*
+- [Patrick Drahi: the aggressive dealmaker forced to play the long game at BT](b4aa050e-f85b-4cb9-9434-2deb280bc6e8.md) · *ft*
+- [US to blacklist eight more Chinese companies including dronemaker DJI](fbcf9467-5b7e-4a81-8b40-d829fefa09ae.md) · *technology*
+- [Nick Jones: ‘Even now, I don’t feel, wow, I’ve done it’](3595fe2f-9d25-441c-9da3-0c006e7ea2a8.md) · *ft*
+- [Chinese Hong Kong-focused funds hit by plunging stock prices](6242b03e-a171-4ccc-8b96-73a755eaea20.md) · *markets* (equities)
+- [UK advertising regulator issues rebukes to crypto industry](b48040e5-d510-4ac8-9e6c-6af568e587ad.md) · *markets*
+- [How to give to grandchildren in the season of goodwill](70722a32-3bb6-488a-9cfb-cb525adba29a.md) · *ft*
+- [Letter: Xi has technologies the emperors never had](80c7b750-f2ff-48cf-819e-2e9a16402824.md) · *ft*
+- [Bond markets still under threat despite Omicron uncertainty](759cffb5-efba-4757-9c04-9ad766e7730a.md) · *markets*
+- [Valérie Pécresse races to unite her party as she begins bid to oust Macron](acde6743-1020-4bb2-9021-2a4810f742e6.md) · *ft*
+- [Richer people more likely to fall prey to fraudsters](5e83db76-1e52-46b8-89ad-f14170bcb4a8.md) · *ft*
+- [Letter from the editor on the FT’s Person of the Year](92c399ac-1fe9-4c05-b72d-2323f33cfd64.md) · *ft*
+- [Investors pour billions of dollars into inflation-linked assets](76122770-a4ac-4cee-a045-fc1a298c1d5e.md) · *markets* (equities)
+- [Elon Musk: Interview with FT’s Person of the Year](a7f75d25-d710-4aaa-9f57-49e24d67744d.md) · *technology*
+- [‘Succession’ and the Great Resignation](14dd7c28-b756-4ce1-8165-62671d49beb8.md) · *ft*
+- [The queen of the bull market faces her toughest test](9db04e62-720a-47b6-89a8-3fc0f383b489.md) · *ft*
+- [US ‘exposed’ as it braces itself for Omicron challenge](e6f81103-fcd1-4255-8633-a7d73932b1bf.md) · *ft*
+- [Aldeburgh Festival broadens its horizons with record premieres planned for 2022](3e5429f2-fff1-4a46-a8bc-a4b2e7514d96.md) · *ft*
+- [Spain’s €70bn problem: how to spend EU pandemic aid fast enough](9a064a93-a42c-4436-9eda-601ea3d060c6.md) · *ft*
+- [The new kings of Wall Street](6077206a-1462-41f0-9b02-2fed5bbc7d33.md) · *markets*
+- [Studio wars: battle of the streamers sparks real estate frenzy](7ce18e41-0593-4438-a62c-cb8c2456eb92.md) · *markets* (technology)
+- [The death of Reddit’s Secret Santa is a loss for all of us](d2bc24e2-79e5-42a1-9423-12dd59f4ca16.md) · *technology*
+- [Generali chief will not be ‘distracted’ by billionaire shareholders](74a8e4e9-0d9f-4bd2-9bd2-21d09fd6ef22.md) · *ft*
+- [Is the market too rich and too thin?](ad81fabc-78ec-4e39-aab0-d2f86eab9e11.md) · *unhedged* (markets, equities)
+- [Episode 52](22bd436b-3c39-4037-8102-3b4cc5d98af8.md) · *ft*
+- [Asia chipmakers’ nightmare: will shortages give way to a glut?](8549286b-8503-44da-bc33-8d50caefe951.md) · *technology*
+- [Insurance group Ardonagh hits $7.5bn valuation in new fundraising](ad80a2a2-aa91-4fc1-b744-ff9740e75d28.md) · *markets*
+- [Sanofi pushes back expected Covid vaccine approval date again](3939891d-0469-4084-b67a-867c790ac29d.md) · *ft*
+- [US stocks jump on Fed decision to accelerate taper](2d651354-2eaf-47ca-8d2d-20cffa08273d.md) · *markets* (equities)
+- [Lithuania pulls diplomats from China as row deepens over Taiwan ties](587cff8f-3a7f-45c3-b4c7-8ac6f3e0aa9c.md) · *ft*
+- [Ofgem criticised for not going far enough with energy supply reform](435ab78e-14aa-4674-979e-85ed04c36ed6.md) · *ft*
+- [Binance curbs UK trader access to risky crypto derivatives](bbbd8ca5-1f13-45fd-9784-ace058dec37e.md) · *markets*
+- [Iberia owner IAG poised to cancel takeover of Spanish rival Air Europa](ef91d39e-b916-41db-82be-59a162a3ba80.md) · *ft*
+- [Fed officials expect three rate rises next year in hawkish pivot on inflation](834e773c-0bf6-4510-87d3-123a5d040c05.md) · *ft*
+- [Episode 53](5a60e05b-de1d-46cf-ae0c-e95acf74a41b.md) · *ft*
+- [Come on, baby, light your fire — how to burn wood responsibly](7b846906-1afd-4535-ad8e-ce64bbd063a6.md) · *ft*
+- [Olaf Scholz warns of threat from Germany’s extreme anti-vaccine campaigners](dcd6eef5-d7c8-4407-84ac-d16c15098f12.md) · *ft*
+- [China’s Sinovac offers inadequate protection against Omicron, study shows](afc1eecc-8b3d-4b98-8b65-3520862fb5da.md) · *ft*
+- [Olivia Colman holidays strangely in the gripping The Lost Daughter](7e2480f4-4e58-425b-a480-6c29dde257fc.md) · *ft*
+- [The podcasts capitalising on friendship](4cd9bfd2-6ddf-4b2e-9ecc-6faf2546a2dd.md) · *ft*
+- [Germany to expel Russian diplomats after court accuses Kremlin of ‘state terrorism’](645d00bf-9e08-48a4-9655-38a8e9ff0470.md) · *ft*
+- [Lex Midweek Letter: NatWest’s bags of musty cash mean UK fails sniff test](d98faaab-0290-49a8-80c3-a65d8ae43608.md) · *lex*
+- [Finance industry in last-minute sprint to switch away from Libor](6a286e75-0179-4816-9926-414a8d0f2026.md) · *markets*
+- [Iran allows IAEA cameras into key nuclear facility](51ae54ec-ae89-4bfe-84b0-5d1678258f4e.md) · *ft*
+- [Punch Pubs bought by SoftBank-backed Fortress Investment Group](6e47482d-6fff-47d7-a7d2-ac6cf520f82a.md) · *markets*
+- [Omicron revolt shows Tories haven’t learnt how to live with Covid](cb2ed249-1ee2-43bc-bb67-7329df84baa5.md) · *ft*
+- [EU aims to scrap long-term gas supply contracts](7f84c0ef-d81b-4d32-a5dc-75cca8e54532.md) · *markets*
+- [JPMorgan hands $25m in stock options to top Jamie Dimon lieutenant](9417bbd4-e0c6-4ce2-9e9d-910df69b20f6.md) · *ft*
+- [UK’s top earners give less to charity despite jump in income](35aefcc0-9612-4213-88cd-80cc7ace17ae.md) · *ft*
+- [The UK tries to take back control of human rights](5e3ee482-7fe7-4edf-92ad-ab056e96b83d.md) · *ft-view*
+- [Investors challenge concealment clauses at large tech groups](61dead66-65cb-4e07-a12a-c079ff406aa1.md) · *technology*
+- [Ofgem/UK energy: regulator has failed a real-world stress test](91e6c1d9-4750-4c29-971a-a116da4405e2.md) · *markets* (lex)
+- [Care workers should be on UK visa priority list, say migration advisers](98e4cd65-daf7-4fd4-b29b-4c76e6b88167.md) · *ft*
+- [The joyful art of furoshiki](07a64269-87fb-4aa2-981b-12db7ff332ab.md) · *ft*
+- [New Dutch government abandons ‘frugal’ label with big spending plans](126f589c-9fff-41d0-bdd0-1cdf082bff86.md) · *ft*
+- [UK companies warn about impact of Omicron staff shortages](741f8365-0fb7-4f05-8a00-6e447d1eb50f.md) · *ft*
+- [SEC proposes greater transparency for swaps at centre of Archegos collapse](ad7d7a30-9e7b-476c-80e4-493199bd20dc.md) · *markets* (equities)
+- [The limits of US sanctions in dealing with Russia are becoming clear](69421aa4-f86d-4c64-bd83-0f8402a65db5.md) · *ft*
+- [Current vaccine boosters protect against Omicron, says Fauci](8e581c3d-3150-4abd-a813-71c484f6413c.md) · *ft*
+- [Surging global inflation puts pressure on policymakers](984a8595-3335-4878-97a2-6dfecaed1c14.md) · *ft*
+- [Wall Street bonuses: asymmetric rewards set bankers up for griping](7e4106ce-3273-4c4f-a3ab-46349a056702.md) · *lex*
+- [Crypto challenge needs more than an ad man’s touch](37f215c9-958a-4de8-8d45-17071a630298.md) · *markets*
+- [UK doubles delivery of lateral flow tests as Omicron cases soar](10320432-5ac3-4d35-8d2f-c5e4407b2d7b.md) · *ft*
+- [‘Serious failings’ in British army’s Ajax tank programme, review finds](8471f7eb-f77e-4cb6-9536-d7873e237af8.md) · *ft*
+- [Boris Johnson braced for closely fought parliamentary by-election](8f7a8013-d210-41b1-9b5e-1f740a397c39.md) · *ft*
+- [FirstFT: Fed turns more hawkish on inflation](079ebab2-166a-47fa-9872-7cf40449d802.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](0cc85add-8f04-44ac-a5fe-b3879c76206b.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](10d0c9d4-26ad-4dbf-b96a-e09c6b026e4e.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](1e89fbda-44c6-4162-8fd3-2cc4506119c9.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](278c6ee1-8330-4d05-897f-ef23c72ded8f.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](2ba1c62b-773a-4222-9e26-1b0981656f65.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](3f512f4b-814f-4c74-8c88-f44df8ccf7e8.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](3fa67ee6-def8-419b-8e2a-82c5ab62d602.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](5ab3650c-9bf0-4a6c-afcc-418f16b30bf3.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](647a3067-547f-47cb-9ef2-3b77604d2d55.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](6d63b5f9-3027-4284-8292-89b6396661db.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](6e9063d1-8d5b-48fa-a007-96b8a172a6ae.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](724b03ab-d6ac-4a39-bea6-e8ecb95b68c4.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](753169b3-3db7-4c67-8e11-3e42eb960a95.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](75476d56-e608-4eac-a838-52d6e494ccb4.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](78880b31-1a18-45d3-914b-4b5b4ec8ea3f.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](7b37921b-f738-47e4-9a1a-834a6e156469.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](7db0caa1-8da2-4fed-b0e5-cba48491d1d8.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](7fb946ee-caca-436e-bdda-042d84d52183.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](82c1d47b-6de4-46ba-9a35-d89c2a7a7986.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](85f75952-a3eb-4fcd-a6e5-74140c3bd3d5.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](90437d65-93bd-4a4e-9fd2-39c75b52748a.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](932ba441-93b0-4137-a0b1-aae07cbefe72.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](94f59aa4-790c-4b11-94bd-b0b7d4a6cfb1.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](989d2b2d-b34d-4d81-8854-938f34f91344.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](994b9ca7-3525-46c1-9c2a-44b082b8bdaa.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](abdb1820-da27-4c92-82e6-06f62f58b649.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](ac3afcdb-6f14-4de6-8afd-94dc6a91fc20.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](b2949cda-8c40-4277-8f6a-d06d26cbb2dd.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](b350514f-d32f-4480-a3d9-ac18ba3236ff.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](b9a2f850-c0b9-4339-9810-f301284a811e.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](bd95d874-1cd9-452e-882b-7fe5f480d6b7.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](c113c791-90b1-4137-ad87-58c20ca17825.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](c16ca92e-ac96-40f1-98ca-6cf758536961.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](c90cbe52-68a8-428e-aafb-da55285ef197.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](d511f149-469b-4da2-8e0d-9014108846e6.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](da19163f-37f8-4f41-867b-e9af4d0d8801.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](dc83db22-144b-4ca6-a188-af78dc2445d5.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](e0f451af-6bfd-4f5a-9251-26113b6fe1e5.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](e6cf5471-0105-414b-8b83-0bd8534bb34b.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](e9ab66b8-23a5-4b85-9023-b9bac7ac7053.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](fc409a0e-229b-40a7-aa81-93583e68ef03.md) · *ft*

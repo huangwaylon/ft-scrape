@@ -1,0 +1,101 @@
+# 2021-12-20
+
+97 articles · [December 2021](../README.md)
+
+- [Letter: Johnson displays worrying attitude to climate crises](2eac625b-80ba-45d1-aa88-7a36328b0902.md) · *ft*
+- [Letter: Gadflies should consider opinions before swooping](b7c3b447-03ff-444f-89a6-0b15cd892ff7.md) · *ft*
+- [Letter: Spring put Manchester firmly on the literary map](cd1250a7-0e6f-4888-86cd-b703d866389e.md) · *ft*
+- [Letter: Populist government once again plays blame game](a28ae916-39a4-4619-8fbb-9ecbcc2de826.md) · *ft*
+- [Letter: Putin’s policies reflect country’s siege mentality](e8a540de-9d30-448d-9973-96fa1759caea.md) · *ft*
+- [Letter: Let’s keep our peace of mind in the tech age](c364c0a6-3d4c-45fe-9bdc-f262e6d5bccb.md) · *ft*
+- [Correction: Scott Barshay](ce91ee40-d8e0-4043-9e6c-c982f6586116.md) · *ft*
+- [Tennis star Peng Shuai denies claims she was sexually assaulted by Chinese official](295ee5fa-b6e8-42f7-af8a-1d8abcd46713.md) · *ft*
+- [UK seeks to reassure businesses over new national security act](b4c38d21-986c-4eab-a04f-47f946056974.md) · *ft*
+- [UK has failed to resolve post-Brexit health issues, report warns](8fe2a08d-1f32-4162-923b-9ef866822880.md) · *ft*
+- [Nest dumps ExxonMobil over climate change risks](b2205f72-fd11-4ac7-8f89-c34a4b00177a.md) · *markets*
+- [Why the world’s ‘CEO factories’ need retooling](a07c021f-ba0f-4423-9abf-a1b3d280f559.md) · *ft*
+- [German industry berates Deutsche Bahn over rail freight problems](4f57f3d3-17fa-4bde-bf36-09806649d71b.md) · *ft*
+- [Top 10 podcasts of 2021](204b3456-362a-4f0b-b2d9-2935bf69ab36.md) · *ft*
+- [Supply chains: companies shift from ‘just in time’ to ‘just in case’](8a7cdc0d-99aa-4ef6-ba9a-fd1a1180dc82.md) · *ft*
+- [The dangers of politicising ‘independent’ central banks](f3e14f77-1d24-4453-ad6b-1654eb0a7a76.md) · *ft*
+- [Top 10 classical albums of 2021](bfbe020c-2db4-4b9a-bfdc-d1ea9291fb93.md) · *ft*
+- [Anti-graft judge who took on Brazilian elite builds presidential bid](0cccaed9-5e2e-42e3-aeaf-dbf5dda01f71.md) · *ft*
+- [Top 10 films of 2021](2daa9bb6-cabf-4a6a-a4f0-3a168334066b.md) · *ft*
+- [Inspiring Walt Disney at the Met — from Meissen to the Magic Kingdom](94a66252-0ee1-43bb-86c6-abc60d4d67f8.md) · *ft*
+- [Retail investors riding the bull market could spur a populist backlash](64995a1c-ebc5-4177-8866-9727fdfbdcb1.md) · *markets* (equities)
+- [Watch list: Gérald Genta’s most sought-after designs to go under the hammer](88977878-045b-4644-97a1-fb70e71ccd1c.md) · *ft*
+- [Top 10 pop albums of 2021](bb95a895-b51c-4647-9faf-58770e837c49.md) · *ft*
+- [Italy’s Zegna fashions New York listing in $3bn Spac deal](b7f2299f-3bf9-44ce-8ceb-5ca04a196638.md) · *markets* (equities)
+- [Emily in Paris is back on Netflix with another series of silliness](d92a8157-5cf7-49a0-be10-f4000eed1894.md) · *ft*
+- [The melody of a yield curve](b08546bc-7eee-4c25-9e5c-db458728e4c2.md) · *ft*
+- [Global investors pump money into Chinese equity ETFs](5a8f9e1d-1367-4bd3-a54b-72137490f273.md) · *markets* (equities)
+- [Could shortages give way to gluts?](b211b372-e844-4ce2-bacb-8fa93fc3e933.md) · *unhedged*
+- [Rolls-Royce wins Qatar backing for mini nuclear reactor project](5a0c6122-bb2a-4ff6-a769-b73d553e1192.md) · *ft*
+- [China cuts lending rate as economic momentum falters](404ba4a1-d25f-42ee-b602-6d89e8472d4d.md) · *ft*
+- [Joe Manchin demolishes Biden’s plans to Build Back Better](aad74276-bafd-4090-ab2a-6000ed4a1187.md) · *ft*
+- [Stocks and oil drop further as Omicron variant prompts recovery concerns](e2759946-e201-41f0-afdf-1ee3994594ad.md) · *markets* (equities)
+- [Standard Chartered fined £46m over regulatory reporting failures](956cc32f-d114-4300-9806-96939e96f45c.md) · *markets*
+- [Iranians seek foreign shores as reform hopes dim](c33b2018-5081-44ba-9a9a-d0f10b84c381.md) · *ft*
+- [Coming-of-age series The Wonder Years gets a change of race](ee542ed1-90ea-4d33-b498-d07498df3819.md) · *ft*
+- [Turkish lira gyrates as Erdogan vows ‘no going back’ on rate cuts](1a365ce5-8921-4721-a18a-8b8bfcfd2786.md) · *markets*
+- [The Democrats need to do more on crime](37d9ab73-5967-408f-9216-c37166fa9f4a.md) · *ft-view*
+- [Schools digest: Musk, Metaverse, climate champions sought](096c37af-b35a-4133-aa32-a2d26a95deb1.md) · *ft*
+- [Wetherspoons appoints employee directors to its board](1855625e-0d6c-4d37-ae49-33bdaf8ef713.md) · *ft*
+- [Boris Johnson reviews Omicron data after ex-Brexit minister cites ‘coercive’ Covid policies](b46c48aa-118d-4355-9865-3860ac2bb9ea.md) · *ft*
+- [2021 in trade: it could have been worse, frankly](8562a58c-a079-48bc-96fb-f22a2de6d1e4.md) · *ft*
+- [SenseTime: state support for AI listing sends mixed message](8463191d-ba63-4549-aa37-a026d09a4279.md) · *lex* (technology)
+- [Draghi can serve Italy best by becoming its next president](e4909253-ee5e-4474-a298-c787c81fa033.md) · *ft*
+- [Five limited-edition champagnes for Santa’s stocking](1349c4bf-1042-4147-935a-bcefc098a27a.md) · *ft*
+- [World Economic Forum defers Davos meeting over Omicron concerns](a04d6c98-99e0-4182-8465-0ffb6345baf9.md) · *ft*
+- [UK Supreme Court thwarts Maduro’s bid to control $1.9bn Venezuela gold](6b401c73-88c6-4e7e-a064-877e357aa0df.md) · *ft*
+- [A tale of two elites in Washington and Beijing](31d26514-11f1-4c07-9900-6265870191cd.md) · *ft*
+- [2021 shows that investors can be right for the wrong reasons](e87e5c7b-962f-4d91-912e-764cafd0ab01.md) · *markets* (equities)
+- [GSK/Dave Lewis: heavyweight adds heft to consumer health demerger](d8dd2563-eeb6-4e82-aa51-4a540a6a0f70.md) · *lex*
+- [The job of a GP has changed — the system must change with it](71dd6d82-2f69-4f74-826f-5507cce12d62.md) · *ft*
+- [Melania Trump is flogging fungible NFTs](9600d12d-f9ae-4021-8dab-8807b4dfe3eb.md) · *alphaville* (markets, technology)
+- [BNP Paribas: French bank says goodbye to US retail lender](125b1f2c-c7ed-4f0c-a2d0-78eddb97f59c.md) · *lex*
+- [Three small UK companies reflect on business in first year after Brexit](bc0563c8-f6ac-40f0-83d4-943ed08a2d79.md) · *ft*
+- [The spies who struggle to love James Bond](18ded85b-557e-4380-8d5f-4d50fa3f5881.md) · *ft*
+- [Russia expels German diplomats in retaliation against Berlin](d3d21dd6-58dc-4b9d-a973-b59ba6dce170.md) · *ft*
+- [Liz Truss faces choice of Brexit compromise or trade war, warn EU diplomats](06853c58-a19e-4bce-81b9-06760e24b2df.md) · *ft*
+- [Chile’s election move to the left](1ecf7c07-b748-4937-9155-65ea74be4d6d.md) · *ft-view*
+- [It’s not only working mothers who benefit from flexible jobs](298728db-8c3b-4810-9303-c6f61573540c.md) · *ft*
+- [Blue Monday: Omicron fears dispel festive cheer](280c4102-d5e8-46ff-8c4e-34a062872b9b.md) · *ft*
+- [UK households’ typical energy bill could reach £2,000 a year, says Investec](17b2f2a5-3f84-4bd5-90da-3a29af25bdd7.md) · *ft*
+- [London health providers grapple with Omicron staff absences](f0c597b8-09b1-4481-ab86-746721dc37a8.md) · *ft*
+- [Bolloré Group in talks to sell African ports and logistics business](2370dee8-31a8-4d69-857d-fcbe6c998d62.md) · *ft*
+- [Chile’s stock market and currency fall after Boric wins presidency](b812367a-c020-43fa-b9a3-412546248604.md) · *ft*
+- [‘Wait and see’ strategy on Omicron exposes Boris Johnson’s weaknesses](f2d9dbc6-7a7b-41c6-b6e9-1410385619a5.md) · *ft*
+- [FirstFT: Omicron accounts for nearly three-quarters of US Covid cases](e932bc50-5868-41a0-905f-a52a6ca49ec1.md) · *equities*
+- [Correction: Josh Lerner](0056b53f-f174-43be-9dbb-da8e79bcb4fc.md) · *ft*
+- [Swedish e-scooter start-up Voi to list next year](76d69902-977c-49fc-9f1b-273fbcb5d4ff.md) · *markets* (technology)
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](0272c2d0-4789-447e-ad64-cf8f334486c8.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](08853bde-ec0f-42c1-a695-9137406ead60.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](0a916d75-f1f8-4027-b740-e3fca8af65f4.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](0dc616c1-58be-4dfa-a40b-a2ab317ba036.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](115a0aaf-7598-4075-b814-5d669c88693e.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](1251a8fb-e294-4dff-b648-a940848723be.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](13987b5b-0ea1-43c9-9190-3e734d29eebc.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](1ddec137-5917-4ceb-b402-700d99118d37.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](1de546d1-21a4-4b90-b5c2-03b3b98f66fe.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](2b43a046-06d4-4784-9491-6abf27a44ee1.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](371fa495-d471-4dd5-a4f8-c82ff0d6c61d.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](47711e15-320b-4183-aadf-b798e5cd9af2.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](4b1f4066-c464-4145-8592-b0d4c2a7aee6.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](4d7e0b18-337c-4e7a-b6d6-fa5b6cd8d990.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](4ead0a90-e9df-4454-9e7f-13ab4879cb5a.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](5a68ab4a-fc58-4693-86be-f819a1c3bbed.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](6fc5c74e-4efb-4719-a1b7-1ebf8cd698fd.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](78253811-113f-46ef-bcc8-989e23d2a89a.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](7c19b73e-03ca-46ea-b399-02370f94af28.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](81a77305-1a73-4047-9851-1afad1dc6e63.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](8337d1c3-458c-416c-9d5f-4923bb1d6a4d.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](84a1614e-466d-431c-a73d-f7fa6d85fd2b.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](88ad84e0-b23b-45b6-91ac-67d75d045956.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](946219c7-2712-4e55-a6d3-3da44de84028.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](a7b81da7-232e-4dad-9190-57ae3e285e21.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](a967748f-95c8-444f-b97d-6d820e36365a.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](b62bcd0a-10fb-48a9-902f-945fd89dc326.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](eba6e4d4-a022-435e-9672-95fe5f1310d8.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](f224bec5-f8bc-4568-a68b-2cdd6bf5de2e.md) · *ft*
+- [Covid boosters essential to back up Oxford/AstraZeneca jabs, new study shows](1d7371c2-c248-4833-b9c9-2f91f48a4725.md) · *ft*

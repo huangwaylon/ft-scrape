@@ -1,0 +1,68 @@
+# 2021-12-05
+
+64 articles · [December 2021](../README.md)
+
+- [Singapore suspends crypto exchange caught in spat with K-pop group BTS](eea3a969-0dbd-4894-a049-1f566ef1660e.md) · *markets*
+- [Chinese mining groups scour Afghanistan for opportunities](4c0eb548-3c00-4702-8d43-227d80b94a4a.md) · *ft*
+- [Don’t despair if Omicron wrecks your holiday plans](f0417ff8-05bb-4fc4-a4a3-e2b722ee6aa5.md) · *ft*
+- [How migration became a weapon in a ‘hybrid war’](83ece7e4-cc71-45b5-8db7-766066215612.md) · *ft*
+- [South Africa considers vaccine mandates as Omicron drives infections surge](47fa3d7c-e98a-4bac-ac54-25998b39c449.md) · *ft*
+- [How the GE Appliances chief turned from ‘process guy’ into an innovator](4fdab3ed-4390-46fe-ab38-cc72c89ab6f1.md) · *ft*
+- [Turkish opposition leader helps shape unlikely alliance to challenge Erdogan](daa4614f-4838-4346-9723-43d7ba43e6a9.md) · *ft*
+- [Berlin airport shows new German government how not to finance growth](b267bd42-33ba-4c9b-98df-b936b7d7590a.md) · *ft*
+- [Toshiba shareholders accuse conglomerate of overlooking privatisation bids](f284fdaf-a900-4af4-920c-5c42091b19db.md) · *markets* (technology)
+- [Imposter syndrome: you’re worth it, even if you don’t always think so](e6e0ba75-4ed8-453c-bcf0-dcd6763215c3.md) · *lex*
+- [Will the US inflation rate justify a quicker taper from the Fed?](e79ade2b-5a5a-4c5d-bcaa-d62933701b15.md) · *ft*
+- [Cheering Shell’s Cambo exit may be premature](58ed952b-165e-4eaf-88f7-d5a98c277472.md) · *markets* (ft-view)
+- [Four top travel destinations for 2022](c376333c-23fc-479a-ac40-b00643822965.md) · *ft*
+- [Adam Kinzinger: the ‘Rino’ leading the charge for a post-Trump GOP](7984b8e0-7c8b-4527-95ec-4e46b6048499.md) · *ft*
+- [Merck takes aim at Pfizer’s Covid pill as concerns linger over its own drug](7ded2361-e797-465e-ac25-a42c1d899881.md) · *ft*
+- [BuzzFeed puts brave face on investor exodus ahead of trading debut](c80d2d95-e5a7-4345-af55-2f7a0e1ea028.md) · *markets*
+- [Covid has given UK biotech a lesson — and a legacy](dd9dcc58-6758-4418-bbfa-983c86967e9c.md) · *ft*
+- [EasyJet head shakes off cautious label and takes the fight to his rivals](52633077-89f8-4e95-a3aa-a60128b367c5.md) · *ft*
+- [Boris Johnson orders de-escalation of tensions with France](ae87d27a-f3d8-4e11-bd5c-819ff85a6638.md) · *ft*
+- [Geography class: La Niña expected to intensify global rain and drought after second consecutive year](580613dc-89ca-4389-8a9b-9dbdc0bda7ff.md) · *ft*
+- [Schools competition: how do we make social video platforms kinder?](3105efd3-5f49-43b1-bd8d-6ddb4f62313c.md) · *ft*
+- [Legacy carmakers need real vehicles to match their electric dreams](d7563e49-88ce-4e29-99f2-7a0b977f19e5.md) · *ft*
+- [Ministers delay release of plan to ‘level up’ Britain](c630958a-4e4f-4d26-be00-8175446daf71.md) · *ft*
+- [French right hopes for reinvigoration with choice of Pécresse](a564d57a-76da-46b5-9869-b82f6a2a10a1.md) · *ft*
+- [Family-friendly leave policies are key to staff retention](b14b4e7a-e87d-4aee-a267-8100661e4b57.md) · *ft*
+- [Elon Musk being allowed to ‘make the rules’ in space, ESA chief warns](7d561078-37c7-4902-a094-637b81a26241.md) · *technology*
+- [Data on Omicron’s severity is ‘encouraging’, says US health chief](c0e95b24-2160-40be-9c91-efc5381fca26.md) · *ft*
+- [Business schools aim for an international experience at home](f3e0931b-0ab3-48c1-87a5-151303327f59.md) · *ft*
+- [Business education must prioritise planet and purpose as well as profit](078b5c81-6808-4f04-8808-09a48ee292c8.md) · *ft*
+- [European Business Schools ranking: profiles](2a746a1a-2f12-40ad-93b9-beb5abdd8b3e.md) · *ft*
+- [Business schools lag behind Europe’s executives on ESG](733c0a80-57b8-4332-8643-0e34100bc8cd.md) · *markets*
+- [In charts: Business school teaching on ESG](1177bd03-22a4-42e1-9d83-bec979755c4d.md) · *markets*
+- [My leap from ice dancer to MBA student](8bc22b33-9caf-463b-91bc-b65522290b54.md) · *ft*
+- [Why ethics must be built into tech development](43a6a1ab-3f52-43c5-af67-b4e7a1251bde.md) · *technology*
+- [South Africa is slowly edging towards a post-ANC future](a0c28727-257d-4ded-a206-80fdb7366137.md) · *ft-view*
+- [What business school did for me](f1113474-d82a-4296-a2f2-ea1693f68672.md) · *ft*
+- [Robert Dole, Republican senator, 1923-2021](e881159c-ae1c-4cd5-8afd-28c83d665578.md) · *ft*
+- [FT European Business Schools Ranking 2021: France dominates](8afb073d-2f5e-45d6-a6bd-4efc32ff3895.md) · *ft*
+- [Seven days of significant anniversaries](d781d66a-c56d-4b17-ae25-03f0259622e8.md) · *ft*
+- [Economics class: Opec+ sticks with oil supply increase after US overture to Saudi Arabia](83be9310-b73a-4f40-856d-5216aab693e7.md) · *ft*
+- [Dominic Raab predicts Christmas will not be cancelled by Covid](17fd41bc-3181-4f52-9ec1-e18d3b15f9b9.md) · *ft*
+- [US intelligence-sharing convinces allies of Russian threat to Ukraine](b287f2e3-3b8b-4095-b704-c255a943c84c.md) · *ft*
+- [Lloyds Bank to shift to growth mode under new chief](1de87bf6-e791-489b-962c-578471af4509.md) · *ft*
+- [Eric Zemmour’s first big campaign rally marred by melee](62af307a-5c87-4172-8add-5d18e62757be.md) · *ft*
+- [Lotus prepares relaunch under China’s Geely — with SUV](2b75ad8f-2399-4710-925b-b36c49ae223d.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](08c1374c-16a5-4cbb-b5c1-ef4acd914b53.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](243cb58f-03db-4d31-94f7-4f10fa278fa6.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](29b0e224-af1e-45bd-b7d7-7144f55bcd1f.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](3009888a-1321-4838-9d22-e2f038bdbc80.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](3a7e69d7-551e-48e4-aa21-e2ef5672ab08.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](3faa98f8-ad8b-4c3f-88db-1a982e9791ea.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](5337130f-5bde-4d1f-be50-677deb40d8ce.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](6a2a088a-9cfa-47bb-817c-8dbc4e516145.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](6c0cc622-97a2-4c15-a5e9-bfc4f1abc8f6.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](7091fd6b-e206-4329-9c88-6d6936a38e27.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](718b6872-df43-4d19-8bf4-207570c1c7df.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](7c5963ca-d748-4b0f-9748-88559e8c7497.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](8761c778-647d-4323-8505-7a71f0e82d3d.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](958b11c4-eb08-425b-b867-a31ad44e543c.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](98d37900-9ac5-431d-93d2-0f9924c07cfe.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](9b79f42a-b2c3-432d-afc3-bab0e4ec1ae9.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](a222ccf9-1f49-4b59-9332-152cbce41106.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](a902d3d6-6bfd-4cfd-be19-d772409cdc4b.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](fc3302a5-3c6d-459a-aafd-54313415b484.md) · *ft*

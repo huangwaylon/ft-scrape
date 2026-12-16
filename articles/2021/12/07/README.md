@@ -1,0 +1,114 @@
+# 2021-12-07
+
+110 articles · [December 2021](../README.md)
+
+- [Letter: Dulwich Picture Gallery is a model of curation](a9f19ae0-cc3d-45ba-9592-3b17d5b4293f.md) · *ft*
+- [FT Crossword: Number 16,962](10e10a8e-5f81-41c9-b462-50daaf5efc6a.md) · *ft*
+- [Letter: Greed is the real driver of Facebook’s name change](7e65d256-7abb-4c23-bd42-fcac8fc89d59.md) · *ft*
+- [Letter: Education is more than imparting information](5180a2ce-c587-47af-a15d-5b74554927e2.md) · *ft*
+- [Letter: Utilities should invest in the electricity workforce](5f348de6-2180-4393-abb7-e137d9c77762.md) · *ft*
+- [Letter: Storm Arwen exposes UK energy vulnerabilities](3cc4264b-2024-4dfa-af12-6ec8088d32e4.md) · *ft*
+- [Tokyo drift: the best movies to spirit you away to the Japanese capital](1a0a2877-90cc-45ea-8e01-37d5c22bd217.md) · *ft*
+- [Reform groups hit out at No10 prison drug strategy](57038588-46f0-4ffd-9595-eb0c0544394f.md) · *ft*
+- [Letter: Employers are also to blame for the skills deficit](91a14506-b38e-4f3e-9f28-32fc154ba924.md) · *ft*
+- [Doubts over efficacy of Chinese vaccines stoke anxiety at home and abroad](c57028b4-573e-4ca4-8266-4d7c0ab72492.md) · *ft*
+- [Intel plans separate listing for Mobileye autonomous driving unit](9a5c21b0-0432-4c13-8680-ce490f2ac50e.md) · *markets* (technology)
+- [Buyout firm Thoma Bravo goes from niche to big league](456f2fd7-f868-4ea6-abd7-fce34e783333.md) · *markets* (technology)
+- [Evergrande bondholders yet to be paid as crucial debt deadline passes](6906eacc-ece2-4b66-9096-96d364e0917d.md) · *markets*
+- [The lung game: is hyperbaric oxygen therapy any good?](303dbe12-7fa2-4ffc-af8b-d560246b425c.md) · *ft*
+- [Repeat - How can I use Isas to invest or buy a property?](a7e165a8-6e29-4538-9408-a6c831dc8850.md) · *ft*
+- [Researchers struggle to access Facebook data](d73a04ba-a8b3-4028-9415-504828355f67.md) · *ft*
+- [Is my mother’s new husband manipulating her finances?](0513e1d5-f3da-4bc3-9072-1ca5061982a4.md) · *ft*
+- [Further reading](c0b09581-938c-4481-b73a-0fd04fff77be.md) · *alphaville* (markets)
+- [Neil Woodford investors hit transfer hurdles](ea93dd26-b61b-4d23-b940-d82761e4793a.md) · *markets*
+- [Deutsche Bahn’s auditor not fully informed on whistleblower complaint](9f0dc84a-a554-45c7-90f4-801a41ff9f53.md) · *ft*
+- [Carbon price surge triggers UK ‘cost containment’ market mechanism](4b4631ac-92fa-47da-9d81-1c01aa185cd0.md) · *ft*
+- [Abhishek Bachchan: ‘When a fan asks for an autograph, give it to them’](d7aa631a-6919-4fdb-8801-61539ca16283.md) · *ft*
+- [Researchers struggle to access Facebook data](0c162b9e-4c9a-40bf-ab48-a6d5f9830f6e.md) · *ft*
+- [EU plan to tackle ‘coercion’ against member states faces resistance](b332058c-5115-401e-b692-737810a40299.md) · *ft*
+- [Bitcoin’s weekend tumble hints at Wall Street traders’ growing sway](b5fb450b-9896-46d3-a8a7-9a9e6849b527.md) · *markets*
+- [Omicron adds to doubts over ECB’s commitment to further stimulus](9c68f6d8-520a-4219-a31c-dc054087ff65.md) · *markets*
+- [Omicron’s less severe cases prompt cautious optimism in South Africa](d315be08-cda0-462b-85ec-811290ad488e.md) · *ft*
+- [Letter: In Italy, individuality and quality always win out](1676d13e-fe2f-48b5-b337-95e67677b639.md) · *ft*
+- [Bitcoin Capital and Ficas team up to launch crypto ETFs on Six](394807d0-27b9-4344-a67e-ccceada22d46.md) · *markets*
+- [Episode 34](1ab2d77f-8616-4978-a292-4c66a88d737a.md) · *ft*
+- [Boost, check, test: EU seeks a co-ordinated Covid-19 response](d08a1d8e-878b-4ff8-b1e4-d7b56c9ec0ac.md) · *ft*
+- [Bogus numbers still cloud company accounts](a70ad7d5-2cb6-4d02-b43c-dacd2586d67f.md) · *ft*
+- [Activist investor Elliott attacks SSE over renewable energy plans](68faf5d2-ae6a-4391-aa64-3ca8ace45715.md) · *ft*
+- [UK watchdog threatens in-depth probe of Veolia’s takeover of Suez](6372a5f2-bbf6-4f06-8acb-a32d5aaf09df.md) · *markets*
+- [Top Foreign Office official regrets holiday during Afghan crisis](865f490b-e5ef-41a8-8852-1550ef038fd7.md) · *ft*
+- [Shadow banks must come out of the shadows](7bd7a109-2dd5-4d3b-ba7a-5fb8ad25ed45.md) · *markets* (ft-view)
+- [‘Too many mistakes’: Peru’s president threatened with impeachment after shaky start](685a5a7d-4531-4242-9074-badd59254349.md) · *ft*
+- [Elliott attacks ‘history of underperformance’ at SSE](67aa1a37-206e-4426-bf30-e3bcc5295e2c.md) · *ft*
+- [UK house prices rise at fastest pace in 15 years](d2c199f0-c0a1-41d0-9f40-451f128aab76.md) · *ft*
+- [Liontrust strikes deal to buy Majedie Asset Management](26f2e485-bb04-48b3-bf38-1b6a325cbe18.md) · *markets*
+- [NBA star Dwyane Wade: ‘I got into wine to be a voice for black makers’](4e874698-f7f7-4d7a-87c2-dd7e9d30e06d.md) · *ft*
+- [Travel discoveries of 2021](9abb10ec-0fce-4bb1-9aa3-dd0e033e0d34.md) · *ft*
+- [Silicon Valley’s still trying to ‘solve’ dinner](14faf26a-2680-4c02-a3aa-acaf69e415f7.md) · *technology*
+- [Episode 35](4eacc161-6b03-4fe3-a100-dd5c7049d00a.md) · *ft*
+- [How Uruguay’s trade talks with China threaten Mercosur](d731fa1d-fe26-4d7b-a0ab-b3603530034b.md) · *ft*
+- [Paris Opera Ballet delivers Rite and Rhapsody](32a71ac5-8c44-4ccf-a18e-5f8e14fccecd.md) · *ft*
+- [World’s first plant-based Covid vaccine a step closer to launch](03881432-554a-47f5-b7c0-e78abb672885.md) · *ft*
+- [Beijing seeks to orchestrate slow-motion collapse for Evergrande](21acda99-ee35-4f6d-8cfa-017d55e1bb10.md) · *ft*
+- [Ashtead raises forecast after supply chain crunch spurs rentals](897da256-b8a1-4423-adbd-b9c353e6b0b1.md) · *ft*
+- [Lindsell Train suffers as consumer bets fall flat](30bd744b-7919-4fd7-9628-99d373a1e90c.md) · *markets*
+- [The west is a victim of its own long peace](7d9dee20-e704-4dc1-94d9-c1c1938d6726.md) · *ft*
+- [Boris Johnson ‘increasingly concerned’ about rapid spread of Omicron](f0a5557b-59c6-4396-8776-bc818c3ba3e0.md) · *ft*
+- [Episode 36](d09bfff6-1c29-42fe-b373-efbb357cd02a.md) · *ft*
+- [Dirty money in the UK is harming more than our reputation](bf184553-383d-463c-a68a-8db5ca88be7c.md) · *ft*
+- [Goncourt winner Mohamed Mbougar Sarr: ‘French is my language too’](bb4e4e4a-11fa-4c33-b0ea-0c7b38191979.md) · *ft*
+- [Lia Rodrigues in Paris — Brazil’s miraculous choreographer](3a694218-b91e-4596-8c05-a8080b20e678.md) · *ft*
+- [UK government apologises for failures that led to Grenfell tragedy](469b2bb5-0b7e-4205-a7fd-8a6229ac9e52.md) · *ft*
+- [Saudi Aramco/BlackRock: pipeline deal shows kingdom is open to FDI](2ac98f93-b563-4505-b87d-9f42f929873e.md) · *markets* (lex)
+- [AB InBev chief dismisses notion beer is losing ground to spirits](a6e8582e-8114-4703-a733-1a903747c307.md) · *ft*
+- [Covid teaches us you can’t separate economics from epidemiology](e965173e-ec0f-4fae-a221-72eb696fc313.md) · *ft*
+- [Paragon/buy to let: sector rebounds amid spiralling rent inflation](f25e1c75-5506-4bb8-9b81-3c0c68ccfd55.md) · *lex*
+- [Defender on a mission: an electric Land Rover in aid of injured veterans](73ece7bc-a15d-4d32-bd0a-093c27c7cd55.md) · *ft*
+- [Tackling England’s drug problem is about reversing austerity](a9ddc420-ed4b-4550-ad86-80ed17e9f14f.md) · *ft*
+- [Gig economy/Uber: UK ruling adds to pressure on shaky business model](7539abc6-27fe-41d9-9804-b26766045fae.md) · *lex* (technology)
+- [US to demand halt to Nord Stream 2 if Russia invades Ukraine](d1ed75b0-338f-42f8-836b-f94cb00670ca.md) · *ft*
+- [Judicial spats set to delay EU recovery funds to Poland and Hungary](9137780a-3b6b-4b92-a6d5-da29941183c2.md) · *ft*
+- [UK plans further 2-year delay to post-Brexit chemicals safety regime](1992769c-47c8-4f2c-81ba-5519cb9c6888.md) · *ft*
+- [Why Elliott’s campaign against SSE has time on its side](9bcaed48-b6d6-4945-b911-df0f28aa001a.md) · *ft*
+- [Lloyd’s List to chart new course as Informa hoists ‘for sale’ sign](0f664aef-ffd4-450b-9cb4-4cabd27d44b9.md) · *ft*
+- [Deposed leader’s plight is a dark day for Myanmar](db4d1292-65a4-4351-80b0-61b25e8bb6da.md) · *ft-view*
+- [France releases Saudi man arrested on suspicion of role in Khashoggi murder](65bd9316-82ad-4c6a-850b-4c6ae3e4fda8.md) · *ft*
+- [Doug Parker: one step forward and one step back for American aviation](47546a0a-17db-4ce9-ab92-a9869a440778.md) · *lex*
+- [Libor trader Tom Hayes refused chance to appeal against conviction](ee007d28-b701-4e20-8a1b-7e36f0bce0b1.md) · *markets*
+- [UK network operators under scrutiny over Storm Arwen outages](c40c41c2-0f05-4109-badb-c4e192ae1c9f.md) · *ft*
+- [European tech’s record funding year](dc7f56af-b94a-4aca-80b0-1c2df6d3ca35.md) · *technology*
+- [Omicron variant offshoot could make global tracking more difficult](9c1b88ca-be92-4d8a-8b49-d7feab78e356.md) · *ft*
+- [Boris Johnson under fire for aides’ jokes about ‘party’ that broke Covid rules](3d7737c0-7e33-4d0a-9db2-537cf3b49693.md) · *ft*
+- [Joe Biden’s pick to lead bank regulator withdraws her nomination](6043bc3a-55e6-42a0-87ab-8d80a56dff21.md) · *markets*
+- [FirstFT: US demands halt to Nord Stream 2 if Russia invades Ukraine](9a6765bd-8e9d-4cd8-8ace-ae637773bbe2.md) · *ft*
+- [Congressional leaders open way for deal to raise US debt ceiling](304484bf-63c5-4de4-bddf-cd166e26587b.md) · *ft*
+- [Getting personal on LinkedIn](1c67785f-15fb-4f63-9841-9f7fde6e1527.md) · *technology*
+- [China-Pakistan Belt and Road Initiative hits buffers](da199e37-e85a-4c76-a52e-9811f9b89713.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](04d52d73-4d33-4953-8fe6-92d78e1ac137.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](0b213730-c454-4daa-b355-58207e382ac5.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](14f57e05-78ef-4c6a-aeaa-da1bf99670e1.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](1a8e317a-eab6-4cc4-aaf9-750c6bd48ab5.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](1b97420d-d7a4-437a-8c1c-623b1d18aa3c.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](25310207-4549-4b7c-b84e-a6e2c901795a.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](40cce251-375e-45ae-98d9-7240710e8681.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](4b9bbdd3-9415-4eeb-a3ee-b0457e91ffc0.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](4bc559e6-860c-4a16-a37b-3e46591e657f.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](4cb36603-dd5b-4965-b6b9-ddcee799419c.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](5331196a-08f9-48c1-833d-30e2df72e51c.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](53334ac1-6b2a-43e8-8534-b80e3a2b7cbf.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](543d0eb1-1390-4510-ac00-2cd6830f8ca8.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](6f8fa712-2c98-4013-80ef-9c482df779c8.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](a4c45d02-7688-4729-92d5-b5e21875d922.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](ae2f3966-55f4-4c38-96c9-3e74f187338a.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](b05a750e-aa43-4769-b7cf-ce3d5aeb1d25.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](c368406d-a55a-44cb-8419-5168e088f102.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](cd69b970-f360-4fc7-b6f0-cc6af8d8472d.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](cf2f92f2-64b4-49df-96a3-01134df06519.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](d02b3046-f9e6-47a0-aced-eba3fe275056.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](d29c4e10-8e4d-4d8d-bef7-947c5ebb41fc.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](d4350fd3-f5bc-49c9-bff1-10fc4da1b15b.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](dad1c0b5-e4bc-41cf-8c1a-1e466e27c30d.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](ee9b87c1-a2f2-43b3-9668-5924489d96f7.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](f5ef65cf-d1af-42a2-832e-92aee5639f85.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](f949ea1e-3320-4aac-8e93-0f85f8f10118.md) · *ft*
+- [News updates from December 8: Pfizer says third vaccine shot neutralises Omicron, UK reveals new Covid restrictions, Putin says Biden agreed to ‘substantive’ future talks on security](fd88351f-0523-4fbd-9d8f-d6c945f64cb4.md) · *ft*

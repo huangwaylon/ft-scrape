@@ -1,0 +1,52 @@
+# 2021-12-12
+
+48 articles · [December 2021](../README.md)
+
+- [Crisis of confidence: can Britain’s police recover public trust?](7248ac3d-c2e5-46cd-b928-403365feae97.md) · *ft*
+- [Dublin’s Lo-Lo port boom reveals shift in Ireland’s trade after Brexit](a93abd6a-83cb-4918-80ed-c9999bd7bc5a.md) · *ft*
+- [A work blunder teaches so much more than a triumph](8a98b54c-9fa5-4ef1-8c62-cc16b09057cb.md) · *ft*
+- [Buckle up — bold belts are back](a86e5b8d-8379-44ab-ac59-714a10cf7e01.md) · *ft*
+- [Poland justice minister threatens EU veto over rule of law ‘blackmail’](8cbc411f-0b7c-4cbb-a0c4-cb538e1a8e78.md) · *ft*
+- [How one founder meets the challenge of staying ethical and profitable](d7551de1-e402-4996-a27b-f0a209fc8f3d.md) · *markets*
+- [Will the Fed speed up its ‘tapering’ of bond purchases?](a225b7cc-4cfa-4d12-8e72-d80d5366c06f.md) · *ft*
+- [Boutique hotel group Experimental targets US after €350m investment](bf9f2bcb-8a54-445b-9786-9c27735cb81f.md) · *ft*
+- [The two Macs vie for the Republican party](16047c55-32f6-4384-8590-80beb6da71cf.md) · *ft-view*
+- [Big Tech is playing a financial shell game](99ca12c5-498e-4ee4-8046-a27cd0a1038b.md) · *markets* (technology)
+- [Vitol buyout of Vivo Energy faces shareholder opposition](1b1c333b-ede8-4f0c-94ba-4912e01e38af.md) · *markets*
+- [Boris Johnson widens booster push as Omicron cases found in UK hospitals](56079e0e-6452-4e73-a503-96995d5d8c2c.md) · *ft*
+- [Greece to make push for ECB to keep buying its bonds](f702bc0e-2769-4cdd-ad89-7186ac2cb6e3.md) · *markets*
+- [Germany must become an ecological social market economy](fa740376-da98-4067-92b4-85d315bbb6e2.md) · *ft*
+- [Raisi outlines higher taxes and little hope for nuclear deal in draft budget](c1dcdd40-0776-4277-a92c-854013eeb2e7.md) · *ft*
+- [New basic income schemes divide the Midwest](657a89e8-52e2-41fb-b18f-88e7910bdea0.md) · *ft*
+- [Host Chris Wallace leaves Fox News after 18 years for CNN Plus](1726a253-6dcd-4185-952e-c7b212e56cd9.md) · *ft*
+- [Ukraine blames Germany for ‘blocking’ Nato weapons supply](1336c9be-f1c9-4545-9f85-3b07fcb746d6.md) · *ft*
+- [Deaths mount after ‘unprecedented’ tornadoes devastate parts of US](af567198-13b7-4c02-9311-0014b2e75c90.md) · *ft*
+- [Test & trace could run until 2025 under new consulting contracts](9ec73785-a714-4a2a-b47c-f024adfea71b.md) · *ft*
+- [UK ports on course for worst year since 1983](d174f95e-cd7d-4ca9-aa11-f61de7d0134b.md) · *markets*
+- [Policymakers feel the weight of Omicron](cc7b13c9-41a6-4049-a742-3709346a98de.md) · *ft*
+- [South Africa’s leader Cyril Ramaphosa tests positive for Covid](13c8006b-f4fd-4d78-8905-3cbe1b35ea88.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](014eab94-397a-453f-8688-2f69c6b5f71b.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](3b0e740b-91c0-45c7-aa75-3508ab28ac38.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](484c92bb-a692-409c-8540-a47cfe3775fe.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](4ebbb9dc-b59e-4aa1-a324-e00a966dac71.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](575e699b-019e-47cc-a9df-6369eb124a78.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](70346edc-2bff-4a43-a115-8eabb0034219.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](739c1b86-7505-4ce6-b11d-fd1ea10e6768.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](74580e25-93f6-445e-8a9a-4f8a75fce880.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](7a0ff9e6-1d2c-4017-8195-72bc01f3e7dc.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](7a825a5b-ab88-437f-89eb-15dc2b1aee25.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](7ac1e223-7475-4d60-8c63-e23bb2f16a32.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](8d27c5cb-e16a-4daa-b909-234d985fc581.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](a8cadb70-91d9-4ee0-bc48-c358b3b87ad6.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](ac10b257-e0ec-4fbb-ad33-71758325e0b2.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](acdc065c-a0fc-43dc-90d6-831304b9f09f.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](b4b285e2-d949-47de-8b79-85e2673ce685.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](bfc18613-645f-4159-86f2-9ebd74c67882.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](c1fa90c6-ebc0-496d-ba20-044c2bea1e91.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](d4cd5cc9-5cc4-4d13-b850-cbd255cb417e.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](dbe777e6-dbf3-4819-86e0-83fb992a9a7b.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](e68264c2-38a7-492a-9c21-902920d7e2db.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](e8af65ee-3c7a-4b33-8766-146b9c9b0b28.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](efff617c-d462-4816-ba1a-828865e28beb.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](f6d624d0-2697-4991-8053-2f35799cc3b5.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](fc41888d-d4ed-4e46-b046-1ead85547b58.md) · *ft*

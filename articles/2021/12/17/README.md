@@ -1,0 +1,125 @@
+# 2021-12-17
+
+121 articles · [December 2021](../README.md)
+
+- [Letter: Innovative ideas are needed on immigration](22448837-8e6b-428c-8fc0-99572a85c3f6.md) · *ft*
+- [Letter: Don’t make Modi a scapegoat for India’s ills](9b389fcb-05df-4174-97da-9c3be24de938.md) · *ft*
+- [Letter: Pronouns can get lost in translation on the street](01d5c6d8-40a1-4643-863a-66c3f98a7c75.md) · *ft*
+- [Letter: Democracies have more heart than dictatorships](afccf9e0-d030-4286-88ba-a800e7a11aa2.md) · *ft*
+- [Credit Suisse executive tied to Greensill funds in talks over exit](4e1dd3a9-8765-4afc-8d15-72fd353a5446.md) · *ft*
+- [Public advised to distance as Omicron variant thrives](7c4dad4e-45e0-457c-886d-5d52a5d4fe74.md) · *ft*
+- [Biden says it may take ‘weeks’ to pass $1.75tn Build Back Better bill](d4255e48-2ab1-4f4f-a33a-c56f92973e31.md) · *ft*
+- [Oracle nears deal to buy health IT company Cerner for $30bn](9bf80646-fdfb-44ff-ab51-7a4236091afa.md) · *technology*
+- [South Korean companies met Myanmar officials despite coup censure](ff30dd07-663d-4f1d-81a8-542d864293be.md) · *ft*
+- [Judge overturns $4.5bn opioid-related settlement in Purdue Pharma bankruptcy](9f94d55b-0656-4234-adf5-7a76b3730fc0.md) · *ft*
+- [UK live events hit by limited scope of state-backed Covid insurance](613ac2fb-6ed0-4108-b514-65f6fe833d7c.md) · *ft*
+- [Bernd Greifeneder: ‘I see Linz as like Silicon Valley’](de45ff62-84b9-48e7-ae75-f04ca9b767e4.md) · *technology*
+- [Women thrive as start-up founders in Austria](3546b07e-d865-46d2-8130-328d3eb82e6e.md) · *ft*
+- [Austria pushes green enterprise credentials](b860188c-9544-4313-91fc-4f30a9f01bd9.md) · *ft*
+- [Profit and purpose are twin challenges for small businesses](a74249b9-09f9-4e0d-a239-150ce15c493f.md) · *ft*
+- [Austria’s ‘hidden champions’ power economy](c0c8dae1-064d-4276-945f-90992435d93c.md) · *ft*
+- [Austria’s tax and legal reforms hang in the balance](b71ddf22-8ce8-4221-b0e5-20165d98844e.md) · *ft*
+- [The Bank of England’s surprise rate rise](dee30bd7-ee94-447f-92b9-70a353abde23.md) · *ft*
+- [Fintechs and ‘neobanks’ aim to plug continent’s banking gap](7f2a7677-78f5-4a1b-92ec-fed3c910800e.md) · *markets*
+- [Investors braced for Bank of England to cut bond holdings from March](e204f129-d6c8-43e4-b6ea-9c7847f1708d.md) · *markets*
+- [Turkish business reels from lira fallout in Erdogan’s economic ‘laboratory’](80868292-cf11-4e3c-8dd8-1a26a88717f3.md) · *markets*
+- [Patricia Highsmith: Her Diaries and Notebooks — the satisfaction of violence](dcaf4e86-5a02-4f69-a25e-7ee5f0445d18.md) · *ft*
+- [Lawyer who defeated Shell predicts ‘avalanche’ of climate cases](53dbf079-9d84-4088-926d-1325d7a2d0ef.md) · *ft*
+- [Oil price shocks test mettle of Nigerian banks](ed0e25fc-25cc-45de-9670-59f0b06ddcc1.md) · *ft*
+- [Psychological mind games dominate in The Girl Before on BBC1](0432f7c8-48c4-414f-b7ac-f494a0f19fa4.md) · *ft*
+- [Palantir to reshore all UK data processing from US before regulatory ‘tsunami’ hits](76fa6a3f-a818-4e88-be14-b578ae378d7c.md) · *technology*
+- [The Bored Ape Yacht Club is more than an NFT joke](bd7c31c8-7212-4ad8-b560-0c99529091f4.md) · *markets*
+- [The next blockbuster private equity IPO](65a6274c-e4c4-4c27-a44b-de9a86c7e49b.md) · *markets*
+- [Makhtar Diop: Africa’s path to funding sustainable development](e9407352-156d-482a-92e7-33ee865aaec5.md) · *markets*
+- [Refugees in Kenya bank on their future](612c5981-6432-478b-9e72-454ba80cee6b.md) · *ft*
+- [The liquidity threat looming over markets in 2022](0604481e-6a33-450d-823a-7d86c40785e3.md) · *markets* (equities)
+- [Moroccan banks target francophone west Africa](a6e61363-88a3-4059-b837-8551b54dea4c.md) · *ft*
+- [Traders bet Fed will not raise rates as aggressively as forecast](b16f1969-c524-4aba-8560-730ab1ccd511.md) · *markets*
+- [How to give the perfect Christmas present](f074aa9c-f4c1-41a1-bdc2-d1ad65016f88.md) · *ft*
+- [‘Now I have nothing’: economic collapse pushes Afghanistan to brink of famine](be62bd77-4d3b-4734-9f9e-b78e023210ae.md) · *ft*
+- [Democrats should worry about what’s happening in Biden country](94c13b7d-3d4c-4fc0-aaf9-d1b7b4fb9c0f.md) · *ft*
+- [Is breaking up all that’s left for telecoms to do?](c6806242-8ff1-468d-9ef9-954ecafb2f1e.md) · *ft*
+- [The Bank of England’s surprise rate rise](5355f6b9-ad94-401e-bedd-557a9e75b15f.md) · *ft*
+- [US stock market advance masks treacherous undercurrents](d248d1af-261e-47c8-9a5f-0d264cb9f83b.md) · *markets* (equities)
+- [Letter: China fares best when it embraces the world](4b356882-b8cc-4edd-9531-5dad70f505b5.md) · *ft*
+- [Americans rush for vaccine boosters ahead of Omicron wave](ed003f92-98fc-41e5-9884-565ddfe05196.md) · *ft*
+- [Bond ETF inflows slump to lowest level since start of pandemic](b30ffc25-6354-4ab2-883a-25c162907187.md) · *markets* (equities)
+- [Episode 58](4f814450-af52-4432-8562-1fd9eb427daa.md) · *ft*
+- [EU leaders spar over energy crisis, Covid restrictions](455107ce-de8c-4236-97f6-8275710478bc.md) · *ft*
+- [Boris Johnson put on probation by own MPs after by-election loss](d5e510c7-6f25-4537-8142-15b1cf91e35f.md) · *ft*
+- [Central banks’ crowded trade](bb5754e4-8af1-4442-a2be-a402fcf80607.md) · *unhedged* (markets)
+- [The Waterboys’ The Magnificent Seven delves deeply into the ‘Raggle-Taggle band’](f92a9779-8194-44f6-9587-8c13d9064df8.md) · *ft*
+- [Chinese tech stocks fall on US blacklistings and hawkish rate outlook](713ac8fb-7574-4ec5-acaa-e514c6d96bb8.md) · *markets* (equities, technology)
+- [Power generation from coal set to hit record level](ab8933bc-84f3-43dc-b5ef-cd259ef77a11.md) · *markets*
+- [HSBC fined £64m for anti-money laundering failings](b41bd1ca-3c24-4e26-94a1-8d78cc8a1ef1.md) · *ft*
+- [Soak up the hot springs in Nozawa Onsen](c7ac5bee-89b4-43e6-b6af-5819dd2a0284.md) · *ft*
+- [Padma Lakshmi on the pleasures of a first edition](6e74edd0-e1e8-4627-99db-de5c4bd0e966.md) · *ft*
+- [Paula Rego: ‘Does art offer the best revenge? It’s the only method I’ve found’](e3315ff0-eca7-469f-9c68-54be3b384497.md) · *ft*
+- [24 last-minute gift ideas for men](f2589edf-cadf-45c8-a267-f883300c4ee6.md) · *ft*
+- [US bill threatens ‘double taxation for American expats in UK’](4c6d002d-5486-478d-88cf-83ff3847531d.md) · *ft*
+- [Tory mauling in North Shropshire by-election was self-inflicted by Boris Johnson](7e25c9df-97f5-427d-aa0e-4bea399a9fe5.md) · *ft*
+- [US software bosses cash in hundreds of millions of dollars of stock](06e3f86b-adbf-401c-b0df-3ce1f5ea3385.md) · *technology*
+- [KPMG withdraws from bidding for UK government contracts after scandals](73e293cd-ce80-4294-967b-97f3a4882a38.md) · *ft*
+- [FT Weekend Magazine Crossword Number 570](334ac80b-f14c-4360-80e7-61fc9d24f16b.md) · *ft*
+- [The home in 50 objects from around the world #10: Karl Marx’s cigar case](758be342-e1ce-42f5-825b-fe2cdf9e5a6d.md) · *ft*
+- [FT Weekend Quiz: Superman, Condoleezza Rice and Nadolig hapus](e3b84b5b-2a24-4818-8959-af7542355e07.md) · *ft*
+- [No. 10’s lockdown party inquiries - a model we could all use](ba9894a7-ae69-4b1a-a152-647ca02f6614.md) · *ft*
+- [FT Weekend Quiz solutions](f1043c60-8723-4dd1-b344-046a853b0133.md) · *ft*
+- [The transformative power of games](c2f8b5b6-1f30-48cc-a098-71484ded9a00.md) · *ft*
+- [How to sell second-hand furniture online](b8bf1cde-c054-46f4-bd0c-3c5245c39ee8.md) · *ft*
+- [The Christmas singles battling for number one](f5315a02-5cf2-4d32-8244-ba898d85c5ef.md) · *ft*
+- [Episode 59](b19b64f3-bb4e-4143-ab24-7ec3c0c37cd5.md) · *ft*
+- [FT Financial Literacy and Inclusion Campaign: The US must confront financial illiteracy head-on](7efbd339-b02c-4c3b-a707-f9ee1f433f05.md) · *ft*
+- [Interpreting Boris Johnson to the Yanks](b9bd1635-e886-45b0-9102-2cf131ae28c0.md) · *ft*
+- [Emmanuel Faber’s second act](48073026-c4d4-4a1b-8673-30b60035f390.md) · *markets*
+- [The expectations behind the BoE hike](7c18864a-8520-4c96-a8fc-77f928d940b0.md) · *alphaville*
+- [Sex and the City’s makeover is a manifesto for growing old (dis)gracefully](65a18c98-7936-4b97-85e5-81f723fdf3ed.md) · *ft*
+- [Premier League under pressure to pause after Covid surge at clubs](ede75216-a919-4e32-bff4-5e528c50b533.md) · *ft*
+- [I’m dreaming of a pink cyclamen . . . gifts for gardeners](e4522706-869c-4b0a-9b07-d8abd26d8b9c.md) · *ft*
+- [Universal’s boss Donna Langley on the streaming wars and making movies in the pandemic](7001dd58-eb4c-489f-a473-8d05cd76691f.md) · *ft*
+- [Best of Lex: global capital is unafraid of Omicron](e3b26520-c723-4dd6-b378-2e367900432f.md) · *lex*
+- [California hit by record rain and heavy snow months after severe fires](87729c7b-0a52-4fd9-8d11-034eef052f4e.md) · *ft*
+- [Stellantis forms European car leasing unit to take on rivals](d279f92c-14a9-4c35-9732-c3ad44a25edd.md) · *ft*
+- [Scottish government raises provision on Gupta guarantee to £161m](e541fe59-d530-4520-9ece-22de122e9cd3.md) · *markets*
+- [Investors put ‘policy error’ at the top of their list of concerns for 2022](a8b307d1-2f23-4611-aab7-41aa8a2bb087.md) · *markets*
+- [JPMorgan to pay $200m over staff messages on personal devices](f3d39492-64a5-444e-9db6-d11537191664.md) · *markets* (technology)
+- [Dominic Barton appointed Rio Tinto chair](4bf9016e-fb54-4068-a103-911cb2187f5e.md) · *markets*
+- [Sunak to consider financial help for Covid-hit UK pubs and restaurants](72cf7147-a121-4a1e-b4d0-02f21b653867.md) · *ft*
+- [Farmdrop collapse leaves customers without Christmas orders](607c51e4-6288-487e-bee3-491b0448d0c7.md) · *technology*
+- [Russia publishes ‘red line’ security demands for Nato and US](493da5ea-6ef2-42cc-8be1-c725030cf839.md) · *ft*
+- [Conservative Friedrich Merz wins poll to lead Germany’s Christian Democrats](39d08281-8082-4f44-8246-8f36f4694cc8.md) · *ft*
+- [Episode 60](84a566d0-3ebb-46f7-aa16-c63e5619fd98.md) · *ft*
+- [Turkey suspends stock trading as currency strain spreads through markets](e564829f-d381-4482-8dcb-100c6b9f8a0f.md) · *markets* (equities)
+- [Facebook parent accuses six groups of ‘surveillance-for-hire’](55b7ca61-ef21-44c0-8fc4-9f2ead55e6b3.md) · *technology*
+- [Infections in South Africa’s Omicron epicentre show signs of slowing](c366d311-e8ac-488d-9907-4ddb81a9bcd0.md) · *ft*
+- [Fed official says first interest rate rise could come as soon as March](6c6b6c99-9e46-406d-a7f7-39b509542097.md) · *ft*
+- [Investors gird themselves for slowing earnings](8e8090fe-c44f-4103-82dc-c1f02b161b02.md) · *markets* (equities)
+- [The week central banks got the chills about inflation](f76d5033-ed8f-46fa-9313-e93597cee06f.md) · *ft*
+- [German business hits out at China after Lithuania trade row snares exports](15119be1-3d57-4769-8f82-ff8cb36a668b.md) · *ft*
+- [Blackstone close to deal for New York tower in bet on office work](d2ef9467-b454-4426-8906-b642d27467d3.md) · *markets*
+- [Mark Meadows, Trump enabler now alone in the wilderness](2df73ffe-9fbc-43f0-9fdc-5bbf3d061536.md) · *ft*
+- [Poland’s MPs vote to tighten media ownership laws](38359586-b174-4d15-89db-9ba6ad96a74f.md) · *ft*
+- [The NHS faces a bleak midwinter as its staffing crisis hits home](8f177676-4496-4aff-a726-74ef3210c905.md) · *ft*
+- [‘Running out of lives’: How vulnerable is Boris Johnson?](c1c61ff4-045f-4072-a83a-eaaac3ecd3d9.md) · *ft*
+- [Investors’ Chronicle: Begbies Traynor, RWS, Currys](631f18c4-caa9-444e-b204-596bf5b52d2f.md) · *ft*
+- [TotalEnergies and Shell among winners in Brazil oil auction](728ebfb6-3502-4512-962c-94597e6a390c.md) · *markets*
+- [Michael Nesmith, musician and songwriter, 1942-2021](9406415f-dc97-49a1-baca-f0aec41e5893.md) · *ft*
+- [JPM/WFH: devices prove divisive as remote working makes monitoring staff harder](4790a946-d57d-49a2-8529-96e737362629.md) · *markets* (lex, technology)
+- [UK’s health service battles to win Covid booster race](3c402e27-2840-4fcb-b689-d12758b24474.md) · *ft*
+- [Telcos try more fibre in their diet](efc4a8b3-8630-40ac-8a7b-c4f924198dab.md) · *technology*
+- [Omicron travel curbs threaten to wreck Europe’s winter season](51842a80-92bb-4a49-9e46-700a2321c462.md) · *ft*
+- [Top UK civil servant steps down from probe into lockdown parties](d720c804-5a2c-4552-bc0d-315b5a09ec2f.md) · *ft*
+- [Beating the Christmas Grinch for UK retailers](4ff8a9db-9d73-4d7e-903e-083f3a3ad993.md) · *ft*
+- [Letter: Power of female leadership](f7a56a39-bec5-4729-8b00-bf501befde68.md) · *ft*
+- [Letter: US plutocracy played a role in China’s ascent](f2c0d982-d009-4e29-ab8b-b9f1ae08a23f.md) · *ft*
+- [Letter: The idea of eating bugs can indeed be sugar coated](b5cf95e5-4a22-4d18-b491-9b39813b1702.md) · *ft*
+- [Letter: Northern Ireland protocol stirs partition memories](84ff9685-5743-4408-b991-494cbf7ee309.md) · *ft*
+- [Letter: Hot under the collar while shopping for a sweater](f7c0b599-ff76-48cb-8fe7-4cfad07ff191.md) · *ft*
+- [Letter: A woman who loved and lost in Regency England](3bff3f75-aead-40f9-b489-23ff48b3682d.md) · *ft*
+- [Letter: Ferry’s song wasn’t such a foolish thing after all](e17bb733-326d-4cf3-b6c6-5509a4ae7aee.md) · *ft*
+- [Letter: When scientific progress comes at an ecological cost](ef9dc34e-30c3-4999-9510-8195d52b38b5.md) · *ft*
+- [Letter: Evergrande blows away cosy assumptions about risk pricing](553b95cd-37fe-4b60-a58b-db7d82e25c29.md) · *ft*
+- [The biggest market moments of 2021](55ea538a-e792-45a4-82a1-bf02e382e719.md) · *markets* (equities)
+- [New York registers record number of daily Covid-19 cases](f47025a6-84a5-46e7-8dec-e20a75d14d69.md) · *ft*
+- [Ghislaine Maxwell declines to testify as her defence rests](a7410ae2-2c84-4efa-89bf-01e2496fb48b.md) · *ft*
+- [Breton accuses US commerce secretary of campaigning for Big Tech](d80c0c3a-460b-47b9-bab3-dfb114a40dd1.md) · *technology*

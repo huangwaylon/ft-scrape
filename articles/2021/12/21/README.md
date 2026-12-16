@@ -1,0 +1,94 @@
+# 2021-12-21
+
+90 articles · [December 2021](../README.md)
+
+- [Letter: EU should ‘cultivate’ meat and forget testing insects](e274d4a3-07f8-4274-bc21-5deb58238347.md) · *ft*
+- [FT Crossword: Number 16,974](0ea7de07-fd11-4251-a3be-327ef6813ed5.md) · *ft*
+- [Letter: A retired surgeon tries to return to work](ceb1ef85-d63e-4c4a-b867-f09c63a92db2.md) · *ft*
+- [Letter: I’m glad to see the back of this romantic Dublin view](dcaa20ab-ee04-4a30-8e24-eddded72b22a.md) · *ft*
+- [Letter: Neurotechnologies want regulating now, not later](605188c0-d83e-4e78-a2a5-d3875e817280.md) · *ft*
+- [Letter: NHS has bad case of ‘not invented here’ syndrome](3360986b-db42-43f3-b0a1-24f114397301.md) · *ft*
+- [Covid shows devolved UK nations need funding flexibility, researchers say](9f398308-3355-44d3-8952-7a372879aecb.md) · *ft*
+- [Letter: Local lenders could help US banks’ discrimination problem](823e37a4-364a-49b8-990a-58250a74946d.md) · *ft*
+- [Independent watchdog to oversee UK insolvency sector](87a9b9bc-c393-4fbd-9db9-11615b09b39b.md) · *markets*
+- [US drugs regulator approves first injectable treatment to prevent HIV](38f99cd0-6198-4d55-b9c2-8eb1d8c7ff98.md) · *ft*
+- [Boris Johnson denies having party during lockdown](53b25eda-6734-47f0-b69c-c183bdc4956b.md) · *ft*
+- [Omicron accounts for almost three-quarters of US Covid cases](318cec29-64d7-415e-b49b-f0a73381bfdc.md) · *ft*
+- [Letter: Prosperity requires more than machines and capital](f6981206-5dbc-4f48-9e60-af79486272c9.md) · *ft*
+- [Letter: In 15th-century India, Calcutta didn’t even exist](c4fdb8df-1e58-4149-9106-df77f8b40039.md) · *ft*
+- [GSK confident independence best treatment for consumer health unit](887a20d2-4d72-4ce0-8722-4883a6420233.md) · *ft*
+- [Fill the halls with marrons glacés](adb8693b-7a1d-439b-a178-2519d9efcdd3.md) · *ft*
+- [Cooking the Galette des Rois – king of puff pastry puddings](355d019a-5cbd-4ffe-b98b-3ccd9504697d.md) · *ft*
+- [How to eat and drink it this Christmas](bc7b0d10-8218-48b1-abc0-815cdc2e8290.md) · *ft*
+- [Chile veers left](ab4204ee-5cc3-4bbf-9ff5-493c9991dcc3.md) · *ft*
+- [Crypto in the classroom, and why we need better financial education](de1b8d61-546b-4d1c-9d89-57d6c6815070.md) · *ft*
+- [Why Erdogan’s unorthodox Turkish economic experiment is not working](4a7303dc-9bf6-4a70-8078-13f98edc30b4.md) · *ft*
+- [The secret Uganda deal that has brought NSO to the brink of collapse](319e691a-9db1-46e6-b7ea-c899715756b4.md) · *technology*
+- [Against the odds: the struggles of migrants to build a business](7a89ea43-0295-4717-9e5b-bb75cc660de5.md) · *ft*
+- [Further reading](b86f0bad-d97a-402c-bdad-a47c2413f81d.md) · *alphaville*
+- [Fidelity brings second active ETF to market in Australia](91bf75fe-83b5-4576-b8ca-4502d691f7c2.md) · *markets*
+- [The city of lights, camera, action: 12 of the best films set in Paris](5b8e8359-6ed5-4919-84fd-d1a909648c02.md) · *ft*
+- [Why I wear capes (and other men should, too)](2d0f7700-3310-4798-bdeb-7fbe34520c2e.md) · *ft*
+- [The crafty, comic genius of HBO’s Insecure](eafb4444-0453-4d0c-b681-5111ce6e521b.md) · *ft*
+- [Race and finance: the student loan trap](51ece9ca-750b-49ef-aacb-834b8e691eea.md) · *ft*
+- [US needs to lead the way in building a new energy supply chain](e1fd7f3b-5ee9-4fb1-a88e-5891acc0486c.md) · *markets*
+- [Dutch vow to be EU’s locomotive rather than brake](6cb97ae0-7eca-4551-b494-e653d2092ae4.md) · *ft*
+- [Chile veers left](5e8d9be2-8efa-4339-b80a-53ffe0664ec1.md) · *ft*
+- [Lucy Kellaway’s crypto classroom confessions](a9b38b42-331a-4ffb-9894-5cafde9ccb6b.md) · *ft*
+- [Turkey gets desperate](141b5682-4056-4b3d-aa68-4ec7a1618fe3.md) · *unhedged* (markets, equities)
+- [UK public borrowing falls as furlough scheme comes to an end](848cf586-97c2-4ae3-8fef-209781233f44.md) · *ft*
+- [Government borrowing falls as furlough scheme ends](6c2d8ca1-4601-422c-8a35-d92a349b3f83.md) · *ft*
+- [Ireland to start selling part of its 71% stake in AIB](5ae3a0ca-78cd-4560-9a3e-045685eb388f.md) · *ft*
+- [SEC demands more risk disclosure for Chinese companies listing in US](552615e1-03e5-41f4-a8f5-26de4c3d52a6.md) · *markets* (technology)
+- [Democrats race to salvage $1.75tn Build Back Better bill](286c9ad9-a639-4a25-aaa1-f42e503ed002.md) · *ft*
+- [New US-EU co-operation on competition policy raises boardroom alarms](03a2df73-da6a-4bc5-b242-dd3ea71bcd6a.md) · *markets* (technology)
+- [‘Grinch bots’ buy up most-wanted gifts, exacerbating shopper woes](11e81aaa-9c7e-4099-b3c8-54f8adc9e5ca.md) · *technology*
+- [Schroders buys 75% stake in renewable energy specialist Greencoat for £358m](5052b70a-9f08-433f-8ff3-d898ada90607.md) · *markets*
+- [Dubai’s ruler Sheikh Mohammed ordered to pay Princess Haya £554m in divorce settlement](2cd89c4a-159f-4c55-9f8a-8e54099cdf65.md) · *ft*
+- [Our bid to outrun Christmas](687edfcd-7a5a-4d95-910d-cb86930869a5.md) · *ft*
+- [McDonald’s Japan to ration fries after supply chain crunch](2799745d-3c6d-41ce-a18f-c3cfb39ed9c5.md) · *ft*
+- [Turkey’s currency surges after Erdogan unveils lira savings scheme](5301a1ce-2658-4452-860c-4c19fbcaa037.md) · *markets*
+- [Persistent gender gap plagues the energy sector](49c0c6b0-1df5-455f-b92d-956b9c79efb2.md) · *ft*
+- [India’s buoyant economy disguises areas of vulnerability](896e4f1a-d03c-407a-bb04-9e3b6bfab864.md) · *markets* (equities)
+- [Biden blames rapid spread of Omicron in US for test shortages](306ff143-e05d-4972-81c4-4db52a7fad22.md) · *ft*
+- [Wigmore Hall rounds off tough year with Steven Isserlis and a Messiah](23c98df5-8396-466b-97e5-c3a0d51f4118.md) · *ft*
+- [China Mobile: local investors are beneficiaries of US blacklist](0afdb9fb-2c28-4304-b229-32c67a69d11f.md) · *lex*
+- [Titane — freaky French Cannes winner is an orgy of killing, cars and caring](ffddee7a-80ef-4983-9e09-d0627c909f53.md) · *ft*
+- [The King’s Man — finely tailored spy series comes apart at the seams](bac3e85c-ff3c-426e-8680-809c97627b9e.md) · *ft*
+- [The jeweller making modern talismans](f21df431-0d83-474c-8212-a26432e5db8c.md) · *ft*
+- [Hospitality bosses say Sunak’s £1bn support package falls short](2807a0ca-1cfd-4639-8095-4da3a1ffeb8b.md) · *ft*
+- [Putin warns Nato of military response to alliance expansion](5e5e9624-b7d7-4c11-bc12-4078a6d293bb.md) · *ft*
+- [Ships carrying natural gas head for Europe as prices surge to new high](4885b7f5-97a2-4e66-af91-a9211956b0f5.md) · *markets*
+- [Germany holds the key to deterring Russian moves against Ukraine](b1bc9637-2f60-43b0-9023-056da001de8e.md) · *ft*
+- [Ukraine’s former president accuses Kyiv of risking national unity](3287f1d0-3cf7-4534-8698-1c42a89f8f51.md) · *ft*
+- [Boris Johnson’s personality politics offer diminishing returns](6224c79e-acc9-427b-b922-4ec35503eff2.md) · *ft*
+- [Nikola: electric truck start-up drives away from founder](621cb553-d7f2-4cf6-a86b-f8cf9bd073c7.md) · *lex*
+- [NS&I offers savers a late Christmas gift](11daaa6f-8415-4e44-92f7-2925b8e96479.md) · *ft*
+- [Year in a word: Metaverse](8903afb9-5206-4994-8bfd-e74b8f20899e.md) · *technology*
+- [Hong Kong presses accelerator on tech R&D](1aadf216-4d46-43aa-93fc-2a4fecf35155.md) · *technology*
+- [Democrats must find trade-offs to build back better](7bcf445e-95aa-4c65-80b5-e694b2d702af.md) · *ft-view*
+- [Allied Irish Banks: state’s share sale points to sector’s strength](05455f26-04e7-4efe-b5f6-c54fe77a167a.md) · *lex*
+- [OnlyFans founder steps down as chief executive](63fef0ef-e883-4772-9637-5a24fbbf706d.md) · *technology*
+- [Insolvency practitioners: reforming an industry riven with conflicts of interest](4f17e126-a685-42fb-a80a-4ef8d47d468a.md) · *markets* (lex)
+- [Aker BP agrees $14bn takeover of petroleum activities of rival Lundin](763357d9-2626-4252-9228-427c74d742cb.md) · *markets*
+- [City veteran Jan du Plessis nominated to lead UK accounting regulator](5c595a9a-fd63-4c0d-9a48-af5e0eaddc4d.md) · *markets*
+- [What to make of Turkey’s latest unorthodox currency move](59aee49c-40ca-4405-ad25-a0bca3d095f7.md) · *markets*
+- [UK’s first gaming addiction centre swamped by demand during pandemic](14ba3a5a-8d3b-49bb-bddd-d157d09c9863.md) · *technology*
+- [Ethiopia is a tragedy for the whole of Africa](0a9a176c-f0d3-4ad4-8dad-e0de306371a6.md) · *ft-view*
+- [Truss says she wants to ‘urgently resolve’ Northern Ireland Brexit row](1ca270b7-b532-4de6-900a-aa366459d96a.md) · *ft*
+- [General Mills: pricing power will support profits, despite inflation woes](15e3ea75-520a-498c-98ea-e40523adc331.md) · *lex*
+- [European gas prices shoot to new high as energy crunch worsens](a0bc7996-ab5d-465b-aab4-90472e088af7.md) · *markets*
+- [NatWest pleads guilty to US charges over spoofing Treasury markets](29b25a13-da44-43b6-be2f-1cb1a17707bd.md) · *markets*
+- [Oxford and AstraZeneca developing Omicron-targeted version of vaccine](e61faf47-d563-4a87-8f0c-dcf7b8b28b43.md) · *ft*
+- [Can you be too kind to your colleagues?](3e666e05-8859-47a3-a8b8-d60ee355c2a0.md) · *ft*
+- [Taiwan to restrict tech companies’ sales of China assets](429395a5-30c8-4646-98e3-7933122b3c33.md) · *technology*
+- [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](117e8d53-a953-4e98-955e-8f946bbe7641.md) · *ft*
+- [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](1315008a-e5b0-4400-a8f8-1915be89e2c4.md) · *ft*
+- [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](23d9b286-f57b-4cad-8c5e-9599acb19ea0.md) · *ft*
+- [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](28ffb745-af54-433d-bef1-6c80eab8491f.md) · *ft*
+- [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](377332f2-eca9-4387-9003-46c8161b2231.md) · *ft*
+- [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](57d3d576-9ae3-49a7-bb7e-ca425a7fe8cd.md) · *ft*
+- [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](62c0cf92-a498-4cf1-a61b-d7fd698f419f.md) · *ft*
+- [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](6728c3fc-c73c-4468-991e-3eb185dfaf40.md) · *ft*
+- [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](699796d9-afdd-4994-aefe-d9ab550caa11.md) · *ft*
+- [Government split over implementing measures to deal with Omicron](2bdcc853-b2f5-4ce9-80c7-ffbd3c1d6ec0.md) · *ft*

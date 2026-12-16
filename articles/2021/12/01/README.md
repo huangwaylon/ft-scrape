@@ -1,0 +1,145 @@
+# 2021-12-01
+
+141 articles · [December 2021](../README.md)
+
+- [Letter: A magnetic polar reversal would be disastrous too](5ca4d49e-57b4-47d3-8db7-8c121271c479.md) · *ft*
+- [Letter: India can learn from the mistakes of its ID system](f4e50dd2-2748-4ebd-b2a5-c0c4fb57991c.md) · *ft*
+- [Letter: A stirring memory](3c61b37f-4a3a-402c-a491-d8cc464c457c.md) · *ft*
+- [Letter: Virus variant shares name with Trollope’s physician](616e81ba-93d8-477d-9ad1-352232591005.md) · *ft*
+- [Letter: Turkey risks becoming a dollarised economy](9d8b2b93-1177-412a-a4c1-f0038145325c.md) · *ft*
+- [FT Crossword: Number 16,957](e9dc221d-e4f5-42e2-9d06-bc3a96e13828.md) · *ft*
+- [Letter: Companies need to take a new approach to sustainability data](304f9a1f-cb31-4c83-81bd-d814aa211c26.md) · *martin-wolf*
+- [Pension providers must push guidance service, says watchdog](26b4b85e-84ea-4fcc-bec3-ece6cb502775.md) · *ft*
+- [Backlog of NHS elective care could worsen by 2025, warns watchdog](46b43be6-a966-4b52-aa93-98ef174561d5.md) · *ft*
+- [Pakistan’s economic pain poses political headache for Imran Khan](0e93cd61-2240-473d-a03a-e204d13e3ba5.md) · *ft*
+- [Witness accuses Ghislaine Maxwell of taking part in Epstein abuse](710be467-25bf-4e7f-89c6-be501a1a074a.md) · *ft*
+- [CNN suspends host Chris Cuomo over defence of his brother](dd2d3b83-5918-4938-8a65-c4922f883087.md) · *ft*
+- [US examines stricter testing rules for international travel](7c84338d-6ea1-440b-9507-d132fea044c4.md) · *ft*
+- [New mask rules for UK](8272702e-1722-4eb0-aed5-672069c091de.md) · *ft*
+- [Letter: Does ‘noblesse oblige’ have any role in British politics?](6775bc05-219a-49b1-b756-3c9abc66cf6a.md) · *ft*
+- [Letter: Sci-fi is not a good guide to AI’s military capability](df06de15-ed2e-466d-a5c5-e3b6ef9676a0.md) · *ft*
+- [Learning to take leadership roles in the arts](5a230dcf-c844-422e-9499-62bc832ff0e1.md) · *ft*
+- [KPMG threatened with ban on bidding for UK government contracts](692cf095-18e3-4cbf-8827-7903c743ea29.md) · *ft*
+- [Boris Johnson’s interventionist approach to industry defies UK election vow](05e80695-b49f-46e5-bb74-a09191723c00.md) · *ft*
+- [Big screen bets: novel platforms for investors in indie film](d4924a75-aec8-49fe-856a-f5e062ed71f8.md) · *ft*
+- [Sheikha Al Mayassa Al Thani, the woman behind Doha’s bid to become a cultural hub](60587fb2-d1de-4f2f-8aa3-b0991f98bf49.md) · *ft*
+- [Stock market fragility](dd9b0529-05ad-4a6d-9436-fc62c7a80c83.md) · *ft*
+- [Renewable energy pace must double to limit global warming, IEA says](317424af-a559-4598-a4df-5fe7c9fff947.md) · *markets*
+- [5G rollouts offer ‘internet of things’ a more sophisticated outlook](1a274206-59df-4d97-9228-c1cfd50c040f.md) · *technology*
+- [Rich countries must divert Covid jabs to developing world, says Covax executive](974b71d1-d196-46a5-85d5-d32d3aa7f106.md) · *ft*
+- [Supermarkets grapple with checkout-free stores](10523ec5-c470-4800-ba21-839487042210.md) · *technology*
+- [Stellan Skarsgard: ‘It’s an artist’s duty to be offensive’](141890ac-1163-4b2f-bd93-245dda288676.md) · *ft*
+- [Floating nuclear power plant fuels Russia’s Arctic ambitions](f5d25126-94fc-41fc-bc35-341df0560f4d.md) · *ft*
+- [Spain employers’ chief urges rethink on labour reforms pledged to EU](d965a662-1ae7-4676-9e29-5cbc9e43a800.md) · *ft*
+- [Economic woes, not China, are at the heart of Solomon Islands riots](8d8734d0-a9b5-46d8-96df-ac7f954529c2.md) · *ft*
+- [Morrisons ditches soya for insects in chicken feed to hatch carbon neutral eggs](ce180ed3-67c5-4e47-91e3-32049866cae1.md) · *markets*
+- [US junk bonds hit by sharpest sell-off in more than a year](12e80c41-6d00-43b6-bd52-31e062062f9b.md) · *markets*
+- [London is becoming the Jurassic Park of stock exchanges](847b0335-7835-4b4f-9dc6-39ba944baadc.md) · *markets* (equities)
+- [Postcard from Bavaria: a bleak midwinter for the ‘Christmas city’](5866d6a7-d4dc-43d8-9524-36f2a069d021.md) · *ft*
+- [Stock market fragility](5810c0fd-5325-4b58-93d6-4790d00956ad.md) · *ft*
+- [Emerging markets ‘leapfrog’ the west in digital payments race](a5c17035-8ba8-4fa0-bc06-690f5949b174.md) · *markets* (technology)
+- [How patience paid off in 2021](98b5ec38-90b8-4b97-8384-27da2404dea0.md) · *markets* (equities)
+- [National security concerns pile pressure on ‘splinternet’ cracks](e4b87d3d-d2f4-4ba2-9602-6fd330bac6f6.md) · *technology*
+- [Covid backlash: Europe’s populists eye opportunity in never-ending pandemic](7ef50a97-c12d-4905-b6da-75c3c7bb4f16.md) · *ft*
+- [Private equity digs miner’s balance sheet](60ba2335-3ad1-4323-a788-782b486857a9.md) · *markets*
+- [Will Covid vaccines have to be updated for Omicron?](2e272227-26b8-4dd7-9380-0c95bd8952ed.md) · *ft*
+- [FT-Omdia Digital Economies Index: spotting the next tech growth markets](d6ebd098-3f81-4638-afba-b1a1a572163c.md) · *markets* (technology)
+- [Digital demand sets cloud computing on course for next stage](5e0774a5-4a04-4b12-a8e0-09891bae7a09.md) · *technology*
+- [EU risks its own security by branding defence industry socially harmful](31933a53-c5ad-4633-826c-adc945f62207.md) · *markets*
+- [China-Singapore ETF connectivity plan is ‘making good progress’, regulator says](929a34a5-9fc9-446d-9eb7-3c4ca8885870.md) · *markets*
+- [Full-fibre broadband fuels investor appetite for fixed line](9b4d9c81-a8c8-4055-a4a5-7d8769898c7a.md) · *technology*
+- [The future of work](7202c5d4-fbc9-4ad7-93c2-cb05e6b582e9.md) · *ft*
+- [‘Transitory inflation’ is dead, long live transitory inflation](1b8a0778-3681-4f87-ae83-aa65c0ed13ee.md) · *unhedged* (markets)
+- [Episode 22](3ffb2f59-c374-473c-b820-f95c154b3a51.md) · *ft*
+- [Discovery of Omicron variant in US prompts late sell-off in stocks](e8e27b4e-805c-401b-bacd-75404120c479.md) · *markets* (equities)
+- [Afghanistan economic meltdown one of worst in history, UN says](465d3d35-af55-49c7-a9b8-0395550d9cdf.md) · *ft*
+- [Australia’s economy contracts but offers hope of rebound](019024da-85e7-42b2-b40d-f948888d1714.md) · *ft*
+- [India's huge motorbike market is going electric](8679a735-a333-48ac-b299-db321a56e506.md) · *technology*
+- [UK house prices hit a new high](e4a8e0a5-cfcb-4985-885f-8ace57233b26.md) · *ft*
+- [UK car dealer Pendragon lifts profit guidance](f2d9f026-0181-4c09-ad6f-475f1a839656.md) · *ft*
+- [UBS raids JPMorgan for new finance chief Sarah Youngwood](751d5770-e06d-474c-9062-3fbac4c38ecc.md) · *ft*
+- [Further reading](c11247ef-ba89-47ef-8091-694cd3116b8c.md) · *alphaville*
+- [US Supreme Court justices appear willing to put curbs on abortion rights](4a33fff8-6139-42d7-9711-bd6370f989d1.md) · *ft*
+- [Omicron threatens to intensify supply shortages and inflation, OECD warns](9e5dfa00-a051-485a-a8c2-fe6c3aeb11f5.md) · *ft*
+- [Turkey intervenes in currency markets in attempt to stem lira falls](b4d5f2e2-f190-4abf-933c-4cd91bbbea31.md) · *markets*
+- [SS&C Technologies enters bidding war for Blue Prism](7c421eb0-33b5-4eaf-852b-78a896d28c0b.md) · *technology*
+- [Snow patrol: 24 buys to gear up for ski season](3db697da-a430-4bdc-9281-120f4bf3967e.md) · *ft*
+- [The Falling Thread by Adam O’Riordan — pale passions](c3a2c44f-ee90-4a8b-93ee-ac93c6decc37.md) · *ft*
+- [How to choose an utterly covetable gift for the home](0f5571ad-c2bb-48e6-b0bc-2d515f556258.md) · *ft*
+- [Episode 23](f50bbd2d-fd24-42e3-a9c3-77c3d212a385.md) · *ft*
+- [Japan’s former PM warns China invading Taiwan would be an ‘emergency’ for Tokyo](f4140801-a688-4703-825d-236fab4818e1.md) · *ft*
+- [UK house prices ‘extremely buoyant’ in November despite inflation risks](4eca95b2-fc48-4bd6-9ad4-13b147e28082.md) · *ft*
+- [Improving vaccine supply to the world’s poorest](8cdad1e4-8d87-4cf4-8116-5094e543484d.md) · *ft*
+- [Drax accelerates push to biomass](dd18ace4-5dad-46da-a339-1f9eec25b407.md) · *ft*
+- [Absolutely everything you need for Christmas 2021](3d6c80dd-dbc3-4e0e-939f-b917aa401dfc.md) · *ft*
+- [Mandy Patinkin: ‘There’s not going to be another Stephen Sondheim’](be668f43-fbec-4be5-982a-3fec7cbb5ed4.md) · *ft*
+- [Weighing up the ESG data rush](92b1f3df-1111-45ea-a788-76862bbbb504.md) · *markets* (gillian-tett)
+- [Corporate Italy must enter the 21st century](b403bdbd-fbfd-4a25-a2cd-603f84fb2547.md) · *ft*
+- [ExxonMobil declares new goals for carbon emissions per barrel](a135d3a4-1060-406a-a648-29fad6f66526.md) · *markets*
+- [Russia clamps down on historical memory and justice](00d81dc5-e3be-43dc-8de6-61e539b75e9b.md) · *ft*
+- [Lex Midweek Letter: Sweetgreen and the US tech stocks that aren’t](daa00dcb-695b-419a-8610-4c30c2744b62.md) · *markets* (lex, technology)
+- [The Hand of God — madcap Neapolitan farce turns to tragedy](a570d586-3e49-4f01-9faa-5afe542faa5d.md) · *ft*
+- [China big data/AI: $470bn expansion will offer safe bets for investors](2bae5c88-8f31-42b2-9e04-0f56958ab917.md) · *markets* (equities, lex, technology)
+- [How to game the internet: Tesla edition](d4233caa-883f-4890-ab8e-b568cd786e68.md) · *alphaville*
+- [Seedrs bought by US group after merger of UK rivals was blocked](d8949f4b-e8c9-4548-9244-123496127611.md) · *ft*
+- [Episode 24](a2915fa5-4f17-4631-ac6b-d03bc63b517b.md) · *ft*
+- [Blue Prism: US buyers vie for another cheap UK stock](ce3c0f77-62a8-4466-af3d-769976f83f93.md) · *markets* (equities, lex, technology)
+- [Crypto.com forges deal to buy two of IG Group’s US trading assets](f9309964-7640-40ec-afa2-4c493131246f.md) · *markets*
+- [Boris Johnson cannot just wish away European tensions](b0db89a2-edf1-47ef-b853-b315ab183756.md) · *ft*
+- [Rules of war need rewriting for the age of AI weapons](d8371144-364b-496d-943c-16f7e0982b6e.md) · *ft-view* (technology)
+- [Tiger Global-backed nuclear fusion group secures $1.8bn in funding](40d291c2-0de6-4140-8b44-6d1a6bb26def.md) · *ft*
+- [Barry Diller’s media empire settles legal fight with Tinder founders](fe30c7bb-494a-41a6-9ad8-a04d17d05c59.md) · *technology*
+- [Akram Khan’s Xenos — harrowing, explosive, rigorous dance](b4121857-3125-4a03-bcff-321b1eabd2dc.md) · *ft*
+- [Lecturers at 58 UK universities strike over pensions and pay](1caeea0f-c145-4bf0-89b9-bd28e6afc2ef.md) · *ft*
+- [Chief executive pay: SEC hits eject button on spring-loaded bosses](7d5c4adb-8816-4660-a02b-f97074372f64.md) · *markets* (lex)
+- [Style: six of the best women’s shirts](93039705-d366-4da6-a479-7992d041c22e.md) · *ft*
+- [Louis Vuitton show: a tribute to the many layers of Virgil Abloh](366f8785-92e3-462a-a040-d450797cff59.md) · *ft*
+- [Boris Johnson does not deny party held in Downing Street last Christmas](9f5aec20-ed26-46f4-8d8a-ca44d00a155e.md) · *ft*
+- [Why there’s a risk of ‘stranded assets’ in UK property](d57f167b-7a48-42ab-a2b1-19a64f5f0598.md) · *ft*
+- [Nuclear negotiators in Vienna face struggle to resurrect Iran deal](460e82f6-5840-4529-9636-718fb62d2a7e.md) · *ft*
+- [UK social care plan criticised for not addressing staffing crisis](655cef78-2422-4c95-b709-0406519572ca.md) · *ft*
+- [Uncertainty about Omicron does not excuse inaction](4e2c1737-2586-4ecf-b3a6-923e827792ad.md) · *ft*
+- [KPMG expects auditors back in UK offices four days a week in the future](ab8d98a5-e22b-49c2-9bf1-4e4e59fa9ac2.md) · *ft*
+- [Transitioning away from ‘transitory’ inflation](2414eb35-f48c-41ed-aeb9-e163561b7ed0.md) · *ft-view*
+- [Match/Tinder: the $441m cost of avoiding a messier break-up](19cf683d-9548-41c6-87a5-fb3eadf7297f.md) · *lex* (technology)
+- [OECD warns Omicron could ‘delay return to normality’](149baf7f-f587-4986-940c-7556db6d9512.md) · *ft*
+- [Dan Loeb fends off rival activists at London-listed Third Point fund](2f07a440-2af3-43a5-bb59-c0e470810270.md) · *markets*
+- [Von der Leyen calls for EU ‘discussion’ on mandatory vaccination](3e96d309-0283-4a33-9fc0-2bc5de22cb5f.md) · *ft*
+- [Cultural ties between Spain and Mexico hold fast in a political storm](9249157b-ee3c-48b9-85ae-d2d098090719.md) · *ft*
+- [30,000 UK households remain without power after Storm Arwen](dbdbf711-2751-4ad7-a1c6-cb73b6223f76.md) · *ft*
+- [Epstein accuser testifies she was introduced to Donald Trump](66e62edc-6125-4f59-8a04-ca975aeb3507.md) · *ft*
+- [Omicron variant detected in the US for first time](d4ed8acc-49ba-4036-b299-36763f6707ee.md) · *ft*
+- [Fujifilm to double size of Teesside plant that makes Covid vaccine](d4b5a9e4-3af3-4132-8b84-6c02fab6fa5b.md) · *ft*
+- [Illicit Northern Irish pub is toast of the Turner Prize](249ecae1-4359-49c6-86ab-1a5d5aabb51a.md) · *ft*
+- [Jeffrey Epstein was among those Leon Black told of ‘extortion’ threats](0c625b5d-734b-4934-8943-d02f9f2fb2e8.md) · *ft*
+- [Brexit fears hold back US-UK trade deal](608e5634-9894-449d-9a09-4f903f0e7169.md) · *ft*
+- [Bracken Bower prize 2021: the winners](f7bce732-8a6a-4b19-8cc0-489b76220da9.md) · *ft*
+- [WTA suspends tennis tournaments in China over Peng Shuai case](c827fb41-e5fe-49cf-a31c-aa99b4a56d2e.md) · *ft*
+- [UK purchases additional 114m coronavirus vaccine doses](b809c6e5-baa5-43d2-b666-6067d90ad3ed.md) · *ft*
+- [Sobering analysis of cyber weapons arms race wins FT/McKinsey book prize](35f93c24-2f40-45c8-b22b-da7f8df8d977.md) · *technology*
+- [Turkey’s finance minister resigns amid plunge in lira](3afaf07c-0e91-4882-bd1c-6f0fd2c60fde.md) · *markets*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](0ea61c17-006f-497f-97e9-7382c7557642.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](1a08e135-9965-43d3-9671-d616bf9f1bac.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](1daf124c-b2ba-4811-8673-2fdbe31036e8.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](1f73415b-d2c2-4bf8-bdd1-880b27d22c1f.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](2658ce25-defe-4f89-860f-c2cce88ceb5d.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](269b40d3-9039-4a85-bad1-4ea073f307c3.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](3b2691eb-68a4-450f-9d09-ef7c0dd0c3a6.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](48f8720b-aa35-4f3d-9c48-a558da674e22.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](4a9f197c-c504-48c3-b072-37db4baa67db.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](7a90d20b-1a42-46a5-b87c-2e819c2e6af3.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](7b4af8c5-7aff-4a9a-bc99-1b363aefc77b.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](911d6be2-954d-4c8a-a6a7-8fb5930d1550.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](915b67c6-b945-4c41-91ca-dc12bb18eb3f.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](93ac9fac-975a-4519-9371-8b4129706c5c.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](a2763fc9-7630-45ab-bc15-1a928f621b05.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](acb5f831-e374-4d25-8e24-63f81c2d43c7.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](b1f4c0cd-61d3-4a46-a913-ab3f0748fba6.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](b2de4f68-fd1b-4194-80cd-8abaa5a98feb.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](c3101f4a-4b0a-4d28-85e8-f32f1cc994a9.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](ce50bb01-c8a3-4964-a1ab-9cf40911513c.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](d0c57ebd-eaa2-4ef5-98dd-74da7575cb68.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](e5ee7d0d-f663-4632-a02a-0a7c99b45b82.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](e9ed43bc-0386-4369-99ac-ab4c8187b9ad.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](f5a4e45e-8ecf-4db9-96d6-33d77d021081.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](f5eb926f-bbd3-4dbe-9bb8-a97d9c47430f.md) · *ft*

@@ -1,0 +1,53 @@
+# 2021-12-19
+
+49 articles · [December 2021](../README.md)
+
+- [Pakistan seeks to calm protesters at Chinese Belt and Road port project](0bd3988d-96d6-47a2-8006-1810cd90c151.md) · *ft*
+- [If you thought hybrid working was hard, wait until 2022](006e0751-21ee-4ab0-8bd2-0b954c7132df.md) · *ft*
+- [Ukraine president fights oligarch on home front as Russia threat looms](8e5e09fc-e49b-49bb-8635-93752d207cfe.md) · *ft*
+- [Italy’s wind turbine refuseniks given blunt message](bbb79e85-0009-4459-a3fc-7d4795846594.md) · *ft*
+- [HubSpot’s Yamini Rangan on the challenges of sudden power](ad61f2cd-2f8b-42c4-a40b-7e951898ad2c.md) · *technology*
+- [The big market questions for 2022](58a0dbf0-aaf3-4ec0-8e56-5d47f9a1b42b.md) · *markets* (equities)
+- [Benoît Cœuré says regulators likely to agree crypto framework in 2022](7c6b2573-7a8e-48c3-8fd9-2f5d5d524772.md) · *markets*
+- [UN prosecutor blames South Africa for delays in finding Rwandan killers](b7ee377a-489b-4de5-b281-29b3e627b508.md) · *ft*
+- [Omicron puts spotlight on UK’s use of lateral flow tests to stem Covid spread](cbd0fb0a-8c41-4b9b-aa4c-0afa10619383.md) · *ft*
+- [Taiwan voters back government on US pork referendum](cee59ee9-f549-47fb-baf3-d2c3942f99b0.md) · *ft*
+- [Five exceptional hotels for glamorous escapes](b321cca8-df7e-4ab3-a0e9-9dc919799d3b.md) · *ft*
+- [Covid boosters in rich countries outnumber all jabs among poor nations](5144cd19-2c67-46d0-a37d-a869006bfbdb.md) · *ft*
+- [Sleaze will be hard to clean up while the data remains so opaque](8fbd120f-9377-4a7c-8c6f-c0b0a620b2f4.md) · *ft*
+- [Supply constraints mean airlines face wait for new aircraft to arrive](88fa6193-2d78-459c-ac47-390f8b060823.md) · *ft*
+- [Cash flush US corporate pension plans pour billions into safety of bonds](cdf4a382-c2e2-44e1-94f3-63934abe47e1.md) · *markets*
+- [Chile heads to the polls under the shadow of unrest](93a5c8e0-3295-4af6-b545-4295868e1d09.md) · *ft*
+- [Sajid Javid fails to rule out fresh Omicron curbs in England before Christmas](91a90c19-fef5-4c1b-9fa3-0e87a79c695e.md) · *ft*
+- [The lessons for the US from China’s ‘common prosperity’ push](0910e0b8-98e1-4d21-b7b8-61c0f7003ddd.md) · *ft*
+- [Profits rebound at boutique advisory firm Robey Warshaw](d36fc2b9-0217-4d9f-a1d7-0dd21c880b45.md) · *ft*
+- [Brussels urges reset in EU-UK relations to tackle key issues](a5cf97bb-034a-4528-a8a8-eb29233a5fe8.md) · *ft*
+- [Assess Asian trade bloc candidates on their merits](a88026ea-75e3-4895-97b9-5ac6185f4514.md) · *ft-view*
+- [Joe Manchin says he will vote against Biden spending bill](a979165a-fd1c-4b85-8604-28085e2c0c9b.md) · *ft*
+- [Europe has rediscovered the social market economy](c6760232-80cc-4a25-a1a1-7315f620b63c.md) · *ft*
+- [Truss replaces Frost in overseeing UK’s Brexit talks with EU](cabc14ca-a464-4c8c-87b3-e4104fff54d8.md) · *ft*
+- [Electric vehicles — the political cop-out](ae89dcc9-6249-4cf5-9e65-9690bbb514b0.md) · *ft*
+- [UK businesses ‘not persuaded’ by new safety and quality mark](e6ea46bf-a785-40f5-968d-3b29be88f152.md) · *ft*
+- [Channel 4 falls victim to intensifying culture wars](c0840ae6-121c-46f9-9777-0eb41fe9af33.md) · *ft-view*
+- [A cosmic theme before Christmas](80d80dd3-ce3b-42fb-9ed2-33ffa724e804.md) · *ft*
+- [European countries impose restrictions to slow Omicron’s spread](3316b665-9bfa-4e7e-ae68-c46601950cef.md) · *ft*
+- [Ex-Tesco boss Lewis to chair GSK’s new consumer health division](b86c4b0a-3e05-4303-80ff-880778ceb15d.md) · *ft*
+- [FirstFT: Manchin demolishes Biden’s Build Back Better bill](c2f8f4e1-bd0c-4e52-9d05-40f03dc0ff45.md) · *ft*
+- [Chipmakers’ nightmare: will shortages give way to a supply glut?](9f6dcb43-fe9f-4880-a6b4-f6df5ece979e.md) · *technology*
+- [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](07b92f33-d0df-4e07-9048-716a32b6e3f3.md) · *ft*
+- [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](1d79ca74-fd06-457b-b505-6013b61db50e.md) · *ft*
+- [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](466f1fe0-7584-4ec6-bf3b-de999bfe43b2.md) · *ft*
+- [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](509936f9-f2cb-4a1c-8f35-602be6660984.md) · *ft*
+- [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](53cc1934-1d21-42a4-895e-3fc63457ad91.md) · *ft*
+- [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](60522e58-03a6-42ac-91af-5d6c9217ec78.md) · *ft*
+- [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](83d1be43-75d5-44d8-bd33-dfa096e544aa.md) · *ft*
+- [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](8477ab33-ac81-4b8e-810d-f12d444db94e.md) · *ft*
+- [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](927098f7-957a-49e9-9050-fc8afb473277.md) · *ft*
+- [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](c60cbc65-6679-45a7-bded-aa47d9738386.md) · *ft*
+- [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](c7a766b8-0d89-44f9-bc67-ce5e7e133614.md) · *ft*
+- [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](ccc51581-641b-4dd8-8f32-dca575d2b98d.md) · *ft*
+- [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](d28bfefc-30c0-4d3f-bcbd-a1e86ee0cc88.md) · *ft*
+- [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](e000161e-a24d-4aae-8d02-5a1a1815fa7e.md) · *ft*
+- [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](f374ad5e-6bd5-406e-b98d-6fcfc84bc94b.md) · *ft*
+- [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](f3e867d4-1a6c-4a26-bb42-6c262513e9b5.md) · *ft*
+- [Chile election won by former student protest leader Gabriel Boric](fa9ba840-5d66-45e6-bf7a-2b8b4f6d9386.md) · *ft*
