@@ -1,16 +1,16 @@
 # July 2022
 
-3738 articles · [2022](../README.md) · [manifest.jsonl](manifest.jsonl)
+3762 articles · [2022](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
 | [2022-07-31](31/) | 71 |
 | [2022-07-30](30/) | 32 |
 | [2022-07-29](29/) | 114 |
-| [2022-07-28](28/) | 159 |
-| [2022-07-27](27/) | 160 |
-| [2022-07-26](26/) | 140 |
-| [2022-07-25](25/) | 142 |
+| [2022-07-28](28/) | 168 |
+| [2022-07-27](27/) | 164 |
+| [2022-07-26](26/) | 148 |
+| [2022-07-25](25/) | 145 |
 | [2022-07-24](24/) | 73 |
 | [2022-07-23](23/) | 26 |
 | [2022-07-22](22/) | 131 |
@@ -36,6 +36,6 @@
 | [2022-07-02](02/) | 29 |
 | [2022-07-01](01/) | 155 |
 
-**By section** (an article can be in several): (none) 2845 · markets 510 · technology 222 · lex 112 · equities 73 · alphaville 72 · martin-wolf 34 · ft-view 26 · gillian-tett 26 · unhedged 19
+**By section** (an article can be in several): (none) 2860 · markets 515 · technology 226 · lex 114 · equities 74 · alphaville 72 · martin-wolf 34 · ft-view 26 · gillian-tett 26 · unhedged 19
 
-**By source**: sweep 3738
+**By source**: sweep 3762

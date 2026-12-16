@@ -1,35 +1,86 @@
 # 2022-09-30
 
-31 articles · [September 2022](../README.md)
+82 articles · [September 2022](../README.md)
 
 - [Liz Truss doubles down on chaotic mini-Budget](a4d6a4f5-1f71-4037-8d1e-80c8bad6fa90.md) · *ft*
 - [Texts show roll-call of tech figures tried to help Elon Musk in Twitter deal](83e72ea4-b288-48b7-b67c-802b9f77cc21.md) · *technology*
+- [Letter: Recalling the Wilson blueprint for growth](1aec5d5d-cb7f-4dc6-86ed-536ae3bcd64c.md) · *ft*
+- [China loosens FX restrictions in response to Fed rate rise](5177e8cb-2035-40a9-ac52-215047a257df.md) · *markets*
+- [The bond vigilantes vs Liz Truss](ab6bfdfd-7cff-464f-8792-64d39b11bbce.md) · *alphaville* (markets)
+- [Strong dollar hits airlines as costs surge](b1c81565-bb92-4a37-850d-7bebcbd2e3d8.md) · *markets*
 - [Sterling almost erases losses from Kwasi Kwarteng’s mini-Budget](466b3c8a-bf5a-4f3d-b1e1-2cde9c6f9600.md) · *markets*
 - [Want a piece of Paris’s longest-running party?](c911f17e-f7e3-41be-bf47-36673e6fe859.md) · *ft*
+- [Letter: Look! The BoE as the mythical Pushmi-Pullyu](25019cbb-8d14-4e11-a94f-d803137ede16.md) · *ft*
+- [Designer Hella Jongerius turns ancient weaving into a 21st-century art form](07b57d45-0f2d-4156-b6f3-6426dd4f9649.md) · *ft*
 - [From hairy furniture to silk lamps, sustainable design reigns at PAD London](565fd45f-f1f9-40ff-b08e-88e1bc676ef9.md) · *ft*
+- [Rich People’s Problems: Should I keep my Aga cooker switched off?](dda32825-8f7d-475b-80d0-4ee91b8454b8.md) · *ft*
+- [Fund managers pull nearly 130 single-stock ETF applications](26682b0d-e117-4add-b4b7-eebcaa79b912.md) · *markets* (equities)
+- [London Film Festival preview — discord and divisions laid bare](8b666e04-4ba9-443c-b7ba-b8e72ee3c095.md) · *ft*
+- [For a fascist revival look to Moscow, not Rome](a9a7ca1d-ad96-4d1b-9c4f-8302e8486d07.md) · *ft*
+- [Liz Truss’s growth delusion](08a7134c-7a40-4bfd-b85d-a8f52208143c.md) · *ft*
+- [Capricorn/NewMed: latest offer will appeal to unhappy shareholders](96d4e2c5-3ba9-4762-81d3-c865bc43df16.md) · *markets* (lex)
 - [Krystian Zimerman: Piano Works review — first-rate tribute to Karol Szymanowski](82960c2f-a584-474a-b6e0-d6dbebdbd0ca.md) · *ft*
+- [Letter: Remember the UK was accused of fiscal timidity in 2008](88761410-35f0-4112-9599-36a01c4899f0.md) · *ft*
 - [Gallery Fumi pushes its designers to expand their horizons](2b6b4a98-8224-445f-8133-5f98f8461f1d.md) · *ft*
 - [The Tories have become unmoored from the British people](d5f1d564-8c08-4711-b11d-9c6c7759f2b8.md) · *ft*
+- [Lula takes dominant lead as Brazil election enters final stretch](c307c10a-03b2-4c92-bc7e-4d98a8b5a593.md) · *ft*
+- [Vieux Farka Touré and Khruangbin confront a musical legacy in Ali —album review](24a0266d-d3e4-4a88-9158-6be53f357d3a.md) · *ft*
 - [Fiscal fisticuffs: the week the IMF attacked Britain’s tax cuts](7ebc437d-a377-40dd-9ad1-c20be0950305.md) · *ft*
+- [‘Scary’ market turmoil makes investors wary of UK private equity](e03f97a2-0760-45ea-812d-00f383bc781d.md) · *markets*
+- [The art and science of picking winning teams](3a95c49d-5fc9-4d63-b16b-c8cf0d30b7b8.md) · *ft*
+- [UK government bond tumult ripples into US and European markets](a1023b9c-bc29-48e9-b571-2fc750a5681e.md) · *markets* (equities)
+- [Another corporate spying scandal in Germany](d1547510-925d-4652-b1ea-10fa77de8bbe.md) · *ft*
+- [EU ploughs ahead on sanctions as Putin annexes Ukrainian regions](d520901d-3a6f-42db-8fb5-585f9bb0476a.md) · *ft*
+- [Five lessons from Britain’s bad week](8b34f3fc-ec08-4d6f-864b-a482217a841a.md) · *unhedged* (markets)
 - [Further reading](86896c56-13e8-4f93-a800-17cae3b781b9.md) · *alphaville*
+- [Chinese carmaker Geely takes 8% stake in Aston Martin](06ca5209-d9a2-4edc-b0cc-edd21850632e.md) · *ft*
 - [Flock Hill, the chicest sheep station in the world](2fbfe27c-ee43-46d5-a74d-a118c7eacba8.md) · *ft*
 - [Artist Tschabalala Self: ‘I tend to be a bit nosy’](2cdecb28-d7cc-4820-8667-91610f210ab8.md) · *ft*
 - [Conservatives were already out of options on spending cuts](fd4e987d-b756-4f11-bc85-7bacfa460c1a.md) · *ft*
 - [Bomb blast at Kabul academy exposes growing danger for minorities](549aeccd-de56-47ae-a7ec-6f958c38fc0f.md) · *ft*
+- [UK remains only G7 economy to languish below pre-pandemic levels](4edae69b-c82d-49fb-ae5a-03d14ca8caa6.md) · *ft*
 - [US stocks record longest run of quarterly declines since 2008 crisis](fb111f0b-95ad-4e48-a907-5aa6ad55ad43.md) · *markets* (equities)
 - [Fashion’s gothic romance](1554f735-f75e-49f1-b272-534e9fbcb87f.md) · *ft*
+- [Ralph Pucci brings his sleek luxury furnishings to London](94ebcffb-a1f0-4763-9397-bed53b77d8fa.md) · *ft*
+- [The gardening courses where knowledge germinates](546ae45a-b73c-4115-84f5-989b16ee660d.md) · *ft*
 - [Home sales in Florence continue to flourish](df91577f-d29b-414c-80d8-cf257d93dfb7.md) · *ft*
 - [Treacle Walker by Alan Garner — steps out of time](885ebf78-f934-4a30-ab19-439beb78bf04.md) · *ft*
 - [The next phase of Putin’s invasion](c4901ae9-8725-4990-8610-7d708767fdef.md) · *markets* (equities)
+- [He likes understated, she likes overstuffed: is there a compromise sofa?](e1b33634-f05d-476a-a9da-b8eff8a50a08.md) · *ft*
+- [The Old Man, Disney Plus review — Jeff Bridges and John Lithgow are stellar leads in new thriller](9f3bee36-c676-491e-920a-d31a87b7462b.md) · *ft*
 - [FT Weekend Quiz: the Ten Commandments, MIT and Siam](c8455ff9-e53a-451e-87e5-75cc9621f0a7.md) · *ft*
+- [US citizen killed in Iranian attack in northern Iraq](4907861b-ac98-4836-98eb-d18fa19dae91.md) · *ft*
 - [Katherine Rundell: ‘Larger than the world’s chaos are its miracles’](7bd12f71-24b3-482d-9add-240c966875a8.md) · *ft*
+- [McKinsey charged over role in South Africa’s ‘state capture’ scandal](63385e68-e1ce-4c10-9a62-cb1be1ca30e5.md) · *ft*
+- [Social media content ‘likely’ to have contributed to Molly Russell’s death](3f9e7abc-9fbd-4339-ab11-dac16aac91e3.md) · *technology*
+- [Outlier Britain needs a credible economic plan in a hurry](5f4386ea-b384-46d9-9767-14a2da77d1e5.md) · *markets*
+- [UK pension funds sell assets and tap employers in rush for cash](9d2005ba-8f5a-4e60-a980-92dd7c64689a.md) · *markets*
 - [China stocks: valuations hit record lows](18c1823d-2ae5-4de7-b6b6-44b0d1c1adef.md) · *markets* (equities, lex)
 - [Lael Brainard signals Fed concern over emerging market vulnerabilities](cb3816bb-bb62-4828-a575-aab3c54bed87.md) · *ft*
 - [German €200bn energy support plan sparks ‘animosity’ within EU](f52b06b9-3932-44ca-b831-777cf68c3dc8.md) · *markets*
+- [Burkina Faso hit by second coup in eight months](dfc0bf1b-3902-4299-900d-60612af0e568.md) · *ft*
+- [Kwasi Kwarteng’s market meltdown](0cd430d1-673f-4bed-ae06-c9dcfbd0a0c2.md) · *ft*
+- [SocGen names investment bank head Slawomir Krupa as chief executive](79cf7d38-ed31-4bb1-b86e-5e46a72f73f7.md) · *ft*
+- [The City of London punishes the political rogue traders](5240dc76-4e3d-40e2-a165-3dec02529cbd.md) · *markets*
+- [The Lex Newsletter: LDIs, damned LDIs and statistics](ab92629c-33aa-4385-b2cd-2dd01b6d14e3.md) · *markets* (lex)
 - [Funereal wreaths and other royal reinventions](947389d4-f128-46b3-9817-6122f85a420f.md) · *ft*
+- [Sweetgreen: limp office return spells trouble for fancy salads](1d5d9ec1-e01e-4eb7-b805-d6d2f2e44df0.md) · *lex*
+- [Liquidity rules everything around me](d7893e86-3228-4498-b41c-3a6050215950.md) · *alphaville*
+- [European banks: recession risks flash red](10e33a33-ebd6-4188-9bcf-139bf4fcee02.md) · *lex*
 - [UK economic turmoil: seven days of chaos](b635215d-981e-4bf8-b656-fe46b59bf458.md) · *ft*
 - [UK and EU agree to meet to try to resolve Northern Ireland dispute](d8131bd7-fdeb-450a-b219-e03c4ba38318.md) · *ft*
+- [Seven days that shook the UK](1ace8d42-f3ee-4fdd-a103-5cd4234e8c42.md) · *markets* (equities)
+- [UK watchdogs hold crisis talks to avert gilts cliff-edge](52a6d03c-6d68-4bb1-8b24-004c3885e7f1.md) · *markets*
 - [Letter: And we thought BoE was a seller of bonds, not a buyer](704a9595-94e3-48cc-ada8-3eb19772e2ce.md) · *ft*
 - [Letter: Three lorry loads of scrap, and you’ll get the picture](b7760f59-957f-427b-a4e8-dfb2e04e86e7.md) · *ft*
+- [Letter: A provocative argument on cancer and the economy](7e97590d-a55e-4f53-b07a-fab866f2f1cb.md) · *ft*
+- [Letter: North Korean exile can see the freedoms we enjoy](fa0d1cf2-3b21-400d-8a80-2dbe09db0577.md) · *ft*
+- [Letter: Truss has little grasp of UK’s structural problems](9d358603-3633-4eec-8912-de55fe07d930.md) · *ft*
+- [Letter: Philosopher or cucumber, one Socrates will suffice](68605c50-b4e6-444b-9f96-fdc2ccb61ec7.md) · *ft*
+- [Letter: Focus on tax cut overlooks how the mini-Budget hit the rich too](c49b05ef-7598-4d1b-b384-945a8c995621.md) · *ft*
+- [Pharoah Sanders, jazz musician, 1940-2022](dbc8194f-9034-4f51-b7c1-8b8960545bca.md) · *ft*
 - [German football reopens its door to private equity](1a31cd50-1abe-4e3b-b5b7-a576d0639edc.md) · *markets*
 - [UK home buyers count the cost of Kwarteng’s mini-Budget](5d76bf6a-380f-4938-92c1-7a06c891543d.md) · *ft*
+- [Labour woos Tory rebels in push to speed up publication of OBR forecasts](2c48aac5-f65e-4bea-beb9-293c69e5d280.md) · *markets*
+- [FT Crossword: Number 17,214](5e528c81-f889-4ec5-9b21-5113fa547209.md) · *ft*
+- [S&P puts UK credit rating on notice with ‘negative outlook’](ac967983-2f4f-4b0b-8714-4b7d356b2530.md) · *ft*

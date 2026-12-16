@@ -1,6 +1,6 @@
 # 2022-09-13
 
-94 articles · [September 2022](../README.md)
+110 articles · [September 2022](../README.md)
 
 - [Queen dies aged 96](cfc23ab6-5096-4c82-81bd-bc41c1d2c35d.md) · *ft*
 - [UK won’t frack its way to energy security](1e868418-8d29-48bc-8939-a16c23274874.md) · *ft*
@@ -8,6 +8,7 @@
 - [Is this wellness’s golden gun?](984edf40-793b-48db-844c-345249052ed2.md) · *ft*
 - [Is a post-dollar world coming?](c7d51f56-3697-4b1f-b8e4-efe32b168ef7.md) · *ft*
 - [A sceptic’s guide to crypto: the crypto Wild West](53ae14ad-8a38-4604-96e8-6066e4c192d5.md) · *technology*
+- [How Wall Street stormed the music business](e879f856-3ec3-4bd7-b564-ada5b590e3ef.md) · *ft*
 - [Investors may face painful adjustment to era of ‘spend but don’t tax’](1ccc4df3-23d0-4fce-b4b6-685e680bb41c.md) · *markets*
 - [Can Disney and Dan Loeb live happily ever after?](aa1ca69e-b340-4f7a-84bc-e53cb34ab572.md) · *ft*
 - [Mitch McConnell-linked super Pac takes control of Republican ad spending](5431bcbb-2728-42a0-8282-9e5f0a491180.md) · *ft*
@@ -32,6 +33,7 @@
 - [UBS plans to raise dividend and increase share buyback](808d6807-a63a-4d51-8a87-2df8188515b9.md) · *markets* (equities)
 - [Further reading](3b8e778d-5435-4f11-b4bb-ce04fc34be0c.md) · *alphaville*
 - [It’s what she would have wanted](c4156449-01e3-4394-ba9c-c23e897a7c97.md) · *alphaville*
+- [Wall St suffers worst sell-off since June 2020 after inflation data](96bb6e37-9116-47d9-98f3-5cee3e9c7c09.md) · *markets* (equities)
 - [US’s Taiwan security bill spurs debate on level of support for Taipei](a48ee082-a617-472f-bff2-83f8c6fb2dd9.md) · *ft*
 - [Truss Whitehall shake-up is an accident waiting to happen](1d33059f-95a0-4bd0-a827-b454a509036b.md) · *ft*
 - [Chess: Firouzja wins in St Louis while Niemann ‘cheating’ saga rumbles on](9a8b96aa-c9a2-4556-81ad-f8a2dbe3f9ad.md) · *ft*
@@ -44,7 +46,9 @@
 - [There’s divinity and devilry when video games tackle religion](274d808b-bad0-45f8-8fc6-6dcfd184401b.md) · *ft*
 - [UN presses Kyiv and Moscow to agree fertiliser deal in Black Sea](7df23ebd-7b24-4f8f-ab0e-2f554cecb901.md) · *ft*
 - [Ukraine steps up offensive with push east into Donbas](a062b40b-1ed9-4d28-80cf-e5a1c34173e6.md) · *ft*
+- [California: electricity crisis means profits for utilities](c47b647b-8397-4c1b-bd21-df1b0897e865.md) · *lex*
 - [Opec says oil sell-off driven by ‘erroneous signals’ in markets](8e1f1bd3-9f3e-457b-a144-c138f0f2d36e.md) · *markets*
+- [Jean-Luc Godard, film-maker, 1930-2022](7492741f-6f5b-4153-b796-0412cfa99b2d.md) · *ft*
 - [Higher rents and utility bills pushing people into smaller homes, says Zoopla](2c7efd46-8a56-4ad3-90a4-74717dae8d19.md) · *ft*
 - [UBS: reversal on Wealthfront raises questions about chief](6a0d2cb9-6bc0-4e9d-b2aa-d6c77a29e14e.md) · *lex*
 - [AI tries its hand at economics](4d59a986-294f-4ef2-9b4a-33a52bec87af.md) · *technology*
@@ -64,8 +68,11 @@
 - [Kwarteng will struggle to hit 2.5% growth target, warn experts](9ed0b23b-60a2-4f47-9cca-614c922c7a2d.md) · *ft*
 - [Chelsea owners look to buy more clubs to develop flow of football stars](646ca070-c7ee-44b1-b32a-292691337abc.md) · *ft*
 - [Howard Schultz vows Starbucks rebound after coffee chain ‘lost its way’](0d4b5e7c-dd91-4b74-a110-0f359bcbf942.md) · *ft*
+- [FirstFT: US businesses warn of ‘economic disaster’ over rail strike threat](762e25df-47c4-4cf8-a999-9cdb2efde94c.md) · *equities* (martin-wolf)
 - [A sceptic’s guide to ‘quiet quitting’](16cf69c3-3463-461d-b08e-55b76b049bee.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](0babf078-bbba-4a9a-9948-d787732a6100.md) · *ft*
+- [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](0dd81c52-7cb4-4392-a1c4-2a0bdba189d2.md) · *ft*
+- [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](0df606c4-c307-4d5c-8a5e-a41399979eaa.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](1ba325be-f279-4af1-9f32-2fe1bc1f5d15.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](23e12de4-da0e-4aac-bd5b-b3581492a28f.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](26bc5fa0-5f88-4af9-9105-7c49e1bc746e.md) · *ft*
@@ -73,19 +80,28 @@
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](3257a4f4-576e-4f55-9e66-ca35cb806fe0.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](33bcc948-6d77-40c6-a0ec-3b328fb15514.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](4c0cd3b2-5c82-4ccf-bc53-e35931f1ce44.md) · *ft*
+- [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](5935086d-3a65-410b-a6f5-c59693f1ec5a.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](6fb53028-3906-4acf-bfc2-13a2e26679e8.md) · *ft*
+- [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](7409aca5-a04b-4d0b-9867-5ab1f4352ec5.md) · *ft*
+- [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](7ea32e40-5548-4754-9e4a-56c5440ba904.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](7fdea80f-b79b-4bdb-86c2-0fa9171cfb15.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](855776c5-4918-4240-a0a1-76724e0cbaba.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](8c97d23f-6881-4edb-baa4-6a6612738551.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](8ef3d7da-d173-4361-afb2-bb3cd70c6ab0.md) · *ft*
+- [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](98909821-e3db-460b-97ab-c50ecdc61651.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](a81f82c4-dd3f-407d-b642-30c6c1bb9a2f.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](a9f15bc5-7ed9-4450-804b-75183b88f256.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](b0ac5648-595d-44a0-8eb5-84fb15f2d4a6.md) · *ft*
+- [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](b52601e2-6c74-4e84-939b-49a2815c2560.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](c88b6ebe-47b0-4f66-8326-1335930332b6.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](caf30923-1cc6-4114-8f85-2e700fe01a5b.md) · *ft*
+- [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](d1efc554-0543-46ff-9300-138f97d93026.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](d28cf663-ce86-4d14-be8e-7595d052433a.md) · *ft*
+- [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](d493022d-23d0-40c8-acee-e0f9a94f5256.md) · *ft*
+- [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](d55b1d39-511d-48ae-ae48-fe3b64546865.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](d67985ec-5572-4253-8f2f-708034247d01.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](d9f4744e-1c84-4a1a-8c40-feabb7161d58.md) · *ft*
+- [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](e0cd6442-e703-4762-864c-61e14f7309b0.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](e40cf5b0-da6d-4d34-9fc0-38052ade75b7.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](f90ca606-36aa-454f-bcc3-a43c6a1df639.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](fc84030b-baed-4c14-94e1-8ba3c199df9c.md) · *ft*

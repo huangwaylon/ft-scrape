@@ -1,6 +1,6 @@
 # 2022-07-26
 
-140 articles · [July 2022](../README.md)
+148 articles · [July 2022](../README.md)
 
 - [Henan protests highlight concerns over China’s rural banking sector](c6dd4f10-61c5-4edf-b168-21306142dc66.md) · *ft*
 - [Brexit causing travel chaos for holidaymakers attempting to cross the Channel](fafb50bc-83c7-475a-8257-b8ab48754331.md) · *ft*
@@ -26,10 +26,12 @@
 - [Ukraine shifts gear with debt deals as war takes toll on finances](65b63b3a-bb58-4b5a-b827-15ce48b24c1d.md) · *markets*
 - [Running in London: the return of the 10,000m race](91bf0325-84e7-4bf5-b0ad-f8021fce3ec6.md) · *ft*
 - [Beijing detains ex-Tsinghua semiconductor boss, report says](35883217-e37d-405b-8d06-45429a6b1129.md) · *technology*
+- [Alibaba moves closer to home with Hong Kong dual-primary listing](82d7919d-16c7-4354-92bb-dcbf774a7bea.md) · *markets* (equities, technology)
 - [EU nears agreement on winter gas reduction plans](80a1209d-a9e4-4876-9a4c-8f5d92f42a76.md) · *ft*
 - [Markets bet on a perfect Fed pivot](bec6254b-c024-48f4-9c57-c653d984a57a.md) · *unhedged* (markets)
 - [SoftBank’s succession turmoil raises risks](753f5e75-5dee-483f-a718-622aca693d35.md) · *technology*
 - [UBS profit falls short as slumping markets hit clients](b4f0fc26-5752-4e4f-af8f-fb68d8be84bb.md) · *ft*
+- [Eutelsat boss battles to convince investors of OneWeb deal](4522ac1e-ad2c-4eec-8c7b-66e70c23c6c7.md) · *ft*
 - [Rolls-Royce picks Tufan Erginbilgic to succeed Warren East as CEO](2a8818bc-b33c-4c3a-a5d1-430f2eef5343.md) · *ft*
 - [Oil and lithium make diamonds in the EM rough for ETF investors](21ad4317-8458-4191-81b1-f3a1491158af.md) · *markets*
 - [Further reading](18e8d0de-2506-495a-85cd-a27918a25e77.md) · *alphaville*
@@ -48,13 +50,16 @@
 - [Contract bridge: ambitious game contract reliant on both fortune and skill](acf1874b-f566-4ac2-b760-8c24e80befda.md) · *ft*
 - [England’s Premier League hires Whitbread chief Alison Brittain as new chair](36a81042-850a-4b1a-844d-bd7ca1504fca.md) · *ft*
 - [GE chief Culp blames ‘chaotic’ supply chains for delayed cash goal](43f3ab36-b089-4019-8d01-c97ad6041c37.md) · *ft*
+- [BlackRock pulls back support for climate and social resolutions](48084b34-888a-48ff-8ff3-226f4e87af30.md) · *markets*
 - [Clothes that deliver on design — and value](2e058e21-d6a2-41e1-9db0-161f24cbb722.md) · *ft*
+- [IMF slashes global growth forecast and raises inflation projections](67ce86b5-163d-4204-a973-ab1528af473c.md) · *ft*
 - [Silver Lake-backed Cegid to combine with Grupo Primavera in €6.8bn deal](21dee905-aa1d-45d3-8cdc-cfea309346f8.md) · *markets* (technology)
 - [THG and SoftBank call off plan for $1.6bn investment in UK group](ceaa50e7-f0da-48b4-b936-1070e02687ed.md) · *ft*
 - [Now is the time to save the Iran nuclear deal](e759d274-7dba-4e78-851f-2775972f4c31.md) · *ft*
 - [UBS: weak numbers leave Swiss favourite unfavoured](aca6df1b-b016-444e-8cb7-27f5e5ae92a8.md) · *markets* (equities, lex)
 - [GM to cut spending in preparation for ‘moderate’ economic downturn](9d5214aa-645b-4528-be75-12e0beeec886.md) · *ft*
 - [Die schweigsame Frau, Bard College review — lesser-known Strauss opera delights](db886320-de36-443d-baa6-29881cbdea8d.md) · *ft*
+- [Tech experts need defence training for Nato’s race against China](4cc97dcc-d02e-4ae6-a4e7-d2fafffc5d26.md) · *technology*
 - [Rolls-Royce: Tailwind Tufan takes on an icon at the right time](1d6f0857-0eae-45db-9025-7f17e82e656c.md) · *lex*
 - [Can London’s new Met Police chief fix the force’s problems?](85797e6e-74da-4ab6-8d07-6a8034706107.md) · *ft*
 - [UK rail strike: solution should suit passengers, not staff or bosses](6caffd98-b6dd-495e-9672-f402e80ed880.md) · *lex*
@@ -65,6 +70,7 @@
 - [Italy is throwing away the chance for a proper debate on its future](b0e7072b-615d-4276-95b0-5b57ed30fc7a.md) · *ft*
 - [Top Republican accuses China of infiltrating Fed to access US data](a8e690f9-7b28-4863-8ff9-9ff49192d7d8.md) · *ft*
 - [Tunisians back new constitution increasing president’s powers](f38b44d5-d18e-4fe5-b521-10cdf36a3653.md) · *ft*
+- [Shopify lays off workers as bet on pandemic shopping boost backfires](87469ddf-16a3-48f6-a908-b45e890f63bb.md) · *technology*
 - [England faces hosepipe ban if hot and dry weather continues](11536282-c4f9-41cb-861e-17f9fe28bcc3.md) · *ft*
 - [Global disease body to work with UK agencies on monkeypox vaccines](b7344477-957a-402e-b490-a9eb246c5951.md) · *ft*
 - [European recovery helps LVMH weather China lockdowns](d8c4754d-ddfa-44ae-9fba-1faf3ef489ae.md) · *ft*
@@ -117,6 +123,7 @@
 - [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](89f4502b-420c-482c-aa70-7f62c49a7cc2.md) · *ft*
 - [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](8d073177-63ef-412e-958b-e5b237f90ec8.md) · *ft*
 - [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](920120e6-1ffe-4c54-9c36-3e7079f9961a.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](92a3df7f-f8ce-4731-bfff-e1634db70f11.md) · *ft*
 - [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](a88d2a97-70c1-4a39-9a93-6a60b63e179a.md) · *ft*
 - [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](a9e52f1f-fa15-463b-8166-d197e3b16f0c.md) · *ft*
 - [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](aa4cabf6-ff34-4424-bccd-c183b6be5596.md) · *ft*
@@ -139,6 +146,7 @@
 - [Letter: Tackling famines depends on local African leadership](e26fb0b9-f0c7-45a7-8452-16a7e5e9c7da.md) · *ft*
 - [Letter: Effective democracy covers all the bases](dde5788e-0077-401a-8138-cab9c7498217.md) · *ft*
 - [Letter: Pelosi’s Taipei visit is not an independence move](855fde65-a851-4b24-8877-b5a938a087e9.md) · *ft*
+- [UK financial regulator delays consumer protection reforms](62e75501-20b1-46b7-9ddc-75c056a22b9b.md) · *markets*
 - [MPs criticise government award of £777mn Covid contracts to medical group Randox](2cd06598-5852-4042-99b6-26a678616c9e.md) · *ft*
 - [Long Covid to leave lasting mark on UK economy, says IFS](a48db365-ee15-440a-8028-0905f71194b1.md) · *ft*
 - [Biden and Xi to hold call as tensions grow over Pelosi visit to Taiwan](7f2bbb6d-cf87-45e4-b8a3-3ead0eb7a898.md) · *ft*

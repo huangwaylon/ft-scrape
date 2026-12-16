@@ -1,0 +1,52 @@
+# 2022-10-21
+
+48 articles · [October 2022](../README.md)
+
+- [Letter: Let’s have more Keynes and less Laffer and Hayek](500c5bcf-3ccb-4f4c-b6d3-122c848889b8.md) · *ft*
+- [Letter: Case for cancelling HS2 is even more compelling](b8d53ea0-a191-4a71-9e53-0dad92c87379.md) · *ft*
+- [Investing to beat the inflation monster](02358f98-234b-402b-89db-12b02a67f75b.md) · *markets* (equities)
+- [Tax experts urge review into IR35 off-payroll working rules](19eee164-b349-4544-86c6-d7a54ebcd100.md) · *ft*
+- [Truss is gone. Who will lead the UK?](69619a27-95b1-4f77-91db-aa0c30d086ac.md) · *ft*
+- [China’s GDP blackout isn’t fooling anyone](43bea201-ff6c-4d94-8506-e58ff787802c.md) · *ft*
+- [Should investors brave the gilts horror show?](79ee2bc5-3d16-45ae-adad-6db8e5e88954.md) · *markets*
+- [Makaya McCraven: In These Times album review — fine-crafted beats with an underground vibe](e3ccaab4-1693-497a-b5b0-a6a983f04b6c.md) · *ft*
+- [Ukraine’s civilian army takes aim at Russia as Moscow steps up strikes](a8e21e65-d3e6-4f96-b287-126c01a0acbe.md) · *ft*
+- [Carmen Callil, publisher, 1938-2022](07e4eb9b-533b-4d06-b7e7-d5fa0cc2c53a.md) · *ft*
+- [Letter: How diplomacy averted nuclear war 60 years ago](543e27ab-c783-40b2-aa3c-7626493d155d.md) · *ft*
+- [Goldman alums team up to cater to the super-rich](729eaccb-a0e4-443f-a421-faa0ac8f7d62.md) · *ft*
+- [Insieme: Jonas Kaufmann and Ludovic Tézier album review — outstanding musicianship](733c7ed9-e7ec-421d-843f-4ef267ceb791.md) · *ft*
+- [Olafur Eliasson sees things differently](530a3252-7426-45d0-ac37-efd404431431.md) · *ft*
+- [Investors and MPs take fright at prospect of Boris Johnson’s return](e8d941eb-c435-4897-b957-dbc87ece56ac.md) · *ft*
+- [Barclays challenges £50mn fine over Qatari fundraising during 2008 crisis](eb81265f-72fe-4dc1-8f6f-eace06729b36.md) · *markets*
+- [The online tactics that help novels go viral](6b79498d-b780-4499-8b01-6e8d5007693f.md) · *ft*
+- [Game of fury at The Crown’s depiction of the royal family](afddb505-c1ef-4110-9381-59f8224f516e.md) · *ft*
+- [Japan and Australia set to strengthen military intelligence ties](37d6ddc7-589b-4e92-9851-3b4b139f02e4.md) · *ft*
+- [Apples not the only fruit in an RHS orchard overhaul](9480e5dc-5ab4-459a-9f06-491375b957bb.md) · *ft*
+- [Adventures of an antiques hunter](2c5f39b1-cecd-4488-8ce1-4c2e7fff3520.md) · *ft*
+- [Falling retail sales fuel concerns of looming UK recession](c9061599-e610-4bc0-bd35-068ca55e928c.md) · *ft*
+- [Olympus names first foreign chief since 2011 ousting of Michael Woodford](fc50b012-da83-4512-ac33-5a3d42209e8b.md) · *ft*
+- [Airlines hit by jet shortages in new challenge for aviation](b1bb444b-7e0d-4ff5-83b5-c2f6f4e52ab0.md) · *ft*
+- [Jupiter slashes fund range as it tries to reverse outflows](b06f0abe-1b99-462e-b59d-38c1eb72d269.md) · *ft*
+- [Inside Blackstone’s ‘beloved’ $126bn crown jewel](82d36e41-ddfe-4db4-997a-3f8d928d6b46.md) · *alphaville*
+- [A rare victory in the war on corporate eco-guff](a587402d-3292-4525-a8fa-7856c9a7eceb.md) · *ft*
+- [Note to gilt traders: betting markets are not opinion polls](72c0dc42-9d5a-40d1-a3d8-5168364f8486.md) · *alphaville* (markets)
+- [Former Trump adviser Steve Bannon sentenced to 4 months in jail](417e39b4-2390-4160-867c-1d359977fc2d.md) · *ft*
+- [The Lex Newsletter: Liz Truss’s ship of fools sails business into choppy waters](31c82aeb-a9cc-43dc-b1b5-88798574fdb9.md) · *lex*
+- [God’s country: the Italian gardens where popes have trodden](de7fb102-446f-4d9d-992d-7e8ca91b7b8a.md) · *ft*
+- [Takeaway orders drop as food prices skyrocket](7c51f641-75f1-419b-8a7b-6241736bdbd5.md) · *ft*
+- [Biden warns Republicans will ‘explode the deficit’ if they retake Congress](1cadde08-f216-4325-8172-fcbe11f1c5ee.md) · *ft*
+- [American Express sets aside more money to cover potential loan losses](0418f8cc-c04d-44b2-89d3-d608336669fa.md) · *ft*
+- [How To Spend It Wisely in 2022](730afe0a-db28-475d-9dff-8f618765ad6b.md) · *ft*
+- [Ovo Energy was on regulator’s watchlist for nationalisation](086e5975-0327-437d-9077-7aca078c7d30.md) · *markets*
+- [Berlusconi’s antics complicate start for Italy’s new leader Meloni](dbc0279b-92e8-469f-ab27-eba663a0ee62.md) · *ft*
+- [Ebay pins hopes on second-hand luxuries and collectibles](e13b81af-f8cb-406d-af14-c3df4d3a35a7.md) · *technology*
+- [Letter: I can’t remember, Mark, did they bring the oysters?](3961e1e3-7bbe-48f2-b76a-41868e4a6057.md) · *ft*
+- [Letter: Kombucha on draught, now there’s an idea](11bebc96-c858-4548-a331-b7abd11614a8.md) · *ft*
+- [Letter: Consumers no longer see brands as status symbols](27b95f8f-2c2b-4de3-80f1-40a29af5f1e9.md) · *ft*
+- [Letter: Why national service is a pernicious notion in US](6f9eb535-80a3-4faf-94ad-0b0d4df13765.md) · *gillian-tett*
+- [Tories must learn to love the country as it is, not as they would like it to be](17e7b7af-6348-40e0-ae58-f36d8b933658.md) · *ft*
+- [Knowing what you want is the ultimate life skill](cf15349d-6285-4df2-a9aa-aa97ecc4c24b.md) · *ft*
+- [How the markets broke ‘Trussonomics’](156682c1-1fb9-42d1-aac3-de531e266d68.md) · *markets* (martin-wolf)
+- [FT Crossword: Number 17,232](49a2c9f2-6702-46d3-9aba-f3bdccfe9303.md) · *ft*
+- [FT Crossword: Polymath number 1201](d9e1e63f-f3aa-4fad-a293-92237221d7b1.md) · *ft*
+- [Chinese Communists shun women as men hoard all the power](3c32a37d-32cd-481d-af5e-45fc177c654c.md) · *ft*

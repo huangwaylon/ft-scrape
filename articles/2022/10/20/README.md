@@ -1,0 +1,43 @@
+# 2022-10-20
+
+39 articles · [October 2022](../README.md)
+
+- [Why UK shares will stay cheap](fb6d8fb3-d7b1-4428-b1ad-ced95b750e80.md) · *markets* (equities)
+- [US midterms countdown: Republicans bank on inflation](8eac9eb0-6397-4989-b615-92a297bec78c.md) · *ft*
+- [Climate pressures force businesses to count true cost of water](fd81c189-4111-4f0d-b4fb-126e43b30889.md) · *ft*
+- [Climate change and rising costs prompt focus on seasonality](f8dd6591-3d96-4276-9116-f171ec81d62c.md) · *ft*
+- [KPMG flunks US overseas audit inspections twice as often as rivals](13562fe7-aa23-43a0-b162-ddfb537295c3.md) · *markets*
+- [ECB and Spain set for potential clash over bank windfall tax](c6a99821-0b74-465f-86fc-6655b833b9da.md) · *ft*
+- [US-Saudi ties at an all-time low](1a77c7db-8a50-4148-a1c2-3098244cebf6.md) · *ft*
+- [Retail investors take shelter in cash after stock market rout](d62cb3f3-853a-4000-a46d-2f6e966954e8.md) · *markets*
+- [Hemingway’s Paris still pulls at the heartstrings](918b404f-9f71-4e55-a032-b82ee6233f02.md) · *ft*
+- [Woodside posts record revenue as gas prices soar](7a70cee3-2891-4012-a22d-36363fadd33a.md) · *markets*
+- [Philip Morris raises Swedish Match offer to $15.7bn](5056409a-5746-41a8-ad21-ecdf2fb67643.md) · *ft*
+- [Yen slips past ¥150 against the dollar to lowest level since 1990](8d2a3580-f4b8-4e58-a7f5-a7fe9dce4f3e.md) · *markets*
+- [Tory MPs round on Liz Truss](639adc81-7805-4e2b-9eff-338c7cc71222.md) · *ft*
+- [US chip curbs start to bite and India explores an e-rupee](6d4d135b-5579-4f63-89cd-ce234d99bd70.md) · *technology*
+- [Yen down](58f35894-8fa3-4494-9591-5900a3f814db.md) · *alphaville* (markets)
+- [Dealers delighted with debut of Paris+ par Art Basel](a76cc378-0166-41ed-a3d2-f3b08245affd.md) · *ft*
+- [Bob Dylan, London Palladium — the grizzled trickster keeps surprising audiences](f84b33ee-cab6-46a2-8039-90c82aef6ebd.md) · *ft*
+- [Blackstone profits hit by rising rates and stock market sell-off](bcf3ca26-cfee-4ca7-a322-bee6b196fc90.md) · *markets*
+- [Booker winner Shehan Karunatilaka receives a politically charged reception](fa8c6ebb-7c93-4b54-8337-b6f568234d78.md) · *ft*
+- [Akzo suspends profit guidance on uncertainty over demand](104f99b7-36f6-420e-adf3-af70f7e77b42.md) · *ft*
+- [Raising Raffi — reflections on the challenges of fatherhood](f3b829b8-3b11-4b02-b85e-7d8faf441d1e.md) · *ft*
+- [UK business now needs better than Liz Truss](f0d14c7e-217d-46c6-ae26-e4f6b1ff851a.md) · *ft*
+- [Ukraine bonds: make Russia share the liabilities from its illegal war](141746a7-6565-4005-abd2-6040d726bb68.md) · *markets* (lex)
+- [23 stylish buys that support the circular economy](f177a0a5-2b72-4385-8bd0-93ffb75b4b78.md) · *ft*
+- [Turmoil surrounds final hours of Liz Truss’s premiership](1fe66e54-b89f-4d07-ae5d-cae1d031ad3c.md) · *ft*
+- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](42e43318-6860-4a93-8efe-fd0e36a1ca65.md) · *ft*
+- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](4512bd11-8489-4bec-8ad0-2d48e893260a.md) · *ft*
+- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](4519dcfb-0a6b-4efe-8635-4c28a92b7a59.md) · *ft*
+- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](4f5af669-a380-4f7f-bd9c-93aab4313adb.md) · *ft*
+- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](5cf7f1c0-3dc3-4856-a42b-cf2fa88f58ab.md) · *ft*
+- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](5e85be8b-bac4-4f50-9653-e3bc01731100.md) · *ft*
+- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](7a05e3f1-8b25-4475-8fad-1bc1a6c684c6.md) · *ft*
+- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](853e9320-c029-4e6b-b9ef-6d958c44a62d.md) · *ft*
+- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](98ab367a-c391-456f-9670-b2a4fd929b07.md) · *ft*
+- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](a0b11850-b140-476f-b0e9-f3e1ca62170c.md) · *ft*
+- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](c6179006-af71-4dc2-9b86-90e4a279d710.md) · *ft*
+- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](e9f31dcf-762b-4069-8e81-3b8a95b4228e.md) · *ft*
+- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](f6f0d207-9597-4f11-86eb-fc1b0a74cd90.md) · *ft*
+- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](fa7b8988-be65-4c5f-890a-b874f5a703ae.md) · *ft*

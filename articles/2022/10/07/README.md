@@ -1,7 +1,8 @@
 # 2022-10-07
 
-36 articles · [October 2022](../README.md)
+61 articles · [October 2022](../README.md)
 
+- [Watch brands seek out local retailers to fill in the gaps](7c38dedc-e53a-4a08-8194-fdd80a3da022.md) · *ft*
 - [Indian jewellers steer clear of Russian diamonds](817df996-2ec9-4a4a-93ab-a0fdc70fc460.md) · *ft*
 - [Fresh jewellery shows emerge from Baselworld’s demise](507c6134-b21e-4178-abad-ce282b8b85d4.md) · *ft*
 - [Collectors warm up to obscure presentation watches](63c6da8c-d6bd-40a0-99c4-3e3ff7d45fc2.md) · *ft*
@@ -13,28 +14,52 @@
 - [Letter: Remember Big Oil makes energy saving products too](8651abd2-b44b-4b8e-97d7-4f6679fa5b61.md) · *ft*
 - [Letter: Business card column is silent on Asian etiquette](b16cb30e-6d92-4a98-8237-50137c181c8e.md) · *ft*
 - [Letter: Sri Lanka’s Tamils still live under militarisation](228e9fb0-0166-4f44-8f77-5b50d316b8dc.md) · *ft*
+- [Artist Abbas Zahedi: ‘I hijack galleries as spaces to grieve’](3edb8c0e-eba2-4089-ad6e-69fe8b7d266e.md) · *ft*
 - [Saudi-backed LIV Golf searches for US broadcaster](7d8533c4-7dcb-43c9-9ff7-0a47cbadde9d.md) · *ft*
 - [Founders of Gotham and Portsea join forces in new short selling fund](38bf866b-380b-4917-98f4-ce32a1b8c4fb.md) · *markets* (equities)
+- [US opens new cobalt mine as EV battery needs grow](561232f9-adf2-4ec3-a28e-e449dfb6dcce.md) · *markets*
 - [Robert Devereux on why he’s selling his collection of African art](1b318121-fcb4-4e78-b8d0-a04a949e0f47.md) · *ft*
 - [China keeps peeling off Taiwan’s allies](6d7298d3-e732-48cd-83e1-c474865b472f.md) · *ft*
 - [Too much football risks burnout for fans and broadcasters](cc8d4e22-3075-4d25-b9a1-c339d3c36890.md) · *ft*
+- [TikTok staff push ahead with work councils](9de5e881-5d58-4160-ac8b-6011139d4c2e.md) · *ft*
+- [Changing tastes drive sales shifts at Frieze Masters](51e78693-3951-4fbe-8c83-9c83e3e574ea.md) · *ft*
+- [The risks from derivatives have morphed](917f8395-8fdd-4e8b-b3ae-b6e1c7872f60.md) · *markets*
 - [UK’s wake-up call on bond vigilantes](bb5a0698-00d4-4c61-8c80-ade26a7668b6.md) · *markets*
+- [US employment growth cools in September](226135a7-0c73-45cb-a4ba-d8c5e4f415c5.md) · *ft*
 - [The lost art of urban apple picking](5ddac6c0-b115-47a6-bbd1-fafa363afcf0.md) · *ft*
+- [China’s Shein sheds up to one-third of its value in stake sales](756c37dc-01b2-4bd9-8aaf-5e952260dab8.md) · *ft*
 - [Market jitters spur September flight to Treasury ETFs](2ad6558d-57fb-41ad-be0b-477506c48cfa.md) · *markets* (equities)
+- [The Seven Moons of Maali Almeida — the living dead](3f7582cd-2cf9-4f5b-85f4-185bb22498c3.md) · *ft*
+- [Exile, freedom and yearning in the songs of Souad Massi](588da3c8-9156-43ef-84f8-d008f79425f1.md) · *ft*
 - [Inflation’s slow grind down](249cc9ae-9a58-4e94-9fff-81a9986c030b.md) · *unhedged*
+- [The Unthanks: Sorrows Away album review — upbeat folk celebration](2f9f94e3-8243-4970-8f78-9a6635fba7cb.md) · *ft*
+- [Chineke! Orchestra: Coleridge-Taylor album review — flowing melodies](8d733950-38db-4144-aaa3-6f7f1579e668.md) · *ft*
+- [Samsung hit by first profit fall in three years as global chip demand slows](65681585-0f26-41ad-987a-d3474b415e0c.md) · *technology*
 - [UK house price growth cools as rate rises pinch](170de6a4-c72f-4519-b549-64de10ac9db2.md) · *ft*
+- [US stocks tumble after jobs report suggests further rate rises](7160e81d-d6bf-4a4a-b02e-a25f15b01474.md) · *markets* (equities)
+- [Wetherspoons sales rise as pub life returns to normal](1d4bff61-fe4d-416c-8a90-f236a1c0e6af.md) · *ft*
+- [Surprise São Paulo victory revitalises Bolsonaro’s re-election bid](129c9789-95e5-4b39-9310-1333eff73bf1.md) · *ft*
 - [Time to switch out of a defined benefit pension?](191733b8-c5f3-4dd0-9a38-1d38df158927.md) · *ft*
+- [The Saudi prince’s ominous axis with Putin](746901cd-a0e2-464a-8772-10022ad6ea66.md) · *martin-wolf*
 - [FT Weekend Quiz solutions](76264a21-4ae9-4c21-b3e9-d1b6748466d7.md) · *ft*
 - [Ministers must reassure the markets about their growth plan](d259a75b-f532-4b13-a518-dde2f3a747a2.md) · *ft*
 - [Elon Musk: ‘Aren’t you entertained?’](5ef14997-982e-4f03-8548-b5d67202623a.md) · *ft*
+- [FT Cryptofinance: Solana loses its lustre](28455312-badf-4851-bb6e-e92dba972b93.md) · *markets*
 - [Belarus, Russia and Ukraine rights activists awarded Nobel Peace prize](6fd38008-23e2-41c8-af99-5c3b7f833015.md) · *ft*
 - [Investment manager Janus Henderson set to cut 100 jobs](bfd05c8b-184f-458b-8c12-6ebf8d43c59a.md) · *markets*
+- [Oil shocks versus banking crises](78c856b0-5bf1-43b6-ba05-e06898ebf2f4.md) · *alphaville*
 - [US hits China with sweeping tech export controls](6825bee4-52a7-4c86-b1aa-31c100708c3e.md) · *technology*
+- [The Truss revolution is eating itself](8dd2b237-c47e-489d-aeae-639aafeeb6c8.md) · *ft*
 - [Sturgeon under pressure on Scottish independence ahead of SNP conference](ac19a9ab-d95e-45cf-aeaa-70377873c6e0.md) · *ft*
+- [The Lex Newsletter: Bailey’s bind is the consequence of Kwarteng’s unreassurance](76032c0c-9b9e-474c-b271-91aa1656ab8c.md) · *lex*
 - [Directors’ Deals: Knight adds to Keystone stake](683ea76a-91ed-4f4d-ad8e-07dc48638728.md) · *ft*
 - [Tory trade minister sacked over ‘serious misconduct’ allegations](4f270ea0-c78a-4c32-aa91-7892aac04bd3.md) · *ft*
 - [Truss overrules Kwarteng on number of UK investment zones](a3aea4e6-0b29-4783-a024-ad3629a3bc3e.md) · *ft*
+- [Kremlin backers openly target Russia’s generals for battlefield setbacks](41352a44-d723-4d06-abb0-ea41feffe4e2.md) · *ft*
 - [$500mn Pink Floyd song catalogue sale stalled by band infighting](b428d624-3f04-4408-ae5a-c6cc64224d3a.md) · *ft*
+- [Wall Street banks slash $34bn from earnings forecasts for big companies](79551729-17d0-4313-945d-fe8535cdcaac.md) · *markets* (equities)
 - [Letter: Hartford’s tap-dancing left impression on this reader](9817652f-c618-43d4-8032-6bb8816a7962.md) · *ft*
+- [Letter: Different strokes for different folks](0a462f5e-70b1-4955-badb-95f1d1771dd3.md) · *ft*
 - [Catalonia’s government breaks up over separatist divide](05ac79aa-049a-4ca8-83e1-957f4bdc6675.md) · *ft*
 - [Kanye West and the age of the unmanageable](1bf4cda0-c836-448f-b7a9-ec6bb466e9e1.md) · *ft*
+- [Parag Agrawal: the Twitter CEO sparring with Elon Musk](0430ed16-5ed0-4cbb-8349-e1c47dd709d9.md) · *technology*

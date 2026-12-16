@@ -1,41 +1,120 @@
 # 2022-09-19
 
-37 articles · [September 2022](../README.md)
+116 articles · [September 2022](../README.md)
 
+- [Letter: Young professionals do not fit ‘slacker’ stereotype](f7a6740f-f289-44c0-b517-402c9bd74003.md) · *ft*
+- [Letter: Retrenchment is a better option if growth is elusive](2d811e12-eb55-454d-bd51-663d1b32d354.md) · *ft*
+- [Letter: Why economic forecasting remains a mug’s game](c9a519f4-4b56-4aa1-b945-1e159f3a173b.md) · *ft*
 - [‘Resort politics’: Narendra Modi’s BJP targets opposition in Indian states](16c0cc69-e88c-4d94-a932-e5cb441e08ed.md) · *ft*
 - [Joe Biden says US would defend Taiwan from Chinese attack](f1296dd0-9eb5-4e75-b986-b0e9e445076a.md) · *ft*
 - [Letter: One thing of consequence from the Johnson years](be560c32-7ebe-4612-8f7b-360384690144.md) · *ft*
+- [How airline chaos shone a light on critical operating staff](8cc92ed0-77c8-4f5d-a1b1-0d69adead607.md) · *ft*
+- [Middle managers — on the new front line of office life](a1740fb3-bd69-4c8d-a322-8b59332de568.md) · *ft*
+- [Italy under pressure to boost appeal of Milan stock exchange](61236b6b-50fc-491e-99ee-ef65b5ef688f.md) · *markets* (equities)
+- [Fracktastic news! I felt the earth move](65c31847-f730-4056-a2d1-ec94573d42a4.md) · *ft*
 - [The collapse of Celsius Network](86071100-3c84-45b7-9966-b1ea1e54e76c.md) · *technology*
+- [Fund managers pitch ‘alts’ to retail investors as institutions max out](0fd7b929-e86e-43ec-952a-ff14ec2b9dda.md) · *markets*
+- [The age of uncertainty for CEOs](ecbd3ce4-e92e-49c5-bfad-1c509f73fe87.md) · *ft*
+- [Arab Israelis disillusioned after Mansour Abbas’s stint in power](3a186049-fa9e-49ed-8c11-85d6d03a1a66.md) · *ft*
+- [Turbulence in Nigeria dollar market hits airlines and investors](f69a9464-7f82-472c-95e9-37fb72cac88f.md) · *markets*
+- [G7 needs to mind the maritime gaps to enforce a Russia oil cap](5bdddbee-6dd3-4c8a-929a-18f0833e6e0d.md) · *markets*
 - [Inflation kills off hopes for return of plant-based meat boom](9cb81801-eb42-455c-ad3e-805fb9bd46c7.md) · *ft*
+- [The lawless world of crypto scams](5987649e-9345-4eae-a4b8-9bfb0142a2ab.md) · *markets*
 - [US lawmakers’ stock market trades targeted by ETFs](8053e36a-57d6-405d-8b52-cb70a366f20c.md) · *markets* (equities)
 - [America needs a proper risk strategy for its relations with China](e2d666b4-142e-495f-ac88-7f6163d72b6d.md) · *ft*
 - [The Queen’s funeral music reveals truths about her — and all of us](04a1d7fc-3d3d-4f2f-b9a5-0442df4019ab.md) · *ft*
+- [King Charles’s passion for environmentalism is obvious](4b6bea7a-f4a1-4a24-8bf4-b6c990d3ba35.md) · *ft*
+- [Trial of Tom Barrack to open window on Trump’s freewheeling diplomacy](8fd6d8ca-6dba-43ff-a818-13ac8a752854.md) · *ft*
+- [RIP Tina?](1e563ac0-a88c-4b29-a36c-0ca6b4b42e15.md) · *alphaville* (markets)
+- [Dirty cash, icy chills and 007 in peril — the best new thrillers](6889f89e-ee4d-408f-bb3f-606e82bc61e7.md) · *ft*
+- [Musician Laura Leezy on her wild stage style](3e58d5cb-1871-4b8a-9e66-da4139ee5ab4.md) · *ft*
+- [The collapse of Celsius Network](70e2ba87-5094-4d71-a7eb-f56f01e27c2f.md) · *ft*
+- [Numeracy levels deserve same focus as literacy in low-income nations](59bc5a52-c4b2-49f6-a9a0-6d561301a129.md) · *ft*
+- [Five ways to improve children’s learning](41ed601f-1cb0-41b1-8d03-aee1e5fc6eb5.md) · *ft*
+- [European leaders attend Queen’s funeral before heading to UN](27eae8a0-12bb-4e81-a347-1af6df7b4c2d.md) · *ft*
 - [Asset Management: Growth investors adapt to new paradigm](24d2a878-de66-4b12-bbbd-013446623452.md) · *markets*
+- [Are China’s problems global problems?](60a86936-ea9c-427c-aacb-339e2176ee66.md) · *unhedged* (markets)
 - [News updates from Queen Elizabeth II’s funeral on September 19](01f25188-5bea-41d2-b591-325f6b07148a.md) · *ft*
 - [News updates from Queen Elizabeth II’s funeral on September 19](0a9a94fd-806c-4367-8ba5-646d49611797.md) · *ft*
 - [News updates from Queen Elizabeth II’s funeral on September 19](11da2c8f-31a2-4fea-a438-d7070a9a34eb.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](13bc390e-800e-43fa-83e3-c86aeebdbc99.md) · *ft*
 - [News updates from Queen Elizabeth II’s funeral on September 19](191b522c-9fd7-4bfa-9ec6-7237f0b46129.md) · *ft*
 - [News updates from Queen Elizabeth II’s funeral on September 19](1986aeb4-9a16-440e-83fa-8ee816616a23.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](1c32e3c2-00c7-407c-abff-f643c7ab212c.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](27fbf176-0179-4aed-8463-6a342e4f132c.md) · *ft*
 - [News updates from Queen Elizabeth II’s funeral on September 19](281e38f0-7683-4a8e-b821-e677ea22bbb9.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](29b0c3ba-ab60-402d-b57c-7a10977fe96e.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](2b45fcb0-dbfc-4002-b638-5f58f5e0c4da.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](2b593424-40cf-4f91-bb51-30f2d637cac4.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](2bbad39e-dfc0-4512-be43-11ed17431929.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](2d2b2267-29c2-4615-b0f6-20309f8d2dc8.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](35369d24-8fbd-45c3-a12c-3c1d6b194257.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](37572fc9-63df-48b7-95a7-f25aa97057a6.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](3c7bd9b3-9bca-48d0-a600-1b5760deefe8.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](3fda2027-dca2-46db-b32f-c2017fda8a7e.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](43c0b503-c8f5-4063-9020-969da59438e0.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](4469033e-332c-405b-849e-df156353b5a0.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](45df5c64-a052-40a0-b554-d7b06a21b583.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](4b2fcde0-40dc-45a8-bce0-465519058dc5.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](547052e2-d3a4-4681-b107-952751554e5f.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](5c8c0e6f-bed5-498f-a24b-e05bf8a30b68.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](61789bcb-9561-4d4e-82ac-6f26e5c78b0e.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](70ba7e9a-4e0f-4b56-ae53-6ca607acdd87.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](72a276b7-7a7a-4115-90e2-ec1110d47fa4.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](739e0d24-fe41-4180-acc2-3e9b92da19c8.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](7953af1e-8663-40e3-8b70-2570272d0148.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](85ba5ec7-0635-4497-a0e8-98ac49ff191c.md) · *ft*
 - [News updates from Queen Elizabeth II’s funeral on September 19](97394203-f062-48f9-9689-059ce1a39b21.md) · *ft*
 - [News updates from Queen Elizabeth II’s funeral on September 19](9c22a002-35bf-44da-8b49-74c1c86936d0.md) · *ft*
 - [News updates from Queen Elizabeth II’s funeral on September 19](9f90b9fa-d79b-450e-9f8e-f525b3622de9.md) · *ft*
 - [News updates from Queen Elizabeth II’s funeral on September 19](af16a6e3-2c01-4cfd-932c-8c90b13d8996.md) · *ft*
 - [News updates from Queen Elizabeth II’s funeral on September 19](ba3267fa-4288-4aea-9e0e-9ff2fe07b12d.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](c590e1be-2a6a-4ca8-ba39-c5d515100a1e.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](d11fa60a-d3ef-4c75-a25a-73e545c3beb2.md) · *ft*
 - [News updates from Queen Elizabeth II’s funeral on September 19](d422c08e-2d5f-4525-9ac4-0e6b410f9830.md) · *ft*
 - [News updates from Queen Elizabeth II’s funeral on September 19](d9402711-2faa-4b50-922b-ca69d7240c0e.md) · *ft*
 - [News updates from Queen Elizabeth II’s funeral on September 19](e8ebeff1-4a2f-49ae-af20-3bb1e95e2588.md) · *ft*
 - [News updates from Queen Elizabeth II’s funeral on September 19](ebca287d-1209-471b-a05f-38447f75d5b1.md) · *ft*
 - [News updates from Queen Elizabeth II’s funeral on September 19](f7f64cfb-317d-427e-a232-d9502c18983b.md) · *ft*
 - [News updates from Queen Elizabeth II’s funeral on September 19](fbfd1c96-5bd7-4d3a-8e20-8889cab2ff58.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](ffde6630-49bf-49ba-89c1-a7929edd1e4d.md) · *ft*
+- [Origin Energy quits major Australian fracking project](de8f2e9c-473c-4a8b-80ee-ebbb37217b9b.md) · *markets*
+- [Further reading](2cc407a7-5a71-4ad6-b799-fa41d4f18cd1.md) · *alphaville*
+- [South Korean prosecutors ask Interpol to issue red notice for Do Kwon](7e9f6182-f545-4e53-9cef-1ae4f6e3bd9f.md) · *markets* (technology)
+- [US Treasury yields rise to highest in over a decade ahead of key Fed meeting](37685296-3a9e-42f7-8531-ee4a81c0c810.md) · *markets* (equities)
+- [UK financial watchdog issues warning against crypto exchange FTX](a5748a77-3acb-420c-87ff-709a35527f6b.md) · *markets*
 - [Norway oil fund warns of ‘danger’ that environment falls down agenda](f0067d64-dcf2-47b4-a19b-a6b6debd16c5.md) · *markets*
+- [Apple/satellites: smartphone service from space could add millions of new customers](0cba11e3-e7b7-4db6-b895-7f8e877b787d.md) · *lex* (technology)
 - [Southern Water sewage dumps show scale of clean-up job for Australian owner](9ee4427e-4873-40f0-b797-86d36acaae52.md) · *ft*
 - [López Obrador splits Mexico’s opposition with plan to boost military](946b69ae-8a19-4943-93b0-3687b5d72d04.md) · *ft*
 - [Singapore hotels: Reits outperform as parties return](fc72f08a-2946-4849-8368-6b64cd06cdee.md) · *lex*
+- [UNGA Week: what to watch and our top survival tips](67f33c7f-f535-42fa-8477-a4608d2a2b9a.md) · *gillian-tett*
 - [Queen Elizabeth’s state funeral marks culmination of national mourning](80760bc4-d3da-4231-9249-7c83662eb684.md) · *ft*
+- [Indians mark the Queen’s passing with respectful indifference](4aef8df4-32d0-4fe6-8220-867417459a2f.md) · *ft*
+- [Mourning the Queen, Britain has shown it still has a yearning for unity](5ace0ba0-367f-4cfb-86d7-b9f5c02440c6.md) · *ft*
 - [Russian missile narrowly misses Ukraine nuclear plant, says Kyiv](f3ee59b4-bece-4a8a-bb77-8cd0b14255b7.md) · *ft*
+- [The many faces of Italy’s likely new prime minister](2a695c89-3d48-4a7b-a50c-8480db745845.md) · *ft-view*
+- [Dufry/Autogrill: shareholders have long waited for take-off](631d999d-d3ad-439e-a863-a0320516dd1a.md) · *lex*
+- [California’s car culture isn’t ready for net zero](26297b94-f0ac-48ec-81d5-a2f6c4989113.md) · *ft*
+- [How Nigeria’s state lost the trust of its citizens](bc086fd8-12c5-4a15-afc2-734be4443aac.md) · *markets*
 - [Curb your enthusiasm](12454b5d-8dcf-4012-b085-176488a9702a.md) · *alphaville* (markets, equities)
+- [TalkTalk pushes UK government to promote superfast broadband](3bf94737-671a-41d5-9693-35b4440eb7fa.md) · *ft*
+- [Banks finds her alt-pop comfort zone at London’s Roundhouse](2bee3ca1-964e-484a-8daa-bc168d08c9bb.md) · *ft*
+- [Santander hired law firm to investigate bankers’ strip club trip](65d5d177-68a8-44b2-847b-86dc7571abb7.md) · *ft*
+- [Grim (equity) tidings](9d029f9c-2a03-4d9f-8529-c328604aced3.md) · *alphaville* (markets)
+- [Iran rocked by protests over woman’s death after dress code arrest](4394f67d-a88d-4000-94e6-b7d20a7fe4f3.md) · *ft*
+- [Investors ditch vaccine stocks after Joe Biden says ‘pandemic is over’](c6fcbde9-9575-4c9c-a6eb-2c8796c2c5cb.md) · *ft*
+- [Dignified and sombre: the grandeur at Queen Elizabeth’s funeral was everywhere](50c6c054-7195-4ae8-9f88-726e846e47eb.md) · *ft*
+- [Fintechs seek to score with college athletes](28aa710f-8a9a-440e-89d0-e7e753fc8341.md) · *markets*
+- [‘She was humble and kind’: people say their goodbyes to Queen Elizabeth](411c2ce0-96fd-46ea-b247-4eb7401fb5be.md) · *ft*
 - [Calpers admits ignoring private equity boom cost up to $18bn of gains](ff5587af-bdd0-405b-a151-7e187b697ef4.md) · *markets*
+- [Tech companies: private valuation downturn is just a matter of time](4b2f16f7-e3bc-49e1-96c2-2bd31da0ad3c.md) · *markets* (lex, technology)
+- [Uber blames hacking group Lapsus$ for cyber attack](763469e8-aba4-4d96-8e3a-e52873c219e2.md) · *technology*
+- [FirstFT: Hurricane leaves more than 1mn without power in Puerto Rico](6cc84e33-0990-4a81-ba42-406bc802427e.md) · *ft*
+- [Letter: Kwarteng wants growth, but what type exactly?](2c201d12-7232-4417-91cc-3bd07107ce46.md) · *ft*
 - [Letter: Porsche vs Ferrari](e279e62e-55eb-484d-87c0-fb8e8a0e4156.md) · *ft*
+- [FT Crossword: Number 17,204](7ad09e7e-bbd3-4285-8660-e33b4d697eb2.md) · *ft*
 - [Investment of $1tn a year needed for 2030 climate goals, report finds](c00f8231-0cc9-4d34-bd0d-49b493fcffb5.md) · *ft*
+- [Letter: An American mourner feels the monarch’s magic](19308288-f92a-4403-8a42-dbe388ff0e61.md) · *ft*
 - [Letter: Tech start-ups should remember real innovation takes time](c39910af-e4e2-4f57-bbda-9406aa65d414.md) · *ft*
+- [UK to spend at least £2.3bn on Ukraine war effort in 2023](2a55ff3b-6d80-4cc4-99b0-0b2c95d0dbe5.md) · *ft*

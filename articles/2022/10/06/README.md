@@ -1,24 +1,46 @@
 # 2022-10-06
 
-30 articles · [October 2022](../README.md)
+58 articles · [October 2022](../README.md)
 
 - [US cities fight to attract foreign investors’ money](2a9743c3-f641-4218-963b-c3899959890f.md) · *ft*
 - [National security reform increases costs for investors from US allies](ead0e072-d5f5-412b-9373-f27ddcee22d9.md) · *ft*
+- [Foxconn in Wisconsin: tech mega-deal faces reality check](7b9b10f0-7b55-4c53-a6fe-5d76833851ba.md) · *ft*
 - [Mariana Enriquez: ‘Reality is starting to resemble horror more and more’](f2af834f-81dd-454d-ad31-1e7cb6e8dd73.md) · *ft*
+- [San Francisco’s high taxes and living costs threaten Silicon Valley’s dominance](99c337bd-9e8d-49e4-ad13-78416c3b9349.md) · *technology*
 - [Travis Kalanick-linked lobby group to fight food delivery apps](064ca2e9-67b6-4eaf-849d-302250d09331.md) · *technology*
 - [Why Big Tech shreds millions of storage devices it could reuse](31185370-87f3-4ecb-b64d-341bbc4e5c22.md) · *technology*
+- [Hollywood says farewell to Chinese investment bonanza](6958a7c0-01b5-47f2-a7c3-df613b998ff7.md) · *ft*
 - [Who is to blame for the latest pensions debacle?](677243dd-2b21-4baa-8c5e-3dc6b53ad0e3.md) · *markets*
+- [Wall Street finds a tax silver lining in down market](5b4bd18f-cc40-4542-a025-6190f898a406.md) · *markets* (equities)
 - [A Friend of the Family, TV review — the true story of a surreal abduction](fc64b8f8-e00f-495d-b4a5-267b9d554df0.md) · *ft*
+- [Protests show Iran’s social contract is broken](be60aa36-f569-41c6-9c8f-46a5bf22faaa.md) · *ft*
+- [Why Japan remains the biggest investor in the US](7d82485f-0668-4823-b9d3-ca59d6ad4913.md) · *ft*
 - [Protests show Iran’s social contract is broken](e1e7c82f-bcba-49dc-832e-12498cba9051.md) · *ft*
 - [How Elon Musk became Wall Street’s juiciest trade](f362ca2f-4264-4ddc-84cc-3e476c1f956a.md) · *technology*
+- [US lashes out at Opec+’s oil cuts](7c9bb8d5-421a-4ff8-8dbb-aaceb1f8607b.md) · *ft*
+- [Zambia’s chance to set the global financial architecture](e8e95a2d-97bd-46ab-b55d-6542a9e92ad3.md) · *alphaville*
 - [The Vision Fund shrinks, and AirPods head to India](18f8a5fc-65c6-4cf7-9404-bdc754c79830.md) · *technology*
+- [The cracks in the Cult of the Dead Leader](94e6f397-4a5d-4a8a-b6dd-9eb4cdc48228.md) · *ft*
+- [BT staff step up strike action as Virgin Media O2 offers pay rise](9938f4b4-008c-44b4-bf61-e1766f868b56.md) · *ft*
 - [Suede’s new songs outshine old favourites in return to Camden](ea5a58b1-9479-4c11-9af2-c83c42c123ca.md) · *ft*
+- [LME seeks members’ views on banning Russian metals](dd2e97c0-9376-45b6-8ec8-a2783bee233f.md) · *markets*
+- [French author Annie Ernaux wins Nobel literature prize](8e5ed890-b28d-4d8f-9613-b2a9b4f6d938.md) · *ft*
+- [Britain needs a growth strategy for the second machine age](cd71b0ec-69c4-40ba-9efd-cb4455a709ad.md) · *technology*
+- [IMF chief issues gloomy assessment of global economy](c7ef582f-15e9-440c-be0d-8d021096904d.md) · *ft*
+- [Viasat’s Inmarsat deal risks making in-flight WiFi more expensive, says CMA](4e1e8104-9478-41c9-a859-ce8b60db3ec8.md) · *technology*
+- [Treasury weighs extending UK mortgage scheme to help first-time buyers](f26f82a1-ea93-44d4-9336-5b7be62353ce.md) · *ft*
 - [Porsche overtakes VW as Europe’s most valuable carmaker](10096d96-2ef1-4ece-946f-8e819676cbd2.md) · *markets*
+- [As Liz Truss flounders, new Tory tribes are emerging](f59f6b32-f7de-415e-92c2-032285eb3f9b.md) · *ft*
 - [London homebuyers home in on Herne Hill](07bdf94b-701e-4dc5-8cd0-434506392eef.md) · *ft*
 - [When McKinsey Comes to Town — inside the global consulting giant](fec621b4-1b4b-493b-8339-7b77612536fe.md) · *ft*
+- [Nothing Compares film review — Sinéad O’Connor’s defiant life in pop and protest](d2de68a8-c040-468a-aceb-254bad6fdb62.md) · *ft*
 - [Headaches in the boardroom](f44b97a1-cedb-4c8e-a0f0-e3cb04b03102.md) · *martin-wolf*
 - [BoE/gilts: global investors should shun this distorted market](f8dfa1f6-1e5a-4016-857f-240b0166ba70.md) · *markets* (lex)
 - [Munich Re cuts coverage for oil and gas projects](50e8691a-7ce4-413f-b1ea-22d37885b28b.md) · *markets*
+- [Four flashpoints that could threaten financial stability](5fb85f38-dcdc-4550-a164-2a3fdd7ae612.md) · *markets* (gillian-tett)
+- [The battle for control of the global oil market](96265599-5f0c-4cbe-b508-c4900c380224.md) · *markets* (ft-view)
+- [Are we really free from gilts?](9d4ebca8-4a01-4e09-8b9b-f3ec8eddb154.md) · *alphaville*
+- [Prince Harry among those in joint legal action against Daily Mail publisher](ad5ac5e2-177c-4dbd-b88d-068a3e8415da.md) · *ft*
 - [AI’s sudden big leap forward into usefulness](60548299-fcf4-4f28-90fa-1e2151bd87c5.md) · *technology*
 - [Avanti granted stop-gap extension to UK’s west coast rail franchise](9045ebbd-3b2a-4d34-ad5f-a4157b9cccc1.md) · *ft*
 - [UK to sign deal with EU energy partnership amid thawing relations](e7faef6b-f2a3-4622-a51b-896b7d25e45d.md) · *ft*
@@ -28,7 +50,13 @@
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](5f72163c-f39b-4df7-92fb-fc115cb876ad.md) · *ft*
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](741f92bb-28ee-44bc-946c-e570de496456.md) · *ft*
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](8aab9582-a9a0-4ee5-8e77-9a68b01e0b45.md) · *ft*
+- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](8bf467c3-f00a-42e7-99e5-39d34fc2ac79.md) · *ft*
+- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](91887b6f-334e-46da-9e81-3c709620083b.md) · *ft*
+- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](abc4a792-c343-45d5-a1c6-9aa5de8bb9f1.md) · *ft*
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](ccf77243-41df-48b1-81a8-39d54339e736.md) · *ft*
+- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](df6ede63-e2d2-48eb-bba6-f2ff093c9656.md) · *ft*
 - [Letter: Here’s the charge sheet for liability-driven investing](f9d24d0c-2c00-46aa-bc1d-0f91671267bb.md) · *ft*
+- [Letter: If Truss taxes land, she won’t need spending cuts](eee368ac-19f6-488c-bdd3-deb29473a426.md) · *martin-wolf*
 - [FT Crossword: Number 17,219](d53f5687-0b48-4230-a57a-36408c3d6f17.md) · *ft*
+- [UK starts new round of licences for North Sea oil and gas](81c32435-983c-4b33-b8b6-fa50f24ba4d3.md) · *markets*
 - [Joe Biden to pardon thousands for ‘simple possession’ of marijuana](f08d1bc2-467f-44e2-bf29-16c2c2ee72c0.md) · *ft*

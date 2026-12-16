@@ -1,20 +1,83 @@
 # 2022-09-29
 
-16 articles · [September 2022](../README.md)
+79 articles · [September 2022](../README.md)
 
+- [Adani plans to boost free float after shares surge 3,338% in three years](cdc60a6f-9cd7-4fc5-872c-9b0e67bd657f.md) · *markets* (equities)
+- [Mars’ outgoing CEO on succession, family businesses and eating his own dog food](1bca0b45-4c86-4be2-b61a-b506a33a0e58.md) · *ft*
 - [The IMF’s arrears lending policy: Just Use It](8b9340a5-b4ca-4e1f-b4b7-cb5003fdb27e.md) · *alphaville*
+- [‘In Tel Aviv people live life at 100 per cent’](a44dbcba-5c30-47ac-9140-498f990a513a.md) · *ft*
+- [NHS doctor pension reform needs a fair approach](4d1327f6-5a22-4190-8298-0ce48013ce3d.md) · *ft*
+- [Complacency is Keir Starmer’s biggest adversary](b17a7655-63b8-4bc7-b305-8ab50a656472.md) · *ft*
+- [UK government’s plan is both bad economics and a lost opportunity](e77e8669-d4e4-4bc3-8193-b9dfd571b3f9.md) · *ft*
 - [Postcard from Palm Springs: into the wind-turbine woods](3095ce22-ea0a-4a71-ba0d-a313926a3043.md) · *ft*
+- [Morgenthau by Andrew Meier — power, privilege and the making of modern America](aad88a32-af60-4256-8af9-e09b9b5f76d3.md) · *ft*
 - [Culture wars go ballistic in Eureka Day at the Old Vic — theatre review](41ffc5c6-aba6-4c9b-ab60-957e8d760789.md) · *ft*
+- [Why are musicians cancelling their tours?](a5ed6960-fc90-4830-861c-d57a4e090833.md) · *ft*
 - [The remaking of Europe](21fcd17b-e4ac-43b1-b05b-734324a6c50d.md) · *ft*
+- [Europe’s energy plan: is it enough to get through winter?](d40c434a-01db-48a2-a535-3dd502354736.md) · *markets*
+- [Brazil’s high-stakes election](6788887d-b76a-4b6e-bb06-957ffbfff496.md) · *ft*
 - [Electric vehicle push prompts ‘reinvention’ at car parts suppliers](81009ae2-7fd4-4cd3-b710-0236669ed03a.md) · *ft*
+- [Brussels re-energised for Big Tech battles](dbaed198-ae76-4f6f-aafa-5829efc5a538.md) · *technology*
+- [Lessons from Mary Poppins](44ac4540-7f0c-4556-8676-03dca399803b.md) · *ft*
+- [Turkey’s tough talk on Greece fuels Aegean tensions](82e279b8-e1fe-40b8-923d-1dfddec670f1.md) · *ft*
+- [Lars Windhorst hired corporate spies that targeted football club boss, lawsuit says](02373d6b-dcc5-47db-9df0-cc07512defcd.md) · *ft*
+- [Britain’s almost-Lehman moment](0fd57049-3e79-42b4-b4d2-8c5f2158d555.md) · *ft*
+- [Brazil's high-stakes election](47aaebfc-f161-4add-a57e-2808dd5eb753.md) · *ft*
+- [Why limited EU loans for unemployed could be replicated](847cd5f3-79cc-4bde-9f05-1cda3d2514df.md) · *ft*
+- [Porsche shares climb after €75bn listing to defy grim market](11d7258d-9344-4aa3-94a0-e729a10d6c79.md) · *markets* (equities)
+- [Global stocks and bonds fall as boost from BoE intervention wanes](c47e4d26-4bd5-45e5-9303-b0e0bdd3c2f6.md) · *markets* (equities)
+- [China’s military companies seek new backers and the metaverse gets bigger](1bff538e-4b0f-4c2a-a063-76ee4b45734e.md) · *technology*
+- [What will the end of IR35 reforms mean for contractors?](885b51a2-1d75-40ff-8f36-787ee232b0d0.md) · *ft*
+- [Haiti crisis deepens amid fuel protests and gang warfare](d78f364e-1f89-4edf-8d76-aa9a553a9e48.md) · *ft*
+- [Why fashionable restaurants are becoming more alike](c05d7eb9-81d0-4c34-a835-b003a3d9c935.md) · *ft*
 - [What we can learn from the past week’s market ructions](0db09cf1-e7e5-4361-bbfb-a3ba56444d43.md) · *markets*
 - [‘Not only cute chairs’: the surprises of Singapore Design Week](13a1f876-c080-49d6-aea3-86b3a0c61201.md) · *ft*
 - [Russia to annex four Ukrainian regions after sham referendums](2a2243cb-d386-4e34-9c34-3ddbbd84acc9.md) · *ft*
 - [Hot property: five homes for sale in Oxfordshire](3d18045e-9f9c-4788-aab6-13d70eeda04b.md) · *ft*
+- [H&M hit by closure of Russia business and surging costs](96d71548-1267-4e31-8325-32e9d7377654.md) · *ft*
+- [US oil industry braces for recession](9ef3817e-c7c0-4f93-bd06-5e6bd8736cde.md) · *markets*
 - [Active fund strategies bear brunt of outflows in Europe](259d68a0-a535-45ed-93b2-5874fbb2c4ec.md) · *markets*
+- [The Story of Russia by Orlando Figes — the past that shapes Putin’s rule](0b86b26b-7f95-4813-beb9-cb2e19db3c06.md) · *ft*
 - [Everything must go — Pharrell Williams is selling off his legacy](642245ef-046b-47d9-a0b7-37f61c5f5d2f.md) · *ft*
+- [Lessons from the UK pension fund shock](f8fa8ea8-6205-4698-be3a-99112148d617.md) · *markets*
 - [Brazil’s imperfect presidential election](8d083fa7-e7cb-4483-ba79-3bb2f1d1bd27.md) · *ft-view*
+- [The Romantic by William Boyd — a wild ride across the 19th century](6d4a364a-b6ea-4a63-a878-951002056afe.md) · *ft*
 - [Blackrock froze pension hedges at height of UK market tumult](0f32fdf3-8823-4a9c-ba70-d087860cfe6c.md) · *markets*
+- [Stop making excuses — the UK’s troubles are self-inflicted](bf63fc24-07e2-408e-b0bb-e89cf634c47c.md) · *ft*
+- [French state picks new boss for embattled EDF](43a1dbd8-fbf0-420e-919e-e9b67bf8305d.md) · *ft*
+- [Major disaster declared in Florida after Hurricane Ian slams US state](a45f02fe-bed8-4985-8363-e480ebc4ec45.md) · *ft*
+- [Q&A: UK mortgage rates and the housing market](6dd96b0e-6b39-492e-9040-4f4b4d247a84.md) · *ft*
+- [UK mortgages: rate rises are hitting home](94b7350f-30d2-42be-b7a6-7835c4ef30e1.md) · *lex*
+- [18 buys for now and zen](d1d645e7-8707-4558-872d-e80fa8f464b6.md) · *ft*
+- [The Greatest Beer Run Ever film review — a fizzy, yeasty brew](0f45ee6a-19c3-481f-9e94-f3f7b2252ea0.md) · *ft*
 - [Midwives film review — complex portrait of a Buddhist and Rohingya odd couple](8b572a27-ef77-4ea1-b675-69daa30151c0.md) · *ft*
+- [Pressure builds on Truss to do a deal on Northern Ireland](1e4f448f-d884-45b1-9f8c-f8173fd7b3e1.md) · *ft*
+- [Currency markets are about to learn a lesson in defying economic gravity](80114cc8-9aef-43ab-b67d-a99efd9a50dd.md) · *markets* (martin-wolf, gillian-tett)
 - [FirstFT quiz: the week in news](8874a84a-89a1-49d5-a4eb-d147e98533d9.md) · *ft*
+- [Criminal barristers to vote on new legal aid pay deal to end strike](baa8bdda-2043-4a41-95ea-aa1aec111a9e.md) · *ft*
+- [Kwarteng must publish UK economic forecasts by end of October, senior Tory urges](d16a37b5-b3e8-4ff7-9e13-23c900157340.md) · *ft*
+- [Bed, Bath, and Beyond: retailer fights against reckoning](89baae7d-f393-42af-8607-c9862ca012df.md) · *lex*
+- [Who was watching the time-bomb in the pensions industry?](8eef221f-7caa-432c-a4c1-d36b2174f919.md) · *markets*
+- [Spectre of return to austerity raises alarm in Whitehall](b2b69e74-311a-46ff-a1c4-81b1880fd6f8.md) · *ft*
+- [Russian oligarch Oleg Deripaska charged with violating US sanctions](92f0690e-97f9-4925-9652-653d4e025e8d.md) · *ft*
+- [Meta announces hiring freeze amid advertising slump](c2b625ce-ce6a-4fbf-ade5-697e9f5a7062.md) · *technology*
+- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](0da19418-65fc-4e88-a860-89583d928957.md) · *ft*
+- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](1725832b-0440-49ee-b08e-3b91eeace8cf.md) · *ft*
+- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](1d17e077-9daf-4f47-bd06-fd1199886679.md) · *ft*
+- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](27a96e8c-a426-48a4-9479-e8773791647a.md) · *ft*
+- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](5e61df39-4f47-4ee7-afe5-c31d7d69de78.md) · *ft*
+- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](7019b84d-9230-4d3c-8e79-3d3b36a9e511.md) · *ft*
+- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](7d901142-04bb-4370-a89f-ea31719a7051.md) · *ft*
+- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](9a605cae-7ee2-4182-81a9-35410315095f.md) · *ft*
+- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](9c1278b6-26a9-4121-8409-2c8d83a267d0.md) · *ft*
+- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](a2ae4e22-ab22-47c3-a9be-6bc58d7095c8.md) · *ft*
+- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](ae5d4d23-fb5f-4778-a6bf-eb76890ab5d8.md) · *ft*
+- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](b840a25c-e566-4c82-9420-80c76cae2ad8.md) · *ft*
+- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](dc2ba944-99fd-48da-b169-9353e187e713.md) · *ft*
+- [Live news updates from September 30: S&P downgrades UK outlook, UK pension funds sell off assets](f443cfab-1d17-4d18-b274-01042270abb8.md) · *ft*
+- [Letter: It may work for private equity, not for a country](a20a1a35-3e30-480b-ba3f-c9f50750477c.md) · *ft*
+- [Letter: Reforming Solvency II rules is not a free lunch](58031bda-92c1-4cb8-949d-4d2391fe2d87.md) · *ft*
+- [Letter: King Billy’s statue is just the right size](a0b4abc8-6ff1-4194-922c-a9c37c740c2a.md) · *ft*
+- [Letter: Asimov’s laws of robotics should also apply to AI](5d0d39a0-10b6-425a-9520-875f4dc69714.md) · *ft*
 - [UK faces ‘public health crisis’ this winter, charities warn](4c874dde-a01d-4da8-ab13-6b6f1ee7fee9.md) · *ft*
+- [King Charles to appear on UK coins before Christmas](6391333b-ee0a-40bd-8848-6e14477067da.md) · *ft*

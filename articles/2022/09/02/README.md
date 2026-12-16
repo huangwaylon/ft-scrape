@@ -1,6 +1,6 @@
 # 2022-09-02
 
-145 articles · [September 2022](../README.md)
+146 articles · [September 2022](../README.md)
 
 - [Russia closes down Nord Stream 1 pipeline supplying Germany](7cc543c6-b5c6-43cd-ae65-0dafce9cebde.md) · *ft*
 - [Letter: You’d think Republicans would hate Texas blacklist](07f585c6-c835-4faf-9ddb-b0507d0fa203.md) · *ft*
@@ -103,6 +103,7 @@
 - [The Lex Newsletter: EV-erything everywhere](916f9a11-8b6c-4a2d-8a27-496570a0ab3e.md) · *lex*
 - [Is the city’s future wooden?](b58b6690-20d4-4628-8e90-845df601d8c0.md) · *ft*
 - [Cuttings edge: how to propagate plants at low cost](96b18598-2f93-455a-864f-3a642e0ce492.md) · *ft*
+- [My memories of Gorbachev in the 1980s](a80a2c69-bd6a-4b16-a549-8a825ae37a9f.md) · *ft*
 - [FBI found over 100 classified files at Mar-a-Lago, new documents show](cb8ea920-b5a9-45ea-bc58-0a24d18253ed.md) · *ft*
 - [‘Brutal’ leadership contest leaves Conservative party wounded](412cb99d-f3c2-49ee-8aac-1fabef81655f.md) · *ft*
 - [The silver lining of the Federal Reserve’s interest rate increases](bfe0229e-061d-4568-a9cd-9e6c738b0fab.md) · *ft*

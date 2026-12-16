@@ -1,6 +1,6 @@
 # 2022-08-26
 
-133 articles · [August 2022](../README.md)
+138 articles · [August 2022](../README.md)
 
 - [Letter: Let’s be realistic about hitting inflation targets](846305df-6135-4d26-97e1-74696e8c0731.md) · *ft*
 - [Letter: Russia is a black comedy — but with nuclear weapons](309a6d6a-1d87-4b50-96a1-f0623a0096ff.md) · *ft*
@@ -67,6 +67,8 @@
 - [UK bus users face ‘significant’ price rises over surging fuel costs](45213142-fd8d-49ac-b37f-f4ffdae9700a.md) · *ft*
 - [‘Stalemate’ is far too generous to Putin](f58bb532-18d0-443d-b608-f28288443702.md) · *martin-wolf*
 - [FT Weekend Quiz solutions](07a97316-90a5-4580-85d5-09f281ec91cc.md) · *ft*
+- [FT Weekend Quiz: Henry VII, ‘1989’ and ‘The Sound of Music’](f2d7ce40-b05c-449a-b2e6-1ea97befe6e4.md) · *ft*
+- [Don’t mess with ESG in Texas](e9696498-cb5b-4106-91e3-648ac91bf17c.md) · *markets*
 - [FT Weekend Magazine Crossword Number 604](2fe1713a-e5e2-46a9-8617-068acf139294.md) · *ft*
 - [Miguel Zenón imagines pre-Columbian histories in Música De Las Américas — album review](fad190dd-2d75-47cc-b9ae-772eeccf0c0e.md) · *ft*
 - [Is EM corporate debt a good house in a bad postcode?](bf035417-85ae-41b5-9cd9-debed1852449.md) · *alphaville* (markets)
@@ -89,6 +91,7 @@
 - [Large jump in number of Ukrainian refugees securing work in UK](aff14825-189e-48fd-925e-0948d80185c0.md) · *ft*
 - [Using the ‘Pottery Barn rule’ in the Treasury market](99be37bf-af8e-495c-a621-88e009addd22.md) · *alphaville* (markets)
 - [Climate graphic of the week: China coal power generation nears record during heatwave](e63d5a2a-1843-4d8e-9b6f-8f7610d86ef1.md) · *ft*
+- [Peloton/gyms: heavyweight chump must dump iron to get fit](f0bcdf33-f508-425d-b4b6-87b9c350b6ec.md) · *lex*
 - [OpenText/Micro Focus: rolling up the roll-up reduces London’s tech appeal](7ddb0f7b-dbc9-44ad-b289-ff298694cc20.md) · *lex* (technology)
 - [Premier League’s summer transfers break all-time record](704ec365-1642-4e62-809d-0d0400921015.md) · *ft*
 - [Aviation recovery boosts earnings of UK satellite operator Inmarsat](3bf04f94-029e-4094-8f23-e5411cb78d7c.md) · *ft*
@@ -97,6 +100,7 @@
 - [‘People are going to die’: verdict from front line of Britain’s energy crisis](8e17a6e2-07e9-4fba-b8c7-ec1cbab6c21c.md) · *ft*
 - [My garden’s post-drought postmortem](520faf71-a4f0-47e9-9837-c5ec926ab6da.md) · *ft*
 - [Total sells stake in Russian gasfield following military jet fuel claims](73e8618e-79d4-4cd7-bc8f-767975681649.md) · *markets*
+- [Investors’ Chronicle: PureTech, RM, Wood Group](fb4fa005-4b46-4e89-8a85-ba35fdd9f5e4.md) · *ft*
 - [Frieze Seoul’s arrival crowns South Korea’s rapid art-market rise](21908e67-cbe5-4734-be72-218159ddccab.md) · *ft*
 - [Galleries and auction houses at loggerheads in Seoul](4bd82da6-ccb9-4376-b649-e94626272a5e.md) · *ft*
 - [Directors’ Deals: Segro chair puts faith in big boxes](54664342-680e-4ca3-826c-f20dae9b617f.md) · *markets* (equities)
@@ -117,6 +121,7 @@
 - [Letter: Generation X had its lightbulb moment long ago](0860fb6a-7b03-45a3-8298-9b9c8af8a110.md) · *ft*
 - [Letter: Where Morris dancers and Vaughan Williams do agree](bd27138e-d0a0-44ec-8f82-613cf97d5c5a.md) · *ft*
 - [Letter: Here’s Cohen’s ‘Hallelujah’, put in a whole new light](44be6554-1966-4622-9351-1122b4a1193c.md) · *ft*
+- [Letter: Tipping point](f0e4978c-5ef1-48e2-b113-685e5ebe51ea.md) · *ft*
 - [Correction: Feargal Sharkey](3aef3646-3528-45f6-acd3-e239c63e879a.md) · *ft*
 - [Letter: Reddy was in tune with Britain’s great fossil hunter](dd0187d3-e639-4f7a-9408-b0da6f3d3067.md) · *ft*
 - [Letter: Recalling the last Briton executed for blasphemy](02cb39d0-4434-4a0b-8dd6-c974dc092825.md) · *ft*

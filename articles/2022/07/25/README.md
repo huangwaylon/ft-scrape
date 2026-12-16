@@ -1,6 +1,6 @@
 # 2022-07-25
 
-142 articles · [July 2022](../README.md)
+145 articles · [July 2022](../README.md)
 
 - [Letter: NHS will struggle as long as chronic disease persists](6871a5aa-0260-4df2-a43b-ef048b357bba.md) · *ft*
 - [Letter: An out-of-court settlement is letting Musk off the hook](d0ef96d1-0267-4132-aaff-6110a748d4d7.md) · *ft*
@@ -109,6 +109,9 @@
 - [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](66bf01be-6495-488d-9c4f-704433c47214.md) · *ft*
 - [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](7146a095-bb1d-4f52-a448-6517e5ea3554.md) · *ft*
 - [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](72a5d490-e86e-4434-8f73-160061c6e838.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](855e3f4e-1cd8-44e2-9676-c5bff0dc0390.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](8c8befb4-9d13-48ef-9a94-9f6cda6a88fb.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](901d183d-8acd-4885-bd76-e80f9a893a96.md) · *ft*
 - [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](968fa276-3c81-425e-b349-368b617b8226.md) · *ft*
 - [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](9dc321a4-f870-41dc-aee3-875c4dbc85a2.md) · *ft*
 - [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](a811d55f-bf83-482f-ba99-b5330c4a4c27.md) · *ft*

@@ -1,42 +1,99 @@
 # 2022-09-27
 
-38 articles · [September 2022](../README.md)
+95 articles · [September 2022](../README.md)
 
+- [‘Sense of crisis’ has gripped South Korean chip industry, warns minister](8cb19bee-eb96-44b8-9474-bf25be979281.md) · *technology*
 - [China growth to fall behind rest of Asia for first time since 1990](ef425da7-0f94-484a-9f0c-40991be70ccc.md) · *ft*
 - [DocuSign: new CEO must help boost billings](e4bfb432-a1e0-4e06-9d93-b894f69e3af8.md) · *lex* (technology)
+- [UK suffering ‘drama discount’ on business investment](ca90264c-4dde-409c-a00a-2d5bb625df31.md) · *ft*
+- [How companies can ensure a Covid-free workplace](bdebb5ee-fb91-49d3-a36b-f35d490874cf.md) · *ft*
+- [The indy brands starting a running revolution](c0482999-7de6-4136-a972-7a9e462bd96a.md) · *ft*
+- [Edward Sexton on the past, present and future of Savile Row](14ee9613-a313-49ff-abea-a42c108e7493.md) · *ft*
+- [Russians run and hide from Putin’s zealous draft officials](8f635d68-4cf9-445f-90fc-0811cef10c26.md) · *ft*
 - [Frankfurt: the perfect ‘15-minute city’](5217a3f2-fadd-4bd1-a44e-26d8b2890c8a.md) · *ft*
+- [The scramble for rare earths carries big geopolitical risks](a7bf7029-9374-4a77-88b2-b4c21c865cbd.md) · *markets*
+- [Intolleranza 1960 review — like a high school musical on a budget](d4b9b7c6-5923-43ff-b0d1-4764bd723f59.md) · *ft*
+- [Vivek Ramaswamy: the self-styled scourge of ‘woke’ boardrooms](8e36595e-3cc3-4654-b2e3-1f0fa55769ee.md) · *markets*
 - [China commodity trader woe a setback for Glencore](865451ca-5657-4290-a76d-89b3d5818d4e.md) · *markets*
 - [Porsche braves grim market but luxury valuation may prove elusive](f04f887c-fdaa-45bd-8e0b-0e517eb54cc0.md) · *markets*
 - [Policymakers want to help with inflation but risk making it worse](e14d2322-5c38-407d-8c83-c180843e776c.md) · *ft*
+- [Italy’s new far-right government](cca32eb0-d6c7-42ea-bbd3-61b5b5ae372d.md) · *ft*
+- [Inside John Fetterman’s brash social media campaign for the US Senate](a47fd5c4-d504-407b-bed7-bae52869418f.md) · *technology*
 - [French hostility frustrates Spain’s gas pipeline dream](074d5f67-beeb-493d-a97b-93986eefefbf.md) · *markets*
 - [Five data stories to cheer you up](639e30c6-1569-4933-b75f-a373052af526.md) · *ft*
+- [Slouching Towards Utopia by J Bradford DeLong — fuelling America’s global dream](a6b2198f-6c37-43aa-9638-063e4a6ca08c.md) · *ft*
+- [Renminbi falls against dollar despite new support measures](43744298-7303-43f6-932a-c985f34680c8.md) · *markets*
 - [How Europe can adapt to living without Russian gas for years](e192f020-d53e-4a0f-9e17-301d44eadcff.md) · *markets*
+- [Do Kwon says he is not hiding as crypto manhunt intensifies](33da9659-0644-4316-8837-5c786c00dc31.md) · *markets*
 - [Sympathy for the Dimon](d51c719b-0f57-4baf-8a17-c78a2103d0b5.md) · *alphaville* (markets)
 - [Further reading](2a312f45-5ed2-4e17-86d2-e6404f81fec1.md) · *alphaville*
+- [Protesters march on Japan’s parliament to criticise Shinzo Abe’s state funeral](9a93ef27-ca33-4c96-b919-d1b213d2d3c9.md) · *ft*
+- [Denmark, Germany and Poland warn of ‘sabotage’ after Nord Stream leaks](85f24052-10a6-48de-8eb1-7a6f8be95759.md) · *markets*
+- [SSE pledges to reinvest windfall profits in UK energy assets](b329b16f-401c-48d7-a5f8-da36d68f9de7.md) · *ft*
 - [Helena Morrissey quits as AJ Bell chair after FCA blocks board role for founder](705df42f-ffad-4e78-afa1-b82f52346477.md) · *markets*
 - [Biffa accepts lowered £1.3bn US private equity bid](beca5d60-efca-41a7-9441-5566ee2d63f5.md) · *markets*
+- [The FT Alphaville Pub Quiz: Resurrected](c9327788-2fe0-49f4-bb01-68ea584a5c41.md) · *alphaville*
+- [Money Clinic podcast: the mini-budget’s maxi impact](786f0be0-2f96-4795-988d-7fe29f6e1634.md) · *ft*
+- [Saga cuts forecasts as inflation drives up cost of claims](5dca322c-0b9b-4c74-9de6-d3f185ef1db4.md) · *ft*
 - [What happens when a supermodel meets Sunspel?](aecf6796-dd1a-4987-abe9-5f8c1aa0e378.md) · *ft*
+- [After the gold rush: a 4x4 adventure in the Yukon](38c4b345-c285-4288-8491-eb9b738ce5d8.md) · *ft*
 - [Truss learns the hard way that Britain isn’t America](bd511177-f2a3-4787-937a-f67856e09c4e.md) · *ft*
+- [Lethargic green rollout leaves Paris targets ‘close to vanishing’](542daf6f-c16c-43e0-adba-3757750e4216.md) · *markets*
 - [Burberry’s British pivot](9757e3c2-7217-4e8d-8d8f-9785b42c66c8.md) · *ft*
 - [Chinese carmaker Nio warns energy crisis slowing European expansion](e4739790-b0fc-48e6-8f81-2759f4275253.md) · *ft*
+- [Technicolor: complicated script for Hollywood reboot](7d3d0332-819b-4202-882a-c7b9def0b4ca.md) · *lex*
 - [FTX US wins auction for Voyager Digital assets with $1.4bn bid](a00f4604-7a63-4d39-8a9c-6fe279f9322f.md) · *markets*
+- [Kwasi Kwarteng seeks to reassure City bosses and MPs over economic plan](95dd83b5-5c15-4fdd-93f9-545b8b489acc.md) · *markets*
+- [Why the UK cannot intervene to prop up sterling](92b848f5-cf1f-43b6-9df5-e83df5353b6d.md) · *alphaville* (markets)
+- [Liz Truss U-turns on chief of staff employment terms](e2497283-1f81-4297-a653-cff7dced0479.md) · *ft*
 - [Eurostar raises prices as it struggles with Brexit border controls](b42c3975-6c94-41df-aee3-97d6c563456b.md) · *ft*
+- [Labour plans state-owned UK clean energy company](11d09714-5a5b-49d7-9375-f7d8183c3f66.md) · *ft*
+- [HSBC, Santander and Nationwide suspend and reprice UK mortgages](9c86c4eb-f111-4d38-a796-9da92b0d041d.md) · *ft*
 - [Credit Suisse loses top dealmaker to Citigroup](7f67de02-407c-41bf-aeb5-aa823c8d02c2.md) · *ft*
+- [Revolut receives green light to run UK cryptocurrency business](2fe924e8-1fc2-4f98-9c3f-b0eff70b2174.md) · *markets* (technology)
 - [Treacherous path ahead for Bank of England and markets](ab59b572-acc2-4ad8-989d-a6e5a4ca4c1a.md) · *markets*
+- [Kazakhstan and Georgia welcome Russians fleeing conscription](00ee8cef-446b-4042-9278-a7603965a698.md) · *ft*
+- [Why the strength of the dollar matters](daf5c774-fb7f-4ef3-a4ba-c92e3b373066.md) · *markets* (martin-wolf)
 - [The enduring power of playing cards](17bcec2e-74a1-4a1d-a9ca-5676276f0c8e.md) · *technology*
+- [Nigeria raises rates by 150 basis points as inflation surges](cfedc391-ca24-43ea-b012-207263872b33.md) · *markets*
+- [Deflecting asteroids is only one thing on humanity’s worry list](3ab38430-385e-4bf7-ba93-3658234712fa.md) · *ft*
 - [Giorgia Meloni’s victory merits concern but not panic](47c970ab-72a1-4072-aefe-3520b353993f.md) · *ft-view*
 - [Jump in mortgage rates threatens UK property price crash](ca2c6745-a4c0-4bdf-9d15-3923d8ccb56d.md) · *ft*
 - [Joe Biden warns Floridians to be ready to evacuate as Hurricane Ian nears](43fe17f8-95bb-4a1f-b9ed-6ca8a815e6ca.md) · *ft*
+- [Pound sterling: a pity parity](43eebdfb-85f5-4c9f-ad05-5b92e69921fa.md) · *alphaville* (markets)
+- [Wall Street banks to pay $1.8bn over messaging violations](c86c5ee6-8018-43fa-a0da-d5570876f84a.md) · *markets*
+- [Office slackers: the truth about doing nothing at work](4b87db45-d677-449b-88d5-64c821d44f2e.md) · *ft*
 - [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](0255ba69-df87-4b6f-b1b6-9a694c291181.md) · *ft*
+- [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](193ca6e4-af0b-437e-b139-1015d80ec4fd.md) · *ft*
 - [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](25cf1451-bd92-45cd-a3e6-78ffbc232d46.md) · *ft*
+- [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](3a1a5a16-ac75-43c2-ad21-38dc50f4ba5d.md) · *ft*
+- [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](3ad345dc-0131-47a1-a05d-769e78d0bdff.md) · *ft*
+- [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](463a8605-b632-41d1-beea-90ea2b1f067f.md) · *ft*
+- [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](50023ba1-dfc2-4c31-b376-7e87140504e5.md) · *ft*
+- [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](5a937b37-2f10-4b3b-b4bd-7d7ff7302232.md) · *ft*
+- [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](64fd153c-fa6c-4b23-8424-3dfbdde2d22b.md) · *ft*
+- [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](6edba297-3ff9-49e0-8abc-5988a5d365ff.md) · *ft*
 - [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](6ff97fb0-73cf-4e64-95f2-8da9fdf9b335.md) · *ft*
+- [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](718bae75-d750-4d4c-8a1f-0ff0e3111e13.md) · *ft*
+- [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](8ccfa8f9-9ae1-4095-850e-8fc10f0fc147.md) · *ft*
+- [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](977fe861-3b20-4106-83cf-1a23e559bf05.md) · *ft*
+- [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](a78b42c1-499a-4963-8f74-9f73f7e83a77.md) · *ft*
+- [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](b534b3bf-13b4-4e16-bac1-03a7b71e27d2.md) · *ft*
 - [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](b8c5c57b-2a49-4c32-9e1d-9b680093d7d6.md) · *ft*
+- [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](c96ff3c9-7d25-4eaf-8311-d169f6cae97b.md) · *ft*
 - [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](cbd20736-147b-4f84-b054-3de8d5407c18.md) · *ft*
 - [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](cde0b8b9-5122-4a02-ae72-afdc6b0175bb.md) · *ft*
 - [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](dafd7762-6c42-41dd-aac5-ba85027cc330.md) · *ft*
+- [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](df68a932-12f2-4cbc-8908-5f313a1ce648.md) · *ft*
 - [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](e7e0f8b3-4e44-4325-8efa-b7290e3ab56e.md) · *ft*
 - [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](ec82b5c7-6711-4291-a176-b49cb42efa58.md) · *ft*
 - [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](efcc1347-92e4-42f6-87b2-dc75da246984.md) · *ft*
 - [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](f2c33338-550a-4b98-8cb7-eced3cf43f41.md) · *ft*
+- [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](f4c5b99f-a10b-486d-a60f-bca8c812dce4.md) · *ft*
+- [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](f776131a-10d5-425c-9969-2d0213d0d880.md) · *ft*
 - [FT Crossword: Number 17,211](fd0b2260-1b5f-440e-80ba-8d22d03c7ebd.md) · *ft*
+- [Letter: Tycoon predictions about Italy poll may be overdone](41f277d3-caac-48ba-9300-92860d44302f.md) · *ft*
+- [UK health chiefs push vaccine drive as winter ‘twindemic’ concerns rise](61520982-0759-4d5a-b621-f7bae7cd5231.md) · *ft*
 - [‘Serious headwinds’ risk hitting small companies, warns British Business Bank](5ac42c33-302f-4f10-a77b-9b2de1309693.md) · *ft*
+- [Joe Manchin pulls divisive permitting proposals from US spending bill](518cbc03-a203-4abe-9cde-99cd463c7bd1.md) · *markets*
+- [Amazon: Prime Day II is an attempt to fill up empty warehouse space](b76ba818-9ce9-4b09-a738-eceac68fd7d4.md) · *lex* (technology)

@@ -1,12 +1,16 @@
 # 2022-09-12
 
-105 articles · [September 2022](../README.md)
+149 articles · [September 2022](../README.md)
 
 - [Letter: UK lockdown decisions deserve to be scrutinised](dadad2d5-2712-4a94-904d-cec0c78e9789.md) · *ft*
+- [Letter: Rees-Mogg promotion is relief for civil servants](5655363f-6119-48bd-b6b8-97710479c430.md) · *ft*
 - [Letter: A panacea only in the minds of forgetful leftists](0a6d0c5e-1bce-4146-b2db-0debca1f2ddd.md) · *ft*
 - [Indonesia’s president Joko Widodo to consider ‘all options’ on Russian oil imports](36ae2708-5d41-416e-b6dc-1df4c9b76e9f.md) · *markets*
+- [Renminbi heads for record annual fall against dollar](f015865f-b50d-48e9-bc10-4ae998fd3063.md) · *markets*
 - [Letter: Treasury dealt inflation blow with ONS ruling](a08e2e98-9ea7-4eb4-ae60-739e7d6ad426.md) · *ft*
+- [Letter: California Air Resources Board has issues to address](9543603a-3717-44c0-8448-0071ce23b2a1.md) · *ft*
 - [Letter: Why this is an opportunity to knock Bloomberg off its perch](f229d474-23eb-4945-bfbb-1d834aa2825d.md) · *ft*
+- [Insurance brokers walk away from Carmichael coal mine in Australia](b30d88b0-56b5-43ff-9ec1-83aced10e46f.md) · *ft*
 - [Brussels offers to reduce Northern Ireland border checks](6840d753-6675-4c13-b222-ade281840fa6.md) · *ft*
 - [Will the Fed really sell its mortgage bonds next year?](1a2e829e-de82-4083-abcb-ceeb46a456c4.md) · *alphaville* (markets)
 - [Don’t be indispensable at work — it’s a terrible trap](af2f0766-9884-40af-8986-5aa7155006b5.md) · *ft*
@@ -18,9 +22,17 @@
 - [Three European metaverse ETFs launch in two days](43c7c33f-4233-4a84-98c0-e4c049e1d780.md) · *markets*
 - [Students in limbo as crisis grips Nigerian universities](287e93cc-877a-4fb7-bc0c-9f0c82025ed5.md) · *ft*
 - [US criticised for rolling out Covid boosters without human trials](92d52780-14c8-49a0-937b-a7722363254f.md) · *ft*
+- [New York Philharmonic’s Deborah Borda steps down on a high note](3ed8cdde-4604-4af0-94f1-732291e5f16f.md) · *ft*
 - [Fine Gorilla Person podcast explores how a science project went ape](848c3d07-588d-49a7-81b3-542e3b0be345.md) · *ft*
+- [Energy crisis should spur regulatory overhaul](a6a0e006-debb-4dfc-8b37-0391cbbf0506.md) · *ft*
+- [EY’s challenge just beginning after leaders sign off on historic split](6cd00047-99a2-4d5a-bec9-585195eea2b1.md) · *markets*
+- [Arki Busson’s LumRisk suffers exodus of senior staff](bc06ad71-3f80-4328-91cf-ca5e8a70c303.md) · *markets*
+- [Who will pay for the shift from efficiency to resilience?](7dd4c3f0-0a8e-49ce-8022-9c8d75af3e3d.md) · *ft*
 - [Inside Charvet, the original Parisian shirtmaker](7501c5da-f02c-4124-9988-3a6ef20666f2.md) · *ft*
+- [King Charles and the royal finances](87ae36cb-57da-4210-8e0f-1faecb2ef8bb.md) · *ft*
 - [French left puts pressure on Emmanuel Macron over energy crisis](8aac9e54-86d8-4477-afcb-910e79dc1c22.md) · *ft*
+- [The Merge: a blockchain revolution or just more hype?](88518bc5-3af4-41c3-99b5-c0cd0ba69ab9.md) · *markets* (technology)
+- [Wall St jobs are hot again as tech and crypto sectors lay off staff](fa956177-5daa-43fd-8a64-79f5eebcc309.md) · *technology*
 - [Discovering New York’s high-end Korean food scene](43fb474f-1845-4cb2-89b7-0742d40dac07.md) · *ft*
 - [King Charles and the royal finances](ca386aa8-214e-4f04-aad2-71807966032b.md) · *markets*
 - [Asset Management: Vanguard closes in on BlackRock’s ETF lead](f458ed0e-7a3b-4e84-b5db-170ee23ef7e9.md) · *markets*
@@ -28,6 +40,7 @@
 - [Sentiment is not quite as bad (ie good) as it seems](0a5b0031-ec77-4d1b-80df-366d86f85666.md) · *unhedged* (markets)
 - [Live news updates from September 12: Russia says war will continue after territory loss, King Charles pledges ‘selfless duty’](02172053-60c4-4a8c-8bca-2607368c91d9.md) · *ft*
 - [Live news updates from September 12: Russia says war will continue after territory loss, King Charles pledges ‘selfless duty’](18d21c0c-935f-41ba-a028-5cefd149bd2b.md) · *ft*
+- [Live news updates from September 12: Russia says war will continue after territory loss, King Charles pledges ‘selfless duty’](1936de99-cde8-44b9-98a6-d225ff595d67.md) · *ft*
 - [Live news updates from September 12: Russia says war will continue after territory loss, King Charles pledges ‘selfless duty’](2338795b-d0b9-4c33-89b5-bab8ebc54e7d.md) · *ft*
 - [Live news updates from September 12: Russia says war will continue after territory loss, King Charles pledges ‘selfless duty’](45052f1d-89a4-43ef-8172-f4d750fcf122.md) · *ft*
 - [Live news updates from September 12: Russia says war will continue after territory loss, King Charles pledges ‘selfless duty’](45899ee0-0a2a-4e18-9069-3805ef4a789f.md) · *ft*
@@ -36,14 +49,21 @@
 - [Live news updates from September 12: Russia says war will continue after territory loss, King Charles pledges ‘selfless duty’](569ba593-709c-4aa3-9ec6-cd52bd372352.md) · *ft*
 - [Live news updates from September 12: Russia says war will continue after territory loss, King Charles pledges ‘selfless duty’](60d92c77-b050-4417-a8ed-07c66131f2b5.md) · *ft*
 - [Live news updates from September 12: Russia says war will continue after territory loss, King Charles pledges ‘selfless duty’](70ed3bc8-7784-425c-94bb-9e7d05028ddd.md) · *ft*
+- [Live news updates from September 12: Russia says war will continue after territory loss, King Charles pledges ‘selfless duty’](81dd2acf-493c-40a5-af1f-20be0141e920.md) · *ft*
+- [Live news updates from September 12: Russia says war will continue after territory loss, King Charles pledges ‘selfless duty’](8966bf99-bb7b-48ad-bf87-d95d02a19ac1.md) · *ft*
 - [Live news updates from September 12: Russia says war will continue after territory loss, King Charles pledges ‘selfless duty’](8c5062dc-0084-4813-8c3b-4a8f36e97a2b.md) · *ft*
 - [Live news updates from September 12: Russia says war will continue after territory loss, King Charles pledges ‘selfless duty’](981e9345-6a22-4c14-8037-32cf30ac0b3d.md) · *ft*
+- [Live news updates from September 12: Russia says war will continue after territory loss, King Charles pledges ‘selfless duty’](9ccfdc56-2b3d-418b-8dcd-c516733541ad.md) · *ft*
 - [Live news updates from September 12: Russia says war will continue after territory loss, King Charles pledges ‘selfless duty’](bfb42099-2617-4d4d-9773-ce192d662787.md) · *ft*
 - [Live news updates from September 12: Russia says war will continue after territory loss, King Charles pledges ‘selfless duty’](daf0d214-deb6-488a-9158-844f541c6770.md) · *ft*
 - [Live news updates from September 12: Russia says war will continue after territory loss, King Charles pledges ‘selfless duty’](eedf5962-da8e-48d1-8fb9-a6a6a215bd6e.md) · *ft*
 - [Live news updates from September 12: Russia says war will continue after territory loss, King Charles pledges ‘selfless duty’](f23693f5-b0b2-476a-9604-eb4511ccb541.md) · *ft*
+- [Live news updates from September 12: Russia says war will continue after territory loss, King Charles pledges ‘selfless duty’](f3150663-c39f-4296-805f-833f064831ad.md) · *ft*
+- [Live news updates from September 12: Russia says war will continue after territory loss, King Charles pledges ‘selfless duty’](f3291ca9-3e9f-4dd7-b4c2-1a08a9ef6e45.md) · *ft*
 - [UK economy stagnates as cost of living crisis hits spending](04edffac-85c0-4ce9-8ef6-0539d537ce08.md) · *ft*
 - [Further reading](c15f69f4-0392-4e55-acbe-7cbfa2346867.md) · *alphaville*
+- [Rupert Soames to retire as Serco chief](f2b51e87-32bb-4464-9856-61b2cbc955af.md) · *ft*
+- [Barclays vs DB](d2d700e8-ebeb-49fa-9b0d-d0b81f9b7800.md) · *alphaville* (markets)
 - [Electrolux warns on profits as inflation hits demand for appliances](a670a7ad-2b9e-4634-8a05-33cef7419f31.md) · *ft*
 - [King Charles III defuses criticism, hinting that the heir can have opinions](458425b0-654b-43f7-a5b1-1ac916b78c8e.md) · *ft*
 - [Educational publishers warn government body will hurt business](4f0a2ff1-4165-4a8a-970d-2841e5cbe74e.md) · *ft*
@@ -52,28 +72,43 @@
 - [Classical music to calm the mind](bfc74f1b-1aa1-4dcd-b46a-75b90715bdd2.md) · *ft*
 - [Colombia plans environmental licences for mining exploration](21e72466-fcbd-43d8-ab8c-9c66f00d5c1c.md) · *ft*
 - [A look inside the ECB’s climate strategy](d663856c-f432-4d49-805a-4a469fe7811b.md) · *markets*
+- [China’s emergency lending threatens to undo progress on debt relief](81ff5280-8b64-4cde-ba29-087ad9992eb7.md) · *ft*
+- [Russia to press on ‘until all the goals’ achieved in Ukraine, says Kremlin](98519e8a-576f-4e12-a5e2-1652d05cd9da.md) · *ft*
 - [My flight home with an ‘Isis Beatle’](b2469068-ba40-467f-a916-7c2e6e2befa0.md) · *ft*
+- [The London Design Festival marks a ‘golden age of creativity’](9505a936-6155-4037-9aa3-30b51574dc6a.md) · *ft*
 - [The home in 50 objects from around the world #45: the pressure cooker](e6181064-5714-4379-98c7-81c862b3fe38.md) · *ft*
+- [Why the paulownia may be the tree of the future](453824d0-7e80-4ae7-9857-3de8c2ba76be.md) · *ft*
 - [Ukraine’s advance boosts calls for more western weapons](bab05be8-8200-4804-b45f-00dcd65cd044.md) · *ft*
+- [Australian watchdog investigates Entain over anti-money laundering controls](f70be70e-3b05-40ad-ad5e-7b8e44e2d08c.md) · *markets*
 - [Best new books on climate and the environment](bcf69747-f55f-4757-a13b-8f88267ae246.md) · *ft*
+- [King Charles vows to uphold ‘precious principles’ of UK democracy](c123153a-4976-4487-b97f-68333eabefc3.md) · *ft*
 - [Germany outlines aim to take up leading military role in Europe](3b94f86a-9b4b-4e62-9de9-f8487e5c820e.md) · *ft*
 - [Serco/Soames: defensive qualities of stabilised Serco have a downside](b7ee3291-94fa-41a1-ba52-f37d2019624e.md) · *lex*
+- [De La Rue: cash printer needs to do the same for its shareholders](8e118fb7-139f-4943-96b4-8d6fdf874e25.md) · *lex*
 - [German economy to contract as energy crisis hits consumers, warn analysts](c0a2b3a8-eea8-42b6-908b-bb89a77b9259.md) · *ft*
 - [Philips: sleep devices could mean costly problems lie ahead](915db27d-1e70-46c1-bf15-0a7a3c828ecf.md) · *lex*
+- [Ukraine’s war economy urgently needs more international support](c91c6c1c-e73c-4314-9fae-106b45ca4fdb.md) · *ft*
+- [Antony and Cleopatra at the San Francisco Opera — world premiere unites John Adams and Shakespeare](2d88967e-9523-4f58-9fd6-fba1afe8f5b3.md) · *ft*
+- [Reinsurance: a microcosm featuring catastrophes, inflation and capital flight](87246d4d-33a7-4daf-bcc3-907e69c8b06d.md) · *lex*
 - [The ‘success sequence’ for life should be treated with caution](68737aea-7963-4603-8fd8-ba51c3a4adac.md) · *ft*
 - [Goldman Sachs plans job cuts as dealmaking dries up](1398e9f5-8e93-4134-ad37-fb5ea78ae7bf.md) · *ft*
 - [Why perfumers are hitting the bottle](20d94121-d054-46c1-af47-8369d4433f77.md) · *ft*
 - [Number of UK over-65s in work hits record](8a08dfe3-88c4-47dd-bee6-846ede810448.md) · *ft*
+- [No short-term solutions to inflation](d9e91aeb-e205-4166-918c-33f0b0fb8d75.md) · *ft*
+- [Hedge funds: Och will not be the last to challenge pay in tough sector](bd28709a-1b29-4d8c-a626-1d825149b980.md) · *lex*
 - [Welcome to the FT’s new fintech newsletter](4b423757-5290-4e85-9ae9-42674d3fd155.md) · *markets* (technology)
 - [King Charles and Liz Truss face the challenge of upholding Britishness](e5e61657-2ac4-4b63-87ef-fece078466fd.md) · *ft*
 - [Kyiv’s troops turn the tables in north-east Ukraine](17734b70-337e-479e-a75a-67b6508fc048.md) · *ft-view*
+- [Timothée Chalamet and the calcified state of menswear on the red carpet](7f8cee54-5af5-4654-8f76-78ca7f7b377a.md) · *ft*
 - [Kwasi Kwarteng tells Treasury to focus ‘entirely on growth’](9499e716-65f3-46b1-a061-99ffdc06236a.md) · *ft*
 - [Former Sky executive picked to lead City reforms](bde397a7-d158-4520-b5e1-9a94f262a7fb.md) · *markets*
 - [UK trade deficit widens while exports to EU hit record high](47fe0d2a-6e87-4f30-8212-3b37f7f099e4.md) · *ft*
+- [Russia’s budget surplus evaporates as energy revenues shrink](d9cdc51f-5fe3-4f4a-b0e8-054ef21a2a6e.md) · *markets*
 - [Link ‘likely’ to face £300mn penalty over Woodford fund collapse](54fec97b-f823-488f-ab09-7aa0ecb8a8c6.md) · *markets*
 - [Peloton chair and co-founder John Foley resigns](085a1a9d-0488-44ee-bba4-79a7f29ee740.md) · *ft*
 - [Jeff Bezos’s Blue Origin rocket bursts into flames during uncrewed mission](b8d2af16-83d7-43b2-886c-fc3bdf19e199.md) · *technology*
 - [Qatari telecoms group Ooredoo to exit Myanmar, following Norway’s Telenor](192023a6-b393-4a94-ab30-f8b832b8bbb7.md) · *ft*
+- [Ukraine faces ‘tough fight’ even as Russian forces retreat, says US](ee62788a-8191-48e2-87ee-e455614d58ca.md) · *ft*
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](0f28a2b5-4ef3-45b1-ab28-6092d5e5d0fa.md) · *ft*
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](100901d0-3de0-495e-8f8e-b37fe640bbb4.md) · *ft*
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](10f81abc-b43b-4674-bf8c-87058812dcc7.md) · *ft*
@@ -86,24 +121,33 @@
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](5b475a8e-6364-4933-a406-d31dcffdd842.md) · *ft*
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](6048e5c8-b422-41b6-9e90-8c2d6f512745.md) · *ft*
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](6116fa3b-666f-40c0-addd-139c98550881.md) · *ft*
+- [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](6ca07807-7054-48f1-a601-1739779408cb.md) · *ft*
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](76a0e2fc-ce1d-4066-8da6-cb522f48ba5f.md) · *ft*
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](7e2c693d-1655-4715-9cc4-358f099e23e1.md) · *ft*
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](7f3d0355-2eaa-4a74-a4c0-b66746bc455e.md) · *ft*
+- [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](81b9fe7b-f189-43ea-b873-a6d92f8b19e6.md) · *ft*
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](82df17a7-dfbc-472a-a44b-88bb40be9633.md) · *ft*
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](8417b05c-be7b-4f36-9cf1-352571a54fa9.md) · *ft*
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](8482360b-2664-4aa9-a992-684134bd570f.md) · *ft*
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](886bd010-f5e4-4099-a699-0ccd36b14854.md) · *ft*
+- [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](914c88bd-388b-4353-a931-71838833918d.md) · *ft*
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](9a2041b1-e764-476a-af3b-c3228d5dd114.md) · *ft*
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](a37829f0-e891-4f5f-b717-9b533c3e5b4d.md) · *ft*
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](a558653d-0026-4b0a-a1f1-4650c7c3fbbb.md) · *ft*
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](ad6351d7-61d1-45d5-b245-20852915c9e0.md) · *ft*
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](b0c111a6-209b-444c-8c18-4b562a05d94a.md) · *ft*
+- [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](d407259e-1ef7-40fd-932c-23e51c9fd080.md) · *ft*
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](d552dd15-2bd1-4389-83e8-3fc76ee69ee0.md) · *ft*
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](e5e09198-f391-49b1-aae6-e98874aec1e2.md) · *ft*
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](eae11284-f6ed-44d4-a4c1-a45ab4f4649d.md) · *ft*
+- [FT Crossword: Number 17,198](c47776ad-bdca-4501-a3ba-49adeb514d1b.md) · *ft*
 - [Letter: Person half her age would have balked at the request](4f0a7cec-702b-4f2b-8766-4d12904fe053.md) · *ft*
+- [Letter: A Commonwealth official applauds her contribution](e78c703b-213a-4a72-ab82-a387096edbe3.md) · *ft*
 - [Letter: Elizabeth II was a Daoist, but without knowing it](89ecf01e-31bb-4b14-8a73-67602a337c3a.md) · *ft*
+- [Shareholders challenge India’s new crop of listed tech groups](354df35a-7e80-48ca-8512-84add9f1e908.md) · *equities*
 - [US struggles to mobilise its East Asian ‘Chip 4’ alliance](98f22615-ee7e-4431-ab98-fb6e3f9de032.md) · *technology*
 - [Xi Jinping aims to reassert China’s influence on first foreign trip since Covid began](96ac9196-7911-425e-ba5b-ec927381e1cf.md) · *ft*
 - [Hong Kong property groups get flexible as office space glut grows](6d9fe837-1274-49d2-b25f-1fbd5ebf3f02.md) · *ft*
+- [Letter: Don’t forget Scotland’s role in preserving the Crown](fd89be7a-a19f-429c-aadd-0d4c30d5e665.md) · *ft*
+- [Letter: What the Queen can teach business leaders](6d834810-b148-4e5b-b3ff-fdc753c0f898.md) · *ft*
 - [Sam Bankman-Fried made $45mn bet on SkyBridge with crypto strings attached](57407389-a4c6-4d93-91c4-014853748540.md) · *markets*

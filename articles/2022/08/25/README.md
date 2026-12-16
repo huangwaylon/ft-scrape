@@ -1,11 +1,13 @@
 # 2022-08-25
 
-116 articles · [August 2022](../README.md)
+131 articles · [August 2022](../README.md)
 
 - [China’s distressed asset funds struggle to profit from collapsing property sector](d7cdd672-79cd-4487-9a37-b0abfa86dc04.md) · *ft*
+- [Tech IPOs: quiet market creates backlog of companies waiting to go public](a505a793-9601-485b-ac8a-55785f910b03.md) · *markets* (equities, lex, technology)
 - [Qantas unveils $280mn share buyback as air travel rebounds](d34ecb63-f3c7-4158-9d52-bde67f297815.md) · *markets* (equities)
 - [Amazon to close US telehealth service as it shifts sector ambitions](9b7cccf1-6f36-47fc-ba05-b37693a84219.md) · *markets* (technology)
 - [China unveils $44bn in new support to bolster battered economy](9ceb1b80-215b-4b9b-ab47-fb982a34273a.md) · *ft*
+- [Biden administration wins legal challenge to Idaho abortion ban](7135661a-2706-4e2e-9009-e611e3e39feb.md) · *ft*
 - [Trump kept 300 secret documents from his time as US President](617019b5-27bf-463d-98ba-9a822ea1f203.md) · *ft*
 - [‘A demographic time-bomb’: criminal defence solicitors warn sector is dying out](40658f6b-efaa-411d-89e2-b9376ad5391e.md) · *ft*
 - [Fashion designer Marios Schwab’s guide to Astypalaia](c4c7117c-e13a-459d-979d-5ab0a641e247.md) · *ft*
@@ -24,6 +26,10 @@
 - [Big budget blockbusters arrive amid fears of ‘peak TV’](0e95cf55-dda1-4f63-bb6b-bf475f974f30.md) · *technology*
 - [Hedge funds build biggest bet against Italian debt since 2008](5cef309f-9daf-4337-bdc6-f6b2ef8ffe02.md) · *markets*
 - [Joe Biden’s student debt cancellation triggers ‘inflationary fire’ fears](64cf6021-53a9-47c0-9880-df310765b82e.md) · *ft*
+- [Germany needs its very own Marshall Plan](a80d0bee-5840-44ef-8c29-a9f7ce342762.md) · *ft*
+- [Agustín Carstens: ‘It’s very important central banks let people know what is happening’](bac15cb3-bbc4-48bf-88d0-7b67ad4949e7.md) · *ft*
+- [Rich People’s Problems: Saving the dinner party with McDonald’s](abec900e-ecce-4c17-aae2-ac913ab9574d.md) · *ft*
+- [Do I have to give my ex shares in our business?](604f3900-f9fc-4e66-80e4-f0cc2d096ffc.md) · *ft*
 - [Fast, cheap, deadly: the budget drone changing global warfare](948605a1-cf6c-40ea-b403-9a97d72be2cf.md) · *technology*
 - [Why sustainable investors may rue going passive](59dce4b3-c132-47b6-9b56-d70cc8494866.md) · *markets*
 - [Wall Street hunts for ways to skirt Biden’s share buyback tax](d3193d52-06db-4db0-b511-ee1af06db4ca.md) · *markets* (equities)
@@ -32,6 +38,7 @@
 - [Further reading](34a2078e-d050-4c80-929b-9cee30f08db4.md) · *alphaville* (markets)
 - [Novartis to spin off generic drugs unit Sandoz](00a14f97-fa94-4d0b-a17e-9d7e5b876f4b.md) · *ft*
 - [US student debt relief is an economic nothingburger](58bb4dae-bb0e-4e1b-8298-5117af29241a.md) · *alphaville*
+- [China’s power crunch and why SoftBank cut back on Alibaba](92be6d99-3674-4b10-9ce9-e03b860b6b7b.md) · *technology*
 - [US stocks rise with all eyes on Jackson Hole summit](ae2d3ffa-8f38-423d-9cef-b50b5b185bbd.md) · *markets* (equities)
 - [Hyundai tackles Washington over loss of electric vehicle subsidies](e12975a1-3a5a-4b7c-8c00-1e6051e9364d.md) · *ft*
 - [Share of top GCSE grades is above pre-pandemic levels for second year](da2525fe-bdd7-41ea-9f5e-adf5de78b43c.md) · *ft*
@@ -40,6 +47,7 @@
 - [The little Ukrainian restaurant that could](f9f155df-0c1e-4910-98ca-ea1354d480d8.md) · *ft*
 - [North Korea reports new Covid cases after claiming ‘victory’ over pandemic](0a4c486a-058b-48ca-b854-329ef20ccea7.md) · *ft*
 - [Markets bet UK interest rates will hit 4% by May](d5a5031e-1a55-45ac-8569-eef807f528b8.md) · *ft*
+- [The strange world of energy prices](ac8a54c3-d1ee-4e11-aa28-44c385b9131a.md) · *ft*
 - [Inside New York’s newest — and most expensive — hotel](b1956a5f-6492-43a4-8aa6-dbdf6492ec9d.md) · *ft*
 - [A Beautiful Ending by John Jeffries Martin — on the bright side](db2f5778-bb5a-4cbc-9d9d-38101a6fbca5.md) · *ft*
 - [Hackney’s Café Cecilia: a fashionable crowd and a pig called Arthur](0c1e3969-5b28-4938-b026-79c7fb6fd5e1.md) · *ft*
@@ -71,7 +79,9 @@
 - [Beast film review — Idris Elba goes tooth and claw with a vengeful lion](25ce8c5b-98a8-405c-ae04-ebe82f4141d2.md) · *ft*
 - [Avoiding the nuclear option on Northern Ireland](58235ba9-ea8c-4234-9f86-ddf550840abd.md) · *ft*
 - [Fears of CO₂ shortage after UK rules out state support for factory](b008a4a5-088d-43d2-870f-cf7cb1db9e23.md) · *ft*
+- [Donald Trump now owns the Republicans](1b960855-0608-4100-b3e1-6a9922a58366.md) · *ft-view*
 - [Reach journalists postpone strike after publisher calls in mediators](08a6e17f-d432-473e-a9e2-ac3a64a294f3.md) · *ft*
+- [Why we should be concerned about ministerial ethics](6ecc5588-bc82-42d7-92a5-b91e2914e224.md) · *ft*
 - [Bitcoin Depot: crypto ATM taps Spac cash](bbbfa677-0f00-4646-84cd-aa13be1f2de0.md) · *markets* (lex)
 - [BBC defends impartiality after Maitlis accuses it of ‘both-sides-ism’](802f0ad0-2ef9-43ae-bcd4-fe7b7ab59535.md) · *ft*
 - [The quantum computing bubble](6d2e34ab-f9fd-4041-8a96-91802bab7765.md) · *alphaville* (technology)
@@ -79,11 +89,14 @@
 - [Intel tries to regain its lost technology edge](c4cd31af-48e6-4492-bca4-b7da68926a1f.md) · *technology*
 - [Novak Djokovic withdraws from US Open over vaccination policy](04a1587e-b6fa-41ad-afcb-d61e08c8ab80.md) · *ft*
 - [Britain needs to move on to ‘war footing’ over energy costs, adviser warns](6ceda85c-6e7c-4401-9b26-4320197ad073.md) · *markets*
+- [Shelling disconnects Zaporizhzhia nuclear plant from Ukraine’s grid](4183fd14-2546-4408-95af-89c115f1a12a.md) · *ft*
 - [US and China close to deal resolving impasse over audit inspections](6486978d-0b99-4d86-b945-a0b296470a94.md) · *markets* (equities)
 - [Truss considers triggering Article 16 over Northern Ireland protocol](24b72bdc-7bda-4248-9708-7cbc3a4680a7.md) · *ft*
 - [Twitter must give Elon Musk more data on fake users, judge rules](6d004e33-6954-4fcd-ac73-1ba301ce114c.md) · *technology*
+- [The RealReal: vintage fashion has not escaped ecommerce slowdown](b7544414-4665-4905-9d23-216ce45db96c.md) · *lex*
 - [BlackRock labels Texas ‘anti-competitive’ over ESG blacklisting](9bbb250f-2995-4035-914c-b42b1f3397ee.md) · *markets*
 - [FirstFT: JPMorgan weighs adding India to bond index](85881a59-9937-4d3f-8b6f-c8c8dcb0f5a8.md) · *ft*
+- [Angola president to be re-elected with reduced majority](af5b3f42-052d-4b13-bcfb-62d603b8adef.md) · *ft*
 - [Liz Truss labels Boris Johnson’s handling of Covid crisis ‘draconian’](29c44cda-47b7-499d-8e57-5b84900a7a30.md) · *ft*
 - [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](03110cc2-6aca-4dd5-a4ad-95576cca61fb.md) · *ft*
 - [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](0415e5e3-6a3c-4797-ad0c-9725183be592.md) · *ft*
@@ -91,6 +104,7 @@
 - [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](0feb6f1d-ed8d-4256-b3c9-343e8347deca.md) · *ft*
 - [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](33ce5e07-ad85-4f9b-8502-564d929ca8f4.md) · *ft*
 - [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](38904cef-c84b-4f64-88d2-b0ef5aae6c0b.md) · *ft*
+- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](50cbce70-c380-4313-b62d-3cda50daddd7.md) · *ft*
 - [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](5265e63b-b18a-4d42-891e-c6eb6cce7646.md) · *ft*
 - [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](57a226da-efbe-499b-b09e-fde9aa8a1cce.md) · *ft*
 - [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](660f854b-9998-498a-bbd0-363cd6423656.md) · *ft*
@@ -113,6 +127,7 @@
 - [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](de64b21a-a208-494f-bc57-eec7555873b3.md) · *ft*
 - [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](e2f0c494-1147-4581-9752-0e8fdfbea7e8.md) · *ft*
 - [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](e80418e6-5678-4296-9a8f-24763ce652e3.md) · *ft*
+- [Live news updates from August 26: Powell gives hawkish inflation speech, Europe gas prices hit record high](ffcd6f4a-93ee-4c25-95e1-3f09ee2d3a5c.md) · *ft*
 - [FT Crossword: Number 17,183](f6467749-e259-40c8-9d4a-2916c2085bf1.md) · *ft*
 - [Letter: Be wary of those using whisky investment ruses](0e96aaf5-787a-48e8-8d72-ae079d411290.md) · *ft*
 - [Letter: What happens when trust in central banks erodes](8632525e-8c87-4eca-8580-1b05f2ba3196.md) · *ft*

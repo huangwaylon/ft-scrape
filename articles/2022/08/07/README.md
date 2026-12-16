@@ -1,6 +1,6 @@
 # 2022-08-07
 
-76 articles · [August 2022](../README.md)
+77 articles · [August 2022](../README.md)
 
 - [Japan has ‘once-in-lifetime’ chance to end deflation, says departing BoJ official](30873606-84ca-41bd-951a-4ab367b97978.md) · *ft*
 - [Taiwanese Apple supplier battles activists over $4bn cash pile](cc440b45-2440-4021-9d83-e010dc9709d4.md) · *technology*
@@ -40,6 +40,7 @@
 - [Carmakers face fierce battle for lithium until 2030, warns top producer](7ca99f9f-3b67-489a-a83c-477b6b12764e.md) · *markets*
 - [FirstFT: US Senate passes Biden’s flagship economic package](d04055f6-a807-4f9e-8758-ec4ada30974a.md) · *ft*
 - [Firefighters battle inferno at Cuban oil facility](be0288dd-e034-450c-ac7a-d24b1623090b.md) · *markets*
+- [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](049ba9cd-433e-4454-b336-af78e98fc366.md) · *ft*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](0604b30b-4132-4146-a0ef-e77afb485990.md) · *ft*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](0aaebdee-997f-425d-9054-867cde5c6816.md) · *ft*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](0dd0c9fd-93ad-42b8-8f91-6e31173ec50a.md) · *ft*

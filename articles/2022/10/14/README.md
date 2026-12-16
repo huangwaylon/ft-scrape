@@ -1,0 +1,43 @@
+# 2022-10-14
+
+39 articles · [October 2022](../README.md)
+
+- [China’s internet scrubbed of rare protest against ‘dictator’ Xi Jinping](caa6e91f-1289-443e-a47d-285aa8ab675f.md) · *technology*
+- [Letter: A bleeding-heart Belgian’s Brexit blues](1fd43301-d34a-4387-9e8b-d35404c9592f.md) · *ft*
+- [Big Four supermarket merger may be more palatable for regulator](2326b095-329f-4706-a1b1-b080897749c2.md) · *ft*
+- [Legal advisers who open doors for pioneering products](ad141f4b-08a5-4924-8780-52027804e857.md) · *ft*
+- [Why a ‘tough legal crowd’ needs a hard sell](8444096b-d7fd-42b9-b7f2-b5094a26fcc9.md) · *technology*
+- [Lawyers zoom in on the metaverse](3f17960c-fa99-4d17-8397-1bb71f28be70.md) · *technology*
+- [Outstanding examples of in-house lawyers’ work](60678f7b-7754-44c7-b1c0-8c59f06ff37d.md) · *technology*
+- [Law firms grapple with ‘how to innovate’ question](69456d52-82fc-46ee-878a-68cd0ef04e41.md) · *ft*
+- [Art Basel’s latest emerging galleries section spans Beirut and Bogotá](4532f61b-e54c-4794-9093-20105f5723aa.md) · *ft*
+- [A new fine arts fair in Paris challenges the declining market](3d03beb0-ae8d-444b-b89e-9150fb90e493.md) · *ft*
+- [In search of Japan’s perfect powder](276727e9-9cf1-4c47-9763-ee6597df2433.md) · *ft*
+- [Germany pushes back at ‘selfish’ claims over energy bailout](70ed1c3a-a774-4df2-a107-3a9abf21d07d.md) · *ft*
+- [Getting Lost — Annie Ernaux’s earlier work arrives in translation](57973a44-b069-41a9-a1e7-8e0959ca3a15.md) · *ft*
+- [Who is *really* to blame for the gilt chaos?](e694e5e7-5b96-43a7-8909-2b35ad3e8d4b.md) · *alphaville* (markets)
+- [Art Basel’s new Paris fair marks city’s rise](9a35c5ef-844f-4b68-b106-f52bd2d5f6d0.md) · *ft*
+- [China’s chip darling YMTC thrust into spotlight by US export controls](404d36cc-9e4a-4ac6-9291-b5580c27cc05.md) · *technology*
+- [Bill Callahan fights against the algorithm with new album YTILAER — review](653cecc6-53f8-4607-9898-36aae3b9d892.md) · *ft*
+- [Portable home office furniture that doesn’t scream ‘office’](0f060290-57d4-427f-ab11-d08a967b8bae.md) · *ft*
+- [‘The most stunning room in London’: inside the Leighton House restoration](7d46d8dd-0382-40e8-a124-5f178e34f433.md) · *ft*
+- [Jan Morris: Life From Both Sides — journey of a lifetime](efcb5285-e9a6-4778-8fbd-06860619e725.md) · *ft*
+- [UK money funds draw ‘gigantic’ inflows as pension schemes build up war chests](a7bc72a6-ebe7-4cce-96c9-d5986a5793e4.md) · *markets*
+- [America is back to being world’s tallest dwarf](2c6a9bae-39ff-47bc-a17d-8e94f012ed15.md) · *ft*
+- [FT Weekend Magazine Crossword Number 611](564733d7-2e30-46cf-a000-8b16a4472532.md) · *ft*
+- [JPMorgan profit drops on higher loan loss provisions as headwinds increase](4aa2c82e-e8af-4c94-9048-58862a5477bf.md) · *ft*
+- [The Lex Newsletter: Kwarteng vs Bailey — how The Sexy Tortoise vanquished Mr Cliff Edge](3653f376-78fd-4f0b-9f24-b0d678e331ee.md) · *lex*
+- [‘The Boat’ at Somerset House — sculpture that makes us mourn and heal](66437b51-a95d-4373-8b36-8852ea71250a.md) · *ft*
+- [Truss becomes a zombie prime minister in record time](3e9b1ea1-325f-4098-ae61-a6b2216e5a64.md) · *ft*
+- [Truss won’t restore Britain’s credibility simply by changing chancellor](2fc8b5b2-02cb-4a06-9fc1-212dc8260edb.md) · *ft*
+- [Directors’ Deals: Fever-Tree non-execs buy low](3d3428c2-9cc8-4a15-9c6f-eb496c3ab592.md) · *ft*
+- [In Praise of Caves reveals how architects have burrowed into the Earth](91dc50cb-5bfc-43bd-bc83-9b76e00df16d.md) · *ft*
+- [Kroger/Albertsons: US grocer bags rival to take on Amazon and Walmart](244460db-69ec-4f6f-b925-3e43374ec7eb.md) · *lex*
+- [Jeremy Hunt: moderate with the challenge of being Truss’s chancellor](810de14c-398a-4b26-b8ec-1854560313fe.md) · *ft*
+- [France battles to avoid winter of discontent after fuel strike chaos](7a25a627-6c04-44ce-bd59-2d1b561a9702.md) · *markets*
+- [Billionaire Tory donor Michael Hintze nominated for life peerage](49b58abd-7a2c-429a-a1f9-fdc666d5519b.md) · *ft*
+- [Letter: When playing yourself, it’s best done without a script](a28bd554-d3aa-48c7-b805-2ce4b8ab1650.md) · *ft*
+- [Letter: Lynn’s fans have no doubts about her signature song](63b9f101-d101-4c09-99cd-eb6b8c7d6be5.md) · *ft*
+- [Letter: Yorkshire’s the place to hear colourful vernacular](2c1c780e-8ec3-4cc4-a33a-93faee1ad3bb.md) · *ft*
+- [The morning rituals of turbo-strivers are entertainment, not inspiration](1a4d33e1-43fc-4387-a816-dd081ee53175.md) · *ft*
+- [Xi Jinping warns off US as he piles political and military pressure on Taiwan](faa1664f-0961-4718-9b72-f0b763db6ae1.md) · *ft*

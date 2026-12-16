@@ -1,33 +1,103 @@
 # 2022-09-23
 
-29 articles · [September 2022](../README.md)
+99 articles · [September 2022](../README.md)
 
+- [Letter: The headline put me in mind of Maugham’s quote](d1084f8f-94e5-4f48-99a5-8ab8e6dc8d1e.md) · *ft*
+- [Letter: Wirecard investigations team, take a bow](73116603-af8e-4f79-adcf-f2f31fc8aee6.md) · *ft*
+- [Flood-hit Pakistan should suspend debt repayments, says UN policy paper](31061741-16a1-49fe-a495-6d7dbd3c886a.md) · *ft*
+- [Protests after Putin calls up 300,000 reservists](4e3dd2fb-d3f4-4865-b0e9-0be4310e4f6a.md) · *ft*
+- [CloudKitchens: Travis Kalanick start-up cannot stay in the shadows for long](20e61fba-e1c5-48b2-a805-a7dcd71819fb.md) · *lex* (technology)
+- [Letter: The King’s commitment to saving the planet is clear](01ed60d4-871a-41f9-9252-89290b226745.md) · *ft*
+- [Letter: UK must adopt an export-led growth strategy](2903b48d-faae-4288-8193-9a1ed3228595.md) · *ft*
+- [The age of the retail kingpin is not over](7aa6e10e-d782-4e9e-acc2-806539823abc.md) · *ft*
+- [Catch a falling yen](c3bf6e5a-049e-424a-827f-3f08a05c11f2.md) · *markets*
+- [How JPMorgan’s plan to kill credit cards split the bank](f6d8d454-2413-4f2b-945d-825d0a68730b.md) · *markets*
+- [Art Spiegelman and the abiding power of Maus](2fa41240-d848-4610-bfb2-b51b269b0e06.md) · *ft*
+- [Hidden Himalayas: hiking the new Trans-Bhutan Trail](f284bc37-ed1f-4d32-a910-1856a199cf2c.md) · *ft*
 - [Private healthcare is far from a cure all](853d19f8-2033-4efc-8312-ae8a062ab5c0.md) · *ft*
+- [For foreign first-time buyers like me, London’s house prices pose a dilemma](2af8c1f6-1055-4e7c-8fdc-dcdafbe1047c.md) · *ft*
+- [Catch a falling yen](ffbafb97-ce1d-4404-9d58-7e77b35543a2.md) · *ft*
+- [‘Uli the knife’ has a plan to carve up Credit Suisse](21dc6298-a955-4c6d-899a-87fb01ca89c2.md) · *ft*
+- [Only 25% of thematic funds are successful, research shows](3f3fd3ae-9e39-4020-8075-4989ba68bb0c.md) · *markets*
+- [Energy crisis leaves Germany’s toilet paper makers struggling to clean up](3fa477c0-73a1-4054-b791-7c9a281697e2.md) · *markets*
 - [Economics may take us to net zero all on its own](967e1d77-8d3c-4256-9339-6ea7025cd5d3.md) · *ft*
+- [Experts answer your mortgage questions](18f2fe52-9b58-4de5-9a5b-1a38a7af796c.md) · *ft*
 - [Italian expats report irregularities with mail-in ballots](0064a522-e31f-47e6-aaae-3250f5e8fe40.md) · *ft*
+- [London Philharmonic Orchestra is outstanding in Tippett: The Midsummer Marriage — album review](9c936788-d5ac-47fe-87d2-e0aaa744e580.md) · *ft*
+- [Sue Harding: Darkling album review — an ode to the English landscape](068663e7-7b1a-4599-aa89-1d86ec7aa6d8.md) · *ft*
+- [Further reading](4c6f7cde-498e-4031-9b7d-42121e5c7a49.md) · *alphaville* (martin-wolf)
 - [Global stocks fall for second straight week as central banks raise rates](90c72b0f-708f-4f9a-9953-a2dbd0b8f6a4.md) · *markets* (equities)
 - [Kwasi Kwarteng and the fiscal vibe shift](108bb5b4-468e-44e7-a915-5dcc984d115d.md) · *alphaville*
+- [Me and my muse](40ca2c2b-dacd-4f54-9234-8c08560839a8.md) · *ft*
+- [Gilbert & George: ‘What do you think we are, middle class?’](261f9640-e298-4d7b-a7c2-30a681188b2f.md) · *ft*
 - [The greatest show on Broadway... is Jordan Roth](6ee4f48e-154f-4a77-9dfe-57e78c50e7db.md) · *ft*
+- [Beth Orton: Weather Alive album review — languorous and melodic](b0d06288-edec-4bc8-bf9c-45dc9419c8da.md) · *ft*
+- [Pound tumbles below $1.09 after Kwarteng’s £45bn tax cut package](3a0c52cd-acbb-483c-a7ac-01fe7cd4e89e.md) · *markets*
+- [A Street Shaken by Light by James Buchan — shipwrecks, sea battles and a duel](39a6af98-eddc-4b97-9d19-8df3c80ae375.md) · *ft*
+- [Shrines of Gaiety by Kate Atkinson — bright lights, dark city](17eb6b51-af73-490a-9f79-17e8a079a17b.md) · *ft*
 - [Angelica Sanchez Trio: Sparkle Beings album review — an excellent left-of-centre set](513128ae-41d7-4ce0-8a4b-6841bcbbc68f.md) · *ft*
+- [‘A propaganda show’: Ukrainians scorn pro-Russia referendums](210d97ca-846e-4428-b48b-e21c2193afbd.md) · *ft*
+- [The home in 50 objects from around the world #47: Hearst’s swimming pools](b76a48fa-d21e-42bd-8344-90ac6c741ef4.md) · *ft*
 - [Homebuyers enticed by relaxed and diverse Tufnell Park](4510406f-bce7-4202-9e33-8e39e6455fe0.md) · *ft*
 - [The ‘unclassifiable non-conformity’ of Max Clendinning](3f04f456-6872-4106-8852-51b28e9c344c.md) · *ft*
 - [Barbican style on a budget: where to find a Modernist home for less](67bbb7f0-5964-4f61-addc-b8041f0619b4.md) · *ft*
+- [Parks in the sky inspired by New York’s High Line](c69d9850-1cf6-4b9c-8b58-e2ea3889eba3.md) · *ft*
 - [Revolution Beauty auditor raises ‘serious concerns’ over accounts](09a84d3a-07ca-4cdd-a649-83f2ebb25681.md) · *ft*
+- [The Made.com roll of dishonour](e85b1b34-4e91-4ce0-b3e8-0b0fe2198e77.md) · *alphaville* (markets)
+- [Inside Man, BBC1 review — Stanley Tucci and David Tennant wrestle with good and evil](07016b27-afa3-40f1-a4c8-719f08f1e453.md) · *ft*
 - [Is it time for worldwide legal restrictions on fossil fuels?](4d6f7c5b-9d20-4c73-ad9a-984c847a4a45.md) · *markets*
+- [FT Weekend Quiz solutions](6638d345-144c-48d4-acc1-faaeeaed6b48.md) · *ft*
+- [FT Weekend Quiz: ‘Fawlty Towers’, Wham! and Machiavelli](33da2b57-dd5d-464f-bbec-9c47323a839f.md) · *ft*
+- [FT Weekend Magazine Crossword Number 608](91b38706-757e-496d-940e-5aeb16e7f875.md) · *ft*
+- [How long can the super-prime property boom continue?](07802fa9-fdb7-45c7-89e7-ae2a05a71df5.md) · *ft*
+- [Ineos to develop oil and gas project in Denmark](d33e8855-dcf3-4f38-a3aa-046feafcfac2.md) · *markets*
 - [Gloomy business poll pushes euro to 20-year low against dollar](7653eec9-8ec9-46cd-803c-c3660781ffe2.md) · *ft*
+- [North Korean exile Jihyun Park: ‘The pen can kill innocent people, but it can also kill the devil’](e601d72f-bb60-4dd3-a9bb-1060f262d1a6.md) · *ft*
 - [CALB/EVs: battery group has good connections needed to power ahead](104691e3-a273-40a3-be96-36c0ee25cfa9.md) · *lex*
+- [Top earners urged to boost pensions before tax cuts](46596ec4-a0a4-4ca2-bcb9-31cfc3e6a09c.md) · *ft*
 - [FT Cryptofinance: Kraken’s Jesse Powell joins list of crypto resignations](08b45756-2ac1-4dfe-896b-98743b1008ee.md) · *markets*
+- [Ex-Italy PM Berlusconi criticised for defending Putin’s war on Ukraine](132a3c62-ce05-4fdf-a3c4-753c08a68dcb.md) · *ft*
+- [Brexiters rejoice! Truss is betting everything on your ideas](40cb7430-065d-4bdb-b479-60318d21d361.md) · *ft*
 - [Wolf Hall author Hilary Mantel dies aged 70](9c7058e1-2766-4945-83ed-754b887f9cc5.md) · *ft*
+- [Credit Suisse shares hit record low amid fears of a capital raise](11d27b34-cbd3-4fe7-93a4-cf72a33f5104.md) · *ft*
 - [Irish government exits Bank of Ireland 13 years after rescue](2e844b2b-75cb-4c4d-a4d2-6f2a0a7d80e6.md) · *ft*
 - [Airbus backs delivery target despite supply constraints](47dd9e20-9ca9-4c84-8e85-6d9c9d34ddb2.md) · *ft*
+- [Andrew Edmunds, restaurateur, 1943-2022](44a0c11e-8355-4287-bfd0-fd0b282a68fb.md) · *ft*
+- [A ‘mini-Budget’ for those on maxi incomes](cdbf7a95-8ddf-48df-a9fc-8e40100caac7.md) · *ft*
+- [Kwarteng and Truss hit the pound running](05a3c185-2e93-484f-bc56-380186230a1f.md) · *ft*
+- [Private equity parties on French Riviera and targets retail investors](d0046c45-8e7e-448b-abac-6523186023a6.md) · *markets*
+- [Kwarteng’s tax giveaways extend to both households and business](cc607d8e-140c-488e-9207-d261dbd8ed3e.md) · *ft*
 - [Soaring bond yields set to lift UK mortgage rates](465c242d-110f-486a-9bc4-955e61ce81a6.md) · *markets*
 - [UK retail sector welcomes Kwarteng’s move to reinstate VAT refunds](74420b1a-a0b5-4048-8acd-450de9cbfbbc.md) · *ft*
+- [Sri Lanka aims for rapid progress in talks with creditors](7875e3c6-abd6-4839-ac11-5428fdb3aae9.md) · *ft*
 - [Does the UK need an emergency rate hike?](3883381a-7c79-4ecd-8a26-aae9c15258b2.md) · *alphaville* (markets)
 - [Europe’s appetite for LNG leaves developing nations starved of gas](752b1285-3174-4cf1-83c0-b1151888bf4e.md) · *markets*
+- [Kwarteng delivers tax bonanza for the well-off](100a51a5-a242-4cb9-b595-b7233b97b1cd.md) · *ft*
+- [Citi to slash lending to buyout funds as new capital rules bite](e594087e-126b-4376-90ad-2a245c8313f3.md) · *markets*
+- [High earners reap the rewards as Kwarteng ditches redistribution](42ac5639-b2f6-46ac-b0e6-441cfdb3170c.md) · *ft*
+- [“This is going to hurt”](0e570a92-8849-43da-803c-22324c6dedc5.md) · *alphaville* (markets)
+- [Directors’ Deals: Ocado board member shows confidence](143b7a72-7f11-4157-8853-039641b87b9c.md) · *ft*
+- [Investors’ Chronicle: Jadestone Energy, Keywords, Kingfisher](d1faf846-421c-4da6-9338-05f6b1cba6b3.md) · *ft*
 - [Kwarteng’s mini-Budget sets out biggest tax cuts in half a century](6b798de6-30a8-472e-9420-6016b87c2c44.md) · *martin-wolf*
 - [Inflation comes to the catwalk](047b6f4b-7519-4676-b39d-44be3b12b610.md) · *ft*
 - [Market alarm tests Kwarteng’s will](819ed6b4-6aef-4be1-bfa7-501f5ee8d637.md) · *markets*
+- [Letter: What are you giving Dad for Christmas, Harry?](e67ed1e0-8515-43df-8d57-20800a69650e.md) · *ft*
+- [Letter: Foot-warming hot water bottles kept cold at bay](fc2edc6f-6489-4a25-8719-4e9cb5c4de20.md) · *ft*
+- [Letter: Like village panto or RSC, the King needs a manager](13897ce7-844f-45e6-aa71-b9a26f1253cf.md) · *ft*
+- [Letter: Royal funeral has business winners and losers too](3de06407-ec66-4165-8faf-99a93189b082.md) · *ft*
+- [Letter: Observations on Britain jarred with this visitor](5c1e3522-76e3-4c3e-bb46-60cbc81f9098.md) · *ft*
 - [How Aldi burst into supermarket big league](02f8cb45-6b71-4cdd-b6ef-ce7e9a4a0b38.md) · *ft*
+- [Apple set to break average iPhone price record twice in coming months](876aa874-2a3c-4ad3-8a33-6d3fa92b5269.md) · *technology*
 - [Letter: More Prince please, fewer princes](0e71dd25-872f-48db-a2c5-0391704bfd17.md) · *ft*
+- [Letter: It’s not just the left that wants a republic](2ceb5ce9-ec08-4f79-9a1f-48923d9805d7.md) · *ft*
+- [Letter: Remembering an era when British fashion dressed to thrill](d0bdd914-1e53-4f2f-b809-14fffcfda847.md) · *ft*
+- [Nigeria to relaunch national airline two decades after predecessor’s collapse](dd3af339-229f-41fc-9f79-9624f79c3199.md) · *ft*
+- [Central bankers fighting inflation need good political fortune as well as skill](ac786b9e-be5a-4b8a-87b0-bc020a28f5c5.md) · *ft*
+- [Putin has once again overplayed his hand in Ukraine](6d1f5ad5-f867-4e65-9127-916a195e9780.md) · *ft*
+- [The life-changing power of timing](a6f60cb6-0f30-4bdb-a07f-a74b61fadc23.md) · *ft*
 - [Ralph Hamers, the UBS chief under pressure to deliver as markets turn](35cb7d92-333f-4d4d-a4d3-4bba74e63cd5.md) · *ft*
+- [The beautiful banality of BeReal](131ce7e3-40ad-47aa-b7a4-fdb32994bbf8.md) · *technology*
+- [Don’t sweat the decline of marriage](33a327b6-ff4f-492e-a7ec-5e8e6cc05547.md) · *ft*
+- [Chancellor’s tax-cutting plans fail to find a ready market in Bury](290e9085-780e-4ed3-b9f8-4374ff8b7c24.md) · *ft*
+- [The male beauty rebellion in China](4d212013-c9bf-4f37-ba35-a9d59f0d9e8c.md) · *ft*
 - [Traditional Hong Kong restaurants felled by Covid controls](152f25e5-9fcf-4ce8-b98c-46f2b31e7a51.md) · *ft*

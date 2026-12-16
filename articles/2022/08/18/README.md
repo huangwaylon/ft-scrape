@@ -1,6 +1,6 @@
 # 2022-08-18
 
-99 articles · [August 2022](../README.md)
+101 articles · [August 2022](../README.md)
 
 - [South Korea divided over response to fishermen’s murders](90e9e6c9-2b9e-414f-b5bd-67a6d37077d8.md) · *ft*
 - [US and Taiwan to hold trade talks amid China tensions](cfce8b9e-593a-4c42-b5b1-daf21c26ee02.md) · *ft*
@@ -75,6 +75,7 @@
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](1ec04d49-3109-4e63-8993-173cb221a9ef.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](21a6607b-2e41-408e-87f4-7a8f97740086.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](2cc4a2af-4c07-44a8-86fc-f52a9f750ba4.md) · *ft*
+- [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](3a250d71-4dbb-4dbb-8155-bb4922b04a8a.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](3a50a7b4-5ab0-44ca-91a8-2f31e45295a9.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](408ea5d6-5abb-43b7-af31-63b4fd8e03ba.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](425fe65b-a4ce-4b3e-af7e-dc95d2440b7f.md) · *ft*
@@ -93,6 +94,7 @@
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](e85dc500-4b43-4f1b-9f29-c1df6a8439e5.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](ed4bb564-4737-4ff1-b3c0-52bcd2360575.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](efb555fb-a077-485c-a629-04f99c6857f8.md) · *ft*
+- [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](f0b3391f-9315-426d-bc71-6446c1b4b494.md) · *ft*
 - [Letter: Don’t forget Ireland has a say in reunification too](b1960fb3-7b6c-496c-9fa2-d5e8a5338d79.md) · *ft*
 - [FT Crossword: Number 17,177](1791a459-14c1-47d3-9e16-921a2e48f385.md) · *ft*
 - [Letter: By-elections for new ministers is an old idea](bc9f0f71-79bd-487b-88f7-5249f8f74926.md) · *ft*

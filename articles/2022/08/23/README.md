@@ -1,49 +1,67 @@
 # 2022-08-23
 
-92 articles · [August 2022](../README.md)
+114 articles · [August 2022](../README.md)
 
 - [Water companies criticised as beaches pumped with sewage](9830ec21-309d-45c9-be0e-516819b4970d.md) · *ft*
 - [Business will need energy support this winter](db001d57-5129-43d6-985a-80e69bb79660.md) · *ft*
+- [Stay friends with your trends](77bbc7d3-1dd4-431b-b96b-12907f037d76.md) · *alphaville*
 - [Tensions fly high in East Hampton airport drama](29233c63-745a-415f-8422-ab991a562efb.md) · *ft*
 - [Good vibrations — the healing power of soundbaths](9cdb0914-8c26-4fb6-bbbe-58b875f600c5.md) · *ft*
 - [Introducing: "A sceptic's guide to crypto"](c38575bf-049b-452e-87de-402f5ba49f8e.md) · *markets*
+- [Three shows at the National Gallery of Art — from Robert Adams’s silence to Whistler’s muse](894634c8-9f48-4643-b4c9-a53030e17455.md) · *ft*
+- [Andreessen Horowitz bets on crypto to break up Big Tech power](25a80bed-a7a8-4db8-8153-a1f6aea9c47c.md) · *markets* (technology)
 - [Indian tycoon takes on South America’s ‘Switzerland’](7b045146-a314-4bd4-85f9-bc28ca0871fa.md) · *ft*
 - [Why I couldn’t have been more wrong about big city rents](6321c063-556a-4f14-a996-5b290af265bd.md) · *ft*
+- [Investors struggle to trade eurozone debt without ECB safety net](10284a24-35d4-4e75-8ded-30199c8f7158.md) · *markets*
 - [Revlon bankruptcy becomes a fight over memes](9ac375db-b9ff-4cd8-b0dd-87f371ce943a.md) · *markets* (equities)
 - [Coal-rich Poland laments reliance on Russia as home supplies run short](4ef0336e-c1b9-4c28-a6c0-6f412fa8f195.md) · *ft*
 - [How Jigsaw picked up the pieces](1efd7220-50d5-41ec-8f3e-0f5d81ed7cb2.md) · *ft*
 - [Turkey taps tourism revenues in effort to steady its fragile economy](2a9a49cb-2436-4c47-ba9e-69c096c99ab2.md) · *markets*
+- [AMG chief slams asset management industry deal wave](5a5398f6-987f-477d-b557-37cfede66e69.md) · *markets*
 - [A sceptic’s guide to crypto: the ‘smart’ money](e095c79b-e66c-4482-9b52-87e6c9b936b3.md) · *ft*
 - [The student who rode Bed Bath & Beyond to the moon](a6a742cb-cd2c-4c5c-833e-cbff08ad4b73.md) · *ft*
 - [Financial planning in the twilight zone](dc91dfeb-c488-496f-aec2-1c80266092b3.md) · *ft*
 - [Bubble bursting shows the need for ‘confidence diversification’](ad458a6c-6cd6-4452-a64f-7541588d9e51.md) · *markets* (equities)
 - [Five of the best spots for sea swimming closest to London](8d67e956-4a5b-4c7c-a19f-065e374f3ab2.md) · *ft*
 - [Thames Water reviews data centres’ water use as London hosepipe ban looms](8d8bf26f-5df2-4ff6-91d0-369500ed1a9c.md) · *ft*
+- [The problem with Biden’s EV subsidy: hardly any cars will qualify](169d18de-de55-4ae6-99ef-77d221292e03.md) · *ft*
+- [Methane hunters: what explains the surge in the potent greenhouse gas?](9ef195d6-dcc3-4378-bb35-2721981d6416.md) · *ft*
 - [Electronic dancers aim to make a connection](2f4a520f-fe72-4b17-8275-6d183f16b2c9.md) · *ft*
+- [Hyundai is catching up with Tesla in the global EV race](78e1e150-02ba-404d-b2a1-3780279ec4b1.md) · *ft*
 - [A sceptic’s guide to crypto: the ‘smart’ money](2b3f6e68-0014-4039-a144-e1cf46d68557.md) · *technology*
+- [The student who rode Bed Bath & Beyond to the moon](57e43fde-0d89-48cd-9237-50762a0171ce.md) · *ft*
 - [A sceptic’s guide to crypto: bonus interview with a16z’s Chris Dixon](f162e4da-54f4-4dff-9f37-4dbbe848a710.md) · *technology*
 - [Inside DD’s hunt for the Bed Bath & Beyond trader](51010c1c-4a40-4942-8cc6-0adeec31cd64.md) · *markets* (equities)
 - [A sceptic’s guide to crypto: bonus interview with a16z’s Chris Dixon](e6ba0d62-fa9d-4972-a9f1-6b1a31c32258.md) · *ft*
 - [Further reading](485f7bbe-8816-4d0c-b370-9a9eec372a61.md) · *alphaville*
 - [BT says UK government to take no further action over Altice stake](da3cbefd-5ec4-4554-b613-00f51c5f8d34.md) · *ft*
+- [US stocks close lower as weak data add to economic concerns](458d3976-2197-46aa-9dba-e56d5093bb26.md) · *markets* (equities)
 - [Estonia hits out at Russian claims over Daria Dugina killing](dfcdb5a1-e6c5-4b1e-abf5-abf26eb1de78.md) · *technology*
 - [Gatwick upgrades passenger forecast but warns of economic slowdown](fcd88e9f-818d-46f0-908a-39185d85bee1.md) · *ft*
 - [Why is Rishi Sunak sinking?](3ccc8cbc-beb1-4809-9b97-f7a7dbce8608.md) · *ft*
+- [Kenton Cool: the risks and rewards of a career in the ‘death zone’](8de8f2a4-bbad-40cc-b2a4-55b9cf19dbf2.md) · *ft*
 - [Eurozone recession fears grow as business activity declines again](afa84401-05c6-41f8-b8f6-2ded251178f8.md) · *ft*
 - [Scott Morrison throws Australia into a ‘mini constitutional crisis’](fbb9c9ab-2648-42db-b761-f1fd95596cd8.md) · *ft*
 - [Switzerland to hold referendum on purchase of US fighter jets](3a7fc993-c729-4ee8-9ca6-fa23e5e307c2.md) · *ft*
 - [Cambridge maths student, 21, wins British chess championship](ff8fb990-2eac-479b-b380-2797eb72fa78.md) · *ft*
 - [UK economic activity hit as weak demand and labour shortages bite](091e3422-5643-4ac8-8469-b0ada649e058.md) · *ft*
 - [Nomad Century by Gaia Vince — acclimatising to crisis](a7e6f57f-1a04-4556-bbfd-56be9d6d3087.md) · *ft*
+- [Ping An hit by enduring impact of pandemic but profits beat expectations](8f563e6a-e6b1-4367-bb5a-6e9313d91c41.md) · *ft*
 - [The autocratic world will split before the west does](264346fc-3ff0-4d47-8d63-88c4605cd597.md) · *ft*
 - [Melencolia — an absurd new work has its world premiere in Bregenz](65a19472-92cc-4b0b-ba8f-7ab0f51e9211.md) · *ft*
+- [Malaysia’s ex-PM Najib fails in final bid to avoid jail over 1MDB scandal](13252721-b23f-4e4d-b1cf-c739b4eb0022.md) · *ft*
+- [UK hosepipe ban: big debts make Thames group vulnerable to stress](a758648f-2839-44a4-a4b9-d13554c14b4f.md) · *lex*
 - [Russia’s Yandex sells media businesses to VK](fb3d6437-4efd-4e0c-b2f8-05210dc8faf3.md) · *technology*
 - [Adidas/Rørsted: challenge from Chinese brands is an obstacle to getting back on track](659dc901-98ff-4c7e-96ec-9b2f14a7e42d.md) · *lex*
+- [Almost half of Europe under drought warning conditions](2c10693b-49f2-40db-a0c0-b46e3f706dbf.md) · *markets* (equities)
+- [Lachlan Murdoch files defamation suit against Australian news site](0b3c357d-6e85-40e1-b784-ab074551a484.md) · *ft*
 - [Government debt: index linking is backfiring for Britain](aed8ab8d-70dc-4554-897c-a87fd2d6821e.md) · *markets* (lex)
 - [Intel seals $30bn partnership with Brookfield to fund chip factories](0a9a5439-391f-4689-bd5a-775c21dea026.md) · *technology*
 - [Europe and Nasa are right to shoot for the stars](65fbad17-1450-437d-aae5-93689b9b7ef8.md) · *technology*
 - [MPs write to UK fiscal watchdog over plans for emergency Budget in September](51f45666-d26e-435e-88d9-35f96ace95a3.md) · *ft*
 - [Co-op appoints its first female chief executive](63d6f10b-1270-45c2-9605-ff7894245078.md) · *ft*
+- [The big house prices of Little Venice](85e5a72b-f5e4-4214-a281-db3e1e2108e2.md) · *ft*
+- [A second Trump term would imperil the republic](711fe67c-e557-4722-9152-635ec27f0993.md) · *martin-wolf*
 - [Yabu Pushelberg: ‘We call our work high humble’](4ffb1f48-0d27-408a-afe4-bc248167b0d1.md) · *ft*
 - [Fashion’s ‘disrupters’ aren’t so disruptive after all](616421f0-6946-485a-aca4-e9a2a522af25.md) · *ft*
 - [Wood Group order book fills up as clients seek to prolong projects](07d2eb06-0cad-4a54-973e-a5520c2c1800.md) · *markets*
@@ -58,7 +76,9 @@
 - [Brazil police raid Bolsonaro backers after media report coup messages](c7827f20-192e-4902-b705-8b6b733b6d08.md) · *technology*
 - [Shielding UK families from fuel bills crisis forecast to cost £100bn](90b8c674-c664-445a-8b16-3b7d9e75873f.md) · *ft*
 - [US says Iran nuclear deal has made progress but warns ‘gaps’ remain](dc86fe2b-0e94-4976-a7d9-5d965159d025.md) · *ft*
+- [El Salvador plans 40,000-inmate mega-prison in ‘war against gangs’](96eca255-1346-4a90-be0b-738361b1b317.md) · *ft*
 - [FirstFT: Brazilian police raid Bolsonaro’s backers](ed5625b0-e1fa-4b4d-8698-39d87666a8b8.md) · *martin-wolf*
+- [Managing introverts in your team: quiet voices in a loud world](a49297d3-35db-48a5-b7a6-19048c2c75ca.md) · *ft*
 - [Managing introverts in your team: quiet voices in a loud world](e46b982f-b921-4e5e-a7b9-fd460d92a8fa.md) · *ft*
 - [BeReal/social media: photo sharing app is not the next Facebook](7e559c39-2063-45ca-af2c-4ce013ba6382.md) · *lex* (technology)
 - [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](031f4aed-ec5a-4c52-a170-7cab0391897b.md) · *ft*
@@ -75,6 +95,7 @@
 - [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](6ef800aa-aa4e-4080-8755-0908817ed4db.md) · *ft*
 - [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](80e975d6-be43-48a5-b336-d39be7df295b.md) · *ft*
 - [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](850f9bea-90ae-4ac5-8ef4-46e2470e34dc.md) · *ft*
+- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](860d5720-e40f-458a-9a93-885cf2e58c31.md) · *ft*
 - [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](8a343651-4387-40dd-82a0-9fd1296a2b4e.md) · *ft*
 - [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](90e6a21b-74d1-4621-9a1a-40e578de4fa7.md) · *ft*
 - [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](931ccb7e-cfad-499d-a1df-cac9f384737c.md) · *ft*
@@ -94,3 +115,4 @@
 - [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](fb63118e-0a12-4f85-b6bd-5c74a66e2930.md) · *ft*
 - [FT Crossword: Number 17,181](c5fd49f0-70ba-4627-ba2b-8d587e85af0d.md) · *ft*
 - [UK charities urge Sunak and Truss to act over homelessness ‘precipice’](960d8b1e-25de-4075-8228-faa88d6feef9.md) · *ft*
+- [IRS looks to beef up protection after receiving threats over $80bn funding](4d8248b1-ca49-495b-b5c4-40c5b31436d5.md) · *ft*

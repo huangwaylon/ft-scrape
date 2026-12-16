@@ -1,6 +1,6 @@
 # 2022-08-16
 
-111 articles · [August 2022](../README.md)
+115 articles · [August 2022](../README.md)
 
 - [How a banker fighting a Hong Kong ban broke a Wall Street record](2d93bc48-cb1f-4f0d-8e3f-8b6632a9d3de.md) · *markets* (equities)
 - [Third Point/Disney: Loeb needs to have more faith in the Magic Kingdom](18dd5a28-aa78-4f9a-bc90-c448d56e2cf7.md) · *lex* (technology)
@@ -21,6 +21,7 @@
 - [Dua Lipa, Cynthia Nixon, Karla Welch and others share their summer skincare tips](f887c564-fa16-4b38-b14e-c0412d2d8817.md) · *ft*
 - [It’s not always the perpetrator who pays for sexual harassment at work](e142791a-8ef4-4f1c-9ac8-3106371ca60e.md) · *ft*
 - [Pound still suffers from the UK’s weak economic outlook](8f2e8bac-b89d-4064-8b27-9cd8531330e4.md) · *markets*
+- [The new boom town for corporate lawyers](68780210-f94e-445a-b856-1169285883c9.md) · *ft*
 - [Americans keep foot off accelerator despite falling petrol prices](c6690147-7cd0-4949-84ad-784089dc89d5.md) · *markets*
 - [Scottish Ballet’s Coppélia turns doll maker’s dance classic into AI parable — review](4ce72a50-d8b2-40ee-9876-1cd135e99641.md) · *ft*
 - [Private equity: from cutthroats to frenemies](ffc2ec50-0518-4738-9928-6bea800ed1ab.md) · *ft*
@@ -33,6 +34,7 @@
 - [Scott Morrison accused of undermining Australian democracy with self-appointments](786bef69-ddb9-4f63-b733-d0a384bbc758.md) · *ft*
 - [Record wage drop signals more cost of living pain for UK households](28f2b344-e2a6-4e10-bf4a-c924660eded0.md) · *ft*
 - [Further reading](daa3952e-5aea-4468-9cc5-eee52fed0c3d.md) · *alphaville*
+- [Wall Street mixed as traders weigh strong earnings against weak economic data](75eed406-8ea5-46e1-bc38-6660b6a0a766.md) · *markets* (equities)
 - [Labour’s energy plan is politically potent but has holes](95b86a35-d8a3-4b81-82c6-c02a8bea46e5.md) · *ft*
 - [Estonia removes Soviet-era tank memorial over Russian tensions](043382c9-c9ee-4ae9-ab8a-ee8c9ae56910.md) · *ft*
 - [Ted Baker recommends cut-price takeover offer from Authentic Brands](7edb5fe6-558b-449e-a2be-c1692df585ad.md) · *ft*
@@ -78,6 +80,8 @@
 - [FirstFT: Liz Cheney loses primary as Trump’s purge of critics continues](e668027b-3fdd-40a9-9fd2-bed97d77e8af.md) · *ft*
 - [Stuck in Sihanoukville: projects grind to halt in Cambodia resort town](403e64e9-8608-4971-84e8-1bbe1cf39175.md) · *ft*
 - [Best of Working It: Is it time to be open about pay?](237d2f53-e104-466e-bdb0-66066f2584f1.md) · *ft*
+- [Liz Truss and Rishi Sunak rule out second Scottish independence vote](755e9b09-3696-468c-bf21-546ed47fa5bc.md) · *ft*
+- [Best of Working It: Is it time to be open about pay?](7052fa12-735c-4257-a487-335be47018a7.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](02904bf1-6446-4c5d-8f1f-ee93e0f0d141.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](08be8ddf-4841-4cfb-bcb5-a5b6e820dff4.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](0fbdc8db-3462-4ca3-b613-b9a714c6e1f5.md) · *ft*

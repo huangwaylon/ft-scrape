@@ -1,6 +1,6 @@
 # 2022-08-15
 
-127 articles · [August 2022](../README.md)
+128 articles · [August 2022](../README.md)
 
 - [Afghan roads once menaced by the Taliban are now safer — for some](c1271483-7c21-4241-b553-c12c8905d351.md) · *ft*
 - [Letter: Boredom is just as much a problem for the elderly](0f2b8e1e-da76-4b04-a152-ec24df3f4efc.md) · *ft*
@@ -97,6 +97,7 @@
 - [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](52f48dca-39fd-43ae-8644-ba9f602aea4a.md) · *ft*
 - [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](54ca8ab2-4b0b-4e8b-8738-9367f7b96529.md) · *ft*
 - [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](64ceafc4-4779-434c-9cf0-522dcd7d0034.md) · *ft*
+- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](7b48bc2e-f890-4739-8154-53774eee7627.md) · *ft*
 - [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](7fa5afd4-90ff-4bf4-99ce-320d2cfb395e.md) · *ft*
 - [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](80dd8fc7-3446-4e3d-981a-3cde1d003713.md) · *ft*
 - [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](81c023ba-f724-4b70-b657-686e21fbc18c.md) · *ft*

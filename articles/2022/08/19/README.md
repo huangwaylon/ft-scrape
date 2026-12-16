@@ -1,6 +1,6 @@
 # 2022-08-19
 
-109 articles · [August 2022](../README.md)
+118 articles · [August 2022](../README.md)
 
 - [Letter: Charities need same loan access as small businesses](933af77b-17f4-45ce-90ed-9812483e840f.md) · *ft*
 - [Letter: Next up, let’s bring back the Zanzibar leopard](3335d26f-4059-44fd-8b01-45dc6c232dcb.md) · *ft*
@@ -13,6 +13,7 @@
 - [Letter: PwC partner pay would fail the Firebird test](d001afdf-4255-4361-882a-55aaa5fa17dd.md) · *ft*
 - [Letter: Why Americans are impervious to plight of ordinary Afghans](e621727f-1846-4036-8d8b-a6e73f9f771c.md) · *ft*
 - [Lord make me ESG, but not yet](fbdbd686-7b37-4796-acae-0a2865d4ae27.md) · *alphaville* (markets)
+- [Revolutionary Crispr gene editing speeds from lab to treatment room](e3c12117-190c-4fc9-9988-57eb9ab9de56.md) · *ft*
 - [The brands behind the great glasses revolution](6efd1573-68fb-4647-9431-e275f47244d1.md) · *ft*
 - [FT Business Book of the Year longlist](0647375b-e0b1-489a-b32e-a7a52b2e321a.md) · *ft*
 - [Commodity ETF providers aim for green niche](2b34d434-3ed2-4e6e-b586-09e71a4ae867.md) · *markets*
@@ -21,6 +22,7 @@
 - [The tangled history of the ‘Satanic Verses’](ddcae759-0066-48bd-b7c6-d761a052b501.md) · *ft*
 - [Soaring rental car costs make taxis a better travel option](68dcb623-b31b-44dc-abcc-99efddcc2a54.md) · *ft*
 - [EU braced for legal challenges to rules designed to tackle Big Tech](c472e2b2-47af-4c99-8745-d3c197360050.md) · *technology*
+- [Tensions with Moscow test Latvia’s welcome for Russian media exiles](121248f0-ff95-41ad-9cc3-e65740a21792.md) · *ft*
 - [Middle East states set for $1.3tn oil windfall, says IMF](94825404-e0a2-4a18-ab8d-2bc61fc7c1ab.md) · *markets*
 - [Trump’s turmoil poses a conundrum for Republicans](8db72f4f-5de6-4b76-83bd-8cd41d112a1c.md) · *ft*
 - [Salman Rushdie and the sacred right to irreverence](b0befccb-2fa4-4e42-8a94-e9f2d64218c8.md) · *ft*
@@ -37,6 +39,7 @@
 - [Xi Jinping and Vladimir Putin to attend G20 summit in Bali, says Indonesian president](ef68cf79-f153-4682-b58f-0c3f214b4214.md) · *ft*
 - [The Fed stares down markets](681124e7-ff0b-4315-80c7-d27fa8916356.md) · *unhedged* (markets)
 - [China’s largest duty-free group stages Hong Kong listing despite zero-Covid](8b55bfc0-df63-4487-9984-65145a6401e8.md) · *markets* (equities)
+- [China funds Solomon Islands’ telecoms deal after signing security pact](39ca5645-fd50-48a1-9f7f-e58170e0ad1c.md) · *ft*
 - [Further reading](839daa82-4d86-46c4-bfe1-713a87ba7a72.md) · *alphaville*
 - [UK government borrows more than expected in July](f4298409-c817-498f-885c-3f6527457116.md) · *ft*
 - [‘House of the Dragon’ review — orgies, gore and family feuds in ‘Game of Thrones’ prequel](7aba2d29-e296-4da6-afb4-25638778d784.md) · *ft*
@@ -52,6 +55,7 @@
 - [Please, spare a thought for holidaying journalists](7f6a2767-f9c8-47fd-b192-76e67d715399.md) · *ft*
 - [FT readers: your favourite green spaces in Toronto](10c4c2b5-ab8a-47b1-a4c4-f6fc952dbced.md) · *ft*
 - [In search of the perfect fabric for your furniture](5d48eaae-7173-4c32-aeda-09ad64f2f3c9.md) · *ft*
+- [Chinese tycoon Xiao Jianhua sentenced to 13 years in jail for financial crimes](fa3eb15b-e7a7-4d5b-b302-a8bea781ce75.md) · *ft*
 - [FCA warns buy now, pay later companies against misleading ads](6875b642-e0c5-495e-b751-c08dfcb6abc4.md) · *ft*
 - [FT Weekend Quiz solutions](7ac8bd7c-99b5-463d-9018-baf09a01d02c.md) · *ft*
 - [Net zero targets: Ask what you can do for your country . . .](acbfc1ed-ee47-4e6f-af22-a5c91f4e5d5b.md) · *markets*
@@ -60,6 +64,7 @@
 - [Oluwole Omofemi’s rapid rise to Nigerian art royalty](48217065-1aa9-403d-bf5d-feab6bd10cf1.md) · *ft*
 - [FT Weekend Quiz: ‘The Princess Diaries’, Tennyson and Laurence Oliver](f85a6890-4511-40be-be2e-9ee8ae324b6f.md) · *ft*
 - [Where do landlords think the UK property market is going?](4b24b666-888c-42f2-8ba4-c0536afb9bb2.md) · *ft*
+- [More smelters face closure as Europe enters power-starved winter](0906df5d-1b92-4de1-95d6-3ae7b1055897.md) · *markets*
 - [Starling Bank’s Anne Boden: ‘I was ashamed to be a banker’](f54013a5-ddd0-4d77-a4b5-a8d3d6c44a76.md) · *ft*
 - [Dating apps should spark love across the political divide](d3e53d5e-f9d5-425a-a728-d4851a352758.md) · *technology*
 - [FT Cryptofinance: Bitcoin needs a story to sell](14cfb2cb-79f4-4ef9-ad08-11264175ed9f.md) · *markets* (technology)
@@ -69,12 +74,14 @@
 - [Just Eat Takeaway: iFood sale will whet appetite for Grubhub disposal](b4f6cd39-8776-4e40-8f18-d52ffe48ec7a.md) · *lex* (technology)
 - [Heatwave leads to surge in housing subsidence claims across southern England](e2dd1e47-254c-43fe-8c86-0c6b52be5c21.md) · *ft*
 - [Privatising water was never going to work](f752468a-58e2-4928-9e3b-ee5bcce252aa.md) · *ft*
+- [UK health body calls for upgrade to sewage system as beaches close](0140a61d-6c78-4f9a-8f8d-1a797f7475bb.md) · *ft*
 - [Cineworld prepares for US bankruptcy filing](c6e37cc7-6383-4183-8abd-3edff46f1037.md) · *ft*
 - [Gardeners, take comfort in the kitchen](cf9f75b2-1e6f-4b4b-9b23-2889a90af3d3.md) · *ft*
 - [Ministers unveil further subsidies for UK bus industry](b1cc5a4b-86e8-46b5-bd8b-9caf980e358c.md) · *ft*
 - [Paramount pays record $1.5bn to keep Champions League on CBS](803160e7-326e-4fe6-b09b-992e1f84d95a.md) · *ft*
 - [Apple warns users to install software updates to prevent hackers accessing devices](46fe652a-e1bd-48dd-978e-342587c26180.md) · *technology*
 - [M&S tries to address criticism of rebuilding plans for flagship store](83ec74f1-64df-41b0-a94c-77e551effc9a.md) · *ft*
+- [Finland prime minister takes drugs test after party video](fd507c4c-bcbd-4baf-9784-434bb58697e9.md) · *ft*
 - [EU backs fractional dosing for monkeypox vaccine](8d23eb83-fa7c-4bd8-9ad9-0e600568022c.md) · *ft*
 - [Russia’s economy is staggering, but still on its feet](eebc166b-0ab3-4a69-b61c-62908ee984e5.md) · *ft-view*
 - [Changing consumer habits pose new challenge for retailers](b409b0d9-2fd3-4fb9-87a8-895271c69083.md) · *ft*
@@ -101,12 +108,14 @@
 - [Letter: Time to accredit the wood used in building materials](3c63b822-43d4-4d20-8565-33af81adf4b0.md) · *ft*
 - [Letter: A jazz album deserving of a 5-star recommendation](a325e651-ad4e-4985-9e21-0e21ea98921f.md) · *ft*
 - [Letter: Why book printer had the SAS crawling over his lawn](9aef7d21-072d-4563-bb5e-59209b6d534a.md) · *ft*
+- [Letter: Keeping a journal will cut stress and improve your handwriting](e427812f-47b5-4ac6-8d89-89a4a0375882.md) · *ft*
 - [Investors pivot from value stocks as recession fears ‘haunt’ markets](7ac9ef5b-34bf-418b-bbc6-15110680512d.md) · *markets* (equities)
 - [It is little wonder YouTube wants in on the streaming game](228e879e-10c1-4964-8ae1-7bb174d21c2d.md) · *technology*
 - [Poppy Gustafsson, the cyber security chief with a human dilemma](f732fc27-f142-48a2-aac0-252d730a0193.md) · *technology*
 - [Thatcher looms over Tory race and splits voters in north-east of England](1aa839bf-c2b2-45b8-925c-1bae8182dc57.md) · *ft*
 - [Hallelujah and Leonard Cohen’s ‘secret chord’](8eace1d1-391c-48b5-a1f3-5eea11237341.md) · *ft*
 - [Serena Williams and the mother of all dilemmas](c332ca17-3f7b-4043-9036-d083c1574556.md) · *ft*
+- [From diamonds to wine, investors rush to luxury collectibles](fc735ca5-7fd6-4b70-9c6c-923c95201ad7.md) · *ft*
 - [Go to south-east Asia, young one](c8bd95b0-0422-4d8f-9704-8f31c7b6c719.md) · *ft*
 - [About that deposit insurance . . .](35229fa2-8050-4d84-9f82-22ef718eecdb.md) · *alphaville*
 - [FT Crossword: Number 17,178](9360eb3f-2111-4871-b366-0576b0291892.md) · *ft*

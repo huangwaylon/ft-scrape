@@ -1,6 +1,6 @@
 # 2022-08-08
 
-110 articles · [August 2022](../README.md)
+122 articles · [August 2022](../README.md)
 
 - [Letter: Money, machines and fundamental mistakes](477e713c-25af-4b7f-a4a4-be5f774b93fd.md) · *ft*
 - [Letter: Please explain](f976be4c-7ff5-4867-91bf-4866e8f15617.md) · *ft*
@@ -22,6 +22,7 @@
 - [Gentle parenting, yes or no? FT readers respond](adaaed72-56e1-4554-9f91-d58dbb0399ee.md) · *ft*
 - [Investors sell stakes in buyout funds at a record pace](9f34609d-e637-4061-8250-3b36e114d6c1.md) · *markets*
 - [Kenya’s Raila Odinga and William Ruto in final election push](602c2b50-8000-4a8c-a469-f4c030fff517.md) · *ft*
+- [Celebrity authors and pro golfers provide a test case for the labour market](09c90d52-0c49-45f5-aec3-3b21db4337c6.md) · *ft*
 - [New Taipei Performing Arts Center aims to connect high culture and local communities](e57ab11d-3179-4f5a-8e88-0b178e51700b.md) · *ft*
 - [Apple under scrutiny for mishandling misconduct claims](4525f453-8312-4831-9328-3e317324ed91.md) · *ft*
 - [Investors swarm back to corporate bond ETFs](d92bb053-f6dc-4976-86d5-09a1a145dffa.md) · *markets*
@@ -30,6 +31,7 @@
 - [String of legislative wins offers glimmer of hope for Joe Biden](06986e14-0b9e-4b06-a21b-57f1200d2234.md) · *ft*
 - [XTX Markets sues Mazars for discrimination over Russian founder](3e1e10e9-c1ee-440f-b305-7206386b1c1b.md) · *ft*
 - [Bad news for Big Tech](bf964c0a-9994-4718-bf1e-71ade14c1327.md) · *technology*
+- [Five Days at Memorial, Apple TV Plus review — one of the year’s most distressing TV dramas](1b37e295-c879-436c-b43d-b3fe1a586aff.md) · *ft*
 - [Apple under scrutiny for mishandling misconduct claims](77fedc89-c53d-4165-b107-e488816cc476.md) · *markets* (technology)
 - [Carlyle’s chief executive resigns after breakdown in contract talks](4737c65e-8994-4306-ad9c-f5597610571e.md) · *markets*
 - [Genre round-up: the best new audio books](630a75f2-8328-466f-b56d-2207727137ba.md) · *ft*
@@ -85,6 +87,8 @@
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](02f58974-ca4c-4b61-91f3-5d03bc58a5bd.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](04e1733f-ebcb-426a-8ae0-6fd34e61518f.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](0c77e545-9866-4b34-823e-cd20f7a3f276.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](0cbc83f3-8e58-4cbd-99a1-db409570f0d4.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](187229fe-12b5-4b96-974a-8488f9785f52.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](1ab5253d-123d-46bd-91ec-b1c2dc066189.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](262deb6d-8967-49af-b301-097b6cfc0665.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](35688f28-124b-4296-8ec5-f86a44ae5669.md) · *ft*
@@ -96,13 +100,20 @@
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](67916c52-0c0f-4519-be72-8e189d5e1bc7.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](7989c292-d8d5-45e4-b167-8963efcd0a58.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](7c4815fb-c826-4681-9668-dd7ef2a48bb3.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](8892ed1d-6ea2-435b-a50c-ddd719260739.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](944c74a4-233c-43e1-aa32-8d105b8c9320.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](9536d2e0-0b22-458f-8e65-011cdb4429c1.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](990f427d-d909-40ac-9295-995426ee6e4b.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](9bbb716d-5b59-4801-9b14-cd66bcf97198.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](9ec70fc7-c3d3-4271-927c-7b610fcd2634.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](ac7a32f4-6a26-40ef-829d-8c827ece354f.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](bc6ddc7c-7931-4de7-8fee-0758b804a0ac.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](bd29a116-024c-49fb-994b-37e6d4111740.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](c3dd6db3-74f9-4b02-bb84-adf46d0ac152.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](ccd54162-a12c-4d7d-b283-085fb714c2c1.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](ddc6bb06-6bea-4d3f-87b0-123a132627f7.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](df56c4d2-9006-42db-97d2-3bb887c0d076.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](ed77181a-3829-4ec8-8306-0f399b5dc069.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](f395ffb9-2e63-4364-8c60-d66d43018f38.md) · *ft*
 - [FT Crossword: Number 17,168](3b7d7b1f-61dd-47e4-b764-231eb91612d1.md) · *ft*
 - [Letter: A job too big for business and capital markets alone](6228bfc5-70bf-4362-9fd8-0e3e1231eed7.md) · *ft*
@@ -112,3 +123,4 @@
 - [UK retail sales growth fails to keep pace with soaring inflation](53966caa-d537-470d-9ef4-1fe3e6504f7c.md) · *ft*
 - [Vote on pay by UK nurses raises prospect of first ever strike](d624c986-4753-4e6d-b8ab-0c4afdd1ba8e.md) · *ft*
 - [Letter: Diverging from EU law is not the panacea the Tories claim it is](b2b26332-21f1-41a2-b19a-236548882c67.md) · *ft*
+- [Donald Trump’s Mar-a-Lago residence raided by FBI agents](68ef537c-b388-4a9f-a621-17e63b044e72.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-08-10
 
-140 articles · [August 2022](../README.md)
+144 articles · [August 2022](../README.md)
 
 - [Letter: Steps Britain must take to be a science superpower](a381d403-4fff-483f-af94-04ed1df2f002.md) · *ft*
 - [Letter: Across Whitehall, it’s time to embed climate resilience](84bf5824-784f-4ef1-8abe-bccb8eef851e.md) · *ft*
@@ -15,6 +15,7 @@
 - [China says military exercises around Taiwan complete](357828f1-10f7-4f6a-9d03-8a167823ffdf.md) · *ft*
 - [How I fell for the boxer, again](fdaa8bb2-0517-4a3d-bd90-d4c681376c82.md) · *ft*
 - [Letter: Pius II deserves credit as a social housing pioneer](142d0a79-7ec4-4335-85e7-2749e2c35b13.md) · *ft*
+- [Letter: If ever there was a case for shareholder activism . . .](23c6ce64-29ee-4f51-aa39-00beebbc1ed3.md) · *ft*
 - [Letter: Europe’s demographic conundrum has an African solution](f1e60756-3c10-49d8-a7aa-893f46c0d2c0.md) · *ft*
 - [Workers halt pension savings as cost of living crisis bites](779cfb06-d21f-4d87-be55-65b3ef9780c6.md) · *ft*
 - [Musician Jordi Savall: ‘The west is an important culture, but not the only culture in the world’](c5146103-f60c-4a5e-b0b4-964e0dcb9048.md) · *ft*
@@ -86,6 +87,7 @@
 - [Wellcome vows action to counter its ‘institutional racism’](fe87f456-4972-47da-beb3-f88f3d0f4620.md) · *ft*
 - [US charges Iranian national with plot to murder John Bolton](91743387-65ac-438c-a433-1685f80cda86.md) · *ft*
 - [Britain draws up plans to keep lights on this winter](46366e25-5f5d-45b8-88a8-0e5b25d58f64.md) · *ft*
+- [Truss accused of U-turn by Sunak over help for households](086f73ca-f266-4d83-8f01-6cf82353e657.md) · *ft*
 - [UK energy groups under pressure to use windfall profits for green investment](3d53c3c4-a189-488d-aff3-3b63bddd1937.md) · *ft*
 - [FirstFT: US petrol prices fall below $4 a gallon](93205957-afe6-4249-9aa6-e43eacda784c.md) · *ft*
 - [Japan’s online shoppers call time on spending spree](0845366d-b988-4416-a334-3653326c0ac6.md) · *ft*
@@ -138,7 +140,9 @@
 - [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](f8eb6599-71d8-4ce9-b59a-341c1f1ba14c.md) · *ft*
 - [Letter: Don’t bank on NHS reform](801142d8-f4a6-461c-9d07-61ccba9bf507.md) · *ft*
 - [Letter: Higher rates can avoid rocketing unemployment](a6f43694-a064-493e-8cd1-7518eef6888e.md) · *ft*
+- [FT Crossword: Number 17,170](2569fc71-d9de-4eed-8155-87c0c1320ffd.md) · *ft*
 - [Letter: This is what the China-US communiqués did not say](9f5ce38f-56c0-474a-a0e0-26bdccec613c.md) · *ft*
 - [Letter: How Lukashenko bullies Belarus trade unionists](7d7d73fa-94f2-4264-acc0-41bde7d1dc7a.md) · *ft*
 - [Letter: UK reliance on the charity state is an indictment of Tory rule](7e2fd061-5475-4082-9339-f94e45854600.md) · *ft*
 - [Disney overtakes Netflix on streaming subscriptions](60dd1af4-8686-4003-8e5b-5d8f7654fed8.md) · *technology*
+- [Two former JPMorgan metals traders convicted at spoofing trial](2d6e942e-d6ba-4126-b1f6-8fe816018e05.md) · *markets*

@@ -1,30 +1,38 @@
 # 2022-09-01
 
-118 articles · [September 2022](../README.md)
+146 articles · [September 2022](../README.md)
 
 - [Letter: Short and sweet](4e4a2f2d-a2b4-4663-a506-4c8d9028f490.md) · *ft*
+- [Letter: I reject the idea you must be a narcissist to succeed](907bf245-7d42-40ff-a9a6-2216b7ff77ce.md) · *ft*
 - [Letter: Forget water, it’s private equity that needs reform](64812162-c0a7-4b35-bd45-f276bf01381e.md) · *ft*
 - [China waits on ‘miracle’ to end zero-Covid policy](09f43ab0-74b9-4237-9080-a12986db87c8.md) · *ft*
 - [Sarah Palin loses bid for political comeback in Congress](11cb65a8-b6c2-44e7-9a44-02b38ebfb12c.md) · *ft*
 - [Y Combinator: accelerator investments need to change focus](ce6ae6b2-8068-4f88-a46a-70542ae1f81c.md) · *lex* (technology)
+- [Letter: Ricardo’s theories may have had their day](72c5460c-9bba-4cfd-b985-7de465cc6de5.md) · *ft*
 - [Letter: A disconnect between Scandinavian neighbours](d84bfcf7-3b81-4a72-8c9c-9f6d34d82d33.md) · *ft*
 - [Letter: Red tape is holding back Europe’s green hydrogen boom](148af4ff-be64-47e1-948d-728521af72f4.md) · *ft*
 - [Royal Mail is in a royal mess](f7c05d76-102f-41cb-b302-0af435d4f31f.md) · *ft*
 - [Superyachts aim to go green — but at what cost?](e72cf7c8-cfbe-47df-9d79-27edbda74c37.md) · *ft*
 - [‘Anti-woke’ and sin ETFs could get caught up in SEC rules scrutiny](26ce80e6-fcfb-4dff-a565-bd7e23ee364b.md) · *markets*
+- [China is on a mission to ensure its food security](363c94c1-afed-49b3-aa09-f31227819791.md) · *ft*
 - [Spain’s cost of living crisis dents PM Pedro Sánchez’s popularity](b8cd44bb-b1ec-4bda-b0a1-1b9b030bfc1a.md) · *ft*
+- [Art dealer Daniella Luxembourg: ‘Is art an industry? I’m not so sure’](921789cd-58a6-4b1c-9792-e72334b6358f.md) · *ft*
+- [Electricity storage battery groups set for windfall amid market volatility](a9f30a9d-f179-48ae-a430-f41422e72da3.md) · *ft*
 - [Top Richemont investors set to vote against activist’s plan to shake up board](e021cdeb-fd7e-4b21-963e-8844b4ae283a.md) · *ft*
 - [‘Most active fund managers should quit’](b44dbe82-c0dd-4290-a181-7bcedfd652ea.md) · *markets* (equities)
 - [Psychedelics: cleansing the doors of perception — and opening VC wallets](ad94682e-95bc-45ab-962d-5acab5d1f05b.md) · *lex*
+- [Why Skepta’s taking over Sotheby’s](1ac250fc-0f66-4fc6-b370-29b75dda1471.md) · *ft*
 - [Why intellectual humility matters](921df7b1-b100-49c8-b6c0-578b6182dd04.md) · *ft*
 - [Further reading](ba13e713-e8a1-436a-a761-04ba0d010c46.md) · *alphaville*
 - [Film-maker Claire Denis: ‘The only problem with sexuality is when the body doesn’t want it any more’](ff7ef42f-5fdd-4bd1-a8eb-d32468fb1bbe.md) · *ft*
+- [‘Don’t Pay’ energy bill protest gathers steam](61eb4d53-b8fd-4e10-94e1-2b58ee0133a2.md) · *ft*
 - [Will India soar or struggle in the coming years?](cfe810d4-fcf3-40b3-8a53-ca648855cb01.md) · *ft*
 - [Oil industry condemns first US fee on greenhouse gases](b6fd6ac1-8715-4d0d-b45c-ddb161ebf621.md) · *markets*
 - [Binance looks to bolster lead in crypto market with free trading](701f9c08-ebe4-4b14-b241-d71d81c3270d.md) · *markets*
 - [How Cineworld got its largest shareholder wrong](b743d2bd-5f13-4e24-a783-60d191cbe479.md) · *ft*
 - [Governor of wind-rich Oklahoma says clean energy tax credits not needed](adafe78b-b7fc-49b2-8c4c-e10998e3755d.md) · *markets*
 - [Joe Biden attacks ‘extremist’ Republicans as a ‘threat to America’](3b484025-eb31-4dc9-bdbd-850b23a6e0cb.md) · *ft*
+- [The designer of Marc Jacobs’ Heaven line is playing with pop culture](758d43a0-7890-48b3-9166-c2a28f4eb0f7.md) · *ft*
 - [Blood sport: how Dana White turned the UFC into a $4bn titan](be73d581-c7a2-464e-be55-9dc964ea17b8.md) · *ft*
 - [Libyan rivals plot their next move after failed attempt to seize Tripoli](88f698c8-5ecc-4848-9d54-5443b9d4a761.md) · *ft*
 - [Five scientific breakthroughs to cheer you up](c3685aff-1c31-479f-bdb7-8fd7e1d2e99b.md) · *technology*
@@ -32,6 +40,7 @@
 - [Russia shuts down Nord Stream 1 pipeline](65b342eb-8807-4fe9-807e-ce1387178763.md) · *ft*
 - [Mike, Disney Plus review — Trevante Rhodes shines in fast-paced show about the life of Mike Tyson](425f8fa7-8fed-4064-88bc-58036364b226.md) · *ft*
 - [Russia shuts down Nord Stream 1 pipeline](a8c0f039-a1c6-441d-b0a4-7a696b6cb66a.md) · *ft*
+- [What are the EU’s plans to curb electricity prices?](8a9662ef-1ff9-4edf-b0cf-1abb377d08a5.md) · *ft*
 - [Second City by Richard Vinen — Birmingham’s identity crisis](32ec2e0d-4dab-4e08-88e7-6755ef1227a2.md) · *ft*
 - [Italy’s Meloni lays out political manifesto](a4a12f6d-ef7f-494b-acc3-18aba68f864e.md) · *ft*
 - [Mikhail Gorbachev, last leader of the Soviet Union, dies after lengthy illness](b8ebf3b5-f7a8-43a7-8b11-5bbab178b573.md) · *ft*
@@ -39,6 +48,7 @@
 - [‘Hard to refute’: the UN report on China’s abuses in Xinjiang](f946721e-a8a7-48c9-a7b4-36dd4abf8db2.md) · *ft*
 - [Grantham predicts “epic finale” for financial superbubble](562d3b88-e955-49e8-867f-aa343c19c9b2.md) · *alphaville* (markets, equities)
 - [Rio Tinto agrees to buy remaining Turquoise Hill stake for $3.3bn](f7f762e3-28a9-44f3-a3ba-c7688542e92a.md) · *markets*
+- [US chip curbs rise and Missfresh faces investor anger](9a5c0cf8-8ec4-411d-acae-f4bc2f0f0a47.md) · *technology*
 - [US stocks mixed ahead of jobs report](eba423e4-5dcc-4409-a1c3-b3cf517df913.md) · *markets* (equities)
 - [Pernod Ricard raises dividend as sales surpass €10bn](b72e5b39-0d9a-4a37-a0b5-141db7e802fe.md) · *ft*
 - [Zambia’s $1.3bn IMF bailout to test how China handles defaults](d15d6c2b-5208-4173-b3e3-49aacb9ffeb5.md) · *ft*
@@ -46,8 +56,10 @@
 - [China condemns move threatening access to advanced Nvidia chips](7005d5d2-b02f-4092-a35c-8b44889a5f90.md) · *technology*
 - [The energy crisis and the massive international wealth transfer](c0cef774-9439-429b-b4d3-dc57facd9550.md) · *markets*
 - [Why I’m proud to be a tourist](692ee0cd-8723-4efe-9c4f-981f8745b87a.md) · *ft*
+- [Why housing is the key to the next Fed pivot](8a1437fb-5f0b-4734-9839-8d41dacad27a.md) · *markets*
 - [Truss will only make the UK more miserable. That could be good](3c2b41a5-3af0-4046-9190-b87e0036217e.md) · *ft*
 - [Goethe and the giants of German Romanticism](391e2bcd-f14e-44e5-b6de-40990ce7272f.md) · *ft*
+- [The derelict Swedish quarries reborn as chic summer retreats](5f1d44c5-ab4c-45da-a788-1b61f129af2f.md) · *ft*
 - [Driving the Lucid – a fast-as-lightning family saloon](2b8480ac-a6a5-48c9-950a-4b299fda3c4f.md) · *ft*
 - [Lukoil chair Ravil Maganov dies after fall from hospital window, Russian media report](e87306bd-5fc7-43ad-ae32-4136b4a4cd5b.md) · *markets*
 - [Biden is suddenly winning on energy](33ca8c37-0581-4a1c-8168-1908831413a0.md) · *markets*
@@ -55,6 +67,9 @@
 - [Ai Weiwei’s La Commedia Umana — a tribute to the ‘ultimate freedom’](1e8d6945-06c1-4a6e-8b1b-c82b4345e426.md) · *ft*
 - [Netflix is starting to look more like traditional TV](06a16b89-1fea-4baf-90b0-e518877ac484.md) · *technology*
 - [UK businesses expect consumers to pay more as costs rise, finds BoE survey](9ee410f9-2256-40da-84e1-58858a2f5be5.md) · *ft*
+- [Taiwan shoots down suspected Chinese drone for first time](0f928fa3-5a9c-49b0-8edc-6551d543769f.md) · *technology*
+- [The Marriage Portrait by Maggie O’Farrell — the layers beneath](7de14374-aa80-4a0e-bc36-7f71b094a4ce.md) · *ft*
+- [Eurozone jobless rate hits record low of 6.6% in July](1f714322-7f24-4cd7-9c80-2a50034f5097.md) · *ft*
 - [UK house prices rise at annual rate of 10% despite steeper mortgage costs](e3a43a7d-5034-465d-8509-53237a862c9b.md) · *ft*
 - [Microsoft’s $75bn Activision deal threatened with in-depth UK competition probe](a113c9f4-578c-4d23-8f77-5a08ce777075.md) · *technology*
 - [Hong Kong banks: ambitious bet on the mainland unravels](443077c6-c10b-460a-bf5d-91d3b38b3e66.md) · *lex*
@@ -62,24 +77,33 @@
 - [EU drug agency recommends approval of Covid vaccine boosters for Omicron](73bd5c96-3576-4030-99a7-5ebe9865abb4.md) · *ft*
 - [Kazakhstan leader seeks snap elections and cut to presidential term](f76daf68-64f4-462e-990a-1c66bec85882.md) · *ft*
 - [Reckitt Benckiser: surprise CEO departure causes market shivers](2ba5f952-8537-4eac-81f4-c0deda4e14a3.md) · *lex*
+- [UN agency says it was able to inspect Russian-held nuclear plant in Ukraine](27db6138-e923-4dc4-a9ce-cce538d1b565.md) · *ft*
 - [The metaverse is evolving from fiction into fact](ddbefa19-6162-4bf4-b93c-a63df4543764.md) · *technology*
 - [Cate Blanchett wields the baton in Todd Field’s Tár](36757143-a502-4035-9fc2-70c035ea81fb.md) · *ft*
 - [Boris Johnson defends record as PM and Covid lockdowns](f91b1d79-a27a-441f-90a8-c556a6158696.md) · *ft*
 - [India’s high-stakes bid to join the global semiconductor race](cbd50844-853e-4435-8028-f581d536a89a.md) · *technology*
+- [Republican targeting of ESG laws is bad for business](96b428a9-a469-47a5-8974-bcc66d26c0c1.md) · *markets* (gillian-tett)
 - [The Forgiven, film review — complex tale of crime, punishment and guilt](14a8a3cb-5dc1-4957-9072-794562dc22be.md) · *ft*
 - [The Territory, film review — harrowing documentary about the battle for survival in the Amazon](b29624c8-f38b-4551-a207-bf373bd8d877.md) · *ft*
 - [Fashion goes back to the drawing board](ed1383db-2601-4f22-b275-df26eb9da295.md) · *ft*
 - [It Snows in Benidorm, film review — Timothy Spall stars in messy noirish comedy](331d1ff6-18e7-49b7-8760-ac8c03309673.md) · *ft*
 - [What business wants from a Truss premiership](d6846882-1122-46f1-9fd3-e789e80ab145.md) · *ft*
 - [Hot property: five Ibiza homes with verdant surroundings and sea views](547322ee-1a21-4f7d-90ec-550be71c3bc0.md) · *ft*
+- [Contract bridge: Long threatening suit must persuade defender towards aggressive line](0a824030-aa91-490f-8cf4-f5bd36370034.md) · *ft*
 - [Limit on profits of low-carbon generators in sights of new UK prime minister](1e0c3176-8a17-4087-8659-0b393de0765c.md) · *ft*
+- [Executive pay-for-performance: SEC demands that bosses show receipts](6c44cd61-0ec6-4e94-8b83-83156b4eb473.md) · *lex*
+- [Nvidia: metaverse chipmaker gets reality check](4c9cfdfe-9b3a-4a20-89f3-f9758bdff44f.md) · *lex* (technology)
+- [Hedge fund co-founder Neil Phillips charged with market manipulation](a9b1ab0f-79de-4e79-a0aa-b6a673e6541a.md) · *markets*
+- [Biden’s imperfect but necessary plan to tackle student debt](51262c7c-8ba6-4187-9dfa-896a954eb1fe.md) · *ft-view*
 - [Poland unveils €1.3tn claim against Germany for wartime reparations](df701627-edd9-440d-bec9-4378fe858c97.md) · *ft*
 - [OnlyFans owner nets $500mn windfall as platform for sex workers booms](2a934864-b82e-41ae-9d67-c37bc6829b61.md) · *technology*
 - [UK government wins pension fund legal challenge over change to RPI](eaedac05-7702-49c6-9d99-9db0c780982c.md) · *ft*
+- [Liz Truss warned by Brussels to avoid ‘provocative act’ in Brexit talks](726f078e-509c-4298-b21c-2b531ebe41eb.md) · *ft*
 - [Illumina wins battle against US regulators trying to block $8bn Grail deal](7d09af26-85c3-4407-a530-db62ef770ea0.md) · *ft*
 - [Vladimir Putin calls Ukraine an ‘enclave’ and reiterates threat to gas supplies](fffc4244-e8e0-48cd-b74a-22098a4d3fce.md) · *markets*
 - [López Obrador proposes handing more power to Mexico’s military](a99689dc-cc0c-4158-a0e1-712ca75c0bf7.md) · *ft*
 - [Widespread chaos to hit UK rail network as RMT joins train drivers in walkout](6a2c4c8f-2586-4c78-bc64-a205d6df7c31.md) · *ft*
+- [FirstFT quiz: The week in news](3f2ea088-25aa-485f-902b-5c7ae253317e.md) · *ft*
 - [FirstFT: Biden calls ‘extremist’ Republicans a ‘threat to America’](18f9efee-ad14-4fc0-89f2-5104af1dcf0a.md) · *ft*
 - [UK’s top chicken producer warns on spiralling CO₂ costs](bbb4e5d1-3c3e-41bc-a52a-61b378b2a9cf.md) · *ft*
 - [Starbucks names departing Reckitt Benckiser chief as next CEO](db04c6e3-0f2a-410e-b0a8-313dbd5271a6.md) · *ft*
@@ -89,6 +113,7 @@
 - [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](3885c26c-456c-460f-a079-0053ec879958.md) · *ft*
 - [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](476490c4-9f71-4511-a4be-3b8bd59aa9cf.md) · *ft*
 - [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](53272af1-fe5a-4451-904e-98d23166ed1b.md) · *ft*
+- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](5fc2626c-903a-40ec-80bd-e6ff098bb47f.md) · *ft*
 - [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](60c97f54-f39d-4183-9ad3-4e5d773cb6d8.md) · *ft*
 - [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](65a17c6b-273e-484f-982e-3e8b3fb0bd3f.md) · *ft*
 - [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](66ac95c9-a75b-4082-8047-76808a515e92.md) · *ft*
@@ -100,6 +125,7 @@
 - [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](91895e9d-65be-4023-b90f-7738e42d86e2.md) · *ft*
 - [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](97aed6f2-9081-441a-9b27-64d977ff2ecb.md) · *ft*
 - [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](9869b2af-849d-4141-8aff-4f534a29e9b5.md) · *ft*
+- [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](9c8dfef3-198e-4e8e-ae45-f2ce9b6e69cb.md) · *ft*
 - [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](a987e5a3-4efb-4a2e-b66d-5c754dc294c9.md) · *ft*
 - [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](b1b8769b-0078-4894-a98a-bba73c8fd96d.md) · *ft*
 - [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](b4461ac0-4d40-452e-938b-2228810ecc94.md) · *ft*
@@ -112,7 +138,9 @@
 - [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](d7c17562-a86d-4e54-9778-e22bbc7162d0.md) · *ft*
 - [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](ee7d1293-f6b3-458b-b4a6-8ec23756dec3.md) · *ft*
 - [Live news updates from September 2: Russia suspends Nord Stream 1 indefinitely, FBI retrieves over 100 secret files from Mar-a-Lago](fbcbbbc2-33fe-48f3-8af1-67e06654f227.md) · *ft*
+- [Letter: Why earlier globalisation theorists are also relevant](49de6985-2579-44e9-87f9-bb4312bfbb00.md) · *ft*
 - [FT Crossword: Number 17,189](50dcf665-379c-4f8f-a0fd-228443a40477.md) · *ft*
+- [Letter: If America’s is the Bolshoi, Chile’s is performance art](4089ddb4-8e11-4daf-800b-16cae26fd2fd.md) · *ft*
 - [Letter: Some data points on meme stock mania](dc989ff0-9bce-4155-8bd4-199f7f2833d4.md) · *ft*
 - [Letter: Heathrow passes the buck on summer capacity chaos](7b6b85a4-82ef-4735-9983-417d1c10cfdf.md) · *ft*
 - [Letter: English water gives Scots a taste of Schadenfreude](c3e2f88d-3d8d-470a-b7a1-8918c88cf215.md) · *ft*

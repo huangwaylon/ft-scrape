@@ -1,6 +1,6 @@
 # 2022-07-28
 
-159 articles · [July 2022](../README.md)
+168 articles · [July 2022](../README.md)
 
 - [Letter: Italians can use polls to decide on the euro](c22c87a4-0db5-4482-bba0-a52235191907.md) · *ft*
 - [NHS facing chronic staff shortage](d5b4d3f9-4093-47d7-8314-b423f513bb57.md) · *ft*
@@ -26,6 +26,7 @@
 - [Postcard from Costa Rica: prison island to national park](65341b88-9ef3-4b21-8c59-12b795af022d.md) · *ft*
 - [US economy shrinks for second consecutive quarter](8e4caa59-5799-430b-9896-e494369900dc.md) · *ft*
 - [Fed’s Jay Powell calls time on running commentary for rate rises](997d7d73-ec13-4d2c-9f88-910430789380.md) · *markets*
+- [Investors need to stay away from the herd to outperform](d3aef48c-317e-426f-baeb-3759c365be15.md) · *markets*
 - [Trouble is coming for emerging markets beyond Sri Lanka](d83fbd8d-905f-4680-b8c7-1f91f2c27960.md) · *ft*
 - [Signature Bank bet big on crypto — and must now reckon with the crash](34df0a7d-c0ea-41ee-b36e-1a5802c8360b.md) · *markets*
 - [‘Uli the Knife’ takes a stab at fixing Credit Suisse](496f2b1f-cd79-481c-b604-ad212dca91cd.md) · *ft*
@@ -53,7 +54,9 @@
 - [Diageo sales rise as drinkers celebrate with premium spirits](0c33b926-a9a0-4ce3-bac7-b19ba3f0db71.md) · *ft*
 - [The myth of chip resilience and a homesick Alibaba](1a89efd9-282a-4c56-85d2-1d8a213657b5.md) · *technology*
 - [Kim Jong Un says Korean peninsula on the ‘brink of war’](7fdf4933-ea2d-4151-8f09-f98e2715e8c7.md) · *ft*
+- [Meta/Alphabet: falling ad sales will ramp up pressure on side hustles](e92173c9-edd7-4f57-a51e-e730fbec4e23.md) · *lex* (technology)
 - [Moulding is giving away money to people he hardly knows, apparently](d0629824-cfcb-41f0-a6ce-be2a8c532eb8.md) · *alphaville*
+- [Hammerson scores first profit in 5 years as mall values bottom out](df150eaa-b1b8-49bb-b979-d89ae1eb119d.md) · *ft*
 - [The Fed’s rate increases are a matter of high interest for everyone](db77664b-084a-462e-8dc1-1b127fac1b35.md) · *martin-wolf*
 - [Nazi Billionaires — the murky origins of German industrialist wealth](aea364f3-7b9d-499f-b3be-cb5051e39fdb.md) · *ft*
 - [The Night Ship by Jess Kidd — hell and high water](6a9dff3b-ee1a-42a0-9d3b-a773927e74b2.md) · *ft*
@@ -61,6 +64,7 @@
 - [Splendid isolation? Most people prefer globalisation](a4e0f0d2-2d4c-485c-a26a-fa85ee428f49.md) · *ft*
 - [Millions of UK residents face poisoning risk from lead water pipes](7107f067-43d5-4030-afbc-123da2313771.md) · *ft*
 - [A Hunger by Ross Raisin — conflicted in the kitchen](6afe5d32-084e-40af-b292-d4818455809b.md) · *ft*
+- [Carlyle’s credit business overtakes private equity for first time in 35 years](88207da1-c6d2-49cd-be50-1e4765f90264.md) · *markets*
 - [Tiger Global-backed Missfresh stops paying salaries as it runs out of cash](42ae46f6-11d7-492d-8943-a1793e5ed061.md) · *technology*
 - [Extreme heat is a wake-up call for investors on infrastructure](0f4d6bfc-530b-4985-b1dc-ce0ed493a0af.md) · *markets*
 - [BT boss says pay deal is ‘history’ ahead of two-day strike action](0271a267-19cf-46c6-a29c-3e99021e77da.md) · *ft*
@@ -70,12 +74,15 @@
 - [KPMG hit with half of UK accounting fines as penalties reach new record](73e48574-673a-4725-9b78-ba940a8060f5.md) · *ft*
 - [Xi Jinping’s graft crackdown targets technology minister](fabecdc9-22d6-45d6-b7f7-b14bbd149887.md) · *ft*
 - [Santander profits hit record level as Spain unveils annual windfall tax](1a8a407d-cd90-4a07-b2e6-cd6daaa13833.md) · *ft*
+- [Prada explores secondary listing in Milan](8d46fc18-1107-45c2-b0de-da97656e9def.md) · *ft*
 - [JetBlue agrees to buy Spirit Airlines for $7.6bn](703fa432-44a9-433f-a462-1fd4fc42ef20.md) · *ft*
 - [Inflation is a friend of your trend](5d55b053-bd2a-450c-8f78-ed4e17b39892.md) · *alphaville*
 - [The Last Revolutionaries — the political trial that changed France](bfe93ab5-a65c-4091-bc38-ab5d5618b83a.md) · *ft*
 - [Saudi crown prince in Paris visit to boost credentials](949b1a61-1a52-448c-88f9-78f64eb7a5e7.md) · *markets*
 - [Inheritance tax receipts jump 14% in UK to £6.1bn](e6ad4ef2-5864-435c-bed7-b9c8cdae174d.md) · *ft*
 - [China property: $150bn is not enough to lift sector out of its slump](1436181d-9140-4194-97e6-454f012822f5.md) · *lex*
+- [Former Carillion executives fined over ‘misleadingly positive’ statements](7eb26473-96a2-4b07-af02-0c0b7e8b8eda.md) · *ft*
+- [Diageo: inflation will test the limits of premium pricing strategy](7d7f133b-3d4c-4b37-a889-3073b164596d.md) · *lex*
 - [Barclays: narrative buried under brain-frying numbers, by Jove](09fb4faa-f764-477a-9c77-4822784f696a.md) · *lex*
 - [A new voice reflects the shake-up in French politics](0840c823-37a1-4c15-90ff-17f08f59c995.md) · *ft*
 - [Five homes for sale in the Peloponnese](71324098-1f26-47db-b97d-18898dab43d0.md) · *ft*
@@ -93,6 +100,7 @@
 - [There’s no such thing as r-star](d9815b13-cb62-452c-9679-e63198c5dbbf.md) · *alphaville*
 - [Meta’s existential risks mount](6ba3fa7b-502c-443d-94e5-1c785bb9b078.md) · *technology*
 - [German inflation hits 8.5% as food prices jump](ee39b164-d6d6-402e-a6af-a1b26e918cfe.md) · *ft*
+- [UK tycoon faces jail over failure to pay ex-wife’s maintenance and legal costs](da7e29bc-bd5f-4864-ac70-aebbe708c655.md) · *ft*
 - [America’s pension promises will go unmet without sweeping reform](998c818a-c136-4e09-9d23-ffa0218eb415.md) · *gillian-tett*
 - [Starmer faces down UK union criticism over shadow minister’s sacking](c67328f3-24e4-4f60-888a-1fa7c9b9ed84.md) · *ft*
 - [Xi warns Biden not to ‘play with fire’ ahead of potential Taiwan trip by Nancy Pelosi](c8fc6efa-5429-4873-92c0-aae1134c7a14.md) · *ft*
@@ -101,6 +109,7 @@
 - [Vivendi offers to spin off book publisher Editis in regulatory battle](036a9f9f-8bf2-4b70-b6a8-2769fb4b40d5.md) · *ft*
 - [What Bangladesh can teach others about development](9022be83-8a52-4b95-a213-951ecfb8335d.md) · *ft*
 - [Tory candidates need to offer a prescription for NHS ills](5e10ea05-c239-4ac6-a130-d3af5aa95fa3.md) · *ft-view*
+- [The strange case of the cricket match that helped fund Imran Khan’s political rise](de29dd83-8fa9-40a2-aff6-5996f1557d0d.md) · *ft*
 - [Meta meets macro headwinds](8df1843c-5afa-4b9f-b4f2-9abfd733774a.md) · *technology*
 - [UK banks handed £352mn by government to cover Covid loan losses](c1a6f056-409d-4872-bc16-e043bad70720.md) · *ft*
 - [Hard-fought deal reached on cutting Irish farms’ greenhouse emissions](ce6433a2-7756-498e-b26a-c4c0fc3050ed.md) · *ft*
