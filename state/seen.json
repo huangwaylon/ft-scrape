@@ -530,7 +530,7 @@
     "title": "Trump’s Triumphal Arch is a matter of life or death, administration says",
     "ok": false,
     "barrier": null,
-    "attempts": 4
+    "attempts": 5
   },
   "74e50af6-c43e-48f6-be0c-379688fde6ea": {
     "firstSeen": "2026-12-15T20:05:33.629Z",
@@ -538,7 +538,7 @@
     "title": "Giorgia Meloni’s government dilutes unpopular ‘exit tax’",
     "ok": false,
     "barrier": null,
-    "attempts": 4
+    "attempts": 5
   },
   "89d4acd9-e09f-41d9-8bc7-6ae5b8d41123": {
     "firstSeen": "2026-12-15T20:05:33.629Z",
@@ -546,7 +546,7 @@
     "title": "Argentine ‘WWIII refuge’ owners buy one of country’s largest estates",
     "ok": false,
     "barrier": null,
-    "attempts": 4
+    "attempts": 5
   },
   "46fd1786-fe39-4d01-a3e2-d5081d69dc32": {
     "firstSeen": "2026-12-15T20:05:33.629Z",
@@ -554,7 +554,7 @@
     "title": "How Africa could grow faster",
     "ok": false,
     "barrier": null,
-    "attempts": 4
+    "attempts": 5
   },
   "cbe4e120-977d-48a1-b307-1ff53b30118a": {
     "firstSeen": "2026-12-15T20:05:33.629Z",
@@ -562,7 +562,7 @@
     "title": "If the AI boom is going to unravel, now would be a good time",
     "ok": false,
     "barrier": null,
-    "attempts": 4
+    "attempts": 5
   },
   "f9a3b43d-1c54-4f65-985f-c29d946cca8e": {
     "firstSeen": "2026-12-15T21:05:37.025Z",
@@ -578,7 +578,7 @@
     "title": "Nigeria conducting ‘witch-hunt’ against ex-petroleum minister, UK court told",
     "ok": false,
     "barrier": null,
-    "attempts": 3
+    "attempts": 4
   },
   "e55a7887-0280-4ea6-bdd3-0df68a28480b": {
     "firstSeen": "2026-12-15T21:05:37.025Z",
@@ -594,7 +594,7 @@
     "title": "Has Japan missed a chance to create a chip industry champion?",
     "ok": false,
     "barrier": null,
-    "attempts": 3
+    "attempts": 4
   },
   "36fb060d-0837-4387-87a8-8ddd108de413": {
     "firstSeen": "2026-12-15T21:05:37.025Z",
@@ -602,7 +602,7 @@
     "title": "AJ Bell hit by cyber attack",
     "ok": false,
     "barrier": null,
-    "attempts": 3
+    "attempts": 4
   },
   "70246e0d-d604-4bed-be41-e77c4bc28509": {
     "firstSeen": "2026-12-15T22:13:51.904Z",
@@ -610,7 +610,7 @@
     "title": "UN readies caretaker secretary-general after election deadlock",
     "ok": false,
     "barrier": null,
-    "attempts": 2
+    "attempts": 3
   },
   "1501859f-84c3-4fab-89f7-c89cb2a98079": {
     "firstSeen": "2026-12-15T22:13:51.904Z",
@@ -618,7 +618,7 @@
     "title": "FirstFT: Trump and Xi cap G20 with fourth meeting of 2026",
     "ok": false,
     "barrier": null,
-    "attempts": 2
+    "attempts": 3
   },
   "d4057925-6f9e-44a5-9596-9017963f7dd1": {
     "firstSeen": "2026-12-15T22:13:51.904Z",
@@ -626,7 +626,7 @@
     "title": "We wish you a miserable Christmas",
     "ok": false,
     "barrier": null,
-    "attempts": 2
+    "attempts": 3
   },
   "601d7694-6e50-46d6-9169-c0555e30a5d2": {
     "firstSeen": "2026-12-15T23:00:20.327Z",
@@ -634,12 +634,20 @@
     "title": "Border patrol agent charged with murder over Minneapolis shooting",
     "ok": false,
     "barrier": null,
-    "attempts": 1
+    "attempts": 2
   },
   "117d5451-1586-4e11-8fb5-99f31d94989d": {
     "firstSeen": "2026-12-15T23:00:20.327Z",
     "feed": "technology",
     "title": "Billionaires face a backlash in America. Will that influence judges?",
+    "ok": false,
+    "barrier": null,
+    "attempts": 2
+  },
+  "29b48eba-6d9b-4665-bdaa-8bc01fe40808": {
+    "firstSeen": "2026-12-15T23:58:04.875Z",
+    "feed": "technology",
+    "title": "AI-powered hacking tools behind recent surge in attacks",
     "ok": false,
     "barrier": null,
     "attempts": 1
