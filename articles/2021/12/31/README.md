@@ -1,21 +1,40 @@
 # 2021-12-31
 
-18 articles · [December 2021](../README.md)
+37 articles · [December 2021](../README.md)
 
 - [FT Crossword: Polymath number 1159](4a6491dd-67ee-4ee9-9a35-72e65059e0d2.md) · *ft*
+- [FT Crossword: Number 16,981](c91774c4-e8ca-44de-bab8-ea98fdecb800.md) · *ft*
 - [FT Crossword: Number 16,982](0626e735-cb9b-4297-a668-8c46cc795ed5.md) · *ft*
+- [Britons splurge on takeaways, meal-kits and pets in 2021](8cabb7b1-6534-46ed-a901-3f0574d1fb82.md) · *ft*
+- [3G Capital buys majority stake in Hunter Douglas for $7.1bn](2671a383-e45f-49a4-83d0-83d474893f33.md) · *ft*
 - [FirstFT: Dealmaking surges past $5.8tn to highest levels on record](cd734dc2-d7d5-46a8-ab14-d000e81a8a15.md) · *ft*
+- [Mitsubishi Heavy chief eyes overhaul amid wave of corporate split-ups](230e48d0-dd87-49e6-b8bf-3fe7f82270d2.md) · *ft*
+- [How the Covid pandemic ends: what comes after Omicron?](b3aa95ed-18b3-406a-b611-9845dd07bbbc.md) · *ft*
 - [Huawei revenues fall 30% in 2021 but company is cautiously optimistic](22d89af2-c3e2-479b-8baf-5e079ff73458.md) · *technology*
 - [Most Britons pessimistic about their immediate future, survey finds](08d13d12-2a96-4020-88c9-eb5fb666559a.md) · *ft*
 - [Chinese tech stocks rise in last trading session of 2021 after year of pain](be4b6544-a999-457f-ab6f-ff92c72b4973.md) · *markets* (equities)
+- [The HTSI editor picks her favourite reads of 2021](1d89d417-668b-4849-ab1c-388f33eca817.md) · *ft*
+- [The resonance of Andrei Sakharov in Putin’s Russia](1ad335b5-0b3d-4ded-b6af-02b8fe439426.md) · *ft*
+- [Hertz rebirth delivers $3bn windfall to two bold backers](367bd407-80c7-4412-922b-ccdb546d4518.md) · *ft*
 - [Nigeria emerges as hub for illicit pangolin trade](fd581c7d-b2b5-41c1-b2c5-0b24e3db51a1.md) · *ft*
 - [The secret to stopping smoking? Stop](f5e3c513-6f4e-4c75-832f-5f242a5c9b0d.md) · *ft*
+- [The Beatles remastered — for the Covid age](c225fb27-0058-404f-96a5-691524315f94.md) · *ft*
+- [FT writers’ predictions for the world in 2022](8909b60f-01aa-4c16-b448-178e46ecb3c9.md) · *markets* (martin-wolf)
 - [Elegant homeware for festive gatherings, however small](f014d1b2-44f8-439f-804b-1fd6ef0fa24c.md) · *ft*
 - [Doctors say it’s time Apple Watch ticked all the health boxes](03bffd0f-e011-48ad-8660-62881882884c.md) · *technology*
 - [2022 in the arts — exhibitions and performance in view](ea565251-50cd-4cf7-833c-0cc119b7b8fe.md) · *ft*
+- [Year in a word: NFT](4d2cca31-7bb0-4f16-8c64-4b576219c458.md) · *markets* (technology)
 - [How NFTs became a $40bn market in 2021](e95f5ac2-0476-41f4-abd4-8a99faa7737d.md) · *markets*
 - [Debuts in active ETFs surge as US investors’ appetite grows](1532b039-855b-40a1-ae7e-3499ec814138.md) · *markets*
+- [US struggles to measure jobs growth as pandemic distorts labour market data](4f1155be-1a5f-4fd2-ba57-b15bdb273c00.md) · *ft*
 - [Royal insider Anne Glenconner: ‘I’m not frightened of anything’](b4e3f39c-008f-4096-94b6-1aecefa4bc61.md) · *ft*
+- [Germany gears up for new year vaccination offensive](168f1891-178b-4440-b056-b9434c64179e.md) · *ft*
+- [England’s Covid infection rate climbs to one person in 25](3d2c5e38-a9aa-47a5-b8f2-2ed5c7407d7a.md) · *ft*
+- [Omicron wave hangs over New Year celebrations](73acdb94-08ab-49a1-bf92-5d48bb201c2b.md) · *ft*
+- [China’s Tencent takes stake in UK digital bank Monzo](d05f927b-8d33-4572-8cd3-af4c3d447f37.md) · *markets* (technology)
+- [In search of the world’s best home cooks](a97d7ecd-ef63-4e12-a553-c89b94124523.md) · *ft*
+- [Civilians flock to defend Ukraine as Russia tensions mount](09eedfc1-d111-40cb-a8f7-053cf03fa34a.md) · *ft*
+- [‘The easy part is over’: uncertainty looms after world economy’s Covid rebound](1769e10d-9ff6-4c4b-8c7b-0098d321cd29.md) · *ft*
 - [Global stocks deliver third year of double-digit gains](e510d763-3864-421c-ba32-8653152c01c6.md) · *markets* (equities)
 - [UK business confidence tumbles as Omicron spreads](e14124f9-1073-4cf4-b9ba-3b819eeb01ac.md) · *ft*
 - [Covid experts and community helpers dominate New Year honours](08ab884e-9068-4adf-a521-dffae94e7b2e.md) · *ft*

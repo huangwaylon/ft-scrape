@@ -1,6 +1,6 @@
 # 2021-12-19
 
-70 articles · [December 2021](../README.md)
+72 articles · [December 2021](../README.md)
 
 - [Pakistan seeks to calm protesters at Chinese Belt and Road port project](0bd3988d-96d6-47a2-8006-1810cd90c151.md) · *ft*
 - [If you thought hybrid working was hard, wait until 2022](006e0751-21ee-4ab0-8bd2-0b954c7132df.md) · *ft*
@@ -44,6 +44,7 @@
 - [FirstFT: Manchin demolishes Biden’s Build Back Better bill](c2f8f4e1-bd0c-4e52-9d05-40f03dc0ff45.md) · *ft*
 - [Chipmakers’ nightmare: will shortages give way to a supply glut?](9f6dcb43-fe9f-4880-a6b4-f6df5ece979e.md) · *technology*
 - [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](07b92f33-d0df-4e07-9048-716a32b6e3f3.md) · *ft*
+- [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](129b04e6-4ad9-40f6-9cc8-a54b0ce3a9ce.md) · *ft*
 - [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](1d79ca74-fd06-457b-b505-6013b61db50e.md) · *ft*
 - [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](3da5c401-baa3-478a-a32d-3d85f75d8756.md) · *ft*
 - [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](466f1fe0-7584-4ec6-bf3b-de999bfe43b2.md) · *ft*
@@ -53,6 +54,7 @@
 - [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](5dbde523-e7f7-41e6-8516-a5de855e6283.md) · *ft*
 - [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](60522e58-03a6-42ac-91af-5d6c9217ec78.md) · *ft*
 - [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](6d349aca-a878-41a8-abac-249034a542d6.md) · *ft*
+- [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](6edf937b-9cd2-422a-9e74-e966497a0a08.md) · *ft*
 - [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](7bbfbee6-2303-4f39-8e65-107ef632e4e3.md) · *ft*
 - [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](7c60e48e-9e13-49fd-80c1-4205dc95b75f.md) · *ft*
 - [Live news from December 20: Davos meeting next month scrapped amid Omicron concerns, Turkish lira gyrates as Erdogan vows ‘no going back’ from rate cuts, Moderna booster produces strong antibody response against Omicron](811a5a90-d93e-4045-aee4-ea417bffa6f8.md) · *ft*

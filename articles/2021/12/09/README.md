@@ -1,6 +1,6 @@
 # 2021-12-09
 
-164 articles · [December 2021](../README.md)
+165 articles · [December 2021](../README.md)
 
 - [FT Crossword: Number 16,964](904362e2-353d-4e7e-89d1-f039d1cf0e01.md) · *ft*
 - [Letter: Questions raised by row over ‘preferred pronouns’](4197999d-d3eb-4c44-8c65-9729efd947c5.md) · *ft*
@@ -132,6 +132,7 @@
 - [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](12c9a231-f4b5-4f88-b8d7-09eacfa4843e.md) · *ft*
 - [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](20c8c3c7-81ab-44b8-afb9-4365718a9cb9.md) · *ft*
 - [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](28e958f1-e3a6-4e20-9028-bd1bf666efee.md) · *ft*
+- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](344a7ff9-50ba-4c08-8a38-8274fed23813.md) · *ft*
 - [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](34c3ba2e-dec4-4548-8ab6-5b62aeb1681f.md) · *ft*
 - [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](353a16af-c9c5-4cbd-b85e-0cc582cb510c.md) · *ft*
 - [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](472f564e-1948-4ee0-b00c-66c6b8b36c4f.md) · *ft*

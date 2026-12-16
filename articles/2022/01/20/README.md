@@ -1,0 +1,123 @@
+# 2022-01-20
+
+119 articles · [January 2022](../README.md)
+
+- [Letter: China’s main problem is its shrinking workforce](10512acb-3337-44ff-b86d-8381a85cbe61.md) · *ft*
+- [Letter: It’s data that should be in all future annual reports](f955c6b5-ef19-4078-8a03-35b792dcfccf.md) · *ft*
+- [FT Crossword: Number 16,997](cba3446c-46f5-4c34-8d35-3e9f3271d428.md) · *ft*
+- [Departing Hong Kong residents fly their pets out of city on private jets](b6394fff-5169-410f-be19-3437b8e0da31.md) · *ft*
+- [Letter: Egg freezing is not perfect, but then neither is the alternative](56082e47-2335-4534-b362-74e8ca959b17.md) · *ft*
+- [Antibiotic resistance kills over 1mn people a year, says study](accf1951-48db-40f8-910f-16f66ff5531d.md) · *ft*
+- [University regulator cracks down on ‘poor quality’ courses in England](537f6b95-780f-47ed-b7d4-c1c42acf7b38.md) · *ft*
+- [Kazakhstan crisis challenges Beijing’s reticence to interfere abroad](a12d8bad-523b-48ec-8433-b48d2d4e4b88.md) · *ft*
+- [Leon Black accuses former Apollo lieutenant of attempted ‘coup’](da3ae062-1b7c-41f5-ab78-07a7c6989379.md) · *markets*
+- [Letter: Why Ukraine says actions by Moscow violate a treaty](332e095a-d98a-43be-aa59-a44dbcb5be31.md) · *ft*
+- [Why Lloyd’s cannot be sentimental about its iconic City building](1129d4c6-9bc9-4753-b65e-d9475eab93ca.md) · *ft*
+- [Post-pandemic trade shows need to be smaller and targeted](4296f22a-cffb-4869-94dc-0697e72961da.md) · *ft*
+- [Art books to lift the spirits this winter](f0929d5d-2a0e-4656-8ad6-c14712b20fda.md) · *ft*
+- [Moscow’s ‘Fortress Russia’ strategy](48598a90-0616-4dd6-8f0d-de14b37bf2a4.md) · *technology*
+- [What would a Ukraine conflict look like?](abdd1157-e52e-49c0-8fc8-7c4304bf2e35.md) · *ft*
+- [Paris and Brussels reassure US after Macron’s call for EU-Russia talks](00308154-fd68-4ffe-8abf-4ea8493082cd.md) · *ft*
+- [Further reading](c341c9d3-4748-413d-82bc-fe7fb7821d91.md) · *alphaville* (markets)
+- [Attack on Abu Dhabi risks upsetting a cautious detente in the Gulf](a8002a8b-c178-4b02-bd7f-2a7c34ed2023.md) · *markets*
+- [Blackstone’s new property pitch: rent now, buy later](285dea29-6c4e-4594-80b5-30143f0efab0.md) · *ft*
+- [Brian Wilson: Long Promised Road makes for touching viewing](98ed598e-ea98-46b3-a7d3-af00bf9d08b4.md) · *ft*
+- [Biden’s picks would change the face of the Fed](d388cdb9-8b07-4c01-9b01-fe9becb8001a.md) · *ft*
+- [The ‘S’ word — synergies — is back](5a83f23e-37d0-4b07-87bd-06ebe4642754.md) · *ft*
+- [Lord Paul Myners: a robust and sharp witted chair who took on Philip Green](802ffa47-a3a3-4859-90eb-f070e71f492f.md) · *ft*
+- [Martin Freeman is a jaded policeman in BBC1’s The Responder](3cf46baf-edba-484c-90b5-9a3b09fec491.md) · *ft*
+- [My friend, the anti-vaxxer — by FT readers](60ab5d40-fa98-4151-94d5-b9f62245cf82.md) · *ft*
+- [Emigration and low growth fuel Portugal’s demographic crisis](f62c0921-a479-4030-baf7-12013f4f1df2.md) · *ft*
+- [Top Wall Street banks paid out $142bn in pay and benefits last year](9bdef7a6-69f1-4f42-b27d-74dd34db4804.md) · *ft*
+- [Permian Basin: high oil price breathes new life into US shale](a8f8980c-44ca-47b6-9e61-e240ab3162b8.md) · *markets*
+- [What would a Ukraine conflict look like?](14b23683-4e6f-4251-87dd-aa6fe2002ced.md) · *ft*
+- [Singapore’s largest ETFs to be excluded from China connect scheme](6f6acf73-ebe3-4713-8c1d-68a75a1b4d43.md) · *markets*
+- [‘Too big to be ignored’: Microsoft-Activision deal tests regulators](f30452bd-bf13-4841-8038-264a83c9295d.md) · *technology*
+- [Episode 70](ccd5d77f-57a6-4f00-99f4-0924604630da.md) · *ft*
+- [Eurovalue has a moment](8e7e7a4a-140e-4036-b4c7-3423171a597e.md) · *unhedged* (markets, equities)
+- [Macron’s Europe: More ‘sovereignty’, less federalism](0c266ae7-a5b3-43a6-a96a-133c0667febf.md) · *ft*
+- [Electronic Arts: the next target in gaming sector M&A?](fb9836be-d2cf-49ca-8297-d00ff48cb64e.md) · *lex* (technology)
+- [Entain tightens full-year guidance despite tougher regulation](e299fd12-afdd-4248-afe8-683f5ad51502.md) · *ft*
+- [Primark sales stuck below pre-Covid levels](6354b0ce-366b-4b4f-9ea2-4270b7d633a8.md) · *ft*
+- [Nasdaq continues to fall as US stocks sell off](41ac45ac-9544-474b-b2b1-27a0d25a29cf.md) · *markets* (equities)
+- [Serica Energy doubles cash after surge in gas prices](b87eb5da-5450-46bb-9cd5-6e17241cd0a2.md) · *markets*
+- [SEC resurrects review of 25-cent emails and other communication fees](f911f405-988d-4aa1-b3d0-5e16970dc288.md) · *markets* (equities)
+- [US Senate committee advances bill to tame Big Tech’s power](069ab0bc-5407-4bc6-82bc-c2473dcb1c75.md) · *technology*
+- [Andreessen Horowitz seeks $4.5bn for new crypto investments](6bf0ed56-1de5-4750-877f-c9cff753935c.md) · *markets* (technology)
+- [Biden’s N95 mask giveaway prompts fears of supply crunch](65866436-e5fa-414e-8b48-c09d860888ef.md) · *ft*
+- [Mario Draghi’s reformist premiership nears its end](cd2b90f8-dbb2-4256-bfbc-e49881b31097.md) · *ft-view*
+- [Robbie Williams to sell trio of Banksy works](a2bc8e42-612f-45ea-a26d-c95c333c3418.md) · *ft*
+- [Homebuying hurdles in the post-Brexit age](94fa4f7d-4cd3-4a10-b636-995e961870c9.md) · *ft*
+- [Tamara Rojo’s Raymonda — a bold updating](97b04c15-a002-489f-a054-54ce9c91dcaf.md) · *ft*
+- [Why America is dangerously polarised — and Europe is not](5655ab7c-1152-414e-bd22-67acd06c5c51.md) · *ft*
+- [Boris Johnson’s team accused of using blackmail against rebel MPs](087364f6-de0a-4f0b-bb23-02bee760dd3d.md) · *ft*
+- [America is overdosing on the apocalypse](12007f60-4744-4f57-97ba-e0b0708b6a3b.md) · *ft*
+- [Facebook owner Meta dives into NFT digital collectibles craze](2745d50b-36e4-4c0a-abe0-e93f035b0628.md) · *markets* (technology)
+- [Is Exxon’s new net zero ambition a big deal?](e6ff5e7e-c83d-4958-aac2-7766f1302d51.md) · *markets*
+- [US surgeons transplant genetically modified pig kidneys into man](e49da785-fb3b-407f-bbd7-9e1ffddf8d61.md) · *ft*
+- [Mr Kipling’s best ever Christmas brings rising profits for Premier Foods](79243e4f-17d1-485d-9d2c-08d7699fd65f.md) · *ft*
+- [Moscow has the EU over a barrel on energy](a068605c-01bf-4e94-ac66-d3faa511da13.md) · *markets*
+- [Hedge fund manager Michael Hintze warns on China’s Covid policy](0dbc60a5-29c0-45f2-a72c-566c4cfc20ec.md) · *markets*
+- [Christine Lagarde rejects calls for ECB to act faster on inflation](8e2036b9-c02e-45e8-87d8-c9d3362415f1.md) · *ft*
+- [Terry Smith launches new attack on Unilever management](210a5297-159c-4d34-8096-933b1d04c4a1.md) · *ft*
+- [Episode 72](5d6ad3be-d527-45c4-8d8a-33c74b06811e.md) · *ft*
+- [Russia’s central bank proposes ban on crypto trading and mining](54433e18-7442-4804-9fec-f0f934bf8b4e.md) · *markets*
+- [Deliveroo serves up sharp rise in 2021 orders](29a202b4-6205-4aa8-9f10-2edb6abb50b2.md) · *ft*
+- [Investors bet record €359bn on European property last year](c033b351-5079-486a-9755-67f2b00b05c8.md) · *ft*
+- [Unilever: three steps to beauty — cleanse, tone, moisturise](c79d48a7-b911-4503-8d59-385549f1db4c.md) · *lex*
+- [Julian Fellowes takes on high-society New York with The Gilded Age](5c5acc51-0e62-4f39-b3f1-9239459bbb80.md) · *ft*
+- [New York attorney-general lifts lid on Trump Organization numbers game](03bea5ec-e5ed-4528-ada9-fc6fad51bec5.md) · *ft*
+- [The EV revolution needs an energy surge](16f9611c-0cb4-4520-a9fa-f4df95ad76b7.md) · *technology*
+- [Bankinter: nimble Spanish bank shows growth still possible](90cb4f25-5f87-4a4f-b55d-89210d8f3bbc.md) · *lex*
+- [EU says Northern Ireland trade talks with UK must conclude by end of February](9ebc2ade-2054-40c2-8a67-c2b900254b21.md) · *ft*
+- [Alstom: staying on the rails despite tricky acquisition](abc052c2-22f2-44dd-b094-3df4a6e9ad29.md) · *lex*
+- [Kingdom of Characters — when China got lost in transliteration](582f3219-ce9f-4008-9c81-993d90b816b5.md) · *ft*
+- [Why America has to keep on trucking](894b81b0-1337-456a-8335-a9987520a94f.md) · *gillian-tett*
+- [A Journal for Jordan — Denzel Washington’s drama raises hot-button issues](04dc05e8-876c-44b6-965a-f2f777d9500c.md) · *ft*
+- [Belfast — Kenneth Branagh’s ode to childhood innocence](01aff5d2-ad9c-4558-8b8f-5d16e2c04be9.md) · *ft*
+- [Judge calls for probe into how criminal gang obtained Covid loans](30c46654-4ecd-4201-8a00-c91998486293.md) · *ft*
+- [UK energy bills set to rise just as global gas prices fall](31beb89f-e611-424b-abdd-4fbe96d7a12e.md) · *ft*
+- [The Lords of Easy Money — where the Fed went wrong](4133d4fd-3bf1-48c9-8e2f-249c9411f35c.md) · *ft*
+- [Joe Biden hardens warning to Russia after Ukraine says no attack is ‘minor’](eb317124-0d59-4a9e-ab3b-06bff3484751.md) · *ft*
+- [Banker pay: Wall Street pays up for technology even as human talent reigns supreme](b51ebcd5-3a8a-44e0-b8f0-06b927df0962.md) · *lex*
+- [Moment of truth for proposed Big Tech crackdown](5b3fb340-8165-4399-b54e-3ab51fa9c7d5.md) · *technology*
+- [Scientists and health leaders warn of ‘real danger’ after England’s Covid restrictions end](8d6bdc5d-1020-4322-98c5-1bc3f61d4b02.md) · *ft*
+- [Austrian parliament approves compulsory Covid vaccination law](3fc94e2e-c954-49b5-bc74-58231f276c7e.md) · *ft*
+- [Fed opens debate over possible digital currency](df3ef633-d514-4f9f-8e96-b345a22b0630.md) · *markets*
+- [Kwarteng blocks £1.2bn subsea cable project backed by Tory donors](d5e4af28-d566-4d01-bc54-bde7f0e90d28.md) · *ft*
+- [Facebook set to profile NFTs](7d68b61b-bb76-42a6-b152-ec56db06d304.md) · *markets* (technology)
+- [Eddie Jordan pulls out of race to buy Playtech](279768f5-5381-4174-a92e-bcd6e1216a23.md) · *ft*
+- [Who are the Tory MPs plotting against Boris Johnson?](e77a7ec6-c921-48ae-b126-beb25e821832.md) · *ft*
+- [Serbia pulls plug on planned Rio Tinto lithium mine](423077d0-949e-4793-81a8-ee8e2982623e.md) · *markets*
+- [Netflix warning on subscriber growth sends stock plummeting](fea461d6-e3e0-4016-a641-fca87e59d019.md) · *markets* (equities, technology)
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](09a33989-f7c4-455a-aae1-a3f9b89da7ac.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](0d5ca423-11b1-4e42-b437-1dfd43faae73.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](10f7f851-6125-4f01-94db-9b7260a01775.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](2c3671cd-5f28-4609-b501-4e94d41e3f9c.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](33cafe54-3f58-4c57-801d-1ede78e003bb.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](3c7fa683-874e-45ec-b240-4c8598be1481.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](47fc5695-4e79-4416-89e0-eb5e804e1036.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](4dce8de2-20f6-49f9-b3b5-0faf8e320bca.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](4f2abc96-6b0b-48d1-b440-7b53451b0490.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](5017ea4c-3388-44ec-8def-c00969de0f2a.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](56b5f7e9-1e98-4099-90a4-9d3ce37107e1.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](5aa6a509-da94-4218-b89c-802de3712207.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](6057fd48-eaaa-402a-b3c1-1a21e685cb05.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](61a6c9fa-1bf3-4d48-8b7a-5635ccee9ac2.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](72c62161-7e5d-43d8-ba50-507caceca0dc.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](7a37d891-db34-43a6-9ec9-ac9e0a5a1477.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](b9eedf30-0851-480f-b13d-4900918a83ef.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](c08f08b3-863c-4303-9e55-6922cc03f4d8.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](c14813d1-5657-4e05-82bf-5378ede49cdd.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](c5443772-c7c2-4750-9cf5-626d34ffc4bc.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](cb024d76-e911-458b-a4b5-54eac4d392bd.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](cc5e5ca9-4d3a-4384-b89c-1398f0d7d509.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](ce3729f4-cfcb-43e9-9010-5484c198142a.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](d125aba8-f84e-4734-bffc-ff93e80ec2fa.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](d1a5c70d-622b-4287-8b8d-e06fb7b669df.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](d1fb848d-cd24-4448-a85f-a90e8c1ae32f.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](e492b60e-78d3-44f9-9fa5-29320b5100a8.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](e6e7f163-eb4f-4c23-9f48-d8b4eddd0b54.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](fa228b1e-053a-4684-80c6-6c257dc9cb3f.md) · *ft*
+- [JPMorgan pays chief Jamie Dimon $34.5m after record profits in 2021](409aed5f-4bc2-46d7-b518-799108310b03.md) · *ft*
+- [UK government mired in more scandal as PM Johnson denies blackmail allegations](7858c95b-89b3-42b3-ba41-a8484a8f9e75.md) · *ft*

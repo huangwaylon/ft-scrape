@@ -1,6 +1,6 @@
 # 2021-12-16
 
-146 articles · [December 2021](../README.md)
+150 articles · [December 2021](../README.md)
 
 - [Letter: Open-door immigration is at odds with welfare states](4dd1423b-7d36-4f83-b7ae-8ebff62d6d3a.md) · *ft*
 - [Letter: NatWest scandal prompts a high street nostalgia](5f7125c9-4d9e-4c5a-82c9-001a40e2d701.md) · *ft*
@@ -30,11 +30,13 @@
 - [My trip into the metaverse with Facebook defender-in-chief Nick Clegg](913c0cc2-9498-4d25-b2e8-794e24702e0b.md) · *technology*
 - [NatWest’s anti-money laundering failures laid bare in gold dealer case](4cd6c43e-e727-4792-b2c0-083694bd51ce.md) · *ft*
 - [MR James, Mark Gatiss and ghosts of Christmases past](742262d1-0d25-463a-bc0c-c6f568a308a5.md) · *ft*
+- [Supermarkets drop Brazilian beef products linked to deforestation](42c5c336-8282-4b9b-ab2d-613bde546ab6.md) · *markets*
 - [Flying in the far north: a story of magnetism and magic](9ed3b0ae-bf31-4282-999e-e90698b77f0f.md) · *ft*
 - [Letter: How will Wales measure up as polar ice cap shrinks?](091cddbc-c39e-42d8-b21c-3ab77eeddffe.md) · *ft*
 - [Post-Brexit chemicals regime risks UK safety standards, warn environmental groups](32e6d8e0-5869-459e-9391-d168f6dafb17.md) · *ft*
 - [Elon Musk: ‘are you not entertained?’](b599a847-dc32-412f-a8bc-169eb5c128b8.md) · *ft*
 - [Italy general strike poses test for Draghi’s premiership](2f2088e6-eec8-49e0-800a-aa9918259fff.md) · *ft*
+- [The Fed expects three interest rate rises for next year](5418e790-754e-4421-a7d2-99fd610466c3.md) · *ft*
 - [Beware the property trap ensnaring young buyers](e36e5070-b47b-4d72-8850-fb8e7df760d9.md) · *ft*
 - [Letter: Kennan did not mince his words on Nato expansion](fbfc34eb-d722-43af-b160-63d5cd9604f5.md) · *ft*
 - [VanEck to move $6.6bn in muni ETFs to new benchmarks](05ae6268-9ef2-4f5e-83bf-9f2405fbd163.md) · *markets*
@@ -62,6 +64,7 @@
 - [No NFT, no comment — how digital art dominated 2021](4336bb9a-74c9-4771-a2ad-efa79bad287e.md) · *ft*
 - [Why rules don’t apply to Boris Johnson](df767a5f-8bb1-41fb-87d9-a2f2748849d3.md) · *ft*
 - [Episode 56](c32d0e81-09b3-4121-b37d-23e2a1c951b1.md) · *ft*
+- [The bumpy road to Global Britain](b873ded7-b682-4e23-ab25-7b59a027c73c.md) · *ft*
 - [Singapore property: demand is up but so are the taxes](e49fa4a0-4ca3-450c-a81e-9531765be6d9.md) · *lex*
 - [Mahershala Ali and Naomie Harris star in elegant sci-fi Swan Song](2d8a5bde-8a39-4d48-ad09-94e89d71f9e5.md) · *ft*
 - [Spider-Man: No Way Home goes for baroque with a dense web of detail](137e09aa-11c0-4632-a328-d2d72ee247a7.md) · *ft*
@@ -81,6 +84,7 @@
 - [Nasa’s all-or-nothing gamble on the Webb space telescope](8935d542-e7ac-45fd-9294-38705d8e77cb.md) · *ft*
 - [Mexico’s central bank raises interest rates as country battles inflation](d184074c-8bf0-443c-83be-fed16cd02095.md) · *ft*
 - [Twitter spaces on disinfo as a viral construct](9cb97d6c-fb62-47b5-83f1-677c3ab8033f.md) · *alphaville*
+- [Brazil expels IMF office over growth forecasts](5708a07a-11ce-4eb7-8e39-bd575e96ca03.md) · *ft*
 - [Schroders/Greencoat: sticky long-term capital offers hope for traditional managers](9168b429-1709-413d-b47e-0c7bbf94e72a.md) · *markets* (lex)
 - [TPG joins wave of private equity groups going public](8fd93e65-9cc5-4156-9489-214b7a8c44d2.md) · *markets*
 - [Boohoo: dedicated fashion follower falls victim to transitory headwinds](2eac8203-28ed-439e-92f5-6effeeead66f.md) · *lex*

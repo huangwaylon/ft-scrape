@@ -1,26 +1,30 @@
 # 2021-12-20
 
-135 articles · [December 2021](../README.md)
+150 articles · [December 2021](../README.md)
 
 - [Letter: Johnson displays worrying attitude to climate crises](2eac625b-80ba-45d1-aa88-7a36328b0902.md) · *ft*
 - [Letter: Gadflies should consider opinions before swooping](b7c3b447-03ff-444f-89a6-0b15cd892ff7.md) · *ft*
 - [Letter: The lowdown on inflation](c60bad47-4d4e-4f77-be18-cf35c8278866.md) · *ft*
 - [Letter: Spring put Manchester firmly on the literary map](cd1250a7-0e6f-4888-86cd-b703d866389e.md) · *ft*
 - [Letter: Populist government once again plays blame game](a28ae916-39a4-4619-8fbb-9ecbcc2de826.md) · *ft*
+- [FT Crossword: Number 16,973](45ba7f7f-8f2e-4f9c-bd8c-defba7164b4a.md) · *ft*
 - [Letter: Putin’s policies reflect country’s siege mentality](e8a540de-9d30-448d-9973-96fa1759caea.md) · *ft*
 - [Letter: Let’s keep our peace of mind in the tech age](c364c0a6-3d4c-45fe-9bdc-f262e6d5bccb.md) · *ft*
 - [Correction: Scott Barshay](ce91ee40-d8e0-4043-9e6c-c982f6586116.md) · *ft*
 - [Letter: Temper those celebrations](a88b72ea-815a-450c-b6dd-818290559c35.md) · *ft*
 - [Tennis star Peng Shuai denies claims she was sexually assaulted by Chinese official](295ee5fa-b6e8-42f7-af8a-1d8abcd46713.md) · *ft*
+- [Letter: Musk’s musings on China carry a lot of weight](19afead0-66c5-4b55-bd8c-e7f74da0d0ad.md) · *ft*
 - [Letter: EU must reduce reliance on Russian gas supplies](aeb40d1b-3b6a-4409-b8ca-6970a97636c6.md) · *ft*
 - [UK seeks to reassure businesses over new national security act](b4c38d21-986c-4eab-a04f-47f946056974.md) · *ft*
 - [UK has failed to resolve post-Brexit health issues, report warns](8fe2a08d-1f32-4162-923b-9ef866822880.md) · *ft*
 - [Nest dumps ExxonMobil over climate change risks](b2205f72-fd11-4ac7-8f89-c34a4b00177a.md) · *markets*
+- [Work Tribes: reflections on a challenging year](0c7a48ef-62e7-4e93-a873-61115a7c456a.md) · *ft*
 - [Why the world’s ‘CEO factories’ need retooling](a07c021f-ba0f-4423-9abf-a1b3d280f559.md) · *ft*
 - [German industry berates Deutsche Bahn over rail freight problems](4f57f3d3-17fa-4bde-bf36-09806649d71b.md) · *ft*
 - [Deutsche Bank fired senior manager over explicit messages and photos](d2c21c91-6277-42ee-9e37-d6044cc85f0e.md) · *ft*
 - [Tana French: ‘I love the small, odd things that were part of people’s daily lives’](55d16b57-7793-4ddc-af9b-3dab84c93f83.md) · *ft*
 - [The melody of a yield curve](6239ecc5-38ce-4972-9708-caf14a1a84f1.md) · *markets*
+- [Top 10 games of 2021](1f34c226-cbb4-4c23-8b54-6227292d4fca.md) · *technology*
 - [Top 10 podcasts of 2021](204b3456-362a-4f0b-b2d9-2935bf69ab36.md) · *ft*
 - [Supply chains: companies shift from ‘just in time’ to ‘just in case’](8a7cdc0d-99aa-4ef6-ba9a-fd1a1180dc82.md) · *ft*
 - [The dangers of politicising ‘independent’ central banks](f3e14f77-1d24-4453-ad6b-1654eb0a7a76.md) · *ft*
@@ -31,15 +35,20 @@
 - [Top 10 TV shows of 2021](aeb3aef0-3c36-4efb-8ced-d35161503c02.md) · *ft*
 - [Millions to lose child benefit as Biden social spending bill in doubt](9f4f23ca-304f-4738-807f-17a24ca6e82c.md) · *ft*
 - [Retail investors riding the bull market could spur a populist backlash](64995a1c-ebc5-4177-8866-9727fdfbdcb1.md) · *markets* (equities)
+- [A 24h food tour of Manhattan with chef Jason Atherton](249acd5c-1d7a-4989-8a97-362fbff17d27.md) · *ft*
 - [Watch list: Gérald Genta’s most sought-after designs to go under the hammer](88977878-045b-4644-97a1-fb70e71ccd1c.md) · *ft*
 - [Top 10 pop albums of 2021](bb95a895-b51c-4647-9faf-58770e837c49.md) · *ft*
+- [Oil majors under pressure as activists circle](0e5a0373-ee69-438a-9026-4588338f6ee4.md) · *markets*
+- [Sequoia’s stealthy wealth management fund shakes up its portfolio](1024976f-5b97-4758-8322-3a37e644c33d.md) · *ft*
 - [Italy’s Zegna fashions New York listing in $3bn Spac deal](b7f2299f-3bf9-44ce-8ceb-5ca04a196638.md) · *markets* (equities)
+- [Largest US natural gas producer pushes exports as ‘green initiative’](20327ba6-3719-4b0d-86c1-abce7ee6e4c2.md) · *markets*
 - [Emily in Paris is back on Netflix with another series of silliness](d92a8157-5cf7-49a0-be10-f4000eed1894.md) · *ft*
 - [The melody of a yield curve](b08546bc-7eee-4c25-9e5c-db458728e4c2.md) · *ft*
 - [Global investors pump money into Chinese equity ETFs](5a8f9e1d-1367-4bd3-a54b-72137490f273.md) · *markets* (equities)
 - [The year in asset management](9a7a59e4-039a-4f17-86ba-e64e060493f4.md) · *markets*
 - [Could shortages give way to gluts?](b211b372-e844-4ce2-bacb-8fa93fc3e933.md) · *unhedged*
 - [Rolls-Royce wins Qatar backing for mini nuclear reactor project](5a0c6122-bb2a-4ff6-a769-b73d553e1192.md) · *ft*
+- [SenseTime’s IPO rescued by Chinese state-backed funds](71709423-0fe2-4028-b208-68cbd0b2bd30.md) · *technology*
 - [China cuts lending rate as economic momentum falters](404ba4a1-d25f-42ee-b602-6d89e8472d4d.md) · *ft*
 - [Joe Manchin demolishes Biden’s plans to Build Back Better](aad74276-bafd-4090-ab2a-6000ed4a1187.md) · *ft*
 - [Stocks and oil drop further as Omicron variant prompts recovery concerns](e2759946-e201-41f0-afdf-1ee3994594ad.md) · *markets* (equities)
@@ -51,6 +60,7 @@
 - [The Democrats need to do more on crime](37d9ab73-5967-408f-9216-c37166fa9f4a.md) · *ft-view*
 - [BNP Paribas to exit US retail market with $16.3bn Bank of the West sale](a8cd3541-8869-4ef7-ac96-f0c528edbc02.md) · *ft*
 - [Moderna Covid booster produces strong antibody response against Omicron](aebff238-3155-4131-8b3e-4be76b22a177.md) · *ft*
+- [China easing fails to calm Evergrande jitters in property sector](3850988e-04d2-4c89-950d-ce38d9ea2445.md) · *ft*
 - [Schools digest: Musk, Metaverse, climate champions sought](096c37af-b35a-4133-aa32-a2d26a95deb1.md) · *ft*
 - [Wetherspoons appoints employee directors to its board](1855625e-0d6c-4d37-ae49-33bdaf8ef713.md) · *ft*
 - [Germany looks to Nagel to retain Bundesbank’s ‘anti-inflation’ message](99486d26-6afd-4444-b262-2c319f8527a8.md) · *ft*
@@ -73,8 +83,10 @@
 - [European natural gas prices rise further as freezing weather arrives](aa51e2fe-3da1-47cb-aa88-61f92e954e41.md) · *markets*
 - [GSK/Dave Lewis: heavyweight adds heft to consumer health demerger](d8dd2563-eeb6-4e82-aa51-4a540a6a0f70.md) · *lex*
 - [The job of a GP has changed — the system must change with it](71dd6d82-2f69-4f74-826f-5507cce12d62.md) · *ft*
+- [Egypt jails regime critic and hero of revolution for 5 years](77c5400a-a75b-4029-86d2-0086c06d8acd.md) · *ft*
 - [Melania Trump is flogging fungible NFTs](9600d12d-f9ae-4021-8dab-8807b4dfe3eb.md) · *alphaville* (markets, technology)
 - [BNP Paribas: French bank says goodbye to US retail lender](125b1f2c-c7ed-4f0c-a2d0-78eddb97f59c.md) · *lex*
+- [We should welcome the workers’ paradise at Wetherspoons](62698030-ddb7-4b38-9382-8f81c3d0180d.md) · *ft*
 - [Three small UK companies reflect on business in first year after Brexit](bc0563c8-f6ac-40f0-83d4-943ed08a2d79.md) · *ft*
 - [Departing Credit Suisse executive could face $10m clawback](a730fa1f-c8e1-4f41-a3d8-2825ff242bb0.md) · *ft*
 - [The spies who struggle to love James Bond](18ded85b-557e-4380-8d5f-4d50fa3f5881.md) · *ft*
@@ -92,8 +104,10 @@
 - [Boris Johnson cabinet split over new Covid restrictions in England](ebba9620-eb98-46ba-a474-1114c0b7cb29.md) · *ft*
 - [Chile’s stock market and currency fall after Boric wins presidency](b812367a-c020-43fa-b9a3-412546248604.md) · *ft*
 - [‘Wait and see’ strategy on Omicron exposes Boris Johnson’s weaknesses](f2d9dbc6-7a7b-41c6-b6e9-1410385619a5.md) · *ft*
+- [Ghislaine Maxwell worked ‘hand-in-hand’ with Epstein, jurors told in closing argument](7ea16edc-bad1-4f57-a745-8bd47cbfc954.md) · *ft*
 - [FirstFT: Omicron accounts for nearly three-quarters of US Covid cases](e932bc50-5868-41a0-905f-a52a6ca49ec1.md) · *equities*
 - [Correction: Josh Lerner](0056b53f-f174-43be-9dbb-da8e79bcb4fc.md) · *ft*
+- [Correction: Snowflake](35b2f92c-6f3b-4a71-baaa-14a02ec22e16.md) · *ft*
 - [Swedish e-scooter start-up Voi to list next year](76d69902-977c-49fc-9f1b-273fbcb5d4ff.md) · *markets* (technology)
 - [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](0272c2d0-4789-447e-ad64-cf8f334486c8.md) · *ft*
 - [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](08853bde-ec0f-42c1-a695-9137406ead60.md) · *ft*
@@ -116,6 +130,7 @@
 - [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](7c19b73e-03ca-46ea-b399-02370f94af28.md) · *ft*
 - [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](81a77305-1a73-4047-9851-1afad1dc6e63.md) · *ft*
 - [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](8337d1c3-458c-416c-9d5f-4923bb1d6a4d.md) · *ft*
+- [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](83e77cbd-82ee-42ef-be61-507b447cf0f0.md) · *ft*
 - [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](84a1614e-466d-431c-a73d-f7fa6d85fd2b.md) · *ft*
 - [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](88ad84e0-b23b-45b6-91ac-67d75d045956.md) · *ft*
 - [Live news from December 21: Portugal, Germany and Sweden to tighten Covid restrictions, US to distribute free Covid-19 tests amid Omicron surge, Turkey’s currency surges after Erdogan announces lira savings scheme](8f8e3b07-9c11-4342-b677-d3e5a4572690.md) · *ft*

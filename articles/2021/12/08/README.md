@@ -1,11 +1,15 @@
 # 2021-12-08
 
-124 articles · [December 2021](../README.md)
+142 articles · [December 2021](../README.md)
 
 - [Letter: Basque region’s tax deal is envy of the rest of Spain](38177d0e-3b47-41ac-b26c-8cec09641a25.md) · *martin-wolf*
+- [Letter: The EU fines the lenders but not the perpetrators](5df4b16b-9836-4c73-a527-6a28b22d6eb6.md) · *ft*
 - [Letter: Regulator’s knowledgeable staff are a thing of the past](a62585c0-607b-4d0d-a8d6-d1a4303f9924.md) · *ft*
+- [FT Crossword: Number 16,963](04587bbc-f401-4d20-9281-121bc30cff24.md) · *ft*
 - [Letter: Chinese geopolitical risk is an investors’ opportunity](853eadb4-28e8-478d-925b-7998a401ebe1.md) · *ft*
 - [Letter: Charity Commission has powers to stop wrongdoing](aba4c92b-8ff7-4661-8d02-9d2e5e0370ba.md) · *ft*
+- [US overtakes EU as biggest financial services export market for Britain](0c01673f-dec9-4b25-a937-ba1f85123732.md) · *ft*
+- [Letter: Putin’s policy of dominating the ‘near abroad’ owes a lot to oil](190b453c-df3f-482f-bcf6-20d5bc3f49db.md) · *ft*
 - [Chinese weddings fall to 13-year low as demographic crisis brews](f0fe5b5e-6a0f-4b39-b457-db07294c696f.md) · *ft*
 - [Pfizer says three vaccine doses offer protection against Omicron](7b65c385-4147-492a-a946-30f98e59d8b0.md) · *ft*
 - [From angry Adele fans to broken robot vacuums: AWS outage ripples through US](6eff4cae-5df7-4746-a068-d4f6a18ba285.md) · *technology*
@@ -14,6 +18,8 @@
 - [Letter: Heathrow and Berlin — a project financing contrast](3e86b3af-ee69-49ae-8976-210484f392ba.md) · *ft*
 - [London First lobby group to be renamed to reflect UK ‘levelling up’ agenda](c4e6167d-d2cf-44fa-aa43-dee68adcbe8c.md) · *ft*
 - [Evergrande stock hits new lows as investors brace for possible default](a19d7092-1582-446e-98d7-b7db6f01d34d.md) · *markets*
+- [Covid surge causes Japan’s economy to shrink faster than estimated](4605ad4e-e21e-475c-a415-582692795e0f.md) · *ft*
+- [The unstoppable rise of Jessie Buckley](980cd04f-7b9c-435c-985d-925ecd5715d3.md) · *ft*
 - [Biden-Putin spar over Ukraine](870d30df-f276-4edc-a6ff-5497bc51276a.md) · *ft*
 - [US crypto needs clearer rules before punishment, says watchdog member](8fc7da93-85ab-42e8-afcb-e563b081bd12.md) · *markets*
 - [Quantum computing: fear of super hackers will drive sales of specialists](2d9f9507-a884-4d80-9bb4-39ddd3614c10.md) · *lex* (technology)
@@ -21,18 +27,24 @@
 - [‘Where has that money gone?’ LV members question private equity sale as deadline looms](b5c1935f-e4e0-49ce-b426-013079e4a341.md) · *ft*
 - [Italy’s dilemma as Mario Draghi emerges as frontrunner for presidency](443df761-a29e-4f24-92cd-d06b6f2300c2.md) · *ft*
 - [Leading SSE investor dismisses Elliott’s call for energy group to split](28e6a21a-0506-4019-a6c9-b58f97a00570.md) · *ft*
+- [Coffee hits 10-year high as shipping bottlenecks squeeze supply](41251b3f-4ef8-4000-9299-df19fffd1c9c.md) · *markets*
+- [Biden-Putin spar over Ukraine](4f159e0e-06fa-4610-8768-4807a47b6fbe.md) · *ft*
 - [James MacMillan’s Christmas Oratorio deserves its standing ovation](0978b219-dd4a-41b1-ba42-def9721a68b9.md) · *ft*
 - [The challenges facing Olaf Scholz’s new German government](a32b2f0d-5085-4088-b11d-1def2b615413.md) · *ft*
 - [Betting on democracy: Biden’s big idea for US foreign policy](3021d211-428e-49f7-9f62-7194a36f432e.md) · *ft*
 - [The EU has a new weapon in the stock market battle](5bd53ec1-41a2-4aef-bb94-561c27208f81.md) · *markets* (equities)
 - [Economists predict complete ‘taper’ of Fed bond buying by end of March](94636129-58f1-4972-ac1c-6283ff8ff447.md) · *ft*
+- [Meet private equity’s king of SaaS](96e7bc8d-5881-449e-8114-8107e60f582a.md) · *markets* (technology)
 - [Santander to launch an ETF robo-adviser with SigFig](de0058b1-cb7d-4c67-b752-9097cf3a92f6.md) · *markets*
 - [Australia joins US in diplomatic boycott of Beijing Winter Olympics](87111e27-c4ae-43a5-9701-cffc8bf71d41.md) · *ft*
+- [Episode 37](9d502998-7b50-4eb8-8175-9b0ad2202ee3.md) · *ft*
 - [How ready is the EU for more sanctions on Russia?](ef2bd6d4-a6f6-4964-846d-e8b48f604944.md) · *technology*
 - [Wall Street does not control bitcoin (yet)](dabf2bc8-80dc-46ff-beb2-5af07a1d463f.md) · *unhedged* (markets)
 - [How do I move from a start-up to a strategic role in a multinational?](a3260384-e23b-4dd7-aaf3-5a17c7737f25.md) · *ft*
 - [Meta removes Myanmar army-linked businesses from Facebook](09af7450-7cab-4678-a5de-838935402d68.md) · *technology*
 - [Latest Covid variant spreads](62cb5b5e-8765-4235-a815-2caf17dfd2fc.md) · *ft*
+- [Apple’s Christmas supply chain nightmare](696142d0-5290-4ef7-99d2-564e96d73c58.md) · *technology*
+- [Tui warns of Omicron-induced slowdown](73626261-b0e2-4c3a-84ea-a1eaa8dfec8c.md) · *ft*
 - [Taylor Wimpey chief steps down after 14 years](c6dcd72f-f11a-4223-8a1b-aad6a9bad983.md) · *ft*
 - [What happened when Murakami met Hublot?](95cedf6b-a10b-4ce6-8be8-2b1293d76e59.md) · *ft*
 - [Trafigura reports record $3.1bn annual profit](63b12a24-6d90-4241-ab1b-814f62a569e9.md) · *markets*
@@ -41,6 +53,7 @@
 - [Boris Johnson moves to Plan B to control Omicron spread amid MPs’ anger](bd0a637e-3e2b-4637-9548-d9eac1e20838.md) · *ft*
 - [US oil executives reject Biden officials’ criticism over tight supply](3c38d10a-c520-480c-87ec-b7f632c213c8.md) · *markets*
 - [Olaf Scholz elected German chancellor by Bundestag](9780b4c6-2b9e-49d7-afce-20fc6e8cef81.md) · *ft*
+- [Warren Buffett’s Berkshire among CDP’s climate impact disclosure laggards](82b7bdce-7888-4f8e-8551-31e09ede5325.md) · *markets*
 - [Lego to invest $1bn in new Vietnam factory](4fc91e52-c377-40f9-beae-9e6ad267590e.md) · *ft*
 - [Spicy chicken liver salad — a Honey & Co recipe](f62743ed-0cde-4c4b-aa15-bb24e8a27757.md) · *ft*
 - [Venezuela’s opposition must be rebuilt, former Guaidó envoy says](a02e5d23-4db2-456e-b3f7-5eee1171ace6.md) · *ft*
@@ -51,6 +64,7 @@
 - [The US is using trade to reinforce foreign policy goals](2abeb803-614c-47a2-8ea2-686bddc9d4dd.md) · *ft*
 - [Apple reaches quiet truce over iPhone privacy changes](69396795-f6e1-4624-95d8-121e4e5d7839.md) · *technology*
 - [Nestlé trims L’Oréal stake by €9bn](f7d340ff-48f0-4d8d-b8c5-4a2b914c37e6.md) · *ft*
+- [Misfit deal puts opposition in vice-like grip, squeezing life from them](6433f94b-7ca6-4be8-ae67-2fa4d6f27d77.md) · *ft*
 - [Walmart steps in to tackle supply chain emissions](0ed3e50f-5de9-473e-9654-8534739cd785.md) · *markets* (gillian-tett)
 - [China tech: blacklist could hurt homegrown start-ups most](3e23868e-8bbd-49e7-9026-41f0e3556d60.md) · *lex* (technology)
 - [Lex Letter from Seoul: Omicron variant gives Asian pharma a chance to catch up](05003df2-5ae3-4d01-b19a-e88269f4adca.md) · *lex*
@@ -60,7 +74,9 @@
 - [Japanese apprehension over rising prices hangs over the yen](e6db7538-cf69-427a-a9fb-ddf323fdb49f.md) · *markets*
 - [Mercedes F1 team and Grenfell-linked insulation group scrap partnership](a9da6bb6-cff4-4a1e-b65c-734f1da2cce1.md) · *ft*
 - [UK businesses warn of ‘body blow’ from new Covid curbs](6e2bd2e1-07c0-4bf9-b573-c879fd2e7923.md) · *ft*
+- [Centrica to stay in oil and gas after divestment push falls short](4214a2d6-4072-4a4e-a779-2913d13397b3.md) · *markets*
 - [Joe Biden must build on his dialogue with Xi Jinping](372ce716-c2d5-42a9-814e-bca5c0c43388.md) · *ft*
+- [Episode 39](6e7812c8-2394-494d-b4a2-1a50a8ca0557.md) · *ft*
 - [EDF calls for VAT windfall to be given to struggling UK households](29862b50-ccef-454f-9a1e-b498d66e2124.md) · *ft*
 - [Tech IPOs: newly listed companies are growing more expensive](e71a9b3b-62e2-4db2-9ae0-1839cc118467.md) · *markets* (equities, lex, technology)
 - [Taylor Wimpey: a change at the top presages a turnround in fortunes](68599dfa-fbbb-492b-a393-6234292b2b6d.md) · *lex*
@@ -77,6 +93,7 @@
 - [Don’t Look Up — DiCaprio and Streep struggle in calamity comedy](88ecb5ad-9fff-4142-9e24-d8dd7699eb7e.md) · *ft*
 - [Twitter’s new team should institute a ‘challenger mode’](9dd55f13-2f68-4ebb-b6d4-1b9055c689f8.md) · *technology*
 - [ECB executive Schnabel warns that QE is inflating asset prices](6dd8e765-76e8-44c3-b6a6-d7cc114f3a67.md) · *markets*
+- [Stimulus programmes in spotlight as inflation and Omicron top the agenda](5e38857e-caff-4c74-94c1-f0e17c6ab6b0.md) · *ft*
 - [Former Malawi officials arrested for allegedly misleading IMF](5e39e446-9cca-4254-bbb2-0c2af1fc2fca.md) · *ft*
 - [Custody banks: unglamorous plumbers can offset fee pressure](84c14c8c-3eda-4856-9f5f-977cb5a0b3ed.md) · *markets* (equities, lex)
 - [Roku/YouTube: David’s Roku takes on the Google Goliath](c308b208-2331-4b03-b145-12ef55b2fbe0.md) · *lex* (technology)
@@ -87,6 +104,7 @@
 - [UK threatens to impose tariffs on more US goods in dispute over steel duties](fb620b8a-49dd-429c-b833-ec128a60e805.md) · *ft*
 - [China set to make tech VIEs unviable, closing foreign ownership loophole](eb05f71a-97d9-4266-b34d-cf2c5ec1c0b6.md) · *technology*
 - [England’s new Covid restrictions: what are they and what is the reaction?](a40843cf-5e6c-4237-b92c-a8f22e888325.md) · *ft*
+- [Boris Johnson bets on a ‘dead cat’ strategy to get him out of trouble](12713c27-0105-4b0a-91d6-8a6f79bd572e.md) · *ft*
 - [Instagram chief denies platform prioritises profit over users’ mental health](832536c2-39ef-4214-8735-dbcf599a1fcd.md) · *technology*
 - [Credit Suisse admits chair Horta-Osório breached quarantine rules](71c4abb0-0c75-4b73-a622-98ed7833b702.md) · *ft*
 - [FirstFT: Elizabeth Holmes wraps up Theranos trial testimony](fb66e4b6-e5c4-453f-8b17-9581733d5279.md) · *martin-wolf* (gillian-tett)

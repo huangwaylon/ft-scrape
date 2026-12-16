@@ -1,0 +1,114 @@
+# 2022-01-27
+
+110 articles · [January 2022](../README.md)
+
+- [Letter: UK firms can still fight for access to the single market](76f08735-70d5-495b-81ca-ba9f0b373df9.md) · *ft*
+- [Letter: Hesitant Fed lets China fill the currency swaps void](7320e9b2-acca-46e4-ad58-12773912e5a6.md) · *ft*
+- [FT Crossword: Number 17,003](e9bcede2-ef40-4083-8e14-21d2723f962b.md) · *ft*
+- [UK Treasury takes stakes in Bolton Wanderers and Black Sheep Coffee](175150f0-1c14-43af-8058-9136104653bd.md) · *ft*
+- [Letter: Working smarter is the key to a four-day week](f247536e-07dc-49dc-a67d-9d29234a884d.md) · *ft*
+- [UK car industry warns of higher prices amid rising energy costs](f553b7e1-a3b5-4bf3-8cc3-16736872fd3c.md) · *ft*
+- [UK commits £100m to proposed Sizewell C nuclear plant](e941d822-2431-43ad-9b4c-911de5341f27.md) · *ft*
+- [Japan’s tight border rules threaten foreign investment, business groups say](6a007e4a-2398-4ff2-8b79-ed7190a0e504.md) · *ft*
+- [Letter: In Lee spy case, Britain toes line with Uncle Sam](d50c84e6-7423-4786-8da0-bb6f757a633d.md) · *ft*
+- [Letter: My countrymen’s stance on Kyiv crisis is shameful](0a011bca-a07b-4f2b-99b3-62b380e6d37d.md) · *ft*
+- [Prince Andrew seeks trial by jury in US case over sexual abuse allegations](16a2d1af-1a5a-489b-b0dd-8456fa4b7597.md) · *ft*
+- [The Fed plans to be ‘humble and nimble’ and hawkish](92d94992-4e2c-48e2-9391-51a3c1537563.md) · *technology*
+- [The Ukraine crisis: a view from Moscow](e6a70e87-71d8-49f0-8113-1bdef59a45f1.md) · *ft*
+- [Netflix stock market woe is warning to Hollywood](70f478ab-e48a-464e-ace9-33b86b51e2de.md) · *technology*
+- [Time to measure your portfolio’s performance](cf3ce895-dd76-441e-ad0f-e4457106494a.md) · *markets*
+- [How Germany went from Europe’s economic locomotive to its laggard](cc0d9886-4912-4887-97aa-a9f4d3507bef.md) · *ft*
+- [Moulin Rouge! — jukebox musical is thin on plot but rich in spectacle](aee61da3-fb46-4431-8d14-1118ad669511.md) · *ft*
+- [CVC plans overhaul to keep lucrative profit stream private after IPO](d4afe8b2-284e-4b97-b04c-41c3e910d14f.md) · *markets*
+- [The Fed plans to be ‘humble and nimble’ and hawkish](78d183ba-8469-4dfd-933b-5c37d6b6a407.md) · *ft*
+- [Supply chain crisis the only drag on Apple’s enormous growth](5a2c18b9-4c37-470a-8c01-bec0a2310882.md) · *technology*
+- [My Old School — strange tale of a 32-year-old pupil debuts at Sundance](89f07162-7a8a-4270-b841-19a06eac6e29.md) · *ft*
+- [Bitcoin moves in lockstep with US stocks as big traders enter market](a97e142b-e718-4cd0-8cfb-aedaaeb3f723.md) · *markets*
+- [Ukrainian frontier city weighs threat of renewed Russian aggression](9f527a39-3750-453b-9fdc-9215aa683c77.md) · *ft*
+- [Further reading](c12a677b-3b5e-4ce2-98e4-245a0fbdd24b.md) · *alphaville* (markets)
+- [‘No more Mr Nice Guy’: Fed chair signals tougher stance on inflation](c556a131-951d-4283-9e10-36becf77579f.md) · *ft*
+- [Devil in the detail of planned crypto rules](e0fefc0f-cdea-4ce6-94ab-234d1ece2d8d.md) · *markets*
+- [A remote village, a world-changing invention and the epic legal fight that followed](7f12906e-fc6a-403b-aa41-aca03724b76f.md) · *technology*
+- [Leon Black’s Shakespearean drama](c798904b-4043-4cdd-9fc6-7466861e4127.md) · *ft*
+- [The Ukraine crisis: a view from Moscow](6a1e1a7c-b67b-4516-b15f-3995da5d79be.md) · *ft*
+- [Asia high-yield ETF inflows surge even as performance plummets](66f332f9-f3fe-42bd-ac02-350382b45339.md) · *markets*
+- [Brussels challenges China at WTO over block on Lithuania imports](cb036c80-5f8e-4c44-86c4-e800975a26e0.md) · *ft*
+- [Tesla battery maker LG Energy Solution surges on record market debut](fd56fad9-5499-4756-beb7-e4a5db746cfd.md) · *markets* (equities)
+- [Jay Powell keeps his options open](45bfa9ea-7129-4ccf-8390-142f36771ec6.md) · *unhedged* (markets)
+- [Deutsche Bank chief ‘very concerned’ over war for talent](186a4e6f-f400-47e4-bf2f-2900bfae3927.md) · *ft*
+- [Facebook gives up on crypto ambitions with Diem asset sale](e237df96-7cc1-44e5-a92f-96170d34a9bb.md) · *markets* (technology)
+- [Renault-Nissan alliance plans €23bn investment in electric cars](e4df6ef6-1c8d-47ef-94be-b39458e44a7d.md) · *ft*
+- [The Subplot: What China is Reading and Why it Matters](f25622a9-bf60-4f3c-926b-eec38ab913da.md) · *ft*
+- [US economic growth surges to end 2021 on a high note](d44294d5-879d-4013-a79e-82f117b805c5.md) · *ft*
+- [Beijing tightens Covid restrictions in parts of capital ahead of Olympics](e30e3677-42b4-4edd-94ba-39e68daf80bf.md) · *ft*
+- [The main objection to digital currencies is misguided](7e7064bd-ec17-419c-a1ee-c28242e32904.md) · *markets* (martin-wolf)
+- [Russia has ‘little cause for optimism’ after US rejects its Nato demands](e75a76dd-0f49-4fb7-b974-cd764a1e19c1.md) · *ft*
+- [How To Give It… with Joni Mitchell, The Beatles and a tribute to Virgil Abloh](930baebe-6fae-4a7c-b67c-9805f162af08.md) · *ft*
+- [Diageo sales pass pre-Covid levels](def2d3b7-2ba6-4751-a463-f087e3dcbfcf.md) · *markets* (equities)
+- [Ombra, Hackney: ‘will make you weep’ — restaurant review](f83a7c11-d27c-4b68-ae37-e6166f023f25.md) · *ft*
+- [Art-fair world in shock as Art Basel grabs Fiac’s Paris slot](c783c0ca-df8b-4017-a197-ffb441745cc8.md) · *ft*
+- [England’s smallest spa](f884351a-3dd6-4811-b9cb-3e4dc090c1d0.md) · *ft*
+- [Retail traders keep the faith during Wall Street’s turbulent January](22a4da15-709b-474d-92cb-f1c3b99f17eb.md) · *markets* (equities)
+- [Joanna Hogg and Honor Swinton Byrne: ‘Everybody should work like this’](7d51ba81-9b91-404e-9710-158a59381632.md) · *ft*
+- [Pricey investments spell ‘nightmare scenario’ for oil companies](6122ac81-1e0f-421a-afc0-8ac0d318afdb.md) · *markets*
+- [Founder of failed private equity firm Abraaj fined for misleading investors](6ec1356b-f45f-469f-9e1f-5aedbbc35994.md) · *ft*
+- [Blackstone seeks to use record war chest to capitalise on tech sell-off](b4a7a894-10a9-4505-99b4-f1e1ef7bc4e1.md) · *markets* (equities, technology)
+- [Episode 86](90b73c05-a75e-433f-b13b-499538bd24d7.md) · *ft*
+- [Chess: Carlsen closes in at Wijk while women’s team lead Battle of the Sexes](10ac0584-5cda-450e-85fc-ac2deaebfe20.md) · *ft*
+- [Contract bridge: bamboozled declarer finesses everything without success](658927b2-1f42-4fca-9fca-a773495cfd72.md) · *ft*
+- [James Joyce enlivens Ireland’s uncomfortable centenaries](e52ad685-4caf-4739-932f-6b14684fd196.md) · *ft*
+- [Dollar hits highest level since 2020 as traders brace for Fed rate rises](77987542-8dd2-4201-b9a9-20a87fa8c647.md) · *markets*
+- [Parallel Mothers — Almodóvar’s knockout new film swirls with vitality](5d6b9da2-12c4-4f9b-96ce-e34ff54ac585.md) · *ft*
+- [Dear Rider — freeride through the life of a snowboarding pioneer](74078b99-9280-468d-9d84-94d7856bb8a6.md) · *ft*
+- [Sean Penn’s scam-artist story Flag Day lurches and lumbers](394fabbc-b70e-4bf4-af6b-54ed8e7fe28e.md) · *ft*
+- [Denmark begins withdrawing special forces troops from Mali](822fb15c-ed74-4cd9-be87-0ef40fe35652.md) · *ft*
+- [New collective pension schemes face strict rules in UK](75135d52-8303-4f95-a9d4-d065cfe4df3f.md) · *ft*
+- [Episode 87](e632d112-faa3-4a67-99a9-6c7750d334c5.md) · *ft*
+- [Joe Biden’s Germany headache](dcc65ca4-96cc-4830-8760-5b7fd6a7bc92.md) · *ft*
+- [Do Tesla robots dream of infinite planetary resources?](4e1bf926-0e5b-4550-93e3-63d12b6fa6e0.md) · *alphaville* (technology)
+- [Nadhim Zahawi was ‘instrumental’ in securing Greensill loans approval, said Gupta](fe8c33e7-a846-4f98-ab33-68b580c6896f.md) · *ft*
+- [UK coronavirus cases tick up 10%, symptom tracker app shows](f9833324-7986-48c4-a96c-153049ed9b5a.md) · *ft*
+- [French care home group Orpea plunged into crisis by mistreatment allegations](f0b1a72d-94f2-4ed4-a5fe-b60302e8596b.md) · *ft*
+- [Space-based solar power beckons as a new frontier for humanity](07612774-26d2-4886-b5eb-d39f16e57a35.md) · *ft*
+- [Community buyouts: people’s ownership is strictly for brave hearts](a4269f26-f8f1-4eb6-bbdd-630c43c52292.md) · *lex*
+- [Saad Hariri’s retreat leaves a vacuum in Lebanon](cc11aa2b-2575-438e-ac1f-0bd083533039.md) · *ft*
+- [The scramble for semiconductors is our era’s industrial Great Game](c77d15e3-af1f-48fb-b349-202e095a7d40.md) · *technology*
+- [Hot property: five homes for sale in northern Italy](b3e352d8-234c-431e-899d-4639037cdbdd.md) · *ft*
+- [The remaking of an It bag](f049bc25-3fa7-4aef-b1ec-ffe266ed2426.md) · *ft*
+- [China backs Russia’s ‘security concerns’ in crisis with west over Ukraine](51a61659-8caf-4abc-aca7-4a6808917089.md) · *ft*
+- [UK-EU trade talks put on pause as Boris Johnson uncertainty persists](b0fffb26-68c3-4f2b-9a0e-78c3954ee169.md) · *ft*
+- [Investors: beware liquidity holes](a9fdd7fa-b7c5-42a6-862d-329a3adff585.md) · *markets* (gillian-tett)
+- [A bridge builder for the US Supreme Court](780db837-e6b5-47c8-8644-ea3c3d8563a5.md) · *ft-view*
+- [Boris Johnson under pressure to postpone national insurance increase](b3d8272a-368e-4e53-8ecd-e8f71747c4fb.md) · *ft*
+- [Spacs are down but should not be out](e5e8fcc5-fd5b-4e11-bf14-34f2a778ba36.md) · *markets* (ft-view)
+- [What did you do in the great pandemic? Bought handbags](a781f30f-f1c7-4839-b1e8-bd0294c38fa9.md) · *ft*
+- [Oaktree risks showdown with Beijing over Evergrande debt](bbfa3a40-472c-490e-bb47-8958b20889b1.md) · *ft*
+- [Marcelo Claure to depart SoftBank after long-running Masayoshi Son dispute](8fd10c38-10fe-4932-b409-f397bd226674.md) · *technology*
+- [Chips are down as Tesla and Apple suffer growth pains](f87b1918-f194-44ac-88ea-ea5992036fdf.md) · *technology*
+- [Liz Truss defends private-jet flight to Australia](74786959-2c26-4685-a2ae-8a7b8adda0fc.md) · *ft*
+- [Apple’s revenue hits another record as it navigates supply chain crunch](25450ffe-e080-4f7a-b8d5-94d23d52af77.md) · *technology*
+- [FirstFT: Apple overcomes supply chain issues to report record revenues](28366739-3a05-4343-bdee-265970ce07f6.md) · *gillian-tett*
+- [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](0033d2b1-15f9-4a8b-9e3d-3eb5663b2d52.md) · *ft*
+- [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](00ed9314-c4df-4e38-99e9-45dab0170489.md) · *ft*
+- [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](05e7e00d-d5d7-439a-bd1e-35529462965d.md) · *ft*
+- [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](10d90fbc-f85e-4320-9ecc-c585b5b80a0d.md) · *ft*
+- [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](18cd92e7-cb47-4645-8884-41c668d89ba2.md) · *ft*
+- [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](1bad2969-88ad-49a3-90c2-ab0c92b80ff2.md) · *ft*
+- [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](1f059566-2aca-4b36-a313-bf162da5997b.md) · *ft*
+- [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](20a319d1-f353-4b3f-beb9-6a3bdfc5d0b3.md) · *ft*
+- [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](25a58a2c-4368-48e7-a3a3-c9a59e984b9c.md) · *ft*
+- [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](2668e1ec-a5e1-4fe0-89d1-ae4b96eb3216.md) · *ft*
+- [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](2c397421-94d2-437d-befc-2074e0ea265d.md) · *ft*
+- [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](35b2c204-712b-43ad-9009-249072e01f90.md) · *ft*
+- [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](62f1d17e-69e6-4d6b-930e-4bcb88771822.md) · *ft*
+- [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](63d24774-23d6-46ee-8ba3-c631b1a6e1f7.md) · *ft*
+- [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](9a21f425-7b18-47a2-aaed-b6dc6019f051.md) · *ft*
+- [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](a685602a-f642-43fd-8146-3fcc4ef4372d.md) · *ft*
+- [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](b2926b26-d41d-4400-8313-75070d189bae.md) · *ft*
+- [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](ccb37a3f-4863-4a8a-bfb0-0c31a1c3f298.md) · *ft*
+- [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](d049b3c9-cc7e-433e-9984-c18c5e07cb5a.md) · *ft*
+- [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](db8fe045-bc27-4efc-9d1f-d2e55ac3f0eb.md) · *ft*
+- [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](e101a519-e77f-475d-ab65-2183579dddc7.md) · *ft*
+- [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](e2f22dc8-7239-45de-a0ec-57044b4d6893.md) · *ft*
+- [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](f384e048-314f-4ce2-a2e4-d39c72d67380.md) · *ft*
+- [Robinhood’s growth loses steam a year after meme stock frenzy](d38bd1d3-1a2f-4367-8f3e-731db590e541.md) · *markets*

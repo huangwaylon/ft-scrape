@@ -1,6 +1,6 @@
 # 2021-12-23
 
-71 articles · [December 2021](../README.md)
+79 articles · [December 2021](../README.md)
 
 - [Letter: Impact giving is for shrewd donors, not for Scrooges](f836a5ee-26df-4d71-bc87-a96c545ee849.md) · *ft*
 - [Letter: Chilean democracy needs Boric to succeed](7a291e14-0e60-46c9-8310-249a5aafc625.md) · *ft*
@@ -17,11 +17,13 @@
 - [Shake-up of UK motor and home insurance promises £4bn in savings](e9530b70-c0b1-44f2-a08d-9dcedba9e266.md) · *ft*
 - [Do not write off London’s IPO market as a lost cause](24ae0c8d-2d1e-443f-a6ce-184df1b88908.md) · *markets* (technology)
 - [Gideon and his team review 2021](3b1de6c8-1682-4ccc-9126-d8c8ab983c6f.md) · *martin-wolf* (gillian-tett)
+- [Who made up the metaverse?](d509aa49-3980-4916-a9f6-be34c184edcc.md) · *markets* (equities, technology)
 - [Moscow Diary: What the success of a US soap says about modern Russia](6e00aada-73d7-413b-99d8-445ea225a49e.md) · *ft*
 - [Business appears complacent about US democratic stability](2e1d032a-4a21-4814-9b73-126dd5d054a6.md) · *ft*
 - [Top tips from a master of the UK M&A game](97b57ea6-d513-41aa-9607-cb761e0da4c2.md) · *ft*
 - [Further reading](4263de11-b24b-4de0-9fdb-6ac245a5a925.md) · *alphaville* (markets)
 - [Brazil: Bolsonaro embraces the politics he once vowed to abolish](324df26b-eac0-468b-b738-9258f5d82aa5.md) · *ft*
+- [Turks wary of ‘Erdogan dollars’ despite hard sell](f6c3f33f-356c-47b8-8156-5fe07ffe6237.md) · *ft*
 - [Big Tech split leads to demise of Internet Association](d484d31a-cc16-4edc-9c21-88ce971451d2.md) · *technology*
 - [Alvin Ailey documentary divines the choreographer’s ‘blood memories’](9f7e82ca-293d-4e9c-b330-4ec99cda1dad.md) · *ft*
 - [Europe’s over-complex bank rules increase risk, watchdogs warn](f520bc35-d84f-4ef5-bfa0-c554a25859fc.md) · *markets*
@@ -40,6 +42,7 @@
 - [China merges 3 rare earths miners to strengthen dominance of sector](4dc538e8-c53e-41df-82e3-b70a1c5bae0c.md) · *markets*
 - [Intel apologises for banning use of components from Xinjiang](59a28f36-2a0e-4b0c-86af-4d82daa525a9.md) · *technology*
 - [An anarchic duo, intelligent dance music — compilation albums to check out](189e9458-33ff-4ba4-b775-45b72701cb12.md) · *ft*
+- [Joni Mitchell and Metallica deliver hundred-track box sets](c5654ead-c651-4958-a3bd-7c180551efcc.md) · *ft*
 - [Tencent/JD: $16bn stake sale signals state push for crossholdings unwind](92bcce24-691a-456c-848b-eb4efcdf2b6c.md) · *lex* (technology)
 - [The case for the affordability of universal basic income](3788b99e-7b8c-4641-8250-6f6823f1a7f6.md) · *ft*
 - [Year in a word: Transitory](5a8bc65d-ac6b-46b9-af3e-bc5ef35432e7.md) · *ft*
@@ -49,6 +52,7 @@
 - [Quentin Blake: The Drawing of My Life — charming portrait of a prolific illustrator](0e9ad241-b2fd-43f4-998c-e4ef416c0906.md) · *ft*
 - [Billionaire businessman targets UK listing for ‘caviar of iron ore’ project](892d78fd-a255-4d92-951c-d384b77d0742.md) · *markets*
 - [Person of Interest 2021: The Longlist](0913ed01-e185-4e59-85ae-560cf9aa7e02.md) · *alphaville*
+- [Around the World in 80 Days — a welcome escape from travel bans](c9d41191-ad37-4dce-a45a-3af9f9352bf1.md) · *ft*
 - [Four trends that defined the 2021 energy sector](06ffb1b1-ade6-417b-9aae-4d86a47e7e78.md) · *markets*
 - [O Little Supply Chain Troubles of Bethlehem](d8499ebb-3abc-40cf-98da-23ee7be29b63.md) · *ft-view*
 - [IMF says Argentina bailout programme was ‘too fragile’ to succeed](0b668888-4b0e-4357-a5be-49d7f6f21d35.md) · *ft*
@@ -61,11 +65,15 @@
 - [Brexit one year on: the impact on the UK economy](c6ee4ce2-95b3-4d92-858f-c50566529b5e.md) · *ft*
 - [Jancis Robinson on the best time to drink seriously expensive wine](bffb7c79-2aac-4474-afed-2a83fb0443b4.md) · *ft*
 - [Tech lobbying: pandemic profit uptick means more spending in Washington](6f79f8c6-8eda-4eb3-bfe3-32c3fa10fb26.md) · *lex* (technology)
+- [Joe Biden acknowledges Covid testing push could have come earlier](bb5a4af6-c4d9-4fa0-9a99-76702897e57f.md) · *ft*
 - [Franco-Italian call for investment intensifies debate over EU budget rules](a5954a79-e1d7-4628-807a-aff685dddcb3.md) · *ft*
+- [Oxford/AstraZeneca vaccine: underdog provider needs to pass potency test](bda616ee-8d6f-48d9-823d-74e2ef8c2c04.md) · *lex*
 - [Spare a thought for Afghanistan this Christmas](cb4e6751-23a2-426e-b68a-384f02799aa3.md) · *ft-view*
 - [Omicron cases much less likely to need hospital stay, says England health body](0cfdf963-f8fd-4f01-bf5c-c555d0325b03.md) · *ft*
 - [What ‘Squid Game’ tells us about the changing face of globalisation](1a661eb7-960c-4aeb-845a-a4b82c98fc3c.md) · *gillian-tett* (technology)
+- [Web3’s messy vision of a tech future](f33aa1fe-7fde-4bf9-b89d-22c6455cf7af.md) · *markets* (technology)
 - [Balfour Beatty US arm to pay $65.4m after fraud guilty plea](970e58a0-b897-4d04-9b5c-591b2835949e.md) · *ft*
+- [Former TSB chair brought in to oversee NHS England shake-up](f16c3fe8-efe7-49c9-8d3f-0d00b292cdfe.md) · *ft*
 - [Spain reaches deal with employers and unions on labour reforms](3d0209cf-2712-4b2a-9f1d-80011fc73b73.md) · *ft*
 - [Citigroup: Fraser’s razor needs to cut deeper](5a12ab2e-facc-4061-abcd-dc28571a8a0b.md) · *lex*
 - [EU urges caution on any ban on imports made with forced labour](748a837b-ac51-4f2e-9a5d-3af780ec8444.md) · *ft*

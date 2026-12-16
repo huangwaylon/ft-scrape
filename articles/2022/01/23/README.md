@@ -1,0 +1,71 @@
+# 2022-01-23
+
+67 articles · [January 2022](../README.md)
+
+- [Australia’s Cbus on acquisition hunt to hit ‘megafund’ status](ae95225c-2026-4968-9335-ec15703a9603.md) · *ft*
+- [Myanmar junta’s air strikes force thousands of people to flee to Thailand](656c84a1-ca69-4357-a1db-287313989aff.md) · *ft*
+- [Magical jewels with a maharaja in mind](9ad12b18-9bd6-41ad-90d6-f827889a4a83.md) · *ft*
+- [Qualcomm’s Cristiano Amon: ‘You have to bet the company’](0bf28f3c-e526-4592-ab0c-a13d4ba61d86.md) · *technology*
+- [Nato’s pledge to admit Ukraine is not to blame for conflict, says ex-chief](a8b91cef-44f2-4f05-a393-673dd10ae31f.md) · *ft*
+- [Russia and China’s plans for a new world order](d307ab6e-57b3-4007-9188-ec9717c60023.md) · *ft*
+- [Premier League matches draw record crowds](c93d8ae0-dce0-4e66-bf20-214f9c6cb1eb.md) · *ft*
+- [Eurozone economic recovery is surviving Omicron wave](2e048475-cea2-4104-af41-b49c6e604795.md) · *ft*
+- [Turks flock to cryptocurrencies in search of stability](02194361-a5b9-4bf0-9147-f36ba7759cf1.md) · *markets*
+- [Macron vs Omicron: leader wary of French voters’ pandemic fatigue](7228a7c9-cc85-4f55-85d2-67f71149bc0b.md) · *ft*
+- [Global wealth: asset inflation decouples rich from GDP](4d942f89-386d-4d21-a037-41e0964a5631.md) · *lex*
+- [Jacinda Ardern cancels wedding as Asia-Pacific countries battle Omicron](c87d1c2d-69b6-4367-b229-38ec0dd159dd.md) · *ft*
+- [Will the Federal Reserve signal a March interest rate rise?](0ed9cbe1-80f4-407b-8eae-8f69d301a367.md) · *markets*
+- [Lawyers prepare for biggest shake-up to divorce law in 50 years](db821725-22ce-4b5c-8d02-7b8326047dc8.md) · *ft*
+- [Australian Open ejects protesters for supporting China’s Peng Shuai](3694fabb-32b5-43e2-b264-e43f6159ec9f.md) · *ft*
+- [London’s best new restaurants](a82e721d-59bd-4bb8-86d1-4f6c8c1a45e0.md) · *ft*
+- [Our age of diverse media has made the BBC yet more important](3f499042-64c5-40d1-8d83-7d8ca0d817d9.md) · *martin-wolf*
+- [Don’t write off Hong Kong as a financial centre just yet](c4ff49bd-23b2-4953-9009-50a52aa8d7d5.md) · *ft*
+- [Big Tech rattled as US antitrust push finds rare bipartisan backing](d6cb3541-beef-4335-a0d0-ce5d6585e53d.md) · *technology*
+- [Brussels faces threat of legal challenge over sustainable finance rules](48d44c9a-298e-4203-a160-772a032d1c36.md) · *ft*
+- [Fed expected to back first pandemic-era interest rate rise in March](c5f0e71f-e153-47ac-acc8-c31c2fa2a9b0.md) · *ft*
+- [Private equity sidesteps IPO parade by borrowing billions](f8f6efe3-592f-4dac-ab9f-a70648d34cb8.md) · *markets*
+- [Activist hedge fund Trian builds stake in Unilever](a17a6811-78a8-4eb7-a2be-adbb8eb75119.md) · *ft*
+- [Gaming deal is a chance to spell out US antitrust policy](3990a256-7d01-4c51-89c1-7973b77a1111.md) · *ft-view* (technology)
+- [Boris Johnson accused of not probing Islamophobia allegations](6c4c510d-cbc4-4785-9c3c-02ada30eb4d1.md) · *ft*
+- [The Fed needs diversity of thought](9bd777ed-3d65-4975-a7bd-c0878ad377c8.md) · *ft*
+- [Remote Orkney Islands prove ideal testing ground for energy innovation](1c234ec7-2896-467c-b565-1cb678cc6085.md) · *ft*
+- [Netflix faces a dystopian future in which hits do not guarantee growth](0d0af37a-c8b0-4237-bc57-737f097ecb3d.md) · *technology*
+- [Avoiding a two-track economic recovery](2fa08323-72c9-475f-abfc-5395b223aec0.md) · *ft-view*
+- [Italy votes for new head of state and leadership challenges are in the air](3dd4a209-d1b2-4f53-ba55-bd3e373ed3a4.md) · *ft*
+- [Moscow seeks agents of influence in Ukraine](9a29f978-f98e-4f13-a41a-74b702e73523.md) · *ft*
+- [World Bank under pressure to release frozen Afghan funds](4d128a50-ae12-408e-8cee-c4fd685c50ff.md) · *ft*
+- [Altos Labs insists mission is to improve lives not cheat death](f3bceaf2-0d2f-4ec7-b767-693bf01f9630.md) · *technology*
+- [Rolls-Royce seeks bids for site to make small nuclear power plants](d51eb5b5-d610-4874-8a7c-c4c9bc94d235.md) · *ft*
+- [US and UK order embassy withdrawals from Ukraine](5d6d0b54-bb43-4599-8781-dff316e54497.md) · *ft*
+- [FirstFT: US and UK order embassy staff to leave Ukraine](b3a9cde2-20f5-4369-abd6-c1977c271afb.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](009868f4-be66-4a06-a7c4-685ed0668c55.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](04093828-1876-498b-82dd-a01fb8574bdc.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](0d9729a3-9ff6-433d-b85a-5ea507f501e3.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](24b757b7-83cc-420e-af6c-8acbf5c2f0e4.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](25293311-78e5-4d08-8999-46e1c1b4713c.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](2c1f09c6-a8d6-48bb-a903-63a8cdf147cf.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](2cb4857e-d117-4b2e-8caf-2fbdb70f9103.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](442f63b7-2307-4c08-be10-1f7e2f2757b2.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](62705b59-29e2-4144-a100-33f4f2abb1c9.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](78de6908-8cf8-4669-8528-b2296cf51aee.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](8103040f-e690-43ea-be11-ceae42358f01.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](817473f5-984b-4390-b87e-d8d9c6dfe519.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](89181a13-c34c-47c2-9888-1732976f7605.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](8c8b7b86-7943-4019-b5e2-b063e00490b0.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](92fe6982-9695-4b6b-9a48-62de2e3b88ad.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](95ce44e4-0c0d-4451-99c4-681ed3586764.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](9e2d3bfd-997c-4c4c-8335-c0d54036b3f0.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](a06b312c-ef37-4e5b-862f-f11acf908e95.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](a2d64630-9936-4d13-8f67-31d8f0e76154.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](ad652383-8ed8-4e49-8228-2882128adea1.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](c4f04baf-3783-4dfd-82c8-2fea86abd9db.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](c82f36ed-17f3-4c28-b836-03072a9de0a9.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](cf75cfc3-ce14-4758-85e9-7b5ffc52aa20.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](d4577e68-bcd0-45eb-b753-be5fb7358cee.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](da41e622-b954-4d17-878e-96a13c4c50bf.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](dee47c3f-2898-4c53-8130-614bebb9f738.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](e24c1a93-6a42-4c18-a62f-a8b36c20de9a.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](e6a1d137-77fe-4af6-8b36-d43b411d7b1b.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](ea26624b-b519-45e0-bde7-3166e14495d1.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](f2a2f0ec-d6c2-458f-8063-8ef373190e07.md) · *ft*
+- [TSMC, MediaTek to hire more than 10,000 staff in 2022](a0fcaf7f-0752-4984-b512-532c6cad885f.md) · *technology*

@@ -1,0 +1,59 @@
+# 2022-01-16
+
+55 articles · [January 2022](../README.md)
+
+- [The great Japanese toaster problem](f2876863-6f59-487e-8e9e-95ce6f82b0b6.md) · *technology*
+- [China’s zero-Covid policy poses challenge for manufacturers and supply chains](2fc48ac3-5328-4dc5-b8e6-efa52b050b59.md) · *technology*
+- [Afghanistan’s currency crisis leaves millions at risk of starvation](3f692e15-0e78-4fe3-845f-74093fafd904.md) · *markets*
+- [Texas governor says all hostages safe after stand-off at synagogue](b577fb27-9a8e-450f-85b2-8b17e4768704.md) · *ft*
+- [Venezuela’s environmental crisis: ‘the beginning of a wave of destruction’](92583389-fcf7-43d1-b1f9-6516b4370bc2.md) · *ft*
+- [UAE steps up anti-dirty money measures to avoid global watchlist](cc8242a9-8f11-4b7f-88d9-32dde3a7fbca.md) · *ft*
+- [EU tensions herald fierce battle over future of Poland’s right](190127d3-57f3-4dbd-a6b4-254282fa2890.md) · *ft*
+- [Private equity’s strange effect on workplace inequality](b21b9370-cb5c-4b22-a9bb-3efce502c897.md) · *markets*
+- [Expectations build for more than three US rate rises this year](b0729d5a-7142-4568-9577-d8ba3d6afb20.md) · *ft*
+- [T Rowe Price’s Bill Stromberg on building the right culture](57ad5eac-c574-42eb-915a-108c6a7d1a02.md) · *markets*
+- [Thai stock exchange chief cautions against securities transaction tax](c56e5e17-b7ab-4947-968d-672b83cee6bf.md) · *markets*
+- [Novak Djokovic departs Australia after court upholds visa cancellation](5d41778b-1ee5-43a7-a61d-3fa88f4a1e00.md) · *ft*
+- [‘What if the Bank of Japan blinks?’](1b2489de-c903-477b-a85f-dbd84578c405.md) · *markets*
+- [The UK’s erosion of citizenship rights](c9df527f-2ae4-48ec-ac62-43a76c5f5731.md) · *ft-view*
+- [Sarah Bloom Raskin heralds tougher stance on regulation at Fed](d920cb38-815c-493a-9c93-85406a3658ff.md) · *ft*
+- [‘Anti-intellectualism’ is disrupting global response to Covid, says Eli Lilly chief](cf108fa9-accf-40e4-bc00-37b3620e2418.md) · *ft*
+- [Citi’s retail banking exit from Mexico a test of president’s nationalism](bc6e94a3-d835-4e9f-9c8c-09d49406006a.md) · *ft*
+- [Mental healthcare capacity for UK teens falls sharply during pandemic](27818675-ee95-4915-a956-6a387abc599d.md) · *ft*
+- [Illumina says EU probe of $8bn Grail deal could hit biotech investment](724a08f2-1e20-49d6-a66e-5d8e2cb9f9f5.md) · *ft*
+- [Sweden sends troops to Gotland as Russia increases activity in Baltic Sea](ccec6995-3029-4f47-a553-328dd7646411.md) · *ft*
+- [Economics class: The fight over measuring UK inflation](70cfb168-3308-47e8-ad6c-31dd1e5b6457.md) · *ft*
+- [Tory party chair signals Whitehall shake-up as anger towards Boris Johnson builds](47711349-d110-4d67-b720-03dd2f6975f1.md) · *ft*
+- [Geography class: Weather events cost the US $145bn in 2021 as climate change took hold](0ec52aaf-b6d8-4c3f-811b-c405dcad1e99.md) · *ft*
+- [What Biden’s competition crusade tells us about globalisation](e0692dca-cdd7-4ae1-87d7-e8310d501ef8.md) · *ft*
+- [Ukraine says ‘all evidence points to Russia’ in cyber attack](0bdfafb8-a340-4e6a-a688-d878c45d1010.md) · *technology*
+- [Don’t believe those who say a pan-European public sphere is impossible](841e41af-7c9b-47e1-b4fc-a0f5a91451a3.md) · *ft*
+- [Campaigners call on Norway’s oil fund to exit Grenfell cladding stocks](dfb71d4f-b6f2-41a7-8369-a9ee4573d10f.md) · *ft*
+- [The folly of a new Russian war in Ukraine](4380a667-4f3d-4cd3-8861-77657df64b47.md) · *ft-view*
+- [European sales of electric cars overtake diesel models for first time](f1bdf1cf-8fc3-4b85-a4eb-7df716ebf0a9.md) · *ft*
+- [Currys: levelling up proves elusive goal for electrical retailer](3cc3192d-c095-4542-8c4d-aa482735eff7.md) · *lex*
+- [Lord Paul Myners, former City minister, dies aged 73](e04e3bf6-dc25-4ccb-8e2a-b7f96657fa0c.md) · *ft*
+- [BBC licence fee to be abolished in 2027, suggests culture minister](fc2cee1a-25b4-4b24-b259-24cd3d0b47d8.md) · *ft*
+- [It is the workplace, not women’s confidence, that needs to be fixed](5ee3395b-470c-41f6-aad3-4d9aaad2427b.md) · *ft*
+- [A week of elections and electioneering](eef84f7f-75f1-4763-8da6-79a5febee619.md) · *ft*
+- [Hospitality sector warns failure to deliver UK Covid grants could set it back further](dab5e8c1-6406-4e03-a460-9e84cb9f2617.md) · *ft*
+- [Texas synagogue hostage-taker was British citizen](a3cae9a6-8317-4b54-b34a-5893605a54a5.md) · *ft*
+- [GSK and Pfizer hold out for £60bn bid for consumer health unit](60859d28-214d-4e25-8ec4-65af449d6163.md) · *ft*
+- [Correction: Bridgewater](8825e274-25a8-450e-85eb-3d36e39c4d33.md) · *ft*
+- [Benjamin Netanyahu seeks plea deal avoiding jail time but risking political exile](5caa6bce-3fee-417b-af1d-cc5763a50023.md) · *ft*
+- [Live news from January 17: Moderna chief says combined flu and Covid vaccine available in 2023, Yemen’s Houthi rebels strike UAE, China’s Xi defends ‘common prosperity’ reforms](1ae601cf-a2ea-40df-bfbc-85f1f68aa326.md) · *ft*
+- [Live news from January 17: Moderna chief says combined flu and Covid vaccine available in 2023, Yemen’s Houthi rebels strike UAE, China’s Xi defends ‘common prosperity’ reforms](2f7f87e4-c37e-4a54-841a-0c099cc2054c.md) · *ft*
+- [Live news from January 17: Moderna chief says combined flu and Covid vaccine available in 2023, Yemen’s Houthi rebels strike UAE, China’s Xi defends ‘common prosperity’ reforms](3e25af14-9688-4038-ab3b-6bf7e6c37348.md) · *ft*
+- [Live news from January 17: Moderna chief says combined flu and Covid vaccine available in 2023, Yemen’s Houthi rebels strike UAE, China’s Xi defends ‘common prosperity’ reforms](53393abc-bf8d-443b-a6f4-936517a4e2fd.md) · *ft*
+- [Live news from January 17: Moderna chief says combined flu and Covid vaccine available in 2023, Yemen’s Houthi rebels strike UAE, China’s Xi defends ‘common prosperity’ reforms](7845eb06-6ca8-446e-857c-4c56b5821f03.md) · *ft*
+- [Live news from January 17: Moderna chief says combined flu and Covid vaccine available in 2023, Yemen’s Houthi rebels strike UAE, China’s Xi defends ‘common prosperity’ reforms](9c258ce0-f420-4066-a4f0-03b4058d56ba.md) · *ft*
+- [Live news from January 17: Moderna chief says combined flu and Covid vaccine available in 2023, Yemen’s Houthi rebels strike UAE, China’s Xi defends ‘common prosperity’ reforms](a064da73-ef01-4b27-a6aa-2b6bcd8f7643.md) · *ft*
+- [Live news from January 17: Moderna chief says combined flu and Covid vaccine available in 2023, Yemen’s Houthi rebels strike UAE, China’s Xi defends ‘common prosperity’ reforms](a1d76f7d-640b-4de9-8340-e4e0a2f4dbbc.md) · *ft*
+- [Live news from January 17: Moderna chief says combined flu and Covid vaccine available in 2023, Yemen’s Houthi rebels strike UAE, China’s Xi defends ‘common prosperity’ reforms](b7f2c1cb-0dc2-4630-b4bb-36c1defb68a4.md) · *ft*
+- [Live news from January 17: Moderna chief says combined flu and Covid vaccine available in 2023, Yemen’s Houthi rebels strike UAE, China’s Xi defends ‘common prosperity’ reforms](c3c260a4-ada6-4585-8b8f-0ab5613ece5b.md) · *ft*
+- [Live news from January 17: Moderna chief says combined flu and Covid vaccine available in 2023, Yemen’s Houthi rebels strike UAE, China’s Xi defends ‘common prosperity’ reforms](c54e8960-fc71-4bc7-ac7d-dd1b2e19fd33.md) · *ft*
+- [Live news from January 17: Moderna chief says combined flu and Covid vaccine available in 2023, Yemen’s Houthi rebels strike UAE, China’s Xi defends ‘common prosperity’ reforms](d1f47d0c-4538-49ee-a7db-e209f0e37812.md) · *ft*
+- [Live news from January 17: Moderna chief says combined flu and Covid vaccine available in 2023, Yemen’s Houthi rebels strike UAE, China’s Xi defends ‘common prosperity’ reforms](d406b258-4a67-4787-b87a-dd50a3c71949.md) · *ft*
+- [Live news from January 17: Moderna chief says combined flu and Covid vaccine available in 2023, Yemen’s Houthi rebels strike UAE, China’s Xi defends ‘common prosperity’ reforms](d50ebaab-c1bd-432c-b28e-2b3e28db894d.md) · *ft*
+- [Live news from January 17: Moderna chief says combined flu and Covid vaccine available in 2023, Yemen’s Houthi rebels strike UAE, China’s Xi defends ‘common prosperity’ reforms](e81ed82f-9b62-4961-a672-5767522b880e.md) · *ft*
+- [Live news from January 17: Moderna chief says combined flu and Covid vaccine available in 2023, Yemen’s Houthi rebels strike UAE, China’s Xi defends ‘common prosperity’ reforms](ec6479a9-0e67-4a25-a09f-530546456c86.md) · *ft*

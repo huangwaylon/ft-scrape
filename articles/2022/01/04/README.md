@@ -1,6 +1,6 @@
 # 2022-01-04
 
-118 articles · [January 2022](../README.md)
+131 articles · [January 2022](../README.md)
 
 - [Letter: Shipping is the way to haul goods over long distances](cb4ca341-e061-4da8-91ee-885db2f2802a.md) · *ft*
 - [Letter: Businesses are on hand to deliver levelling up agenda](d78f77aa-6ac0-431f-b7f2-bbe66e10b40d.md) · *ft*
@@ -20,6 +20,7 @@
 - [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](338887cc-09bf-4a6d-a05d-57a2a640b400.md) · *ft*
 - [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](3a73d31b-d501-4023-a1eb-7dbbb8f69798.md) · *ft*
 - [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](4048c8e1-b45a-4e2c-a734-87a201d38a55.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](46090ddc-3eb7-4cce-8f4c-9aa994f328f7.md) · *ft*
 - [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](4a85f20e-8ff2-43b8-a516-724f47a790dc.md) · *ft*
 - [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](50d391c4-bf9e-4e96-83e3-fb7b3d3607ea.md) · *ft*
 - [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](532597f0-4131-4e57-8559-0a4f1b0fe684.md) · *ft*
@@ -41,6 +42,7 @@
 - [Letter: Better scrutiny can change the meme craze culture](021d1a94-4f0d-475f-adb3-d3e31887c176.md) · *ft*
 - [Letter: Hedge funds get appetite for ‘ebb and flow’ investing](967a9cc8-295f-4ec6-b01f-4cc01c863fc7.md) · *ft*
 - [UK regional ports fear unfair Brexit advantage for Channel rivals](7ae5e9a8-3f98-4796-b5ce-04f8ab382f72.md) · *ft*
+- [The case for manifesting](6fed8d95-1917-4e78-91c6-b0bacf04f03c.md) · *ft*
 - [Bonus episode - The ultimate tax return guide](1662dfe3-7ab6-4c9f-9cc0-954b9a3e65f5.md) · *ft*
 - [The pandemic is messing with US labour market data](a618b0a0-39bd-4b54-a341-845f6977b952.md) · *ft*
 - [US banks move away from overdraft fees in a win for consumers](ef5a459f-3e1b-4dcf-8fba-54a09cc11131.md) · *ft*
@@ -77,12 +79,14 @@
 - [Swedbank ex-chief charged over Baltic money-laundering scandal](2d53e2c4-5f79-4b87-8ac0-1d6a72bfc991.md) · *ft*
 - [Theranos: five investor lessons from the downfall of Elizabeth Holmes](1da94cb8-4224-461e-baeb-de21d4af6e64.md) · *lex* (technology)
 - [To live with Covid, we must plan for a permanent pandemic](20fec1d4-bf03-4046-ba30-5a5c2787cf31.md) · *ft*
+- [Tencent move to sell $3bn of Sea shares sends stock down sharply](1ec1a836-daec-48a6-8783-3f16697f3d40.md) · *technology*
 - [Reality+ — looking forward to life in the metaverse](e9d4875c-06ab-44bc-8d93-4655b80b88b8.md) · *technology*
 - [Opec and allies agree to boost oil output as Omicron concerns ebb](b2f797d1-980e-41bd-a297-7a782ba2a969.md) · *markets*
 - [Volvo Cars picks former Dyson boss as new chief executive](d5210342-6f21-43b6-9191-ff17e44f0806.md) · *ft*
 - [Contract bridge: not showing contents of hand to opponent increases likelihood of success](224178a9-c65f-4860-a899-7022fb56089d.md) · *ft*
 - [Labour is finally learning to love Tony Blair again](74d9b819-2bef-469d-a2dd-490c0af8c00d.md) · *ft*
 - [US buyout firm TPG targets $9.3bn valuation in IPO](f9247dcd-307e-4583-8533-a23af1ac4a44.md) · *markets*
+- [Southampton agrees £100m takeover by Serbian media tycoon](679ba480-9f4f-4dc6-b31c-bae43f173312.md) · *ft*
 - [Is your jewellery Pilates-proof?](ad2086a4-4ef1-410a-a59b-7a7b13b74116.md) · *ft*
 - [Fourth Covid vaccine dose shown to boost antibodies, says Israeli PM](5804ff8a-71cf-4ab4-a39d-69ecd56ac8e5.md) · *ft*
 - [US reports global record of more than 1m daily Covid cases](04b181c2-c980-4e70-9a24-0bc78058ed88.md) · *ft*
@@ -94,20 +98,29 @@
 - [Conviction of Theranos founder Elizabeth Holmes splits Silicon Valley](e04cb9f0-3726-490b-bbcd-2a6f522a42a2.md) · *technology*
 - [Natural gas can only be ‘green’ for now](3e791dfd-f20e-4e7e-9dd5-f4c6ea4fdc22.md) · *markets* (ft-view)
 - [Scientists welcome first signs that Omicron surge is easing in London](d07f4559-f4f5-4063-94e7-c322bdcf62ce.md) · *ft*
+- [Bloomberg Media chief joins New York Times columnist to launch news venture](7d9f0b7a-8d4f-4ef1-be74-544ec23bc3b0.md) · *ft*
 - [England’s schools braced for more Covid disruption as term begins](625d91e0-3485-4791-8382-240d804d250d.md) · *ft*
 - [Sunak warns of limit to state help on soaring energy prices](2986f35c-fb17-4032-a192-869d401a059c.md) · *ft*
 - [Boris Johnson insists no new Covid restrictions are needed in England](aa4431da-75b3-4115-a9cb-ef2c2f97b83b.md) · *ft*
 - [Russian-led alliance says it will send ‘peacekeepers’ to Kazakhstan over protests](9dc586f8-5da4-4ff3-b71a-0b88c224a4d3.md) · *ft*
 - [Zuma presided over rampant corruption, says South Africa inquiry](a8b04d55-e9df-425b-b461-bdccceff9dff.md) · *ft*
+- [FirstFT: Biden confronts multiple crises in pivotal year for presidency](afcae9f2-d3eb-4959-9c83-3f23d5b05538.md) · *ft*
 - [Asia’s lesser-known tech manufacturers shine in 2021 stock market](96b2fec0-7c35-4959-a6a3-464f064adaa7.md) · *markets* (equities, technology)
 - [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](02b73e70-2306-45d8-818d-ed637d5a7bef.md) · *ft*
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](0cf83239-f60c-4057-bf2d-b644ed754142.md) · *ft*
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](0fdd5f6b-1bcc-4f1a-9b3f-12682f845711.md) · *ft*
 - [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](119b198d-1d5e-4b60-83ac-1742444692b2.md) · *ft*
 - [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](1835677f-2625-412c-9313-b227157f7ecc.md) · *ft*
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](3b6b3dce-e4b4-4290-9a30-087b327eee06.md) · *ft*
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](4644e6cd-ba8e-40ce-90b1-2d006c9203b4.md) · *ft*
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](471becd5-4621-426c-b1a3-e3131f4f0978.md) · *ft*
 - [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](56978731-1897-443f-9711-f46dc7a30824.md) · *ft*
 - [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](5d260d46-8ddb-40ad-9d21-38c9f3a64684.md) · *ft*
 - [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](62737bfd-50a7-4ec5-8111-030736cf1e28.md) · *ft*
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](69fa380d-e46f-4e06-ab85-4d9b4052cc0d.md) · *ft*
 - [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](6bff9474-b1e4-4966-9350-e46b31fd862a.md) · *ft*
 - [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](73598368-016e-498b-8dd5-d614c5df0919.md) · *ft*
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](836b0cc6-cc4f-4ac6-b78e-9b0d165ba338.md) · *ft*
 - [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](930bcd72-1592-4df8-8897-d84f11a4f189.md) · *ft*
 - [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](9e08ec76-e8d3-4be3-ac5c-5410b5597a46.md) · *ft*
 - [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](a3007a01-77a8-46d7-b1ad-9e9ac2aeeab6.md) · *ft*

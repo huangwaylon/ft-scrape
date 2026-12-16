@@ -1,6 +1,6 @@
 # 2021-12-17
 
-158 articles · [December 2021](../README.md)
+159 articles · [December 2021](../README.md)
 
 - [Letter: Buzzwords won’t deliver results for Green party](3383d950-d22c-48f5-8e51-00eaba0e0af9.md) · *ft*
 - [Letter: Innovative ideas are needed on immigration](22448837-8e6b-428c-8fc0-99572a85c3f6.md) · *ft*
@@ -121,6 +121,7 @@
 - [Infections in South Africa’s Omicron epicentre show signs of slowing](c366d311-e8ac-488d-9907-4ddb81a9bcd0.md) · *ft*
 - [Recession risk looms for Germany as business confidence falls](fe2e23ed-95b4-4031-a1c5-0d3a3ae72d6e.md) · *ft*
 - [Fed official says first interest rate rise could come as soon as March](6c6b6c99-9e46-406d-a7f7-39b509542097.md) · *ft*
+- [ESG ratings: altogether different ratings pose a problem for fund managers](291b4378-ef4a-4125-b768-3f9748ce53e1.md) · *markets* (lex)
 - [Joe Biden’s multiemployer pension plan rescue is turning into a political disaster](2af3b859-3791-4c2e-bbdc-93d23dc4c6a3.md) · *ft*
 - [Investors gird themselves for slowing earnings](8e8090fe-c44f-4103-82dc-c1f02b161b02.md) · *markets* (equities)
 - [The week central banks got the chills about inflation](f76d5033-ed8f-46fa-9313-e93597cee06f.md) · *ft*

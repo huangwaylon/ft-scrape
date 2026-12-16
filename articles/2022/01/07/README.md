@@ -1,20 +1,25 @@
 # 2022-01-07
 
-105 articles · [January 2022](../README.md)
+129 articles · [January 2022](../README.md)
 
 - [Letter: Funding the NHS ensures the health of the economy](811578af-c1fb-4f7b-a6b1-fe1af188ff0d.md) · *ft*
+- [Letter: Politicians will be punished for pandemic parochialism](8a31b3fb-5a7b-4f8c-a92e-ca0c481726f7.md) · *ft*
 - [Letter: Fed’s role in controlling inflation is exaggerated](7b8b1a3d-1cd1-4bdc-8df6-44b6beea14ef.md) · *ft*
 - [FT Crossword: Number 16,986](bc2c4e2e-bec8-41ba-830d-35fc81048ffc.md) · *ft*
 - [Letter: Empower poorer nations to fight future contagions](cb460a77-6983-4a44-9a62-e44faffbce86.md) · *ft*
 - [Letter: Sceptical partners are main barrier to change in UK legal firms](acd3c582-0604-4bbc-8c2e-f760f14e375d.md) · *ft*
+- [Schools in England ‘teetering on edge’ from Covid-related absences](edc57680-c9f0-4103-a98a-de297e5ef2e4.md) · *ft*
 - [Pay gap between UK workers and executives narrows](8fafcf95-f443-4e97-a56f-9e1ef6b24bc3.md) · *ft*
 - [Military deployed in London hospitals to ease Covid-19 staff shortages](25b33b31-f2ec-489d-9de5-33bfd58a8ea5.md) · *ft*
 - [The skimpy crop-tops that are infuriating Thai authorities](701eb617-b5d7-4be1-9c9a-b4cd96b94db2.md) · *ft*
 - [Letter: Why Putin and Xi’s threats echo Auden’s foreboding](d18d875e-daa8-47aa-a4cf-485b9133efb5.md) · *ft*
 - [Letter: Auditors should recall a Chinese sage’s advice](7c2662fc-e221-463b-bae4-90b9fbef1d99.md) · *ft*
 - [Big Oil splits seem just a question of time](93cf4ced-4210-4917-866a-9285826b739a.md) · *markets*
+- [Confusion reigns over software investor’s designs on M&C Saatchi](c756b59f-a2e5-4772-84e6-0b751372f31f.md) · *ft*
+- [Stop gender stereotyping if you want more women to reach top jobs](f467939d-d31a-467f-8ca5-cb1c7848852c.md) · *ft*
 - [Anna de Pahlen: ‘It was always my goal to move surrounded by art’](29ff2652-0e29-4876-a031-31f995814210.md) · *ft*
 - [‘Spec-tech is getting wrecked’](da431cf1-d582-4edc-af9e-37c140123f4b.md) · *ft*
+- [Further reading](c0460b3e-9452-456f-9356-c0be1fc61c2e.md) · *alphaville*
 - [‘Spec-tech is getting wrecked’](4418eedc-e949-4d44-a517-55e73f2076f9.md) · *ft*
 - [Investors lose ground in fight against supervoting shares](fba6f481-64ed-4d27-ab7e-30dd3ec58639.md) · *markets* (equities)
 - [Census publication shows DC Thomson pinning future on family pasts](03f13577-34e4-490c-b974-74b31bc03c65.md) · *ft*
@@ -23,21 +28,27 @@
 - [Composer Julian Anderson: ‘My music is about experiences, even the most awful experiences’](7a1f0a0f-f6b8-4299-9ced-e334a5c1841e.md) · *ft*
 - [Fact and fiction: the lessons of Ryszard Kapuscinski](c6b7231e-9880-4e37-b2b1-98ea9ca38fe2.md) · *ft*
 - [Why private equity newbie Arctos is making prolific bets on sport](0a3336f0-41bb-448e-9c2f-424bf08809dd.md) · *markets*
+- [How can investors find tomorrow’s tech titans?](43926b62-0b92-44c1-9f7f-e74e81144a9a.md) · *markets* (equities, technology)
 - [Can architecture improve the lives of chronic pain sufferers?](3480da3f-d029-4c9d-a552-ce09c07d4e62.md) · *ft*
 - [Novak Djokovic shows we can’t eliminate anti-vaxxers — but we can judge them](00a737e1-02b2-4e1c-848f-56f5358084de.md) · *ft*
 - [Work bags that mean business](7fe7ef30-55e8-4626-a570-7ee8ecde5192.md) · *ft*
 - [Political independence is ‘essential’ for pensions, says top CDPQ manager](11c045c2-6fce-4efc-bb32-ec1fd9155ecf.md) · *markets*
 - [Rising energy prices will upset stock markets](fce4a625-aa74-46fa-9a62-7a0cb72993d6.md) · *markets*
+- [Growth equity booms as investors embrace private markets](1683822e-aa50-4d0b-8c7a-ddc7d511962d.md) · *markets*
 - [Food and film help Faroe Islands reverse population trend as economy flourishes](a21d1f55-329f-4459-b512-e3b241ad7e47.md) · *ft*
 - [Athens: City of Wisdom — from ancient glories to euro crisis](5943b9a0-d771-4542-9da0-e2de1131fdac.md) · *ft*
 - [French ambition for a ‘sovereign’ Europe clashes with reality](08d5d124-31b2-4fbd-be89-0845f4fd6fbf.md) · *ft*
 - [China’s slow motion financial crisis](43655731-d6b0-4eb9-a122-08b456397ebc.md) · *unhedged* (markets)
+- [Samsung’s profit soars as Covid-19 resurgence fuels semiconductor demand](b9a45108-adf7-478d-a233-9b902c1defbc.md) · *technology*
 - [Christian McBride delivers rhythmic thrust in Live at the Village Vanguard](b79eccfd-bacb-4f96-92d5-0d12d5b3ad9d.md) · *ft*
 - [Essiebons Special salutes pioneering Ghanaian producer Dick Essilfie-Bondzie](4bb6ec70-c597-4711-b0a3-23d439e9c03e.md) · *ft*
+- [Lise Davidsen and Leif Ove Andsnes capture the beauty of Grieg’s songs](e14f4c6d-6852-42b2-906b-3ffc4b3b569a.md) · *ft*
 - [Shimao’s debt woes deepen concerns over cash crunch in Chinese property](4d938920-1085-449e-867d-39b729247740.md) · *ft*
 - [Profit warning at Aston Martin](fa734924-9b4b-42d5-b090-5ae587e0705d.md) · *ft*
 - [Uranium prices jump as Kazakhstan upheaval stokes supply concerns](18d3e1ad-9bd3-4da0-82e1-4b716ace0594.md) · *markets*
+- [Shell to proceed with share buybacks as higher gas prices boost trading](53d26b4a-a994-4f42-8f37-7a0655cb9b36.md) · *markets* (equities)
 - [US Treasuries and tech shares fall after strong jobs report](187161ca-d173-46bc-9fba-2a06f9dd1dfc.md) · *markets* (equities)
+- [Chris Rokos: the trader receiving $1bn ‘benefit of the doubt’ after big losses](f44710d0-2ee0-4df2-8927-7abcec5b5954.md) · *markets*
 - [The joy of New Mexico’s geothermal waters](0100ac44-64f0-49e1-a7ae-55b81050220b.md) · *ft*
 - [Sportswear with flexible interest](0bb908a7-f9e1-4d54-ba7e-5889d604537a.md) · *ft*
 - [Departing Andreessen partner seeks to raise at least $900m for crypto funds](e08066ee-8dfc-4899-afc4-3885d85fa348.md) · *markets* (technology)
@@ -48,7 +59,9 @@
 - [Jefferies and Antares Capital pitch loan tied to tarnished Libor](56c76bd6-aafb-4162-a26f-4c312a47ff59.md) · *markets*
 - [Apple is vulnerable to a new breed of activist](a0659ec3-7046-4c38-a58a-ee03f26d7c80.md) · *technology*
 - [Turkey spent at least $7.3bn propping up lira in December](0fb17405-4b34-445c-ac90-8522f2c2d2d3.md) · *markets*
+- [Aston Martin chair denies he is looking for a new chief executive](10960aad-585d-448e-976a-e206656e6808.md) · *ft*
 - [FT Weekend Quiz solutions](124c87f8-ee31-401c-b47c-e139d305afd8.md) · *ft*
+- [FT Weekend Quiz: ‘Strictly Come Dancing’, Evelyn Waugh and Dr Frank-N-Furter](c4794988-2ff6-42ac-b30e-8889a5bbf412.md) · *ft*
 - [South Africa offers clues to life after Omicron](b0cd9239-f2df-4afc-912f-b3f87fc676ff.md) · *ft*
 - [The triffid’s day has come: designing with invasive plants](44be0d38-050f-4255-afc1-3d123b5b5d45.md) · *ft*
 - [The home in 50 objects from around the world # 11: Charleston log holder](bba245b9-cc8c-4dd3-bd5b-b7a4cb19d997.md) · *ft*
@@ -57,16 +70,19 @@
 - [India’s Covid cases double as Omicron threatens economic rebound](ab2e80be-d7c8-45f5-95c5-35c913b3ab63.md) · *ft*
 - [Cryptoland: a glimpse into the future we all deserve update](c79ea41b-41c0-4900-90ee-6e6347449610.md) · *alphaville* (markets, technology)
 - [Betty White, actor and comedian, 1922-2021](ae9bde7b-5036-4956-be98-db28c78e646d.md) · *ft*
+- [Why Americans are switched off from January 6](6c738e7f-3907-4a41-8e5c-0acf7cb11ba3.md) · *ft*
 - [EU’s green taxonomy debate turns red hot](f579066b-bea2-4fd9-be1b-86ec12e48ce7.md) · *markets* (gillian-tett)
 - [Eurozone inflation hits new record as energy and food prices soar](14d1e3f5-5131-4f0f-8e57-228810898b8f.md) · *ft*
 - [A cathedral for climbers: the magic of Monte Fitz Roy](7e0583d8-2d05-4e92-bbd4-8acbb64bab23.md) · *ft*
 - [The Lex Newsletter: Apple at $3tn and why jackboots are bad for business](b4b17663-c390-43f7-b8ad-185bb5ccb1e7.md) · *lex*
 - [Harold Hamm: ‘Republican, Democrat . . . I’m an oilocrat’](93dffdd3-45f3-4628-b3b6-8204f1dd5777.md) · *markets*
 - [Betting on transitory US inflation is still valid](62ef08f8-107e-4e80-b972-f624d7e1836e.md) · *ft*
+- [Kazakhstan’s president issues ‘shoot to kill’ order in push to end unrest](c942aad3-e406-4d5d-aa64-cef52da8b70f.md) · *ft*
 - [House sales boom drives bidders far above asking prices](9294ae50-76e6-4d30-b0c0-9857cdc4123b.md) · *ft*
 - [NYT/The Athletic: sports foray confirms the tough economics of journalism](c7b21662-fe17-46ed-971f-4cc51eb4c1e7.md) · *lex*
 - [Mid-tier auditor MHA MacIntyre Hudson investigated by UK watchdog](e86f8d72-918c-4a80-a4bf-de3110316076.md) · *ft*
 - [Banks risk becoming new fossil fuel villains in 2022](73615213-08ce-4786-9b8c-773029552bbc.md) · *ft*
+- [Made Kuti, scion of a Nigerian musical dynasty, strides centre stage](f880110c-ea45-4882-8340-0d361a19740e.md) · *ft*
 - [Japan dairy: milk-glugging ministers cannot end the glut](d9eeb938-f1a9-4895-bd30-98ef621b2cbd.md) · *lex*
 - [How to revive London’s flagging stock market](b8b24d99-2190-4b42-83ea-43b68e5c5823.md) · *markets* (equities, ft-view)
 - [Roblox to rebuild China app after going offline](cd523a10-d9d6-48a4-9342-1d9dae4d03c4.md) · *technology*
@@ -77,6 +93,8 @@
 - [It’s time to admit that hybrid is not working](d0df2f1b-2f83-4188-b236-83ca3f0313df.md) · *ft*
 - [Crypto industry boosts political clout with Westminster group](1b9a982b-efb5-40f7-aa07-efa4869b0c15.md) · *markets*
 - [The Weeknd tunes into DJ Jim Carrey in new album Dawn FM](fc27880e-5645-4973-bbfc-74c130037106.md) · *ft*
+- [New cohort of media start-ups focus on paying readers, not page clicks](5ab5b5b7-f4a2-4eae-996a-75d7649b5c5d.md) · *technology*
+- [Our obsession with the new year detox has gone too far](fdaa9047-faa8-4788-a853-2a16b805152d.md) · *ft*
 - [Djokovic’s unforced error on vaccinations](6a2f9240-0b0c-4342-b404-a79d5f9c8f38.md) · *ft-view*
 - [How to Spend It in... Bregenzerwald](24f91311-8f48-4948-ba91-95ef0711c7cd.md) · *ft*
 - [A bravura badger panto for New Year](cde55f69-f06d-4bd4-8240-a3b0f2ade238.md) · *ft*
@@ -85,11 +103,13 @@
 - [Investors’ Chronicle: Rolls-Royce, SigmaRoc, Capita](74d3f81c-e980-41c8-9403-eda005486aea.md) · *ft*
 - [Nato rejects Russian demand for ‘second class’ members](1c96fefc-8353-47da-bfab-9c1d8655e922.md) · *ft*
 - [Citigroup will fire US workers who refuse Covid-19 vaccine](cf6e69bc-a3d5-4885-a598-144ce88c7dfe.md) · *ft*
+- [Drop in US unemployment rate welcome news for Fed](ceec3edc-ed01-4285-8a26-b0e0f09e4684.md) · *gillian-tett*
 - [GameStop: meme stock eyes crypto push](c76e28d8-1342-4e13-a83a-f8b161f705b0.md) · *markets* (lex, technology)
 - [Covid hospital admissions in Greater Manchester surpass last winter’s peak](6a8a52f3-d940-4d70-a30b-111a3a646089.md) · *ft*
 - [Kassym-Jomart Tokayev, the Kazakh president confronting a nation in turmoil](bb057022-1add-4395-98c0-68ed567a3b34.md) · *ft*
 - [‘Hottest it’s ever been’: why US labour market is stronger than it seems](73c26e1b-ebf6-4dd4-9930-132c01db6929.md) · *ft*
 - [Apple at $3tn: the enigma of Tim Cook](17ecb0a0-8e60-4d02-b1fc-f497c9e31331.md) · *technology*
+- [Ethics chief will not reopen inquiry into Boris Johnson’s flat refurbishment](558ab3f9-4e85-4182-91de-6cb3d86101d4.md) · *ft*
 - [UK gyms exercise caution as Omicron dampens new year hopes](e9732114-abcd-4405-be03-095f85fd9834.md) · *ft*
 - [Chávez’s home state in Venezuela becomes a political battleground](9d3a39c0-0de2-4e82-ae3e-f0cf8535e9f3.md) · *ft*
 - [UK council has £52m exposure to troubled power company](8f754529-d529-4b32-b939-72fe1bae8779.md) · *ft*
@@ -102,8 +122,12 @@
 - [Letter: Jet-setting is never green, even with fuel efficiencies](2d74f411-f7f7-42c0-a734-cf2e3f3cdd42.md) · *ft*
 - [Letter: Marvelling at those Tinseltown talents](67c180f8-f934-488f-87bc-979a90e5ddd5.md) · *ft*
 - [Letter: A 65-year-old’s life lessons is a much shorter list](03e79b7c-6fd8-4a35-9147-e38ab3016dcc.md) · *ft*
+- [Letter: How dance music became a victim of rock ’n’ roll](45e89d1c-24e0-419c-a020-86f410805c37.md) · *ft*
 - [Letter: Puzzling over price and NFT speculative bubbles](38c0d8ec-086a-484d-914e-0a6eec776a8d.md) · *ft*
+- [Letter: Rock Hudson’s raunch and cultural appropriateness](efd97d61-8293-462f-b9a9-36e28ba73876.md) · *ft*
 - [Letter: Globalisation helped spread Covid, but is also key to a solution](b893b073-f12e-4d65-9a5e-d3d18eb6f635.md) · *gillian-tett*
 - [Correction: Anderson’s Symphony No 2](7db4eb5d-64e2-4882-bea3-32b2f600f65a.md) · *ft*
 - [High-flying US tech stocks suffer abrupt reversal on Fed rate fears](4c7d6b7d-55c1-4e27-8ec1-71aade052993.md) · *markets* (equities, technology)
+- [Investors beat retreat from pandemic-era trends](d2f2308f-75d7-4859-ae64-d6ca09b6086e.md) · *markets*
 - [No easy fixes for Sunak to tackle cost-of-living crunch](f66dd095-fac2-4ad3-90b4-03dce9276856.md) · *ft*
+- [Lessons on how to live with Covid-19 are still to be learnt](e200156f-2e5a-4165-8aa2-28c24fe3c036.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-01-13
 
-103 articles · [January 2022](../README.md)
+151 articles · [January 2022](../README.md)
 
 - [Letter: Britain must encourage more affordable housing](4a98991f-b312-4d79-bbbf-75a458f08c0d.md) · *ft*
 - [Letter: Logically, pension funds ought to favour equities](14ac5d27-7f4d-46d1-9942-c7dc83c20eff.md) · *ft*
@@ -8,7 +8,9 @@
 - [Letter: Stamp duty and capital gains impede UK market](3a04584a-9517-49ad-95c5-734964d6ad3c.md) · *ft*
 - [Johnson clings to fantasy of interpreting a boozy party as a work event](1177f9c3-cc50-4cd0-a7fc-beb847b04d55.md) · *ft*
 - [FT Crossword: Number 16,991](5bb7a27a-8187-4090-a46d-8e8568b4b53d.md) · *ft*
+- [Letter: EU financial services stance is ‘Brexit in reverse’](b06f1eb9-e3ad-4fef-b645-b347556c150a.md) · *ft*
 - [Letter: An auditor’s main responsibility is to investors and lenders](d02b5913-ea0b-4df6-b9cc-ae25a0590c85.md) · *ft*
+- [MPs attack regulators for turning ‘blind eye’ to sewage pollution](92c869bf-8fe2-4430-abb3-fd0cd2d26a6c.md) · *ft*
 - [House of Lords warns Bank of England on risks of state-backed digital currency](24dce837-4caf-4f29-b0e4-d50ad6352f38.md) · *markets*
 - [China GDP: five things to watch ahead of Xi’s push for a third term](98f76294-dbb4-4567-9c77-32f447dd03c5.md) · *ft*
 - [Messaging apps: Signal’s experiment with anonymous payments could stymie future endeavours](52b18524-f2e7-414d-8ddf-f2d121299aa8.md) · *markets* (lex, technology)
@@ -22,22 +24,28 @@
 - [Black skincare that’s seriously green](934e9348-ca3b-4e14-9100-424c067208fc.md) · *ft*
 - [The rising toll of famine and conflict](10c19200-8e0a-4b57-b4f7-82bd63ac5570.md) · *ft*
 - [Environmental activists target top PR firms](809334cf-e018-479f-afd2-c982f21b4755.md) · *ft*
+- [Fed official open to more than three US rate rises this year](8d1582b7-a8aa-4bfa-8e29-6ce2f85e7b9a.md) · *ft*
 - [Kazakhstan turmoil shows double-edged impact of commodity surge](56f71dc1-93dc-4cf9-bc6e-0ef4cf27c258.md) · *ft*
 - [Forget ‘preppy’ style — I’m team Ivy](4ca6e08f-dc2d-407c-a130-f9d5b4f9fb88.md) · *ft*
+- [TPG’s IPO cements fee shift for private equity firms going public](7580d244-cfbd-4728-99a9-49985eb1fdcd.md) · *markets*
 - [Bad publicity: the PR firms accused of spinning climate misinformation](8c61dd4c-3056-44ac-8306-eb3ce09fb60f.md) · *ft*
 - [Investors continue to shun UK equity funds](493c51f3-8317-419f-8c9e-a399a0b8fd42.md) · *markets* (equities)
+- [Lithuania’s foreign minister calls on EU to stand up to China](ebdc84c8-46a5-4b56-bdab-edef154c7441.md) · *ft*
 - [Bosnian Serb leader Dodik defiant over sanctions as tensions flare](10d2d4f4-85e1-4e2e-9b8a-a01441cf3c63.md) · *ft*
 - [‘A major failure’: Fed under fire for handling of trading scandal](196a59b8-e2fa-42f2-8d36-bb0beabc4b37.md) · *ft*
 - [Nato honesty on Ukraine could avert conflict with Russia](74089d46-abb8-4daa-9ee4-e9e9e4c45ab1.md) · *ft*
 - [Rocco Commisso bought a football club. Then the trouble started](07b8a172-5381-41a7-b427-a8280bb95102.md) · *ft*
+- [Rory Kinnear gives a masterclass in fragile masculinity in Force Majeure](733de879-2188-44ae-b7fe-6763b3ba3b88.md) · *ft*
 - [Further reading](850b0b41-7407-4e2a-80ef-a434f2ccd82c.md) · *alphaville*
 - [Short sellers tuck into Beyond Meat](6e97ac14-5ccb-4643-b3d6-c3592b241032.md) · *markets* (equities)
 - [Contemplation in the Catskills](b58d0f31-6922-454c-9bfd-bfa73fc9bae7.md) · *ft*
 - [How to reclaim shareholder power and reshape companies](4bc5b006-564f-46a7-8846-9239ff33f97a.md) · *markets*
 - [The rising toll of famine and conflict](c7f3150d-81a9-41c9-b8a2-1316c92e815a.md) · *ft*
 - [Deserts, dystopias and planetary perils — a round-up of new sci-fi](6876b683-13bd-421d-a569-0c5b439bdd0f.md) · *ft*
+- [BlackRock makes cuts to fees on $35bn in bond ETFs](b5750274-a640-4312-b181-35141eb25865.md) · *markets*
 - [Environmental activists target top PR firms](1c70d06f-d8f6-4488-b048-87b3a9c13699.md) · *ft*
 - [Netherlands liberal finance minister kicks off new era of Dutch EU diplomacy](f6bb9501-572e-43bb-918c-9567ac7a0859.md) · *ft*
+- [Inflation: it’s not just for goods any more](f7d22665-ef31-47ec-8c90-e614242d91c7.md) · *unhedged* (markets, martin-wolf)
 - [Tesco and M&S enjoy strong Christmas but remain cautious over price rises](8931213f-571d-4c85-ba97-13f0def6b87f.md) · *ft*
 - [M&S nudges up its profit guidance after booming Christmas](c9c15ff3-9e38-4c52-b53a-8fef400683ed.md) · *ft*
 - [M&S ‘confident’ on profits after strong Christmas trading](9d60127e-e274-49b5-bf95-3fa8cf2614bc.md) · *ft*
@@ -49,14 +57,19 @@
 - [TSMC invests in new capacity despite forecasts chip demand will ease](56f339cc-2c8f-41f0-b685-4a7875eb90f4.md) · *technology*
 - [The new social contract and your money](78de582c-54e9-4c50-a98e-7b22219f9eeb.md) · *markets*
 - [The true toll of the antivax movement](a1b5350a-4dba-40f4-833b-1e35199e2e9b.md) · *ft*
+- [French art fairs in disarray as rival goes after slots](9b42e6f9-ee13-47dd-8577-de4b5e2737b9.md) · *ft*
 - [Violeta, by Isabel Allende — the 100-year arc of a dynastic heroine](328a6104-c979-4f0c-9584-1d4041b5516f.md) · *ft*
+- [Shares of cruise ship operator Genting Hong Kong slide more than 50%](d6ab4d64-28d6-43aa-8f82-bd47c890f38d.md) · *ft*
 - [Tories turn on each other as Boris Johnson faces pressure to quit](087ede51-74ac-452c-baf9-e65c270ed4c1.md) · *ft*
 - [Holiday car hire: sharing economy unprofitable for peer-to-peer groups](39f0c0da-e18e-4ff2-9986-5e925e642d7d.md) · *lex*
+- [What I Wish People Knew About Dementia — uplifting depiction](97c17995-e7c1-402b-8776-0ab3d7821138.md) · *ft*
 - [Collateral damage in the energy transition: government revenue](1c9f8167-b7ba-4010-9a8f-71ce33bbca14.md) · *markets*
 - [The editors leaving magazines to launch fashion brands](acd6e6e6-4b27-42ab-bd54-aaf44b7a0d71.md) · *ft*
 - [America’s nagging echoes of the 1970s](9ae9bd9e-9493-4559-9bce-4e644b3e1fe8.md) · *ft*
+- [Vanguard fires fresh salvo in asset management fee war](c4268dd8-7c5b-4821-8079-be53c35fb5d0.md) · *markets*
 - [Tilda Swinton plays sonic detective in mind-bending Memoria](5c422e8e-1384-4557-bbcb-ca0155a9cd43.md) · *ft*
 - [Scream takes another stab at reinventing the slasher movie](8c4b3f29-0e39-4c45-b656-170a39ac2c16.md) · *ft*
+- [Cow — singular farm documentary refuses to follow the herd](cafbd040-888e-4a2c-8cc4-49b8cccd3471.md) · *ft*
 - [Ascension — eye-popping portrait of China’s production and consumption](1d39e555-b7f5-4f7c-9006-dc41a1df95ae.md) · *ft*
 - [TSMC: shrinking transistors power a growing giant](7d6de4ff-eec5-41d4-858c-b043f1acb664.md) · *lex* (technology)
 - [Security talks with US and Nato ‘unsuccessful’, says Kremlin](121e42b4-a158-445e-a69f-33d1c7e54d3b.md) · *ft*
@@ -65,13 +78,21 @@
 - [Mumbai’s chattering skies show how birdlife survives against all odds](877dfa65-9232-4104-a4d9-b67e54aeca8d.md) · *ft*
 - [Thyssenkrupp touts hidden hydrogen gem inside conglomerate](74eb763f-dfa9-484a-beb9-936392ba5a4c.md) · *ft*
 - [German court convicts former Syrian official of crimes against humanity](ee37b5b3-81b4-488b-a97b-90c7ed42d4a4.md) · *ft*
+- [Covid self-isolation period to be cut to five days in England](fc235eee-949a-4a31-bca6-6a56ee27abaa.md) · *ft*
+- [Do the sums behind Musk’s space colony mission add up?](d95fb719-10ad-44f5-a2f8-cd6a328ce479.md) · *alphaville*
 - [Smart judgment will outweigh dumb luck in the venture capital world](08b9c745-21b2-4fd6-8ff5-b56eaff5ba10.md) · *technology*
 - [Shell climate case winner targets dozens more companies](c129ac2f-fae8-4d2a-901a-66d706473b14.md) · *ft*
+- [Thyssenkrupp/hydrogen: industrial stalwart seeks upward mobility](c90d3162-7285-4477-8df1-1fdecb08b27e.md) · *markets* (lex)
 - [Accidental Gods — power, religion and the men made divine](812a08c2-ca89-4864-a0dc-1838a0658101.md) · *ft*
+- [Spain cracks down on short-term contracts with labour reform](bc3f0070-b514-4768-97cb-ef40396c1fdd.md) · *ft*
 - [English legal system must keep pace with crypto and AI, say lawyers](5867d869-6a86-46b4-a65f-18836ea1df09.md) · *markets* (technology)
 - [Hong Kong’s own ‘partygate’ exposes territory’s tensions](7ebbb2b5-c7c0-4750-97ad-eb2d20e6e756.md) · *ft*
+- [Glow up: the best gear for night running](7af4f356-6bbb-421b-9848-166e701dbc56.md) · *ft*
 - [Alex Prager’s photographs are full of true lies](48fc9257-9d76-4997-9310-0ce47eead1c0.md) · *ft*
 - [Shilpa Gupta at the Barbican — voices of persecuted poets](68832c40-0497-47cd-8d8f-5c553cff5e4d.md) · *ft*
+- [How to shift the gloomy narrative around Brexit](d5da4fab-8325-4fad-8587-337b4c3d01dd.md) · *martin-wolf*
+- [German prosecutors file first charges in Wirecard fraud](e5b60129-64b8-415a-ba23-76b2277ba726.md) · *ft*
+- [MI5 warns UK MPs against ‘political interference’ by Chinese agent](a693d37d-833f-4dae-80c5-4236a6c76470.md) · *ft*
 - [Russian markets hit by rising worries over potential invasion of Ukraine](b8864939-113c-4ce2-9c91-b6e8556f58a5.md) · *markets*
 - [Don’t deride the Davos prophets of doom](50789973-1cfb-420a-8e4d-a19e6a0a6e8a.md) · *gillian-tett*
 - [Asset manager Pimco joins song copyright investment frenzy](01f54a76-24eb-4f5f-935b-c5f68389360f.md) · *markets* (technology)
@@ -86,11 +107,16 @@
 - [Closing the transatlantic corporate divide](661cc3b3-9b66-4ce9-bba5-bea4314a8e26.md) · *ft-view*
 - [NHS England questions cost of private hospital Covid deal](88b9ff1d-8dc5-483a-83dd-e0522f1b8c91.md) · *ft*
 - [Tory civil war stokes talk of Scottish party breaking away](577a3f04-7bb8-4c3e-961e-15fc997500eb.md) · *ft*
+- [UK heavy industry unlikely to get government help with high energy prices](cb1db59f-2167-4296-a817-6e3761b9051e.md) · *ft*
 - [Boris Johnson plans big shake-up of Downing Street team](433645d1-2911-4480-9e88-d0096c10de21.md) · *ft*
 - [TSMC builds lead in chip arms race](ad165ed1-fc6b-4a1d-832e-9a341b33f0af.md) · *technology*
 - [Prince Andrew to lose royal titles in latest fallout from Epstein ties](5e44b50b-a0f3-4ed3-b546-7d2bf71c778e.md) · *ft*
+- [Facebook and Twitter subpoenaed by January 6 riot panel](ead914c8-2748-42a3-9d80-13edd2dc1885.md) · *technology*
+- [Student loan provider Navient agrees $1.85bn settlement with US states](f1180886-d9b4-4288-b128-687fcf5c8dd2.md) · *ft*
 - [US Supreme Court halts Joe Biden’s Covid vaccine mandate for employers](9ff31d53-2c5a-4e82-8fab-22fbf85cb66c.md) · *ft*
+- [FirstFT: TPG shares surge on their debut](cf016e63-17e5-407c-90c6-f3eb65bef9c7.md) · *gillian-tett*
 - [Naval association rejects Taiwanese members after pressure from China](e9ef7c25-c9ba-4416-80f6-87af3e372665.md) · *ft*
+- [Downing Street apologises to Queen for lockdown parties](6daac460-3bc2-461a-812e-24a018ecbd35.md) · *ft*
 - [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](03744ac5-15ee-4276-a68b-7141434d7e6d.md) · *ft*
 - [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](05d5a401-e9c5-4352-a93b-c4c28615b035.md) · *ft*
 - [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](17cd1d12-f219-4de4-b1aa-6ab03f58bd23.md) · *ft*
@@ -99,9 +125,31 @@
 - [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](1d74bab1-56cc-4abb-8228-45cfa3f55407.md) · *ft*
 - [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](1e681713-23ce-44cf-8592-6bfdaf78e779.md) · *ft*
 - [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](2480ee92-174b-4a53-b0cf-95e80c46f34b.md) · *ft*
+- [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](2955890f-9a55-4f11-b539-1e92ce121ba4.md) · *ft*
+- [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](2b0491b8-2c88-43b8-96a6-0ea586163624.md) · *ft*
 - [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](2b1ba587-59f0-4984-ab42-721231f8dbc7.md) · *ft*
 - [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](2d2998f3-81b8-4609-96e2-5129137e4271.md) · *ft*
+- [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](2fe421b5-f56a-4b2d-822f-2ed1b11d758d.md) · *ft*
+- [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](42092e12-07ed-4b16-942a-6403a2452361.md) · *ft*
 - [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](43e9b2ec-2252-49c2-a686-ed363f6bda3f.md) · *ft*
 - [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](4c3cd5ab-4800-4bd0-8419-7f67936b966b.md) · *ft*
+- [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](52cdc383-ef4d-413d-9faa-e72b4f6e2403.md) · *ft*
+- [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](60b425fe-4f7d-42e4-8978-037487cb66d7.md) · *ft*
+- [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](61f6ef20-a224-44c5-b2bd-f62ae9551d28.md) · *ft*
+- [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](6dca4930-91e3-41d2-acb7-53428c35cd5d.md) · *ft*
+- [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](705feab7-e592-4747-a483-0f20cf762676.md) · *ft*
+- [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](774a399a-312d-4863-a087-00f5171f4e35.md) · *ft*
+- [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](7cec203c-8ff9-474c-ac28-f24db8a6c1cf.md) · *ft*
+- [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](8f5402e0-482b-4ee5-9800-73f5096ed851.md) · *ft*
+- [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](90753b9f-c994-4d56-8d79-33456aca783b.md) · *ft*
+- [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](9145ff06-3a8c-485c-9f97-dc63e3b1dd66.md) · *ft*
+- [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](996d2e6c-3dd3-407f-bec3-f5b83ed4fb43.md) · *ft*
+- [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](9a19467f-d973-4c88-ad51-42e2fad3c8dd.md) · *ft*
 - [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](a4abde54-8c94-4eb8-841e-46c2a7087dff.md) · *ft*
+- [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](a5485cf6-c7e7-4b4d-b1eb-f1efa44bc310.md) · *ft*
+- [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](a91e8510-07b7-40ad-aeb8-81455cf1f9a3.md) · *ft*
 - [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](ae738a19-c805-40e1-802e-9c2994e9616f.md) · *ft*
+- [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](b0900009-04e9-4d70-90ae-a1a7422d3425.md) · *ft*
+- [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](c3671b20-eb5a-442b-9796-0741c7a26597.md) · *ft*
+- [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](d4953f06-a609-4613-8fd4-fe74483704ad.md) · *ft*
+- [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](fcf7b424-b5fb-4e83-9232-d35c4b34f3a0.md) · *ft*

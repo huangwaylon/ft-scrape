@@ -1,6 +1,6 @@
 # 2021-12-10
 
-151 articles · [December 2021](../README.md)
+154 articles · [December 2021](../README.md)
 
 - [Letter: Populist exasperation with political and financial elites](58c8f033-0198-434f-8443-aa59727b94e3.md) · *ft*
 - [FT Crossword: Number 16,965](1054e832-6313-4e07-8237-800d4a6694e7.md) · *ft*
@@ -91,6 +91,7 @@
 - [For the love of our children — end social media’s immunity!](dab74ea6-ca4b-4346-bd0d-6527180d506e.md) · *technology*
 - [Widening CEO-employee pay gap challenges ‘stakeholder capitalism’](7c9be0d8-d75b-45f3-8602-932ac25652b1.md) · *markets*
 - [Shell investors back moving HQ from Netherlands to UK](d932a462-2b31-479a-bd08-6e8abc02c375.md) · *ft*
+- [The sell-off in market silliness](31f60297-fe2b-4656-97a6-96b88a26530e.md) · *markets* (equities)
 - [Downing St ‘liaising’ with standards adviser over Boris Johnson flat probe](92446c80-b4c5-4fb4-8c46-257ff66d382e.md) · *ft*
 - [Japan’s SBI takes effective control of Shinsei](d2155c4d-76b2-44b7-89d1-adb5db767254.md) · *ft*
 - [Best of Lex: succession games](27e734fb-8876-4706-a3a8-caf1bdb4c74e.md) · *lex*
@@ -115,7 +116,9 @@
 - [South Africa records fewer severe Covid cases in Omicron wave](0ee745ce-ac55-46a9-9766-0b419821a79d.md) · *ft*
 - [Insurer LV fails to win member backing for Bain takeover](8ab7dca2-ac5e-4f92-9ac9-9080dc5a83bc.md) · *ft*
 - [Car users don’t have an inalienable right to occupy public space](56929d0a-2375-40a1-872c-b7fb94d9003f.md) · *ft*
+- [Elliott reveals stake in Taylor Wimpey and calls for management overhaul](3b75088f-dd6c-4891-b141-aaa8192ec4be.md) · *ft*
 - [Supreme Court allows Texas abortion providers to sue but leaves ban in place](0cc64248-36f9-4455-a518-43d64960daa9.md) · *ft*
+- [Telegraph and Future tell staff to continue working in their offices](467adf81-8f90-469e-a5b9-3abd64308044.md) · *ft*
 - [A journey across Argentina in artisanal objects](6c09f3ab-684c-49f6-9171-8696b2002a30.md) · *ft*
 - [Neil Young and Crazy Horse offer enigmatic storytelling on Barn](c792f3cb-e5fc-4e77-a9ef-6b9c15802af6.md) · *ft*
 - [Wanstead House, the Essex man’s Versailles](12fa453b-fb21-4a8d-84f9-0673e438011c.md) · *ft*

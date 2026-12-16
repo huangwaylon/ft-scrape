@@ -1,17 +1,24 @@
 # 2022-01-11
 
-108 articles · [January 2022](../README.md)
+133 articles · [January 2022](../README.md)
 
+- [Letter: Carbon offsets risk adding to the global food crisis](0b8d58f4-9855-4d1e-81e7-677561b1c70e.md) · *ft*
 - [Letter: Don’t let sustainability skew other ESG priorities](fb5166be-1e44-40e0-b03e-1d8f61b7dbe9.md) · *ft*
+- [Letter: Why are US Treasuries still so popular in the UK?](224f71e1-69aa-43ca-887c-5e6fd1625615.md) · *ft*
+- [Letter: The day BofA renamed its staff handbook](372ecdf3-3092-4830-86db-2bfbbd2cdd81.md) · *ft*
 - [FT Crossword: Number 16,989](10d456a7-40d0-4ce9-b8a8-c89ac5a36a41.md) · *ft*
 - [Indian bankers look to 2022 ‘feast’ in ebullient mood](680ac9bb-4c5c-4c48-8e18-ca651fd31de0.md) · *ft*
+- [Seven cinematic snapshots of Singapore](00eb99c7-5e99-412a-a491-288dc88f740c.md) · *ft*
 - [Letter: South Africa’s leaders should learn from Tutu’s township struggle](357853a5-9982-4461-a805-bb8e0ef98611.md) · *ft*
 - [Natural disasters drive North Korea’s embrace of international climate goals](d637c465-fc9e-4254-8191-193ac5eae30e.md) · *ft*
+- [Starbucks: coffee giant remains a daily fix](06442465-9ff9-4cd3-b33a-51e6c4165d71.md) · *lex*
 - [Novak Djokovic wins appeal over Australian visa cancellation](3799ad28-12c1-476d-8d6e-8f6414ab77c2.md) · *ft*
+- [Letter: Maersk is in choppy water with technology rebrand](9607385c-2153-4977-a739-1d14265978f2.md) · *ft*
 - [Letter: Frost’s line on neighbours and fences applies to aliens](ae87fd00-7cfd-45d4-af3b-05c3655ec2cb.md) · *ft*
 - [Brexit deadlock: Will the UK and EU agree a deal on Northern Ireland?](b9e4615e-b347-422f-b79a-6df5d992bd18.md) · *ft*
 - [UK care home groups plan fee increases as costs soar](9a7ae1e7-036d-48a4-8aed-80e7803d84bc.md) · *ft*
 - [Half of UK adults need ‘urgent help’ managing their money](b54d48e8-e82a-4734-bb3d-d548aa19d2d0.md) · *ft*
+- [Hot-water bottles are… hot](22fc3b71-2e77-428f-98f7-c5f7566487e7.md) · *ft*
 - [Repeat - How to ask for a pay rise - and get one!](94d310ae-8139-447b-8b7b-3ae0a5b0826c.md) · *ft*
 - [US shifts from the ‘war on drugs’](a873816b-9ee1-4f23-811a-4c0d2d923a40.md) · *ft*
 - [I can’t pay my tax bill — what should I do?](0b380273-67fe-4bb4-8216-e8f926dd4a88.md) · *ft*
@@ -25,13 +32,16 @@
 - [Google in last-ditch lobbying attempt to influence incoming EU tech rules](8c7527bc-7ab4-41cd-ba94-3145208da9c3.md) · *technology*
 - [Activists target public relations groups for greenwashing fossil fuels](f90562d6-6673-457a-901e-257eb4578d98.md) · *markets*
 - [China applies brakes to Africa lending](64b4bcd5-032e-4be5-aa3b-e902f5b1345e.md) · *ft*
+- [EU to block $2bn Korean shipbuilding merger between Daewoo and Hyundai](03c9ac55-038d-4bb7-a5a7-a8e7fdd1d52a.md) · *ft*
 - [Sutapa Biswas — a pioneering artist of exile, race and resistance](1a536526-ddf4-441b-a038-64ff2f0e3810.md) · *ft*
 - [Companies raise $100bn on global debt market in brisk start to 2022](d72dbda9-0164-4e89-8898-b162538ce605.md) · *markets*
 - [US shifts from the ‘war on drugs’](d84a12a8-97da-4331-836b-391c25c8676b.md) · *ft*
+- [Further reading](2f3f6274-172c-423e-a487-a4565d33b112.md) · *alphaville* (markets)
 - [How Elizabeth Warren became a thorn in Jay Powell’s side](a0016332-34a0-4ece-a065-e8c8d29aa9b2.md) · *ft*
 - [ESG ETF growth accelerates in Asia](fda0b70e-36dd-4125-8e49-aac712a2f424.md) · *markets*
 - [The Fed could be forced into dizzying handbrake turn](b91fbbd8-af1e-4e37-9ba4-ab86eb2cf8d0.md) · *alphaville*
 - [New Bundesbank president faces tough choices ahead](583685a0-15a9-4a8d-aa2e-d1e6e4366dc4.md) · *ft*
+- [How to panic about inflation](04892b1b-d977-473d-8b54-d34e33a29703.md) · *unhedged* (markets)
 - [Wellcome Trust in £16bn spending pledge as world prepares for endemic Covid](5161e664-83d5-40c5-805a-fe08f8b1a7ae.md) · *ft*
 - [Indian government to take stake in Vodafone Idea](055e82b2-fae3-4bcc-9b89-fc6ee64f3b68.md) · *ft*
 - [Russian troops to withdraw, says Kazakhstan’s president](d550169b-d50d-4188-86d7-91227810a43d.md) · *ft*
@@ -53,9 +63,12 @@
 - [Sex dolls to MAGA hats: what a new film says about the Chinese dream](b5b33819-07f2-485b-8fa2-9fa8ee533d85.md) · *ft*
 - [The post-pandemic revolution isn’t coming](9708bc92-fad5-48d0-8bd4-ee3a8a1cd836.md) · *ft*
 - [Crypto winners cannot dodge the tax authorities](f69fc687-2920-48f6-b05e-d80c35966c9c.md) · *markets*
+- [Ken Griffin’s Citadel Securities sells $1.2bn stake to Sequoia and Paradigm](188afc27-5c08-4b06-b066-d79522ed787e.md) · *markets*
+- [Kazakhstan pays the price for ignoring public discontent](32df6c85-8dff-4721-992f-241bce87b4b9.md) · *ft*
 - [Fast Retailing: political risk remains biggest challenge to growth](8d8f95d7-a318-49b0-b9a0-b5d8a61b11a9.md) · *lex*
 - [After years of abstraction, things are getting real for markets](8eaef215-e055-4dd2-b124-bf7e5e070fc9.md) · *markets*
 - [WHO says too early to treat Covid as endemic, predicts half of Europe could get infected](a783f96e-c963-4dea-b54b-90bc6fda4915.md) · *ft*
+- [Monetary policy widens the gulf between poor and rich economies](1a83fac5-3334-4887-83cb-f6c81b3341f7.md) · *ft*
 - [Two-speed pandemic recovery will worsen inequality, World Bank warns](b859fbbc-5492-4d9e-9b22-bc1a4cf4dd10.md) · *ft*
 - [Hong Kong quarantine rules are no longer just an inconvenience](394e7e58-e7da-4386-aa49-be800a9585a3.md) · *ft*
 - [The Fed will struggle to tighten without turmoil](59065f4f-ea45-4864-9081-864e3aa0dce6.md) · *alphaville* (markets)
@@ -64,12 +77,15 @@
 - [Deutsche Bank/Commerzbank: Cerberus bails out of German banking](32311569-f1dd-4177-ba34-e8015682c3bc.md) · *lex*
 - [Bank of America scraps customer fees for bounced cheques](e2ad0e7a-95fa-41d4-a804-d6b9dd05bb1e.md) · *ft*
 - [Darktrace: starting to shine again on upbeat forecasts](eaeefc90-b1d7-4750-a001-50c8662274db.md) · *markets* (equities, lex, technology)
+- [Delivery Hero becomes a lender](18d9dcbf-5ff1-429d-b399-604896dde509.md) · *alphaville* (technology)
 - [HTSI publishing schedule 2023](5da86fe1-e6ad-4bd4-a823-c06ee9acd233.md) · *ft*
 - [Contract bridge: analysis of play to first trick reveals position of opponents’ high cards](034d6a5d-87dd-428d-ad2b-8d3345fd6cd0.md) · *ft*
 - [UK considers using £300m of out-of-date PPE bought during pandemic](bba3cfef-01eb-4a9b-ac40-e097a55956fa.md) · *ft*
 - [Premier League wins $212m payout over pandemic-hit Chinese TV deal](9ac31ea8-6692-4f48-81f5-4573a7e4a1dd.md) · *ft*
 - [Buyout groups Bain and CVC team up for potential Boots bid](ee08cc42-b136-4339-8836-adae6aba1e89.md) · *markets*
+- [Boris Johnson should come clean on lockdown party](bcc8d61c-2bbb-4003-9279-c270a3995588.md) · *ft-view*
 - [Public servants/stock trading: disclosure regime has proven inadequate](d666733b-0b39-4f4f-b741-143703cd90ed.md) · *markets* (lex)
+- [North Sea oil and gas producers try to head off windfall tax](0781fc99-82bd-4e83-9da4-ee5cc4d244d0.md) · *markets*
 - [Top US business lobbyist lambasts Joe Biden’s antitrust ‘over-reach’](6fd7d5c3-00b2-43fc-9308-7d96614c53bb.md) · *ft*
 - [Covid-19 hospital admissions begin to fall in England](e59d6c63-34de-435d-8626-aebd6efd9318.md) · *ft*
 - [KPMG auditors forged documents to avoid criticism, tribunal heard](69f69d0e-6055-4301-9900-a0f4b0db55df.md) · *ft*
@@ -85,7 +101,9 @@
 - [Manchester City’s revenues overtake United for first time](e949a154-1227-418b-920c-a7310788b5f2.md) · *ft*
 - [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](02011b2c-f5a8-454b-b57a-b4ae547848dd.md) · *ft*
 - [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](0c084965-c800-42d0-8d5b-0b47e457d561.md) · *ft*
+- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](0d670399-14be-428a-81a8-28122e29bf7a.md) · *ft*
 - [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](0d8d9f09-407e-41d2-9140-2339ad3f370e.md) · *ft*
+- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](10043c62-a39d-4323-99ea-82ae11640703.md) · *ft*
 - [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](1b9add1a-10b2-48fb-961b-29031e4e064f.md) · *ft*
 - [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](2923402b-536f-4c90-8674-82d9bb1ffa30.md) · *ft*
 - [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](2a7a5d9d-3794-4da8-baec-20140683758c.md) · *ft*
@@ -103,10 +121,17 @@
 - [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](9524aeb9-8d41-4eeb-8c0c-8e7a6abf8561.md) · *ft*
 - [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](95762899-7342-4960-bd83-fe9df8eb8dd2.md) · *ft*
 - [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](9dbea915-6dcd-462e-b81f-3a3f54c3b269.md) · *ft*
+- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](9dd374a6-daf2-4b9e-9e98-82c3cc2c6893.md) · *ft*
+- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](9dda3aed-576a-4470-9955-a6226d9d6020.md) · *ft*
 - [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](ae7b7aa0-bf75-41e1-b17c-1bcd3b954aca.md) · *ft*
+- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](b0f645e2-0424-4c8e-bd92-55e9ce8e3eb5.md) · *ft*
 - [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](bf9d6826-6371-4363-9722-302222a4ec36.md) · *ft*
 - [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](c2fe4489-dcff-4d82-b5e3-4419b814dae9.md) · *ft*
 - [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](c3877139-f80a-4f55-b750-ced34bb66272.md) · *ft*
+- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](c804c3f3-87a3-4b65-b0c0-15a7a3bd16be.md) · *ft*
+- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](cb8fa454-0c8f-47e0-abdc-e2447b973361.md) · *ft*
 - [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](e2e2ad71-686f-48af-ba41-25a43a7ba0aa.md) · *ft*
 - [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](ee35f741-f94f-43f1-af44-e63f730f76cf.md) · *ft*
 - [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](ee395f6b-87fb-417d-8293-91e9268d7cea.md) · *ft*
+- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](ee68b4be-00d4-4b5d-b575-2c3c32ba2cdb.md) · *ft*
+- [Live news from January 12: US inflation rises at fastest pace in nearly 40 years, Boris Johnson faces angry MPs and calls to resign, France to ease Covid border controls with UK](eefc1634-1cc4-4a08-a590-c83fdc89875a.md) · *ft*

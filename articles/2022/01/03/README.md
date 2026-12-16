@@ -1,16 +1,19 @@
 # 2022-01-03
 
-47 articles · [January 2022](../README.md)
+56 articles · [January 2022](../README.md)
 
+- [South Korean chip companies step up US lobbying efforts](62c12877-4594-478d-b0cc-ae6158ba71ad.md) · *technology*
 - [Scottish banking pilot offers hope to UK high streets without branches](50a363a5-1106-4935-aeec-259f91bf33e3.md) · *ft*
 - [Office space shrinks by millions of square feet in England](8c231f78-82c4-4028-91c4-e091b8c4a3f9.md) · *ft*
 - [Four gadgets to kick-start your day](7eea3ed1-72dc-4e42-a101-c881c70e2c9b.md) · *technology*
 - [Forecasting the world in 2022](9a110588-c8f4-4625-bb27-aee14102bd9b.md) · *ft*
 - [Trove of unique health data sets could help AI predict medical conditions earlier](af763300-9fc6-4863-b5bf-c3e670301c09.md) · *technology*
 - [Record cash pile parked in Fed facility set to shrink](f80e6ca6-e5ad-471d-abd0-2e7e574fc2be.md) · *markets*
+- [Pulp non-fiction: the worst business books of 2022](288eef7d-18bb-4d57-a29e-e2d731f0257f.md) · *ft*
 - [‘Stakes’ of activist investors need greater scrutiny](3ba79747-e01c-469c-b8c0-cd09d3271ff7.md) · *markets*
 - [Baltics’ record trade with Belarus contrasts sharply with sanctions stance](a43ef0e4-356b-4f35-a2d9-af5f1cf9a8b6.md) · *ft*
 - [The colourful confusion of Northern Ireland’s symbols of identity](86ef5217-6564-4676-9ac0-24e24d996750.md) · *ft*
+- [Why I wear black](08b8204f-6a05-4097-8275-6cfa17ad80dd.md) · *ft*
 - [Economists anticipate slow wind-down of ECB bond-buying stimulus](2ff75b68-4fa4-46ff-986d-47f5b3c56312.md) · *ft*
 - [As the ETF world booms, so do the risks](c8142e9b-f0fb-4611-9c10-7bb833aec142.md) · *markets* (equities)
 - [Patrick Jenkins’ guide to Frankfurt’s Nordend](64060aee-b242-4bee-9e66-3625d606d3b7.md) · *ft*
@@ -27,9 +30,13 @@
 - [Biden launches crackdown on largest US meat producers](a180dc0d-0cfc-4321-91aa-c5772b4a8dc1.md) · *markets*
 - [Hong Kong free press faces collapse as second news site announces closure](80ad6a32-f091-4005-ad2f-c41c53b8e06d.md) · *ft*
 - [Can low-sugar treats ever compete with the real thing?](284714a5-9f2c-45c0-854d-53829f38d439.md) · *ft*
+- [Blue sky ideas: green sea thinking will lift sales of sails](04b3f453-1b64-4cfa-9278-2c7230da6351.md) · *lex*
 - [Year in a word: Hybrid](b835f5e3-7580-4653-96d2-8c915adeccc9.md) · *ft*
 - [Turkish inflation soars to highest level under Erdogan](c4edcd14-85c3-46b9-a87a-f2369e8dadc6.md) · *ft*
+- [Boris Johnson admits Omicron is putting NHS under pressure](228a6033-6432-452b-807e-b4a5a8b2eb1c.md) · *ft*
+- [History podcast One Year brings 1995 back into focus](5e54b1e7-255e-4321-a7b5-ec4ac6b53168.md) · *ft*
 - [Blue sky ideas: copying and pasting the human brain](8b0236fc-88b8-473c-803d-4811e782af5a.md) · *lex* (technology)
+- [Putin’s attempt to control the past follows the Xi model](9f6a2efb-2c15-4086-8085-5d5ed79219d3.md) · *ft*
 - [Houthi rebels seize Emirati-flagged ship in Red Sea](939ab2fa-4242-4156-b251-84c5e874f311.md) · *ft*
 - [Warner Music acquires David Bowie’s songbook for about $250m](fe392575-9b65-4a4e-805e-95270c2cca24.md) · *ft*
 - [Blue sky ideas: old avatars never die, they only soldier on](6eb82d46-fa3e-4241-ab65-f4f46c840728.md) · *lex* (technology)
@@ -38,11 +45,13 @@
 - [23 buys to upgrade your sleep rituals](88a6d3bf-538a-439a-ac0e-8bc38d8aad8c.md) · *ft*
 - [Rigoletto at the Met — Mantua meets Weimar](9f8bbee6-0535-4d48-b144-a526a20cb8c0.md) · *ft*
 - [Strongman rule may be weaker than it seems](ee66b851-6021-4bb3-9fbd-d5d154721678.md) · *ft-view*
+- [Economics class: UK house prices rise at the fastest pace since 2006](a9c5ee72-815d-4529-aa60-d694e7482c7a.md) · *ft*
 - [Sudan’s crisis deepens after resignation of prime minister](f3e4674d-74f4-4e13-8c41-eab2255720e4.md) · *ft*
 - [Bridgewater appoints co-CEOs as top executive quits for US Senate run](01a41507-a164-487a-9f46-8583b115ff58.md) · *ft*
 - [Omicron surge and winter storms stall return to work in US](d31f4c49-f738-4a3f-a832-e8b518f5ca7d.md) · *ft*
 - [Apple becomes first $3tn company after boost from pandemic demand](57f57303-82b9-49db-89ee-54888e1c714d.md) · *markets* (equities, technology)
 - [UK business calls for shorter Covid self-isolation period](6f725fe0-ad24-4bea-a6fb-5526dc4a93ec.md) · *ft*
+- [NY attorney-general expands inquiry into Donald Trump’s business practices](026adb4c-3561-44da-a4b5-27ef112a327f.md) · *ft*
 - [Apple: $3tn market value could rise further with new products](400037fb-8426-4c09-a05a-227fc1152e74.md) · *markets* (equities, lex, technology)
 - [Mercedes electric car breaks 1,000km charge barrier](0017dfdf-c308-4e04-b4cb-8055568ddffe.md) · *ft*
 - [Theranos founder Elizabeth Holmes found guilty in criminal fraud trial](8bde19f6-e8a5-4800-8882-fd799f0caac0.md) · *technology*

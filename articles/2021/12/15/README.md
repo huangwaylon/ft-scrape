@@ -1,6 +1,6 @@
 # 2021-12-15
 
-152 articles · [December 2021](../README.md)
+167 articles · [December 2021](../README.md)
 
 - [Letter: English could do with a neuter pronoun too](54782e1e-bfab-41a2-81c0-943100e9bf24.md) · *ft*
 - [Letter: Extrapolating infection rates produces odd results](199207f8-6da4-45f1-8585-085d6a3d8f15.md) · *ft*
@@ -15,6 +15,7 @@
 - [Oxford receives £50m from Serum Institute owners for vaccine research centre](e54f9b2e-797e-4826-9d87-cde89051ac7b.md) · *ft*
 - [UK banks back rollout of shared branches](f217604d-b125-4fcf-a6a1-41d7e7063095.md) · *ft*
 - [Lithuania shows China’s coercive trade tactics are hard to counter](3aac7a5f-7a1e-42f7-9c9b-22a5859d0669.md) · *ft*
+- [Walk-in centres run out of PCR kits](0b952a8a-0d59-48f9-82c1-770f609cf02b.md) · *ft*
 - [House price push by Bank of England is oddly timed](424ccc54-b689-4537-91f9-d4cee3a8a956.md) · *ft*
 - [Patrick Drahi: the aggressive dealmaker forced to play the long game at BT](b4aa050e-f85b-4cb9-9434-2deb280bc6e8.md) · *ft*
 - [‘Green defectors’ ditch high-flying careers in business and finance](0896d5b0-9c25-4c65-a4c9-cd20e1590d12.md) · *ft*
@@ -34,6 +35,7 @@
 - [Elon Musk: Interview with FT’s Person of the Year](a7f75d25-d710-4aaa-9f57-49e24d67744d.md) · *technology*
 - [‘Succession’ and the Great Resignation](14dd7c28-b756-4ce1-8165-62671d49beb8.md) · *ft*
 - [The queen of the bull market faces her toughest test](9db04e62-720a-47b6-89a8-3fc0f383b489.md) · *ft*
+- [Covid boosters in rich countries will create 3bn jabs shortfall, warns WHO](54bec909-1f06-43ff-9bc0-391202eabf9d.md) · *ft*
 - [Will Accor put the sparkle back into Parisian cabaret?](db20ecd1-b925-4c1e-8775-61966dec69ff.md) · *ft*
 - [US ‘exposed’ as it braces itself for Omicron challenge](e6f81103-fcd1-4255-8633-a7d73932b1bf.md) · *ft*
 - [Aldeburgh Festival broadens its horizons with record premieres planned for 2022](3e5429f2-fff1-4a46-a8bc-a4b2e7514d96.md) · *ft*
@@ -41,6 +43,7 @@
 - [The new kings of Wall Street](6077206a-1462-41f0-9b02-2fed5bbc7d33.md) · *markets*
 - [Studio wars: battle of the streamers sparks real estate frenzy](7ce18e41-0593-4438-a62c-cb8c2456eb92.md) · *markets* (technology)
 - [The death of Reddit’s Secret Santa is a loss for all of us](d2bc24e2-79e5-42a1-9423-12dd59f4ca16.md) · *technology*
+- [Letter: Qatar’s labour reforms will outlast the World Cup](5c954058-8aab-41e5-a526-4535af9ea95f.md) · *ft*
 - [Generali chief will not be ‘distracted’ by billionaire shareholders](74a8e4e9-0d9f-4bd2-9bd2-21d09fd6ef22.md) · *ft*
 - [China struggles to shrug off weak consumer spending and property woes](c931f98a-5030-4c78-a5c0-97fe80faca31.md) · *ft*
 - [EU gears up for tech regulation fights in the new year](be7e0d73-4098-4819-a722-b4ee792d76b6.md) · *ft*
@@ -49,6 +52,7 @@
 - [UK inflation hits highest level in a decade](dd5edcd1-2e70-4910-b642-269574b4bcdd.md) · *ft*
 - [Asia chipmakers’ nightmare: will shortages give way to a glut?](8549286b-8503-44da-bc33-8d50caefe951.md) · *technology*
 - [Insurance group Ardonagh hits $7.5bn valuation in new fundraising](ad80a2a2-aa91-4fc1-b744-ff9740e75d28.md) · *markets*
+- [Zara-owner Inditex posts record results but Omicron casts shadow](017d1eae-d719-4560-9dd0-a0f7478dc7d3.md) · *ft*
 - [Cineworld shares plunge by a third after $900m Cineplex damages ruling](0ddbdde3-b11d-48cf-b8b4-c2f087b2d573.md) · *ft*
 - [Sanofi pushes back expected Covid vaccine approval date again](3939891d-0469-4084-b67a-867c790ac29d.md) · *ft*
 - [Inflation surges to highest in more than a decade](d16941a5-cde1-4b52-8ab6-f381c652e789.md) · *ft*
@@ -63,6 +67,7 @@
 - [UK hits record number of daily coronavirus cases](21f34dca-362d-499f-afbd-a608ef44d211.md) · *ft*
 - [Paytm shares fall 12% as anchor investor lock-up period ends](d9b5a4f0-6353-462f-a693-42d08806bd74.md) · *markets* (equities, technology)
 - [Episode 53](5a60e05b-de1d-46cf-ae0c-e95acf74a41b.md) · *ft*
+- [The Retreat by Alison Moore — uncanny island](66f7c254-a2e1-4210-a8a6-59f7ae1bcbda.md) · *ft*
 - [Come on, baby, light your fire — how to burn wood responsibly](7b846906-1afd-4535-ad8e-ce64bbd063a6.md) · *ft*
 - [Trouble looms for Biden over trade policies](1c4d8aa0-fc61-4b0a-a48d-f6b93abc4170.md) · *ft*
 - [Olaf Scholz warns of threat from Germany’s extreme anti-vaccine campaigners](dcd6eef5-d7c8-4407-84ac-d16c15098f12.md) · *ft*
@@ -77,17 +82,21 @@
 - [Lex Midweek Letter: NatWest’s bags of musty cash mean UK fails sniff test](d98faaab-0290-49a8-80c3-a65d8ae43608.md) · *lex*
 - [Finance industry in last-minute sprint to switch away from Libor](6a286e75-0179-4816-9926-414a8d0f2026.md) · *markets*
 - [Covid has shown we must build better pandemic defences](c43eaac6-7386-4bcf-93cb-fcc89dab0654.md) · *technology*
+- [Rothermere closes in on DMGT as large investor supports bid](2ed85474-e1a1-4347-b8ee-af8542cf4809.md) · *ft*
 - [Kathryn Murdoch has a plan (and $100m) to fix American politics](e9a279ef-d3eb-40a7-8b77-0d8163f58b8b.md) · *ft*
 - [Putin and Xi discuss closer co-operation amid worsening relations with the west](df9c755a-d118-46a6-8b4c-17fd5d2d8b31.md) · *ft*
+- [Episode 54](13b3097d-95ed-4c48-af1a-268c20957494.md) · *ft*
 - [Iran allows IAEA cameras into key nuclear facility](51ae54ec-ae89-4bfe-84b0-5d1678258f4e.md) · *ft*
 - [Punch Pubs bought by SoftBank-backed Fortress Investment Group](6e47482d-6fff-47d7-a7d2-ac6cf520f82a.md) · *markets*
 - [Bob Mackie: ‘I’m the patron saint of drag queens’](c79f62a1-455b-4af8-8ac6-082f00373e66.md) · *ft*
 - [Did you hear the one about the AI joke?](a71171ea-9483-4e87-8c50-fe9a3df81cd6.md) · *gillian-tett* (technology)
+- [Germany’s Russia Problem — a tricky balancing act](20d16621-45f1-4469-81f1-75b28cfdf823.md) · *ft*
 - [Omicron revolt shows Tories haven’t learnt how to live with Covid](cb2ed249-1ee2-43bc-bb67-7329df84baa5.md) · *ft*
 - [EU aims to scrap long-term gas supply contracts](7f84c0ef-d81b-4d32-a5dc-75cca8e54532.md) · *markets*
 - [JPMorgan hands $25m in stock options to top Jamie Dimon lieutenant](9417bbd4-e0c6-4ce2-9e9d-910df69b20f6.md) · *ft*
 - [UK’s top earners give less to charity despite jump in income](35aefcc0-9612-4213-88cd-80cc7ace17ae.md) · *ft*
 - [Cineworld damages: big deal synergies with a sting in their tale](fd24bcdf-ec8c-4e70-932f-86f67e4b1580.md) · *lex*
+- [LADbible co-founder nets £50m in float](4c6859a4-4fa9-46f2-bdd6-af3ec1ccbc4e.md) · *technology*
 - [The UK tries to take back control of human rights](5e3ee482-7fe7-4edf-92ad-ab056e96b83d.md) · *ft-view*
 - [Investors challenge concealment clauses at large tech groups](61dead66-65cb-4e07-a12a-c079ff406aa1.md) · *technology*
 - [Ofgem/UK energy: regulator has failed a real-world stress test](91e6c1d9-4750-4c29-971a-a116da4405e2.md) · *markets* (lex)
@@ -105,19 +114,24 @@
 - [Crypto challenge needs more than an ad man’s touch](37f215c9-958a-4de8-8d45-17071a630298.md) · *markets*
 - [Semiconductor M&A: As chipmakers consolidate, supply chain follows](b78232fc-836a-457c-b7c3-b6531a9b6632.md) · *lex* (technology)
 - [UK doubles delivery of lateral flow tests as Omicron cases soar](10320432-5ac3-4d35-8d2f-c5e4407b2d7b.md) · *ft*
+- [UK regulator tackles Apple and Google mobile duopoly](5ad7c6c2-3a57-4255-8aa5-0e3de00799b1.md) · *technology*
 - [M&S sues discounter Aldi over ‘copycat’ Christmas gin](ffccedd3-db95-4e5e-8641-d0cb9caeff81.md) · *ft*
 - [‘Serious failings’ in British army’s Ajax tank programme, review finds](8471f7eb-f77e-4cb6-9536-d7873e237af8.md) · *ft*
+- [Vaccine hesitancy is taking a toll in Europe’s east](076c3c8e-deb8-4fe7-897b-6eab47a01163.md) · *ft-view*
 - [Boris Johnson braced for closely fought parliamentary by-election](8f7a8013-d210-41b1-9b5e-1f740a397c39.md) · *ft*
 - [Linklaters becomes latest law firm to phase out ‘lockstep’ pay model](eed76b45-cca4-474e-a451-127fc62eb702.md) · *ft*
 - [FirstFT: Fed turns more hawkish on inflation](079ebab2-166a-47fa-9872-7cf40449d802.md) · *ft*
 - [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](0cc85add-8f04-44ac-a5fe-b3879c76206b.md) · *ft*
 - [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](10d0c9d4-26ad-4dbf-b96a-e09c6b026e4e.md) · *ft*
 - [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](120252bd-533e-4284-a431-337a7ae4f9b7.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](1316f100-acfc-4afb-84e7-9476e6cf9e6c.md) · *ft*
 - [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](1e89fbda-44c6-4162-8fd3-2cc4506119c9.md) · *ft*
 - [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](278c6ee1-8330-4d05-897f-ef23c72ded8f.md) · *ft*
 - [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](2ba1c62b-773a-4222-9e26-1b0981656f65.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](354e3209-0119-4420-a401-5b849a8d3c8c.md) · *ft*
 - [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](3f512f4b-814f-4c74-8c88-f44df8ccf7e8.md) · *ft*
 - [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](3fa67ee6-def8-419b-8e2a-82c5ab62d602.md) · *ft*
+- [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](4ad09c16-fe57-440f-847e-6f7e3ee4c826.md) · *ft*
 - [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](5ab3650c-9bf0-4a6c-afcc-418f16b30bf3.md) · *ft*
 - [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](647a3067-547f-47cb-9ef2-3b77604d2d55.md) · *ft*
 - [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](6d63b5f9-3027-4284-8292-89b6396661db.md) · *ft*
@@ -154,3 +168,4 @@
 - [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](e9ab66b8-23a5-4b85-9023-b9bac7ac7053.md) · *ft*
 - [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](f331a38d-3d93-4119-abba-56a6cbfe75cc.md) · *ft*
 - [Live news from December 16: ECB and BoE take steps to tighten policy, France bans non-essential trips from UK over Covid, Brazil to shun its IMF office in Brasília next year](fc409a0e-229b-40a7-aa81-93583e68ef03.md) · *ft*
+- [Emmanuel Macron lays path for re-election bid but stops short of declaring candidacy](66dacee8-3140-4886-96e8-d856e5edefaa.md) · *ft*

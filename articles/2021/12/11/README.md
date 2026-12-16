@@ -1,12 +1,13 @@
 # 2021-12-11
 
-36 articles · [December 2021](../README.md)
+42 articles · [December 2021](../README.md)
 
 - [FT Crossword: Polymath number 1156](70aae257-3fec-4067-9c8f-1800daf34d3d.md) · *ft*
 - [FT Crossword: Number 16,966](3fff43f7-4c1b-4e9e-b23a-c6b439a99d56.md) · *ft*
 - [Cyber power: a moment of reckoning](78718974-4c65-4481-a6b7-a669ee0f63dc.md) · *technology*
 - [Boris Johnson under fire over ‘very dangerous’ approach to governing](245bc504-2aef-4b09-ad83-0403bb5fadd2.md) · *ft*
 - [UK spy chief raises fears over China’s digital renminbi](128d7139-15d6-4f4d-a247-fc9228a53ebd.md) · *technology*
+- [KKR co-chiefs could net $1bn each as part of stock incentive scheme](54f69c92-e3a3-4115-95f7-47d40d40f675.md) · *markets*
 - [HTSI editor’s letter: How To Give It... again](2be5a777-f9f8-40e1-983a-b791e03f7ac9.md) · *ft*
 - [How To Give It 2021](ca6fdfe4-df51-4097-8b96-9db64aa8fb2a.md) · *ft*
 - [A trip to our secret book vault. Plus: the best books of 2021](006863a6-6fc3-4076-952a-68b57b0c0497.md) · *martin-wolf*
@@ -17,13 +18,16 @@
 - [Suzanne Valadon in Philadelphia — model turned exceptional painter](45311b45-9a93-41ed-a42d-f6c70575da1b.md) · *ft*
 - [Steven McRae: ‘I find it disheartening that so many people can’t truly live the lives that they want to live’](4651e538-4e58-4a05-9345-67d4bcf8d749.md) · *ft*
 - [Elizabeth Holmes trial: the key evidence jurors will consider](7281dc2d-43e1-41ec-8b9e-4a7c12e350f2.md) · *ft*
+- [Crypto’s wild ride raises new liquidity concerns](ab2ee298-3de9-40d2-ae89-53df1ff7022c.md) · *markets*
 - [The dead end of emotional candour](45b7c7f6-64d4-4aa6-bf5d-7dc1f3955f8a.md) · *ft*
 - [Why Boris Johnson was battering down the wrong door](3ee5bb7f-f5b7-44b7-b4b5-56500c36a1f6.md) · *ft*
+- [Architectural models: an art form in their own right?](fe4838f1-71e8-4cb4-933c-3547dd69b9c6.md) · *ft*
 - [Prix Pictet shortlist: where there’s smoke](bd82469e-e705-43df-b76e-cc308b4289ad.md) · *ft*
 - [Have a wreathink — new takes on Christmas decorations for your home](6a2f0b4f-2cfe-4156-b14f-bef6e6feb87d.md) · *ft*
 - [The US military has a plan to make food from thin air. No really](d06bfccb-e43b-4840-b4b4-ce95c2c1ecb4.md) · *ft*
 - [Against White Feminism by Rafia Zakaria — experience over empathy](b33b71aa-0721-45ae-be86-cd8ced29d6ac.md) · *ft*
 - [Cyber power: a moment of reckoning](402578f3-6ad6-45f8-8340-cb1e809fe95b.md) · *ft*
+- [Santa jobs market: big boots to fill](72cc143c-741a-44af-86f1-a3093fd74bcf.md) · *lex*
 - [Formula One’s made-for-Netflix season finale](471b0435-6626-4ef5-bd7a-fc345c2eaf01.md) · *ft*
 - [More than 70 dead as tornadoes sweep through six US states](bc665e7d-d726-4bba-8e15-eedb05a2557b.md) · *ft*
 - [The Thai retailer hoovering up Europe’s luxury department stores](cc6bf884-7e47-40e3-8581-008594c2c3a8.md) · *ft*
@@ -31,7 +35,9 @@
 - [Oil chiefs find safe ground to sound off at World Petroleum Congress](30eae41a-75c3-4ac9-8c89-6e2f687aacf9.md) · *markets*
 - [Millions of Indians join pandemic-fuelled rush into retail investing](50db7615-7106-458a-8887-59974ab80cb6.md) · *markets* (equities)
 - [Americans put aside their economic fears to spend again](248ef7db-7362-46dd-a50d-260d4e0a1130.md) · *ft*
+- [German carmakers condemn Biden’s electric-vehicle subsidy plans](8b432548-9a7d-4669-b479-27fa6eb70bd9.md) · *ft*
 - [Toy sellers ponder reliance on China as supply problems bite](45056b90-b551-47f8-bcca-e67fa5231384.md) · *ft*
+- [Bosnian Serb lawmakers vote to separate key institutions](bf771b69-7b67-40cf-b33a-35f0dfa4012e.md) · *ft*
 - [Politics class: Britain’s left needs more than informal pacts](e34f3401-2496-4631-ab3e-fb92b001599e.md) · *ft*
 - [Meet the would-be David Attenborough of motorsport](9c3a0424-cb59-4eff-aaea-f19ec67ca890.md) · *ft*
 - [Serbs take to the streets again to protest against lithium mining](eac48772-09a2-41bd-afc1-f6f09467ce5e.md) · *ft*
