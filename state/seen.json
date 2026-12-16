@@ -1595,5 +1595,37 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "616c28ce-1be7-4025-b94b-0d6db58806f3": {
+    "firstSeen": "2026-12-16T20:34:35.500Z",
+    "feed": "home",
+    "title": "US extends $5bn loan to geothermal group with ties to energy secretary",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "425ed0b7-0971-46b2-9a1d-6124b0888eb4": {
+    "firstSeen": "2026-12-16T20:34:35.500Z",
+    "feed": "companies",
+    "title": "Mexico City approves sweeping rent controls",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "d5d6b14c-ba4d-4dc0-bdee-ff09e0190c2f": {
+    "firstSeen": "2026-12-16T20:34:35.500Z",
+    "feed": "companies",
+    "title": "Google agrees to allow schools to turn off AI features in $1bn US settlement",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "b8f7bc77-c2f0-425c-aec0-b6eee2deb73a": {
+    "firstSeen": "2026-12-16T20:34:35.500Z",
+    "feed": "markets",
+    "title": "Thank you for playing the markets",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

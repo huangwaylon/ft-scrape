@@ -1,6 +1,6 @@
 # 2026-12-16
 
-79 articles · [December 2026](../README.md)
+83 articles · [December 2026](../README.md)
 
 - [Asia’s capex supercycle lives on](a03a4ada-a26b-45c3-95d0-6897f04f2c84.md) · *world*
 - [Every UK household to pay £150 levy to fund the BBC](93285e9e-72e3-44ca-87a7-adbd441e958f.md) · *world*
@@ -77,7 +77,11 @@
 - [US charges two former WHSmith executives with fraud](c4ccbdbe-a84f-413b-8675-b0ecddb9ab9a.md) · *companies*
 - [Chinese researcher uses OpenAI’s new model to find cracks in encryption](aa0e90d2-8ab7-462c-8989-cec716f91d23.md) · *companies*
 - [US ‘debanking’ probe alleges political bias but finds no legal violations](b5c2cded-f5ce-4ff4-a9eb-906b76d774f8.md) · *world*
+- [Thank you for playing the markets](b8f7bc77-c2f0-425c-aec0-b6eee2deb73a.md) · *markets*
 - [MPs slam UK regulator over botched car finance compensation scheme](ee5c6850-960d-42cf-b707-841f8193a38d.md) · *world*
 - [Altnet M&A tests the UK’s willingness to move with the times](f37099fc-a8b5-44cc-a0bc-ae97367622f0.md) · *world*
 - [OpenAI’s Skydive hailed as new breakthrough in consumer AI](0f622af3-811c-43b8-98d8-1443c6174a9e.md) · *world*
 - [Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal](37126882-07b0-4905-be2b-3f07de47f34e.md) · *home*
+- [US extends $5bn loan to geothermal group with ties to energy secretary](616c28ce-1be7-4025-b94b-0d6db58806f3.md) · *home*
+- [Google agrees to allow schools to turn off AI features in $1bn US settlement](d5d6b14c-ba4d-4dc0-bdee-ff09e0190c2f.md) · *companies*
+- [Mexico City approves sweeping rent controls](425ed0b7-0971-46b2-9a1d-6124b0888eb4.md) · *companies*
