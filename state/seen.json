@@ -1291,5 +1291,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "54c2c16a-0b7c-4417-b6c5-37e68331463e": {
+    "firstSeen": "2026-12-16T10:34:15.555Z",
+    "feed": "home",
+    "title": "Re-examining Nvidia’s history-smashing Jexit dip",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "bf250e74-7381-4e5f-b029-86b3e13cf5e0": {
+    "firstSeen": "2026-12-16T10:34:15.555Z",
+    "feed": "world",
+    "title": "Indonesia raises interest rates for fifth time this year",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
