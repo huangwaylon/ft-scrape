@@ -1,22 +1,25 @@
 {
   "unhedged": {
-    "lastPage": 0,
-    "done": false,
+    "lastPage": 49,
+    "done": true,
     "since": "2021-12-01"
   },
   "equities": {
-    "lastPage": 0,
-    "done": false,
-    "since": "2021-12-01"
+    "lastPage": 200,
+    "done": true,
+    "since": "2021-12-01",
+    "cappedAt": 201
   },
   "alphaville": {
-    "lastPage": 85,
-    "done": false,
-    "since": "2021-12-01"
+    "lastPage": 200,
+    "done": true,
+    "since": "2021-12-01",
+    "cappedAt": 201
   },
   "markets": {
-    "lastPage": 0,
-    "done": false,
-    "since": "2021-12-01"
+    "lastPage": 200,
+    "done": true,
+    "since": "2021-12-01",
+    "cappedAt": 201
   }
 }
