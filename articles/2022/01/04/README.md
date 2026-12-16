@@ -1,6 +1,6 @@
 # 2022-01-04
 
-154 articles · [January 2022](../README.md)
+155 articles · [January 2022](../README.md)
 
 - [FT Crossword: Number 16,983](b06e8bb2-0c1b-47b5-806d-e5a9a503726e.md) · *ft*
 - [Letter: Shipping is the way to haul goods over long distances](cb4ca341-e061-4da8-91ee-885db2f2802a.md) · *ft*
@@ -135,6 +135,7 @@
 - [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](4644e6cd-ba8e-40ce-90b1-2d006c9203b4.md) · *ft*
 - [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](471becd5-4621-426c-b1a3-e3131f4f0978.md) · *ft*
 - [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](56978731-1897-443f-9711-f46dc7a30824.md) · *ft*
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](5a3ae665-855e-4bb2-96da-b8aa7de0a370.md) · *ft*
 - [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](5d260d46-8ddb-40ad-9d21-38c9f3a64684.md) · *ft*
 - [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](62737bfd-50a7-4ec5-8111-030736cf1e28.md) · *ft*
 - [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](69fa380d-e46f-4e06-ab85-4d9b4052cc0d.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-01-10
 
-143 articles · [January 2022](../README.md)
+149 articles · [January 2022](../README.md)
 
 - [FT Crossword: Number 16,988](1c7e28a4-a058-4afb-a97b-e456d44bfb87.md) · *ft*
 - [Letter: An insolvency watchdog must measure jobs lost too](b6171830-d720-40bc-8fff-e7cb8680d64d.md) · *ft*
@@ -124,6 +124,7 @@
 - [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](37305a27-2f2d-40ab-8aeb-3cdc064b28f1.md) · *ft*
 - [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](37f68756-9828-4242-a6b5-b06620902267.md) · *ft*
 - [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](39f0186d-a91b-4441-b9a2-897c7bcaa3c7.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](4728f21f-f613-4c1d-bc76-3c994b8d65ca.md) · *ft*
 - [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](4a402dd4-fbfe-4fac-925a-67c2482b0b69.md) · *ft*
 - [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](4a9bd09e-6edd-4de6-a2d8-ff762af66475.md) · *ft*
 - [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](5c568800-85fd-4204-9e64-97f0c8ae3447.md) · *ft*
@@ -138,9 +139,14 @@
 - [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](9877d534-a58f-4010-9d75-48719a112c6a.md) · *ft*
 - [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](be98980f-bfc5-4bc2-8f6c-a0ee360075f6.md) · *ft*
 - [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](c195a288-7dee-4942-b574-896bb2a06027.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](c9ce862f-39e8-400d-a8c5-8170d0f451e9.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](cb775293-76cf-4a64-a983-5d98f8f7c2dd.md) · *ft*
 - [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](d3df5cde-1e1b-421b-adb3-489b512d5dec.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](d6c838fc-7108-4a28-a88b-467cf074ddc1.md) · *ft*
 - [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](d9b9eaf6-19ef-4f7c-baa8-70321698472c.md) · *ft*
 - [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](dcf804f6-1bc7-43ac-a1bd-b522003d124c.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](dfd1ca67-f232-4f0d-8839-e87d8a5173cc.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](e53c2efc-35de-4dd5-9da6-9d3b0f5404cb.md) · *ft*
 - [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](ed657a1c-db4c-4854-99b5-290ce223603a.md) · *ft*
 - [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](f1a0d198-6314-4c2a-9d8c-34b6d1e12905.md) · *ft*
 - [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](fff09e76-f50e-43b6-91a2-dddd6bdd893d.md) · *ft*

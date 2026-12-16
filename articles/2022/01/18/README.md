@@ -1,6 +1,6 @@
 # 2022-01-18
 
-160 articles · [January 2022](../README.md)
+172 articles · [January 2022](../README.md)
 
 - [Letter: What Adam Smith said on inflation and the debt trap](27c76498-937f-41b4-a552-338b105235b4.md) · *ft*
 - [FT Crossword: Number 16,995](eb3089cb-cef2-41a5-bfe1-be036135b06b.md) · *ft*
@@ -27,11 +27,13 @@
 - [Moscow’s sanction-proofing efforts weaken western threats](a2eaba73-cec8-4a0f-b991-7de558bb0ee1.md) · *ft*
 - [Intelsat chief set for $4m ‘golden goodbye’ after Chapter 11 recovery](20d94dfb-9daa-4577-be8a-d673569f70a9.md) · *ft*
 - [Tehran boasts of ‘economic resistance’ against US sanctions](71eccbdd-5bf7-4f1c-bd49-fafdf250f389.md) · *ft*
+- [FCA to probe index providers over potential competition law breaches](58946854-72b8-4c0d-9507-b9ec1c350a85.md) · *markets*
 - [The best new writing about climate change](0567c5fd-6464-4137-9401-15f787214bf8.md) · *ft*
 - [The New York PR maven entangled in Leon Black’s legal battle](8a2dc2c2-2f05-49ff-b2a0-2d6d019a9cab.md) · *ft*
 - [Living with endemic Covid will not be painless](90c0d2e5-063e-44d1-9acf-d603aeafd41d.md) · *ft*
 - [Tax-free cash risks poor pension decisions, say MPs](0e30746a-0ca1-4268-83eb-6cdfb22430d9.md) · *ft*
 - [Further reading](82217b7f-3472-4c52-bd8b-5f0f3ef61284.md) · *alphaville* (markets)
+- [Facebook patents reveal how it intends to cash in on metaverse](76d40aac-034e-4e0b-95eb-c5d34146f647.md) · *technology*
 - [Ceramic makers face up to dangers of EU carbon challenge](cef07b12-9319-43af-b97d-93a6ee031afe.md) · *ft*
 - [Omicron drives record cases of child Covid hospitalisation](28be9d3f-0b12-4c33-bda9-fbff375c0b7e.md) · *ft*
 - [Letter: Beware the west’s ‘magical thinking’ on the Iran deal](c095ddc5-3980-4a50-bd79-c7da9bf00b17.md) · *ft*
@@ -61,6 +63,7 @@
 - [Boris Johnson denies he lied to parliament over lockdown party](71030bda-a07d-40f9-8157-65964a423b4d.md) · *ft*
 - [Lloyd’s of London considers exit from landmark City building](86690d99-d218-4865-8be8-c78332b6f919.md) · *ft*
 - [UK regulator fines Mastercard and four others over prepaid cards cartel](d0ec81ea-4518-4554-bb22-e99dad887a76.md) · *ft*
+- [How to beat the shorts: THG edition](69b3c085-92ba-458b-88af-dbc7a1e624bf.md) · *alphaville*
 - [Oil prices hit highest level since 2014 over supply concerns](70f58398-8911-45d3-b1b0-cc16c4ac184d.md) · *markets*
 - [Hong Kong to cull hamsters and quarantine pet store visitors over Covid fears](48bcaeea-4478-4cef-b728-60079e06cbd9.md) · *ft*
 - [Voices Unwrapped festival offers odes to the joy of singing](ff12b7d9-eb52-4280-89a6-0d4b357fe68e.md) · *ft*
@@ -82,11 +85,13 @@
 - [Fed needs a tougher stance on regulation](09450283-c701-4cf7-b889-69837c7ebbdd.md) · *markets* (ft-view)
 - [Microsoft to buy video game maker Activision Blizzard for $75bn](d3726a3a-c4a0-4761-a82c-cda98abc3cb7.md) · *technology*
 - [Chief executives have a climate crisis blind spot](43964ca3-80fc-4df7-b687-20dbc2a1bc37.md) · *markets*
+- [UK security services probed Texas hostage taker](60b601ec-c427-4ca5-9b72-a3d209597dd9.md) · *ft*
 - [Energy trilemma causes a headache for Germany’s new leaders](8e701286-54d1-4358-a370-a058df77abf6.md) · *markets*
 - [US’s Blinken to meet Russia’s Lavrov as Ukraine tensions rise](833d3784-57cf-46a4-ade2-8d4ab2a3bae2.md) · *ft*
 - [Crypto project launches token to provide incentive to data suppliers](b0069c58-bae2-4814-baaf-ab946d4daddb.md) · *markets*
 - [Nazarbayev emerges to deliver TV address to Kazakhstan](2221aacd-bf1d-4265-8175-0fc022bd1890.md) · *ft*
 - [The challenge to GSK from Unilever’s blockbuster consumer bid](d1ee325f-07e2-4e50-a1f5-1f5d917c9573.md) · *ft*
+- [Unilever/GSK: slicing the salami should attract buyers](5b986b12-ae55-43fd-a33e-079a5d9178b0.md) · *lex*
 - [Chamath Palihapitiya Spac deal launches amid Uyghur controversy](2386c577-7cb6-438f-b708-2aa27c2fd253.md) · *ft*
 - [EU plans 3-year extension to UK clearing system access](7bacef7c-60ac-4c0c-94df-a544fb9109d4.md) · *markets*
 - [Tory cladding shift leaves relations with UK developers in tatters](afa71f8b-54c3-4e09-81aa-b8bfa388f097.md) · *ft*
@@ -98,9 +103,11 @@
 - [FCA bans 4 EU-based firms from selling into UK for ignoring requests](347f804e-01f4-437b-9d01-12045a46f003.md) · *markets*
 - [Patriotic Generation Z fuels pandemic-era jewellery boom in China](ee881d38-b497-4c6a-a672-73c30723a510.md) · *ft*
 - [US to overhaul merger rules in crackdown on ‘unlawful’ deals](a8893550-fc6c-4301-879d-209aa9323f5b.md) · *markets*
+- [Silvio Berlusconi makes long-shot bid for presidency of Italy](7657b6b9-ce63-454b-95fa-9ab961afc47a.md) · *ft*
 - [Fourth Pfizer jab ineffective in blocking Omicron, Israeli study shows](58cfd452-a85e-4235-8849-0f4a3c89ffc8.md) · *ft*
 - [Unilever’s pursuit of GSK business could trigger credit downgrade, warns Fitch](8ffacd13-7766-4007-8127-178cf83fac34.md) · *ft*
 - [Business leaders have to play a better political role](4b844f8b-4906-46b4-81e5-059a4d8d4eb6.md) · *martin-wolf*
+- [Russian stocks take biggest tumble since March 2020](7c8c2717-0cd4-4dc4-98d4-2f4be8142804.md) · *markets* (equities)
 - [Goldman/trading: weak quarter should not deter investors](6257d2ba-781e-4b70-b8f0-c4cfeb6bca66.md) · *lex*
 - [KPMG auditor fined and banned for misleading watchdog inspectors](a48c5e7d-0e24-4ffa-a0b8-af49dd24ca1b.md) · *ft*
 - [The future of the BBC needs to be safeguarded](2d02c65f-42d3-4ac6-904e-bf09996941cf.md) · *ft-view*
@@ -133,6 +140,7 @@
 - [Live news from January 19: England to lift Covid restrictions next week, Morgan Stanley’s quarterly profit buoyed by deals boom, Nasdaq Composite closes in correction territory](4a5806e8-10b7-4a46-86f4-ff10a74a9e28.md) · *ft*
 - [Live news from January 19: England to lift Covid restrictions next week, Morgan Stanley’s quarterly profit buoyed by deals boom, Nasdaq Composite closes in correction territory](56d9aab3-ad6e-4d47-b3e5-f6799623775e.md) · *ft*
 - [Live news from January 19: England to lift Covid restrictions next week, Morgan Stanley’s quarterly profit buoyed by deals boom, Nasdaq Composite closes in correction territory](580400e4-f36c-4096-a0a8-b5639547862b.md) · *ft*
+- [Live news from January 19: England to lift Covid restrictions next week, Morgan Stanley’s quarterly profit buoyed by deals boom, Nasdaq Composite closes in correction territory](5f12f0ae-7df4-4a0e-ab24-52bf9b378d6e.md) · *ft*
 - [Live news from January 19: England to lift Covid restrictions next week, Morgan Stanley’s quarterly profit buoyed by deals boom, Nasdaq Composite closes in correction territory](61d1891f-6379-44ff-9070-4aeb743c419d.md) · *ft*
 - [Live news from January 19: England to lift Covid restrictions next week, Morgan Stanley’s quarterly profit buoyed by deals boom, Nasdaq Composite closes in correction territory](6f7508c5-b4af-4ee3-a65b-274cd3ad1bc3.md) · *ft*
 - [Live news from January 19: England to lift Covid restrictions next week, Morgan Stanley’s quarterly profit buoyed by deals boom, Nasdaq Composite closes in correction territory](71dd40f4-31ce-4a72-b723-38762184a059.md) · *ft*
@@ -148,6 +156,8 @@
 - [Live news from January 19: England to lift Covid restrictions next week, Morgan Stanley’s quarterly profit buoyed by deals boom, Nasdaq Composite closes in correction territory](a2c8bbf0-7372-4cee-a6a2-9f1fbb590a19.md) · *ft*
 - [Live news from January 19: England to lift Covid restrictions next week, Morgan Stanley’s quarterly profit buoyed by deals boom, Nasdaq Composite closes in correction territory](a7765229-6840-4509-8045-eb74da7efb60.md) · *ft*
 - [Live news from January 19: England to lift Covid restrictions next week, Morgan Stanley’s quarterly profit buoyed by deals boom, Nasdaq Composite closes in correction territory](ad7b5bf2-770c-488e-8a81-335782aa5138.md) · *ft*
+- [Live news from January 19: England to lift Covid restrictions next week, Morgan Stanley’s quarterly profit buoyed by deals boom, Nasdaq Composite closes in correction territory](b6986cc9-52f5-45f2-86d9-1877a4cdf102.md) · *ft*
+- [Live news from January 19: England to lift Covid restrictions next week, Morgan Stanley’s quarterly profit buoyed by deals boom, Nasdaq Composite closes in correction territory](bc356b9f-1d38-4c08-afc6-dfede5e025db.md) · *ft*
 - [Live news from January 19: England to lift Covid restrictions next week, Morgan Stanley’s quarterly profit buoyed by deals boom, Nasdaq Composite closes in correction territory](bef07228-4b7c-43a4-92c0-d1a57fc0deb2.md) · *ft*
 - [Live news from January 19: England to lift Covid restrictions next week, Morgan Stanley’s quarterly profit buoyed by deals boom, Nasdaq Composite closes in correction territory](c7658717-3706-43f0-a899-609b0d4fd307.md) · *ft*
 - [Live news from January 19: England to lift Covid restrictions next week, Morgan Stanley’s quarterly profit buoyed by deals boom, Nasdaq Composite closes in correction territory](d5c2c654-6019-4596-a7fc-91fadd49e337.md) · *ft*
@@ -156,7 +166,9 @@
 - [Live news from January 19: England to lift Covid restrictions next week, Morgan Stanley’s quarterly profit buoyed by deals boom, Nasdaq Composite closes in correction territory](e033d16a-507b-455a-969a-00a02b38f66e.md) · *ft*
 - [Live news from January 19: England to lift Covid restrictions next week, Morgan Stanley’s quarterly profit buoyed by deals boom, Nasdaq Composite closes in correction territory](e0d6819f-1941-4a02-aaa2-6c3429f49e86.md) · *ft*
 - [Live news from January 19: England to lift Covid restrictions next week, Morgan Stanley’s quarterly profit buoyed by deals boom, Nasdaq Composite closes in correction territory](e75c9c76-6d8e-4a69-b437-eb03ee6a39e1.md) · *ft*
+- [Live news from January 19: England to lift Covid restrictions next week, Morgan Stanley’s quarterly profit buoyed by deals boom, Nasdaq Composite closes in correction territory](e98c989f-310b-4ba5-b7bf-18f1651436b5.md) · *ft*
 - [Live news from January 19: England to lift Covid restrictions next week, Morgan Stanley’s quarterly profit buoyed by deals boom, Nasdaq Composite closes in correction territory](e9e6d4fd-74c1-4881-948e-546849d3e3bd.md) · *ft*
+- [Live news from January 19: England to lift Covid restrictions next week, Morgan Stanley’s quarterly profit buoyed by deals boom, Nasdaq Composite closes in correction territory](ed31fd44-d836-4800-a033-aa1425f285ea.md) · *ft*
 - [Live news from January 19: England to lift Covid restrictions next week, Morgan Stanley’s quarterly profit buoyed by deals boom, Nasdaq Composite closes in correction territory](ef202925-6742-41a9-bdf1-a45396b7f4b5.md) · *ft*
 - [Live news from January 19: England to lift Covid restrictions next week, Morgan Stanley’s quarterly profit buoyed by deals boom, Nasdaq Composite closes in correction territory](f4b77789-7b59-4aa5-b399-900db442ee2b.md) · *ft*
 - [Live news from January 19: England to lift Covid restrictions next week, Morgan Stanley’s quarterly profit buoyed by deals boom, Nasdaq Composite closes in correction territory](f5ad383c-e9a8-400b-8908-03135a8647f4.md) · *ft*

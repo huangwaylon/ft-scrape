@@ -1,9 +1,11 @@
 # 2022-01-17
 
-137 articles · [January 2022](../README.md)
+146 articles · [January 2022](../README.md)
 
+- [Letter: Covid is distorting healthcare in China](1de37280-b33f-4b98-9033-466502bc5989.md) · *ft*
 - [FT Crossword: Number 16,994](69666741-768c-485f-a3d8-8bd0d8088451.md) · *ft*
 - [Letter: It’s hubris to think we can match an alien civilisation](94386f55-2b8f-4275-a446-d5f807364a86.md) · *ft*
+- [Letter: Could Andrew’s Garter knighthood be next to go?](067d27aa-427e-462c-b19b-5d291e893ce0.md) · *ft*
 - [Letter: Experiences of a lifetime need not take that long](59772464-ec39-42ae-93ac-5e1e13a8179a.md) · *ft*
 - [Letter: Moscow’s demands would dismantle Nato’s deterrent](e0a8ec59-b171-454b-8c68-dfea8b2193df.md) · *ft*
 - [Letter: The one thing transitory about the Fed and inflation](f5fe1428-ff05-4882-9d1e-5a553f8305f8.md) · *ft*
@@ -16,6 +18,7 @@
 - [Has Sony become the entertainment group it always wanted to be?](70877521-29f6-406f-ae13-b1fdfc837eed.md) · *technology*
 - [China’s GDP growth slows as Covid restrictions and property woes hit demand](5b0e09fb-1e02-4537-a44b-7b33cd43ba48.md) · *ft*
 - [Letter: Expunge the hard left and Starmer stands a chance](828cbfb0-9ae1-4bb3-ab26-b43b7939d848.md) · *ft*
+- [Letter: Beijing’s nuclear weapons stance deserves a mention](1507c501-0013-4e89-b825-a82fbbfa7582.md) · *ft*
 - [Family businesses in Saudi Arabia go public as stock market booms](085304e3-474b-4ca7-b48b-4e8a70799e9d.md) · *markets*
 - [How a Japanese drinks group is navigating hybrid work](9bad9572-ce7f-40c5-92e2-f6962ed152f0.md) · *ft*
 - [Why blaming your staff publicly is always a cheap shot](3bc9f8ed-69bd-4a1c-8d76-7b2987f32e68.md) · *ft*
@@ -24,6 +27,7 @@
 - [Bunker Hill reborn: SAS veteran taps new energy era to revive old mines](88135247-5306-4195-bce7-2bc755af9128.md) · *markets*
 - [Hundreds of UK construction businesses collapse every month](68be174d-3e3b-441f-b72f-2282adc29e7f.md) · *ft*
 - [City Airport boss banks on revival of business travel to pre-pandemic levels](dcf3837f-af45-47a4-aba4-577476be610f.md) · *ft*
+- [Recycled plastic prices double as drinks makers battle for supplies](122e7584-c837-44bc-9965-9fd37d7c03ca.md) · *ft*
 - [Pursuit of social purpose sends business schools back to their roots](cbaa4038-8628-4003-8197-36fc5a955b21.md) · *ft*
 - [Shades of green in business education rankings](846322e6-a2f5-4207-a2f3-3a1d02e6dfb3.md) · *markets*
 - [Business schools need to get serious about sustainability](dc056f5f-2744-485e-a67f-362418c9375f.md) · *ft*
@@ -50,6 +54,7 @@
 - [Net growth in ETF numbers almost doubles to a record 1,239 last year](85dd6319-4a24-41bb-b7fa-60e67eeb7ef4.md) · *markets* (equities)
 - [Episode 61](66f4c640-7ba4-473c-82d0-6f935a6966ac.md) · *ft*
 - [A revolving door at the ‘Manchester United of hedge funds’](60e40016-291d-4a07-b0b6-d91af2f19511.md) · *markets*
+- [EU members diverge sharply over vaccine mandate approaches](0f3e0fad-4d90-4644-a675-58b4bd30f507.md) · *ft*
 - [Macau casino shares rally after gaming law offers reprieve to US companies](ebf985b5-9a83-4282-be60-43dce9168df2.md) · *ft*
 - [UK accounting regulator extends probe into PwC over Babcock audits](e3cf5d1e-8924-423b-9d03-217fde684bec.md) · *markets*
 - [Insurers plan further shift away from bonds, says study](23d4d095-128a-49bc-ba81-5abf59b02bb3.md) · *markets*
@@ -89,6 +94,7 @@
 - [Horta-Osório’s departure is the revenge of the rank and file](f3ab4ab1-741c-4c3b-ade8-d50938ee1606.md) · *ft*
 - [Germany calls for European-led talks to defuse Ukraine tensions](2b362b1e-9246-44ea-aba7-4d9b1ace8f0b.md) · *ft*
 - [Italian regulator fires warning on crypto investing](6b2443ff-43d0-4c26-8f4b-08937e235e3f.md) · *markets*
+- [KPMG partner said he was unaware of alleged forgery of Carillion audit documents](3094d068-91ec-4c67-bc88-97f2a015e831.md) · *ft*
 - [Xi warns of threats to global recovery](924cd998-aa89-460c-a745-ed8f5b881c1d.md) · *ft*
 - [Atlantia wins €950m bid to acquire Siemens’ traffic lights division](2b43cb3a-cdff-4232-8127-5bc7bd740afb.md) · *ft*
 - [Venezuelan economy returns to growth as price rises slow](03e918f5-e316-483e-871a-bf47da919340.md) · *ft*
@@ -116,7 +122,10 @@
 - [Live news from December 18: Microsoft to buy video game maker Activision Blizzard for $75bn, Bank of Japan raises inflation projection amid ‘evident’ pick-up, Goldman’s quarterly profit drops as trading revenue declines](561aa0f4-140a-42c3-8067-9b17f032d450.md) · *ft*
 - [Live news from December 18: Microsoft to buy video game maker Activision Blizzard for $75bn, Bank of Japan raises inflation projection amid ‘evident’ pick-up, Goldman’s quarterly profit drops as trading revenue declines](574100de-2e7b-4455-8201-35b892f194b5.md) · *ft*
 - [Live news from December 18: Microsoft to buy video game maker Activision Blizzard for $75bn, Bank of Japan raises inflation projection amid ‘evident’ pick-up, Goldman’s quarterly profit drops as trading revenue declines](5cfbbd03-38fc-404f-8314-76abc9289241.md) · *ft*
+- [Live news from December 18: Microsoft to buy video game maker Activision Blizzard for $75bn, Bank of Japan raises inflation projection amid ‘evident’ pick-up, Goldman’s quarterly profit drops as trading revenue declines](6341490c-4516-4f8a-88af-b4bf4be67708.md) · *ft*
 - [Live news from December 18: Microsoft to buy video game maker Activision Blizzard for $75bn, Bank of Japan raises inflation projection amid ‘evident’ pick-up, Goldman’s quarterly profit drops as trading revenue declines](658e6f5f-a8cd-4d9f-bb8a-a8429fe279fc.md) · *ft*
+- [Live news from December 18: Microsoft to buy video game maker Activision Blizzard for $75bn, Bank of Japan raises inflation projection amid ‘evident’ pick-up, Goldman’s quarterly profit drops as trading revenue declines](69fff52c-db9e-4626-a557-5b9eb79429df.md) · *ft*
+- [Live news from December 18: Microsoft to buy video game maker Activision Blizzard for $75bn, Bank of Japan raises inflation projection amid ‘evident’ pick-up, Goldman’s quarterly profit drops as trading revenue declines](70ad903e-b3e5-4eca-b258-f7d6b0eecaa9.md) · *ft*
 - [Live news from December 18: Microsoft to buy video game maker Activision Blizzard for $75bn, Bank of Japan raises inflation projection amid ‘evident’ pick-up, Goldman’s quarterly profit drops as trading revenue declines](76655314-0f6f-41ba-bf45-288beee34b57.md) · *ft*
 - [Live news from December 18: Microsoft to buy video game maker Activision Blizzard for $75bn, Bank of Japan raises inflation projection amid ‘evident’ pick-up, Goldman’s quarterly profit drops as trading revenue declines](78643c37-882a-4afd-98e6-4fa02d76f7b4.md) · *ft*
 - [Live news from December 18: Microsoft to buy video game maker Activision Blizzard for $75bn, Bank of Japan raises inflation projection amid ‘evident’ pick-up, Goldman’s quarterly profit drops as trading revenue declines](7d0364cf-dde6-4c7c-a14a-461f73894b19.md) · *ft*

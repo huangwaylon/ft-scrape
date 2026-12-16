@@ -1,12 +1,67 @@
 # 2022-02-20
 
-8 articles · [February 2022](../README.md)
+63 articles · [February 2022](../README.md)
 
+- [Five chic city stays for £200 or less](37839ee5-e3b6-48bf-adcc-87f6b02c792a.md) · *ft*
+- [Green investing: the risk of a new mis-selling scandal](ae78c05a-0481-4774-8f9b-d3f02e4f2c6f.md) · *markets*
 - [Tanker companies warn of rise in armada of ghost ships](af236fd9-f757-4acd-b3bc-f78b44d40625.md) · *markets*
+- [Chinese naval vessel aims laser at Australian surveillance plane](ab9b6235-762e-494e-a698-0ff510d21cbd.md) · *ft*
+- [Life expectancy: healthy living helps beat the odds](3843827d-759f-42f6-bc6f-72b108d11a54.md) · *lex*
+- [Cape Town to source its own power as state-owned monopoly Eskom falters](69f84a8c-ad42-4b78-b648-7d112139025e.md) · *ft*
+- [How will geopolitical tensions affect markets?](6f198784-c938-4674-af6f-d760b18fcb2d.md) · *markets* (equities)
+- [Baltic states fear encirclement as Russia security threat rises](38b1906f-4302-4a09-b304-dc2ecf5dc771.md) · *ft*
+- [Strongman rulers hold the upper hand in Hungary and Serbia](3f1ebb1d-971c-4fd0-954d-da802d6604a3.md) · *ft*
+- [Brookfield launches bid for Australian utility AGL](48cda373-e508-41ed-92c2-7bbfe56dc8ff.md) · *ft*
 - [Abu Dhabi wealth fund bets on scientific approach using quant experts](2c3065b6-7caf-4394-afe5-956ec5d4fe2c.md) · *markets*
+- [US companies add environmental and social targets to executive bonuses](86102111-3361-43e6-8e86-3dc6dfe7bb6f.md) · *markets*
+- [Joe Biden and Vladimir Putin agree ‘in principle’ to hold summit on Ukraine](22996c27-4882-4297-a845-228857bc382e.md) · *ft*
+- [UK Financial Conduct Authority chief faces backlash over reforms](22557d8a-e841-4387-8fe7-d569bf681547.md) · *markets*
+- [Fishing for Brexit opportunities will end with an unsatisfactory haul](4082fc8e-68fe-4fe4-858e-edcaa6d79e37.md) · *markets* (martin-wolf)
+- [Ethiopia’s Blue Nile mega-dam starts generating electricity](e5f3ab13-1796-471e-8438-a7c14c89fdcf.md) · *ft*
+- [On Ukraine’s eastern frontline, ominous signs that a major onslaught is coming](2a2de3d7-0486-4af4-8e45-0afc18b40213.md) · *ft*
+- [Boris Johnson to ease Covid restrictions in England and roll back testing](14d831c7-bcf4-4c17-b5b0-a11dc522affe.md) · *ft*
+- [Queen Elizabeth tests positive for Covid-19](6f8fd46e-b470-47fa-a29f-40ae3d2fcb5a.md) · *ft*
+- [Beijing Winter Olympics close after fortnight of competition and controversy](5876fe50-f60a-476b-8921-02c8d03cb4b0.md) · *ft*
+- [Pushing boundaries: the rise of German business schools](b0b90040-f7d1-400c-8c8d-4f5fc2515d4b.md) · *ft*
+- [Olympic ideals are on thin ice](c91957fd-81f8-454b-8832-86b980b3bf46.md) · *ft-view*
 - [NatWest cuts exposure to most polluting clients](33d1233b-79f1-49b4-99a4-f71f20112165.md) · *markets*
+- [Rival operators prepare to challenge UK national lottery contract](1df62983-7498-4d4e-974d-ca0b25014200.md) · *ft*
+- [Justin Trudeau ends Canada’s trucker siege but leaves bitter divisions](82080221-f61e-4c48-b502-691989a1fbb2.md) · *ft*
+- [How Putin took Europe to the brink of war](73df6814-49fa-4645-97cf-a6732933bc38.md) · *ft*
 - [Crypto’s rise requires a global response](e5084635-9fdc-40d9-8d9e-d886c336d4a5.md) · *markets* (ft-view)
+- [Inflationary pressures and loosening of Covid restrictions](423f6864-f0f3-4c21-a18d-a611a6416b41.md) · *ft*
+- [West considers support for Ukrainian resistance if Russia invades](51fb7e97-db8d-4d77-a10a-23b807c5a7a1.md) · *ft*
+- [Carl Icahn launches board fight at McDonald’s over treatment of pigs](a4a6bca4-d60e-425a-919e-61015eb3300d.md) · *ft*
+- [FirstFT: Biden and Putin agree ‘in principle’ to Ukraine summit](d4bb2c7f-bd99-4ae9-8efb-08715487dc52.md) · *ft*
+- [Richard Nixon in China: 50 years on](5546e1d9-f222-4136-bd8a-2b6932f0028d.md) · *ft*
+- [Correction: MSCI’s indexes](eed04a56-a5d1-4fe1-b8b4-37978231763e.md) · *ft*
+- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](1082fb32-4001-4a65-abb9-b684f59c6483.md) · *ft*
+- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](12e49ebc-4b92-43e1-b014-c12fdf854d65.md) · *ft*
+- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](1b1ce887-9999-4d31-979b-01f581a08faa.md) · *ft*
+- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](1b4212b9-ffb0-43cd-98ce-0205528d1010.md) · *ft*
+- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](1b6c17ea-6f27-4118-a347-83129d41ee84.md) · *ft*
+- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](1caf3d0c-07f6-4334-9441-44462c624fcc.md) · *ft*
+- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](1f4cb146-66bd-4b61-948a-5dcb10649aa6.md) · *ft*
+- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](1fc4dfd3-9272-499a-963e-10021d227b20.md) · *ft*
+- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](2c43b353-c050-4f07-8684-8a7c5be234ba.md) · *ft*
+- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](2d62dc26-0a28-4953-acf2-c8a410ab5f37.md) · *ft*
+- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](393a6a7d-5caf-465b-b61e-6ee4ee1ced28.md) · *ft*
+- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](412c6eaa-8f76-49ab-a4be-8aef4ae54fa0.md) · *ft*
+- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](42f6b07c-cb0d-4486-b511-953132e706f3.md) · *ft*
+- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](4b9840fd-b2c3-4177-affe-daf29d516c95.md) · *ft*
+- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](5e2f5346-b88d-456b-9fd0-b1d635ae1491.md) · *ft*
 - [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](5e533ca3-b307-490e-b44b-7f499feaa8fb.md) · *ft*
+- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](65cb902d-55c7-4494-a1e6-e03ffa502c5b.md) · *ft*
+- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](6be484da-a2b8-478b-aaef-0c1b19779df7.md) · *ft*
+- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](71ea8fe5-0a72-492c-ad59-3af66996d5b9.md) · *ft*
 - [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](94e54c85-f583-4358-9731-8235d4ae469b.md) · *ft*
+- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](9d662e0a-6c88-4338-8464-303f930b35a3.md) · *ft*
+- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](9d723e72-bb0c-4d46-ba4a-23f12e3052fc.md) · *ft*
+- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](b3fb1a29-2938-4ea8-ba9f-f8a51f580dd5.md) · *ft*
 - [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](c885efa0-6f61-4e34-8d80-214e5a83d310.md) · *ft*
+- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](cee4d628-1f32-469e-b8bd-e7031e00b843.md) · *ft*
+- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](d54599ca-7d32-44d4-92ef-8aa21ff439bc.md) · *ft*
+- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](d6a01a40-2571-42b6-a903-ae40d2104946.md) · *ft*
 - [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](d86bfbc5-3dce-4aa0-b1b3-f12db23d9c43.md) · *ft*
+- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](efbc74c0-2f76-4094-a7b1-f53f00684ed5.md) · *ft*
+- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](fbdc7f36-730c-418d-9b4e-062127cc4302.md) · *ft*

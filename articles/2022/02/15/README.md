@@ -1,42 +1,131 @@
 # 2022-02-15
 
-38 articles · [February 2022](../README.md)
+127 articles · [February 2022](../README.md)
 
+- [Letter: All consumer goods must have ‘end of life’ policies](5fd97730-23bc-4a0c-9d8d-6e2822cecc7e.md) · *gillian-tett*
+- [Letter: Algo-driven oil prices are a Hollywood movie plot](3971afff-55b1-4897-bcc0-9ea0e2a6729e.md) · *gillian-tett*
+- [FT Crossword: Number 17,019](45ce4f11-d2d1-446d-9175-dca9a1d3345a.md) · *ft*
+- [Letter: Friedman’s shareholder claims look right after all](4a2a603c-965b-40de-870a-b5ba5518b10a.md) · *ft*
+- [Britishvolt wins further Glencore backing in latest funding round](c7d2f755-9bb7-48ec-90d3-fbce34bbf381.md) · *markets*
+- [Australia’s ‘buy now, pay later’ boom faces crunch](0609217a-dc29-4496-af7f-5c68425e4caa.md) · *markets* (technology)
 - [Letter: Spurning the computerised checkout can help save retail jobs](5b9e17d1-886b-447f-8746-9ddef43fa3e6.md) · *ft*
+- [Beijing Winter Olympics speed skating spat stokes anti-China hostility in South Korea](08474d92-cd25-4b68-a384-8e3cc8467b3a.md) · *ft*
+- [Drinking culture at 10 Downing Street comes under scrutiny](b01cc4ab-bba2-46e2-b0a0-dff1ccc82f99.md) · *ft*
+- [BHP declares record $7.6bn half-year dividend](5cf59e4c-c79d-4cba-9ed4-cd549b3c5e1f.md) · *markets*
+- [Video games: hunt for the mobile mega-deal](121c1170-feb3-4a7f-8871-2bd0f7a4d0d4.md) · *lex* (technology)
+- [Letter: Finns prove a small state can live with big neighbour](41580f91-5958-4b9f-952b-cd66406aa20e.md) · *ft*
 - [Letter: Cut red tape for utilities, grid and charger operators](e1ec2e94-576b-417f-8ba1-f5bdd3b38ef1.md) · *ft*
+- [Population changes provide UK with unexpected boost to public finances](70020670-9f45-451b-8612-0a785ac16a5e.md) · *ft*
 - [Electoral calculations impede Nigeria’s economic reforms](b5dabe25-8a62-4bfa-8fc0-2dd51579d485.md) · *ft*
 - [Development needs delay Nigeria’s energy transition](5baa9cf8-1844-4961-933b-435432b3f9df.md) · *markets*
+- [Lagos turns to edtech partner to raise school standards](e294aa8e-710c-4524-9cc3-0060703f2252.md) · *ft*
+- [Nigeria: Africa’s paradoxical powerhouse](2b4233d7-2c7d-4e42-a243-ae5e9d6ef147.md) · *ft*
 - [Foreign investors steer clear of Nigerian equities](e3e5ddee-e3c8-4dac-a3c8-ae020ab52980.md) · *markets* (equities)
+- [Dysfunctional politics blights Nigeria’s prospects](813817e2-b799-49d0-b64b-650d1ad48655.md) · *ft*
+- [Stay-at-home Nigerians fuel hospitality boom](2a4a4552-b940-4bde-96e0-21fa3ef67646.md) · *ft*
 - [From crude oil to palm oil: Nigeria strives to diversify](d7dc168d-c9ff-42a8-88e6-319e40a179cf.md) · *markets*
+- [Nigeria’s micro pensions struggle to make it big](0904c309-92a3-4904-9399-289480b4e8b4.md) · *ft*
 - [The FT guide to hands-on hobbies to boost your mental health](1f6a39d8-4ced-4e2e-84d7-e590ac1b5c41.md) · *ft*
+- [Emerging markets: high risk, no reward?](52178c62-9693-4f04-82ff-8b7d671c571a.md) · *ft*
+- [Pay at private equity firms ‘dwarfs’ sums on offer to investment bankers](df74c731-4d50-4420-8380-c83205c4c055.md) · *markets*
+- [Scrap mounting energy standing charges](05fc1440-5538-4072-ac46-4b87ecc3a5f3.md) · *ft*
 - [Further reading](3b1ed319-5ace-4cc6-a2ec-71d600620847.md) · *alphaville* (markets)
+- [Poland extends ‘olive branch’ on rule of law amid Russian security threat](8447f51f-df45-4490-a2e8-de0f6894c847.md) · *ft*
+- [Poll setback hits electoral strategy of Spain’s centre-right](70b30541-c7c4-4309-b6e5-218df0f75afe.md) · *ft*
+- [EU takes on SpaceX and Amazon with its own satellite internet system](329d7c77-b4fe-4753-910b-60a4a29eb436.md) · *technology*
+- [Bernard Looney: BP’s bruised but buoyant ‘worrier’ chief](27c2c8c4-89be-4744-ac6c-bf4bb9d349bc.md) · *markets*
+- [Bosnian Serb leader defiant as political ambitions rattle west](4689479f-7b8d-43b0-9252-e9ed9e12cf58.md) · *ft*
+- [Crédit Agricole under fire over financing of companies with coal projects](3c57de75-cd28-4254-b762-0f3602d39b8b.md) · *ft*
+- [BBC Symphony Orchestra celebrates broadcaster’s centenary with lustrous Mussorgsky](3a3ed4ed-d40d-4ae7-b2fc-c85e1c1e80ad.md) · *ft*
+- [When you count users instead of dollars, the NFT world is tiny](e5298295-8e79-411c-a054-a58f639ea8fa.md) · *markets* (technology)
+- [Metaverse to MAGAverse: Peter Thiel’s political odyssey](4f7e6294-c82a-44ba-b7d9-09e23ef8e31e.md) · *ft*
+- [US shares fresh claims of Moscow coup plot for Ukraine](57792de1-664f-4d8e-a706-c8cea30015f0.md) · *ft*
+- [Emerging markets: high risk, no reward?](83bc3368-768a-4e21-9201-47f5bcecc813.md) · *ft*
+- [Keeping asylum seekers in limbo is bad for everyone](1412f4ba-21bc-4577-bdc4-4b5e0097fc1e.md) · *ft*
 - [Emerging markets: all risk and few rewards?](9cc2826b-dcd2-49c5-a408-7de043d24a79.md) · *markets*
+- [The Stasi Poetry Circle — a cold war of words](73ddc7d4-f915-46e1-97bf-7e16cbeb6d3f.md) · *ft*
+- [EU seeks to mend ties with African Union countries](ddc47d49-62ac-4bef-8325-82304be43a02.md) · *ft*
+- [UK price rises outpace wage growth despite labour shortages](ae3dbaba-11a4-41b5-a408-9fac0c0457dc.md) · *ft*
+- [Glencore sets aside $1.5bn to settle UK, US and Brazil probes](c9fe302a-46b0-4075-acc1-d3c09c0df73a.md) · *markets*
 - [Vladimir Putin ready for talks on security but keeps pressure on west](1d8ee52b-f596-44d3-a87b-924c9c70f38f.md) · *ft*
+- [Democratic donors cross party lines to support anti-Trump Republicans](27cf21ac-dabc-45a5-813f-0223572b908f.md) · *ft*
+- [US producer prices accelerate in another sign of inflation dangers](5e56f660-7ae8-4c42-9d6b-c9a33da025f5.md) · *ft*
 - [Oil’s climb towards $100 a barrel tempts US shale companies to shed restraint](8b9a2497-b22e-4d0b-a2c1-e9f6236917aa.md) · *markets*
 - [The rise and fall of the New Wave of British Heavy Metal](ce3e22f1-f97a-4e43-9295-148acc753298.md) · *ft*
 - [Mouth to Mouth by Antoine Wilson — breathing new life into the literary thriller](c9c19735-d6e2-4b2e-9aca-c667fcb41038.md) · *ft*
+- [A Sunday in Miami with events impresario Lee Brian Schrager](1565b0b0-c10b-46e5-8a1a-1668e2f4adb8.md) · *ft*
+- [Aviva Investors chief warns over rush into ‘overpriced’ green stocks](21b134a7-67c0-44b3-ae37-3f3dd77b3d3c.md) · *markets*
+- [Blackstone doubles down on warehouse bet with €21bn deal](44e1d104-f3cf-4439-9839-386619c7b824.md) · *markets*
+- [Electric car maker Polestar to open Midlands research base in boost for UK](64d965ec-85ec-4f23-90e0-d30c16a8680c.md) · *ft*
+- [Pokémon Legends: Arceus — a video game that offers a fresh take on a stale franchise](240e8a8d-aca2-4983-bc42-19616ceca723.md) · *ft*
+- [America can hardly quench its thirst for fossil fuels](6742e63c-e13e-4362-9495-38873cd7589c.md) · *markets*
 - [Mali coup forces France to reorganise anti-terror operations in west Africa](4063abe7-aba5-46e7-b4d4-8984c5926d2a.md) · *ft*
+- [UK acted unlawfully in appointing Dido Harding to key Covid role, judges rule](f13c3d34-ae79-4615-a748-a08ef00bcaba.md) · *ft*
+- [Luxshare/Foxconn: Chinese AirPods maker is sound proposition for Apple](d9402fc5-37b5-40cb-8710-14401b49ef89.md) · *lex* (technology)
+- [SnapAV: Deliver-EU’d](4baac9a9-ebf1-440a-81d4-ec2cfbd2d2d7.md) · *alphaville*
+- [Rising energy costs push eurozone trade deficit to 13-year high](42df8d51-d880-4c44-a9a2-71efab1ae807.md) · *ft*
+- [BA offers one-off bonus to pilots and crew to rebuild relations with staff](7df6d516-bfb4-4f7c-b4d3-8acfcce29aeb.md) · *ft*
 - [The FAWUKing answers](2cf19857-ede4-4357-af50-6b81591ea042.md) · *alphaville* (markets)
+- [A Splendid Intelligence by Cathy Curtis — fearless critic Elizabeth Hardwick’s turbulent life](05d00f12-f634-4d56-8617-e983291e5e32.md) · *ft*
+- [The Covid aftermath requires sovereign debt restructuring](ee97ec19-5b37-4c89-83eb-e69ec17cdf89.md) · *markets* (ft-view)
+- [The techlash is the first step to restoring a fair US economy](50e87334-597c-4ef5-adc9-2ea4ee823161.md) · *technology*
+- [Green savings bond interest rates doubled following demand fears](d64e1f7b-c635-47da-8e28-4b6004f7260b.md) · *markets*
+- [Kanye West series Jeen-yuhs is an intimate tale of the controversy-courting rapper](f21c8b1d-3f3f-4f92-be67-4af448b6270e.md) · *ft*
+- [The privilege of passing on the family home](6447ea64-8ef8-4567-a219-41784c355011.md) · *ft*
+- [Airbus poised for high-stakes legal clash with Qatar Airways](430565b5-e277-4a93-b7d9-f6e3ddff2add.md) · *ft*
+- [US considers suspending gas tax to combat rising inflation](2d15874e-c057-4b01-a674-6007ff8e3a5b.md) · *markets*
+- [Randstad/wage inflation: the great reshuffle boosts recruiters’ fees](0fae9c27-94e5-481d-91a1-21ad2c96d7a7.md) · *lex*
 - [Can the Minsk accords help de-escalate Russia-Ukraine tensions?](d852a1cf-2b4e-4189-99d6-6032a65b1302.md) · *ft*
 - [Corbin & King fends off High Court challenge over debt repayment](6491969f-ef5e-496b-9b0b-0b30e861ca60.md) · *ft*
+- [Ukraine/Raiffeisen: proxy stock for a proxy conflict bears quiet sanction](7b0d6454-97dc-4acf-9bb5-2d9a564a4d84.md) · *lex*
+- [San Francisco Symphony looks west with an Asian mini-festival](f3df3bab-c765-4c59-a4fb-7cf9c12dddf9.md) · *ft*
+- [Airbus faces UK strikes over pay just as group hopes to raise production](5b456fcb-514a-41c2-bac4-15b146694429.md) · *ft*
+- [Investors take shelter in cash as central bank fears shake markets](16afece6-2ce9-4900-9124-09ea4e4d3b47.md) · *markets* (equities)
 - [Britain’s young face a poorer future](9a4c672f-a7c2-49ad-9743-519cf7e688b6.md) · *ft-view*
+- [UK Home Office demands Big Tech block ‘legal but harmful’ posts](2422acc5-e618-4d6f-a978-47751e1e869f.md) · *technology*
+- [The Conservatives’ line on Russia is hardening](fbe726f7-50ab-44f0-9bf0-d3b172756ae1.md) · *ft*
 - [Russian activist Alexei Navalny goes on trial at prison colony jail](b56e97a6-d193-4cbf-8c14-947cb8da6c33.md) · *ft*
 - [US banks: block trades occupy vexed nexus between hedgies and vendors](f3511891-3b72-4346-b6ea-3540844e6cb7.md) · *markets* (lex)
+- [Rethink plans to scrap free UK Covid tests, say scientists and health officials](af57bda3-fbbd-42f5-826e-c54048db16f4.md) · *ft*
+- [Honduras arrests former president after US extradition request](692c3f1e-ad1d-4a91-8aa5-2b56a82ac446.md) · *ft*
 - [Price of securing standby winter generation hits record high in UK auction](1a223fe5-379d-471a-8749-2e15c3d39e39.md) · *ft*
+- [Moscow talk of de-escalation on Ukraine border met with scepticism](83894279-146d-40b5-a481-57b9315cf624.md) · *ft*
 - [Boris Johnson’s allies claim he can avoid fine over ‘partygate’ scandal](b685482a-82f3-4602-bd02-41bb561161d7.md) · *ft*
 - [ECB ‘cannot ignore’ house price surge in inflation assessment, says executive](d874327c-ce79-4772-b63f-b8f56e30be8d.md) · *ft*
 - [Joe Biden says there is still ‘room for diplomacy’ to solve Ukraine crisis](4f2dd5d6-8f9a-4b7d-97c1-8cf399e3c5e3.md) · *ft*
+- [FirstFT: Top finance watchdog warns west over Russia sanctions](439dc0ad-abf8-42c1-a1fc-de4bc7ac93cc.md) · *martin-wolf*
 - [Inflation may push more families to become Airbnb hosts, chief says](bbabdc53-05f4-4162-bf55-57ae86a70ecd.md) · *technology*
+- [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](0a8acfe7-ea83-463a-84e9-37bd06e52149.md) · *ft*
 - [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](0d61b8ae-25a9-4f12-9f5a-1fa809c2768d.md) · *ft*
 - [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](13e6aff9-ebba-49c9-b1c3-9a1cc503cb12.md) · *ft*
+- [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](2582c00e-cb32-4b3a-b2ef-98bb59df32fd.md) · *ft*
 - [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](2871838d-cb76-40f1-9acb-7174a2f506b6.md) · *ft*
+- [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](30199dc2-1f6b-4eef-96d2-c78e5c796649.md) · *ft*
+- [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](3ed18725-9a4a-4bbb-80d2-804978d06a79.md) · *ft*
+- [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](40e1185c-97ea-462d-b8be-0d291d8b109e.md) · *ft*
+- [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](4440ca4f-a7de-4e77-8da2-152a9a57bc71.md) · *ft*
+- [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](53f05d20-807c-4e78-97c5-2ac7edf98a86.md) · *ft*
 - [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](61f5cd85-2786-457f-b610-54457c8af0c8.md) · *ft*
+- [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](664cede2-05c8-415a-8643-0ec6b4f2aa80.md) · *ft*
+- [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](6ab4ca15-9f33-4fba-aeba-b4a28a340d5c.md) · *ft*
+- [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](84d79506-d4e5-491a-a3bf-3110c9c4d890.md) · *ft*
+- [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](8fcd7440-f301-4eca-a27c-8c9e22895598.md) · *ft*
 - [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](96ba1e21-72d9-4a6f-b2d9-4e63ce14806c.md) · *ft*
 - [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](97f77da0-9651-4935-9448-bc4aed059a58.md) · *ft*
+- [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](9e34faa1-2455-4e21-a3bf-e88909c47ba5.md) · *ft*
 - [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](a99713d9-84da-45bf-b0e2-86b81ba9b3b0.md) · *ft*
 - [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](b2cf1a09-5125-46d7-a9d0-22a0a0282fe0.md) · *ft*
 - [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](b3caceb9-a98e-47ed-9272-562940e4d0a6.md) · *ft*
 - [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](b72cee64-108f-42b5-993b-42469090e0ed.md) · *ft*
+- [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](bebfdec7-502a-4264-a457-3290b8c90cfe.md) · *ft*
+- [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](ce224872-4c3f-47fb-aabe-72b3c403424b.md) · *ft*
+- [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](e0252c9e-0748-4803-a5a5-91cea3b6cb29.md) · *ft*
+- [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](e223e88f-0e0c-4a51-810c-6d710e2336ce.md) · *ft*
+- [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](e49fe3ad-09de-41fb-ab87-52a7cf9eaf85.md) · *ft*
+- [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](ea7b58cc-05d0-491a-99a4-89e1f7bed261.md) · *ft*
+- [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](f2d37128-d3cc-4bdb-b62e-adf0b4c3fb6c.md) · *ft*
 - [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](f3f5caf1-83c8-410b-b4d6-ba079394e5f3.md) · *ft*
 - [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](f7ec611f-98f8-4235-9cdd-c99cb3e20f00.md) · *ft*
+- [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](fe05b459-de96-411a-a598-85d1df44e847.md) · *ft*
+- [Live news from February 16: Nato chief rejects Russian claims of troop withdrawal from Ukraine border, Fed prepared to tighten policy more aggressively if inflation persists, US retail sales rise by most in 10 months as consumers splurge on cars](fe5ecf75-db39-4fc2-9bbf-ec98ac356674.md) · *ft*
 - [China video site Bilibili to add 1,000 censors after worker dies](c23ae405-aca2-4c17-b53d-deaf7c2a595b.md) · *technology*

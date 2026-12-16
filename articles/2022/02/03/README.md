@@ -1,54 +1,79 @@
 # 2022-02-03
 
-105 articles · [February 2022](../README.md)
+149 articles · [February 2022](../README.md)
 
+- [Letter: The seductive allure of celebrity endorsement](90f3ef93-bfa2-43bf-9f32-b1ddce2474e6.md) · *ft*
 - [FT Crossword: Number 17,009](e4dd81bc-1fdf-43c2-b03c-ba9e218a24cc.md) · *ft*
+- [Letter: Too many Britons take the BBC for granted](615badb6-e31a-4cd0-bc88-73c16299451e.md) · *martin-wolf*
 - [Letter: West may provide Putin with the enemy he needs](6b764201-256c-429f-acd0-656ecc451e8a.md) · *ft*
 - [Letter: Universal basic income can help victims of automation](d9d7478e-9aee-4cbf-9568-cdf1587577d3.md) · *ft*
 - [Letter: Here’s one application for space-based solar power](01ec98f1-c90a-4988-aa9b-375b61f52ac8.md) · *ft*
 - [Taiwan to use tech knowhow to build ties with other democracies](564fec61-7b7f-4ce7-b7da-cdfe2b16f12b.md) · *ft*
+- [Letter: Hong Kong should be free of China’s zero-Covid straitjacket](a86ae24e-856e-495c-b269-a47a6b94ac6e.md) · *ft*
+- [UK lacks clear plan to decarbonise heating and insulate homes, MPs warn](759591ed-611e-442f-beb7-c72148e2d341.md) · *ft*
+- [Glencore plans UK recycling plant for lithium-ion batteries](18c42872-aad9-4a95-a5c4-9e8f93077240.md) · *markets* (technology)
 - [Kim Jong Un ‘withered away’ on behalf of North Koreans, says state TV](63bbd157-0691-4208-8c6f-3d06e0567756.md) · *ft*
 - [Amid calls for Johnson to resign, Tories announce levelling up plans for north](ed0b5fa9-9faf-4aaf-97b3-130fbbabc27c.md) · *ft*
 - [Meta: reality bites social media group’s metaverse vision](563cd3d1-cc6e-4990-b4e9-629559cf42e3.md) · *lex* (technology)
 - [Letter: Correcting a detail about Sinn Féin’s provenance](185b2f98-e9d7-4082-a690-baacf5026618.md) · *ft*
 - [UK’s ability to enforce sanctions brought into question](da0bdc19-abc4-44c4-8103-9d753b15d997.md) · *ft*
+- [British Airways has a nostalgia problem](c9240a70-0535-4961-85bc-c4a476e21efc.md) · *ft*
 - [Second-hand clothing apps give young shoppers new style twist](2a318727-8047-4dca-972e-dba9cfb4229e.md) · *ft*
 - [Recyclers tackle pandemic face masks and wrappings](5eba6fae-e394-4362-8a1e-69d3f5d66b93.md) · *ft*
 - [Olympic legacy of Japan’s experiment in urban mining](18b4c521-6c23-4384-8b4a-6caa22fd58ac.md) · *markets*
 - [We can learn from history about reusing and recycling our discarded things](2b9fa5f4-31d0-4c1a-b3cd-02e208ec9802.md) · *ft*
+- [Can kelp help? Investors eye sustainable harvest from seaweed](52e6ed83-f2ef-4391-9918-9734649bd4e4.md) · *ft*
 - [Cement makers focus on waste collection in quest to cut carbon](ea4d733f-7c3c-4058-b8f2-ff806ec32f44.md) · *ft*
 - [Why modular housing is stubbornly small-scale](4edb4bcf-77cd-412b-8f94-047c393f33c6.md) · *ft*
 - [Leftovers are key ingredient in food and drinks plans to ‘upcycle’](5d4fbb94-ec9d-4d3f-a3e4-e3b0a5652c13.md) · *ft*
+- [‘Right to repair’ campaign forces rethink by Big Tech](aabe2aee-cd2b-42e4-9a0b-51f838da89db.md) · *markets* (gillian-tett, technology)
 - [Why you should mix your precious metals](2546845a-8517-4e73-8113-f82e3402b2d9.md) · *ft*
 - [Is the Orban era coming to an end?](7dce9f57-3bb3-4109-9a4d-1d064328f590.md) · *ft*
 - [Ukraine stand-off stokes friction between Biden and Zelensky](4ac031ca-5329-43c2-b7f1-07c9f84d80ef.md) · *ft*
 - [Further reading](78d46a1b-c7bd-4541-ac3c-1f8246654c57.md) · *alphaville* (markets)
+- [Lithuania calls for more German troops to face Russia ‘threat’](f5a17609-2cc4-48ab-b70d-92f0e12b54c1.md) · *ft*
 - [Financiers and flaming hula hoops: DD goes to Miami](ecb71893-8a3a-4e89-8074-391eb6a51f74.md) · *ft*
 - [Erdogan seals pact with Ukraine over trade and drones](e2b7df41-6dc6-4ed5-88e5-ab0819967138.md) · *ft*
 - [Hedge funds bet on beaten-down Russia and Ukraine assets](0c3a7121-028c-4b57-8adb-32ec4d81ca79.md) · *markets* (equities)
+- [European industrial giants join nuclear fusion race](b13261a6-a44b-462a-8303-9aed1ac649a0.md) · *technology*
 - [Mortgage lenders cut 10-year fixed rates ahead of Bank rate decision](571d1608-efc6-4c3b-a5ae-342de1564663.md) · *ft*
 - [European bond data costs soar 50% over five years, study shows](f31411ad-deb8-4b6c-b6d9-2426df91adce.md) · *markets*
+- [Fed faces choices as challenging as any since the 1970s](af0a9f5d-1707-4121-97d0-3d9d89b273b4.md) · *markets*
 - [How Miami became the most important city in America](77ee0d8d-bf74-4cc3-bde0-a064ce074726.md) · *technology*
 - [BA.2: how dangerous is the fast-spreading new Omicron sub-variant?](efa3ceaf-b777-4a06-b4ef-bf1330f105d6.md) · *ft*
+- [Beijing Winter Olympics: the new front line in the US-China cold war](debaebfe-672d-4b49-a3fc-a0e85e9718f6.md) · *ft*
 - [Is the Orban era coming to an end?](c6f59c40-890f-4934-9266-6a4cd7e209fc.md) · *ft*
+- [Caryl Churchill’s A Number returns to the London stage, asking huge questions](0bed3247-6c9b-41c3-845a-03810c3975d1.md) · *ft*
+- [New Zealand to reopen borders as support for Jacinda Ardern wanes](83084cfd-61f0-4d12-8292-1ad4d06fa211.md) · *ft*
 - [One Party After Another — the life and ruthless times of Nigel Farage](f2d1fd3e-f1be-4d3b-b552-b44652a03688.md) · *ft*
 - [ECB meeting to shed light on response to record inflation](eaed0c40-98ef-4b80-a2a4-522e9b7d40a3.md) · *ft*
 - [Quantitative tightening, redux](712a3d20-96c0-42ce-a5ee-0bf4d09fb138.md) · *unhedged* (markets)
 - [BT in talks with Discovery over sports joint venture](0b9bde41-ecdd-4260-9eed-f6d5f2578aee.md) · *ft*
 - [Shell sweetens shareholder returns as oil and gas prices boost earnings](ca4fba8b-5ba4-4bde-9957-a3e17d937fb7.md) · *markets* (equities)
+- [Infineon raises forecast as chip shortage enters second year](a20a7df5-0723-49a6-b506-0825e287ca47.md) · *technology*
 - [US stocks record worst day in almost a year as Meta plummets](affc87a3-3bc2-48c3-b9a7-0c7b5301ec49.md) · *markets* (equities)
 - [Shell lifts dividend and buyback as profits soar](670b71f2-e38d-4327-b0ff-ef3e265fb3e6.md) · *ft*
 - [Nokia to reinstate dividend after turnround](70cad69a-6f07-45b6-ad32-18e36c6ea2b8.md) · *ft*
+- [Texas power grid on storm watch a year after catastrophic blackouts](d1d0e71a-ca0e-464f-bd8f-cd33cc01d2f8.md) · *markets*
 - [Asset managers dismiss Biden’s methane clampdown as too lenient](724a0f76-72bc-4e42-a722-683cb28984a9.md) · *markets*
 - [Tech entrepreneur sweetens takeover bid for M&C Saatchi](f9acd542-8a9b-4106-9938-47ff9b9ee66c.md) · *ft*
+- [The UK makes a start — but only a start — at levelling up](a4008e54-9cf7-454e-b3f5-d556051ec894.md) · *ft*
 - [A manifesto for the vegan life](135b35e7-a18d-4260-ad6c-bc6fe35aa471.md) · *ft*
+- [A dangerous green tide of seaweed plagues French beaches](aae51332-3496-423e-bd8f-208418d53583.md) · *ft*
 - [After the Tories ditch Boris Johnson, they need to reset their values](3bde5fbf-720e-4dbc-8d42-19ce0d075c22.md) · *ft*
 - [‘Do I have to go back into heels?’](7063357b-f8c6-4e50-9741-14e0ec3f2b14.md) · *ft*
 - [The Seafood Bar, Soho, London: ‘The fruits de mer comes with a full tool kit’ — restaurant review](bbe78978-5bdc-4635-9d64-3f991fec407c.md) · *ft*
 - [Rishi Sunak unveils £9bn package to offset 54% jump in British energy bills](bf3e875b-649d-4834-8076-8be75347032c.md) · *ft*
 - [America is in Europe to stay — thanks to Putin](d67a8e43-8edb-4f1d-8cd8-168539e07598.md) · *ft*
 - [Missile attack on UAE shows Iran is unwilling to compromise](ef587b34-186e-414f-878d-a4d156ed0f08.md) · *ft*
+- [Carlyle plans M&A for growth after record earnings](c25e297d-c19b-4bcd-8389-5bcb666a5cc5.md) · *markets*
+- [Bored Ape start-up in investment talks with Andreessen Horowitz](acc635d6-bb05-4af6-b4da-b8462c06466d.md) · *markets* (technology)
+- [Big Oil bets big on Permian growth](a523cae7-88e6-4a28-9c16-976224bc4bbc.md) · *markets*
 - [Bank of England raises interest rate to 0.5% in effort to tame inflation](7d2ed552-15c8-4f68-a83d-e48d318bc880.md) · *ft*
+- [UK approves Novavax vaccine](8ada42ec-4a9a-48f5-8f72-d461fda25f54.md) · *ft*
+- [Theaster Gates is an inspired choice for this year’s Serpentine Pavilion](580132de-b6c6-4db2-a0c2-072fe4c042a1.md) · *ft*
+- [Northern Ireland first minister resigns over Brexit trade rules](83f1c57f-e914-4ba2-8d7f-5190a4b930a8.md) · *ft*
+- [Nintendo/games industry: Mario needs more pipes](b7f860ae-988f-45f4-bf50-73a67a7a921c.md) · *lex* (technology)
 - [Christine Lagarde fuels investor bets on ECB interest rate rises with hawkish shift](e47d4c52-1a5f-4ec4-b130-748bb3767e4b.md) · *markets*
 - [Covid entrepreneurs can lead a new wave of creative destruction](f4ea0d27-7e73-40a5-a985-a9a3306ceff1.md) · *ft*
 - [The lessons in Joe Rogan’s Spotify scandal](fb9253d1-2eaa-4bd2-af53-9defb9fa2cc5.md) · *ft-view* (technology)
@@ -57,44 +82,61 @@
 - [Can Macron be trusted when it comes to Russia?](c23575d4-f491-4691-84d7-6fd0e93e1ebe.md) · *ft*
 - [The true and fair economic outlook is pretty grim](6866cc83-358e-48ba-848d-b9bee7bc156e.md) · *ft*
 - [Disbelief, horror, hysteria — Jackass is back](ddb26930-a5ab-4163-8906-cfcf20db98a6.md) · *ft*
+- [Jessica Chastain turns televangelist in campy biopic The Eyes of Tammy Faye](c69c2e63-9541-4c24-9720-240726613974.md) · *ft*
 - [Jockey — veteran’s story plays like a boxing movie in racing silks](67eaa54c-e3c0-4cc2-89f5-3db58ea8f66f.md) · *ft*
+- [Metaaaarghhhh](ce031a56-a769-4118-9fae-554425d9361a.md) · *alphaville* (markets, equities, technology)
 - [Government bond markets sell off as traders crank up bets on rate rises](0aaef09c-a5d9-48a7-844b-9f2487769f1b.md) · *markets*
 - [The Souvenir Part II — Joanna Hogg expands her own origin story](19612544-3ab9-43b7-810f-fd3a95067d3a.md) · *ft*
 - [Inside the Guggenheim of the jungle](888c6bc4-5ea1-40a8-a18b-870dca2015df.md) · *ft*
+- [Number 10 must get serious if it is to help business benefit from Brexit](2eae947f-2ebd-4cee-a186-cb94da8e3b3a.md) · *ft*
 - [Russia halts broadcasts by German media outlet and annuls journalist accreditations](6c63f0ef-0996-40b0-839a-9c77c6454421.md) · *ft*
+- [Google and TikTok give Meta an AI lesson](acfcf78f-fdfc-4c50-9ea1-14a8cf2e636e.md) · *technology*
 - [Future shareholders reject pay proposals worth more than £40mn for chief](7236d9d2-6a31-4d23-a4d6-3736b43032f0.md) · *ft*
+- [Space disaster epic Moonfall asks: what would Elon do?](396c8b60-da86-4146-abce-2e66c9dccad4.md) · *ft*
 - [Vote cast in error allows Spain labour reform to squeeze through parliament](d8489e04-3e46-465b-9caf-e9f26b770384.md) · *ft*
 - [US says Russia plotting to fabricate pretext for Ukraine invasion](56235d18-b5fb-47c9-97a7-93720cff62a2.md) · *ft*
 - [US IPOs: tired bulls wheeze after 2021 romp](12dc24c9-eed3-497b-bac1-d79179d384ac.md) · *markets* (equities, lex)
 - [Polish president proposes bill to end dispute with Brussels over judges](113ed5ee-a982-40d9-a0ed-680b482cc3c8.md) · *ft*
 - [Mexico GM workers back independent union in historic vote](5578f0e4-80d3-4e67-88c5-d2e6ebeb9918.md) · *ft*
 - [Ken Griffin’s Citadel posts 5% gain during January’s market slump](ef1d71d5-eb9c-4c32-91ba-26f7fe73e3f2.md) · *markets* (equities)
+- [UK bus operators warn 30% of services at risk of disappearing](833e5119-d456-4a64-8607-503b70f57667.md) · *ft*
 - [UK cost of living crisis merits a full response](7d5aff7f-9e9f-494c-a8f1-a4dc72f98d88.md) · *ft-view*
 - [Meta suffers mega losses](17bce6a9-dc91-4d46-80aa-e6168224554d.md) · *gillian-tett* (technology)
 - [Shortlist drawn up for chair of water regulator in England and Wales](df5bfff2-b288-4983-9aed-a56dfae3601e.md) · *ft*
 - [UK chancellor Rishi Sunak sets out £9bn in fuel relief with eye on polls](723aa2f5-90cb-4309-b292-390748ade090.md) · *ft*
 - [Who will be hit hardest by rising UK energy bills?](29a3497b-9c80-4ab1-a685-cf6225e54eb8.md) · *ft*
+- [Households face worst squeeze on disposable incomes for 30 years, warns BoE](ad06489e-0e72-4181-921f-a037488213b2.md) · *ft*
+- [Boris Johnson braced for further resignations of Downing Street aides](dffdd8b9-f3c1-48f2-aee0-ace4fe0cfa19.md) · *ft*
 - [Bank of England’s Andrew Bailey dishes out tough love to British public](4ebc27ad-baae-426a-874e-0175a2e7f3f4.md) · *ft*
+- [IMF defends deal with Argentina to restructure $44.5bn of debt](9884bf86-a110-43d0-ace2-2d7055b95a99.md) · *ft*
+- [Amazon stock has best day since 2015 after Prime price rise and cloud boost](98ce5793-5fcc-4693-bfdc-bed3ef9a2cb1.md) · *technology*
 - [FirstFT: Tech stocks sink but Amazon rallies after results release](292fc4e8-85d1-4579-9d54-93dcc4f52a1d.md) · *gillian-tett*
+- [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](02337582-c62e-429e-9a34-4d22d23f4a14.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](035347a9-acd5-4801-9e87-83b6291be16e.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](05dd9a30-4e46-4568-aec3-62da8445f95f.md) · *ft*
+- [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](0da32991-28f3-4de1-96ce-a71fee08652a.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](1bc5740d-232e-47de-9473-ae40ea6c43d5.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](20f9b62f-71d4-439f-9833-8ced5ab4142a.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](2173f1a8-5902-4437-b66c-5452486536c1.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](2c091f7d-eeae-4c0e-8e8a-6c83816e6882.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](38c20f1f-c5c7-4225-8c2c-1bc5f7f5e698.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](3b75a9a8-5310-42f6-8ee1-6ed471eaa26b.md) · *ft*
+- [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](3fbaf62a-6f8b-4389-a185-4c597844a66a.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](4f99b97d-2c29-4ea2-9718-172a1998ad9f.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](58835be5-9e7a-4b39-8910-d5a421ad8f13.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](594cf644-bee5-4ca5-91de-a57af04ef365.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](5a9d9a75-3b07-4e84-b1a4-2d54f86f6e85.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](5ca0fa77-83a1-4f9a-a6d7-aa7d42071f60.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](6743e61e-8f36-42fa-a76e-d6819970a9f3.md) · *ft*
+- [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](7977c658-c72a-47ae-a5fb-554603835984.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](7f42385c-f386-4076-acb9-a03f1dd06195.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](8a202adb-e6af-4317-902e-25ed1e2d5739.md) · *ft*
+- [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](8b62105b-db3b-465f-ae15-2f059db12384.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](8c4c48cc-2716-4941-88e3-14b5df836e28.md) · *ft*
+- [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](9c03c874-53c7-457b-be9a-f73a2131623c.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](9dad59ee-f9b8-4ed3-9032-15aaadfd34d1.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](aa055d23-a54d-4058-b8c2-6b3177951b60.md) · *ft*
+- [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](aab936dc-47a0-4128-91b4-e368a056ee2c.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](ab1ddd0d-c44a-429a-bd3d-cb025d6d8c11.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](b2c7609b-2a07-4fc5-a9bf-8d19eaafe8b5.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](b5a13920-685a-4f12-b6d3-17318fc3df5e.md) · *ft*
@@ -102,6 +144,8 @@
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](bbfc9922-f67b-4ed6-a1db-ff862fa01311.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](c65a8c77-0ad7-4817-be2a-a69dc09068f6.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](d59241e7-5343-481d-8cfa-3c493bb818cd.md) · *ft*
+- [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](d8841360-c492-464f-9709-a6a6362942a9.md) · *ft*
+- [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](d9b1695f-c574-4695-9470-f3e6f69aa2f1.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](db95b4ef-6b79-44b2-b921-b7710d8318f3.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](ed99be34-3a80-472e-9d9a-e137b961c9dc.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](ef3ba2ff-09a5-424e-800f-199486d99a80.md) · *ft*

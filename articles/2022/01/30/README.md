@@ -1,14 +1,19 @@
 # 2022-01-30
 
-73 articles · [January 2022](../README.md)
+91 articles · [January 2022](../README.md)
 
 - [Japan’s immigration experiment under cover of Covid](74bfd3fb-6987-4618-91a8-7e2c8f876fd6.md) · *ft*
+- [Hello Kitty prepares to charm metaverse](a39b6744-d2e9-4852-8c92-d034fa0c236b.md) · *ft*
 - [Trinny Woodall: from fashion guru to beauty empire founder](aa3550ea-175a-466d-aa09-f16a915e2bd4.md) · *ft*
+- [Will Russia be cut off from Swift if Moscow invades Ukraine?](d94a49db-fadb-48c0-8998-51c9ba4829a9.md) · *ft*
 - [Does the EBRD still finance freedom?](71f715e9-d9ef-4641-8936-4ed5495e09be.md) · *ft*
+- [Asoka Wöhrmann, the DWS boss facing a widening scandal](eb78aa90-0c53-4a20-8f42-a7fd75299734.md) · *ft*
+- [Slovenia banks warn of risks from bill to change terms of past loans](5f381948-00bb-46db-804b-c916b686a1df.md) · *markets*
 - [Britain’s activism in Ukraine crisis rattles Paris and Berlin](2e003f9c-3ac7-4ae8-ac86-22ccc2799633.md) · *ft*
 - [We will pay for our hybrid work freedoms with more hot-desking](06f5e384-e278-4c30-8215-085512c6820d.md) · *ft*
 - [Access to EU recovery funds gives Greek companies a chance to compete](7273fa92-51ad-4635-8c5e-02c239481872.md) · *ft*
 - [Netflix’s ‘Perfect Strangers’ causes uproar in Egypt](f4170051-8d56-4b9b-83d8-fe01efa67dfe.md) · *ft*
+- [Chinese manufacturing slows as zero-Covid compounds property turmoil](ba6b1a7f-d1a7-4e62-9836-fa42aaa984cc.md) · *ft*
 - [Ivy League: rising endowments can do more to combat inequality](e17822c0-2f6a-43cc-8b39-cc48009c0352.md) · *lex*
 - [Will an ugly jobs report deter the Fed from aggressive rate rises?](0796b724-861b-4e63-bbb8-ffb924a7235b.md) · *ft*
 - [Headline inflation may not tell the full story](fc154328-f00d-446b-9c71-0b6360b729db.md) · *ft-view*
@@ -23,19 +28,26 @@
 - [A selfish Italian political class avoids disaster at the last minute](4b892f42-d37b-43f7-9d01-90681eb601e0.md) · *ft*
 - [Economics class: Lower public borrowing gives Sunak room to stall national insurance rise](1355be3e-5f7b-406d-985d-b3fc26d79d75.md) · *ft*
 - [Ukraine conflict shines light on deepening ties between Beijing and Moscow](cb42163b-b3e3-4ace-817e-ce909fd72ad1.md) · *ft*
+- [Draghi gains vital time for policy revamp after Italy re-elects Mattarella as president](87db87ef-500e-4aa8-a7d7-aadca43fb024.md) · *ft*
 - [UK prepares to impose sanctions on Russian oligarchs in event of Ukraine invasion](54614679-1e6b-43f6-9b7f-e209a12ec4b2.md) · *ft*
 - [UK homeowners secure £800bn windfall with house price rise](08d0f386-f129-4bac-9bbc-0c17420b92e2.md) · *ft*
 - [How companies recruit and retain staff in a tight labour market](3326728f-025c-48d0-b137-f493f98850cc.md) · *ft*
+- [US finalises sanctions against Russia over Ukraine aggression](83c195a4-d973-4e87-913b-05da93f2ce67.md) · *ft*
 - [Market volatility curbing companies’ ability to raise cash](1c68b03b-fea6-44ee-a995-cf1718471195.md) · *markets* (equities)
 - [Activist Cevian pushes for sweeping overhaul at Vodafone](769c1d71-d2d8-44c8-947f-403229cfd54a.md) · *ft*
+- [It’s Groundhog Day, again](c0428556-e0a4-4f70-8504-073a1ed98eeb.md) · *ft*
 - [Zambia’s president vows not to favour Chinese creditors in restructuring](3c56f710-601d-4a41-a374-13603bd002d4.md) · *ft*
+- [Virgin Media O2 plans fibre joint venture in broadband push](5bbf83b8-53ab-4256-a8e0-5a84f3c1b26f.md) · *ft*
+- [Boris Johnson aims to help low-income households with energy bills](6ab9001d-ea72-4e79-879f-25b2e604d572.md) · *ft*
 - [French ‘people’s primary’ chooses Christiane Taubira as left’s candidate](dd8b8dd3-46a9-477c-b602-65d2d060a692.md) · *ft*
 - [World’s largest wealth fund warns ‘permanent’ inflation will hit returns](10fc6f3f-1f45-4cdd-a176-bb4a9d9afa0c.md) · *markets* (equities)
 - [Portugal PM to implement budget plans after resounding election win](e49275e3-4c5e-4554-a9de-8956a6361810.md) · *ft*
+- [Citrix software company agrees to $16.5bn buyout by Elliott and Vista](e03aba67-b7df-487d-a33f-937b75b59b99.md) · *markets* (technology)
 - [FirstFT: World’s largest wealth fund warns ‘permanent’ inflation will hit returns](4fdee312-70a9-4842-a690-9180e9771c20.md) · *ft*
 - [Indonesia’s new capital Nusantara sparks controversy](b1b1711c-33e8-4068-8c83-d45f794f75d4.md) · *ft*
 - [Tech founders launch fund aimed at finding Africa’s next ‘unicorns’](d2a78b08-f456-4682-9f3e-b188c459c88a.md) · *technology*
 - [Podcaster Joe Rogan apologises as Spotify responds to vaccine misinformation backlash](1be1b106-d271-4dfd-a1ef-a96d616b155c.md) · *technology*
+- [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](03a51acd-434b-4c8e-9791-28da73081bb0.md) · *ft*
 - [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](053c3d72-689f-4aa5-953b-fc07834353ed.md) · *ft*
 - [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](083b44c0-0736-430c-8689-0433b57fb198.md) · *ft*
 - [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](08d03fb7-d776-42e1-a098-f525f8c88f2e.md) · *ft*
@@ -66,12 +78,18 @@
 - [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](96cfd8e2-4d9f-4d8b-8d5a-a84f80ce5bb6.md) · *ft*
 - [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](9a618cba-28d0-402e-843e-73c7ca57c26a.md) · *ft*
 - [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](9b97491c-8eb5-4365-9c0a-130aa92e9fcc.md) · *ft*
+- [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](9e365e29-5036-4b50-aa26-bc7b9e6b5b66.md) · *ft*
 - [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](a637f337-67e6-40cb-ac89-f2cbef70a627.md) · *ft*
 - [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](aff828e2-7769-4c7d-9574-4435e4140249.md) · *ft*
 - [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](bd15e32c-e954-48ca-b992-6b348f614a08.md) · *ft*
 - [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](cd9979aa-696c-46a8-89d4-5f36118637b0.md) · *ft*
 - [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](ce3f549d-145c-4a3d-9ad5-062150cd4332.md) · *ft*
+- [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](d68d5e14-1dab-4eb1-b276-75b5532f251f.md) · *ft*
+- [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](d6ddcb89-2e6d-4120-90a4-d928b4077457.md) · *ft*
 - [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](d8bbd6f3-df5c-4cc2-8643-3996919b0e52.md) · *ft*
 - [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](e2a91f9b-bc09-45f5-8fb2-a49bc0ba98a6.md) · *ft*
 - [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](e32a4c50-731f-472d-8e5a-512bdd405c85.md) · *ft*
 - [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](f468eb0c-1b44-47b4-9060-3ed420a8a654.md) · *ft*
+- [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](f94d33a5-8ccc-494a-a8b6-6967dceec27d.md) · *ft*
+- [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](fee6587b-9ee7-4238-8144-9bf94b597b85.md) · *ft*
+- [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](ffc8d748-c5be-46cf-9c2b-21fc39aa0c4f.md) · *ft*

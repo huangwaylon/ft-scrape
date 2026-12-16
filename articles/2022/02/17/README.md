@@ -1,35 +1,114 @@
 # 2022-02-17
 
-31 articles · [February 2022](../README.md)
+110 articles · [February 2022](../README.md)
 
+- [FT Crossword: Number 17,021](9f663038-63ee-4281-a48c-45fed78bd8ed.md) · *ft*
 - [Letter: Audit reform cannot be delayed any longer](84eacb01-2a50-491c-b4cf-9e418d5ff968.md) · *ft*
 - [Letter: Will monetarists at the Fed end neoliberalism?](b96d5247-d8e7-4c47-962c-278d3fc3234f.md) · *ft*
 - [Letter: Regulating stablecoin must uphold market integrity](e2931b12-e832-4e4c-961f-9cd15904f07f.md) · *ft*
 - [Letter: South and east Asian countries offer the best places to invest](fba420cb-b107-4f33-9cf2-0faa432ba4f5.md) · *ft*
+- [MPs urge full compensation for UK postmasters who exposed miscarriage of justice](2937b6ac-1c24-4001-a703-22343e25219a.md) · *ft*
+- [Hong Kong breaks Singapore’s grip on China stock futures](8f19d4bd-5474-45a1-b9b8-8b9432b774d1.md) · *markets* (equities)
+- [Winter Olympians grapple with nerves, Covid and isolation](ceed6ee0-de12-4d3d-a947-e7217785b37f.md) · *ft*
+- [White House says Russian troop withdrawal claims are ‘false’](270d92d3-ac5d-49bc-a90b-2810e8f19ee2.md) · *ft*
+- [Apple: Tim Cook is worth every penny](533deed1-7143-40b2-8854-84a138e1e510.md) · *lex* (technology)
+- [Letter: Expand Nato membership to end Ukraine stand-off](8abe8498-b8c6-48b5-8aec-79aacd970d83.md) · *ft*
+- [Labour and Lib Dems in informal ‘non-aggression’ pact before next UK election](7d10aef7-1ed5-4e0d-a128-858cd0b2e2f0.md) · *ft*
 - [Accounting probe mars Clariant’s hoped-for comeback](9a7552a9-bd66-4a57-b512-9a938a518798.md) · *ft*
+- [Carmel: ‘seductive and kind of soulful’](39c8da45-985f-4a84-8fcb-4c76685dcba0.md) · *ft*
+- [How Russia’s Ukraine threat galvanised western alliances](373fc38a-712f-4af7-9bce-5fd2127c94a3.md) · *ft*
+- [Blackstone’s dip into the rent-to-buy market](e571126d-0729-41d1-a8ab-6d719db2d921.md) · *ft*
+- [US coal companies defy obituaries with ‘amazing’ results](bf2e81ee-74e2-4064-a893-78088b1abcc1.md) · *markets*
+- [Are the US GDP data missing a capital spending boom?](63bd5aff-b125-4d4e-9ffe-42d03091b67a.md) · *ft*
+- [Climate ETF on brink of failure months after UN summit launch](84196790-2030-44d7-988c-b6e3408f9b4b.md) · *markets*
+- [Wind groups wrestle with ‘perfect storm’ of supply woes and rising material costs](29832c31-b3be-43cf-8dab-6970daa57ebb.md) · *ft*
+- [Inside Peloton’s epic run of bungled calls and bad luck](b3693cfe-ad2a-44d5-a447-46fc4edf6937.md) · *ft*
+- [Gordon Brown: finance ministers must add Covid burden-sharing to their G20 to do list](36903dc7-4064-4daf-8a50-c56254c14abc.md) · *ft*
+- [Prince Andrew agrees financial settlement in sex abuse case with Virginia Guiffre](69f1aa1f-7a04-4dba-920b-a45215441328.md) · *ft*
 - [Can Jay Powell build consensus at a divided Federal Reserve?](c8ce9276-7cdb-4fc2-9d81-98662faf44fe.md) · *ft*
+- [This 1946 telegram predicts much of Russia’s 21st-century foreign policy](c74c2f95-ed96-423c-b1c4-595d47d39cdf.md) · *ft*
+- [James McAvoy thrills in an intoxicating Cyrano de Bergerac](e8ae1be6-ab27-4d39-8c8f-06186e936a13.md) · *ft*
 - [Australia’s biggest coal-fired power plant to shut years ahead of schedule](e6b4e530-a6ec-4a3f-b9ab-8dbfa5d65306.md) · *ft*
+- [Amazon reaches ‘global’ truce with Visa on credit card fees](7465b937-ac69-4eef-9132-42e8939fcf3e.md) · *technology*
 - [Russia creeps up on EU leaders’ summit with African counterparts](dddf8cb9-d6c3-4e16-960f-9d4663fa808a.md) · *ft*
+- [Beijing Winter Olympics costs spiral as China spends to project rising status](51f10d40-09b9-4b4a-9d76-9ecbcb69ca94.md) · *ft*
 - [Fossil fuel and agriculture handouts climb to $1.8tn a year, study says](d4e04d52-1ece-470a-8510-6f80e8c091e6.md) · *markets*
 - [Air France-KLM wants freedom from bans on acquisitions](baa738f7-afa3-421d-8e63-0c3ea1d64df4.md) · *ft*
+- [StanChart chief warns ‘zero-Covid’ policy threatens Hong Kong’s dominance](8ec62479-db75-464d-b00a-7001dda419a4.md) · *ft*
 - [Nestlé posts bullish report as prices rise and demand strengthens](003c26ce-ee5f-4a71-8828-dea2b6224c2d.md) · *ft*
+- [Airbus rebounds to record profits as it strikes upbeat note on recovery](38d9a0c2-fdbb-4713-9b37-3ffe8b48da15.md) · *ft*
+- [Ukraine fears drive sharp losses in US stocks](a1cb0d85-300a-4629-ba20-719df42d85e0.md) · *markets* (equities)
+- [UK tax authorities seize NFTs in fraud probe](ac690e41-de4d-4c33-828d-b264fa6fe784.md) · *ft*
+- [Commerzbank expects €1bn windfall by 2024 from rising interest rates](80fb7fef-ac62-495d-b44d-cbd1be782b6f.md) · *ft*
 - [The future case for a ‘retro’ policy: public sector reform](b858f412-6904-46fb-8d7d-69eb1e094e73.md) · *ft*
+- [Investment industry welcomes SEC efforts to reform private equity fees](ec661f96-4c71-4361-a823-00bb69ba0fc0.md) · *markets*
+- [StanChart: cost-cutting gets harder as inflation surges](9d977b65-c687-4f56-baa3-96a29f92b85f.md) · *lex*
+- [Pragmatism changes the dialogue in the Middle East](ab4242e7-77a6-43df-afe9-4cca8b0333b0.md) · *ft*
+- [US faces a ‘time crunch’ to reach Biden’s offshore wind target](24e119b7-71fd-4236-9a5d-e0891bd3d168.md) · *markets*
+- [Reckitt vows to protect profit through price rises](c96c5500-4837-4c10-835a-95fd9c35d863.md) · *ft*
 - [France to refocus anti-terror campaign as it leaves Mali](0b3e194f-13e2-49a2-bec0-bcd552dce26b.md) · *ft*
+- [Britain’s Arpa is an ideological pet project that might yet succeed](df0887ee-a0bc-4467-a457-72a83c7ddf32.md) · *ft*
 - [RWE raises earnings forecast as energy crisis boosts power prices](8a85d689-f3f1-4bb7-86e1-429f8ed98ac9.md) · *ft*
 - [Downfall: The Case Against Boeing — the how and why of recent disasters](9886a4a8-3376-478b-9a2d-47a5c8f7de15.md) · *ft*
 - [Goldman raises profitability target in effort to bridge valuation gap](4cc9e592-0b69-4b80-a114-e8db63a4f90b.md) · *ft*
+- [Bigbug — a tiring sci-fi set in the bubblegum gleam of 2045](2ba86bbd-74fb-48fb-9465-64a473cb9c26.md) · *ft*
 - [Pubgoers told to expect surge in UK beer prices as brewing costs soar](ba53e1be-681b-45a8-8d75-e791043baeb5.md) · *ft*
+- [Sequoia earmarks $500mn for push into cryptocurrency markets](a591cd7b-ea3b-4fd4-bab7-41080b2089ea.md) · *markets* (technology)
 - [England’s Gypsy and Traveller communities fear a darkening political mood](cc512d0b-d640-467f-951a-91476dec106e.md) · *ft*
 - [KIMI — Steven Soderbergh is back with another smart, ticklish thriller](d44edf40-34ea-4c07-8a03-883a8e84898e.md) · *ft*
+- [House panel seeks to rescind Trump lease on Washington hotel](37411f82-862f-4a70-a7e6-9d9f599e8ca2.md) · *ft*
+- [Uncommon appeal: house prices climb in Clapham](29304f57-069a-4aa3-a1f5-2896425f44e3.md) · *ft*
+- [City lawyers: Russian business in the balance if sanctions start to bite](83311f21-c749-478f-8dc6-dc6ca7bd16ad.md) · *lex*
 - [Crypto company Circle seeks to double valuation to $9bn in Spac deal](d062f13b-ed34-4921-80d8-36911bfe6aa6.md) · *markets* (technology)
+- [The Global Merchants by Joseph Sassoon — family fortunes](8c332759-2cd1-45e7-ac25-a57c12c39790.md) · *ft*
+- [A ‘new formality’ emerges at New York Fashion Week](c89e651f-de3b-423a-9ba0-61fe1b79d8ec.md) · *ft*
+- [Hot property: five homes for sale with artistic connections](643d7211-04aa-4b32-85c6-a527c9432b26.md) · *ft*
+- [Centrica pledges to ringfence customer credits](8e430d1d-dddb-40f0-8bb8-54d64f25f133.md) · *ft*
 - [An upcoming UK investment bonanza](4442bfd6-f4f7-478c-a3a9-d6f7310f5f83.md) · *markets*
 - [Hedge fund fees: investors should be wary of pass-through costs](7332ed23-d707-41c1-813b-c9d659697348.md) · *markets* (lex)
+- [Regulators have cryptocurrencies in their sights](847c5472-65b6-4a13-a951-bcf02c07fddb.md) · *markets* (gillian-tett)
 - [Leaders of Spanish opposition People’s party in bitter row over corruption allegations](704d77c0-4b49-49ff-a55a-86595100d398.md) · *ft*
 - [Patel hires ex-Australian foreign minister to carry out Border Force review](ce610c59-c313-45a3-bc12-2bef849f820b.md) · *ft*
 - [Walmart navigates logjams and inflation to give upbeat outlook](88aa05f7-97ee-4b16-93ff-2b0964a3b0b5.md) · *ft*
+- [ECB chief economist shifts inflation stance to signal policy ‘normalisation’](caff1285-89dd-41c9-bdb6-db9a56f334e5.md) · *ft*
+- [Goldman Sachs: new financial targets, same existential angst](ea2deaab-3563-404d-9da2-1bfd5837bb84.md) · *lex*
+- [UK media investigations are under serious threat](d9afbd3b-610b-4653-bedf-a858bd4de148.md) · *ft-view*
+- [Apple and Meta’s executive sweets](73325804-60ab-4585-a911-2a07cb89026f.md) · *markets* (technology)
+- [UK set to cap costs for agencies pursuing unexplained wealth orders](d9d69031-9159-4a45-a9e3-1eedd92af97d.md) · *markets*
 - [Elon Musk and Tesla accuse SEC of ‘harassment campaign’](71b38e9f-5553-473b-81cc-7897fd901298.md) · *technology*
+- [Trump must testify in New York investigation, judge rules](3d76ec1c-8745-4aab-a44a-8f3c33be2b85.md) · *ft*
 - [Allianz chief braces for bonus cut as group takes €3.7bn hit over US funds fallout](84d7abd1-7263-4eae-939f-73cb5a92a530.md) · *ft*
+- [FirstFT: Russia announces nuclear exercises as fresh Ukraine talks planned](ee54839c-4d65-4ee3-8482-d6d5433c8f7b.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](01295576-e1d4-4d91-9495-0bd5dfe4b808.md) · *ft*
 - [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](02b79ec8-d0be-4161-ad06-3c412bde7f75.md) · *ft*
 - [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](09bf743c-93e1-4873-867a-ba43bb38ee82.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](0edde3d2-178f-4f36-a5c4-31891a520376.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](0f4902f9-af7a-4988-968b-e09d3dd50fb2.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](13a2139a-f4d3-4465-a649-dff64c75d9e8.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](17d5614a-71e6-4cbb-905b-026485175e41.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](19645222-27ee-450d-9c66-be7cbc303c91.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](19983bb2-4c29-4ba5-b264-2157af5c305f.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](2048c7af-ff1a-4fb8-be95-5688caef0536.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](24fa6856-32d6-4811-aec4-c796fb996b3b.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](36300b1b-bb71-45da-b301-3e9e20dfcccb.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](3e489cce-0481-43b3-b4ba-0a278c6fa479.md) · *ft*
 - [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](414238b1-b482-46ec-8928-6486cb6786b5.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](41f51f16-b150-434f-846b-7a3e4c0b9338.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](4ab04142-e100-44ac-8a04-3ea813da5cbc.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](7128cafa-e1c6-4d46-bcf1-74adfe3ec0c5.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](7286d5cb-13fc-4407-bbf9-faff56785337.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](74326e1e-c712-4269-b003-8bc7ed097caf.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](760193bb-8747-4277-a0b2-6b37fd7b38e4.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](7d7c9045-d7bf-45b6-9351-1e4f876ad5d9.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](7f7ebb71-28e7-41ad-b216-753d0b3458d2.md) · *ft*
 - [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](899340ef-7c59-4958-8db4-567bd3b0963b.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](9783768d-284a-499c-a718-0cf2e97116e7.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](bedff1df-fc4d-430f-8bff-b9b89e11a06f.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](c37e4837-1068-410a-852f-d89a0ccc8b57.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](ddbc205c-f5ac-48ab-bc7f-b51702d9cd38.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](e5c4b78c-48f7-4133-a186-37731f935210.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](ee1fdb5e-0a6c-4705-bc7d-5f96b4f8fc58.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](ef8bd101-4fa6-4298-ba46-ff8043f30e3c.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](efd2b070-22b1-482a-8ffd-25c6d15dda10.md) · *ft*
+- [Live news from February 18: Biden says he is ‘convinced’ Putin has decided to invade Ukraine, Putin to lead nuclear missile testing drills as fears over Ukraine intensify, US says Swift banking curbs unlikely in initial Russia sanctions](fffb7dab-e1e3-4f0e-a4f6-5e8dff4e266f.md) · *ft*
+- [Palantir: big data, bigger price drop](3c1de847-88c6-4702-be75-42a62c706d96.md) · *lex* (technology)

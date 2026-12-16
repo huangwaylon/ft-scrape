@@ -1,16 +1,74 @@
 # 2022-02-27
 
-12 articles · [February 2022](../README.md)
+70 articles · [February 2022](../README.md)
 
+- [Xi pursues policy of ‘pro-Russia neutrality’ despite Ukraine war](bf930a62-6952-426b-b249-41097094318a.md) · *ft*
 - [Inside Arik Levy and Zoé Ouvrier’s artistic idyll on the Côte d’Azur](43443de7-1e51-403e-b2cc-ad3598083553.md) · *ft*
+- [Mozambique’s ‘trial of the century’ puts elite under pressure](765c2cf1-d30d-488f-956e-24869217e809.md) · *markets*
+- [US midterm elections: As Texas goes, so goes the nation?](b9cec432-aaf7-4c39-8ab3-760e15474da9.md) · *ft*
+- [Chip sanctions aim for Russia’s military and its tech industry hopes](1d0e97dd-b7e3-416c-98a0-a823838fbc96.md) · *technology*
+- [Kremlin propaganda machine struggles to conceal Putin’s Ukraine war](73f87533-749a-4539-aeae-89ce0a9265bd.md) · *ft*
+- [EMBL’s Edith Heard: making European science work post-Brexit](d14f425b-35c6-4c43-a5f6-c23760212ef0.md) · *ft*
+- [Ethiopia launches fund to lure billions of dollars in foreign investment](2c02152c-5b70-4dd0-b191-fd8670d197c2.md) · *ft*
+- [‘I just want to be safe’: Ukrainians fleeing the war converge on Lviv](c02537b8-f445-4e53-bc13-d703adae7967.md) · *ft*
+- [Is fertility a topic for the workplace?](9aff3f16-c962-4aad-8c1e-123a852c5ca1.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](038d69a8-4df8-42fa-991a-baf21840e027.md) · *ft*
 - [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](0c60a83b-ce57-4f4b-af55-85eaa756cfaf.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](165e81af-7b4e-4c87-89bd-37f7fc97370e.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](18f61439-b3f9-4453-8619-be4aa487ad36.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](1fbc310e-f862-4a49-baac-f52bc7261d92.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](28ff6866-cbee-46a0-9035-1d0652660d30.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](2a641187-46b7-4f0b-8ab2-9eb5522ebafa.md) · *ft*
 - [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](2c72d745-a934-46dc-b6fd-2cebe737c944.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](2facece5-cd7d-42f3-bf7b-42e639633719.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](31160059-159a-42c1-9f49-d2168aac76f2.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](36de7686-7914-4ec3-9e1a-64d361f2c9f7.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](3bd3543f-08c9-461f-ac43-1797ff0d1d4c.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](40196c70-8896-40cc-82d9-9c780ccb045e.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](475838e4-a430-4c08-bd18-24f14beb4a9e.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](637f8932-cd85-4ca6-a6b5-f432c73f17af.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](78ab459a-fcca-4e59-8ef9-a84879ff757e.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](83dd511b-47d7-4ea2-8929-5507968f9a36.md) · *ft*
 - [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](85348725-74c1-423c-9965-e8bd7e22f78d.md) · *ft*
 - [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](85573aa8-1c39-47a2-b654-c15dd7481068.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](8e12fa45-3405-458b-8c91-0dbc81d5dff1.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](9566f4c8-d947-481b-a83d-1fe0526ca49d.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](984e951c-c242-4eef-958a-11c682da2e20.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](9be551be-7d1b-4c86-ba2b-9ec663f37444.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](a76e1611-e9bf-4721-a283-f1c2236cd319.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](ae6855af-6294-419e-bc35-415ea7e4200a.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](b5538cfd-610c-4932-82e8-36fbe85da34b.md) · *ft*
 - [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](bdb90150-b100-4c8e-92cf-4f46f30bcad1.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](c7472e3d-da1b-439e-895b-120d7754ae0e.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](d1e181e9-3e57-4f3e-bf19-6677134b992f.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](d97a5b3f-33d5-45c8-8530-aaedbcaca289.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](d97e9761-c6a1-43e0-8f7c-a6b1f1405cbc.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](f7ea3b58-b302-4835-8e69-68784151dc5e.md) · *ft*
+- [Ukraine war news from February 27: Moscow places nuclear forces on high alert, BP exits stake in Rosneft, Norwegian oil fund divests from Russia](f975d6cf-77d8-4360-b9ac-280e4289ff27.md) · *ft*
+- [Lunar property rights: buy me to the moon](87f89135-c62f-46e2-a2d6-057d37da846d.md) · *lex*
+- [Putin puts Russian nuclear forces on high alert as west steps up sanctions](4bf149f7-6f70-4d8b-bc69-13a6c1f56e33.md) · *ft*
+- [Efforts to supply weapons to Ukraine face multiple obstacles](38c1ee58-6bc0-4d47-a5f9-3f7021fb46ef.md) · *ft*
+- [Children’s books to shelve for future generations](d47534c1-69f6-4d10-8c9f-2503222a02de.md) · *ft*
+- [Investors brace for flood of mortgage bonds when Fed trims balance sheet](c25a1c14-01e1-4d99-a4dd-1d414ff0226a.md) · *markets*
+- [Bolsonaro and Lula leave little space for Brazil’s ‘third way’ candidates](a3ed269d-91e4-415e-84b6-fced89882029.md) · *ft*
+- [Mikhail Fridman speaks out against Ukrainian conflict in letter to staff](9b3ab6bb-f782-43fb-8afc-42d937147463.md) · *ft*
+- [Terry Smith suffers big losses in 2022 tech sell-off](458da61e-7a95-41ab-a4a8-904efee1e5b1.md) · *markets*
+- [Russians search for cash as west imposes sanctions on banks](0bd34bcd-52d9-4cff-9f81-33069a1851a3.md) · *markets*
 - [Northern Ireland seeks to fix longstanding productivity problem](42be499c-5334-4b00-a256-a8cd703423c3.md) · *ft*
+- [Russia struggles to take Kyiv and Kharkiv but pushes across Black Sea coast](dd28dd4c-ab02-4f06-a56a-e930d1ce0ffd.md) · *ft*
 - [Donald Trump’s accounts may hold him to account](9a0e9942-6a39-4403-a268-6683d9200c03.md) · *ft-view*
 - [The EU must deploy financial shock and awe against Putin’s aggression](59e3da21-e4b7-422c-a070-46265abf7217.md) · *ft*
+- [World’s largest sovereign wealth fund to vote against Apple’s pay policies](8d51b4a1-81fc-42a2-aad9-9c9bd2736675.md) · *markets*
+- [Small businesses need to embrace budgets](49fa23b1-cd0c-4ffb-b566-9954a236b07d.md) · *ft*
 - [McKinsey’s Ukraine boss calls out ‘criminal’ Russian government](0d257bb1-539c-40dc-8fa4-32b715666294.md) · *ft*
+- [Four retreats to reboot body and soul](ba854c44-7128-4a46-ac6e-ae8fef398cef.md) · *ft*
+- [Vladimir Putin’s grand plan is unravelling](d01db87b-1e5a-49dd-bc75-4014d91dbd12.md) · *ft*
 - [Germany does ‘180-degree turn’ in defence policy following Russian aggression](ab3857f4-666f-45c9-b191-be5aa5abcb41.md) · *ft*
 - [Politics class: Boris Johnson announces end of Covid legal restrictions in England](32f7bfd4-22f6-4dbc-8632-ea965c53dba2.md) · *ft*
+- [Politics class: Labour’s fight to capitalise on Boris Johnson’s scandals](c528257d-46d7-4783-ac81-3ea1cd110afd.md) · *ft*
+- [Business left to resolve border delays, survey finds](e241c85c-43dc-4892-8e76-d70e4adf99b2.md) · *ft*
+- [Business class: Brompton to fold up London base as capital’s rental costs surge](032afd6e-4649-43e6-ad38-b5bb065ab97c.md) · *ft*
+- [IB TOK class: David Chalmers — ‘We are the gods of the virtual worlds we create’](4ef9d20f-2626-48de-9685-5165ea364428.md) · *ft*
+- [West takes Putin’s nuclear weapons threat seriously](e12976cf-59be-414e-b90f-56875df79753.md) · *ft*
+- [Norway’s $1.3tn oil fund to ditch Russian investments](0b6fab6b-8dcb-4d04-8f6d-2b434dd55c5e.md) · *ft*
+- [FirstFT: Russia doubles interest rates as rouble plunges](41ca8a10-3ea7-487e-9896-a45f5e7cc43c.md) · *ft*

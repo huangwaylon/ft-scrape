@@ -1,6 +1,6 @@
 # 2022-01-22
 
-35 articles · [January 2022](../README.md)
+36 articles · [January 2022](../README.md)
 
 - [FT Crossword: Polymath number 1162](d2a3977f-6fcc-4a91-a5c7-bf20d22e991f.md) · *ft*
 - [FT Crossword: Number 16,999](e30f5d6e-847b-46ec-923d-8fb57ddbb778.md) · *ft*
@@ -37,3 +37,4 @@
 - [Anglo-French relations plunge further into froideur](3a14d63d-d116-447f-924b-40e77d74f8f0.md) · *ft*
 - [Geography class: Antibiotic resistance kills over 1m people a year, says study](b50403b8-526d-4a96-9d06-0a7f6eb8a049.md) · *ft*
 - [Economics class: China’s record trade gap a symptom of struggle to rebalance its economy](fb1ac477-181f-4feb-9e26-7a02eef9a030.md) · *ft*
+- [UK warns Moscow is planning to install pro-Russian leader in Ukraine](c3563701-d00a-46d5-9a67-eccc19bce432.md) · *ft*

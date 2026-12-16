@@ -1,40 +1,62 @@
 # 2022-02-07
 
-111 articles · [February 2022](../README.md)
+178 articles · [February 2022](../README.md)
 
 - [FT Crossword: Number 17,012](93d622f4-fc1f-49db-b67f-36dacd8c0769.md) · *ft*
 - [Letter: The EBRD’s private sector focus is what marks it out](7e84cbbc-6b72-4697-b571-97d17f7520eb.md) · *ft*
+- [Letter: Ending quantitative easing will cause withdrawal pain](d4b4a159-7c2c-4130-b77d-1a56a87ea5e3.md) · *ft*
 - [Letter: French energy price cap ignores EDF’s ‘minorities’](b7771e98-f5f7-4fa6-82d7-a7b7c411547a.md) · *ft*
 - [Letter: The EU’s green taxonomy is a missed opportunity](00f1f852-856a-4cb4-8429-26f80848a93c.md) · *ft*
 - [Letter: Germany’s duty to its past is also to uphold borders](ca0d4daa-ec07-4c48-9de0-07b23666a922.md) · *ft*
 - [Letter: Reckless socialising by No 10 put others at risk](5e54fdef-6465-410a-8865-d9d72daf447e.md) · *ft*
+- [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](05522a7e-7f04-43b4-9a56-9165b22f847a.md) · *ft*
 - [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](0b4c12ef-5a17-4e1d-ab32-44cc683fe554.md) · *ft*
+- [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](158fb2ff-ce33-4e78-aaf7-bcc66ef029d8.md) · *ft*
 - [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](1a4a6567-d39d-4b4d-bf23-d8b659cdaba4.md) · *ft*
+- [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](1a8d671b-42be-4347-9506-27fab0244549.md) · *ft*
 - [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](1ea7c80b-a76e-4c86-9fe5-b74efd71a35c.md) · *ft*
+- [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](2722d68a-18ec-4220-84d9-c72cb345ff29.md) · *ft*
 - [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](2e46453a-ef24-4bab-ae7f-aef463ba96a0.md) · *ft*
 - [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](2e6eb097-9769-4380-9d00-4db0bbf02700.md) · *ft*
+- [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](2f14eedc-d6f0-44b4-adbf-24f7ef2c49d0.md) · *ft*
+- [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](316fd084-b318-46d5-aa5e-8992a06c4dbe.md) · *ft*
+- [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](4556de58-4e9b-46d8-8930-b9f306398d88.md) · *ft*
 - [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](48b8acba-d90f-4a66-8d68-d505fa8668ad.md) · *ft*
 - [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](4e22d0ee-fc9e-497d-af78-9ed6efe5e7bd.md) · *ft*
 - [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](57542475-a527-480f-ac87-8b2ac1266ac2.md) · *ft*
+- [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](609e17a0-24a7-4943-8813-b3fe956ab998.md) · *ft*
+- [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](7cfd696b-2afe-4eb3-a7ce-ea001dfa337f.md) · *ft*
 - [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](88a0ec6b-7ed9-40a5-8dc9-3327b0c42bb9.md) · *ft*
 - [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](91ba612c-1677-4ab3-9fd3-dc5f719dadec.md) · *ft*
 - [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](93ec5082-9358-4706-8f09-57951e5d466d.md) · *ft*
+- [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](9693c556-1941-47d5-9242-a87c42bac771.md) · *ft*
 - [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](99942dd6-daed-4a20-9f83-c792670cf003.md) · *ft*
 - [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](99f1b8ae-b14e-4684-a7cc-b4fb3b76ac74.md) · *ft*
 - [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](c5cd2446-61ce-4b21-ade5-f39355a6178c.md) · *ft*
+- [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](ccdb9761-2bd8-4207-a719-fce55cb23cd8.md) · *ft*
 - [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](d1ca8c37-1e3a-47f5-8575-0f2051b8fc8f.md) · *ft*
 - [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](d54fe411-835d-4573-9fad-f5a11cf66788.md) · *ft*
+- [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](da6d06d4-e12d-49f4-ba58-d63e7391114e.md) · *ft*
+- [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](ea425734-1674-4285-8048-948ee0ac90b4.md) · *ft*
+- [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](efa80087-76b2-4d2a-a054-09e5cf4867bf.md) · *ft*
+- [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](f1fc7cea-8d83-461e-9614-c5091da53ea2.md) · *ft*
+- [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](f2d73e5f-374b-49d8-84d0-5527802d3aa1.md) · *ft*
+- [Live news from February 7: Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement, Peter Thiel to leave Meta’s board, US budget airline Frontier to buy rival Spirit for $6.6bn](f67db52a-9f35-4dd4-8487-c67810115243.md) · *ft*
 - [Aid agencies call for Afghan cash flows to be unblocked to relieve crisis](0dce6c9c-35c8-4d5e-9071-f6428f48fdae.md) · *ft*
 - [Letter: An echo overlooked in review of Rylance play](1d095d8e-49cb-4d79-a38f-2031afd6b641.md) · *ft*
 - [Letter: Community service used to treat offenders as people](076dcd36-39a1-4818-9ced-c3f80bcc377a.md) · *ft*
+- [Rio Tinto seeks redemption after laying bare workplace failings](fdaa9764-3969-4ed3-a0cf-b3ef77e9f60e.md) · *markets*
+- [€800mn Westin Paris sale tests the market for high-end hotels](619d9a88-5875-432d-90b4-2865d60dec8b.md) · *ft*
 - [OneWeb founder plans to launch 100,000 satellites in space comeback](0db57559-a8d0-4e9b-aeef-e3e7d796d635.md) · *technology*
 - [Monte dei Paschi poised to replace CEO Bastianini](53505329-e6e2-4655-99bc-e4c1a3f56327.md) · *ft*
 - [The virtues of public debt to protect citizens](731d5674-bb3c-422d-8982-f8e392d4d5a4.md) · *ft*
 - [UK tech group WANdisco adopts four-day working week](82fe2509-960b-43be-bf92-4482f5d944d4.md) · *technology*
 - [Bureaucracy cannot curb Boris Johnson’s chaotic culture](83d9eb7f-9336-4885-931c-33f96a387ccb.md) · *ft*
 - [Scaling new heights: the women ironworkers of New York](aab1ba18-33ec-4153-aa43-6efa111f6c31.md) · *ft*
+- [Holographic David Attenborough points the way for 5G connectivity](ee8da7c3-d88b-497c-a066-44e7e67cd169.md) · *technology*
 - [‘Open RAN’ telecoms trials aim to reshape mobile market](43ccb4b3-d11c-4bd9-bf31-aa2d2f732f53.md) · *technology*
 - [The search for 5G’s ‘killer apps’](d60c2865-a961-4c52-b074-8e2cabec57f5.md) · *technology*
+- [A seller’s jobs market for MBA graduates](694abddb-f4ba-4847-9390-fb96d4b4e300.md) · *ft*
 - [China, US and Europe vie to set 5G standards](0566d63d-5ec2-42b6-acf8-2c84606ef5cf.md) · *technology*
 - [Beyond 5G: what would 6G look like — and do we need it?](74699854-3590-4245-a052-487bdda33a07.md) · *technology*
 - [Industry turns to private 5G to speed digital change](d77add3f-2b7d-4b3d-b34d-de29c0419e3d.md) · *technology*
@@ -44,15 +66,21 @@
 - [January 6 riot continues to roil Republicans more than a year on](3677c959-c084-4a63-8ea0-9bea080ef6bf.md) · *ft*
 - [PwC probed over audits of UK construction contractors](64055bb2-87a3-48d7-b3d7-183dccb5f63b.md) · *markets*
 - [Dolce & Gabbana to take beauty business in-house](81382dd5-e803-4e7c-a836-1b72680778f4.md) · *ft*
+- [Climate disasters are like another 9/11 for insurers](b0742050-f854-47a3-a8ff-4190fe0b9f34.md) · *ft*
+- [Marine Le Pen fights for far-right votes in race to take on Macron](bbf06e90-f943-4783-9572-b855719b301f.md) · *ft*
+- [Energy price rises drive construction costs higher](2dbbd373-8764-4e59-bf1f-7fa385846847.md) · *ft*
 - [Fed and ECB still behind the inflation curve](79de1ec9-2249-4757-a744-10cea1afe5e5.md) · *ft*
 - [EU lawmakers plan last-ditch effort to reject Brussels’ green investment rules](9d287d09-20d4-4dc6-bc93-79ce143f9f26.md) · *ft*
 - [From Ulysses to the latest fiction — a round-up of the best audio books](a506d193-a22c-4b45-a020-0c9fea461f21.md) · *ft*
+- [Metaverse ‘cannot escape’ UK online rules, say experts](fa34ddf1-03d9-4375-b38a-96f251fda98b.md) · *technology*
+- [UK tech sector seeks more listing reforms to keep IPOs rolling](363d8d3d-456c-4d73-b6ad-a9c778bdb2b5.md) · *markets* (equities, technology)
 - [The Trojan Horse Affair — promising podcast from Serial producers falls flat](74de7dc9-afde-4510-8a73-72cd50611ab7.md) · *ft*
 - [Avec plaisir! Five of the best bars for mixing business and fun in Paris](09de963e-a7d3-46f8-b69a-1e506d1d96d9.md) · *ft*
 - [Further reading](d82f2948-27c8-4e68-ab0a-f83239de5b5e.md) · *alphaville* (markets)
 - [What is ‘indivisible security’? The principle at the heart of Russia’s ire against Nato](84a43896-2dfd-4be4-8d2a-c68a5a68547a.md) · *ft*
 - [Ukraine: EU wrestles with how to inflict sanctions ‘pain’ on Russia](8f9a37aa-88c8-46f2-8eca-8cc4e2e61e6f.md) · *ft*
 - [Corporate lobbying ETF seeks to profit from influencing politicians](4d146d3a-196e-4df2-b92d-28b4565b6bf1.md) · *markets* (equities)
+- [Great Britain’s migrant crisis](ea5bf8ca-1544-4fe5-8b8d-3c199b6bc097.md) · *ft*
 - [Spotify apologises for Joe Rogan but refuses to ‘silence’ him](0272f25b-d1bf-42ca-8d3d-a70d217855bf.md) · *technology*
 - [Howard Marks’ Oaktree steps in where others fear to tread](165093a5-de65-44ce-8b26-3513a2b582dd.md) · *ft*
 - [Europeans talk to Russia while seeking back-up gas](57112757-b728-487d-bfca-9a5ca50bcab6.md) · *ft*
@@ -60,55 +88,94 @@
 - [Taylor Wimpey appoints first female chief, rebuffing Elliott’s push for outsider](466f7549-f672-4df1-806a-945a80333063.md) · *ft*
 - [Taylor Wimpey names new chief in shadow of Elliott](93ae1585-948f-4892-a7b9-fee5b074c9dc.md) · *ft*
 - [US stocks fall as traders consider central bank policy direction](44cc15c1-f3e9-465f-8add-4b239cfee382.md) · *markets* (equities)
+- [LV revives talks with Royal London after failed private equity bid](5d1ccee3-e6af-4f3b-9083-1bcc93c9e23e.md) · *markets*
 - [Charming BBC1 series Cheaters keeps the eye from wandering](a90ab183-1635-4800-ada0-207cd2efc4a3.md) · *ft*
 - [Rishi Sunak refuses to sign off NHS plan to clear backlog in row on targets](27084e6d-5ac3-4ed5-afe6-3745609ff31a.md) · *ft*
+- [FT Schools competition: How to make parliament representative](fb9aa2be-7d96-4792-b7f4-41b554d17d3b.md) · *ft*
+- [South Korea ditches test-and-trace strategy as Omicron cases surge](69c77f4d-6998-4863-966b-08ca91142dd7.md) · *ft*
 - [Australia is still firmly in ‘team transitory’](763fc021-f841-4110-9a55-61732909da40.md) · *ft-view*
 - [Could fine dining be the saviour of the department store?](650adfb5-7643-4c44-9a91-2a71973054e7.md) · *ft*
 - [Wall Street learns to relax about returning to the office](cf430bc8-569f-4e0e-8ae8-97f4ce497ef3.md) · *ft*
 - [Crypto platforms fear SEC’s new rules on exchanges](8b4ca1d3-bd1b-42cd-9366-4b0b1231be81.md) · *markets*
+- [Toshiba revises split plan under investor pressure](1c08f57f-c88f-41e8-a2f5-515c8378d5cd.md) · *technology*
 - [Walking with camels: a Kenyan adventure](b7d3776d-e793-45f2-9679-89137abd7737.md) · *ft*
 - [Can blockchain boost the carbon credits market?](de583d9d-35c9-460d-96d4-c7b7993c5d59.md) · *gillian-tett*
+- [When will the music stop?](f9eb639d-0d4c-4a9f-b4f0-2e2abad0f558.md) · *markets*
+- [Guy Hands/MoD: Terra Firma caught in quicksand of ministerial regret](cf01abf7-4a78-44b0-a3ae-a5584671b4a4.md) · *lex*
 - [US and Germany struggle to present united front on Nord Stream 2](d8216f03-904f-44ce-ac92-43969dd6adc4.md) · *ft*
 - [Putin, Ukraine and the madman theory of diplomacy](3d8b94e9-0db7-4aa5-ac6a-9fef2ce43ab6.md) · *ft*
 - [EU enters the chip subsidy game](e8559e54-33f7-47a4-8401-923fab88f219.md) · *technology*
+- [Culture change, CLO training survey, school diversity](29e063d5-3efd-4ae7-9d36-4883499a86f8.md) · *ft*
 - [Paper shortage delays Abrdn shareholder vote on £1.5bn deal](61ccf3a5-8fe6-4f80-ae77-cdb3b2d6a5df.md) · *markets*
+- [Chess: men win Gibraltar’s Battle of the Sexes as England’s talent impresses](551dbb11-d955-4af6-a129-4591454871c7.md) · *ft*
+- [The Bob Marley One Love Experience — waiting in vain for the magic](e090fb7a-e86b-4d5b-b9e7-cd8c9763021b.md) · *ft*
 - [US budget airline Frontier to buy rival Spirit for $6.6bn](b2b40966-7748-4889-8bfc-c200e0558d5e.md) · *ft*
 - [A-level and GCSE pupils in UK to benefit from ‘generous approach to grading’](812176a5-c180-4c17-84a1-2e3e73c0918e.md) · *ft*
+- [Tough US actions challenge Britain to step up the fight against kleptocracy](09ba6575-a34a-4060-91b7-1885c9c720fe.md) · *ft*
+- [ECB rate expectations sting Greek and Italian government debt](f01dd37c-1588-4454-be45-f98cb871a1dc.md) · *markets*
 - [The perils of ‘onboarding’ in a world of hybrid work](6bfd40cd-0b32-4cf0-b8c0-7ab01eaea633.md) · *ft*
 - [Google/PriceRunner: self-promotion spawns legal bill that is hardly frugal](a2325973-dd9b-4c08-beef-460c5fcca933.md) · *lex* (technology)
+- [Pets at Home: inflation means McGowan’s job is no walk in the park](b15016a2-f47b-4c43-ae35-45b95d76a22d.md) · *lex*
+- [Tyson Foods loves inflation](23d28d59-a965-44d6-9035-17188a87df30.md) · *alphaville*
 - [Wheel life: fashion gets playful this season](82a0543f-685b-47d3-a288-4ab1bd065bbe.md) · *ft*
+- [Electronic implants enable paraplegic patients to stand and walk for first time](d036b6c8-e5fe-4e3f-9ca0-8ef5ed1fd2ff.md) · *ft*
 - [One English council’s painful journey into investing](c4e7635c-4e3d-4651-9438-4cbe8964fbb6.md) · *ft*
 - [Tesla subpoenaed by SEC over Elon Musk’s ‘funding secured’ settlement](e0e7ba33-8827-49d9-85b4-8f371a9852be.md) · *markets* (technology)
 - [Spotify/Joe Rogan: push into podcasts brings publishing costs](48f5a24f-80a0-4816-8c3d-a941ead7ffd6.md) · *lex* (technology)
 - [US discount airlines: Frontier/Spirit merger may boost competition](c105599b-0513-4aec-b2aa-f1b83c3613a2.md) · *lex*
 - [Netanyahu trial delayed over claims police illegally deployed Pegasus](3033cb28-3b54-4fda-a9c5-a1217d04e83d.md) · *ft*
 - [Landmark Credit Suisse money laundering trial opens](3c52036b-f824-4897-8a78-0ccb69bc40ce.md) · *ft*
+- [Social media companies jump on the NFT bandwagon](211ba407-c633-4a66-a5dc-d3194f902420.md) · *markets* (technology)
 - [Omicron surge highlights different tactics in fight to contain the virus](14f23c92-74b6-4b65-ba63-ab96bc1dde5f.md) · *martin-wolf*
+- [Oaktree’s China deal is a positive sign for investors](373d94cb-b212-4c20-89b0-b8a84d36c11f.md) · *ft-view*
+- [Poland’s finance minister resigns after backlash over tax reforms](8621e189-8cda-46ab-8d68-f634954895a3.md) · *ft*
+- [Why investors should worry about a fightback against activist Elliott](0c1e2448-be84-42b9-8a52-91b86fd7e192.md) · *ft*
 - [Mastering the metaverse](d33e38b3-ce31-42a7-b354-13fc9b022ca8.md) · *technology*
+- [Who’s who in Downing Street after Boris Johnson’s reset?](4ce09b65-879a-4e4f-b815-5cc3a82daae8.md) · *ft*
+- [Saudi Arabia’s Public Investment Fund assigned debut credit ratings](16c4b507-91db-4901-9be0-770d30258db7.md) · *markets*
 - [Ex-Treasury minister Jim O’Neill slams UK government’s economic policy](7384a9e2-ee9f-4f10-b335-7d616ddc6892.md) · *ft*
+- [Lagarde signals ‘gradual’ shift in ECB policy to tackle record inflation](9d5583f8-fc26-4b43-b264-efbca959d857.md) · *ft*
 - [Boris Johnson insists Rishi Sunak remains loyal to his leadership](7669283d-4ae4-4b81-8663-5864a0ef5dcf.md) · *ft*
 - [Politics class: Boris Johnson loyalists appeal for more time for Downing Street reset](21bc311e-4a25-47fb-972a-8d0eeb82caa7.md) · *ft*
 - [Peter Thiel plans to leave board of Facebook owner Meta](82774b98-965d-4ed8-9876-cd250ed1448c.md) · *technology*
 - [FirstFT: Peter Thiel to leave Meta board and focus on politics](06f00d19-c3ff-4397-b16a-baccdbf474bf.md) · *ft*
 - [US and Japan reach deal to roll back Trump-era steel tariffs](1f4d1447-4613-4424-8f8f-bb64cdee7d4c.md) · *markets*
+- [Mobbing of Keir Starmer increases cross-party pressure on Boris Johnson](e24d3c7e-7bb0-4798-8802-96a3962c0903.md) · *ft*
+- [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](0955bfef-d2d7-46c4-a41d-419b50862693.md) · *ft*
+- [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](0b212b23-9dd2-4952-9d2a-ede6c7c4d60b.md) · *ft*
 - [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](0ce91091-2fab-4c75-83a7-421a2f0bcde2.md) · *ft*
 - [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](1995378e-a9ad-40ed-af98-da6b93d15ae0.md) · *ft*
+- [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](1ea3583d-a2ae-4266-a53d-97af450ce162.md) · *ft*
+- [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](3921aa46-394f-4c65-9d0b-5ba361a3fbba.md) · *ft*
+- [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](39d53961-5554-46ef-8037-a7c9f9dc82d4.md) · *ft*
 - [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](3e8d87e8-699c-4abf-8656-8cb5220e2f4c.md) · *ft*
+- [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](3ef5dd18-e7c3-4703-a4ce-3013ee976131.md) · *ft*
+- [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](426737c9-90b7-448d-8ed1-ea1c57226732.md) · *ft*
+- [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](437aaa93-fdb7-46a7-b46b-8ce04b3ad6bd.md) · *ft*
+- [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](4f3a3df4-8608-43aa-9057-cb62fcf80ba1.md) · *ft*
 - [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](56197c23-41ca-4117-a9e1-07b535899401.md) · *ft*
+- [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](592ca814-3a41-4d2a-bdd6-9c3369679911.md) · *ft*
+- [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](5a978967-d821-4ac8-854c-4b7c8f81f335.md) · *ft*
 - [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](685b9a43-5fc5-4d97-87ca-631888a60d1b.md) · *ft*
 - [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](6f00a0fc-af43-43d0-b4b9-29a43a823e96.md) · *ft*
 - [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](6fb09fcd-f392-43dd-b3f4-0ea79bd3d335.md) · *ft*
 - [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](7c55322e-d32a-49e1-9dd4-897ce0c087d2.md) · *ft*
+- [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](97da1efe-cfec-4629-b337-c0a791d140bb.md) · *ft*
 - [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](97ef3077-2750-4760-a0d5-e765a622a3fb.md) · *ft*
 - [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](b320a271-57d6-4b87-8a9c-410837d6d709.md) · *ft*
+- [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](b4cbe6fb-593f-4198-94f2-69af4ba55f31.md) · *ft*
 - [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](be376c09-6fef-4dd9-a823-d294e43e9a84.md) · *ft*
 - [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](c7f17668-5116-443b-8822-83fb18ce7fb9.md) · *ft*
 - [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](cb119af4-4a55-44ef-916c-2adf60b899ab.md) · *ft*
+- [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](ce8755a1-ca9b-4646-832d-8ad2f7433a5b.md) · *ft*
 - [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](d32216c8-4f1e-4835-baed-eb669bae3ab6.md) · *ft*
+- [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](d54873a8-6797-46b2-8ff3-2b4ebdb3865c.md) · *ft*
 - [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](d7967383-4e7a-4880-8d55-16ae94a29f56.md) · *ft*
+- [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](d80ba9ac-da63-4afc-b6e8-ca15cd8c14c3.md) · *ft*
 - [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](dec1d55c-7988-4e49-806a-fa533bb4c92b.md) · *ft*
 - [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](e17b3a07-5915-4def-81b0-fe6a730cdecf.md) · *ft*
 - [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](e934c143-1a91-4bd6-bc7f-f82273b37608.md) · *ft*
+- [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](eda7b0c3-04bd-4530-ba72-a79f259674ea.md) · *ft*
 - [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](f53339d2-f091-4925-8704-ae087268cbcf.md) · *ft*
 - [Live news from February 8: Peloton chief steps down, US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack, Macron says Putin gave him assurances over Ukraine](ffa76846-be35-415f-baf0-bdc1a1581bd2.md) · *ft*
 - [Correction: Tim Scott](c394c979-da2e-4223-a79d-6212007a11fb.md) · *ft*

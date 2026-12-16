@@ -1,51 +1,76 @@
 # 2022-02-08
 
-90 articles · [February 2022](../README.md)
+132 articles · [February 2022](../README.md)
 
 - [Letter: Look to other cities to cure San Francisco’s lawlessness](c054d3de-4686-4d36-b9bc-7cc72ff5fe61.md) · *ft*
 - [Letter: Correcting the timeline on Ukraine’s EU relations](d5d6882e-9647-4e4a-8153-bb4a2b5ae7bf.md) · *ft*
 - [Letter: BoE message is that wage increases are self-defeating](c33edbef-7c93-440b-801f-c38a8a35ec7d.md) · *ft*
 - [Letter: No 10 shake-up resembles deckchairs on the Titanic](7b035017-ef81-4ebc-b05a-f355c28a18dc.md) · *ft*
+- [Letter: Covid misinformation should not be dismissed](bebd7a21-c259-4363-9e7f-7693a06fc30f.md) · *ft*
 - [Letter: Britain must act on Russian oligarch money](d3090aac-9d64-43a6-bdfa-2e312e0fe182.md) · *ft*
+- [Letter: ‘Try listening to Rogan’s podcast’ seems good advice](b5982ac9-5ee1-4ed2-a6ec-45e4fa121b8d.md) · *ft*
 - [Letter: Don’t let worries over waste hold up nuclear power investment](6cb23661-9aaf-4d22-ae9a-a9a0900bb084.md) · *ft*
 - [India scales back corporate overhaul plans](8edea8b6-07a2-42a9-aa49-484bffe8c3c3.md) · *ft*
+- [Long Covid now major cause of long-term job absence, say quarter of UK employers](33444f29-bab1-4655-85b5-c0b1f68d9653.md) · *ft*
+- [UK consumer spending growth slows as rising living costs bite](0253ee88-c9eb-458a-8911-bb760d127d14.md) · *ft*
 - [British households offered free electricity to cut consumption](07c7575f-49a2-441f-b8fa-bd1eafef0f94.md) · *ft*
 - [Sri Lanka on brink of sovereign bond default, warn investors](09e1159f-9c45-4379-b862-98cb5e30a4da.md) · *markets*
+- [France says Vladimir Putin is moving towards de-escalating Ukraine crisis](4e39ea22-9981-4afb-8302-1055cd865e10.md) · *ft*
 - [Hong Kong’s ‘zero-Covid’ policy faces critical test from Omicron surge](95b6c7e8-2e54-47a4-a54d-9ff503a9f100.md) · *ft*
 - [Letter: Under Buhari, Nigeria has had Boko Haram in retreat](f21f9088-b2a6-4201-a280-6f3f520ede00.md) · *ft*
 - [Sanjeev Gupta’s Wyelands Bank says it has ‘no viable future’](d81d7fa1-d224-46fe-a454-f5de4a44b517.md) · *ft*
 - [Tata begins overhaul of Air India after Narendra Modi hands over state carrier](e2284a9c-87e9-4fc3-889d-2fa9aa47c472.md) · *ft*
 - [Covid, start-ups and tackling inequality](d8dbb2bf-8b77-47aa-97de-2b7faed3c4b4.md) · *ft*
 - [Wellbeing and fitness: the most rewarding runs in the world](83ae8d87-cf75-441b-ba66-11d9c7609a97.md) · *ft*
+- [Horatio Clare on the UK migrant crisis and Dover](c39d5458-0f81-4324-9eac-21dd87fdc9f7.md) · *technology*
+- [US streaming giants feel squeeze of regulation in Europe](bf70ada3-70fd-4fcb-b4e8-638bcc053025.md) · *technology*
 - [The law firm that perfected the Texas two-step](0119e8ae-0de4-43e2-a5b9-6bc8bca3c1e1.md) · *ft*
+- [US officials lobby European powerbroker on Big Tech regulations](c7a0d74c-9a10-4f5c-a381-2e60d3ea5a1f.md) · *technology*
 - [Inflows to Hong Kong ETFs double from 2020](1072572e-4e10-4f46-bfd6-6735dcaddf29.md) · *markets*
+- [Further reading](3160c6bd-af28-4f26-ae97-158c5cd68af0.md) · *alphaville* (markets)
 - [The Spanish paradox: why jobs are booming as the economy lags](4453e5ac-3490-4726-8caf-794440dc7183.md) · *ft*
 - [In unequal Britain, why aren’t there more Dick Whittingtons?](c81f8417-0156-47d0-b5ce-f27a970df55d.md) · *ft*
 - [Crypto platforms linked to surge in suspicious activity reports](0feb7f1d-5778-49a7-af05-70f41c08473c.md) · *markets* (technology)
+- [Grammy-nominated singer Arlo Parks: ‘I need brain food, I need dream fuel’](a4dc12f5-2fc3-46b9-8153-b2c04ce9ad1a.md) · *ft*
 - [Israel faces up to limited options on Iran](bf43d3ea-5700-4efc-9835-c8b35ae30a2c.md) · *ft*
 - [Covid vaccines: the race for a single shot to prevent new pandemics](fd1f1d63-d367-4d87-b003-bd334347c0aa.md) · *ft*
 - [Unruly Reddit prepares for stock market debut with ads deals](c4c01d86-85f5-49c8-9966-cbf935d834a2.md) · *markets* (technology)
+- [Ukraine’s border force invokes Churchill as Russian troops gather in neighbouring Belarus](ca9bd13f-fdbb-4d1c-8691-77cacacfd9d5.md) · *ft*
+- [Women spoke up, men cried conspiracy: inside Axel Springer’s #MeToo moment](0317edd2-cf37-4d32-9e03-e7288904126c.md) · *ft*
+- [Beijing’s mixing of geopolitics and the Winter Olympics comes at a cost](317378eb-b663-443b-9e6f-c69acead8ebc.md) · *ft*
 - [Happy places: where FT readers go in London to find joy](389350f6-d4f1-473f-97a7-7dd83f844644.md) · *ft*
+- [The BBC at 100 — the past and future of a British institution](18881a2e-63f8-4f66-9a5f-ac0c8ae0c552.md) · *ft*
 - [The UK migrant crisis and Dover](33d8d551-3c39-4097-9894-7e895b28dba5.md) · *ft*
 - [EU to embark on semiconductors spending spree](5e2216dc-e984-45c5-962e-6369de7219f3.md) · *technology*
+- [The message from rising real rates](05a2a8b8-b51e-4c60-bd95-58fcaaebe049.md) · *unhedged* (markets)
 - [Ex-BofA lawyer jailed in Hong Kong over police assault allegations](644c0ca2-32a2-47f3-bea2-0b4c49b6365c.md) · *ft*
 - [Chinese healthcare stocks sell off after US adds companies to ‘unverified’ list](2501ffe8-0a31-4e9d-bd46-d6e20206ea5e.md) · *markets* (equities)
 - [BNP lifts payout target after annual profits jump](1f54b220-a08a-41be-ba0e-0e67b32d74ad.md) · *ft*
+- [BP rejects calls for UK windfall tax after biggest profits in eight years](999f719f-7561-4dfa-adb5-def8e58ea35d.md) · *markets*
+- [Myanmar activist warns Telenor that sale will endanger junta’s opponents](046b8dad-4591-44aa-b8b3-67828f26ad9a.md) · *ft*
 - [Activist investor steps up campaign to oust Peloton’s leadership](998c4512-0f12-4bb5-95da-1ca685915fda.md) · *technology*
 - [Tui forecasts summer holiday demand close to pre-pandemic level](968a9103-5528-48e4-88a1-81c76f481fb9.md) · *ft*
 - [Eileen Gu’s gold at Beijing Winter Olympics ignites celebrations in host country](db6bb162-1392-4dae-ace6-66d9391d51dd.md) · *ft*
 - [Ocado warns international investment will hurt profits](fddc0916-b1e0-4a57-9c25-993101566962.md) · *ft*
 - [BP reports highest profit in 8 years](4c2db757-7a7d-4315-a25c-5f312655f1b5.md) · *ft*
 - [SSE upgrades profit estimates after gas powers performance](267f64ef-bacc-4ff7-a224-8618989f8087.md) · *ft*
+- [Government bonds drop as traders contemplate central bank direction](4f6245bd-1029-4a31-8357-2920839f0ed0.md) · *markets* (equities)
 - [Australian LNG group unveils giant outback carbon capture reservoir](52c5ec23-30eb-44fd-a170-39d13000e81b.md) · *markets*
+- [Science must trump politics on UK inclusion in Horizon Europe](8289ad91-d69a-4071-81e5-c5053343b510.md) · *ft*
+- [Peloton chief to step down after activist campaign](33c8306c-abad-41f6-874f-e95bb23c6460.md) · *technology*
 - [Prague’s new private museum is electrifying](b4e94640-ea7a-4ba1-ac84-bb4caee5445f.md) · *ft*
 - [East Asian galleries flock to Art Basel’s online fair, OVR:2021](855d9f46-75e4-4ca6-9bf8-30b771d17d16.md) · *ft*
 - [Adenrele Sonariwo is leading Lagos’s art-world charge](023622ea-6adf-4748-9e6f-5af924488409.md) · *ft*
 - [Antonio Tarsis — from favela streets to Art Basel](7ffdd848-bdb7-4549-8e24-a0834b621b75.md) · *ft*
 - [Instagram doesn’t know what to do about your 13-year-old either](f2fff2a2-5062-4cc6-9814-69c560f39105.md) · *technology*
+- [Art Basel OVR:2021](b3555ac9-29e5-4b4d-84e8-ac1dce5154f1.md) · *ft*
+- [Boris Johnson criticised by Commons Speaker over Keir Starmer claim](21acfc54-d151-4c18-a2ca-8b4dc9a8090b.md) · *ft*
 - [The FTAV quiz: the results](130ba5ec-40af-497a-833d-ef033c3e8ca7.md) · *alphaville* (markets, technology)
 - [SoftBank: US IPO would compensate most for $66bn Arm deal fail](cb2f47ab-429a-4724-b47d-f78c1325d70e.md) · *markets* (lex, technology)
 - [What can Wordle’s success teach game developers?](ab3c8f49-8a4e-4a18-ba7c-93de1b471259.md) · *ft*
+- [Nigeria needs a new kind of politics](3a5b8509-c3be-4976-9ac7-24777e3de11f.md) · *ft-view*
+- [Ofgem admits failings in oversight of UK retail energy market](43abc48b-f9cd-4fed-b369-3f55a6cd52df.md) · *ft*
+- [Why is Jeff Bezos such a terrible dresser?](a6ce9a0b-d09a-4881-a712-4151465b3b78.md) · *ft*
 - [A Class of Their Own — absurdist tales of tutoring the super-rich](9736ab34-1884-4ef2-ab0b-82de1aa1aa0a.md) · *ft*
 - [Pissarro — Impressionism’s overlooked outsider](fdd9f19f-e5f0-4d4b-a5d7-6f93b719e1c2.md) · *ft*
 - [Northern Ireland police engaged in ‘collusive behaviours’ with informants, report finds](50664fb7-25c2-4b0a-82bf-79475746e6cf.md) · *ft*
@@ -55,6 +80,9 @@
 - [Sequoia and Silver Lake fund crypto infrastructure start-ups](3bdbde8d-64b1-40cf-89ba-21b276c192c5.md) · *markets* (technology)
 - [French trade deficit in goods hits record level despite economic rebound](6b591768-9555-4a6a-87ff-da52b4ba4502.md) · *ft*
 - [Pfizer’s 2022 outlook falls short of Wall Street’s lofty expectations](9e46b8f6-201e-4c38-91ee-13acfc7ef913.md) · *ft*
+- [Consumer goods get on their bike](9d501946-322a-4763-ac99-c315417aeb2e.md) · *alphaville*
+- [Oscar nominations 2022: Netflix’s The Power of the Dog leads the pack](d9000eb2-11ec-40af-aa8f-2e5f654bde4e.md) · *ft*
+- [Economic sorrows come in battalions](b3ce49d0-1718-4edc-a100-012efdb068f8.md) · *martin-wolf*
 - [UK moves to stop children watching porn on social media platforms](bf67a94c-5a78-4dcc-aa78-d8ca4557d44a.md) · *technology*
 - [Demolishing our past is vandalism in the name of regeneration](6e76e6bf-ec60-43ff-bedf-bb8f10473a92.md) · *ft*
 - [Do hard seltzers make sense?](7e8f6080-90ee-4359-91b2-16ebf0c9c8f0.md) · *ft*
@@ -63,11 +91,15 @@
 - [The EU must decide how to limit the use of spyware by member states](d8231ec7-5c44-42fc-b32e-30b851f1c25e.md) · *technology*
 - [The Poem: ‘Maize’ by Olive Senior](e47eb8bf-61e8-4403-8bf0-ffdb3c954a32.md) · *ft*
 - [France’s Iliad bids for Vodafone Italian business](fec2c98f-fa9b-48ce-a633-4b69247d5592.md) · *ft*
+- [Aluminium nears record high on supply disruptions](353605ab-e495-4a82-be06-357f45b4b5af.md) · *markets*
 - [EU launches €43bn push for chip factories as shortages hit manufacturing](afbee42b-ba06-49c7-a053-7263e1a4c228.md) · *technology*
 - [US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack](2d50d5ed-b652-4667-833d-9e2533a61555.md) · *markets* (technology)
 - [SoftBank looks to bypass UK in favour of Nasdaq Arm listing](8e1ca412-da98-4a59-9a9b-431e13b0f800.md) · *markets* (equities, technology)
 - [Peloton/Amazon: sale would be healthy exorcise for zeitgeist peddler](e11e2fe1-69af-4913-843e-8eafbd562e94.md) · *lex*
+- [Euro bond markets risk getting carried away](0bb35912-a75a-4ea5-8e0e-9efa6aae570e.md) · *ft-view*
+- [Arm left in Nvidious position](b6309218-c6b7-42b3-b4f4-a66422504312.md) · *markets* (technology)
 - [NHS waiting lists will grow for 2 more years, health service admits](a3413758-d961-4ec3-8ea3-4384f4ca6d11.md) · *ft*
+- [Mrs (alleged) Bitfinex hack has a fascinating online footprint](5edfef68-7d35-4445-ba7c-629f692bd394.md) · *alphaville* (markets)
 - [FirstFT: Fauci: The full-blown phase of the pandemic is nearly over](0116f0f1-e905-42cd-935f-96cd903c4ce3.md) · *martin-wolf*
 - [Get ready for the four-day working week](f4c4e01a-c9ee-40e9-a6f5-e95b38839f42.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](06eb2ff3-4210-4117-950c-fe78a55622c6.md) · *ft*
@@ -76,14 +108,21 @@
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](2aa8c3a2-ce4b-48cc-8a75-ad9f27d1ef20.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](2beea749-f8dc-4291-8850-fe4c677af589.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](2fb9cf24-1195-4635-8ab6-a0f5777236fc.md) · *ft*
+- [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](308010fb-bbea-4d8b-aa1c-4ee2b4ec171e.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](343bf306-787b-417a-8068-cc060647539a.md) · *ft*
+- [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](3c3053b4-6b72-47cc-9fc0-d2e686570572.md) · *ft*
+- [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](440b4c03-eb73-42a9-8a1c-34bf1539e255.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](4640b68d-9ad6-40da-9b11-e6857455713c.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](56e07a8c-fa59-4022-9445-20f2037a2c3b.md) · *ft*
+- [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](59034d7f-ab57-41e0-a538-60c8e6cc12bb.md) · *ft*
+- [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](5aefa063-7c58-4c4f-b961-3c82528eac36.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](6113abc6-3fd1-491d-9e08-564c440bdb18.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](626ca8b8-7c07-4e35-b44b-6186d0d36a06.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](63440d8a-45e1-4f2d-9f8e-4df2985ff480.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](68de34ec-32ac-4df9-aede-7e8c0057ddb6.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](6ef92e5c-4a9e-4a32-a70e-4fd6e5387a7d.md) · *ft*
+- [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](771bca39-1103-45a7-9b77-9df1c853133d.md) · *ft*
+- [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](7984e19d-d6ff-4b88-97ce-abcdb899f66c.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](7adb1285-d1b1-4816-8130-84c8265553f8.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](7df89126-17fe-44e6-8c4a-48fe401712d2.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](840ff185-101d-4fb2-bd36-084ade2fad41.md) · *ft*
@@ -91,4 +130,7 @@
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](8fbc454d-8f7b-44a5-b5ec-1ee3dbd86249.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](95a3dcb1-54de-4242-9e74-bca996605f76.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](9f24e98c-ccb8-4d9e-b1c1-16bf091d8daf.md) · *ft*
+- [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](a04844ed-e511-4f77-b6eb-3f43b5bc6aa1.md) · *ft*
+- [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](a8e3130b-5a9b-4a0e-95cf-5cddc681a6e3.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](e44af7ad-4499-422c-ad6f-03061844aded.md) · *ft*
+- [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](efe7988c-b694-4a5f-8f47-ecd2e2732e5b.md) · *ft*

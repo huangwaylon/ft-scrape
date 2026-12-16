@@ -1,11 +1,12 @@
 # 2022-01-26
 
-156 articles · [January 2022](../README.md)
+159 articles · [January 2022](../README.md)
 
 - [Letter: The figure missing in EU gas market analysis](64b577c2-7813-427b-add2-fc860cff1e86.md) · *ft*
 - [Letter: Putin’s ‘near-abroad’ is akin to US Monroe Doctrine](30752f03-fb1f-4230-a6fa-5b59b2959489.md) · *ft*
 - [Letter: Applying Pynchon’s logic to long-term interest rates](294d53b6-93ab-4b3e-bfcc-e4c893d796c5.md) · *ft*
 - [FT Crossword: Number 17,002](a8f7491a-650f-4b7c-9ef9-913386448ee4.md) · *ft*
+- [Police to investigate Downing Street lockdown parties](1c8afa88-61e0-4b2e-979a-b438a407e616.md) · *ft*
 - [Letter: Why BBC licence fee freeze feels like political revenge](777ef60c-a64c-4220-9f11-b61edcb61fed.md) · *ft*
 - [Letter: Include the marginalised in Fed’s digital currency plans](c48770e3-bf5d-4e26-88c7-5aa8d79b5168.md) · *ft*
 - [Letter: Western sanctions on the Taliban risk a humanitarian disaster](b038dec2-a49d-46d5-b187-3dd7216a2931.md) · *ft*
@@ -93,6 +94,7 @@
 - [Arm’s fading deal hopes aren’t a victory for Britain](0847b59f-3579-452d-bac4-42b34b4f1c6e.md) · *ft*
 - [Titillation trumps subtlety in sex-tape saga Pam & Tommy](4d306296-6c49-4c51-a29d-a3d4894c5c01.md) · *ft*
 - [ONS to resume publishing detailed inflation data after prices criticism](3b64e477-6a0b-4ab4-a549-bdb331a7c239.md) · *ft*
+- [US-backed forces regain control of Syrian prison after siege](ec08f5d0-bd96-4d19-b0b7-6b9caed2d490.md) · *ft*
 - [Ocado deploys lightweight robots in battle with delivery start-ups](7545d1e4-4e85-46ff-9908-4f253a775b81.md) · *technology*
 - [Mattel wins back rights to ‘Frozen’ and Disney princess toys from rival Hasbro](af06256b-135c-4eb9-8cb9-9fce4a5fc038.md) · *ft*
 - [James Murdoch in talks for stake in India’s Viacom18](659568e7-ab67-4722-a80e-3fbe0a2cc45b.md) · *ft*
@@ -104,6 +106,7 @@
 - [Oaktree scuppers Evergrande restructuring plan by seizing ‘Versailles mansion’ plot](5d82c807-ca1f-4101-b515-e0f53f9503ed.md) · *ft*
 - [UBS targets US millennials with Wealthfront acquisition](382aad01-ed32-4832-9e20-27b019db8918.md) · *markets*
 - [Mattel: princesses cannot guarantee a happy ending](df248d8f-e27d-4b2f-9861-bbefebf5e90c.md) · *lex*
+- [ECB warns European lenders on Russia sanctions risk](e195353f-00f6-4a21-93eb-f06590ed7ac8.md) · *ft*
 - [Chips fall to five days’ supply](48c44813-e5a2-4fe2-a984-8bd4ae2e0ded.md) · *technology*
 - [Western solidarity on Russia needs German support](47f27d39-480c-4793-9960-fd73a920f72d.md) · *ft-view*
 - [Italy’s business leaders talk climate change with Vladimir Putin as Ukraine crisis heats up](da18b7ef-467a-415e-ae3e-07afaf812543.md) · *ft*

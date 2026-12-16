@@ -1,25 +1,44 @@
 # 2022-02-06
 
-21 articles · [February 2022](../README.md)
+40 articles · [February 2022](../README.md)
 
 - [Tokyo reckons with the memory of its notorious ex-governor](8c3874d6-ee64-4f6f-a87b-5ef1c8361f4d.md) · *ft*
+- [North Korea: ‘Kim doesn’t just want more missiles, he wants better ones’](e50ceab9-6203-4af5-ba1b-18a304603728.md) · *ft*
+- [UK engineer Renishaw expects chip crunch to last another 2 years](c47e68a2-0b21-4d9e-a17f-e77439e385a0.md) · *technology*
 - [The jungles, urban or otherwise, to explore in 2022](174255f4-7290-4b76-aed5-4074c2667291.md) · *ft*
 - [Omicron sparks European health staff shortages but spares ICUs](dfea2eee-cc89-44bd-bad0-de04741cd179.md) · *ft*
+- [Pandemic teaches Go Ape’s co-founders the value of employee ownership](899b0b7f-a724-4183-ae03-c62c00f33b1e.md) · *ft*
+- [Private equity groups hunt for Hollywood deals to cash in on streaming boom](8ab84caf-fc4e-4e78-b117-19df8ebb2fc4.md) · *markets* (technology)
 - [China companies try to list in US in test for regulators after clampdown](bd9c7d38-896e-4db5-8894-1420778a0436.md) · *markets*
+- [Employers beware: hybrid work weakens loyalty](abcb36c9-9099-44f9-bcca-7cc723e53d20.md) · *ft*
+- [Moving house: stay-at-home trend may hurt economy — and your mood](cbcb2049-b317-4d96-ad34-03505450b2c5.md) · *lex*
 - [Indian arrest of prominent Kashmiri journalist provokes outrage](8026f44e-a717-4a29-8d97-a9b636777084.md) · *ft*
+- [Will the momentum in rising US consumer prices finally slow?](b1388204-49b2-4413-91c5-aea124e3cdc5.md) · *markets*
 - [‘Texas two-step’ outcry risks ending fee bonanza for law firm Jones Day](de1da1ea-d19a-4f2d-a790-8ff45368d7d1.md) · *ft*
 - [Beijing Winter Olympic athletes complain of Covid quarantine conditions](8ead6fc6-8f50-476c-a57b-e4d7d7e335a8.md) · *ft*
+- [If you go down to the gallery today... you’ll find lots of fairytale pictures](010c70a3-7707-45ff-a45a-f75ac76e1bf2.md) · *ft*
 - [Afghanistan’s unnecessary plight](a9834725-572f-4f00-aa46-07ba45be8b33.md) · *ft-view*
+- [India declares 2 days of mourning after Bollywood star’s death](79c30b23-a3d7-4fea-a8ad-b50d64e629b7.md) · *ft*
+- [Pedigree chums? Dogs in the office prove divisive](b25d8001-3ca5-4927-a990-7027acc6e4cc.md) · *ft*
+- [China and Russia’s hypersonic weaponry threatens US early warning system](7d566088-7d25-4fde-9b02-311f86eb845e.md) · *technology*
+- [The levelling-up white paper is a necessary call to arms](19c28c15-cd88-40b6-bd7a-15115b624ef5.md) · *martin-wolf*
 - [Corporate corruption in South Africa demands global action in response](29e192d3-a8dc-4be7-a80f-b006fa4091f1.md) · *ft*
+- [Bond market signals room for Fed to raise rates without stalling economy](43612e00-ca6b-4435-bb22-a0985cd97bb1.md) · *markets*
 - [EU seeks to curb gas costs if Ukraine crisis hits energy supplies](907c85e0-7cbe-4eea-a725-db601895a84e.md) · *ft*
 - [Olaf Scholz heads to Washington to shore up Germany’s credibility over Ukraine](605091aa-6d9c-4960-85a6-7d2872590876.md) · *ft*
 - [US and France discuss Ukraine ahead of Macron-Putin meeting](61cbb9ef-ddf0-43c2-b7bf-50256bf3cc5b.md) · *ft*
+- [Pedro Castillo tries to stabilise Peru’s government with new shake-up](c150119f-b229-42d6-8e33-3499a2339d78.md) · *ft*
+- [Why vintage seaplanes are taking off](cb8fa4f8-72eb-484f-8765-c37279184c8c.md) · *ft*
+- [Dutch central bank head calls for ECB to raise interest rate in fourth quarter](0e8df222-8a88-4709-ac13-74bbc67c46ff.md) · *ft*
 - [Joe Biden must confront the left’s cultural over-reach](96678d17-4b41-4058-beea-6fb0708df475.md) · *ft-view*
 - [Donaldson gambles by pulling the plug on Northern Ireland’s executive](70a1db58-369e-4e90-9e85-fcb67ea6bc0f.md) · *ft*
+- [A week of significant political and cultural milestones](1cf9c0b7-cb1b-49c1-8282-458f96a80aa1.md) · *ft*
 - [Economics class: Bank of England’s Andrew Bailey dishes out tough love to British public](2be3c499-0557-4af2-9e60-eb71b4f9cb7c.md) · *ft*
 - [Geography class: Five takeaways from the UK’s levelling-up plan](3d41e2e4-ce15-485a-bf6e-75196e5f30c8.md) · *ft*
 - [Westminster council calls for curbs on Airbnb-style lets](3f553a29-89af-4d10-af36-dd27b6ab1f38.md) · *ft*
 - [UK social background remains a barrier to reaching top jobs](4e838d87-cb70-4e07-9d80-b2663d7948ce.md) · *ft*
+- [Rising cost of living leaves 4.7mn Britons struggling to feed themselves](eb1998ce-9bc0-4839-a95a-c10641f9ffcc.md) · *ft*
 - [Credit Suisse securitises yacht loans to oligarchs and tycoons](1a09d4e6-e3d6-40f9-903f-2771ad7e4e0a.md) · *markets*
 - [FirstFT: US warns Russia could invade Ukraine ‘as soon as tomorrow’](4f84f3f3-4168-45b8-a4ab-78705213c408.md) · *ft*
+- [Business class: Amazon and Nike evaluate separate bids to buy Peloton](51e661f9-17be-4ad1-b40d-aca717e99528.md) · *ft*
 - [‘Net zero’ plans by some of world’s biggest companies accused of falling short](db335e32-74a6-48e5-94c8-7c6394100dc9.md) · *ft*

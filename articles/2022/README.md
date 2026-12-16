@@ -1,8 +1,9 @@
 # 2022
 
-4646 articles · [all years](../README.md)
+6585 articles · [all years](../README.md)
 
 | Month | Articles |
 |---|---|
-| [February](02/) | 1310 |
-| [January](01/) | 3336 |
+| [March](03/) | 74 |
+| [February](02/) | 2967 |
+| [January](01/) | 3544 |

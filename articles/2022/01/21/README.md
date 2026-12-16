@@ -1,6 +1,6 @@
 # 2022-01-21
 
-118 articles · [January 2022](../README.md)
+129 articles · [January 2022](../README.md)
 
 - [FT Crossword: Number 16,998](f6eac6b8-71c3-4c4d-a52b-058a4fe3a1c9.md) · *ft*
 - [Letter: Washington metals list is a make-believe intervention](7d1ac16f-805f-4844-8bef-a9dca89a3c6d.md) · *ft*
@@ -13,8 +13,10 @@
 - [UK consumer confidence plunges over rising living costs and inflation](c0f812e1-34e6-4eeb-bb01-f738634f3b2f.md) · *ft*
 - [Jack Ma’s Ant Group implicated in corruption scandal by Chinese state media](aac4b040-e349-4feb-9030-bc49ab568c22.md) · *technology*
 - [UK state pension payment system ‘not fit for purpose’, MPs warn](b6895106-625a-44b3-aefb-2e72e03a8e76.md) · *ft*
+- [Britishvolt secures £1.7bn funding for North East battery plant](96020ff3-4c01-41f7-9618-894fd65018d2.md) · *ft*
 - [Thailand’s Bitkub plans crypto expansion in SE Asia](0aa3acff-e6c2-4482-8761-991f76cee7f7.md) · *markets* (technology)
 - [DeepMind co-founder leaves Google for venture capital firm](791b9a30-3a84-4d9e-b9fa-22dd1cbb2455.md) · *technology*
+- [Australia turns to backpackers as Omicron devastates workforce](484d5c9a-826d-46da-a6ad-8003cfca01ff.md) · *ft*
 - [US charges Belarusian officials with piracy over diverted Ryanair flight](3d9c9e9a-e5d2-466f-89da-86a9a678a274.md) · *ft*
 - [UK foreign secretary calls on allies to curb rise of Russia and China](30a43d6a-4467-4bfe-9949-78d0dad4db4e.md) · *ft*
 - [Letter: No sympathy in pork pie town for Tory defectors](8b951d26-72d3-4b90-9a06-70b76a1e8895.md) · *ft*
@@ -33,9 +35,11 @@
 - [Russia raises pressure by sending more troops to Ukraine border](cdd4c096-b534-4b8b-a546-36fac89f66e6.md) · *ft*
 - [Unilever bid fiasco ramps up pressure on managers to deliver plan B](7a1d6f47-90e0-4639-aed7-3817d4c18ed0.md) · *ft*
 - [António Horta-Osório attended Euros final during London Covid breach](760cd19b-300e-412e-a23c-0415a05028d0.md) · *ft*
+- [Scientists lambast EU over gas and nuclear’s ‘green’ energy label](928ad46d-ffd8-41b1-b327-c8eb2354b88c.md) · *ft*
 - [Before you scoff at crypto losses, what’s in your portfolio?](3d71cda4-c399-4dff-afaf-57ff655f59bd.md) · *markets* (equities)
 - [What Cameo knows about celebrity](7d40e262-52e8-4180-9300-472346adec3a.md) · *technology*
 - [Investors turn to Europe in search of stock market bargains](38b56e27-a3d2-4dfb-a3fb-6f3c6aed36a5.md) · *markets* (equities)
+- [Hard truths about the gender pay gap](83751e6c-544c-4a16-851a-e05f18506afa.md) · *ft*
 - [Why birdwatching is better than binge-watching](f2d908bb-198e-4b09-942b-b992565e4c9e.md) · *ft*
 - [Activision workplace scandal turns gaming giant into prime target](96801e40-a949-46f7-893f-4c1d8235f7db.md) · *technology*
 - [Debit cards, electric cars and ghosts of technology past](6757e5e1-1efb-49f5-8c15-8e38f037e8c9.md) · *ft*
@@ -57,9 +61,11 @@
 - [We are running out of good companies: list more frauds](2ea64ced-2465-4a9d-a3ae-8e21a3fce2c3.md) · *technology*
 - [Bitcoin drops to six-month low as investors dump speculative assets](28286423-66a8-432d-8a1e-b37fd5e2a74d.md) · *markets*
 - [Biden bids to reboot faltering presidency as he marks one year in office](98b128b5-d722-4425-8391-7f74764d5b68.md) · *ft*
+- [US and Russia plan more Ukraine talks after Blinken-Lavrov meeting](c237a37b-eeca-45b1-99b2-746c9d10a059.md) · *ft*
 - [FT Weekend Magazine Crossword Number 573](cbd1f120-1e58-4de1-81fd-136e7e255fd8.md) · *ft*
 - [Robert Gates: Putin has overplayed his hand on Ukraine](31a6f5b0-402d-4a84-bf3b-8c72a254eb81.md) · *ft*
 - [FT Weekend Quiz solutions](c2889cfb-a75e-4fa7-9cad-6daa3314b489.md) · *ft*
+- [Why nothing can redeem Neville Chamberlain](2305d86e-95c7-41cb-b5f2-b1774b6ea430.md) · *ft*
 - [The dangerous allure of the garden party](42c421b0-beae-4edc-9b07-40eaa26d9b78.md) · *ft*
 - [Memphis state of mind: the world of Ettore Sottsass](84b2d13d-4b27-4cf0-ba87-0daad664e0bb.md) · *ft*
 - [Who caused the UK’s housing crisis?](3fbd23e9-1330-4514-a849-5a0d7577d167.md) · *ft*
@@ -88,9 +94,13 @@
 - [Do garden climbers have you climbing the walls?](5b6a6069-a376-4425-b3dc-a01fdfb7f78c.md) · *ft*
 - [Qatar Airways escalates dispute with Airbus after jet maker scraps $6bn order](9a0adbbc-5546-4dc5-a987-8b71360eb50a.md) · *ft*
 - [Boris Johnson’s desperate ‘red meat’ ploy](00db4fc5-3f3e-4c0c-abc1-5d9e471fe109.md) · *ft-view*
+- [Arctic air mass settles over US north-east, causing chaos and cutting power](9496fc02-6159-43eb-bc27-af84601673a0.md) · *ft*
+- [Intel to invest $20bn in new Ohio chipmaking complex](86480e82-e469-4f26-b2eb-ebe922dfbd2b.md) · *technology*
 - [Dozens of people killed in Yemen air strike](7555244a-e78b-4226-98a7-61a5db8319ed.md) · *ft*
 - [BoE policymaker hints at more interest rate rises in the coming months](356b9570-f71e-40ff-b60a-f61b216a769c.md) · *ft*
+- [Investors’ Chronicle: Capital, Marshalls, Superdry](8708e3cf-8530-4a4f-8381-cf2f23156826.md) · *ft*
 - [Directors’ Deals: JD Sports chair in January sale](dc63a455-3df8-4a56-bc6d-89be9c868a9f.md) · *ft*
+- [Closure of UK tax offices in rundown towns undermines levelling up agenda](94e51777-f8d7-4433-b031-aa7ff5186387.md) · *ft*
 - [Netflix: don’t tune out just yet](a60e3c1c-c14b-489d-8b2e-12e5f4226745.md) · *lex* (technology)
 - [Omicron clobbers UK high streets](f8bfbfbc-e416-4173-8b4b-fc708c2133dc.md) · *ft*
 - [Baltic countries to send anti-tank missiles to Ukraine](18cda234-a731-47cd-a664-7ec10ef095df.md) · *ft*
@@ -119,4 +129,5 @@
 - [Mike Ashley makes £10m claim against Amanda Staveley over Newcastle Utd deal](dc7c9d26-74c1-47c5-bd2f-89a280a5b3e7.md) · *ft*
 - [Dispute with priest threatens to mire Oxford college in scandal](52f6faa6-820a-4526-bdbf-21b8a84f66b2.md) · *ft*
 - [Covid rapid test makers race to meet overwhelming global demand](f3eeeafc-62a5-4a50-997c-e478456bd56f.md) · *ft*
+- [Morgan Stanley pays James Gorman $35m in 2021](4cb8a88b-544a-4794-8753-b53641c60a82.md) · *ft*
 - [Civil servants face growing pressure to return to offices in England](ecdb64f9-5491-4e28-80f3-d74562191f34.md) · *ft*

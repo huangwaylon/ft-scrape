@@ -1,39 +1,60 @@
 # 2022-01-31
 
-125 articles · [January 2022](../README.md)
+172 articles · [January 2022](../README.md)
 
 - [Letter: Questions for Colombia’s comeback candidate](167b9dab-9ddd-4b7a-a972-08f9708a5b40.md) · *ft*
 - [Letter: What function do hedge fund short sellers serve?](86ecad67-5bea-4ee5-8ad8-a8f28b3112c6.md) · *ft*
 - [Letter: My headmistress could teach our politicians ethics](7b224458-ca9e-49c8-9a90-24d49453cafa.md) · *ft*
 - [Letter: Jobs and investment are key to any Tunisia analysis](39a3837b-07f7-4e8b-8e58-2d618be37762.md) · *ft*
+- [FT Crossword: Number 17,006](bcf11dd7-6f7a-4d5e-80bd-6f18fee8b661.md) · *ft*
+- [Letter: Why a ‘value bridge’ is an imperfect measure of buyout returns](f441d033-21b1-44d7-9f0b-3b066a0cce6b.md) · *ft*
+- [Asian economic growth to outstrip Americas and Europe](e84f3a9e-e806-4719-aa80-2e447232911f.md) · *markets*
 - [Chinese ski hub buried in debt after Beijing Winter Olympics building spree](16ab552b-2c7e-4e32-9c77-c293270b5cd1.md) · *ft*
 - [UK devolved governments attack Boris Johnson’s post-Brexit plan](7dc8c707-71c6-4c85-ab3d-04464f5d16b9.md) · *ft*
+- [Letter: A nod to another film on Beach Boys’ co-founder](e34b7e0c-bbf3-4947-8aae-fd396fc450e5.md) · *ft*
 - [Letter: Neutrality is price Austria paid to end its occupation](0c978a0a-367e-4c0d-a4de-0bcf0d4cc3ef.md) · *ft*
 - [Tui raises €500m fund to finance new hotels](8f45929e-4509-4c36-940f-2d86e638c85e.md) · *markets*
+- [Bank of England predicted to raise rates for second time in quick succession](e18aa92f-1596-4e5d-95ad-92da9cc3174d.md) · *ft*
+- [Polish your storytelling skills to win a pay rise](09ce507b-914a-4988-9a56-cf5181e1678d.md) · *ft*
+- [The paradox that leads professionals into temptation](057203f9-23d2-4b42-b50a-dc4071759679.md) · *ft*
 - [Three ways to ensure health tech innovation benefits all](8ac18a30-7554-41b2-bc28-cca2e37965ee.md) · *technology*
+- [Abrdn banks on £1.5bn ‘no brainer’ acquisition of Interactive Investor](f6f7fd5c-0e9a-4482-b25e-9767634477f4.md) · *markets*
+- [Air taxis: flight of fantasy or truly set for lift off?](d12b3b28-5472-4905-bc4e-4e116b2ff498.md) · *technology*
 - [Graphene start-up wins backing from UK Treasury and CIA-linked firm](f2dab63b-01aa-4922-bf65-23fc91f3afcd.md) · *technology*
+- [Can these women save Savile Row?](0516de77-ee67-4d8d-98bc-95890b19c26e.md) · *ft*
 - [Ukrainian city braces itself for war](9bbb16f7-ed87-4e00-a410-d1803395d184.md) · *ft*
 - [Kenyan mothers-to-be get the healthcare message](ef5c791a-288e-4e20-92a3-64bc684f1577.md) · *technology*
+- [Africa’s health-tech start-ups find support from incubator cash](ff6329f5-463b-44ba-bcf6-4f7277f86bfa.md) · *technology*
 - [Covid crisis offers lessons in digital health and data responsibility](c2092e65-b639-4396-9e59-4d93e2e1e1d1.md) · *technology*
 - [Winners and losers emerge from lingering US supply chain crisis](76791405-3750-4965-a42a-8e0969564de1.md) · *ft*
+- [Big Tech jockeys for position in scramble for health data primacy](aaf800be-53ec-4360-8f06-1a60ce6cf3a3.md) · *technology*
 - [Are data trusts a suitable stewardship model for the developing world?](4283c38f-480e-4ec7-9a8c-453b09a2b5d5.md) · *technology*
+- [Brazil’s battle against Covid quack remedies](ec93cfd2-aa1a-443f-a1ec-695675a20e2f.md) · *ft*
 - [This Is Dating — first-dates podcast offers nuance, not cringe](92189638-3ace-431d-b19d-b2c3480e2c30.md) · *ft*
 - [Rise of tracing apps highlights threats to civil liberties](7b6f91c3-8324-467b-953a-d5325a5aacd3.md) · *technology*
+- [Germany’s Russia problem: Ukraine crisis tests new government](b02434fc-b00b-4e6b-8fc8-218601eb18ec.md) · *ft*
 - [Further reading](c1420390-664f-4405-af71-70ea56d8145d.md) · *alphaville*
 - [Freshfields hands out extra bonuses to private equity lawyers](48b46c1e-7245-400a-99cd-38070fe69628.md) · *markets*
 - [Investors are shunning China’s once-hot consumer tech start-ups](25ae00fa-8913-4cdc-ba14-7b011a8c9928.md) · *markets* (technology)
+- [Scandi-noir, Russian London and a rogue Navy Seal — a round-up of new thrillers](5dfc65c2-7e4c-4199-8835-6c6abe6bd150.md) · *ft*
 - [Shutting out Russia from Swift system would not be a surgical strike](e2e1748a-32c6-4ca9-85d8-3a384eede156.md) · *ft*
+- [‘Pandemic of the unboosted’: low US Covid jab uptake piles pressure on hospitals](03aa46e2-ac3a-4c16-82be-431ea4c43e58.md) · *ft*
 - [Online therapy start-up aims to reduce stigma of mental health in Middle East](0d1dd836-1ae4-459a-81b9-4b4a4759821d.md) · *technology*
+- [Pillow talk: the best ‘sleep programmes’ in London’s top hotels](a92baae6-3541-4583-8ea1-fef593b4f982.md) · *ft*
+- [The best cold-weather workout gear](dc76dfab-38c4-4b32-9df2-3caca2f55fd4.md) · *ft*
 - [Spain urges Nato to retain focus on southern security challenges](0beba28d-de12-447b-ba5a-a82cd42b4290.md) · *ft*
+- [How to bridge the digital divide in healthcare](f2039cbf-c7fb-453a-8827-fb77a6ad8fdb.md) · *technology*
 - [Ukrainian city braces itself for war](2beb7f8c-559f-4118-992f-3f6c2868bc05.md) · *ft*
 - [China sets the pace in adoption of AI in healthcare technology](c1fe6fbf-8a87-4328-9e75-816009a07a59.md) · *technology*
 - [Brazil demands for diversity boost black patient-focused platform](7cd65178-589a-4a97-9620-1132de376008.md) · *technology*
 - [Telemedicine in photos: Covid and virtues of the virtual view](ce1d4c48-927b-4ba6-809a-ffbbedc1a33e.md) · *ft*
 - [Pakistan start-up looks to break taboos around menstruation](e1bc10d8-d25b-45e7-93a3-43a024c80cd4.md) · *ft*
 - [Pandemic-led healthcare advances raise ethical and political hurdles](99f5e5e0-b169-48b0-b13f-0635897051f6.md) · *technology*
+- [Young people must be given a voice in crafting their digital health futures](db9d7adc-d318-47f5-b5ea-79b4c6bd7b60.md) · *technology*
 - [Mexican platform advances digital diagnostics in Latin America](90564d73-8268-4160-8201-baa7140d143e.md) · *technology*
 - [The dark side of digital devices for children and how to beat it](a79ba357-ace9-462d-a09c-3d99f2019f7d.md) · *technology*
 - [Robots give surgeons a helping hand](2c47aaba-29e3-4f6a-b1ef-6037fa68513d.md) · *technology*
+- [Afghanistan telemedicine provides much-needed link to global help](de0ebb1d-39dc-4904-8919-6197671ee414.md) · *technology*
 - [Mary Beard’s Forbidden Art dissects 2,000 years of censorship](cc5c221b-7cf0-4c8b-82a6-22dd9bcd6219.md) · *ft*
 - [Covid losers outnumber the winners among leaders and nations](9d5f3496-b091-4bcd-ac4b-6cf3c6916803.md) · *ft*
 - [Edel Assanti gallery — from secret launch to London player](fdcd731d-9d3d-4ec3-bcfd-6ae50d2096d1.md) · *ft*
@@ -42,18 +63,26 @@
 - [Draghi staying on strengthens hand of EU fiscal reformists](13b539ed-3782-4a67-8925-da89b22cf9c4.md) · *ft*
 - [About that big Fed pivot . . .](3bf4af71-cf1f-49c8-8ec5-c559037111ab.md) · *unhedged* (markets)
 - [World’s first DeFi ETF to launch in Brazil next month](2d00d0e4-0297-484d-aaa5-069bf4df64b7.md) · *markets*
+- [Lossmaking Ryanair turns to discounts as Omicron dents bookings](ec4c25d6-ab05-461b-8c24-db1a1328b04d.md) · *ft*
 - [Ryanair warns of ‘hugely uncertain’ end to Omicron-disrupted year](a0ba9ad8-9587-47cf-8c3f-0cef896e7f7f.md) · *ft*
 - [Wall Street stocks end session higher as traders await tech earnings](8ef067b4-3b4e-4765-9b2d-e879c29f0de7.md) · *markets* (equities)
 - [UAE intercepts missile attack from Yemen](dd6452ea-5316-4b26-af34-d5f7e973cc46.md) · *ft*
 - [Crypto risks ‘destabilising’ emerging markets, says senior IMF official](45ca2229-485e-4043-b709-deda943e9ddb.md) · *markets*
+- [Schools digest: Ukraine, Plant-based meat, Climate champions call](e6117c0e-5958-4649-a543-199a45a01157.md) · *ft*
+- [Purplebricks swings to loss as UK housing market cools](dc32d31b-43f8-4b0b-bf01-7f36ad9f0050.md) · *ft*
+- [Constellation snaps up 20% stake in UK car dealer Lookers](1db78689-63be-4612-967a-99117ec58371.md) · *ft*
 - [North Sea dealmaker Andrew Austin to buy stake in UK gasfields](66e8d62a-5772-4c77-a2a2-12b9d0dfda5c.md) · *markets*
+- [Hong Kong minister resigns after Omicron karaoke party scandal](e953f0f3-aeb9-4fd4-9c4b-9f4324705e9d.md) · *ft*
 - [Future classic supercars](35bcc459-c261-4357-9130-9a81b619f599.md) · *ft*
 - [US plans sanctions against Putin’s inner circle in case of attack on Ukraine](baa50a17-5f6b-47f3-8b79-5667ec6d78ac.md) · *ft*
 - [What is Nigeria’s government for?](c4025da8-7951-4ed1-bccd-5d546f86786c.md) · *ft*
+- [Compulsory jabs for NHS England staff goes out to review](cf385bd9-b90a-4c07-aee5-6e4063156501.md) · *ft*
 - [Stalin’s Library by Geoffrey Roberts — stacks of power](af83a4c8-966a-4bcc-8fb1-bb4cd1fc8752.md) · *ft*
 - [In challenge, there is opportunity](85ba680d-6e23-4a84-b0f0-cd30505b1659.md) · *ft*
+- [Nestlé’s move to clean up the chocolate trade](246cc767-8513-4cf4-be6c-5f9c6d19f4b5.md) · *markets* (gillian-tett)
 - [The international cult of Vladimir Putin](da08b08c-eac3-4586-abe3-c3691cb54f44.md) · *ft*
 - [Archaic financial plumbing of global trade needs a refit](403ae56c-9b0f-40bf-9d42-c4f68fb68af9.md) · *ft*
+- [Libor trader acquittals: Wall Street criminal convictions still tough to win](ff2cff0e-3550-4347-bbb9-1b42ffed377c.md) · *markets* (lex)
 - [Ukrainian police arrest suspects over alleged ‘mass riots’ plot](7ce051bf-4356-439b-8cea-8ffec4f76620.md) · *ft*
 - [Eurozone regains pre-crisis GDP level despite winter slowdown](294c604e-05af-4b4c-b799-287a54f844e4.md) · *ft*
 - [Ethics of gift-giving, what MBA students want](8fb7a825-c099-45c8-b1d2-3b008eec7b86.md) · *ft*
@@ -64,18 +93,24 @@
 - [Mali expels French ambassador over ‘outrageous remarks’](7b7ddd65-d7c4-4d43-a3e3-67df24d22afe.md) · *ft*
 - [FTX valued at $32bn as blue-chip investors pile into crypto groups](a8714df8-a408-48de-a2a9-c5295332a0be.md) · *markets* (technology)
 - [UK law firms: intense competition makes for magical realism](3714055c-90e9-4a1b-b490-a1aadaa13ad4.md) · *lex*
+- [Chess: unbeaten Carlsen dominates Wijk but regrets wins that got away](cdc5e8bf-7094-4ef3-b544-a8892cd01640.md) · *ft*
+- [UAE to introduce corporate tax rate from 2023](184522cd-b549-41de-946f-1ace28c39213.md) · *ft*
 - [Ryanair: near-term uncertainty remains](f0c7b753-43af-4b71-843e-3376300327ba.md) · *lex*
 - [Jaguar Land Rover narrows losses as production picks up](80621323-1d24-4e75-b369-b623578c2118.md) · *ft*
 - [Practically perfect pocket tech](945ab97b-ae83-43a1-8a2a-4fb39c7c1ee3.md) · *technology*
 - [Levelling up must look beyond the policy levers of Whitehall](6be54f8f-6336-4fe3-8c75-0ed0f72d26a2.md) · *ft*
 - [The Sue Gray report annotated](b76eb191-8013-4295-8fc0-3cbc3383cd24.md) · *ft*
+- [Poor face choice to ‘heat or eat’ as British energy price surge looms](cc960e4d-a1f2-48b7-b506-a7ffbfc63fff.md) · *ft*
 - [German and Spanish inflation stays high to increase pressure on ECB](0a64f5c6-bf24-4307-9a2b-a720ed676185.md) · *ft*
 - [UK plan shows how not to deal with labour shortages](7c67f8bb-afb6-4d03-b88f-fd870d872c17.md) · *ft*
 - [Wintershall Dea/BASF: Russian gas IPO offers little spark](8441a1f1-8f0b-45dd-bc48-bc7ba256c4b7.md) · *markets* (lex)
+- [JPMorgan dips its toe in payments across the pond](fed307fc-aa17-4a5c-a690-00f9a89b212a.md) · *markets* (technology)
+- [Leading Vodafone shareholder signals support for activist campaign](5ff46517-dcf0-4c81-9373-c417c82b56b5.md) · *ft*
 - [Eurozone economy back at pre-pandemic level](23c66b71-557d-4aa5-92cd-80f8bdb1d242.md) · *ft*
 - [An indictment of Boris Johnson’s Downing Street](3138745a-3cec-4e19-86af-49b11d1caa75.md) · *ft-view*
 - [Elliott/Vista/Citrix: going back for seconds risks indigestion](9cfb26bb-878c-4cd5-9c62-9d2a9ac94b8c.md) · *markets* (lex, technology)
 - [Italy displays its dysfunction with presidency race](5e9f3106-3c5f-4dc3-aea7-c3906ad12579.md) · *ft-view*
+- [Omicron sub-variant BA.2 more infectious than original version, says study](e375b377-6f1b-4bf8-b6f7-9dce20908e72.md) · *ft*
 - [Russia responds to US’s Ukraine proposal as diplomacy shows signs of life](2078cf3a-d5fb-460f-b98a-a3b1eb0087fe.md) · *ft*
 - [Networking with BT and Vodafone](89bca57e-f35c-4048-a82c-2602cfce6033.md) · *technology*
 - [Unrepentant Boris Johnson shows Tories he is not going to change](9ca17c71-d4b5-46c9-81a6-0820d2c3c73b.md) · *ft*
@@ -83,12 +118,15 @@
 - [Boris Johnson fails to impress Tory MPs with ‘train wreck’ Commons performance](0a14abc6-d5f8-4add-9644-ef2f0eb0ea76.md) · *ft*
 - [Boris Johnson accused of manifesto ‘breach’ over EU regional funding](84020f49-0b90-4fe5-93be-e0f069c88afe.md) · *ft*
 - [Sony buys Bungie for $3.6bn as dealmaking sweeps gaming sector](f34d42bb-776a-4163-b881-b0ede4f38301.md) · *technology*
+- [UK faces calls to tackle ‘dirty money’ as it targets Kremlin-linked oligarchs](17decdab-653c-4c36-846a-0f0368a7bca5.md) · *ft*
 - [The five things you need to know about Sue Gray’s ‘partygate’ report](3a8d74e7-1a02-4c7d-8d10-48452f369e4e.md) · *ft*
 - [FirstFT: US stock markets endure worst January since financial crisis](d97b005b-cb00-4e71-b6e8-2848bc5ee002.md) · *gillian-tett*
+- [New York Times buys internet game phenomenon Wordle](029701be-0095-4601-9610-dc96a4bd5cf9.md) · *technology*
 - [Peru’s prime minister quits in latest blow to leftwing government](4bd223ac-82a4-4ab2-b54a-496213b5cf15.md) · *ft*
 - [Former Which? boss tapped for interim chair at City watchdog](a32cf58f-028a-4159-adab-c5248981be2d.md) · *markets*
 - [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](00d64f4b-8114-4b2a-b2b4-fa4138ae5cdb.md) · *ft*
 - [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](04ca7441-e76e-4fb4-8bff-036d4ee94e27.md) · *ft*
+- [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](0582b07b-6830-400c-bab4-ebd206701c3f.md) · *ft*
 - [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](06d9f713-2cf2-4b31-b81f-adc478659946.md) · *ft*
 - [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](0ed8ecd1-51bb-4cc0-a528-df1acb6ade32.md) · *ft*
 - [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](1d0cef04-6619-4f12-9f69-73c5fb9fa44d.md) · *ft*
@@ -97,8 +135,10 @@
 - [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](3d315199-835b-4a22-8b02-e4c8a8779951.md) · *ft*
 - [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](3d793597-be32-4ddf-b2e7-ff3222f1f33e.md) · *ft*
 - [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](3e10b0e5-6cc1-4943-83f4-0a6626f6e179.md) · *ft*
+- [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](4aeddf04-b230-40eb-804a-08e701a4fe84.md) · *ft*
 - [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](4eb89f51-eb87-4f17-9394-cb7494d07590.md) · *ft*
 - [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](53450987-8b37-4cad-91e9-64f1cf317395.md) · *ft*
+- [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](5e528882-48e9-433a-91c9-930ee82d5842.md) · *ft*
 - [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](636b67f1-3f27-4cae-9159-44b8fb8650ce.md) · *ft*
 - [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](68c612a0-6f4c-47da-a0b8-ee2a7777afe1.md) · *ft*
 - [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](6a4d51ab-94b7-4dda-ba87-10b8fa13d954.md) · *ft*
@@ -118,12 +158,19 @@
 - [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](b4c9dc11-fa9c-4548-b50d-4ce5d42428bb.md) · *ft*
 - [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](b6d34c34-b6e5-4ab8-94cf-3f490048ba47.md) · *ft*
 - [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](bcaeed03-18ee-4975-85b1-1a5d70b63ab2.md) · *ft*
+- [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](c329fafb-b36a-496b-aa2d-2fd51eeefe69.md) · *ft*
 - [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](c349a2a0-5c3f-4ad5-9296-709aab791f8b.md) · *ft*
 - [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](c8097ce0-783d-4c36-b28c-2afabdc25522.md) · *ft*
 - [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](c82f151b-bfde-4a49-9409-9aab31b233dc.md) · *ft*
+- [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](cdc335b9-ef71-47c1-83a4-08c675fa0d48.md) · *ft*
+- [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](ced34a60-a746-40a3-8618-eb2132af8e40.md) · *ft*
 - [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](d325ee4a-7f96-49cb-8121-b3015d514e20.md) · *ft*
 - [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](d8bf8321-7f49-4a38-8c4c-2022050a2f21.md) · *ft*
+- [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](de280a5b-2cd8-46f0-a61b-d254e25f0ba4.md) · *ft*
 - [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](ea8a3b99-85ab-4b37-9cb1-31d045f02dc1.md) · *ft*
+- [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](ebaad9e7-db03-48be-8ff9-21d0ab54fa94.md) · *ft*
 - [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](ececea15-4edd-4b8a-907f-dce115f105f1.md) · *ft*
+- [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](ed92f189-dd20-4ace-bad9-b5a2c00b2002.md) · *ft*
+- [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](ef75ec43-136c-45b9-99a9-d5eefa32ca3c.md) · *ft*
 - [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](f5e32320-96eb-4d5d-bea5-126059be0b2e.md) · *ft*
 - [Live news from February 1: Pfizer seeks authorisation for Covid vaccine use by young children, Tesla to fix software on thousands of cars, Boris Johnson issues stern warning to Russia following talks with Zelensky](f78181cd-dd38-4ccc-a78c-b21a0e5e97dd.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-01-16
 
-65 articles · [January 2022](../README.md)
+67 articles · [January 2022](../README.md)
 
 - [The great Japanese toaster problem](f2876863-6f59-487e-8e9e-95ce6f82b0b6.md) · *technology*
 - [China’s zero-Covid policy poses challenge for manufacturers and supply chains](2fc48ac3-5328-4dc5-b8e6-efa52b050b59.md) · *technology*
@@ -44,9 +44,11 @@
 - [Correction: Bridgewater](8825e274-25a8-450e-85eb-3d36e39c4d33.md) · *ft*
 - [Business class: The great Japanese toaster problem](0c1e6eb0-d78c-48d1-9d4f-a4fbe914993a.md) · *ft*
 - [Benjamin Netanyahu seeks plea deal avoiding jail time but risking political exile](5caa6bce-3fee-417b-af1d-cc5763a50023.md) · *ft*
+- [Live news from January 17: Moderna chief says combined flu and Covid vaccine available in 2023, Yemen’s Houthi rebels strike UAE, China’s Xi defends ‘common prosperity’ reforms](0ee54a22-2020-4dc0-8336-e969aa16e08e.md) · *ft*
 - [Live news from January 17: Moderna chief says combined flu and Covid vaccine available in 2023, Yemen’s Houthi rebels strike UAE, China’s Xi defends ‘common prosperity’ reforms](1ae601cf-a2ea-40df-bfbc-85f1f68aa326.md) · *ft*
 - [Live news from January 17: Moderna chief says combined flu and Covid vaccine available in 2023, Yemen’s Houthi rebels strike UAE, China’s Xi defends ‘common prosperity’ reforms](20175787-e19c-4b6e-8768-e750a4ae0a4b.md) · *ft*
 - [Live news from January 17: Moderna chief says combined flu and Covid vaccine available in 2023, Yemen’s Houthi rebels strike UAE, China’s Xi defends ‘common prosperity’ reforms](29165fac-e1b2-4807-a61a-a24cff36dfc9.md) · *ft*
+- [Live news from January 17: Moderna chief says combined flu and Covid vaccine available in 2023, Yemen’s Houthi rebels strike UAE, China’s Xi defends ‘common prosperity’ reforms](2a8f84a5-7e70-45a9-8196-e3d2b12bcb0b.md) · *ft*
 - [Live news from January 17: Moderna chief says combined flu and Covid vaccine available in 2023, Yemen’s Houthi rebels strike UAE, China’s Xi defends ‘common prosperity’ reforms](2f7f87e4-c37e-4a54-841a-0c099cc2054c.md) · *ft*
 - [Live news from January 17: Moderna chief says combined flu and Covid vaccine available in 2023, Yemen’s Houthi rebels strike UAE, China’s Xi defends ‘common prosperity’ reforms](328e3763-51a0-47b8-b4ff-52181edc3d93.md) · *ft*
 - [Live news from January 17: Moderna chief says combined flu and Covid vaccine available in 2023, Yemen’s Houthi rebels strike UAE, China’s Xi defends ‘common prosperity’ reforms](3e25af14-9688-4038-ab3b-6bf7e6c37348.md) · *ft*

@@ -1,8 +1,9 @@
 # 2022-01-20
 
-140 articles · [January 2022](../README.md)
+152 articles · [January 2022](../README.md)
 
 - [Letter: China’s main problem is its shrinking workforce](10512acb-3337-44ff-b86d-8381a85cbe61.md) · *ft*
+- [Letter: Russia’s desire for a buffer state is not a bad outcome](e7700af7-2525-490b-ac6d-a4e52dcf2c12.md) · *ft*
 - [Letter: It’s data that should be in all future annual reports](f955c6b5-ef19-4078-8a03-35b792dcfccf.md) · *ft*
 - [Letter: Brussels mantra hinders essential investment](5d7cbd7a-a0f2-4afb-aeff-c02ecaead6d4.md) · *ft*
 - [FT Crossword: Number 16,997](cba3446c-46f5-4c34-8d35-3e9f3271d428.md) · *ft*
@@ -12,6 +13,7 @@
 - [University regulator cracks down on ‘poor quality’ courses in England](537f6b95-780f-47ed-b7d4-c1c42acf7b38.md) · *ft*
 - [Kazakhstan crisis challenges Beijing’s reticence to interfere abroad](a12d8bad-523b-48ec-8433-b48d2d4e4b88.md) · *ft*
 - [Leon Black accuses former Apollo lieutenant of attempted ‘coup’](da3ae062-1b7c-41f5-ab78-07a7c6989379.md) · *markets*
+- [Rebellion against Boris Johnson in wake of garden parties scandal](d42ae4a7-416e-4612-b5cc-9a8c23349ce8.md) · *ft*
 - [Letter: Why Ukraine says actions by Moscow violate a treaty](332e095a-d98a-43be-aa59-a44dbcb5be31.md) · *ft*
 - [Letter: How the US settled debts from Revolutionary war](099a4db1-c890-46f3-8987-c6e94e26d387.md) · *ft*
 - [Why Lloyd’s cannot be sentimental about its iconic City building](1129d4c6-9bc9-4753-b65e-d9475eab93ca.md) · *ft*
@@ -28,6 +30,7 @@
 - [The ‘S’ word — synergies — is back](5a83f23e-37d0-4b07-87bd-06ebe4642754.md) · *ft*
 - [Lord Paul Myners: a robust and sharp witted chair who took on Philip Green](802ffa47-a3a3-4859-90eb-f070e71f492f.md) · *ft*
 - [Martin Freeman is a jaded policeman in BBC1’s The Responder](3cf46baf-edba-484c-90b5-9a3b09fec491.md) · *ft*
+- [Moscow’s ‘Fortress Russia’ strategy](e54853e0-d34a-470b-a5af-f447558662e9.md) · *ft*
 - [My friend, the anti-vaxxer — by FT readers](60ab5d40-fa98-4151-94d5-b9f62245cf82.md) · *ft*
 - [Emigration and low growth fuel Portugal’s demographic crisis](f62c0921-a479-4030-baf7-12013f4f1df2.md) · *ft*
 - [Top Wall Street banks paid out $142bn in pay and benefits last year](9bdef7a6-69f1-4f42-b27d-74dd34db4804.md) · *ft*
@@ -53,10 +56,14 @@
 - [Biden’s N95 mask giveaway prompts fears of supply crunch](65866436-e5fa-414e-8b48-c09d860888ef.md) · *ft*
 - [Mario Draghi’s reformist premiership nears its end](cd2b90f8-dbb2-4256-bfbc-e49881b31097.md) · *ft-view*
 - [Robbie Williams to sell trio of Banksy works](a2bc8e42-612f-45ea-a26d-c95c333c3418.md) · *ft*
+- [It’s still wrong to panic on US inflation](5895d056-885d-4013-ab91-2c17b773505a.md) · *ft*
 - [Homebuying hurdles in the post-Brexit age](94fa4f7d-4cd3-4a10-b636-995e961870c9.md) · *ft*
+- [Five Tuesdays in Winter, by Lily King — tales of tenderness and turmoil](fa073622-b304-49c4-a99d-1a514bca7534.md) · *ft*
 - [Tamara Rojo’s Raymonda — a bold updating](97b04c15-a002-489f-a054-54ce9c91dcaf.md) · *ft*
+- [How to keep your inheritance tax bill down](6b357b98-d71b-4c3c-a0b1-099dd39db264.md) · *ft*
 - [Why America is dangerously polarised — and Europe is not](5655ab7c-1152-414e-bd22-67acd06c5c51.md) · *ft*
 - [Boris Johnson’s team accused of using blackmail against rebel MPs](087364f6-de0a-4f0b-bb23-02bee760dd3d.md) · *ft*
+- [Episode 71](6e811736-1816-424c-b63f-9181833e81de.md) · *ft*
 - [America is overdosing on the apocalypse](12007f60-4744-4f57-97ba-e0b0708b6a3b.md) · *ft*
 - [Facebook owner Meta dives into NFT digital collectibles craze](2745d50b-36e4-4c0a-abe0-e93f035b0628.md) · *markets* (technology)
 - [China needs a new growth model, but that requires serious reform](b7eaafe4-6f28-44d0-91a2-65492736bcc2.md) · *ft*
@@ -87,6 +94,7 @@
 - [A Journal for Jordan — Denzel Washington’s drama raises hot-button issues](04dc05e8-876c-44b6-965a-f2f777d9500c.md) · *ft*
 - [Belfast — Kenneth Branagh’s ode to childhood innocence](01aff5d2-ad9c-4558-8b8f-5d16e2c04be9.md) · *ft*
 - [Nightmare Alley — Guillermo del Toro’s pointlessly deluxe morality tale](384f5eb5-ee9b-45b5-aba0-2cf36375f9e9.md) · *ft*
+- [Five ways to reduce EU-UK trade friction](f63397e8-db92-447e-9ce9-fd7d75882326.md) · *ft*
 - [Judge calls for probe into how criminal gang obtained Covid loans](30c46654-4ecd-4201-8a00-c91998486293.md) · *ft*
 - [UK energy bills set to rise just as global gas prices fall](31beb89f-e611-424b-abdd-4fbe96d7a12e.md) · *ft*
 - [Backlash over Hong Kong’s hamster cull shows dissent is still simmering](ce04d6c1-ccbc-4865-8439-16081b997656.md) · *ft*
@@ -105,6 +113,7 @@
 - [Who are the Tory MPs plotting against Boris Johnson?](e77a7ec6-c921-48ae-b126-beb25e821832.md) · *ft*
 - [Serbia pulls plug on planned Rio Tinto lithium mine](423077d0-949e-4793-81a8-ee8e2982623e.md) · *markets*
 - [FirstFT: Biden hardens warning to Russia after Kyiv says no attack is ‘minor’](709e0e0f-8efb-4474-a426-9879cab5b4c1.md) · *gillian-tett*
+- [US wades into spat between China and Lithuania over Taiwanese office](e646155d-6d8c-482a-8dfb-e4ef7d081bd8.md) · *ft*
 - [Netflix warning on subscriber growth sends stock plummeting](fea461d6-e3e0-4016-a641-fca87e59d019.md) · *markets* (equities, technology)
 - [Correction: GlaxoSmithKline](c4e4618c-f68d-4656-9eba-dce3a994bddb.md) · *ft*
 - [Correction: Frances Haugen](8fb8f96f-de06-4b79-8d62-353a57a3dc7b.md) · *ft*
@@ -113,6 +122,7 @@
 - [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](10f7f851-6125-4f01-94db-9b7260a01775.md) · *ft*
 - [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](2c3671cd-5f28-4609-b501-4e94d41e3f9c.md) · *ft*
 - [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](33cafe54-3f58-4c57-801d-1ede78e003bb.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](3a395f24-8631-4f01-9f33-92fee4af0bdc.md) · *ft*
 - [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](3c7fa683-874e-45ec-b240-4c8598be1481.md) · *ft*
 - [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](47fc5695-4e79-4416-89e0-eb5e804e1036.md) · *ft*
 - [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](4dce8de2-20f6-49f9-b3b5-0faf8e320bca.md) · *ft*
@@ -124,6 +134,7 @@
 - [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](61a6c9fa-1bf3-4d48-8b7a-5635ccee9ac2.md) · *ft*
 - [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](72c62161-7e5d-43d8-ba50-507caceca0dc.md) · *ft*
 - [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](7a37d891-db34-43a6-9ec9-ac9e0a5a1477.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](9851b933-c2ea-45e5-89a9-a7e9136c801f.md) · *ft*
 - [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](b4450088-f5ca-4418-a6c1-126046b170e1.md) · *ft*
 - [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](b8a3c00c-9d01-4a9c-8835-b77709983029.md) · *ft*
 - [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](b9eedf30-0851-480f-b13d-4900918a83ef.md) · *ft*
@@ -139,6 +150,7 @@
 - [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](d1fb848d-cd24-4448-a85f-a90e8c1ae32f.md) · *ft*
 - [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](e492b60e-78d3-44f9-9fa5-29320b5100a8.md) · *ft*
 - [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](e6e7f163-eb4f-4c23-9f48-d8b4eddd0b54.md) · *ft*
+- [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](ec493919-a5c7-410c-910b-3c3524f732fe.md) · *ft*
 - [Live news from January 21: Global stocks notch worst week since 2020, US and Russia plan further Ukraine talks after Blinken-Lavrov meeting, BoE policymaker cautions on wage and price expectations](fa228b1e-053a-4684-80c6-6c257dc9cb3f.md) · *ft*
 - [JPMorgan pays chief Jamie Dimon $34.5m after record profits in 2021](409aed5f-4bc2-46d7-b518-799108310b03.md) · *ft*
 - [UK government mired in more scandal as PM Johnson denies blackmail allegations](7858c95b-89b3-42b3-ba41-a8484a8f9e75.md) · *ft*

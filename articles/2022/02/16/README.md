@@ -1,49 +1,121 @@
 # 2022-02-16
 
-45 articles · [February 2022](../README.md)
+117 articles · [February 2022](../README.md)
 
+- [FT Crossword: Number 17,020](20444da8-dfcd-489e-8205-a90fbc60ecdc.md) · *ft*
+- [Letter: Choice of McCarthy makes a Peloton sale less likely](057e3ebb-101b-40eb-b502-cb6ed0dc27d1.md) · *ft*
+- [Tensions still simmering over Ukraine and Russia](3307deeb-6331-40a6-864c-7d170e5d6688.md) · *ft*
+- [Letter: Stick with Adam Smith’s enlightened self-interest](dc36cb2b-9d26-4b90-9a19-c2df5a0c4897.md) · *ft*
+- [Letter: Companies should engage with all their stakeholders](ddf07919-b3b6-4c3a-8ae0-0abf730784af.md) · *ft*
+- [Letter: What’s the evidence people want to work fewer hours?](c133b749-6789-40d2-b285-5e9ef5c0496d.md) · *ft*
+- [East-west divergence in central bank action will not last much longer](dac41e5d-275f-4792-aaec-af09b16415cd.md) · *markets*
+- [Letter: Anti-Putin sanctions must target military and defence industry](acf116ed-5255-4cbb-8c95-7bc62bdddd20.md) · *ft*
 - [UK car industry calls for binding targets on rollout of electric vehicle charging points](17ae441e-3d94-474a-81b0-f0360edc4928.md) · *ft*
+- [L&G to plough £2.5bn of pension cash into homes for rent](91f12a59-1f13-4c54-9e43-9c7fd93ba513.md) · *ft*
+- [Letter: Here’s why more disclosure in private markets may fail](7d2da400-8c90-454e-ae91-b50dbd343c23.md) · *ft*
 - [Letter: Soviet threat to invade Poland is inexact parallel](1dcb9bea-3548-49b5-9b73-ec83013c2c13.md) · *ft*
+- [Virtual internships were a learning curve — now the future is hybrid](14246bc6-420c-4f23-b4d3-adc70c6c4077.md) · *ft*
 - [Forget the housing boom, who wants to own a housebuilder?](e8dff977-e3e3-4858-96e7-5521f97434aa.md) · *ft*
+- [Nine of the best fitness trackers](2b0b6541-cd10-4fdf-b6d8-c4039f01fd2c.md) · *ft*
+- [Soaring oil prices put US shale in a bind](3fea1716-4ad8-4615-8c53-032f7d0f78ca.md) · *markets* (equities, technology)
+- [Top finance watchdog urges west to ‘think twice’ about Russia sanctions](d7cec75e-5d2c-4115-8179-5f172951b8ef.md) · *ft*
 - [Rail commuters’ anger at flexi fare pricing](198787d0-1e9b-4834-af46-5aac6bc2f7f8.md) · *ft*
+- [Soaring oil prices put US shale in a bind](e7ee56a9-0ed8-4cfe-b099-61ac1bcfb9ba.md) · *ft*
 - [Joe Biden’s petrol problem: president eyes gas tax cut as pump prices soar](5c93a55f-1d34-48d5-b96a-ae3ded5e491a.md) · *markets*
 - [Eric Schmidt creates $125mn fund for ‘hard problems’ in AI research](68a4ba34-9785-411c-b7f6-3a9ae2f37cd6.md) · *technology*
 - [San Francisco’s unified front on mask wearing begins to fray](24531a22-d3db-4ad9-9825-008ca9d34974.md) · *ft*
+- [How Unilever’s tea business became a test of private equity’s conscience](0deba2c8-4a94-442e-8268-31586a5fb1ab.md) · *markets*
+- [Postcard from the Pic du Midi: astronomical heights](5c21ec5c-64e1-4851-a14d-a15815842f3f.md) · *ft*
 - [Poland prepares for possible influx of refugees fleeing Ukraine](b4459bba-e5ae-4219-b03b-da14182a1b7e.md) · *ft*
 - [Merck struggles to win European approval for Covid antiviral pill](2cf0b6cc-b07b-4ff9-a833-42eb1798a576.md) · *ft*
+- [PE pay ruins bankers’ day](db741383-4a84-4b08-a992-17a93dfd64d4.md) · *markets*
 - [Further reading](40356b6b-9dca-4c75-9ebb-8ad3aa748e8e.md) · *alphaville*
+- [Xi Jinping intervention raises threat of ‘more draconian’ Hong Kong Covid measures](ced5ff02-6999-44e6-b9c9-611c17ebf6bc.md) · *ft*
+- [EU parliament support for Ukraine hides mixed views on Russia response](d058d6df-2d09-473f-a914-12f191b77434.md) · *ft*
+- [Rent inflation will stick](90fb6b6d-b85e-4235-a1c3-1df5c2a12630.md) · *unhedged* (markets)
+- [UK inflation climbs to 30-year high of 5.5%](5f46f163-7371-422d-a5d8-c0d59d517e21.md) · *ft*
 - [China makes Olympian effort to cut pollution but remains short of WHO standards](afa10e7d-e575-4822-b50b-dcd0b3e74d78.md) · *ft*
 - [Australia’s top LNG group says unable to plug gap if Russia cuts off Europe](c17849c5-85f4-4cd5-8de9-1cc79abd4681.md) · *markets*
 - [Heineken chief warns cost inflation is ‘off the charts’](345f9779-b455-46af-aece-70b27fcd75df.md) · *ft*
+- [Global financial watchdog calls for ‘urgent’ action to contain crypto risks](5be86187-1b79-4eb9-8272-116d001dec17.md) · *markets*
 - [Indivior considers additional US listing](3d29148a-0a29-4243-8ed6-cb8bddbaf29b.md) · *ft*
+- [US stocks bounce back after release of Federal Reserve minutes](95515c7b-9957-4d17-b420-991c96294d46.md) · *markets* (equities)
+- [Goldman bankers achieved ‘hero status’ for 1MDB work, says Leissner](9f27d719-19e5-4949-93ad-5de742242476.md) · *ft*
+- [Argentina’s president struggles to sell IMF deal to a sceptical Congress](1f4ddbe3-bd20-48d6-a97c-153ff2c5e15c.md) · *ft*
 - [FCA ‘concerned’ over Binance deal to access UK payments network](40b5570f-05f9-4f38-b1f4-ecff09b1abfc.md) · *markets*
 - [Nato says Russian troop numbers still rising near Ukraine border](6b0c797f-fc8f-495f-9675-af094179dcc1.md) · *ft*
+- [‘I really was his painting’. My life with Magritte](0bfccb43-c7b8-4072-ad7a-12e7640e40cd.md) · *ft*
+- [Wu-Tang Clan’s RZA: ‘Hip-hop has become one-sided’](cddbf315-f0b2-4b26-9e4f-eb2595718c12.md) · *ft*
+- [Bloomberg loses UK court case on suspect’s right to privacy](09424370-fc96-4320-83b6-dd20f2ed0ccb.md) · *ft*
+- [Global industry groups push back on climate disclosure rules](c7bf86b3-816b-4166-bccc-66d69c9e64f5.md) · *markets*
 - [California to adopt UK-style child data law in global push against Big Tech](41b33aa7-7a59-4b50-be47-9911adb34d3e.md) · *technology*
 - [Scholz holds his ground in Putin’s den](dda0a997-19b9-4cdb-a37c-e17c11dd9b4b.md) · *ft*
+- [The Lex Newsletter: Airbnb’s nomad boss sees future in long-term lets](16f1bee2-a768-451e-9b59-fad840e6af47.md) · *lex*
+- [Kirin: exit from overseas operations shows risks of panic buying](18791c44-ea09-4836-ac65-2f472df1f72b.md) · *lex*
+- [New chair of Adler points to Wirecard as ‘elephant in the room’](13aa2559-300c-44b0-9577-06d07ea11167.md) · *ft*
+- [Boris Johnson’s Tories are facing a crisis of direction](302f8076-be20-42c2-9f38-5255918c8856.md) · *ft*
 - [The Meat Paradox by Rob Percival — carnivore confusion](924ffed0-3178-4767-91ff-f8f45ca5eeba.md) · *ft*
 - [Chivalry — a graphic twist on Neil Gaiman’s gentle classic](a53cf645-f93d-448b-beac-55ecc8f42bbf.md) · *technology*
+- [Lee Olesky to step down as Tradeweb chief](299b8f43-76d8-402e-a361-eada882f725d.md) · *markets*
+- [South Korea’s push for developed nation status may not be the win it hopes](0450293b-a35d-4901-8662-5bfa2dc7cbf7.md) · *ft*
+- [Supply is coming](36ca03ea-8ce4-4a6c-a148-6c9f04c9d348.md) · *alphaville*
 - [Google to limit ad tracking across apps on Android](14ebaaf6-5b99-4017-b6b0-e8e5878b1f1d.md) · *technology*
+- [In Russia and elsewhere, the fog of war has partially lifted. But to what end?](46f501db-974f-452f-9254-a91f1f83b5a5.md) · *gillian-tett* (technology)
 - [Geography class: Macron restarts France’s ‘nuclear adventure’ with plans for 6 reactors](436dff94-9a0c-424c-bec0-a9e134c147b2.md) · *ft*
 - [Ericsson: suspected Isis payments point to federated failures](2a7a35b0-104f-4beb-b52e-f45e6e02b4ba.md) · *lex*
 - [Volatility in US Treasuries hits highest point since March 2020](51c88469-d9a1-4928-8b99-b424daf8114f.md) · *markets*
+- [Denise Gough struggles to find a spark in Portia Coughlan](c8369b83-3dbd-4ddc-8720-6a788111dc6c.md) · *ft*
 - [A Century of the Artist’s Studio — a spellbinding adventure through time and place](41fbf471-5321-441c-89e2-8069b59444ff.md) · *ft*
+- [Liontrust shareholders stage large revolt over executive pay](f5268e6f-0938-4bf8-a1d5-12b75ca6772f.md) · *markets*
 - [Atom Bank valued at £435mn as it targets market listing next year](7037c6c8-1dee-4a4e-b117-f0eaf1768459.md) · *ft*
 - [A headlong rush into space investing should be met with caution](8ca9414f-9284-446d-81da-d2dc41c2b0fa.md) · *ft*
 - [Apple shareholders urged to vote against Tim Cook’s $99mn pay package](72f23e8d-307d-489b-90e1-93537c666592.md) · *technology*
+- [London police sets up probe into UK honours abuse allegations](3bcf2561-fe84-4426-91e0-cbcd64f0138c.md) · *ft*
+- [Generali chair expresses ‘sadness’ as he announces departure](2f44be21-20e6-4d44-a4d2-7d52f69b4e27.md) · *ft*
 - [UK police struggle to track down billions from Covid loan fraud](98bd5e2d-a355-4f1b-841c-de4c1c5f6365.md) · *ft*
+- [‘Off the charts’ inflation dogs global recovery](489e734c-a5d0-4151-a54a-4e0a3cf2f3c6.md) · *martin-wolf*
+- [Nick Clegg takes on expanded policy role at Facebook’s owner Meta](1c8a6ae5-4b90-4a59-b166-13cc5b64a668.md) · *technology*
 - [US tech stocks: Roblox hits a roadblock](8984d80f-ecc4-446e-ae64-35af2e6c50d6.md) · *lex* (technology)
 - [The EU’s new tools to defend the rule of law](a26b75a1-2ec2-4162-b878-5ec2a4f6f784.md) · *ft-view*
+- [A sweeter offer from Menzies’ Gulf raider should seal the deal](318676f6-3bd7-413c-af19-40dbe130a97b.md) · *ft*
 - [Carrefour signals turnround is paying off as it launches €750mn share buyback](a3c1fef7-94d1-4495-8f2c-26ae8123e788.md) · *markets* (equities)
+- [TV and radio presenter Adrian Chiles wins appeal against £1.7mn tax bill](b2395c68-df3f-4b7c-8e13-dc78b5428473.md) · *ft*
+- [Fed prepared to tighten policy more aggressively if inflation persists](9c153d31-6f59-43f9-b7b2-8ba269b645dd.md) · *ft*
 - [France urges revamp of Europe’s security order in face of Russia threat](49a53ff8-f154-4e1f-8141-ed6ee8b6d6cc.md) · *ft*
+- [Hyatt says business event bookings surpass pre-Covid levels](a0b6b6a7-32e1-400f-acfa-2726497f5926.md) · *ft*
 - [DoorDash shares jump as appetite for food delivery remains strong](859a897d-0f72-4664-8a73-0cba83f54949.md) · *technology*
+- [Correction: Bluebell Capital Partners](4c79c7a3-026c-468d-8c4c-622ccf1a6ae9.md) · *ft*
+- [Silver Lake to invest in New Zealand rugby after convincing players](109df132-ae0d-4654-a8cb-e11ad9322e23.md) · *markets*
 - [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](053afa01-9284-4785-b18b-2598e2f8dfbf.md) · *ft*
+- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](0be74704-7c78-4db0-8aed-526fc78084a2.md) · *ft*
+- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](2a898cdb-cbc0-410c-a205-9532fed45235.md) · *ft*
+- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](32e98f66-df51-42bf-b5b4-32a69e57f63a.md) · *ft*
+- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](38f6d482-c025-482c-b4ac-9ab66ed3e599.md) · *ft*
+- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](3d5445b0-f6b2-4b18-b358-f88c4ca931c9.md) · *ft*
+- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](42678351-d6b6-4856-9ed9-1d0d26076a9d.md) · *ft*
+- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](43f64ada-5ab9-415c-9a82-62d919470538.md) · *ft*
+- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](4c147b8a-b521-4ddd-a210-6882d38909b3.md) · *ft*
+- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](63d2fca2-ee6d-4dd6-8481-29bf5718982c.md) · *ft*
 - [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](64719b1e-f0f6-4983-9118-7bd41c3eefab.md) · *ft*
 - [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](67a25de2-642c-46f2-8605-fa1239f94d53.md) · *ft*
+- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](74423e44-ef64-40f9-a172-cb1d626efb70.md) · *ft*
+- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](76be37e5-6dc2-47fc-9a83-27c8b94cc874.md) · *ft*
 - [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](7a5969e5-7f01-4427-8da6-1729fc50e567.md) · *ft*
 - [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](7acdff93-dd13-4c1a-a627-e6d364032282.md) · *ft*
+- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](8040d201-be28-4c54-a785-b78d50b3e621.md) · *ft*
 - [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](834a9a73-b173-4ece-a2cc-39f3874cf5e1.md) · *ft*
 - [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](8462b00a-274b-4745-902d-531f20eb7dde.md) · *ft*
+- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](8aa47c40-2115-402e-814b-5358443db139.md) · *ft*
+- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](8cd20ff1-96e0-4e5d-abd1-83105b21a362.md) · *ft*
+- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](8f932f96-a99c-4bbc-81af-666536f35b84.md) · *ft*
+- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](9d382f1c-8a73-4e48-bdb9-5373c74f3e56.md) · *ft*
+- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](a41d6449-c5be-4c89-a6c5-ac604ade77e2.md) · *ft*
+- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](c06f3c97-fdbb-4591-a72f-ee5055754b83.md) · *ft*
+- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](c8526375-714e-4b95-a27b-a2e8e68638b6.md) · *ft*
+- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](cb28ce36-91da-4456-bacb-27d54aed4ba6.md) · *ft*
 - [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](d0130e05-ef1e-473e-911a-b2cabae01481.md) · *ft*
 - [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](d418b599-dc57-4c59-bcab-7c137a335c9d.md) · *ft*
+- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](dcefd825-4dc6-4b3a-8a53-1f8e0130f2ef.md) · *ft*
 - [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](ea845893-89fe-4449-8cde-d9cdbd3787a5.md) · *ft*
+- [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](eecb11c6-c04e-403c-aa91-72196ee9b4e7.md) · *ft*
 - [Live news from February 17: Biden warns Russia is set to invade Ukraine within days, Russia holds firm on demands in reply to US letter, Ukraine fears drive sharp losses in US stocks](ffd39577-a33c-48a1-81e3-52924469d903.md) · *ft*

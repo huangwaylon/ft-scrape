@@ -1,20 +1,103 @@
 # 2022-02-22
 
-16 articles · [February 2022](../README.md)
+99 articles · [February 2022](../README.md)
 
+- [Letter: How Cockney rhyming slang can rescue Pennon](3c1f48ae-87c7-4333-93b5-2908efb46dfc.md) · *ft*
+- [Letter: An Amsterdam breakfast serves up a language lesson](a0bd63b6-5d73-4231-aa7e-5e9e4e38d457.md) · *ft*
+- [FT Crossword: Number 17,025](9506bba7-f0e9-4446-b723-ac029bb5bbf4.md) · *ft*
+- [Letter: No place for emotion in climate ETF investing](d7e2d6e6-a230-4abf-9107-b7661462e677.md) · *ft*
+- [Tesla’s reverse on battery cells signals shift for electric vehicles](accde2e1-08a2-4bc3-bbb1-1a1e72eb4508.md) · *ft*
+- [UK private businesses urged to raise boardroom gender parity](2d7c8a9b-09e7-4b97-a033-49f3efda1a12.md) · *ft*
 - [US stocks enter correction while oil nears $100 a barrel on Ukraine tensions](bcfd9705-8e45-4810-9d93-ecf3e2a7d3a0.md) · *markets* (equities)
+- [Letter: Neighbouring countries must back Ethiopia’s dam](c4bc95d0-da9c-40d9-8f20-beafeaa353cb.md) · *ft*
+- [Letter: We’re in trouble if activists become the consultants](08650235-8381-414d-bdd7-5b408d0ebb07.md) · *ft*
+- [Founders, be careful about who you invite to the table](7f6ab5f4-0136-4597-9e64-344446951f58.md) · *technology*
 - [Mumford & Sons member raises new funds for music venue business TVG](7b5333a7-1b62-4f18-8bfd-461071c57818.md) · *ft*
+- [Oil majors and commodity traders at risk from new sanctions on Russia](a486c114-6bb0-47a9-b015-21acdaeecb73.md) · *markets*
 - [When a bank lobby is better than a white cube for seeing art](0eba1643-281e-4659-8403-c99cd7a441d4.md) · *ft*
+- [WeBuild boss welcomes EU Covid funds as historic chance for reform in Italy](d7482635-cd87-4b56-952a-4cefd3357f52.md) · *ft*
 - [Hold the bacon: Icahn orders a proxy battle at McDonald’s](275297c3-7b9d-4082-bd4c-edfdc3d58027.md) · *ft*
+- [Energy bills recharge the case for solar panels](a14dc9f0-ef48-4b06-bebd-52cdd01f4800.md) · *ft*
+- [MSCI needs to add Israel to its Europe index](93e21cdc-17a1-4b70-9543-30f3beac8b2d.md) · *markets*
+- [Further reading](cc05f756-b9d7-4d11-9c9c-09f24bbab6c7.md) · *alphaville* (markets)
+- [Brookfield weighs the value of a new pillar in its complex structure](ec01e76b-9829-4c4f-8e64-fc94eba9e809.md) · *markets*
+- [Swiss banks’ struggles to move on from murky past hit by documents leak](f4c3be6c-6c98-47e0-9d7c-74b4d4064ba5.md) · *ft*
 - [How Xi Jinping’s anti-corruption crusade went global](ae4d37bd-0440-491b-a4b7-25ab6158e6ad.md) · *ft*
+- [Never mind Big Tech — ‘little tech’ can be dangerous at work too](147bce5d-511c-4862-b820-2d85b736a5f6.md) · *technology*
 - [Four of the best New York restaurants seen in ‘And Just Like That . . . ’](4444fe92-dc60-4d68-8dab-e4a13955777d.md) · *ft*
+- [Hungary’s opposition struggles to unite against Orban party machine](0650ddc5-9b52-4bea-80fa-846bef71c147.md) · *ft*
+- [Tech begins to raise its dividend game](bc019351-524d-461e-8a18-c1de9360f6e5.md) · *markets* (equities, technology)
+- [Where the value rotation is now](97eef852-467c-413d-8bdb-2aca66a37d89.md) · *unhedged* (markets, equities)
+- [UK public sector borrowing lower than forecast in first 10 months of fiscal year](a025dbe7-63a5-4c84-8410-f9310b68407f.md) · *ft*
+- [IHG says travel is back, as demand edges towards pre-pandemic levels](0c228461-a956-4a94-b381-2ffc42b5681f.md) · *ft*
 - [Smith & Nephew appoints Deepak Nath as chief executive](9cb36b4b-dc92-41b3-8036-799057a5c5ef.md) · *ft*
+- [EU targets Myanmar’s lucrative energy sector in latest sanctions](9a772d31-9cbd-4bbd-a8a6-ff73388304ea.md) · *markets*
+- [Volkswagen in advanced talks over €20bn listing of Porsche brand](429230ab-a5fd-41fb-9fb7-c47d7ab0e465.md) · *markets*
+- [Putin backs separatist claims to whole Donbas region of Ukraine](09fb49b9-c611-4b19-b1ee-3fd2cbdf44fc.md) · *ft*
+- [Antofagasta reports record earnings and dividend as copper soars](b7556543-63d6-4e9a-86d8-e111796121ac.md) · *markets* (equities)
+- [Wood Group shares slide on $100mn charge and delayed results](1140c143-d956-4c6c-afc9-26135aea4ac9.md) · *markets*
+- [Hargreaves Lansdown profit fall overshadows plan for digital growth](38c2f000-d0fc-4c22-b698-e3ce052dc6d9.md) · *markets*
+- [Roll up, roll up: the father-and-son duo championing the work of Afghan weavers](5bf3b7e0-ca29-42da-abb4-49daf448108e.md) · *ft*
+- [Toronto bakery is burnt by a cultural appropriation feud](74e4e0cc-1a92-40ed-a8a9-f55699e981d2.md) · *ft*
+- [Russian stocks swing higher as investors weigh sanctions risks](9b6d0a0c-e95f-4e3a-af96-d5adbfa57b56.md) · *markets* (equities)
 - [Hong Kong announces mandatory Covid testing for all residents](1ca6533b-c01b-4f48-80b9-b0c35790522a.md) · *ft*
+- [Denim and Leather — how the New Wave of British Heavy Metal was forged](41fc6f19-bd11-4069-ab24-87365c38ced0.md) · *ft*
 - [What are Putin’s options after recognising breakaway regions in Ukraine?](a8041651-3cb9-47f0-893f-b86f40069baf.md) · *ft*
 - [Putin’s distortion of Ukraine’s history lays ground for further operations](50a428bb-91c3-4097-9f28-025fd147df6b.md) · *ft*
+- [Silicon Valley has learnt little from Elizabeth Holmes](66f11e1f-9ec9-406d-868f-d0f757a915d6.md) · *technology*
+- [Why I’m taking on the mini skirt](4a5a0cdc-5e8d-4542-8203-fc07b5f1ead0.md) · *ft*
+- [Nato membership must remain an option for Ukraine, says Finland](d6059e77-0f1e-478e-b522-7a8d97dc1d5e.md) · *markets*
 - [Here are the FAWUK’ing answers](4ecb08eb-3d6b-4835-9b22-a5139c881734.md) · *alphaville* (markets)
+- [Vonovia seizes a fifth of rival Adler after failed margin call](496cb1a8-9a5d-43e8-9f0e-c7b4f9f15643.md) · *ft*
+- [Relx: old publisher learns new tricks](abe9532f-3961-4ce7-b1a2-a5ab9c95af9b.md) · *lex*
+- [US pension group Calpers hires Canadian as investment chief](eaf4969a-998b-4f77-980d-e80f152cefc2.md) · *markets*
+- [Home Depot warns supply chain costs will hit profit margins](9170ea5d-f605-4975-bf41-c5b32514e132.md) · *ft*
+- [Killing Eve staggers to an end laden with identity crises](52ae467b-f7f1-4cf5-9575-17dddc6b1b1b.md) · *ft*
+- [Hargreaves Lansdown: ambitious growth plans will eat into profit margins](36123840-0b00-4359-9016-53be66a0c730.md) · *lex*
+- [As inflation rises, the monetarist dog is having its day](0cd1d666-8842-4c82-8344-07c4e433a408.md) · *martin-wolf*
+- [Concern for Ukraine is no longer enough — the west’s diplomats must act](76b069a3-c7e6-4ed2-9746-743177059612.md) · *ft*
+- [Bank of England deputy governor signals ‘modest tightening’ of monetary policy](502b019b-1f16-4179-95bb-a5f8784a442b.md) · *ft*
+- [Journalists Emily Maitlis and Jon Sopel to leave BBC for Global](6da105f9-4a63-489a-bef2-b0e01fedc2a3.md) · *ft*
+- [Inside Seed Library, a Bond villain’s lair of a bar](b89e27fb-9816-462f-abdc-0ecf980bb12f.md) · *ft*
+- [National Portrait Gallery ends BP sponsorship under pressure from activists](c3ab1b10-ee06-4fac-abe9-1a1e4dcef39f.md) · *markets*
+- [Ukraine conflict: the risks looming for investors](b64c7e32-5947-4bc0-bf42-cb83f19ce070.md) · *markets* (equities)
+- [Spain opposition leader under fire as feud threatens poll prospects](7e9cf0ea-aa43-45e5-84bc-2f1dc3d0e930.md) · *ft*
+- [Russia’s aggression tests limits of Ukraine’s restraint](e2190e2f-f718-412a-a690-9488ceddc0ec.md) · *ft*
+- [Local news/private capital: investor returns can be high despite the headline risk](7de86c6e-4b08-4737-8b82-09901a62611a.md) · *lex*
+- [Making the smart home Matter](b2852311-50ff-436d-9b6b-9690ea4443a9.md) · *technology*
+- [Joe Biden imposes wave of sanctions on Russia over Ukraine invasion](8a55b33d-6962-4be5-aa5a-880c692f6323.md) · *ft*
+- [FirstFT: Biden imposes sanctions on Russia for Ukraine ‘invasion’](b4c8114e-6417-45d5-aac1-cda100604f4b.md) · *martin-wolf*
+- [Why does my boss write such rude emails?](5943fe5d-739c-49cd-8061-c65af48eb61f.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](09c615ea-6f9f-4976-94ab-fe84e06110e3.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](0d4ed402-10ab-4411-8769-0658c08b6913.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](296c1845-69bf-4f4f-a5a9-deb72c04acdf.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](2ec3e55b-53ed-4265-96e1-a161f5279796.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](331a7830-8895-45e9-910b-12544b4b77fb.md) · *ft*
 - [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](3406ce9c-fde4-449d-934e-341866e2b8f3.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](349f0d0d-26da-4ac9-85ff-1994687d2519.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](492d8c8d-61d5-43d5-b298-760860ffad4b.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](591a70c9-d8ac-4641-a847-319fd1e33731.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](59543606-b7b2-497a-a545-e74d7a7833e0.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](5a6fb439-4929-4833-882b-ccae67484a49.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](62b7f265-05de-418b-a4cc-1f290b2ab699.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](63596124-9d6d-4978-b5dc-4f64c4f68f09.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](64feb603-a9b4-4c10-bbf3-ad4329fe0735.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](65504117-0010-469e-8db2-3cf414833d8a.md) · *ft*
 - [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](68dc414b-4c0b-4de4-8660-c4297f1ca361.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](6d94a40e-db44-42d1-9292-0234f1dfd08c.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](71cdf2ac-47b7-4733-8c69-d7c864eb8487.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](7939a96d-f526-4b75-b2bf-9871aeec6ce7.md) · *ft*
 - [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](7d3e63e6-5eb8-45f5-8a66-eabae8d33baa.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](854d5308-2e30-4648-96be-77e7f65aa58d.md) · *ft*
 - [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](8626339a-e010-4f95-9bba-65e8a37e8596.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](8dc9d726-45c3-4144-b58d-26b981716375.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](8e8f4991-a1a7-4f8b-97d4-6eeefd2c5b2b.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](96bec7c1-c105-4f96-965c-bfeae748027a.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](9b886c2b-1aac-4490-b9e0-bf28347e7677.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](a9b28f9e-5e54-45b9-abdb-7717f386da18.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](bb22fa4f-8db4-47a4-a121-1fb42a30d92a.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](c26e74ca-baf4-42be-949a-c016248d254a.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](c3650ecf-32ed-4456-b2cc-eb66c6012e2f.md) · *ft*
 - [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](c4bd675e-a4e0-40ab-9dfd-c3706aaadbf4.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](e1b56151-1dbb-460d-90eb-2f55e9e44214.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](f9fd4998-0295-4fa7-a433-e47b58fe12b5.md) · *ft*

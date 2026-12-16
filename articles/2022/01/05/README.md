@@ -1,6 +1,6 @@
 # 2022-01-05
 
-120 articles · [January 2022](../README.md)
+122 articles · [January 2022](../README.md)
 
 - [Letter: France’s EU presidency must back silver economy](ebf806e9-5f52-4233-b372-c0f6488eef61.md) · *ft*
 - [Letter: Churchill correctly foresaw the perils of appeasement](676f30b5-2e64-4b75-aaf7-322650474e23.md) · *ft*
@@ -22,8 +22,10 @@
 - [Brexit casts shadow over Northern Ireland elections](defe816c-050b-45ad-9c73-e1794f4649c5.md) · *ft*
 - [‘I am here. I’m alive.’ Tracey Emin on health, wealth and finding happiness](ffd55216-7751-43d3-9ad8-f495cb08d7c7.md) · *ft*
 - [The small German city hosting BioNTech](4d2e6cf9-6fdd-45de-bb26-4c650f3eb05c.md) · *ft*
+- [Hello, universe. Is there anyone out there?](55b28de3-0678-44c2-b1d9-e12fad8a4c23.md) · *technology*
 - [How to organise your wardrobe](2c72b09c-1590-4f77-bef5-23a86c0c456e.md) · *ft*
 - [Investors should brace for limited gains in 2022](4d3ef7f6-859c-46bc-a93f-1a040204eac2.md) · *ft*
+- [Legislators face battle to implement historic global tax deal](585a7b3d-3ce7-4959-b72a-ed6f66f451b5.md) · *ft*
 - [The small German city hosting BioNTech](cf9a801f-d99d-4703-a1dd-2219ee91f3fa.md) · *ft*
 - [Low-cost warfare: US military battles with ‘Costco drones’](aef5901e-4b9c-4561-a559-a6b7197bafe1.md) · *technology*
 - [Biden confronts multiple crises in pivotal year for presidency](41830ec7-77a7-4754-bc4b-19f62c11dcc6.md) · *ft*

@@ -1,31 +1,79 @@
 # 2022-02-13
 
-27 articles · [February 2022](../README.md)
+75 articles · [February 2022](../README.md)
 
+- [Philippines has ‘luxury of waiting’ to raise rates after Covid rebound](aea04455-97c1-4def-a97e-02278be3e584.md) · *ft*
+- [Five extraordinary walking holidays](fa7b15ab-fd50-4a90-ac05-c7e82348dbbc.md) · *ft*
+- [ECB policymakers are right to hold their nerve on inflation](bf7dc541-ffc1-4290-b05d-bfa534ff1029.md) · *ft*
 - [Dubai ruler steps in over retail empire’s inheritance dispute](310bc8d3-188c-4ecf-8079-5915f6acf6ff.md) · *ft*
 - [How Gympass reinvented itself as Covid struck](781dc1b4-68b7-49d3-9cc4-bdbbd035838e.md) · *ft*
+- [Health experts braced for flu surge after Covid curbs suppress infections](a693237b-554c-47d6-9e00-a01da2cee559.md) · *ft*
 - [Lithuania tests the EU’s resolve on Chinese economic coercion](77adb343-6196-4d66-af84-995c05db7b6c.md) · *ft*
 - [Investors urge Mexico’s Pemex to step up on ESG](1f2e3cdc-8b66-422e-a2df-c398e5cce2dc.md) · *markets*
+- [Irish central bank chief damps down ‘unrealistic’ June rate rise talk](945ae2b4-8c3b-4358-8eca-9ca77a861757.md) · *ft*
 - [You can’t hide from the jerks at work](dd9d39f8-2861-4c99-809e-6a198dd7c4ee.md) · *ft*
+- [Lingerie maker for Rihanna and H&M up for sale](62eff8cc-ac24-43ab-92cd-bb282514ab27.md) · *ft*
+- [Valérie Pécresse promises return to fiscal discipline in bid for French presidency](e8a0f9af-232f-4eac-a13d-1e9d52725cc1.md) · *ft*
+- [Pandemic triggers exodus of older people from UK workforce](3f77deb3-d577-4c93-8f31-b7261be36522.md) · *ft*
 - [Car parks: operators sow confusion to maximise fines on motorists](92889fb6-4280-43ab-99fe-8bd9e226cb2d.md) · *lex*
+- [Will UK inflation top December’s three-decade high?](50d2efc3-59e5-42f5-91da-25f49bcb4e87.md) · *ft*
 - [Saudi government transfers 4% Aramco stake to sovereign wealth fund](b3118568-8a02-409d-baaf-ee98553364cf.md) · *markets*
+- [The pros and cons of a four-day working week](bee4aefa-5eb7-48d8-aedb-9e96a1e96556.md) · *ft-view*
 - [Investors rush to US oil and gas bonds as energy prices boost finances](05d853b1-b8e4-49e7-992d-58516bf7423e.md) · *markets*
+- [Printers warn on growing paper shortages](6430685f-2754-4e76-a940-eaad4e32bcdb.md) · *ft*
+- [Ukraine shores up cyber defences in readiness for Russian attack](778997c3-50ce-4b40-9c20-c8564c840a57.md) · *technology*
+- [Olaf Scholz to warn Vladimir Putin of western resolve on Ukraine](c61ed027-ca55-43d4-88f1-60f8cde13f6e.md) · *ft*
 - [Do you suffer from ‘meeting bloat’ ?](1b85bb76-f142-42e6-b480-e28f20e62892.md) · *ft*
 - [EU regulators halt probe into Qatar gas contracts](4175970a-5723-4b94-a6b2-755b675ac317.md) · *markets*
+- [UK regulators warn banks on use of AI in loan applications](e24c93b8-85e6-4002-afdd-dd650a274f16.md) · *markets* (technology)
+- [Consumer giants warn of rising input costs and push up prices to protect margins](f204da6a-d431-4109-816d-9b697ff24894.md) · *ft*
+- [The home of Ivy League style in London](9ec5b7d9-5c67-41a6-85d9-9984534a3323.md) · *ft*
+- [Putin, US intelligence and the global fight for the Ukraine narrative](6094f7fe-5dbf-4443-bbe4-0ed0cad284ef.md) · *ft*
 - [How to make your MBA application stand out](3234b3e9-d98e-4fd0-ab34-9af05f633cfb.md) · *ft*
+- [Why cyber threats are a C-suite issue](c0615b72-5468-4559-9c54-aa2c2c04f9e9.md) · *technology*
+- [FT Global MBA Ranking 2022: US business schools dominate](0380d44e-98c0-49c6-b62d-776866ab7c2b.md) · *ft*
+- [A rugby team manager’s conversion to MBA student](d05a5ff8-4c37-4b54-aea8-d587b2662472.md) · *ft*
 - [How I put my MBA lessons to work](cbd3b914-8144-4a3e-a849-21d35bee827d.md) · *ft*
+- [MBAs and rankings must reflect new priorities](47aba9c8-631b-41d6-8bbf-533be21dced2.md) · *ft*
+- [Books: Rewriting business education](bce4e265-aa01-46d0-9571-d1bb5a66a945.md) · *ft*
+- [MBA ranking 2022: business school profiles](cd262bfa-c9d8-4410-a612-9f68db359280.md) · *ft*
+- [A century of MBA case studies: exacting examples from business life](64c02ad6-ade7-4e25-8e9a-2b66b3d74ee7.md) · *ft*
 - [How to fund your MBA studies](0c446c91-fee3-4589-8c1f-060b7751f241.md) · *ft*
+- [Germany takes centre stage in the Ukraine-Russia crisis talks](9c3a7605-c2d0-4ee3-b1dc-f4eb739d028e.md) · *ft*
 - [Ukraine crisis pushes Russia and China into a closer embrace](38984025-9f1b-492f-933d-57da44fcc160.md) · *ft-view*
+- [Waning stockpiles drive widespread global commodity crunch](d4766d00-75ee-4382-9373-f326c89630e1.md) · *markets*
 - [Economics class: NHS waiting lists will grow for 2 more years, health service admits](270cc763-599c-4a14-8a42-e4706170c3fa.md) · *ft*
+- [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](0805b166-57b4-49d5-a46d-3aa835e4df5c.md) · *ft*
+- [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](0c9a2f5e-32d1-407a-b0d3-42aea56c832a.md) · *ft*
+- [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](207ba77d-e340-4077-a96c-d9280fe5a2e3.md) · *ft*
+- [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](292e9162-162e-43d4-a23d-d4941d7c7f50.md) · *ft*
 - [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](3711ceec-ea19-406b-826d-95e0a86a9503.md) · *ft*
 - [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](38ceb1b7-f904-41f2-972d-62e127344c62.md) · *ft*
+- [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](42665e0e-e3bd-4f2a-b02c-254353a2f673.md) · *ft*
+- [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](4c30027f-bb80-427c-be4f-47bd27d12121.md) · *ft*
+- [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](5af651cb-ad66-4727-bfad-82bae7c04ac1.md) · *ft*
 - [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](5f06a74d-927d-47f9-be18-31e778ae3691.md) · *ft*
+- [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](64d079e9-0de2-4204-a3fa-5a91c29f1775.md) · *ft*
 - [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](6ae900e4-e23d-48bb-8c98-5d43f28d5d1c.md) · *ft*
+- [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](73721828-c1d9-40bf-ba78-1cd42d79c04b.md) · *ft*
+- [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](80edbbaf-30dc-4c5c-a951-1eb5cd0a50de.md) · *ft*
 - [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](82280574-6d75-45bd-a36e-8eff8c4984d2.md) · *ft*
 - [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](94354b87-15d9-412e-94df-d15537809126.md) · *ft*
+- [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](948e1a84-4095-466e-a6f9-2ade35926460.md) · *ft*
 - [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](992a1917-2a14-4582-a165-0278ca420b52.md) · *ft*
+- [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](993f216d-07ad-4869-9f06-293b20a3f01d.md) · *ft*
 - [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](9bafe6ae-848b-4b7a-9b50-ef344de7b217.md) · *ft*
+- [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](b52f8d94-c908-476a-83e4-1b7636e3315d.md) · *ft*
+- [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](c47bb41c-92cd-430d-94f6-16c4ff05c658.md) · *ft*
+- [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](c6675b6b-ad0c-4866-b3c1-3c4c78baa20e.md) · *ft*
 - [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](c6e68938-9a79-400c-a1c3-4d999bc4077f.md) · *ft*
+- [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](d4986271-db1f-4a9b-b8fc-05198c4d5f4a.md) · *ft*
 - [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](d584ac61-233a-4c9a-bf21-5817b42dd6b3.md) · *ft*
+- [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](d77c1e2a-983d-4d5b-94df-ff6708a1dd96.md) · *ft*
+- [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](d9cc5dcf-be43-445e-b801-089821a5e6cb.md) · *ft*
+- [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](db4fb6b4-e520-4b80-988d-6cadf9c1a0da.md) · *ft*
+- [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](e9bcdc34-b133-4739-835b-7b532015dc00.md) · *ft*
+- [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](f4eccb1a-a003-46cd-a07f-42890c5909ab.md) · *ft*
 - [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](f51d519d-8518-472d-a630-9dffd67ff519.md) · *ft*
+- [Live news from February 14: Ukraine’s president declares ‘Day of Unity’ to rally nation, Biden and Johnson still see ‘window for diplomacy’ as Russia-Ukraine tensions rise, Canada’s Trudeau invokes emergency powers to clear protesters](f8f73afe-78d5-478c-8e2e-26f2d058b12f.md) · *ft*
 - [Spain’s far-right Vox seeks place in regional government after elections](b0143e2c-75f7-4bb6-b496-460ac93447eb.md) · *ft*

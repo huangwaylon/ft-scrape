@@ -1,6 +1,6 @@
 # 2022-01-28
 
-153 articles · [January 2022](../README.md)
+156 articles · [January 2022](../README.md)
 
 - [Letter: Companies can be colleges of life-long learning too](27654922-ffd5-447c-9afd-633604730fec.md) · *ft*
 - [Letter: PM is not responsible for civil service misbehaviour](6cbe0e2c-0ca4-4d9d-8f2a-07af06a9c6ac.md) · *ft*
@@ -14,6 +14,7 @@
 - [Letter: Rushing reform on legal aid will serve no one](203503aa-5743-4ae5-8188-53ec848122af.md) · *ft*
 - [Dubai Watch Week offers clues for the future of fairs](e44447f6-a611-4855-a67e-39a3c7273cc0.md) · *ft*
 - [Hotel ventures here to stay for jewellery houses](7c496ee1-5534-42a5-b538-c830eeda0541.md) · *ft*
+- [Fund managers’ £60m payday puts Jupiter FM on the defensive](efc904d2-4a75-4ea8-92f8-9c3a7683fca2.md) · *ft*
 - [William Wood: the watchmaker recycling firefighters’ kit](22698f0b-bd36-4d8f-8d42-8e8a3d14b489.md) · *ft*
 - [Turkish jewellers bring shades of Istanbul’s Grand Bazaar to London](c0dd79a4-9e8d-45de-9be2-96e45f16c51b.md) · *ft*
 - [Black female entrepreneurs are starting a hair revolution](99509433-4f14-41a6-a00e-d9d2461d04e9.md) · *ft*
@@ -99,6 +100,7 @@
 - [UniCredit/Russia: Orcel swerves sanctions risk](2a24a026-7d92-444c-a6ce-5b252490fc29.md) · *lex*
 - [Artist Kehinde Wiley: ‘I wanted to interrupt the history of these paintings’](fc4ebc97-1ca3-4c82-8f4b-23d4dad4ff71.md) · *ft*
 - [Bonus season 2022: How does yours measure up?](33da5c1e-3272-4918-891e-fc05a66e7919.md) · *markets*
+- [Bloody Sunday, 50 years on — how a tragedy unfolded](9cf085ee-5ad4-4c80-9df7-8955da8fa838.md) · *ft*
 - [Ukraine plays down US invasion warning](7718e11d-ca4c-4e6c-91b6-487a4cf84ab9.md) · *markets*
 - [De La Rue investor calls for sale or break-up after profit warning](6c519a5b-6a80-41f7-9206-72195d331d3e.md) · *ft*
 - [Oaktree takes control of sprawling Evergrande building project near Shanghai](88f97a2b-7208-4eb4-9243-9e5fbc8827ae.md) · *ft*
@@ -112,6 +114,7 @@
 - [Vladimir Putin will meet German business leaders, Kremlin says](f9c3a747-5fb3-4fc9-b5a3-c47168fcde60.md) · *ft*
 - [Who is more scary for investors: Vladimir Putin or Jay Powell?](a9e17fdb-771a-418f-ac5f-08bff8540def.md) · *markets*
 - [Patel orders extradition of Mike Lynch to US over 2011 Autonomy deal](e7cf6611-5f56-414c-abec-d9d297d7bc40.md) · *technology*
+- [Italian government’s unity threatened by split over vote for next president](95df70f6-7613-4cf9-91f6-fb8903dd94d6.md) · *ft*
 - [Blackstone: the first trillion is the hardest](63305780-c4c7-4c73-9f4c-bfd93b4182ee.md) · *markets* (lex)
 - [Nelson Peltz: the activist investor hot on Unilever’s heels](a5644e85-b0f7-443d-a949-1ff7d5b33374.md) · *ft*
 - [Voluntary insolvencies in England and Wales hit record high as state Covid support ends](617df0ae-6562-498a-9369-62e37c4360e5.md) · *ft*

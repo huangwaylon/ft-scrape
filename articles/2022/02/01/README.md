@@ -1,32 +1,40 @@
 # 2022-02-01
 
-123 articles · [February 2022](../README.md)
+150 articles · [February 2022](../README.md)
 
 - [FT Crossword: Number 17,007](59ec28fc-a4cf-4542-bdae-9e0f4d23d207.md) · *ft*
 - [Wall Street’s frustrations in China and Hong Kong rise](83afb46c-ebb1-4d04-b6e8-2021ddc5e103.md) · *ft*
 - [City veteran moves to drive cut in companies’ carbon emissions](4883233c-2b79-4c10-82fc-8bc39855d9bb.md) · *ft*
 - [Myanmar businesses defy army nationalisation threat and join strike](d350ec4e-214d-463d-9ab5-60e0b9a7a443.md) · *ft*
 - [EU wind and solar push not enough to limit global warming as coal use remains stubborn](ac0ce0e4-1c94-4c94-a883-d12654daa152.md) · *ft*
+- [Letter: Hungary’s stance on Russia is shaped by its history](219dabfc-8958-475e-9908-1a7af9837ad7.md) · *ft*
 - [Letter: Credit must be extended to those in financial straits](a6f39eff-2731-4ef0-a39a-feed8488fe16.md) · *ft*
 - [Letter: Lib Dem voters in Tory seats will be election key](b331d4e2-3b62-4393-8d0b-8311b73a7652.md) · *ft*
 - [Letter: Autonomous vehicles are no miracle cure for crashes](261a5b2a-f906-471e-a3ab-575e6787d5c3.md) · *ft*
 - [Letter: US Supreme Court does not deserve to be called conservative](db813a21-1a6e-432d-97a2-6570882e4c5d.md) · *ft*
 - [Anti-vax podcast causes problems for Spotify](f180a99c-247f-45a7-a23c-f505099ca95e.md) · *ft*
+- [High taxes on battery imports undermine India’s renewable energy drive](1346531a-13b3-4b40-916e-bdb51ce027ea.md) · *ft*
 - [Resignation of Peronist leader triggers crisis over Argentina’s $44.5bn IMF deal](400d765b-e838-494b-822e-70cd1958a2c7.md) · *ft*
+- [Meta/Diem: Zuckerberg’s crypto was cursed from the start](1d723678-a665-410b-af60-75aa0f1ad2aa.md) · *markets* (lex, technology)
 - [Letter: Celebrate the generation that pogoed to punk](a31fd23e-3e4f-4512-be2f-73ed8a365804.md) · *ft*
+- [Letter: Remember Kissinger’s advice to the Ukrainians](c43f8269-b302-487a-8789-bd8a137f1dd6.md) · *ft*
 - [Australian pension savers risk being bamboozled by choice, says regulator](663ea2bc-f78d-4899-a224-a1ee8fabead7.md) · *ft*
 - [You do not need to be a Stem genius to succeed in finance and tech](b92d90fe-8453-42ae-8065-c5bdf4304313.md) · *technology*
 - [Cevian’s existential challenge for Vodafone](61c278e5-e3c0-4a76-855c-0a4ddd15a0f7.md) · *ft*
 - [Berlin blocks takeover of chip supplier by Taiwan rival](518c9f67-1a28-4639-a48a-d728e0a539be.md) · *technology*
+- [Wellbeing and fitness: the art of making friends](1666a4cb-9642-462b-a349-ec889fe19553.md) · *ft*
 - [January stocks hit the skids](8092ed51-be2f-4a62-b466-2d903cbfd71b.md) · *markets* (equities)
 - [Postcard from Greece: snow in Syros](cdbffe44-450b-415f-9931-f0bff2f534ae.md) · *ft*
 - [Navigating delays in portfolio transfers](7ca0a498-2a55-47aa-be51-26966465508e.md) · *ft*
+- [Just where and when will the next pandemic strike?](d5a3d564-ee48-4b4b-95e2-2d7184c368dc.md) · *ft*
 - [Ask the awkward questions about green investing](2762ca0b-190b-426e-83f1-fa113de4e951.md) · *markets*
 - [Countries weigh how to buy vaccines for the next pandemic](9147b3e4-7426-479d-881d-6b8731f3dba2.md) · *ft*
 - [Body Vessel Clay — black female ceramicists across 70 years](a1f8bd5a-9531-4090-baf8-1e100a40ff15.md) · *ft*
 - [Further reading](ad470246-0804-4ba3-b049-68d407bb64c5.md) · *alphaville* (markets)
 - [FT readers: the spaces that make you feel good in your city](6e3aca28-c605-404a-8033-2eec2570aaac.md) · *ft*
+- [Air France-KLM hobbled by state aid while rivals pounce on deals](38fbfb6a-4c40-4ae2-893f-f3a760833273.md) · *ft*
 - [The activists are coming for UK plc](2333b9c0-c79b-4fd7-aaca-a35821c76da3.md) · *markets*
+- [Big Tech increases funding to US foreign policy think-tanks](4e4ca1d2-2d80-4662-86d0-067a10aad50b.md) · *technology*
 - [Ireland’s coalition under strain from scandal and voter fatigue](bd1d16a6-9bdf-4db0-8876-0b71839e57f1.md) · *ft*
 - [Relations between airlines and airports nosedive as pandemic savages profits](9314ac84-4292-4824-ae34-8c11fd136a1f.md) · *ft*
 - [January stocks hit the skids](98e56200-5853-4a30-824e-63859041aac2.md) · *ft*
@@ -40,9 +48,14 @@
 - [Rio Tinto reveals sexual assaults and culture of ‘systemic’ bullying](56ba4839-8110-4312-95d7-93425eebd44f.md) · *ft*
 - [UBS doubles buybacks as profits reach 15-year high](29197a80-06a9-4375-ac39-82db3b3b972c.md) · *ft*
 - [Why we’re no longer ‘team transitory’](b658f41f-1543-4be8-bd95-0bc60e67821a.md) · *alphaville*
+- [Irn-Bru maker AG Barr raises profit forecast](51378e46-66a8-4aac-bef3-73b5681276a3.md) · *ft*
+- [US tech stocks rebound ahead of earnings](be66d500-c6de-469b-908e-facf53052b2b.md) · *markets* (equities)
 - [Israel reacts to ‘apartheid’ label from Amnesty International](870ab8ec-fd92-41b2-b9fa-41cd530b9cda.md) · *ft*
 - [Downing Street standards were ‘not as they should have been’, says Dominic Raab](fdafbb13-1c35-4bcd-9190-90c5ed73a3b4.md) · *ft*
+- [US options trading heats up even as speculative stock rally cools](b3db7eca-8bee-4178-91cb-f6e20da9e242.md) · *markets* (equities)
+- [UK house prices show strongest start to year since 2005](0d022c74-f506-4599-9acf-925761a43efe.md) · *ft*
 - [KPMG hands UK partners biggest payday since 2014](e1654a46-169c-47a6-a27f-955a9b2638f9.md) · *ft*
+- [Treating the epidemic of Covid loan fraud](0e82e43c-8a91-4b27-89b0-9822c935e565.md) · *ft-view*
 - [The world cannot afford inaction on the security challenges facing west Africa](1b8be084-9afb-40cc-928b-f0d3bef3d6c3.md) · *ft*
 - [Donald Trump’s machine kicks off 2022 with war chest of more than $100mn](2513e9c5-2a49-4e1e-a2b8-9d237c826429.md) · *ft*
 - [How ‘This is Going to Hurt’ turns life on the NHS frontline into TV drama](51173ae8-51ba-4249-8283-b61294ee097a.md) · *ft*
@@ -53,9 +66,11 @@
 - [Economics class: UK homeowners secure £800bn windfall with house price rise](a786da97-0b46-411d-9dce-3700dae478aa.md) · *ft*
 - [Tesla’s inflated Australian delivery numbers](3ad93650-9e28-45b0-9b74-84f37cb1b821.md) · *alphaville*
 - [Amazon doubles UK parcel lockers to take strain off delivery staff](597e6b7a-e7a9-4275-9b42-9936abf4e36c.md) · *ft*
+- [Tesco looks to axe 1,000-plus roles in shift to cheaper daytime work](27f00f60-9bc9-4240-984e-7baf2b023931.md) · *ft*
 - [Tesla agrees to fix ‘rolling stop’ feature over safety concerns](4b575502-d8e3-4cd2-8e6c-236d75b2fb70.md) · *technology*
 - [Aston Martin to phase out combustion engine-only cars by 2026](2a50759a-626b-4ab6-8acb-78ec89e5dcfd.md) · *ft*
 - [Ukraine through the lens of history](1400d8ff-6590-43e9-bc1b-3aa6591eaec1.md) · *ft*
+- [Vladimir Putin says US is trying to drag Russia into war](1683a26f-abd7-466c-90db-6fd09894ff3d.md) · *ft*
 - [How the Republicans stopped losing the US culture war](7d872cdd-01fa-47a2-8a0e-32314e9fdacf.md) · *ft*
 - [UK consumers save less and borrow more as living costs rise](eff60c38-7421-49fd-b424-7ca95332aa42.md) · *ft*
 - [Exxon registers highest profit since 2014 after boost from oil and gas prices](6a62453f-5cfb-42c4-bc57-902d673b8b93.md) · *markets*
@@ -63,18 +78,22 @@
 - [Pole-dancers, dissidents and Joyce DiDonato in a triumphant Theodora](aa08c4a9-3006-4786-ad7a-df95e928ff59.md) · *ft*
 - [UBS: Hamers nails on high expectations as markets wane](9c7028d2-5bf2-45d5-8451-e410eecf3404.md) · *lex*
 - [Investigation into Met uncovers ‘disgraceful’ culture](5d639b30-5bf8-4c50-8783-b5f7a2388b68.md) · *ft*
+- [Eurozone jobless rate hits record low of 7% as worker shortages spread](fc3d94f1-9c6c-4f5e-8536-9db90ff221cc.md) · *ft*
 - [Virgin Money mortgage book shrinks despite roaring UK housing market](ce7533ac-aea9-4e10-bc07-9495d6d293a5.md) · *ft*
 - [India.Arie wants to leave Spotify but albums remain on the service](6ee2c823-116d-4598-b61b-42f26156165b.md) · *technology*
 - [Markets signal expectations of at least two ECB rate rises in 2022](304c8a23-aa5d-44a3-8903-bfd6f1e2b12a.md) · *markets*
 - [Tory plotters know they have no obvious rival to Boris Johnson](8d6af9f5-4d23-4884-b2cc-ebe3507166fa.md) · *ft*
 - [HBO series Station Eleven imagines life after a pandemic apocalypse](af2f61b9-eef5-4a78-b156-c311c56e079f.md) · *ft*
+- [Invisible Child — an indelible portrait of poverty in America](e76822b8-b121-4cd6-9a99-0d89c9617ff2.md) · *ft*
 - [Carbon dioxide agreement staves off food crisis in Britain](50686656-7ee8-460a-ae28-6af1a1e3228c.md) · *ft*
 - [Total gives green light to $10bn Uganda oil project](324987e5-43c9-41fe-905a-7c4657a9ee59.md) · *markets*
+- [The Fed is too late to remove the punchbowl](35ce0c88-48a7-46cc-8f2f-51c69632f43e.md) · *martin-wolf*
 - [Private equity firms consider bids of $25bn for Novartis generics unit](7a3de902-fed1-4453-a284-353cd7447e18.md) · *markets*
 - [Rio Tinto: mining’s toxic culture must change](3622a720-0ec9-488e-91c9-dbfaea4c1167.md) · *lex*
 - [UK squanders £10bn on defective or unsuitable PPE during pandemic](740aa990-9bed-4cd3-b75b-0a5ce50b55c8.md) · *ft*
 - [Around the world in 5,000 bottles](fc8f02cb-b93c-4899-b624-cdbccfa816fd.md) · *ft*
 - [The rush to buy rural homes in Scotland](f0440e67-073a-4af4-b58b-f373ffeb9449.md) · *ft*
+- [GlobalWafers/Siltronic: risks to Taiwan fuel chip nationalism](03377749-1fcb-4504-9959-8ebd7f581b2e.md) · *lex* (technology)
 - [Contract bridge: never leave your opponents to play in an 8-card fit at the 2-level](9ab932c2-724d-4425-b087-839cc52166b2.md) · *ft*
 - [If the UK plans to level up, it needs to fix planning](b353b6bd-3035-4ee5-8342-17f7537e8d05.md) · *ft*
 - [UK financial watchdog faces unrest as union members back industrial action](69e7bbe3-a4e2-4bcc-a875-aa1e4590a994.md) · *markets*
@@ -85,16 +104,24 @@
 - [Can the UK avoid a wage-price spiral?](b49d95f3-1853-4fcf-95f8-5f6103dea989.md) · *ft*
 - [Attempted coup in Guinea-Bissau thwarted](afced080-1fcd-4881-9626-f1b342df8920.md) · *ft*
 - [US still struggling to fill job openings as labour market tightness persists](f4450c59-f2a6-49ff-acb5-257a55f141cd.md) · *ft*
+- [M&S and Aldi make peace in Colin and Cuthbert caterpillar cake war](ccbbb76e-3f77-4167-8011-ddb4eac359fc.md) · *ft*
 - [GM’s Cruise launches robotaxi service in San Francisco](d58d91a3-8cf0-48fc-9492-6e9e6567bd8d.md) · *technology*
+- [Bungie is today’s six-letter word](d46d8507-442b-49e3-a072-dad64e484619.md) · *technology*
 - [Boris Johnson prepares to overhaul his Downing Street operation](c82e4adf-a95d-4312-b909-a128fe637299.md) · *ft*
 - [FirstFT: Google announces stock split as shares hit record](c912140c-7c77-44c4-8fcc-3059fd1cdcf6.md) · *martin-wolf*
 - [Google parent Alphabet posts surge in search advertising revenue](bd26296f-2d77-45e3-bc88-9e823e4a4be4.md) · *technology*
 - [The reality of whistleblowing at work](5d1fcc6b-ea9b-4308-9f09-0adcec00a88d.md) · *ft*
+- [China’s Tsinghua Unigroup axes major memory chip projects](00acc9e5-720d-48fb-ae03-bf488c657cc8.md) · *technology*
 - [Peru’s embattled president picks third cabinet in six months](f76de6b3-48f6-4f37-a0fe-f3b113dd028e.md) · *ft*
+- [Trust in government leads to lower Covid infection rates, study finds](47a07195-ff29-40fe-9e76-cfb96ae7efef.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](05c3be6a-2e9a-41f8-aa3d-4f68c35be357.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](05f32cdb-8504-49f4-8516-682a98230884.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](0d8b5a59-3544-4024-a223-ee3810ac76aa.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](27038ed6-74bd-4970-816c-b44a9ec3e518.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](28ceb5dd-b3b5-4040-b76b-ce8d3ddf395b.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](2f25cf23-182c-463b-990c-78283085f192.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](34904f42-5ba2-48f5-aa85-83dc4e174e02.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](3abdeec7-3208-45e1-88e2-29804b08ed78.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](41762ea0-526b-48a7-8166-395ac3dfb6ba.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](5f8567c2-5767-4c2d-9e3a-2bbb4540b466.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](62d0f9f7-d0a7-4755-b95f-bfa30bd88968.md) · *ft*

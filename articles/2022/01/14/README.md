@@ -1,6 +1,6 @@
 # 2022-01-14
 
-136 articles · [January 2022](../README.md)
+137 articles · [January 2022](../README.md)
 
 - [FT Crossword: Number 16,992](20eaf493-f855-44ae-b722-f1bd5a582bca.md) · *ft*
 - [Letter: Court opioids ruling has read-across for gambling](bf2f8b66-ce10-40c6-928a-28a20b0a9df5.md) · *ft*
@@ -63,6 +63,7 @@
 - [Jack Ma’s Ant Group faces restructuring obstacle as state investor withdraws](e0b4730d-e300-43c8-b225-99b925d8e46c.md) · *markets* (technology)
 - [HSBC investment bank co-head to take 6-month sabbatical](141c06ca-19ed-45f2-8c8a-491c98bda1cb.md) · *ft*
 - [Five fabulous desert escapes](69d43786-580d-42cd-a159-5532371f7e02.md) · *ft*
+- [Elvis Costello and The Impostors bring whipsmart tunes to The Boy Named If](60145156-ac12-4eb5-bdf2-50785ee65c5f.md) · *ft*
 - [Terry Smith vs Unilever: which is guilty of mayo madness?](d7109e75-04be-4106-9e3f-85cb1b485ae6.md) · *markets*
 - [FKA Twigs’s Caprisongs captures a newfound freedom](a0db4b70-06f8-444c-ab75-ad77835b895b.md) · *ft*
 - [German economy shrinks in fourth quarter as supply snarl-ups take toll](bd4bc490-ca37-43ab-92da-14ad2ad31d76.md) · *ft*

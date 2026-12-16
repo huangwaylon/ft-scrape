@@ -1,10 +1,12 @@
 # 2022-02-10
 
-110 articles · [February 2022](../README.md)
+150 articles · [February 2022](../README.md)
 
 - [Letter: EU science programme aids small companies too](4f1c19f9-9d9a-4a61-9c13-0671e31b93c7.md) · *ft*
 - [FT Crossword: Number 17,015](dd77dfd1-8814-42a7-a736-96a1bd2eaba8.md) · *ft*
+- [Letter: Battery recycling will help make EVs sustainable](fc35425c-4362-48bd-be02-9291b0f4706e.md) · *ft*
 - [Letter: Cryptos and Spacs pose risk to financial stability](5d241d7f-9a63-44f6-b317-2b774156e6b9.md) · *ft*
+- [Letter: Debating the semantics behind the nuclear option](16b146af-eeb1-49a6-91fd-ae4ada72bd90.md) · *ft*
 - [Letter: Central banks are circumspect on inflation for a reason](45881d2a-a3be-4ef9-9301-6b49add72852.md) · *ft*
 - [UK government to pool health and social care budgets in England](3c426429-87f5-47d7-a27e-e1569d1f7c94.md) · *ft*
 - [Mandarin Oriental chief pushes for execs to temporarily relocate from Hong Kong](9b503f89-7ec4-438a-8f67-357c1d0c3253.md) · *ft*
@@ -14,24 +16,33 @@
 - [UK’s reliance on gas imports to increase to 70% by 2030](f10b57f7-818a-4d3a-be7c-ad65fd3f87d3.md) · *markets*
 - [Why London can’t muscle in on Arm’s listing plans](126735e6-b809-4b3e-ad10-8f733e896dda.md) · *markets* (technology)
 - [What would persuade you to change?](689457ac-8464-4a38-b0c3-e35455f182d6.md) · *ft*
+- [Ecoalf: the company trawling for climate-change solutions](55217210-d774-4b47-a76f-0af2f787b98f.md) · *ft*
+- [Letter: Politicians made South Africa’s looting possible](fc6f2c31-2d37-4dd0-bb21-ff2008a563e1.md) · *ft*
 - [Peloton’s turmoil could be appealing](400e6e19-e5c8-478e-b5af-58596bf2dbd7.md) · *ft*
 - [Why countries should restructure debts sooner rather than later](7489e312-085f-44f6-b9cd-9b19ceb45bd5.md) · *markets*
+- [Return to the superspreader ski resort](fc09c849-6971-4d0c-b11e-2ee800e513ee.md) · *ft*
 - [Craig Green returns to the runway](2b1f0f8e-bb4e-4259-8b0f-08b00214554c.md) · *ft*
 - [Malawi struggles to vaccinate against Covid in Africa’s crunch year for jabs](4cdca5be-b236-417d-92c5-a17ac83ed288.md) · *ft*
+- [After #MeToo, the female factor shakes up France’s presidential race](427bcf02-dbf1-411d-9afb-cff90cac9986.md) · *ft*
+- [Australian ETF assets surge by a record 44% last year](05ea8dda-33e0-45fb-94f1-3e0d871f1de2.md) · *markets* (equities)
 - [Guess who’s back, back again](0a59d71d-d57a-42b1-9fc6-6b86587d2922.md) · *ft*
 - [American football: the racism lawsuit overshadowing the Super Bowl](19907879-325e-4564-9d45-2cf53b7ee990.md) · *ft*
 - [Biotechs face cash crunch after stock market ‘bloodbath’](c90d17c6-6196-4c8a-88c2-e2cef9a692f2.md) · *markets* (equities)
 - [Who was on Axel Springer’s list of comedy suspects?](af575dc7-4501-4bcf-8125-0ed57f17bbce.md) · *alphaville* (technology)
 - [Apollo under scrutiny over lingering ties to Leon Black](6ff9d9ca-621b-4b2e-afdf-7dfe8d820c81.md) · *markets*
+- [A tale of two Hamlets in Guildford and London](03da3bba-10a5-4dad-bfd9-2b054ecb5ab2.md) · *ft*
 - [Bacon triptych estimated to fetch a sizzling £55mn](855a230a-77fd-4ada-a89e-5db4c9112c6c.md) · *ft*
 - [Letter: England’s buses need the Treasury to stay on board](1be1ee32-cc1a-42dc-9f1e-bd2e0e143d9d.md) · *ft*
 - [In Siberia, a crypto boom made of ingenuity, defiance and DIY](aaf7e586-430b-4937-ad24-2cac6510fddc.md) · *markets*
 - [Drone warfare](c61b320a-dfc1-4147-8b70-13f8ab91e9ce.md) · *ft*
+- [Turmoil at Peloton makes it opportunistic target for Nike and Amazon](297e4161-2243-49c5-b6c0-6a054a20c17f.md) · *technology*
 - [Sunak’s energy rebate leaves the poorest out in the cold](14a4ff41-68f5-4361-aed1-603d1a16bef9.md) · *ft*
 - [How Liz Truss transformed herself from also-ran to potential PM](94839428-3f90-4fbd-966d-3199ecb9a357.md) · *ft*
+- [Pension auto-enrolment: ‘abandon £10,000 threshold’](3b29afaf-d0ae-4984-a2f0-8011cd70423c.md) · *ft*
 - [Drone warfare](2d14375c-b528-4a30-a289-b6765cca9099.md) · *technology*
 - [Investors bet on tech revolution to disrupt global mining](6984328c-fe0f-48f1-a6cd-cd3912b5eac9.md) · *technology*
 - [Peloton’s turmoil could be appealing](6a0322ff-5301-4c34-ad9e-9d835dfabfed.md) · *ft*
+- [No One Round Here Reads Tolstoy by Mark Hodkinson — memoirs of a working-class bibliophile](d370e97c-0423-419b-8704-7cfc97d40767.md) · *ft*
 - [Australia foils ‘Puppeteer’ plot to infiltrate parliament](0eee8866-07ec-4ebc-9a5a-d32a883f2ae4.md) · *ft*
 - [Poland’s rule of law dispute with EU likely to flare up again](68b7fbd3-3b97-4ba1-94a6-7ca2e0e06076.md) · *ft*
 - [Credit parties on](721533ac-03d0-4702-904a-8c4b0339d892.md) · *unhedged* (markets, technology)
@@ -40,8 +51,11 @@
 - [Prudential to base next chief in Asia after Mike Wells steps down](78a5b3e8-7dd6-4c5f-9c14-a0dd447a30ba.md) · *ft*
 - [Evergrande chair breaks silence to rule out asset fire sale](533c8504-800d-4c9f-970a-85d0388f8252.md) · *ft*
 - [SocGen braces for potential hit to Russian business after record profits last year](63141248-3e5a-4ef0-a774-b5f5ed5cb7ca.md) · *ft*
+- [Covid vaccine helps push AstraZeneca to record revenues](2227262f-b240-407c-b02c-597f481cc121.md) · *ft*
 - [Unilever says inflation will hit profitability despite price rises](70c96cdb-35da-4735-9153-63ebb1a400e8.md) · *ft*
 - [UK accounting regulator to probe auditor of Sanjeev Gupta’s Liberty Commodities](9868a913-7396-4a89-9928-e3778190db36.md) · *ft*
+- [US stocks and Treasuries drop after inflation hits 40-year high](84093f38-fd30-4285-88b6-106caeb5be29.md) · *markets* (equities)
+- [Further reading](78ce9475-962f-4562-b8bd-7ca4ddaa7877.md) · *alphaville* (markets)
 - [US inflation surges to 7.5% in fastest annual rise for 40 years](7a0213d2-ad59-485f-bcc9-fc0e10a11988.md) · *ft*
 - [The class warriors at the Bank of England](f5fa4747-f9c1-4e95-878f-6e9b5db5579c.md) · *ft*
 - [The Aesthetes’ guide to Valentine’s Day chocolate](9333a938-d50e-48f4-ad53-006a2b7ad16d.md) · *ft*
@@ -53,6 +67,8 @@
 - [Making history via text message](28160563-1eaa-4304-a4d6-5b24179a5b24.md) · *ft*
 - [Total to launch $2bn buyback after bumper quarterly profits](4669500c-412d-4dce-9802-ca8061de049a.md) · *markets*
 - [Brookfield considers spinning off its asset management business](88aed216-caa0-4097-b6bc-0bdf98e0228a.md) · *markets*
+- [The Fear Index — Sky’s new financial thriller is a dizzying rush](f5afc707-c1b3-4845-ac40-ce18b8879b94.md) · *ft*
+- [Biden’s options to tackle fuel prices dwindle](d0ce1c42-62ff-46c6-a1c7-82914ea7964f.md) · *markets*
 - [Informa sells Pharma Intelligence to Warburg Pincus for £1.9bn](bc4b5f3a-f8ee-4c7e-a383-e310c2a1c74d.md) · *ft*
 - [Morningstar cuts 1,200 funds from ‘sustainable’ list](9cf8c788-6cad-4737-bc2a-2e85ac4aef7d.md) · *markets*
 - [Delivery Hero shares tumble as losses set to continue](21487bc0-faff-41bf-a5ea-3a3bdd8b1984.md) · *technology*
@@ -61,6 +77,7 @@
 - [Can Kuala Lumpur lure back international workers?](4679f04d-d72b-46e2-a38d-910ffac41b62.md) · *ft*
 - [Hospital waiting list in England exceeds 6mn for first time](adc02929-a70b-4789-a6ed-62b35bf9ca91.md) · *ft*
 - [Russian and British foreign ministers exchange barbs after frosty Moscow meeting](3a1d520d-228a-426a-b234-92b2229afca3.md) · *ft*
+- [China infrastructure: slower growth means faster state spending](d8943fba-f670-435f-8017-e153d81ad94b.md) · *lex*
 - [Twitter dodges Apple changes as sales rise 22%](ee2d7767-d55b-4656-9b29-cf7dfd4515df.md) · *technology*
 - [Binance plans to take $200mn stake in US business media group Forbes](228ac1a6-6c4f-4e42-bac1-b615fe2257f5.md) · *markets*
 - [ArcelorMittal’s earnings surge as it warns steel demand will slow](dc00945a-e532-4e69-bc27-102c66531691.md) · *markets*
@@ -73,31 +90,50 @@
 - [ECB warns eurozone lenders over leveraged loan risk](fef81b3c-2b70-49e5-8157-ef217df1e324.md) · *markets*
 - [Flee combines a harrowing refugee story with child-like wonder](0d8cce44-306b-4586-99fd-b67a18149f29.md) · *ft*
 - [US 10-year debt yield jumps to 2% after inflation data release](3eea0c01-b17f-4aad-bb13-e58b63cd7dd3.md) · *markets*
+- [Wheel of Fortune and Fantasy — Oscar-nominated director channels Chekhov](cd5d6911-0585-4220-8835-074e7b1e9998.md) · *ft*
+- [Russia starts military drills in Belarus and Black Sea as Ukraine tensions rise](bd3588ac-75a5-42ad-a9fd-c51860299944.md) · *ft*
 - [Denmark in talks to allow in US troops for first time in decades](8c84698b-9939-4965-b4f7-bf3c34118898.md) · *ft*
 - [Aston Martin hypercars will take longer than expected to build, says chair](abf7d63d-d1e9-4eaa-8a29-3cbf817a7d92.md) · *ft*
 - [Rate rises fail to stem Latin America inflation, Chile finance minister warns](b17babc7-8cdc-4270-b2ff-3b41596d3855.md) · *ft*
 - [Canadian trucker protests force GM and Toyota to curb operations](0763a42a-a4af-4b9d-a59e-a6947e6e977a.md) · *ft*
+- [Rees-Mogg’s populist approach will not help business](dc929168-8537-43d7-ac8d-4d8fcf15851c.md) · *martin-wolf*
 - [Beware the algorithms driving up oil prices](6e24689d-679f-4b45-ac73-dc1ace2ff69e.md) · *markets* (gillian-tett)
 - [Indian cosmetic start-ups harness the rise of ‘boss lady’ energy](dff3b960-d847-4f60-b3f0-df590872bdd0.md) · *ft*
 - [National Savings lifts rates on two accounts](4bbe754c-dd96-4118-9005-0b5a013c9fae.md) · *ft*
+- [Macron restarts France’s ‘nuclear adventure’ with plans for 6 reactors](4fa9478e-eed3-4aa1-b6fc-834a34cece6d.md) · *ft*
 - [German financial regulator probes Adler over its accounting](2509becc-d0e8-47e0-864c-124245822bca.md) · *ft*
+- [Silicon Valley bets on blockchain nuts and bolts](e425dd1f-bc93-48bd-b7e6-413d8345b76d.md) · *markets* (technology)
 - [Brexit opportunities, not opportunism, are needed](0323869e-c1ba-4e3b-9de3-c432a38d8d85.md) · *ft-view*
 - [Twitter: weak ad proposition brings temporary advantage](e1d86acb-2394-48f5-9d9b-d557958a1396.md) · *lex* (technology)
 - [Kids Company was ‘mismanaged’ prior to collapse](2cb1facf-a07e-4b39-a817-3c27141b3979.md) · *ft*
+- [Brookfield: a $75bn split would be a paradoxical simplification](f2ebc12d-6717-4d71-92d1-38efe20374d2.md) · *markets* (lex)
 - [Uber’s profit delivery not quick enough](52257bc3-c26c-4e1c-9480-548abcde6f85.md) · *technology*
 - [Andrew Bailey calls for indefinite waiver on EU lenders’ access to London clearing](73cf5ebb-5e76-41fe-8454-46e04596d01f.md) · *markets*
 - [Ramaphosa prepares to lift South Africa’s Covid state of disaster](db4689cf-e3e9-441b-903a-ff697db3b2c8.md) · *ft*
 - [Head of Metropolitan Police quits after scandals](fe4106e8-2458-44c7-b905-4ca8199abd2e.md) · *ft*
+- [Hedge funds and activists threatened with new US disclosure rules](f6a52518-92c9-4250-9f53-b0883927b4d8.md) · *markets* (equities)
 - [UK seeks ‘investment big bang’ with Solvency II reform](b537f67a-2466-443f-becb-0b3406929d29.md) · *markets*
+- [Zeleidy Crespo steals the show in Carlos Acosta’s 100% Cuban](289a54cd-222f-40c2-9149-091f4f411167.md) · *ft*
 - [Affirm shares plunge after botched earnings release shows wider losses](028c74e0-906a-4ae3-bc52-9288c39f81ec.md) · *markets*
+- [FirstFT: Fed under pressure to raise rates faster as inflation surges](3ec129b7-74c4-42de-b4e5-463653ce875c.md) · *gillian-tett*
 - [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](0ca4b095-ad75-4e5e-abd3-f7d325276449.md) · *ft*
+- [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](1587dc75-f428-4973-8dab-599bea87c79c.md) · *ft*
 - [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](17d82513-f6e3-46f3-825e-5c666b737d09.md) · *ft*
+- [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](185c93db-f9d3-4ce4-8bd6-8ab341a3c3bf.md) · *ft*
 - [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](1b917ac9-7616-43d5-a902-880619bfe862.md) · *ft*
 - [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](2436d18d-f77d-48a3-bff3-312ac55c706f.md) · *ft*
+- [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](35bab6f9-849a-43ca-9aaa-89efba85d798.md) · *ft*
 - [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](397011fb-b0d4-42a9-8cab-eba84cbdb876.md) · *ft*
 - [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](3cab9baf-a146-4f26-a31c-4edc637bfaf1.md) · *ft*
 - [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](4ad368bf-144e-4685-9866-230c684a291e.md) · *ft*
+- [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](4d30d2b1-b18a-4eec-903e-c3f4b5c5e341.md) · *ft*
 - [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](4e274e06-f5d6-4191-b84d-a6931869bfd1.md) · *ft*
+- [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](55d49396-aeb5-48ab-8d16-0505271318e7.md) · *ft*
+- [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](59268ee4-eb2c-4204-8a54-420884a3ec8e.md) · *ft*
+- [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](5c795773-2cb3-4377-9acb-985c0c91a878.md) · *ft*
+- [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](6596d78f-4d82-404f-a557-eeaf449f2ba7.md) · *ft*
+- [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](67eec26b-bb0d-4325-91bd-dbd04775de36.md) · *ft*
+- [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](6992e69b-ea98-4563-84ab-ce6ea7b57e0f.md) · *ft*
 - [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](6ade7a0a-770d-4dc9-aa51-4d26a4e6b335.md) · *ft*
 - [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](73513d60-fac4-4ef0-9f39-4ec857539f37.md) · *ft*
 - [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](7b60931a-5ad4-4881-b511-01e2ec104827.md) · *ft*
@@ -107,8 +143,12 @@
 - [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](abefb483-70e0-424e-b6ea-8322061b70b4.md) · *ft*
 - [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](ae1469a8-fce7-43b4-b8f2-1757c9ed1a55.md) · *ft*
 - [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](bad3be88-0b3f-419c-ab94-aa4a737e32d2.md) · *ft*
+- [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](bd368b8c-4301-4e98-a868-bffe283f6963.md) · *ft*
 - [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](c2584016-a51e-4b91-848d-4b3c5a9e7051.md) · *ft*
 - [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](d55e6f98-ee76-458d-bb73-3367078c5279.md) · *ft*
+- [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](d810542e-cc8a-43c1-a531-cc549ad82a7f.md) · *ft*
+- [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](e1528098-6442-461a-a3bb-7f65d1783cbe.md) · *ft*
 - [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](ebc92793-3d54-4caa-b458-7088bd51a35d.md) · *ft*
+- [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](fa5de246-239c-448b-a947-244ae5b78d4f.md) · *ft*
 - [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](fe7e4a47-3e5f-44fb-8d6a-17cacf454b1f.md) · *ft*
 - [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](fefb8109-9df6-4d3c-bb08-92143ae1a4ee.md) · *ft*

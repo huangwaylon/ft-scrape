@@ -1,6 +1,6 @@
 # 2022-01-06
 
-150 articles · [January 2022](../README.md)
+153 articles · [January 2022](../README.md)
 
 - [FT Crossword: Number 16,985](dd18e91d-9e74-436b-8e95-3e6ab2a038e8.md) · *ft*
 - [Letter: MacArthur’s unsinkable aircraft carrier 70 years on](22471013-a931-4e60-a8ee-29efba846ab4.md) · *ft*
@@ -43,6 +43,7 @@
 - [China’s economy: the fallout from the Evergrande crisis](13476bf7-a519-427c-afd8-06e5579539d8.md) · *ft*
 - [Sudan’s painful struggle for democracy](c2a23023-df6b-49ed-af06-149bb0b35237.md) · *ft*
 - [US start-ups raise record $330bn as venture investors vie for stakes](9828cc06-0c8f-4fd8-9b9e-03b7610c1425.md) · *technology*
+- [Electric vehicles: Lime’s scoot to markets follows tough pandemic](1de4878d-904a-411d-be6f-62cb82726ba1.md) · *lex* (technology)
 - [EU fight over carbon allowances sharpens ahead of new tax talks](514776c1-3406-4a5f-8146-e018846151ed.md) · *ft*
 - [US tech shares swing as investors assess Fed minutes and mixed data](76bd2194-ccf4-4029-b527-6d56d6c8465c.md) · *markets* (equities)
 - [The reflation trade is the Omicron trade](dc7ee743-cf7b-48d0-a073-9ee3bf569cb9.md) · *unhedged* (markets)
@@ -62,6 +63,7 @@
 - [Joe Biden blames Donald Trump for Capitol riots on January 6 anniversary](040b32a0-7a6e-4477-9ba8-3251a2b4cd67.md) · *ft*
 - [Hospital officials in China’s Xi’an sacked for refusing entry to pregnant woman](4c5d3974-e676-4eea-b0c2-1f346b1dba68.md) · *ft*
 - [Media veterans Ben and Justin Smith say their news business is not a quick flip](0aca9648-71b3-4852-be4e-b9c05ef78d4d.md) · *ft*
+- [Reliance raises $4bn in India’s biggest overseas bond sale](02d94308-90d6-4943-983c-d86b0f068cb9.md) · *markets*
 - [While we wait for levelling up](7c23d4b3-d7dc-4543-9ef1-c59aa6b11e0d.md) · *ft*
 - [Football’s future is in the metaverse](ee267372-15e6-459c-b786-da605f8d0258.md) · *technology*
 - [Joe Biden’s infrastructure plan rises to China challenge but faces its own](c0dd4f89-b198-4a37-84f5-7ad8402678f1.md) · *ft*
@@ -107,6 +109,7 @@
 - [New York Times agrees $550m deal for The Athletic](ac66707c-1f9d-471e-a8b8-82948ba5a647.md) · *ft*
 - [Rivian drops below IPO price as Amazon to buy electric vans from rival](7775cdec-f2a3-4681-91a4-60cd285c9895.md) · *ft*
 - [Crypto cannot easily be painted green](c536c040-3a87-4fb8-a9e5-a446c8ff9d3d.md) · *markets* (gillian-tett)
+- [Europe tackles vaccine holdouts as Covid cases surge](19cc8f79-ba3e-45d0-bc58-ce6df4d63e8d.md) · *ft*
 - [Kazakh protests are a warning for other ex-Soviet autocrats](560b1b28-c180-40ec-b19a-ece58f214259.md) · *ft-view*
 - [Dr Martens tumbles as Permira offloads shares](1d63af2f-73a7-491c-94df-20abc59ff73b.md) · *markets*
 - [ArcelorMittal bank accounts in Ukraine frozen over tax evasion claims](07df023d-f134-4190-8230-5566bae5662c.md) · *ft*
