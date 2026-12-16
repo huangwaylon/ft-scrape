@@ -1,6 +1,6 @@
 # 2022-03-05
 
-66 articles · [March 2022](../README.md)
+70 articles · [March 2022](../README.md)
 
 - [FT Crossword: Number 17,035](723600df-184f-4f4e-ac4f-63aad2aeddfe.md) · *ft*
 - [FT Crossword: Polymath number 1168](4a3ba7ca-f17d-41b8-bf60-d19b241eeb04.md) · *ft*
@@ -10,6 +10,7 @@
 - [Military Briefing: Russia gains ground ahead of potential assault on Odesa](13e97c60-bd61-49d5-acd4-ac22a41435e5.md) · *ft*
 - [Ukraine latest and tackling 'Londongrad'](bb4bae87-8197-4ee1-bbb2-16e7b27ecb5c.md) · *ft*
 - [Matthew McNulty: ‘I spent £540 on a vacuum cleaner. Then I knew I’d done all right, I’d made it’](4f7dcc8c-4fca-47db-9deb-bb2320b3d6c5.md) · *ft*
+- [Hotel Terrestre: bold design and blissful escape on Mexico’s Oaxaca coast](dd57c5ff-f7b0-4db0-8d33-dc091c5ae1b3.md) · *ft*
 - [Flame and fortune: why large-scale grills are the latest restaurant must-have](84b75834-57df-47d0-842f-ebac8fab1925.md) · *ft*
 - [When global market bets went wrong](82f46713-fdb8-4dad-bec6-a72fd8b6af2f.md) · *markets* (equities)
 - [Superyachts: Russia’s oligarchs set sail for safer waters](7fdae8a9-9380-4a4d-a898-6a9f173df2fd.md) · *lex*
@@ -37,7 +38,9 @@
 - [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](6bd38957-5fbf-49e2-8324-2ed72ffc48ad.md) · *ft*
 - [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](6c871b40-ddc4-40ad-9116-abec3ac16b7a.md) · *ft*
 - [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](70c719e6-c5f4-4a99-a22f-2d375c852e39.md) · *ft*
+- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](8207d97d-fad9-48a8-a643-8c2cb8b2f03b.md) · *ft*
 - [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](84f16e63-00e5-42b7-a6fd-7c37350fda84.md) · *ft*
+- [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](8d0bc2e0-3386-4e63-a9ef-e35854b04165.md) · *ft*
 - [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](8d3ae192-3a28-4f7c-a78c-d9b7d69882f7.md) · *ft*
 - [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](9f1ee9e6-32e2-4512-a344-cfa066f1dcc9.md) · *ft*
 - [Ukraine war news from March 5: Ukraine accuses Russia of violating Mariupol ceasefire, Putin warns west against no-fly zone](a6d8ff42-d46f-4f55-b4de-d5600a2274f3.md) · *ft*
@@ -62,6 +65,7 @@
 - [Companies struggle to extract staff from Ukraine and Russia](d43c7c98-f3b8-4b6f-b187-4ab0c2b31933.md) · *ft*
 - [‘Goldilocks’ jobs report keeps Fed on track for series of rate rises](bb4176bb-dacc-41e7-9f50-b243a72fc17b.md) · *ft*
 - [Lawyers cut ties with Kremlin-linked clients as reputational risks mount](5ca32b8c-7e29-4a91-8854-0660e5a2891e.md) · *ft*
+- [UK’s rift with EU begins to heal as war refocuses foreign policy](e4164b43-625a-4469-8716-afa925d45eb2.md) · *ft*
 - [How to bring personality to a corporate wardrobe](d49173e9-2363-4af5-8dcf-2098b22f1dcc.md) · *ft*
 - [Investors retreat from European stocks](7614f65b-f584-4f76-9c3e-8d0d7f211d87.md) · *markets* (equities)
 - [Russia demands US guarantees over revival of Iran nuclear accord](d101bd66-da72-4432-abc5-da2f7362bedb.md) · *ft*

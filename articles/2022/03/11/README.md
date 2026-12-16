@@ -1,6 +1,6 @@
 # 2022-03-11
 
-119 articles · [March 2022](../README.md)
+136 articles · [March 2022](../README.md)
 
 - [Letter: Don’t be surprised if Danone faces a boycott](4b4e0ea5-77ff-4135-8be0-da5e3ad46409.md) · *ft*
 - [Letter: Offshore wind will make high prices permanent](ee6fa7c6-b02c-433f-a5e2-8166a33836dc.md) · *ft*
@@ -15,21 +15,25 @@
 - [Letter: British high streets need business rates reform](c261454f-448b-4c62-a81a-f6e1317f5ea2.md) · *ft*
 - [Letter: Accident lawsuits could ruin self-drive car brands](ab028478-04b6-4c32-9b5a-2f9c5fe2be42.md) · *ft*
 - [Letter: Give fathers an incentive to help out with childcare](a1d51c8d-342b-4a13-b27b-9daa50ac03f2.md) · *ft*
+- [Nickel ‘Big Shot’ shows metals market desperately needs overhaul](867c53b5-3016-4008-9c48-308a9dea09a3.md) · *markets*
 - [Critics call foul over GlaxoSmithKline’s vaccine push](8af1af89-4705-42cd-ba3b-c1c57ed4f1a3.md) · *ft*
 - [Tommy Hilfiger: ‘I always thought cowboys were so cool’](9b0765ff-1bc4-4210-b4a6-6a17d03aaed0.md) · *ft*
 - [How Russian invasion added crew shortages to shipping turmoil](2793b46d-35ab-416b-802f-30d1cd40a08d.md) · *ft*
 - [Navigating fees and charges with your Isa](cb041c77-d43c-4726-9048-7a0cc8f4afd7.md) · *markets*
 - [A message from Moscow: ‘It’s like I’m in a nightmare. And I can’t wake up.’](9222a830-c34d-4862-b89a-279d036d6e51.md) · *ft*
 - [WeWork’s Adam Neumann on investing, startups, surfing and Masayoshi Son](42c8644e-240e-45a8-954d-31d58e036dec.md) · *ft*
+- [Investing in Isas at a time of turmoil](350ba68b-75f6-4b47-b94a-9d2536294e2b.md) · *markets* (equities)
 - [Cash Isas remain popular despite the drain of inflation](50a28a08-bf58-4dc5-8617-4635798001b9.md) · *ft*
 - [Poland welcomes Ukrainian refugees](c48c79ff-de59-4008-9b17-c3b5e742514e.md) · *ft*
 - [Roman Abramovich’s London empire crumbles](503d9987-4494-44be-b8c7-a2e43fba48ba.md) · *ft*
 - [China’s tech platforms become propaganda tools in Putin’s war](d460c6f6-ffc7-4d61-9350-bef378fcc5c5.md) · *markets* (equities, technology)
 - [Further reading](77e2a83e-45f4-4826-b701-3d2a113a5047.md) · *alphaville* (markets)
+- [Can my Isa go with me if I move abroad?](457f6d0c-bbdb-45d1-b9b7-fbd576e28065.md) · *markets*
 - [Carbon capture pitches smallholders against big business](2ae63752-cefd-45b9-9282-a97584cc2cb2.md) · *markets*
 - [What Le Corbusier got right about office space](605c605b-89e2-47af-b908-3d77cb889689.md) · *ft*
 - [How much investment risk would you take to reduce your tax bill?](c1ab5c4a-22c0-488e-8c41-3ce683383d47.md) · *markets*
 - [Cinema tickets for ‘The Batman’ take flight](8a71e787-24ef-4c27-bc77-621a97f6ed8c.md) · *ft*
+- [Hawks in control at ECB as inflation fears dictate policy shift](05717132-3131-4ad0-aa2c-0e85e76e1167.md) · *ft*
 - [Inside Putin’s circle — the real Russian elite](503fb110-f91e-4bed-b6dc-0d09582dd007.md) · *ft*
 - [The great NFT sell-off: has the digital collectibles craze hit its peak?](46349496-790a-4223-8c65-d6a0bde897bc.md) · *markets* (technology)
 - [Endgame in Ukraine: how could the war play out?](e2663cb2-d1ad-4c67-bbbf-dda0330da075.md) · *ft*
@@ -47,6 +51,7 @@
 - [EU and UK open antitrust probe into Google and Meta over online ads](5e9540ea-cd7e-4bbb-9fe5-2e4251118064.md) · *technology*
 - [Evraz directors quit in wake of UK sanctions](fcc0f2c7-e687-4d9d-986e-11a32bf481c1.md) · *ft*
 - [What’s the flap about butterflies?](baa00f0a-85d1-478a-80ac-64a880b4687c.md) · *ft*
+- [Spring’s radical new menswear](20d771f5-db08-4f12-8a28-cc5645d9e26d.md) · *ft*
 - [Tailoring icon Gianluca Isaia’s guide to Naples](00452db5-8ee5-491c-a338-421badbd21ae.md) · *ft*
 - [Gender fluidity in fashion is older than you think](7c3766f2-4e00-4ee6-a782-877e12e1151c.md) · *ft*
 - [Kojey Radical’s Reason to Smile — a family affair](3ccee0ea-df61-4322-ba47-237e8f9c186e.md) · *ft*
@@ -57,11 +62,14 @@
 - [FT Weekend Quiz solutions](7212922d-e8d9-4298-9265-5405c5091059.md) · *ft*
 - [Eco trip: beautiful and sustainable homeware](f49cfc8c-25a0-467f-9ee4-8278eca28524.md) · *ft*
 - [The Exhibitionist by Charlotte Mendelson — a vivid family portrait](6763b8ce-7fd7-4ee2-bd79-4e3abefe5b1f.md) · *ft*
+- [The home in 50 objects from around the world #20: Bubble cocktail shaker](ac285944-1874-4113-8684-42cfe2b3e440.md) · *ft*
 - [FT Weekend Magazine Crossword Number 580](e4f173cd-0aaf-4066-bf52-2059f2735f12.md) · *ft*
 - [FT Weekend Quiz: Robbie Williams, Simone de Beauvoir and ‘The Waltz of the Little Dog’](0a80472b-08c0-4846-86c5-46d414b2a36f.md) · *ft*
 - [When interiors are the star: how films can inspire home decor](5122bbe7-9579-4ba7-95ae-6958f4ca8b15.md) · *ft*
 - [The Slowworm’s Song — a voice of confession from Belfast’s Troubles](0f551d93-d445-4b76-b4fe-9c4bab018291.md) · *ft*
+- [Fuccboi — masculine angst couched in expletives and bro-speak](8594ade5-6fc7-432d-9268-8707f7ced054.md) · *ft*
 - [FAWUK out below!](c2429bb6-7aef-4f6f-afc2-5f7157e5c67a.md) · *alphaville* (markets)
+- [KPMG ‘not able to refute’ allegations against Adler Group](2fff3cfd-2260-4230-85a5-e9e8c24c4ca6.md) · *ft*
 - [JPMorgan accelerates senior relocations from Hong Kong to Shanghai](1f17267c-9f53-4f56-b54f-b790a73bf808.md) · *ft*
 - [Sticky inflation is just the beginning](e7b5570d-0d27-4d0e-a2fa-0311241caa80.md) · *unhedged*
 - [BlackRock funds hit by $17bn in losses on Russian exposure](e7967c06-77f3-45f6-9bf5-f141f899dba5.md) · *markets*
@@ -84,7 +92,9 @@
 - [Investors buy gold in response to Ukraine war](135418bb-9b86-43ac-b7d4-de2bf4c1a327.md) · *markets*
 - [Morrisons CFO steps down ahead of refinancing](1f5c5f26-ec8d-4b5e-8c6e-a1062ded238e.md) · *ft*
 - [Deutsche Bank: more pay stretches targets](135b95f0-6a75-4a13-9407-b14d03f3381b.md) · *lex*
+- [An energy shock and high inflation: are the 1970s reborn?](2e638e6a-2474-4b71-98f0-5183bfbac711.md) · *markets*
 - [Met police breached rights of Sarah Everard vigil organisers, court rules](254bd435-6588-44db-b55a-d205830709f5.md) · *ft*
+- [G7 moves to end normal trade relations with Russia](135f54b0-dfdc-4966-aea9-89ca04f3abab.md) · *ft*
 - [Lessons for the next pandemic from two years of Covid](c9640c9c-5a65-49fa-a8b2-c22cc1ffe508.md) · *ft-view*
 - [Forget Endurance: the real star of Shackleton’s escape rests quietly in suburbia](efcc8626-f759-462e-b10d-a03998cbf9ee.md) · *ft*
 - [Dozens of US legislators back resolution against Northern Ireland amnesty](f1407ff1-30dd-4372-9bd5-3a0fdf768f32.md) · *ft*
@@ -102,18 +112,25 @@
 - [UK growth ‘pushed into rear-view mirror’](a5d5ee98-508d-4aee-b54f-a2b5ef989b59.md) · *gillian-tett*
 - [‘It’s medieval’: Mariupol’s signal fades under Russian siege](5a365f22-e751-4db6-b111-5c858c8236c7.md) · *ft*
 - [Pearson: Apollo can offer a lesson in restructuring](bbeed09d-6785-4ea2-b007-24bb40ec1e48.md) · *markets* (lex)
+- [UK households face £38bn hit from rising energy bills](262801ca-848f-4134-b571-6b73b5338884.md) · *ft*
 - [DoJ censures Deutsche Bank for late flagging of greenwashing claims](564fef87-ed45-494e-a8df-bb49ccd91883.md) · *ft*
 - [‘The end of an era’: Ikea, Russia’s middle class and the new cold war](eb927a3d-f4dd-43af-bc8b-815b8ea14e92.md) · *ft*
+- [EU vows emergency plans to tackle energy costs after Ukraine invasion](87dcb43c-82f8-432d-8ab3-cc64b0afd863.md) · *markets*
 - [Big Tech’s Jedi empire under scrutiny](799894e0-394e-44dc-82e8-93239700df71.md) · *technology*
+- [US to target banks and crypto exchanges that aid sanctioned Russian oligarchs](3ee90b37-db82-41ab-ac5d-af79d59bb9f4.md) · *ft*
 - [Xiang Guangda, the metals ‘visionary’ who brought the nickel market to a standstill](2cb73138-24ae-4e10-a8fd-5558c7155461.md) · *markets*
 - [UK public urged to open homes to Ukrainian refugees](7db173be-692b-4d90-b0d6-1e140a1685d2.md) · *ft*
 - [City heavyweights flee boards of Russian companies in London](b874b81b-aaa4-4850-b4dc-8fb1b172721e.md) · *ft*
 - [Swap or supercharge: picking a winner in the electric car range race](1ce0fa53-3955-4ad3-964c-c991c5e7cde6.md) · *ft*
 - [Big investors to shift billions from bonds into stock markets](2a10855b-cb97-43bd-a553-275190dc9491.md) · *markets* (equities)
 - [Letter: So that is how Britain’s defence budget is spent](e69f695d-f4e9-4c4b-903d-b0ef2ef292da.md) · *ft*
+- [Letter: Recalling how cars blighted UK new towns](aa1f5185-fe8c-41ee-b667-f076c3babcfd.md) · *ft*
+- [Letter: A 90-year-old’s weekend reading needs ironing out](b1ac1c9a-6e11-485c-b4b6-a422b3ded3d7.md) · *ft*
 - [Letter: Consequences of invasion will affect us for years](814ffa78-fe9f-44a1-aaff-7ef383ccb4a5.md) · *ft*
 - [Letter: Europe failed to dismantle Nato after fall of the wall](6f6eca2f-e1f3-4ee4-bb1a-835627ecdde4.md) · *ft*
+- [Letter: Lenin and Trotsky both knew what defeat portends](27838a66-908c-4833-85a6-4a586c8c6ea3.md) · *ft*
 - [Letter: Plaudits for the FT and its ‘longue durée’ coverage](aaad7b53-34bd-498e-91bc-cc28b5efdd01.md) · *gillian-tett*
+- [Letter: An ironic choice of name for president’s superyacht](aa14834f-178b-43ff-a37d-ef9e4905b628.md) · *ft*
 - [Letter: Russia’s psyche was forged in very different furnaces](c4178722-d4a4-4574-945a-d339729ef23f.md) · *ft*
 - [Letter: What Napoleon’s retreat from Moscow can teach us](30ae8e3c-d281-4d0c-9d3c-7dfcb4f757e1.md) · *ft*
 - [Letter: Wodehouse character can buttle with best of them](6f2a0977-6e31-4ddf-8c52-f658e8fc6f00.md) · *ft*

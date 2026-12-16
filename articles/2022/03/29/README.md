@@ -1,9 +1,11 @@
 # 2022-03-29
 
-100 articles · [March 2022](../README.md)
+134 articles · [March 2022](../README.md)
 
 - [Letter: German nuclear power phaseout is pure madness](793d2976-c12c-4752-a2df-98120a4efbc1.md) · *ft*
+- [FT Crossword: Number 17,055](4918d947-3bed-4e33-b3e8-f4da1aa19246.md) · *ft*
 - [Letter: The military does enough to support career breaks](dd533aff-aed5-4582-8161-454202a1528c.md) · *ft*
+- [Letter: Two-thirds of the world’s energy goes to waste](73777247-4fc6-401a-ac92-c96d35137934.md) · *ft*
 - [FedEx founder Fred Smith steps aside as chief after 50 years](a3e69af4-9832-4712-b65a-55bf01a8b231.md) · *ft*
 - [Taiwan’s leader to emulate Zelensky in case of China conflict](27efad6d-92b3-49ce-bcf9-02eac5df2586.md) · *ft*
 - [China’s patchy vaccine campaign leaves elderly at risk](a0dd80f7-3dda-4ea2-bfc2-480c5f10ef06.md) · *ft*
@@ -30,13 +32,20 @@
 - [Russian tech giant Yandex’s data harvesting raises security concerns](c02083b5-8a0a-48e5-b850-831a3e6406bb.md) · *technology*
 - [France votes: Macron’s frontrunner status conceals deep rifts in society](ec1ae567-4836-4cbf-8110-7c74a013ca82.md) · *ft*
 - [How sanctions on Russian energy exports could work](13580b5c-b158-4b4f-82fb-b476287e3a03.md) · *markets*
+- [‘Don’t confuse patriotism and Nazism’: Ukraine’s Azov forces face scrutiny](7191ec30-9677-423d-873c-e72b64725c2d.md) · *ft*
 - [London’s best repair services](e4d9fda8-ceb4-4f3f-9373-a17d2f20a447.md) · *ft*
+- [US warns wealthy Russians against shifting assets to evade sanctions](88843c3a-b652-4324-85bf-5614fbf1db30.md) · *ft*
 - [Further reading](47a7d0d5-9513-4214-b457-5cbd9f853dbe.md) · *alphaville* (markets)
+- [Workers at Dubai Expo complain of poor treatment](4078db85-e1d0-497e-a202-19b211400470.md) · *ft*
 - [Time for an investment makeover](9b69a7fe-4ce0-4b34-bed1-614364803718.md) · *ft*
+- [Spac bankers face a payday pinch](7a11f0d1-86e5-43c0-974b-d75d3badc5cf.md) · *ft*
 - [Money Clinic podcast: Time for an investment makeover?](7a932915-a0d6-43d5-ac14-45a542aa16fe.md) · *markets*
 - [Tina meets rising yields](2bce58ed-e1db-4e80-a06d-24f9496f08c7.md) · *unhedged* (markets, equities)
+- [Global shares rally as traders focus on Russia-Ukraine peace talks](4ac25e08-4f31-4a45-a18f-1bf81cfb08f6.md) · *markets* (equities)
 - [UK house prices to continue to outpace inflation, says Bellway](a99c0f0a-fc1b-4a3e-b77b-65d7b29cfeb0.md) · *ft*
+- [US environment agency chief defends push for greater oil supply](52bb7283-ef3e-4a99-ba7b-bb6dbc0debb8.md) · *markets*
 - [SSE raises profit guidance as energy costs soar](2906a738-f7dc-4c6d-a00d-3fd019163a33.md) · *markets*
+- [Five gadgets for serious gamers](413c8dca-3e17-4571-b26f-64e751f318d9.md) · *technology*
 - [Australia delivers giveaway budget as general election looms](0ade33e5-a1a5-4d3c-9987-bea4ef869df2.md) · *ft*
 - [Horizon Forbidden West is the first game to show what the PS5 can really do](383609c2-8fee-4c60-b40c-7f1a8f74a8a4.md) · *ft*
 - [Top takeaways from our conversation with US environment chief](c03a5c30-e4ad-43bd-8322-7b9ff2105f8c.md) · *markets*
@@ -45,12 +54,14 @@
 - [Would you benefit from ‘no-fault’ divorce reforms?](9db9dddb-c66c-4f3d-b33f-0773fd7124d1.md) · *ft*
 - [Mizuho: Russian debt adds to credit challenge for SoftBank’s big backer](bba19f6b-5c80-4731-8e49-11ac57fc7164.md) · *lex*
 - [UK credit card debt hits record high as inflation and cost of living bite](929a4297-7517-432c-85a3-6616b45e8fe1.md) · *ft*
+- [Kevin Mandia: We’re braced for the impact of Russian cyber attacks](018dc68e-0975-4443-b003-f44ab567bd96.md) · *technology*
 - [The Ukraine war is not the end of Donald Trump](047803e1-0785-4b8e-87be-46a99b42438e.md) · *ft*
 - [Civil society must be part of the Digital Services Act](99bb6c10-bb09-40c0-bdd9-5b74224a5086.md) · *technology*
 - [Avolon chief warns aircraft leasing sector faces ‘significant’ write-offs over planes stuck in Russia](fa5d99f6-ffe1-4b5e-a058-2b32a29de002.md) · *ft*
 - [Does the cost of living crisis explain the leap in borrowing?](a85b99c3-4654-4ea2-a767-7e11ad19a579.md) · *alphaville*
 - [Chessable sponsor deal boosts English and British championships](7c125c53-6c82-47f1-ae9b-4a66a9adbc45.md) · *ft*
 - [Marvel series Moon Knight is so convoluted it’s lunacy](9f19c226-19d3-40fb-bc60-a428662642bf.md) · *ft*
+- [UK impounds Canary Wharf’s Russian-owned superyacht updated](30358cf7-ad2c-4d2d-a73c-d4f0e57d7592.md) · *alphaville*
 - [China’s zero-Covid goal is no longer sustainable](a34a67aa-f4ea-4f6b-b162-568919007e57.md) · *ft-view*
 - [LV chief criticised for accepting £511,000 bonus](20209759-764d-44cc-b6ab-a0249bfacc99.md) · *ft*
 - [M&A regulation: Brexit empowers CMA to flex pro-markets muscle](100b1909-dc60-40b3-90f9-58d9cb05f716.md) · *lex*
@@ -59,7 +70,9 @@
 - [Nashville’s chart-topping house prices](17bce846-3e36-4f79-9924-1a249a5fe920.md) · *ft*
 - [Lithium/EVs: fears of a battery shortage will power up prices](94b79cc6-88e5-4377-a706-06dabd667761.md) · *markets* (lex)
 - [Big Four under growing pressure as Chinese developers delay audits](1114aeee-4a8a-479a-815f-1828aa6b12e6.md) · *ft*
+- [Does the UK need to change its defence strategy after the Ukraine war?](413f6ce6-c66c-4916-bb5c-c59f1f7bb81c.md) · *ft*
 - [Russian oil: flaws in tax plan mean Europeans cannot duck moral choice](a4512ca5-23af-467d-8740-b752cd2e24ba.md) · *markets* (lex)
+- [The Oscars slap masked a more significant event for cinema](67073d0f-69b8-4b52-a917-836d41be5c8e.md) · *technology*
 - [Château Galoupet joins the eco cru](41697dbb-2f0b-40e0-80c5-df1aac8f9b0b.md) · *ft*
 - [How Madeleine Albright embraced the power of the pin](680c718c-a7e0-4838-9d47-d4e6dae9d814.md) · *ft*
 - [Mary Whitehouse reconsidered in our own age of outrage](8edcd1c0-cc3a-4d18-84eb-9a8673e0ddb4.md) · *ft*
@@ -74,26 +87,44 @@
 - [Bill Ackman to abandon public battles for quieter investment approach](7c294c5d-44e7-41fd-8af5-42f4fa3567fd.md) · *ft*
 - [More than $600mn in crypto stolen from Ronin Network behind ‘Axie Infinity’](817b917f-cbfd-490f-b6ec-490ab361f0c6.md) · *markets* (technology)
 - [Russian-owned superyacht seized in London is owned by Motiv Telecom founder](b6a478a0-e82a-4fb9-93cf-c0c41b4b4737.md) · *ft*
+- [UK explores fourth delay to imposing checks on EU imports](53636e5d-eaaf-4d45-a3bc-a827d4b551a0.md) · *ft*
 - [Vetting advice on peerage for Lebedev to be published](a5dc21b3-1e77-4afc-bee0-65e98b6c987c.md) · *ft*
+- [Vitol generates record net profit of $4bn in 2021](5e8b9698-7ba7-4abe-a7e0-d0644026fbe8.md) · *markets*
+- [FirstFT: Germany takes first steps towards gas rationing](ac23d791-7b85-48a8-aa94-effc2432e03a.md) · *martin-wolf*
 - [Are dogs the key to workplace happiness?](aefbebf8-dfb1-472d-9c5c-da5515b3da81.md) · *ft*
 - [Clarification: offshore wind power capacity](933568c1-b146-4f4a-a40c-248e81ede704.md) · *ft*
 - [China reverses roles in arms trade with Russia](dc4bc03c-3d9d-43bd-91db-1ede084e0798.md) · *ft*
 - [UK to push ahead with reform to pension charges despite backlash](55757958-1c7e-4382-a635-0bfc8a6e6426.md) · *markets*
 - [Billions still at risk from Covid PPE contracts, says UK spending watchdog](3abcd250-84e4-48a7-8076-adab4e61bbb5.md) · *ft*
+- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](0c1cd7ba-8642-4a46-9e67-c6c2cb9075fe.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](13364488-fd58-4280-adb1-0a7e252e756d.md) · *ft*
+- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](1ab957c5-f16d-42aa-b400-34cceb626cc4.md) · *ft*
+- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](20516887-c873-4baa-a388-95915c311526.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](2ed53d34-2a9d-4152-91bc-617fb4d5a64b.md) · *ft*
+- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](31596fa4-90ff-459a-828a-82a41cf29da9.md) · *ft*
+- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](322319f1-219a-40fd-9d93-27f4b8f3900b.md) · *ft*
+- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](32d62757-8871-40fd-bf9f-2caa7d4dfdc2.md) · *ft*
+- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](33c1d8c7-d8e9-4e28-b5cb-baa7c6f08dd1.md) · *ft*
+- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](3a767fc6-8601-4350-87e3-f2e8a953ef3d.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](3e1a9e37-ec57-4e4c-bb4a-0fc7e99daad5.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](46861912-5cd6-4f78-af84-e5586412ccdd.md) · *ft*
+- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](489225e1-a5ee-45fe-b4a8-4547f73d4b1b.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](4d2fd8af-567b-4a1b-b017-e3c8f97aa45b.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](54708a40-534a-488d-aefc-3becb1d85ca5.md) · *ft*
+- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](5ca40706-7f79-4d0b-8763-0cb8b9b8f5b7.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](5ce7317e-b512-4f64-a7b5-5433276d1629.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](5f9078a7-4567-4261-9265-afcbca8db663.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](68a45a0a-82bf-48a5-85fa-5929a44381ed.md) · *ft*
+- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](7305dd3a-52f4-4b5a-9f17-db49c66fab4b.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](7c53009d-9b41-40eb-a347-c53ffd2f04cb.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](7f7b71d4-730c-4e8e-b73c-13df10e7e249.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](82b33efa-60fc-4fa3-8682-579496f6b1a6.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](8ada181c-9634-4c6c-8f39-c9e7110d6448.md) · *ft*
+- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](8d284d76-1e1b-4d17-872a-73836727feb6.md) · *ft*
+- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](91ef2dc2-9225-4333-afea-e2baf764084e.md) · *ft*
+- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](97ef3e1a-4f90-48f3-bd85-96e53268ae5e.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](9b28ee01-2ef7-4f89-9d16-99edf5e968f4.md) · *ft*
+- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](a0a442e6-5603-4b16-8218-e5fd36b0e1bf.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](a0aca5a3-2c04-486f-98a8-bc6795b9505d.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](a13709d9-e619-43f6-acef-dfb9ecb18004.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](c9d57629-bd4a-4e99-a006-d491ab1b14b4.md) · *ft*
@@ -101,4 +132,7 @@
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](ce8517e8-f293-456e-9ec9-2c34feb43937.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](dede05f1-ad09-4808-9b5d-2b253ca379b2.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](e4db2e06-cd5a-4757-8a5d-813c2df55945.md) · *ft*
+- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](ec1ca32b-fe4e-4d59-9939-3e8440d2a216.md) · *ft*
+- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](f112fd4f-e93f-4092-bde5-529ba641ccf8.md) · *ft*
 - [FT Crossword: Number 17,056](ee037c96-2195-4b6b-bf4e-31a5b3dd4d66.md) · *ft*
+- [Japan must hit inflation target via domestic demand, Kishida aide insists](924facf0-b656-4afc-8ffe-96a878666849.md) · *ft*

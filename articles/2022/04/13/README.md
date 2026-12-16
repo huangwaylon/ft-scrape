@@ -1,0 +1,118 @@
+# 2022-04-13
+
+114 articles · [April 2022](../README.md)
+
+- [Letter: Don’t misconstrue military aid as imperial ambition](c24494aa-3eab-409e-a856-3e2a2df58353.md) · *ft*
+- [Letter: Focus on apprenticeships, not on low-value degrees](840eb2ba-16df-4581-b1e4-b22c5dd7c23a.md) · *ft*
+- [Sri Lanka’s economic crisis humbles the house of Rajapaksa](70dd2610-14f4-4144-87bb-739da2f6647a.md) · *ft*
+- [TikTok: never-ending scroll and young audience boost advertising gains](0e5d09be-6212-4152-8ced-ca9678603c8f.md) · *lex* (technology)
+- [The space(port) race: Asia jostles for rocket launch business](bb5566e6-125f-437c-b63b-7946a98b2c21.md) · *ft*
+- [Biomass industry lobbies to weaken proposed EU woodland protection](f138e738-b32f-4768-a1dd-36444fdb7d24.md) · *ft*
+- [Drug pollution in rivers raises risks of antibiotic resistance](4fafa106-03e5-490c-adf8-902a2f1b4fcb.md) · *ft*
+- [Golden era for price comparison sites is over](728f1518-602c-466a-bb27-e94768429e88.md) · *ft*
+- [Greater access to antibiotics is essential for curbing drug resistance](4a1c4f4f-f062-4bdf-b2e8-d9c1030ea1a0.md) · *ft*
+- [Eight female design names to know](034e8ee1-3b6f-4e2b-9412-770a381aed10.md) · *ft*
+- [Letter: Biggest threat posed by China may be implosion](03bd727f-dea0-44d6-aa2f-1e915043c9ca.md) · *martin-wolf*
+- [Letter: A presidential contest at odds with a two-horse race](78b66bef-b41d-4095-af44-523cf4c1f9fd.md) · *ft*
+- [Letter: Ending energy dependence will take more than sound bites](8fff3b15-7a1c-4407-996a-fdfe924cc5e0.md) · *ft*
+- [Volkswagen’s U-turn](a99acc37-35b5-454d-b653-74a23cb5491c.md) · *ft*
+- [Fed official: It’s ‘fantasy’ to think modest rate rises will tame inflation](e759c33f-2515-4269-8c9b-e9e517d22a3d.md) · *ft*
+- [Invest your pay rise to fund early retirement](d6fa0105-f6db-4117-bef7-f0ba235e1b79.md) · *markets*
+- [Travel chaos raises stakes for British Airways as it battles to restore its lustre](79f1ac43-ac42-4f90-9d7e-d11e4e90639d.md) · *ft*
+- [Subway shooting deepens New York’s dread over fraying public safety](dac1ad60-44e1-4b00-93db-803188557a5d.md) · *ft*
+- [Vanguard’s special ETF patent expires next year. Does it matter?](e57771ce-bdcd-4ab2-ba8b-cb472279f366.md) · *markets*
+- [Losses multiply for wealthy investors in first quarter](d777c6b3-3ce9-4b92-bc21-b45bc712ef50.md) · *markets*
+- [Bertie Carvel is a jaw-droppingly good Donald Trump in The 47th at the Old Vic](74d63e29-7c9e-4867-a312-fde5a95ebdba.md) · *ft*
+- [Metal stockpiles shrink as energy prices hit production](8172498a-30f4-4c37-a621-9571042be5ee.md) · *markets*
+- [The US investment giant ditching Deutsche Bank](b37532bc-4874-4099-ba3a-e13c89dd7d6c.md) · *ft*
+- [Volkswagen’s U-turn](63c5bc23-ba76-4a2c-9cb0-09878f0be4fe.md) · *ft*
+- [Brutal murder highlights rise of South Africa’s xenophobic vigilantes](d4462fc7-a12c-419c-b149-93f1faf2bedc.md) · *ft*
+- [Generali/Caltagirone: blurred lines bring voting practices under scrutiny](c435473e-59cf-4182-9c64-fc5598740b34.md) · *lex*
+- [Central bankers cannot afford to ignore the pain in commodities](f7945950-e02e-4064-b7f7-3846dd19675f.md) · *markets*
+- [Overlong sleeves — or how to keep vulgar practicality at arm’s length](153824dc-87f4-4b70-bdc9-314ee2fa0bae.md) · *ft*
+- [Further reading](a05fc7b0-ecd7-44a1-affd-04a18786aafc.md) · *alphaville*
+- [New Zealand raises rates by most in 22 years on surging inflation](96dae810-f0e4-4356-8d46-7ca30525b84f.md) · *ft*
+- [A fleck of good inflation news](7347f726-33f4-41fc-b133-7e8bd8bd6802.md) · *unhedged* (markets)
+- [Ukraine war compounds WTO internal issues](2dfe78ce-4747-4699-a8f2-1030904464c3.md) · *ft*
+- [Russian gold producer Polymetal postpones dividend vote as sanctions bite](3790f293-515d-4e8b-b877-d1e4e7c01768.md) · *ft*
+- [Tesco warns on profit hit as it keeps prices low](790f22eb-b74c-4966-9445-40a5b8467a07.md) · *ft*
+- [Gove sets out new £3bn tax to fund UK cladding repairs](eadc6036-7f6a-483b-9b4a-fa6ccd8ba076.md) · *ft*
+- [GlaxoSmithKline to buy Sierra Oncology for £1.5bn to boost cancer drug pipeline](d26ea24f-1ea9-4b09-842d-4708090bfe42.md) · *ft*
+- [EU ban on Russian energy would spark ‘sharp recession’ in Germany](2f5d17aa-fc3d-4184-ba83-3fea862a3875.md) · *ft*
+- [Introducing Tech Tonic: The US/China Tech Race](946be654-c3e8-4f14-abe6-16acbac11add.md) · *ft*
+- [P&O suffers setback after second Dover-Calais ferry barred from sailing](ce24ee3a-dc73-454b-a6e9-a689b2215bbb.md) · *ft*
+- [Slow-cooked sardines in spicy tomato sauce — a Honey & Co recipe](1c8bd3fb-1ca9-4227-85e1-3add360e3094.md) · *ft*
+- [Delta Air Lines chief says ticket sales are surging despite inflation concerns](2782ba89-c02b-4bf8-819e-7669ecce2548.md) · *ft*
+- [“We f****** blitzed it boys”](432e279f-04e4-44c0-9e72-3d614f1e667d.md) · *alphaville* (markets)
+- [Sea of Tranquility by Emily St John Mandel — a sci-fi epic from the Station Eleven author](a0e7f477-1e8f-4057-9e04-b1ab6c6de480.md) · *ft*
+- [The mission to redefine UK corporate purpose](8e4971b1-21fe-4ec8-b978-f3b3d3300e68.md) · *markets*
+- [Football clubs are influencers and need to cut their crypto ties](032e11c0-d6e9-4c9f-9022-0bbf7a0d9790.md) · *markets*
+- [The Lex Newsletter: Epic’s Unreal Engine powers Sony’s realistic hopes](ed71dd7e-33c8-4d9e-adaf-87dd28b65b9a.md) · *lex* (technology)
+- [JPMorgan profits hit by Ukraine crisis and mounting US recession fears](2eb49e29-dbf8-4d5f-be40-94915ae5e6d0.md) · *ft*
+- [Art collector Dimitris Daskalopoulos on giving hundreds of works to world museums](3eb12bd1-7909-4046-915b-2d57bac857cf.md) · *ft*
+- [BlackRock’s Fink predicts renewable ‘investment boom’ as Ukraine war accelerates energy transition](b4a4facf-3bf9-4b28-8264-d5231d4ea9db.md) · *markets*
+- [Tories must learn from Donald Trump and call time on Boris Johnson’s lawbreaking](fc81ec3c-c327-46d9-af86-0fe890855204.md) · *ft*
+- [UK fund fails to match EU development money, say Scotland and Wales](d7f8c09a-23f4-4a3e-8fbc-31c0c251257b.md) · *ft*
+- [New Zealand court rules man accused of murder can be extradited to China](587daae0-58c4-4d0c-a705-15d4e47c6462.md) · *ft*
+- [The supply chain crunch requires co-ordinated solutions](f845e35e-3783-4539-bf2f-05c2ea06a1fe.md) · *ft*
+- [Tesco: a cautionary inflationary tale](8c53e24a-fd48-4aa1-b7e9-aca6da120474.md) · *lex*
+- [Breathing rooms: pollution and the property market](1d8a1294-6cf1-4f34-9fe2-dd97acb737f9.md) · *ft*
+- [US sends Ukraine more weapons and intelligence to repel Russian offensive](9f31d808-a209-46f1-a7d2-1bc443aa698d.md) · *technology*
+- [British travellers warned to prepare for extensive Easter delays](82580dab-14cc-4aa5-abf8-5f76a57f4f77.md) · *ft*
+- [Ukraine’s economic pain is real](e9e17514-e470-401a-b16e-a48e82e9a728.md) · *alphaville*
+- [Larry Tanenbaum joins Stephen Pagliuca group vying for Chelsea](0a93eaa9-375a-4c28-a010-ec808a0686e9.md) · *ft*
+- [Hundreds killed in South African floods](b366212d-91e4-48c2-8581-dbee5461da82.md) · *ft*
+- [Darktrace/cyber war: state-backed hackers pose growing risks](5f8a236a-54d4-419a-b96c-2ea0e4bfde86.md) · *lex* (technology)
+- [Mad about Memphis? Here’s the menswear to match](29a3c5d0-f19a-4142-8747-ed19b21fc819.md) · *ft*
+- [Macron declines to follow Biden’s Ukraine ‘genocide’ claim](17d5e74e-9831-4026-9616-aaf917f10e10.md) · *ft*
+- [The Northman — Robert Eggers’ Norse saga is a dazzling, bloody head-trip](67e3ab2c-e670-4248-9772-daa09e335ee0.md) · *ft*
+- [The love of books — how bound pages have endured and enthralled](a1768ded-e039-4c3b-8590-1d5d811ed1c2.md) · *ft*
+- [Operation Mincemeat — Colin Firth stars in a drama of wartime intrigue and deception](0c108260-804e-4ed2-a261-d2bcb94d747e.md) · *ft*
+- [Working It: Can you speak your mind in the office?](a1e36c5e-3df2-4ee4-92ad-3a10236bb739.md) · *ft*
+- [Gas group Excelerate floats as Ukraine war reshapes supply map](fd34df34-cb2c-49fe-8a6a-5861b40d1c61.md) · *markets* (equities)
+- [The price of lighting our homes has always been steep](62e3bef9-df16-4a2a-a78e-4f66e78d7e06.md) · *ft*
+- [US Democrats are facing a world of electoral pain](5cde5bf3-6a94-49dc-af89-8f059c087109.md) · *ft*
+- [Holding Donald Trump to account for Capitol attack](4e46e5a1-7b21-4166-b617-12ba28b30c74.md) · *ft-view*
+- [Inflation surges heap pressure on global policymakers](376fad05-20a4-4e5c-8b51-fc4227f9f1bb.md) · *ft*
+- [Support Ukraine by helping the poorest at home](251e1ec2-3f52-4650-9c13-d376b3d222af.md) · *ft-view*
+- [JPMorgan: main street strength could not salvage first-quarter earnings](55903290-5933-4569-99e1-43a4c3be6122.md) · *lex*
+- [Geography class: Trouble in Costa Rica’s eco-paradise as homebuyers heat up market](6be76a56-804c-4cc4-a44d-7e91c3a1ef0c.md) · *ft*
+- [Shareholders in carmaker Stellantis reject Tavares pay plan](0fd33ef5-9c42-4208-bd4f-a051a432fa43.md) · *ft*
+- [Barclays in BoE crosshairs over ‘gaming the rules’ with pension deals](2f372921-7df1-4735-841e-6167a91a54a6.md) · *markets*
+- [Subway attack suspect arrested in New York City](4fadaea9-f240-4ad4-b646-192316ab90ed.md) · *ft*
+- [Texts reveal UK traders exulting over negative oil price in 2020](304b03cc-f5fa-4c36-b60b-5641cb199ef9.md) · *markets*
+- [Imran Khan launches campaign against his removal as Pakistan prime minister](8d9169ee-0fe2-4772-804e-d30683275f87.md) · *ft*
+- [Texas relents on some Mexico truck checks amid border protests](d34d45a7-9adb-4e30-94da-88a3fa53f8b5.md) · *ft*
+- [Letter: Polish plea for other states to assist the refugee effort](3220679f-6e9d-41fc-9957-9c2eb3a066a0.md) · *ft*
+- [Letter: Russia assets freeze shows need for a global enforcer](2a1b0f24-a8d6-4bb6-952a-04cff04fa5f2.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](0124a366-5734-4d0e-8adf-cd9a96761815.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](0d9e779a-08ab-4f9f-8655-229eb1b5628d.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](0fc5bb68-4507-4d81-aa44-8c5d7f5b0d86.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](15d04cd8-9b7b-42c7-ac9d-c452e96cf59c.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](1c7cd260-ff44-42f1-bddb-1e2c31b591e5.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](290b5a33-2be5-4801-acf8-ea3d2ac0452e.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](2c5b261e-f7ea-4db5-97ff-58ec40d71e26.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](3b310428-6fc2-43f3-bc95-43ac6cfe1703.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](42b85a43-2b80-433a-b3b0-6d17bd76bcb6.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](51593570-0669-4e75-b0b9-08be20074cfd.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](59fee2d6-8111-449d-8c13-51f69f77393f.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](67de42fb-6de5-47a5-a521-7900aa417fba.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](7c7c8093-bfda-44dd-8e79-6ed61ea415b6.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](82810793-836d-415d-aa1f-915756b7da9b.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](849f7a63-a0af-49a4-acc1-8077384c21de.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](8ab358e6-515f-41ea-b806-023b04b265ce.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](8de59b5c-e9fa-4bf2-8ba9-31f907956367.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](95670496-1f3f-4701-8bfb-5832198bce54.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](965a91e1-90d8-4c0e-92a4-d1d3620244ed.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](9c4906b2-8505-4062-82d9-cb647590b8f0.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](9c65e640-9517-4f01-af92-b3dc63e1bd95.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](a31bbe24-d1fd-4e59-9948-31d45031d03f.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](bedb88c8-5a6e-4e01-a3cb-188ae49bd775.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](c8f04044-98c8-4077-bc55-8262a44e732d.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](d24745f4-c31d-43aa-ac17-40f578b9815b.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](da6f0d2b-f324-4749-9d74-16a70b1948a0.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](e03ecd00-d1ae-458b-89bb-5ed5d6bafbd7.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](e0db1d6d-c03f-4bdd-ae08-d68e36080e6a.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](e3591f24-8127-461c-b064-355c8941b4de.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](e7a913f4-186d-4c6b-9c1d-abf702ea57af.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](ed6a04dd-ce76-4772-8900-ad3e60ca0b10.md) · *ft*

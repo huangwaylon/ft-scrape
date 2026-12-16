@@ -1,6 +1,6 @@
 # 2022-03-03
 
-159 articles · [March 2022](../README.md)
+174 articles · [March 2022](../README.md)
 
 - [Letter: Banks will be slow to use any Swift alternatives](53a68d0b-ba7a-46b5-b8ab-6be4203fe6ab.md) · *ft*
 - [FT Crossword: Number 17,033](e7c8c97c-9fa6-49b3-89b8-65c24cb168f5.md) · *ft*
@@ -28,6 +28,7 @@
 - [Home Office-backed campaign against encryption targets Facebook investors](ffb79368-daac-4bc3-80dd-dd24063579a7.md) · *technology*
 - [Further reading](6db361cb-c95c-4cc6-aa0f-46d8a1984eac.md) · *alphaville* (markets)
 - [Russian billionaires say farewell to Londongrad](31d1ea08-3634-40c3-9c20-413c2efc9f6c.md) · *ft*
+- [Claudia Goldin: ‘Greedy work has been made less greedy’](92be2a2d-aee3-48c5-922b-84eea37072f8.md) · *ft*
 - [Two concerts showcase dazzling orchestral playing by the LPO and Chineke!](d78f3718-adb4-4bd3-8c19-b6ed03260c08.md) · *ft*
 - [Will the west place an embargo on Russian oil and gas supplies?](cecebc90-5f99-4b4a-9770-5487bbd1c63a.md) · *markets*
 - [CNN makes a $350mn bet on streaming ahead of Discovery takeover](523fdd02-05c0-45f5-97be-7026842ba76f.md) · *technology*
@@ -56,6 +57,7 @@
 - [Entain hails punters’ return to betting shops as profits rise](741d9732-3d72-4504-8eb5-7b16971abd19.md) · *ft*
 - [Ukraine war increases urgency for renewable energy, says Schroders chief](8e98393b-13d1-4ab7-a584-cec5a6c8fbff.md) · *markets*
 - [Matthew Williamson’s joyful John Lewis collaboration](cb1812b5-5a7d-48f6-af29-e049e1c9dae8.md) · *ft*
+- [UK to shut out Russian aviation companies from insurance sector](8f7db910-4545-4304-9c07-c386d599c164.md) · *ft*
 - [Why the EU should end Russian gas imports now](a35b041a-448b-42bf-b38d-431729b60e43.md) · *markets*
 - [Commodity prices soar to highest level since 2008 over Russia supply fears](5753f4dd-1e8e-4159-a4e4-d232e4ad50ed.md) · *markets*
 - [Hawksmoor, Canary Wharf: ‘terrific delivery’ — restaurant review](bc3a5046-937a-4392-8906-7c895e7a6025.md) · *ft*
@@ -69,6 +71,7 @@
 - [Chess: Russia stripped of 150-nation Olympiad while Carlsen overcomes Covid](fbc82181-0792-45b1-9cb8-1cfe70d26a6d.md) · *ft*
 - [Telecom Italia shares plunge as chief lays out plan to split company in two](085ca032-7393-4a7c-bbeb-8e3fc50a9161.md) · *ft*
 - [Financial Conduct Authority investigated 300 UK crypto firms last year](f66ef57e-e52f-485b-bc37-e9f577057c72.md) · *markets*
+- [Japanese airlines cancel flights to Europe as disruption grows](8d4ca9a9-7bcd-4d1b-87d7-0c88c7ea7464.md) · *ft*
 - [Black bookshops turn to crowdfunding to stay afloat](c23663b1-1877-48a2-ad09-d8862271854e.md) · *technology*
 - [China/Ukraine: siding with Russia puts food security at risk](44b15956-007a-41e3-9ffa-710ee05ffda8.md) · *markets* (lex)
 - [Ukrainian cities on brink of medical crisis, warns health minister](ede45d5d-3067-4c70-8443-f61b443759fe.md) · *ft*
@@ -80,6 +83,7 @@
 - [Generali plans to cut ties with Russia](29230751-02a9-4afa-8c53-d672fc34e000.md) · *ft*
 - [Ukraine plans to issue NFT collection to fund armed forces](b4e13435-a818-4d80-94a4-4149a702a094.md) · *markets* (technology)
 - [IEA calls on EU not to renew Gazprom contracts](cec30b30-4bd7-404e-9d66-e89b278b1a34.md) · *markets*
+- [Uefa says ‘impossible’ to say how Russia boycott will end](a0525c15-a370-4b20-8f65-e10d667a9cdf.md) · *ft*
 - [Postwar Modern at the Barbican — rebirth of a nation](a0a1fb7d-d4fa-413c-908d-e5381a4b2d23.md) · *ft*
 - [Marine Le Pen’s niece backs far-right rival in French election](552468d5-f942-4e17-a0b2-524b1115adb6.md) · *ft*
 - [Moon Witch, Spider King — Marlon James continues his Dark Star saga](fee0dab1-5c2d-4181-9351-aa797f7a45bf.md) · *ft*
@@ -115,8 +119,10 @@
 - [Liz Truss seeks emergency legislation to speed up UK sanctions on Russian oligarchs](a5f3ff50-a506-42a9-b648-a8724425473a.md) · *markets*
 - [Boris Johnson criticised over knighthood to Gavin Williamson](85bfdacb-6450-4d9a-9e54-8532da5d9e66.md) · *ft*
 - [Boris Johnson under pressure to sack Tory fundraiser over Russia links](2ccd61c2-0c4d-48ec-bcda-03ad0bb6f85c.md) · *ft*
+- [UK seeks investors for nuclear plant as it eases out China’s CGN](95524dfc-6503-48c7-85ad-a116bdf2c9ed.md) · *ft*
 - [Scottish Labour leader Sarwar sets out to make party a serious challenger](a48d528a-a509-49aa-b3df-8349c999fbb7.md) · *ft*
 - [Argentina secures $45bn debt deal with IMF](cba161e7-8778-42d9-8cea-148fa303d1d1.md) · *ft*
+- [UK watchdog approves Cellnex purchase of 6,000 British mobile towers](9f9645d3-ea5e-4ae7-b28d-8e34a73e61c5.md) · *ft*
 - [UK steps back from suspending Northern Ireland trade deal](b5603f65-ab7a-4893-b9ce-56b92d073915.md) · *ft*
 - [FirstFT: Russia seizes Europe’s biggest nuclear power plant](5ebb4cc9-4f28-4aab-9c76-8b9994f9895c.md) · *gillian-tett*
 - [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](070e2667-742d-48e9-9f24-83f0e7d2b10a.md) · *ft*
@@ -135,19 +141,28 @@
 - [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](4770a7a9-80a4-499b-96fb-df7f045e63d2.md) · *ft*
 - [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](4ddf035e-3111-49fa-af21-331d29ffff1b.md) · *ft*
 - [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](5ad0bed2-0022-4b56-83c7-23934946b1ab.md) · *ft*
+- [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](5ae4535c-3bc8-4dea-acf7-6755d6c03dda.md) · *ft*
 - [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](64c06990-e9e3-4a92-95bf-8e3d38019873.md) · *ft*
 - [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](65ef60cc-61ae-4015-b9c5-bcba9d99feae.md) · *ft*
 - [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](6d4e7524-8f88-4a7a-910e-be0b1cdf92bf.md) · *ft*
 - [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](740e4cbe-8ca8-4acf-8fe6-3135b0f3fb41.md) · *ft*
 - [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](7acd271c-ef8b-4db5-ba8b-d66b1ca2efc7.md) · *ft*
+- [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](7d72c103-b878-4fd6-b3f7-02ec88f624c3.md) · *ft*
+- [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](7ee50054-ef5f-4455-aad1-117f757fe10d.md) · *ft*
 - [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](7f7cb995-e15c-4945-a14f-1890b892f2e5.md) · *ft*
+- [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](8229952a-9621-4d67-973a-a55a1079e841.md) · *ft*
 - [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](83db05fa-bc44-46dd-ba6f-b4f746b1d9f5.md) · *ft*
 - [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](865401bc-4784-425a-bd3e-98f8617ca442.md) · *ft*
 - [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](869d5f72-08ce-481e-8239-14feb21adc61.md) · *ft*
 - [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](90f04cfd-f5ba-42cf-b740-51cee5d21b71.md) · *ft*
 - [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](92e8aadf-5229-4577-9872-137445414533.md) · *ft*
 - [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](972f2ccc-1733-49e4-a94d-d0f6ac1d7ad7.md) · *ft*
+- [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](a7e820bc-2f28-4fab-8782-61381e844512.md) · *ft*
+- [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](afd6afec-14dc-44b6-8c63-c384ca70db85.md) · *ft*
+- [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](b85a6ecd-52a9-45b3-a88f-4e291d4432e7.md) · *ft*
+- [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](c044e46f-e933-434e-a6e1-34955f17fc3c.md) · *ft*
 - [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](c42b29a9-a20d-4d14-a1d0-5353ab46f581.md) · *ft*
+- [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](ca1e4021-6cb9-4906-98a5-cdd3ac2851f7.md) · *ft*
 - [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](cb1f4ea8-2e03-4f81-b4d8-50835663ec39.md) · *ft*
 - [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](cc588c6e-bbb0-4b0a-b077-b1bae86b9af1.md) · *ft*
 - [Ukraine war news from March 4: Fire at nuclear plant extinguished after Russian assault, Nato rejects idea of no-fly zone](cc5ba412-0fcd-4f74-9631-2e4d6c57d1e7.md) · *ft*

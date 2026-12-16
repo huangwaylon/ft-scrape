@@ -1,6 +1,6 @@
 # 2022-03-25
 
-118 articles · [March 2022](../README.md)
+130 articles · [March 2022](../README.md)
 
 - [Letter: Volume of mispriced debt recalls the crash of 2007](d1707e87-383b-4974-894c-4299f48bb7bd.md) · *ft*
 - [FT Crossword: Number 17,052](cc27e68d-b85e-46a4-937e-b40a798b53c3.md) · *ft*
@@ -8,11 +8,13 @@
 - [Letter: Britain’s post-retirement workers deserve a break](e4c992b1-0219-465b-ae5e-d12b6d28e6bd.md) · *ft*
 - [China factories set up ‘bubbles’ to ride out Covid lockdowns](e5966ff4-a084-4d21-9d1f-8221d191e9d8.md) · *technology*
 - [Rallying Chinese markets will not be a quick fix for Beijing](d6f412c8-1c5c-441c-99a6-67af903febb2.md) · *markets* (equities)
+- [Letter: Refugee response is UK exceptionalism at its worst](7197a22f-1366-406c-851e-f9174d4a8fb8.md) · *ft*
 - [Letter: For easy familiarity, no one beats the Australians](47a43968-4de0-4d5e-9b2e-9d7e57ef9655.md) · *ft*
 - [Rishi Sunak accused of letting down poorest households](b905bfcb-5ffa-4ed4-9433-42da25a37637.md) · *ft*
 - [Letter: Why is it high-tax countries appear happier?](0f46150e-be57-44cd-84d2-6f00f1f464c4.md) · *ft*
 - [China threat to Taiwan highlighted by Ukraine war, warns US admiral](28b96d50-de47-4fa3-add1-df7ba4331f1f.md) · *ft*
 - [Letter: Danger of inflation grows the longer the Fed tiptoes](2c6a4452-fbe0-48ed-98c5-977c2d653940.md) · *ft*
+- [Letter: Its Latin etymology is the key to Parton’s ‘humility’](fcb74aeb-e169-4584-84f8-d795a11303f8.md) · *ft*
 - [Why the government’s bid to boost business investment could fail](f0d7a102-c3c2-4422-8f82-c8360bfad70a.md) · *ft*
 - [Spring style for the man about town](fb42e7d7-58a4-43a2-b30d-d9ffe354c366.md) · *ft*
 - [Bargain hunting for bonds in Russia and Ukraine](db3b12ea-97de-4295-a8b4-68ea290c8fb7.md) · *ft*
@@ -33,6 +35,7 @@
 - [Goldman and Kirkland & Ellis halt new business with oligarch-linked firm](8a63e341-4747-4019-92bc-9286b7516668.md) · *ft*
 - [Bridgerton is back, with even more rich and romantic costumes](f1b268b2-0ad1-454c-a8ad-0b2186ae373d.md) · *ft*
 - [Spring Statement: what’s in it for investors and householders?](ffe5cb69-70a9-4a04-8ae6-9506e9bc0a14.md) · *ft*
+- [Bargain hunting for bonds in Russia and Ukraine](f968ac88-10f4-45ae-91cd-9c34d5fbdf2f.md) · *gillian-tett*
 - [Muni bonds are suddenly not boring](474cc5fc-439d-45e6-99ac-2d40b57e219c.md) · *unhedged* (markets)
 - [North Korea claims successful launch of ‘monster missile’](b2602d01-86d3-47c6-b891-0358645da3d3.md) · *ft*
 - [Putin approved Abramovich’s role in Russia-Ukraine talks](260fb656-4010-4ffe-96be-a273ec87792b.md) · *ft*
@@ -40,6 +43,8 @@
 - [UK retail sales drop as shoppers hit by inflationary fears](16fb1921-022a-4960-a089-cdb9e1fb12d2.md) · *ft*
 - [Further reading](5a0017a8-2703-4581-91a9-f1d1ac0bfc68.md) · *alphaville*
 - [US government debt sell-off worsens as banks predict swift Fed rate rises](51941a25-fb53-472b-84ef-42595f465b8e.md) · *markets* (equities)
+- [Could a carbon-loving super-crop be the solution to sustainable living?](f15b5153-6ad6-4c1f-bc5c-fad84b01c971.md) · *ft*
+- [Cubitts’ Tom Broughton: ‘My obsession with Isokon furniture is dangerous’](f5f145a5-0bfd-4e4f-b8d7-8c7cc9b853a9.md) · *ft*
 - [After life: the things she left behind](5234d154-8d5e-43bc-a412-70ac815d15af.md) · *ft*
 - [Gold producer Petropavlovsk blocked from loan payment as UK sanctions bite](6612673b-3c08-4e03-9fdd-7cd07d5e0772.md) · *markets*
 - [Destroyer: Labyrinthitis — dark and danceable but not an album to get lost in](07b1264d-8a34-455a-a8be-a0bd46a2919c.md) · *ft*
@@ -57,8 +62,10 @@
 - [The Harewood Biennial showcases craft as a force for social change](e4e36ddf-a351-4cb6-af17-d31f65da5b92.md) · *ft*
 - [The Family Chao — a Dostoevsky-style take on immigrant life in America](6b008e78-d4cc-435c-af89-1d2be5b2ae6d.md) · *ft*
 - [It may be impossible to settle with Putin](4b8b4864-a4aa-4924-9ba8-043028d9e0d7.md) · *martin-wolf*
+- [India’s energy boom: Cause for hope or fear?](af8322bb-9a72-49af-8106-0de3ea6daec0.md) · *markets*
 - [The Toshiba disaster movie may have finally found its hero](82561c92-7909-4b04-9881-f5922a090123.md) · *technology*
 - [How fostering street kittens helped me adapt to a new life in São Paulo](5491ec3c-8ae6-4fd2-868c-290dda4261da.md) · *ft*
+- [Big Tech attacks tough EU measures aimed at tackling its market power](0bc9378b-3e27-45e2-92d8-7c462427f876.md) · *technology*
 - [Retiring at 25? It almost makes sense](02906fb5-3c12-4b04-bef2-e4a9ef8151f7.md) · *ft*
 - [The Lex Newsletter: can you pass the US immigration service’s financial pop quiz?](beb7ee47-08cc-4c8d-9ed8-a5914feaa04c.md) · *lex*
 - [Thank FAWUK it’s Friday](6f9c56ed-4eba-4bf7-af4d-ff69d33d45c1.md) · *alphaville* (markets)
@@ -70,14 +77,18 @@
 - [What on Earth is Djeco Group?](63c80363-644d-4981-a144-c618144845e6.md) · *alphaville*
 - [Biden steers away from big change to US nuclear weapons policy](4c72b45d-37ac-431f-838c-cf8704cad6c3.md) · *ft*
 - [A tough test on Russia for the man who turned round Nestlé](f4394e53-0560-4f9f-b604-16d0a4484eaa.md) · *ft*
+- [Sense and sensitivity: why books need to unsettle us](98717cb3-1fe8-4972-a561-a21d042eefa3.md) · *ft*
 - [Chinese foreign minister makes first visit to India since deadly border clashes](16172508-1f72-42f7-b7fa-7d8b3e896787.md) · *ft*
 - [UK Covid infections jump by a million in a week](03beeabd-427e-4c22-a79f-74e57a129c6c.md) · *ft*
 - [SoftBank finalising loans of up to $10bn from banks before Arm IPO](4f6f0f6c-5154-4dee-87db-9d72a5a06854.md) · *markets* (technology)
 - [Ferretti: yachtmaker is setting sail against political headwinds](a0a9efb2-2969-4ea9-a01a-4469ca6ad1d2.md) · *lex*
 - [Coming soon, season 3, The US/China Tech Race](685ebe68-9991-4b90-8787-0e002431fe65.md) · *technology*
 - [The home in 50 objects from around the world #22: Welsh lovespoons](5baddac0-48c6-4cbf-8b6e-6802f689d654.md) · *ft*
+- [UK consumer: dropping not shopping as sentiment wanes amid higher living costs](47cb89d4-388d-457a-88db-12cb45ed539f.md) · *lex*
 - [P&O abuses expose UK’s embrace of cowboy capitalism](43909eef-8431-4f88-9794-7fbec78294d7.md) · *ft*
 - [Where Britons wanted reassurance, Sunak has delivered cynicism](d59b46f4-1dcb-4a06-b160-fcd9ae4dd86d.md) · *ft*
+- [LME to almost double size of default fund as metals prices swing](0d3b816c-c269-4cc5-8069-12cd946427eb.md) · *markets*
+- [Head of UK civil service under investigation by police over ‘partygate’ scandal](783da7d8-8141-4e69-84bf-1d1f8e605800.md) · *ft*
 - [Private healthcare group NMC exits administration after two years](02d492ea-5b96-4f17-9276-61bf1049a72c.md) · *ft*
 - [Natixis completes deal to cut ties with H2O Asset Management](4d6e4b77-6ca5-4a58-8a35-9ef088eff7d9.md) · *markets*
 - [Bond market buckles to the inevitability of rate rises](a62dbe06-2399-44ee-8e57-8204856d66c6.md) · *markets*
@@ -120,3 +131,4 @@
 - [South Korea’s webtoon companies target global takeover](e07dc473-cfcb-47be-b757-c4f4b63871f2.md) · *technology*
 - [Evergrande crisis locks Chinese developers out of global debt market](475a62b7-0698-4db5-a83b-73ffa59cb3ab.md) · *markets*
 - [Gazprom’s UK travails threaten businesses in Britain and beyond](38422e9e-9b14-4660-bb9b-e81541d8520a.md) · *markets*
+- [Covid-19 patients infected with flu twice as likely to die, study shows](6a326d31-e44c-46df-ba34-a03c573ab1c4.md) · *ft*

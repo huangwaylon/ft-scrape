@@ -1,6 +1,6 @@
 # 2022-03-15
 
-121 articles · [March 2022](../README.md)
+140 articles · [March 2022](../README.md)
 
 - [Climate group prepares legal action against Shell directors](d7feaa8a-7555-47ae-828b-274527c6f89c.md) · *ft*
 - [Investors in Taiwan seek to hedge against risk of conflict with China](f5c45861-599d-412f-85e7-13f86963f5bb.md) · *markets* (equities)
@@ -12,11 +12,14 @@
 - [Letter: Let the crypto platform providers set best practice](331093e4-c073-493c-b19f-72b681fdb386.md) · *ft*
 - [Letter: Leaders require co-ordinated response to beat stagflation](ef7f85f4-72d8-44a3-9d78-43aa9c7d7511.md) · *ft*
 - [Letter: Formula One is in danger of inhibiting innovation](963fb1c9-9e30-4c63-ac01-0146005ae43b.md) · *ft*
+- [Letter: British army reforms must be stopped in their tracks](e2e61237-5d37-47f1-86d4-e58292124f4f.md) · *ft*
 - [The mystery of Sutton Place](0f4685ef-3e8a-420f-928d-a3a479f94813.md) · *ft*
 - [Stay or sell? Russia’s war shows the difficulties of nuance in responsible investing](01f02bbd-d2b9-4f03-84b7-c44fd0856a6a.md) · *markets*
+- [US visitors wary of Ukraine threaten European travel recovery](8e872df9-20ca-4c83-84ee-51916f85bf99.md) · *ft*
 - [Tim Leissner’s testimony in 1MDB trial shines light on vast fraud](829f619d-7a9c-4c4b-9e1d-82ee8706e085.md) · *ft*
 - [The FT guide to men’s grooming](e6eb2188-4574-4b99-9afd-e59071b0f05a.md) · *ft*
 - [Biden turns to autocrats for oil](2d980c20-f460-415b-a2f1-cc20bc3b56ce.md) · *ft*
+- [Market fallout from Ukraine war combines the risks of past crises](db9e3706-84dd-47bc-a943-90d7dfef6abe.md) · *markets*
 - [Serbia under pressure to choose EU as Ukraine war raises stakes for Vucic](45d30dc9-c2c9-48dd-9ce5-5350e7ffc49a.md) · *ft*
 - [Disillusioned Lebanese lose faith with politicians ahead of poll](ebe32abf-522d-40b5-ba8b-e94e25d9bf0e.md) · *ft*
 - [Netflix: homegrown hits are better response to US-centrism than taxes](fdb1ab44-d993-40ec-b722-227b9a8d968d.md) · *lex* (technology)
@@ -34,10 +37,12 @@
 - [Live free or pump gas](d7f6f028-05a5-460b-8af0-a20e6e472e66.md) · *alphaville* (markets)
 - [NCA calls for regulation of crypto mixers used in ‘churning criminal cash’](c6df2b68-a244-4560-9911-88cc1fa61576.md) · *markets* (technology)
 - [Dance Reflections — important works excitingly revived](7d42272e-7864-42d4-b0ce-244780f1847b.md) · *ft*
+- [Further reading](f909128b-efae-4a7f-901b-39b57ae09e57.md) · *alphaville* (markets)
 - [Banks on alert for Russian reprisal cyber attacks on Swift](a2bdba3b-f1dd-4c9f-a0de-9ffff6e744e4.md) · *technology*
 - [Europe has done the right thing by allowing Ukrainian refugees to work](4f0322a4-da99-41d1-9abd-491009155ecd.md) · *ft*
 - [Are oil stocks still cheap?](1861fcaa-c00f-48b5-8012-f0d2f32b6a08.md) · *unhedged* (markets)
 - [Money Clinic podcast: Budget to beat the rising cost of living](7d72a5dd-b124-4438-9ff8-f6c90eac6e19.md) · *ft*
+- [Nun’s landmark coal mine victory quashed by Australian court](bd201bfe-6501-48ae-b6c3-8a6a1088e24f.md) · *ft*
 - [Warsaw mayor appeals for help with Ukrainian refugees](4945548c-d344-4294-a57b-c15ff651b6f0.md) · *ft*
 - [Indonesian superapp GoTo looks to raise $1.3bn in IPO](02993daa-f3b8-4b1a-9b18-e2cc7a29091c.md) · *markets* (technology)
 - [UK unfilled vacancies hit record as workers leave labour market](60a79b3e-5d94-400c-84c5-a8b812619e2f.md) · *ft*
@@ -50,9 +55,11 @@
 - [China shares fall sharply on concerns over Covid outbreak and Ukraine war](528f580a-6770-4940-b8f8-670cf409580a.md) · *markets* (equities)
 - [Roman Abramovich and other oligarchs hit with new EU and UK sanctions](86285e33-da81-4846-bee1-f7eefa44741a.md) · *ft*
 - [Our analysis of BP’s energy outlook](c2ea3970-477c-4d96-a252-214346fa9ab8.md) · *markets*
+- [Posted without comment](ef488b74-db73-478c-99b9-717c4f2db9b4.md) · *alphaville*
 - [Drive to Survive — Netflix’s F1 thrill ride returns but is it good for the sport?](ae690b01-7ee3-4043-bf41-8f0f696a7e3e.md) · *ft*
 - [The gaming industry unites to support Ukraine and boycott Russia](a72482a0-24d9-490b-9af3-5e8c235e05ad.md) · *technology*
 - [Informa shrugs off fresh China lockdowns as it returns to profit](78ff9a38-cd4e-4cb0-b7ba-9fdc85525b04.md) · *ft*
+- [Peabody Energy: soaring commodity prices make headaches of hedges for producers](f954479a-35bf-40f3-87fa-39ef0549692f.md) · *markets* (lex)
 - [Intel pours €30bn into chip manufacturing in Europe](3f7e4a87-f0c4-469a-b0cf-7bb3570e31f4.md) · *technology*
 - [Want to impoverish oligarchs? GLWT](5e0cda67-1a35-442c-9797-f2922338dbbb.md) · *alphaville*
 - [China stocks: sanctions and lockdowns spell disaster for shares](63d686c3-1f89-4a57-aa22-4b6ad34cdf19.md) · *markets* (equities, lex)
@@ -65,9 +72,12 @@
 - [Germany’s biggest power supplier warns against axing Russian imports](3d63d1de-2af8-41ba-b579-54b9e2643eb3.md) · *markets*
 - [Woodford investors face further repayment delay](2031307f-aa03-4812-872a-c6e880fd4cdd.md) · *markets*
 - [Solvay: chemicals company break-up should lift valuation](a20b745d-568d-40c8-adc1-4d46112a171c.md) · *lex*
+- [US unprepared for rise in Covid cases, warns White House](ff891731-0f82-4717-9bcf-29d36e87689c.md) · *ft*
 - [Rodelinda, Metropolitan Opera — opulent Handel dazzles](44273f8f-b12e-4250-b34b-06f063163585.md) · *ft*
+- [Russia says US has guaranteed sanctions will not affect its trade with Iran](e717253e-8439-4117-b657-ae8f91d66e25.md) · *ft*
 - [Boris Johnson to push for Saudi green energy funding in Riyadh visit](b60387ea-d3f4-4819-aa53-77e86e4d5094.md) · *ft*
 - [Waterloo Sunrise — how London was reborn](986dd297-dea7-43f6-8538-d6c27c02d7f5.md) · *ft*
+- [Conservatives hope May’s local elections will bolster their ‘red wall’](952541aa-0c92-4c63-9229-f46ddddd863c.md) · *ft*
 - [MPs reveal scale of fraud in UK Covid bounce back loan scheme](37dad961-6582-45bf-8bc6-4dd5f934cba8.md) · *ft*
 - [Russia’s war will remake the world](21ee7ac4-43ce-4d0b-b9b3-73f51e175830.md) · *martin-wolf*
 - [The courage of Ukraine’s unlikely wartime leader](3e637a26-b608-4f45-9501-bd64753480c9.md) · *ft-view*
@@ -78,6 +88,7 @@
 - [China risks ‘losing the west’ over Ukraine](076e6c1e-8b13-445c-ad23-7eb2533ea203.md) · *ft-view*
 - [Elliott and Brookfield near $15bn deal to buy TV ratings group Nielsen](c303260b-f9bb-4a87-bd2e-27e039f3fd0e.md) · *markets*
 - [Holland & Barrett’s owner escapes sanctions despite Russian links](26fa3aa9-d0b3-496a-a1cb-7b8c879b6ba0.md) · *ft*
+- [UK scheme to house Ukraine refugees draws 120,000 offers in 24 hours](c2a2a7e6-9d46-4178-ae25-3fa978250161.md) · *ft*
 - [Calls for reform of England’s libel laws to prevent abuse by wealthy litigants](ae8512d3-663e-4039-ba3e-6de4f8ca5120.md) · *ft*
 - [Expert review backs keeping rules on ringfencing UK retail banks](18bcf91c-62ea-4aea-9464-004697adeece.md) · *markets*
 - [Delta Air Lines to raise ticket prices in response to higher fuel costs](8854e46b-2e79-433e-b514-566e906e1c8b.md) · *ft*
@@ -85,8 +96,11 @@
 - [FirstFT: Hopes for peace in Ukraine rise](386afa62-40d3-4fa1-a6ed-48e391ca5057.md) · *martin-wolf*
 - [Trafigura and Blackstone discussed investment of up to $3bn](bab6f685-4683-483f-b62f-c0a42143ffc8.md) · *markets*
 - [How influential are influencers at work?](d86590ca-039a-44c1-8e32-06c36b9009b6.md) · *ft*
+- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](0040c495-8142-4a16-8c17-ed51db45f412.md) · *ft*
+- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](00955e9d-751f-4e76-8219-2f8088de2087.md) · *ft*
 - [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](0d1f8cbc-aadb-49c1-b59d-148a19b24357.md) · *ft*
 - [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](1010b61f-e934-45af-ad1c-e9171e460bc8.md) · *ft*
+- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](141524e7-c044-42b0-9f69-9d3a7bc48f90.md) · *ft*
 - [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](2aa55b3e-20b8-4e66-8cb1-5c42c4c73fe1.md) · *ft*
 - [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](2aba26a2-d4ba-4370-aed1-f01b9c4e23e7.md) · *ft*
 - [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](2efbf299-eaff-4eb9-bdf4-621621c04676.md) · *ft*
@@ -113,11 +127,16 @@
 - [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](9d045769-030d-483d-b0df-7e3a93f9c181.md) · *ft*
 - [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](a09a6b62-cece-4b75-81f0-ef03da3fd5fa.md) · *ft*
 - [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](ae8b829a-f4f8-4be9-92a7-b6deb3d47d44.md) · *ft*
+- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](d3c85164-a1c9-4525-86a4-5c8f128d32fa.md) · *ft*
+- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](d5f86aa6-66d0-4b99-aa68-c8bf00b926cb.md) · *ft*
 - [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](d6e30516-27a3-44de-9745-1f51768fd02d.md) · *ft*
+- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](d9c2bb85-49b5-4494-832a-27e46e152f2a.md) · *ft*
 - [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](e2842c86-9831-480e-967c-e3799f898df4.md) · *ft*
 - [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](e87eab2e-70f1-47d1-90ef-5f6dadf41091.md) · *ft*
 - [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](e95247e0-12ce-4bbb-8259-a6fdc96f5d0e.md) · *ft*
+- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](ecdf2ad7-b00a-4a65-83cc-22da1bb7f177.md) · *ft*
 - [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](ef199bfa-0c18-4894-baef-d9c67e0c8e83.md) · *ft*
+- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](f00abea9-1c91-4086-b092-66abbb5e2062.md) · *ft*
 - [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](f1a21b87-0280-4761-9bf3-416db26452eb.md) · *ft*
 - [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](f721f9f5-04c4-4e56-a4bd-6ed41c48c2e8.md) · *ft*
 - [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](fd975e62-db21-4dd7-974e-1577c015f40c.md) · *ft*

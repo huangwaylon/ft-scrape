@@ -1,6 +1,6 @@
 # 2022-03-19
 
-38 articles · [March 2022](../README.md)
+40 articles · [March 2022](../README.md)
 
 - [FT Crossword: Polymath number 1170](52dbb81c-f803-4dbe-a600-07605dec50b8.md) · *ft*
 - [FT Crossword: Number 17,047](52265269-2f08-4493-a78a-601047a7733c.md) · *ft*
@@ -37,6 +37,8 @@
 - [Shortcuts: Cunard’s new liner, a record ski season and the tour operators helping Ukrainian refugees](8acc1811-12cd-403e-9e4c-eb0df26fe4a7.md) · *ft*
 - [Russia regroups for assault on Kyiv as it tightens grip on Mariupol](1e44a13e-fd31-4211-9090-bfd96dbe58b1.md) · *ft*
 - [How Ukraine embraced cryptocurrencies in response to war](f3778d00-4c9b-40bb-b91c-84b60dd09698.md) · *markets* (technology)
+- [US cites Abramovich’s jet in export controls breach](ffa203ac-ee1e-4e43-bfd7-8a99c70ff649.md) · *ft*
 - [Economics class: Stronger UK public finances set to increase pressure on Rishi Sunak](287621fa-7623-4b2b-8a21-e90ffb2333e3.md) · *ft*
 - [Economics class: UK unfilled vacancies hit record as workers leave labour market](1ee41392-263e-471a-a1bc-8819510632c1.md) · *ft*
 - [Can Billie Eilish reboot the celebrity fragrance market?](04081ee2-92be-4488-a26b-bb1f9f751b1e.md) · *ft*
+- [Food price rises are inevitable as sanctions bite](d266b6d1-746b-4116-ab92-95b19cec98bc.md) · *ft*

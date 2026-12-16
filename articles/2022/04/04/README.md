@@ -1,33 +1,135 @@
 # 2022-04-04
 
-29 articles · [April 2022](../README.md)
+131 articles · [April 2022](../README.md)
 
 - [Hong Kong’s reputation as a financial centre hit as UK judges quit top court](0111f44f-92e9-4759-8d9f-6261aeca09f5.md) · *ft*
+- [Letter: Between a bumbling fool and a strategic madman](38492010-664b-4e6a-b34a-bf86771fd287.md) · *ft*
 - [Letter: More double standards by Brexiters? Surely not](8f0ffbe0-29ca-4198-8e89-19de155dfd2a.md) · *ft*
+- [Why being a manager matters more than ever](dd340c7b-48e3-459c-84af-bfb704d37665.md) · *ft*
 - [Martin Gilbert’s second act: building a fund manager from the ashes of a firefighting service](af35df03-3f0e-47b7-895b-70be1b1985c6.md) · *markets*
+- [Why are a leader’s first hundred days so important?](d54caaa4-5f2d-4be9-b247-8e7befb6a17c.md) · *ft*
+- [Rolls-Royce investors call for smooth transition to new CEO](1721d199-6ce2-4e87-8ae1-3249297c5b32.md) · *ft*
+- [Enter the FT’s Bracken Bower Prize 2022](d98ba875-53f1-45e9-b645-6b8901ed129e.md) · *ft*
 - [FT launches its annual book prize](e499f547-3b9a-4362-a60c-fb97dfabb31e.md) · *ft*
+- [Letter: Produce hydrogen where it’s needed, not for export](ed8cee1a-2297-431f-9f64-d0a5aa5a7c73.md) · *ft*
+- [Letter: UK media coverage of Abramovich lacks balance](341f3013-ce29-48de-a004-dc6c6553ef82.md) · *ft*
+- [Letter: Rethink the governance of global money for the public good](b550b752-9394-4212-8b80-ef8f16e59a22.md) · *martin-wolf*
+- [US-China Tech Race: Spies & Lies (Part Two)](2bd1843b-7f07-4947-92aa-4f1037b3e952.md) · *technology*
 - [EU prepares new sanctions after reports of Russian atrocities](1813307c-9df6-456f-ae1a-0617216c8032.md) · *ft*
+- [Deglobalisation: will backlash against Russia lead to downturn in open trade?](279d0bf0-a58f-40c5-951f-84ecd54fe3f0.md) · *ft*
+- [Business must play a positive role in the nation’s health](8ffab224-09a0-464b-9846-667ee53f28fc.md) · *ft*
+- [Stocks’ mysterious strength should not stop investors acting](90c9d0f5-3a8c-4004-8c8c-10b6ff07cf8d.md) · *martin-wolf*
+- [New podcast 28ish Days Later explores the myths and science of menstruation](77049058-661c-412b-9c5d-7f5233c48d2a.md) · *ft*
 - [New reforms should stop failing Spacs in their tracks](e38125db-caa6-40ce-b16e-1dc0745e1b48.md) · *markets*
+- [‘It’s a radical change’: The prospect of Finland joining Nato draws nearer](83b5041b-6bcf-49de-b180-43c354a3302d.md) · *ft*
 - [Still life: what Mondrian tells us about style](8c0df4fe-dd09-4c97-80e7-93ef16379ff0.md) · *ft*
 - [The Slow Road to Tehran — it’s not all about the bike](9cd15605-74cd-4684-a496-4a950c184386.md) · *ft*
 - [Enel chief blames EU energy policy for bloc’s reliance on gas imports](62d5a4c5-7a5b-40e3-9175-ea162939671f.md) · *markets*
+- [Yorkshire Sculpture Park’s outgoing director: ‘We had a lot of politics to overcome’](1fa7e43a-0c99-4851-91d2-a629719a091d.md) · *ft*
+- [VTB sanctions leave its City landlord out of pocket](fa8e858c-5a9d-498d-8ab6-b27c36712dfa.md) · *ft*
+- [The sage and the scholar: Paul Smith and Priya Ahluwalia](e39dfa43-8cb3-4b17-b288-664f74c9d1b3.md) · *ft*
+- [Venerable cloth weaver Fox Brothers keeps the looms spinning](4f5253fd-932a-44fd-a5f6-1b8624a63b0c.md) · *ft*
+- [Ukraine war threatens to deepen Russia’s demographic crisis](8c576a9c-ba65-4fb1-967a-fc4fa5457c62.md) · *ft*
+- [Barclays ETN debacle seen as unlikely to ‘end the gravy train’](44a6089b-6802-44bf-a918-6da5b4a9b467.md) · *markets*
+- [US-China Tech Race: Spies and Lies (Part Two)](1a62fd28-77db-4d23-bcfc-aef4143e469a.md) · *ft*
+- [Why luxury brands no longer shun collaborations](792cc000-028b-42df-acbe-324a20b4ec45.md) · *ft*
 - [Channel 4’s venture arm invests in cannabis company](c5a203a2-6ea1-4fc4-a1bd-c2d3be101f49.md) · *ft*
+- [Costa Rica elects anti-establishment candidate as president](23e4d7df-88d4-4db7-b131-75eb839209d8.md) · *ft*
+- [Behind the scenes of Martin Gilbert’s eclectic second act](353c5d3c-1d5a-4c23-9430-541974c4bd8f.md) · *markets*
 - [Beijing maintains silence over allegations of Russian atrocities in Ukraine](b11fc9ce-569f-4fcc-a26d-e3f0efa34829.md) · *ft*
+- [Keep your eyes on US housing](5401c520-2c4a-4671-b94d-eb06ce0b3a88.md) · *unhedged*
+- [Macron calls for Russian oil and coal ban as Biden condemns ‘brutal’ Putin](7e1670e8-c035-4cef-af59-3691414546a1.md) · *ft*
+- [Carrie Lam says she will not seek a second term as Hong Kong leader](5fc93398-8b1f-4510-9b85-5ad676195cbf.md) · *ft*
+- [Overhauled Tokyo Stock Exchange makes debut](007ccf5f-be2c-4bf8-953d-2f8e5b054b19.md) · *markets* (equities)
 - [UK regulators to launch review into LME’s nickel trading chaos](4e88016b-8a9a-44f6-95a1-8d2128605c23.md) · *markets*
+- [Greensill Capital accused of fraud as battle to recoup losses intensifies](fb768585-acc0-4fce-929f-45e19b69e759.md) · *ft*
+- [Global stocks rise and Bunds rally as traders weigh growth outlook](771b0ece-b544-4236-bd87-fe26f18999ee.md) · *markets* (equities)
+- [Ministers defend Boris Johnson over Downing Street party on eve of Prince Philip’s funeral](c49be7f0-bf45-4f80-959d-b37329a6882e.md) · *ft*
+- [US regulators to boost enforcement against private fund failings](72929829-a6b0-40ed-837b-1361b54937d1.md) · *markets*
+- [These loafers will make you the life and sole of the party](4fd381e4-73c2-4cf1-9d26-b4130f433698.md) · *ft*
+- [Ryanair narrows guidance on expected losses](62af56fa-3e00-4316-a98b-529fff1f0413.md) · *ft*
+- [Novartis shakes up structure to strengthen US business](01f7bc76-9e1a-455b-a66d-49a3f5e558b3.md) · *ft*
+- [Jamie Dimon warns of ‘volatile markets’ as Fed shifts policy](25675232-811b-49b7-9d8c-5e1fe11c62bd.md) · *markets* (equities)
 - [War in Ukraine makes farming innovation imperative](03bd3dda-afcb-4bb9-858c-7c0b8a785ec8.md) · *markets*
+- [Ariel launches bid to elevate minority-owned firms with $1.3bn deal](8ce3eb65-6336-405a-91d6-da80167c246c.md) · *markets*
+- [Inflation may pave the way to a new era of globalisation](5c8fe679-c6ba-4948-97d4-fb0bafe90de6.md) · *ft*
+- [The SNB is trying to halt the franc’s rise again](053a0ec1-5cc0-4b6a-9307-f75a6736caa0.md) · *alphaville* (markets)
+- [UK holidaymakers face travel chaos as Covid forces flight cancellations](3b4b98e5-2403-475e-90b5-704f28037bf1.md) · *ft*
+- [Solana: the blockchain touted as an alternative to Ethereum](52012a01-b608-4a73-a242-4e8bb4f265d4.md) · *markets* (lex)
+- [Elon Musk becomes Twitter’s largest shareholder](29b9c884-02d7-4d1c-a4ab-c862242fa76e.md) · *alphaville* (technology)
+- [English National Ballet’s William Forsythe evening — a tireless flow of bravura steps](8143018b-75df-491c-8c48-ebbc0b5288e9.md) · *ft*
+- [Elon Musk becomes Twitter’s biggest shareholder](6c49c814-b797-4668-be79-b5e1f2f2fc2f.md) · *technology*
+- [Here’s what the ESG critics miss](670a4d63-2b92-4f08-97b2-88a463aa3b85.md) · *markets* (gillian-tett)
 - [Chess: open-looking Candidates race could lead to world championship split](5fc97f63-aef1-4570-9142-ecd77f0e75e1.md) · *ft*
 - [Abramovich-linked yacht leaves Turkish port run by UK-listed group](a9589574-49e4-4654-bf45-f53d090a7024.md) · *ft*
+- [Stopping the silicon chips falling where they may](4feebf80-d9a9-4917-820c-5ec1ea83c436.md) · *technology*
 - [Orban’s victory sends a warning to the west](9b6399dc-e1b9-4fcb-85b4-4d43a5b66de9.md) · *ft*
+- [Surging costs for UK food producers point to higher prices ahead](8f20db79-db47-4f43-a2fd-6dd58f19a70b.md) · *ft*
+- [Coronavirus treatments/China: strong demand for traditional remedies drives record profits](921bc3f1-82fb-41d7-9d22-7b3868589e56.md) · *lex*
+- [Meredith Monk, Royal Festival Hall — sweet and sharp sounds from a downtown grandee](cf68f174-a181-4518-8b85-702a9506bd5b.md) · *ft*
 - [Managers matter, best finance teaching, Online MBA topics](a55a1821-a74d-4cf1-8b54-193ec4640e7a.md) · *ft*
+- [Starbucks suspends buybacks as Howard Schultz returns as chief](3806b6ef-e860-4f8d-8677-a1eed5d0948f.md) · *markets* (equities)
 - [Tom Brady joins firm launched by disgraced PR guru Declan Kelly](8ffb95c8-d423-40c7-be90-560835af2ce1.md) · *ft*
+- [Turkish inflation hits 20-year high of 61% as energy and food costs soar](19e9541c-e0b6-4a1c-adb3-afc3f8e1a880.md) · *ft*
+- [UK defends scrapping free Covid tests as list of symptoms expands](12c3218b-25ea-413a-883c-38f180c4bc4b.md) · *ft*
+- [Tiger Global burnt by spec tech dumpster fire](2437bc7a-3758-4660-900c-34f83654bd72.md) · *alphaville*
+- [Former German tax inspector charged with €279mn tax fraud](e123a255-bc52-48c4-9022-ac9c4be06daa.md) · *ft*
 - [Almost all the world’s population breathes harmful air, says WHO](eb93b458-0bb2-4e93-ae5a-4da42e7bfe8d.md) · *ft*
 - [Hungary’s illiberal leader wins a fourth term](6f0ffd2e-8dd0-4d77-95be-296da6c4dc58.md) · *ft-view*
+- [UK unveils bid to become ‘global hub’ for crypto](24c9b6de-9cc6-4413-8b6a-e60653a29ce0.md) · *markets* (technology)
+- [Goodbye, sore eyes](ac2e25aa-9b73-4dd4-af85-166caea9fcb2.md) · *ft*
+- [Landmark UN report on global warming solutions delayed by top polluters](f81841c1-d0cc-4db8-8046-7849bcaef3d8.md) · *ft*
 - [Spain seizes $90mn yacht of Russian oligarch after US request](382be697-c933-4337-9175-2c6258e7c104.md) · *ft*
+- [CareTech: public scrutiny of child services is driving take-private efforts](bf86b762-0763-40b7-a756-0e18189d3215.md) · *lex*
 - [Neobanks’ business models are put to the test](7cc2b6dc-3e50-4407-841f-e02ff161f1dd.md) · *ft*
 - [Berlin seizes control of Gazprom Germania](85d0d9b2-ae8a-4889-9133-96d628ad25e5.md) · *ft*
 - [EU moves closer to boycott of Russian energy](fb395048-6096-496c-bf5f-ccbbe0ef2660.md) · *martin-wolf*
+- [Twitter/Elon Musk: social media star becomes social media owner](22683321-b221-4a0d-8dfc-85562f4e2fe2.md) · *lex* (technology)
+- [Russia leaves a trail of atrocities in Ukraine](1e1f2245-898c-4722-b771-bbc39419d126.md) · *ft-view*
+- [Grim work begins in Bucha gathering evidence of possible war crimes](855fb1f0-a3ce-40a7-89fd-23a43aae3614.md) · *ft*
+- [The brakes on electric production](247e21f3-520b-4f01-840e-a947c675702d.md) · *technology*
+- [Clean power groups call for slicker process on UK planning and permits](3fce841a-b46c-4fef-8cce-3d5c301a6002.md) · *ft*
 - [Musk’s Twitter play explained in tweets](f5fdb665-1c86-47b9-9233-fd4e35e5bf8c.md) · *alphaville* (technology)
+- [Channel 4 to be sold off by government for up to £1bn](71b13628-083a-48e6-9343-ea7bab6b528c.md) · *ft*
 - [Silicon Valley’s Sequoia Capital names new leader](0b0e34a3-daf2-4f7b-b185-42142e52add5.md) · *technology*
+- [FirstFT: US blocks Russian dollar debt payments](cf26b864-2536-478d-a323-59afbc487358.md) · *ft*
+- [SEC explores segregating businesses at crypto exchanges](efb9e8d5-02c1-4727-a46d-5ad5d34fdf28.md) · *markets*
 - [FT Crossword: Number 17,061](54e54318-84f4-4042-9fdf-14b6b04d7274.md) · *ft*
+- [Just Stop Oil campaigners fight to stop government ‘burning our future’](cebbec35-0197-40ee-96fe-c8c044f52a77.md) · *ft*
 - [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](07773253-f925-4622-8600-b99ff38bb41a.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](128b3b91-f12f-49ea-94fc-0456edc0cd94.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](12ec931f-0bc7-49d7-8fa8-4fbee794eafb.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](14e4d46e-e9e0-4840-9831-58161a2d2d81.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](1d402850-dc02-4dbf-9bfb-c7bdff0a80ce.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](1e52ba22-2935-4932-a8a8-363a54836331.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](2272be75-e027-4665-b1bd-dce40a7568d1.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](2c17e76a-cec0-4b30-86bf-a4a1b05560c7.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](318bb245-9049-45b0-af47-1a9e769be0dc.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](31d1bda2-6020-4c5d-a5ac-b05105948c94.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](3234a03b-434e-444f-8f4b-cbbd08056bc9.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](36c9876c-5cc8-4522-af20-3f9e5562498a.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](3c618eaf-edc5-4290-95e3-082aa9c81787.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](3ff63887-1961-482e-b87c-61f4bce03cd0.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](51769781-8932-4cc1-9071-3d68e93244a4.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](6175503e-ec2f-4664-8e2c-cce1e292f95b.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](664f0990-313f-4ed3-b85e-0a479399e613.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](66f5197b-fb94-4bb5-8fdf-180c0fca8d77.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](6daef89a-8ddd-4828-af48-e452dfd9a3d6.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](71de9eb7-727f-4c6b-bdc3-b6dcc87d4b0e.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](7481e80f-aa9f-4e75-a694-58f7b4905dc0.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](7809016b-9f2c-4924-be7b-ccc719d55715.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](7d713894-e8ba-454d-8d2f-636ef7ac00bd.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](83919203-bf8a-4687-9ccf-e430e9e92650.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](8fa01795-73f2-4e6b-b425-c760f83d845b.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](9d2c2eaa-eb93-4aaa-8b20-6b37c58799d6.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](aee9b3ee-1a99-452f-b3ce-982c69d1b075.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](b07add80-aa0b-43c5-b05d-bb984b8beb1d.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](b3a2dc92-d148-40d5-8baa-e83e3a64731c.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](beedbc12-37e4-4f65-8a6b-c72c4f24e50d.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](cc96699a-e7d7-4168-9e6b-61047667f73b.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](d66712ad-6717-45ff-ae0d-9e78e3519306.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](e3e79247-bdd4-48b4-841c-8dc44594b690.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](e706cf6d-cbb1-40b7-aa7a-e751afb52d3a.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](f49069fd-85aa-4145-a586-7b49f451421f.md) · *ft*
+- [Live news updates from April 5: More EU states expel Russian diplomats, Musk joins Twitter board of directors](f537329e-8263-4311-8668-6b6c2c430451.md) · *ft*
 - [‘Devil vessels’: China’s fishing fleet faces claims of pillage and abuse](066f2d60-b4c8-44ab-8986-6e550259d089.md) · *ft*

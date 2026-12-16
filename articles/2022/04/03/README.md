@@ -1,15 +1,74 @@
 # 2022-04-03
 
-11 articles · [April 2022](../README.md)
+70 articles · [April 2022](../README.md)
 
+- [Tesla’s vehicle deliveries rose despite ‘exceptionally difficult’ quarter](0a3123be-5ee2-41ee-8be0-8747a8284edc.md) · *ft*
+- [Four great getaways for mind and body](7f156b2e-bad0-4738-a80e-be6a27ce31cf.md) · *ft*
+- [Tech Tonic, the US-China Tech Race: Spies & Lies (Part One)](63f1394c-1683-474d-870b-16b8a0702702.md) · *technology*
+- [Ukraine war piles pressure on Europe’s farmers](622b9762-cfc1-4258-8cd4-bd8a7efd53fc.md) · *markets*
 - [Northumbria shows how new health levy can help reduce NHS waiting lists](7af6079d-6862-4ae7-841b-0f6107b1682b.md) · *ft*
 - [Ukraine conflict: social media campaigns in Africa and Asia tap into distrust of west](f84e8392-150f-470e-8b8c-16bbac49af95.md) · *technology*
+- [The man who predicted the Great Resignation has more big news](3e561d41-0267-4d40-9c30-01e62fa9c10f.md) · *ft*
 - [Ukraine war sparks European debate on merits of neutrality](81adf60e-c7bd-435b-985b-16a08dd046d0.md) · *ft*
+- [Stoli’s Damian McKinney: ‘I have one more special forces mission in me’](0b58be3a-b12a-4573-b525-afe221019816.md) · *ft*
 - [Orban’s bid for fourth straight term comes down to knife-edge vote](f408cfa1-49b3-4a16-a465-95bfda439821.md) · *ft*
+- [Shanghai residents plead for food and medicine as authorities lock down city](3e439a10-860b-4ae6-9070-ad8546da8850.md) · *ft*
+- [Biden doing more harm to renewables than Trump, says solar boss](cd913f13-27b3-45a4-aee8-62359b36d32c.md) · *ft*
+- [Andrew Cuomo eyes a return from political exile in New York](e083d389-7602-4c3f-b132-8a5c62e8c58e.md) · *ft*
+- [EY revives the big-budget corporate shindig with Florida theme park trip](da797e20-85fe-4beb-a054-c611aebfdfd9.md) · *ft*
+- [Zelensky’s muddled neutrality plan is not the answer for Ukraine](499f2277-1a9b-4bf3-9f70-409340d5dc3c.md) · *ft*
+- [British judges’ recusal from Hong Kong](9184ff9e-ece2-48b2-b8a9-48d5f6c9d779.md) · *ft-view*
+- [Lush pledges to invest in UK stores after return to profit](9e7782db-7521-4398-8098-383b0c2a7f8d.md) · *ft*
+- [Economics class: The UK is still wrestling with the incoherence of Brexit](da5eba00-e59a-4841-a593-255458d43c31.md) · *ft*
+- [Imran Khan pitches Pakistan into constitutional crisis](8b1707a5-29ff-49b6-85f3-0ce2e86529f9.md) · *ft*
+- [Harbour operator waives fees from Abramovich-linked yacht amid sanctions concerns](0189633e-90cb-4e24-9466-35892466161f.md) · *ft*
+- [Joe Biden’s ill-considered billionaire tax](2329baab-73be-498e-b7c2-e3f7dcc66dd3.md) · *ft-view*
+- [Petrobras nominee rejects top job after football team is defeated](fe6b1221-50c8-4bcb-8942-4709ef0b951b.md) · *markets*
+- [A new chapter for space travel and an anniversary for Nato](cabfbac9-cab5-417a-b102-bda80cd5e944.md) · *ft*
 - [English football to have independent regulator by next election, pledges Dorries](13912e50-94c4-4c17-a9e8-a70401802570.md) · *ft*
+- [Viktor Orban wins new term as Hungary’s prime minister but OSCE criticises campaign](482f9cb3-4bdd-4bf7-b776-b8c99b60aaca.md) · *ft*
+- [FirstFT: Russia accused of war crimes](b6f5ace8-b4a5-4c0a-878d-70ace5815048.md) · *ft*
+- [FT Crossword: Number 17,060](366a0285-28cc-49ff-bf6f-ca10fb19682b.md) · *ft*
+- [UK needs carbon import tax to meet emissions targets, say MPs](e940e14f-085b-4ae3-b111-8c9baa4e0c4d.md) · *ft*
 - [Business should play a more active role in improving UK’s health, say researchers](51948ce2-11e5-4222-ab94-0930c69aaf4d.md) · *ft*
+- [Martin Lewis urges reform of UK’s ‘dangerous’ credit card rules](b14eb4e4-ed70-42ef-9007-197aa74abdf3.md) · *ft*
+- [Letter: How Putin strengthened European solidarity](998ee3c6-7e2c-462b-8cfd-58d341687d92.md) · *ft*
+- [Letter: An absent perspective on Ukraine’s ‘neutrality’](ea9d355f-8ed3-4a5c-81c1-3525324dd4fd.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](00165028-24c3-46df-827a-f575f5721523.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](0515ee5b-03eb-41fd-8367-c539318a9ce4.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](143e1845-5b36-4eba-845f-5c427c127407.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](1821f653-7554-4c41-ba44-1c94d3978a82.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](1cf3e895-d19f-4cd4-b38a-2f3f8e4aff82.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](24696054-f838-4fdd-9c11-46142d2b67f0.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](260e8832-45fa-4272-abfb-fcdfc8655197.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](2678fc5d-a339-4aa8-9722-83a5c02cb34c.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](3984f12f-e361-445c-8c5d-43aa4f06eca9.md) · *ft*
 - [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](3bb16cb1-55f6-4b0e-89de-31d26c213db3.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](43d9c805-1de7-4c42-9d85-d564a53289bd.md) · *ft*
 - [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](44ca2e32-7942-4873-93a1-77bbc014bf63.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](47fe5072-967f-4a88-860c-7202d6a9c9bc.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](491f579f-4323-4dd7-9195-ccd5edd95d22.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](4adb08c4-5cec-41f0-b45d-b49451bbe7eb.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](4b2116dd-3959-4dab-b12b-e8fbf9fed9ef.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](4f4b40de-0ca6-4474-8443-cfcbc8e088be.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](53c3f264-90ed-42fb-bf2c-1849ba6eaa6a.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](593be256-5e09-4791-8c8f-203727d50358.md) · *ft*
 - [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](684fe14b-333f-48da-88b0-9514927c6bfc.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](7d296078-ba62-4287-a4ec-f720f6e47094.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](817ce94a-1614-43ed-ac21-87420f87e39d.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](86af1c14-d1f8-4021-84d9-f8a46832848a.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](89664725-4df4-4232-85cd-579fbb784341.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](8e4a0028-09b2-4c7f-8d00-a0269687171c.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](91a91d9a-de63-41c5-87dc-77fd42698425.md) · *ft*
 - [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](a38bb9a2-8b97-4763-8421-53852e455b13.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](afa7712c-3e74-4a80-9963-c445a093d67e.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](da8e583f-61d5-44fc-9a8c-30bcdf724cf8.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](df4dc834-7f8f-41f8-b4a8-9e9d8f3de0d8.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](e1289465-05d4-4324-8869-dd644b12a917.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](e2421188-f429-485b-b871-2edce7336029.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](e5d6f08d-c6b4-4379-958b-c23670f7239f.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](e9b13517-8079-478d-8a88-87ef27bbc6c1.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](ecd6a87f-8b48-47b5-b31e-00e4dbc30029.md) · *ft*
+- [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](f2516aa0-2cef-41e4-bb48-baa6b9234c5f.md) · *ft*
 - [Live news updates from April 4: Russia condemned by west over reports of atrocities in Bucha, Musk takes 9.2% Twitter stake](fcc88de5-5d41-4b23-989b-3448e1147065.md) · *ft*
+- [Aleksandar Vucic and Serbia’s ruling SNS on track for election victory](dfb9c5a9-4210-4880-96e2-fe3e06999d51.md) · *ft*

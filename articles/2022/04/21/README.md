@@ -1,0 +1,48 @@
+# 2022-04-21
+
+44 articles · [April 2022](../README.md)
+
+- [Letter: Pakistan’s new PM must prioritise the economy](35bd1e37-7997-4647-a93a-802b19fa80e9.md) · *ft*
+- [Algeria struggles to meet Europe’s rising demand for gas](d7d03834-d470-46de-a010-27fb3041c427.md) · *markets*
+- [Salzburg Easter Festival’s Lohengrin turns Wagner into thriller](a7706b52-1837-4238-b378-75fbe6d4049d.md) · *ft*
+- [European banks ripe for activists — and investors](fb1e722d-76a3-4d13-982f-fb58e0361bd3.md) · *ft*
+- [France must balance diplomatic panache with a dash of humility](b000bc10-0551-4076-b213-474c167c1d40.md) · *ft*
+- [Goldman Sachs sought to woo FTX at Caribbean meeting](53dde228-02bb-4193-b47e-0d171ae96073.md) · *markets*
+- [Goldman Sachs flagged Morgan Stanley block trades to Hong Kong regulator](0b55f400-0567-407d-bfbc-52436dc631d4.md) · *markets*
+- [Inflation rears its head in central and eastern Europe](0e8b905f-1c4a-469e-99a7-cebea61a63fe.md) · *ft*
+- [Serbia’s president Aleksandar Vucic rejects sanctions on Russia](0041d1a9-7fbd-4ea3-8176-e8b7d99e4a92.md) · *ft*
+- [Freezing Order — Bill Browder on the trail of dirty Russian money](ad4b72a5-4341-4801-953f-c52871946ab2.md) · *ft*
+- [North Korea’s sanctions evasion points way for Russians to bypass the west](10a5fcb0-8777-4d48-aa0b-630f671ed3c1.md) · *ft*
+- [Further reading](0e33fabe-5574-46c7-8ca6-7d41e932aa26.md) · *alphaville*
+- [Drivers to be allowed to watch TV in self drive cars](269ba6c3-1b4f-4403-b090-42be648a0d11.md) · *ft*
+- [Nestlé boosts sales with 5% price increase](125e6907-2e35-4197-84a2-784f080dc758.md) · *ft*
+- [Treasuries sell off on bets of aggressive interest rate rises](41a62c24-2247-4aeb-b54d-9915b4d8440f.md) · *markets* (equities)
+- [Cnooc shares soar on Shanghai debut after US delisting on security grounds](8f6c58d0-7e0b-4c3d-9724-3865320f57c2.md) · *markets* (equities)
+- [My slightly mad quest for the perfect spoon](22379db2-13da-4f76-8035-d2074bdacd61.md) · *ft*
+- [Why the French think they’ve never had it so bad](6ecb7c7d-7c68-4eba-a33a-95db82c3a655.md) · *ft*
+- [China to launch private pensions in bid to unlock vast savings stockpile](06a8e069-20c7-44be-bc55-bd8774aff3af.md) · *ft*
+- [Cnooc/China IPOs: enjoy the prodigal returns while they last](3bd359aa-d9ba-4dc2-83d2-8d63007fcc79.md) · *markets* (lex)
+- [Carlsberg takes $1.4bn hit from sale of Russian business](309f6bc7-4a5c-4fbd-b63f-1d77f7d63364.md) · *ft*
+- [Weather and Covid cause weak start to year for Anglo American](33f2cabe-9923-46ec-a87d-61cfbc860408.md) · *markets*
+- [Harrison Birtwistle, composer, 1934-2022](f2b24e34-0c4f-404a-a971-4c787aaace99.md) · *ft*
+- [Wirecard middleman pleads guilty to hacking](3407547b-7709-4a18-bc65-654903f8d6c8.md) · *technology*
+- [David Gardner, FT journalist, 1952-2022](18068dc7-7969-4477-a443-e53747ea099e.md) · *martin-wolf*
+- [Serena Williams and Lewis Hamilton join bid for Chelsea FC](0ba24070-202f-4ce0-b0f5-888ca3acbc25.md) · *ft*
+- [China investor Anatole redirects funds to US companies](b93a462f-e6a2-4cbc-9d0b-dfdd45a476e2.md) · *markets*
+- [Man Group: hedge fund specialist grinds its way upward](48f567ea-1827-4693-9951-12073de86cad.md) · *markets* (equities, lex)
+- [UK households investing less as cost of living rises, warns AJ Bell](49be84ba-73ab-4a31-90be-f7dd0a0e7943.md) · *ft*
+- [Beware the rich persons’ savings glut](90404d0b-57aa-4163-b612-6e6ac594afe7.md) · *gillian-tett*
+- [Ennio — burnished portrait of Morricone, the soundtrack maestro](3fc612af-8e2e-4678-8947-e9d45edf61ef.md) · *ft*
+- [A nightmare with its roots in Hong Kong](d4ee4e93-d8fa-4852-8241-abe1736020a2.md) · *ft*
+- [Twitter: the singular assurance of Elon Musk’s self-funded M&A blockbuster](fac56c43-1745-4ce0-bef9-7b7e802bda7c.md) · *lex* (technology)
+- [Bailey warns of risk of persistent inflation from strong UK labour market](d0054594-4ae8-4883-81a7-384e654cc745.md) · *ft*
+- [Florida governor signs bill to strip Disney’s special tax status](b50f2f2e-591a-49bb-a4f3-ae2709c62440.md) · *ft*
+- [Boris Johnson set to offer Narendra Modi increased UK-India defence co-operation](7cd277bd-d17c-426e-9d63-addcb5405523.md) · *ft*
+- [WHO urges Pfizer to make Covid antiviral drug pricing more transparent](817e3224-da96-437a-8105-5dab45ee3d52.md) · *ft*
+- [Letter: Keep EU to back-seat role in Ukraine reconstruction](1c3526be-f593-4aa9-bbf7-2decb0c1cc46.md) · *ft*
+- [FT Crossword: Number 17,075](f489cadd-6b92-4eed-bf15-7d3f05aa48e8.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](122adf68-26e8-4f56-bd3c-1c0c1ed19f7f.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](1354d7fa-ca68-463e-babc-dfff14e8aef0.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](4a44c072-8d4f-492b-bab6-b4c7b0fab2fd.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](77b26333-9001-4adf-8589-0f30945ad1e6.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](81697a00-1b3d-426a-a158-5546057287a0.md) · *ft*

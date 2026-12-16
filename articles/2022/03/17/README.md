@@ -1,10 +1,12 @@
 # 2022-03-17
 
-121 articles · [March 2022](../README.md)
+141 articles · [March 2022](../README.md)
 
+- [Letter: ‘Strategic ambiguity’ looks like it has run its course](0ae23f37-3c01-447f-875d-f6b32ca3e763.md) · *martin-wolf*
 - [Letter: Send oligarchs home to share fruits of democracy](964c1565-5b31-474a-bf35-53d06367de95.md) · *ft*
 - [Letter: Conflict shows west’s faith in Iran is misplaced](fbe6907d-6ad4-454b-8cf3-29eb6204787e.md) · *ft*
 - [Letter: IMF has no remit to call for Britain to rejoin EU](76202c06-b118-44fd-8586-9792dbc0c4b8.md) · *ft*
+- [FT Crossword: Number 17,045](1e2cb0e3-6e4e-4946-b230-13217fe3ec5d.md) · *ft*
 - [India explores ‘rupee-rouble’ exchange scheme to beat Russia sanctions](a5ee2d6b-693f-475d-80c6-0036c2657ef1.md) · *ft*
 - [UK plans clampdown on ‘lawfare’ by oligarchs and powerful elites](4cd7a252-12e3-4668-a25d-1ff19c4ab623.md) · *ft*
 - [Japan executives urge relaxation of virus travel curbs to revive M&A boom](e2bf7e8b-cd35-4fa6-9caa-f49b8a2ebf1d.md) · *ft*
@@ -18,6 +20,7 @@
 - [Letter: If a contagious infection is thriving, no one is safe](f8e31e97-202a-4e45-97c9-484ecd3e92e3.md) · *ft*
 - [Number of independent retailers on UK high streets rises in 2021](c5f0a610-1dac-44ff-94c1-32502b5a74b4.md) · *ft*
 - [Insurance industry braces for soaring payouts from war in Ukraine](e62df5f9-1716-4220-b583-91ba24d4cfb2.md) · *ft*
+- [Boris Johnson has few quick fixes to deliver UK energy security](6388e374-780f-48fd-aed6-8a33c0c407ed.md) · *markets*
 - [Why it’s hard to size up the Russia hit to earnings](c507c29b-4a29-4c4f-af07-a0369148a2c3.md) · *ft*
 - [How small-batch ceramics became the new Supreme](f4d50966-10e5-47ff-ad0d-252c5d3bd0af.md) · *ft*
 - [Price surges and panic buying: Russia’s war empties shelves and wallets](a0beea33-cbc5-453b-a449-202ba605ee73.md) · *ft*
@@ -31,6 +34,7 @@
 - [The lobbyists who made millions from Kremlin-linked clients](ef442769-5b8e-42b6-90d2-72616a366cf0.md) · *ft*
 - [Ukraine crisis exposes ETF investors to the perils of herding](7190daff-bea6-4eb4-bdbd-9e75b853a79e.md) · *markets*
 - [‘The birth of a new Ukraine’: how Russia’s war united a nation](9ab50dee-67f5-4e1b-8456-d8f11814ef18.md) · *ft*
+- [Inflation takes a bite out of ‘one pound meals’ phenomenon](0a895f38-9a78-462b-bf58-f4b26f1ea5c7.md) · *ft*
 - [Military briefing: why Russia is deploying more troops to Ukraine](d721718e-37cd-4113-8c2f-489f930991fb.md) · *ft*
 - [Legacy of Violence — the bloody ends of empire](e7c4feac-7123-4e7c-8a7e-bf13107ee6f9.md) · *ft*
 - [Garden statue turns out to be £8mn Canova sculpture](67b86c2d-619a-4147-9d7b-b27cf4e8bf0f.md) · *ft*
@@ -40,6 +44,7 @@
 - [The truth about fasting](7f36546a-1283-438c-a33f-cdcef007bcc4.md) · *ft*
 - [Five stars for Belarus Free Theatre’s Dogs of Europe and Cock with Taron Egerton](817c92bc-6ed1-49fb-b602-ff6ce5a60048.md) · *ft*
 - [Ukraine war spurs decline of the affordable car](61ea7716-02e9-42f0-978b-44ee11b50ba3.md) · *ft*
+- [Further reading](2c3b1342-1f65-4c47-9f9d-90b620b6c1c2.md) · *alphaville* (markets)
 - [How did a vast Amazon warehouse change life in a former mining town?](6aface36-2b2f-4ed3-bf3f-9af301317377.md) · *ft*
 - [The Federal Reserve finally raises rates](4fe08c8b-5979-4129-880a-74a7eba5c535.md) · *ft*
 - [Sri Lanka forced into IMF U-turn after financial crisis sparks protests](c898054d-e76b-4c2e-985b-01418cf04109.md) · *markets*
@@ -56,7 +61,9 @@
 - [New Yorkers struggle to pay utility bills as electricity prices soar](c3baae60-56bc-425c-bacd-e72ef2f2292c.md) · *ft*
 - [Use fiscal firepower to ease burden on poorest citizens, says OECD](b505fec6-a968-4165-9633-50308476e4de.md) · *ft*
 - [FirstFT quiz: the week in news](e7bc4746-5619-4149-a83a-edceb6cf0d3c.md) · *ft*
+- [China Inc unconvinced Xi Jinping’s regulatory storm is over](27a3e58c-eadc-4796-8798-b37bdf19298f.md) · *ft*
 - [The Fed wants it all](f502d613-546b-4074-b2e8-8ccc6514a231.md) · *unhedged* (markets)
+- [Russia edges closer to averting default as JPMorgan processes bond payment](4419e072-ae44-4791-98c5-ef840c650ace.md) · *markets*
 - [Hot property: five homes in Irish landscapes](8d257843-edf6-40e2-a429-086376852a0e.md) · *ft*
 - [Becoming French is like winning the lottery](94b45916-0483-4bbb-9a95-3a798db35b47.md) · *ft*
 - [Oil could see ‘biggest supply crisis in decades’, IEA says](5b86f249-dd21-487f-8109-eeadbfea2017.md) · *markets*
@@ -73,11 +80,13 @@
 - [Serious talents collide in polysided love story Paris, 13th District](2864167e-0afc-490b-8917-c4ed1951a153.md) · *ft*
 - [British telecoms group distances itself from Roman Abramovich](8f7f3450-0473-45f3-9475-07e81102922f.md) · *ft*
 - [Sanctions claim London-listed Russian property company](4eed7205-4180-4940-9583-e860fae83f6b.md) · *ft*
+- [Thyssenkrupp: steeled for more challenges on the way to standalone unit](253b1b7a-ee25-4516-b82a-dc732653b46b.md) · *lex*
 - [The truth about war is messy — just read Wikipedia](b2a9c0a0-1f6b-4a25-9cd2-42f17b2f5a51.md) · *technology*
 - [River — rapt documentary tells the story of the world’s waterways](d153f47b-517c-44a2-b426-75f50b7ba310.md) · *ft*
 - [The UK needs a windfall tax on North Sea oil and gas companies](d5ec54bb-5995-4a27-9056-cb04de9333c7.md) · *markets*
 - [Jeff Zients to step down as White House Covid tsar](4ba298e8-117a-4558-93fb-03898989d475.md) · *ft*
 - [Amazon closes $8.45bn deal to acquire film studio MGM](e13b8ce0-fe99-4143-99cd-af59a30bf0cf.md) · *technology*
+- [Altruism and adrenaline propel North Americans into war in Ukraine](2ac896be-24ee-4e78-bc94-4ee85952adc3.md) · *ft*
 - [Renault’s Russia dilemma](72fecc70-10a7-4ddb-9c20-b19c774e1f3b.md) · *ft*
 - [Norway/green hydrogen: Europe comes calling for cleaner gas](8d91b6a3-ae48-47d2-a2e7-e777357d3dd4.md) · *markets* (lex)
 - [Deliveroo: serving up appetising profit targets to long-suffering investors](a074c623-a795-47c8-bdfe-c757b222b2ca.md) · *lex*
@@ -86,6 +95,8 @@
 - [UK paid ‘blood money’ to secure release of Iran detainees](9b2e75a3-751a-475c-ba18-5c2872644869.md) · *ft*
 - [Luxe redux: New York’s high-end homebuyers return](0fa3b953-f59b-48bf-a42c-543f6faa96e4.md) · *ft*
 - [UK government accused of failing to tackle racial inequality](98c768b4-6964-4091-971e-2b7d5186d115.md) · *ft*
+- [How will the scheme to replace EU’s ‘levelling up’ fund actually work?](60461f07-e332-4bf0-b9be-fbe4e7f669f9.md) · *ft*
+- [Business is at last collaborating on cyber security](2d6ff4b2-21f5-4cd0-b2ed-4dec98f96dc9.md) · *gillian-tett* (technology)
 - [Tech start-ups struggle to break into the Pentagon](ee6aa95c-8d5c-46cd-a24a-7f15ee92779d.md) · *technology*
 - [P&O Ferries: rising inflation provides no excuse for brutal sackings](16a90e9a-1c2c-4c2a-a4fd-d6d2ad6f7ce7.md) · *lex*
 - [North Sea energy groups pay bumper dividends as prices soar](e8681f14-a903-4fc1-a0a2-0b7e65886d1f.md) · *markets*
@@ -94,6 +105,7 @@
 - [Ukraine’s demands for security guarantees blindside western allies](b153eb2e-c4ed-4d9d-b854-cbfa98038f21.md) · *ft*
 - [Dollar General: inflation sends savvy shoppers to discount stores](05e41203-4a56-4b7d-a893-6114e4a2b6e0.md) · *lex*
 - [Neutralising oligarchs’ lawfare against critics](abdacdec-d2f8-4a51-8061-0f5acc8ba7a9.md) · *ft-view*
+- [Macron aims for full employment in election manifesto](458b4c74-3697-41ef-bf03-4a9e22887779.md) · *ft*
 - [Taxpayers face further Bulb losses due to government hedging block](f89f2631-ece5-4783-b953-97109f72e2f0.md) · *ft*
 - [How P&O’s ruthless decision brought chaos to Britain’s ports](d56d058e-c4b1-41e8-aced-4d1552ad2697.md) · *ft*
 - [Danger warnings for UK online safety bill](912f29f4-9b73-49b8-b6e5-c45fc3af62c9.md) · *technology*
@@ -102,8 +114,10 @@
 - [US pours cold water on hopes of diplomatic solution in Ukraine](7deae048-a327-42a0-9dea-e612822c76ec.md) · *ft*
 - [GE chief Larry Culp agrees $10mn cut to annual stock incentive grant](3b554f23-9b8f-41f9-8a64-d773cf0e4f79.md) · *ft*
 - [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](01128bc1-6698-40e5-b7eb-7ba9f6a74228.md) · *ft*
+- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](01f48ac6-52c4-4b8f-a769-5c3ee4df08e4.md) · *ft*
 - [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](058a73b9-13a2-4fca-8a2e-9f2501620f07.md) · *ft*
 - [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](0f9a577a-2e3f-489a-b6a2-0f12e831e677.md) · *ft*
+- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](232f07d1-5c90-4819-a637-397e14760339.md) · *ft*
 - [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](25136e14-17e7-43ad-b3ae-9868f8681b8d.md) · *ft*
 - [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](2601d78c-3b2f-4730-a5cd-26af2810edd1.md) · *ft*
 - [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](268507e0-5641-4df0-a38c-f50b56739f03.md) · *ft*
@@ -113,13 +127,19 @@
 - [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](4c16d574-7c35-4a30-b58f-e68c11ba02b1.md) · *ft*
 - [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](52d86932-985a-4e11-8a4a-b71aaf4b9e5e.md) · *ft*
 - [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](5ae44f27-e9ed-4818-bed0-39617c871313.md) · *ft*
+- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](6dcbc661-1303-4043-a695-369b4c432d5e.md) · *ft*
+- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](7087aa72-2705-4821-9c5b-ea03eddedff4.md) · *ft*
 - [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](70d67b55-ae9c-4ef1-ab0b-dc3b4acae78c.md) · *ft*
 - [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](7e535cbc-8796-4b70-ab00-3f7b9e1be44f.md) · *ft*
 - [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](87454d2e-e6ad-498a-9a5e-190dff359f11.md) · *ft*
 - [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](8c725187-c00f-4ff7-923e-329e2817d28f.md) · *ft*
 - [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](a828a061-c426-4db5-a78c-25c647db3bdd.md) · *ft*
+- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](adafb14e-a830-4b7e-80e1-fc3d38f95704.md) · *ft*
 - [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](b3b2c8f8-3454-41cc-a69b-9f49d792cbf7.md) · *ft*
 - [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](be33389a-82c9-4013-aa14-0991735160a6.md) · *ft*
 - [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](c4bc894b-7248-4296-8bad-a727eec1fde7.md) · *ft*
+- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](d5794258-579e-4d71-b9c0-5e950c1f2f32.md) · *ft*
+- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](dc86d994-9ea5-4f74-9bd1-cd06b3e33d28.md) · *ft*
 - [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](eff150ed-7ea3-450b-95cf-5ec774c468e4.md) · *ft*
 - [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](f4e5c2ac-693a-40c5-aa30-27d3bc550295.md) · *ft*
+- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](fa401b59-c300-4d51-8753-030375ee4965.md) · *ft*

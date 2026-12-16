@@ -1,0 +1,103 @@
+# 2022-04-08
+
+99 articles · [April 2022](../README.md)
+
+- [Just Eat Takeaway’s Alpine junket raises shareholders’ hackles](1c9f5d60-7ab7-421b-adb1-3635a7409f95.md) · *ft*
+- [The Cause: ‘Being an artist means not being invisible’](a8550c7c-5414-4c87-bb78-fd5db28daf47.md) · *ft*
+- [Letter: Finger wagging by Enel’s boss smacks of hypocrisy](d0f4a6f8-0afd-4c1e-8d03-bd93998b2795.md) · *ft*
+- [Letter: Economists misread climate action trade-offs](e78e85e4-d45e-476d-aeb2-d508c493e7bf.md) · *ft*
+- [Will sanctions create a backlash against the dollar?](92e015c4-f232-42f1-926f-4437721c030b.md) · *markets*
+- [‘They have connections here’: Ukraine refugees receive warm welcome in Italy](3951c64b-1bcf-465f-8899-622eefea4448.md) · *ft*
+- [OK boomer, what’s your inheritance tax strategy?](ef77dbef-60d2-4b42-aef9-de2ce5420a53.md) · *ft*
+- [Thousands hit by shake-up of pre-paid funeral plans sector](b19700e6-fb17-40aa-b83e-e2d302039994.md) · *markets*
+- [Seven lessons from a late-starting entrepreneur](6153cc9b-fe18-4bcd-8583-4f54d6340497.md) · *ft*
+- [US imposes strict curbs on contentious Biogen Alzheimer’s treatment](0bbfc831-0ceb-4868-ac15-190e5e7ea551.md) · *ft*
+- [How the UK risks undermining crypto consumer protection](3649b68c-9baf-4150-b871-068b2563ba5e.md) · *markets*
+- [Estonia’s prime minister urges vast rise in Nato forces to defend Baltic states](863ab482-4d6b-49a8-8c9a-551e42292e2e.md) · *ft*
+- [Buffett’s money printer goes brrr](bb23a2e4-52a5-4e6c-909d-60f6c8d64fd0.md) · *markets*
+- [European credit funds hit by outflows of almost €14bn in first quarter](5d734a3d-8a50-4f7c-895d-23686fc2a8fd.md) · *markets* (equities)
+- [Goldman Sachs offers former partners exclusive access to ‘1869 fund’](5af8abf8-e866-4c27-bc54-dcefdaf5f5d0.md) · *markets*
+- [Web3 is yet to take off despite the hype](16eaf1b9-08fb-4454-a4eb-ac662cdd8590.md) · *markets* (technology)
+- [Starbucks baristas are oppressed by TikTok Frappuccinos](562eefc2-5842-4dc6-a07c-728f59f64cbc.md) · *ft*
+- [The secret life of fungi is weirder and wilder than you can imagine](148cfcdc-ce8b-42a1-b8c7-093f9c4f720d.md) · *ft*
+- [The lesson humble sea urchins offer about economic resilience](31d0f440-8337-45fc-8d52-fe27086fefb3.md) · *ft*
+- [Fee, Fi, FOI, fum: the tale of the FT’s inquiry into a Gupta guarantee](8b28195b-00af-439a-a9e3-dba45b500a72.md) · *alphaville*
+- [Venture trusts raise more than £1bn](efc30ab6-33e2-48d1-8692-5192bedd4b42.md) · *markets*
+- [BlackRock fails to win support for iShares ETF switch to ESG index](f3cb3e22-3ea4-4df1-9f5f-857334c75b10.md) · *markets*
+- [Military briefing: west raises effort to arm Ukraine as Donbas battle looms](c3c29382-0717-4a33-be1f-7f51e8bb314e.md) · *technology*
+- [Spac dealmakers sweeten terms to stem investor flight](5e1c8ecc-79ae-4cc9-8db7-0d81a6d9f7c0.md) · *markets*
+- [Will sanctions create a backlash against the dollar?](b7c33fcb-6c36-4d0f-b8a7-d772e2dddf10.md) · *ft*
+- [Navalny documentary maker: ‘He believes Putin will fall and he will run for president’](73a1a48c-e1b7-453f-a253-1ed163c87a68.md) · *ft*
+- [Recession whispers grow louder](ac117fab-86a3-4e9f-ad0c-0a4d3754f539.md) · *unhedged* (markets)
+- [Pat Matshikiza and Kippie Moeketsi: Tshona! — a reissued masterpiece](abc4b107-0d1a-456e-beb2-c778c5c09a7e.md) · *ft*
+- [Mitsuko Uchida lends pristine playing to Beethoven’s Diabelli Variations](6c916eb0-4c61-4987-aefe-2ca7dfce23fa.md) · *ft*
+- [Jeremy Pelt: Soundtrack — fresh melodies and modernist panache](3fbb07b3-d43a-4a37-b288-d813974f62d9.md) · *ft*
+- [Further reading](62915ffe-1b43-4f00-ba20-0342bae85b2c.md) · *alphaville*
+- [Federal Reserve’s wind-down of its balance sheet drags US stocks lower for the week](64fa2797-9c85-44cf-95f4-f573bc480790.md) · *markets* (equities)
+- [Shanghai residents warned about online posts over Covid lockdown](51fb765a-9cee-469d-a224-a17371354428.md) · *ft*
+- [The best independent coffee shops in the world: the readers’ picks](25f40c3b-ce11-413c-a056-1486fcfa37fa.md) · *ft*
+- [Destination chocolate – where to get your sugar fix](1df35f31-9d45-4cb5-814d-a3ca8fab7fc9.md) · *ft*
+- [Ferrexpo’s Ukraine iron ore exports continue despite port closure](642f8878-f08b-43c8-b735-2e5a4e2386d9.md) · *markets*
+- [Rishi Sunak’s wife says she will pay UK tax on all her earnings](ed018eb2-3955-4134-a2b0-8dcf727651bd.md) · *ft*
+- [Volvo Trucks to take $423mn hit after halting work in Russia](23fbf059-440b-440e-8d1f-c5e1f9727629.md) · *ft*
+- [World food prices hit new record on impact from Ukraine war](5212871a-d2d3-41ef-99fe-400ed33859e8.md) · *markets*
+- [The best upcoming auctions](d83ecdb2-7570-4553-98e4-12aae3c8953c.md) · *ft*
+- [The dawn of financial warfare](e7623cf3-8925-455b-a2e4-7b1e89debebb.md) · *alphaville* (markets)
+- [Julia Child brought to life in heartwarming, excruciatingly funny new series](231394d3-660e-4723-9b69-807dd93068c6.md) · *ft*
+- [Life on the edge of the world: making a home remote from society](ff04453e-77c6-4e9b-8eb3-b032bf3b0b64.md) · *ft*
+- [The home in 50 objects from around the world #24: bonsai](31453c1c-a47f-4419-a6eb-63dfe3d14c09.md) · *ft*
+- [Father John Misty mines the past on Chloë and the Next 20th Century](b744d53e-960c-444b-a47f-6df1eaa494d5.md) · *ft*
+- [Can modern furniture work in a 16th-century farmhouse?](4ce65f47-90eb-49b6-8ed4-63526aadb192.md) · *ft*
+- [I thought I disliked dogs. But it’s their owners I can’t take](7dde6e6c-053f-4be2-a5ce-8b87a149fc57.md) · *ft*
+- [Introducing Tech Tonic: The US/China Tech Race](f7efd523-640b-4087-91f7-03d967b47c86.md) · *ft*
+- [How stress ages both monkeys and humans](e61a94ed-2e85-4bd7-8181-cfd5430f9c5b.md) · *ft*
+- [FT Weekend Quiz: JRR Tolkien, ‘The Adventures of Tom Sawyer’ and Captain Marvel](b46b3fe8-f897-4a2c-9a08-2373b937e323.md) · *ft*
+- [FT Weekend Quiz solutions](017082c7-8991-4029-8a31-a2e3f73acffb.md) · *ft*
+- [What if Le Pen wins?](48098ceb-e019-4ff1-b684-381fff76b8d7.md) · *alphaville*
+- [Does Wet Leg’s debut album deserve the hype?](78fd7f65-dfde-43c1-99d5-979cafb8ec36.md) · *ft*
+- [Musk muscles into Twitter’s boardroom](af95fc61-447e-4d5e-bcd0-013ce74bd67d.md) · *markets* (ft-view, technology)
+- [Dozens dead after missile strike on railway station in east Ukraine town](1306d831-fa00-418a-a2f2-c23765ee0964.md) · *ft*
+- [FT Weekend Magazine Crossword Number 584](ba2eebc4-fa1b-49b5-82f6-c26abac56c9a.md) · *ft*
+- [Punishing start to the year for ESG investment](a1d1a346-d6bb-49a1-9918-abd80abdc0b6.md) · *markets*
+- [Adelphi Capital to become a family office after run of poor performance](60f83e05-97ff-439f-927f-7b727a82a640.md) · *markets*
+- [Police watchdog Tom Winsor: ‘I’ll arbitrate pretty much anything’](31cccea5-34b4-481d-8648-c688d0538753.md) · *ft*
+- [Container shipping rates are going mad again](8c3643c9-63bd-47cb-b80a-68f930f5404a.md) · *alphaville*
+- [Interesting ways with spring floral displays](c6ce7918-f094-4475-bba9-e10ef11916c9.md) · *ft*
+- [Countryside Living Special](50908f9b-0704-49a5-bf8e-31b04a7af43e.md) · *ft*
+- [Russia cuts interest rates to 17% to support shrinking economy](fdd90eb9-d85d-468a-86e3-bd5e6c570226.md) · *markets*
+- [Boris Johnson will survive partygate but this is not governing](0d7c93ad-8640-4a0a-b84f-a3267319f8bc.md) · *ft*
+- [Ithaca/Cambo: acquisition is well-timed but roadblocks remain](6b4e8584-d0bf-4027-a49e-3f25df13e576.md) · *markets* (lex)
+- [How the UK’s non-dom status works](81379a7a-5182-4845-b279-570b99406b5e.md) · *ft*
+- [Crédit Agricole/Banco BPM: stake build signals further Italian expansion](e3ac0c18-3310-4125-a367-4bcd4ab552c1.md) · *lex*
+- [Warsaw summons French ambassador after Macron calls Polish PM ‘anti-Semite’](c279ba21-35a0-4a7e-a8a8-5128527c55e0.md) · *ft*
+- [No more strife on the ocean wave? Cruise companies bet on bounceback](c8c04993-c1c1-43a9-9f32-e57f40419fad.md) · *ft*
+- [Germany to provide €100bn in loans to energy groups hit by Ukraine war](18dfd672-ce82-454c-b28b-62b3511eb054.md) · *ft*
+- [War crimes in Ukraine: the campaign to hold Russia to account](2e67861d-f880-48c4-a11a-9bbe62be9a73.md) · *ft*
+- [Goldman shareholders urged to vote against executive bonuses](f948857e-4e0f-4275-a53c-011238e1f9c3.md) · *ft*
+- [Why nothing compares with a rural garden](c8edc106-70db-418e-9704-d2979c23b479.md) · *ft*
+- [CEOs must change their ways before the next corporate scandal breaks](a67c4ce3-c339-43e2-bb76-d74d4feb0879.md) · *ft*
+- [NatWest executive pay plan under fire from proxy adviser](180dab2e-5ab8-4609-b34e-df76615e4e47.md) · *ft*
+- [Directors’ Deals: Capital executive cuts stake](4a490a8b-a926-413a-abc0-584b7989edfa.md) · *ft*
+- [Investors’ Chronicle: Hilton Food, Lookers, Belvoir](a26096d4-f889-40f7-8475-8831bdb7a4dd.md) · *ft*
+- [Thousands admit not paying UK tax on overseas assets](44d583d9-83a0-4831-94c2-004f16aae873.md) · *ft*
+- [World food prices surge as Ukraine warns on harvest declines](5c4ba6c0-bea0-4307-89e1-16875dfd7831.md) · *ft*
+- [VinFast: IPO hopes may not electrify investors](200c4946-ab7a-407c-8bdf-e3d4cf2f765a.md) · *markets* (lex)
+- [The horror of the Kramatorsk station attack](03e61e87-de96-4111-ae1e-42bc85687b54.md) · *ft-view*
+- [The chancellor, his wife and non-dom revelations](54d6148d-ebbf-4042-82b1-4b2d17231d69.md) · *ft-view*
+- [Peter Thiel turns up his tirade against crypto foes](21661a9f-8611-4694-bba0-751213290d61.md) · *technology*
+- [Claridge’s owner removes directors in row over stake value](4e9a65ef-06b6-4f32-bc5d-49989afd60e6.md) · *ft*
+- [LME chief calls for scrutiny of private deals in nickel probes](c1520507-1b4a-4f41-b016-d01d7acaea8b.md) · *markets*
+- [Letter: The convertible to top-up a petrolhead’s panache](7698a1c1-bddc-4486-a83c-76ec3be205c1.md) · *ft*
+- [Letter: Invertebrates invariably face the climate threat too](24723a9e-e5a3-4b17-b688-39170d7b4e9a.md) · *ft*
+- [Letter: Bothy with a padlock that charges for a bed, really?](7742ed02-7f08-4bd5-bcc4-e0a81cde380d.md) · *ft*
+- [Letter: Who better to represent Twitter’s activist investors?](278896dd-72b6-4524-8930-61535d9f909f.md) · *ft*
+- [Letter: A botanical memoir about much more than gardening](8f89bccf-700c-4337-917f-3d0270ccd6ea.md) · *ft*
+- [Letter: Vatican City State is, but Kaliningrad Oblast is not](02f2894b-0916-4297-abc8-5bb59a70bb9c.md) · *ft*
+- [Letter: Ukraine tragedy resonates for Holocaust survivors](481e6fee-d27f-4c02-bf0d-30389383ccca.md) · *ft*
+- [Letter: Sunflowers are the perfect symbol of our solidarity](667de9b3-d4dc-43b9-8aa8-d767dfd7c2f9.md) · *ft*
+- [Letter: Putting the Oscars incident on the psychiatrist’s couch](38bcc010-3c0f-47bf-b321-8ce82d4884cc.md) · *ft*
+- [Correction: Chipping Norton and Cirencester properties](7cd619cc-8d20-4e70-a40e-7c7ba54dc7b1.md) · *ft*
+- [A love letter to The Wolseley](587ad37a-9641-40df-bc21-75c02aae7c85.md) · *ft*
+- [A slap in the face for psychobabble](4ada5df5-cbea-40c2-83d3-fd6b8e91a806.md) · *ft*
+- [Surging costs hard to swallow for makers of the humble BLT](1ec13ce3-ef63-430b-bf64-2b78022185b9.md) · *ft*
+- [FT Crossword: Number 17,065](1c04253b-fcf6-4760-8c05-7bde359cb474.md) · *ft*

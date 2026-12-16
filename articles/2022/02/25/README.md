@@ -1,6 +1,6 @@
 # 2022-02-25
 
-144 articles · [February 2022](../README.md)
+153 articles · [February 2022](../README.md)
 
 - [Letter: German energy policy is a ‘butterfly effect’ case study](51051688-3e76-4375-a0c3-38d78c3e6c6e.md) · *ft*
 - [Letter: Renewables must replace gas as geopolitical priority](e2710513-8859-4ab0-a11d-c9daebf7b131.md) · *ft*
@@ -8,6 +8,7 @@
 - [Letter: A question for banks and for business schools](b5161767-16d9-44ff-9529-0a78d44bf47a.md) · *ft*
 - [Call for special UK ‘rape courts’ to tackle 2-year wait for trial](507bc29f-1dc4-494a-8f59-a50070fd803e.md) · *ft*
 - [£1.9bn youth employment scheme failed to deliver, say MPs](63c731ce-c469-47d8-9b3b-f73cbb527e1b.md) · *ft*
+- [UK spending watchdog calls on government to provide ‘sustainable’ vaccine plan](11f4859e-5321-450c-a694-62c637640577.md) · *ft*
 - [UK consumer confidence plunges as surging living costs take toll](8d4a29e6-4bef-4c52-92c4-ab588f6af51f.md) · *ft*
 - [Beyond Meat takes a beating as plant-based sector reports slowing sales](9ccf053a-e710-462f-9a8e-1dd0db13a523.md) · *ft*
 - [Short on South Korea biotech company turns into $1bn trader nightmare](cc21e7b9-f931-4481-a82b-4ed892aa9e10.md) · *markets* (equities)
@@ -15,6 +16,7 @@
 - [Letter: Inflation is always a monetary phenomenon](2be31606-0476-4c35-943c-177dec908f6e.md) · *martin-wolf*
 - [Letter: Where are the Brexit ‘hard truths’ in the IMF report?](c1a9c10a-c26c-4e99-a9cd-f6ad091dcd9c.md) · *ft*
 - [Calls for City of London to distance itself from dirty Russian money as Putin invades Ukraine](d44874da-cfe1-43d4-87c2-eb6554856390.md) · *ft*
+- [US and European stocks rise as traders weigh effect of sanctions on global economy](1ba0169b-9345-4ff5-b7f5-88449a8a5e21.md) · *markets* (equities)
 - [Letter: Algos hold a mirror to our management biases](7179d4b9-c08f-4010-b882-71e3028110ae.md) · *ft*
 - [Letter: Defining sustainability is a challenge for investors](41b82ca4-5ed7-44ec-b7ff-fbc419005279.md) · *ft*
 - [Letter: Clarifying the origins of the Man City fans’ chant](e60eafcd-6541-46d5-9329-4ed783bb41d5.md) · *ft*
@@ -40,6 +42,7 @@
 - [War in Ukraine shocks markets](d096c196-10ce-48ca-8335-3bae56d1d2a0.md) · *ft*
 - [Private equity groups launch education philanthropy fund](31287b64-443e-4560-8da7-fd8aea03d9dd.md) · *markets*
 - [Why do some great ideas just fail to scale?](ad2e7264-b485-4a41-af0f-c59844daf722.md) · *ft*
+- [We Need Snowflakes — the case for the sensitive and the offended](06d493ed-22d2-464a-bc08-100cfa589f73.md) · *ft*
 - [Taxpayers ‘waiting months’ for refunds from HMRC](7a5f3fda-2c37-4b9d-82f0-878d5c1c9670.md) · *ft*
 - [Student loans: Should the Bank of Mum and Dad step in?](457f32fe-4187-4ea9-8fdc-55503407da1c.md) · *ft*
 - [Cryptocurrencies/Coinbase: revenues rise but bitcoin’s risky asset status hurts](73622cb1-ecf8-4ad5-987e-cbcbb1a1530e.md) · *markets* (lex)
@@ -65,10 +68,12 @@
 - [Shortcuts: troglodyte luxury on Serifos](28732c2c-6ffc-4ae3-90d7-dbbf72041832.md) · *ft*
 - [Jupiter fails to stem client exodus after third year of net withdrawals](bd64fbcd-0a1b-4aee-807d-62422fd6392b.md) · *markets*
 - [We Were Young — a timely tale of a Dublin drifter](4efba50e-d0ac-4aae-b319-b4c37df79397.md) · *ft*
+- [John Lewis to drop ‘never knowingly undersold’ pledge](162ac6ae-024e-45c2-997f-26e4860b8b77.md) · *ft*
 - [FT Weekend Quiz solutions](821baf62-53b9-448d-b1b8-30b3945469b3.md) · *ft*
 - [The ancient craft of coppicing](19d785fd-700b-4503-a3d1-2f5116aeada0.md) · *ft*
 - [The home in 50 objects from around the world #18: Chinese Kitchen God](bf60f243-6a1b-4ee8-8ed5-bad7369faaa5.md) · *ft*
 - [Turn your barn into a gym? I’m yet to be converted](9462f149-806a-4dbe-9726-ba454172a31d.md) · *ft*
+- [FT Weekend Quiz: Dix-Hallpike test, Caesar’s wife and the Confiteor](0e37805f-a02e-4bd8-afed-7099ec30aaea.md) · *ft*
 - [FT Weekend Magazine Crossword Number 578](3e291e8e-93ab-403d-83d1-83e6ef3f0338.md) · *ft*
 - [The poem: ‘Mr Hill and me’, by Alison Brackenbury](bcb18cd6-b5fc-462b-bb29-41b679bb0d54.md) · *ft*
 - [Uefa seeks end to Gazprom deal after stripping Russia of Champions League final](54bd2f74-c8f0-4bbb-a191-9c00b66d0487.md) · *ft*
@@ -99,6 +104,7 @@
 - [‘No one needs this except Putin’: Russians take to streets to protest against Ukraine war](f7a0049c-95ad-4b63-b872-56919c5c506e.md) · *ft*
 - [Porsche: on a winding road to its IPO](6a858647-0e39-4fad-9ca3-9cb70ff34f23.md) · *markets* (lex)
 - [The crisis in Ukraine adds a further dose of uncertainty to markets](daa66e5b-be6a-4799-81ee-6085bb396ebf.md) · *markets* (equities)
+- [Rates rise on UK mortgages as lenders look to inflation fallout](2a06afd5-c052-4435-a86d-3989a9ea4e04.md) · *ft*
 - [London’s transport network given temporary funding settlement](9ff97979-9976-4d18-bf81-6f043b8e9664.md) · *ft*
 - [SEC proposes new short selling disclosure rule](f75a4c7a-9564-438b-82d3-83b957dc38e8.md) · *markets* (equities)
 - [What if Donald Trump were still president?](8e43e441-0def-4e49-8709-64b0a0eefc22.md) · *ft*
@@ -107,6 +113,7 @@
 - [Amanda Seyfried stars as disgraced entrepreneur Elizabeth Holmes in The Dropout](ae4b1589-33ff-4397-81f8-24112d8c75b2.md) · *ft*
 - [Goldman Sachs discloses probe into record-keeping practices](b6a9ff67-84c3-443a-80f4-1ffc708e073e.md) · *markets*
 - [EU industry warns on prices as Ukraine crisis drives up energy costs](e5d09dda-e001-44fa-bf59-9c157a703631.md) · *markets*
+- [PwC fined over exam cheating involving 1,100 of its auditors](2e246b48-a6a9-4dc6-b4fb-136b62ab3a3a.md) · *markets*
 - [BP under pressure over ties to Rosneft and fuel supplies to Russian army](24ee9fcb-0ee5-4487-9185-0bc12b6fde0c.md) · *markets*
 - [Nato alarmed by Belarus role in Ukraine assault](875bd999-1feb-4e2d-9455-30653a63a071.md) · *ft*
 - [Investors’ Chronicle: Unite, Hargreaves Lansdown, Rio Tinto](6a5607ff-df02-4aba-9edc-7dd62b8bcb15.md) · *markets* (equities)
@@ -114,6 +121,7 @@
 - [Ukraine conflict raises the possibility of stagflation](615b5680-5206-48de-ab08-83ee62daf149.md) · *markets* (ft-view)
 - [Directors’ Deals: Semiconductor boss chips in to increase stake](14ee94d9-80ad-4f6a-8e1a-a4b60e38565f.md) · *ft*
 - [Cold market logic kicks in after Putin blindsides fund pros](b72b63a8-1d31-4dce-a3ea-cbd1973550fb.md) · *markets*
+- [Russia’s invasion of Ukraine threatens global recovery](237b8d3f-1721-4fc1-80f1-5424242ae512.md) · *ft*
 - [J&J can proceed with controversial bankruptcy strategy, judge rules](4bff8f60-8fdd-4e52-aaaf-5ada92d4311d.md) · *ft*
 - [BoE signals ‘very gradual’ approach to quantitative tightening](67aa9433-db2b-400a-90cd-2019b404f8eb.md) · *ft*
 - [A tragedy for Ukraine and all of Europe](77d3689d-efd4-473e-99e6-1ea6f56b7d7f.md) · *ft-view*
@@ -133,6 +141,7 @@
 - [Letter: Saving the planet is like a medieval indulgence](5cdc1cf8-5c50-466a-95b6-302d20288d25.md) · *ft*
 - [Letter: America’s foreign policy guru would be appalled](fabec169-8676-4fc5-a0f4-3d2f342ee8bf.md) · *ft*
 - [Letter: Intergenerational fairness is nothing but a sound bite](19c64aca-5777-497d-b09d-7279837181c4.md) · *ft*
+- [Letter: Don’t pick a bone with a Smithfield meat trader](0384dc9e-70db-4bad-9fc5-e0e480fd70df.md) · *ft*
 - [Letter: Elizabeth R may be shy but is not retiring](cfe13b06-fc8a-49f5-96f3-7c11381f960f.md) · *ft*
 - [Letter: How Descartes’ dualistic model still drives modern medicine](472e1bc4-6b21-48be-9a69-d6c4fce92195.md) · *ft*
 - [Jeddah demolitions prove divisive as Saudi Arabia steps up reforms](e244c5d5-a02e-4083-8608-4cf39fef0f02.md) · *ft*

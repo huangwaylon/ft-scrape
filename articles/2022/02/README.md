@@ -1,15 +1,15 @@
 # February 2022
 
-3786 articles · [2022](../README.md) · [manifest.jsonl](manifest.jsonl)
+3847 articles · [2022](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
-| [2022-02-28](28/) | 265 |
-| [2022-02-27](27/) | 91 |
-| [2022-02-26](26/) | 88 |
-| [2022-02-25](25/) | 144 |
-| [2022-02-24](24/) | 187 |
-| [2022-02-23](23/) | 195 |
+| [2022-02-28](28/) | 278 |
+| [2022-02-27](27/) | 108 |
+| [2022-02-26](26/) | 96 |
+| [2022-02-25](25/) | 153 |
+| [2022-02-24](24/) | 196 |
+| [2022-02-23](23/) | 200 |
 | [2022-02-22](22/) | 140 |
 | [2022-02-21](21/) | 143 |
 | [2022-02-20](20/) | 83 |
@@ -33,6 +33,6 @@
 | [2022-02-02](02/) | 174 |
 | [2022-02-01](01/) | 160 |
 
-**By section** (an article can be in several): (none) 2917 · markets 513 · technology 246 · lex 114 · equities 109 · alphaville 48 · ft-view 46 · martin-wolf 29 · gillian-tett 29 · unhedged 17
+**By section** (an article can be in several): (none) 2973 · markets 516 · technology 248 · lex 114 · equities 110 · alphaville 48 · ft-view 46 · martin-wolf 29 · gillian-tett 29 · unhedged 17
 
-**By source**: sweep 3786
+**By source**: sweep 3847

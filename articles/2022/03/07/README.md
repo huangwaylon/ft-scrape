@@ -1,6 +1,6 @@
 # 2022-03-07
 
-157 articles · [March 2022](../README.md)
+163 articles · [March 2022](../README.md)
 
 - [Letter: Why Nato assurances on troops is missing the point](5fc3c3d8-f616-4183-8b6d-1ec2bfe31d34.md) · *martin-wolf*
 - [Letter: BBC frontline reporters exemplify UK soft power](73336de0-8c54-4e8b-adb3-34e5eac3263b.md) · *ft*
@@ -145,9 +145,15 @@
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](9e90ea3d-84b5-4ffe-b014-8e7689a43ea5.md) · *ft*
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](a29d2d7d-fb07-4976-bd76-45100df07bbf.md) · *ft*
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](aa8fc095-6665-4600-8d38-1b68558ea5c9.md) · *ft*
+- [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](ab5f29cd-4917-40e6-abea-7afae6aa50a5.md) · *ft*
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](ab888337-1e49-44d7-ac7f-91106960b977.md) · *ft*
+- [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](aff0d658-36d2-42f8-9b43-c5b922aeedeb.md) · *ft*
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](b243afa4-b71d-4c06-8dfb-675620096daa.md) · *ft*
+- [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](b56cdb87-4f32-4bb8-badc-39c946bafef0.md) · *ft*
+- [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](b61ce811-129e-4f7d-877b-da39c9bfccce.md) · *ft*
+- [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](b6e8a042-c954-4e46-b4a4-3428f2b7336e.md) · *ft*
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](c1ab14e2-8ec5-4b2f-a528-ef08df1eb35f.md) · *ft*
+- [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](c6e5809a-01ef-4f26-a2c4-dfe7c8063e71.md) · *ft*
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](ca08772b-10b9-4057-965b-4f7397635486.md) · *ft*
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](cb291652-86e2-4a6f-9416-c357aa4e2e9b.md) · *ft*
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](d44f4f9c-e290-47f3-9c4d-ee725f60ac6d.md) · *ft*

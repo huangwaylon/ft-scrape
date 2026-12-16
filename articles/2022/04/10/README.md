@@ -1,0 +1,72 @@
+# 2022-04-10
+
+68 articles · [April 2022](../README.md)
+
+- [Japan’s titanium makers expected to gain more US business from Ukraine war](c8a3d527-0348-498f-b31c-9a12d978e03c.md) · *markets*
+- [Trump backs Mehmet Oz in closely watched Pennsylvania Senate race](360f3d59-aea0-4646-87fe-1a0d8c99759e.md) · *ft*
+- [US-China Tech Race: Spies and Lies (Part Two)](ea77705d-25b7-4b7c-a8a3-33883f99e23f.md) · *ft*
+- [How Kyiv was saved by Ukrainian ingenuity as well as Russian blunders](e87fdc60-0d5e-4d39-93c6-7cfd22f770e8.md) · *ft*
+- [Wrightbus’s Buta Atwal: ‘It was a big risk at the time: this isn’t Tesla’](a4cacdbc-b2a6-4bf5-b906-e347140c3137.md) · *ft*
+- [Mental health crisis lies ahead for Ukrainians ravaged by war](c5a233b3-12b9-4813-882c-4580dbd7e711.md) · *ft*
+- [Climate change A to Z: latest - NCQG](c617f52a-b46a-4581-8b66-8d92f672f77c.md) · *ft*
+- [Scott Morrison calls election in Australia on May 21](19cd7cb2-8df4-4517-97ef-ca2823994e8a.md) · *ft*
+- [Locked-down Shanghai residents demand food as Covid hits record level](0fb2d57e-92d3-4d26-a0b1-a681727b0515.md) · *ft*
+- [BBC/diversity: working class heroes are in the eye of the beholder](8ceff340-f679-49e4-a781-d7a1e4357aea.md) · *lex*
+- [France votes in landmark presidential election](b73c0841-4c12-4e40-bfff-5f77b25fd6d8.md) · *ft*
+- [Halifax to offer five-year fixed mortgages at cheaper rates than two-year home loans](c79c7c2d-bfc7-4dbb-b102-1d1995b2f8fd.md) · *ft*
+- [Adviser to Lula’s party urges overhaul of fiscal rules to raise spending in Brazil](f6b1c1e7-eefd-4965-bdee-ccd207326b45.md) · *ft*
+- [Demand for Covid vaccines falls amid waning appetite for booster shots](9ac9f8fc-1ab3-4cb2-81bf-259ba612f600.md) · *ft*
+- [Contrarian fund manager cautions against writing off Russia assets](54caa6d7-39b5-4be9-94bc-2621bb8c3d0a.md) · *markets*
+- [UK and France reach truce over fishing licence dispute](f4472c2d-a0ad-41f9-98c1-54c13df81aba.md) · *ft*
+- [Ukraine needs an ambitious new Marshall Plan from Europe](39912ad6-c542-40b3-a254-27f5490f4e77.md) · *ft*
+- [Scandal-hit Met signals wider problem in British policing](810b4603-0cd3-4595-adfb-3123454513f8.md) · *ft*
+- [Inverted US yield curve is not always gloomy for stocks](38c034cd-aa1a-45f8-8c19-246a91ab6f11.md) · *markets* (equities)
+- [London house prices rise at fastest rate since 2016](8ca87089-9e9c-405f-a051-74928ee55465.md) · *ft*
+- [UK chancellor invites government to review his interests](4c225e8d-edcf-4e09-a69f-10044837ed34.md) · *ft*
+- [Pursuit of profit bodes ill for US healthcare](4aed2bc5-6bcb-4938-b565-d69031311f8a.md) · *markets*
+- [Oil and gas revenues give Russia’s economy $3.4bn cushion](b46d0acb-4d4c-4cd2-80a3-3003ca3a0021.md) · *markets*
+- [The UK energy strategy is both cowardly and incoherent](3fe73617-5f8f-4b70-8856-ca53e2ec92b3.md) · *markets*
+- [Further sanctions debate and busy data week in run-up to Easter](00e013e0-b330-45c9-97b8-f3fd369939f9.md) · *ft*
+- [Meat industry calls on government to end Channel crossing delays](3d622e0f-0993-42a4-a05c-383bc2ffd0f0.md) · *ft*
+- [EU countries remain at loggerheads over Russian energy ban](540807a8-0e3e-4843-9aee-25b65a724217.md) · *markets*
+- [Austrian chancellor Karl Nehammer to meet Vladimir Putin in Moscow](a188a9e5-958f-49ab-9503-7ed4a9423bc9.md) · *ft*
+- [US banks set for big hit to revenues as dealmaking dries up](a1f73759-4ebb-42e7-9ae2-382ae84d8b90.md) · *ft*
+- [Emmanuel Macron to face Marine Le Pen in French election run-off](eed614b1-932a-48fb-8cb2-5c1cd946f07c.md) · *ft*
+- [Macron faces the fight of his life to win France’s presidential election](d18fe1de-83e5-4eb4-ab90-a483b41d27d5.md) · *ft*
+- [Ukraine calls on commodity traders to stop handling Russian oil](ff9208bd-182e-439b-885e-ee6bf2c89e8e.md) · *markets*
+- [Letter: Russia’s counter-narratives owe much to its media](4ae08065-ebe9-470c-8c9c-afdcc985339e.md) · *ft*
+- [Letter: What worries China most is democracy, not Covid](a70c6546-b235-4296-bb54-e3220c280d3a.md) · *ft*
+- [Letter: Hong Kong sees grim sea change in basic rights](4228eaf9-3e73-4e89-b2cf-9203aa101ef9.md) · *ft*
+- [A day of design inspiration in Singapore with hotelier Gaurang Jhunjhnuwala](a72c7f16-667e-41e9-bab6-1a4d26d137ce.md) · *ft*
+- [UK health bosses accuse government of ‘abandoning interest’ in Covid](ccce4f95-b09b-4611-81cd-d0c583e4ba7b.md) · *ft*
+- [Rematch for the Elysée: Emmanuel Macron battles to hold ‘republican front’ against Marine Le Pen](164a5f81-712f-482c-8369-7c8ca22dcfb0.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](07be91b5-253a-4cbd-9e1f-ac6bafff84f8.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](10dc4143-e7ba-41cf-82a1-caf89b78f319.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](2056fa4c-80f1-49e3-8e44-068dbec3d396.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](22c90910-5762-4a25-9d73-8ecd53d4c4f5.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](2b36ebfa-0021-4f3e-aa32-f74898b1bc2a.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](3a9f731c-81e3-4d8a-91b3-451d633d9b60.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](40c7798a-ef80-4176-91ce-7af804d61fc6.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](437e06e2-1778-492d-bc34-d22cf0e9478e.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](49ffa126-6afe-4871-8225-87190425cd46.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](4fa6248e-db6a-44a7-8a83-de4179ee1ffa.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](5163bc57-541f-4565-b306-6ec4818217c6.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](55f473f8-f5a8-4368-93dd-dfe0d2f1cebd.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](56df1dc0-6cf3-41f8-a644-d44be5085ee8.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](627662dc-19e5-49dc-91bd-da4c0622019f.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](66a22e0c-2fd9-4915-bc66-3aa654e9cd25.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](6a768bcd-3f62-430e-be39-1287050fa66a.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](6ca4a994-62a7-44e1-8024-a58e24854cfc.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](77221d1c-1b95-4955-a875-a0ab8bd35830.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](8047fc37-5a97-4b38-b69a-59b625a1b375.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](80a6e648-2859-4ca1-a3df-fec95e9d8966.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](86f530f5-0215-4d65-bfb7-0681d102511d.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](8bf6fae4-d6db-4cff-8b60-976ac8405c96.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](91066e19-f99c-4dbb-90fe-20ffafebbf1f.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](9a4c235d-5382-40f9-8314-e0c19152ac92.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](9d6c0659-283d-4ebf-9f9a-c0a01cec35f3.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](a600f8e6-05ce-4cd5-b96b-254b61dc3adb.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](ac25de89-66ec-4251-a4fd-5b7727afa759.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](af7a4ecf-ff28-45fe-be19-064d29033b33.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](e5f3a7cf-dc4d-40de-80bf-7cc64ec23cd5.md) · *ft*
+- [Live news updates from April 11: US and Kyiv warn that Russia is preparing for new offensive in Donbas, Musk declines to join Twitter board](fec7d1f8-8fb1-4655-8210-414f623a87c5.md) · *ft*

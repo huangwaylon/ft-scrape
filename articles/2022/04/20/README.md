@@ -1,0 +1,58 @@
+# 2022-04-20
+
+54 articles · [April 2022](../README.md)
+
+- [Ennio Morricone: who was the man behind the film music?](a9b44f9a-15f3-48bf-a574-455f030e7bea.md) · *ft*
+- [Mayerling remade — how a classic ballet gained a new lease of life](936208dc-3730-42ca-8e01-724b0bee914d.md) · *ft*
+- [Amazon: physical stores are the messy lab that may yield disruption](eccec511-f278-44f1-b528-71164f933404.md) · *lex* (technology)
+- [Breaking the ice — by cruise ship to the North Pole](d54d0ac6-cf74-469f-a20b-f34d8e49fe29.md) · *ft*
+- [Russia reaps reward of domestic payment system after Visa and Mastercard withdraw](0bdef21b-426e-4e98-9a25-998c9bad500c.md) · *ft*
+- [Principal Global Investors to convert six passive ETFs to active strategies](fd8a9e80-2c27-46b9-8a9d-6555adfe1d64.md) · *markets*
+- [More than 200,000 workers in Russia still on western payrolls](8224f945-fe95-4060-a440-9016b48c364d.md) · *ft*
+- [Baby bust: Can policymakers boost dwindling world fertility rates?](530cde70-eea2-47ff-8b4e-5efa8b9630d5.md) · *ft*
+- [Who will back Elon Musk?](44cec20f-d53c-4df0-ad81-8c971769cd58.md) · *technology*
+- [Who will back Elon Musk?](40d29154-07b0-4aef-b0b9-e3ffa18a4ab9.md) · *ft*
+- [Further reading](0b606a83-6e45-4713-a6c7-a91a39915119.md) · *alphaville*
+- [KKR-led group launches $15bn bid for Australia’s biggest hospital company](ee5553e3-5d5c-4fbb-af4b-72dd9be0ef0a.md) · *markets*
+- [Le Pen seeks to turn the tide in Macron rematch](fb7c8660-1f20-40b1-bff1-35e03fc1c3f2.md) · *ft*
+- [Petropavlovsk hit with demand for almost $300mn from Gazprombank](912bb4c7-88bf-4893-a6ce-39c67b0a4fc5.md) · *markets*
+- [Fictions of Emancipation: Carpeaux Recast at the Met — sex and slavery](adea1199-9d5c-47aa-830c-6780ed2e1b68.md) · *ft*
+- [Boris Johnson’s defence allows Tory MPs to delay making a risky decision](d113654f-0ba1-4fa6-89a9-801b3bae5d90.md) · *ft*
+- [Ukraine to open humanitarian corridor in Mariupol](f778e4d9-a1f9-4cec-a087-de5dab09b41b.md) · *ft*
+- [Celery, prawn and bottarga salad — a Rowley Leigh recipe](04a2d0d0-335a-459c-b394-95f753da2351.md) · *ft*
+- [Momentum builds for Sweden to join Nato](84565436-3be8-4362-ad01-0a28c04e71bb.md) · *ft*
+- [Fiscal relief from inflation is transitory, IMF says](acaa58de-0739-4e51-a28c-c891a420a25c.md) · *ft*
+- [Rio Tinto’s flagship iron ore mines report weak start to year](d7ab2973-b574-454b-af25-c8cd54f8294d.md) · *markets*
+- [Winslow Homer: Crosscurrents — America’s powerful painter of rage and fate](3c2e06c2-8ff6-4388-a3aa-8fd15f8c8c7b.md) · *ft*
+- [Mexico nationalises lithium in populist president’s push to extend state control](5e579b31-c6f0-4911-899a-e2894240ad85.md) · *markets*
+- [Boris Johnson and Narendra Modi to avoid Ukraine in UK-India trade talks](d2b1bd03-26e0-4811-acfc-4c11acbd0ac5.md) · *ft*
+- [Petershill: Goldman vehicle can close value gap with better disclosure](b62eea24-d02c-40a3-9f01-2d6f6bffcec1.md) · *markets* (lex)
+- [What is the toll of pulling the trigger from 1,900km away?](8fe46aa2-0923-4476-b73b-dd0eeda0f97b.md) · *gillian-tett*
+- [China’s never-ending story](b58a1489-5d66-4a55-bd98-1dea0715b2c3.md) · *alphaville*
+- [Student frustration mounts as UK university disruption drags on](04f07b0a-9a84-48a7-8e5c-08c2851d59ff.md) · *ft*
+- [Citi’s doomy view of rising interest rates](df827ba5-2c2f-43da-a8f7-683124e50086.md) · *alphaville*
+- [The future of hiring is all about skills](cdb81249-600d-452d-a502-5158a62e798c.md) · *ft*
+- [Ukraine needs $15bn over next three months, says IMF](c8352eac-f7a6-44e6-b7ad-55c25818f913.md) · *ft*
+- [Novavax publishes positive initial data for first combined Covid and flu vaccine](bf129ee9-e5f6-435d-9b0c-7c0a1c3f3e47.md) · *ft*
+- [Tennis divided as Wimbledon bans stars from Russia and Belarus](c372305c-a6ee-4a5d-aa77-51ded7676bca.md) · *ft*
+- [There’s nothing wrong with getting nostalgic now and again](e36663b0-7b1b-4cc3-9c41-614203c5a65e.md) · *ft*
+- [Twitter gives Elon Musk a bitter pill to swallow](fe1f683d-fe8f-4d3a-82b9-d3ac1056e8da.md) · *ft-view* (technology)
+- [Britain threatened with summer of rail chaos as RMT calls strike ballot](0a1db770-645e-48ea-b190-d0cd20d669fb.md) · *ft*
+- [Boris Johnson vows to lead Tories into next election](a2d01652-9226-450e-a38a-c570359d33e0.md) · *ft*
+- [Correction: Port of Rotterdam](e82bf1f7-b819-4580-a654-92001e7f8931.md) · *ft*
+- [Bill Ackman cancels Netflix](36c96d6d-a4df-4b89-8cd7-48bac2983dba.md) · *alphaville*
+- [FT Crossword: Number 17,074](ce9c43f3-665a-432a-942a-e92023b549bf.md) · *ft*
+- [Live news updates from April 21: Russia claims ‘liberation’ of Mariupol despite fighters persisting at steelworks, Musk reveals financing package for Twitter bid](0aa36ec4-a97f-49ae-b476-717302c2bd98.md) · *ft*
+- [Live news updates from April 21: Russia claims ‘liberation’ of Mariupol despite fighters persisting at steelworks, Musk reveals financing package for Twitter bid](2329ab81-2c7d-49c9-9b0e-a33729a2f396.md) · *ft*
+- [Live news updates from April 21: Russia claims ‘liberation’ of Mariupol despite fighters persisting at steelworks, Musk reveals financing package for Twitter bid](2876cc62-2d1a-4e2a-87e3-fb4f30993330.md) · *ft*
+- [Live news updates from April 21: Russia claims ‘liberation’ of Mariupol despite fighters persisting at steelworks, Musk reveals financing package for Twitter bid](2bf33886-86fd-4015-8908-3f158d0eb44c.md) · *ft*
+- [Live news updates from April 21: Russia claims ‘liberation’ of Mariupol despite fighters persisting at steelworks, Musk reveals financing package for Twitter bid](32a689c3-0d32-42d6-83a4-e27486c5374c.md) · *ft*
+- [Live news updates from April 21: Russia claims ‘liberation’ of Mariupol despite fighters persisting at steelworks, Musk reveals financing package for Twitter bid](49daef3e-3a6f-4fdf-9a03-35536ab8f4dc.md) · *ft*
+- [Live news updates from April 21: Russia claims ‘liberation’ of Mariupol despite fighters persisting at steelworks, Musk reveals financing package for Twitter bid](539387d8-46e9-4be2-ae49-1925aead3e68.md) · *ft*
+- [Live news updates from April 21: Russia claims ‘liberation’ of Mariupol despite fighters persisting at steelworks, Musk reveals financing package for Twitter bid](738bb30b-a0b8-4a60-90c6-6c3714ee8f5f.md) · *ft*
+- [Live news updates from April 21: Russia claims ‘liberation’ of Mariupol despite fighters persisting at steelworks, Musk reveals financing package for Twitter bid](79a24b50-34d5-47a7-9d85-c7894057dd13.md) · *ft*
+- [Live news updates from April 21: Russia claims ‘liberation’ of Mariupol despite fighters persisting at steelworks, Musk reveals financing package for Twitter bid](b8881deb-5578-4542-8831-4bb1789b9fac.md) · *ft*
+- [Live news updates from April 21: Russia claims ‘liberation’ of Mariupol despite fighters persisting at steelworks, Musk reveals financing package for Twitter bid](da8546d4-f4c9-42e1-8ffd-2765945b0161.md) · *ft*
+- [Live news updates from April 21: Russia claims ‘liberation’ of Mariupol despite fighters persisting at steelworks, Musk reveals financing package for Twitter bid](f10bd280-d674-4244-a0a7-3b1dd823afbe.md) · *ft*
+- [Live news updates from April 21: Russia claims ‘liberation’ of Mariupol despite fighters persisting at steelworks, Musk reveals financing package for Twitter bid](f1ba7c31-a040-4de7-9399-9245950f028e.md) · *ft*
+- [Delta and United lift restrictions on flyers barred over mask violations](3ce86fab-d644-43be-9639-479a5aa62c88.md) · *ft*

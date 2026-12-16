@@ -1,8 +1,10 @@
 # 2022-03-20
 
-63 articles · [March 2022](../README.md)
+79 articles · [March 2022](../README.md)
 
 - [Chinese market rally disguises concerns over deglobalisation](88952aee-d0e4-4952-9b11-f93ef610a0ca.md) · *markets* (equities)
+- [Japanese start-up wants to cause real-life pain in the metaverse](4be5677b-bc03-4e46-bbbb-68074e8dda6c.md) · *technology*
+- [Five destinations for happy glamping](3683aace-1f59-4173-aee0-a95b50d39138.md) · *ft*
 - [The strange death of the salutation](5ae2fa7a-7441-4f1d-9de3-4494b1ca4464.md) · *ft*
 - [EU rises to the challenge of taking in millions of Ukraine war refugees](8234f0e6-e5b0-4b9a-8f5f-9f1de72e8808.md) · *ft*
 - [PureGym chief: keeping faith in the business model](d61e26da-a1dc-4c5d-bdd6-eefc0a916e4e.md) · *ft*
@@ -18,10 +20,12 @@
 - [Will UK inflation hit a fresh multi-decade high?](61b08a31-79e0-4faf-94ab-309a186f5de2.md) · *ft*
 - [‘Altnets’ take on incumbents in fight for UK fibre broadband customers](098513d5-681c-47f2-be20-ba0bba4cb15f.md) · *ft*
 - [Will López Obrador’s new Mexico City airport take off?](25766365-164f-490e-829f-934ff257b51e.md) · *ft*
+- [US banks take $4.6bn revenue hit from equity raising drought](31dcd748-26d2-4f7a-ad3d-a3efc05c0f25.md) · *markets* (equities)
 - [Levels of fear in markets start to return to normal](53db5df0-91d8-4676-9b95-c254ffe1b5f9.md) · *markets* (equities)
 - [Boris Johnson faces backlash after comparing Ukraine war to Brexit vote](45a4339a-5a22-4fb8-9adc-12bd867ca9a3.md) · *ft*
 - [Leaving Russia: the key questions facing multinationals](86144c9c-2258-4b9c-a0ad-ea8d63b7000f.md) · *ft*
 - [Rishi Sunak resists rise in defence spending despite war in Ukraine](adf0b92d-861d-4d9f-b584-c401138b5232.md) · *ft*
+- [The cyber warfare predicted in Ukraine may be yet to come](2938a3cd-1825-4013-8219-4ee6342e20ca.md) · *technology*
 - [Five things to look for in UK chancellor’s Spring Statement](9a5b8114-3667-4c85-a5ba-b583a9379ed9.md) · *ft*
 - [How to ease Britain’s cost of living crisis](1facd75f-deb6-45d1-a225-312fd96ff9e6.md) · *ft-view*
 - [Cutting-edge gadgets for the garden](4887f3e9-076b-4354-b21a-41d65f70a380.md) · *technology*
@@ -30,14 +34,19 @@
 - [IB TOK class: The race to curb global warming](c258f68c-981d-4b82-bdcd-c41d3cedf381.md) · *ft*
 - [Economics class: We must pay the cost of carbon if we are to cut it](d525ed37-2a3e-46b3-95e6-1b5583820dc1.md) · *ft*
 - [Politics class: Why politics limits climate ambitions](62c0f57a-971e-4071-ae2c-5b3088a22f07.md) · *ft*
+- [Food companies criticise UK plastic packaging tax for being too strict](34de1931-3467-469c-bb69-5ba0e7d23308.md) · *ft*
+- [Sunak sparks union anger over treatment of P&O’s owner](0c5a37af-b8c2-48f6-8c03-3233bcb6dfff.md) · *ft*
 - [Rishi Sunak has short-term challenges, but he should also look further ahead](7486d44c-3b4f-4e9f-9e78-4025f74d4ce4.md) · *martin-wolf*
 - [EU reviews sustainable food plans as Ukraine war disrupts imports](f99d784c-0448-4552-ab8b-e77ed68ea173.md) · *markets*
 - [‘Hell on earth’: survivors recount the assault on Mariupol | Free to read](af7996a9-8c16-4421-a5b3-390315d3c7dc.md) · *ft*
 - [From Lagerfeld to Saint Laurent: new fashion books](d1a01764-7585-475e-a975-dc6260633e8b.md) · *ft*
 - [Inditex: inflation will test the cut of the retailer’s cloth](6b7fad5c-1c07-4b61-978d-b288020ff3b0.md) · *lex*
+- [Germany clinches long-term gas supply deal with Qatar](1192517b-e405-486f-a743-51b5be356024.md) · *ft*
 - [UK financial regulation architects warn against scrapping ‘ringfencing’](2d5d2124-082a-4b67-a966-ba8b81046263.md) · *markets*
 - [Joe Biden’s chance to articulate a new US foreign policy](019bfae2-cb10-42f5-8392-b915b30e2a2b.md) · *ft-view*
 - [Nato chiefs meet as war in Ukraine enters a second month](16a766e2-641f-4ab6-ad07-d9df2f49a6b4.md) · *ft*
+- [FirstFT: Ukraine rejects Russian demand to surrender Mariupol](eb1875e7-43ea-4b50-be51-dc43b705f706.md) · *ft*
+- [Business class: P&O Ferries sacks 800 sailors and halts crossings for days](08c275a5-c24b-4c5f-8c2c-be87de14ad88.md) · *ft*
 - [Boris Johnson in ‘gung-ho’ push for more nuclear power as energy crisis starts to bite](17852c7c-fd92-40cb-b4ec-9767c6069677.md) · *ft*
 - [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](039a4b24-879a-43ae-9616-148628f38fd7.md) · *ft*
 - [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](13b29ecc-2774-403d-a2fa-d72c8de490d7.md) · *ft*
@@ -49,18 +58,25 @@
 - [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](3a4ce941-0c4c-4d35-93ff-2e09051c10f4.md) · *ft*
 - [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](469dc204-6079-41fc-bf7b-69992f870254.md) · *ft*
 - [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](4898420b-ba2f-4b15-87cf-decd3c1b819f.md) · *ft*
+- [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](4fe601c9-25e2-48e5-a668-d4fcb34d3afc.md) · *ft*
 - [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](5f940af9-b53e-4491-9de3-0b1a9627d1e8.md) · *ft*
 - [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](69fbedd6-b8d4-4a0e-b18f-618504c08e64.md) · *ft*
 - [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](6bd6c0eb-a53d-4087-8d74-17547f65064f.md) · *ft*
+- [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](6f592e1c-4cfb-463f-807c-6abcd882ed89.md) · *ft*
 - [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](76b5db78-6c44-477c-98ff-18b290b756f6.md) · *ft*
 - [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](78ac324d-79b7-48b2-a082-27e7f631024e.md) · *ft*
 - [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](7ad8afc2-2827-4603-b45c-c3771ea400fd.md) · *ft*
 - [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](855312dd-2cc3-4a13-87b0-a8a47d530f8d.md) · *ft*
+- [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](8a8e986a-942d-4e9f-aa24-e8c0977046a3.md) · *ft*
 - [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](98df7ba5-0dfa-4b9c-b4ae-57926e796571.md) · *ft*
+- [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](9b3f200a-83de-49e2-9c5f-6ece2584703e.md) · *ft*
+- [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](a8e482a3-8a07-4de7-ad1c-f166b60dc2c7.md) · *ft*
 - [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](ac91cecc-822f-49f9-b42a-7c8f6d5f0483.md) · *ft*
 - [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](ad2c91b2-5a4e-451f-962d-e71213b0a43b.md) · *ft*
 - [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](b0799ef2-3c0b-470c-a0a8-eb3f700064a9.md) · *ft*
+- [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](c6c1cc39-c10c-4746-9001-595cf2345e2d.md) · *ft*
 - [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](c82f9ac4-43fc-4020-b9a0-bda9bf0bd14f.md) · *ft*
+- [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](d05ff2a7-17fa-445e-9151-1ad3d7c6ccc8.md) · *ft*
 - [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](d78aa7da-2bf7-4762-86c8-43eb8c6228b0.md) · *ft*
 - [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](e6f6212f-a8f3-4aaf-b089-4c062d66fcaf.md) · *ft*
 - [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](e7ebedc9-9d70-4c27-b1d3-04022e9eaef0.md) · *ft*

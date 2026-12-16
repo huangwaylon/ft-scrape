@@ -1,49 +1,88 @@
 # 2022-03-27
 
-45 articles · [March 2022](../README.md)
+84 articles · [March 2022](../README.md)
 
 - [Broker scandal to put Tokyo’s culture of trading floor bravado in the dock](e87d798b-c8eb-4fc0-bcaf-c601ce940236.md) · *ft*
+- [Temasek bows to activist shareholders on real estate fund plans](eae4929a-2eeb-4b39-b9e3-78641b55dce1.md) · *markets*
+- [Joe Biden to propose new minimum tax on wealthiest Americans](4b60898d-00c2-4f1e-acad-8a210120153f.md) · *ft*
 - [Spectre of ‘Indo-Pacific Nato’ accelerates China’s decoupling from the west](98529d12-6cd6-40dc-a242-3ca907f20a73.md) · *ft*
 - [Five great horseback adventures that will leave you giddy](c971b003-3874-4601-af56-b445364ce7a6.md) · *ft*
+- [Export controls risk exacerbating food crisis, WTO chief warns](4bcb5b9a-dc9c-4a2e-9c19-fd0552eb9975.md) · *markets*
+- [‘Tip of the iceberg’: rise in Russian spying activity alarms European capitals](bd74a542-3ce3-44de-a93a-36dc5929912b.md) · *technology*
+- [Is Peru becoming an ungovernable country?](11851cab-864b-47fd-9802-699a6dbd0cbb.md) · *ft*
+- [Battlefield lessons for the modern workplace](e8f084a6-47e9-4186-93ef-af305351950b.md) · *ft*
 - [Living with Covid does not mean pretending it no longer exists](6a57710f-a158-4bb7-a2e0-a56b50f042ef.md) · *ft*
 - [In the Highlands, a lonely bothy begins a new life](b88abb8d-6383-48f4-95db-3c0dda12ff7c.md) · *ft*
+- [Birmingham looks for £1bn boost from hosting Commonwealth Games](7aa107d3-f2a5-499b-8381-a13663209301.md) · *ft*
+- [Junk bonds sold by energy companies boosted by oil surge](ea6dcb73-2046-43c6-b081-b73c7f2f65b8.md) · *markets*
+- [Ukraine conflict sparks biggest influx of immigrants to Israel in decades](d019c33a-c5b2-4f6f-85b2-2a4b1c084474.md) · *ft*
+- [Shareholders pressure Credit Suisse over absolving executives on Greensill](543fad89-50fe-4528-a87a-cccacfa69936.md) · *ft*
+- [Neural implants: dystopian brain chips have yet to win over citizens but funding is trickling in](13e3435b-5e7b-4e73-89c6-c48a204857ce.md) · *lex* (technology)
 - [Joe Biden’s fierce rhetoric departs from balancing act over Russia](3d9dc3a9-752c-4456-8c23-cf33f483f6ae.md) · *ft*
 - [Shanghai to lock down financial district as it tries to rein in Covid](d5990795-49f5-48e8-8143-e6be7c741ff7.md) · *ft*
 - [UK-Australia free trade deal risks being held ‘hostage’ by farmers](888508d7-04c3-4bda-b273-bfc746523389.md) · *ft*
+- [Nuclear deal with Iran is not imminent or inevitable, US official warns](6ef9e093-2774-4372-9609-b5cc8018d191.md) · *ft*
 - [Inside Manifattura Tabacchi, one of Italy’s biggest regeneration projects](1c4fa380-f3d7-4a1f-b43e-f24d09e0bd70.md) · *ft*
+- [Bolsonaro’s fuel dilemma puts Petrobras chief on shaky ground](e7aa547b-25c3-479d-9ae8-6deb3d7a8fd2.md) · *markets*
+- [‘You can’t just turn on the taps’: bottlenecks hit hopes of US oil output surge](1f8a2511-d6ab-4183-b5c6-da6a69b3c815.md) · *markets*
 - [Expectations grow that Fed will deploy jumbo-size rate rises](56830aa5-be37-4ebc-808a-64c6ad4ce670.md) · *ft*
+- [Macquarie to buy £4.2bn controlling stake in UK gas network](7bb424b8-a45b-4a4b-9350-9c1b3916f705.md) · *ft*
+- [Joe Biden denies US is seeking regime change in Russia](c7857310-d368-485b-ac6c-628fdc4f56e0.md) · *ft*
+- [Fertiliser inflation presages a global food supply crisis](51d767dd-6088-4aad-8d63-ff9179559118.md) · *markets*
 - [Will Opec increase oil output as Russia disruption lifts prices?](648e0f28-3dd4-4132-af53-fb9490f6ac11.md) · *markets*
+- [The EU tries to loosen Big Tech’s grip](def9de58-a9b7-4ed2-a05f-565c55814570.md) · *ft-view* (technology)
+- [The case for joint European energy procurement is irresistible](c84f2482-4b6e-4257-a258-95642432f522.md) · *markets*
 - [Stop press: end of an era as the FT’s own print site closes](0d98154d-68a9-4d8e-9a7b-b1d11f970cd0.md) · *ft*
 - [Daimler trucks chief warns cost of electric will ‘forever be higher’](1ac7d696-0fee-40a0-baa0-db27d1dc481f.md) · *ft*
 - [Russian defence minister’s fleeting reappearance adds to mystery](793acc71-1357-4319-87c0-51cb12ef73e6.md) · *ft*
+- [US companies buy back shares in record volumes](e27975fc-a4f6-4e71-9ac8-af8a2418caca.md) · *markets* (equities)
+- [Tory donor who made fortune in Russia drops case against former MP](b6331bbe-96ee-4cd1-936e-f5df85bccf1a.md) · *ft*
 - [Biden’s inconvenient truth on Putin](d1103ead-9324-40f9-a530-ae23396cfe3b.md) · *ft*
 - [The west’s agonising choices on Ukraine](17df8cfd-1218-49cd-8c70-aab8b787979a.md) · *ft-view*
 - [Ukrainian refugees and the cost of living will be in focus this week](2f6e739b-0c0f-4ce7-855d-85e2a2e7f428.md) · *ft*
 - [Boris Johnson’s UK energy strategy stalls as Sunak resists new spending](92a8469a-b37e-4156-a563-df9297981149.md) · *ft*
+- [UK small businesses struggle with bureaucratic quagmire after Brexit](e5432184-7109-449a-8b10-cb3a701e2226.md) · *ft*
+- [Rising tide of emissions rules threatens to drown smaller landlords](f9205da0-da06-4df5-83fd-e0d2d4edb2a0.md) · *ft*
 - [Grant Shapps to urge P&O Ferries to reinstate 800 sacked UK workers](6de701bd-8edb-4405-9bdd-dccb9fb88f87.md) · *ft*
+- [FirstFT: US walks back Biden comments](52950980-6b84-46e6-b459-573070930ac9.md) · *ft*
 - [Volodymyr Zelensky says Ukraine ready to discuss neutrality in peace talks with Russia](c5aa8066-715d-43dd-8a3c-b6907d839a36.md) · *ft*
 - [Secret schools keep Afghan girls learning](d437fe66-f467-473f-a13b-48a1e6e0f208.md) · *ft*
+- [Economics class: Spring Statement: what’s in it for investors and householders?](9867dc48-5a5e-4e89-af0a-74cc3954ab91.md) · *ft*
+- [Economics class: US farmers’ hands are tied as world braced for wheat shortfall](6a3d9173-4756-4d00-99ba-fe748c87dd32.md) · *ft*
+- [Geography class: How did a vast Amazon warehouse change life in a former mining town?](87884f07-2cf2-4ef6-a8e2-2369fceff1f7.md) · *ft*
+- [Politics class: Biden’s Supreme Court nominee emphasises ‘neutral’ approach to cases](5df9db61-25fd-4919-81f4-1d66d691d66f.md) · *ft*
 - [China is less likely to back Russia while facing troubles of its own](b459453f-3d83-490e-88fd-18a200283cec.md) · *ft*
 - [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](07560ffc-be1e-4097-bdcd-bf8f208e7002.md) · *ft*
 - [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](0de095c2-7db3-4f04-a361-0b4c2c8c239e.md) · *ft*
 - [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](0e0c7aac-f0a2-4ab6-815c-e6fe3f4efb80.md) · *ft*
 - [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](10563dcf-b462-48fc-b543-7841276947a6.md) · *ft*
 - [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](14a5f7ce-998c-4930-ad33-7c3c943fb641.md) · *ft*
+- [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](1775b10f-6440-4fc1-8853-96738d078e40.md) · *ft*
 - [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](192aa454-ba0f-4911-97cc-9d67bba57bd5.md) · *ft*
 - [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](30d5e3f0-e069-4cb3-b355-8384982e4f8c.md) · *ft*
 - [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](3461e8e7-ba48-4588-a6c7-a1a77e608cc5.md) · *ft*
 - [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](4150c5f8-c306-4e36-949b-95cda44edc3b.md) · *ft*
+- [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](43639b2c-819d-4e35-9144-a98a18c94186.md) · *ft*
 - [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](46d8de37-5969-4d61-a168-d68085dab224.md) · *ft*
 - [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](50cbc8b7-16e8-44e8-a4bd-6c6f29014f1a.md) · *ft*
 - [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](54807e8a-5b47-42f9-b9ba-7127cc605bae.md) · *ft*
 - [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](558c385b-7fdf-46fa-9b71-3f3ddfe7f5c1.md) · *ft*
+- [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](56dbfe46-0552-4417-9cd4-363e8d15af5c.md) · *ft*
+- [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](5b48bd88-eae8-4d2a-8ff0-221963501d06.md) · *ft*
+- [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](5fd00d5f-a9d5-4232-b9e6-fa46df8d3c9f.md) · *ft*
 - [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](72f73db1-10c7-47fe-8160-f0a7afad23e3.md) · *ft*
 - [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](7b28d479-1803-48ba-898a-dc47dd912007.md) · *ft*
+- [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](7fe03c59-6f8a-49d0-a0a3-5da37b6eb1d5.md) · *ft*
 - [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](84bab09b-d81d-488f-b53d-60670c62b84b.md) · *ft*
 - [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](889b3ebd-4b3b-4b8d-afa4-a5a6a35a0197.md) · *ft*
 - [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](914aaa34-4ef2-43de-a698-fd89c8c4b21c.md) · *ft*
 - [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](91c8701b-bc98-4086-a7c7-1b997d3dcf53.md) · *ft*
+- [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](9d1509fa-0cdd-4ca3-95b8-8bf9ad162842.md) · *ft*
 - [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](aaf8ce2d-5530-4d76-93b6-70dfdc34f9f0.md) · *ft*
 - [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](aba0d3e4-c997-4157-9f50-590ef2b33fe2.md) · *ft*
+- [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](b0d4b41a-5e30-41e8-acbd-6cc5e43a73a2.md) · *ft*
 - [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](b46a9cdf-7706-4761-98c6-db0268045f27.md) · *ft*
+- [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](bbe6e183-682f-4021-96cf-585fb55583c3.md) · *ft*
 - [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](d725ce1f-6ad5-4100-be9b-5bde755eb21b.md) · *ft*
+- [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](d7747289-225d-4188-8ded-064b8772a2f8.md) · *ft*
+- [Ukraine war news from March 28: Kyiv-Moscow negotiations set to resume, Abramovich suffered suspected poisoning after peace talks in Kyiv](f85a7d1b-1ec1-4e03-a6ff-14469ac37b25.md) · *ft*

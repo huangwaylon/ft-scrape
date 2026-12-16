@@ -1,15 +1,18 @@
 # 2022-03-09
 
-145 articles · [March 2022](../README.md)
+175 articles · [March 2022](../README.md)
 
 - [Letter: Europe’s leaders have two tasks at Versailles meeting](8cac1c1f-63da-4487-a7bf-0b35523fbb05.md) · *ft*
 - [Vladimir Putin keeps world guessing over use of nuclear weapons](07169825-a3ac-4e19-a0d9-59ddbc9d8c55.md) · *ft*
 - [Letter: Priority should be to beef up Nato, not the EU](6d340a60-bebc-43dc-acdf-a54323242c79.md) · *ft*
 - [Letter: A deal on Iran’s stored oil would suit both sides](206a735e-640c-4b8d-9362-adf500c822ab.md) · *ft*
+- [MPs criticise ‘meagre’ measures to tackle crown court backlog](17f43bdd-6afd-4c2e-a260-1ddc1467a35a.md) · *ft*
 - [Letter: In a war, no side benefits from the economic chaos](e68d9d67-a0d0-4b5c-804f-6e2117ed84fd.md) · *ft*
 - [Letter: Pierre Trudeau saved Canada from disaster](8d99bb43-9d61-4d22-9b77-aed410cdbcb0.md) · *ft*
+- [Letter: Worth heeding Keynes and the German parallels](14c9dbbd-f30d-4ba6-93bb-61cca75a6da2.md) · *ft*
 - [US puts pressure on shale industry to do ‘whatever it takes’ to ease oil crisis](fee88e80-8ba9-4ab8-9d79-cbd9235dd29b.md) · *markets*
 - [SMBC Nikko complained to regulators over trader’s death after questioning](33c9f47c-d55e-4b74-a3a2-7043f4a67bd5.md) · *ft*
+- [US stocks rally after four days of losses as commodities retreat](a220a361-16e8-4271-a48b-9a34a091396f.md) · *markets* (equities)
 - [Letter: Time to treat Putin’s energy exports as blood diamonds](d5bcc6ad-b6bc-414a-abb2-04e3ff7555d9.md) · *ft*
 - [Letter: Zelensky’s steadfastness recalls King George VI](893899fd-6a10-4b7b-9d6c-414fd5996a2b.md) · *ft*
 - [Letter: Big Four’s exit strategies need market scrutiny](8d08318e-cec6-4cc3-9130-8d00fae9e92a.md) · *ft*
@@ -18,15 +21,21 @@
 - [UK’s sanctions struggle may have broader lessons](02b31099-8825-4d5c-b39c-7d424dd8cdf8.md) · *ft*
 - [An MBA has barely helped me to progress — what next?](1a38a439-3d0e-4d4c-9b9f-81b01694fc98.md) · *ft*
 - [When should business take a stand?](5ceffa36-899a-4457-919f-b70902162f64.md) · *markets*
+- [Venezuela frees 2 Americans following talks with US officials](70577b04-7769-4c41-adf9-71d3f77a73df.md) · *markets*
 - [How to hold on to your hair](0dc85436-7a3d-4f1f-bcc6-4a1d2fcc4380.md) · *ft*
 - [Russia’s techies flee country they fear is ‘flying into an abyss’](a8b53d7a-08c5-484e-9dc6-cd4b2d889e3f.md) · *ft*
+- [Konstantin Paustovsky: the great Russian novelist who never won the Nobel](921daabe-8ce7-4909-86f0-9f0e2c061395.md) · *ft*
 - [Denial of denim: Levi’s Russia pullback sparks memories of Soviet era](087fcb3d-d5cb-45e7-84df-30a9020ca103.md) · *ft*
+- [EU struggles to deepen unity on defence and energy](ad59b882-5920-4b22-802e-289a7d5a49be.md) · *ft*
 - [Ukraine war prompts investor rethink of ESG and the defence sector](c4dafe6a-2c95-4352-ab88-c4e3cdb60bba.md) · *markets*
 - [The Andy Warhol Diaries on Netflix — a revealing self-portrait](cc893f9c-55e4-4b90-8c64-9e62ace86d9a.md) · *ft*
 - [The secret US mission to bolster Ukraine’s cyber defences ahead of Russia’s invasion](1fb2f592-4806-42fd-a6d5-735578651471.md) · *technology*
+- [Military briefing: Russian invaders exposed to guerrilla attacks](8bd4f60d-0eea-4c5b-ae61-e784c80f8521.md) · *ft*
 - [War in Ukraine: will the Baltics become the ‘new West Berlin’?](d711c884-653d-4336-a490-b9075e5ce82f.md) · *technology*
 - [Dealers cannot sell electric vehicles they do not have](74541b00-eca9-412f-9227-3ba460ebfa82.md) · *ft*
+- [Credit Suisse under investor pressure on fossil fuel finance](a885232e-4a4e-438a-b285-cce12a1a7c0c.md) · *ft*
 - [Virtual Veronese at London’s National Gallery — miracles of art and technology](3012b87f-87c0-461e-ad08-07ff2431848a.md) · *ft*
+- [Further reading](b2b82743-6384-4559-9f6a-772f0392bc88.md) · *alphaville*
 - [Think big — there’s a lot to like about oversized jackets](302ee462-dbd6-41f6-bf70-ac70a7fad7d4.md) · *ft*
 - [‘Tech wreck’ looks more like another dotcom bubble bursting](74171839-0892-4270-b4b4-abea037ea0c4.md) · *markets* (equities, technology)
 - [What’s going on at Tiger Global?](9f9f44da-c511-42f9-b610-9ed23b9c9559.md) · *ft*
@@ -34,11 +43,16 @@
 - [Beijing takes ‘war lessons’ from Russia’s military tactics in Ukraine](4523d326-f79e-4924-aefc-ef3ceed93a01.md) · *ft*
 - [What does banning Russian oil mean for global energy markets?](f98e62e3-7008-4a3e-b835-55568b74ee30.md) · *markets*
 - [Banks review relationship with telecoms group linked to Mikhail Fridman](519be222-19ca-4af3-b1e5-1eaee4b8210e.md) · *ft*
+- [The stalled green transition](dd413a2f-a396-4408-a11d-b045b0f6f47c.md) · *ft*
 - [The stalled green transition](4b4406ff-236e-485f-9e65-c4d0f5788182.md) · *ft*
 - [Tech: young Russians will have to make their own entertainment](a8af7ec1-bd37-48ea-85a3-4b7b92f73af8.md) · *lex* (technology)
 - [Macron’s summit seeks fast-track ‘sovereign Europe’](e6a78529-62dc-4137-8f50-0eea5aef482e.md) · *martin-wolf*
+- [Ukraine war likely to influence China on Taiwan, US intelligence chiefs say](8a9512db-52fd-46cb-af90-ad80616bc165.md) · *ft*
 - [Ukraine accuses Russia of Mariupol hospital bombing ‘atrocity’](717c4244-0dda-4564-8380-6cb1352afd68.md) · *ft*
+- [The legal battle threatening Samsung’s dynasty](8a0218bb-ff92-4d6a-b1c3-2adb3ae9085c.md) · *technology*
 - [Stagecoach agrees rival £595mn offer from DWS in blow to National Express](518fb08a-dd65-4bf3-bdc8-76b3c918900c.md) · *ft*
+- [Pari Passu Saga 2.0?](2fd1a7cc-118f-428f-9607-10d73966e2f5.md) · *alphaville* (markets)
+- [South Koreans cast votes after bitter presidential election campaign](a7330dd6-c4b9-4eba-867e-6cb1dcfcf5f0.md) · *ft*
 - [Russian invasion and soaring fuel prices shake airline industry](2bbb3a7d-00e2-4043-b85a-593eb116a9fe.md) · *ft*
 - [Chinese smartphone shipments to Russia plunge as rouble collapses](8f3e0214-94b1-4d73-b34f-31c189437578.md) · *technology*
 - [UniCredit warns €7bn at risk in ‘extreme scenario’ of Russia unit being wiped out](fae7d5b7-112b-4b41-931c-e53643ab4d36.md) · *ft*
@@ -53,43 +67,58 @@
 - [Binance plots M&A spree as regulators scrutinise crypto trading unit](a3097add-feff-4ecd-8e3d-c5141bff3f8b.md) · *markets*
 - [Sanctions more than ethics have spurred corporate flight from Russia](fed1ebb5-e97d-424f-a313-2bb0d1cb8181.md) · *ft*
 - [Architect of Sweden’s no-lockdown Covid strategy resigns](8769c68b-8bbd-47de-a4a1-6dcdbcb4fcf4.md) · *ft*
+- [The Lex Newsletter: UK must expose oligarch owners of country’s priciest properties](7d3e59bf-d801-4bf8-9bb4-77dcc6e215a9.md) · *lex*
 - [Ernest Shackleton’s lost ship ‘Endurance’ found after more than a century](a2e63b23-edf3-46b4-afcf-61f31c7ccbfc.md) · *ft*
 - [Ravi Shankar’s centenary celebrated with family, sitars and superb music](1d9f62b0-6456-4624-b860-e7959612514a.md) · *ft*
 - [English water companies face probe over sewage treatment](38ded0ea-5409-434a-bc48-6280e577cb04.md) · *ft*
+- [Shanghai halts trading of key nickel contracts in wake of LME suspension](01ebd493-9df2-417c-9f5b-cbfd9fec229f.md) · *markets*
+- [A cat-skiing adventure in Kosovo](ea8441e5-e744-42d0-ae98-b4cab0e174a4.md) · *ft*
 - [Contract bridge: deductive thinking makes card positioning manifest](560ec7f4-51af-46e9-9027-d6bf1995ef5a.md) · *ft*
+- [H2O defends big Russian rouble bet as it expects short war](94d2ee7c-a6a4-45fa-9101-161b49cb2c6c.md) · *markets*
 - [Dance Reflections — mesmerising moves of a performance pioneer](6db75386-a314-414c-966d-74bffba3c070.md) · *ft*
 - [Ukraine has saved Boris Johnson for now, but dangers remain](4d85e4f0-1a7b-4a52-aabf-78ecdc008c48.md) · *ft*
+- [Russia is close to sabotaging the Iran nuclear deal](a70250c7-9daa-45fb-8302-8c096829b0fc.md) · *ft*
 - [EU adds 14 more Russian business chiefs to its sanctions list](b45ec05a-7f2b-491f-806e-4e5c0082cdb6.md) · *ft*
+- [Boris Johnson opens door to fracking in response to Ukraine war](57504561-7d50-4939-8fbb-624354ef4ca4.md) · *markets*
 - [Jean Arnault, scion of LVMH, on watchmaking’s Gen Z appeal](e86afcee-72ba-4aa7-a46a-4c44c613928f.md) · *ft*
 - [Ukraine/EU banks: when aftershocks are worse than the earthquake](878037e0-1fea-4db5-b0fe-6b454e235d94.md) · *lex*
 - [Tim Cook pay vote shows ISS should not be judge and jury](3aa8470a-7303-4cf0-a747-43cf68a792c8.md) · *ft*
 - [What Google knows about the future of war](344ce524-dc50-4a77-9757-0fde985baca2.md) · *gillian-tett* (technology)
+- [Legal & General: the promising pursuit of profit with a purpose](608e75a4-dcfb-4301-a1d9-8219d216760a.md) · *lex*
 - [Will and Testament by Taras Shevchenko — a Ukrainian poem that resonates today](1e227089-e764-4b6d-8610-3075654fca4b.md) · *ft*
 - [Chernobyl fighting stokes Ukraine fears over safety of nuclear sites](c80c0216-def3-4003-a187-d59fd64cafec.md) · *ft*
+- [Collectable whiskies with Prohibition spirit](ac6172a3-a148-4e26-a148-e55de7bc42cc.md) · *ft*
 - [Doom-scrollers, beware the feel-good social media posts in times of war](4127e072-ef9c-4f98-b823-75299c2970fe.md) · *technology*
 - [Chile can set an example again for the developing world](721aa7d7-0aca-4a2c-bba7-3944dbdcefd3.md) · *ft-view*
 - [Citigroup ‘running out of options’ in push to sell Russian bank](894144b6-c785-4fd5-8a3b-76747bc534dc.md) · *ft*
 - [US probes Barry Diller and David Geffen over Activision trades before $75bn merger](62fb944e-4827-4d90-9cd4-69e0f1f7944d.md) · *markets* (technology)
+- [Accor drops Russia expansion plans](88df6032-f831-48e0-8c9d-49076e6478eb.md) · *ft*
 - [Marine Le Pen received loan from Hungarian bank with ties to Viktor Orban](808cc9de-221e-4b10-83a4-0e67c01bf21e.md) · *ft*
 - [World’s first pig heart transplant patient dies 2 months later](c9f3dc31-6589-48be-8ea0-10d585eef379.md) · *ft*
 - [Dmytro Kuleba: the EU must grant Ukraine membership now](16f6b1f2-4019-4c1b-82a2-a18594932038.md) · *ft*
 - [US ban on Russian oil will have limited effect](619a2b8b-5d72-4e55-a883-f8acd1255d8c.md) · *markets* (ft-view)
+- [Andy Burnham wins legal challenge over bus reform in Manchester](65efde50-6bd2-4aa1-9dbf-c62e88f12c25.md) · *ft*
 - [Principle or pragmatism? Big brands quit Russia](f2469700-abea-4099-a1d9-2b17cb00a780.md) · *ft*
 - [Boris Johnson faces further calls to soften refugee policy on Ukrainians](2fb6771b-c815-4fcb-bc95-063f7a92b874.md) · *ft*
 - [Erdogan hails ‘turning point’ in Turkey-Israel relations](f011ce5e-56c6-4c28-8f13-b9b8f9612a24.md) · *ft*
 - [Vivendi aims for expansion in pay-TV and magazines](092f4e1d-a7f5-4682-a733-75b693639ad6.md) · *ft*
+- [UK impounds private jet while it probes possible Russia links](03d77183-686c-4542-ab07-06d230ae5369.md) · *ft*
 - [Russia/US brands: cutting business ties is easier said than done](84cae29a-23b2-4508-a715-a4bb3c54307e.md) · *lex*
 - [Amazon accused of possible illegal obstruction of US House antitrust probe](e5c2a3d1-04a5-4ad4-a532-48a936f147e4.md) · *technology*
+- [EU nations should tap recovery plan funds amid Ukraine crisis, says official](e4470606-1e82-4fce-bd37-078c61dba5cd.md) · *ft*
 - [UK anti-fraud minister attacks ‘Dad’s Army’ Covid loan recovery](c550e873-61fe-40d8-8be2-1b25f681232f.md) · *ft*
 - [US IPOs: breakdown of unelectric vehicles leaves floats Oatly dispirited](3c9f9e65-9b43-455b-97d2-eb0c9536b43b.md) · *markets* (equities, lex)
 - [United Arab Emirates to nudge Opec allies to increase oil production](cd26f107-6217-4c8d-befe-11772b40ca66.md) · *markets*
 - [US strengthens Ukraine’s cyber defences](b68b860e-925d-431a-b7a8-88004a74e82a.md) · *gillian-tett* (technology)
 - [Russia and Ukraine have gulf to bridge as negotiations step up](d9309ade-f9b7-4dba-b65c-6e4e55356a00.md) · *ft*
+- [Austria drops compulsory Covid vaccine mandate](65650cbe-10b0-4350-8eb5-691624be8c2d.md) · *ft*
 - [Conservative Yoon Suk-yeol elected South Korean president](f9056776-454c-4c58-bff2-b0ca0d98e9b2.md) · *ft*
 - [White House tells oil industry ‘we need more’ as fuel prices soar](3e74e92f-33c6-4bd8-8fbd-23ab268329e7.md) · *markets*
 - [Disney CEO reverses course and opposes Florida’s ‘Don’t Say Gay’ bill](b2a666f7-1530-457b-9a6e-26c0f13507bd.md) · *ft*
 - [FirstFT: Ukraine and Russia talks fail to secure breakthrough](fdfdc4ff-f3e1-41f1-aa4f-65c68b178400.md) · *ft*
+- [Unilever chief executive’s pay jumps 42 per cent](abe9a428-5c94-44cc-82a3-c63885e3aad0.md) · *ft*
 - [US abandons plans to transfer Polish MiG-29s to Kyiv](8b704829-5c17-4bd1-a03b-d0d743dfcb59.md) · *ft*
+- [Pimco stands to lose billions if Russia defaults on its debt](8d5bfe45-ebcb-4f75-8f4f-e0435ca87c1d.md) · *markets*
 - [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](007fbcf9-1a7c-4504-b9eb-925d325227f9.md) · *ft*
 - [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](02b388a0-a241-46f5-9968-6d659e74702a.md) · *ft*
 - [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](032bd553-6e4f-476d-8f8f-0e10debb3d14.md) · *ft*
@@ -126,6 +155,7 @@
 - [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](a0a77364-cb92-4735-a5af-7567067792c2.md) · *ft*
 - [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](a2f7d9ff-6df3-4fd8-980b-91d8f1ac9787.md) · *ft*
 - [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](a68ad2b1-dff2-470b-9a4e-ec0fdc61309e.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](aa150162-70ba-4a61-937e-8bde1bd2a4b9.md) · *ft*
 - [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](aa330ff9-29c3-4432-97c6-22a07a3fdf3f.md) · *ft*
 - [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](ab4e0a54-b226-4746-a227-89704ca84fe5.md) · *ft*
 - [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](b1fbf518-2cb5-4bea-b81e-9787f80949ef.md) · *ft*

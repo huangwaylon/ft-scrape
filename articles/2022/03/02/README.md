@@ -1,6 +1,6 @@
 # 2022-03-02
 
-164 articles · [March 2022](../README.md)
+174 articles · [March 2022](../README.md)
 
 - [Letter: On sustainability, business schools must walk, not talk](eeb41085-f11c-4fbf-af4f-4a395baeac18.md) · *ft*
 - [Letter: It’s sensible to think twice before installing an app](64ab18ed-6679-4f65-af73-b1a8888568d1.md) · *ft*
@@ -10,6 +10,7 @@
 - [UK public finances vulnerable to higher inflation, says Sunak](05ec9960-557d-4588-9117-778c094a3ffa.md) · *ft*
 - [Chinese people stranded in Kyiv become target of Ukrainian anger](af0dbe39-e31a-4db0-8ea9-6e0cb842f7b4.md) · *ft*
 - [Letter: Shareholder capitalism is opposite of competitive](659511d7-6399-430e-a7e0-1fc9037eb991.md) · *ft*
+- [Letter: Brexit Britain is chance for financial services reform](0c9253c8-0629-412f-963c-a9fa28b6f5dc.md) · *ft*
 - [UK regulator says Floki Inu breached advertising standards](eecfbebc-89b6-4edd-9453-48a2ce711d06.md) · *markets*
 - [Ukraine cities under attack as Putin threatens use of nuclear weapons](6bef2083-9055-46ee-904a-a7188d3534ed.md) · *ft*
 - [Wall Street stocks rise as government debt comes under pressure](8fa4f034-6466-4c92-a5e7-e0ffe80df74f.md) · *markets* (equities)
@@ -25,8 +26,10 @@
 - [The big smoke: the top places to drink mezcal in London](a660f35e-15f8-4103-8ecd-a9acc9f5c5a5.md) · *ft*
 - [The $300bn question facing central banks](37e18087-8674-4d4e-92ac-2613ac7eb546.md) · *alphaville* (markets)
 - [Further reading](969ba9ed-2c98-4bb5-b559-8819c5dd2f5d.md) · *alphaville*
+- [The yacht club Credit Suisse doesn’t want you to know about](428dfd0b-69e3-4a5b-ae25-08fbbb3c5950.md) · *ft*
 - [War in Ukraine: when political risks upturn commodity markets](cf0212cf-21f3-4520-ae5f-136ce3f78afc.md) · *markets*
 - [Investors can no longer afford to ignore geopolitical risk](1f2c3627-120b-4a09-93e5-4bf265eb76e1.md) · *markets*
+- [Investing in a time of war](8962af33-1a6e-476d-b53d-904626dc9de3.md) · *markets*
 - [Credit Suisse asks investors to destroy documents linked to oligarch and tycoon yacht loans](bfea0069-4143-4e4b-accb-9712ce95a282.md) · *ft*
 - [China shifts stance on Ukraine](523a1a1d-ba16-46da-a1fd-340184a21767.md) · *ft*
 - [Why the war on Ukraine is a turning point for markets too](64dccfd4-aec3-46ad-bad6-f4420e5ca093.md) · *markets*
@@ -35,6 +38,7 @@
 - [Can you be an explorer in the 21st century?](463c8d15-27ae-4188-bf4a-5407ffcbb2a0.md) · *ft*
 - [Public relations firms cut Russia ties amid reputational fears](d3b2f81e-7ddb-4078-a96d-1c78ce7fcccd.md) · *ft*
 - [Jacques-Louis David at the Metropolitan Museum — a French revolution in art](82d91e48-5b6b-408f-bc22-6f04b531a5ce.md) · *ft*
+- [‘A home run’: Ukraine war boosts Emmanuel Macron’s re-election chances](c083d3ff-9cd8-492d-a15a-099e08ad7880.md) · *ft*
 - [Higher earners still facing tax bills over child benefit claims](ad9ec1c4-ef39-4b7c-846d-468c2810fbb3.md) · *ft*
 - [Joe Biden forced on to the defensive ahead of tough midterms challenge](269f909b-31b5-4f5f-883c-212767a4e494.md) · *ft*
 - [European bonds in wartime](5a9bff81-9259-4883-84b3-f9f2d4b8bb1d.md) · *unhedged* (markets)
@@ -54,7 +58,9 @@
 - [Kanye West disappoints (again) with Donda 2](7b5f3313-75dc-43a0-8e75-6176c70bd768.md) · *ft*
 - [Loewe and On’s new sportswear line](d5734f14-6d0c-459a-adc6-18ca91acad5a.md) · *ft*
 - [Turkey’s stance on Russian warships raises hope of reset in relations with west](433eb7e7-0c32-4c00-863a-9f1f9f294e9b.md) · *ft*
+- [Seared scallops with saffron risotto and gremolata — a Ravinder Bhogal recipe](3570d4f1-4e61-4710-88dd-74ab035c1858.md) · *ft*
 - [Xi unlikely to ditch his ‘best friend’ Putin despite Ukraine pressure](be540dde-c3d1-4050-bce8-64b5de7514fa.md) · *ft*
+- [Biden tries to renew an ailing presidency](08c14f1b-cfe8-4424-8419-96aa13c166fe.md) · *ft-view*
 - [Western accountants and consultants face pressure to abandon Russia](04643842-4c2b-489f-8c24-f349043308ed.md) · *ft*
 - [Conflict and capital: lessons from the first world war](b6485ac2-83d2-4fbb-89e2-b2ce18c936ac.md) · *alphaville* (markets)
 - [Netflix buys Next Games for €65mn](2339f6ae-fb26-4a32-981b-492e2e984f3b.md) · *technology*
@@ -64,6 +70,7 @@
 - [Siemens suspends operations in Russia following Ukraine invasion](b9f3bc37-396c-4097-8d00-61f096bf8b7e.md) · *ft*
 - [Aviva lifts capital return to £4.75bn](159d8cd1-9c0d-4ba7-8ae7-292f7cc0bf92.md) · *ft*
 - [Ukraine marks an end to Brexit illusions](76614c19-65a3-4fb5-8f40-c7951ba2ef68.md) · *ft*
+- [Eurozone inflation hits record 5.8% as Ukraine war adds to price pressures](b7055867-80b2-4187-b4a4-1bf600dcc32b.md) · *ft*
 - [Hong Kong top lawyer leaves city abruptly after police questioning](0f70fb83-89e3-467f-87c1-106c14fb077f.md) · *ft*
 - [Contract bridge: compound No-trump deal challenges Teams players](d1453e88-f32d-4252-b468-e49db4d02c6e.md) · *ft*
 - [The Lex Newsletter: bright prospects for neon price dim chip outlook](056d4553-46df-4967-b8f6-d5aeb124c0e8.md) · *markets* (lex, technology)
@@ -74,6 +81,7 @@
 - [Western allies must respond to Putin without risking escalation](b3d2bce8-11d7-4808-82fd-bd0417bd2ded.md) · *ft*
 - [UAE suspends visa-free travel for Ukrainians](502225bb-9bd8-4b3d-889b-0273f37e15eb.md) · *ft*
 - [Paris Fashion Week opens in sombre mood](725f6400-ca80-4c49-b04e-113f07df4999.md) · *ft*
+- [Russian World Bank adviser quits in protest at invasion of Ukraine](4bdc488a-fc2b-410e-a62a-f2d785829f32.md) · *ft*
 - [Russian shares traded abroad plunge as sanctions trigger ‘panicky’ selling](aef419fa-c8e4-4b78-ae6b-1aedd0ddebc6.md) · *markets* (equities)
 - [Help to Buy’s legacy: higher prices and richer builders](f1a7bd5c-eb1a-47f8-ae85-6366397b3877.md) · *ft*
 - [Extreme North by Bernd Brunner — a voyage through an imagined past](a9a0da9d-c2a5-420b-bf98-341ff34b495c.md) · *ft*
@@ -89,6 +97,7 @@
 - [World leaders agree to draw up ‘historic’ treaty on plastic pollution](88e47798-a128-44be-a4b0-712ef7d83cf8.md) · *ft*
 - [Mikhail Fridman loses control of LetterOne after sanctions](c1837a20-6147-45c5-876c-add96ee8432c.md) · *ft*
 - [Carmakers shut factories and freeze sales as invasion fallout spreads](f163d21f-6136-4771-ae92-d45929df820f.md) · *ft*
+- [Roman Abramovich to sell Chelsea FC as pressure builds on wealthy Russians](cfcfb51f-be3b-4eae-a922-948e89e12610.md) · *ft*
 - [Russia ETF prices veer sharply from underlying value](7d0224f9-fe0f-4cc4-9bec-62fb961ca44d.md) · *markets* (equities)
 - [‘Another Stalingrad’: assault on Kharkiv shatters ties that once bound two nations](131068c8-5a5e-466a-a476-48de30d97760.md) · *ft*
 - [Ukraine crisis fuels political tensions over commodities](0cc55f85-5a4a-4dd6-9f24-9ec21f43960c.md) · *ft*
@@ -142,6 +151,7 @@
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](8d7387bb-3673-4425-810d-b0ae5f857996.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](8fa1746d-f223-4382-894e-36b75bce33ea.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](90607abd-1bd9-459a-bee6-c821d7c99f98.md) · *ft*
+- [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](90ec5605-9e2d-4cd6-8677-1d804398a4d6.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](960b8c40-06d2-483a-a779-b66259a07e4d.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](98ed3b96-e793-4684-b5a8-b3b64df1c682.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](a13b35ea-ba86-4669-a71a-00a44cc0925d.md) · *ft*

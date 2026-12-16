@@ -1,6 +1,6 @@
 # 2022-03-13
 
-86 articles · [March 2022](../README.md)
+93 articles · [March 2022](../README.md)
 
 - [Having frozen out Putin, Biden is warming to other autocrats](38fdb1cc-0925-4bb9-b0f5-442305c49b74.md) · *markets*
 - [Kirin looks beyond beer with $870mn push into healthcare and pharma](1d99a0be-6e76-4327-8516-da549a5f767e.md) · *ft*
@@ -51,10 +51,13 @@
 - [Geography class: Russia’s invasion to have ‘enormous impact’ on world food supplies](1f467b98-1a51-4b66-b72e-8bdd034a0a8c.md) · *ft*
 - [Iran nuclear talks stumble as US rebuffs Russian demands](c4f72460-cdc1-416b-bf0a-0c64fcf31b97.md) · *ft*
 - [Russia turns to Syria playbook with shifting claims over grounds for war](7493b033-171c-4a6e-bead-df55d640230f.md) · *ft*
+- [FirstFT: Russia requests military help from China](1776b22c-3d4f-43fe-8686-26021dd9c30d.md) · *ft*
+- [Politics class: Ukraine has saved Boris Johnson for now, but dangers remain](e74c432d-25ce-4b5a-b8ff-da1b46efdac7.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](086baa89-f158-45f0-a5e0-d0a86d5fbcef.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](09b19509-692c-447f-950f-39fb398f4d2f.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](1b125444-5084-47ed-841f-d3f523cbe1ea.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](2919e76a-6603-43c8-af0c-d7819000a104.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](29c5d433-3530-437d-828e-a2a562633ad6.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](364ea58e-efb3-4a35-a80d-27da869c4436.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](397a6421-5434-4951-aab1-bb6371bec691.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](4971f461-5e83-488f-8b18-38c7951eed08.md) · *ft*
@@ -63,10 +66,12 @@
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](6930a448-73e9-470b-bd28-e257d1184b0f.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](71c0fc9f-e57c-419e-9434-fa9028627c61.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](76a15962-23c0-4e16-b2cf-0fca7ef4f4a5.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](7ac3b8c7-12f8-40c9-906f-f27bf128f3a1.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](80114ea5-9887-4578-8ca6-a3231058955c.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](88358db6-fbee-4638-9a60-a73d4718b8b4.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](930a75da-5960-4316-a0bf-8d09717d84a1.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](9b886eea-2c39-428d-9c19-172221d55f6b.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](9fdb357f-f1b3-4560-b484-7fec985e261d.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](a15d0054-8f55-4951-a55a-61321dc73f6e.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](a2abbdfa-cf3f-47f5-8682-d2519f102c94.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](a3014a74-e8f4-4b55-bda6-4c942be99714.md) · *ft*
@@ -76,8 +81,10 @@
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](bd2d5e70-ed1d-4274-a99b-6c287b077771.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](bececf12-49c9-403a-8e0f-715e29229a48.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](bee7dc0a-5b4a-4c12-b001-78006494f7e7.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](d21f6017-34a7-4b66-a4a3-be4e2cd0a729.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](dc41ff80-d5e7-49f6-9b61-fa67215daa96.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](e21c2285-f0bc-45b9-b601-6acfd76ffcb3.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](e7fb5ed2-7480-4f5a-9bd6-e5b120ff7eae.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](e827a7de-1da1-4256-bbac-4e4fa64d6e09.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](e926ccc4-db65-44a2-8dac-f36c45f10325.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](f8c8669f-40d4-4893-b67c-fc82ca18f797.md) · *ft*

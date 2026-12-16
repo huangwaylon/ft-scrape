@@ -1,101 +1,147 @@
 # 2022-03-28
 
-101 articles · [March 2022](../README.md)
+147 articles · [March 2022](../README.md)
 
+- [Letter: Saluting Ukraine and its legendary Cossack spirit](def82b45-334e-47aa-9400-52765e3f8bbb.md) · *ft*
 - [Letter: Zelensky’s digital soapbox sets dangerous precedent](10f707b8-a7f5-45b8-8fbd-409fde4ef8c6.md) · *ft*
+- [Letter: Hydrogen answers climate and geopolitical challenges](5a483cb2-2d4d-4aaf-beee-9c7fd81b8fc2.md) · *ft*
+- [FT Crossword: Number 17,054](304f2738-dd1c-4ba1-8103-5b145eaabc22.md) · *ft*
 - [Letter: Addressing a peer of the realm is no joking matter](97a762b7-d74d-4888-8b66-5989c595699d.md) · *ft*
+- [Letter: A payroll industry boss urges the chancellor to act](bed5f044-beb8-4de9-abfe-01778775d9ce.md) · *ft*
 - [Bonuses, net zero and Ukraine: what to expect in AGM season](90ce62b5-56c5-4fab-b47d-164b950e5a8d.md) · *markets*
+- [Sanctions and rationing: the next shock for companies](91208e4c-2755-4ad8-af3f-12ba118c5bf6.md) · *ft*
 - [How to be a manager, not a therapist](23e0b8d5-b1b2-47e1-a077-8bac4fa98449.md) · *ft*
+- [Russia’s Arctic gas ambitions at risk as sanctions imperil LNG icebreakers](2164d1e3-ee68-43ab-8c3d-61bd6ccde239.md) · *markets*
 - [Sir Mick Davis joins backers for Cornish Metals tin project](a6543314-dfc8-40fb-af2f-0538fadac851.md) · *markets*
 - [UK companies join scheme helping Ukrainian refugees find jobs](02e2205e-785a-4f2d-b457-194ec576f427.md) · *ft*
 - [Advice from female founders on starting your own venture](d90f851e-809b-45da-b41b-4f44ba6a3b8f.md) · *ft*
 - [Jobs that will help save the planet](5738c18c-2d15-4764-b632-ff7c707653ef.md) · *ft*
 - [How to navigate office life: a guide for young recruits](eccd7686-efc5-46ec-9b4b-4e84339e7b65.md) · *ft*
 - [Wanted: young women to study for coveted CFA charter](e1d354fd-acd8-4c63-beaf-192a3b348fac.md) · *ft*
+- [What my chef’s training taught me about journalism](3b530bef-06c0-48d1-a858-b8e8e5e72832.md) · *ft*
 - [Tap the wisdom of junior colleagues](fb73272f-149a-4e4a-9dd4-7e563ba355cd.md) · *ft*
 - [Letter: Too many sovereign borrowers still fail the corruption test](491c7732-7031-4f47-920a-7b63e5e7a0f6.md) · *ft*
 - [Letter: Fink risks overstating the threats to global trade](16c3a77c-a9a5-4d1b-8a35-5c9dd4f7f0d6.md) · *ft*
+- [Letter: So Sherlock Holmes has fans in Belgium too](24d45e74-c8d8-4dc1-9ce5-49618c69dc90.md) · *ft*
 - [US-China Tech Race: Spies and Lies (Part One)](566d787a-7bf9-4cfc-a94f-e1fb98d94bcd.md) · *technology*
+- [The US-China technology rivalry heats up](a8e0223f-ef55-4e90-a3a8-a0da922e3ce6.md) · *ft*
 - [Western companies in Abramovich-linked buildings fear paying rent on Moscow offices](368a7468-f6ca-4b5b-a2e8-d827c2eb6e05.md) · *ft*
+- [‘A sense of pride and joy’: Black Americans cheer as Jackson nears Supreme Court](85a4a268-de3b-435b-81fb-6b9b62636662.md) · *ft*
 - [Europe battles to secure specialised ships to boost LNG imports](bc5f79a6-729e-47ff-bf46-cb23c460fa6f.md) · *markets*
 - [Hotels in hackers’ sights as technology replaces personal touch](347449f3-e620-4a5f-8735-0b7a824c2912.md) · *technology*
+- [Contact tracing poses data challenge for hospitality groups](207b03c8-ccb3-4305-9e78-a3d2ba3174a0.md) · *technology*
 - [Egypt’s economy reels from Ukraine war](e033ceba-b1ed-4414-8865-d25254c640dd.md) · *ft*
 - [In charts: Cyber security risks and companies’ readiness](6f9fd669-e201-4d51-8a73-1d7af92ec934.md) · *technology*
 - [HSBC removes references to Ukraine ‘war’ from analyst reports](a286ed8c-c5dc-4d54-8535-b3484463fdcb.md) · *ft*
 - [Gerhard Schröder draws German ire by keeping faith with Russia](b445d9b7-7c35-4f64-8bb5-d76a5393212f.md) · *ft*
+- [Ukraine fallout expected to test companies’ hardened cyber defences](ab43f80e-b48d-4bec-b975-5ff450922557.md) · *technology*
+- [NatWest small business bank Mettle gains fivefold increase in customers](f29b6b53-4e38-4a3e-b857-d15feca330ab.md) · *ft*
+- [Ericsson shareholders to deal blow to CEO over possible Isis payments](1139674a-c4f6-462c-bec0-ffdc3b411d95.md) · *technology*
 - [The rise of the rural remote worker](a0fa4117-b347-4fa8-a6e4-dcf0b6499c90.md) · *ft*
+- [Rory Stewart and Alastair Campbell’s odd-couple podcast](65068db6-4340-43e6-b2a8-38c983805989.md) · *ft*
 - [The Ukrainian artists making work as acts of resistance](870f753b-2a6a-4dd3-878a-facddda9d8c9.md) · *ft*
+- [Customer data platforms step up to the challenge of cyber crime](48c266fd-c399-41df-8c77-f7bab95679fe.md) · *technology*
 - [Eric Zemmour strives to rally faithful as France presidential run-off slips out of reach](ca198b38-79da-42a3-8ec6-9cd831ad2673.md) · *ft*
 - [Post-Brexit funding gap sparks fears for EU-funded UK training schemes](85971d68-7a2b-4aef-b4c4-ea721cfa9184.md) · *ft*
 - [Surge in end-of-quarter rallies driven by funds, research suggests](e56355ed-b2cc-4009-9d73-e2d25b19d4b3.md) · *markets* (equities)
 - [The US-China technology rivalry heats up](a13bf067-0810-4718-b62d-09805b118031.md) · *ft*
 - [Dawn to dusk in Paris with baker Apollonia Poilâne](9745a5f6-cfa0-474d-86d0-2cdb6794c0e6.md) · *ft*
+- [Ethical hackers ‘hit the jackpot’ as tech groups pay for protection](b329db30-ca6e-437e-b36d-0ebc6eff39f1.md) · *technology*
 - [Banks stuck in legal tangle over Russian corporate bond payments](b9539513-1a73-4951-8ca6-7c7f2268acd0.md) · *markets*
 - [War with Russia? Finland has a plan for that](c5e376f9-7351-40d3-b058-1873b2ef1924.md) · *ft*
 - [US and Australia boost space and cyber co-operation to counter China](a6efecd9-8f7f-4072-ba86-f405c03bc005.md) · *technology*
 - [Ukraine, supply chains and the end of globalisation](bec75c62-a0e6-4ad1-8365-2671d40ef48e.md) · *ft*
 - [Oscars ceremony delivers drama as Will Smith slaps Chris Rock](865abe4f-d3f3-4861-96b5-b2a6d6253854.md) · *ft*
+- [EU double standard in protecting non-Ukrainians fleeing war](1f6eb7cc-cbcd-4229-b461-0ed95c34a6a2.md) · *ft*
 - [What the bond rout is telling us](2c1bef78-d3d7-47f4-b7c6-e925be5a416e.md) · *unhedged* (markets)
+- [Shanghai split by lockdown as officials struggle to contain Covid outbreak](4bb84965-9763-4e11-bd81-25383cf2c747.md) · *ft*
 - [UK government to cut NatWest stake to less than 50%](30370567-0785-43cd-bd97-94eb6367d5fc.md) · *ft*
+- [JPMorgan’s Chase offers 1.5 per cent savings account](2b32e49c-20ff-4a0a-bf91-7652eff9fd75.md) · *markets*
 - [Further reading](015d278b-d84a-4ace-9d7a-78269f881ac4.md) · *alphaville* (markets)
 - [Oil prices drop as China lockdowns prompt demand worries](dca0f014-b659-4516-8d97-e6945c863792.md) · *markets* (equities)
 - [Barclays expects £450mn hit from $15bn US trading error](bb7ede3a-bc35-4ef5-89b3-958dcad8dbc6.md) · *markets* (equities)
 - [The VXX plot thickens with Barclays’ £450mn structured notes loss](386df3ee-4b9d-45c5-9ae1-d5dffb2a822e.md) · *alphaville* (markets)
+- [Introducing Tech Tonic: The US/China Tech Race](015969dc-de85-4456-a73f-1894d5dcd559.md) · *ft*
 - [Genre round-up — the best new thrillers](bd7d2fc5-d805-4da2-a829-9f6318b0eed5.md) · *ft*
 - [Carlsberg and Heineken braced for ‘substantial’ hits from Russian exit plans](cd344ba7-eed4-45dc-858f-4ec423145c55.md) · *ft*
 - [Yen hits 7-year low after Bank of Japan sticks to stimulus](471db20d-8f9d-44b1-8dc8-5414ee19eb92.md) · *markets*
+- [An inverted yield curve need not cause panic](565761c0-a89d-436b-9853-d77ee82c07d3.md) · *markets* (ft-view)
 - [RIP sub-zero yielding bonds?](922a3902-58f6-4562-b6b4-89b74d3b048e.md) · *alphaville* (markets)
 - [Would you wear F1 fashion?](3eaaa9e6-e3e0-478b-befd-bf99cc958fc8.md) · *ft*
 - [Proxy adviser ISS urges vote against $247mn pay for Discovery chief](3d192ccc-4094-42cc-8964-742c7f8250ed.md) · *ft*
 - [​Rising petrol prices drive Americans on to public transport](75d435fc-3e40-41b6-b4f0-0bf74321617a.md) · *ft*
 - [Modernist dreams — the architectural future that never was](5e9f68a0-9039-49c6-b9c4-9dfc654d953b.md) · *ft*
 - [Bankers for Spac deals cut fees as redemptions rise](a1268b40-1a90-4c27-8a86-0c6ed756dd27.md) · *markets*
+- [Estonian president: Nato must bolster its eastern flank before it’s too late](30d0f1fa-593e-4254-9e4e-e9de9e280b73.md) · *ft*
 - [New number-crunching sheds light on diversity debate](e0c0bd8f-f44a-4bbd-a27d-215164a40eab.md) · *markets* (gillian-tett)
+- [The end of an era](46acb65f-9f2f-464a-af8b-829809e80add.md) · *ft*
 - [Coal wins out in bid tussle over Australian energy group AGL](a570cff1-f45f-462c-85a5-7cde44424857.md) · *ft*
+- [Cushioning the blow of the global food crisis](9f76d684-794a-4789-a9cf-75cd4b924abe.md) · *ft*
 - [Generali fires rival chief executive candidate ahead of crunch vote](5676db1c-8fab-442d-95f1-9d1c175e9d61.md) · *ft*
 - [Creaking Scottish ferry network undermines SNP’s competence credentials](30b768c1-d4ff-4c6e-a71e-6a06fadb2c24.md) · *ft*
+- [Polymetal plots demerger of Kazakh mines](9fc2c1b9-8393-444f-a673-1c24901c9986.md) · *markets*
+- [Ukraine war risks destabilising the west](c0a7e365-2cd6-4b3b-b5de-0500aec8c830.md) · *ft*
 - [P&O signals willingness to pay minimum wage if rivals do](c070463c-3273-436e-b38a-7a81ce7520c9.md) · *ft*
 - [Energy rations, best ESG teaching, alumni demands](d70bc509-90f3-40b7-9ba6-aeced0120be5.md) · *ft*
+- [Private equity group TPG spots opportunities after tech rout](c11cae2e-8b05-4cb0-b39c-d1c23af34abd.md) · *markets*
 - [The Oscars red carpet shows there’s more to dressing than gowns](ef22557f-6dcb-425a-905f-0a9a27f80fac.md) · *ft*
 - [China stocks: Shanghai lockdown creates more uncertainty for global supply chains](ab8c3396-df8a-44dc-8c6e-9178be52b17a.md) · *markets* (equities, lex)
 - [Royal Ballet’s 21st-century triple bill is a mixed bag](45c14e80-6689-4b8b-9209-32030ae43b70.md) · *ft*
 - [Middle East ministers hold talks in Israel on ‘common enemies’](9ab9e5be-95fa-407c-8571-3ead7dd93e19.md) · *ft*
 - [UniCredit shareholders urged to vote against Orcel pay](2a968acc-77ff-42c4-9c22-42dd9c931b3c.md) · *ft*
 - [The world’s cities must take on the cacophony of noise pollution](ffacda24-da6e-4a95-9ce5-a3343e23bc06.md) · *technology*
+- [Floating LNG: lack of vessels could stymie a good option for Europe](3757fb48-2d50-4133-90d6-41ab02bfe7a4.md) · *markets* (lex)
+- [NatWest: notching up milestones at taxpayers’ expense](3e6ce1e8-fd5a-440a-88ee-c1f8ed910945.md) · *lex*
+- [P&O needs to sack its chief executive to salvage reputation](89fc645d-1280-4f55-aea0-d319f084ed50.md) · *ft*
 - [Ted Baker: opportunistic bid fails to measure up](e51bb62f-60f3-4304-a6d5-44133fc3fc2c.md) · *markets* (lex)
 - [Joe Biden insists US has not altered policy on Russia regime change](a20a5e71-1361-492f-af9e-ba8dbf874b7d.md) · *ft*
 - [Greensill offered GAM share options as it pitched for funding](78163850-35d0-4dfa-836c-56dc02d83c01.md) · *markets*
+- [AIG files to float its life insurance and asset management business](56b547e5-82d4-4f8a-b341-39eda8bf9bd5.md) · *markets* (equities)
 - [London shouldn’t be levelled down as the UK is levelled up](ab4491be-e663-428c-92a6-198bf4e49ef5.md) · *ft*
 - [US lawmakers ask Credit Suisse about compliance with Russian oligarch sanctions](679dfb3c-64dd-4db4-82f4-0fb8b0c052db.md) · *ft*
 - [Gary Oldman and Kristin Scott Thomas slum it in spy series Slow Horses](e99eccc9-4af8-46dc-8622-e084f0f684d4.md) · *ft*
 - [Adam McKay scores with HBO’s Winning Time: The Rise of the Lakers Dynasty](68faf5b9-c65d-4a38-8a99-9aea1a294b47.md) · *ft*
+- [Western sanctions on Russia lead to talks of a crypto clampdown](892b6030-4d29-4199-abb2-d662936daed7.md) · *markets*
 - [G7 rejects Russian demand for energy payments in roubles](158ae4d5-fc1b-42bf-87ce-e16b915ae8a3.md) · *markets*
 - [Sanctions fallout spreads far beyond direct targets](6766a82f-9416-4e43-86c4-27c8dc348db8.md) · *ft*
 - [US bonds: don’t fret about inversion yet](3bb47cd4-1b93-4964-9824-ab6911e97622.md) · *markets* (lex)
+- [Electric vehicles’ success is a headache for the Treasury](f07ea8fb-0702-4bb2-a2f0-32c7d250a32a.md) · *ft-view*
+- [Patel launches probe into departure of Met chief Cressida Dick](0a5c3361-3844-4540-aa1e-dedb1e4ae6eb.md) · *ft*
 - [ECB supports Poland’s currency with €10bn financing deal](425b922e-6465-4501-8b67-cfedb2fabcc9.md) · *markets*
+- [Donald Trump ‘more likely than not’ committed a crime on January 6, judge says](0498d723-98c6-4fe6-92eb-e52a45bb0927.md) · *ft*
 - [Roman Abramovich suffered suspected poisoning after peace talks in Kyiv](b7315885-0ee4-49d4-98d1-292e5225be06.md) · *ft*
 - [Apple’s Oscar glory upstages Netflix](1e2fe239-14ee-4a29-ad28-c4dcddd17e2e.md) · *technology*
 - [Sunak admits UK’s dismal recent trade ‘might’ be linked to Brexit](484db1cf-e65e-49b3-a71e-fdd915a874a6.md) · *ft*
 - [Russia no longer requesting Ukraine be ‘denazified’ as part of ceasefire talks](7f14efe8-2f4c-47a2-aa6b-9a755a39b626.md) · *ft*
 - [SEC moves to unmask high-speed traders in Treasury bond market](fce9b2bf-1cd1-4127-8018-7d5386c1a729.md) · *markets*
+- [EU confronts UK on wind turbines in first WTO dispute since Brexit](13a158ec-0664-431d-952b-d50e5eaa3cfc.md) · *ft*
+- [Britons face ‘historic shock’ to their incomes, Bank of England governor warns](1b303855-cc54-4e4b-83f6-d0f3e764b6cf.md) · *ft*
 - [Will the education white paper raise pupil attainment in England?](a8ad08fa-7991-468a-b524-c72a294c0822.md) · *ft*
 - [Will Smith apologises for slapping Chris Rock at the Oscars](0bef7611-3864-4350-b98f-39580c8ecfa9.md) · *ft*
 - [FirstFT: US warns wealthy Russians about shifting assets to avoid sanctions](d0ec6afc-8010-4ff0-aa07-d05d0e2d9fcd.md) · *ft*
 - [Correction: Mike Fulwood](eed6b9b7-faf2-4346-8eff-05e66ecbb4b2.md) · *ft*
 - [UK aerospace R&D receives fresh funding boost](9f8020bd-1690-43a1-b681-35aeec541f6b.md) · *ft*
+- [UK minister aims to triple solar power capacity by 2030](60a90c04-f7ea-4a20-ba07-00ca6abced86.md) · *ft*
+- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](051c6d3f-d7a2-4774-9094-a6a7a6bb12cf.md) · *ft*
 - [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](061705b0-df1a-49c7-80ad-1dc8026c73d1.md) · *ft*
 - [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](10a52373-e0ae-4fad-b354-d9f007e56683.md) · *ft*
 - [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](13a373a6-559d-4407-8efa-0ac613485e19.md) · *ft*
 - [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](27b62a2d-fc88-4466-89ac-1ffe1e74b736.md) · *ft*
 - [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](2854d12a-d00e-4961-92de-e2a3684f0814.md) · *ft*
+- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](3892c408-7c93-4aff-a4d4-696243de3643.md) · *ft*
 - [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](3936e160-915f-44cd-9163-7f5bab063377.md) · *ft*
 - [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](407bc8d2-482a-4a7d-ac5a-f476e1818aa7.md) · *ft*
+- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](425fe0f4-8cee-4588-86fb-d813514c1f36.md) · *ft*
 - [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](4b5cd410-df22-4cf9-bb66-c3add3e4d221.md) · *ft*
+- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](521d67c7-a162-43de-a2fc-ee0a8907cb16.md) · *ft*
 - [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](54b35c89-3aa6-4333-8502-c8bb302d27b5.md) · *ft*
+- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](5b988de9-71c2-4881-af25-34cea4e2a88c.md) · *ft*
 - [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](5c7ecc79-3471-4d98-9e19-7a62abb258bf.md) · *ft*
 - [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](60c63a03-6edf-4d57-a5b3-54676c346469.md) · *ft*
 - [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](6d2dc53a-92a3-4bac-b4ae-5e731b86593b.md) · *ft*
 - [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](74d305ad-367d-4eaa-8ecf-9d433d1b54d4.md) · *ft*
+- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](83ab12a5-33b0-4e23-85a1-b3cf87d085de.md) · *ft*
+- [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](855e97ab-7208-47b7-83f6-5abeb4c8060a.md) · *ft*
 - [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](917a21d9-418c-4d81-97bb-bddc5270da14.md) · *ft*
 - [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](960a1d37-386b-4134-b568-8a62b7474500.md) · *ft*
 - [Live news from March 29: Russia says it will ease military activities in Kyiv, EU states expel Russian diplomats](9d025e28-72a2-40ef-9a1c-9deba65144ee.md) · *ft*

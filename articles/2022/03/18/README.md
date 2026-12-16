@@ -1,11 +1,12 @@
 # 2022-03-18
 
-95 articles · [March 2022](../README.md)
+117 articles · [March 2022](../README.md)
 
 - [FT Crossword: Number 17,046](4b62fc03-2ed6-4c68-ad56-0aa7cf2e96f5.md) · *ft*
 - [Letter: Instagram ban shows the internet’s vulnerabilities](d8abaa6c-167b-48aa-9c7b-a7974a8eeba6.md) · *ft*
 - [Letter: Potential hit to reputation of China has ‘no limits’ too](0d6e64f4-4d67-4acd-bf95-7cee68604b47.md) · *ft*
 - [Letter: Pressure Moscow with daily reparations tally](25e60b51-9b82-4e0e-96ec-6ae5dcea0d94.md) · *ft*
+- [UK has failed to demonstrate benefit of post-Brexit trade deals, MPs warn](af1ef504-ee32-43c0-b7d5-81d045714618.md) · *ft*
 - [Ex-FCA chief Bailey ‘fell asleep’ in pensions mis-selling meeting](f8f154c2-2e8c-4127-9420-dce26a760502.md) · *ft*
 - [Google/cloud: third place is good enough](3fa07f5d-7ee1-4604-a832-072d57ccd947.md) · *lex* (technology)
 - [Taiwan military drills take on greater urgency after invasion of Ukraine](44ba907e-31ba-4dc8-9701-bf67d1348841.md) · *ft*
@@ -18,7 +19,9 @@
 - [Letter: Preserving heritage is a way to defy Putin](c1680d87-8540-4c0a-b8fa-c9f31f28af0c.md) · *ft*
 - [The Great Nickel Pickle](7beb7725-33bf-4885-8aa0-0417edc4f128.md) · *ft*
 - [Why UK energy needs an ‘everything’ strategy after Russia’s war](7daaffe5-a338-42a0-b827-8e7efd55a605.md) · *markets*
+- [Sunak warns UK faces £70bn hit from EU ban on Russia oil and gas](70fc440a-4fb4-4d8f-93ab-888f68285131.md) · *markets*
 - [The search for the perfect backpack](8bcad210-2272-48ad-ae03-81e97a013e07.md) · *ft*
+- [French Braid by Anne Tyler — a tender, time-hopping portrait of family life](a8cc7954-a3b9-421e-9109-6ec4085f0e48.md) · *ft*
 - [Banks and Russia: there is no easy way out](ecb4bccf-5cb2-49a7-ba36-61354ad8ad72.md) · *ft*
 - [FCA leaves crypto firms in limbo as registration deadline looms](e2294ba4-3249-4272-91c4-0aee44e3368e.md) · *markets*
 - [Investors flee from bank sector ETFs following Ukraine invasion](61cf1a35-0501-4e9c-b945-fac9434e3a7c.md) · *markets* (equities)
@@ -27,16 +30,19 @@
 - [Propaganda war rages as Russians face huge pressure to back invasion](0a45e38c-10c8-4d7f-bc7a-4a7e5e92024e.md) · *ft*
 - [Russian oil exports to India surge as Europe shuns cargoes](5efc6338-3f01-4015-aedf-53a4a1944ca8.md) · *markets*
 - [The Great Nickel Pickle](de25fafd-e968-475f-8b66-3df0a42b448c.md) · *ft*
+- [Big Tobacco’s future in Russia goes up in smoke](c5848985-7fe5-4a21-b071-2c3a94d77357.md) · *ft*
 - [Sainsbury’s advisory rejig adds new angle to perpetual bid speculation](8497be64-c4ac-45cb-b31b-08a19839bcba.md) · *ft*
 - [Timeless relevance of Markowitz’s ideas for finance and investing](31991efb-3a88-413c-83dd-fea5c7aded58.md) · *markets* (equities)
 - [From pasta shortage to run on iodine pills, panic buying hits Europe again](43ed293b-2a0d-4f18-8039-3ff2d728b9a4.md) · *ft*
 - [Sounds of the street: a battery-powered symphony for electric cars](33c4b686-ed61-4cd9-bd8a-69b5a09011d4.md) · *ft*
 - [Dealmaking and debauchery return to Bourbon Street](3505baa5-8777-423c-bbee-002424fff4bb.md) · *ft*
+- [Retirement could be on hold if you follow the misery index](838423fc-7ca7-409e-ae9a-4bd9efff4be0.md) · *markets* (equities)
 - [Is the underwired bra over?](2b0b614a-ef83-4991-aabf-1dee87cb1da7.md) · *ft*
 - [Body bags, burning buildings and buzz cuts for soldiers: how Kyiv is surviving](4cd718fe-92ef-438b-aec2-d00029a0bb8d.md) · *ft*
 - [Hidden Masterpieces, Sir John Soane’s Museum — unseen drawings reveal the architect’s mind](228c9975-3f2e-4f45-b375-c329c34aea2c.md) · *ft*
 - [Meta sued by Australian regulator for allegedly ‘misleading’ crypto ads](132c7877-bd74-4957-925b-414f12ec6aa4.md) · *markets* (technology)
 - [Biden and Xi fail to bridge differences over Ukraine war](0f774fdb-c000-4cbe-ba51-f6586269bb57.md) · *ft*
+- [Macron sides with southern nations on energy market fixes](df0dbfe8-8a61-4143-b428-dec3a00dcfcf.md) · *ft*
 - [Is China uninvestable, redux](0c8e60bc-6fd7-4ac8-bd07-c3e80ef4f58d.md) · *unhedged* (markets)
 - [Porsche accelerates shift to electric after unexpected EV success](9d03991a-063f-4ff4-ab6a-1367eccf85d9.md) · *ft*
 - [Sycamore considers bid for UK fashion group Ted Baker](43857f05-4079-4a07-8498-c41674f0639f.md) · *markets*
@@ -46,23 +52,33 @@
 - [Hinako Omori: A Journey . . . — nature and tech make an atmospheric album](0574205b-95e9-4c28-b82d-172535485998.md) · *ft*
 - [Rosalía plots a bold musical course in Motomami](8dd346f3-e0a3-41be-9dbe-49da1e9bbedf.md) · *ft*
 - [Walter Smith III & Matthew Stevens Present: In Common III — personality and free jazz](e1d951f2-0d45-4fea-801f-82023c997a1f.md) · *ft*
+- [Bulgaria’s former prime minister Boyko Borisov detained by police](8e7f1c9d-ce70-4b97-88bb-27cc0c29acfa.md) · *ft*
 - [Fashion and homewares brand Toast mentors emerging artisans](f83aa4c6-1116-4cf4-bd68-1dae83fe5358.md) · *ft*
 - [The home in 50 objects from around the world #21: table centrepiece for 100 guests](09edf935-16bd-4e5a-8507-91098abc32b1.md) · *ft*
 - [From Bauhaus to Kaunas: Lithuania’s hidden Modernist architecture](2cda984a-257b-42ba-bae9-d73d0e5be7d2.md) · *ft*
 - [US liberals face a reckoning](559af5e3-71b8-425f-a3ca-e043aa620a15.md) · *ft*
+- [FT Weekend Quiz solutions](59970658-50fb-45c4-a481-997f3c3603fa.md) · *ft*
 - [FT Weekend Magazine Crossword Number 581](9f27e64d-822b-402c-95ea-3e1b057960fa.md) · *ft*
 - [How the heron heralded the modern conservation movement](ed567cf0-794d-4f40-8cf5-872b31a9887b.md) · *ft*
+- [FT Weekend Quiz: Julian Barnes, Olympic boxing and Sweeney Todd](c6dadbb3-c4e9-4fe9-889a-3e77a2631564.md) · *ft*
+- [The urban fox hunt. No beagles. No killing. Some halloumi](c2d21202-42a4-4b21-a976-a2d90ac4f580.md) · *ft*
 - [Run and Hide by Pankaj Mishra — metafiction and betrayal of truth](5f65512f-f62e-49d1-abf4-8b2e63f38330.md) · *ft*
 - [Playing with Fire — Maria Yudina, the dissident pianist who survived Stalin](7945297f-a18d-4f3c-abb0-f15e0fc499ed.md) · *ft*
 - [Myanmar junta approves Telenor’s divestment from country](f8172a34-fc2b-4998-bdd8-94299636f7b0.md) · *ft*
 - [Inside Vitsoe, the British company with a very long shelf life](6baf9e71-fe37-45d9-90c7-661908b4afde.md) · *ft*
+- [A sneak peek at the SEC’s climate disclosure proposal](51b0ae50-785e-4544-86be-099562ba8987.md) · *markets*
+- [Russian bond interest payments flow through western financial system](c381f620-1897-489a-81d1-956f01fb0bf0.md) · *markets*
+- [Monetary policy in uncertain times](82e51398-999c-4277-ac6e-a2dbb4d99c97.md) · *ft-view*
+- [China oil prices: stress signals for local refiners will not end soon](49e6955a-f138-425c-8d2b-a0c3b2fe2332.md) · *markets* (lex)
 - [Fed’s Bullard says rates should top 3% this year to combat inflation](3e4b6a89-1c50-4f5c-856e-4220a9da0fac.md) · *ft*
 - [Activist demands departure of WisdomTree chief executive](40736bb6-3445-4024-8d5c-b0374dde4e48.md) · *markets*
 - [It’s Friday quiz time](fd11a35f-4971-4bd8-a4d7-7cbf7f7c3552.md) · *alphaville* (markets)
 - [Pension transfers decline as advisers back away](4017ba2f-f94b-4e5e-b073-a8687708879f.md) · *ft*
 - [The Lex Newsletter: Ukraine war deals body blow to globalisation of capital](229647a7-ac3e-4dd3-b8f7-381a2fa3bb6b.md) · *lex*
+- [UK ministers warn P&O may have broken law over crew sackings](d2910ca8-5bc8-4b26-90f6-3da6355d99b5.md) · *ft*
 - [William Hurt, actor, 1950-2022](971778ac-d75f-4ed8-ab88-182b6dca9abe.md) · *ft*
 - [What Dolly Parton can teach Vladimir Putin](395cf4b6-8eb5-4c33-9c1c-0c7b92047099.md) · *ft*
+- [What would a good immigration policy look like?](8e941a78-4d4f-4bdf-9e3a-2f290ab342ac.md) · *ft*
 - [Mindful ways to deal with life’s twists and turns](c25816ce-784b-4af3-8ef6-781bd2349d44.md) · *ft*
 - [‘Until my mid-twenties, I was scared of the dark’](f212fe92-d451-49cd-8f3d-4e3176702e7b.md) · *ft*
 - [The myth of rich people’s problems](368e5fe8-24ed-4063-9a8b-6c388dc1e09c.md) · *ft*
@@ -76,15 +92,19 @@
 - [The dark side of using AI to design drugs](43102ee8-bee0-4803-bc51-4a313f04d550.md) · *technology*
 - [Investors’ Chronicle: Smart Metering Systems, Fevertree, Restaurant Group](008e7266-9482-4817-ac01-8eeb0d6b9a20.md) · *ft*
 - [UK’s first Covid loan scheme wound down after repayment](2273f614-6f94-4321-b887-58d18e2bd89b.md) · *ft*
+- [Policymakers juggle fight against inflation with economic hit from war](6a58c31c-885c-4bcb-9051-2795ccea58d6.md) · *ft*
 - [Directors’ Deals: Darktrace director cashes in after share price bump](f0058cab-94c2-447e-abb2-f8caecdf8040.md) · *ft*
+- [Putin’s war is a tragedy for the Russian people, too](cfcf0615-49c8-4d5a-a10b-ced9e1892da8.md) · *ft-view*
 - [US mortgage lenders: higher rates bring down the house](e1ac99a4-7231-432d-87e7-5a9cf95ef94e.md) · *lex*
 - [P&O Ferries scandal: was sacking 800 staff legal?](707d708a-bf0d-494f-b54a-ffd754152bca.md) · *ft*
 - [Shell resubmits plan to UK regulator for large North Sea gasfield](3664e3e8-d48e-4dba-b674-f0f469dba227.md) · *markets*
 - [The global economy’s growing risks: stagflation, refugees and lockdowns](0f7945f5-b269-4d13-9151-c1ac9ec6fddc.md) · *ft*
 - [Billionaires bank on UK establishment to burnish Chelsea bids](3830c75c-a01e-48ea-b74c-58e8b5fe0195.md) · *ft*
 - [Letter: Greeted with a hashtag for female empowerment](129cde99-aace-4992-8ab3-e2d6ed4b1622.md) · *ft*
+- [Letter: Well-managed coppicing helps wildlife and carbon](4c00c52c-3ff0-42af-b299-1fb891b2dd6d.md) · *ft*
 - [Letter: Military must march to the beat of a different drum](29f091ca-a1fe-4ed8-826f-965710397217.md) · *ft*
 - [Letter: Nexus of globalisation and war is subject for a thesis](72f22efd-8e8b-4e60-a99c-d7c6b09cb1e3.md) · *ft*
+- [Letter: Why the Syrian playbook may be hard to emulate](c9a501e0-08f8-49a6-a93c-70710f4a31c8.md) · *ft*
 - [Letter: Recalling how the ‘siloviki’ engineered end of Yukos](51c292e7-fa17-4f42-92cb-9cd942e2aa91.md) · *ft*
 - [Letter: Russia lacks the GDP for great power ambition](6e6fbd35-3daa-42e2-a2dd-ef8633a119e9.md) · *ft*
 - [Letter: Somerset House rabbit warren is art lovers’ hell](4c2aa6f9-fb6b-4c26-9fc7-6795bdfe0e45.md) · *ft*
@@ -93,7 +113,9 @@
 - [DP World risks UK reputational damage with P&O sackings](20a0e447-2d5a-42ba-b17f-64f2baa6194f.md) · *ft*
 - [Sunak pledges tax cuts to ease UK cost-of-living squeeze](f52f790f-d3d9-4f7f-b6d7-760d9643b8bd.md) · *ft*
 - [The dangers of the Russian cultural boycotts](d25af7bd-078e-42e9-a370-0246f13484d7.md) · *ft*
+- [Regulator probes concerns over P&O Ferries pension payments](dffbab03-fc8f-49fa-85c4-a87cab076aaa.md) · *ft*
 - [Boris Johnson faces Commons rebellion over UK borders bill](340de155-dac1-4ab5-8e1a-02d7a39479ef.md) · *ft*
 - [Brazil’s supreme court blocks messaging app Telegram](ff094139-b411-4850-95f7-051e3676736f.md) · *technology*
 - [Britons rally to support Ukrainian refugees as sponsorship scheme launches](6641bd1a-39ad-45c0-8019-ea9bd655f6e4.md) · *ft*
+- [Macron, Zelensky and the look of leadership](cc941fe7-82a1-42fb-9459-f7108ffe8781.md) · *ft*
 - [The Aleppo record store silenced by war](3895d2de-1ce3-489e-83dc-6fc859b9f805.md) · *ft*

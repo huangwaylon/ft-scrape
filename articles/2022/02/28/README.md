@@ -1,6 +1,6 @@
 # 2022-02-28
 
-265 articles · [February 2022](../README.md)
+278 articles · [February 2022](../README.md)
 
 - [Letter: Shelving plans for a fur ban earns warm welcome](38dd323b-3b4d-4cb5-b24a-4612516e234a.md) · *ft*
 - [Letter: Reversing an increase in rates is always less painful](0610be1a-f756-449c-a421-fcb32691fd10.md) · *ft*
@@ -61,6 +61,7 @@
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](97f6822d-b1a7-414b-ab0c-3b869b7b6f61.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](9a413491-823a-40aa-a8cb-4c5866d0f6e9.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](9b4f1fda-44d8-4517-a185-186ca13d5ea7.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](a09116ba-d032-46b5-a765-cf61191c505b.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](a2b28448-ddb4-4a5b-8be6-bb6dab06d3fc.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](a43a4f18-6d97-410f-8b3a-81b963a9ab85.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](ae9a4e32-3731-4a65-9cf5-eb43a45ae32b.md) · *ft*
@@ -122,6 +123,7 @@
 - [Technology shifts automakers into high regulatory gear](2abaebd7-6924-481e-9c18-406d2c947cf2.md) · *technology*
 - [Breakout beginners — a round-up of the best debut fiction](bf9f5ad1-aa72-4f11-ab79-c303d9d9e4c9.md) · *ft*
 - [Further reading](c41ec0e3-0a51-4128-a9e9-3e715c0fcaf7.md) · *alphaville*
+- [The brilliance of adapting Elena Ferrante for the screen](9dc24340-1bee-44bf-b70a-54a92e010551.md) · *ft*
 - [Pharma dealmaking hit by greater scrutiny of prices and competition](697f27b3-6b23-4326-95b5-02c25623eee2.md) · *markets*
 - [‘Greenwashing’ warnings accelerate drive for business sustainability standards](95b45edf-fd9a-45e2-96f8-9803787ef860.md) · *ft*
 - [EU pandemic strategy tries to bridge drug companies and civil society](ae79998f-9bb7-4e49-ad14-9775a1d816f3.md) · *ft*
@@ -143,6 +145,7 @@
 - [How Russia’s attack on Ukraine blindsided investors](39667e62-60b9-4519-b07a-40c19b21bdd9.md) · *ft*
 - [EU heeds Ukraine’s calls on sending weapons](800b9cdc-e0a8-42c5-9cb5-3e04242ad9b3.md) · *ft*
 - [Sanctions and markets](75b4737a-3390-4982-84f9-f9235bc88a38.md) · *unhedged* (markets)
+- [Australia’s biggest ‘buy now, pay later’ company buys rival to drive US push](9eae33df-c8b7-4743-8541-1b3d91c01598.md) · *technology*
 - [Catastrophic floods pile pressure on Australian government](e5c6d6c3-9ff3-4bd0-aeea-5a45fa9fd792.md) · *ft*
 - [Hong Kong mortuaries fill up as Covid cases surge](79eed1b9-78ab-45fb-99f6-c617d9d946fa.md) · *ft*
 - [Equinor and Daimler Truck cut Russia ties as Volvo and JLR halt car deliveries](e4b5ade3-01d1-4db8-b197-257051656684.md) · *ft*
@@ -179,6 +182,7 @@
 - [BP/Rosneft: divestment is long overdue](72ef7f27-e1fb-4fd6-a1a8-baaa963a825e.md) · *markets* (lex)
 - [SnapAV: follow the ETF](5d22d5f9-50e7-4401-8e17-4e2b1e797826.md) · *alphaville* (markets, equities)
 - [Roman Abramovich ‘trying to help’ end the war in Ukraine](3fe58bed-0435-4774-82e1-d7ad915bfe49.md) · *ft*
+- [Mark Lockheart’s Dreamers — jazz substance and alt-rock grit](b1fcbf7e-a6d7-46ff-9563-39d273e56c6d.md) · *ft*
 - [MSCI and JPMorgan under pressure to axe ‘uninvestable’ Russia from indices](3f990158-b8e8-4291-9ae1-997974533a45.md) · *markets*
 - [Swiss break neutrality tradition to match EU sanctions on Russia](80c268fa-61d4-42ac-a9f4-310f12678c43.md) · *ft*
 - [Top tech for the trip to work – and back again](65d6d403-e566-4397-8caa-605c8326fc2b.md) · *technology*
@@ -206,12 +210,17 @@
 - [‘This is a mess’: anxious Russians grab cash and plot emigration](424d8ed3-34ce-4729-8d9c-eebf0c7f5d4d.md) · *ft*
 - [Big Tech dragged into online war](81163935-0ba1-4897-aa08-c255f98a3b2d.md) · *technology*
 - [UK ‘working through hit list’ of Russian oligarchs to face sanctions](bd217895-f815-45c8-a6b1-ff2e2494e443.md) · *ft*
+- [FirstFT: Russia steps up assault on Ukraine](5752e61b-2365-415b-92d1-2de2e427595b.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](04b2e8fc-e3cf-473c-a292-037240b8861f.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](04fe9f60-c8f5-45bc-9458-194e148a2d23.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](051dbf96-a2aa-4f01-b365-7026fadeeb2b.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](060ddaf8-ec33-428a-bfdc-dd499a37606d.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](0a525e97-d207-44ac-a623-747a19da1466.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](12a9eb58-6896-49a7-a6f7-8c08629b3e8b.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](15ba5c37-7df5-498d-8a2b-b91f86f9243c.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](1fb514b6-a25f-4185-9dcb-4b761090c91a.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](21153032-c8a0-43eb-a7d3-ac4ccf59ca8a.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](26fa3675-932b-4639-b658-2cea58f6c028.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](2ef84539-6fc7-44c7-b450-d609c94d9beb.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](32767eef-09d4-496e-88c3-e356499762ef.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](35d2aa04-e763-4315-a61e-babed339dfd6.md) · *ft*
@@ -249,13 +258,16 @@
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](b42235a0-a761-4376-8132-27945214b6ee.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](b8983ca6-4a24-40f0-b415-3a9f8a5a74c3.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](bd62eec1-6e20-4428-af64-b26131c9b371.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](c60a37ee-6ee6-49e9-9a3e-326fc0b0807c.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](c61aaf81-5716-494d-9a6c-9047620f4aed.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](ca970fe0-2dcb-4052-886e-1222e4d0237d.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](cb5d31e1-11bb-4fa1-94d0-bdddfef5ffaf.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](cea99484-efce-41de-917c-17177f871944.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](cf72eda3-2183-442c-ac3c-5221108d9ba8.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](cfcdd1f4-bf56-4c5b-b94a-7a7be7c03b28.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](d1be3f85-479c-4d1c-b403-8a1c7a2f4ab9.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](d2420e6d-cc9d-4b48-9c1a-cf3ada538a10.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](d533d590-9e0d-4bb7-9401-18430b7f50b9.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](d947a931-04a6-4135-8bf9-c649aa8d718f.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](db390e5a-6448-4863-a607-46c3819adb0e.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](dba05e5a-b5c9-4c5d-9cda-ff7933a377ef.md) · *ft*
@@ -264,6 +276,7 @@
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](ec6bca4d-a458-48f5-a36a-e5a7a632283a.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](ec876d0b-5bcf-416a-894d-4987c0d6166a.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](f446f785-72ac-49c7-b061-6fae27a1981a.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](f635a40a-3aea-4874-8f16-28fe74f70114.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](f8d648a7-7aed-43bb-b8fc-73f71d0e9e40.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](fda0aacb-9f3a-4de9-99b2-24d3af3ff5ea.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](fe842b93-be1f-435f-9b9e-550126b750c0.md) · *ft*

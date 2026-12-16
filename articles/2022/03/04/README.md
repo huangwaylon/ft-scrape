@@ -1,12 +1,14 @@
 # 2022-03-04
 
-125 articles · [March 2022](../README.md)
+143 articles · [March 2022](../README.md)
 
+- [FT Crossword: Number 17,034](aca7fa62-e873-4b8c-8839-c53f1f64a851.md) · *ft*
 - [Letter: Recalling 1939 and the crisis over Czechoslovakia](6ce6e107-c593-4f96-9a6e-e01b3f8603db.md) · *ft*
 - [Letter: Putin’s is only one side of the national character](97665e68-211d-44f8-9863-393071cff814.md) · *martin-wolf*
 - [UK lacks ‘credible plan’ to drive net zero transition, Lords report warns](b2a345d5-6a7c-4c7b-9247-0f6031643cf0.md) · *ft*
 - [Ukraine outcry and Covid chaos overshadow Xi’s celebrations](deb20880-9ee2-4d71-a103-f53f9d4596f6.md) · *ft*
 - [Letter: California bill to protect children’s data sets example for others](4d114408-3fd5-444a-aaf6-f799f188b1e9.md) · *ft*
+- [Russia’s invasion of Ukraine adds to pressure on chip supply chain](ac8733c4-bfea-4499-8a48-4997a77ad33f.md) · *technology*
 - [Letter: A surcharge will not hurt Big Oil’s renewables pivot](5b9dffa5-d2ed-4668-94ba-216bf3b2fbf6.md) · *ft*
 - [Letter: How to increase female representation in C-suite](11b1a216-58c3-4ab5-bf60-caa505565afd.md) · *ft*
 - [Letter: Paramount had its own behind-the-scenes dramas](37128f9d-b499-46a3-a92c-d47eaa6c19bf.md) · *ft*
@@ -24,6 +26,8 @@
 - [Road-testing the world’s first carry-on wheelchair](0c134b70-cf2c-4069-aff1-cda60d39b6b8.md) · *ft*
 - [The King of Spacs and Queen of stonks face reality](66cf023e-af7f-47c2-8aa2-8e71d9312229.md) · *ft*
 - [The bleak market outcome for Russia after Ukraine invasion](a4da1cb2-4f9f-46fa-8a6b-37c96ea30b34.md) · *markets*
+- [War in Ukraine reminds us that maps can be weapons](679350b2-4959-4cfd-bbb6-e879349a27da.md) · *ft*
+- [Commodities prices soar over Russia supply fears](804f9d82-accf-4aa3-b5fc-78543abd45c7.md) · *ft*
 - [Deutsche Bank’s key Russian IT unit hangs in the balance](b3d93001-ab0b-43e1-a7f0-f3e2500a6da2.md) · *technology*
 - [Emerging markets: where investing and politics meet](fff4b115-c490-4c2b-ad56-e3f363ed9504.md) · *markets*
 - [Borrowed money funded share purchases by ‘Spac king’ Palihapitiya](e7362411-33b2-4150-b347-a32cc4657360.md) · *markets* (equities)
@@ -45,6 +49,7 @@
 - [Military briefing: Logistical problems bog down Russia’s assault on Kyiv](8909059a-ea62-4fb4-9aa6-442d70c0161c.md) · *ft*
 - [A gastronomic odyssey around Lisbon with Nuno Mendes](3f236229-9476-497b-b5a6-e2bc45fa6a61.md) · *ft*
 - [Floral designer Ruby Barber offers an insider’s guide to Berlin](b74a17ea-e2fe-4aa2-8856-86c69dd6269c.md) · *ft*
+- [Microsoft suspends Russia sales as Ukraine urges Big Tech action](76e7aeb9-53fb-4418-8492-f22d9af5b7ec.md) · *technology*
 - [The Weather Station slows things down on How Is It That I Should Look at the Stars](e3aede6a-cbce-489a-b4bd-971e3b7e3afd.md) · *ft*
 - [Russia’s nuclear alert means Nato must tread carefully](b6bfd338-f2e0-43c2-96f2-0cd918303ea2.md) · *ft*
 - [US economy added 678,000 jobs in February, cementing case for rate rises](d5c8010d-5993-4dcb-884d-2dadfcdf37aa.md) · *ft*
@@ -58,12 +63,16 @@
 - [Putin proves my point. Whatever it is](6ea18680-0f46-4af1-a3f1-d92d2daaae15.md) · *ft*
 - [The magic of your own mural](e7a2982a-d7be-4243-83f5-df130677867b.md) · *ft*
 - [FT Weekend Quiz solutions](099d4a01-4306-48fa-88c6-0a486b90e024.md) · *ft*
+- [The home in 50 objects from around the world #19: the cardboard box](873f10e7-7ac6-4a94-8997-d9d2e8eac433.md) · *ft*
 - [Interiors on a plate: rise of the online homeware curators](71ce42c3-44ff-407a-bb82-47218666feb9.md) · *ft*
 - [FT Weekend Quiz: Al Capone, Bob Geldof and Puccini](0d3adf01-1d9d-416d-9528-b61f020f0921.md) · *ft*
+- [Glasgow Film Festival combines global events and local talent](b1cfcf1f-cc81-4957-9ca7-b269b6ef3e99.md) · *ft*
 - [Canada inspires other nations to consider tariffs on Russian trade](88b1b680-cc23-4e69-ba2d-69c7d96910b0.md) · *ft*
 - [Wheat prices hit record highs as war halts exports from Ukraine and Russia](e6a28dd9-ecea-4d67-b6b5-a50301b731b2.md) · *markets*
 - [Eastern Europe central banks step in as currencies slide](020ce1eb-68cf-4c47-8862-8b42f6fd3e39.md) · *markets*
 - [Would Putin ever really go nuclear?](57b1caae-c9d8-4d9c-928c-66e2190ee653.md) · *ft*
+- [From here to modernity: the Palm Springs festival of architecture](b2899eee-9d91-4ae6-8c40-490e26caf362.md) · *ft*
+- [An ESG case for defence companies?](abc81ace-522d-49a6-993f-0da0d35250cc.md) · *markets* (gillian-tett)
 - [The Instant, by Amy Liptrot — swipe left](38a5679f-411f-45de-9053-f8c23bddd686.md) · *ft*
 - [Iran inches closer to nuclear deal](eb663500-0eb1-4094-9996-9d3d8d91535d.md) · *ft*
 - [The Lex Newsletter: sanctions against Russia should go much further](ea484197-c7ba-4e58-b35a-d3e5f5f4d436.md) · *lex*
@@ -75,13 +84,16 @@
 - [London mayor plans to expand low emission zone to whole city](720375ab-dced-4f4b-a3fa-821d70ed53f0.md) · *ft*
 - [It’s FAWUK time](b6e69763-18e6-46d3-b99a-a6b68167abc6.md) · *alphaville* (markets)
 - [Further reading](0c0c5412-d3be-48b8-8003-6864e4d50554.md) · *alphaville*
+- [Trump vaccine chief returns $3.9mn to GSK over sexual harassment claims](aa2b8b5f-6dd2-4dd9-9d48-10e4d3f2afe2.md) · *ft*
 - [Letter from Ukraine: the language of war](367fffa1-0ba8-418d-ba05-e63c70cc0c1b.md) · *ft*
 - [Russia/luxury goods: limited exposure to conflict risks](b5f8e51a-de6d-4ae3-a27e-bc67cd69cdf2.md) · *lex*
 - [The legal fallout from the Russia sanctions](88d9a6b4-4a5a-4306-adb0-87236a615d1d.md) · *alphaville*
+- [Football faces a moment of reckoning](92920f9f-e00a-44bf-96ad-1f0233e06218.md) · *ft*
 - [Tesla wins approval for first European gigafactory](e80ce085-f609-4c3a-b5d2-8e2f02b5be0b.md) · *technology*
 - [England’s law, not its lawyers, is to blame for the oligarch gold rush](e6c7b0e1-f02c-413c-a318-f0c4030d07b8.md) · *ft*
 - [Web3 allows tech to indulge in its love of both speculation and idealism](879ae372-bb3b-4aa1-a264-ce32304a77d9.md) · *markets* (technology)
 - [Bitten by the plug-plant bug](25258438-2334-423f-9f34-8455a165cfa1.md) · *ft*
+- [Allianz boss given bumper pay rise despite Structured Alpha debacle](b37612fd-316e-4198-88ae-112b4abca789.md) · *markets*
 - [Shelving UK’s ‘Silicon Valley’ could cost economy £50bn](d6eb3d5f-a492-4681-84e1-b9d694781d09.md) · *ft*
 - [A push for power dressing at muted Paris Fashion Week](2c19b8a1-e814-4e0e-9e61-5decdba5c39b.md) · *ft*
 - [UK households feel the pain of inflation](269bcf8d-7ee1-4050-9947-12fbb321ff03.md) · *ft*
@@ -96,6 +108,8 @@
 - [War in Ukraine sparks a commodity crisis](555b7167-eaf2-43a0-a66f-802e39cccf36.md) · *markets* (ft-view)
 - [Australian cricket legend Shane Warne dies](40a02f56-2f2a-4334-a1f1-316bc43eb717.md) · *ft*
 - [CMA investigates Mitie over immigration centre bids](daeee5a3-423c-40b6-876c-5cc09f242d79.md) · *ft*
+- [Ukraine war is chip industry’s kryptonite](950072f0-8c22-4050-bc63-631fa4b481eb.md) · *technology*
+- [Callout to readers — the shake-up in home and car insurance](83a62ac5-9a58-4bf6-870f-05e1e3b8ae6b.md) · *ft*
 - [Investors’ Chronicle: Aviva, Polymetal, Travis Perkins](d26f0f2a-5472-4be2-9ce7-2a130c6bce15.md) · *ft*
 - [Big luxury brands suspend operations in Russia](64e1e17f-35c0-415f-b4a2-9e111897c7a4.md) · *ft*
 - [Directors’ Deals: Atalaya Mining directors sell as copper boom continues](bde28b1c-b57e-45b8-92e7-7905b3c2227a.md) · *markets* (equities)
@@ -106,7 +120,9 @@
 - [Hong Kong’s elderly vaccine refuseniks unmoved by soaring Covid deaths](2fc33998-2216-41b6-8b7e-bab843f3f917.md) · *ft*
 - [Shell stands to make $20mn from contentious Russian oil trade](9aecf062-7882-4418-ae50-a92eb7523adf.md) · *markets*
 - [KKR and Macquarie in talks to buy UK Power Networks](cd6db99a-3de3-4fda-b1bb-0c8e35794472.md) · *ft*
+- [Russia bans Facebook and restricts Twitter as it tightens grip on information](b2bc707c-70bb-4b7a-bfca-93ae19125588.md) · *technology*
 - [Letter: How Russians contemplate the journey ahead](cc0e77ef-8b06-49e3-81db-4c805ed0d325.md) · *ft*
+- [Letter: São Paulo’s visual appeal is its lack of ad hoardings](81d6b824-a925-4117-ae8b-898185ba3428.md) · *ft*
 - [Letter: Villa particulars stir revolutionary memories](c0444d22-b163-497f-8530-89a615ad5588.md) · *ft*
 - [Letter: Medicine must harness mind-body interactions](d00c69f8-cbcf-44eb-841b-1333a3da4536.md) · *ft*
 - [Letter: Talk of healthy living drives one reader to drink](1f006af1-5af3-4c74-9a9b-9aa282214c1d.md) · *ft*
@@ -117,12 +133,14 @@
 - [Letter: Modern evolution theory had a stuttering start](dba15f5f-efa6-4b0e-9683-6d0f2d87faf1.md) · *ft*
 - [Letter: MCC presidents are nominated, not elected](ee6d37d8-6d3e-463a-ad91-cbe86574c6db.md) · *ft*
 - [Letter: Trudeau should recall how his father’s use of martial law failed](2bf6096c-d607-4f75-aea2-bfb83391b8fd.md) · *ft*
+- [Ukraine war sparks revival of hacktivism](9ea0dccf-8983-4740-8e8d-82c0213512d4.md) · *technology*
 - [Post-Brexit turmoil strains English farmers’ ties to Tory party](16851891-73f7-490f-b3ab-76fce2a297ac.md) · *ft*
 - [Investors face deep losses on $170bn in Russian assets](dca77dfb-f5a8-4e99-a53f-a2778d115410.md) · *markets*
 - [‘Magic circle’ law firm Linklaters to exit Russia amid Ukraine crisis](6eeed74a-01c2-4ad5-8e2d-fc936c3ee882.md) · *ft*
 - [Boris Johnson vows to step up pressure over money laundering in UK](f799da1b-d27d-45f5-aa1e-053290f8bd0c.md) · *ft*
 - [The debt that pleasure owes to power](ea41ad35-f836-49b1-8004-aa5db97f6c1e.md) · *ft*
 - [The importance of the lament](2bd55d8e-9671-485a-97b7-f04b635b0e6c.md) · *ft*
+- [The ‘London laundromat’: will Britain wean itself off Russian money?](cfb74ef3-13d2-492a-b8da-c70b6340ccdd.md) · *ft*
 - [Playtech chiefs accuse Aristocrat of misinformation campaign in bid battle](58555630-ce2d-4fe5-9c79-7704de0ec94c.md) · *ft*
 - [How do I tell my daughter about the war?](120ce363-ab67-43a3-8436-e6ae92971801.md) · *ft*
 - [Kyiv diary: ‘Was I right not to leave?’](307c8729-bf83-47e1-8e23-1c23abd0067b.md) · *ft*
