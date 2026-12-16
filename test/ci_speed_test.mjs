@@ -204,5 +204,63 @@ if (what === 'search') {
     `/stream/${M}`, `/stream/${M}?page=201`, `/search?q=equities&concept=${E}&dateFrom=2021-12-01&dateTo=2021-12-31&sort=date`,
   ]) console.log(`SEARCH ${path} ${JSON.stringify(await grab(path))}`);
 }
+if (what === 'recall') {
+  // Which search term, combined with a section's concept filter, finds ALL of the
+  // section's articles? Compare search results against the (complete) listing index
+  // for a window inside the listing's coverage. Logs counts only.
+  const CONCEPT = { markets: 'c91b1fad-1097-468b-be82-9a8ff717d54c', equities: 'b7ea3c33-ea8c-432e-bb7e-e3bbc8fdc2bb', alphaville: '89d15f70-640d-11e4-9803-0800200c9a66', unhedged: 'db8de0a9-7c15-46c8-b0cc-3977c6bd5e8b' };
+  const JS = `(() => { if (!document.title || /security verification|just a moment/i.test(document.title)) return null;
+    const items = [...document.querySelectorAll('li.search-results__list-item')].map((li) => ({
+      url: (li.querySelector('a.js-teaser-heading-link, .o-teaser__heading a')?.href ?? '').split('?')[0],
+      dt: li.querySelector('time')?.getAttribute('datetime') ?? null }));
+    return { n: items.length, items, pager: (document.querySelector('.search-results__heading-title, .search-pagination')?.innerText ?? '').replace(/\\s+/g, ' ').trim().slice(0, 60),
+      walled: /subscribe for just/i.test(document.body.innerText.slice(0, 600)) && !items.length }; })()`;
+  async function grab(path) {
+    const ctx = await newContext(cdp);
+    try {
+      for (let attempt = 1; attempt <= 5; attempt++) {
+        const { targetId } = await cdp.send('Target.createTarget', { url: 'about:blank', browserContextId: ctx });
+        const { sessionId: s } = await cdp.send('Target.attachToTarget', { targetId, flatten: true });
+        await cdp.send('Page.enable', {}, s); await cdp.send('Page.navigate', { url: 'https://www.ft.com' + path }, s);
+        let out = null; const t0 = Date.now();
+        while (Date.now() - t0 < 15000) {
+          await sleep(1000);
+          out = (await cdp.send('Runtime.evaluate', { expression: JS, returnByValue: true }, s)).result.value;
+          if (out?.n || out?.walled) break;
+          if (!out && Date.now() - t0 >= 1000) break;
+        }
+        await cdp.send('Target.closeTarget', { targetId }).catch(() => {});
+        if (out && (out.n || out.walled || attempt >= 3)) return out;
+        await sleep(300);
+      }
+    } finally { await disposeContext(cdp, ctx); }
+    return null;
+  }
+  const cases = [
+    { section: 'equities', from: '2022-03-07', to: '2022-03-13' },
+    { section: 'markets', from: '2026-03-02', to: '2026-03-03' },
+  ];
+  const terms = (process.env.TERMS ?? 'SECTION,the,and,a,said,FT').split(',');
+  for (const c of cases) {
+    const ref = new Set(readFileSync(join(HERE, 'index', `${c.section}.jsonl`), 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l))
+      .filter((x) => x.datetime && x.datetime >= c.from && x.datetime < c.to + 'T23:59:59.999Z').map((x) => x.url.split('?')[0]));
+    for (const t of terms) {
+      const q = t === 'SECTION' ? c.section : t;
+      const found = new Set(); let pages = 0, pager = '', walledAt = null, lastN = 0;
+      for (let page = 1; page <= 25; page++) {
+        const r = await grab(`/search?q=${encodeURIComponent(q)}&concept=${CONCEPT[c.section]}&dateFrom=${c.from}&dateTo=${c.to}&sort=date${page > 1 ? `&page=${page}` : ''}`);
+        if (!r) { console.log(`  ${c.section} q=${q} p${page}: no load`); break; }
+        if (page === 1) pager = r.pager;
+        if (r.walled) { walledAt = page; break; }
+        if (!r.n) break;
+        pages = page; lastN = r.n;
+        for (const it of r.items) found.add(it.url);
+        if (r.n < 25) break;
+      }
+      const hit = [...ref].filter((u) => found.has(u)).length;
+      console.log(`RECALL ${c.section} ${c.from}..${c.to} q="${q}" index=${ref.size} search=${found.size} overlap=${hit} recall=${ref.size ? (hit / ref.size * 100).toFixed(0) : '-'}% extra=${found.size - hit} pages=${pages} walledAt=${walledAt} pager="${pager}"`);
+    }
+  }
+}
 cdp.close();
 process.exit(0);

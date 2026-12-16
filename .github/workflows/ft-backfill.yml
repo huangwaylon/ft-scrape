@@ -33,7 +33,7 @@ on:
         description: 'Cookie-jar strategy: shared | article | attempt (see ft_lib CONTEXT_MODES)'
         default: 'article'
       concurrency:
-        description: 'Articles in flight per runner (the throughput knob; shards stay low, the runner pool is shared)'
+        description: 'Articles in flight per runner. 4 is the per-IP ceiling (8/12 add failures, not throughput)'
         default: '4'
 
 permissions:

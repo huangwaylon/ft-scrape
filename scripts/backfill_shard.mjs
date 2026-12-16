@@ -9,7 +9,7 @@
 //   node scripts/backfill_shard.mjs --shard 0 --of 4 \
 //       [--sections alphaville,unhedged,markets,equities] [--since 2021-12-01] \
 //       [--budget-minutes 320] [--staging dir] [--context-mode article] [--challenge-bail-ms 1000]
-//       [--concurrency 4]
+//       [--concurrency 4] [--lean 1]
 //
 // Writes into --staging (default backfill-out/shard-<k>/):
 //   articles/YYYY-MM-DD/<slug>.md     fetched articles (markdown corpus format)
@@ -44,6 +44,10 @@ const CONTEXT_MODE = args['context-mode'] ?? 'article'; // see ft_lib CONTEXT_MO
 // stays low because the account's runner pool is shared with other repos; this
 // is the throughput knob. CI 2026-12-16: 4-way 16/16 ok.
 const CONCURRENCY = Math.max(1, Number(args.concurrency ?? 4));
+// Lean tabs (ft_lib fetchArticle opts.lean): FT + Cloudflare hosts only, no images/fonts/media.
+// CI 2026-12-16: 4-way 24/24 full text, ~15% faster, far less CPU. Past 4-way the limit is
+// per-IP (throughput flat at ~0.6 ok/s/runner for 4, 8, 12 in flight; extras just fail).
+const LEAN = (args.lean ?? '1') !== '0';
 const CHALLENGE_BAIL_MS = Number(args['challenge-bail-ms'] ?? 1000) || null; // 0 = wait challenges out
 const STAGING = args.staging ?? join(HERE, 'backfill-out', `shard-${SHARD}`);
 if (!Number.isInteger(SHARD) || SHARD < 0 || SHARD >= OF) {
@@ -130,7 +134,7 @@ async function reconnect(dead) {
 }
 
 async function handle(it, w) {
-  const res = await fetchArticleWithRetry(cdp, it.url, 3, { spoofHeaders: true, contextMode: CONTEXT_MODE, challengeBailMs: CHALLENGE_BAIL_MS, reconnect });
+  const res = await fetchArticleWithRetry(cdp, it.url, 3, { spoofHeaders: true, contextMode: CONTEXT_MODE, challengeBailMs: CHALLENGE_BAIL_MS, lean: LEAN, reconnect });
   let status = articleStatus(res);
   // 'barrier'/'failed' are retryable: count attempts across runs; at 5 the
   // slug becomes 'gaveup' — kept in state, never retried, counted separately.
