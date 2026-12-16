@@ -204,13 +204,13 @@ test('merge_shard_state edge cases: no trailing newline, missing target, missing
   assert.equal(readFileSync(join(dir, 'state', 'shard-2.tsv'), 'utf8'), 'c\tnobody\t0\tt3\t\t\n');
 });
 
-test('makeBreaker: trips at 12/16, pauses 3/6/12 min, stops after 3 trips, 4 successes reset', async () => {
+test('makeBreaker: trips at 15/16 (not at normal bursty failure), pauses 3/6/12 min, stops after 3 trips', async () => {
   const { makeBreaker } = await import('../lib/state.mjs');
   let t = 0;
   const b = makeBreaker({ now: () => t });
-  for (let i = 0; i < 5; i++) b.record(false);
-  for (let i = 0; i < 11; i++) assert.equal(b.record(true), null); // 11 of 16 failed: no trip
-  assert.equal(b.record(true), 3);                                   // 12 of 16: pause 3 min
+  for (let i = 0; i < 2; i++) b.record(false);
+  for (let i = 0; i < 14; i++) assert.equal(b.record(true), null); // 14 of 16 failed: no trip
+  assert.equal(b.record(true), 3);                                   // 15 of 16: pause 3 min
   for (let i = 0; i < 3; i++) assert.equal(b.record(true), null);    // in-flight failures during the pause don't trip
   t += 3 * 60_000 + 1;
   let next = null, n = 0;
