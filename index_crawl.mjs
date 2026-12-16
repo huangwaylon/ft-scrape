@@ -3,19 +3,19 @@
 // sections by paging through their public stream pages in a clean Brave profile (index-profile/,
 // no unlock extension). Metadata only: article bodies are not fetched here.
 //
-// Usage: node index_crawl.mjs [--sections equities,unhedged,alphaville] [--since 2024-01-01]
+// Usage: node index_crawl.mjs [--sections all|equities,unhedged,...] [--since 2024-01-01]
 //                             [--delay 4000] [--max-pages 400] [--context-mode shared|fresh]
 //                             [--concurrency 4] [--challenge-bail-ms 1000]
 // Output: index/<section>.jsonl (one item per line, deduped by url), index/state.json (resume point)
 // Safe to re-run: resumes each section from its last completed page.
 import { readFileSync, writeFileSync, renameSync, appendFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { HERE, CDP, sleep, ensureBrave, readJsonl, newContext, disposeContext } from './ft_lib.mjs';
+import { HERE, CDP, sleep, ensureBrave, readJsonl, newContext, disposeContext, resolveSections } from './ft_lib.mjs';
 import { loadStream } from './stream_probe.mjs';
 
 const args = Object.fromEntries(process.argv.slice(2).reduce((acc, a, i, arr) =>
   a.startsWith('--') ? [...acc, [a.slice(2), arr[i + 1]]] : acc, []));
-const SECTIONS = (args.sections ?? 'equities,unhedged,alphaville').split(',');
+const SECTIONS = resolveSections(args.sections); // default: all of sections.txt
 const SINCE = args.since ?? '2024-01-01';
 const DELAY = Number(args.delay ?? 1500); // pause between batches
 const MAX_PAGES = Number(args['max-pages'] ?? 400);

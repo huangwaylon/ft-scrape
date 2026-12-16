@@ -130,3 +130,12 @@ test('leanAllows: FT + Cloudflare hosts only, never images/fonts/media', () => {
   assert.ok(!leanAllows('https://notft.com.evil.example/x.js', 'Script'));
   assert.ok(leanAllows('data:image/svg+xml;base64,AAAA', 'Stylesheet'));
 });
+
+test('resolveSections: explicit list, or all = sections.txt (comments/blank lines ignored)', async () => {
+  const { resolveSections } = await import('../ft_lib.mjs');
+  assert.deepEqual(resolveSections('lex, technology'), ['lex', 'technology']);
+  const all = resolveSections('all');
+  assert.deepEqual(resolveSections(undefined), all);
+  for (const s of ['alphaville', 'unhedged', 'markets', 'equities', 'lex', 'ft-view', 'martin-wolf', 'gillian-tett', 'technology']) assert.ok(all.includes(s), s);
+  assert.ok(all.every((s) => /^[a-z0-9-]+$/.test(s)));
+});

@@ -1,0 +1,14 @@
+# FT stream sections to index (https://www.ft.com/<section>) and backfill.
+# One per line; '#' comments. Workflows default to sections=all, which reads this file
+# at run time, so adding a line here is all it takes (chained runs pick it up).
+# Order matters only for labelling: an article listed in several sections is
+# filed under the first one here.
+alphaville
+unhedged
+markets
+equities
+lex
+ft-view
+martin-wolf
+gillian-tett
+technology

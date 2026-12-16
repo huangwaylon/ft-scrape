@@ -7,7 +7,7 @@
 //
 // Usage:
 //   node scripts/backfill_shard.mjs --shard 0 --of 4 \
-//       [--sections alphaville,unhedged,markets,equities] [--since 2021-12-01] \
+//       [--sections all|alphaville,unhedged,...] [--since 2021-12-01] \
 //       [--budget-minutes 320] [--staging dir] [--context-mode article] [--challenge-bail-ms 1000]
 //       [--concurrency 4] [--lean 1]
 //
@@ -23,7 +23,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { articleStatus, CDP, ensureBrave, fetchArticleWithRetry, readJsonl, sleep } from '../ft_lib.mjs';
+import { articleStatus, CDP, ensureBrave, fetchArticleWithRetry, readJsonl, resolveSections, sleep } from '../ft_lib.mjs';
 import { buildSlice, mergeShardStates } from './backfill_lib.mjs';
 import { articleToMarkdown, pubDateDir } from '../md.mjs';
 
@@ -34,7 +34,7 @@ const args = Object.fromEntries(process.argv.slice(2).reduce((acc, a, i, arr) =>
   a.startsWith('--') ? [...acc, [a.slice(2), arr[i + 1]]] : acc, []));
 const SHARD = Number(args.shard);
 const OF = Number(args.of ?? 4);
-const SECTIONS = (args.sections ?? 'alphaville,unhedged,markets,equities').split(',');
+const SECTIONS = resolveSections(args.sections); // default: all of sections.txt
 const SINCE = args.since ?? '2021-12-01';
 const BUDGET_MS = Number(args['budget-minutes'] ?? 320) * 60_000;
 const CONTEXT_MODE = args['context-mode'] ?? 'article'; // see ft_lib CONTEXT_MODES

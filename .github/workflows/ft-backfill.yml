@@ -18,8 +18,8 @@ on:
   workflow_dispatch:
     inputs:
       sections:
-        description: 'Comma-separated sections (must be indexed already)'
-        default: 'alphaville,unhedged,markets,equities'
+        description: "Comma-separated sections (must be indexed already), or 'all' (= sections.txt)"
+        default: 'all'
       since:
         description: 'Fetch articles published since this ISO date'
         default: '2021-12-01'
@@ -76,7 +76,7 @@ jobs:
           xvfb-run -a node scripts/backfill_shard.mjs
           --shard ${{ matrix.shard }}
           --of ${{ inputs.shards || '4' }}
-          --sections '${{ inputs.sections || 'alphaville,unhedged,markets,equities' }}'
+          --sections '${{ inputs.sections || 'all' }}'
           --since '${{ inputs.since || '2021-12-01' }}'
           --budget-minutes '${{ inputs.budget_minutes || '320' }}'
           --context-mode '${{ inputs.context_mode || 'article' }}'
@@ -131,7 +131,7 @@ jobs:
           echo "remaining across shards: ${remaining:-0}, attempted (fetched+barrier+failed): ${attempted:-0}"
           if [ "${remaining:-0}" -gt 0 ] && [ "${attempted:-0}" -gt 0 ]; then
             gh workflow run ft-backfill.yml --ref main \
-              -f sections='${{ inputs.sections || 'alphaville,unhedged,markets,equities' }}' \
+              -f sections='${{ inputs.sections || 'all' }}' \
               -f since='${{ inputs.since || '2021-12-01' }}' \
               -f shards='${{ inputs.shards || '4' }}' \
               -f budget_minutes='${{ inputs.budget_minutes || '320' }}' \

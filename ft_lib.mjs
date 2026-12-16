@@ -383,6 +383,13 @@ export async function fetchArticleWithRetry(cdp, url, attempts = 3, opts = {}) {
   return { ok: false, error: last, cdp };
 }
 
+// Section list: an explicit comma list, or 'all'/empty = every line of sections.txt.
+export function resolveSections(arg) {
+  if (arg && arg !== 'all') return arg.split(',').map((x) => x.trim()).filter(Boolean);
+  return readFileSync(join(HERE, 'sections.txt'), 'utf8').split('\n')
+    .map((l) => l.replace(/#.*/, '').trim()).filter(Boolean);
+}
+
 export const ftSlug = (url) =>
   url.match(/content\/([0-9a-f-]{36})/)?.[1] ?? url.replace(/[^a-z0-9]+/gi, '_').slice(-60);
 

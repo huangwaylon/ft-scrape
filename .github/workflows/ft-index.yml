@@ -8,8 +8,8 @@ on:
   workflow_dispatch:
     inputs:
       sections:
-        description: 'Comma-separated stream sections'
-        default: 'alphaville,unhedged,markets,equities'
+        description: "Comma-separated stream sections, or 'all' (= sections.txt)"
+        default: 'all'
       since:
         description: 'Crawl back to this ISO date'
         default: '2021-12-01'
@@ -52,7 +52,7 @@ jobs:
         run: |
           cp index/state.json /tmp/state-before.json
           xvfb-run -a node index_crawl.mjs \
-            --sections '${{ inputs.sections || 'alphaville,unhedged,markets,equities' }}' \
+            --sections '${{ inputs.sections || 'all' }}' \
             --since '${{ inputs.since || '2021-12-01' }}' \
             --max-pages '${{ inputs.max_pages || '600' }}' \
             --context-mode '${{ inputs.context_mode || 'fresh' }}' \
@@ -66,8 +66,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          sections='${{ inputs.sections || 'alphaville,unhedged,markets,equities' }}'
-          left=$(node -e "const s=require('./index/state.json'); const req='$sections'.split(',').map(x=>x.trim()).filter(Boolean); console.log(req.filter(k=>!(s[k]&&s[k].done)).join(','))")
+          sections='${{ inputs.sections || 'all' }}'
+          left=$(node --input-type=module -e "import { readFileSync } from 'node:fs'; import { resolveSections } from './ft_lib.mjs'; const s=JSON.parse(readFileSync('index/state.json','utf8')); console.log(resolveSections('$sections').filter(k=>!(s[k]&&s[k].done)).join(','))")
           if [ -z "$left" ]; then
             echo 'all requested sections complete'
             exit 0
@@ -82,7 +82,7 @@ jobs:
           fi
           echo "incomplete: $left — dispatching the next crawl"
           gh workflow run ft-index.yml --ref main \
-            -f sections='${{ inputs.sections || 'alphaville,unhedged,markets,equities' }}' \
+            -f sections='${{ inputs.sections || 'all' }}' \
             -f since='${{ inputs.since || '2021-12-01' }}' \
             -f max_pages='${{ inputs.max_pages || '600' }}' \
             -f context_mode='${{ inputs.context_mode || 'fresh' }}' \
