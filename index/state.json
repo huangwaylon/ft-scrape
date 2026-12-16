@@ -21,5 +21,32 @@
     "done": true,
     "since": "2021-12-01",
     "cappedAt": 201
+  },
+  "lex": {
+    "lastPage": 200,
+    "done": true,
+    "since": "2021-12-01",
+    "cappedAt": 201
+  },
+  "ft-view": {
+    "lastPage": 68,
+    "done": true,
+    "since": "2021-12-01"
+  },
+  "martin-wolf": {
+    "lastPage": 18,
+    "done": true,
+    "since": "2021-12-01"
+  },
+  "gillian-tett": {
+    "lastPage": 21,
+    "done": true,
+    "since": "2021-12-01"
+  },
+  "technology": {
+    "lastPage": 200,
+    "done": true,
+    "since": "2021-12-01",
+    "cappedAt": 201
   }
 }
