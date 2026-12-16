@@ -6,9 +6,9 @@
 // needed; every runner computes the same split from the committed index.
 //
 // Usage:
-//   node scripts/backfill_shard.mjs --shard 0 --of 16 \
+//   node scripts/backfill_shard.mjs --shard 0 --of 4 \
 //       [--sections alphaville,unhedged,markets,equities] [--since 2021-12-01] \
-//       [--budget-minutes 320] [--staging dir]
+//       [--budget-minutes 320] [--staging dir] [--context-mode article]
 //
 // Writes into --staging (default backfill-out/shard-<k>/):
 //   articles/YYYY-MM-DD/<slug>.md     fetched articles (markdown corpus format)
@@ -32,10 +32,11 @@ const HERE = join(dirname(fileURLToPath(import.meta.url)), '..');
 const args = Object.fromEntries(process.argv.slice(2).reduce((acc, a, i, arr) =>
   a.startsWith('--') ? [...acc, [a.slice(2), arr[i + 1]]] : acc, []));
 const SHARD = Number(args.shard);
-const OF = Number(args.of ?? 8);
+const OF = Number(args.of ?? 4);
 const SECTIONS = (args.sections ?? 'alphaville,unhedged,markets,equities').split(',');
 const SINCE = args.since ?? '2021-12-01';
 const BUDGET_MS = Number(args['budget-minutes'] ?? 320) * 60_000;
+const CONTEXT_MODE = args['context-mode'] ?? 'article'; // see ft_lib CONTEXT_MODES
 const STAGING = args.staging ?? join(HERE, 'backfill-out', `shard-${SHARD}`);
 if (!Number.isInteger(SHARD) || SHARD < 0 || SHARD >= OF) {
   console.error(`bad --shard ${args.shard} (of ${OF})`);
@@ -119,7 +120,7 @@ try {
     await cdp.open();
     for (const it of todo) {
       if (Date.now() - startedAt > BUDGET_MS) { console.log(`[shard ${SHARD}] budget exhausted`); break; }
-      const res = await fetchArticleWithRetry(cdp, it.url, 3, { spoofHeaders: true, freshContext: true, reconnect });
+      const res = await fetchArticleWithRetry(cdp, it.url, 3, { spoofHeaders: true, contextMode: CONTEXT_MODE, reconnect });
       if (res.cdp) cdp = res.cdp; // reconnect swaps in a fresh connection
       let status = articleStatus(res);
       // 'barrier'/'failed' are retryable: count attempts across runs; at 5 the

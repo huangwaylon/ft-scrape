@@ -16,6 +16,9 @@ on:
       max_pages:
         description: 'Page cap per section'
         default: '600'
+      context_mode:
+        description: 'Cookie-jar strategy: shared | fresh (a jar per page, reused across its retries)'
+        default: 'shared'
   schedule:
     # nightly top-up; a no-op once every section is done
     - cron: '47 3 * * *'
@@ -48,7 +51,8 @@ jobs:
           xvfb-run -a node index_crawl.mjs \
             --sections '${{ inputs.sections || 'alphaville,unhedged,markets,equities' }}' \
             --since '${{ inputs.since || '2021-12-01' }}' \
-            --max-pages '${{ inputs.max_pages || '600' }}'
+            --max-pages '${{ inputs.max_pages || '600' }}' \
+            --context-mode '${{ inputs.context_mode || 'shared' }}'
       - name: Commit the index
         if: always() # partial progress resumes next run
         run: |
@@ -76,4 +80,5 @@ jobs:
           gh workflow run ft-index.yml --ref main \
             -f sections='${{ inputs.sections || 'alphaville,unhedged,markets,equities' }}' \
             -f since='${{ inputs.since || '2021-12-01' }}' \
-            -f max_pages='${{ inputs.max_pages || '600' }}'
+            -f max_pages='${{ inputs.max_pages || '600' }}' \
+            -f context_mode='${{ inputs.context_mode || 'shared' }}'

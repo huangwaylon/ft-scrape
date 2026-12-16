@@ -29,6 +29,9 @@ on:
       budget_minutes:
         description: "A shard's fetch budget (job limit 350)"
         default: '320'
+      context_mode:
+        description: 'Cookie-jar strategy: shared | article | attempt (see ft_lib CONTEXT_MODES)'
+        default: 'article'
 
 permissions:
   contents: write # the merge job's corpus commit
@@ -73,6 +76,7 @@ jobs:
           --sections '${{ inputs.sections || 'alphaville,unhedged,markets,equities' }}'
           --since '${{ inputs.since || '2021-12-01' }}'
           --budget-minutes '${{ inputs.budget_minutes || '320' }}'
+          --context-mode '${{ inputs.context_mode || 'article' }}'
       - name: Upload shard result
         if: always() # state fragment matters even when the fetch was killed
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
@@ -126,7 +130,8 @@ jobs:
               -f sections='${{ inputs.sections || 'alphaville,unhedged,markets,equities' }}' \
               -f since='${{ inputs.since || '2021-12-01' }}' \
               -f shards='${{ inputs.shards || '4' }}' \
-              -f budget_minutes='${{ inputs.budget_minutes || '320' }}'
+              -f budget_minutes='${{ inputs.budget_minutes || '320' }}' \
+              -f context_mode='${{ inputs.context_mode || 'article' }}'
           else
             echo 'nothing left or no progress this round, stopping chain'
           fi

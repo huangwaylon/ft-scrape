@@ -8,6 +8,10 @@ export function fnv1a(s) {
   return h;
 }
 
+// FT house ads that appear as stream teasers (e.g. alphaville's "Black Friday
+// Sale Now On"): not articles. Deliberately narrow — real posts mention sales too.
+export const PROMO_TITLE_RE = /^(black friday|cyber monday|summer|spring|winter|flash) sale\b|\bswag (shop|store)\b/i;
+
 // This shard's slice of the index: items with datetime >= since and
 // fnv1a(slug) % of == shard, newest first. `entries` is [{section, item}].
 // One article is often listed in several sections (markets AND equities):
@@ -16,6 +20,7 @@ export function buildSlice(entries, { since, shard, of }) {
   const bySlug = new Map();
   for (const { section, item } of entries) {
     if (!item?.url || !item.datetime || item.datetime < since) continue;
+    if (PROMO_TITLE_RE.test(item.title ?? '')) continue;
     const slug = ftSlug(item.url);
     if (bySlug.has(slug) || fnv1a(slug) % of !== shard) continue;
     bySlug.set(slug, { slug, url: item.url.split('?')[0], section, title: item.title, datetime: item.datetime });

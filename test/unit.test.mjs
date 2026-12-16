@@ -6,7 +6,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { articleStatus, ftSlug, readJsonl } from '../ft_lib.mjs';
 import { articleToMarkdown, pubDateDir, rebuildIndex } from '../md.mjs';
-import { buildSlice, fnv1a, mergeShardStates } from '../scripts/backfill_lib.mjs';
+import { buildSlice, fnv1a, mergeShardStates, PROMO_TITLE_RE } from '../scripts/backfill_lib.mjs';
 
 const U = (n) => `https://www.ft.com/content/${String(n).padStart(8, '0')}-0000-4000-8000-000000000000`;
 
@@ -105,4 +105,14 @@ test('rebuildIndex: month files + README counts, stale month files removed', () 
   const readme = readFileSync(join(dir, 'README.md'), 'utf8');
   assert.match(readme, /3 articles across 2 months/);
   assert.ok(!existsSync(join(dir, 'index', '2019-01.md')));
+});
+
+test('buildSlice: skips FT house-ad teasers, keeps real posts about sales', () => {
+  for (const t of ['Black Friday Sale Now On', 'Find festive gifts for finance nerds at the FT Alphaville swag store', 'Visit the FTAV swag shop']) assert.ok(PROMO_TITLE_RE.test(t), t);
+  for (const t of ['For sale: Saba repellent', 'A closer look at the record-smashing ‘Hyperion’ corporate bond sale', 'FT Alphaville is finally getting a Substack']) assert.ok(!PROMO_TITLE_RE.test(t), t);
+  const entries = [
+    { section: 'alphaville', item: { url: 'https://www.ft.com/content/00000000-0000-0000-0000-000000000001', title: 'Black Friday Sale Now On', datetime: '2026-11-24T16:05:29Z' } },
+    { section: 'alphaville', item: { url: 'https://www.ft.com/content/00000000-0000-0000-0000-000000000002', title: 'For sale: Saba repellent', datetime: '2026-07-29T18:44:51Z' } },
+  ];
+  assert.deepEqual(buildSlice(entries, { since: '2021-12-01', shard: 0, of: 1 }).map((x) => x.title), ['For sale: Saba repellent']);
 });

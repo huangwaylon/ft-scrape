@@ -4,12 +4,12 @@
 // no unlock extension). Metadata only: article bodies are not fetched here.
 //
 // Usage: node index_crawl.mjs [--sections equities,unhedged,alphaville] [--since 2024-01-01]
-//                             [--delay 4000] [--max-pages 400]
+//                             [--delay 4000] [--max-pages 400] [--context-mode shared|fresh]
 // Output: index/<section>.jsonl (one item per line, deduped by url), index/state.json (resume point)
 // Safe to re-run: resumes each section from its last completed page.
 import { readFileSync, writeFileSync, renameSync, appendFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { HERE, CDP, sleep, ensureBrave, readJsonl } from './ft_lib.mjs';
+import { HERE, CDP, sleep, ensureBrave, readJsonl, newContext, disposeContext } from './ft_lib.mjs';
 import { loadStream } from './stream_probe.mjs';
 
 const args = Object.fromEntries(process.argv.slice(2).reduce((acc, a, i, arr) =>
@@ -19,6 +19,11 @@ const SINCE = args.since ?? '2024-01-01';
 const DELAY = Number(args.delay ?? 4000);
 const MAX_PAGES = Number(args['max-pages'] ?? 400);
 const PORT = 9224;
+// shared: the browser's default cookie jar for every page. fresh: a throwaway
+// jar per page, reused across that page's retries (so a solved challenge's
+// clearance carries to the retry). A jar per *attempt* never passed on CI.
+const CONTEXT_MODE = args['context-mode'] ?? 'shared';
+if (!['shared', 'fresh'].includes(CONTEXT_MODE)) { console.error(`bad --context-mode ${CONTEXT_MODE}`); process.exit(2); }
 
 const DIR = join(HERE, 'index');
 mkdirSync(DIR, { recursive: true });
@@ -100,24 +105,33 @@ cdp.close();
 process.exit(0);
 
 async function loadPage(section, page) {
-    const url = `https://www.ft.com/${section}${page > 1 ? `?page=${page}` : ''}`;
-    // An empty page on CI is almost always a CF challenge that didn't clear in
-    // time (it alternated with good pages ~every other page), not the end of
-    // the stream: retry it in a fresh tab before believing it.
-    let v = null;
+  const url = `https://www.ft.com/${section}${page > 1 ? `?page=${page}` : ''}`;
+  // Returns the page listing, or null if it never loaded (blank/challenge
+  // title on every attempt). Only a page that actually rendered (loaded=true)
+  // with zero teasers counts as empty — a blank page is NOT the end of the
+  // stream (on 2026-12-15 blank pages falsely marked every section done).
+  let v = null, ctx;
+  try {
     for (let attempt = 1; attempt <= 5; attempt++) {
       try {
-        v = await withTimeout(loadStream(cdp, url, { freshContext: true }), 120000);
-        if (v.items.length > 0) break;
-        log(`${section} p${page} attempt ${attempt}: empty ("${v.title}"), retrying`);
+        if (CONTEXT_MODE === 'fresh' && !ctx) ctx = await newContext(cdp);
+        v = await withTimeout(loadStream(cdp, url, { browserContextId: ctx }), 120000);
+        if (v.items.length > 0) return v;
+        log(`${section} p${page} attempt ${attempt}: ${v.loaded ? 'empty' : 'never loaded'}${v.challengeSeen ? ' (after challenge)' : ''} ("${v.title}"), retrying`);
+        // a rendered-but-empty page twice running is believable (end/cap of the stream)
+        if (v.loaded && attempt >= 2) return v;
       } catch (e) {
         log(`${section} p${page} attempt ${attempt} failed: ${e.message}`);
-        v = null;
+        v = null; ctx = undefined; // contexts die with the connection
         await reconnect().catch((err) => log(`reconnect failed: ${err.message}`));
       }
-      await sleep(5000 * attempt);
+      // a solved challenge left a clearance cookie in this jar: retry at once
+      await sleep(v?.challengeSeen ? 500 : 5000 * attempt);
     }
-    return v;
+  } finally {
+    await disposeContext(cdp, ctx);
+  }
+  return v?.loaded ? v : null;
 }
 
 function record(section, page, v, file, seen) {
