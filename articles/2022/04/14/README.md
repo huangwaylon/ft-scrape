@@ -1,12 +1,14 @@
 # 2022-04-14
 
-99 articles · [April 2022](../README.md)
+111 articles · [April 2022](../README.md)
 
 - [CLSA proposes moving flagship investor forum from Hong Kong to Singapore](787daf3f-a0da-4647-a269-c5c79b23f352.md) · *ft*
 - [Letter: How the NHS handles scandal is the real problem](d5a907e9-7256-4442-9668-30d135eb9fd9.md) · *ft*
 - [Letter: Enel sees LNG terminals as a short-term solution](965af442-dbbd-4972-87de-4cf0c5ef7313.md) · *ft*
+- [Letter: Gardening columnist has empathy of a war reporter](2926212b-2c6c-4ff3-994a-c22b0ab7bb1b.md) · *ft*
 - [Amazon’s Twitch bans some channels after researchers find pro-Russia propaganda](ff2bfc46-6cda-43a2-9db2-c912c986ce77.md) · *technology*
 - [How to turn design dreams into a commercial reality](f7a2a582-bae2-450b-95d4-1cff183da067.md) · *ft*
+- [UK tax experts query Sajid Javid’s claim to non-dom status during banking career](647eb171-1cf3-4561-b85d-55d499300367.md) · *ft*
 - [Unsafe at any price](a57538c7-8c23-473e-b841-ec6ec6054ea6.md) · *alphaville* (markets)
 - [Long live the greasy spoon](180720aa-4dab-43a3-8c44-4baf945c2da3.md) · *ft*
 - [Letter: Non-dom tax isn’t the only colonial hand-me-down](a41194a1-956f-48f6-866a-f7293394c520.md) · *ft*
@@ -14,6 +16,7 @@
 - [“That was frightening as hell”: Ukrainian MP on working in a warzone](6cf937f8-61c3-478d-9df6-eb84cd223d69.md) · *ft*
 - [Is the US headed for a recession?](4c46d4e9-7f11-4ec8-94f6-3a83fcda3c0a.md) · *ft*
 - [How much rent would I pay my children for a gifted flat?](01379fe2-0cf1-4018-b106-3a18f0c0dccf.md) · *ft*
+- [German spies shunned offer to meet Wirecard fugitive Jan Marsalek in Moscow](5ba4eedc-992e-4e64-9bb1-9d81b379ea00.md) · *ft*
 - [Beyond the side hustle: the new online learning entrepreneurs](598179fa-c617-4e50-80a9-fa9f2a26e349.md) · *technology*
 - [Prepare for Armageddon: Ukraine’s tactic against Russian hackers](8cdf0aba-280b-4609-8e86-1f140e470d06.md) · *technology*
 - [Even Bond would have to share his secrets in the world of AI spying](a15634b3-c5aa-43d1-b36d-68851a7f3b60.md) · *technology*
@@ -38,6 +41,7 @@
 - [ECB seeks policy response to dual challenge](cc744651-ac4d-400f-8fc4-cd06c519b8e0.md) · *ft*
 - [China escalates zero-Covid propaganda effort as experts warn of economic damage](a956cf4b-82a8-4857-a957-0270d41f503d.md) · *ft*
 - [Boris Johnson given lockdown fine for breaching his own rules](2c6db50a-9ebb-4aa9-a895-4ec48c3baad7.md) · *ft*
+- [The good news in JPMorgan’s ‘bad’ quarter](1325b900-6ad0-48ca-b910-c158fc88e42f.md) · *unhedged* (markets)
 - [South Korea and Singapore tighten monetary policy on inflation worries](e5a075e6-ee74-4cba-aeef-c40163e5f5bd.md) · *markets*
 - [London-listed Petropavlovsk warns investors may be wiped out](bc61a669-09ca-4b6c-b614-5b4df61fc65a.md) · *markets*
 - [UK strikes deal to transport asylum seekers to Rwanda](bb273fc2-f88c-4994-ab90-4413df3a48dd.md) · *ft*
@@ -46,6 +50,8 @@
 - [Climate graphic of the week: plant-based food boost not enough to tackle global warming, study says](966b5fc5-0da1-4d36-a676-308f273cacb5.md) · *ft*
 - [Panasonic bets on bigger electric vehicle battery to wean itself off Tesla](febd39c1-06af-4040-bdd4-111a42bacc13.md) · *ft*
 - [Blackstone and Benetton family bid to take Italy’s Atlantia private in €54bn deal](a120735f-f378-4e00-b4a0-a6f1262c05bf.md) · *markets*
+- [Brookfield pips Macquarie in $2.7bn move to buy Australian telecoms group Uniti](3b6523a1-1247-4478-b52c-93f4ceee0091.md) · *markets*
+- [Russia warns of nuclear expansion in Baltics if Finland and Sweden join Nato](4e296c6d-a268-4dbc-8f80-093d2b5c6a08.md) · *ft*
 - [Ocean-inspired high jewellery for spring](1d4ba7f0-60a7-4168-8e4a-8b509021f50c.md) · *ft*
 - [Yuki Kihara: ‘I want to reclaim our place as an indigenous, third-gender community’](8a2a1e96-1e8f-4447-8e29-a7fa44859a01.md) · *ft*
 - [What not to miss in and around the Venice Biennale](fa8b317c-5708-4eec-a11b-d6be7251b224.md) · *ft*
@@ -57,6 +63,8 @@
 - [Beatrice Bulgari — from film-costume designer to video-art patron](dc0c3d9a-9774-4a54-bf54-50c4e28f6917.md) · *ft*
 - [Venice Biennale: how do countries get a pavilion?](dbe8d297-113a-4202-99b1-ee6c49ca58d2.md) · *ft*
 - [Venice Biennale’s Cecilia Alemani on her female-led show and turning nationalism upside down](bee20ec4-e93c-40f8-bf41-57297cd74c5d.md) · *ft*
+- [Glory — NoViolet Bulawayo’s Orwellian allegory of dictatorship](3106fd0d-187f-4bf4-9698-60dd007094bb.md) · *ft*
+- [Venice Biennale 2022](62453d88-188d-4297-b481-87558ac60f9b.md) · *ft*
 - [Should Russian composers be banned in the wake of the war?](df30d89b-7333-4327-8fde-59e7dd0e1b14.md) · *gillian-tett*
 - [The viscerally thrilling cooking of Sessions Arts Club, London](7291a5d7-e426-400b-a943-0684c219af11.md) · *ft*
 - [Elon Musk’s $43bn Twitter offensive](94ae9101-05bb-4544-96cd-0ad54d217b68.md) · *alphaville* (technology)
@@ -68,6 +76,7 @@
 - [ECB says Ukraine war is pushing up prices but sticks to gradual response](3c74174f-138d-4903-8ecf-5f4c2d7af9a8.md) · *ft*
 - [Oded Galor: ‘Cultural traits are very persistent’](8b8eab3b-a8a9-4af9-876e-bdf947f7c11c.md) · *ft*
 - [Citi profits tumble as bank warns it could lose $3bn in Russia](9ed45a75-ed1f-4011-b485-7faaaf9524a0.md) · *ft*
+- [Goldman’s first-quarter profits drop as dealmaking fades](20fdafa6-21ce-472f-82d1-4a94a61f46f9.md) · *ft*
 - [Uniqlo owner warns of big profit drop in China due to Covid-19 curbs](0b9641f2-2145-4358-bd45-61675f5c6b1b.md) · *ft*
 - [Ericsson admits US fines ‘likely’ over possible Isis payments](7338a0f3-54d2-41f7-9e35-356bad48a5a8.md) · *ft*
 - [Morgan Stanley beats expectations as M&A and trading cushion impact of war in Ukraine](e8dd8edc-8ecb-49ce-b501-b364a1b56e11.md) · *ft*
@@ -83,17 +92,20 @@
 - [You Don’t Know Us Negroes — Zora Neale Hurston, the great American provocateur](8af641b5-f585-48fe-9ca1-8e4d0e6388c4.md) · *ft*
 - [Hot property: five homes for sale in the San Francisco Bay Area](50edd193-ae14-4ee3-9da2-b780c53ffc9c.md) · *ft*
 - [Western voters face a choice: peace in Ukraine or keeping on the air con](4701a06d-19aa-4e8d-ae78-d685bcc11ecc.md) · *gillian-tett*
+- [Former Coca-Cola manager sentenced over £1.2mn bribery scheme](5620e1af-b528-4f39-9f83-835007bfac26.md) · *ft*
 - [Coronavirus infections start to fall in England](0c2fc3ce-be3f-41b1-8b1f-e1b729882720.md) · *ft*
 - [FirstFT quiz: the week in news](f8fca3dd-0c2e-45dd-b453-53f73b08b012.md) · *ft*
 - [Pique Dame, Baden-Baden — extraordinary refinement from the Berlin Phil](3e06c660-a4b8-4d23-a29d-fc43b8419b73.md) · *ft*
 - [Do your cushions have the quirk factor?](94568c38-f04b-41d9-b183-0770499a6070.md) · *ft*
 - [UK freezes £10bn of assets held by associates of Roman Abramovich](b60b589f-afe6-4d1c-94c9-31fee65f0e56.md) · *ft*
 - [Britain after Brexit: swapping EU red tape for UK bureaucracy](4d4ddd42-e2ea-4bbd-ae9b-a077afb467b4.md) · *ft*
+- [Singapore’s finance minister set to become city-state’s leader](1fc344cf-5385-47ee-9119-803b2e364d34.md) · *ft*
 - [Ashmore warns of growing inflation risks as clients pull $3.7bn](e01e56e1-82b0-40e1-b88e-fce1cc7c1323.md) · *markets*
 - [Ofgem warns UK energy suppliers over unjustified increases in direct debits](05570c88-2a77-4bd3-909a-80d993b7df8c.md) · *markets*
 - [US banks: Morgan’s solid virtues outshine Goldman’s glitz](adb1e914-6ac3-4f40-95ef-41d244ec70c7.md) · *lex*
 - [The big tech players are muscling into AI](6b8f92b5-97e5-4ef3-9f6d-fb0146bb8e70.md) · *technology*
 - [Elon Musk bids for Twitter: what happens next?](8c691cf6-742a-4d4f-b12a-8af42e6ec1d5.md) · *technology*
+- [Britain’s migrant deal with Rwanda is a boon to Kagame](387124c0-a280-4fcd-a309-17aecf8fd4a5.md) · *ft*
 - [Pakistan army dismisses Imran Khan’s US conspiracy claim](68e0e88a-8765-47c8-a925-4a5aaa23bc86.md) · *ft*
 - [Isis ‘Beatles’ member convicted in connection with hostage killings](74d611b8-97b4-4d19-93ac-48ca7af0b74f.md) · *ft*
 - [Petrobras moves on from leadership fiasco with new chief](8dffdd40-e9d4-4da8-b459-5ff748f890ce.md) · *markets*

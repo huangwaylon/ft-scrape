@@ -1,0 +1,59 @@
+# 2022-05-29
+
+55 articles · [May 2022](../README.md)
+
+- [South Korean IPO pipeline dries up on worries about global growth](8cd6e560-a13a-479d-a632-f8de41fe394a.md) · *markets* (equities)
+- [China fails to work out a plan to ease its economic malaise](f383c5a6-a36b-4f8d-807f-a3a9f1c22431.md) · *ft*
+- [Five glorious destinations for stargazing](dd17e50b-1c74-4762-9167-52a4823f5b53.md) · *ft*
+- [Business flights are in trouble in the world of net zero](8190b798-c015-4c3c-8a34-b889524f668a.md) · *ft*
+- [What is America’s end-game for the war in Ukraine?](315346dc-e1bd-485c-865b-979297f3fcf5.md) · *ft*
+- [Biden’s police reform agenda in limbo two years after George Floyd’s murder](8376ab0f-aac1-4352-959e-db08c663c7fc.md) · *ft*
+- [Unite’s Sharon Graham: ‘I felt this was a moment for the union movement to be reborn’](80aa5583-3825-4bac-acfa-de5deac5200f.md) · *ft*
+- [US homes: smaller houses needed to match shrinking budgets](6d870cfc-20dd-45cb-8811-178a4010aec5.md) · *lex*
+- [Qatar urges west to engage with Taliban to stem crisis in Afghanistan](0a9f41c3-b3ab-4c2d-81a2-c7b40169683d.md) · *ft*
+- [South Africa’s coal miners struggle to cash in on Russia sanctions](2c97f4d6-5712-4d46-bb38-d774d2619a9e.md) · *markets*
+- [UK admits it has no idea how much tax is being evaded through offshore assets](a14162d0-0f65-4c63-842e-e0778516d03a.md) · *ft*
+- [The story of a stolen cookbook. Plus, Elizabeth Strout](bc240355-917c-40f2-bbf3-bbf805ebb429.md) · *ft*
+- [UK charities feel post-Covid squeeze as cost of living crisis bites hard](e2dc0d1d-ce53-4b05-93b7-db7965e425b8.md) · *ft*
+- [Baltics attack Franco-German talks with Putin over Black Sea blockade](c95018b4-79d5-4250-a7e3-dd2a756fa4ee.md) · *ft*
+- [The good, the bad and the ugly of government energy policies](e1c25432-64b7-443b-a325-1bd3f477d0c1.md) · *ft*
+- [Will eurozone inflation reach a new all-time high?](9bd69366-bcf6-4ae3-a9e4-0dda1dd07249.md) · *markets* (equities)
+- [Kyiv pre-empts Moscow showtrials with swift prosecution of Russian soldiers](2ce33600-f9ee-43f4-8b1c-5134afa9ac3f.md) · *ft*
+- [Reducing the US deficit will mean pain for the middle classes](e2c4f757-8abf-42d5-935e-a681c4f1cd35.md) · *ft*
+- [Help to Buy application deadline brought forward by 2 months](5b7d203a-449e-4ec6-8a40-b253776f2a60.md) · *ft*
+- [UK ‘living wage’ increase to be brought forward to September](88d2d053-50f1-472d-a993-9c608859331e.md) · *ft*
+- [Fatalism over guns is killing America’s children](674a8cc0-ef1c-40ff-98d2-c783b1176804.md) · *ft-view* (technology)
+- [UK calls for probe into ‘distressing scenes’ at Champions League final](bfec648c-2a7d-4fd8-9279-6aa54e347b60.md) · *ft*
+- [Lester Piggott, jockey, 1935-2022](32b302b0-d167-47be-957f-59012195d9bd.md) · *ft*
+- [UK Infrastructure Bank criticised for investing in third party funds](dc489f21-a2d4-4188-8766-94c55d3e4c4f.md) · *ft*
+- [Dubai owner of P&O Ferries hails management’s ‘amazing job’ over sackings](be0734b3-35a7-4930-a21f-a631d664e862.md) · *ft*
+- [Central banks launch most widespread rate rises for over two decades](addbf3ca-9859-47cb-bb8f-56a34aa13930.md) · *ft*
+- [Joe Biden visits site of Texas shooting as DoJ probes police response](f15f0c85-6936-4452-b9cf-ec12480ec859.md) · *ft*
+- [Holiday season comes early with days off for many](7805c57a-921a-4da5-a9d0-077c8b1414cf.md) · *ft*
+- [Americans shrug off high petrol prices to travel over holiday weekend](fc0fa698-fd47-4a0c-981f-5304f3c53c17.md) · *markets*
+- [Geography class: UN envoy ‘unable to assess’ scale of Xinjiang repression](ca689c85-bf21-4b6a-9b07-192359fff8d7.md) · *ft*
+- [Economics class: Is the ‘subscription economy’ going to feel the Netflix effect?](1fcab4d6-c6b2-4e69-8876-1d519c8c3853.md) · *ft*
+- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](0250f1f7-dc89-4bca-adfe-5c8c746eee77.md) · *ft*
+- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](0320fa60-e66a-4580-a916-3d12993ecb52.md) · *ft*
+- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](05e461b0-32ba-416f-956a-c8e21e63fa71.md) · *ft*
+- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](152b6b89-8e38-4bb6-ac4d-02b0f5d95d0d.md) · *ft*
+- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](19b6f282-5c30-4a06-bedd-cf8fa6eb8df3.md) · *ft*
+- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](489237db-71c4-496f-9c40-933eb2b088eb.md) · *ft*
+- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](5afab62c-26ac-47ee-a233-d2d6128f4a71.md) · *ft*
+- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](8715bb8b-f8f0-494f-b0a6-68725ac921e3.md) · *ft*
+- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](971e3722-81ce-47ec-9382-aa59920454fd.md) · *ft*
+- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](ac0d7d28-ba38-4b12-b3ba-e3dcee287006.md) · *ft*
+- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](ac57b45f-6884-4a2f-8003-8cba9423ff3f.md) · *ft*
+- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](b2ef5b91-ce8d-4068-ba3c-984c1f1daa3e.md) · *ft*
+- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](c78b2563-aeff-45df-9c23-bf1bbc828579.md) · *ft*
+- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](e8e9f61b-4a6e-4a3e-9817-d233cb317935.md) · *ft*
+- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](edbfc4e5-2d74-4da5-9355-1173d44d46d8.md) · *ft*
+- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](f946a7f5-93c4-4cd3-96a7-351d010312e0.md) · *ft*
+- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](fb577618-1cfc-4983-abfe-9a32f5243dfc.md) · *ft*
+- [Live news updates from May 30: German inflation soars, oil breaches $120 a barrel, Denmark risks having gas supply cut](fc9ed73d-0e41-4e6c-80b3-fa73c9acbbd2.md) · *ft*
+- [‘Top Gun’ sequel boosts hopes for summer cinema revival](06166ab9-c0ef-4028-8863-f82b0dc4d723.md) · *ft*
+- [Letter: A drink at No 10 followed by a spending spree](5a4d33cd-754a-42cd-9e80-3fddebb8c288.md) · *ft*
+- [FT Crossword: Number 17,107](cc9e1cd9-f9db-490f-b20d-b997a9ffb3ef.md) · *ft*
+- [Letter: The actual point of Bank of England stress tests](5c8240a8-44eb-411a-8908-5fdacaf8fc16.md) · *ft*
+- [Overseas investors mired in fight for control of Chinese developer Nam Tai](d5942485-1ddd-4055-9610-2a808a35aa7d.md) · *ft*
+- [UK housing market starts to slow as more sellers cut prices](68bee4b7-978d-4098-bace-68b224949109.md) · *ft*

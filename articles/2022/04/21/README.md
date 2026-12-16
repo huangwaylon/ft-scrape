@@ -1,6 +1,6 @@
 # 2022-04-21
 
-148 articles · [April 2022](../README.md)
+158 articles · [April 2022](../README.md)
 
 - [Foreign investors ditch Chinese debt at record pace as US yields soar](62776836-724d-4fea-b7ac-3b1745fa7098.md) · *markets*
 - [UN asks Sri Lanka to negotiate ‘debt-for-nature’ swaps to ease economic meltdown](3e071d7a-2b6d-40a9-8aaf-a4fb3992d592.md) · *markets*
@@ -32,6 +32,7 @@
 - [Amazon criticised over charity work scheme for injured warehouse staff](a77a1adf-723c-48d4-99ae-6df9855e1bdc.md) · *technology*
 - [Serbia’s president Aleksandar Vucic rejects sanctions on Russia](0041d1a9-7fbd-4ea3-8176-e8b7d99e4a92.md) · *ft*
 - [Algeria struggles to meet Europe’s rising demand for gas](18c1b459-76e4-48dc-9f07-a61d19725780.md) · *ft*
+- [Baby bust: global demographic trends create tough choices](ba313ea0-df4e-4f72-a47e-42cd43d26948.md) · *ft*
 - [The Climate Game cheat sheet: how to get to net zero by 2050](ff6c1eba-4111-44cf-b37d-01b477a3761d.md) · *ft*
 - [Who murdered Monsieur Free Market?](8da4eb18-cc60-49ed-ab41-3e9336b1af1a.md) · *alphaville*
 - [Freezing Order — Bill Browder on the trail of dirty Russian money](ad4b72a5-4341-4801-953f-c52871946ab2.md) · *ft*
@@ -46,8 +47,11 @@
 - [THG says it received ‘unacceptable’ proposals for company](12dadc78-9e35-4b8b-89c1-c5e2b83a05c4.md) · *ft*
 - [Shanghai’s supply chains under strain](90c84d20-033c-45af-8df6-b785610204f5.md) · *technology*
 - [Nestlé boosts sales with 5% price increase](125e6907-2e35-4197-84a2-784f080dc758.md) · *ft*
+- [Deloitte hit with £2mn fine after rule breaches over Mitie](f36a47d6-be47-49dc-9d15-2776b6672dfe.md) · *ft*
 - [British politics should take note of Netflix’s share prices](fb0ffa51-bd39-4c11-8b78-8f0529ed5ba1.md) · *ft*
 - [Treasuries sell off on bets of aggressive interest rate rises](41a62c24-2247-4aeb-b54d-9915b4d8440f.md) · *markets* (equities)
+- [EU to unveil law to force Big Tech to police illegal content](f39a8b61-c7b4-4674-9606-b923f63ad770.md) · *technology*
+- [Historic sell-off lures bargain hunters to bond market](dfc6bb72-7995-4feb-a5b5-0ee1d14433ca.md) · *markets*
 - [Tesla: after Netflix, the sober, reliable world of Elon Musk](e742c84c-8e17-4d87-9bb7-ef8f02d0890c.md) · *lex*
 - [Cnooc shares soar on Shanghai debut after US delisting on security grounds](8f6c58d0-7e0b-4c3d-9724-3865320f57c2.md) · *markets* (equities)
 - [Putin claims ‘liberation’ of Mariupol despite fighters holding out at steelworks](1e9e0d5f-2708-4e38-9a02-6a1e5433c0a9.md) · *ft*
@@ -59,6 +63,7 @@
 - [Why the French think they’ve never had it so bad](6ecb7c7d-7c68-4eba-a33a-95db82c3a655.md) · *ft*
 - [Oatly poaches Mars and Danone execs to help regain momentum](60697bc4-ea13-4135-a6f2-61a00caadf62.md) · *ft*
 - [The UK growth problem will not fix itself](774b191a-d2af-4990-a48c-83d3b01a610c.md) · *ft-view*
+- [Activism booms as next-gen Icahns and Ackmans emerge](f67e73a8-2f8d-4f97-8744-95722f346f28.md) · *alphaville*
 - [God joins the Tories’ list of institutions in need of reform](33074af5-c41c-4c53-b9d0-e56e7263b31f.md) · *ft*
 - [‘Sticker shock’ in the oil patch](6ee2ca0a-e4d7-41ce-a611-79b3cf011ea5.md) · *markets*
 - [Blackstone posts bumper earnings but predicts dealmaking will slow](8afdc2c7-97dd-472c-8811-a5e64280c155.md) · *ft*
@@ -83,6 +88,7 @@
 - [China investor Anatole redirects funds to US companies](b93a462f-e6a2-4cbc-9d0b-dfdd45a476e2.md) · *markets*
 - [Generali: tussle in Trieste requires conclusive outcome](249b9222-1bf5-4c5a-9a47-ccad38f50e1e.md) · *lex*
 - [Man Group: hedge fund specialist grinds its way upward](48f567ea-1827-4693-9951-12073de86cad.md) · *markets* (equities, lex)
+- [Nestlé/food inflation: on a Swiss roll pushing through prices](f9341c14-b891-4c0a-8fdf-d4195996cd6e.md) · *lex*
 - [UK households investing less as cost of living rises, warns AJ Bell](49be84ba-73ab-4a31-90be-f7dd0a0e7943.md) · *ft*
 - [Disaster looms for patients if US states can set abortion laws](967e4e39-e533-462f-87ca-fa3307287b5d.md) · *ft*
 - [For homebuyers, the Brecon Beacons beckon](7f5e8a2e-c2bd-4268-8f1c-206309862fc3.md) · *ft*
@@ -98,9 +104,11 @@
 - [Your essential guide to Northern Ireland’s elections](aedada1d-8192-4f8f-b949-287e8f22d9c8.md) · *ft*
 - [Libyan strongman blamed for closure of oil facilities](75e00c90-995d-417f-8cac-7c2bdcd92e03.md) · *markets*
 - [A nightmare with its roots in Hong Kong](d4ee4e93-d8fa-4852-8241-abe1736020a2.md) · *ft*
+- [Musk’s conveniently timed $46.5bn Twitter tilt](d7babce1-7275-4a13-acc0-442ffe4dc6b6.md) · *alphaville* (technology)
 - [Macro questions mount for tech sector](093738c4-574a-43cc-bd71-aee1b0700caa.md) · *technology*
 - [Ensuring a healthy Covid legacy for poorer nations](09bfb504-6fa0-45cd-923a-27e46f68e899.md) · *ft-view*
 - [Twitter: the singular assurance of Elon Musk’s self-funded M&A blockbuster](fac56c43-1745-4ce0-bef9-7b7e802bda7c.md) · *lex* (technology)
+- [Melvin to return some capital to investors as losses grow](f1a3990b-e262-4bb4-9879-5fc22ed13a38.md) · *markets*
 - [Janet Yellen calls for EU caution on Russian energy ban](0738a816-cb3c-44f9-9257-7a8489bf4c9c.md) · *ft*
 - [Musk sets the tender trap](eb07a476-d35e-4f28-a34c-09e3e6c605c2.md) · *technology*
 - [Jay Powell signals Fed is prepared to raise rates by a half-point in May](43d89b6e-c8c9-4ae3-b002-4e536c7f8935.md) · *ft*
@@ -115,6 +123,7 @@
 - [Letter: Keep EU to back-seat role in Ukraine reconstruction](1c3526be-f593-4aa9-bbf7-2decb0c1cc46.md) · *ft*
 - [Letter: On the battlefield of ideas, try using a finance prism](45ad22cc-7c52-4b32-bce8-d2603296e2c1.md) · *ft*
 - [FT Crossword: Number 17,075](f489cadd-6b92-4eed-bf15-7d3f05aa48e8.md) · *ft*
+- [Letter: Sanctions sometimes trap the wrong companies](f66a334c-e0fc-45db-bfb9-45849e6bf779.md) · *ft*
 - [UK consumer confidence plunges to near-record low](113d93fb-add5-46e2-a482-114cab7b00ea.md) · *ft*
 - [Wall St banks set on Shanghai expansion despite lockdown](ab315e01-1175-4254-8918-538bf5aec8f7.md) · *ft*
 - [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](03d8a8be-1e32-465e-9ad9-96db25e3d705.md) · *ft*
@@ -140,6 +149,7 @@
 - [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](a4455f4f-fbf5-4bbf-93ac-9fa7e96173de.md) · *ft*
 - [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](a488ccf5-2a94-4b56-a9ad-c84447e9a48b.md) · *ft*
 - [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](b90bbcc8-d4d3-4334-af40-db8e1b7f5601.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](c1ab05b0-7bd6-4b94-bc53-d9a9c4c18f10.md) · *ft*
 - [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](c1cea9ed-30d8-4824-87b9-e435999b6a54.md) · *ft*
 - [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](c75d8d4d-906c-4c4a-8112-76fe14dc74b6.md) · *ft*
 - [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](ca0226eb-cc0a-49c0-beca-edb47651cc00.md) · *ft*

@@ -1,0 +1,47 @@
+# 2022-06-10
+
+43 articles · [June 2022](../README.md)
+
+- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](67d880b5-d9ae-4509-8734-9480a9f329cb.md) · *ft*
+- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](6c8b1e55-7249-415d-bc18-fa5b57dec0ea.md) · *ft*
+- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](87be79b8-0fe2-4a80-859b-d756254ba4be.md) · *ft*
+- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](a8a3540b-963a-49e5-a18a-f688d3e31e1d.md) · *ft*
+- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](ae0e230e-09f5-4119-ba09-f2ed8f5cae95.md) · *ft*
+- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](d221d7a5-7012-4879-801e-598b204cd3b7.md) · *ft*
+- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](db6d812f-2e84-4bfb-8bc8-cc57b061f447.md) · *ft*
+- [Japan to tap vast pension fund in drive to create more start-ups](c8d88d08-ff3c-43f2-af43-e7ea6642d865.md) · *technology*
+- [Letter: Shelley’s dystopian fiction is recognisable today](5bedb49c-4302-459e-8709-e246956b9812.md) · *ft*
+- [Letter: A peace dividend, but not as McNamara envisaged](82656deb-ea09-4628-9f31-e0a9826a6a91.md) · *ft*
+- [Bloom or bust: what James Joyce can teach us about economics](0cb3929c-e165-4bbf-8f23-b8b3cf68e0b5.md) · *ft*
+- [ECB to raise interest rates for first time since 2011](258d1804-895c-4a3b-be3a-841240fb6eb1.md) · *ft*
+- [Investors bet against pound over ‘dire’ threat of stagflation](0f4dc49f-070e-455b-b441-cbfd395fe4d7.md) · *markets*
+- [Liste art fair is driving towards the digital](7962f353-cf90-4a78-8a5c-c9874281b661.md) · *ft*
+- [How bad is Big Tech’s hiring freeze?](a4aade28-566f-4b29-bf9e-664d3dbb835f.md) · *technology*
+- [Shanghai reimposes lockdowns after detecting 11 Covid cases](ebdbc1cf-5cfd-42ac-a4fa-1e928eb702ff.md) · *ft*
+- [Julius Rodriguez: Let Sound Tell All — a wide-ranging debut](ccf4125c-a16a-4f87-b05c-4a6928b5f221.md) · *ft*
+- [Bank of England highlights UK bank shortcomings in plans to fail ‘safely’](90dac79a-0e65-4739-bac0-1d81e45ff352.md) · *ft*
+- [Which blonde will work for you?](b9f80205-ffb1-4a44-a76a-214b5e30fbc9.md) · *ft*
+- [The new absinthe drinkers...](2df4d3ff-962a-40a0-8a69-b025c47101c5.md) · *ft*
+- [US inflation resumes rapid rise by accelerating in May](91b9c081-08dd-4426-90f6-f6fffb68dcec.md) · *ft*
+- [Military briefing: Russia’s barrage hits Ukrainian morale in the Donbas](506dad4d-6f8e-4952-aa11-32b139d326be.md) · *ft*
+- [15 velvet buys for smooth operators](c4c283a2-5611-4e84-91e9-a081041a3ec8.md) · *ft*
+- [Hot property: five homes for sale on Mexico’s Pacific coast](c75fe6c7-8428-4d8f-af93-e0caadb0f1fe.md) · *ft*
+- [The last Prius to freedom, or why advance planning is my key to happiness](7c122403-4fd1-460d-8656-259df745c1c8.md) · *ft*
+- [FT Weekend Quiz solutions](fe4b2838-2879-4846-b12e-29a06fa11c8a.md) · *ft*
+- [The Lex Newsletter: chaotic drift at Credit Suisse — and in world affairs](7c99a34c-039d-46f9-8d59-306de3acdbd8.md) · *lex*
+- [The Rolling Stones at Anfield, Liverpool: review — a punchy and highly entertaining show](666d8aca-75d2-4229-a192-85ccfdc6cdbe.md) · *ft*
+- [UK housing market: few will gain from benefits-to-bricks plan](e619d613-6d4a-4bfb-8d97-1e544362ec96.md) · *lex*
+- [Tidjane Thiam’s Spac replaces Pimco with ‘better fit’ Edward Zeng](37a4249c-c512-42a7-bdcf-4417d455477d.md) · *markets*
+- [Choice of Chelsea: the best bedding bets for summer](f37fc1e8-258c-460f-9d00-a12dac920bcc.md) · *ft*
+- [Disney: something rotten in the House of Mouse](d223505d-efd9-4108-8d17-bc5f4a253bd6.md) · *lex*
+- [US business should battle for soul of the Republican party](630378ff-5a48-4c2c-9f61-8f3fb7b2e418.md) · *ft-view*
+- [UK minister describes Birmingham and Blackpool as ‘godawful’](3cadfd59-06ad-4579-afc7-1cf6604c6b9e.md) · *ft*
+- [Letter: Reports of the death of privacy are exaggerated](27fbabb0-434f-41e9-a223-4f8e268df507.md) · *gillian-tett*
+- [Letter: Spain’s aristocrats come fresh, frozen and canned](32a190d7-c447-4d53-89aa-8171c0969e31.md) · *ft*
+- [Letter: Architects ought to think twice about using concrete](33c3e8d0-8090-4a31-91f1-adafbc419a38.md) · *ft*
+- [Letter: Why constitutional monarchy is a construct of genius](3251a3fe-453c-43d9-952c-cba7cf77aa45.md) · *ft*
+- [The metrics for attaining adulthood are ever-shifting](128ef48d-d0b2-4771-aab0-7729db2d8b32.md) · *ft*
+- [Britain is ill-served by the politics of drift](bd52bf7c-da10-4439-ba15-07a4f12dd35d.md) · *ft*
+- [AC Milan’s new owners bet they can top miracle season](15c9f437-8eb9-4d83-85ec-af36079243b8.md) · *ft*
+- [FT Crossword: Number 17,118](65971f6b-8e82-4085-8e14-fead5313224a.md) · *ft*
+- [Tesla proposes three-to-one stock split](8e9c8251-e0db-4499-ada8-c24b63c0599a.md) · *markets* (equities)

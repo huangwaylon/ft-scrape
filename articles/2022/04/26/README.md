@@ -1,9 +1,10 @@
 # 2022-04-26
 
-151 articles · [April 2022](../README.md)
+167 articles · [April 2022](../README.md)
 
 - [SoftBank’s main lender Mizuho ‘unconcerned’ about tech group’s financial health](5c643d91-4e90-4c1a-927f-a60cfa03d15e.md) · *technology*
 - [Kim Jong Un could use nuclear arsenal to dominate Korean peninsula, warn experts](78e1f0fb-70c2-4b35-82e1-a5f4a6027c13.md) · *ft*
+- [Macron beats Le Pen in French presidential elections](cd0a9aec-8598-4028-b3f2-88025acca89b.md) · *ft*
 - [Mainland China property companies pull back in Hong Kong](ad2b2e43-b56c-43eb-acc5-9a3f6a32bcfc.md) · *ft*
 - [Aircraft lessors face uphill battle to return assets recovered from Russia to skies](a2a2eede-8396-42df-b431-2b1686b4336d.md) · *ft*
 - [Streamlined EU process promises faster access to breakthrough drugs](2fe290eb-d612-4d78-89bd-8604a562824d.md) · *ft*
@@ -12,17 +13,22 @@
 - [Pandemic bolsters EU’s role in health policy](5d2e820f-189f-47ee-a21d-e39036e42b51.md) · *ft*
 - [Insurer Generali faces new test as bitter battle for control nears climax](d530d758-e6b6-46b0-acc9-6ca914d84a59.md) · *ft*
 - [Europe’s push to rival US biotech hubs faces hit from market slump](b4ea301a-71cf-420e-b0df-5e0c8d985fe2.md) · *ft*
+- [The fifth-generation Range Rover rides out](cd53717e-a22f-4a52-b584-13c4023970b6.md) · *ft*
+- [The best (seriously) remote retreats](1e913b56-fa57-446a-b871-71ba9adb51e6.md) · *ft*
 - [Letter: Archegos shows why trust in public markets is so vital](3ef71ab0-f3a7-4016-aad3-557a81db1b61.md) · *ft*
 - [Letter: Preserving UK shipyard jobs should be a priority](282feb98-e845-4be1-861c-48ed7977d626.md) · *ft*
 - [Letter: Partygate is a question for mandarins, not just the PM](6dc7e015-09a7-4f2e-b581-aa65e94c1e28.md) · *ft*
 - [Letter: Investing in the green economy is best way to fight inflation](2ec12058-118f-4862-9084-1ec8037c3d3d.md) · *ft*
 - [Help! My partner and I keep arguing about money](10a332c9-7872-493c-b790-9b0bc32a3372.md) · *ft*
 - [SEC launches probe into ETF revenue-sharing deals](e32b55a6-bbf9-49d6-a27d-8360fdd81e4e.md) · *markets*
+- [BMW bets on the familiar with electric car design](a5ae1ba8-6e59-4551-9001-3ab479c5b3bd.md) · *ft*
 - [Parmigianino at the Courtauld Gallery, London — miraculous master of drawing](db076721-79fa-4012-964a-c0d47f6bb087.md) · *ft*
 - [‘At war with the whole world’: why Putin might be planning a long conflict in Ukraine](63411b89-bf29-4865-b128-89c11870aeca.md) · *ft*
+- [How to avoid a recession](d32a3cd9-7b5b-42a7-a044-f4380b956afa.md) · *unhedged* (markets)
 - [EU weighs cap on price paid for Russian oil as way to hit Kremlin revenues](23b4e2c2-33a0-480b-9a07-47a4cf434349.md) · *markets*
 - [FT readers respond: Netflix’s declining subscribers](6f61586b-3d7e-45aa-890e-4812154fc81b.md) · *technology*
 - [Which prepaid card should I get for my brother’s carers?](33082a7f-3dd3-4548-af6c-c9870edd26ec.md) · *ft*
+- [When a pensions policy is a resounding success, we should say so](b9fa384a-2a59-4ce3-810c-64468e4d40aa.md) · *ft*
 - [Obsessed with: cinnamon buns — where to find London’s most delicious](2b6d0c7a-b858-41e8-9e1d-453d6e1414c0.md) · *ft*
 - [The hidden figures of American fashion history](395d9cc4-03dd-4c7d-b649-230dac0ef5d4.md) · *ft*
 - [America’s lopsided China strategy: military aid but not enough trade](82c13d3b-5b05-4fd4-91be-373ba075db4f.md) · *ft*
@@ -47,7 +53,9 @@
 - [Recovery in Europe boosts Santander](d8e46569-3ff0-4e3a-bcdf-46a9384b5b52.md) · *ft*
 - [UK government borrowing halves as economy rebounds from lockdowns](38eafe3c-0a9c-4be1-bdf0-aa1e66307d80.md) · *ft*
 - [Primark to lift prices as inflation dents owner profits](6da40685-be4a-48ac-9f9d-d7c43e4ec111.md) · *ft*
+- [Elon Musk’s Twitter era will wreak havoc for the UK’s Online Safety bill](bb379fad-4141-455a-9c61-dd1605a99fdd.md) · *ft*
 - [Maersk warns on trade volumes even as profits balloon](b03d2616-2997-450b-ab3f-bc0f55f10c3a.md) · *ft*
+- [Woodside finds rising demand in Asia for natural gas over war in Ukraine](179dd96c-37c3-49da-b6da-35809fcb69dc.md) · *markets*
 - [Francia Márquez shakes up Colombian politics with bid for vice-presidency](1d8a6209-615b-4a26-9a68-08e36432be89.md) · *ft*
 - [Cabinet split on plan to cut UK food tariffs as grocery bills rise 5.9%](971213de-5fb7-4cf8-a659-3ec0ec153e2f.md) · *ft*
 - [Inflation weighs on IWG despite rising demand for flexible offices](e2b4f92d-862d-4710-8da3-b8045c52f6dd.md) · *ft*
@@ -70,6 +78,7 @@
 - [Maersk: freight rates will remain a long way from mates’ rates](c5393bdc-51b9-4f36-95bc-9363a2f9dafd.md) · *lex*
 - [Life-long learning shake-up will boost UK growth, says minister](099615dd-4576-4950-87a7-9899af4bf6e3.md) · *ft*
 - [Schroders overhauls ‘anachronistic’ ownership structure to improve ESG](f27f5848-198d-47a7-b933-9608abe538b9.md) · *markets*
+- [Schroders: blue blood calls an end to its inequitable equities](c3b995a8-aac2-471c-8d06-1eb1725111d1.md) · *markets* (equities, lex)
 - [UBS: to affinity and beyond with European banking’s high flyer](7c52c9eb-2992-4c86-a56a-3f7886f38db3.md) · *equities* (lex)
 - [BA flight cancellations extended to June](08a94781-42e7-4d0c-9e54-dc899c597adf.md) · *ft*
 - [Frederick Ashton triple bill — Royal Ballet’s well-chosen menu ends with a flambé](dd977189-0539-43c0-ad90-89f8a08ecac4.md) · *ft*
@@ -79,6 +88,7 @@
 - [GE warns on outlook as China lockdowns worsen supply chain woes](904bac5d-fa4b-471a-a1c5-93757ccf69c1.md) · *ft*
 - [It’s governments that need to protect free speech — not Elon Musk](71ddcc40-1f7e-408f-9a22-d0e3614f9e67.md) · *technology*
 - [Reckitt Benckiser seeks up to $10bn for remainder of infant milk business](f0778d95-f3ed-435a-ba5b-7d544fc36a75.md) · *ft*
+- [Sustainable spring style – in 21 pieces](c9981e20-7242-4d1c-94e1-ee56a17f18c2.md) · *ft*
 - [War in Ukraine is causing a many-sided economic shock](d4bde497-edbf-4baa-bfa3-d06b07c63f79.md) · *martin-wolf*
 - [Warner Bros Discovery embraces new era of streaming austerity](14efadc7-9b7a-4c0c-882f-bcd63807bdfe.md) · *technology*
 - [Starling doubles valuation and builds ‘war chest for acquisitions’](d6fcf99b-8aa0-4ca3-99e5-d672a393975f.md) · *markets*
@@ -86,6 +96,8 @@
 - [Raytheon expects sales boost as armies replenish amid Ukraine war](1014282b-1309-440e-9eda-b8ebd18d55c9.md) · *ft*
 - [UK Passport Office and driving licence agency threatened with privatisation](00fe512b-a72e-4fa6-9c81-224d09eb09ed.md) · *ft*
 - [‘Elon, there are rules’](07a19350-4737-4d1c-ba1b-462d85580e34.md) · *technology*
+- [It is time to reform Britain’s outdated non-dom tax regime](2808de68-d83b-4b1a-a6bd-b76f9c97d482.md) · *ft-view*
+- [Warner Bros Discovery: Netflix slump and CNN flop augur badly for giant](2c1dde4a-9c81-4d51-bc73-912f49b28aa9.md) · *lex*
 - [Global health officials probe unexplained child hepatitis cases](bf382b57-0550-4f2d-b6e7-c35bb26575d9.md) · *ft*
 - [Bank of Ireland chief Francesca McDonagh to quit as pay cap bites](8a553f78-4624-4af2-b481-0f7518c4dd27.md) · *ft*
 - [Poland and Bulgaria braced for halt to Russian gas supplies](7872ad6a-918a-4d22-833f-4f5bae7b3e36.md) · *markets*
@@ -102,6 +114,7 @@
 - [FT Crossword: Number 17,079](7812e53f-2219-4b63-8e20-76d6bf4d3db1.md) · *ft*
 - [Letter: Walking out of the G20 meeting was childish stunt](4cc27c4f-2a59-4643-9f19-67bd167b4571.md) · *ft*
 - [Jony Ive and Prince Charles have picked us to save the planet](7665c9e1-443c-47fa-a5be-386114dc8691.md) · *ft*
+- [Food box provider Gousto plans more automation to cut costs](31a82170-c926-448f-b504-088a5f10f7e9.md) · *ft*
 - [UK banks need pushing to recover Covid business loans, say MPs](1b423a22-fdac-45c5-a72f-95d5db87ddcb.md) · *ft*
 - [Government neglect of UK countryside stifles productivity, MPs warn](2a5acfd9-d755-454c-8b60-f37703f39c46.md) · *ft*
 - [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](00f425aa-e408-42df-80c3-c9029fca3fda.md) · *ft*
@@ -112,7 +125,9 @@
 - [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](11de37db-8d4f-4ebf-bff6-177ffb5c0864.md) · *ft*
 - [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](1c24b579-fcef-4d95-b462-94495c084241.md) · *ft*
 - [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](1d3e9f28-f742-42f6-a89a-8efcb5afa882.md) · *ft*
+- [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](1dc35df7-1b45-41c6-aada-e530056839d2.md) · *ft*
 - [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](24acf803-003a-4020-a0c8-941d0651de95.md) · *ft*
+- [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](25c2239d-368f-45bb-9112-6f1c7ebc3bac.md) · *ft*
 - [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](25f43dc6-5c01-4519-bd33-11a4006243b6.md) · *ft*
 - [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](2920ddab-51cb-4f31-9ed2-92f6a0d93593.md) · *ft*
 - [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](484e2b9d-7864-4aac-82a2-d6b260d96a14.md) · *ft*
@@ -120,6 +135,7 @@
 - [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](4cbe1623-892d-413b-933b-e1b1fb412cf8.md) · *ft*
 - [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](4d5eba29-c871-40b0-a422-977353c9b701.md) · *ft*
 - [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](4eeca303-eed0-415a-800f-75cb34315a38.md) · *ft*
+- [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](5f3c4656-497e-42b2-8954-3d1cd47287ef.md) · *ft*
 - [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](68d8a7b5-44cb-47ba-8def-aabb35560859.md) · *ft*
 - [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](76afea3c-a258-450d-9d8e-633d38573b44.md) · *ft*
 - [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](7a9754fd-e903-4d4b-9769-02d9311a0367.md) · *ft*

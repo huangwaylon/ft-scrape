@@ -1,6 +1,6 @@
 # 2022-03-23
 
-191 articles · [March 2022](../README.md)
+192 articles · [March 2022](../README.md)
 
 - [Letter: Fed’s postwar yield curve controls may need reviving](8ba7dd35-ca02-431d-9d65-4e3348694213.md) · *ft*
 - [Letter: China’s communist cadres miss the obvious lesson](359a442a-188a-41a2-af93-cad4908eae54.md) · *ft*
@@ -185,6 +185,7 @@
 - [Ukraine war news from March 24: Biden warns on chemical weapons, G7 cracks down on Russia’s ability to sell gold](c96e40e6-c605-49d2-bbed-08271ed793f5.md) · *ft*
 - [Ukraine war news from March 24: Biden warns on chemical weapons, G7 cracks down on Russia’s ability to sell gold](cbbf530e-3514-4456-ba9f-1b93f93ffb5e.md) · *ft*
 - [Ukraine war news from March 24: Biden warns on chemical weapons, G7 cracks down on Russia’s ability to sell gold](cfcf3fa6-a036-49e4-8edb-a0724e06838d.md) · *ft*
+- [Ukraine war news from March 24: Biden warns on chemical weapons, G7 cracks down on Russia’s ability to sell gold](da970e5d-b1f6-41f9-ae02-731295ce9a70.md) · *ft*
 - [Ukraine war news from March 24: Biden warns on chemical weapons, G7 cracks down on Russia’s ability to sell gold](db0c60a4-38fc-498d-9d17-22742ec233b6.md) · *ft*
 - [Ukraine war news from March 24: Biden warns on chemical weapons, G7 cracks down on Russia’s ability to sell gold](dd2b090a-0f73-4627-ac87-3c3c969e01e3.md) · *ft*
 - [Ukraine war news from March 24: Biden warns on chemical weapons, G7 cracks down on Russia’s ability to sell gold](e1cec754-7db3-48e1-81fc-eb6e01723d2d.md) · *ft*

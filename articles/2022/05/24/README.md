@@ -1,18 +1,130 @@
 # 2022-05-24
 
-14 articles · [May 2022](../README.md)
+126 articles · [May 2022](../README.md)
 
+- [Soaring steel prices hit South Korean shipbuilders’ turnround hopes](28641d68-5987-4be8-8c58-f25b7ac5969a.md) · *markets*
+- [Sue Gray report into partygate will show Boris Johnson partying](5436ece6-54fc-49a1-b6b9-6352644d8335.md) · *ft*
+- [Snap: profit warning highlights more than macroeconomics](d4a79791-cc8b-4c51-9515-f004e3d5b50e.md) · *lex* (technology)
+- [Jair Bolsonaro dumps third Petrobras chief executive as fuel prices soar](ac54fba4-926a-46ef-a73a-466c6d46d26c.md) · *markets*
+- [Deep-pocketed wine lovers regain their thirst for Burgundy’s finest](9c77afd3-2563-489a-8206-9e51f9191674.md) · *ft*
+- [The UK looks to innovation hubs to help ‘level up’ left behind areas](dc7b6b2a-4044-4fbb-8d0e-ab1df3e01da6.md) · *ft*
+- [Why climate change angst is not just an HSBC issue](a4afe409-50ed-45ed-a946-3abce8ee24de.md) · *markets*
+- [UK professional services firms seek exemptions to ban on Russia work](3f74c9d7-d945-4a77-b0d5-81fdf5b7b23f.md) · *ft*
+- [Quad unveils satellite-based maritime initiative to counter China](e6cae9a5-2ac8-42df-aac4-3bb58cb6a9e2.md) · *ft*
+- [Letter: Aid pay-offs are small if violent conflicts persist](74ed0c8e-11ad-4267-9ce2-714a2b6b61e1.md) · *ft*
+- [Letter: Major’s inflation candour is not Sunak’s approach](e15909ab-247c-4b73-a3b0-cc4c063bcf3a.md) · *ft*
+- [Letter: Marcos win shows fragility of Philippines democracy](af4cb984-d856-4360-a593-ce1048326191.md) · *ft*
+- [Letter: How do you create a sand shortage in the Sahara?](3f717a63-9bc6-470c-a866-022d824f74d5.md) · *ft*
+- [Letter: Cryptos test the UK’s reputation for financial innovation](1000a7d8-4c8c-463e-b1f6-2ccea9850065.md) · *ft*
+- [How to pitch it this summer](704652fc-b879-424b-97b8-fa0f4605b313.md) · *ft*
+- [The end of globalisation at Davos](a5f2c148-ca07-4c6b-912c-685af998abf1.md) · *ft*
+- [‘I lost all my money’: Lessons from the crypto crash](3a561a90-b77d-4b9f-a2bd-7587b2b12aa6.md) · *ft*
 - [Lebanon’s independents disrupt political order](09677f71-989f-4d64-ab28-5f7b801200c6.md) · *ft*
+- [Virtual clubbing points to future profits from the metaverse](bc6939ee-598a-46b9-b9ce-6c8fdd378f66.md) · *technology*
 - [Index providers take record $5bn in revenue in 2021](595c3c18-7c13-4e33-9a68-f82f558b7ad6.md) · *markets* (equities)
+- [Amazon shareholders to challenge on pay, tax and working conditions](12cbf9db-cfff-4593-82e0-4191436f3c2a.md) · *technology*
 - [Do I have to take out life insurance when buying a property?](4cbd0f91-177a-442a-a356-120308a22330.md) · *ft*
+- [Russia: Revolution and Civil War by Antony Beevor](abd73cac-f7f5-49b3-9ec9-72caf85686a1.md) · *ft*
+- [SEC prepares to crack down on misleading ESG investment claims](6fefdb2c-f72e-4e52-b95b-c0727aeb1a94.md) · *markets*
+- [The end of globalisation at Davos](69057969-a0e3-4af0-9f34-89e6ff15476b.md) · *ft*
+- [Artist Lee Ufan: ‘I wanted to start a conversation between the living and the dead’](b3c4f824-9a41-4bed-885d-3418210d7bbc.md) · *ft*
+- [Commodity funds stage revival as investors seek inflation hedges](b9c069d1-a964-44a1-90e2-ece19079f4a5.md) · *markets*
+- [How the great generational wealth transfer will shape our political future](6f11e75c-5edb-4ad9-bd26-05352c40321c.md) · *ft*
+- [JPMorgan warns overseas digital bank losses could top $1bn after UK push](e0814e78-edaf-474c-ba42-693a23056732.md) · *markets*
+- [Now is the time for stockpickers in markets](4f9575e8-3c12-4444-8514-ce6852572c95.md) · *markets* (equities)
 - [Why ‘the worker’s market’ is not delivering for Americans](5a13b24b-a16c-429c-9128-d48dd183be5c.md) · *ft*
+- [Signs of change at ExxonMobil a year after hedge fund proxy fight](54863d07-ac24-436e-bfab-b9c077f56415.md) · *markets*
+- [The Ukraine war casts its shadow over Davos](4db632df-ff13-4c22-8808-f7ddb047aec9.md) · *ft*
+- [Monkeypox: what to know about the latest virus to alarm global health bodies](d951bd2b-0470-4d74-827d-0c06d9bf5056.md) · *ft*
+- [Why a higher UK minimum wage fails to spur productivity](d784885a-f7c0-468a-9aac-c09161ebd3d7.md) · *ft*
+- [The HSBC banker suspended for speaking his mind](15fb38b4-4e3e-4d58-80e3-00a7404d14da.md) · *martin-wolf*
 - [No end in sight to Hungary stand-off](2232b381-0b5a-4a34-8308-b39cf723b0ed.md) · *ft*
+- [Big banks like blockchain](422ad311-846e-4a0b-9c43-e6008800fc6b.md) · *unhedged* (markets)
+- [UK public borrowing falls as economy bounces back from pandemic](8c273474-d323-4833-a5e8-a96ac51abac1.md) · *ft*
+- [Further reading](ce99bb6e-c594-46f0-aa32-63f230749a05.md) · *alphaville*
+- [US stocks fall on fears of slowing growth](c3759294-57c1-4716-8b8f-48b16b818c21.md) · *markets* (equities, technology)
+- [KPMG fined over Rolls-Royce audit](d49d3943-ccaa-4540-a989-b2e3af889b40.md) · *markets*
+- [Crypto links with banks pose threat to financial stability, says ECB](5124fe2d-0f37-4173-89ba-fe9812e09e67.md) · *markets*
+- [European business leaders fear rising protectionism](44f8babf-7afc-4138-8f2c-b84306364466.md) · *ft*
+- [The myth of the typical ‘Red Wall voter’](a2f47f40-8fc9-4cd6-b3de-16f004ced1d2.md) · *ft*
+- [Landmark OECD international tax deal pushed back a year](711d8f97-a2ce-48be-aa14-7f01e70f792f.md) · *ft*
+- [Progressive challenger in Texas primary marks test of Democrats’ leftward shift](51899539-3a97-4367-837d-a48b51b24da6.md) · *ft*
+- [Landlord Shaftesbury warns of inflation threat to central London recovery](01708e7f-8b47-4505-a735-60fa6d50e8eb.md) · *ft*
+- [Cranswick calls on UK government to save pig farming industry](dd73ad4f-9737-45e5-9173-ace218a5157f.md) · *ft*
 - [Money Clinic Podcast: Surviving the ‘Crypto Crash’](16a16b95-cb76-41cb-91ff-1da746642749.md) · *markets*
+- [Airbnb/China: exit leaves fat margins to local rivals](f2fa28da-ef50-41c8-aadf-0a384f9ee47f.md) · *lex* (technology)
+- [Food-to-go retailers report increased demand despite pushing up prices](f75530ae-2c31-41d4-a34e-c349d966b9eb.md) · *ft*
 - [Should you invest in drinks NFTs?](11551726-b0f9-4a78-9e21-3431c3eaf78f.md) · *markets*
+- [Boris Johnson faces fresh scrutiny after new partygate claims](95c66326-9c1b-4ef0-9dd8-1be8d79c5878.md) · *ft*
+- [Bill Winters: Governments have failed on carbon markets](55906ae0-73a4-48cf-ad51-33ea28a4e7f6.md) · *markets*
 - [The Stanley Parable — gaming’s great postmodern experiment still inspires](45b483e5-cc64-4edc-bff7-119ce275ddbd.md) · *ft*
+- [How progressive is Big Oil?](69f53351-af42-477e-8787-c439f9fcd9a8.md) · *markets*
+- [Convertible bonds drop as investors cool on once-hot tech companies](2b8d6fa1-cae8-4e29-9953-834a43a0fd29.md) · *markets* (equities, technology)
+- [Shell suffers drop in investor support for climate strategy](66a92664-c163-4b75-9844-be0c13093330.md) · *markets*
+- [Stranger Things, season 4 review — more panic and a whole lot of plot](c566ff6f-400d-4f1b-aedf-6141f92d247e.md) · *ft*
+- [Chinese and Russian nuclear bombers fly over Sea of Japan as Biden visits Tokyo](2b77473c-44d8-4b27-98f8-07c096f5302c.md) · *ft*
+- [Trump is losing his stranglehold on Republicans](4601b152-83e0-4fae-baa9-18965c48af73.md) · *ft*
+- [Shares in UK power companies slide over fears of windfall tax](b6fc2c23-0bef-4116-a19b-1b8af201b77f.md) · *markets*
+- [Legal & General to Jeff Bezos: drop dead](5191d044-c36f-4385-989f-2cba3a5ba024.md) · *alphaville* (markets)
+- [Chanel sounds upbeat note despite China lockdowns](7f47fdd9-5f5b-4970-a05c-975d4f3485ef.md) · *ft*
+- [Breitling’s Cosmonaute blasts off again](0f2c2796-8026-4e5b-a768-acffc75cc08c.md) · *ft*
 - [UK banks face up to £225bn in climate-related credit losses, stress test finds](0d09f5c4-b88e-440f-9d2f-598ee71281c9.md) · *markets*
+- [Crimes of the Future, Cannes review — David Cronenberg returns to his body-horror roots](0882d6c5-2baf-40ca-b31a-01f81ea2bf61.md) · *ft*
+- [When the windfall blows](7228c193-b848-4c95-943a-bf1b29460c68.md) · *alphaville*
+- [Air France-KLM: rights are certificates of scareworthiness](eb5af16d-ef72-4250-8cdd-232d91dd8e9f.md) · *lex*
+- [Drawn to Mid Devon: the city dwellers turned village people](ecdcfd37-1bcb-47e3-9bc0-c9ad3d5690e7.md) · *ft*
+- [UK energy: tilting at windfalls puts investment at risk](ad921093-c3dc-4444-9439-390fd9fe72a7.md) · *markets* (lex)
+- [The Fed must act now to ward off the threat of stagflation](734cb1ff-9dc1-4a67-a567-c2f681f18a77.md) · *martin-wolf*
+- [EU ‘finalising’ deal with Poland for €36bn Covid recovery plan](a21184db-1483-482e-9e3f-e184ec88bd08.md) · *ft*
+- [Composer Tom Coult goes in search of lost time](9c45a6b4-acc9-4f6f-a534-3d6f94c2db38.md) · *ft*
+- [US Treasuries: Fed cannot count on Asian investors forever](6331c068-7a2b-49a0-bc6a-444071f5afbf.md) · *markets* (lex)
+- [Women twice as likely to suffer from long Covid, study suggests](ea2d58c5-ae62-442c-b721-364c95852209.md) · *ft*
 - [Blank-cheque companies restate accounts after US watchdog’s warnings](1893cadb-3eef-49c3-86d0-97b3f036857a.md) · *markets*
+- [US influence in Asia depends on economic engagement](03802236-4e4c-472f-8552-718f69814534.md) · *ft-view*
 - [Snap breaks bad news on ads](1041fb0a-2688-4809-a3a1-b721b48a9040.md) · *technology*
+- [HSBC saga reveals how much climate and financial risk are misunderstood](d6615c82-5096-4071-8838-05a3051a5921.md) · *markets*
+- [EU officials discuss vaccines deal to tackle monkeypox outbreak](4c534fbe-6112-4e3d-bb07-36aedbaf1904.md) · *ft*
+- [Tedros Adhanom Ghebreyesus re-elected as director-general of World Health Organization](75de7a67-f850-4fe2-8911-8f6237f38514.md) · *ft*
+- [Viktor Orbán declares state of emergency over crisis caused by Ukraine war](c60027d7-f4c4-4672-92ac-ce41e6c1c831.md) · *ft*
+- [Moldova’s former pro-Russia leader detained as part of treason probe](c98a86ac-d00a-44f1-8736-9a698cec834d.md) · *ft*
+- [Adpocalypse Now](53142a49-ca85-4cd0-b4bf-1290ef76260f.md) · *alphaville* (technology)
+- [What are Rishi Sunak’s options for tackling the UK energy price crisis?](2ce8ad92-d541-4cd3-a623-733668dc980b.md) · *ft*
 - [Shares in UK energy groups tumble as Treasury plans windfall tax](663662df-e249-4bd0-98fa-85b2f7cefcd4.md) · *markets*
+- [Donald Trump’s 2020 nemeses clinch big wins in Georgia Republican primaries](3bf1cdd4-4968-44eb-9d5f-6800dd6dc271.md) · *ft*
+- [Joe Biden pleads for gun control after 19 children killed in Texas shooting](87b64b71-ee56-4eb4-bc0c-b3555e20bcb6.md) · *ft*
+- [FirstFT: Hedge funds that bet on volatility make comeback](d31578f5-06d9-4cf9-afed-00415d02c807.md) · *martin-wolf*
+- [Welcome to your office in the metaverse](db2ce30a-4123-47ec-b038-7b767729a4ab.md) · *technology*
+- [Shares in second-largest Spac target sink by half in trading debut](23108acb-96db-4d54-8560-b31373c7c56a.md) · *markets*
+- [UK rail workers vote in favour of nationwide strike](7e4caa97-1e5c-46c8-9a5c-af112389030b.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](033d9feb-d095-4ea6-b99b-95189787843e.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](213358b6-471a-4c11-8efa-6ff853f05fd8.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](393f0744-33bc-4e98-8920-a94043df3660.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](486ff49d-3dd5-449e-b9c0-42031e6985e7.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](593ac415-7289-4ac2-9376-ae8e4134e4d2.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](7773447c-3d15-4fc4-abcf-9245f1279834.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](77ac9612-09ff-4118-a3af-6a5d98399666.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](7a1e07b7-05f9-4c4b-8e6e-fefe538f5d5a.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](7cb030a4-03c5-4105-aea0-a9df535eb402.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](7ee97d2e-b071-43bb-b528-f66978ada56f.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](851eff91-bc2d-413d-bed5-6149254f7c37.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](85404dca-31f4-4618-863f-585b3a835291.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](9fef1851-3b5a-44e7-9243-8c9604e98eba.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](b191a198-4f75-4895-8ac7-626830031286.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](bbf6cb37-5a9b-428b-b95b-55fb4f152551.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](ce30ff14-ee47-46dd-b6fb-c092c0127f4f.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](d066de47-077b-439a-844c-83f17048a534.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](d3c57375-826f-43aa-be32-1c4aa3325ed2.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](dcdc1dcd-9e69-4b0c-baa5-f49ba9d03026.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](dd7218ff-e636-4a77-94d5-f2f359d9cb6b.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](ddfda914-6bde-4449-b798-dbb02c2cdbdb.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](e12bbf4c-e76c-4eb4-9902-7953e1ce0c8c.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](e8023b5a-b008-4117-9323-6529117b7c5a.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](f0ec7cf7-33f0-484d-a3d5-dc734da206e7.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](fd47eed5-6490-4941-8e33-401daaef933e.md) · *ft*
+- [Letter: Crypto is no worse than gaming in a Goan casino](a6ade47a-7c9d-4961-8a7e-14c4b1441e7e.md) · *ft*
+- [Letter: Bailey didn’t cause the rise in inflation, the Fed did](fb2c465a-9ff1-41f7-8bd5-33a820eb736f.md) · *ft*
+- [Letter: The last thing America’s economy needs right now](de251d2c-6526-48cd-aaa5-4f728e735a6b.md) · *ft*
+- [Letter: EU is wrong to link science funding to protocol spat](8ea654f2-1187-406d-a26f-ca0106c44849.md) · *ft*
+- [FT Crossword: Number 17,103](64b1b266-0392-4931-a572-aa48534fc003.md) · *ft*
 - [Plant scientists welcome UK bill to deregulate crop engineering](416c67e3-b789-4eae-a203-fc2cb2bc97a4.md) · *ft*
+- [UK inequality worsens as wages rise fastest for high earners](4a32b0c4-7df0-47a2-a52d-8a823012b67e.md) · *ft*

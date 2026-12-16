@@ -1,27 +1,143 @@
 # 2022-05-23
 
-23 articles · [May 2022](../README.md)
+139 articles · [May 2022](../README.md)
 
+- [Letter: The reason Vienna is such a liveable city](97753df9-f5cf-48b1-9b7e-e76a90144d9f.md) · *ft*
+- [Letter: Taiwanese need to be prepared for China threat](4a85214d-b61a-405b-9499-20077ba7e5b0.md) · *ft*
 - [Letter: Assertions on free trade are worth some scrutiny](163a1df4-856c-4b4f-98f3-1571a9046e50.md) · *ft*
+- [Short seller attack as instructive as ‘lost Champions League final’, says Grenke](ca8d18fe-2753-405b-98d8-17b881937985.md) · *ft*
+- [Why presenteeism is an enduring corporate narcotic](70092322-5670-438f-a98d-de295464d5b2.md) · *ft*
+- [BSG Resources won Guinea mining rights through bribery, arbiter says](81af7257-ebb7-48f8-832e-4263414e4eb6.md) · *markets*
+- [Chipmaker Broadcom in talks to buy VMware for up to $50bn](b0978baf-cb16-4603-8019-a2a802c8e7e6.md) · *technology*
+- [Letter: Truss will never shake off ‘turnips in a truck’ quip](87a8162f-bafd-4147-ae3c-8cf63328c5ca.md) · *ft*
+- [Letter: Heed the lessons from genetic modification](d7900205-9687-4362-90c7-6f884edbdf67.md) · *ft*
+- [Nations in need seek more help on ‘green deal’ loans](6cc3db13-de3f-483b-8c5f-ee3f9ccd6d5f.md) · *markets*
+- [Gazprom’s UK energy supply business considers rebrand](43aef0cc-341d-48ac-b1b4-2402cc4dffeb.md) · *ft*
+- [Overdue reality check for Fed and markets has barely begun](6b164dc7-0329-4efc-b19d-efe000831792.md) · *markets* (equities)
 - [High-value bond ETF trades rise sharply from last year](f9d0a42f-c859-40f1-b5c1-ec0fc9a50d5f.md) · *markets*
+- [EU states braced for extra cash demands from Brussels](0300afa5-3166-4feb-9207-73f494c23063.md) · *ft*
+- [How shadow banks threaten the global economy](d22ec352-a4a4-4f4c-832a-cb05af5110f1.md) · *markets*
 - [‘A bonfire of the decencies’: Peter Hennessy on Boris Johnson’s government](37a5b18a-77d0-4f17-ae0a-99802396ff36.md) · *ft*
+- [How war in Ukraine convinced Germany to rebuild its army](a9045654-f378-4f42-a012-e35f9e43b135.md) · *ft*
+- [‘Do-good’ measures don’t do at all](cab5e194-2f0e-4b77-b8ed-24aba0de9dc3.md) · *markets*
 - [Radioman review — an immersive new crime drama podcast](7f01187c-349e-4135-8eed-8a8ebf4eab25.md) · *ft*
+- [Four of London’s most majestic Platinum Jubilee afternoon teas](39582c94-34c1-48e7-92a3-cc4c421ca4b0.md) · *ft*
 - [Glorious glyptics: the art of carving gemstones](1035dff0-2ad6-40d5-8142-ec7ab1b209c1.md) · *ft*
+- [Investors call for ‘double down’ on energy transition](8eaa6763-8d53-4e73-b4fb-0f56b9029aed.md) · *markets*
+- [Capital Group’s European bank sell-off was driven by single fund manager](57d318ca-19bd-44f5-b7b3-ca25f9ec7270.md) · *markets* (equities)
+- [Ukraine war creates new tensions for ESG investors](b2869451-0899-4e02-8fc8-23d6d2ba9d17.md) · *markets*
+- [How The Flight Attendant was cleared for take-off](2672262f-42d0-495c-a144-54b7439acdda.md) · *ft*
+- [Russia threat deters bond investors from Baltics and Finland](9a9c9c25-819e-408c-a15f-51c3dc25fc05.md) · *markets*
+- [Can Boeing’s move towards the Pentagon solve its problems?](0f1bb40a-bb76-408e-b768-54483bd1630e.md) · *ft*
+- [Watchdogs tackle the murky world of greenwash](85ca91c0-036f-47a1-9a76-3da48caf6851.md) · *markets*
+- [Investors seek out ‘S’ factor in ESG](a5e8b3f0-41a6-443d-a290-f794f7e9df93.md) · *markets*
+- [IMF chief warns global economy faces ‘biggest test since second world war’](1216689a-bd18-4254-bc7c-8a9c5d25cbc3.md) · *ft*
+- [Conservative young Brazilians complicate Lula’s path to presidency](91e1a176-424b-4005-a240-ced05a954a5e.md) · *ft*
+- [Government faces High Court trial over £854mn supercomputer contract](c5acd2b1-3ce2-4b06-a298-b704070fad3a.md) · *technology*
 - [EU aims to unify capital markets with live trading databases](0d975632-34c0-4f80-a6da-846a441bab6c.md) · *markets*
+- [Italy’s economic prospects sour as inflation bites](8dd69dbb-b476-4192-9db2-944f7e937f8f.md) · *ft*
+- [Can Boeing’s move towards the Pentagon solve its problems?](982f1a29-4748-4c8a-b518-af51a46ef41a.md) · *markets*
+- [Pimco and the end of the bond bull market](8bc577b0-4394-4ef6-9814-ab3d757d2655.md) · *markets*
+- [What a bear market means](a9654ca8-1bbe-4192-8f6e-f270856785e9.md) · *unhedged* (markets, equities)
+- [Further reading](859c9156-1f2a-4084-83df-c03b1487f2a3.md) · *alphaville*
+- [Why seizing and selling Russian assets is dogged by legal issues](9ee7309b-6bc0-4401-8280-3b6103e14b53.md) · *ft*
+- [Taking inventory at Target and Peloton](f81e6a86-0809-4130-a12f-4e55c54450ab.md) · *alphaville*
 - [US stocks rise and dollar falls after seven weeks of equity losses](66c7c9f7-7f38-4a24-aff7-80592db322c4.md) · *markets* (equities)
+- [High Court approves Amigo Loans new business scheme](74713cf3-eb26-468a-908c-0ed7a8b1c3d3.md) · *markets* (equities)
+- [Australia’s Greens demand end to new coal and gasfields](c71bac61-1385-4df6-93cf-794f29a77e05.md) · *markets*
+- [David Canzini: Boris Johnson’s influential aide divides Downing Street](0ab5d3f3-7a6a-45b8-9dc8-0eecc085ec2f.md) · *ft*
 - [Eurozone to end negative interest rates within months, Lagarde indicates](7a1684ff-1be3-4a3d-ba95-81f3109c9263.md) · *ft*
+- [The restaurants making waves in Monte Carlo](37835623-ae30-4b43-b59b-7c36d979d8bb.md) · *ft*
 - [Iran vows revenge after assassination of commander in broad daylight](5542b334-aaf9-4380-9267-6ee4f864b699.md) · *ft*
+- [Watch what consumers do, not what they say](9e52ad0c-db50-4eef-a945-50f978b9937d.md) · *alphaville*
+- [Triangle of Sadness, Cannes review — bloated satire takes fitfully funny aim at privilege](62e866f3-af96-4e6c-a013-63683150020a.md) · *ft*
+- [Three Thousand Years of Longing film review — Idris Elba’s genie casts a spell on Tilda Swinton](d19ac957-0dc0-4517-ba60-3241797a3bc8.md) · *ft*
+- [Lies weaken Russia in its trial of strength with the west](131dcc40-9be5-4cab-bb36-e7d5bc2a565c.md) · *ft*
 - [Binance promoted terra as ‘safe’ investment before $40bn collapse](d459f435-edff-412c-85a5-0961d50aba69.md) · *markets* (technology)
+- [Didi investors vote to delist in US in bid to revive China business](0ea2b194-3575-4b7b-9a61-521abdbb1602.md) · *technology*
+- [Pfizer to seek US emergency approval of Covid vaccine for under 5s](48c88652-502c-4b33-9866-589eeafcf302.md) · *ft*
 - [Escape from Davos](197a68aa-1803-4217-8e27-af3c188d0d15.md) · *ft*
+- [Joe Lovano’s Trio Tapestry review — an exhilarating set at Ronnie Scott’s](425eb1c8-9819-4016-ac6a-dfadf75a5581.md) · *ft*
+- [Chess: first time English champion is aged 64](ea5beb4a-34bf-45ba-a5b7-855398a25f04.md) · *ft*
 - [Time trickles away for a success at the WTO](567b6a21-1ced-4a3c-b58c-91c671d83b35.md) · *ft*
 - [The Norfolk Lourdes: England’s lost Holy Land](f9005da8-3c4a-4cfb-afde-0a73365a1486.md) · *ft*
 - [Russia’s largest shipping group sells part of fleet to repay debts](31b80bbb-59f3-4d7a-b901-329867797d41.md) · *ft*
+- [JPMorgan shares leap after bank raises interest income target](9aca4ded-e5b7-4009-836b-6b2cf1a8f340.md) · *markets* (equities)
+- [Siemens Energy warns on wind costs ahead of Gamesa acquisition](83ca7343-6852-4490-9adf-4ae40f5dad3e.md) · *ft*
+- [North Sea’s biggest oil and gas producer warns against UK windfall tax](1ae8c2fc-6e9b-40f8-ad13-84451828004c.md) · *markets*
+- [FT Executive Education rankings 2022: top schools for management courses](acb6cfbd-f464-4085-ba68-310ebe23dff8.md) · *ft*
 - [Volodymyr Zelensky calls for global plan to rebuild Ukraine after war](f625893a-4377-44f1-b100-47ee07b794ef.md) · *ft*
+- [Fintech/Klarna: their stars wane amid rising credit costs](595f91a3-8052-4f74-b73b-2c3cc710e6ce.md) · *markets* (lex, technology)
+- [Europe must put more pressure on Russian oil exports](9099df64-a7ec-4f73-b4f5-7221148d6420.md) · *markets*
+- [Rape allegations against French minister overshadow Macron’s new government](684efc15-03dc-4322-b6fe-4e8088a10108.md) · *ft*
 - [Gene editing enables tomatoes to make ‘sunshine vitamin’](e9c76f8a-d359-4316-a08b-4c5bb8555ac8.md) · *ft*
+- [Charli XCX, Crash tour — electro-tinged bangers with deliciously chaotic energy](2b2dc166-8cbc-46f1-bc47-a04489a02a8e.md) · *ft*
+- [Lessons for the Ukrainian refugee crisis from Syria](b29ab262-f48c-4ea7-9a6e-b5f20c128b79.md) · *ft*
+- [Five stars for Aftersun at Cannes — a subtle summer marvel](1bc0f407-ffbb-489c-bf6d-493077bbd6b0.md) · *ft*
+- [The Irish language is having a moment in the sun](5b2380e7-cc4b-4c91-8188-6634dd3e0655.md) · *ft*
+- [Siemens Energy/Gamesa: minority buyout promises a turn for the better](e206f19e-0390-47b7-9adb-fb97087b3465.md) · *lex*
+- [UK lawyers plan further protest over legal aid rates](b38ed146-b262-456e-945e-0ad4c268f269.md) · *ft*
+- [Deglobalisation tops the agenda for world leaders](7e528bba-e5b6-41f3-9626-69904618253a.md) · *ft*
+- [Broadcom/VMware: mature software stars are cash cows for the downturn](615ceeb9-d474-45be-84f8-b44aea7a5356.md) · *lex* (technology)
+- [‘Ashamed’ Russian diplomat resigns over war in Ukraine](8a1319fa-27ab-42e8-935e-31e843c6efc9.md) · *ft*
 - [JPMorgan/Dimon: capital returns will reconcile investors to higher capex](4d50d442-bb31-4aca-8773-e089bb51fadb.md) · *lex*
+- [Starbucks to exit Russia over invasion of Ukraine](096dddd0-5f4c-4129-aa23-c7a8bb22fd68.md) · *ft*
+- [Putin ally gives evidence against former Ukrainian president](460b9aa5-3b09-438f-8c05-cd5a3777d2dd.md) · *ft*
+- [Ethereum faces a fee fight](5818687f-107c-4e7b-b958-8ef84af531ec.md) · *markets* (technology)
 - [Australia is set to become less of an outlier on climate](272b764c-001c-4b0d-9d97-89f360a34532.md) · *ft-view*
+- [Energy shock shows need to rethink green transition, Aramco chief says](f8cc1070-abbe-4489-9c4d-1569eb836195.md) · *markets*
 - [Bailey rejects criticism of Bank of England’s handling of inflation](78a593f2-4049-45d4-a41c-ac37b286471b.md) · *ft*
 - [Clifford Chance raises pay for newly qualified lawyers to £125,000 a year](de8c79d4-0d9a-4901-bf43-7251838007a5.md) · *ft*
+- [Banks and funds stash record $2tn overnight at Fed facility](903e4b43-d6c3-4d00-9323-023b071dcdcb.md) · *markets*
+- [Former São Paulo governor withdraws from Brazil election race](1acded00-7555-4278-a142-53fee19ade20.md) · *ft*
+- [Chelsea Football Club sale set for UK approval after Abramovich meets ‘red lines’](b72d9946-de2a-450d-906c-9d9ad7d786d3.md) · *ft*
+- [FirstFT: SEC to crackdown on ‘greenwashing’ by funds](f6be4194-1f91-46b6-a192-515f4096970e.md) · *ft*
+- [Airbnb gives up on China as zero-Covid policy crushes tourism](f491744b-10a9-4f0a-b4b5-d9d8851aff24.md) · *technology*
+- [Erdoğan says he no longer recognises existence of Greece’s leader](b81b5904-2c3c-4b41-a63f-e9e8a5505df2.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](0713cf11-0e95-4b1e-82e4-22b40e257eb1.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](15f1699b-2d9b-4d81-9dce-699c01c6fe2a.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](2aa0fe0f-2539-42fe-9b8a-6c36c6d54d66.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](2bb3709a-1cfc-44af-941c-99860b083d27.md) · *ft*
 - [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](2dc752f7-70b2-4266-b1ad-0fa91528e909.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](3c327b03-bbcf-4508-a216-a53a3bc51df0.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](4117e475-3ec7-4120-bd9c-494701cd92c8.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](4194fadf-be06-4a3a-95f4-ae0b2f9f8d2c.md) · *ft*
 - [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](48a98de9-f548-4810-86b6-62e47ebc5fb7.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](56b09ade-ccba-422e-9ad6-d5e48918fe9e.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](58036ab0-f0b4-49a2-a1c1-a98e43063d4a.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](5bdaa2f3-ba34-4b4b-b860-681a3a419358.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](611fa935-3e81-480b-9b3e-c8bbad8f5ba9.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](613244e1-2b86-4c16-beeb-5cb85d4a2b00.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](63a119b7-0e5f-4ce6-956a-c1ff10020854.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](64eee3db-8040-4982-a379-e8ea7f606167.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](66d69fce-b1ec-4b51-8a63-ac7171cff8e5.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](682d2b51-8db7-42c3-ba78-e24999e9371a.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](69c15bd1-ed80-41f4-8502-c180a18e1d70.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](6c73315a-83c3-478c-8522-0a84684bb17e.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](6d3dc1ee-f899-4032-aad9-54f33aab02ff.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](7cfccf86-1c37-4d2b-9804-03fc26bc2bec.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](8329f070-ecd9-4434-9317-455e6d1902e3.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](84499bef-cf13-4aac-a3cd-29273476638b.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](92c6295a-fb07-45fe-9b6b-177657e064c1.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](ac391cb6-7369-4fef-9b81-360ba74cfd85.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](ac4a5316-921c-4161-8ec3-a7003da9c110.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](aef15c3d-447d-487f-8fc3-228821314331.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](b5439d1e-67e4-47d4-98ff-9820fa5f8d07.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](b6878d8c-ee86-4915-931c-1b5bcc5d0c7e.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](b9f79734-1b9c-4573-9ccd-e02d2052cd08.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](c02b3732-ed3d-4644-b77b-01ea624ebfa7.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](c0c4df1f-bd75-4731-80c9-d56d2de1e75b.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](c1d6ea60-a7d4-4123-9b09-576de97916ba.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](c2af3221-0b7e-46aa-84a8-959a68ca2d13.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](c3cd8516-a290-4b58-8316-7baeea7bb823.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](c4f64d07-f5bb-41e5-ad2c-c969f3921755.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](c746eab7-d147-46c3-88d6-f0d0c7d96832.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](d83cf199-df50-4736-b835-53f2d3c2c388.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](e31430ca-13fc-4bea-99b4-6b057126088d.md) · *ft*
 - [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](ed185cbf-6394-4444-9f8b-121c1bca808a.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](f5db1718-7d83-4149-a1b8-418024919934.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](f6defb76-29d5-43f5-99f4-43cc1d4eaf00.md) · *ft*
+- [FT Crossword: Number 17,102](c086d63d-d46b-4ff7-8d4c-f4b0702d151d.md) · *ft*
+- [Global dividend outlook stabilises in spite of Ukraine war](58b44941-5518-4f1d-a862-e1f5df00b7cf.md) · *markets* (equities)
+- [UK withdrawal from Afghanistan was a ‘disaster’ and ‘betrayal’](a0b34ccc-845c-4f94-8093-caf40a710000.md) · *ft*
+- [Snap spooks investors with macroeconomic warning](b9164afa-0968-4527-a7f1-5cd616699fa6.md) · *technology*

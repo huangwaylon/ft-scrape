@@ -1,6 +1,6 @@
 # 2022-05-02
 
-109 articles · [May 2022](../README.md)
+118 articles · [May 2022](../README.md)
 
 - [Letter: West must exploit its own rare earths deposits](3e9bb611-e128-4c59-8c7d-c32e2b690102.md) · *ft*
 - [Letter: A few pieces are missing in the auto enrolment story](8ee5b206-928f-4961-b083-fe48eea6638a.md) · *ft*
@@ -9,6 +9,7 @@
 - [Letter: Remember US soldiers died in Solomon Islands](010e908b-ae74-438f-a6b1-4f539de2e5b9.md) · *ft*
 - [UK risks ‘sleepwalking into skills stagnation’, says report](f7d3f885-3a6d-4c7d-9db7-046f0054f812.md) · *ft*
 - [The Avoidable War — averting a conflict between the US and China](07f0a694-76b1-4012-92a7-8660f46f574b.md) · *ft*
+- [Ukraine fallout will extend long rally in commercial insurance prices](c3fbbe55-618b-48e4-8dc2-97181ce8b74b.md) · *ft*
 - [World’s biggest coach maker predicts slow recovery in demand](5c918389-c92d-44ce-8cec-dab5da6f8e01.md) · *ft*
 - [India’s Tata Steel shuns Russian coal](25fde8d4-bbf0-4d08-8c7b-94b5f854d865.md) · *markets*
 - [Landsec shifts focus out of London in face of stiff competition on deals](dc352a33-a26a-49f9-afba-f9530c59569d.md) · *markets*
@@ -46,6 +47,8 @@
 - [US 10-year Treasury yield reaches 3% for first time since 2018](b164866c-90b4-47fc-bf17-8f5b300564e3.md) · *markets* (equities)
 - [Finnish group abandons plans for Russia-backed nuclear power plant](5e7730b5-be55-48a5-8f55-f67d6fb80d77.md) · *ft*
 - [Emotion alone is not enough in welcoming refugees](066b8abd-4cda-4ce2-8818-b6f9b60058ad.md) · *ft*
+- [Elon Musk’s Twitter deal rewards risk-taking at Morgan Stanley](e59af9a0-11f8-4d14-804a-cdf4ca6b154d.md) · *technology*
+- [Yen weakness is an opportunity, not a threat, for Japan](9acaf2e1-bfa3-4e44-9499-8a2bf0ce2cd5.md) · *markets* (ft-view)
 - [Adler shares plunge 45% after KPMG refuses to sign off results](ebd38553-50b6-4ab5-9e9d-8cd3d9a357ab.md) · *ft*
 - [Xiaomi/India: political tensions put leading market share at risk](67026417-a9b0-4dbc-a9fc-d7796ba13051.md) · *lex* (technology)
 - [Global trade without common values](c709bcec-36d7-4b93-8cff-05aa8bf8825e.md) · *martin-wolf* (gillian-tett)
@@ -60,8 +63,11 @@
 - [Spanish PM Pedro Sánchez’s phone hacked using Pegasus spyware](e24bc019-7619-4f87-8518-cfea0f37210a.md) · *technology*
 - [Bank of England poised to raise interest rates further to curb inflation](3e36d50f-49a3-42c5-8dd9-9de7891550aa.md) · *ft*
 - [Carbon capture and storage: long-promised fix depends on higher traded prices and lower costs](7c2f57f3-a4d8-4200-a569-ecf0c2ad8cc8.md) · *lex*
+- [Vestas warns war in Ukraine will add to wind industry slowdown](91493287-e15e-4c2f-8994-a08583344623.md) · *ft*
 - [Geography class: EU takes bulk of €63bn in Russian fossil fuel exports during Ukraine war](8a5e2633-06bc-4fdd-8aa0-b4179c623080.md) · *ft*
 - [FT Schools competition: Young Economist of the Year](a2d41f09-bf74-4602-8b34-cd0e0f54a48f.md) · *ft*
+- [Hungary loses the trust of its European neighbours](de8cb4ab-03a9-4754-ac7b-b331a2420c3b.md) · *ft*
+- [Let’s hear it for the boys: why the real problem in schools is for males](ced44221-391e-4218-b1d7-5bb02fa11427.md) · *ft*
 - [The Cause: the women spreading hope through house plants](ea44571d-36c2-4bfa-84d4-9b3d642d0a40.md) · *ft*
 - [The EU has fired the starting gun in the fightback against Big Tech](31f49915-0f85-48b0-bf81-131960318967.md) · *technology*
 - [Germany warns EU to expect economic cost from Russian oil embargo](e1218d5d-b278-463d-8c1b-bd2da919d587.md) · *markets*
@@ -74,6 +80,7 @@
 - [Russian tycoon Tinkov claims he was forced to sell bank stake after denouncing ‘crazy war’](41b887c4-ed52-4cf0-8a6f-394d578ea6a2.md) · *ft*
 - [Nikola: fallen Spac darling now dependent on rescue capital](bd350d4d-e4e4-49ae-ac32-d1ecd3488456.md) · *markets* (lex)
 - [Migrants resume Channel crossings despite UK-Rwanda asylum deal](55058ac5-1b7c-44d9-8fb0-fab0407a8342.md) · *ft*
+- [UK sanctions regime for fighting corruption accused of failures](d598b3b2-ad4b-43de-80b9-38ecfde31bbf.md) · *markets*
 - [Amazon union dealt a setback as it loses vote at second NY warehouse](e04e2dda-bb1e-4469-b6b3-fe959e44d422.md) · *ft*
 - [Boris Johnson joins last-ditch bid to win Arm listing for London](c6bdcc94-b30f-4a27-bf27-7b0c8c328f47.md) · *markets* (technology)
 - [FirstFT: Leak suggests Roe vs Wade to be swept aside](05162ab9-1ebb-4a67-9be4-c9262a96fe7b.md) · *ft*
@@ -95,6 +102,7 @@
 - [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](895421f3-b1a2-4acf-a511-47617328a3e7.md) · *ft*
 - [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](9248b7eb-d6ba-477d-a566-032a64fbc8cb.md) · *ft*
 - [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](964aa0cb-a02e-41de-a1c5-fa99132bac05.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](9ec8dd19-77ad-4541-8ca3-f50b2d9fefd1.md) · *ft*
 - [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](a1cdab87-43cf-4552-9199-2afe53e7a65a.md) · *ft*
 - [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](a89b3269-7a88-482f-933a-6caba4b06c1e.md) · *ft*
 - [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](b0319336-aa47-4637-877c-d190a53099f1.md) · *ft*
@@ -109,5 +117,6 @@
 - [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](fb2a9f7d-263d-4723-9b2d-5cd9e524ea6a.md) · *ft*
 - [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](fb424f18-8d58-4a5b-a557-b073ff42f54d.md) · *ft*
 - [FT Crossword: Number 17,084](97ffd40b-f52f-4eff-b21a-39beef69e3b5.md) · *ft*
+- [UK to provide £300mn of further military aid to Ukraine](db539487-34d7-4e8e-b38c-5001b4532023.md) · *ft*
 - [Business class: Lego to expand online ambitions by tripling total of software engineers](54597477-a84c-4577-b907-f7da6390d3fc.md) · *ft*
 - [Politics class: The UK’s next general election hangs on NHS waiting lists](968853f2-fab8-4d1e-b4a6-82dd7771f022.md) · *ft*

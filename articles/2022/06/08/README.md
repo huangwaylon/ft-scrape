@@ -1,0 +1,72 @@
+# 2022-06-08
+
+68 articles · [June 2022](../README.md)
+
+- [Letter: Rallying to the defence of under-fire economists](0f5e7bb0-cb71-4994-a752-ab48106d565a.md) · *gillian-tett*
+- [Letter: Climate impact rating can help tackle greenwashing](2adecce9-2564-4d7e-9787-237433c28feb.md) · *ft*
+- [Business needs a better childcare system](675ca153-f15f-4418-9e4c-0ab01efb4555.md) · *ft*
+- [Boris Johnson warned of new clash with MPs over Northern Ireland protocol](5aae5ac9-9af9-4a81-8cf6-5abcfef75d1d.md) · *ft*
+- [Insurance start-ups face credibility crisis in brutal tech rout](50aca302-1d1d-42d0-a52c-8303fc53a9fb.md) · *technology*
+- [Letter: Putin’s behaviour owes much to Israeli precedents](4d685ff4-ea26-43fd-ae2d-5c3f1aa7a7bd.md) · *ft*
+- [Letter: ECB has no mandate to be fiscal redistribution agent](3cff1d79-2c9a-432b-a734-2e26f5a25b8f.md) · *ft*
+- [Europe at risk of winter energy rationing, energy watchdog warns](078e2d50-f161-4257-8364-c80b5bfecc7f.md) · *markets*
+- [Bridgewater bets against US and European corporate bonds on slowdown fears](a206e3d7-fc89-4e95-9d20-32cc99d97938.md) · *markets*
+- [Billionaires plough more money into private equity](6b5dfc11-3c67-4da5-8d56-f6be9788ad27.md) · *markets*
+- [Franklin revamps multifactor ETFs to focus on dividends](26d06ec3-ed1f-4c9f-aa1a-29c6cb218fa2.md) · *markets*
+- [My fight with my family over a PS5](b0cbba6b-798a-461f-96a7-822a56f59ebc.md) · *technology*
+- [Macron is playing a risky game on Ukraine](33040cd9-e0d5-4423-9bf5-7c971309b4b4.md) · *ft*
+- [Critics take aim at ‘wild west’ carbon offset market](9b02fcf7-9e04-4b71-ad14-251552d5a78e.md) · *markets*
+- [Ukraine’s president: ‘Stalemate is not an option’](f507b5dc-ea3e-49ba-9fbd-b92d00bc5ded.md) · *ft*
+- [Blowing the whistle on ESG](c313d28b-97e0-4398-8b1e-b71e2bb8d6fa.md) · *markets*
+- [Ukraine’s president: ‘Stalemate is not an option’](9eca8b33-b93e-481a-adac-77f5e9f687f1.md) · *ft*
+- [Russia’s war forces EU to burn through its rainy day fund](43cf2f26-7830-4dfb-bf1b-39c55a2b0252.md) · *technology*
+- [Singapore’s Grab to start selling map data to businesses](8aad11fa-a05c-4743-ba3d-0d201033efd7.md) · *technology*
+- [Further reading](b2b093ec-1f5a-4a55-a42d-c79b6f79cc69.md) · *alphaville*
+- [Blowing the whistle on ESG](c1fd5ed0-e3f1-4c54-91f7-f0ad5a10af9a.md) · *ft*
+- [Melrose to launch £500mn share buyback after US disposal](e1fc2518-5998-4b45-90c8-df1408370b8a.md) · *ft*
+- [Meta’s ultimate indignity](964a9278-bbd5-4466-8f01-0e6094934eb2.md) · *alphaville* (markets, equities, technology)
+- [Bolsonaro tries to burnish diplomatic credentials with Biden meeting](ad157f4f-2361-41fe-9be1-e1325f7f6517.md) · *ft*
+- [Bleeding stops in US muni bonds as investors seek slowdown protection](ddf32f5f-1ca3-45a0-819b-608c619194f6.md) · *markets*
+- [OECD calls for burden-sharing to counter gloomy economic outlook](c4a66bbf-05e7-48c9-8536-6495bb4a8232.md) · *ft*
+- [Rail bosses warn planned strike threatens supply chains](d743e36e-1b6d-48fe-a3d8-ec222296ec47.md) · *ft*
+- [Fun turns to darkness in Kyle Abraham’s An Untitled Love — review](434f9212-eaa2-4dea-ab99-c95d6265494d.md) · *ft*
+- [Uniqlo: weak yen and higher fleece prices increase inventory risk](6b3761fb-8dbc-4ede-9185-a7d77ef6a8a5.md) · *lex*
+- [Saudi wealth fund takes $1bn stake in gaming group Embracer](2d25c368-f64f-4c4c-b5ae-a6c4da95d676.md) · *technology*
+- [Older women wrongly denied more than £4,000 in state pension](7986972c-fad3-4283-987c-10d9b9a7fd12.md) · *ft*
+- [America is two nations barely on speaking terms](aa1fe12c-d5a2-4a1a-b6df-70b38894c4fd.md) · *ft*
+- [End of ECB stimulus to leave demand ‘void’ in corporate bond market](c7f1c176-3e19-45fe-958c-a02ef5bcea1a.md) · *markets*
+- [TikTok executive to ‘step back’ following FT probe into aggressive work culture](174ed2e2-f88e-4759-9a7f-133629aab94a.md) · *technology*
+- [BioNTech/pancreatic cancer: mRNA jabs may tame a savage disease](5caa2228-e4f5-49b3-8136-a89ed5655b5b.md) · *lex*
+- [Introducing: Hot Money](0bf44bd8-40a7-425b-8ec0-474686bac184.md) · *ft*
+- [Post Malone’s Twelve Carat Toothache album review — misogyny sabotages sympathy](1b15bbc4-6d82-4909-8832-95978fa9fc09.md) · *ft*
+- [77 trains, 77 days and the journey of a lifetime](996525cc-baf7-440e-b17d-47f563548574.md) · *gillian-tett*
+- [Film-maker Cooper Raiff on going from Uber Eats to delivering a Sundance hit](46c031c7-c63f-46bc-b5e0-ee5d5e685da1.md) · *ft*
+- [Is the global housing market heading for a downturn?](0a10c833-ccc7-45ec-b2a6-3449b50ffaed.md) · *ft*
+- [The US’s lack of ambition risks losing Latin America](5e579b12-e0c1-41c0-8600-ae394ef48c8f.md) · *ft-view*
+- [UK generators warn windfall tax threatens green investment](63c29b10-2aba-45d6-9c53-73f6ae15ebfc.md) · *markets*
+- [Euan Blair start-up valued at more than $1.7bn](9276fe5f-e3a3-48e4-9635-b3ca63d99e80.md) · *ft*
+- [A new pop song represents Iran’s efforts to keep the young on side](8cbe0df0-bd55-49c9-b574-e84236a743b5.md) · *ft*
+- [New reports highlight gloomy outlook for global economy](1502fcdb-69c0-4b30-aad4-9561236b4ae8.md) · *ft*
+- [Belgian king regrets ‘wounds of past’ in first Congo visit](1ceb7a10-ad65-45c0-94da-257d5d5cddc5.md) · *ft*
+- [UK decides against imposing direct rule on British Virgin Islands](860a5ff2-c70e-49e3-b5d4-4464c951fc58.md) · *ft*
+- [SEC/stock trading: meme stocks are the mother of invention for Gary Gensler](7eb9d22c-9638-4b23-a271-e5ad1a97395c.md) · *markets* (equities, lex)
+- [Quest for pill to stall Parkinson’s disease takes step forward](b74a3362-15ba-402f-8e45-e155f71aa048.md) · *ft*
+- [SEC chief launches review of ‘uneven’ US equities market](748d7f04-8ce3-4934-8e88-0b9f6fb93206.md) · *markets* (equities)
+- [Twitter to share data with Elon Musk as it presses ahead with vote on $44bn deal](e0e3991b-ff7a-4371-b410-0b8ad1b108ea.md) · *technology*
+- [EU green agenda suffers blow after MEPs reject part of climate bill](75e6703a-6949-41b0-ba0c-5f36bcbffe31.md) · *ft*
+- [Cabinet divisions break out over UK plan to override Brexit treaty](1acd84fe-bac8-4e16-b4b7-750016d37ee8.md) · *ft*
+- [Boris Johnson makes boosting economic growth his top priority](ddb9cebc-6aae-42c5-b103-8bd57c149f41.md) · *ft*
+- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](41d7065e-beec-4d0e-9b43-78964c8ccb9a.md) · *ft*
+- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](4bf6cc34-c32d-4476-b052-769f2b9defb4.md) · *ft*
+- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](6c9441fa-d3e4-41c3-95ae-0f85045768be.md) · *ft*
+- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](9f6aa302-e477-4fc5-af9c-f06f99dd385a.md) · *ft*
+- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](a97e9565-a501-4b32-9187-6b30ebb0a699.md) · *ft*
+- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](ae45ac97-3ec3-4f59-98c2-2fceabaa1992.md) · *ft*
+- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](d16aafd1-9c3f-4c23-b967-467ca18f97ce.md) · *ft*
+- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](d6cca9a3-62e8-4913-bcbf-0f5616d2700e.md) · *ft*
+- [Letter: What manufacturing input prices say about the future](bc9e9282-c45f-412f-9b0b-5face3ad3765.md) · *ft*
+- [Letter: Global upheavals demand greater human solidarity](dc2ecb50-e263-4eca-85d8-277776997d59.md) · *ft*
+- [Letter: Power of the pen lives on in developing nations](f7665915-9af1-4570-bd13-a74f9a637bed.md) · *ft*
+- [Letter: Trian’s record at GE ought to be of concern to Unilever](bec63abf-0e8e-4a60-a3eb-420357505d59.md) · *ft*
+- [John Lewis to build homes for rent in shift away from retail](713ee87b-f5ab-43c7-8ab8-b238e27c7725.md) · *ft*
+- [Apple sidelines Goldman Sachs and goes in-house for lending service](fc4eeb5c-479a-4daf-9f8b-808ee937530f.md) · *markets* (technology)

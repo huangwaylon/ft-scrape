@@ -1,6 +1,6 @@
 # 2022-04-29
 
-128 articles · [April 2022](../README.md)
+133 articles · [April 2022](../README.md)
 
 - [Letter: Why corporate initiatives in Japan can look suspect](364c7bbf-48bb-41a0-95d7-7e9654e256fc.md) · *ft*
 - [Letter: The west still attracts those from the ‘indifferent south’](9ab6a7e6-71ea-4fe7-b8d8-488be3e8f44b.md) · *ft*
@@ -31,6 +31,7 @@
 - [What does Elon Musk’s Twitter deal mean for Tesla?](2f75923e-2df9-46f0-9b34-9137085a5918.md) · *ft*
 - [Yen sinks as dollar rises to 20-year high](14d8c040-bd63-4e97-99ce-516ec4c9f606.md) · *ft*
 - [Yen sinks as dollar rises to 20-year high](feef4870-f1bf-4a70-971a-326c8a1fe074.md) · *ft*
+- [Financing Elon Musk: What could go wrong?](d130a32f-8da2-4da7-80ac-a19876da8598.md) · *ft*
 - [An ill omen from Amazon?](5263a2ec-bfce-48c7-99fd-4f6e0d5ef4ab.md) · *unhedged* (markets)
 - [Potential candidates emerge for leadership of eurozone bailout fund](bd4d9a52-1e3a-4a81-bc19-1026a7d11ac2.md) · *ft*
 - [Renminbi on course for steepest monthly fall as China’s economy slows](7a2c9e7f-9a36-482e-876f-5e755ce23eb6.md) · *markets*
@@ -52,6 +53,8 @@
 - [Al-Namrood release a sonic assault in Worship the Degenerate](6417b971-b980-494c-bd0f-8788465b4fa4.md) · *ft*
 - [Shadowlands — a 5,000-year journey through Britain’s lost settlements](627138d5-c813-4c03-b183-7f20618a6eb7.md) · *ft*
 - [Kelly Lee Owens’s LP.8 combines floaty mysticism with heavy industrial beats](3cb9dc9c-f2df-461e-a239-c080d33feabc.md) · *ft*
+- [In a fancy vase or a jam jar, let the flowers do the talking](c7404289-c2dd-4978-b5dd-8482b51c87f3.md) · *ft*
+- [The literary garden: preparing the ground for Sissinghurst’s future](cb936fd3-a8cf-44d5-9914-b1c3b335fab5.md) · *ft*
 - [The Geometer Lobachevsky — mapping out the mind’s eye](c26505ef-a09c-45f1-9289-2359746e344b.md) · *ft*
 - [Further reading (Jamie Powell edition)](33affd17-d713-4ac7-87ab-e5eaf18263b9.md) · *alphaville*
 - [The Chosen — an evocation of Thomas Hardy’s widowed grief](b3e1cc28-55c0-4d48-8d92-750029ecb541.md) · *ft*
@@ -71,6 +74,7 @@
 - [Barclays suspends new sales and trading in its own debt after US error](6d6ba3de-3410-4e06-b2e9-6c7f460406a5.md) · *ft*
 - [Generali shareholders back management after fight with rebel investors](d2a12c23-b15b-444b-b3a7-7c6fcfa4f3ca.md) · *ft*
 - [Weijian Shan: the private equity chief who dared to criticise Beijing](3cd2de31-7101-4544-9667-60ed5435da90.md) · *ft*
+- [Europe no longer trusts Moscow’s energy brand](ca41d977-210c-467a-8744-addba04ffb32.md) · *markets*
 - [There is far too much groupthink in ESG investing](f6fcf08c-294f-4953-8bc5-7b98426a2b8c.md) · *markets*
 - [NatWest: the bank’s strength in numbers should hold](f2fcabd6-f456-4c1d-a095-3fbb54de261e.md) · *lex*
 - [Magical thinking on fossil fuels endangers safety](2a60efb2-04e7-4b88-b477-c797bc8776e4.md) · *markets*
@@ -112,6 +116,7 @@
 - [Letter: Spurning the FT Lunch’s usual bevvy gets my vote](ef288481-510b-419f-954d-4fc03933979a.md) · *ft*
 - [Letter: The preppy look once denoted an Ivy League CV](d44f9310-9646-4efb-89c4-4d1a3ff56540.md) · *ft*
 - [Letter: How Brexit gave licence to cheap designer knock-offs](32d02a46-d611-42ac-99d1-dea7e7fe093a.md) · *ft*
+- [Letter: Didn’t Eden lie repeatedly in parliament over Suez?](d0e72934-eb37-44b2-a712-5a2340e01f5d.md) · *ft*
 - [Letter: Merkel’s failings as a crisis manager are clear to see](49dfb0bc-d1d6-455d-9e7d-dc412c9cacfc.md) · *ft*
 - [Letter: You can’t blame Modi for policies others introduced](02e358ce-a9cd-4147-bda6-ccdeb02bbacb.md) · *ft*
 - [Letter: Some necessary levity in an otherwise hairy campaign](26abe713-0e24-47cd-9576-492a37722003.md) · *ft*

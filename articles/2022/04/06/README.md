@@ -1,6 +1,6 @@
 # 2022-04-06
 
-152 articles · [April 2022](../README.md)
+154 articles · [April 2022](../README.md)
 
 - [Letter: UK judges should not prop up Hong Kong legal system](6a4471cb-12e2-41dd-a07f-4c35323dcf62.md) · *ft*
 - [Letter: Farmers are hit by duties on Moroccan phosphate](2cfdd42f-2a8f-4656-a973-17d612a621b7.md) · *ft*
@@ -125,7 +125,9 @@
 - [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](4906c353-abfd-478d-a1f4-6ce4b9c697a1.md) · *ft*
 - [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](49d52952-0610-4c9c-af90-b0b8a6761506.md) · *ft*
 - [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](4aa95a89-1049-42d2-8b58-128a913a9a0f.md) · *ft*
+- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](4e42d995-e912-4db7-82ab-05105fa1a609.md) · *ft*
 - [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](4ece8e53-74c5-4f05-b97d-48a9b48b60d8.md) · *ft*
+- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](56bfa2da-7295-4077-8d51-e91935280f33.md) · *ft*
 - [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](57ab0fbf-1972-4037-a536-e349236c9ccd.md) · *ft*
 - [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](5d91d875-e89a-4868-9ca9-1f8f79bbb0fe.md) · *ft*
 - [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](5f707502-1aea-46e1-94a5-d277e20e1939.md) · *ft*

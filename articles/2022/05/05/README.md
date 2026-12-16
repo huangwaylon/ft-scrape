@@ -1,23 +1,30 @@
 # 2022-05-05
 
-119 articles · [May 2022](../README.md)
+155 articles · [May 2022](../README.md)
 
 - [EU proposes ban on Russian oil](fafe4350-9676-4ea9-a7f8-2c67d2580224.md) · *ft*
 - [Singapore deal allows SocGen bankers to flee Hong Kong](e94fc9cf-f7ce-4222-b633-a5c189f27d10.md) · *ft*
+- [‘Stay vigilant’: no let-up in North Korea’s two-year Covid lockout](1116cb46-490a-47dc-9d81-70fc374e625c.md) · *ft*
 - [Further reading](075891ed-d8b0-4445-a434-d9667b4d220c.md) · *alphaville*
+- [UK-German trade falls sharply since Brexit vote, data show](913c7e84-fd2d-4cb5-be0c-8cd865f37462.md) · *ft*
 - [Boris Johnson braced for Lib Dem assault on Tory ‘blue wall’](00c27f14-db12-46e2-a75a-07c05b7504a8.md) · *ft*
 - [Boris Johnson bins plan to let workers keep tips](bbf6ca4b-0405-4ca7-bb31-990b55ee75cd.md) · *ft*
 - [Carmakers embrace greener vision in wake of Dieselgate](01ebf162-6556-4808-b23f-260b4498043e.md) · *ft*
 - [New SBTi boss takes over as criticisms mount](efb4043d-5c0d-47ce-b342-cba34bb273d7.md) · *ft*
 - [Industrial strength amplifies Germany’s carbon challenge](c807ad33-4061-4db7-8e8e-8eca2c0db702.md) · *ft*
+- [ISSB sets out to tighten up climate reporting](92882c63-f1aa-422e-b829-deacaa249873.md) · *markets*
 - [The carbon offset market is falling short. Here’s how to fix it](32b1a051-7de6-4594-b31b-753e78aefde1.md) · *ft*
 - [Tech manufacturers wrestle with supply chain emissions](61b17e12-165b-43fb-959b-74da1fd45ac9.md) · *technology*
 - [Race to cut carbon emissions fuels climate tech boom](a814bf48-e281-4e0c-bebc-6f80bd6a7b45.md) · *technology*
 - [Nasdaq closes down 5% in sharpest fall since 2020](d8ba254c-74e3-4e33-903d-98813264ed4c.md) · *markets* (equities)
 - [Fashion designer Hiroki Nakamura on why he values all things vintage](9a00d6e6-7164-47bc-bc32-4342d851b650.md) · *ft*
+- [Letter: Sanctions Brexit imposes should be a wake-up call](c1590f0b-f3c3-4395-8163-c5a9a92fd4f9.md) · *ft*
 - [Letter: Bank capital rules are not easily reformed](023944e9-fdf3-414a-9a9d-03d5b04b6841.md) · *ft*
 - [Letter: Every model of capitalism will need investment stewardship](19526971-6f4c-43b0-990d-697247d648d6.md) · *ft*
 - [Ukraine and the global south](00bd22f4-bdc0-4510-8d85-978ff8bdb3bb.md) · *ft*
+- [Why the global south won’t take sides on Ukraine](9a2e1947-6870-4d88-81dc-a38e126393ad.md) · *ft*
+- [DIY retirement savers blocked from transferring final salary pensions](27439b34-c27b-4bc8-bc87-aca2d48e2521.md) · *markets*
+- [Airbus and Qatar battle signals balance of power shift](6fd2af00-1f87-4f03-a9ae-b9b3bfb48691.md) · *ft*
 - [Your investments and why it’s right to diversify](c8536e2c-4ff6-44e5-9c46-c9d573b4537b.md) · *markets* (equities)
 - [Chef Daniel Humm’s perfect Saturday in New York](b0322e24-c898-4753-8d35-a92f267e72e8.md) · *ft*
 - [Military briefing: ‘anaemic’ Russian advance heralds long war of attrition](1424b985-7349-4c5c-bb94-af91d728bffa.md) · *ft*
@@ -25,24 +32,35 @@
 - [Archegos considered becoming Deutsche Bank’s biggest shareholder via HNA stake](eac20a0b-174e-489b-a81f-0c10b99453ec.md) · *ft*
 - [Markets sing after Federal Reserve raises rates](d05435c7-d29c-4c88-b619-a89801d8dc2c.md) · *ft*
 - [Finland and Sweden face security dilemma ahead of Nato decisions](dee57930-13f8-4603-ad53-2070b0ee78fb.md) · *ft*
+- [A call to arms for diverse democracies and their ‘decent middle’](83ba0474-70ea-4759-81f1-e14f6ea269fa.md) · *martin-wolf*
 - [Vanguard cuts fees on $81.4bn bond ETF](2f14aaad-23a1-4704-b84d-72552f631386.md) · *markets*
 - [Jodie Comer is a tour de force in Prima Facie at the Harold Pinter Theatre](ebb2f872-f371-473c-8f25-3521cd53322d.md) · *ft*
 - [The Fed has no plan](c0507b04-3944-4095-b170-e992177cc126.md) · *unhedged*
 - [Russian economy could weather impact of EU oil ban](82dfa0f1-2a16-4358-ae67-29c69f6938c3.md) · *markets*
+- [Is the Big Tech crash already over?](7d87d045-60a9-46ec-af0d-10740f253fe0.md) · *alphaville* (markets, equities, technology)
 - [Instagram must stop the scammers targeting Gen Z](b2702828-a094-4edd-a440-154c4dbbd6c4.md) · *markets* (technology)
+- [Can I invest to avoid an inheritance tax bill?](928005bc-f27d-4f6a-88ca-389e3fbbeeef.md) · *ft*
 - [US natural gas prices surge as Europe turns away from Russian energy](eb251839-d556-472c-8bbf-243dc9aaf09a.md) · *markets*
+- [Corporate America reacts with near silence to draft abortion ruling](b1f32dd2-e01b-4b7f-880d-946d8b0db1ca.md) · *ft*
+- [Defeating Erdoğan: Turkey’s opposition searches for a champion](710bff84-db73-4785-8386-0bf34e3b8da8.md) · *ft*
 - [Investors detect dovish undertones to Powell’s campaign against inflation](fa432de7-11f7-4f57-b6d7-ad90636143db.md) · *ft*
 - [How Rivian’s CEO became the anti-Elon](1cab9637-5135-4da8-b0af-a0b56bab84a5.md) · *ft*
 - [Tiger Global gets mauled by the bear market](4d5a9ca9-8eb5-4c7a-a469-e0ad28e5c6c0.md) · *ft*
+- [Russian forces usurp Ukrainian internet infrastructure in Donbas](969ac0a8-c0bf-4114-9029-7f75e7895845.md) · *technology*
 - [Inflation and the investment outlook](6b755c7b-f169-4dc2-8438-1d57d5471979.md) · *ft*
 - [EU nations lock horns over Russia sanctions](dba6b469-c38c-46b1-ba34-2bca94e2173c.md) · *ft*
+- [European businesses warn China over zero-Covid policy](71b7fa2f-1158-4e4c-b6cd-b0ab309593a6.md) · *ft*
 - [Etsy: ecommerce platform takes on the fee fighters](03d2b68a-5690-4669-8454-a6f7433f9af2.md) · *lex* (technology)
 - [Shell makes record profits as Ukraine war shakes energy markets](b2713bd1-afa5-4638-ab2d-be0c4e8a7ab7.md) · *markets*
+- [ArcelorMittal expects steel consumption to contract as outlook turns gloomier](2223ce01-e5df-4c96-a1a2-4efd492418ba.md) · *markets*
 - [‘Buzz is back’ in London’s office-leasing market, says top developer](cad39905-e4d5-4634-a59b-8c84075e3aef.md) · *ft*
+- [UK local elections: Winners, losers and pretenders](aa592a4e-ae0d-4181-8abb-51e4d998fb1b.md) · *ft*
 - [Samuel Alito, the US conservative justice who drafted the leaked abortion ruling](5b0688de-135b-4796-b93b-5e3a44a6a4b2.md) · *ft*
 - [Jupiter has ‘lost its way’ and risks takeover, says former board director](06ea3618-2473-46eb-b97b-75ba5e08e0b8.md) · *markets*
+- [The effects of sanctions on the Russian economy](31fa004c-01d7-4fb6-adbf-867014c41dd8.md) · *ft*
 - [UK publisher Reach says advertising demand hit by Ukraine war](9b162e96-51e6-4409-9639-3d8cdda4edc4.md) · *ft*
 - [The mother and daughter florists who conquered Silicon Valley](cbd9dabf-bd96-4626-ab34-410aeb9e1a41.md) · *ft*
+- [While London restaurants struggle, the north is steaming ahead](a1f88e38-93c6-409c-9760-1598872d7d77.md) · *ft*
 - [Are soaring US property prices here to stay?](d74bbe8c-9e24-4b60-b996-befc80818d5e.md) · *ft*
 - [Crashing through barriers](cea17c6c-e601-4bd7-ba97-6b7f46b2826a.md) · *alphaville* (markets)
 - [Hot property: five homes for sale on England’s Jurassic Coast](73362607-0cbb-40bb-a667-deddd13e713d.md) · *ft*
@@ -57,6 +75,7 @@
 - [Swiss Re pushed to loss as reinsurers count cost of Ukraine war](eccab9f3-9045-4347-a0e2-c4092f7600a4.md) · *ft*
 - [UK businesses hit hard by rising energy and material prices, official data show](124851d3-cdd2-4693-91b2-d60aa5c541fc.md) · *ft*
 - [The yen: a cheap haven for uncertain times](5bed20e5-5ab0-47b3-be86-816d412cb21b.md) · *markets*
+- [‘Union drip’ shows how the American labour movement is changing](80f77552-5b73-4e08-bcdb-bc1ab60f6630.md) · *ft*
 - [Munich court opens door to reclaim dividends from Wirecard investors](14896df7-9ea8-415f-9b4e-46972c7eb425.md) · *ft*
 - [Coronavirus pandemic far deadlier than official count, WHO estimate suggests](fb593801-eec5-4496-a647-e00ccbc3e336.md) · *ft*
 - [Fashion’s lavish destination shows are back — but not as before](b56301da-d0f7-4754-af2e-14f7d67f3150.md) · *ft*
@@ -64,6 +83,7 @@
 - [Elliott-owned AC Milan receives bid interest from RedBird Capital](d8cecd68-7137-42b3-ae23-d27c27885dca.md) · *ft*
 - [Only free societies can combat disinformation](113222e3-cb04-4eeb-9c13-d7efd62c6bca.md) · *technology*
 - [Repeal of Roe risks exacerbating the US’s most shameful statistic](ebf64d7b-064c-4c8c-9825-27dfddb111e8.md) · *ft*
+- [Shell: record profit makes life no easier for oil producer](9b024ba2-325e-4e34-9bdc-cdd513b8bcc7.md) · *markets* (lex)
 - [Tate Modern scales back size of shows to cut costs and emissions](ca64fa89-d78b-496c-86a9-cc7190dab3b4.md) · *ft*
 - [Opec+ sticks with modest output rise despite doubts over Russian production](64660514-6587-4122-a1ea-464d60a5648f.md) · *markets*
 - [Shares of Tesla’s battery maker plunge after net profit slides](5536b0a3-c712-44d3-a006-b467a0499c43.md) · *markets*
@@ -74,22 +94,31 @@
 - [UniCredit: Orcel confirms capital returns](5c35f0c0-9f91-4d83-b379-92462dc7a1bc.md) · *lex*
 - [The Palme d’Or gets a makeover](c66af432-f13c-4787-a8d0-5afc3ac91e46.md) · *ft*
 - [Children of Gaza remembered in scalding documentary Eleven Days in May](ae029366-ac3e-4e63-89df-f5d0a8be143d.md) · *ft*
+- [The Perfect Golden Circle — men behaving mysteriously](a082e550-915a-4d42-b340-90da38850547.md) · *ft*
+- [Wake Up Punk — hesitant hymn to the spirit of angry nonconformity](2904c5d8-63a8-4f65-934f-634cf01f3d30.md) · *ft*
 - [The new networking for a hybrid era](2b43ab85-ab9d-4acf-bba9-f441a92b4f37.md) · *ft*
 - [The Contractor — brisk thriller set in the murky world of the private military](1cc6b4b5-cd8d-40d0-a139-cb38f7dc58dd.md) · *ft*
+- [Life and death matter most to local election voters but Brexit lurks in the background](8afed9bd-ba46-4cb2-a426-8f2773305469.md) · *ft*
 - [German and French factories hit by Ukraine war and China lockdowns](df786fc6-5338-4806-9b99-3b07c54bf895.md) · *ft*
 - [Reality bites for the stock-based pay lottery](0a45bf12-90f3-4473-8231-b91369226a67.md) · *technology*
 - [FirstFT quiz: the week in news](234ce950-0d47-4f54-9faa-453883a13375.md) · *ft*
+- [Expanding Nato will deepen east-west fissure](783e287d-1a8d-4c5a-ad82-6b4ba0c14c16.md) · *ft*
+- [The Fed owes the American people some plain-speaking](8e007f54-d723-4f1c-a06b-ad09e2052584.md) · *gillian-tett*
 - [Orbán says EU unity undermined by Russia oil embargo plan](c357d8ff-f19f-42ec-8870-7d292254cd55.md) · *ft*
 - [‘Resolute’ Ukraine response vital to deter China on Taiwan, Japan PM says](1850bba8-d2ea-48f6-9e33-763b008019b7.md) · *ft*
 - [Twitter buyout: fortunes made in risk asset bull market find their way to Musk buyout](dc8a331a-f94f-4775-a9fb-ea93ba70e050.md) · *lex* (technology)
 - [ICE/Black Knight: US exchange bets on mortgage market rebound](f72c298a-30b0-44d6-adea-f8e19d3f2a24.md) · *lex*
+- [Former Airbus unit paid £9.7mn in bribes to Saudi military, court told](ba722466-3340-42ea-bf9e-7b0b77e18213.md) · *ft*
+- [Vivendi’s Canal Plus working on bid for stake in US TV channel Starz](94461129-e259-4033-a380-93056a8c0998.md) · *technology*
 - [Tech’s pandemic winners and losers switch roles](65929152-1bf7-48af-bdc2-eed941ab4377.md) · *technology*
 - [Reversing Roe vs Wade would shatter women’s rights](d0cc3eb9-73d0-48ad-9cd2-efcaa09b88e5.md) · *ft-view*
+- [McColl’s convenience stores on brink of collapse](7241536d-7bf1-40d3-a253-201d05674508.md) · *ft*
 - [Bernie Ecclestone asked to guarantee $10mn loan, money laundering trial hears](ed2c6846-2dc1-48ff-8aa8-fddc8c2abd0e.md) · *ft*
 - [US aims to spur oil production by refilling emergency crude stockpile](1002adce-52ed-45a0-979e-0b57221e2ba4.md) · *markets*
 - [Roman Abramovich denies wanting repayment of £1.5bn Chelsea debt](e2cc172c-4154-47a0-99c0-25547915ba7f.md) · *ft*
 - [Israel says Putin has apologised over anti-Semitism row](69945152-4bda-4e2d-ab91-9a8126fc7003.md) · *ft*
 - [Boeing ditches Chicago headquarters for Washington area](8230637e-7bab-4b71-9e7b-3870fdc31885.md) · *ft*
+- [UK ministers retreat from giving new tech regulator statutory backing](76d56a42-e79e-4c17-80e7-04e1c8c09b05.md) · *markets* (technology)
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](0095b528-e968-4f7c-91c3-122832f39c8f.md) · *ft*
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](1282fd10-3d87-497c-9284-4c1e0fc90c08.md) · *ft*
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](1aaafbae-50a4-4a47-8672-616d5c14935f.md) · *ft*
@@ -111,13 +140,20 @@
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](82bb1db9-209b-47eb-8b33-a925f08c6ccd.md) · *ft*
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](8388f4b3-4ccb-49b2-abbb-c4447a5cb56f.md) · *ft*
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](8954628e-0d7b-4aed-bab6-9cf748d9ca2e.md) · *ft*
+- [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](8d6e8220-e802-457b-9c89-fe28e110edfd.md) · *ft*
+- [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](924a1791-237b-42e2-a747-b99fbcd86d20.md) · *ft*
+- [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](93cb3f3c-ee36-4858-83dd-6b99bf53ce74.md) · *ft*
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](9816cd94-7e4c-4c44-99ff-121333d91537.md) · *ft*
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](9e696b3f-6f69-47cb-8f79-62bb123c5894.md) · *ft*
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](a3979a01-549a-4c5c-8150-7ff66fcd8067.md) · *ft*
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](a6357172-7163-4b42-ac23-46f3c409556b.md) · *ft*
+- [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](a881d20a-ee7b-4118-b26f-c51a1ed6c447.md) · *ft*
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](accc0d01-91b5-41bc-a106-fd33786d003a.md) · *ft*
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](bf65c18d-5d47-421f-a995-a9d6b8f98c17.md) · *ft*
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](db3c0667-859e-44e3-9cd4-9183aafdad55.md) · *ft*
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](ef5b30c0-09c2-4ffe-bdba-820644ce8cd9.md) · *ft*
+- [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](f487cd68-2e15-461f-9f0b-471f4307d387.md) · *ft*
 - [Letter: Here’s a simple reform for Britain’s tax domicile rules](fb958a86-9564-4149-a423-8f2570d8566a.md) · *ft*
 - [FT Crossword: Number 17,087](f2c6f801-adf8-40b0-89a2-8c662244c522.md) · *ft*
+- [Letter: Hong Kong government must also back the split](237faa72-52bf-4b79-914c-8f98036247b2.md) · *ft*
+- [Letter: Extending sanctions to ship insurance poses risks](92201580-4386-403e-9d38-f9c00a2da3a3.md) · *gillian-tett*

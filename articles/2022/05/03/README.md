@@ -1,6 +1,6 @@
 # 2022-05-03
 
-143 articles · [May 2022](../README.md)
+155 articles · [May 2022](../README.md)
 
 - [Shipping heavyweight Japan tables carbon tax proposal for the industry](ae5893a1-4a7e-4152-8fb2-65679ebc73c4.md) · *ft*
 - [Qantas announces direct 20-hour flights from London to Sydney](d5bbfe7a-ac75-4a96-a597-1f57310076cc.md) · *ft*
@@ -100,28 +100,38 @@
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](154f8408-c7b2-4a32-b3d3-f560805fd440.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](15bb02ad-d37a-452f-96a5-fc55286123e9.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](184c0be8-27cf-4c5e-9fe9-8e7fd2e4c31f.md) · *ft*
+- [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](1f55aa47-d65b-429b-ad75-0c65001f3135.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](2387d3a2-7ba3-4b37-8768-591c134920ee.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](2a54a1bb-8907-450b-8a91-cea69bfc1a60.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](35036ff6-6508-4f57-b24e-0b8fff9d2251.md) · *ft*
+- [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](36833009-4d4a-4986-ade8-c243136eec9a.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](369bece4-d0fb-4d11-aeee-52c645146869.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](3c919a15-7cb7-40e8-82ac-7db6e66f18d4.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](46e13325-43a5-4601-bd46-1b21235d9a87.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](4c34c850-c653-4e4f-b2b6-70eaa0cf4ce1.md) · *ft*
+- [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](4cc3dd23-ec0b-403b-bf35-d2cc72fd6a47.md) · *ft*
+- [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](4ecbe339-a5b5-4b8f-bd11-50c1e9c89c3e.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](53d3c076-041f-48fa-b84d-eedc710ad849.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](5860cea3-42f7-4042-aa04-e66fd11177e6.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](5a6747ea-261c-4fb4-8905-7e5bb1157290.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](5e94a236-de77-48c7-a8b9-835a98a02614.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](6239dc6d-464e-452c-bdcc-0c1d8b46eeff.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](66f26b40-956c-4347-a0f9-fa2ff3e9b7e1.md) · *ft*
+- [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](68637b85-847c-479d-8018-e3661a004ee2.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](69efca97-400b-442a-961f-353e83328794.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](6b1c8426-2a1f-4861-881c-9e308e0a4355.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](6bc936e2-ba31-41ff-82b2-577b4423d4f9.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](6d0f81ca-5f1b-4980-8f05-9e4f9b884348.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](72328647-341f-45f9-9866-6d704c6cdce1.md) · *ft*
+- [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](76ec7e91-5d8c-4a30-af09-380e269d3803.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](7ca0e791-2d47-4c79-ab6a-16d840143e22.md) · *ft*
+- [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](7cd86379-6049-4022-ba65-d72df3271e56.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](7d2e9b9c-a777-487a-bc51-11b66e9cf907.md) · *ft*
+- [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](7d46afab-64b1-464c-83a3-7de19c1993bc.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](7ed4b806-1bf7-4d4a-845c-692994f1fc8f.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](7fbe561c-a1fa-4b6e-9924-d77c22b7f57d.md) · *ft*
+- [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](82c6f60c-72b6-429c-bc08-8ad8481da036.md) · *ft*
+- [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](852c4b30-3382-4da6-9c63-0f3a8fa68817.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](8a090b05-a285-4952-8212-b528ae86712a.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](8e711d67-6100-46df-bd2f-6abbd69d8b2f.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](8f7fd1cc-0dc4-477e-97b4-dcde06becb64.md) · *ft*
@@ -135,6 +145,8 @@
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](de861a59-42f8-46fe-b7eb-e1ae26cb0691.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](e03c388f-8033-4e78-8080-d07a1d903a6c.md) · *ft*
 - [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](e1d73a97-888c-43bc-a171-bfc242337f93.md) · *ft*
+- [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](e290b8a4-d8f5-4c72-a680-a9c81e2004c2.md) · *ft*
+- [Live news updates from May 4: Fed implements first half-point rate rise since 2000, Hungary threatens to vote against EU’s proposed Russian oil embargo](f5e8bbf1-1e16-49af-89b6-5601c0cea25d.md) · *ft*
 - [Letter: Here’s an investment tip for these volatile times](86ab0e6f-23d5-4f83-9e5f-fb40d55f4c3b.md) · *ft*
 - [Letter: Namibia’s shifting sands reveal its troubled past](7d1df3a2-0359-4294-8844-defca93cd83a.md) · *ft*
 - [FT Crossword: Number 17,085](d6d920a6-1d30-4dab-8696-fb429bc6e212.md) · *ft*

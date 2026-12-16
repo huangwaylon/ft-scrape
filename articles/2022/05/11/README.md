@@ -1,6 +1,6 @@
 # 2022-05-11
 
-144 articles · [May 2022](../README.md)
+177 articles · [May 2022](../README.md)
 
 - [Letter: Why capitalism with a conscience is here to stay](e49e6021-4385-46c7-a737-f5d945570e5e.md) · *ft*
 - [Letter: What’s fashionable is often good for growth](a999d93d-c794-402e-ae46-64c2063eeb46.md) · *ft*
@@ -17,6 +17,7 @@
 - [Ibiza reborn – in search of the Balearics’ bohemian past](e33af6d9-7904-438c-9e94-6e37e3c53176.md) · *ft*
 - [Letter: WTO is end, not start of the world’s trade problems](c3d0c664-a952-4157-b5c5-ea78babada89.md) · *ft*
 - [Letter: Automatic transmission tips scale in Tesla’s favour](40aaa365-00fd-4b4f-b95e-5649bc89728c.md) · *ft*
+- [Letter: China’s Xi risks alienating allies with his bid for a third term](a6720b0b-707d-460a-88d6-efb3236e6d03.md) · *ft*
 - [Musk would let Trump back on Twitter](d64418af-7c4a-4f51-bdf0-4d72282b6ae5.md) · *ft*
 - [The sun starts to set on Wild West days of crypto](bc28ec20-3c4c-48ae-b450-d4e9f570fd7e.md) · *markets*
 - [Matisse: The Red Studio — a painting about paintings stuns in MoMA show](7bb73e6a-5216-4655-a7e7-9d83e609b80a.md) · *ft*
@@ -33,36 +34,50 @@
 - [Firms wrestle with realities of new remote workplaces](185ac2dd-b7da-4e53-b4f8-f83e4842feac.md) · *ft*
 - [How risk managers can survive a ‘perfect storm’](d4ab879e-6fcd-40a6-9acf-4c60b78c6cbb.md) · *ft*
 - [Singapore’s Sea prepares move into Indonesia’s insurance sector](d1150ebb-9340-422c-8f7b-a52965014fb5.md) · *technology*
+- [These electric chopsticks cut your salt intake. No, really](94569025-1fd9-4b44-b0f7-c306ea660d69.md) · *technology*
 - [‘New management, same story’: Peloton confronts dwindling cash pile](d9804583-2c59-4451-9236-d240be313b25.md) · *technology*
 - [Egyptian media exiles pressured by Erdoğan’s regional reset](fe4e8dbf-9948-4f7a-80fe-80a42aaf2b19.md) · *ft*
 - [Who will pay to put Ukraine back together again?](179501fa-2bae-481b-bff4-54933eb74459.md) · *ft*
+- [Credit markets shudder](a87b2af7-885f-40b8-9f35-3e6951230615.md) · *unhedged* (markets)
+- [Private lenders step in to salvage struggling public bond deals](0906f8c4-fb8a-4678-9f6a-aca873b9fa62.md) · *markets*
 - [French bibliophiles voice alarm over Vivendi takeover](f5351513-75a2-4a29-9c20-e28f32324ab1.md) · *ft*
+- [Elon Musk plays down fears Twitter deal will jeopardise Tesla focus](87e5eff2-ff1a-4d46-93e0-5b9f889d00df.md) · *technology*
 - [Nato entry for Finland and Sweden will enhance European security](e85825af-5172-44c4-9662-f7ceca40e8ac.md) · *ft*
+- [You Have a Friend in 10A by Maggie Shipstead — sharp flashes of life](7dbc08b8-1d19-4300-a014-4ea86f1beb62.md) · *ft*
 - [Drought threatens hopes French wheat could ease Ukraine shortfall](2322cca4-c17d-4668-8522-e9084f916ce5.md) · *markets*
 - [Affirm struggles to convince investors of fintech bona fides](53697164-cfd0-4a73-add4-9628b5c4c273.md) · *markets* (technology)
 - [EU considers looser green standards as it seeks to replace Russian fossil fuels](870d9b43-f4c1-4b8d-a1ec-384de654120c.md) · *markets*
+- [Survive inflation by balancing your portfolio](284d0385-a7b4-45a7-bb78-dd1610884181.md) · *markets* (equities)
 - [‘Flight shame’ and the return of business travel](40940828-6d5d-4fb2-a903-5e2e8d868437.md) · *ft*
 - [Further reading](3d12622d-b900-4f5f-8175-37f73cc4f65e.md) · *alphaville*
+- [EU leaders warn Boris Johnson ‘not to touch’ Northern Ireland protocol](1b850de5-d5db-4216-a7db-94bd0582306a.md) · *technology*
 - [Sri Lanka president urges calm as anti-government protests intensify](a1d0dd50-71db-43e5-8e0b-5f9d7f19c267.md) · *ft*
 - [Philip Morris International strikes $16bn deal for Swedish Match](ef5aa545-f017-4dc1-8955-76b6e1a5ee8b.md) · *ft*
 - [New Zealand to reopen borders and ease high-skilled immigration rules](eb34b710-b8c6-417c-ab97-1716184956da.md) · *ft*
 - [Compass raises guidance on busier than expected offices](d58c377e-83ea-4b6c-a611-017e41d3cf9d.md) · *ft*
 - [UK government proposes Public Order Bill to clamp down on climate change protesters](e81cc881-a48c-496d-b5e3-3617bc0d9086.md) · *ft*
+- [Allianz sets aside extra €2bn for US asset management scandal](2b615d80-fd5f-4636-a13e-04f6fd651145.md) · *markets*
 - [Nasdaq Composite slides 3.2% as stock sell-off gathers pace](a498e1e7-4426-42eb-8c70-ff6f09af8b3a.md) · *markets* (equities)
+- [Now is not the time for the UK to stoke a trade war with the EU](7da298a5-4a73-4a4c-849b-4ebf1eb5cfee.md) · *ft*
 - [Les Troyens, Munich review — desperately mediocre evening of blood and porn](e91fc0e3-1681-449f-af1d-bca87a5d2995.md) · *ft*
 - [Terra cotta](2b1cf8e8-c032-44de-9f13-9d72e83db97a.md) · *alphaville* (markets)
 - [US inflation stays at 40-year high, defying expectations of bigger drop](b91996b3-79b2-4f41-acc9-651a0952008f.md) · *ft*
 - [Abortion pill access targeted by Republicans amid rising demand](6a3dd70e-8bb9-4727-af4a-4036a660db64.md) · *ft*
 - [Toyota warns of ‘unprecedented’ rise in raw material prices](737073a0-9efc-482d-a4cd-5f2667638180.md) · *ft*
+- [Grilled lobster with herb butter — a Rowley Leigh recipe](8d6003c2-c707-4f5a-9fee-ca6e1d5cc203.md) · *ft*
 - [Compensation for millions of power customers sought in UK class action](e78b12df-dd21-4a90-9209-12000dbab7e1.md) · *ft*
 - [Veteran Al Jazeera journalist shot dead in West Bank](62c89261-5b1e-408b-bd78-bb843867f015.md) · *ft*
+- [EU threatens retaliation if UK ditches N Ireland protocol](07641bed-dcce-4880-8fec-aac63429a241.md) · *ft*
 - [London’s housing market is making us buyers do irrational things](19f786c5-8e03-4772-b667-9f931f52789d.md) · *ft*
 - [BlackRock slams ‘micromanaging’ climate proposals](3a963c2a-9400-4c26-9e1d-b0f1ed91f031.md) · *markets*
 - [UN lambasts Lebanon’s central bank for ‘human rights violations’](2a07db26-08ae-4638-ae4c-d9fb4ef52f53.md) · *ft*
 - [Christine Lagarde sends clear signal that ECB will raise rates in July](80fee86c-2633-4d48-b8cd-50ba9eb81e20.md) · *ft*
+- [Malaysia palm oil exports surge as Indonesia embraces protectionist policies](74ee2e77-1595-42d7-a2a6-b8c003089ca8.md) · *markets*
 - [Russian occupying forces have siphoned EU-bound gas via Ukraine, Kyiv says](009b0129-1e1d-4f9b-9f53-16b33ff0d2e5.md) · *markets*
 - [The Lex Newsletter: China’s lockdowns mean fewer cars for the world](7311d809-354f-4fbf-bca8-e383f77c723d.md) · *lex*
 - [Quantitative troubles](5d0089b0-0b60-4ecc-ba4b-32ad3671e81e.md) · *alphaville*
+- [Tax cuts are the only tactic left for Boris Johnson](19432b7d-f8b3-44f9-a007-04ee40ca2c58.md) · *ft*
+- [Hungary demands full exemption from Russian oil import ban](0449af2a-356a-457e-837c-0fdeea03d7b0.md) · *markets*
 - [Cushman & Wakefield seeks to stop subpoena for Donald Trump’s documents](67aa9f67-64af-4083-ad09-8e8edd24168e.md) · *ft*
 - [Terra crisis fans regulatory concerns over $180bn stablecoin market](48d82c7a-495f-4d5e-a87a-a56bea58e760.md) · *markets*
 - [China property/KE Holdings: Hong Kong IPO hedges risk of US delisting](66d06beb-12f1-4a25-a2cb-d75ea56ba917.md) · *markets* (lex)
@@ -75,14 +90,19 @@
 - [EU warns of €195bn cost to free bloc from Russian energy](2aef066b-3cdb-49c2-9258-38575b4ad799.md) · *markets*
 - [UK provides security assurances to Sweden and Finland](cadebb01-1db6-4b53-9066-8e5aace9c7fa.md) · *ft*
 - [China attacks ‘irresponsible’ WHO criticism of its zero-Covid policy](2e20867b-5f1d-4307-93b0-1d9b07d65e34.md) · *technology*
+- [Russia signals plan to annex Kherson in southern Ukraine](78b4b1b5-9394-439c-9034-55df51a93f1c.md) · *ft*
 - [A negotiation plan to help Ukraine avoid catastrophe](528b9bca-da9c-4ef1-a5cc-c33d045f9a64.md) · *ft*
+- [The Bank of England should make it clear when it gives us a kicking](0454a9aa-21fc-4ed8-99f3-d06640acbe6c.md) · *ft*
 - [The best and worst of times: New York regenerates even as it frays](321d711d-63da-442e-8bdc-07eef34adfa6.md) · *ft*
 - [Gewandhausorchester Leipzig lends cultured elegance to Strauss at the Barbican](7d66ba9f-f742-418f-b593-4d2ce7073ee3.md) · *ft*
 - [What Axel Leijonhufvud’s ‘Life among the Econ’ tells us about inflation, tribes and the Federal Reserve](b409c254-79e6-41f4-91ce-dbeaebda016e.md) · *gillian-tett*
 - [BlackRock: taking foot off the pedal on climate change and resetting stakeholder capitalism](7fc23d4d-d388-4847-9827-629b0137acf8.md) · *markets* (lex)
 - [Airtel Africa: underserved Nigeria is an opportunity for mobile payments](4c51ffa3-d9ea-45a8-976f-2039aa89ca6c.md) · *markets* (lex)
+- [Moderna’s new CFO departs in first week in job](64de3ef4-dd36-44d8-af3b-7635dee247fd.md) · *ft*
 - [Move along, says Coinbase’s Armstrong](e7b1ecc5-1070-47be-be2c-f1549624068c.md) · *alphaville* (markets)
+- [Aviva chief warns of worsening sexism after ‘appalling’ AGM comments](01b723f1-1a7b-4096-86be-95148eb8aca0.md) · *ft*
 - [Hong Kong police arrest Cardinal Zen under national security law](fdf89968-8d5e-4449-b023-35540a8425ae.md) · *ft*
+- [UK to provide long-term finance to Rwanda to resettle asylum seekers](2fa8e89a-15e3-4b06-b11b-d1457ff6e310.md) · *ft*
 - [KKR approaches Blackstone for joint Toshiba bid](5f2e4079-3e4e-4515-ad6b-649d2da25012.md) · *markets* (technology)
 - [Coinbase chief says ‘no risk of bankruptcy’ after regulatory filing sparks alarm](50c1e24d-4b28-42fe-bb29-e9d13aa01909.md) · *markets*
 - [Jens and Emma Grede – the brains behind Skims](3441be48-e1fc-466d-a83b-fcebb605f677.md) · *ft*
@@ -91,6 +111,7 @@
 - [UK revamps espionage legislation to tackle modern threats](41dbb0bc-ffd8-40ed-90ff-f4090ff81816.md) · *technology*
 - [Former Bank of England officials warn of increasing risk of UK recession](1fdd4113-7ee5-4814-a450-76fc58920cbc.md) · *ft*
 - [Xi’s strongman tactics need flexibility to tackle Covid](61ea3490-9e27-4517-a516-2b21fd4c97a9.md) · *ft-view*
+- [High US inflation continues to cause concern](8cbc005a-e885-4d2f-9efd-4f648397e12a.md) · *martin-wolf*
 - [P&O rival backs UK plans to force ferries to pay minimum wage](b8564168-36c5-4f0c-8c4b-1e196ca9e217.md) · *ft*
 - [KPMG partners risk losing share of £300mn pot over ethical standards](2677ce1c-6cb3-4750-be93-7787ef6335b3.md) · *ft*
 - [Coinbase: crypto exchange’s fortunes remain tied to volatile bitcoin](ca66483e-07ab-426c-be8b-f86e701622b3.md) · *markets* (lex)
@@ -106,16 +127,24 @@
 - [Vodafone in talks to combine UK arm with CK Hutchison’s Three](c4f9aac3-94f0-4d4b-ae9b-5b9e97fbc2d1.md) · *ft*
 - [Italy’s PM Draghi floats creation of oil consumer ‘cartel’ after Biden talks](a7984e58-a2f7-4436-9c83-efe4d2db42a2.md) · *markets*
 - [Naomi Osaka leaves talent agency IMG to start her own venture](4470bee7-1620-4059-a318-d6b6d1fdf7f0.md) · *ft*
+- [Mexico City metro crash report cites faults by presidential hopefuls’ administrations](a0307e60-fed4-4808-82be-769f115588b6.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](001a19c1-f2ef-4c88-8979-efe1d7a5690c.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](0b9ac301-f54c-466c-b925-bf9557261239.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](0d87aeac-44b2-470c-a290-2549a54bae84.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](1e434639-a61d-4166-85ca-792d5a1769c4.md) · *ft*
+- [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](237efafb-50b9-486b-b17e-86fc3c89413e.md) · *ft*
+- [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](258b72c2-1cab-4b7e-b71a-4e1f770c5732.md) · *ft*
+- [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](2ca68c15-15d0-40ee-85d2-c1d0a2f79ace.md) · *ft*
+- [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](4830224a-c9fb-4bbd-933b-490bd3f5c0af.md) · *ft*
+- [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](53fa76c8-7ef8-4490-8f47-fbcaa57606e9.md) · *ft*
+- [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](559153d9-5783-416c-81c2-8243d4a0e3df.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](56a3683e-680d-4ed7-869c-aa32b518ec75.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](60f8cbfa-47b3-43d9-beba-a91cd4f54382.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](65e28eb4-171b-4a7e-9407-d01ba3c38e27.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](67439c36-abc9-4876-b5b6-3fb17ee1ce00.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](67dab761-f014-4713-88b4-7d383e99bb51.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](6d38a322-7bc1-48e9-8ada-68617b9b6c66.md) · *ft*
+- [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](7bf99105-109a-47fa-a33c-00a9c0dabb09.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](813902bc-8311-4a91-a93e-5b85e4a44493.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](865c4035-c866-4591-9aba-993e3244e5f3.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](89bb6bca-941d-446d-bf4d-a312bb270463.md) · *ft*
@@ -124,6 +153,7 @@
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](9586e08b-5ce1-4d4e-8f8f-91bdcac0b7fb.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](9630cd03-c324-4b40-85d4-330c73aa86c3.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](9ba897ff-2c18-41e9-b5e3-cd28c0f45279.md) · *ft*
+- [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](9bc7ef5a-bef7-4282-ae7d-03f98b8f47d4.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](a66b55fd-a90e-40ed-a197-77ab89f3535d.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](a920cb7d-735c-4ebe-b3e7-234c775eb74d.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](ab3a327e-0ea5-487f-9486-b43c40803b98.md) · *ft*
@@ -141,8 +171,11 @@
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](d0610d35-8a87-44fb-ae49-5004cb779f8c.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](d2655e48-84c7-4c40-8d3b-8c991313effc.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](e5cc003e-b8a9-4f66-a80f-0d0baae37be0.md) · *ft*
+- [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](f30a2048-dc37-46be-b8cc-0d89dea4b629.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](f34f9b5f-84e7-4285-a6e9-4e6c9feeb595.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](f3e9d56e-f191-46e7-b933-6be02aa26898.md) · *ft*
 - [Live news updates from May 12: Jay Powell warns that taming inflation will cause ‘some pain’, Pressure mounts on $80bn stablecoin Tether](fe085a6a-36d2-4b18-b14a-3718c916e978.md) · *ft*
 - [Wall Street brokers question FTX futures trading plan](66adf222-91e5-4b4e-9d7b-cbb105c3a741.md) · *markets*
+- [FT Crossword: Number 17,092](78cc9dfc-e898-4d58-b08a-c82f5eee7a20.md) · *ft*
 - [UK universities to get funding boost as research quality improves](81be23c2-1ede-4f96-8a61-97325805b943.md) · *ft*
+- [UK employers turn to bonuses to avoid inflationary pay deals](a8573373-276f-4f2f-8e24-b6298e697ab4.md) · *ft*

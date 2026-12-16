@@ -1,0 +1,116 @@
+# 2022-05-25
+
+112 articles · [May 2022](../README.md)
+
+- [Letter: Big companies should pay suppliers more promptly](5fa1bde9-c257-447f-af9f-a90b3176d25f.md) · *ft*
+- [Beijing clamps down on elite students after lockdown protests](5cc39f12-0a34-4059-ac88-a5a6f2a85554.md) · *ft*
+- [Welcome to your office in the metaverse](3040952c-b107-46bf-94a2-afc3e8bf61ce.md) · *ft*
+- [Stellantis and Samsung to build $2.5bn battery factory in Indiana](01fc7b9c-dc91-4f6a-bcd1-a8f87749c79f.md) · *ft*
+- [Kylie Minogue, uncorked](b450dae5-e8f9-42d5-b1ca-ea214046c13e.md) · *ft*
+- [Letter: As a schoolboy I witnessed a wartime Boeing disaster](b76a2c72-b4e8-4681-afae-edbc89e74b03.md) · *ft*
+- [Letter: Western arms transfers risk fuelling Ukraine corruption](dce6c908-ce3c-4565-87d7-dda72ccaf99a.md) · *ft*
+- [A crypto vibe shift?](4e7f507c-c467-4863-bb69-92fbed6a3d7c.md) · *markets*
+- [German companies struggle to be heard above the noise](2709ed82-2976-488e-9772-e3fc86bec1c1.md) · *ft*
+- [From The Simpsons to Bob’s Burgers, voice actors are the unseen stars of the screen](f11026e0-79db-4888-8c49-b53cc608c678.md) · *ft*
+- [Kazuko Miyamoto’s highly strung New York show leaves us wanting more](0cec3a93-b4ba-4fcd-bbf4-a13fe2691e17.md) · *ft*
+- [Where are all the workers? The US states and sectors with the tightest jobs markets](9c5b5025-a995-494c-83a5-65ef04952a1a.md) · *ft*
+- [Military briefing: battle for Sievierodonetsk shows Russian strategy in Donbas](551a56d8-8cce-480d-b222-b0ef137bbacd.md) · *technology*
+- [UK energy suppliers braced for backlash as bills set to soar again](d0014b13-93a6-4154-b43d-2875d4084cf2.md) · *markets*
+- [Quant hedge funds reap windfall during 2022 market ructions](2e28fb42-de8a-40d7-8716-88cb5febe006.md) · *markets* (equities)
+- [Now is the time to help Ukraine by stepping up sanctions on Russia](736f63f5-eb56-4811-85f4-6f275eb36c28.md) · *ft*
+- [Sombre and uncertain mood descends on Davos](6aaa86a5-d66d-4e1a-96a6-6f6eb1b30a36.md) · *ft*
+- [We’re asking the wrong questions about stablecoins](baba1a78-300a-4b3b-8481-71566ad98f59.md) · *markets*
+- [Saudi Arabia to use oil windfall to bolster sovereign fund](d48d61a2-d1c1-4c4d-8e3c-332c954deeea.md) · *markets*
+- [America’s hiring headache](7e4414a9-4138-4fae-9828-a628883f88f1.md) · *ft*
+- [Is there really a climate coup?](5e0018a9-187f-46eb-a553-eb6c533c4d12.md) · *ft*
+- [Is the ‘subscription economy’ going to feel the Netflix effect?](f956b676-b973-4bac-b65f-bfee25b0262a.md) · *ft*
+- [America’s hiring headache](efe428a8-dee8-4740-9217-287972c163a4.md) · *ft*
+- [World in crisis as Davos comes round again](d70beeba-7d62-4f91-bee9-e0ff06321da9.md) · *ft*
+- [Behind the Money, an FT podcast about business, money and power returns](98f6484e-da7a-433c-8e2c-af2c36c12aba.md) · *ft*
+- [A crypto vibe shift?](d95e3d2c-6282-4e3e-ab02-6b9cebb382cd.md) · *ft*
+- [Germany has the power to kick its Russian O&G habit](f4cfaa42-a239-438f-aaa6-b1306dc6f5cc.md) · *alphaville* (markets)
+- [Australia’s Liberals look to the right after election drubbing](65f41e7f-3a1f-4f8e-a690-fcfa5118ef27.md) · *ft*
+- [Are consumers . . . just fine?](8837cf10-51ab-4808-9d70-134d25de76ef.md) · *unhedged* (markets)
+- [Pfizer warns of ‘constant waves’ of Covid as complacency grows](8244af52-26ba-4676-961a-c57f1d4892e8.md) · *ft*
+- [Wall Street stocks make further gains after release of Fed minutes](c0ca6b80-7040-418b-9ab4-2f769d5ba8c9.md) · *markets* (equities)
+- [SSE trumpets investment plans in face of UK windfall tax threat](51196437-f15b-4f85-a956-f648c12b2340.md) · *ft*
+- [‘Wine-time Fridays’ in Whitehall expose the clannish culture coming from the top](9f232ad8-c5b7-48ca-8b4b-3a1984c3abee.md) · *ft*
+- [No school like the old-skool](b1297fac-946a-487b-a18f-7c49c154f224.md) · *alphaville* (markets, equities)
+- [Prudential names former Citi banker Anil Wadhwani as next chief executive](b59a3fdc-49b2-4a44-ae91-d3fb7e59c8bf.md) · *ft*
+- [Michael Browne: the man behind the five-piece suit](f3cf2d72-5d90-42d8-99c2-da97db50bb4d.md) · *ft*
+- [Spies in Canaan by David Park — a life in the shadows](76d1b257-a9b9-4c84-9ed5-69117397b62e.md) · *ft*
+- [Pakistan seeks to renegotiate IMF loan as food prices surge](f5b83ce2-80bd-4f68-9921-1350fadd0150.md) · *ft*
+- [The Wreckers at Glyndebourne review — rare revival for Ethel Smyth’s passionate opera](47907ff4-c66b-4c3c-aebc-9d4f83e5de89.md) · *ft*
+- [Andreessen Horowitz bets on crypto ‘golden era’ with new $4.5bn fund](47b05080-67ac-4468-b530-76325d6aba35.md) · *markets*
+- [A ‘launch pad’ to China’s green economy?](b2bea3e7-2d72-4e02-b838-abeb7597bb1d.md) · *markets* (gillian-tett)
+- [Boris Johnson accepts ‘full responsibility’ for partygate](2a9304c5-082b-4dd2-9d24-a1ea61e14c9c.md) · *ft*
+- [Cannes review quick bites: Dardennes’ migration drama Tori and Lokita](e86f081b-ad35-435f-8567-7a8fc272cb4c.md) · *ft*
+- [De La Rue shares fall after banknote maker issues profit warning over rising costs](eac4516e-cad5-4d6a-bab8-f70db1de3e61.md) · *ft*
+- [Crypto/Luna: exchanges are likely to be the only winners](f4667f0d-4dab-4f5b-a906-9afc332bb1d8.md) · *markets* (lex)
+- [Boris Johnson should heed warnings from the Australian election](9041dd37-8845-4602-b0a6-138450c4988b.md) · *ft*
+- [Venture Global to build $13bn LNG plant on US Gulf coast](ef4a6f6d-5bb7-4760-8992-a8cdcd065574.md) · *markets*
+- [Crickonomics by Stefan Szymanski and Tim Wigmore — stumped by the data](84b955a4-4e50-44f9-a793-cd1dbffb81df.md) · *ft*
+- [ECB warns a house price correction is looming as interest rates rise](4ca7ff91-35bc-428e-8690-e3617afab47c.md) · *ft*
+- [TotalEnergies: renewable deal puts French major further ahead](4923ff01-9a79-4576-947c-8a4b0e34d54f.md) · *markets* (lex)
+- [The supposed method in El Salvador’s crypto madness](e4d6979d-3c17-4ab0-a1d4-5eb56f217bc4.md) · *markets* (gillian-tett)
+- [The popularity of Paxos puts pressure on paradise](f9c752b5-f369-41be-b7b3-dc51ef755bea.md) · *ft*
+- [Boris Johnson tries to shift the focus from partygate](56716d7c-337c-4db7-bca7-4d2ff45be1d4.md) · *ft*
+- [Sophie Ashby brings her interiors ‘mothership’ to Blewcoat](b80f8019-9d39-41e9-ad31-002a7ca775f8.md) · *ft*
+- [The coming wave of ‘boss loss’](e5b36517-337e-47c3-a9dd-bd8c89dcef71.md) · *ft*
+- [How Covid wrecked UK railway finances and sparked strike threat](f3dabbcb-141d-4f02-b136-a00cb82a0ad2.md) · *ft*
+- [Brussels outlines plan to facilitate seizure of Russian oligarchs’ frozen assets](f42ecbba-9404-4d0f-b844-d5221e748a1f.md) · *ft*
+- [Beto O’Rourke interrupts press conference on Texas school massacre](a68b3c15-6c79-4d34-a4db-8cf054eb20e3.md) · *ft*
+- [UK economic outlook worsens as income inequality rises](073b0504-7cbc-4a40-b9cc-09a1d74956ea.md) · *ft*
+- [Partygate report reveals a prime minister unfit to lead](6d8c812d-7e83-4766-aba7-76a2a1da1051.md) · *ft-view*
+- [‘Bribery built into the corporate culture’: can Glencore rescue its reputation?](d3d8f7fd-4c73-417e-bd4c-41951a33792f.md) · *markets*
+- [Every crypto cloud has a golden lining](58a5bbd3-0a23-48ea-bddb-0bbfc82797bb.md) · *technology*
+- [ExxonMobil investors back push for fossil fuel transition audit](a8b587e1-d6a6-4164-bbc0-5f658233e941.md) · *markets*
+- [UK to review Chinese takeover of semiconductor plant](3a3f7c22-138f-4dd5-a3c4-e3ac1f3cca61.md) · *technology*
+- [Peter Cowgill to leave JD Sports after governance review](fb47f56c-d283-4213-99ab-9da46dd1d9d1.md) · *ft*
+- [Sunak to unveil emergency aid over soaring household energy bills](f8f9f406-a2a6-4cb5-af20-47836c199160.md) · *ft*
+- [Turkey will not be ‘rushed’ to back Nato expansion ahead of summit](cd946caf-6117-459c-8107-6b61518a5981.md) · *ft*
+- [Twitter shareholders vote against Silver Lake’s Egon Durban in board role](9cb2ae2b-a16f-4aa8-aca7-8e1739812492.md) · *technology*
+- [FirstFT: Fed considers ‘restrictive’ policy to fight inflation](1031ba10-8bd0-4ef1-a497-df28aa2b4125.md) · *ft*
+- [China’s Xiaomi, Vivo and Oppo trim smartphone orders by 20%](63367bce-6db6-4bed-80f2-090a4fcda804.md) · *technology*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](00d97994-9f3a-4fa4-bc86-4e6cd612e11a.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](0591eb6f-8e57-477e-9d87-7b823451cf43.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](144aceeb-8b82-4839-ad73-5e06a493e64f.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](1d1c44ac-f4b4-4f50-b3f7-1134c19858de.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](2dda59a5-3f58-41be-8594-07d1974d5441.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](2f114ec3-5e1c-48e6-a863-4a70892f2b3e.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](34940580-49f1-4d1a-83ba-cd86325d6308.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](37fb9825-1a0a-4fa2-b1cc-db80f4ae9da2.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](3e239b14-77fb-4603-a042-aab4bae66982.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](40ea0017-1397-4d68-8d3d-d1eb134cb4b1.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](43ebe448-3141-49d1-a0b9-366f1a3e551c.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](4a80f0cd-43a5-4c81-a6d9-48b5e578b381.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](5603ca3a-f6e2-4d7a-aa5b-221147dec91c.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](5d5a145b-a63f-4c5b-bc3c-d516e33e0adc.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](5e278a9a-0ada-483b-be3a-6617dabac610.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](6d6797e4-5947-416a-b05d-ce082835c509.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](7750ab38-1127-4f9b-96eb-2f74569927dd.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](7d7f1279-220f-4cfc-a44c-dc1e61771e2b.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](7d9fa794-99df-4318-9401-58911336258e.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](856c01db-0955-44ea-869e-7ff00e4720a0.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](8ad5694e-395b-4f8c-84ce-b4d763c13b96.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](8e05fd7e-e332-4eac-9366-9fee6d771e2c.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](8e8190d1-8f75-49f1-95e6-9ed8c1dcd34a.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](920aadb6-f015-40d3-8ed4-59960d252683.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](926cdbed-f80e-4506-961e-9a4c3812983c.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](962f24bd-3aac-41e2-9a53-89f78ca7632b.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](993bac9e-7b44-479c-944f-a7c8ae4958b3.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](a1be93ae-b326-41a6-a4f8-bbc94db27109.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](b8d072d3-5a63-4302-a081-d88f8b6eb2cd.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](b93d51ce-3775-414e-9158-d425f7fb27cb.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](ba27454e-0013-4648-89ed-aac67b1fae42.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](c1dd752d-6a27-4692-bc06-6e8f7a4c8d93.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](cc41a053-e58d-4782-954b-b3f9eb4965f9.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](ceed8ab4-74f4-4405-a0fb-97ca27a864f3.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](d6feb2c8-6c89-44b2-901c-58474538cd11.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](e77ae070-6d66-420b-b667-4c5f58953fbf.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](ee586b12-f31c-4705-ba98-d1dee12904d7.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](eeed265f-20e3-43e3-9f3f-d13d68e00b64.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](f05a52d6-f92e-4f83-90c0-d600f823aa63.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](f6640b53-d3a2-4268-98b1-8da48daf7dca.md) · *ft*
+- [Live news updates from May 26: Putin confident Russia can shrug off sanctions impact, UK introduces energy windfall tax](fed54b00-506b-4cf4-83ad-923868d27711.md) · *ft*
+- [Letter: My choice for captain of spaceship Planet Earth](dee1236b-097d-49fe-84e6-da4d33a74a7b.md) · *ft*

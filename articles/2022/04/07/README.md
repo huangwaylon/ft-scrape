@@ -1,10 +1,11 @@
 # 2022-04-07
 
-168 articles · [April 2022](../README.md)
+170 articles · [April 2022](../README.md)
 
 - [Elon Musk takes 9% stake in Twitter](798458e0-b624-496b-9cc0-091926bf685f.md) · *ft*
 - [Blackstone weighs takeover bid for Italian infrastructure group Atlantia](09de4d16-c52b-4956-a108-39a7b1e46fd6.md) · *markets*
 - [South Korea delays Santos gas loan after indigenous group files suit](7414e582-4721-4036-8b3c-a922de6252b2.md) · *markets*
+- [Shanghai Covid lockdown ‘will have a global effect on almost every trade’](572eae5f-d47b-4e1b-a7c2-be63bd45000a.md) · *ft*
 - [Samsung bumper profit forecast fails to dispel doubt over tech edge](fca17612-3b6d-49f4-af86-3a10202deead.md) · *technology*
 - [Warren Buffett’s Berkshire Hathaway buys $4.2bn stake in HP](2798e072-8e60-423a-a683-b3cea0dbb781.md) · *technology*
 - [Supermarkets braced for a cost of living bunfight](b96eb909-7a36-43eb-b1f5-c452aaf365a5.md) · *ft*
@@ -24,6 +25,7 @@
 - [ESG playbook for bond investors needs a rewrite](e155b4ec-48c4-433e-8bc9-d81055acdac9.md) · *markets*
 - [‘There is no safe place in Ukraine’: Russian retreat gives little sense of relief in Kyiv](a74274bc-4987-4007-9081-15ede2595a67.md) · *ft*
 - [Time for Europe to reconnect with commodities](0f57cbeb-96ce-43cb-a0b1-f7586126ad62.md) · *markets*
+- [Global regulatory body warns on liquidity risks in corporate debt](5b804e1f-f023-427f-adb7-09e5c6d4f6b9.md) · *markets*
 - [Chardin buyer battles Louvre over national treasure sale](0437e828-c44c-48bb-af9e-766f41f600ce.md) · *ft*
 - [The M&A deal that almost nobody wants](ac8519c9-de68-41ee-9236-dda7161c626c.md) · *ft*
 - [Banks push Brussels for clarity to avoid ‘over-compliance’ with sanctions on Russia](a2fcd6e9-6b1a-4bd8-b035-047eb0791a94.md) · *markets*

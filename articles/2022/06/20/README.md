@@ -1,0 +1,41 @@
+# 2022-06-20
+
+37 articles · [June 2022](../README.md)
+
+- [Letter: Statement sums up Hong Kong boss’s tragic tenure](0221472e-7459-49e7-8492-6974d5d4e77a.md) · *ft*
+- [Public versus private: Do asset management ownership structures matter?](ef817a40-7415-45c8-9692-51568b4f8025.md) · *markets*
+- [Six insights into how business can bridge the skills gap](3d7f546c-723c-4c95-baf7-6954c891dbce.md) · *ft*
+- [Dishy of the day – the rise of hospitality chic](b4cae4c9-3aa2-43cb-8786-a174a66c1d62.md) · *ft*
+- [Letter: BT would do well to recall its own advertising slogan](f21672eb-9366-4eaa-a46f-b1fe428b8097.md) · *ft*
+- [China IPO fundraising doubles US total to top global ranks](752f69f2-393e-4f32-ad15-798b9a6e8b0a.md) · *markets* (equities)
+- [The deafening silence over Brexit’s economic fallout](7a209a34-7d95-47aa-91b0-bf02d4214764.md) · *ft*
+- [Celebrity chef/restaurateur Jeremy Ford’s personal guide to Miami](2ef3f179-8013-4a38-8098-2309542ab64e.md) · *ft*
+- [Visible Women podcast takes aim at a world designed for men](865c3de6-175c-433d-86b2-6d193bb2e832.md) · *ft*
+- [Europe does not face fresh sovereign debt crisis, says eurogroup chief](e1379996-223d-463a-9c96-b660776d9207.md) · *markets*
+- [‘Wearable’ bullion from the Royal Mint takes off](f3086a4f-480c-42b2-9d75-b5987b55c94f.md) · *ft*
+- [The jewels in the gown](6191a2d8-abb4-4db5-bb1d-203b568008f4.md) · *ft*
+- [UK risks being a ‘rule taker’ on tech regulation, warns CMA chief](bfc7a3bf-9b16-40c7-9f56-ae16af4a13b8.md) · *technology*
+- [Goldman-backed housebuilder to build Europe’s largest home factory in the UK](d2912b44-3589-4b46-9ead-772f1696f22e.md) · *ft*
+- [Paramount looks for its own ‘Squid Game’ to boost streaming expansion](f0d6d820-7657-449f-8ec5-1c0268eaa7a9.md) · *technology*
+- [Designers find beauty in all things](cb38b2bf-d0ad-4f9e-8275-16548ff94e8f.md) · *ft*
+- [Africa needs $25bn a year of investment to boost energy provision, says IEA chief](6ee697a5-fe5c-473c-9b0c-9b68dd200288.md) · *markets*
+- [Celsius warns it will ‘take time’ to stabilise as bitcoin hovers near $20,000](e3ccc1ef-62c2-4d96-b463-06ab8f9f9574.md) · *markets*
+- [EasyJet cuts back summer schedule in effort to avoid further disruption](965a14b2-6c64-4a98-bfc4-e3f21990f631.md) · *ft*
+- [EU companies say China units increasingly isolated from HQ by zero-Covid](b8ac1869-319d-4487-ba0b-b46f48d06730.md) · *ft*
+- [Rail strike to test transport unions and inflation strategy](838f65b1-be9f-4773-b0d0-df8924679cab.md) · *ft*
+- [Balmain’s golden boy Olivier Rousteing breaks new ground](7c94da57-5d3d-4457-9598-902dc0e8c514.md) · *ft*
+- [Battling to define success after the WTO summit](54668569-99ef-4997-b84f-c9a7e313c09b.md) · *ft*
+- [China gaming/NetEase: Winnie the Pooh lapse is honey for the bears](bb5e8426-b6c2-4a82-8009-382c83decba0.md) · *lex* (technology)
+- [Harry Styles casually sends Wembley Stadium into a frenzy — live music review](dbe60c20-c2d8-4a73-bdf2-28711031a29d.md) · *ft*
+- [Russia threatens retaliation against Lithuania following rail ‘blockade’](50631fd9-d5c6-4c97-890d-902ab36a57f1.md) · *ft*
+- [‘Why die rich?’ The world according to philanthropist Barrie Wells](f88123b2-c539-4b89-af72-3c3a97574e8e.md) · *ft*
+- [Tidjane Thiam’s Spac in merger talks with life sciences group Human Longevity](450abd8f-2c95-4223-9744-097e807edd95.md) · *ft*
+- [Christine Lagarde defends ECB plan to counter bond market panic](fdbbc613-3ae9-4fd6-b3d7-cc68ee52ae16.md) · *markets*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](035c1097-0be5-4f63-a197-eddbb9380933.md) · *ft*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](07352260-da09-4596-9b0c-e6f5579ad60d.md) · *ft*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](2c82286c-4b92-4be4-b5f9-508e694de57c.md) · *ft*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](5771d89f-a9e7-48b0-8eea-39d526d41df5.md) · *ft*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](7860afa0-172d-4d81-9147-15f0a65b3791.md) · *ft*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](84e07a88-0e45-4e19-9501-8e6ad956abba.md) · *ft*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](aa3ed1e8-41d3-4141-aa3c-e48c86e7b968.md) · *ft*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](fbcc9e8c-372d-4bec-bd71-2d0c7be3dd40.md) · *ft*

@@ -1,16 +1,22 @@
 # 2022-05-16
 
-103 articles · [May 2022](../README.md)
+130 articles · [May 2022](../README.md)
 
 - [Harrow Beijing school loses its hallowed British branding](848bd279-0039-487c-9100-6ee47446df7d.md) · *ft*
 - [Letter: MPs should work under same rules as civil servants](30907856-91af-4dfb-9359-14912a8748ba.md) · *ft*
+- [Letter: Shareholder resolutions have their place](98b463b3-ca96-4ae9-9b00-1c2523fecf99.md) · *ft*
 - [Ukraine war is ‘best opportunity’ for nuclear comeback since Fukushima, industry says](4ebb75ab-7c8a-41c8-a17a-b01686bf3c77.md) · *ft*
 - [Traditional family offices emerge as unlikely venture capitalists](35030a02-df4c-474a-8306-8dee53f62252.md) · *technology*
 - [Male managers in UK block gender balance efforts, research suggests](022eecef-940f-453c-aaa9-eeabec83aa28.md) · *ft*
 - [How one professor moved his research to a new country — and took his laboratory, too](1364c955-e9f9-46c1-80e5-3114e6beabd3.md) · *ft*
 - [Credit Suisse nears settlement with West Virgina governor’s mining group](fb113378-384f-4317-adb7-fd7fad8b2ac1.md) · *ft*
+- [“Oleg, it’s obviously great news that you have not been sanctioned”](a5da587b-6b25-4c13-9e96-0b0cd1f75405.md) · *ft*
+- [North Sea producer seeks ‘fiscal stability’ amid windfall tax calls](7465caad-74c6-4f9a-8911-1cb3079d9087.md) · *markets*
+- [Business schools dig deeper on diversity](1e36bacf-c014-4f42-94fe-d506b1fcda95.md) · *ft*
 - [Burnout and America’s great resignation: how employers can help](4a8d5979-41fb-47c7-a47e-44c9f977453a.md) · *ft*
+- [Northvolt and Norsk Hydro to expand battery recycling JV in Europe](8cfd8e43-f4d6-446d-81ee-dc274e1cfacf.md) · *ft*
 - [Lake Como’s latest hotel is an 18th-century gem](46b0da9c-4bf6-4e32-9e9f-3792ab3a1071.md) · *ft*
+- [Letter: Seeking asylum is a human right — and Britons agree](9bde8c36-6df2-4e13-bf76-a145b9e9e3d7.md) · *ft*
 - [Letter: Protectionists misunderstand the benefits of liberalised trade](cad521bb-d119-40f2-a714-cce97c2e6ac5.md) · *ft*
 - [Francesca McDonagh heads to Credit Suisse](8d27793c-92b4-4b85-a7df-2d249a160bba.md) · *ft*
 - [The trillions of dollars bypassing black-run funds](9fd61b3c-82f8-4705-80ee-68910e1c89d8.md) · *markets*
@@ -32,14 +38,19 @@
 - [China’s economic activity plummets as Covid lockdowns hit growth](41f80bad-0eca-445a-a7fb-922262611311.md) · *ft*
 - [The crypto faithful’s philosopher king](06cb5b3b-558c-4526-975d-7674910054b5.md) · *markets*
 - [EU and Nato allies seek to overcome internal divisions this week](44c0282b-44fd-4e06-bfe6-50bdddffec0d.md) · *ft*
+- [The Faangs will be back](ac1200cd-75f7-4ea8-89ee-8125e0e9e67d.md) · *unhedged* (markets, equities, technology)
+- [Ryanair boss claims Boeing ‘not up to the job’](9fd4a355-3665-4b56-a14f-712a6bf9d503.md) · *ft*
 - [Scott Morrison makes last-minute plea for votes with housing pledge](96872f09-31ae-43fa-81d6-39fac645a015.md) · *ft*
 - [Renault sells Russia business and stake in Lada maker for 2 roubles](515d978a-16c9-4af9-a8b8-4c5abdfd1ee7.md) · *ft*
 - [Greggs says city-centre sales unlikely to ever return to pre-Covid levels](76f98387-77b4-4d44-a7ac-9a1c33444e0a.md) · *ft*
+- [US stocks fall as weak China data compound growth concerns](a1fc0835-d4fa-4372-b165-574af7b0f47d.md) · *markets* (equities)
+- [Boris Johnson faces many obstacles to restoring devolved government in Northern Ireland](a55218e0-965a-4a38-b210-6df4e94ba7ac.md) · *ft*
 - [Made.com shares fall sharply after profit warning](73e0b855-c563-4049-9285-2bafaa719d6c.md) · *ft*
 - [Happy Monday!](94c9e2b9-3bfe-467d-91e3-a20338ea0fd7.md) · *alphaville* (markets)
 - [Ceramicist Florence St George’s inside guide to the Bahamas](262a2df4-a397-473e-af46-d25acbcd7463.md) · *ft*
 - [Nomura: pushing into bitcoin futures as price slump shakes confidence](cae19c84-b729-4dcb-924b-17503a191997.md) · *markets* (lex)
 - [McDonald’s to sell its Russian business over Ukraine war](21a9a482-3a87-42b4-8c70-81b3a25bbcea.md) · *ft*
+- [A whiny plea to acknowledge Generation X](c92788b7-266b-4925-9728-abd178924421.md) · *ft*
 - [This is what the future of carbon offsets could look like](17db3eaf-1521-44ce-a216-02cfefe8ba36.md) · *markets* (gillian-tett)
 - [Nomura prepares to launch crypto subsidiary](04f5fb11-f635-45b0-a067-96756e01af19.md) · *markets*
 - [Chess: candidates for Carlsen's crown stumble as teens surge](c26acf8d-7b37-4197-a540-3e80acbb0f9b.md) · *ft*
@@ -51,13 +62,16 @@
 - [Voters are getting better educated — this isn’t good news for democracy](44822e15-994f-4a74-96cc-e4c0d57bc90f.md) · *ft*
 - [Holcim/Adani Group: rich deal helps chart a course out of concrete jungle](e0ad804d-bb60-4f7a-a4d1-f93bffa66d22.md) · *lex*
 - [Vodafone/e&: new investor fortifies chief’s hand in scrap with activist](22379e34-6eca-40f6-a714-2ce69311055b.md) · *lex*
+- [Putin signals acceptance of Finland and Sweden joining Nato](b3f29756-06e1-443d-8364-bd98c7cd19d4.md) · *ft*
 - [Uber adds charter buses to its US transport roster](3c32a4cf-2d62-4479-ae70-cf325d9e530c.md) · *technology*
 - [Diversity courses, ‘halo effect’ updated, best for law](485cc3f6-e6ef-4f53-ab63-dc3d0c018033.md) · *ft*
+- [Beyond the kebab in Istanbul](77507a55-b605-4d38-a103-39a1884b5954.md) · *ft*
 - [The government must stop Arm’s ‘pass the parcel’ treatment and invest](e90cd692-b3a3-4cb8-b9ea-ab47cd99424b.md) · *technology*
 - [UK accused of prioritising ‘aid for trade’ in new development strategy](ffa0c739-851b-4fd9-856c-1698e7a653f0.md) · *ft*
 - [Israeli electric vehicle group REE to build $15mn UK factory](d6a24502-3256-4f75-b1e0-d97aa2658d85.md) · *ft*
 - [‘Unlawful collusion’ by mobile groups led to Phones 4U demise, High Court told](248abe40-0407-4c2b-8d31-38230cdfeb49.md) · *ft*
 - [Hamlet at the Metropolitan Opera review — complex, dark and enthralling](34720387-04ff-488b-be22-54a82059ff22.md) · *ft*
+- [Renault/VW: De Meo shows greater realism than Diess with Russia exit](c38f240d-191d-4715-a4bc-0626f437e189.md) · *lex*
 - [EY accused of basic failings in $2.7bn claim over NMC collapse](a26a4c0e-71cb-48f4-903f-97c4763af9e5.md) · *ft*
 - [Macron picks Élisabeth Borne as France’s new prime minister](3aaf7bee-04c4-4c20-a338-98d9505995a1.md) · *ft*
 - [China’s extreme Covid lockdowns drag down economic activity](257acffd-909b-4c80-88e0-46961ef0e71d.md) · *markets*
@@ -65,14 +79,17 @@
 - [Uncertain market offers buying opportunity, Nick Train tells investors](76bd6eb3-b59c-43d7-93a1-45d9f8b81fc1.md) · *markets* (equities)
 - [What are the Northern Ireland protocol disagreements between the UK and EU?](2a16339b-f1cd-4be0-814e-aced9969b210.md) · *ft*
 - [Pension lifeboat fund rules leave 83,000 with no cover for rising UK inflation](3a2cb541-c8e8-4beb-9cf6-d2cc95b2b499.md) · *ft*
+- [SFO largely cleared of wrongdoing after UK court battle with ENRC](7de012e8-9baf-4c5c-ad8a-d5bd272984ad.md) · *ft*
 - [Chelsea sale hits last-minute hitch as government clashes with Abramovich](0a321b73-3ff6-4363-8a69-1a6c51bced08.md) · *ft*
 - [HS2 protests set to cost high-speed UK rail line up to £200mn](f7c10368-5702-4f19-8b9f-0f1c209da7d7.md) · *ft*
 - [JPMorgan upgrades Chinese stocks recently deemed ‘uninvestable’](55c7702a-7c45-4521-85e8-95cb9ed14b26.md) · *markets* (equities, technology)
 - [US to establish ‘persistent’ military presence in Somalia](c0d2f61a-3531-4ead-ae5d-78dc92eb203a.md) · *ft*
 - [Behind the Money is back!](3be5820f-7852-4b02-b71a-884b39299644.md) · *ft*
 - [Elon Musk says Twitter deal ‘cannot move forward’ without bot clarity](2baac8e5-48ce-4aa3-a908-0ee2d5693c84.md) · *technology*
+- [Tiger Global slashes bets on tech groups after stock market sell-off](a41a3676-a84c-4c55-b74a-9bc407abe748.md) · *markets* (equities, technology)
 - [FirstFT: New York mayor urges Jamie Dimon to ride subway to work](20a6d8a9-ebd7-4e95-a533-868e2b3548d0.md) · *ft*
 - [Twitter/Elon Musk: fake accounts are old news](20eec9e3-cb81-4218-81ed-61f7b033efc3.md) · *lex* (technology)
+- [Chip giant TSMC plans further price rises amid inflation concerns](a5b1b807-1975-4bcb-be82-b894f56be40c.md) · *technology*
 - [UK plans law to offer amnesty to perpetrators of the Troubles](b3b06c82-7e97-464a-8e30-cc14cb8b64a6.md) · *ft*
 - [Donald Trump’s media venture warns of bankruptcy risk tied to ex-president](5c92c5e5-3bba-4f78-b8ca-2280a14c2bcf.md) · *technology*
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](06f2d779-37da-488d-8d63-e069e3deaea6.md) · *ft*
@@ -92,16 +109,26 @@
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](4b02d508-8011-4e3b-baec-f65cdc031837.md) · *ft*
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](59036388-7442-4514-bfea-d93c16b0caae.md) · *ft*
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](597c9946-6252-4650-bf68-0c436ae9caa8.md) · *ft*
+- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](5e05538d-a77a-47ee-b9d1-60db1aa56543.md) · *ft*
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](77f24db0-84ab-469e-8ab9-01a689d28fae.md) · *ft*
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](8e9771ab-7892-4105-a69a-de945d96ce7c.md) · *ft*
+- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](9d57b5fb-9ea2-4e79-866d-c84580986485.md) · *ft*
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](b4465750-1f8c-48dc-bcad-4b6e16d970e2.md) · *ft*
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](b4630367-ae57-41a0-9356-e83eeca068b1.md) · *ft*
+- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](b8b2bdea-2326-4e68-99a6-83f554cd1763.md) · *ft*
+- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](bf006aa9-e7f1-45fe-b1f8-8b65b371721a.md) · *ft*
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](c588e7ce-ca4e-488b-bef2-5a28aff41128.md) · *ft*
+- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](c6973125-b11f-4718-a4be-b3246c4b079b.md) · *ft*
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](caa4240e-6dfe-48aa-b5e2-fbffcc0663fb.md) · *ft*
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](cf87b9ee-aad3-4d10-b577-df830c21a458.md) · *ft*
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](d50b0aeb-7c65-460b-8e63-0ebc1cf8fe79.md) · *ft*
+- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](dc6b570d-f838-4bce-a3b6-17ac53425124.md) · *ft*
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](e57585a2-71e6-4ee0-aee3-57391f68131f.md) · *ft*
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](e699a263-5795-44df-a0fd-321b862e929d.md) · *ft*
+- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](e955deec-9e32-4339-beeb-167155da5e78.md) · *ft*
 - [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](ef4fd67b-7f40-4d6f-8757-35549c66de69.md) · *ft*
+- [Live news updates from May 17: Twitter plans to force Musk to stick with $44bn offer, Walmart plunges on guidance cut](fb63317b-831c-4a7b-b49a-6a091e7f37f0.md) · *ft*
+- [FT Crossword: Number 17,096](87ce5133-2825-49e0-9d3d-7cd60959f12a.md) · *ft*
 - [UK criminal justice creaking under ‘unacceptable’ levels of delay](5147c8a4-972a-4b45-8f81-3409425f0d16.md) · *ft*
 - [Residents and guards suffer on Beijing’s zero-Covid front line](8b6e3e38-49ed-4aa4-a712-6f48f56badcf.md) · *ft*
+- [Warren Buffett buys $3bn Citigroup stake in value-hunting stock splurge](9fabaf03-480c-4299-846a-83293f0caeec.md) · *markets* (equities)

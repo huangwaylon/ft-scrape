@@ -1,6 +1,6 @@
 # 2022-04-18
 
-127 articles · [April 2022](../README.md)
+130 articles · [April 2022](../README.md)
 
 - [Letter: Now Marie Antoinette, she knew how to party](ecd003d0-3d94-4cb9-a04e-e0d4404838ae.md) · *ft*
 - [Letter: Cost of living is a health, not just a wealth crisis](f506c986-c5a0-4642-8d42-508d010b0e66.md) · *ft*
@@ -19,6 +19,7 @@
 - [The best new crime books — a peril-packed round-up](57558433-55f0-4be5-938a-3a60225c8fb2.md) · *ft*
 - [Baby bust: economic stimulus helps births rebound from pandemic](32436917-00b8-447d-8d6c-41f4be72b03f.md) · *ft*
 - [‘Destructive hunger’: South America’s farmers seek to head off global food crisis](4b134651-1b88-4ad8-9756-96074db66ff1.md) · *markets*
+- [Russian Orthodox Church lends legitimacy to Vladimir Putin’s war in Ukraine](4c03d717-b322-4218-80d2-884d60e028c7.md) · *ft*
 - [A court battle that has raised concerns about Spacs](fd4547e3-2079-4e8f-a862-5ef84999cab9.md) · *ft*
 - [UK construction and outsourcing groups still prone to audit failures](58f912ab-a083-4450-b76f-1f96b475ead1.md) · *ft*
 - [‘Silver lining’ to pandemic for ageing Americans](d78ba549-bc10-43f7-9f10-a56379f30768.md) · *ft*
@@ -118,6 +119,7 @@
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](8d777d86-2f25-4d4a-a926-070262cfcddb.md) · *ft*
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](9cd03b3d-8bd0-4de6-a038-bc0a3ec88f3f.md) · *ft*
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](9ee17f26-1ee5-4b05-9957-ae3b8913666b.md) · *ft*
+- [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](a5adb386-4189-46cd-80a5-2209d26df1ff.md) · *ft*
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](a80c2bf5-aeda-4638-b4cf-573b597c362c.md) · *ft*
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](abb72eec-3586-413d-a399-f70764306772.md) · *ft*
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](ae1f3137-b7fd-45de-8d53-175007994f75.md) · *ft*
@@ -129,3 +131,4 @@
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](e2ce205c-65be-4862-b3db-70c513847b5c.md) · *ft*
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](e8270e56-4928-419c-ad75-a11acb23a7d5.md) · *ft*
 - [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](f3515b23-86c6-421b-a713-9f77c4a709bf.md) · *ft*
+- [Live news updates from April 19: Donbas offensive marks new phase of Ukraine invasion, Russia plans legal challenge over frozen reserves](f76fc721-9410-4c89-acf4-e60380e003cb.md) · *ft*

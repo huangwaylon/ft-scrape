@@ -1,6 +1,6 @@
 # 2022-04-22
 
-118 articles · [April 2022](../README.md)
+127 articles · [April 2022](../README.md)
 
 - [Letter: Governments must back plug-in hybrids, not EVs](3afe9f8d-6dca-474f-a8e0-7fa5b7691890.md) · *ft*
 - [Letter: Focusing on fertility risks missing the bigger picture](4b625233-107d-46e9-a997-b1212d17d6eb.md) · *ft*
@@ -11,6 +11,7 @@
 - [Introducing: the FT Climate Game](bef6596b-716a-4124-9e07-dee615b0c684.md) · *ft*
 - [A requiem to the great age of automobiles is . . . absolutely gorgeous](95653b7a-c4a6-44d5-8d57-2945aba25243.md) · *ft*
 - [Global ETF and digital asset industry salaries jump 10% in a year](af82988b-2d1d-4260-8cc0-b6957f697b72.md) · *markets*
+- [Neglected heirs: widows who take over the family finances](557e6569-a29f-4f75-ada5-866c9da9d88b.md) · *markets*
 - [English cities warn ‘unrealistic’ housing targets threaten economic growth](f5186935-aec3-4e16-b5ba-a29d4a1b6af7.md) · *ft*
 - [The fun way to predict the unpredictable](76222711-2cbe-4148-abc4-c57fa031c9ee.md) · *ft*
 - [Elon Musk’s bid for Twitter: secured financing is secured](68507156-20e0-41a2-bb3f-aabe6e692013.md) · *ft*
@@ -25,6 +26,7 @@
 - [Better pensions await generation rent](510a29fb-e9ae-4f8f-859a-947d19f9be40.md) · *ft*
 - [Missing sailors’ families seek answers over sinking of Russia’s flagship Moskva](15e8c768-a4c7-407b-8561-70bea8dfc5a8.md) · *ft*
 - [‘Not a good role model’: Hungary ties weigh on Slovenian leader’s re-election bid](f9b9b6b6-7098-4925-b6ee-0be88fc5679d.md) · *ft*
+- [Yes drummer Bill Bruford: ‘I was phenomenally ambitious and very arrogant’](66256c6f-62a5-45bc-a7b1-53aadd60130e.md) · *ft*
 - [Tina Brown: ‘Nobody is remotely real around royals’](1784fb38-bfb7-4450-81c0-e5edec963c68.md) · *ft*
 - [Plans for EU oil embargo against Russia still raise questions](f5781b5f-0f0f-4bb5-8a86-d1197c45d280.md) · *ft*
 - [Activists vs the SEC](ff185ac0-0d1e-42bd-8053-5435b91247d2.md) · *unhedged* (markets)
@@ -35,6 +37,7 @@
 - [Further reading](0f3eb029-377c-486e-a17f-5f0f4d54da9f.md) · *alphaville*
 - [Rising US rates and China’s slowdown hit renminbi](6c3638cd-d6eb-481d-afbf-1287eb8ca96e.md) · *markets*
 - [Pound slides to weakest level since 2020 as British retail sales fall](5e15eaaf-e987-4263-979c-81330035b152.md) · *markets*
+- [French prosecutors issue arrest warrant for Carlos Ghosn](46e1dbae-5bd3-4425-b4f2-c5fdc0bc65f3.md) · *ft*
 - [FCA flags concerns over challenger banks’ financial crime defences](4111cb33-4b42-4ddc-b2da-129fd0fde53a.md) · *markets*
 - [AB InBev warns of $1bn hit from Russia exit](8620d021-cb90-47c4-b738-316a58dc092e.md) · *ft*
 - [US stocks tumble 2.8% as investors gird for higher interest rates](9c9e1211-4864-4965-a916-4a633a37bbf7.md) · *markets* (equities)
@@ -60,6 +63,7 @@
 - [A quarter of young people trust scam messages](5fb0f315-23b0-4f7f-b909-cbce1954a03f.md) · *technology*
 - [Putin’s other war on behalf of ‘men’](930cb841-064d-4f66-8b26-03c9369223eb.md) · *ft*
 - [FT Weekend Quiz: Soufiane El Bakkali, ‘Twelfth Night’ and Operation Chastise](c6ae3a78-dadd-4f93-968f-a9fb2fa9d2b9.md) · *ft*
+- [Cancelling Netflix won’t solve energy price crunch](34f0ff68-33a9-44c4-88da-c3e77f4418f4.md) · *technology*
 - [Macron’s unbuttoned shirt begs the question: how low can you go?](6360ce19-bd6d-4cba-9b4c-c8cb70ece118.md) · *ft*
 - [FT Weekend Quiz solutions](fcb53442-2153-4c3b-aaca-00c9fb55ab11.md) · *ft*
 - [English Garden Eccentrics — curiouser and curiouser](49289ca7-5695-4798-bbab-7d2fd7b7b123.md) · *ft*
@@ -69,6 +73,7 @@
 - [Russia seeks control of southern Ukraine, says top Russian commander](3c60cbb9-2a7b-4e81-9f1c-fc05912b7f32.md) · *ft*
 - [Macron and Le Pen in last-gasp appeal to French voters](c72833d1-75e2-4cc2-b797-58bf6259cd26.md) · *ft*
 - [Fed fallout spreads as shift to raise US rates starts to jolt markets](8eff2de6-0203-4e3c-82ba-9a8ad50b6ff1.md) · *markets*
+- [Historian Romila Thapar: ‘There’s always been this feeling in India that Russia is misunderstood’](43ee0b78-5e2a-47ef-84c7-8f88476243f6.md) · *ft*
 - [The Lex Newsletter: fiddlesticks, Netflix and the Musk entrepreneurial-industrial complex](680f287c-69b3-4bc4-8558-5dbc69df9fd9.md) · *lex*
 - [‘We are drowning in vaccine.’ What will revive the market for Covid jabs?](dc35dfc0-94a2-440b-a880-91ba2e39c256.md) · *ft*
 - [UK competition regulator probes Maersk-Noble £2.6bn offshore drilling merger](4379a892-4db0-4a7f-a8ab-8b70f8b2edb9.md) · *markets*
@@ -82,9 +87,11 @@
 - [KPMG finds compliance and governance flaws at German property group Adler](d49ac1b7-668f-4b86-8329-f4e9126e15b9.md) · *ft*
 - [UK looks to ban purchase of medical supplies linked to forced labour](4a0d6f9c-d1a4-45aa-af1f-f6fd9acf3c81.md) · *ft*
 - [Ferrexpo: iron ore producer holds its mettle during Ukraine conflict](565a0f32-252d-42da-8740-4e0a93c3f183.md) · *lex*
+- [Kering: China’s lockdown takes much of the blame for Gucci’s crimped sales](4907a7ee-1985-42aa-8056-d6e0f2c48a1c.md) · *lex*
 - [Alpines with attitude: mountain plants that thrive at low altitude](b4c2bc24-c61b-4578-a469-08805277d672.md) · *ft*
 - [Sara Baume on being a champion dog walker and losing faith in politics](dee1a4dc-aba3-4ac9-b0bd-6cd7feaf1328.md) · *ft*
 - [UK Covid infection rate declines sharply from recent peak](982ae2b9-e74d-4d23-800f-1a0c3b226389.md) · *ft*
+- [Shell starts talks over ‘nightmare’ Russia exit](5723dccb-6786-4848-816d-6a76a4f58420.md) · *markets*
 - [IMF walkout and downgrades underscore bleak economic outlook](b17fac55-f92a-4a44-a553-23e7c5aa8d74.md) · *ft*
 - [The age taboo in workplaces means we miss out on talent](1a72ed42-6d96-4ed5-9528-fb4810b0dbd6.md) · *ft*
 - [Are you still watching? Netflix and the future of streaming](fd376c16-f8d7-49fd-9b13-9ed2f001eaa1.md) · *technology*
@@ -101,6 +108,7 @@
 - [Amex says business travel rebound is gaining momentum](544d9878-3cc0-47cf-bd06-25e56e813231.md) · *ft*
 - [US urges compromise on Britain and EU over N Ireland trade deal](6494947f-feba-4d86-ad8a-cfa4c115262e.md) · *ft*
 - [Climate graphic of the week: record methane level adds to warming fears](2b7fb1aa-fff0-4f59-a73e-6730f00a6833.md) · *ft*
+- [The ‘one of a kind’ Beirut theatre surviving Lebanon’s crises](0213b510-901d-4d00-9b17-e378d23e8fb6.md) · *ft*
 - [Letter: An exasperated reader resorts to sanctions similes](e3b9478c-2cb4-4643-9be0-9f193947062b.md) · *ft*
 - [Letter: Doctors, bankers — they all spout gobbledegook](68c79268-bc48-4710-ae18-df733f650653.md) · *ft*
 - [Letter: Less ‘Terminator’, more Kubrick’s HAL 9000](d2e62e25-a5ac-4829-9bc0-9f9fac3a0b8b.md) · *ft*
@@ -120,3 +128,4 @@
 - [No country for young men](40a09d8c-b2a8-4413-92a4-274b6270b2c5.md) · *ft*
 - [To isolate Russia is not in the west’s power or interest](5e357d9e-6717-4091-a7db-fe43bdbdab1d.md) · *ft*
 - [FT Crossword: Number 17,076](6cf3a748-9b3d-4565-abbe-593191754116.md) · *ft*
+- [FT Crossword: Polymath number 1175](4b2f21ab-6580-4283-97ba-37fabda062f4.md) · *ft*

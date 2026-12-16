@@ -1,6 +1,6 @@
 # 2022-04-23
 
-31 articles · [April 2022](../README.md)
+32 articles · [April 2022](../README.md)
 
 - [EU approves groundbreaking rules to police Big Tech platforms](031bba2b-87de-4adf-8cd7-a86a6e9b0b54.md) · *technology*
 - [China’s Covid strictures scupper hopes of property revival](af1c2dfb-5d37-4475-9c6d-1edcb7836ba8.md) · *ft*
@@ -30,6 +30,7 @@
 - [Sterile debates over university expansion miss the point](eadc2df5-9f86-48ec-80b1-950e2d30146c.md) · *ft*
 - [UK crackdown on CBD upends rapidly growing market](e4e9d7f5-09d5-429a-bdd1-8d1a35ba6cf9.md) · *ft*
 - [Von der Leyen seeks to deepen military and tech ties with India visit](cef0d3ae-37ff-4986-b925-caedde55d4df.md) · *technology*
+- [Turkey blocks Russian armed forces’ air route to Syria](559a6d83-feae-4d3f-9b31-28c36d308edd.md) · *ft*
 - [Ares backs two bidders for Abramovich’s Chelsea FC](259c9208-b31a-4477-8d6c-96528f73ba4c.md) · *ft*
 - [Zelensky lashes out at Kremlin as he announces Blinken and Austin visit](2ecc458c-5e7f-4dab-99aa-fea8023475c4.md) · *ft*
 - [Cute-washing, sexism and Japan’s bid to attract women to fast food](c9675167-8e9d-4981-9274-5dd47992dcac.md) · *ft*

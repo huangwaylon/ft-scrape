@@ -1,8 +1,9 @@
 # 2022-05-10
 
-108 articles · [May 2022](../README.md)
+133 articles · [May 2022](../README.md)
 
 - [Putin takes the salute at Moscow’s Victory Day parade](7e6ca48f-2494-471b-b5a2-8ec110378f14.md) · *ft*
+- [Palantir: built for bad times (but maybe not these bad times)](e28a626b-303c-46ae-a0a1-b077b5ed6521.md) · *lex* (technology)
 - [Nervous South Koreans seek ways to counter North’s nuclear threat](b0cf218f-d893-40aa-9994-0d3ce8e4adc5.md) · *ft*
 - [Book review: Davos Man by Peter Goodman](43dbcb94-1704-49c0-9b84-655314a78744.md) · *ft*
 - [The rich have always craved status symbols, from peerages to spaceships](a9273507-3c1d-421b-ba38-d663804f9996.md) · *ft*
@@ -16,24 +17,35 @@
 - [Letter: Nato enlargement would ensure safety of Finns and Swedes](604c9509-e4dd-48c7-ac80-72afd635a1a7.md) · *ft*
 - [Bored Ape creator’s next windfall: selling land in an ‘open’ metaverse](494b7749-5491-459a-8da2-02e480d139e0.md) · *markets* (technology)
 - [What is a ‘softish’ landing?](88a1facd-bb37-4bbe-b8d6-f06a418186c3.md) · *unhedged* (markets)
+- [You are what your real fed funds rate says you are](dc8c38f9-d1f2-4340-bee4-81141244a283.md) · *markets* (equities)
+- [Tiger Global hit by $17bn losses in tech rout](caa49a44-18a3-4e51-9dfb-aad61767fe25.md) · *markets* (technology)
+- [New Zealand’s jobs law will cause ripples beyond its shores](eb94b023-8fb7-4228-97d9-876ad063e86e.md) · *ft*
 - [Sinn Féin’s historic victory](71a1cd6e-00ff-4ced-abd7-13d737b9d2e5.md) · *ft*
 - [How to look classic — but not staid](2f00c91a-894a-4994-ac8b-0554e8e33c9c.md) · *ft*
 - [We need to talk about money](74f0875c-c13b-4b16-aef8-cb3409a92f56.md) · *ft*
 - [The enduring fascination of the ‘power spouse’](a04df35e-e539-4688-95a0-2fb98cccd489.md) · *ft*
 - [Emerging markets hit by ‘toxic’ mix of rising rates and slower growth](086b5f4a-59f9-42d0-85c1-44d4f60cf9b0.md) · *markets* (equities)
+- [Flash floods in ‘gateway’ port Durban add to South Africa’s economic woes](4d2de447-3c75-45e0-8b1f-b1c43ae1b8ce.md) · *ft*
+- [Capital Group ETFs to be included in new SEI model portfolios](fb66ad23-83aa-49f7-9f8e-dd06846c9959.md) · *ft*
 - [Do I have to use my estate agent’s chosen mortgage broker?](1b12cf7c-00f5-4942-99b2-c7f48340b781.md) · *ft*
 - [How can I scale up my side hustle?](722f16aa-b53e-4f5a-ac0f-1d6e1df2d23d.md) · *ft*
 - [Sinn Féin’s historic victory](46f7f013-6658-463d-9556-ce5ca3356cdf.md) · *ft*
+- [Fear and gloating in Milken’s shadow](aa6b8657-87b3-4e26-93a4-e4ae595f5b37.md) · *markets*
 - [Andy Warhol portrait of Marilyn Monroe sells for record $195mn](876ce292-e6cf-427e-a0c1-83837de792b3.md) · *ft*
+- [Money Clinic Podcast: How can I scale up my side hustle?](c4bce2fe-6027-447b-ae85-fd9f23ac8228.md) · *ft*
 - [The postmodern age of investment](8ffed464-ef43-4dcb-babc-39c995e8cc8c.md) · *alphaville*
 - [EU sanctions stalemate revives majority voting debate](ce48d640-0370-4e81-b9d1-e3acbb3847c3.md) · *ft*
+- [Wall Street rally fizzles as inflation fears stalk markets](ec4ff5ea-f3cc-442d-acdf-6ae16f9126c3.md) · *markets* (equities)
 - [Further reading](0b2d8295-bc3f-4109-a66f-c785a6312560.md) · *alphaville*
 - [Centrica bullish on profits amid calls for windfall energy tax](3f7e83e0-1752-413b-a6d4-6f2bc113ab18.md) · *markets*
+- [We miss crucial differences in UK electoral behaviour using the term ‘Bame’](89cdf319-9a14-4556-ad7a-e5422e731a8c.md) · *ft*
 - [Iran’s Raisi cuts back on bread subsidies](15c77929-395a-4f28-a09e-c74c7c46a2ab.md) · *ft*
 - [Shrimp to Whale by Ramon Pacheco Pardo — how South Korea became a powerhouse](1d6ee09f-138c-4ac2-b92f-eba00171bb92.md) · *ft*
 - [Citi, BNY Mellon and Wells Fargo invest in crypto tech company](2119ee69-e5d9-41ac-b443-3f74a14e73e8.md) · *markets*
 - [El Bagholder strikes again](0da21b10-bfff-4efc-9c7c-1711bdba34aa.md) · *alphaville* (markets)
+- [Nintendo announces unexpected 10-for-1 stock split](de0cc42f-466e-4033-8b53-4dc0cb06b1bf.md) · *markets* (equities, technology)
 - [Queen’s Speech: Boris Johnson pledges measures to support UK economy](9a62d2f9-27e3-4374-afde-0014871fb2f6.md) · *ft*
+- [Pfizer to buy biotech group Biohaven for $11.6bn](ea9bb9bc-b5ec-4278-ab42-1f5f14a1a76f.md) · *ft*
 - [Why I’ll always love a wine bar](b32501a8-c415-400f-ab52-e2354b46404d.md) · *ft*
 - [Selling dirty assets doesn’t make a portfolio clean](508dd723-a7ed-4041-8c66-0dbdcfb27968.md) · *markets*
 - [Could TV shows based on games be better than films?](b9a1f388-1b38-4f78-8c9b-f827dde8ac7d.md) · *technology*
@@ -43,6 +55,7 @@
 - [The US church and state divide is now dangerously blurry](e2b328ed-3425-45d1-8301-aa4105b75878.md) · *ft*
 - [Prospect of Russian cyber war may have been ‘overhyped’, says UK spy chief](d5657df5-a962-4acf-b0bd-b892c6b15361.md) · *technology*
 - [US senator calls for tougher sanctions on Russian businesses](6f061fd6-0eb4-44c2-ba27-2bd14f1cb2ae.md) · *ft*
+- [Powering electric cars: the race to mine lithium in America’s backyard](dd6f2dd0-1dad-4747-8ca4-cb63b026a757.md) · *ft*
 - [Joe Biden reinforces support for Fed’s effort to tame inflation](5c29e562-eb41-4fc0-b3b1-f6e3f4a9e9fb.md) · *ft*
 - [Stellantis chief warns of battery shortages as carmakers switch to electric](e64179ec-f84c-40ff-9e8a-f85bd5994692.md) · *ft*
 - [Panmure Gordon posts first profit under Bob Diamond ownership](83e3c5e4-407a-40f0-8e8d-79a23fca9a61.md) · *ft*
@@ -55,11 +68,15 @@
 - [Runtime error: stablecoin not found](83df00c8-c95f-497b-bf17-2c3f6816b019.md) · *alphaville* (markets)
 - [Warhol/art: Shot Sage Blue Marilyn loses edge as inflation hedge](63033af1-c0ed-4775-a9a6-59b8ce34fb33.md) · *lex*
 - [Philip Morris/Swedish Match: nicotine alternatives in vogue for a smokeless future](634ca6cb-b651-45e7-a3c9-f29e6c6592e5.md) · *lex*
+- [Regulator to force UK banks to offer scam victims compensation](aabeea7a-324c-4850-a91d-fc41aa6d8802.md) · *markets*
 - [Conversations with Friends review — earnest Sally Rooney adaptation is no Normal People](7622e022-0561-4483-b5f2-5dfc6da90459.md) · *ft*
+- [Bundesbank boss calls for July rate rise to tackle ‘disturbing’ inflation](fcd3f16e-e723-4da7-92cf-7a26d8f95d38.md) · *ft*
+- [TV production group Banijay to go public via Spac](b39e27eb-1f18-4d93-abcd-98f261d1307c.md) · *markets* (technology)
 - [Roe vs Wade reversal would be ‘very damaging’ for economy, warns Yellen](a39475c6-5196-4c0f-b738-2bd8e8a84507.md) · *ft*
 - [A soft landing in the US is possible but unlikely](1b71d690-86a9-4315-ae67-57876acc6161.md) · *martin-wolf*
 - [Unite fails to win recognition at FCA days after calling first strike](31bdd112-02f6-4a8a-90d0-7565162510d5.md) · *ft*
 - [Iran upholds death sentence for Swedish researcher](579c3666-db3c-4e64-bd28-74190375b691.md) · *ft*
+- [Pfizer: drugmaker puts Covid cash to work](e27c68fc-e0f0-4143-8a11-ec6e6d21ab92.md) · *lex*
 - [Elon Musk speaks to the FT](50d2861e-fdeb-487c-b052-f2021558e87d.md) · *ft*
 - [A legislative agenda that favours ‘red meat’ over real reform](55da81bc-079f-4668-9613-b06eb6e1e6c2.md) · *ft-view*
 - [Electronic Arts and Fifa end video games partnership after 30 years](343153a1-87fe-4221-afaf-151b9d271590.md) · *technology*
@@ -69,6 +86,7 @@
 - [Elon Musk says he would reverse Donald Trump’s ‘morally wrong’ Twitter ban](2bf4e8db-e35c-40fd-9fdc-bfff6745e90f.md) · *technology*
 - [Queen’s Speech: a guide to the UK’s new legislative programme](304cf92e-1b29-4049-bab7-f6640486bca4.md) · *ft*
 - [BlackRock warns it will vote against more climate resolutions this year](4a538e2c-d4bb-4099-8f15-a28d0fefcea2.md) · *markets*
+- [CVC pushes back IPO plans amid market turmoil](f159072f-175a-40f9-9268-a1aacc4233ad.md) · *markets*
 - [Coinbase trading volumes plummet as ‘crypto winter’ sets in](7587d510-894a-4b1c-8923-b9711e3ce4d1.md) · *markets* (equities)
 - [FirstFT: Musk says he would reverse Trump’s ‘morally wrong’ Twitter ban](dbe9b620-78bb-4f4e-8c0a-6f203ea103e3.md) · *martin-wolf*
 - [Tech’s post-Brexit law and order](3d524140-fec4-4d9c-99bf-4a76667e892a.md) · *technology*
@@ -76,11 +94,16 @@
 - [Letter: US oil majors must be part of the energy transition](3340a89a-4c6a-4ef3-b62b-6c3b7b86052d.md) · *ft*
 - [Letter: The UK national resilience plan can be a role model](223bf84b-f168-4201-a967-92e60e72672d.md) · *ft*
 - [Letter: Son of an Allied airman dishes out some flak](b5c01bbe-0d3a-42ef-a5ab-aa568df320ff.md) · *ft*
+- [BoE must raise rates to 2.5% next year to curb inflation, says think-tank](c77310d3-54c9-4410-8dd0-d576f0131b9c.md) · *ft*
+- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](0a3f7bf6-d32b-4542-9546-4f9a1c57f71b.md) · *ft*
 - [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](183037ac-3a50-48c3-aa30-981eb914cdee.md) · *ft*
 - [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](249f057a-837d-4217-9f60-1cb6021724dd.md) · *ft*
+- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](2d6adf59-a1d4-46b7-b244-ddf3b5431a45.md) · *ft*
+- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](38167ba7-585b-4f2a-9c7d-1f9d8907e158.md) · *ft*
 - [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](3a644794-172f-44aa-954d-d3b69ca342fb.md) · *ft*
 - [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](3bb2e77a-094e-4f51-9923-fda55f0af109.md) · *ft*
 - [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](4a14af46-edce-4654-b0a4-7a9d5c66a870.md) · *ft*
+- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](4c60beb1-094c-4b33-87b3-bdc7750d709c.md) · *ft*
 - [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](52669965-438e-47d3-a13a-7d462aa3bd6c.md) · *ft*
 - [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](53885841-5b10-4e98-a621-c6dd768dd5cf.md) · *ft*
 - [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](5a1f9318-4569-483d-aa62-5be69d1f957a.md) · *ft*
@@ -90,8 +113,10 @@
 - [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](6aff660e-6fcf-4ee4-a1e5-f05a8715cf24.md) · *ft*
 - [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](70893222-43bf-4dba-8247-d439b5ff151f.md) · *ft*
 - [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](80df490b-3c15-4dd6-9adb-351f89aa5695.md) · *ft*
+- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](86d92d25-8fe3-4c64-87f9-e4d12a357830.md) · *ft*
 - [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](91bbd523-e94f-4e62-a17c-a931cb741b4d.md) · *ft*
 - [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](98144f01-0fd2-45ea-97dc-90f8c44a23a7.md) · *ft*
+- [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](9c5c9c7a-b73b-4fac-ac11-bc72eb6e135f.md) · *ft*
 - [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](a19d0362-405a-4304-8bc2-75a072808f29.md) · *ft*
 - [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](a846400e-2ce4-49ef-930e-bd15e7df56c1.md) · *ft*
 - [Live news updates from May 11: US inflation stays elevated at 8.3%, Moscow says it is open to annexing Ukraine’s Kherson region](b86a8a2a-9319-44c3-8f1f-37fa3ddca7dc.md) · *ft*

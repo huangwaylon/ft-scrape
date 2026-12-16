@@ -1,6 +1,6 @@
 # 2022-05-19
 
-79 articles · [May 2022](../README.md)
+135 articles · [May 2022](../README.md)
 
 - [China’s chaotic regulatory crackdown reflects splits among policymakers](3a21d88c-1d63-497e-ad10-aa7a5b14052f.md) · *ft*
 - [What companies really want from executive courses](0eda49c0-0f64-495f-a056-60885e41ac62.md) · *ft*
@@ -10,6 +10,7 @@
 - [A style odyssey in Morocco](035e74e1-5a3a-480d-a427-140ff97f3e5c.md) · *ft*
 - [Letter: Why the election of Hong Kong’s new leader is jarring](13804462-d116-4df5-b957-541294ab54ce.md) · *ft*
 - [Letter: It’s hardly surprising New Yorkers shun the subway](0e3d6db6-0ffd-4668-a8f9-ad5fc9d9b00e.md) · *ft*
+- [Rapper Lupe Fiasco: ‘It’s my job to shine light and expose the dark side’](93535a24-5c90-43ee-bb16-58df6ef6dbb9.md) · *ft*
 - [Further reading](e7d25b2b-ad20-4831-8e13-e01332486787.md) · *alphaville*
 - [Sweden ‘must cut ties’ with Kurdish militia in Syria, says Turkish envoy](d4fbc603-dae5-4a65-8c8f-093d6f8da918.md) · *ft*
 - [Punk reflections: ‘It was as if pop culture had gone back in time with a pair of scissors’](1c62345e-fd38-4b3f-a6e7-02dc6dd6eeaf.md) · *ft*
@@ -18,65 +19,120 @@
 - [Death of the master stockpicker](fcf7a6d2-f368-4322-9913-2084226c24bc.md) · *ft*
 - [There is a moral case against crypto](446e0e6a-6858-4e33-a6cf-8c2e302dc75d.md) · *markets*
 - [The Russian network helping Ukrainians flee the country](33cf825c-da9e-4464-81a7-3bba31f5be8a.md) · *ft*
+- [Twitter deal leaves Elon Musk with no easy way out](7fd36ef6-b29f-45a3-91ed-172459110879.md) · *technology*
+- [So long, 60/40, and thanks for all the returns](faf91453-7d3d-4327-8cb6-127b784a27a0.md) · *alphaville* (markets, equities)
+- [Ukraine’s nationalists and the Azov battalion](9f9a7aee-04e7-45ce-871c-f5d157e08d08.md) · *ft*
+- [U-turn on audit reform is bad for British capitalism](7afea69e-c924-4863-a595-a45cbfba419e.md) · *markets*
 - [Marsh revealed in oil pipeline project shunned by leading banks and insurers](597a2b01-fb54-4fd3-b326-dadf52dc250a.md) · *markets*
+- [Shuttle company Blade Air Mobility swoops on luxe Riviera helicopter routes](d52dcb00-d1c5-4c50-8a5f-26aebe9c8ca2.md) · *ft*
+- [Crackdown on buyout deals coming, warns top US antitrust enforcer](7f4cc882-1444-4ea3-8a31-c382364aace1.md) · *markets*
 - [Is Wes Streeting the saviour Labour desperately needs?](9f846dcf-68f7-4b21-864d-070de48eaea7.md) · *ft*
 - [US companies boost capital spending to tackle supply bottlenecks](fb96c1b0-340e-4dcd-b2c9-2dd2fc80e2af.md) · *markets* (equities)
+- [Behind the Money is back!](1744e9ec-ec8c-4209-821b-02b70debd4fa.md) · *technology*
 - [Wall Street stocks dip, Treasuries gain as investors seek out safe assets](76641a09-cfbc-4aa8-89c2-5aaa83df594b.md) · *markets* (equities, technology)
 - [Behind the Money is back!](49137706-aa2d-407c-bda2-020bfff17c0a.md) · *ft*
 - [Elon vs ESG](4c126ea6-32a1-4e30-9c53-32982095effc.md) · *alphaville* (markets)
+- [Joe Biden bids to boost alliances in Asia and affirm commitment to region](2757f49b-e706-431f-af75-60239670dfe7.md) · *ft*
 - [How to pay for Russian gas without breaching sanctions](5d38e46e-fcf0-4e4c-b7bd-ce55d51d1ee6.md) · *ft*
 - [Nowhere to hide](178d9c3f-1167-47d5-ac1e-2593da94f433.md) · *unhedged* (markets)
+- [Brookfield strikes £4bn deal for UK’s HomeServe](865ab7cd-97e0-4096-a145-8645420a680e.md) · *markets*
 - [EasyJet optimistic about summer as leisure travel demand picks up](58f4c0a4-b1d7-4f44-92ee-e7ba99977495.md) · *ft*
+- [UAE’s Sheikh Mohammed takes power as dynasty speculation swirls](1138c033-d2ce-444b-8988-01926a8dfe83.md) · *ft*
 - [Google’s Russian unit to file for bankruptcy after seizure of bank account](9f4faa67-9057-4270-9e8c-f247ffc21f78.md) · *technology*
 - [China bull Baillie Gifford warns of growing threat to foreign investors](2a6850d0-44c2-4c1c-900e-255ade0fa944.md) · *markets*
 - [Smartphone makers cut back and Son changes tack](fbf06389-e3db-4e52-ad63-ce3477418753.md) · *technology*
+- [Upcoming by-elections are fertile ground for the Labour-Lib Dem informal pact](99a7a2bc-9461-4e3a-b623-c5fae44da5fb.md) · *ft*
+- [Inflation and the economics of belonging](4df218c4-329e-427e-9db7-2f1a37aa43c8.md) · *ft*
 - [Sweaters that put a spin on destination dressing](9c1f9f39-172f-4da8-afc5-e7034a89f185.md) · *ft*
+- [How we quietly ditched the idea of progress](3e1d4163-fbef-4e2a-8648-923b34e166d9.md) · *ft*
+- [The Elderflower, Lymington: a lot of chef time for your money](72ef04b1-8e0b-4859-bdfe-c1555cb2aac8.md) · *ft*
+- [Boris Johnson ‘unlikely’ to be forced out by partygate report](9fe9b264-29b9-4c9a-b701-207d6b2b3f26.md) · *ft*
+- [The recession session II](818edca4-d2d3-42be-9280-3a0692d9a51b.md) · *alphaville* (markets, equities)
+- [BA owner provides boost for Boeing with order of 50 737 Max jets](24764d38-399b-4f15-adda-d2b5969f0945.md) · *ft*
+- [The Innocents review — Oslo-set story of midsummer magic realism](ab923376-a634-40e2-8445-aad867d51a7b.md) · *ft*
 - [Angus Grossart, merchant banker, 1937-2022](5f9fa2da-68ff-414c-8560-8edec2a19899.md) · *ft*
 - [Benediction review — a vividly moving portrait of Siegfried Sassoon](6a7c7a6a-0da4-4292-9bbb-958507c5a988.md) · *ft*
 - [Sharp-witted Emergency is a riotous college romp with a twist](14658cfd-1f37-4031-aeb4-2696d9552a84.md) · *ft*
+- [Deception review — another film inspired by Philip Roth fails to excite](ee9baa13-bc83-4aaa-9275-1596005af9b3.md) · *ft*
 - [Cryptocurrency platform FTX expands into US equities market](8379f141-8b94-438e-8347-cb5ffdf003ac.md) · *markets* (equities)
 - [Artist Lonnie Holley: ‘I didn’t know that what I was doing was art’](a31fdfb5-db7d-49da-bb35-4cfb193cfc1e.md) · *ft*
+- [Jokha Alharthi: ‘It is dangerous to see fiction as documentation’](e442132f-13a5-4a16-aeee-a7f59d6a64d1.md) · *ft*
 - [US faces summer fuel price surge](0f036cb2-4457-4ef8-bc2e-0edf6c75b520.md) · *markets*
+- [Mercedes axes cheaper models in bid for luxury brand status](dd290f3c-f08d-45a1-a64a-16f66b6f1e1e.md) · *ft*
+- [Why Ukraine and Russia are fighting over a teeny island](9bac20da-ba8e-4b2c-bd98-6f1d6a0bb297.md) · *ft*
 - [Algorithmic pricing is both efficient and absurd](1fb2792a-c4e0-41b5-83bb-9e1912aa5275.md) · *ft*
 - [US records first monkeypox case since virus reported in Europe](67788d3d-cedd-465b-b7df-63524c98608d.md) · *ft*
+- [ECB orders banks to beef up ‘empty shell’ operations set up after Brexit](1631095a-4e5d-4840-87bc-2edbbbefb488.md) · *markets*
 - [National Grid defends move to limit UK LNG imports](790d248e-959c-4384-bae8-448c428790b8.md) · *markets*
+- [French waste and water tie-up risks rise to UK bills, regulator warns](e8396bfd-3426-4c76-a2b7-4cd7a922cafe.md) · *ft*
 - [Royal Mail warns of price increases to combat rising inflation](0ca3d04e-f6a8-4cc2-a687-c03e3029fe4d.md) · *ft*
 - [Boost to benefits is right way to help the cost of living crisis](f5fcf3b0-d15c-41a2-994e-9496e4b9014e.md) · *ft*
 - [Daimler Truck: heavy vehicle is engineered for weighty challenges](5900ad11-5bb7-4107-822c-6ee2e074c28e.md) · *lex*
 - [FirstFT quiz: the week in news](538ad4de-9373-489c-a3a6-85a291dec310.md) · *ft*
 - [City of London plans to reinvent Square Mile as ‘fun’ 24/7 district](5b3c11cf-716a-45d1-a668-8cccaf2cb89e.md) · *ft*
+- [McDonald’s sells Russian business to Siberian entrepreneur](84b71b22-7fb2-4b8a-ba67-f3f0736893ed.md) · *ft*
+- [Google: closure further impoverishes Russian tech, not Alphabet](c65f215d-e2ed-4e92-b218-3ab6e09dd43d.md) · *lex* (technology)
 - [Real Madrid strikes €360mn events deal for revamped stadium](0e7ce352-7d58-422f-93e7-d93895202e25.md) · *markets*
+- [Hot property: five homes for sale in Brittany, France](195c47dd-df7e-40b6-8544-1a444e9b41dc.md) · *ft*
 - [HomeServe/Brookfield: scouting for bids results in another UK buyout](80b45320-09e1-4b03-93d4-d0146188ff0f.md) · *markets* (lex)
 - [US Senate sends $40bn Ukraine aid package to Joe Biden’s desk](a1902da6-8352-4490-832d-f38458c5682c.md) · *ft*
 - [The Airbnb co-founder on his favourite things](92af0511-aabb-4f1a-b316-a5caae7c03c0.md) · *ft*
 - [Signs of UK government’s deregulatory agenda are emerging](4b2bd4c6-3891-49ba-9f98-a81ab381c352.md) · *martin-wolf*
+- [Israeli government in minority after MP resigns](a4f2a3f2-ec9e-41fa-b921-15374fb14bf0.md) · *ft*
 - [Joe Biden vows to protect Finland and Sweden during Nato accession talks](0f9c6e89-6311-4820-9c53-0cb131e982bd.md) · *ft*
 - [The Goldilocks crisis may have arrived for crypto](7e0e2e24-cb4c-4694-be86-5cad9fc26d3e.md) · *markets* (gillian-tett)
 - [Brussels to help EU countries end reliance on Russian nuclear fuel](fcce8ccc-31bd-4dab-8532-12cd0948fc5d.md) · *ft*
+- [Microsoft woos Brussels as battle over the cloud intensifies](8caa142c-8db4-44c9-a582-d327eb1b29f8.md) · *technology*
 - [Hungary’s MOL prepares to move away from Russian oil](87308996-a5a0-4e6f-acbd-7c69cc019e8c.md) · *markets*
+- [UK’s autumn Covid booster campaign could exclude most Britons](df603124-f669-45c7-9848-bbb6c0e7b532.md) · *ft*
+- [Northern Ireland’s DUP stakes its future on Brexit battle with London](1738957b-41d0-46f0-a8bb-fa7b3979dda5.md) · *ft*
+- [Pressure mounts on Sunak to cut taxes as living costs soar](44e9933d-0841-4a6f-8e8e-967b6a876a8d.md) · *ft*
 - [Reliance on Russian energy helps drive Europe’s uneven inflation surge](12d6afd7-5d9c-4225-b1b6-2de1380dd3d7.md) · *ft*
 - [THG rejects £2bn bid as Candy weighs up online retailer](f5e4e4b1-4cea-4638-89f5-5c14ba2bff5c.md) · *ft*
 - [Odey urges Shell to drop appeal against order to slash emissions](8d2c849a-1a6a-431d-a66f-a9223cd7f0f5.md) · *markets*
 - [Cannes Film Festival kicks off with Zelensky, Tom Cruise and African heroism](7056b0c7-70d6-422f-9dc5-4976ddef51e3.md) · *ft*
 - [Canada to ban Chinese telecoms Huawei and ZTE from 5G networks](2534ca85-b08e-4f78-88f3-c04770b41a02.md) · *technology*
+- [FirstFT: Biden dilutes Asian trade deal](32426068-3461-414b-87c4-b70dae7f5c33.md) · *ft*
+- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](08f71877-1c60-4369-86c8-6e8c5387928e.md) · *ft*
 - [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](0fc8f1a4-052d-4b53-8335-ba78052c78d1.md) · *ft*
 - [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](12acd517-ea79-4c20-8910-46132c03eebb.md) · *ft*
+- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](1a0b1f0f-b1a2-4b3c-b084-26735b570282.md) · *ft*
 - [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](23e3305a-e3ba-42c7-bc50-7d062e459da2.md) · *ft*
 - [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](335fd974-8e10-4f26-b9cf-bd6069b4a0bd.md) · *ft*
+- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](40617028-36c5-4ee3-81e6-4d002a86b30a.md) · *ft*
 - [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](583fd302-de95-4529-a1b3-44c7434d985a.md) · *ft*
 - [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](6072a261-e575-4740-9c09-00b81e017dae.md) · *ft*
+- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](68d9f87e-45e4-4916-b8c6-a21d1f8961ef.md) · *ft*
 - [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](75699ad4-b695-4913-871d-003f296cca7d.md) · *ft*
 - [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](7c4d3562-6109-47a4-bd05-e64ec02ef802.md) · *ft*
 - [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](8456fc23-fc89-464a-a724-bd97a6444a88.md) · *ft*
+- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](869d8d21-b86c-4098-b673-2035e56c388c.md) · *ft*
+- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](88df8af1-5373-4a05-98fb-dcd2c50e595b.md) · *ft*
+- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](8fa54702-99ca-4bf0-a0fa-18f4821a7cde.md) · *ft*
 - [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](a1e7cecd-c2b3-4172-932d-4ff6032d60c7.md) · *ft*
+- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](a503975e-fae8-43df-b4d6-bd14e41b8f51.md) · *ft*
 - [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](ac91d671-34da-487c-b721-855105e87b1c.md) · *ft*
+- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](b349fe44-a17a-4e91-befc-460f50f386d4.md) · *ft*
+- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](b97799b6-ccdd-4289-867b-20bb85403f30.md) · *ft*
+- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](bb19b01e-82a3-41e9-bb32-76801adbb770.md) · *ft*
 - [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](bd689130-711a-4775-a305-dd89dc8e1d20.md) · *ft*
+- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](c42dfdbc-989d-4318-a2c6-633a9241fbd2.md) · *ft*
+- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](c932674a-f5d5-4512-9a50-1bd2eaf46176.md) · *ft*
 - [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](d2f1531b-4619-414e-8434-1b0843bdcbf5.md) · *ft*
 - [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](e7800243-baef-4c8d-9fa7-08f6383353e8.md) · *ft*
+- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](ebc4d328-b39b-4379-8b87-11e2d22f9a43.md) · *ft*
+- [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](f066fd8a-b71d-45a1-9a01-ebca9d66f87b.md) · *ft*
 - [Live news updates from May 20: Russia vows to expand military after Nato moves, S&P 500 sinks for seventh straight week](f931fa6b-f938-43d4-acfa-fc80b518761d.md) · *ft*
 - [Hinkley Point C costs set to soar by another £3bn, warns EDF](7cebc600-3bad-48f7-9b33-11fc7cedac32.md) · *markets*
+- [The hope for China’s tech ‘uninvestables’](b05278c1-6e3c-4385-b0d6-b474d1f31f30.md) · *technology*
+- [FT Crossword: Number 17,099](25e02cfa-c115-4836-8b49-f857467ca15a.md) · *ft*
+- [Letter: Universities could take lessons in efficiency](ffee3240-55bb-4c41-a314-7f4d227e9faa.md) · *ft*
 - [Letter: An intermediated form of CBDC makes sense](8cfb35f3-a9df-4947-9a1f-bb82cda8057d.md) · *ft*
+- [Letter: Wanted: a clear definition of an evil empire](75d92fd0-e2a5-4967-874a-2a7f358eb96b.md) · *ft*
 - [UK consumer confidence falls to lowest on record](de798aac-2162-42cd-baaf-2accf546762c.md) · *ft*
+- [Hong Kong’s Blindspot Gallery continues to break new ground](e4d59eed-9383-479f-aef7-d538c84490cf.md) · *ft*
+- [Imelda Marcos’s jewellery becomes art in the work of Pio Abad](169aff31-2c6f-497f-b60a-0d4704138b8d.md) · *ft*
+- [Para Site, Hong Kong’s most important art space, gains a new leader](e9164338-067f-4924-beff-c6a89b07ff0f.md) · *ft*
 - [‘The King of Kowloon’, Hong Kong’s disobedient graffiti artist, gets a revival](037724da-5a4d-4c6a-aa9c-6496dbc2e516.md) · *ft*
 - [South Korea’s museum boom is making up for lost time](137b72ce-dfee-458a-a283-4b6308990f3c.md) · *ft*
 - [Art Basel Hong Kong 2022](efd404fc-012c-4512-b538-ad8c477914d8.md) · *ft*

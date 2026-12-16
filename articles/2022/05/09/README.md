@@ -1,6 +1,6 @@
 # 2022-05-09
 
-116 articles · [May 2022](../README.md)
+142 articles · [May 2022](../README.md)
 
 - [What it’s like to ride first and only public robotaxi in US](1480e48c-000f-4370-99f1-7ace22668b00.md) · *technology*
 - [Letter: War makes Russia a vassal state to China and India](a0c26869-422c-4f3e-9b20-0017482f66b2.md) · *ft*
@@ -8,6 +8,7 @@
 - [Letter: How words conjure distant memories](d0279117-dc70-4079-80b8-22cdf0f46866.md) · *ft*
 - [Mukesh Ambani’s Reliance Industries steps up M&A in retail and renewables push](7859d08d-c3e0-4531-a01e-510abd6b8284.md) · *ft*
 - [Employers embrace workplace wellbeing](f9b30353-3089-4081-ae75-c1170c9bd4db.md) · *ft*
+- [Why our work trips are starting to look like holidays](8003a384-bc22-4ae9-b1c1-2c5452136cbe.md) · *ft*
 - [NSO Group keeping owners ‘in the dark’, manager says](3323ae3a-6ace-43f2-a6e5-c0ee9b65b6b9.md) · *technology*
 - [Business leader calls for emergency Budget to help UK companies](aa8a1cfd-69fd-4ede-817a-189e0ed23cac.md) · *ft*
 - [Web3 for beginners — a new realm with endless possibilities](f5e3bdb1-0ef3-4923-abd8-00e9297d3508.md) · *markets* (technology)
@@ -22,13 +23,18 @@
 - [Cloud computing powers the world’s financial exchanges](40e51620-3da6-4bc6-9d43-05236c7daa93.md) · *markets* (technology)
 - [Russia-exposed asset managers to shut funds permanently](a668ad3c-51d4-4dc7-ada4-0a5bfd3a96b2.md) · *markets*
 - [Ukraine war cuts foreign investors off from their Russian assets](99fd2a19-5e2f-460d-9fdc-1980eebf8b02.md) · *markets* (equities)
+- [Tension over Turkey’s 4mn refugees nears boiling point](06890cb5-db99-4eb6-b42d-75253e547d42.md) · *ft*
 - [The climate champions hoping to play kingmaker in Australia’s election](da670329-cadf-4786-b176-b9c336801109.md) · *ft*
 - [Nightmarish Netflix special Our Father about the doctor who played god](a41ba8cc-dbd4-4c39-af41-44ab5628f5d6.md) · *ft*
+- [Thanks but no Faangs — the folly of investing in acronyms](75f3ed84-62ae-4cb4-947f-bd7e75591481.md) · *technology*
 - [Elon Musk can learn from the changing fortunes of Snapchat](88e84946-5d75-47eb-8f58-e678f8c326d9.md) · *technology*
 - [Patronage and threats favour Lebanon’s Hizbollah in key election](cfa7b2bd-1e3c-40bc-bffb-078c9e20e9b3.md) · *ft*
+- [Big asset owners turn to external money managers as outsourcing swells to $2.5tn](3479c8dc-30fc-4d8b-90cd-1ef4f758c30b.md) · *markets*
 - [Gideon Rachman selects some of the best new writing on politics](34d17cfa-24dc-4215-977e-d27e475d2008.md) · *ft*
 - [Artsy CMO Everette Taylor: ‘I want to help democratise the art world’](ad07b98a-ca82-4ba5-8ead-cb1919d4d3f9.md) · *ft*
+- [Faroe Islands heads into turbulent waters with first sanctions against Russia](ce338699-238f-4a65-bce6-ee18b3dca773.md) · *ft*
 - [Not Lost — a thoroughly unconventional podcast about travel](0ebd15e0-7ec9-4409-a26c-3ccb760edd17.md) · *ft*
+- [The cost of China’s zero-Covid lockdown](6bcf1054-1525-4e6f-bee6-92ed26ae1e33.md) · *ft*
 - [Markets gloom looms large over Milken](3b136afc-ed17-431f-bfcf-4b791a464d0a.md) · *markets*
 - [Ferdinand Marcos Jr on track to win Philippine presidential election](8e1d7359-9efa-4921-9d27-88ff9d2d0b3f.md) · *ft*
 - [Europe Day vs Putin’s parade as sanctions talks continue](f2b946e3-aa12-4081-b7b3-44895c13a925.md) · *ft*
@@ -39,6 +45,7 @@
 - [Gaming the consequences of Keir Starmer’s beer drinking probe](b31a39cd-2ee2-4d77-9b2b-ea31e2afbaf7.md) · *ft*
 - [What the wealth therapist heard](26806bc4-ff1b-4c7c-b4b0-168486c64ab8.md) · *ft*
 - [The Fed has changed its message, but not the way you think](a56854c7-ffdb-4437-85fd-2ab1f96e0b23.md) · *alphaville* (markets)
+- [Toyota/India: emissions-cutting and sales goals have aligned](c7defb3b-e4d0-4583-b9cf-f37275a34e44.md) · *lex*
 - [Chess: world's oldest grandmaster, Yuri Averbakh, dies at 100](14cce122-4b53-42ac-bea6-f45e4f1a165d.md) · *ft*
 - [Can work offset wealth?](4b2ced4b-d85a-4b86-b0b5-13c80ac6fcfa.md) · *martin-wolf* (gillian-tett)
 - [A look inside TPG Rise Climate fund’s latest tactic](8ad18272-364c-4f8a-bfd4-8992135e7aa2.md) · *markets* (gillian-tett)
@@ -46,21 +53,32 @@
 - [Buffett-backed BYD’s shares drop after launch of pollution probe](ee9353d3-3a05-4e68-a183-5b70005b03fb.md) · *ft*
 - [WTO Covid patent waiver that no one wants to own](15c09842-4d0d-425e-b2ab-923b55b51f07.md) · *ft*
 - [‘We are now living in a totally new era’ — Henry Kissinger](cd88912d-506a-41d4-b38f-0c37cb7f0e2f.md) · *ft*
+- [Election puts Colombia on cusp of change](c19472f7-d4b0-4df7-a7bf-dc8db3e109dc.md) · *ft*
 - [Investors are too bearish about the US stock market](12103d3e-c13c-4a70-96e8-441d47f5ce76.md) · *markets* (equities)
+- [VW chief’s call for settlement to end war draws outrage from Kyiv](f8c2482d-c7af-4d7e-87e7-87562194250b.md) · *ft*
 - [Infineon/semiconductors: a quarter of good cheer does not eliminate prospect of slowdown](bf49236e-0baf-4d53-84d1-563a869aa58d.md) · *lex* (technology)
 - [Ukraine and the shadow of the Nazis](b5041bda-652f-4ae6-99c6-d832b8d19dfb.md) · *ft*
+- [Nudge limits, student ages, best for international business](b5638965-00d2-4af3-99e7-2690e49fb92d.md) · *ft*
+- [UK plan to deport refugees to Rwanda faces legal challenges](8523afd6-3ebb-49b8-a8dd-3f909a63f76f.md) · *ft*
 - [Keir Starmer vows to quit if fined for breaking Covid rules](d3cc2cd1-fcf7-43ca-b2f8-77de5f1b04c2.md) · *ft*
 - [BAE Systems and Rolls-Royce win £2bn UK nuclear deterrent contracts](5babc991-6c47-4e6a-afa9-2725c68cff4c.md) · *ft*
 - [Northern Ireland’s DUP rejects appeal to join power-sharing executive](27e4ce93-a0f2-4a22-a857-6b2bdd3dc324.md) · *ft*
+- [First Quantum to make biggest foreign investment in Zambia in a decade](6c732c76-ca95-4f4d-9941-4e5fc9c77dc9.md) · *markets*
 - [Witty, absurdist, exasperating — Jonathan Burrows and Matteo Fargion at Sadler’s Wells](7ea33b58-e973-4aa4-8a0b-50eb49e897da.md) · *ft*
 - [Conflict over dismantling US abortion rights poses a political challenge](2b3cc0b1-b8f5-4979-b0ff-e6fa29366b71.md) · *ft*
 - [Contract bridge: Choice of lines offers defeat or success — visualise opponents’ led suit to aid decision](249512b0-ecca-4120-ba25-400a700a2302.md) · *ft*
 - [A-B or not A-B? Why democracies struggle to innovate](77b2a588-ed8d-4bfd-872b-248ec28ec244.md) · *ft*
+- [Energy bills are an immediate crisis — and a long-term problem](285e77b5-0bfa-4169-9f82-17cbd8ddcc70.md) · *ft*
+- [Sri Lanka’s prime minister resigns as protests intensify](1ee451b9-17eb-4645-b9b6-4973bd4eb97b.md) · *ft*
 - [Pud it on the barbecue](e8d14ee2-fe7f-48d5-8ac2-266582735301.md) · *ft*
 - [BoE rate setter warns UK inflation ‘uncomfortably high’](5c8730a3-7fd1-48a7-94f0-80a312a0d6d6.md) · *ft*
 - [Britten Sinfonia enchant with Holst’s minor masterpiece Sāvitri](d9cafe00-9d1e-40b4-9516-ea8cbb44330a.md) · *ft*
 - [Study puts cost of halting Russian gas supply at 12% of German GDP](2f860359-7fa0-4b79-aa47-f5a55606ce33.md) · *markets*
+- [EU drops plans to ban shipping of Russian crude in face of opposition](a8635f3b-1f3a-45f9-adfc-0b82e51533d1.md) · *markets*
 - [Bitcoin falls below $30,000 for first time since July 2021](d2a9df43-1ea0-4fb2-9b02-4944589fd909.md) · *markets* (technology)
+- [Aviva chair hits out at ‘inappropriate’ remarks from shareholders at AGM](b12e7173-f9bb-42cd-9dfc-8b9e44a4cf33.md) · *ft*
+- [War can be a catalyst for courageous reform in Europe](95bd3e68-e968-4b8e-bf1d-f91f4d8ff553.md) · *ft-view*
+- [Philip Morris International nears $16bn deal for Swedish Match](a7005665-4a48-4f28-99cf-9c74fb470cc6.md) · *ft*
 - [EU crypto proposals cast shadow over digital assets industry](34c273bb-16df-4783-a79a-587c22d1e451.md) · *markets*
 - [UK government authorised payments to Saudi royals to secure military contracts, court told](605cc071-4f78-42a1-8f04-da52ff3023b0.md) · *ft*
 - [Shaftesbury/Capco: West End landlords to combine in all-share deal](a2020d16-4f14-472e-869c-c03b2f307c35.md) · *lex*
@@ -75,7 +93,9 @@
 - [UK Treasury looks into replacing capital spending allowance](cd07e9f5-01b0-4ed1-913a-d21b1015d930.md) · *ft*
 - [Gupta’s GFG faces insolvency hearing after Credit Suisse ends settlement talks](28877985-a308-4d7b-8b8d-55165a4b7e51.md) · *ft*
 - [Fed warns sharp rise in interest rates poses risk to US economy](0dafe9f5-84f0-41b4-8a3c-190ee2a54781.md) · *markets* (equities)
+- [World on course to breach global 1.5C warming threshold within five years](6f73668d-ce55-4e23-a8a7-340e316f555c.md) · *ft*
 - [UK plans law to tackle protests at ‘key national infrastructure’](6e6f9e49-403c-4fab-b78d-1e30edec5e51.md) · *ft*
+- [FirstFT: Global stocks suffer worst day since June 2020](daef0fd1-595a-4c4a-9eab-cd4d94752ff2.md) · *ft*
 - [Gay dating app Grindr to go public in Spac deal](ea7e3ad5-f3d5-46da-877d-571c0c337394.md) · *technology*
 - [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](06e6b83a-6490-4de1-924e-be81bd97d039.md) · *ft*
 - [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](08849d93-e2ea-4679-9691-0d9083c9cece.md) · *ft*
@@ -102,19 +122,25 @@
 - [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](8a9c02ea-33aa-4a0c-a724-892fd08a6f0b.md) · *ft*
 - [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](97d4579d-f6d6-4cef-a046-12ebf359cda5.md) · *ft*
 - [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](9a3cfde7-6090-4c09-803f-c482befb0dc2.md) · *ft*
+- [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](a6c8c45c-6f17-43b5-ba7d-09f179a0395e.md) · *ft*
 - [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](a763d676-080e-4158-8fec-9f8b409d671e.md) · *ft*
 - [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](b1cefc02-1076-4ba7-946d-b407e0905b36.md) · *ft*
 - [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](b3c3ddba-d5cf-488a-b3fc-6bfbe5c8b61a.md) · *ft*
 - [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](b401aa56-68b7-4b0b-9c34-7af43090e4fe.md) · *ft*
 - [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](b9892b17-0bab-4933-a882-3e89e369a87a.md) · *ft*
+- [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](bbb1e897-fee9-44ce-8b7c-5e8800ac28c9.md) · *ft*
 - [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](c0d4f9f2-68c4-4fcf-ac36-d17852b22f9a.md) · *ft*
 - [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](c7977bdf-ec30-43b5-ba49-be8815f0d8c2.md) · *ft*
+- [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](d439e6cf-c665-4bb6-9c93-019377e6c8d1.md) · *ft*
 - [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](d7f637ae-1d0d-446b-9d86-f7dbfbbf4fdd.md) · *ft*
+- [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](e230eda0-e886-4eb0-882e-7d146bffc7bd.md) · *ft*
 - [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](ec394e25-4075-4e84-8ffb-07ada7bf1187.md) · *ft*
 - [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](ee6ddfaa-6ff1-4c5a-8776-d7afd3eb4350.md) · *ft*
 - [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](fe62800e-7b18-4f82-bd43-4e8fb8e70153.md) · *ft*
 - [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](feca643e-385e-4dd3-a2b4-13b9ddef7668.md) · *ft*
+- [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](ff8bc52b-e1cd-4c11-b662-303ff94e7478.md) · *ft*
 - [FT Crossword: Number 17,090](1e59224e-4729-4cc6-95c0-5d4ba715792f.md) · *ft*
 - [12 glorious highlights in Tokyo’s constellation of starchitecture](f2674138-a2e9-42e7-bb3f-222b3c04aeaa.md) · *ft*
+- [Kishida sales pitch for corporate Japan faces toughest test at home](2d6258f4-e85c-44dc-800e-9769b744abb2.md) · *ft*
 - [UK’s rising cost of living puts brakes on consumer spending](fc86f7cf-fd82-42d8-b935-4ef2d849bff9.md) · *ft*
 - [Sajjan Jindal’s JSW makes $7bn bid for Holcim’s India businesses](9aafeca7-0ee9-4be1-bbed-49812f5a6584.md) · *ft*

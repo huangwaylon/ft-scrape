@@ -1,0 +1,73 @@
+# 2022-06-02
+
+69 articles · [June 2022](../README.md)
+
+- [Taiwan’s opposition tries to claw back America’s trust](84a80906-5bb5-44b0-867c-4c4894af0af8.md) · *ft*
+- [Meta: Sheryl Sandberg exits the metaverse](a8f89315-a6a0-4148-ac54-18925e5d7cf5.md) · *lex* (technology)
+- [Who would want to work for the airline industry any more?](5c8142ed-5a72-4de8-bf89-a6d6323a8b4f.md) · *ft*
+- [How the Queen built a 70-year reign on duty and detachment](22230199-1d06-434d-8fb1-c8457a35ecdd.md) · *ft*
+- [What the royals eat](58cc7195-4f00-4070-b741-f4d1a0948905.md) · *ft*
+- [Deutsche banker takes over asset manager in the eye of an ESG storm](9ad68424-231b-4edc-9d88-d29ceebd4db0.md) · *markets*
+- [Fine dining faces its dark truths in Copenhagen](a62a96b8-2db2-44ec-ac80-67fcf83d86ef.md) · *ft*
+- [The project that marks a blemish in Finland’s dealings with Russia](ca4e06e7-6a24-459a-bf1f-56146bfe55d2.md) · *ft*
+- [Stakeholder capitalism is ‘not woke’, says JPMorgan’s Jamie Dimon](14fcf2be-067d-49e3-ae6d-814dd6a35abf.md) · *markets*
+- [Insurance ban to tighten squeeze on Russian oil shipments](56379aac-674d-49ca-9574-e2feff3d4a8d.md) · *markets*
+- [Renters squeezed by higher housing costs and utility bills](3d2aba5d-df8b-46f2-8255-063c85300653.md) · *ft*
+- [Further reading](22edbe0c-575c-41a9-b013-51328250b25a.md) · *alphaville*
+- [Amy Adams stars in a sensitive staging of The Glass Menagerie](3394242a-b0ad-485b-8a15-deb3485fa1c4.md) · *ft*
+- [Russian business hit by tech sanctions](3267544c-b82b-4b80-bb07-e9581fc34f44.md) · *ft*
+- [Tell us your views about parking apps](04aff178-2fe6-4aae-8c0e-0a18a729d579.md) · *markets* (technology)
+- [Retrospective marks William Turnbull’s centenary](48022c01-be73-43de-b19b-18b387f46adc.md) · *ft*
+- [Why does Ukraine need longer-range weapons from the US?](ed20f1ec-f655-4f21-be79-f02646838824.md) · *technology*
+- [A jubilee year for the state pension?](1fdd5507-41fb-4d7b-8cc9-7d4876c531e0.md) · *ft*
+- [Hedge funds turn more bearish on stocks even after rough start to 2022](5b50ffb2-4310-4c88-80c9-f2db7420e733.md) · *markets* (equities)
+- [KraneShares launches electric vehicle ETF in Europe](b354992e-3a54-4e0e-a18b-edc48a1f8af0.md) · *markets*
+- [Joe Biden fights to close ‘credibility gap’ on inflation](013877fc-334e-4c4e-8f70-991b5f1b7b47.md) · *ft*
+- [Covid, burnout and low pay: the global crisis in nursing](402df6ca-5098-40ca-9cc8-bae331c39398.md) · *ft*
+- [Boris Johnson accused of ‘watering down’ ministerial code](c239ec12-25d4-4653-9e91-7464c8b1aef9.md) · *ft*
+- [Russian business hit by tech sanctions](515d5565-a74f-4921-abed-e4d17fc26a7a.md) · *ft*
+- [Poverty and inequality drive change in Latin America](2a0ff4c1-bfed-4d83-9fe9-22fda6ec852d.md) · *ft*
+- [Private equity meets bear market](4e0f1691-368d-4d02-a373-69fdf661b0b7.md) · *unhedged* (markets)
+- [China claims Covid victory in Shanghai despite recession risks](655992bb-d62a-400d-8305-fa482aae53b8.md) · *ft*
+- [WHO says North Korea’s Covid outbreak worsening despite Pyongyang’s claims](4b3b2ef1-e45f-4e97-8e45-7dd74584161c.md) · *ft*
+- [FirstFT quiz: the week in news](0a7b6821-22e6-4570-b0f5-7bb4e997ca85.md) · *ft*
+- [CityFibre secures £4.9bn debt raise to roll out broadband to 8mn UK homes](8de5e727-4031-4e95-b7ac-338f932e5f55.md) · *ft*
+- [Tech sell-off: record fundraising has given start-ups breathing space](a61ce1a4-f0fa-4601-923f-a42f8f09dd61.md) · *markets* (lex, technology)
+- [Is BookTok set to revolutionise the publishing industry?](79d277cb-5006-470e-84ca-24831ab6396e.md) · *technology*
+- [You Made a Fool of Death with Your Beauty — Akwaeke Emezi’s reinvention of the romance novel](85fa2df6-508f-4a9a-b4b1-b6dfdca8659f.md) · *ft*
+- [Adevinta: classified information points to a poor ad hoc outlook](473159cb-8acf-4df5-aeb7-3dd3b64bedb0.md) · *lex*
+- [The cheap, green, low-tech solution for the world’s megacities](088f544d-2f7e-404a-9a19-43f1fda24ffa.md) · *ft*
+- [How domination and submission define our relationship to food](61f1c8bd-9523-4c4c-a8ff-04a635c2a614.md) · *ft*
+- [A regulatory shake-up that would give central banks too much power](b46fceab-7bf7-4a0c-8efe-341313cd5d65.md) · *markets*
+- [Amazon to close China Kindle Store after losing out to domestic rivals](fef10380-3828-45ee-b636-d8fb0ff6672d.md) · *technology*
+- [French diplomats strike against loss of status](d3347fb0-d367-4f26-9645-dee8b7105154.md) · *ft*
+- [The west is starting to feel Ukraine fatigue](80faf9af-d11f-476f-8fc7-88d2c28e3620.md) · *ft*
+- [The Camera Is Ours — an engrossing celebration of women documentarists](89f678ec-3ba2-40d5-a93d-f8996e9a8518.md) · *ft*
+- [Don’t expect fuel prices to come down anytime soon](decb9217-1883-4e42-85e5-671ee4582749.md) · *ft*
+- [JD Sports: Cowgill’s exit will be a fitness test in a consumer slowdown](3f41d24e-2c3b-4c87-abd9-eba25d156ee0.md) · *lex*
+- [Men review — Jessie Buckley stars in a man’s-eye view of violent misogyny](9e3b0d39-7449-4a97-af82-6100dbb50475.md) · *ft*
+- [How the Conservatives can win back ‘Waitrose Woman’](4d907ce4-f74e-4c53-93c2-9e085ef1b7ec.md) · *ft*
+- [Ukraine’s fight for freedom exposes ‘sovereign Europe’ as a delusion](a0cb0186-6596-447b-b1e6-261704b3ff73.md) · *ft*
+- [UK anti-corruption chief warns on need for independent oversight of ministers](103a1d11-ad2b-4e3e-9b03-60a713be01c3.md) · *ft*
+- [Europe’s new defence bloc: Nordics and Baltics unite in face of Russian threat](c14eda06-5196-478d-b4ce-edae5716f3e3.md) · *ft*
+- [Weak economic outlook clouds Bolsonaro’s election prospects in Brazil](f56081d7-91f6-4efb-b147-0afcbd9e4019.md) · *ft*
+- [Opec agrees to accelerate oil production following US pressure](bb130bb9-4b75-4626-961a-2c1ed9b0e7f9.md) · *markets*
+- [Don’t look for the bullet holes](18e550ba-bde5-4721-b7e5-fd3ddfbb43be.md) · *alphaville*
+- [Travellers told to arrive at UK airports no more than three hours before flights](eb0fb94b-b120-40cc-a792-6aaef6655fcd.md) · *ft*
+- [Australia’s AGL Energy case shows the growing power of green capital](c8c8e920-3585-4597-bd7e-68149ba4b794.md) · *markets* (ft-view)
+- [Convertible bonds: growth darlings of 2021 smartly raised cash through hybrid securities](34ca58ce-2dfc-432e-85ef-e6d1d239d87a.md) · *markets* (lex)
+- [Ford to invest $3.7bn in Midwest US manufacturing amid electric vehicle push](501a49a2-3a8b-48af-b3c3-2879afe09608.md) · *ft*
+- [CBDCs now hold wholesale appeal for central bankers](3810bc35-b9da-47b2-93ad-2ec2899c869b.md) · *markets* (gillian-tett)
+- [Meet the women making mezcal with a truly feminist spirit](a7a6c144-64bc-474e-8c12-39741178ff45.md) · *ft*
+- [Police complaints data highlight widespread misconduct claims](d24e9405-e904-42b9-b383-a7048e778b97.md) · *ft*
+- [Trouble ahead as the world food crisis starts to bite](f41a1804-ba14-47fb-bdec-0a715a6ba4b2.md) · *markets*
+- [Cloudy with chance of hurricanes for Wall Street, bankers say](d740f61b-f9d4-49d8-9bed-209a47d1f535.md) · *ft*
+- [Microsoft blames strong dollar for cuts to forecasts](a7fc7edc-f719-4ac5-9290-27a7c9075b86.md) · *technology*
+- [Francis Maude lined up to lead review into UK civil service](ae8edc66-50e9-4c22-b37f-4ee508ef894b.md) · *ft*
+- [FirstFT: Biden urges Congress to ‘meet the moment’ on gun control](445a4b34-a4b4-48e0-ae55-0a39b0da5815.md) · *equities* (gillian-tett)
+- [Correction: Ted Baker](1adaf16a-7fe8-49c8-a5a4-5c4092662cc6.md) · *ft*
+- [Correction: Ukraine exports](9743d287-0831-4490-8849-bde6d6586db7.md) · *ft*
+- [Correction: Chinese and Russian defence expenditures](8883de83-82f7-4593-bd5f-e0f17f223dcf.md) · *martin-wolf*
+- [Letter: Raise corporate tax rates to cut the US fiscal deficit](8f428218-d4ce-43fd-9e6d-5dcf62903362.md) · *ft*
+- [Letter: America’s economy recalls pre-Napoleonic France](c8234d06-0a0b-4fda-b67b-2292b0ea8a60.md) · *ft*
+- [FT Crossword: Number 17,111](b11dcd70-ffe7-4d68-b76b-5f59c3977a03.md) · *ft*

@@ -1,0 +1,94 @@
+# 2022-06-01
+
+90 articles · [June 2022](../README.md)
+
+- [Letter: Unite pension plan had me choking on my porridge](1ae2cceb-b976-4dbb-bcee-e6e2366d59ab.md) · *ft*
+- [Letter: Winter could prove boon for London office landlords](c0400dab-b7c2-4897-982d-c1c10fb634d4.md) · *ft*
+- [Kishida capitalises on changing mood to shift Japan’s stance on defence](d08d6a19-8077-449d-b823-3d667baa308b.md) · *ft*
+- [Sri Lanka appeals for food aid as debt crisis worsens](c89a972c-df31-449c-a824-ba3ccd54a4da.md) · *ft*
+- [China’s exports suffer reversal of fortune as world shakes off Covid lockdowns](10784d1b-9fad-4426-91c0-8a1f0868e46d.md) · *ft*
+- [Why banning directors is a feeble fallback, even at P&O](ff4105e1-47dd-4d7d-90e3-01879cb290dc.md) · *ft*
+- [Cool of the wild: how to style it this summer](93749d9b-7b15-4bd2-bf7c-9b4d6c106f5b.md) · *ft*
+- [Letter: Let fund managers spend a day with Africa’s farmers](30081f20-1eff-49ba-a20a-ed596eaf98cc.md) · *ft*
+- [Letter: Recalling rightwing race theory in Fitzgerald’s novel](195a3db2-c013-4d0a-97ef-83b36e13350f.md) · *ft*
+- [Hungary’s Viktor Orbán and his ‘superbank’](98ae3e78-0390-44ba-b432-735983dcc3c3.md) · *ft*
+- [Behind the Money: A crypto vibe shift?](5eb4a26e-950e-4ca9-8cd5-5bffb0b25925.md) · *ft*
+- [Tether’s path to the spotlight](7e8fc738-0518-4863-9bc2-099661bc9914.md) · *markets*
+- [Regulators approve Hong Kong-China ETF Connect after long delays](2392fbd8-5ce5-482d-8c46-4719140b676c.md) · *markets*
+- [Diesel and gasoline supply crunch sets off sharp rally in crude oil market](792171d7-ae3c-469c-bac6-295fd217bd57.md) · *markets*
+- [Banks must respond to digital threats after Pandora’s Box moment](f657ab11-e4c1-43fc-b5e4-11091614ed0e.md) · *technology*
+- [To spy or not to spy?](c7991947-74d2-48e1-97ef-aa5bf4f731ce.md) · *ft*
+- [Cyber attackers: if you can’t stop them, disrupt them](ec0d2bb7-d135-4f63-b950-12b2ac44590a.md) · *technology*
+- [Mortgage boom as Saudis queue up to buy first homes](860a6cc2-2180-4339-9309-77559b896c64.md) · *ft*
+- [Can Africa grow without fossil fuels?](1e8c12fe-4823-41a1-8069-b6150876427d.md) · *markets*
+- [EY’s US boss quits after clashing with global chief of Big Four firm](c542ef9d-8feb-4640-a4e4-6b4594537368.md) · *ft*
+- [Simon Sadler: Blackpool’s block trade king](000e7489-555e-4ccb-b57e-b4c29d7a6284.md) · *ft*
+- [In charts: Industry leaders gain ‘false sense of cyber security’](ff12d540-8bf7-4d8f-af25-7d49c20a6342.md) · *technology*
+- [America’s shootings are a public health emergency](f2a85c29-e5fb-43bd-9ce7-c325051b11d7.md) · *ft*
+- [NSO’s cash dilemma: miss debt repayment or sell to risky customers](5ef90e5f-1220-4ed6-a650-985272eb0334.md) · *technology*
+- [What the battle between gold bugs and crypto bros tells us about commodities](f8d0befa-8601-450d-8a1f-0c66c37d2f33.md) · *markets*
+- [How to engage your grandchildren in investing](cbeffffb-5b39-4a7b-9a30-0267fd2e6bcf.md) · *markets* (equities)
+- [Indivior sees ‘huge opportunity’ for drug targeting cannabis misuse](35a31737-bb62-45aa-82a4-115d742374ab.md) · *ft*
+- [A history of majesty: the Queen’s portraits across 70 years](405af93d-6786-4519-ad0e-6b0c6e37e4b2.md) · *ft*
+- [Energy plants at risk in cyber power play](d4f26d59-3e2e-4d14-ab16-b669bd99122c.md) · *technology*
+- [Businesses seize on cross selling to counter inflation’s bite](2db5b9d5-1759-4491-8976-35a3e578e0a9.md) · *ft*
+- [Hundreds of flights cancelled in holiday travel chaos](7734a2bf-63c1-4d8f-b53f-fee1aa6bf176.md) · *ft*
+- [DWS chief resigns after police raid over greenwashing claims](50f5c4a1-5ebe-40cc-a89f-2952f58ba324.md) · *markets*
+- [Why Europe’s inflation is different](7c83ec74-6748-41fb-8980-baa89dbcec1d.md) · *unhedged*
+- [EU commission ready to approve Poland’s recovery plan](84fbe8d7-c374-4655-8367-7306730deafd.md) · *ft*
+- [Just say no](3472eae6-ed82-4404-b4f0-4001a816e2cb.md) · *alphaville* (markets)
+- [SoftBank and Goldman invest in electric supercar group Rimac](af424b80-3e41-4a96-8c43-af40b5015b47.md) · *markets* (technology)
+- [Tether’s path to the spotlight](0ad50093-62f9-4312-8058-d91a5c19533f.md) · *ft*
+- [Pfizer to exit GSK consumer health joint venture after London listing](85f28cd9-ca18-4f2b-8346-c22efdfe1382.md) · *markets*
+- [Dr Martens raises revenue guidance for next year as it posts jump in profits](893006cc-1a52-4538-bb10-d5326e5bb789.md) · *ft*
+- [Tullow caps comeback with Capricorn merger](1fc08d87-325a-4387-a297-27afa646672c.md) · *markets*
+- [The Young Accomplice by Benjamin Wood — character building](ea484d0e-712f-4324-a11b-abe1c5de7887.md) · *ft*
+- [Salmon with coconut milk, asparagus, peas and beans: a Honey & Co recipe](0eed3b2f-1d99-472c-a279-0a376d076703.md) · *ft*
+- [‘Revenge bubble tea drinking’: Shanghai awakes from Covid lockdown](808738dc-b8ea-4da5-b41f-9570c35c36a4.md) · *ft*
+- [Mike Ashley’s Frasers Group buys Missguided out of administration](93073994-506b-4b29-8d35-5ac2d33abb85.md) · *ft*
+- [The War for Gloria — brawny prose and tough-guy protagonists](8a74140f-c19c-4807-a804-a44efb6706b8.md) · *ft*
+- [Eugene Onegin review — Opera Holland Park opens season with strong singing](d1f7db89-f2b8-43f0-ae23-900ac5dc093f.md) · *ft*
+- [Tories take an unconservative approach to conservatism](c193d7a0-6446-426c-9a4c-00df8c1b38f1.md) · *ft*
+- [US investors shy away from corporate climate proposals](527b64ae-44b7-4323-96ea-5b4ee7633ae3.md) · *markets*
+- [12 operas to see in the UK this summer](90b6a3df-4685-4879-b281-d7f8bd61ad19.md) · *ft*
+- [Apple iPads: Vietnamese switch will fortify a vulnerable supply chain](6341707f-67f8-4dd3-a0d6-d3ef815fea40.md) · *lex* (technology)
+- [Ukraine’s troops retreat from besieged city of Sievierodonetsk](f3d62280-5aad-4f89-bf6f-af325b7ee581.md) · *ft*
+- [The crypto plan to save our souls](610e111e-71a2-4182-ad30-da49530a12f6.md) · *alphaville* (markets)
+- [US and Taiwan launch trade ‘initiative’](37c4a153-a1ac-4679-9414-6548219e4f81.md) · *ft*
+- [Prince Albert II of Monaco: ‘We have 139 nationalities living on two sq km’](ba02345e-fd33-4427-ae79-1285e84b97e4.md) · *ft*
+- [Impax profits jump as sustainable fund house shrugs off turbulence](01991dca-b944-4232-9e8a-cdeb8ab99192.md) · *markets*
+- [My daughter’s calluses may be the last signs of a dying art](0fa4cb5d-5a5e-4bc1-9f69-c1091620b1ac.md) · *ft*
+- [Croatia given green light by ECB to join euro in January](68df84c5-8b99-4a86-ba4e-735530713aa2.md) · *markets*
+- [GSK: consumer demerger is the right prescription for UK drugs giant](5a5f9369-fd2c-4001-84ad-33b43df23915.md) · *lex*
+- [Encryptogeddon is coming for us all](a8204a7d-2922-4944-bdff-5449a8f3aee9.md) · *gillian-tett* (technology)
+- [Why competitiveness should not become a goal for the FCA](2e81c15e-600f-4e4e-8ca8-0794d7f93584.md) · *markets*
+- [Global food price ‘shock’ amplifies risks for emerging markets](247260be-2625-4297-bc5d-818c688732dd.md) · *markets*
+- [My Accra, by hairstylist Charlotte Mensah](767bb2bb-a83f-41bf-aa4a-bd29ca1f6c58.md) · *ft*
+- [Don’t believe the hype around unlimited vacation time](10493dfb-ed99-49e0-b4d1-4b9c5004e453.md) · *ft*
+- [Germany offers €9-a-month public transport ticket](01fe1660-0bc7-4939-9bf0-59f9deb6798b.md) · *ft*
+- [JPMorgan chief says ‘hurricane’ is bearing down on economy](07108e32-aff1-4d8c-8950-7f7c4e5a5f28.md) · *ft*
+- [China loosens Shanghai restrictions as economic woes mount](4515ef0a-b9be-4598-98bc-f45b6100c70a.md) · *martin-wolf*
+- [US real estate stocks: making a turn on housing is flipping difficult](8f71c944-c34f-42e4-affb-74fa80fd397c.md) · *lex*
+- [Finland woos Ankara with hint it could buy Turkish drones](cf154d42-d324-40a9-8478-9f59bee053b5.md) · *ft*
+- [Crypto ‘risky, flawed and unproven’ — tech experts](239b8ccd-d0e3-4de1-887e-b745cb3a5fda.md) · *markets* (technology)
+- [Sri Lanka’s problems are an alarm call for emerging markets](28fb24be-cf79-40eb-8fc6-228d328acb09.md) · *ft-view*
+- [Elon Musk demands Tesla employees show up to the office full-time](f8da2592-ed67-4b87-b6d5-a0e1e4ac5a8f.md) · *technology*
+- [Ouch! Robotic hand with smart skin recoils when jabbed in the palm](01cd05ac-df6b-4a96-85c6-1c2893320c96.md) · *technology*
+- [Poland closer to EU aid as Brussels backs recovery plan despite doubts](3ee6faab-39e7-40b4-b1ce-db2ce99dff0e.md) · *ft*
+- [UK government approves Jackdaw gas project in North Sea](a650f12e-65d7-4cf1-9d95-568d63229597.md) · *markets*
+- [Xiaomi-linked companies halt IPOs after Chinese regulator scrutiny](2dcb5c30-e983-4770-8d40-399c899d69c9.md) · *markets* (technology)
+- [US brings first insider trading case involving NFTs](d6dfc63e-9078-4612-bda5-71224c9d6fb5.md) · *markets*
+- [Boris Johnson suffers further Tory criticism of his leadership](a185a447-4398-4b53-97a8-c3522a1f3f5e.md) · *ft*
+- [Airlines call on UK to ease visa rules amid mounting travel chaos](88401b31-589d-4dea-a45d-a4ea28deee3b.md) · *ft*
+- [Sheryl Sandberg to step down from Facebook parent Meta after 14 years](d49b2e30-ac53-4e92-a984-f48b8cc654fb.md) · *technology*
+- [Investomania](82818a7f-1642-43dc-b77f-94168b29a7d1.md) · *alphaville* (markets)
+- [Johnny Depp awarded $15mn by jury in Amber Heard defamation case](fa0f2232-48d2-4f3d-b987-81d6af67adef.md) · *ft*
+- [Women take record proportion of Queen’s Jubilee honours](9488e48b-f4e8-4107-934b-a53b163e897c.md) · *ft*
+- [Letter: Look at all creditors, not just what China is owed](ea90de0f-b8ee-45a1-9ea3-069c8cb2316f.md) · *ft*
+- [FT Crossword: Number 17,110](480b0139-f2a8-420c-b99a-8f1d9f7e1560.md) · *ft*
+- [Letter: An artful illustrator whose work relieves the gloom](5f883e5a-62b3-4018-9681-fa596b3faf6b.md) · *ft*
+- [Toshiba agrees ceasefire with investors but fight is far from over](9449bd8f-7255-4493-8b35-a39b26d8b446.md) · *technology*
+- [Letter: History suggests Putin will only react to threat of force](6171ab02-d413-4572-aee7-56ae37a54e87.md) · *ft*
+- [Letter: Climate stress modelling is a job for central banks](8213c5ad-e899-47ff-bdcd-bf92be9dc1a6.md) · *ft*
+- [Letter: UK undermines its investment case by diluting audit reform](a8292f6b-5881-46fe-b79e-5a1b5e3e89d6.md) · *ft*
+- [Correction: Stanton Chase](c845d789-a5a8-4ee9-b0f4-331fb7085d08.md) · *ft*

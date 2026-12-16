@@ -1,6 +1,6 @@
 # 2022-03-24
 
-154 articles · [March 2022](../README.md)
+155 articles · [March 2022](../README.md)
 
 - [Letter: Trump’s analysis of Nato was right on the money](206eac78-c2d8-4621-aefd-b91e65da7ea0.md) · *ft*
 - [Letter: Churchill saw a role for Russia in the new Europe](97820230-5cd4-4649-9603-858a4d74ef32.md) · *ft*
@@ -68,6 +68,7 @@
 - [The west is rash to assume the world is on its side over Ukraine](d7baedc7-c3b2-4fa4-b8fc-6a634bea7f4d.md) · *ft*
 - [Ambulance — Michael Bay returns with a grand cacophony of action](44087c66-c70f-4aa4-9f0e-6822abfe6c8e.md) · *ft*
 - [Holland & Barrett struggles to pay interest on €415mn loan](9e3cb5bd-ce3f-4da6-b033-f50a5df8ab78.md) · *ft*
+- [ECB to tighten banks’ access to cheap funding](52f981e4-a5a4-425e-b15b-8942f51491fc.md) · *markets*
 - [G7 to crack down on Russia’s ability to sell its gold](76e52790-7d3d-4303-a8c4-441da2aa39a8.md) · *markets*
 - [Ralph Lauren CEO on returning to the runway](5b4326a3-3047-4892-8412-8daa5930ab04.md) · *ft*
 - [The Worst Person in the World captures the bittersweet comedy of growing up](6a7979cb-a813-4244-84e3-e6a0b40dc496.md) · *ft*

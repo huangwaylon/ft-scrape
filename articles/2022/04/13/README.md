@@ -1,6 +1,6 @@
 # 2022-04-13
 
-142 articles · [April 2022](../README.md)
+153 articles · [April 2022](../README.md)
 
 - [Letter: Don’t misconstrue military aid as imperial ambition](c24494aa-3eab-409e-a856-3e2a2df58353.md) · *ft*
 - [Letter: Focus on apprenticeships, not on low-value degrees](840eb2ba-16df-4581-b1e4-b22c5dd7c23a.md) · *ft*
@@ -26,6 +26,7 @@
 - [Bertie Carvel is a jaw-droppingly good Donald Trump in The 47th at the Old Vic](74d63e29-7c9e-4867-a312-fde5a95ebdba.md) · *ft*
 - [Metal stockpiles shrink as energy prices hit production](8172498a-30f4-4c37-a621-9571042be5ee.md) · *markets*
 - [The US investment giant ditching Deutsche Bank](b37532bc-4874-4099-ba3a-e13c89dd7d6c.md) · *ft*
+- [Self-diagnosis ads on TikTok blur mental health fears with reality](dd63fb93-fa81-4a29-918e-93fa06fb8c4c.md) · *technology*
 - [Chernihiv picks up the pieces after Russian assault and blockade](1786957f-4872-41df-9f30-5d718ef0a0ef.md) · *ft*
 - [Volkswagen’s U-turn](63c5bc23-ba76-4a2c-9cb0-09878f0be4fe.md) · *ft*
 - [Microsoft’s tactics to win cloud battle lead to new antitrust scrutiny](350e7fed-cd52-4a0a-9902-5f2d9ebc3fe7.md) · *technology*
@@ -57,6 +58,8 @@
 - [Slow-cooked sardines in spicy tomato sauce — a Honey & Co recipe](1c8bd3fb-1ca9-4227-85e1-3add360e3094.md) · *ft*
 - [Delta Air Lines chief says ticket sales are surging despite inflation concerns](2782ba89-c02b-4bf8-819e-7669ecce2548.md) · *ft*
 - [“We f****** blitzed it boys”](432e279f-04e4-44c0-9e72-3d614f1e667d.md) · *alphaville* (markets)
+- [Half a century after Fischer, chess’s icons are now Carlsen and Stockfish](465d96c1-7781-4f63-930f-57b5c8abdf32.md) · *ft*
+- [Why German CEOs are a problem for the corporate sector](ef679cc1-f95f-4db7-b353-13c5779ae082.md) · *ft*
 - [Sea of Tranquility by Emily St John Mandel — a sci-fi epic from the Station Eleven author](a0e7f477-1e8f-4057-9e04-b1ab6c6de480.md) · *ft*
 - [The mission to redefine UK corporate purpose](8e4971b1-21fe-4ec8-b978-f3b3d3300e68.md) · *markets*
 - [Football clubs are influencers and need to cut their crypto ties](032e11c0-d6e9-4c9f-9022-0bbf7a0d9790.md) · *markets*
@@ -70,12 +73,14 @@
 - [UK fund fails to match EU development money, say Scotland and Wales](d7f8c09a-23f4-4a3e-8fbc-31c0c251257b.md) · *ft*
 - [New Zealand court rules man accused of murder can be extradited to China](587daae0-58c4-4d0c-a705-15d4e47c6462.md) · *ft*
 - [The supply chain crunch requires co-ordinated solutions](f845e35e-3783-4539-bf2f-05c2ea06a1fe.md) · *ft*
+- [EU seeks protected status for goods such as Donegal tweed and Limoges porcelain](4e0bee79-c8e5-4557-a9f1-d45f4a2c8be4.md) · *ft*
 - [Jersey freezes $7bn worth of assets linked to Roman Abramovich](365b2f7a-2746-44d8-86bd-4beae7dfec51.md) · *ft*
 - [Tesco: a cautionary inflationary tale](8c53e24a-fd48-4aa1-b7e9-aca6da120474.md) · *lex*
 - [Breathing rooms: pollution and the property market](1d8a1294-6cf1-4f34-9fe2-dd97acb737f9.md) · *ft*
 - [US sends Ukraine more weapons and intelligence to repel Russian offensive](9f31d808-a209-46f1-a7d2-1bc443aa698d.md) · *technology*
 - [British travellers warned to prepare for extensive Easter delays](82580dab-14cc-4aa5-abf8-5f76a57f4f77.md) · *ft*
 - [Ukraine’s economic pain is real](e9e17514-e470-401a-b16e-a48e82e9a728.md) · *alphaville*
+- [Putin: the disorder the far right and far left have in common](ffbce62f-5d2c-42d5-9f31-44541e0fa051.md) · *ft*
 - [Larry Tanenbaum joins Stephen Pagliuca group vying for Chelsea](0a93eaa9-375a-4c28-a010-ec808a0686e9.md) · *ft*
 - [Hundreds killed in South African floods](b366212d-91e4-48c2-8581-dbee5461da82.md) · *ft*
 - [Darktrace/cyber war: state-backed hackers pose growing risks](5f8a236a-54d4-419a-b96c-2ea0e4bfde86.md) · *lex* (technology)
@@ -87,6 +92,7 @@
 - [The love of books — how bound pages have endured and enthralled](a1768ded-e039-4c3b-8590-1d5d811ed1c2.md) · *ft*
 - [Operation Mincemeat — Colin Firth stars in a drama of wartime intrigue and deception](0c108260-804e-4ed2-a261-d2bcb94d747e.md) · *ft*
 - [Working It: Can you speak your mind in the office?](a1e36c5e-3df2-4ee4-92ad-3a10236bb739.md) · *ft*
+- [Sandra Bullock and Channing Tatum have a blast in The Lost City](ea0b4214-ca84-45d4-b965-d9660cd40d87.md) · *ft*
 - [Gas group Excelerate floats as Ukraine war reshapes supply map](fd34df34-cb2c-49fe-8a6a-5861b40d1c61.md) · *markets* (equities)
 - [The price of lighting our homes has always been steep](62e3bef9-df16-4a2a-a78e-4f66e78d7e06.md) · *ft*
 - [US Democrats are facing a world of electoral pain](5cde5bf3-6a94-49dc-af89-8f059c087109.md) · *ft*
@@ -101,21 +107,26 @@
 - [Subway attack suspect arrested in New York City](4fadaea9-f240-4ad4-b646-192316ab90ed.md) · *ft*
 - [Texts reveal UK traders exulting over negative oil price in 2020](304b03cc-f5fa-4c36-b60b-5641cb199ef9.md) · *markets*
 - [Boris Johnson loses justice minister over ‘partygate’ scandal](35dd7c8a-4be5-43ef-b6e2-7e80d03525a1.md) · *ft*
+- [Amazon hits US sellers with surcharge to offset inflation and fuel costs](f955720e-ffe8-4770-8677-832950f2ab4c.md) · *technology*
 - [Imran Khan launches campaign against his removal as Pakistan prime minister](8d9169ee-0fe2-4772-804e-d30683275f87.md) · *ft*
 - [UK to unveil deal with Rwanda to hold cross-Channel migrants](3a8a5411-ad30-44aa-8059-72f7d8ab95e2.md) · *ft*
 - [Texas relents on some Mexico truck checks amid border protests](d34d45a7-9adb-4e30-94da-88a3fa53f8b5.md) · *ft*
+- [FirstFT: German spies shunned offer to meet Wirecard fugitive in Moscow](5bfdfc79-73b5-49a7-9a06-944df7b5c92c.md) · *ft*
 - [Letter: Sanctions play to China’s advantage in telecoms](c25b9832-983c-4298-b327-e205e5c9c907.md) · *ft*
 - [Letter: Polish plea for other states to assist the refugee effort](3220679f-6e9d-41fc-9957-9c2eb3a066a0.md) · *ft*
 - [Letter: Russia assets freeze shows need for a global enforcer](2a1b0f24-a8d6-4bb6-952a-04cff04fa5f2.md) · *ft*
+- [FT Crossword: Number 17,069](5bb49d87-6e76-4395-a58d-613caf2c2ee3.md) · *ft*
 - [The tortuous route of Toshiba’s path to auction](1b0522a8-149f-463e-94c9-0b778ee631ce.md) · *technology*
 - [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](0124a366-5734-4d0e-8adf-cd9a96761815.md) · *ft*
 - [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](083254b8-0cca-49b0-8ba6-b43893725b0e.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](0d986ae5-5b35-4685-affe-9f8736eb2187.md) · *ft*
 - [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](0d9e779a-08ab-4f9f-8655-229eb1b5628d.md) · *ft*
 - [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](0fc5bb68-4507-4d81-aa44-8c5d7f5b0d86.md) · *ft*
 - [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](15d04cd8-9b7b-42c7-ac9d-c452e96cf59c.md) · *ft*
 - [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](1c7cd260-ff44-42f1-bddb-1e2c31b591e5.md) · *ft*
 - [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](290b5a33-2be5-4801-acf8-ea3d2ac0452e.md) · *ft*
 - [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](2c5b261e-f7ea-4db5-97ff-58ec40d71e26.md) · *ft*
+- [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](327d14a2-7e31-43f4-8ab1-72b19aa863a8.md) · *ft*
 - [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](3b310428-6fc2-43f3-bc95-43ac6cfe1703.md) · *ft*
 - [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](42b85a43-2b80-433a-b3b0-6d17bd76bcb6.md) · *ft*
 - [Live news updates from April 14: Musk offers to buy Twitter, Russia says Moskva has sunk, ECB keeps rates steady](51593570-0669-4e75-b0b9-08be20074cfd.md) · *ft*

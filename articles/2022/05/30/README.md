@@ -1,0 +1,93 @@
+# 2022-05-30
+
+89 articles · [May 2022](../README.md)
+
+- [Letter: HSBC’s board should look at other risk factors](05ee6b20-e863-4283-a9cf-2326cb91dccb.md) · *ft*
+- [Letter: Climate pain will be felt more in smaller economies](ff92a03b-76a2-4530-a653-ad5f286ce1a7.md) · *ft*
+- [Letter: Presenteeism and the new low-hanging fruit](14e38b63-708c-4111-9ad0-c213caf24fa1.md) · *ft*
+- [Letter: Nigeria’s anti-graft arrest shows more action needed](a35d1b1c-8256-4c9c-b79c-c92b75c39fb2.md) · *ft*
+- [Tech billionaire wins activist fight against Australia’s biggest polluter](3eb3c42d-d740-460e-a8d8-a9f499f4f1ce.md) · *markets*
+- [‘Can we reallocate the window desks to those who come in the most?’](ca6d29ee-59f9-4bfb-b270-6fa6eada77c7.md) · *ft*
+- [Council tax payers face wait until September for £150 rebate](bb88e58e-a6bc-47eb-a42d-a0e1ed6beeba.md) · *ft*
+- [Cost of living crisis: how employers are stepping in to help](e6bd22e1-088f-492d-802a-1a7aecdc7fe7.md) · *ft*
+- [Further reading](04370ae9-5fdd-4828-b17d-6b9465df665c.md) · *alphaville*
+- [Letter: Difficulties of delivering ambitious energy targets](48490d0a-4d78-4344-9bbd-054c2ed8dcc7.md) · *ft*
+- [Letter: The horses have already bolted from the stablecoin](101001fd-5308-4d67-b200-36a7850d3827.md) · *ft*
+- [Letter: Policies not words from Davos will bring about real change](be504c9d-7360-469d-9dab-c31d9d29fb43.md) · *ft*
+- [Pistol, Disney Plus review — Danny Boyle charts the explosive rise of the Sex Pistols](c12fe8e0-848a-4b4e-940a-7f9c770e364d.md) · *ft*
+- [Power plant shutdowns hinder France’s ‘nuclear adventure’](0df04c06-83c0-4080-a68b-c00fd4bc4a11.md) · *ft*
+- [What’s the crypto vibe?](fc4eda2c-5653-4668-84a7-8cddde35282d.md) · *ft*
+- [Fund industry heavyweights muscle in on ETF market](b3d288eb-aafd-4b65-b622-bd2762febeeb.md) · *markets* (equities)
+- [Stocks fall, insiders buy](2118d608-214a-475a-afcb-1882c23b6f50.md) · *alphaville* (markets, equities)
+- [Why Africa’s first Covid vaccine factory struggles to find customers](48fa65a3-5aed-4fc3-b458-29b844b2bcb3.md) · *ft*
+- [Podcrushed review — podcast relives the mortification of school years](f8e2aa0b-45d3-4fee-9e2c-06061715a40f.md) · *ft*
+- [Once Upon a Time in Londongrad investigates Russia-linked deaths on British soil](43e685ce-08d1-4364-81bd-3580b916ae9a.md) · *ft*
+- [The Bank of Viktor Orbán](f9ba0f39-429d-4d9d-bd2e-fb78b363dfe4.md) · *markets*
+- [Talk of doing good rings hollow among global elite](6a53a74e-f0a6-45c4-84cf-bb4da6e603cd.md) · *ft*
+- [Minnie Driver to Miriam Toews — a round-up of the best audio books](ffcd0f7a-5546-48cd-8295-bde8e669c36f.md) · *ft*
+- [What’s the crypto vibe?](b77989af-1862-4d65-8ae5-6b5e12410e73.md) · *ft*
+- [Aviva’s Amanda Blanc: from mining heartland to heart of capitalism](2ecdeecd-b89d-489e-a29d-6df206ce2606.md) · *ft*
+- [Australia’s new Liberal party leader vows to look after ‘forgotten people’](2be25419-5c82-4471-846d-d9083238089a.md) · *ft*
+- [Editor’s letter: why we’re becoming HTSI](bf2275c1-8b16-4d6d-aa70-0b5e729aa126.md) · *ft*
+- [Singapore’s sovereign wealth fund swoops for £3.3bn UK student housing deal](21d6c9ab-9573-4236-81b1-ef06a4230169.md) · *ft*
+- [Eurozone stocks rise and bonds fall as traders assess policy direction](a7beef36-9301-48ef-9c31-1be520901bab.md) · *markets* (equities)
+- [Takeda says drugmakers could cut prices in face of global crises](492beff8-a077-421e-8da9-faf378e15175.md) · *ft*
+- [Labour’s biggest donor Unite has other ideas for its money — and for good reason, too](9f7f58e6-3234-486a-8e33-dae54ec494ca.md) · *ft*
+- [France apologises for botched security at Champions League final](6d6d80c2-ff89-452f-bf81-b1152383d8bc.md) · *ft*
+- [Oil breaches $120 a barrel as petrol and diesel prices soar](e98313fd-a072-40f6-9e1b-4b52a1b1b20c.md) · *markets*
+- [Pacific Islanders snub China by rejecting security pact](34b4842c-fafd-4144-b16b-3f379d82085d.md) · *ft*
+- [The west must hold its nerve on Ukraine](5d415345-e9cf-4138-80d3-debdf9396d72.md) · *ft*
+- [Quarter-point rate rises will be ECB’s ‘benchmark’, says chief economist](d177b829-ef19-48a1-8c80-53d352018b84.md) · *ft*
+- [Rosneft to pay record dividend despite western sanctions](6f31bbae-8f2c-4502-8b57-fdefba143041.md) · *markets*
+- [Cannes Film Festival divides opinion with Palme d’Or winner Triangle of Sadness](08c0d8a7-6dda-441e-a0a5-b5cdaf6c0010.md) · *ft*
+- [The new geography of work](10f6ade9-4bf7-4a4b-8351-3b5e3e3d16dd.md) · *gillian-tett*
+- [Telecom Italia agrees to merger of fixed network assets with Open Fiber](ac725b64-5a68-491c-aacd-05fde17b96a3.md) · *ft*
+- [US investor launches £1.5bn bid for Countryside](953f1564-c79c-43c7-9fab-c46e14f97827.md) · *ft*
+- [Stigma is costing oil and gas majors their staff](bd13dd74-d22d-4100-8979-3c8b1a2815ed.md) · *markets*
+- [Greece warns oil tankers to avoid waters near Iran](37bb01c2-8b54-45d4-a93c-215514092793.md) · *ft*
+- [Russian oligarch Andrey Melnichenko berths superyacht in UAE](0b4d7171-f632-4901-aafe-e283a732a1a9.md) · *ft*
+- [EU steps up effort to bring millions of tonnes of grain out of Ukraine](0e0f6cd9-03f0-4150-b330-62032f9a86ad.md) · *markets*
+- [False Prophets by Nigel Ashton — meddling in the Middle East](056e289e-b303-423a-8c8a-c17ae03aa9eb.md) · *ft*
+- [DUP again blocks appointment of Northern Ireland assembly speaker](b3bebbc2-33e2-419d-bda5-26241e38e185.md) · *ft*
+- [Why the rich world’s fertility problem will force a rethink on immigration](cf2d7589-60c0-4103-9fda-a10b26780630.md) · *ft*
+- [GIC/Greystar: Student Roost gives values a boost](16a2f5f7-f87a-421b-8aa7-cb7795441b4b.md) · *lex*
+- [Where do Washington’s politicians drink?](b9cabe3e-c021-4c7a-b8a3-9b8985b275b0.md) · *ft*
+- [US self-storage stocks: a sector worth playing for keeps](dd1af6f9-1219-4d97-85a2-e6462c8091a6.md) · *lex*
+- [An important restructuring experiment in auditing](668bc161-3735-42cc-9499-0cee8a0beab7.md) · *markets* (ft-view)
+- [EDF rules out extension of nuclear plant to secure UK winter supplies](17fdc088-962d-4a28-a60a-da23204375ab.md) · *markets*
+- [Joe Biden rules out sending weapons to Ukraine that can strike inside Russia](eef82146-6df4-482e-b2bb-8c7871774d8c.md) · *ft*
+- [German inflation hits highest level in almost 50 years](3eb43343-e73f-43db-af8d-9ee2d9caf514.md) · *ft*
+- [BA faces new disruption as union threatens strike in summer peak](b5ddab2e-963f-4365-a046-0dc7c955083f.md) · *ft*
+- [Payments and ecommerce tie the knot](4cf150c9-051e-4e7f-bf55-49c442f442ee.md) · *markets*
+- [NHS workers in England and Wales claiming pension soars to record high](4944302e-9965-42c4-ad5e-9bd4b56a286e.md) · *ft*
+- [Dutch and Danish set to be cut off by Russia over gas payment dispute](6715e4e9-d315-4594-8d57-80ce88613685.md) · *markets*
+- [No-confidence vote in Boris Johnson ‘likely’ if Tories lose by-elections](39ae8f45-c071-4b61-9a76-e6a839ccc8b9.md) · *ft*
+- [Qualcomm wants to buy a stake in Arm alongside its rivals](eab1d19d-ab4c-45b7-88b4-f1f5e115d16e.md) · *markets* (technology)
+- [USS pension deficit shrinks from £14bn to £1.6bn in two years as markets surge](c8c75282-14ec-40ca-9045-137de81e3108.md) · *ft*
+- [Vietnam easier to reach after return to pre-Covid travel rules](f7e6fd97-efbb-4a62-8053-0c48e3165291.md) · *ft*
+- [FirstFT: Biden and Powell meet as inflation surges](dcea63a4-f216-4a06-89cd-096b3bcf166a.md) · *ft*
+- [Correction: private markets](18afbfbe-6482-4b17-9aa2-64742d04651c.md) · *ft*
+- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](0e8ac611-1ece-4dc9-8c2f-775c3f59caf5.md) · *ft*
+- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](18766b79-eea5-4b83-bb2f-16d5076967d9.md) · *ft*
+- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](1f6bf07d-d400-42a0-8b82-6e78fe1ac2aa.md) · *ft*
+- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](398342b3-9b94-4271-b3ee-35330da22df0.md) · *ft*
+- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](3cd5ee9d-e97a-4cb0-a21a-531b3d191e98.md) · *ft*
+- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](5977d60e-47e5-46a6-8634-61148d6c23c4.md) · *ft*
+- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](5c0a0d88-d64c-4ff0-984f-b04e7ddeba0f.md) · *ft*
+- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](5d0201f1-9e86-45ae-a053-5e96c4d3e979.md) · *ft*
+- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](5e8f54d2-42df-4ee3-8d78-a3b55ddcb4ee.md) · *ft*
+- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](5fd024f4-ae5b-4b4f-8b4a-ff9b5aa11b21.md) · *ft*
+- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](62fba8e3-32be-4546-b543-921844d50baa.md) · *ft*
+- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](84ea46fd-52eb-4bbb-bd1f-193f5bd73bdc.md) · *ft*
+- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](9b20cf5d-0286-4cbd-9c1e-e80440730249.md) · *ft*
+- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](aee8c2c5-04eb-4c10-8780-2a8a068045fa.md) · *ft*
+- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](cc773d13-12fd-41e0-8546-6cff9fbe386f.md) · *ft*
+- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](d4d5c02e-1f5a-49e6-a8bc-3f6063a7b7f7.md) · *ft*
+- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](d78b431c-68a2-48b4-a3f4-56996bd97c52.md) · *ft*
+- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](e399398d-1dc0-4a19-b36d-26743d0a9f40.md) · *ft*
+- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](e5bcac8d-aadc-4d82-b486-1f2d91583a41.md) · *ft*
+- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](ef17b34e-185e-432a-96fd-4953f70e4865.md) · *ft*
+- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](f187946a-b406-4ae1-afc6-c36127fcacd9.md) · *ft*
+- [Live news updates from May 31: Eurozone inflation hits record 8.1%, Gazprom to cut gas supplies to Shell in Germany](fe688ba5-19ce-4844-b777-432ea613ce1e.md) · *ft*
+- [FT Crossword: Number 17,108](ff3102e8-061f-4889-85d0-42ce1a8feca4.md) · *ft*
+- [UK ministers bow to pressure to water down audit and boardroom reforms](f9f21521-f354-42ed-92d3-ee9cf68e1534.md) · *markets*

@@ -1,16 +1,21 @@
 # 2022-05-15
 
-55 articles · [May 2022](../README.md)
+70 articles · [May 2022](../README.md)
 
 - [Narendra Modi secures diplomatic wins despite refusing to break with Russia](c48463a4-0ecd-4aa2-8e2b-915e7a426a4f.md) · *ft*
+- [Bonuses are outdated in the age of knowledge work](1f397fb4-da63-4ccd-bac1-343828540bf2.md) · *ft*
+- [Five cool California boltholes](6f1fe4cc-6e3d-45aa-91f7-9236b41f756b.md) · *ft*
 - [Pallas’s Natasha Harrison: ‘I felt completely like an outsider going into law’](99d7656e-b67f-4184-97a1-f0b3383e89b4.md) · *ft*
 - [Shanghai lockdown exposes global supply chain strains](9318db50-e0c3-4a27-9230-55ff59bcc46e.md) · *ft*
+- [Western banks explore asset swaps as a way of exiting Russia](1ec40480-5e84-46c6-8e78-0152b0d51fe9.md) · *ft*
 - [Move over actors — what will the directors wear at Cannes?](c818c1b6-e5b8-4ebf-a7c9-fb0d69590597.md) · *ft*
 - [Stablecoins need to be tethered by real-world rules](b0cd5c6d-479f-4cd0-bacc-3094d3d492d3.md) · *markets* (ft-view)
 - [Fertility: childcare costs exacerbate the demographic drought](fcb40906-3f1d-4962-9ae8-4943271af9f5.md) · *lex*
+- [How Shakespeare gave actor Michael Patrick Thornton his life back](34511b4c-12e2-42d0-a5fc-a8d3f9e8aa17.md) · *ft*
 - [Saudi Aramco profits surge 82% in first quarter](e8ac280b-a0c8-484b-887f-31a26901fb90.md) · *markets*
 - [Have US retail sales been hit by stubbornly high inflation?](c6b89b08-e872-4d14-912f-04b2d1cc1a39.md) · *markets*
 - [Sweden and Finland submit Nato applications on ‘historic’ day for Nordics](f938ee66-3130-47e9-a911-8f7177e58521.md) · *ft*
+- [Former urban guerrilla homes in on Colombia’s presidency](927a92d3-a4fb-4a37-bb23-414ebcc1a672.md) · *ft*
 - [Kathy Barnette shakes up US Senate race on back of abortion debate](995c1d44-dad5-4b6a-afcc-800ba33f79e0.md) · *ft*
 - [Crimea could be Putin’s tipping point in a game of nuclear chicken](d632cae8-f06d-4f9d-9d90-f1cd0dfd7a70.md) · *ft*
 - [Hedge funds scale back bets on US stocks as losses surge](8495545c-74e1-4150-8207-4855c66c9750.md) · *markets* (equities)
@@ -22,7 +27,9 @@
 - [Spreadsheets are now cool, thanks to TikTok](8efcb6d6-b3ec-4967-9f6e-c273f0b9b911.md) · *technology*
 - [Sinn Féin leader pledges to move past N Ireland’s tribal divisions](9128293f-523f-4e56-8a7c-03b1d13690c1.md) · *ft*
 - [A positive week beckons for western unity and democracy](11f03042-7e7d-45b3-8971-85c851fe866a.md) · *ft*
+- [Olaf Scholz suffers election setback in North Rhine-Westphalia](cc164aa5-32db-42fe-b3de-8ea80e6d23d8.md) · *ft*
 - [Adani buys Holcim’s Indian businesses for $10.5bn](4cf21ec3-5e3b-4bbb-9f21-f3f7e4724eb3.md) · *ft*
+- [Politics class: Northern Ireland’s DUP rejects appeal to join power-sharing executive](180f9873-8db3-4bb0-ac47-46e83f1452f4.md) · *ft*
 - [Geography class: Record carbon dioxide levels alarm scientists](3b691025-609c-462a-a231-73d9b68bd443.md) · *ft*
 - [Police say racist extremism was motive for US shooting that killed 10](7a8f443d-24ed-4c6c-b842-4de6381228d5.md) · *ft*
 - [FirstFT: More signs of global economic slowdown](d3171dcf-c35a-494a-9447-e20f7d9219a4.md) · *ft*
@@ -43,9 +50,16 @@
 - [Live news updates from May 16: Putin signals acceptance of Nordic Nato agreements, China economic activity slows on Covid lockdowns](80edf34a-32ff-442a-9285-971afca6f0ab.md) · *ft*
 - [Live news updates from May 16: Putin signals acceptance of Nordic Nato agreements, China economic activity slows on Covid lockdowns](864d1087-7d31-4339-9dc8-a8de4202567f.md) · *ft*
 - [Live news updates from May 16: Putin signals acceptance of Nordic Nato agreements, China economic activity slows on Covid lockdowns](8fcaf1ae-d438-42b4-a655-9246a5c04e7a.md) · *ft*
+- [Live news updates from May 16: Putin signals acceptance of Nordic Nato agreements, China economic activity slows on Covid lockdowns](970dd075-c4c9-44e1-93ee-029dc2bee716.md) · *ft*
 - [Live news updates from May 16: Putin signals acceptance of Nordic Nato agreements, China economic activity slows on Covid lockdowns](a2100412-c3b8-412b-8c31-9dbfabb830b4.md) · *ft*
+- [Live news updates from May 16: Putin signals acceptance of Nordic Nato agreements, China economic activity slows on Covid lockdowns](a536c206-bb16-42c7-989d-fcc52aebe10a.md) · *ft*
 - [Live news updates from May 16: Putin signals acceptance of Nordic Nato agreements, China economic activity slows on Covid lockdowns](aa6b3c15-8bbd-41ec-bb7d-83c005c4ada2.md) · *ft*
+- [Live news updates from May 16: Putin signals acceptance of Nordic Nato agreements, China economic activity slows on Covid lockdowns](ab0493e1-abdb-44fd-bcb8-acf287a96b87.md) · *ft*
+- [Live news updates from May 16: Putin signals acceptance of Nordic Nato agreements, China economic activity slows on Covid lockdowns](ac49a5d5-cc4a-468d-b41f-e59bbafd630a.md) · *ft*
 - [Live news updates from May 16: Putin signals acceptance of Nordic Nato agreements, China economic activity slows on Covid lockdowns](b6553bb7-3cbd-4230-b0a7-be2fb89305c2.md) · *ft*
+- [Live news updates from May 16: Putin signals acceptance of Nordic Nato agreements, China economic activity slows on Covid lockdowns](b693f6b9-afc1-4f67-932f-c112033ba521.md) · *ft*
+- [Live news updates from May 16: Putin signals acceptance of Nordic Nato agreements, China economic activity slows on Covid lockdowns](b6aec4d2-0f6d-4581-90c6-7d3d7e68d584.md) · *ft*
+- [Live news updates from May 16: Putin signals acceptance of Nordic Nato agreements, China economic activity slows on Covid lockdowns](bb24330b-ab92-4758-8411-d94fb176b5dc.md) · *ft*
 - [Live news updates from May 16: Putin signals acceptance of Nordic Nato agreements, China economic activity slows on Covid lockdowns](bd47d867-a707-44a6-97b0-cb09ebd565cb.md) · *ft*
 - [Live news updates from May 16: Putin signals acceptance of Nordic Nato agreements, China economic activity slows on Covid lockdowns](d8f26431-1c60-4969-8cd3-0b2fd746ad04.md) · *ft*
 - [Live news updates from May 16: Putin signals acceptance of Nordic Nato agreements, China economic activity slows on Covid lockdowns](e6c0daad-76ed-4514-900f-02a3ad27772f.md) · *ft*
@@ -55,5 +69,6 @@
 - [Letter: The ‘cat’ is no friend to the environment](0ccdd6af-745b-41d0-8e47-8479fb04532e.md) · *ft*
 - [Outlooks for EU growth and inflation worsen as energy crisis hits](cf9794ee-6b0d-4a50-a433-91cd76fab7a0.md) · *ft*
 - [UK manufacturers ‘reshore’ supply chains after pandemic and Brexit](8127dbfd-a464-4ee5-9581-ff1edb22e20c.md) · *ft*
+- [UK bosses switch focus to training existing staff to fill workforce gaps](250870da-1a2a-4246-88ce-84219978f9f1.md) · *ft*
 - [Correction: Lord Evgeny Lebedev](f3730565-9c28-459b-8a56-c4c40035bbd3.md) · *ft*
 - [Correction: Andy Haldane](e6e542f0-7369-40e3-b706-a6c9f4633d7a.md) · *ft*

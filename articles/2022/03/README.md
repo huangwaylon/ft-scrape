@@ -1,6 +1,6 @@
 # March 2022
 
-4236 articles · [2022](../README.md) · [manifest.jsonl](manifest.jsonl)
+4238 articles · [2022](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -11,8 +11,8 @@
 | [2022-03-27](27/) | 85 |
 | [2022-03-26](26/) | 28 |
 | [2022-03-25](25/) | 145 |
-| [2022-03-24](24/) | 154 |
-| [2022-03-23](23/) | 191 |
+| [2022-03-24](24/) | 155 |
+| [2022-03-23](23/) | 192 |
 | [2022-03-22](22/) | 158 |
 | [2022-03-21](21/) | 144 |
 | [2022-03-20](20/) | 81 |
@@ -36,6 +36,6 @@
 | [2022-03-02](02/) | 174 |
 | [2022-03-01](01/) | 182 |
 
-**By section** (an article can be in several): (none) 3230 · markets 625 · technology 243 · lex 138 · equities 95 · alphaville 57 · ft-view 54 · martin-wolf 38 · gillian-tett 26 · unhedged 20
+**By section** (an article can be in several): (none) 3231 · markets 626 · technology 243 · lex 138 · equities 95 · alphaville 57 · ft-view 54 · martin-wolf 38 · gillian-tett 26 · unhedged 20
 
-**By source**: sweep 4236
+**By source**: sweep 4238

@@ -1,8 +1,9 @@
 # 2022-05-06
 
-111 articles · [May 2022](../README.md)
+116 articles · [May 2022](../README.md)
 
 - [Letter: Plaudits for mining rich seam of puns](2cb2d623-2708-4d93-9446-3bfc89019ec1.md) · *ft*
+- [Letter: Time to make disclosure of food waste mandatory](9e22a397-275b-40f3-9d09-143b9d3a8b88.md) · *ft*
 - [Chinese social media groups reveal nationalist influencers blogging from abroad](bd9b6cbe-b817-4f26-8d0d-5d40c6b72a34.md) · *technology*
 - [Further reading](07dc7d6b-c1d3-40ad-9304-2d8cf7e2175a.md) · *alphaville* (markets, equities)
 - [Letter: What links Steve Bannon, Archegos and Wirecard?](2d0d70ff-bc73-4894-adf1-4b4bf2e11ada.md) · *ft*
@@ -16,6 +17,7 @@
 - [Elon Musk rallies wealthy friends and true believers to his side on Twitter deal](7b53cfeb-f886-4b66-9bd9-75801816e71e.md) · *technology*
 - [Either/Or by Elif Batuman — a complex coming of age](4a7ea925-c2b0-4e8b-89da-e875aa27cd8f.md) · *ft*
 - [What nudge theory got wrong](a23e808b-e293-4cc0-b077-9168cff135e4.md) · *ft*
+- [Crypto’s evolution adds new risks to potential rewards](85b492b3-d333-4738-9ff3-bf05ef2286f6.md) · *markets*
 - [Francesca McDonagh: banker with ‘steel in her spine’ heads to Credit Suisse](43a66093-a086-4aa1-b2d7-ba5d1b0ee3da.md) · *ft*
 - [ECB doves put to flight as interest rates set to rise in July](273d2613-93b8-4224-8f81-7281337ab618.md) · *ft*
 - [What just happened?](4eed5127-d0b7-47ad-8a29-939fd80d3144.md) · *unhedged* (markets, equities)
@@ -46,6 +48,7 @@
 - [Macquarie profits hit record on market volatility and M&A boom](052d64b3-6c6c-4ce0-be80-b5b539e4e454.md) · *markets*
 - [Binance’s warm welcome in France draws stark divide with UK](141408bb-3833-43c5-853b-a68d4fdaa330.md) · *ft*
 - [The surprises and seductions of London Craft Week](d02f8f8c-b80c-4357-ad47-4d67810b37df.md) · *ft*
+- [Where to buy art when you can’t afford a Bronzino](a7de4271-8645-442b-85bd-a8d9b644ce41.md) · *ft*
 - [Lula falters as former Brazil president prepares to launch re-election bid](f9fa1223-2645-433b-bf16-d564926e1d3b.md) · *ft*
 - [Outdoor lighting, seen in a new light](091bab2d-0c0b-4262-ad73-6c99bc7da2ff.md) · *ft*
 - [Soft Cell’s *Happiness Not Included defies the cynic and rewards the romantic](6d8bb5e6-a000-4ac3-b23f-3e268705797f.md) · *ft*
@@ -56,6 +59,7 @@
 - [EU could offer Hungary more time and money to agree to Russia oil ban](402eeaf9-bd2b-4d61-80ea-a42d31810dad.md) · *ft*
 - [Postcard from Cornwall: the mysterious ‘ancient’ stone monument — built in 1999](34dd98b9-c608-4f42-a00b-6fb43c77c128.md) · *ft*
 - [UK local elections: four key takeaways](b82127f8-c30e-4783-acdc-e2294eee60aa.md) · *ft*
+- [Best new album releases of the week](faa7923f-eba4-41e8-ad79-e7f2cf499594.md) · *ft*
 - [Russian troops step up Azovstal assault in bid for Victory Day success](bdb644a6-c10d-4a50-b51c-6f666b4068d8.md) · *ft*
 - [The recession is coming — and CEOs feel fine](2c8f5b1e-0b6b-4cf1-9646-41a02bf93da5.md) · *ft*
 - [FT Weekend Quiz solutions](da707851-8081-4663-9ef7-d13b31d4e6d3.md) · *ft*
@@ -70,6 +74,7 @@
 - [Writer Ocean Vuong: ‘Beauty is medicinal to me. It’s not useless’](8eb0c7cf-08e1-449c-8e02-87900c28b318.md) · *ft*
 - [The ‘Pret tax’ will keep me away from the office](f0d33873-895f-417b-93a4-a7eb10896058.md) · *ft*
 - [Putin’s Red Square parade will be a squalid spectacle](d51be26d-dc0b-4b5d-ad80-8015a41207e1.md) · *ft*
+- [Vodafone strengthens board with industry heavyweights](a577ed52-03a3-41c0-84df-abf55cd5f7a0.md) · *ft*
 - [The Elizabeth Line is much more than a feat of engineering](da5e9cab-69f1-4ef8-97a5-476228dd0da4.md) · *ft*
 - [Vale strikes nickel supply deal with Tesla](352129a3-9d77-4a0d-9ce2-4d385cb1ce27.md) · *markets*
 - [We need to revitalise the world economy in inclusive ways](04e11f5c-0c93-4b58-9671-4dd6327379d0.md) · *ft*

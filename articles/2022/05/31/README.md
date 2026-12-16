@@ -1,0 +1,111 @@
+# 2022-05-31
+
+107 articles · [May 2022](../README.md)
+
+- [BlackRock’s Asia-Pacific boss confident brain drain is temporary](ad4a55c9-8204-4771-9970-eb4c2046242c.md) · *markets*
+- [Small UK businesses struggle to absorb soaring costs](b786a25c-fdd7-4ef5-91a3-42dfd06a190d.md) · *ft*
+- [Glencore is not alone in needing a cultural overhaul on bribery](10650bd7-01f2-4c3f-a715-2b3d94c3774d.md) · *ft*
+- [Letter: Regulating cryptos will do consumers no favours](669a4e4d-2c8f-4489-b299-7d571a9d7883.md) · *ft*
+- [Letter: Germans need to see Putin for what he really is](5cb69437-6367-4361-b0bb-2487adcf9396.md) · *ft*
+- [Letter: Sunak’s handouts cause the wealthy to feel ashamed](7928ca9d-7230-4633-9dc0-70520748ffaa.md) · *ft*
+- [Letter: US strategic ambiguity is way to keep China guessing on Taiwan](33179ae5-f3f7-45cf-9b71-34de9c17b6d4.md) · *ft*
+- [Artist Virginia Overton: ‘I wanted to be useful and to add to the world’](fe2c0bfd-caf1-4260-8467-648215869435.md) · *ft*
+- [Russia’s fraying economy: consumers start to feel the pinch of sanctions](7df9b453-509b-41c4-8957-ac170aca61aa.md) · *ft*
+- [Sifting through the stock market wreckage](b99735b1-94cf-45fb-9633-d5a4731c47eb.md) · *markets* (equities)
+- [Splintered UK labour market makes a wage-price spiral unlikely](14f797c3-910d-4af6-a5e3-49706067d41d.md) · *ft*
+- [Further reading](c8a07c90-92e0-4b57-90a1-c1a22f1b8cb7.md) · *alphaville*
+- [Airbus jet production boost tests health of straining supply chain](f2c8b0c5-4a21-49fc-84c1-2932e46a4246.md) · *ft*
+- [Deglobalisation is boosting foreign exchange volatility](3cdd02e5-45c5-4820-a631-0d43f6663870.md) · *markets*
+- [Rising rates test the fintechs that have shaken up Brazilian banking](5db29f5c-aaa6-49c3-8829-7c7f6d0ab743.md) · *markets*
+- [Rising retail interest prompts new India ETF guidelines](30666a02-9dd8-4886-8cfc-995cbc1985d4.md) · *markets*
+- [Can augmented reality take off where VR has failed?](83f54137-3374-48f6-a4ee-7a52baa422a7.md) · *technology*
+- [Executives ‘buy the dip’ at rate not seen since start of pandemic](72442478-1759-4ac2-8d7c-bf0382997af9.md) · *markets* (equities)
+- [Race at work since George Floyd](f2fe96b6-0419-41af-a2f1-9b22d2326b62.md) · *ft*
+- [Money Clinic podcast: How can I reduce my energy bill?](232432a8-d656-4831-a8ec-6fd2c3198366.md) · *ft*
+- [How the EU’s embargo on Russian oil came about, eventually](281ed694-f635-4ecd-9b29-94b0733140cf.md) · *markets*
+- [Peak inflation (we hope)](1854f495-1138-42f5-aa57-3ec52d782bbd.md) · *unhedged*
+- [Hong Kong tycoon Richard Li’s FWD delays $1bn IPO on market volatility](a24778d2-70ee-4fa9-8db1-d63c41725f50.md) · *markets* (equities)
+- [Activist investor Nelson Peltz to join board of Unilever](f7e72c63-9531-4d2b-9206-6e723dd1b3f0.md) · *ft*
+- [Hong Kong officials escape quarantine that batters city’s reputation](c64a174c-ddeb-4870-8cdd-09c9cf14263f.md) · *ft*
+- [GSK to buy US biotech group Affinivax in $3bn deal](3a5e33ea-1af6-4554-bf50-225441fe4c24.md) · *ft*
+- [Gold Fields to buy Yamana to create sector’s fourth-biggest miner](7fca4127-3dec-4b35-821a-f46fb617abfc.md) · *markets*
+- [US stocks end volatile May roughly unchanged](ecaf0450-fe33-4c42-a3cc-e1636ba36d0a.md) · *markets* (equities)
+- [Shrinking the civil service by quick and dirty means won’t get us anywhere](4894a7b5-8ab5-49b9-90e8-0b31df407638.md) · *ft*
+- [DSM to take over Swiss perfume group Firmenich in €41bn deal](a5d7694a-d69b-4083-b4f9-f6374a46bd14.md) · *ft*
+- [Airlines warn disruption at UK airports likely to continue into summer](5185a802-824c-4c98-a691-8fae048a18b7.md) · *ft*
+- [Janet Yellen admits she was ‘wrong’ about inflation threat](437a4e4b-9b97-4cd0-bb4a-d5d333e65410.md) · *ft*
+- [Eurozone inflation hits record 8.1%](ea6597bf-9bcd-414a-959c-6806f7c65fab.md) · *ft*
+- [Master the art of mood-boosting make-up](14294cf8-4c86-4055-b84b-9769c76c75d9.md) · *ft*
+- [Should I move my money into cash to avoid stock market volatility?](c10e60a6-69d1-4d79-93d2-acac90fdd9a8.md) · *ft*
+- [Tomb of Sand — border-defying winner of the International Booker](11331ca0-f150-41e0-af0c-5ce530d5a8bb.md) · *ft*
+- [Hong Kong/Richard Li: family’s fortunes linked to troubled city](6a7cea75-9985-4c44-9218-9c526593243f.md) · *markets* (equities, lex)
+- [Chess: Carlsen set for Stavanger this week, but has the world champion peaked?](9ae38ff9-e72d-4399-b11c-ba0be247aa5c.md) · *ft*
+- [The $1.4tn that energy investors risk losing](209e6f64-31a5-42de-8632-c24dfdee1344.md) · *markets*
+- [German police raid DWS and Deutsche Bank over greenwashing allegations](ff27167d-5339-47b8-a261-6f25e1534942.md) · *markets*
+- [BT and Ericsson to offer private 5G networks to companies in the UK](ed6fa0fa-e64a-4799-9a2b-08e7ddd2e067.md) · *technology*
+- [Contract bridge: excellent slam in jeopardy, but circumstances prove favourable](6f1502c9-5034-4c75-ac02-3f274077196d.md) · *ft*
+- [Natalia Osipova mesmerises in a confused Carmen — review](3646d2af-0176-45db-8b3e-7cb1d48e1078.md) · *ft*
+- [UK mortgage approvals slide to lowest level in two years](654d001a-336d-40dc-bada-f3e6e12455de.md) · *ft*
+- [UK competition watchdog gets new chair after 2-year search](cae389fa-8627-4188-9054-ecceae7bffb5.md) · *markets*
+- [DeFi’s promise of democratising finance remains a distant reality](6bca0eef-92c3-413b-b2a9-2403b12a9f7d.md) · *markets* (technology)
+- [UK Treasury proposes insolvency regime to manage stablecoins’ failures](4c408bef-3b01-4d97-8710-08ab3393b860.md) · *markets*
+- [A horseback escape through Italy’s cowboy country](ef30358a-6604-41ff-b8d1-36d2f904b42f.md) · *ft*
+- [Unilever/Trian: Nelson will up the ante and tidy the pantry](fd398473-9591-4e62-93f6-4cb1b36226c7.md) · *lex*
+- [How Devolver Digital found success by turning gaming on its head](11436d5c-75f4-4400-9dd0-dc777d43b884.md) · *technology*
+- [Five stars for The Smile at the Roundhouse — Radiohead offshoot deliver energy and innovation](76122a53-07e7-4f0e-8049-a56d0e2e6d1b.md) · *ft*
+- [DSM/Firmenich: food fragrances deal has a defensive aroma](615bb955-f674-494f-8832-0434c47bb3bc.md) · *lex*
+- [Brussels ready to propose tariffs on Russian oil as fallback after embargo](065d9946-b762-448b-9ab4-f1f213896d4a.md) · *markets*
+- [EU’s oil ban: if market friction is low, so is the pain for Russia](ebb41f80-5b2d-4e33-b627-70a436862293.md) · *markets* (lex)
+- [Twelve propositions on the state of the world](517fbdac-507a-4e55-97fd-55375c1fe1f1.md) · *martin-wolf*
+- [Laila Gohar shells out on a fava party](7ec0cfd2-d920-4313-9f32-74120c6ba96a.md) · *ft*
+- [Citi may retain Russian banking licence despite trying to sell commercial arm](c2d9c16c-5e3d-41d3-aea1-002e06f8cfe1.md) · *ft*
+- [Elliott to sell Italy’s AC Milan football club to RedBird for €1.2bn](89d6336f-a0e1-434a-aa05-cf0fcccd7190.md) · *ft*
+- [Credit specialist CQS shuts internal fund following outflows](68119851-91e8-4a70-b554-d1c2128c5c1c.md) · *markets*
+- [Chip games without frontiers](7376d377-66b6-4126-b7f8-daadf6c5daf7.md) · *technology*
+- [Gold Fields/Yamana: gyrating gold price holds no fears for acquirer](5e295355-f8f8-42e8-9278-21313d2dc8c8.md) · *markets* (lex)
+- [An opportunity for China to improve ties with foreign investors](f71be63a-54fc-447a-9033-a3d23333ca59.md) · *ft-view*
+- [Will improved finances bring an end to UK university pension battle?](98c66220-fc49-4382-bb4a-55f3a796cb67.md) · *ft*
+- [SFO secures two convictions in green investment fraud](76293da7-475c-416b-aac4-12e5cb41e466.md) · *ft*
+- [UK and EU hit Russian oil cargoes with insurance ban](10372dd3-be3c-42b9-982b-241a38efcc88.md) · *markets*
+- [BNP Paribas to benefit from change to eurozone exposure rules](adb97a6a-d93b-4d14-b7d5-07350a3dace2.md) · *markets*
+- [Boris Johnson’s ethics adviser suggests partygate fine may breach ministerial code](e4c36918-d08f-40ec-b4b5-c9aca55cec4c.md) · *ft*
+- [How the EU’s ban on Russian oil will rock global markets](e62a1ef1-22d9-4591-bda4-0a0d5e5f6c15.md) · *markets*
+- [Bradford named UK city of culture for 2025](6890cc70-0103-4054-9bb1-3f6a9329cf15.md) · *ft*
+- [FirstFT: US to send longer-range rockets to Ukraine](b1974da9-4c03-4778-92dd-a397271cf801.md) · *martin-wolf*
+- [Why do so many working-class people feel alienated at work?](1f5aa82d-d25b-48d9-b71e-661ad539c8b2.md) · *ft*
+- [India’s unicorns cut jobs and close units to conserve scarce capital](4cd42d90-4161-472c-94bf-eef20f9979f6.md) · *technology*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](0ad5dbeb-bca2-466f-9e77-0bd5d2c44922.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](19404dd0-1770-4086-b12c-89bebcd3743a.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](3fc33057-3e7c-40d2-8a6b-08b418293476.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](3ff9dba8-f00d-47d3-9648-9eed601a8897.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](42ea1484-4300-4162-8a62-e9167cce0c23.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](4a3a611c-8c67-4344-abfc-6ab4228d1d01.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](4cc07ecc-b018-4c76-819a-ffabaae70e01.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](52c094d0-98e8-4398-b36b-ab457234d257.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](59fef8ac-7fd0-4d14-b408-1eb9a6343d6a.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](5c63e34f-7bf7-477c-aec5-d3684e194f85.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](62e77a1f-eeb3-47df-b1d7-c2ac5b287f90.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](6379e542-e566-4df3-b246-cb2021bc37d8.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](6effba77-482b-4cd2-acc5-ee5c1ed12b19.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](7068dd93-8a0e-4391-913e-3087b1b2e8eb.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](70e8eb9f-8e6f-4e46-b6c0-25803134b861.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](833bb9e6-5383-4959-a85d-ecbb9dd708cd.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](83c57fca-e476-4486-9679-f4f9a09c0e44.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](854a4e0a-6789-4782-a2ac-ce22da70cec0.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](8e145aff-691f-4a04-8464-874974d71ad3.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](9e8fa63a-a4a6-4318-ba19-5df0a9c1bfce.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](a11f4e4b-0b80-4dac-864d-a6405281ab45.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](a766c89f-1074-4c31-86d9-7286ef348cf3.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](cbe93f87-510f-4f79-ba23-996dafba7029.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](d5fc2655-0bbb-4076-be20-d6b8f34f4643.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](e867c628-5033-4f85-8ad1-100bc3666f52.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](eb912734-5210-41fd-8c22-6f4345b15a12.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](f8e53b19-efe1-4f4f-a248-fc4b32af5944.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](fc50ba2b-2a83-4f26-b189-c0dfeb49d87c.md) · *ft*
+- [Live news updates from June 1: Sheryl Sandberg to leave Meta, Russia holds nuclear missile exercises](fe2f21bb-cf94-4274-a56a-0eb01b27fdd6.md) · *ft*
+- [Forbes abandons plans to list via Spac](e84fb294-43bc-4601-8e81-e37230a2a18b.md) · *markets*
+- [US Supreme Court blocks Texas social media ‘censorship’ law](52d36815-f1f7-4e61-9e0c-7251fe3a7589.md) · *technology*
+- [Why do so many working-class people feel alienated at work?](e84a9ead-12ee-4734-8db8-e1e8e2f7d7e6.md) · *ft*
+- [FT Crossword: Number 17,109](8375caa9-049c-4ce7-813a-884ad48d21e4.md) · *ft*
+- [Letter: Last thing the North Pole needs is cruise ship tourists](aee536d8-220b-4b8e-aaef-9dfcd925e3b3.md) · *ft*
+- [Mexico’s Pemex plans to repay $2bn to suppliers by offering new debt](4b66e5e3-2dfb-484f-b42e-b487bd8f09fb.md) · *markets*
