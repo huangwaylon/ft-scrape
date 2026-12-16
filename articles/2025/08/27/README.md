@@ -1,8 +1,10 @@
 # 2025-08-27
 
-6 articles · [August 2025](../README.md)
+8 articles · [August 2025](../README.md)
 
+- [New York’s office revival doesn’t quite reach the top floor](3015993f-7c6a-4283-8868-a6d49d8f7511.md) · *lex*
 - [Japan’s ‘ninja stealth rally’ draws in global investors](029b78b7-094a-4543-a9b9-e64bd4fb7e87.md) · *equities*
+- [FTAV’s further reading](a46f5104-1a00-478c-a15f-54397fbb3674.md) · *alphaville*
 - [How did those ultra-short-term FX calls pan out?](dc6b9d5b-3c15-4a85-ac41-02a881f5778c.md) · *alphaville*
 - [FTSE 250 outcast Asos falls out of fashion in more ways than one](79da4bef-6003-4f88-a72e-dc1265cf2358.md) · *lex*
 - [Strategy’s sagging bitcoin strategy](c38c9045-0085-4cad-be3a-afc9dd8068fb.md) · *alphaville*

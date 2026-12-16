@@ -1,6 +1,6 @@
 # August 2025
 
-216 articles · [2025](../README.md) · [manifest.jsonl](manifest.jsonl)
+219 articles · [2025](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -8,8 +8,8 @@
 | [2025-08-30](30/) | 2 |
 | [2025-08-29](29/) | 10 |
 | [2025-08-28](28/) | 8 |
-| [2025-08-27](27/) | 6 |
-| [2025-08-26](26/) | 3 |
+| [2025-08-27](27/) | 8 |
+| [2025-08-26](26/) | 4 |
 | [2025-08-25](25/) | 3 |
 | [2025-08-24](24/) | 2 |
 | [2025-08-23](23/) | 4 |
@@ -36,6 +36,6 @@
 | [2025-08-02](02/) | 3 |
 | [2025-08-01](01/) | 12 |
 
-**By section** (an article can be in several): alphaville 69 · lex 54 · equities 51 · ft-view 23 · unhedged 15 · gillian-tett 3 · technology 1
+**By section** (an article can be in several): alphaville 70 · lex 55 · equities 52 · ft-view 23 · unhedged 15 · gillian-tett 3 · technology 1
 
-**By source**: listing 216
+**By source**: listing 219

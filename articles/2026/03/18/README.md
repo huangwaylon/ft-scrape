@@ -1,6 +1,6 @@
 # 2026-03-18
 
-42 articles · [March 2026](../README.md)
+44 articles · [March 2026](../README.md)
 
 - [Oil price surge from Iran war will hurt US growth and fuel inflation, say economists](d4c3f857-eb50-47c5-a109-050a8c2f2346.md) · *markets*
 - [The AI craze that has its claws into China](e242006d-1a8b-403e-9977-74693f7339a9.md) · *technology*
@@ -37,10 +37,12 @@
 - [Trump ally warns US economy not strong enough to cope with Iran war](51ad00f4-1c70-45df-9eb1-fe8038af1fd7.md) · *markets*
 - [French music streamer Deezer battles deluge of AI fraud](8a47191f-db35-4145-a8f3-a80e36bf2ca4.md) · *technology*
 - [How hard will war hit the Gulf’s economies?](e7af75dd-0c5b-4597-9bef-114aea34d77c.md) · *markets*
+- [Nintendo wins by not playing the power game](d60d7c4b-511b-4dfa-b530-dfe2d0535e21.md) · *lex*
 - [Silver linings to the heavy cloud of higher energy prices](f44ae39b-1e73-406e-9e12-c9045dedf0cb.md) · *markets*
 - [BofA pitches bets against European private credit](9719a659-083d-4605-9238-4292b851439a.md) · *markets*
 - [US relaxes sanctions on Venezuela’s PDVSA amid global energy squeeze](18a2f7dd-c0f6-4ced-8355-cada07d7dd41.md) · *markets*
 - [Lex Greensill fails to persuade court to throw out UK director ban case](7270444b-a713-4311-8d81-f83d46b6efd0.md) · *markets*
 - [America’s war on Iran is a gift to Vladimir Putin](0fabaafb-3668-4f97-8418-bc11c06ccbff.md) · *markets*
+- [UK to procure more anti-drone missiles in show of support for Gulf allies](218cd9d8-1b26-465d-8ba3-86e8e8091a66.md) · *technology*
 - [Russia considers sending armed naval patrols to protect ‘shadow fleet’](6ba075d8-890b-40d8-a1a8-8be8ad250822.md) · *markets*
 - [Middle East war day 20 as it happened: White House not considering oil export ban, Benjamin Netanyahu says US-Israeli strikes have destroyed Tehran’s ability to enrich uranium](07f52f59-528b-4bc4-9fca-5fee5f7f6e86.md) · *markets*

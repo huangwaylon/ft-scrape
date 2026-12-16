@@ -1,12 +1,15 @@
 # 2026-01-20
 
-19 articles · [January 2026](../README.md)
+22 articles · [January 2026](../README.md)
 
+- [Stop ignoring AI risks in finance, MPs tell UK regulators](d6a7c795-1cb2-4bca-98c2-6894bdf01029.md) · *technology*
 - [TikTok owner ByteDance targets Alibaba with AI-led cloud drive](3732a646-da35-4437-bfde-7f9efc2725ff.md) · *technology*
+- [Tech titans lined up for Trump’s second inauguration. Now they’re even richer](674b700e-765d-44e0-ba30-13b0c6c5abf1.md) · *technology*
 - [European defence newbies come to market at sky-high valuations](138e4015-5a8b-4802-8e45-3a76ba399bc5.md) · *equities*
 - [Greenland: Taco or Fafo?](2b63ca10-66fb-4d92-b75b-93ba48e11668.md) · *unhedged*
 - [FTAV’s further reading](b19275be-243f-4651-9353-a283e2aeb4d7.md) · *alphaville*
 - [Renault to team up with French defence group to make drones for Ukraine](6474a1a9-4a88-4f76-9685-f8ccb080d5d9.md) · *technology*
+- [Physical AI: robotics are poised to revolutionise business](3449e77c-721b-4fc9-8082-c584d8f74848.md) · *technology*
 - [Microsoft chief Satya Nadella warns AI boom could falter without wider adoption](2a29cbc9-7183-4f68-a1d2-bc88189672e6.md) · *technology*
 - [Why China has so many robot IPOs](6687d2c0-a493-4681-833e-dbb1aae1a17d.md) · *technology*
 - [InterContinental Hotels and the occasionally delightful inefficiency of markets](8324fe21-a143-4ef2-a999-f466a275ac3c.md) · *alphaville*

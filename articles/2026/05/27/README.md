@@ -1,6 +1,6 @@
 # 2026-05-27
 
-34 articles · [May 2026](../README.md)
+37 articles · [May 2026](../README.md)
 
 - [Samsung workers set for $400,000 bonus after deal to share AI profits](1b7625e7-e9ab-4660-aff5-c1e333c31a5c.md) · *technology*
 - [AI Labs: Elon Musk wants AI in space](08d0f837-a4ed-4081-ba39-7026bf15a46a.md) · *technology*
@@ -8,10 +8,13 @@
 - [Eurozone issuers turn to non-euro debt in hunt for new investors](372925fb-1701-44fc-a1f2-6b8213bafe28.md) · *markets*
 - [How AI threatens the giants of consulting](d82d2a5c-74ab-4eb9-a658-fd5467e71670.md) · *technology*
 - [China overhauls world’s biggest surveillance network with advanced AI](f8fa4739-4359-4720-af77-9be1e8370f82.md) · *technology*
+- [For failing water utilities, nationalisation is not a dirty word](4bd53d39-e3fd-441b-8fac-007a3ae1716a.md) · *lex*
 - [KPMG scouts Silicon Valley start-ups in bid to head off AI disruption](bacf6b79-2cab-4870-8890-e7a4fce23f96.md) · *technology*
 - [ExxonMobil wins decisive backing to move corporate domicile to Texas](3ab7df53-af29-4379-8b4a-556e3226dae2.md) · *markets*
+- [How some blockchains enable front-running](2fdbb11e-8c8d-41ae-a585-06d921ae7a53.md) · *markets*
 - [UK software investor Hg strikes first buyout deal since SaaSpocalypse](2addf5f8-56de-42f9-834e-14024f0139d7.md) · *markets*
 - [Bullying problem? The battle inside BP’s boardroom](4eed284f-d78e-48cb-b865-c49e73dbada0.md) · *markets*
+- [How did Jay Powell do at the Fed?](1ff5410e-99be-4560-8f5e-c72b52e5bb6c.md) · *martin-wolf*
 - [Halifax and TSB have outlived their brand-name usefulness](ad5eddf2-6b0b-4b73-9998-6c15fe1f78ec.md) · *lex*
 - [FTAV’s further reading](e89bb180-0f3f-47be-b819-27e3101c2678.md) · *alphaville*
 - [Trad bookies ♥ prediction markets](5794e8f1-32d5-4cdf-834c-4febf9ef5334.md) · *alphaville*

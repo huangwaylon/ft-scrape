@@ -1,6 +1,6 @@
 # 2025-12-10
 
-19 articles · [December 2025](../README.md)
+20 articles · [December 2025](../README.md)
 
 - [UK watchdog bans social media ads promising ADHD and autism treatment](7511f62d-f888-4c60-954f-c931cacacafa.md) · *technology*
 - [China adds domestic AI chips to official procurement list for first time](83c6521e-fe42-49e2-a9fe-eda97168b316.md) · *technology*
@@ -16,6 +16,7 @@
 - [South Korean CEO quits after huge online data breach](5629623b-afb4-4ecd-9015-0177310e6d1c.md) · *technology*
 - [Christine Lagarde says ECB will probably lift growth forecasts](e5b79761-c65e-4192-9c9a-1ee1f6de6e0b.md) · *martin-wolf*
 - [The perils of using AI when recruiting](229983ee-c11f-44fb-8e61-2ac61d8d100a.md) · *technology*
+- [Nick Clegg takes on venture capital role alongside Meta AI scientist Yann LeCun](98cf87d9-3d1c-4f60-9c50-eed36a25e219.md) · *technology*
 - [America’s unfortunate backward step on vaccines](6b4d2745-978f-4f3a-8526-b11646716cfa.md) · *ft-view*
 - [The big (duration) short](b42b9b28-1eb9-411b-b875-a0d7609d59b7.md) · *alphaville*
 - [US state attorneys-general demand better AI safeguards](4f3161cc-b97a-496e-b74e-4d6d2467d59c.md) · *technology*

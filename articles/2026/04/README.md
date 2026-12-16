@@ -1,6 +1,6 @@
 # April 2026
 
-885 articles · [2026](../README.md) · [manifest.jsonl](manifest.jsonl)
+892 articles · [2026](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -24,8 +24,8 @@
 | [2026-04-13](13/) | 33 |
 | [2026-04-12](12/) | 14 |
 | [2026-04-11](11/) | 13 |
-| [2026-04-10](10/) | 36 |
-| [2026-04-09](09/) | 34 |
+| [2026-04-10](10/) | 38 |
+| [2026-04-09](09/) | 39 |
 | [2026-04-08](08/) | 39 |
 | [2026-04-07](07/) | 29 |
 | [2026-04-06](06/) | 15 |
@@ -35,6 +35,6 @@
 | [2026-04-02](02/) | 34 |
 | [2026-04-01](01/) | 36 |
 
-**By section** (an article can be in several): markets 461 · technology 240 · alphaville 76 · lex 50 · unhedged 24 · ft-view 24 · gillian-tett 6 · martin-wolf 4
+**By section** (an article can be in several): markets 461 · technology 247 · alphaville 76 · lex 50 · unhedged 24 · ft-view 24 · gillian-tett 6 · martin-wolf 4
 
-**By source**: listing 885
+**By source**: listing 892

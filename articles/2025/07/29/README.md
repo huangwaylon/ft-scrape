@@ -1,8 +1,9 @@
 # 2025-07-29
 
-9 articles · [July 2025](../README.md)
+10 articles · [July 2025](../README.md)
 
 - [Industry conferences are not dull — at least for those who organise them](ceddccbe-3106-4b87-b453-5e58b908b1de.md) · *lex*
+- [It is not too late for investors to ride the European stock rally](9b799e6c-7799-4035-8289-afa50a95a61c.md) · *equities*
 - [The market is looking through the tariffs](2fdfd736-80dc-47d0-9c5e-874d3b66d3f1.md) · *unhedged*
 - [FTAV’s further reading](ade8ba51-06a4-4db3-832f-e09d3bc71568.md) · *alphaville*
 - [Are consultants really utterly pointless?](bacf891f-0398-4f4d-bc54-6773743afa34.md) · *alphaville*

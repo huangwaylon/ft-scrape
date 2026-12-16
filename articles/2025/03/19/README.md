@@ -1,6 +1,6 @@
 # 2025-03-19
 
-14 articles · [March 2025](../README.md)
+16 articles · [March 2025](../README.md)
 
 - [Chip sector supplier raises $3bn in Japan’s biggest IPO since 2018](913bd22c-6e79-4433-9b56-fbaf16598a28.md) · *equities*
 - [Rio Tinto dismisses proxy advisers’ support for review of UK listing](fd11bdc3-0436-4c45-b548-7d8afd2b1748.md) · *equities*
@@ -14,5 +14,7 @@
 - [Tech groups boost IPO revival hopes despite market tumult](363440aa-7f52-4fb6-89fb-62cfaae6a81b.md) · *equities*
 - [Zara does not belong on the sales rack](8e943cf2-5937-4fd0-9a8e-d0fd3538a2df.md) · *lex*
 - [Elon Musk’s X is a lesson in ebitda and ebit-don’ts](7dd4029d-2c1e-4370-972e-3e46ed85a268.md) · *equities*
+- [Turkish assets take a confidence hit](016cc43e-12da-4970-8f27-a693d8910ac1.md) · *lex*
+- [The alarming detention of the Turkish president’s rival](ee3d8d91-1573-4236-9f41-749ced732732.md) · *ft-view*
 - [Federal Reserve cuts US growth forecast as Trump’s policies weigh on outlook](a8510da8-1743-412d-b849-12888b1e1e3e.md) · *equities*
 - [CoreWeave looks to raise up to $2.7bn in IPO](fcd64fbf-6397-4768-87f4-21f1e191b46b.md) · *equities*

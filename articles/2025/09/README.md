@@ -1,10 +1,10 @@
 # September 2025
 
-227 articles · [2025](../README.md) · [manifest.jsonl](manifest.jsonl)
+234 articles · [2025](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
-| [2025-09-30](30/) | 13 |
+| [2025-09-30](30/) | 14 |
 | [2025-09-29](29/) | 11 |
 | [2025-09-28](28/) | 4 |
 | [2025-09-27](27/) | 1 |
@@ -24,16 +24,16 @@
 | [2025-09-13](13/) | 2 |
 | [2025-09-12](12/) | 13 |
 | [2025-09-11](11/) | 8 |
-| [2025-09-10](10/) | 6 |
-| [2025-09-09](09/) | 9 |
-| [2025-09-08](08/) | 5 |
-| [2025-09-07](07/) | 1 |
-| [2025-09-05](05/) | 7 |
+| [2025-09-10](10/) | 8 |
+| [2025-09-09](09/) | 10 |
+| [2025-09-08](08/) | 6 |
+| [2025-09-07](07/) | 2 |
+| [2025-09-05](05/) | 8 |
 | [2025-09-04](04/) | 8 |
 | [2025-09-03](03/) | 8 |
 | [2025-09-02](02/) | 10 |
 | [2025-09-01](01/) | 7 |
 
-**By section** (an article can be in several): alphaville 87 · equities 47 · lex 47 · unhedged 21 · ft-view 20 · gillian-tett 3 · martin-wolf 2
+**By section** (an article can be in several): alphaville 87 · lex 50 · equities 47 · ft-view 24 · unhedged 21 · gillian-tett 3 · martin-wolf 2
 
-**By source**: listing 227
+**By source**: listing 234

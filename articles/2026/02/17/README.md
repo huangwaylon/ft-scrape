@@ -1,8 +1,9 @@
 # 2026-02-17
 
-29 articles · [February 2026](../README.md)
+30 articles · [February 2026](../README.md)
 
 - [EU privacy watchdog opens probe into Elon Musk’s X over sexualised AI images](3c720c9b-d2b6-41b3-a7b7-960b5f1fb94b.md) · *technology*
+- [India seeks a ‘Delhi Declaration’ on AI](f4d6ef7d-9a26-4e43-9cf8-ad3874993e12.md) · *technology*
 - [Danaher strikes $10bn deal for medical device maker Masimo](da25dd17-0e28-4ad1-bc38-a8be2ab88368.md) · *technology*
 - [Orbán draws US support ahead of Hungary’s election](43b8ca28-51e1-4445-b2ae-3469fb02b9a0.md) · *markets*
 - [Software isn’t dead, but its cosy business model might be](8784de75-861f-4460-b8c3-6937f626dbd1.md) · *lex*

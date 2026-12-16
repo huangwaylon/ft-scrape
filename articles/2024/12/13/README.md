@@ -1,6 +1,6 @@
 # 2024-12-13
 
-10 articles · [December 2024](../README.md)
+11 articles · [December 2024](../README.md)
 
 - [Donald Trump’s election win sparks trading surge for banks and brokers](d9a01771-5007-47f8-9f59-ce9d52f8f5f7.md) · *equities*
 - [Albert Edwards’ favourite ‘bonkers-on-stilts’ chart of the year](cc39d35f-bbf7-4acd-ba94-44998c292f5c.md) · *alphaville*
@@ -12,3 +12,4 @@
 - [Broadcom soars past $1tn as chipmaker projects ‘massive’ AI growth](77895378-3dbf-4dbb-93e0-6fc6c0b2c959.md) · *equities*
 - [Directors’ Deals: Auction Technology Group finance chief offloads £1.2mn worth of shares](796ad52d-d745-4916-815f-68350c4542cf.md) · *equities*
 - [Hertz and the Big Rig](12c984b4-d67a-4a12-90d0-91ae325d5a59.md) · *alphaville*
+- [The mysterious promise of the quantum future](7ce2f04a-f8e2-4e3d-8602-776647c520c9.md) · *ft-view*

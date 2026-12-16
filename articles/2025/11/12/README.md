@@ -1,6 +1,6 @@
 # 2025-11-12
 
-23 articles · [November 2025](../README.md)
+25 articles · [November 2025](../README.md)
 
 - [What if the AI race isn’t about chips at all?](e4c9ac58-d64e-487a-b06d-e71be47f31c9.md) · *technology*
 - [Tech groups are Europe’s torch bearers but scaling up is difficult](f5313195-506d-4f8c-8740-a7e5da5998f0.md) · *technology*
@@ -13,11 +13,13 @@
 - [Nvidia supplier Foxconn signals sustained data centre boom](9a2c573c-a194-4b6b-8796-55abbf604155.md) · *technology*
 - [SoftBank shares slide after Nvidia stake sale](c2ff4579-b06a-4ea3-a00a-7cd4edd55751.md) · *technology*
 - [Google sues Chinese group selling software behind text message scams](f90f6657-8fd7-4ee4-9ef4-3694b501e3d7.md) · *technology*
+- [UK regulators set to gain greater powers over cyber security failures](3db6e238-a6ec-47c8-8c21-de9d405c00ab.md) · *technology*
 - [Novo’s M&A failure could nurture future successes](4d7baba2-fe80-4401-8c21-c3fb53d15328.md) · *lex*
 - [M&A bankers: what’s your spirit animal?](21bc9155-a280-4ca4-8a9d-2d62b50d1fba.md) · *lex*
 - [Anthropic to invest $50bn in new US data centres](aa55c835-df0e-4ddf-a405-c655a8af22f7.md) · *technology*
 - [Here’s a post about shoe prices and, no, we’re not sure why either](401e6059-e2da-4bcd-81dd-bd7c972b5bb0.md) · *alphaville*
 - [Tackling social media’s ‘monster’ problem](7282adcb-a107-479f-aca3-ef1b20103cba.md) · *technology*
+- [Waymo to roll out driverless taxis on highways in three US cities](092c3687-e021-4ce7-9acd-5c601c3b9137.md) · *technology*
 - [EU readies new investigation into Google over news publisher rankings](644edfe6-ccba-466a-bc93-e82f59e124df.md) · *technology*
 - [You won, Jane Street. Enjoy the t-shirts, we hope they make you happy](316c8b7b-fcef-43dc-8f31-06656996d83e.md) · *alphaville*
 - [How high are OpenAI’s compute costs? Possibly a lot higher than we thought](fce77ba4-6231-4920-9e99-693a6c38e7d5.md) · *alphaville*

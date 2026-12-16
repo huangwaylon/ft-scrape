@@ -1,6 +1,6 @@
 # 2025-10-17
 
-25 articles · [October 2025](../README.md)
+26 articles · [October 2025](../README.md)
 
 - [Google’s data centre push in India exposes gaps in AI safeguards](d69a16b5-8088-411f-bfe2-d26e990108c5.md) · *technology*
 - [Silverines cash in on a dysfunctional market](129eac2f-bb5f-400f-bd3a-b0a8e2a148ad.md) · *lex*
@@ -16,6 +16,7 @@
 - [US stocks steady as investors shrug off banking jitters](e6cd65b5-a70b-467e-9a93-6c484afb18bf.md) · *equities*
 - [FTAV’s Friday charts quiz](2874d111-f199-4b46-8570-72229582b39e.md) · *alphaville*
 - [*SOLD OUT* We’re doing a pub quiz, in New York City, on 11 November. Get your tickets NOW!](1706ae1a-239c-4f86-a45d-80752013a196.md) · *alphaville*
+- [How is AI reshaping the world of work? You asked, we answered](59376ed5-a252-4185-8b68-db1bd760ba8c.md) · *technology*
 - [A little peep inside one of London’s hot new quant powerhouses](906fd713-8341-4651-a1b7-6f7b28881bac.md) · *alphaville*
 - [Apple signs $700mn deal for US Formula 1 rights](2abf7ace-f7ef-41da-be80-8fe07bbe4a87.md) · *technology*
 - [Carmakers gear up for chip battle after China curbs Nexperia exports](91304da5-6537-4f80-955a-6cb1df05cbc8.md) · *technology*

@@ -1,6 +1,6 @@
 # 2026-03-27
 
-36 articles · [March 2026](../README.md)
+38 articles · [March 2026](../README.md)
 
 - [Hong Kong woos asset managers with potential tax cuts](f46b1f0c-485d-499f-aa54-b41469056d6e.md) · *markets*
 - [Echoes of history: what the oil shock means for your money](37ab11f7-2ba0-4d76-a5b5-e3dec460628e.md) · *markets*
@@ -11,6 +11,7 @@
 - [The global food crisis unleashed by the war](27e07c19-723a-4fce-adab-82538c350e74.md) · *markets*
 - [UK watchdog hits Bank of London with new client freeze](243dda45-5981-4f3f-aa81-15de1a1e8e77.md) · *markets*
 - [Equitable and Corebridge look to crash Apollo’s party](17827e61-c629-45cf-ac6a-22fb21a9d27c.md) · *markets*
+- [The new Disney CEO’s horrible first week](9ff5697f-2237-49a4-8deb-e525771dda9e.md) · *technology*
 - [Everything you always wanted to know about credit (but were afraid to ask)](286bf3e2-ff8a-41ca-a594-67deed955d76.md) · *alphaville*
 - [FTAV’s further reading](ab178a17-d6e3-40e9-b8f3-5214fc4690e7.md) · *alphaville*
 - [Corporate bonds are the new stocks](48ee620b-f75d-41fb-9836-e9cec3a4715e.md) · *unhedged*
@@ -33,6 +34,7 @@
 - [US appeals court overturns $16bn Argentina ruling in blow to Burford Capital](1fcd7bd6-5512-479e-8587-31766fbaa095.md) · *markets*
 - [A helium shortage could be the next Hormuz headache](8d715a36-ddb0-4dec-95c9-9a9b1214d873.md) · *alphaville*
 - [When dependence on America becomes a vulnerability](7660b905-3923-489b-a80c-e2f07c0d767b.md) · *ft-view*
+- [Google nears deal to help finance multibillion-dollar data centre leased to Anthropic](af949b0b-3e24-4eaa-9a52-0a841ac1ff22.md) · *technology*
 - [The Trump coin and lessons from the Ostrogoths](9f58019f-a83a-448f-89e2-26e54a8b451a.md) · *markets*
 - [UK diesel stockpiles at risk, warn traders](b20bd209-0f76-486a-8ad5-d2fb7f539b24.md) · *markets*
 - [Memory chip stocks shed $100bn as AI-driven shortage trade unwinds](e4e15692-187e-4466-832e-ec267e792292.md) · *technology*

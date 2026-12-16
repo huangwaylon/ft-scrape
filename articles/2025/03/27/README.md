@@ -1,6 +1,6 @@
 # 2025-03-27
 
-11 articles · [March 2025](../README.md)
+12 articles · [March 2025](../README.md)
 
 - [China opens path to revival in A-share listings](5cee4423-fbcd-46c0-836b-defdfb095322.md) · *equities*
 - [FTAV’s further reading](7f97d1d7-1b20-423f-b7d6-7ecd2c50b4d0.md) · *alphaville*
@@ -13,3 +13,4 @@
 - [CoreWeave raises $1.5bn in scaled-back IPO as investors’ AI enthusiasm cools](371fbefb-93ca-4b74-b598-1f0e74eacffa.md) · *equities*
 - [The year’s biggest AI float just became an IPOuroboros](daaf2a6a-27a9-46cd-b325-6ed497648f17.md) · *alphaville*
 - [Car tariff wacky races will still produce some winners](eb52198d-5d43-47fa-a3d9-b482ce685d94.md) · *lex*
+- [US car tariffs help Chinese EVs to race ahead](dab74f65-af56-49a8-ba71-8c7e70b2b228.md) · *ft-view*

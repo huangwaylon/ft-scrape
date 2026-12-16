@@ -1,10 +1,13 @@
 # 2026-03-20
 
-35 articles · [March 2026](../README.md)
+38 articles · [March 2026](../README.md)
 
 - [Supermicro drops 33% after co-founder charged with smuggling Nvidia chips to China](d605ebac-bfae-4cec-a7d9-8696f2a5d748.md) · *technology*
 - [China cracks down on fuel and fertiliser exports](3033f98c-f69a-4628-8806-3fe5a3ccda3b.md) · *markets*
+- [The ‘Armageddon scenario’ for gas markets](81262bb3-0bf4-42d5-b41c-cd91bb316844.md) · *markets*
+- [Introducing Untold: Opus Dei](bf8f3d9a-9fb6-45e9-8684-1a2919da0f25.md) · *technology*
 - [AI sell-off’s worst-hit company grapples with ‘SaaSpocalypse’](206df66d-09ac-46b6-a3c6-a25aaf07eb8a.md) · *technology*
+- [The black-box funds fuelling insurers’ private credit binge](908273c0-5eea-435d-a178-5449a95b8e10.md) · *markets*
 - [JPMorgan deploys tech to monitor junior bankers’ working hours](5ee9d5f1-9b9b-4aee-8712-111e873e241a.md) · *technology*
 - [Airlines draw up contingency plans over jet fuel shortage fears](1d65be52-df93-41e3-869e-3194bc24f6a0.md) · *markets*
 - [The war over tail risks is in full swing](f20feee2-0c85-4138-9c41-86b691b74a06.md) · *gillian-tett*

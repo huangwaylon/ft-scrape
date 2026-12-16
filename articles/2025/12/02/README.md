@@ -1,7 +1,8 @@
 # 2025-12-02
 
-17 articles · [December 2025](../README.md)
+19 articles · [December 2025](../README.md)
 
+- [Apple replaces head of AI with executive poached from Microsoft](bb261377-fbf8-488b-8d3e-9b92cf8a78e1.md) · *technology*
 - [Vladimir Putin’s visit ties India in knots](c9b6df5a-61f5-42f0-8552-417fe822d6f1.md) · *technology*
 - [UK pension funds dump US equities on fears of AI bubble](9d90d557-48e5-4f4b-a927-88071cef8ea9.md) · *equities*
 - [Videos are the new start-up pitch decks](50f88b82-adc3-4b00-bab6-4f4ad8653730.md) · *technology*
@@ -16,6 +17,7 @@
 - [In a crisis, Strategy stacks dollars](93cc4a0e-ba37-4920-a7cb-ab6a37c1a923.md) · *alphaville*
 - [Google-backed fusion group moves to commercialise neutral-beam technology](5ce71dfd-7ebe-4030-a5d5-ab68d84ab272.md) · *technology*
 - [Mistral unveils new models in race to gain edge in ‘open’ AI](bc9339a6-a8e4-4c6d-b77a-f9cffafb8a9f.md) · *technology*
+- [It’s time to sound the alarm on growing fiscal and financial risk](fd094d3e-01b4-4f1c-838c-bc1ffb493a02.md) · *martin-wolf*
 - [Andrew Bailey helps out UK banks — and maybe European ones too](bcad46c1-af37-4d38-bc3f-ccbff9a05474.md) · *lex*
 - [Britain must improve how it uses its fiscal watchdog](44ddd339-c7d7-40cc-a3b8-88c3a8563c21.md) · *ft-view*
 - [Taiwan’s AI boom leaves traditional manufacturers trailing](ef15d02b-daf2-4463-9448-411bce647cc3.md) · *technology*

@@ -1,11 +1,12 @@
 # 2025-10-27
 
-20 articles · [October 2025](../README.md)
+21 articles · [October 2025](../README.md)
 
 - [Global stocks rally on US-China trade optimism](5d1d38bd-147e-4140-abed-cf548d8d62f3.md) · *equities*
 - [Silicon Valley called — the 1990s are back](834487ce-2357-40c4-bf45-34562e522755.md) · *technology*
 - [JPMorgan offers staff AI chatbot to help write performance reviews](84308936-e277-4ae0-b384-502d60375456.md) · *technology*
 - [The need to tighten UK fiscal policy is also an opportunity](10444f44-e288-4616-8a60-7dd29b2ac6fa.md) · *martin-wolf*
+- [Home tech to soup up your dinner – and your security](2e6fede1-c1a1-4cf8-8e94-4401d608f156.md) · *technology*
 - [The AI rollout is here - and it’s messy | FT Working It](0434c905-dc57-460c-8cbe-de0c7b713ca4.md) · *technology*
 - [One of America’s best-known watch brands is now from Milton Keynes](d33662b9-1255-4e9e-8fe2-db9ea5a4d9b7.md) · *alphaville*
 - [CPI inflation: a bit better](69266473-b56d-4f87-b151-d401bba378b3.md) · *unhedged*

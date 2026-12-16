@@ -1,7 +1,9 @@
 # 2025-07-03
 
-5 articles · [July 2025](../README.md)
+7 articles · [July 2025](../README.md)
 
+- [FTAV further reading](174f1688-f933-495b-9ac8-ed53ef11e259.md) · *alphaville*
+- [Are bigger AI models better stock pickers? Maybe, but probably not](89d88cbf-a92c-43d2-b8af-88ae26529be0.md) · *alphaville*
 - [Are we rallying, or overcorrecting?](036a613f-a290-44d0-aed2-1da011b9804a.md) · *unhedged*
 - [Stablecoins might revolutionise payments, but what if they don’t?](e80ddcf1-9ad0-45cf-acc5-f9154c817250.md) · *alphaville*
 - [Paramount settles one conflict, and sparks another](74d1b1e2-ad9e-41a1-b99a-e984855dfbaa.md) · *lex*

@@ -1,6 +1,6 @@
 # 2025-12-11
 
-20 articles · [December 2025](../README.md)
+23 articles · [December 2025](../README.md)
 
 - [Google DeepMind to build materials science lab after signing deal with UK](b20f382b-ef05-4ea1-8933-df907d30cc2c.md) · *technology*
 - [Taiwan probes leaks of vital chip technology](a30cd04b-ca3a-405c-826b-28a3b2de9d94.md) · *technology*
@@ -8,9 +8,12 @@
 - [FTAV’s further reading](54db55cd-f185-4c2a-b18d-6d0862c841ab.md) · *alphaville*
 - [The Fed is stuck](507f01b8-48a2-440e-9921-c73317a0378a.md) · *unhedged*
 - [Yes, the BoE thinks about QT value for money. But does the MPC?](84e7ed3f-4467-4c05-94dd-aad1802186c5.md) · *alphaville*
+- [AI giveth and taketh away and nuclear gets hot](bb55eba1-8f89-41cc-bbcc-ef258169c868.md) · *technology*
 - [The 10 best worst hostile takeover offers ever](baf7dd4f-1ebd-4dc6-819a-b1eee477dd34.md) · *alphaville*
 - [S&P 500 closes at record high as consumer-led rally blunts Oracle slide](e4ae8299-e0a4-4e36-8c8f-d59b22202284.md) · *equities*
+- [Why media titans are duelling to get Batman on the balance sheet](92f61103-82f2-47b7-9fc5-8c33cd609bb0.md) · *lex*
 - [Who needs a priest when you have a chatbot?](afa543a8-6d5f-4990-8efa-31c2f888edc0.md) · *technology*
+- [‘Hollywood is shocked’: Warner Bros sale looms large over movie industry](9a6183f3-4d02-4add-85ec-69f337697616.md) · *technology*
 - [The AI Shift: How to read the news](ac275231-2b7d-4730-90b2-5b26a3cd5150.md) · *technology*
 - [Private capital-backed Mollie buys GoCardless for €1.1bn](7904647c-91ea-4e90-b496-5d249a7a5d91.md) · *technology*
 - [The mind-bending complexities of quantum investing](03346767-0e1b-4b68-8a56-ec81b3b31000.md) · *technology*

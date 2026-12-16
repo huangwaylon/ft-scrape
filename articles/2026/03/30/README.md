@@ -1,6 +1,6 @@
 # 2026-03-30
 
-38 articles · [March 2026](../README.md)
+39 articles · [March 2026](../README.md)
 
 - [Pro-AI group to spend $100mn on US midterm elections as backlash grows](6a3f1938-759d-4ae4-924e-6a0feac14e24.md) · *technology*
 - [Middle East war day 31 as it happened: Trump hails ‘progress’ on Iran deal but threatens huge infrastructure attack](dcf55026-1c12-4643-84c2-d68f86b012eb.md) · *markets*
@@ -10,6 +10,7 @@
 - [US bets billions of dollars on unproven groups in rare earths deals](4ba88e38-fdfd-447c-9250-163cd85293c4.md) · *markets*
 - [Food giants were finally starting to cut prices — then the war began](0ccad631-0961-42d7-89fc-31743c418f4e.md) · *markets*
 - [The lords and alleged lawbreakers among MFS’s eclectic borrowers](cac1f938-a19f-48b8-aab2-41a666c73723.md) · *markets*
+- [Flagship Ineos project risks delay from Strait of Hormuz crisis](dc55ed32-c38b-4897-a1b6-d19b6d42875e.md) · *markets*
 - [TotalEnergies made bumper profit on Middle East oil bet](eba87bd4-7e55-4a7b-b14c-71bf486bfd31.md) · *markets*
 - [What to do when the ‘public good’ of information goes bad](c1af9258-a77d-469c-8b8b-b455321786b3.md) · *martin-wolf*
 - [WTO reform talks collapse over US-Brazil stand-off](ac711230-3ee6-467f-824a-3a74d356076c.md) · *technology*

@@ -1,9 +1,11 @@
 # 2026-02-03
 
-33 articles · [February 2026](../README.md)
+37 articles · [February 2026](../README.md)
 
 - [Global investors need to go on Japan watch right now](d60f9558-63bb-4c41-bda4-745e678bf855.md) · *markets*
 - [Meet the fintech worth more than Revolut](d5e0cfd2-1b58-435d-bfcf-6d3915b05bb1.md) · *markets*
+- [Can this £250 gadget stop you snoring forever?](b3ab8ed4-ab3d-4bd7-89e1-50e1a31d7003.md) · *technology*
+- [Fuel cell groups ride AI wave as data centres strain the power grid](c818cb50-60ee-4439-9ce0-7f36ecc37ced.md) · *technology*
 - [Boss of private equity group Permira quits UK for Switzerland](c395f651-c86b-4c1b-b925-896c9eb77b0d.md) · *markets*
 - [OpenAI’s ChatGPT push triggers senior staff exits](e581b7a4-455c-48e6-a87c-c39bb9c62a12.md) · *technology*
 - [UBI fans must remember a job is about more than the money](18ee22b9-5d62-445e-829f-c454378595c3.md) · *technology*
@@ -23,6 +25,7 @@
 - [You can see the computer age everywhere but in the construction industry](2ae2db14-0fae-4a9a-8cc3-6c611a069782.md) · *alphaville*
 - [Monetary Policy Radar preview: ECB’s February meeting](113de076-1ae3-40aa-9511-bb8cbf1be5b4.md) · *markets*
 - [Peter Mandelson lobbied against US bank reforms on behalf of Jeffrey Epstein and Jes Staley](e50f2f0a-f1b5-4c6d-b4c0-58435dbc9b63.md) · *markets*
+- [French prosecutors raid Elon Musk’s X offices in Paris](3a47f27f-6ecb-429e-86fa-e8b8d78b0784.md) · *technology*
 - [Taking a trip down memory lane](c6f16fbb-1091-4f26-a1ea-4aa9414208dc.md) · *alphaville*
 - [Walmart’s market value hits $1tn](475805b1-d6d0-4fd7-bb6c-8fb70e081010.md) · *markets*
 - [US stocks drop on fears AI will hit software and analytics groups](48ec5657-c2e7-4111-a236-24a96a8d49e7.md) · *markets*
@@ -30,6 +33,7 @@
 - [Super Nintendo — the Japanese gaming company that became a global giant](b120bf2f-b491-488e-86f1-0da9f1ad1dbf.md) · *technology*
 - [Odey firm’s internal probe unearthed 46 allegations against founder](73b1c8b7-792e-4d36-8d1a-371d71710443.md) · *markets*
 - [Under Prabowo, Indonesia is veering off course](5489c97a-0506-42e2-8a36-22ac428ed1b8.md) · *ft-view*
+- [The new rules of finance, courtesy of Elon Musk](8a012108-3560-4cf4-8716-740cfb992ba6.md) · *lex*
 - [Santander agrees $12.2bn deal to buy north-east US bank Webster Financial](cc68c782-cf03-4126-b5b1-c7d733e1ccc9.md) · *markets*
 - [Princeton University cuts expectation for endowment returns](55b8f7db-7142-413b-8565-f96b65da3bd5.md) · *markets*
 - [The next Fed chair](0c72a04e-8b11-4e82-ba4a-3143662043e5.md) · *markets*

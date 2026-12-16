@@ -1,9 +1,12 @@
 # 2025-12-03
 
-30 articles · [December 2025](../README.md)
+33 articles · [December 2025](../README.md)
 
+- [Anthropic taps IPO lawyers as it races OpenAI to go public](3254fa30-5bdb-4c30-8560-7cd7ebbefc5f.md) · *technology*
 - [The Wolf-Krugman Exchange: Maga man and Mamdani](14c36f01-c4e6-4d6c-8357-099ff6370d44.md) · *martin-wolf*
+- [Defying death: The longevity lab](8a2bdaa7-d2d6-4651-a57b-89ac1c4998cf.md) · *technology*
 - [AI chatbot race enters crunch phase](a14da300-b182-470e-b141-6cebb9a4968e.md) · *technology*
+- [Military aims to use AI to reshape the battlefield](e6feb06e-2fef-4966-8dde-a97df69dce52.md) · *technology*
 - [Firms harness AI tools in search for competitive edge](c4e4cdd8-3ae8-4531-98d1-226d774333dc.md) · *technology*
 - [Robots promise to take the grunt work out of laboratory experiments](684a5f85-6061-45aa-a00a-beb9a7241c74.md) · *technology*
 - [Complete rethink of business models needed to realise AI’s benefits](0bba73c4-ad33-4060-bbc5-c18c55b7942b.md) · *technology*

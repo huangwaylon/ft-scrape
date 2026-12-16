@@ -1,7 +1,8 @@
 # 2026-01-16
 
-17 articles · [January 2026](../README.md)
+18 articles · [January 2026](../README.md)
 
+- [Mother of one of Elon Musk’s children sues xAI over sexual images](519aba5f-13b6-4156-9271-d9e7fca3bbaa.md) · *technology*
 - [Donald Trump calls for emergency energy auction to make tech giants pay for AI power](9b3d179e-129c-4aa1-a5c0-1cc1703b0234.md) · *technology*
 - [Social media companies purge 4.7mn accounts after landmark Australia ban](e8542783-d21a-45eb-87c6-302d74bb6849.md) · *technology*
 - [Is the US about to screw SWFs?](2ff4d282-6dfb-403b-9082-c74d10ee97f0.md) · *alphaville*

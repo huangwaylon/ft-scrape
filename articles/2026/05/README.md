@@ -1,6 +1,6 @@
 # May 2026
 
-861 articles · [2026](../README.md) · [manifest.jsonl](manifest.jsonl)
+875 articles · [2026](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -8,8 +8,8 @@
 | [2026-05-30](30/) | 10 |
 | [2026-05-29](29/) | 32 |
 | [2026-05-28](28/) | 38 |
-| [2026-05-27](27/) | 34 |
-| [2026-05-26](26/) | 27 |
+| [2026-05-27](27/) | 37 |
+| [2026-05-26](26/) | 32 |
 | [2026-05-25](25/) | 18 |
 | [2026-05-24](24/) | 11 |
 | [2026-05-23](23/) | 13 |
@@ -22,7 +22,7 @@
 | [2026-05-16](16/) | 9 |
 | [2026-05-15](15/) | 51 |
 | [2026-05-14](14/) | 37 |
-| [2026-05-13](13/) | 39 |
+| [2026-05-13](13/) | 45 |
 | [2026-05-12](12/) | 42 |
 | [2026-05-11](11/) | 29 |
 | [2026-05-10](10/) | 18 |
@@ -36,6 +36,6 @@
 | [2026-05-02](02/) | 16 |
 | [2026-05-01](01/) | 32 |
 
-**By section** (an article can be in several): markets 450 · technology 231 · alphaville 86 · lex 42 · unhedged 24 · ft-view 17 · gillian-tett 5 · martin-wolf 5 · equities 1
+**By section** (an article can be in several): markets 454 · technology 238 · alphaville 86 · lex 43 · unhedged 24 · ft-view 18 · martin-wolf 6 · gillian-tett 5 · equities 1
 
-**By source**: listing 861
+**By source**: listing 875

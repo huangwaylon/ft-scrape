@@ -1,13 +1,15 @@
 # 2026-03-19
 
-36 articles · [March 2026](../README.md)
+42 articles · [March 2026](../README.md)
 
 - [UK to protect steel industry with new import tariffs](3b82ca8e-e6c9-4beb-a334-b1c8a0dea297.md) · *markets*
 - [AI is moving from answering questions to taking action](b58742fc-19be-437e-96f7-31508dc317bc.md) · *technology*
 - [Indonesia faces fuel fears as half its population travels for Eid](628f8749-f7ec-4bf1-8856-e0d72c8bab4a.md) · *markets*
+- [PwC US boss says partners who resist AI have no place at the firm](cd365ae8-0f9c-4c33-8ee0-7fad89abd125.md) · *technology*
 - [European manufacturing misery? Some sectors have never had it so good](a892277b-e419-4543-bea8-04cfdd052856.md) · *alphaville*
 - [Apple supplier Murata starts US-China rare earths decoupling](42252fe0-008d-48e1-912e-b925a382c70e.md) · *markets*
 - [Tired of sports betting? Take a punt on babies](392782fe-78e7-4cfd-8ebc-c0a4b89cf1ea.md) · *technology*
+- [Calls for probe after ex-Army chief pressed minister to buy drones](5db81cb6-fac5-4d86-93ff-973f8b54a645.md) · *technology*
 - [When it comes to your pension, don’t believe the hype about private equity](b7f146ad-3f78-4190-ab0d-e706fd9a0ce4.md) · *markets*
 - [Scale is not everything in asset management](5769bfab-e672-44bd-a6cf-286bf93f7e62.md) · *markets*
 - [Economists have caught the AI bug](b46fa7c5-1dcd-4d08-96fd-7d5ef7915524.md) · *technology*
@@ -17,6 +19,7 @@
 - [The Fed can only wait and wonder](278fe91f-c4d6-4a71-81c0-d0103252b3f1.md) · *unhedged*
 - [A test for chip testing and SoftBank’s stumble](ab2c1bb5-b248-4c14-b181-08659dccc9fe.md) · *technology*
 - [FTAV’s further reading](bff83115-50f9-4f45-84be-17d2cc88648a.md) · *alphaville*
+- [Uber strikes $1.25bn deal with Rivian for robotaxi fleet](9e09df32-cfc7-4a9e-9acd-fab25653a25c.md) · *technology*
 - [Net zero expectations slip to 2070 for some energy executives](d4a12a72-18d0-4bd6-bd83-b6a98bcab9c7.md) · *markets*
 - [Gilts sell off after Bank of England warns of inflation risks](c0a967b6-19d0-4e50-9a8e-8ae510d43d08.md) · *markets*
 - [BofA apologises for bet against European private credit](363a2bc3-566a-4cc2-b69c-28db1782816e.md) · *markets*
@@ -25,7 +28,10 @@
 - [Stocks and bonds tumble as investors price in ‘protracted energy shock’](3f4a6ad4-9216-4b5c-830f-11854787bb52.md) · *equities*
 - [‘Armageddon scenario’ for gas markets as Qatar hit by missiles](5b66d91f-f94a-4ea1-b90f-ce62ccb15d50.md) · *markets*
 - [EQT-backed vet group IVC Evidensia readies IPO](6ac80891-28f0-43bf-8380-1c5b870e89b7.md) · *markets*
+- [US regulators slash Wall Street capital rules to boost bank lending](5282dc9b-d5f0-4bb3-95ee-be15801c41fa.md) · *markets*
+- [Trustpilot deserves a more favourable appraisal](c4d4ea22-7602-4e99-9385-c3aea2c30322.md) · *lex*
 - [AI travel agents? Bring them on](b517a815-355f-4b10-b5b3-c554f9923c76.md) · *technology*
+- [Trump administration says it is not considering oil export ban as prices surge](126efbff-251b-4a0f-8031-29864385d7fe.md) · *markets*
 - [Iran allows handful of favoured ships through Strait of Hormuz](d2198c3a-520b-4e88-aad4-d83a03b4f7be.md) · *markets*
 - [Tokens may soon drive the AI economy](b7f681a5-fef8-4156-bbfa-88f9c93e08b4.md) · *markets*
 - [Europe needs to prepare now for an extended energy shock](5b9df1a3-9418-4ecb-846e-11a032042e6c.md) · *markets*

@@ -1,7 +1,8 @@
 # 2025-09-30
 
-13 articles · [September 2025](../README.md)
+14 articles · [September 2025](../README.md)
 
+- [China’s Alibaba is a late entrant to the AI pantheon](398db24e-78db-413e-bc3f-f635824c7221.md) · *lex*
 - [Emerging markets are finally rallying](359c54b6-82d0-45b1-985c-5427f062fd42.md) · *equities*
 - [FTAV’s further reading](0b675369-402b-427e-a1f0-86786cd8ab9b.md) · *alphaville*
 - [Other people’s money, and the problem with Mileism](5f4bb8d6-e93c-4bf0-b0ae-f459255eb8c7.md) · *alphaville*

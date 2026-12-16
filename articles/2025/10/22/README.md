@@ -1,6 +1,6 @@
 # 2025-10-22
 
-29 articles · [October 2025](../README.md)
+31 articles · [October 2025](../README.md)
 
 - [Sequoia COO quit over Shaun Maguire’s comments about Mamdani](8e6de299-3eb6-4ba9-8037-266c55c02170.md) · *technology*
 - [Mission to Mars: Bad science fiction](d0d7112d-a6ed-49e4-97c0-04a060dbabc2.md) · *technology*
@@ -28,6 +28,8 @@
 - [How to run a global business in a re-globalised world](0940aa70-8d28-4c0f-bbc4-d394a6a6ef9b.md) · *technology*
 - [PepsiCo shouldn’t bottle its restructuring](3ec8c09a-c254-4814-b6cc-9892be57a173.md) · *lex*
 - [Trump’s victory for fossil fuels in shipping](b2487eca-c319-4200-b14e-1fde9a19b80e.md) · *ft-view*
+- [OpenAI prioritised user engagement over suicide prevention, lawsuit claims](47b00423-1060-43c9-8c28-23631cb7a4d1.md) · *technology*
+- [Reddit sues AI search engine Perplexity for scraping its data](8a3da2aa-bfc1-4847-862d-978ff1ba24c9.md) · *technology*
 - [Tesla profits drop more than a quarter despite record car sales](8476bce8-fa5c-4476-bfff-e7cc742a105a.md) · *technology*
 - [Elon Musk really deserves that $1tn bonus package](2bcd5e08-30ef-43bf-bd5c-f205df0f946d.md) · *lex*
 - [Andreessen Horowitz lines up $10bn for next wave of tech bets](92262343-b4e0-406e-8a01-2199d45d719e.md) · *technology*

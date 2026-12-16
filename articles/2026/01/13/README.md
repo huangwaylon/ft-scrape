@@ -1,6 +1,6 @@
 # 2026-01-13
 
-17 articles · [January 2026](../README.md)
+19 articles · [January 2026](../README.md)
 
 - [Yen tumbles and Japan stocks soar as election talk reignites ‘Takaichi trade’](54a3eca2-33cf-474c-ba87-098489a8eee2.md) · *equities*
 - [Welcome to a post-human world: the vast anonymity of the data centre](76923f37-f0a1-4aa8-9162-2e9643d48bd7.md) · *technology*
@@ -12,6 +12,8 @@
 - [Do markets care about Fed independence?](414aad2d-c958-40e7-8dc6-a5e4ee9f4f78.md) · *unhedged*
 - [Wellcome Trust builds cash pile as it warns on record-high equity markets](1bc7d391-56c1-40f1-8db2-c2895ef67fe1.md) · *equities*
 - [Games Workshop bans use of AI in its designs](82bf41f4-7020-4c41-9ca6-f5b7390e9198.md) · *technology*
+- [AI cannot take responsibility for human faults](3236334f-4b0c-4fa2-a673-f8a9c46f9c06.md) · *technology*
+- [Keir Starmer signals tougher stance on children’s social media access](d0d239f5-44cd-4c78-be08-ce55670e7808.md) · *technology*
 - [Carmakers find workaround for Nexperia chip shortage](bb384dae-e927-469e-bd7f-c82b7760b9f5.md) · *technology*
 - [Elon Musk’s $1tn mega-bonus is now a meme](f8660e28-afa4-4c32-ba03-9deb5a3e3438.md) · *lex*
 - [Repo is even bigger than we thought](220d2bde-547a-439b-b1a4-16fe090638a0.md) · *alphaville*

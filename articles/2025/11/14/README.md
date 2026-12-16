@@ -1,6 +1,6 @@
 # 2025-11-14
 
-18 articles · [November 2025](../README.md)
+19 articles · [November 2025](../README.md)
 
 - [US stocks steady after global tech rout](fa9b11c5-187e-449c-b227-a75c56d1a152.md) · *equities*
 - [Football investors face gruelling second half](ddda91bd-403f-4942-86dc-f5ab52074293.md) · *lex*
@@ -11,6 +11,7 @@
 - [EU invests more in ‘traditional’ weapons development than drones and AI](5d93bbcb-492e-491c-b81a-8e8b490d6107.md) · *technology*
 - [The bond market crashes the AI party](cf8374dc-63b2-41b8-b780-7b7bfb96adb1.md) · *unhedged*
 - [The tax-efficient wheels of British government](6f552efe-1ecd-4d28-aaf7-8302f4df9964.md) · *alphaville*
+- [Celebrated or penalised? Employers confuse staff over AI rules](67f05d7d-8b9c-4467-b94b-cf43b51089cb.md) · *technology*
 - [Introducing The Almighty Bond Cat: a beautiful way to wear and carry an Almighty Cat that loves bonds](f684bc71-aa30-4360-95c6-6c1f3d09fa62.md) · *alphaville*
 - [Of Tether, Cantor, and Satoshi statue soft-power diplomacy . . .](57dd63c5-4633-4c10-ba76-aea3a82d26b3.md) · *alphaville*
 - [Michael Burry, the short seller who bet against AI](7fe1362b-d696-4334-86ef-607b80f1739f.md) · *equities*

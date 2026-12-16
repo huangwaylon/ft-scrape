@@ -1,9 +1,12 @@
 # 2025-01-28
 
-9 articles · [January 2025](../README.md)
+12 articles · [January 2025](../README.md)
 
+- [US chipmaker Nvidia rebounds after historic tumble](bff03ccb-2655-41cc-8301-bd02d493e0ef.md) · *equities*
 - [Why Nvidia investors are spooked by Chinese AI upstart DeepSeek](ee83c24c-9099-42a4-85c9-165e7af35105.md) · *equities*
 - [Wall Street’s AI ‘bubble’ echoes dotcom excesses, Ray Dalio warns](eef8dbc9-bd04-4502-bdc2-1092aa4251b2.md) · *equities*
+- [What DeepSeek’s AI really means for the market](98e55df3-9da8-467c-950d-b469ad2ea621.md) · *unhedged*
+- [DeepSeek and the dollar are spoiling ‘Trump trades’](b96f6962-3c2b-4bcf-96c1-4cf5fd08bfdd.md) · *equities*
 - [How Oxford and Cambridge spinouts could boost UK growth](70ba190d-5c11-4bed-8bf3-77759d77e8e6.md) · *lex*
 - [UK law firm suspends trading after management disputes](24b2a995-7eb1-4a22-9d65-be5e77a1aad6.md) · *equities*
 - [Bank of England is squeezing small banks too hard](f8eb1bef-0cf5-4f12-8abf-ffb5118c2631.md) · *lex*

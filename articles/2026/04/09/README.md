@@ -1,6 +1,6 @@
 # 2026-04-09
 
-34 articles · [April 2026](../README.md)
+39 articles · [April 2026](../README.md)
 
 - [Middle East war day 41 as it happened: S&P 500 posts longest winning streak since October on ceasefire optimism](5fa84873-0c45-462d-9f8b-3adbc9f0a164.md) · *markets*
 - [BlackRock’s ambitious India shake-up falls short](b7510eda-20ef-4d94-933f-3c8ea31b041f.md) · *markets*
@@ -17,6 +17,7 @@
 - [Arm chief Haas in line to lead much of SoftBank’s international business](7c61190d-e0dd-4ccf-994c-a8af273f5e9c.md) · *technology*
 - [FTAV’s further reading](05ee3373-d054-42ab-8670-9cbbd6d3a4b6.md) · *alphaville*
 - [The ceasefire bounce](f3ca59b9-4c99-4a41-9e7d-5f1db0209e16.md) · *unhedged*
+- [Apple’s foldable snags and OpenClaw coming to smart glasses](63f8c66f-d429-4ff2-adcf-b28f58f45661.md) · *technology*
 - [OECD urges governments to rapidly unwind costly fuel duty cuts](e77bf078-7cc3-4bd7-a0a5-b09cb6b7a61b.md) · *markets*
 - [The climate showdown between Big Oil and US states](2f4bdc70-0ced-45b3-ad33-09185fb1569f.md) · *markets*
 - [UK exposes covert Russian submarine operation](5886e003-0b9f-4921-b9ed-e07514fe22a3.md) · *technology*
@@ -24,8 +25,12 @@
 - [The AI job loss story is all about bundles](b69f8599-eaf1-477a-a5a8-60a715e56a04.md) · *technology*
 - [OpenAI halts Stargate UK data centre project](124189b9-8b2b-4d62-a94b-8a91673ea378.md) · *technology*
 - [EU to relax methane rules to secure energy supplies](bf577c80-e3d0-463e-87ee-cc029add0b79.md) · *markets*
+- [Listen up: AI’s communication blind spot](e085f027-60cc-4079-9d79-54f70836e29a.md) · *technology*
 - [Uzbekistan prepares to list state assets in London](132b900f-6cb5-4def-b262-4b0f35a082a2.md) · *markets*
 - [EU urged to create €10bn-€65bn fund for natural and climate disasters](a149226e-65b7-4d70-ae5c-f0f24236802f.md) · *markets*
+- [The chips chokehold that could end the AI investment boom](f1af8c86-4e6c-4531-b229-32e25011ddb0.md) · *technology*
+- [The quantum computing race is wide open](053c8c39-9836-47e5-90f5-4798b3cf4c7c.md) · *technology*
+- [London mayor takes aim at social media companies over disinformation](4f954158-18ac-465b-b88f-271e3ac287eb.md) · *technology*
 - [Elon Musk’s grip on the future of US space exploration](3ba71056-3c01-4768-81db-2be5e36a7d49.md) · *ft-view*
 - [Will Donald Trump end US financial dominance? You asked, Alphaville answered](dddfdd0b-2dc2-4151-98b8-662687744167.md) · *markets*
 - [For Oura and Whoop, health has a reasonable chance of being wealth](1362f461-8a07-4521-b5f1-88350405fdde.md) · *lex*

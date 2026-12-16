@@ -1,6 +1,6 @@
 # 2026-02-11
 
-37 articles · [February 2026](../README.md)
+38 articles · [February 2026](../README.md)
 
 - [Disclosure rules for ‘buy now, pay later’ lenders diluted by UK regulator](877c52d9-e2f6-40cc-bf7a-e01818fafb62.md) · *markets*
 - [How a ‘zombie’ chipmaker became Nvidia’s vital AI ally](3cb37eb1-97e8-44d9-9fa4-ef2a5649da8e.md) · *technology*
@@ -22,6 +22,7 @@
 - [Monte dei Paschi director resigns after insider trading allegations](675451ab-cfe9-4872-ac0a-94cd2211b088.md) · *markets*
 - [Trump’s home investment crackdown is all about the suburbs](4c6bc641-f933-4a10-abed-c26626e5843e.md) · *alphaville*
 - [Nickel price jumps as Indonesia slashes quota at world’s biggest mine](37455758-532a-41ce-9276-e4f1093aa100.md) · *markets*
+- [Should AI companies have the power to decide if chatbots live or die?](6db38f23-b68c-4408-be51-7d88bfd1aac1.md) · *technology*
 - [Shares in UK wealth managers hit as AI contagion spreads](5904b66f-2144-44d7-af24-66c075677d92.md) · *markets*
 - [Total may be forced to halt all Russian LNG exports, says CEO](6cd925b8-f372-4480-9101-c195731c9e08.md) · *markets*
 - [Swatch needs to call time on its asset-heavy model](b00a8071-9d7e-4ea1-9c79-ef39ae1724a4.md) · *lex*

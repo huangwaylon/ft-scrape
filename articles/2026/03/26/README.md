@@ -1,6 +1,6 @@
 # 2026-03-26
 
-49 articles · [March 2026](../README.md)
+50 articles · [March 2026](../README.md)
 
 - [The rise of China’s hottest new commodity: AI tokens](2567877b-9acc-4cf3-a9e5-5f46c1abd13e.md) · *technology*
 - [Hong Kong weighs ‘big bang’ tax cuts for asset managers](b018d802-a7d1-4853-9acd-d3007a61cf72.md) · *markets*
@@ -51,3 +51,4 @@
 - [Donald Trump extends Iran talks deadline after sell-off on Wall Street](6fc9a9f5-ce8f-471a-a4d2-2166d63e3bd8.md) · *markets*
 - [Tether hires KPMG as auditor ahead of US expansion](7109e6d1-dfa1-44b4-a23f-278f6f356489.md) · *markets*
 - [Middle East war day 28 as it happened: US expects conflict against Iran to last another 2-4 weeks, oil climbs while stocks hit](ef7cb7f7-829c-499d-a075-52ac485e3de9.md) · *markets*
+- [Trump administration blocked from punishing Anthropic over Pentagon row](db1392dc-5042-4ed4-873e-f826429b5f0e.md) · *technology*

@@ -1,6 +1,6 @@
 # 2025-11-13
 
-21 articles · [November 2025](../README.md)
+22 articles · [November 2025](../README.md)
 
 - [India boosts homegrown WhatsApp rival in tech nationalism drive](08a5adf8-781c-4bc9-a2db-6ea3d90c8c09.md) · *technology*
 - [‘Phantom’ data centres muddy forecasts for US power needs](331f8e5c-a813-48d4-9af6-806c8482eede.md) · *technology*
@@ -17,6 +17,7 @@
 - [The curious rise of 4iG](b61df549-32a5-4fae-83ce-b1191783a753.md) · *alphaville*
 - [‘Big Short’ investor Michael Burry to close hedge fund as he warns on valuations](cec33db6-7842-4bf5-80d5-677007bcab3e.md) · *equities*
 - [‘Big Short’ star Michael Burry names FT Alphaville charts quiz winner as successor](b6ea22a5-539f-43c8-8527-852f682add2c.md) · *alphaville*
+- [To see how the US credit boom could end, turn to Chapter 7](40d4c5d1-8667-49c8-83ae-6884fdaea0ef.md) · *lex*
 - [Wall Street stocks slide as tech jitters return](36211977-d032-401d-a15c-9404d547c3b1.md) · *equities*
 - [AI concentration does not breed strength](7da7039f-e076-480d-8786-7f0e1ce6df8a.md) · *technology*
 - [The golden age of US credit card rewards may be at an end](1ce02f74-d094-4a91-b38c-398dd9646964.md) · *lex*

@@ -1,6 +1,6 @@
 # 2026-01-22
 
-17 articles · [January 2026](../README.md)
+20 articles · [January 2026](../README.md)
 
 - [South Korean leader celebrates ‘Kospi 5,000’ moment as stock market soars](238f5fd4-e8f6-4eb0-9e3d-78066d6ccbe8.md) · *equities*
 - [Mukesh Ambani’s Jio listing set to headline record year for Indian IPOs](1fceb9aa-8f32-4095-a115-aa490898b0e2.md) · *equities*
@@ -14,7 +14,10 @@
 - [Thoma Bravo doles out hard truths about software pay](2dd141c5-570e-40ee-a29f-e54b8449c2f7.md) · *lex*
 - [No FT, No Index (part 2)](fc504668-caef-473e-a0b0-c21b45a03b44.md) · *alphaville*
 - [Vanguard cuts UK exposure across £52bn fund range](7d52615d-8abc-42a9-9dcc-111b10c15319.md) · *equities*
+- [UK’s broadband ‘altnets’ need some serious rewiring](a27bee11-bad7-48b5-98f7-11525a97e58d.md) · *lex*
 - [The AI Shift: What millions of job ads reveal about AI displacement](7fbc1871-2b84-4973-813b-b48a1c097a69.md) · *technology*
+- [Elon Musk’s SpaceX lines up four banks for blockbuster IPO](55235da5-9a3f-4e0f-b00c-4e1f5abdc606.md) · *technology*
+- [Data centre suffers setback after UK government admits planning error](888c756f-4de1-4b71-a0cb-05db1098f976.md) · *technology*
 - [AI advertising wars are finally breaking out](21455358-3cc1-4459-940f-b7798679b0da.md) · *technology*
 - [Trump’s alarming threat to invoke the Insurrection Act](fa6a6e7d-801a-4f67-b892-4ecc5e65fc17.md) · *ft-view*
 - [Intel shares drop 17% as supply issues limit growth](847efe3b-44c5-44cc-9529-16bb01e21484.md) · *technology*

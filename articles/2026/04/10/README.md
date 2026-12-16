@@ -1,9 +1,10 @@
 # 2026-04-10
 
-36 articles · [April 2026](../README.md)
+38 articles · [April 2026](../README.md)
 
 - [Middle East war day 42 as it happened: Lebanon and Israel agree to talks in Washington next week](ffef195c-8b3c-48fc-bddd-64036880dc6f.md) · *markets*
 - [Is Trump’s $300bn Ambani’s $40mn?](7e3a68ab-5789-4bc3-aed3-fb9a9dae0041.md) · *markets*
+- [Scott Bessent called in US bank CEOs to discuss Anthropic model’s cyber risks](397bf755-54cf-4018-a01d-8f714d8667c5.md) · *technology*
 - [India struggles to stabilise rupee as war creates depreciation pressure](7b4ee96d-8bcb-4c75-b1db-d3b6de0bfc93.md) · *markets*
 - [African governments turn to complex derivatives as debt costs rise](9b76876e-a2f4-46ee-8cd9-ba1ca8459475.md) · *markets*
 - [China’s Alibaba shifts towards revenue over open-source AI](b39da303-3188-447b-8b65-3dd8dad8b59a.md) · *technology*
@@ -18,6 +19,7 @@
 - [John M Fife and the warm embrace of death-spiral financing](22152164-9a1d-407a-978a-6dc619c0a98f.md) · *alphaville*
 - [FTAV’s further reading](d2e7fa22-e724-4af6-9991-c5361c7043a3.md) · *alphaville*
 - [Why are small stocks outperforming?](2f3e0eab-afe8-4bfa-8bac-2f1cb8690f3c.md) · *unhedged*
+- [Ukrainian interceptors downed Iran’s drones in Middle East, says Volodymyr Zelenskyy](d0dbac4f-ecb6-4ccd-b15b-7d48aee2b213.md) · *technology*
 - [Surveying the Middle East’s energy infrastructure damage](73deaed8-4458-426f-955c-00f5be73ce69.md) · *alphaville*
 - [BP’s Exxon emulation lands it in hot water](212135e1-f66d-4c0e-bd51-8a8fbd3ae3ba.md) · *markets*
 - [FTAV’s Friday charts quiz](2f102e82-819b-4a9a-a046-4c9a55c474d1.md) · *alphaville*

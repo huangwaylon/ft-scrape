@@ -1,6 +1,6 @@
 # 2025-12-08
 
-28 articles · [December 2025](../README.md)
+29 articles · [December 2025](../README.md)
 
 - [Atlantic Bastion: the UK’s response to Russia’s submarine threat](d8033706-c4dc-489b-b44b-d79d717070a9.md) · *technology*
 - [I’m honoured and humbled to be bragging to you today](300e6d79-b2ff-4516-8adf-6fe5058b5579.md) · *technology*
@@ -24,6 +24,7 @@
 - [Donald Trump to issue executive order for single federal rule on AI regulation](47d54ca4-2ea3-4519-b860-e466ee7802b6.md) · *technology*
 - [Google’s ‘TPU’ chip puts OpenAI on alert and shakes Nvidia investors](d8585870-17a5-43a0-95ef-cbebb1995107.md) · *technology*
 - [Paramount gatecrashes Warner Bros-Netflix deal with $108bn hostile bid](7981af0e-ad93-4c11-8c1c-09b0167bf4d6.md) · *technology*
+- [The State of AI: life in 2030](5bff1202-b2ce-439a-8687-8f8b919c683e.md) · *technology*
 - [The Netflix age has been great for consumers but terrible for artists](b49cd2de-f95d-47d3-bba0-cdb619176a84.md) · *technology*
 - [Unilever’s ice cream spin-off doesn’t hit the sweet spot](86585f2d-61f3-4387-bcaa-5b32fafe151c.md) · *lex*
 - [The White House’s rupture with the western alliance](e05535aa-4dbb-4cb5-998b-7495e96c59a9.md) · *ft-view*

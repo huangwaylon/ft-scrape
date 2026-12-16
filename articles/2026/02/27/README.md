@@ -1,6 +1,6 @@
 # 2026-02-27
 
-35 articles · [February 2026](../README.md)
+36 articles · [February 2026](../README.md)
 
 - [The companies behind China’s dancing, joking robots](3b44c858-10ce-4edd-b0a8-59a522ff5bb0.md) · *technology*
 - [AI will not kill jobs in India’s outsourcing sector, says WNS chief](811a4ae0-6770-4314-b1df-2cb375dc1bf8.md) · *technology*
@@ -9,6 +9,7 @@
 - [Shell grapples with debt crisis at key clean energy venture](e54a1d80-db05-4e22-8fc0-e1b3c71ddc7c.md) · *markets*
 - [Jeff Bezos’s $30bn start-up seeks tens of billions to buy industrial companies disrupted by AI](7b1bdc9d-c857-4ec9-91b4-fb4f6dd2e43b.md) · *technology*
 - [Ineos puts a new industrial spin on a morbid financial game](6c9d55f9-4435-4ca4-928a-eb1456ed67c9.md) · *lex*
+- [Pentagon moves to build AI tools for China cyber operations](a56d70b5-669c-4bcc-8541-a4961fc99802.md) · *technology*
 - [Private equity’s problems explained in one blow-up](425da36b-e987-44f5-93fb-682e9dbda047.md) · *markets*
 - [China’s central bank moves to slow renminbi’s advance](074bdcb1-32d2-4401-a035-6aba368c866b.md) · *markets*
 - [Global stock discounts vs US stock discounts](747aaab1-adca-49b6-a701-29773c67460f.md) · *unhedged*

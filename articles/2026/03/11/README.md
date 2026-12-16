@@ -1,6 +1,6 @@
 # 2026-03-11
 
-49 articles · [March 2026](../README.md)
+51 articles · [March 2026](../README.md)
 
 - [How a US official’s deleted post sent oil markets on a wild ride](26f34fbf-226e-4957-beda-a9dbd2e0477a.md) · *markets*
 - [Trump says India’s Reliance will back first new US oil refinery in 50 years](9ead6309-ca6d-4f24-b765-360b840bc01b.md) · *markets*
@@ -16,9 +16,11 @@
 - [Drones, lasers and radars: Middle East war spurs hunt for cheaper air defence](1d283f95-0f06-48be-8181-a79e254e0faf.md) · *technology*
 - [JPMorgan marking down loan portfolios of private credit groups](389a0003-d8de-4afd-9de9-be6e9fc6888c.md) · *markets*
 - [How to fight deepfakes](dd95e880-241a-4fd6-9f83-b49176b005e7.md) · *technology*
+- [UBS’s new private equity deals confront an old problem](c2f4d5b8-cca8-4ef5-b939-bc64f69946e2.md) · *markets*
 - [Gulf disruption chokes sulphur flows supporting swaths of global industry](dd2498cc-d221-4645-9fae-34d1d832c15d.md) · *markets*
 - [The economic consequences of war with Iran](dab7d625-77f8-40ff-aeb9-451f81772125.md) · *markets*
 - [FTAV’s further reading](f982f7c2-aa8c-4e2f-922a-5c13f539d958.md) · *alphaville*
+- [Green investors threaten BP with legal action over rejected resolution](12203331-b4ff-4e58-a23d-65f2e136a54e.md) · *markets*
 - [The UK lender that spun the titans of finance](7177140f-58ea-45e5-950e-5f9076b09f29.md) · *markets*
 - [How the war in Iran changes our scenarios](628aed21-6aa0-470e-8ade-cff19bf8c1d3.md) · *markets*
 - [RIP Wilshire Indexes. And all wannabe index disrupters?](df26b41a-1bc1-4c00-84b6-deb7e403316e.md) · *alphaville*

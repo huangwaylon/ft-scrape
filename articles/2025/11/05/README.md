@@ -1,9 +1,10 @@
 # 2025-11-05
 
-28 articles · [November 2025](../README.md)
+29 articles · [November 2025](../README.md)
 
 - [AI to power new fight against scam callers](f73a2966-f3a3-4b69-ae9f-1000a4b269ce.md) · *technology*
 - [US and European stocks recover after tech-driven sell-off](09c64d3f-3cc5-4138-9310-e85acca0a7ce.md) · *equities*
+- [AI bubble worries spread to Asia](7032fde9-8ba6-4694-8b03-64e3704bb756.md) · *technology*
 - [The $17bn nuclear start-up without any revenue](d87cb0ac-b599-46b9-8a4d-9a8b55541ab2.md) · *technology*
 - [Deutsche Bank explores hedges for data centre exposure as AI lending booms](c0428010-1373-463e-91e6-8fe7d64a26df.md) · *technology*
 - [Primark spin-off puts a gilded financial theory to the test](f247f49a-6168-4d93-b734-9cd94caf3e2a.md) · *lex*

@@ -1,6 +1,6 @@
 # 2025-05-01
 
-9 articles · [May 2025](../README.md)
+10 articles · [May 2025](../README.md)
 
 - [Japan’s share buybacks nearly triple as governance push gains pace](61434cdf-29b4-43a4-b3e7-fd7ef8cea22e.md) · *equities*
 - [Norway’s oil fund targets $400mn trading cost savings using AI](6cda7685-40f7-493a-9d24-8355083c8ecd.md) · *equities*
@@ -11,3 +11,4 @@
 - [Half an Elon Musk is still better than none](be23dfb1-87c1-4125-b8a2-532caf406bab.md) · *equities*
 - [Should we care more about the ‘adjusted’ in THG’s adjusted Ebitda?](ae68cc2a-6c8c-4916-95f6-5a6e8483e1b3.md) · *alphaville*
 - [Watch for the ripples in otherwise calm bond markets](b105e840-54ed-4aae-8cf3-aeecc17e5f0f.md) · *equities*
+- [A dangerous stand-off between India and Pakistan](5972a5ce-64dc-4c2a-9fa0-80cb8ad575dc.md) · *ft-view*

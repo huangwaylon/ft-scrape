@@ -1,9 +1,10 @@
 # 2025-10-08
 
-22 articles · [October 2025](../README.md)
+26 articles · [October 2025](../README.md)
 
 - [Japanese stocks blossom ahead of time](ab7bb263-ad0d-4577-8f73-b93276656c15.md) · *equities*
 - [Vietnam upgraded to emerging market status by FTSE Russell](692704cc-a25b-455f-9ccc-9bde02da3c51.md) · *equities*
+- [Mission to Mars: Elon Musk's 'Starship' Enterprise](ec0a9776-8035-4863-9144-b08eb035337b.md) · *technology*
 - [Insurers balk at multibillion-dollar claims faced by OpenAI and Anthropic](0211e603-7da6-45a7-909a-96ec28bf6c5a.md) · *technology*
 - [Global investors stage cautious return to Chinese start-ups](c753e570-78ef-4a6a-9cdd-bdb7efa5ad50.md) · *technology*
 - [European satellite group Iceye weighs new funding at $2.5bn valuation](08883786-3e75-4a44-b7cc-451704ebcf87.md) · *technology*
@@ -21,6 +22,9 @@
 - [Can man land, and live, on Mars?](6c3c0272-74c1-4efd-afc5-d6b90f13d8fd.md) · *technology*
 - [US tariffs are still *checks notes* around 10 per cent](c8f0bc1d-33e0-4960-b60e-bb978db9d5c0.md) · *alphaville*
 - [Youths arrested over Kido hack linked to attack on hospital and food supplier](3aa27e59-7b18-46b9-86f8-f93d81a7ff7a.md) · *technology*
+- [The flawed Silicon Valley consensus on AI](34748e3e-92d1-4b42-9528-f98cf6b9f2f2.md) · *technology*
+- [Paying off angry investors is becoming a profitable trade](6c0c1f7c-d23c-4c38-82c2-8fd29d5acb8d.md) · *lex*
 - [Merger-shy US regional banks are finally taking plunge](9855ed0a-f313-4aae-a204-093d295fdf90.md) · *lex*
+- [The Conservatives’ long road back to credibility](e6635f3c-42d7-428c-a021-ef7cb634ecaf.md) · *ft-view*
 - [Elon Musk settles former Twitter executives’ lawsuit over severance pay](1ade0d43-ac3d-4768-8c8c-fc14c73cf4a6.md) · *technology*
 - [India’s digital ID a ‘massive success’, says Keir Starmer](ce22e78c-4a0c-49ca-a658-f2167df7f31d.md) · *technology*
