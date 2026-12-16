@@ -21,7 +21,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { args: 'streams', header: extra, bail: '1000', off: '0', noext: '1' }
+          - { args: 'parallel 8 48', header: extra, bail: '1000', off: '300', noext: '0' }
+          - { args: 'parallel 16 96', header: extra, bail: '1000', off: '400', noext: '0' }
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
@@ -39,5 +40,10 @@ jobs:
           FT_PROFILE_DIR: /tmp/ft-test-profile
           ARGS: ${{ matrix.args }}
           BLOCK: ${{ inputs.block }}
-        run: set -f; xvfb-run -a node test/ci_speed_test.mjs ${ARGS/BLOCK/$BLOCK}
+        run: |
+          set -f
+          nproc; free -m | head -2
+          # resource sampler: memory used/total (MB), 1-min load average, chrome process count
+          ( while sleep 10; do echo "RES mem=$(free -m | awk '/Mem/{print $3"/"$2}') load=$(cut -d' ' -f1 /proc/loadavg) chrome=$(pgrep -c chrome)"; done ) &
+          xvfb-run -a node test/ci_speed_test.mjs ${ARGS/BLOCK/$BLOCK}
 
