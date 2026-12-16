@@ -1,35 +1,68 @@
 # 2022-08-18
 
-31 articles · [August 2022](../README.md)
+64 articles · [August 2022](../README.md)
 
 - [South Korea divided over response to fishermen’s murders](90e9e6c9-2b9e-414f-b5bd-67a6d37077d8.md) · *ft*
 - [Hosepipe bans announced in UK](8151576d-1d93-4ddf-a6d6-bcfdaf669f1a.md) · *ft*
 - [Tory leadership race sets stage for ‘stand-off’ with Holyrood](d4a39b58-49dc-4858-8a87-b36199c1c9a4.md) · *ft*
 - [Time ‘running out’ for new schemes to help British households with energy bills](f75d6ce9-411f-4794-bcc3-b3c89cbdcbc2.md) · *ft*
 - [Goldman Sachs: D-Sol’s remix sounds a lot like the original](4a636bf7-dac1-4f45-9fe6-efd21ca78862.md) · *ft*
+- [Odesa struggles back to life after lifting of Russia’s port blockade](5cdca99d-08fd-45a2-845c-050e2e729e10.md) · *ft*
+- [Deadline looms for trustees of non-taxable trusts](07ccd182-4528-48a1-a89c-b3a62aaf10f2.md) · *ft*
 - [The village wedding caught in the Taliban’s battle for Kabul](c47f75e1-c822-4bb0-9d2b-18c808ee571c.md) · *ft*
 - [Missteps at Missfresh](f826d9b6-bc61-4cf2-bdf6-38519d26e08e.md) · *ft*
+- [Food writer Juana Pepa on her favourite things](b568f77e-96ba-4fba-a2cb-d849ea2eb02f.md) · *ft*
+- [It’s time for Europe to ask Norway to cut the price of gas](7d674295-af10-4b08-a396-50d9266cbbef.md) · *markets*
+- [Would China go to war over Taiwan?](f571957d-9a8a-4e7c-8bd6-2174995342ed.md) · *ft*
 - [Would China go to war over Taiwan?](1438e2c1-c928-4202-87cb-e1308d340650.md) · *ft*
 - [ESG labelling provides limited insights for investors, study says](e1759849-8138-4b71-8ad5-6e9f29e60404.md) · *markets*
+- [China’s largest property group Country Garden warns of 70% plunge in profit](0b52834d-c4fb-497d-9ad0-68cf646536a8.md) · *ft*
 - [Has Bridgewater’s big European short been squeezed?](a4c0d5dd-43ce-4228-bd24-0d0d82f1f094.md) · *alphaville*
 - [Vietnam gets a bigger bite of Apple, Nintendo heirs put their wealth to work](5b30433c-62cc-4f16-8585-27f00c54f595.md) · *technology*
 - [Adyen shares slide as hiring spree and travel costs hit earnings](34b100c0-7058-4b15-82ee-8efbf70defdb.md) · *markets* (technology)
 - [China boosts coal usage as extreme heat triggers power shortages](fc316e81-b584-485e-b349-e313098ac3a7.md) · *ft*
+- [Toronto’s booming craft beer scene — an insider guide](be80d47e-0495-46f4-b519-c99d1feb8b7e.md) · *ft*
+- [Gaming group Embracer expands despite market downturn](53c60069-932d-4042-89b3-33738e1c7ba0.md) · *technology*
 - [Geely: worst of times is the best of times to build a global auto network](da7400fb-8a1b-4869-a6d1-c61a600e5d79.md) · *lex*
+- [Sojourn by Amit Chaudhuri — failure to connect](982497fa-2592-48cc-8839-94e9b3dfadf0.md) · *ft*
+- [Celebrity stylist Sam McKnight: ‘Boris Johnson’s hair is a disguise, a distraction’](b08703bf-e413-484d-b916-c8a43d0676dd.md) · *ft*
 - [Erdoğan backs peace talks between Kyiv and Moscow](605b98c9-2031-4926-851c-12f8ef536150.md) · *ft*
+- [TikTok’s extraordinary rise signals a more multipolar internet](828f755d-5ce6-4da6-a369-852cc1f3ad1d.md) · *technology*
 - [Emirates suspends Nigeria flights over failure to repatriate funds](d458efc3-0aba-4d33-aa9d-bea6970f02c6.md) · *ft*
+- [Made.com considers raising fresh equity after tough year](6a48e3cd-d7c7-43bf-af62-c8b8411064c5.md) · *ft*
+- [Free Chol Soo Lee, review — how bad luck led to a death sentence](9f812ddf-2f8a-4740-8f81-ffb1ad8eee4e.md) · *ft*
+- [UK energy groups call for ‘immediate’ increase in £400 bills rebate scheme](be7d4453-8beb-404e-b3a3-48f0243b848a.md) · *ft*
+- [Carlsberg/inflation: beer group’s defensive fizz prone to go flat](f7feaede-00d7-46c1-a750-e428474dbe12.md) · *lex*
 - [The appetite for lofty tech visions has waned](ff592129-6d9a-47f2-b63e-a19a359d5b92.md) · *technology*
+- [Liz Truss’s retro regulatory plans are a backwards step](e30ff978-70e2-4646-9718-374d0bd8c164.md) · *markets* (ft-view)
 - [Accounting/going concern: Made.com shows limits of auditors’ statements](4e2d3298-cc0d-4ce0-a367-d88a0954de1a.md) · *lex*
+- [Estée Lauder/Tapestry: China exposure goes from gain to pain](ae289a8a-7a0b-406a-8bbb-fb13a20f33d6.md) · *lex*
+- [Scientists discover process to destroy harmful ‘forever chemicals’](89ca02cb-7918-4fc5-b98f-a2c8b605b65e.md) · *ft*
+- [P&O Ferries parent DP World reports record profits](b5e0ab85-b0d7-41fa-8dda-f982888983db.md) · *ft*
+- [Judge moves towards unsealing parts of Mar-a-Lago search affidavit](60c6fa5d-73bb-4e07-ae86-f467824a0783.md) · *ft*
+- [FirstFT: Trump Organization’s former CFO pleads guilty in tax fraud case](7116fea1-74b1-4a68-a4f0-af57747af21f.md) · *ft*
+- [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](0433e895-f074-44c2-8349-1ddd47d1e96e.md) · *ft*
+- [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](1d3f8d86-7bb9-4f03-93e8-c8544276362c.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](1d4f5c39-677b-44f8-ba40-0bc8fcecb7d5.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](21a6607b-2e41-408e-87f4-7a8f97740086.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](2cc4a2af-4c07-44a8-86fc-f52a9f750ba4.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](408ea5d6-5abb-43b7-af31-63b4fd8e03ba.md) · *ft*
+- [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](425fe65b-a4ce-4b3e-af7e-dc95d2440b7f.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](4f39c7ae-fa74-441e-aa5c-b3c21fc3775f.md) · *ft*
+- [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](55bd4cea-8c12-4a50-ad49-2ff7b023e012.md) · *ft*
+- [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](69fe3d55-24d1-4466-b0e7-ba10468b8201.md) · *ft*
+- [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](8220aad7-cae4-453c-aa29-4aff7ba4299b.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](8886b762-c1c5-4111-a5f5-11dd12af174c.md) · *ft*
+- [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](a0035797-7c40-4e12-88fe-28418f8488ed.md) · *ft*
+- [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](b9523cb2-e2cd-445e-8fb3-f874054e3d51.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](c2a35880-384a-42a8-aa1e-49de6f24ba0b.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](d56e2860-da07-417c-84a9-31232dfd2048.md) · *ft*
+- [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](e320795b-a2b3-4d6c-91a2-47be18b92248.md) · *ft*
+- [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](e85dc500-4b43-4f1b-9f29-c1df6a8439e5.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](ed4bb564-4737-4ff1-b3c0-52bcd2360575.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](efb555fb-a077-485c-a629-04f99c6857f8.md) · *ft*
 - [Letter: By-elections for new ministers is an old idea](bc9f0f71-79bd-487b-88f7-5249f8f74926.md) · *ft*
 - [Letter: Politicians could copy way companies pick leaders](1b27d96e-773d-48ef-9177-6f8a916cee75.md) · *ft*
+- [Letter: Japan’s drinks ploy smacks of policy incoherence](88f19310-18c6-4336-b9a2-51e7b6ef9bfe.md) · *ft*
+- [UK consumer confidence hits record low as household mood darkens](e6149799-f67b-4c73-b4c2-17d0142ea999.md) · *ft*
 - [Bed Bath & Beyond shares plummet after Ryan Cohen confirms stake sale](93942b93-e0b5-46ca-80ae-cf166498ba4a.md) · *markets* (equities)

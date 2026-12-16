@@ -1,7 +1,9 @@
 # 2022-07-20
 
-139 articles · [July 2022](../README.md)
+165 articles · [July 2022](../README.md)
 
+- [Gautam Adani ramps up share of coal imports as power crisis grips India](8a2ac034-fcc9-4a21-bb9c-94198cf00259.md) · *ft*
+- [No food, no fuel and no jobs: the economic catastrophe engulfing Sri Lanka](8329799c-7502-4c01-9c4b-d8b8ce7f13d4.md) · *ft*
 - [UK companies’ confidence in global economy slumps](b2e24ebb-034c-4477-805c-4d6703abac5e.md) · *ft*
 - [Fast fashion is slowing down — for its own good](caf694df-f545-4335-bb59-b88b5fa3ae10.md) · *ft*
 - [Venice’s traditional gondoliere shoes head to the capital of fashion](d8ebd15d-35ac-4738-952d-54557e5f47dc.md) · *ft*
@@ -10,6 +12,7 @@
 - [Letter: Public health requires smoke-free alternatives](55bf8c00-2794-4e80-8742-a16bd881aa63.md) · *ft*
 - [Netflix rallies despite subscriber losses](d71fa375-14e8-4436-bf9f-fa3d6f5adecc.md) · *ft*
 - [Are big corporate profits to blame for inflation?](4408a47a-6a63-4e7b-9c8f-d608aca5816b.md) · *markets*
+- [Aerospace industry grounded by lost jobs and lack of staff](93736968-8fcf-425f-b8e5-fcd9736d37f6.md) · *ft*
 - [The colourful Rocket man behind Donald Trump’s stalled stock debut](38fdc2e1-bd36-4da9-bbd7-bb33e3fcfab1.md) · *technology*
 - [How Africa can rethink its relationship with the west](bc57865f-3827-46d7-95e5-18e67020308f.md) · *ft*
 - [EY boss targets $10bn boost from Silicon Valley tie-ups after break-up](4b544040-8cf1-454a-823f-63077f068a42.md) · *technology*
@@ -18,16 +21,20 @@
 - [Do we qualify for divorce mediation vouchers?](065b3ae6-c3ea-448f-80ce-c4125bd87973.md) · *ft*
 - [Generation moonshot: why young investors are not ready to give up on risk](bce2ef2a-77d8-485e-ba69-92579f8fceb6.md) · *markets*
 - [Are big corporate profits to blame for inflation?](ef4e1be1-67aa-40cf-8a45-25086e0a42ac.md) · *ft*
+- [The investment drought of the past two decades is catching up with us](3a8731bc-aad3-42ca-b99e-b3a553974ccf.md) · *ft*
 - [China’s Comac reliant on ‘captive domestic market’ for sales](c384aa39-4766-4eea-a528-84f268ede01b.md) · *ft*
 - [Aviation sector needs to give up the blame game](157dd7b2-4877-4deb-9369-2bbed4577b04.md) · *ft*
 - [Blistering heatwave plays havoc with Europe’s strained energy system](a3386b16-ea9f-413b-bfb6-b1f4284d45a9.md) · *markets*
+- [Planemakers step up hydrogen tests in push to clean aviation](a35c2f15-7f24-4022-9860-6e7382af8f02.md) · *ft*
 - [Aircraft groups seek increased supply of skilled people and parts](ed6a0ceb-de6b-424e-8d84-1ce77090b328.md) · *ft*
 - [Eurozone leaders are pushing the ECB into murky waters](1a6db30a-18d1-49bb-bd21-ab839b219f39.md) · *markets*
 - [Capital Group adds 3 new strategies to actively managed ETFs](03132cfb-c241-4731-b9d8-311ac74daeaa.md) · *markets*
 - [Norway’s new national museum delivers a monumental home for Munch and more](18486b94-fb4d-4f3d-9044-7401fd7c1a1e.md) · *ft*
+- [Auction for failed UK energy supplier Bulb draws single bid](34edbb24-3709-4a43-9db4-7f43449f5f07.md) · *ft*
 - [Kaos and the Trump Spac](a6acaead-0f68-4fbe-95c4-20b57f0e308e.md) · *technology*
 - [Travel chaos hits demand for European flights](b5f86dac-4a1a-494b-884e-e14836994a1c.md) · *ft*
 - [US consumers are bending but not breaking as prices soar. Can it last?](ea4d6ee2-7cca-4081-a491-870d4045646b.md) · *ft*
+- [Netflix rallies despite subscriber losses](9409cb4c-5401-47bf-b8e4-8447a065df8f.md) · *ft*
 - [Neil Shen’s Sequoia China seeks ‘politically correct’ investment strategy](1d288c2f-215a-4661-aa1a-273671b945cd.md) · *technology*
 - [Airbus chief says supply chain crisis will last until 2023](2e407842-87d0-4d48-935a-f9419460cfd7.md) · *ft*
 - [The curious appeal of my chatbot companion](81f9b890-d5ad-434e-b60d-11d0d81cda49.md) · *technology*
@@ -40,6 +47,7 @@
 - [Rising fuel and food costs push UK inflation up to 9.4%](e777a2d1-bc5c-4e01-8605-2be0682aad5e.md) · *ft*
 - [Record temperatures in UK](a9605a55-ae71-4adc-a4a6-6daac923f36c.md) · *ft*
 - [Further reading](3a643edf-8954-4977-8ce0-55cffd806856.md) · *alphaville*
+- [Royal Mail threatens split after name change to International Distributions Services](66282eed-adc5-4538-aec7-6451cbafe636.md) · *ft*
 - [Mergers destroy value. Without reform, nothing will change](97138e17-a1dc-401f-b913-bfeed07666fa.md) · *alphaville*
 - [Wall Street stocks rise as Netflix pulls streaming rivals higher](d2c5e4f1-ac1e-485e-82ba-6dc2a3b43138.md) · *markets* (equities)
 - [BDO and Mazars criticised by regulator for ‘unacceptable’ audits](26a50a64-8f0c-4961-abd2-370e3d602898.md) · *ft*
@@ -49,16 +57,20 @@
 - [Sri Lanka MPs risk renewed unrest by electing unpopular PM as president](c37d9dd8-ca47-4d20-b83e-83daa6786b4d.md) · *ft*
 - [Premier Foods benefits from return to home cooking as cost of living rises](b5d30491-0cd6-46ae-a9ef-4cba40ce4a55.md) · *ft*
 - [Panama crippled by unrest over high cost of living](951be09d-5a22-4de7-8c44-8fe11deb5cd6.md) · *ft*
+- [Frozen strawberry cheesecake — a Honey & Co recipe](5ccbef79-4957-4091-86ad-955cb547df5d.md) · *ft*
 - [Mario Draghi offers to stay as Italy’s PM if coalition partners back reform](5a00ff7d-de97-4866-b876-8ea681c38d39.md) · *ft*
+- [China property: refusing to pay mortgages is a powerful political weapon](5037c1f6-41ec-4b30-a386-fe92e4fd7172.md) · *lex*
 - [Penny Mordaunt attacks Tory leadership rivals ahead of MPs’ final vote](61d8dc72-605b-4a36-8362-9db65f586f88.md) · *ft*
 - [Akzo Nobel hit by China lockdowns and drop in European demand](9ece9778-b657-41bc-bbaa-63a42eff0182.md) · *ft*
 - [Chinese city Zhengzhou sets up bailout fund as mortgage boycott spreads](dc738b2f-5a5f-4ff8-b165-c464a0578aa4.md) · *ft*
+- [Inside the messy world of ESG indices](6bfbb66a-a497-4e54-ae9d-3ec5127c1286.md) · *markets*
 - [How safe is your psychedelic trip?](c5cc0077-3966-4c65-9320-d0a0860740af.md) · *ft*
 - [The world isn’t prepared for a wave of sovereign debt defaults](c4d17d8e-66f6-48fb-9a64-c8ebdfd46dcb.md) · *markets*
 - [Meggitt’s US suitor agrees deal with UK ministers to let £6.3bn takeover proceed](080f8c13-0781-43af-a94e-19c3c5aa5735.md) · *ft*
 - [The Lex Newsletter: Arm wrestle highlights struggle for UK tech](66363fa8-0ea0-4b27-8752-5b9a482a4aab.md) · *lex* (technology)
 - [Brussels asks EU states to slash gas use by 15% starting next month](e7538ebf-19c5-4315-b130-18766d3ef091.md) · *markets*
 - [US airlines: loyalty schemes are revenue gold](ff7a1472-121b-4759-877b-b8d468446bde.md) · *lex*
+- [A post-Brexit bonanza eludes both the City and the EU](429c851d-7592-4469-af00-c73489c98eed.md) · *markets*
 - [The Great Netflix Correction: loss of subscribers throws streaming business model into question](0e5038a2-dabd-49d4-a3f9-7685cad18f8c.md) · *technology*
 - [EU stores up trouble for its Balkan enlargement plans](35a61deb-3c65-4442-b6eb-942677a179f8.md) · *ft*
 - [Russia signals plan to annex more parts of Ukraine](84c4beae-fbd6-4d1e-aeb5-5d147b9621a4.md) · *ft*
@@ -75,18 +87,24 @@
 - [To abandon levelling up would be a Tory own goal](3e6e9598-a059-4af1-a64b-74e042862837.md) · *ft*
 - [Conservative MPs open the way for a summer of bitter infighting](1991228a-112b-4d1c-b4db-c6497591d06f.md) · *ft*
 - [Chess: Carlsen will not defend world championship in 2023](c4f8dca9-bce7-4bf9-a6a8-ac09f0048f2c.md) · *ft*
+- [Former Guardian Media Group chief received £795,000 in severance pay](25ca4779-da3a-470e-bf66-90e3bfe0eea3.md) · *ft*
 - [Jack Absolute Flies Again review — a cheerful farce at the National Theatre](91952622-14d5-4351-8d2d-959a02936f59.md) · *ft*
+- [Resilience of UK rail network faces review after heatwave disruption](22734151-1d77-4f5d-958a-b4cab59edb83.md) · *ft*
 - [Rudy Giuliani ordered to testify in 2020 election meddling probe](fcbd10da-e0d2-47f0-8249-74adf6e8c66c.md) · *ft*
 - [Government to tackle abuse of England’s libel laws by wealthy litigants](16de2d7c-d027-4b02-b0a6-5fb527a09673.md) · *ft*
+- [UK inflation at 40-year high fuels simmering discontent](8644ddb1-2fbe-40f6-9f69-c29c31bb1539.md) · *ft*
 - [Ukraine secures preliminary deal to suspend debt repayments](22b32749-c723-4cdc-ad89-0264fadc505a.md) · *ft*
 - [US and Canada launch trade dispute with Mexico over clean energy](d8cdc149-17fd-46de-8bca-0a4e4b338445.md) · *ft*
 - [Mario Draghi on brink after coalition partners withdraw backing](955dbb5d-fa23-479c-85e4-9010b73a2cdf.md) · *ft*
 - [Baker Hughes: oil rally is no cash gusher](bb43ce09-451a-4283-a96d-c208f5fea9c4.md) · *markets* (lex)
 - [In Twitter vs Musk, the just outcome would be out of court](d7728c67-2c29-420b-ba11-6f78cafef22c.md) · *ft-view* (technology)
+- [Cambridge biotech Abcam to abandon London listing for Nasdaq](addf18f3-4494-41cf-9500-045c1a68c468.md) · *markets* (technology)
 - [Losses widen at Baker Hughes on supply chain pressure](44a39e2e-286a-41fd-9957-d0abf98bf5cc.md) · *markets*
 - [Penny Mordaunt takes North Carolina](3a92d4e4-1fed-4cda-9683-e04505eae918.md) · *alphaville*
 - [Phantom surge in Berkshire Hathaway trading caused by brokers such as Robinhood](71c40c08-9298-4324-a2b7-975fe68a6a49.md) · *markets* (equities)
+- [Calpers records first loss since 2009 in ‘tumultuous’ markets](86e6180e-3de2-4c1d-9033-fc4b058a2983.md) · *markets* (equities)
 - [Sunak and Truss line up for final showdown over Tory leadership](e0e5ffc4-e5a1-4a31-b4a9-1930fbccca4b.md) · *ft*
+- [Netflix and streaming run out of steam](948563cf-04d0-4088-a830-9e788753fdcd.md) · *technology*
 - [Alan Sugar faces call to clarify UK tax status](a92aafc0-5136-489b-8572-0944518e5158.md) · *ft*
 - [Tesla profits jump despite production turmoil and China shutdowns](a58cd8ae-d4d8-4e31-9001-507580d10cda.md) · *technology*
 - [Asia’s new agricultural revolution: planting a high-tech future](3317a430-22b3-4288-b992-c9a8c5d7b920.md) · *ft*
@@ -116,17 +134,23 @@
 - [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](5332f342-70db-48d5-be42-43f71ca02930.md) · *ft*
 - [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](552113ec-7f10-454a-ac25-ed0055fb2b5d.md) · *ft*
 - [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](56744502-3cd1-46dd-b8e2-eff372ef5607.md) · *ft*
+- [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](57b6553f-8cd9-48ef-b418-ac4df0a3c979.md) · *ft*
 - [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](5cf5e62b-0d4e-48c5-a713-3791dc19441f.md) · *ft*
 - [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](5d29d2d5-80b5-4db5-a469-3ae4726ae9e7.md) · *ft*
 - [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](5ed96f7a-eec8-4b74-8c56-cfa2cf750901.md) · *ft*
 - [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](60bc612a-11ce-4fa3-99e8-1a5150c58085.md) · *ft*
+- [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](64b4530c-9a93-4493-9526-3d6d044f2278.md) · *ft*
+- [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](8316ff09-2475-4e51-890b-c7a6a4c20d22.md) · *ft*
 - [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](85bb2bcd-326b-441e-9dcc-7123daf4c6d0.md) · *ft*
+- [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](88e70ea6-1956-4dc3-ab70-e3425b579a8b.md) · *ft*
 - [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](92e0580f-a207-4e98-94c6-067f82f8d054.md) · *ft*
+- [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](982eeff3-4c1d-405f-bf4d-678075899c98.md) · *ft*
 - [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](99f362ff-e083-4eb2-b56e-dc038e44b521.md) · *ft*
 - [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](a1dc8b48-e9ca-4a42-807a-36caeee115a6.md) · *ft*
 - [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](ac8b318d-b75d-4400-880e-a27e9b36ed4b.md) · *ft*
 - [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](be48d68a-7354-499a-9d95-533c94ea146f.md) · *ft*
 - [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](bfeb6d3e-c0d4-4bf1-aed6-cec63d755524.md) · *ft*
+- [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](c942b5f0-31af-435f-8887-24af5b1e9bbe.md) · *ft*
 - [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](dce73d23-c33f-4a6c-950f-265091dc4ca0.md) · *ft*
 - [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](df71ec8e-2b75-4836-8b82-44f97bc31697.md) · *ft*
 - [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](ed47300d-da1f-4b4e-85d9-c6349c9d0670.md) · *ft*
@@ -137,7 +161,9 @@
 - [Letter: Why bubbles are force for progress in venture capital](61c94ccb-d23c-4b05-a48f-752546e0195b.md) · *ft*
 - [FT Crossword: Number 17,152](4db6d562-c376-472a-9877-c071faed86ba.md) · *ft*
 - [MPs call for review into UK regulator’s handling of pension mis-selling scandal](6b411ab1-9378-448a-8267-0689596fedfa.md) · *markets*
+- [Instagram now most popular news source among British teens](3723fdb3-6551-4589-920f-837f69e8c7ba.md) · *technology*
 - [Letter: Biden can lead IMF efforts to help emerging markets](f35e46be-364f-4337-815f-95c5ec33e0b9.md) · *ft*
 - [Letter: A Monégasque’s view of British Grand Prix protest](9644ee24-63eb-4235-be31-63cc3c40d58f.md) · *ft*
+- [UK and EU ‘urgently’ need to agree emergency energy plan, say Lords](85f47138-fc3a-4a87-ba3b-ad0ce7109141.md) · *ft*
 - [Insurers issue Solvency II warning as post-Brexit reforms of City unveiled](1652561f-031e-46ac-b3c1-cfe5aa2abec3.md) · *markets*
 - [Letter: The City is hurt if politicians can second-guess the regulators](fa0729fe-d6eb-4410-840d-adaec24d09ee.md) · *ft*

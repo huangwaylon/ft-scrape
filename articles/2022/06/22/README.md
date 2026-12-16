@@ -1,6 +1,6 @@
 # 2022-06-22
 
-155 articles · [June 2022](../README.md)
+159 articles · [June 2022](../README.md)
 
 - [Letter: Look elsewhere before targeting civil servants](85c0c0bd-feb4-4989-8877-e044f750a0c7.md) · *ft*
 - [Letter: Fed can navigate choppy waters on food supplies](a2fb924f-2cb0-4485-a1b9-e7dbc2393873.md) · *martin-wolf*
@@ -45,6 +45,7 @@
 - [Early summer heatwave spreads across Europe](fa79e311-7762-4ef5-9ecb-406240a88a1a.md) · *ft*
 - [Frasers increases Hugo Boss stake to €900mn](4d7d478c-ecd6-4b0c-9b13-9c929fa8a398.md) · *ft*
 - [JD Sports announces corporate overhaul after exit of chair Peter Cowgill](4ca030aa-d006-49b8-8e2a-0603476738a7.md) · *ft*
+- [US stock rally fades as oil price drop drags down energy companies](3a64fc54-7ba2-4087-b6ac-a3e0f18d0a72.md) · *markets* (equities)
 - [Curbing pay increases now may sting the government later](136499b4-67e4-4319-9375-39f5ccb098c4.md) · *ft*
 - [Joe Biden’s proposed ‘gas tax holiday’ runs into opposition](1f6510d7-3472-4683-826a-487f43faf907.md) · *markets*
 - [Democrats question Reckitt Benckiser’s plan to sell baby formula unit](69df9ca6-9ac0-4f8c-833b-01f6eaff3200.md) · *ft*
@@ -126,7 +127,9 @@
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](68024f62-30b4-4acb-a99d-bb74d5fa87a1.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](695d5a81-1c59-4850-8034-68934453d8fa.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](71cb4fff-cda7-47a8-808d-1ec30809637b.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](7aa72a8f-ce08-4acf-8074-bce6c77ef762.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](7c9314da-cd9d-4e9a-806d-9bc2a7c3b7cf.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](7d7e7d9c-4eaf-4d9e-b2a4-25faf4c42276.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](879b755a-a34c-4a81-bc4d-8f36c5eb7498.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](8b99b74f-6f3d-4d99-9854-8775f566eba2.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](98664538-4c47-496e-8ec3-3d9a6bd609d4.md) · *ft*
@@ -147,6 +150,7 @@
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](da522797-fa1c-40a9-a1dd-48f82c599677.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](dc72502e-3f0c-427f-9b46-af0788e7a7d4.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](dedbef0d-30d4-4c51-bfa2-61b7c8752ef8.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](ea025eab-1e31-408b-b728-c0528533ec4a.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](f800ae63-b768-4221-8c70-773534f141e9.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](f83ae23d-17ba-4c39-8301-f603927a1f09.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](fd5b58fa-766c-46b5-8071-3d9e06c6adef.md) · *ft*

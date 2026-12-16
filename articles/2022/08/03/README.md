@@ -1,55 +1,123 @@
 # 2022-08-03
 
-51 articles · [August 2022](../README.md)
+119 articles · [August 2022](../README.md)
 
+- [Letter: European politics and many a messy tale](67a569f6-8d03-4b75-8ef5-8b1925f708f9.md) · *ft*
+- [Nissan plans rental push for electric vehicles to keep precious metals in Japan](837a53fb-2c53-4f28-8483-4081f885457d.md) · *ft*
 - [Letter: Modernisation can hold some unpleasant truths](49d71e06-f044-4732-b36b-6ae0f41998d5.md) · *ft*
+- [Samsung and SK Hynix rethink China exposure following US chips act](0b997942-93bd-4a67-9784-928af2641738.md) · *technology*
+- [China suspends 2,000 food products from Taiwan as Nancy Pelosi visits](ff15198f-cdc2-48fa-bed5-4a59bebbf01a.md) · *ft*
+- [Nick Clegg becomes latest Meta executive bound for London](96ce3ef1-080d-47f3-adb3-9bc15836ef19.md) · *technology*
 - [Stop complaining about audit fines and improve your work, UK regulator tells firms](ac6cce71-aaf2-485b-b8b9-bbe701dd7414.md) · *markets*
 - [Kansas voters reject anti-abortion amendment to state constitution](d406780c-6496-4a5b-95f3-15d2f22770a5.md) · *ft*
 - [Letter: Loose tongues on the golf course is not so surprising](34142382-10a1-4606-a252-68879f0c1f67.md) · *ft*
 - [Letter: Money as a machine is not just extraordinary — it has a soul](e799d3a5-96b8-4de2-999d-61fd9f4c5aa4.md) · *martin-wolf*
+- [‘Generation Moonshot’ investors](3c258bc3-40ee-44da-a815-13d9de3933e8.md) · *markets*
+- [The rise of the ‘F@$K It’ investor](1e2c95db-6a5c-4427-bd3e-6d977e124aa3.md) · *markets*
+- [Nike scores success with early backing for women’s football](2a88d3b1-62d6-4414-8f7d-1a5f728d4f16.md) · *ft*
+- [UK companies pushed to list at home after poor US showings](3fa069f5-5658-4ad0-843e-31984f64688f.md) · *markets* (equities)
 - [Dutch farmers in uproar over plans to curb animal numbers to cut nitrogen emissions](90e38fb5-e942-4afd-994d-048dc40579a2.md) · *ft*
 - [Investors grow frustrated with hedge funds after historic losses](289a40c6-4242-442e-a860-0661c8e2fc34.md) · *markets*
 - [Rosie Huntington-Whiteley and the $130bn beauty boom](96c1f0c2-cd91-47d1-939d-e95a1d67d701.md) · *ft*
+- [China’s role at the heart of Kenya’s election campaign](40ea35ea-b9b2-4c92-b595-e5ab191431df.md) · *ft*
+- [China ESG funds bleed $1.4bn in Q2 as Asian growth slows sharply](f8d3c001-682c-4e8d-bc38-99f5afe95dd3.md) · *markets* (equities)
+- [How Abe’s killing exposes Japan’s thin line between church and state](d0656caa-2d56-484a-b7ef-fd1b96dddfb9.md) · *ft*
+- [Lloyd’s hunts for billions in fresh capital in expansion of ‘London Bridge’ programme](9229c6aa-740e-4d93-8e27-4d5322baec18.md) · *ft*
+- [The rise of the ‘F@$K It’ investor](5d345b76-9f16-4d2c-aab5-22c4143d3dd4.md) · *ft*
+- [‘Generation Moonshot’ investors](e4a1b9e9-3560-4f93-9754-7384e6f14c1f.md) · *ft*
+- [Dutch walk tightrope on Europe’s largest gasfield](1bfd3702-74a6-49d5-a527-ec81408eb879.md) · *ft*
+- [China’s military response to Pelosi visit raises escalation fears](4c97b3c5-bf30-4971-ba7c-9ad5e74389b7.md) · *ft*
+- [Drone strike killing of al-Qaeda’s Ayman al-Zawahiri deals setback to Taliban](362894a1-cb85-419e-9370-287725685e7c.md) · *ft*
 - [How decades of clashes with China led to Nancy Pelosi’s Taiwan trip](190c61ba-b018-46dc-9276-fff32321961b.md) · *ft*
 - [Tod’s owners to take €1.3bn company private](14df69cc-355f-46f1-85b7-5532c930eede.md) · *ft*
+- [Nancy Pelosi vows US support for Taiwan as officials warn of China military blockade](96259e27-e252-4ed1-9305-8a115e89d5a0.md) · *ft*
+- [US tech stocks hit three-month high after upbeat data](e205cdb1-bbc1-448c-acca-95fa7b8c1a92.md) · *markets* (equities)
 - [Axa discloses €300mn in costs from Ukraine war](55a7696a-5bd5-42cd-8fb5-770302a33a97.md) · *ft*
+- [Just Eat Takeaway writes down value of Grubhub by €3bn](5a411e19-ff82-47b1-8a31-37b4b3cc272a.md) · *ft*
+- [German gas shortage risks ‘unforeseeable consequences’, says Commerzbank](18683e3a-a55f-4c0e-8e50-5539c8a276cd.md) · *markets*
+- [A year under the Taliban](e8554607-38bb-4fb5-8c8a-ae642cb4d9b3.md) · *ft*
 - [SocGen reports €1.5bn loss on Russia exit but higher than expected revenues](68e8cee3-001c-4d33-809c-6665ebd2f4fe.md) · *ft*
+- [Voting for new Tory leader and UK prime minister delayed over security fears](6323fc8e-83fc-4b91-b876-418ec189ac75.md) · *ft*
 - [Look! We Have Come Through! — lockdown with DH Lawrence](6c1d729a-96e0-401f-b01d-beaa3ffc24d8.md) · *ft*
 - [BMW warns of slowing sales as inflation and rate rises bite](29290e5c-9bec-427d-9fb3-1adea49fb163.md) · *ft*
 - [US hotel stocks: vacationers are checking in, investors are not](e062fe73-61e1-4817-90cf-7f82f3fe3683.md) · *lex*
+- [Opec+ agrees minimal oil production rise in effort to placate western allies](498fc973-9afd-4094-9790-0ee4e42edc37.md) · *markets*
+- [Truss attacks on the Treasury highlight Tories’ deeper failure](5f27a160-6f0e-45e6-af55-bef4a9722bcd.md) · *ft*
 - [The Industrialist — a landmark in Pittsburgh’s ‘mini-Manhattan’](1f850504-05ec-4c2d-b755-df390f1693b0.md) · *ft*
 - [Sunglasses — finding the perfect look](bd5779da-8c84-4a99-9e53-1bc571b287e4.md) · *ft*
 - [Determining what’s ‘green’ is harder than it seems](45d2523a-306d-4f11-bccb-252b92719bc6.md) · *markets*
 - [Gazprom blames sanctions on key turbine for limiting gas flow to Europe](d926a768-f976-4bee-823c-0f255afb7087.md) · *markets*
 - [UK regulator makes U-turn on Avast-Norton cyber security deal](e5116280-d2c5-46dd-a1d9-23d22f1675c0.md) · *technology*
+- [The Lex Newsletter: totting up the Twitter bots](e31128ea-74ba-430e-b61d-4b6020808faa.md) · *lex* (technology)
 - [Heathrow struggles with fraught post-Covid labour relations](8df14d9b-b947-4c28-aab9-57fe47798ceb.md) · *ft*
+- [Ukraine’s first grain ship cleared to leave Black Sea](693980ba-118d-423c-a4fc-a8bbdeb77944.md) · *markets*
+- [Ex-Jones Day partner found in contempt of court over Ocado probe](7950c4ef-c035-4d84-b1a4-22498b2ecd5e.md) · *ft*
+- [Donald Trump-backed candidates prevail in US primaries](a114b4f5-11aa-4f26-b6b6-7a99c89b11da.md) · *ft*
+- [The Hudson Valley lures wealthy New York homebuyers](1e85103f-4e4a-4a25-b6eb-00f21e6876e5.md) · *ft*
 - [Japan’s heatstroke insurance boom carries a warning for the rest of us](7b793b72-867a-4f2b-ac5a-cf153ef3a5b7.md) · *ft*
+- [Made in Korea music festival sets the tills ringing with K-pop extravaganza](fa9a3970-65a3-434f-9510-53462cfa2147.md) · *ft*
+- [Commerzbank: rate rises offer small cushion against Vlad the Inveigler](e6b2ae49-0a13-45e5-ac18-8ac9c0749831.md) · *lex*
+- [Theatre review — The Tempest at the Globe is gaudy, playful and smart](3953fbd9-c32f-40f3-bd32-c210be42d527.md) · *ft*
 - [In praise of readers](445d98ff-e796-4983-b63b-3b76725584ed.md) · *gillian-tett*
+- [Scientists revive cells and tissues in dead pigs](406330fc-6443-4e0f-9022-d9b9567bf45a.md) · *ft*
 - [Unilever stops paying Ben & Jerry’s board members in Israel dispute](8d071311-7cbe-46c4-b8a7-5f25e40e258b.md) · *ft*
+- [Elon Musk subpoenas Goldman Sachs and JPMorgan in Twitter takeover fight](56e657a0-01ae-42df-a5a4-67deb000952d.md) · *technology*
+- [CMA’s false-positive virus check](9e85e628-6f73-4754-abac-c4bae2182093.md) · *alphaville*
 - [DUP refuses to return to power-sharing until new UK PM in office](01ed0b38-24c2-4844-a08b-5f15e20dbd07.md) · *ft*
 - [Bank of England risks falling behind the curve](bef7ef5b-335f-4c84-82ac-ac3d5c90c1d6.md) · *ft-view*
 - [IMF joins debate on rising energy costs](157a64db-46b6-4cac-a939-95a4541424f2.md) · *ft*
 - [NHS chiefs call for ‘urgent changes’ to UK pension tax rules to ease waiting lists](501808fc-ce4e-42e7-80a2-962252e8e9f6.md) · *ft*
+- [Iran to resume nuclear talks with discussion over EU proposals](bff75e74-c153-4afd-9f63-ac8a382d46e1.md) · *ft*
 - [The siblings selling shares in their future shed light on how we see our past](0dc9ab6b-a116-4754-85af-948fb1356593.md) · *markets* (equities, technology)
 - [UK parliament closes TikTok account a week after launch](472b5d40-e6d6-41ab-90a6-a97f3eaef86e.md) · *technology*
+- [Phil Mickelson leads golf stars in antitrust lawsuit against PGA Tour](f7fd080f-1a30-48c5-8879-d18d48e5eeb2.md) · *ft*
 - [Pimco hires former Federal Reserve vice-chair Richard Clarida](632f9e69-21a8-4f15-9f47-13c7a5351a4f.md) · *markets*
 - [Problems at work? Research says, take a holiday](9277bae3-f0ba-4a8f-8874-c5f3cf7b6b57.md) · *ft*
 - [SoftBank raises $22bn in moves to sell down Alibaba stake](ca7e1885-055c-43e8-8d2f-96ee5715cf0a.md) · *technology*
 - [FirstFT: SoftBank raises $22bn as it moves to sell down Alibaba stake](ecec1afa-542f-42b5-8ab3-c077f075766d.md) · *ft*
+- [Liz Truss to look at changing Bank of England mandate on inflation](a25dd145-7508-4fd4-afb9-312d1a0e58ac.md) · *ft*
 - [Washington ratifies Sweden and Finland’s Nato membership](a0b788d8-7dd6-4a61-a624-772e0516a41c.md) · *ft*
 - [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](03a775a9-34d2-491c-9346-85697472488b.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](0b721672-2c16-43c0-95ba-6a7b94e925da.md) · *ft*
 - [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](1f880491-40d4-40f3-afb4-b3e2bd7b22ff.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](2a27c75b-2be7-4d22-9835-1a4b876712f5.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](2a96f9df-837d-4feb-89af-a4e973bf0ffb.md) · *ft*
 - [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](2c28312d-bb9c-42d7-bcc9-f6a2009407b1.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](3025f98e-5edb-4b28-b9e6-4899d2bc0664.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](320731f3-c6b1-450c-8481-99fd81c52d3f.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](32ac4037-afc6-4536-965e-6e80caffbd86.md) · *ft*
 - [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](333fb9d0-fec8-42d0-81bb-f67e85190707.md) · *ft*
 - [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](33aeccf2-e6cb-4b23-bd40-104d11522544.md) · *ft*
 - [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](38d2e00b-bd8e-46cb-acba-de36d03c16e0.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](39c965ac-f7b1-4934-a1f6-7d8d44361dcd.md) · *ft*
 - [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](49571cbb-cba4-4de8-aa70-1aea10c8e21f.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](4bd9c270-64c1-4487-97a4-a4774d541f5a.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](4e65c333-7029-47af-a0f5-81eacd2309dc.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](50210246-0cc8-47e2-b995-19a0c34122e2.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](5570b63e-7fdf-4b63-8075-8477f877337a.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](56430331-16a4-4776-b898-522adb8d7c8b.md) · *ft*
 - [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](5bec1bd6-a1d0-4eea-8134-b60427d4e8d0.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](5caf1fe2-a680-4785-b867-eda93e9de196.md) · *ft*
 - [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](6445ac36-a4ae-4555-8e74-cb2be4bbfd5c.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](6ba30106-315a-48ab-b531-9789506f5f8b.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](703059d6-8208-44e3-af07-d354765ad240.md) · *ft*
 - [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](716b4fc0-b94e-47f1-ae8a-ad06d576710b.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](893a72ac-6513-4925-ac43-8a3187fb16ba.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](8cd712d9-433c-4466-91cb-e1e13f380811.md) · *ft*
 - [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](92fa4d4a-8631-407e-82be-544bf34dd390.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](9c5f4d7c-3582-4e9d-a0ac-2f5d38697382.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](acefbaf2-b641-448c-9c44-c9dba0befc0e.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](b1813477-1570-4eae-9989-ca9a57680341.md) · *ft*
 - [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](c6aa5315-6b90-42a6-ad9b-9e78aa63d35a.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](c9e71714-83c1-4e39-ab8f-a7970495d9de.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](ce7f07d8-5605-49f6-84e2-8cc27f6a5ef5.md) · *ft*
 - [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](de3d525b-ef93-482a-b5d6-d5fb087c1027.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](e372d34d-b79b-4ba1-a2f9-afa7b4b129f4.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](eb7d22c9-78a7-4420-bdcf-5ce5466d8861.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](f0301ef5-e351-40d3-8409-42707f239a08.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](f3ff9d77-b02d-4b5d-bce8-facf907aaa27.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](fa0e8c53-e3e9-4a89-9d73-5e80901d4d16.md) · *ft*
 - [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](fb3781bd-05f9-453f-b634-607c73aeca88.md) · *ft*
 - [FT Crossword: Number 17,164](5b94467f-a90c-46dd-88ff-5b78fb2000de.md) · *ft*
 - [UK’s ‘science superpower’ goal will fail without change in strategy, warn reports](8ed46ea7-a542-4ff5-b474-1f75d9894535.md) · *ft*
+- [Support surges for campaigners urging non-payment of energy bills](fa013935-8199-4ebd-9683-e657ad91e309.md) · *markets*

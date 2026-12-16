@@ -1,6 +1,6 @@
 # 2022-06-30
 
-134 articles · [June 2022](../README.md)
+149 articles · [June 2022](../README.md)
 
 - [China clamps down on Hong Kong as Xi Jinping ventures outside the mainland](fd1f27fa-6b71-4357-9bf7-64f39e9e92b1.md) · *ft*
 - [Alliances are key for ambitious company legal teams](bb52c5e2-47f7-4a86-af54-a3b9953a09cc.md) · *ft*
@@ -16,14 +16,18 @@
 - [Sell-off crushes UK companies that sought to ride Spac wave](8b9737be-125f-427d-a401-d6e3f46c9038.md) · *technology*
 - [Military briefing: Nato brings back cold war doctrine to counter Russian threat](357ab596-84a5-42df-9ebe-27890654a09a.md) · *ft*
 - [China lured graduate jobseekers into digital espionage](2e4359e4-c0ca-4428-bc7e-456bf3060f45.md) · *technology*
+- [Megadeals buoy global M&A despite pullback from record 2021](59e7e32b-66b5-4fe8-8a7b-1da57adfd556.md) · *markets*
 - [The reinvention of Hong Kong](36df0106-3a83-4076-82ae-0fb298456800.md) · *ft*
 - [How the beauty industry left Revlon behind](ab9d7bbf-db2c-4da0-be57-6faf1fe619b1.md) · *ft*
 - [Putin’s rupture with the west turns Russia towards China](c0af4b22-4710-442f-b253-854b9bb48104.md) · *ft*
 - [‘It’s a mess’: Roe vs Wade’s reversal leaves patchwork of abortion laws in US states](c710a97f-2530-46ea-8442-4a23267cbf3f.md) · *ft*
+- [A courtroom defeat for Blackstone’s new housing empire](6698899e-78ec-44e2-a790-151a937ebdf0.md) · *ft*
 - [The fixer, the cheat and the corruption crisis in global tennis](10622850-b86b-4cad-88cf-b4d021a6920d.md) · *ft*
 - [Sun & Sea is an intensely beautiful experience — review](27c1c126-2700-457f-83cc-d882e5bd0ebb.md) · *ft*
 - [AGM season in Japan shines an unforgiving light on corporate governance](5386426f-a4d5-4cce-ba0a-0601a27590e5.md) · *ft*
 - [How the beauty industry left Revlon behind](ba170071-833f-4647-abb2-c071df17efc9.md) · *markets* (equities, technology)
+- [Wirecard: the investigation that brought down a German tech giant](927d86db-7b17-487a-839c-abb31483cff1.md) · *ft*
+- [Streaming now: eurocrisis, the sequel](6e1b4292-6619-46bb-85c3-38b5f659e105.md) · *alphaville* (markets)
 - [What six months of French presidency meant for the EU](3bdcbd62-4032-49d4-99e6-819b2506b95e.md) · *ft*
 - [Crypto fund Grayscale launches lawsuit after SEC rejects ETF plan](21b4808a-9ad0-4ff1-8cad-a950f848bd2f.md) · *markets*
 - [China stocks bounce](79faab6f-4760-488b-a25e-aac0d93978e3.md) · *unhedged* (markets)
@@ -32,12 +36,17 @@
 - [Brookfield buys AGL stake as Australia’s coal closures accelerate](f0adae32-57d0-4a84-80f0-828cacc0de78.md) · *ft*
 - [Uniper shares slide after Russian gas supply plunge sparks bailout talks](d36e2f47-c8a3-4783-b96d-a8d22e5a042c.md) · *ft*
 - [Ferdinand Marcos Jr takes office with promise to ‘sweat’ on Filipinos’ behalf](25e04507-da5e-4e2f-81b9-448a94ccf0f9.md) · *ft*
+- [US stocks suffer sharpest first-half drop in more than 50 years](abb8a9f6-e57f-4a54-bb17-14a2c489831f.md) · *markets* (equities)
+- [Thames Water shareholders to inject £1.5bn as part of overhaul](e227beb9-0515-498a-ba2f-b814103a97f8.md) · *ft*
 - [SenseTime shares fall almost 50% after lock-up expires](e42d7eaf-5190-41af-a5c4-f602ebb29fc0.md) · *markets* (equities, technology)
+- [Who is to blame for Metropolitan Police failings?](6d0c5003-29f9-4874-b532-f16402c468c2.md) · *ft*
 - [BT staff vote to strike for first time in 35 years](c2dc60aa-8193-4f5c-92ca-4ef4fcb3d0f6.md) · *ft*
 - [Vietnam’s split personality and South Korea’s thorny path to decoupling](4a84e637-300a-4e87-a73d-4a6c512682b9.md) · *technology*
 - [Sweden’s Riksbank steps up pace of interest rate rises](8e7d164f-700b-4d6a-a4c7-a1d6407fdd95.md) · *ft*
 - [Treasury market reforms draw flak from funds and high-speed traders](4cc84b80-caca-4ed7-998c-2fb1956ec930.md) · *markets*
+- [UK rhetoric on Russian money laundering not matched by action, MPs conclude](9aee3f80-ac4c-4fa4-acae-faffbe5ef6cb.md) · *ft*
 - [Ben & Jerry’s criticises parent group Unilever over Israel sale](6254a233-1954-4536-9620-6bf2d33d27fd.md) · *ft*
+- [The US Supreme Court’s blind spots on abortion](658ca0af-a0e7-4d1a-ac38-105b8f3742a6.md) · *martin-wolf*
 - [UK trade performance falls to worst level on record in first quarter](a31b4b8e-f9fc-4f1e-84c1-3632f194d05a.md) · *markets*
 - [Hedge funds scoop up biotech stocks after ‘catastrophic’ declines](bfd7d96f-2af9-4614-b1eb-78949365de9a.md) · *markets*
 - [Why the Tories don’t care about the future](37b43960-2a83-4c8b-bead-4bf84beae5b9.md) · *ft*
@@ -54,6 +63,7 @@
 - [We must stop sleepwalking towards a surveillance state](83219bf9-0d34-4f5a-9881-124a4c7a90ae.md) · *technology*
 - [Barcelona sells media rights stake to Sixth Street in bid to repair finances](8b20ac2d-d1de-4fe1-a7b9-8bf3e89c53cf.md) · *ft*
 - [Arrows points down for crypto](0d7dcae4-d99f-47dd-b7b7-7eb35e862639.md) · *technology*
+- [France ready to bypass Hungary for global corporate tax deal](e2081567-afdb-43a9-a49a-3ea13cbcedcf.md) · *ft*
 - [Russian forces withdraw from Snake Island](88a2aae7-8d12-45f2-9763-e5d8b1791d33.md) · *ft*
 - [Record number of Britons to pay higher income tax rates after thresholds frozen](846f6c26-8df7-441e-ac77-e2d2d243091d.md) · *ft*
 - [Singapore regulator censures embattled crypto fund Three Arrows](39f5dea5-96a0-4dda-a22d-f0f116bdd5a3.md) · *markets*
@@ -62,12 +72,14 @@
 - [Saudi Arabia in talks to take stake in Aston Martin](58f8ae6c-f3a8-4544-b6b5-df2c4bac90b4.md) · *ft*
 - [Danish PM criticised by inquiry over Covid mink-culling scandal](f5b6a511-0cda-4125-a790-48ffacb1b453.md) · *ft*
 - [How much further can coal go?](02f368bf-8323-4f0a-9aed-fc7f9228a90a.md) · *alphaville* (markets)
+- [US Supreme Court curbs EPA’s power to regulate greenhouse gas emissions](b69f0a4d-a9d8-4a2d-b891-2f3c142f66ac.md) · *ft*
 - [Radical leftist to chair French parliamentary finance committee](29b47bbd-df64-43f3-b080-6f0b1745c720.md) · *ft*
 - [Israel MPs vote to dissolve parliament as election looms](ca4335a4-69de-427f-b2e4-cec590ed61dd.md) · *ft*
 - [Boris Johnson vows to raise UK military spending to 2.5% of GDP by end of decade](3b79cad4-2eb9-4b14-935c-798d85f47e28.md) · *ft*
 - [UK political leaders need to beware Texan sharpshooter tendencies](08f7c666-a792-4c0b-a3e6-cf4d85f41148.md) · *ft*
 - [UK ministers tap Barclays to secure investment for new nuclear plant](4adac154-2a6d-4f13-95b1-a1b8592aa1fe.md) · *ft*
 - [Boris Johnson bets on reviving fears of a ‘coalition of chaos’](31a6ab0c-9435-493d-aaf9-14353021ad86.md) · *ft*
+- [Joe Biden calls for removal of filibuster rule to protect US abortion rights](c18da609-6e3c-482f-87a3-5449ed7d80a9.md) · *ft*
 - [Reckitt Benckiser: infant formula sale is in jeopardy but sales are rising](b7ab5ee0-07fb-444b-b9f4-00524898276e.md) · *lex*
 - [We (Nous) film review — bracing documentary asks questions about French unity](bc2231d7-d9b0-4b73-b4b0-66a07de9404b.md) · *ft*
 - [The Sea Beast, Netflix — an inventive maritime adventure for the under 12s](a0a23df5-2c80-4df3-b801-41de84d5e947.md) · *ft*
@@ -93,6 +105,7 @@
 - [FirstFT quiz: The week in news](b4f3a7c0-d36c-40ea-9204-b8af3e451a54.md) · *ft*
 - [Negative impact of Brexit is clear, claims EU](c1821751-731a-49c3-b563-ca0241107b27.md) · *ft*
 - [London City airport looks to expand to meet post-Covid recovery in travel](9f8048ea-3cfd-4a5a-8c52-2aab38b6ef69.md) · *ft*
+- [Bo gets UK on the grid for e-scooters](a5812ee0-608a-4904-aa38-054e0dd50e99.md) · *technology*
 - [BlockF’ed](68a04a85-07d2-42ba-8ae2-ceb832a6742e.md) · *alphaville*
 - [Postmasters caught up in IT scandal awarded £19.5mn compensation](13264c66-4f72-4302-a971-266b98da2824.md) · *ft*
 - [Tory deputy chief whip stands down after admitting drunken behaviour](8de9264e-36ef-4d74-9af4-82b4c17ba19d.md) · *ft*
@@ -116,9 +129,11 @@
 - [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](6132dee6-a6c3-4c8b-aabc-ff7ceada3f1a.md) · *ft*
 - [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](6c5fcb63-97c2-49a7-9556-10128a991934.md) · *ft*
 - [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](805a6e8e-64f0-457b-9b15-030da3252511.md) · *ft*
+- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](80dfdac2-964d-4eb1-97c3-61c922649bdd.md) · *ft*
 - [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](9ecd02dc-297c-40b7-8125-591d4cd36328.md) · *ft*
 - [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](a29567ac-c3f6-48b7-a12f-510fe4269738.md) · *ft*
 - [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](abc6f16a-298b-49c9-9471-94de7e71667c.md) · *ft*
+- [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](abd5db2b-fd36-47e0-8fd7-b32c3cbd4b48.md) · *ft*
 - [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](b524306d-60b0-4efc-96c2-4544cb805a96.md) · *ft*
 - [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](bc40c7f0-e8d3-40b6-8ef0-32baf695f856.md) · *ft*
 - [Live news updates from July 1: Crypto in focus as FTX buys BlockFi and Voyager Digital halts trading, Eurozone inflation hits record](c13bdbc8-bfc5-44a2-9c6f-dd05dd73c867.md) · *ft*

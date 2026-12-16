@@ -1,11 +1,13 @@
 # 2022-07-09
 
-28 articles · [July 2022](../README.md)
+31 articles · [July 2022](../README.md)
 
 - [LIV golfers put money ahead of prestige](fb335e08-a5d7-4ebc-8a2d-718c87c68fe6.md) · *ft*
+- [‘Red wall’ voters glad to see the back of Boris Johnson](8f6be891-7f71-4daa-8556-b55471deb731.md) · *ft*
 - [FT Weekend: Our summer books and films special](43da1570-942d-4111-95aa-ecda03f7055b.md) · *ft*
 - [Director Timothy Sheader on letting 101 Dalmatians off the leash](4b2ed74b-235c-404f-8110-5ff3ae44885b.md) · *ft*
 - [Markets are losing faith in central banks](bf31d005-10b3-481f-bd37-50402897cc21.md) · *markets*
+- [The tyranny of having a hobby](83f0083c-ec58-4ea3-8fe5-be9b8f5bac24.md) · *ft*
 - [Indira Varma: ‘When we suffer, we go into survival mode’](f5fd872a-011c-494b-97a3-3f2edc1ecc0d.md) · *ft*
 - [Dance House Helsinki — industrial power and subtle grace](83a253d8-b295-4d88-ac0f-65d9a3c10fb7.md) · *ft*
 - [Jasmine Harrison’s next challenge: swimming Land’s End to John o’ Groats](782feaf9-2efc-47c4-b2d8-7e714914a398.md) · *ft*
@@ -29,4 +31,5 @@
 - [Tory contenders jostle for position in leadership race as favourite declines to stand](7a800374-7894-431d-ad54-5e4723a82512.md) · *ft*
 - [How Conti ransomware group crippled Costa Rica — then fell apart](9895f997-5941-445c-9572-9cef66d130f5.md) · *technology*
 - [Blackberry Farm’s Mary Celeste Beall: ‘You can move beyond loss eventually’](684c7812-7c7a-43f9-bdce-34826a760217.md) · *ft*
+- [Lucky Starmer can reap rewards from the Tory leadership race](b38f733f-005c-4c5e-b8dd-9aef638a534b.md) · *ft*
 - [Experts say Musk faces uphill battle for victory in Twitter legal fight](3d3d583e-d0e2-4992-be79-c45061e67a53.md) · *technology*

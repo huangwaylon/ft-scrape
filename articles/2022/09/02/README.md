@@ -1,30 +1,63 @@
 # 2022-09-02
 
-26 articles · [September 2022](../README.md)
+59 articles · [September 2022](../README.md)
 
 - [Russia closes down Nord Stream 1 pipeline supplying Germany](7cc543c6-b5c6-43cd-ae65-0dafce9cebde.md) · *ft*
+- [Letter: You’d think Republicans would hate Texas blacklist](07f585c6-c835-4faf-9ddb-b0507d0fa203.md) · *ft*
 - [Letter: Germany offers model for what a liberal Russia could achieve](065a93f4-5482-4d31-b8c1-3bd2a98b04dd.md) · *ft*
 - [Not all successful entrepreneurs crave the limelight](c6deb143-fce7-46ca-a7cc-8b824f53b09d.md) · *technology*
 - [Deconstructed Watch: Richard Mille RM UP-01 Ferrari](ac02856f-d11d-4e9c-8846-dcf5aa94aa87.md) · *ft*
 - [Jean Arnault on the steps towards a Louis Vuitton high horology academy](940eb7d8-8e82-41a3-a809-7fa8856f5764.md) · *ft*
+- [Gold loses its shine for jewellery makers](d7c060f8-8208-4f2e-9c62-df445482d0ad.md) · *markets*
+- [The looming cost of living challenge for UK banks](3b09c6bb-c5fa-4113-802d-9326778dee5a.md) · *ft*
+- [Gemstone availability starts to dictate high-end jewellery designs](3b4decc3-3c0a-4208-9edf-5c9b79350a7b.md) · *ft*
+- [Problems pile up at furniture company Made](76d19ddb-88d9-49da-ba5e-7f86f851a8f6.md) · *ft*
+- [Apple overtakes Android to pass 50% share of US smartphones](75891d95-4432-4571-83df-b4cdf82d5da5.md) · *technology*
+- [A ‘back to school’ moment for your finances](45398e11-40ad-473a-b482-c514f0aaa539.md) · *martin-wolf*
+- [Sweden playground shooting provides violent backdrop to elections](67b9104d-f988-41d1-afb3-78f9baa579a5.md) · *ft*
 - [Slower pace of US jobs growth offers some relief for the Fed](75530295-f6e6-4c6b-a40e-2e602e465f16.md) · *ft*
 - [How history caught up with my Russian academic friends](6153f76e-eb8c-494b-8f81-123617f5dddb.md) · *ft*
+- [Is owning a second home unethical? A philosopher reflects](31776de8-29fa-49ac-bda9-9f0407546b99.md) · *ft*
+- [John Wilson and Sinfonia of London take on Hitchcock and The Wizard of Oz in Hollywood Soundstage](4430036c-7dcf-4d86-9455-6a943491fec8.md) · *ft*
+- [Cruise control: port cities push back against ships](16edb9cb-af6e-43ad-9284-ad32884ae978.md) · *ft*
 - [Australia raises immigration cap to address labour shortage](4f6196d1-5dac-498f-b18b-840c2258da18.md) · *ft*
 - [US stocks close lower for third straight week on rate concerns](842880b3-ef7b-4afb-8f46-ceb60f44601a.md) · *markets* (equities)
 - [Inside Politics: Is energy rationing coming to the UK?](8ba41cec-d77a-4308-b4ba-0bb2e1dec712.md) · *ft*
 - [Kenny Beats: Louie — musical get-well card gets commercial release](427f65f7-81a7-4940-bee7-74a857e64672.md) · *ft*
 - [Activist Nelson Peltz forced to shut London investment company](2b687f29-30e6-4ec4-8b0f-04899828b419.md) · *markets*
+- [Premier League smashes transfer record with £1.9bn in summer signings](044b971c-e3ab-4424-8a54-7d73d515626f.md) · *ft*
 - [The agonising annual hell of the office awayday](8f3e8d0b-b988-4541-bff0-ba368b74eaa7.md) · *ft*
+- [The elegance of the dragonfly](0b93be1e-640c-4a89-900e-d68a73b9f4dc.md) · *ft*
+- [Is there life after London? Why I left the city after 63 years](1af48b96-5fa4-4169-b37f-d39ade0f77a3.md) · *ft*
 - [Morgan Stanley, the LNG tanker and an investor keelhauling](d1db7314-43bc-4a8e-93f8-04219ed3241c.md) · *alphaville* (markets)
+- [The EU’s sustainable finance rule book comes under fire](4800d071-0464-4d15-ba32-a47d9f35b77b.md) · *markets*
+- [The lessons to learn from Julian Robertson and Tiger Management](d3260a15-a9c5-4877-aeef-89e89b8038b0.md) · *ft*
+- [FT Weekend Magazine Crossword Number 605](39e1f0db-6438-4558-8a18-273978c4366f.md) · *ft*
+- [Norway prolongs life of Arctic coal mine as energy crisis bites](2f84b922-6d8a-4cc9-9440-f697c7c40103.md) · *ft*
 - [Have lunch with FT’s Martin Wolf or Claer Barrett](e9044dd2-cb78-439a-9bc3-774c710a175c.md) · *martin-wolf*
+- [Dinner in Rome: A History of the World in One Meal](02abe682-e4e1-4c2f-894e-83d6c499856d.md) · *ft*
+- [Wall Street’s $1bn messaging ‘nightmare’](d766f618-ec3a-449d-8683-84b3f3a73b06.md) · *markets* (technology)
 - [FT Cryptofinance: Michael Saylor’s tax troubles](fa75a515-e399-4b82-8b22-2e05ff0a9c0f.md) · *markets*
+- [Myanmar junta sentences former UK ambassador to year in prison](e210eca2-4172-441c-9075-cab595b5514e.md) · *ft*
 - [Criminal barristers have lost the financial war for talent](72689f11-5e4a-4575-908d-023e3db5066e.md) · *ft*
 - [Peltz/Trian: activist investor gets taste of own medicine](936c4fda-9989-4604-b9a5-17793ecdd5d0.md) · *lex*
 - [UK housebuilders’ shares tumble on gloomy house price predictions](333106d1-0522-4ed5-94df-3ff5ba23e222.md) · *markets* (equities)
+- [Venice Film Festival review — Bardo is a stream of consciousness from Alejandro G Iñárritu](687a285e-351b-4c89-b337-0575494c5335.md) · *ft*
+- [Boss of rail operator to step down after chaos on UK’s West Coast line](0a241a8f-0d31-4a4d-befe-405fb793bbd0.md) · *ft*
 - [Design guru Jenna Fletcher: ‘I look for people I don’t see in the Conran Shop’](a99d9e55-77d3-4ce9-8a4d-c16747a532de.md) · *ft*
+- [HMRC chases 4,000 taxi drivers for unpaid tax](f8bca852-9918-4602-af80-bf29d807828e.md) · *ft*
+- [Investors’ Chronicle: Chesnara, Dalata, Braemar Shipping](d338de52-e2d7-41e8-acef-66194135332c.md) · *ft*
+- [The global war for talent](61cc947c-c44c-4340-897a-8bd947227c05.md) · *markets* (gillian-tett)
+- [Russia indefinitely suspends Nord Stream gas pipeline to Europe](5867c175-df16-4c8b-9b7a-a868a19d0138.md) · *markets*
 - [Summer is over. Will everyone now go back to the office?](1709fb0d-48b6-493a-b649-4c0c6d5ece38.md) · *ft*
+- [Energy groups call for Covid-style support for UK business as bills soar](0691c8d5-f64e-4316-a1e8-c893782a6aad.md) · *ft*
+- [Bain & Co takes legal action to overturn UK state contract ban](397e0833-253c-4db2-8850-dac470f1b918.md) · *ft*
+- [Kherson counter-offensive cheered by Ukrainians enduring Russian rule](38415880-239c-415e-bd24-63706307204e.md) · *ft*
 - [Letter: Chilling in Las Vegas with a flick of the switch](186b4b24-48d8-4152-bf2b-bc0674a63e5a.md) · *ft*
 - [Letter: Even walking the walk leaves a carbon footprint](e68b6cdf-55a6-4d55-95e9-82876ea8504c.md) · *ft*
 - [Letter: What schismogenesis can teach us about the woke debate](a05e6285-4191-492d-abb8-361e3aa2f128.md) · *gillian-tett*
+- [Correction: Angel of the North](f92f0ac4-7c8d-499b-b5c7-2afa21e4a94b.md) · *ft*
+- [Whitehall prepares for winter blackouts with carbon-paper copying](a0ef9b60-e3ce-4888-b9e4-5bfd6b5055af.md) · *ft*
+- [Investors recoil from UK ‘policy vacuum’](78093958-c86f-48e9-b0fe-915fb0e51e5b.md) · *markets* (equities)
 - [Women reading the world — and rewriting it](f97033d1-9e96-4be2-85c1-b0199edeed73.md) · *ft*
 - [UBS scraps $1.4bn takeover of robo-adviser Wealthfront](50e6b683-7d51-4746-b7e8-707bf9bb01e6.md) · *markets*

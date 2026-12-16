@@ -1,6 +1,6 @@
 # 2022-06-25
 
-34 articles · [June 2022](../README.md)
+37 articles · [June 2022](../README.md)
 
 - [Abortion battle shifts to US Congress and midterm elections](f42d6a68-c7bf-48b6-bf1c-e024195910a8.md) · *ft*
 - [Travel chaos and cost of living leave Britons holidaying at home](6fd45ffd-463c-4d83-8993-f1a8dd1982f8.md) · *ft*
@@ -8,12 +8,14 @@
 - [A Strange Loop, the Tony-winning queer black best new musical](04bd9722-1d17-496d-aefc-fdae46d5d3b2.md) · *ft*
 - [Streetwear’s Nigo is making ‘real-to-wear’ for LVMH’s Kenzo](2ef075c2-4010-417f-a404-456571567731.md) · *ft*
 - [Actor Clarke Peters: ‘Every time you step on a stage you take a risk’](b5c1d664-22a4-4051-abf8-98786c681276.md) · *ft*
+- [Best summer books of 2022: Fiction in translation](49d34b1a-615b-456d-bdd1-c8fe6e6ca020.md) · *ft*
 - [Cynthia Shanmugalingam’s fantasy dinner party: Minnette de Silva, Akwaeke Emezi and M.I.A.](4e361eed-8178-4284-a1b4-bf3cdf27ad8c.md) · *ft*
 - [Fourteen hours, 48 wines. Lessons from my longest-ever tasting](71e1c09e-535a-4d32-9b2d-b556190d8838.md) · *ft*
 - [A new chapter for New York’s Morgan Library](144bd9f5-8804-4e52-86c7-fba3973b7032.md) · *ft*
 - [Tofu is a cornucopia of taste. No really](ea3d24e8-fd27-42e8-8f9d-805da91769d1.md) · *ft*
 - [Roll up, roll up for the great blue-chip corporate bond sale!](986f1630-0f0f-4ead-a39c-1a24c6a5a4fb.md) · *markets*
 - [Best summer books of 2022: Pop music](0b01283e-8787-4d7e-971f-09c26ea3ae82.md) · *ft*
+- [Rail strikes across Britain: FT readers share their views](5ef70ac9-2505-4c00-910d-f303fdf2662d.md) · *ft*
 - [Artist Markus Selg: ‘We’re further in the metaverse than most of us think’](1efba8e4-4283-4be8-afa1-c64aa776d084.md) · *technology*
 - [Best summer books of 2022: Critics’ picks](b82aee21-566c-49d4-b1f4-bee777bc2f60.md) · *martin-wolf* (gillian-tett)
 - [Wages: data measurement encourages its weaponisation](27371981-d9a1-4a2b-94bb-6e510ffe05e3.md) · *lex*
@@ -25,6 +27,7 @@
 - [Swimming ban increases pressure on sports to clarify trans policy](d50f6c76-6ac7-4fa9-b793-b9da4afc2a6d.md) · *ft*
 - [Why Wimbledon’s global pull defies Russian row](6e24f2cd-7848-4256-adf3-30ecdb621163.md) · *ft*
 - [Abortion ruling shows growing might of US Supreme Court’s conservatives](ac3e5ef8-82b4-466c-8c43-d1abbf17f720.md) · *ft*
+- [‘We’re going backwards’: a divided America reacts to abortion decision](2e4f49d7-ebd6-42c0-b207-cb39953dada7.md) · *ft*
 - [A gust of instability unsettles European politics](bf0bc02f-c1ae-491f-8bd5-ad26556eefd4.md) · *ft*
 - [Violent protests over food and fuel prices bring Ecuador to a standstill](cb20a5e6-7f8f-42f9-bc48-627a5046888f.md) · *ft*
 - [Ukraine urges Nato to recognise its central role in European security](f63b193a-8963-4dda-8ccb-6d364245ca5b.md) · *ft*

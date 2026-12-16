@@ -1,6 +1,6 @@
 # 2022-07-07
 
-151 articles · [July 2022](../README.md)
+156 articles · [July 2022](../README.md)
 
 - [India and UK to seal trade deal in ‘next few months’, minister says](ba1c2233-8e1d-4c35-bbe3-0a703fcbdc1d.md) · *ft*
 - [New Covid variants threaten China’s mRNA vaccine hopes](1ce91ee9-5e74-40db-80ec-fc2cbe97533d.md) · *ft*
@@ -24,6 +24,7 @@
 - [Russia prepares to mobilise economy for longer war in Ukraine](fe233252-69fa-4259-8b35-a34d8738b968.md) · *ft*
 - [Failure of US climate leadership compounds fears for COP27 summit](43f24ec0-fe06-4705-8298-c060bce8286c.md) · *ft*
 - [Fruit becomes a luxury in Erdoğan’s Turkey as inflation threatens re-election bid](aeac051e-9ab7-45e8-87a6-a728fc9a0f94.md) · *ft*
+- [Ukraine: a view from the Baltics](8d06cfe4-28b9-4ad0-9cbe-f9a5358a9aac.md) · *ft*
 - [The RSC’s Richard III is a powerful portrait of savagery — review](4ac051be-9247-4995-aab6-e2aa6a3518c9.md) · *ft*
 - [French finance minister says EU debt rules are ‘obsolete’](dde19dbd-80fe-4bda-95a8-55cf38ebfa82.md) · *ft*
 - [Can a private equity firm cut ties with its biggest investor?](0fcf2b2f-74fe-4c9d-81cf-ec3d3d34d970.md) · *markets*
@@ -50,6 +51,7 @@
 - [Waiting on Washington and China’s unwitting hackers](86740bae-c96a-4d50-9a6c-b5cfd466197c.md) · *technology*
 - [Sterling twitches as Boris walks](02257835-96b3-48cb-8f6a-9e6748d1fb32.md) · *alphaville*
 - [Boris Johnson had to resign — junior ministers forced his hand](8579ad9a-5b2d-47ee-bd2f-77fb85155608.md) · *ft*
+- [Top Biden labour lawyer vows to shift power back to workers](ce0ce996-fc02-40d2-8b2d-1373168a06cf.md) · *ft*
 - [Beijing decries India’s ‘frequent’ probes after raid of phonemaker Vivo](308b9ef8-02c5-4d0b-9062-ee2e19dc986b.md) · *technology*
 - [Fashion buys with fringe benefits](c2ada59b-29e5-47b2-948b-bc3011067d37.md) · *ft*
 - [UK public finances on ‘unsustainable path’, says OBR](ae63f4fb-184e-42b0-8d46-7a8a9be89cf4.md) · *ft*
@@ -84,6 +86,7 @@
 - [British Airways strike called off after new pay offer](946ce2f9-92d2-42c9-9d21-cc12e54d3419.md) · *ft*
 - [Watches of Switzerland defies downturn with high demand for luxury brands](987c6839-83e1-4c2f-a8f6-a4a623cac6f7.md) · *ft*
 - [Soaring inflation sparked ECB calls for more aggressive rate rises, minutes show](ecce1244-0e4a-4732-8877-af4230725c8a.md) · *ft*
+- [The only way is north Essex: homebuyers flock to the rural idyll](d782805f-c852-4eb7-91a2-65af089db895.md) · *ft*
 - [Mission accomplished?](31624201-7ed4-4921-abb2-558f947c4d1d.md) · *alphaville*
 - [UK businesses urge swift action to restore confidence after Johnson’s resignation](264b468b-175d-477b-a84c-2369cdd5e950.md) · *ft*
 - [Sports tech that’ll set your pulse racing](42ca63ff-dd61-4fcb-ab31-49be0bf9f980.md) · *technology*
@@ -104,6 +107,7 @@
 - [Canadian banks: Big Six are well prepared for a downturn](306b012e-c467-423a-b473-b9ad8b83733c.md) · *lex*
 - [EU gave up on Boris Johnson but expects more of same from successor](bc8dc1aa-e00c-4315-a2eb-54b6e0f8be8a.md) · *ft*
 - [New UK prime minister to be chosen by early September](87af8858-e427-47f9-b801-be7a50f65d6e.md) · *ft*
+- [The oil market’s bull run isn’t over yet](a380307d-4d88-4f3c-9e73-887f2dcc7276.md) · *markets*
 - [Former Theranos executive Sunny Balwani convicted of fraud](661d80e9-1b65-4228-9a18-8c5310d77a7a.md) · *ft*
 - [After three years in office, Boris Johnson loses his party and country](81950037-c7f2-4edf-94d5-af6df76a131e.md) · *ft*
 - [‘Fed’s credibility’ strained as inflation rages, senior official says](5d138b4c-ffdf-4e67-941c-34175aa8904f.md) · *ft*
@@ -153,3 +157,4 @@
 - [Letter: Greenspan, Keynes and the perfect market myth](3f04dd68-8f14-4489-985a-31eaf41af13c.md) · *ft*
 - [Letter: An existential question unionists have to answer](cb251505-47b3-4470-9664-0516db452df3.md) · *ft*
 - [FT Crossword: Number 17,141](a88a1502-dc10-46fd-b790-609db9402bc8.md) · *ft*
+- [Rolls-Royce reports signs of recovery in long-haul jets demand](c765b24f-7bb7-4b78-8320-37ac31ccdb43.md) · *ft*

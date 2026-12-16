@@ -1,36 +1,68 @@
 # 2022-08-07
 
-32 articles · [August 2022](../README.md)
+64 articles · [August 2022](../README.md)
 
+- [Japan has ‘once-in-lifetime’ chance to end deflation, says departing BoJ official](30873606-84ca-41bd-951a-4ab367b97978.md) · *ft*
 - [Taiwanese Apple supplier battles activists over $4bn cash pile](cc440b45-2440-4021-9d83-e010dc9709d4.md) · *technology*
+- [Brompton’s Will Butler-Adams: ‘People have no idea what goes into a product. That’s not a good thing’](f8ba3776-051a-4e05-ac01-f9ad6d628312.md) · *ft*
+- [Kyrsten Sinema is significant beneficiary of private equity lobbying machine](64305c91-c7aa-427b-adb9-7a32d74d3490.md) · *markets*
 - [Climate, war and inflation jolt reinsurers into action](cac643b3-dd22-4e85-befb-e1b8b153445b.md) · *ft*
 - [Five historic properties turned hot new hospitality spots](e5029cd4-28ec-4c0c-9988-0313d9a638c1.md) · *ft*
 - [EU regulator awaits trial data before decision on Covid jab targeting Omicron](9b6ef446-e735-4079-ae67-5a5a773bdfbd.md) · *ft*
+- [The end of the warehouse bubble](266b8867-e4b6-4fbe-a4b5-a332a0c13cec.md) · *ft*
 - [Monumental Angkor Wat and the lost ruins of Cambodia](7611e804-6bc6-41d0-bb74-3bf13ecc83c0.md) · *ft*
 - [Sanya lockdown traps tens of thousands of tourists in ‘China’s Hawaii’](a459c47b-765d-44ab-a5bf-d716d276a30e.md) · *ft*
 - [Travel: why airports lose your luggage](ceaa1d7b-a862-4f32-b59a-71f4111236bc.md) · *lex*
 - [Chinese aircraft simulate attack on Taiwan’s main island](be6eca07-0f57-4aa4-a6af-58cc8bdc683f.md) · *ft*
 - [US banks tout fossil fuel credentials after Republican ESG backlash](a35dc7ce-defb-4181-b528-c0b1e34e1d07.md) · *markets*
 - [Gustavo Petro sworn in as Colombia’s president in historic ceremony](fc938caf-307d-41c3-9e72-fc9ccf957484.md) · *ft*
+- [Bolsonaro bets improving Brazilian economy will be election boon](9645d6be-a7f1-4602-8bfe-c6aa8e26f086.md) · *ft*
 - [Tory frontrunner Liz Truss under pressure over help on cost of living](55575091-3cff-4ca0-b3cf-379765a3607d.md) · *ft*
+- [Charities underpin the UK’s social safety net as cost of living crisis bites](4a1c4833-30e5-47e3-acd0-4588c83b53c0.md) · *ft*
+- [Did the UK economy contract in the second quarter?](a22b9082-ee75-4758-8592-a4c7953fcbb8.md) · *ft*
 - [Israel and Islamic Jihad announce Gaza truce](44aab156-b012-490b-92bd-0eb7f6ebdaf8.md) · *ft*
+- [The challenges for Latin America’s new left](c2c882a8-e305-4312-a62c-49f6b22e0ecb.md) · *ft-view*
+- [Next faces HMRC probe over incorrect staff payments](28192d0c-f710-4203-a558-50b5517d57eb.md) · *ft*
 - [Meet the new-gen glass artists shattering tradition](6365d99e-cdbb-44eb-bb64-4e4d6ad0547c.md) · *ft*
+- [A crucial African election arrives](5fc7b11e-145e-4f6a-8f0a-42dfa15d2438.md) · *ft*
+- [Attacks on Ukraine power plant stir concern over nuclear accident](7aae514b-2aa8-47e8-87d5-8bb038d415bb.md) · *ft*
 - [Plans to axe 91,000 UK civil servants would ‘cut public services’](95fbb2f3-51c6-449d-b79f-60b2ad170ee9.md) · *ft*
 - [US Senate passes Joe Biden’s flagship economic package](4d1e86e0-0254-4144-b784-88d963b310d5.md) · *ft*
 - [UK’s government investment fund largely backed ‘zombie businesses’](230fa1ce-9396-4316-bd9a-aacccb6f4944.md) · *ft*
 - [ECB injects billions of euros into weaker eurozone debt markets](b53f2254-9409-432a-9755-62c621e3f552.md) · *markets*
 - [FirstFT: US Senate passes Biden’s flagship economic package](d04055f6-a807-4f9e-8758-ec4ada30974a.md) · *ft*
 - [Firefighters battle inferno at Cuban oil facility](be0288dd-e034-450c-ac7a-d24b1623090b.md) · *markets*
+- [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](0604b30b-4132-4146-a0ef-e77afb485990.md) · *ft*
+- [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](0aaebdee-997f-425d-9054-867cde5c6816.md) · *ft*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](0dd0c9fd-93ad-42b8-8f91-6e31173ec50a.md) · *ft*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](2261173d-bc3e-4b89-9faf-6a1625329fb2.md) · *ft*
+- [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](26debc42-495a-4f60-b664-0e8f94415606.md) · *ft*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](2fe228d1-ab5c-45b9-bb31-dcd13c41d362.md) · *ft*
+- [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](46c8f4d3-ce47-4270-9de8-2e524f8fe64c.md) · *ft*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](48d93e25-903e-41b4-b0fe-0e6a264f46b2.md) · *ft*
+- [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](4bf5c776-7ba2-4914-a7b1-11419b4c976e.md) · *ft*
+- [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](6f32a00b-203f-472f-a719-b146cddc63d9.md) · *ft*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](72bea924-b88b-4c14-9b70-4097d5b21d48.md) · *ft*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](76ea313e-c992-48fa-96f8-6bd28d43529b.md) · *ft*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](7d107d60-4267-4a4e-a770-fea470157bbc.md) · *ft*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](8dad13b3-dd1c-4ee0-a415-2896ec1d9c59.md) · *ft*
+- [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](9693966c-6a4a-4b10-a3be-81e82368a2a3.md) · *ft*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](a30951a9-2856-4547-9879-57698c6b815d.md) · *ft*
+- [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](a4f94f58-0aa9-4cdc-9e69-53cf2dcec551.md) · *ft*
+- [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](b2c6db03-48c0-4eb4-b7d0-fce59ce64970.md) · *ft*
+- [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](c8dcedd2-d82c-4fda-8690-4aad19b4cfc7.md) · *ft*
+- [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](c9d8a36d-0e15-43f4-9ea5-68982c6298df.md) · *ft*
+- [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](cfd00cb2-6b00-4a04-a307-cbe5fe4b339d.md) · *ft*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](d170aed5-6c9b-483b-91e1-1c821735ca13.md) · *ft*
+- [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](d4711d27-664a-4d91-87a9-a1fbd1b2f188.md) · *ft*
+- [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](d4b9bb85-53a3-41a1-9f76-6dd5b81dad14.md) · *ft*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](d6a85a44-ed86-4cc6-aeab-3e6c825e5aec.md) · *ft*
+- [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](dd440dd6-bedd-4240-b9e8-0501ccf5313e.md) · *ft*
+- [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](df315a5d-269f-450e-9908-f5efa4941f34.md) · *ft*
+- [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](f2e980c0-0107-45f1-a636-8ec540aceb28.md) · *ft*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](f587231a-5a02-411b-8414-e6661f8554b8.md) · *ft*
+- [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](f97467d5-2a45-4418-9a82-b419f03efd3f.md) · *ft*
+- [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](ff04e41d-866e-480c-a452-9c00c553d85a.md) · *ft*
 - [Letter: Inflation ‘wheeze’ would push us into a spiral](0eeb265e-efa5-4277-b47e-98904b35b829.md) · *ft*
+- [Letter: Group of UK economists should be diverse](280fea41-5afe-46de-97cc-c835c1aaf8b9.md) · *ft*
+- [FT Crossword: Number 17,167](a08535b1-693d-437f-875e-ceba69887db5.md) · *ft*

@@ -1,7 +1,8 @@
 # 2022-06-28
 
-141 articles · [June 2022](../README.md)
+145 articles · [June 2022](../README.md)
 
+- [Lab-grown meat maker Eat Just unable to capitalise on Malaysia chicken ban](f986f084-9bb7-4f3a-a91b-1a5c783fc257.md) · *ft*
 - [‘Digital handcuffs’: China’s Covid health apps govern life but are ripe for abuse](dee6bcc6-3fc5-4edc-814d-46dc73e67c7e.md) · *ft*
 - [New ‘no-fault’ divorce laws may stimulate rise in amicable splits among the wealthy](b4f98738-e7bc-4a43-9c76-718d0045fa45.md) · *ft*
 - [Why the inflation boost to UK public finances is unlikely to last](965e000e-9c88-4d7e-9c84-00d7f51db942.md) · *ft*
@@ -14,6 +15,7 @@
 - [Four of London’s most offbeat public tennis courts](a604e65e-20bc-46e7-8580-6ba33cda95f3.md) · *ft*
 - [Arm signals push for deals and more staff with IPO proceeds](2d565214-c1ba-4132-ac5e-3ddb74c9e4a0.md) · *markets* (technology)
 - [UK start-up secures funding for one of Europe’s first lithium refineries](25c9a0c0-6975-4db7-8c94-7c9a5544612e.md) · *markets*
+- [The surprising revival of eastern Germany](f1d0e732-d523-40db-b753-ae404498dc7a.md) · *ft*
 - [Crisis looms if the ECB’s new tool comes up short](bb7634bf-f449-4850-a043-9dde6d7fe926.md) · *markets*
 - [Giannis Antetokounmpo and the making of a legend](da7cece9-3da7-4c64-a064-61e5520abcde.md) · *ft*
 - [How not to value a company in crisis](1248c41a-b0ef-40f9-8ee4-f79d02881414.md) · *ft*
@@ -54,6 +56,7 @@
 - [Citi tech tweaks halt UK online ETF purchases](629ddeaa-c23a-4533-b4b2-3ef53ad4b4f0.md) · *markets*
 - [Fried circuits at the bitcoin miners](4732c153-b9ba-4bd9-adb6-b5b9d9162e5a.md) · *alphaville* (markets)
 - [Ray Johnson, Morgan Library review — banal, poetic, astonishing photographs by a man of mystery](2f612160-f444-46ff-a614-4387a539a9b2.md) · *ft*
+- [Chess: England seniors win three world titles while Nepo races clear](76aa134b-231d-4ccc-9a3e-9d043d4bfc75.md) · *ft*
 - [The indefatigable rise of petrol prices](08a1cce0-632e-4d03-b6f7-14a47548dfa9.md) · *markets*
 - [Occupy White Walls — the game that aims to turn 500mn people into virtual art collectors](c743dcfc-b61d-4355-879c-d57b9534c8d6.md) · *ft*
 - [Money Clinic podcast: How can I improve my credit score?](3fb08997-b49f-4e14-b283-9abd1a648b1f.md) · *ft*
@@ -99,6 +102,7 @@
 - [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](00d414fc-fdb6-4a74-9685-0e634de8f813.md) · *ft*
 - [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](03582247-a84b-4816-8f38-a438daae8b02.md) · *ft*
 - [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](04c5830c-490a-4d0e-abe2-357c809b78ae.md) · *ft*
+- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](053becb6-0e87-4920-9336-2afe7665f9a9.md) · *ft*
 - [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](07560166-84e7-40f9-97da-516275ec7a54.md) · *ft*
 - [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](167a0298-c112-4472-b623-9db1e8031993.md) · *ft*
 - [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](32fad280-5660-4a87-9ac2-ad85d463292f.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-06-20
 
-159 articles · [June 2022](../README.md)
+160 articles · [June 2022](../README.md)
 
 - [Letter: Iran computer salesmen cock a snook at sanctions](b2e37024-c406-4ca1-bc18-8b77fceed0ef.md) · *ft*
 - [Letter: Statement sums up Hong Kong boss’s tragic tenure](0221472e-7459-49e7-8492-6974d5d4e77a.md) · *ft*
@@ -101,6 +101,7 @@
 - [EU warns against fossil fuel ‘backsliding’ as coal replaces Russian gas](a8b179e2-b565-42b6-bb41-90aea44536e1.md) · *markets*
 - [The promising future of NFTs remains in a state of flux](a449b288-3f49-43d1-bb2a-5a5b30c20176.md) · *markets*
 - [Tidjane Thiam’s Spac in merger talks with life sciences group Human Longevity](450abd8f-2c95-4223-9744-097e807edd95.md) · *ft*
+- [Japan seeks first-mover advantage with stablecoin regulation](7157660a-8e36-4d1a-8fd1-0ec5cb083585.md) · *markets*
 - [UK to cut red tape around post-Brexit quality assurance mark](2821a8a6-4e4e-4824-a648-11b22d84a536.md) · *ft*
 - [Brexit effect comes into focus](b1936144-9c5f-4b1c-a8a3-f2372f92c4bb.md) · *equities*
 - [JAB tightens grip on US pet care market with insurance deal](3e3c37ea-5643-44f1-8912-2dc09a2dceb9.md) · *ft*

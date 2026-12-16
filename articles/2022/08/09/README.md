@@ -1,44 +1,98 @@
 # 2022-08-09
 
-40 articles · [August 2022](../README.md)
+94 articles · [August 2022](../README.md)
 
 - [Xi Jinping grasps ‘knife’ of internal security to complete grip on power](cff2160d-a279-4562-ba43-3d56ba99f06d.md) · *ft*
 - [Colombia’s new president admits war on drugs is lost](fbc2b4d3-80f2-4bce-8c99-29506ed17dcd.md) · *ft*
 - [The UK government’s venture fund has a problem — with failure and success](0b972f35-bbbb-467c-b1d1-988022b032bf.md) · *ft*
+- [The best new watersports gear](7b137cdc-d819-4680-938c-e2f6f44174ed.md) · *ft*
+- [Bangladesh’s finance minister warns on Belt and Road loans from China](65632129-dd75-4f23-b9c4-9c0496840a54.md) · *ft*
+- [Corporate lawyers take it easy as US IPO market dries up](50baba43-f182-40b1-8ae7-0cb8fbaa2f0c.md) · *markets* (equities)
+- [Alan Cumming stars in Burn, an eccentric portrait of Robert Burns — review](4bb54e99-151f-4371-b03b-399c5859c59a.md) · *ft*
 - [The power struggle at Carlyle Group](8834a6d6-7e18-4aab-9ced-1626f0324769.md) · *markets*
 - [Can my mother avoid using her home to fund care costs?](6e73fd0d-0823-4226-9c7a-0341481c636e.md) · *ft*
+- [London’s ‘magic circle’ law firms make renewed bid to crack US](3b987678-bc32-4d78-a71b-1a1a3b592ace.md) · *ft*
 - [Bayern Munich targets US fans to close financial gap with Premier League](787945a0-8112-4759-bbf9-680eadd89c89.md) · *ft*
+- [Investors divided over how long Big Tech rally will last](50c439e6-a038-40c6-a330-4642b9ff2da3.md) · *markets* (equities, technology)
 - [Where have all the UK’s self-employed gone?](9e8fe677-0abf-4fce-bbfc-8c0c87fd5c51.md) · *ft*
 - [Tourists by Lucy Lethbridge — should have stayed at home?](dc2c375c-9815-450c-b379-af30390450a3.md) · *ft*
 - [Small businesses count cost of Apple’s privacy changes](1959b06d-0a6e-4c37-9528-476f83626a86.md) · *technology*
 - [The private equity club: how corporate raiders became teams of rivals](aec70aab-7215-4fa7-9ee3-1224d967dc28.md) · *markets*
+- [Why Ireland’s economy is red hot](0ea8fbc8-325a-4a95-836d-34a56d53a767.md) · *ft*
 - [News Corp profits almost double as subscriptions drive recovery from pandemic losses](7987da83-13ef-48c2-bbd8-06d8b562f413.md) · *ft*
+- [Tibetan cities locked down over first Covid outbreak in two years](eb85751c-6a3c-4a45-98a7-9ff64aab6a90.md) · *ft*
+- [US stocks, bonds dip ahead of inflation data](67737591-9994-4b41-880d-3e5546c8a0fe.md) · *markets* (equities, technology)
+- [WSP offers 76% premium for London-listed RPS](7df90b42-0a02-467f-862a-afedbe7759b7.md) · *ft*
+- [The trouble with Truss’s ‘no handouts’ stance](c7af05d8-43fd-4cb4-8331-c6e9190c8c3e.md) · *ft*
+- [Taipei accuses Beijing of trying to take control of Taiwan Strait](1db5c90e-32cf-4548-8eb0-bed27335f4e3.md) · *ft*
+- [Abrdn swings to first-half loss as market turmoil dents performance](120b472e-9087-4030-9a2b-cedc1e24c5fd.md) · *markets*
 - [IHG launches $500mn buyback and raises dividend as travel rebounds](8668ddd9-f272-4d92-8858-6ab8f483ba2c.md) · *markets* (equities)
+- [Brazil’s political brawler Ciro Gomes takes election fight to Lula and Bolsonaro](023c482b-4caa-4017-a924-17e307101562.md) · *ft*
+- [Lessons from Irish history on the consequences of ignoring the famine in Somalia](49ff5139-72b3-42ef-92c7-d1e35171a5b5.md) · *ft*
+- [Finland and Estonia urge EU to stop issuing tourist visas to Russians](33173b4e-aa75-46b6-ae6b-83c2591c1c10.md) · *ft*
 - [US climate bill is a ‘generational opportunity’, energy execs say](da021137-82ea-4841-97d2-b2a0355f0f09.md) · *markets*
 - [China IPOs: peak listings presage tougher going in the second half](b4a76fd9-880a-405a-aabf-7cf98f8af2c2.md) · *markets* (equities, lex)
 - [Scotland’s school exam pass rate drops from pandemic peak](e9d04452-4398-4937-b7fe-d7770935b69d.md) · *ft*
 - [Don’t rule out a fifth term for the Tories](21db82dd-80c7-4e7d-a109-dd1cf11f0d17.md) · *ft*
+- [Netflix aims to become a serious player in the gaming sphere](162bb017-3989-4aec-9ffa-465bcf6774df.md) · *technology*
+- [Ukraine/wheat: conflict will buoy prices until sea corridor proves worth](14144856-1369-4553-ba0f-2340dbb63884.md) · *markets* (lex)
 - [L&G boosted as companies rush to offload pension schemes](97114ca5-ee35-4297-9935-7b5b7f6ca44d.md) · *ft*
 - [Haven by Emma Donoghue — island of doubts and demons](dfe7570d-595d-4541-8624-96bdd4fa88fb.md) · *ft*
 - [SoftBank’s record $23bn loss could push Masayoshi Son to reconsider taking group private](d17b6e88-3ebe-466d-8cb8-ceb452ffeb4c.md) · *technology*
+- [Bayreuth’s new Ring cycle promises Netflix-style drama — review](1fe86b2b-f198-4ddf-9a4c-72ead77c5674.md) · *ft*
 - [Hot property: five homes for sale in Cape Cod](2d94222c-2e6c-4b4f-9559-1c2674f00feb.md) · *ft*
+- [Europe can withstand a winter recession](c9ec6d9d-a015-402c-a06e-f61b6ad87f92.md) · *ft*
 - [L&G: Solvency II reform would hurt as well as help](fdd2f78d-eb4d-48c1-aa73-2dafcedcb258.md) · *lex*
+- [Bad news: analysts are ecstatic again](4e5c9452-2ec0-478b-83df-3e3ddeb929c6.md) · *alphaville* (markets, equities)
 - [Joe Biden tax proposals fall short of OECD standards for minimum rate](ff0c15b7-2e34-469f-8c5e-9168bbb30c51.md) · *ft*
+- [Contract bridge: Defender must be clear on plan before playing to trick 1](8f316144-821e-4c56-95fe-fe792e46d197.md) · *ft*
 - [Serena Williams to retire from tennis after US Open](bb4bdbcc-3eeb-4118-b1d2-584f10270936.md) · *ft*
 - [Rich and poor should mingle more](e43cbbbb-db1d-485e-ab4a-798735994866.md) · *ft*
+- [Wizz Air to resume flights to Moscow through Abu Dhabi venture](0e40bde4-67ca-4a44-abb3-912501b10ab5.md) · *ft*
 - [There are reasons to be optimistic about the US economy](df72c59d-f12e-4539-803d-96f5defc0beb.md) · *ft*
+- [Bernar Venet: ‘In another life I would be a saint’](6fdf27bd-9318-476c-a980-9e27140371bf.md) · *ft*
+- [Justice department under pressure to explain raid on Donald Trump’s estate](ebc08414-a862-453b-b800-960ac5f58afc.md) · *ft*
+- [Great British Railways: where passengers come last](856620e5-f67c-498e-a059-de3ed0403ea9.md) · *ft*
+- [Russian oil flow halted through Druzhba pipeline to central Europe](8ed4ccdb-522a-4003-8010-1a786af18bbc.md) · *markets*
 - [Confronting the reality of the UK energy crisis](2fadc015-303c-4248-b023-cef3ddf73bcb.md) · *ft-view*
+- [Domino’s shuts shops in Italy after failing to win over the home of pizza](bbf3bf4b-7ef0-4715-8ade-aacf0679ae60.md) · *ft*
+- [Avaya: messy rescue financing shows an earlier reckoning was in order](5f131241-c1aa-49af-b156-3a386f402b8a.md) · *markets* (lex)
 - [Cuts to UK west coast rail service infuriate city mayors](4aba9cab-24a8-498d-a0c7-4328cb1530a6.md) · *ft*
+- [UK supplies of monkeypox vaccine in danger of running out this month](1d9f678b-33d0-480d-b5d7-f5cbc9c41141.md) · *ft*
+- [Stranded corn cargo from Ukraine waiting for new buyer, UN says](07ee9ac4-a916-4431-8b9a-a4cbee2748c5.md) · *markets*
 - [Carlyle boss quit after failed request for $300mn pay package](0d0187d3-e0fb-4e87-bbfb-2e63f467f9f4.md) · *markets*
+- [Why are British household energy bills so high?](0a5ebc7e-81a0-446f-8174-64ee270b0f4f.md) · *ft*
 - [FirstFT: FBI raid casts cloud on Trump’s 2024 bid for presidency](6a92857f-a853-4b2e-a50f-a1523fe235dd.md) · *ft*
+- [How to break up with your employer](36d28671-827b-4a3b-903f-0368d85f764b.md) · *ft*
+- [Liz Truss rejects business appeal to join emergency panel on UK cost of living](cbea2d8e-304a-48a3-aad0-32c1c189eda1.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](22b3351a-50ac-42aa-8682-1667a2798584.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](278cc211-52eb-468c-ac53-d03e71e46cdb.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](320da56a-ac9c-4392-ac73-d315a0223658.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](48375ad6-09c8-464a-83c8-94468dd622ea.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](49861c3e-86b7-4088-a6eb-793a03ddf5df.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](52f088fa-eb16-4165-a846-f020b2540b05.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](5540cb4f-de27-4666-9376-d15768ab8ca4.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](589cf236-45cf-4cba-bbda-6b602de4c807.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](5f0bad6b-8f13-446c-8331-4f302b77366b.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](64713f20-12a9-4cab-a0fd-05bc99a5d23b.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](6f69036e-27e8-4340-8f43-c8cd4916a99a.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](7736459b-2c52-4b18-9d96-02b95e27b70d.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](799c56e9-014e-4e09-897a-8c0c4eb985e0.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](7b3d2c0b-cbf5-46a9-a6b2-8a56facaafb9.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](7e3b169a-271d-4738-a9cd-9a41f5ca9dc7.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](893fc71c-b86b-463a-be46-aa7cfc5abdc0.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](8a809ee7-f9fb-4493-a1ff-fd6eb42a0e75.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](9740eafb-d2f4-4613-a29c-cf1ecb270179.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](98a00c1d-961a-4366-947b-15145214c13f.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](9d22640e-72df-44a4-bd8c-b0b20fa9cf2d.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](a2d2cfbb-b56b-47d9-8e0d-78caee07fcbf.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](aa0f8e3b-c95f-4dc8-9b81-24c2157a3e2b.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](c567595a-4686-4b1c-8a6d-e7b772a8cf90.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](dba438a6-9173-4c50-9e0a-dbf7b9124f0c.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](e8446083-8658-442a-a33e-67eb1c2507da.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](e9dbb11b-a1c7-43f5-894f-895ebffae747.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](f7c74504-e14d-4990-a9aa-b07b0abce74b.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](fb8f0d82-62b9-4fc4-9bb1-52f796e76b78.md) · *ft*
+- [Letter: The west is right to call China’s bluff on Taiwan](2fbd3f5a-2341-4aab-9483-2115f47272d9.md) · *ft*
 - [Letter: The ingredient missing in the Latin America leader](a9a99677-5007-47c5-86fb-49e0221b896c.md) · *ft*
+- [Letter: Why Fed’s rate rise failed to rattle emerging markets](4883c133-93c6-497a-94b3-1618422b2fae.md) · *ft*

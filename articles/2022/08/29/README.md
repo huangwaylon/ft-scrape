@@ -1,35 +1,92 @@
 # 2022-08-29
 
-31 articles · [August 2022](../README.md)
+88 articles · [August 2022](../README.md)
 
+- [Inside Missfresh’s hunt for investor cash ahead of collapse](1e2ed2e4-d954-4f33-9656-143ea940e44c.md) · *markets* (technology)
 - [Letter: Algeria’s French ties are not the only show in town](239e0966-249c-47d3-9672-80be3ee3b838.md) · *ft*
+- [Letter: King of America is the only title he really covets](8ef2c10b-d8dc-47db-ad63-835bc6f1c9c5.md) · *martin-wolf*
+- [Letter: What a second term for Trump would mean](6398feaf-2e79-431e-acc0-df4a012d5ec5.md) · *martin-wolf*
 - [Fund manager Abrdn poised to drop out of FTSE 100](a5c86585-3a97-4184-8205-5a849670253c.md) · *markets* (equities)
 - [Boom chief fights doubts over push to revive supersonic jet travel](4563626c-147f-4ff7-b7d7-71bcb318a31f.md) · *ft*
 - [The stark truth about management and power](283ebf3f-4d11-4fd7-890e-890dab055114.md) · *ft*
 - [Zoë Buckman is needling the patriarchy](ad2f617f-231c-4d89-90b4-d1774786c876.md) · *ft*
+- [Letter: Put Putin’s cheerleaders before war crimes tribunal](82ffba72-d81b-45f2-a25d-8a39bbf8b9c2.md) · *ft*
 - [The hunt for a $1mn treasure chest in podcast Missed Fortune — review](d555e2fc-7c77-4602-8ac9-34e4ec522a91.md) · *ft*
+- [Inside Liz Truss’s not so special relationship with the US](9e523a7e-f98a-4dba-aaa4-7b0f4612ce63.md) · *ft*
 - [Everyone pays the cost as the rich keep spending](38b2097d-dc42-4058-958a-55b7fd2c2b91.md) · *ft*
+- [Britishvolt’s gigafactory plan hit by surging energy costs](5d65d6fd-cfc9-40c7-98c1-7b31a57f96ec.md) · *technology*
 - [Sweden’s Social Democrats count on PM to bag them election victory](80ef2f2c-8783-4642-a8d6-3ca1c6ba1c7d.md) · *ft*
 - [Investors increase bets against euro as energy crisis intensifies](8ffc366e-7217-41bb-b347-ef461f8a02f8.md) · *markets*
+- [China and Russia join forces for Vostok military exercises](8878573d-17d9-47ee-b8e9-17be3e877985.md) · *ft*
+- [Genre round-up — the best new political books](4769aedc-0fef-4597-a5a4-d9d412bbd1b2.md) · *ft*
+- [Four midweek micro-breaks from London](5418e365-b028-4f6f-b929-8d62b03689bf.md) · *ft*
+- [Mobile gaming companies using sexual ads to attract new users](8d9aea1c-cffb-4f7c-9454-11b0c58e6b3b.md) · *technology*
 - [Is $110mn man Jake Freeman lucky gambler or conviction investor?](3a64f608-c514-438a-959f-33d3e54454b4.md) · *markets* (equities)
 - [Letter: Southern secessionists posed a bigger threat](e9a861ad-e438-437b-bda1-76be612acb68.md) · *martin-wolf*
+- [Letter: Give whistleblowers compensation, not a US bounty system](5563eda3-e1a8-49f5-a9e3-e7beba8d9676.md) · *ft*
 - [Energy crisis dominates Europe’s autumn agenda](3c67fae6-96b9-4ca7-8811-c3cbb75a673f.md) · *ft*
+- [Global equities drop on warning over sustained rate rises](f3678a33-0d44-422e-9e06-b40df1518501.md) · *markets* (equities)
+- [Lula and Bolsonaro land blows in heated Brazilian presidential debate](8884aafa-65a7-4464-b69b-42cb765b9c90.md) · *ft*
+- [Team from UN nuclear watchdog to inspect Ukraine power plant](e78fa005-facc-4d0b-917a-d2425907ec61.md) · *ft*
+- [Honda and LG to build $4.4bn US battery plant](314d0c95-ceef-492f-8943-06038967ba88.md) · *ft*
+- [Five gadgets that will take you back to the future](d13e1770-5918-4fc5-8a5c-bd2972ca8fc6.md) · *technology*
+- [California’s governor seeks lifeline for last nuclear plant](58dfc631-a415-4954-b845-c563c93c6ceb.md) · *ft*
+- [Companies attack Texas over ‘politicised’ ESG blacklist](8031aaad-efc6-4829-ac02-bd9c151974f4.md) · *markets*
+- [The enemies of globalisation are circling](b03290db-69a5-40bc-9164-b6b3c46c04ca.md) · *ft*
 - [Interest rates: hikes set to hit smaller companies harder](9a88eddd-11d9-4e30-b546-e1c33bb7722f.md) · *lex*
+- [Sneaky inflation](be1c83fd-fe04-4cb9-bcc6-e545f2f4f630.md) · *ft*
+- [Lebanon’s economic crisis is pushing families to the brink](a710fa12-e7fe-4aab-8e4f-962f01addeea.md) · *ft*
 - [Nasa cancels launch of Moon mission after engine trouble](2c2ee15e-dfbf-4096-a4a3-877774a03ac0.md) · *ft*
+- [Ukraine says counter-offensive against Russian forces near Kherson has begun](94a711ff-d4db-41b6-abd4-066c2c7cfe09.md) · *ft*
+- [Arctic Monkeys return to the stage at Leeds Festival with swagger intact](5a8de83c-8caf-47b8-8055-7c491ab7763e.md) · *ft*
+- [EU to unveil emergency measures to curb soaring energy prices](02f848fc-3b80-4ddc-ba4f-26109d79db89.md) · *ft*
+- [Honda/LG: US battery deal boosts EV power of friends electric](29a201e3-ea2e-404b-b00a-e85855e67518.md) · *lex*
+- [Ukraine war updates from August 29: Ukraine launches Kherson counter-offensive, UN watchdog to inspect nuclear plant](13c41405-55c5-46c5-929d-3a5d6eda8834.md) · *ft*
+- [Ukraine war updates from August 29: Ukraine launches Kherson counter-offensive, UN watchdog to inspect nuclear plant](199666c4-0cba-4008-a574-5b54a222e2db.md) · *ft*
+- [Ukraine war updates from August 29: Ukraine launches Kherson counter-offensive, UN watchdog to inspect nuclear plant](25e17375-d5d6-4990-ab30-842b9fc5ecbf.md) · *ft*
 - [Ukraine war updates from August 29: Ukraine launches Kherson counter-offensive, UN watchdog to inspect nuclear plant](2ec88b5c-e54d-4806-8145-f85ad2d7693a.md) · *ft*
+- [Ukraine war updates from August 29: Ukraine launches Kherson counter-offensive, UN watchdog to inspect nuclear plant](5155be5f-d272-4b3c-a8a2-fe715701defc.md) · *ft*
+- [Ukraine war updates from August 29: Ukraine launches Kherson counter-offensive, UN watchdog to inspect nuclear plant](61bdc8f8-91a2-4b27-b8a3-87327b168458.md) · *ft*
+- [Ukraine war updates from August 29: Ukraine launches Kherson counter-offensive, UN watchdog to inspect nuclear plant](8bc654fb-1fa6-488e-a3f3-9ccee677a08e.md) · *ft*
+- [Ukraine war updates from August 29: Ukraine launches Kherson counter-offensive, UN watchdog to inspect nuclear plant](aebb7762-04a5-41a7-b0e5-5b20b5ed2f8a.md) · *ft*
 - [Ukraine war updates from August 29: Ukraine launches Kherson counter-offensive, UN watchdog to inspect nuclear plant](b4d0f43e-a210-4637-b725-9125979cdfc0.md) · *ft*
 - [Ukraine war updates from August 29: Ukraine launches Kherson counter-offensive, UN watchdog to inspect nuclear plant](bd133724-8199-43a5-8196-a7ac2cf525b3.md) · *ft*
+- [Ukraine war updates from August 29: Ukraine launches Kherson counter-offensive, UN watchdog to inspect nuclear plant](beb305c5-1e2a-402f-9ea4-9d5d04bd414a.md) · *ft*
 - [Ukraine war updates from August 29: Ukraine launches Kherson counter-offensive, UN watchdog to inspect nuclear plant](d8dcfc9d-8e59-49ea-bc78-cb3488bba299.md) · *ft*
+- [Ukraine war updates from August 29: Ukraine launches Kherson counter-offensive, UN watchdog to inspect nuclear plant](f6892a8f-9a9f-478e-a286-83660f1d506d.md) · *ft*
+- [Chess.com bids for Play Magnus, a move towards monopoly?](5a2fd06f-167a-4e3d-83fa-3bf59d16df22.md) · *markets*
+- [Governments should beware the politics of tuition fees](7f92d903-af7e-4c7c-a61f-c6382b390036.md) · *ft*
+- [Claims bots assemble](de0ba2ca-42ed-4bb4-8f85-ae24bffd476d.md) · *markets* (technology)
 - [BlackRock/ESG: game of Texas scold ‘em awards victimhood to both sides](f358b804-d17d-4fcb-b70e-5d57731b6cf8.md) · *markets* (lex)
+- [Uniper and Wien Energie seek state support as energy crisis deepens](09c2f219-e225-4f71-9764-106fb8d386ab.md) · *ft*
 - [ECB chief economist sees benefits of raising rates in ‘smaller increments’](062fca86-6d23-4b4c-8277-bab3ef457b4c.md) · *ft*
+- [US justice department says it has reviewed Donald Trump’s Mar-a-Lago documents](5f766410-3541-4110-8316-55c18b009918.md) · *ft*
+- [Deadly protests erupt in Baghdad after Moqtada al-Sadr quits](fd6c8a9f-ccce-4dae-8e04-5503decc31bc.md) · *ft*
+- [US regulator sues data broker over sale of location information](c37668b7-d2f7-4784-99eb-a06255d78cc8.md) · *markets* (technology)
 - [FirstFT: Morgan Stanley orders lawyer to supervise block trading desk](e529c7ed-e009-4bae-b7c1-bff79a04c180.md) · *ft*
+- [Liz Truss faces backlash over ‘regressive’ plans to cut VAT](6de5b52e-64c8-4997-8939-e1c59172daa7.md) · *ft*
+- [China throws Europe an energy lifeline with LNG resales](1e20467a-5b53-42b7-ad89-49808f7e1780.md) · *ft*
+- [Live news updates from August 30: Ukraine accuses Russia of disrupting UN nuclear mission, Mikhail Gorbachev dies](19fd07bb-0fe7-4527-98c2-a49279019ea2.md) · *ft*
+- [Live news updates from August 30: Ukraine accuses Russia of disrupting UN nuclear mission, Mikhail Gorbachev dies](28e3963e-c1c2-4ced-b41c-3e35d711cb38.md) · *ft*
+- [Live news updates from August 30: Ukraine accuses Russia of disrupting UN nuclear mission, Mikhail Gorbachev dies](311dcb8d-e713-4d11-8e45-f1a3addaa31a.md) · *ft*
 - [Live news updates from August 30: Ukraine accuses Russia of disrupting UN nuclear mission, Mikhail Gorbachev dies](3a269d7b-96fe-42e1-be34-c18cdf5c3eed.md) · *ft*
 - [Live news updates from August 30: Ukraine accuses Russia of disrupting UN nuclear mission, Mikhail Gorbachev dies](4642747b-b7b7-468f-9fd6-893259825cf9.md) · *ft*
 - [Live news updates from August 30: Ukraine accuses Russia of disrupting UN nuclear mission, Mikhail Gorbachev dies](48006495-e40f-4c8c-9c05-069269b1a1a4.md) · *ft*
+- [Live news updates from August 30: Ukraine accuses Russia of disrupting UN nuclear mission, Mikhail Gorbachev dies](58ca1da4-1952-4328-b795-ed16598f3fa5.md) · *ft*
+- [Live news updates from August 30: Ukraine accuses Russia of disrupting UN nuclear mission, Mikhail Gorbachev dies](65e55578-9e96-4c03-a08d-467e24d58afa.md) · *ft*
 - [Live news updates from August 30: Ukraine accuses Russia of disrupting UN nuclear mission, Mikhail Gorbachev dies](7084688a-736d-47ce-a985-04b3753d6633.md) · *ft*
+- [Live news updates from August 30: Ukraine accuses Russia of disrupting UN nuclear mission, Mikhail Gorbachev dies](75c25493-b101-434d-b196-21172e6f55e1.md) · *ft*
+- [Live news updates from August 30: Ukraine accuses Russia of disrupting UN nuclear mission, Mikhail Gorbachev dies](7e9ef3ad-a3fa-47de-b1d0-0a05d2aadb9b.md) · *ft*
+- [Live news updates from August 30: Ukraine accuses Russia of disrupting UN nuclear mission, Mikhail Gorbachev dies](8f274d56-cc7c-4bca-a62e-46ce8f1c0b12.md) · *ft*
+- [Live news updates from August 30: Ukraine accuses Russia of disrupting UN nuclear mission, Mikhail Gorbachev dies](9fbaae32-2edd-4009-b3cd-2f3358f620f9.md) · *ft*
 - [Live news updates from August 30: Ukraine accuses Russia of disrupting UN nuclear mission, Mikhail Gorbachev dies](a5556964-245c-431e-9ca4-ddd3f67430bd.md) · *ft*
 - [Live news updates from August 30: Ukraine accuses Russia of disrupting UN nuclear mission, Mikhail Gorbachev dies](c4e84b62-d60e-443f-9990-91f5dca8ef90.md) · *ft*
 - [Live news updates from August 30: Ukraine accuses Russia of disrupting UN nuclear mission, Mikhail Gorbachev dies](c9c20c79-61c4-4d4a-adb2-cae021181ef3.md) · *ft*
 - [Live news updates from August 30: Ukraine accuses Russia of disrupting UN nuclear mission, Mikhail Gorbachev dies](c9f3ff47-9bcc-44bd-b4be-cc41895f9c03.md) · *ft*
 - [Live news updates from August 30: Ukraine accuses Russia of disrupting UN nuclear mission, Mikhail Gorbachev dies](d42d86a2-eff0-4d56-88b3-14f3337364b2.md) · *ft*
+- [Live news updates from August 30: Ukraine accuses Russia of disrupting UN nuclear mission, Mikhail Gorbachev dies](e2efe0a0-a1bb-45a1-9af6-0e313b8b01f9.md) · *ft*
+- [FT Crossword: Number 17,186](74824964-dffb-49bc-95bc-fd30ab5334d9.md) · *ft*
 - [Letter: Biden’s debt write-off plan helps the wrong students](32065878-1566-4532-b989-d5459306861d.md) · *ft*
+- [Letter: A bit hard on the EU?](af210d87-9d8f-49e2-8220-d21c60a80367.md) · *ft*
+- [Letter: Why chest-beating central bankers have me worried](3a368832-70a0-4000-a3da-4ec4000e5a45.md) · *ft*
+- [Letter: Edinburgh’s litter-strewn streets are installation art](b17d8e50-e0d8-4d11-866d-385fb70e7c04.md) · *ft*

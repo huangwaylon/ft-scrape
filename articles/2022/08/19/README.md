@@ -1,35 +1,102 @@
 # 2022-08-19
 
-31 articles · [August 2022](../README.md)
+98 articles · [August 2022](../README.md)
 
+- [Letter: Charities need same loan access as small businesses](933af77b-17f4-45ce-90ed-9812483e840f.md) · *ft*
 - [Letter: Next up, let’s bring back the Zanzibar leopard](3335d26f-4059-44fd-8b01-45dc6c232dcb.md) · *ft*
+- [Letter: Dismissing NHS reform requires a second opinion](66ec8969-6141-4845-9d34-9bd64766f242.md) · *ft*
+- [Letter: Algo designers seem assured of pole position](e45b1589-808c-4a32-bf1b-1d203bb9f449.md) · *ft*
+- [Cost of living running out of control](58cc1fc4-9078-432f-8509-6d00833cafaf.md) · *ft*
+- [China’s lithium champion Ganfeng mints money but walks a fine line](89ce0c75-6f0f-4ff2-8ce8-62bf72c05f51.md) · *ft*
+- [Letter: Badenoch’s popularity belies Tory stereotypes](49784d0b-dfdf-4888-8eee-951a2da06f08.md) · *ft*
 - [Letter: PwC partner pay would fail the Firebird test](d001afdf-4255-4361-882a-55aaa5fa17dd.md) · *ft*
+- [Letter: Why Americans are impervious to plight of ordinary Afghans](e621727f-1846-4036-8d8b-a6e73f9f771c.md) · *ft*
 - [Lord make me ESG, but not yet](fbdbd686-7b37-4796-acae-0a2865d4ae27.md) · *alphaville* (markets)
 - [The brands behind the great glasses revolution](6efd1573-68fb-4647-9431-e275f47244d1.md) · *ft*
 - [FT Business Book of the Year longlist](0647375b-e0b1-489a-b32e-a7a52b2e321a.md) · *ft*
+- [Commodity ETF providers aim for green niche](2b34d434-3ed2-4e6e-b586-09e71a4ae867.md) · *markets*
+- [An American tries to join his British newsroom’s Fantasy Premier League](0fd42560-3528-49a1-8ed7-532c63fd6748.md) · *technology*
+- [A winter energy reckoning looms for the west](25451156-434a-4c36-96ef-774d99c89688.md) · *markets*
 - [The tangled history of the ‘Satanic Verses’](ddcae759-0066-48bd-b7c6-d761a052b501.md) · *ft*
+- [Soaring rental car costs make taxis a better travel option](68dcb623-b31b-44dc-abcc-99efddcc2a54.md) · *ft*
+- [EU braced for legal challenges to rules designed to tackle Big Tech](c472e2b2-47af-4c99-8745-d3c197360050.md) · *technology*
 - [Trump’s turmoil poses a conundrum for Republicans](8db72f4f-5de6-4b76-83bd-8cd41d112a1c.md) · *ft*
+- [Salman Rushdie and the sacred right to irreverence](b0befccb-2fa4-4e42-8a94-e9f2d64218c8.md) · *ft*
+- [Hand-painted clothes that bring art to your wardrobe](5fd15a89-d516-424d-a8aa-1b872de06c6a.md) · *ft*
 - [Echoes, Netflix review — twin sisters swap lives in hammy box-ticking exercise](30d9e3c0-3fb1-495c-a8c6-d044a70b87f9.md) · *ft*
+- [Investing in volatile times: Alphaville’s top tips](18d194f3-271a-49bb-a8b5-4d23725bcee7.md) · *markets* (equities)
+- [One-fifth of property sellers miss CGT payment deadline](73e78ab4-1671-4806-9af7-04e65c517b31.md) · *ft*
+- [DD and Marky Mark walk into a gym . . .](60aaa4e0-df4b-4c1e-bb14-e639aeddabfe.md) · *ft*
+- [A new strain of avian flu is decimating wild birds. Humans should worry](dc4bc7e7-40d7-4aad-9582-ea8935aac090.md) · *ft*
+- [I Came By, review — George MacKay stars in twisty yet predictable thriller](abe71af9-d579-4501-9f9d-f146a82c2733.md) · *ft*
 - [‘You are not safe anywhere’: tourist woes dent China’s rebound](654c01a6-c4ad-4dbd-a192-c424e790b0af.md) · *ft*
 - [Xi Jinping and Vladimir Putin to attend G20 summit in Bali, says Indonesian president](ef68cf79-f153-4682-b58f-0c3f214b4214.md) · *ft*
+- [The Fed stares down markets](681124e7-ff0b-4315-80c7-d27fa8916356.md) · *unhedged* (markets)
+- [China’s largest duty-free group stages Hong Kong listing despite zero-Covid](8b55bfc0-df63-4487-9984-65145a6401e8.md) · *markets* (equities)
+- [UK government borrows more than expected in July](f4298409-c817-498f-885c-3f6527457116.md) · *ft*
+- [‘House of the Dragon’ review — orgies, gore and family feuds in ‘Game of Thrones’ prequel](7aba2d29-e296-4da6-afb4-25638778d784.md) · *ft*
+- [Hot Chip: Freakout/Release, review — ode to the loneliness of the late-night disco dancer](a39e24b5-5b41-4107-9884-bbc3917b6edc.md) · *ft*
 - [Just Eat Takeaway sells stake in Brazil’s iFood for up to €1.8bn](864ba481-1d15-4ec5-b66c-6e54730dc8aa.md) · *technology*
+- [Liz Truss’s cabinet choices will be a test of her resolve](5baebc2a-cbe7-4c68-be5a-1d17bd97c04a.md) · *ft*
+- [Frédéric Fekkai’s essential guide to St Tropez](6ed9b01b-5490-491d-bc97-742477c32b93.md) · *ft*
+- [Sparkling red wine – it’s your ‘cooler, more fun friend’](2b67e6a2-e388-4540-b4b7-ffe2d268c51d.md) · *ft*
+- [Gandalf’s weak mea culpa](ae173b00-da01-4928-9ba4-aec1b4c2bd39.md) · *alphaville* (markets, equities)
 - [Four-week string of gains comes to a halt for US stocks](280399a1-aec3-44a5-a246-f3a028aa5deb.md) · *markets* (equities)
+- [Gardens that harness the power of water](41855e52-8ff6-4b5e-9362-c86845c58644.md) · *ft*
+- [How to choose a good interior designer](472398c1-dc3f-41f7-8ae1-4cec248add3f.md) · *ft*
+- [FT readers: your favourite green spaces in Toronto](10c4c2b5-ab8a-47b1-a4c4-f6fc952dbced.md) · *ft*
+- [In search of the perfect fabric for your furniture](5d48eaae-7173-4c32-aeda-09ad64f2f3c9.md) · *ft*
+- [FCA warns buy now, pay later companies against misleading ads](6875b642-e0c5-495e-b751-c08dfcb6abc4.md) · *ft*
 - [FT Weekend Quiz solutions](7ac8bd7c-99b5-463d-9018-baf09a01d02c.md) · *ft*
 - [Net zero targets: Ask what you can do for your country . . .](acbfc1ed-ee47-4e6f-af22-a5c91f4e5d5b.md) · *markets*
+- [Je Suis sometimes Salman Rushdie](daf079c3-fe07-416b-8fc6-fda6ec3b9498.md) · *ft*
+- [Wealth managers warn retail investors over rising inflation](a4b1250b-1730-4a7e-a75b-9fc2114380ae.md) · *ft*
 - [Oluwole Omofemi’s rapid rise to Nigerian art royalty](48217065-1aa9-403d-bf5d-feab6bd10cf1.md) · *ft*
+- [FT Weekend Quiz: ‘The Princess Diaries’, Tennyson and Laurence Oliver](f85a6890-4511-40be-be2e-9ee8ae324b6f.md) · *ft*
+- [Where do landlords think the UK property market is going?](4b24b666-888c-42f2-8ba4-c0536afb9bb2.md) · *ft*
 - [Starling Bank’s Anne Boden: ‘I was ashamed to be a banker’](f54013a5-ddd0-4d77-a4b5-a8d3d6c44a76.md) · *ft*
+- [Dating apps should spark love across the political divide](d3e53d5e-f9d5-425a-a728-d4851a352758.md) · *technology*
+- [FT Cryptofinance: Bitcoin needs a story to sell](14cfb2cb-79f4-4ef9-ad08-11264175ed9f.md) · *markets* (technology)
+- [Air travel chaos begins to ease but is there more trouble on the horizon?](a27f29e1-8a53-46c3-a778-f3785be5df8a.md) · *ft*
+- [Italy election frontrunner says she will not put Covid funds at risk](50c53dc4-4976-453f-959e-512dd9454022.md) · *ft*
+- [Just Eat Takeaway: iFood sale will whet appetite for Grubhub disposal](b4f6cd39-8776-4e40-8f18-d52ffe48ec7a.md) · *lex* (technology)
+- [Heatwave leads to surge in housing subsidence claims across southern England](e2dd1e47-254c-43fe-8c86-0c6b52be5c21.md) · *ft*
 - [Privatising water was never going to work](f752468a-58e2-4928-9e3b-ee5bcce252aa.md) · *ft*
+- [Cineworld prepares for US bankruptcy filing](c6e37cc7-6383-4183-8abd-3edff46f1037.md) · *ft*
 - [Gardeners, take comfort in the kitchen](cf9f75b2-1e6f-4b4b-9b23-2889a90af3d3.md) · *ft*
+- [Ministers unveil further subsidies for UK bus industry](b1cc5a4b-86e8-46b5-bd8b-9caf980e358c.md) · *ft*
+- [Paramount pays record $1.5bn to keep Champions League on CBS](803160e7-326e-4fe6-b09b-992e1f84d95a.md) · *ft*
+- [Apple warns users to install software updates to prevent hackers accessing devices](46fe652a-e1bd-48dd-978e-342587c26180.md) · *technology*
+- [M&S tries to address criticism of rebuilding plans for flagship store](83ec74f1-64df-41b0-a94c-77e551effc9a.md) · *ft*
 - [Russia’s economy is staggering, but still on its feet](eebc166b-0ab3-4a69-b61c-62908ee984e5.md) · *ft-view*
+- [Changing consumer habits pose new challenge for retailers](b409b0d9-2fd3-4fb9-87a8-895271c69083.md) · *ft*
 - [Investors fret over durability of summer rally in US markets](28492ea1-4355-476b-9a31-269f7a945289.md) · *markets* (equities)
+- [Putin and Macron agree IAEA mission to Ukraine nuclear plant](07dab483-67a8-47df-bc84-fe3cddbebe30.md) · *ft*
 - [Food costs/Deere: supply bottlenecks disrupt normal price signals](0f998325-625a-4d0d-a3dd-f976e128a1c3.md) · *markets* (lex)
+- [The VC-fuelled comeback of WeWork founder Adam Neumann](470dfd32-6bc6-47bc-bcec-edc4f11033d7.md) · *technology*
+- [P&O Ferries escapes criminal prosecution over mass sackings](8c7ed91d-d74e-4175-b7da-7c54de92bdaa.md) · *ft*
 - [William Ruto’s poll victory signals shift from Kenya’s political dynasties](68f376b8-477a-43b0-afbe-7e5ab7627d97.md) · *ft*
 - [Britain’s leaky homes are unprepared for climate change](9cf2ffa9-ce79-4097-b492-118e8291475b.md) · *ft*
+- [Andrew Bailey, a central banker under fire](3d9d2b51-ded8-413f-918e-bfc39a85afe2.md) · *ft*
+- [Letter: Afghanistan’s women are in my prayers](d71664f0-3e7e-48bf-bf0d-6189f5055fee.md) · *ft*
+- [Warren Buffett’s Berkshire Hathaway wins approval to buy up to half of Occidental](96e7bd8f-280c-4f04-8f83-ccb7fd9f1c06.md) · *markets*
 - [Letter: Water levels in the Rhine stir wartime memories](17139eda-1101-4c71-8df4-2d4e9f36bbb2.md) · *ft*
+- [Letter: Mollycoddling the young will do them no favours](28b34ba2-1cf7-4940-8470-c3cfd0ba32f1.md) · *ft*
+- [Letter: Fine wines always have the edge over luxury watches](ef01be83-5103-4eef-b50d-a41ebdafcd68.md) · *ft*
+- [Letter: Investors who ignore their portfolios are a better bet](a86f75ef-a318-451b-9858-b9cd9c5cdafc.md) · *ft*
+- [Letter: Melbourne one, Madrid nil](c7ff844e-0312-4dbe-bee4-e477aea25b42.md) · *ft*
 - [Letter: NHS needs fewer drugs, more lifestyle prescriptions](297a1a3f-b119-45d5-9616-52d4afb3cdb9.md) · *ft*
+- [Letter: Preventing IHT evasion is not a cause for regret](4ed99c4f-136e-4b63-8a74-7006052c6206.md) · *ft*
 - [Letter: Here’s a neat solution to US student debt quandary](69ab8d83-c254-49be-aa79-29a8e6996c16.md) · *ft*
+- [Letter: Time to accredit the wood used in building materials](3c63b822-43d4-4d20-8565-33af81adf4b0.md) · *ft*
 - [Letter: A jazz album deserving of a 5-star recommendation](a325e651-ad4e-4985-9e21-0e21ea98921f.md) · *ft*
 - [Letter: Why book printer had the SAS crawling over his lawn](9aef7d21-072d-4563-bb5e-59209b6d534a.md) · *ft*
+- [Investors pivot from value stocks as recession fears ‘haunt’ markets](7ac9ef5b-34bf-418b-bbc6-15110680512d.md) · *markets* (equities)
 - [It is little wonder YouTube wants in on the streaming game](228e879e-10c1-4964-8ae1-7bb174d21c2d.md) · *technology*
 - [Poppy Gustafsson, the cyber security chief with a human dilemma](f732fc27-f142-48a2-aac0-252d730a0193.md) · *technology*
+- [Thatcher looms over Tory race and splits voters in north-east of England](1aa839bf-c2b2-45b8-925c-1bae8182dc57.md) · *ft*
+- [Serena Williams and the mother of all dilemmas](c332ca17-3f7b-4043-9036-d083c1574556.md) · *ft*
+- [Go to south-east Asia, young one](c8bd95b0-0422-4d8f-9704-8f31c7b6c719.md) · *ft*
 - [About that deposit insurance . . .](35229fa2-8050-4d84-9f82-22ef718eecdb.md) · *alphaville*
+- [FT Crossword: Number 17,178](9360eb3f-2111-4871-b366-0576b0291892.md) · *ft*
+- [FT Crossword: Polymath number 1192](0b3d129d-a199-4da7-bdd0-92e925afadea.md) · *ft*

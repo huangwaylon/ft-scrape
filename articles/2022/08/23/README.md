@@ -1,31 +1,74 @@
 # 2022-08-23
 
-27 articles · [August 2022](../README.md)
+70 articles · [August 2022](../README.md)
 
 - [Business will need energy support this winter](db001d57-5129-43d6-985a-80e69bb79660.md) · *ft*
+- [Tensions fly high in East Hampton airport drama](29233c63-745a-415f-8422-ab991a562efb.md) · *ft*
+- [Good vibrations — the healing power of soundbaths](9cdb0914-8c26-4fb6-bbbe-58b875f600c5.md) · *ft*
 - [Introducing: "A sceptic's guide to crypto"](c38575bf-049b-452e-87de-402f5ba49f8e.md) · *markets*
 - [Indian tycoon takes on South America’s ‘Switzerland’](7b045146-a314-4bd4-85f9-bc28ca0871fa.md) · *ft*
+- [Why I couldn’t have been more wrong about big city rents](6321c063-556a-4f14-a996-5b290af265bd.md) · *ft*
+- [Revlon bankruptcy becomes a fight over memes](9ac375db-b9ff-4cd8-b0dd-87f371ce943a.md) · *markets* (equities)
+- [Coal-rich Poland laments reliance on Russia as home supplies run short](4ef0336e-c1b9-4c28-a6c0-6f412fa8f195.md) · *ft*
+- [How Jigsaw picked up the pieces](1efd7220-50d5-41ec-8f3e-0f5d81ed7cb2.md) · *ft*
 - [Turkey taps tourism revenues in effort to steady its fragile economy](2a9a49cb-2436-4c47-ba9e-69c096c99ab2.md) · *markets*
+- [A sceptic’s guide to crypto: the ‘smart’ money](e095c79b-e66c-4482-9b52-87e6c9b936b3.md) · *ft*
+- [The student who rode Bed Bath & Beyond to the moon](a6a742cb-cd2c-4c5c-833e-cbff08ad4b73.md) · *ft*
 - [Five of the best spots for sea swimming closest to London](8d67e956-4a5b-4c7c-a19f-065e374f3ab2.md) · *ft*
+- [Thames Water reviews data centres’ water use as London hosepipe ban looms](8d8bf26f-5df2-4ff6-91d0-369500ed1a9c.md) · *ft*
+- [Electronic dancers aim to make a connection](2f4a520f-fe72-4b17-8275-6d183f16b2c9.md) · *ft*
+- [A sceptic’s guide to crypto: the ‘smart’ money](2b3f6e68-0014-4039-a144-e1cf46d68557.md) · *technology*
+- [A sceptic’s guide to crypto: bonus interview with a16z’s Chris Dixon](f162e4da-54f4-4dff-9f37-4dbbe848a710.md) · *technology*
+- [Inside DD’s hunt for the Bed Bath & Beyond trader](51010c1c-4a40-4942-8cc6-0adeec31cd64.md) · *markets* (equities)
+- [Further reading](485f7bbe-8816-4d0c-b370-9a9eec372a61.md) · *alphaville*
 - [BT says UK government to take no further action over Altice stake](da3cbefd-5ec4-4554-b613-00f51c5f8d34.md) · *ft*
 - [Estonia hits out at Russian claims over Daria Dugina killing](dfcdb5a1-e6c5-4b1e-abf5-abf26eb1de78.md) · *technology*
+- [Why is Rishi Sunak sinking?](3ccc8cbc-beb1-4809-9b97-f7a7dbce8608.md) · *ft*
+- [Eurozone recession fears grow as business activity declines again](afa84401-05c6-41f8-b8f6-2ded251178f8.md) · *ft*
+- [Switzerland to hold referendum on purchase of US fighter jets](3a7fc993-c729-4ee8-9ca6-fa23e5e307c2.md) · *ft*
+- [Cambridge maths student, 21, wins British chess championship](ff8fb990-2eac-479b-b380-2797eb72fa78.md) · *ft*
+- [The autocratic world will split before the west does](264346fc-3ff0-4d47-8d63-88c4605cd597.md) · *ft*
+- [Melencolia — an absurd new work has its world premiere in Bregenz](65a19472-92cc-4b0b-ba8f-7ab0f51e9211.md) · *ft*
+- [Adidas/Rørsted: challenge from Chinese brands is an obstacle to getting back on track](659dc901-98ff-4c7e-96ec-9b2f14a7e42d.md) · *lex*
 - [Government debt: index linking is backfiring for Britain](aed8ab8d-70dc-4554-897c-a87fd2d6821e.md) · *markets* (lex)
+- [Intel seals $30bn partnership with Brookfield to fund chip factories](0a9a5439-391f-4689-bd5a-775c21dea026.md) · *technology*
 - [Europe and Nasa are right to shoot for the stars](65fbad17-1450-437d-aae5-93689b9b7ef8.md) · *technology*
 - [MPs write to UK fiscal watchdog over plans for emergency Budget in September](51f45666-d26e-435e-88d9-35f96ace95a3.md) · *ft*
 - [Co-op appoints its first female chief executive](63d6f10b-1270-45c2-9605-ff7894245078.md) · *ft*
+- [Yabu Pushelberg: ‘We call our work high humble’](4ffb1f48-0d27-408a-afe4-bc248167b0d1.md) · *ft*
+- [Fashion’s ‘disrupters’ aren’t so disruptive after all](616421f0-6946-485a-aca4-e9a2a522af25.md) · *ft*
 - [Wood Group order book fills up as clients seek to prolong projects](07d2eb06-0cad-4a54-973e-a5520c2c1800.md) · *markets*
 - [Twitter covered up security flaws and fake accounts, says whistleblower](e6afbc0b-6356-48b9-922b-5ea28eafacc3.md) · *technology*
+- [US natural gas prices gyrate on shifting export outlook](2b36c282-8ddc-4e65-b279-d845e0829991.md) · *markets*
 - [Gautam Adani launches hostile bid for Indian news channel NDTV](557d4ac0-5592-44d7-b5fb-5b771e33c822.md) · *ft*
 - [Gaslighting finds a whole new meaning with this energy crisis](232d2cc2-a489-4a8c-ace9-1edb86ba9de0.md) · *ft*
 - [UK welcome for Ukrainian refugees turns sour as hosts start to run out of patience](33acf7b1-dc62-464a-a9d0-ebd0b1453f5a.md) · *ft*
+- [There is an urgent need to reduce systemic cyber risks](38dce8ef-08a0-4226-a1db-8b485419fe2d.md) · *ft-view* (technology)
 - [AMC Entertainment: preferred stock stunt tests efficient markets](4f4ea91b-b99b-4dbd-9047-de2557af580f.md) · *lex*
+- [Tiger Management founder Julian Robertson dies at 90](92b8ba60-131e-4adf-8b06-e5f52262f0e4.md) · *markets*
+- [Shielding UK families from fuel bills crisis forecast to cost £100bn](90b8c674-c664-445a-8b16-3b7d9e75873f.md) · *ft*
+- [FirstFT: Brazilian police raid Bolsonaro’s backers](ed5625b0-e1fa-4b4d-8698-39d87666a8b8.md) · *martin-wolf*
+- [Managing introverts in your team: quiet voices in a loud world](e46b982f-b921-4e5e-a7b9-fd460d92a8fa.md) · *ft*
 - [BeReal/social media: photo sharing app is not the next Facebook](7e559c39-2063-45ca-af2c-4ce013ba6382.md) · *lex* (technology)
 - [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](150731b4-0f64-4968-b0a1-195c16b9139e.md) · *ft*
 - [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](275ab22b-f3c5-4e3b-bcb4-2e451c619beb.md) · *ft*
+- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](421d5ccb-baaa-4261-a199-8a532ffc0a80.md) · *ft*
+- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](54064aea-8ccf-48b2-bc39-738068304cb6.md) · *ft*
+- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](6ef800aa-aa4e-4080-8755-0908817ed4db.md) · *ft*
 - [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](80e975d6-be43-48a5-b336-d39be7df295b.md) · *ft*
+- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](8a343651-4387-40dd-82a0-9fd1296a2b4e.md) · *ft*
+- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](90e6a21b-74d1-4621-9a1a-40e578de4fa7.md) · *ft*
 - [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](97312e3e-3b10-4723-b809-47aafbd05f73.md) · *ft*
+- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](980f5fbc-e9ae-42ab-a85e-73477b28b374.md) · *ft*
 - [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](98c84a60-6f2f-461a-a81e-839023dce34b.md) · *ft*
+- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](a2d988cf-d075-41b4-9044-dc84e8e4d175.md) · *ft*
 - [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](a695ea7b-3ac0-4177-ab1f-f317c4e87fdd.md) · *ft*
+- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](bee96c74-f777-4c63-9069-ee681a6bfd9d.md) · *ft*
+- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](d3e0e763-8b63-43c1-bb9a-e29490fff832.md) · *ft*
+- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](e24e8c33-a2ba-48a8-98c0-1bd6a8d5e618.md) · *ft*
+- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](e591d946-6474-474b-b143-83891d30b93b.md) · *ft*
+- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](f170d777-22af-4d7d-b92d-56d78f4b6346.md) · *ft*
+- [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](f7862ad9-fbcb-4d20-aca0-a0836bee0057.md) · *ft*
 - [Live news updates for August 24: Zelenskyy says 15 dead in missile strike, Biden expected to cancel student debt for millions](fb63118e-0a12-4f85-b6bd-5c74a66e2930.md) · *ft*
 - [FT Crossword: Number 17,181](c5fd49f0-70ba-4627-ba2b-8d587e85af0d.md) · *ft*
 - [UK charities urge Sunak and Truss to act over homelessness ‘precipice’](960d8b1e-25de-4075-8228-faa88d6feef9.md) · *ft*

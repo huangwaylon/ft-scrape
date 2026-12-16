@@ -1,6 +1,6 @@
 # 2022-06-29
 
-159 articles · [June 2022](../README.md)
+166 articles · [June 2022](../README.md)
 
 - [Letter: We have not yet overcome elites’ self-serving interests](952ddcb2-a297-43b0-a0e9-dcbafbb7f5ca.md) · *ft*
 - [Letter: Multi-option voting would better serve the masses](e8a1bffe-fe0d-4259-aec0-6556848dc608.md) · *ft*
@@ -59,6 +59,7 @@
 - [Retailers B&M and Moonpig play down UK consumer squeeze](2700996d-d469-4999-9674-ec81fcf18a35.md) · *ft*
 - [The sustainable clothing movement thrown into turmoil](47e5aacc-8ac4-43f4-a9d1-27937d1c538f.md) · *markets*
 - [The Climate Graphic: Explained](1f5cdbff-8937-47f7-a3d8-67a4d336cf80.md) · *ft*
+- [Mukesh Ambani prepares to hand Reliance empire to his children](078c5495-262d-4447-81b6-4649a60d049e.md) · *ft*
 - [The Lex Newsletter: US airline merger fight mirrors travel complexities](cf998945-2daa-43a5-8a41-9a570ea29c4b.md) · *lex*
 - [US-led security push in Asia leaves trade as an optional extra](84bca136-68ae-4762-9fc2-af0ef1beae4a.md) · *ft*
 - [Lorde at Alexandra Palace, review — a captivating performer](a87f8b2e-fa35-4409-b044-265df56ef1ea.md) · *ft*
@@ -95,6 +96,7 @@
 - [Campaigners urge UK ministers to toughen proposed measures on problem gambling](9a4a59aa-f7f9-4d50-89ab-380276d9a622.md) · *ft*
 - [Sturgeon seizes the initiative on a new Scottish referendum](8e1a2288-7270-4fa3-88cd-835009d13366.md) · *ft-view*
 - [Emma Raducanu follows Serena Williams with early Wimbledon exit](203463da-3bb1-404d-a454-37051a70c0ef.md) · *ft*
+- [UK to suffer high inflation longer than other nations, warns Bailey](fbbbbf5c-db8a-45f1-bb0a-df1a3a759462.md) · *ft*
 - [The west must work with Russia to save the Arctic](c0c3e911-407c-4a93-8258-bd3ed8f43f45.md) · *ft*
 - [Crypto hedge fund Three Arrows falls into liquidation](2a250cc7-34df-481c-83f2-7c637165811c.md) · *markets*
 - [Terrorists behind 2015 Bataclan attack sentenced to life by Paris court](6ac6e6a5-8c39-43b8-95aa-ab0c7df54240.md) · *ft*
@@ -124,6 +126,7 @@
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](4bddb797-7d06-442c-a585-b19c3d2a4e9e.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](4d9cd512-aa11-4f2c-9a36-ac1e39d060cb.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](53c6f692-9214-4820-ae4f-512102dee1ae.md) · *ft*
+- [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](55c344ec-ff98-4a92-a248-4ddf92268558.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](68cf0f67-7129-4329-934c-306894ab78b4.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](6d22301f-a4d2-4019-9f5b-9e4769ac7492.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](8518340e-efa1-4c31-9336-3cc79ee78285.md) · *ft*
@@ -133,13 +136,17 @@
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](955f0b18-3a08-4aaa-b689-ed60fd0c31ad.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](99f08e80-ffa6-4541-9623-2b2755096bcf.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](a17711dc-6f08-4ed9-929b-8faa60f72d23.md) · *ft*
+- [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](a3d5bf0f-6ebb-414c-8d66-449b55a639b0.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](a9de3eaf-c899-4478-a10d-e7bebf01b285.md) · *ft*
+- [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](ab0c5ab4-4eb4-47c3-98a4-361643de286b.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](ac63ac78-b0ca-40d6-b3a0-7e87b825b1ac.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](ad2ec464-8d27-4655-a778-d77f60c9e131.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](b0621eda-13b1-42dd-a5b0-53a43f2ff999.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](b07cd789-82b5-4b95-a5a4-5773ab5d24b7.md) · *ft*
+- [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](b69deb53-35fd-4e8e-a708-8d13c497f7ec.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](ba910bb0-0e5f-42bd-a5c7-7aefca0915ac.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](c5c83b6b-ea62-4954-9333-ab261d1810a3.md) · *ft*
+- [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](c7f4ebba-c0e8-4eac-97d1-8b61069817cc.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](dd67605a-0e4c-44f5-b626-df24a34bb5d7.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](ddbdaf6e-8aac-41ad-baea-4a87baf6ccca.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](dea3fd77-b335-4c8f-8a23-b85fce16831f.md) · *ft*

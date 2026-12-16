@@ -1,34 +1,70 @@
 # 2022-08-14
 
-30 articles · [August 2022](../README.md)
+66 articles · [August 2022](../README.md)
 
+- [Poland’s army of volunteers flags as Ukraine ‘refugee fatigue’ sets in](5af8ac1a-2310-41ea-bdd7-d5573b6144d5.md) · *ft*
+- [How science is getting closer to a world without animal testing](7c35e08a-4931-4401-b27e-acabf974bff8.md) · *technology*
 - [Germany must cut gas use by 20% to avoid winter rationing, regulator says](ca215782-a3ba-4a85-997d-197769275a50.md) · *markets*
+- [Polio virus reappears in rich economies, exposing gaps in immunisation](c0c4c976-4482-4513-9d41-6ce83ee7a388.md) · *ft*
 - [Volatility investor warns of false dawn for US equities market](632834f6-9ace-4277-98ab-db94ac781fc3.md) · *markets* (equities)
+- [Asset managers curb pay amid rising cost pressures](a1fb0db5-bef6-4eb1-a108-872814a6a90a.md) · *markets*
+- [City of London institution M&G looks ripe for a break-up](b624eaa8-1caf-4ca9-9fad-17827779281a.md) · *markets*
 - [Only fools work in August](f07b9058-eb98-442b-992d-0902e2745a21.md) · *ft*
 - [UK civil servants to vet social media of guest speakers at one Whitehall ministry](ef6ad727-bf8b-42c0-976d-19eacbaf4115.md) · *technology*
 - [Vitamins: expensive supplements suffer from an evidence deficiency](25ee365c-c640-45e7-bd7a-7fc387eeadb3.md) · *lex*
+- [Saudi Aramco hits fresh profit record as high energy prices deliver windfall](3c6a0c9a-0e4c-4494-88f8-d4c44cd04aa8.md) · *markets*
 - [Chef Mashama Bailey on reclaiming African-American food](85516366-05fb-440f-aa8a-de39335d0800.md) · *gillian-tett*
+- [Did UK inflation pick up in July?](ae77ad08-3596-407f-ab4b-346aa11610b5.md) · *markets*
 - [Antony Blinken condemns ‘despicable’ Iranian response to Salman Rushdie attack](67baddba-e0f5-4512-a221-b8b24a48fb96.md) · *ft*
 - [US and China hold separate military drills in south-east Asia](601dad40-dc73-4a5c-a7f4-cc93fd475f73.md) · *ft*
+- [The Chips Act debate shows how far the Republicans have moved](76f3411f-e974-499b-9ff9-c30c795b5096.md) · *technology*
+- [DR Congo opens oil and gas auction round to carbon credit and crypto groups](b10a3132-1828-4b7a-8929-33de88b1df84.md) · *markets*
+- [‘Very real and very serious’: Donald Trump in legal crosshairs over seized documents](92d52750-296c-4489-95b5-0c605aefc9ba.md) · *ft*
 - [Small business owners worry whether they will make it through the winter](58a5e7ae-47d1-4360-8857-25ec6df5e4ca.md) · *ft*
+- [University admissions to return to ‘more predictable’ cycle, says UCAS chief](2bf6c546-7fbf-433d-99a9-c0994f19fc0d.md) · *ft*
 - [Engagement with Afghanistan will promote broader US strategic goals](aeb65149-baad-4dac-bc8b-943d9e0e3600.md) · *ft*
 - [Founders of Bourne Leisure make £300mn bid to buy back Butlin’s](55d49c71-f391-49d2-940c-b79254711bfe.md) · *markets*
 - [Rakesh Jhunjhunwala, known as ‘India’s Warren Buffett’, dies aged 62](ca847279-535a-4750-9a70-551a90d9278a.md) · *ft*
 - [Let the wheels of American justice turn for Donald Trump](559fe372-d640-4874-a7c4-0d351104e7c2.md) · *ft-view*
 - [EU calls for end to war talk in Balkans ahead of Serbia-Kosovo meetings](8d955917-b7c1-4abf-9e0f-854b29bb7a7a.md) · *ft*
 - [Saudi Arabia renews $3bn deposit to Pakistan](7cce70fe-9ddd-4acb-ac4b-5dc827fd4802.md) · *ft*
+- [US lawmakers travel to Taiwan less than 2 weeks after Nancy Pelosi’s visit](d909874c-16bf-4984-a502-2bc8c937b659.md) · *ft*
 - [A week for reflection: Afghanistan a year on, and 75 years since partition](1e705d64-7167-4afd-9ef2-7ee50c5ce043.md) · *ft*
 - [Saudi prince made $500mn Russia bet as Ukraine war started](c743f14c-b284-4ec4-93f9-2df600d31a89.md) · *markets*
+- [US lawmakers draw battle lines over search of Donald Trump’s home](6c712e54-6266-4055-bee8-b34b299cb3fc.md) · *ft*
 - [City of London has lost 14% of its restaurants since 2020](f5f59e08-1dd4-41bb-a6f0-714e5c3ae47e.md) · *ft*
 - [Cambridge start-up aims to rewrite the code of life](ec7563f6-c3bf-4d21-9d57-829065e22983.md) · *ft*
 - [FirstFT: 100mn Americans living in ‘dangerous’ heat in 3 decades](0a901de5-225a-4b86-a383-0e14beba9f19.md) · *ft*
 - [Tory rivals under growing pressure to freeze energy price cap](6022309a-b313-495a-8ab9-9d7a281cbfe3.md) · *ft*
 - [Letter: Way to combat China is to shun its IoT products](1a402ce9-8411-493f-bfd8-0da5caa5b8e9.md) · *ft*
+- [Letter: An appreciative reader welcomes Banx’s return](5dc54c26-5c29-4c04-bc9b-46a4843b1152.md) · *ft*
+- [Letter: Some sobering thoughts on prospects for growth](d62debde-58dd-4aaf-8007-50bb36ee95f1.md) · *ft*
+- [Letter: Energy plan for poorest and most vulnerable](1fa04c82-b85f-46f1-a9ed-5dcfd77a129b.md) · *ft*
+- [FT Crossword: Number 17,173](eaa954ff-9110-4f49-bda5-f0fa32daead2.md) · *ft*
 - [Brexit intensifies labour shortages as companies struggle to hire](a9677ee4-281d-4d0d-8456-661982890304.md) · *ft*
+- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](01869f95-236e-4fed-b730-f2b69b6ecdc5.md) · *ft*
+- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](089843b4-90d7-4947-99c7-9195b3434e88.md) · *ft*
+- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](18480ff0-ceec-46f3-993a-6859435bacac.md) · *ft*
+- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](1cdf9943-0ab0-4c4c-a4cf-3746031c8929.md) · *ft*
 - [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](1ffe4d83-b83e-4819-a04f-11b1a3b19a26.md) · *ft*
+- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](329ed39b-0f95-4bca-9ac6-ad7cfb5e44f3.md) · *ft*
 - [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](436402b8-3f8e-413a-bb4a-e3949865f715.md) · *ft*
+- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](5333c9c5-5124-4de4-864d-13b1db3019da.md) · *ft*
+- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](6a277ddf-88e5-4138-b938-9cd23523c061.md) · *ft*
+- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](6e58d3e3-a373-4ba8-b515-fe7caf9b78f5.md) · *ft*
 - [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](6f5bf6d2-3944-463a-b6f0-a038a7a6917f.md) · *ft*
 - [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](7af0e17c-0d9e-4ab4-9f40-8708ca4bc3fd.md) · *ft*
+- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](80840e1f-cac6-4f81-98e3-ca0595fb53bb.md) · *ft*
 - [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](94952e6d-8e51-475b-aa55-5807f7ed112c.md) · *ft*
 - [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](97df655f-9bfb-4a28-bce2-8bd6eba5cb3d.md) · *ft*
+- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](9c691ee3-f6f5-41d3-8b14-289702f55712.md) · *ft*
+- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](a07b5b07-fce7-4a13-af69-4060c209ecdb.md) · *ft*
 - [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](c21f7309-1c37-4fe8-9941-4205fab5549b.md) · *ft*
+- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](c95c143a-dd19-40fb-ba7b-1a465bb5c9ac.md) · *ft*
+- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](cdaa62d7-1688-44c4-b426-42a33ea02159.md) · *ft*
+- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](cfa9ec5a-2521-4433-9d8f-24e8ff9224a8.md) · *ft*
+- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](d4d8d4e1-56a0-4e21-bb51-0a8d1776140f.md) · *ft*
+- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](d7e38b3a-63ea-41a9-bb65-1c93b3f87b84.md) · *ft*
+- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](dfff790b-5218-4f62-afa3-12a28f75c387.md) · *ft*
+- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](ec5916e4-ba84-4d4f-9b44-a0842fc74ea7.md) · *ft*
+- [Live news updates from August 15: China’s central bank lowers rates, Third Point pushes for Disney overhaul](fb69d0d8-7028-4474-b343-bb70ba68bc71.md) · *ft*

@@ -1,0 +1,43 @@
+# 2022-09-20
+
+39 articles · [September 2022](../README.md)
+
+- [Hurricane Fiona leaves more than 1mn without electricity in Puerto Rico](15d37511-4aea-4129-8927-4abaef55d4dc.md) · *ft*
+- [ESG activists see executive pay as tool for raising standards](36e3143b-6c6f-4991-b310-46c07e7c3e02.md) · *markets*
+- [European companies forced to take a closer look at supply chains](9eb90a4f-2a97-4db4-b010-17b48c391ff6.md) · *ft*
+- [Biodiversity quickly rises up the ESG investing agenda](abbcec95-0154-40cd-83b9-d988bd3271b9.md) · *markets*
+- [UK clothing retailer Boden sets sights on boosting US sales](20e90780-1de0-4507-bdeb-25dccfbb2e55.md) · *ft*
+- [Pressure builds on Bank of England for hefty interest rate rise](4e710960-d3a9-4e36-bd04-e49f05efd8b7.md) · *ft*
+- [Hong Kong pins hopes on rugby Sevens to rejuvenate city](426e94a2-2fbb-457d-b544-bfa4fe518c0a.md) · *ft*
+- [Mourners and heads of state gather for Queen’s funeral](2b920a56-527d-4d59-a39a-d51ab28ca358.md) · *ft*
+- [How to keep your food bill down: cooking hacks](c31ecbf4-6ee3-4668-b424-87c016ebc566.md) · *ft*
+- [Under-fire US fund manager pulls controversial sponsorship of climate sceptics](b4d1c0c5-b9e0-4df2-b7e0-c0f9f460fe7b.md) · *markets*
+- [Emergency rush into gas prompts question of stranded energy assets](5221d57b-72e0-4769-b186-447e2e2b8972.md) · *markets*
+- [Volkswagen’s works council raises prospect of more Porsche share sales](a38d147e-775f-41c2-be93-e6469a37c805.md) · *markets*
+- [China EV maker seeks $1bn in Hong Kong’s biggest IPO of 2022](ab14fdae-0c1b-4da0-9325-6da8f4243b5a.md) · *markets* (equities)
+- [Live news updates from September 20: Lagarde says rates need to rise fast, ‘Spac king’ to return $1.5bn](1129fe80-ed66-432a-8c6e-87f2087fe97b.md) · *ft*
+- [Live news updates from September 20: Lagarde says rates need to rise fast, ‘Spac king’ to return $1.5bn](52b5fbf2-23ac-45ce-bdd5-5014fcf1a716.md) · *ft*
+- [Live news updates from September 20: Lagarde says rates need to rise fast, ‘Spac king’ to return $1.5bn](5d817226-f8fc-47cf-ba40-3508c6f779ab.md) · *ft*
+- [Live news updates from September 20: Lagarde says rates need to rise fast, ‘Spac king’ to return $1.5bn](62e5db92-d6e2-4fcd-a8e7-137ce4c3364d.md) · *ft*
+- [Live news updates from September 20: Lagarde says rates need to rise fast, ‘Spac king’ to return $1.5bn](c8f143c1-3434-4dfa-b543-fd6d8a407c07.md) · *ft*
+- [Live news updates from September 20: Lagarde says rates need to rise fast, ‘Spac king’ to return $1.5bn](e356f0ed-eba6-45c6-9099-9d3f21f285b3.md) · *ft*
+- [Everything in excess (please)](379a4e42-d652-4ed7-8e32-c74d16e818b5.md) · *alphaville*
+- [Mmm – Margate: where the grub is as good as the galleries](ea6cb16c-4628-4205-8212-d8700be0e95d.md) · *ft*
+- [Cunk on Earth, BBC2 review — Diane Morgan’s airhead narrates the history of the world](e6e7e2db-33ee-4430-af7f-ada66786e1ff.md) · *ft*
+- [‘Magic numbers’ are clouding the climate debate](7e047a60-c2eb-47ed-b6bf-fff4260079c9.md) · *ft*
+- [Nato accuses Russia of escalating Ukraine war](5b941171-550b-415c-b95f-2f92ceedb89f.md) · *ft*
+- [A Meloni-led government need not spell disaster for Italy’s institutions](fc16fdcf-0e43-481c-8159-f12b1a41aa0b.md) · *ft*
+- [Liz Truss plans radical shift in economic policy](4612e7fa-1c4b-4ebb-b8f3-9ca8407e2247.md) · *ft*
+- [UK businesses to benefit from price cap on energy bills](df78d4d6-7370-4ec6-ba66-52625d5e325e.md) · *ft*
+- [Correction: Recep Tayyip Erdoğan](0985faec-8adb-4083-be9f-f4ce97816930.md) · *ft*
+- [Correction: Nigeria charts](3e4fb98e-0edb-4efc-8bb2-07289df8913b.md) · *ft*
+- [High at work: why so many people are microdosing](715f39af-5f72-47dd-ba0f-37f0bf86d14c.md) · *ft*
+- [High at work: why so many people are microdosing](edb738b2-816c-4bf8-bb2d-deb67f3bf116.md) · *ft*
+- [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](034221eb-6a67-45c9-8a80-1462051d8e30.md) · *ft*
+- [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](0bdfb364-9ff7-4919-a35f-ac0fab22a867.md) · *ft*
+- [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](ab914e1f-9c8b-420c-b23e-a821aca767d7.md) · *ft*
+- [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](ad27f57c-4488-4e20-8569-ec518a3e7385.md) · *ft*
+- [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](ae8eadc1-99a0-42a6-a8a3-6d16a2b23534.md) · *ft*
+- [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](c4097dbc-c53a-45ae-bdbb-4465fcfefe05.md) · *ft*
+- [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](d40e597f-ccfb-40b8-9856-392bd49843dd.md) · *ft*
+- [Inter-American Development Bank head lashes out at misconduct probe](fc596544-f7bc-4f4a-ad4f-150fb68f6ffb.md) · *ft*

@@ -1,53 +1,103 @@
 # 2022-08-01
 
-58 articles · [August 2022](../README.md)
+116 articles · [August 2022](../README.md)
 
 - [Letter: Farmers let down by politicians on trade deal](304fcd4c-362c-48e5-80be-94fc664b2ca7.md) · *ft*
 - [Letter: Corporate accountability reform is long overdue](c7eccbdd-a3f8-4dff-96cb-b69d5da098ad.md) · *ft*
+- [Letter: Anti-woke rhetoric on ESG will harm society](5222d38e-fcc9-44b8-addf-41e3eebd8695.md) · *ft*
 - [Investors pressure UV protective gear maker Beneunder to downsize HK listing](05d09134-cc36-4918-b9f4-5c6bedc21338.md) · *markets*
 - [Letter: Europe and US must do more to assist Africa’s development](0fd3fd8c-246b-4492-ab46-406df7f5fac1.md) · *ft*
+- [Lab space shortage threatens life science boom in Oxford and Cambridge](397a75aa-3047-432e-8664-d1974fbb05df.md) · *technology*
+- [Starling Bank faces questions over reliance on state-backed funding](15076319-ab2a-4068-bbe3-81ad27a422e6.md) · *markets*
 - [Politics in the workplace: how should we deal with opposing views?](0864d0cb-bab0-4571-9e25-9b6f0ca041ef.md) · *ft*
+- [Blue Whale dumps Faang stocks on inflation fears](81c17cd2-a684-410c-8843-6aafe58045ba.md) · *markets* (equities, technology)
+- [It’s time to talk about the menopause . . .](5d24f57b-f71b-45f6-be05-3bc6237373a0.md) · *ft*
+- [Beijing fears social unrest from property crisis](ef4c89c4-5f68-465e-88ea-925f478317bd.md) · *markets*
+- [The triple whammy for office real estate](11ce3ca3-f71e-472c-ba50-6b4a6a59c0ea.md) · *ft*
+- [In Oslo, a new library for fashion magazines](42e9f1df-21d5-46ee-9154-bb5fa41d3484.md) · *ft*
+- [Irma Vep review — Alicia Vikander shines as an A-lister abroad in chaotic comedy](7b6881b2-258a-4226-8066-bf6142c397e5.md) · *ft*
 - [US FDA halts UK group’s baby formula imports over ‘modified’ paperwork](4ac9cadb-9aca-43e7-87d8-b2de7d9a1a2c.md) · *ft*
 - [Letter: Scientific genius should be directed at climate threat](25aead2c-a516-42bf-aeee-7059e4855fd6.md) · *ft*
+- [The UK has an energy security problem but does not want to admit it](620953fa-ced8-4bc1-8dee-ae043db119b2.md) · *markets*
+- [Have we reached peak steel watch?](8f49cc5f-dacb-47d3-8112-baa26b18fa2b.md) · *ft*
 - [Serie A head warns foreign buyers not to put short-term profit over long-term investment](955d0d83-0b0e-47f1-8b73-d0da9cd54e44.md) · *ft*
 - [Venture capital’s silent crash: when the tech boom met reality](6395df7e-1bab-4ea1-a7ea-afaa71354fa0.md) · *technology*
+- [Wave of corporate exits sends chill through Chicago’s business elite](aa746f7a-79ee-4e6f-8957-ff6bce5fe3de.md) · *ft*
 - [Robust growth in Asia ETFs looks set to continue](4efc83ff-d159-4884-91a6-d9c1e27f7c97.md) · *markets* (equities)
 - [Poland’s mortgage holiday for households threatens bank profits](283db041-f425-4879-8163-2a8be4eea7e2.md) · *ft*
+- [Biden’s surprise win will bring economic as well as political benefits](279e6b34-dc26-448b-bc8c-2928317c5d4c.md) · *ft*
+- [Deutsche Bank broke its own rules in enabling tax fraud, internal probe finds](8bc32764-d833-43fd-9439-19d60c085d60.md) · *ft*
 - [Another Russia podcast finds a fresh angle on a familiar story — review](8908fcaa-fc6e-4af9-8563-d5ff421cdf56.md) · *ft*
+- [Bank of England considers biggest rate rise for more than 25 years](3eb06681-9705-4c10-af71-3c6ed4dce648.md) · *ft*
 - [Chipmakers battle for slice of US government support](f108567d-4e8f-4561-9486-d80bb164812a.md) · *technology*
 - [Letter: Wilson’s achievements as PM were considerable](2e3e7561-46b3-4121-a691-54dbb67a527a.md) · *ft*
 - [Beijing fears social unrest from property crisis](e500e19d-d94b-428f-bc5f-8065805c684f.md) · *ft*
 - [Asset management: The chaos inside the Kuwait Investment Authority](2d788c06-6d9e-4079-a0ed-a16151d62efd.md) · *ft*
 - [Reading the rally](269799b2-4a45-4f79-9609-38a10e0bdb9d.md) · *unhedged* (markets, equities)
+- [HSBC pledges to restore dividend to pre-pandemic levels](1e271026-d19e-427c-a3df-4f9a219287de.md) · *ft*
 - [Heineken warns of higher prices to come driven by soaring costs](a6a374a1-14e5-4d80-ad39-c94c2dd53058.md) · *ft*
 - [Further reading](ba40962f-e90b-4b1d-84de-fb59ec8e60c6.md) · *alphaville*
+- [Ukraine’s first grain ship sails after Russia relaxes Black Sea blockade](3f7478ab-384a-47ec-ab3f-c1b75f181e0b.md) · *markets*
 - [Alibaba to ‘strive’ to keep New York listing despite addition to SEC watchlist](6da4083a-469f-4d79-aacc-0ffce3fb1d11.md) · *markets* (technology)
+- [Wall Street stocks edge lower after best month since 2020](cb682cf9-6bb1-4ccf-9a80-789ffb5a29cc.md) · *markets* (equities)
 - [The science of feedback — FT readers respond](f5c64b93-272d-4e9b-a69c-23d2e7ea0f1f.md) · *ft*
 - [Lake at the top of the world — the magic of Titicaca](f642f655-b23f-4738-8730-c715b90996b9.md) · *ft*
 - [Rishi Sunak accuses Liz Truss of clinging to failed Treasury policies](8e494399-ca8c-46b2-b2f5-3284095f5878.md) · *ft*
+- [Five stars for Lady Gaga’s Chromatica Ball — a spectacle with wow factor to spare](65a9acb4-d6a2-49fa-91af-50ed17bd11f4.md) · *ft*
 - [India could surpass China as world’s biggest minerals buyer, says economist](35810ccd-eedd-4b46-ad39-deef1592497b.md) · *ft*
+- [Advertising: digital slowdown creates opportunity for trad ad agencies](cf62fdd4-0084-48f7-b10c-a972c8f58888.md) · *lex* (technology)
+- [JD Sports sells Footasylum in cut-price deal](601b5869-535c-45de-91ba-8ffc7f5391fd.md) · *ft*
+- [Vacation apocalypse](b1dc7a14-0b41-4fb9-9828-889b3c7aab78.md) · *ft*
+- [How foreign money is still fuelling abuses in Xinjiang](53992b59-3778-4b32-a686-7fdc1a01bdad.md) · *markets* (gillian-tett)
+- [German retail sales fall by largest rate on record](788fb868-c481-46f7-a68b-91d8a65d9276.md) · *ft*
 - [Chess: India’s grandiose Chennai Olympiad is a bid for global status](ce0ad27e-324b-4cb9-b2c7-273e30ab9172.md) · *ft*
+- [Former Putin aide Anatoly Chubais hospitalised in Italy with neurological disorder](3877ddc6-6656-4f33-b28d-2b236771d469.md) · *ft*
 - [HSBC: Ping An break-up call creates dividend dilemma](95ee19ad-2494-416d-9c98-783873d07269.md) · *lex*
 - [Saudi Arabia’s Neom is dystopia portrayed as Utopia](04fcb9d4-5907-45b0-9388-f84b34bc4bea.md) · *ft*
+- [After Brexit the Tories still cannot escape EU red tape](f497a6dd-4e0d-4873-8276-504a05364ee4.md) · *ft*
+- [Sri Lanka’s crisis highlights the importance of budget transparency](089e7543-b505-4d46-a41c-b0f141fdcbcd.md) · *ft*
+- [England victory heralds commercial breakthrough for women’s game](7c426ae0-b4b5-4fb0-993d-78fae0d4212c.md) · *ft*
+- [Ifeoma Ozoma: My experience taught me that tech workers must be Silenced No More](8a41ec7b-d43e-4fab-bfb3-30d82efed8a8.md) · *technology*
+- [London’s transatlantic triple whammy](2d92d662-b818-4535-b4e0-df522d957c46.md) · *alphaville* (markets, equities)
+- [Reliance Jio outbids rivals in India’s $19bn 5G auction](77efa53d-436c-4fb8-bc0d-89a1b29f55a6.md) · *ft*
 - [Nancy Pelosi to meet Taiwan’s president on Wednesday](a2a69c08-b327-4a4d-99ff-20f92a4437f3.md) · *ft*
+- [Unpacking India’s claim that its digital prowess reduces graft](691d0521-7f47-4a19-8ab5-fd59207f696d.md) · *markets*
+- [Pressure grows on candidates for No 10 to commit to ‘levelling up’](41aaf302-2f95-4576-b108-d8ad0f3ac020.md) · *ft*
+- [Permira buys stake in distressed debt content provider Reorg](4dc3f93c-b105-422b-b1d4-b619817c5887.md) · *markets*
+- [Lisa Nandy defies Starmer by attending BT staff picket line](79734b10-05e8-4d6f-b05c-52632ede6c07.md) · *ft*
+- [Nikola/Romeo Power: auto tech stars forced into distressed consolidation](b806cd6d-1b75-409a-957f-5b665eaa3249.md) · *lex*
+- [Nancy Pelosi’s ill-conceived visit to Taiwan](1221fae6-c5d0-4cc0-8e6b-227a041098d9.md) · *ft-view*
 - [Deutsche/cum-ex: double dipping spells double trouble for bankers](3ae37e30-76ad-4523-81e5-5854b3af92be.md) · *lex*
+- [German regulator says Adler overstated 2019 accounts by up to €233mn](d265bf94-5f84-4df0-883b-c1320d12f65d.md) · *ft*
 - [SEC charges 11 in ‘massive’ crypto Ponzi scheme](c011817f-7f1f-4462-95b5-d4e0fecd9004.md) · *markets*
 - [FirstFT: Chinese fighter jets fly close to Taiwan ahead of Pelosi’s visit](56745757-6754-44a5-838e-bcfc1a4eef20.md) · *ft*
 - [Liz Truss vows to take on Whitehall ‘establishment’ in Conservative leadership bid](0487b6f2-c781-4b51-9c60-be2d15826f8d.md) · *ft*
+- [British Airways halts Heathrow short-haul ticket sales for seven days](6f9860f4-104a-4ee4-be19-090aadeeb2d2.md) · *ft*
 - [Made in China 2025 plan thrives with subsidies for tech and EV makers](f7df0f64-25b5-4526-82fa-ca1b554b541b.md) · *ft*
 - [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](01429fad-2f64-452b-8b9b-5d3df1f9128e.md) · *ft*
+- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](034d92c0-c047-4f18-8075-37f017b59902.md) · *ft*
+- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](0fa1dd0c-5977-4004-95de-d2da21c6c7b1.md) · *ft*
 - [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](4ad8adbf-ba91-4e3f-a3cd-bd091be15129.md) · *ft*
 - [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](4d5c5ee8-5e82-42db-9308-58d084975e59.md) · *ft*
+- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](60de4543-34b2-4fc5-bb8a-6159144bbf08.md) · *ft*
+- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](62eb62f2-9306-4bf0-a407-b5e14c53fdf5.md) · *ft*
 - [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](691bee2e-e7f1-4dbc-ae52-d540bec2b829.md) · *ft*
 - [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](6a7d732e-caba-4485-84e8-7886b5c900cf.md) · *ft*
+- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](6daba9df-f4ff-4c87-a4c2-10cfb3618366.md) · *ft*
 - [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](72182973-8f84-4a32-a9fa-f7b052fd4d7e.md) · *ft*
+- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](75a9918c-33f9-4091-b0e4-3b1b00cfaafd.md) · *ft*
+- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](7cd744bf-ade4-4afb-a1aa-211c2cc8e149.md) · *ft*
 - [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](7d505ef0-16b1-4331-9340-3bf81c18e847.md) · *ft*
 - [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](7e7c5a98-1509-4930-91f9-6ba8ca23a3b0.md) · *ft*
+- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](8140ea75-5dc8-48da-83f9-f43c19032b5e.md) · *ft*
 - [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](876ec8ea-02f0-4596-8e5e-95a7a6c69563.md) · *ft*
 - [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](8f9b3c57-0c41-4e53-9e6f-10ff463ca950.md) · *ft*
 - [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](943520d3-7818-454b-830e-c98156d607db.md) · *ft*
+- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](97935b2e-b630-4291-aca1-99830eb99edb.md) · *ft*
+- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](99d2ecd3-5dbf-446f-8526-f2220598b08a.md) · *ft*
 - [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](9fdc6836-8b49-46e8-bb46-9d427044a6d2.md) · *ft*
 - [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](a5eb986a-d069-4d59-ac1d-34500a736fe1.md) · *ft*
+- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](ad6dd091-a234-44f8-8f81-9659eb34a831.md) · *ft*
 - [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](ae23d4e9-1845-40bd-a85a-f19641519446.md) · *ft*
 - [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](ae639f94-21a7-4e22-9017-ec5629e60993.md) · *ft*
 - [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](af76fb42-df9f-4087-8628-986472346c11.md) · *ft*
@@ -55,8 +105,16 @@
 - [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](b7f254b6-4135-4377-b0d5-c7ff1b82d741.md) · *ft*
 - [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](c2a5c4c8-3158-4802-9b2c-738fecb79d95.md) · *ft*
 - [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](d03b006a-8afc-4304-a2b9-f8f46c94d180.md) · *ft*
+- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](d0ef594d-5604-4f53-a9a4-00818cbe2903.md) · *ft*
 - [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](d13b6393-083c-4f55-b641-a9bbbe995cc2.md) · *ft*
+- [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](de4915d8-b136-4e11-8b7b-1c6f2811d485.md) · *ft*
 - [Live news updates from August 2: China starts military manoeuvres around Taiwan, Robinhood to sack 23% of staff](ea574128-f157-4d3b-a450-a21b2ce14fce.md) · *ft*
+- [FT Crossword: Number 17,162](316f2cbc-41d5-4c30-adfc-f0c17c69b108.md) · *ft*
 - [Letter: Eliminating salary cap can protect US social security](fc84a2bf-4672-493d-8ef9-e3e7d49c2d6c.md) · *gillian-tett*
 - [Letter: Truss’s campaign anthem dances round a hidden joke](f844a8dd-b195-4e20-bfb3-0d7946086acd.md) · *ft*
+- [Letter: Wisdom behind keeping China’s loans sweet](e3803843-dfd2-41a8-a464-3b6bd5aa1748.md) · *ft*
+- [Letter: Thatcher’s heirs and graces](87c137e8-ebf5-40dc-aa92-1ba3971df8cb.md) · *ft*
+- [Letter: Lack of national debt relief worsens world hunger](93df5f33-fe9b-4e28-ad78-c00332ff0f9b.md) · *ft*
+- [Crunch looms in China-US wrangle over delistings](1557cddf-bdb3-4f6f-8974-367f33a288bc.md) · *markets* (equities)
+- [Schools spending in England ‘not on track’ to return to 2010 levels](28d9980d-5d57-49da-a8c5-44b499359505.md) · *ft*
 - [Letter: It’s only fair for oil companies to pay profit-driven windfall tax](97c28336-0e69-4250-bce6-8ffb0ed6bec5.md) · *ft*

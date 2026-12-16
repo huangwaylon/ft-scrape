@@ -1,6 +1,6 @@
 # 2022-07-06
 
-151 articles · [July 2022](../README.md)
+155 articles · [July 2022](../README.md)
 
 - [Letter: Britain has real expertise in managing extreme risks](390afd3d-57fe-4cc0-8823-348fbb1355a1.md) · *ft*
 - [Letter: Here’s a job for the Pensions Regulator](b18f8d1c-6e7d-4315-a645-dba8d6d7769d.md) · *ft*
@@ -24,6 +24,7 @@
 - [Church of England taps debt markets with ‘Cranmer’ bonds](cd64f2af-5c8c-435d-bd06-c85d5d5a511a.md) · *markets*
 - [Picasso and El Greco review: kindred spirits separated by centuries](fa254b78-d756-45e0-9a10-8463b5b876fb.md) · *ft*
 - [Russia’s war helps Qatar boost its influence over global energy flows](eb611a7b-45dd-4eea-ba62-f9fdac68d1d2.md) · *markets*
+- [Mainland ETFs dominate as China-Hong Kong trading scheme goes live](a65e227f-2a81-4060-b00c-2cf223e3dc72.md) · *markets*
 - [‘They don’t have good tools’: Biden hunts for elusive inflation fix](4d885106-1e9b-4bb7-8118-f2f890396639.md) · *ft*
 - [Worth a shot: 10 intriguing new tennis gadgets](d307a699-9736-4db3-9064-bba8724ea72e.md) · *ft*
 - [NFTs double down on the weirdness with ‘phygital’ trend](ff14dfda-8442-4473-818e-259415bc2123.md) · *markets* (technology)
@@ -135,7 +136,9 @@
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](ac63c1a2-b089-4002-be10-414450446e5d.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](b45a8c5b-4cb1-4ff4-833a-b9d126bfa2d7.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](c03b5739-10fd-4eb2-a92d-ee549469cdbc.md) · *ft*
+- [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](cf69bd0d-60a1-4ca4-919d-696b5a3d2641.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](d52aff7a-c4cc-49f0-9807-7b693a4cea0d.md) · *ft*
+- [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](d8f54b6a-8e97-41f7-8059-9fb11105a874.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](db96be7d-7728-435a-af70-5b1ba3173e83.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](e44d23e4-8277-4316-bfa2-b4b052a1766e.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](e6c1e739-2f80-4a3a-8c01-5b87863f90dd.md) · *ft*
@@ -143,6 +146,7 @@
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](efd14796-430e-4ece-8817-3538b58e9abe.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](f06ae7a1-ea81-44c6-a2ed-cab63c8fa2e8.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](f47557f3-a244-44f8-9339-f6223c6cf3a5.md) · *ft*
+- [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](f4bd5fec-754d-44d8-bc3c-b09aed40206c.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](faaf1f7e-2027-4ceb-8318-3a7215af457b.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](fc5dc94c-1887-4b92-bb03-841588a19b44.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](ff71f061-08c6-48ce-88f9-d52cb7ee11eb.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-07-08
 
-152 articles · [July 2022](../README.md)
+157 articles · [July 2022](../README.md)
 
 - [Letter: G7 should be offering Opec a minimum oil price](a4afe690-e883-4c13-82ee-e73f103c058a.md) · *ft*
 - [Letter: What NHS outcomes tell us about Scots home rule](76a6708e-779b-4a8c-9127-fc224ba46f74.md) · *ft*
@@ -97,6 +97,7 @@
 - [BHP will face £5bn High Court lawsuit over Brazilian dam disaster](75ffb4eb-195f-460c-b2b0-dfece3b60ab9.md) · *markets*
 - [Japan property: weak yen not enough to boost local Reits](2a3fd209-33eb-4345-bd85-736a9e6c4ae9.md) · *lex*
 - [Lufthansa and KLM cancel flights and limit sales of cheaper tickets](01652079-737b-49e2-bf15-c123cedf8014.md) · *ft*
+- [German utility Uniper requests government rescue after Russian gas squeeze](0e613883-6e97-4121-b557-ff09dafafb52.md) · *ft*
 - [Gold falls below $1,800 as investor appetite wanes](ace6ca66-2843-4405-8b46-514a986dd636.md) · *markets*
 - [Banks line up for French state buyout of EDF](96336649-eff5-44af-850b-8996d4bde19c.md) · *ft*
 - [UK fuel retailers are not inflating pump prices, finds probe](8b15e8cd-ddf4-4a50-80ac-87e821d4aa26.md) · *markets*
@@ -113,6 +114,7 @@
 - [War tensions over Kaliningrad displace the ghosts of East Prussia](3b9150e1-cf81-4e2a-a614-d91219edfc20.md) · *ft*
 - [UK Covid infections continue to rise as Omicron sub-variants spread](543408d2-560b-43d0-b99a-750153fe0878.md) · *ft*
 - [From the ball to the bomb: a tale of two very different garden parties](b48210ca-892c-47a6-8d8a-69f40eed75af.md) · *ft*
+- [Boris Johnson allies accuse Rishi Sunak of treachery](ea706ae0-284c-43f3-adb8-55c3ad8bc250.md) · *ft*
 - [Aix Festival reviews — a spellbinding Moses and Pharaoh, a gut-wrenching Resurrection](cb196d33-7cc6-449d-9901-e2ea78563bae.md) · *ft*
 - [Global Britain’s non-dom dependence](6de462e3-0634-4ced-994f-7c1a72d95687.md) · *alphaville*
 - [Top Fed official warns of ‘serious vulnerabilities’ in crypto industry](f829b649-a358-43e5-8b3e-e6748788e76b.md) · *markets*
@@ -124,6 +126,8 @@
 - [The Minions of Gru are happy clowns in an anxious world](28b0ca76-8033-4190-b5cc-1a4aa7293daa.md) · *ft*
 - [Cask of rare Scotch whisky smashes world record with £16mn sale](10ff54be-e215-409e-ae4b-71e885ec03a8.md) · *ft*
 - [Investors’ Chronicle: Argentex, D4t4, Saga](378a2377-3b36-497d-b492-dc8fde7ab631.md) · *ft*
+- [Nadhim Zahawi, the chancellor with his eye on the top job](bbb4005a-7479-4166-bd81-d416d791537b.md) · *ft*
+- [Shinzo Abe restored Japan’s place on the world stage](0610ebf8-3a6e-47c2-8797-bbe0dd99eb2d.md) · *ft-view*
 - [Putin warns of ‘catastrophic’ energy crisis if west boosts sanctions](45210531-0fc6-48e3-82d2-aece0d02a675.md) · *markets*
 - [US jobs market powers ahead](5eea5739-a1c4-43ce-b0b0-e2188e54a8b2.md) · *ft*
 - [UK energy bills to soar towards £3,400 a year this winter, suggests research](c92a866f-daeb-4b5f-9a41-da47666d7737.md) · *ft*
@@ -136,6 +140,7 @@
 - [After the fall: the legacy of Boris Johnson](a2839a82-d5a2-4ae7-ae6e-b8089502933c.md) · *ft*
 - [Odesa reduced to eerie silence as port city endures crippling Russian blockade](48a124e3-8c3e-4553-8190-83f3aa984e56.md) · *ft*
 - [Letter: Out in the sticks, cashless banking fails to catch on](b25684f4-a44d-4c2e-b443-e4c40c901454.md) · *ft*
+- [Letter: Myths still surround Scorsese’s rock band epic](0a41da4d-e178-4145-8e31-5586f7cdd8e4.md) · *ft*
 - [Letter: Social housing that looks and feels right for today](51f644b5-8b5d-46b3-94cc-e4e3a3f21d74.md) · *ft*
 - [Letter: Beware the chemical threat that cosmetics pose](e5f31038-7b5f-4c7e-980f-5f3a6dd4c8a3.md) · *ft*
 - [Letter: Law firms’ billable hours are a pernicious practice](009d07aa-d8e0-4749-9f1f-b4dba15f8f92.md) · *ft*

@@ -1,39 +1,101 @@
 # 2022-08-22
 
-35 articles · [August 2022](../README.md)
+97 articles · [August 2022](../README.md)
 
+- [Letter: Is the real issue that male athletes are too well paid?](fae899c2-427f-4cbf-afb3-27ac4fbf10c3.md) · *ft*
+- [Letter: Truss channels Thatcher and Gilbert and Sullivan](84d6cd54-8991-4287-ad38-0b88620e65c4.md) · *ft*
+- [Letter: Ethics of animal testing cannot just be ignored](b2879499-3f61-4118-9ae0-26538d673ecb.md) · *ft*
 - [Letter: ‘Good loans’ scheme can cut out zombie businesses](6d325371-8c06-494d-9ff4-387261e9292f.md) · *ft*
 - [Letter: Here’s a simpler way to explain US labour data](f25ae1c4-eea9-45ac-8a95-bca5bdabe242.md) · *ft*
+- [Letter: Tokyo drinks promotion is not small beer for brewers](a77a95d9-40ef-4629-acb9-ddccae42573d.md) · *ft*
+- [Pricing reforms reshape personal insurance market](1c95f348-9b99-41d0-baed-e7fc102fc344.md) · *ft*
+- [PwC sued by auditor after ‘pub golf’ brain injury](7cfa9036-afc0-4736-9ff0-699e4243e075.md) · *ft*
+- [Why more managers are going back to nature](e03cc4bb-2415-45fa-9f50-1a413ea76a6e.md) · *markets*
+- [Can I go back to being an uncaring boss yet?](24dee911-0dda-41e5-999c-2204de1fe01f.md) · *ft*
 - [Further reading](5e2bcaf9-8131-41e9-b198-1f0dae60a6cf.md) · *alphaville*
 - [The gem makers of Jaipur](0737c346-b149-4736-b40a-67a7b34697d6.md) · *ft*
+- [Ukraine fashion soldiers on](4ae7fa24-1539-40ab-b9df-45e18b152e96.md) · *ft*
+- [Podcast review — authors dig deep in Book Exploder](84cd89ff-9a96-4a32-b8bb-cf1c62a38adb.md) · *ft*
+- [Finance groups risk being kicked out of Mark Carney-led climate coalition](58575db9-5670-4b2d-a555-2c3aed0fdd6d.md) · *ft*
 - [Francesco Risso is remaking Marni in his own image](9c25bfcc-47f0-4841-bca8-fb4a56cdafba.md) · *ft*
+- [Trustbusters vs private equity](760cc20c-ab4a-45ff-b12d-fcfd94a52be4.md) · *markets*
 - [Norway’s oil fund warns cyber security is top concern](1aa6f92a-078b-4e1a-81ca-65298b8310b2.md) · *technology*
+- [Italy’s fractured centre-left leaves door open for Meloni election win](ace8bfd1-038d-4523-8efa-55a87a98ceea.md) · *ft*
+- [Global scope of EU’s greenwashing crackdown spooks Wall Street](084b3974-763f-4a96-866e-3acf29a9fd8c.md) · *markets*
+- [A taste of Brickell, Miami’s happening finance hub](bfdbd549-8d32-42cd-8299-3ed62d8fa81a.md) · *ft*
+- [Genre round-up — the best debut fiction](0777dd0d-eea6-4dec-ac60-b8c00a396092.md) · *ft*
+- [Soaring fertiliser prices deepen Africa’s food crisis](4d746aa5-29e3-4796-b9e6-0b64c6865389.md) · *markets*
 - [Elegance is back in fashion](25529f7b-67d1-4a16-a6cb-f029fc60b949.md) · *ft*
+- [Droughts grip large parts of the globe](c736f20a-af54-4246-aa40-57bfa0537cc5.md) · *ft*
+- [The colour purple — how I learnt to love a hated hue](6f2d3354-2aae-447c-8f75-355d41eeada7.md) · *ft*
 - [How a 20-year-old student made $110mn riding the meme stock wave](b83144bd-830e-4e1d-a9a1-a1ee1ba61dab.md) · *markets*
+- [US trustbusters: why Joe Biden is taking on private equity](e9cc796e-351c-462b-8b72-e9e3c5bdd2fe.md) · *markets*
 - [For Rick Owens, ‘commercial’ isn’t a dirty word](7f427f6f-79db-416f-9387-6d33fc1b930f.md) · *ft*
 - [Has Britain’s energy price cap run its course?](af9790b4-bf52-42ff-8cab-b6328d524924.md) · *ft*
+- [FCA hit by rising vacancies and falling morale](997f5471-0a43-44d2-bc4c-7a177c9cdcdb.md) · *markets*
+- [Group of Apple employees pushes back against return-to-office order](e40ba5a2-9dbd-4f88-87f1-c92e412ac132.md) · *technology*
+- [Droughts grip large parts of the globe](2fb4d15c-ce7b-4ab5-9126-69192535cd66.md) · *ft*
+- [The Art of Fashion: Autumn 2022](5dbad78a-5b78-4eb5-901e-9fc942b6c1fe.md) · *ft*
 - [China slashes 5-year mortgage rate as property crisis deepens](cdd7192d-e61e-4bc7-9df6-6ca51335b88e.md) · *ft*
+- [Thoma Bravo agrees $730mn takeover of Australia mapping company](b0a32108-caa3-4f9d-917a-3038843ce8d8.md) · *technology*
+- [Credit Suisse appoints new finance chief in management shake-up](97831096-287a-46bf-b77f-409e99d98c29.md) · *ft*
 - [US and South Korea launch war games for first time in 4 years](da8e143e-f8f8-495d-9096-6da7621fd32c.md) · *ft*
+- [Vodafone to sell Hungarian business for $1.8bn to state-backed groups](602a0c42-6ff9-475f-af0c-11d8bf49f16f.md) · *ft*
+- [J&J tries to extend its ‘Texas two-step’ to halt two states’ talc cases](d90d99d0-aeca-4a7b-ad42-4cf5e0d1cf40.md) · *ft*
+- [UK inflation projected to hit 18.6% as gas prices surge](778e65e1-6ec5-4fd7-98d5-9d701eb29567.md) · *ft*
+- [Phaedra and Minotaur review — an inspired double bill of music and dance in Bath](1dae382e-9a0c-458d-bcec-3c6b794b20b3.md) · *ft*
 - [Barristers in England and Wales to go on indefinite strike from September 5](9ae78263-fd84-4f7b-9e62-4d5baa67c42c.md) · *ft*
 - [The ‘insane’ state of financial sector climate action](58e92c78-9320-402f-a286-79fe2b669d84.md) · *markets* (gillian-tett)
+- [Investment trust Chrysalis forecasts boost in fortunes for start-ups](32cd7535-10c2-40b5-8d89-4b464675d8f9.md) · *markets*
 - [The global reach of Alexander Dugin](7184ab8c-c155-4198-a844-87b9a98d8b9b.md) · *ft*
+- [Have you cracked for the canned wine craze?](3627abe9-a0ef-4fe5-bbaf-321e3f1980b1.md) · *ft*
 - [Pax Americana and the brave new green world](42188798-0da6-4620-a808-c8a304cef925.md) · *alphaville*
 - [The horrors of Native American boarding schools are only now coming to light](5b6c0b8e-a402-4934-a9d3-ba4d147635fd.md) · *ft*
+- [Euro hits lowest level in two decades as gas prices soar](070a7b34-423e-4c45-9973-9d203011599e.md) · *markets*
 - [All Points South for crypto-backed festivals](577fadfa-d30e-4c23-8733-9a3cc335525b.md) · *alphaville* (markets)
+- [Australian news site challenges Lachlan Murdoch to sue for libel](5acd4f33-47b6-4f98-b3e1-eee2be289211.md) · *ft*
+- [EU’s chief diplomat opposes blanket ban on visas for Russians](30be34bb-8d01-41e5-80a0-f6902cbf073a.md) · *ft*
+- [BBC Proms review — two offbeat evenings of choral works](fcbf73b4-e62c-427b-8895-7472acb174ad.md) · *ft*
+- [The Chemical Brothers and Kraftwerk bring club culture to London’s Victoria Park](4a0de55a-6e50-4aa7-8622-752a464b261a.md) · *ft*
 - [UK economy shrank more than previously estimated in 2020, says ONS](b95e639f-7680-4b19-9d64-7c129186196f.md) · *ft*
+- [America must consider the risk a war over Taiwan could go nuclear](e919274c-f743-462f-83fe-80ac352036fd.md) · *ft*
 - [Electrical brain stimulation improves memory in elderly, research finds](d0efd576-8d11-4955-80b1-de29a335c63a.md) · *ft*
+- [The power of capital markets can be harnessed to drive the green transition](a676e160-93ab-44b1-a285-2e54ebdd886d.md) · *markets*
 - [Global droughts: the price of water does not reflect its real value](62ae2f7f-5101-4bae-9a89-884aa6a00d13.md) · *lex*
+- [Former prime minister Raila Odinga challenges Kenya election result](373af347-1d9b-4a60-bee5-ab2ed9ff38cd.md) · *ft*
+- [Credit Suisse: lower legacy costs needed to signal turnround](0340269e-b6ea-46d3-b83c-8f6217299bd9.md) · *lex*
+- [Pfizer and BioNTech ask US regulator to authorise variant-specific jab](4284e706-3457-464c-b4d9-cb0f31735105.md) · *ft*
+- [Sony PlayStation faces UK class action lawsuit of up to £5bn](4f305316-a254-4bd2-a10a-1d87282710ac.md) · *technology*
+- [Shipping industry says piracy off coast of Somalia is no longer a threat](3c67767c-301c-41b9-bbdc-189546dc04ef.md) · *ft*
 - [Russia accuses Ukraine of car bomb killing of Vladimir Putin supporter’s daughter](23690584-97de-4453-a0cb-1dbb7e34c3ae.md) · *ft*
+- [Fintech’s double-edged sword and the cost of living crisis](34c51863-9845-4189-a20b-46382f438e80.md) · *markets*
+- [Truss team would shun OBR forecasts for emergency budget](d16d33e6-9e82-45f1-a41f-7a8a6cedb85c.md) · *ft*
 - [Adidas to change CEO early as it battles China slowdown](38a76f56-13e7-4e61-8861-d762b71ca109.md) · *ft*
 - [A pivotal moment for central banks](0341736c-9ccf-4b7e-9977-734820e9804b.md) · *ft-view*
 - [The trickle-down effect of empty rivers and reservoirs](763a5853-f073-43f0-bcee-7d7edcb604f6.md) · *ft*
+- [Occidental: Warren Buffett’s wobbly warrants may still fuel a full bid](d0906f16-bc47-476a-8e9f-d33fa9659aec.md) · *lex*
+- [Ford to axe 3,000 workers as it ‘reshapes’ operations for new era of electric cars](e6c070d9-8654-485c-87e5-c3c66442c41f.md) · *ft*
+- [BA to cut more than 10,000 flights from winter schedule](80260b11-40f6-4788-84cb-9c1f733a0110.md) · *ft*
 - [Thousands of students left in ‘limbo’ over BTec results delays](4c480d8b-0e8d-4342-a4d6-14bcf1d8c3c0.md) · *ft*
+- [Ben & Jerry’s loses attempt to block ice cream sales in West Bank](e8d1e5f8-5f98-4f3d-aab2-6ef2a2fd6910.md) · *ft*
 - [Donald Trump’s political fund stumps up $650,000 for presidential portraits](e6537912-14cd-417c-864f-6e4dad41136d.md) · *ft*
+- [Meta: low-quality metaverse picture is needless own goal](1e89b414-ed45-4ddb-9188-e45e6ca49b07.md) · *lex* (technology)
+- [Correction: Alcoa](c92785bb-b968-4311-a036-a579e8894be8.md) · *ft*
 - [Donald Trump seeks independent review of documents from FBI search](edc67193-c1ad-4a2b-8a9e-427a15b2c792.md) · *ft*
 - [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](07529716-ac35-43be-a957-dfa38780875f.md) · *ft*
+- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](2b8ec701-94ab-41f9-94e7-f80b4214ac83.md) · *ft*
 - [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](36cbbecc-b8e0-4237-babe-c223b8e8542f.md) · *ft*
+- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](370905a4-076f-4243-b048-34c34a72ffd5.md) · *ft*
 - [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](3c323e06-b7c7-449b-a00a-b7f313f09fb2.md) · *ft*
 - [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](4728226c-c051-4683-b94a-d0f93ee01418.md) · *ft*
+- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](49e8aecf-e3da-4349-999a-c2ece8c150df.md) · *ft*
+- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](7c81b9a5-4949-44b6-b13f-07818d894b00.md) · *ft*
 - [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](8116afb3-1db1-405e-9f54-727586673245.md) · *ft*
+- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](b074dbbd-7e56-4d75-bdae-5b21f9e0f461.md) · *ft*
+- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](c4494dcb-13e1-4cea-9a89-c9f9e0dce146.md) · *ft*
+- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](c515eef7-f218-4bf5-b95c-2fd60c47083f.md) · *ft*
+- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](e77bda28-da69-4e44-bb75-4d4d19655c1b.md) · *ft*
 - [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](efe73e04-f02a-4770-89ef-c0076bd946a0.md) · *ft*
 - [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](fadb8ca5-d839-4e1c-aba6-24b880a7f7e1.md) · *ft*
+- [Letter: Why the Bank of England has a case of the hiccups](8a0a7607-6ac2-4be1-b983-41d9cda3c44f.md) · *ft*
+- [Letter: Mining Myanmar’s rare earths prompts EV rethink](3f03484d-be44-42dc-9895-cd22c57626e3.md) · *ft*

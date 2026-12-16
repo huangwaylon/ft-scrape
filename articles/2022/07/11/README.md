@@ -1,6 +1,6 @@
 # 2022-07-11
 
-151 articles · [July 2022](../README.md)
+152 articles · [July 2022](../README.md)
 
 - [Letter: Cruise ship sector faces a sinking feeling](1fe68bd4-015f-4b13-bba0-c0a79f3df940.md) · *ft*
 - [Letter: What next for pension funds as LDI music stops?](3e179b1f-2a46-43ae-a6fd-98019130ebab.md) · *ft*
@@ -130,6 +130,7 @@
 - [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](9b5c0041-28c6-4949-90dd-544f12921b86.md) · *ft*
 - [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](9c69994b-0563-477e-8a54-d464dcd6e5cf.md) · *ft*
 - [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](9e4f57b8-4229-46ed-8628-61b34d5baff6.md) · *ft*
+- [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](a1dede0b-1f7d-495b-9f17-65f6fc3b2360.md) · *ft*
 - [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](aa9f55a7-c5f8-40c9-a784-d8d55c7fbd7e.md) · *ft*
 - [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](aaa7e926-a80a-4c0a-a21b-86328300c27b.md) · *ft*
 - [Live news updates from July 12: Eight candidates make ballot for UK Tory leader, Euro nears parity with dollar](b26871bf-b3f1-4716-bc74-9be53e37b31f.md) · *ft*

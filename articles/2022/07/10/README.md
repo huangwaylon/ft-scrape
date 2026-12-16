@@ -1,6 +1,6 @@
 # 2022-07-10
 
-83 articles · [July 2022](../README.md)
+86 articles · [July 2022](../README.md)
 
 - [Australian pension funds will keep relying on miners for returns, says ex-minister](50b038cb-a8fd-4d0a-b5db-29eba7be6ade.md) · *markets*
 - [‘This is all because of the politicians’: rising prices anger Indians](229af9f4-3e00-41f9-9fb5-df54df9e9f4f.md) · *ft*
@@ -29,15 +29,18 @@
 - [Tories seek to narrow leadership field quickly as rancour grows](51138078-4da2-4af7-95a8-f181cce49548.md) · *ft*
 - [Omicron sub-variants push up Covid hospitalisations in Europe and US](f4794ae3-70ec-436d-bf76-d89c114e93af.md) · *ft*
 - [UK companies braced for recession as spending slows and costs soar](9ab6fc4a-b05e-44e0-b07f-c02d3350ec28.md) · *ft*
+- [China reimposes curbs as BA.5 variant spreads Omicron outbreaks](1cc5e1d5-7665-4379-a344-7e9a9aaceaae.md) · *ft*
 - [England’s bus network faces 30% cuts as Covid subsidies end](eb1cabdb-7329-4e8a-82a4-fdeba2bac83b.md) · *ft*
 - [Canada waives Russia sanctions to ease Germany’s gas shortage](9b5079e9-7a84-4386-995a-99b79703e909.md) · *markets*
 - [Sri Lankan opposition parties in talks after protesters ransack capital](1353f1a5-378a-47b4-91ef-32545b1433be.md) · *ft*
 - [Buyers challenge UK government’s decision to block Truphone deal](fa7b7adb-9160-4292-9ce1-df2aad948ea1.md) · *ft*
 - [What Shinzo Abe’s assassination means for ‘Pax Japonica’](c0ce3d2d-43b7-4d46-82e8-258a92151cfd.md) · *ft*
 - [Calls for a just energy transition in Africa carry echoes of elite panic](817a5868-872d-401a-802a-ce7ef3465e0c.md) · *markets*
+- [Hungary seeks to unlock €15bn Covid recovery funding with new concessions](079aa04a-9d44-476c-bfe2-b56835be3660.md) · *ft*
 - [The joyous appeal of Niki de Saint Phalle](4d8b9a8f-6f2c-424a-8a4a-9bcf648a8cf1.md) · *ft*
 - [Commerce secretary warns cutting China tariffs will not significantly ease inflation](3df28a89-1f5e-4d4b-b4fa-8702aa8abfc0.md) · *ft*
 - [A very British election begins](1fecf14b-aff0-42e1-bb61-0d32bd146b41.md) · *ft*
+- [Tory leadership hopefuls set out stall on tax cuts](11e6a49b-ec21-405d-8bf9-8644c4042d4e.md) · *ft*
 - [Pressure builds on Nadhim Zahawi to explain his finances](a57b6f7d-003f-4651-a6b8-3e880293efc1.md) · *ft*
 - [US banks set for lending earnings boost as Fed lifts rates](75411394-29b2-4ff3-84ef-a6cc2d56824b.md) · *ft*
 - [Wirecard forged client details to secure €900mn investment from SoftBank](996c3c9b-c095-42c9-baf9-d07b1b319c9d.md) · *ft*

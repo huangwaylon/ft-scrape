@@ -1,6 +1,6 @@
 # 2022-07-15
 
-151 articles · [July 2022](../README.md)
+161 articles · [July 2022](../README.md)
 
 - [Letter: Le Maire is misguided over the EU’s debt rules](80992d56-2f8d-435a-8bc5-fcec9b6d9d05.md) · *ft*
 - [Letter: Supreme Court uses plain language of the constitution](a9d3338e-159c-4daa-a8d2-255c15ee6164.md) · *ft*
@@ -15,14 +15,17 @@
 - [Fuel cells show greatest promise in aviation](1e2c72fd-0bf0-4434-b9c2-b6d6a07a3e00.md) · *ft*
 - [EU clean energy targets risk being missed as rates rise](16a03d56-a84f-4e3b-a045-f4a9f8e2bfc0.md) · *markets*
 - [Steelmakers explore hydrogen to power energy-hungry processes](f2cde09c-caf5-460f-8c7f-41c79cecd6a3.md) · *ft*
+- [Mining mogul Andrew Forrest doubles down on green hydrogen](d5406ff9-32cb-4d45-8285-7d38f0d867f2.md) · *markets*
 - [Case for ‘blue’ hydrogen suffers in Europe as war rages on](3bc2d659-527f-49f2-a8f9-ba9263147dbc.md) · *markets*
 - [The Ben and Jerry’s lessons for aspiring prime ministers](e9b77e78-829b-4b64-91a9-7c2fc5b47dbb.md) · *ft*
 - [Sun-soaked culture: seven new art books to celebrate summer](8086904c-1d33-4f20-82ad-3332e8f4215c.md) · *ft*
+- [Letter: Next UK prime minister must avoid a 70s-style wage-price spiral](6a02c7ee-f609-47e7-bb30-209f1902d8a4.md) · *ft*
 - [Air show boost as Airbus and Boeing expected to announce flurry of new orders](527b0252-dbcc-41dd-8763-af8cb4f9b144.md) · *ft*
 - [UK investors’ tax losses soar in market turmoil](27ecc2b1-e28b-45a1-9763-52527bbfad1e.md) · *ft*
 - [EU cuts down Russian coal imports ahead of bloc-wide ban](996853ed-7d0c-49e9-b61e-7b701f836016.md) · *markets*
 - [A riskier approach to new vaccines will pay off](766d941a-b7c6-453c-9ff6-757c3b5de4af.md) · *ft*
 - [KPMG Dubai boss accused of ‘sham’ election and flouting governance norms](436460d4-c523-4337-b711-6dca9c07b445.md) · *ft*
+- [Is Britain tiring of the culture wars?](029a1022-d4b7-4ee2-802b-7ba3d5d14db6.md) · *ft*
 - [Victims of financial crime suffer psychological shocks](12b2dbe7-9810-48cb-932f-207e6aefcf00.md) · *ft*
 - [Accounting firms ordered to explain how they stop staff cheating in exams](cd30d680-d25f-44e2-bb3a-c905064e214c.md) · *markets*
 - [Alan Howard’s adventures in cryptoland](e89061dd-634e-4024-b74a-5a102d4eb552.md) · *markets*
@@ -48,6 +51,8 @@
 - [Rio Tinto warns of ‘considerable headwinds’ citing China Covid disruption](8fb9056e-1231-41be-be3a-fc808042323e.md) · *markets*
 - [JPMorgan and the never-ending non-recession](94e75ce5-dea8-4514-ba40-2d97d7d41577.md) · *unhedged* (markets)
 - [Mark de Clive-Lowe celebrates the music of Pharoah Sanders in Freedom](b6b8c1bd-81cf-4a17-9478-fda71612e955.md) · *ft*
+- [Sunday Driver: Sun God review — a time-travelling Spaghetti Eastern soundtrack](c75fcc51-e756-4c9b-a5de-26f75ca21c8f.md) · *ft*
+- [Jurowski Conducts Stravinsky Vol 1 review — remarkably detailed playing](c64a8893-fa8c-40ed-b932-7eab08431f72.md) · *ft*
 - [Chinese regulators rush to tame investor panic over mortgage boycotts](1fab4b10-5e8e-4c94-8d19-d62f56044a91.md) · *ft*
 - [Venture capital’s delayed rendezvous with reality](243032f2-af0a-435e-b2f5-d28418cc6cd0.md) · *ft*
 - [Liz Truss promises tax cuts worth £30bn in bid to win over Tory rightwingers](233b692e-39be-4175-90e3-1253418203b0.md) · *ft*
@@ -76,19 +81,23 @@
 - [The ware that we breathe: how air pollution is used in pottery](0e500f9c-3c57-48b1-897d-d80b831c9a5c.md) · *ft*
 - [It’s not time to log off from reality yet](9e2d885d-ba67-4253-8d3d-2d8993701889.md) · *technology*
 - [How to curate a mantelpiece](a8ef1d05-6ac0-44b2-bbd1-a2d2fa2f084e.md) · *ft*
+- [Trust by Hernan Diaz — enigmatic variations](c8ddbb4e-f97d-400f-9e83-9c33c7e3ac15.md) · *ft*
 - [Translating Myself and Others — giving voice to the world](cd7a530d-ad71-4983-b853-7f810d35ae91.md) · *ft*
 - [Ancestry by Simon Mawer — out of the ordinary](30bee014-46ad-4d93-a146-b71108544d3d.md) · *ft*
 - [A Woman’s Battles and Transformations — all about my mother](c620c0af-929f-4a70-9b60-5934be0b0d03.md) · *ft*
 - [Germany’s Uniper forced to draw on gas supplies reserved for winter emergency](f2dd3263-7f79-40aa-aedd-af93ea50c3a4.md) · *ft*
+- [The freedom and fellowship of writers in exile](cfb78787-731e-446d-b637-044a4078403b.md) · *ft*
 - [Is Tucker Carlson right to blame ESG for Sri Lanka’s crisis?](c208b385-20ea-4183-9f4f-8d4a52143422.md) · *markets*
 - [FT Weekend Quiz solutions](423194b1-32cc-429a-90ff-f19abb80819d.md) · *ft*
 - [Crucial tech industry reform is stuck in the swamp](e390b1c9-f07f-43f9-8bd6-bb81bf3bd40d.md) · *ft*
 - [Italian debt market flashes warning as Draghi government teeters](f01e3706-515c-4cb9-91e6-d53739767926.md) · *markets*
 - [FT Weekend Quiz: ‘James and the Giant Peach’, Andalucía and ‘Seinfeld’](1d482a24-0e22-4a51-ba39-5a6e1dda73f5.md) · *ft*
 - [FT Weekend Magazine Crossword Number 598](7b4b62db-9371-447a-a5bf-3d29d953edc5.md) · *ft*
+- [The Lex Newsletter: Elon Musk and Twitter get ready to fight, fight, fight](cf8cbc0f-323d-49d9-a919-23dfb294a609.md) · *lex*
 - [Emmanuel Roman: ‘Markets are a very complicated Impressionist painting’](cbc246ee-202b-4b3f-b547-dd3533da5611.md) · *ft*
 - [FT Cryptofinance: Celsius’s fall into bankruptcy and the future of crypto](003219f5-8484-4b56-a506-f2df0b0e14cd.md) · *markets*
 - [EquitiesFirst revealed as mysterious debtor to troubled crypto firm Celsius](70bd513e-8a10-4c96-b7e2-c43dea8df554.md) · *markets*
+- [HMRC to publish estimates of UK offshore tax evasion](00e7a52d-d85e-467c-b287-5d592b37035c.md) · *ft*
 - [BlackRock’s Fink blames investment climate ‘not seen in decades’ for profit miss](70b6ded7-ac65-4d1a-ae87-4a58d26215f3.md) · *markets*
 - [MTN in talks to buy Telkom as South Africa’s telecoms market consolidates](64e479c5-243a-4c7a-a15a-8f31ab41809e.md) · *ft*
 - [Biden’s West Bank visit leaves Palestinians feeling little will change](88b3344c-00a9-422a-8e33-9a95d3f4aa81.md) · *ft*
@@ -105,6 +114,7 @@
 - [Jeff Beck and Johnny Depp’s album 18 review — dated and self-pitying](253d5343-7ef8-429b-a1ca-c51f1865c1a1.md) · *ft*
 - [UK Covid-19 vaccine boosters to be expanded to all over-50s](83a3d181-8573-4d28-a2c9-24442ab0da0b.md) · *ft*
 - [A deepening digital divide requires us all to challenge Big Tech](5d0f920d-48f5-4b34-9160-af90d0632701.md) · *technology*
+- [The Breton outfitter beloved by Picasso](dcdfc3b8-be7d-4176-ae4b-072c4ee76bd7.md) · *ft*
 - [National health alert issued after Met Office’s ‘red’ risk-to-life heat warning](90cbe3ad-eb04-4aa3-bf66-33dea4490be5.md) · *ft*
 - [Winning the war on weeds](4fdaca5d-a834-4538-858f-8a8d047a1e98.md) · *ft*
 - [Lily Safra, philanthropist and art collector, 1934-2022](72e2da69-7897-4a77-8a50-04bdd0c69c7c.md) · *ft*

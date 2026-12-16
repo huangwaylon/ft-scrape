@@ -1,8 +1,9 @@
 # 2022-09-08
 
-24 articles · [September 2022](../README.md)
+42 articles · [September 2022](../README.md)
 
 - [New Prime Minister Liz Truss appoints her first cabinet](58db24c5-ac78-4a5f-bf8e-a95119a0e256.md) · *ft*
+- [Europe beats US on Chinese listings for first time](f9c5ff9a-635f-4929-b9bc-0a2b2b160098.md) · *markets*
 - [Melrose to spin off auto business in GKN break-up](53884518-0781-4a4e-b5b7-425182e2b64c.md) · *ft*
 - [How Italy is facing a crucial election](30c87d16-e144-43c6-93d2-3ba43a55aa46.md) · *ft*
 - [Gas tycoon Charif Souki sees US boon from Europe’s energy crisis](016fe7bc-6d8b-4dda-8422-c67172f8cf8b.md) · *markets*
@@ -14,15 +15,32 @@
 - [Scientists seek $100mn to research long Covid](5d25e42e-b59d-41a4-a69c-214d5872efe6.md) · *ft*
 - [Quality vs value, America vs Europe](43c5c2e4-fc74-45d0-8ba9-af85325f7771.md) · *unhedged* (markets, equities)
 - [Private equity group Thoma Bravo pulls out of Darktrace bid talks](1b78d6f0-c7ae-48b6-9b70-eb70c50fd040.md) · *markets* (technology)
+- [Primark owner ABF warns on profits as strong dollar bites](1eb70b87-7a33-4e16-91c2-8f1a90dc8654.md) · *ft*
 - [Further reading](82c0c268-4e56-4368-af2f-d205502f236a.md) · *alphaville*
 - [The Chief — an appraisal of British press baron Lord Northcliffe](14a54376-80f6-444b-9b9c-79d4f27fe04b.md) · *ft*
+- [Evergrande crisis deepens after lender seizes headquarters](661c1773-31ca-40ec-93df-b4f0063a5c44.md) · *ft*
 - [Liz Truss unveils £150bn UK energy plan but limits business support](984129f9-a133-468b-bc38-e8c4ec7386d6.md) · *ft*
 - [Ukraine claims significant gains in counter-offensive against Russia](0b3f9e0a-97cd-4efa-a3d4-7b55f3ef80d8.md) · *ft*
 - [America’s indifference to its death crisis](6ff4bc06-ea5c-43c4-b8f7-57e13a7597bb.md) · *ft*
+- [ECB raises rates by 75 basis points and promises more to come](f1263bcc-260f-4a63-8cce-f2bedf3ab040.md) · *ft*
 - [Royal Mail denies takeover talks after union leader goes postal](4f14c645-38d7-4bb4-9311-75b64adfd068.md) · *alphaville*
+- [Truss unleashes cash and unknowns with energy package](57d8817d-0671-4878-b082-453799e2d016.md) · *ft*
+- [Citrix financing: spread thick, LBO debt makes toast of Wall St profits](e20aab07-aa0a-4ed8-85da-504dc76f607b.md) · *markets* (lex)
 - [Kwasi Kwarteng sacks top Treasury civil servant](9571c1f7-55b2-42ac-a126-ec0fcdeefca4.md) · *ft*
 - [News updates following the death of Queen Elizabeth II on September 8](17400c29-e565-490f-bcc1-7555c142849f.md) · *ft*
 - [News updates following the death of Queen Elizabeth II on September 8](377a3087-07b2-47a9-a208-41fe6ffe2fca.md) · *ft*
 - [News updates following the death of Queen Elizabeth II on September 8](7766ff0e-af11-45a2-882b-ebf8e8736f64.md) · *ft*
+- [News updates following the death of Queen Elizabeth II on September 8](d2307397-f25c-42b5-ae5d-00d03130fb6b.md) · *ft*
+- [News updates following the death of Queen Elizabeth II on September 8](ecc2cb10-0e09-4f83-8bad-f04991ae09a6.md) · *ft*
+- [News updates following the death of Queen Elizabeth II on September 8](f400a6b0-e5ef-4147-b33f-431a769663bb.md) · *ft*
+- [News updates following the death of Queen Elizabeth II on September 8](fbb269a7-beb2-45b0-9156-cb4efaa2127f.md) · *ft*
+- [Queen Elizabeth II: April 21 1926-September 8 2022](e4c9df38-7b92-4a81-9cd6-1f93dfc749ea.md) · *ft*
 - [Citigroup wins appeal over $500mn it sent by mistake](94479e58-8fce-4c38-bba6-2cba60a2f793.md) · *ft*
+- [FirstFT: King Charles III to address a nation in mourning](8ecdb525-1ecf-4d5c-8587-50743c80fbe0.md) · *ft*
+- [News updates following the death of Queen Elizabeth II on September 9](15577641-262e-4e0c-97c6-28d46e35141a.md) · *ft*
+- [News updates following the death of Queen Elizabeth II on September 9](4ca0740e-5139-4389-97d6-715f2278ed54.md) · *ft*
+- [News updates following the death of Queen Elizabeth II on September 9](58e008c5-6803-4e8d-b8e7-d62ff2cc81a4.md) · *ft*
+- [News updates following the death of Queen Elizabeth II on September 9](76c2dd7e-140c-4f41-96dd-4bbc0b1cf553.md) · *ft*
+- [News updates following the death of Queen Elizabeth II on September 9](881cb05b-1a52-4131-bc09-fed581aaf6fb.md) · *ft*
+- [News updates following the death of Queen Elizabeth II on September 9](d741a2ce-0e73-46d7-a2d4-fc4bb0f3021c.md) · *ft*
 - [Donald Trump’s plan to take his media business public in jeopardy](524cd4d3-50a8-41b9-b8ea-5a63e87356e1.md) · *technology*

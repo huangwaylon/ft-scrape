@@ -1,53 +1,113 @@
 # 2022-08-08
 
-49 articles · [August 2022](../README.md)
+109 articles · [August 2022](../README.md)
 
 - [Letter: Money, machines and fundamental mistakes](477e713c-25af-4b7f-a4a4-be5f774b93fd.md) · *ft*
 - [Letter: Please explain](f976be4c-7ff5-4867-91bf-4866e8f15617.md) · *ft*
 - [Letter: Conservative party is like an unfashionable store](ddbbc20c-3775-4b00-9cdf-97fd5ebacee0.md) · *ft*
+- [Chinese investors ditch property for jade in search of higher returns](7da2c6c8-b4a2-4ce8-ba8d-d13bc7ed5c20.md) · *ft*
 - [Royal Mail faces clash with union over plans for UK business](7900df26-40d7-44c8-af9c-d104bf8a0f1a.md) · *ft*
+- [Can a city be redesigned for the new world of work?](685ba66c-bd48-41a4-b7e0-fb86a585b3fc.md) · *ft*
+- [Energy companies urge UK to detoxify gas exports to EU](6e39c9ab-6545-417e-9940-ccdb18ed867c.md) · *markets*
+- [‘It’s never too late to climb aboard the Truss train’](76c6e34f-6773-47ea-8635-e03700d2a3c1.md) · *ft*
+- [UK preparations for hotter climate should be ‘national priority’](37af4c37-9e85-4701-abf9-969a039affa6.md) · *ft*
 - [Letter: Reward firms using model of customer satisfaction](5cdfd56f-49c7-4f57-a820-e2c33073b163.md) · *ft*
+- [Letter: Persilschein cannot wash away Nazi exploitation](3c4ebd3a-dc1f-4111-bdd9-a5d3c4f07984.md) · *ft*
+- [Letter: A backwards argument on superpower tensions over Taiwan](1eb7e410-c9bb-4227-a756-0ebd656f64d1.md) · *ft*
+- [Tech sector tax windfall shores up Ireland’s economy against recession](a9ad1507-e99b-4441-9dbd-1e7f68faf7eb.md) · *ft*
+- [10 reasons to love London this August](d7949532-e9a3-4fdd-9e77-7f36978c9b93.md) · *ft*
 - [European men struggle to access monkeypox jabs](0ab4974c-1dfe-486d-9751-58c587466b3f.md) · *ft*
+- [Stolen objects are given voice in The Museum of Bad Vibes — podcast review](b98551d7-cd0d-4f44-a1dc-61584edc4d48.md) · *ft*
 - [Brussels set for clash over online political advertising](b9f7da07-3ff6-4358-96a3-f833be3689d2.md) · *technology*
 - [Gentle parenting, yes or no? FT readers respond](adaaed72-56e1-4554-9f91-d58dbb0399ee.md) · *ft*
+- [Investors sell stakes in buyout funds at a record pace](9f34609d-e637-4061-8250-3b36e114d6c1.md) · *markets*
+- [Kenya’s Raila Odinga and William Ruto in final election push](602c2b50-8000-4a8c-a469-f4c030fff517.md) · *ft*
+- [New Taipei Performing Arts Center aims to connect high culture and local communities](e57ab11d-3179-4f5a-8e88-0b178e51700b.md) · *ft*
 - [Apple under scrutiny for mishandling misconduct claims](4525f453-8312-4831-9328-3e317324ed91.md) · *ft*
+- [Investors swarm back to corporate bond ETFs](d92bb053-f6dc-4976-86d5-09a1a145dffa.md) · *markets*
 - [In defence of stablecoins](39681aa2-aa01-4d60-b399-8ecb236c627e.md) · *markets*
 - [Credit crunch: how the cost of living crisis is pushing households to breaking point](45deb236-985b-44e7-a3c1-a39d88ce79b2.md) · *ft*
 - [String of legislative wins offers glimmer of hope for Joe Biden](06986e14-0b9e-4b06-a21b-57f1200d2234.md) · *ft*
 - [XTX Markets sues Mazars for discrimination over Russian founder](3e1e10e9-c1ee-440f-b305-7206386b1c1b.md) · *ft*
 - [Bad news for Big Tech](bf964c0a-9994-4718-bf1e-71ade14c1327.md) · *technology*
+- [Apple under scrutiny for mishandling misconduct claims](77fedc89-c53d-4165-b107-e488816cc476.md) · *markets* (technology)
 - [Carlyle’s chief executive resigns after breakdown in contract talks](4737c65e-8994-4306-ad9c-f5597610571e.md) · *markets*
+- [Genre round-up: the best new audio books](630a75f2-8328-466f-b56d-2207727137ba.md) · *ft*
 - [BlackRock comes to Coinbase’s rescue](7de55762-8082-4e5d-b125-32cff23e1907.md) · *ft*
+- [Further reading](a8b887a0-9836-4e9e-b3c3-d4945279f61f.md) · *alphaville*
 - [China extends military drills around Taiwan and ramps up propaganda](7df893b3-f6d8-4ee5-88f6-0ed58660e4d4.md) · *ft*
 - [Oz Minerals rebuffs BHP’s $5.8bn offer](1bff4541-2bf0-4b18-b276-92fa55b42c4e.md) · *markets*
 - [Five of the best places in London for ‘free-from’ pastries](0e75c63d-54ea-412e-89b0-20c2a719b77a.md) · *ft*
 - [US stocks tick lower as traders assess outlook for rate rises](69d84d9f-6765-40c3-9eaa-0c758194eddf.md) · *markets* (equities)
+- [PageGroup warns of more caution from employers over hiring](ca70c30d-9f7f-45eb-a191-c77fc15fcaff.md) · *ft*
 - [World’s largest shipbroker lifted by surge in oil production activity](0f19e7de-a2ee-4c42-87a5-4229d47c5a7c.md) · *ft*
+- [BioNTech and Pfizer to begin vaccine clinical trial for new Covid variants](b6825ee8-3631-4f1c-a4e0-119802c7bb7d.md) · *ft*
+- [Masayoshi Son ‘ashamed’ of focus on profits after SoftBank logs record $23bn loss](8d84b488-8f97-4742-ab46-154d3b312a82.md) · *ft*
+- [Baidu to operate fully driverless robotaxis in China](22583bbe-29c2-4348-aac9-29f5d7c75bea.md) · *technology*
 - [Embattled Trump fans dig in at Michigan county fair](4df22957-b4e4-4489-b3d3-34e51413f729.md) · *ft*
+- [Kirin gets tangled in the divestment debate](5b8be7f6-9320-42a6-8738-026049cd3477.md) · *markets*
+- [Veolia to sell Suez’s UK waste business for €2.4bn](8e44695c-82dc-4376-8b01-b8709c629eba.md) · *ft*
+- [Quad and the WTO focus on fishing](10a54ff5-fcfe-496b-b02a-28f6d629cf7b.md) · *ft*
+- [SoftBank/Son: downhill march proves painful for Grand Old Duke of Tech](362584b3-36a1-4079-a531-c73491de809c.md) · *lex* (technology)
 - [PwC fined £1.75mn over BT audit after alleged Italian fraud](530e3d41-c2fe-4735-a374-f39ddc99a78c.md) · *markets*
 - [Coinbase: BlackRock deal will not put crypto platform in the black](82576509-090d-478f-a0d7-b0de297b2d81.md) · *markets* (lex, technology)
+- [Waiting for Pivot](a1ff260f-3150-45b9-b760-720c5bd513cd.md) · *alphaville*
+- [Demography is not destiny](e04ba005-a913-4362-8434-dae488220310.md) · *ft*
+- [BHP/Oz Minerals: bolt-on buy would have a copper-bottomed rationale](bb01796d-13db-417a-9f87-ee91acada389.md) · *markets* (lex)
+- [Trade: shipbuilding shortfall will keep rates high and dry](9bdc26e2-aaa3-476a-a720-ae76e22e2881.md) · *lex*
+- [Christina Aguilera review — powerhouse entertainer thrills the O2 Arena](d6f18353-67ea-4808-a853-c2e27739fa41.md) · *ft*
 - [Greek prime minister ‘unaware’ opposition politician’s phone was bugged](6fdd4e11-e684-4ab1-a631-d65b62d4c5f2.md) · *ft*
+- [We must regulate the exploitation of limited resources in space](9d090532-1a74-445f-9e12-8127f83436cc.md) · *technology*
 - [Axios to be sold to Cox Enterprises as legacy media pursue start-ups](f2faa2d6-13f6-4905-8034-d753062b0141.md) · *technology*
 - [England’s metro mayors seek powers to train up regional workforces](80b53c00-e065-42b7-bf15-81eb889b46bc.md) · *ft*
+- [Norway set to curb electricity exports in blow to European energy supplies](7f001d0c-63d0-4cfa-92a7-2cc6462d7887.md) · *ft*
+- [Maria Sole Ferragamo’s secret guide to Sardinia](3408d4a3-5312-4a18-8679-8d582164a59e.md) · *ft*
 - [Why courts have a place in policy debates](544fb5d1-7e65-4f22-8246-5bb2f74c26cd.md) · *ft*
+- [US climate bill could change the weather](2e2855c5-3dfd-4b41-b53a-aeff4671e992.md) · *ft-view*
 - [US Treasury imposes sanctions on ‘crypto mixer’ over alleged laundering](7b6b7513-8b57-4582-9c98-82c48f756f94.md) · *markets*
+- [Smaller fintechs are still hiring up despite economic downturn](c7d80c38-bd6d-420e-8f0f-53fef33a6e19.md) · *markets*
+- [The cost of living time bomb no one can defuse](1ff0d011-b3a4-462c-a30a-6d144c25e69d.md) · *ft*
+- [Rishi Sunak promises support for UK households in cost of living crisis](3c7e116e-9e6e-4dd8-b862-8ce76d85e966.md) · *ft*
 - [Carlyle/Kewsong Lee: checkout time comes early for outsider chief](9d697188-5566-4998-8c65-b78ffa7ee3bd.md) · *markets* (lex)
+- [US pledges further $1bn in military aid for Ukraine](da098a8d-8115-4cbd-924c-01184b32b990.md) · *ft*
 - [EU mediators submit ‘final text’ in effort to revive Iran nuclear deal](93138831-1734-41c6-adf1-50e6458ef973.md) · *ft*
+- [Amber alert issued as England braced for second heatwave](2616de4c-08d4-4de1-8ac0-c2ff6e14eefb.md) · *ft*
+- [ExxonMobil completes exit from Niger Delta with $1.3bn deal](aa3d7984-42b1-43b5-b9b8-bc92830c4dc9.md) · *markets*
 - [Monetising the rot is a tough business](4879680d-8f9d-4547-ad92-1c4777c0ae24.md) · *alphaville* (technology)
 - [UK’s west coast mainline axes almost half of rail services](2ea3c2f3-b4c2-4ec9-868d-057e3e5aa717.md) · *ft*
+- [Pfizer tests vaccine to fend off spread of tick-borne Lyme disease](fe3a5a7c-d2c4-43ac-9b24-d2beae22575d.md) · *ft*
 - [Amazon/iRobot: panic over deal to buy Roomba creator makes little sense](7e39bbd9-1e02-4015-8619-d93835f73b61.md) · *lex* (technology)
+- [FirstFT: Raid on Donald Trump’s Mar-a-Lago due to ‘sensitive material’](3dac5ec5-4960-46fc-948a-abf3f46e8689.md) · *ft*
+- [Toyota unit Hino admits falsifying engine data for nearly 20 years](89866830-4054-4139-b470-90e851874256.md) · *ft*
+- [Covid vaccine maker Novavax sinks after slashing revenue forecast](2128268a-b46e-48ea-b217-7b920ec6a27a.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](01d0fbd3-e936-4189-877f-c3890ed0941a.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](02f58974-ca4c-4b61-91f3-5d03bc58a5bd.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](04e1733f-ebcb-426a-8ae0-6fd34e61518f.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](0c77e545-9866-4b34-823e-cd20f7a3f276.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](1ab5253d-123d-46bd-91ec-b1c2dc066189.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](262deb6d-8967-49af-b301-097b6cfc0665.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](35688f28-124b-4296-8ec5-f86a44ae5669.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](469257fa-805f-403f-9b71-dc68adfff92b.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](4ab6f445-fecf-4bec-ace3-5c98a19962f8.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](530a8d2d-e42e-4c3d-8461-f52c7e858a81.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](53141fc4-9df5-4985-a8f0-1d7089d65f50.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](5d20497c-ee11-49b9-816e-f0f321b3992a.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](67916c52-0c0f-4519-be72-8e189d5e1bc7.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](7989c292-d8d5-45e4-b167-8963efcd0a58.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](7c4815fb-c826-4681-9668-dd7ef2a48bb3.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](944c74a4-233c-43e1-aa32-8d105b8c9320.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](9bbb716d-5b59-4801-9b14-cd66bcf97198.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](9ec70fc7-c3d3-4271-927c-7b610fcd2634.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](ac7a32f4-6a26-40ef-829d-8c827ece354f.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](bd29a116-024c-49fb-994b-37e6d4111740.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](ddc6bb06-6bea-4d3f-87b0-123a132627f7.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](df56c4d2-9006-42db-97d2-3bb887c0d076.md) · *ft*
 - [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](f395ffb9-2e63-4364-8c60-d66d43018f38.md) · *ft*
 - [FT Crossword: Number 17,168](3b7d7b1f-61dd-47e4-b764-231eb91612d1.md) · *ft*
+- [Letter: A job too big for business and capital markets alone](6228bfc5-70bf-4362-9fd8-0e3e1231eed7.md) · *ft*
+- [Letter: Domestic politics was real trigger for the Pelosi trip](4f3d1b45-ec35-46c7-9493-8de72a328f13.md) · *ft*
+- [ANZ once more bets on an acquisition to spur growth](8276753b-a9b1-40c5-ba60-c1eda3156020.md) · *ft*
 - [Letter: Germany’s fear of Russian gas squeeze is misplaced](3f199702-a2f7-4079-8211-4b0c931d6243.md) · *ft*
+- [UK retail sales growth fails to keep pace with soaring inflation](53966caa-d537-470d-9ef4-1fe3e6504f7c.md) · *ft*
 - [Vote on pay by UK nurses raises prospect of first ever strike](d624c986-4753-4e6d-b8ab-0c4afdd1ba8e.md) · *ft*
+- [Letter: Diverging from EU law is not the panacea the Tories claim it is](b2b26332-21f1-41a2-b19a-236548882c67.md) · *ft*

@@ -1,21 +1,28 @@
 # 2022-07-19
 
-129 articles · [July 2022](../README.md)
+156 articles · [July 2022](../README.md)
 
 - [South-east Asian currencies weather market storm better than international peers](762311a7-a2b4-45a6-9fca-7fc0d955cd4b.md) · *markets*
 - [Labour shortage threatens Australia’s post-pandemic resurgence](a39bea1f-ed87-45c4-a762-b59121115e9f.md) · *ft*
 - [Europe experiences record-breaking heatwave](7c90c128-233e-4b2b-a4ff-7065df89b14f.md) · *ft*
 - [UK retailers call for immediate reduction in business rates](b6c7c0a9-f531-4a00-a0db-5f284920ebac.md) · *ft*
+- [The big UK earnings crunch is still to come](daa3d376-e8ce-4b66-9a95-f81355a79085.md) · *ft*
+- [Compensation for crime victims should be increased, says CPS director](dc78eefd-fd40-4395-a34e-bc5a4239c099.md) · *ft*
 - [Nancy Pelosi to visit Taiwan next month amid China tensions](09669099-1565-4723-86c9-84e0ca465825.md) · *ft*
 - [Travel chaos: how to get your money and luggage back](a104d700-6d4d-4c61-bd92-c51228501461.md) · *ft*
+- [SoftBank halts plan for Arm IPO in London](391c522d-08ab-4f2e-9d3f-72f240d1f9d7.md) · *ft*
 - [Drug-resilient bacteria threat rises with spread of world’s war zones](5de47eef-5319-4305-8420-9638ab8837f8.md) · *ft*
 - [India’s shrimp farms test antibiotic control](f2fa78dc-e756-4c02-a59e-c75963492d24.md) · *ft*
 - [How to close the pensions gap for the self-employed](cfd88d2e-cb76-4b0b-9467-f1a958802c97.md) · *ft*
+- [Ukraine warns of big cuts to wheat harvest if Russian blockade continues](21065943-4b8c-4f22-a91a-806b5d571860.md) · *markets*
 - [Antibiotic resistance raises prospect of untreatable gonorrhoea](a18bad61-03fa-4c3d-b223-3e86911bb8f9.md) · *ft*
 - [Gridlock in Washington imperils the US Paris climate targets](01bf4941-69f9-4eca-939c-a240292c23c3.md) · *markets*
 - [Two and Twenty by Sachin Khajuria — making the case for private equity](dbb013d3-bb6e-44b5-a2c5-b892e56db6bb.md) · *markets*
 - [Higher interest rates to test buoyant housing markets](64487d95-f58c-4131-b27e-e7a3b68dfdce.md) · *ft*
+- [Manolo Blahnik wins 22-year legal fight over China trademark](27705047-c8e6-4612-9050-22f24faa5223.md) · *ft*
+- [EU considers rescheduling Covid vaccine deliveries to 2024](f2765c69-9e82-4b64-9654-3f95f6c4b2ec.md) · *ft*
 - [Italy’s hard-right parties ready to fill void if Draghi fulfils threat to quit](60bb1707-4b69-4718-bb0f-a34b482f2d68.md) · *ft*
+- [Top US energy trader Bill Perkins opens London office as gas market goes ‘crazy’](f8ee5bd1-5e1b-4f2c-9ce9-dddd8261e4e5.md) · *markets*
 - [European economy: Lagarde wrestles with an ‘impossible situation’](2d2faef3-e101-49fa-9d48-e07bae0beab7.md) · *ft*
 - [Interest in European ESG ETFs holds up despite headwinds](07f01ade-ed62-4fa0-a805-f92c61f391d3.md) · *markets*
 - [The French media deal with the potential to reset the European market](3a547e04-6473-4c88-82c8-243d2452a1e6.md) · *ft*
@@ -31,14 +38,19 @@
 - [SoftBank halts plan for Arm IPO in London](d3bc0bb8-a4db-4c2f-a78a-23f806220a77.md) · *martin-wolf*
 - [The crypto crash has important lessons for asset managers](b11ff98c-15e7-4200-b15c-1ee6dfe022a5.md) · *markets*
 - [Young people are suffering a social recession](de08f787-b2ee-4615-a493-fa53b7200c48.md) · *ft*
+- [Pimco buys €1bn of Apollo buyout loans from banks](6b7c3b06-f065-4ee0-b1e9-b850e155a17a.md) · *markets*
 - [How France is preparing for winter Russian energy shock](4ecd9a71-2a2a-4f10-8410-31f43729484c.md) · *ft*
 - [Did QE cause inflation?](2c3fc086-b543-4efe-b696-8c84aa919b69.md) · *unhedged* (markets)
+- [Further reading](c8fe0f2b-141e-4041-8528-b5f8fdb7455c.md) · *alphaville*
 - [Made.com slashes revenue and profit outlook as consumers cut spending](40137940-0e21-46a1-9102-5958ff99ba40.md) · *ft*
 - [UK private sector pay grows five times as fast as public wages](d819ba3b-d886-42dd-9be9-511134fc69d2.md) · *ft*
 - [Wall Street stocks rally as earnings season enters full swing](8aff2875-8875-469e-ad12-3329ad33e289.md) · *markets* (equities)
 - [Delta Air Lines airdrops cash to avoid getting junkier](9cbdcb70-990c-4dc0-b85e-5005aa2ce02c.md) · *alphaville* (markets)
 - [France to pay €9.7bn for nationalisation of EDF](41806d67-213b-4c0c-8ed5-21fb83f7a1e4.md) · *ft*
+- [Paralysis will win this Conservative party leadership contest](282b9cf8-d377-4669-978b-e6bf87b4c2bb.md) · *ft*
 - [BHP warns of slowing global growth as monetary policy tightens](ecc166de-f7f1-4374-a37e-0f2fd77d8293.md) · *markets*
+- [“We don’t think THG needs to raise capital but . . .”](e3f0e425-38ea-4053-b03b-7d3c484ce99e.md) · *alphaville*
+- [The architect trying to revive New York’s tired office skyscrapers](d95effc7-a696-4d10-ad6b-b0c9e7198a68.md) · *ft*
 - [‘The return of cash’: money market fund sector perks up on rising rates](7195fd47-b843-4025-9a5b-100b44f79b06.md) · *markets*
 - [Brussels plans to finance joint EU weapons procurement for the first time](a3e82809-3f59-4bf6-b736-60f07224c0f1.md) · *ft*
 - [Sri Lanka opposition forces unite ahead of presidential vote](ad2e9244-598e-4274-ab61-1b765457c6e8.md) · *ft*
@@ -49,7 +61,9 @@
 - [German energy rationing debate pits consumers against industry](619946ac-94b9-4d93-bc7f-d458dfc8b39a.md) · *ft*
 - [Heroes of abstract art at the Fondation Maeght challenge tyranny and turmoil — review](aa72cdf8-80f0-4dd5-8929-a279c1edab40.md) · *ft*
 - [Six defining questions of the energy crisis](37390d57-25f7-48cb-8350-02825897f85e.md) · *markets*
+- [IMF warns of sharp European economic hit from Russian gas embargo](bd0336e7-1346-4491-a9d5-cc3f9fd0014f.md) · *markets*
 - [Climate litigation: good for the planet, not the pocketbook](f4990b35-e8d5-4bcf-a6e4-194238033d96.md) · *lex*
+- [Ukraine grain deal and Syria top agenda for Putin’s talks with Iran and Turkey](e2e17f22-f761-40b8-8e9a-e6052cf63870.md) · *markets*
 - [Hong Kong’s animal shelters are filling up as residents leave the city](07b199bf-ecc8-49ad-9c4e-1d97d6631d03.md) · *ft*
 - [Congo expands oil auction round after west’s crude production push](5ea6f899-bb55-478f-a14a-a6dd37aae724.md) · *markets*
 - [Chevron invests in Google-backed nuclear fusion group pursuing ‘perfect power’](bafe1e2b-c57a-47ed-81c3-3a33b455fd6b.md) · *ft*
@@ -59,9 +73,13 @@
 - [The dollar sits atop a global monetary order shaken by sanctions](e2a69a2b-8eb1-4164-97ab-7a532cf743a2.md) · *markets*
 - [Contract bridge: bidding coup backfires to costly effect](02659535-8f2a-4865-8e62-e3bceba701fb.md) · *ft*
 - [Wise boosted by customers transferring money before currency volatility worsens](750a6913-cdb6-4673-a774-28dd9b258dc1.md) · *markets*
+- [Covid-19 vaccines: shape-shifting virus puts agile manufacturers at an advantage](c7f60b6a-a1bd-4896-897f-e4aa8aac7bd7.md) · *lex*
 - [Ocado Retail chief Melanie Smith to quit](f643aa85-c6c2-4211-90c9-729268ae16d1.md) · *ft*
+- [Battle to take on Sunak as Badenoch eliminated from Tory party race](d6236cc5-5bf6-43c0-bbc9-2c8102dce16f.md) · *ft*
 - [Johnson & Johnson blames US dollar strength for second cut in profit outlook](bc793752-bca9-416c-9595-89d9eac5814a.md) · *markets*
+- [Founders of failed UK energy supplier in line for £50mn](f0070f6d-2d5d-4bd9-9a91-1847be07588b.md) · *markets*
 - [Ukraine and Russia near deal to end blockade of grain exports](3dc86119-e22e-4254-b8ef-44f33d5e71cf.md) · *markets*
+- [Rising costs push up losses at UK’s largest chicken producer](f81aa635-94e2-442b-b119-3ae5e6262ed0.md) · *ft*
 - [Climate change should be central to the UK’s leadership contest](acb15b8b-95d1-47f5-ae1d-b292b997fe77.md) · *ft*
 - [Judge grants Twitter fast-track trial to decide fate of $44bn Elon Musk deal](a400f5f3-fa3a-45af-8f79-6968157f7a4a.md) · *technology*
 - [Banks and insurers boost UK staff pay to combat cost of living](5e85f4f3-939d-4f91-9a5e-10b297dbbf85.md) · *ft*
@@ -89,6 +107,9 @@
 - [FirstFT: EY boss targets $10bn boost from Silicon Valley tie-ups](0f414ba8-5dcb-49e5-8c29-88f871d51c69.md) · *ft*
 - [Sport’s leadership lessons: Machismo or real skills?](d3f101b2-ad7d-4029-a15b-464c17d5bb18.md) · *ft*
 - [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](02063bac-afb6-4450-a524-b3e7d790f6c4.md) · *ft*
+- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](032c1959-0e0d-4575-83ab-2b3443fc2d5f.md) · *ft*
+- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](0b46f523-d58c-43de-b96a-84e683e97278.md) · *ft*
+- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](0d8b5e50-8d0b-453b-a82b-d157f254da5f.md) · *ft*
 - [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](1004c70a-6bd5-476a-bbe8-ff38d7598ae6.md) · *ft*
 - [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](126e62c7-5b8c-4a56-87bc-370862e082e2.md) · *ft*
 - [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](148377eb-694c-4679-b21d-686326434d3c.md) · *ft*
@@ -99,22 +120,28 @@
 - [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](3dcfe0d7-d44f-42af-bdc6-c6f0acac5404.md) · *ft*
 - [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](4c993db1-07bc-4759-8ed0-4927376e6c54.md) · *ft*
 - [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](572dfb25-61ab-484b-9195-af7b6577b0ab.md) · *ft*
+- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](5760ce95-b829-484a-b1be-0696708e6808.md) · *ft*
 - [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](58f767be-058f-4f76-b6db-393d4976c594.md) · *ft*
 - [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](59b1a20e-30c8-48dc-9b73-32579fc0d36d.md) · *ft*
 - [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](5a1b7f3b-7340-471f-886b-b3eacff0a243.md) · *ft*
 - [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](7409f4e7-ccf1-42fb-96d5-f8e0f1bd74ee.md) · *ft*
 - [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](76db829c-e210-492f-add7-9e703262d501.md) · *ft*
+- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](7acaa701-152d-4462-a2ba-09a3c0c32b82.md) · *ft*
 - [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](85fe561b-2f07-463a-87ce-028bb1b53e70.md) · *ft*
+- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](87052295-d29c-440b-b7cd-6df11a15d837.md) · *ft*
 - [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](8b8cc34b-ee1e-4634-8cd5-6b1fb88c95ec.md) · *ft*
 - [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](9c31c608-78d0-433c-b3e3-5f807926182f.md) · *ft*
 - [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](a176c0d3-0fe3-4526-b2ae-a2bbb4248fed.md) · *ft*
 - [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](b02fb548-988c-4086-8d6f-3ca101afc3a6.md) · *ft*
 - [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](b14d2b2b-c91b-4201-95b8-9800a4d19a35.md) · *ft*
+- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](b4954734-11ad-4609-9ede-315a33d1c2b5.md) · *ft*
+- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](b7dc9964-7fa7-4024-bfc0-9ee3bedcced1.md) · *ft*
 - [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](bb0e2930-0953-4dec-944f-0aedbc1da314.md) · *ft*
 - [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](bc908527-ba9b-46d0-9b5c-3bbb085ec72f.md) · *ft*
 - [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](bcd16b99-fcd8-4d59-aef5-e17cbc92fed7.md) · *ft*
 - [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](bf4d3f1b-97dc-4d11-8bf8-e0f6fcb57c96.md) · *ft*
 - [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](ca39b4ee-8215-435c-b40d-627a2365fdbf.md) · *ft*
+- [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](cb502a63-a417-435c-ac94-7018cb211e56.md) · *ft*
 - [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](ce0e491c-70e8-4884-87e9-ac49d5e7acd8.md) · *ft*
 - [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](d4dbd6f7-d57a-4afa-b1ac-d66a220dd6f2.md) · *ft*
 - [Live news updates from July 20: Sunak to face Truss for Tory leadership, Russia poised to annex more of Ukraine](dc3cab9f-1341-4459-9be1-46eecd71659a.md) · *ft*

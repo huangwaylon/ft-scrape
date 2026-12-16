@@ -1,6 +1,6 @@
 # 2022-06-23
 
-153 articles · [June 2022](../README.md)
+162 articles · [June 2022](../README.md)
 
 - [Investors crank up bets on BoJ surrendering yield curve controls](01cc68ca-c22d-4b27-aaef-b3db7f95ef78.md) · *markets*
 - [She was loved for standing up to China. She may die in jail](439fb015-8fc7-4d2d-9c7f-8764863090ae.md) · *ft*
@@ -8,6 +8,7 @@
 - [Early election could help Malaysia’s Najib avoid jail over 1MDB, warns Anwar](39de40c7-e741-4afd-b764-0ec084517f4f.md) · *ft*
 - [Flu epidemic risks sweeping China left vulnerable by zero-Covid fixation](3f309286-7b96-4728-8bc5-75ec7e2b704a.md) · *ft*
 - [G7 leaders to debate ways to stabilise global energy markets](0a36865c-2965-471c-9c10-7b73bd3ad110.md) · *ft*
+- [What business can learn from the UK’s public sector strikes](9c394868-fc1f-4b8c-b780-bfe0293520c0.md) · *ft*
 - [London’s 10 best summer terraces](bdef7e06-6dfb-4a8d-9a81-bab29849e5eb.md) · *ft*
 - [Can all of Africa get access to electricity?](f77e3188-a9dc-4715-a87f-27169efd2a7a.md) · *markets* (equities)
 - [Can EU unity on Ukraine hold?](26280bfb-4196-4069-ae97-83be2ac06c8e.md) · *ft*
@@ -32,6 +33,7 @@
 - [Christie’s adds up its carbon footprint from NFTs](2c0cfcdb-4d98-4c25-82c2-ba690d5adb46.md) · *ft*
 - [Biden’s blues: is the US president out of political capital?](3ed8d073-531e-480b-8ce7-44c848c03cfa.md) · *ft*
 - [Can all of Africa get access to electricity?](33ec7dcd-34b2-45b8-8664-389322c6dad7.md) · *ft*
+- [Elvis — Baz Luhrmann’s mad, maximalist glitterbomb of a biopic](9c55eebd-017b-473f-836b-14f995d3b80e.md) · *ft*
 - [EU leaders gather for ‘geopolitical summit’](6cac11fe-5c06-456e-999c-165b4c8d68e4.md) · *ft*
 - [Supply won’t save us](23ec6d20-3409-4591-a2bd-9be778742445.md) · *unhedged* (markets)
 - [UK consumer confidence falls to lowest level since records began](5c26babd-fa10-4ca7-a7fd-085b1f10a626.md) · *ft*
@@ -45,6 +47,7 @@
 - [Chinese memory chip king’s rapid growth, Musk’s China challenges](63dd9a81-e8e2-4b45-89d9-bb97fe24afc8.md) · *technology*
 - [Taiwanese compulsory military service should be improved, not extended](7bdfadf0-f3fb-4bb5-9b93-3ddc845c5e72.md) · *ft*
 - [Why New York gun violence victims may have their day in court](a0face42-4d32-43f8-86db-75e01a5ee94f.md) · *ft*
+- [Presented without comment](6e732cc1-b948-4913-8eb9-996a18f72b91.md) · *alphaville*
 - [UK faces summer of travel chaos as strike threats spread](b47a6907-d002-4204-b2a2-5f2db98ae8e7.md) · *ft*
 - [Russia’s gas squeeze: a moment of truth for Europe](08a47350-e5b4-4aac-b5f2-d9af79aa0d1c.md) · *markets* (ft-view)
 - [Norway makes surprise 50 basis point rise](adc33b26-746a-4c16-92c9-27bd9345cec1.md) · *ft*
@@ -59,6 +62,8 @@
 - [Ireland’s AIB fined record €96.7mn over tracker mortgage scandal](ed37e156-0843-46bf-9832-3e3c37854fa8.md) · *ft*
 - [Australia mines inquiry finds ‘prevalent’ sexual abuse of women](2630a929-2e0c-4d63-a6b1-cf9ffb7f0c4c.md) · *ft*
 - [Polymetal appoints new auditor to replace Deloitte](3ed162ac-6b93-477c-80bf-b80ba9c0de0f.md) · *markets*
+- [TV writer Peter Kosminsky: ‘You see the effects of cyber warfare everywhere’](7ab11821-eb16-40ce-bfb6-be09ab006272.md) · *technology*
+- [Why it’s getting harder to kick our fossil fuel addiction](8e9f42bd-b24f-4e12-aed8-5ad54abab8b2.md) · *markets*
 - [Loot, Apple TV Plus review — Maya Rudolph shines in a comedy of adultery and absurd wealth](6342e8ea-af96-4dca-b51c-805df36c752b.md) · *ft*
 - [Toyota recalls EV fleet as challenge to Tesla dominance suffers setback](aab59edd-2a14-409c-8d31-6d64831f633f.md) · *ft*
 - [Top EU lawmaker calls for ‘hard look’ at budgeting cycle as crises test bloc](b00a9225-e4af-4585-88cd-cfc8fe6a5c69.md) · *ft*
@@ -112,6 +117,7 @@
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](04f43e92-6687-47f4-be56-204c17af6e23.md) · *ft*
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](07510408-8a80-489a-9eef-9c8a25e46371.md) · *ft*
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](19f6bbe5-7eb8-48d8-82cc-452575e2d855.md) · *ft*
+- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](1c42188f-da7f-404b-8fd1-c5939986f945.md) · *ft*
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](1f35b1d9-b74e-4661-bcc6-eaa826b251b3.md) · *ft*
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](21177bc8-76fa-4c2c-ada1-8f642f180360.md) · *ft*
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](21886326-4ba7-4bf9-8444-272c955454e5.md) · *ft*
@@ -127,6 +133,7 @@
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](59ed8414-16db-47e7-8c89-df5b7dca3619.md) · *ft*
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](6fb7a71a-36df-41d3-9350-329854c7b3f4.md) · *ft*
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](710c40c1-f912-47aa-b83c-d78675dee5c3.md) · *ft*
+- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](727c9c8c-8438-476b-8685-1473bfff9f08.md) · *ft*
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](7f16a8d7-2783-4c96-b09b-e38b806a0619.md) · *ft*
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](7fef0d62-6ad8-42b6-b343-53051d089c5f.md) · *ft*
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](829f7ec4-b99d-4821-a778-24f2bce99db9.md) · *ft*
@@ -138,6 +145,7 @@
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](96cfe4e5-7911-4114-bedc-de75ee7308fc.md) · *ft*
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](96ebdc21-848a-4413-8ba9-da68f32737f1.md) · *ft*
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](a12d75d7-b58e-4442-81b8-1b984f310296.md) · *ft*
+- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](a44f8274-074d-40ca-9011-5aac7628fcab.md) · *ft*
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](a79319d0-f3a7-4488-ac42-198b2e0a5fa6.md) · *ft*
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](ad660f2f-5487-4da2-81f7-8ca15567467c.md) · *ft*
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](ad928522-41f5-40b3-8532-27ffa242d37f.md) · *ft*
@@ -152,6 +160,7 @@
 - [Letter: Brexit holds warning for Scottish referendum](6c460f0b-03e5-4cea-91eb-2e16707e86e6.md) · *ft*
 - [Letter: Life without full health is still worth living](b729642e-a0aa-41d8-a841-eac6fb8b6a2e.md) · *ft*
 - [Letter: You don’t see Berlin trying to reclaim Kaliningrad](4397fa8d-1e89-4df5-84bb-bc8da98e1f8a.md) · *ft*
+- [FT Crossword: Number 17,129](80492e68-6f8f-4608-bdde-d758c1d8e3ae.md) · *ft*
 - [Sharp rise in energy-related scams as household bills soar in Britain](1e9b355c-89fe-41d8-9375-75cf3fe2f44e.md) · *technology*
 - [UK construction groups accused of ‘bid rigging’ in £150mn contracts](12d42bd3-d136-47a6-bd21-e5517ca3edd9.md) · *ft*
 - [Myanmar junta in ‘serious struggle to survive’ as insurgency gathers momentum](be315fdc-09c0-4714-94a4-dc58d5364826.md) · *ft*

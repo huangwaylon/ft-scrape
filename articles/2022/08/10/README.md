@@ -1,54 +1,122 @@
 # 2022-08-10
 
-50 articles · [August 2022](../README.md)
+118 articles · [August 2022](../README.md)
 
+- [Letter: Steps Britain must take to be a science superpower](a381d403-4fff-483f-af94-04ed1df2f002.md) · *ft*
 - [Letter: Across Whitehall, it’s time to embed climate resilience](84bf5824-784f-4ef1-8abe-bccb8eef851e.md) · *ft*
 - [Donald Trump's Mar-a-Lago home searched by FBI](225cc8bf-282f-4586-b361-07f2603565df.md) · *ft*
 - [PGA can block golfers who joined Saudi-backed rival from playoffs, judge rules](6b874d23-6e44-4dcd-bfb9-43a2b278b8a0.md) · *ft*
+- [‘She is the leader Taiwan needed’: softly spoken president draws China’s rage](9367a1fa-9fe9-4093-91bc-b38b3927484f.md) · *ft*
+- [Taiwan security officials want Foxconn to drop stake in Chinese chipmaker](866467a4-6627-4356-ac46-6ede989f3d66.md) · *technology*
+- [How to break up with your employer](e1f1d497-1735-4bb6-8f2e-d242c023d02f.md) · *ft*
+- [UniCredit’s Andrea Orcel pushes to repair damaged relations with Rome](f2d4662b-0572-417a-8d7d-f12f5202a1c0.md) · *ft*
+- [Elon Musk sells $7bn of Tesla stock ahead of court fight with Twitter](a0463eb2-c4de-4d1b-bb51-043b743d8234.md) · *markets* (equities, technology)
 - [China says military exercises around Taiwan complete](357828f1-10f7-4f6a-9d03-8a167823ffdf.md) · *ft*
 - [Letter: Pius II deserves credit as a social housing pioneer](142d0a79-7ec4-4335-85e7-2749e2c35b13.md) · *ft*
 - [Letter: Europe’s demographic conundrum has an African solution](f1e60756-3c10-49d8-a7aa-893f46c0d2c0.md) · *ft*
 - [Workers halt pension savings as cost of living crisis bites](779cfb06-d21f-4d87-be55-65b3ef9780c6.md) · *ft*
+- [Musician Jordi Savall: ‘The west is an important culture, but not the only culture in the world’](c5146103-f60c-4a5e-b0b4-964e0dcb9048.md) · *ft*
+- [Robinhood suffers harshest hangover after pandemic stock trading boom](926024de-bccb-4371-880c-c198b89e82fc.md) · *markets* (equities)
 - [The unexpected triumph of Joe Biden](2f670481-f8ee-4f2a-83d2-856453d03a87.md) · *ft*
 - [Record outflows from commodity ETPs obscure long-term demand](34293dd1-c5b8-45f8-8e1b-2d04fcf90eb9.md) · *markets*
+- [FBI raid adds to Donald Trump’s litany of legal woes](b844848f-fdd8-47c9-a9a7-dbba4133f503.md) · *ft*
+- [Why VC funding is drying up](7cbae3f3-8197-4816-aba8-860cac76cbb4.md) · *ft*
+- [The glutted market for literary prizes](d7142625-c022-4fe9-a52f-80af7ac3220f.md) · *ft*
+- [Global supply chain pressures are easing — for now](be2d3517-ce0b-404c-994a-3ef05dc95d5e.md) · *ft*
+- [Wildfire season: How to stop California burning](8f007a59-211c-4c0e-a4f9-f3d52427b90d.md) · *ft*
+- [Are you heading for a financial car crash?](adb6a811-292b-4e26-821a-f76492c92ecb.md) · *ft*
+- [Why criticism of the Bank of England is largely misplaced](6cb2f6ad-575e-429a-b637-2adb08f53665.md) · *ft*
 - [Investors watch for cracks in US consumer loan market](3c2ffb58-b168-4b96-8819-21581d6de65f.md) · *ft*
+- [Curator’s pick: Munch’s ‘Melancholy’ at London’s Courtauld Gallery](b9cd084b-02fb-4c3c-96ef-cc844cd6f7d8.md) · *ft*
 - [US inflation eased slightly in July on lower petrol prices](9d0cc752-9e65-45aa-8fc2-de0999cf632d.md) · *ft*
+- [Wheels in the wild: a bikepacking trek in Kyrgyzstan](064ef8f6-dad6-4099-8ea8-e53b0d94e9b0.md) · *ft*
+- [Corporate America fumes at Biden’s economic package](2fb3cf1f-3003-4856-8e4c-8fd3663ea329.md) · *ft*
+- [Why VC funding is drying up](27475580-230f-4581-8b50-16f8aafe4a4e.md) · *markets* (technology)
 - [Italy’s plans to kick its Russian gas habit run into local resistance](5b68c3d1-3c1b-44ed-9176-814a7c649d17.md) · *ft*
+- [Nasdaq rallies more than 20% from recent lows after US inflation eases](85cba5cc-41a0-4898-af9c-7276e4511d51.md) · *markets* (equities)
+- [Meet the new taxes](4d10e39b-d47a-411c-be37-6380b0cd3160.md) · *unhedged* (markets, equities)
 - [Investors shun Pakistani bonds over rising default threat](3ac18027-1d91-478a-940f-863ba35c5d8d.md) · *markets*
+- [Corporate America fumes at Biden’s economic package](81deb0a5-7488-4b73-bd52-7c5dc47f5464.md) · *ft*
+- [Norway’s unexpected energy crisis](99b698e9-5a82-4988-9d4c-f76ba63564eb.md) · *markets*
 - [Prudential hit by China’s zero-Covid policy](0c3f71e4-fd1d-481e-956f-85a8f528625e.md) · *ft*
+- [Further reading](8e88d81a-d85c-461a-9e16-bcaaea1b5c5a.md) · *alphaville*
 - [Tui suffers third-quarter loss after flight disruption](a9702336-df9e-4e4a-b66d-32f886c36dcc.md) · *ft*
+- [Vestas hails US clean energy subsidies as breakthrough](aafd2ffe-bd13-4979-9ff6-852da9ab99c1.md) · *ft*
+- [Aviva promises share buyback after boost from rising interest rates](bb45fec0-9920-41ed-ace0-6e1947cf953a.md) · *markets* (equities)
 - [Recep Tayyip Erdoğan’s risky double game](4396688e-f8a5-4930-989c-ae7d9c3fe733.md) · *ft-view*
+- [Baillie Gifford has thoughts on stock selection versus natural selection](16c3f60c-5d16-4971-b66f-dcbca5f7db75.md) · *alphaville* (markets)
+- [Sour-and-hot silken tofu with avocado — a Fuchsia Dunlop recipe](4bf853a6-1409-4865-a880-9495e954a644.md) · *ft*
+- [How I learnt that fitness is a feminist issue](40f5523c-739c-4180-8205-65af3fea29e3.md) · *ft*
+- [This political veto on City regulation can only end in trouble](1a0462c8-00d6-4a4f-8d28-ff293b361343.md) · *markets*
+- [Royal Mail warns on ‘material’ UK losses if strikes proceed](d979deae-7c84-417f-a1dc-a8fc568c666f.md) · *ft*
 - [Chicken rice: Singapore’s cooks suffer an unclucky setback](4bd7e1db-d5e0-4d79-b235-3c978dcc5648.md) · *markets* (lex)
 - [Big in Japan Inc: environmental pressure](3a76c86d-de93-4f10-ad4c-517ac0cd958c.md) · *markets*
+- [Chinese technology in the ‘Internet of Things’ poses a new threat to the west](cd81e231-a8d3-4bc0-820a-13f525a76117.md) · *technology*
 - [Cathay Pacific delivers upbeat outlook despite $637mn first-half loss](33d01bb5-3a38-49b3-9bdf-4c65e06f8d50.md) · *ft*
 - [SoftBank set to post $34bn gain after handing over Alibaba shares](51a18899-a47a-45e2-bf6c-8d454a1d6465.md) · *markets* (equities)
+- [Japan’s prime minister reshuffles cabinet as approval ratings fall](dd31607a-c83c-4ede-9c34-ee0293bf23c9.md) · *ft*
+- [Tory terror spurs new war with the state](4ef1ca40-7735-47e6-a379-42e3d080c791.md) · *ft*
 - [UK to ‘urgently’ offer polio vaccine booster to children aged 1 to 9 in London](0af50308-b845-4dd0-b07b-cc2e382aca56.md) · *ft*
 - [Aviva: insurer strides ahead, defying inflation with better returns](792d614a-e693-4d96-94e3-e51bc8bf2df8.md) · *lex*
 - [Nope, review — audaciously weird spectacle is Jordan Peele’s most supersized film yet](604512d3-cef0-42a5-a284-afab2deff7c5.md) · *ft*
+- [SFO secures conviction in £100mn litigation finance fund fraud](f90cbc50-c3ef-4bee-8105-bd193108ffbf.md) · *ft*
 - [Germany is now the fulcrum for Vladimir Putin’s pressure](38f7bc22-741e-4412-bc82-7a4654c829e2.md) · *ft*
+- [Jim Cramer: an apology](3d1601e0-62b5-4cd5-b298-67f6f1f43669.md) · *alphaville*
 - [What the collapse of Missfresh means for China’s tech sector](289defe1-ba14-439c-896e-6b36ed36e5bf.md) · *technology*
 - [Rhine/drought: low water levels will parch the German economy](33964926-d171-4833-ad87-6355c9058417.md) · *lex*
+- [Psychedelics are the latest employee health benefit](e17e5187-8aa7-4564-9e63-eec294226ef9.md) · *ft*
+- [Auto-erotic passion and chip-shop romance at the Traverse Theatre — review round-up](2a836e6e-58a5-46ad-9460-0ce0928bc577.md) · *ft*
 - [Food & Drink mini-series: Jancis Robinson on wine trends](1b758e05-e3d1-45ae-b345-b15c1ec763a1.md) · *ft*
+- [Why the Fed is to blame for the boom in zombie companies](f12137fe-0411-4044-8940-61f9e56c179d.md) · *ft*
 - [EU to end scrutiny of Greek economy after 12 years of turmoil](b41ba724-4a20-407c-8bc2-e57351e65472.md) · *ft*
+- [Hungary oil group pays fee to restart flow of Russian oil through Ukraine](286bc482-2955-4cb3-a03b-fd9dabe0c796.md) · *markets*
+- [Inflationary pressures ease in US and China](8e1ab549-7cc2-46ea-8ad4-27e762fd2bea.md) · *ft*
+- [Elon Musk/Tesla: defiant CEO’s share sale is pragmatic move](91edfd6e-a733-4cd9-9f57-8f13aebb4eb8.md) · *lex* (technology)
 - [Wellcome vows action to counter its ‘institutional racism’](fe87f456-4972-47da-beb3-f88f3d0f4620.md) · *ft*
 - [US charges Iranian national with plot to murder John Bolton](91743387-65ac-438c-a433-1685f80cda86.md) · *ft*
 - [FirstFT: US petrol prices fall below $4 a gallon](93205957-afe6-4249-9aa6-e43eacda784c.md) · *ft*
+- [Japan’s online shoppers call time on spending spree](0845366d-b988-4416-a334-3653326c0ac6.md) · *ft*
+- [Semiconductor stocks: slowdown will not undercut US manufacturing plans](c6acf9f3-7c3a-462d-9e77-ba7ae105c6ae.md) · *lex* (technology)
 - [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](02dc8b67-4520-4762-a64e-07bb8d82c7cd.md) · *ft*
 - [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](0b54327a-709c-45b3-a388-b43b881bac62.md) · *ft*
 - [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](0e55b95e-21b4-4f39-be9d-e7681f3cd927.md) · *ft*
 - [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](1367f1a9-e7e1-488c-9e86-51a520a0c5ee.md) · *ft*
+- [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](165e6294-1667-4346-b8a2-3b6657f40c92.md) · *ft*
+- [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](1de49930-712b-4eb5-a63a-1771432a0a3f.md) · *ft*
+- [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](2385991c-9c05-4f03-a5de-86951c7be885.md) · *ft*
 - [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](300b82df-4505-45a3-8022-8a7dd2b25d4b.md) · *ft*
+- [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](3037235d-f3c4-4663-b6bc-6c060226cf22.md) · *ft*
+- [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](3186d275-c4b1-4059-a960-400ab7ee213d.md) · *ft*
 - [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](338d8319-e6b0-4a60-bb5e-ca0c1a3b9546.md) · *ft*
 - [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](3e20559d-c054-4255-b213-f149d087fe11.md) · *ft*
 - [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](4d391134-de55-4507-ae63-78bc997238f5.md) · *ft*
 - [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](53f1e43e-7fd6-4526-9971-ac4fdcb86826.md) · *ft*
+- [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](5d847b7a-ddc9-419c-b4d9-217d24c597f2.md) · *ft*
+- [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](62500b8b-a4f8-4eb9-bfc1-360753bc4f42.md) · *ft*
 - [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](6275e921-27af-43a6-b410-56a748d442a2.md) · *ft*
+- [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](716ee388-b7cd-44da-b08c-2e608b9a8656.md) · *ft*
+- [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](885d85bc-e9ac-487c-9ba0-32710f6e6def.md) · *ft*
+- [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](9535cb70-35c5-4ebc-b065-076abac3d3fc.md) · *ft*
 - [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](9afd2fce-a282-4fa6-930e-ed725becaa25.md) · *ft*
 - [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](9e4a4a9f-78aa-4781-99e2-f04aae864447.md) · *ft*
+- [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](a57f7eec-164b-41c3-817a-5e9ecd6263dc.md) · *ft*
 - [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](a855d201-87fa-4176-95ca-20c8fbbacdf3.md) · *ft*
+- [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](aaca5073-b313-462f-a6bf-3092034ed9e5.md) · *ft*
 - [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](abe11dda-a515-4689-a23c-8702356c120d.md) · *ft*
+- [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](c76e7d8b-c00c-4ee2-be1a-5fff7388a3a3.md) · *ft*
 - [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](c99c6460-1c42-4c4f-8977-297164360401.md) · *ft*
 - [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](cb45cfee-f7fe-4a44-aca9-47d852860772.md) · *ft*
 - [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](d387d183-cb4f-41b1-92d7-930ea71a0b30.md) · *ft*
+- [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](d4f67bed-4d91-46ac-acb4-331b4aff0edf.md) · *ft*
+- [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](d88300a4-ff96-4a88-9dca-50a71e2e449b.md) · *ft*
 - [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](dbba1efc-9317-4592-b40b-b864f9a3317f.md) · *ft*
+- [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](dd6f25fe-2eac-4508-8a61-5d3143b3987e.md) · *ft*
+- [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](e08c8e12-797d-4bb2-b7ec-040ed61ac5a4.md) · *ft*
+- [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](f107f875-6bb3-4eb8-9a2a-a842305cd626.md) · *ft*
+- [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](f8d62ade-36d8-4493-97cc-e42b50b10def.md) · *ft*
+- [Live news updates from August 11: European electricity prices hit record high, Argentina lifts rates to 69.5%](f8eb6599-71d8-4ce9-b59a-341c1f1ba14c.md) · *ft*
+- [Letter: Don’t bank on NHS reform](801142d8-f4a6-461c-9d07-61ccba9bf507.md) · *ft*
+- [Letter: Higher rates can avoid rocketing unemployment](a6f43694-a064-493e-8cd1-7518eef6888e.md) · *ft*
+- [Letter: This is what the China-US communiqués did not say](9f5ce38f-56c0-474a-a0e0-26bdccec613c.md) · *ft*
 - [Letter: How Lukashenko bullies Belarus trade unionists](7d7d73fa-94f2-4264-acc0-41bde7d1dc7a.md) · *ft*
+- [Letter: UK reliance on the charity state is an indictment of Tory rule](7e2fd061-5475-4082-9339-f94e45854600.md) · *ft*

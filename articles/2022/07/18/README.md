@@ -1,8 +1,9 @@
 # 2022-07-18
 
-124 articles · [July 2022](../README.md)
+136 articles · [July 2022](../README.md)
 
 - [Japan struggles with self-regulation during crypto meltdown](75a05077-6ac8-4365-a8c5-28fc8928b505.md) · *markets*
+- [Letter: Retain industrial feedstock while aiming for net zero](8aecbadc-ed30-4928-8d71-6d04b597826e.md) · *ft*
 - [Letter: UK steelmakers need help to save and create jobs](21f032a1-97da-42ef-b9fd-7ab3b7c97bbe.md) · *ft*
 - [Property developers bet on City of London’s appeal with new towers](1d95f26b-10ae-4104-8f6e-8f9c2a904ab1.md) · *ft*
 - [US companies’ confidence in the UK slips, survey finds](01deaee7-e893-4b8a-a8df-a1fc017e163c.md) · *ft*
@@ -26,6 +27,7 @@
 - [Colombia and Venezuela poised for a reset of relations under Gustavo Petro](6056a67e-0873-4960-b46e-3ae25a7c44e4.md) · *ft*
 - [Russian supply concerns weigh on plane makers’ Covid recovery](b5da8c82-e08f-4a37-8194-8c478ae861ca.md) · *ft*
 - [Airbus climbs past Boeing in single-aisle market share](c08642f5-3aa3-447b-9028-c1c84b8e10fe.md) · *ft*
+- [A gustatory trip to Paris with chef Ollie Dabbous](a4031bc2-2954-4ced-8192-89e189190741.md) · *ft*
 - [My Mother Made Me — tender podcast captures conversations between parent and child](331d9b63-3220-47a1-9d4a-f3760a082a91.md) · *ft*
 - [Chief sustainability officers prosper as ESG risks mount](918fee50-5c3c-46eb-af6b-41f2d4393307.md) · *markets*
 - [Here’s how to solve the productivity paradox](1c7bba9f-4e01-4e54-921b-198369f25950.md) · *technology*
@@ -39,7 +41,10 @@
 - [EU to close sanctions loopholes amid looming Gazprom deadline](64eaccdc-871b-427d-8ba0-fabcc2bfa6e2.md) · *ft*
 - [Asset Management: Pimco’s Manny Roman: ‘I call that generational luck’](7892b5bd-610b-4bfe-bd91-9f252e3850ba.md) · *markets*
 - [The great squeeze](c6754739-9c2e-4854-b568-435ab2d1e529.md) · *unhedged* (markets)
+- [Direct Line issues profit warning as inflation pushes up claims costs](806732c5-0f90-4270-8571-6a28a376f445.md) · *ft*
 - [LV’s Mark Hartigan quits seven months after failed Bain deal](2495e183-7e2a-4d3c-a9e6-29491df41e16.md) · *ft*
+- [Further reading](c25e26a7-df3c-4f6b-a419-937f9fa9b3cb.md) · *alphaville*
+- [US stocks retreat as Apple reported to be slowing down hiring](8e43c455-e8d3-484f-afff-d7d6e8f6a8da.md) · *markets* (equities)
 - [Swiss investment group GAM issues profit warning](202ae637-4454-4763-a601-719df87f8105.md) · *markets*
 - [Euromoney accepts £1.7bn private equity offer](af87ae1e-8aee-4ca3-abef-bd9113016fb5.md) · *markets*
 - [Race on the right fires up as Kemi Badenoch battles Liz Truss](1f9e5d8e-2a65-49d3-ad79-e2fa6e9c3694.md) · *ft*
@@ -73,6 +78,7 @@
 - [‘Climate change shoved in our face’ — Europe wrestles with heatwave and forest fires](6e52be5f-4091-4b38-8156-9e3e7f4e4bf3.md) · *ft*
 - [UK to fly supersonic prototype of sixth-generation fighter by 2027](ab973924-6582-4a50-8310-b001886428b8.md) · *ft*
 - [Goldman Sachs: caution abounds both internally and externally](93c57154-970d-4466-a090-8e03e30cb1dd.md) · *lex*
+- [US chief medical adviser Anthony Fauci to step down in Joe Biden’s first term](641643d5-4934-4649-a67f-04fb75979f8e.md) · *ft*
 - [Suncor: Elliott sees value in Canadian oil sands](8f2dabf1-c2e6-48dc-b2e4-eb6f1cb51e07.md) · *markets* (lex)
 - [Trade unions prepare for strike action over UK public sector pay](8dac1948-dd32-4603-9ec2-eea9b6c5f7c3.md) · *ft*
 - [Britain feels the heat as it braces for record 40C temperatures](5fc8f41e-c66d-44cd-9abe-803d1008feaa.md) · *ft*
@@ -87,6 +93,10 @@
 - [FirstFT: Goldman Sachs warns of job cuts](7ee7edb3-1f1e-4f86-a76d-756144569c95.md) · *ft*
 - [UK chancellor sets out commitment to tackling inflation](88057939-af8a-4484-a4b4-8208ba873c9c.md) · *markets*
 - [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](0387bd5d-198f-45ea-8f9c-44996d4a7d1c.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](16df68a2-5762-43f0-ab68-316dbd417421.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](1cd58db3-c75f-44da-8446-be8ccb151d65.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](20c8b5e7-e98a-494e-bcad-fc5dd2b35899.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](2fea4048-5e0c-41aa-995f-c7e4ef86e2e8.md) · *ft*
 - [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](34860216-2cb3-41e4-8e6b-bd51927e8495.md) · *ft*
 - [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](3c3400c8-3041-40f0-bd63-b612a1352210.md) · *ft*
 - [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](47bef494-277a-4813-9dc5-1b1081b18f7e.md) · *ft*
@@ -101,6 +111,7 @@
 - [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](6237cb2f-6ee8-465c-b438-743d707367a1.md) · *ft*
 - [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](64996c3a-01cb-49b2-9e0b-c2d33c7ee9c6.md) · *ft*
 - [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](6c6b2c25-d145-4d46-b747-23b600ce47d2.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](77d624d0-59c6-4c08-8875-064944fdb405.md) · *ft*
 - [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](881bffe9-e5f8-484e-9e87-32d0f12ade75.md) · *ft*
 - [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](8bf4b064-3ad1-4264-8bfe-7f9ad84c9ded.md) · *ft*
 - [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](8e4d4d5c-f064-4234-807a-891f0846a177.md) · *ft*
@@ -108,6 +119,7 @@
 - [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](945d38a9-6895-4804-99b1-16870c1dd17a.md) · *ft*
 - [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](9ccddf82-7b47-4388-b046-25f0c928896f.md) · *ft*
 - [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](a687a2c4-d9e9-4a9a-a374-6c872dd44ae9.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](b5d8d065-e65c-4dbc-9440-e79bd0cd01e9.md) · *ft*
 - [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](b6e96842-eea2-429b-a2d9-f312dac7ce8e.md) · *ft*
 - [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](bc3669a0-ebed-42a4-b9c8-915e6373fd3a.md) · *ft*
 - [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](bea30735-e809-4879-b317-0171712cc8bc.md) · *ft*

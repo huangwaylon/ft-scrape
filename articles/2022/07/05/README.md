@@ -1,6 +1,6 @@
 # 2022-07-05
 
-141 articles · [July 2022](../README.md)
+142 articles · [July 2022](../README.md)
 
 - [Foreign investors dump record $33bn of Indian stocks since October](64f98078-da93-4068-95c0-7dea4b18475a.md) · *markets* (equities)
 - [Chinese property developers accept garlic for homes in market crisis](2eef1d78-3c38-4065-b6dc-a8ba061d3483.md) · *ft*
@@ -31,6 +31,7 @@
 - [Why groupthink might be a good thing after all](f59cd53b-c5ff-494a-b776-defb0cf4cfff.md) · *ft*
 - [Repeat: I lost £17,000 to a fraudster](b3a21b85-cef0-4f1a-8f69-b9178c3dd7f7.md) · *ft*
 - [Martin Wolf: are we heading for a global recession?](1b26e7cb-2f0e-4bdf-8168-66f0e993c571.md) · *ft*
+- [How a £15bn KKR deal blew up](afc2ecad-355e-4545-91ec-3a96cda17eb7.md) · *ft*
 - [EU catch-22: climate action vs energy crisis](1c41322c-9ef6-4a42-bda1-d7b2d6fe4325.md) · *ft*
 - [Warren Buffett-backed Chinese group BYD overtakes Tesla in global electric vehicle sales](b600a20f-562e-4b4d-bf45-c32e8a0dd03a.md) · *ft*
 - [Oil refiner Varo aims to stop selling carbon products by 2040](4637e9d7-b8cf-47fe-a64a-1eb008a54add.md) · *markets*

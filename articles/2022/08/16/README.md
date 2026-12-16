@@ -1,40 +1,102 @@
 # 2022-08-16
 
-36 articles · [August 2022](../README.md)
+98 articles · [August 2022](../README.md)
 
+- [Third Point/Disney: Loeb needs to have more faith in the Magic Kingdom](18dd5a28-aa78-4f9a-bc90-c448d56e2cf7.md) · *lex* (technology)
 - [Heatwave giving way to storms](fbc0601c-578f-43ad-abb7-5306872ed364.md) · *ft*
+- [Apple tells employees to return to office 3 days a week from September](b8080070-4c41-4193-8382-4f5c8e9c5097.md) · *technology*
 - [First grain ship to depart Ukraine since war appears to dock in Syria](85a80cfc-79c4-4ec9-9a79-23014f1f30ca.md) · *markets*
+- [BHP announces record cash return on surging coal prices](758dfb31-7e44-4049-ab65-81614505bbf4.md) · *markets*
 - [The energy price cap is a relic of another era](02089d0c-22b8-4962-9a7b-82772d3d2684.md) · *ft*
 - [Calls for overhaul of Northern Ireland peace deal to end Stormont stand-off](38e764c3-ac32-4005-b260-acdf27f1dc02.md) · *ft*
+- [A sceptic’s guide to crypto: boom and bust](2252cc78-85c0-4f29-bf3f-361d3c796b03.md) · *markets* (technology)
 - [Hedge fund Elliott dumps SoftBank stake after souring on Masayoshi Son](f9d0c388-9cda-4377-9694-f607d86b5591.md) · *technology*
 - [Brazil’s other deforestation: has the savannah farming boom gone too far?](c70e8db4-11c4-42b3-808d-016e413253cd.md) · *markets*
 - [Ireland’s banks target ‘once in a generation’ growth opportunity](c11421ff-5f85-48d4-b93d-1b6b0dc48185.md) · *ft*
+- [Battle over engineering company turns spotlight on Nintendo’s family office](493efad8-b4bb-49d7-ab95-5ec571d0d34e.md) · *ft*
+- [US junk bond market in powerful rebound on easing inflation worries](f3cd7b98-eec0-44b1-8060-af543ae59361.md) · *markets*
+- [Dua Lipa, Cynthia Nixon, Karla Welch and others share their summer skincare tips](f887c564-fa16-4b38-b14e-c0412d2d8817.md) · *ft*
+- [It’s not always the perpetrator who pays for sexual harassment at work](e142791a-8ef4-4f1c-9ac8-3106371ca60e.md) · *ft*
+- [Pound still suffers from the UK’s weak economic outlook](8f2e8bac-b89d-4064-8b27-9cd8531330e4.md) · *markets*
 - [Americans keep foot off accelerator despite falling petrol prices](c6690147-7cd0-4949-84ad-784089dc89d5.md) · *markets*
 - [Scottish Ballet’s Coppélia turns doll maker’s dance classic into AI parable — review](4ce72a50-d8b2-40ee-9876-1cd135e99641.md) · *ft*
+- [Private equity: from cutthroats to frenemies](ffc2ec50-0518-4738-9928-6bea800ed1ab.md) · *ft*
 - [Best of Money Clinic: Could you retire in your thirties with FIRE?](7cc0e337-2112-4467-8d99-4d9c0c6ef7a0.md) · *ft*
+- [The Real Special Relationship by Michael Smith — spies like us](da343efb-931a-48c6-8695-3fe3bfa8566e.md) · *ft*
+- [China property stocks rally on hopes of relief plan](0b21a9c6-2fe0-4857-a910-99f2c536c449.md) · *markets* (equities)
+- [Liz Truss’s inflation mandate](151a5002-8445-4f59-b621-050923817a97.md) · *unhedged* (markets, equities)
 - [A sceptic’s guide to crypto: boom and bust](e6c06bea-f026-4bd5-9f5d-57443821c168.md) · *ft*
 - [Amazon accuses FTC of harassing executives including Jeff Bezos and Andy Jassy](c97e5a4d-8c90-4cdd-b1f2-7c23d4bef431.md) · *technology*
+- [Scott Morrison accused of undermining Australian democracy with self-appointments](786bef69-ddb9-4f63-b733-d0a384bbc758.md) · *ft*
+- [Further reading](daa3952e-5aea-4468-9cc5-eee52fed0c3d.md) · *alphaville*
+- [Labour’s energy plan is politically potent but has holes](95b86a35-d8a3-4b81-82c6-c02a8bea46e5.md) · *ft*
 - [Ted Baker recommends cut-price takeover offer from Authentic Brands](7edb5fe6-558b-449e-a2be-c1692df585ad.md) · *ft*
+- [Liz Cheney ‘thinking about’ presidential run following primary loss](86e5bfc4-8cb7-481e-8af3-f8ac7cb1cd4c.md) · *ft*
+- [Tiger Global’s next big thing: potatoes](59d1a815-a25d-46cc-8d9f-20920287dc50.md) · *alphaville*
+- [An architectural guide to Toronto](34ff6d18-cf57-4053-a44f-983866bce241.md) · *ft*
+- [Alex Mashinsky took control of Celsius trading strategy months before bankruptcy](43d4fb5d-72a1-468c-aac8-9e11c4693f4e.md) · *markets*
+- [Surge in Turkish exports to Russia raises western fears of closer ties](caee1ae3-41c5-4c85-8d66-a8d3eea3112d.md) · *ft*
 - [German recession fears deepen as economy is hit by ‘perfect storm’](1866837c-b3a3-47c9-859c-706885f9c919.md) · *ft*
+- [The People Immortal by Vasily Grossman — Stalin’s shadow](e950ebd3-89b6-439b-8b51-76f831bb19f0.md) · *ft*
+- [Gaming’s loot box — the slippery slope of paying for rewards](e084de69-26bc-4847-bfeb-0ae9ae776902.md) · *technology*
 - [Scientists vow to bring Tasmanian tiger back from extinction](60ef876f-5b83-43d5-bf32-ea102e542545.md) · *ft*
+- [Competition watchdog closes leasehold probe into Barratt Homes](8d43d247-9fee-4c5d-96cf-ff3e29bbeb03.md) · *ft*
+- [Anshu Jain, banker, 1963—2022](98faea55-fe89-422b-b942-657894225994.md) · *ft*
+- [Space co-operation offers the prospect of warmer EU-UK relations](7f67fcaa-bbb0-4601-a09a-a78c713bfc6d.md) · *ft*
+- [Reggae legend Burning Spear rolls back the years — review](c0ed0283-aa4b-400a-a4b3-6887e7e38403.md) · *ft*
+- [Uzbek chess coach reveals secrets of Olympiad gold](6999d501-a4b4-4184-b1a8-5b7b6c6e6251.md) · *ft*
+- [Liberals must overcome their aversion to conflict](8700151d-eaff-44bd-a6ec-aea1895db361.md) · *ft*
+- [Walmart and Home Depot ease fears of recession even as inflation persists](331a22d4-022e-4639-8ba8-354a6a23c038.md) · *ft*
+- [Central bank independence is on the decline](9bb08941-a091-446b-a048-c6a981af8bea.md) · *ft*
+- [Russia blames ‘sabotage’ for explosions in northern Crimea](3fc946b8-3b1e-4e47-979d-b0ded3d1e95b.md) · *ft*
 - [Tory leadership policies: where do the candidates stand?](f9354505-a692-4640-aec1-1e38c5d2f14d.md) · *ft*
+- [Philips chief exits in wake of fallout from medical device recall](9a7ef721-6c05-4ddc-b4e3-805a503088e7.md) · *ft*
+- [EU weighs up Iranian response to ‘final text’ on nuclear deal](b0538fb0-d083-4cbd-84e0-c2499d4a3b96.md) · *ft*
 - [Darktrace/Thoma Bravo: cash bid would chase away the shadows](e701c13b-5214-4313-82f0-2cba5efdc4a2.md) · *lex* (technology)
+- [Contract bridge: Superior contract requires correct play to yield advantage](0634c7f2-1d85-45d4-b4db-ad56221be314.md) · *ft*
+- [An evening of music about mortality at the Ruhrtriennale](b3ff1ce9-1855-4128-9cd4-5be6892d35a2.md) · *ft*
+- [Sovereign debt architecture is messy and here to stay](b7133f4e-797f-4c25-b70b-346fa8870478.md) · *alphaville* (markets)
 - [Attack on Salman Rushdie underlines threats to free speech](1c56cf70-b32e-43b6-8c27-9315a1bb2dfb.md) · *ft-view*
+- [Hot property: five homes for sale in Edinburgh](8386bd92-3351-442a-88bd-0ab8672cc549.md) · *ft*
+- [Raila Odinga rejects William Ruto’s victory in Kenyan presidential election](1abc9fbe-8395-4ac4-8a85-65426a51223d.md) · *ft*
+- [Walmart: bargain bragging rights will help store chain as inflation rips](a072d958-10cb-4f60-a8f2-00df0bc8d34d.md) · *lex*
+- [AstraZeneca sues former executive over move to rival GSK](66cc50a5-fafa-48cf-8cac-b03042791e9b.md) · *ft*
 - [Calls mount to scrap annual rail fare rise in England](c64910de-c1d2-4ade-8f06-96de6bad050f.md) · *ft*
+- [Ruto’s victory points to a new post-ethnic politics in Kenya](fad67605-271a-4549-9485-3569e2e9efb8.md) · *ft*
 - [Gas markets leap on both sides of Atlantic as traders search for supplies](64e9bbdd-e3ec-4044-81d3-adb5d0eda6e9.md) · *markets*
 - [Ministers ask court to keep sections of Rwanda rights document secret](2f1fce22-03ad-441b-bd28-4904686fa8c0.md) · *ft*
+- [Harvard to offer free MBA tuition to lowest-income students](3b5549f1-f714-4add-abb9-fe0acf5d5c03.md) · *ft*
 - [Container shipping’s tonnage tax trick](002e4a91-a4b5-4ef8-bf53-f61374f7fda3.md) · *alphaville*
+- [UK launches legal proceedings against EU over access to Horizon programme](bb67ace1-fa7c-41bd-ae40-362feeabb023.md) · *ft*
+- [FirstFT: Liz Cheney loses primary as Trump’s purge of critics continues](e668027b-3fdd-40a9-9fd2-bed97d77e8af.md) · *ft*
+- [Stuck in Sihanoukville: projects grind to halt in Cambodia resort town](403e64e9-8608-4971-84e8-1bbe1cf39175.md) · *ft*
 - [Best of Working It: Is it time to be open about pay?](237d2f53-e104-466e-bdb0-66066f2584f1.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](02904bf1-6446-4c5d-8f1f-ee93e0f0d141.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](0fbdc8db-3462-4ca3-b613-b9a714c6e1f5.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](12c056d0-9abf-44f4-b926-3baf757e128b.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](232f0871-2ee6-4b8c-8e41-928a824749ed.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](306bf805-8bbc-45d4-b672-d0889d4badac.md) · *ft*
+- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](3755a31e-45b7-4b02-9322-79c33636d417.md) · *ft*
+- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](489dbc12-d073-45fb-91c6-9bd64a58dbd0.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](4fccd716-7e9a-4193-aa71-34364eae068a.md) · *ft*
+- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](53b316f7-0f9d-4f38-9a78-ad34c11223dc.md) · *ft*
+- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](7a55c5ca-b87e-4566-bf2e-315eff007eb8.md) · *ft*
+- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](83c68d63-9447-41d8-97b7-f987245ec1d3.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](9feaa863-e937-45c9-ae21-6506047de4c0.md) · *ft*
+- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](bc44852c-232d-4a2e-97d0-185186b6d51c.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](c026d627-1b8f-4907-9f92-258cc01acb2a.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](c0c4e697-97d2-42b5-b5d3-37a2ef02091e.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](c3890d2d-4c06-4359-91f0-367f86152007.md) · *ft*
+- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](e0c41c57-4dbd-46b0-ac31-0a54d36df525.md) · *ft*
+- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](e13e3221-0790-4c69-a823-4f38f4d1d9df.md) · *ft*
+- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](e510da16-8ca3-4283-913a-66a888f8ac03.md) · *ft*
+- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](e5aa43af-fef8-484d-864f-7f40c17275bb.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](eda780d3-265d-4d80-a28e-e291051ed5ee.md) · *ft*
+- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](f5b98507-0c08-4997-a53d-d6bf578b6493.md) · *ft*
+- [Letter: The City must do more to avail of Brexit freedoms](77b952e7-e9f6-4573-9507-5d0f0a89d531.md) · *ft*
+- [Letter: Drax will keep the lights on, whatever the weather](d32c02c4-ea7b-4b9b-9a10-a8f6a63952bd.md) · *ft*
+- [FT Crossword: Number 17,175](4e9f5d08-f347-4afb-a122-908ff42dd37b.md) · *ft*
 - [Letter: Here’s one idea for how to lower UK energy bills](4879c8b8-8f95-46ef-9bd2-fc6ce8fbf44b.md) · *ft*
 - [UK hospitality industry loses nearly 200,000 overseas workers](027ea2e9-d6c3-4a18-a735-87f92ace95a4.md) · *ft*
+- [Beijing is tanking the domestic economy — and helping the world](3ac0e731-ce11-4f1d-94fa-deda8b27322c.md) · *markets*
+- [UK’s young adults spending more time on TikTok than watching TV](4a2f2ad8-7633-4bd7-9300-988f699dfbc9.md) · *technology*

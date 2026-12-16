@@ -1,6 +1,6 @@
 # 2022-07-17
 
-71 articles · [July 2022](../README.md)
+82 articles · [July 2022](../README.md)
 
 - [China’s growth hopes rest on troubled local government financing vehicles](046ee12c-d15e-4f75-b66a-bc3a70cd4fc8.md) · *markets*
 - [The sultan, his family and a $15bn dispute over oil in Malaysia](0f4b655d-ef28-446a-8e3c-37090ef138da.md) · *ft*
@@ -10,8 +10,10 @@
 - [‘A whiff of Woodford’: how Jupiter’s Chrysalis came unstuck with unlisted companies](ca73a4cb-e1de-454d-a309-5fa1064070c4.md) · *markets*
 - [Central banks embrace big rises to bolster currencies and fight inflation](d189b2f2-808a-4a9b-a856-234181f98c2f.md) · *markets*
 - [Compelling cultural happenings for Italophiles](1c48cc99-1723-421e-a8e9-5441909bb499.md) · *ft*
+- [Land grabs: governments seeking food security sow the seeds of discontent](e363e05c-a8ff-4278-ba98-fedfc9934802.md) · *lex*
 - [Italy still needs Mario Draghi](5e8015e4-1a38-4da7-abbf-9b54a28aacb0.md) · *ft-view*
 - [Hunter Biden steals Hillary Clinton’s crown as US conservatives’ enemy number one](e15e1c54-aa85-4583-9b7d-bde501629264.md) · *markets*
+- [US defence industry boss calls for clarity on what arms Ukraine needs](0f987ebb-963b-4702-b3b5-ea0336785bab.md) · *ft*
 - [Truss attacks Bank of England’s failure to tackle inflation](13422933-4829-453a-891a-26ffd8359c6b.md) · *ft*
 - [A German gas crisis will cause jitters across Europe](3458db6f-66f2-48ee-b344-0d1930204b07.md) · *ft*
 - [European Investment Bank pledges to cut spending on roads](dafb2ff8-1c48-4088-a808-89417ef4b4d8.md) · *ft*
@@ -21,6 +23,7 @@
 - [Sri Lanka opposition leader calls on IMF for ‘humane’ treatment](1888e903-ea07-4540-a997-7b0de5501029.md) · *ft*
 - [Starbucks examines sale of its UK business](bf998a33-d2cf-477b-abbb-bf4fc659cfc5.md) · *ft*
 - [China’s zero-Covid policy has had a severe impact on its stock of global talent](fef5a71d-8a19-4f65-804e-42bfb02af083.md) · *ft*
+- [Met Office raises forecasts as UK prepares to swelter in record temperatures](c289312d-bfa4-431a-bd0f-c7f8e3c3d265.md) · *ft*
 - [Investor in Oxford university spinouts raises £250mn](9ba99519-6545-495f-98d4-8a3cd9b85070.md) · *technology*
 - [Politics class: Abortion law: Roe vs Wade and the US constitution](ec3d9f57-f415-459d-a5df-bfae1b8d756b.md) · *ft*
 - [Hungary optimistic on €15bn EU funds after pledges on energy and corruption](c8b56137-f769-451d-8408-928767652897.md) · *ft*
@@ -29,6 +32,8 @@
 - [Bank of England battle looms over plans for second ‘Big Bang’](89c5979f-dda3-49cd-be6d-6f737b067111.md) · *markets*
 - [Tory candidates united on tough stance towards public sector pay](511cf752-0ae5-4def-92a1-13fdd9cc5b63.md) · *ft*
 - [PwC set for record revenues as it rejects audit and consulting split](8eaa2a28-9b76-477a-9999-a837b2934d44.md) · *ft*
+- [Volodymyr Zelenskyy fires security chiefs over ‘treasonous’ officials](07399198-76d8-4b88-9650-92ae078bf321.md) · *ft*
+- [Samsung slips further behind TSMC in chipmaking race](bb13d912-773a-4c1a-bf33-358b3c40ca5a.md) · *technology*
 - [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](0b0f794d-19d8-43b9-8886-223dd2f02371.md) · *ft*
 - [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](117886db-8f7d-4248-beca-042b199503fa.md) · *ft*
 - [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](1c3b4a26-0cfa-415b-874c-5e9116980b89.md) · *ft*
@@ -39,7 +44,10 @@
 - [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](3641cc2c-e36a-4d77-8dbe-14c2696919f1.md) · *ft*
 - [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](3bb3f7e6-3b70-4ba4-8208-49f0dfba8291.md) · *ft*
 - [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](453e3a8a-3cdd-411f-88b3-ca1f4e9e3403.md) · *ft*
+- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](51409a89-0405-4d23-9872-c974fb57480f.md) · *ft*
+- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](519767dc-0821-43f4-9622-0516abe0ad38.md) · *ft*
 - [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](52727f77-9839-46ac-873b-8ebc704c6d4b.md) · *ft*
+- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](5553b82a-1221-4002-b2e2-520ec1408d00.md) · *ft*
 - [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](57b0a26d-61ef-49f6-9aa2-bf7033df210c.md) · *ft*
 - [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](5fba3519-e09e-4011-80f8-c28db2437ca7.md) · *ft*
 - [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](6821e7c9-9c81-41aa-a82c-3d818b1aaa6e.md) · *ft*
@@ -54,9 +62,11 @@
 - [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](885a9e07-3196-4e6b-8498-6cf0c371dec4.md) · *ft*
 - [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](8a3938f7-8392-4a83-958e-425e863b07d3.md) · *ft*
 - [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](8be07f32-624a-4cae-ab4a-71b80cdd1b79.md) · *ft*
+- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](8fff715b-ba1f-4a10-8710-1dda49d7c510.md) · *ft*
 - [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](9132eb6e-2b86-41b8-a411-7b56f5eaec67.md) · *ft*
 - [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](913e1112-7822-44a7-b39c-1fc6fae65596.md) · *ft*
 - [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](aa4c1316-01dc-4f4f-aad6-eba7a2cf8b6b.md) · *ft*
+- [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](ac75f80e-d3bf-4c03-82ef-bec62b719b64.md) · *ft*
 - [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](aebc12ee-6ab2-42c0-968f-70876c824f7f.md) · *ft*
 - [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](b6e16ac7-a2ec-4dd3-99a9-9029e05a0a5c.md) · *ft*
 - [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](c70c7a96-4ec5-4cc3-87b5-9b08c8a9e999.md) · *ft*
@@ -69,6 +79,7 @@
 - [Letter: Control energy prices or tax the war profiteers](41ccca46-8135-4dbc-8cdc-32a0581fe400.md) · *ft*
 - [Letter: A note from the west to Russia, with love](c491160a-a487-46fc-95a9-96b551a8e282.md) · *ft*
 - [Letter: The US isn’t laughing but making stupidity patriotic](e8fb1a75-3696-4fcb-adeb-24145bd6b38f.md) · *ft*
+- [FT Crossword: Number 17,149](47ce49a7-ff05-45f2-94b3-44089f0dcf47.md) · *ft*
 - [Letter: Dissenting view on power of the Supreme Court](9eb60edd-3662-4bc4-950a-70f2f8f714d1.md) · *ft*
 - [Letter: Putin and a conversation on history’s importance](0d0ab529-1069-4203-8e26-0de70b28d9b9.md) · *ft*
 - [Rolls-Royce to run engine tests with hydrogen as emissions pressure grows](17f9d9a0-e947-4f57-aac8-fbbec802ca7f.md) · *ft*

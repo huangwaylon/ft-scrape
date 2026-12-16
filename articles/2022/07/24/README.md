@@ -1,6 +1,6 @@
 # 2022-07-24
 
-59 articles · [July 2022](../README.md)
+71 articles · [July 2022](../README.md)
 
 - [Callous messages following Abe’s death highlight anti-Japanese sentiment in China](7051bb56-094b-4ad5-b3df-de318bf09774.md) · *ft*
 - [China plans three-tier data strategy to avoid US delistings](3d3d2403-7b72-4f4b-a453-c66c7d132831.md) · *markets*
@@ -18,14 +18,22 @@
 - [Coffee: wild species are at risk but cafés keep opening](f8adee1a-9535-4f7c-b21f-6186b55e01de.md) · *markets* (lex)
 - [US military chief warns of ‘significant’ increase in Chinese aircraft intercepts](73846d05-932a-47a0-997c-6f307083b912.md) · *ft*
 - [Will the Federal Reserve surprise markets next week?](3b608fb8-1b5c-4db7-a366-8b0c01c36715.md) · *ft*
+- [US states divided over petrol stations as LA considers ban on new pumps](3eababa8-1263-472a-8c0c-f3f819eb8fb7.md) · *markets*
 - [Five of the best mountain-top escapes](8dd698f3-f346-4d87-b3b1-c1e60bc692ff.md) · *ft*
+- [The UK needs a coherent economic strategy](42af1edb-1286-4785-8b12-5d7d70d48254.md) · *ft*
+- [Rishi Sunak and Liz Truss talk tough on China in race for No 10](1ae3598e-24a4-459d-87d8-6151e83b5282.md) · *ft*
 - [Dover delays ease but motorists warned of backlog on other channel routes](d6f53dc9-44c8-47ce-abf4-977d3c5ccb76.md) · *ft*
 - [Top tech for travellers](3879c7d7-8cda-43cb-a632-a83405619856.md) · *technology*
+- [Sergei Lavrov on Africa tour to counter accusation Russia is ‘exporting hunger’](17268529-3e28-4886-8335-0c110ac5d8d1.md) · *ft*
 - [This way for the fun and games: Tory tussles, strikes and sporting action](b104cf04-fe2c-4ff8-9638-35651a4acb8d.md) · *ft*
+- [UK and France to get board seats in planned Eutelsat and OneWeb tie-up](c0437c6d-b807-43d9-926e-e03b857c1569.md) · *technology*
+- [EU countries seek exemptions to Brussels’ plans to cut gas demand](3f59d17d-5cf8-4742-93fb-5d35b0e6e2b6.md) · *ft*
+- [Bolsonaro kicks off re-election bid with pitch to conservative Brazilians](28f5eedd-492f-48be-a33c-9d1555f46a29.md) · *ft*
 - [Race for Number 10: the key Truss and Sunak backers in line for top UK jobs](a2a361a5-4f27-4ca6-b0fb-6490874b6432.md) · *ft*
 - [FirstFT: Strong dollar wipes billions off US corporate earnings](6d4e79f1-efa6-4dfc-a4d0-8d7c24cedfb5.md) · *ft*
 - [Labour seeks to cash in on Tory infighting with business charm offensive](fec353cc-89cc-4f1c-a9da-cf982583a754.md) · *ft*
 - [India accelerates drive to offload company stakes in rush for cash](485b4170-d3d2-4a57-b0e1-d8357f3463d9.md) · *ft*
+- [Live news updates from July 25: Walmarts trims profit guidance, Gazprom to cut deliveries to Europe](0a2432f3-5992-45dc-a835-df9e3395bad0.md) · *ft*
 - [Live news updates from July 25: Walmarts trims profit guidance, Gazprom to cut deliveries to Europe](0bb0a4c2-9e08-410e-a055-5cec12909aa2.md) · *ft*
 - [Live news updates from July 25: Walmarts trims profit guidance, Gazprom to cut deliveries to Europe](1d7d6428-7f9e-4445-b910-6e2bed941489.md) · *ft*
 - [Live news updates from July 25: Walmarts trims profit guidance, Gazprom to cut deliveries to Europe](243f58ea-bc1a-4208-819a-502bb2458b80.md) · *ft*
@@ -33,6 +41,7 @@
 - [Live news updates from July 25: Walmarts trims profit guidance, Gazprom to cut deliveries to Europe](2aa55530-a09a-48c2-a6fa-5891a68c8103.md) · *ft*
 - [Live news updates from July 25: Walmarts trims profit guidance, Gazprom to cut deliveries to Europe](2af953e4-0420-431b-9082-186dfe89e56c.md) · *ft*
 - [Live news updates from July 25: Walmarts trims profit guidance, Gazprom to cut deliveries to Europe](2b95989d-43ad-4d9b-93db-72a6f9d37953.md) · *ft*
+- [Live news updates from July 25: Walmarts trims profit guidance, Gazprom to cut deliveries to Europe](2e0acff4-17a4-46d2-847f-8da68d1a0b8e.md) · *ft*
 - [Live news updates from July 25: Walmarts trims profit guidance, Gazprom to cut deliveries to Europe](2f6e4a9b-abc1-4f2a-bd73-bc59cea54d18.md) · *ft*
 - [Live news updates from July 25: Walmarts trims profit guidance, Gazprom to cut deliveries to Europe](3a7de4d5-2024-4616-bf52-c25b9f2bb7ff.md) · *ft*
 - [Live news updates from July 25: Walmarts trims profit guidance, Gazprom to cut deliveries to Europe](522a98d8-9b7e-4522-9820-ad4eb1c905ab.md) · *ft*
@@ -43,7 +52,9 @@
 - [Live news updates from July 25: Walmarts trims profit guidance, Gazprom to cut deliveries to Europe](7c8420cf-7ce5-4c8f-a9e0-f94aab4d5960.md) · *ft*
 - [Live news updates from July 25: Walmarts trims profit guidance, Gazprom to cut deliveries to Europe](7eedac81-6235-4c21-9f67-e19838b6d619.md) · *ft*
 - [Live news updates from July 25: Walmarts trims profit guidance, Gazprom to cut deliveries to Europe](81d7e63e-33c7-418b-99f9-8e2eadd30d92.md) · *ft*
+- [Live news updates from July 25: Walmarts trims profit guidance, Gazprom to cut deliveries to Europe](84a9d7ea-83ed-4267-8cc3-56a40458f231.md) · *ft*
 - [Live news updates from July 25: Walmarts trims profit guidance, Gazprom to cut deliveries to Europe](8bdce677-8823-4349-9182-c46f708e7fbf.md) · *ft*
+- [Live news updates from July 25: Walmarts trims profit guidance, Gazprom to cut deliveries to Europe](8c933954-cc93-412a-a2ae-9a75b42b8550.md) · *ft*
 - [Live news updates from July 25: Walmarts trims profit guidance, Gazprom to cut deliveries to Europe](a4bf489e-dc3b-494c-9b62-63a04296ac10.md) · *ft*
 - [Live news updates from July 25: Walmarts trims profit guidance, Gazprom to cut deliveries to Europe](b469f79f-76f9-4f28-aaae-28262c10265e.md) · *ft*
 - [Live news updates from July 25: Walmarts trims profit guidance, Gazprom to cut deliveries to Europe](b505dbfa-11ee-4dd9-98de-d43107153cb3.md) · *ft*
@@ -59,5 +70,6 @@
 - [Letter: One Asian leader bucked trend of western politicians](46fd026c-918d-4e5a-89bb-c46eea0595a1.md) · *ft*
 - [Letter: Email and the computer prove productivity’s curse](9a8a4da2-e100-48ac-b296-9a1f1db0a673.md) · *ft*
 - [Letter: How Ireland reaped winds from Britain’s devaluation](586fd768-5cb4-4a81-b7ef-0442d59de009.md) · *ft*
+- [Letter: Don’t suffocate insurance company boards with rules](40989512-1f3f-4eaf-9258-4fde4cee302b.md) · *ft*
 - [Leicester garment factories still exploiting staff, study finds](cf1aa6f7-6413-4211-8363-cc9cdb77cbc1.md) · *ft*
 - [FT Crossword: Number 17,155](b778a2d5-fdcf-4b64-a618-061af3d70670.md) · *ft*

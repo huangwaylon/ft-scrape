@@ -1,46 +1,125 @@
 # 2022-08-15
 
-42 articles · [August 2022](../README.md)
+121 articles · [August 2022](../README.md)
 
+- [Afghan roads once menaced by the Taliban are now safer — for some](c1271483-7c21-4241-b553-c12c8905d351.md) · *ft*
+- [Letter: Boredom is just as much a problem for the elderly](0f2b8e1e-da76-4b04-a152-ec24df3f4efc.md) · *ft*
+- [Letter: Here’s another task for the Pensions Regulator](af7db826-0b39-4e0b-9efe-7df40dee5349.md) · *ft*
 - [Letter: Washington’s aim is to exploit Beijing’s missteps](5072168f-9685-4ba2-8113-2bbca6876dc1.md) · *ft*
 - [Letter: Comparing Williams and Court is apples and pears](afe82e11-42fa-4c9b-8c21-4bb457654458.md) · *ft*
+- [Letter: Recalling the psychologist who invented flow theory](a8d1530a-45ca-4e67-9af4-bb66dcb2d865.md) · *ft*
 - [Letter: Why Mandelson’s warning has a touch of Machiavelli](7f86220a-30e1-4478-bc2d-441d65c688e8.md) · *ft*
+- [Letter: It’s too late to be tinkering over climate policy](90f20c05-3977-432e-94b4-8378e5a4da42.md) · *ft*
 - [Michelle O’Neill: ‘What I won’t allow is the unravelling of the Good Friday Agreement’](9eb10ed0-8e78-4fc7-91ec-688a5032ee20.md) · *ft*
+- [Generation game: managing age cohorts requires subtlety](4a85c0b6-e673-4fb9-9005-3ceecb79591e.md) · *ft*
 - [UK employers face more pressure to pay down pension deficits](8f18987a-36de-470d-bd59-392fa57242da.md) · *ft*
+- [How female investors are challenging the funding gap](b2f78f1e-1ad5-4cd3-a520-fba926cea3ac.md) · *technology*
+- [Business Book of the Year 2022 — the longlist](f99809a6-5910-4db3-93dd-02cd7795554d.md) · *ft*
+- [Will oil prices keep falling?](3830591a-8d89-4fd7-b486-6713c1e361b6.md) · *ft*
+- [Climate and crypto fraught with challenges for regulators](f24bda57-f749-4da7-8b3f-7992fe89c55c.md) · *markets*
+- [Why the Fed might be at ‘neutral’ already on monetary policy](9289b1c7-9cdb-41c9-9c0d-3d9226fed03d.md) · *markets*
+- [Vanguard active funds suffer bloodiest first half on record](ba5eac20-438c-4c22-bc87-149d0945d1fe.md) · *markets*
 - [Kosovo seeks western help to boost Nato and EU ambitions](25809f33-b70e-4d72-b47f-a21a2d0db96e.md) · *ft*
+- [European office market faces biggest test since financial crisis](2bb31a91-2563-4481-b954-16961ec53a1d.md) · *ft*
+- [Uniper drops coal case as tensions rise over treaty on fossil fuel projects](0a1406f7-4338-478c-ab11-b0c2c12faac8.md) · *markets*
+- [Truss wants to make No 10 ‘economic nerve centre’ if she becomes PM](a12f4cad-d946-4816-94af-08fd327a5c20.md) · *ft*
+- [Brazil’s Centrão: the political kingmakers propping up Bolsonaro](6d1d94f9-dabf-447e-b901-bcfe2c1bf73a.md) · *ft*
+- [An electrifying Mercedes trip in Iceland](01d5997c-8856-4bfb-b38d-53374e30936a.md) · *ft*
 - [Meme and thematic ETFs surge as inflation fears dip](ae56cc3e-7859-4c14-bf44-b8b7a6c120df.md) · *markets* (equities)
+- [The fall of Kabul and its aftermath vividly described in two new podcasts — review](97af0555-9552-443f-bff7-49f93e41d83b.md) · *ft*
+- [Bollywood star Aamir Khan on his Hindi remake of Forrest Gump](da995544-3f61-4c54-8733-8e036a6470fe.md) · *ft*
 - [‘Extreme heat belt’ to place 100mn Americans at risk in 3 decades, research shows](31039334-b13e-4f73-9a58-fd818cb1566b.md) · *ft*
 - [Inside SocGen’s succession plan: why the French bank needs a fresh start](112cbe12-ca97-45d3-a100-220d401f35e2.md) · *ft*
+- [Behind Closed Doors — London’s dens of iniquity](12008056-a266-4aa3-bcd6-8311c9f9983c.md) · *ft*
 - [Slow wind farm approvals risk green goals, say renewable energy groups](19d502c7-c1f7-4b07-9ad6-67f110507cad.md) · *ft*
 - [The semiconductor boom: has the UK missed its chance?](470bf7d8-cd32-472d-b75f-6019eb4b100a.md) · *technology*
+- [At 75, India is finally ready to join the global party](dec674c5-9009-4da1-a857-c2e68473c9ae.md) · *ft*
 - [Bad Sisters, Apple TV Plus review — siblings turn murderous in Sharon Horgan’s drama](c1afefaa-2e81-4e3a-938d-153c08c7b1aa.md) · *ft*
 - [Will oil prices keep falling?](86713f69-49da-4161-b1d1-73b1817b7764.md) · *ft*
+- [Genre round-up — the best new crime thrillers](9d406fbe-cad5-48b7-b654-94394093bad4.md) · *ft*
+- [China cuts lending rate as economic data disappoint and Covid cases rise](17fb88ca-d648-4670-a292-bbf93c1fed0a.md) · *ft*
+- [Digital advertising: Apple takes bigger bite of new business](b0ae756a-89b7-486e-857d-d06401ef173d.md) · *lex* (technology)
+- [Further reading](2da5018f-1873-486f-b841-3b1082195a10.md) · *alphaville*
+- [Rio Tinto rebuffed in plan to take control of Mongolian copper project](e52b125c-de3f-4f9f-b3f1-8ee0f84ec285.md) · *markets*
+- [Oil prices fall after weaker than expected US and China data](ae6bd709-fb25-48c7-a1a9-bec7ef509c1d.md) · *markets* (equities)
+- [China ratchets up pressure on Taiwan after US congressional visit](29d75988-217e-458d-88dc-0d679e055e93.md) · *ft*
+- [How to eat like a local in Toronto](c1b74f7c-2bde-41cd-bef3-4627059126f9.md) · *ft*
+- [Postcard from Khiva: weaving magic at the Silk Carpet Workshop](9f2eccd6-4ef6-44c9-9350-19e8ed1fda64.md) · *ft*
+- [UK life insurer Phoenix boosted by corporate pension deals](9ab3ba6e-e566-4fa5-a80c-3602544356c8.md) · *ft*
 - [Hong Kong accounting watchdog launches second probe into Evergrande and PwC](31645bcd-a407-4ff1-9b1a-a8af6d939c84.md) · *ft*
+- [Treatt shares plummet on profit warning as inflation bites](e635175f-a74f-4e4b-92d7-3820b5d4278b.md) · *ft*
 - [Funds want SEC’s ESG names rule ‘discarded’](3564fab0-d0b8-4166-981f-0b1732560996.md) · *markets*
+- [Can people still afford to be anti-work?](0f220560-04b2-4e72-833d-27bfec3c2d66.md) · *ft*
 - [Mondrian Evolution, Fondation Beyeler review — a masterly line-up from the master of lines](9d8d5e43-aaad-4864-a0d2-dad9fd3439ae.md) · *ft*
+- [South Africa’s fear of state failure](79123d0a-af62-43e3-bfbe-ae942224cea7.md) · *ft*
+- [London acts shine at Oslo’s Øya festival](32bd66b5-1e59-4387-a70e-dc4b2effc895.md) · *ft*
+- [Fact-checking SBF’s ‘circle jerk’](e669de5a-87a8-4d78-bf4d-758f7d0a8a67.md) · *alphaville* (technology)
+- [Delhi’s drinkers face a dry summer under new alcohol rules](115e3f72-49e4-43da-84a0-d87a344b39b3.md) · *ft*
+- [Iran denies links to Salman Rushdie attack](099824e5-4412-4ad9-a6ef-1442bea09d6b.md) · *ft*
+- [Short-term politics hobbles UK infrastructure projects](0cfc9146-1db4-45cb-9b5c-6b217d8d02d4.md) · *ft*
+- [Aldi increases warehouse staff pay by 9% in challenge to rivals](d69218d7-ff82-4160-a8ae-c34097838e1d.md) · *ft*
 - [Crypto poses serious challenges for regulators](7cf3a743-809f-425d-89f2-d6c6057c1d41.md) · *markets* (technology)
 - [Coming soon: A Sceptic’s Guide to Crypto](235af63c-a805-423b-af9a-0170954e0d37.md) · *markets* (technology)
 - [Saudi Aramco: vast scale of NOCs diminishes supermajors to bit players](e45f491b-1157-42f0-af56-fba416701d55.md) · *markets* (lex)
 - [Labour shortages cause £60mn of food waste on British farms, survey finds](0d417fed-3f88-455e-992d-054656890705.md) · *ft*
+- [Reinsurance/natural disasters: secondary perils are ready for prime time](2ebe609b-6faf-4663-a483-a5e89a420b76.md) · *lex*
+- [Persuading people to worry about the long term is harder than you think](db4ab4c4-56b9-4706-bd0f-d2e3fca7d436.md) · *ft*
 - [M&G: new chief may yield value at lower risk than a break-up](0f9a1bd1-c80f-4807-8514-914e0232f8e5.md) · *lex*
 - [Can the UK limit energy costs this winter?](e220c77a-9644-4147-bca8-7f5459bb1f50.md) · *ft*
+- [Activist investor Third Point urges sweeping changes at Disney](5bfa9fd6-5df9-41d9-9309-85e50c9ee431.md) · *ft*
 - [The Second Coming of Adam Neumann](89cbadb5-bc4c-4a2c-853a-ad0436aa00ba.md) · *alphaville*
+- [Heathrow extends passenger cap to end of October](c14e7d73-e619-45c9-a807-50c56513dc67.md) · *ft*
 - [William Ruto wins Kenya’s presidential election amid dispute](4359475c-fffb-4d5c-8815-eb608fe23cc1.md) · *ft*
 - [European fintechs muscle up through flurry of mergers](02c12f17-b2b7-4815-a270-f04dc2aa1b2b.md) · *markets*
 - [Chinese economy ‘in desperate situation’](990bda2e-54b0-4712-8b47-065eef49449e.md) · *ft*
+- [Galaxy Digital commits to Nasdaq listing after ending BitGo deal](7abb8d9d-3e74-4091-950f-25130bbf98cf.md) · *markets* (technology)
 - [Inflation in Nigeria hits 17-year high](fb8882bb-32cb-4b76-bb45-eeda3ce1f304.md) · *markets*
+- [Andreessen Horowitz backs WeWork co-founder’s property venture](8d12cee7-6921-40fa-8455-d0f400db4fae.md) · *ft*
+- [ValueAct: activist must not derail NYT’s successful switch online](99becc85-230d-46c4-a442-dff2d93b5254.md) · *lex*
+- [UN chooses former Grenada minister as climate chief at ‘critical moment’](df006554-3c32-4f49-8c83-82b1239cfa6d.md) · *ft*
 - [Starbucks accuses US officials of working in concert with union leaders](3c52dd5d-3a63-4c5b-be3f-21ebadfea553.md) · *ft*
+- [New UK lender plans 50-year fixed rate mortgages](281fbba6-28e2-42d4-b241-0f215995f0d1.md) · *ft*
+- [FirstFT: US justice department opposes release of Trump search affidavit](680974d9-2431-4828-a15d-183b074a12ce.md) · *ft*
 - [Thoma Bravo considers taking Darktrace private](ae3b432a-941d-4d8c-840a-b28dad34428d.md) · *markets* (technology)
 - [US justice department opposes release of Donald Trump search affidavit](6706fa7d-4153-4341-a105-99ad26c32e71.md) · *ft*
+- [Correction: Swedish truckmaker Volvo AB](230d4e82-c7f9-4f20-8925-7ad99ba1b8a4.md) · *ft*
 - [Correction: Input costs](cc394882-755b-416e-b4ab-c29283eaef26.md) · *ft*
+- [Hedge fund Elliott sold Twitter stake before Elon Musk backed away from deal](b394b343-2a35-4674-8324-3d245fbea663.md) · *technology*
+- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](161998b6-b603-4e66-8563-c9126ba8f7ff.md) · *ft*
+- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](177c2636-fadc-4a7d-b5d9-2c2e2d40fdf9.md) · *ft*
 - [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](2425c530-b193-4354-a9c4-e958fe87829a.md) · *ft*
 - [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](38e8fce5-45e2-4f82-95f1-a5222fe22bb1.md) · *ft*
+- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](3a84596b-ecf6-497e-9d0a-fa8281dd06db.md) · *ft*
+- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](52f48dca-39fd-43ae-8644-ba9f602aea4a.md) · *ft*
+- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](64ceafc4-4779-434c-9cf0-522dcd7d0034.md) · *ft*
+- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](7fa5afd4-90ff-4bf4-99ce-320d2cfb395e.md) · *ft*
+- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](80dd8fc7-3446-4e3d-981a-3cde1d003713.md) · *ft*
+- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](81c023ba-f724-4b70-b657-686e21fbc18c.md) · *ft*
+- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](8b42ee7e-32e3-4525-848e-9a9e70ef8838.md) · *ft*
+- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](9ca4e211-c2b8-4b93-9bdb-60d866a4663d.md) · *ft*
+- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](a62fe483-c306-46ed-87dd-e51f4119007c.md) · *ft*
 - [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](a8c32327-bbaa-45c0-aeb2-27ce1e27fc7e.md) · *ft*
+- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](ac8311eb-e7dc-444f-8838-5c6ceb0a9351.md) · *ft*
+- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](bb3961f2-dc36-468d-871a-7c4fc56a37fa.md) · *ft*
 - [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](bc06bf87-b6b8-49ab-b74c-d109dd30261c.md) · *ft*
+- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](c5195257-fa85-4c18-8bb6-4be08a2857c8.md) · *ft*
+- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](c53e76f7-dd74-4725-80c1-4fff92c990e2.md) · *ft*
+- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](cc8915bf-f176-409a-862c-e0f844343067.md) · *ft*
+- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](cfe8b1df-3527-4dcc-a290-8ca0bd10f8d1.md) · *ft*
 - [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](d54ad094-7690-40e3-a6ac-d635b2b083cc.md) · *ft*
+- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](d7436819-7c25-465e-9340-a8cad3db4f76.md) · *ft*
+- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](d7630e42-f239-4de0-b40f-4b9dd4217d70.md) · *ft*
+- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](e322b0ad-7a12-44e6-b712-dffa6c9ef90b.md) · *ft*
+- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](e5fa72c8-eba7-4e1b-8acd-29659307ea60.md) · *ft*
 - [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](e648a834-ba95-4ff5-8871-e3cb4224700e.md) · *ft*
+- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](f057a2ba-78c1-4a18-8c7b-7ef98ef60e56.md) · *ft*
 - [Letter: UK has reputation to keep on financial regulation](2e685eb6-7be5-4d15-bcc0-159d7f9675ce.md) · *ft*
+- [FT Crossword: Number 17,174](99817682-7ad4-4ba9-a880-d61838ebc5e6.md) · *ft*
 - [Letter: Drax biomass plant is ‘bonkers’ on both counts](92873802-fdeb-473b-b686-381393fe99ce.md) · *ft*
 - [Letter: How America’s zoning laws retard social intermingling](046a373b-ed00-42ea-983e-a0a8ce021e80.md) · *ft*
 - [Letter: Biden is right to stay aloof of any Trump indictment](dcc6b267-c86e-4a6c-af45-6970d2ec1ace.md) · *ft*
+- [China’s chip breakthrough poses strategic dilemma](f0ddae61-a8a3-456d-8768-971c71ccb6dd.md) · *technology*
 - [Educational inequalities in England barely improve in two decades, study finds](aa247f99-9164-4869-b957-0d295facf0e5.md) · *ft*
+- [Warren Buffett’s Berkshire Hathaway makes big bet on US lender Ally Financial](eba73448-5065-446f-be04-9c273958fab9.md) · *markets* (equities)
+- [Letter: Time to unlock investment in community enterprises](e8b78627-91ae-422f-b760-7680a2964f2e.md) · *ft*
+- [Ethereum: eco-friendly update could speed up bitcoin challenge](3817e3ec-d1f6-433a-a392-b6f6eb09e812.md) · *markets* (lex)

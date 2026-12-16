@@ -1,6 +1,6 @@
 # 2022-07-03
 
-70 articles · [July 2022](../README.md)
+71 articles · [July 2022](../README.md)
 
 - [Special treatment for Tesla not in India’s ‘interest’, Ola says](aaf5bb36-6e74-49e8-bba4-4d164e8353c8.md) · *technology*
 - [China’s self-styled Warren Buffett haunted by Fosun’s $40bn debt](6e070719-6c4e-492d-8215-c050c4fd8068.md) · *ft*
@@ -38,6 +38,7 @@
 - [ECB to discuss blocking banks from multibillion-euro windfall as rates rise](5ce8f458-8a59-4789-820a-8c59ed67f416.md) · *ft*
 - [Several dead in Copenhagen mall shooting](70b4587a-03d3-44e7-82e4-1ef36962fb3d.md) · *ft*
 - [Jeff Bezos clashes with Biden administration again over inflation](b7ac1a47-c42c-4eb1-90e6-f10b18693c72.md) · *markets*
+- [Labour ready to fight Boris Johnson over effects of Brexit, says Keir Starmer](3d2217f4-916d-411b-ba6a-866f26607cb1.md) · *ft*
 - [FirstFT: Bezos and Biden again clash over inflation](43f8345b-801b-472f-98b1-fff14b8b90a5.md) · *ft*
 - [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](05b180d9-bb3b-467d-821f-8fc9df0d4dde.md) · *ft*
 - [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](203109f5-a9f5-4bfa-a9b1-cd861e54b7e6.md) · *ft*

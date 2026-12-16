@@ -1,6 +1,6 @@
 # 2022-07-22
 
-117 articles · [July 2022](../README.md)
+125 articles · [July 2022](../README.md)
 
 - [Letter: Putting net zero back in the (electric) driving seat](2887eaf5-e18d-4f49-895f-55d9d530f6ae.md) · *ft*
 - [Letter: Ending culture wars is the only way to beat Labour](2771add8-3fd4-4353-a54d-f16ed0ae0d90.md) · *ft*
@@ -39,10 +39,13 @@
 - [John Eliot Gardiner’s Monteverdi: L’incoronazione di Poppea review — intimate and intense](3db8e06a-62ca-40f1-8ce2-c7d2cb936856.md) · *ft*
 - [Trumpeter Theo Croker displays his sonic mastery in Love Quantum](ce4af268-f1af-44b0-bbb0-e49795dce77b.md) · *ft*
 - [What comes next for Italy and the European Central Bank](57f5ed13-ef62-4c34-90a4-0d8440d60c01.md) · *ft*
+- [High UK inflation hits sales, confidence and activity](ec8c3bfb-5473-4776-b483-f0a531940c46.md) · *ft*
+- [How big a deal is the hole in the Bank of England’s balance sheet?](42fde84b-24d7-4b67-81ea-7df4a0a8287c.md) · *alphaville*
 - [Insurer Beazley takes $193mn investment hit as markets sour](a27170c3-7770-44ee-b23e-8281cebaa588.md) · *ft*
 - [Stanley Gibbons proposes delisting under shareholder pressure](3c7cd241-076f-4fcb-9825-90297640aa44.md) · *markets* (equities)
 - [Government bonds rally as weak business surveys darken outlook](7258ec8d-3a3d-4fe2-a390-daeb12bb3b42.md) · *markets* (equities)
 - [A beach-lover’s guide to hidden Pembrokeshire](4dacb843-18ae-44de-ad94-bf3948abd4dc.md) · *ft*
+- [Liz Truss holds firmly on to her lead, but it could implode](01505d59-23cc-4ebd-822a-8b864de3729c.md) · *ft*
 - [Lizzo genre-shifts with aplomb on new album Special](2e58f659-c11c-4b57-8807-aa921b986800.md) · *ft*
 - [Jack White: Entering Heaven Alive — charmingly offbeat love songs](9629fba4-23b3-4d67-adba-dd12c5a837ee.md) · *ft*
 - [Eurozone business activity falls to 17-month low, raising recession fears](38aabcaa-e954-4d51-b2ab-780f2fcf1462.md) · *ft*
@@ -89,14 +92,17 @@
 - [Investors’ Chronicle: Begbies Traynor, Victoria, AudioBoom](15997658-9af9-43da-bf90-5613fbcb8666.md) · *markets* (equities)
 - [‘We are not offering forward guidance’: ECB ditches policy that blocked earlier rate rise](58d173b3-dc32-4a88-b36b-1f58fd396fa8.md) · *ft*
 - [Turbulent times continue for Europe](2c951e26-d726-4795-a0e6-8676e5ed1e3c.md) · *ft*
+- [Covid-19 infections still rising in England, latest ONS data show](e9f9f689-3032-4f65-9a5c-3fd2b0d09c79.md) · *ft*
 - [Russia cuts rates sharply as inflation outlook improves](aa7671a1-0589-42d1-8868-c4512661d384.md) · *ft*
 - [Meta fiddles while social burns](75d3076f-d671-4a7d-9ca4-926f657329f1.md) · *gillian-tett* (technology)
 - [Airbnb hires former White House press secretary Jay Carney from Amazon](71345e19-c06e-47e7-a63d-47cf76ed98ff.md) · *technology*
 - [Letter: Prufrock’s peach paranoia](fff29e8d-8581-4258-a512-bbd7d4245d9b.md) · *ft*
 - [Passengers face chaotic trips as flight disruption sweeps Europe](36b2ecf1-e9c4-43d5-b14d-3c0a37be33c7.md) · *ft*
+- [Letter: Gaelic poet gets this Englishman’s vote](0a846fcc-c90d-4abf-9f6b-4e6b9edc16bc.md) · *ft*
 - [Correction: global internet users](3e4634e4-fba7-4305-b598-8f92955f84b5.md) · *ft*
 - [Correction: Saxenda approval](c45f69c0-5583-4c99-ac17-50aeb34e030e.md) · *ft*
 - [Correction: Costa Smeralda](89f5cfe1-fc99-4feb-bc87-ec17973b3ef3.md) · *ft*
+- [Letter: When global warming might just suit some CEOs](8b006ab6-e6aa-41b8-9e26-9271a7fb0f48.md) · *ft*
 - [Letter: How science fiction writers portend the future](06dd0558-fcdc-4aaa-a148-bc5d97a185fc.md) · *ft*
 - [Letter: Not all state agencies stalled on Johnson’s watch](5478a426-59e8-43ca-98c3-8e03fdc6829e.md) · *ft*
 - [Letter: Blame the Laffer curve and Reagan small government](b2d112e9-dcdb-4de3-b21e-f6ffeb6916e9.md) · *ft*
@@ -112,10 +118,12 @@
 - [Draghi’s undesirable exit reflects time-honoured tradition in Italian politics](9bf3b31e-da1a-4032-8922-a90feb767f77.md) · *ft*
 - [The dishonourable history of honouring a PM’s acolytes](589a3007-7e96-4a36-b8d6-3a21649d50b3.md) · *ft*
 - [Climate change has brought new dangers for firefighters](54020801-5298-4710-8b6a-5d5d97aa7560.md) · *ft*
+- [The vibes theory of politics](0ca72be9-18c8-4b9f-9dbe-27d97b9e63e6.md) · *ft*
 - [LA’s bridge over troubled waters](187b8a0a-f131-4bb3-8f00-afafb6cf442a.md) · *ft*
 - [The future of space exploration belongs to robots and billionaires](8025156f-5e82-4f14-b195-66fd08195002.md) · *ft*
 - [Claes Oldenburg, Pop artist, 1929-2022](891815e0-5af0-4b56-bcbe-dfbc77969d65.md) · *ft*
 - [Howard Schultz seeks to bring Starbucks back up to full strength](7556b140-6002-4f87-894f-3a08b064ce7a.md) · *ft*
 - [Fast fashion retailers end ‘real pain’ of free returns](792c2893-4108-4faf-abf7-128b1aeda6c2.md) · *ft*
+- [Liz Truss vows to review all EU law on British statute](3703d4cc-4071-4f05-a885-b1d273f7766c.md) · *ft*
 - [FT Crossword: Number 17,154](dd04a2ca-9378-4a0c-8c00-70aa8524a794.md) · *ft*
 - [FT Crossword: Polymath number 1188](959cd929-97b9-4dbc-8891-ea64a0ded9cc.md) · *ft*

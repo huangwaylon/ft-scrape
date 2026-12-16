@@ -1,6 +1,6 @@
 # 2022-06-27
 
-159 articles · [June 2022](../README.md)
+161 articles · [June 2022](../README.md)
 
 - [Letter: Holding a referendum on a complex matter is flawed](94bdd074-7bbf-48b0-a25f-bc4fb9602732.md) · *ft*
 - [Letter: Individuality can detract from the common good](ffeddb75-bdfe-4166-9e8c-354804b68ce8.md) · *ft*
@@ -102,6 +102,7 @@
 - [Sri Lanka halts fuel supplies for private vehicles](7b166a66-ce36-41c2-b799-fcaa32e5f3a6.md) · *ft*
 - [Russian missile strike on Ukrainian shopping mall draws outcry](ae925212-c363-439e-8b37-99ebd58cb960.md) · *ft*
 - [Tech’s uninspiring hiring and firing](5c9a850e-8ce6-4e0b-b238-d950a0612e2a.md) · *technology*
+- [G7 to explore caps on energy prices to curb Russian revenues](f0f078c5-6296-42e2-a885-c291d3f5baa1.md) · *markets*
 - [ExxonMobil chief predicts continuing surge in oil markets](a99918de-35dc-4be5-8a91-1763ee681c6b.md) · *markets*
 - [Will SBF go Robin Hood on Robinhood?](300f7070-2463-4e26-84e3-268e7a1b04ab.md) · *alphaville*
 - [US company spending on private jets for personal use hits 10-year high](acc17817-e14c-443c-91f4-b1e611de2dbf.md) · *ft*
@@ -148,6 +149,7 @@
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](e7d8b40f-74e2-47de-a07c-ea458bea3ffa.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](ea397ecc-180e-4068-91c4-876c8d23480d.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](ebc047cf-5405-447e-92c6-449261b85fe2.md) · *ft*
+- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](f1825d05-6db0-4e7b-8133-ece3038d0112.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](f2d6ce83-a102-474b-80f8-56468daf9f52.md) · *ft*
 - [Pause in medication would improve Covid jab response for millions, study shows](9ff9047b-00ff-46a2-b308-de0fa3a0f935.md) · *ft*
 - [Stress tests drive higher capital requirements at 3 biggest US banks](a0cc4418-a16f-4e1a-9f84-b0dc6f4adbf0.md) · *markets* (equities)

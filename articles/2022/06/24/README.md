@@ -1,6 +1,6 @@
 # 2022-06-24
 
-147 articles · [June 2022](../README.md)
+153 articles · [June 2022](../README.md)
 
 - [Letter: Germans clearly missed the memo on climate](471a545e-a088-4ac5-89d1-b4bb290394a8.md) · *ft*
 - [Letter: Why is Kremlin not liable for damage in Ukraine?](2bba3e30-d12e-468a-a3df-e4decde980f6.md) · *ft*
@@ -12,6 +12,7 @@
 - [UK’s Arm-twisting confirms critics’ worst deal-vetting fears](5ea926e6-9b44-47bb-9a9e-2e018db762a9.md) · *markets* (technology)
 - [Great outdoor art to see this summer](3cbba72e-99fe-432f-b6e8-0f36e0675640.md) · *ft*
 - [Letter: Nuclear deterrent is only way to keep Putin in check](e760b0c9-1c19-43f9-8012-93d0ee41c890.md) · *ft*
+- [Letter: French discontent is being dangerously exploited](25b731fc-844a-45f7-a930-2b5554ad8717.md) · *ft*
 - [Letter: Johnson lacks Thatcher’s conviction on Ireland relations](99f0fe5d-c234-4dfa-a279-3f8b1bc1ba5c.md) · *ft*
 - [Ukraine in the EU?](154ee9e2-d0a6-4d73-8246-b93cff14550c.md) · *ft*
 - [SEC chair urges ‘one rule book’ for crypto to avoid gaps in oversight](b9466a10-a2a6-412d-acf4-086609283df2.md) · *markets*
@@ -25,6 +26,7 @@
 - [Russian gas crisis will test EU solidarity, warns German utility RWE](7826bf60-8d33-4c69-9191-e8f1eafd59d8.md) · *markets*
 - [Best summer books of 2022: Politics](582b91ba-1cf2-4446-9ac3-bea10fadf5e6.md) · *ft*
 - [Russia heads towards default as payment deadline looms](b1f725a5-717f-44d4-b35d-aee6abe4b42d.md) · *markets*
+- [Peter Blake’s Under Milk Wood drawings marry Pop Art pep with dreamy poetry](0443e6f0-ba8b-4372-ab70-7f7441df47de.md) · *ft*
 - [Investors ‘keep faith with ESG funds’](466d429b-e4bc-4e72-b22b-459cf45516e3.md) · *markets*
 - [Abortion in America — the road to rolling back Roe vs Wade](7ea28afc-2ee8-47cd-b84d-8fd77c3d1faf.md) · *ft*
 - [Is it too early for investors to buy the dip?](0bcf0049-711a-4032-b6fe-2a6288510cce.md) · *markets* (equities)
@@ -40,6 +42,7 @@
 - [How to pick the right wealth manager for the 2020s](14d0287f-d33d-427c-9d29-84aa38431cb2.md) · *ft*
 - [Ten ways to improve your portfolio without really trying](ff679d58-7d67-4dca-8226-aec2eed8af8a.md) · *markets*
 - [Further reading](42f1adf3-c257-40a8-9389-c6f4198e5953.md) · *alphaville*
+- [Masterpiece London 2022](14b6ac8d-f0e2-42b6-b503-cfbff9d6ffa9.md) · *ft*
 - [How the ECB can tackle fragmentation in the eurozone](7b9f7761-4b7a-4707-9252-d639ab9c3aee.md) · *markets*
 - [Inside the secret, often bizarre world that decides what porn you see](cff23e36-b507-4717-8830-8b06741c8fd5.md) · *ft*
 - [Ukraine in the EU?](33d6e173-8efa-45f2-b04f-020988b5ecff.md) · *ft*
@@ -64,6 +67,7 @@
 - [Ukrainian troops ordered to retreat from Severodonetsk](a0a0ae95-b8be-4ffa-bf3a-0117ee0c3c68.md) · *ft*
 - [Monkeypox thought to be mutating faster than anticipated, study finds](4e8fb27c-7d79-44ba-9c5a-47cba619d4d2.md) · *ft*
 - [A voyage round my decor: where to go for interiors inspiration](8e06c4c4-7285-41db-9f39-b4f16db9be6c.md) · *ft*
+- [Best summer books of 2022: Architecture and design](1ee028d2-d388-4abb-9302-f7aec617d556.md) · *ft*
 - [Best summer books of 2022: Food and drink](71f83984-2eeb-45d9-89e7-677286f497e3.md) · *ft*
 - [The artist as gardener: ‘I look at my garden as if I’m going to paint it’](a6fc2ec8-89b1-430a-985d-6f86ef7b191b.md) · *ft*
 - [Best summer books of 2022: Classical music](769f3864-cc01-4800-a9c7-5a6cf42d3a60.md) · *ft*
@@ -90,6 +94,7 @@
 - [Best summer books of 2022: Sport](33fb71b6-96d7-49ea-985c-678099d478bd.md) · *ft*
 - [Covid infections rise 20% in England as new Omicron variants spread](825af088-a63a-40c5-a038-9701d4f3651a.md) · *ft*
 - [Welcome to the bankers’ panopticon](f59249dc-3bef-49f7-8198-5f54a30c3f0a.md) · *alphaville* (markets, technology)
+- [Best summer books of 2022: from our own stable](6fca9657-2cd9-4f1e-86f4-662789fa996e.md) · *martin-wolf*
 - [Why Japanese corporates are less reliant on dollar-yen rate for profits](2285516e-ac5f-4cef-8e22-edbc64303f4a.md) · *markets* (equities)
 - [European Tour fines Saudi golf defectors £100,000 each in battle for game’s future](167f18f1-7c61-4486-be0e-192441034fcf.md) · *ft*
 - [Robinhood’s depiction of liquidity during ‘meme stock’ frenzy questioned](3dee865b-265e-4907-8415-b84632c92159.md) · *markets*
@@ -137,6 +142,7 @@
 - [Crypto feels the shockwaves from its own ‘credit crisis’](032b95dc-7feb-4a2d-8eac-c71235643c07.md) · *markets*
 - [Letter: Aircraft industry has to find sustainable model](f3149563-f840-41c7-9e4c-95093831a6f8.md) · *ft*
 - [Letter: Negativity towards the elderly has hardly changed in a decade](ed06fbdd-71fd-4649-8520-dfa8f94f0350.md) · *ft*
+- [Correction: Meta, not Microsoft](5132afdd-7c34-43db-b137-169ff56da79b.md) · *ft*
 - [‘A hero to me’: Henry Louis Gates and Cambridge’s first African-American student](cc5f7782-faee-44a8-a0e4-9a2dc5c5f511.md) · *gillian-tett*
 - [Rethinking the way we travel](0fd9d18b-9dbf-4826-8b00-a3a15a575c0f.md) · *ft*
 - [Who is worse company, the left or the right?](c4f5c681-ed5a-44af-9f02-2076eca87dd7.md) · *ft*
