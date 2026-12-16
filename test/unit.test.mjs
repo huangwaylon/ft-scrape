@@ -231,3 +231,41 @@ test('pollTodo: skips corpus ids, fetched-ok and exhausted items; retries failed
   assert.deepEqual(pollTodo(items, seen, new Set(['a'])).map((x) => x.slug), ['d', 'e', 'f']);
   assert.deepEqual(pollTodo(items, seen, new Set(['a']), 2).map((x) => x.slug), ['d', 'e']);
 });
+
+// A fake CDP connection: a page that is challenged on the first navigation in a jar and
+// serves the article on the next — the CI behaviour fetchArticleWithRetry is built around.
+function fakeConn({ article, challengeFirst = true }) {
+  const navs = new Map(); // context -> navigations
+  const sessions = new Map(); // session -> context
+  let n = 0;
+  const cdp = {
+    closed: false,
+    on: () => () => {},
+    async send(method, params = {}, s) {
+      switch (method) {
+        case 'Target.createBrowserContext': return { browserContextId: `ctx${++n}` };
+        case 'Target.createTarget': { const t = `t${++n}`; sessions.set(`s-${t}`, params.browserContextId); return { targetId: t }; }
+        case 'Target.attachToTarget': return { sessionId: `s-${params.targetId}` };
+        case 'Page.navigate': { const c = sessions.get(s); navs.set(c, (navs.get(c) ?? 0) + 1); return {}; }
+        case 'Runtime.evaluate': {
+          const challenged = challengeFirst && navs.get(sessions.get(s)) === 1;
+          if (params.expression.startsWith('document.title +')) return { result: { value: challenged ? 'Just a moment...\u0000complete' : 'Article\u0000complete' } };
+          if (params.expression.startsWith('(function extractInPage')) return { result: { value: challenged ? { ...article, paragraphCount: 0, barrier: 'challenge-stuck' } : article } };
+          return { result: { value: null } };
+        }
+        default: return {};
+      }
+    },
+  };
+  return { cdp, reconnect: async () => cdp, close() {} };
+}
+
+test('fetchArticleWithRetry: challenged first load, same-jar retry returns the article', async () => {
+  const { fetchArticleWithRetry } = await import('../lib/page.mjs');
+  const article = { title: 'T', paragraphCount: 3, barrier: null, truncated: false, body: 'a\n\nb\n\nc', media: [], lazyImages: 0, tags: [] };
+  const res = await fetchArticleWithRetry(fakeConn({ article }), U(1), { site, label: 't' });
+  assert.equal(articleStatus(res), 'ok');
+  assert.equal(res.article.title, 'T');
+  const stuck = await fetchArticleWithRetry(fakeConn({ article: { ...article, paragraphCount: 0 }, challengeFirst: false }), U(2), { site, label: 't', shellGraceMs: 0 });
+  assert.equal(stuck.error, 'empty-shell');
+});
