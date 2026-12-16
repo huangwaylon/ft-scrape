@@ -35,6 +35,9 @@ on:
       concurrency:
         description: 'Articles in flight per runner. 4 is the per-IP ceiling (8/12 add failures, not throughput)'
         default: '4'
+      sweep:
+        description: 'After the index slice, sweep sitemap candidates (1/0); see backfill_shard.mjs --sweep'
+        default: '1'
 
 permissions:
   contents: write # the merge job's corpus commit
@@ -81,6 +84,7 @@ jobs:
           --budget-minutes '${{ inputs.budget_minutes || '320' }}'
           --context-mode '${{ inputs.context_mode || 'article' }}'
           --concurrency '${{ inputs.concurrency || '4' }}'
+          --sweep '${{ inputs.sweep || '1' }}'
       - name: Upload shard result
         if: always() # state fragment matters even when the fetch was killed
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
@@ -113,6 +117,7 @@ jobs:
             cp -r "$d"articles/. articles/ 2>/dev/null || true
             k=$(basename "$d")
             [ -f "$d/state.json" ] && cp "$d/state.json" "state/backfill-$k.json"
+            [ -f "$d/sweep.tsv" ] && cp "$d/sweep.tsv" "state/sweep-$k.tsv"
             [ -f "$d/summary.json" ] && cat "$d/summary.json"
           done
           [ "$found" = 1 ] || echo 'no shard artifacts'
@@ -125,10 +130,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          counts=$({ cat /tmp/shards/shard-*/summary.json 2>/dev/null || true; } | node -e "let d='';process.stdin.on('data',c=>d+=c).on('end',()=>{let rem=0,att=0;for(const m of d.matchAll(/\"(remaining|fetched|barrier|failed)\":\s*(\d+)/g)){if(m[1]==='remaining')rem+=+m[2];else att+=+m[2]}console.log(rem+' '+att)})")
+          counts=$({ cat /tmp/shards/shard-*/summary.json 2>/dev/null || true; } | node -e "let d='';process.stdin.on('data',c=>d+=c).on('end',()=>{let rem=0,att=0;for(const m of d.matchAll(/\"(remaining|fetched|barrier|failed|sweepFetched|offsection|old)\":\s*(\d+)/g)){if(m[1]==='remaining')rem+=+m[2];else att+=+m[2]}console.log(rem+' '+att)})")
           remaining=${counts% *}
           attempted=${counts#* }
-          echo "remaining across shards: ${remaining:-0}, attempted (fetched+barrier+failed): ${attempted:-0}"
+          echo "remaining across shards: ${remaining:-0}, attempted (fetched+barrier+failed+sweep): ${attempted:-0}"
           if [ "${remaining:-0}" -gt 0 ] && [ "${attempted:-0}" -gt 0 ]; then
             gh workflow run ft-backfill.yml --ref main \
               -f sections='${{ inputs.sections || 'all' }}' \
@@ -136,7 +141,8 @@ jobs:
               -f shards='${{ inputs.shards || '4' }}' \
               -f budget_minutes='${{ inputs.budget_minutes || '320' }}' \
               -f context_mode='${{ inputs.context_mode || 'article' }}' \
-              -f concurrency='${{ inputs.concurrency || '4' }}'
+              -f concurrency='${{ inputs.concurrency || '4' }}' \
+              -f sweep='${{ inputs.sweep || '1' }}'
           else
             echo 'nothing left or no progress this round, stopping chain'
           fi

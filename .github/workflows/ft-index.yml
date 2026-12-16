@@ -43,6 +43,9 @@ jobs:
       - uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
         with:
           node-version: 22
+      - name: Refresh sitemap candidates (plain HTTP; new months + the 2 most recent)
+        continue-on-error: true # the crawl doesn't depend on it
+        run: node scripts/sitemap_index.mjs --since '${{ inputs.since || '2021-12-01' }}'
       - name: Crawl stream pages
         id: crawl
         env:

@@ -139,3 +139,36 @@ test('resolveSections: explicit list, or all = sections.txt (comments/blank line
   for (const s of ['alphaville', 'unhedged', 'markets', 'equities', 'lex', 'ft-view', 'martin-wolf', 'gillian-tett', 'technology']) assert.ok(all.includes(s), s);
   assert.ok(all.every((s) => /^[a-z0-9-]+$/.test(s)));
 });
+
+test('sweep TSV: last line wins in a file; terminal beats retryable across files', async () => {
+  const { parseSweepTsv, sweepLine } = await import('../scripts/backfill_lib.mjs');
+  const A = '00000000-0000-0000-0000-00000000000a', B = '00000000-0000-0000-0000-00000000000b';
+  const f1 = [sweepLine({ slug: A, status: 'failed', attempts: 1, at: '2026-12-16T01:00' }),
+    sweepLine({ slug: A, status: 'ok', attempts: 1, at: '2026-12-16T02:00', published: '2023-04-05T10:00:00Z', sections: ['markets', 'equities'] }),
+    'garbage line', ''].join('\n');
+  const f2 = sweepLine({ slug: A, status: 'failed', attempts: 2, at: '2026-12-16T03:00' }) + '\n' + sweepLine({ slug: B, status: 'offsection', at: '2026-12-16T01:00' });
+  const m = parseSweepTsv([f1, f2]);
+  assert.equal(m.get(A).status, 'ok'); // terminal in f1 beats later retryable in f2
+  assert.deepEqual(m.get(A).sections, ['markets', 'equities']);
+  assert.equal(m.get(A).published, '2023-04-05');
+  assert.equal(m.get(B).status, 'offsection');
+  assert.equal(m.size, 2);
+});
+
+test('buildSweepSlice: excludes, shards, oldest lastmod first', async () => {
+  const { buildSweepSlice, fnv1a: h } = await import('../scripts/backfill_lib.mjs');
+  const rows = Array.from({ length: 40 }, (_, i) => ({ slug: `00000000-0000-0000-0000-${String(i).padStart(12, '0')}`, lastmod: `2024-0${(i % 9) + 1}-01` }));
+  const exclude = new Set([rows[0].slug]);
+  const parts = [0, 1, 2].map((shard) => buildSweepSlice(rows, { shard, of: 3, exclude }));
+  assert.equal(parts.flat().length, 39);
+  for (const [shard, p] of parts.entries()) for (const r of p) assert.equal(h(r.slug) % 3, shard);
+  for (const p of parts) for (let i = 1; i < p.length; i++) assert.ok(p[i - 1].lastmod <= p[i].lastmod);
+});
+
+test('sweepSections: sections.txt order, live blogs never members', async () => {
+  const { sweepSections } = await import('../scripts/backfill_lib.mjs');
+  const table = [{ name: 'alphaville', concept: 'a' }, { name: 'markets', concept: 'm' }, { name: 'lex', concept: 'l' }];
+  assert.deepEqual(sweepSections(['m', 'x', 'a'], table), ['alphaville', 'markets']);
+  assert.deepEqual(sweepSections(['m'], table, { live: true }), []);
+  assert.deepEqual(sweepSections([], table), []);
+});

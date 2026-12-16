@@ -232,7 +232,7 @@ export const disposeContext = (cdp, browserContextId) =>
 //   dominate a tab's CPU; on a 4-vCPU runner 8 full tabs saturated it (load 8-11,
 //   25% failures, CI 2026-12-16). CSS is kept: innerText depends on it.
 // opts.extraJs: an expression evaluated on a successfully loaded page; result in res.extra.
-export async function fetchArticle(cdp, url, { spoofHeaders = false, freshContext = false, browserContextId: ctxIn, blockedUrls, headerMode = 'extra', challengeBailMs = null, lean = false, extraJs = null } = {}) {
+export async function fetchArticle(cdp, url, { spoofHeaders = false, freshContext = false, browserContextId: ctxIn, blockedUrls, headerMode = 'extra', challengeBailMs = null, lean = false, extraJs = null, shellGraceMs = SHELL_GRACE_MS } = {}) {
   const ownCtx = !ctxIn && freshContext ? await newContext(cdp) : undefined;
   const browserContextId = ctxIn ?? ownCtx;
   let targetId, s, offLean = null;
@@ -291,7 +291,7 @@ export async function fetchArticle(cdp, url, { spoofHeaders = false, freshContex
       const r = await cdp.send('Runtime.evaluate', { expression: EXTRACT_JS, returnByValue: true }, s);
       article = r.result.value;
       if (article && (article.paragraphCount > 0 || article.barrier)) { timing.hydratedMs = Date.now() - t0; break; }
-      if (Date.now() - readyAt > (challengeSeen ? SHELL_GRACE_AFTER_CHALLENGE_MS : SHELL_GRACE_MS)) break;
+      if (Date.now() - readyAt > (challengeSeen ? SHELL_GRACE_AFTER_CHALLENGE_MS : shellGraceMs)) break;
     }
     if (!article) {
       // challenge never cleared within the deadline: report what the page is
@@ -307,7 +307,7 @@ export async function fetchArticle(cdp, url, { spoofHeaders = false, freshContex
     }
     timing.totalMs = Date.now() - t0;
     let extra;
-    if (extraJs && article?.paragraphCount > 0) {
+    if (extraJs && readyAt !== null) {
       extra = (await cdp.send('Runtime.evaluate', { expression: extraJs, returnByValue: true }, s).catch(() => null))?.result?.value;
     }
     return { ok: true, challengeCleared: readyAt !== null, challengeSeen, article, timing, extra };
@@ -347,6 +347,7 @@ async function enableLean(cdp, s) {
 //  - opts.reconnect(deadCdp) (optional) is awaited after a CDP/socket error and must return a fresh open CDP
 //  - result.cdp is the CDP to keep using (it changes after a reconnect)
 //  - opts.contextMode: see CONTEXT_MODES (default 'article'; legacy freshContext:true = 'attempt')
+//  - opts.settle(res) (optional): true = stop and return this result as-is (res.settled)
 const fmtTiming = (t) => !t ? '?' : `${(t.totalMs / 1000).toFixed(1)}s`
   + ` (ready ${t.readyMs === null ? '-' : (t.readyMs / 1000).toFixed(1) + 's'}`
   + `${t.challengeMs !== null ? ', after challenge' : ''}`
@@ -355,7 +356,7 @@ const fmtTiming = (t) => !t ? '?' : `${(t.totalMs / 1000).toFixed(1)}s`
 export async function fetchArticleWithRetry(cdp, url, attempts = 3, opts = {}) {
   const mode = opts.contextMode ?? (opts.freshContext ? 'attempt' : 'article');
   if (!CONTEXT_MODES.includes(mode)) throw new Error(`bad contextMode ${mode}`);
-  const fetchOpts = { spoofHeaders: opts.spoofHeaders, freshContext: mode === 'attempt', blockedUrls: opts.blockedUrls, headerMode: opts.headerMode, challengeBailMs: opts.challengeBailMs ?? null, lean: !!opts.lean, extraJs: opts.extraJs ?? null };
+  const fetchOpts = { spoofHeaders: opts.spoofHeaders, freshContext: mode === 'attempt', blockedUrls: opts.blockedUrls, headerMode: opts.headerMode, challengeBailMs: opts.challengeBailMs ?? null, lean: !!opts.lean, extraJs: opts.extraJs ?? null, ...(opts.shellGraceMs ? { shellGraceMs: opts.shellGraceMs } : {}) };
   let ctx = null; // 'article' mode: one context for all of this article's attempts
   let last = 'unknown';
   try {
@@ -368,6 +369,10 @@ export async function fetchArticleWithRetry(cdp, url, attempts = 3, opts = {}) {
         const a = res.article;
         if (!a) last = 'no-article';
         else if (a.barrier === 'challenge-stuck') last = 'challenge-stuck';
+        else if (opts.settle?.(res)) { // caller can classify this page without a body (sweep: off-section)
+          console.error(`[ft_lib] attempt ${attempt}/${attempts} settled in ${fmtTiming(res.timing)}`);
+          return { ...res, cdp, attempt, settled: true };
+        }
         else if (a.paragraphCount === 0 && !a.barrier) last = 'empty-shell';
         else {
           console.error(`[ft_lib] attempt ${attempt}/${attempts} ok in ${fmtTiming(res.timing)}`);
@@ -391,11 +396,16 @@ export async function fetchArticleWithRetry(cdp, url, attempts = 3, opts = {}) {
   return { ok: false, error: last, cdp };
 }
 
-// Section list: an explicit comma list, or 'all'/empty = every line of sections.txt.
+// sections.txt rows: [{ name, concept }] in file order.
+export function sectionTable() {
+  return readFileSync(join(HERE, 'sections.txt'), 'utf8').split('\n')
+    .map((l) => l.replace(/#.*/, '').trim()).filter(Boolean)
+    .map((l) => { const [name, concept = null] = l.split(/\s+/); return { name, concept }; });
+}
+// Section list: an explicit comma list, or 'all'/empty = every section in sections.txt.
 export function resolveSections(arg) {
   if (arg && arg !== 'all') return arg.split(',').map((x) => x.trim()).filter(Boolean);
-  return readFileSync(join(HERE, 'sections.txt'), 'utf8').split('\n')
-    .map((l) => l.replace(/#.*/, '').trim()).filter(Boolean);
+  return sectionTable().map((r) => r.name);
 }
 
 export const ftSlug = (url) =>

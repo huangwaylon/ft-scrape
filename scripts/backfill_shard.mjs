@@ -9,22 +9,30 @@
 //   node scripts/backfill_shard.mjs --shard 0 --of 4 \
 //       [--sections all|alphaville,unhedged,...] [--since 2021-12-01] \
 //       [--budget-minutes 320] [--staging dir] [--context-mode article] [--challenge-bail-ms 1000]
-//       [--concurrency 4] [--lean 1]
+//       [--concurrency 4] [--lean 1] [--sweep 1]
+//
+// --sweep 1 (default): after the index slice, work through this shard's share of the
+// sitemap candidates (index/sitemap/*.txt, every FT article modified since 2021-12, minus
+// everything in a section index). Each is fetched and filed under the first section whose
+// concept id (sections.txt) is in its HTML; non-members are recorded 'offsection' and
+// published-before-since members 'old', both terminal. This reaches articles older than
+// the listings' 200-page cap. Sweep state: state/sweep-shard-<k>.tsv (append-only).
 //
 // Writes into --staging (default backfill-out/shard-<k>/):
 //   articles/YYYY-MM-DD/<slug>.md     fetched articles (markdown corpus format)
 //   state.json                        slug -> {status, attempts, at, section, title} for every attempted slug
+//   sweep.tsv                         this shard's sweep state (committed history + this run's lines)
 //   summary.json                      counts for the merge job's report
 //
 // Skips slugs already handled: this shard's state.json (resume), the poll's
 // state/seen.json (rolling corpus), and any existing articles/*/<slug>.md.
 // Logs counts only, never article text.
 
-import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, writeFileSync } from 'node:fs';
+import { appendFileSync, existsSync, mkdirSync, readFileSync, readdirSync, renameSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { articleStatus, CDP, ensureBrave, fetchArticleWithRetry, readJsonl, resolveSections, sleep } from '../ft_lib.mjs';
-import { buildSlice, mergeShardStates } from './backfill_lib.mjs';
+import { articleStatus, CDP, ensureBrave, fetchArticleWithRetry, readJsonl, resolveSections, sectionTable, sleep } from '../ft_lib.mjs';
+import { buildSlice, buildSweepSlice, mergeShardStates, parseSweepTsv, sweepLine, sweepSections, SWEEP_TERMINAL } from './backfill_lib.mjs';
 import { articleToMarkdown, pubDateDir } from '../md.mjs';
 
 const HERE = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -49,6 +57,7 @@ const CONCURRENCY = Math.max(1, Number(args.concurrency ?? 4));
 // per-IP (throughput flat at ~0.6 ok/s/runner for 4, 8, 12 in flight; extras just fail).
 const LEAN = (args.lean ?? '1') !== '0';
 const CHALLENGE_BAIL_MS = Number(args['challenge-bail-ms'] ?? 1000) || null; // 0 = wait challenges out
+const SWEEP = (args.sweep ?? '1') !== '0';
 const STAGING = args.staging ?? join(HERE, 'backfill-out', `shard-${SHARD}`);
 if (!Number.isInteger(SHARD) || SHARD < 0 || SHARD >= OF) {
   console.error(`bad --shard ${args.shard} (of ${OF})`);
@@ -101,6 +110,48 @@ if (existsSync(articlesDir)) {
 const todo = slice.filter((it) => !done.has(it.slug));
 console.log(`[shard ${SHARD}] slice ${slice.length}, done ${slice.length - todo.length}, todo ${todo.length}`);
 
+// ---------- sitemap sweep candidates ----------
+const TABLE = sectionTable();
+const sweepFile = join(STAGING, 'sweep.tsv');
+const committedSweep = join(stateDir, `sweep-shard-${SHARD}.tsv`);
+let sweepTodo = [];
+const sweepState = new Map();
+if (SWEEP) {
+  mkdirSync(STAGING, { recursive: true });
+  // staging sweep.tsv = this shard's committed history (once), then appended to
+  if (!existsSync(sweepFile)) writeFileSync(sweepFile, existsSync(committedSweep) ? readFileSync(committedSweep, 'utf8') : '');
+  const texts = existsSync(stateDir) ? readdirSync(stateDir).filter((f) => /^sweep-shard-\d+\.tsv$/.test(f) && f !== `sweep-shard-${SHARD}.tsv`)
+    .map((f) => readFileSync(join(stateDir, f), 'utf8')) : [];
+  texts.push(readFileSync(sweepFile, 'utf8'));
+  for (const [k, v] of parseSweepTsv(texts)) sweepState.set(k, v);
+  // never sweep what a listing already covers (any section in sections.txt), nor anything done
+  const exclude = new Set(done);
+  for (const { name } of TABLE) {
+    const f = join(HERE, 'index', `${name}.jsonl`);
+    if (existsSync(f)) for (const it of readJsonl(f)) { const sl = it.url?.match(/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/)?.[0]; if (sl) exclude.add(sl); }
+  }
+  for (const [k, v] of sweepState) if (SWEEP_TERMINAL.has(v.status)) exclude.add(k);
+  const smDir = join(HERE, 'index', 'sitemap');
+  const rows = existsSync(smDir) ? readdirSync(smDir).filter((f) => /^\d{4}-\d{2}\.txt$/.test(f)).sort()
+    .flatMap((f) => readFileSync(join(smDir, f), 'utf8').split('\n').map((l) => { const [slug, lastmod] = l.split(' '); return { slug, lastmod }; }).filter((r) => r.slug)) : [];
+  sweepTodo = buildSweepSlice(rows, { shard: SHARD, of: OF, exclude });
+  const tally = {};
+  for (const v of sweepState.values()) tally[v.status] = (tally[v.status] ?? 0) + 1;
+  console.log(`[shard ${SHARD}] sweep: ${rows.length} sitemap rows, todo ${sweepTodo.length}, state ${JSON.stringify(tally)}`);
+}
+// On a loaded page: which section concept ids are in the HTML, is it a live blog, and is
+// it a genuine FT page (not a challenge interstitial / error shell) — only then may a page
+// without section ids be settled as off-section.
+const SWEEP_JS = `(() => {
+  const h = document.documentElement.outerHTML;
+  const ids = ${JSON.stringify(TABLE.map((r) => r.concept).filter(Boolean))}.filter((i) => h.includes(i));
+  const ld = [...document.querySelectorAll('script[type="application/ld+json"]')].map((x) => x.textContent).join(' ');
+  const live = /LiveBlogPosting/.test(ld) || !!document.querySelector('[data-trackable="live-blog"], .live-blog, [class*="LiveBlog"]');
+  const real = location.hostname === 'www.ft.com' && !!document.querySelector('meta[property="og:title"]')
+    && !/security verification|just a moment|attention required/i.test(document.title);
+  return { ids, live, real };
+})()`;
+
 // ---------- fetch ----------
 mkdirSync(join(STAGING, 'articles'), { recursive: true });
 // Atomic writes: a kill mid-write must not corrupt state.json/summary.json.
@@ -110,7 +161,8 @@ const writeJsonAtomic = (file, obj) => {
 };
 const saveState = () => writeJsonAtomic(stateFile, state);
 const startedAt = Date.now();
-const counts = { fetched: 0, barrier: 0, failed: 0, gaveup: 0, skippedDone: slice.length - todo.length, remaining: todo.length };
+const counts = { fetched: 0, barrier: 0, failed: 0, gaveup: 0, skippedDone: slice.length - todo.length, remaining: todo.length + sweepTodo.length,
+  sweepFetched: 0, offsection: 0, old: 0, sweepRemaining: sweepTodo.length };
 const saveSummary = () => writeJsonAtomic(join(STAGING, 'summary.json'), { shard: SHARD, of: OF, ...counts });
 saveSummary(); // present even if the job is killed before the first article
 
@@ -133,7 +185,50 @@ async function reconnect(dead) {
   return reconnecting;
 }
 
+async function handleSweep(it, w) {
+  const url = `https://www.ft.com/content/${it.slug}`;
+  const res = await fetchArticleWithRetry(cdp, url, 3, {
+    spoofHeaders: true, contextMode: CONTEXT_MODE, challengeBailMs: CHALLENGE_BAIL_MS, lean: LEAN, reconnect,
+    extraJs: SWEEP_JS, shellGraceMs: 5000,
+    // a genuine FT page with no section id (or a live blog) is decided without a body
+    settle: (r) => !!(r.extra?.real && !r.challengeSeen && (r.extra.live || r.extra.ids.length === 0)),
+  });
+  const prev = sweepState.get(it.slug);
+  const a = res.article;
+  const published = a?.published ?? a?.jsonld?.datePublished ?? '';
+  let status, sections = [];
+  if (res.settled) status = 'offsection';
+  else {
+    status = articleStatus(res);
+    if (status === 'ok') {
+      sections = sweepSections(res.extra?.ids ?? [], TABLE, { live: res.extra?.live });
+      if (!sections.length) status = 'offsection';
+      else if (published && published.slice(0, 10) < SINCE) status = 'old';
+    }
+  }
+  const attempts = SWEEP_TERMINAL.has(status) ? (prev?.attempts ?? 0) : (prev?.attempts ?? 0) + 1;
+  if (!SWEEP_TERMINAL.has(status) && attempts >= 5) status = 'gaveup';
+  if (status === 'ok') {
+    const rss = { feed: sections[0], title: a.title, pubDate: published };
+    const dir = join(STAGING, 'articles', pubDateDir(a, rss));
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(join(dir, `${it.slug}.md`), articleToMarkdown(a, rss));
+  }
+  const rec = { slug: it.slug, status, attempts, at: new Date().toISOString().slice(0, 16), published, sections };
+  sweepState.set(it.slug, rec);
+  appendFileSync(sweepFile, sweepLine(rec) + '\n');
+  if (status === 'ok') counts.sweepFetched++;
+  else if (status === 'offsection' || status === 'old') counts[status]++;
+  else counts[status]++; // barrier / failed / gaveup
+  counts.remaining--; counts.sweepRemaining--;
+  saveSummary();
+  if (status === 'ok' || !SWEEP_TERMINAL.has(status)) {
+    console.log(`[shard ${SHARD}/w${w}] sweep ${status} ${it.slug} ${sections.join(',')} ${published.slice(0, 10)} "${(a?.title ?? '').slice(0, 50)}"`);
+  }
+}
+
 async function handle(it, w) {
+  if (it.sweep) return handleSweep(it, w);
   const res = await fetchArticleWithRetry(cdp, it.url, 3, { spoofHeaders: true, contextMode: CONTEXT_MODE, challengeBailMs: CHALLENGE_BAIL_MS, lean: LEAN, reconnect });
   let status = articleStatus(res);
   // 'barrier'/'failed' are retryable: count attempts across runs; at 5 the
@@ -156,21 +251,23 @@ async function handle(it, w) {
 }
 
 try {
-  if (todo.length > 0) {
+  if (todo.length + sweepTodo.length > 0) {
     cdp = new CDP(await ensureBrave({ port: 9222 }));
     await cdp.open();
     // CONCURRENCY workers on one browser, each article in its own cookie jar
     // (contextMode 'article'), pulling from a shared queue. Node is single-
     // threaded, so the state/summary writes between awaits don't interleave.
+    // index items first (all relevant), then sweep candidates
+    const queue = [...todo, ...sweepTodo.map((x) => ({ ...x, sweep: true }))];
     let next = 0, budgetLogged = false;
-    await Promise.all(Array.from({ length: Math.min(CONCURRENCY, todo.length) }, async (_, w) => {
+    await Promise.all(Array.from({ length: Math.min(CONCURRENCY, queue.length) }, async (_, w) => {
       await sleep(w * 1500); // stagger the first navigations
-      while (next < todo.length) {
+      while (next < queue.length) {
         if (Date.now() - startedAt > BUDGET_MS) {
           if (!budgetLogged) { budgetLogged = true; console.log(`[shard ${SHARD}] budget exhausted`); }
           return;
         }
-        const it = todo[next++];
+        const it = queue[next++];
         try { await handle(it, w); }
         catch (e) { console.log(`[shard ${SHARD}/w${w}] error ${it.slug}: ${e.message}`); } // leave it for next round
         await sleep(1500);
@@ -180,7 +277,8 @@ try {
 } finally {
   // A crash/kill mid-loop must still leave a summary and a consistent state.
   cdp?.close();
-  counts.remaining = todo.length - (counts.fetched + counts.barrier + counts.failed + counts.gaveup);
+  // remaining = queue items not attempted this run (both kinds); kept up to date incrementally
+  counts.remaining = Math.max(0, counts.remaining);
   saveSummary();
   saveState();
 }
