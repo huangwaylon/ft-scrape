@@ -1,6 +1,6 @@
 # 2022-08-15
 
-121 articles · [August 2022](../README.md)
+127 articles · [August 2022](../README.md)
 
 - [Afghan roads once menaced by the Taliban are now safer — for some](c1271483-7c21-4241-b553-c12c8905d351.md) · *ft*
 - [Letter: Boredom is just as much a problem for the elderly](0f2b8e1e-da76-4b04-a152-ec24df3f4efc.md) · *ft*
@@ -45,9 +45,11 @@
 - [China ratchets up pressure on Taiwan after US congressional visit](29d75988-217e-458d-88dc-0d679e055e93.md) · *ft*
 - [How to eat like a local in Toronto](c1b74f7c-2bde-41cd-bef3-4627059126f9.md) · *ft*
 - [Postcard from Khiva: weaving magic at the Silk Carpet Workshop](9f2eccd6-4ef6-44c9-9350-19e8ed1fda64.md) · *ft*
+- [Thungela to pay bumper dividend as coal price soars](016b8094-84b9-48f1-b90d-5f4981b42b8d.md) · *markets*
 - [UK life insurer Phoenix boosted by corporate pension deals](9ab3ba6e-e566-4fa5-a80c-3602544356c8.md) · *ft*
 - [Hong Kong accounting watchdog launches second probe into Evergrande and PwC](31645bcd-a407-4ff1-9b1a-a8af6d939c84.md) · *ft*
 - [Treatt shares plummet on profit warning as inflation bites](e635175f-a74f-4e4b-92d7-3820b5d4278b.md) · *ft*
+- [UK becomes first country to approve Omicron-specific Covid booster](ffde06e6-afc2-40c0-be45-ed50a61afe7f.md) · *ft*
 - [Funds want SEC’s ESG names rule ‘discarded’](3564fab0-d0b8-4166-981f-0b1732560996.md) · *markets*
 - [Can people still afford to be anti-work?](0f220560-04b2-4e72-833d-27bfec3c2d66.md) · *ft*
 - [Mondrian Evolution, Fondation Beyeler review — a masterly line-up from the master of lines](9d8d5e43-aaad-4864-a0d2-dad9fd3439ae.md) · *ft*
@@ -64,12 +66,14 @@
 - [Labour shortages cause £60mn of food waste on British farms, survey finds](0d417fed-3f88-455e-992d-054656890705.md) · *ft*
 - [Reinsurance/natural disasters: secondary perils are ready for prime time](2ebe609b-6faf-4663-a483-a5e89a420b76.md) · *lex*
 - [Persuading people to worry about the long term is harder than you think](db4ab4c4-56b9-4706-bd0f-d2e3fca7d436.md) · *ft*
+- [Jazz harpist Brandee Younger plays to her instrument’s strengths — review](690b1049-b3f4-468e-b309-766347710dc3.md) · *ft*
 - [M&G: new chief may yield value at lower risk than a break-up](0f9a1bd1-c80f-4807-8514-914e0232f8e5.md) · *lex*
 - [Can the UK limit energy costs this winter?](e220c77a-9644-4147-bca8-7f5459bb1f50.md) · *ft*
 - [Activist investor Third Point urges sweeping changes at Disney](5bfa9fd6-5df9-41d9-9309-85e50c9ee431.md) · *ft*
 - [The Second Coming of Adam Neumann](89cbadb5-bc4c-4a2c-853a-ad0436aa00ba.md) · *alphaville*
 - [Heathrow extends passenger cap to end of October](c14e7d73-e619-45c9-a807-50c56513dc67.md) · *ft*
 - [William Ruto wins Kenya’s presidential election amid dispute](4359475c-fffb-4d5c-8815-eb608fe23cc1.md) · *ft*
+- [This is not the way to choose Britain’s next prime minister](1442588e-084a-4f38-970c-17ed6b8e5cc3.md) · *ft-view*
 - [European fintechs muscle up through flurry of mergers](02c12f17-b2b7-4815-a270-f04dc2aa1b2b.md) · *markets*
 - [Chinese economy ‘in desperate situation’](990bda2e-54b0-4712-8b47-065eef49449e.md) · *ft*
 - [Galaxy Digital commits to Nasdaq listing after ending BitGo deal](7abb8d9d-3e74-4091-950f-25130bbf98cf.md) · *markets* (technology)
@@ -91,6 +95,7 @@
 - [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](38e8fce5-45e2-4f82-95f1-a5222fe22bb1.md) · *ft*
 - [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](3a84596b-ecf6-497e-9d0a-fa8281dd06db.md) · *ft*
 - [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](52f48dca-39fd-43ae-8644-ba9f602aea4a.md) · *ft*
+- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](54ca8ab2-4b0b-4e8b-8738-9367f7b96529.md) · *ft*
 - [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](64ceafc4-4779-434c-9cf0-522dcd7d0034.md) · *ft*
 - [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](7fa5afd4-90ff-4bf4-99ce-320d2cfb395e.md) · *ft*
 - [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](80dd8fc7-3446-4e3d-981a-3cde1d003713.md) · *ft*
@@ -113,6 +118,7 @@
 - [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](e5fa72c8-eba7-4e1b-8acd-29659307ea60.md) · *ft*
 - [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](e648a834-ba95-4ff5-8871-e3cb4224700e.md) · *ft*
 - [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](f057a2ba-78c1-4a18-8c7b-7ef98ef60e56.md) · *ft*
+- [Live news updates from August 16: Crimea rocked by explosions, Philips chief van Houten to step down](f2c61127-a12c-4d6d-8b8b-dd85c603abb5.md) · *ft*
 - [Letter: UK has reputation to keep on financial regulation](2e685eb6-7be5-4d15-bcc0-159d7f9675ce.md) · *ft*
 - [FT Crossword: Number 17,174](99817682-7ad4-4ba9-a880-d61838ebc5e6.md) · *ft*
 - [Letter: Drax biomass plant is ‘bonkers’ on both counts](92873802-fdeb-473b-b686-381393fe99ce.md) · *ft*

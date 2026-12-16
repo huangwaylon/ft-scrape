@@ -1,6 +1,6 @@
 # 2022-07-13
 
-159 articles · [July 2022](../README.md)
+165 articles · [July 2022](../README.md)
 
 - [Letter: This sounds like a case of the emperor’s new clothes](ecd7f30b-5e1b-4df1-9cd3-ac9080fec326.md) · *ft*
 - [‘A train wreck in slow motion’: government missteps ignite Sri Lanka street revolt](c2d1267a-064c-477e-85d4-b7cf1ce751c2.md) · *ft*
@@ -32,6 +32,7 @@
 - [Twitter turns Elon Musk’s own Tweets against him to build case for $44bn deal](e1e69394-9eba-4f38-bf50-2fbf542b0f01.md) · *technology*
 - [How to make sustainable investing work](911a90ea-0438-436f-9ae4-17c15ba2481c.md) · *markets*
 - [Why Pfizer’s ‘living with Covid’ pill is not a miracle drug](671e7315-cd1f-47f2-80c9-c4dbfff030c9.md) · *ft*
+- [Hoax: The Popish Plot That Never Was — old fake news](ef1e470b-f072-4d47-ae5b-df804d4ee894.md) · *ft*
 - [Ambrose Akinmusire grips with quick-witted virtuosity at the Jazz Café](7c15ae4c-90d3-4f69-9716-581c328ce6db.md) · *ft*
 - [What can the UK learn from the Dutch approach to end-of-life care?](bd248774-089b-4e20-b157-40ced3917b84.md) · *ft*
 - [Snap explores plans to let users showcase NFTs as filters](d6a89a18-4ad4-415a-a810-0ca1668cddc9.md) · *markets* (technology)
@@ -93,6 +94,7 @@
 - [MI5 needs more funds to combat rightwing terrorism in UK, say MPs](e52cbb92-7488-4294-b65d-ec999c18079c.md) · *ft*
 - [Rishi Sunak and Penny Mordaunt become frontrunners in Conservative leadership race](0c8ae5cd-2eda-4dfe-bf86-fc13a16cd52e.md) · *ft*
 - [Sri Lanka’s woes are a warning to other developing nations](08c6d823-9d2b-4e63-b5b9-d343121f7648.md) · *markets* (ft-view)
+- [Biden feels the heat as US inflation hits 40-year high](ecc33d16-04ca-4c60-b1cc-229ba29d4fab.md) · *martin-wolf* (gillian-tett)
 - [Fans not to blame for Champions League unrest, says French Senate](fe9885ca-586e-4f16-9227-914fe5a3a4d4.md) · *ft*
 - [UK steelmakers outraged at plan to ease anti-dumping measures on China](59f9d0a6-229f-4b70-99be-9df4be202b99.md) · *ft*
 - [Libya’s prime minister pushes for new chief of state oil company](a6c6fca9-5f01-4b15-b9ef-f66465087b35.md) · *markets*
@@ -139,19 +141,23 @@
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](c02931d9-7931-4f25-8ef3-76345ff7a632.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](c2c2df74-065c-4018-93e5-f6558d88d212.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](ca4bc156-fb80-4b00-bc7e-2c16f8eb09b5.md) · *ft*
+- [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](cb0c87ad-4598-4f3a-bb65-8bbb7c451f3d.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](cb70e9ac-fcb9-43fe-bfce-77ce282d2dd8.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](cd1d3389-7005-4c79-a342-e05815fcdaf2.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](cebbd696-0543-4f0f-b0a5-786c9ab696eb.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](d9057a7c-9669-4cea-b2c1-9f7d6c2af4ca.md) · *ft*
+- [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](d9635f0d-0482-4685-852a-53878966001c.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](ddc9814a-25cd-4d3b-ad53-ca2b360fb4e5.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](e3543782-7ed5-4f81-bfdf-039ea2b51bf6.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](e4159fda-c753-419d-8b10-a55615524f95.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](e71c60dd-4ede-4ac3-b2f3-9a7a284e69d6.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](e76b110b-78a9-43ff-ae83-14cdbb2f103c.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](e78ab5ec-e95a-4dd6-ac5d-555711871304.md) · *ft*
+- [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](ea297abc-90fa-4f62-bd30-9e1e8771c4d5.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](ecd12ca7-239f-4cec-9897-24ef121012bc.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](ef6ab67f-c175-4e8e-b07d-ed9a1c5b1eeb.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](f216ed2d-a0c5-4e77-a363-2995df8376eb.md) · *ft*
+- [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](f2cf7ded-13aa-4cdf-a19b-66208697b23b.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](fdd60ad9-2ba6-46de-b836-d910f836d5af.md) · *ft*
 - [FT Crossword: Number 17,146](45c9697c-ce46-4ce5-a36c-5e3dcca99594.md) · *ft*
 - [Letter: Defence assurances on stockholdings fall short](cad8f725-ac57-4d3a-8fac-e1ad0f18451d.md) · *ft*

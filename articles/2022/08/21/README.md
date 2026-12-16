@@ -1,18 +1,24 @@
 # 2022-08-21
 
-56 articles · [August 2022](../README.md)
+75 articles · [August 2022](../README.md)
 
+- [Chipmakers caught in crossfire of rising US-China geopolitical tensions](ffa21fd7-b8d9-4a15-be2b-cce21d12371d.md) · *technology*
 - [Parody takes a serious turn for big name brands](2feb3a39-cfba-4399-aa80-f19fb5562bf1.md) · *ft*
 - [SoftBank sold Alibaba shares to reassure investors, finance chief admits](ef6b1b24-a70a-403f-bcd1-d19b8c611f80.md) · *technology*
+- [Taiwan welcomes more foreign delegations despite Chinese pressure](82a27c50-1831-4953-9f69-e98e6e43b889.md) · *ft*
 - [Five enchanting Asian escapes](cb781921-2687-44b8-80d1-2a87e2afe203.md) · *ft*
+- [Malawi’s president vows to crack down on graft after state resources probe](f1788438-7ece-4716-bb15-329442414488.md) · *ft*
 - [Oleg Rogynskyy of People.ai: ‘I had a gut feeling that a war was going to start’](63c0e9cf-2609-413d-a67d-f3b0fa8c3b2f.md) · *technology*
 - [UK industry braced for bleak winter as soaring energy costs threaten closures](0df8bde0-7c41-4574-9712-2b4c25650cd3.md) · *ft*
 - [Strike at UK’s biggest port threatens supply chain disruption](b434a2ad-fe74-46bd-84e0-5067d3a2a6ec.md) · *ft*
+- [Crude awakening: the German town on the front line of Russian sanctions](0c5d883b-e282-436f-85d9-08b6f3ba2abf.md) · *markets*
 - [Brussels warns of Covid vaccination fatigue as it urges fresh drive for jabs](e781c422-9966-4390-ba0c-af0ed7e95613.md) · *ft*
 - [Thursdays really are the new Fridays](7166c0e1-c276-476f-a016-79298d2e4408.md) · *ft*
 - [‘Apathy and frustration’: Younger Tories unenthused by leadership rivals](e5f71ec1-59df-4943-829c-c4742237a778.md) · *ft*
+- [Randox: the next test for the UK government’s favourite diagnostics firm](2ff6d8db-1a50-4261-9596-a7ecc32480c0.md) · *ft*
 - [A sceptic’s guide to crypto: boom and bust](75f22145-7ab0-41bc-98bd-289b0ab1a11d.md) · *ft*
 - [Shapewear start-ups: pandemic pantry raiders yield elastic demand](3b9b5aae-9fd9-45d2-ad1f-c2702d8c0697.md) · *lex*
+- [Did the Fed’s preferred inflation gauge ease last month?](e12f4556-ffea-4253-a33c-d7c912c55629.md) · *markets*
 - [Strategic Value Partners sued in case revealing distressed debt tensions](4e9d2e96-88d0-48a5-877a-13c80adc6cdd.md) · *ft*
 - [Republicans attack $80bn funding boost for US tax collection agency](0e6b22fe-f326-4c8c-a37c-2ea754c8a3b6.md) · *ft*
 - [Daughter of prominent Putin supporter killed in Moscow car bomb attack](a1ce13e8-2d6e-442b-83c6-5155a6d4ea80.md) · *ft*
@@ -25,6 +31,7 @@
 - [An August work trip for central bankers](5cf83455-d18a-4bb2-ae94-13f6650f5b72.md) · *ft*
 - [NSO changes CEO as part of broader shake-up](f2ecdd56-6a18-48e5-bf70-0bddcbdf61ef.md) · *technology*
 - [Russia rules out peace deal to end Ukraine war](c9381570-5e3c-4e89-a5a0-7a98bbd880f6.md) · *ft*
+- [Dubai looks to restart mothballed luxury developments for wave of wealthy incomers](55df051a-45d7-4bff-bc2d-74d27388b1e3.md) · *ft*
 - [Bulb bailout cost set to top £4bn by spring](cbe1c23e-e929-42ec-8f0d-58065802c53e.md) · *ft*
 - [FirstFT: Top Russian diplomat rules out hopes of quick end to Ukraine war](c5f4f6f3-9bd4-4f12-bb2a-a60fb4052477.md) · *ft*
 - [For profit or power: Philippines’ richest man ventures into media](c881f6e4-c873-47fe-a96f-680b54d0cc02.md) · *ft*
@@ -36,8 +43,11 @@
 - [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](02a996ee-65f1-4a26-b033-99964c5c7e84.md) · *ft*
 - [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](07daea83-1a5f-4f66-ae3c-01e96d9c3297.md) · *ft*
 - [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](1048cb5c-b94e-46cd-9cd2-a703ec99b819.md) · *ft*
+- [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](172bd89b-fa48-4cb3-97e5-b1d32837a9b4.md) · *ft*
 - [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](2082cdb6-f866-46f1-bb31-8897de68c3b6.md) · *ft*
 - [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](2aca4e02-5af6-4a44-b4c5-b3f14eaa1845.md) · *ft*
+- [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](2b1b09d5-b7cd-4d23-8c9a-0e17c8bad691.md) · *ft*
+- [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](2da5d54b-fc88-44a4-b783-f734ee3e73c8.md) · *ft*
 - [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](2e481b0e-c1e0-490d-a86d-1622e8b4f534.md) · *ft*
 - [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](2f4efa98-b709-43e1-96ae-27738948668a.md) · *ft*
 - [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](321b696a-8c7d-470c-87db-d7b05de1827b.md) · *ft*
@@ -50,11 +60,20 @@
 - [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](59c3ad78-9c51-423b-bf11-0b2bab9e5bf3.md) · *ft*
 - [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](6535b069-0802-4c2e-a0ac-41377df5db66.md) · *ft*
 - [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](76b5ee81-1cf4-41e2-9418-7a482c162a63.md) · *ft*
+- [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](7c1b0ebd-0241-499c-a304-b2adb7990b24.md) · *ft*
 - [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](819fe0d5-fbee-4219-b969-50c3bebaf63b.md) · *ft*
+- [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](891d064d-762f-4c51-8c0c-c3ae67f4bac5.md) · *ft*
+- [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](95f584c2-c221-4379-a6ad-f4a075f96919.md) · *ft*
 - [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](99fb562f-0fa4-45f0-b497-1e32c61a57d2.md) · *ft*
 - [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](9fd29c21-977e-4b01-8fdb-e4c969725100.md) · *ft*
+- [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](a378da54-b5f8-4cf8-8a44-fe1409b775ae.md) · *ft*
+- [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](bc46a672-eb59-496c-8fba-0437a05f734a.md) · *ft*
+- [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](beb34239-f84f-4018-bb87-3f73368ddac0.md) · *ft*
 - [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](d5886c4c-7514-4eed-82e1-19ff2eb515c8.md) · *ft*
+- [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](d7d8b558-be5f-4d25-8e61-ba0d1012d70b.md) · *ft*
 - [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](e40f6927-cbdc-489a-b04a-3b73d64f773c.md) · *ft*
 - [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](e6de8ed1-b56b-4040-bc3a-d9b32d1214c1.md) · *ft*
+- [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](ee67f91b-f7ba-42ec-a4c3-1c413287cfd4.md) · *ft*
 - [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](f43fbb58-399d-4247-8d47-28bd37a92b23.md) · *ft*
 - [Live news updates from August 22: Ford to axe 3,000 workers, Saudi Arabia warns on Opec+ production cut](fbadce99-283f-4d09-abbf-3e6e855c14b6.md) · *ft*
+- [University union calls for more investment in staff after pension scheme boost](d3f3df6d-7861-4697-86f9-b44ff3ee4c81.md) · *ft*

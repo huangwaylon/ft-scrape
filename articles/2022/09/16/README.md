@@ -1,25 +1,63 @@
 # 2022-09-16
 
-21 articles · [September 2022](../README.md)
+59 articles · [September 2022](../README.md)
 
+- [Letter: ‘There is no greater joy at the start of the day’](ea3041aa-3e0c-4b32-9619-2c35bc52ded0.md) · *ft*
 - [Letter: Quiet quitting; the French were at it 20 years ago](8d512a57-b339-4558-8cb3-195523f3d163.md) · *ft*
 - [Letter: Second-home feature shows FT’s Chinese walls](7eaeaa4c-630b-441f-8c89-feec2f60f00d.md) · *ft*
+- [Southern Indian blockbusters rival Bollywood tales as box-office hits](3109858d-f6b8-4c9b-8f1c-e190cac98d8e.md) · *ft*
+- [New chancellor seeks to scrap bankers’ bonus cap](2ff93bbb-b208-4619-a30e-8564b1735d93.md) · *ft*
+- [Letter: British lack of deference didn’t help in Brexit vote](123a3538-7e33-4a52-a80b-36397c8386b9.md) · *ft*
+- [Letter: Why doubts persist about Melrose’s takeover of GKN](1c46da00-d104-4c46-8db7-02ad50bda9eb.md) · *ft*
+- [Letter: Bagehot’s central bank rule applies to commodity futures too](3ba18bbf-6cbe-4c42-9b22-d6e90ec0488a.md) · *gillian-tett*
+- [King Charles looks to ‘slim down’ the monarchy](a748a8ae-dfed-4ea1-810b-53f81cc0b394.md) · *ft*
 - [Family of Briton held in UAE urges divestment from Dubai Islamic Bank](6b658635-a7c1-4e89-b4de-dabe1aacf387.md) · *ft*
+- [City of London welcomes plan to scrap bankers’ bonus cap](d3fc81d8-0f29-4069-9f51-9eb9605c24f0.md) · *ft*
+- [A sushi star arrives at Grand Central station](1daf9ae7-4997-49bf-8c84-4ef8bc75d616.md) · *ft*
 - [Battle between Lula and Bolsonaro heats up ahead of Brazil’s election](01c97834-eba1-44f0-95db-2930b57194a5.md) · *ft*
 - [Personality and Power by Ian Kershaw — do ‘great men’ shape the course of world history?](d694747f-f551-40c4-bbc2-0a7b76f1c6e4.md) · *ft*
+- [Education policy cannot be business-as-usual after Covid](b92b95dd-7180-4ed3-900e-56b0e9db0fd1.md) · *ft*
+- [Silver Lake ups stake in Manchester City owner](1c2e61a4-91df-45ff-bcc9-4e7e47fdb3cd.md) · *markets*
 - [Mortgage rates: act fast as increases loom](c86a9a14-86bc-4673-80f9-76a000feb299.md) · *ft*
+- [Italy’s disenchanted southern voters turn against Five Star](252cc6f7-5957-46b4-9922-9c40375619b1.md) · *ft*
 - [Julian Lage: View with a Room album review — a kaleidoscope of textures](e51e9132-c04c-43a0-bab2-9b16bc29b677.md) · *ft*
+- [Germany seizes control of Rosneft oil refineries](c1c66e25-ba3c-464e-bca8-b3fa70ebb747.md) · *markets*
+- [US stocks record biggest weekly loss in months as Fed meeting looms](7cbc2e96-44a2-4940-a46d-6c50348a4e02.md) · *markets* (equities)
 - [The case for déjà vu](315b96cf-8663-48f8-8300-ec0af9013a66.md) · *ft*
+- [Autumn menswear to punch up your wardrobe](11c3dc97-cf75-4eb6-abba-1e65b8cb06f3.md) · *ft*
+- [Days of political cold are over, Truss chimes to the City](ca437132-40c1-4322-aa85-a21d406d9549.md) · *ft*
+- [Rina Sawayama: Hold the Girl album review — gloss and substance in a genre mash-up](ef42f419-0ca1-46f5-b258-04caf8910d5b.md) · *ft*
+- [Suede: Autofiction review — Britpop survivors return with urgent ‘punk’ album](b8fa86f9-3e48-4878-b2f9-7bdb4498db92.md) · *ft*
+- [Solvay plans rare earths push as EU seeks to break reliance on China](e1255bdd-098f-4b74-9759-bc8d48071031.md) · *markets*
+- [Further reading](d602c864-e164-4978-a111-4257bd466473.md) · *alphaville* (markets)
+- [The Queen and the difficult decision not to cancel this column](1188b5b5-e91c-4687-8b4a-dbf7d914393b.md) · *ft*
+- [David Herbert: ‘This stuff is a looking glass into another world’](2c647253-6148-40af-b5a4-bb340bb80cff.md) · *ft*
 - [The hobbyist foresters buying ‘their little bit of England’](ce428685-f730-48b3-bc17-9f80828417aa.md) · *ft*
+- [Radical carpenters: ‘The timber just pops’](be05aa95-c726-48d6-8a65-27e481f2c256.md) · *ft*
 - [The choreography of glassmaking](571ab1f8-5f7f-4193-8a68-12d81f939192.md) · *ft*
 - [Munich Games invokes 1972 massacre in new story of terrorism — TV review](e968b50a-d75d-46cf-bff3-24292d23c8ef.md) · *ft*
+- [Patagonia chair: ‘Put that in your pipe and smoke it, Milton!’](b497af04-4865-4c53-b359-b5f6c1de04f9.md) · *markets*
+- [The King’s problems with pens break the royal spell](a012fd35-d737-47a0-977a-edaabf0e1a35.md) · *ft*
+- [Coinbase turns up the heat on Washington](fe18ab57-dec9-4b55-84d5-82f4afb15d8e.md) · *markets*
 - [Scottish business warns recycling scheme will split UK drinks market](c4b72c85-ed8d-4c2d-9e07-fced133a0ad2.md) · *ft*
+- [How to restructure sovereign debt](1f46e9ac-a930-4ec0-b399-0c042c9d147c.md) · *alphaville* (markets)
+- [Ukraine’s counter-offensive has left Putin encircled at home](1ca316d3-9997-4a1e-aa53-1c7b1fdd62db.md) · *ft*
+- [Corporate insolvencies jump in England and Wales as soaring costs bite](116c29df-8747-4c5d-8f27-65042eaa27db.md) · *ft*
 - [The Lex Newsletter: banking is a reliable unreliable employer](a5de37d4-9acd-4631-ac8c-907f3c750aaa.md) · *lex*
+- [Commons Speaker bars Chinese delegation from Queen’s lying-in-state](e293ef14-12ee-42cf-927e-70b38da47968.md) · *ft*
+- [French TV merger collapses over competition concerns](106edc5b-e161-4401-bc35-dd38a1d738fb.md) · *ft*
 - [Mass grave found in retaken Ukrainian city of Izyum](74ab5209-7df9-4eab-ba2b-8a189dcaf4ee.md) · *ft*
+- [Iranian woman dies after arrest for not observing Islamic dress code](36934e3f-0300-4ba4-96b2-a7ae746faa34.md) · *ft*
+- [FedEx: profit warning is not all macro-related](1680316f-d07e-46a1-9dba-5c4c84b4cdf1.md) · *lex*
+- [The autumn men’s style special 2022](a041d71f-1b8e-4bd2-84c0-5f0a89ded6f6.md) · *ft*
+- [PayPal threatens to pull Phoenix Suns sponsorship after owner’s racist slurs](fd673cd9-6563-42a0-ad2f-f4932e93877d.md) · *ft*
 - [Police watchdog to probe role of race in shooting of Chris Kaba](740d3ca2-6471-4a0a-b752-c97daa574e93.md) · *ft*
 - [London’s largest policing operation prepares for Queen’s funeral](aa7101eb-83e4-4698-84a3-acaaf6f9f341.md) · *ft*
 - [WAP > WIRP](c34b978d-cb70-483a-a0de-ee60692f2f49.md) · *alphaville*
 - [Market reset delivers constant shock therapy](b950e8d9-5dce-4f06-bdec-4cc0db8a804f.md) · *markets* (equities)
+- [Letter: Good to see lessons in lazy free will still apply to Lucy](126c5a5b-e52d-4dba-9e6d-fbe01e1c460e.md) · *ft*
 - [Formula One teams fear losing top staff as labour costs rise](07450f1d-933d-42eb-a732-a607b4e2ad6d.md) · *ft*
+- [Letter: How the young princess stamped her mark](0fb9838f-dcff-4951-84cb-b44141436c56.md) · *ft*
+- [The public and private faces of grief](cf416524-9b59-45e7-869b-187c1c7b9622.md) · *ft*
 - [FT Crossword: Polymath number 1196](ba51a3f2-c151-4b3e-bfdf-cfefc7d98e2c.md) · *ft*
 - [Blockchain gaming groups try to lose ‘dodgy’ tag in Japan](4d488911-74a3-4a72-8221-16f2adc7ebb4.md) · *technology*

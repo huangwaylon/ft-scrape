@@ -1,26 +1,41 @@
 # 2022-08-28
 
-22 articles · [August 2022](../README.md)
+37 articles · [August 2022](../README.md)
 
 - [Kishida turns Japan’s energy problems into nuclear opportunity](5ebd1a2f-ffa0-4d0c-bbbd-c0baae22fb49.md) · *ft*
+- [South Korean shipbuilder bets on methanol-powered vessels in decarbonisation push](7ae78b8d-58e2-40e0-8ec3-0d874febfece.md) · *ft*
+- [Hong Kong tycoon calls bottom of China’s property slump](dc75dd68-195d-48fe-b63c-da192ce5b81c.md) · *ft*
+- [Indian conglomerate Godrej Industries braces for ‘tricky’ overseas markets](32a8aca4-ff5d-4274-a098-7d04882446ef.md) · *ft*
+- [The cruise ship conflict: Europe’s port cities vs floating hotels](9f261daa-dabb-4549-82da-67d01026f099.md) · *ft*
+- [Cashmere socks and chocolate: ‘swag’ sweetens the deal for new recruits](40b2df4d-2074-4b64-838c-9bf7c969ad0f.md) · *ft*
 - [Climate litigation threatens to push up companies’ insurance costs](1115a034-3fa0-4814-9a87-42bb56128352.md) · *ft*
+- [US universities: Chinese cohort needed to ease debt pressure](e966e296-7e38-45e5-9223-1260ead7d8bc.md) · *lex*
 - [Stumping people with brainteasers is no way to hire the best](cf046ccf-a695-4677-8f09-7378da542794.md) · *ft*
 - [Ukraine tries to sow chaos behind Russian front line](29f8c4c8-5eb3-4e5c-9d09-bc1ddbeb0896.md) · *ft*
+- [Bolsonaro and Lula fight it out in Brazil’s swing state](3f46a3b1-84dc-43ba-b4fa-062d752db772.md) · *ft*
 - [St James’s Place to enter smartphone era with first mobile app](0e03bbb0-d0ec-4e95-ad09-2505f38e54ba.md) · *markets* (technology)
 - [A sceptic’s guide to crypto: the ‘smart’ money](7d969c6e-8317-4ea6-a952-ab8e3522de0d.md) · *ft*
+- [Did US jobs growth wane in August?](0538810a-820a-4b40-99d7-f81b75e83725.md) · *markets*
+- [Europe clings to stability as Russia turns off gas tap for repairs](50492f1c-de43-49e1-8064-5460e8941604.md) · *ft*
 - [The perfumer who plays with the elements](2483b5d8-2f59-4480-9938-5921317de123.md) · *ft*
 - [Europe should not shut its doors to Russian tourists](d3ded550-d9a7-4b71-8c95-a5a79f590012.md) · *ft-view*
 - [Silicon Valley: no country for young men](d0349360-723a-475c-9f1f-e9924d72629d.md) · *technology*
 - [Who are the leaders of Britain’s modern trade union movement?](10b51608-0446-4cc0-b7bd-7013b94bdf22.md) · *ft*
 - [A post-dollar world is coming](989b2e50-e8b5-474c-86a3-190c6881b235.md) · *markets*
+- [Liz Truss under renewed pressure to outline cost of living support](77c82ab5-5916-4dac-b4e9-12935e3eff5c.md) · *ft*
 - [EU set to suspend visa travel agreement with Russia](857fbd33-506f-4429-989a-6482805bfc62.md) · *ft*
+- [Europe’s leaders must avoid divisions that would only benefit Putin](8204370b-0d97-4efe-99fc-5dd219ec5c69.md) · *ft*
 - [Rotting garbage fails to dent Sturgeon’s hold on Scotland](f1fed3f7-aa28-4b6e-ae72-269896f546fb.md) · *ft*
 - [UK corner shops call for state support to offset energy costs](441f07fb-8c48-4b0b-bafe-75942f36bbff.md) · *ft*
 - [US intelligence to examine documents seized from Donald Trump’s home](f42b90e0-2a5f-470b-bd8d-0b537f6da4da.md) · *ft*
+- [Nordic neighbours attack Norway’s ‘selfish’ plan to curb electricity exports](7a287504-b559-4d8b-832e-9b6c47fba0aa.md) · *ft*
 - [Global economy faces greatest challenge in decades, policymakers warn](b71e259f-f2f0-4e25-bd22-0dbd0f344643.md) · *ft*
 - [Utilities and regulators ‘not fit for purpose’, says UK government ex-adviser](92323f6f-1b25-4cf2-a73f-6b9c0cf12f82.md) · *markets*
 - [FirstFT: Policymakers face biggest challenge for decades](aa20f918-872d-4585-912c-5235de363b38.md) · *ft*
 - [Letter: Britain faces a ‘cost of doing charity’ crisis too](8d1508b4-aab7-4110-8575-f7be255865cb.md) · *ft*
 - [Letter: Why is NHS not an issue in Tory leadership race?](daa1d31e-fc03-4e01-add1-1c3b93221651.md) · *ft*
+- [Letter: Even qualifying the accounts is lost in jargon](13159bc0-f53c-4a6b-b955-63df03f75f76.md) · *ft*
 - [Correction: Tax credit for electric vehicles](a1d20d1a-d453-4749-80c9-aee28ca09e69.md) · *ft*
 - [Letter: From low growth to no growth — the Moscow way](358077d8-bbd0-42b5-b64f-287358ef178e.md) · *ft*
+- [FT Crossword: Number 17,185](9419ab53-dcac-4158-90c1-0b37f8f6a990.md) · *ft*
+- [NHS backlog drives steep rise in self-pay healthcare](81058c84-9b79-4e4d-927a-a85417b665de.md) · *ft*

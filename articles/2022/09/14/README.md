@@ -1,37 +1,105 @@
 # 2022-09-14
 
-33 articles · [September 2022](../README.md)
+101 articles · [September 2022](../README.md)
 
 - [Letter: Cosset kids with creativity, learning and friendships](78d37ed0-575a-4c6c-952a-b7954e1e9f6d.md) · *ft*
+- [Letter: Even my uncle drew a line at one cube in his claret](b808f4d8-d125-41aa-a7e9-e2f58ff6600f.md) · *ft*
+- [Letter: Additional questions on subject of ‘quiet quitting’](e44dbf46-c4a2-4f57-bdd1-8e45a4043968.md) · *ft*
 - [Nation mourns death of Queen Elizabeth](c7e44cd6-8429-4564-8880-c247cc45bc15.md) · *ft*
+- [The mechanics and mayhem of autocallables](f0f61cf5-20de-4515-95de-bd1b95e21873.md) · *alphaville* (markets, equities)
 - [King Charles to lead London procession before Queen’s lying-in-state](010c3534-49da-4a9c-a7e0-fad1da6bfba5.md) · *ft*
+- [Why I love a big boot](cc17285e-eff4-4e36-978d-749bde2dcf14.md) · *ft*
+- [Juliet Stevenson: ‘You can take all your craziness and use it to tell other people’s stories’](1b9aae92-acd0-4dbb-bb16-1c13550eaab9.md) · *ft*
+- [After the tech sell-off: will growth investors keep the faith?](6dedb1e8-19d8-48f7-b838-d181e158c8f0.md) · *markets* (equities, technology)
+- [Irish regulator may be open to reviewing ETF disclosure rules, says lawyer](f7f1778e-04b3-4a94-81e0-d9a01f13ffa7.md) · *markets*
 - [Inside the fight to stop an oil pipeline in Africa](10752392-73b9-4312-b208-8bf53caa6069.md) · *ft*
+- [US businesses warn of ‘economic disaster’ over rail strike threat](e78a3f84-6a69-4697-ab25-c35e332f0cef.md) · *ft*
+- [Wall Street shudders after seeing US inflation data](92072770-b1de-49cb-80c0-823ad3d6435e.md) · *ft*
+- [Aston Martin faces £150mn lawsuit from dealers over Valkyrie hypercar](f9ba2842-6a25-4a57-aa1e-817c2c47d34d.md) · *ft*
 - [Fed’s faster ‘quantitative tightening’ adds to strain on bond market](70e43592-30d0-4348-916b-673910ad7726.md) · *markets*
+- [How many stocks should a portfolio hold?](8097026e-737a-415c-a6f8-910e747d6988.md) · *markets* (equities)
+- [For European stocks it’s better if the currency is up not down](cb1d3744-9534-4f4e-a5d5-be5a2e88c259.md) · *markets* (equities)
+- [How Wall Street crashed the music biz](cac563ca-8a4c-471d-aa4d-4bb85df0edac.md) · *ft*
+- [US move deepens worries over organised crime in Paraguay](1469c5ef-08b5-46b9-be23-a3924f633320.md) · *ft*
+- [Military briefing: Ukraine offensive ‘dooms’ Russia’s aims for Donbas](eeecf636-adb4-424a-9cc7-5609af86a7bc.md) · *ft*
+- [Porsche IPO: the race to catch Ferrari](dfbfea32-976f-475e-bc5a-29325fa65ce6.md) · *markets*
+- [Economists braced for Fed to pursue steep rate rises beyond September](9027ed7f-a0a5-4038-ae09-13ea7244143e.md) · *ft*
 - [Why the EU is Moldova’s only option in Russian energy crunch](94985bb9-b2e5-426b-a39d-619511b18be8.md) · *martin-wolf*
+- [Lost innocence](312cbc53-b4b1-43d4-a23e-5a1234bf25cb.md) · *unhedged* (markets)
 - [Would you trust AI with the aux?](378ffd93-b163-4045-8193-56ad59e2a9f9.md) · *alphaville*
+- [UK inflation rate dips below 10% as petrol prices fall](376c8d1d-6071-4c23-ba39-7a6e734d3947.md) · *ft*
+- [Bank of East Asia downplays concerns over executive’s arrest](f866e0af-071e-49bc-b0fd-b35008b1a970.md) · *ft*
 - [Inditex ramps up production over supply chain concerns](c43e281c-0a17-4392-bac7-9643fc47763a.md) · *ft*
+- [Further reading](f4b80e59-fb55-4558-b81f-acadc250d2a5.md) · *alphaville*
+- [Terry Smith to close emerging markets investment trust](bfe03599-0ad4-45aa-a4ac-02b410968cdb.md) · *markets*
+- [Truss and Kwarteng’s plans for Treasury reform are put to the test](d0def2b2-77f3-4e3c-a254-c6d08de859ac.md) · *ft*
+- [US creates fund to disburse $3.5bn of frozen Afghan bank reserves](726700ca-8b64-408c-82c6-ed8c9303b1fc.md) · *ft*
 - [Redrow becomes latest developer to point to a cooling market](630d0400-5959-4d7b-bd8f-0640e81d0147.md) · *ft*
+- [Saul Nash is making all the right moves](cb6452f3-c0d1-4c5f-abcf-2f5c10e4f1b3.md) · *ft*
 - [Fairy Tale — Stephen King brings a new twist to age-old grotesquerie](b0809dc5-8127-4175-9851-65bbc6cf5fcb.md) · *ft*
+- [The tools to be a good citizen of the internet](9e9a0511-6732-4970-b6e0-e563f422935e.md) · *technology*
+- [A day in Toronto with film-festival chief Cameron Bailey](84f6592a-e7ed-4c90-b4c6-a4cc06144295.md) · *ft*
 - [ITM Power’s shares plunge as it warns of production delays](24ff198d-9ee1-4ed4-9164-4623fb371801.md) · *ft*
 - [South Korea issues arrest warrant for fallen ‘crypto king’ Do Kwon](7a8f63e8-b337-4685-81fb-36054b05f651.md) · *markets* (technology)
 - [South Korea imposes record privacy fines on Google and Meta](41d4d708-6569-4143-954c-3bea0328d139.md) · *technology*
+- [Don’t fear corporate zombies](d1986914-5a89-48e7-8ef9-712c299cc619.md) · *alphaville* (markets)
+- [Fresh concern about the state of ESG benchmarks](dbc8fcb7-78bd-494a-94e5-0a19e9a5bc31.md) · *markets* (gillian-tett)
+- [Naked Wines shares dive on profitability concerns](fa77d5c5-76a2-4396-86e7-b2cc63757885.md) · *ft*
+- [Twitter whistleblower unlikely to influence Musk legal battle, experts say](4131ff95-317f-4a24-b583-b7fac6e283c2.md) · *technology*
+- [Dozens of staff at King Charles’s former residence told they could lose jobs](62132e97-aa93-4a3d-9869-2c9831a1002d.md) · *ft*
+- [Uniper in nationalisation talks with German government](c8533f9e-2aa7-42ae-bc72-b3cb49e0cb2a.md) · *ft*
+- [Eurozone factories suffer biggest output fall since pandemic hit](74db4b2b-0ec2-4016-92ca-37381db6269e.md) · *ft*
+- [If a threat to monarchy comes, it will be from the right, not the left](4cc41b0f-3013-405f-88d8-30350ffb1167.md) · *ft*
 - [United Ukrainian Ballet’s Giselle offers fresh steps and shimmering grace](8009586b-bfc7-4306-8569-87e41d88658e.md) · *ft*
+- [The Fed must avoid Volcker’s mistake on inflation](45ab5a45-6f32-49b3-be5d-9193071de970.md) · *ft*
+- [SEC backs fresh push to shore up $24tn Treasury market](cffbcc3c-2c06-42c3-92e3-839a1e9ff5e8.md) · *markets*
+- [Defiance and resilience in the rabbit warren of Kyiv’s presidential palace](18bffe4e-0f10-4c7e-8ca5-53449138e942.md) · *gillian-tett*
+- [The duo putting the dramatic into aromatics](b9d36c15-0811-438c-b4c1-2c6269dcb31c.md) · *ft*
+- [Terry Smith/EM: macro attack beats veteran stock picker](10703243-dca8-4c93-b20e-3e1cf9460514.md) · *markets* (lex)
+- [The real purpose of corporate jargon](69e0a7a6-8657-4814-a62a-b0c20463ec50.md) · *ft*
+- [Ben Elliot’s Quintessentially warns over its future as a going concern](ddeed680-5a3b-45ff-bac6-00b52fcffa7b.md) · *ft*
+- [EU vote exposes tensions over use of forests for fuel](1668fe0d-3a12-44fb-95fd-5542e53d5639.md) · *ft*
 - [US fast food: inflation will ketchup with burger flippers soon enough](320ea2f6-6e5b-465f-83a8-aec5565c090f.md) · *lex*
+- [Energy crisis: EU should seek quick wins while negotiating price cap](d023a09d-df42-433f-9a98-71420571ec4c.md) · *markets* (lex)
+- [Hedge funds race to bet on outcome of Ethereum ‘Merge’](f56c48ef-b3ea-4bc4-afbb-2773253a3dd4.md) · *markets*
 - [Hillary Clinton spotlights remarkable women in Gutsy — TV review](a79b824b-5190-4e1d-bcc5-c639ab841747.md) · *ft*
+- [High noon for the EU and Russia](79fea802-36f8-4593-b627-fdd791145adf.md) · *ft*
+- [Indian edtech giant Byju’s reveals widening losses in delayed accounts](48cac534-7a6e-4112-95bf-4441285dd443.md) · *technology*
 - [China and west should co-operate on emerging market debt](501ec0bf-2c1c-4561-b8e0-6443559961d6.md) · *ft-view*
 - [Amazon sued by California over ‘anti-competitive’ pricing policies](b5080821-d845-4397-807b-80e015a9fa7f.md) · *technology*
 - [Kwasi Kwarteng seeks to scrap bankers’ bonus cap to boost City of London](e5dac84e-dabf-4408-8d65-1db0ecc315c3.md) · *ft*
+- [US shale bosses tell Europe: ‘There’s no bailout coming’](ef4fb2b8-1b28-43f3-b34f-13e98c769e63.md) · *markets*
 - [FirstFT: US shale bosses rule out help for Europe](9ddd406a-9b52-4bc7-bade-780ec29e2942.md) · *gillian-tett*
+- [Hanoi’s ‘train street’ cafés reopen after three-year hiatus](efb05aa5-94c5-418f-9340-234dfd0073ae.md) · *ft*
+- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](09cf3efe-6e17-4d35-a415-088f66ada0bd.md) · *ft*
+- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](236eff80-acf5-4b8a-b4ae-87fd6a6dc40b.md) · *ft*
 - [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](27d02cc1-2866-4ddc-88a0-f1ca6053b2a8.md) · *ft*
+- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](302899a0-8b09-48c1-a857-3adef7f06cb4.md) · *ft*
+- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](3ce939f5-03a5-4a15-9853-0705e1cc639a.md) · *ft*
+- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](415d5360-0829-45f4-977a-e6630483d655.md) · *ft*
 - [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](43c05c57-e404-4bc8-a7ce-44284f5d1921.md) · *ft*
 - [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](4a56e8f9-9962-4f21-bd1f-56ff8763c0ee.md) · *ft*
+- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](4adfa510-30b5-4269-ad8f-46ae80f5de63.md) · *ft*
+- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](5086a4b3-9f71-49d3-99b6-7873e045806b.md) · *ft*
+- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](5859ea0b-f0e0-4c4f-bae6-127b81b4a202.md) · *ft*
+- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](5d8cc0a4-43d1-4484-a6cc-16d1183dfca4.md) · *ft*
+- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](6201f725-0304-4417-b328-6c264e5ab40b.md) · *ft*
 - [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](7264a431-5fd4-4908-bfdb-8a88eb16e1a0.md) · *ft*
 - [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](7dbeea4c-aea4-4a34-ad81-90570edad9cc.md) · *ft*
 - [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](903a8417-82ef-4f35-bc4f-0810bdb22afc.md) · *ft*
 - [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](904b30dc-405c-48ac-9d31-f83b387ae94f.md) · *ft*
+- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](91489570-e50d-479c-95af-499feccc4d26.md) · *ft*
 - [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](92fe193b-3627-4b16-93cb-33336abfbf2d.md) · *ft*
+- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](b48fc670-74c8-4acc-90e6-58c18228e011.md) · *ft*
+- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](bccb1071-af60-43e8-b6eb-3ec17f9a1152.md) · *ft*
 - [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](c3dfd065-5c5c-4284-9022-0ff87794c3c8.md) · *ft*
+- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](e02d14a6-e70c-42f1-9519-d529112a35a5.md) · *ft*
 - [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](e24c0bb7-6bff-4c8c-a338-4f22b09e0d06.md) · *ft*
 - [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](f5d1eea5-2e62-451b-8512-950eb1c7e83e.md) · *ft*
 - [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](f810c8df-df44-4b70-98de-1dc0739dad61.md) · *ft*
 - [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](fb0fe34e-30c6-4ba0-a1bc-dfbe63f69794.md) · *ft*
+- [Letter: Not my King, literally!](d711ac1c-6947-48b2-8d2c-7a311c0978f2.md) · *ft*
+- [FT Crossword: Number 17,200](9d292827-7b86-42e0-a145-4c1517f5b797.md) · *ft*
+- [Letter: Charles III can offer PM some pharaonic wisdom](5631ebdf-a846-4b72-b6d0-6a65bee01659.md) · *ft*
+- [Letter: Experience shows smart meters are anything but](cd14fba0-b4b2-49f3-be5f-c2b87f973948.md) · *ft*
+- [Letter: America wants Germany to be an ally with real capability](b81bd302-52e4-4312-8211-e38cd8f285cf.md) · *ft*

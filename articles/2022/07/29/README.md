@@ -1,6 +1,6 @@
 # 2022-07-29
 
-113 articles · [July 2022](../README.md)
+114 articles · [July 2022](../README.md)
 
 - [Argentina appoints veteran politician to lead new economy ‘super ministry’](bf63b21d-aa41-402f-b02c-d1b6f4e9e4a3.md) · *ft*
 - [Experts warn of record heatwave](d57ecf3b-d78e-4990-883e-88a8c6fc8168.md) · *ft*
@@ -86,6 +86,7 @@
 - [Investors’ Chronicle: Unite Group, Reach, Nichols](d1aac7e6-a44e-4eb1-916b-b56536c1e285.md) · *ft*
 - [Directors’ Deals: Tristel chief sells £1mn shares to buy property](e3581e9d-2cff-4997-9e45-aec1df2325a3.md) · *ft*
 - [Eurozone health check: growth is up but so is inflation](2dec4a3f-0c42-4c5b-a6ad-19ccddc158d4.md) · *markets* (technology)
+- [KPMG accuses Carillion management of doctoring audit information](40131e22-f016-4c22-96b4-1ad97f99b338.md) · *ft*
 - [Exxon/Chevron: profits gusher should keep on gushing](8bbcfba2-e665-4a93-94b6-82ead8897708.md) · *markets* (lex)
 - [Evergrande misses deadline for $300bn debt restructuring plan](01f8a2c7-4ed1-487b-aada-ac5e2b5a9932.md) · *ft*
 - [Biomedical financing must not be a casualty of the current downturn](c607105b-eac7-4a60-b509-4905ca23c425.md) · *markets*

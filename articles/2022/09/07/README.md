@@ -1,43 +1,115 @@
 # 2022-09-07
 
-39 articles · [September 2022](../README.md)
+111 articles · [September 2022](../README.md)
 
+- [Letter: When a country aspires to greatness, a rebrand helps](73db32fa-eeb4-4da3-89af-3639b498b76f.md) · *ft*
+- [Letter: Yes, we all recall that comic line from ‘The Graduate’](8b222c3a-f430-4a69-9849-891f371c5897.md) · *ft*
 - [Letter: The Greens go further than Labour or Lib Dems](640b6156-d48c-4252-9ea0-5df1c8137d1b.md) · *ft*
+- [‘They’re not treating us like human beings’: China’s fed-up pandemic workers](d73e3b60-4790-4591-8a4d-1ee705034766.md) · *ft*
+- [Letter: Swedish PM’s Chinatowns quip at odds with the data](69d043c2-786a-4ba9-944f-1aab1c3543ab.md) · *ft*
 - [Liz Truss on collision course with Bank of England over boosting economy](4bb51f0c-b6c2-4e2f-aac6-dec8c44af46f.md) · *ft*
+- [As a high-level administrator, can I aim for a senior management role?](1b4130f9-ccea-46b0-980e-28a67b7999b5.md) · *ft*
+- [UK housing is on shaky foundations](f7ea5fc5-e0ab-4841-b93a-5264ddef864e.md) · *ft*
 - [European metals industry warns of ‘existential threat’](46d3c3fb-e79a-464c-afe1-7079d3e4f23c.md) · *markets*
+- [Why the future of ESG is at a crossroads](cc846f88-727c-4843-92a8-790bab816d0e.md) · *markets*
 - [Blockchain seeks a role in fighting climate change](53b79f13-39af-4227-b3ff-c6841c0b907b.md) · *markets*
+- [Why business will be reluctant to pay the price of supersonic flight](5460fc59-c75b-48cc-80f0-bbd7db33312a.md) · *ft*
 - [How Starbucks became an American punch bag](d13669e0-f4a5-4ba5-9142-69a6d0383855.md) · *ft*
 - [Blackstone-backed song rights machine suffers growing pains](66ba0aa3-4787-42c5-a024-e54bd0058bb0.md) · *ft*
+- [How do household energy bills compare across Europe?](57c66a89-b046-4c3e-a8aa-d9099bd4da20.md) · *ft*
+- [Russia’s melancholy oligarchs](daee2387-6d96-4f2e-9a80-5cc70cd8cc67.md) · *ft*
+- [Fed must ‘put inflation to bed’ by keeping rates high, says top official](31d4ab69-c017-4d0f-967e-f0ef185c7b33.md) · *ft*
+- [Donald Trump-appointed judge’s order threatens to delay investigation](48e93f28-01b6-4aea-8524-bafe71ae9da7.md) · *ft*
+- [Can I really ask my future wife to sign a pre-nup?](ba25d834-0ed6-4914-bbdc-bd5ca4aff974.md) · *ft*
+- [Microsoft invests in Travis Kalanick’s CloudKitchens start-up](5a768a67-1d0c-4c8a-9f14-de5ba06432ee.md) · *technology*
+- [How short term will global inflation be?](48daad6c-801f-4100-a36a-e7d5c083333a.md) · *markets*
 - [Ukraine launches $400bn drive for foreign investment](7b562f33-b1fd-459d-8b8e-49a05b0cec5a.md) · *ft*
+- [UK-focused funds exodus gathers pace](a331a546-199c-43f8-8ef0-126ec1925f03.md) · *markets* (equities)
 - [Investors exit European equity ETFs at fastest pace since Brexit](588d5929-5117-4c4a-8f00-31ceaad72af6.md) · *markets* (equities)
+- [Argentina pledges help to ease global food and energy shortages](9f36beae-f7ff-4fdb-95b0-c99defd158d3.md) · *ft*
 - [Olaf Scholz fights to keep Germans on his side over Russia’s energy war](01f7d026-fc1e-420c-8351-a47d4cf0dcb3.md) · *ft*
+- [A forceful ECB rate rise may fail to curb market tensions](ebc3c00d-e467-4570-818d-4b315ddab369.md) · *ft*
 - [EU wants tax to fight ‘astronomic’ electricity bills](3be75661-975a-46c4-be67-da5159b30f8b.md) · *ft*
+- [The risk to earnings](7a90ca3b-c9e5-4709-a9ed-edcb1c51b374.md) · *unhedged* (markets)
+- [Further reading](b27f8f4c-31a2-4785-ac39-bdb4fbd94f81.md) · *alphaville*
+- [Repsol to sell $4.8bn stake in oil and gas business](ffd1335c-261c-4e22-b16e-c7dbfa55cf21.md) · *markets*
+- [Yen hits new lows even after Japan steps up verbal intervention](98bdaa79-f33c-413f-aa29-8780b50c5c5b.md) · *markets*
 - [The festering boil in Liz Truss’s government](a9e65549-0bf5-4146-bce4-18f4617c63d1.md) · *ft*
+- [EU seeks windfall tax threshold for electricity groups well below market rate](ab469e2d-8e87-44ee-855b-f46b5b2dd17e.md) · *ft*
 - [US stocks and bond prices rise as traders assess outlook for rates](8c004e72-d40a-42b8-bbb9-98c8bfdd4ce7.md) · *markets* (equities)
 - [China exports fall as demand slows and lockdowns hit manufacturing](eb95cce4-4057-4f8b-bbbf-5ff1a2470fa9.md) · *ft*
+- [UK housing market shows signs of slowdown, says builder Barratt](cceb0015-f6e9-46d2-8e23-41e53f28fbbf.md) · *ft*
 - [Inside Tether’s brave new world of digital petrodollars and retrodollars](38172129-a6ae-4f44-b012-0c4fc3774022.md) · *alphaville* (markets)
+- [Chelsea FC’s new US owners sack head coach Thomas Tuchel](97c368c7-287e-4e3e-aa51-777f50fecbf6.md) · *ft*
+- [The subtle subversiveness of Agatha Christie — by Lucy Worsley](4ba2d16d-2dce-49d8-bae6-625f18c3a0f1.md) · *ft*
 - [Brenda Trenowden, banker and campaigner, 1967-2022](43e46e27-eb1b-436e-b330-cab2c89c825d.md) · *ft*
+- [‘A super-flood to beat all’: monsoon disaster piles misery on Pakistan](375f9673-bcb6-4ca8-abcc-19e13888fe63.md) · *ft*
 - [The G7 price cap could make the energy crisis worse](dc591631-2213-42ae-8796-a0ab4fe033ef.md) · *markets*
 - [Pressure builds for emergency EU action to save metals industry](8de016e0-aba3-49d9-8ef1-9bb1642b395e.md) · *markets*
+- [The Lex Newsletter: EV batteries are too much of a good zing](ff90b8cf-78db-42b9-9978-66f59bd915f9.md) · *lex*
 - [Assassin’s Creed: Tencent determines fate favouring Ubisoft brotherhood](5bc1eb9d-7ee5-48ee-a8c2-d46aeca1fef1.md) · *lex* (technology)
+- [Richemont investors back founder in fight against activist Bluebell](891f4e2f-01fd-4c15-9c3d-21d767885cce.md) · *ft*
+- [Ocado Retail appoints new chief as online pandemic boom fades](4987b578-2574-4b23-b2c2-64ea54d6c304.md) · *ft*
+- [Asian thermal coal hits new record on soaring European demand](83a9a0cd-11e6-453e-92a3-fc87a82abfb9.md) · *markets*
 - [Vladimir Putin criticises grain deal with Ukraine](8953e5c3-da81-4430-9b5a-b6c9acf4b3e7.md) · *markets*
+- [Gulf states warn Netflix of legal action over ‘un-Islamic’ content](ee0c877a-733a-4fc7-9041-6a6ca0644e49.md) · *technology*
+- [What do we want? Crisis resolution! When do we want it? Now!](79abac0d-29a9-49a2-a02f-c46af50387dc.md) · *alphaville*
 - [Why Liz Truss will not be unchaining Britannia](5939246c-f30a-4fea-a4c7-fa16a135822d.md) · *ft*
+- [Employment: cancelled job offers point to inflationary impact](a0add501-33f2-4cec-803b-a4aac04ba378.md) · *lex*
+- [Germany turns to coal for a third of its electricity](9d3c8af8-ae00-4dc5-9e85-579681450c9c.md) · *markets*
+- [Tullow/Repsol: upstream groups are dual fuel losers in two wars](210d2b5c-88fa-41eb-9117-4d04d7aeda72.md) · *markets* (lex)
+- [Kim Kardashian launches private equity firm](ef3a875b-9fb4-4f76-9934-6c15a0068018.md) · *markets*
+- [This key part of parental leave gets overlooked](ecc79320-4fa2-4712-b700-5b4bc483621c.md) · *ft*
 - [Canada warns of more rate rises after 0.75 percentage point increase](35ca04eb-34c0-427f-a112-9edbecf181c0.md) · *ft*
+- [Non-fungible Treasuries and financial risk](c557dbea-c88b-4181-97b0-d106d498627a.md) · *alphaville* (markets)
+- [Property buyers priced out of Cambridge find a home in Ely](897c6ca1-b104-4953-8c13-91687329a5f9.md) · *ft*
+- [Cineworld laments failure to become meme stock in bankruptcy filing](732be0f4-7eb8-4c06-9b94-f22a56acea16.md) · *markets*
+- [New UK chancellor Kwasi Kwarteng promises ‘Big Bang 2.0’ for City of London](fdf43b25-cafb-4049-8a72-d386c8ea4fdf.md) · *markets*
+- [Contract bridge: Poor lead provides opportunity for declarer to prevail](6a43d83a-b5d7-42fd-b4ab-a04550f5a636.md) · *ft*
 - [BlackRock denies Republican claims of climate ‘activism’](a4af6919-b1cc-4c15-b17c-46186fddbd4c.md) · *markets*
+- [Liz Truss scraps proposed British bill of rights](9b0a32fc-980b-4f00-9cf5-6c3f29756800.md) · *ft*
+- [Oil prices fall on recession fears despite Opec+ output cut](96173c77-f5bf-47e7-b750-443b06761474.md) · *markets*
+- [Airlines pay their biggest ever premium for jet fuel](3ea1ee2a-4715-4b08-9968-2d3aa13050e0.md) · *ft*
 - [Spotify chief urges EU to accelerate antitrust case against Apple](0b5d7750-99e8-4967-bd6d-80a20429afae.md) · *technology*
+- [Crypto lender Celsius looked a lot like a Ponzi, says state regulator](7380ac24-76b1-4a3e-a2df-688ff4b6d0b1.md) · *alphaville*
 - [Lael Brainard calls for Federal Reserve to hold its nerve on inflation](91f9c7e6-8557-4280-bc4e-a3f668a54f3b.md) · *ft*
+- [Sunak backers join Truss government in junior positions](b777520c-5c81-47af-973f-9cb0321997de.md) · *ft*
 - [Liz Truss praised for diverse cabinet](4aa687f0-fc5a-4f42-8c47-edb40bca3509.md) · *ft*
+- [Liz Truss set to dilute online safety bill over free-speech concerns](4c6ac9fa-bd52-4da2-bdf9-8a30d368d260.md) · *technology*
+- [Apple: iPhone event is style over substance but sales will increase regardless](3f090fdf-5c1e-41fe-851f-fd8f272636b5.md) · *lex* (technology)
 - [FirstFT: Brainard calls for Fed to hold its nerve on inflation](05ec6ed4-3ba1-47e9-8ae4-628058511a87.md) · *ft*
 - [China pushes ahead with Indonesia’s largest hydro-plant project](1a8c599c-cd56-4b94-85fd-7d9d398312eb.md) · *ft*
+- [Jair Bolsonaro rallies supporters with show of military force](28fa1367-3071-490a-bb7f-dc6394e03976.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](03d1051d-2090-4b5b-bd93-f1bada7c40fa.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](09ab0be7-dfd8-48bb-8159-7d15466a9060.md) · *ft*
+- [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](115b7cd3-d4e1-4110-b2ca-2b10188d26f7.md) · *ft*
+- [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](11eebf13-069d-4532-89ee-8faaa7cd3fbe.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](17ca5e3c-5911-4292-b5f8-b59c6c646303.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](2d8c0364-ce7d-42e7-a419-742114f007c1.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](301cdb04-8b1e-4220-af02-3bb80f4d6247.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](3e2e8f00-a5da-407f-b8a1-14f4565564af.md) · *ft*
+- [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](490ed158-a20b-421c-9b05-12c60bc2e1c4.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](4e984edf-46a0-4199-af73-8d9ee0dbe97f.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](51cd7163-712c-4f09-ab63-a0ad136b4ff4.md) · *ft*
+- [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](5afdb17e-4561-4450-b359-1e4bce0f0d04.md) · *ft*
+- [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](9344eafe-72e9-45cc-94d7-dc5f1d275b03.md) · *ft*
+- [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](b0197a85-8196-4592-887d-1ea819705c1a.md) · *ft*
+- [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](b6ac65bc-067d-4f08-b339-b95c6edfaf19.md) · *ft*
+- [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](bbf1399d-99cb-4dde-b1f4-0dfacc000311.md) · *ft*
+- [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](c198e83f-21b8-422e-a197-12710ce75a1e.md) · *ft*
+- [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](c9e896a4-2ea8-412e-b9e6-bdd8125f6974.md) · *ft*
+- [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](ceff0b44-e837-4a97-a6c2-23748cad5464.md) · *ft*
+- [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](d28ab1c9-3d7e-46a6-a055-65ca4f2dc5f9.md) · *ft*
+- [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](d463be8b-90ca-4800-92a5-e8183ef1bbe9.md) · *ft*
+- [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](d54cd25c-b691-48b9-8f08-35fe693779ea.md) · *ft*
+- [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](d6af7e48-567f-4963-976e-db78c3f11d6d.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](e002976b-3a8b-4f0f-acff-381eeba4608f.md) · *ft*
+- [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](e309b8d5-ac9a-43f6-8aa9-74f31ba2035c.md) · *ft*
+- [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](ea4aecdf-7f85-44d6-93d7-6b06adadc912.md) · *ft*
+- [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](ec5fada5-5041-4ae8-9821-c44a32b964b7.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](f405a3b9-5e8f-46e4-af14-57dc39c3e0d7.md) · *ft*
+- [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](f9553ffd-415f-44ea-bc7a-a28631fe57fd.md) · *ft*
+- [Letter: Pot calling the kettle black?](e94470f2-6c44-4b2a-8754-4bf224fdab98.md) · *ft*
 - [FT Crossword: Number 17,194](98bd9382-6f52-414c-9f15-d38bd5cff9ef.md) · *ft*
 - [Letter: Growth or distribution — Truss presents false choice](1d3f1bb1-38e7-4991-9f38-5325294e3eda.md) · *ft*
+- [Letter: The Downing Street cat is setting records of his own](51c75894-d378-479d-b8e7-8f08add9b405.md) · *ft*

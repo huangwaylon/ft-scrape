@@ -1,7 +1,8 @@
 # 2022-08-16
 
-98 articles · [August 2022](../README.md)
+111 articles · [August 2022](../README.md)
 
+- [How a banker fighting a Hong Kong ban broke a Wall Street record](2d93bc48-cb1f-4f0d-8e3f-8b6632a9d3de.md) · *markets* (equities)
 - [Third Point/Disney: Loeb needs to have more faith in the Magic Kingdom](18dd5a28-aa78-4f9a-bc90-c448d56e2cf7.md) · *lex* (technology)
 - [Heatwave giving way to storms](fbc0601c-578f-43ad-abb7-5306872ed364.md) · *ft*
 - [Apple tells employees to return to office 3 days a week from September](b8080070-4c41-4193-8382-4f5c8e9c5097.md) · *technology*
@@ -10,11 +11,13 @@
 - [The energy price cap is a relic of another era](02089d0c-22b8-4962-9a7b-82772d3d2684.md) · *ft*
 - [Calls for overhaul of Northern Ireland peace deal to end Stormont stand-off](38e764c3-ac32-4005-b260-acdf27f1dc02.md) · *ft*
 - [A sceptic’s guide to crypto: boom and bust](2252cc78-85c0-4f29-bf3f-361d3c796b03.md) · *markets* (technology)
+- [EU digs for more lithium, cobalt and graphite in green energy push](363c1643-75ae-4539-897d-ab16adfc1416.md) · *markets*
 - [Hedge fund Elliott dumps SoftBank stake after souring on Masayoshi Son](f9d0c388-9cda-4377-9694-f607d86b5591.md) · *technology*
 - [Brazil’s other deforestation: has the savannah farming boom gone too far?](c70e8db4-11c4-42b3-808d-016e413253cd.md) · *markets*
 - [Ireland’s banks target ‘once in a generation’ growth opportunity](c11421ff-5f85-48d4-b93d-1b6b0dc48185.md) · *ft*
 - [Battle over engineering company turns spotlight on Nintendo’s family office](493efad8-b4bb-49d7-ab95-5ec571d0d34e.md) · *ft*
 - [US junk bond market in powerful rebound on easing inflation worries](f3cd7b98-eec0-44b1-8060-af543ae59361.md) · *markets*
+- [Private equity: from cutthroats to frenemies](1e247349-6313-4d61-8347-64f46f503c2d.md) · *ft*
 - [Dua Lipa, Cynthia Nixon, Karla Welch and others share their summer skincare tips](f887c564-fa16-4b38-b14e-c0412d2d8817.md) · *ft*
 - [It’s not always the perpetrator who pays for sexual harassment at work](e142791a-8ef4-4f1c-9ac8-3106371ca60e.md) · *ft*
 - [Pound still suffers from the UK’s weak economic outlook](8f2e8bac-b89d-4064-8b27-9cd8531330e4.md) · *markets*
@@ -28,8 +31,10 @@
 - [A sceptic’s guide to crypto: boom and bust](e6c06bea-f026-4bd5-9f5d-57443821c168.md) · *ft*
 - [Amazon accuses FTC of harassing executives including Jeff Bezos and Andy Jassy](c97e5a4d-8c90-4cdd-b1f2-7c23d4bef431.md) · *technology*
 - [Scott Morrison accused of undermining Australian democracy with self-appointments](786bef69-ddb9-4f63-b733-d0a384bbc758.md) · *ft*
+- [Record wage drop signals more cost of living pain for UK households](28f2b344-e2a6-4e10-bf4a-c924660eded0.md) · *ft*
 - [Further reading](daa3952e-5aea-4468-9cc5-eee52fed0c3d.md) · *alphaville*
 - [Labour’s energy plan is politically potent but has holes](95b86a35-d8a3-4b81-82c6-c02a8bea46e5.md) · *ft*
+- [Estonia removes Soviet-era tank memorial over Russian tensions](043382c9-c9ee-4ae9-ab8a-ee8c9ae56910.md) · *ft*
 - [Ted Baker recommends cut-price takeover offer from Authentic Brands](7edb5fe6-558b-449e-a2be-c1692df585ad.md) · *ft*
 - [Liz Cheney ‘thinking about’ presidential run following primary loss](86e5bfc4-8cb7-481e-8af3-f8ac7cb1cd4c.md) · *ft*
 - [Tiger Global’s next big thing: potatoes](59d1a815-a25d-46cc-8d9f-20920287dc50.md) · *alphaville*
@@ -46,9 +51,11 @@
 - [Reggae legend Burning Spear rolls back the years — review](c0ed0283-aa4b-400a-a4b3-6887e7e38403.md) · *ft*
 - [Uzbek chess coach reveals secrets of Olympiad gold](6999d501-a4b4-4184-b1a8-5b7b6c6e6251.md) · *ft*
 - [Liberals must overcome their aversion to conflict](8700151d-eaff-44bd-a6ec-aea1895db361.md) · *ft*
+- [Japan activism: Murakami spins persuasive narrative on Jafco](578d7934-21ec-4e09-81ab-077f38465985.md) · *lex*
 - [Walmart and Home Depot ease fears of recession even as inflation persists](331a22d4-022e-4639-8ba8-354a6a23c038.md) · *ft*
 - [Central bank independence is on the decline](9bb08941-a091-446b-a048-c6a981af8bea.md) · *ft*
 - [Russia blames ‘sabotage’ for explosions in northern Crimea](3fc946b8-3b1e-4e47-979d-b0ded3d1e95b.md) · *ft*
+- [‘Every hustle matters’: Kenya’s William Ruto set for presidency](4940d3c5-ab1f-40e6-b51d-9c67456ebe32.md) · *ft*
 - [Tory leadership policies: where do the candidates stand?](f9354505-a692-4640-aec1-1e38c5d2f14d.md) · *ft*
 - [Philips chief exits in wake of fallout from medical device recall](9a7ef721-6c05-4ddc-b4e3-805a503088e7.md) · *ft*
 - [EU weighs up Iranian response to ‘final text’ on nuclear deal](b0538fb0-d083-4cbd-84e0-c2499d4a3b96.md) · *ft*
@@ -72,16 +79,20 @@
 - [Stuck in Sihanoukville: projects grind to halt in Cambodia resort town](403e64e9-8608-4971-84e8-1bbe1cf39175.md) · *ft*
 - [Best of Working It: Is it time to be open about pay?](237d2f53-e104-466e-bdb0-66066f2584f1.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](02904bf1-6446-4c5d-8f1f-ee93e0f0d141.md) · *ft*
+- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](08be8ddf-4841-4cfb-bcb5-a5b6e820dff4.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](0fbdc8db-3462-4ca3-b613-b9a714c6e1f5.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](12c056d0-9abf-44f4-b926-3baf757e128b.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](232f0871-2ee6-4b8c-8e41-928a824749ed.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](306bf805-8bbc-45d4-b672-d0889d4badac.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](3755a31e-45b7-4b02-9322-79c33636d417.md) · *ft*
+- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](3f3a0768-e5dc-486e-ab54-fe0ae7f53901.md) · *ft*
+- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](40baeba3-10f5-41f6-8a4b-1fcc4f53eaea.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](489dbc12-d073-45fb-91c6-9bd64a58dbd0.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](4fccd716-7e9a-4193-aa71-34364eae068a.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](53b316f7-0f9d-4f38-9a78-ad34c11223dc.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](7a55c5ca-b87e-4566-bf2e-315eff007eb8.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](83c68d63-9447-41d8-97b7-f987245ec1d3.md) · *ft*
+- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](98eb94be-9f1d-4b37-8ede-e84c85f0f5cb.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](9feaa863-e937-45c9-ae21-6506047de4c0.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](bc44852c-232d-4a2e-97d0-185186b6d51c.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](c026d627-1b8f-4907-9f92-258cc01acb2a.md) · *ft*
@@ -89,8 +100,10 @@
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](c3890d2d-4c06-4359-91f0-367f86152007.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](e0c41c57-4dbd-46b0-ac31-0a54d36df525.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](e13e3221-0790-4c69-a823-4f38f4d1d9df.md) · *ft*
+- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](e1c00717-5d52-465e-b752-141aa0253706.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](e510da16-8ca3-4283-913a-66a888f8ac03.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](e5aa43af-fef8-484d-864f-7f40c17275bb.md) · *ft*
+- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](ea7ddfcf-409b-4487-a4b4-b1d62ffc6d39.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](eda780d3-265d-4d80-a28e-e291051ed5ee.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](f5b98507-0c08-4997-a53d-d6bf578b6493.md) · *ft*
 - [Letter: The City must do more to avail of Brexit freedoms](77b952e7-e9f6-4573-9507-5d0f0a89d531.md) · *ft*

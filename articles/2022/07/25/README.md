@@ -1,12 +1,13 @@
 # 2022-07-25
 
-139 articles · [July 2022](../README.md)
+142 articles · [July 2022](../README.md)
 
 - [Letter: NHS will struggle as long as chronic disease persists](6871a5aa-0260-4df2-a43b-ef048b357bba.md) · *ft*
 - [Letter: An out-of-court settlement is letting Musk off the hook](d0ef96d1-0267-4132-aaff-6110a748d4d7.md) · *ft*
 - [Letter: It’s 10 years since Draghi’s ‘Whatever it takes’ speech](e13d4e93-2560-41fa-acfd-4af614ba8c07.md) · *ft*
 - [Inverted yield curve in China savings rates signals sustained economic slowdown](5eee9c91-49e7-4ae8-ad10-158b5ac3c348.md) · *markets*
 - [UK Treasury blocks ‘non-essential’ overseas aid payments](df86bc7e-5f9d-488a-8eaa-1335c4b56182.md) · *ft*
+- [Investors bet on redemption for China’s godfather of education](07177a5b-35bf-4f92-80b1-22e94e8fb6cc.md) · *ft*
 - [Private equity firm CVC sells TMF Group stake to its own fund](3f42e303-40df-4589-86e6-84d1642c06ef.md) · *markets*
 - [Insolvency Service uses new UK powers to ban Covid loan fraudsters](d0a50e28-fb54-4e49-a942-1a29a2bc69f5.md) · *ft*
 - [How to stop feeling lonely at the top](a4ef9d57-414a-4a61-9b8c-3edfd08797d3.md) · *ft*
@@ -50,6 +51,7 @@
 - [Vodafone boosted by growth in UK business](9f31c1b5-8f8f-40fc-baaa-c90e44412f09.md) · *ft*
 - [Taiwan fears fallout from planned Nancy Pelosi visit threatens US security commitment](8145aa97-1c46-4e5e-9ec8-1afa139a4a54.md) · *ft*
 - [ESG under fire in US state capitols](c159885e-f9bb-4ed4-8155-5f21ae007c88.md) · *markets*
+- [Bannon is already working on his comeback story](0201fe7e-0032-4061-925e-68759354cc98.md) · *gillian-tett*
 - [Socialist splendour: Yugoslavia’s grandest hotel gets a reboot](c3aa68b3-827b-48a4-8373-c9d9232a0ceb.md) · *ft*
 - [Julius Baer profit plunges in ‘worst’ market in decades](38bed217-84f8-4274-8e78-ea4cc4797df5.md) · *ft*
 - [The year so far in trade: nasty shocks, smart companies, mediocre policy](7616f71a-81bc-420e-863b-b055a568b943.md) · *ft*
@@ -133,6 +135,7 @@
 - [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](f8b1baf0-e0fe-40c7-8071-eb285e86ee51.md) · *ft*
 - [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](f8f76baa-95f5-4f1f-b27a-ccf6b9c365b3.md) · *ft*
 - [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](fb20e032-fdc7-4426-aee7-1197d8d3b3c5.md) · *ft*
+- [FT Crossword: Number 17,156](026a3dbe-b4ec-4a1c-b1ee-cc2a1257a4b9.md) · *ft*
 - [Letter: Grow food locally to enhance community life](18b2e592-3258-4c6a-9abd-3b2d73a15df3.md) · *ft*
 - [Letter: Where are the sizzling plots about saving Earth?](f5953e74-4886-4dfa-9d68-b1057677a8c8.md) · *ft*
 - [Letter: Chaos at Dover Port comes as no surprise](6f4ec5cb-5fd3-43e3-8a20-9fc80a2b380e.md) · *ft*

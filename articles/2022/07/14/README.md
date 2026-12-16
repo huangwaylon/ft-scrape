@@ -1,12 +1,13 @@
 # 2022-07-14
 
-162 articles · [July 2022](../README.md)
+167 articles · [July 2022](../README.md)
 
 - [Brazil to turn on spending taps in run-up to presidential vote](e9574855-39b6-49ce-977e-058b87ace2d2.md) · *ft*
 - [China second-quarter GDP: five things to watch](e775f1e6-010d-4089-9c03-69ff86e385ac.md) · *ft*
 - [Crypto lender Celsius files for bankruptcy in New York](8d6dee7d-2cc9-4663-a0a2-e469686baca5.md) · *markets*
 - [If it’s food vs fuel prices, cars should not come first](9a37acaa-21f5-436f-ba98-2f9822447801.md) · *ft*
 - [UK lags behind EU in authorising new medicines after Brexit](75679552-8dba-4993-9b4d-ce0c5302928d.md) · *ft*
+- [The best beauty apps for summer 2022](da1c4c05-87ff-4993-87e8-a87693c520bc.md) · *ft*
 - [Russia’s future: a giant Iran of Eurasia](9fe8d00f-ca21-43bc-bf7a-bf765c493044.md) · *ft*
 - [Liquidity is a bigger worry for investor returns than growth](c11cee9e-7a09-4bb6-bde0-87f5392e88c7.md) · *markets* (equities)
 - [Ukraine: can Russia still win the war?](d60ef086-a252-4d6d-8534-e39ccd541926.md) · *ft*
@@ -41,6 +42,7 @@
 - [Deutsche Telekom to sell majority stake in towers business](d6a1758c-881c-4e41-a852-f5e250741b7f.md) · *markets*
 - [Motor insurers hit by ‘extraordinary inflationary pressures’](7fc8aa95-07b5-4b23-9e5b-f0e75886e2bb.md) · *ft*
 - [Stocks and oil under pressure as markets contemplate US rate rises](6311d325-9ac7-4cc8-979f-6e5f8847e167.md) · *markets* (equities)
+- [Upper Crust owner SSP boosted by longer passenger waiting times](c897c9aa-f735-4776-818e-f3f1ce0ef755.md) · *ft*
 - [Rishi Sunak’s lead falters as Penny Mordaunt marches on](549a99e2-15e7-4fbb-9893-a81945c54445.md) · *ft*
 - [Threat of US freight rail strike tests Biden’s union-friendly pledge](6e5b4b3a-bf36-4b3d-901e-bd98a67a333a.md) · *ft*
 - [Monzo chief vows to scale up business despite fintech turmoil](3ff0fd2c-c371-4bc4-8350-6a92aabf03d0.md) · *markets*
@@ -50,11 +52,13 @@
 - [US and Israel pledge to stop Iran developing nuclear weapon](44ca7e19-b34e-46d6-9d5a-28bc03bad8ad.md) · *ft*
 - [Playtech takeover battle fizzles out without a deal](a5bb69f4-c088-48c5-a00a-b336724e262c.md) · *ft*
 - [How Johnson finally sabotaged the Eton-Oxford establishment](1a50d761-87d3-449b-b146-265e4a1ae3c8.md) · *ft*
+- [Paradise: heavenly flavours in still-seedy Soho](e9992715-dce4-4601-abb8-ec09de45bd59.md) · *ft*
 - [Why a price cap on Russian oil is a bad idea](e4bd3554-2047-4614-8926-d0b9b674f32c.md) · *markets*
 - [Saipem gets the wrong end of the stick](aac9e842-1d2b-43b2-8865-4eaefdaf44a2.md) · *alphaville* (markets, equities)
 - [Putin’s stamina for war will test the west’s resolve](60656703-32ac-4715-a513-14c54ecae13a.md) · *ft*
 - [BBC1 thriller The Control Room squanders its promising premise](5b3e6b65-6d03-4373-9c9d-a1e82d85b71b.md) · *ft*
 - [Womad marks 40 years of its musical mission](34fb4959-e7b7-468d-aa95-2c365bae848e.md) · *ft*
+- [Who has the power to green the energy sector?](f841ef4e-41ee-46f9-9319-f21d39ae4c7f.md) · *markets*
 - [Chipmaker TSMC raises revenue outlook but warns of inflation pressure](818e8d23-6d9e-4793-bd69-35e9f5dc49a9.md) · *technology*
 - [Shell chief warns Europe may have to ration energy during winter](fb57864b-5d1c-450a-bf8d-a4a0807a38c9.md) · *markets*
 - [Liz Truss launches Tory leadership campaign ahead of second-round vote](71227029-2413-4f29-9156-dc911d68569a.md) · *ft*
@@ -75,6 +79,7 @@
 - [Swatch: demand for tangible assets will support shares](0dba5e6f-aaae-4432-b5f4-b358af738386.md) · *lex*
 - [Sunak and Mordaunt gain ground in Tory leadership contest](6e3862a1-aabf-440a-a03e-fd104c52dcb2.md) · *ft*
 - [Rising food costs force England’s school caterers to cut meal standards](9052f2a6-b115-4e3b-ac6f-bbda990302af.md) · *ft*
+- [FirstFT quiz: The week in news](bd454cba-1ae4-4194-9203-8c74359d34d4.md) · *ft*
 - [US business lobby hits ‘aggressive’ antitrust regulator with lawsuit](2daef0b7-ab02-4896-bf82-8300979c15e1.md) · *ft*
 - [The Good Boss film review — Javier Bardem is grandly magnetic in Spanish corporate satire](837abcc2-780b-4f0a-8178-d2822b5d8c8f.md) · *ft*
 - [The Railway Children Return — spirited follow-up to a beloved classic](aab8dd76-84b5-4e3c-a44e-b0cc998f8596.md) · *ft*

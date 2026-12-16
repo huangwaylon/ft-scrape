@@ -1,6 +1,6 @@
 # 2022-07-20
 
-165 articles · [July 2022](../README.md)
+167 articles · [July 2022](../README.md)
 
 - [Gautam Adani ramps up share of coal imports as power crisis grips India](8a2ac034-fcc9-4a21-bb9c-94198cf00259.md) · *ft*
 - [No food, no fuel and no jobs: the economic catastrophe engulfing Sri Lanka](8329799c-7502-4c01-9c4b-d8b8ce7f13d4.md) · *ft*
@@ -107,6 +107,7 @@
 - [Netflix and streaming run out of steam](948563cf-04d0-4088-a830-9e788753fdcd.md) · *technology*
 - [Alan Sugar faces call to clarify UK tax status](a92aafc0-5136-489b-8572-0944518e5158.md) · *ft*
 - [Tesla profits jump despite production turmoil and China shutdowns](a58cd8ae-d4d8-4e31-9001-507580d10cda.md) · *technology*
+- [FirstFT: HSBC installs Communist party committee](9d1de863-4886-418e-be38-528a1143787c.md) · *ft*
 - [Asia’s new agricultural revolution: planting a high-tech future](3317a430-22b3-4288-b992-c9a8c5d7b920.md) · *ft*
 - [Correction: Alphabet’s share price](c5f71558-30cc-4342-a8ab-523f4dfb92f0.md) · *ft*
 - [Can Turkey help end the Ukraine grain crisis?](6a9b7b72-8056-4d38-884e-9325efb45bc1.md) · *ft*
@@ -147,6 +148,7 @@
 - [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](982eeff3-4c1d-405f-bf4d-678075899c98.md) · *ft*
 - [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](99f362ff-e083-4eb2-b56e-dc038e44b521.md) · *ft*
 - [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](a1dc8b48-e9ca-4a42-807a-36caeee115a6.md) · *ft*
+- [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](a74e4f24-4220-4b7a-8ad1-06fda7abc692.md) · *ft*
 - [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](ac8b318d-b75d-4400-880e-a27e9b36ed4b.md) · *ft*
 - [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](be48d68a-7354-499a-9d95-533c94ea146f.md) · *ft*
 - [Live news updates from July 21: ECB ends 11-year interest rate freeze, Mario Draghi resigns](bfeb6d3e-c0d4-4bf1-aed6-cec63d755524.md) · *ft*

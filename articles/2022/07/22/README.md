@@ -1,6 +1,6 @@
 # 2022-07-22
 
-125 articles · [July 2022](../README.md)
+131 articles · [July 2022](../README.md)
 
 - [Letter: Putting net zero back in the (electric) driving seat](2887eaf5-e18d-4f49-895f-55d9d530f6ae.md) · *ft*
 - [Letter: Ending culture wars is the only way to beat Labour](2771add8-3fd4-4353-a54d-f16ed0ae0d90.md) · *ft*
@@ -40,6 +40,7 @@
 - [Trumpeter Theo Croker displays his sonic mastery in Love Quantum](ce4af268-f1af-44b0-bbb0-e49795dce77b.md) · *ft*
 - [What comes next for Italy and the European Central Bank](57f5ed13-ef62-4c34-90a4-0d8440d60c01.md) · *ft*
 - [High UK inflation hits sales, confidence and activity](ec8c3bfb-5473-4776-b483-f0a531940c46.md) · *ft*
+- [Further reading](e4eca96c-d988-47ac-aa53-97f947912e90.md) · *alphaville*
 - [How big a deal is the hole in the Bank of England’s balance sheet?](42fde84b-24d7-4b67-81ea-7df4a0a8287c.md) · *alphaville*
 - [Insurer Beazley takes $193mn investment hit as markets sour](a27170c3-7770-44ee-b23e-8281cebaa588.md) · *ft*
 - [Stanley Gibbons proposes delisting under shareholder pressure](3c7cd241-076f-4fcb-9825-90297640aa44.md) · *markets* (equities)
@@ -60,8 +61,10 @@
 - [The antitrust threat to climate action](94707d59-9314-4de1-bcdf-277e3382e7cc.md) · *markets*
 - [The home in 50 objects from around the world #38: Tupperware](a324ffce-b73f-4d0e-989b-05d03b6ee8a1.md) · *ft*
 - [FT Weekend Quiz solutions](2ba2c96f-a084-4837-b330-9966fb124629.md) · *ft*
+- [Nancy Pelosi’s reckless jaunt to Taiwan](d3691847-7280-4ce3-b29b-a92ec60e33a3.md) · *gillian-tett*
 - [FT Weekend Quiz: Regent bridge, South by Southwest and ‘Odyssey’](69e144ac-031a-4fec-a0d3-ceab40f5ac90.md) · *ft*
 - [FT Weekend Magazine Crossword Number 599](9ce1f8ef-4a7b-4e9a-b874-576287c8899d.md) · *ft*
+- [The Lex Newsletter: Europe heats up and markets cool down](e32e1b69-7506-4f45-8c1f-e2e8183ce411.md) · *lex*
 - [Melvyn Bragg: ‘Oxford was great. But it wasn’t as good as Wigton’](6f5b99bb-e5b2-4e6b-b538-afa5ad208fc4.md) · *ft*
 - [FT Cryptofinance: Digital asset groups rush to scoop up crypto registrations in Europe](d2f24d49-cd22-41e9-8861-b81ddded8dbc.md) · *markets*
 - [The Fed must emulate the tactics of Volcker’s fight against inflation](b82082c9-d26a-47a5-8b1a-34121f572645.md) · *markets*
@@ -102,13 +105,16 @@
 - [Correction: global internet users](3e4634e4-fba7-4305-b598-8f92955f84b5.md) · *ft*
 - [Correction: Saxenda approval](c45f69c0-5583-4c99-ac17-50aeb34e030e.md) · *ft*
 - [Correction: Costa Smeralda](89f5cfe1-fc99-4feb-bc87-ec17973b3ef3.md) · *ft*
+- [Steve Bannon found guilty in contempt of Congress trial](fbc4510f-4623-4d0f-9d8a-11c079e59fbf.md) · *ft*
 - [Letter: When global warming might just suit some CEOs](8b006ab6-e6aa-41b8-9e26-9271a7fb0f48.md) · *ft*
 - [Letter: How science fiction writers portend the future](06dd0558-fcdc-4aaa-a148-bc5d97a185fc.md) · *ft*
+- [Letter: Britain’s culture wars find few recruits in Barnsley](f992e1b7-84e0-4ed7-a731-27695cc05ee0.md) · *ft*
 - [Letter: Not all state agencies stalled on Johnson’s watch](5478a426-59e8-43ca-98c3-8e03fdc6829e.md) · *ft*
 - [Letter: Blame the Laffer curve and Reagan small government](b2d112e9-dcdb-4de3-b21e-f6ffeb6916e9.md) · *ft*
 - [Letter: Essay on populism leaves one reader mystified](dac243ca-ea52-4e38-8eb2-c58beb1f70a2.md) · *ft*
 - [Letter: A piece that brought the cost of living crisis to life](3799ebf3-f5a3-4c91-b776-3aeeeafb3be6.md) · *ft*
 - [Letter: One British boffin’s answer to jet lag](53260c68-0fef-4ac8-9847-1f99f513f971.md) · *ft*
+- [Letter: Stats suggest Cambridge’s diversity policy is working](e88ed55f-ff2b-4319-84a3-a2e1be081f02.md) · *gillian-tett*
 - [“Sitting on your arse waiting for something to happen”](2344bb14-ed59-4800-9597-0c9cec4f7a8d.md) · *alphaville* (technology)
 - [Cost of living crisis could force consumers to cut back on insurance, FCA warns](b4246b26-cef3-4522-8236-b00a633b62a2.md) · *ft*
 - [Sales of £5mn-plus London homes hit record level](49a44b12-c8e1-40bb-9c88-c87741bf5206.md) · *ft*

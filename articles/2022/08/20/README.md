@@ -1,12 +1,13 @@
 # 2022-08-20
 
-19 articles · [August 2022](../README.md)
+20 articles · [August 2022](../README.md)
 
 - [Tinder struggles to attract younger users as Gen Z singles look to new apps](3966b57d-110d-47ba-9421-4a9bdeb01b4e.md) · *technology*
 - [FT Weekend: Ukraine’s digital war. Plus: how computers changed chess](ab2f3e9c-b694-4485-b82a-16bc131f4f24.md) · *ft*
 - [Read the fine print before consolidating pension pots](38fa2bd1-dbcb-4560-916b-5c96a527d85e.md) · *ft*
 - [Tanzania’s mountain marvels](ee636884-8df2-466d-aab3-363e9ce65b75.md) · *ft*
 - [How legal weed is changing New York City’s vibe (and smell)](b7bb36e2-eafa-4d98-a336-98030259db6a.md) · *ft*
+- [Angela Hui’s fantasy dinner party: Michelle Yeoh, Anthony Bourdain and Tony Leung in rural Wales](f617f0cf-969a-4f8d-97f7-59dd014ecd77.md) · *ft*
 - [Palaeontologist Steve Brusatte: ‘The thing I fear the most is being stagnant’](2f121ff1-ddf7-475c-bcfa-025381480803.md) · *ft*
 - [Not all wine improves with age, sometimes old is just old](7c6022b8-3249-4232-89ce-03a2d9fd7ab6.md) · *ft*
 - [Energy costs: solar panels bring rays of hope to UK householders](efef89c9-a615-4e9e-8d79-14cf23013909.md) · *lex*

@@ -1,70 +1,131 @@
 # 2022-09-05
 
-66 articles · [September 2022](../README.md)
+127 articles · [September 2022](../README.md)
 
 - [Need for stability is behind Japanese investment spree, says US ambassador](7c56079f-9290-43f9-99d9-4bc5f5752133.md) · *technology*
+- [Letter: Workers are better off tracing ‘lost’ pension pots](edeb1a5b-dfde-4573-b885-f85eaaf08442.md) · *ft*
 - [Man of the people or agent of chaos? Imran Khan divides Pakistan](7a39f617-defc-4442-a4e8-c5779c61f344.md) · *ft*
 - [Letter: Central bankers reveal truth of Pope’s maxim](214f7b04-49c4-48ca-a2c1-c2d989c4a6c1.md) · *ft*
+- [Letter: Subsidising education is not a zero sum game](a351ba89-d3a9-4802-8141-a069bcc1b78f.md) · *ft*
 - [How passive are markets, actually?](73a6527d-cd59-498e-9923-af5143cbb952.md) · *alphaville* (markets, equities)
 - [Hybrid working: why the office-home balance is still a challenge](8bfc90a1-4162-487f-93da-f92763f91b6c.md) · *ft*
 - [Criminal barristers in England and Wales walk out indefinitely](269d4363-e779-49b1-b99a-f44791465457.md) · *ft*
+- [Truss plans would give big banks a tax break, charges Labour](e92a7863-046b-4385-a91e-dd659fa8dbd4.md) · *ft*
+- [UK’s new audit regulator to be based in Birmingham](4c08a6d8-00dc-4062-bce4-6cc33183676b.md) · *ft*
+- [UK companies set to back Liz Truss but worry how plans will be funded](38e021c2-7323-4057-8e82-b255bc40f06a.md) · *ft*
+- [You can’t buy integrity, but you can nick the idea](d732c124-b8a6-4ebc-a218-d0199b84c7e8.md) · *ft*
+- [What Generation Z wants from a business masters](3f0ec54d-15b1-4974-8d5d-574f08788ef4.md) · *ft*
 - [US bankruptcy courts struggle with product liability disputes](97443260-bbd1-4dc6-b53c-fb404f7b7227.md) · *ft*
 - [EU-brokered deal leaves Kosovo and Serbia mired in antagonism](55fe0b7f-3b89-4b73-82aa-7d2c503c366c.md) · *ft*
+- [Revolut under pressure from auditors after UK regulators find flaws](6e7bca1a-f43a-45f1-a684-1f6cf1415e2c.md) · *ft*
 - [Stuck, BBC2 review — Dylan Moran and Morgana Robinson entertain as a couple in a rut](8f5c8cfb-4ace-4b09-89d5-81a2bcc3fbfb.md) · *ft*
+- [Britain set for new prime minister](9ddb525d-f6e1-46e8-a375-127eecb413c5.md) · *ft*
+- [EU seeks sweeping powers over business for use in crises](984aa02b-31e2-4622-91d0-dd0776482ca8.md) · *ft*
 - [The making of an It dress](96dc3975-f235-429a-b93d-615e84c45ecb.md) · *ft*
 - [Podcast review — The News Agents sets out to break the mould](ea0bab70-2e6d-41f6-9f9c-7c15c5caf420.md) · *ft*
 - [Pallet maker Brambles expects Europe and UK to unload inventories](9d4f741b-cadf-4ff0-8588-013038ecbf7b.md) · *ft*
+- [ECB makes hawkish shift as inflation surge shreds faith in models](e0fffb18-b603-4a36-8473-7a6176e5c795.md) · *ft*
+- [Global trade show industry’s struggle to recover without China](57a962e1-79af-4dd4-ad95-99c258d3346f.md) · *ft*
 - [Crypto real estate: the property market built on digital assets](51e207fa-8ecb-4068-82f9-74a789375524.md) · *markets*
+- [Lloyd’s of London defends cyber insurance exclusion for state-backed attacks](e865a3d1-5652-41aa-990a-bb5ad57288c6.md) · *technology*
+- [Genre round-up — the best new science fiction](cfbf26fc-17a3-412c-85cc-a095b0240033.md) · *ft*
 - [Apple plans to double its digital advertising business workforce](db21685b-d4dd-421d-95ac-980e9d40c05c.md) · *technology*
+- [Oil supply cuts on table as Opec+ meets amid crude sell-off](8349ead2-7792-4524-a62b-66771000c95a.md) · *markets*
 - [Chile’s Boric seeks ‘new path forward’ after voters reject constitutional changes](23784a2e-7ed7-4f37-8921-eb5112683c33.md) · *ft*
+- [Why EU capitals are rather wary of Liz Truss](998b37e8-7a40-4d3e-a16c-de3f44737851.md) · *martin-wolf*
+- [Asset Management: Julian Robertson’s life and times](9ca5699c-66e4-4674-8f38-f98d338d3f3e.md) · *markets*
 - [Further reading](1df11250-652c-443d-82e3-53b47abdce4f.md) · *alphaville*
 - [China extends Covid lockdowns for tens of millions in Chengdu and Shenzhen](62bab8f1-859b-4aa0-9699-ff12f535040a.md) · *ft*
 - [Liz Truss looks at UK energy price freeze to tackle spiralling bills](419e662b-0f5d-4ec3-b38e-00c30983b810.md) · *ft*
+- [Kwasi Kwarteng heralds new fiscal policy era as he signals more borrowing](048accf2-9184-4ea9-abdc-bacb86c04239.md) · *ft*
 - [Housebuilder Vistry agrees £1.25bn deal to buy rival Countryside](70e4cd68-aeb4-40ba-ac8c-5892f330e978.md) · *ft*
 - [IMF calls for shake-up of EU borrowing powers and debt rules](e1797862-77b3-48d7-821c-9957faf20d0d.md) · *ft*
 - [Sanofi nominates SocGen boss Frédéric Oudéa as chair](5d9445e6-0399-47bd-8f78-700c05e053d9.md) · *ft*
 - [ABB/Accelleron: spin-off will turbocharge electric ambitions](f654b03c-e424-4f2f-b69f-2af2e626dce1.md) · *lex*
+- [Tech regulation: change is coming, but it’ll take a while](96116ae0-1eae-4197-afc9-f2e63299a6b2.md) · *lex* (technology)
+- [Aston Martin shares slide after pricing rights issue at big discount](08397576-173b-4819-94fe-34777b15387e.md) · *ft*
+- [The Whale review — Brendan Fraser makes a splash in Darren Aronofsky’s obesity drama](2a82742f-f9cc-432d-957b-2bafc258655d.md) · *ft*
+- [Russia switches off Europe’s main gas pipeline until sanctions are lifted](2624cc0f-57b9-4142-8bc1-4141833a73dd.md) · *markets*
 - [Stuart Kirk returns to the ESG debate](0eb5d368-2657-45aa-80f7-d06c2a885b1b.md) · *markets* (gillian-tett)
 - [Uncomfortable economic truths](7d18f94c-32e2-4d3e-8d34-5fa4dc071440.md) · *martin-wolf*
+- [Drop in UK consumer spending dents business activity in August](2073d51d-13b4-4f18-bd3a-5e3dce39314c.md) · *ft*
 - [Putin, Gorbachev and two visions of Russian greatness](4d931aa9-d8ea-419a-bd22-cf2a9b24de61.md) · *ft*
+- [KPMG sued for $830mn over ‘appalling’ Chinese audit](07af027a-a1ed-4847-bcfc-263ce9b48a03.md) · *ft*
 - [Turkish inflation tops 80% for first time in 24 years](0d217384-7815-44b1-9b3e-d45236342f9f.md) · *ft*
+- [Trade policy will not determine the future of globalisation](e0fce423-441b-4cd4-b2cb-7af5e8de41de.md) · *ft*
 - [Chile’s rejection of populism is an example for the world](393de88b-c9f8-48cc-af33-d9fe86ee40d9.md) · *ft*
+- [Liz Truss will have to be great just to be good](906e516d-1404-45aa-8629-e323a6f71d7b.md) · *ft*
 - [William Ruto’s election victory upheld by Kenya’s supreme court](586c8f9f-2f35-40c3-a622-fa523201a6e0.md) · *ft*
 - [25 stylish ways to reset your work wardrobe](abd52148-0756-4c6c-94a8-0e7cb4845928.md) · *ft*
+- [What performance artists wear](713a530b-e9ea-4b41-a175-fcf88b72b524.md) · *ft*
+- [Chess: World champion Carlsen withdraws from St Louis after shock defeat](54ebd3bf-98fd-42c1-895f-59dffa767cd9.md) · *ft*
+- [Power producers call for collateral change to avert ‘Lehman’ moment](3ef49eed-6698-49f5-aac1-12854d84f897.md) · *markets*
 - [Deliveroo faces fresh UK Supreme Court challenge over riders’ rights](1f9806f7-41dc-4898-a282-5251764ba7a5.md) · *ft*
 - [BYD: don’t fight Warren Buffett](c35e9ad3-c9d4-4434-b300-aa2282129fdf.md) · *lex*
 - [Liz Truss’s hulking challenges](24888f65-eb18-40cd-b0c1-a569ac437c69.md) · *ft*
 - [UK at risk of EM-style ‘sudden stop’](0309f777-2101-4eea-9e59-97840fc3189b.md) · *alphaville* (markets)
+- [Why electric cars are still a luxury in a cold climate](c73012d4-82af-4dca-b1e9-c91727414383.md) · *ft*
 - [Moscow-controlled Kherson region delays vote to join Russia](53d8df28-c9f2-4dc1-b382-340094ec6620.md) · *ft*
+- [Israel’s military admits ‘high possibility’ it killed Shireen Abu Akleh](b7c9f822-e873-4647-b5cc-5d44786a7002.md) · *ft*
 - [Three myths about the global energy crisis](2c133867-7a89-44d0-9594-cab919492777.md) · *markets*
 - [Opec+ agrees cut in crude supply in push to lift oil prices](6cb316ae-3436-47ee-a1da-3867e2dee5d5.md) · *markets*
 - [Bank of England official warns that ‘fast and forceful’ policy tightening is needed](49c44902-dae6-4c14-8302-18fff6df4883.md) · *ft*
 - [Xi Jinping set to make first foreign trip since start of Covid pandemic](bf3933bc-8278-46a1-a374-439e98790c68.md) · *ft*
+- [End of the Road review — Fleet Foxes and Pixies offer a perfect end to the festival season](19d7e598-67bb-4bf4-9793-1a86cc09c588.md) · *ft*
 - [European power prices: utilities need reliable working capital to deal with volatility](873633a4-633f-41b0-9648-50075dabafae.md) · *lex*
+- [Cosseting our kids is a good thing — mostly](2e751950-ec52-4676-b799-8ef128863cb8.md) · *ft*
 - [Vistry/Countryside: home truths may affect deal’s outcome](b5282dc5-e5c7-4d9e-aab2-1ef4092fda99.md) · *lex*
+- [Sterling nears lowest level in decades as Truss confronts darkening UK outlook](229d0ea8-6c44-4d1a-915d-ef83bd16aaba.md) · *markets*
 - [Attention, class. Back-to-school style has come of age](22841000-96a1-4be0-96a5-77712732f513.md) · *ft*
 - [Russian journalist Ivan Safronov handed 22-year prison sentence](4fe1688f-38bd-4165-9517-b08a6d455d39.md) · *ft*
+- [Iran nuclear deal ‘in danger’, says EU chief negotiator](004f0d5a-0eca-4ea0-a423-0184481d033c.md) · *ft*
+- [UK plan to send asylum seekers to Rwanda risks human rights, court told](7d98ad23-48a7-4f03-ad62-09d7516eae81.md) · *ft*
 - [The Banshees of Inisherin review — Brendan Gleeson and Colin Farrell star in buddy break-up film](c5811ab4-6f57-4f89-9ef9-3b582a7cb930.md) · *ft*
 - [Judge approves Donald Trump’s request for ‘special master’ for Mar-a-Lago files](c86b1272-dca3-4fd4-8024-0191fc4b528e.md) · *ft*
 - [Irish regulator fines Instagram €405mn for failing to protect children’s data](53bdd052-b548-4e66-ad7e-2d5070b95769.md) · *technology*
+- [Liz Truss must show boldness with responsibility](23f39cb3-a72c-4302-81af-5cb364d35cc1.md) · *ft-view*
 - [Second UK train operator to cut services amid staff shortages](c0732e48-b493-4e86-9e98-5745f3dee22f.md) · *ft*
+- [Promise to tackle soaring energy bills presents Truss with hard choices](ee06cb43-8879-444b-96f3-2084d605e06f.md) · *ft*
+- [UK taxpayer on hook for billions lost on Covid business loans](a8addc5d-0e20-4e5b-aa71-c145e22ec5e0.md) · *markets*
+- [Illumina to challenge Brussels over any block on Grail merger](f6ce90e4-ee4d-4a2a-a5ec-5f532027a982.md) · *ft*
 - [Centrica seeks billions in additional financing as collateral demands soar](565fec23-5883-4b5c-b852-35dc4c3acaa0.md) · *ft*
+- [EY bosses near decision to proceed with audit and consulting split](4ec346a1-f6ce-4e7d-8e5c-e08f2d69be61.md) · *ft*
+- [Volkswagen confirms IPO plan for Porsche sports car brand](c8f63447-aa65-4620-9fcc-cd0d495f8d26.md) · *markets*
+- [FirstFT: Judge approves Trump’s ‘special master’ request](91351b50-6cac-4f24-b773-7f82f81834f2.md) · *martin-wolf*
+- [CVS buys home healthcare group Signify Health for $8bn](6a41c9c9-9d47-4c69-8d4c-b221c2d25073.md) · *ft*
+- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](15f57ac5-fcbb-4afc-a9c1-4ecb8d62fb51.md) · *ft*
 - [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](17a3b669-00d6-46e2-8494-933d6b44069a.md) · *ft*
 - [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](2052933f-b978-4571-8621-258a4a3511c9.md) · *ft*
 - [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](2384210b-0d79-4dd0-adff-72c679ddd5ef.md) · *ft*
+- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](2465419a-2c85-4b7d-ba22-a3b5f8bd5da7.md) · *ft*
 - [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](383eddd8-48d7-4eff-82c1-d3103cd6a367.md) · *ft*
+- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](559924e3-bb73-4903-971b-b13104308040.md) · *ft*
+- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](55b2b854-4d28-49a9-8a2a-c862efed003c.md) · *ft*
 - [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](5a4dd962-1df9-434a-9592-90b3f020edf5.md) · *ft*
 - [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](5cfdc96e-033c-4784-be55-69b62598b0de.md) · *ft*
+- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](6039a50c-99d9-4008-a52e-ea9db63f11ea.md) · *ft*
 - [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](6bcd4417-cbb8-46d6-af9b-7fe42bc96486.md) · *ft*
+- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](6fdc2e14-cbf4-42fd-b205-d450e9fe7ce5.md) · *ft*
+- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](71790ec9-0693-46e3-b271-d8fd7942ef4a.md) · *ft*
+- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](7b015fe2-8138-41c5-b636-9a9f2c079dc4.md) · *ft*
+- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](7c9c1627-f9b0-4c52-a1ef-9caec437dc74.md) · *ft*
+- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](8224e826-f39e-4329-a354-92b944e9c06e.md) · *ft*
 - [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](86ba8480-8d46-4c4c-979f-fd6b3a053563.md) · *ft*
 - [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](8fa6d2ab-0b5e-4415-a229-a7576374b59b.md) · *ft*
 - [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](925c27bb-0d00-4157-9651-eca140b4d3a2.md) · *ft*
+- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](9abb8195-e25a-410b-949b-daeb51008457.md) · *ft*
+- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](9cd160ef-2f38-4611-9188-abf3b667a695.md) · *ft*
 - [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](9f4d88d6-a26b-46c1-aa20-44132b7758c0.md) · *ft*
 - [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](9f6ef8f6-2fa7-4997-917e-c5ff34962807.md) · *ft*
 - [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](a152dbf7-cc4e-43b1-83a9-4a9b2e71622a.md) · *ft*
+- [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](ae631918-2c90-4368-8745-89904d8ed117.md) · *ft*
 - [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](c2ce13a1-8793-4863-8b1c-1f1b03b5717d.md) · *ft*
 - [Live news updates from September 6: Truss pledges to ‘transform’ UK, IAEA requests Zaporizhzhia safe zone](d3636dc1-1be4-4f4f-a8ed-13e55d830763.md) · *ft*
 - [FT Crossword: Number 17,192](4b06c4c3-0a78-47d6-abe8-8a40c7e0200d.md) · *ft*
+- [Letter: Interesting juxtaposition was not deliberate, surely?](6ddb1f7c-cee5-46c6-9a98-58b361d74d7d.md) · *ft*
+- [Letter: A question prompted by the Kosovo-Serbia deal](1c3242b5-6886-4d45-b507-9404cc0c8683.md) · *ft*
 - [Letter: Trumpists forget Franklin’s witty yet ominous warning](0ff33eee-70a1-4da7-aa98-bbb9832057a8.md) · *ft*
+- [Kazuo Inamori: Lessons from one of Japan’s great industrialists](2a226be5-944d-457d-ace0-4b9fe580afb8.md) · *ft*
+- [Singapore’s biggest bank DBS backs crypto despite market slump](e3f9ef29-3792-4937-abda-ddb1d19f25bb.md) · *markets*
 - [Kill time and zombies: four of Tokyo’s most exciting game centres](05344044-cbd7-4af9-8072-79167b788892.md) · *ft*
 - [Letter: Don’t limit energy measures to fiscal policy](0353d5c7-40cc-499d-bbc4-f3f1a93c84b1.md) · *ft*

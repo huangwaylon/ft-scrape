@@ -1,42 +1,69 @@
 # 2022-09-04
 
-38 articles · [September 2022](../README.md)
+65 articles · [September 2022](../README.md)
 
 - [US ‘blockade’ set to turbocharge Chinese chip development](ebcac5e4-f45d-418f-a617-95f1a944bc73.md) · *technology*
+- [South-east Asia warily navigates rising US-China tensions over Taiwan](d05cb07c-835a-4c8f-8361-bf84b0e982ff.md) · *ft*
 - [Japan’s war on floppy discs picks a powerful foe](08388e48-7840-494e-a0d8-133729b11dd9.md) · *technology*
 - [Five fabulous new hotels for great city stays](745667a3-d44d-4990-8c64-9002444e1be4.md) · *ft*
 - [Ukraine’s hackers: an ex-spook, a Starlink and ‘owning’ Russia](f4d25ba0-545f-4fad-9d91-5564b4a31d77.md) · *technology*
 - [‘I got mooed at for expressing milk at Goldman Sachs’](48642326-6185-4bee-a2b3-0c3d792999ec.md) · *ft*
 - [Kenya’s Supreme Court election decision tests judiciary’s credibility](5ebea0d3-fa44-4411-a729-426cd258675e.md) · *ft*
 - [C&A’s Giny Boer: ‘What we want to do now is democratise sustainable fashion’](a69405e1-acab-4d93-b816-a51730c5b417.md) · *ft*
+- [Spac investors set for $75bn boost as redemptions loom](adb3d472-afc0-4c62-83d1-7f1b4b718f89.md) · *markets*
 - [Credit Suisse chief Ulrich Körner faces early test in $800mn Singapore trial](abdd28a8-165c-4d72-8b85-a5070da135a4.md) · *ft*
 - [South Africa faces global financial watchdog’s ‘grey list’ risk](c214a5b7-0911-4b31-a736-878d47fcb8fa.md) · *ft*
+- [US trade unions: Inside the revival brewing at Starbucks](db38324b-55b1-46ef-91b2-892c192df26f.md) · *ft*
 - [How Donald Trump’s antics have empowered a new class of moderate Republicans](fd0955fd-8183-4d9a-a24a-55a6646df90a.md) · *ft*
 - [Swimply: Airbnb for swimming pools makes a splash](00bcca1b-0cf6-4f0b-97ef-462462e59171.md) · *lex* (technology)
 - [Will the ECB deliver a historic rate rise?](b8998b8e-2bbb-4f7a-8645-8d8a2e51a29c.md) · *markets*
+- [Rockefeller’s Greg Fleming urges caution on equities for rest of 2022](e9f86e34-1a5c-4d6e-9214-c19434cc2e8a.md) · *markets* (equities)
 - [Laila Gohar’s Puglian tomatina](ad81c2f1-ee20-4455-8454-a9f654cfd301.md) · *ft*
+- [Germany to levy windfall tax on energy groups to fund €65bn aid package](bb58922d-2a40-4aa8-8844-9295c831fc22.md) · *ft*
 - [Russia has made worrying inroads into Africa](eaf7c419-beab-4afb-b989-126ea452dc13.md) · *ft-view*
 - [What next for Boris Johnson?](0fd4760a-dc23-4bf8-a71c-8607a64b7f2c.md) · *ft*
 - [Now is not the time to water down financial regulation](29fcfaed-cde4-450e-9637-c48b945e027f.md) · *markets*
+- [The UK energy crisis is a burden of war](441bb5c8-4afe-4463-9320-6c64731f7170.md) · *martin-wolf*
 - [Report bosses who push workers to exit pension plans, says UK regulator](6f5c71e9-c1e8-4152-9989-ba3228973973.md) · *ft*
+- [Mikhail Khodorkovsky urges west to send more weapons to Ukraine](2d98d736-8032-43e8-819a-54c99b032467.md) · *ft*
 - [Bed Bath & Beyond executive dies after fall from NY apartment building](e38097a0-94e8-43f4-ae90-2b53cd22ca74.md) · *ft*
+- [Strains mount in European power market as UK generators call for help](1e411910-45fa-475a-bbe6-9e9c76594778.md) · *ft*
 - [A Liz Truss government would be unashamedly pro-growth](3c067e28-e33a-4bda-9f2e-81a109966b20.md) · *ft*
+- [FirstFT: Europe’s energy crisis deepens as euro hits fresh 20-year low](aeb26415-ed17-4efe-9b9d-d7885cb93791.md) · *ft*
+- [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](1339396d-fc68-49a0-8544-ba24499a5a8e.md) · *ft*
+- [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](23d5964c-17a0-4ddb-bc50-3e3f4e54fe41.md) · *ft*
+- [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](24ea5487-bf2d-4d7b-a6f6-2fa68fc0e534.md) · *ft*
 - [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](2df08098-5952-427f-96d9-671a5f98451b.md) · *ft*
 - [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](33ddd000-6a41-4912-ba6d-08bc773763b7.md) · *ft*
 - [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](34320794-eb76-4f6d-98f7-fcbf82729447.md) · *ft*
+- [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](3702e1cd-c29a-4db5-9117-de5313d9276b.md) · *ft*
+- [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](3753eef6-ae3b-4ecc-83df-7cac43476cc5.md) · *ft*
 - [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](3a4b8923-e909-4088-b47c-b0ef4c13b11f.md) · *ft*
+- [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](42dd0d96-be12-4981-81a4-24b07a98936b.md) · *ft*
+- [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](4bb84225-16e6-43d5-ab52-f956445d22ef.md) · *ft*
 - [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](4cd2fa5b-0a34-4a68-86af-b9c7c452b599.md) · *ft*
 - [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](600b2071-5e18-499c-b0fc-499f795b10d1.md) · *ft*
 - [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](71928607-a7ac-4454-8651-07948743d830.md) · *ft*
 - [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](750c16f3-7179-4bc8-bed6-19ea80dffe22.md) · *ft*
 - [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](768449b9-58ef-40bb-be68-ef3b8189de2d.md) · *ft*
+- [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](83bf4ea2-7add-4394-9ca6-b6fde160d77d.md) · *ft*
 - [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](a70f6e21-3e87-4840-8b4e-aa6672f7528f.md) · *ft*
 - [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](a97b829c-4256-4341-bf49-9914f85a425a.md) · *ft*
 - [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](b11f811d-2002-486c-ada1-2668bd85a05a.md) · *ft*
+- [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](ba4102e5-7e48-4ace-b6f7-9f07e934bc81.md) · *ft*
+- [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](bbe4cbac-d23c-44f0-b271-92e08092a16f.md) · *ft*
+- [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](bda1d403-e2ea-4a6c-b0ab-00f85b028521.md) · *ft*
 - [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](c648b62f-9295-46d7-be12-836703e6c8ab.md) · *ft*
+- [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](c6e053e2-6985-4bb9-8244-f2255f9fa076.md) · *ft*
+- [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](c8bcde21-caaa-4080-8d69-5c613520a246.md) · *ft*
+- [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](caf11a7a-b3fb-4666-8ecc-be3446416e5d.md) · *ft*
 - [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](cb3669fe-bce1-46ad-8671-e026f57e6532.md) · *ft*
+- [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](d1838264-bccb-4130-88e2-911fbf150727.md) · *ft*
 - [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](d1b140df-db91-489a-aa10-9ba94601f9a0.md) · *ft*
 - [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](d2e84ab2-45d3-4383-ab54-bea199dc2951.md) · *ft*
+- [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](dbac3694-82f7-4df1-b09f-effc7066f593.md) · *ft*
+- [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](ea7a3e2a-bdf8-40ca-9ed2-49840a5a0b15.md) · *ft*
 - [Live news updates from September 5: Liz Truss to become UK prime minister, EU outlines plans for Russian gas price cap](fe889984-9dea-4fba-be9d-2c7331eebdea.md) · *ft*
+- [Letter: It’s the students who spurn old Oxbridge stereotypes](995784df-3d21-4085-8a22-bbe5f052b7e4.md) · *ft*
 - [FT Crossword: Number 17,191](af59a2f0-d340-4a30-ae8d-2c3fc9d8e4fb.md) · *ft*
 - [Canadian police continue to hunt for 2 men over stabbings that left 10 dead](6d257e71-851c-417e-9f8e-55ee7da65ccd.md) · *ft*

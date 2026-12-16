@@ -1,70 +1,135 @@
 # 2022-08-31
 
-74 articles · [August 2022](../README.md)
+144 articles · [August 2022](../README.md)
 
+- [Letter: Cabinet has duty to bring capricious leaders to heel](1f0dedee-32c8-4319-90c2-0e82b45998f2.md) · *ft*
 - [Letter: Who needs a wendigo if you’ve got Boris as leader](78f34097-40ee-470e-97ab-39d77623d079.md) · *ft*
+- [Letter: These FT readers should probably stop digging](01a9704a-8ba9-4ae4-9cb6-7be1e5823d5a.md) · *ft*
+- [Melbourne launches Asia-Pacific centre for pandemic treatments](dac280d2-8ce7-4fbf-b296-7bfd8c5b1916.md) · *ft*
+- [China drought highlights economic damage wrought by global warming](9420686b-e571-4eeb-99ac-1fef10ce93ca.md) · *ft*
+- [Letter: Dutch PM is wrong not to restart Groningen gasfield](3c65fa73-47ea-4658-96d5-6acf4fd2fef4.md) · *ft*
 - [Letter: Leaving the last word to the great Roman orator](da917bd2-3e22-4f67-8975-bd609756ba19.md) · *ft*
 - [Letter: Only BoE intervention can save the economy from meltdown](e2533cd5-1fda-42ed-9ad3-5dab845e4558.md) · *ft*
+- [Crazy rich relocations: Singapore becomes a haven for Chinese elite](aa94441e-c1cb-4ac2-9b7c-59152d679c59.md) · *ft*
+- [UK’s washed-up water watchdog is part of a bigger problem](6a797869-5081-4132-b896-ef3934d17230.md) · *ft*
+- [Will student debt add up to more inflation?](0f6e3f38-468a-406c-b924-a3bc5ca48ec6.md) · *ft*
 - [Why English wine is more beauty than beast](8438acba-7c8e-4af6-aa8b-8c8d8e858cac.md) · *ft*
+- [Don’t ban private jets — make them a green testing ground](83e1cd63-d37b-4637-9b56-165b77164ea3.md) · *ft*
 - [Back to school . . . but where have all the teachers gone?](289e475a-ffdb-409e-87c5-65dee24fc9fb.md) · *ft*
+- [‘Second wave’ of inflation set to hit construction industry](56ad9174-a095-47b1-aeeb-44ffd6cecf68.md) · *ft*
+- [Edtech companies breaking UK data laws, privacy campaigners claim](3d649dab-8a54-450d-ae48-e65c3d395fb0.md) · *technology*
+- [How would my UK tax be affected if I work in UAE?](160cd309-085c-4b9a-af3a-96a5e7d6b151.md) · *ft*
 - [Why we need to talk about QT](4a9c0365-7389-44f0-bbb5-126e4d360ca8.md) · *alphaville*
 - [‘I have faith in him’: retail traders rally behind meme baron Ryan Cohen](891e8c35-6abf-400e-837b-3c0c6bfb6532.md) · *markets* (equities, technology)
 - [Equity release loans surge as older homeowners raise funds](7c5f166c-a9d6-4398-bb89-e4828d4114f4.md) · *ft*
+- [Stark differences revealed under the bonnet of clean energy ETFs](ddb7493b-f445-4da1-b275-995e00a379c9.md) · *markets*
 - [Chelsea’s new era: Boehly and Clearlake bet on a booming Premier League](f7385ebc-d657-4116-be0f-96497e5f8d99.md) · *ft*
+- [And Finally by Henry Marsh — life lessons from a surgeon](07f3e44b-6be5-472d-bd05-1e29ade3ea0b.md) · *ft*
 - [‘King dollar’ surges as Fed presses ahead with rate rises](66d3b448-ef54-4579-b09d-304ca35dcdf2.md) · *markets*
+- [Share trends I can predict with confidence](4d0cccf8-9fe8-45e1-839b-1b7ea83cb149.md) · *markets* (equities, technology)
+- [Will student debt add up to more inflation?](e92c2a5f-ea4d-4a30-b2bc-6af8be0eb4ef.md) · *ft*
 - [Self-driving cars have nothing on Japan’s self-captaining ships](e767201d-5287-4ffd-9995-e495d4a6a69b.md) · *technology*
 - [Richemont feels the breath of activist investors on its neck](ed63beaa-b000-45d5-8c07-419421bdc122.md) · *ft*
 - [Goldman Sachs’ 50-50 odds on China’s Wall Street ties](9db472d1-9c36-456d-9643-a560973f17f8.md) · *ft*
+- [Is Goldman Sachs too big to change?](27b32a35-5b8f-4e2e-912c-2c5c9786205c.md) · *ft*
 - [Cineworld incorrectly reported its largest shareholder](d73682bf-a7fc-446e-a2e3-a503fdf56bd0.md) · *ft*
 - [Why the whodunnit movie refuses to be killed off](e67b9ba7-83c7-471c-8e77-ec808b8b94f6.md) · *ft*
 - [EU rips up Russia visa deal in victory for eastern member states](7e8550b6-eb04-4c5b-8a19-e46d762158da.md) · *ft*
+- [‘Perfect storm’ energy crunch lengthens life of coal power in US](0be5163f-5ac4-4d0d-979a-ba97477f9cea.md) · *ft*
 - [Is Goldman Sachs too big to change?](0c2b2b9b-93ac-47f7-88bb-1a7b1f56fcfd.md) · *ft*
+- [The timely trend for wearing two watches](c68c88fb-fa38-4fcf-a6f1-b3d88f6256a8.md) · *technology*
+- [Consumers facing impossibly large winter energy bills](eabb9e28-68d9-423d-ad05-5b41a536a6f3.md) · *ft*
+- [Why EU is split over banning Russian tourists](3c9be0e1-a964-4ea1-b147-70f111f57928.md) · *ft*
 - [Further reading](14ad0ca4-21dd-44eb-92d3-053dd83018f7.md) · *alphaville*
 - [Japan plans big defence spending boost to counter rising China threat](d5f91273-61c9-4116-9620-a5e771563e9d.md) · *ft*
 - [Maersk to plough bumper profits into global supply chain integration](21964919-cd6c-4745-a2ef-bd34bb748e09.md) · *ft*
 - [Probe into Trump’s classified documents faced obstruction, says DoJ](07318f88-6023-4944-8032-20257ac2f1a0.md) · *ft*
+- [Lone Star wins $216mn damages as South Korean financial saga nears end](34544c06-3ecb-4193-97e5-f9d1a5f432f6.md) · *markets*
 - [Energy discount ruling will not reduce headline inflation](e12aa3c0-3af0-45c3-adc5-9f8802a1eab4.md) · *ft*
+- [Klarna losses quadruple as costs rise](483451db-9221-4ca4-83a6-b4ddc6bfcfbb.md) · *markets*
+- [UK trade minister says anxieties over Australia and New Zealand deals ‘misplaced’](2fb5996e-32fd-423b-9f21-142e7f956ebf.md) · *ft*
 - [US and European equities decline for fourth trading day in a row](c1be8b15-cdb3-4cbc-a23a-d6fff740af4e.md) · *markets* (equities)
 - [Colombia’s new leftwing president tries to mend bridges with Venezuela](79939273-7297-4912-9b4d-de2cbf260044.md) · *ft*
 - [Toyota to invest up to $5.3bn in battery production](6d31f911-c3c3-43be-9c6f-e9e086d1b4aa.md) · *ft*
+- [Military briefing: Ukraine makes its move with Kherson counter-offensive](708cd4cb-1979-4617-ad36-8f67f464d166.md) · *ft*
 - [Biblical ETF provider renounces ESG labels in war with ‘liberal activists’](b6f92b25-8a64-4b04-be70-af65f8d491d2.md) · *markets*
+- [Tailoring maverick Peter Do is moving into menswear](dedb900a-3b5a-4fcf-a25c-7e9ce2874495.md) · *ft*
 - [Italy in talks to sell ITA Airways to Delta, Air France-KLM and US fund](5e0fbc2e-17ce-4bf5-b97d-ce58fe481a0e.md) · *markets*
 - [Frieze Seoul’s Focus section tackles the thorny question: what is Asian art?](519f7707-25c3-4007-a4d2-892081f92e0e.md) · *ft*
 - [Artist Seoyoung Chung: ‘There is something so critical and yet so ridiculous about sculpture’](b31e3b39-f811-44eb-a581-8b3b4885fb52.md) · *ft*
+- [Frieze Seoul Director Pat Lee ‘Younger Korean collectors are really trending’](5f59e370-5cea-4495-83e3-033a363cebf1.md) · *ft*
+- [A divide has emerged in EU and UK crypto regulation](66844b3d-5b44-4c44-8403-2d291bd69630.md) · *markets*
 - [JPMorgan raided by German prosecutors in tax fraud probe](84ad1e87-cad2-47d7-832f-5025b74a081d.md) · *ft*
 - [Vibram’s path to becoming fashion’s go-to sneaker sole](dfce435f-22b7-4dc0-8cff-3a5a3d8a66ac.md) · *ft*
 - [India signals a shift in the global carbon credit market](30a68ada-8c6a-4a1c-9c11-ff4cf39aa57a.md) · *markets*
 - [Eurozone inflation rises to record 9.1%](63e3e26b-2c59-400b-8556-564cb21a706e.md) · *ft*
+- [Truss and Tories fall prey to disastrous betrayal myths](dc73819f-f577-44ff-8215-a31a729afb0b.md) · *ft*
 - [Hong Kong stocks: baggy shorts are vulnerable to shrinkage](14da8adc-6fb1-4ef1-a3e4-f98872049234.md) · *markets* (equities, lex)
+- [The Lex Newsletter: the US is reducing its focus on FICO scores](11482933-8037-41b1-988c-31164e764586.md) · *lex*
+- [Gallery Hyundai wants to bring Korea to the world, and vice versa](634f95a2-6433-46b6-a019-2d50c2fc970e.md) · *ft*
 - [European debt market hit by historic sell-off after rate rise bets](5e8c3680-bf33-4b6c-a7c0-a1b613560f79.md) · *markets*
 - [Russia shuts down Nord Stream gas pipeline to Europe](2ea4ecf5-6f85-463c-a9d2-026492656588.md) · *markets*
 - [Bertelsmann chief warns of ‘profound’ fallout if French TV deal blocked](d0ecbd03-a170-4b59-baec-fe633fbe6538.md) · *ft*
 - [NatWest to refund £600,000 to businesses forced to open costly accounts](2f855a18-ae6f-4f61-a8be-d2ebea5f46ed.md) · *markets*
+- [Vladimir Putin salutes Mikhail Gorbachev’s ‘huge’ historical role](be03bd12-af8b-4ab1-b812-b37a731bd4bf.md) · *ft*
 - [National self-sufficiency isn’t the answer to the energy shock](431ed05e-2b86-478e-ba49-db9bfa3ecff1.md) · *markets*
 - [German companies halt production to cope with rising energy prices](d0d46712-6234-4d24-bbed-924a00dd0ca9.md) · *markets*
+- [The Lord of the Rings: The Rings of Power review — dazzling visuals, epic dialogue](398da7f3-9c30-47ad-b386-d21df326e062.md) · *ft*
+- [Melanie Mitchell: Seemingly ‘sentient’ AI needs a human in the loop](304b6aa6-7ed7-4f18-8c55-f52ce1510565.md) · *technology*
 - [Homebuyers fancy Lake Annecy but houses are in short supply](63646b37-f142-4cae-b5b3-4ef36db9ab08.md) · *ft*
 - [UK ministers plan to sell state buildings worth £1.5bn](1ca6c6d2-4b62-42f3-8e96-4d675a9a2570.md) · *ft*
 - [Boris Johnson set to confirm UK government’s 20% stake in new Sizewell C nuclear plant](16a0ab4d-64e2-4428-8dc3-8907c3306155.md) · *ft*
+- [Avaya con dios, investors](8a4f439d-0f9c-4460-9431-54b2ba835ebe.md) · *alphaville*
 - [Klarna: buy-now-default-later borrowers will test BNPL mettle](e8e1d0e7-faaf-4436-830d-14e0c6a1d971.md) · *lex*
+- [Putin propaganda just took an exceptionally strange turn](20bb2c00-0710-4ac1-baf4-b667c1da904e.md) · *gillian-tett* (technology)
+- [Food: thanksgiving required as strong harvests scythe wheat price](fcaa3c8b-3f59-413d-9af9-8d19561d7a25.md) · *markets* (lex)
+- [Interviewing amid economic uncertainty](682b3062-8c78-4962-ac23-6fafe2af16f2.md) · *ft*
+- [A superchef’s guide to the secrets of Mexico City](276cea5e-8664-49b9-a6e4-8bb61cb9088b.md) · *ft*
+- [We should stop bashing share buybacks](47060c4b-1c10-4873-b1e8-4690b56b3b6d.md) · *markets* (equities)
+- [US approves Omicron vaccines from Moderna and BioNTech/Pfizer](41937336-48b0-4a9a-bb20-6a91e6e91d0b.md) · *ft*
 - [Brussels proposes tough regulations on smartphone spare part availability](5642b410-4311-427b-af21-c970a400ef90.md) · *technology*
 - [UK rail travellers face more disruption as drivers set for third walkout](140fecce-acb3-430f-a989-ccaae05000a8.md) · *ft*
+- [Pressure mounts on ECB](5f539b5a-555c-40c7-bd41-ca6472e884f0.md) · *martin-wolf*
 - [Five decades after Cambridge colleges went co-ed, too little has changed](db52b02b-088f-4bfc-8e66-ce7dda0267fc.md) · *ft*
 - [Chewy: pet food is a better defensive play than dog toys](22418b19-a2fa-46d3-9a17-ff0d4715977e.md) · *lex*
+- [Gorbachev’s legacy lives on despite Putin’s repression](51ef419d-900e-4940-9c6b-8c8191ddd67b.md) · *ft-view*
 - [AstraZeneca succeeds in last-ditch bid to stop former executive starting at GSK this week](1660bd90-f232-41dd-9a71-8edf54cb82ca.md) · *ft*
+- [Jacob Rees-Mogg named frontrunner to be next business secretary](98c08e5e-9a61-4740-8899-5866a15ca67b.md) · *ft*
 - [Sterling posts worst monthly fall since wake of 2016 Brexit referendum](d1ff0b74-6d1f-4522-a0eb-8805b18f6f7d.md) · *markets*
 - [White Noise — Noah Baumbach reworks Don DeLillo as post-Covid satire](4bc880ea-ce78-4a64-8fea-bfa625e91771.md) · *ft*
 - [Tencent turns from buyer to seller in investment pivot](5a7726d9-6c96-459b-b654-361685e7ca16.md) · *technology*
+- [MicroStrategy founder Michael Saylor accused of tax fraud](b356290d-a9c2-4ed2-8852-7f2d0c080f1c.md) · *ft*
+- [A ‘buyers’ market’ for homes is still elusive in the US](0fadd5f7-1410-4962-b95c-b4e1dc25995c.md) · *alphaville*
+- [Chip design group Arm sues Qualcomm for breach of contract](38ab2688-e6f6-4302-8946-1b4d26bdcbc5.md) · *technology*
+- [FirstFT: Sarah Palin’s bid at political comeback fails](6ba659d6-4af9-4c97-9869-a35da016c636.md) · *ft*
+- [Liz Truss rules out new taxes in final push to become UK prime minister](1fd1c785-9be4-4bee-8c80-e022adb52f53.md) · *ft*
+- [Indonesia’s high-carbon nickel key challenge in global EV uptake](2ca51587-4b51-4019-9040-4ddedac252d9.md) · *markets*
+- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](1059bc9a-5715-4bad-b2d6-a7e4802ae6b4.md) · *ft*
 - [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](13520275-6051-4d99-bdd7-ea9ea8462d18.md) · *ft*
+- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](136e3323-f298-41ec-85c6-62d025ab41c8.md) · *ft*
 - [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](19734b2b-f1bf-45e7-b475-eabf08120415.md) · *ft*
 - [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](2c467a96-efe6-4d9e-9af7-0a2796a36a37.md) · *ft*
 - [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](3c23eda1-7ed3-432b-951b-2e17e1460e24.md) · *ft*
+- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](46758df2-93fd-4bc2-99e1-c74baae5950c.md) · *ft*
 - [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](49a79cac-7026-410c-9041-8cf0fa1e8605.md) · *ft*
+- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](4e3720d7-8270-4bcc-be57-ca86a93a771b.md) · *ft*
+- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](5262c8a4-cdba-4bcf-899b-72948307aeb0.md) · *ft*
+- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](575a3c3c-c0c6-4312-b40b-6613b94c9440.md) · *ft*
+- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](7b8e1866-14c6-4ba6-8d84-a407725c412f.md) · *ft*
+- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](86cbdda7-9b1b-424e-be99-0e189b630f2f.md) · *ft*
+- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](87ab9c6e-c69c-40d8-aa76-5d243761a733.md) · *ft*
 - [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](9388bf39-abd0-4b0c-90b1-9a224905ddb0.md) · *ft*
 - [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](9b1111fa-f660-441f-9140-1c09dee48ed4.md) · *ft*
 - [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](9d34c123-8d77-4621-989d-b3a13308e32a.md) · *ft*
 - [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](a0920e00-cc84-40ab-9585-04bd65d685a2.md) · *ft*
+- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](b1d913ed-1a92-4562-bb5b-49ee45169e79.md) · *ft*
+- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](bd20a1ef-450e-4626-be00-fe2e11ae7908.md) · *ft*
+- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](bd97ecc4-ec03-4903-8aa5-291735241fae.md) · *ft*
+- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](bfa075e9-068d-45b2-a8fa-a520fc71420b.md) · *ft*
+- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](d3fc473c-561c-458c-a908-b8bb70017a23.md) · *ft*
 - [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](d489038c-c00b-42ee-999b-796e261dc9e3.md) · *ft*
 - [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](dc3f8e3f-71b0-4d9e-badb-2f763c59efa9.md) · *ft*
+- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](dc58b509-28fd-4e39-8d44-65ac7705d51b.md) · *ft*
 - [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](e07d7bc9-8cbb-4ebf-97fc-f034735ae3ed.md) · *ft*
 - [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](e829facb-e422-4807-9138-db9c47225d17.md) · *ft*
 - [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](e8e779ca-b9e4-4ecb-8312-77199b4cfa98.md) · *ft*
@@ -72,7 +137,12 @@
 - [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](f1dbc8ec-d8d6-4742-931a-489868c74ec3.md) · *ft*
 - [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](f324013c-c83e-4db4-9fe6-e4bfcc9c54ae.md) · *ft*
 - [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](f79e0c3a-d771-4cf5-a1aa-f0322a19639a.md) · *ft*
+- [Live news updates from September 1: Starbucks names new CEO, US and Eurozone jobless rates hit bottom](fb3af44c-f673-447b-a1c9-6e9f27ce0024.md) · *ft*
 - [FT Crossword: Number 17,188](d3e028a0-d0e8-4d9a-bcb3-2138b15c7d0c.md) · *ft*
+- [Letter: Would Proust’s baron have quizzed Kyiv’s war aims?](f6dc9ec5-d00a-49b4-b742-60013d736eb2.md) · *ft*
+- [Letter: How brothers and partners in trade become enemies](6f706283-237a-4117-a847-9ba2c0ef6156.md) · *ft*
 - [Letter: Energy crisis demands a political intervention](5935f92f-e032-4a9b-a0b9-7354b4e5445f.md) · *ft*
+- [China’s carbon emissions fall 8% as economic growth slows](3eb8aee7-6cd7-4811-97de-f16390b75c17.md) · *ft*
+- [UK faces ‘humanitarian crisis’ with children’s lives at risk](16ee416f-34e3-41a6-b414-d3b4fcbafe2d.md) · *ft*
 - [Australian lithium refinery targets carmakers diversifying from China](f2812cdc-0151-4213-9eb5-b2c44b279fe6.md) · *markets*
 - [China committed human rights violations in Xinjiang, UN finds](3a7f48d7-c673-471b-b999-e3f2381a8edf.md) · *ft*

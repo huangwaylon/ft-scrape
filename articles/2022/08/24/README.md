@@ -1,6 +1,6 @@
 # 2022-08-24
 
-93 articles · [August 2022](../README.md)
+123 articles · [August 2022](../README.md)
 
 - [Letter: Truss can only hope for a career like this Savoyard](fad19769-b8e1-4eb8-9b58-57be9e0f457d.md) · *ft*
 - [Letter: Changing agricultural practices helps farm incomes and the soil](a8931722-42ae-4a52-9094-8008ed1be10a.md) · *ft*
@@ -15,14 +15,21 @@
 - [How do I sell my skills as a diplomat in a move to the private sector?](6898c8e1-0d47-4934-92d2-f8f8799432bb.md) · *ft*
 - [‘Why markets are to blame for global inequality’](13549f74-4a0d-426a-ba18-5723fa1209a5.md) · *ft*
 - [How to keep your summer glow](532e8537-3a6a-4b94-8b6b-b27eb630e335.md) · *ft*
+- [Letter: Use Dippy the dinosaur as Elgin Marbles model](73054b03-5c32-4f94-b600-a456358732ca.md) · *ft*
+- [Six months of war in Ukraine](857d8465-74fc-4509-be8e-63242323fb5e.md) · *technology*
 - [Afghanistan one year later](a99d549e-98b6-47ad-9bae-3e35f13a0b20.md) · *markets*
 - [Big power rifts and dwindling funds raise risks in ‘pandemic era’](75b4f761-c341-432a-a1ac-f3b87c359b12.md) · *ft*
+- [US fund manager under fire over sponsorship of climate sceptics](381e2693-2d66-4f02-abdc-0aa8d5a97201.md) · *markets*
+- [Six months of war in Ukraine](7c938611-e045-497e-8420-08d67ef5cd10.md) · *ft*
 - [‘People openly mock them’: Angola’s elite face electoral backlash](11c5c50f-50c6-4cf1-b46b-87d082961e58.md) · *ft*
+- [Ancient artworks are seen in a garish new light in a New York show](3932809c-1bab-441f-9560-89842f2cc2da.md) · *ft*
+- [Fine wines and high-end cars make for a German renaissance](adf01dcd-3613-44bf-a94c-ff7be33c2b48.md) · *ft*
 - [Afghanistan one year later](d1de05ec-acac-493a-9ee1-7c56572ff0a4.md) · *ft*
 - [Six months of war in Ukraine: ‘The enemy learned fast’](5c01e5f9-d9bf-4ada-9f79-4126fea92f74.md) · *ft*
 - [Is the time ripe for Amazon to disrupt healthcare?](a211edb4-8453-46c9-bcfd-484b6850164a.md) · *ft*
 - [Nasa’s new rocket is the last hurrah for US space agency’s old ways](4ef1a4c0-ce0d-4f9c-811a-1d28e0049c69.md) · *ft*
 - [Apple’s return-to-office order sparks anxiety among tech workers](9f3e0159-f0e2-4a33-aeba-b0945558963f.md) · *technology*
+- [Further reading](7394dbf5-abe8-4a1e-bc40-01d1fc717f13.md) · *alphaville*
 - [What kind of great power will India become?](4bc4f0b8-001c-4556-9453-6ebb127fb33f.md) · *ft*
 - [US retailers prepare for penny-pinching holidays as inflation bites](52df9689-8b66-4dba-872c-04c082311763.md) · *ft*
 - [Who’s who in Team Truss](4761449a-6353-4bf2-aa45-dfeefbbed519.md) · *ft*
@@ -31,19 +38,27 @@
 - [Investors price in $130bn loss on China developers’ dollar bonds](9739c1cf-e7fd-4a32-95a1-3289de6b0367.md) · *markets*
 - [Bangladesh is being ‘killed by economic conditions elsewhere in the world’](a9b8d051-a126-469c-b1ad-b0d29a8d53eb.md) · *ft*
 - [Turn in global oil markets may be shortlived](539da787-4390-4c43-8922-b37a58854693.md) · *markets*
+- [How Belgium seeks to reform its baroque tax system](063683bd-dd1e-4d11-87f7-16fac167b9c7.md) · *ft*
 - [An anatomy of crypto-enabled cyber crime](52ba7c98-e7c2-4420-960b-6cb540138079.md) · *alphaville* (markets, technology)
 - [Cartier owner Richemont takes €2.7bn hit on sale of ecommerce unit](9a3f4a32-c774-41a9-b9c2-18862d0612f4.md) · *ft*
 - [Government bonds sell off on higher interest rate expectations](254415a4-510d-4884-b8ab-a7aa5cb1ccdd.md) · *markets* (equities)
+- [Japan turns back to nuclear power in post-Fukushima shift](b380cb74-7b2e-493f-be99-281bd0dd478f.md) · *ft*
 - [Nasdaq’s growing ESG business is under threat — from Nasdaq](2c638ecc-d817-44a4-af37-29fdf6931f1a.md) · *markets*
+- [Bavarian Nordic rushes to boost output of monkeypox vaccine](15374ea6-59bb-47ff-a8e3-73c750ca1a8e.md) · *ft*
 - [Buckle up. We’ve hit peak Human-Autonomy Clash](bf2fe1c0-fc80-44bb-8455-21f3cb02c4cf.md) · *technology*
 - [Rice noodle salad with lime, spring onions and cashews — a Honey & Co recipe](ec5df3ee-d437-4477-a9f7-b370a401344a.md) · *ft*
+- [The venture money chasing a fusion power windfall](d9ba6432-6385-4026-ae17-a6925505f5b7.md) · *markets*
 - [Clubs, techno and living with war: Kyiv’s new normal](3c02be64-0bd9-413e-a074-082f89d2bd6e.md) · *ft*
 - [Vietnam to start making Apple Watch and MacBook](fcd59b6d-0be5-47b3-8590-aaa770309040.md) · *technology*
 - [Singapore fines Noble for ‘misleading’ financial statements](edf9a29f-8930-4312-b07f-37784957ab7d.md) · *markets*
 - [Thai PM suspended after legal challenge over length of time in office](bb96d7b6-0105-4b6c-bc2b-a2517cdadbfc.md) · *ft*
+- [Edinburgh bin strike spreads across Scotland after marring festival](5ecbfd73-fa72-4ea9-821b-197235b88f59.md) · *ft*
 - [Schneider Electric explores buyout of UK software developer Aveva](f1d11017-b5f4-443e-9a27-f47e842c7d97.md) · *technology*
 - [UK imports from Russia hit record low as Ukraine sanctions bite](97d535b4-1192-4076-9ef9-68e470f5bae3.md) · *ft*
 - [EasyJet shakes up board after difficult summer](9b6bc92a-31c4-4056-914b-cb59849ad631.md) · *ft*
+- [The battle to keep an American state](e4da3085-b6ac-435b-a863-09fa24a7f0ec.md) · *ft*
+- [Visa and Mastercard blame fraud for post-Brexit fee increases](8f41194b-7d91-47cb-864f-964a4137dec1.md) · *ft*
+- [Tories should beware of ‘assassin’s remorse’](41ccf8d8-7fbf-430e-9f60-800eee7b6b3b.md) · *ft*
 - [China probes defeat by Evergrande youth football team](16d039ea-6f4f-4c7c-a98b-4811c26f6019.md) · *ft*
 - [Ukraine calls for permanent mission at Zaporizhzhia nuclear plant](a99752be-c959-47a5-9b35-b10f576094f4.md) · *ft*
 - [Richemont/YNAP: cut-price lux sale casts doubt on Rupert’s foresight](cec8cadd-5d3b-4d8c-b6e4-11734de5d25a.md) · *lex*
@@ -55,31 +70,43 @@
 - [What’s the story, hunky Tory?](80cba50e-a0b6-4b75-a1b7-dc23fd413435.md) · *alphaville* (technology)
 - [China faces a new test of its economic statecraft](089e3577-06bf-4ed3-b8f0-34e83db6cb09.md) · *ft*
 - [Lookers’ shares jump as robust used-car sales boost revenues](5d5089eb-b7be-4cab-ae04-e032f718f540.md) · *ft*
+- [Hot property: five homes for sale in Montreal, Canada](47d29e08-6f6b-4fed-8726-122acc0a51dd.md) · *ft*
 - [Aveva/Schneider: the UK market’s incredible, disappearing tech sector](1b5a66af-a2ef-4c4e-ac36-481613f11bb5.md) · *equities* (lex, technology)
 - [The NY Fed vs Larry Summers](da283616-c30b-4274-9278-4f82ef562243.md) · *alphaville*
 - [Trick your brain to see work as play](cf75f309-b43d-4213-96bb-b5b02cdf6760.md) · *ft*
 - [Joe Biden to cancel $10,000 of student debt for millions of Americans](1e78e730-c7d8-4041-95ce-b682755bc2ef.md) · *ft*
+- [Cinema can’t shake its case of long Covid](7efb0601-4e1e-4028-90f0-deeae61d736f.md) · *ft*
 - [US to send $3bn in new military assistance to Ukraine](ccd8505c-3891-467f-a895-1917e0e32a9d.md) · *ft*
 - [Next Italian government must honour EU reform commitments, warns Draghi](b2bc11a0-fcaf-4379-92cd-18ae67b1485b.md) · *ft*
 - [Silicon Valley should spare us the guff about doing good](8292ae50-690f-41e5-9d67-5721fc2587e8.md) · *markets* (technology)
+- [War casts long shadow on world economy](cc721ecb-2c0f-4406-b724-0b9ce549cb66.md) · *ft*
 - [Another brick in the Wall Street as Blackstone seeks Pink Floyd catalogue](f307aa8b-b91b-4eec-a46a-3031f160c3c0.md) · *markets*
 - [Intel/Brookfield: infrastructure finance is absolutely fab](dfc69138-6a1a-4525-837f-7afa4d58fd13.md) · *lex* (technology)
+- [Viktor Orbán strengthens his crony state capitalism](41e3294c-60f8-4c9f-b58f-fddb61c86c8c.md) · *ft-view*
 - [Texas accuses BlackRock of energy company boycott in ESG clampdown](1fc2cc54-d364-48ad-aace-30625e5c61f6.md) · *markets*
 - [Climate activists take UK government to court over food strategy](781a8158-07c3-4d18-b330-3382f2c6e69b.md) · *ft*
+- [UK meat and drinks sectors in turmoil as CO₂ production halted](0c10f452-82dc-4ee7-a094-24c0c8dbe374.md) · *ft*
 - [British steelmakers forced to pay 25% tariff on Northern Ireland sales](fcddb854-6e15-471b-ac35-4dc905abc64e.md) · *ft*
 - [FirstFT: Biden’s student debt relief plan triggers inflation warnings](c2fd4f6f-007b-40ff-8c29-cc18aed399cb.md) · *ft*
 - [Billionaire investor Daniel Och targets Sculptor CEO over ‘escalating pay’](58272dfe-5ee4-41e6-aae1-ac7844cdfaaf.md) · *ft*
 - [Letter: Pots and kettles](bed6a278-95a3-4e85-a836-18b860b1046f.md) · *ft*
+- [FT Crossword: Number 17,182](d5120712-5fbe-41cf-886c-9d8640a49eb3.md) · *ft*
 - [Letter: Finnish PM’s drugs test did not warrant such coverage](c69742ca-9908-49bb-8a57-51fedd759792.md) · *ft*
 - [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](01e3b676-9470-47ba-b8c4-2ba147db53de.md) · *ft*
+- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](130693e8-8c40-4840-9766-211ffb5594dc.md) · *ft*
 - [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](1dcc766b-4ecd-4d5b-9cad-1ab443c4ad56.md) · *ft*
+- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](1e6f25fa-0f41-4ca3-8aaa-c70dc42a09de.md) · *ft*
 - [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](2004e5ec-c3bf-4687-9a23-e862a3e8a8cf.md) · *ft*
 - [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](247463ce-3025-46be-a278-94a61bfe3d0c.md) · *ft*
 - [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](2eaf99ef-ca6b-46fb-9b4e-ac14e13c67d7.md) · *ft*
 - [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](3a72242f-a80b-4231-ba4c-2e05914c4751.md) · *ft*
+- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](4d895033-e60e-415e-a304-a9492c247e50.md) · *ft*
 - [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](664595f6-611a-4831-aba1-914bc77a8f17.md) · *ft*
+- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](673bcc09-fcc8-44ef-b7fe-015ff0c4c672.md) · *ft*
 - [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](755cec11-e0b4-4893-bbe8-9f4213c23d07.md) · *ft*
+- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](7d8137fc-c42a-4cc1-8e65-dea2903689a7.md) · *ft*
 - [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](89e35c83-c186-4195-a04b-42860feb6c90.md) · *ft*
+- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](945f4431-b513-4151-9bd4-e6e2f2154cf9.md) · *ft*
 - [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](9d5a89b4-d4a7-4264-9c2e-bff1bb0837bb.md) · *ft*
 - [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](a3fd2bf5-c71b-4afd-9733-496bce4358a5.md) · *ft*
 - [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](accc3291-9ec3-423a-9a87-35a30ed52f04.md) · *ft*
@@ -89,9 +116,12 @@
 - [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](d7fd32f2-2061-4c27-bb92-335672fa1503.md) · *ft*
 - [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](dd168a25-0379-45c6-8ad2-c706b30fd0c2.md) · *ft*
 - [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](e4d84487-3f94-4b99-99f3-b1ba40bac682.md) · *ft*
+- [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](e523c673-c8b0-43b8-abb9-9d9e7d30f4d3.md) · *ft*
 - [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](f172ebd6-aab8-425c-8279-adb36e287a45.md) · *ft*
 - [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](f9ada808-b066-4b28-9940-3a42be6ef728.md) · *ft*
 - [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](fcefa679-d4f4-4f4b-801d-d72e917f4f4b.md) · *ft*
 - [Live news updates from August 25: Shelling disconnects Zaporizhzhia nuclear plant, US and China close to resolving audit impasse](feef96ff-84b1-43af-9753-3838f27b8dc7.md) · *ft*
 - [Letter: Liberal intellectuals tend to have poor war records](826f496e-306a-465b-ad25-920d47a0b098.md) · *ft*
 - [Letter: Why stop at tigers — what about mythical beasts?](fc651ce0-b0be-4ff7-9ec1-34aa67caf4f3.md) · *ft*
+- [UK faces ‘cost of doing business’ crisis as energy bills rise fourfold](8463707c-239a-4944-8d68-058a63e7898d.md) · *ft*
+- [Letter: Debt is one thing, but fall in sales is bigger risk for companies](2f3ddf26-c791-4fa4-add3-0c1fe6ffab16.md) · *ft*

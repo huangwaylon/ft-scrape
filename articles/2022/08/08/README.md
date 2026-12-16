@@ -1,6 +1,6 @@
 # 2022-08-08
 
-109 articles · [August 2022](../README.md)
+110 articles · [August 2022](../README.md)
 
 - [Letter: Money, machines and fundamental mistakes](477e713c-25af-4b7f-a4a4-be5f774b93fd.md) · *ft*
 - [Letter: Please explain](f976be4c-7ff5-4867-91bf-4866e8f15617.md) · *ft*
@@ -44,6 +44,7 @@
 - [BioNTech and Pfizer to begin vaccine clinical trial for new Covid variants](b6825ee8-3631-4f1c-a4e0-119802c7bb7d.md) · *ft*
 - [Masayoshi Son ‘ashamed’ of focus on profits after SoftBank logs record $23bn loss](8d84b488-8f97-4742-ab46-154d3b312a82.md) · *ft*
 - [Baidu to operate fully driverless robotaxis in China](22583bbe-29c2-4348-aac9-29f5d7c75bea.md) · *technology*
+- [Dangerous fatalism about a US-China war](457d8f06-a1cf-43d2-944c-90b5a48e66f9.md) · *ft*
 - [Embattled Trump fans dig in at Michigan county fair](4df22957-b4e4-4489-b3d3-34e51413f729.md) · *ft*
 - [Kirin gets tangled in the divestment debate](5b8be7f6-9320-42a6-8738-026049cd3477.md) · *markets*
 - [Veolia to sell Suez’s UK waste business for €2.4bn](8e44695c-82dc-4376-8b01-b8709c629eba.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-08-06
 
-27 articles · [August 2022](../README.md)
+28 articles · [August 2022](../README.md)
 
 - [Ad tracking by online gambling industry comes under scrutiny](f55bf4f9-43ba-4bc3-a4f6-53c6dcc5cf48.md) · *technology*
 - [My hunt for a good house wine](d315ce4a-0e22-44c5-9824-87c23f0d024f.md) · *ft*
@@ -17,6 +17,7 @@
 - [Energy crisis: shiver not at colder houses and warmer clothes](a1cef77f-aaeb-496b-8832-6d989319a9b3.md) · *lex*
 - [The EPL ones to watch](010aa3a3-6b96-4970-8667-4bccfb6e5603.md) · *alphaville*
 - [Something for the weekend: life under the Taliban, pricey watches and water like diamonds](b8efc66e-5bcf-4834-bb64-e03367d5ec8a.md) · *ft*
+- [Author Elif Batuman. Plus, our obsession with feedback](9b9d00be-1205-41f4-bd3a-730d6eee336d.md) · *ft*
 - [FC Barcelona: turning around a financial supertanker](be81bb91-34c0-4589-8e4b-56c332d2d4c9.md) · *ft*
 - [Inside the cult of Self-Portrait](0788a443-d269-4419-8d9c-eea7c6b72f63.md) · *ft*
 - [Sanctions on Russia are racing against war fatigue in Europe](fb04cc4c-afd9-4f10-a872-bb1fbe5cfd97.md) · *ft*

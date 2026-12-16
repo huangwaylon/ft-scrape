@@ -1,8 +1,11 @@
 # 2022-08-02
 
-99 articles · [August 2022](../README.md)
+123 articles · [August 2022](../README.md)
 
+- [Investors worry that India has passed ‘peak outsourcing’](6fdcc5d9-21bb-4c98-8a54-2ac3d2050062.md) · *technology*
 - [Hong Kong casino tycoon considers Macau move to avoid US delisting](32773a90-a9ad-4594-aa8b-06ec48064085.md) · *markets* (equities)
+- [Can I afford to take a sabbatical?](9b6b3b05-6598-43cc-860d-b363e60dff2d.md) · *ft*
+- [China wrestles with an overseas debt crisis](cd11de4c-8cd7-4219-b558-6b9d2e88d789.md) · *ft*
 - [New York: 1962-1964, Jewish Museum review — revisiting Manhattan’s unmatched burst of creativity](5af8998c-054f-4072-b6d5-dff71e451150.md) · *ft*
 - [A guide to eating and drinking along London’s Regent’s Canal](cd5b3d20-8801-40e4-8a1e-e14cf5025c48.md) · *ft*
 - [Investors ‘relaxed’ on Conservative leadership rivals’ economic plans](8bb63ad4-08d6-4c98-b5a0-e018a3cc5023.md) · *markets*
@@ -12,6 +15,7 @@
 - [Kansas abortion vote tests public opinion after Supreme Court ruling](d0fc23d8-02d5-4967-86f0-a13696dfcc18.md) · *ft*
 - [Draghi factor set to weigh on Italy’s snap elections](cd68c887-64b9-440c-ad09-1cc061b40367.md) · *ft*
 - [South Africa hopes private sector can help end Eskom power crisis](9d643059-54fe-4051-b582-bc7263493956.md) · *ft*
+- [A hotter planet will expose divides in the world of work](c51a38cd-2941-4eef-97af-8cc61849c04c.md) · *ft*
 - [New media venture Semafor takes shape as economic backdrop darkens](3010c881-f890-4e95-b397-49daceae4554.md) · *technology*
 - [Ukraine warns grain exports will take ‘months’ to reach prewar levels](bb850b5e-dc1d-4f13-a88b-cfabae2990cd.md) · *markets*
 - [Instagram head Adam Mosseri to relocate to London](5f240367-b199-425b-adc3-0526744e3677.md) · *technology*
@@ -19,6 +23,7 @@
 - [China wrestles with an overseas debt crisis](98123d0a-0400-42fa-b8c8-d818838de211.md) · *ft*
 - [Wall Street’s private equity hangover](dc8346c0-2459-47c8-9ea6-9c4805f68749.md) · *ft*
 - [Why famine in Madagascar is an alarm bell for the planet](8fa3596e-9c6a-4e49-871a-86c20e0d170c.md) · *ft*
+- [Yen rises to two-month high as investors slash short bets](80c16dc8-9965-4648-bc29-edf7187eec4b.md) · *markets*
 - [Chinese fighter jets fly close to Taiwan ahead of Nancy Pelosi’s visit](50f56242-2bd7-44c6-8878-a755ad1e3043.md) · *ft*
 - [What market optimism misses](d6a62a44-898b-493c-80c8-61ec0b55c4d6.md) · *unhedged* (markets)
 - [Hawkish remarks from Fed officials prompt jump in Treasury yields](e012ec92-58e6-4e84-95a0-384d17514c0e.md) · *markets* (equities)
@@ -33,15 +38,22 @@
 - [Purplebricks swings to loss despite post-lockdown sales surge](0891277a-4673-4168-be9f-1b07263d1a04.md) · *ft*
 - [Greggs raises prices for second time this year as production costs jump](fb23f35c-0a24-4a83-96d1-3cd9a50492b1.md) · *ft*
 - [Time to invest in taking a sabbatical?](cd866155-02ca-4c83-985a-d8ce57065aaf.md) · *ft*
+- [How listening to uninterrupted noise helped millions to focus](3cfe9a44-7284-424a-8d18-64e142f52586.md) · *technology*
+- [Tax cut vows are a distraction from the UK’s woeful productivity](3c482227-8c5a-4ccc-9cf4-e7af09d60640.md) · *ft*
+- [The Currency of Politics — how Aristotle, Marx and Keynes made us think about money](316cb151-d586-4263-bd35-132e4dde30d0.md) · *ft*
 - [UK house prices rise at 11% annual rate despite cost of living crisis](782987d0-732e-4620-ad85-ab87c6494123.md) · *ft*
 - [European imports of Russian diesel jump, highlighting challenge to EU plans for ban](684ca655-9e87-4591-9f85-05ad7cf76999.md) · *markets*
 - [What the Inflation Reduction Act means for the US energy sector](e7bd8f1b-4aed-43bf-b76a-3d7967340aab.md) · *markets*
 - [HSBC’s chair hits back at Ping An break-up demands](be6154ed-5c4a-48d8-902c-5ab697e67bdc.md) · *ft*
 - [From Zelda to the Proms, gaming music is reaching new heights](f163d980-e4d0-495a-9895-c39462fce8d0.md) · *ft*
 - [Uber reports positive cash flow for the first time](a454447f-c0b9-44fc-a24a-2781f1b7717e.md) · *technology*
+- [British household energy bills to be at ‘devastating’ levels until ‘at least 2024’](77e6de25-5d59-4e51-a835-8b4fa0a50a6e.md) · *ft*
+- [Taiwan/Pelosi: push to pick US or China leaves TSMC in dire straits](2a86d801-2794-4320-a182-173c17dd50b0.md) · *lex* (technology)
+- [Corporate insolvencies jump in England and Wales after withdrawal of Covid support](5006e768-bf7e-4194-baa9-f8694bf547ab.md) · *ft*
 - [Ferrari gears up for splurge on customised models](f2a28dec-a963-40a8-9064-c11785f697aa.md) · *ft*
 - [Man Group hit by client nerves over market turbulence](f05cf8cc-6384-4d1b-bd6a-5313f78602dc.md) · *markets*
 - [Liz Truss makes U-turn on cutting public sector pay in poorer UK areas](4d9ed0ea-fd2c-4f84-a187-2dacabbd3943.md) · *ft*
+- [Ukraine needs more western support and smarter economic policies to win the war](8c6941b6-eae8-4886-8e54-73872a41236e.md) · *ft*
 - [Travellers face higher fares after BA extends suspension of Heathrow ticket sales](0c39f9b0-0d6f-493c-9d8c-b422574b06bd.md) · *ft*
 - [Imran Khan’s party accused of illegal funding by Pakistan electoral probe](78cf0db3-5044-46d0-bdf7-e3751e0049cb.md) · *ft*
 - [Eurozone mortgage rate rises threaten house price growth](f771d971-dff8-46b3-b493-f6bbde38f698.md) · *ft*
@@ -56,12 +68,17 @@
 - [Wife of Irish president stirs furore with call for Ukraine-Russia talks](ba11ee11-2d8d-4e9d-bca5-7b73ef63d9fd.md) · *ft*
 - [Joe Biden appoints team to tackle fast-spreading monkeypox outbreak](8be09e14-c9c8-4923-ae42-3e2cd407f2bb.md) · *ft*
 - [Record numbers of migrants cross English Channel despite new penalties](645af1e5-edb1-40c7-b024-ca94b6c11d11.md) · *ft*
+- [BP’s windfall problem cannot be solved with windmills](52e0443f-870a-4432-90aa-ff782bee542b.md) · *markets*
 - [Al-Zawahiri killing only highlights Afghanistan’s problems](3fda2f91-2946-4372-85ee-99c3c1cc4b7b.md) · *ft-view*
 - [Uber: maiden free cash flow gives hope to business model](85107775-a0d2-45da-a6ce-9cc10e1f0a79.md) · *lex* (technology)
 - [US imposes sanctions on Vladimir Putin’s reputed girlfriend and other Russian elite](fe7fee7e-2ef2-4c0a-92f3-47df3061f09d.md) · *ft*
+- [Airbnb benefits from high booking prices and predicts ‘strong’ summer](3517fe65-378a-44a3-96b1-62b367919e72.md) · *ft*
 - [Robinhood to slash headcount by 23% as retail trading bubble bursts](890152f1-41bd-4908-aa86-b26ffe9409a6.md) · *markets*
 - [Shale patch pioneer Chesapeake to ditch oil in favour of natural gas](1cc0fb12-3b93-4565-917f-21c395bd6f7e.md) · *markets*
+- [US wages and China closures weigh on Starbucks earnings](642acec9-7544-49a2-8c01-6046a0be63f7.md) · *ft*
+- [Bain barred from UK state contracts over ‘grave misconduct’ in South Africa](79bc3b96-9be4-4c1e-8cbf-41aeb2848207.md) · *ft*
 - [FirstFT: Pelosi pledges support for Taiwan](edcaf27a-039b-4eda-9a57-2e5e58c9d446.md) · *ft*
+- [How big a pay rise do you need right now?](6bbbebc2-ec30-491f-a767-acb8126e910c.md) · *ft*
 - [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](021e3be5-6970-4008-a3f6-fbaedb363da6.md) · *ft*
 - [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](09e85f2a-ab92-4e53-9997-8ee8448f7bb6.md) · *ft*
 - [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](0b36b1b7-d93d-4372-8d2e-3b072101cc05.md) · *ft*
@@ -71,6 +88,7 @@
 - [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](1c6237f2-47cc-4fe9-bf90-24b04d867521.md) · *ft*
 - [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](24f6903e-7b2e-43b8-8f2e-0f055ef68c37.md) · *ft*
 - [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](2c9c1d83-e0eb-483b-951b-a329320841d5.md) · *ft*
+- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](302743d8-c3fe-43b4-9ca8-9c941b5fa6c4.md) · *ft*
 - [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](3a2dea40-a71b-4d85-8440-49b5bab8a5e4.md) · *ft*
 - [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](3bece20a-7ef5-46b7-b060-d01b8d17be25.md) · *ft*
 - [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](3f1b38d2-e878-43e7-928c-e78bc3a0ae1e.md) · *ft*
@@ -82,7 +100,10 @@
 - [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](5836ba74-73c9-4f1c-8aa7-eb7368894e73.md) · *ft*
 - [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](5e34b669-fa3b-4b8b-90a2-6ef505dcaaa4.md) · *ft*
 - [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](5ff15f34-be34-4992-aada-91c1073611ea.md) · *ft*
+- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](6062335e-c2e6-4e4d-9d35-da88e3fbed2a.md) · *ft*
+- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](6189a4b3-55cf-4fb4-9d0a-863e60d9069d.md) · *ft*
 - [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](63de167c-3d20-4617-b6ac-0026074e199a.md) · *ft*
+- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](6aa252f2-a3d7-4869-88f8-d86304518009.md) · *ft*
 - [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](769d2523-097e-4ef4-940c-763bd0b99808.md) · *ft*
 - [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](8e2cabe1-c878-472a-b2bd-412c6102176a.md) · *ft*
 - [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](9251b488-cd2c-41b6-b582-01c2d25562f1.md) · *ft*
@@ -93,6 +114,7 @@
 - [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](adb85e2b-2026-4f86-895b-d673b09934df.md) · *ft*
 - [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](bbd40308-f088-41b3-8f45-991f5259a8b2.md) · *ft*
 - [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](c3fd7309-8045-42cd-8212-25c9cb21bdda.md) · *ft*
+- [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](c7c4e8c4-024c-48a3-9dac-6e47d6a2c3f8.md) · *ft*
 - [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](c893ab09-8ef7-4543-b07b-837241635cb8.md) · *ft*
 - [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](d05530da-9663-45b2-bc64-346e86d0658c.md) · *ft*
 - [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](d10d29a4-18c7-4063-a8d2-a3ab58bfb2c7.md) · *ft*
@@ -100,4 +122,6 @@
 - [Live news updates from August 3: Gazprom blames sanctions for limited gas flows, Musk subpoenas Goldman and JPMorgan](d957e501-8d30-45d2-b6c8-5914cf0da4fd.md) · *ft*
 - [FT Crossword: Number 17,163](fa0ff717-cf0b-40c4-9dfa-571c0038e195.md) · *ft*
 - [UK risks deepening recession, warns think-tank](258faa69-0ab1-4b73-8cc7-902059f094d9.md) · *ft*
+- [Letter: London ambition benefits the UK capital market](2abdfc4f-b60a-4f7a-bfb5-4e9ec5f1e063.md) · *ft*
+- [Letter: Britain keeps advantage in the light of Brexit](47d9d30f-5c80-49ca-b32b-1ab6567de7ba.md) · *ft*
 - [Letter: A question on progress in elections (or not)](58712d21-ecdd-4065-a106-3e8cf41f60b4.md) · *ft*

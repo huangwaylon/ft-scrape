@@ -1,6 +1,6 @@
 # 2022-07-21
 
-170 articles · [July 2022](../README.md)
+175 articles · [July 2022](../README.md)
 
 - [Joe Biden says Pentagon does not support Nancy Pelosi visit to Taiwan](84d06d4b-1888-4149-88f3-abe48278e43b.md) · *ft*
 - [UK motoring groups attack supermarkets over fuel prices](6e3f67f9-d442-4a28-9a42-ddf925f5c84f.md) · *ft*
@@ -97,9 +97,11 @@
 - [She Will, film review — star turn from Alice Krige in stylised horror](31e5fe96-709b-4e33-ac08-405c37c0d202.md) · *ft*
 - [We Are Russia film review — furious documentary about the lost hope for a new president](5650bca6-92ba-40f1-8ebf-92bc3f25b79b.md) · *ft*
 - [UK faces some tough choices to solve its labour shortages](5ba5b01c-9ab8-4832-b713-99f0ca271040.md) · *ft*
+- [Britain must raise its defences against weaponised finance](9e1a37ea-2afd-46a1-bd81-ba24e6961578.md) · *ft*
 - [Sam Fender at Finsbury Park — boisterous and joyfully defiant](3ec53534-f8f0-4dd1-a368-3487daaeb02d.md) · *ft*
 - [The semiconductor chip pendulum is slowly swinging west](1dd8a704-9412-4f6c-a7c2-80ab171b026d.md) · *gillian-tett* (technology)
 - [Who are the Tory party members picking the next UK prime minister?](1454fe21-5b2e-459c-966c-65fd48d52f8f.md) · *ft*
+- [India elects president from tribal group for first time](b34ccc3d-4f2d-4cff-9762-a651ea001022.md) · *ft*
 - [South Africa announces biggest interest rate rise in nearly 20 years](97c4c938-854a-4130-b866-9a14383c1150.md) · *ft*
 - [FirstFT quiz: The week in news](589318da-b220-4498-89c8-69fe1e53826e.md) · *ft*
 - [Kuwait sovereign wealth fund fires head of London office](d48d0a44-8fee-4e34-bcfc-66edfdc85b12.md) · *ft*
@@ -117,7 +119,9 @@
 - [SFO head criticised for failings that denied defendant fair trial](1703c733-044b-4992-9e42-bd2c8d22db2d.md) · *ft*
 - [Ukraine and Russia poised for deal to release millions of tonnes of grain](3060a049-6a84-4c89-9a7e-4d5e04135b17.md) · *ft*
 - [The SEC decides some alt-coins are securities](32e7ab66-d2dc-47bd-9e1d-ae397d7fe969.md) · *alphaville* (markets)
+- [Rishi Sunak refuses to match Liz Truss on tax cuts](9d78750c-ebb4-4bb3-87cf-23c97b167fb5.md) · *ft*
 - [Snap shares plummet as advertising demand slumps](0b87f969-0031-4306-84a8-8a1a5fdd1a3b.md) · *markets* (equities, technology)
+- [One Medical deal is just what Amazon’s doctor ordered](a8ad569d-84d2-4847-b4dc-e8d87cc2ed09.md) · *technology*
 - [Ukraine war spurs LNG demand in Japan despite fossil fuel activism](963434aa-1353-4233-81db-47ee538f7969.md) · *markets*
 - [Japanese carmakers race to champion ‘green’ combustion engines](f33ed471-158f-48b0-bdf2-a0c67c516456.md) · *ft*
 - [Drugmaker Eisai secures ESG money by linking investments to value](481d4e1a-49f0-41bc-84f8-5300409e2ffd.md) · *markets*
@@ -160,6 +164,7 @@
 - [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](c4f1a9d7-e73e-4fdb-a5ab-eb3ba8088843.md) · *ft*
 - [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](c87dd73b-d6de-4fc8-a6ce-b68c9d5e90f4.md) · *ft*
 - [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](cc25abf0-01ca-4cd6-a196-bf05e591d2fd.md) · *ft*
+- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](d2262c3c-45ca-4aac-9cf3-c230269c9b58.md) · *ft*
 - [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](dbebac9c-b867-45f7-9fcf-47b8a0746f24.md) · *ft*
 - [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](e71dd6d5-dac8-4c54-960b-dd137d2e568e.md) · *ft*
 - [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](ec9cc924-73ea-4802-b853-2521c7af9632.md) · *ft*

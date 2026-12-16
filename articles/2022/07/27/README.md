@@ -1,6 +1,6 @@
 # 2022-07-27
 
-153 articles · [July 2022](../README.md)
+160 articles · [July 2022](../README.md)
 
 - [Letter: West was complicit in Putin’s energy stranglehold](71bea86d-a748-48b7-8842-e70305c2955c.md) · *ft*
 - [Letter: Covid restrictions too late to avert workforce illness](13802229-2cdc-418d-a8ce-0033fe220738.md) · *ft*
@@ -104,11 +104,14 @@
 - [Facebook parent Meta reports first decline in revenue](7933227e-4ab8-428f-b68c-abdece3c8200.md) · *technology*
 - [Big Tech gets cloud cover](4459ff25-bca7-4dbf-8925-fd6cddb41e5c.md) · *technology*
 - [Rishi Sunak shakes off claims of faltering leadership bid](ecd0cb1f-5fad-4ec9-982f-57d399e5efc9.md) · *ft*
+- [FirstFT: Markets cheer prospect of slower pace of US rate rises](c33f0507-0918-47a3-8414-c41feb10a3a1.md) · *martin-wolf*
 - [Asia’s new food frontier: the rise of edible tech](02fa9c19-ab64-4311-aeb2-39e2b50dd3d0.md) · *ft*
 - [Germany books final spot as Euro 2022 approaches fever pitch](6a7c18e4-7cb8-4cc2-b2d0-265b4a5d833f.md) · *ft*
 - [Correction: China Banking and Insurance Regulatory Commission](be79a31c-5c55-42e5-ba06-c092f48292ff.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](0b2465f4-803b-4fbd-b030-be12932d4232.md) · *ft*
 - [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](0f8167f2-f1ca-43d5-8fde-d96c65224e00.md) · *ft*
 - [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](10542e5d-f27e-4212-938d-3b6956c6eb09.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](2523bd61-da17-439a-b31f-1257cd617e0f.md) · *ft*
 - [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](2cf175c6-edf7-45fc-8293-3b304a12fd5e.md) · *ft*
 - [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](31b56f2d-39cd-43f8-b039-6de0a86ce0ce.md) · *ft*
 - [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](33423f6d-3b9f-4567-890f-71c5dc7f3c09.md) · *ft*
@@ -136,11 +139,15 @@
 - [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](9fcdb8e8-8d35-4e0a-8d19-a3e1cad29c98.md) · *ft*
 - [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](a117e29c-e9cf-4c94-9416-e3f0a061665a.md) · *ft*
 - [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](a8bd61e9-e347-4656-9a44-5d64206e06e9.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](abaf5067-8e7a-4bd5-9e7a-8c5c53940e99.md) · *ft*
 - [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](afba4c98-86b8-44bf-bf67-a00f3836d398.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](b0243fc1-4dc4-4a81-b9c6-b613e3edca97.md) · *ft*
 - [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](b3475a8d-ee05-4ec0-8f72-a1e4247c99a0.md) · *ft*
 - [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](b7951cf1-180b-4948-8a48-2d56a36fc4af.md) · *ft*
 - [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](bad582c5-a155-4cf7-9f8b-e699c4eead20.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](bb919ec8-6f84-442f-8ebe-7a8096fe097f.md) · *ft*
 - [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](bdbfb316-1a28-4425-bc92-a2da1447e551.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](c804017a-d984-4e81-afb0-098cc0e816a3.md) · *ft*
 - [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](cde5a8d1-e0cb-4fd6-8e5d-f54bf820d991.md) · *ft*
 - [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](e776df8f-ca73-413d-b5de-fcf8dd2b6b05.md) · *ft*
 - [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](eb9501b7-8cc2-42e8-9b0b-4f446088fc4e.md) · *ft*

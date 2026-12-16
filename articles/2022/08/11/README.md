@@ -1,27 +1,34 @@
 # 2022-08-11
 
-105 articles · [August 2022](../README.md)
+127 articles · [August 2022](../README.md)
 
 - [China hits Big Fund chip executives with corruption probes](1e3fe107-1b6e-43dd-8f04-e3c88502c36b.md) · *technology*
 - [India pivots to online regulation after scrapping personal data bill](e8cb4554-4de5-4570-a0f7-c5f57cce5786.md) · *technology*
 - [Ukraine war leaves Indian students stranded and desperate to finish degrees](8bd74008-fa44-4201-9d44-78fed66ec345.md) · *ft*
+- [Government support lacking as UK faces unprecedented cost of living crisis](3a82bad9-3037-4f00-9b52-1daa679c6a11.md) · *ft*
 - [Carmakers’ battery plans in peril as raw material costs soar](b4002e49-07ce-41d8-9d3b-b6ed55af798c.md) · *ft*
 - [Food & Drink mini-series: Jancis Robinson on wine trends](1784bcae-332e-477f-a3a3-bb9fc79029c6.md) · *ft*
 - [The Cause: the jeweller using his legacy to make a wish come true](f6750934-72f5-4227-940a-c527083818f9.md) · *ft*
 - [US inflation finally takes a breather](d9171415-f6ef-4c95-8aec-5a5761ee3b9e.md) · *technology*
 - [In praise of boredom](2821cf3a-ccaa-4dad-abbc-fc5c91ff8a0d.md) · *technology*
 - [Active funds can beat passive if fees are low enough, study shows](5e1da0a7-54a7-4452-8a9c-37f861894562.md) · *markets*
+- [Military briefing: Crimea explosions focus spotlight on shadow counter-offensive](07bab9bc-90fd-48af-8f88-87bdd8db7074.md) · *ft*
 - [The Greek brand making mythology look modern](1e609065-8496-4667-8dc5-b6dede642fa9.md) · *ft*
 - [All of Us, National Theatre review — furious drama of disability, politics and society](c9ca5573-0488-4310-9c42-a24cd1039f99.md) · *ft*
 - [Fed’s Mary Daly says it is too early to ‘declare victory’ on inflation fight](0aae2c99-69f1-49d8-bfab-0599add9e491.md) · *ft*
+- [How to own a fraction of a Warhol](77790ee0-ce9e-4f77-995b-76e7e4f92ca2.md) · *ft*
+- [Latest Gaza conflict puts differing Palestinian tactics on display](5352ea24-5e26-45e5-a8bc-37e7a5316df6.md) · *ft*
 - [Glyndebourne’s Poulenc double bill contrasts ideas of womanhood — review](fda2da91-c50a-4e4c-8422-c6221621cab2.md) · *ft*
+- [Credit Suisse steps up legal claim against SoftBank in $440mn dispute](4b38bc80-d85e-4fcb-895d-1c78b3c3920d.md) · *ft*
 - [Lay-offs during a jobs boom: the paradox of the US labour market](8d4aef93-f8d7-472c-aef9-fb71f576a10d.md) · *ft*
 - [Social media’s big bet: the shopping revolution will be livestreamed](3ad7595b-557d-4086-a01e-be5d54b28b45.md) · *technology*
 - [From Europe’s powerhouse to its weak link: Germany’s economy stutters](2298fb20-8a42-4109-bb7d-487c06dc90b8.md) · *ft*
 - [US poised to negotiate drug prices despite fierce pharma lobbying](b6b86a7d-79c2-46a0-a957-d39745260862.md) · *ft*
 - [‘We’re going to fight until the end’: FBI Mar-a-Lago raid fires up Trump’s base](3eb878a9-bd37-44a3-82c9-014bd0571001.md) · *ft*
+- [UK minister questions sustainability of Drax biomass fuel](3b18291e-9449-45fd-9517-8edb8433fbfe.md) · *ft*
 - [Mortgage wake-up call for middle classes](3c00e3a5-e3ca-416e-9b18-20e36b50bcb8.md) · *ft*
 - [Whatever happened to Mandela’s dream for South Africa?](fbe355d4-7f1c-446f-ba83-4559b89574eb.md) · *ft*
+- [Whatever happened to Mandela’s dream for South Africa?](5e7c59c2-5b1b-4167-b3b0-197983cafc13.md) · *ft*
 - [Can Tesla’s stock rally pay for Twitter?](09a2c37a-383a-4eaf-ac43-9063ba3f8999.md) · *technology*
 - [US inflation finally takes a breather](4058998c-70b7-4186-9f5c-148e0c12b67b.md) · *ft*
 - [Britain’s housing crisis — no longer a nation of homeowners?](91b29e4e-551e-4d7a-aa04-4ccad74d31fb.md) · *ft*
@@ -32,11 +39,14 @@
 - [US petrol prices fall below $4 a gallon in sign of lower inflation](0c0c67b7-6e7d-41e2-846c-e0770fa8661c.md) · *markets*
 - [Western sanctions have had ‘limited impact’ on Russian oil output, says IEA](b75d0b8e-fcd8-4722-9180-39a01279d3b4.md) · *markets*
 - [Higher interest rates and Ukraine war threaten property recovery, says Savills](5bb93c9f-976f-4f11-95a0-0decedb78587.md) · *ft*
+- [Siemens posts first quarterly loss in 12 years](932748ca-9059-4bad-828e-1fe483fc35bf.md) · *ft*
 - [Inflation’s decline will not be as dramatic as its rise](a28d7978-0916-42c6-9aa1-e7b7870d0684.md) · *ft*
 - [Ping An doubles down on campaign to break up HSBC](5e393254-3a78-415c-903c-6de669228c78.md) · *ft*
 - [Why computers in the classroom need a reboot](cf187902-2676-4bdb-b803-9ff1fec0f20a.md) · *technology*
+- [‘Damn near perfect’: Upstairs at The George, London — restaurant review](52778888-873b-4df0-8d61-bb144c71af5b.md) · *ft*
 - [London’s Groucho Club sold for £40mn](5826fe1c-658f-402d-9e91-94d4d1b352fd.md) · *ft*
 - [SMIC/Tudor Brown: east-west tech tensions point NED to the exit](333f9405-14f9-4be4-b388-87318be891a2.md) · *lex* (technology)
+- [How NME magazine’s C86 cassette helped create the British indie music scene](830fe611-602d-4f54-b4c3-11b18d0d7d98.md) · *ft*
 - [Fuel prices are finally going down](b362e86c-5d80-4e16-a547-4f27977e3699.md) · *ft*
 - [Zurich chief says excess capital could fund deals after $1.9bn share buyback](b38e5502-501f-4d93-b2c9-d6f6289ed770.md) · *markets* (equities)
 - [Intelligent cars need intelligent regulation](134a2249-dac6-42e9-a825-ce212bfc5b59.md) · *technology*
@@ -45,9 +55,11 @@
 - [Undercurrent by Barney Norris — unwanted futures](add23cb5-b226-402e-a9be-6ea4ff5fbe85.md) · *ft*
 - [British energy bills forecast to soar above £5,000 next year](048c0271-75d3-4d4e-9a00-e8fd0bf62691.md) · *ft*
 - [GSK’s delayed-onset chronic spinoff reflux](35b1983f-7567-4ca4-8c67-a796dc6f1022.md) · *alphaville*
+- [The Tories cannot afford to waste any more time](4746d040-e930-41ac-9f56-6c8b511859e6.md) · *ft*
 - [UK airport disruptions ease after passenger caps and flight cancellations](30ef198d-ce94-41c0-8a16-436756f3e6be.md) · *ft*
 - [Drax/Kwarteng: biomass is a bad solution to renewables challenge](6ab93799-e7b9-479c-bd60-8e0ef64eb722.md) · *lex*
 - [France summons European help to deal with spate of wildfires](cf8bf895-7d18-477d-840d-7ce3463a1b16.md) · *ft*
+- [Olaf Scholz backs proposal for new European gas pipeline](66eb3438-f0e3-4c40-8c09-5c16688c5823.md) · *ft*
 - [Savills: inflation and higher interest rates rattle real estate investors](fbbafcd5-e03b-488f-a670-b08c575db90a.md) · *lex*
 - [Mark Carney to become chair of Brookfield’s asset management spin-off](4884af97-ffac-4dc4-872f-01cc828f19c3.md) · *ft*
 - [Miner Antofagasta warns of copper project challenges under Chile tax rise plan](2349744a-4697-4903-95b9-3caf4b70895f.md) · *markets*
@@ -55,13 +67,16 @@
 - [If It’s Smart, It’s Vulnerable by Mikko Hypponen — cyber space and how to defend it](5d35b335-48f4-40c2-bbae-03d34b430d37.md) · *technology*
 - [Ex-Arm chief resigns from board of China’s largest chipmaker](de462b49-af36-49e7-aace-40d1ef46cc34.md) · *technology*
 - [Number of A&E patients waiting for over 12 hours in England soars in July](ce7a8c29-ee2e-490b-85b7-20ae16ef772f.md) · *ft*
+- [Eiffel, film review — civil engineering and romance collide in ponderous drama](57b13362-a0e1-497c-887f-d13b8cf1100e.md) · *ft*
 - [Where Is Anne Frank, review — animated film explores the disconnect between myth and history](df9be614-034b-464f-9eb9-1b22a9d1c60b.md) · *ft*
 - [Blind Ambition, film review — rags-to-results documentary follows four unlikely sommeliers](744786cc-507a-47f8-b733-81b896a6a985.md) · *ft*
 - [Companies are struggling to adjust as consumers go cold on goods](95e2f718-3feb-414d-bf1a-9ac0e5477385.md) · *ft*
+- [16 buys for fashion-forward Fidos](6f9faa89-0645-4dd2-b434-a36758f23afd.md) · *ft*
 - [Russia’s energy squeeze on Europe thaws icy UK-EU relations](455ebd9e-0ebb-4a9c-9e65-aa77943e3cf3.md) · *ft*
 - [Bank of England warns Truss and Sunak over City regulation plans](633e164e-53e2-42a4-a11c-e7c202290db7.md) · *markets*
 - [Pharma groups lose £30bn of value on heartburn drug lawsuit worries](6cb2bc93-fc61-4559-a876-2cf1b78fa756.md) · *ft*
 - [Western companies wake up to China risk](0a03a58c-01ed-4b7e-8891-c9267f2dd7e6.md) · *ft-view*
+- [Sweden agrees to extradite fraudster wanted in Turkey](dea7c134-2855-4887-882b-5e2601396f19.md) · *ft*
 - [Nigeria’s president drops support for ExxonMobil deal](e0f4a37b-0fdc-4157-aedc-203a21fae42b.md) · *markets*
 - [European electricity prices hit new highs amid power market disruption](a0c81387-ba59-44c7-a490-d879d103c2c0.md) · *ft*
 - [BlackRock pushes into crypto market with bitcoin private trust](0948f1a9-ad0b-4126-9ae8-5ce4e212c07e.md) · *markets*
@@ -71,11 +86,13 @@
 - [Donald Trump backs ‘immediate release’ of documents on FBI search of Mar-a-Lago](a4cac071-240c-4eeb-96b4-a20071b23f38.md) · *ft*
 - [‘Gutsy’ Liz Truss is a potential nightmare for Labour, say party strategists](1583d277-6b6a-4b97-81ba-35e9ceb0fa22.md) · *ft*
 - [Train drivers’ union boss warns members are in for ‘long haul’ in UK rail dispute](47dee2ab-2e62-4313-990d-ea415b7d036a.md) · *ft*
+- [Italy’s rightwing alliance pledges solidarity with EU and Nato](69f8e007-bb07-4342-8dd0-b7e99a6582af.md) · *ft*
 - [ValueAct takes 7% stake in New York Times with call for new approach](b69100bf-c857-4992-894a-af85ad0e164b.md) · *ft*
 - [Stablecoins do not make for a stable financial system](0f979c98-ea78-4848-8282-52c2b68a9d19.md) · *alphaville* (markets)
 - [Ralph Halpern, high street retailer, dies at 83](4f4d0330-e85c-438a-aa0f-1542dfd08ae2.md) · *ft*
 - [FirstFT: Donald Trump backs release of documents on FBI search of Mar-a-Lago](fae62d13-84f6-4e4a-8d6f-226c9cf5ae72.md) · *ft*
 - [Scooters/Bird: mobility craze crashes into the kerb](8c890c7f-9c51-48b4-89a0-a3190a001ed4.md) · *lex* (technology)
+- [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](0103d14e-ce6b-4422-8659-77fc5947162e.md) · *ft*
 - [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](078f6dc6-239d-44fb-94f3-64dab2638bdc.md) · *ft*
 - [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](0ba7ff48-c79b-4fc0-9a1c-355fb9949029.md) · *ft*
 - [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](17a4c60b-8f28-4d93-a3ad-c7d569fdece8.md) · *ft*
@@ -88,14 +105,19 @@
 - [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](875dac71-8cef-4410-ba65-91928a9dbb1a.md) · *ft*
 - [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](888b8db4-dad4-4f04-89cf-83add7c70450.md) · *ft*
 - [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](8a4e8b4c-7711-4e6b-a868-97084a30a444.md) · *ft*
+- [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](9102bcc3-e055-467f-a6a4-0a921c6386ef.md) · *ft*
+- [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](9276d9d4-30f2-41c1-8abf-f3161d5fe9a8.md) · *ft*
 - [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](94ebce01-20a4-4bee-bd33-444216fd97a0.md) · *ft*
+- [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](a1645b89-fdd2-4bbc-af8b-c320110e6851.md) · *ft*
 - [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](a42856f0-2a6a-4a39-aaba-305d1458b448.md) · *ft*
 - [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](a513267e-af87-42de-8b82-06e29d0afacc.md) · *ft*
+- [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](b257a746-c372-4c9e-9c84-d5590eb5d079.md) · *ft*
 - [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](bfafb05d-7ec8-426c-8db4-af252a3c3f0c.md) · *ft*
 - [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](c0e462bc-71df-4496-ac07-f8e885f5a262.md) · *ft*
 - [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](c441b78f-930a-4955-ad00-3b97262943cc.md) · *ft*
 - [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](c5d3443d-61ac-423b-9984-a79c527b53ff.md) · *ft*
 - [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](cceab162-5f5f-4c51-9075-5d310dcabd56.md) · *ft*
+- [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](d0d7d969-8654-4b16-b388-0416dad9704b.md) · *ft*
 - [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](d6aa084e-16b4-45bf-a737-a28dc109e2a0.md) · *ft*
 - [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](d6bf00ce-6f70-4cdd-8af9-353792bf5d34.md) · *ft*
 - [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](db668a67-9cb6-43a4-b054-16bf885c2fb3.md) · *ft*

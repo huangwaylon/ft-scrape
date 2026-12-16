@@ -1,6 +1,6 @@
 # 2022-07-04
 
-146 articles · [July 2022](../README.md)
+147 articles · [July 2022](../README.md)
 
 - [Letter: Pension schemes damaged by bond market valuations](ab694d8a-da43-4d2e-9ead-5ff1353cda3d.md) · *ft*
 - [Letter: Truss plays blame game over Northern Ireland](460a83c1-ae58-41f2-a360-11278443dca6.md) · *ft*
@@ -84,6 +84,7 @@
 - [Ukraine says national recovery plan to cost $750bn](aa657002-2269-433f-a1e3-cbf98b0aec27.md) · *ft*
 - [Companies should follow through on pledges to leave Russia](cc1c12a5-29fd-4d58-8e5f-6258fb15e11e.md) · *markets* (ft-view)
 - [Inflationary pressures boil over](e8dfde7a-384a-4761-8b8b-4ce6819348ad.md) · *ft*
+- [Bundesbank boss warns against ‘fatal’ assumptions in ECB crisis tool](5bb8c116-bc64-4d28-a26e-9bb7aada6751.md) · *markets*
 - [US probe concludes unintentional Israeli fire probably killed Al Jazeera journalist](a1fdea5c-a4da-4734-8fd3-ea3cd14c7187.md) · *ft*
 - [Argentina chooses former provincial official as economy minister](47ad9b1f-6050-485a-a447-30431b0d8306.md) · *ft*
 - [UK ministers rebuff request for help in reopening fertiliser plant](c2cccaa6-57cf-4734-a6a5-e542b861af89.md) · *ft*

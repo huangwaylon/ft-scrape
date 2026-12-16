@@ -1,6 +1,6 @@
 # 2022-07-05
 
-142 articles · [July 2022](../README.md)
+149 articles · [July 2022](../README.md)
 
 - [Foreign investors dump record $33bn of Indian stocks since October](64f98078-da93-4068-95c0-7dea4b18475a.md) · *markets* (equities)
 - [Chinese property developers accept garlic for homes in market crisis](2eef1d78-3c38-4065-b6dc-a8ba061d3483.md) · *ft*
@@ -21,6 +21,7 @@
 - [Martin Wolf: are we heading for a global recession?](1392327c-f705-42a0-b5d2-a163659d9de9.md) · *martin-wolf*
 - [‘Afraid for the freedoms’: Opposition warns over Tunisia’s new constitution](62087d7b-7a5b-4954-a0cf-4018f529bf93.md) · *ft*
 - [Crypto collapse reverberates widely among black American investors](47d338e2-3d3c-40ce-8a09-abfa25c16a7f.md) · *markets*
+- [‘It used to feel nice here’: Russian threats stoke tensions on Lithuania’s borders](b677f52f-1136-4df3-bf19-1659d325ab0d.md) · *ft*
 - [KPMG’s business in UAE split by partner infighting and coup attempt](e92af724-b276-42b8-b220-0ba888cf1a7e.md) · *ft*
 - [DIY divorces ‘a concern to women in retirement’](32724d24-1246-44d7-859d-ed3ec4a4f7f1.md) · *ft*
 - [String theory: the evolution of the tennis racket](864a051b-06c8-4d4e-8e72-65effba3d5e8.md) · *ft*
@@ -99,28 +100,34 @@
 - [Is hybrid work a trap for women?](f0824cef-ae2d-41ec-94db-134e0b099fbe.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](001fb3be-d9c6-48d4-a7b4-3318d534f9a7.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](0038b1e3-8cfc-43dd-b6af-35734533cb02.md) · *ft*
+- [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](040139d4-fc33-42c1-8674-4ef26e1a46c7.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](095aab4f-3020-4f0a-96e7-05b477962955.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](0b237d04-5eed-4c37-a7df-70fac047fdac.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](0f9cd75b-2321-4229-9ee2-1fe9c78b3a6f.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](1036acbf-74ae-4483-8dc4-994b868c72b4.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](10fb429f-db49-42ef-a9ee-945d4f33005c.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](171d4416-7eed-4d02-a5cc-d74a709e70c8.md) · *ft*
+- [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](22ed3148-3cb6-4069-a892-c4a7e48be95f.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](2d878d4a-ae2a-4002-9108-831e8f7748c5.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](3a0429d1-7fd2-4faf-9391-6bdc77f45f44.md) · *ft*
+- [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](3e2a3775-7c7a-43af-9c80-7925587c76f9.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](3ec494b5-af61-401b-80ff-31c2c5394af2.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](43bee034-fcfa-4261-befe-9c4dcdd7faee.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](44956931-7dd3-4e9f-826b-e19f9188d984.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](44c6c719-a259-4dd5-8133-dd21f8cda1aa.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](48ed700a-7478-4927-86b1-17b58a3b6811.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](4d69e8c7-ebb2-4a3e-95d4-9e4b9befe5d2.md) · *ft*
+- [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](515081c8-19db-4d1a-8e55-16b8eff2bfbe.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](54d14d6b-4cb3-4972-b22d-397b8ea3fdd5.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](5c79a143-17d3-4434-95c9-b474673f38a2.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](5da17b35-68c8-4c49-952c-6bf44acfff73.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](62f71f3f-a6de-4f27-83c9-0207ddc889a2.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](78513f41-51db-4186-96a1-63f2253cdb84.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](864c778c-6fbd-49bc-8d00-066a4cc78994.md) · *ft*
+- [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](8f00864c-deb7-4f14-88e0-0836db854417.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](967dd1b4-62f6-40c6-a87e-77e0d1a09fb2.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](9fc4db4d-acfd-40cf-b507-23977de97360.md) · *ft*
+- [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](a3da3ddb-b09d-4264-a1c2-4531b0c34f51.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](a9d0a857-dd9d-4ba7-97b1-d4d0c46a671b.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](b1b25d89-cfa9-4259-bfeb-a2ebb465e65e.md) · *ft*
 - [Live news updates from July 6: More than 40 members of UK government quit, Boris Johnson sacks Michael Gove](b4a7c527-4405-4964-8ada-0379752dd174.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-08-19
 
-98 articles · [August 2022](../README.md)
+109 articles · [August 2022](../README.md)
 
 - [Letter: Charities need same loan access as small businesses](933af77b-17f4-45ce-90ed-9812483e840f.md) · *ft*
 - [Letter: Next up, let’s bring back the Zanzibar leopard](3335d26f-4059-44fd-8b01-45dc6c232dcb.md) · *ft*
@@ -8,6 +8,7 @@
 - [Letter: Algo designers seem assured of pole position](e45b1589-808c-4a32-bf1b-1d203bb9f449.md) · *ft*
 - [Cost of living running out of control](58cc1fc4-9078-432f-8509-6d00833cafaf.md) · *ft*
 - [China’s lithium champion Ganfeng mints money but walks a fine line](89ce0c75-6f0f-4ff2-8ce8-62bf72c05f51.md) · *ft*
+- [China pressure deepens Taiwan’s desire for big US weapon systems](0d492ad7-9346-4c9e-b186-834c6fc75e85.md) · *ft*
 - [Letter: Badenoch’s popularity belies Tory stereotypes](49784d0b-dfdf-4888-8eee-951a2da06f08.md) · *ft*
 - [Letter: PwC partner pay would fail the Firebird test](d001afdf-4255-4361-882a-55aaa5fa17dd.md) · *ft*
 - [Letter: Why Americans are impervious to plight of ordinary Afghans](e621727f-1846-4036-8d8b-a6e73f9f771c.md) · *ft*
@@ -20,6 +21,7 @@
 - [The tangled history of the ‘Satanic Verses’](ddcae759-0066-48bd-b7c6-d761a052b501.md) · *ft*
 - [Soaring rental car costs make taxis a better travel option](68dcb623-b31b-44dc-abcc-99efddcc2a54.md) · *ft*
 - [EU braced for legal challenges to rules designed to tackle Big Tech](c472e2b2-47af-4c99-8745-d3c197360050.md) · *technology*
+- [Middle East states set for $1.3tn oil windfall, says IMF](94825404-e0a2-4a18-ab8d-2bc61fc7c1ab.md) · *markets*
 - [Trump’s turmoil poses a conundrum for Republicans](8db72f4f-5de6-4b76-83bd-8cd41d112a1c.md) · *ft*
 - [Salman Rushdie and the sacred right to irreverence](b0befccb-2fa4-4e42-8a94-e9f2d64218c8.md) · *ft*
 - [Hand-painted clothes that bring art to your wardrobe](5fd15a89-d516-424d-a8aa-1b872de06c6a.md) · *ft*
@@ -28,11 +30,14 @@
 - [One-fifth of property sellers miss CGT payment deadline](73e78ab4-1671-4806-9af7-04e65c517b31.md) · *ft*
 - [DD and Marky Mark walk into a gym . . .](60aaa4e0-df4b-4c1e-bb14-e639aeddabfe.md) · *ft*
 - [A new strain of avian flu is decimating wild birds. Humans should worry](dc4bc7e7-40d7-4aad-9582-ea8935aac090.md) · *ft*
+- [FT Business Book of the Year longlist](6419d3eb-25de-4f59-aad2-075b38dc74a6.md) · *ft*
+- [FirstFT quiz: the week in news](5a2ebf0b-809d-4a20-9297-5173f856a4a9.md) · *ft*
 - [I Came By, review — George MacKay stars in twisty yet predictable thriller](abe71af9-d579-4501-9f9d-f146a82c2733.md) · *ft*
 - [‘You are not safe anywhere’: tourist woes dent China’s rebound](654c01a6-c4ad-4dbd-a192-c424e790b0af.md) · *ft*
 - [Xi Jinping and Vladimir Putin to attend G20 summit in Bali, says Indonesian president](ef68cf79-f153-4682-b58f-0c3f214b4214.md) · *ft*
 - [The Fed stares down markets](681124e7-ff0b-4315-80c7-d27fa8916356.md) · *unhedged* (markets)
 - [China’s largest duty-free group stages Hong Kong listing despite zero-Covid](8b55bfc0-df63-4487-9984-65145a6401e8.md) · *markets* (equities)
+- [Further reading](839daa82-4d86-46c4-bfe1-713a87ba7a72.md) · *alphaville*
 - [UK government borrows more than expected in July](f4298409-c817-498f-885c-3f6527457116.md) · *ft*
 - [‘House of the Dragon’ review — orgies, gore and family feuds in ‘Game of Thrones’ prequel](7aba2d29-e296-4da6-afb4-25638778d784.md) · *ft*
 - [Hot Chip: Freakout/Release, review — ode to the loneliness of the late-night disco dancer](a39e24b5-5b41-4107-9884-bbc3917b6edc.md) · *ft*
@@ -44,6 +49,7 @@
 - [Four-week string of gains comes to a halt for US stocks](280399a1-aec3-44a5-a246-f3a028aa5deb.md) · *markets* (equities)
 - [Gardens that harness the power of water](41855e52-8ff6-4b5e-9362-c86845c58644.md) · *ft*
 - [How to choose a good interior designer](472398c1-dc3f-41f7-8ae1-4cec248add3f.md) · *ft*
+- [Please, spare a thought for holidaying journalists](7f6a2767-f9c8-47fd-b192-76e67d715399.md) · *ft*
 - [FT readers: your favourite green spaces in Toronto](10c4c2b5-ab8a-47b1-a4c4-f6fc952dbced.md) · *ft*
 - [In search of the perfect fabric for your furniture](5d48eaae-7173-4c32-aeda-09ad64f2f3c9.md) · *ft*
 - [FCA warns buy now, pay later companies against misleading ads](6875b642-e0c5-495e-b751-c08dfcb6abc4.md) · *ft*
@@ -58,6 +64,7 @@
 - [Dating apps should spark love across the political divide](d3e53d5e-f9d5-425a-a728-d4851a352758.md) · *technology*
 - [FT Cryptofinance: Bitcoin needs a story to sell](14cfb2cb-79f4-4ef9-ad08-11264175ed9f.md) · *markets* (technology)
 - [Air travel chaos begins to ease but is there more trouble on the horizon?](a27f29e1-8a53-46c3-a778-f3785be5df8a.md) · *ft*
+- [WWE: body-slammed boss dives out as new champ grapples sale rumours](5f57fa3e-4aa8-47b8-9f49-7760434c93b3.md) · *lex*
 - [Italy election frontrunner says she will not put Covid funds at risk](50c53dc4-4976-453f-959e-512dd9454022.md) · *ft*
 - [Just Eat Takeaway: iFood sale will whet appetite for Grubhub disposal](b4f6cd39-8776-4e40-8f18-d52ffe48ec7a.md) · *lex* (technology)
 - [Heatwave leads to surge in housing subsidence claims across southern England](e2dd1e47-254c-43fe-8c86-0c6b52be5c21.md) · *ft*
@@ -68,8 +75,10 @@
 - [Paramount pays record $1.5bn to keep Champions League on CBS](803160e7-326e-4fe6-b09b-992e1f84d95a.md) · *ft*
 - [Apple warns users to install software updates to prevent hackers accessing devices](46fe652a-e1bd-48dd-978e-342587c26180.md) · *technology*
 - [M&S tries to address criticism of rebuilding plans for flagship store](83ec74f1-64df-41b0-a94c-77e551effc9a.md) · *ft*
+- [EU backs fractional dosing for monkeypox vaccine](8d23eb83-fa7c-4bd8-9ad9-0e600568022c.md) · *ft*
 - [Russia’s economy is staggering, but still on its feet](eebc166b-0ab3-4a69-b61c-62908ee984e5.md) · *ft-view*
 - [Changing consumer habits pose new challenge for retailers](b409b0d9-2fd3-4fb9-87a8-895271c69083.md) · *ft*
+- [EU carbon price hits record as gas shortages force return to coal](202fb19b-d0f4-4a8a-8464-cf8c78048be4.md) · *markets*
 - [Investors fret over durability of summer rally in US markets](28492ea1-4355-476b-9a31-269f7a945289.md) · *markets* (equities)
 - [Putin and Macron agree IAEA mission to Ukraine nuclear plant](07dab483-67a8-47df-bc84-fe3cddbebe30.md) · *ft*
 - [Food costs/Deere: supply bottlenecks disrupt normal price signals](0f998325-625a-4d0d-a3dd-f976e128a1c3.md) · *markets* (lex)
@@ -78,6 +87,7 @@
 - [William Ruto’s poll victory signals shift from Kenya’s political dynasties](68f376b8-477a-43b0-afbe-7e5ab7627d97.md) · *ft*
 - [Britain’s leaky homes are unprepared for climate change](9cf2ffa9-ce79-4097-b492-118e8291475b.md) · *ft*
 - [Andrew Bailey, a central banker under fire](3d9d2b51-ded8-413f-918e-bfc39a85afe2.md) · *ft*
+- [Hot milk: what rising prices tell us about inflation](a001daf8-a84d-44eb-a1b9-2f64f6e1c6b7.md) · *markets*
 - [Letter: Afghanistan’s women are in my prayers](d71664f0-3e7e-48bf-bf0d-6189f5055fee.md) · *ft*
 - [Warren Buffett’s Berkshire Hathaway wins approval to buy up to half of Occidental](96e7bd8f-280c-4f04-8f83-ccb7fd9f1c06.md) · *markets*
 - [Letter: Water levels in the Rhine stir wartime memories](17139eda-1101-4c71-8df4-2d4e9f36bbb2.md) · *ft*
@@ -95,6 +105,7 @@
 - [It is little wonder YouTube wants in on the streaming game](228e879e-10c1-4964-8ae1-7bb174d21c2d.md) · *technology*
 - [Poppy Gustafsson, the cyber security chief with a human dilemma](f732fc27-f142-48a2-aac0-252d730a0193.md) · *technology*
 - [Thatcher looms over Tory race and splits voters in north-east of England](1aa839bf-c2b2-45b8-925c-1bae8182dc57.md) · *ft*
+- [Hallelujah and Leonard Cohen’s ‘secret chord’](8eace1d1-391c-48b5-a1f3-5eea11237341.md) · *ft*
 - [Serena Williams and the mother of all dilemmas](c332ca17-3f7b-4043-9036-d083c1574556.md) · *ft*
 - [Go to south-east Asia, young one](c8bd95b0-0422-4d8f-9704-8f31c7b6c719.md) · *ft*
 - [About that deposit insurance . . .](35229fa2-8050-4d84-9f82-22ef718eecdb.md) · *alphaville*

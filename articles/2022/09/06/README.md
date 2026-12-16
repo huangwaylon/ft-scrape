@@ -1,32 +1,61 @@
 # 2022-09-06
 
-44 articles · [September 2022](../README.md)
+89 articles · [September 2022](../README.md)
 
+- [Broadcaster vs billionaire: the battle for control of India’s media](50758480-a908-4311-ae6b-402606bd668e.md) · *ft*
 - [Liz Truss becomes fourth UK Prime Minister in six years](0b215361-f077-4654-a3ef-3f254cb0bfb9.md) · *ft*
 - [Why are Europe’s power producers running out of cash?](3a188669-7eeb-4154-91a8-f808ed8ced71.md) · *markets*
 - [BlackRock pushes back against directors serving on too many tech boards](f7a3f3a0-d5d6-4ec1-8dc4-1a3bacf4a84f.md) · *technology*
+- [Russia’s double energy whammy](7481a436-e57e-4c30-9007-4dc9eb38880e.md) · *markets*
 - [A sceptic’s guide to crypto: the church of bitcoin](0ec27aa0-61ef-4fad-ba9b-21e82094e9b7.md) · *markets* (technology)
 - [Best of Money Clinic: Investment Masterclass with the Naked Trader](cd44030f-69e0-43b7-a476-33e61b631080.md) · *markets*
+- [How to retrain your TikTok algorithm](7a85f1a8-9cfb-4f17-9632-cbb46e0b885a.md) · *technology*
 - [Hard-right Giorgia Meloni’s rise from rough streets to cusp of power in Italy](530de94d-6aef-45d7-aa8e-a1211284745c.md) · *ft*
 - [How can I get superhero skin?](0d0afac8-92b4-49c8-8b3d-7846154c160b.md) · *ft*
+- [Travis Kalanick expands ‘dark kitchens’ venture across Latin America](162460f3-5707-4857-9676-70aa1d9df203.md) · *technology*
 - [Forget the 1970s — strikes signal a dysfunctional labour market](c476aa75-6efb-4145-aafa-bcf537cdc422.md) · *ft*
+- [Slim pickings on the markets and the river](85624051-302c-4aca-9674-50d70c832377.md) · *markets* (equities)
 - [Escape by Marie Le Conte — what the internet did to us](99b3f29b-d6b2-429e-9a27-9c82bc6de885.md) · *ft*
 - [Active ETFs set to debut in Japan next year](24b60405-cc8a-4ba2-9828-f858dbae7cf9.md) · *markets*
 - [Last of the summer sun on the Costa Brava](7f5a3cff-d503-4588-b82a-1814f1661bf5.md) · *ft*
 - [Widespread distrust among tax officials of Big Four, says OECD survey](5299ca4b-ade0-4054-a039-161671f7f2f6.md) · *ft*
 - [The bad news for the pound is not all in the price](72e286b4-deff-4805-8265-78c1eb17584b.md) · *markets*
+- [Energy crisis revives EU common borrowing discussion](b33b3901-abbd-4b4c-9d11-c30fefe0cb7e.md) · *ft*
 - [US Treasuries sell off as upbeat data sharpen Fed rate rise fears](8b4af893-9fb0-496b-aba6-0006144bae91.md) · *markets* (equities)
 - [Glass/Handel at Printworks — a bizarre and touching immersive experience](6a9032fc-1037-4d25-b61e-598e97150cbb.md) · *ft*
 - [Jair Bolsonaro deploys evangelical wife in Brazil’s polarised presidential race](e7d9387f-1faa-40e3-a82f-3a32ab4a4334.md) · *ft*
+- [UK construction falls in August as high prices weigh on demand](74ea2947-62c4-44c9-93b4-fb7fb6d8fe98.md) · *ft*
+- [Biden was right to ring the alarm for democracy](9c9a28ab-c3a5-4dc7-8785-dedf9a0f1437.md) · *ft*
 - [UK transport group Go-Ahead hit by cyber attack](d29c03e8-495a-4ed9-aa81-5cdf197629dd.md) · *technology*
 - [European chemicals group Solvay declares truce with activist Bluebell](13fd74b9-42f1-40a6-8ac9-2bdbdf832108.md) · *ft*
+- [Renminbi: exporter gain and consumer pain gives Xi a headache](8bede695-230c-488d-9103-cff405809fc2.md) · *markets* (lex)
 - [VW defends timing and structure of Porsche IPO](025a5c45-b950-446c-95b5-af92ed24b61d.md) · *markets*
+- [Germany to push ahead with minimum business tax deal in Europe](7b78fc76-ec8e-4469-8bfc-d993def6be96.md) · *ft*
 - [Camelot drops appeal over loss of UK National Lottery to rival](eb971466-8860-4d0f-84ed-9aa1dc4a5e9b.md) · *ft*
+- [IAEA report calls for ‘urgent’ action at Ukrainian nuclear plant](28a17472-5ab7-4e87-b075-0bf6353fad33.md) · *ft*
+- [No, the UK is not completely FUBAR](9b3c3f16-58be-432e-96c9-976a6c3a962f.md) · *alphaville* (markets)
 - [English pupils’ attainment gap hits 10-year high](da441fc0-21a3-4ed3-be9e-a0778e38e654.md) · *ft*
 - [Russian banks/sanctions: welcoming EU to the grin-and-bear-it market](3baa1a07-8efb-4db3-8079-dfc853267f65.md) · *lex*
+- [India’s Silicon Valley hit by floods and power cuts](8881c266-f2d4-4380-99f1-cb9f98e61a8c.md) · *technology*
+- [Europe can — and must — win the energy war](8584f3f8-5bd6-48c7-9319-8b9780447cdb.md) · *martin-wolf*
+- [California warns of power outages during record-breaking heatwave](370bf602-7a62-4f31-a23d-aa62bb94e91a.md) · *ft*
+- [Liz Truss takes office with vow to steer Britain out of energy storm](6cce0405-1c6a-49aa-b36a-dc4f8a8ca3db.md) · *ft*
 - [Truss energy plan: hard price cap implies soft soap for better-off voters](eec794ef-0898-4707-b4e0-49afbea29b1b.md) · *lex*
+- [ADT: security giant hopes State Farm will take it to affinity and beyond](6dd1859d-b259-4874-8adf-6e09ec648b28.md) · *lex*
 - [Equinor chief backs higher taxes on energy companies](cf16051b-5122-4d3a-9816-f29ccbfb0dc6.md) · *markets*
+- [Bed Bath & Beyond names interim CFO following death of predecessor](82434f9a-966c-45ab-a861-f91afd8cb512.md) · *markets*
+- [CVS/Signify: victory in Amazon shootout comes at a cost](98f7a749-2bf0-4218-aa94-ad3827832acf.md) · *lex*
+- [Scotland to freeze rents to shield tenants from rising living costs](1bc29364-955a-47d4-bd29-20dc3b5c56e7.md) · *ft*
+- [TikTok office sale boosts faltering London market](2afa3949-bc5b-47af-97ab-8383e3fac728.md) · *ft*
+- [Zambia seeks $8bn debt relief](5d7db569-0da6-49f5-858e-0a377d9f74f8.md) · *ft*
+- [Fintech Freetrade struggled to find new backers at hoped-for valuation](5f6d49cf-a58a-49ab-9eb7-b03692c7d712.md) · *markets* (technology)
 - [Ubisoft shares fall after Tencent deal dashes imminent takeover hopes](2c011915-b292-4b2d-be36-e7c4a9e97acb.md) · *technology*
+- [Six books to read now: the 2022 Booker Prize shortlist](67e39fc8-80e5-4b7e-b545-c745bf98b8aa.md) · *ft*
+- [Juul Labs to pay $438.5mn to settle underage vaping investigation by US states](1c5a5217-3d5b-4ec1-b002-b6714acb38e5.md) · *ft*
+- [Liz Truss installs close allies in top cabinet jobs](aae81524-3a2b-43a8-99a0-43ac9c4243ab.md) · *ft*
+- [Biden warns Truss not to rip up Northern Ireland protocol](39dabcb5-660b-4b97-83f0-31f829498a15.md) · *ft*
+- [FirstFT: California warns of power outages](d9a7bf0e-8a27-48af-baf2-e27dea25fb8b.md) · *martin-wolf*
+- [Fund backed by Li Ka-shing bolsters south-east Asia deals](a44a1270-aa3b-459b-be40-8b14bbd7d1bd.md) · *ft*
 - [Best of Working It: ‘Flight shame’ and the return of business travel](6d578651-3c2f-4aa9-9a01-60bb8c4f2c55.md) · *ft*
 - [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](05436753-c171-42f3-b36f-7d2035eb50a7.md) · *ft*
 - [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](07fd2b62-1b40-4725-8f58-e01ca4926f1b.md) · *ft*
@@ -34,15 +63,31 @@
 - [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](183f77fd-42a1-4ddb-89d8-d10f0344312a.md) · *ft*
 - [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](241200a7-69a6-48f4-82c8-4e7e8e0e4210.md) · *ft*
 - [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](438d7fcd-aa7d-4a60-84a7-df36c079ea32.md) · *ft*
+- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](43ec1096-ab51-454d-9179-4577de7339b4.md) · *ft*
+- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](50b96d1a-8c3b-43a0-9751-d1b0d4c2c36e.md) · *ft*
+- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](58554f75-2ed7-4ba8-8e5f-1bbcbcc08625.md) · *ft*
 - [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](59a3b194-b1e3-426f-9cb2-de7af18a69a8.md) · *ft*
+- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](63532cad-09a2-49ea-b53a-8ec572d83935.md) · *ft*
+- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](65577dd8-8c53-420a-97ad-20369d1eef3f.md) · *ft*
+- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](67798e3d-0564-45f7-bb02-eb758611649c.md) · *ft*
+- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](69519e43-fe38-4433-9f02-4cdffa979d47.md) · *ft*
+- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](6a9d74f0-6eb8-422f-a9c0-0d6ed6a22b46.md) · *ft*
 - [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](6acdbff8-2e39-48d3-8300-acdc46ad4357.md) · *ft*
 - [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](7a3fcbd5-a3da-4714-b3b5-0b6ec7b2049f.md) · *ft*
 - [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](904a16e1-ab7c-4cc9-882a-ff2b08e7f98c.md) · *ft*
 - [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](92fd5e1d-a1d5-4c1f-8b68-80ee16a031f1.md) · *ft*
+- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](9d6df995-119f-45c0-a15e-fd1fc8304265.md) · *ft*
+- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](a0b1612e-04d4-4734-959b-737693cc4afd.md) · *ft*
 - [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](aa8734e0-720b-4b52-ae8d-e73522cca217.md) · *ft*
+- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](ae023bff-d62c-4229-bc1a-eaef4a3d511c.md) · *ft*
+- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](b8d1fca8-71bf-450d-9980-2b6fc628631f.md) · *ft*
 - [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](c03accab-d686-4d90-a696-ed98b215c659.md) · *ft*
 - [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](cf21daa7-a319-446d-b576-58cad8d6a539.md) · *ft*
+- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](e654cee6-8f56-4b09-bb20-04357ca80975.md) · *ft*
 - [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](e9278de2-998e-4092-8722-f015fc6012cb.md) · *ft*
+- [Live news updates from September 7: Putin unfazed by energy sanctions, Cineworld files for bankruptcy](f4f8a638-a7ff-4b92-98a5-79edc09a3eb3.md) · *ft*
 - [Letter: A misreading of Beijing’s south-east Asia ambitions](49b8813c-bcf7-40e8-91af-4e5bfa6fe883.md) · *ft*
+- [Letter: Is it time for a windfall tax on the big banks too?](1e3dc15e-d962-4d35-b083-6a51fc66070e.md) · *ft*
+- [Letter: Another myth-busting fact about share buybacks](99cb89af-1a8b-489c-85b2-bbb7c2a305fb.md) · *ft*
 - [Cost of Liz Truss’s energy bills plan must be shared, says TUC chief](4b388968-9fa7-4016-a638-415d542c2100.md) · *ft*
 - [Elon Musk suggested delaying Twitter deal over ‘world war three’ concerns](1b2eb3e0-8c0a-4f83-88c8-1c4528efe98f.md) · *technology*

@@ -1,6 +1,6 @@
 # 2022-08-03
 
-119 articles · [August 2022](../README.md)
+143 articles · [August 2022](../README.md)
 
 - [Letter: European politics and many a messy tale](67a569f6-8d03-4b75-8ef5-8b1925f708f9.md) · *ft*
 - [Nissan plans rental push for electric vehicles to keep precious metals in Japan](837a53fb-2c53-4f28-8483-4081f885457d.md) · *ft*
@@ -8,8 +8,10 @@
 - [Samsung and SK Hynix rethink China exposure following US chips act](0b997942-93bd-4a67-9784-928af2641738.md) · *technology*
 - [China suspends 2,000 food products from Taiwan as Nancy Pelosi visits](ff15198f-cdc2-48fa-bed5-4a59bebbf01a.md) · *ft*
 - [Nick Clegg becomes latest Meta executive bound for London](96ce3ef1-080d-47f3-adb3-9bc15836ef19.md) · *technology*
+- [How big a pay rise do you need right now?](b5458cb4-33d4-44cb-bfbc-f232c625f9bb.md) · *ft*
 - [Stop complaining about audit fines and improve your work, UK regulator tells firms](ac6cce71-aaf2-485b-b8b9-bbe701dd7414.md) · *markets*
 - [Kansas voters reject anti-abortion amendment to state constitution](d406780c-6496-4a5b-95f3-15d2f22770a5.md) · *ft*
+- [Letter: Mismatch surrounds what electorate wants and gets](8314d5e3-11b4-49fe-b751-921eaed3e248.md) · *ft*
 - [Letter: Loose tongues on the golf course is not so surprising](34142382-10a1-4606-a252-68879f0c1f67.md) · *ft*
 - [Letter: Money as a machine is not just extraordinary — it has a soul](e799d3a5-96b8-4de2-999d-61fd9f4c5aa4.md) · *martin-wolf*
 - [‘Generation Moonshot’ investors](3c258bc3-40ee-44da-a815-13d9de3933e8.md) · *markets*
@@ -20,8 +22,13 @@
 - [Investors grow frustrated with hedge funds after historic losses](289a40c6-4242-442e-a860-0661c8e2fc34.md) · *markets*
 - [Rosie Huntington-Whiteley and the $130bn beauty boom](96c1f0c2-cd91-47d1-939d-e95a1d67d701.md) · *ft*
 - [China’s role at the heart of Kenya’s election campaign](40ea35ea-b9b2-4c92-b595-e5ab191431df.md) · *ft*
+- [The Tories’ wilful blindness on climate is baffling](a738ca50-be92-4df4-ac32-4e674d909a1e.md) · *ft*
+- [Battles ahead for AIB after tussle with Gaelic sports fans](a750c197-5df8-4750-aee0-8bf2d762dcd0.md) · *ft*
 - [China ESG funds bleed $1.4bn in Q2 as Asian growth slows sharply](f8d3c001-682c-4e8d-bc38-99f5afe95dd3.md) · *markets* (equities)
+- [Funds need clear standardised labels](eb60342b-0e31-4a30-ad3e-2200f69ab4f2.md) · *markets* (equities)
 - [How Abe’s killing exposes Japan’s thin line between church and state](d0656caa-2d56-484a-b7ef-fd1b96dddfb9.md) · *ft*
+- [HSBC sticks with China: a dispatch from the front line](8d3f726f-5537-404e-adb0-4337277356d0.md) · *ft*
+- [Salzburg Festival review — dark Bluebeard, mesmerising Lenz, awful Orff](9ed756e5-8c72-4316-a530-ed9e6fe69eae.md) · *ft*
 - [Lloyd’s hunts for billions in fresh capital in expansion of ‘London Bridge’ programme](9229c6aa-740e-4d93-8e27-4d5322baec18.md) · *ft*
 - [The rise of the ‘F@$K It’ investor](5d345b76-9f16-4d2c-aab5-22c4143d3dd4.md) · *ft*
 - [‘Generation Moonshot’ investors](e4a1b9e9-3560-4f93-9754-7384e6f14c1f.md) · *ft*
@@ -29,13 +36,17 @@
 - [China’s military response to Pelosi visit raises escalation fears](4c97b3c5-bf30-4971-ba7c-9ad5e74389b7.md) · *ft*
 - [Drone strike killing of al-Qaeda’s Ayman al-Zawahiri deals setback to Taliban](362894a1-cb85-419e-9370-287725685e7c.md) · *ft*
 - [How decades of clashes with China led to Nancy Pelosi’s Taiwan trip](190c61ba-b018-46dc-9276-fff32321961b.md) · *ft*
+- [A jobs data rumble](cf1a2df6-902b-48db-aaae-215c7175cb52.md) · *unhedged* (markets, martin-wolf)
 - [Tod’s owners to take €1.3bn company private](14df69cc-355f-46f1-85b7-5532c930eede.md) · *ft*
+- [Further reading](aaab155c-7bff-4700-a146-62295a21fe1a.md) · *alphaville*
 - [Nancy Pelosi vows US support for Taiwan as officials warn of China military blockade](96259e27-e252-4ed1-9305-8a115e89d5a0.md) · *ft*
 - [US tech stocks hit three-month high after upbeat data](e205cdb1-bbc1-448c-acca-95fa7b8c1a92.md) · *markets* (equities)
 - [Axa discloses €300mn in costs from Ukraine war](55a7696a-5bd5-42cd-8fb5-770302a33a97.md) · *ft*
+- [Now is not the time to neglect developing economies](f0e2df4c-f64b-4820-b3b3-27389b256ecf.md) · *ft*
 - [Just Eat Takeaway writes down value of Grubhub by €3bn](5a411e19-ff82-47b1-8a31-37b4b3cc272a.md) · *ft*
 - [German gas shortage risks ‘unforeseeable consequences’, says Commerzbank](18683e3a-a55f-4c0e-8e50-5539c8a276cd.md) · *markets*
 - [A year under the Taliban](e8554607-38bb-4fb5-8c8a-ae642cb4d9b3.md) · *ft*
+- [Solana wallets ‘drained’ in blow to crypto network](65e5829f-8107-48a8-a5d0-f7a8c8f79df3.md) · *markets*
 - [SocGen reports €1.5bn loss on Russia exit but higher than expected revenues](68e8cee3-001c-4d33-809c-6665ebd2f4fe.md) · *ft*
 - [Voting for new Tory leader and UK prime minister delayed over security fears](6323fc8e-83fc-4b91-b876-418ec189ac75.md) · *ft*
 - [Look! We Have Come Through! — lockdown with DH Lawrence](6c1d729a-96e0-401f-b01d-beaa3ffc24d8.md) · *ft*
@@ -46,9 +57,14 @@
 - [The Industrialist — a landmark in Pittsburgh’s ‘mini-Manhattan’](1f850504-05ec-4c2d-b755-df390f1693b0.md) · *ft*
 - [Sunglasses — finding the perfect look](bd5779da-8c84-4a99-9e53-1bc571b287e4.md) · *ft*
 - [Determining what’s ‘green’ is harder than it seems](45d2523a-306d-4f11-bccb-252b92719bc6.md) · *markets*
+- [Waiting for Superbond](7e29d3ce-3c03-4b2a-8e5e-f6e7d6e110bc.md) · *alphaville* (markets)
 - [Gazprom blames sanctions on key turbine for limiting gas flow to Europe](d926a768-f976-4bee-823c-0f255afb7087.md) · *markets*
 - [UK regulator makes U-turn on Avast-Norton cyber security deal](e5116280-d2c5-46dd-a1d9-23d22f1675c0.md) · *technology*
 - [The Lex Newsletter: totting up the Twitter bots](e31128ea-74ba-430e-b61d-4b6020808faa.md) · *lex* (technology)
+- [Ever more erratic monsoons take their toll in India](bc20027d-8d31-43cf-b0cb-62b170845095.md) · *ft*
+- [Gerhard Schröder says Russia wants negotiated end to Ukraine war](ee5ee70c-7b68-4a3f-99f6-27b841762487.md) · *ft*
+- [Nomura: loyal shareholders turn blind eye to falling earnings](e0847b04-1251-459b-a946-c3cd4770fc2c.md) · *lex*
+- [IMF urges Europe to pass on energy costs to consumers](a8cf963d-c41a-4d3d-9e4f-58900f8dc1c3.md) · *ft*
 - [Heathrow struggles with fraught post-Covid labour relations](8df14d9b-b947-4c28-aab9-57fe47798ceb.md) · *ft*
 - [Ukraine’s first grain ship cleared to leave Black Sea](693980ba-118d-423c-a4fc-a8bbdeb77944.md) · *markets*
 - [Ex-Jones Day partner found in contempt of court over Ocado probe](7950c4ef-c035-4d84-b1a4-22498b2ecd5e.md) · *ft*
@@ -59,7 +75,9 @@
 - [Commerzbank: rate rises offer small cushion against Vlad the Inveigler](e6b2ae49-0a13-45e5-ac18-8ac9c0749831.md) · *lex*
 - [Theatre review — The Tempest at the Globe is gaudy, playful and smart](3953fbd9-c32f-40f3-bd32-c210be42d527.md) · *ft*
 - [In praise of readers](445d98ff-e796-4983-b63b-3b76725584ed.md) · *gillian-tett*
+- [Lloyd’s of London: putting out the welcome mat for alternative capital](aa11006c-e174-4e4e-aca3-fa8f475e5003.md) · *lex*
 - [Scientists revive cells and tissues in dead pigs](406330fc-6443-4e0f-9022-d9b9567bf45a.md) · *ft*
+- [Food & Drink mini-series: Ayesha Nurdjaja on how to flavour](b5bbbc05-fc41-4553-a226-595ae4d5863a.md) · *ft*
 - [Unilever stops paying Ben & Jerry’s board members in Israel dispute](8d071311-7cbe-46c4-b8a7-5f25e40e258b.md) · *ft*
 - [Elon Musk subpoenas Goldman Sachs and JPMorgan in Twitter takeover fight](56e657a0-01ae-42df-a5a4-67deb000952d.md) · *technology*
 - [CMA’s false-positive virus check](9e85e628-6f73-4754-abac-c4bae2182093.md) · *alphaville*
@@ -67,8 +85,10 @@
 - [Bank of England risks falling behind the curve](bef7ef5b-335f-4c84-82ac-ac3d5c90c1d6.md) · *ft-view*
 - [IMF joins debate on rising energy costs](157a64db-46b6-4cac-a939-95a4541424f2.md) · *ft*
 - [NHS chiefs call for ‘urgent changes’ to UK pension tax rules to ease waiting lists](501808fc-ce4e-42e7-80a2-962252e8e9f6.md) · *ft*
+- [PayPal/Elliott: pandemic rally and post-pandemic bust look superfluous](cb92324b-37af-4bd5-818e-af72fe943c38.md) · *lex*
 - [Iran to resume nuclear talks with discussion over EU proposals](bff75e74-c153-4afd-9f63-ac8a382d46e1.md) · *ft*
 - [The siblings selling shares in their future shed light on how we see our past](0dc9ab6b-a116-4754-85af-948fb1356593.md) · *markets* (equities, technology)
+- [BP and UK supermarket chains urged to cut petrol prices](fae4a656-f871-4ea1-b4ef-19701b9876a1.md) · *markets*
 - [UK parliament closes TikTok account a week after launch](472b5d40-e6d6-41ab-90a6-a97f3eaef86e.md) · *technology*
 - [Phil Mickelson leads golf stars in antitrust lawsuit against PGA Tour](f7fd080f-1a30-48c5-8879-d18d48e5eeb2.md) · *ft*
 - [Pimco hires former Federal Reserve vice-chair Richard Clarida](632f9e69-21a8-4f15-9f47-13c7a5351a4f.md) · *markets*
@@ -112,12 +132,16 @@
 - [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](c9e71714-83c1-4e39-ab8f-a7970495d9de.md) · *ft*
 - [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](ce7f07d8-5605-49f6-84e2-8cc27f6a5ef5.md) · *ft*
 - [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](de3d525b-ef93-482a-b5d6-d5fb087c1027.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](e28e6ac7-9b43-4020-9f75-eb2f21c2e585.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](e311e324-6246-44a8-9b70-0e2c7a5e79e4.md) · *ft*
 - [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](e372d34d-b79b-4ba1-a2f9-afa7b4b129f4.md) · *ft*
 - [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](eb7d22c9-78a7-4420-bdcf-5ce5466d8861.md) · *ft*
 - [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](f0301ef5-e351-40d3-8409-42707f239a08.md) · *ft*
 - [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](f3ff9d77-b02d-4b5d-bce8-facf907aaa27.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](f7ca5d94-46e9-4518-abbc-fcc7ab29ff7c.md) · *ft*
 - [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](fa0e8c53-e3e9-4a89-9d73-5e80901d4d16.md) · *ft*
 - [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](fb3781bd-05f9-453f-b634-607c73aeca88.md) · *ft*
+- [Live news updates from August 4: US declares monkeypox a public health emergency, BoE raises key interest rate 0.5%](fe9f604e-03b4-4844-8111-67ca3e17d086.md) · *ft*
 - [FT Crossword: Number 17,164](5b94467f-a90c-46dd-88ff-5b78fb2000de.md) · *ft*
 - [UK’s ‘science superpower’ goal will fail without change in strategy, warn reports](8ed46ea7-a542-4ff5-b474-1f75d9894535.md) · *ft*
 - [Support surges for campaigners urging non-payment of energy bills](fa013935-8199-4ebd-9683-e657ad91e309.md) · *markets*

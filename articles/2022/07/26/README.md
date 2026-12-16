@@ -1,6 +1,6 @@
 # 2022-07-26
 
-137 articles · [July 2022](../README.md)
+140 articles · [July 2022](../README.md)
 
 - [Henan protests highlight concerns over China’s rural banking sector](c6dd4f10-61c5-4edf-b168-21306142dc66.md) · *ft*
 - [Brexit causing travel chaos for holidaymakers attempting to cross the Channel](fafb50bc-83c7-475a-8257-b8ab48754331.md) · *ft*
@@ -25,6 +25,7 @@
 - [Gold Fields defends $5.2bn Yamana bid](1787d7d7-767e-4a4e-9b42-130d88ef931f.md) · *markets*
 - [Ukraine shifts gear with debt deals as war takes toll on finances](65b63b3a-bb58-4b5a-b827-15ce48b24c1d.md) · *markets*
 - [Running in London: the return of the 10,000m race](91bf0325-84e7-4bf5-b0ad-f8021fce3ec6.md) · *ft*
+- [Beijing detains ex-Tsinghua semiconductor boss, report says](35883217-e37d-405b-8d06-45429a6b1129.md) · *technology*
 - [EU nears agreement on winter gas reduction plans](80a1209d-a9e4-4876-9a4c-8f5d92f42a76.md) · *ft*
 - [Markets bet on a perfect Fed pivot](bec6254b-c024-48f4-9c57-c653d984a57a.md) · *unhedged* (markets)
 - [SoftBank’s succession turmoil raises risks](753f5e75-5dee-483f-a718-622aca693d35.md) · *technology*
@@ -80,6 +81,7 @@
 - [Saudi crown prince arrives on first EU trip since Jamal Khashoggi murder](ec3961b8-10af-4a82-9fd5-615d129c5aa5.md) · *ft*
 - [Credit Suisse set to name Ulrich Körner as chief executive](5feb1e73-6b77-48a9-9d8f-abc044a2fe3b.md) · *ft*
 - [Microsoft reassures investors with confident full-year forecast](6a62f265-602c-4bcf-b08d-16f30e0aab50.md) · *technology*
+- [Google parent Alphabet’s revenue growth falls to slowest pace in 2 years](424162c9-c4f6-4cb4-a828-1b93b0692326.md) · *technology*
 - [England’s Lionesses roar into Euro 2022 final](cfed3844-478e-4302-8490-3df8fbfca8b4.md) · *ft*
 - [FirstFT: Tech earnings soothe investors](fc63e1b7-a58e-461c-8f2c-4347a56d3d82.md) · *martin-wolf*
 - [The great return to office stand-off: bosses vs staff](dae6fcde-d708-45f8-93dc-5bb41b0da3f4.md) · *ft*
@@ -131,6 +133,7 @@
 - [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](f23db9b0-e116-43b3-96de-d5909f0622cd.md) · *ft*
 - [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](f6e562ea-b940-4091-a4c3-a0e62e9007f2.md) · *ft*
 - [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](f847cfae-1ccf-4f7d-b8cd-f8090aef5dae.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](f8e765b5-4600-4f94-8d5e-986cd84dbf30.md) · *ft*
 - [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](fd130cf0-ef29-4658-bb84-33f1e37d5ad1.md) · *ft*
 - [FT Crossword: Number 17,157](6e4c3ff3-6064-44b7-9500-063c972ae117.md) · *ft*
 - [Letter: Tackling famines depends on local African leadership](e26fb0b9-f0c7-45a7-8452-16a7e5e9c7da.md) · *ft*

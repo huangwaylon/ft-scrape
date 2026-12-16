@@ -1,6 +1,6 @@
 # 2022-07-24
 
-71 articles · [July 2022](../README.md)
+73 articles · [July 2022](../README.md)
 
 - [Callous messages following Abe’s death highlight anti-Japanese sentiment in China](7051bb56-094b-4ad5-b3df-de318bf09774.md) · *ft*
 - [China plans three-tier data strategy to avoid US delistings](3d3d2403-7b72-4f4b-a453-c66c7d132831.md) · *markets*
@@ -12,6 +12,7 @@
 - [Rethinking insurance: how prevention is better than a claim](5256bd24-2475-4204-b4ef-5eae8b0a5761.md) · *ft*
 - [Europe’s stretched tourist workforce struggles to meet surge in demand](fae3e9f7-cb61-41fb-9bd5-0d5c75505a92.md) · *ft*
 - [Imposter syndrome is actually the human condition](498335db-a9e0-4b4a-acd1-49e830252718.md) · *ft*
+- [Scandinavia’s Viaplay defends streaming model ahead of UK launch](d1dc6fca-b0ac-4a43-80c8-72f1cc5fe5d7.md) · *technology*
 - [Climate graphic of the week: When heat records fall](1880cb7a-cdc4-478c-ba82-9b699348c44b.md) · *ft*
 - [China’s Belt and Road spending in Russia drops to zero](470e2518-410b-4e78-9106-cf881dd43028.md) · *ft*
 - [Why are tennis players fixing matches?](97cb3881-c349-463f-a181-607577272c71.md) · *ft*
@@ -20,6 +21,7 @@
 - [Will the Federal Reserve surprise markets next week?](3b608fb8-1b5c-4db7-a366-8b0c01c36715.md) · *ft*
 - [US states divided over petrol stations as LA considers ban on new pumps](3eababa8-1263-472a-8c0c-f3f819eb8fb7.md) · *markets*
 - [Five of the best mountain-top escapes](8dd698f3-f346-4d87-b3b1-c1e60bc692ff.md) · *ft*
+- [The ECB turns the tables on panicky markets and policymakers](fa4a9798-016d-495e-8e59-1b691a2e1aa3.md) · *ft*
 - [The UK needs a coherent economic strategy](42af1edb-1286-4785-8b12-5d7d70d48254.md) · *ft*
 - [Rishi Sunak and Liz Truss talk tough on China in race for No 10](1ae3598e-24a4-459d-87d8-6151e83b5282.md) · *ft*
 - [Dover delays ease but motorists warned of backlog on other channel routes](d6f53dc9-44c8-47ce-abf4-977d3c5ccb76.md) · *ft*

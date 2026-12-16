@@ -1,6 +1,6 @@
 # 2022-06-29
 
-166 articles · [June 2022](../README.md)
+167 articles · [June 2022](../README.md)
 
 - [Letter: We have not yet overcome elites’ self-serving interests](952ddcb2-a297-43b0-a0e9-dcbafbb7f5ca.md) · *ft*
 - [Letter: Multi-option voting would better serve the masses](e8a1bffe-fe0d-4259-aec0-6556848dc608.md) · *ft*
@@ -129,6 +129,7 @@
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](55c344ec-ff98-4a92-a248-4ddf92268558.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](68cf0f67-7129-4329-934c-306894ab78b4.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](6d22301f-a4d2-4019-9f5b-9e4769ac7492.md) · *ft*
+- [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](8276a085-f4e3-44c1-9537-79343c70e595.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](8518340e-efa1-4c31-9336-3cc79ee78285.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](8975be47-bb37-431e-8af7-162bc484768b.md) · *ft*
 - [Live news updates from June 30: US Supreme Court curbs EPA’s power to regulate emissions, Erdoğan threatens to derail Nato enlargement again](8eb883ea-e11c-40c2-8cd9-5ec1a541d63d.md) · *ft*

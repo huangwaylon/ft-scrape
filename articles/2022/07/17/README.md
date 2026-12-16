@@ -1,6 +1,6 @@
 # 2022-07-17
 
-82 articles · [July 2022](../README.md)
+85 articles · [July 2022](../README.md)
 
 - [China’s growth hopes rest on troubled local government financing vehicles](046ee12c-d15e-4f75-b66a-bc3a70cd4fc8.md) · *markets*
 - [The sultan, his family and a $15bn dispute over oil in Malaysia](0f4b655d-ef28-446a-8e3c-37090ef138da.md) · *ft*
@@ -18,6 +18,7 @@
 - [A German gas crisis will cause jitters across Europe](3458db6f-66f2-48ee-b344-0d1930204b07.md) · *ft*
 - [European Investment Bank pledges to cut spending on roads](dafb2ff8-1c48-4088-a808-89417ef4b4d8.md) · *ft*
 - [In the second debate, it’s Rishi Sunak who needs to change gear](e93a63dc-8331-4cd6-8138-7dd95ad38c42.md) · *ft*
+- [Will the ECB unveil its new ‘anti-fragmentation’ tool?](f143ff77-da7c-4155-87b6-5db114b9344c.md) · *markets*
 - [Housebuilders hit out at UK rules to protect waterways](fc0d2e76-cb90-47bc-b792-03287a366e76.md) · *ft*
 - [Joe Biden’s fist bump belies unease between US and Saudi Arabia](ebc55f75-5c98-440d-9a45-c32272632350.md) · *markets*
 - [Sri Lanka opposition leader calls on IMF for ‘humane’ treatment](1888e903-ea07-4540-a997-7b0de5501029.md) · *ft*
@@ -27,11 +28,13 @@
 - [Investor in Oxford university spinouts raises £250mn](9ba99519-6545-495f-98d4-8a3cd9b85070.md) · *technology*
 - [Politics class: Abortion law: Roe vs Wade and the US constitution](ec3d9f57-f415-459d-a5df-bfae1b8d756b.md) · *ft*
 - [Hungary optimistic on €15bn EU funds after pledges on energy and corruption](c8b56137-f769-451d-8408-928767652897.md) · *ft*
+- [Ballot boxing: Tory leadership hopefuls fight it out](e66e2cc9-4815-4091-9663-373e8a44586b.md) · *ft*
 - [Economics class video: Music: the hot new asset class](c418104e-5909-4d4a-a7dc-97d2e951a2a3.md) · *ft*
 - [Boris Johnson’s allies step up their attacks on Rishi Sunak](08f7c219-ee8d-49ac-986b-d719a14f746a.md) · *ft*
 - [Bank of England battle looms over plans for second ‘Big Bang’](89c5979f-dda3-49cd-be6d-6f737b067111.md) · *markets*
 - [Tory candidates united on tough stance towards public sector pay](511cf752-0ae5-4def-92a1-13fdd9cc5b63.md) · *ft*
 - [PwC set for record revenues as it rejects audit and consulting split](8eaa2a28-9b76-477a-9999-a837b2934d44.md) · *ft*
+- [FirstFT: Half a trillion dollars wiped from fintech valuations](e79a9fc5-e081-4e56-8daa-25ce9a58e993.md) · *martin-wolf*
 - [Volodymyr Zelenskyy fires security chiefs over ‘treasonous’ officials](07399198-76d8-4b88-9650-92ae078bf321.md) · *ft*
 - [Samsung slips further behind TSMC in chipmaking race](bb13d912-773a-4c1a-bf33-358b3c40ca5a.md) · *technology*
 - [Live news updates from July 18: Goldman profits nearly halve, Tugendhat eliminated from Tory leadership race](0b0f794d-19d8-43b9-8886-223dd2f02371.md) · *ft*

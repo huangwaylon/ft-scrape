@@ -1,11 +1,11 @@
 # June 2022
 
-3754 articles · [2022](../README.md) · [manifest.jsonl](manifest.jsonl)
+3755 articles · [2022](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
 | [2022-06-30](30/) | 149 |
-| [2022-06-29](29/) | 166 |
+| [2022-06-29](29/) | 167 |
 | [2022-06-28](28/) | 145 |
 | [2022-06-27](27/) | 161 |
 | [2022-06-26](26/) | 83 |
@@ -35,6 +35,6 @@
 | [2022-06-02](02/) | 92 |
 | [2022-06-01](01/) | 119 |
 
-**By section** (an article can be in several): (none) 2785 · markets 600 · technology 248 · lex 120 · equities 96 · alphaville 80 · martin-wolf 29 · gillian-tett 27 · ft-view 26 · unhedged 21
+**By section** (an article can be in several): (none) 2786 · markets 600 · technology 248 · lex 120 · equities 96 · alphaville 80 · martin-wolf 29 · gillian-tett 27 · ft-view 26 · unhedged 21
 
-**By source**: sweep 3754
+**By source**: sweep 3755

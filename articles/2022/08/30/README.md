@@ -1,59 +1,97 @@
 # 2022-08-30
 
-60 articles · [August 2022](../README.md)
+99 articles · [August 2022](../README.md)
 
+- [Rakuten founder embroiled in scandal as investors pile on pressure](19e6d153-799e-4099-ac9f-ff182dde5583.md) · *markets* (technology)
 - [IMF approves $1.1bn bailout package for Pakistan to help stave off default](d3d57c66-35a8-4815-82e7-20057638129d.md) · *ft*
 - [Twitter: whether Elon Musk wins his case or not, metrics should be reconsidered](8bb04293-8a63-4921-b3c4-aa55c2fb87a1.md) · *lex* (technology)
 - [Chinese borrowers pile pressure on banks with early mortgage payments](9e0f1270-4d26-446a-9755-31d30e413dfb.md) · *ft*
+- [Airlines braced for grim winter as economic slowdown threatens recovery](a12baa14-70ad-4db1-9bf9-46fde9d99a20.md) · *ft*
+- [Workers cut pension contributions amid cost of living crisis](97138d87-8091-44c2-a35b-12c4257369aa.md) · *ft*
 - [The daunting in-tray facing Britain’s next prime minister](da16c3a4-3466-4e25-b9f3-cd47ceb4f2ec.md) · *ft*
+- [Delays for new passports add to troubles for travelling Britons](ac3c8910-9892-41f4-a1af-649fc284ea63.md) · *ft*
 - [How the Prince of Wales turned perfumer](c620b3c0-b795-4187-99bb-900b0a393b01.md) · *ft*
 - [Best of Money Clinic: Flying solo with your finances: managing money as a single person](847618b7-9842-44c1-9bb1-528c15ce91dc.md) · *ft*
+- [Climate envoy John Kerry seeks restart to US emissions talks with China](a1007c8b-4b9d-4ba1-8587-6cee53ed43fa.md) · *ft*
 - [Sea kayaking in St Columba’s wake](fd5603b1-5796-44f7-80bf-1e6bb5fa07e5.md) · *ft*
+- [‘Everything is overpriced’: Tel Aviv balks at soaring cost of living](afa1137f-816f-4a42-8246-f89cdcfef3b0.md) · *ft*
 - [Morgan Stanley orders internal lawyer to supervise block trading desk](540567ec-66b9-4858-bbe8-982e643c16fa.md) · *markets* (equities)
 - [Big US mortgage lenders turn screws on smaller rivals as rates rise](7b9035b4-8da6-4721-b9ae-dd7712c28c8d.md) · *ft*
 - [Exploring Paris with Rémy Martin’s Baptiste Loiseau](1e27ee42-38a1-416e-8c15-47935acfe7bf.md) · *ft*
 - [The growing evidence that Covid-19 is leaving people sicker](26e0731f-15c4-4f5a-b2dc-fd8591a02aec.md) · *ft*
+- [New York Yankees and LA fund join investors in AC Milan](146cc390-3060-45cd-a986-e09e7e6c67cb.md) · *ft*
+- [Takeda targets global vaccine market after approval of dengue jab](e3bf8740-e239-4839-9dc5-0d01b49a67d5.md) · *ft*
 - [Morgan Stanley beefs up block trade supervision](4497c98f-e6a3-46c2-a77d-ae7d9919b869.md) · *ft*
 - [A sceptic’s guide to crypto: NFT mania](9c8d0c40-462a-48bb-8515-dabe4d646a35.md) · *technology*
+- [Morgan Stanley beefs up block trade supervision](95811840-c193-405e-a7de-fe7c0cfcbcc3.md) · *ft*
 - [EU speeds up energy market intervention](0491a58d-b72a-497c-bf11-3de2a62e677d.md) · *ft*
 - [Woodside profits increase six-fold as demand for non-Russian gas soars](a4b8f7ac-ce42-4283-b6bf-830cd2c0f185.md) · *markets*
 - [Mahathir Mohamad urges Asean to move towards China after US’s Taiwan ‘provocation’](0f80bc63-7e07-4396-a496-2c125c597014.md) · *ft*
 - [Further reading](40650506-b1c4-4034-9a62-ae97dd7ae78e.md) · *alphaville* (markets)
+- [Wall Street stocks drop for third straight day on rate rise expectations](ecd2e5fc-300b-4d7e-8238-75867009421e.md) · *markets* (equities)
 - [Chile’s draft constitution is seriously flawed](ba39cdcc-66d6-4708-a844-93f3ad92679c.md) · *ft-view*
+- [Evergrande bondholders push their own plan for debt revamp](c01ca80a-afca-493a-b09a-66dcd30a5767.md) · *markets*
 - [Sri Lanka raises taxes in effort to secure IMF bailout](fa12f675-e1a6-4c0f-8267-bc91f5e0404f.md) · *ft*
+- [UK pub chains call for support as soaring energy bills threaten closures](f4673f38-e520-4a23-9f51-afd3a7348901.md) · *ft*
+- [Wise fined by Abu Dhabi over anti-money laundering failures](eb0ffd40-8b21-461a-b3f6-d892ca550c09.md) · *markets*
+- [Chinese science park developer struggles to restructure](bafbc5e0-e90c-4bba-8746-1728ac7503a4.md) · *markets*
 - [Winter is coming for the west’s energy alliance](6c6894a0-c175-4020-90ab-756f07c3d2d2.md) · *markets*
 - [Why Biden and Starmer keep beating the critics](55094fb7-456b-408b-b93f-7b5c9797ed2b.md) · *ft*
+- [China property: Country Garden feels frost that will wilt bank returns](3251388f-3f85-4387-9463-70c7622129a8.md) · *lex*
+- [UK consumers turn to credit cards as cost of living crisis bites](b69a30c0-d72d-4a19-95cd-acc7a18da1bd.md) · *ft*
+- [Heavy explosions in Kherson as Ukraine battles to retake city](0b13ad42-ec41-449a-aa90-3e1a46700639.md) · *ft*
 - [China’s intellectual property landscape is maturing](9080589c-b05a-425b-a5d7-6ee30d53a6f9.md) · *ft*
 - [China Communist party congress set to elevate Xi Jinping to third term in October](9f62035b-65a9-48bb-b9b9-ab69cfe627e9.md) · *ft*
 - [Syngenta IPO: climate change impels R&D push at agrochemicals group](bbb9ea98-f58b-4d2d-8aaf-afaf28ed75d0.md) · *markets* (lex)
 - [War in Ukraine has shaken the EU’s power dynamics](2206a011-8769-4205-a5d1-f98492cb73b5.md) · *ft*
 - [England’s councils plan ‘heat hubs’ as residents fear soaring bills](9222ebfe-b78b-4c12-b9db-c2526494ed30.md) · *ft*
 - [Inflation bites Wall Street where it matters](545b6d3a-85e3-4ee3-adca-76f094735b9d.md) · *alphaville*
+- [Tough economic times lie ahead](b2ca227e-9fd2-4f47-8a35-18b176a864f0.md) · *martin-wolf*
 - [Contract bridge: Best defence solves high-level competition question](4fa8de6e-9558-4270-be14-6894c357bf27.md) · *ft*
 - [Energy prices: volatility of German power smacks of market dislocation](64b4fa53-f2a2-4a6c-8ad0-973f118db81f.md) · *lex*
 - [German inflation hits 40-year high as calls mount for bigger ECB rate rises](7ac09a84-0322-45c8-9167-3c24ddb06525.md) · *ft*
 - [Milan’s taste for zero-waste](19c4fad2-088e-4a99-96ed-0b683bddb2b7.md) · *ft*
+- [Boris Johnson refuses to rule out return to frontline politics](e238aa85-631d-4268-8c84-e5f47d352bb5.md) · *ft*
+- [ExxonMobil contests Kremlin decree blocking its pullout from Russia](7f0f0292-1609-4e03-8d95-97357dbdedc0.md) · *markets*
 - [Taiwan shoots at Chinese drone over outlying island for first time](8f74b570-f752-4315-859f-b2417a83a638.md) · *technology*
 - [O’Leary expects Ryanair to lure passengers from more expensive rivals](d9afe40a-29e5-406c-938f-84090095284e.md) · *ft*
+- [Last Soviet leader Mikhail Gorbachev dies aged 91](8a5b8585-60a6-4678-a7d8-ce7f7f9f1fb3.md) · *ft*
+- [FirstFT: Trump accused of obstructing DoJ probe](eb46d7e8-92a8-48d6-ae09-3ac8046366c3.md) · *martin-wolf*
+- [How trade unions got their mojo back](ef941a2c-772c-441c-abca-55a9b8bc3276.md) · *ft*
 - [How trade unions got their mojo back](784ed1e4-027a-49b0-9a4a-d9b443a5b458.md) · *ft*
+- [Snap to cut 20% of staff as it scales back ambitions](59134aaa-6ae2-4940-86ab-bf6e2fdc41bd.md) · *technology*
 - [Mikhail Gorbachev, last Soviet leader, 1931-2022](6493bdf9-bdd7-4e73-a8e3-484c00f068fa.md) · *ft*
 - [Saudi woman sentenced to 45 years’ jail over tweets, advocacy group says](72c9ae96-239c-465e-af95-3ffe4f933f4e.md) · *ft*
+- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](03a6b515-4e08-4685-9e7f-7f029164ec5f.md) · *ft*
 - [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](12570677-3fe7-4bc6-b19a-cf4b36a27f25.md) · *ft*
+- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](1aee025f-4eb7-4075-badc-c33161032d07.md) · *ft*
+- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](1b824369-5b90-4323-a246-64e82d47d1ed.md) · *ft*
 - [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](25456622-69f3-419d-a354-d161b7b1a377.md) · *ft*
+- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](2ef5285b-6406-4b4d-9969-02d4bee066b9.md) · *ft*
 - [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](3d775c58-c8f5-492b-972f-e6d9f55c9459.md) · *ft*
+- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](403f663c-8219-4a7e-9eb2-dc74806e39fa.md) · *ft*
 - [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](44accc13-faa5-4386-81e3-ddfef9848012.md) · *ft*
+- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](5dd48a74-6639-4808-8f54-ab53a8e4e038.md) · *ft*
+- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](651c0f00-76ab-48c1-82f2-cfda09dcf7dc.md) · *ft*
 - [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](7154d646-9b58-490b-9c38-6be142a2979e.md) · *ft*
 - [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](77b3eb15-7efb-4556-aca9-4621c1c7fc91.md) · *ft*
 - [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](7c14884a-f401-496e-a0d2-751c03713dfb.md) · *ft*
+- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](7e9bfe6d-176e-4067-a553-ef6bd0ad3a17.md) · *ft*
 - [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](810fd812-cebc-404a-bcb7-74d155e82a44.md) · *ft*
 - [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](86839adb-614b-4860-adb0-fefe9c1ea24f.md) · *ft*
 - [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](87f79602-5b43-40a1-9ed2-e613cec6490d.md) · *ft*
 - [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](8ee13502-f95e-4d62-b2f1-166ab36b9b25.md) · *ft*
+- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](94bf5271-56be-447a-b362-320ba0cb305d.md) · *ft*
+- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](95cbd951-3699-496f-922f-501d7df19a5a.md) · *ft*
 - [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](b3c1fe8a-59b7-4445-b2b5-954acfc2d4f5.md) · *ft*
 - [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](b8daabcc-cece-47ca-b768-fbbe02498ad9.md) · *ft*
+- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](b95aee05-5387-42de-8c63-f63a3b42bb7a.md) · *ft*
 - [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](b9df3b5e-9def-49ae-be32-dca7126607c8.md) · *ft*
+- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](c6cfea67-247c-480d-a1e2-d4622d31e77b.md) · *ft*
 - [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](c80f23a5-f5e0-4162-909f-033e2e87f383.md) · *ft*
 - [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](c8a8a793-487c-41e2-a364-85da05add0c0.md) · *ft*
+- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](c96f5a24-bf7b-4793-9d9e-009ecf30d340.md) · *ft*
+- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](cd7ba348-f4b3-4dbd-9f08-afeaae590a6d.md) · *ft*
 - [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](d892e5b6-d2c6-4fcc-8d16-d8127a595752.md) · *ft*
 - [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](ddbfbc9c-a616-4c6d-806e-1b4f3268da8d.md) · *ft*
 - [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](f4f28581-facf-407d-9a59-1bac2029ce24.md) · *ft*
@@ -61,4 +99,5 @@
 - [FT Crossword: Number 17,187](b4251c06-46bf-4f02-a1dc-f8498b30d1ef.md) · *ft*
 - [Letter: It’s time for less froideur and more realpolitik](70f9a673-06ba-4706-8afc-cd2b67351ead.md) · *ft*
 - [Letter: Hit Russian tourists with leaflet campaign, not a ban](348364c3-66a8-4c88-b1e6-6d1bfd918bc3.md) · *ft*
+- [UK government plans tighter rent caps to protect social housing tenants](eb736094-c168-4f29-b5ad-8ffc81c2f93a.md) · *ft*
 - [UK probes tax status of remote workers](9127a574-6e89-4f51-9105-1885303819d2.md) · *ft*

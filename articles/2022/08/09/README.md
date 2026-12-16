@@ -1,19 +1,22 @@
 # 2022-08-09
 
-94 articles · [August 2022](../README.md)
+102 articles · [August 2022](../README.md)
 
 - [Xi Jinping grasps ‘knife’ of internal security to complete grip on power](cff2160d-a279-4562-ba43-3d56ba99f06d.md) · *ft*
 - [Colombia’s new president admits war on drugs is lost](fbc2b4d3-80f2-4bce-8c99-29506ed17dcd.md) · *ft*
 - [The UK government’s venture fund has a problem — with failure and success](0b972f35-bbbb-467c-b1d1-988022b032bf.md) · *ft*
+- [London tenants facing ‘increasingly unaffordable’ rents](8f781b71-5427-4b0c-9ade-448f12e6dc11.md) · *ft*
 - [The best new watersports gear](7b137cdc-d819-4680-938c-e2f6f44174ed.md) · *ft*
 - [Bangladesh’s finance minister warns on Belt and Road loans from China](65632129-dd75-4f23-b9c4-9c0496840a54.md) · *ft*
 - [Corporate lawyers take it easy as US IPO market dries up](50baba43-f182-40b1-8ae7-0cb8fbaa2f0c.md) · *markets* (equities)
 - [Alan Cumming stars in Burn, an eccentric portrait of Robert Burns — review](4bb54e99-151f-4371-b03b-399c5859c59a.md) · *ft*
 - [The power struggle at Carlyle Group](8834a6d6-7e18-4aab-9ced-1626f0324769.md) · *markets*
+- [Camille O’Sullivan’s Edinburgh Fringe show has stripped-down power](e6d676ed-a939-4f0a-b1df-6f6255dd9f20.md) · *ft*
 - [Can my mother avoid using her home to fund care costs?](6e73fd0d-0823-4226-9c7a-0341481c636e.md) · *ft*
 - [London’s ‘magic circle’ law firms make renewed bid to crack US](3b987678-bc32-4d78-a71b-1a1a3b592ace.md) · *ft*
 - [Bayern Munich targets US fans to close financial gap with Premier League](787945a0-8112-4759-bbf9-680eadd89c89.md) · *ft*
 - [Investors divided over how long Big Tech rally will last](50c439e6-a038-40c6-a330-4642b9ff2da3.md) · *markets* (equities, technology)
+- [Why Ireland’s economy is red hot](e89cb263-412a-4263-859b-08e03302adba.md) · *ft*
 - [Where have all the UK’s self-employed gone?](9e8fe677-0abf-4fce-bbfc-8c0c87fd5c51.md) · *ft*
 - [Tourists by Lucy Lethbridge — should have stayed at home?](dc2c375c-9815-450c-b379-af30390450a3.md) · *ft*
 - [Small businesses count cost of Apple’s privacy changes](1959b06d-0a6e-4c37-9528-476f83626a86.md) · *technology*
@@ -51,6 +54,7 @@
 - [Wizz Air to resume flights to Moscow through Abu Dhabi venture](0e40bde4-67ca-4a44-abb3-912501b10ab5.md) · *ft*
 - [There are reasons to be optimistic about the US economy](df72c59d-f12e-4539-803d-96f5defc0beb.md) · *ft*
 - [Bernar Venet: ‘In another life I would be a saint’](6fdf27bd-9318-476c-a980-9e27140371bf.md) · *ft*
+- [How pro-business is the Roberts Court?](f5ebbc8d-c030-4e4a-b520-cbd4bdc73334.md) · *alphaville*
 - [Justice department under pressure to explain raid on Donald Trump’s estate](ebc08414-a862-453b-b800-960ac5f58afc.md) · *ft*
 - [Great British Railways: where passengers come last](856620e5-f67c-498e-a059-de3ed0403ea9.md) · *ft*
 - [Russian oil flow halted through Druzhba pipeline to central Europe](8ed4ccdb-522a-4003-8010-1a786af18bbc.md) · *markets*
@@ -62,6 +66,7 @@
 - [Stranded corn cargo from Ukraine waiting for new buyer, UN says](07ee9ac4-a916-4431-8b9a-a4cbee2748c5.md) · *markets*
 - [Carlyle boss quit after failed request for $300mn pay package](0d0187d3-e0fb-4e87-bbfb-2e63f467f9f4.md) · *markets*
 - [Why are British household energy bills so high?](0a5ebc7e-81a0-446f-8174-64ee270b0f4f.md) · *ft*
+- [Liz Truss backs new powers to override City regulators](fa52b076-2642-4c48-acfd-3ba45fe7c79d.md) · *markets*
 - [FirstFT: FBI raid casts cloud on Trump’s 2024 bid for presidency](6a92857f-a853-4b2e-a50f-a1523fe235dd.md) · *ft*
 - [How to break up with your employer](36d28671-827b-4a3b-903f-0368d85f764b.md) · *ft*
 - [Liz Truss rejects business appeal to join emergency panel on UK cost of living](cbea2d8e-304a-48a3-aad0-32c1c189eda1.md) · *ft*
@@ -71,8 +76,10 @@
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](48375ad6-09c8-464a-83c8-94468dd622ea.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](49861c3e-86b7-4088-a6eb-793a03ddf5df.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](52f088fa-eb16-4165-a846-f020b2540b05.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](54454001-0b26-4cf9-bf5c-fa82a2754bc9.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](5540cb4f-de27-4666-9376-d15768ab8ca4.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](589cf236-45cf-4cba-bbda-6b602de4c807.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](5e661a5d-c18a-4f76-b8c8-ef05d53cd646.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](5f0bad6b-8f13-446c-8331-4f302b77366b.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](64713f20-12a9-4cab-a0fd-05bc99a5d23b.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](6f69036e-27e8-4340-8f43-c8cd4916a99a.md) · *ft*
@@ -88,6 +95,7 @@
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](a2d2cfbb-b56b-47d9-8e0d-78caee07fcbf.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](aa0f8e3b-c95f-4dc8-9b81-24c2157a3e2b.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](c567595a-4686-4b1c-8a6d-e7b772a8cf90.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](d68649d6-801c-4c5a-8952-800f6146c2fd.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](dba438a6-9173-4c50-9e0a-dbf7b9124f0c.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](e8446083-8658-442a-a33e-67eb1c2507da.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](e9dbb11b-a1c7-43f5-894f-895ebffae747.md) · *ft*

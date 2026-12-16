@@ -1,10 +1,11 @@
 # 2022-08-04
 
-127 articles · [August 2022](../README.md)
+139 articles · [August 2022](../README.md)
 
 - [Letter: West may have interest in Ukraine’s globalisation too](a90fea98-3829-480a-a3bd-d3499007ef2c.md) · *ft*
 - [Letter: Rolls-Royce sends signal on achieving ESG goals](6ad2163d-f571-45fd-a535-65539aa23b90.md) · *ft*
 - [Letter: A chilly climate for Tory candidates out in the cold](c22ba620-0fdf-45f5-84e4-6c30346faf00.md) · *ft*
+- [Letter: Cryptocurrency industry must act to regain consumer trust](e286db6b-ab24-4f4d-8dce-bbc39f85ad32.md) · *ft*
 - [Cryptocurrencies: tech companies should follow Tesla’s lead and sell out of bitcoin](0740146c-17a1-4a3f-9741-15475ef3aa0c.md) · *markets* (lex, technology)
 - [Argentina’s new economy minister pledges to restore fiscal order](d9ebea40-c646-4a8d-a030-f17ac07be00b.md) · *markets*
 - [Tiger Global blames inflation after 50% drop in flagship hedge fund](87347d49-390d-408b-9059-2e5a42b5787c.md) · *markets* (technology)
@@ -12,10 +13,12 @@
 - [Food & Drink mini-series: Ayesha Nurdjaja on finding flavour](ddd28214-bdcd-44bf-bc67-70b1825dc795.md) · *ft*
 - [Rural Tory faithful weigh up contenders to be next UK PM](21d7c38c-f374-4b86-89f8-272f0c08b940.md) · *ft*
 - [Why are we still not punishing bosses for failure?](f203346e-8a0e-40df-9d85-c117fb60f72f.md) · *markets*
+- [Are you ready for a chocolate meditation?](20e8e545-9ed2-4189-b35b-28527f9c7d32.md) · *ft*
 - [SoftBank moves to sell down its stake in Alibaba](a8848591-9402-4d8e-8560-056a1ac88365.md) · *ft*
 - [The Taliban’s black gold: militants seize on coal to reboot economy](772460fc-5c7b-46ac-ae95-4d59daf3fc87.md) · *ft*
 - [How to broker a deal between Russia and Ukraine](b86cfd68-787e-44e5-a485-8c694467e664.md) · *ft*
 - [Is Beyoncé still a pop star?](bcafee2d-684e-4839-87e8-7fa8029de29f.md) · *technology*
+- [Guitarist Steve Hackett on early Genesis: ‘It sounds better and better with time’](ce46e922-ee84-4226-9405-162a07cdd338.md) · *ft*
 - [‘Perfect storm’ wipes nearly $400bn off value of large US media groups this year](4dda85be-a1b0-4e0e-b4c1-1326ef040016.md) · *markets* (equities, technology)
 - [Ukraine can be a leader of Europe’s green transition](315ea9e8-6a33-4d7f-a9a2-2850dd78b69b.md) · *ft*
 - [How obeying an activist investor can destroy value](416fd9ed-c420-45d4-b922-97eeef74d6a2.md) · *ft*
@@ -29,12 +32,14 @@
 - [These Senate hopefuls won Trump’s endorsement. Now they are struggling](88ee0e7e-ec32-4878-9e80-b702423360d5.md) · *ft*
 - [Mostly Mozart Festival Orchestra, review — young conductor is a major talent](1cd6a413-3586-4152-bf7d-aaeac84be919.md) · *ft*
 - [All or Nothing: Arsenal, TV review — behind the scenes of the Premier League club](fe664fce-ea8d-42d9-ab37-e813172d3c87.md) · *ft*
+- [Military Briefing: Himars fuel Ukraine hopes of ‘limited’ counter-offensive](0d41cd08-eab3-44e0-a16e-1aa22bb6beb3.md) · *ft*
 - [Vanguard poised to usurp BlackRock as manager of largest bond ETF](c0fad709-8b9f-449a-b16c-60757a84eef7.md) · *markets*
 - [How to broker a deal between Russia and Ukraine](ec4256e9-17b3-4749-9ab7-e2a71e67cbde.md) · *ft*
 - [The women calling out Apple’s handling of misconduct claims](96160847-af3f-44b6-8129-1e39a73a28d3.md) · *technology*
 - [SoftBank moves to sell down its stake in Alibaba](ac5a0a5b-36f0-49b2-a0c1-c08948465245.md) · *ft*
 - [‘Take down Pelosi’s plane’: Chinese social media users react to Taiwan visit](78c12485-3dcc-45f8-b779-7dd581cd66b9.md) · *ft*
 - [China fires ballistic missiles around Taiwan after Nancy Pelosi’s trip](15877208-4628-45fd-a8ff-2db7a3d57f1c.md) · *ft*
+- [Further reading](f4cbdce4-6450-4965-9514-366d4ee78560.md) · *alphaville*
 - [Glencore posts record $18.9bn profit as coal enjoys a renaissance](5ce49d4e-be60-4675-ae7e-8fe70b9b1bac.md) · *markets* (equities)
 - [Rolls-Royce’s profit hit by inflation and supply chain headwinds](0216abc5-bc38-4fbf-83e4-74edb0c889be.md) · *ft*
 - [Next lifts profit forecast as shoppers return to stores](960d6397-9d02-4040-a94e-fa036ac6b03c.md) · *ft*
@@ -47,12 +52,15 @@
 - [Contract bridge: Extravagant play to trick 1 suggested by foresight and lead analysis](d181a137-6c0a-4445-b520-c3b417e42615.md) · *ft*
 - [Porsche: demerger would still leave sports car maker chained to VW](ea79372a-9df9-4f6b-91bb-e1c8dcbe1b5c.md) · *markets* (lex)
 - [The UK lacks a clear plan for fighting inflation](7b015610-deca-4496-9700-987aa5c35dcd.md) · *ft*
+- [In 50 years, will anyone still live in central Spain?](e7b5bf76-37ec-4be5-aa85-db03891c1066.md) · *ft*
+- [The ‘natural wine’ wars end here](ce821821-fd71-4a2a-811b-208c737e581e.md) · *ft*
 - [The Latecomer by Jean Hanff Korelitz — a New York family saga](aeac859b-0db0-4776-9e75-20cf9b0c51b3.md) · *ft*
 - [‘Levelling up’ has been sidelined by Truss and Sunak](67712175-54eb-4f81-8f57-263fe60ce2bf.md) · *ft*
 - [Mohsin Hamid: ‘The me who could have written in Urdu ended when I was three’](659ca6ef-79fa-4117-a5d9-4322fbb4aaf6.md) · *ft*
 - [Toyota: material prices cause big profit miss despite currency boost](4ceabbec-a95a-456f-9f17-7923222b7156.md) · *markets* (lex)
 - [Bayer lifts forecasts as food shortages boost demand for seeds and weedkiller](e938a020-25e0-44d3-a7f2-f60428bb2370.md) · *ft*
 - [Economists’ models miss the gains from more women in the workforce](e545589d-907d-4961-ac13-a4aab45edb06.md) · *ft*
+- [Apollo raises $13bn for first flagship buyout fund since Leon Black exit](1375af9e-174c-4236-a56c-779e118ceeab.md) · *markets*
 - [US natural gas: so hot right now](8cd5e1bc-72df-48a1-8307-94227e0d47a3.md) · *ft*
 - [Bank of England raises rates sharply and warns of 13% inflation by end of year](571dbb52-971f-49e5-9159-3bc73b497742.md) · *ft*
 - [The future of global retail will be local](7d11fd67-5923-4430-b59a-ef6578d21159.md) · *technology*
@@ -60,6 +68,7 @@
 - [UK construction activity falls for first time since start of 2021](489b2098-6bc4-44c7-8e53-18cadac0609b.md) · *ft*
 - [Australia enters ‘new era’ on climate change as greenhouse gas bill passes](8ec54d76-7bc4-49cd-a21a-cb5eadb47e4f.md) · *ft*
 - [Glencore: fortune of war falls to miners not military](ccb3fe69-b999-44b0-b7ed-17edb5790933.md) · *markets* (lex)
+- [Alibaba revenue falls for first time since New York listing](d7140736-faeb-469a-ab8d-9bc24e1dd751.md) · *technology*
 - [Two insecure superpowers stumble towards collision over Taiwan](5ab3e112-6ca7-477f-86ab-03a7d6b82097.md) · *ft*
 - [FirstFT quiz: the week in news](5787c797-9c55-43d9-9d6e-4b808a61ed91.md) · *ft*
 - [Coinbase forges deal to give BlackRock clients access to crypto](57435d7a-c384-4fe5-b2b6-747b44363c5b.md) · *markets*
@@ -88,7 +97,9 @@
 - [The resilience myth: fatal flaws in the push to secure chip supply chains](f76534bf-b501-4cbf-9a46-80be9feb670c.md) · *markets* (technology)
 - [InfoWars’ Alex Jones ordered to pay $4.1mn to parents of Sandy Hook victim](139f790b-fd56-40da-9d76-750a2da186b9.md) · *ft*
 - [Warner Bros Discovery calls time on ‘spend, spend, spend’ streaming model](3a360d69-4ea4-4177-9f3c-265c253230d1.md) · *technology*
+- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](04f4fbe7-60fe-48f1-a629-2f00333de85c.md) · *ft*
 - [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](09c3d85f-858b-4726-9929-1d45db8bebc4.md) · *ft*
+- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](13572243-d590-4a42-93d2-d3d9c8c57921.md) · *ft*
 - [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](17255fe3-4855-49f9-ad63-991890b83671.md) · *ft*
 - [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](180fa717-09ba-4c7a-9d43-48a6a5a63bc6.md) · *ft*
 - [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](195f4766-17b8-4f26-b392-68d4d1ad0b5e.md) · *ft*
@@ -129,3 +140,4 @@
 - [Letter: China isn’t to blame for debt woes of BRI nations](6255bb5b-7eed-4600-a2e1-5cfece052c7f.md) · *ft*
 - [DoorDash shrugs off inflation worries with record delivery orders](49833848-b177-43f6-81c2-c9d6bb120d15.md) · *technology*
 - [Nervous central bankers are watching Australia closely](3a70759d-2673-4179-83f1-cdea77f9553f.md) · *ft*
+- [Letter: EU climate agenda is not at odds with energy security](104d161b-df0c-4d3a-825e-fc6bfe7197a9.md) · *ft*

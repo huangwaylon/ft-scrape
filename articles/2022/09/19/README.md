@@ -1,23 +1,41 @@
 # 2022-09-19
 
-19 articles · [September 2022](../README.md)
+37 articles · [September 2022](../README.md)
 
+- [‘Resort politics’: Narendra Modi’s BJP targets opposition in Indian states](16c0cc69-e88c-4d94-a932-e5cb441e08ed.md) · *ft*
+- [Joe Biden says US would defend Taiwan from Chinese attack](f1296dd0-9eb5-4e75-b986-b0e9e445076a.md) · *ft*
+- [Letter: One thing of consequence from the Johnson years](be560c32-7ebe-4612-8f7b-360384690144.md) · *ft*
 - [The collapse of Celsius Network](86071100-3c84-45b7-9966-b1ea1e54e76c.md) · *technology*
+- [Inflation kills off hopes for return of plant-based meat boom](9cb81801-eb42-455c-ad3e-805fb9bd46c7.md) · *ft*
+- [US lawmakers’ stock market trades targeted by ETFs](8053e36a-57d6-405d-8b52-cb70a366f20c.md) · *markets* (equities)
+- [America needs a proper risk strategy for its relations with China](e2d666b4-142e-495f-ac88-7f6163d72b6d.md) · *ft*
 - [The Queen’s funeral music reveals truths about her — and all of us](04a1d7fc-3d3d-4f2f-b9a5-0442df4019ab.md) · *ft*
 - [Asset Management: Growth investors adapt to new paradigm](24d2a878-de66-4b12-bbbd-013446623452.md) · *markets*
+- [News updates from Queen Elizabeth II’s funeral on September 19](01f25188-5bea-41d2-b591-325f6b07148a.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](0a9a94fd-806c-4367-8ba5-646d49611797.md) · *ft*
 - [News updates from Queen Elizabeth II’s funeral on September 19](11da2c8f-31a2-4fea-a438-d7070a9a34eb.md) · *ft*
 - [News updates from Queen Elizabeth II’s funeral on September 19](191b522c-9fd7-4bfa-9ec6-7237f0b46129.md) · *ft*
 - [News updates from Queen Elizabeth II’s funeral on September 19](1986aeb4-9a16-440e-83fa-8ee816616a23.md) · *ft*
 - [News updates from Queen Elizabeth II’s funeral on September 19](281e38f0-7683-4a8e-b821-e677ea22bbb9.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](97394203-f062-48f9-9689-059ce1a39b21.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](9c22a002-35bf-44da-8b49-74c1c86936d0.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](9f90b9fa-d79b-450e-9f8e-f525b3622de9.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](af16a6e3-2c01-4cfd-932c-8c90b13d8996.md) · *ft*
 - [News updates from Queen Elizabeth II’s funeral on September 19](ba3267fa-4288-4aea-9e0e-9ff2fe07b12d.md) · *ft*
 - [News updates from Queen Elizabeth II’s funeral on September 19](d422c08e-2d5f-4525-9ac4-0e6b410f9830.md) · *ft*
 - [News updates from Queen Elizabeth II’s funeral on September 19](d9402711-2faa-4b50-922b-ca69d7240c0e.md) · *ft*
 - [News updates from Queen Elizabeth II’s funeral on September 19](e8ebeff1-4a2f-49ae-af20-3bb1e95e2588.md) · *ft*
 - [News updates from Queen Elizabeth II’s funeral on September 19](ebca287d-1209-471b-a05f-38447f75d5b1.md) · *ft*
+- [News updates from Queen Elizabeth II’s funeral on September 19](f7f64cfb-317d-427e-a232-d9502c18983b.md) · *ft*
 - [News updates from Queen Elizabeth II’s funeral on September 19](fbfd1c96-5bd7-4d3a-8e20-8889cab2ff58.md) · *ft*
+- [Norway oil fund warns of ‘danger’ that environment falls down agenda](f0067d64-dcf2-47b4-a19b-a6b6debd16c5.md) · *markets*
+- [Southern Water sewage dumps show scale of clean-up job for Australian owner](9ee4427e-4873-40f0-b797-86d36acaae52.md) · *ft*
+- [López Obrador splits Mexico’s opposition with plan to boost military](946b69ae-8a19-4943-93b0-3687b5d72d04.md) · *ft*
 - [Singapore hotels: Reits outperform as parties return](fc72f08a-2946-4849-8368-6b64cd06cdee.md) · *lex*
 - [Queen Elizabeth’s state funeral marks culmination of national mourning](80760bc4-d3da-4231-9249-7c83662eb684.md) · *ft*
+- [Russian missile narrowly misses Ukraine nuclear plant, says Kyiv](f3ee59b4-bece-4a8a-bb77-8cd0b14255b7.md) · *ft*
 - [Curb your enthusiasm](12454b5d-8dcf-4012-b085-176488a9702a.md) · *alphaville* (markets, equities)
 - [Calpers admits ignoring private equity boom cost up to $18bn of gains](ff5587af-bdd0-405b-a151-7e187b697ef4.md) · *markets*
+- [Letter: Porsche vs Ferrari](e279e62e-55eb-484d-87c0-fb8e8a0e4156.md) · *ft*
 - [Investment of $1tn a year needed for 2030 climate goals, report finds](c00f8231-0cc9-4d34-bd0d-49b493fcffb5.md) · *ft*
 - [Letter: Tech start-ups should remember real innovation takes time](c39910af-e4e2-4f57-bbda-9406aa65d414.md) · *ft*

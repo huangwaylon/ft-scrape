@@ -1,12 +1,13 @@
 # 2022-07-06
 
-155 articles · [July 2022](../README.md)
+163 articles · [July 2022](../README.md)
 
 - [Letter: Britain has real expertise in managing extreme risks](390afd3d-57fe-4cc0-8823-348fbb1355a1.md) · *ft*
 - [Letter: Here’s a job for the Pensions Regulator](b18f8d1c-6e7d-4315-a645-dba8d6d7769d.md) · *ft*
 - [Letter: Taking away citizens’ rights happened in Covid too](246651b9-c1ec-4f88-adea-f7611573e05a.md) · *ft*
 - [Japan election offers Fumio Kishida ‘golden’ chance to reform pacifist constitution](8f8117a6-69fe-41dd-82e6-16630761d5e1.md) · *ft*
 - [An electric moment for China](d5f5a3b1-acad-4a64-b815-b7a5c1bda019.md) · *technology*
+- [Where the Sainsbury’s pay defence doesn’t add up](6b1057bd-2bf1-46d7-9120-1e288fef0d3d.md) · *ft*
 - [Property set to cool as investors face ‘new paradigm’, Brookfield warns](a7b0ec0e-6b92-4e36-9948-2d68cd08153a.md) · *ft*
 - [Employers urged to help workers navigate stresses of cost of living crisis](ce396934-23f0-4721-abcd-d5b491d8c828.md) · *ft*
 - [Galápagos now: when a superyacht meets world heritage site](864d4e0b-72b8-48bc-8492-3870ef3d0cbe.md) · *ft*
@@ -23,6 +24,7 @@
 - [US retailers ditch talk of ‘Roaring Twenties’ boom amid consumer pinch](e6272214-0812-458a-98d2-c77e84ade187.md) · *ft*
 - [Church of England taps debt markets with ‘Cranmer’ bonds](cd64f2af-5c8c-435d-bd06-c85d5d5a511a.md) · *markets*
 - [Picasso and El Greco review: kindred spirits separated by centuries](fa254b78-d756-45e0-9a10-8463b5b876fb.md) · *ft*
+- [Spacs: Enjoy responsibly](021fd9f9-a547-4ae9-b38d-145d7db1f337.md) · *ft*
 - [Russia’s war helps Qatar boost its influence over global energy flows](eb611a7b-45dd-4eea-ba62-f9fdac68d1d2.md) · *markets*
 - [Mainland ETFs dominate as China-Hong Kong trading scheme goes live](a65e227f-2a81-4060-b00c-2cf223e3dc72.md) · *markets*
 - [‘They don’t have good tools’: Biden hunts for elusive inflation fix](4d885106-1e9b-4bb7-8118-f2f890396639.md) · *ft*
@@ -38,6 +40,7 @@
 - [Finance’s big tech problem](41f400b6-f83f-4fa1-8dac-731acddcf8f2.md) · *alphaville* (technology)
 - [The stock market still has high hopes](0caf875f-c9c2-475d-a545-5b10f0fb7b8e.md) · *unhedged* (markets, equities)
 - [Just Stop Oil protesters glue themselves to public art](998d08c1-f487-4b9e-ba2a-550656a6a279.md) · *ft*
+- [Further reading](4baebf68-24b4-4f4c-9894-c6fbbbd505e8.md) · *alphaville*
 - [Tiny Pacific Island Niue suffers Covid outbreak after opening borders to tourists](f0782b48-2149-4f30-9c7e-46baff09396a.md) · *ft*
 - [Amazon to share more data with rivals after EU antitrust deal](a6b5032f-1913-40e3-a5fc-0ea26dd48b8b.md) · *technology*
 - [Boost for Trainline as passengers flood back to European railways](66c52907-4875-4aa3-b67d-fd9a9a80d14a.md) · *ft*
@@ -47,11 +50,14 @@
 - [Ben & Jerry’s sues owner Unilever over sale of Israel licence](2e9da02c-90f8-490a-9122-0de765da814e.md) · *ft*
 - [Nadhim Zahawi to review corporation tax rise as Boris Johnson battles to stay in office](7504568d-8057-4224-b29a-68f61aaa8968.md) · *ft*
 - [Amazon strikes deal with US food delivery service Grubhub](87bdf79b-bb21-4379-92db-52f60deeafbb.md) · *technology*
+- [South Korea launches bid to resolve compensation for wartime slave labourers](94171a69-569f-4dc6-a557-d716906c9c79.md) · *ft*
 - [Pool stocks: post-pandemic lull for companies trading water](31cca473-0c84-436e-85aa-ffadf5d365a9.md) · *lex*
 - [Can I stay on a UK visa while my daughter is at boarding school?](8f2e75b4-284f-4e2c-8921-f640566467e6.md) · *ft*
 - [BA to cut another 10,300 flights escalating airline disruption](d1d4fd60-d4ca-4587-96ac-e53e10a673d8.md) · *ft*
 - [America’s unending horizon of mass shootings](a6656470-a11a-4156-bf60-a13ff08f04c0.md) · *ft*
 - [‘Safe haven’ Illinois braces for surge in abortion demand](4575f936-e24c-43fd-b738-4ad45db91e81.md) · *ft*
+- [New fashion exhibition at the V&A focuses on African creativity](29ea3d31-2449-4d9f-8573-9b1792384f0a.md) · *ft*
+- [ECB’s new green shift: a ‘distraction’ or just ‘peanuts’?](94427f06-78a6-42ed-b9c6-7fb534dfea50.md) · *markets*
 - [MBA recruitment trends, Fintech assessment](92155b87-9c70-484e-b165-a05a122156c9.md) · *ft*
 - [WTF happened to WTI?](e0bf926d-e827-4920-9621-3702847836d2.md) · *alphaville* (markets)
 - [The Lex Newsletter: Europe’s aviation forecast looks gloomy](cae6e06c-f7f3-4cf8-8ff0-48bb8bdc3e8f.md) · *lex*
@@ -76,6 +82,7 @@
 - [It’s over for Boris Johnson as Tories rush to save themselves](c7ead474-3eeb-4664-a0d3-ce2a967508cb.md) · *ft*
 - [Why Eric Schmidt believes bioscience will change the world](96cb2dd3-b4cd-4b12-bc72-ff19e40a3b16.md) · *gillian-tett* (technology)
 - [Commodities slump as recession fears stamp out fierce rally](bdf6ef35-9ae4-4ea0-92e9-a2a4b251501f.md) · *markets*
+- [Philanthropists should get on and give](46ca9fa7-4ef8-4722-ac56-cbde8e84bac4.md) · *ft*
 - [‘The current situation is untenable’: what MPs told Boris Johnson in letters of resignation](26317b2d-361d-415d-bc1f-398902a02d72.md) · *ft*
 - [Hot property: five homes for sale in the Pacific Northwest](a2b5785f-bf6f-40e3-bf02-faa9e546a5e4.md) · *ft*
 - [Judge holds Cushman & Wakefield in contempt in New York Trump probe](e2620e22-9593-4781-89f0-3b91a6bce694.md) · *ft*
@@ -99,6 +106,7 @@
 - [Conte warns Draghi over any shift on financial aid to Italian people](436b166b-ac34-451e-a85e-9662b88ba0da.md) · *ft*
 - [South-east Asia manufacturers sweat as US mulls tougher tariff rules](b5c31e77-f04d-40ae-a6cc-1f0649154298.md) · *ft*
 - [FirstFT: Boris Johnson to resign](bf11aac0-dfde-4f93-8711-45fb17857728.md) · *ft*
+- [Ireland’s deputy PM cleared over leak of confidential document](27cb7aa7-7fb9-480f-80a9-7446546cd291.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](00a8376f-653d-41c2-9f9b-3371f8f297e9.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](04733389-7e36-4c44-a20c-53738e4eb0cb.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](0cd140c1-ed5d-4303-a689-ebb9efa6d1a3.md) · *ft*

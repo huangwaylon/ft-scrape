@@ -1,6 +1,6 @@
 # 2022-08-17
 
-107 articles · [August 2022](../README.md)
+133 articles · [August 2022](../README.md)
 
 - [Letter: Don’t write off South Africa’s prospects just yet](1affbdbd-671f-463f-835b-2bd60ef80461.md) · *ft*
 - [Letter: Military stand-off with Taipei has Covid parallels](9c5fbdba-6e4d-4ce1-b45a-aedb8017db43.md) · *ft*
@@ -10,8 +10,11 @@
 - [Letter: Is the Union in the Truss list of endangered species?](83478f7a-f248-4d4e-be1b-54022aeb06fc.md) · *ft*
 - [Letter: No one questioned Attlee’s mandate to set up the NHS](fb6be6d6-fa2d-4893-882b-3189d428ec12.md) · *ft*
 - [Letter: Cities need to invest before self-drive cars can hit the road](00328703-e5db-4a3c-bf28-8bd9e70ac5d2.md) · *ft*
+- [Heathrow’s hopelessness is its faux helplessness](aa22469e-e027-466d-b9c6-55b0cc66a2ff.md) · *ft*
+- [Climate tech: $370bn reasons to invest in technological solutions](03e67af9-3995-479f-9962-bf39a2f972da.md) · *lex* (technology)
 - [A paean to pierogi](96cd6186-ed47-4c11-9da2-3b339423a3fb.md) · *ft*
 - [WeWork 2.0?](66057119-20fb-4d66-b1fc-2b6cebc4b4ae.md) · *ft*
+- [France’s magnificent rusting giant](c9e2123f-8277-4870-af00-f3d1632a34af.md) · *ft*
 - [Bank of Japan ETF ownership creeps back up to 63%](2a2ac3f8-c263-4753-ab70-799318a979e3.md) · *markets*
 - [Subsidy blow for Elon Musk raises questions over orbital broadband](4b2e12f1-85b9-4c1d-9bdd-cbf84f458124.md) · *technology*
 - [A Pipeline Runs Through It — the golden age of oil](0fd614f8-8e6d-4a3e-b71a-5a8593cf7c79.md) · *markets*
@@ -23,9 +26,11 @@
 - [WeWork 2.0?](00756bf2-4ed3-4a61-b0a9-1f3fb43af0ee.md) · *ft*
 - [Why central banks are baffling investors](8476d812-9996-48bb-b262-de57fb54f27b.md) · *ft*
 - [‘Friction in the system’: the problem with Biden’s $369bn clean energy push](647ce91c-6837-4f58-b3e8-e61830171cf9.md) · *ft*
+- [The reinvention of Goldman Sachs: what has David Solomon achieved?](30c61d67-8af9-474e-872a-b0c75258a781.md) · *ft*
 - [BBC Proms review — Missy Mazzoli’s spells make the orchestra dance](4ea8bc5e-965b-4f30-ac0f-85f6705648ed.md) · *ft*
 - [‘Shock the market’: Wall Street’s original ‘Dr Doom’ tells Fed to toughen up](47d407c1-2353-4068-90a7-27a9f901f051.md) · *markets*
 - [US chipmakers hit by sudden downturn after pandemic boom](60fc295d-e9d1-4c2b-92fe-f9dc06a822e4.md) · *technology*
+- [The banker who transformed Deutsche into a risk machine](bc4b5c15-a541-486e-9f96-39bce48a0465.md) · *ft*
 - [‘Taking on a former president’: Merrick Garland thrust into political limelight](8aafbb6c-35fb-45a3-be5a-e8bbea23d962.md) · *ft*
 - [Donate the rebate: Here’s what to do](5adc096f-f0db-4ea4-8c3f-e2d9f7933d50.md) · *ft*
 - [Introducing a new series of Tech Tonic](5855cd87-f20e-4341-82c1-062c1dfebc95.md) · *markets* (technology)
@@ -35,7 +40,10 @@
 - [Are markets ignoring defaults?](910fa4d7-29a8-41e6-b4a2-58551c7cc4aa.md) · *unhedged* (markets)
 - [Further reading](23e2a694-bbbd-4ec6-bdeb-c3ec734bc862.md) · *alphaville*
 - [UK inflation rate rises to 40-year high of 10.1%](2fb6f361-a7bb-4b98-8100-6847b5df79b4.md) · *ft*
+- [Entain hit with record £17mn fine for ‘unacceptable’ failures](771a4a7c-8ea8-49bf-a640-6e6c3f064999.md) · *ft*
+- [Top secret documents seized in FBI search of Donald Trump’s Mar-a-Lago home](d2669445-f103-466c-adcf-60ccfd1f0d5d.md) · *ft*
 - [US stocks and bonds under pressure after Fed minutes and UK data](1c121d35-431c-4922-8b15-830ac10c8adb.md) · *markets* (equities)
+- [Second European smelter to halt production as energy costs bite](39910878-7789-40e2-b77d-b6cc52a9aea0.md) · *markets*
 - [UK bonds sell off as hot inflation lifts expectations for BoE rate rises](4117ce75-c7ec-491f-86e3-84f25e039323.md) · *markets*
 - [Norway’s oil fund chief warns of tough times ahead for investors](10725417-9896-4cbf-830a-24ce65382226.md) · *markets*
 - [Yangtze/climate change: droughts push China towards coal power](e61b8df8-0a12-46d6-be10-f6a20ceac6d0.md) · *lex*
@@ -44,13 +52,17 @@
 - [Chef Aktar Islam’s top places to eat in Toronto](1622e7f1-5be3-411a-b5af-1516f588e203.md) · *ft*
 - [A taste of Sicily: caponata, pasta with sardines and apricot ricotta cake — recipes](811fa84c-4329-4e79-bb39-196b34607c2b.md) · *ft*
 - [The truth that set Liz Cheney free](9c4e8691-52d4-48be-aa63-c75c992297f8.md) · *ft*
+- [Toyota and Foxconn hit as drought leads to record low Yangtze River level](fb760b6e-bec7-4a29-aa09-9b572f2d5b2a.md) · *ft*
 - [Cineworld considers capital restructuring to save indebted chain](e6d9c2be-a46b-438c-a183-475e2eda92a6.md) · *markets* (equities)
 - [Brooklyn’s Amant arts centre — urban rawness, refined](4b9816cf-0164-4910-9798-06ed51ab64a5.md) · *ft*
 - [Food & Drink mini-series: Natasha Pickowicz on creative desserts](cb486297-af08-4ab1-b9db-74c8c7739543.md) · *ft*
+- [The utopian world where carbon and crypto meet](8f1dca1d-6b81-4f13-9ad5-e0058eeba808.md) · *markets*
 - [Food & Drink mini-series: Natasha Pickowicz on creative desserts](acd292e1-0f3c-4d9e-bcd5-0218f896be02.md) · *ft*
 - [Tencent hurt by slowing Chinese economy and stalled game approvals](f5ccc093-1bf6-4503-a7f6-1729fbc04c99.md) · *technology*
 - [Tomorrow, and Tomorrow, and Tomorrow — game for life](4e595fea-7405-4b2f-8db8-12fd4b945585.md) · *ft*
+- [Ally/Warren Buffett: auto loan stake signals confidence in consumer credit](a5bdd9ae-f29f-44dd-8517-df063b67329b.md) · *lex*
 - [Successful leaders don’t worry about party unity](b9e65c04-104f-4fe7-b106-99327621ac3f.md) · *ft*
+- [Japan’s latest alcohol advice: please drink more](d660b8f9-7ef9-4b94-9cb4-fa20f7a9f725.md) · *ft*
 - [UK house price growth slows to 7.8% in June, says ONS](7eea52c0-35f7-473a-b74d-11623f5a0bb0.md) · *ft*
 - [Ain’t no party like an Airbnb party](2f55d298-79fa-467a-8c16-377aca5772a5.md) · *alphaville* (technology)
 - [Serbia and Kosovo must dial down Balkan tensions](a0da5261-a111-47a8-94bc-515a211c3826.md) · *ft*
@@ -71,11 +83,15 @@
 - [Genesis CEO exits after crypto broker took hit from Three Arrows collapse](b4226f44-d244-4cd1-a63e-997622189187.md) · *markets*
 - [Saudi Arabian student jailed for 34 years over Twitter use](55438d24-64cb-42fa-9dbb-09e90001e28c.md) · *technology*
 - [Nato seeks to ease Balkan tensions as Kosovo and Serbia warn of tough talks](37d30041-99d2-4228-a134-b0776da77a2a.md) · *ft*
+- [Back to the 80s: UK inflation hits double digits](a92ead2e-5a5e-4861-b7b0-ad5e787646d1.md) · *ft*
+- [Canadian pension giant writes off $150mn Celsius investment](67048159-82aa-4e96-bfb3-f1764f632375.md) · *markets*
 - [Scott Morrison’s ministerial grab holds lessons beyond Australia](2b01cb4f-3403-4ef5-b3de-376282b24ca2.md) · *ft-view*
 - [Bed Bath & Beyond: meme stocks are linked to fundamentals — someone else’s](e46b2dc4-53f6-4120-a827-9d53ef92b902.md) · *markets* (equities, lex)
 - [Endo/opioids: damages-laden vie with debt-laden for Chapter 11 sanctuary](d7070cd9-f7c6-4d3a-89ea-68be512d53c8.md) · *lex*
+- [UK government wins partial victory in Rwanda documents court case](6998628b-72eb-40f3-ada2-b18fcffe2bde.md) · *ft*
 - [Bank of England in line of fire over UK’s double-digit inflation](c233c60e-7d88-465a-9b8b-c35b6a5ca339.md) · *ft*
 - [Fed officials signal restrictive rates may be needed ‘for some time’](8881b6d4-76e6-46cd-9ebe-efaeffeddb98.md) · *ft*
+- [Top US health official admits ‘dramatic mistakes’ in tackling Covid](d482491f-ed0b-41fd-ab63-195cd195b082.md) · *ft*
 - [Ofgem director quits in protest at changes to price cap calculation](0341b527-0f3f-4417-b281-5f6486273b35.md) · *markets*
 - [Jim Ratcliffe declares interest in buying Manchester United](aae4029a-7f28-4b6f-92ae-20d41fad7ae8.md) · *ft*
 - [FirstFT: US and Taiwan to hold trade talks amid China tensions](e133692b-9dd9-4e95-956c-96a42e6ff208.md) · *ft*
@@ -84,10 +100,12 @@
 - [University student makes $110mn trading meme stock favourite Bed Bath & Beyond](1b21bb08-6590-49c6-8baa-5ad8c527fbcc.md) · *markets*
 - [FT Crossword: Number 17,176](6974008b-ebe4-4a86-9755-a5ff1e8a0fb0.md) · *ft*
 - [Letter: Tory leadership race has Gilbert & Sullivan echoes](1143c483-dc16-434f-adba-f78402e88872.md) · *ft*
+- [Letter: Rushdie attack exposes the weakness in UK law](22dcd9c5-ee0e-49e5-b06b-8c5f3387c0c6.md) · *ft*
 - [Letter: US climate bill aids private equity but not EV owners](d38f651f-096c-4ec8-bf04-73c247448252.md) · *ft*
 - [Letter: Court rulings on elections bolster trust in democracy](6ac33103-1c7f-40ac-a15e-5b249fae8c1e.md) · *ft*
 - [Premier League revenue set to hit £6bn on soaring value of international TV rights](c5c2e3fa-8dc4-4b2d-8f64-f92e8cef9b01.md) · *ft*
 - [Average pay for PwC’s UK partners tops £1mn for first time](4ebb8e66-d86d-4cc5-bf88-90e28170ea85.md) · *ft*
+- [Letter: Why falling birth rates are not a cause for economic concern](62181a71-1f0f-4379-a18d-3580cc560c1a.md) · *ft*
 - [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](100bb832-f0fd-4240-b02d-9d978acb1f44.md) · *ft*
 - [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](1b447252-8dcc-487e-a6a6-7e0659656a79.md) · *ft*
 - [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](209ae544-b334-4de4-b7cf-68cd12091c5e.md) · *ft*
@@ -96,16 +114,24 @@
 - [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](4a43139f-5dd7-4e83-b5fb-464338df2b08.md) · *ft*
 - [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](5968fa5f-67a5-4311-a1e0-38232e5d4750.md) · *ft*
 - [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](610486b6-61b5-40bc-9a16-dc427a3775c7.md) · *ft*
+- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](6f7d036d-a6c6-4796-beb9-e4b8685814f5.md) · *ft*
+- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](705d34a0-3786-4c16-8db6-8129483ae2fc.md) · *ft*
+- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](70c5b1ea-bec7-44f9-9fed-299160036765.md) · *ft*
 - [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](7a802a36-65b8-4639-9a1b-1798aa17f5e4.md) · *ft*
 - [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](7db56f49-d531-438d-aa48-76772377ed1b.md) · *ft*
 - [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](80c917c8-b8bb-46d1-91be-35a99a022b7e.md) · *ft*
 - [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](8bd4ad64-2c9e-4fec-a641-c3e6b821d265.md) · *ft*
 - [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](ae7ccf3e-6aa2-442a-b9c1-a025e8036ef8.md) · *ft*
+- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](bab50f1e-3c63-401b-a846-a6cad4e9e869.md) · *ft*
+- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](bca44b7f-f6a3-4dc5-b4b1-8892e6045a6a.md) · *ft*
 - [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](c3432071-a93c-40d5-9477-d7bad6ccc6ac.md) · *ft*
 - [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](c7618f0a-a8b5-4a35-9e14-9f66a5a92ccc.md) · *ft*
 - [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](cc99017e-a4c3-4ad1-acfe-3e5534d41d84.md) · *ft*
+- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](cea5451b-7610-46e2-b746-9c1812d81c73.md) · *ft*
 - [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](d3941a20-38af-483b-a1f7-9df844dcfb68.md) · *ft*
 - [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](d41b1db6-f661-4059-966f-f43b46bdcdc0.md) · *ft*
+- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](e103b129-cb3f-4a11-be8b-235df305cfcd.md) · *ft*
 - [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](e9fa4007-0925-4505-bb71-41347ef3556f.md) · *ft*
+- [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](ea46db25-615c-4b70-8f04-7e862121fb03.md) · *ft*
 - [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](fa1892fb-3f39-4108-add9-c54eab005b26.md) · *ft*
 - [Live news updates from August 18: US and Taiwan to begin trade talks, Europe forest fires destroy record hectarage](fdf1f4f1-b47a-4b60-8751-5e7cce277cb2.md) · *ft*

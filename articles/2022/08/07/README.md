@@ -1,35 +1,43 @@
 # 2022-08-07
 
-64 articles · [August 2022](../README.md)
+76 articles · [August 2022](../README.md)
 
 - [Japan has ‘once-in-lifetime’ chance to end deflation, says departing BoJ official](30873606-84ca-41bd-951a-4ab367b97978.md) · *ft*
 - [Taiwanese Apple supplier battles activists over $4bn cash pile](cc440b45-2440-4021-9d83-e010dc9709d4.md) · *technology*
 - [Brompton’s Will Butler-Adams: ‘People have no idea what goes into a product. That’s not a good thing’](f8ba3776-051a-4e05-ac01-f9ad6d628312.md) · *ft*
 - [Kyrsten Sinema is significant beneficiary of private equity lobbying machine](64305c91-c7aa-427b-adb9-7a32d74d3490.md) · *markets*
 - [Climate, war and inflation jolt reinsurers into action](cac643b3-dd22-4e85-befb-e1b8b153445b.md) · *ft*
+- [Disengaged, indifferent, deluded? Why young workers have an image problem](caf6d4a8-3118-407e-80df-221b3099ade2.md) · *ft*
 - [Five historic properties turned hot new hospitality spots](e5029cd4-28ec-4c0c-9988-0313d9a638c1.md) · *ft*
 - [EU regulator awaits trial data before decision on Covid jab targeting Omicron](9b6ef446-e735-4079-ae67-5a5a773bdfbd.md) · *ft*
 - [The end of the warehouse bubble](266b8867-e4b6-4fbe-a4b5-a332a0c13cec.md) · *ft*
 - [Monumental Angkor Wat and the lost ruins of Cambodia](7611e804-6bc6-41d0-bb74-3bf13ecc83c0.md) · *ft*
+- [US allies rattled by China’s aggressive response to Nancy Pelosi’s Taiwan visit](5462a57a-bd13-4313-b26b-9645b48a70ee.md) · *ft*
 - [Sanya lockdown traps tens of thousands of tourists in ‘China’s Hawaii’](a459c47b-765d-44ab-a5bf-d716d276a30e.md) · *ft*
 - [Travel: why airports lose your luggage](ceaa1d7b-a862-4f32-b59a-71f4111236bc.md) · *lex*
 - [Chinese aircraft simulate attack on Taiwan’s main island](be6eca07-0f57-4aa4-a6af-58cc8bdc683f.md) · *ft*
 - [US banks tout fossil fuel credentials after Republican ESG backlash](a35dc7ce-defb-4181-b528-c0b1e34e1d07.md) · *markets*
 - [Gustavo Petro sworn in as Colombia’s president in historic ceremony](fc938caf-307d-41c3-9e72-fc9ccf957484.md) · *ft*
 - [Bolsonaro bets improving Brazilian economy will be election boon](9645d6be-a7f1-4602-8bfe-c6aa8e26f086.md) · *ft*
+- [The west’s phantom energy sanctions fuel Russia’s war machine](e593ae2f-62c5-4d8a-8011-b18b6cdee5d0.md) · *markets*
+- [Merck defends tax approach against senator’s claims of avoidance](0e80b803-1c7f-4081-bcb7-4011d2f2560e.md) · *ft*
 - [Tory frontrunner Liz Truss under pressure over help on cost of living](55575091-3cff-4ca0-b3cf-379765a3607d.md) · *ft*
+- [The thirst for freedom in Belarus is unquenchable](cdfb2d90-cb81-4b8e-bbe4-3e4aca99da77.md) · *ft*
 - [Charities underpin the UK’s social safety net as cost of living crisis bites](4a1c4833-30e5-47e3-acd0-4588c83b53c0.md) · *ft*
 - [Did the UK economy contract in the second quarter?](a22b9082-ee75-4758-8592-a4c7953fcbb8.md) · *ft*
 - [Israel and Islamic Jihad announce Gaza truce](44aab156-b012-490b-92bd-0eb7f6ebdaf8.md) · *ft*
 - [The challenges for Latin America’s new left](c2c882a8-e305-4312-a62c-49f6b22e0ecb.md) · *ft-view*
+- [UK to hold national security review of £4.2bn deal for key gas network](8ea34a47-519a-457a-9a3e-dc1e19259454.md) · *ft*
 - [Next faces HMRC probe over incorrect staff payments](28192d0c-f710-4203-a558-50b5517d57eb.md) · *ft*
 - [Meet the new-gen glass artists shattering tradition](6365d99e-cdbb-44eb-bb64-4e4d6ad0547c.md) · *ft*
+- [Bank of England accused of failures on shadow banking](284c2817-f888-4e56-9cb3-e74d8e18ec9c.md) · *markets*
 - [A crucial African election arrives](5fc7b11e-145e-4f6a-8f0a-42dfa15d2438.md) · *ft*
 - [Attacks on Ukraine power plant stir concern over nuclear accident](7aae514b-2aa8-47e8-87d5-8bb038d415bb.md) · *ft*
 - [Plans to axe 91,000 UK civil servants would ‘cut public services’](95fbb2f3-51c6-449d-b79f-60b2ad170ee9.md) · *ft*
 - [US Senate passes Joe Biden’s flagship economic package](4d1e86e0-0254-4144-b784-88d963b310d5.md) · *ft*
 - [UK’s government investment fund largely backed ‘zombie businesses’](230fa1ce-9396-4316-bd9a-aacccb6f4944.md) · *ft*
 - [ECB injects billions of euros into weaker eurozone debt markets](b53f2254-9409-432a-9755-62c621e3f552.md) · *markets*
+- [Carmakers face fierce battle for lithium until 2030, warns top producer](7ca99f9f-3b67-489a-a83c-477b6b12764e.md) · *markets*
 - [FirstFT: US Senate passes Biden’s flagship economic package](d04055f6-a807-4f9e-8758-ec4ada30974a.md) · *ft*
 - [Firefighters battle inferno at Cuban oil facility](be0288dd-e034-450c-ac7a-d24b1623090b.md) · *markets*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](0604b30b-4132-4146-a0ef-e77afb485990.md) · *ft*
@@ -43,13 +51,16 @@
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](4bf5c776-7ba2-4914-a7b1-11419b4c976e.md) · *ft*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](6f32a00b-203f-472f-a719-b146cddc63d9.md) · *ft*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](72bea924-b88b-4c14-9b70-4097d5b21d48.md) · *ft*
+- [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](74e11e62-22a1-4567-8f00-1d19af487170.md) · *ft*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](76ea313e-c992-48fa-96f8-6bd28d43529b.md) · *ft*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](7d107d60-4267-4a4e-a770-fea470157bbc.md) · *ft*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](8dad13b3-dd1c-4ee0-a415-2896ec1d9c59.md) · *ft*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](9693966c-6a4a-4b10-a3be-81e82368a2a3.md) · *ft*
+- [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](a25e1aa3-5620-42c2-a1b6-857d831e0d1e.md) · *ft*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](a30951a9-2856-4547-9879-57698c6b815d.md) · *ft*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](a4f94f58-0aa9-4cdc-9e69-53cf2dcec551.md) · *ft*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](b2c6db03-48c0-4eb4-b7d0-fce59ce64970.md) · *ft*
+- [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](bf55dce9-22d4-45d7-a5d5-97922c57e560.md) · *ft*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](c8dcedd2-d82c-4fda-8690-4aad19b4cfc7.md) · *ft*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](c9d8a36d-0e15-43f4-9ea5-68982c6298df.md) · *ft*
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](cfd00cb2-6b00-4a04-a307-cbe5fe4b339d.md) · *ft*
@@ -65,4 +76,5 @@
 - [Live news updates from August 8: China continues military drills around Taiwan, Falling tech stocks send SoftBank to $23.3bn loss](ff04e41d-866e-480c-a452-9c00c553d85a.md) · *ft*
 - [Letter: Inflation ‘wheeze’ would push us into a spiral](0eeb265e-efa5-4277-b47e-98904b35b829.md) · *ft*
 - [Letter: Group of UK economists should be diverse](280fea41-5afe-46de-97cc-c835c1aaf8b9.md) · *ft*
+- [Letter: Here’s an elegant way to promote price restraint](e2ab3ed7-1d37-4c8c-b249-570853f753f0.md) · *ft*
 - [FT Crossword: Number 17,167](a08535b1-693d-437f-875e-ceba69887db5.md) · *ft*

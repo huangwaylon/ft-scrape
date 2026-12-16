@@ -1,6 +1,6 @@
 # 2022-07-28
 
-143 articles · [July 2022](../README.md)
+159 articles · [July 2022](../README.md)
 
 - [Letter: Italians can use polls to decide on the euro](c22c87a4-0db5-4482-bba0-a52235191907.md) · *ft*
 - [NHS facing chronic staff shortage](d5b4d3f9-4093-47d7-8314-b423f513bb57.md) · *ft*
@@ -15,6 +15,7 @@
 - [Letter: Debt markets must pay attention to corruption](2e0b93c1-74bc-4e81-8c08-3596ee83769f.md) · *ft*
 - [Letter: Time to let talent speak for itself in western democracies](59c76349-8083-4bdc-85cb-61a1469ce673.md) · *ft*
 - [How social media platforms put profits before people](4882f563-8eec-4adf-8a10-7ada29d92546.md) · *technology*
+- [Bring back the landline](a1acf56c-0b3a-4a0b-ab49-a185c05a325f.md) · *technology*
 - [The maximalist world of Lisa Corti](eb448105-30fd-402d-8e85-95685bd650cf.md) · *ft*
 - [Italian companies braced for more political uncertainty](869242c1-2af0-422c-93db-e5a8d429d8c1.md) · *ft*
 - [Six quick fixes to brighten your week](bea60c19-e424-4768-949a-171fb15b506d.md) · *ft*
@@ -47,6 +48,7 @@
 - [Barclays’ profit halves after misconduct provisions wipe out trading gains](2b5de0c3-0870-4c9a-9cc3-7e48287141d4.md) · *ft*
 - [Anglo American warns on investment threat to energy transition](b95c2d8d-6702-4590-b718-167f3022c1bd.md) · *ft*
 - [BAE and Babcock defy supply woes and inflation as profits rise](da909028-37c6-4081-b465-b90fda8c4f85.md) · *ft*
+- [FirstFT quiz: the week in news](b59d2bbb-6c25-49b2-ba7a-8161782a94e1.md) · *ft*
 - [Stellantis hits record profits but warns on economic clouds](f52595aa-fe7f-48bd-9d9e-be288dc5c9f4.md) · *ft*
 - [Diageo sales rise as drinkers celebrate with premium spirits](0c33b926-a9a0-4ce3-bac7-b19ba3f0db71.md) · *ft*
 - [The myth of chip resilience and a homesick Alibaba](1a89efd9-282a-4c56-85d2-1d8a213657b5.md) · *technology*
@@ -71,29 +73,41 @@
 - [JetBlue agrees to buy Spirit Airlines for $7.6bn](703fa432-44a9-433f-a462-1fd4fc42ef20.md) · *ft*
 - [Inflation is a friend of your trend](5d55b053-bd2a-450c-8f78-ed4e17b39892.md) · *alphaville*
 - [The Last Revolutionaries — the political trial that changed France](bfe93ab5-a65c-4091-bc38-ab5d5618b83a.md) · *ft*
+- [Saudi crown prince in Paris visit to boost credentials](949b1a61-1a52-448c-88f9-78f64eb7a5e7.md) · *markets*
 - [Inheritance tax receipts jump 14% in UK to £6.1bn](e6ad4ef2-5864-435c-bed7-b9c8cdae174d.md) · *ft*
+- [China property: $150bn is not enough to lift sector out of its slump](1436181d-9140-4194-97e6-454f012822f5.md) · *lex*
 - [Barclays: narrative buried under brain-frying numbers, by Jove](09fb4faa-f764-477a-9c77-4822784f696a.md) · *lex*
+- [A new voice reflects the shake-up in French politics](0840c823-37a1-4c15-90ff-17f08f59c995.md) · *ft*
 - [Five homes for sale in the Peloponnese](71324098-1f26-47db-b97d-18898dab43d0.md) · *ft*
 - [Fake news causes an erectile dysfunction pill maker to go vertical](53bc63ef-c911-45f3-bf4c-9e600eca5c78.md) · *alphaville* (markets, equities)
+- [Spanish unemployment rate falls to lowest level since 2008](c4209145-a1f7-440c-8578-b3fc31d2814e.md) · *ft*
 - [Fire of Love film review — volcano love story is one of the year’s best](c0a5ee3c-45bc-4187-b0ad-deb1819ea372.md) · *ft*
+- [Thirteen Lives — Ron Howard’s sober telling of the 2018 Thai cave rescue](1da829c8-db8a-428c-984e-a48b1d838034.md) · *ft*
 - [Hit the Road — Iranian crowdpleaser given new meaning by actual events](a9fd371e-f2de-4dcf-b251-eb13cdf262e9.md) · *ft*
 - [Joyride — Olivia Colman bickers and bonds with a teenage carjacker](ec8367f6-c670-401a-9352-22c7665d76f1.md) · *ft*
 - [Would prime minister Truss carry on playing chicken with the EU?](6a28c9fb-5eb4-404c-8f76-65978abef7d9.md) · *ft*
 - [Tory rivals should spend less and reform creaking Britain more](8efd8261-8ef2-4734-a58f-3ee5364347aa.md) · *ft*
 - [Italian long-term borrowing costs stuck near eight-year highs](f564c585-f27d-46e2-9f70-35ff981171d5.md) · *markets*
+- [Congress passes $280bn Chips and Science Act](d1e5bb5d-da09-488b-8430-a05d8016a95f.md) · *technology*
 - [JetBlue: smells like deal Spirit](646fcb93-e578-4fcd-bd0f-246797d1bd0d.md) · *lex*
 - [There’s no such thing as r-star](d9815b13-cb62-452c-9679-e63198c5dbbf.md) · *alphaville*
 - [Meta’s existential risks mount](6ba3fa7b-502c-443d-94e5-1c785bb9b078.md) · *technology*
+- [German inflation hits 8.5% as food prices jump](ee39b164-d6d6-402e-a6af-a1b26e918cfe.md) · *ft*
+- [America’s pension promises will go unmet without sweeping reform](998c818a-c136-4e09-9d23-ffa0218eb415.md) · *gillian-tett*
+- [Starmer faces down UK union criticism over shadow minister’s sacking](c67328f3-24e4-4f60-888a-1fa7c9b9ed84.md) · *ft*
 - [Xi warns Biden not to ‘play with fire’ ahead of potential Taiwan trip by Nancy Pelosi](c8fc6efa-5429-4873-92c0-aae1134c7a14.md) · *ft*
 - [Biden’s Lazarus-like opportunity](ace41d28-8ec7-494b-832d-1e1b51a305ba.md) · *ft*
+- [Strike action threatens to shut down UK’s biggest container port](09ff2562-1a36-4390-95c3-c69dbe4b777c.md) · *ft*
 - [Vivendi offers to spin off book publisher Editis in regulatory battle](036a9f9f-8bf2-4b70-b6a8-2769fb4b40d5.md) · *ft*
 - [What Bangladesh can teach others about development](9022be83-8a52-4b95-a213-951ecfb8335d.md) · *ft*
 - [Tory candidates need to offer a prescription for NHS ills](5e10ea05-c239-4ac6-a130-d3af5aa95fa3.md) · *ft-view*
+- [Meta meets macro headwinds](8df1843c-5afa-4b9f-b4f2-9abfd733774a.md) · *technology*
 - [UK banks handed £352mn by government to cover Covid loan losses](c1a6f056-409d-4872-bc16-e043bad70720.md) · *ft*
 - [Hard-fought deal reached on cutting Irish farms’ greenhouse emissions](ce6433a2-7756-498e-b26a-c4c0fc3050ed.md) · *ft*
 - [US Senate spending bill takes aim at prized tax break of buyout bosses](4f79272a-72d6-4382-b93a-2e91298f57c8.md) · *markets*
 - [EY set to record global revenues of $45.4bn as talks over split drag on](762a5863-9fb9-47f5-9bd1-d16718835409.md) · *markets*
 - [Apple ekes out revenue growth on iPhone sales and services](3892fd43-d03c-4c5b-9012-d2a64f94c103.md) · *technology*
+- [Amazon’s strong revenue and guidance reassure Wall Street](911f7a71-72ed-4c26-8a07-932832ffff4d.md) · *ft*
 - [Intel cuts outlook after reporting unexpected drop in revenue](f43eccee-09ea-46f8-b2ff-bba7f2f305ce.md) · *technology*
 - [FirstFT: Biden celebrates rare legislative success](e60e6048-247e-49cc-a5e7-be13db2761e1.md) · *ft*
 - [Liz Truss rejects windfall tax on energy sector as Rishi Sunak denies backtracking on VAT](3867ad2d-bc04-46b9-89de-5995a346e0a1.md) · *ft*
@@ -142,6 +156,8 @@
 - [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](fe44c0bd-8f18-4cf1-aabe-a9ea33c27a68.md) · *ft*
 - [FT Crossword: Number 17,159](a70c64cc-a475-4d50-a5c8-8925db698095.md) · *ft*
 - [Luxury Bentley models drive profits higher as buyers splash out](4b0563c6-3ba6-409f-854b-c81f67dd5169.md) · *ft*
+- [Letter: Brexit exposes delusions over border control](0b807aad-e5ac-4e1f-a215-aeb50b0358ab.md) · *ft*
 - [Letter: Emerging markets are people, not just numbers](9789b496-c31f-4f5d-a98d-af80c3ba7bb8.md) · *ft*
 - [Letter: UK needs more innovative equity investment policies](aa6522b3-1749-4207-813d-efad74b63ff1.md) · *ft*
+- [First genetic treatment for inherited heart disease receives £30mn funding](c56ef54c-b0e4-47aa-95b7-1e960c0ac480.md) · *ft*
 - [Letter: ECB has to avoid mislabelling and own up to its TPI agenda](211c0b48-f649-4ed0-8639-8e3b864179b7.md) · *ft*

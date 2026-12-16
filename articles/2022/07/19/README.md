@@ -1,6 +1,6 @@
 # 2022-07-19
 
-156 articles · [July 2022](../README.md)
+157 articles · [July 2022](../README.md)
 
 - [South-east Asian currencies weather market storm better than international peers](762311a7-a2b4-45a6-9fca-7fc0d955cd4b.md) · *markets*
 - [Labour shortage threatens Australia’s post-pandemic resurgence](a39bea1f-ed87-45c4-a762-b59121115e9f.md) · *ft*
@@ -58,6 +58,7 @@
 - [Tobias Ellwood hit by Tory sanction after missing confidence vote](5a43a25e-2f29-4ca9-b731-0ca65f5e7bfa.md) · *ft*
 - [UK public services under strain as temperature tops 40C](3aa3ec99-33e6-4baf-9478-ac4e4560520b.md) · *ft*
 - [Semiconductors: US subsidy vote more about fate of Chinese chipmakers](349a53c2-2b0a-4f79-be68-6ed2f976aaa7.md) · *lex* (technology)
+- [ECB to discuss ending negative rates with 50 basis point move](160e24da-946e-4652-a69c-369fa3b68172.md) · *ft*
 - [German energy rationing debate pits consumers against industry](619946ac-94b9-4d93-bc7f-d458dfc8b39a.md) · *ft*
 - [Heroes of abstract art at the Fondation Maeght challenge tyranny and turmoil — review](aa72cdf8-80f0-4dd5-8929-a279c1edab40.md) · *ft*
 - [Six defining questions of the energy crisis](37390d57-25f7-48cb-8350-02825897f85e.md) · *markets*

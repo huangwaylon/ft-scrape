@@ -1,6 +1,6 @@
 # 2022-08-05
 
-114 articles · [August 2022](../README.md)
+118 articles · [August 2022](../README.md)
 
 - [Didi fears further retribution from China’s regulators](5396f19c-af43-4f8f-8849-26a8218ac9fb.md) · *technology*
 - [‘Financial monsters’: China’s bad banks complicate property crisis](261b87c3-2eba-42d5-ac7a-f7c3f8bbd7d8.md) · *ft*
@@ -61,6 +61,7 @@
 - [‘Grotesque greed’ — but are energy windfall taxes the answer?](47d55d0e-a967-46ed-b26b-578fb2d87dd5.md) · *markets*
 - [Hip-hop heavyweights Danger Mouse and Black Thought on new album Cheat Codes and the lure of London](3abaf566-dcbd-4eaf-98a7-52da26261592.md) · *ft*
 - [FT Weekend Quiz solutions](43bd0523-cdc9-4c16-95d3-ddcbae6b45b6.md) · *ft*
+- [Could co-living ease the UK countryside’s housing crisis?](01f90fa6-4fb2-4191-89cc-d84c3337b8ce.md) · *ft*
 - [FT Weekend Quiz: love-in-a-mist, Michael Jackson and Lord Bryon](3f7e0604-e8e3-4a61-b8a1-7b84f05744be.md) · *ft*
 - [FT Weekend Magazine Crossword Number 601](7c872870-f6bb-45ec-bf39-45d7b52ed43d.md) · *ft*
 - [Nazanin Zaghari-Ratcliffe: ‘I don’t know how I survived’](ca2e1e3b-06ab-46bf-9666-dcaada73f6a1.md) · *ft*
@@ -76,6 +77,7 @@
 - [Can a new prime minister save the Tories? Tell us your views](009e2b12-9158-44e6-85bb-5ab4d13fdaa9.md) · *ft*
 - [DR Congo criticises Rwanda after report claims its troops are backing rebels](2045ffc9-fbbf-4c80-876e-d4dcd8c23baa.md) · *ft*
 - [The Lex Newsletter: the prang’s the thang](f6183767-271b-45fe-b2a2-4e6f40ce1302.md) · *lex*
+- [Which plants best resist high temperatures?](0645118c-9788-43bc-93c8-70938f7b7859.md) · *ft*
 - [Are you a UK expat thinking of returning home?](28488d12-c4f2-4c4c-be26-e491a1ee37ff.md) · *ft*
 - [Bank of England: Trussonomics could be costly for investors](06cce86b-7f6f-40e8-befd-896efdba7b4c.md) · *lex*
 - [Managers accept 4% pay rise as Network Rail seeks to blunt UK strikes](e2fc498d-48ef-4bf2-8a21-123739984648.md) · *ft*
@@ -101,9 +103,11 @@
 - [Liz Truss: how the Thatcher era shapes her vision of radical reform](152398c4-490a-4376-a695-d0d347e44ab0.md) · *ft*
 - [SEC crypto clampdown puts digital asset industry on notice](ae0b0918-885d-482c-99b6-c7de9dc67f48.md) · *markets*
 - [World’s biggest fine wine trader toasts rising sales as consumers seek to hedge against inflation](99fd5338-44ef-49dc-b8bc-c8c5710e1c8d.md) · *ft*
+- [Letter: Top tip to avoid the hassle of lost luggage: don’t fly](09c652e2-75b1-41c9-84ae-1faeb1ac0839.md) · *ft*
 - [Letter: Truss bends it like Revie?](85554b34-fd6a-4fba-9aeb-1bb09b33f14e.md) · *ft*
 - [Letter: Singapore is not alone in capital punishment laws](417d033e-a934-4b4c-ab74-904b4543e6e4.md) · *ft*
 - [Letter: Groundhog day](a13829f4-1cf2-4445-a100-85b9eaa2a541.md) · *ft*
+- [Letter: Boost grid capacity by building local markets](0a32e4f9-fcc8-4548-940f-c87c97155bff.md) · *ft*
 - [Letter: It wouldn’t take a lot to rattle China’s economy](d29fa970-a6cc-473a-a5c8-c8bb190d1a51.md) · *ft*
 - [Letter: Recipe book sheds more light on Nazi-era theft](4e6c244d-2d74-460d-a17e-b12328bfbcdd.md) · *ft*
 - [Letter: Why Aristotle would have turned his nose up](ddc0a912-f11a-48cd-93c9-e9f975f75108.md) · *ft*
