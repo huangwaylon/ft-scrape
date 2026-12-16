@@ -1,6 +1,6 @@
 # 2026-12-16
 
-59 articles · [December 2026](../README.md)
+63 articles · [December 2026](../README.md)
 
 - [Asia’s capex supercycle lives on](a03a4ada-a26b-45c3-95d0-6897f04f2c84.md) · *world*
 - [Every UK household to pay £150 levy to fund the BBC](93285e9e-72e3-44ca-87a7-adbd441e958f.md) · *world*
@@ -61,3 +61,7 @@
 - [BBC told to move HQ out of London as part of new funding deal](bf291329-7b4b-4006-a3e6-db7f63e80e5e.md) · *world*
 - [AI build-out ‘more than twice as expensive as the telecoms bubble’](006386b2-a53a-4d03-9504-eed5fc8b60a7.md) · *world*
 - [Alleged conman inserted himself into US-Iran talks](219b5814-aafc-4874-9586-4adc6dd5df82.md) · *home*
+- [Where is France’s ‘Lisnardmania’ going to lead?](b853c508-895f-48eb-9dff-b79d9cacdfc4.md) · *world*
+- [AI filmmaking risks turning us into passive consumers of culture](adfd5c18-2b99-441b-b0bb-89333424f5de.md) · *opinion*
+- [How Andy Burnham’s £150 levy could leave the BBC richer but more divisive](e4715f80-4342-45b8-a383-0fe4e5ed00e0.md) · *world*
+- [Imperial Brands gets fresh £28.5bn takeover offer](2e267d3d-3db7-41cc-80b6-24e12e50a836.md) · *world*

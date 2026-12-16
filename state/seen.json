@@ -1435,5 +1435,37 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "2e267d3d-3db7-41cc-80b6-24e12e50a836": {
+    "firstSeen": "2026-12-16T16:34:23.724Z",
+    "feed": "world",
+    "title": "Imperial Brands gets fresh £28.5bn takeover offer",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "e4715f80-4342-45b8-a383-0fe4e5ed00e0": {
+    "firstSeen": "2026-12-16T16:34:23.724Z",
+    "feed": "world",
+    "title": "How Burnham’s £150 levy could leave the BBC richer but more divisive",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "b853c508-895f-48eb-9dff-b79d9cacdfc4": {
+    "firstSeen": "2026-12-16T16:34:23.724Z",
+    "feed": "world",
+    "title": "Where is France’s ‘Lisnardmania’ going to lead?",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "adfd5c18-2b99-441b-b0bb-89333424f5de": {
+    "firstSeen": "2026-12-16T16:34:23.724Z",
+    "feed": "opinion",
+    "title": "AI filmmaking risks turning us into passive consumers of culture",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
