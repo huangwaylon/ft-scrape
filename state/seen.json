@@ -230,9 +230,9 @@
   },
   "87b6050f-ad26-45c4-859d-98ab80e9c55d": {
     "firstSeen": "2026-12-15T13:04:45.856Z",
-    "feed": "world",
+    "feed": "companies",
     "title": "India’s top court asks government for Air India crash report",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -246,9 +246,9 @@
   },
   "9dee9393-969e-438e-bc1d-5d38dcf11190": {
     "firstSeen": "2026-12-15T13:04:45.856Z",
-    "feed": "world",
+    "feed": "markets",
     "title": "US probes food and agricultural producers over surging prices",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -318,9 +318,9 @@
   },
   "afccdd30-4dc7-4f22-91e4-2749d60fc13e": {
     "firstSeen": "2026-12-15T13:04:45.856Z",
-    "feed": "world",
+    "feed": "technology",
     "title": "South Korea takes on ChatGPT with its own free AI service",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -351,16 +351,16 @@
   "20c8b381-cea0-4ad4-b26b-02fd89c126af": {
     "firstSeen": "2026-12-15T13:56:37.394Z",
     "feed": "home",
-    "title": "G20: Trump says he will discuss AI ‘guardrails’ with China’s Xi",
-    "ok": false,
+    "title": "Trump says Zelenskyy should resign to secure peace in Ukraine",
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
   "37fa2e9c-9074-439f-bc87-785448890f1d": {
     "firstSeen": "2026-12-15T13:56:37.394Z",
-    "feed": "home",
+    "feed": "companies",
     "title": "BP to shrink oil output in chief O’Neill’s strategy overhaul",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -376,7 +376,7 @@
     "firstSeen": "2026-12-15T13:56:37.394Z",
     "feed": "technology",
     "title": "Masa Son’s AI stress test",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -392,7 +392,7 @@
     "firstSeen": "2026-12-15T13:56:37.394Z",
     "feed": "companies",
     "title": "Armani nears stake sale deal valuing group at up to €5.5bn",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -400,7 +400,7 @@
     "firstSeen": "2026-12-15T13:56:37.394Z",
     "feed": "companies",
     "title": "Europe’s power solidarity put to the test",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -424,7 +424,7 @@
     "firstSeen": "2026-12-15T13:56:37.394Z",
     "feed": "technology",
     "title": "Hargreaves Lansdown delays plans for new ‘Platinum’ service after hack",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -440,7 +440,7 @@
     "firstSeen": "2026-12-15T14:58:21.962Z",
     "feed": "world",
     "title": "UK government scraps low-emissions hydrogen target",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -456,7 +456,7 @@
     "firstSeen": "2026-12-15T14:58:21.962Z",
     "feed": "world",
     "title": "Thames Water falls behind on critical infrastructure upgrades",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -464,7 +464,7 @@
     "firstSeen": "2026-12-15T14:58:21.962Z",
     "feed": "world",
     "title": "Punting on a Santa rally?",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -472,7 +472,7 @@
     "firstSeen": "2026-12-15T14:58:21.962Z",
     "feed": "world",
     "title": "UK state pension may be too low due to pay data errors",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -488,15 +488,15 @@
     "firstSeen": "2026-12-15T16:56:11.219Z",
     "feed": "companies",
     "title": "Italian judge censured for using AI to help write rulings",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
   "0310604e-8473-45c9-a5a6-9ad4ee3adf57": {
     "firstSeen": "2026-12-15T16:56:11.219Z",
-    "feed": "home",
+    "feed": "companies",
     "title": "Nvidia’s weak governance should act as a warning",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -504,7 +504,7 @@
     "firstSeen": "2026-12-15T17:56:41.473Z",
     "feed": "companies",
     "title": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -528,7 +528,7 @@
     "firstSeen": "2026-12-15T20:05:33.629Z",
     "feed": "home",
     "title": "Trump’s Triumphal Arch is a matter of life or death, administration says",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -536,7 +536,7 @@
     "firstSeen": "2026-12-15T20:05:33.629Z",
     "feed": "world",
     "title": "Giorgia Meloni’s government dilutes unpopular ‘exit tax’",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -544,7 +544,7 @@
     "firstSeen": "2026-12-15T20:05:33.629Z",
     "feed": "world",
     "title": "Argentine ‘WWIII refuge’ owners buy one of country’s largest estates",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -552,7 +552,7 @@
     "firstSeen": "2026-12-15T20:05:33.629Z",
     "feed": "world",
     "title": "How Africa could grow faster",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -560,7 +560,7 @@
     "firstSeen": "2026-12-15T20:05:33.629Z",
     "feed": "home",
     "title": "If the AI boom is going to unravel, now would be a good time",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -576,7 +576,7 @@
     "firstSeen": "2026-12-15T21:05:37.025Z",
     "feed": "world",
     "title": "Nigeria conducting ‘witch-hunt’ against ex-petroleum minister, UK court told",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -592,7 +592,7 @@
     "firstSeen": "2026-12-15T21:05:37.025Z",
     "feed": "technology",
     "title": "Has Japan missed a chance to create a chip industry champion?",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -600,7 +600,7 @@
     "firstSeen": "2026-12-15T21:05:37.025Z",
     "feed": "technology",
     "title": "AJ Bell hit by cyber attack",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -608,7 +608,7 @@
     "firstSeen": "2026-12-15T22:13:51.904Z",
     "feed": "home",
     "title": "UN readies caretaker secretary-general after election deadlock",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -616,7 +616,7 @@
     "firstSeen": "2026-12-15T22:13:51.904Z",
     "feed": "world",
     "title": "FirstFT: Trump and Xi cap G20 with fourth meeting of 2026",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -624,7 +624,7 @@
     "firstSeen": "2026-12-15T22:13:51.904Z",
     "feed": "companies",
     "title": "We wish you a miserable Christmas",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -632,7 +632,7 @@
     "firstSeen": "2026-12-15T23:00:20.327Z",
     "feed": "home",
     "title": "Border patrol agent charged with murder over Minneapolis shooting",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -640,7 +640,7 @@
     "firstSeen": "2026-12-15T23:00:20.327Z",
     "feed": "technology",
     "title": "Billionaires face a backlash in America. Will that influence judges?",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -648,7 +648,119 @@
     "firstSeen": "2026-12-15T23:58:04.875Z",
     "feed": "technology",
     "title": "AI-powered hacking tools behind recent surge in attacks",
-    "ok": false,
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "93285e9e-72e3-44ca-87a7-adbd441e958f": {
+    "firstSeen": "2026-12-16T01:14:43.568Z",
+    "feed": "world",
+    "title": "Every UK household to pay £150 levy to fund the BBC",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "a03a4ada-a26b-45c3-95d0-6897f04f2c84": {
+    "firstSeen": "2026-12-16T01:14:43.568Z",
+    "feed": "world",
+    "title": "Asia’s capex supercycle lives on",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "f9807439-ae99-4d63-9994-a32091a36a31": {
+    "firstSeen": "2026-12-16T01:14:43.568Z",
+    "feed": "technology",
+    "title": "Russian spies attacked UK energy sector this summer, says Burnham",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "4c3e92a9-8373-4b33-b30b-1f974cab3d06": {
+    "firstSeen": "2026-12-16T01:14:43.568Z",
+    "feed": "technology",
+    "title": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "d465f39d-13d1-492d-8e24-7030dde260b0": {
+    "firstSeen": "2026-12-16T01:14:43.568Z",
+    "feed": "technology",
+    "title": "Key Nvidia China partner cuts financing for chip purchases",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "82fca8ee-ecdf-4170-a78f-896cda73e5d0": {
+    "firstSeen": "2026-12-16T01:14:43.568Z",
+    "feed": "technology",
+    "title": "Australia’s biggest retailer takes $117mn sales hit from cyber attacks",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "48d84e6f-cca5-4280-96c1-056009da5b46": {
+    "firstSeen": "2026-12-16T01:14:43.568Z",
+    "feed": "markets",
+    "title": "How governments finance themselves at stale prices",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "e19a5cff-e247-4a2f-abde-8952abe9addb": {
+    "firstSeen": "2026-12-16T01:14:43.568Z",
+    "feed": "markets",
+    "title": "Australian central bank sells almost half its gold reserves",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "0425a13e-1361-4278-a3fd-98d20500cc38": {
+    "firstSeen": "2026-12-16T01:14:43.568Z",
+    "feed": "markets",
+    "title": "UK ‘regulating a world which doesn’t exist any more’ after blocking £2bn merger",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "d5b1dfb6-aea2-4bda-b8f3-ec628a3b488a": {
+    "firstSeen": "2026-12-16T01:14:43.568Z",
+    "feed": "markets",
+    "title": "Caribbean leader alleges ‘hysteria’ over bitcoin investor’s libertarian enclave",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "fb4051ac-8f6f-4e57-bcc3-42f17c1594b7": {
+    "firstSeen": "2026-12-16T01:14:43.568Z",
+    "feed": "markets",
+    "title": "The factors driving ‘le spread’ ahead of French elections",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "037f5b13-df26-45b1-9aa7-25bf8c6d3588": {
+    "firstSeen": "2026-12-16T01:14:43.568Z",
+    "feed": "markets",
+    "title": "Scotland’s financial sector seeks to return to the top table",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "02b92c7f-ef98-4ad1-bab0-3e2b2e48c10a": {
+    "firstSeen": "2026-12-16T01:14:43.568Z",
+    "feed": "markets",
+    "title": "How Melrose might wring more out of its private equity suitors",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "b7c1b001-e551-4887-91d2-f6bb9dc57a13": {
+    "firstSeen": "2026-12-16T01:14:43.568Z",
+    "feed": "markets",
+    "title": "UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally",
+    "ok": true,
     "barrier": null,
     "attempts": 0
   }
