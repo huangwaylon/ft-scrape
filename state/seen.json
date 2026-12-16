@@ -1307,5 +1307,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "8f7c6853-e74d-4477-9e65-6ca472567bea": {
+    "firstSeen": "2026-12-16T11:34:17.136Z",
+    "feed": "world",
+    "title": "Ten-year plan will propose spending cuts, says Burnham",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

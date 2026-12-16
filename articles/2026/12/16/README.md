@@ -1,6 +1,6 @@
 # 2026-12-16
 
-43 articles · [December 2026](../README.md)
+44 articles · [December 2026](../README.md)
 
 - [Asia’s capex supercycle lives on](a03a4ada-a26b-45c3-95d0-6897f04f2c84.md) · *world*
 - [Every UK household to pay £150 levy to fund the BBC](93285e9e-72e3-44ca-87a7-adbd441e958f.md) · *world*
@@ -45,3 +45,4 @@
 - [Turmoil at Japan’s Nidec deepens after PwC refuses to sign off accounts again](29b1a4a5-e0ce-4978-ac46-d9e2cce3b45c.md) · *world*
 - [The challenge for the political centre](cda8b251-f888-48fc-b445-189fae851d06.md) · *world*
 - [Indonesia raises interest rates for fifth time this year](bf250e74-7381-4e5f-b029-86b3e13cf5e0.md) · *world*
+- [Ten-year plan will propose spending cuts, says Burnham](8f7c6853-e74d-4477-9e65-6ca472567bea.md) · *world*
