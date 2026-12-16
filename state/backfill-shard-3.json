@@ -101,196 +101,172 @@
     "title": "Anthropic’s rocketing IPO"
   },
   "2c8ebea3-f202-44b6-8319-e7a466c51981": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:47:02.179Z",
+    "at": "2026-12-16T01:44:25.067Z",
     "section": "unhedged",
-    "title": "Making the US dollar great again",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Making the US dollar great again"
   },
   "12d927a9-98b1-40b9-8f75-01fb56a693d1": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:50:00.626Z",
+    "at": "2026-12-16T01:44:44.622Z",
     "section": "markets",
-    "title": "Nasdaq 100 sinks 2.7% in gloomy start to pivotal week for AI trade",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Nasdaq 100 sinks 2.7% in gloomy start to pivotal week for AI trade"
   },
   "4a6a3465-69b2-4c7b-ac77-fc9d7d6b862f": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:52:57.131Z",
+    "at": "2026-12-16T01:45:05.517Z",
     "section": "alphaville",
-    "title": "New bond revealed",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "New bond revealed"
   },
   "1f76f0b0-96c6-41de-9725-9051545d32af": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:55:53.548Z",
+    "at": "2026-12-16T01:45:49.511Z",
     "section": "unhedged",
-    "title": "Value Nvidia, not Huang",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Value Nvidia, not Huang"
   },
   "49994b9f-8d9d-4af7-aefa-bb36bd23fbd0": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:58:50.025Z",
+    "at": "2026-12-16T01:45:55.833Z",
     "section": "alphaville",
-    "title": "The present state of US financial enforcement",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "The present state of US financial enforcement"
   },
   "92eb0eca-aee8-45af-b336-7a9a20da0a64": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:01:51.442Z",
+    "at": "2026-12-16T01:46:16.317Z",
     "section": "equities",
-    "title": "Growth investing or gambling?",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Growth investing or gambling?"
   },
   "9b79e9f6-4805-4299-bf76-1743ac258054": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:04:47.834Z",
+    "at": "2026-12-16T01:46:23.320Z",
     "section": "markets",
-    "title": "Trump’s fossil fuel drive comes as war prompts energy security worries",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Trump’s fossil fuel drive comes as war prompts energy security worries"
   },
   "0ecbc732-4d5a-4a3e-97aa-86d19285bcf8": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:07:44.247Z",
+    "at": "2026-12-16T01:46:37.239Z",
     "section": "markets",
-    "title": "Lex. Single-stock perps look like pointiest horn of a bull market",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Lex. Single-stock perps look like pointiest horn of a bull market"
   },
   "68bcba57-0575-44ee-80f4-2e5ea23a431e": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:10:44.723Z",
+    "at": "2026-12-16T01:46:50.799Z",
     "section": "markets",
-    "title": "Anthropic bankers prepare to increase IPO valuation to $1.5tn or more",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Anthropic bankers prepare to increase IPO valuation to $1.5tn or more"
   },
   "798a6321-41e3-407b-9b6d-e4521111208d": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:13:41.235Z",
+    "at": "2026-12-16T01:46:57.427Z",
     "section": "markets",
-    "title": "Nvidia shares down as Huang affair scandal deepens",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Nvidia shares down as Huang affair scandal deepens"
   },
   "07bdb58c-4557-4def-b8cb-db9be304fd72": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:16:37.705Z",
+    "at": "2026-12-16T01:47:04.547Z",
     "section": "markets",
-    "title": "Oil falls below $90 as Trump pulls back from threat to strike Iran",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Oil falls below $90 as Trump pulls back from threat to strike Iran"
   },
   "efe9653b-6802-485e-8eae-97fa2e6df770": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:19:34.147Z",
+    "at": "2026-12-16T01:47:33.213Z",
     "section": "equities",
-    "title": "Investors pile into defensive stocks amid fears AI bull market may be over",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Investors pile into defensive stocks amid fears AI bull market may be over"
   },
   "3a70a224-6d6c-4480-bd14-241fe3f6a987": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:22:30.543Z",
+    "at": "2026-12-16T01:48:22.802Z",
     "section": "markets",
-    "title": "‘De-extinction’ start-up Colossal accuses ex-staffer of stealing secrets",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "‘De-extinction’ start-up Colossal accuses ex-staffer of stealing secrets"
   },
   "eab3c04c-421a-42fe-af5e-b3a9d5530da6": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:25:27.053Z",
+    "at": "2026-12-16T01:48:49.993Z",
     "section": "alphaville",
-    "title": "FTAV’s Friday charts quiz",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "FTAV’s Friday charts quiz"
   },
   "41f0e298-42f9-4bb5-8a48-090db4d493ef": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:28:23.469Z",
+    "at": "2026-12-16T01:49:52.415Z",
     "section": "markets",
-    "title": "AI cyber breach of a bank is a matter of when, not if",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "AI cyber breach of a bank is a matter of when, not if"
   },
   "d0ab9542-8542-4357-a534-ddbdd1a9678d": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:31:19.936Z",
+    "at": "2026-12-16T01:50:20.316Z",
     "section": "markets",
-    "title": "Oil price extends decline to $103",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Oil price extends decline to $103"
   },
   "8c190868-18ae-4271-adc7-ad7662e9ac9b": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:34:16.496Z",
+    "at": "2026-12-16T01:50:55.833Z",
     "section": "alphaville",
-    "title": "And the FTAV chart quiz winner is . . .",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "And the FTAV chart quiz winner is . . ."
   },
   "f81e73d7-6ebe-47d8-b42b-47d4d2345fb1": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:37:13.028Z",
+    "at": "2026-12-16T01:51:08.511Z",
     "section": "alphaville",
-    "title": "FTAV’s further reading",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "FTAV’s further reading"
   },
   "6e99dc59-8bd0-4c5c-8186-f6ceed04233a": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:40:09.600Z",
+    "at": "2026-12-16T01:51:21.917Z",
     "section": "markets",
-    "title": "AI mania can’t survive higher interest rates",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "AI mania can’t survive higher interest rates"
   },
   "8d03cff5-3ed0-44c7-840b-b8414b1248bc": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:43:06.094Z",
+    "at": "2026-12-16T01:51:42.174Z",
     "section": "alphaville",
-    "title": "A half-dozen Halloween charts to haunt and horrify investors",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "A half-dozen Halloween charts to haunt and horrify investors"
   },
   "b6fe5be5-b508-4fe5-b705-955ae77f208b": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:46:02.570Z",
+    "at": "2026-12-16T01:51:56.523Z",
     "section": "markets",
-    "title": "NYSE owner’s tokenised stock plan hits hurdle as big companies object",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "NYSE owner’s tokenised stock plan hits hurdle as big companies object"
   },
   "65d84258-7b04-4064-ab76-6610bd522d65": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:48:59.031Z",
+    "at": "2026-12-16T01:52:23.607Z",
     "section": "unhedged",
-    "title": "The Fed plays for time (but doesn’t have much)",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "The Fed plays for time (but doesn’t have much)"
   },
   "a5e6aaa1-2870-45a3-a33f-c3745a05551a": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:51:55.500Z",
+    "at": "2026-12-16T01:52:29.852Z",
     "section": "alphaville",
-    "title": "FTAV’s further reading",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "FTAV’s further reading"
   },
   "8868926c-3ee2-45e8-9705-0cb195fcc493": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:54:52.106Z",
+    "at": "2026-12-16T01:52:58.257Z",
     "section": "markets",
-    "title": "DWS to honour just 10% of redemption requests at flagship property fund",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "DWS to honour just 10% of redemption requests at flagship property fund"
   },
   "9aa4549e-26f4-4963-94eb-50cf0fc0b8f9": {
     "status": "failed",
@@ -1095,84 +1071,74 @@
     "title": "US tech stocks oscillate after Nvidia results"
   },
   "921b3589-6f88-44a6-b162-a13f5cc7e5e9": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:50:28.362Z",
+    "at": "2026-12-16T01:45:21.094Z",
     "section": "markets",
-    "title": "‘Red caviar’ slips off Japan’s sushi menus as roe prices soar",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "‘Red caviar’ slips off Japan’s sushi menus as roe prices soar"
   },
   "e3a7b359-77a6-43c5-a4a6-48fffe2161c3": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:53:24.856Z",
+    "at": "2026-12-16T01:46:02.401Z",
     "section": "alphaville",
-    "title": "FTAV’s further reading",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "FTAV’s further reading"
   },
   "2f4d39dd-dee8-4620-996d-3fe978b7522b": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:56:21.346Z",
+    "at": "2026-12-16T01:46:09.198Z",
     "section": "alphaville",
-    "title": "The bond market is starting to choke on AI debt",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "The bond market is starting to choke on AI debt"
   },
   "0c5f36d5-18e0-408a-852a-f773355a231b": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:59:17.768Z",
+    "at": "2026-12-16T01:46:43.655Z",
     "section": "alphaville",
-    "title": "FTAV’s further reading",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "FTAV’s further reading"
   },
   "e5179ed6-6d2a-4eeb-a6e6-268964341763": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:02:14.264Z",
+    "at": "2026-12-16T01:47:53.340Z",
     "section": "alphaville",
-    "title": "Charting the rise and fall of currencies through the ages",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Charting the rise and fall of currencies through the ages"
   },
   "eecbeefc-930c-4492-962b-4b9ec6cebfe3": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:05:10.691Z",
+    "at": "2026-12-16T01:48:29.852Z",
     "section": "markets",
-    "title": "Interpath executive in talks over Grant Thornton switch after tensions",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Interpath executive in talks over Grant Thornton switch after tensions"
   },
   "1ca182d6-8d16-4ddb-98fb-cf933b4c3073": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:08:07.161Z",
+    "at": "2026-12-16T01:49:03.892Z",
     "section": "equities",
-    "title": "European stocks overtake Wall Street following Democratic sweep",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "European stocks overtake Wall Street following Democratic sweep"
   },
   "58e795a0-af3e-4d49-85b8-d075bde1e358": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:11:03.574Z",
+    "at": "2026-12-16T01:49:10.394Z",
     "section": "alphaville",
-    "title": "‘This time feels different’",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "‘This time feels different’"
   },
   "f66ebf48-6d09-4a91-9af5-8bf7adca65ba": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:14:00.032Z",
+    "at": "2026-12-16T01:49:24.274Z",
     "section": "markets",
-    "title": "Trump diesel deal with Russia falters as US fuel supplies hit 20-year low",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Trump diesel deal with Russia falters as US fuel supplies hit 20-year low"
   },
   "29c178c1-2960-4670-b510-f90b4b559903": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:16:56.439Z",
+    "at": "2026-12-16T01:49:45.357Z",
     "section": "markets",
-    "title": "How audacious London debt trader Hamza Lemssouguer came unstuck",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "How audacious London debt trader Hamza Lemssouguer came unstuck"
   },
   "f8629d69-9890-4da1-a378-a6041b398b21": {
     "status": "ok",
@@ -1189,28 +1155,25 @@
     "title": "In the shadow of war, Silicon Valley sprinkles stardust"
   },
   "9cd0e738-2f1b-42cc-b1ca-d2c8675d7d34": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:22:01.275Z",
+    "at": "2026-12-16T01:50:40.619Z",
     "section": "alphaville",
-    "title": "AI build-out forecasts are increasingly reliant on Elon Musk telling the truth",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "AI build-out forecasts are increasingly reliant on Elon Musk telling the truth"
   },
   "1ff658df-963e-4b92-9e12-f0cf5517b2ec": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:24:57.742Z",
+    "at": "2026-12-16T01:51:49.256Z",
     "section": "markets",
-    "title": "Investors double withdrawal requests at Partners’ flagship US private equity fund",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Investors double withdrawal requests at Partners’ flagship US private equity fund"
   },
   "463865ad-6725-40a7-b394-5cd9ba60bb7d": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:27:54.204Z",
+    "at": "2026-12-16T01:52:16.576Z",
     "section": "alphaville",
-    "title": "Polymarket’s Swiss Tony returns",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Polymarket’s Swiss Tony returns"
   },
   "b5407b4e-3f63-451b-95b9-d7162ed3d0bf": {
     "status": "ok",
@@ -2099,172 +2062,151 @@
     "title": "Oil loses grip on bond markets as inflation ‘virus’ spreads"
   },
   "6f2ccfcd-2711-4ec2-9ac9-0998f858411a": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:58:14.361Z",
+    "at": "2026-12-16T01:44:31.389Z",
     "section": "alphaville",
-    "title": "FTAV’s further reading",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "FTAV’s further reading"
   },
   "2351d9db-e938-4102-a449-318b1037765a": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:01:10.716Z",
+    "at": "2026-12-16T01:44:38.201Z",
     "section": "markets",
-    "title": "Banks seek to curb AI debt exposure as backlash mounts",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Banks seek to curb AI debt exposure as backlash mounts"
   },
   "e2bfe9ca-b0a2-439c-8ee3-4108c9955ecd": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:04:07.125Z",
+    "at": "2026-12-16T01:44:58.653Z",
     "section": "markets",
-    "title": "Lex. Greece becomes unlikely haven for European investors",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Lex. Greece becomes unlikely haven for European investors"
   },
   "0d0d8fae-14f4-410f-8597-8e58f1172ad7": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:07:03.476Z",
+    "at": "2026-12-16T01:45:12.637Z",
     "section": "markets",
-    "title": "Gold rush turns deadly in Guinea",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Gold rush turns deadly in Guinea"
   },
   "4b7b83d7-7fea-4ce2-bfe3-4f2cf75b1d82": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:09:59.915Z",
+    "at": "2026-12-16T01:45:35.030Z",
     "section": "markets",
-    "title": "Anthropic’s Amodei ‘not super fussed’ about market turmoil ahead of IPO",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Anthropic’s Amodei ‘not super fussed’ about market turmoil ahead of IPO"
   },
   "603270db-040c-44fb-9b1b-981b0b72de21": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:12:56.406Z",
+    "at": "2026-12-16T01:45:41.997Z",
     "section": "equities",
-    "title": "Why market timing is a fool’s game (note to self)",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Why market timing is a fool’s game (note to self)"
   },
   "8b564134-dea6-4272-8ede-e0b12ef5aebd": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:15:52.801Z",
+    "at": "2026-12-16T01:47:11.594Z",
     "section": "markets",
-    "title": "Treasuries slide as ‘hot’ inflation sparks bets on Fed rate rise",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Treasuries slide as ‘hot’ inflation sparks bets on Fed rate rise"
   },
   "141176cd-79ce-4633-9def-eaee96db1762": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:18:49.205Z",
+    "at": "2026-12-16T01:47:26.308Z",
     "section": "alphaville",
-    "title": "The index impact of SpaceX’s record-shattering IPO",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "The index impact of SpaceX’s record-shattering IPO"
   },
   "00ee3ca9-de9d-4c6e-a90f-6c5906eb140a": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:21:45.563Z",
+    "at": "2026-12-16T01:47:46.911Z",
     "section": "alphaville",
-    "title": "FTAV’s further reading",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "FTAV’s further reading"
   },
   "314e17df-e7af-4814-b208-70a0557cb452": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:24:41.960Z",
+    "at": "2026-12-16T01:48:15.805Z",
     "section": "markets",
-    "title": "Anthropic to press ahead with IPO targeting $1.5tn valuation",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Anthropic to press ahead with IPO targeting $1.5tn valuation"
   },
   "0f3065ce-239e-4afb-a865-a45ef3e48c42": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:27:38.352Z",
+    "at": "2026-12-16T01:48:43.607Z",
     "section": "markets",
-    "title": "Lex. Swinging oil prices highlight majors’ high-quality problem",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Lex. Swinging oil prices highlight majors’ high-quality problem"
   },
   "7479802b-7071-4ab7-a7a0-bbebc20010e3": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:30:34.677Z",
+    "at": "2026-12-16T01:49:31.214Z",
     "section": "markets",
-    "title": "Solvay strikes rare earths deal that will reduce global dependence on China",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Solvay strikes rare earths deal that will reduce global dependence on China"
   },
   "fae029f1-f03e-4509-852e-396fa4863271": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:33:31.116Z",
+    "at": "2026-12-16T01:50:13.392Z",
     "section": "markets",
-    "title": "Marshall Wace and Millennium hit as hedge funds suffer in October’s AI rout",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Marshall Wace and Millennium hit as hedge funds suffer in October’s AI rout"
   },
   "28649f64-1c4e-4163-ba2b-8d28c6e37616": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:36:32.527Z",
+    "at": "2026-12-16T01:50:27.204Z",
     "section": "markets",
-    "title": "Shell to sell Australian gas stake to Abu Dhabi’s XRG for $1.45bn",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Shell to sell Australian gas stake to Abu Dhabi’s XRG for $1.45bn"
   },
   "ab54dad5-f9d5-4e6c-b384-500410eb2082": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:39:28.882Z",
+    "at": "2026-12-16T01:50:34.099Z",
     "section": "markets",
-    "title": "Lex. The rulemaking ‘farce’ that has banks and insurers at loggerheads",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Lex. The rulemaking ‘farce’ that has banks and insurers at loggerheads"
   },
   "aee842a2-2949-4746-8742-03c0397f0391": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:42:25.308Z",
+    "at": "2026-12-16T01:50:48.619Z",
     "section": "markets",
-    "title": "What caused the $6.3bn Binance hack?",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "What caused the $6.3bn Binance hack?"
   },
   "824fcec4-bded-44f3-9e42-565ba0d2cfa8": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:45:26.766Z",
+    "at": "2026-12-16T01:51:15.111Z",
     "section": "alphaville",
-    "title": "What the increasingly awkward data centre construction delays mean for investors",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "What the increasingly awkward data centre construction delays mean for investors"
   },
   "bf03380a-3193-4342-b300-bcbfd8f51187": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:48:23.182Z",
+    "at": "2026-12-16T01:51:28.390Z",
     "section": "alphaville",
-    "title": "*SOLD OUT* The FT Alphaville Pub Quiz returns to New York City on 17 November",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "*SOLD OUT* The FT Alphaville Pub Quiz returns to New York City on 17 November"
   },
   "caf2d108-bb04-47ff-bcfa-53cca632c63d": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:51:19.585Z",
+    "at": "2026-12-16T01:51:35.049Z",
     "section": "alphaville",
-    "title": "If you think Triple-C bonds are having a rough time . . .",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "If you think Triple-C bonds are having a rough time . . ."
   },
   "d144a865-285a-490e-be11-f924ada8cbc7": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:54:15.985Z",
+    "at": "2026-12-16T01:52:37.039Z",
     "section": "markets",
-    "title": "How much is Anthropic really worth?",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "How much is Anthropic really worth?"
   },
   "473c0e0b-d4f7-449c-9192-648b82077222": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:57:12.397Z",
+    "at": "2026-12-16T01:53:05.429Z",
     "section": "unhedged",
-    "title": "French government and corporate bond yields are converging",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "French government and corporate bond yields are converging"
   },
   "49bd797f-603d-44b2-a7b2-2540e43d6cb9": {
     "status": "failed",
@@ -3021,68 +2963,60 @@
     "title": "Retail investors face squeeze in blockbuster IPO"
   },
   "877e946c-606c-4f8c-baa1-ea07b0f67e4c": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:44:47.099Z",
+    "at": "2026-12-16T01:44:01.861Z",
     "section": "alphaville",
-    "title": "Hybrid theory prevailed at the FT Alphaville Pub Quiz in New York City",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Hybrid theory prevailed at the FT Alphaville Pub Quiz in New York City"
   },
   "08ad089e-bc58-4e0d-b458-a2c4e1dc86f2": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:47:43.478Z",
+    "at": "2026-12-16T01:44:09.076Z",
     "section": "equities",
-    "title": "Brussels to tap Russian frozen asset profits to service new Ukraine loan",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Brussels to tap Russian frozen asset profits to service new Ukraine loan"
   },
   "2c686fe5-0a39-45ad-a26e-87c1f813ec7d": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:50:39.896Z",
+    "at": "2026-12-16T01:44:17.877Z",
     "section": "markets",
-    "title": "Lex. Trump Media investors learn the Truth about betting on bitcoin",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Lex. Trump Media investors learn the Truth about betting on bitcoin"
   },
   "92e1c14a-f836-40b0-8d9e-0ed1c1d2fea9": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:53:36.273Z",
+    "at": "2026-12-16T01:44:51.509Z",
     "section": "markets",
-    "title": "Chevron nears $5bn deal for Blackstone-backed oil producer in US Gulf",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Chevron nears $5bn deal for Blackstone-backed oil producer in US Gulf"
   },
   "ada459c4-5f43-4a4a-bc6c-90de8897a4f0": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:56:32.640Z",
+    "at": "2026-12-16T01:45:28.104Z",
     "section": "markets",
-    "title": "Trump Media group stares down $1bn debt crunch as bitcoin bet fades",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Trump Media group stares down $1bn debt crunch as bitcoin bet fades"
   },
   "377d2ae5-112f-411f-bfc1-5e498948cb7b": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:59:29.030Z",
+    "at": "2026-12-16T01:46:30.319Z",
     "section": "markets",
-    "title": "ExxonMobil launches legal challenge to EU carbon capture rules",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "ExxonMobil launches legal challenge to EU carbon capture rules"
   },
   "4ca0550f-e524-440f-a31a-de7c38488db2": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:02:25.395Z",
+    "at": "2026-12-16T01:47:19.827Z",
     "section": "markets",
-    "title": "Africa’s richest man Aliko Dangote pulls London listing",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Africa’s richest man Aliko Dangote pulls London listing"
   },
   "fa3b0a35-1aa9-4f31-97b4-e4c599e3e654": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:05:21.769Z",
+    "at": "2026-12-16T01:47:40.240Z",
     "section": "equities",
-    "title": "Nvidia shares fall as it probes alleged Chinese spy scandal",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Nvidia shares fall as it probes alleged Chinese spy scandal"
   },
   "e19c86dc-9437-4827-a5ae-14bd4033037b": {
     "status": "ok",
@@ -3092,108 +3026,95 @@
     "title": "Tech sell-off raises risks for SoftBank’s massive AI bet"
   },
   "80d91653-c210-43cd-b91e-2b8c644561c1": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:08:18.207Z",
+    "at": "2026-12-16T01:48:00.331Z",
     "section": "markets",
-    "title": "Russia ships metal via the Arctic to evade Ukrainian strikes",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Russia ships metal via the Arctic to evade Ukrainian strikes"
   },
   "f84c722c-99a9-4628-84dc-c42a192cb35c": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:11:14.564Z",
+    "at": "2026-12-16T01:48:08.775Z",
     "section": "markets",
-    "title": "US economy outstrips forecasts to add 165,000 jobs in October",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "US economy outstrips forecasts to add 165,000 jobs in October"
   },
   "44211bf7-0f18-4e55-81b8-01e750ae785f": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:14:10.936Z",
+    "at": "2026-12-16T01:48:36.800Z",
     "section": "markets",
-    "title": "My portfolio returns went from hero to zero (actually I’d take zero)",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "My portfolio returns went from hero to zero (actually I’d take zero)"
   },
   "95763dcc-eb50-4adc-b973-fd0ab789b796": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:17:07.313Z",
+    "at": "2026-12-16T01:48:56.843Z",
     "section": "alphaville",
-    "title": "FTAV’s further reading",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "FTAV’s further reading"
   },
   "a0b18705-3bd8-4886-992c-b6062fdec6ea": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:20:03.731Z",
+    "at": "2026-12-16T01:49:17.207Z",
     "section": "equities",
-    "title": "US stocks post best day since August after Democrats sweep midterms",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "US stocks post best day since August after Democrats sweep midterms"
   },
   "656f10c4-26ec-430e-adfa-dcadf0dd61ff": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:23:00.108Z",
+    "at": "2026-12-16T01:49:38.254Z",
     "section": "markets",
-    "title": "Copper and conflict trigger profit surge for Buffett-backed Japanese commodity traders",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Copper and conflict trigger profit surge for Buffett-backed Japanese commodity traders"
   },
   "97ce0d59-0d82-4f22-8ac1-d1b299c5b9d7": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:25:56.467Z",
+    "at": "2026-12-16T01:49:59.248Z",
     "section": "markets",
-    "title": "Crisis widens at top platinum refiner as probe exposes metal test manipulation",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Crisis widens at top platinum refiner as probe exposes metal test manipulation"
   },
   "a03d241a-5e93-41ae-b019-50879c6d1ad9": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:28:52.925Z",
+    "at": "2026-12-16T01:50:06.050Z",
     "section": "markets",
-    "title": "Interview. Cricket Australia chief defends controversial sale plan",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Interview. Cricket Australia chief defends controversial sale plan"
   },
   "f16babea-fd38-440b-8278-5871d3a47b17": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:31:49.299Z",
+    "at": "2026-12-16T01:51:02.242Z",
     "section": "unhedged",
-    "title": "Unpicking Microsoft’s free cash flow",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Unpicking Microsoft’s free cash flow"
   },
   "fbca8eb0-76ef-4e0e-bcc9-c45c8f7d1311": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:34:45.667Z",
+    "at": "2026-12-16T01:52:02.761Z",
     "section": "alphaville",
-    "title": "Palantir shareholders want to know when they’ll get their money back",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Palantir shareholders want to know when they’ll get their money back"
   },
   "5ded8d57-46f5-406c-a4ce-e58415b8d4ad": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:37:42.031Z",
+    "at": "2026-12-16T01:52:09.384Z",
     "section": "equities",
-    "title": "European oil majors lift buybacks as Iran war drives bumper profits",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "European oil majors lift buybacks as Iran war drives bumper profits"
   },
   "0231b234-14dc-4ff0-8263-e1063b0a25d5": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:40:38.425Z",
+    "at": "2026-12-16T01:52:44.409Z",
     "section": "markets",
-    "title": "Lula faces a fiscal reckoning after Brazil’s market rout",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Lula faces a fiscal reckoning after Brazil’s market rout"
   },
   "59bc903b-9ccd-4d86-8529-7ea9d83344e9": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:43:34.847Z",
+    "at": "2026-12-16T01:52:51.206Z",
     "section": "markets",
-    "title": "Where auditors can lift their game",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Where auditors can lift their game"
   },
   "34946f6f-ccd9-4de5-9f57-136e1a0e2064": {
     "status": "failed",
