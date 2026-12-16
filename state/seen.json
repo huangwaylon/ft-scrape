@@ -979,5 +979,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "a48e3ec1-2ed8-470f-9516-ae628b0fdf6c": {
+    "firstSeen": "2026-12-16T04:33:56.292Z",
+    "feed": "home",
+    "title": "‘The pure Trump show’: US rebuffs  Ukraine in fractious G20 summit",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
