@@ -9,7 +9,7 @@ rss_pub_date: "2026-10-20T06:28:32.033Z"
 barrier: null
 word_count: "763"
 paragraphs: 17
-fetched_at: "2026-12-16T01:56:44.612Z"
+fetched_at: "2026-12-16T02:39:55.866Z"
 ---
 
 # It’s time to give individual shareholders direct votes on climate change
