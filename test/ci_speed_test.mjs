@@ -14,7 +14,8 @@ import { loadStream } from '../stream_probe.mjs';
 const [what, a1, a2] = process.argv.slice(2);
 const headerMode = process.env.HEADER_MODE ?? 'extra';
 const challengeBailMs = process.env.CHALLENGE_BAIL_MS ? Number(process.env.CHALLENGE_BAIL_MS) : null;
-console.log(`bail=${challengeBailMs} headerMode=${headerMode} extension=${process.env.FT_NO_EXTENSION === '1' ? 'off' : 'on'}`);
+const lean = process.env.LEAN === '1';
+console.log(`lean=${lean} bail=${challengeBailMs} headerMode=${headerMode} extension=${process.env.FT_NO_EXTENSION === '1' ? 'off' : 'on'}`);
 const cdp = new CDP(await ensureBrave({ port: 9222 }));
 await cdp.open();
 
@@ -80,11 +81,11 @@ if (what === 'parallel') {
     await sleep(w * 3000); // stagger starts
     while (queue.length) {
       const slug = queue.shift(); const t = Date.now();
-      const res = await fetchArticleWithRetry(cdp, `https://www.ft.com/content/${slug}`, 3, { spoofHeaders: true, contextMode: 'article', headerMode, challengeBailMs });
+      const res = await fetchArticleWithRetry(cdp, `https://www.ft.com/content/${slug}`, 3, { spoofHeaders: true, contextMode: 'article', headerMode, challengeBailMs, lean });
       const st = articleStatus(res);
       results.push(st);
       if (st === 'ok' && res.article?.truncated) console.log('  TRUNCATED?');
-      console.log(`[w${w}] ${st} attempt=${res.attempt ?? '-'} ${((Date.now() - t) / 1000).toFixed(1)}s paras=${res.article?.paragraphCount ?? 0} words~${(res.article?.body ?? '').split(/\s+/).length} decl=${res.article?.jsonld?.wordCount ?? '?'}`);
+      console.log(`[w${w}] ${st} attempt=${res.attempt ?? '-'} ${((Date.now() - t) / 1000).toFixed(1)}s paras=${res.article?.paragraphCount ?? 0} words~${(res.article?.body ?? '').split(/\s+/).length} decl=${res.article?.jsonld?.wordCount ?? '?'} media=${res.article?.media?.length ?? 0} trunc=${res.article?.truncated}`);
     }
   }));
   const wall = (Date.now() - t0) / 1000, ok = results.filter((x) => x === 'ok').length;

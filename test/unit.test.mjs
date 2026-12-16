@@ -7,6 +7,7 @@ import { join } from 'node:path';
 import { articleStatus, ftSlug, readJsonl } from '../ft_lib.mjs';
 import { articleToMarkdown, pubDateDir, rebuildIndex } from '../md.mjs';
 import { buildSlice, fnv1a, mergeShardStates, PROMO_TITLE_RE } from '../scripts/backfill_lib.mjs';
+import { leanAllows } from '../ft_lib.mjs';
 
 const U = (n) => `https://www.ft.com/content/${String(n).padStart(8, '0')}-0000-4000-8000-000000000000`;
 
@@ -115,4 +116,17 @@ test('buildSlice: skips FT house-ad teasers, keeps real posts about sales', () =
     { section: 'alphaville', item: { url: 'https://www.ft.com/content/00000000-0000-0000-0000-000000000002', title: 'For sale: Saba repellent', datetime: '2026-07-29T18:44:51Z' } },
   ];
   assert.deepEqual(buildSlice(entries, { since: '2021-12-01', shard: 0, of: 1 }).map((x) => x.title), ['For sale: Saba repellent']);
+});
+
+test('leanAllows: FT + Cloudflare hosts only, never images/fonts/media', () => {
+  assert.ok(leanAllows('https://www.ft.com/content/abc', 'Document'));
+  assert.ok(leanAllows('https://www.ft.com/__origami/service/build/v3/bundles/js', 'Script'));
+  assert.ok(leanAllows('https://challenges.cloudflare.com/turnstile/v0/api.js', 'Script'));
+  assert.ok(leanAllows('https://www.ft.com/cdn-cgi/challenge-platform/h/b/fo/x', 'XHR'));
+  assert.ok(!leanAllows('https://images.ft.com/v3/image/raw/x.jpg', 'Image'));
+  assert.ok(!leanAllows('https://www.ft.com/__assets/font.woff2', 'Font'));
+  assert.ok(!leanAllows('https://securepubads.g.doubleclick.net/tag/js/gpt.js', 'Script'));
+  assert.ok(!leanAllows('https://www.googletagmanager.com/gtm.js', 'Script'));
+  assert.ok(!leanAllows('https://notft.com.evil.example/x.js', 'Script'));
+  assert.ok(leanAllows('data:image/svg+xml;base64,AAAA', 'Stylesheet'));
 });

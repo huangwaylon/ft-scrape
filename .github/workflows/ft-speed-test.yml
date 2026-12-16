@@ -21,7 +21,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { args: 'search', header: extra, bail: '1000', off: '0', noext: '1' }
+          - { args: 'parallel 4 24', header: extra, bail: '1000', off: '300', noext: '0', lean: '1' }
+          - { args: 'parallel 8 48', header: extra, bail: '1000', off: '330', noext: '0', lean: '1' }
+          - { args: 'parallel 12 72', header: extra, bail: '1000', off: '380', noext: '0', lean: '1' }
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
@@ -29,12 +31,13 @@ jobs:
       - uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
         with:
           node-version: 22
-      - name: ${{ matrix.args }} (headers ${{ matrix.header }}, bail ${{ matrix.bail }})
+      - name: ${{ matrix.args }} (lean ${{ matrix.lean }}, bail ${{ matrix.bail }})
         env:
           HEADER_MODE: ${{ matrix.header }}
           CHALLENGE_BAIL_MS: ${{ matrix.bail }}
           SLUG_OFFSET: ${{ matrix.off }}
           FT_NO_EXTENSION: ${{ matrix.noext || '0' }}
+          LEAN: ${{ matrix.lean || '0' }}
           FT_BROWSER_BIN: /usr/bin/google-chrome
           FT_PROFILE_DIR: /tmp/ft-test-profile
           ARGS: ${{ matrix.args }}

@@ -147,6 +147,7 @@ export const EXTRACT_JS = `(() => {
       if (!src.startsWith('https://')) continue;
       const w = img.naturalWidth || 0;
       if (w && w < 200) continue; // icons / tracking pixels
+      if (!w && !img.closest('figure')) continue; // not loaded (lean mode blocks images): keep figures only
       if (media.some((m) => m.src === src)) continue;
       const fig = img.closest('figure');
       media.push({
@@ -223,13 +224,18 @@ export const disposeContext = (cdp, browserContextId) =>
 //   waiting it out. On CI the retry in the same jar passes whether or not the challenge
 //   ever completed (2026-12-16 trace: never-completing challenges, retry ok in ~3.5s),
 //   so waiting is pure loss. null = wait until FETCH_DEADLINE_MS.
-export async function fetchArticle(cdp, url, { spoofHeaders = false, freshContext = false, browserContextId: ctxIn, blockedUrls, headerMode = 'extra', challengeBailMs = null } = {}) {
+// opts.lean: intercept the tab's requests and let through only FT's own hosts and
+//   Cloudflare's challenge hosts, minus images/fonts/media. Ads/analytics/trackers
+//   dominate a tab's CPU; on a 4-vCPU runner 8 full tabs saturated it (load 8-11,
+//   25% failures, CI 2026-12-16). CSS is kept: innerText depends on it.
+export async function fetchArticle(cdp, url, { spoofHeaders = false, freshContext = false, browserContextId: ctxIn, blockedUrls, headerMode = 'extra', challengeBailMs = null, lean = false } = {}) {
   const ownCtx = !ctxIn && freshContext ? await newContext(cdp) : undefined;
   const browserContextId = ctxIn ?? ownCtx;
-  let targetId, s;
+  let targetId, s, offLean = null;
   try {
     ({ targetId } = await cdp.send('Target.createTarget', { url: 'about:blank', ...(browserContextId ? { browserContextId } : {}) }));
     s = (await cdp.send('Target.attachToTarget', { targetId, flatten: true })).sessionId;
+    if (lean) offLean = await enableLean(cdp, s);
     await cdp.send('Page.enable', {}, s);
     await cdp.send('Runtime.enable', {}, s);
     if (spoofHeaders) {
@@ -298,9 +304,33 @@ export async function fetchArticle(cdp, url, { spoofHeaders = false, freshContex
     timing.totalMs = Date.now() - t0;
     return { ok: true, challengeCleared: readyAt !== null, challengeSeen, article, timing };
   } finally {
+    offLean?.();
     if (targetId) await cdp.send('Target.closeTarget', { targetId }).catch(() => {});
     await disposeContext(cdp, ownCtx);
   }
+}
+
+const LEAN_ALLOW_HOST = /(^|\.)(ft\.com|ft\.net|ftstatic\.com|cloudflare\.com)$/i;
+const LEAN_BLOCK_TYPES = new Set(['Image', 'Font', 'Media']);
+export function leanAllows(url, resourceType) {
+  if (LEAN_BLOCK_TYPES.has(resourceType)) return false;
+  let u;
+  try { u = new URL(url); } catch { return true; }
+  if (u.protocol !== 'https:' && u.protocol !== 'http:') return true; // data:, blob: never hit the network
+  return LEAN_ALLOW_HOST.test(u.hostname);
+}
+// Fetch-domain interception for one tab session; returns an unsubscribe.
+async function enableLean(cdp, s) {
+  const off = cdp.on((m) => {
+    if (m.method !== 'Fetch.requestPaused' || m.sessionId !== s) return;
+    const { requestId, request, resourceType } = m.params;
+    (leanAllows(request.url, resourceType)
+      ? cdp.send('Fetch.continueRequest', { requestId }, s)
+      : cdp.send('Fetch.failRequest', { requestId, errorReason: 'BlockedByClient' }, s)
+    ).catch(() => {}); // tab may be closing
+  });
+  await cdp.send('Fetch.enable', { patterns: [{ urlPattern: '*', requestStage: 'Request' }] }, s);
+  return off;
 }
 
 // Contract (callers in poll.mjs / backfill_shard.mjs rely on it):
@@ -317,7 +347,7 @@ const fmtTiming = (t) => !t ? '?' : `${(t.totalMs / 1000).toFixed(1)}s`
 export async function fetchArticleWithRetry(cdp, url, attempts = 3, opts = {}) {
   const mode = opts.contextMode ?? (opts.freshContext ? 'attempt' : 'article');
   if (!CONTEXT_MODES.includes(mode)) throw new Error(`bad contextMode ${mode}`);
-  const fetchOpts = { spoofHeaders: opts.spoofHeaders, freshContext: mode === 'attempt', blockedUrls: opts.blockedUrls, headerMode: opts.headerMode, challengeBailMs: opts.challengeBailMs ?? null };
+  const fetchOpts = { spoofHeaders: opts.spoofHeaders, freshContext: mode === 'attempt', blockedUrls: opts.blockedUrls, headerMode: opts.headerMode, challengeBailMs: opts.challengeBailMs ?? null, lean: !!opts.lean };
   let ctx = null; // 'article' mode: one context for all of this article's attempts
   let last = 'unknown';
   try {
