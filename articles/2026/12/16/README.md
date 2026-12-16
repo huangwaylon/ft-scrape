@@ -1,6 +1,6 @@
 # 2026-12-16
 
-70 articles · [December 2026](../README.md)
+79 articles · [December 2026](../README.md)
 
 - [Asia’s capex supercycle lives on](a03a4ada-a26b-45c3-95d0-6897f04f2c84.md) · *world*
 - [Every UK household to pay £150 levy to fund the BBC](93285e9e-72e3-44ca-87a7-adbd441e958f.md) · *world*
@@ -72,3 +72,12 @@
 - [Nvidia executive takes on duties of employee Huang had affair with](04bf845b-448b-40c5-b052-00b04f9f0436.md) · *world*
 - [No bonuses this year for British grid operator bosses after damning report](c0639f38-e7fa-4623-a050-b76868d1b03c.md) · *world*
 - [Donald Trump’s tawdry G20 summit](cd85648d-6aa1-474f-8ea3-7fdfdc9a8b89.md) · *world*
+- [MPR preview: Bank of Japan’s December meeting](53a22038-0d0b-4fdd-b788-87e819d7ff87.md) · *world*
+- [Investment trusts undergo biggest management shake-up on record](a389dd25-d941-4364-a59f-eba95516337a.md) · *companies*
+- [US charges two former WHSmith executives with fraud](c4ccbdbe-a84f-413b-8675-b0ecddb9ab9a.md) · *companies*
+- [Chinese researcher uses OpenAI’s new model to find cracks in encryption](aa0e90d2-8ab7-462c-8989-cec716f91d23.md) · *companies*
+- [US ‘debanking’ probe alleges political bias but finds no legal violations](b5c2cded-f5ce-4ff4-a9eb-906b76d774f8.md) · *world*
+- [MPs slam UK regulator over botched car finance compensation scheme](ee5c6850-960d-42cf-b707-841f8193a38d.md) · *world*
+- [Altnet M&A tests the UK’s willingness to move with the times](f37099fc-a8b5-44cc-a0bc-ae97367622f0.md) · *world*
+- [OpenAI’s Skydive hailed as new breakthrough in consumer AI](0f622af3-811c-43b8-98d8-1443c6174a9e.md) · *world*
+- [Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal](37126882-07b0-4905-be2b-3f07de47f34e.md) · *home*

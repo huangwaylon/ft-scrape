@@ -1523,5 +1523,77 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "37126882-07b0-4905-be2b-3f07de47f34e": {
+    "firstSeen": "2026-12-16T19:34:32.382Z",
+    "feed": "home",
+    "title": "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "0f622af3-811c-43b8-98d8-1443c6174a9e": {
+    "firstSeen": "2026-12-16T19:34:32.382Z",
+    "feed": "world",
+    "title": "OpenAI’s Skydive hailed as new breakthrough in consumer AI",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "f37099fc-a8b5-44cc-a0bc-ae97367622f0": {
+    "firstSeen": "2026-12-16T19:34:32.382Z",
+    "feed": "world",
+    "title": "Altnet M&A tests the UK’s willingness to move with the times",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "ee5c6850-960d-42cf-b707-841f8193a38d": {
+    "firstSeen": "2026-12-16T19:34:32.382Z",
+    "feed": "world",
+    "title": "MPs slam UK regulator over botched car finance compensation scheme",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "b5c2cded-f5ce-4ff4-a9eb-906b76d774f8": {
+    "firstSeen": "2026-12-16T19:34:32.382Z",
+    "feed": "world",
+    "title": "US ‘debanking’ probe alleges political bias but finds no legal violations",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "53a22038-0d0b-4fdd-b788-87e819d7ff87": {
+    "firstSeen": "2026-12-16T19:34:32.382Z",
+    "feed": "world",
+    "title": "MPR preview: Bank of Japan’s December meeting",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "c4ccbdbe-a84f-413b-8675-b0ecddb9ab9a": {
+    "firstSeen": "2026-12-16T19:34:32.382Z",
+    "feed": "companies",
+    "title": "US charges two former WHSmith executives with fraud",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "aa0e90d2-8ab7-462c-8989-cec716f91d23": {
+    "firstSeen": "2026-12-16T19:34:32.382Z",
+    "feed": "companies",
+    "title": "Chinese researcher uses OpenAI’s new model to find cracks in encryption",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "a389dd25-d941-4364-a59f-eba95516337a": {
+    "firstSeen": "2026-12-16T19:34:32.382Z",
+    "feed": "companies",
+    "title": "Investment trusts undergo biggest management shake-up on record",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
