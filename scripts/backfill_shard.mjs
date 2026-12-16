@@ -9,6 +9,7 @@
 //   node scripts/backfill_shard.mjs --shard 0 --of 4 \
 //       [--sections alphaville,unhedged,markets,equities] [--since 2021-12-01] \
 //       [--budget-minutes 320] [--staging dir] [--context-mode article] [--challenge-bail-ms 1000]
+//       [--concurrency 4]
 //
 // Writes into --staging (default backfill-out/shard-<k>/):
 //   articles/YYYY-MM-DD/<slug>.md     fetched articles (markdown corpus format)
@@ -39,6 +40,10 @@ const BUDGET_MS = Number(args['budget-minutes'] ?? 320) * 60_000;
 const CONTEXT_MODE = args['context-mode'] ?? 'article'; // see ft_lib CONTEXT_MODES
 // Abandon a Cloudflare challenge page after this long and retry in the same jar
 // (the retry passes regardless; CI 2026-12-16: 54s -> 5.3s/article, 8/8 full text).
+// Articles in flight per runner (one browser, a cookie jar each). The shard count
+// stays low because the account's runner pool is shared with other repos; this
+// is the throughput knob. CI 2026-12-16: 4-way 16/16 ok.
+const CONCURRENCY = Math.max(1, Number(args.concurrency ?? 4));
 const CHALLENGE_BAIL_MS = Number(args['challenge-bail-ms'] ?? 1000) || null; // 0 = wait challenges out
 const STAGING = args.staging ?? join(HERE, 'backfill-out', `shard-${SHARD}`);
 if (!Number.isInteger(SHARD) || SHARD < 0 || SHARD >= OF) {
@@ -106,45 +111,67 @@ const saveSummary = () => writeJsonAtomic(join(STAGING, 'summary.json'), { shard
 saveSummary(); // present even if the job is killed before the first article
 
 let cdp = null;
-// fetchArticleWithRetry calls this between attempts on CDP/socket errors:
-// drop the dead connection, re-attach (or relaunch) Brave, hand back a new CDP.
-async function reconnect() {
-  cdp?.close();
-  const next = new CDP(await ensureBrave({ port: 9222 }));
-  await next.open();
-  cdp = next;
-  return next;
+// fetchArticleWithRetry calls this between attempts on CDP/socket errors with
+// the connection that failed. Workers share one browser, so: if another worker
+// already replaced that connection, just hand back the new one; if a reconnect
+// is in flight, join it. Otherwise drop the dead connection, re-attach (or
+// relaunch) the browser, and publish the new CDP.
+let reconnecting = null;
+async function reconnect(dead) {
+  if (cdp && dead && cdp !== dead && !cdp.closed) return cdp;
+  reconnecting ??= (async () => {
+    cdp?.close();
+    const next = new CDP(await ensureBrave({ port: 9222 }));
+    await next.open();
+    cdp = next;
+    return next;
+  })().finally(() => { reconnecting = null; });
+  return reconnecting;
+}
+
+async function handle(it, w) {
+  const res = await fetchArticleWithRetry(cdp, it.url, 3, { spoofHeaders: true, contextMode: CONTEXT_MODE, challengeBailMs: CHALLENGE_BAIL_MS, reconnect });
+  let status = articleStatus(res);
+  // 'barrier'/'failed' are retryable: count attempts across runs; at 5 the
+  // slug becomes 'gaveup' — kept in state, never retried, counted separately.
+  const attempts = status === 'ok' ? (state[it.slug]?.attempts ?? 0) : (state[it.slug]?.attempts ?? 0) + 1;
+  if (status !== 'ok' && attempts >= 5) status = 'gaveup';
+  if (status === 'ok') {
+    const a = res.article;
+    const rss = { feed: it.section, title: it.title, pubDate: it.datetime };
+    const dir = join(STAGING, 'articles', pubDateDir(a, rss)); // filed by publication date
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(join(dir, `${it.slug}.md`), articleToMarkdown(a, rss));
+  }
+  state[it.slug] = { status, attempts, at: new Date().toISOString(), section: it.section, title: it.title };
+  counts[status === 'ok' ? 'fetched' : status]++;
+  counts.remaining--;
+  saveState();
+  saveSummary(); // a job-timeout kill skips the finally below
+  console.log(`[shard ${SHARD}/w${w}] ${status} ${it.slug} ${it.section} "${(it.title ?? '').slice(0, 60)}"`);
 }
 
 try {
   if (todo.length > 0) {
-    const wsUrl = await ensureBrave({ port: 9222 });
-    cdp = new CDP(wsUrl);
+    cdp = new CDP(await ensureBrave({ port: 9222 }));
     await cdp.open();
-    for (const it of todo) {
-      if (Date.now() - startedAt > BUDGET_MS) { console.log(`[shard ${SHARD}] budget exhausted`); break; }
-      const res = await fetchArticleWithRetry(cdp, it.url, 3, { spoofHeaders: true, contextMode: CONTEXT_MODE, challengeBailMs: CHALLENGE_BAIL_MS, reconnect });
-      if (res.cdp) cdp = res.cdp; // reconnect swaps in a fresh connection
-      let status = articleStatus(res);
-      // 'barrier'/'failed' are retryable: count attempts across runs; at 5 the
-      // slug becomes 'gaveup' — kept in state, never retried, counted separately.
-      const attempts = status === 'ok' ? (state[it.slug]?.attempts ?? 0) : (state[it.slug]?.attempts ?? 0) + 1;
-      if (status !== 'ok' && attempts >= 5) status = 'gaveup';
-      if (status === 'ok') {
-        const a = res.article;
-        const rss = { feed: it.section, title: it.title, pubDate: it.datetime };
-        const dir = join(STAGING, 'articles', pubDateDir(a, rss)); // filed by publication date
-        mkdirSync(dir, { recursive: true });
-        writeFileSync(join(dir, `${it.slug}.md`), articleToMarkdown(a, rss));
+    // CONCURRENCY workers on one browser, each article in its own cookie jar
+    // (contextMode 'article'), pulling from a shared queue. Node is single-
+    // threaded, so the state/summary writes between awaits don't interleave.
+    let next = 0, budgetLogged = false;
+    await Promise.all(Array.from({ length: Math.min(CONCURRENCY, todo.length) }, async (_, w) => {
+      await sleep(w * 1500); // stagger the first navigations
+      while (next < todo.length) {
+        if (Date.now() - startedAt > BUDGET_MS) {
+          if (!budgetLogged) { budgetLogged = true; console.log(`[shard ${SHARD}] budget exhausted`); }
+          return;
+        }
+        const it = todo[next++];
+        try { await handle(it, w); }
+        catch (e) { console.log(`[shard ${SHARD}/w${w}] error ${it.slug}: ${e.message}`); } // leave it for next round
+        await sleep(1500);
       }
-      state[it.slug] = { status, attempts, at: new Date().toISOString(), section: it.section, title: it.title };
-      counts[status === 'ok' ? 'fetched' : status]++;
-      counts.remaining--;
-      saveState();
-      saveSummary(); // a job-timeout kill skips the finally below
-      console.log(`[shard ${SHARD}] ${status} ${it.slug} ${it.section} "${(it.title ?? '').slice(0, 60)}"`);
-      await sleep(1500);
-    }
+    }));
   }
 } finally {
   // A crash/kill mid-loop must still leave a summary and a consistent state.

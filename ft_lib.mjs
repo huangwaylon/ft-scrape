@@ -306,7 +306,7 @@ export async function fetchArticle(cdp, url, { spoofHeaders = false, freshContex
 // Contract (callers in poll.mjs / backfill_shard.mjs rely on it):
 //  - never returns ok:true for an empty shell: after the last attempt -> { ok:false, error:'empty-shell' }
 //  - 'challenge-stuck' is transient: retried like a failure, never surfaced as a barrier
-//  - opts.reconnect() (optional) is awaited after a CDP/socket error and must return a fresh open CDP
+//  - opts.reconnect(deadCdp) (optional) is awaited after a CDP/socket error and must return a fresh open CDP
 //  - result.cdp is the CDP to keep using (it changes after a reconnect)
 //  - opts.contextMode: see CONTEXT_MODES (default 'article'; legacy freshContext:true = 'attempt')
 const fmtTiming = (t) => !t ? '?' : `${(t.totalMs / 1000).toFixed(1)}s`
@@ -341,7 +341,7 @@ export async function fetchArticleWithRetry(cdp, url, attempts = 3, opts = {}) {
         console.error(`[ft_lib] attempt ${attempt}/${attempts} failed for ${url}: ${last}`);
         if (opts.reconnect && /closed|websocket|timed out/i.test(last)) {
           ctx = null; // contexts die with the connection/browser
-          try { cdp = await opts.reconnect(); } catch (re) { last = `reconnect failed: ${re.message}`; }
+          try { cdp = await opts.reconnect(cdp); } catch (re) { last = `reconnect failed: ${re.message}`; }
         }
       }
       // A cleared challenge left a clearance cookie in this jar: use it at once.

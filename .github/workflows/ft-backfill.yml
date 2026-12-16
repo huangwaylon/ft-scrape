@@ -32,6 +32,9 @@ on:
       context_mode:
         description: 'Cookie-jar strategy: shared | article | attempt (see ft_lib CONTEXT_MODES)'
         default: 'article'
+      concurrency:
+        description: 'Articles in flight per runner (the throughput knob; shards stay low, the runner pool is shared)'
+        default: '4'
 
 permissions:
   contents: write # the merge job's corpus commit
@@ -77,6 +80,7 @@ jobs:
           --since '${{ inputs.since || '2021-12-01' }}'
           --budget-minutes '${{ inputs.budget_minutes || '320' }}'
           --context-mode '${{ inputs.context_mode || 'article' }}'
+          --concurrency '${{ inputs.concurrency || '4' }}'
       - name: Upload shard result
         if: always() # state fragment matters even when the fetch was killed
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
@@ -131,7 +135,8 @@ jobs:
               -f since='${{ inputs.since || '2021-12-01' }}' \
               -f shards='${{ inputs.shards || '4' }}' \
               -f budget_minutes='${{ inputs.budget_minutes || '320' }}' \
-              -f context_mode='${{ inputs.context_mode || 'article' }}'
+              -f context_mode='${{ inputs.context_mode || 'article' }}' \
+              -f concurrency='${{ inputs.concurrency || '4' }}'
           else
             echo 'nothing left or no progress this round, stopping chain'
           fi
