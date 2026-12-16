@@ -1,6 +1,6 @@
 # 2026-03-29
 
-15 articles · [March 2026](../README.md)
+16 articles · [March 2026](../README.md)
 
 - [Indian conglomerate Vedanta to split in five next month](951cd2b2-b965-42c0-9b19-a6641b95c063.md) · *markets*
 - [Just Eat’s new owner pushes for European revival as rivals close in](5966aea2-7316-4f33-8994-4938ba8e447f.md) · *technology*
@@ -10,6 +10,7 @@
 - [OpenAI investor says AI requires an income tax overhaul](7de1d3c5-0d0c-46b1-b2b7-dbf6f5226069.md) · *technology*
 - [In a world of $100 oil, fast fashion loses its defensive charms](0386a970-07ec-4294-bb2a-531cd70c013c.md) · *markets*
 - [Eurozone borrowing costs soar on fears of fiscal hit from Iran shock](8fbabe23-f9d7-4d6e-b7e0-2281a28d0b2c.md) · *markets*
+- [The hunger for ‘content’ is keeping us culturally stuck](0d963580-eabd-40e2-8805-776893b61cc6.md) · *technology*
 - [Middle East war day 30 as it happened: Benjamin Netanyahu to expand Israel’s invasion of Lebanon, Yemen’s Houthis claimed they launched a second attack on Israel.](21607fce-182d-45d1-bcf2-d2a78f9339cb.md) · *markets*
 - [Social media has been put on notice](dd7606e1-8350-4d88-8026-7afaaf5a23a5.md) · *ft-view*
 - [The Iran war will cement China’s superpower status](47edd17c-366f-42e4-b0cf-c20e065210d2.md) · *markets*

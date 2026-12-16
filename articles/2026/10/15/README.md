@@ -1,11 +1,14 @@
 # 2026-10-15
 
-38 articles · [October 2026](../README.md)
+42 articles · [October 2026](../README.md)
 
 - [Treasuries rally as investors seek shelter from AI turbulence](cf5f1209-da29-4ce1-b425-0e83818bf9ec.md) · *markets*
 - [Zelenskyy doesn’t mince words about Trump](a8b8965d-0e90-4226-89ad-14ba5e6ec10a.md) · *technology*
+- [Yoti comes of age as demand for digital ID grows](dd32b46d-9bbc-414e-92fb-a4bc121614dc.md) · *technology*
 - [Neobanks beat other fintechs to profit thanks to SME lending gap](b7ddb6bf-c486-4e18-9c2b-b7a16029b3c5.md) · *markets*
+- [Investor appetite for data centre IPOs is reaching its limit](99be8a0c-dc81-4798-a55a-f8b6054fe672.md) · *lex*
 - [French debt worries spill into stocks, driving biggest underperformance since 2010](69bfdf93-cbba-477c-9fb0-5978d1d4f506.md) · *equities*
+- [Farmed salmon now being raised on chicken](8f1e2cc9-4e2a-48f0-9750-251585e345d3.md) · *markets*
 - [Oil majors face $32bn dilemma over Iran war windfall](9d70cd3f-abd3-4e40-b644-156444cec446.md) · *markets*
 - [How AI mega-rounds make life harder for VC firms](26db5bb2-9d81-4c62-aeac-c0dfef4c79e6.md) · *lex*
 - [FCA plans to embrace AI to automate financial regulation](3a9364ec-6930-4877-a1a2-c053dd689760.md) · *markets*
@@ -16,6 +19,7 @@
 - [CPI comes in hot, AI goes cold](789307ae-5109-465c-9b79-7ce71308f0d2.md) · *unhedged*
 - [FTAV’s further reading](c9ddcef8-a149-4273-a883-d6b33ef53bfa.md) · *alphaville*
 - [Chipmaker TSMC profits surge amid relentless AI demand](bf6808c6-ce2d-444f-86c9-a9b557b36a47.md) · *technology*
+- [Robot dolls, chip shortages and Apple’s soft sales](b771ff23-8f40-4b44-ad50-50cea967a171.md) · *technology*
 - [EQT to acquire US real estate group Stockbridge](179f6911-cf9b-4fea-98e4-f635e8e8c563.md) · *markets*
 - [CoreWeave’s bonds scream financial distress](8171ef4a-b291-4375-bc85-87bee0f8bf7b.md) · *alphaville*
 - [New ‘zero-click’ spyware hacked phones using targeted ads](b857f1ed-8af6-4d64-b059-912afee1c075.md) · *technology*

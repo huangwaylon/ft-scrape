@@ -1,6 +1,6 @@
 # 2026-11-30
 
-36 articles · [November 2026](../README.md)
+37 articles · [November 2026](../README.md)
 
 - [US tech stocks rise at end of bruising month](b6501c1e-5296-4214-925a-55032304816a.md) · *markets*
 - [Europe’s business schools race to catch up on AI](3c5f164a-98e2-4fcc-b449-95ef16dea93a.md) · *technology*
@@ -9,6 +9,7 @@
 - [Energy sector confronts $675bn bill for ‘just in case’ system to reduce disruption](7629f8ea-daa6-4e9d-a91a-4f48b1e1235f.md) · *markets*
 - [Gold industry calls for crackdown on $90bn illicit trade](3acfa994-06b6-48e8-89c1-d8986c321ed0.md) · *markets*
 - [America’s retirees are more vulnerable than they might think](efac7d69-5804-409b-9ab7-a5eaefbfebca.md) · *equities*
+- [European petrol prices near Iran war lows as refineries crank up production](4e71f1d6-d71d-4aeb-857b-d6c08861eec1.md) · *markets*
 - [UK’s Ministry of Defence agrees £500mn private capital deal with Bridgepoint](3c3a81b9-26a7-4e47-9ada-6cf9ef40fae3.md) · *markets*
 - [Private equity industry ‘grew too fast’ on low rates, says GTCR’s Roche](eda79566-017a-479b-aef5-e9c60104d05e.md) · *markets*
 - [Congratulations to Citi for winning ‘QIS house of the year’](5fe0d34b-79b1-4e18-9055-da14b41c266f.md) · *alphaville*

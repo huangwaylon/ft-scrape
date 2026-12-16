@@ -1,6 +1,6 @@
 # 2026-09-30
 
-35 articles · [September 2026](../README.md)
+41 articles · [September 2026](../README.md)
 
 - [South Korea’s AI-supercharged stock market is world’s worst in third quarter](7fb7147a-ec36-4de4-b563-a4ca796fc3b2.md) · *markets*
 - [The bloody birth of the bond market](03d54d79-a4df-44a2-9cf0-089998bea31b.md) · *gillian-tett*
@@ -20,6 +20,7 @@
 - [FTAV’s further reading](77c71290-89c4-4ed5-8b05-2c1b22eff911.md) · *alphaville*
 - [Midterms and the market](b17c3f84-518c-4838-a3ae-8474d23157b7.md) · *unhedged*
 - [Singapore taps Nobel-winning formula for government dating app](a2140178-c1b8-4679-8d89-1f34772c0702.md) · *technology*
+- [Bond markets resume sell-off after strong US data](cd22d20a-3b65-4534-ac04-f5008810e10a.md) · *markets*
 - [‘Big names in AI like Kyndryl’](a07f7faf-7b49-4988-910f-5768f3214f71.md) · *alphaville*
 - [How to make it as a digital creator](f109b5ef-6292-46ef-914d-86827cd09db6.md) · *technology*
 - [Trump’s coal drive plays into Beijing’s hands](d36aa5b9-d770-4800-ba76-70bfbb62f4a7.md) · *markets*
@@ -27,6 +28,9 @@
 - [MI5 warns universities to cut ties with Chinese organisation](f71120fb-266f-42fb-8042-dbeccfd9cf0c.md) · *technology*
 - [KKR warns of growing credit market risks from AI borrowing spree](33449ea5-428b-4080-bdf6-ff5843bbd3cd.md) · *markets*
 - [AI debt surge raises risk of sharp market correction, warns Bank of England](5c1ccafc-c3e6-49c1-8cdc-b9ed73627749.md) · *markets*
+- [Novo’s weight-loss deal highlights its weakness and the seller’s strengths](8e7c7ac9-f5d1-4ea2-8bcb-1f1e78548d86.md) · *lex*
+- [The UK needs to do more to support its own AI companies](196d62b5-f180-4311-99df-99472bab1a2b.md) · *technology*
+- [AI voice start-up ElevenLabs doubles valuation to $22bn](08a71b38-d98c-472a-9576-e40ae2cfdf19.md) · *markets*
 - [SEC proposes performance fees for retail funds in private markets push](5e39d12d-c088-458f-9b03-0594292f772e.md) · *markets*
 - [What’s inside Silicon Valley’s AI ‘self-regulation’ agreement with Donald Trump?](f52f7b0e-be7d-414c-b19d-d78a3a5f4882.md) · *technology*
 - [Don’t own bonds and be cautious with stocks](c05f3ba5-e24e-4c88-86ed-04f4b229cd15.md) · *markets*
@@ -34,6 +38,8 @@
 - [To fix housing affordability, build more homes](f5e98843-7625-4999-9b99-c03f2ec26c4c.md) · *ft-view*
 - [US competition watchdog expands investigation of Anthropic and OpenAI](a3075bf9-5b6c-40c8-bb6b-aca4422d1cbb.md) · *technology*
 - [UK retreats on climate reporting rules for listed companies](81a5e13f-0a9c-4de2-b02d-f291fccae797.md) · *markets*
+- [Google releases most advanced Gemini AI model](46194a0b-a0e4-42cc-ad40-0df753492768.md) · *technology*
+- [US government debt rout triggers ‘vicious loop’ of selling](39de7709-7b5b-42f6-ad90-df50f1308ea2.md) · *markets*
 - [Paramount stumps up high borrowing costs to fund Warner Bros deal](188ab0ab-e39d-4221-9730-0610fbc22ee9.md) · *markets*
 - [Donald Trump says South Korea will invest $200bn in US energy projects](f0cdc5bc-c07a-47cf-9602-064006176aef.md) · *markets*
 - [Australia’s housing slump could have a silver lining for its banks](b77a34af-a12f-445c-8707-8f6b8223ad39.md) · *lex*

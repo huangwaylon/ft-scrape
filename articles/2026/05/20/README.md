@@ -1,7 +1,8 @@
 # 2026-05-20
 
-37 articles · [May 2026](../README.md)
+39 articles · [May 2026](../README.md)
 
+- [AI Labs: Sam Altman may make or break OpenAI](06065c7a-fd74-4959-b275-99bfcc52ee36.md) · *technology*
 - [The deal that put the dollar at the centre of the world](99c8e60d-88da-433f-9034-6563265a771c.md) · *markets*
 - [Private equity’s new escape hatch keeps unsold companies in limbo](92a167c0-206b-4408-9a60-f56c6f68cf6a.md) · *markets*
 - [Harvey's Winston Weinberg: Why AI will force lawyers to change their fee structure](47eafdcb-5a0a-4515-a07a-70e89ad2fa78.md) · *technology*
@@ -25,6 +26,7 @@
 - [Euro stablecoin project gains backing of 37 banks](49d1dd42-2450-4f8e-bd4d-dcda5f1a6b01.md) · *markets*
 - [UK eases sanctions on Russian oil refined into jet fuel and diesel](60068372-a271-429f-8b31-ed18f0d3e10f.md) · *markets*
 - [China banned Nvidia’s gaming chip during Jensen Huang’s visit](a30c3dd5-9383-4606-a649-fdf19c41c308.md) · *technology*
+- [Indonesia is at a perpendicular intersection of two different roads](9c967e78-4693-4726-800d-3d43f7d422e7.md) · *alphaville*
 - [Oil drops nearly 6% as two China-bound supertankers cross Strait of Hormuz](110b9bb3-ec4f-460d-bfe6-4ffae9a2e945.md) · *markets*
 - [Camping tech to conquer the great outdoors](3581f827-5c15-47f0-97f0-036e77d73c2a.md) · *technology*
 - [Swiss finance faces some awkward questions](20d9a705-5a6e-4144-881b-3f83056b67f1.md) · *markets*

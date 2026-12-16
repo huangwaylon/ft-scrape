@@ -1,8 +1,9 @@
 # 2025-06-20
 
-10 articles · [June 2025](../README.md)
+11 articles · [June 2025](../README.md)
 
 - [ETFs have transformed European markets — but choose one carefully](4d6e1dae-41f3-4229-8f71-6c65934ed796.md) · *equities*
+- [Hedge funds cast an envious eye at their highly valued buyout brethren](e6eee950-0212-43d8-8fad-7e3161a40691.md) · *lex*
 - [The UK’s inflation stats are (somewhat) safe from Oasis](6811ee71-a3fe-4e64-a9fa-da34e67e7b73.md) · *alphaville*
 - [FTAV’s further reading](dabe8ba9-8dda-4bb8-9507-919930d1e6ee.md) · *alphaville*
 - [The markets are silent — that is worrying](cbead7d6-861b-4721-8c0a-703f32effd91.md) · *equities*

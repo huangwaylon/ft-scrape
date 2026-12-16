@@ -1,7 +1,8 @@
 # 2025-04-17
 
-9 articles · [April 2025](../README.md)
+10 articles · [April 2025](../README.md)
 
+- [When aliens call, look to the ‘little green swan’ trade](4502e62e-4538-42e6-a3a1-d9e5db038698.md) · *lex*
 - [Trading in two stocks surged before Trump family appointments announced](1d9e9e91-3b61-4060-8367-5bba18501df6.md) · *equities*
 - [FTAV’s further reading](54f62320-1398-47fb-8763-8802c0425232.md) · *alphaville*
 - [Decoding recent moves in Treasury yields](92e48dbe-7ed7-4b30-99a0-37c2643aa393.md) · *unhedged*

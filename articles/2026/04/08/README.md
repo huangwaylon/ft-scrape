@@ -1,12 +1,13 @@
 # 2026-04-08
 
-30 articles · [April 2026](../README.md)
+37 articles · [April 2026](../README.md)
 
 - [Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks](2868ed5b-865f-4491-a78e-c84967d50c34.md) · *markets*
 - [The south-east Asian country at the sharp end of the energy crisis](09ef1a28-36a0-49d9-8428-4c79218eb277.md) · *markets*
 - [US and Iran agree to two-week ceasefire talks](a7aaaf9c-6a19-45a9-8644-0de41c284f9e.md) · *markets*
 - [The dystopian fantasy of uselessness](28dfa485-3c88-4963-82f8-5530a72792fe.md) · *technology*
 - [Will the Iran war derail the energy transition?](1ede9e81-6d4d-49cc-95f7-b733776ff9ae.md) · *markets*
+- [Freedom itself is at stake in Hungary](eecc0afe-3042-403e-8844-a9898eca7cf3.md) · *martin-wolf*
 - [Turkey’s gold sales deepen bullion slump](6c931469-495c-4860-a455-4888af072f58.md) · *markets*
 - [Private equity’s secondaries magic](6b3b61a9-7df0-4880-8a0b-9be22aa6931e.md) · *markets*
 - [US and Iran agree 2-week ceasefire that will open Strait of Hormuz](d8e9e0e9-9417-47ad-a915-ba08049d643f.md) · *markets*
@@ -23,7 +24,12 @@
 - [How I became a meme in Nigeria](ce1451e6-1522-4109-9338-17fc19ef722e.md) · *technology*
 - [Extreme weather is already costing global businesses](114db5d3-4c48-45e1-8772-b61dac45d0f4.md) · *markets*
 - [Exxon warns of $6.5bn hit from Iran war as hedging timing masks gains](f1c0b0d4-7769-45b4-95b5-870fa9752a76.md) · *markets*
+- [Saudi Arabia’s key east-west oil pipeline hit as Middle East energy attacks continue](115eb832-9a62-424f-a893-57156ce8abf7.md) · *markets*
 - [Stocks leap as Iran ceasefire sparks global ‘relief rally’](0666acf3-2d74-4b44-b0aa-55afb628aa48.md) · *equities*
+- [How this oil shock unwinds](ad32a5f9-daff-400e-93cf-ddd1c171a430.md) · *markets*
+- [Meta releases first AI model since Zuckerberg’s spending spree](0efb912a-8bac-4655-ad6c-7c27d4ebbf50.md) · *technology*
+- [Why the ‘SaaSpocalypse’ doomsayers are wrong](6fb3105e-d661-4c02-99f2-8f5b14048107.md) · *technology*
+- [The UK needs to make choices on tech strategy](857cc88f-10f9-48ea-ae4b-7ea10876c87e.md) · *technology*
 - [Our quest not to solve bitcoin’s great mystery](94bb72e4-4282-4544-8c42-da7eebb8a938.md) · *alphaville*
 - [JD Vance to lead US talks with Iran as Israeli strikes imperil ceasefire](d43ae1d7-4df4-465c-afe1-418b168e3ae8.md) · *markets*
 - [SEC chair says US states should lead on policing corporate behaviour](dbcb7cf1-be7c-4029-87ce-f10486182ca6.md) · *markets*
@@ -31,4 +37,5 @@
 - [SEC names Gibson Dunn partner David Woodcock to run enforcement unit](31e3484b-eab5-4bfe-840e-3131eff6c20b.md) · *markets*
 - [NHS data chief pushes for deeper rollout of Palantir technology despite outcry](1ac7a046-329c-4036-b01e-f2291dde28ca.md) · *technology*
 - [Wells Fargo whistleblower award slashed by Wall Street watchdog](b18fff7e-0797-4dba-bec6-4f8843cffd13.md) · *markets*
+- [Sheinbaum proposes fracking plan as Mexico seeks to curb its reliance on US gas](c89bf731-0f5f-4311-94ab-554cfa0083f5.md) · *markets*
 - [Ditch ‘alarming’ risk warnings to spur UK retail investment, fund managers told](3778982e-e037-4031-8bb1-53369d5a4e61.md) · *markets*

@@ -1,6 +1,6 @@
 # 2026-06-12
 
-35 articles · [June 2026](../README.md)
+38 articles · [June 2026](../README.md)
 
 - [Why worry about the rupee?](6dd3f083-f880-4773-9d5d-55170cd59098.md) · *markets*
 - [Oil touches three-month low after Donald Trump says US close to Iran deal](9d8b31b0-1269-458e-b831-9b5e079e564e.md) · *equities*
@@ -9,6 +9,9 @@
 - [KPMG report contained AI hallucinations on benefits of . . . AI](b3828e92-4961-4b39-84f0-c42f33be3c3f.md) · *technology*
 - [The great bond and equity conundrum](4389caaa-b87a-4d4c-82a1-db161d3265d3.md) · *equities*
 - [US insurance rulemaker probes credit risks tied to data centres](539bd3f8-96b2-4116-b4e4-19a3eaac88e3.md) · *markets*
+- [The quantum computing revolution is closer than you think](7e461be0-5c13-4a93-a0f8-0659ae5505a2.md) · *technology*
+- [US-backed fund explores buying stake in troubled French miner Eramet](512df178-8dc2-4b12-8295-f36f89b574d4.md) · *markets*
+- [Norway challenges EU to call US gas ‘safer’ than Arctic reserves](a579f744-e4b3-4a8c-a5e3-6d34818b9ca4.md) · *markets*
 - [Musk should go more boldly with fantastical SpaceX projections](a6002a52-5ab3-431a-8683-16a2f1d409c2.md) · *lex*
 - [How Elon Musk always wins](98242f1b-9a2b-402c-91f2-89d2177aa464.md) · *markets*
 - [Trading firm DRW suffered sharp loss on power market as prices gyrated](58558368-a938-4194-ba0d-cb10f3a0915d.md) · *markets*

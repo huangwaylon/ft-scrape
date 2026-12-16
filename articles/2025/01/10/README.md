@@ -1,10 +1,14 @@
 # 2025-01-10
 
-6 articles · [January 2025](../README.md)
+10 articles · [January 2025](../README.md)
 
 - [Who is right about ‘Maganomics’: bearish economists or bullish investors?](76ee5977-1f16-470b-86a5-400209aad5a3.md) · *equities*
+- [Narcissist CEOs like risky insider trading and are bad at it: study](6377974b-e9c6-4908-910f-53411176eb12.md) · *alphaville*
 - [FTAV’s further reading](d095080f-d4ee-4530-b71c-20e30bc4d9de.md) · *alphaville*
 - [A market in suspense](9d28a28a-064c-44b7-bfd6-f11e2e78df0d.md) · *unhedged*
+- [Chinese developer Sunac’s shares tumble 26% after liquidation petition](047f1239-af48-4ef3-a17b-d46ac6d6bfdc.md) · *equities*
 - [Chinese toymaker taps ‘kidult’ craze as shares soar on Hong Kong debut](ee9ff1a7-4bf1-4036-9601-af8fbf02c2e5.md) · *equities*
 - [FTAV’s Friday charts quiz](a1af155b-019b-468c-a9cb-55bb34a2688f.md) · *alphaville*
 - [Treasury yields jump after US jobs report smashes expectations](3a376297-118f-4dd0-9633-893f183c508c.md) · *equities*
+- [China’s solar sector could be on course for a glow-up](16781614-cc27-44e5-901a-7544f8f6358c.md) · *lex*
+- [Putting some perspective on Britain’s bad markets week](7c41dc11-8227-404d-8629-ae7dca82d0b8.md) · *alphaville*

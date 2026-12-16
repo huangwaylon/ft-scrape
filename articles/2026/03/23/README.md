@@ -1,10 +1,11 @@
 # 2026-03-23
 
-30 articles · [March 2026](../README.md)
+31 articles · [March 2026](../README.md)
 
 - [Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held](06db9d82-01f3-49ba-951c-3bb784ae4eb2.md) · *markets*
 - [Why performance reviews need a makeover](c3d40d72-3c91-4dbe-9c48-a8f2940cc147.md) · *technology*
 - [Addison Lee boss urges minimum price for London robotaxis](aa5d039d-b641-4777-88c2-0f367894fc72.md) · *technology*
+- [Senegal tapped €650mn of undisclosed borrowing in bid to avoid default](fbd695d1-bfa9-48d1-b79c-ff569e9f1c93.md) · *markets*
 - [UK energy supplier flags growing debt burden as Iran conflict drives up prices](90231c65-46b0-4ca7-9f38-47f457322532.md) · *markets*
 - [Solo investor Air Street raises $232mn to chase hot AI bets](c9e5d053-7b5b-47ed-9027-f8bfb3793bb9.md) · *technology*
 - [Military briefing: the high cost of using fighters to down Iranian drones](56e44d7b-4077-4785-87f6-5027a0beca66.md) · *technology*

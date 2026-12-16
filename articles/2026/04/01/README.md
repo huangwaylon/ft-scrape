@@ -1,7 +1,8 @@
 # 2026-04-01
 
-30 articles · [April 2026](../README.md)
+35 articles · [April 2026](../README.md)
 
+- [Chinese government bonds emerge as lone war haven](72215587-4b6c-454c-85ff-6956132705d9.md) · *markets*
 - [Inside the German state trying to break free from Microsoft](95bd87c8-a112-49a5-9b80-c280a6bb4283.md) · *technology*
 - [Apple at 50: the roots of a tech revolution](080062ff-e555-4e88-860c-a693b2148259.md) · *technology*
 - [Record number of megadeals agreed in first quarter of the year](4c004e97-e582-4f47-89ea-83c126d0df9d.md) · *markets*
@@ -23,12 +24,16 @@
 - [Our euro, your solution](84afc98d-f1d6-4b62-846a-3271cd2a2224.md) · *markets*
 - [The growing crackdown on corporate child exploitation](413053e0-4d8c-4fa1-bb04-e98ca7bfcae7.md) · *markets*
 - [Earnings forecasts up, stocks . . . down](f2694c02-1f02-4bae-9d89-f1591f75e2db.md) · *alphaville*
+- [US investors prefer Europemaxxing to Europebashing](2d691615-9aa4-4085-8191-9c5c5f558192.md) · *technology*
 - [Does it really make sense to retrain as a plumber?](df4236df-957a-4b4e-aa64-86cf65134355.md) · *technology*
+- [Mooted Pernod-Jack Daniel’s merger should age well](85f817f3-867e-4d24-a25f-4ad2851c2e96.md) · *lex*
 - [Intel strikes $14bn deal with Apollo to reclaim Irish chip plant](50495d9c-fbb1-4551-8afd-ef4e3a5a5c89.md) · *technology*
 - [US secures rare earths supply as part of $565mn loan to Brazil mining group](1a2e39d0-7433-4d18-8ebe-59ccc80f6762.md) · *markets*
+- [Snap’s activist captures the future of shareholder rights](3f34df57-1098-4a6b-9886-f2b1b641b43e.md) · *lex*
 - [Labour must get out of its own way](22beca6b-294c-4483-8705-4688ba608f33.md) · *ft-view*
 - [SpaceX filing kicks off largest IPO process in history](c212f37a-031c-4475-b728-da053820a1bb.md) · *markets*
 - [LNG powerhouse Australia leans on export strength to weather energy shock](39cc02b4-062c-4878-966e-9e06ab3e6f1e.md) · *markets*
+- [Amazon in talks to buy $9bn satellite group Globalstar in bid to rival Elon Musk’s Starlink](abace066-fe93-4ff0-8378-d3c3eb49519c.md) · *technology*
 - [Active social media use drops as Britons become more cautious online](0e7fe396-63e4-466d-aecc-ea3949a5e60d.md) · *technology*
 - [Will $100 oil speed up the EV shift?](bc95584a-f5d9-4a59-9ca7-d0ea8c3ae103.md) · *markets*
 - [Middle East war day 34 as it happened: Oil jumps after Donald Trump’s remarks dash hopes of end to war, Macron says ‘unrealistic’ to think strait of Hormuz could be opened by military operation,](7181cef1-6d7c-45bd-85cd-5feafbbd0cfd.md) · *markets*

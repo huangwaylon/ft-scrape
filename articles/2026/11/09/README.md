@@ -1,6 +1,6 @@
 # 2026-11-09
 
-27 articles · [November 2026](../README.md)
+28 articles · [November 2026](../README.md)
 
 - [Trump says he was ‘too tough’ on immigrants as he floats amnesty deal](c82ac9a2-617e-400a-a5b7-e8d6674a80d4.md) · *technology*
 - [US stocks rebound after AI rout](b8644327-86e7-4d1c-a71f-3fb1d552723b.md) · *equities*
@@ -28,4 +28,5 @@
 - [Can Jensen Huang survive as Nvidia’s CEO after spy scandal?](0b20d24a-580a-41df-a5f3-7f7dba4f552f.md) · *technology*
 - [How the world became too reliant on Jensen Huang](509596ae-e981-4a31-80ec-d016ca01aa3b.md) · *lex*
 - [Jensen Huang and Nvidia’s ‘key man’ risk](1c033a7e-ea9e-4509-8e9b-7a0df283d6ee.md) · *ft-view*
+- [Saudi Arabia’s vital East-West pipeline struck in attack](45dce79e-2758-43f2-a06c-3c56db392f39.md) · *markets*
 - [France accuses Iran of cyber attacks on supermarket refrigerators](176ad787-59af-4900-9efc-8b6f9a247255.md) · *technology*

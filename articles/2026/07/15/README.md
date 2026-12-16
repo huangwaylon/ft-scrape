@@ -1,6 +1,6 @@
 # 2026-07-15
 
-42 articles · [July 2026](../README.md)
+43 articles · [July 2026](../README.md)
 
 - [China-backed copper mine threatens Pakistan shutdown over security risk](0579db3f-3279-43f0-a7a8-85a4b2e81c8f.md) · *markets*
 - [Rewiring sport: Hi-tech cheating](0cfa3ddd-52d2-447e-ba4b-df2f16c8f105.md) · *technology*
@@ -33,6 +33,7 @@
 - [Patrick Drahi’s Altice International accused of defaulting on €2bn of debt](394c33d7-43cb-448e-97da-63fcb2c02b0b.md) · *markets*
 - [Top US lawmaker demands briefing from Lisa Nandy on ‘news prominence’ plan](3155371e-e6b7-4de8-bf19-dcb1af0b6f82.md) · *technology*
 - [SpaceX bond yields rocket towards junk](3a023b95-66c3-41e1-b0ce-df752a499541.md) · *alphaville*
+- [Oil traders warn market is close to running on empty as Hormuz shuts again](6c314457-ce9a-4689-b3e1-ff637de0d6bf.md) · *markets*
 - [The UK finally has a blueprint for innovation — now it must act on it](06660166-3796-41c8-923c-482be3643d8b.md) · *technology*
 - [SpaceX sell-off wipes $1tn from Elon Musk’s rocket group](94959f40-1874-4ece-b629-b18f43aa3ede.md) · *markets*
 - [Ukraine’s self-defeating reshuffle](fd757904-212b-40a8-86cb-0b36d1af6b6b.md) · *ft-view*

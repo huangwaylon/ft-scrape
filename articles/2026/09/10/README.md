@@ -1,6 +1,6 @@
 # 2026-09-10
 
-34 articles · [September 2026](../README.md)
+37 articles · [September 2026](../README.md)
 
 - [China warns bankers not to flood IPO market with ‘low-quality’ companies](012b9a34-445d-483c-a6c6-1fbd52e60731.md) · *markets*
 - [US-China borrowing costs diverge to widest level ever](258d6f1d-07a5-4c78-9c21-9867d8817077.md) · *markets*
@@ -21,8 +21,10 @@
 - [Prediction markets ‘rife with insider trading’, warns EU watchdog](58e9a70f-29c2-4f44-8531-00fc399ebbe0.md) · *markets*
 - [Franklin Templeton turns the tide as Western Asset crisis recedes](3382efba-83fe-41b2-aaab-c3c50d5f7df4.md) · *markets*
 - [Latham & Watkins buys Nvidia servers to set up in-house AI systems](a2aaa848-92c3-4f7a-b758-5858bfb29e70.md) · *technology*
+- [UK banks don’t have a windfall to tax](718a525e-d6d8-4944-b149-95c57212c168.md) · *lex*
 - [Is now really the time to worry about a new China shock?](796f0045-d300-4e22-be82-fa9a111fb634.md) · *alphaville*
 - [Big Tech has replaced Big Oil as Public Enemy No 1, says US shale boss](b05629bb-0c2d-419c-a3a2-910a811ac0a9.md) · *markets*
+- [Anthropic co-founder Jack Clark: ‘We’re living in a very exciting world’](562f62ce-2052-4a1c-87a8-02c1bcc0c24e.md) · *technology*
 - [How to teach the next generation in the era of AI](bb42e8fa-aa7e-4410-9f7b-42cd6115d8fb.md) · *technology*
 - [Saudi Arabia cuts oil output to lowest this year on Houthi threats](683a6973-ad54-42e1-8b53-f0e294d15022.md) · *markets*
 - [What we learnt from OpenAI’s hack of Hugging Face](9faf688d-9192-418e-b7d3-c2202526e85e.md) · *technology*
@@ -32,6 +34,7 @@
 - [Vantage Data Centers seeks $2bn in loans from Pimco and PGIM](e7a8a9fa-0dc2-41df-890c-9628efac54fd.md) · *markets*
 - [Say goodbye to the SaaSpocalypse and hello to the RenaiSaaS](6508d169-35b1-4e56-a29a-57911d9123d8.md) · *lex*
 - [British man admits inventing fake takeover bid for Canadian oil explorer](d3fe6f10-d03e-4580-b033-1fd39f9f8f97.md) · *markets*
+- [Apple’s big goal after foldable iPhone](cc99c301-8c5d-4014-889e-8eb374d993f9.md) · *technology*
 - [Stanley Druckenmiller says US borrowing costs still ‘a little low’ despite surge in yields](7410c56e-5350-48f8-a5e6-24f37c1581e9.md) · *markets*
 - [Oil, yen and egonomics](d4f7e9df-ca83-4e85-be23-5e5342aaf1e9.md) · *markets*
 - [Oracle’s data centre revenue surges as AI strategy accelerates](9df99d0b-6ef6-4530-8771-8b220f740e74.md) · *technology*

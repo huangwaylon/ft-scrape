@@ -1,11 +1,12 @@
 # 2025-09-19
 
-8 articles · [September 2025](../README.md)
+9 articles · [September 2025](../README.md)
 
 - [US investment bank Jefferies agrees to Japan’s SMFG raising stake to 20%](00e2fbeb-5dcc-4bb7-9a1e-1f78d61504d6.md) · *equities*
 - [Inside the big boom in ‘business development companies’](98e789dc-6b43-4d43-be5c-88f2dbbed17d.md) · *alphaville*
 - [FTAV’s further reading](59e9a2b5-ac79-4266-890b-f22c01ed3c18.md) · *alphaville*
 - [Missing: services disinflation](f32a0444-868e-44d5-a762-4b0e77b9fdf7.md) · *unhedged*
+- [Octopus Energy’s tech spin-off plucks value from the deep](25c5ea4c-ece5-408b-9b38-638dd7917811.md) · *lex*
 - [Plunge protection, by Cathie Wood](987d2db0-76fb-4f0f-aaf6-57711595e8b3.md) · *alphaville*
 - [FTAV’s Friday charts quiz](f05de357-f337-4654-a93d-c005f6985bb4.md) · *alphaville*
 - [Markets hit record highs as ‘Fomo’ infects investors](02b4525e-79e6-4f73-ad82-bc32a714b8c7.md) · *equities*

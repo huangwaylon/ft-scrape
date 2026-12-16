@@ -1,6 +1,6 @@
 # 2026-07-22
 
-40 articles · [July 2026](../README.md)
+41 articles · [July 2026](../README.md)
 
 - [OpenAI admits AI ‘agent’ caused major cyber breach by itself](9db74b25-45ad-4187-b4d7-0e4d414fe41c.md) · *technology*
 - [Investors fear Japanese bond bets risk becoming new ‘widow-maker trade’](7143bee9-07fc-45ab-99c9-00ae2559e724.md) · *markets*
@@ -36,6 +36,7 @@
 - [Why ‘workforce orchestrator’ is the next hot job](d8d5490a-99dc-41fd-9e05-c8143721c539.md) · *technology*
 - [India should listen to its frustrated youth](f51afc65-1569-446c-a23e-5afa583a67c2.md) · *ft-view*
 - [Aston Martin strikes £550mn debt deal despite creditor objections](c087714d-7d46-449b-9684-eba1975d313a.md) · *markets*
+- [Google burns through $6bn in cash as AI spending climbs again](b02f972c-c764-4006-9377-42563d9d5530.md) · *technology*
 - [Tesla shares tumble 11% after discounts hit profits](dc5e629b-562c-41e3-8b89-350af6960adc.md) · *technology*
 - [Taiwan’s drone ambitions play to its tech manufacturing strengths](98b89ef9-f36d-4ab9-8ee3-0c0940ffd734.md) · *lex*
 - [Russian gas cargoes to stay exempt as EU agrees new sanctions deal](3a40d574-41fe-4e04-a958-1173bb07f064.md) · *markets*

@@ -1,16 +1,19 @@
 # 2026-07-30
 
-45 articles · [July 2026](../README.md)
+49 articles · [July 2026](../README.md)
 
 - [Investors warn Bank of Japan faces test to inflation-fighting credibility](f22b9197-db1e-4270-99c1-dcf867227aeb.md) · *markets*
 - [Winner of US-China AI rivalry falls 2% in Hong Kong debut](cc7d24ec-abfe-440b-9e85-4d725567f278.md) · *markets*
 - [‘My life’s screwed’: Korean investors stress out after AI bubble bursts](23f388eb-e8ab-4fb1-b1ca-8e04eb4561a1.md) · *equities*
+- [Leopold Aschenbrenner’s Situational Awareness seeks to raise capital after AI rout](280336bf-dbed-405f-b38e-5af644a21549.md) · *technology*
 - [In-house legal teams get creative with AI tools](b73d3667-f741-4deb-86ba-586f06d2530f.md) · *technology*
 - [Fed holds rates as inflation fears grow](7479ff1d-0aeb-4b15-93be-ff81bfeed95e.md) · *markets*
 - [Global surge in copper theft snares telecoms and trains](5ee7595d-a85d-432d-b269-90f1b4cf1920.md) · *markets*
 - [Home water harvesting is being supercharged by Nobel Prize-winning tech](74b0e527-b549-4c8b-81e9-3649d417a9ff.md) · *technology*
+- [The flood of fakes on Vinted](34a9410e-abb6-4e51-8164-eb2ee895ac70.md) · *technology*
 - [Piers Morgan: from journalist provocateur to YouTube mogul](f248b78b-c973-416c-a328-96038bc09c6f.md) · *technology*
 - [ByteDance’s big bet on AI](fde2dd97-317a-41b8-a746-d917c5680397.md) · *technology*
+- [CuspAI's Max Welling: ‘We are building molecules to remove forever chemicals from water’](5c2ae092-14af-4bd1-8e3d-8996755cba6a.md) · *technology*
 - [UK North Sea oil companies look overseas for growth](2bd92fad-6c5c-45ef-b975-5dee517fd268.md) · *markets*
 - [The UK has worse mobile coverage than Romania. Why?](db17cde4-eb38-4bac-9413-a3e8ea3a6630.md) · *technology*
 - [Hedge funds raise bets against US-backed critical minerals companies](5f861140-d36f-4765-b0bb-44d26df05123.md) · *markets*
@@ -19,6 +22,7 @@
 - [Peak Greggs is rolling ever further into the future](e473159b-470a-432c-b376-962809626b1c.md) · *lex*
 - [Virgin Media O2 owners weigh options to slash £22bn debt pile](795c4ff8-bd2d-42bf-9252-3a793dec22ab.md) · *markets*
 - [Deutsche Bank swings from overexcitement to overcorrection](fc8963a1-d30b-4b95-adfd-bc2eff115f0d.md) · *equities*
+- [The tech wreck roiling Wall Street](4f6e5ad5-395b-41ac-9672-bd6880dc05a7.md) · *technology*
 - [The corgi-inspired ETF provider that wants to disrupt BlackRock](e3ed0f3d-52c0-45f5-b1f2-9b0e406026c7.md) · *alphaville*
 - [Chinese stocks on track for worst month in decade](5052b22e-aeca-4043-88af-dd7da3661a49.md) · *equities*
 - [Kevin Warsh is confusing markets](fe3fe258-62ab-4a71-8c8b-747f9559fd05.md) · *unhedged*

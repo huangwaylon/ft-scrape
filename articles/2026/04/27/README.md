@@ -1,6 +1,6 @@
 # 2026-04-27
 
-35 articles · [April 2026](../README.md)
+36 articles · [April 2026](../README.md)
 
 - [Chip toolmaker Tokyo Electron cuts ties with executive linked to Chinese rivals](dcc1b342-0d2a-4c1d-8e69-8d201dd2dec6.md) · *technology*
 - [Should your board appoint a bot?](082192c1-a888-4000-8796-020c83a2b4f3.md) · *technology*
@@ -36,4 +36,5 @@
 - [Google staff urge chief executive to block US military AI use](9270ce04-558c-44e8-816f-a40219cd5007.md) · *technology*
 - [Meta’s Chinese stumble suggests declining tolerance for shades of grey](bb4837d4-9357-4747-bb72-c192c6315ef0.md) · *lex*
 - [DR Congo creates $100mn ‘Mining Guard’ to protect critical minerals](46a534bb-7c13-41b1-b686-455d41b70070.md) · *markets*
+- [King Charles and the ‘special’ relationship](7fa062f3-fb30-47c6-8a1e-a559e926a53e.md) · *ft-view*
 - [Blue Owl investors shun cut-price exit offer from Boaz Weinstein](634b8423-277f-437f-a613-7375d56d76dc.md) · *markets*

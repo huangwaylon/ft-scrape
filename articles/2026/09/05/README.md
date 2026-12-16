@@ -1,11 +1,12 @@
 # 2026-09-05
 
-12 articles · [September 2026](../README.md)
+13 articles · [September 2026](../README.md)
 
 - [‘RAMageddon’ hits consumer electronics as AI drains chip supply](ea9a9dcc-b1df-49b0-b80c-f320161b9efa.md) · *technology*
 - [EU counterterror envoy urges pressure on social platforms over youth extremism](18900164-fa33-4d6d-a39e-6898043cd62f.md) · *technology*
 - [Gadgets to get you off your phone](a85483f0-c507-468e-a2a6-1fab11bfa093.md) · *technology*
 - [The repo market is the ‘dark matter’ of finance: powerful and perilous](8a7e8202-d800-4fb1-a8f0-eeb4536578f7.md) · *markets*
+- [US Republicans revolt against Flock AI surveillance as tech backlash intensifies](b207536e-6def-4080-878f-d0eba61d11e0.md) · *technology*
 - [‘In search of a better time’: a Gen Z response to digital slop](32006b7d-3a33-43b1-9297-d66551dd9f75.md) · *technology*
 - [The gloves are starting to come off in markets](d3f7a1a1-7fc1-4349-a202-a6fee6ef4a5b.md) · *equities*
 - [Uber picks a side in driver vs robotaxi wars: its own](18639405-0e49-44e5-be69-cd7988cbdf27.md) · *lex*

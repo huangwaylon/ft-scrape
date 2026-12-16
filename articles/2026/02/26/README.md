@@ -1,11 +1,16 @@
 # 2026-02-26
 
-25 articles · [February 2026](../README.md)
+41 articles · [February 2026](../README.md)
 
 - [Iran to offer ‘commercial bonanza’ to US companies](27f02d44-a223-4934-8f2b-7cfd8772b181.md) · *markets*
 - [Japan is the ultimate Halo trade](30b29435-dacf-40d9-b5fc-4ca9ec598fe9.md) · *markets*
+- [Drone swarms and deal fever: consultants cash in on Europe’s defence pivot](2dedb65f-fecc-4a86-9b38-0cf604b5dbd0.md) · *technology*
+- [Consultancies prioritise the human touch](a7efddbd-05b5-4c2a-bd52-083f19fc6dd8.md) · *technology*
+- [The Silicon Valley billionaires spending big to write America’s AI rules](c1823595-d0f6-49a4-8a10-3d91c92da8f6.md) · *technology*
 - [US should not be the default IPO choice](b5f81c59-3c2c-4fff-9e17-4bc4c4e5558f.md) · *markets*
+- [Volkswagen in robotaxi push to challenge Waymo and Tesla in self-driving race](8ee5c17c-1eb2-41d6-9a7f-288ea9e66a45.md) · *technology*
 - [UK government debt sales set to fall for first time in four years](d082b3ab-99d2-4726-8da8-ec9b843a7373.md) · *markets*
+- [Italy pitches a nifty idea to cut power prices](d4a61122-cb00-41fe-844f-a68f3a872cc5.md) · *lex*
 - [How Blue Owl’s battles sparked a chill for private credit](f2deb825-86d3-4b5d-805b-aee77e0b8384.md) · *markets*
 - [Tech groups turn to more chip-backed loans to fund AI arms race](3ea1c95d-468e-4cc6-a221-492243e48a5b.md) · *markets*
 - [Black and Blue Owl](4f57094c-6255-431b-a711-8112e49725bb.md) · *markets*
@@ -16,14 +21,25 @@
 - [London Stock Exchange Group plans £3bn buyback amid Elliott pressure](dda35fc6-292b-4ffc-8869-bc3abe41dc51.md) · *equities*
 - [China’s latest chip push and AI fever in India](4a0d4199-735f-420c-a466-c2674817c786.md) · *technology*
 - [Rolls-Royce boss defends state aid bid for new engine despite share buyback](4b1a2538-f86a-4509-8cad-ee1a82856de2.md) · *equities*
+- [Jupiter posts first annual net inflow since 2017](e09d37d9-2f99-410f-a0e7-f25699642d20.md) · *markets*
 - [UK media groups unite to tackle AI ‘scraping’ of journalism](2622f8d7-9564-434c-bae6-a0c4c254be49.md) · *technology*
 - [Can drones be stockpiled? Europe wrestles with weapons dilemma](b5ee2129-8f6f-493b-aa33-c593f3c5bb6a.md) · *technology*
+- [What is AI ‘distillation’?](4ee94860-d8e6-4f99-b59b-899e89ede5d5.md) · *technology*
+- [Trump touts ‘drill, baby, drill’ agenda in State of the Union](0f391edb-a668-4666-a5f8-2e73af6c047f.md) · *markets*
 - [The AI Shift: Do we really know which jobs are most at risk from AI?](8d3b02a3-c929-46a1-b79e-dbcdb1d10e15.md) · *technology*
 - [Wall Street turns to complex trades to dodge AI ‘implosions’](dede31ed-6b85-4e12-b9c9-3bfbd4449d75.md) · *equities*
+- [Gulf petrostates rush to export crude amid fears of US strike on Iran](f5563121-d6e7-4c26-ba31-7a09993753d2.md) · *markets*
+- [Hong Kong stakes its claim on the global gold trade](c4414852-ae4a-4f2c-bb2d-12fe745b7f36.md) · *markets*
 - [Maybe corporate credit is just boring and fine](20ff409b-d2bb-46cb-86bb-3d7005dc5015.md) · *alphaville*
+- [The challenge of pricing AI’s impact](599fb2c0-67fa-4d43-9efb-0da3c63dc660.md) · *markets*
 - [Tech stocks dip as Nvidia results fail to quell AI spending fears](62e713ad-ffdc-4898-8492-481815d1aff0.md) · *markets*
+- [AI and the crisis of confidence in the British state](fb52e81c-237f-43d0-a07d-3bd5580ca518.md) · *technology*
 - [The little-known commodity fuelling Sudan’s civil war](ec8a3b7b-d5bb-4ba3-9d50-a6bfd54953b8.md) · *markets*
+- [Britain’s great data centre balancing act](05f182a9-7402-4613-9ef3-eea9a5d9f543.md) · *ft-view*
 - [What went wrong at PayPal](fde9504e-39ad-421e-a715-9db34d7e7067.md) · *technology*
+- [Vanguard reaches settlement with Texas in key case on ESG investing](b619bf8f-d23e-4e58-a1c9-536fd979a81a.md) · *markets*
+- [US regulator scrutinised over bank licence sought by Trump crypto venture](d43bee0f-d187-4d3a-814a-0a160876fbc8.md) · *markets*
 - [Hedge fund Millennium poaches Goldman’s equities co-chief](6554d91e-c2b7-4510-9db7-2ac4bd62469e.md) · *markets*
 - [Sales fall short of expectations at online betting group Flutter](7fca5686-882b-4b2a-8915-fdc25fefa115.md) · *technology*
 - [Paramount clinches Warner Bros deal after Netflix walks away](fdb3478b-a124-403e-ab39-0d0b33493294.md) · *markets*
+- [Jack Dorsey’s Block to cut workforce by ‘nearly half’ as it leans on AI tools](50b9952e-ec3b-4fae-874f-c5e8424fcb96.md) · *technology*

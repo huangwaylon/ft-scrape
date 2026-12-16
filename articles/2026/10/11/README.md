@@ -1,11 +1,12 @@
 # 2026-10-11
 
-13 articles · [October 2026](../README.md)
+14 articles · [October 2026](../README.md)
 
 - [US hits commercial tanker in Gulf of Oman as tensions flare](f9b9f937-97b0-4a03-90f6-05d7c7344ab9.md) · *markets*
 - [Global private equity fuels Indian healthcare’s push into smaller cities](09cde3c2-26d3-4390-8fc0-f6292561a5bf.md) · *markets*
 - [Academic publishing is a study in fighting AI slop](ec58cb02-fe44-4d64-af8c-eca22bfa3be3.md) · *lex*
 - [Russia steps up bid to kill European defence chiefs, spy agencies warn](5da2dd05-9583-4a75-b018-2c5024383ec4.md) · *technology*
+- [What if AI prefers CVs written by AI?](b7671d34-878e-45ae-ba6e-fd83dfcdd46c.md) · *technology*
 - [JPMorgan bets on European asset management growth](bad44d91-2324-444c-9070-ea5beb406593.md) · *markets*
 - [The problem with your AI therapist](ab9e2f3e-1586-4c63-b423-6a179437fc13.md) · *technology*
 - [Private equity can cut ‘best’ deals in current climate, says Permira boss](b42bb760-3eda-430d-adfd-69c359425c1d.md) · *markets*

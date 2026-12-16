@@ -1,13 +1,16 @@
 # 2026-05-15
 
-42 articles · [May 2026](../README.md)
+51 articles · [May 2026](../README.md)
 
+- [Bollywood stars fight identity theft](c50c593c-c3b7-4969-b3a4-28b0467b67ac.md) · *technology*
+- [In-house legal teams step up on AI strategies](db916f87-a012-480f-9743-9b17777627fd.md) · *technology*
 - [Hong Kong listings boom sparks legal hiring spree](57213611-8331-41e6-bf66-7c5cf22c9e75.md) · *markets*
 - [The growth of ‘build-your-own’ legal AI tools](cd92f4f8-cc5e-40cb-8fef-f909f81b7355.md) · *technology*
 - [Japanese text opens new legal tech chapter](8357fdf3-7131-4be8-aeb5-be5a25eeddb7.md) · *technology*
 - [Fallout from China housing slowdown grinds on in offshore courts](38df2dfe-0204-43a0-a232-92775ad3097c.md) · *markets*
 - [Australian law firms are taking a lead on navigating best use of AI](63e1f03f-9b98-4c02-a268-08e6713bd561.md) · *technology*
 - [Business of law: case studies](5a6d10b2-edae-496e-842b-d536f0cc9b9e.md) · *technology*
+- [Anthropic agrees terms of $30bn funding deal at $900bn valuation](9deae3c6-716d-4f4d-8b09-434d8519f847.md) · *technology*
 - [Is it time to worry about India’s foreign exchange reserves?](a665b727-4a08-4ee3-8c0f-a67055e52a1b.md) · *markets*
 - [Obscure Japanese stock measure widens on global hunt for AI winners](f9bffe4e-30ca-44a5-ab2f-0ed85fbf00a7.md) · *markets*
 - [Brands think smarter on luxury wearable tech](02446e31-e51c-4a19-816f-a46947d45bd1.md) · *technology*
@@ -15,6 +18,7 @@
 - [Why the oil futures curve is not a crystal ball](07b8ad0d-86d3-4874-a264-17c34ea3b036.md) · *markets*
 - [Saudi Arabia curbs complaints about jobs for foreigners](0fe4a1e7-cba8-4740-9891-523f34ad6392.md) · *technology*
 - [Euan Blair’s Multiverse hits $2.1bn valuation in AI workforce training push](ec5764f0-b783-48ac-9f16-a0ecb9da9636.md) · *technology*
+- [It could be time to bet on airlines — including unloved easyJet](6f84494a-6d0a-44fe-a7d4-b64464eb8d18.md) · *lex*
 - [Britain’s debt cage](681c033e-de48-4edc-9214-339fde583c9a.md) · *markets*
 - [SpaceX IPO set to ensure Elon Musk cannot be fired](00382ab9-3dfe-468c-8966-853cd787dd43.md) · *markets*
 - [Why Warsh wants the Fed to keep quiet](216c5568-9900-4b69-b4ad-479d860ec225.md) · *gillian-tett*
@@ -27,6 +31,7 @@
 - [FTAV’s further reading](39e412d7-b58a-4967-8ba5-cb12d5e2d3b7.md) · *alphaville*
 - [The great global bond freakout](23e79562-6383-4ec1-ade6-c4285ebb062e.md) · *unhedged*
 - [Gilts fall as traders brace for Andy Burnham to challenge Keir Starmer](d9a66be6-fa98-43d0-badc-b23a13cc7525.md) · *markets*
+- [Japanese flash memory maker’s profits surge on AI frenzy](1e2641ba-14ba-403d-86eb-e484df00964b.md) · *technology*
 - [Chasing Utopia review — former Google exec warns against AI in measured documentary](6999a9cc-3669-467b-92d8-a3ee999968ea.md) · *technology*
 - [Schroders plans to exit China mutual funds business after just three years](af307ee3-1b50-436e-a2a2-70a197ab5c4d.md) · *markets*
 - [Elon Musk’s X promises stronger action on illegal hate and terror speech after Ofcom probe](ef82f383-81c0-4dbd-8a1c-81f9020b6761.md) · *technology*
@@ -36,11 +41,15 @@
 - [BoE’s Pill votes for a free return path back to earth](8a47c39e-4ac2-424b-b2d1-e0513ae0cc8e.md) · *alphaville*
 - [Global bonds tumble on fears of inflation shock from Iran war](02015e49-fe11-488f-9e45-9fe70943d155.md) · *markets*
 - [Nobel laureate Al Roth and the economics of organ sales](4795aab2-542f-4a07-a6d5-e1c671845b47.md) · *alphaville*
+- [Are we thinking about AI and productivity all wrong?](197acda2-028f-484e-9489-140443289bbf.md) · *technology*
 - [FTAV’s Friday charts quiz](7e2fb3e8-cb91-4428-9ba2-0da79f95d1e4.md) · *alphaville*
 - [EY retracts study after researchers discover AI hallucinations](a61cbcae-95e4-4449-86e1-ef40fb306f4e.md) · *technology*
+- [QVC’s creditors have a nasty case of buyer’s remorse](4fbcd15f-e9e2-4076-9cc2-1e0f4cc27ba1.md) · *lex*
 - [Ovo founder in line for £30mn payout ahead of Eon sale](bcdf7f55-981d-425f-ac35-ecbc7691499b.md) · *markets*
 - [Peru run-off pits autocrat’s daughter against leftwinger](5332646a-8c75-4c4b-9b97-e664ebdf9bd1.md) · *markets*
 - [Party time for stock markets cannot last for ever](87c5ebda-a18e-4eeb-8298-d13bdacf4d50.md) · *markets*
+- [Directors’ Deals: Softcat finance chief buys in ahead of AI boost](64e73404-dec9-49cd-9292-4a4e60a15e48.md) · *technology*
+- [Xi, Trump and the Thucydides trap](09e3a61b-505d-4685-a2fe-99a446f0a865.md) · *ft-view*
 - [Crypto CFDs are here save the City, apparently](69d381ff-162d-44ae-beac-f5166017c944.md) · *alphaville*
 - [Mark Carney strikes deal over new Canadian pipeline](dc17c76d-fb1b-4722-8e59-5f8e7becec85.md) · *markets*
 - [US federal prosecutors scrutinise BlackRock private credit fund](59ab31ca-e5d3-4d22-b943-02c139db6822.md) · *markets*

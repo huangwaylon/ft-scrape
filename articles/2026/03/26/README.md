@@ -1,6 +1,6 @@
 # 2026-03-26
 
-42 articles · [March 2026](../README.md)
+43 articles · [March 2026](../README.md)
 
 - [The rise of China’s hottest new commodity: AI tokens](2567877b-9acc-4cf3-a9e5-5f46c1abd13e.md) · *technology*
 - [Hong Kong weighs ‘big bang’ tax cuts for asset managers](b018d802-a7d1-4853-9acd-d3007a61cf72.md) · *markets*
@@ -16,6 +16,7 @@
 - [FTAV’s further reading](110943ca-b24b-42aa-9e8b-bb8a4e680edb.md) · *alphaville*
 - [Now and forever, a stockpicker’s market](74d42b3b-81e7-4707-97ec-3a5b6d1ede04.md) · *alphaville*
 - [The peace trade](d7931f07-59b2-49e0-982d-5552240add2a.md) · *unhedged*
+- [A CPU crunch and Alibaba’s latest chip](23031c83-7a4a-4a59-a30f-a98900064504.md) · *technology*
 - [Co-op chief to step down as cyber attack costs mount](f0a73e78-1c80-4ab0-b5f6-88e3222bd0ff.md) · *technology*
 - [Carlyle and KKR to build $2bn data centres for US Army](332c1134-18c4-4e80-a9c3-06aa0c20513e.md) · *technology*
 - [OpenAI puts erotic chatbot plans on hold ‘indefinitely’](de9bf0af-b241-424f-8229-5870b1c0d93d.md) · *technology*

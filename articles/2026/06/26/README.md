@@ -1,18 +1,24 @@
 # 2026-06-26
 
-28 articles · [June 2026](../README.md)
+34 articles · [June 2026](../README.md)
 
+- [Trump administration asks OpenAI to stagger release of new model to vet users](0580e5c9-75b8-4cc5-803d-fbb4e82bb3ad.md) · *technology*
+- [How to win at AI (if you’re not the US or China), with AI minister Kanishka Narayan](528aa9fe-0276-4ee4-a53d-5e331f49f8b7.md) · *technology*
 - [Bending Spoons tries out an odd kind of financial magic trick](89354fd7-cbb7-4e98-87c5-68fbd7b46a46.md) · *markets*
+- [Revolut scraps ‘remote-first’ working for graduate hires](f0e12920-bac5-4f5b-aad1-79e350742d84.md) · *markets*
 - [Elon Musk’s SpaceX plans Starlink mobile push into US consumer market](42af0f15-3aa9-49b7-b429-4a39540af03e.md) · *markets*
 - [How the DeepMind mafia brought the AI boom to London](6a3a46b9-4725-469e-a909-917768a74afb.md) · *technology*
+- [Binance to stop providing services to EU clients after failing to obtain licence](c1765ad5-022c-4bc3-9295-ef80791a2977.md) · *markets*
 - [S&P 500 notches longest losing streak in 10 months as chipmakers slide](bb70e272-5b09-4806-8b19-7c03c350f580.md) · *markets*
 - [Brexit has made the UK more European, says Goldman Sachs](ad4a3d3e-5e2d-4a81-bd93-6cf4a2593f0d.md) · *alphaville*
 - [DeepSeek plans hiring spree in escalation of China’s AI talent war](e0b071ad-d3ea-4b9d-834e-84b23b48b385.md) · *technology*
 - [The leadership change in US stocks](42420d57-f466-4b01-bc4a-4d68f9e0b6c0.md) · *unhedged*
 - [FTAV’s further reading](ddd37a73-add5-46e9-b83f-cf4384d8c42a.md) · *alphaville*
 - [Why poor countries won’t restructure](784c43af-7a68-4ca5-aa24-49704c567ebb.md) · *alphaville*
+- [US imposes sanctions on Rwanda gold refinery](a16d4b42-079f-418f-a792-1c9acd9ece12.md) · *markets*
 - [Your summer holiday is a retirement killer](50d18d45-b103-4f01-aff7-02083d532aed.md) · *equities*
 - [Unilever explores bid for $4bn supplement maker Thorne](cf6eb185-4976-4484-80ff-793aaff2f439.md) · *markets*
+- [What will Europe’s heatwave cost?](ed26a7f9-0c32-426b-88c6-a46121bef8a4.md) · *markets*
 - [The stocks doing the earning are mostly not the stocks doing the rallying](eda52825-e7e5-47af-b16f-22ee1e6f4d99.md) · *alphaville*
 - [Germany urges EU to suspend methane rules after US pressure](c5c97c40-6afe-4a22-a9b8-aea456b85326.md) · *markets*
 - [FTAV’s Friday charts quiz](0e23b486-6107-499a-b640-bb1dd56174d3.md) · *alphaville*

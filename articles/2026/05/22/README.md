@@ -1,6 +1,6 @@
 # 2026-05-22
 
-27 articles · [May 2026](../README.md)
+29 articles · [May 2026](../README.md)
 
 - [Global buyout funds to exit China’s data centres with final $1bn deal](c6ded5c6-6343-4e9b-a170-7232ab28f63e.md) · *markets*
 - [Blockbuster IPOs to take Wall Street by storm](41d65ac2-c2b7-440e-8abd-a336ad035e4c.md) · *markets*
@@ -17,6 +17,7 @@
 - [A bitcoin miner spent $860k armouring vehicles for its bosses, a fact for which we have very little context](71d7486d-89b5-48ac-8f94-857578c0a03b.md) · *alphaville*
 - [FTAV’s further reading](22414bcd-b97e-41c7-8ccb-0eb9fd6bd046.md) · *alphaville*
 - [Carson Block: ‘Maybe the dumb money is the smart money’](58919bd7-37f6-40fd-a63a-efde27d253ed.md) · *unhedged*
+- [Shipping exchange argues Strait of Hormuz is not closed in lawsuit defence](d2cb463e-fa6e-47c1-9d78-77fd0e72b228.md) · *markets*
 - [Rachel Reeves would like you to order off the kids’ menu](074bbce7-7527-4b38-b836-b336e5c5622a.md) · *alphaville*
 - [FTAV’s Friday charts quiz](c7ae436b-15ec-4261-9556-26512baf16d6.md) · *alphaville*
 - [Gilt relief rally sends yields to biggest weekly drop since 2023](7131f9e0-46b5-4a31-90f2-277ee2337f09.md) · *markets*
@@ -25,6 +26,7 @@
 - [If you think you understand bonds, you don’t](e7258e06-7be0-4578-80d1-994f27ba3c2b.md) · *markets*
 - [A gargantuan energy deal for the AI age](d70509da-493c-4648-921f-8a8a9a98395c.md) · *markets*
 - [How the British army simulated World War 3 in Charing Cross Tube station](53b33c4f-7e1e-496e-8f6b-e363aa1ba759.md) · *technology*
+- [To infinity and beyond, with the SpaceX IPO](0e5ab16c-957e-44d6-aa16-fe23412ef6df.md) · *markets*
 - [The boutique bank that eschews blockbuster bragging rights](d8f5a076-a87c-4427-a043-24387e1170a2.md) · *markets*
 - [BrewDog co-founder to attempt comeback with ‘Second Best’ beer brand](cc479c63-1734-4411-b68f-680b6f3c31ab.md) · *markets*
 - [The risks to the legacy of Barney Frank](0a69e869-11ba-429d-94be-2801ec5133d4.md) · *markets*

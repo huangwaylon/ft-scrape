@@ -1,9 +1,15 @@
 # 2025-10-03
 
-5 articles · [October 2025](../README.md)
+11 articles · [October 2025](../README.md)
 
+- [The AI capex endgame is approaching](c7b9453e-f528-4fc3-9bbd-3dbd369041be.md) · *equities*
+- [Have we passed peak social media?](a0724dd9-0346-4df3-80f5-d6572c93a863.md) · *technology*
+- [Munich airport forced to close after drone sightings](271b7fc9-70d2-4dfb-aab3-e28039edf691.md) · *technology*
 - [In space, nobody can hear you budget](1317155e-9a5e-4099-9a67-407d83bb76fb.md) · *alphaville*
 - [FTAV’s further reading](6da77eb0-c268-4d59-934e-9f049cb7a898.md) · *alphaville*
+- [Want a quick economic win? Look to university spinouts](a06f0791-be5e-422b-a302-6a3a4b827929.md) · *technology*
+- [Do I need to get a VPN?](e6afde94-720e-4952-ad33-077c53f1e650.md) · *technology*
 - [FTAV Q&A: Jim Chanos](af2750c2-6d84-4109-9bb0-49195b858d8e.md) · *alphaville*
 - [FTAV’s Friday chart quiz](d1c0d732-afd2-4e08-ae25-efa98d9e4fd2.md) · *alphaville*
+- [Daniel Ek, the Spotify founder who wants to stay in control](c3fe7168-e44b-4171-bdd9-4575585a5107.md) · *technology*
 - [Elton John takes the knee, and the World Gold Council takes the p___](759e6b27-6fa4-441e-800f-c55b9b1a0de2.md) · *alphaville*

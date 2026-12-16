@@ -1,9 +1,10 @@
 # 2026-09-04
 
-31 articles · [September 2026](../README.md)
+32 articles · [September 2026](../README.md)
 
 - [Indian diaspora comes through with dollars](96be9e00-0409-48b8-a7aa-97614058f799.md) · *markets*
 - [Australian property developer collapse ripples into private credit markets](26b050eb-2b32-4d89-b847-4464ada5ff03.md) · *markets*
+- [Memory chip mania isn’t going away, with Dan Kim](d4164a3c-3ae1-46ba-912a-d6fccbc619d7.md) · *technology*
 - [Trump-linked companies race to secure deals for Venezuela’s oil](939e55ad-1d5c-45cf-995d-1db6754c8f6b.md) · *markets*
 - [America must learn AI lessons from Astro Boy](68751904-522a-41cc-85e0-08015fe75059.md) · *gillian-tett*
 - [Chime is a winner when consumer finance goes K-shaped](23489956-0f0a-4ffd-a73b-3f541964aa78.md) · *markets*

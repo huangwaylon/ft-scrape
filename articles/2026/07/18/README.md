@@ -1,7 +1,8 @@
 # 2026-07-18
 
-13 articles · [July 2026](../README.md)
+14 articles · [July 2026](../README.md)
 
+- [Oil ‘wildcatter’ who cracked Alaska looks to Venezuela for repeat success](85184701-3997-4fd6-bf3e-d1f865963873.md) · *markets*
 - [The quiet case for listening to plants](0f4b85d5-88c9-4928-bbcb-38d687d5f382.md) · *technology*
 - [The next crash: why this time might not be different](de2978b0-481c-4af5-9e77-9e34650fb20f.md) · *equities*
 - [‘Gullible and ridiculous’: Dave Eggers on why no one will read AI novels](1c833e7b-3cba-4b87-8b45-33d6c2bd468e.md) · *technology*

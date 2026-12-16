@@ -1,9 +1,10 @@
 # 2026-09-16
 
-33 articles · [September 2026](../README.md)
+34 articles · [September 2026](../README.md)
 
 - [Why the US and China are at odds on AI threats](83023f2f-0c12-4239-bf27-99d8e378ec5d.md) · *technology*
 - [FT Weekend Fest: Is the AI boom a bubble?](1f32a85c-7866-4b09-b70e-051a94265e5e.md) · *technology*
+- [Meet the Fuggers: Europe’s richest family ever](91070dcd-5b35-44f1-8941-60efaefc2c47.md) · *gillian-tett*
 - [Can our children still prosper in the age of AI?](b59fa5e0-c0e7-4c3f-856d-9cfd11f878ed.md) · *technology*
 - [A hotter planet meets dearer money](9e7aa9ce-6c02-49fc-9224-62fb5767f1b1.md) · *markets*
 - [‘Buy British’ military procurement is a poor way to defend the realm](3a216d29-6ed0-46a2-9835-2d9b427b7e88.md) · *lex*

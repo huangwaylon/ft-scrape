@@ -1,6 +1,6 @@
 # 2026-08-17
 
-26 articles · [August 2026](../README.md)
+27 articles · [August 2026](../README.md)
 
 - [The next China shock will come from open-source AI](2f705a5a-2c4e-4bca-b08a-ed9372ef3b2e.md) · *technology*
 - [Olympus boss tries to beat buyout firms at their own game](db29304b-6a28-4e12-8125-3f9658efb89e.md) · *markets*
@@ -28,3 +28,4 @@
 - [Monzo chair Gary Hoffman to step down months after shareholder revolt](01b0ac67-3e80-42eb-b0f6-3128f484101a.md) · *markets*
 - [ExxonMobil advances Mozambique gas project despite terrorist threat](61b8162e-6c50-4775-8bb5-fff1259a9cf3.md) · *markets*
 - [UK is going the wrong way about protecting pubs](fc94e1f6-3f22-4fb9-b4a5-682c425e4d49.md) · *lex*
+- [FirstFT: Global bond sell-off deepens](8cafeb3f-f11b-41ba-a67c-61072823eeb4.md) · *markets*

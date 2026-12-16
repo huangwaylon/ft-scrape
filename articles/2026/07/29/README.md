@@ -1,6 +1,6 @@
 # 2026-07-29
 
-38 articles · [July 2026](../README.md)
+44 articles · [July 2026](../README.md)
 
 - [Tech rout roils markets after SK Hynix profits disappoint](e8e3a60a-059c-45b5-bbe3-49add14fd343.md) · *markets*
 - [Rio Tinto buoyant on AI demand for metals as earnings soar](b65619cf-0a79-443c-beef-ea9410f5caff.md) · *markets*
@@ -12,8 +12,10 @@
 - [The dilution cycle hiding in tech valuations](99967aac-5878-4789-88ad-f3d826cede6f.md) · *markets*
 - [Ukraine adapts strikes on Russian energy industry to hit critical components](5ca782bd-5c4a-45f8-9a7a-5793d800321d.md) · *technology*
 - [How absurdist memes turned into war propaganda](7a2a7d09-5f97-4ec9-86ed-3cd7bab346ae.md) · *technology*
+- [Bags or baubles? How AI wealth divides luxury stocks](151e0768-7338-46d9-8c3a-49d6d595f8bb.md) · *lex*
 - [Bank of England probes Asian equity risk at prime brokers](3a99b024-c7bc-4f10-ad77-3cdfccbc39e8.md) · *markets*
 - [Chinese space industry’s ‘stunning growth’ alarms US security experts](fedcff18-6ccb-4cbe-b4c2-b852d37943ae.md) · *technology*
+- [PwC published reports on AI marred by AI hallucinations](7e149ac8-2ce2-4266-8940-192f9821b33c.md) · *technology*
 - [The LLM FOMC votes to raise](76b48bee-41ec-4dbe-b42f-f84d807743d9.md) · *alphaville*
 - [FTAV’s further reading](e7bf9856-7e88-4615-a19e-c87f8ef207d5.md) · *alphaville*
 - [AI isn’t taking jobs, yet](e5f66a11-02bc-4caa-bdbf-9ed1f60747f5.md) · *unhedged*
@@ -27,16 +29,20 @@
 - [How long can big investors ignore climate risk?](33a76289-6fff-4282-9270-1e97e95e84b5.md) · *markets*
 - [CMA drops pursuit of private equity executives over price gouging](cd190fd5-5675-4896-87f5-1b3e985e4dde.md) · *markets*
 - [Jim Leaviss, Bond Vigilante, 1971-2026](882e08d2-4c99-4a49-9afb-f7fa748abe9f.md) · *alphaville*
+- [Brookfield and NextEra to build $100bn AI campus on ex-nuclear weapons site](7a33e045-57c0-4cf7-bb1b-a7f4ecdc1e30.md) · *technology*
 - [Elon Musk settles long-running legal battle with X advertising group](e1725176-ebe2-4d29-abe9-a27e11e8c1a8.md) · *technology*
 - [Zijin’s $4bn deal with Allied Gold collapses](504b632a-85bf-4c7b-9def-0b2c02cc46fe.md) · *markets*
 - [South Korea cracks down on risky retail funds after tech rout](38420819-2073-42d6-a14f-2c9a28e5970d.md) · *markets*
 - [The Fed’s next step is far from clear](42f17eda-ac25-464b-9c7a-8777d6164613.md) · *alphaville*
 - [Here’s how to make North Sea drilling compatible with net zero](ee2a2d3b-dc5d-4ee2-8ad6-78c4b00fca8a.md) · *markets*
+- [Nvidia’s chips may be novel, but its ‘circular financing’ isn’t](33714af0-a646-4271-8078-49a87182917f.md) · *lex*
 - [US oil inventories fall to ‘precariously low’ level as Iran war disrupts supply](86f37415-cc80-4ea6-bc03-87c96cb831f4.md) · *markets*
 - [Reality bites for South Korea’s memory chip wonder-stocks](b779208d-d587-4482-881c-41b063c4e235.md) · *markets*
+- [Social care reform is a test of UK politics](ba9a6450-1dbc-4ff9-98e0-2f1b922c2839.md) · *ft-view*
 - [For sale: Saba repellent](ef1da506-6d2c-4e09-8b1b-6f6bb416a0a7.md) · *alphaville*
 - [Meta shares tumble as Mark Zuckerberg tries to sell his vision for AI ‘agents’](06d941ed-8136-46a4-a2ec-44bea1b35c3b.md) · *technology*
 - [Microsoft adds record $450bn in market cap as results cheer investors](da7c4472-cb30-4b82-b321-d82c1859419e.md) · *technology*
 - [Qualcomm posts shrinking sales and profits as chip costs hurt smartphone market](d5762ed8-a384-4c6a-9f5e-8bce573cf0a0.md) · *technology*
 - [US borrowing costs hit 19-year high as Federal Reserve defies inflation fears](c4eedbe8-6345-48b6-8d44-5cc5b0bea2c7.md) · *markets*
 - [MoD’s Afghan data leak was ‘foreseeable systemic failure’, say MPs](f8d3ad2e-83bb-41a9-99d2-8004a2e8c22a.md) · *technology*
+- [Jair Bolsonaro faces legal challenge over AI avatar](e18c380f-c25d-4e91-8135-d9c2424ab720.md) · *technology*

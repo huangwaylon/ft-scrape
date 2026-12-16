@@ -1,6 +1,6 @@
 # 2026-03-04
 
-33 articles · [March 2026](../README.md)
+36 articles · [March 2026](../README.md)
 
 - [Middle East war day 5 as it happened: Rate of Iranian missile launches is declining, western officials say, Trump had ‘feeling’ Iran was going to attack US interests](9a9b0127-1014-4186-99e3-893603011cef.md) · *markets*
 - [US shale bosses warn they cannot replace war-hit Middle East oil](7af02521-2861-4299-962d-5f731ed0a0ad.md) · *markets*
@@ -29,9 +29,12 @@
 - [Toyota marks a turning point for activists in Japan](ec26e78b-2e99-4e12-b4a5-29ed089ea488.md) · *markets*
 - [Federal Reserve grants Kraken access to payments system in first for crypto group](d84aea52-0cdd-4f8c-a08d-d14925b5b6ab.md) · *markets*
 - [Iran war upends popular trades](2c6529e0-41cb-4c2e-957d-04fb9641d807.md) · *markets*
+- [The reality of chatbot-induced delusions](884e50e4-abd6-42d3-8125-9356ed42f036.md) · *technology*
 - [The Gulf’s safe-haven status is under fire](87c783dd-b32d-499b-8482-70f257992e9e.md) · *markets*
+- [Three reasons to be hopeful for UK homebuilders](0569b5dd-c663-4373-be3d-d1c03df5f677.md) · *lex*
 - [BIS defends its global rulemaking role against US criticism](aba5f0c5-3538-4548-b227-b08e25a2cdb8.md) · *markets*
 - [Bitcoin and crypto stocks surge amid relief rally for risky assets](25683df2-43dd-4c81-8258-73b9fa0bebff.md) · *markets*
 - [Real estate group Cushman & Wakefield sued over climate risk to worker retirement savings](9ac7b88d-db51-4238-98ff-42499ecfdabb.md) · *markets*
+- [Rate of Iranian ballistic missile launches is declining, western officials say](bc7b386f-23e9-4b97-8613-9f7abe985be1.md) · *technology*
 - [Trump tells AI companies they need ‘PR help’ over data centre backlash](8585a851-f7a3-4409-a852-b385d39157f9.md) · *technology*
 - [Elon Musk battles Twitter market manipulation case in court appearance](c75ec647-4fc9-44d0-9396-256dac8142cc.md) · *technology*

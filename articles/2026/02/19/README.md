@@ -1,21 +1,32 @@
 # 2026-02-19
 
-26 articles · [February 2026](../README.md)
+37 articles · [February 2026](../README.md)
 
 - [Is an AI price war about to begin?](37c91e08-d13a-45a7-a3a7-acb43fa5522e.md) · *technology*
 - [UK should replace fiscal rules with ‘traffic light’ system, says think-tank](c88bc54b-2957-4ada-ab1b-bb397e11eaf1.md) · *markets*
+- [Top Kirkland & Ellis debt lawyer defects to Simpson Thacher](cf8f1a09-a2f7-4217-8d31-ffac15b12317.md) · *markets*
+- [UK to require tech firms to remove abusive images within 48 hours](98f5bfd9-8a99-4b2e-89d9-e094b657925c.md) · *technology*
 - [Texas pipeline operator prepares sale process as gas demand booms](b3afb915-5daf-4085-a022-7261b5d706ff.md) · *markets*
 - [Blue Owl permanently halts redemptions at private credit fund aimed at retail investors](b2f299f6-2a82-4a43-bcbf-86cac3937550.md) · *markets*
 - [Bafta to reward ‘human creativity’ as film and TV grapples with AI](25517882-92bb-46d0-b2f0-91e96a6675e2.md) · *technology*
+- [The crypto-loving billionaire and the $400mn ‘perfect fraud’](56c21cb3-5985-4921-b64d-2344187ae94b.md) · *markets*
+- [Hedge funds in face-off over debt of European chemicals casualty](9d2ca15e-c696-4529-acae-c083dd6fb341.md) · *markets*
 - [ETFs push at SEC limit in rush to buy private stocks and debt](0918c68a-7f5e-4170-b35c-31f84fbadd7a.md) · *equities*
+- [FT ranking: Europe’s leading start-up hubs 2026](ab05487c-72f9-4c1c-9acf-07768693b105.md) · *technology*
 - [Are prediction markets superior to financial markets?](f898acde-f34d-4ee3-8f20-28465ddfcb70.md) · *markets*
 - [Why UK small-caps might benefit from global shift by investors](47c94035-172a-431f-876a-02ddc9c67465.md) · *equities*
+- [Private equity spies a way to cut the cost of Electronic Arts’ buyout](02918d68-31c9-4a1f-8690-963672273cc0.md) · *markets*
+- [Accenture combats AI refuseniks by linking promotions to log-ins](ac672f97-a603-4c56-afa3-4a5273d45674.md) · *technology*
+- [Trump administration recruits tech bosses to train ‘elite’ government coders](7691a233-953b-450e-aefc-f7678ddca6e1.md) · *technology*
 - [The cost and benefits of Zlatan Ibrahimović](c845274f-d12d-4024-ad5c-4e1c64cd5b8a.md) · *alphaville*
+- [AI at the Olympics and Trump’s rare earths push](a92ca6ad-85e5-497b-8de9-d1b552721647.md) · *markets*
 - [Dollar doldrums](ef0de568-8f34-4025-b2b6-aa9366d1b925.md) · *unhedged*
 - [FTAV’s further reading](95b17cb4-7af4-4c3f-9928-cbe8c91ff50f.md) · *alphaville*
 - [Bored of Peace?](bd570de4-bdeb-4cf1-9f7b-c3507c7dbcea.md) · *alphaville*
+- [The ‘holy grail’ of US climate regulation goes to court](6a666613-364e-4189-b02b-6f699257da40.md) · *markets*
 - [Is AI making work more intense?](9c6a1daf-3c36-4035-bf74-1bedbc3e960d.md) · *technology*
 - [Klarna stock sinks 27% after bad loan costs soar](dbe5de32-1274-4adc-9e14-c05823ca9d76.md) · *markets*
+- [Saudi-owned Scopely strikes $1bn deal for Turkish game developer](9503eaad-3a0a-430c-9e4a-c1c4a4889362.md) · *technology*
 - [How Hamilton Lane extracted more money from its ‘NAV squeezing’](a7d54b3b-fa9a-4385-9ab8-30b905f75cb1.md) · *alphaville*
 - [Repsol aims to triple Venezuelan oil output after securing US permit](8b2037bf-0950-42e4-999f-e7df5bf8c7dd.md) · *markets*
 - [Europe’s resurgent peripheral economies](f80d079f-24b6-4073-a1c3-4eb7fb07cea5.md) · *ft-view*

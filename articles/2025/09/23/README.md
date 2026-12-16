@@ -1,7 +1,9 @@
 # 2025-09-23
 
-7 articles · [September 2025](../README.md)
+9 articles · [September 2025](../README.md)
 
+- [Nvidia and OpenAI are mostly performing for the algorithm](feb2fcb9-9f21-4129-8fbb-597d3c91d661.md) · *lex*
+- [BBVA battle for TSB owner presents investors with a prisoner’s dilemma](a8d55dc4-5615-4adf-aaa6-29a3755f171a.md) · *lex*
 - [Crypto hoarders turn to share buybacks in push to boost falling stock prices](573be235-56a6-4556-90af-a8eac887dbf9.md) · *equities*
 - [FTAV’s further reading](36a8ca5c-994d-4b17-b1e0-244e4c25347d.md) · *alphaville*
 - [The hidden cost of China’s vast web of industrial policies](be774b0f-95d3-4ac3-b6a5-efcc592258dd.md) · *alphaville*

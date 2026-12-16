@@ -1,12 +1,16 @@
 # 2026-09-03
 
-31 articles · [September 2026](../README.md)
+36 articles · [September 2026](../README.md)
 
 - [Law firms seek bespoke differences in legal AI](c0c8ae73-27fd-4828-aa48-72cdae6613ff.md) · *technology*
+- [Uber and Big Taxi unite in battle against Waymo](84171f91-5f39-4878-bbc5-e4e6262c4321.md) · *technology*
+- [‘It’s a total game-changer’: AI enters the household](6fc3bfad-cb65-483a-b29c-84d494bd15b6.md) · *technology*
 - [VW, Amazon and others name blacklisted groups among potential suppliers](70fdf5c3-6b3a-494d-a141-85aba60d14d5.md) · *markets*
 - [For sweltering Britons, rising energy prices could spark a shutter boom](575b676e-6ece-480b-bf0e-901af9471015.md) · *lex*
 - [KPMG warned Guggenheim unit over deficiencies in internal controls](70e8e4e6-def9-4683-9aa3-4bf7351474e4.md) · *markets*
 - [Gold’s run isn’t yet done](589bc3d6-998e-48a9-b863-050fe1044f45.md) · *markets*
+- [How AI can put out its PR dumpster fire](115c886f-23e4-4a8d-9656-5d7fc9480803.md) · *technology*
+- [VodafoneThree to launch debut TV service in challenge to UK rivals](b44fcdbd-4c0e-4032-b81a-98e309991388.md) · *technology*
 - [The new rivalry on Wall Street](a9d4cdad-c1bf-4bac-be2b-79d152041b76.md) · *markets*
 - [Yen surges as traders bet on Japan interest rate rises](22abbb77-1344-4871-9692-97a779b1ba77.md) · *markets*
 - [FTAV’s further reading](d30b278a-4f73-4d37-932f-43821cb10b82.md) · *alphaville*
@@ -22,6 +26,7 @@
 - [How US oil companies are expanding as Trump reshapes global energy](59b1a168-7636-4a23-84e5-b31439b6018d.md) · *markets*
 - [Entain exits the FTSE 100 in surprisingly good shape](eb7058a5-133e-4fef-b484-4cd965c0022e.md) · *markets*
 - [Is AI affecting what people choose to study?](9183a122-10b7-4707-a728-b61ab50da378.md) · *technology*
+- [Nvidia to buy open-source AI platform Hugging Face for $13bn](776dcb01-75cd-44df-bc52-63ca76d5718d.md) · *technology*
 - [Blackstone stands firm with cap on private credit outflows](41017d78-2d1c-4a41-9dee-c9237179d616.md) · *markets*
 - [Revolut wins provisional US banking licence](d6c24b34-1520-4dc4-8996-83eab8e81941.md) · *markets*
 - [Giorgia Meloni’s enviable stability — and missed opportunity](29f6cc60-3a46-4d64-af65-d0506cbe2f6b.md) · *ft-view*

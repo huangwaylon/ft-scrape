@@ -1,12 +1,15 @@
 # 2026-09-17
 
-40 articles · [September 2026](../README.md)
+43 articles · [September 2026](../README.md)
 
+- [Fed interest rate rises are back](7d11c26e-cb57-4df6-9847-9e9dfe74f579.md) · *technology*
 - [Sailing technologies prove value beyond marine sector](8c8f0e0a-1177-4245-a1e1-d0e15cda4772.md) · *technology*
 - [‘I had a superpower’: investors pile into mind-reading brain implants](d7650673-23e9-4e41-81c9-d479c24705a0.md) · *technology*
+- [The era of AI warfare has arrived](686429c0-daf3-42a5-9b7c-7ff06eb291ef.md) · *technology*
 - [Google DeepMind offshoot nears $4bn valuation just a month after founding](0b83cb60-0d07-49a7-a46a-654077a75b39.md) · *technology*
 - [Who was right on job creation — Adam Smith or Schumpeter?](9edd3f8c-c28b-4532-b5c1-fa55ad71e432.md) · *technology*
 - [Nick Candy-linked company won mining rights days after he met dictator’s son](25c69be0-d2f5-4341-bc7f-f671c01ddb39.md) · *markets*
+- [The social-media echo chamber is skewing inflation expectations](23d35821-2d3f-4e55-8ada-99bcbacdc066.md) · *technology*
 - [St James’s Place looks smartly attired for the AI wealth party](73b7c439-8905-4509-bc09-1a8965146da2.md) · *lex*
 - [Japan has good reason to welcome arrival of driverless taxis](a5f012e4-7948-4a7a-b024-5a76ba10704c.md) · *lex*
 - [The Apple trust premium in the age of AI](f5325951-7049-4d3a-97e4-cbe34f9058d8.md) · *technology*

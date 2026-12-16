@@ -1,7 +1,8 @@
 # 2026-06-06
 
-9 articles · [June 2026](../README.md)
+10 articles · [June 2026](../README.md)
 
+- [Police in England and Wales told to halt AI use in court statements](229e5949-3ebc-4151-8a86-a01b5e259241.md) · *technology*
 - [Are US Treasuries becoming a financial chokepoint?](42e253c8-f519-4638-be02-53bf161a9641.md) · *markets*
 - [Can AI save a company’s soul?](bad7c845-d7b5-45eb-acb1-1299ccd9dacf.md) · *technology*
 - [Directors’ Deals: BP veteran hives off nearly £2mn in shares ahead of Manifold brouhaha](7c111b20-f3ab-4865-a1c5-baa3bd9c9755.md) · *markets*

@@ -1,6 +1,6 @@
 # 2026-05-12
 
-36 articles · [May 2026](../README.md)
+38 articles · [May 2026](../README.md)
 
 - [India’s workers quit city life over impact of Iran war on gas prices](06830b71-0142-4da0-adb6-454be8b7fa7c.md) · *markets*
 - [Amazon staff use AI tool for unnecessary tasks to inflate usage scores](8ee0d3ef-9548-422d-8ff1-ebd48ad4b2ca.md) · *technology*
@@ -27,6 +27,7 @@
 - [Pimco vs Apollo: public aggro over private prices](0ddb7022-ddf2-40bc-8fd3-9a9f11010202.md) · *alphaville*
 - [Why Americans dread AI](637f5664-44eb-4527-8369-9eec320cfdf0.md) · *technology*
 - [Delivery Hero chief to step down amid activist pressure](7353c6f8-3569-40b2-9cc5-020a06b92788.md) · *technology*
+- [Panasonic battery business boosted by expected EV gains for Tesla](1dcc4707-732a-4d3e-9dfb-cedfd4b38081.md) · *technology*
 - [‘How long can the gilt market act as the UK’s political police?’](1c5dcde8-3e0b-4eec-8aec-86b7ebdb15e8.md) · *alphaville*
 - [Ukraine nears deal with Pentagon to test drones in US](461ec432-e647-405f-a027-6dbf4ca4fa3b.md) · *technology*
 - [Scottish Mortgage defends $1.25tn SpaceX valuation ahead of IPO](6892af95-3172-4312-a3ca-e49b57620918.md) · *markets*
@@ -37,4 +38,5 @@
 - [Blue Owl retail fundraising evaporates amid private credit concerns](d04547c7-6315-4998-928d-2708670f4e01.md) · *markets*
 - [A reluctant Intertek risks testing investors’ patience](5fb83d49-c051-46f1-bb76-6431a9ff51fb.md) · *lex*
 - [Can GameStop buy eBay?](050e68b0-cca3-4d07-9c66-fedd22fd4cdd.md) · *markets*
+- [China’s big tech groups miss out on AI stock market frenzy](cba72e03-e47d-4d59-b59b-7dc4259b1265.md) · *markets*
 - [Ad ban for lab gems is diamonds’ best friend](e23897ed-dad0-4e7f-9e58-a80b3038e355.md) · *markets*

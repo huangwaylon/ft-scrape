@@ -1,7 +1,8 @@
 # 2025-09-03
 
-6 articles · [September 2025](../README.md)
+7 articles · [September 2025](../README.md)
 
+- [Nickel in a pickle that White House will struggle to reverse](00c27e96-f82b-4109-a7c9-3c7cb41f41b7.md) · *lex*
 - [Fidelity launches Europe’s first active ETF that conceals trading positions](0e981967-f19c-429f-b725-d021359f045f.md) · *equities*
 - [Global bonds rally after poor US economic data](12877ec4-daa6-4cd5-af29-494fd12554bf.md) · *equities*
 - [FTAV’s further reading](abc57e05-df86-4cfd-b7e4-64418c782f73.md) · *alphaville*

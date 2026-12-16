@@ -1,6 +1,6 @@
 # 2026-04-29
 
-40 articles · [April 2026](../README.md)
+41 articles · [April 2026](../README.md)
 
 - [Hitting the Buffers: The 1873 railway bust that broke one of America’s greatest financiers](88e42b1b-7656-48ef-b689-71588498d200.md) · *gillian-tett*
 - [The battle of the AI labs](e8f55257-fe37-42f8-bca5-8c5ea6af5629.md) · *technology*
@@ -9,6 +9,7 @@
 - [Rage in the age of X](914d0e31-231c-4663-9b39-c81d80187aef.md) · *technology*
 - [Emerging market stocks hit record high as Asian chipmakers surge](5a003a35-a48b-4e46-a2d3-b99ae41d0e46.md) · *markets*
 - [The stablecoin stumbling block](9293d17e-aabe-4724-b1b2-2b0143065467.md) · *markets*
+- [Memory chipmakers hope AI frenzy signals end to boom and bust](620c3442-ee5a-41c6-b6db-9457e1adcd7e.md) · *technology*
 - [The great commodities disruption](88cec47c-ea6d-47db-97f8-0431aae7427d.md) · *markets*
 - [‘The beginning of the end of Opec’: can the oil cartel survive the UAE’s exit?](cf427766-a13e-4eb2-ab70-d9ee7ea5bed1.md) · *markets*
 - [Chinese green technology poses national security problem for Europe, report warns](c9cd5751-8d2d-4f24-b676-7c3ec349e404.md) · *technology*

@@ -1,16 +1,21 @@
 # 2026-10-30
 
-33 articles · [October 2026](../README.md)
+40 articles · [October 2026](../README.md)
 
 - [Binance rushes to recover customer money after $6.3bn heist](c7f5e395-c3a9-430e-b757-5014527b4d49.md) · *markets*
 - [India could become digital colony without sovereign AI, says Sarvam’s Vivek Raghavan](b662e99e-764c-42cc-a2df-391214b2a56f.md) · *technology*
 - [US tech stocks tumble as concerns over AI spending intensify](3ba953ae-84bb-4de4-959e-baec3e908fb3.md) · *equities*
 - [Alphabet’s brutal day on the stock market](4ca8c7a2-1b83-4bfd-92d4-a17261d0b325.md) · *martin-wolf*
+- [Executives play catch-up as AI governance risks evolve](1f353024-5cad-47f9-a2da-8a6097b8f461.md) · *technology*
 - [AI tools aim to support staff without judgment](50b7ed72-30d0-4120-b271-f3003068db9a.md) · *technology*
 - [Judgment replaces expertise for leaders in the age of AI](a898fc98-b983-49d6-817a-6dc33ab41162.md) · *technology*
 - [How leaders can adapt to an unknowable AI future](2ab942a6-3430-4517-b09b-75ec8c2c7ada.md) · *technology*
+- [How best to avoid a bad AI rollout](c7434dfb-0647-4ad2-9bc5-067b07431029.md) · *technology*
+- [AI agents free up CEOs’ time to think ahead](5f4ebe87-8639-4531-b93b-5add380cb3de.md) · *technology*
 - [Channel 4’s Disney deal goes back to its disruptive roots](9e307967-4b12-42cd-a680-418ef2c572a7.md) · *lex*
 - [Gates-backed miner says China is frustrating DR Congo exploration efforts](d35c065f-0aef-44fa-a0d8-be1e0e5281c8.md) · *markets*
+- [Why Trump’s tech dreams are quietly crumbling](9cc8d4ce-22ec-45d7-8b74-71a1dfe9abcc.md) · *gillian-tett*
+- [Inside the make-or-break AI mega-project behind Nscale’s $35bn IPO](ee86c4b6-1fe4-467e-8f18-9c08df288aff.md) · *technology*
 - [Killer App — Pavel Durov and the story of Telegram](f006c111-e683-4dbb-8104-40a8df131ee6.md) · *technology*
 - [Spotify aims to launch AI music remix service early next year](50286bd0-7158-4347-81d8-011cd164f75b.md) · *technology*
 - [Oil spills from Iran’s tanker attacks wash up on UAE beaches](2ae8d419-e495-4aa9-9b00-361770a32242.md) · *markets*
@@ -30,6 +35,8 @@
 - [Europe’s EV transition accelerates](a6629e05-5afc-403a-b305-67966854c7e3.md) · *markets*
 - [Did Anthropic value itself at $1.2tn in August?](60fb40ed-f1bf-416e-982b-1b9b80582ab4.md) · *alphaville*
 - [Partners plans to halve withdrawal limits on strained private equity fund](e42fabdb-2fa1-47ef-a014-9873639c40ae.md) · *markets*
+- [What we know about the $6.3bn Binance hack](58fee10f-8a99-4e8b-835d-ddba5e434ce3.md) · *markets*
+- [CD&R pursues buyout of $40bn card processor Global Payments](da16af06-4431-4ced-9c3e-a0753d8c45c9.md) · *markets*
 - [Anthropic may not secure investment-grade rating after IPO, Blackstone tells investors](59383c7f-8d82-493f-bf01-d2e862a1018f.md) · *markets*
 - [Apollo and Thrive capitalise on private equity’s generational shift](95480c09-5018-4400-b9c1-f2d53373a47c.md) · *markets*
 - [How to return big cities to pedestrians](e8b9c03f-5741-4c81-a103-d888db7f0242.md) · *ft-view*

@@ -1,6 +1,6 @@
 # 2026-07-16
 
-37 articles · [July 2026](../README.md)
+39 articles · [July 2026](../README.md)
 
 - [Corporate India’s record outbound investments add pressure to rupee](6ae0d120-0027-4351-a381-c73bb3a10808.md) · *markets*
 - [Humans are making games for AI to play. Is it madness or kindness?](2a9be0f0-29ce-4709-b529-4f3d307de7c2.md) · *technology*
@@ -10,10 +10,12 @@
 - [The rating reforms needed to tackle private credit’s vulnerabilities](ff6561d5-403d-42b5-99c5-d92c707ff5a6.md) · *markets*
 - [Downing Street calls in private equity bosses amid London listing woes](c87970fb-9308-4425-ab4a-8919b0726eab.md) · *markets*
 - [Cambridge university looks to boost UK manufacturing with pioneering wind tunnel](358f7a67-0820-4ee0-bf9f-440cc2b9b0f4.md) · *technology*
+- [Will Stripe swipe PayPal?](f8924554-cf75-4835-8a3c-a2a821067c0b.md) · *technology*
 - [FTAV’s further reading](9a35290c-3bca-4495-90fd-6a3279cfc96d.md) · *alphaville*
 - [An unelucidating post about the UK’s mysterious ‘Other’ direct debits](24ffe2f4-20cc-4a32-82c5-2ccecc95259c.md) · *alphaville*
 - [ESG is dead](a30314b8-5ec1-4ce4-8d6f-f543d0514031.md) · *unhedged*
 - [Chipmaker TSMC to invest another $100bn in US production](491927e1-1532-486d-94ec-8d6ee2de7bcd.md) · *technology*
+- [Huawei aims for growth, Malaysia moves into batteries](1ce69ce4-92bf-493d-b5b6-350a122edf29.md) · *technology*
 - [PwC and partner fined more than £3mn over Babcock audit failings](da387737-38d0-4c68-913c-e0b541ec529a.md) · *markets*
 - [VPN use in UK doubles as people circumvent porn laws](f2f77b53-f141-43b0-9ce4-94cf49819fba.md) · *technology*
 - [Chinese AI start-up Moonshot launches model challenging Anthropic’s lead](c6ecd8ce-c441-4d7c-aea6-fae3e28fb6ff.md) · *technology*

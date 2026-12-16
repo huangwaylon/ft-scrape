@@ -1,16 +1,31 @@
 # 2026-03-16
 
-24 articles · [March 2026](../README.md)
+40 articles · [March 2026](../README.md)
 
+- [MPs and peers call for major review of UK financial regulation](4dd35bfc-0ff1-4d4f-a8f9-6feb5ce0bdcc.md) · *markets*
 - [Middle East war day 17 as it happened: Trump says Nato faces ‘very bad’ future; Germany and UK refuse to be drawn into wider conflict](35a07cb7-109c-47a5-a85d-7701fa7becf4.md) · *markets*
+- [US shale producers not yet tempted by $100 oil](7beacad1-754d-4044-998b-f363899b8c5f.md) · *markets*
 - [Digital devices are dumbing us down, multiple studies indicate](dcd93593-11a3-439a-ab00-577db850cbb4.md) · *technology*
+- [Highly skilled workers have been training AI — that comes at a cost](23c70905-147d-4213-8c30-c43e3bde7fec.md) · *technology*
+- [AI poses risk of surge in cheating in online MBA programmes](b51ea512-e39d-4a20-95e3-21fe36ffca27.md) · *technology*
+- [Singapore warns of illicit funds in popular low-tax investment vehicles](e32e0819-1664-4e86-b1e1-31fb346ec106.md) · *markets*
+- [Energy groups press UK to boost gas storage after Iran war price shock](6c2f50fd-c494-4018-a147-ce7750d348d0.md) · *markets*
 - [India’s restaurants stop deep frying food as gas crisis bites](d3fc82a6-abf3-4ab9-ab03-09aea1407d5e.md) · *markets*
+- [Private credit is key to keep Main Street moving](8b8698b0-987a-479a-8e35-fef5533e3be0.md) · *markets*
+- [Retail investors pull billions from private capital’s credit gold mine](3103e960-5e54-4cff-a439-b61a77ab21bd.md) · *markets*
 - [Canadian pension funds count cost of private equity slump](1dcd44b2-e08c-4d95-99b1-065c84852528.md) · *markets*
+- [Was Revolut’s banking licence worth the wait?](b601b464-a60a-4d12-8c43-b366b949ce0e.md) · *markets*
+- [The UK is struggling to achieve its aims on clean energy](13426cf5-aae2-4826-9700-12f1b4fc96be.md) · *markets*
+- [Canadian pension funds hit by private equity slump](4312fe00-9257-4cb9-8812-41fbee9c1128.md) · *markets*
 - [2022 redux?](26ccce4a-9cf2-4640-b22f-0c91104b3e50.md) · *unhedged*
 - [FTAV’s further reading](fb05df26-3136-43a7-b6a1-b56506754af9.md) · *alphaville*
+- [British Airways cancels Dubai flights until summer](dcbf9a60-8662-4404-9d27-4f8b81f4bd57.md) · *technology*
+- [Wall St underestimates private capital problems, says top credit hedge fund](f77b2891-5d83-47a1-a328-1b526073a266.md) · *markets*
 - [‘One day chicken, one day feathers’: why US shale producers are not cheering $100 oil](90b8c6bc-ab59-4e4c-8b3c-ab5117d48804.md) · *markets*
 - [Et tu, S&P 500?](59adbe42-ca30-47f3-9cda-5415945e9368.md) · *alphaville*
 - [Companies House says system update is probable cause of security breach](631f0ffe-90c1-4c13-ac4d-19e61c0f11f3.md) · *technology*
+- [AI is spreading disinformation in war and markets](ceb33440-e0bd-46da-9be0-d4ac27d5a19a.md) · *technology*
+- [Reeves to pledge £1bn for British quantum computers](70513b0c-b3cf-4db2-8103-7c9f14b63c10.md) · *technology*
 - [Prolonged Iran war threatens to magnify economic pain, BIS warns](1191abf0-9de7-488e-b42f-35aa10059416.md) · *markets*
 - [CRH to ditch London listing entirely following New York shift](235b9c0d-f1ff-49a5-a408-c915dc3327c1.md) · *equities*
 - [And the FTAV charts quiz winner isn’t…](c6261c0c-40e1-42ed-a0fd-774b989d6e5a.md) · *alphaville*
@@ -20,6 +35,7 @@
 - [Andrea Orcel’s brash M&A tactics inch UniCredit closer to success](d0b23509-7189-4fd4-804d-6abd40cdbde0.md) · *lex*
 - [Iran earns oil windfall as US turns blind eye](35e815ef-46f3-4169-a39d-cc6bafdfbc1c.md) · *markets*
 - [Trump’s coalition of the unwilling](6e7fa5d6-8e85-4cb9-94f4-44339d53dc0f.md) · *markets*
+- [Nvidia’s Jensen Huang predicts $1tn in AI chip revenue over 2 years](205591d9-2785-4897-808c-739dc223b3d0.md) · *technology*
 - [Cuba hit by nationwide blackout as energy grid collapses](ebc459c6-6cb5-46db-8fac-41b6a288977f.md) · *markets*
 - [EY executive takes another top post at US audit regulator](f1896ef0-021d-4319-bdd9-c3d1ce64f3cf.md) · *markets*
 - [US diesel prices soar to almost $5 as Iran war pinches global supplies](978ce866-76a3-47b2-9219-9ee8ec0e587c.md) · *markets*

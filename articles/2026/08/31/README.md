@@ -1,6 +1,6 @@
 # 2026-08-31
 
-33 articles · [August 2026](../README.md)
+34 articles · [August 2026](../README.md)
 
 - [Alejandro Betancourt: the man who would be Trump’s ‘viceroy’ in Venezuela](9dbf9c9a-b3e2-4701-b584-dca72b349716.md) · *markets*
 - [Cinven private equity co-heads on mis-steps: ‘Let’s move on’](f02b04da-c2f4-4a33-adbc-1ee170426207.md) · *markets*
@@ -28,6 +28,7 @@
 - [Activist pushes EPAM Systems for buybacks as AI hits its shares](d938c799-a188-4bfe-bf5e-bbaeb208cb8e.md) · *technology*
 - [Happy birthday to the First Index Investment Trust](c0341d15-482e-41a6-abe1-ef3e5e9a0d0b.md) · *alphaville*
 - [How climate volatility shakes up companies’ earnings too](e5312a58-4634-4376-b7da-515ffcfaa7f1.md) · *lex*
+- [The politics of data centres](55b21118-4c02-4f43-a2b8-8c38ff46a504.md) · *technology*
 - [Donald Trump says US will hit Iran ‘hard’ as conflict reignites](8b09b3fc-bb61-4d9f-aac6-bcef9883fa16.md) · *markets*
 - [Don’t write off Russia’s defence industry yet](369558d0-357c-41e7-aa1e-dc1c1c07457d.md) · *technology*
 - [Israel’s de facto annexation of the West Bank](96691b37-1360-4f32-b267-ec8fc3a05370.md) · *ft-view*

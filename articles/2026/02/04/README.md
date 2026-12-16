@@ -1,14 +1,18 @@
 # 2026-02-04
 
-29 articles · [February 2026](../README.md)
+37 articles · [February 2026](../README.md)
 
+- [Can Tesla make its own chips?](51ea8ce1-e088-4c37-bcc5-8dd2edacda94.md) · *technology*
 - [India hails Donald Trump ‘deal’ but ducks discussing Russian oil ban](aaa9b02a-584a-43c4-8cba-f3b5409e1bf5.md) · *markets*
 - [Coming soon: Artificial intimacy](1902ce5a-0b47-46f3-84b2-29111a66f921.md) · *technology*
 - [Rare earths customers in rush to find alternatives to Chinese suppliers](cf4625ec-e679-4505-86e4-b20a132a574f.md) · *markets*
+- [Russian spy spacecraft have intercepted Europe’s key satellites, officials believe](cd08c49c-658e-49c9-9a15-234f2bfc2074.md) · *technology*
+- [Why absolutely everyone is peddling an AI application](837b4b5d-a67b-4fde-98d9-e4c3a516f8d0.md) · *technology*
 - [Amundi says it will cut exposure to US over coming year](20d0d30f-c36d-4839-ba56-351327b7410f.md) · *markets*
 - [Banks seek out new buyers for Oracle data centre loans](90aa74a5-b39d-4131-a138-367726cb18fb.md) · *markets*
 - [Tether retreats from $20bn funding ambitions after investor pushback](3f7f0306-4bc2-43e1-8370-ea251229e5b6.md) · *markets*
 - [How copper miners are squeezing their way out of a shortage](e9f0f49d-c9f7-41d6-854a-5e8c41f0334a.md) · *markets*
+- [Reading the runes on a Warsh Fed](93b4c72a-0ceb-4839-bf72-06de3870d407.md) · *martin-wolf*
 - [The Treasury market is treading in dangerous waters](c1229d2e-b871-4419-b9ed-7a9589c5a296.md) · *markets*
 - [Epstein files show art market financialisation in full flow](89ba6d71-77b6-4dbe-83bd-1d1e95a414d1.md) · *alphaville*
 - [UBS profits rise on cost savings from Credit Suisse takeover](95faf5f9-381a-4c9c-a92f-43a6d5d9bbe4.md) · *markets*
@@ -18,6 +22,7 @@
 - [Senators push $70bn funding deal to support Donald Trump’s critical minerals agenda](6c6d9f28-4eaa-4f0b-8197-9b52af4275e9.md) · *markets*
 - [Indonesia’s richest man launches buybacks after worst stock rout in decades](18b51f2f-e421-4a2c-b78f-b9ae4edb4ff3.md) · *markets*
 - [Should prediction markets welcome insider trading?](a46741cd-9bbc-4fd4-9a5d-9f860d36023c.md) · *markets*
+- [Uber hits 200mn users as profits fall short](3f066086-696b-4911-aacb-43f8ee6e30dc.md) · *technology*
 - [Brookfield steps up succession planning with new asset management head](8ce19cd8-2e28-403e-8a1c-e5e36a41fb1b.md) · *markets*
 - [The juice, the squeeze and the digital euro](5b9ae74b-4326-4d62-9a08-9049c15a5ef0.md) · *alphaville*
 - [Shell plans up to £4.6mn pay rise for chief executive Wael Sawan](67ae9436-0a5f-4601-adbf-a4ae532d8cf5.md) · *markets*
@@ -25,9 +30,12 @@
 - [Chile aims for growth surge as copper booms](3292d9e9-e9f1-4cdf-9666-c345612aae31.md) · *markets*
 - [Santander’s Ana Botín gets back to the family business: dealmaking](258fce5b-285b-49d3-b8b8-3aeac4520321.md) · *lex*
 - [How the Bank of England can improve its decision-making](2da25d99-54dc-440d-b416-d0d0aef5c799.md) · *markets*
+- [Not all software faces the same threat from AI](b5d423fc-7dcd-4711-9303-ef2102684c5e.md) · *lex*
+- [Ron DeSantis lashes out at ‘harmful’ AI in break with Trump’s White House](3a9d14fc-004a-4713-a834-b16d0779a2ac.md) · *technology*
 - [Extreme views on the next US jobs report](3b9b9cbb-61d3-4a56-8c7a-b802ea17455c.md) · *alphaville*
 - [Novo Nordisk is biggest loser in weight-loss duopoly](6d0d6699-d25b-49ca-ada0-e4af6645c403.md) · *lex*
 - [Glencore-Rio Tinto megamerger ‘hangs in the balance’ as deadline looms](b54a2f71-4923-4150-bcb7-7f3e583ec845.md) · *markets*
+- [Britain’s inequitable student loan system](82f5f8c1-4061-4b68-8c07-3e64e996b6b1.md) · *ft-view*
 - [White House seeks critical minerals trade zone to curb China’s dominance](27fc8a66-3bbb-409f-8f54-93bce8d67b85.md) · *markets*
 - [Google set to double AI spending to $185bn after strong earnings](22d97d8e-1101-4b1b-8a28-66054dfa363a.md) · *markets*
 - [Arm CEO says AI software sell-off is ‘micro-hysteria’](39aa0fd6-957e-48a5-bb91-d503ed441ff6.md) · *markets*

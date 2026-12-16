@@ -1,7 +1,8 @@
 # 2025-08-04
 
-7 articles · [August 2025](../README.md)
+8 articles · [August 2025](../README.md)
 
+- [European banks get their meme-stock moment](8a680ceb-256e-467e-bb7b-e163318a374c.md) · *equities*
 - [Lessons from the 1920s and 30s on tariffs and markets](ea294f3a-b741-4cca-bee3-0f8c47b7c1ec.md) · *equities*
 - [Figma’s IPO was fine, actually](9fa9d80c-fc51-4d2f-97bc-7e8395065bb4.md) · *alphaville*
 - [How bad was the US jobs report?](519b44b7-6994-47e0-b6b8-6120dddc4dbd.md) · *unhedged*

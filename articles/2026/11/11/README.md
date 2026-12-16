@@ -1,6 +1,6 @@
 # 2026-11-11
 
-36 articles · [November 2026](../README.md)
+40 articles · [November 2026](../README.md)
 
 - [UK universities told to go analogue to stop AI cheating](2ada6998-26d2-4aab-89ad-11a50f0eb65a.md) · *technology*
 - [CoreWeave plans multibillion-dollar chip-backed debt deal](fa5c5bdc-c2b0-4fab-8951-0526a4608773.md) · *technology*
@@ -10,6 +10,7 @@
 - [France and Belgium fall foul of Eurozone bond market’s new divide](5263808c-e8ac-44b8-baa3-af7e8c788684.md) · *markets*
 - [The end of cheap money is coming for corporate America](50c43ffc-2a91-43ee-8eb7-a19531278b97.md) · *markets*
 - [Anthropic IPO valuation calculator: How much is it really worth?](8281fcde-bcf7-4145-b785-bc0d12616c27.md) · *markets*
+- [Italy’s penchant for bank meddling bites back](82e207f8-76ea-4627-bd6e-ffdf032a4de2.md) · *lex*
 - [Nvidia spy scandal exposes Singapore’s role in China’s AI chip trade](52b5f9a8-346f-4dae-8a16-14d5d9eb1244.md) · *technology*
 - [The M&S glow-up is starting to charm investors](4a514a86-e7b5-4341-aad2-11c2ae985ed5.md) · *lex*
 - [Ukraine’s freedom must be defended](64131ac1-a9bb-429b-b937-183a08f72bc6.md) · *martin-wolf*
@@ -17,6 +18,7 @@
 - [The barriers to creating a European SpaceX](58d7ab59-688f-4d15-9c7f-96e621775777.md) · *markets*
 - [‘Treasure trove’ of manufacturing data to power German AI](65c4793e-343b-4fe7-921a-f7150b080a0c.md) · *technology*
 - [One weird trick AI labs could use to save the world](412c9ea6-c54a-4520-879b-10c32992cf6b.md) · *alphaville*
+- [Brussels to unveil new Big Tech rules despite vow to slash red tape](121bc0d0-f486-4c4c-a5e9-d4c5dc609fe4.md) · *technology*
 - [Oil traders give peace a chance (but should they?)](aa40cb43-4d0f-4f3c-a7aa-fbc2606f5719.md) · *unhedged*
 - [FTAV’s further reading](0c5f36d5-18e0-408a-852a-f773355a231b.md) · *alphaville*
 - [The bogus genesis story of credit cards](a35d0d59-1894-45b7-b38d-17256b34beba.md) · *alphaville*
@@ -31,7 +33,9 @@
 - [Turkey’s chief banking regulator offers to resign over $20bn fraud scandal](f22ce1c1-8de8-420a-b9f6-4dff0fc1f732.md) · *markets*
 - [Saudi oil production rebounds close to prewar levels](c844b957-3c98-43a3-b02e-2d0f5368bd49.md) · *markets*
 - [Meet the Willy Wonka of failed US microcaps](d452f007-5f43-49d4-b293-0750011e99b3.md) · *lex*
+- [Britain should ‘exploit’ NHS data to power AI, says minister](f95d9298-d27e-4c1b-87e5-ea75f67a1e0c.md) · *technology*
 - [Single-stock perps look like pointiest horn of a bull market](0ecbc732-4d5a-4a3e-97aa-86d19285bcf8.md) · *markets*
+- [Humanoid robot start-up backed by Eric Trump in talks with Israel’s military](8117b912-ebc7-46b2-90cd-a1ec32e12c5a.md) · *technology*
 - [Is the job market hibernating?](10ad78ad-208f-4c7b-8816-ce048a52f605.md) · *technology*
 - [The warnings from Paraguay’s banking scandal](12d282d9-c705-449f-8a4f-33844c259fe4.md) · *ft-view*
 - [CoreWeave wants to sit with the credit-market grown-ups](16d4593e-b9ce-4eab-90af-9835c79eb9f2.md) · *markets*

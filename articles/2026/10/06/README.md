@@ -1,14 +1,17 @@
 # 2026-10-06
 
-35 articles · [October 2026](../README.md)
+38 articles · [October 2026](../README.md)
 
 - [Ride-hailing apps hit the skids over driver fury](b0c52a17-6fb0-4e81-9539-79366e48ed4e.md) · *markets*
 - [The bond sell-off comes for corporate America](016e204f-d6d0-4e31-a359-fb23bcb9cf3a.md) · *markets*
+- [Insurance claims to test Altman and Amodei liability for ‘rogue’ AI](a5caf8d4-992f-4832-89c3-6c73f6f111fe.md) · *technology*
 - [Silicon Valley thinks AI will kill jobs. Economists are not convinced](8f783c04-5fc5-43d4-bab2-495ac31806c6.md) · *technology*
 - [France: between the bond market and the barricades](9b252b46-a87c-45e7-a09a-45a39ce077b8.md) · *markets*
 - [Surge in borrowing costs hits corporate America](7c7ccb82-2973-47af-ad9b-b469c6ea0048.md) · *markets*
 - [Britain has turned digital ID into a growth industry](b3034c7f-e660-412b-87a4-a212539edba2.md) · *markets*
+- [Largest-ever US utility megadeal faces backlash in Virginia](70308419-20a2-4236-a03e-346b4626997b.md) · *technology*
 - [Intercontinental Exchange launches trading in gold futures in London](a896cda0-cd0c-4aae-bc51-daec26157e56.md) · *markets*
+- [Why accountancy firm listings don’t add up](efec7d66-f205-4df4-81e3-6652ec0ddc85.md) · *lex*
 - [BT’s swoop on TalkTalk has regulators over a barrel](309a7685-e488-44f4-ad76-4247b7f8bb5b.md) · *lex*
 - [The not very secret life of A7’s front companies](372d018c-df75-4bf8-9699-7f87b8511c37.md) · *alphaville*
 - [FTAV’s further reading](ce3027d8-3990-4a74-942c-9a0fbdfbbe13.md) · *alphaville*

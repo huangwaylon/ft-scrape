@@ -1,12 +1,14 @@
 # 2026-11-12
 
-37 articles · [November 2026](../README.md)
+42 articles · [November 2026](../README.md)
 
 - [Can markets find the AI cash?](324ba152-0805-485b-94d5-d16bc904a98f.md) · *technology*
 - [Trump’s fossil fuel drive comes as war prompts energy security worries](9b79e9f6-4805-4299-bf76-1743ac258054.md) · *markets*
+- [Boston leads the way for skilled workforce and intellectual capital](896af656-09a6-495d-8074-8fd3cffe46be.md) · *technology*
 - [AI jitters erupt after Democrats threaten data centre build-out](895a17ab-4fa7-45ab-9347-c6108352c690.md) · *technology*
 - [Nvidia shares slide as Jensen Huang resigns as chief executive](a93307a7-e2cd-4abd-bd89-c38832d8c40e.md) · *equities*
 - [State dinners to scrutiny: Nvidia’s Huang falls out of favour in Trump’s Washington](9ca8ba83-5a3c-409e-96d9-abee1323b688.md) · *technology*
+- [Crowded legal-tech market requires navigation](881c1179-67f6-4f56-861f-5bb01fcbafeb.md) · *technology*
 - [Indian shares bounce back as investors seek AI shelter](99a27744-23bd-4cb9-92e4-7712dd658920.md) · *markets*
 - [Chinese carmakers offer lifeline to Europe’s struggling steel industry](5f4e00d0-1ffd-4b3e-a510-d684eab64ac4.md) · *markets*
 - [How Switzerland’s rescue of a Russian bank went spectacularly wrong](8d5aaf6c-e8b6-47ac-a111-a5827fce2175.md) · *equities*
@@ -14,12 +16,15 @@
 - [Gene therapy seeks a cure for its brittle business model](b7676a0b-be46-4401-8143-7979a2d90078.md) · *lex*
 - [Growth investing or gambling?](92eb0eca-aee8-45af-b336-7a9a20da0a64.md) · *equities*
 - [The blue wave should target red tape](af63512c-56ce-4a8b-9a0a-70a6b9c2424e.md) · *markets*
+- [Russian diesel exports double after Trump lifts sanctions, but US gets none](525b53ee-4817-4eb6-8292-b6ee0ac45b47.md) · *markets*
 - [Can anything derail Anthropic’s IPO?](b9ad2b19-4f2a-4f26-89b6-940985a0b9d4.md) · *markets*
 - [The AI megatrade’s mounting portfolio concentration risk problem](2f4d39dd-dee8-4620-996d-3fe978b7522b.md) · *alphaville*
 - [How resilient is the US consumer?](c900f840-63c8-4bdd-8f13-a527b89ff9a5.md) · *unhedged*
+- [Who could run Nvidia after Jensen Huang?](e47f7d4a-88d7-41e4-8c77-8ea8e0769353.md) · *technology*
 - [Sex, spies and salaries shake up AI chipmakers](8d2e8ec0-b11e-4458-beed-dcddb720a119.md) · *technology*
 - [FTAV’s further reading](e3a7b359-77a6-43c5-a4a6-48fffe2161c3.md) · *alphaville*
 - [The present state of US financial enforcement](49994b9f-8d9d-4af7-aefa-bb36bd23fbd0.md) · *alphaville*
+- [China warns US not to use Nvidia scandal as pretext for tech curbs](66e7337e-3696-4259-84f4-57533bc185bd.md) · *technology*
 - [Wall Street watchdog enforcement against public companies drops to 16-year low](74fa38d2-6925-4204-a61b-192e5277e063.md) · *markets*
 - [Maga architects blame Big Tech and AI data centres for midterms rout](43da75e5-e8fd-4aea-8afb-e3d75c9f176f.md) · *technology*
 - [Can green cement decarbonise the data centre building boom?](7f3822b6-b0a1-4fa3-9b9c-fae8ca862afa.md) · *technology*

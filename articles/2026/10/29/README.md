@@ -1,6 +1,6 @@
 # 2026-10-29
 
-41 articles · [October 2026](../README.md)
+42 articles · [October 2026](../README.md)
 
 - [Samsung shares slide on lack of detail about investor returns](0d692019-82b6-4d1f-bd4b-8cc85482c976.md) · *technology*
 - [US tech stocks fall after earnings fuel AI spending concerns](1639620b-99e7-47ed-8484-49646816489e.md) · *markets*
@@ -39,6 +39,7 @@
 - [Investors double withdrawal requests at Partners’ flagship US private equity fund](1ff658df-963e-4b92-9e12-f0cf5517b2ec.md) · *markets*
 - [Google is eating itself — but it could still eat everyone else too](245107d8-ef54-4b30-a75a-538d055bc6d7.md) · *lex*
 - [The legacy of Christine Lagarde](374ec1a7-8fef-47ce-9723-c1e46f1e1b07.md) · *ft-view*
+- [DoorDash buys Instacart just as AI rewrites the menu](13c96ad2-6aee-4c28-9f3c-d2ad9ca1c3d0.md) · *lex*
 - [ExxonMobil boss pulls out of Gulf energy conference over security concerns](288ccf9d-6456-4bed-85c0-e7216bb31c66.md) · *markets*
 - [Why the slowdown in Wall Street deals?](0da88a47-1b89-4980-9161-03413e7a8a35.md) · *markets*
 - [Intel shares fall 22% as weak sales outlook dents turnaround](d7540e89-08db-43d3-92e0-3c15dd3a60cb.md) · *technology*

@@ -1,6 +1,6 @@
 # 2026-06-24
 
-38 articles · [June 2026](../README.md)
+40 articles · [June 2026](../README.md)
 
 - [Nvidia’s banned AI chips double in price on China’s black market](57fcd3ce-464f-4dc2-8ea2-5712d4972c69.md) · *technology*
 - [MSCI delays Indonesia downgrade verdict and frustrates South Korea](e97addaa-6000-427d-b171-c4e27f1b862e.md) · *markets*
@@ -36,7 +36,9 @@
 - [Predictions market Kalshi in talks to raise funds at $40bn valuation](b6ef5e8a-4288-4223-a017-c97b89cac2fa.md) · *technology*
 - [Bitcoin hits 20-month low as market sentiment sours](41d1da8f-e1a8-4953-9d89-a8caa84cd26c.md) · *markets*
 - [US banks would lose $700bn in economic crash, Fed stress tests find](7f33dfda-bc49-4645-8e71-422ba7cc4d17.md) · *markets*
+- [Micron posts 15-fold profit surge in boost for global AI stocks](9b739203-3274-43f1-b61e-c1905061d32a.md) · *technology*
 - [How does Strategy save itself? We asked its financial adviser: a chatbot](582dc14c-2e52-47c4-84cc-f1d78092de70.md) · *alphaville*
 - [Bain Capital to buy majority stake in VW’s marine engine unit in €7.4bn deal](b6e139a2-b499-4958-81ad-5eb0a04571dd.md) · *markets*
 - [Qualcomm reveals Meta as first Big Tech customer for data centre chips](e9c2ef9c-856c-48cf-a47e-48a807519a2b.md) · *technology*
+- [Anthropic accuses Alibaba of obtaining illicit access to Claude](8496c940-fdc7-4554-bc8d-7bcc93e7d75c.md) · *technology*
 - [What Ambani’s deep-tech ambitions reveal about India’s AI limits](372949b5-a6e9-4867-a157-426e4940b8f9.md) · *technology*

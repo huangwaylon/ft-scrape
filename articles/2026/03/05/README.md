@@ -1,18 +1,25 @@
 # 2026-03-05
 
-37 articles · [March 2026](../README.md)
+50 articles · [March 2026](../README.md)
 
 - [South Korea’s astounding market ride](7529506e-a47e-40a0-b158-355f9845da49.md) · *markets*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](923c67e7-99d0-4044-9228-8ae381369822.md) · *markets*
+- [OpenAI pushes to add surveillance safeguards following Pentagon deal](f8592f27-a1be-4299-8c76-6e1947d5beb6.md) · *technology*
+- [Anthropic chief back in talks with Pentagon about AI deal](97bda2ef-fc06-40b3-a867-f61a711b148b.md) · *technology*
+- [UnternehmerTUM: Munich hub has winning formula for entrepreneurs](50a5cb4d-d27a-402e-b1e1-b9be0002ebc8.md) · *technology*
 - [Sweden’s AI start-ups capture growing US interest](cb371b43-d5af-4666-a9f5-28ec3e00ea63.md) · *technology*
 - [Climate tech proves strategic value in Europe’s push for autonomy](a4d68671-29a8-4c3b-8ef4-61e1f6c62689.md) · *technology*
 - [Portugal welcomes start-ups seeking scale](5263ed8c-79dd-460a-b131-56a6fcefeb1e.md) · *technology*
 - [How Munich became an engine for defence start-ups](162076f9-3eed-4b11-9a36-d5717c8b357b.md) · *technology*
 - [Deep tech start-ups thrive in Europe’s push for digital independence](8878fc39-d139-4458-bf8e-40adc9441206.md) · *technology*
+- [Apple’s Eddy Cue: ‘This is just the beginning’ for US Formula 1 coverage](a1789d2d-b755-49e3-ab83-8841d59ffa80.md) · *technology*
+- [Europe’s defence tech start-ups hunt for more capital](a7efa8a2-ce31-465f-8577-467eec4b7e27.md) · *technology*
 - [Pentagon eyes Ukrainian interceptor drones to counter Iran](d077e9c6-1573-46dc-8658-3db3aaf7cdfb.md) · *technology*
+- [Nvidia stops production of chips intended for Chinese market](47f1cf56-209f-46fb-a437-f769b9ccb2cb.md) · *technology*
 - [Europe confronts threat of another energy crisis](d48f6a08-0b7d-4a01-a84f-b0fbecf03915.md) · *markets*
 - [UK energy suppliers pull fixed-tariff deals as Iran crisis drives up prices](37765985-dc30-4de3-ab17-9a58dad2049e.md) · *markets*
 - [Iran attacks show the perils of following America’s economic lead](8dc24319-631e-4477-a002-668a410c40e9.md) · *markets*
+- [Defence start-ups set their sights on the interceptor market](fe2fd2f9-e6ba-431b-8d4a-b25585996574.md) · *lex*
 - [Coal prices jump as utilities seek alternative to gas](4495eeae-7a89-44d0-a926-b9380112714d.md) · *markets*
 - [Fertiliser disruption from Iran conflict prompts global food shortage warnings](7efe2060-8112-47aa-ad33-628ed2eb80ed.md) · *markets*
 - [Gulf oil producers face race to resume exports before storage fills up](aaaad78b-2980-4bb3-90f8-e8d7ab617796.md) · *markets*
@@ -21,10 +28,13 @@
 - [FTAV’s further reading](e697f750-6d47-42b1-8ec8-5cb0f892e87a.md) · *alphaville*
 - [On ignoring geopolitics, buying bubbles and hoarding gold](1693fd94-ea71-4238-a2b8-ed418567c31c.md) · *unhedged*
 - [South Korea leads rebound from market rout after Iran attack](795fc5e9-5dbd-4b3d-9677-adf00e7728db.md) · *markets*
+- [AI’s ‘spillover effect’ and China’s tech insurance bid](8e8fc428-82c9-428a-b94a-170da9492097.md) · *technology*
 - [Private credit’s retail honeypot is getting less sweet](e234a033-709a-4bda-a5d5-b4e2a6f6089f.md) · *markets*
 - [London’s investment halo is dimmed by war](6fa5e0aa-7c7b-47ff-847e-9b40036e3ed5.md) · *markets*
+- [The economic question we forget to ask about AI](6b66e72b-b22b-480d-8e1d-52e053956e5f.md) · *technology*
 - [Revolut applies for US banking licence in push to crack American market](86e56dad-d528-4477-a166-65607e91dc9f.md) · *markets*
 - [Why oil and gasfield timelines are growing](64e675e1-f76b-40f0-ae72-8785fc36dabd.md) · *markets*
+- [Is AI an existential threat to India’s outsourcing industry?](a5220343-3656-4509-99bb-1a413cf4a68d.md) · *technology*
 - [Iran war triggers aluminium supply crunch and shutdowns across Middle East](be04d8b0-dcc3-4ef9-b43f-987dd7e15a21.md) · *markets*
 - [Are investors getting the Iran conflict wrong? With Robin Brooks](afcc5ead-4ac7-44ca-beed-d3bda8b1b2ef.md) · *markets*
 - [NYSE owner invests in crypto exchange OKX at $25bn valuation](26417f8f-15cb-46b0-800e-a2cabf3e4891.md) · *markets*
@@ -35,6 +45,9 @@
 - [Saba Capital offers steep discount for Starwood real estate shares](a4f1cd07-c1ad-4ae8-81a8-eaaf8f031792.md) · *markets*
 - [Germany secures US sanctions exemption for Rosneft refinery](07e5cbdc-cd90-4191-8651-63b97bb8e35a.md) · *markets*
 - [Bankers’ bumper year for IPOs isn’t quite going to plan](58d6aee6-3c9f-4488-9066-4339687f675b.md) · *markets*
+- [Lessons from Anthropic’s battle with the Pentagon](ed959d71-4937-4ce6-a4e8-87cb939fca20.md) · *ft-view*
+- [The AI PR problem](861f92df-683a-424a-8278-bdd0c9a7463c.md) · *technology*
+- [Iran turns to cheap drones as US and Israel target missile launchers](218bc7d1-708f-4364-bf7d-5f9ecaca3371.md) · *technology*
 - [The case against stablecoins](f9c8b5bd-f41c-43f1-8685-8b8133b22eaf.md) · *markets*
 - [Industry doubts Trump plan to insure Gulf oil tankers as Iran war halts transit](6ddeb488-0d6f-4b6a-b419-2a2ba7437a25.md) · *markets*
 - [US considers tying Nvidia and AMD AI chip exports to foreign investment pledges](30d0b1df-ad8c-42eb-852b-dad53acaecfc.md) · *technology*

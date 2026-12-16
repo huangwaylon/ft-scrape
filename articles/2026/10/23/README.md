@@ -1,9 +1,10 @@
 # 2026-10-23
 
-29 articles · [October 2026](../README.md)
+30 articles · [October 2026](../README.md)
 
 - [Oil hits $117 for first time since April on fears of flare-up in Iran hostilities](8948193b-438b-4d71-a0b1-31dff56fc308.md) · *markets*
 - [Argentina’s resources boom gathers pace](867e072d-4e10-407d-aefc-502c77dfd95b.md) · *markets*
+- [Milei’s AI hype outpaces reality](0fdf2308-76f1-413b-a753-31ba3f00c561.md) · *technology*
 - [Risks to peso as Argentine elections loom](c97986bf-6d3a-47a9-834c-173228454c3d.md) · *markets*
 - [AI oversight needs a different model to banking](f98be079-49af-45c8-9954-ea3bd774c585.md) · *technology*
 - [US pension giant Calpers retreats from Big Tech as AI rally falters](e842173f-6f9f-4115-9e5f-a0f06f0df18d.md) · *markets*

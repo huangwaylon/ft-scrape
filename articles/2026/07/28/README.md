@@ -1,6 +1,6 @@
 # 2026-07-28
 
-33 articles · [July 2026](../README.md)
+34 articles · [July 2026](../README.md)
 
 - [Amazon wins as India allows foreign money into consumer ecommerce](1800479f-1ec0-4806-bcba-984c722966a8.md) · *technology*
 - [Chip stocks tumble as AI sell-off deepens](f8c03b5b-e194-4236-82c3-389b6f5dd7ae.md) · *markets*
@@ -30,6 +30,7 @@
 - [NHS England reprimanded over Palantir data access omission](e793ad97-7649-4c07-b709-3fb662fff477.md) · *technology*
 - [Ebay pays couple $56mn for its role in cockroach harassment campaign](1ed4aee0-cbb4-4c98-a2aa-34971ded2583.md) · *technology*
 - [UK charities hit after specialist bank shuts off online services](4213bfb6-6204-47a5-ba1d-99db1d52ca5f.md) · *technology*
+- [The US should stay open to open-weight AI](3e9e7e69-08c5-4c31-af50-f7d057815946.md) · *ft-view*
 - [Ares’ next big private capital deal looks deceptively close to home](20432705-d873-46eb-9b65-b5ae547b1585.md) · *markets*
 - [The return of monetarism?](0adc5542-5fec-42a8-b136-8d3f8932233a.md) · *markets*
 - [World’s biggest EV battery maker pivots to AI, grids and ships](13351971-76dd-4284-a81e-3ffd8ec4e351.md) · *technology*

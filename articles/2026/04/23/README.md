@@ -1,6 +1,6 @@
 # 2026-04-23
 
-45 articles · [April 2026](../README.md)
+46 articles · [April 2026](../README.md)
 
 - [Nvidia supplier SK Hynix hails ‘structural shift’ after another record quarter](eea7a8dd-9fe1-44c2-8848-e0730e02c6d5.md) · *technology*
 - [SpaceX and Tesla are on an inevitable collision course](6ca9125f-f6fa-47ed-9a3b-5202757c02e9.md) · *markets*
@@ -37,6 +37,7 @@
 - [White House accuses China of ‘industrial-scale’ theft of AI technology](abde4e1e-c69a-4cc4-ad96-d88308314298.md) · *technology*
 - [US asset manager Voya Financial faces sale pressure from activist fund](1cae4c4a-2217-4aeb-bf69-4649794671a4.md) · *markets*
 - [Peter Thiel-backed start-up Stark expands into defensive drones](83471489-7a28-403e-a96e-d59381de02bf.md) · *technology*
+- [Tesco and Sainsbury’s wisely stock up on market share](878da697-1e64-4cf8-813b-55862e33e882.md) · *lex*
 - [Microsoft to offer 7% of US staff voluntary redundancy for the first time](f5776fd6-22f3-43d1-806b-9858b64cfd18.md) · *technology*
 - [UK in talks with Anthropic over Mythos access for banks](fe563a8e-e269-4a6b-a577-8ed16a805a7b.md) · *technology*
 - [The welcome return of German military might](c1ba98cf-0cab-4021-937f-2ea7ace72693.md) · *ft-view*

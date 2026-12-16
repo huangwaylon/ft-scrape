@@ -1,10 +1,11 @@
 # 2026-08-12
 
-30 articles · [August 2026](../README.md)
+31 articles · [August 2026](../README.md)
 
 - [US asks Ukraine to stop strikes on tankers using Russian port](7eaba120-111a-4beb-b3fa-e367199c9891.md) · *markets*
 - [How a stock market crash gave birth to modern antisemitism](8ca6984c-b55e-4acd-9a40-98074d6e7ecb.md) · *gillian-tett*
 - [Farmers move to night shift to beat the heat](618a3ed2-caab-4c58-9685-39cbba874e3b.md) · *markets*
+- [Europe’s carbon mechanism is a tariff by another name](99bbb4e9-32de-40cb-aa15-537937d70889.md) · *markets*
 - [Why gamers can’t get enough of ‘friendslop’](5224b14f-465c-43a9-8f95-1ec9bb559264.md) · *technology*
 - [South Africa’s Eskom targets data centre ‘gold rush’ for its power surplus](107b354b-ba03-44f2-9939-517cbcc11cd0.md) · *technology*
 - [Is it too late to save liberal democracy?](ff77bb63-b1a3-4c9f-81ba-09eced8700e3.md) · *martin-wolf*

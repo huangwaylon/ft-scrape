@@ -1,7 +1,8 @@
 # 2026-03-08
 
-8 articles · [March 2026](../README.md)
+9 articles · [March 2026](../README.md)
 
+- [Middle East war day 9 as it happened: Mojtaba Khamenei becomes Iran’s supreme leader](0b7b81e2-6b0c-4e3c-81cb-0d6f3fd60682.md) · *markets*
 - [Samsung seeks AI deals to challenge Apple’s smartphone lead](3752d058-d3ee-41a4-b702-d49ae7f61b5c.md) · *technology*
 - [Car insurance bills are going up before they go down](4aaf3a1e-30c8-435b-a1f9-357e049773d8.md) · *lex*
 - [KKR eyes multibillion-dollar sale of data centre cooling company](b1784f74-7a91-4e04-b507-cc5b13920f51.md) · *markets*

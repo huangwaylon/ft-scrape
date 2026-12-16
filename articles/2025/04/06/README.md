@@ -1,7 +1,8 @@
 # 2025-04-06
 
-5 articles · [April 2025](../README.md)
+6 articles · [April 2025](../README.md)
 
+- [Asda’s comeback kid has returned, all-out UK food wars have not](92236ca5-ce34-4144-972d-16ed209d77a6.md) · *lex*
 - [Tariffs spark US junk bond sell-off as recession risk mounts](b3adde75-f9ee-409e-aa59-812dcce8abfb.md) · *equities*
 - [Will the global trade war escalate further?](11fa6770-20de-4b20-9510-e9c698930858.md) · *equities*
 - [How imported eggs saved American breakfast](d4e560a9-6e1f-4e2e-8313-daad994d841a.md) · *alphaville*

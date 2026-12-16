@@ -1,6 +1,6 @@
 # 2026-11-26
 
-32 articles · [November 2026](../README.md)
+36 articles · [November 2026](../README.md)
 
 - [‘Jensanity’ erupts in Taiwan and China on Nvidia founder’s comeback](368c4526-a0ce-4951-a847-f039af2a51af.md) · *technology*
 - [Global stocks climb after volatile US trading over AI risks](6e217409-9fbb-456c-b405-2eb15bb69679.md) · *markets*
@@ -23,12 +23,16 @@
 - [FCA admits miscalculating compensation in £9bn car mis-selling redress scheme](b7eb2472-557a-4c0f-b625-f6dbbb7391a8.md) · *markets*
 - [‘Chicken nuggets’ meme ensnares both Andy Burnham and Kemi Badenoch](bddce920-71a7-40b5-9c03-e01a4102a341.md) · *technology*
 - [VC investors dump old funds at steep discounts to chase AI riches](0278cbea-a0b6-4a30-80f2-f31ac6657f11.md) · *markets*
+- [Backlash over AI power costs threatens $67bn NextEra-Dominion deal](1f4095cb-c032-414f-9858-554c8b82b145.md) · *technology*
 - [Bank of England to cut capital requirements for banks as it warns of AI risks](cf30cef5-0e35-4ebd-a456-797dbd1ad132.md) · *technology*
 - [Fifa hit by cyber attack](3a97fa7f-c173-4fe9-ad23-093f27550529.md) · *technology*
+- [Nintendo and Sony ready for a two-level battle with AI](2e618ea7-e91f-40f3-903e-9ce355b0308c.md) · *lex*
 - [Trafigura calls for greater European metals support after zinc shutdown](bece6b13-2af4-4704-8511-ac460985582f.md) · *markets*
 - [Texas resumes data centre permitting before Democrats take over](e0a1bf7a-7c28-4a20-8ca8-86dc7d5097b3.md) · *technology*
 - [Can AI replace economics PhDs?](e4d14f96-c223-4c80-ad93-28a8a545beb1.md) · *technology*
+- [Nvidia’s ‘great man theory’ is flawed](6a01bdc9-f242-4272-b5e3-a147af5b125c.md) · *technology*
 - [British and European banks have taken on a lot of France risk](022fcf0c-9a7a-4bf0-b853-4de8b2ba88b9.md) · *alphaville*
+- [Want more apprentices? Start by upskilling the trainers](bbc6102c-832c-4a63-86e9-0748023c49e8.md) · *lex*
 - [Hawkish Fed poised to raise rates despite stock market turmoil](3890f725-66dd-4613-8a60-d9e3ea38d25a.md) · *markets*
 - [Andrew Bailey says unreleased AI models have raised encryption concerns](450920b9-82b8-4a66-960b-5740aa7f94ae.md) · *markets*
 - [SAP explores at least 10,000 job cuts](ef05b4ab-7944-44ae-ad00-15475f8c1ec9.md) · *technology*

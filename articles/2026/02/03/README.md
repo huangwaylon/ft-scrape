@@ -1,6 +1,6 @@
 # 2026-02-03
 
-24 articles · [February 2026](../README.md)
+26 articles · [February 2026](../README.md)
 
 - [Global investors need to go on Japan watch right now](d60f9558-63bb-4c41-bda4-745e678bf855.md) · *markets*
 - [Meet the fintech worth more than Revolut](d5e0cfd2-1b58-435d-bfcf-6d3915b05bb1.md) · *markets*
@@ -12,6 +12,7 @@
 - [The consumer sentiment puzzle deepens](f3edc83f-1fd0-4d65-b773-89bec9043987.md) · *unhedged*
 - [Indian rupee records biggest one-day gain in seven years after Trump trade deal](f012ab36-a333-4360-9d81-bad8a1675d9b.md) · *markets*
 - [There’s a new ‘breakout star’ in the battery storage market](c8317604-f31e-4e10-b52e-9b3b248af403.md) · *markets*
+- [How Elon Musk used SpaceX to rescue xAI and build a $1.25tn colossus](9d2b4ca0-5d8b-4ed4-b023-d8292b5b7745.md) · *technology*
 - [Spain to ban social media access for under-16s](5fd194a1-7a6e-4a1f-a7a3-34de84075997.md) · *technology*
 - [PayPal replaces chief as board warns ‘pace of change’ not fast enough](81a4c10f-dc31-4faa-a2c6-a6b12a48b910.md) · *markets*
 - [You can see the computer age everywhere but in the construction industry](2ae2db14-0fae-4a9a-8cc3-6c611a069782.md) · *alphaville*
@@ -25,4 +26,5 @@
 - [Santander agrees $12.2bn deal to buy north-east US bank Webster Financial](cc68c782-cf03-4126-b5b1-c7d733e1ccc9.md) · *markets*
 - [Princeton University cuts expectation for endowment returns](55b8f7db-7142-413b-8565-f96b65da3bd5.md) · *markets*
 - [The next Fed chair](0c72a04e-8b11-4e82-ba4a-3143662043e5.md) · *markets*
+- [Texas Instruments agrees to buy chip designer Silicon Laboratories](c7b3eaa5-a650-400d-beda-ba71d44cc8e7.md) · *technology*
 - [Tribunal upholds UK regulator’s decision to fine Banque Havilland](d190e319-9ab5-4b42-98e9-5cb776477217.md) · *markets*

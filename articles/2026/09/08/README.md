@@ -1,6 +1,6 @@
 # 2026-09-08
 
-35 articles · [September 2026](../README.md)
+37 articles · [September 2026](../README.md)
 
 - [Argentina will file criminal case against Falklands oil driller](5a4cac41-4a23-48df-87f3-77db860a8284.md) · *markets*
 - [Huawei drives China’s push to make advanced chips](36333a53-4063-4aad-8df9-8d2f9d0048a3.md) · *technology*
@@ -18,6 +18,7 @@
 - [FTAV’s further reading](e7f51e7c-d272-436f-b918-3de002bf85d9.md) · *alphaville*
 - [The strangely disappointing EM inflows](5cc2d577-0418-4728-8657-aa6b2efb6597.md) · *unhedged*
 - [Australia proposes opt-out law for social media algorithms](0bdd8292-efaa-4329-b41e-d81a5063c4c0.md) · *technology*
+- [Reading scores plummet as ‘digital distraction’ harms students](0b38ab3f-c12a-44e2-8b42-f2d7e5cdc52c.md) · *technology*
 - [DWS embraces Deutsche Bank name eight years after distancing itself](b5cb6500-89be-42a4-a417-e0d252e5e0e8.md) · *markets*
 - [The complicated implications of the spectacular ‘Apollo premium’](98d06e87-83f0-45dc-b69b-418fc789ac96.md) · *alphaville*
 - [Saudi energy facilities hit by wave of Houthi strikes](d9bc67e2-97f4-47ef-8de5-1ae48d841018.md) · *markets*
@@ -32,6 +33,7 @@
 - [Gaming group Evolution’s own report found it made money in banned markets](ef63744c-ab6f-48ad-980b-010bd7c677af.md) · *technology*
 - [UK says it will force tech giants to stop children sharing nude images](c167b64d-aa04-4e6a-9dda-06ad70a36c52.md) · *technology*
 - [Meta unveils AI personal assistant linked to WhatsApp and Instagram](5816292b-c36b-4c22-aa50-2680b9970382.md) · *technology*
+- [Unhedged Live: How Katie was “right all along”](d96465e2-4ce4-42a3-b138-fc1d003af08a.md) · *markets*
 - [Investors led by L Catterton to buy controlling stake in Hyrox](8152db75-ceb6-47be-8434-8ad42c1aaf99.md) · *markets*
 - [Oil nears $100 as US launches new strikes on Iranian tankers](b460b828-6183-4914-9140-5dfb6d61312c.md) · *markets*
 - [FirstFT: Oil hits $100 as fears rise over global supplies](0715a142-311f-422f-a9dd-9e31bc3d7d61.md) · *markets*

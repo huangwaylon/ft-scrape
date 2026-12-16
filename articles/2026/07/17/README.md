@@ -1,6 +1,6 @@
 # 2026-07-17
 
-28 articles · [July 2026](../README.md)
+31 articles · [July 2026](../README.md)
 
 - [India eyes market comeback with $1bn IPO for SBI Funds Management](fac7a8cc-f7b9-4183-b338-f217e0a66d81.md) · *markets*
 - [Xi Jinping sets out China’s goal to be global AI leader](ddb316b4-c6ae-4b9b-9d4a-63d63201d4fc.md) · *technology*
@@ -8,9 +8,11 @@
 - [AI isn’t destroying entry-level jobs. It’s changing them](6cb9570b-dccd-46f5-b42a-4d0b7b5de35a.md) · *technology*
 - [Reinventing the legal apprenticeship](f8412f2d-6d63-40c1-a29c-697eef3967bc.md) · *technology*
 - [Narendra Modi steps up India’s hunt for uranium and critical minerals](c5868e2f-8d19-4393-93be-2ad726a636a1.md) · *markets*
+- [Revolut and Spotify investor warns Europe over reliance on US tech](cdc3adb4-50d3-4fea-b197-b9256fe10ed6.md) · *technology*
 - [The dangers of investor fatalism](e7039185-9c0f-4a55-bb16-3caccb619c00.md) · *gillian-tett*
 - [‘A casino for investors’: leverage brings huge swings to world’s best-performing market](26ef9428-9445-4b34-8bdf-51166c7d4b3b.md) · *markets*
 - [Investors say BoE should slow or stop long-dated bond sales](8e5be93e-558e-4e7e-9d9f-0243d8b08ad2.md) · *markets*
+- [A Europe that’s losing at tech could still achieve quantum supremacy](24e1f2bb-8de5-43b1-980c-7b73c94bfb21.md) · *lex*
 - [FTAV further reading](10abf2f8-751f-431f-a547-66134a38af55.md) · *alphaville*
 - [The mega-IPO glut comes with a containment problem](cecc06f9-f9ad-4532-a0db-985185ba551f.md) · *alphaville*
 - [Who pays for AI?](05976c31-3a30-4d25-b1cb-6a2559014c1f.md) · *unhedged*
@@ -23,6 +25,7 @@
 - [I’m suddenly not loving my UK shares like I used to](478fe638-84d5-4eab-a2c5-5b43ec106bdf.md) · *equities*
 - [ConocoPhillips joins BP on redevelopment of supergiant Kirkuk oilfield](8f8f57eb-1ec2-4a07-917c-0c646569ee7f.md) · *markets*
 - [Apple briefly leapfrogs Nvidia as world’s most valuable company](9586223a-8339-4a57-9e2f-251899ebd211.md) · *equities*
+- [Reformation IPO bets fast fashion can keep up with Big Fashion](e26c1356-9e14-40f9-8c07-8833a74aa120.md) · *markets*
 - [SpaceX and the myth of independent Wall St research](ce345155-d897-4f49-b7c8-13680e3b5434.md) · *markets*
 - [Directors’ Deals: Middle East conflict casts shadow over Energean](662e7dd6-5fda-4fad-a6e8-cf69ee97cd96.md) · *markets*
 - [EU set to delay fines for breaking methane rules after US pressure](e121d6ad-6d5f-4895-bacf-aff56d5a2eeb.md) · *markets*

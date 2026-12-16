@@ -1,12 +1,13 @@
 # 2026-10-20
 
-29 articles · [October 2026](../README.md)
+30 articles · [October 2026](../README.md)
 
 - [BYD is playing the long game in Japan](74ca38b0-368b-4b86-ad4a-78c7578f42e1.md) · *lex*
 - [China’s villages pay the price for Beijing’s AI ambitions](51a0afc0-65f3-4a51-b1af-5c6fb40a313e.md) · *technology*
 - [Ambani looks to pull off India’s biggest IPO](94f983a8-aa6b-4153-8796-f0b46b046ed0.md) · *markets*
 - [South Korean data centre builder tumbles 32% on trading debut](cddafc0a-1ae6-467b-84b8-34c172002b6a.md) · *markets*
 - [Can Big Tech calm investors' AI jitters?](b41c0be4-b20f-48de-8bbd-b854f3b637bd.md) · *technology*
+- [Google executive dismisses European fears over US dominance of AI](2202b6a7-9645-4a0f-995b-40f3e939fbac.md) · *technology*
 - [The unlikely winners from Trump’s Iran war](cfa976d5-e320-4ee8-8c86-84733471a4a1.md) · *markets*
 - [AI debt worries spark surge in default insurance trading](6dd31584-064c-4015-bf5d-e5747799ccd5.md) · *markets*
 - [The battle of the knee replacement robots](dce5c4bf-0839-4910-b3bc-abe6d948d8b9.md) · *technology*

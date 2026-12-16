@@ -1,8 +1,9 @@
 # 2025-06-12
 
-6 articles · [June 2025](../README.md)
+7 articles · [June 2025](../README.md)
 
 - [South Korean investors bet new president can end market’s long-standing ‘discount’](5ee12c61-b561-4c36-9c16-77a397adda4f.md) · *equities*
+- [FTAV’s further reading](a67d6883-bc69-47fd-b1c8-85a460f969ed.md) · *alphaville*
 - [No tariff inflation yet](0219b9a7-75b3-4da4-86a5-f29d21435e46.md) · *unhedged*
 - [Wise’s move to New York is an emergency for the UK economy](eab616c2-fddd-480f-bab1-84911f177bf4.md) · *equities*
 - [FTSE 100 closes at record high as investors hunt for alternatives to US stocks](9cebcd0c-e11a-4bbd-95f8-1ba075e3b66b.md) · *equities*

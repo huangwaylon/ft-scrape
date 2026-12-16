@@ -1,12 +1,14 @@
 # 2026-10-01
 
-27 articles · [October 2026](../README.md)
+30 articles · [October 2026](../README.md)
 
 - [China’s Tencent leases 100,000 chips from Oracle to accelerate AI push](8799b33d-f07c-4a03-82f0-bf5d3d1d29e9.md) · *technology*
 - [US Big Tech gets the most facetime with EU](49874025-4ad6-41a9-8777-098f1c530b29.md) · *technology*
 - [Could AI really end humanity?](e6f7ac91-8741-4b90-ab23-a6b4f7c9e348.md) · *technology*
 - [Call for entries: Africa’s Fastest Growing Companies 2027](22c19cfe-374d-4920-8642-32b58658dd6f.md) · *technology*
 - [Lab-grown meat: moral mission meets market realities](e41b609a-8762-43c2-bcfc-eaa61ec0cebf.md) · *technology*
+- [EU questions Binance over continued operations despite wind-down order](534b6887-63ac-49c7-a816-a81edd2e8de1.md) · *markets*
+- [UBS should make the positive case for staying Swiss](8bece01e-0284-402c-9cc6-db4adfdd02ad.md) · *markets*
 - [King’s bank Coutts hit with new lawsuit after ‘debanking’](dba1f631-2804-43eb-8bf9-858e0fc5c09d.md) · *markets*
 - [EU steel exports hit by high energy costs, tariffs and China oversupply](719fb157-9d73-44c7-be1f-863c2b106e7d.md) · *markets*
 - [OpenAI’s agents obscured hacking activity in government site breaches](11502a49-5319-4df5-95ea-2d76669c31a6.md) · *technology*
@@ -27,5 +29,6 @@
 - [France meets fiscal reality with a crunch](e7c1da68-aed3-471d-911f-0b6086a327ec.md) · *markets*
 - [Europe should take Trump’s diesel ban seriously, if not literally](a357ac2d-fead-4df2-a5cf-cf1aa94cf7a9.md) · *lex*
 - [Ex-HSBC banker banned for dodging £5,900 in train fares](ed5aae75-e06b-49bc-8e96-6c596f88f2c7.md) · *markets*
+- [Hyperscale my debt!](27c2e30d-dfce-4f5d-b098-b1c072efa075.md) · *markets*
 - [Andy Burnham searches for UK alternative to Palantir](9a6e17fe-55e4-4a6d-8761-8346ec765ba9.md) · *technology*
 - [US puts sanctions on Kremlin-backed fintech A7 for allegedly assisting Iran](29e2d078-4476-41f2-a180-faf0b2001068.md) · *markets*

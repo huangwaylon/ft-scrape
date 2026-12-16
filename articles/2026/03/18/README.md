@@ -1,18 +1,25 @@
 # 2026-03-18
 
-33 articles · [March 2026](../README.md)
+40 articles · [March 2026](../README.md)
 
 - [Oil price surge from Iran war will hurt US growth and fuel inflation, say economists](d4c3f857-eb50-47c5-a109-050a8c2f2346.md) · *markets*
+- [The AI craze that has its claws into China](e242006d-1a8b-403e-9977-74693f7339a9.md) · *technology*
 - [Move to unblock Nigeria’s oil sector hints at progress](a51c010c-8086-46a0-929f-339636f21e57.md) · *markets*
 - [How a vast refinery could mend Nigeria’s relationship with oil](19e04a58-6e64-4c4d-9aa8-21c5466b4422.md) · *markets*
+- [Investors rush in amid Nigeria’s drive to shake up bond markets](07fb9fe5-8e76-4b01-967e-1bb82345b94b.md) · *markets*
 - [Artificial intimacy: The day your chatbot dies](e46c0158-e0aa-4737-ab20-abd96b442128.md) · *technology*
 - [Trading 212 wins approval for personal pensions years after first promising them](2c3f5752-0c9a-409d-a65c-df6faa68f53e.md) · *markets*
+- [Why Alphabet’s VC arm has doubled down on Europe](f6dfc90d-7a6a-4a5f-ad56-cd9d3e1ef62a.md) · *technology*
 - [AI chatbots often validate delusions and suicidal thoughts, study finds](7f635a68-3b2a-4e4f-ae3d-926ff06ff068.md) · *technology*
 - [Suspicions grow that China is exploiting FOI laws to gather UK security data](2f51a343-0e9b-4e1d-8d1f-f33232d439a7.md) · *technology*
 - [Private credit’s game of footsie is getting riskier](5bb2a212-6c2b-4a07-a858-55e3fd8d1bdb.md) · *markets*
 - [Microsoft weighs legal action over $50bn Amazon-OpenAI cloud deal](e814f4c3-4fb5-4e2e-90a6-470044436b39.md) · *technology*
+- [Now it’s Paramount that faces one battle after another](cc37abda-7ce7-4c94-b82c-55f50ca5c495.md) · *lex*
+- [How can we tell good AI from bad?](c0e0bcd2-f8c9-4d45-ae2b-73a31195f74c.md) · *technology*
 - [Banks prepare to offload $18bn in debt tied to EA take-private deal](d993cdfc-a29c-4a85-b6a5-e29e28eb4cd0.md) · *markets*
 - [Iran still seen capable of escalating attacks on Gulf’s energy](69226210-a489-45aa-9993-32ed5359fe18.md) · *markets*
+- [Trump has broken it. Now he owns it](86be5097-1a9c-4dd6-bf53-1f2b429592c7.md) · *markets*
+- [Who cares if private credit goes kaput?](742edb09-a856-41ad-aea6-207862cfd952.md) · *alphaville*
 - [K-shaped consumer credit](f207718d-c2eb-4c4a-a372-22a3cf05cc48.md) · *unhedged*
 - [FTAV’s further reading](010d27c5-8c3c-4e0a-9390-3057efc3695e.md) · *alphaville*
 - [‘Steroid Olympics’ company to start selling peptides after Kennedy signals deregulation](2b5f7c5b-2da2-4a2e-99cc-0afac175473c.md) · *technology*

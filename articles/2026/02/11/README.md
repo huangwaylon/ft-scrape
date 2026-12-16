@@ -1,27 +1,41 @@
 # 2026-02-11
 
-23 articles · [February 2026](../README.md)
+37 articles · [February 2026](../README.md)
 
 - [Disclosure rules for ‘buy now, pay later’ lenders diluted by UK regulator](877c52d9-e2f6-40cc-bf7a-e01818fafb62.md) · *markets*
+- [How a ‘zombie’ chipmaker became Nvidia’s vital AI ally](3cb37eb1-97e8-44d9-9fa4-ef2a5649da8e.md) · *technology*
+- [Artificial intimacy: How to fall in love with AI](15b014ea-db34-472b-b7f7-e5905f611e9b.md) · *technology*
 - [Why small caps belong in your portfolio](4e3baaf1-e371-43c2-8b66-a2beb1692814.md) · *markets*
 - [Belgian museum caught in row over millions of DR Congo records](18e96774-a526-45d0-8b0b-3f005b5b0831.md) · *markets*
+- [Fusion funding deals hit record as start-ups move from labs to listings](ff24f3af-3b7a-4469-bd8b-9eb183d7c415.md) · *technology*
+- [25-year-old founder raises $220mn for secretive UK AI chip start-up](cba54e86-2b2a-422c-861b-dc9280d6aa65.md) · *technology*
+- [Ping! The WhatsApps that should have been an email](6d3ec9ed-248c-4cc5-9834-e0a0db533c6e.md) · *technology*
 - [BP is not getting enough credit for its turnaround](3539b270-6a23-4359-927a-9f006581e0f1.md) · *markets*
 - [Syria taps energy majors to explore for ‘trillions’ of cubic metres of gas](16f98de7-5de2-4f53-b403-08c9cfbee5c1.md) · *markets*
+- [Why are fertility rates collapsing? Gender roles](e1a7fd72-9790-498e-a4ef-9380f5da1e9e.md) · *martin-wolf*
 - [The Italian billionaire with a big AI problem](2e65abd1-b2fd-4399-81bd-8ee327c9761c.md) · *technology*
 - [Benevolent corporations: FT Alphaville needs YOU](07c00c82-48cf-4b59-a09a-95c633106d3a.md) · *alphaville*
 - [FTAV’s further reading](2a186cf1-6f38-442e-a126-8fd914ce1541.md) · *alphaville*
 - [The US consumer is slowing](1949b730-89c0-462f-8a88-bcc556eb6729.md) · *unhedged*
+- [India slashes takedown time on unlawful online content](24ecd26c-48c0-47b0-91bc-73ff838bd212.md) · *technology*
+- [Mistral’s revenues soar over $400mn as Europe seeks AI independence](664249e7-e8d5-4425-b397-ad3ed590b305.md) · *technology*
 - [Monte dei Paschi director resigns after insider trading allegations](675451ab-cfe9-4872-ac0a-94cd2211b088.md) · *markets*
 - [Trump’s home investment crackdown is all about the suburbs](4c6bc641-f933-4a10-abed-c26626e5843e.md) · *alphaville*
 - [Nickel price jumps as Indonesia slashes quota at world’s biggest mine](37455758-532a-41ce-9276-e4f1093aa100.md) · *markets*
 - [Shares in UK wealth managers hit as AI contagion spreads](5904b66f-2144-44d7-af24-66c075677d92.md) · *markets*
 - [Total may be forced to halt all Russian LNG exports, says CEO](6cd925b8-f372-4480-9101-c195731c9e08.md) · *markets*
+- [Swatch needs to call time on its asset-heavy model](b00a8071-9d7e-4ea1-9c79-ef39ae1724a4.md) · *lex*
 - [Nexperia’s Chinese owner loses court battle over control of Dutch chipmaker](a1e069c6-2eca-45b4-8c10-5c5d73669f99.md) · *technology*
 - [Susquehanna-backed crypto lender BlockFills halts client withdrawals](73e506f4-6b58-4c38-9198-110e845f48b2.md) · *markets*
 - [The City should not have a monopoly on the chancellor’s ear](8172c28f-1c38-4605-968d-ce8387276ca9.md) · *markets*
 - [US closed airspace over El Paso due to military laser, source says](21efd8b4-0c93-4446-867b-2d0455e9586b.md) · *technology*
 - [Europe’s best bet for financial sovereignty is a true safe asset](f0c98d5d-3149-4150-a935-7d2cdb472fe4.md) · *markets*
+- [Stop making AI agents into colleagues](7f0a0fa9-b682-47d2-a7f8-2f8ac0ebb732.md) · *technology*
 - [Donald Trump’s policies will add $1.4tn to US deficit over next decade, watchdog says](03a1bfe8-528a-4ac9-b586-05b1d9733d42.md) · *markets*
 - [Healthcare saves the US labour market, again](e66353de-e128-414b-950c-79d84c966782.md) · *alphaville*
+- [How AstraZeneca shot for the moon — and hit](d87c364d-70bb-4989-98fd-73f42463bb67.md) · *lex*
 - [Elliott’s best bet at LSEG: shout the obvious through a megaphone](471a5f46-a0ea-45f2-8ca6-8279fbda0fd2.md) · *markets*
 - [Ineos seeks redress from Belgium over suspension of plant permit](cfc8dda3-55ad-4e2c-9a2d-40557223727f.md) · *markets*
+- [How to deploy ‘Buy European’ rules](ebb6457e-f03b-4968-834e-d44676abdca4.md) · *ft-view*
+- [Why Elliott bet that LSEG could weather AI storm](a64f45cb-31f1-4aa0-8471-d7f083358b51.md) · *technology*
+- [Russia blocks Meta’s WhatsApp messaging service](468ebeec-3d38-4f8c-8513-97f533d8f43b.md) · *technology*

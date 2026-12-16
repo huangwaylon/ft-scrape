@@ -1,6 +1,6 @@
 # 2026-10-21
 
-37 articles · [October 2026](../README.md)
+40 articles · [October 2026](../README.md)
 
 - [OpenAI ‘agents’ disabled company’s monitoring systems](45fbf130-f82c-465d-bc97-5b18c20fbe27.md) · *technology*
 - [Australian data centre group falls 44% on profit warning](023caf76-40df-485d-8a28-0ff62aa7ec6f.md) · *technology*
@@ -33,6 +33,9 @@
 - [Fridge hackers exploited ‘basic security flaws’ at French retailers](89a3b7e8-beee-464b-b398-2709be815982.md) · *technology*
 - [Who’s paying for the AI build-out? Probably you](09f56730-4702-446d-9986-f7c93ffe6bf0.md) · *markets*
 - [What Elon Musk stands to gain from a Tesla-SpaceX merger](7f8e97b4-bd2e-4414-858a-bc746cb515f6.md) · *lex*
+- [Indonesia should heed MSCI’s warning](8c443652-5c29-4711-81d1-dd985f2e4578.md) · *ft-view*
+- [CVC explores bid for Verisure just one year after IPO](7c0fb51a-2c17-414e-96a7-ac33f40af3de.md) · *markets*
+- [Amazon warns new cyber flaws detected using AI are being ‘broadly exploited’](245778d9-597b-492d-b5b6-a2967c77e853.md) · *technology*
 - [Scott Bessent shrugs off ‘systemic’ AI risks at closed-door investor conference](5b7c2fdf-2300-4208-860e-6389ceb18886.md) · *equities*
 - [Meta agrees deal to keep Mark Zuckerberg in California despite wealth tax proposal](b34502b6-38dc-4a46-a8e7-d9131726cd31.md) · *technology*
 - [Elon Musk sets lower sales target for Tesla as it explores SpaceX merger](16bdf332-2a75-4e57-81ea-a37caf50ec0f.md) · *technology*

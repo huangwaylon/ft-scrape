@@ -1,10 +1,11 @@
 # 2026-08-06
 
-32 articles · [August 2026](../README.md)
+36 articles · [August 2026](../README.md)
 
 - [Glencore takes a smart shortcut to triple nationality](a0c3fad0-77ab-4893-b9ee-c22719d4631d.md) · *markets*
 - [How Ukrainian drone expertise is helping Colombian narcos](2edf52d3-6a00-4e6c-b3e7-c13858a7ff14.md) · *technology*
 - [Colombian narcos head to Ukraine for drone expertise](ef6c76d8-4872-401d-8647-b60ee43e0df3.md) · *technology*
+- [Big Tech bets AI’s future will be spoken](b7d917d4-9304-4dfe-99bd-db19fafd5238.md) · *technology*
 - [Biggest US law firms explore selling stakes to private equity](475d573a-886d-4b75-b07c-f74c38b093f2.md) · *markets*
 - [The executive trying to monetise Trump’s posts](33303552-64c0-444f-8d43-e853cfd09a41.md) · *technology*
 - [The EU is finally changing on banks: this is how it needs to deliver](0b86e59e-6386-4e04-b581-a9486ecc2ead.md) · *markets*
@@ -23,9 +24,12 @@
 - [SoftBank’s $8bn gain on Intel stake helps Japanese group beat expectations](b214e9c8-615b-400e-8c53-97f16d0ddcec.md) · *technology*
 - [How not to do an M&A league table](4822d451-d850-48c2-b30d-35bf6667a005.md) · *alphaville*
 - [US public pension funds and business groups clash on SEC climate risk disclosure shift](9d38db74-98a5-46ee-b9ed-4e553ff41025.md) · *markets*
+- [Could over-investment in natural gas drive up US electricity bills?](5fb71aeb-f4a3-484b-b958-89842252c59b.md) · *markets*
+- [ConocoPhillips chief Ryan Lance to step down after 14 years](15857866-5274-41cc-90a6-b4f696c60a13.md) · *markets*
 - [The confounding ‘compounding’ of ‘compounding’](00cc32f2-f392-40af-9484-decc85b7e9fe.md) · *alphaville*
 - [Europe must create an AI money-mobilisation machine](8a3c87ca-53e0-4ce0-9c9d-c1f9c461f6b0.md) · *technology*
 - [Today’s retro revival is more than a longing for the past](95dcf5d1-7e70-442f-a8c0-a381ec856e02.md) · *technology*
+- [Congress should hold Trump’s feet to the fire on chips](2be98761-ca44-49ad-af3e-5204af338a64.md) · *technology*
 - [Google seeks a sharper focus in AI after Hassabis move](f860d189-7def-4c7a-8ce3-4e96b3371d1f.md) · *technology*
 - [The shrinking space for democracy in Africa](0aee7523-09d7-4831-bc20-711d7191822e.md) · *ft-view*
 - [Airtable’s cut-price sale is just the start for software also-rans](8b2d8925-7fb9-44c8-8093-48442455ebe0.md) · *lex*

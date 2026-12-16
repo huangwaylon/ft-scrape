@@ -1,6 +1,6 @@
 # 2026-03-11
 
-35 articles · [March 2026](../README.md)
+37 articles · [March 2026](../README.md)
 
 - [How a US official’s deleted post sent oil markets on a wild ride](26f34fbf-226e-4957-beda-a9dbd2e0477a.md) · *markets*
 - [Oil-poor Asian countries push 4-day weeks and car pooling](a46b54e4-7d52-4aa6-b5c3-8217d3ee536d.md) · *markets*
@@ -17,6 +17,7 @@
 - [RIP Wilshire Indexes. And all wannabe index disrupters?](df26b41a-1bc1-4c00-84b6-deb7e403316e.md) · *alphaville*
 - [Does private credit have a credit quality problem?](529d8936-301f-4b31-bdd4-2b60aea42d0a.md) · *unhedged*
 - [IEA preparing record release of oil reserves](894b1636-caaa-4f30-a171-549f5bd00738.md) · *markets*
+- [Hedge fund Caxton loses more than $600mn in Iran war fallout](f47e1478-7b4b-4dd3-8037-6643549ac737.md) · *markets*
 - [Europe explores capping natural gas prices](52d1bc56-d998-429e-b0c7-0260c94645b2.md) · *markets*
 - [CVC warns of lower performance fees after flagship fund struggles](52fdb7e2-2b7d-4ac3-90d5-21446b5f16f3.md) · *markets*
 - [Met will call for new laws unless tech groups do more to combat phone theft](cfa7a108-6e0a-430b-be9b-e2d8cd0ee59c.md) · *technology*
@@ -37,3 +38,4 @@
 - [FirstFT: Oil back to $100 after new attacks in Gulf](4e809fd6-b66d-48be-baf2-436bcd07e901.md) · *markets*
 - [Donald Trump’s Iran war tests US voters’ patience as petrol prices rise](9900ad7b-722f-4578-91b2-398bfb5bc06b.md) · *markets*
 - [Oracle prepares for job cuts as it hails efficiencies from AI coding tools](ce1c8fd9-5aae-4026-a883-aeba00b6e9e0.md) · *technology*
+- [Middle East war day 13 as it happened: Mojtaba Khamenei calls for Strait of Hormuz to ‘remain closed’, Oil closes above $100 for first time since 2022](87a06d69-7cb2-4aaf-82ff-da0bf8be43d4.md) · *markets*

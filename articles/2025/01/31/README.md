@@ -1,6 +1,6 @@
 # 2025-01-31
 
-7 articles · [January 2025](../README.md)
+8 articles · [January 2025](../README.md)
 
 - [Is Wall Street ready to stay up all night?](f711e768-5655-4c98-93bc-c83a8eab6c20.md) · *equities*
 - [Hong Kong to open door to first single-stock leveraged ETFs in Asia](f03181cf-402d-4ce0-a56a-609551d65419.md) · *equities*
@@ -9,3 +9,4 @@
 - [The big haul](81e57399-e985-4148-b5bf-8bfbdc35e4d9.md) · *alphaville*
 - [How Taiwan became a quiet bond market superpower](972c543a-eb8d-4f31-8407-418d7b70e7da.md) · *alphaville*
 - [Directors’ Deals: Liontrust bosses buy in as outflows drag on](4f05dacc-f8e2-4902-9267-c7d0c79d4dd8.md) · *equities*
+- [FTAV’s Friday charts quiz](715a74ba-3e4a-42a3-ba5f-93995556bb5f.md) · *alphaville*

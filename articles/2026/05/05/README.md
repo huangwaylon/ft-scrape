@@ -1,6 +1,6 @@
 # 2026-05-05
 
-31 articles · [May 2026](../README.md)
+33 articles · [May 2026](../README.md)
 
 - [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](2e483f6e-4ecc-4063-acac-9e2509ccda98.md) · *markets*
 - [Disney’s new CEO faces first challenge](d9fba510-a610-45ad-b202-1926f008fb45.md) · *technology*
@@ -9,6 +9,7 @@
 - [Welcome to the Great Hunkering Down](77ab3a01-35b3-49d5-b297-0408e1850bc0.md) · *technology*
 - [Why the Iran war might not spur a faster transition to low-carbon energy](2dc28c0c-ff06-4eea-bd19-60939c0da9bb.md) · *markets*
 - [Consumers face more pain as companies threaten price rises](f2d0d112-6e04-4f88-878e-30cb34ce1c2a.md) · *markets*
+- [Quantum computing moves closer to drug discovery with enzyme study](6d51a62c-433b-4334-a713-995c1ef1255c.md) · *technology*
 - [Join FT Alphaville for drinks this Thursday from 9pm at Market Place St Paul’s](78639475-5a87-4e3b-9b6d-b58400634a4e.md) · *alphaville*
 - [FTAV’s further reading](69ef3294-d714-4a9c-8692-6d3d388f104c.md) · *alphaville*
 - [Great expectations (for earnings)](83eadcbf-41f4-4feb-a7ee-c8a2a7adea8f.md) · *unhedged*
@@ -30,6 +31,7 @@
 - [Bypassing the Strait of Hormuz](ce817c4b-f950-4a65-b182-9ab5c770e2cd.md) · *markets*
 - [JPMorgan and BlackRock bosses play down talk of AI bubble](ce8a1b9d-1427-472f-9585-294c7af2e0fb.md) · *technology*
 - [Global oil reserves plunge at record pace as Middle East war strains supplies](3beeb26f-6c35-46a9-b116-42edbe6552fd.md) · *markets*
+- [Public and private markets vie for gains from AI job disruption](48ed933a-94de-43cc-a2ff-773ee0adae4a.md) · *lex*
 - [Meta plans advanced ‘agentic’ AI assistant for consumers](5b48360c-53f2-444a-80a8-f7034750fd62.md) · *technology*
 - [Are AI stocks the new railroad bonds?](f9cad13c-0635-4a30-b286-c2713fd6ebca.md) · *markets*
 - [Apple reaches $250mn settlement over delayed ‘AI Siri’](f2c6a27e-8ed9-487c-9384-7e0f0dca3061.md) · *technology*

@@ -1,13 +1,17 @@
 # 2026-03-13
 
-25 articles · [March 2026](../README.md)
+37 articles · [March 2026](../README.md)
 
 - [Why China’s renminbi push matters even if it never rivals the dollar](77f8cc0d-7aef-46a2-8460-67a05760a41c.md) · *markets*
+- [US-Iran war boosts Russian oil revenues](d19e3776-e417-477b-af21-744511ace21d.md) · *markets*
+- [Iran war tests Xi Jinping’s plan to build China’s stockpiles](afed783c-b076-4da9-b229-e3bc055bdb87.md) · *markets*
 - [Carlyle overhauls European private equity team after poor performance](247da046-afbe-4c3c-9ef3-02073cc61dd2.md) · *markets*
+- [For staff and managers, viral success isn’t always much fun](8f5bbddf-3c2f-4bef-8cd9-46e365af047a.md) · *technology*
 - [Five-minute bets are the new craze sweeping crypto markets](af1f4bba-f129-499d-96b6-d85d30083df5.md) · *markets*
 - [European businesses warn Brussels over push to end reliance on US tech](95fe93ef-2439-4519-834e-eb1ac7dd0a04.md) · *technology*
 - [Bitcoin investor offers Nevis residents $100 a month if libertarian city approved](c7339a1b-2a39-4546-9a42-66cec35a5897.md) · *markets*
 - [Gulf states lose $15bn in energy revenues since start of war](041bd1f6-f27b-41fd-a051-9ff337985cae.md) · *markets*
+- [Should investors worry about a 2008-style shock?](d8d1397e-143f-4c28-b872-1efebfa86cef.md) · *gillian-tett*
 - [Oil price shocks create many losers, but some winners too](bffd00bb-ff47-4f88-bcee-c7668435f6a6.md) · *markets*
 - [How spreadbetter IG went from fringe to FTSE 100](7b063bd5-3bb2-423c-b8da-2982d95ea544.md) · *lex*
 - [FTAV’s further reading](bf1f3f3e-af94-4292-95d6-0993bfea81fb.md) · *alphaville*
@@ -22,8 +26,16 @@
 - [Cancelling the UK national debt, £1.7mn at a time](da00909d-cec6-4c82-b2b6-ef18fffbc4c3.md) · *alphaville*
 - [King Charles’s green Davos in a Tudor palace](6241e8cb-f5e1-4d08-b722-7d75b3991f6f.md) · *markets*
 - [France and Italy open talks with Iran in hope of securing safe Hormuz passage](96b8e0a4-9ecb-4e07-a96d-7debcfe3bfa6.md) · *markets*
+- [How Iran’s fightback surprised the US](0c085046-6cfa-4832-a764-d79f41225b1f.md) · *technology*
 - [The dangers of doing business while Deutsche](4e1a3172-6dcb-4317-9b7e-5277bb2ccb52.md) · *alphaville*
+- [Private credit has half the ingredients of a financial crisis](080d60c0-b1a0-4f45-8ade-05ccfc260ff6.md) · *lex*
 - [Oaktree plans to buy South Carolina insurer after 777 Partners collapse](9a1265f0-ef25-4eed-b522-0a3814bd670e.md) · *markets*
+- [Iran and the rising perils of AI in warfare](5d294db8-6917-4085-ba8a-3afbc439b999.md) · *ft-view*
+- [Elon Musk pushes out more xAI founders as AI coding effort falters](e5fbc6c2-d5a6-4b97-a105-6a96ea849de5.md) · *technology*
+- [Companies House suspends online filing after glitch put personal data at risk](afddb9c3-bf48-4d49-91a2-61ae8acc44b8.md) · *technology*
 - [Wall Street warns Iran war will trigger prolonged energy crisis](e5d1f192-c9f1-448f-9aa4-528d6e867cd2.md) · *markets*
+- [The oil price war](e21a55b0-1678-4611-94ff-d9b6d429ed4c.md) · *markets*
 - [Odey told receptionist he was in ‘deep trouble’ after she alleged he tried to kiss her](07b11a04-9bad-4829-b82c-5cb7b5a10072.md) · *markets*
 - [Nvidia prepares AI ‘inference’ chip launch to counter rising challengers](849fab2d-0d04-411d-8fbb-7fe3b515f5bf.md) · *technology*
+- [Elon Musk’s $134bn claim against OpenAI rests on ‘numbers out of the air’, judge says](cef962a0-f6f2-4f05-ba66-5795aa05104d.md) · *technology*
+- [Middle East war day 15 as it happened: Trump calls on China, UK and Japan to send warships to force open Strait of Hormuz](d1b23f3e-a976-4ff1-a653-4155e7a8695e.md) · *markets*

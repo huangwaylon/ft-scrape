@@ -1,6 +1,6 @@
 # 2026-07-13
 
-23 articles · [July 2026](../README.md)
+25 articles · [July 2026](../README.md)
 
 - [Traders braced for won volatility after blockbuster SK Hynix listing](b433644d-caba-4962-8d60-f46fcd9716f9.md) · *markets*
 - [EU buys record amount of gas from Russia’s flagship plant](de9bbc3a-c317-4e5f-a324-6ec0dde45722.md) · *markets*
@@ -16,7 +16,9 @@
 - [FTAV’s further reading](23f78667-04ee-4998-8fbb-90083aa69aee.md) · *alphaville*
 - [In defence of . . . prediction markets?](77a62c1a-b05e-4846-b20e-5bfe9f410a07.md) · *unhedged*
 - [Moneybox picks London’s Pisces market for employee share sale](38781019-31bb-4dac-a397-b80ef00aaaa8.md) · *markets*
+- [EU moves towards social media ban for children](b3d94d79-e045-40bd-a1f3-4df0c365ce9a.md) · *technology*
 - [And the FTAV chart quiz winner isn’t . . .](893e1970-dd77-4d37-b392-e049a7e5c961.md) · *alphaville*
+- [Ukraine’s drone swarms test Moscow air defences](4194d23f-4cce-4aaa-bf22-9bf4c953e04e.md) · *technology*
 - [When the ducks are quacking, feed them](eb835b03-4528-4dd4-90fe-e8bf3e22891d.md) · *alphaville*
 - [Legal sector regulator in England and Wales has ‘lost its way’, review finds](f50a5d70-3160-4844-a6a2-179db3bb7d3c.md) · *markets*
 - [Intel to invest €5bn in Irish plant as AI chip demand surges](8bcc19e1-2101-444c-bd2e-3a4b113becec.md) · *technology*

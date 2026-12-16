@@ -1,10 +1,11 @@
 # 2026-11-02
 
-23 articles · [November 2026](../README.md)
+26 articles · [November 2026](../README.md)
 
 - [Japanese groups stage $21bn deal spree to secure gas supplies](9652cb30-c8b1-4f36-993f-54f7827d2174.md) · *markets*
 - [Oil tumbles on hopes for US-Iran talks](d7fe99f8-d292-4cb5-a8fd-45be0f8cc2b3.md) · *markets*
 - [S&P 500’s perfect midterm record faces a test in 2026](56b565f9-8627-4400-baae-e0a604533b3d.md) · *markets*
+- [Is this the smartest toaster ever made?](a43f7f46-bd93-4b99-a8e5-abdbef5e4623.md) · *technology*
 - [AI mania can’t survive higher interest rates](6e99dc59-8bd0-4c5c-8186-f6ceed04233a.md) · *markets*
 - [A lasting injustice from the Libor affair](dc022816-63ec-4d15-82c8-9a2b485c52db.md) · *markets*
 - [Petrol prices set to hit record high under Trump on eve of US elections](ee2748fb-9f85-4095-b599-526e5a4a6baa.md) · *markets*
@@ -20,6 +21,8 @@
 - [What caused the $6.3bn Binance hack?](aee842a2-2949-4746-8742-03c0397f0391.md) · *markets*
 - [Germany warns politicians their iPhones may be hacked](77626f75-01e9-4123-8510-a095b2231861.md) · *technology*
 - [AI build-out forecasts are increasingly reliant on Elon Musk telling the truth](9cd0e738-2f1b-42cc-b1ca-d2c8675d7d34.md) · *alphaville*
+- [Anthropic reveals $900bn AI spending commitments ahead of IPO](4d91dbab-6fe4-45ab-beee-d77e091cb37f.md) · *technology*
+- [Big Food faces a multibillion-dollar health check](3b0a8555-b00b-4132-bc30-61c61cd967f2.md) · *lex*
 - [The inconvenient truths of Nixon’s legacy](8df5f8b2-b08e-4b1b-9842-a95e55b2f93a.md) · *markets*
 - [Poland’s struggle to restore the rule of law](551ece11-bd7c-4c9a-8914-1e6d4331af70.md) · *ft-view*
 - [For Alstom, one disruption begets the next](b17efe11-2963-45f1-a121-c8c0eec4131b.md) · *lex*

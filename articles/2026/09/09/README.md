@@ -1,6 +1,6 @@
 # 2026-09-09
 
-29 articles · [September 2026](../README.md)
+31 articles · [September 2026](../README.md)
 
 - [DeepSeek fundraising frenzy spawns shadow market](5e23e1bc-e340-4c51-bcce-77cf2ec5ebe0.md) · *technology*
 - [Was Jesus anti-capitalist?](07ea4e39-7076-4832-9c8c-9b3be0a3d7ed.md) · *gillian-tett*
@@ -10,6 +10,7 @@
 - [AI borrowing boom shakes up Swiss credit market](fb189d81-e5ce-4aba-8707-53c88dae6e60.md) · *markets*
 - [BP and Shell’s strategy counterpoint](fe1cbd53-eeb8-4916-a4e0-4325b5bea425.md) · *markets*
 - [Warsh might yet be a good Fed chair](e58008a5-d757-4570-af08-d2396f46f03f.md) · *martin-wolf*
+- [Anthropic withheld latest AI model from UK testing agency](560e1c8b-f163-4fd6-b604-e905550ac870.md) · *technology*
 - [The clock is ticking on Senegal’s ‘total return swaps’](33d4674f-31db-4551-9ad3-c43d5c94c94c.md) · *alphaville*
 - [Europe turns to carbon capture in bid to clamp down on emissions](fd14f4ef-037f-4f13-93df-b1de701550c2.md) · *technology*
 - [FTAV’s further reading](8e950485-7962-4de6-a5b8-a14612e37f7a.md) · *alphaville*
@@ -31,3 +32,4 @@
 - [AI labs test the rigour of credit rating agencies](6842ca4b-1a16-4a76-89b5-098cd288ffc7.md) · *markets*
 - [Hunter Biden’s $LAPTOP memecoin crashes shortly after launch](5f8a49b5-cded-4c6c-ba26-e33213b40ee2.md) · *markets*
 - [Drone almost struck Zelenskyy’s plane, says Ukraine](4fc1dc2e-f0d7-433c-8e96-bc1e8923dcbc.md) · *technology*
+- [New AI health tools need ‘L-plates’, says UK review](25e31948-c429-4c46-8465-72220b7e2e53.md) · *technology*

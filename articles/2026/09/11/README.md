@@ -1,9 +1,10 @@
 # 2026-09-11
 
-37 articles · [September 2026](../README.md)
+40 articles · [September 2026](../README.md)
 
 - [Will US debt burst the AI bubble? With Ruchir Sharma](ae62ee2d-386e-4a5f-9756-ff5333c4e92c.md) · *technology*
 - [Europe’s difficult choices on AI](f054f927-b512-452a-b494-ea53f5ac1079.md) · *technology*
+- [Why Warsh is starting to bite back](98bfd632-8778-4c48-97a0-ef78b11299cc.md) · *gillian-tett*
 - [EU looks for new path to tap Russian assets for Ukraine](de71f35d-37b2-4d4b-ae4a-489d454b74bf.md) · *markets*
 - [Virgin Media O2 owners target £600mn in cost cuts](56a0085d-460d-45a1-a5a9-7dc862e826c0.md) · *markets*
 - [Scott Bessent fails to break ‘fever’ in US bond market](dd4cc4a0-844e-486a-b99c-b379d457019b.md) · *markets*
@@ -14,6 +15,7 @@
 - [FTAV’s further reading](d8848ef1-e707-4b92-b46e-e3c289a6df19.md) · *alphaville*
 - [Oil is scary again](a525a00f-231f-4376-9ca6-645ed956ea69.md) · *unhedged*
 - [Scott Bessent’s intervention risks damaging BoJ’s credibility, bankers warn](f7ca7904-b0d8-428b-9bf7-883740ba9922.md) · *markets*
+- [UK economy unexpectedly grew 0.4% in July boosted by AI surge](e1aacb1c-45d1-4d21-b5e9-0166c12c54cd.md) · *technology*
 - [US diesel hits record $6 a gallon on Iran supply shock](ebfa69a3-323b-450d-8bfd-0b12e01d2a5b.md) · *markets*
 - [Citadel hands international equities leadership to Elliott veteran Nabeel Bhanji](41fb2ff1-fb84-4ae4-8668-59d46842dcdb.md) · *markets*
 - [IEA warns of ‘lost period’ in global oil demand](ab6f6433-1f23-4153-a02b-7984d14734c6.md) · *markets*
@@ -36,6 +38,7 @@
 - [Directors’ Deals: Shell’s upstream boss takes advantage of valuation uplift](cde3c168-5522-4d38-a6c3-454ef36aa0d4.md) · *markets*
 - [Is Scott Bessent winning the wrong battle in markets?](c3740cd0-3c4c-44d0-b3e8-4ccb1bac65b0.md) · *markets*
 - [JPMorgan cut off Situational Awareness lending after AI losses](916eea1b-d483-49e1-9a70-53b4df8f9870.md) · *markets*
+- [Trump’s $5,000 dividend is bad corporate finance](645b8e7d-39d6-4500-b761-c9a2edbc1a37.md) · *lex*
 - [Saudi Arabia shuts East-West pipeline that bypasses Hormuz after attacks](3bafb3ae-ba94-44f0-984c-ec7c9f54a5e0.md) · *markets*
 - [Early SpaceX investor Atreides hires co-CIO of Lone Pine](282a7b82-49b1-48ce-b645-737da2ff093a.md) · *markets*
 - [Larry Ellison to sell up to $7.5bn worth of Oracle stock](25b1abb0-790f-4315-9b0c-530d959a086f.md) · *markets*

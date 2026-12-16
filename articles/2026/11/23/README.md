@@ -1,15 +1,18 @@
 # 2026-11-23
 
-34 articles · [November 2026](../README.md)
+38 articles · [November 2026](../README.md)
 
 - [Nasdaq jumps 7% as Nvidia shares soar](0f5a7285-fbf1-4120-86df-c9cca29644fc.md) · *equities*
 - [Asian regulators rush to support sagging markets as AI trade falters](69459363-8299-4555-a39c-8980ee6c3590.md) · *markets*
 - [Investors flip the switch on the AI trade](77bfc0d6-e494-4e8c-86ec-b15c5cb79688.md) · *markets*
 - [Why private capital is betting big on mix-and-match deals](78b01bf4-3550-41cb-ac52-2f3426b58232.md) · *markets*
+- [Progressives are not radical enough on economics](add930b5-5a4c-4226-a778-ffdd009915f0.md) · *technology*
 - [Boost for £1bn Acorn carbon capture scheme as new developer buys stake](a216892d-190c-41dd-8473-03643a8c5350.md) · *markets*
 - [The problem with the circular AI economy](e49add11-3cc8-4edd-8daa-db8daaf994dd.md) · *technology*
 - [Grant Thornton warns AI audits could trigger ‘race to the bottom’](13b9bee8-f7e4-4b02-ad78-2e358ff43240.md) · *technology*
 - [Pension fund managers complain they were fired for shunning tech stocks](047a6fec-f0da-41e1-94f6-f7698e4c8cb0.md) · *markets*
+- [Consultants reap public sector boom thanks to AI and cyber security](54b6f97e-7818-4902-9755-63d9a4867a2d.md) · *technology*
+- [Novartis rejects AI industry hopes to cure cancer in five to 10 years](1e5a9d70-221d-461d-ae03-dc235b1db340.md) · *technology*
 - [What happens when bubbles burst](aa71d6bc-bbca-4e95-81b1-20895ac0cb59.md) · *equities*
 - [The Federal Reserve’s balance sheet yo-yo](be4b5919-1d5a-4706-a942-800ccf157601.md) · *markets*
 - [FTAV’s further reading](e72d4946-fb72-465e-a9f2-92ee4391d099.md) · *alphaville*
@@ -23,6 +26,7 @@
 - [Rene Haas affirms his ‘long-term commitment’ to Arm after Nvidia approach](6f3e2cbe-9ce4-47e7-be69-a2e765da8f9c.md) · *technology*
 - [Mercedes gets edge over Tesla in race for self-driving success in Europe](d69b4757-1fd0-40f6-b131-63832fc8e4d0.md) · *technology*
 - [What Nvidia tells us about America and China](28cb9178-ac22-44b9-99f5-d5f25a86d366.md) · *technology*
+- [Nvidia adds nearly $1tn to market value after it reinstates Jensen Huang](08914b05-bbfa-478d-b38a-549acfc1aae6.md) · *technology*
 - [Hiring: Nvidia Chief Compliance Officer](81511d01-2a10-46f1-8eda-ee74aae4e7cb.md) · *alphaville*
 - [Nvidia as it happened: Jensen Huang reinstated as CEO after intervention by Donald Trump; Tech group’s valuation leaps by record of almost $1tn](20d2ebe3-e945-4659-a122-31bf85a4e4e5.md) · *technology*
 - [DR Congo reimposes cobalt export ban to shore up prices](7421ec30-dde5-409a-971c-64359c21ea3d.md) · *markets*

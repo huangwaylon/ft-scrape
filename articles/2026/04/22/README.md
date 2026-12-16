@@ -1,11 +1,14 @@
 # 2026-04-22
 
-31 articles · [April 2026](../README.md)
+37 articles · [April 2026](../README.md)
 
+- [‘Why isn’t the energy used by people?’: China’s global AI push hits resistance](001dec5b-9e13-4a23-9dc5-dda537a47ae3.md) · *technology*
 - [BHP strikes China iron ore deal after months of talks](3f83c4be-3b32-418f-92f9-b5f69c8357ab.md) · *markets*
 - [Middle East crisis Day 54 as it happened: Iran says it has seized two container ships in Strait of Hormuz, Bessent said US allies in the Gulf and Asia ‘requested’ swap lines](da5f559c-f340-4091-95ca-dd930627f292.md) · *markets*
+- [How ancient Mesopotamians solved runaway debt](007c047e-7446-458a-8c59-f73e8f093283.md) · *gillian-tett*
 - [They are history’s geniuses. But were they any good at investing?](c0fb7ea3-2b99-4659-9710-9a5c7351be66.md) · *gillian-tett*
 - [How Trump is bolstering his Gulf force](f8d621b7-5eeb-4596-9805-3dd8b9f736d2.md) · *technology*
+- [UK pension funds face ‘huge’ costs to sell private assets](c2df3627-f2f9-4141-b848-e578c0888f68.md) · *markets*
 - [US coal producers squeezed as Iran crisis lifts demand and costs](9fdf7479-e71b-4a48-9926-08241e7eb191.md) · *markets*
 - [Pennsylvania’s chipmaking comeback left in limbo under Donald Trump](4ed3ab7a-94eb-450c-bfbc-0c470ce369f2.md) · *technology*
 - [Six lessons from history’s greatest financial crises](0bd796c9-bc0e-43ab-bedd-d0294c2efd17.md) · *markets*
@@ -22,10 +25,13 @@
 - [UK dilutes post-crisis ‘fit and proper’ rules for financial services staff](7e810957-2370-4960-89d9-e4dc389e3189.md) · *markets*
 - [Apple controls the tech sector’s Strait of Hormuz](a2d7f523-753e-4ea0-8efd-cb52640ce97b.md) · *technology*
 - [Switzerland hits UBS with proposed $20bn capital increase](c9ba52cb-c862-45ed-abb5-e0b599e17888.md) · *markets*
+- [EQT warns AI fears will stall sales of private equity software stakes](dd8dd03d-f276-4788-b9d8-e6b9a096f193.md) · *markets*
 - [UK financial watchdog raids crypto traders’ properties in London](a9ff8dce-1e89-424f-984f-7dd06f58929a.md) · *markets*
+- [Energy traders dig in for a long Iran war](2d857fb7-e952-4aee-8b9c-1d170b6857b5.md) · *markets*
 - [Chinese EV maker Nio faces multimillion-dollar claim over patents](96ac13d7-6ce1-4462-b563-40b3e7fa29b7.md) · *technology*
 - [AI should not drive today’s interest rate decisions](8a921fda-8e13-4f75-84a1-c43c3ce24136.md) · *ft-view*
 - [US may extend $500mn in rescue funding to Spirit Airlines](e05aa3aa-6bda-4e93-8aa6-48af83145354.md) · *markets*
+- [Ex-RBS banker sentenced over bribery linked to GRG scandal](52e16303-6540-4fe5-bf47-5fef5300949d.md) · *markets*
 - [EU rethinks opposition to Arctic oil and gas drilling](aa0cb637-05ac-4f01-a046-fb31a87387d6.md) · *markets*
 - [CVC-led group closes in on £1bn Standard Life pensions deal](2f07f4e8-b7d7-44cc-8b4a-ee928d963894.md) · *markets*
 - [Builder.ai founder Sachin Dev Duggal accused of receiving siphoned funds](ea32d3f2-2cc2-44a6-9bed-db0f783df9bc.md) · *technology*

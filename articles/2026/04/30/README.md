@@ -1,6 +1,6 @@
 # 2026-04-30
 
-29 articles · [April 2026](../README.md)
+36 articles · [April 2026](../README.md)
 
 - [Starwood real estate fund halts redemptions as bet on lower interest rates bites](19cf1211-f2b7-48bc-ae8b-8c36c8d3da40.md) · *markets*
 - [Google outpaces rivals as Big Tech’s AI spending plans rise to $725bn](2138e81c-4d86-46f4-8ca0-287f8b737cdf.md) · *equities*
@@ -25,9 +25,16 @@
 - [Citadel Securities is feeling its OATs](7848a474-d7ee-4cc3-873a-f1acb9c532fe.md) · *alphaville*
 - [More than 50 countries agree to work on trade measures to cut out fossil fuels](d35f5336-3a75-40f0-ae7c-a5742a3cd0b4.md) · *markets*
 - [Is AI increasing access to justice?](0ed06464-a330-4901-87df-bea8a72f382b.md) · *technology*
+- [Blue Owl draws in $9bn as private credit market cools](4cb43bed-89a1-46f3-add3-2c5430ff465a.md) · *markets*
+- [Bond investors brace for ‘volatile’ Federal Reserve transition as Powell stays on](f546e4fd-0fa9-43f0-be92-720cc240e4dc.md) · *markets*
 - [How cyber security is changing in the age of AI](25471824-4c63-4644-9d29-0e548087ca05.md) · *technology*
 - [Yen soars amid reports that Tokyo intervened to support currency](8d982291-5cc5-4c5b-b917-869279df26b6.md) · *markets*
 - [In praise of tech troublemakers](301162e9-a00d-4672-af2d-0ee5dac35690.md) · *technology*
 - [Disney’s skirmish with Trump’s TV watchdog is no joke](d12985cf-db67-4bc2-b8d9-87e0a3d7e81e.md) · *lex*
 - [Big Tech’s AI payback might be coming into view](38a5eb07-f32f-4b41-9431-ec84acc47af8.md) · *technology*
+- [US stocks hit record highs in Wall Street’s best month since 2020](63133c10-dac7-41f0-8c9f-831fc5f9ebf6.md) · *markets*
+- [Jay Powell’s defiant curtain call](184f1dce-7ee5-4796-ae82-e18250737815.md) · *ft-view*
+- [First Brands’ creditor sues BDO over car parts maker’s collapse](87c0873a-cf48-4801-98f0-24cb8b53013a.md) · *markets*
+- [Israel rushed laser system to UAE to fend off Iran’s missiles](6247449b-5a73-47a8-8cd4-c8ef295e6776.md) · *technology*
+- [Apple credits ‘most popular’ ever iPhone for booming sales](9215954c-47d0-4a59-8ffe-bf49f8ef9a97.md) · *technology*
 - [South East Water’s management should be sacked, MPs say](a6229f38-9a32-4d74-9dcb-49121d2c6aba.md) · *markets*

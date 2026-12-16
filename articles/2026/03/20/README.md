@@ -1,6 +1,6 @@
 # 2026-03-20
 
-30 articles · [March 2026](../README.md)
+31 articles · [March 2026](../README.md)
 
 - [Supermicro drops 33% after co-founder charged with smuggling Nvidia chips to China](d605ebac-bfae-4cec-a7d9-8696f2a5d748.md) · *technology*
 - [China cracks down on fuel and fertiliser exports](3033f98c-f69a-4628-8806-3fe5a3ccda3b.md) · *markets*
@@ -31,4 +31,5 @@
 - [A bet on Bill Ackman’s new listing is complex](b891f54f-6a81-4872-b772-79f60283d495.md) · *markets*
 - [Flagship Blackstone credit fund posts first monthly loss since 2022](3443dee2-25ff-4a09-b93a-00e3370af48a.md) · *markets*
 - [Can Europe break free from US tech dominance? You asked, we answered](18aed4ff-365d-43a4-bbff-e9156f9b3ea3.md) · *technology*
+- [Elon Musk defrauded Twitter investors during buyout, jury finds](88161509-efe4-4b7b-8465-d66645b445d0.md) · *technology*
 - [Middle East war day 22 as it happened: Trump sets 48-hour deadline for Iran to open Strait of Hormuz](5c38c404-9f3b-4108-be97-019d043cddd0.md) · *markets*

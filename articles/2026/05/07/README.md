@@ -1,6 +1,6 @@
 # 2026-05-07
 
-34 articles · [May 2026](../README.md)
+38 articles · [May 2026](../README.md)
 
 - [‘Plastic shock’ hits Asia as Iran oil crisis strangles supplies](36748028-f0ba-418b-a643-aab88afffa9f.md) · *markets*
 - [Middle East crisis day 69 as it happened: US and Iran clash in Strait of Hormuz as ceasefire under strain](21131ff4-35e1-4e5c-b827-1e07c9153e8e.md) · *markets*
@@ -10,12 +10,15 @@
 - [Tech rally hands hedge funds biggest gains since 2020](df76569d-a840-42c4-8580-2d98bf1a16ce.md) · *equities*
 - [Wells Fargo whistleblower appeals for restoration of $180mn award](3c574e56-3638-4342-b671-c6e1158b214b.md) · *markets*
 - [Apple, Berkshire and the virtue of patience](2a5ee111-93f1-4fd2-8d22-1b3ba2d128c6.md) · *technology*
+- [Europe’s banks hope ‘friendshoring’ will apply to them too](0cdf0b19-da72-4607-8cce-5f24183886aa.md) · *lex*
+- [Marc Rowan rips private capital’s marks](022209c0-cd64-4149-ba17-30c86f664321.md) · *markets*
 - [Samsung workers demand bigger slice of surging AI profits](61671fa3-9ad8-42d1-adc6-ffb3aeb7a9f8.md) · *technology*
 - [FTAV’s further reading](52dcaa18-2e04-498f-8331-d2f3922e2e90.md) · *alphaville*
 - [SoftBank shares surge as Japanese stock market hits record high](ecaf9ade-9838-43e8-b581-7ef0d7e7811b.md) · *equities*
 - [Hungarian nepo-stocks: where are they now?](a931491a-3994-42ab-a207-071631f0c6dc.md) · *alphaville*
 - [Trading the trends in GDP](26c46b44-cb39-4c37-a276-6ae1fe13630f.md) · *unhedged*
 - [Shell’s profits jump as Iran war delivers windfall](4240b801-e680-4359-9962-7afe295e8e3e.md) · *markets*
+- [15 gadgets for fans of an analogue world...](a7e9fc86-1c95-4750-8c23-3ac000d923fd.md) · *technology*
 - [How the oilman’s president boosted a green transition](a55fb3cb-2b04-4608-9b96-6544e8b803df.md) · *markets*
 - [Can Europe close the AI gap with the US and China?](c632ca9b-90d6-4ca8-a370-5fc65adfafe6.md) · *technology*
 - [Private equity tech investor Hg marks down holdings after software sell-off](70a07eca-b575-4f30-ad50-b0b6a785b80f.md) · *markets*
@@ -31,6 +34,7 @@
 - [Polymarket anonymity must end](c4612f76-49a2-478a-b755-bee9d6106db7.md) · *markets*
 - [David Attenborough: nature’s great communicator](57eeaa43-dbbc-427d-9e08-dcad2340c4f4.md) · *ft-view*
 - [Why software firms are calling time on the SaaSpocalypse](82be3ae2-6208-427b-885d-e8d9a9938ef3.md) · *lex*
+- [Old IT makes its bid for AI relevance](ab98a916-aa70-4fa8-bde6-46dea3175095.md) · *technology*
 - [Canadian miner Sherritt pulls out of Cuba on Trump sanctions fears](0b5493cd-90c4-4299-8671-c954fc7d9109.md) · *markets*
 - [IMF warns new AI models risk ‘systemic’ shock to finance](103d73d3-7119-4dee-8c47-b3fc62d2f1e6.md) · *markets*
 - [‘Blissful ignorance’: Milken elite bask in glow of roaring markets](383df7c6-7111-49df-82ef-899bbdb3e419.md) · *markets*

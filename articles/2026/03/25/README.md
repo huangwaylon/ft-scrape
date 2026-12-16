@@ -1,6 +1,6 @@
 # 2026-03-25
 
-36 articles · [March 2026](../README.md)
+37 articles · [March 2026](../README.md)
 
 - [Pentagon appears to be ‘punishing’ Anthropic in violation of free speech, judge says](68f6a495-72a5-4dad-9696-8f7a893e3569.md) · *technology*
 - [Canada and Norway move to capitalise on Iran war oil price surge](982bc5d7-e539-45ce-8e28-52b604790d83.md) · *markets*
@@ -10,6 +10,7 @@
 - [Bathhouses to rice crackers: Japan’s small businesses suffer Iran war energy crunch](6d0adb2e-22a2-454f-b9ea-9a177dc07157.md) · *markets*
 - [Gold hasn’t been acting like itself lately](92bf4753-47d3-40d0-b3f6-a1d6a14697c6.md) · *markets*
 - [Tumbling gold price puts ‘haven’ status in doubt](dbb810ae-0886-40fa-9f2c-e4676eec299c.md) · *markets*
+- [The Infinity Machine — a deep dive into the mind of Demis Hassabis](100d89bb-1b8f-4ca3-bcda-46f802112c04.md) · *technology*
 - [BNP Paribas muscles in on the Japanese buyout market](d8dd2a30-3d0f-4286-bfef-4133a1b6b0c8.md) · *markets*
 - [Europe needs more private credit, not less](48d54a43-7fec-4036-a00f-4ad33b8bdb5b.md) · *markets*
 - [Companies speed up debt raising plans amid market volatility](747a6191-0320-4c21-a80c-cb9627c45e07.md) · *markets*

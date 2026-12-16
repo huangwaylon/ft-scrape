@@ -1,15 +1,19 @@
 # 2026-06-25
 
-40 articles · [June 2026](../README.md)
+47 articles · [June 2026](../README.md)
 
+- [Robot nation: China’s bid to beat its demographic decline](c8731833-10ca-4a12-bfe4-8ebb2584ec68.md) · *technology*
 - [Oil price back at prewar levels as Gulf flows pick up](7a05c821-491f-41a7-8d03-53183fbbb719.md) · *markets*
 - [The profits boom is a mixed blessing](7ff4ed69-015f-43a1-8fc8-9acf346104b5.md) · *markets*
 - [Meta looks to AI to review harmful content in cost-cutting drive](39251a31-4a9d-4870-b86c-dc6353d67fdd.md) · *technology*
 - [Cathie Wood’s bet on football group turned crypto hoarder backfires](1cf89b8a-b4d9-4588-8ad0-7af5f9f25a9e.md) · *markets*
 - [Aircon stocks become next hot bet as Europe wilts](05d6b072-f480-45d3-9f00-1207fb2b75d2.md) · *markets*
+- [NHS England admits key data does not prove Palantir’s effectiveness](9348bc28-fd7e-4f53-9121-548b9363e148.md) · *technology*
+- [What if ideas aren’t getting harder to find, after all?](72b96cb4-15f3-4bfc-a0b7-dabc31bbe1fa.md) · *technology*
 - [Mongolian footballing minnows meet the cruelties of crypto](fd83cd4c-7c2f-446b-938b-cf6664d44aa3.md) · *alphaville*
 - [The future of TV: lots of choice, lots of hassle](3b4e94c4-0ce8-421f-be85-41ae51e110a9.md) · *technology*
 - [Boaz Weinstein is half right on Workspace’s valuation rut](5ac0f4fe-5289-4871-8e36-86ba32470600.md) · *lex*
+- [Patent cliffs aren’t the only driver of biotech M&A boom](9e79e41b-707b-47ed-9c75-1779a7978f68.md) · *lex*
 - [South Korea delays plan for new single-stock options amid record volatility](b08c7e63-aeae-4980-b681-6eea05be7114.md) · *markets*
 - [FTAV’s further reading](ac883759-3a3a-4f78-b3f0-9e9b257f433a.md) · *alphaville*
 - [They think it’s oil over](410bb8e5-dc93-459d-af41-bef7eeafdfc8.md) · *unhedged*
@@ -32,6 +36,8 @@
 - [UK arm of Crédit Agricole to pay £32mn to clients of WealthTek](acb7f092-482b-4f79-a164-fc1bb16bbba6.md) · *markets*
 - [Ryanair scraps family seating fees after regulator launches probe](5378a93f-f0ed-4f94-ba8e-0c8bf50a6c28.md) · *markets*
 - [Iraq pushes Opec to let it pump more oil](1e59c76b-d1a4-4df7-8378-5219db3a3b80.md) · *markets*
+- [Competition intensifies for Anthropic and OpenAI ahead of IPOs](8c02de04-5516-405b-941d-289e586d8eb8.md) · *technology*
+- [Andy Burnham will have to make tough choices](efe3ff38-c4a3-4733-917b-33ba0de5a2f7.md) · *ft-view*
 - [TotalEnergies to account for role in greenhouse gas emissions, court rules](bb08a4cd-a3b2-4719-8b71-66eb4aa170df.md) · *markets*
 - [Tesco’s return to broadband should be a profitable side hustle](060238c7-3d48-46d7-9c8d-f4d8e27e762c.md) · *lex*
 - [VW’s Everllence sale shows even ailing carmakers have hidden charms](5b8fbc5b-4369-4fdf-b47e-f7dc71feefad.md) · *equities*
@@ -40,5 +46,6 @@
 - [Ethical AI rows open way to wave of litigation](64fc2514-c545-49d6-afd4-5c49426824c6.md) · *technology*
 - [Law firms look for clear gains from AI](d910c356-d9d6-4579-9f08-92cb33ead55b.md) · *technology*
 - [In-house lawyers aim to shed the grind, not the people](58e48c38-9074-4aeb-864c-10acdf1eba03.md) · *technology*
+- [Wall Street law firms ponder fresh era of insider trading risks](94b71177-0245-4002-b0d3-4161b8853066.md) · *markets*
 - [Legal sector can use psychology to beat fear of AI](c8cee8ed-bfaf-4630-b53a-4405f5daaf0b.md) · *technology*
 - [How AI is powering new law firm structures](6f8f7acd-8afe-42bb-a5c7-89fffe1af91f.md) · *technology*

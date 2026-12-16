@@ -1,6 +1,6 @@
 # 2026-04-28
 
-37 articles · [April 2026](../README.md)
+40 articles · [April 2026](../README.md)
 
 - [Reliance’s profit growth dented by global oil upheaval](12fd48db-41e3-4c4c-8490-5f64f6518b62.md) · *markets*
 - [Bank of Japan holds rates and raises inflation forecast on Iran war turmoil](1b9a0a39-d9e8-4815-9edb-1d46adabf6ac.md) · *markets*
@@ -10,6 +10,7 @@
 - [Alarm spreads among road-builders as Iran war bitumen shortage bites](01d880b3-1e89-4b38-9040-66866271fc89.md) · *markets*
 - [Wall Street banks boost Treasury holdings to highest level since 2007](bdbfeee1-6780-4df7-9c42-34b9bc07f233.md) · *markets*
 - [Rivian is bringing software-as-a-service to the road](def2d5b5-e495-423f-ac79-73c12f20c7c6.md) · *lex*
+- [Middle East war boosts ship-tracking app as millions follow maritime traffic](ce709b05-7e96-418a-bcf4-d089f0e57112.md) · *technology*
 - [Iran war shows Latin America has left its original sin behind](1cda459a-d7f5-4a79-b0a3-ad7b82a16a7e.md) · *markets*
 - [Milken family office alumni raise $4bn to target private capital upheaval](4bd56a80-948c-4749-a3ce-4cb1ae4ddfc5.md) · *markets*
 - [Abu Dhabi state energy group to invest ‘tens of billions’ in US push](e48d4c9b-36b8-476c-81a8-faccb1a981c0.md) · *markets*
@@ -20,6 +21,7 @@
 - [Oil price climbs above $110 for first time in three weeks](0244cd6d-b0da-435c-9c84-7ff4f37ec9ec.md) · *markets*
 - [FTAV’s further reading](9deb4d3d-33e0-4afc-b89e-765ef8b44161.md) · *alphaville*
 - [Export restrictions on critical materials up fivefold since 2009, says OECD](275bb86a-a656-4584-90a4-60fdfb2afc01.md) · *markets*
+- [‘Half-amused, half-ashamed’: the employees facing phone bans at work](d752aa8a-a489-4d57-96f6-4ae10e7d706c.md) · *technology*
 - [Grant Thornton US to buy Australian sister firm as part of global spree](1230721b-5591-40b2-ac6c-f8d75e6e89ed.md) · *markets*
 - [First ‘autocallable’ ETF launched in Europe](07b7dcb1-c672-465b-9228-391d72613803.md) · *equities*
 - [Argentina’s energy economy booms amid Iran shock](01ba12b1-f78d-4b5c-9d40-2e4874065df9.md) · *markets*
@@ -37,5 +39,6 @@
 - [US soldier pleads not guilty over prediction trades on Maduro capture](7600501b-284a-4607-bc1e-f8ae69a2d9e9.md) · *markets*
 - [Brown-Forman’s choice: straight-up or with an M&A mixer](eddb214d-fc49-4552-acd2-92a9f4bfaf7b.md) · *lex*
 - [OpenAI expands Amazon deal after Microsoft loosens exclusivity terms](f159dd74-56a5-404b-ae54-ab4bab98b2c3.md) · *technology*
+- [Bill Ackman hits lowest end of target in second IPO push](4330628f-f990-4dfd-af42-b9d73ff64317.md) · *markets*
 - [Gloom and boom](2d177001-192e-420a-b888-6f0101f1b418.md) · *markets*
 - [Goldman Sachs stops bankers using Anthropic’s Claude in Hong Kong](aa3a7a19-ab94-4069-aea4-e192ab9abc41.md) · *technology*

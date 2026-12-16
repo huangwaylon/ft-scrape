@@ -1,6 +1,6 @@
 # 2026-06-08
 
-34 articles · [June 2026](../README.md)
+35 articles · [June 2026](../README.md)
 
 - [Chips, ships and guns: South Korea booms on AI race and global conflict](208d2ed8-78f3-471f-839a-55d69a3a8a9b.md) · *technology*
 - [Wall Street rebounds as traders race back into chip stocks](2f0f727b-5315-445c-b8f1-6aa65bd7474c.md) · *markets*
@@ -23,6 +23,7 @@
 - [Five ways to boost your motoring experience](3923b862-702e-42fc-9f05-991759e0db45.md) · *technology*
 - [Those World Cup economic impacts in full…](2ae9ebd5-f50c-4790-882d-d358d5977aae.md) · *alphaville*
 - [Why private equity in football can still be a winning proposition](3e2700d2-df21-4c68-baf7-78645f2bb6dc.md) · *markets*
+- [Uber’s pursuit of Delivery Hero faces fresh challenge from Saudi start-up](f66cd84b-eabf-4c3e-9f18-d480054b3e3a.md) · *technology*
 - [FCA seeks High Court injunction against Neil Woodford over new online service](e1078c34-d1f4-400f-9735-47522c5c1d10.md) · *markets*
 - [WhatsApp accuses NSO of fresh Pegasus targeting](3eb6f792-e8a2-47a6-b997-030e2af02efd.md) · *technology*
 - [And the FTAV charts quiz winner isn’t…](3bb18c99-0d65-45e6-96c1-11dc61cfad71.md) · *alphaville*

@@ -1,7 +1,11 @@
 # 2025-01-29
 
-3 articles · [January 2025](../README.md)
+7 articles · [January 2025](../README.md)
 
 - [FTAV’s further reading](d61ba5cf-c20d-4256-a038-ec74e121a71a.md) · *alphaville*
 - [Big bailouts, bigger problems](221c34ab-079a-4198-b871-e02c64b9d445.md) · *alphaville*
+- [The AI ecosystem after DeepSeek](5b82cd02-983c-4bce-b1b4-3137d7897c3b.md) · *unhedged*
 - [Blackstone’s BREIT hole keeps growing](1d654920-734b-4bf0-b2d7-f9b4315d9fbb.md) · *alphaville*
+- [Heathrow expansion can support growth — with a long runway](a71dc3c4-7139-4843-b0fc-2ff1cbf012f8.md) · *lex*
+- [Retail investors pour $900mn into Nvidia as they chase ‘buying opportunity’](d546de81-f489-4a9d-8ec6-57bdc97f578d.md) · *equities*
+- [DeepSeek sticks a fork in utility investors’ socket](b9461632-3282-4980-a6b1-31449430bad5.md) · *lex*

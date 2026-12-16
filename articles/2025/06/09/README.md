@@ -1,9 +1,11 @@
 # 2025-06-09
 
-5 articles · [June 2025](../README.md)
+7 articles · [June 2025](../README.md)
 
 - [Oh no they’ve posted about quantitative tightening again](6eb96f64-9b3f-40b1-9105-5ef082700356.md) · *alphaville*
 - [FTAV’s further reading](98aa2694-22ac-438b-919a-466da20d7a8e.md) · *alphaville*
 - [Tesla after Trump](15f54ac7-1ac3-4b0c-9067-2335b5950fec.md) · *unhedged*
 - [And the FTAV chart quiz winner is . . .](f4f0641e-71f5-48d0-95aa-9b1da2416dc0.md) · *alphaville*
 - [Spies, spinners, solicitors: Builder.ai’s ‘perfectly normal’ creditor list in full](16ee837a-1d89-448b-8a33-9741025334d6.md) · *alphaville*
+- [Warner Bros break-up leaves shareholders in the cheap seats](67a6ad4b-1e4d-4b1f-aac6-936d13a1a1a9.md) · *lex*
+- [Trump’s show of force in Los Angeles](4166c03f-ade1-4345-a695-6f5ad3261587.md) · *ft-view*
