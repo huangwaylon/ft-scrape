@@ -1,6 +1,6 @@
 # 2021-12-05
 
-64 articles · [December 2021](../README.md)
+74 articles · [December 2021](../README.md)
 
 - [Singapore suspends crypto exchange caught in spat with K-pop group BTS](eea3a969-0dbd-4894-a049-1f566ef1660e.md) · *markets*
 - [Chinese mining groups scour Afghanistan for opportunities](4c0eb548-3c00-4702-8d43-227d80b94a4a.md) · *ft*
@@ -45,6 +45,7 @@
 - [Dominic Raab predicts Christmas will not be cancelled by Covid](17fd41bc-3181-4f52-9ec1-e18d3b15f9b9.md) · *ft*
 - [US intelligence-sharing convinces allies of Russian threat to Ukraine](b287f2e3-3b8b-4095-b704-c255a943c84c.md) · *ft*
 - [Lloyds Bank to shift to growth mode under new chief](1de87bf6-e791-489b-962c-578471af4509.md) · *ft*
+- [FirstFT: SoftBank shares fall in Asia sell-off](c48ad482-c389-40e0-9873-d0070201f191.md) · *ft*
 - [Eric Zemmour’s first big campaign rally marred by melee](62af307a-5c87-4172-8add-5d18e62757be.md) · *ft*
 - [Lotus prepares relaunch under China’s Geely — with SUV](2b75ad8f-2399-4710-925b-b36c49ae223d.md) · *ft*
 - [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](08c1374c-16a5-4cbb-b5c1-ef4acd914b53.md) · *ft*
@@ -65,4 +66,13 @@
 - [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](9b79f42a-b2c3-432d-afc3-bab0e4ec1ae9.md) · *ft*
 - [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](a222ccf9-1f49-4b59-9332-152cbce41106.md) · *ft*
 - [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](a902d3d6-6bfd-4cfd-be19-d772409cdc4b.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](ae82b108-60e3-4b33-b753-33b83245047d.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](b40eb0e8-8e20-4111-96e7-df86fb79f303.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](ba9baa1a-0464-47a6-bb2c-7f2a53af1ff1.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](bcbdba07-0ea0-4390-8000-0d92afbf46b0.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](bcef5575-d114-4d49-a1f5-21a037f605d8.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](d4ff1706-3be2-4d29-93a0-645111e068b6.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](f4938879-7344-4c0c-848b-499b353e02f1.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](f5959276-96f2-4574-9735-0a0c702eb719.md) · *ft*
+- [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](f9bc2ba6-2554-441a-8765-82a53b4bdebf.md) · *ft*
 - [News updates from December 6: New York City announces private sector vaccine mandate, US diplomats to boycott Beijing Olympics, Germany’s Scholz appoints new health minister](fc3302a5-3c6d-459a-aafd-54313415b484.md) · *ft*

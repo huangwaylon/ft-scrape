@@ -1,0 +1,105 @@
+# 2022-01-10
+
+101 articles · [January 2022](../README.md)
+
+- [Letter: An insolvency watchdog must measure jobs lost too](b6171830-d720-40bc-8fff-e7cb8680d64d.md) · *ft*
+- [Letter: Find a better term for the Northern Irish Troubles](2d2ee694-c939-431c-962a-a368bbc10b40.md) · *ft*
+- [Letter: Apple wearables promise one reader a good laugh](710617f5-c266-4ce3-bbad-ef46299de153.md) · *ft*
+- [Letter: Why it’s reassuring that aliens have not invaded](f1e50e48-34aa-4ca0-be96-3c5bd6cfea97.md) · *ft*
+- [Letter: Not unique to nudges, it also happens in science](3f2bdf63-39cf-4a00-93af-78d2a5fa72f2.md) · *ft*
+- [Letter: The world of cryptocurrency is confusing, but don’t dismiss it](cd88dcd0-14b0-4e00-b5b3-c78a1e1622bb.md) · *ft*
+- [Help to Buy has pushed up house prices in England, says report](19236eef-abed-4401-a6b1-25c1035ab095.md) · *ft*
+- [Letter: Stalling for time was an effective wartime tactic](a7c944a9-97fb-4ccf-b246-344896f9a7af.md) · *ft*
+- [Letter: Vetting foreign investors is far from a risk-free option](c3f9a8ab-dff4-4392-bcd8-4b650f4aef89.md) · *ft*
+- [Novak Djokovic freed for Australian Open after court quashes visa cancellation](aa52db75-46b3-4cea-bd72-c08d5f7a7160.md) · *ft*
+- [UK financial regulators to step up scrutiny of cloud computing giants](29405a47-586b-4c5a-b641-0f479b4cee1d.md) · *technology*
+- [Inside Iceland’s probe into the 2008 financial crash](a5ba550f-2bcc-4947-b152-afe9bf5b0107.md) · *ft*
+- [Campari chief bets ‘cocktails at home’ will outlast pandemic](e9e38332-9762-48cd-b206-b030b2707d6f.md) · *ft*
+- [Uniper’s €10bn credit call signals strains on Europe’s energy sector](27f17ba2-0a88-4a73-936d-dfda81a1dd44.md) · *markets*
+- [London law firms struggle to fill jobs as competition for applicants soars](06ff299e-4114-4710-becf-c4f1590f8efe.md) · *ft*
+- [Small businesses struggle to survive soaring UK energy prices](d07797e7-2eb7-4240-b15d-692b39510def.md) · *ft*
+- [Resurgent M&S takes retail crown back from upstart online rivals](67ff963d-8883-47d6-ba69-f30721efd006.md) · *ft*
+- [Inside private equity’s race to go public](c8da614e-c2c8-4769-a302-1be39620f957.md) · *markets*
+- [Investors gear up for ‘gold rush’ in metaverse hardware](b6bdcfe9-7e20-485f-9056-64e970f0bd18.md) · *technology*
+- [The EU vs the City of London: a slow puncture](f83ddf05-e7a1-4c9b-83ad-e82a54c71afa.md) · *markets*
+- [The flaws in the Fed’s approach to inflation](f14f140d-3351-426c-a999-3b1496e57528.md) · *markets*
+- [Further reading](30b7a754-e192-45cf-afda-f2bb1be0f704.md) · *alphaville*
+- [French left struggles to find its voice ahead of 2022 election](af0f907a-7865-4cd6-be31-f9f82ad9738a.md) · *ft*
+- [Licence to kill: why a 0.007% yield could be dangerous](50042cce-1eff-4526-926c-b8c48fbe3075.md) · *markets*
+- [Omicron surge raises Covid reinfection concern](1ae36643-6868-4448-80ac-3fdbc32f2324.md) · *ft*
+- [When the Web3 bubble pops, real world assets will survive](ddaa6b58-1ed2-40bb-bf71-642e2b9767a9.md) · *markets* (technology)
+- [Key Bund yield on brink of turning back above zero](8a5ec51c-4792-497f-be4f-b0bd8e0d9c95.md) · *markets*
+- [China renewables: the stretched ethics of solar panels from Xinjiang](eaf0c145-7e53-4757-a023-c4b5cb22ccfb.md) · *lex*
+- [UK government funds HGV driver training to tackle shortages](1a683634-1a1f-4520-a96d-16e5254e3a42.md) · *ft*
+- [A 20-year-old failure keeps podcast Dead Eyes burning](d1f8a506-9718-4557-91c4-22164d81e141.md) · *ft*
+- [‘Insider sales’ among companies held by flagship Ark fund pick up](07d9b3c3-9c8a-4d0f-bf25-a9e419d5b949.md) · *markets* (equities, technology)
+- [China tightens restrictions in city of 14m after first local Omicron cases](e0d01826-09d7-4597-ad46-75cd19403e1a.md) · *ft*
+- [Bill Gates-backed fund aims to invest $15bn in clean tech](f25fd95d-e2d8-43f8-b786-1552a1f0059e.md) · *technology*
+- [Must tech fall when rates rise?](cd4a63d0-92f4-4c91-bb0e-a5b526860adc.md) · *unhedged* (markets, equities)
+- [Putin’s gamble: West holds talks with Russia about Ukraine](3179ed8b-d32d-4d1a-890f-cd64c2596a49.md) · *ft*
+- [China tech stocks rally after punishing start to 2022](b60bcab6-376a-4fdd-abb6-e5fdb6bbaa91.md) · *markets* (equities)
+- [Housebuilders brace for ‘new deal’ to solve cladding crisis](80c25eea-72ac-4b38-b61e-05ba4ddbd188.md) · *ft*
+- [Private health groups to help NHS England deal with Omicron surge](f012554b-e58a-4fd7-8651-f8ecdbc9560a.md) · *ft*
+- [Nasdaq index inches higher after sharp midday drop](df788582-66f6-4b13-b16f-6eca25e5603e.md) · *markets* (equities)
+- [Climate fears are driving up demand for disaster insurance, says Munich Re](e6faddfa-4cdf-46cc-9672-05ff3a7c9be1.md) · *ft*
+- [Pro-Beijing media and politicians call for Cathay Pacific to be punished over Omicron](066c86ac-c625-4b65-892a-e851dc66e086.md) · *ft*
+- [The shadows hanging over the Middle East](39064653-25ba-4232-bb58-aa63103941b9.md) · *ft-view*
+- [Five new nose-to-tail dining destinations](76aa3ccf-d0f4-44c8-b573-bc2cc468773c.md) · *ft*
+- [Mali’s neighbours impose sanctions over election delay](f4525017-eb6f-47ee-b05e-d381e1b05407.md) · *ft*
+- [Credit Suisse disputes SoftBank chief’s account of Greensill deal](0014a450-081b-4a8d-b3f5-6bc121bc1212.md) · *ft*
+- [HBO Max tries to close gap with Netflix and Disney in streaming wars](10d41405-4e0c-4a58-95c0-f02586081b6a.md) · *technology*
+- [Novartis to seek speedy approval for Covid drug after positive trials](04693010-6cad-4d33-8ba4-fd65fce13977.md) · *ft*
+- [What’s on my mind for 2022](af3ee725-533e-4ff2-ab06-ceb016c0a863.md) · *gillian-tett*
+- [ARK’s stock picks still look extremely expensive . . .](d7b4c3c4-fec2-4ef6-996c-39d676104052.md) · *alphaville* (markets, equities)
+- [Take-Two buys gaming group Zynga in $12.7bn deal](d2b100b6-2916-4d0d-b23e-f0dd240757aa.md) · *technology*
+- [Putin’s threats disguise a weakening position](aceeaeb4-f687-41f8-858e-b3b60cd21324.md) · *ft*
+- [A rare week of English chess achievement](7165d82a-4eff-46be-82b3-0c319eb311f8.md) · *ft*
+- [Russia/Ukraine: markets have not priced in worst-case scenarios](fff1d38c-e2fb-45eb-b971-0878a3e74ebf.md) · *markets* (lex)
+- [Chinese education group New Oriental fires 60,000 workers](9f296efd-bb51-4468-8374-f2e847d86269.md) · *technology*
+- [Business School Briefing: Covid hits live shows, help improve our newsletter](d46b8099-450a-412d-a810-6226d029c4c6.md) · *ft*
+- [Simon Rattle makes the most of his remaining time with the LSO](d82fa803-3397-4c17-a8e7-7626aeff2d70.md) · *ft*
+- [A hunting boom in the Midwest prompts soul-searching](ef40e4a0-16dd-4ece-acbd-16fcdd47726f.md) · *ft*
+- [Greater online transparency is the key to defending democracy](0e1d1cd8-73af-4a63-b426-e0ee5a7bf834.md) · *technology*
+- [Impact of Omicron on UK economy expected to be modest](ee5f9929-eb24-4c49-a48f-7ee700a676f3.md) · *ft*
+- [UK government’s plan won’t fix cladding scandal](b2c970ce-b382-4ccd-a1c5-018ca4bcd6a5.md) · *ft*
+- [PRA/cloud data: financial regulator right to venture out of wheelhouse](2787818e-b64f-4fda-b1d3-3c15033cb140.md) · *markets* (lex, technology)
+- [Impax: a sustainable model for this responsible investor](2acd575c-fe99-45c5-8fd1-21818f03b9e1.md) · *markets* (lex)
+- [Off the wall: the new galleries giving back](a74fe98f-9180-41bc-80d1-c64bfb08f2ba.md) · *ft*
+- [Omicron/private hospitals: overspill deals matter less than waiting lists](3a4ac5e0-01da-40bf-be6b-a0f819f4746c.md) · *lex*
+- [A market-based solution to the anti-vaxxer problem](47a26ce1-1551-4a60-8118-5363d7f18dc9.md) · *ft*
+- [Ikea and Wessex Water to cut sick pay for unvaccinated staff](8cc8d702-0472-419a-9c17-87bc3aeed502.md) · *ft*
+- [Federal Reserve prepares to shrink $9tn balance sheet after pandemic largesse](9af75cb4-9743-41af-896f-f25d7588d323.md) · *markets*
+- [The EU’s regrettable absence on Ukraine](36f0d1a8-1539-4f13-8b50-e0d963f9c2b3.md) · *ft-view*
+- [Crypto craze takes gaming industry by storm](304be1c6-13ca-4139-92f5-0c4c9c314468.md) · *markets* (technology)
+- [UK plc embraces New Year challenges](a8286c43-c817-4d4e-980f-2ef5aab7e4e9.md) · *ft*
+- [Take-Two/Zynga: a pricey $12.7bn bet on mobile gaming](9afe26a3-d6db-4c95-8af7-9340535d6796.md) · *lex* (technology)
+- [Cuddle your pet to keep down bills, says energy supplier Ovo](d9b37011-b32a-4209-b6e8-f23b9c7ffda2.md) · *ft*
+- [KPMG admits ‘misconduct’ as regulator alleges forgery by Carillion auditors](fb22432a-ebd1-45ea-8966-0bac7953efd3.md) · *ft*
+- [Boris Johnson attended Downing Street ‘bring your own booze’ event in lockdown](2b1c6d09-94e2-4f86-9746-8b5d0ea728b4.md) · *ft*
+- [Federal Reserve’s second-in-command resigns after trading scandal](a63071a4-75c1-4916-a3a8-b155a329bd1f.md) · *ft*
+- [FirstFT: Fed’s second-in-command resigns over trading scandal](cb75cec1-a908-406b-94bb-c2abc934434a.md) · *ft*
+- [Boris Johnson under mounting pressure on cost-of-living crisis](d8386b89-1814-4db4-bb39-212e6ebdeecb.md) · *ft*
+- [High inflation is ‘severe threat’ to US jobs recovery, Jay Powell warns](ddd02d7a-1557-4357-af6f-7c433da1b406.md) · *ft*
+- [Correction: US Capitol attack](9e7847b3-5b9e-46c3-9eea-fca5e5d028bb.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](0ac26348-5a10-406c-a255-d9726c7f43d6.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](171d6a37-297c-4290-bd61-b74e8272158d.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](2ee54bd7-a658-4b05-bc60-1f48b5f076f5.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](4a402dd4-fbfe-4fac-925a-67c2482b0b69.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](4a9bd09e-6edd-4de6-a2d8-ff762af66475.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](5c568800-85fd-4204-9e64-97f0c8ae3447.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](5d0d1ab1-ed74-4e56-8f48-a3572a155c8f.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](67baa034-3f86-4af3-bae7-7cf301563548.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](67d15208-2fbf-49d2-ae76-63f868d85a7b.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](6b1d6cd6-d415-4a33-af76-f83c6d0db355.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](75724168-6eb3-4584-82bc-8fe6c9cb3261.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](8427d3e3-03d0-4e3a-8225-7c53a4ad360e.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](880445f0-df2d-4406-9871-ba368241b050.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](95cb6ae6-f558-462d-91f0-1bccb72f4815.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](be98980f-bfc5-4bc2-8f6c-a0ee360075f6.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](c195a288-7dee-4942-b574-896bb2a06027.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](d3df5cde-1e1b-421b-adb3-489b512d5dec.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](d9b9eaf6-19ef-4f7c-baa8-70321698472c.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](dcf804f6-1bc7-43ac-a1bd-b522003d124c.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](ed657a1c-db4c-4854-99b5-290ce223603a.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](f1a0d198-6314-4c2a-9d8c-34b6d1e12905.md) · *ft*
+- [Live news from January 11: Powell calls high inflation a ‘severe threat’ to Fed’s employment goals, Griffin sells $1.15bn Citadel Securities stake to Sequoia and Paradigm, Djokovic released from detention](fff09e76-f50e-43b6-91a2-dddd6bdd893d.md) · *ft*

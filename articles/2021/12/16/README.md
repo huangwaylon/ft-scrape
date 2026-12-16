@@ -1,10 +1,12 @@
 # 2021-12-16
 
-117 articles · [December 2021](../README.md)
+146 articles · [December 2021](../README.md)
 
 - [Letter: Open-door immigration is at odds with welfare states](4dd1423b-7d36-4f83-b7ae-8ebff62d6d3a.md) · *ft*
 - [Letter: NatWest scandal prompts a high street nostalgia](5f7125c9-4d9e-4c5a-82c9-001a40e2d701.md) · *ft*
+- [Letter: Words matter when talking about Omicron](3160fe84-4b75-43a9-b62f-f069957fe09b.md) · *ft*
 - [FT Crossword: Number 16,970](65be8788-bc03-4423-ac11-e410a25782f5.md) · *ft*
+- [Letter: History shows disputes on two fronts risk disaster](cd1cc651-83e0-4247-9b77-2735ca6acb5c.md) · *ft*
 - [Letter: Like the Swiss, neutrality should be homegrown](03d8bba9-0bf6-4b56-b806-37881c92c61b.md) · *ft*
 - [Letter: Blame property owners for lack of affordable housing](ede5fc82-f962-4d08-b521-ce0bc12c3935.md) · *ft*
 - [Letter: West erred by failing to accommodate cold war foe](79280223-1348-4d99-827a-62d21757853c.md) · *ft*
@@ -12,6 +14,7 @@
 - [Taiwan opposition clings on for political relevance as voters shun Beijing](05bcd395-62e0-4b3e-b18e-c891d31a9c3e.md) · *ft*
 - [New revelations about Tory Christmas parties as government unveils plan B](790bdf0b-4dbf-4b27-8cfb-ca1a75e83dc1.md) · *ft*
 - [Hong Kong stocks fall as US blacklist concerns outweigh Wall St gains](54d76044-011a-423d-a9e2-e67c8e983946.md) · *markets* (equities)
+- [BoE likely to hold rates despite inflation worries, say economists](f6b2f114-9841-4ccf-88bf-68c68504c7a9.md) · *ft*
 - [Australia’s central bank signals it could end quantitative easing in February](96ff05e0-58da-4cf7-8f50-e2b679881cf6.md) · *ft*
 - [The Aesthete: Violette Serrat talks taste](bd4d1247-a165-4c48-8aee-87bbd0842376.md) · *ft*
 - [Reddit prepares for stock market listing](bf69adbc-2d1b-4a33-86c7-e1fa04b3a0dc.md) · *markets* (technology)
@@ -23,6 +26,7 @@
 - [Hiden — Japanese Curry Lab, London: ‘A chef of incomprehensible intensity’ — restaurant review](08f888c1-ba21-4f77-91d7-c1a24f2bdb8a.md) · *ft*
 - [The fight for the future of Chile](70981218-05a4-4685-86e0-a19b7cae7ff9.md) · *ft*
 - [Fed’s ‘pivot is complete’ in the face of inflationary pressures](6633f375-b668-4bc4-b685-6e5b8fc6e39b.md) · *ft*
+- [Phillips auction house plans massive expansion in Asia](e69650f8-9538-4c2e-ac72-66b5ccf82975.md) · *ft*
 - [My trip into the metaverse with Facebook defender-in-chief Nick Clegg](913c0cc2-9498-4d25-b2e8-794e24702e0b.md) · *technology*
 - [NatWest’s anti-money laundering failures laid bare in gold dealer case](4cd6c43e-e727-4792-b2c0-083694bd51ce.md) · *ft*
 - [MR James, Mark Gatiss and ghosts of Christmases past](742262d1-0d25-463a-bc0c-c6f568a308a5.md) · *ft*
@@ -32,6 +36,9 @@
 - [Elon Musk: ‘are you not entertained?’](b599a847-dc32-412f-a8bc-169eb5c128b8.md) · *ft*
 - [Italy general strike poses test for Draghi’s premiership](2f2088e6-eec8-49e0-800a-aa9918259fff.md) · *ft*
 - [Beware the property trap ensnaring young buyers](e36e5070-b47b-4d72-8850-fb8e7df760d9.md) · *ft*
+- [Letter: Kennan did not mince his words on Nato expansion](fbfc34eb-d722-43af-b160-63d5cd9604f5.md) · *ft*
+- [VanEck to move $6.6bn in muni ETFs to new benchmarks](05ae6268-9ef2-4f5e-83bf-9f2405fbd163.md) · *markets*
+- [The underside of globalisation](ce91ffd7-0549-4187-8dda-61b20548d2c8.md) · *martin-wolf* (gillian-tett)
 - [The Book of All Books — Roberto Calasso’s paean to biblical myth](057b3499-b707-4e67-810e-1a0275582fbc.md) · *ft*
 - [Episode 54](e421cad5-275a-4f6e-be68-9ca40c3d0a6b.md) · *ft*
 - [The Fed still thinks inflation is transitory](024e4598-61cf-4871-89dc-0626d71a8c96.md) · *unhedged* (markets)
@@ -42,6 +49,7 @@
 - [Turkey raises minimum wage by 50% to help workers hit by soaring inflation](e5b9e2f3-637e-455c-8f58-7b777775cb64.md) · *markets*
 - [Boohoo blames ‘transient’ factors for major profit warning](d146d8c5-12f2-4fa8-8e1e-38ffbbcf0265.md) · *ft*
 - [Rothermeres take back Daily Mail publisher](a9a21dd7-1281-49aa-b881-b785ade5e841.md) · *ft*
+- [US tech stocks slide after central bank policy shifts](029095cb-3642-422f-b4f5-0c2828ddb0b5.md) · *markets* (equities)
 - [These Precious Days by Ann Patchett — personal, yet universal](eb0812c4-588d-415e-9153-2c411c4acea5.md) · *ft*
 - [EDF shares slide after faults found at nuclear plant](430280fc-250d-4fc2-863c-a0b16a960018.md) · *ft*
 - [Further reading](784c3337-e705-4204-913d-873b67a89b45.md) · *alphaville*
@@ -49,13 +57,18 @@
 - [Rishi Sunak cuts short US trip to tackle Covid crisis in UK hospitality](7a86ef6a-19c7-4626-a879-37f29325c4ea.md) · *ft*
 - [France to block entry to UK tourists as Omicron surges](9e84e155-2963-4d29-8331-cace0d022fa5.md) · *ft*
 - [Vietnam jails activists in widening crackdown on dissent](a3459b09-1b46-4e27-9900-a2e36d6130d6.md) · *ft*
+- [Looking for the next financial crisis](f1b899e5-b6ff-4351-aa62-3a12b6555577.md) · *ft*
+- [Eurozone business activity slows as Covid restrictions hit services sector, PMI shows](1ad8ab64-1db0-4cac-a4bd-a30e961b5ab7.md) · *ft*
 - [No NFT, no comment — how digital art dominated 2021](4336bb9a-74c9-4771-a2ad-efa79bad287e.md) · *ft*
 - [Why rules don’t apply to Boris Johnson](df767a5f-8bb1-41fb-87d9-a2f2748849d3.md) · *ft*
+- [Episode 56](c32d0e81-09b3-4121-b37d-23e2a1c951b1.md) · *ft*
 - [Singapore property: demand is up but so are the taxes](e49fa4a0-4ca3-450c-a81e-9531765be6d9.md) · *lex*
+- [Mahershala Ali and Naomie Harris star in elegant sci-fi Swan Song](2d8a5bde-8a39-4d48-ad09-94e89d71f9e5.md) · *ft*
 - [Spider-Man: No Way Home goes for baroque with a dense web of detail](137e09aa-11c0-4632-a328-d2d72ee247a7.md) · *ft*
 - [Shale companies are swimming in cash](356463ec-4893-437e-9667-deeb529d8391.md) · *markets*
 - [Bank of England raises key interest rate to 0.25%](eb35ea37-fb8b-43a7-9d30-d985c58e62d7.md) · *ft*
 - [BoE: are we credible now?](acea4915-3d70-419f-a944-cc9e0ec81437.md) · *alphaville*
+- [ECB to exit pandemic QE programme as inflation soars](03a30484-b265-4a88-a861-de1784305d40.md) · *ft*
 - [The US system is no match for Donald Trump](85ff09bc-eb08-4d99-b7d5-57e07b191dd1.md) · *ft*
 - [Heathrow given green light to raise landing charges](6cfb07a3-3bf3-424d-a6f2-53b56704f7f7.md) · *ft*
 - [McDonald’s claws back $105m from disgraced former chief Steve Easterbrook](24ebfc2a-66c1-4dbf-8208-acd9757bf761.md) · *ft*
@@ -73,10 +86,12 @@
 - [Boohoo: dedicated fashion follower falls victim to transitory headwinds](2eac8203-28ed-439e-92f5-6effeeead66f.md) · *lex*
 - [Warner Music to buy record label 300 Entertainment for $400m](4ecdc60f-a2f5-4461-99f5-fc011ca9f431.md) · *ft*
 - [Party style: time to shine in sequins](f55591e6-87f6-4120-8318-1aa0477da414.md) · *ft*
+- [Heathrow landing-charge increases a sign of a broken system](fac05e31-e4b3-4571-a46e-a614719e6149.md) · *ft*
 - [It’s a Christmas wrap: last-minute gifts to delight and endear](b6d8fae0-9c06-4d2a-adea-ef8efe6e4513.md) · *ft*
 - [Signs of UK-EU regulatory divergence emerge](24320a98-9977-45cb-a8e7-22188f134521.md) · *ft*
 - [Indian online education start-up Byju’s in talks for record Spac deal](4c81f175-cce5-446b-ba58-628b1a5ec9d4.md) · *markets* (technology)
 - [Voodoo/NFTs: play-to-earn gaming mixes craft with cash](85f908b9-3b7c-4412-b080-ed2eec753a3c.md) · *markets* (lex, technology)
+- [To better defend democracy, the US must admit to its own imperfection](20386000-c39b-48c5-bec2-55183b50af71.md) · *ft*
 - [IB TOK class: Workers demand gig economy companies explain their algorithms](788c0c9e-e53f-4604-8b34-f7129c43b235.md) · *ft*
 - [Despite Covid, the Swiss are reluctant to surrender the Alpine good life](7a72cfec-fdf6-44b1-a990-de3ccd08a5b7.md) · *ft*
 - [Log4j hack raises serious questions about open-source software](73df7fde-5800-4676-bfb4-9832157758be.md) · *technology*
@@ -84,35 +99,49 @@
 - [Bankers quietly mould crypto innovations for their own use](b8d78b6b-a7fa-4525-8c68-99c468aac241.md) · *markets* (gillian-tett, technology)
 - [‘Lockstep’ falls out of step with modern law firms](5bb897b9-ec87-4018-8705-589fe8ce569d.md) · *ft-view*
 - [UK hospitals braced for Omicron wave as daily cases hit fresh record](c14173c9-1ab7-4386-aeae-70cdac666503.md) · *ft*
+- [Inflation: markets underestimate longevity of price rises](276fea69-f4aa-4f48-aee1-23ac514386c1.md) · *lex*
 - [Delta Air Lines chief warns of hit to air travel from Omicron](828deb71-9a7f-48c3-8bf6-2ed1192c27a6.md) · *ft*
 - [Minister calls on ex-teachers to help solve staff shortages in England](80643275-170f-483b-bdb9-80203e1edadd.md) · *ft*
 - [WHO and EMA could approve Novavax Covid vaccine next week](a938950e-7f97-46d6-a22c-6933c5634842.md) · *ft*
 - [Only a great-power bargain can solve Venezuela’s crisis](142e9975-bdd4-4cb9-a1d1-594e78ecb244.md) · *ft-view*
 - [Bank of England seeks to prove it is in the ‘price stability business’](b0519463-0ce0-4a84-9691-f94414c5532c.md) · *ft*
+- [US consumer watchdog probes ‘buy now, pay later’ companies](f51df6dc-9490-4bc9-ade1-d267f8d7f7bf.md) · *markets*
+- [EU to work with allies on possible Russia sanctions over Ukraine](bdd76e87-56da-44fd-acf2-e09d76a96fc3.md) · *ft*
+- [The shifting sands of silicon shortages](f4ef08b4-729d-489a-b4b5-28516f29ac8b.md) · *technology*
 - [EU leaders battle over carbon price as energy costs soar](eefea72d-0441-4edf-9d56-2e4d835cd4dc.md) · *markets*
 - [FirstFT: Americans rush to secure vaccine boosters](ba5debb1-8927-4045-b1e8-a190b51f9d53.md) · *ft*
 - [UK to drop key ECJ demand on Northern Ireland trading](a0517677-e6ca-44fe-846a-04e3e6388c7f.md) · *ft*
+- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](03267950-2dc2-475f-8ce1-b9ed38e41e80.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](28e69a49-49c8-44ff-b3a7-7ac3157b6d34.md) · *ft*
+- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](2bcfc1e8-68ee-496d-81a7-3909fe637e3d.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](345be68b-87c1-4258-9e4a-b993b068d669.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](3aaf4b81-2562-4a7e-822f-e57c56810e1f.md) · *ft*
+- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](40e0575b-08cd-4c40-9fb0-7540c35c71c7.md) · *ft*
+- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](45edbad8-0608-4545-830b-2597389806c9.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](47110194-1ef4-496f-8cfd-c292d77f38bb.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](48931667-cbb5-481d-acef-b2263bb74f80.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](49bda288-3044-4ba3-b597-9f80a3637b49.md) · *ft*
+- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](4a4a105c-a272-4845-a89b-8748f1fdbfe0.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](4aad882d-7b3c-421b-a242-7cbeadf38774.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](4b39feff-71c1-4fe2-9eab-5b179f71aac1.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](4bcec1b7-bb6e-489a-96db-9f5250c3b2de.md) · *ft*
+- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](537e9a9f-6550-412a-91fb-0e665eb60375.md) · *ft*
+- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](5c8516e4-9581-4606-90fb-394851f94629.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](5e813077-d5e8-4766-af28-cab471918f67.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](6f979200-23a8-42d3-a053-58c028aa14f0.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](85677be3-27d2-4b2f-969d-9e63b278ce69.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](9502b861-4ac7-4420-a0b7-65a6c3b44199.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](9edf18ad-fb67-4ea1-b59e-11aa65d4060e.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](a8bfb347-5ad1-4eb2-8842-8846730154ee.md) · *ft*
+- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](b1ffbba6-979a-4dd8-850c-d7e4b5c27cca.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](bee25893-fddb-4a77-b84e-f2ba073f8203.md) · *ft*
+- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](bf718224-39bb-4c33-bb9e-813ad0d46bea.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](c00171c1-6b7a-4395-aae8-c848adb1e257.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](c6be4bf8-ddee-4bc0-a5a4-24f547e52db9.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](cc0786bd-2138-4f2f-9fc3-e3b31fcbdf0b.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](ce5b5994-603b-48ce-88ed-30470bf60d80.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](deb77811-370e-4e01-85e0-53e13a8e145f.md) · *ft*
+- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](e34b574c-f1f7-43f6-8f62-04c6fe2e904c.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](e7cedf41-a396-4f8e-9705-be6928b17636.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](eaa2faf1-cd21-48d0-91a9-af368f97a121.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](edcd9e8a-7e85-46c8-bd60-3054992093d0.md) · *ft*

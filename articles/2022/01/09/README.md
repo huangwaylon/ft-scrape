@@ -1,0 +1,56 @@
+# 2022-01-09
+
+52 articles · [January 2022](../README.md)
+
+- [UK’s post-Brexit farm payment overhaul fuelled by ‘blind optimism’](c975d41a-4c1a-44b2-b6ca-9efe94095421.md) · *ft*
+- [Japan’s New Year’s resolutions are bound to fail](0ae82b33-94cf-49b3-aad6-9161204f84bf.md) · *ft*
+- [Flight ban leaves Hong Kong executives stranded outside territory](48cdfd47-c8b0-4be0-bf17-30b78b7f7e3f.md) · *ft*
+- [Saudi Arabia turns to Gulf states to replenish depleted air defences](4d0fc8a0-ca28-436f-9e1d-dd1e6afb17a6.md) · *ft*
+- [Is there an end in sight to supply chain disruption?](21242e3b-298b-4a6f-a35f-32fdde905952.md) · *ft*
+- [Cirque du Soleil’s Daniel Lamarre: from $1bn to zero revenues in 48 hours](c29d17f7-368f-457b-acc2-76f9aea7a812.md) · *ft*
+- [Coronavirus/demographics: brief pandemic baby bust bucks predictions](ba1be0e7-c46e-493c-bf03-294bd1057633.md) · *lex*
+- [No reward for Putin’s aggression](e237d369-46c8-4511-9484-b13efca22039.md) · *ft-view*
+- [Get that warm, fuzzy feeling – in your home](b27493a1-aac0-48ec-a607-3ebfa809d9e7.md) · *ft*
+- [Geography class: Wealth inequality rises in Britain after decade of stability](130298e7-09ec-43fe-9a77-4b61b8e298c4.md) · *ft*
+- [Reddit ‘antiwork’ forum booms as millions of Americans quit jobs](1270ee18-3ee0-4939-98a8-c4f40940e644.md) · *ft*
+- [Ambani’s Reliance strikes $98m deal for New York’s Mandarin Oriental hotel](a06a17bd-166c-49e2-ba56-7c2a1ee46ddc.md) · *ft*
+- [Kazakhstan detains 6,000 in security forces crackdown after protests](b9b700ee-4808-4853-9c83-eb749c2dd5fa.md) · *ft*
+- [Britain needs immigrants if it is to survive the climate storm](d091db79-1f3b-46f3-8258-4357e251efbd.md) · *ft*
+- [UK employers look to hire school leavers as skills shortage bites](5def6c76-4669-4e7c-8a07-b4bd5f153914.md) · *ft*
+- [US economists focus on March rate rise despite weak jobs growth](24d59ee8-973b-444b-9217-6314f7246fe2.md) · *ft*
+- [Young Hondurans leave their country behind to find a future abroad](c9ed3413-1142-44d6-8a23-193ed8fe3d09.md) · *ft*
+- [UK urged to impose windfall tax on offshore oil and gas operators](740f8f3a-114f-4d58-ab74-a7221d64643f.md) · *markets*
+- [Nato stands ready for conflict in Europe, says alliance chief](426889a6-4fe9-4897-b923-6b3f546c5878.md) · *ft*
+- [The scents of Sigur Rós](99e044b3-fb38-44a8-a422-3f8d7c80714d.md) · *ft*
+- [Insurtech: poor performance of pioneers will deter new money](20a617d3-6cd5-4ee2-8c67-0ec6de2f1633.md) · *lex* (technology)
+- [Solving Britain’s high energy bill dilemma](b18ad407-7b2a-460a-a373-c6d0b1062330.md) · *ft-view*
+- [West treads narrow path to common ground in Russia talks](a1311bb7-7083-4491-89d7-2912289ebe68.md) · *ft*
+- [Easing of Covid travel rules and upbeat retail data should assuage new year blues](254cbfd5-061f-4cc4-8f78-74c85cc9fd6a.md) · *ft*
+- [FirstFT: Russia warns west to back down over Ukraine](e2142d8f-9176-4043-a286-ee2ef7d97b3d.md) · *ft*
+- [Malaysia’s Karex: Covid lockdowns dented condom demand](7cd804e0-62d9-4eee-9cfe-be8af763b114.md) · *ft*
+- [Live news from January 10: Pfizer and Moderna step up efforts on Omicron-targeting vaccine, Fed’s second-in-command resigns after trading scandal, US and Russia extend talks over Ukraine crisis](0c69c861-b238-472c-8bb2-387707542f6f.md) · *ft*
+- [Live news from January 10: Pfizer and Moderna step up efforts on Omicron-targeting vaccine, Fed’s second-in-command resigns after trading scandal, US and Russia extend talks over Ukraine crisis](24456a60-90d9-4943-bb8b-02027ad6121a.md) · *ft*
+- [Live news from January 10: Pfizer and Moderna step up efforts on Omicron-targeting vaccine, Fed’s second-in-command resigns after trading scandal, US and Russia extend talks over Ukraine crisis](29264482-c402-4256-8e71-dfc939a08de5.md) · *ft*
+- [Live news from January 10: Pfizer and Moderna step up efforts on Omicron-targeting vaccine, Fed’s second-in-command resigns after trading scandal, US and Russia extend talks over Ukraine crisis](34d93269-a2d5-4bc0-9a04-01b25791036f.md) · *ft*
+- [Live news from January 10: Pfizer and Moderna step up efforts on Omicron-targeting vaccine, Fed’s second-in-command resigns after trading scandal, US and Russia extend talks over Ukraine crisis](35651cd9-4cc7-4843-8eda-393c22226ee1.md) · *ft*
+- [Live news from January 10: Pfizer and Moderna step up efforts on Omicron-targeting vaccine, Fed’s second-in-command resigns after trading scandal, US and Russia extend talks over Ukraine crisis](37c3911f-42c9-479d-a780-f97fc67b0cb1.md) · *ft*
+- [Live news from January 10: Pfizer and Moderna step up efforts on Omicron-targeting vaccine, Fed’s second-in-command resigns after trading scandal, US and Russia extend talks over Ukraine crisis](56e61f0f-5c83-4560-a15e-35de9b4056a5.md) · *ft*
+- [Live news from January 10: Pfizer and Moderna step up efforts on Omicron-targeting vaccine, Fed’s second-in-command resigns after trading scandal, US and Russia extend talks over Ukraine crisis](7c6ecb04-4670-465f-bf59-0d4f473bc0b0.md) · *ft*
+- [Live news from January 10: Pfizer and Moderna step up efforts on Omicron-targeting vaccine, Fed’s second-in-command resigns after trading scandal, US and Russia extend talks over Ukraine crisis](8244ec0d-388a-4526-9df7-b136fc7bcdb2.md) · *ft*
+- [Live news from January 10: Pfizer and Moderna step up efforts on Omicron-targeting vaccine, Fed’s second-in-command resigns after trading scandal, US and Russia extend talks over Ukraine crisis](843c107e-725e-4d06-8983-cc7a4a4f5cec.md) · *ft*
+- [Live news from January 10: Pfizer and Moderna step up efforts on Omicron-targeting vaccine, Fed’s second-in-command resigns after trading scandal, US and Russia extend talks over Ukraine crisis](919292f0-e23a-45b7-b6b3-b9d5680b4a93.md) · *ft*
+- [Live news from January 10: Pfizer and Moderna step up efforts on Omicron-targeting vaccine, Fed’s second-in-command resigns after trading scandal, US and Russia extend talks over Ukraine crisis](a30055bd-ee80-4ca1-9441-0b334dddd92d.md) · *ft*
+- [Live news from January 10: Pfizer and Moderna step up efforts on Omicron-targeting vaccine, Fed’s second-in-command resigns after trading scandal, US and Russia extend talks over Ukraine crisis](a411fd0c-4d42-4072-9593-24e7d32c9331.md) · *ft*
+- [Live news from January 10: Pfizer and Moderna step up efforts on Omicron-targeting vaccine, Fed’s second-in-command resigns after trading scandal, US and Russia extend talks over Ukraine crisis](a6024840-d98c-45ad-81d9-28fe70cbd0a5.md) · *ft*
+- [Live news from January 10: Pfizer and Moderna step up efforts on Omicron-targeting vaccine, Fed’s second-in-command resigns after trading scandal, US and Russia extend talks over Ukraine crisis](aa173de0-e3c6-4ed1-8617-d60d38748818.md) · *ft*
+- [Live news from January 10: Pfizer and Moderna step up efforts on Omicron-targeting vaccine, Fed’s second-in-command resigns after trading scandal, US and Russia extend talks over Ukraine crisis](b84ddafa-44bd-4cf8-8c7c-69b55aeb684d.md) · *ft*
+- [Live news from January 10: Pfizer and Moderna step up efforts on Omicron-targeting vaccine, Fed’s second-in-command resigns after trading scandal, US and Russia extend talks over Ukraine crisis](b8fc8804-0c2f-480d-9fb6-08d93e34e049.md) · *ft*
+- [Live news from January 10: Pfizer and Moderna step up efforts on Omicron-targeting vaccine, Fed’s second-in-command resigns after trading scandal, US and Russia extend talks over Ukraine crisis](c2ac1a46-f219-4472-8224-7698b67ffff2.md) · *ft*
+- [Live news from January 10: Pfizer and Moderna step up efforts on Omicron-targeting vaccine, Fed’s second-in-command resigns after trading scandal, US and Russia extend talks over Ukraine crisis](cd56d608-c2db-4779-a4f2-50f320aaadd1.md) · *ft*
+- [Live news from January 10: Pfizer and Moderna step up efforts on Omicron-targeting vaccine, Fed’s second-in-command resigns after trading scandal, US and Russia extend talks over Ukraine crisis](d38a0476-86eb-4a0f-b9e9-7ae46f8b850d.md) · *ft*
+- [Live news from January 10: Pfizer and Moderna step up efforts on Omicron-targeting vaccine, Fed’s second-in-command resigns after trading scandal, US and Russia extend talks over Ukraine crisis](dd18a44b-cbac-4423-b85a-343b93389769.md) · *ft*
+- [Live news from January 10: Pfizer and Moderna step up efforts on Omicron-targeting vaccine, Fed’s second-in-command resigns after trading scandal, US and Russia extend talks over Ukraine crisis](e74e2021-7907-467b-b3b3-44d2940a1e0d.md) · *ft*
+- [Live news from January 10: Pfizer and Moderna step up efforts on Omicron-targeting vaccine, Fed’s second-in-command resigns after trading scandal, US and Russia extend talks over Ukraine crisis](eb03eb6b-fe02-4e7d-ba89-8374217adb1b.md) · *ft*
+- [Live news from January 10: Pfizer and Moderna step up efforts on Omicron-targeting vaccine, Fed’s second-in-command resigns after trading scandal, US and Russia extend talks over Ukraine crisis](f5dd8c4b-e119-48fe-a6e5-4009cb03c917.md) · *ft*
+- [Live news from January 10: Pfizer and Moderna step up efforts on Omicron-targeting vaccine, Fed’s second-in-command resigns after trading scandal, US and Russia extend talks over Ukraine crisis](f9135d49-83e0-4782-b75d-be1b8c18122d.md) · *ft*
+- [Live news from January 10: Pfizer and Moderna step up efforts on Omicron-targeting vaccine, Fed’s second-in-command resigns after trading scandal, US and Russia extend talks over Ukraine crisis](fbeda20e-1e82-4f7d-ad16-d06183aeab7e.md) · *ft*

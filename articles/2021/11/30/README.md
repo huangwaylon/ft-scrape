@@ -1,6 +1,6 @@
 # 2021-11-30
 
-33 articles · [November 2021](../README.md)
+34 articles · [November 2021](../README.md)
 
 - [Global inflation and interest rates tracker](088d3368-bb8b-4ff3-9df7-a7680d4d81b2.md) · *world*
 - [Omicron variant and Fed chief deliver one-two punch to stocks](afd08e54-52a5-4c48-92a2-7b0245cfbf65.md) · *markets* (equities)
@@ -34,4 +34,5 @@
 - [News updates from December 1: Von der Leyen calls for EU ‘discussion’ on mandatory vaccination, US confirms its first Omicron case, Turkey’s finance minister resigns amid lira plunge](e5a23248-b650-4b3f-8ac6-af23df2379b6.md) · *ft*
 - [News updates from December 1: Von der Leyen calls for EU ‘discussion’ on mandatory vaccination, US confirms its first Omicron case, Turkey’s finance minister resigns amid lira plunge](ea8a6e72-0b36-4d26-b47d-68f4b2fa4568.md) · *ft*
 - [News updates from December 1: Von der Leyen calls for EU ‘discussion’ on mandatory vaccination, US confirms its first Omicron case, Turkey’s finance minister resigns amid lira plunge](f17175d1-793c-40c4-812d-d4f47ca39b7c.md) · *ft*
+- [News updates from December 1: Von der Leyen calls for EU ‘discussion’ on mandatory vaccination, US confirms its first Omicron case, Turkey’s finance minister resigns amid lira plunge](f35cacc6-29fb-4df1-81be-b69a69f23532.md) · *ft*
 - [News updates from December 1: Von der Leyen calls for EU ‘discussion’ on mandatory vaccination, US confirms its first Omicron case, Turkey’s finance minister resigns amid lira plunge](ffd8ebf9-5b6f-41cb-ad34-16016476e912.md) · *ft*

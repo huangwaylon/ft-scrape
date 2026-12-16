@@ -1,0 +1,51 @@
+# 2022-01-03
+
+47 articles · [January 2022](../README.md)
+
+- [Scottish banking pilot offers hope to UK high streets without branches](50a363a5-1106-4935-aeec-259f91bf33e3.md) · *ft*
+- [Office space shrinks by millions of square feet in England](8c231f78-82c4-4028-91c4-e091b8c4a3f9.md) · *ft*
+- [Four gadgets to kick-start your day](7eea3ed1-72dc-4e42-a101-c881c70e2c9b.md) · *technology*
+- [Forecasting the world in 2022](9a110588-c8f4-4625-bb27-aee14102bd9b.md) · *ft*
+- [Trove of unique health data sets could help AI predict medical conditions earlier](af763300-9fc6-4863-b5bf-c3e670301c09.md) · *technology*
+- [Record cash pile parked in Fed facility set to shrink](f80e6ca6-e5ad-471d-abd0-2e7e574fc2be.md) · *markets*
+- [‘Stakes’ of activist investors need greater scrutiny](3ba79747-e01c-469c-b8c0-cd09d3271ff7.md) · *markets*
+- [Baltics’ record trade with Belarus contrasts sharply with sanctions stance](a43ef0e4-356b-4f35-a2d9-af5f1cf9a8b6.md) · *ft*
+- [The colourful confusion of Northern Ireland’s symbols of identity](86ef5217-6564-4676-9ac0-24e24d996750.md) · *ft*
+- [Economists anticipate slow wind-down of ECB bond-buying stimulus](2ff75b68-4fa4-46ff-986d-47f5b3c56312.md) · *ft*
+- [As the ETF world booms, so do the risks](c8142e9b-f0fb-4611-9c10-7bb833aec142.md) · *markets* (equities)
+- [Patrick Jenkins’ guide to Frankfurt’s Nordend](64060aee-b242-4bee-9e66-3625d606d3b7.md) · *ft*
+- [Ten economic trends that could define 2022](432d78ee-6163-402e-8950-d961b4b1312b.md) · *markets*
+- [Junior lawyer burnout: M&A boom accelerates exit from elite firms](f4006248-eb05-49d2-a938-d70118c4ce1b.md) · *ft*
+- [Catch, Weymouth: ‘I’m happy to offer the opinion it was bloody gorgeous’ — restaurant review](bf8e65c9-0f3e-4d9f-94d3-05f50c48df60.md) · *ft*
+- [John Parker urges FTSE 100 boards to hit diversity target before review ends](0fb3732d-a6a0-4e85-81c0-79d3db65c0a3.md) · *ft*
+- [Forecasting the world in 2022](f0ee8a8b-fab1-4fcc-a49e-864a7b2cf62e.md) · *martin-wolf*
+- [Evergrande shares suspended after report it was told to destroy buildings](fc49ae99-9fe5-494e-a2ae-a05be25eb309.md) · *ft*
+- [Blue sky ideas: the disruptive promise of tech titans’ immortality quest](e8944303-56dc-4dd2-8c6e-2a906d3b8d38.md) · *lex*
+- [Blue sky ideas: forget the Booker, Turing test is goal of authorbots](9d999f0f-a2cb-46fc-bc0f-435189c2d1aa.md) · *lex* (technology)
+- [US government bonds knocked in 2022 debut](71de0f7c-a643-4d65-bbaf-ce561e735489.md) · *markets* (equities)
+- [The world must learn to live with Covid this year](84ba479d-a1e0-415a-a8a6-59a4d8eba461.md) · *ft-view*
+- [Biden launches crackdown on largest US meat producers](a180dc0d-0cfc-4321-91aa-c5772b4a8dc1.md) · *markets*
+- [Hong Kong free press faces collapse as second news site announces closure](80ad6a32-f091-4005-ad2f-c41c53b8e06d.md) · *ft*
+- [Can low-sugar treats ever compete with the real thing?](284714a5-9f2c-45c0-854d-53829f38d439.md) · *ft*
+- [Year in a word: Hybrid](b835f5e3-7580-4653-96d2-8c915adeccc9.md) · *ft*
+- [Turkish inflation soars to highest level under Erdogan](c4edcd14-85c3-46b9-a87a-f2369e8dadc6.md) · *ft*
+- [Blue sky ideas: copying and pasting the human brain](8b0236fc-88b8-473c-803d-4811e782af5a.md) · *lex* (technology)
+- [Houthi rebels seize Emirati-flagged ship in Red Sea](939ab2fa-4242-4156-b251-84c5e874f311.md) · *ft*
+- [Warner Music acquires David Bowie’s songbook for about $250m](fe392575-9b65-4a4e-805e-95270c2cca24.md) · *ft*
+- [Blue sky ideas: old avatars never die, they only soldier on](6eb82d46-fa3e-4241-ab65-f4f46c840728.md) · *lex* (technology)
+- [French presidential candidates diverge on election rallies as Covid surges](64ab6149-f184-4938-9197-8743d2a31734.md) · *ft*
+- [Stand-in saves the day for Berlin Philharmonic’s new year concert](1f0908e1-c723-436b-a22e-af9784654002.md) · *ft*
+- [23 buys to upgrade your sleep rituals](88a6d3bf-538a-439a-ac0e-8bc38d8aad8c.md) · *ft*
+- [Rigoletto at the Met — Mantua meets Weimar](9f8bbee6-0535-4d48-b144-a526a20cb8c0.md) · *ft*
+- [Strongman rule may be weaker than it seems](ee66b851-6021-4bb3-9fbd-d5d154721678.md) · *ft-view*
+- [Sudan’s crisis deepens after resignation of prime minister](f3e4674d-74f4-4e13-8c41-eab2255720e4.md) · *ft*
+- [Bridgewater appoints co-CEOs as top executive quits for US Senate run](01a41507-a164-487a-9f46-8583b115ff58.md) · *ft*
+- [Omicron surge and winter storms stall return to work in US](d31f4c49-f738-4a3f-a832-e8b518f5ca7d.md) · *ft*
+- [Apple becomes first $3tn company after boost from pandemic demand](57f57303-82b9-49db-89ee-54888e1c714d.md) · *markets* (equities, technology)
+- [UK business calls for shorter Covid self-isolation period](6f725fe0-ad24-4bea-a6fb-5526dc4a93ec.md) · *ft*
+- [Apple: $3tn market value could rise further with new products](400037fb-8426-4c09-a05a-227fc1152e74.md) · *markets* (equities, lex, technology)
+- [Mercedes electric car breaks 1,000km charge barrier](0017dfdf-c308-4e04-b4cb-8055568ddffe.md) · *ft*
+- [Theranos founder Elizabeth Holmes found guilty in criminal fraud trial](8bde19f6-e8a5-4800-8882-fd799f0caac0.md) · *technology*
+- [Political uncertainty and Brexit will slow UK recovery in 2022, economists predict](e8f45dc9-c93b-4c8c-b5d2-48ebb623a5a6.md) · *ft*
+- [FT economists’ survey: people to feel worse-off as inflation and tax rises bite in 2022](001d12df-4420-4cf2-8198-0cbe3532f6bd.md) · *ft*
+- [FirstFT: Elizabeth Holmes found guilty in criminal fraud trial](210559f0-5ceb-4c5d-bac8-374d76bec3e5.md) · *ft*

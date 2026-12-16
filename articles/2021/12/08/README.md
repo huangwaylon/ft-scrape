@@ -1,33 +1,49 @@
 # 2021-12-08
 
-86 articles · [December 2021](../README.md)
+124 articles · [December 2021](../README.md)
 
 - [Letter: Basque region’s tax deal is envy of the rest of Spain](38177d0e-3b47-41ac-b26c-8cec09641a25.md) · *martin-wolf*
 - [Letter: Regulator’s knowledgeable staff are a thing of the past](a62585c0-607b-4d0d-a8d6-d1a4303f9924.md) · *ft*
+- [Letter: Chinese geopolitical risk is an investors’ opportunity](853eadb4-28e8-478d-925b-7998a401ebe1.md) · *ft*
+- [Letter: Charity Commission has powers to stop wrongdoing](aba4c92b-8ff7-4661-8d02-9d2e5e0370ba.md) · *ft*
 - [Chinese weddings fall to 13-year low as demographic crisis brews](f0fe5b5e-6a0f-4b39-b457-db07294c696f.md) · *ft*
 - [Pfizer says three vaccine doses offer protection against Omicron](7b65c385-4147-492a-a946-30f98e59d8b0.md) · *ft*
+- [From angry Adele fans to broken robot vacuums: AWS outage ripples through US](6eff4cae-5df7-4746-a068-d4f6a18ba285.md) · *technology*
 - [China to tighten rules for tech companies seeking foreign funding](7689489c-cdad-4596-a7c6-0774ed68bf5a.md) · *markets* (technology)
+- [Letter: A hopeful interpretation of Gove’s ‘levelling up’ delay](66eb62a0-5893-451e-9ac6-c62721f9b4a2.md) · *ft*
 - [Letter: Heathrow and Berlin — a project financing contrast](3e86b3af-ee69-49ae-8976-210484f392ba.md) · *ft*
 - [London First lobby group to be renamed to reflect UK ‘levelling up’ agenda](c4e6167d-d2cf-44fa-aa43-dee68adcbe8c.md) · *ft*
+- [Evergrande stock hits new lows as investors brace for possible default](a19d7092-1582-446e-98d7-b7db6f01d34d.md) · *markets*
+- [Biden-Putin spar over Ukraine](870d30df-f276-4edc-a6ff-5497bc51276a.md) · *ft*
 - [US crypto needs clearer rules before punishment, says watchdog member](8fc7da93-85ab-42e8-afcb-e563b081bd12.md) · *markets*
 - [Quantum computing: fear of super hackers will drive sales of specialists](2d9f9507-a884-4d80-9bb4-39ddd3614c10.md) · *lex* (technology)
 - [High street banks must club together for the common good](faf34e9b-1a9f-49ae-acec-a986c08d5114.md) · *ft*
+- [‘Where has that money gone?’ LV members question private equity sale as deadline looms](b5c1935f-e4e0-49ce-b426-013079e4a341.md) · *ft*
 - [Italy’s dilemma as Mario Draghi emerges as frontrunner for presidency](443df761-a29e-4f24-92cd-d06b6f2300c2.md) · *ft*
 - [Leading SSE investor dismisses Elliott’s call for energy group to split](28e6a21a-0506-4019-a6c9-b58f97a00570.md) · *ft*
 - [James MacMillan’s Christmas Oratorio deserves its standing ovation](0978b219-dd4a-41b1-ba42-def9721a68b9.md) · *ft*
+- [The challenges facing Olaf Scholz’s new German government](a32b2f0d-5085-4088-b11d-1def2b615413.md) · *ft*
 - [Betting on democracy: Biden’s big idea for US foreign policy](3021d211-428e-49f7-9f62-7194a36f432e.md) · *ft*
 - [The EU has a new weapon in the stock market battle](5bd53ec1-41a2-4aef-bb94-561c27208f81.md) · *markets* (equities)
+- [Economists predict complete ‘taper’ of Fed bond buying by end of March](94636129-58f1-4972-ac1c-6283ff8ff447.md) · *ft*
+- [Santander to launch an ETF robo-adviser with SigFig](de0058b1-cb7d-4c67-b752-9097cf3a92f6.md) · *markets*
+- [Australia joins US in diplomatic boycott of Beijing Winter Olympics](87111e27-c4ae-43a5-9701-cffc8bf71d41.md) · *ft*
 - [How ready is the EU for more sanctions on Russia?](ef2bd6d4-a6f6-4964-846d-e8b48f604944.md) · *technology*
+- [Wall Street does not control bitcoin (yet)](dabf2bc8-80dc-46ff-beb2-5af07a1d463f.md) · *unhedged* (markets)
+- [How do I move from a start-up to a strategic role in a multinational?](a3260384-e23b-4dd7-aaf3-5a17c7737f25.md) · *ft*
 - [Meta removes Myanmar army-linked businesses from Facebook](09af7450-7cab-4678-a5de-838935402d68.md) · *technology*
 - [Latest Covid variant spreads](62cb5b5e-8765-4235-a815-2caf17dfd2fc.md) · *ft*
+- [Taylor Wimpey chief steps down after 14 years](c6dcd72f-f11a-4223-8a1b-aad6a9bad983.md) · *ft*
 - [What happened when Murakami met Hublot?](95cedf6b-a10b-4ce6-8be8-2b1293d76e59.md) · *ft*
 - [Trafigura reports record $3.1bn annual profit](63b12a24-6d90-4241-ab1b-814f62a569e9.md) · *markets*
 - [Wall Street stocks close in on record highs](ca790f01-ab78-4102-86e2-b8544f1d20b8.md) · *markets* (equities)
 - [Further reading](edcf5571-2f4f-4673-a472-ac42679e01b8.md) · *alphaville*
+- [Boris Johnson moves to Plan B to control Omicron spread amid MPs’ anger](bd0a637e-3e2b-4637-9548-d9eac1e20838.md) · *ft*
 - [US oil executives reject Biden officials’ criticism over tight supply](3c38d10a-c520-480c-87ec-b7f632c213c8.md) · *markets*
 - [Olaf Scholz elected German chancellor by Bundestag](9780b4c6-2b9e-49d7-afce-20fc6e8cef81.md) · *ft*
 - [Lego to invest $1bn in new Vietnam factory](4fc91e52-c377-40f9-beae-9e6ad267590e.md) · *ft*
 - [Spicy chicken liver salad — a Honey & Co recipe](f62743ed-0cde-4c4b-aa15-bb24e8a27757.md) · *ft*
+- [Venezuela’s opposition must be rebuilt, former Guaidó envoy says](a02e5d23-4db2-456e-b3f7-5eee1171ace6.md) · *ft*
 - [Julia Ducournau and Vincent Lindon: ‘There is before Titane and after Titane’](fa00dd26-0308-47ce-aba6-d373fde4317e.md) · *ft*
 - [The myth of independent central banks](040f5210-2099-41ed-86ce-1073af06b9aa.md) · *markets*
 - [Episode 38](882ad0aa-11b3-4cc7-90f6-e9f841dc7c0a.md) · *ft*
@@ -39,13 +55,17 @@
 - [China tech: blacklist could hurt homegrown start-ups most](3e23868e-8bbd-49e7-9026-41f0e3556d60.md) · *lex* (technology)
 - [Lex Letter from Seoul: Omicron variant gives Asian pharma a chance to catch up](05003df2-5ae3-4d01-b19a-e88269f4adca.md) · *lex*
 - [Tui says winter holiday bookings affected by Omicron fears](47523072-c6fc-4887-9d5d-d4897f1fb70f.md) · *ft*
+- [UK pound sinks to 2021 low on concerns over new Covid measures](f2c6706f-a7ca-4a3d-81a2-bba84e11127f.md) · *markets*
 - [Steven Spielberg’s West Side Story remake is a glorious success](ddb9fc43-0bd8-451d-a405-f55b074d2511.md) · *ft*
 - [Japanese apprehension over rising prices hangs over the yen](e6db7538-cf69-427a-a9fb-ddf323fdb49f.md) · *markets*
 - [Mercedes F1 team and Grenfell-linked insulation group scrap partnership](a9da6bb6-cff4-4a1e-b65c-734f1da2cce1.md) · *ft*
+- [UK businesses warn of ‘body blow’ from new Covid curbs](6e2bd2e1-07c0-4bf9-b573-c879fd2e7923.md) · *ft*
 - [Joe Biden must build on his dialogue with Xi Jinping](372ce716-c2d5-42a9-814e-bca5c0c43388.md) · *ft*
+- [EDF calls for VAT windfall to be given to struggling UK households](29862b50-ccef-454f-9a1e-b498d66e2124.md) · *ft*
 - [Tech IPOs: newly listed companies are growing more expensive](e71a9b3b-62e2-4db2-9ae0-1839cc118467.md) · *markets* (equities, lex, technology)
 - [Taylor Wimpey: a change at the top presages a turnround in fortunes](68599dfa-fbbb-492b-a393-6234292b2b6d.md) · *lex*
 - [Chile approves same-sex marriage](72e4eabe-b411-4355-978e-fa2751d9075b.md) · *ft*
+- [Carelessness and contempt are at the root of every Boris Johnson crisis](f502a290-42b6-41c5-80ed-50ef6afea75d.md) · *ft*
 - [Africa is being punished by richer nations in the Covid battle](12924b55-679d-4b31-b2d4-596f16dd6f4a.md) · *ft*
 - [How’s the economy doing? That depends on your perspective](c4f615e2-0262-4c02-b2ce-fe0d8e709eee.md) · *gillian-tett*
 - [‘Freelancers forced into tax avoidance by umbrella companies’](137374a9-f1c6-4369-b5ae-94434df70fb4.md) · *ft*
@@ -53,12 +73,23 @@
 - [Emirates Reit’s manager fined $210,000 for ‘misleading statements’](e5a43c0e-2103-4a13-b6f7-e4d3ba010358.md) · *markets*
 - [Retiring Blackstone vice-chair sells $500m worth of stock](ea0d8043-8e6f-4686-988d-9772d552a5d9.md) · *markets*
 - [Monzo valuation hits $4.5bn on back of drawing thousands of new customers](9e9bbe27-2dac-447b-a015-b2cd3bc9c868.md) · *markets*
+- [Germany eyes Nord Stream 2 sanctions if Russia invades Ukraine](b6ba9132-98f7-4aed-82b6-51d3ea3bd9f0.md) · *ft*
 - [Don’t Look Up — DiCaprio and Streep struggle in calamity comedy](88ecb5ad-9fff-4142-9e24-d8dd7699eb7e.md) · *ft*
+- [Twitter’s new team should institute a ‘challenger mode’](9dd55f13-2f68-4ebb-b6d4-1b9055c689f8.md) · *technology*
 - [ECB executive Schnabel warns that QE is inflating asset prices](6dd8e765-76e8-44c3-b6a6-d7cc114f3a67.md) · *markets*
 - [Former Malawi officials arrested for allegedly misleading IMF](5e39e446-9cca-4254-bbb2-0c2af1fc2fca.md) · *ft*
+- [Custody banks: unglamorous plumbers can offset fee pressure](84c14c8c-3eda-4856-9f5f-977cb5a0b3ed.md) · *markets* (equities, lex)
+- [Roku/YouTube: David’s Roku takes on the Google Goliath](c308b208-2331-4b03-b145-12ef55b2fbe0.md) · *lex* (technology)
 - [‘Partygate’ strains trust in Boris Johnson’s government](b50bc1cd-8de4-4a88-b444-c7f5913000c8.md) · *ft-view*
+- [China policy will test Germany’s coalition](b01acf0b-67f4-4efe-9e7c-952d345d52b7.md) · *ft-view*
+- [Joe Biden makes diplomatic concession to Russia with Nato talks plan](8b151011-2054-4aa7-8b4c-fee8835529e5.md) · *ft*
 - [Elizabeth Holmes wraps up testimony in Theranos fraud trial](3a5035c3-ff65-4721-9714-4dcfb3175006.md) · *technology*
+- [UK threatens to impose tariffs on more US goods in dispute over steel duties](fb620b8a-49dd-429c-b833-ec128a60e805.md) · *ft*
+- [China set to make tech VIEs unviable, closing foreign ownership loophole](eb05f71a-97d9-4266-b34d-cf2c5ec1c0b6.md) · *technology*
+- [England’s new Covid restrictions: what are they and what is the reaction?](a40843cf-5e6c-4237-b92c-a8f22e888325.md) · *ft*
+- [Instagram chief denies platform prioritises profit over users’ mental health](832536c2-39ef-4214-8735-dbcf599a1fcd.md) · *technology*
 - [Credit Suisse admits chair Horta-Osório breached quarantine rules](71c4abb0-0c75-4b73-a622-98ed7833b702.md) · *ft*
+- [FirstFT: Elizabeth Holmes wraps up Theranos trial testimony](fb66e4b6-e5c4-453f-8b17-9581733d5279.md) · *martin-wolf* (gillian-tett)
 - [Over 200 UK companies named and shamed for failing to pay minimum wage](25b8825f-b278-4bd5-ba30-1ab27e160a46.md) · *ft*
 - [News updates from December 9: US Senate paves way for raising debt ceiling, Austria to impose up to €3,600 fines under mandatory Covid vaccination rules, US places visa restrictions on Africa’s richest woman](0051fb3d-fa01-40ad-9054-7197442af1f5.md) · *ft*
 - [News updates from December 9: US Senate paves way for raising debt ceiling, Austria to impose up to €3,600 fines under mandatory Covid vaccination rules, US places visa restrictions on Africa’s richest woman](04090c91-1061-4666-9832-7c11da47553c.md) · *ft*
@@ -75,10 +106,13 @@
 - [News updates from December 9: US Senate paves way for raising debt ceiling, Austria to impose up to €3,600 fines under mandatory Covid vaccination rules, US places visa restrictions on Africa’s richest woman](62223862-ec84-4e5d-9908-83f00856a147.md) · *ft*
 - [News updates from December 9: US Senate paves way for raising debt ceiling, Austria to impose up to €3,600 fines under mandatory Covid vaccination rules, US places visa restrictions on Africa’s richest woman](6b2a4f61-d3da-4a8b-a96b-753e89929ff5.md) · *ft*
 - [News updates from December 9: US Senate paves way for raising debt ceiling, Austria to impose up to €3,600 fines under mandatory Covid vaccination rules, US places visa restrictions on Africa’s richest woman](8990cefd-0353-4aca-bdbf-179e3a8f67a0.md) · *ft*
+- [News updates from December 9: US Senate paves way for raising debt ceiling, Austria to impose up to €3,600 fines under mandatory Covid vaccination rules, US places visa restrictions on Africa’s richest woman](9fe3aa67-47c4-482a-8e0c-9cba5f5b2948.md) · *ft*
 - [News updates from December 9: US Senate paves way for raising debt ceiling, Austria to impose up to €3,600 fines under mandatory Covid vaccination rules, US places visa restrictions on Africa’s richest woman](a424965f-832a-48f9-9933-32d477e5339c.md) · *ft*
 - [News updates from December 9: US Senate paves way for raising debt ceiling, Austria to impose up to €3,600 fines under mandatory Covid vaccination rules, US places visa restrictions on Africa’s richest woman](ad7938ca-2c5f-447f-98af-fd25ddb00bc4.md) · *ft*
+- [News updates from December 9: US Senate paves way for raising debt ceiling, Austria to impose up to €3,600 fines under mandatory Covid vaccination rules, US places visa restrictions on Africa’s richest woman](addb107e-eea7-4528-b8d1-f85772f08ca2.md) · *ft*
 - [News updates from December 9: US Senate paves way for raising debt ceiling, Austria to impose up to €3,600 fines under mandatory Covid vaccination rules, US places visa restrictions on Africa’s richest woman](b2185a84-ce9b-4682-a6b9-8456b02887b8.md) · *ft*
 - [News updates from December 9: US Senate paves way for raising debt ceiling, Austria to impose up to €3,600 fines under mandatory Covid vaccination rules, US places visa restrictions on Africa’s richest woman](b98c9271-47b9-4a5a-b10e-3c5a22f604e0.md) · *ft*
+- [News updates from December 9: US Senate paves way for raising debt ceiling, Austria to impose up to €3,600 fines under mandatory Covid vaccination rules, US places visa restrictions on Africa’s richest woman](bac33061-0354-4f69-a761-38903e205777.md) · *ft*
 - [News updates from December 9: US Senate paves way for raising debt ceiling, Austria to impose up to €3,600 fines under mandatory Covid vaccination rules, US places visa restrictions on Africa’s richest woman](c016f8d6-d3d1-4c56-90f3-bf6f2cc65f06.md) · *ft*
 - [News updates from December 9: US Senate paves way for raising debt ceiling, Austria to impose up to €3,600 fines under mandatory Covid vaccination rules, US places visa restrictions on Africa’s richest woman](c4efa513-b58d-4780-84ec-593c751b14f8.md) · *ft*
 - [News updates from December 9: US Senate paves way for raising debt ceiling, Austria to impose up to €3,600 fines under mandatory Covid vaccination rules, US places visa restrictions on Africa’s richest woman](c6a99229-edfa-4eae-9ed9-fbd1068157f2.md) · *ft*
@@ -88,3 +122,7 @@
 - [News updates from December 9: US Senate paves way for raising debt ceiling, Austria to impose up to €3,600 fines under mandatory Covid vaccination rules, US places visa restrictions on Africa’s richest woman](d9088c88-dee6-438a-851a-b010b51fa3bf.md) · *ft*
 - [News updates from December 9: US Senate paves way for raising debt ceiling, Austria to impose up to €3,600 fines under mandatory Covid vaccination rules, US places visa restrictions on Africa’s richest woman](df171d6c-e95f-4015-a979-c473acbaad6a.md) · *ft*
 - [News updates from December 9: US Senate paves way for raising debt ceiling, Austria to impose up to €3,600 fines under mandatory Covid vaccination rules, US places visa restrictions on Africa’s richest woman](df732da3-630c-46e2-951d-4f17bfe8efb1.md) · *ft*
+- [News updates from December 9: US Senate paves way for raising debt ceiling, Austria to impose up to €3,600 fines under mandatory Covid vaccination rules, US places visa restrictions on Africa’s richest woman](e2f1cbd1-7e96-400a-a58c-5b009bc91d15.md) · *ft*
+- [News updates from December 9: US Senate paves way for raising debt ceiling, Austria to impose up to €3,600 fines under mandatory Covid vaccination rules, US places visa restrictions on Africa’s richest woman](efa9fc42-2a45-4297-8ae9-ca5f540114c7.md) · *ft*
+- [News updates from December 9: US Senate paves way for raising debt ceiling, Austria to impose up to €3,600 fines under mandatory Covid vaccination rules, US places visa restrictions on Africa’s richest woman](fac8ddc3-f565-4dac-b9fb-b868fefb4838.md) · *ft*
+- [Pilot testifies Jeffrey Epstein’s accuser flew with Ghislaine Maxwell on private jet](8318d6c4-b164-4a99-b221-9c270ae7ffa7.md) · *ft*

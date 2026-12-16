@@ -1,12 +1,14 @@
 # 2021-12-09
 
-132 articles · [December 2021](../README.md)
+164 articles · [December 2021](../README.md)
 
 - [FT Crossword: Number 16,964](904362e2-353d-4e7e-89d1-f039d1cf0e01.md) · *ft*
 - [Letter: Questions raised by row over ‘preferred pronouns’](4197999d-d3eb-4c44-8c65-9729efd947c5.md) · *ft*
 - [Letter: Measure pollution in the same way as financial flows](fa8dfe14-e272-441a-a531-00392a9337e6.md) · *martin-wolf*
 - [Letter: Old Masters are one asset not hit by price inflation](d27ec96e-7d0a-4bac-a9a0-4e911932814e.md) · *ft*
 - [Letter: Linking schooling with GDP is basic economics](844f25a0-ba50-4309-be7d-c780eb782266.md) · *ft*
+- [Correction: Jennifer Ilkiw](d72deb17-c230-446a-abfd-17e2d5ab67a0.md) · *ft*
+- [Big Four post strongest performance since Enron as advisory business booms](95a0c80b-1262-42c3-ac5b-bb693e06d3c4.md) · *ft*
 - [Letter: Don’t give space billionaires control over internet services](c8a8e411-e7e0-42d3-9df3-f657406aed34.md) · *ft*
 - [British housing boom created £3tn ‘unearned’ and ‘unequal’ windfall](68b06c6d-5a72-4eed-86d0-6cdc90f99fcb.md) · *ft*
 - [Joe Biden taps former HP chief Meg Whitman as US ambassador to Kenya](da7262da-43ae-4f2b-acdc-194e853f3d56.md) · *ft*
@@ -16,10 +18,12 @@
 - [Oil and gas majors compete to recruit talent in shift to greener future](3b53f1bd-4625-4733-afb9-af4301257506.md) · *markets*
 - [Labour calls for support for UK’s energy intensive industries](2a0d3c1d-a2a5-4713-b59c-78d50d1f9798.md) · *ft*
 - [Style: 19 chic buys for the greater good](7df2544d-0714-4771-ab51-757ede41b2bd.md) · *ft*
+- [Evergrande’s endgame](516f421a-87b8-4af6-8584-fe1bccc30a52.md) · *ft*
 - [Kremlin penetrates deeper into online world of Russians](4197ffe3-b1c0-482c-9241-12de0d1bdfb1.md) · *technology*
 - [Researchers train AI on ‘synthetic data’ to uncover Syrian war crimes](8399873e-0dda-4c87-ba59-0e2678166fba.md) · *technology*
 - [Why Nord Stream 2 is at heart of US warnings to Putin over Ukraine](650963c2-3e45-4ad0-bc87-0f0b59851a5a.md) · *markets*
 - [Move over pantomime cows — puppets steal the show](43556da7-d902-4f37-afd2-2e4c3cc7f48e.md) · *ft*
+- [Spate of violence threatens to shatter Cancún’s tourist bubble](900d76db-df52-4911-a08f-6cecd94d0020.md) · *ft*
 - [Can commercial property help investors hedge inflation?](5cae239f-e5f2-4f86-ad87-5e7ffe68776b.md) · *ft*
 - [Emerging markets hit by abrupt slowdown in new foreign investment](0b2c2c42-420c-4610-a7d7-747146905e59.md) · *markets*
 - [‘Essentially dead’: China closes off foreign investors’ route into tech deals](a0e23391-5e28-4069-981a-9f2f1a8b13ab.md) · *technology*
@@ -30,12 +34,15 @@
 - [A Loving, Faithful Animal by Josephine Rowe — flayed raw](0392eec4-a6f2-4633-8c82-c0747e7b92ee.md) · *ft*
 - [Letter: Curtailing judges risks an overly powerful executive](33e88d6c-1624-498a-805e-4f8d9e3d1d8c.md) · *ft*
 - [Travel industry chiefs hit the road after a rocky pandemic](24f4e1c5-1058-4319-adc6-f027c8773ade.md) · *ft*
+- [Disney’s chief on his war with Netflix, irking the talent and breaking with the past](69e1cc1e-9c64-4000-b47f-a7e448107a5b.md) · *ft*
 - [Mahershala Ali: ‘I was never the young, heroic lead. I was always the wise one’](66d90431-4691-4173-8e45-6ffdc48b837f.md) · *ft*
 - [Shein: the Chinese company storming the world of fast fashion](ed0c9a35-7616-4b02-ac59-aac0ac154324.md) · *ft*
 - [Letter: Let the curriculum create time for dissenting voices](1028c7ee-210b-4f46-80b0-4dfb8ba3e36f.md) · *ft*
 - [Scholz’s top Europe aide to hit ground running](3e10054b-9cdf-4e6c-a675-c6f254e558e8.md) · *ft*
 - [Only 10 US stocks really matter](1c3c474a-5370-4b4b-86bb-1068fc9dbf09.md) · *unhedged* (markets, equities)
+- [Episode 40](db1fa127-9f39-448b-983e-ba30bdadfe7a.md) · *ft*
 - [Boris Johnson denies knowledge of Downing Street Christmas party during lockdown](cd8ecd19-3a27-478c-bbb2-00b55b9e6cb4.md) · *ft*
+- [Evergrande’s endgame](f448826b-f40b-49be-824d-5795493cee5f.md) · *ft*
 - [US to blacklist Chinese AI company SenseTime over Xinjiang ahead of IPO](8ee73509-e364-494e-b4c8-ff9a4f675078.md) · *technology*
 - [Evergrande rated ‘restricted default’ by Fitch after missed payment](6d6b1f79-52b3-49e5-aa8a-7068adec7a9d.md) · *ft*
 - [Rolls Royce says restructuring is ahead of target](5859af5a-6222-4207-bf1e-9a49b72d2fe8.md) · *gillian-tett*
@@ -43,14 +50,17 @@
 - [Want to spread the love? Join the charity jam set](75f45d90-d8ef-4e83-8359-02dd1702f020.md) · *ft*
 - [Three UK government parties to be investigated by top civil servant](79d0ed23-4c6c-4d7d-98bd-08c5dd50bf36.md) · *ft*
 - [Starbucks workers approve first US union at Buffalo store](99653893-e23a-47ef-be04-6076b7a6e5b3.md) · *ft*
+- [New rules for gig economy workers can stop ‘distortions’, says Brussels](6c1d681a-023b-47b3-b416-eab0b3b9042c.md) · *ft*
 - [The global state of inequality](66986afb-1ce5-4123-8ce7-676414d68b88.md) · *ft*
 - [Tech to rebuild the world’s reefs…](bf009dce-772b-4d5b-9405-d60872620b1b.md) · *ft*
+- [Rolls-Royce reduces cash burn as restructuring runs ahead of schedule](ebaba24a-f7f6-4a94-bf71-db49bd31b70a.md) · *ft*
 - [When does too much progress become a bad thing?](7d525471-dc59-41e4-943e-4e6fb00b7603.md) · *ft*
 - [Miro targets $17bn valuation as demand for remote work tools surges](2ecaacf1-a972-4ce3-a521-818206e00534.md) · *technology*
 - [The Young HG Wells — Victorian visionary](e9a81efb-31f5-47a0-bede-4d69910182fe.md) · *ft*
 - [Frasers Group points to record profit of more than £300m](911db75a-aadb-429a-a5a5-44b5dcfa67f4.md) · *ft*
 - [‘Erratic’ European Covid vaccine donations hamper African jabs rollout](d0b53ea4-5eef-4bc7-814c-a69b0dfa1c06.md) · *ft*
 - [Market volatility could portend a retreat of liquidity](8e8f385f-cfa1-44ef-bed8-b04f58c4f32e.md) · *markets*
+- [The Great Post Office Scandal — a shameful story of justice denied](77a3b8cd-26f1-4328-b226-84200fc14808.md) · *ft*
 - [Episode 41](d0ef55f7-a10c-4a6d-877e-12f89ce41c60.md) · *ft*
 - [China’s 20th anniversary as a WTO member triggers mixed emotions](279ad518-7700-4200-ba00-55d038c9e1fb.md) · *ft*
 - [Go-Ahead shares slide after stock suspension warning](2dad37e6-6aad-40e1-9dd9-41743c76ea43.md) · *markets* (equities)
@@ -65,15 +75,22 @@
 - [A Londoner in Washington: life in the world’s most powerful village](517b492c-d19b-4b38-8452-a51023c67acc.md) · *ft*
 - [Markets: variant, what variant?](c9a674a8-a961-4f7b-be1f-7a6922526296.md) · *alphaville* (markets, equities)
 - [Dr Martens warns on hit from US ports squeeze despite profits jump](6caff6d6-ddb0-4423-ad6e-4f84a91907a0.md) · *ft*
+- [Labour accuses Boris Johnson of lying over Downing St refurbishment donation](c2c52638-b8f1-4efb-9019-db6b785b47a8.md) · *ft*
+- [NHS waiting list in England hits record high in October](bb967650-974a-41db-9626-fd606af781c5.md) · *ft*
 - [Hitachi and Alstom win £2.8bn trains contract for UK’s High Speed 2 railway](293caaac-670f-4a8c-beb9-5d16ca36c7a1.md) · *ft*
 - [Russia’s ‘greyzone’ aggression is already harming Ukraine](1a4efd5e-99c5-4d42-addb-7217c0a76676.md) · *ft*
 - [Amazon fined €1.1bn by Italy for antitrust abuse](37030e5c-85e6-480b-9a72-49a5abd85b70.md) · *technology*
 - [Chanel unveils new complex for its prized suppliers at Métiers d’Art](b08dbdb1-4451-4b94-a136-518b0e4faedb.md) · *ft*
+- [New US jobless claims fall to lowest level since 1969](8166d2c4-7bd3-4dd4-b60a-72090188f7f4.md) · *ft*
+- [Iberdrola’s $8.3bn acquisition of US utility PNM rejected by regulators](562469f2-ba30-4808-a755-deb490fd2724.md) · *ft*
+- [Are bottlenecks bullwhip?](fc8f7061-2c3b-422c-9842-2cc014c9fa9c.md) · *alphaville*
 - [UK poultry farmers battle worst-ever bird flu outbreak](966acd37-2452-4396-bc89-575edc8f0091.md) · *ft*
 - [Finance industry sceptical over FCA plan to shake up rules](44176f7e-fa48-413b-b6c5-e846bf469074.md) · *markets*
 - [Episode 42](33500310-ea42-4a70-9e99-079037790c5d.md) · *ft*
 - [Austrians who refuse Covid jabs face fines of up to €3,600](b55d7b24-cc0b-456b-aa02-c13498be8234.md) · *ft*
 - [Neste: vanishing Vanacker will leave new CEO to reap biodiesel rebound](6d80c8d1-5780-421b-8122-808a29f6129b.md) · *markets* (lex)
+- [Hawkeye — Marvel’s new action series misses the mark](35302d71-d60e-4271-8505-cb0139992355.md) · *ft*
+- [Covid curbs will have limited impact on UK recovery, say economists](8e4d37e5-caca-4ecb-b070-015b3f0b1139.md) · *ft*
 - [UniCredit/Andrea Orcel: an independent future — that could still involve a deal](96b06cd7-f416-47f4-8cb6-1305424519e0.md) · *lex*
 - [Volkswagen boosts electric investment by €17bn after clash with union](89307664-d24f-43ce-ac5a-d0d6f783a5f2.md) · *ft*
 - [Joe Biden must show leadership on nuclear weapons](8ed73f40-60e3-42be-849d-c84ef9d020a1.md) · *ft*
@@ -82,13 +99,18 @@
 - [Jackals prowl the hills above the new US mega-embassy in Lebanon](1b6386ad-a278-42b2-93a5-8efe7e4ef43b.md) · *ft*
 - [Biden reaffirms US’s ‘unwavering commitment’ to Ukrainian sovereignty](6835ea18-0085-4deb-8ff8-78d185f36beb.md) · *ft*
 - [And Just like That — Sex and the City sequel reaches for relevance](3bdb0568-461c-4bd5-9611-4790bd28a2ff.md) · *ft*
+- [Rolls-Royce: jet engine maker’s recovery is not plane sailing](47945d40-513a-4882-ae31-454a7559a346.md) · *lex*
+- [Xi faces the dilemma of China’s imperial rulers](5c0a12f3-bc3a-4d13-b9f7-302f3f6dc59b.md) · *ft*
 - [Meme mania is reshaping US markets](505ce28d-3b46-4f53-8e7e-0262bba11d2e.md) · *markets* (equities, gillian-tett, technology)
 - [US spooks allies by seeking ways to clarify nuclear weapons posture](8787240e-e7b6-438e-b1df-5b19e2e76272.md) · *ft*
+- [BBC World News presenter Yalda Hakim talks personal taste](748818b8-6c9a-4d70-b17f-f5de45cb96bb.md) · *ft*
 - [Richmond-upon-Thames, London’s happy place — with a high price of entry](b4866bc6-9907-4f78-b900-3e1f3e23df51.md) · *ft*
 - [Lamb — an unsettling Icelandic film-fable](1eb8b3a9-e8b4-43e8-8686-e3333cb4a25f.md) · *ft*
 - [UK-EU trade is about to get a lot more complicated](6db7ee25-254b-47ea-98aa-6b8a2454ea0e.md) · *ft*
 - [Being the Ricardos — Aaron Sorkin goes behind the scenes of I Love Lucy](d03c4592-8b5d-4519-9c66-1c238a216dfd.md) · *ft*
 - [SEC chair orders staff to recommend new investor protections for Spacs](22dcc2fe-f902-40cb-88cb-bcd1cb5ebfa0.md) · *markets*
+- [The home in 50 objects from around the world #9: Pablo Neruda’s ships’ figurehead collection](ee3e0e01-4825-414b-85a7-38c4862decef.md) · *ft*
+- [US-born businessman jailed in Russia on fraud charge](64f18018-b788-4b7f-9f1d-1cd59fb01aa4.md) · *ft*
 - [The world needs to set new rules in space](20fb8386-6ce1-4e54-8955-9f5dab3824ea.md) · *ft-view* (technology)
 - [Alden Global/Lee Enterprises: the last stand of the US local newspaper business](1c57ae14-bf82-4fc6-be47-1bb9415322c8.md) · *lex*
 - [Macron calls for EU to strengthen borders and forge closer defence ties](374ce080-f29d-4242-bcc4-cb09aa9985b3.md) · *ft*
@@ -102,10 +124,16 @@
 - [Airbus raises stakes in paint dispute with Qatar Airways](475dea86-cf33-47df-862b-ea6d67a2b355.md) · *ft*
 - [Instagram tries to change image with altered algorithms](7c86e56f-1835-4bac-ae27-f3a6d7a7d05d.md) · *technology*
 - [FirstFT: Starbucks workers back creation of a union](b3267082-04c0-4b39-98b8-ac8263848be9.md) · *ft*
+- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](011bc803-5aea-43c6-97a9-8978bcc1e6b6.md) · *ft*
+- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](02845cdd-b154-4110-9d09-f99db8e0b0b9.md) · *ft*
 - [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](04be4573-f6dc-47b0-8832-6a1fdb7333fb.md) · *ft*
 - [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](06a68720-9fcc-42ad-8374-2db229b25432.md) · *ft*
+- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](0ade8282-1a6d-462b-81d5-572adaadffca.md) · *ft*
 - [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](12c9a231-f4b5-4f88-b8d7-09eacfa4843e.md) · *ft*
 - [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](20c8c3c7-81ab-44b8-afb9-4365718a9cb9.md) · *ft*
+- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](28e958f1-e3a6-4e20-9028-bd1bf666efee.md) · *ft*
+- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](34c3ba2e-dec4-4548-8ab6-5b62aeb1681f.md) · *ft*
+- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](353a16af-c9c5-4cbd-b85e-0cc582cb510c.md) · *ft*
 - [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](472f564e-1948-4ee0-b00c-66c6b8b36c4f.md) · *ft*
 - [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](494a3a93-fa92-4069-a624-e67621d704bd.md) · *ft*
 - [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](4b640c2d-6419-4ae1-9157-c94858b05ef5.md) · *ft*
@@ -127,10 +155,14 @@
 - [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](8ca78791-45a6-4d48-aad1-9d91342a88ea.md) · *ft*
 - [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](91dca677-8c28-408e-a1ae-1896d5ea6f50.md) · *ft*
 - [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](9a1c5579-4ca0-40c1-b73f-a945b6688d63.md) · *ft*
+- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](9c78be13-8c33-4977-a44a-d0b3178417b6.md) · *ft*
 - [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](a3a38b64-e9c6-4143-bb36-ed3820da0d36.md) · *ft*
 - [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](b76f18e3-71d2-4000-964c-69c49a8462aa.md) · *ft*
 - [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](b7ede4e0-608e-4666-b11e-d6542f795c27.md) · *ft*
 - [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](cb191006-3373-446a-b840-10a4d4513801.md) · *ft*
+- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](ce62b15d-a4d6-445f-8ede-35bd76a87b60.md) · *ft*
 - [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](d4ade1c5-35eb-4075-96c8-78b8a56ffb9b.md) · *ft*
 - [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](ea1c5498-2d31-49ab-9b5d-a7379f17b3ed.md) · *ft*
+- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](f8b28df5-38f3-4d18-8797-4812aca6f2ee.md) · *ft*
+- [News updates from December 10: US inflation hits highest since 1982, S&P 500 closes at record high, Spanish football clubs vote in favour of €2bn CVC deal](f91e92e9-1ee1-4611-a93c-01b231ea432c.md) · *ft*
 - [In bid to tackle Omicron, government moves to Plan B](c0f837d9-30aa-41fb-b5bd-5d64737e2ea7.md) · *ft*

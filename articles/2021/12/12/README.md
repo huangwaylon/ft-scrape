@@ -1,35 +1,47 @@
 # 2021-12-12
 
-48 articles · [December 2021](../README.md)
+60 articles · [December 2021](../README.md)
 
 - [Crisis of confidence: can Britain’s police recover public trust?](7248ac3d-c2e5-46cd-b928-403365feae97.md) · *ft*
+- [Private equity pursues investment advisers for returns and fresh capital](6923055b-950a-48f6-b064-d5a6b5f7b463.md) · *markets*
 - [Dublin’s Lo-Lo port boom reveals shift in Ireland’s trade after Brexit](a93abd6a-83cb-4918-80ed-c9999bd7bc5a.md) · *ft*
 - [A work blunder teaches so much more than a triumph](8a98b54c-9fa5-4ef1-8c62-cc16b09057cb.md) · *ft*
 - [Buckle up — bold belts are back](a86e5b8d-8379-44ab-ac59-714a10cf7e01.md) · *ft*
 - [Poland justice minister threatens EU veto over rule of law ‘blackmail’](8cbc411f-0b7c-4cbb-a0c4-cb538e1a8e78.md) · *ft*
+- [French cloth maker becomes touchstone of re-industrialisation](8c553739-f1d2-423b-8d66-0526d9f6ba2b.md) · *ft*
 - [How one founder meets the challenge of staying ethical and profitable](d7551de1-e402-4996-a27b-f0a209fc8f3d.md) · *markets*
+- [Left-field data: lift trips nail office use better than financial reports](57f212d4-18b4-4e63-8496-13d2057165cf.md) · *lex* (technology)
 - [Will the Fed speed up its ‘tapering’ of bond purchases?](a225b7cc-4cfa-4d12-8e72-d80d5366c06f.md) · *ft*
 - [Boutique hotel group Experimental targets US after €350m investment](bf9f2bcb-8a54-445b-9786-9c27735cb81f.md) · *ft*
 - [The two Macs vie for the Republican party](16047c55-32f6-4384-8590-80beb6da71cf.md) · *ft-view*
 - [Big Tech is playing a financial shell game](99ca12c5-498e-4ee4-8046-a27cd0a1038b.md) · *markets* (technology)
 - [Vitol buyout of Vivo Energy faces shareholder opposition](1b1c333b-ede8-4f0c-94ba-4912e01e38af.md) · *markets*
 - [Boris Johnson widens booster push as Omicron cases found in UK hospitals](56079e0e-6452-4e73-a503-96995d5d8c2c.md) · *ft*
+- [New Caledonia votes No to independence from France](710cde9e-acb6-4d2d-8cdb-217eab422535.md) · *ft*
 - [Greece to make push for ECB to keep buying its bonds](f702bc0e-2769-4cdd-ad89-7186ac2cb6e3.md) · *markets*
 - [Germany must become an ecological social market economy](fa740376-da98-4067-92b4-85d315bbb6e2.md) · *ft*
 - [Raisi outlines higher taxes and little hope for nuclear deal in draft budget](c1dcdd40-0776-4277-a92c-854013eeb2e7.md) · *ft*
 - [New basic income schemes divide the Midwest](657a89e8-52e2-41fb-b18f-88e7910bdea0.md) · *ft*
 - [Host Chris Wallace leaves Fox News after 18 years for CNN Plus](1726a253-6dcd-4185-952e-c7b212e56cd9.md) · *ft*
 - [Ukraine blames Germany for ‘blocking’ Nato weapons supply](1336c9be-f1c9-4545-9f85-3b07fcb746d6.md) · *ft*
+- [Are these children the Alexander McQueens of the future?](9e99e828-632b-4735-8cb8-010290908366.md) · *ft*
 - [Deaths mount after ‘unprecedented’ tornadoes devastate parts of US](af567198-13b7-4c02-9311-0014b2e75c90.md) · *ft*
 - [Test & trace could run until 2025 under new consulting contracts](9ec73785-a714-4a2a-b47c-f024adfea71b.md) · *ft*
 - [UK ports on course for worst year since 1983](d174f95e-cd7d-4ca9-aa11-f61de7d0134b.md) · *markets*
+- [A crisis of trust in Britain’s prime minister](7f5b613e-e48f-4438-a30e-cb8e462b00f0.md) · *ft-view*
 - [Policymakers feel the weight of Omicron](cc7b13c9-41a6-4049-a742-3709346a98de.md) · *ft*
+- [South Korea applies to join CPTPP in wake of China’s bid](3bb1ee0e-ae04-4836-88bb-fa5c859992ed.md) · *ft*
+- [FirstFT: Democrats push for tougher action on inflation from the Fed](8e520ceb-5178-4b16-816a-67e136af0860.md) · *ft*
 - [South Africa’s leader Cyril Ramaphosa tests positive for Covid](13c8006b-f4fd-4d78-8905-3cbe1b35ea88.md) · *ft*
 - [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](014eab94-397a-453f-8688-2f69c6b5f71b.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](36e1823a-e0d8-494c-99c7-798f3dddc792.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](3705d2dd-f366-42d1-be48-75bdc930bd7a.md) · *ft*
 - [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](3b0e740b-91c0-45c7-aa75-3508ab28ac38.md) · *ft*
 - [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](484c92bb-a692-409c-8540-a47cfe3775fe.md) · *ft*
 - [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](4ebbb9dc-b59e-4aa1-a324-e00a966dac71.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](5740226e-c252-404a-8c72-679e2244c686.md) · *ft*
 - [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](575e699b-019e-47cc-a9df-6369eb124a78.md) · *ft*
+- [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](5aa670b2-531c-43c4-8a3f-04807f991fa1.md) · *ft*
 - [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](70346edc-2bff-4a43-a115-8eabb0034219.md) · *ft*
 - [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](739c1b86-7505-4ce6-b11d-fd1ea10e6768.md) · *ft*
 - [News updates from December 13: UBS fined €1.8bn by French court in tax evasion case, US Covid cases hit 50m, England deploys military planners for Covid booster programme](74580e25-93f6-445e-8a9a-4f8a75fce880.md) · *ft*

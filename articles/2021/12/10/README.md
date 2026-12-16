@@ -1,13 +1,20 @@
 # 2021-12-10
 
-108 articles · [December 2021](../README.md)
+151 articles · [December 2021](../README.md)
 
 - [Letter: Populist exasperation with political and financial elites](58c8f033-0198-434f-8443-aa59727b94e3.md) · *ft*
+- [FT Crossword: Number 16,965](1054e832-6313-4e07-8237-800d4a6694e7.md) · *ft*
+- [Letter: Tea drinking is more than ‘splash, squeeze and dash’](016aa581-7600-4f8d-b1fc-52359547257e.md) · *ft*
+- [Letter: Multinational brands can be reassuring for travellers](e0bc7fae-b0e6-4381-971d-227a72de9382.md) · *ft*
 - [Correction: Citizens Advice](cccb3880-6da6-4ff8-b4b0-b5c0948faec6.md) · *ft*
 - [Letter: Invoking Aristotle helps explain project financing](4ed1fa71-14ee-4695-8a4d-9b813a364792.md) · *ft*
+- [Letter: Punishing users is not an effective drugs strategy](01ec3334-7bcc-4034-a228-5ead95f4f9a0.md) · *ft*
+- [Letter: Whitehall is wrong to snipe about regional development bodies](0cb8d8ac-ad9a-4afa-bb36-254f9f6e437b.md) · *ft*
 - [‘Piecemeal’ rental housing policy fails tenants, warns UK watchdog](28f1b7ed-2971-4059-9aa6-02e451eae9ad.md) · *ft*
 - [Beijing derides Joe Biden’s summit and insists China is a great democracy](802a61e2-99f0-40cb-9b26-2ef28af8fedc.md) · *ft*
 - [SoftBank sells $550m of WeWork debt](b7b212d8-ce68-4f07-a1b2-78028b624202.md) · *markets*
+- [Nicaragua cuts diplomatic ties with Taiwan and recognises Beijing](20be9454-8f04-47d5-a55f-58bbb3b57b0f.md) · *ft*
+- [NHL opens to institutional investors with Lightning and Wild deals](252d8eb0-9478-41c3-a521-8c4c9b34c179.md) · *markets*
 - [Hemp farmers lose their cool over post-Brexit regulations](4a38085a-35c0-4970-9794-65ab4bc5fdd3.md) · *ft*
 - [Ark’s Cathie Wood: ‘Queen of the bull market’ faces her toughest test](d26e8ee6-f724-4a7a-8cef-61bd5f101c28.md) · *markets*
 - [Don’t dismiss UK banking’s ‘consumer duty’ as just fluff](d07d2b50-18cb-4b18-a7df-ab0e06ae4f92.md) · *markets*
@@ -15,16 +22,25 @@
 - [Lawyers write the future for $200tn of post-Libor deals](f263f9a0-11f3-4ed7-a9a8-556780a14b2f.md) · *markets*
 - [Law firms focus on digital skills to ease legal pressures](a79c9f8f-ca0d-4cb1-9f41-86da4d2e64f9.md) · *technology*
 - [In-house legal teams develop new attitude to risk](8f1535be-b5f3-429f-b8fc-1358fdcd78c0.md) · *ft*
+- [Blockchain-powered breakthrough on mutual fund](fd57521c-a2e9-415b-9c4f-4f74b4587f9e.md) · *markets*
+- [Creative practitioners crack tough legal challenges](bbce9b7f-a9f0-4416-beae-c70b410ce985.md) · *ft*
+- [Digital scheme pays Venezuela health workers from frozen funds](2a271032-35b4-4969-a4bf-488d4e9e3d18.md) · *markets*
 - [Airlines navigate meeting climate change pledges](cb8b8f16-e593-4172-8b8f-4d62fa475ebf.md) · *ft*
 - [Digital delivery from the daily grind for younger lawyers](58d0b17b-274e-488d-a3e4-88b941b16e80.md) · *ft*
 - [‘The pay rates for lawyers are unsustainable’](e4c29c47-64ce-45e7-b5d7-6da3c65866d6.md) · *ft*
+- [Abortion, gun rights and climate change](37124b26-71a0-4c29-8062-9b78e2df54f1.md) · *ft*
 - [People-focused law firm leaders](6a1a4dc1-3367-4178-8df8-1769032059ab.md) · *ft*
 - [The lawyers battling to redress systemic racial inequalities](f1e5af47-0066-4bbd-b55c-986f8780c63d.md) · *ft*
+- [11 gift subscriptions that do a world of good](cbb9e45e-2ceb-41d6-a276-83649d1f18ef.md) · *ft*
 - [The markets shrug off Omicron](2d429893-5936-4857-9dd4-789c3a0a037b.md) · *ft*
 - [Investment advisers surpass retail as biggest holders of US-listed ETFs](792e3e98-5848-4a6c-bdff-07bb2cc660f6.md) · *markets* (equities)
 - [Hamilton and Verstappen’s title decider rewards F1’s new Netflix fans](8a794fb5-3bcc-412d-afe6-0db9389b24eb.md) · *ft*
 - [Faiza Saeed, the Cravath leader modernising a venerable law firm](c64a1fd3-3084-46b4-8273-69b2dfeb9332.md) · *ft*
 - [All I want for Christmas is a sustainable tree](9cc449dd-2e0b-4bfb-9cb3-24807cf72972.md) · *ft*
+- [The Cravath lawyer who ended the ‘pure lockstep’ pay system forever](4377d79e-68b4-42fa-bfee-149342ef480e.md) · *ft*
+- [UAE’s expats wooed with new working week](3da65c66-29a8-4c93-ba56-f754e3dfbd44.md) · *ft*
+- [BuzzFeed’s bumpy listing signals what digital media is actually worth](d91b038b-265f-477d-a7f9-f4e44c32d0d9.md) · *markets*
+- [Letter: Startling co-op that is a Basque region revelation](9ea6b5d6-228a-40d5-98e3-b11af3f53d59.md) · *martin-wolf*
 - [Regulator treads a fine line as financial services evolve](8b8826d3-332c-425a-82b7-bb094a384858.md) · *markets*
 - [Feeling better already: London’s best hair-of-the-dog cocktails](875978cd-2c42-409e-a2ab-ae25af7d3ad2.md) · *ft*
 - [‘Pawns on a chessboard’: Ukrainians look on as US and Russia decide their fate](2097c9b1-7a7b-4bdb-b76e-8725f7cb1ca6.md) · *ft*
@@ -32,14 +48,24 @@
 - [Beyond billionaires and bling, the real Marbella attracts a variety of buyers](f7b33250-9f11-4571-a4f5-b07dddae7fdb.md) · *ft*
 - [Scientists puzzle over Omicron’s origins as variant spreads](bbc9eae3-5a49-43e8-8c25-a755008189e0.md) · *ft*
 - [A tale of two cultures: must Britain choose between science and the arts?](a490ffcd-567d-4201-9991-ded3f847b49d.md) · *ft*
+- [The Ledger: Accounting for Failure in Afghanistan](1b268b30-d43b-45ed-a6ca-8a9b7c9a3be6.md) · *ft*
+- [Letter: Happily reunited with my Jermyn Street shirts](0e8ebecf-df61-4c2c-a79c-c33d5077b42c.md) · *ft*
 - [The markets shrug off Omicron](699883ef-69b7-425f-a149-915268ccac82.md) · *ft*
 - [Our Country Friends by Gary Shteyngart — inside a pandemic bubble](d1a34ee3-9844-4fe5-951e-4fce6112c432.md) · *ft*
 - [Episode 43](b724309f-f713-4224-b590-64bccd4b1058.md) · *ft*
 - [Macron seeks March summit on EU fiscal rules](afa1fe19-f18e-4c18-be56-4ff1fc3908a9.md) · *ft*
 - [Lenders seize $63m worth of Evergrande chair’s shares](74ac3d35-9854-4c82-a8ca-0b8ba0a0463e.md) · *markets* (equities)
+- [Bill Callahan and Bonnie ‘Prince’ Billy are cover-happy on Blind Date Party](21f04323-9c02-4851-aadb-e0e970f550c4.md) · *ft*
 - [Ichiko Aoba imagines a musical journey between islands on Windswept Adan](674af658-ac22-40bc-bdfb-01f3e5a3fe32.md) · *ft*
 - [The Jazz Messengers sparkle in First Flight to Tokyo: The Lost 1961 Recordings](40934bfa-c6a4-4443-b1f1-1cafe5d59bd4.md) · *ft*
+- [Takács Quartet’s Felix and Fanny Mendelssohn: String Quartets — warmly expressive](07c9a945-a755-4716-a7ab-389cd4718a96.md) · *ft*
+- [UK economic growth slows sharply as supply chain problems bite](448021f3-2a69-4a6b-87e3-33c3abc847f9.md) · *ft*
 - [Canadian pension fund to invest $300m in UK’s Octopus Energy](f722881f-5eeb-4697-b23b-87937bacd571.md) · *ft*
+- [ABF says Primark trading ahead of forecasts](41055cce-c5f7-4e45-a277-70afd95a7f3d.md) · *ft*
+- [US stocks close at record high after inflation falls short of worst fears](2afd5e99-8d1b-4cfd-b83b-e700782ac1d1.md) · *markets* (equities)
+- [Further reading](0833abec-e1a2-4a41-a1d7-f03430e43ccd.md) · *alphaville*
+- [Could you be a super-hair-o?](2ce90631-a402-4554-9f7c-53a9470f1976.md) · *ft*
+- [Alan Grieve: the man who made a business of saving the arts](a6ae311a-a684-4259-853b-4b8c6a872323.md) · *ft*
 - [Unlocking the magic of Eilean Shona](c6afd23d-8ad7-4acb-a6bb-a057cf09db4c.md) · *ft*
 - [Do portfolios have a UAP risk?](800e4b4b-d7b0-4fe5-a1ad-2e7f7d4f1ce7.md) · *alphaville* (technology)
 - [Parents find new ways to give their darlings dowries](64714797-4a66-47f6-8367-56075312044f.md) · *ft*
@@ -50,17 +76,23 @@
 - [London’s sparse spruce beats an NFTree](b5ceea2e-fe23-4936-aa86-e99c991be8a3.md) · *markets* (ft-view)
 - [Fast-fashion chain Primark says trading is better than expected](2b3eb691-be13-40d0-8a93-60bf5eec87e5.md) · *ft*
 - [Australia ditches European helicopters for American Black Hawks](57694ca3-60be-4d71-9ded-bc9060ebeaae.md) · *ft*
+- [The tablecloths of heaven — and a dolphin-shaped gravy boat](13a18474-83d6-4b53-a90d-e45fd91cbb07.md) · *ft*
 - [FT Weekend Quiz solutions](d0c30448-ef16-47cf-a38b-9c797b849e2d.md) · *ft*
 - [Warren’s anti-‘looting’ crusade is about fundamental accountability](f11dc13d-8d7f-4644-9e26-89ed0868417c.md) · *markets*
 - [How the staycation became too much of the same thing](a614086c-77b2-4652-8086-0a68500d9e1f.md) · *ft*
 - [Transparent City by Ondjaki — an audacious state-of-the-nation novel](293b9e00-2038-4bc1-b9fe-99d728f3183b.md) · *ft*
 - [Glass figurines to luxury hotels — ‘the Lalique universe’](94ec55ce-c5d5-479b-829e-2f5be838a6f7.md) · *ft*
 - [FT Weekend Quiz: ‘King Lear’, Johnny Depp and oil of vitriol](4b3f8317-cc9e-434e-825f-5e6db698e93a.md) · *ft*
+- [FT Weekend Magazine Crossword Number 569](1ac5e738-f8b7-456f-a462-cf1c657092ea.md) · *ft*
+- [Making Darkness Light — a seductive imagining of the life of Milton](2c3870cd-0385-4854-ab30-201ee929882d.md) · *ft*
 - [Santander ordered to pay €68m to Andrea Orcel over U-turn](5da35450-cc8c-402f-93d9-3e381ea396ad.md) · *ft*
+- [Episode 44](20c9ec09-a654-4213-9fdb-be622baad606.md) · *ft*
 - [Eileen Ash, pioneer of women’s cricket, 1911-2021](c8e26113-eb55-43d0-9e67-44e99baf5d52.md) · *ft*
 - [For the love of our children — end social media’s immunity!](dab74ea6-ca4b-4346-bd0d-6527180d506e.md) · *technology*
 - [Widening CEO-employee pay gap challenges ‘stakeholder capitalism’](7c9be0d8-d75b-45f3-8602-932ac25652b1.md) · *markets*
+- [Shell investors back moving HQ from Netherlands to UK](d932a462-2b31-479a-bd08-6e8abc02c375.md) · *ft*
 - [Downing St ‘liaising’ with standards adviser over Boris Johnson flat probe](92446c80-b4c5-4fb4-8c46-257ff66d382e.md) · *ft*
+- [Japan’s SBI takes effective control of Shinsei](d2155c4d-76b2-44b7-89d1-adb5db767254.md) · *ft*
 - [Best of Lex: succession games](27e734fb-8876-4706-a3a8-caf1bdb4c74e.md) · *lex*
 - [Colm Tóibín: ‘He’s watching every moment, as a writer does’](4cd0b2ee-6d6c-48e3-abec-c82e340ab424.md) · *ft*
 - [SenseTime: US blacklist threatens to stunt growth of China’s biggest AI company](6b5aabf1-532e-4b0a-816d-f0e9b31dc9fc.md) · *lex* (technology)
@@ -69,27 +101,34 @@
 - [2022: Stock picking opportunities abound, but inflation raises the risks](fc0afa0f-2397-40f8-bc29-b8506044b9f6.md) · *markets* (equities, technology)
 - [Valérie Pécresse, the woman who could beat Macron](51aff277-bb70-41be-9b9f-f8f0400dc25c.md) · *ft*
 - [Leading shipping lines divert vessels away from UK’s Felixstowe port](c9f76bc4-5641-42ec-9062-0be918a4354a.md) · *ft*
+- [US may draw the line at cutting off Russia from Swift](21a9b239-f68c-4821-9586-8d60b8c044f0.md) · *ft*
 - [Beijing to moderate monetary policy to support growth](c5095484-0e34-4262-bb6f-b82ba69b9b76.md) · *ft*
 - [Episode 45](ee616617-7dbb-4bcd-9146-c35602659392.md) · *ft*
 - [UK fraud agency faces probe after court rules it denied defendant fair trial](530fe3af-693d-4a48-b717-e77e662414b0.md) · *ft*
 - [What meerkats could teach a troubled Uber](89112fe7-4718-433f-82bd-5cab192f425c.md) · *technology*
 - [FT Financial Literacy and Inclusion Campaign: Teaching personal finance with hair extensions](45f7c4e0-88eb-4d43-8874-3e242eb9eb47.md) · *ft*
+- [Best of Enemies — James Graham’s gripping culture-war drama](941cdf8b-2944-4892-9072-852a836dd05f.md) · *ft*
 - [Octopus Energy/CPP Investments: powering through treacherous waters](75e7d918-6dae-46fc-b471-ab8f044102a9.md) · *lex*
 - [EU to impose sanctions against Russian mercenary group Wagner](846e2ae6-6378-40f1-a016-831c268910d1.md) · *ft*
 - [Spanish clubs back La Liga’s €2bn deal with buyout group CVC](8017f6fc-67be-4759-aaf1-7d2e495d526c.md) · *ft*
 - [Getty Images to list in $4.8bn Spac deal](e33b8835-1816-4dc1-a865-79d55a0243c8.md) · *ft*
+- [South Africa records fewer severe Covid cases in Omicron wave](0ee745ce-ac55-46a9-9766-0b419821a79d.md) · *ft*
 - [Insurer LV fails to win member backing for Bain takeover](8ab7dca2-ac5e-4f92-9ac9-9080dc5a83bc.md) · *ft*
 - [Car users don’t have an inalienable right to occupy public space](56929d0a-2375-40a1-872c-b7fb94d9003f.md) · *ft*
+- [Supreme Court allows Texas abortion providers to sue but leaves ban in place](0cc64248-36f9-4455-a518-43d64960daa9.md) · *ft*
 - [A journey across Argentina in artisanal objects](6c09f3ab-684c-49f6-9171-8696b2002a30.md) · *ft*
 - [Neil Young and Crazy Horse offer enigmatic storytelling on Barn](c792f3cb-e5fc-4e77-a9ef-6b9c15802af6.md) · *ft*
+- [Wanstead House, the Essex man’s Versailles](12fa453b-fb21-4a8d-84f9-0673e438011c.md) · *ft*
 - [Hot property: five homes for sale in winter wonderlands](c54bacc0-8a7a-403d-9487-b2e7e0676762.md) · *ft*
 - [Dior’s Kim Jones channels Kerouac with a collection of freedom](a4c8b3c8-83d6-4a1d-a8f1-082dea57b621.md) · *ft*
 - [America needs to lead by example on democracy](bdc001dc-0550-463b-8521-daa308d7b83a.md) · *ft-view*
+- [Trust in Met Police has been damaged, senior officer admits after inquest](944c0cd2-e56c-42cc-bd29-53116c8e8a0e.md) · *ft*
 - [Bank of England orders review in wake of Archegos scandal](b351691a-2ffd-45a6-8753-7a9a547853ef.md) · *markets*
 - [Hungary avoids Poland-style legal battle with EU in migration case](4c3b1c33-3450-45bd-ae80-aef2059e92b2.md) · *ft*
 - [Telecom plus boss rings up £36m from disposals](7823e65c-6523-4a99-99c7-654995e273c0.md) · *markets* (equities)
 - [Investors’ Chronicle: Ashtead, Babcock, Stagecoach](c2985a57-2650-4d30-89a5-c079b0b2af8c.md) · *ft*
 - [The Omicron paradox is starting to reveal itself](96e2c00b-fb13-42ba-9770-eb4a9d3e7607.md) · *ft*
+- [UK growth slows as ministers await impact of Omicron](23b7a593-c210-41c4-b7d4-1b09acfb5d04.md) · *ft*
 - [FT North American Innovative Lawyers Awards 2021 — winners announced](3d587753-8dcd-43c9-9d5f-11b06f823be1.md) · *ft*
 - [Hermès clashes with artist who created MetaBirkins NFT](7953d195-53f6-48d2-8514-460a0ebd9aee.md) · *markets* (technology)
 - [Getty Images/Spac: not the most alluring image](7b798433-c678-48ad-83f8-464e5b9e7461.md) · *lex*
@@ -98,8 +137,12 @@
 - [UK offers big concession over Northern Ireland trading relations](d59d2bdb-9596-46a8-9bf1-835ee4999913.md) · *ft*
 - [Boris Johnson is caught up in a pantomime of personal evasions](505cfaa2-e3bc-4ea6-8b3a-225d98a573f3.md) · *ft*
 - [Correction: Refuge de la Traye](6e802217-2f16-43e7-b8e9-a9215979327a.md) · *ft*
+- [Correction: coronavirus Beta variant](2f11aa85-f33e-4a64-b5bd-77b6a66619cd.md) · *ft*
 - [Europe’s ski resorts hope to come in from the cold](10f08430-41d3-476f-866f-64ab8bb965be.md) · *ft*
 - [The tale of the tech ticker tape](bc8f07a3-40ff-4c8b-8193-326ddcd8d5e1.md) · *markets* (technology)
+- [Letter: Good to see that the FT caters for all its readers](251038ba-5e02-466b-b77f-73836398b905.md) · *ft*
+- [Letter: Fashion brands and logos are still the way to go](120d5e1b-006e-401f-822e-1775d83c2a6f.md) · *ft*
+- [Letter: How Royal Navy showed its respect for an Irish rebel](03d31cc8-73d4-4079-84c7-96dcf3780d1c.md) · *ft*
 - [Letter: More glorious exceptions to the French binary rule](c64a6645-4221-48e7-9e98-00c25e4c0caf.md) · *ft*
 - [Letter: Eating insects didn’t bug me at all](58bff229-7a52-4a78-8719-35ece3a052c0.md) · *ft*
 - [Letter: Understanding the labour market is the ‘red wall’ key](dbf04908-80f2-4581-b328-0e4f557ad1ae.md) · *ft*

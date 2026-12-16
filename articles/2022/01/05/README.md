@@ -1,0 +1,79 @@
+# 2022-01-05
+
+75 articles · [January 2022](../README.md)
+
+- [Letter: France’s EU presidency must back silver economy](ebf806e9-5f52-4233-b372-c0f6488eef61.md) · *ft*
+- [Letter: Falklands veteran sounds warning on army reforms](aa4ed78c-da15-4e37-9bc9-13a0cee60655.md) · *ft*
+- [FT Crossword: Number 16,984](b5f914d5-75bb-4ceb-9232-688458879290.md) · *ft*
+- [Letter: Auditors only have themselves to blame for recruitment woes](8bf169da-6221-4c74-896b-51a39c2e7462.md) · *ft*
+- [Chinese banks cut back traditional lending as concern over economy mounts](70451eee-5163-4348-af1a-82656f7a50fa.md) · *ft*
+- [Another year with Covid](f71581de-3b9b-476b-abcd-142211523dfd.md) · *ft*
+- [Letter: Lamenting the lost allure of a Rolls-Royce institution](670e1703-27c8-487f-ad11-9952c96bc256.md) · *ft*
+- [Brexit casts shadow over Northern Ireland elections](defe816c-050b-45ad-9c73-e1794f4649c5.md) · *ft*
+- [‘I am here. I’m alive.’ Tracey Emin on health, wealth and finding happiness](ffd55216-7751-43d3-9ad8-f495cb08d7c7.md) · *ft*
+- [The small German city hosting BioNTech](cf9a801f-d99d-4703-a1dd-2219ee91f3fa.md) · *ft*
+- [Low-cost warfare: US military battles with ‘Costco drones’](aef5901e-4b9c-4561-a559-a6b7197bafe1.md) · *technology*
+- [Schwab follows rivals with fee cuts on $13bn in bond ETFs](6522088c-4035-4af7-8795-aad7aaf580de.md) · *markets*
+- [What we know about markets in 2022](314325ec-822a-4ba4-ae65-3c86213c4c81.md) · *unhedged* (markets, equities)
+- [Human brain cells on a chip make AI breakthrough](4249f167-2ac7-43ad-8069-6798b097ddda.md) · *technology*
+- [Evergrande to meet onshore bondholders in bid to delay payments](d29c5cd7-c99d-485f-bc1e-077850e0bd6d.md) · *ft*
+- [Airline shares boosted by Omicron optimism](112d76f0-7632-4662-af22-f2913c93b557.md) · *ft*
+- [Further reading](d6d6681d-eb8c-46c4-b029-049d2b7404ef.md) · *alphaville* (markets)
+- [Tech sell-off accelerates following Fed minutes](f6390ba3-0769-4296-9c67-c7bef01ca777.md) · *markets* (equities)
+- [Uniper secures €10bn of credit as gas prices surge](f8cdfafc-2ce4-4ad7-b8c4-98e6eaa6ce89.md) · *markets*
+- [The changing shape of the inflation problem](d3972841-6e4f-44df-8ecb-80f169fc7a64.md) · *ft-view*
+- [North Korea accesses ‘global commercial channels’ to develop nuclear weapons](dd318eb3-9192-49f9-99c9-b723c2bcb5b8.md) · *ft*
+- [Is the ECB really that much of an outlier?](c8247504-46e1-4ab9-ad34-1c4af1522ff9.md) · *alphaville*
+- [Novak Djokovic to be deported from Australia](6af906a3-033a-448e-b415-1a2c981cc58f.md) · *ft*
+- [China’s business crackdown threatens growth and innovation](e4df19e8-7247-4086-9f86-5364df06c145.md) · *ft*
+- [Pfizer and BioNTech team up to develop mRNA-based shingles vaccine](e7b337f3-024a-42bd-856d-a827fb15ebea.md) · *ft*
+- [China Mobile: one of the safer calls among local companies](d114838e-16e0-48bc-beaa-e6e73ea5dc11.md) · *lex*
+- [ETFs/rebalancing costs: any hidden investor charges can be avoided](81c4219e-1f8c-4803-88d3-81afb2711246.md) · *markets* (equities, lex)
+- [Pre-departure Covid tests for travellers to England scrapped](02040429-d55d-4557-98da-eb815240f444.md) · *ft*
+- [Tories are wondering what happened to the Brexit they promised](a2c83867-6f30-49c8-ba27-3eea5e1271f6.md) · *ft*
+- [Taiwan to support Lithuania with $200m fund after dispute with China](c4ce76f9-fe3f-4db6-aefa-1163a11b09a5.md) · *ft*
+- [Gillian Wearing at the Guggenheim — a core of molten narcissism](b52d311a-2d72-4f63-81a6-50c2d219cb52.md) · *ft*
+- [Emotional by Leonard Mlodinow — more than a feeling](ba110a1d-5505-4964-977f-fb20fe7b9035.md) · *ft*
+- [Fortum/Uniper: bailout could hinder green investment plan](bb9cf9e6-3f20-46cc-a6fd-9d95e3b0e85a.md) · *lex*
+- [Would you sleep easier in a vegan bed?](d3df9428-7276-40e7-af3d-0a65b34c72cf.md) · *ft*
+- [UK energy crisis needs fighting on multiple fronts](c8523679-15a8-4006-9dc8-e68e63353800.md) · *ft*
+- [How to avert another US Capitol siege](e047fb83-c9ae-4ca4-af14-77bf8f64fee7.md) · *ft-view*
+- [Chicago closes schools after teachers vote against return to classroom](e9c0eed1-be4f-4dbe-b4f4-a0b0cfd11147.md) · *ft*
+- [Matt Damon’s crypto ad is more than just cringeworthy](3fac474e-aa34-439a-8bdb-32b576fe2687.md) · *markets*
+- [Uncertainty clouds outlook for 2022](bfaffa4f-423d-42bd-abf1-7bb3ffb8e193.md) · *ft*
+- [Beyond Meat: faux fried chicken lacks sizzle](c89bd996-69c8-4ba3-b7df-d237f717e5fe.md) · *lex*
+- [Mishcon de Reya fined over anti-money laundering failures](842799c6-6c7a-40e4-a9b0-951a181c58ea.md) · *ft*
+- [Immigration bill cause of ‘intense concern’, says Labour peer](e9aa42f8-a988-474a-bbaf-376754cb0cac.md) · *ft*
+- [Business groups press UK government to resolve Covid test shortages](46f2e45a-adc2-4337-bdac-648f315f9a78.md) · *ft*
+- [Fed warns faster rate rises may be needed to tame soaring inflation](35766dd4-7da1-4064-9e60-79a714297c5a.md) · *ft*
+- [Tories applaud Boris Johnson for resisting more Covid restrictions](0422a535-b924-48ee-86b3-12eca7e3decf.md) · *ft*
+- [FirstFT: Biden to blame Trump for Capitol riots in speech on anniversary of attacks](617ce21f-4098-4285-9949-170489bde3e7.md) · *gillian-tett*
+- [Hong Kong faces higher food prices as government tightens pandemic restrictions](f31edc79-f7df-48d7-badf-5d074cb19afd.md) · *ft*
+- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](12b50e4f-1b11-4dfa-97c2-7a81c419eefd.md) · *ft*
+- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](143673b0-0d08-43d8-897a-c6f00009fa6b.md) · *ft*
+- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](2080700e-ebe3-40ef-a779-7d6a026963ca.md) · *ft*
+- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](2865db7c-5996-45fd-9ea7-3ef80bba828d.md) · *ft*
+- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](2be24dd2-0ca6-4ad2-93ea-78db73181bc3.md) · *ft*
+- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](3f816d0f-0288-4ac3-a07f-31b15ca4dfb8.md) · *ft*
+- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](44be2a25-8018-4264-8162-3326903bab0f.md) · *ft*
+- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](481eaeb2-a204-4cf2-8965-8b3428ac8dd0.md) · *ft*
+- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](48e80954-4f6e-46d7-a48a-345e336d535f.md) · *ft*
+- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](71b3444d-3b59-48a9-9423-e27da072005f.md) · *ft*
+- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](763bc803-8a1f-45cf-b007-61b7ae4ceaa7.md) · *ft*
+- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](7ee84fed-0cce-406f-b36f-80f0275ea9e4.md) · *ft*
+- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](802fe0e0-93d9-4b20-86c6-68dab64005da.md) · *ft*
+- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](98b6f1e7-abba-4bdc-8b4e-c2d9736f42eb.md) · *ft*
+- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](a299440c-8308-4b62-93d4-af2f31471e5f.md) · *ft*
+- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](a3358cdc-be25-4a7c-8e51-2dcc99ebcff1.md) · *ft*
+- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](acb10844-95d9-4b1c-8a68-764263f78728.md) · *ft*
+- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](b164a478-db67-469a-a791-8f547e51d653.md) · *ft*
+- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](bd397c29-51d5-48f7-9e99-9bef9e6c67e3.md) · *ft*
+- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](c242aafa-cd33-46d4-a0fd-dc848d90da1d.md) · *ft*
+- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](cc174fef-275f-4887-8281-87a887347a3e.md) · *ft*
+- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](d3ffad0d-7d88-4769-babb-e5e8971471ce.md) · *ft*
+- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](d58da5d6-7557-4b39-b561-8cf9d1afe8ca.md) · *ft*
+- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](de31830f-42ec-4cf5-bf7e-d5ad5bcd5339.md) · *ft*
+- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](ea620c92-7f76-4210-af46-f90566c3287f.md) · *ft*
+- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](f5c5250b-69ab-4b16-9dc0-5a498ea0637e.md) · *ft*
+- [News updates from January 6: Chevron adjusts output at Kazakhstan oilfield, Johnson offers apology over donor messages, Rivian shares fall below IPO price](fa471932-6530-4c54-9fe0-8a0e1fb1e58a.md) · *ft*
+- [Kazakhs shine a light on Putin’s weakness — at the worst possible time](aab644cd-f8e9-4351-9147-c699eae1e896.md) · *ft*

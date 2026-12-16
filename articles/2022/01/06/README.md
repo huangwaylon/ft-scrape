@@ -1,0 +1,112 @@
+# 2022-01-06
+
+108 articles · [January 2022](../README.md)
+
+- [Letter: If Gaelic is near extinction, governments are to blame](4acfd3f3-2f89-464d-8217-0920f6fdef2f.md) · *ft*
+- [Letter: Reform is needed to tighten SEC rules on insider share trading](d6e635ab-3158-430f-9021-551145807eb1.md) · *ft*
+- [North-south divide emerges as UK electric vehicle sales hit record high](1054442f-f2d3-403c-8965-cec325cb5e08.md) · *ft*
+- [Stable job market is ‘mixed blessing’ for UK workers](703d8b25-9317-43bb-841a-4a1a8ff6ecd0.md) · *technology*
+- [Farm subsidy reform in England aiming to return land to nature](c672024f-c0e9-41a6-8bdd-5e5bdc78e6d2.md) · *ft*
+- [Toshiba’s second-biggest shareholder calls for EGM to fight separation plan](7f24170b-c169-408b-8222-6158aa8fd2f5.md) · *technology*
+- [Letter: Symptomless medical staff can man Nightingale wards](b20cecb1-b5d9-433e-a6b4-f452763d2e69.md) · *ft*
+- [Letter: For Putin, suzerainty over eastern Europe is key aim](e6378d26-fdca-4fa7-bd37-c7e574d809f0.md) · *ft*
+- [Why modern managers are reviving old-school staff handbooks](b69d4fb7-9b6b-4507-bb0e-ac9a02de37ba.md) · *ft*
+- [China rushes to develop mRNA vaccine as doubts grow over local jabs](5213b69e-607c-4121-8668-9f9302eb390d.md) · *ft*
+- [Seven new super-shoes](514c3caa-05e9-49d1-b0f1-f502fcffffb6.md) · *ft*
+- [The fast and the curious: the rise of the running club](9a777a67-8d8e-40c5-a03b-286ceab99aa7.md) · *ft*
+- [Corporate America after the Capitol insurrection](29cb9ba2-677d-42d5-bf23-1d07f889b024.md) · *ft*
+- [Cost of neutralising carbon emissions soars as demand escalates](29565f44-ba71-4a44-8e84-d1e421ddb958.md) · *ft*
+- [Curtain up on 2022 — an enticing year for theatre](044c68fa-063f-4b87-a392-8c02ce1eabf3.md) · *ft*
+- [Battle for dominance heats up in cryptocurrency trading](b2ef8b06-bfeb-4f02-ac6d-a17676d01839.md) · *markets*
+- [Corporate America after the Capitol insurrection](31290819-a321-496e-a995-4281198ec453.md) · *ft*
+- [Anselm Kiefer: an act of remembrance](f6ac3914-a0e0-462c-af2e-48b598724314.md) · *ft*
+- [Putin faces judgment call on allies over gas supplies](571e69e4-e75f-4cca-a6a5-ee8eec090c1d.md) · *markets*
+- [Spider-Man a hit for cinemas but the web is still the future](4f41e4e4-4e5c-4ad4-a99f-48a90695ff5b.md) · *ft*
+- [Three-quarters of stockpickers lagged US market last year](d1f96d83-1a72-47d7-a4af-2483bd49b024.md) · *markets*
+- [How Democrats failed to galvanise voters in year since January 6 riots](bd5b5bc1-ff03-4ce0-94f7-a7ea4d50a633.md) · *ft*
+- [How to stand up to your bullying inbox](f4c9f878-0b66-4d7c-a452-7967f29c6854.md) · *ft*
+- [China’s economy: the fallout from the Evergrande crisis](13476bf7-a519-427c-afd8-06e5579539d8.md) · *ft*
+- [Sudan’s painful struggle for democracy](c2a23023-df6b-49ed-af06-149bb0b35237.md) · *ft*
+- [EU fight over carbon allowances sharpens ahead of new tax talks](514776c1-3406-4a5f-8146-e018846151ed.md) · *ft*
+- [US tech shares swing as investors assess Fed minutes and mixed data](76bd2194-ccf4-4029-b527-6d56d6c8465c.md) · *markets* (equities)
+- [Prison drama meets workplace comedy in Screw](2aac412f-4cc7-4e0c-b77e-31ffc6a93970.md) · *ft*
+- [Next predicts record profit but warns on inflation](94ee47d6-d6b8-46c8-a8c3-ab53ef7522d2.md) · *ft*
+- [Covid vaccine makers face investor pressure over global access](948196b8-27c7-4dec-996b-c5a1587c6676.md) · *markets*
+- [North Korea tests hypersonic missile in snub to Seoul’s peace overtures](f69e4896-379d-47f8-a6b2-d0c1ccda9e92.md) · *technology*
+- [Next pushes up profit forecast after strong Christmas trading](69063d3d-4678-4637-b792-7621473db6e8.md) · *ft*
+- [Novak Djokovic seeks injunction against deportation from Australia](f00bfa20-f4a6-4f98-8951-2dc9ae3fc6c4.md) · *ft*
+- [Société Générale makes €4.9bn bet on car leasing boom](2ed7afdc-8f40-409c-abbf-e65fdccf3f56.md) · *ft*
+- [Greggs appoints Roisin Currie as new chief executive](2ffe5f17-4684-4d93-aab6-1a16fd2ecb83.md) · *ft*
+- [Record $14bn flowed into crime-linked crypto wallets in 2021](3c171512-7c58-4dc9-950f-28e2f75b03d9.md) · *markets*
+- [Vietnam’s VinFast to go all-electric in push to become global automaker](d2c2eedf-58d0-4d84-8a95-3b181adb48a0.md) · *technology*
+- [Canada defends oil sands despite pursuing emissions cuts](7e2688b8-86bb-4bf3-a285-6f1f3bbc4547.md) · *markets*
+- [Joe Biden blames Donald Trump for Capitol riots on January 6 anniversary](040b32a0-7a6e-4477-9ba8-3251a2b4cd67.md) · *ft*
+- [Hospital officials in China’s Xi’an sacked for refusing entry to pregnant woman](4c5d3974-e676-4eea-b0c2-1f346b1dba68.md) · *ft*
+- [Media veterans Ben and Justin Smith say their news business is not a quick flip](0aca9648-71b3-4852-be4e-b9c05ef78d4d.md) · *ft*
+- [While we wait for levelling up](7c23d4b3-d7dc-4543-9ef1-c59aa6b11e0d.md) · *ft*
+- [Football’s future is in the metaverse](ee267372-15e6-459c-b786-da605f8d0258.md) · *technology*
+- [Joe Biden’s infrastructure plan rises to China challenge but faces its own](c0dd4f89-b198-4a37-84f5-7ad8402678f1.md) · *ft*
+- [Andy Warhol’s America — are we still in the thick of it?](baf30220-f919-4124-a4eb-c6323bffc7ac.md) · *ft*
+- [Liberals can win the immigration debate](1cf36d93-4e35-4c65-9405-521c98861c28.md) · *ft*
+- [Japan and Australia sign defence pact in face of more assertive China](655d0101-b952-481c-a5bb-503de8ad3fa9.md) · *ft*
+- [Can we make our children sell the family home after we die?](6942d095-02f5-4194-b12c-6138f1661f27.md) · *ft*
+- [Manchester United appoints Richard Arnold as new chief](110f66a6-dbed-4e7e-8338-3ee0b451270d.md) · *ft*
+- [The awkward issue of Biden’s age](7b4b4fdb-fb8b-4556-b614-cff3035b5e07.md) · *ft*
+- [BBC appoints ITN executive as head of news](309e84fb-f7c2-4c28-8c63-c24fa229c439.md) · *ft*
+- [The rotten UK energy market is expensive and difficult to fix](0dc34e5c-1471-4227-9db2-582aa5aa6f96.md) · *ft*
+- [Russian forces arrive in Kazakhstan after president seeks help](5a1294b4-b412-473c-a628-0015ee786cf0.md) · *ft*
+- [Crypto sell-off fuelled by Fed worries wipes out almost $900m of bets](7a974d2a-a880-4518-bdba-3c8987def911.md) · *markets*
+- [Boiling Point — restaurant drama cooks up a storm](0204b614-ffeb-41df-a0ab-ff7f591fc6d8.md) · *ft*
+- [Don’t overcomplicate the rotation](8e915b38-1b29-4d6f-86bf-edefdc04e255.md) · *alphaville* (markets, equities)
+- [Cathie Wood’s flagship Ark fund suffers fresh blow in early 2022](208f8669-de4b-444a-89d0-a6ba6af076e9.md) · *markets* (equities)
+- [Walgreens Boots Alliance lifts forecast on strong sales](75b4cd0f-7ea1-4942-8373-33fd94c752de.md) · *ft*
+- [Kazakhstan/commodities: Russian troops provide cold comfort](c2525967-4b72-4919-bdbb-5dd2be4946c1.md) · *markets* (lex)
+- [The Anomaly by Hervé Le Tellier — playful flight into the unknown](f3016067-4791-46cb-b249-117cb238a227.md) · *ft*
+- [Debut fiction: a showcase of emerging novelists](17e314bb-8ec7-4b2c-9720-b2e766709969.md) · *ft*
+- [UK business confidence takes a sharp hit from Omicron](25951ec3-c4e6-427b-b042-275f139bcb98.md) · *ft*
+- [UK energy/windfall taxes: resist the impulse to tax luck](ff0c91fb-e3e0-48b6-ac45-7085d1dbd830.md) · *markets* (lex)
+- [Clinton calls twice broke deadlock in Good Friday talks, papers reveal](cf05e84c-e241-4b34-8968-913cd03f394c.md) · *ft*
+- [What 2022 holds in store for luxury](2beb415c-156c-4b8b-8384-101a0b13a3d8.md) · *ft*
+- [Scientists identify animals by extracting DNA samples from air](82813534-aa34-400f-8199-917a1fe990b3.md) · *ft*
+- [UK stock market stagnation: income funds are too tiny to be T-Rexes](17c3519e-a5ef-4ef3-82ed-7760898cb66d.md) · *markets* (lex)
+- [The idea of South Africa continues to battle the reality](661afdad-da00-41fd-a944-04b2b4f01bde.md) · *ft*
+- [Germany’s soaring energy prices force government to promise aid](ff33fa0c-91b8-4759-91fd-27a9be07572e.md) · *ft*
+- [Société Générale/LeasePlan: European banks see a road to profits in car leasing](2ea188dd-0d51-4c71-a56e-8ab4d25891fa.md) · *lex*
+- [Hot property: five homes with film connections](03ffc17c-c213-4444-a180-f3f61fac41a8.md) · *ft*
+- [Will Liz Truss pull out the stops this year to get Brexit done finally?](3e7a2e52-7043-422c-ab3a-f535d909fc4b.md) · *ft*
+- [The 355 has a powerhouse line-up of women fighting to save the world](0b592ae8-7547-4545-b379-4461a849ab38.md) · *ft*
+- [Rivian drops below IPO price as Amazon to buy electric vans from rival](7775cdec-f2a3-4681-91a4-60cd285c9895.md) · *ft*
+- [Crypto cannot easily be painted green](c536c040-3a87-4fb8-a9e5-a446c8ff9d3d.md) · *markets* (gillian-tett)
+- [Dr Martens tumbles as Permira offloads shares](1d63af2f-73a7-491c-94df-20abc59ff73b.md) · *markets*
+- [ArcelorMittal bank accounts in Ukraine frozen over tax evasion claims](07df023d-f134-4190-8230-5566bae5662c.md) · *ft*
+- [A teen pilot flies around the world and into the record books](09aec5dc-ab03-4b78-885e-140e03e116b0.md) · *ft*
+- [Banks in talks with UK regulator for proposed loans to energy suppliers](2aa899d8-ac79-4165-b130-fc6d6ef3b184.md) · *ft*
+- [Kazakhstan protests mark end of Nazarbayev era](d6890bbc-5760-44fd-bdcf-dcdafc0fd058.md) · *ft*
+- [FirstFT: Biden blames Trump for Capitol riots](42120f18-37be-4056-8652-2086184968a2.md) · *ft*
+- [Tech start-ups: record funding sets the stage for a busy year of IPOs](b0b3d644-887d-4576-a5b6-808dccccaf77.md) · *markets* (lex, technology)
+- [Correction: Anselm Kiefer](71b33731-9ccc-480c-8291-9dcadbcc4743.md) · *ft*
+- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](028d35c9-4526-45b0-9a9a-ac1d9768335c.md) · *ft*
+- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](15e1f257-9a5a-4702-9c25-44c3743177cb.md) · *ft*
+- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](2214e008-7266-40f0-abfc-c3e56dccd62a.md) · *ft*
+- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](2725168a-7039-4e82-8396-69aec9afe758.md) · *ft*
+- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](39fa95a9-b710-4674-a603-383cdde6bdf9.md) · *ft*
+- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](4b14fd1e-07cf-40ab-9689-b46e78e2bb20.md) · *ft*
+- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](528ce78a-5485-4814-a0ab-38587377c1b7.md) · *ft*
+- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](54d4f9ec-8bed-467c-af6d-8d83b37176c5.md) · *ft*
+- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](56a23b55-b52d-4520-bb16-aec0aa6ad693.md) · *ft*
+- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](6a571eb9-66f6-4e17-a5c2-c19193669342.md) · *ft*
+- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](7018766e-94c2-4af0-9e4a-3ac84b2dc612.md) · *ft*
+- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](7610bfd5-e12f-4b25-833e-a7661b48701c.md) · *ft*
+- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](82a39fe3-078f-4129-8e1c-279cc568383e.md) · *ft*
+- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](8b18e2f6-eb35-450e-9ab5-c0fdcaeedb45.md) · *ft*
+- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](91cf1c35-b7cd-497f-a46f-105d84354fcf.md) · *ft*
+- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](98d825c2-7a72-4747-86b0-30d1b3ed481d.md) · *ft*
+- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](9ccbcbbe-7f63-4edc-a736-13cc67222808.md) · *ft*
+- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](a0af46cc-ced2-4c79-981e-8710e6eef922.md) · *ft*
+- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](a2b53f57-cd42-4816-9953-ec9794d086bd.md) · *ft*
+- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](b457b017-b7ae-40ac-ba2e-1f57905a3897.md) · *ft*
+- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](be3713ee-c900-477a-b1a5-0d6f9d34e583.md) · *ft*
+- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](c6e061d0-af6a-4f0e-ac0d-aa252f1e878e.md) · *ft*
+- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](f66ee680-26c5-49a8-9917-8e5a8f0850d8.md) · *ft*
+- [Live news from January 7: US jobs growth misses forecasts, UK vaccine advisory panel holds fire on second booster, Citi to fire most unvaccinated US employees by January end](f9993000-640f-4171-be75-de4b45857d10.md) · *ft*
+- [Correction: FortemTechnologies](6f88724c-5e7f-422b-b2b7-6b689969c3fd.md) · *ft*

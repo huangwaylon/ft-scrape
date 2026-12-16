@@ -1,0 +1,93 @@
+# 2022-01-12
+
+89 articles · [January 2022](../README.md)
+
+- [Unilever has ‘lost the plot’ by fixating on sustainability, says Terry Smith](7aa44a9a-7fec-4850-8edb-63feee1b837b.md) · *markets*
+- [Letter: Recalling Stalin’s quip about papal divisions](ce28f44e-ecab-4dce-af1e-7aeae634d351.md) · *ft*
+- [Letter: Why not use No 10 ‘jolly’ as a Covid policy test bed?](d787976e-188a-45fe-85d0-4770f5aa4ff1.md) · *ft*
+- [Letter: Adopting healthy lifestyles will ease pressures on NHS](8e180259-18ec-4eb8-b9fd-b66b630500dc.md) · *ft*
+- [Letter: Understanding Moscow’s security concerns is vital](8f24e928-470f-4c31-8c99-cdaec49f53b4.md) · *ft*
+- [FT Crossword: Number 16,990](5f500018-91d6-450e-97f1-ab867add6d17.md) · *ft*
+- [Didi struggles with Hong Kong IPO challenges](7faaa91e-e190-4e98-aeab-f1287aedd21d.md) · *markets* (technology)
+- [Rivian: 1,000 electric vehicles produced, 999,000 to go](3bc03ff6-95b3-434c-9aa2-51cef7db0ad0.md) · *lex*
+- [Letter: Putin sets up talks for failure, to justify incursion](d67f71d7-5a8e-40f2-9800-ca7ffbf46a3e.md) · *ft*
+- [Beware the lure of false precision in the battle over City regulation](db1ad3c7-db3d-4117-bf30-a76ea27f6001.md) · *markets*
+- [Exhaustion, pride and camaraderie: one London hospital trust’s experience of the pandemic](5b8ff061-3614-46e0-852a-1542bf5aa138.md) · *ft*
+- [The Fed’s Big Shrink](53665abd-79d6-4162-9eb5-803dc52f8099.md) · *technology*
+- [Photographer Jeff Wall takes on the Old Masters](aa875ba0-3422-4346-a1b6-16f787b17b5a.md) · *ft*
+- [The fight over measuring UK inflation](f7221621-2cce-4857-8dd5-3a300fc4caf1.md) · *ft*
+- [Exercise — how it’s changed from the Greeks to today](64000895-8748-4f4f-957a-c5a9601921d3.md) · *ft*
+- [Meme stocks -> crypto -> IPO: Citadel Securities’ new playbook](c94a27d4-af88-4723-b8c0-27667ae6196b.md) · *ft*
+- [Ethiopia’s offer of talks signals breakthrough in Tigrayan conflict](b654f120-01aa-41b1-92e2-f3017b7845bf.md) · *ft*
+- [The mouse they couldn’t kill](ca8f9564-093b-4422-ba09-d38fdcf82b93.md) · *ft*
+- [Surging real yields blow hole in ‘everything rally’](1a45649a-6de6-4e9b-985a-f51f0a81241e.md) · *markets* (equities)
+- [Houston becomes a magnet for blockbuster US bankruptcies](41c8bfa9-a60b-43a2-917d-323b3ee5e19d.md) · *ft*
+- [BlackRock Asia bond fund scoops three quarters of Singapore ETF flows](60f30a6b-2174-48dc-908c-6fa775fcf614.md) · *markets*
+- [EU green investment labels pose problems for German coalition](0fe39a5b-af01-4757-8398-95c72a27a38c.md) · *ft*
+- [Stock market bargains are coming](315b91aa-dac2-4c0d-b6f0-57e71bbc1c43.md) · *unhedged* (markets, equities)
+- [Novak Djokovic admits Covid breach and ‘error’ on Australian entry forms](ecb79485-f611-444b-b604-154b8738253c.md) · *ft*
+- [Maersk accelerates net zero push in journey to cleaner shipping](080b2b09-9923-4e7d-a264-e149ec118764.md) · *ft*
+- [Chinese port workers jailed in Dalian for Covid breaches](43dde7af-e3e5-4556-b484-e570b85c6f2b.md) · *technology*
+- [Sainsbury’s upgrades profits after strong Christmas](0d709ff5-ee40-4641-859c-60d424e4b5d4.md) · *ft*
+- [Delivery Hero grapples with how to pass on rising rider costs](5a26b046-7a10-48be-b66a-eb69318523cb.md) · *technology*
+- [Record Omicron wave punches a hole in US workforces](8bd87c9c-6bae-44d1-b718-b34554f41c84.md) · *ft*
+- [Covid testing offers a post-pandemic opportunity for healthcare](1e4f36ee-1adc-4708-922c-19ff86ce6343.md) · *ft*
+- [Imagine Dragons: ‘We love the drama, eccentricity and grandiosity’](b5652b36-57f2-481a-948d-a1b5d763cb4f.md) · *ft*
+- [D’fina: pumpkin, quince, bean and barley vegan stew — a Honey & Co recipe](5125876f-51bc-43de-b8b9-838ad0c7a376.md) · *ft*
+- [The cordon sanitaire is a model for future Covid travel rules](b323474f-8b7f-4a01-94ea-6ec62225e93c.md) · *ft*
+- [The Lex Newsletter: make way for the Canadians](3ec18b3b-212e-4ab5-adba-a69633b76898.md) · *lex*
+- [IEA chief accuses Russia of worsening Europe’s gas crisis](668a846e-d589-4810-a390-6d7ff281054a.md) · *markets*
+- [A critic plays King Lear: ‘Enough dishing it out, it’s time to face the music myself’](c67e31a4-53d8-4d33-943e-93531e407488.md) · *ft*
+- [Using trade policy for strategic ends will be harder than Macron thinks](642de0c0-5074-4afb-8a92-7707f1d4df2f.md) · *ft*
+- [Philips shares slide after profit warning and recall extension](94e95bf8-c501-421c-8143-c59964c88c76.md) · *ft*
+- [The Power Law — how venture capital ate the stock market](057ced93-4211-444a-9fcc-1714e1d35c79.md) · *technology*
+- [Checkout.com hits $40bn valuation after funding round](ea5deeec-15d7-469a-bde7-0abdd11f995d.md) · *markets* (technology)
+- [The House brings dark animated tales of home ownership to Netflix](eb35d6f9-2b96-479b-b036-4c5d596bcf83.md) · *ft*
+- [To Paradise, by Hanya Yanagihara — states of identity and dystopia](89d77a96-7029-49d3-a8bf-f268694f541e.md) · *ft*
+- [US judge allows Epstein accuser to pursue lawsuit against Prince Andrew](f0630552-16aa-475e-8e78-2391d324e237.md) · *ft*
+- [Nato offers Russia further talks on arms control](53d64eaa-7303-4321-b09a-6fe0ef5d3272.md) · *ft*
+- [Conquering the Haute Route Alps](491b0d9d-6671-43ae-bd76-2032608f7408.md) · *ft*
+- [Mark Rylance and Tom Morris on the torment of a doctor ahead of his time](932282c3-f5ae-4c66-af2b-6467f5d1a22e.md) · *ft*
+- [Junior KPMG auditor in Carillion case unaware he was doing anything wrong, tribunal hears](fe6d8531-9cb1-4e05-b7b0-ec4b1378527a.md) · *ft*
+- [HR software group Justworks pulls IPO as tech stocks fall](fd21ce14-6ea9-49c9-8593-e818d7a480b2.md) · *markets* (equities, technology)
+- [Satellite group wins legal fight to seize Air India revenues](d1c4cbbc-bddc-4051-9c3a-44ee575d3a1e.md) · *ft*
+- [UK hospitality sector intensifies calls for permanent VAT reduction](03a3f5db-2640-4a19-b9f9-48a5aa06731e.md) · *ft*
+- [Digital services are the new growth model Latin America urgently needs](78e4d52d-3c8c-4651-ae61-de327e2df366.md) · *ft*
+- [US prices rise at fastest rate in 40 years](563578d2-12de-4e5c-bada-90528cd69aaf.md) · *ft*
+- [Nickel hits 10-year high as electric vehicle production ramps up](a3a46090-7d8c-4416-9362-37021f97c67d.md) · *markets*
+- [Mayonnaise with ‘purpose’ rebuke shows discontent Unilever is facing](8feb8f98-c6d9-4288-9ce8-9e68be621a60.md) · *ft*
+- [Arcadia’s unsecured creditors set for modest return](6ff50e94-787a-435b-8c51-0d9e51c12db7.md) · *ft*
+- [Boris Johnson seeks to buy time with mea culpa over Number 10 party](c1dbcbdd-461b-4fdf-a448-b04dd280fbdc.md) · *ft*
+- [Dartmouth College to ‘remove financial barriers’ for low-income foreign applicants](558427f6-a3b3-4289-8a56-88424fe1d328.md) · *ft*
+- [FirstFT: Fed official open to more than three US rate rises this year](cc92031f-5b32-474c-9f34-50e549d1159f.md) · *gillian-tett*
+- [Nigeria lifts Twitter ban after company agrees to conditions](81764d61-6a3a-4914-b6d6-69d56d256b2a.md) · *technology*
+- [Correction: World Bank economic forecasts](d282e056-c08d-44d9-a7cf-74bb20a8f832.md) · *ft*
+- [Correction: 787 Dreamliner](f836a142-556a-409c-abbf-4eba1d065803.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](0ca05549-46b5-432b-bf63-41a717064f19.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](15b3550b-d164-4f9f-be44-596d8677fe4a.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](18d6e993-714f-4329-9b00-3130d88467c2.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](1bea9d76-c321-408b-afe5-610b6bee59bb.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](22c56685-20ff-4d26-a969-017aed54648c.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](2cc9960d-6cb8-43bc-9c52-7971b342a4a7.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](3073e655-8da1-42c9-97c5-fdcd0f0b1b5b.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](359f29b8-a529-4337-bf21-7252f2120961.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](3d89d9ff-6177-4c32-8b48-bf5c683081c5.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](4519c042-0397-406e-ac0c-4da8356cbf78.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](48eec7e4-c918-4ded-ad74-af24ef1535e6.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](4c459721-586c-4744-9586-3062cc06e9f2.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](50f04545-2e52-4408-9688-f14d7f2ce831.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](5cd32b9e-a11a-4d73-98d6-5f2a49fac968.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](6e7f70e9-cda7-48d1-a5a2-f1da4e300473.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](7842177c-1246-4db4-baaf-e69287138cf7.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](7bbc2039-f28e-474d-9187-1ac676a4a079.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](869a2c90-bea9-4175-a9ae-198376d9b053.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](8b57a5c0-6e0e-40e3-82d0-df5a01081d9a.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](8ffc4102-189e-4b79-a95e-b4641d2c1a79.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](a0b7de71-927e-47e3-8561-c8b0d8bb5bab.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](ad270dbe-2271-461f-b2d2-379bf521802f.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](aee4c460-3664-4040-926c-f1c4df375c99.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](b89f6cdc-794b-47b1-b382-b81a98428859.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](bb1d236a-5ea6-41df-bd97-d324413e239b.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](bda04c21-e26e-459b-88da-246170ccee29.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](d1e4fb8a-00c4-46d4-a5b4-ccb87dca8d35.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](d9ae4a54-b51c-43cc-aa25-e257b70bfac1.md) · *ft*

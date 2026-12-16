@@ -1,13 +1,17 @@
 # 2021-12-13
 
-108 articles · [December 2021](../README.md)
+133 articles · [December 2021](../README.md)
 
+- [Letter: How film burnt benefits of peace into mass memory](89327f80-cdac-4c70-8194-75547b110f25.md) · *ft*
 - [Letter: Stay patient with Scottish and Southern Energy stock](5f6ad5a6-b389-4bb9-80f6-df4290f8dd9f.md) · *ft*
 - [Letter: Gehry’s tower hints at a Roman inspiration](baf76e4a-d107-422a-90a4-75a0483a5df0.md) · *ft*
 - [Letter: Belgium’s model can be part of a Ukraine solution](a59c145d-56f4-4b07-8d5d-e6daa9a705c3.md) · *ft*
+- [FT Crossword: Number 16,967](3640766c-7ef7-4c06-8bba-484072a862eb.md) · *ft*
 - [Letter: A commendation from a 68-year-old bitcoin habitué](df8df98a-3f41-4071-aade-124a7af42db0.md) · *ft*
 - [UK government to boost investment in ‘nudge unit’ by selling stake](decdbe01-4c8a-4a16-af39-09d158fd3a37.md) · *technology*
+- [Tax rebates fuel UK film and TV boom](871aedbf-a982-488a-84d4-38c937da46aa.md) · *ft*
 - [Airlines call for UK support after Omicron dents recovery hopes](83fe27b9-03d6-470e-a5ef-ff13fc6348c5.md) · *ft*
+- [Business class: Nappy manufacturers shift focus in China from infants to elderly](4e18e873-ac07-4163-8b8f-49ec2b8f6855.md) · *ft*
 - [Geography class: Deaths mount after ‘unprecedented’ tornadoes devastate parts of US](f524014a-9047-46f8-9a2e-9352b3113669.md) · *ft*
 - [Letter: Is UK joining Poland and Hungary in netherworld?](50a8f341-819b-4e54-b302-307cf0b7e582.md) · *ft*
 - [Letter: Why we should fear the loss of wartime witnesses](de5652a8-1601-438c-941a-d4f89e015b8f.md) · *ft*
@@ -15,6 +19,7 @@
 - [Women hold most non-executive director board seats in UK for first time](a0f21443-1453-4584-8ec3-41b178c7e52d.md) · *ft*
 - [The mundane organisational flaws that can lead to tragedy](a8b8694c-6766-4dda-929c-0c53d61b0ca7.md) · *ft*
 - [Hail to the neckerchief](b3b10913-c5a6-4fc2-8e12-ff6235957b01.md) · *ft*
+- [Fast fashion’s new superpower: Shein](89920a6d-4de7-4e4b-8379-8b3644a4f39d.md) · *markets*
 - [How hybrid learning has changed the art of the possible](ff02a4ac-6254-4770-96b2-42105bc9a773.md) · *ft*
 - [Uncontrolled Spread — Trump’s FDA head on the mishandling of the Covid-19 response](35a72aff-37be-42c9-b7ad-84fb27e62ad0.md) · *ft*
 - [Sinn Fein’s housing policy drives record popularity](e6623a88-3c6b-4da7-9b40-ba4d7716dd1e.md) · *ft*
@@ -25,11 +30,14 @@
 - [World Bank under fire for being ‘missing in action’ on climate change](a3147c81-a356-462a-811b-0a8b939f2488.md) · *ft*
 - [Race and finance: America’s segregated banking sector](e63cbe88-6d46-4119-9067-e10a926c61c2.md) · *ft*
 - [Air freight costs soar to record high](15b44fc9-5f86-4b28-ae05-a3233db13977.md) · *ft*
+- [Fast fashion’s new superpower: Shein](99bcfb02-6de4-4658-9d7f-c210db884fdf.md) · *ft*
 - [Health tech industry learns true value of medical data](d1bfa6d4-cee9-49db-9f79-eaf5ebfebf76.md) · *technology*
 - [Fed to pivot to swift action on inflation in face of rising prices](87f7b192-df7c-4b25-9c3c-6558fecec48b.md) · *ft*
 - [Amazon Prime Video India country head: streaming is driving a TV revolution](ddcfb1eb-f1a5-4815-a895-29e74c755dc2.md) · *technology*
 - [Greensill gave neighbour’s business a taxpayer-backed Covid loan](e5949cdd-52e1-49cd-9cfd-2a2e4d9e272f.md) · *ft*
 - [Shoplifting wave forces US retailers to bulk up security — or just close shop](567180d5-0ff4-474c-9d3c-d0d3264ef8de.md) · *ft*
+- [US small-cap stocks trade at historic discount to corporate titans](a894adff-7ca2-4fdc-bc85-c43bc2c53491.md) · *markets* (equities)
+- [Workers demand gig economy companies explain their algorithms](95e7f150-b0f9-4602-8e5d-76a138b59851.md) · *technology*
 - [Delaware judge sends warning to zealous lawyers](d5a7e86a-a654-4ef0-970c-89788c756a7b.md) · *ft*
 - [Qatar under fire over conditions for migrant workers](7e78b208-6d3f-481b-a03e-8baeb2829ebd.md) · *ft*
 - [Daylight overdrafts must lose their stigma](3f37fa9a-e142-4911-8caa-1f30db363e2e.md) · *ft*
@@ -42,12 +50,15 @@
 - [The Fed is ready. Is the market?](c75fa831-0cc3-498f-976d-4993464bb6b0.md) · *unhedged* (markets)
 - [Alibaba fires female employee who accused superior of sexual assault](61246c65-d2e9-4454-84ab-e41d0106cec5.md) · *technology*
 - [Episode 46](d5b9c289-a7c0-40d6-8d54-35aa2d543d58.md) · *ft*
+- [Japanese business retains confidence ahead of Omicron’s arrival](375aa37a-be30-45d8-ab43-bd257c711bfd.md) · *ft*
 - [Rio Tinto offers to write off $2.3bn Oyu Tolgoi loan](9dcd18f7-6be7-4c50-b5b4-eaa44416ab23.md) · *markets*
 - [Rio Tinto to write off $2.3bn Mongolia loan](e1013a08-42e4-49e0-8002-14f2891d4325.md) · *ft*
 - [Private equity cuts back on China property as Evergrande hits stocks](d7cccaa4-743a-430e-8be4-d60e009029e9.md) · *markets*
 - [David Baddiel puts social networks under the microscope in Social Media, Anger and Us](c80cc221-d61a-40dd-b2ca-5a51f16c7608.md) · *technology*
 - [US stocks slip from record high with focus switching to monetary policy](c27d6715-da22-43d9-907e-de1073fc9e45.md) · *markets* (equities)
+- [Schools digest: Boris Johnson’s problems, Omicron’s puzzles, student competitions](65eac30a-e3a6-4048-85d7-b8c3037f984e.md) · *ft*
 - [UK Omicron infections running at 200,000 a day, says health agency](0a93e2e3-d414-4e3e-9bc7-16b3f9a2da8c.md) · *ft*
+- [SenseTime postpones Hong Kong IPO after US blacklisting](5d7f255f-2c0e-4280-a2cb-e1c83dff6e68.md) · *markets* (technology)
 - [The US is getting serious about tackling corruption](cc7aa2f7-2c3e-468a-bd0b-7c9f1709b0b6.md) · *markets* (ft-view)
 - [Credit Suisse hires former AMP chief to lead wealth management](fa4d2369-7cb4-496f-b098-00d855ec6388.md) · *ft*
 - [Purplebricks faces multimillion pound payout to remedy lettings errors](84fe84d4-e6cd-4145-af33-441e2fc27a17.md) · *ft*
@@ -55,11 +66,13 @@
 - [Taiwan ally Guatemala fends off Beijing overtures](7e22bc8c-31e4-4a4b-a0a1-e29000fdddc6.md) · *ft*
 - [Episode 47](97a8eaaa-59b7-4fcc-97a5-0d8b9d254fcc.md) · *ft*
 - [Can Big Data help fix the supply chain crisis?](53304cce-e3c1-4b94-9fd2-6e09f2e07fae.md) · *technology*
+- [Volvo Cars and Northvolt seek to take $3bn battery venture to US and Asia](42cfe031-fe41-40e7-b2c0-d96eb67556d8.md) · *ft*
 - [Bunge and Cargill linked to soya supply chains with deforestation risk](5c44969c-b3a4-4a47-963a-b0b8300ffb2a.md) · *markets*
 - [Very Meta](3b7692d4-9ecb-482a-97f2-d2daa00ef1ab.md) · *gillian-tett* (technology)
 - [HSBC and Wells Fargo to settle currency trades with blockchain](1a4dcaf5-2b4b-4f0b-8c58-a8fa173f24b3.md) · *markets*
 - [European gas prices rise after German concerns over Nord Stream 2](15a057f2-7647-496d-bcc6-6c4bcb836db6.md) · *markets*
 - [Men of leisure deflated by the great bicycle bubble](e1c1fcf7-9bd9-47ac-abce-d3c1c9159a3e.md) · *alphaville* (markets)
+- [Panasonic: outsourcing TV production is a good decision made too late](3d3cc1f9-5103-4226-96eb-81b5504752c6.md) · *lex* (technology)
 - [French court slashes UBS tax penalty to €1.8bn](3cf322b9-7c11-479e-8d2a-4120b5926d05.md) · *ft*
 - [SoftBank poised to complete first Spac deal with AI robotics company Symbotic](e1da7cbc-5c12-4d82-bfc8-de3d80e4475a.md) · *technology*
 - [Episode 48](6fc6d058-05f0-424d-b384-005b387fbe2f.md) · *ft*
@@ -69,19 +82,24 @@
 - [Alina Ibragimova steams through Shostakovich](a0305664-02a2-45d9-8bd4-771f29132cab.md) · *ft*
 - [Richard Branson gives Virgin Atlantic cash injection as travel outlook darkens](d4e3ed6a-3de8-4fdc-959b-87f145cb2d4a.md) · *ft*
 - [Chess: Carlsen crushes blunder-prone Russian challenger 4-0 in quest for all-time No 1](07b8abbb-208c-4dad-a6e6-9515fab18500.md) · *ft*
+- [Denmark’s former immigration minister sentenced to jail term by impeachment court](7af8447e-4cd6-447d-81a9-7fbe3bdc8941.md) · *technology*
 - [The economic case for migration is clear](4761a61c-400f-4323-afb0-ab1952dfcee1.md) · *ft*
 - [Say on pay: investors remain quiet while CEO rewards jump](f4623a3f-3094-4064-8979-cc697f4fe30d.md) · *markets* (lex)
+- [It’s time for hospitality to embrace a Covid pass](a6604c14-09de-4848-94c2-aa9d41ecd312.md) · *ft*
 - [Seven show-stopping party heels](8e0ca008-66e4-4dd5-9fe7-219a8b803cf9.md) · *ft*
 - [US lobby group picks London’s Aim for IPO](973f7ce0-4df6-4b08-833d-47640277e808.md) · *ft*
 - [Europe’s digital targets are bold, but delivery falls short](1787a81d-69de-468b-81cd-3849bb5ac9a9.md) · *technology*
 - [NatWest fined £265m for money laundering failures](f080cc09-62bc-4898-9814-ee7759d80cd7.md) · *ft*
 - [Boosters are only part of the UK’s answer to Omicron](f6cf1c53-6091-48bc-97a7-cce05cb5bd90.md) · *ft-view*
+- [France goes unicorn hunting](38edfb53-01a7-4526-b927-4925e5d7332a.md) · *markets* (technology)
 - [Supply chain squeeze intensifies in run-up to Christmas](29c44beb-78ad-4621-97d0-9a252dd9878b.md) · *ft*
 - [Private equity: the pie is bigger and so are the slices](b3c0a2fa-755b-48c2-9a57-db605a1ab06a.md) · *markets* (lex)
 - [UK’s 8 biggest lenders pass BoE stress test](1dd8f76a-3bb1-4a2e-9ea1-d49c837bfd4b.md) · *ft*
 - [Harley-Davidson to spin off electric motorcycle division](0d290d5d-2f71-4991-928c-cc4518466f66.md) · *markets*
 - [Open source can be open door for hackers](1b001d9f-c7b0-41bc-aa14-d7cf90a3dfee.md) · *technology*
+- [White House scrambles to salvage $1.75tn Build Back Better bill by Christmas](91c5f083-b783-4293-a007-9802ac9ad1f8.md) · *ft*
 - [Apple faces probe over whether it retaliated against whistleblower](973aae8d-21d9-4e84-8912-ead071c7935d.md) · *technology*
+- [Boris Johnson confronted by business backlash over new Covid rules](4c341e24-5a3c-4410-a3e1-6f8ab6c93003.md) · *ft*
 - [Israel’s NSO Group considering sale or shutdown of Pegasus unit](c3e90890-0a4d-4290-a111-cb37a5b7d502.md) · *technology*
 - [FirstFT: China reports its first case of Omicron](94320618-229b-4f69-8ed2-c7a3d5825f9d.md) · *ft*
 - [Correction: MiniTV](13984ffe-084a-467e-a66f-08d9846cedd6.md) · *ft*
@@ -95,10 +113,16 @@
 - [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](58410d9d-d0fa-4394-86fb-45b4cb1e76e1.md) · *ft*
 - [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](5f7db25d-aa3c-4ce5-a03d-0c0692486652.md) · *ft*
 - [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](62e7d66e-d76e-4c0b-870b-2f326261d1d7.md) · *ft*
+- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](6ed7dd39-17e3-40d4-aeb2-d9802ead2a07.md) · *ft*
+- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](72df88cb-368e-4575-a30c-5e7556d1f240.md) · *ft*
 - [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](74c9b6b2-ba59-4910-99ec-52c21a12cd04.md) · *ft*
+- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](94a71122-c44b-4c9d-b1e0-be1407af1ca8.md) · *ft*
 - [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](989dc07a-79a6-46b8-9ab6-78d5371de054.md) · *ft*
 - [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](98b756c9-19e6-489c-9254-82e4ea0fadeb.md) · *ft*
+- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](9cc07c4f-fd7b-474e-9bb9-949c37fda729.md) · *ft*
 - [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](9cce905d-da72-4a14-88c9-be852440802c.md) · *ft*
+- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](a4c33e4a-06b2-4c20-b167-32855b2aab33.md) · *ft*
+- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](a64ccef1-457a-47bd-92b3-b57b3eeac2ce.md) · *ft*
 - [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](ae6f2aa8-552b-4863-a024-c2543d1f09fd.md) · *ft*
 - [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](b3518001-bbf5-4a21-a852-a35994aa0484.md) · *ft*
 - [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](bd36a000-5375-48a0-ac2a-dc0a168b5c45.md) · *ft*
@@ -108,5 +132,6 @@
 - [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](de299b93-3624-4164-a214-2e7da4f9be1d.md) · *ft*
 - [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](e44bad92-1261-4efe-aef8-2bffad7e4c35.md) · *ft*
 - [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](e4cf4fe9-c754-43a5-9d0e-cbd6a440e02a.md) · *ft*
+- [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](eb988d7b-b1c5-4a2b-abdc-eb23fc62777e.md) · *ft*
 - [News updates from December 14: Boris Johnson hit by big Tory rebellion on Covid restrictions, US Senate votes to lift debt ceiling, France considers tighter rules on UK travellers as Omicron spreads](fe244d85-785e-4ae1-9b4d-22704b976e36.md) · *ft*
 - [Lewis Hamilton comes second in controversial Abu Dhabi F1 ruling](d16f52df-8574-468a-959a-ee083d226ae4.md) · *ft*

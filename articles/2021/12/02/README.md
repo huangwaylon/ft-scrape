@@ -1,101 +1,157 @@
 # 2021-12-02
 
-109 articles · [December 2021](../README.md)
+166 articles · [December 2021](../README.md)
 
 - [Letter: Waive drug firm IP rules before the next pandemic](f3c4b24f-db0e-4290-8cbc-e158d4bb0f93.md) · *ft*
 - [Letter: Banking on productivity can end NHS cash squeeze](b4864435-8a03-42cb-954c-80a98eef60bf.md) · *martin-wolf*
+- [Letter: Humans and machines should both up their game](84cc9862-8f0c-4cec-b827-2332e90d80c8.md) · *ft*
 - [FT Crossword: Number 16,958](fac62b97-407b-45ab-a9de-e366a13e5268.md) · *ft*
 - [Letter: Here’s raising a glass to the cause of bottle recycling](e4edc041-4dc3-4afa-b924-f9dd1ed17250.md) · *ft*
+- [Letter: Give Trump some credit for the vaccine rollout](fbc311d9-629c-4218-a551-d4d1d54167b6.md) · *ft*
 - [Letter: Turkey must restore democracy to halt its economy’s decline](e38910c7-14c9-419a-b6d4-e8628df89f58.md) · *ft*
 - [China’s rising vulnerability to foreign investors](7a1cbb0e-ab57-4092-ba33-b231fc1b1783.md) · *markets* (equities)
 - [30,000 homes without power in wake of Storm Arwen](887967fc-bbf5-436c-be62-2e2e51ef080a.md) · *ft*
 - [Laos to open Chinese-built railway amid fears of Beijing’s influence](822dfa7f-3ca6-4b0f-a6e8-ddef820b404e.md) · *ft*
+- [State aid helped 56% of EU businesses during the pandemic](e87df763-2a39-47c0-a1c9-6ef3047ed80e.md) · *ft*
+- [Labour and Lib Dems forge informal by-election pact to exploit sleaze scandal](3829c28d-997c-4b8b-a2ca-fd3fb8977f81.md) · *ft*
 - [Are remote workers really plugged into company culture?](e241f776-0e3d-403a-9462-df017af7edd2.md) · *ft*
 - [Hedge funds wage pandemic battle for top traders](241505c0-daf8-4ea7-b727-b0ba774c00fa.md) · *markets*
 - [The super-prime rent race in London](c3766525-a9e8-4a73-872e-ab2e1db53374.md) · *ft*
 - [Collecting: the blooming market for Dutch floral paintings](19c0a882-c567-4b15-b46d-fe63fcfc5e42.md) · *ft*
 - [Iran’s looming water crisis](c924166b-3e41-49f2-aeea-80dee5cb6cc1.md) · *ft*
+- [Is Russia on the brink of war with Ukraine?](f8059e40-7e47-4faa-8f35-b941226696e2.md) · *ft*
+- [Jump in Covid infections pounds eurozone consumer activity](11a26d24-621f-485d-84bc-606b37960c4f.md) · *ft*
+- [Petrol prices bruise car drivers in US gig economy](68aa98ee-14eb-48c6-a5bc-f003181eafc2.md) · *markets* (technology)
 - [Phoenix urges solvency reforms to unleash £50bn for UK economy](8d4cddf2-8044-4e8a-a36e-7df2346a54cc.md) · *markets*
 - [Bad blood as Holmes takes stand in Theranos trial](192d4789-9a3a-400e-be71-0adefd5c4ff5.md) · *ft*
 - [While the Sun Shines — Rattigan’s wartime farce brings light relief to the London stage](3238c573-8672-44f4-870c-f3b9c1cb2d4d.md) · *ft*
+- [Fidelity set to launch physical spot bitcoin ETF](f2a6d440-804e-4e32-93f1-a9ee2bbf0715.md) · *markets*
 - [Letter: A booster jab is the only sensible course of action](c3c93e5e-c9d2-4a0b-b88e-5fdc3d30c54a.md) · *ft*
+- [Netanyahu struggles to plot path back to power in Israel](5e42482f-33ce-4d0d-90c2-a1dd45e57e4b.md) · *ft*
 - [World’s first ‘AI casino’ delayed by technical hitches](8bc5fe03-03b0-4429-807f-60de1ac0293f.md) · *technology*
 - [France: the battle over wind power stirs up the election](29cb5f2b-9b09-49bf-b306-c3a782191f6c.md) · *ft*
+- [Asset managers fail to act on pledges to divest from Brazil over deforestation](a1a221c4-b61f-4ecf-8fdc-830a530d04fe.md) · *markets*
 - [Further reading](b7dcc3ad-bd9e-4c76-bf8f-d05e2876dd64.md) · *alphaville* (markets)
+- [Jay Powell looks past Omicron threat in hawkish pivot on inflation](bbbd46e1-75b3-4882-a2c8-bde7a8df7620.md) · *ft*
 - [World Stock Exchange: 24-hour trade would lift liquidity and cut costs](6b250de1-a05d-4ef7-b0cb-5e0aeaded68d.md) · *markets* (equities, lex)
 - [Master of the Game — Kissinger’s perilous Middle East balancing act](d1bb5705-392c-4bd6-b1da-729148d3d688.md) · *ft*
 - [Gold miners must justify environmental impacts, veteran investor says](0f751580-d576-4840-a5f3-d87d38b44a6e.md) · *markets*
 - [China fights a financial fraud explosion](77f61cf0-5b9d-4ea8-854a-4f220039dcb7.md) · *ft*
+- [Buyers hustle at Art Basel Miami Beach as Covid fears return](3134b3b5-437f-450f-a7cd-0ad3ba2c9cdc.md) · *ft*
+- [Iran’s looming water crisis](79f693ec-50d9-42d0-94af-b8b5d9d8d931.md) · *ft*
 - [Letter: Hong Kong is not suffering a shortage of housing land](7ff7bc46-cc17-4883-af5e-7d99534be5bc.md) · *ft*
 - [Helicopter services in rush for electric air taxi future](61ccb319-2fed-4c79-9465-af7100cf65f3.md) · *technology*
 - [South Korean inflation races to fastest pace in a decade](d1a2a3fc-1ec2-4582-a617-37ebfe62f346.md) · *ft*
 - [Germany follows Italy and Portugal with military vaccination tsar](3b327877-d535-429b-ac04-7d9b36707dbd.md) · *ft*
+- [Episode 23](17b3e8a2-1f6a-4753-99aa-90ab5f4509bc.md) · *ft*
 - [Fear rising](1ff5ad7e-88f7-4182-84d6-3c87277cea3e.md) · *unhedged* (markets, equities)
+- [Europe’s chemicals industry warns on threat from EU plans](4aa2d3e3-5888-4952-8349-aad0913b3ef3.md) · *ft*
 - [GSK says early data suggest its Covid drug is effective against Omicron](e7538b0e-3f94-491d-ab1c-5fcb234f71ee.md) · *ft*
 - [China’s test of hypersonic weapon raised regional tensions, says US defence chief](9156f354-973c-44e5-ac63-efeb3f802eea.md) · *ft*
 - [Is Russia on the brink of war with Ukraine?](34bb8aee-612e-4b2e-ab59-0d11518e1d82.md) · *ft*
+- [Wall Street advances as Omicron concerns drive choppy trading](5b8ab241-09d9-4435-996f-ec2c708fbc6e.md) · *markets* (equities)
+- [Rothermeres raise their Daily Mail bid](7cf38a50-2aba-45b4-a348-6b28d2ebc37f.md) · *ft*
 - [Thai conglomerate in advanced talks to buy Selfridges](d7049d60-aa7a-465f-9aee-418c14495db3.md) · *ft*
 - [UBS chief Ralph Hamers signals global digital wealth push](1ccf37b6-8128-46d2-8059-11e34f8f83c1.md) · *ft*
 - [Rothermere sweetens bid to take Daily Mail publisher private](d2959527-f876-46e9-a22f-6d7959940760.md) · *ft*
+- [BBC1’s You Don’t Know Me — a tense drama dampened by a daft set-up](9ed696b2-380d-48c2-9664-b811ec7e38dd.md) · *ft*
 - [Biden announces free rapid tests in bid to curb spread of Omicron variant](47b77271-b9eb-479f-b43b-e11266578018.md) · *ft*
+- [Germany’s new government offers more than meets the eye](38a72407-ca28-4db9-83ce-0ddc68a74676.md) · *ft*
 - [Rocky Mountain high prices: homebuyers priced out of Aspen head to Basalt](b503f8c8-6e58-4d52-b357-0605b6dc55cd.md) · *ft*
+- [Episode 26](739a6e9f-471d-4385-982d-b937d0f2faa1.md) · *ft*
+- [Has Berlin got a Green light to get tough on Beijing?](a528cc8e-42ef-45a5-80a1-b69f4e48401a.md) · *ft*
+- [Russia’s anti-satellite test is a wake-up call to mankind](01e1961b-ca40-41b9-b10d-e8107b641550.md) · *ft*
+- [Whitney Museum show of female abstract artists misses the mark](50db2844-cdc2-443c-a1e9-7bb930ce22c1.md) · *ft*
+- [Gig economy drivers feel the petrol price pain](f69ed9c0-0897-4164-8b1e-bb398178975f.md) · *markets*
 - [Goldman asset management arm takes tough stance on companies’ board diversity](198da1f9-25cb-4c46-9e7b-856147de207c.md) · *markets*
+- [Abrdn seals £1.5bn Interactive Investor deal in retail push](2ad0c7df-e272-4b7a-aaba-2df85a991627.md) · *markets*
+- [Grab shares fall sharply after world’s biggest Spac deal](cc605355-3f3e-44d9-ac70-32cc8dd7407a.md) · *technology*
 - [Green groups criticise England’s new farming subsidies for lacking ambition](329a43b8-1115-47c6-b9ad-9ccdf81c43e4.md) · *ft*
 - [HSBC chief warns post-Brexit fragmentation could raise costs](2a0164c6-9c76-4bb9-aacb-50c72d10167f.md) · *ft*
 - [Poland and Hungary suffer setback in legal challenge to EU’s rule of law](adac5ff6-a1d3-4f49-98b3-6f4bd9ee22b1.md) · *ft*
 - [America’s historic missed chance on Covid](aba0683d-6d1c-4f27-92a7-2cbbb8841a20.md) · *ft*
 - [Kaisa: woes mean rare opportunity for Hong Kong developers](bb0d6655-869f-4e3e-beb9-ef4918cdd6e6.md) · *markets* (lex)
+- [Square: Blockheads](719f9467-a266-48a9-a022-ed4abe397e45.md) · *alphaville* (technology)
+- [Tech regulators need to move fast and mend things](e2acbe8e-bf82-4f3b-9b9b-06f0c1735b5d.md) · *technology*
 - [Omicron case with no known travel link detected in England](6d906908-dc4f-466d-a171-7e0f513ae06f.md) · *ft*
 - [The Books of Jacob by Olga Tokarczuk — a messianic marvel](a3f020ba-58e2-4b7c-86f3-74ff9f35ffa3.md) · *ft*
 - [Brazil enters recession as inflation grips economy](acd9b444-f085-4938-8f9c-d9d1057de9b7.md) · *ft*
 - [Opec+ sticks with oil supply increase after US overture to Saudi Arabia](ef94213b-4b7f-44de-903e-1b48d35213ab.md) · *markets*
+- [Chess: five draws in $2m world title series as champion and challenger trade memory banks](8beac211-9fbd-4d76-a728-b1937403ccf9.md) · *ft*
 - [UK household wealth reaches record high despite economic hit from Covid](c18e023d-1868-4323-9c85-82d02e31cd3b.md) · *ft*
 - [Contract bridge: vertiginous first contract in tournament challenges declarer’s judgement](e82b44c8-1e15-4c0f-9428-bbf425cc12d3.md) · *ft*
 - [Central banks do not have the luxury of time in tackling inflation](af7e1cfd-6fb4-4810-aeb7-01a32e858202.md) · *ft*
 - [The World According to Colour by James Fox — cultural filters](5890c601-8055-44ea-a71b-e45aeeb1a679.md) · *ft*
+- [Episode 27](3c1a5021-4023-471f-8c91-097940e4c7c0.md) · *ft*
 - [Insurers/Solvency II: relaxing rules will not enhance competitiveness](45e97ab7-308c-4b0b-87f7-16f8c31d387b.md) · *markets* (lex)
 - [Bond market flashes warning sign over global economic growth](056c2bb6-1ba7-46ad-ab43-e5b21e1c379d.md) · *markets*
 - [Finance minister’s exit cements Erdogan’s grip on Turkish economy](e741e7a1-4abe-4c8d-a4d3-aab70b035a05.md) · *ft*
+- [CD&R delays plan to raise £6.6bn debt to fund Morrisons buyout](57b0c02b-9c19-4c9a-8bb8-7a3919d9bb3a.md) · *markets*
 - [Encounter — parasites fall to Earth in a grisly sci-fi thriller](664bbe3d-b36a-44fc-a697-beb33226cb4b.md) · *ft*
 - [Silent Night — Keira Knightley stars in a curious Christmas movie](dc5b8e2c-afb6-49d6-a0e3-3208a55a5728.md) · *ft*
+- [C’mon C’mon — Joaquin Phoenix shines as a surrogate parent](87716197-d4b1-4c68-86a8-fdee2128beba.md) · *ft*
 - [Germany moves towards mandatory vaccination and tightens Covid curbs](8fae9488-a66a-4cf3-ba48-49928ceea7f6.md) · *ft*
+- [Partners at mid-tier accountant BDO paid more than at EY](fb77e3a7-f5d6-4c49-8538-4ce61cac4f50.md) · *ft*
 - [Sweeping overhaul of UK listing rules comes into force](9da686a8-15dc-40c7-9fb0-d774e24b04f7.md) · *markets* (equities)
+- [Style: let Anja Rubik show you how to work the core essentials](5a070a41-91d7-4931-86b7-489c4df2efec.md) · *ft*
 - [Hot property: five homes for sale on Australia’s east coast](01bb5c6c-3a5f-41bd-a000-acd256822e7d.md) · *ft*
+- [Rethinking state-aid rules after Brexit](716dd066-2ebc-4a06-996b-27ab7bc47d66.md) · *ft*
+- [DMGT: sweetened deal will leave a bitter aftertaste](ad167813-7b9f-4bcf-9cdc-ae7555475d83.md) · *lex*
 - [Angels angered as lobbyists shape Biden’s tax reforms](b60ff0a8-bc7b-4ffe-aed3-70623b4fc09e.md) · *gillian-tett*
 - [EU fines banks €344m in forex trading probe](dbc8db80-071e-4130-8657-b08bc9845e77.md) · *markets*
+- [Hunting has become a rare point of consensus for French politicians](e52bec06-7c1b-4a21-8643-52d59acd7bce.md) · *ft*
+- [Congress votes to avert US government shutdown](a9cbd58a-1aa5-4746-aaaa-15f4d2bd465c.md) · *ft*
 - [US and Russia trade threats over Ukraine in heated meeting](2a567d8b-c13c-4f9c-b12e-3a49cdc34365.md) · *ft*
+- [UK watchdog’s bite of Facebook leaves a mark](788153d1-bbf1-41e2-9844-a2a364063093.md) · *ft-view* (technology)
 - [SoftBank and celebrity investors back Christian app in $40m funding round](99e03179-83f7-47ff-a77f-4915e552a671.md) · *technology*
 - [Every company may soon be a cloud company](ee75a86e-259f-4a7b-a4dc-516ca14fb7bd.md) · *technology*
 - [Why criticism of regulators on Seedrs US buyout is overdone](1beb60bb-75e4-4c58-8aa2-4f2cfd8cf312.md) · *markets* (technology)
 - [Voters dump Barnier and Bertrand in French conservative party primary](c0c94b71-b3de-44e4-90c6-78a03c6ef83f.md) · *ft*
 - [Fed official Randy Quarles’ parting shot: first Covid stimulus, then ‘colonisation of Mars’](86d832a8-b9d3-4e65-ac8d-148ce60ee638.md) · *ft*
 - [United warns Omicron is threat to transatlantic flights](f0c0e9c5-54bf-49f3-a97f-50ddd982cbc4.md) · *ft*
+- [Credit Suisse chair pledges to overhaul bankers’ pay](2573a6c2-284b-477a-a25d-8ceaa0b5c80b.md) · *ft*
 - [Iran plays a dangerous game in nuclear talks](97f62e45-39b9-4126-b2a7-8b190703a531.md) · *ft-view*
+- [Austria’s former chancellor Kurz quits politics after corruption probe](3db30e0f-f76a-446c-840f-584b05feca5c.md) · *ft*
 - [Glencore defends coal rundown strategy as right for the world](81696e63-38c5-4454-8a03-8a92fdc4ca5a.md) · *markets*
 - [Labour demands inquiry into Downing Street parties](e54d3fcb-8547-4af2-aca0-d1382e4497fd.md) · *ft*
+- [Olaf Scholz eyes Joachim Nagel to run Germany’s Bundesbank](689a7791-1129-4cf7-8646-6f8af8715a95.md) · *ft*
 - [Belarus hit by sanctions as west responds to migrant crisis on EU border](e963dc74-57ce-4555-89a3-9ef5ee24e2e3.md) · *ft*
 - [Frederick Barclay faces possible prison term over divorce breach](307f0b81-7cb4-40ce-a88f-c5edbf0aedf4.md) · *ft*
+- [Troops deployed as 15,000 homes still without power six days after Storm Arwen](4fe8b04b-df31-4bf4-90de-13af69e7a06a.md) · *ft*
+- [France says it is up to UK to solve Channel boat migrant crisis](5b56064b-5c2f-4029-a399-7db90f0ec63d.md) · *ft*
 - [Gaddafi’s son given go-ahead to run for Libya presidency](a38a57d5-d3d1-4f6f-8d60-86297f981497.md) · *ft*
 - [Real Madrid and Barcelona seek to thwart CVC’s €2bn La Liga deal](d3d2e2df-e448-438b-93c6-02fe40d48dc7.md) · *markets*
 - [UK rejects US linking of steel tariffs and N Ireland trading rules](c99a20ff-4fa0-41ea-ba4b-b9f2706393cb.md) · *ft*
 - [Dollar stores: the buck stops here](6bb31feb-de24-49b4-a247-cd29773c089d.md) · *lex*
+- [Bond needs more than Q in AI age](88b073ac-2426-41c2-ab01-c7938c93d313.md) · *technology*
 - [Omicron variant linked to much higher rate of Covid reinfection in South Africa](df3738ab-ea2b-438c-96ed-aa7eb75451a2.md) · *ft*
+- [High-yield bonds: reality of fixed-income investing sets in](623d1b90-f700-411c-ac21-4ff4a3a31a38.md) · *markets* (lex)
 - [US regulator sues to stop Nvidia’s acquisition of Arm](ba37d061-cd26-47c0-9ff9-1fe8257ee8e2.md) · *technology*
+- [Shell pulls out of Cambo oil project in UK’s North Sea](8dd5e6d2-602a-4fcc-8cc2-2db6845b500d.md) · *markets*
 - [FirstFT: China’s Didi Chuxing pulls its New York listing](f74f594b-102d-4814-bd83-4220e7e1c45e.md) · *gillian-tett*
 - [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](0e8cea1f-38b7-4ef7-88bc-89c017536bed.md) · *ft*
 - [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](1d012d7f-b1b6-4ee6-ae8f-82399cc2975e.md) · *ft*
+- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](1e28e3ac-1d34-48f6-9ae7-13a72225a471.md) · *ft*
 - [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](1faea860-dcec-4bdb-9a3d-155fd406ab47.md) · *ft*
+- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](2495792c-73f9-4903-abd5-a5f442f19176.md) · *ft*
 - [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](2e0b38fa-145f-432d-b42d-00fd438f7f1f.md) · *ft*
 - [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](2e6dcd9a-c175-448a-99d5-058013fe15ae.md) · *ft*
 - [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](3d9b9baf-8822-49ea-a25b-1d390d4972cc.md) · *ft*
 - [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](447c9fe5-6e94-4309-8be4-ff60169caaad.md) · *ft*
+- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](4990100d-15c5-442a-b929-624f3c7f9a08.md) · *ft*
 - [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](4e096e51-3f20-44bd-805f-a30646873c31.md) · *ft*
 - [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](5274fc3f-3e7f-495f-ae51-4e09c2df16ad.md) · *ft*
 - [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](6267d2e2-8001-467b-a212-e4126962b06a.md) · *ft*
 - [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](6cc1faf9-c396-40da-a709-ab9334d9e9c2.md) · *ft*
 - [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](8dc5e1fe-ca0e-41dd-9836-8ae434496452.md) · *ft*
+- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](90e3ba36-b65e-4e66-bb66-36454417803b.md) · *ft*
+- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](97207d23-d003-435b-b800-9ad428abad4f.md) · *ft*
 - [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](9a99f091-ebde-434c-afc0-410f3dd6e43b.md) · *ft*
+- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](9d91efc7-c4c0-4a53-b1de-91c1fadfd09f.md) · *ft*
 - [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](a4dfdd1f-909d-4cbf-9cf3-5c341563f39d.md) · *ft*
+- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](a7650d29-e911-4e6d-b1d0-0dd0b447a433.md) · *ft*
+- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](a7b57c9f-98dd-45ab-aaac-733bcf0fb55e.md) · *ft*
+- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](b39a4a86-e6eb-4ebb-b426-c3fbe99cceeb.md) · *ft*
 - [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](b65dd0ff-47c5-4406-92c9-7d87d76e90c7.md) · *ft*
 - [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](bd2fbd3b-12a4-4968-a48d-9b3cb2a2b228.md) · *ft*
 - [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](bd982030-1739-4c2a-991c-715cc2853872.md) · *ft*
@@ -106,6 +162,7 @@
 - [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](e8c6112b-cc73-4d83-973b-badcc102325c.md) · *ft*
 - [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](ea0cdcd8-9b01-4040-9b8e-541b0c8a2c90.md) · *ft*
 - [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](eff3d442-f4ba-4976-92be-46106f968e40.md) · *ft*
+- [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](f5be38eb-ee57-41a5-a533-8bb8ad05f3ea.md) · *ft*
 - [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](f6142e3e-5d7a-4cfb-8df9-0e645c46ead7.md) · *ft*
 - [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](f82ff0a4-ac58-45e6-9566-06baa706aae2.md) · *ft*
 - [News updates from December 3: Evergrande summoned by Chinese officials, Twitter chief announces leadership reshuffle, US jobs growth slows sharply in November](fa6ac7f0-7dd5-4d97-85ca-f857c0b0237c.md) · *ft*

@@ -1,8 +1,9 @@
 # 2021-12-06
 
-124 articles · [December 2021](../README.md)
+154 articles · [December 2021](../README.md)
 
 - [Letter: All PMs like to feign a football club affiliation](687ef6b9-81d2-4a24-8ed7-9b04b34e178d.md) · *ft*
+- [Correction: Akademik Lomonosov](df0f8c37-83de-460a-9efb-519af08f1637.md) · *ft*
 - [Letter: Memo to Starmer: a Karl Marx beard worked for me](6d52da8c-f656-4abb-a086-7d676d3d9f2c.md) · *ft*
 - [Letter: What happens when China becomes more powerful?](0eb364b7-f6b7-40c1-8b9c-136a10e4d382.md) · *ft*
 - [Letter: Farming salmon is as cruel as keeping battery hens](8a806343-3b70-403f-8015-3ec004ff278d.md) · *ft*
@@ -10,16 +11,24 @@
 - [FT Crossword: Number 16,961](ab942ee2-1675-4ada-b577-4019d9f13207.md) · *ft*
 - [Letter: Mutuals should remember they are public benefit corporations](0b54ca2f-1ef3-4784-81d1-9120aea08efc.md) · *ft*
 - [UK to trial ‘smart’ customs border to reduce post-Brexit trade frictions](6a3aa0ac-58f2-42b7-b5f4-c556bbccfed0.md) · *ft*
+- [Boris Johnson seeks to tackle middle-class drug users](bfa779a1-2091-4fb8-b472-b3e8c328d759.md) · *ft*
+- [Honduras becomes new front in US-China struggle over Taiwan](e6525fbc-d4df-42e2-a4ca-5dc3d86acd39.md) · *ft*
 - [South-east Asian telecoms merge into mega-groups to invest in 5G](526743e5-ce7d-40c8-9b31-7308d529d06b.md) · *ft*
 - [Bank of England unlikely to raise interest rates this month, say economists](8ad79136-0e19-476c-a626-bf53b8f4b1e8.md) · *ft*
 - [UK accounting bosses say flexible work does not affect audit quality](2b5ac43f-bded-4e90-89f2-28e9746e74ae.md) · *ft*
+- [London developers target old offices at risk of becoming stranded assets](ce5e487f-00d3-49d3-bdd0-a9e349f199e0.md) · *ft*
+- [Courtney Love explains why you’ve got to do the math](bb5c8144-991b-46c1-82a2-7cd579a9ad36.md) · *ft*
+- [The Tesla-financial complex](afe0ba78-dd8a-4e06-9ce3-76d59990e5f0.md) · *markets* (equities)
 - [European auto suppliers warn shift to electric would put 500,000 jobs at risk](1e0040c9-aab2-4881-828b-e992f23a9f3e.md) · *ft*
 - [The Heavyweight podcast takes a turn for the dark](150b9522-ecf6-48aa-bcac-8d819c18f12e.md) · *ft*
+- [‘Fallujah Land’: Iraq’s Anbar province rebuilds after Isis](c1524f45-96ee-4323-bacf-9dd80d3287bb.md) · *ft*
 - [Investor activism in Europe to enter ‘golden age’](34e08494-e8a1-4ca1-91eb-0c3ccf5d9206.md) · *ft*
+- [Letter: Basque region’s political continuity has been key](bd131cc0-db06-4b02-833b-5e0949641b23.md) · *martin-wolf*
 - [China is faltering, but the world is not feeling the effects](1d37822a-bef3-4f03-ada8-93e66e699b29.md) · *ft*
 - [Olaf Scholz plots a way round Germany’s debt rules](7f035d83-a85f-4a42-b81c-0d61af37e4fa.md) · *ft*
 - [Olivia Colman and David Thewlis excel as benign-looking killers in Landscapers](1d6d8ccf-8fcf-48f9-b9df-28f62f879775.md) · *ft*
 - [Flurry of corporate deals between Israel and UAE boosts optimism](3d7d94ae-b491-46cd-a82c-6e7529c9ee5e.md) · *ft*
+- [Less is more — London art dealer Pilar Ordovas celebrates 10 years in business](e9c9b504-e152-4862-ad1d-86563e94c273.md) · *ft*
 - [Genre round-up: the best in new science fiction](6f8a28cd-4b06-48a2-b781-ba4586f2a82e.md) · *ft*
 - [Investigating Facebook: a fractious relationship with academia](1f409239-9e4a-4988-b6fa-cad4dbe7c344.md) · *technology*
 - [Confidence matters for new managers](37676239-9c5b-4d45-bcae-83a3683f4af1.md) · *ft*
@@ -28,6 +37,7 @@
 - [The ‘Tesla-financial complex’](6842cbfd-af06-459d-80cb-e62f68db910c.md) · *ft*
 - [SoftBank shares fall as value of portfolio companies plummets](7033ca79-fcf1-45c0-b6ef-2a57df29277e.md) · *markets* (equities, technology)
 - [Alibaba finance chief to step down in company restructuring](958306c2-cfa8-4935-a1aa-fb9764889bf4.md) · *technology*
+- [The $57bn+ hedge fund at the nexus of the war for talent](b8b0736d-02c6-4459-8234-233a479c2892.md) · *ft*
 - [‘Green banks’ target the funding gap for New York energy start-ups](23996b71-087f-4fd3-ad00-ec6f8808aa80.md) · *ft*
 - [Electric and hybrid trains power ahead to cut emissions](10c9618c-72d7-4b83-98e4-3c27f96bc07a.md) · *ft*
 - [In charts: Global progress on energy efficiency](48ca7821-3503-43b4-b5b2-8245d1afe84e.md) · *ft*
@@ -42,9 +52,11 @@
 - [European investors use ETFs to pile into US equities](90711d65-c52d-4c41-81e2-e26d9dc2d705.md) · *markets* (equities)
 - [City stalwart and Ted Baker chair John Barton dies](7114c05a-e1b8-441c-857e-a65eff728277.md) · *ft*
 - [Travel stocks lead Wall Street higher as markets reassess Omicron risks](80ff536b-6994-4954-9b6d-06c57123e037.md) · *markets* (equities)
+- [Aung San Suu Kyi handed first sentence by Myanmar court](c5ecf698-ff02-439f-b2a7-b25228736ba6.md) · *ft*
 - [Further reading](333baa7b-2b0d-426a-977a-f1a4f33deed8.md) · *alphaville*
 - [Britain’s left needs more than informal pacts](9504edd5-911b-4ac7-8026-23daea028d7b.md) · *ft-view*
 - [Women of 2021](a88927bc-a4f0-414a-8533-9bcd0c419491.md) · *ft*
+- [Evergrande shares tumble as new debt payment deadline looms](b3df27fb-f54d-4680-95cf-3563bdcd2fe4.md) · *ft*
 - [Japan’s Kirin launches Singapore arbitration to exit Myanmar venture](4b8b524b-9dd6-4b18-8aa6-7f8010ad2bf2.md) · *ft*
 - [The 10 best winter terraces in London](13605d62-1093-443c-a8a3-29ee4a2cdff3.md) · *ft*
 - [Joe Biden turns to spy chief for tricky diplomatic missions](6a04d123-a888-4dc1-8b81-21cdc5fee031.md) · *ft*
@@ -54,9 +66,11 @@
 - [Investors piling on risk are setting themselves up for a fall](32e000cf-c95a-4940-8985-f67ca6170ae8.md) · *markets*
 - [Crypto: definitely not a pyramid scheme](025ea33f-7351-4d86-a1ca-b6c268f5b042.md) · *alphaville* (markets, technology)
 - [Episode 32](7de7fd06-ec9b-4a14-80f5-20a1ac84a981.md) · *ft*
+- [Europe arms itself against the global trade bullies](bd03cb67-cacc-45d8-a56c-37591f709cb6.md) · *ft*
 - [Channel 4’s The Cult of Conspiracy: QAnon — a crash course in the politically unhinged](98639a9c-6f7e-40e1-ab51-ad0de7d959e4.md) · *ft*
 - [The Wolf Age by Tore Skeie — we three Viking kings](512cd6c6-5e21-4ff8-b953-313015ac5e8c.md) · *ft*
 - [Ted Baker chair John Barton dies](1481e837-b47b-4f57-9263-bb0a62e5428c.md) · *ft*
+- [Biden administration to target money laundering in US real estate market](c59b7eed-3b74-4667-9a9d-ab12de8aace6.md) · *markets*
 - [Financial watchdog calls for stricter rules in bond and DeFi markets](3e6f33d1-93b4-4a04-a21e-0318e0159f0a.md) · *markets*
 - [Uber suffers blow as High Court ruling triggers overhaul of London business model](9603fa28-ae26-447c-9768-ed873d3f03bf.md) · *ft*
 - [Public health expert Karl Lauterbach named Germany’s health minister](49fff38a-d9cf-4e9f-9769-21ebbca047cc.md) · *ft*
@@ -66,18 +80,25 @@
 - [UAE spy chief in Iran to improve ties](0ac9f4b2-956e-4f3a-8a52-23e05d979446.md) · *ft*
 - [Imed Alibi and Khalil EPI conjure a frenetic urban soundworld on Frigya](2e198fc4-7009-4b14-9018-d0bc65c8f5fd.md) · *ft*
 - [SEC opens investigation into Tesla on whistleblower claims](84d892f3-1cbb-413e-bc02-69d276328cdd.md) · *alphaville*
+- [Business School Briefing: Top 95 European business schools ranking of 2021](f8570595-c842-42a0-a7a7-4e27d5171257.md) · *ft*
 - [UK builders increase activity as pricing pressures ease](30d79276-9610-45cf-99d8-3218a6a81a0c.md) · *ft*
 - [Grenfell: UK government accused of ‘grotesque abdication of responsibility’](3d7fa93b-874e-4266-9662-64790dbff378.md) · *ft*
+- [UK business investment expected to rebound strongly in 2022](ae65d82f-db70-4763-9d96-65be6fc12ba1.md) · *ft*
 - [Episode 33](8978603d-6fe3-4c8a-bd3d-17d9f374b795.md) · *ft*
 - [Malaria cases and deaths rise following Covid disruption](76d38010-b5b2-4eee-915b-0dea85cebcc5.md) · *ft*
 - [UK’s biggest care home chain paid £4.8m to owners while requesting state aid](44ebb6c9-30fe-4a72-8702-9f3e8b08ced2.md) · *ft*
 - [AG Barr/MOMA: The quiet M&A machine moves on to solids](860d0043-06a3-4906-87dd-51ff03b4ea70.md) · *lex*
 - [UK jobs boom poses inflation risk, Bank of England official warns](3917dc84-5c0e-4fb5-b0bd-1b073677efcf.md) · *ft*
 - [Clarkson: the global shipping forecast is good, becoming moderate](1c38cb2d-f25d-4612-8c95-e5bcf01842b1.md) · *lex*
+- [Saint-Gobain/GCP: green trends will benefit construction materials](f39f2d82-2fd5-4145-b454-60729e6c4a6d.md) · *lex*
 - [SEC investigates electric-car maker Lucid over Spac deal](a981aec7-852f-42f0-a33c-076b15bfca4c.md) · *markets*
+- [Carlos Ghosn brands Nissan ‘visionless’ as electric vehicle plan falls flat](b7dd2398-a338-4fef-ad54-b1272e916651.md) · *ft*
+- [New York City to impose Covid vaccine mandate on all private-sector workers](d47b9c2f-4886-4d67-b3bb-2321d905363a.md) · *ft*
 - [Charity regulator needs to catch up with the times](098355d2-611c-48a6-ba26-74d32add1faf.md) · *ft*
 - [The disaster relief charity bringing food to Ukraine’s refugees](796c1461-4458-4716-919e-d9a0e08124dd.md) · *ft*
 - [Why Shilpa Yarlagadda is running rings around the world](3fe31c0e-70ab-4830-9e2c-d079b111218f.md) · *ft*
+- [Cathie Wood’s Ark Invest slumps as tech bets sour](ec35749e-ed58-4ee8-8580-fd490e7bfd42.md) · *markets* (equities, technology)
+- [US regulators probe Donald Trump’s social media Spac deal](c5daa659-7737-457a-be4a-a260c3dd1d0f.md) · *technology*
 - [The Bank of England should beware the lure of digital currency](96b14a1d-c9ad-4c55-8494-741c9adf8220.md) · *markets*
 - [What a lost decade of education spending means for the economy](3dbbc60e-015d-45ff-8c9f-bf06515af929.md) · *ft*
 - [NYSE reveals sweeping changes to top leadership](8b270aba-c335-4ae6-9afa-3bb573ecb989.md) · *markets*
@@ -85,14 +106,21 @@
 - [Cravath overhauls partner pay structure to end ‘pure lockstep’](5d13a9ba-6e91-4063-9e85-b1b8184f9f4a.md) · *ft*
 - [A fateful call between US and Russian leaders](868774b7-525f-4189-9632-120547e95f61.md) · *ft-view*
 - [Western leaders present united front ahead of Biden-Putin talks on Ukraine](6d2655e2-7c7d-4bbc-91af-035b1a074fb1.md) · *ft*
+- [UK High Court backs Boris Johnson over Priti Patel bullying decision](aeed008f-d4ff-4b86-9c58-71193a86f019.md) · *ft*
 - [Crypto faces an uncertain future in India](0f77a603-fdbf-41b2-83ce-816c63854ada.md) · *markets* (technology)
 - [Trump Spac: Former president needs to reach mainstream acceptance to hit user goals](0b05b809-e1b7-4bf5-83a3-03c170722bac.md) · *lex* (technology)
 - [Saudi Aramco warns of ‘social unrest’ if fossil fuels ditched too quickly](89231064-08d6-49d3-a13e-df8446abfc80.md) · *markets*
+- [Kohl’s: activist wants retailer to try on new look](e4a38167-d24d-49bc-bfc6-78df899f45fe.md) · *lex*
+- [DoorDash and Uber face full-time gigs](d340357b-c011-44af-b2bd-58a442cb50c7.md) · *technology*
 - [Community transmission of Omicron variant confirmed in parts of UK](2f7adefd-3ccd-49fc-9305-202aea6e20d9.md) · *ft*
+- [Tesco faces threat of Christmas strike action by UK distribution staff](c1baeea3-7e29-4c52-aa1c-8ed2568fe305.md) · *ft*
 - [FirstFT: Western leaders unite ahead of Biden-Putin call](39823b6d-7759-4421-8d5c-e24db266a32b.md) · *ft*
+- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](02c751d9-e3a6-494f-bfc1-75bc2cbe5cc5.md) · *ft*
 - [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](145afdb9-0f32-4009-a701-ce32bdacb0b2.md) · *ft*
 - [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](25917eec-779b-453e-a3e1-eae9ce1951a5.md) · *ft*
 - [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](2c16f24e-a6c7-45a7-968b-111d539de818.md) · *ft*
+- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](2cbf9dff-ff59-4429-9353-2f39e19b7d52.md) · *ft*
+- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](2dc48c0f-8d47-4866-a756-63a8d4ce3c97.md) · *ft*
 - [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](357214b5-bb52-446b-be79-fa1be6cd29f7.md) · *ft*
 - [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](38722196-5ed8-4bfe-93ce-fb1b8bab014b.md) · *ft*
 - [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](3cd2f8f5-7e31-4c62-80fd-6b0c59b45f72.md) · *ft*
@@ -121,6 +149,8 @@
 - [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](c8b7e94a-56ac-48a1-a668-a713402edff2.md) · *ft*
 - [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](cefda083-3401-4e5c-bfbc-95672a7a54c5.md) · *ft*
 - [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](e0b8c9c3-c558-4006-b10e-5727d45987f8.md) · *ft*
+- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](edfc18df-4855-49ae-b06b-e1c6dbb11c30.md) · *ft*
+- [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](efa1fc7b-bf82-42ca-ba41-06478dcbd8f8.md) · *ft*
 - [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](f0ce3224-57c6-4cde-a2fe-1da4d14f3ed7.md) · *ft*
 - [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](f149fa53-f474-480f-8a36-b08c627ff3e2.md) · *ft*
 - [News updates from December 7: Global stocks rise the most in 13 months, ECB plans bank inspections, US to demand halt to Nord Stream 2 if Russia invades Ukraine](f8d1c343-afeb-4c38-b3d7-5b062d1cc4ef.md) · *ft*

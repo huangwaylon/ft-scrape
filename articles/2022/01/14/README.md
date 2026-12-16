@@ -1,0 +1,56 @@
+# 2022-01-14
+
+52 articles · [January 2022](../README.md)
+
+- [Letter: Clients, not law firms, always foot the bill](0415e15c-39a1-4149-86a6-aca948d86a21.md) · *ft*
+- [Letter: Recalling the Brussels brush-off given to Ukraine](190ad178-c6ea-4646-8fa9-1212cab20128.md) · *ft*
+- [Letter: The CCP is bigger threat to Hong Kong’s hub status](8fb4888d-70e7-4a4c-a0f9-13f0db63ca79.md) · *ft*
+- [Letter: Kazakh unrest shows the perils of ignoring grassroots’ voices](52a0ba77-8ea9-4958-8a83-75088edf5ec6.md) · *ft*
+- [Joe Biden nominates Sarah Bloom Raskin to be Fed’s top banking regulator](8336455e-4771-4a66-bd34-b209aedc94eb.md) · *ft*
+- [Letter: Polish pope had the right answer to Stalin’s question](46687323-e75e-4787-b547-6b162fb493fb.md) · *ft*
+- [Chegg learns a hard lesson as virtual study boom falters](3f68e3a0-963f-4d1d-99b9-1ed395d43f22.md) · *technology*
+- [Citi sells south-east Asian consumer banks to Singapore’s UOB](46a21bf4-68a3-4d3f-8dd7-d2e1517de48d.md) · *ft*
+- [‘An inherent conflict of interest’: US officials under pressure over trading](846a97f1-9128-4884-9765-0dd544180b63.md) · *ft*
+- [State pension plans: pressure set to grow on UK government](7849ccac-270d-469c-b3b2-847ef12bae9f.md) · *markets*
+- [In ‘Touriste’, heroic Russians save the Central African Republic. The truth is even stranger](11ac95c4-fdd4-401f-9b50-ec3230a22737.md) · *ft*
+- [Recruiters reap benefit of UK staff shortage crisis](2db8aef6-720e-478d-9532-5da4b06c2522.md) · *ft*
+- [Tech’s shaky start to the year need not signify deeper issues](4082efec-b29c-493a-ac40-fc3c3682a19d.md) · *markets* (equities, technology)
+- [Brussels ready to recoup unpaid fines from Poland as rule of law rift widens](6a39c68b-dcd1-4aa9-8fec-7ab379bd9700.md) · *ft*
+- [Feeling the tax freeze chill?](28fed2a9-bc29-4ac7-95e8-9de4ba037051.md) · *ft*
+- [Watch now: How to get a pay rise in 2022](2ad30cd0-6f85-4ad7-9f81-2f673541a2d1.md) · *technology*
+- [Russia writes off security talks as diplomatic ‘dead end’](32f7e58d-1c38-4d60-9466-532ca7e4b5dc.md) · *ft*
+- [The game is up for Boris Johnson](105eb6d6-d060-4d2e-b42d-8484198270b5.md) · *ft-view*
+- [Further reading](7b9c2bfd-7413-4c8a-8800-ab287b717c59.md) · *alphaville* (markets)
+- [TPG and the private equity IPO 2.0](1ab4f8ca-b498-41c1-b644-01105c6d1f15.md) · *markets*
+- [Why is it still considered OK to be ageist?](04e5a914-a250-43b3-9e3b-8ab46397b764.md) · *ft*
+- [Novak Djokovic’s detention shines harsh light on Australia’s strict border regime](3ee09b57-45cb-424e-8d20-72b14f124158.md) · *ft*
+- [Hong Kong has no ‘timeline’ for easing tough international border controls](828a30bd-f342-4424-b3ab-a744577e27c3.md) · *ft*
+- [Australia cancels Novak Djokovic’s visa for a second time](1fc88d75-569e-4c5f-b386-95a8710b7f61.md) · *ft*
+- [UK economy grew beyond pre-pandemic size before Omicron hit](37eb7c9d-c4bf-498d-a5ab-ff28d9d2f9c8.md) · *ft*
+- [Currys’ Christmas disrupted by supply shortages and ‘uneven’ demand](2e7db38f-578b-41a3-b8e0-5c227dd0fe87.md) · *ft*
+- [HSBC investment bank co-head to take 6-month sabbatical](141c06ca-19ed-45f2-8c8a-491c98bda1cb.md) · *ft*
+- [FT Weekend Quiz: Verve, ‘A Question of Sport’ and Holden Caulfield](27392628-2f4e-42a6-84bd-28de6759334b.md) · *ft*
+- [The home in 50 objects from around the world #12: plastic pineapple ice bucket](2a32e5c0-d78d-48a9-9d9c-5556447208d7.md) · *ft*
+- [The Fairy Tellers — a riveting quest to find the stories behind the stories](0b648cfd-61f1-4672-b40d-96a72b38288e.md) · *ft*
+- [What the Royal Family could learn from Apple](3d181fad-5d5b-4603-9176-48ceca321b82.md) · *technology*
+- [Sloane arrangers — 40 years of decor and decorum](42381958-4f0a-4075-aff1-9c036ffc09a5.md) · *ft*
+- [Private markets are a hot topic for 2022](45ecf00a-0efe-4bc5-8c54-ca626ada4ecd.md) · *markets*
+- [Change is moving closer to impossible in America](46fabdec-c0f7-4712-9fd3-400b72126ca1.md) · *ft*
+- [JPMorgan warns of missed target as costs jump and deals slow](1828f7a3-97ad-46e2-806f-97987c079b9d.md) · *ft*
+- [Hot property: five homes in the Florida Keys](3b0f436c-ee40-4cbe-a298-1e068ba39e68.md) · *ft*
+- [Citigroup ditches global consumer banking division after 20 years](61be79f7-a552-4148-8eb5-3dd894d20371.md) · *ft*
+- [Turkish and Armenian envoys meet for normalisation talks](1f5dc997-c5ff-456c-b58a-11becaecd892.md) · *ft*
+- [Bolt increases fares 10% for London rides](8526df0c-2fff-4fb8-b947-0b4189f9d654.md) · *technology*
+- [Artist Laurie Anderson: ‘Nothing stays the same for more than a few seconds’](48748bfe-64e0-49eb-a8d9-3d5975a1487e.md) · *ft*
+- [Cryptoland fights back](33fd139c-1624-4b3d-ae34-14b59df896b8.md) · *alphaville* (markets, technology)
+- [Fortnum & Mason plans rapid food delivery service](12ae8352-66df-42e2-b8de-588db20d978c.md) · *ft*
+- [Sensyne shares plummet after warning over cash](17b9c522-04e9-4048-bddf-5b15bd65e46e.md) · *ft*
+- [In defence of work](48289c1f-2eec-4417-b65b-9fef86f21e89.md) · *ft-view* (technology)
+- [Weather events cost the US $145bn in 2021 as climate change took hold](51ee7887-cff8-40d0-a74d-5a69e80bcb5c.md) · *ft*
+- [US banks: costs will be swing factor for 2022](51491a04-8c37-4a2b-81bf-c7c578156ddc.md) · *lex*
+- [Omicron’s passage prompts countries to ease restrictions](40bf0a56-a842-49ff-a263-dfeb0386411f.md) · *ft*
+- [Scientists warn on dropping England’s Plan B Covid curbs too soon](3de10f47-d579-4720-b85e-b6381ceb3916.md) · *ft*
+- [Letter: How to make Djokovic think outside the box](4d8ffb1a-4a1a-4570-9a0e-a8877d02f265.md) · *ft*
+- [Letter: Repainting the Jag is a way to beat the lockdown blues](3b24ec8a-cd3b-4b27-8a53-a75666cdc937.md) · *ft*
+- [Letter: Cook’s pivot at Apple recalls Sloan’s GM mission](2050b19d-d391-453a-a377-c3ef8f317ac2.md) · *ft*
+- [The view from Swindon: ‘Johnson is going to be replaced’](6977c554-387e-4a65-b18b-b27efe56e5ac.md) · *ft*

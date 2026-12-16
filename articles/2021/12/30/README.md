@@ -1,0 +1,66 @@
+# 2021-12-30
+
+62 articles · [December 2021](../README.md)
+
+- [Letter: Vodafone charity auction is a technology snapshot](7c50a2fd-8361-4b16-a681-1d89438599e2.md) · *ft*
+- [Letter: Hong Kong property has a buzz its tech scene lacks](b0f73ca6-fae8-4055-96b1-dbbaa2be47bc.md) · *ft*
+- [Letter: The shame of Tiananmen Square is not easily erased](91e74fcf-efb3-475d-8497-129e1de199b2.md) · *ft*
+- [Letter: Think of the Reddit crowd as hobbits, not nerds](d11ab4e3-c477-4807-ba78-4a3873b664c7.md) · *ft*
+- [FT Crossword: Number 16,980](d9902efd-df48-490d-a979-0db1fc48a57f.md) · *ft*
+- [Tony Blair blocked action on Macpherson report on UK race relations](b6f4ad9e-c145-4427-a8a0-44b06aa74b87.md) · *ft*
+- [Clinton-Lewinsky affair was seen as ‘major opportunity’ for Tony Blair on 1998 US visit](07acfa1c-f792-4c3f-8458-d7f8a92c8488.md) · *ft*
+- [Paddy Ashdown suggested ‘hemispherical’ House of Commons in 1998](e60adc79-da0a-4fe1-b5c4-b37a48b8bbf5.md) · *ft*
+- [UK risks going ‘backwards’ on workplace rights, unions warn](27cc38ae-6838-4d73-8547-32ea27a979a8.md) · *ft*
+- [‘Nightingale’ hospital units to return in push to avoid extra Covid curbs](c4d6afa0-b627-4d97-b0cf-809219da3751.md) · *ft*
+- [South Korea’s trade minister says supply chain resilience must be post-pandemic focus](72976edc-beae-4a43-b504-5271fe07b2ca.md) · *ft*
+- [Didi’s business deteriorates sharply following China probe](cc933743-5343-4d8b-9fd3-d32a93411388.md) · *technology*
+- [Local authorities in England grapple with audit crisis](80886ac5-904e-46d6-aacb-e62f82712e1d.md) · *ft*
+- [Selfridges’ new owners plan luxury hotel at flagship London store](37f406ce-7633-44e4-8c1f-e7b055b26205.md) · *ft*
+- [UK life sciences lobby calls for investment in antivirals to fight Covid](c16302d1-a8a0-45ef-b9e4-410425d92778.md) · *ft*
+- [The Aesthetes’ guide to the best books and podcasts](4b8ebea9-7c12-420d-a5e0-482138fb0241.md) · *ft*
+- [Chinese loans deter poor nations from seeking debt relief, says Paris Club chair](db7753b7-a2b5-469c-9441-e85afb44ea12.md) · *markets*
+- [On the faint trail of my ancestry — and an Italian passport](79f11057-460c-4152-af16-4453ded7bf1e.md) · *ft*
+- [Hybrid work: how new tech aims to shake up old practices](f3e9da9e-0259-411d-b3bd-27032fbf485a.md) · *technology*
+- [UK and emerging markets are left behind in the ‘everything rally’](e172857f-320f-43d2-9645-4b0334d33c14.md) · *markets* (equities)
+- [Business trends, risks and people to watch in 2022](63c5fab2-e695-4f72-9f9e-3ee5e5b90270.md) · *markets* (technology)
+- [Rich People’s Problems: Living the high life on private jets](fd6d51d8-043f-4fd7-b417-daaf5e3ee916.md) · *markets*
+- [Auction houses to ride the boom in 2022](dfe9bad9-d7d3-40bb-aa86-fbe0f66686ca.md) · *ft*
+- [Singin’ in the Rain remembered by its makers — and still reignin’ 70 years on](975d0ba8-1520-4a75-a4dc-3e3604c8cfef.md) · *ft*
+- [UK car forecourts benefit as second-hand market surges](99a3e964-ef97-49f8-a574-2f49e63a9245.md) · *ft*
+- [‘Less work, more perk’: Jancis Robinson on keeping her new year’s resolutions](66cd270f-ecfa-42f3-bd9c-370652cde32c.md) · *ft*
+- [Electric vehicles: the carmakers wary of going ‘all in’ on batteries](92475838-97ce-4c2a-8469-5a8e59c870dd.md) · *ft*
+- [Exercise in elegance — gym equipment with designer flair](6d866bac-a71c-418b-8f17-6266a5ef4548.md) · *ft*
+- [Vaccinating young children: Omicron raises pressure on policymakers](2a0be3d3-84c2-4c0a-aa59-6934c9af39ff.md) · *ft*
+- [Air strikes or invasion: what are Putin’s military options for Ukraine?](7202f007-d7b1-4830-a816-3b975d722761.md) · *ft*
+- [Hugo Boss moves production closer to home to shorten supply chain](0eaecd94-ef71-4078-9f99-43cd203b246c.md) · *ft*
+- [Letter: What blockchain owes to Kubrick’s masterpiece](33960413-8907-4610-bc62-5dd3d2f925a3.md) · *gillian-tett*
+- [Mutual fund and ETF asset growth projected to decline](499c14ea-7c82-45e8-aab2-fa8018d32dae.md) · *markets* (equities)
+- [Posi-Tone pays homage to Wayne Shorter in ‘Shorter Moments’](a1e5f8ce-e0fc-4d4d-8833-647e06ee2aff.md) · *ft*
+- [Joseph Boulogne: Symphonies concertantes — buoyant and engaging works](2423ad2b-bf2c-44f3-b81c-7d7d4135a84d.md) · *ft*
+- [UK house prices rise at the fastest pace since 2006](fc33b109-0d7a-426d-ac64-d01a0fb89f12.md) · *ft*
+- [Wall Street stocks slide ahead of final trading day of the year](24e664a6-6adf-4536-b301-c3f02118e484.md) · *markets* (equities)
+- [The Selfless Act of Breathing by JJ Bola — kindness between young men](855e7db6-40cc-491c-a932-f515cf805e66.md) · *ft*
+- [2021: the year of the unbalanced recovery](c2265098-df0b-47f4-8580-69603cb5a023.md) · *ft-view*
+- [Johnson & Johnson booster slashes risk of Omicron hospitalisation, study shows](12a31288-96f9-4cdf-9a68-113f54953f1d.md) · *ft*
+- [A licence to print houses](7a8c4589-4d7a-4d3b-a89d-9c311c0f2b6d.md) · *technology*
+- [Ecuador’s president vows indigenous groups will not block mining projects](e7cf642b-6784-4d46-a38c-f8519e703b08.md) · *ft*
+- [Merchants by Edmond Smith — the profit motive that propelled an empire](8a4f4291-7b35-46d6-b369-123b9b27c338.md) · *ft*
+- [Year in a word: Evacuation](d052b314-fa37-4ff6-8864-be17cb796a00.md) · *ft*
+- [Four Lives brings the tragic stories of Stephen Port’s victims to BBC1](6b0119ef-da28-4733-9102-392f192b797b.md) · *ft*
+- [Dublin urges UK to end deadlock with EU over Northern Ireland](83436f8c-fa00-4b56-86f8-416e12f46a37.md) · *ft*
+- [Credit Suisse probe finds second Covid quarantine breach by Horta-Osório](6e6cf414-6454-4831-90a0-59f08d2f4be9.md) · *ft*
+- [James Cayne, Bear Stearns chief, 1934-2021](e959dc18-72e1-49cc-aee4-47999d6c6c26.md) · *ft*
+- [Energy prices: post-Covid rally will burn out](714fe769-cc59-4581-8172-7364e2055876.md) · *markets* (lex)
+- [US banks: growth in rates and loans will set the tone](aa3fd7f3-667c-4855-9ead-58480aa5d5ba.md) · *markets* (equities, lex)
+- [Covid forces Southern Railway to suspend services at London Victoria](811eaf90-7aa4-4bdc-8e2d-e497c4e0c13f.md) · *ft*
+- [After Ghislaine Maxwell verdict, focus shifts to others in Jeffrey Epstein’s orbit](2fc324f3-6b5c-45d6-af8a-1dea70f67e4b.md) · *ft*
+- [Aviation: sustainable lift-off for low carbon flights](61615239-7a57-48db-b6d5-617ea27b8c4e.md) · *lex*
+- [Global Omicron surge drives cases to record highs in 20 countries](0baf118c-68f7-448c-9a54-2e67debe46a1.md) · *ft*
+- [ESG shares underperform oil and gas in 2021](70984a9e-ab65-4905-a2fa-83202e3db68b.md) · *markets*
+- [Tesla undertakes its largest-ever voluntary vehicle recall](c2f94066-19e6-4fb4-8a71-21bbdca1e488.md) · *ft*
+- [A green ray of hope in surging tech investment](c2e6d318-5b3d-4d4b-914e-ae525f05af13.md) · *ft-view* (technology)
+- [Another stellar year for tech stocks is harder to count on](f455d19e-a84b-4e66-b138-2205363d0a1c.md) · *technology*
+- [Boris Johnson to be cleared of breaking rules over Downing St flat refurbishment](d47eaada-ec63-466f-b1e6-d61e0a30a891.md) · *ft*
+- [Why are there Covid test shortages in the UK?](25c9aa67-2b7e-4b8d-a25b-0b7b7ac48452.md) · *ft*
+- [Dealmaking surges past $5.8tn to highest levels on record](6dfdd78a-e229-4524-a400-144396524eb6.md) · *markets*
+- [US to respond ‘decisively’ if Russia invades Ukraine, Joe Biden warns Vladimir Putin](328084fe-f95f-4283-b35a-f07448c5c69f.md) · *ft*

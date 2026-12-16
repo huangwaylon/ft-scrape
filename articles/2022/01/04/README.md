@@ -1,0 +1,122 @@
+# 2022-01-04
+
+118 articles · [January 2022](../README.md)
+
+- [Letter: Shipping is the way to haul goods over long distances](cb4ca341-e061-4da8-91ee-885db2f2802a.md) · *ft*
+- [Letter: Businesses are on hand to deliver levelling up agenda](d78f77aa-6ac0-431f-b7f2-bbe66e10b40d.md) · *ft*
+- [Letter: Moderna should consider the Coca-Cola sales model](ae8e2826-e1e1-4b30-89e0-81ccd03eea81.md) · *ft*
+- [Letter: Recalling Graebar’s anthropological gaze](843d7115-9df2-4441-9c40-9a4af3c9c838.md) · *ft*
+- [Four of Hong Kong’s most rewarding long-distance runs](00da7fb4-b2bf-42c3-bcf3-407f51e4e0c3.md) · *ft*
+- [Letter: Afghan women footballers have a message for the PM](93d1a709-36bc-460a-8280-3758d17f62ca.md) · *ft*
+- [Letter: Judge ‘nudge theory’ by its failures, not just its successes](89611699-391c-4e77-9945-a5bc20dd0cbf.md) · *ft*
+- [Big return to work as holidays end](d417dbd0-db43-46f9-a044-847963b86e21.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](00f9a4f2-7c5f-463d-9bfa-657aa89f61d7.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](0922b7be-c6a6-4370-90a6-47c165d9e4d9.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](111b91c6-d4db-4dd5-a17e-744f2e7b1d7c.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](154a26b3-4110-415e-9df4-13236f71f4f6.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](20a42017-fccc-45c5-b62c-e73ae144ff1a.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](25f69763-2137-40d2-994e-c148ec4d7563.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](2fec967c-ed23-4691-b837-c46f2ad94a89.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](338887cc-09bf-4a6d-a05d-57a2a640b400.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](3a73d31b-d501-4023-a1eb-7dbbb8f69798.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](4048c8e1-b45a-4e2c-a734-87a201d38a55.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](4a85f20e-8ff2-43b8-a516-724f47a790dc.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](50d391c4-bf9e-4e96-83e3-fb7b3d3607ea.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](532597f0-4131-4e57-8559-0a4f1b0fe684.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](584e62ff-8e17-44ff-a913-73962e30e9c4.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](5bb79fe4-ee13-4545-ad1f-d7bad809ba84.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](6ba65342-5991-4291-9ead-dc6529058e5a.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](6c5c06cd-afa9-46eb-8fe8-a8b5ad69af69.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](6ea44036-376f-4986-8385-6d6a60ded41d.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](76c64057-a9be-4ad4-bd03-18072d53cd2c.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](97fc8e18-d688-49c0-bcc5-43ca2eb763fd.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](acae3126-f482-4f6a-bf5e-030a7fd7d2b3.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](dcee4df1-5fdd-47b3-8c30-d7221c121445.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](df1f4b8a-e6eb-4d16-ae11-fca3aabfed03.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](ea46d731-9141-472a-84e9-4620dcbf8070.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](f3eb631b-39bb-4d2c-9e6b-99b3a590f9e7.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](f52ee685-8326-4aed-9454-88911eb56bc3.md) · *ft*
+- [Live news from January 4: US, UK and France report record Covid cases, Boris Johnson to boost testing access for critical workers, record 4.5m Americans quit their jobs in November](f5cfef14-19c0-4b19-aeb2-d3e28f67cbc5.md) · *ft*
+- [AT&T and Verizon agree to delay 5G rollout over aviation concerns](1edaeb19-8fab-4f52-a653-0013436337a2.md) · *ft*
+- [Letter: Better scrutiny can change the meme craze culture](021d1a94-4f0d-475f-adb3-d3e31887c176.md) · *ft*
+- [Letter: Hedge funds get appetite for ‘ebb and flow’ investing](967a9cc8-295f-4ec6-b01f-4cc01c863fc7.md) · *ft*
+- [UK regional ports fear unfair Brexit advantage for Channel rivals](7ae5e9a8-3f98-4796-b5ce-04f8ab382f72.md) · *ft*
+- [Bonus episode - The ultimate tax return guide](1662dfe3-7ab6-4c9f-9cc0-954b9a3e65f5.md) · *ft*
+- [The pandemic is messing with US labour market data](a618b0a0-39bd-4b54-a341-845f6977b952.md) · *ft*
+- [US banks move away from overdraft fees in a win for consumers](ef5a459f-3e1b-4dcf-8fba-54a09cc11131.md) · *ft*
+- [Quantum advantage is the next goal in the race for a new computer age](e70fa0ce-d792-4bc2-b535-e29969098dc5.md) · *technology*
+- [Gas superpower Russia struggles to connect millions to network](0d020df9-b3c8-455f-81fb-0f1ec88c6e37.md) · *markets*
+- [Brazil’s economic outlook buoyed by big-ticket investments](9f4aa39b-a7f8-47f8-b633-dd75b1081636.md) · *ft*
+- [Further reading](81f90b0c-b46a-4ef2-9ae5-794696bf8da5.md) · *alphaville*
+- [The fertility industry may be offering women false hope](19051176-4e5a-4d77-b717-31a7af2b98fb.md) · *ft*
+- [Will overdose deaths force an end to the US ‘war on drugs’?](18ed424a-5689-42e1-bd84-436e37b2a4ea.md) · *ft*
+- [The key to 2022 will be how inflation is brought down](20e0857b-99cb-4495-8677-8746d97db836.md) · *markets*
+- [The pandemic is messing with US labour market data](f1236902-0997-4028-8cd1-d50317d10aba.md) · *ft*
+- [Long Covid: why do some people have symptoms months after infection?](ed89cad2-6f82-44f0-b01d-c4490e4a7372.md) · *ft*
+- [Rokos hedge fund made £900m profit in early days of pandemic](314ea914-ac14-47e3-95b4-a75b4ff11b64.md) · *markets*
+- [Money Clinic podcast: Get on top of your tax return](c6e8675a-d73c-42ee-8077-494f3d6d0c99.md) · *ft*
+- [Star China investor Boyu seeks to navigate Xi Jinping’s tech crackdown](9955bd1d-777b-4b10-a6f1-207793df53c9.md) · *markets* (technology)
+- [City awaits first details of Omicron impact](bf18543f-9925-4d02-b152-66ac6674f5b4.md) · *ft*
+- [China coal futures rise after Indonesia export ban](d247a909-a923-47e3-84aa-24a26d8c1203.md) · *markets*
+- [Coronavirus has provided a wake-up call for workers](0b68ece7-76be-4b61-ba94-f1a02b99553f.md) · *ft-view*
+- [US group to buy majority stake in African data centre operator Teraco](c42a12f4-5835-4c4b-a66d-5107876aaedd.md) · *technology*
+- [No udder option – next-gen plant milks](e48dee3f-f921-4062-aa33-9c4ad54c103d.md) · *ft*
+- [Russian truculence causes concern in Sweden and Finland](1c5ec0c4-16e2-4d44-889d-1c76e059dff3.md) · *ft*
+- [Anne — ITV’s Hillsborough drama is devastating to watch](341ff6a4-627e-4fcd-b6db-0757b436e8c4.md) · *ft*
+- [Ideanomics to invest in battery start-up InoBat](d62da76e-d36f-4525-9623-d699d333432d.md) · *ft*
+- [A Time Outside This Time — when reality outpaces fiction](99dae93b-873e-448d-b5cc-89396fd69cd6.md) · *ft*
+- [Theranos verdict is a cautionary tale for failing entrepreneurs](ccaf2dbd-473f-4b1f-8724-79ca735bb07b.md) · *technology*
+- [Travel and leisure stocks surge as Omicron disruption fears fade](20ae6c32-2c03-45ad-af8d-b4310c5acce0.md) · *ft*
+- [Mystery and morality meet in The Forgotten City](519ac42d-17bf-4646-8852-c5728487f28a.md) · *ft*
+- [Peter Dinklage and Erica Schmidt on Cyrano and ‘getting rid of the nose’](07f3841e-338e-45e0-b93b-075059a15a19.md) · *ft*
+- [China tech: those who control the algorithms control the future](98a9e016-5791-43a0-a44c-86d43970ebea.md) · *lex* (technology)
+- [Endemic civil disorder could be America’s future](cefcd8c9-6f36-4c11-aa08-4920ea39f7ca.md) · *ft*
+- [Chess: Carlsen fails again in world blitz as tie-break rule controversy continues](9e6a587f-7f48-477b-aa2f-da6247ea66ab.md) · *ft*
+- [Existing vaccines effective against severe Omicron, study suggests](15795cbc-b15e-427c-a7dd-9e116ebb08a5.md) · *ft*
+- [Dollar hits five-year high against Japanese yen](a1d548c5-b454-4c44-bd75-5372d39a04a1.md) · *markets*
+- [Swedbank ex-chief charged over Baltic money-laundering scandal](2d53e2c4-5f79-4b87-8ac0-1d6a72bfc991.md) · *ft*
+- [Theranos: five investor lessons from the downfall of Elizabeth Holmes](1da94cb8-4224-461e-baeb-de21d4af6e64.md) · *lex* (technology)
+- [To live with Covid, we must plan for a permanent pandemic](20fec1d4-bf03-4046-ba30-5a5c2787cf31.md) · *ft*
+- [Reality+ — looking forward to life in the metaverse](e9d4875c-06ab-44bc-8d93-4655b80b88b8.md) · *technology*
+- [Opec and allies agree to boost oil output as Omicron concerns ebb](b2f797d1-980e-41bd-a297-7a782ba2a969.md) · *markets*
+- [Volvo Cars picks former Dyson boss as new chief executive](d5210342-6f21-43b6-9191-ff17e44f0806.md) · *ft*
+- [Contract bridge: not showing contents of hand to opponent increases likelihood of success](224178a9-c65f-4860-a899-7022fb56089d.md) · *ft*
+- [Labour is finally learning to love Tony Blair again](74d9b819-2bef-469d-a2dd-490c0af8c00d.md) · *ft*
+- [US buyout firm TPG targets $9.3bn valuation in IPO](f9247dcd-307e-4583-8533-a23af1ac4a44.md) · *markets*
+- [Is your jewellery Pilates-proof?](ad2086a4-4ef1-410a-a59b-7a7b13b74116.md) · *ft*
+- [Fourth Covid vaccine dose shown to boost antibodies, says Israeli PM](5804ff8a-71cf-4ab4-a39d-69ecd56ac8e5.md) · *ft*
+- [US reports global record of more than 1m daily Covid cases](04b181c2-c980-4e70-9a24-0bc78058ed88.md) · *ft*
+- [Keir Starmer defends Tony Blair as Labour continues shift to centre](9b01111f-7316-4842-8803-17fc177e95ee.md) · *ft*
+- [Ford doubles production target for electric model of top-selling truck](28db7ffd-4d7a-4b7a-966b-e13d48e8b59c.md) · *ft*
+- [EU demands seat at Ukraine talks as Russia prepares to meet US and Nato](db2d642b-5068-40c3-a4c2-d3c330f3972b.md) · *ft*
+- [TPG IPO: devotion to buyouts leaves debutant trailing Blackstone](19703c78-78eb-4517-b120-139d462c7ff8.md) · *markets* (lex)
+- [Venezuela’s opposition curtails power of ‘interim president’ Guaidó](80ce45ea-da4f-4655-a934-060c41f82576.md) · *ft*
+- [Conviction of Theranos founder Elizabeth Holmes splits Silicon Valley](e04cb9f0-3726-490b-bbcd-2a6f522a42a2.md) · *technology*
+- [Natural gas can only be ‘green’ for now](3e791dfd-f20e-4e7e-9dd5-f4c6ea4fdc22.md) · *markets* (ft-view)
+- [Scientists welcome first signs that Omicron surge is easing in London](d07f4559-f4f5-4063-94e7-c322bdcf62ce.md) · *ft*
+- [England’s schools braced for more Covid disruption as term begins](625d91e0-3485-4791-8382-240d804d250d.md) · *ft*
+- [Sunak warns of limit to state help on soaring energy prices](2986f35c-fb17-4032-a192-869d401a059c.md) · *ft*
+- [Boris Johnson insists no new Covid restrictions are needed in England](aa4431da-75b3-4115-a9cb-ef2c2f97b83b.md) · *ft*
+- [Russian-led alliance says it will send ‘peacekeepers’ to Kazakhstan over protests](9dc586f8-5da4-4ff3-b71a-0b88c224a4d3.md) · *ft*
+- [Zuma presided over rampant corruption, says South Africa inquiry](a8b04d55-e9df-425b-b461-bdccceff9dff.md) · *ft*
+- [Asia’s lesser-known tech manufacturers shine in 2021 stock market](96b2fec0-7c35-4959-a6a3-464f064adaa7.md) · *markets* (equities, technology)
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](02b73e70-2306-45d8-818d-ed637d5a7bef.md) · *ft*
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](119b198d-1d5e-4b60-83ac-1742444692b2.md) · *ft*
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](1835677f-2625-412c-9313-b227157f7ecc.md) · *ft*
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](56978731-1897-443f-9711-f46dc7a30824.md) · *ft*
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](5d260d46-8ddb-40ad-9d21-38c9f3a64684.md) · *ft*
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](62737bfd-50a7-4ec5-8111-030736cf1e28.md) · *ft*
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](6bff9474-b1e4-4966-9350-e46b31fd862a.md) · *ft*
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](73598368-016e-498b-8dd5-d614c5df0919.md) · *ft*
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](930bcd72-1592-4df8-8897-d84f11a4f189.md) · *ft*
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](9e08ec76-e8d3-4be3-ac5c-5410b5597a46.md) · *ft*
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](a3007a01-77a8-46d7-b1ad-9e9ac2aeeab6.md) · *ft*
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](c164a6a8-9142-472f-adea-44ea916b2ccb.md) · *ft*
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](d7e77627-c4e5-403d-b7b6-096a398e1ae7.md) · *ft*
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](da62c19e-8c89-4005-925e-1294a510263c.md) · *ft*
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](dda78389-d404-43ba-a85d-c86720bc099d.md) · *ft*
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](de8c5f59-c7e8-4170-b918-86a798dea0f9.md) · *ft*
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](e5e0873b-645e-4e25-b3b2-9f8aaaad82c7.md) · *ft*
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](ec9ad5fc-397b-4ed0-8898-3fd8084ea4d1.md) · *ft*
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](ef1cca94-d708-42ce-80ee-ccd8e8fa4963.md) · *ft*
+- [Live news from January 5: UK Covid infections rise to record 3.7m in last week of 2021, England to change testing rules for travellers, Fed weighs faster rate rises to tame inflation](f7fccaa5-5b78-40da-b6d0-2a35ae6a6ef8.md) · *ft*

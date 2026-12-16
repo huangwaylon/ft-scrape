@@ -1,0 +1,68 @@
+# 2021-12-29
+
+64 articles · [December 2021](../README.md)
+
+- [Letter: Ensuring spending lasts is key to Build Back Better](9fc5a671-f522-4085-9734-d514ae621ca8.md) · *ft*
+- [Letter: Reporting of the Covid death count needs refining](9cfe7b7c-6273-41cb-97c9-87ebddf4d846.md) · *ft*
+- [FT Crossword: Number 16,979](ebc6748a-7948-47b4-8734-11ba99f415e8.md) · *ft*
+- [Letter: Another way to create more reliable ESG ratings](fb49d271-18d7-4806-9e4f-2b50637a2168.md) · *ft*
+- [Letter: Two steps the NHS can take to ease staffing woes](e6650b26-2789-4f85-84de-6a7b1b0c6851.md) · *ft*
+- [Letter: Why the neurotech debate is proving so unsettling](5c038f62-6b60-4b34-8c81-0cac346be540.md) · *ft*
+- [Letter: Turkey’s savings plan still leaves it exposed to currency risk](1abcf281-2daa-4e70-b242-6220ec02da35.md) · *ft*
+- [US shows China its hand on strategic value of ‘unsinkable’ Taiwan](381584f6-02d6-4264-8ca0-31b223ae6b39.md) · *ft*
+- [Imran Khan pushes Pakistan austerity measures to revive $6bn IMF package](fb64d5f8-ed3e-4b1f-aab4-d19927519efe.md) · *ft*
+- [Letter: Fond memories of Donleavy’s Dublin](d5938303-968a-477b-94cd-ee13383e9780.md) · *ft*
+- [Letter: Ordinary Ugandans are hurt by the NSO saga too](eeac830d-69cc-442b-97fb-611cfbfb2971.md) · *ft*
+- [British companies aim to muscle in on US retail investing boom](a850d547-ae5b-4670-b194-008f36a4bc30.md) · *markets* (equities)
+- [Businesses struggle to prepare for UK’s post-Brexit import controls](eabd3113-c669-4792-95cf-b5ad0ea6da3b.md) · *ft*
+- [Should I go straight into the family business or get a job?](76528b0b-4336-4a26-a0e3-efdeded8abb9.md) · *ft*
+- [Hargreaves Lansdown data push raises regulatory questions](ecdd023b-5362-40ce-a910-2faec768b2de.md) · *ft*
+- [Graphics of the year — making sense of 2021](f0bb8405-7502-4503-918a-02598463a422.md) · *ft*
+- [The inside story of how ETFs weathered the March 2020 storm](417d1919-f7b9-4145-9856-b61c659d4af5.md) · *markets*
+- [Ravinder Bhogal’s venison pie with baby onions and pomegranate molasses](d69f3aaa-f633-47f7-84f2-39d3bed79d64.md) · *ft*
+- [Voice actors demand better conditions as first studio signs up to new standards for UK gaming](bebe9513-5b0f-4b2d-8b4e-9875bb9612dd.md) · *technology*
+- [Somalia conflict escalates: ‘We know al-Shabaab will take advantage’](9a820013-fa81-4314-9441-0d4f93c2539c.md) · *ft*
+- [Deloitte sued by female former employee over harassment claims](abbcb2c3-0424-44bd-be51-10ba3847d6ed.md) · *ft*
+- [The rise of Liz Truss illustrates the future of the Conservative party](7ebedef8-173d-460d-b1e0-8e34bd858b31.md) · *ft*
+- [Everything, All the Time, Everywhere — Thatcher’s punk rebellion](4c9261fa-e045-4a07-a4f1-e1154dcdcc44.md) · *ft*
+- [Libor to take firm step towards oblivion on New Year’s Day](c13dd5fd-6de3-45f4-b7c5-9e91c76e813a.md) · *markets*
+- [François Pinault’s Bourse de Commerce stakes his claim at the heart of Paris](72ae1236-63fd-4760-b3a7-a19282f80c81.md) · *ft*
+- [Streaming wars drive media groups to spend more than $100bn on new content](ae756fda-4c27-4732-89af-cb6903f2ab40.md) · *technology*
+- [Aerospace chiefs prepare for bumpy ride in recovery of long-haul flights](16329645-6dba-45df-a7b4-5c1d9c766cf1.md) · *ft*
+- [Hong Kong pro-democracy news site Stand News closes hours after police raid office](4170d9a6-362e-4e12-9612-0ef0c1d0a386.md) · *ft*
+- [Will She Do? by Eileen Atkins — a frank, funny and sometimes startling memoir](c741c476-df0d-407e-b85d-df0b203e120f.md) · *ft*
+- [UK equities rise in post-holiday trading](0aa78564-7905-4c1d-b606-0f5dc25f3b5f.md) · *markets* (equities)
+- [Tesla: outracing rivals and disproving doubters](90615e87-8847-4de9-8ef5-6eb7f01ffd58.md) · *lex*
+- [A twin-track strategy to deter Vladimir Putin](a1b697b3-066f-4cb2-a5c3-20685e26cf12.md) · *ft-view*
+- [Hedge funds bet against market pessimism on US economic outlook](bc799a6b-d5ee-46fc-85c7-173e8f751bf6.md) · *markets*
+- [Year in a Word: Booster](b6b68ca3-632a-4e38-894f-0ef0d3bed346.md) · *ft*
+- [A decent boss can make the world of difference at work](0aa09b60-bf15-467a-a254-fb1f13396b65.md) · *technology*
+- [Rise of electric charging drives food groups to UK motorway service stations](886e1ec2-f989-4610-97ba-d0e9848c5e2f.md) · *ft*
+- [Deutsche Bank fined €8.7m over rate-rigging safeguards](7f62375a-7a43-482e-bb49-ae065c58f5b1.md) · *markets*
+- [Contract bridge: ‘Obvious’ play used as an excuse — but still remains wrong](9ef35369-b628-4e53-9471-35491adc3424.md) · *ft*
+- [Northvolt becomes first in Europe to produce battery cell](d28d411b-6abe-4bed-9908-5da3e2c5ab7c.md) · *ft*
+- [Global chess events boom while the game in Britain reels from Omicron](f252d304-206c-4684-8182-13e7167a1a04.md) · *ft*
+- [Films in 2022: Elvis, the women who stopped Weinstein and a Scorsese Western](fac8819b-6893-43f5-9c94-5c32291e4c08.md) · *ft*
+- [France is heading to the right even if Emmanuel Macron wins](d93bc798-e32e-4b99-b6d2-7afff5cc70c9.md) · *ft*
+- [Licorice Pizza — Paul Thomas Anderson’s film is a blissful freewheel](22e31d10-3051-4bda-a3e7-655882ca1b3d.md) · *ft*
+- [Japan’s prime minister to visit Australia next week to discuss Indo-Pacific security](baea249d-a641-402b-a1ed-7a36b038ba77.md) · *ft*
+- [Covid test shortages persist as UK case numbers soar to new record](faf10085-b13e-40f9-a432-929f79ebf56a.md) · *ft*
+- [Carbon pricing: twists on the winding road to net zero](b32f7870-bd79-4a35-bcfe-3e411959059f.md) · *lex*
+- [Russian civil rights group vows to preserve archive of Soviet-era abuse](eb87b40a-493e-4dfd-868c-446626e75cbc.md) · *ft*
+- [Israeli defence chief meets Palestinian leader in attempt to counter Hamas](6ef8c9e5-6105-49f4-adaa-f9815891f020.md) · *ft*
+- [Work it! The best home gym kit](e85d50cf-9466-47fd-885d-45fc2f5fe41d.md) · *ft*
+- [Surge in Japanese IPOs points to lack of venture capital culture](4e8aab09-0a76-401f-984d-3719772cb6d0.md) · *markets* (equities)
+- [Compliment slips: how to find flattering underwear](49b322ae-cede-4a5a-b278-dff76331f9a9.md) · *ft*
+- [Target/meme stocks: a retail trading trend extended](e6da62f2-2508-4a78-bbb0-5168e534741c.md) · *markets* (equities, lex)
+- [The books to read in 2022](1752db45-2363-4411-9284-f1667c601638.md) · *ft*
+- [Labour frontbencher pushes pragmatism to oust Boris Johnson](5b912c28-ee5d-413b-868b-70bca1156bf7.md) · *ft*
+- [Jurors weigh Ghislaine Maxwell’s fate as Covid threat looms](9de7f3b9-94d4-4682-ad8a-37426c55e75c.md) · *ft*
+- [The Electrical Life of Louis Wain — Benedict Cumberbatch plays the eccentric artist](d051fc3b-d147-4463-a2d1-d28d607631b3.md) · *ft*
+- [THG: keep taking the vitamins](3c7839f5-c75f-40ff-9c18-45922868d721.md) · *lex*
+- [Biden’s disappointing first year in office](33cd24e7-2a82-4259-9ef0-58b3f0a7a2d2.md) · *ft-view*
+- [WHO warns of a ‘tsunami of cases’ from Omicron and Delta variants](74e328e1-4868-46cd-b4f7-b78af65bc030.md) · *ft*
+- [UK government seeks to soften blow to households of £100 levy on energy bills](8730a5d7-dc3a-4af6-bb73-423878f2ea65.md) · *ft*
+- [Biden and Putin to hold telephone talks as Ukraine tensions rise](2685adaa-00f7-46f8-b1be-70c888871ecb.md) · *markets*
+- [Elon Musk rejects claims he is squeezing out rivals in space](18dc896f-e92f-41f7-9259-69cfd8d61011.md) · *technology*
+- [FirstFT: Ghislaine Maxwell found guilty in sex-trafficking trial](94095ce4-e598-4ac7-9d94-0273eb30fdc2.md) · *ft*
+- [Ghislaine Maxwell found guilty in sex-trafficking trial](626eabcd-9399-4610-8439-e21331e90456.md) · *ft*

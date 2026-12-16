@@ -1,0 +1,75 @@
+# 2021-12-23
+
+71 articles · [December 2021](../README.md)
+
+- [Letter: Impact giving is for shrewd donors, not for Scrooges](f836a5ee-26df-4d71-bc87-a96c545ee849.md) · *ft*
+- [Letter: Chilean democracy needs Boric to succeed](7a291e14-0e60-46c9-8310-249a5aafc625.md) · *ft*
+- [FT Crossword: Number 16,976](649d624d-34ec-469f-8c42-6d0afc4b66e3.md) · *ft*
+- [Letter: Give the last word to a career criminal](02102545-0938-4b9b-ac95-c390bc229cce.md) · *ft*
+- [Johnson refuses to rule out post-Xmas lockdown](543271c1-28f6-4b2b-b8f1-91c5a33b3d93.md) · *ft*
+- [Letter: Save the environment with a ‘community’ Xmas tree](e1beb9c4-6016-42a4-8614-259caf98192f.md) · *ft*
+- [Letter: Another take on how inventories have grown](c24044e8-c030-4dff-b06f-dbf301832188.md) · *ft*
+- [Letter: Ethiopia needs a new model to heal its ancient divisions](4db68c3f-3b02-4e9d-859e-910fa0d1d8ea.md) · *ft*
+- [In the shadow of Hong Kong’s skyscrapers, the poor scavenge for cardboard](9e653b9e-c729-4240-80a5-c1cc483cfe02.md) · *ft*
+- [India suspends agricultural futures trading to alleviate inflation fears](e0050d0e-c360-40c7-b6cc-f1d70d334acd.md) · *ft*
+- [Letter: History is worrying guide to Turkey’s savings scheme](a3fcf9fc-a534-4fe8-b254-b9aaaca2f72c.md) · *ft*
+- [Letter: America’s decline has been wrongly predicted before](d7ab2f94-464b-4176-98b1-9064cd589b8d.md) · *ft*
+- [Shake-up of UK motor and home insurance promises £4bn in savings](e9530b70-c0b1-44f2-a08d-9dcedba9e266.md) · *ft*
+- [Do not write off London’s IPO market as a lost cause](24ae0c8d-2d1e-443f-a6ce-184df1b88908.md) · *markets* (technology)
+- [Gideon and his team review 2021](3b1de6c8-1682-4ccc-9126-d8c8ab983c6f.md) · *martin-wolf* (gillian-tett)
+- [Moscow Diary: What the success of a US soap says about modern Russia](6e00aada-73d7-413b-99d8-445ea225a49e.md) · *ft*
+- [Business appears complacent about US democratic stability](2e1d032a-4a21-4814-9b73-126dd5d054a6.md) · *ft*
+- [Top tips from a master of the UK M&A game](97b57ea6-d513-41aa-9607-cb761e0da4c2.md) · *ft*
+- [Further reading](4263de11-b24b-4de0-9fdb-6ac245a5a925.md) · *alphaville* (markets)
+- [Brazil: Bolsonaro embraces the politics he once vowed to abolish](324df26b-eac0-468b-b738-9258f5d82aa5.md) · *ft*
+- [Big Tech split leads to demise of Internet Association](d484d31a-cc16-4edc-9c21-88ce971451d2.md) · *technology*
+- [Alvin Ailey documentary divines the choreographer’s ‘blood memories’](9f7e82ca-293d-4e9c-b330-4ec99cda1dad.md) · *ft*
+- [Europe’s over-complex bank rules increase risk, watchdogs warn](f520bc35-d84f-4ef5-bfa0-c554a25859fc.md) · *markets*
+- [Chez Panisse’s Alice Waters: ‘I feel an urgency’ to change how we eat](6a95a84d-7fef-49e7-b944-edb75d9ab3c1.md) · *ft*
+- [US financial conditions remain easy even as Fed pulls back on stimulus](2c73b1f4-b8c1-415b-8df0-237eff180cb0.md) · *markets*
+- [Covid vaccine winners set sights on flu as their next big target](ee97ec1f-1a90-4177-bb86-6289b9180d94.md) · *ft*
+- [Covid lays bare staffing crisis in Europe’s hospitals](43ba23b5-7dc3-435d-9d6a-201dbc038451.md) · *ft*
+- [Gideon and his team review 2021](03234d8d-0548-4e84-b7c9-5ed87b2b7a57.md) · *martin-wolf* (gillian-tett)
+- [Non-transparent ETFs face up to first big tax test](ecae6944-bb3c-4280-b16d-91d169e7623f.md) · *markets*
+- [‘The Art of Conversation’ by Kristen Radtke — an FT illustrated story](54298c44-7fdf-4f4d-9749-8d456f38179d.md) · *ft*
+- [China locks down 13m to contain Covid outbreak ahead of Winter Olympics](e202b954-4461-4413-9ba3-ebd5de50c098.md) · *ft*
+- [One Night In Pelican: Afro Modern Dreams 1974-77 — homage to Soweto jazz](c571d3ca-ae47-4861-b89c-226a4994ff2f.md) · *ft*
+- [Christiane Karg: Licht der Welt (A Christmas Promenade) — gentle and sweet-toothed](5d213370-ebc3-4375-af09-90ecce8aa3c7.md) · *ft*
+- [US stocks close at a record high as Omicron fears abate](74c7bed2-c9af-42bb-937c-3add4843dbdf.md) · *markets* (equities)
+- [Flutter gambles on Italian growth](5f22b72d-6d41-4bb3-8c62-454a639ec368.md) · *ft*
+- [China merges 3 rare earths miners to strengthen dominance of sector](4dc538e8-c53e-41df-82e3-b70a1c5bae0c.md) · *markets*
+- [Intel apologises for banning use of components from Xinjiang](59a28f36-2a0e-4b0c-86af-4d82daa525a9.md) · *technology*
+- [An anarchic duo, intelligent dance music — compilation albums to check out](189e9458-33ff-4ba4-b775-45b72701cb12.md) · *ft*
+- [Tencent/JD: $16bn stake sale signals state push for crossholdings unwind](92bcce24-691a-456c-848b-eb4efcdf2b6c.md) · *lex* (technology)
+- [The case for the affordability of universal basic income](3788b99e-7b8c-4641-8250-6f6823f1a7f6.md) · *ft*
+- [Year in a word: Transitory](5a8bc65d-ac6b-46b9-af3e-bc5ef35432e7.md) · *ft*
+- [Christmas comes on time as US parcel deliveries beat Covid snarls](89491e33-346d-4157-847c-fd530bd8e6f4.md) · *ft*
+- [AstraZeneca booster raises antibodies against Omicron less than Pfizer, study shows](55b7bdc6-5bd3-41b6-8d01-91e2f92cff4c.md) · *ft*
+- [Mario Draghi and Emmanuel Macron: The EU’s fiscal rules must be reformed](ecbdd1ad-fcb0-4908-a29a-5a3e14185966.md) · *ft*
+- [Quentin Blake: The Drawing of My Life — charming portrait of a prolific illustrator](0e9ad241-b2fd-43f4-998c-e4ef416c0906.md) · *ft*
+- [Billionaire businessman targets UK listing for ‘caviar of iron ore’ project](892d78fd-a255-4d92-951c-d384b77d0742.md) · *markets*
+- [Person of Interest 2021: The Longlist](0913ed01-e185-4e59-85ae-560cf9aa7e02.md) · *alphaville*
+- [Four trends that defined the 2021 energy sector](06ffb1b1-ade6-417b-9aae-4d86a47e7e78.md) · *markets*
+- [O Little Supply Chain Troubles of Bethlehem](d8499ebb-3abc-40cf-98da-23ee7be29b63.md) · *ft-view*
+- [IMF says Argentina bailout programme was ‘too fragile’ to succeed](0b668888-4b0e-4357-a5be-49d7f6f21d35.md) · *ft*
+- [US and Russia to hold talks over Ukraine in early January, says Putin](481d2685-733b-47fb-b74d-b452997b672e.md) · *ft*
+- [Flutter to buy Sisal for €1.9bn as it seeks to take Italy’s top betting slot](1c08f231-7ffe-4f6c-b938-87e650196f59.md) · *ft*
+- [Britons shun restaurants and bars as Omicron drives economic slowdown](dea539e9-c589-4abd-9865-ef104751b2ba.md) · *ft*
+- [2022 forecasts: and they all lived happily ever after](564d023b-4baa-4411-8c91-4a78ae019ff7.md) · *markets* (lex)
+- [Christopher Hogg, British industrialist, 1936-2021](31a3de89-0256-4660-b903-46e9523f102c.md) · *ft*
+- [Europe’s biggest energy users warn soaring costs will hit competitiveness](8dc159b2-e77a-4357-bda2-a97e9e8b9ce3.md) · *markets*
+- [Brexit one year on: the impact on the UK economy](c6ee4ce2-95b3-4d92-858f-c50566529b5e.md) · *ft*
+- [Jancis Robinson on the best time to drink seriously expensive wine](bffb7c79-2aac-4474-afed-2a83fb0443b4.md) · *ft*
+- [Tech lobbying: pandemic profit uptick means more spending in Washington](6f79f8c6-8eda-4eb3-bfe3-32c3fa10fb26.md) · *lex* (technology)
+- [Franco-Italian call for investment intensifies debate over EU budget rules](a5954a79-e1d7-4628-807a-aff685dddcb3.md) · *ft*
+- [Spare a thought for Afghanistan this Christmas](cb4e6751-23a2-426e-b68a-384f02799aa3.md) · *ft-view*
+- [Omicron cases much less likely to need hospital stay, says England health body](0cfdf963-f8fd-4f01-bf5c-c555d0325b03.md) · *ft*
+- [What ‘Squid Game’ tells us about the changing face of globalisation](1a661eb7-960c-4aeb-845a-a4b82c98fc3c.md) · *gillian-tett* (technology)
+- [Balfour Beatty US arm to pay $65.4m after fraud guilty plea](970e58a0-b897-4d04-9b5c-591b2835949e.md) · *ft*
+- [Spain reaches deal with employers and unions on labour reforms](3d0209cf-2712-4b2a-9f1d-80011fc73b73.md) · *ft*
+- [Citigroup: Fraser’s razor needs to cut deeper](5a12ab2e-facc-4061-abcd-dc28571a8a0b.md) · *lex*
+- [EU urges caution on any ban on imports made with forced labour](748a837b-ac51-4f2e-9a5d-3af780ec8444.md) · *ft*
+- [France and allies condemn deployment of Russia-linked mercenaries in Mali](65607123-3d19-4c77-8747-42c1f36299cf.md) · *ft*
+- [Champagne sparkles as low supply and fizzy demand boost prices](49d6e761-a016-4a83-a041-31a7da28042f.md) · *markets*
+- [FirstFT: US stocks close at record high](0aa5ac2c-6a76-4331-903d-95b823e2633d.md) · *martin-wolf* (gillian-tett)
+- [Amazon settlement with labour board paves way for workers’ union](507707bd-376f-4cd6-a327-87ed80efedb5.md) · *ft*

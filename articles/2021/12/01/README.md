@@ -1,6 +1,6 @@
 # 2021-12-01
 
-141 articles · [December 2021](../README.md)
+169 articles · [December 2021](../README.md)
 
 - [Letter: A magnetic polar reversal would be disastrous too](5ca4d49e-57b4-47d3-8db7-8c121271c479.md) · *ft*
 - [Letter: India can learn from the mistakes of its ID system](f4e50dd2-2748-4ebd-b2a5-c0c4fb57991c.md) · *ft*
@@ -20,8 +20,10 @@
 - [Letter: Sci-fi is not a good guide to AI’s military capability](df06de15-ed2e-466d-a5c5-e3b6ef9676a0.md) · *ft*
 - [Learning to take leadership roles in the arts](5a230dcf-c844-422e-9499-62bc832ff0e1.md) · *ft*
 - [KPMG threatened with ban on bidding for UK government contracts](692cf095-18e3-4cbf-8827-7903c743ea29.md) · *ft*
+- [Rise of ESG adds to pressure on European defence companies](e14ea515-a6f3-4763-9def-7bc40d3b2e4a.md) · *markets*
 - [Boris Johnson’s interventionist approach to industry defies UK election vow](05e80695-b49f-46e5-bb74-a09191723c00.md) · *ft*
 - [Big screen bets: novel platforms for investors in indie film](d4924a75-aec8-49fe-856a-f5e062ed71f8.md) · *ft*
+- [Local buyers push up prices for premium ski properties](ffe70ca7-7c1d-4b01-85f4-e09f1c3915c3.md) · *ft*
 - [Sheikha Al Mayassa Al Thani, the woman behind Doha’s bid to become a cultural hub](60587fb2-d1de-4f2f-8aa3-b0991f98bf49.md) · *ft*
 - [Stock market fragility](dd9b0529-05ad-4a6d-9436-fc62c7a80c83.md) · *ft*
 - [Renewable energy pace must double to limit global warming, IEA says](317424af-a559-4598-a4df-5fe7c9fff947.md) · *markets*
@@ -42,6 +44,7 @@
 - [National security concerns pile pressure on ‘splinternet’ cracks](e4b87d3d-d2f4-4ba2-9602-6fd330bac6f6.md) · *technology*
 - [Covid backlash: Europe’s populists eye opportunity in never-ending pandemic](7ef50a97-c12d-4905-b6da-75c3c7bb4f16.md) · *ft*
 - [Private equity digs miner’s balance sheet](60ba2335-3ad1-4323-a788-782b486857a9.md) · *markets*
+- [Online streaming looks to Asia for steady flow of subscribers](d972786e-8503-418c-bfa5-525ab4eba236.md) · *technology*
 - [Will Covid vaccines have to be updated for Omicron?](2e272227-26b8-4dd7-9380-0c95bd8952ed.md) · *ft*
 - [FT-Omdia Digital Economies Index: spotting the next tech growth markets](d6ebd098-3f81-4638-afba-b1a1a572163c.md) · *markets* (technology)
 - [Digital demand sets cloud computing on course for next stage](5e0774a5-4a04-4b12-a8e0-09891bae7a09.md) · *technology*
@@ -49,6 +52,7 @@
 - [China-Singapore ETF connectivity plan is ‘making good progress’, regulator says](929a34a5-9fc9-446d-9eb7-3c4ca8885870.md) · *markets*
 - [Full-fibre broadband fuels investor appetite for fixed line](9b4d9c81-a8c8-4055-a4a5-7d8769898c7a.md) · *technology*
 - [The future of work](7202c5d4-fbc9-4ad7-93c2-cb05e6b582e9.md) · *ft*
+- [EU gets closer to unlocking Poland recovery plan](f869f9fc-5d22-4cc8-a10c-072e15015a46.md) · *ft*
 - [‘Transitory inflation’ is dead, long live transitory inflation](1b8a0778-3681-4f87-ae83-aa65c0ed13ee.md) · *unhedged* (markets)
 - [Episode 22](3ffb2f59-c374-473c-b820-f95c154b3a51.md) · *ft*
 - [Discovery of Omicron variant in US prompts late sell-off in stocks](e8e27b4e-805c-401b-bacd-75404120c479.md) · *markets* (equities)
@@ -107,6 +111,7 @@
 - [Von der Leyen calls for EU ‘discussion’ on mandatory vaccination](3e96d309-0283-4a33-9fc0-2bc5de22cb5f.md) · *ft*
 - [Cultural ties between Spain and Mexico hold fast in a political storm](9249157b-ee3c-48b9-85ae-d2d098090719.md) · *ft*
 - [30,000 UK households remain without power after Storm Arwen](dbdbf711-2751-4ad7-a1c6-cb73b6223f76.md) · *ft*
+- [Diem was too meta for Marcus](e2993a11-e031-41f7-9ea5-3127befb940e.md) · *markets* (technology)
 - [Epstein accuser testifies she was introduced to Donald Trump](66e62edc-6125-4f59-8a04-ca975aeb3507.md) · *ft*
 - [Omicron variant detected in the US for first time](d4ed8acc-49ba-4036-b299-36763f6707ee.md) · *ft*
 - [Fujifilm to double size of Teesside plant that makes Covid vaccine](d4b5a9e4-3af3-4132-8b84-6c02fab6fa5b.md) · *ft*
@@ -115,6 +120,7 @@
 - [Brexit fears hold back US-UK trade deal](608e5634-9894-449d-9a09-4f903f0e7169.md) · *ft*
 - [Bracken Bower prize 2021: the winners](f7bce732-8a6a-4b19-8cc0-489b76220da9.md) · *ft*
 - [WTA suspends tennis tournaments in China over Peng Shuai case](c827fb41-e5fe-49cf-a31c-aa99b4a56d2e.md) · *ft*
+- [FirstFT: Brexit fears hold back US-UK trade deal](584737be-5ea4-4de3-bdf6-5f88dddf2c7b.md) · *ft*
 - [UK purchases additional 114m coronavirus vaccine doses](b809c6e5-baa5-43d2-b666-6067d90ad3ed.md) · *ft*
 - [Sobering analysis of cyber weapons arms race wins FT/McKinsey book prize](35f93c24-2f40-45c8-b22b-da7f8df8d977.md) · *technology*
 - [Turkey’s finance minister resigns amid plunge in lira](3afaf07c-0e91-4882-bd1c-6f0fd2c60fde.md) · *markets*
@@ -122,23 +128,45 @@
 - [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](1a08e135-9965-43d3-9671-d616bf9f1bac.md) · *ft*
 - [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](1daf124c-b2ba-4811-8673-2fdbe31036e8.md) · *ft*
 - [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](1f73415b-d2c2-4bf8-bdd1-880b27d22c1f.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](25f99c83-ff36-4094-9eec-5bbe9040de10.md) · *ft*
 - [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](2658ce25-defe-4f89-860f-c2cce88ceb5d.md) · *ft*
 - [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](269b40d3-9039-4a85-bad1-4ea073f307c3.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](2fb34f45-cfaa-4565-a622-ddbfd582c41a.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](37b6c953-fe12-4342-bfa5-440c20986422.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](391c0d55-5d12-4900-bc43-a8beb7730f23.md) · *ft*
 - [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](3b2691eb-68a4-450f-9d09-ef7c0dd0c3a6.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](40d63bad-ef0e-4eee-840c-79d45924f6cf.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](416ce307-8acf-47d0-b823-7dfe1f1e9640.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](47aa6c95-d7e8-4bf8-9fcd-d25ab52f9780.md) · *ft*
 - [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](48f8720b-aa35-4f3d-9c48-a558da674e22.md) · *ft*
 - [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](4a9f197c-c504-48c3-b072-37db4baa67db.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](526c46d4-7a85-4500-8e57-3311bbebeb80.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](5cac806a-9af3-496d-8641-c681376591df.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](62753f7f-ebc7-44dd-99c1-a8c53661b47f.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](6279fdde-a428-468a-8dfe-913ff2d0c6b7.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](64744243-d037-4157-ba12-4976fd3dc122.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](6512395f-2030-46c0-9011-91dcd6b5a09e.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](6ba33a4e-e076-485c-8002-16db2eec36b7.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](6baae2bd-1fa7-4992-a32e-b42380da7059.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](7209f2e7-032d-4a50-9424-f0f5b9d8e3a3.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](7867d4bc-7950-4449-9893-eae0ae16ecfa.md) · *ft*
 - [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](7a90d20b-1a42-46a5-b87c-2e819c2e6af3.md) · *ft*
 - [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](7b4af8c5-7aff-4a9a-bc99-1b363aefc77b.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](835abfce-ab82-4a85-a787-86f528213d96.md) · *ft*
 - [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](911d6be2-954d-4c8a-a6a7-8fb5930d1550.md) · *ft*
 - [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](915b67c6-b945-4c41-91ca-dc12bb18eb3f.md) · *ft*
 - [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](93ac9fac-975a-4519-9371-8b4129706c5c.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](9c49564c-1bb2-4840-b2d8-70693826197b.md) · *ft*
 - [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](a2763fc9-7630-45ab-bc15-1a928f621b05.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](a4673b2f-f6b1-4aa5-996d-c5d573f467cd.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](abd142cd-b171-4a74-b208-aa5b03453f1e.md) · *ft*
 - [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](acb5f831-e374-4d25-8e24-63f81c2d43c7.md) · *ft*
 - [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](b1f4c0cd-61d3-4a46-a913-ab3f0748fba6.md) · *ft*
 - [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](b2de4f68-fd1b-4194-80cd-8abaa5a98feb.md) · *ft*
 - [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](c3101f4a-4b0a-4d28-85e8-f32f1cc994a9.md) · *ft*
 - [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](ce50bb01-c8a3-4964-a1ab-9cf40911513c.md) · *ft*
 - [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](d0c57ebd-eaa2-4ef5-98dd-74da7575cb68.md) · *ft*
+- [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](e31ac375-dde2-49c2-959b-cc27629712ee.md) · *ft*
 - [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](e5ee7d0d-f663-4632-a02a-0a7c99b45b82.md) · *ft*
 - [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](e9ed43bc-0386-4369-99ac-ab4c8187b9ad.md) · *ft*
 - [News updates from December 2: Opec+ strikes deal to keep boosting oil output, Germany moves towards mandatory Covid vaccination, US imposes new sanctions on Belarus over migrant crisis](f5a4e45e-8ecf-4db9-96d6-33d77d021081.md) · *ft*

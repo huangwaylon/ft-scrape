@@ -1,11 +1,16 @@
 # 2021-12-14
 
-102 articles · [December 2021](../README.md)
+140 articles · [December 2021](../README.md)
 
 - [Letter: Neutrality would answer the Ukraine question](241e09b4-0030-4e82-b5fd-0c98a7b7e08a.md) · *ft*
+- [Letter: In defence of cheese and wine Covid office parties](80db8d47-5799-4d8f-80e6-ff0896b71d0c.md) · *ft*
 - [FT Crossword: Number 16,968](a21a6bd7-550e-497f-beee-91791db14c68.md) · *ft*
+- [Letter: Inflation fears and credit defaults provide a catalyst](ff02e629-6c15-4131-a60f-4f7e0db3ee0a.md) · *ft*
+- [Letter: Spruced up with a classical reference](6a683937-982d-4419-9142-90ad68141362.md) · *ft*
+- [Red flags raised at third of electronic money institutions, researchers warn](c8a88f99-21ad-4e43-a4ae-7830f877fb58.md) · *markets*
 - [Letter: EU must curb the use of recommendation algos](5803955b-5df2-4d10-9603-a7da92b061a9.md) · *ft*
 - [Two-thirds of employers back rise in UK statutory sick pay, survey finds](2dad6bc1-7e8f-4341-94de-695b3b619d3e.md) · *ft*
+- [Force Big Tech to assess algorithms for harm they cause, say UK MPs](582221f0-c697-448a-99c6-925253053349.md) · *technology*
 - [UK to inject ‘common sense’ into human rights legislation](fadddf0a-fcd4-4f9b-855b-5bec6090b13e.md) · *ft*
 - [Japan’s first female trade union head was urged by men to turn down job](07cbdc03-c2f3-42ab-8c3b-36fda0232eed.md) · *ft*
 - [Letter: Was the first Treasury secretary a Keynesian?](001f399f-3608-4e5e-a256-b90dc6702fe5.md) · *ft*
@@ -13,13 +18,17 @@
 - [How To Scent It: the fragrance trends you need to know](dbef3eeb-60dd-4306-b4bf-bae76241a5ee.md) · *ft*
 - [Repeat - What’s your financial New Year’s resolution?](2873fa9e-d659-45ed-ae6c-5abc5b5daa65.md) · *ft*
 - [The battle inside JPMorgan over A-Rod’s millions](b29bd798-623d-494a-bc1c-690ecd9c3013.md) · *ft*
+- [Will new IR35 rules cause me problems with HMRC?](5e40302a-7dda-4a69-a449-94a46e431fd2.md) · *ft*
+- [The battle inside JPMorgan over A-Rod’s millions](6c90116a-d978-4b3c-9fba-0b57b2a42aec.md) · *ft*
 - [The return of inflation: crunch time for the European Central Bank](e01ce60c-f602-4110-bb64-7fd60689b099.md) · *ft*
+- [Why do Covid boosters offer greater protection against Omicron?](8a6a0ec8-fd07-49cd-a3f5-386a06269a5c.md) · *ft*
 - [How an unknown buyout firm pulled off a $4.5bn deal with a novel structure](254d8ce3-de74-43f5-8cb9-3bbaa23d8c84.md) · *markets* (technology)
 - [UK gyms call for ‘urgent’ government support as working from home measures hit attendance](f10a1761-68d9-4dcb-aebc-63f9f5250edf.md) · *ft*
 - [Ark-related funds to launch in Europe](5ca483eb-8cf7-44b9-8520-4d45090a0f20.md) · *markets* (equities)
 - [The Hare with Amber Eyes at the Jewish Museum — ghosts of a lost world](847a1aa5-89ff-449e-bf6f-2538edf04acb.md) · *ft*
 - [New Bulgarian PM pledges U-turn on North Macedonia’s EU ambitions](0c724214-0342-47ff-98a6-1a07086d29c6.md) · *ft*
 - [Need relief from the stress of screen time? There’s an app for that](221cf7c4-56e7-4c7e-b6c0-cc3737da0330.md) · *technology*
+- [The best films to take you to Hong Kong](d8d4e916-d68c-44e4-8887-1ec40481df8f.md) · *ft*
 - [Nile Rodgers wants you to play his guitars](e70402e9-c393-44b0-acf5-08c54338dddb.md) · *ft*
 - [Andrea Orcel shows persistence pays . . . handsomely](28e759dd-41b9-4971-b06d-3d0426665b94.md) · *ft*
 - [‘Money is no object’: Ghislaine Maxwell trial shines light on class divide](0b9d93da-1687-4eb1-bd53-0a84a1b40dff.md) · *ft*
@@ -29,47 +38,64 @@
 - [High hopes for private credit](0d2d81cb-614b-4f9a-b415-710749f76ee4.md) · *unhedged* (markets)
 - [EU energy market proposals won’t fix current gas crisis](a9ca8404-fd72-4812-971f-be9a91f66633.md) · *ft*
 - [Antony Blinken blasts ‘aggressive’ China in Indo-Pacific policy speech](61468438-c3d0-474e-a475-61995cf2de84.md) · *ft*
+- [UK employment rises despite end of furlough scheme](da816022-3a83-428f-90a3-04649b258918.md) · *ft*
 - [Patrick Drahi’s Altice raises stake in BT to 18%](07f138f5-7e86-4e67-a5e9-7c8ae32eb0bd.md) · *ft*
 - [‘Russia’s conscience’ on trial as civil rights group faces closure](5c64a174-ad92-4d3f-8f92-db2e116e4cd7.md) · *ft*
+- [Drahi raises BT stake but rules out bid](98b5e767-8d28-4b05-b6a6-296693017b0e.md) · *ft*
+- [Rentokil to buy US extermination specialist Terminix in $6.7bn deal](9182feea-3dd5-406b-8b70-d3e1e7090227.md) · *ft*
 - [US stocks drop after report shows sharp rise in producer prices](178c1b74-ee80-4c93-ac78-740394ca4110.md) · *markets* (equities)
 - [The Bank of England should wait for clarity](89946e06-bd7f-41f8-ae38-12dbec543865.md) · *ft-view*
 - [Isda proposes market rules to cover crypto ‘disruptions’](bed2cff8-e0d1-492b-afa1-c2ae5c2f5dcb.md) · *markets*
 - [China Mobile set to list in Shanghai](769caae2-f11f-4926-a56e-9abc3902ff8a.md) · *technology*
+- [Contract bridge: Suit decided upon; imagine the hidden holdings and select killer card](cd0720ca-3a9a-4b9e-b3c5-fb8d051d5080.md) · *ft*
 - [Galp and Northvolt to build Europe’s biggest lithium plant](d6d1d1b7-8084-43e3-bff2-c2b36bd4f508.md) · *markets*
 - [Linde: pandemic winner pushes into hydrogen](43a2eda2-72a1-46ce-8e4c-9d747d0f0d21.md) · *lex*
+- [Nato chief Jens Stoltenberg seeks to head Norway’s central bank](d3f60084-4960-46be-b26c-3c7f62d02bb7.md) · *ft*
+- [Weird stocks — and why I should have bought them](9628ddd4-7d73-4a4c-9e0a-87235214c09e.md) · *markets* (equities)
+- [National Express to buy Stagecoach for £470m](8702d0f4-baee-46fc-a477-605c5a95a297.md) · *ft*
 - [Episode 50](eb6958b6-7a05-4c79-8121-39e5cc03e610.md) · *ft*
 - [Global shipping optimism looks overdone](0b835564-4869-498f-967f-32ef7875541f.md) · *ft*
 - [Shipbuilders/LNG: EU deal veto could free Daewoo and curb gas costs](df25dd5f-8c33-4e78-becc-97549176a121.md) · *lex*
 - [Pfizer says Covid drug offers strong protection and should work against Omicron](16796f92-5845-4b83-8e96-39d5c2fd13ea.md) · *ft*
+- [Exxon activist Charlie Penner on the energy transition's false narratives](7052867a-bf80-4f90-a622-13b8dc723a27.md) · *markets*
 - [Shelve the sweatpants — and 9 other style resolutions for 2022](776d0669-6568-4ffb-bd50-f0303f98064c.md) · *ft*
+- [Gaming needs to end its stereotyping of the Arab world](a4ab3e86-a6b5-4bbb-8f38-2fbe13257d9a.md) · *technology*
 - [IMF tells Bank of England to raise interest rates](ca15ce59-ca72-497c-bf7a-c1482d972f01.md) · *ft*
+- [The US is not responsible for China’s rise](917596e5-66e1-4bd4-88da-42d4d3bf5b3a.md) · *ft*
 - [US justice department probe adds to rotten year for short-sellers](e898bf89-0881-4293-8380-e1691acaaf6b.md) · *markets*
 - [The winter tipple that links a French château to a Lancashire miners club](7ca75f00-897b-40a4-82a3-da940c20d7cd.md) · *ft*
 - [England to drop all 11 countries from coronavirus travel red list](233f7fe0-9b24-4aed-86c0-c6cbf064d245.md) · *ft*
 - [Adani signs 4.7GW solar deal with Indian state-run provider](2bc77760-97ed-4fa4-9f5c-3c6487156d42.md) · *ft*
 - [BT/Altice: Drahi will struggle to split off Openreach](66d2ab8b-d93b-4b91-8efd-396659f59c5a.md) · *lex*
+- [Toyota to spend $35bn on electric push in effort to take on Tesla](4e940aef-4513-462f-891b-2592d3e2ffc1.md) · *ft*
+- [Two Pfizer doses give 70% protection against hospitalisation from Omicron, study shows](9c29df24-25e9-4cc0-afab-07a234978b6a.md) · *ft*
 - [Hackers launch more than 1.2m attacks through Log4J flaw](d3c244f2-eaba-4c46-9a51-b28fc13d9551.md) · *technology*
 - [Hong Kong central bank staff send care packages to quarantining bankers](a1c387a1-70c5-4ca8-8e13-fb3af1dcbf0d.md) · *ft*
 - [Ofgem chief: we need to go much further in regulating energy suppliers](99f79a97-e496-4162-96cf-6564fba86f05.md) · *markets*
 - [Ofgem chief admits energy supplier market rules not ‘ready’ for wholesale price shock](2eac0501-a2f8-4b16-ac55-eedf224459bb.md) · *ft*
 - [UK and European gas prices rise on Russia-Ukraine concerns](17b58434-be03-4cb8-b75a-456e49f3bc0b.md) · *markets*
+- [Podcast dissects the distressing truth of reality TV](a90e1ab5-dbc6-47be-ac99-86e79026011b.md) · *ft*
 - [UK financial regulator rebuked for handling of banks’ mis-selling scandal](9c2ea44d-72c1-4f5f-aaac-f46feffda6af.md) · *markets*
 - [Episode 51](ef6917a3-c663-4081-8c74-6869d8e893c2.md) · *ft*
 - [UK government vetoes reappointment of another two Channel 4 directors](9be74f15-8ba7-45a9-9cc7-98ae7960a204.md) · *ft*
 - [Tunisia’s populist president promises elections next year](d4a25b46-d681-4bcc-9ce3-eaec463dd4b3.md) · *ft*
+- [Nothing says ‘Christmas’ like the festive buzz of a holiday job](91e2d8db-97c3-4410-9199-0e00430ec3f4.md) · *ft*
 - [UK to cover payouts for former Post Office workers wrongly convicted of theft](c71a4db2-e39a-473f-b654-ccb20410d948.md) · *ft*
 - [Congress votes to lift US debt ceiling to narrowly avoid default](1bcdaf0a-6cd0-4369-9dec-55b900f7be6e.md) · *ft*
+- [KKR acquires £300m stake in PureGym](5eee9274-c088-49a2-8dc6-8db38121983d.md) · *markets*
 - [Covid’s winners: a blip, or the new normal?](c797c057-45b4-45d3-87f1-f14dec8a3423.md) · *alphaville* (markets, equities)
 - [Surging US producer prices add to pressure on Fed to accelerate taper](99c75c70-20e9-49d7-b8f0-c1149e18e23b.md) · *ft*
 - [Stagecoach/National Express: defensive bus deal needs more axle grease](f4ae1849-bfb1-48f2-8905-6ebad2296c66.md) · *lex*
 - [Rentokil/Terminix: ratcatcher sees chance of a killing in $6.7bn US deal](25f201ba-8f7b-4740-ba1d-4ca3f9d9146c.md) · *lex*
 - [Winchester attracts space-seeking buyers from London](f13b3fc9-b921-4189-b8f1-e1074ecdc450.md) · *ft*
 - [Nightcaps worth going to bed with](7657351a-aded-4743-a218-cb6917ccf46e.md) · *ft*
+- [House holds top Trump aide in contempt amid January 6 text revelations](f5981a3d-4971-47e9-81c5-8ed577928b34.md) · *ft*
 - [UAE suspends talks with US over purchase of F-35 fighter jets](7ab35684-d536-4908-89d6-a730d844c8d6.md) · *ft*
 - [Why the Indian farmers’ movement is a lesson in democracy](780749be-0873-400c-9a73-31b9720a1528.md) · *ft*
 - [Beijing turns inward as US decoupling gathers pace](a8bb0913-8cf3-4a46-a1eb-32c23d79d079.md) · *ft-view* (technology)
 - [Activists: ‘as-converted’ voting wheeze forces them to PIPE down](b1a958a9-5575-4604-9e0b-850c1d2dc581.md) · *lex*
 - [Chanel appoints Unilever veteran as global chief executive](39d03af0-219d-49b9-8e4d-864415098090.md) · *ft*
+- [How did the UK reach 200,000 Omicron infections in one day?](d69a0a68-d5ac-4ac3-98ac-1bbceec513b6.md) · *ft*
 - [Boris Johnson hit by big Tory rebellion on coronavirus restrictions](43d9b13a-f58b-4059-9cec-b6022908bc6b.md) · *ft*
 - [Hackers hammer servers running flawed software](e85d3952-e08b-43c7-bd0b-bbeaddedc1d4.md) · *technology*
 - [Boris Johnson fails with plea for Conservative MPs’ loyalty](0136395c-4adf-4545-a1d7-c55e8dcdf2c4.md) · *ft*
@@ -77,8 +103,10 @@
 - [China and Russia threaten ‘free and open’ internet, UK warns](561fe2ec-1a89-47dc-ba29-c902746ee6bc.md) · *technology*
 - [Say goodbye to the weekend](fb340a38-6157-494b-8eb5-ceecf2ba6bd4.md) · *ft*
 - [Apple’s nightmare before Christmas: supply chain crisis delays gift deliveries](a74d722c-103e-42f0-a62c-9f17b7f72656.md) · *technology*
+- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](00ef8f73-a066-4abd-a61d-2a06e88a0e69.md) · *ft*
 - [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](05dfd3ae-9e52-419e-a3cc-ec2538e1e41f.md) · *ft*
 - [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](0bc4282a-d501-40a6-bd6c-3be8d7e0b3b2.md) · *ft*
+- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](0d4417a6-9b36-4ab7-8cde-8166addff68a.md) · *ft*
 - [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](0d50d10a-83c0-4a67-a362-33fd65570a45.md) · *ft*
 - [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](143fd0b9-adeb-414c-9f1a-5692298d1053.md) · *ft*
 - [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](181811aa-049d-4a0a-8f01-8a12e9a1155b.md) · *ft*
@@ -101,6 +129,16 @@
 - [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](9a391174-3d4e-4735-831d-f7b0059b5c96.md) · *ft*
 - [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](9c553f19-13e2-40ec-9772-0181ed8aaff3.md) · *ft*
 - [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](9f65102c-d7dd-40b1-97ba-9bf5ea23e139.md) · *ft*
+- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](b2fff933-d2c6-4f68-85bf-425a2834a124.md) · *ft*
+- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](cb2d5cdd-2871-4955-af6f-a2bfdb771c3a.md) · *ft*
+- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](cc66fdd1-eca0-4085-adf2-227b3ef48eed.md) · *ft*
+- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](cf31422a-59db-4e21-b48b-7834b4c578da.md) · *ft*
+- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](d5c665b4-cb00-4ef2-88e1-499fe8c40062.md) · *ft*
+- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](d7054552-2bb0-4736-aa08-49d63cd6184e.md) · *ft*
 - [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](dc27acfe-7857-454a-9787-488b28e4d4b7.md) · *ft*
 - [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](e8f9747c-9fe7-4297-b691-bb8405f250cf.md) · *ft*
+- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](f5a454c6-cc08-4760-b654-e750f55d33c4.md) · *ft*
+- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](f69c9c67-6686-4405-8e5a-426b90969e2c.md) · *ft*
+- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](fc218219-5242-4a11-837a-3cd40055bc02.md) · *ft*
+- [News updates from December 15: Fed officials expect three rate rises next year, UK daily coronavirus cases hit record, SoftBank’s Fortress Investment buys Punch Pubs for £1bn](fc409973-c73d-4df6-a50e-6f1bda7d86d4.md) · *ft*
 - [Lockdown Christmas party photo puts Tories under renewed pressure](6f1c2410-f50f-438f-81c8-6e17bfa8c569.md) · *ft*
