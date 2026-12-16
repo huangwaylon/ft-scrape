@@ -1203,5 +1203,61 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "555446e9-b171-45e0-9788-4eaa1b84a55e": {
+    "firstSeen": "2026-12-16T07:34:04.388Z",
+    "feed": "world",
+    "title": "Inflation unexpectedly held steady at 3.6% in November",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "088d3368-bb8b-4ff3-9df7-a7680d4d81b2": {
+    "firstSeen": "2026-12-16T07:34:04.388Z",
+    "feed": "world",
+    "title": "Global inflation and interest rates tracker",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "4dde5305-3c91-4275-b672-f2de32cfc536": {
+    "firstSeen": "2026-12-16T07:34:04.388Z",
+    "feed": "world",
+    "title": "China says Trump and Xi agreed to ‘co-operate’ on chips",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "bf4fa491-4847-4cec-ae28-11639b5f7e8a": {
+    "firstSeen": "2026-12-16T07:34:04.388Z",
+    "feed": "world",
+    "title": "Heathrow gets go-ahead to raise passenger charges for £6.6bn upgrades",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "23b80ef5-7937-4d0b-bc19-03f0ff35d9ab": {
+    "firstSeen": "2026-12-16T07:34:04.388Z",
+    "feed": "world",
+    "title": "A little Christmas cheer for stocks",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "269c762d-e1bb-415d-a677-e065a96e9872": {
+    "firstSeen": "2026-12-16T07:34:04.388Z",
+    "feed": "world",
+    "title": "AI-assisted cyber attack could block cash withdrawals, Burnham warns",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "a2b10ee3-216f-4b1c-b70b-356039893890": {
+    "firstSeen": "2026-12-16T07:34:04.388Z",
+    "feed": "world",
+    "title": "Burnham ‘can’t say for certain’ that he still wants to rejoin EU",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

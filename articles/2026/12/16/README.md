@@ -1,6 +1,6 @@
 # 2026-12-16
 
-31 articles · [December 2026](../README.md)
+37 articles · [December 2026](../README.md)
 
 - [Asia’s capex supercycle lives on](a03a4ada-a26b-45c3-95d0-6897f04f2c84.md) · *world*
 - [Every UK household to pay £150 levy to fund the BBC](93285e9e-72e3-44ca-87a7-adbd441e958f.md) · *world*
@@ -33,3 +33,9 @@
 - [Andy Burnham’s Manchester City problem](902d295e-8e87-409a-83e9-9bb81bd44e23.md) · *world*
 - [Banks are booming, fears are mounting](d9ca4b76-1cea-4f1c-abda-89548599f792.md) · *world*
 - [Allies must provide long-term funding for Ukraine, urges Nato’s former chief](908e3802-6835-48dd-b1d9-5bdcd4a0db0e.md) · *world*
+- [Burnham ‘can’t say for certain’ that he still wants to rejoin EU](a2b10ee3-216f-4b1c-b70b-356039893890.md) · *world*
+- [AI-assisted cyber attack could block cash withdrawals, UK’s Andy Burnham warns](269c762d-e1bb-415d-a677-e065a96e9872.md) · *world*
+- [A little Christmas cheer for stocks](23b80ef5-7937-4d0b-bc19-03f0ff35d9ab.md) · *world*
+- [Heathrow gets go-ahead to raise passenger charges for £6.6bn upgrades](bf4fa491-4847-4cec-ae28-11639b5f7e8a.md) · *world*
+- [Inflation unexpectedly held steady at 3.6% in November](555446e9-b171-45e0-9788-4eaa1b84a55e.md) · *world*
+- [China says Donald Trump and Xi Jinping agreed to ‘co-operate’ on chips](4dde5305-3c91-4275-b672-f2de32cfc536.md) · *world*
