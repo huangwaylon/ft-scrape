@@ -28,7 +28,7 @@ concurrency:
 jobs:
   poll:
     runs-on: ubuntu-latest
-    # poll (a 50-article backlog ~45 min at ~55s/article, steady state a few min) + the sleep
+    # poll (a 50-article backlog ~6 min at ~6s/article, steady state a few min) + the sleep
     # until the next hour's dispatch
     timeout-minutes: 100
     steps:

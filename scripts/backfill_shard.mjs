@@ -8,7 +8,7 @@
 // Usage:
 //   node scripts/backfill_shard.mjs --shard 0 --of 4 \
 //       [--sections alphaville,unhedged,markets,equities] [--since 2021-12-01] \
-//       [--budget-minutes 320] [--staging dir] [--context-mode article]
+//       [--budget-minutes 320] [--staging dir] [--context-mode article] [--challenge-bail-ms 1000]
 //
 // Writes into --staging (default backfill-out/shard-<k>/):
 //   articles/YYYY-MM-DD/<slug>.md     fetched articles (markdown corpus format)
@@ -37,6 +37,9 @@ const SECTIONS = (args.sections ?? 'alphaville,unhedged,markets,equities').split
 const SINCE = args.since ?? '2021-12-01';
 const BUDGET_MS = Number(args['budget-minutes'] ?? 320) * 60_000;
 const CONTEXT_MODE = args['context-mode'] ?? 'article'; // see ft_lib CONTEXT_MODES
+// Abandon a Cloudflare challenge page after this long and retry in the same jar
+// (the retry passes regardless; CI 2026-12-16: 54s -> 5.3s/article, 8/8 full text).
+const CHALLENGE_BAIL_MS = Number(args['challenge-bail-ms'] ?? 1000) || null; // 0 = wait challenges out
 const STAGING = args.staging ?? join(HERE, 'backfill-out', `shard-${SHARD}`);
 if (!Number.isInteger(SHARD) || SHARD < 0 || SHARD >= OF) {
   console.error(`bad --shard ${args.shard} (of ${OF})`);
@@ -120,7 +123,7 @@ try {
     await cdp.open();
     for (const it of todo) {
       if (Date.now() - startedAt > BUDGET_MS) { console.log(`[shard ${SHARD}] budget exhausted`); break; }
-      const res = await fetchArticleWithRetry(cdp, it.url, 3, { spoofHeaders: true, contextMode: CONTEXT_MODE, reconnect });
+      const res = await fetchArticleWithRetry(cdp, it.url, 3, { spoofHeaders: true, contextMode: CONTEXT_MODE, challengeBailMs: CHALLENGE_BAIL_MS, reconnect });
       if (res.cdp) cdp = res.cdp; // reconnect swaps in a fresh connection
       let status = articleStatus(res);
       // 'barrier'/'failed' are retryable: count attempts across runs; at 5 the
