@@ -1,6 +1,6 @@
 # 2026-12-16
 
-44 articles · [December 2026](../README.md)
+48 articles · [December 2026](../README.md)
 
 - [Asia’s capex supercycle lives on](a03a4ada-a26b-45c3-95d0-6897f04f2c84.md) · *world*
 - [Every UK household to pay £150 levy to fund the BBC](93285e9e-72e3-44ca-87a7-adbd441e958f.md) · *world*
@@ -46,3 +46,7 @@
 - [The challenge for the political centre](cda8b251-f888-48fc-b445-189fae851d06.md) · *world*
 - [Indonesia raises interest rates for fifth time this year](bf250e74-7381-4e5f-b029-86b3e13cf5e0.md) · *world*
 - [Ten-year plan will propose spending cuts, says Burnham](8f7c6853-e74d-4477-9e65-6ca472567bea.md) · *world*
+- [Wardrobe.NYC — now in Paris](ae388933-c1f2-4c10-97ff-824d19e65112.md) · *world*
+- [France challenges Italy over EU plans for green vehicle industry](2c10b243-8a6e-48ac-978a-173e7d61d0ee.md) · *world*
+- [The world should tell China to strengthen its currency](805a508b-e611-4828-8f6d-f88eb74dea27.md) · *world*
+- [Crunch time for Europe’s carbon market](0d5c0a8a-1569-4ab6-9ca7-12d0cd4ae388.md) · *world*

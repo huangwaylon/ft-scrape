@@ -1315,5 +1315,37 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "0d5c0a8a-1569-4ab6-9ca7-12d0cd4ae388": {
+    "firstSeen": "2026-12-16T12:34:21.208Z",
+    "feed": "world",
+    "title": "Crunch time for Europe’s carbon market",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "805a508b-e611-4828-8f6d-f88eb74dea27": {
+    "firstSeen": "2026-12-16T12:34:21.208Z",
+    "feed": "world",
+    "title": "The world should tell China to strengthen its currency",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "2c10b243-8a6e-48ac-978a-173e7d61d0ee": {
+    "firstSeen": "2026-12-16T12:34:21.208Z",
+    "feed": "world",
+    "title": "France challenges Italy over EU plans for green vehicle industry",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "ae388933-c1f2-4c10-97ff-824d19e65112": {
+    "firstSeen": "2026-12-16T12:34:21.208Z",
+    "feed": "world",
+    "title": "Wardrobe.NYC — now in Paris",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
