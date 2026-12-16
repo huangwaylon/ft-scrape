@@ -68,10 +68,10 @@ test('mergeShardStates: newest entry wins regardless of file order; restricted t
   assert.deepEqual(mergeShardStates([stale, fresh], slugs), { a: fresh.a });
 });
 
-test('pubDateDir normalizes offsets to the UTC date and falls back to rss/now', () => {
-  assert.equal(pubDateDir({ published: '2024-03-06T00:30:00+01:00' }), '2024-03-05');
-  assert.equal(pubDateDir({}, { pubDate: 'Tue, 15 Dec 2026 10:00:00 GMT' }), '2026-12-15');
-  assert.equal(pubDateDir({}, {}, new Date('2025-01-02T03:00:00Z')), '2025-01-02');
+test('pubDateDir: YYYY/MM/DD of the UTC date, falls back to rss/now', () => {
+  assert.equal(pubDateDir({ published: '2024-03-06T00:30:00+01:00' }), '2024/03/05');
+  assert.equal(pubDateDir({}, { pubDate: 'Tue, 15 Dec 2026 10:00:00 GMT' }), '2026/12/15');
+  assert.equal(pubDateDir({}, {}, new Date('2025-01-02T03:00:00Z')), '2025/01/02');
 });
 
 test('articleToMarkdown: safe frontmatter, title, media, body paragraphs', () => {
@@ -89,23 +89,35 @@ test('articleToMarkdown: safe frontmatter, title, media, body paragraphs', () =>
   assert.match(md, /First\.\n\nSecond\.\n/);
 });
 
-test('rebuildIndex: month files + README counts, stale month files removed', () => {
+test('rebuildIndex: YYYY/MM/DD tree, manifests, READMEs at every level, legacy dirs migrated', async () => {
+  const { walkArticles } = await import('../md.mjs');
   const dir = mkdtempSync(join(tmpdir(), 'ft-'));
-  for (const [d, f, title] of [['2024-01-05', 'a', 'Alpha [x]'], ['2024-01-07', 'b', 'Beta'], ['2024-02-01', 'c', 'Gamma']]) {
-    mkdirSync(join(dir, d), { recursive: true });
-    writeFileSync(join(dir, d, `${f}.md`), articleToMarkdown({ title }, { feed: 'markets' }));
-  }
-  mkdirSync(join(dir, 'index'));
-  writeFileSync(join(dir, 'index', '2019-01.md'), 'stale');
+  const put = (rel, title, rss = { feed: 'markets' }) => { mkdirSync(join(dir, rel, '..'), { recursive: true }); writeFileSync(join(dir, rel), articleToMarkdown({ title, published: '2024-01-05T09:00:00Z', jsonld: { wordCount: 500 }, paragraphCount: 3 }, rss)); };
+  put('2024/01/05/a.md', 'Alpha [x]', { feed: 'markets', sections: ['markets', 'equities'], source: 'listing' });
+  put('2024-01-07/b.md', 'Beta'); // legacy flat layout
+  put('2024/02/01/c.md', 'Gamma', { feed: 'ft', sections: [], source: 'sweep' });
+  mkdirSync(join(dir, 'index')); writeFileSync(join(dir, 'index', '2019-01.md'), 'stale'); // old month pages
+  mkdirSync(join(dir, '2019', '03', '02'), { recursive: true }); writeFileSync(join(dir, '2019', '03', '02', 'README.md'), 'stale');
   assert.equal(rebuildIndex(dir), 3);
-  assert.deepEqual(readdirSync(join(dir, 'index')).sort(), ['2024-01.md', '2024-02.md']);
-  const jan = readFileSync(join(dir, 'index', '2024-01.md'), 'utf8');
+  assert.ok(existsSync(join(dir, '2024', '01', '07', 'b.md')) && !existsSync(join(dir, '2024-01-07')), 'legacy moved');
+  assert.ok(!existsSync(join(dir, 'index')) && !existsSync(join(dir, '2019')), 'stale generated files removed');
+  const man = readFileSync(join(dir, '2024', '01', 'manifest.jsonl'), 'utf8').trim().split('\n').map((l) => JSON.parse(l));
+  assert.deepEqual(man.map((e) => [e.id, e.date, e.sections, e.source, e.words]), [['a', '2024-01-05', ['markets', 'equities'], 'listing', 500], ['b', '2024-01-07', null, null, 500]]);
+  assert.match(readFileSync(join(dir, '2024', '01', '05', 'README.md'), 'utf8'), /- \[Alpha x\]\(a\.md\) · \*markets\* \(equities\)/);
+  const jan = readFileSync(join(dir, '2024', '01', 'README.md'), 'utf8');
   assert.match(jan, /^2 articles/m);
-  assert.match(jan, /- \[Alpha x\]\(\.\.\/2024-01-05\/a\.md\) · \*markets\*/);
-  assert.ok(jan.indexOf('## 2024-01-07') < jan.indexOf('## 2024-01-05'), 'days newest first');
-  const readme = readFileSync(join(dir, 'README.md'), 'utf8');
-  assert.match(readme, /3 articles across 2 months/);
-  assert.ok(!existsSync(join(dir, 'index', '2019-01.md')));
+  assert.ok(jan.indexOf('[2024-01-07]') < jan.indexOf('[2024-01-05]'), 'days newest first');
+  assert.match(readFileSync(join(dir, '2024', 'README.md'), 'utf8'), /\| \[January\]\(01\/\) \| 2 \|/);
+  assert.match(readFileSync(join(dir, 'README.md'), 'utf8'), /3 articles/);
+  assert.deepEqual([...walkArticles(dir)].map((x) => x.rel), ['2024/01/05/a.md', '2024/01/07/b.md', '2024/02/01/c.md']);
+  // cache: an unchanged file is not re-read (poison its manifest title: it must survive), a changed one is
+  const mf = join(dir, '2024', '01', 'manifest.jsonl');
+  writeFileSync(mf, readFileSync(mf, 'utf8').replace('"title":"Beta"', '"title":"Cached"'));
+  rebuildIndex(dir);
+  assert.match(readFileSync(mf, 'utf8'), /"title":"Cached"/);
+  put('2024/01/07/b.md', 'Beta, edited headline');
+  rebuildIndex(dir);
+  assert.match(readFileSync(mf, 'utf8'), /"title":"Beta, edited headline"/);
 });
 
 test('buildSlice: skips FT house-ad teasers, keeps real posts about sales', () => {

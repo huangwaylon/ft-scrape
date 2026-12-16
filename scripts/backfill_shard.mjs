@@ -21,7 +21,7 @@
 // state/sweep-shard-<k>.tsv (append-only; terminal: ok, nobody, gaveup).
 //
 // Writes into --staging (default backfill-out/shard-<k>/):
-//   articles/YYYY-MM-DD/<slug>.md     fetched articles (markdown corpus format)
+//   articles/YYYY/MM/DD/<slug>.md     fetched articles (markdown corpus format)
 //   state.json                        slug -> {status, attempts, at, section, title} for every attempted slug
 //   sweep.tsv                         this shard's sweep state (committed history + this run's lines)
 //   summary.json                      counts for the merge job's report
@@ -35,7 +35,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { articleStatus, CDP, ensureBrave, fetchArticleWithRetry, readJsonl, resolveSections, sectionTable, sleep } from '../ft_lib.mjs';
 import { buildSlice, buildSweepSlice, mergeShardStates, parseSweepTsv, sweepLine, sweepSections, SWEEP_TERMINAL } from './backfill_lib.mjs';
-import { articleToMarkdown, pubDateDir } from '../md.mjs';
+import { articleToMarkdown, pubDateDir, walkArticles } from '../md.mjs';
 
 const HERE = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -101,15 +101,7 @@ if (existsSync(stateFile)) Object.assign(state, JSON.parse(readFileSync(stateFil
 // (their attempts counter carries over until it reaches 5 -> 'gaveup').
 for (const [slug, v] of Object.entries(state)) if (v.status === 'ok' || v.status === 'gaveup') done.add(slug);
 // (fetch jobs use a sparse checkout without articles/; state + seen.json carry the done set)
-const articlesDir = join(HERE, 'articles');
-if (existsSync(articlesDir)) {
-  for (const d of readdirSync(articlesDir)) {
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) continue;
-    for (const f of readdirSync(join(articlesDir, d))) {
-      if (f.endsWith('.md') || f.endsWith('.json')) done.add(f.replace(/\.(md|json)$/, ''));
-    }
-  }
-}
+for (const it of walkArticles(join(HERE, 'articles'))) done.add(it.id);
 const todo = slice.filter((it) => !done.has(it.slug));
 console.log(`[shard ${SHARD}] slice ${slice.length}, done ${slice.length - todo.length}, todo ${todo.length}`);
 
@@ -259,20 +251,43 @@ try {
     // threaded, so the state/summary writes between awaits don't interleave.
     // index items first (all relevant), then sweep candidates
     const queue = [...todo, ...sweepTodo.map((x) => ({ ...x, sweep: true }))];
-    let next = 0, budgetLogged = false;
+    let next = 0, budgetLogged = false, stopReason = null;
+    // Circuit breaker: Cloudflare sometimes escalates one runner's IP so even same-jar
+    // retries are re-challenged (CI 2026-12-16: 30 ok, then 89 straight failures in 3 min).
+    // Failures burn articles' 5 lives, so when >= BREAKER_FAILS of the last BREAKER_WINDOW
+    // outcomes failed, every worker pauses (3, 6, 12 min); after BREAKER_MAX_TRIPS without
+    // recovery the shard ends the round early: untouched items keep their lives, and the
+    // next chained round runs on fresh runners (new IPs).
+    const BREAKER_WINDOW = 16, BREAKER_FAILS = 12, BREAKER_MAX_TRIPS = 3;
+    const recent = [];
+    let trips = 0, pausedUntil = 0;
+    const record = (failed) => {
+      recent.push(failed); if (recent.length > BREAKER_WINDOW) recent.shift();
+      if (!failed) { if (trips && recent.slice(-4).every((f) => !f)) trips = 0; return; } // recovered
+      if (pausedUntil > Date.now() || recent.length < BREAKER_WINDOW || recent.filter(Boolean).length < BREAKER_FAILS) return;
+      trips++; recent.length = 0;
+      if (trips > BREAKER_MAX_TRIPS) { stopReason = `circuit breaker: still failing after ${BREAKER_MAX_TRIPS} pauses (IP escalated?)`; return; }
+      const mins = 3 * 2 ** (trips - 1);
+      pausedUntil = Date.now() + mins * 60_000;
+      console.log(`[shard ${SHARD}] circuit breaker trip ${trips}: ${BREAKER_FAILS}+ of last ${BREAKER_WINDOW} failed, pausing ${mins} min`);
+    };
     await Promise.all(Array.from({ length: Math.min(CONCURRENCY, queue.length) }, async (_, w) => {
       await sleep(w * 1500); // stagger the first navigations
-      while (next < queue.length) {
+      while (next < queue.length && !stopReason) {
         if (Date.now() - startedAt > BUDGET_MS) {
           if (!budgetLogged) { budgetLogged = true; console.log(`[shard ${SHARD}] budget exhausted`); }
           return;
         }
+        while (pausedUntil > Date.now() && !stopReason) await sleep(Math.min(5000, pausedUntil - Date.now()));
+        if (stopReason) break;
         const it = queue[next++];
-        try { await handle(it, w); }
-        catch (e) { console.log(`[shard ${SHARD}/w${w}] error ${it.slug}: ${e.message}`); } // leave it for next round
+        const before = counts.failed + counts.barrier + counts.gaveup;
+        try { await handle(it, w); record(counts.failed + counts.barrier + counts.gaveup > before); }
+        catch (e) { console.log(`[shard ${SHARD}/w${w}] error ${it.slug}: ${e.message}`); record(true); } // leave it for next round
         await sleep(1500);
       }
     }));
+    if (stopReason) console.log(`[shard ${SHARD}] ending round early — ${stopReason}`);
   }
 } finally {
   // A crash/kill mid-loop must still leave a summary and a consistent state.

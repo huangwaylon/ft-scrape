@@ -7,7 +7,7 @@
 //                 [--format json|md] [--spoof] [--budget-minutes N] [--context-mode shared|article|attempt] [--challenge-bail-ms N]
 //
 // State file tracks seen article UUIDs so only new articles are fetched.
-// Output layout: <out>/<YYYY-MM-DD>/<uuid>.{json,md}  (+ <out>/latest.log summary lines,
+// Output layout: <out>/YYYY/MM/DD/<uuid>.{md,json}  (+ <out>/latest.log summary lines,
 // + <out>/README.md index when --format md)
 // --spoof uses the CDP header override (Chrome/CI), by default in a throwaway browser
 // context per article (--context-mode, see ft_lib CONTEXT_MODES); without --spoof it is
@@ -17,7 +17,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, renameSync, writeFileSync, appendFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { articleStatus, CDP, ensureBrave, fetchArticleWithRetry, ftSlug, HERE, sleep } from './ft_lib.mjs';
-import { articleToMarkdown, pubDateDir, rebuildIndex } from './md.mjs';
+import { articleToMarkdown, pubDateDir, rebuildIndex, walkArticles } from './md.mjs';
 
 const BROWSER_UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 const DEFAULT_FEEDS = ['home', 'world', 'companies', 'technology', 'markets', 'opinion', 'lex'];
@@ -89,15 +89,9 @@ const saveState = () => {
   renameSync(stateFile + '.tmp', stateFile);
 };
 
-// Slugs with a file anywhere under articles/<date>/ — backfill may already
-// have a good copy there; never overwrite it.
-const existingSlugs = new Set();
-for (const d of readdirSync(outDir)) {
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) continue;
-  for (const f of readdirSync(join(outDir, d))) {
-    if (f.endsWith('.md') || f.endsWith('.json')) existingSlugs.add(f.replace(/\.(md|json)$/, ''));
-  }
-}
+// Slugs with a file anywhere in the corpus — backfill may already have a good
+// copy there; never overwrite it.
+const existingSlugs = new Set([...walkArticles(outDir)].map((it) => it.id));
 
 // ---------- main ----------
 const startedAt = new Date();

@@ -26,7 +26,7 @@ which plain curl can fetch.
 - `poll.mjs` — RSS poller: diff feeds against `state/seen.json`, fetch new articles
 - `test_strategy.mjs` — experiment with header strategies (googlebot/facebook/…) on a URL
 - `debug_page.mjs` — dump page structure for a URL (selector diagnostics)
-- `articles/YYYY-MM-DD/<uuid>.json` — extracted articles
+- `articles/YYYY/MM/DD/<uuid>.md` — the corpus, filed by publication date (UTC); `README.md` at every level and `articles/YYYY/MM/manifest.jsonl` (one line per article) are generated — see `articles/README.md` for the schema and filtering
 - `articles/latest.log` — one summary line per poll run
 - `state/seen.json` — dedupe store (uuid → first-seen metadata)
 
