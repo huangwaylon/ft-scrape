@@ -1627,5 +1627,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "e8ebf4a9-e296-4b8d-a351-bdad5a1823ec": {
+    "firstSeen": "2026-12-16T22:34:46.795Z",
+    "feed": "home",
+    "title": "Argentina cancels 2027 primary elections in boost to Milei",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "a1fa2f3b-dd2b-4669-ba9f-aa8534237dc4": {
+    "firstSeen": "2026-12-16T22:34:46.795Z",
+    "feed": "world",
+    "title": "FirstFT: Alleged conman positioned himself as broker between US and Iran",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

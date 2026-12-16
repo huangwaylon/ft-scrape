@@ -1,6 +1,6 @@
 # 2026-12-16
 
-83 articles · [December 2026](../README.md)
+85 articles · [December 2026](../README.md)
 
 - [Asia’s capex supercycle lives on](a03a4ada-a26b-45c3-95d0-6897f04f2c84.md) · *world*
 - [Every UK household to pay £150 levy to fund the BBC](93285e9e-72e3-44ca-87a7-adbd441e958f.md) · *world*
@@ -85,3 +85,5 @@
 - [US extends $5bn loan to geothermal group with ties to energy secretary](616c28ce-1be7-4025-b94b-0d6db58806f3.md) · *home*
 - [Google agrees to allow schools to turn off AI features in $1bn US settlement](d5d6b14c-ba4d-4dc0-bdee-ff09e0190c2f.md) · *companies*
 - [Mexico City approves sweeping rent controls](425ed0b7-0971-46b2-9a1d-6124b0888eb4.md) · *companies*
+- [FirstFT: Alleged conman positioned himself as broker between US and Iran](a1fa2f3b-dd2b-4669-ba9f-aa8534237dc4.md) · *world*
+- [Argentina cancels 2027 primary elections in boost to Javier Milei](e8ebf4a9-e296-4b8d-a351-bdad5a1823ec.md) · *home*
