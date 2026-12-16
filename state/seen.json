@@ -1347,5 +1347,53 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "7d6e8cc1-1af4-4a09-92fc-2bf763587b83": {
+    "firstSeen": "2026-12-16T13:34:23.379Z",
+    "feed": "home",
+    "title": "Corporate America to boost prices sharply again in 2027",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "8e56e6db-2f32-4ba7-ae63-ffeb0b027232": {
+    "firstSeen": "2026-12-16T13:34:23.379Z",
+    "feed": "world",
+    "title": "Turkey threatens retaliation against ‘Made in Europe’ rules",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "d658d5f6-7f75-413c-9df8-98aeb9f67186": {
+    "firstSeen": "2026-12-16T13:34:23.379Z",
+    "feed": "world",
+    "title": "The mystic meaning of the JPMorgan Pyramid",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "2f546327-a4bc-4966-8d68-25646e5de5f0": {
+    "firstSeen": "2026-12-16T13:34:23.379Z",
+    "feed": "companies",
+    "title": "Evri hit with UK fraud probe over driver payments",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "44f5285e-5808-483a-b8f8-9fa50b637022": {
+    "firstSeen": "2026-12-16T13:34:23.379Z",
+    "feed": "technology",
+    "title": "AI and responsibility: who shoulders the burden?",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "b8e5a35f-b590-455f-b623-422c037384d9": {
+    "firstSeen": "2026-12-16T13:34:23.379Z",
+    "feed": "opinion",
+    "title": "Why strongmen are so weak abroad",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

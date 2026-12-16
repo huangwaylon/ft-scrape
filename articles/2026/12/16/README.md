@@ -1,6 +1,6 @@
 # 2026-12-16
 
-48 articles · [December 2026](../README.md)
+54 articles · [December 2026](../README.md)
 
 - [Asia’s capex supercycle lives on](a03a4ada-a26b-45c3-95d0-6897f04f2c84.md) · *world*
 - [Every UK household to pay £150 levy to fund the BBC](93285e9e-72e3-44ca-87a7-adbd441e958f.md) · *world*
@@ -50,3 +50,9 @@
 - [France challenges Italy over EU plans for green vehicle industry](2c10b243-8a6e-48ac-978a-173e7d61d0ee.md) · *world*
 - [The world should tell China to strengthen its currency](805a508b-e611-4828-8f6d-f88eb74dea27.md) · *world*
 - [Crunch time for Europe’s carbon market](0d5c0a8a-1569-4ab6-9ca7-12d0cd4ae388.md) · *world*
+- [The mystic meaning of the JPMorgan Pyramid](d658d5f6-7f75-413c-9df8-98aeb9f67186.md) · *world*
+- [Corporate America to boost prices sharply again in 2027](7d6e8cc1-1af4-4a09-92fc-2bf763587b83.md) · *home*
+- [Evri hit with UK fraud probe over driver payments](2f546327-a4bc-4966-8d68-25646e5de5f0.md) · *companies*
+- [Turkey threatens retaliation against ‘Made in Europe’ rules](8e56e6db-2f32-4ba7-ae63-ffeb0b027232.md) · *world*
+- [AI and responsibility: who shoulders the burden?](44f5285e-5808-483a-b8f8-9fa50b637022.md) · *technology*
+- [Why strongmen are so weak abroad](b8e5a35f-b590-455f-b623-422c037384d9.md) · *opinion*
