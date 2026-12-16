@@ -1,0 +1,20 @@
+# 2026-02-13
+
+16 articles · [February 2026](../README.md)
+
+- [Blair think-tank calls for end to ban on new UK North Sea licences](de8ab774-901f-491f-9863-00996f6b4730.md) · *markets*
+- [Broker Clear Street postpones IPO as AI fears roil US stocks](e0c71b94-b761-496c-a251-f106cbb9353a.md) · *markets*
+- [Private equity’s workaround to buy law firms](6d4719db-a274-457c-9d48-a919374f3838.md) · *markets*
+- [Crypto’s battle with the banks is splitting Trump’s base](67188f14-04da-4ad0-81c5-d913cfe85043.md) · *markets*
+- [Bankers push to avoid US regulator taking charge of British supervisor](228fa18d-8b67-4152-9604-39f89375250f.md) · *markets*
+- [Schroders is the defining deal of a glass half-empty UK](a9b425f6-6efb-4ca8-b765-5a190d9d9774.md) · *markets*
+- [The Schroders dynasty is swallowed by US retirees](73319845-e46e-4626-9540-ffa3f55873a8.md) · *markets*
+- [FTAV’s further reading](23504c46-b05e-423e-8847-e3e5c15e1a18.md) · *alphaville*
+- [What must happen for the world to stack RMB](4b083c59-c44f-4407-a142-ed03d596cc83.md) · *alphaville*
+- [The software sell-off (part one)](d5fb92b7-02fa-4c16-93f5-aa1bea70f095.md) · *unhedged*
+- [FTAV’s Friday charts quiz](313d6cb7-3b97-4f6f-8a4d-41243620f564.md) · *alphaville*
+- [ECB economists question Ireland and Luxembourg’s grip on asset managers](61df68b5-9ba7-4485-8109-779918b5d4a2.md) · *markets*
+- [EU carbon pricing tussle has global implications](ba6478a3-b16c-490d-b0f6-fc498f922154.md) · *markets*
+- [Central bankers aren’t getting along](49bcd332-563e-4926-8cc0-cd2493205e63.md) · *alphaville*
+- [Directors’ Deals: Experian chair buys shares as AI fears bite](e9e9efd3-e92c-4b13-8579-e94044ee6438.md) · *equities*
+- [What the truck just happened to transport stocks?](d52b97ba-8199-4877-b210-e7575cbdcaf2.md) · *alphaville*

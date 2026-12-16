@@ -1,0 +1,14 @@
+# 2026-05-25
+
+10 articles · [May 2026](../README.md)
+
+- [AI fever and off-exchange boom grip Japanese retail traders](2cf9dacf-08ee-4a3b-bfbe-ba6b8f3c955b.md) · *equities*
+- [Fertiliser groups cut production as Iran war squeezes sulphur supplies](3cf63a2a-f0a8-4a3b-86e8-77476af5caf7.md) · *markets*
+- [Can Exxon build the world’s biggest carbon capture business?](1ec1834b-3dd6-4872-b2e8-1f249618f8bc.md) · *markets*
+- [It’s not just SpaceX: Big Tech is dominating bond markets too](ae38705c-993c-4680-8500-86d0642f85e4.md) · *markets*
+- [Investors can no longer rely on a ‘policy put’](dcdba95d-c997-4744-8883-018db8874679.md) · *markets*
+- [Inside Chris Hohn’s Top Hedge Fund](584a0c20-72c3-4d36-9081-47627c41cf87.md) · *markets*
+- [Prize draw businesses have better luck than the average punter](72686908-c975-4a88-9f57-91f750053dac.md) · *markets*
+- [Italian state-backed bank to raise stake in payments group Nexi after CVC weighs bid](338792ab-878e-4d6f-afda-38cd285158d7.md) · *markets*
+- [Two LNG tankers pass through Strait of Hormuz](9d2cdd87-5f4c-4ce1-a2d1-610729dd4aa9.md) · *markets*
+- [The energy shock is not over yet](36345a2b-e7bc-4077-8e88-5874cf9a723d.md) · *markets*

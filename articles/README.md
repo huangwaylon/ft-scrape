@@ -1,32 +1,29 @@
 # FT article corpus
 
-5496 articles across 26 months, newest first.
+5496 articles, filed by publication date (UTC) as `YYYY/MM/DD/<ft-content-uuid>.md`.
 
-| Month | Articles |
+| Year | Articles |
 |---|---|
-| [2026-12](index/2026-12.md) | 261 |
-| [2026-11](index/2026-11.md) | 369 |
-| [2026-10](index/2026-10.md) | 331 |
-| [2026-09](index/2026-09.md) | 379 |
-| [2026-08](index/2026-08.md) | 336 |
-| [2026-07](index/2026-07.md) | 373 |
-| [2026-06](index/2026-06.md) | 355 |
-| [2026-05](index/2026-05.md) | 381 |
-| [2026-04](index/2026-04.md) | 374 |
-| [2026-03](index/2026-03.md) | 467 |
-| [2026-02](index/2026-02.md) | 405 |
-| [2026-01](index/2026-01.md) | 139 |
-| [2025-12](index/2025-12.md) | 148 |
-| [2025-11](index/2025-11.md) | 164 |
-| [2025-10](index/2025-10.md) | 168 |
-| [2025-09](index/2025-09.md) | 136 |
-| [2025-08](index/2025-08.md) | 76 |
-| [2025-07](index/2025-07.md) | 84 |
-| [2025-06](index/2025-06.md) | 103 |
-| [2025-05](index/2025-05.md) | 80 |
-| [2025-04](index/2025-04.md) | 116 |
-| [2025-03](index/2025-03.md) | 85 |
-| [2025-02](index/2025-02.md) | 65 |
-| [2025-01](index/2025-01.md) | 45 |
-| [2024-12](index/2024-12.md) | 54 |
-| [2024-11](index/2024-11.md) | 2 |
+| [2026](2026/) | 4170 |
+| [2025](2025/) | 1270 |
+| [2024](2024/) | 56 |
+
+## Filtering
+
+Every month has a `manifest.jsonl` (one JSON object per article): `id`, `date`, `published`, `title`,
+`feed`, `sections`, `source`, `words`, `paragraphs`, `bytes`. The article file is `YYYY/MM/DD/<id>.md`.
+
+- `sections`: which of the tracked sections (`sections.txt`) the article belongs to. Listing articles
+  have their section; sweep articles list every tracked section whose id appears on the page
+  (may include sidebar links); `[]` = none; `null` = not recorded (older files).
+- `source`: `listing` (section stream page), `sweep` (FT archive sitemaps), `poll` (RSS), `null` = older files.
+- Article frontmatter also has `concepts` (the FT concept ids tagged on the page), the stricter signal.
+
+```sh
+cat articles/*/*/manifest.jsonl | jq -c 'select(.sections != null and (.sections | index("markets")))'
+```
+
+```python
+import glob, pandas as pd
+df = pd.concat(pd.read_json(f, lines=True) for f in glob.glob('articles/*/*/manifest.jsonl'))
+```

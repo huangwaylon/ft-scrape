@@ -1,0 +1,21 @@
+# 2026-09-28
+
+17 articles · [September 2026](../README.md)
+
+- [Australia’s biggest gold miner rejects $27bn takeover bid](bce81a18-05cf-43a6-9c86-b3238b732230.md) · *markets*
+- [Rich turn to borrowing against private equity holdings as payouts slow](4838f5d1-44e4-414e-a092-c738db47d7b9.md) · *markets*
+- [The post-Enron auditor reforms are being rolled back](2ef0c2fa-9626-4785-94cd-65fbf5be5741.md) · *markets*
+- [AI hyperscalers are transforming debt](00f94018-e658-4545-b16e-1bc00e19b754.md) · *markets*
+- [Why investors think Panama will overcome Trump threats](b782f295-c8d7-4e72-9987-a24ede2b1fd4.md) · *markets*
+- [The bargain between shareholders and companies is being eroded](8b7f5c50-7ab5-46e1-96c7-e48c010f615b.md) · *markets*
+- [Bond sell-off deepens and oil rises as Iran-US deal hopes fade](d751ad99-531d-4990-9a4c-ee89a9fc1b2d.md) · *markets*
+- [The Bank of England’s balance sheet has already stopped shrinking](1a442c17-ef23-478b-8aed-1bca65cbb45f.md) · *alphaville*
+- [FTAV’s further reading](0903a8bc-69f1-4abd-a18b-94e20f5efa12.md) · *alphaville*
+- [Helen Thompson: “I don’t think we’re ever going back.”](5ae5d8d0-f387-46ac-b07b-45cd5b4b6c70.md) · *unhedged*
+- [TotalEnergies boosts buybacks and dividends as oil prices surge](1cd3310e-da01-49da-9a3c-8029d59f5761.md) · *markets*
+- [And the FTAV chart quiz winner is . . .](b43739dc-eb98-4bf4-ae4e-a966139ce6f0.md) · *alphaville*
+- [What is the AI capex breakeven rate?](f83b44e9-406b-4004-9fdb-83357c3ac977.md) · *alphaville*
+- [Nvidia launches record $150bn share buyback](88e87863-4cf6-4c4e-8858-f0099db350d4.md) · *markets*
+- [Shein shares sink after profits disappoint in first results since IPO](e1696e1f-a54e-4e2a-bbfd-2273f26704cd.md) · *markets*
+- [David Zervos, Scott Bessent’s new adviser, has opinions](2194d34f-a57e-4ace-b2b3-d78a7ddd1281.md) · *alphaville*
+- [US Treasury threatens crackdown on Wall Street tax-avoidance strategies](7c6d87b1-d7d9-49c3-b842-2600928fba38.md) · *markets*

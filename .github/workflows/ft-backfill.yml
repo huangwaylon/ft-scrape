@@ -69,14 +69,16 @@ jobs:
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
-          # the corpus (articles/, heading for ~200K files) isn't needed to fetch:
-          # the done set comes from state/ + seen.json. Root files are always included.
+          # latest main, not the commit this run was queued at: a queued run pinned to an
+          # older commit fetched with stale state (2026-12-16)
+          ref: main
+          # the corpus (articles/, heading for ~220K files) isn't needed to fetch, only
+          # its per-month manifests (the done set: corpus + state/ + seen.json)
+          sparse-checkout-cone-mode: false
           sparse-checkout: |
-            .github
-            scripts
-            index
-            state
-            extension-ft-login
+            /*
+            !/articles/*
+            /articles/*/*/manifest.jsonl
       - uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
         with:
           node-version: 22
@@ -110,6 +112,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          ref: main # merge into the latest state, never a queued-at snapshot
       - uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
         with:
           node-version: 22
@@ -125,8 +129,8 @@ jobs:
             found=1
             cp -r "$d"articles/. articles/ 2>/dev/null || true
             k=$(basename "$d")
-            [ -f "$d/state.json" ] && cp "$d/state.json" "state/backfill-$k.json"
-            [ -f "$d/sweep.tsv" ] && cp "$d/sweep.tsv" "state/sweep-$k.tsv"
+            # fold into the committed state (never overwrite: see merge_shard_state.mjs)
+            node scripts/merge_shard_state.mjs "$d"
             [ -f "$d/summary.json" ] && cat "$d/summary.json"
           done
           [ "$found" = 1 ] || echo 'no shard artifacts'

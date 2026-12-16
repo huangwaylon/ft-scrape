@@ -7,7 +7,7 @@ import { join } from 'node:path';
 import { articleStatus, ftSlug, readJsonl } from '../ft_lib.mjs';
 import { articleToMarkdown, pubDateDir, rebuildIndex } from '../md.mjs';
 import { buildSlice, fnv1a, mergeShardStates, PROMO_TITLE_RE } from '../scripts/backfill_lib.mjs';
-import { leanAllows } from '../ft_lib.mjs';
+import { HERE, leanAllows } from '../ft_lib.mjs';
 
 const U = (n) => `https://www.ft.com/content/${String(n).padStart(8, '0')}-0000-4000-8000-000000000000`;
 
@@ -183,4 +183,20 @@ test('sweepSections: sections.txt order, live blogs never members', async () => 
   assert.deepEqual(sweepSections(['m', 'x', 'a'], table), ['alphaville', 'markets']);
   assert.deepEqual(sweepSections(['m'], table, { live: true }), []);
   assert.deepEqual(sweepSections([], table), []);
+});
+
+test('merge_shard_state: folds a stale shard state into newer committed state, appends new sweep lines', async () => {
+  const { execFileSync } = await import('node:child_process');
+  const dir = mkdtempSync(join(tmpdir(), 'ft-merge-'));
+  mkdirSync(join(dir, 'state')); mkdirSync(join(dir, 'art', 'shard-0'), { recursive: true });
+  // committed (newer): x ok at 02:39, y ok
+  writeFileSync(join(dir, 'state', 'backfill-shard-0.json'), JSON.stringify({ x: { status: 'ok', at: '2026-12-16T02:39' }, y: { status: 'ok', at: '2026-12-16T02:30' } }));
+  // stale shard: x still failed from 02:14, plus a fresh result z
+  writeFileSync(join(dir, 'art', 'shard-0', 'state.json'), JSON.stringify({ x: { status: 'failed', at: '2026-12-16T02:14' }, z: { status: 'ok', at: '2026-12-16T02:45' } }));
+  writeFileSync(join(dir, 'state', 'sweep-shard-0.tsv'), 'a\tok\n');
+  writeFileSync(join(dir, 'art', 'shard-0', 'sweep.tsv'), 'a\tok\nb\tnobody\n');
+  execFileSync('node', [join(HERE, 'scripts', 'merge_shard_state.mjs'), join(dir, 'art', 'shard-0')], { cwd: dir });
+  const st = JSON.parse(readFileSync(join(dir, 'state', 'backfill-shard-0.json'), 'utf8'));
+  assert.deepEqual(Object.fromEntries(Object.entries(st).map(([k, v]) => [k, v.status])), { x: 'ok', y: 'ok', z: 'ok' });
+  assert.equal(readFileSync(join(dir, 'state', 'sweep-shard-0.tsv'), 'utf8'), 'a\tok\nb\tnobody\n');
 });

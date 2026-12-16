@@ -1,0 +1,10 @@
+# 2025-09-11
+
+6 articles · [September 2025](../README.md)
+
+- [Alibaba windfall prompts Hong Kong regulators to allow bond-funded buybacks](283fb523-f3fd-4523-bbfc-e6d045d571a3.md) · *equities*
+- [Misplaced trust in tariff revenues](2c59d849-cb78-450c-93c4-9abb07334581.md) · *unhedged*
+- [FTAV’s further reading](a553113a-5249-4fbc-809c-fe18b5b750a0.md) · *alphaville*
+- [South Korean stocks hit record high after president delays capital gains tax plan](67cdd5df-709d-4e49-afac-2463aa65ff0a.md) · *equities*
+- [FTAV Q&A: Russell Napier](c15f533d-e772-4cb5-8396-30b0375e3b6d.md) · *alphaville*
+- [AI can’t write good analyst research yet, says analyst](893c2e34-fcd4-4988-b03c-47c6c69f4256.md) · *alphaville*

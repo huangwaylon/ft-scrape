@@ -1,0 +1,23 @@
+# 2026-10-09
+
+19 articles · [October 2026](../README.md)
+
+- [Australian data centre operator pulls $5bn IPO](205ef7a5-321f-46e3-8097-d055bf1f6b3b.md) · *markets*
+- [SoftBank wants Gulf money to expand AI bet](f9b00f7e-874a-44f5-9344-6fc262fa90bc.md) · *markets*
+- [Asset management hirers seek personality and skills](c5a56603-be96-41bc-a00f-562f0407bedd.md) · *markets*
+- [Crypto companies linked to Trump-backed firm in $141mn legal battle](e08fbdee-8268-4eb8-99b4-5f7089749d59.md) · *markets*
+- [Institutional investors challenge PE fund model with direct deals](2f320dca-b1a0-4451-ab8f-73640edd06c0.md) · *markets*
+- [Kremlin-backed money launderer named London fintech in payment network](1273931a-238d-45a9-85b3-5c847e79b5ea.md) · *markets*
+- [US 10-year Treasury yields risk hitting 6% for first time since 2000, Pimco says](a752a86c-cf05-4152-b842-2ae6b6bf3fe0.md) · *markets*
+- [Some much-needed American optimism on Europe](c0bec605-c948-4249-be2d-a76e0e60203b.md) · *markets*
+- [The energy crisis is changing what investors want from oil majors](7b354a5d-9702-407a-a4bc-8703c6ba7b72.md) · *markets*
+- [Five ways to tell if market trouble lies ahead](7acb5862-cde5-49b4-a5f1-5f6e6977a9c7.md) · *equities*
+- [Is Warhammer still winning?](42a5c77c-d09c-40b3-8ad2-4a01633dd6a0.md) · *alphaville*
+- [FTAV’s further reading](b2efb147-5380-4d78-b648-cc5e442d1ce1.md) · *alphaville*
+- [Hedge funds as systemic risks](c1a8b8f4-7508-49bc-990b-3ecc5a4f20ee.md) · *unhedged*
+- [FTAV’s Friday charts quiz](4597f34b-f376-4c45-9379-24e79a724053.md) · *alphaville*
+- [*SOLD OUT* The FT Alphaville Pub Quiz returns to New York City on 17 November](bf03380a-3193-4342-b300-bcbfd8f51187.md) · *alphaville*
+- [Death-spiral finance: altcoin edition](c84a0307-714c-4279-9073-caad985cce63.md) · *alphaville*
+- [How to shield your portfolio if AI goes ka-boom](ee329e29-aec9-4876-829e-022683f425f8.md) · *equities*
+- [The wisdom of prediction markets](88485f17-cb90-46cc-a302-6c87b29622c1.md) · *equities*
+- [Stockpickers: Avingtrans, Tesco, JD Wetherspoon](873b1b9c-5e5c-4f34-9b96-6250ffd26783.md) · *equities*

@@ -1,0 +1,16 @@
+# 2026-04-03
+
+12 articles · [April 2026](../README.md)
+
+- [Oil cargo prices surge as fears of supply shortage grip market](a121ee37-dc4f-44da-a6fe-ecbcd71110f3.md) · *markets*
+- [Robert Armstrong on coining the Taco trade](4e3e20c3-5ccf-44ce-9a62-037ff9305c32.md) · *markets*
+- [Fund managers snap up bonds on growth threat from Iran war](397d5395-90d4-40db-8130-740b9bc91f5b.md) · *markets*
+- [Kenya enters rare earths race with Mrima Hill deposit](358f1fdc-d19b-4cdc-b1f9-84b9d2cabb3c.md) · *markets*
+- [Prediction markets: the hunt for the new ‘dumb money’](9b038375-66c1-4c30-80a3-49176e5137dd.md) · *markets*
+- [Insurers turn to catastrophe bonds to offload data centre risks](6aa06e07-b881-4a6c-bfcb-f1ac413cf353.md) · *markets*
+- [How Nelson Peltz chalked up another corporate break-up at Unilever](2152c265-d58c-4309-972a-64bd2ba06b2a.md) · *markets*
+- [Credit investors flee to safety, pulling nearly $14bn from junk bonds this year](45c12697-4d59-4027-80b7-b0c565020d43.md) · *markets*
+- [Europe must prepare for ‘long-lasting’ energy shock, EU warns](7d3a6810-b571-4730-aa35-f7bfcacdc242.md) · *markets*
+- [The hedge fund billionaire battle royale](7584224e-0a6c-469a-8bf0-1a71fd49f188.md) · *markets*
+- [What’s going on with dollar debt?](c5a34c74-416c-4c90-8fc3-60a1c94d7cd5.md) · *markets*
+- [Forget Trump, I’m now fully invested again](35b9db30-e119-4d0d-81c0-b5d05f8a90cb.md) · *equities*

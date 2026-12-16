@@ -1,0 +1,11 @@
+# 2025-09-04
+
+7 articles · [September 2025](../README.md)
+
+- [Nasdaq to tighten rules on small stocks after suspected ‘pump and dump’ scams](955a8008-6657-4049-b190-4a92c5ad9fcc.md) · *equities*
+- [Long bonds’ synchronised decline](e3fca1f2-973d-40cb-baea-319c91e9501d.md) · *unhedged*
+- [Chinese stocks slide the most in five months](2b17ec91-a0a7-4e19-b3fa-7db7f65ea96f.md) · *equities*
+- [FTAV’s further reading](33585747-bd77-4457-bd46-38aa110f2cc1.md) · *alphaville*
+- [Investment postmodernism revisited](07235edb-12de-4cd4-9300-28a81a0d0847.md) · *alphaville*
+- [A ‘bad bank’ can solve Europe’s Russian assets conundrum](28a975a6-8a17-4321-beb8-b70893d6bb9d.md) · *equities*
+- [A wrong Fed could do the dollar in](6485ce33-7a44-415d-adc4-d8c029cea9e2.md) · *alphaville*

@@ -35,7 +35,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { articleStatus, CDP, ensureBrave, fetchArticleWithRetry, readJsonl, resolveSections, sectionTable, sleep } from '../ft_lib.mjs';
 import { buildSlice, buildSweepSlice, mergeShardStates, parseSweepTsv, sweepLine, sweepSections, SWEEP_TERMINAL } from './backfill_lib.mjs';
-import { articleToMarkdown, pubDateDir, walkArticles } from '../md.mjs';
+import { articleToMarkdown, corpusIds, pubDateDir, walkArticles } from '../md.mjs';
 
 const HERE = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -102,6 +102,8 @@ if (existsSync(stateFile)) Object.assign(state, JSON.parse(readFileSync(stateFil
 for (const [slug, v] of Object.entries(state)) if (v.status === 'ok' || v.status === 'gaveup') done.add(slug);
 // (fetch jobs use a sparse checkout without articles/; state + seen.json carry the done set)
 for (const it of walkArticles(join(HERE, 'articles'))) done.add(it.id);
+// the corpus manifests (present even in the fetch jobs' sparse checkout): every article on disk
+for (const id of corpusIds(join(HERE, 'articles'))) done.add(id);
 const todo = slice.filter((it) => !done.has(it.slug));
 console.log(`[shard ${SHARD}] slice ${slice.length}, done ${slice.length - todo.length}, todo ${todo.length}`);
 

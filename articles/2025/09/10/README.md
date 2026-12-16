@@ -1,0 +1,10 @@
+# 2025-09-10
+
+6 articles · [September 2025](../README.md)
+
+- [Belgium open to softer stance on frozen Russian assets if EU shares risk](f0ccc395-c9df-473d-8601-d7dd683cea75.md) · *equities*
+- [Abolish monthly UK GDP](288de812-b4f4-48d2-b72c-ecd86e6878b7.md) · *alphaville*
+- [More on Fed independence](87579e32-8d91-4e80-8dd8-f89c06445d1b.md) · *unhedged*
+- [FTAV’s further reading](f704c8c2-20c6-495a-90ef-b290e65af968.md) · *alphaville*
+- [US IPO hopefuls: once more, with feeling](568e2220-6743-4836-8712-fb78e1406cef.md) · *equities*
+- [The knotty real history of Fed ‘independence’](38458676-ce11-4e45-8c58-99627d60eda1.md) · *alphaville*

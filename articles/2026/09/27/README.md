@@ -1,0 +1,11 @@
+# 2026-09-27
+
+7 articles · [September 2026](../README.md)
+
+- [Gold-rich Nicaragua hands Chinese miners rights to a tenth of its land](452648fd-90d6-450f-9739-073f5b6a0d18.md) · *markets*
+- [Private credit turmoil eases as investor withdrawals slow](f342efa7-96b0-4bb2-aa19-fae740d8c286.md) · *markets*
+- [Europe braces for LNG tug of war with Asia](474ced6c-b6ba-4d03-af41-bab5fbb6d7e9.md) · *markets*
+- [Big dreams and tiny revenue are new norm for AI IPOs](b5707707-730e-40d3-9ff7-8ebfe27d5708.md) · *markets*
+- [Value of old supertankers soars past new builds as market goes ‘bananas’](a2c22bca-f50a-440d-82f8-1a373859770d.md) · *markets*
+- [Will US jobs data add to pressure on Fed policymakers?](08fe7323-5a2f-4d46-ad64-132ce469b381.md) · *markets*
+- [World’s worst-performing market slashes minimum price for stocks](04923b0e-a955-4cfa-bd05-cd828807f61d.md) · *markets*

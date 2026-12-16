@@ -1,0 +1,75 @@
+# 2026-12-15
+
+71 articles · [December 2026](../README.md)
+
+- [UK government must start ‘afresh’ on social care, says Louise Casey](d579b8ed-77db-4843-a1ef-f46a816d35c5.md) · *world*
+- [Sajjan Jindal’s big bet on cars](839bc893-fff3-4b97-9483-04cfc49af1f0.md) · *world*
+- [The defence show open to the US, North Korea and Iran](f8742877-de1a-4b1b-a0e3-11a919e729c4.md) · *home*
+- [China’s economic activity falters in November](a3722faf-93b0-4776-8f44-1104a675df3d.md) · *world*
+- [Four takeaways from Trump’s G20 summit](9af440e4-dd3f-4926-b934-1978ac7f4a6c.md) · *home*
+- [Dubai investment group failures leave thousands chasing their savings](9ecaf4ca-432a-4f4b-8de2-4b258274cc6e.md) · *home*
+- [Scotland’s financial sector seeks to return to the top table](037f5b13-df26-45b1-9aa7-25bf8c6d3588.md) · *markets*
+- [Europe’s new migration bargain: work here, grow old elsewhere](dde9d24d-f2a4-4a68-9def-f0be8dc48d1f.md) · *home*
+- [Partners Group blames State Street for fund reporting error](36793eb0-1add-4ad6-8307-dac69b9f07e6.md) · *home*
+- [Chinese borrowing costs sink to record lows as investors bet on deflation](9ec23ddf-39b0-4ed0-ae4c-31348ee693df.md) · *home*
+- [The factors driving ‘le spread’ ahead of French elections](fb4051ac-8f6f-4e57-bcc3-42f17c1594b7.md) · *markets*
+- [Jet2 is taking a holiday flight through turbulence](83e607d2-6fa4-47f0-98c9-dc6100eddb0f.md) · *opinion*
+- [Nvidia gives Amazon ‘buy now, pay later’ deal on chips](a825f06a-ebb9-42d8-9cae-433dc71b181d.md) · *home*
+- [Caribbean leader alleges ‘hysteria’ over bitcoin investor’s libertarian enclave](d5b1dfb6-aea2-4bda-b8f3-ec628a3b488a.md) · *markets*
+- [UK ‘regulating a world which doesn’t exist any more’ after blocking £2bn merger](0425a13e-1361-4278-a3fd-98d20500cc38.md) · *markets*
+- [State Street explores deals for UBS businesses](304ef6b2-c945-471b-87a0-f7ad7a916e64.md) · *home*
+- [Masa Son’s AI stress test](28a8f10a-e0d0-45af-b111-14c6f3314020.md) · *technology*
+- [The case of the time-travelling CVs](fa2f3a8b-f163-450c-8f5e-8eadc8d00521.md) · *home*
+- [Sensodyne maker Haleon needs a minty-fresh new approach](8bc3759a-70f8-4ce7-8bcd-cda83a6b3dc9.md) · *opinion*
+- [Westminster’s renovation debate is an unholy mess](6bdd1028-e80d-47cd-80bb-2c6d2d996441.md) · *opinion*
+- [Serbia blast intensifies Europe’s ammunition shortage](95e9dc76-f8d5-45ae-92b4-8e3656eda078.md) · *world*
+- [Hargreaves Lansdown delays plans for new ‘Platinum’ service after hack](87e9d3b1-e293-48aa-bb46-1cba41f74101.md) · *technology*
+- [Australian central bank sells almost half its gold reserves](e19a5cff-e247-4a2f-abde-8952abe9addb.md) · *markets*
+- [How governments finance themselves at stale prices](48d84e6f-cca5-4280-96c1-056009da5b46.md) · *markets*
+- [How Europe turned the tables on Putin’s scene-stealing G20 return](592e170a-c2da-4a43-b930-d650252471ad.md) · *world*
+- [The rise of the chip-dollar](4528dfb5-4061-4600-88ee-2ae4cc3f2235.md) · *world*
+- [South Korea takes on ChatGPT with its own free AI service](afccdd30-4dc7-4f22-91e4-2749d60fc13e.md) · *technology*
+- [UK wage growth fails to keep up with inflation for the first time since 2023](ed44fc87-7f44-49fb-ae80-bea4d91fd530.md) · *world*
+- [UK regulator ditches £9.1bn car finance compensation scheme](564f67c9-1b47-464a-a7f4-4f64daa6fe71.md) · *world*
+- [FTAV’s further reading](668d1f6d-55fa-44f8-b032-ab1a522a82f4.md) · *alphaville*
+- [Mixed UK labour market does not require an imminent rate rise](b4cdd186-40ce-4828-99c4-399121632a14.md) · *world*
+- [Berlin police start evicting historic squat after battle with UK landlord](d0378c81-d13d-4bcb-ba99-caa34ac629cc.md) · *world*
+- [Reform UK’s very bad year](2719ff8e-631a-4804-90eb-3d317019585e.md) · *world*
+- [Andy Burnham promises chip investment as part of AI plan](b07a4ca6-6039-485a-8ceb-5f51c7cbdb9d.md) · *world*
+- [European Central Bank’s last rate rise under Lagarde](d5b70dfe-88df-47dd-a58a-b8472af7054f.md) · *world*
+- [Andy Burnham denies weakening British support for Ukraine](b421feec-566b-4545-9dbc-60070c3d5aaf.md) · *home*
+- [Winning streak for US banks fades as threats to lenders’ profits mount](9aa76620-9cfd-4af2-bebd-14f9ebaa8c3e.md) · *home*
+- [US probes food and agricultural producers over surging prices](9dee9393-969e-438e-bc1d-5d38dcf11190.md) · *markets*
+- [BlackRock-backed US utility seeks 18% rate rise after price freeze expires](86456843-6a53-4517-b295-d653ebf0b906.md) · *world*
+- [India’s top court asks government for Air India crash report](87b6050f-ad26-45c4-859d-98ab80e9c55d.md) · *companies*
+- [IMF to approve fresh funding for Ukraine](3282de62-6bba-4295-81b0-ea9ff4e54ca6.md) · *home*
+- [Europe’s power solidarity put to the test](14e73304-ea6a-46d6-b638-52a7d205f52f.md) · *companies*
+- [Whoever masters AI phobia will succeed Trump](2bc5c5c0-c12e-4c1e-934d-6b792bec5f3c.md) · *home*
+- [Tesla gets EU approval for ‘hands-off’ driving technology](d260038e-c603-47e5-bbc9-25c2d569dbb2.md) · *world*
+- [Armani nears stake sale deal valuing group at up to €5.5bn](18d3cba8-6c01-4108-9828-909259d719fa.md) · *companies*
+- [Federal Reserve independence triumphs over Donald Trump](d6a21f28-5ab1-4731-bed5-9d1cd9525148.md) · *world*
+- [BP to shrink oil output in chief Meg O’Neill’s strategy overhaul](37fa2e9c-9074-439f-bc87-785448890f1d.md) · *companies*
+- [G20 summit: Trump says Zelenskyy should resign to secure peace in Ukraine](20c8b381-cea0-4ad4-b26b-02fd89c126af.md) · *home*
+- [UK state pension may be too low due to pay data errors](b6ecc1ef-71db-4ef8-8a90-401f9779d58a.md) · *world*
+- [Punting on a Santa rally?](c72d8afa-3b3f-46ad-a738-8876381d3fcf.md) · *world*
+- [Thames Water falls behind on critical infrastructure upgrades](b3f71542-b225-49a4-9b1a-b551458f5f6e.md) · *world*
+- [Vladimir Putin steals Donald Trump’s thunder at G20](b72c579c-a827-40da-ba04-028646159bb4.md) · *world*
+- [UK government scraps low-emissions hydrogen target](9de985f7-928a-463c-b9b4-49e2168f38da.md) · *world*
+- [Nvidia’s weak governance should act as a warning](0310604e-8473-45c9-a5a6-9ad4ee3adf57.md) · *companies*
+- [Trump-Xi bonhomie conceals deep US-China tensions](f704b453-3781-4075-9f4a-dc639f801972.md) · *world*
+- [Italian judge censured for using AI to help write rulings](ff6fa6e4-b69a-413f-be3f-40e61c688275.md) · *companies*
+- [Mercuria loses court claim against ‘Dow Jones of shipping’ over Hormuz losses](0dfa0c53-0383-49e6-823b-84b350960e45.md) · *world*
+- [Imperial Brands rejects takeover bid from Altria and Japan Tobacco](07757606-68df-40fc-9aae-0c331deec4f7.md) · *companies*
+- [If the AI boom is going to unravel, now would be a good time](cbe4e120-977d-48a1-b307-1ff53b30118a.md) · *home*
+- [How Africa could grow faster](46fd1786-fe39-4d01-a3e2-d5081d69dc32.md) · *world*
+- [Argentine ‘WWIII refuge’ owners buy one of country’s largest estates](89d4acd9-e09f-41d9-8bc7-6ae5b8d41123.md) · *world*
+- [Giorgia Meloni’s government dilutes unpopular ‘exit tax’](74e50af6-c43e-48f6-be0c-379688fde6ea.md) · *world*
+- [LA Lakers’ cable-TV brawl mixes sport with high drama](d416e7fc-2f2e-4ec0-b7d1-2f726cb066a6.md) · *home*
+- [UK proposal to reduce EV target risks clash with Scotland, Wales and N Ireland](e55a7887-0280-4ea6-bdd3-0df68a28480b.md) · *world*
+- [Donald Trump’s Triumphal Arch is a matter of life or death, administration says](33689aa8-7853-4079-9ace-96b1da4626ed.md) · *home*
+- [Nigeria conducting ‘witch-hunt’ against ex-petroleum minister, UK court told](0049aa96-7352-4714-a0df-0029c54f281c.md) · *world*
+- [Scottish government rejects Burnham’s draft plan to fund BBC](f9a3b43d-1c54-4f65-985f-c29d946cca8e.md) · *world*
+- [We wish you a miserable Christmas](d4057925-6f9e-44a5-9596-9017963f7dd1.md) · *companies*
+- [UN readies caretaker secretary-general after election deadlock](70246e0d-d604-4bed-be41-e77c4bc28509.md) · *home*
+- [FirstFT: Trump and Xi cap G20 with fourth meeting of 2026](1501859f-84c3-4fab-89f7-c89cb2a98079.md) · *world*
+- [Border patrol agent charged with murder over Minneapolis shooting](601d7694-6e50-46d6-9169-c0555e30a5d2.md) · *home*

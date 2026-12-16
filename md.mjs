@@ -91,6 +91,17 @@ export function* walkArticles(outDir) {
   }
 }
 
+// Ids of every article listed in the per-month manifests (cheap: no article files needed).
+export function corpusIds(outDir) {
+  const ids = new Set();
+  for (const y of lsDirs(outDir, /^\d{4}$/)) for (const m of lsDirs(join(outDir, y), /^\d{2}$/)) {
+    const mf = join(outDir, y, m, 'manifest.jsonl');
+    if (!existsSync(mf)) continue;
+    for (const line of readFileSync(mf, 'utf8').split('\n')) { const id = line.match(/^\{"id":"([^"]+)"/)?.[1]; if (id) ids.add(id); }
+  }
+  return ids;
+}
+
 // Move legacy articles/YYYY-MM-DD/* into articles/YYYY/MM/DD/ and drop the old
 // articles/index/ month pages. Idempotent; returns the number of files moved.
 export function normalizeLayout(outDir) {

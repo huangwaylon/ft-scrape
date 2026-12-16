@@ -1,0 +1,10 @@
+# 2025-04-04
+
+6 articles · [April 2025](../README.md)
+
+- [Swiss cheesemakers should hope there’s no ‘Liberation Day 2’](90722dfe-3e21-4040-9101-981712726a60.md) · *alphaville*
+- [Yesterday was a big day for BTFD](90de7f3e-65bb-460b-8a1c-dfd413ddc57a.md) · *alphaville*
+- [Powell: In it until the bitter (?) end](c665fd95-b213-4b5f-b118-ea166d54c434.md) · *alphaville*
+- [Hedge funds hit with steepest margin calls since 2020 Covid crisis](8ba439ec-297c-4372-ba45-37e9d7fd1771.md) · *equities*
+- [US stocks shed $5.4tn in two days as Trump’s tariffs stoke recession fears](b1eda0a8-6449-4fe5-b8c6-a2afebadc823.md) · *equities*
+- [America’s endangered ‘exorbitant privilege’](8a8ecb97-2de1-40fe-802e-15ee674e1a41.md) · *alphaville*

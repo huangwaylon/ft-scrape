@@ -1,0 +1,11 @@
+# 2025-09-26
+
+7 articles · [September 2025](../README.md)
+
+- [FTAV’s further reading](b5d972ef-efe8-43fa-bca6-a6c5d5ad8909.md) · *alphaville*
+- [B.R.E.A.M.](a406f785-43c4-4026-9f83-c9ad9ca1f525.md) · *alphaville*
+- [Stock allocations are historically high](4f053357-9e28-44bc-abff-b37440bccf14.md) · *unhedged*
+- [Lifting the hood on First Brands’ super high-yield SPE debt](fa10cd1f-6b4a-4e21-b258-6340c767a3fb.md) · *alphaville*
+- [FTAV’s Friday charts quiz](6a5d34dd-4834-4fb4-9292-eed8f48f7ed6.md) · *alphaville*
+- [China’s industrial policy is destroying its economy](0b32d65b-6963-4e07-bb75-648ff8652a55.md) · *alphaville*
+- [An Abu Dhabi EM debt record](32c88d78-6470-488a-bb1d-20ca99c3c122.md) · *alphaville*
