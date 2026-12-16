@@ -1,6 +1,6 @@
 # 2022-03-30
 
-135 articles · [March 2022](../README.md)
+142 articles · [March 2022](../README.md)
 
 - [Letter: ECB inflation policy faces the horns of a dilemma](a2176f6c-7320-41d7-822a-641ba0224c2f.md) · *ft*
 - [Letter: Abiy might have won the war but must win peace](888cf503-c2f6-42b8-b0c1-de283fdfe159.md) · *ft*
@@ -42,6 +42,7 @@
 - [Ukraine war plays havoc with Asia tech supply chain](20a5a311-7d21-43a4-92a2-3433739a51fb.md) · *technology*
 - [Further reading](41c84aa7-c5fb-474f-853d-7082a7841399.md) · *alphaville*
 - [Australia to pass cyber laws to protect critical networks against foreign attacks](e552819e-e3ea-47a9-ad5e-bf826481fd33.md) · *technology*
+- [Germany and Austria plan for gas rationing over payment stand-off with Russia](0706d6f4-6668-4f67-ab1c-d535d847caf7.md) · *markets*
 - [US and European shares pull back as traders weigh Russia-Ukraine developments](42a56cdd-faa4-416a-88df-7b967e4c633f.md) · *markets* (equities)
 - [Ukraine troops upbeat on repelling Russia’s assault](efc8c2a6-615f-4615-b8a4-7a3628ed0c73.md) · *ft*
 - [Why are women voters moving to the left?](d90378ca-efe8-4c6b-b269-f4ce2d031827.md) · *ft*
@@ -50,6 +51,7 @@
 - [Ballet Black and BalletBoyz — small companies making a big impact](c1c4e07f-d113-456f-b5bd-910cadb26588.md) · *ft*
 - [Two senior UK judges resign from Hong Kong’s top court](85702128-e2d6-488e-9e78-4e99f2cdd6f0.md) · *ft*
 - [This crisis could be the making of Europe’s carbon market](06d1cf79-3e49-4167-8a7f-42e20dd31fbc.md) · *ft*
+- [Week-night mackerel and potato bake — a Honey & Co recipe](146ebfb0-c90b-49b5-a743-abb0fa7bdce8.md) · *ft*
 - [What you thought you knew about interest rates and the market is wrong](7c95b82b-7494-4455-942c-46c04b0cf748.md) · *markets*
 - [Pulling back the curtain on private equity’s ESG impact](c326c6aa-2d97-4f2d-9822-b21067266770.md) · *markets*
 - [Berkshire Hathaway remains lowly rated on climate action](9ed603c4-ecbb-4181-a78b-f3b9f16703a8.md) · *ft*
@@ -75,6 +77,7 @@
 - [Adecco: a barometer ticking lower on gloomy job prospects](e3926594-eab8-4efa-bd50-d473ee3a1411.md) · *markets* (equities, lex)
 - [P&O pensioners should sit tight despite fund concerns](fed432aa-d42b-473c-9580-7416b8732aee.md) · *ft*
 - [Holland & Barrett payment held up by HSBC over sanction concerns](686b7816-5046-446a-92fb-a600c5ac11c7.md) · *ft*
+- [US regulators pave way for greater disclosures from blank-cheque company sponsors](28d9d0c7-aab3-4d75-9aa2-22d8b9efdef8.md) · *markets*
 - [Only 10% of Ukrainian refugee visa applications to live with Britons approved](bffc1267-cac4-46a6-aa50-801268dc88b2.md) · *ft*
 - [Joe Biden to use Korean war-era powers to boost supply of electric vehicle battery minerals](e71e6a9f-44f1-41f6-8203-652ee85b1a4f.md) · *ft*
 - [The true cost of the west’s attention deficit](a53bbedd-3f19-4e61-8a20-a5d945378113.md) · *gillian-tett*
@@ -83,11 +86,14 @@
 - [Beijing moves to strengthen Moscow ties in wake of Ukraine invasion](4ff67d49-d367-4338-9cb8-8bdaab2b4894.md) · *ft*
 - [P&O/UK employment law: flexibility is no excuse for poor enforcement](fb14b43e-edf5-44a2-8b05-83b70cb04e70.md) · *lex*
 - [Citigroup to sell Indian retail business to Axis Bank for $1.6bn](609cc831-8bb2-4da4-8d54-99d71cf47465.md) · *ft*
+- [Pearson would have been a textbook take-private deal](1f394147-869f-4731-8934-bbf3dccf26c1.md) · *markets*
+- [FedEx’s Smith delivers a lesson in leadership](2c1f35d4-a3b7-4e9d-b990-4c454e6b4fdd.md) · *ft-view*
 - [Antigua calls on UK to verify owner of Abramovich-linked yachts](5689be14-c723-44d8-8431-f25af4ab100d.md) · *ft*
 - [A secret Sicilian safari](397e176f-b364-4b9e-a5c6-5927bc6042b8.md) · *ft*
 - [Intel’s stock award to lure Patrick Gelsinger as chief was worth $169.5mn](ac46c194-bad3-4577-8e22-6e184a4fbbd7.md) · *technology*
 - [Britons braced for tough month ahead](20f6814a-4eca-43e5-ba3d-bf671903e1d7.md) · *ft*
 - [Saudi Arabia sends $5bn to help Egypt’s economy](6748465d-b1ca-4625-9d8f-b40620aa3f42.md) · *ft*
+- [BA flights disrupted and cancelled at Heathrow after IT failure](214a8a55-9b14-4758-af54-3712b52a4114.md) · *ft*
 - [Investors grant Ukraine’s top food producer bond payment reprieve](b0be1373-529e-4244-a163-71ecb96aadca.md) · *ft*
 - [The pitfalls of a peace deal for Ukraine](e2a5ebf2-06c5-4879-9738-24e79870581b.md) · *ft-view*
 - [Arm wrestles with joint China venture as SoftBank eyes IPO](02c61780-cd95-4c85-b9e0-5f21316b136c.md) · *markets* (technology)
@@ -134,6 +140,7 @@
 - [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](cc8d8cdc-864d-456c-9c0b-26a902d47a87.md) · *ft*
 - [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](ce1f2af0-4915-4c39-9388-4dd43b0c5156.md) · *ft*
 - [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](ddf8bf4e-7669-4258-831c-cc9c480a23c2.md) · *ft*
+- [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](ebf4e04b-92bf-4423-b436-b949b9becbb4.md) · *ft*
 - [Live news from March 31: Nato says Russia planning ‘additional offensive actions’ in Ukraine, US to make biggest ever release from oil reserve](f47987a0-c6cf-46e1-a90e-d07fa7a78235.md) · *ft*
 - [Russia’s invasion of Ukraine forges new unity of EU purpose on China](4701809b-dc8e-4045-8806-f32f791975d0.md) · *ft*
 - [Hong Kong to stick with zero-Covid despite easing, says Carrie Lam adviser](dc5933da-ab55-47f8-bf4a-b1cf6175551d.md) · *ft*

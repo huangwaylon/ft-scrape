@@ -1,6 +1,6 @@
 # 2022-03-25
 
-130 articles · [March 2022](../README.md)
+136 articles · [March 2022](../README.md)
 
 - [Letter: Volume of mispriced debt recalls the crash of 2007](d1707e87-383b-4974-894c-4299f48bb7bd.md) · *ft*
 - [FT Crossword: Number 17,052](cc27e68d-b85e-46a4-937e-b40a798b53c3.md) · *ft*
@@ -8,6 +8,7 @@
 - [Letter: Britain’s post-retirement workers deserve a break](e4c992b1-0219-465b-ae5e-d12b6d28e6bd.md) · *ft*
 - [China factories set up ‘bubbles’ to ride out Covid lockdowns](e5966ff4-a084-4d21-9d1f-8221d191e9d8.md) · *technology*
 - [Rallying Chinese markets will not be a quick fix for Beijing](d6f412c8-1c5c-441c-99a6-67af903febb2.md) · *markets* (equities)
+- [Google/Apple: app fee changes do not mean lost profits](93d61ede-d640-4fc1-883c-53b587162075.md) · *lex* (technology)
 - [Letter: Refugee response is UK exceptionalism at its worst](7197a22f-1366-406c-851e-f9174d4a8fb8.md) · *ft*
 - [Letter: For easy familiarity, no one beats the Australians](47a43968-4de0-4d5e-9b2e-9d7e57ef9655.md) · *ft*
 - [Rishi Sunak accused of letting down poorest households](b905bfcb-5ffa-4ed4-9433-42da25a37637.md) · *ft*
@@ -15,6 +16,7 @@
 - [China threat to Taiwan highlighted by Ukraine war, warns US admiral](28b96d50-de47-4fa3-add1-df7ba4331f1f.md) · *ft*
 - [Letter: Danger of inflation grows the longer the Fed tiptoes](2c6a4452-fbe0-48ed-98c5-977c2d653940.md) · *ft*
 - [Letter: Its Latin etymology is the key to Parton’s ‘humility’](fcb74aeb-e169-4584-84f8-d795a11303f8.md) · *ft*
+- [Fund houses buy up ‘alts’ specialists to move beyond equities and bonds](c8d45e1f-e30b-411e-81e1-cfb78bf57fc4.md) · *markets*
 - [Why the government’s bid to boost business investment could fail](f0d7a102-c3c2-4422-8f82-c8360bfad70a.md) · *ft*
 - [Spring style for the man about town](fb42e7d7-58a4-43a2-b30d-d9ffe354c366.md) · *ft*
 - [Bargain hunting for bonds in Russia and Ukraine](db3b12ea-97de-4295-a8b4-68ea290c8fb7.md) · *ft*
@@ -38,11 +40,13 @@
 - [Bargain hunting for bonds in Russia and Ukraine](f968ac88-10f4-45ae-91cd-9c34d5fbdf2f.md) · *gillian-tett*
 - [Muni bonds are suddenly not boring](474cc5fc-439d-45e6-99ac-2d40b57e219c.md) · *unhedged* (markets)
 - [North Korea claims successful launch of ‘monster missile’](b2602d01-86d3-47c6-b891-0358645da3d3.md) · *ft*
+- [EU leaders split on where to go next on Russia sanctions](c16578ea-d886-4eb0-9a00-ed101e97ebc6.md) · *technology*
 - [Putin approved Abramovich’s role in Russia-Ukraine talks](260fb656-4010-4ffe-96be-a273ec87792b.md) · *ft*
 - [Zelensky urges EU to do more after warning of renewed offensive on Kyiv](8c4652e8-1892-4540-80c1-9d9c0de5fe57.md) · *ft*
 - [UK retail sales drop as shoppers hit by inflationary fears](16fb1921-022a-4960-a089-cdb9e1fb12d2.md) · *ft*
 - [Further reading](5a0017a8-2703-4581-91a9-f1d1ac0bfc68.md) · *alphaville*
 - [US government debt sell-off worsens as banks predict swift Fed rate rises](51941a25-fb53-472b-84ef-42595f465b8e.md) · *markets* (equities)
+- [EU to buy gas jointly in push to reduce spiralling prices as US offers LNG](de704c90-dc68-4747-86ef-551f1ffbcb04.md) · *markets*
 - [Could a carbon-loving super-crop be the solution to sustainable living?](f15b5153-6ad6-4c1f-bc5c-fad84b01c971.md) · *ft*
 - [Cubitts’ Tom Broughton: ‘My obsession with Isokon furniture is dangerous’](f5f145a5-0bfd-4e4f-b8d7-8c7cc9b853a9.md) · *ft*
 - [After life: the things she left behind](5234d154-8d5e-43bc-a412-70ac815d15af.md) · *ft*
@@ -53,6 +57,7 @@
 - [Denzel Curry reaches for the prize with Melt My Eyez See Your Future](d0a8b7a3-9acf-4a6b-8683-ecd77957b306.md) · *ft*
 - [África Negra: Antologia Vol. 1 — riotous delights from São Tomé and Principe](624f1ad4-ebf0-41c4-9d1d-ba223a56bb08.md) · *ft*
 - [Pressure grows on P&O after ship held for being ‘unfit to sail’](fb4fb83a-f564-45c3-9178-5591c1858f4a.md) · *ft*
+- [18 chic ballet-inspired buys](f1cfb050-2ec6-4636-81b7-a77ded245493.md) · *ft*
 - [This is Covid calling. We’d like to schedule an appointment](820b6b10-1946-44c5-916d-fa54a6fa9e49.md) · *ft*
 - [Why ruin a beautiful garden with evil, grey, synthetic furniture?](b07999ab-2fdf-4fbe-b6f9-e355d2b92d51.md) · *ft*
 - [Scary Monsters by Michelle de Kretser — immigration fears](88d616f1-fc12-434a-93c6-a61bf96f5903.md) · *ft*
@@ -72,6 +77,7 @@
 - [Suzanne Simard: ‘I say to the trees “I hope I’m helping”’](ab6ada00-685e-499d-bd31-e975e43c5033.md) · *ft*
 - [Payment deadline looms for self-assessment taxpayers](62f85724-e8b5-4f14-ab32-6fef924adbc4.md) · *ft*
 - [Jaguar Land Rover talks with Envision pave way for UK gigafactory](f4b2e106-a173-4229-bf27-5f82a14075d9.md) · *ft*
+- [Climate graphic of the week: Coal mining revival threatens global warming targets](c96a9c76-d9bf-4d43-9b1c-65268ec509ba.md) · *ft*
 - [The Car by Bryan Appleyard — a fun but myopic history of the personal automobile](051f4ec4-cff7-4853-bb29-05063d8a0d4f.md) · *ft*
 - [Spring Has Come Back Again by Rainer Maria Rilke — our dance with nature](163f0d5a-7422-422e-9e7c-a40ffa2c0c77.md) · *ft*
 - [What on Earth is Djeco Group?](63c80363-644d-4981-a144-c618144845e6.md) · *alphaville*

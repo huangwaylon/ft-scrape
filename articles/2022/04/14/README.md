@@ -1,11 +1,12 @@
 # 2022-04-14
 
-87 articles · [April 2022](../README.md)
+96 articles · [April 2022](../README.md)
 
 - [CLSA proposes moving flagship investor forum from Hong Kong to Singapore](787daf3f-a0da-4647-a269-c5c79b23f352.md) · *ft*
 - [Letter: How the NHS handles scandal is the real problem](d5a907e9-7256-4442-9668-30d135eb9fd9.md) · *ft*
 - [Letter: Enel sees LNG terminals as a short-term solution](965af442-dbbd-4972-87de-4cf0c5ef7313.md) · *ft*
 - [Amazon’s Twitch bans some channels after researchers find pro-Russia propaganda](ff2bfc46-6cda-43a2-9db2-c912c986ce77.md) · *technology*
+- [How to turn design dreams into a commercial reality](f7a2a582-bae2-450b-95d4-1cff183da067.md) · *ft*
 - [Unsafe at any price](a57538c7-8c23-473e-b841-ec6ec6054ea6.md) · *alphaville* (markets)
 - [Long live the greasy spoon](180720aa-4dab-43a3-8c44-4baf945c2da3.md) · *ft*
 - [Letter: Non-dom tax isn’t the only colonial hand-me-down](a41194a1-956f-48f6-866a-f7293394c520.md) · *ft*
@@ -18,6 +19,7 @@
 - [Even Bond would have to share his secrets in the world of AI spying](a15634b3-c5aa-43d1-b36d-68851a7f3b60.md) · *technology*
 - [As living costs soar, end the £15bn benefits scandal](ececde8c-76dc-456d-8b27-6f408ae6f064.md) · *ft*
 - [The pervasive succession crisis threatening Japan’s economy](dc5c19f7-5f4b-4bf5-809a-f46859fb5c39.md) · *ft*
+- [Letter: A Kyiv Marshall Plan could be a model of open government](20829c87-0271-4105-aad1-7a8285e9329d.md) · *ft*
 - [The corner of France that explains Macron, Le Pen and a deep political divide](5bd5e791-9561-42a0-ac8c-f5bdeeb81309.md) · *ft*
 - [Sean Connery’s Picasso comes up for sale](37f09fd3-e565-4c4e-a27c-d8364743b749.md) · *ft*
 - [Why the US has hit some Russian oligarchs with sanctions but not others](238aba34-7a4d-45f2-9488-3c28e8dbc73a.md) · *ft*
@@ -28,11 +30,13 @@
 - [Digital platforms fuel European ETF growth spurt](86ea36e2-d723-441f-8238-619f1467cfad.md) · *markets*
 - [Can the Federal Reserve stamp out US inflation without causing a recession?](02f7513a-6fe6-461d-9058-69a7fe7a3eec.md) · *ft*
 - ['That was frightening as hell': Ukrainian MP on working in a war zone](c446869e-bd25-45bb-bd77-28bd8c5a3bda.md) · *ft*
+- [Nicole Kidman and Issa Rae star in unsubtle Roar on Apple TV Plus](d7532224-4943-4702-8194-f8400601eee3.md) · *ft*
 - [Japan: Courts and Culture — politics and bling at Buckingham Palace](d05e5e09-5455-4ff5-bac1-9fcd6510d393.md) · *ft*
 - [The robot dogs policing Shanghai’s strict lockdown](5c437146-2d18-466b-84af-24a47b32de59.md) · *technology*
 - [Further reading](cec1540a-5f13-4a07-8a4d-aa01746b2907.md) · *alphaville*
 - [Venture capital: high early-stage funding points to healthy private market for tech](5cb73c94-e44a-41fd-a0ce-61af95ca77b5.md) · *markets* (equities, lex, technology)
 - [ECB seeks policy response to dual challenge](cc744651-ac4d-400f-8fc4-cd06c519b8e0.md) · *ft*
+- [China escalates zero-Covid propaganda effort as experts warn of economic damage](a956cf4b-82a8-4857-a957-0270d41f503d.md) · *ft*
 - [Boris Johnson given lockdown fine for breaching his own rules](2c6db50a-9ebb-4aa9-a895-4ec48c3baad7.md) · *ft*
 - [South Korea and Singapore tighten monetary policy on inflation worries](e5a075e6-ee74-4cba-aeef-c40163e5f5bd.md) · *markets*
 - [London-listed Petropavlovsk warns investors may be wiped out](bc61a669-09ca-4b6c-b614-5b4df61fc65a.md) · *markets*
@@ -57,6 +61,7 @@
 - [Elon Musk’s $43bn Twitter offensive](94ae9101-05bb-4544-96cd-0ad54d217b68.md) · *alphaville* (technology)
 - [Elon Musk launches hostile bid for Twitter at $43bn valuation](e1b87776-2f7d-459d-9671-f3e58f79fc73.md) · *technology*
 - [The Age of the Strongman — Gideon Rachman on Putin, Trump and the rise of the autocrat](e9e73db0-4f21-4eb0-84b9-a528702fbe99.md) · *ft*
+- [Wizz Air shares jump as it prepares to increase capacity to meet demand](180ff273-9dd6-4aef-a91e-85395ce2272b.md) · *ft*
 - [National Grid raises guidance on back of faster UK inflation](7b6d4192-984d-4874-b027-489801bc8711.md) · *ft*
 - [The high-stakes debate over a Russian fuel embargo](90ddfb28-c8b8-4acb-b2d1-6a9506558eb3.md) · *markets*
 - [ECB says Ukraine war is pushing up prices but sticks to gradual response](3c74174f-138d-4903-8ecf-5f4c2d7af9a8.md) · *ft*
@@ -64,6 +69,7 @@
 - [Citi profits tumble as bank warns it could lose $3bn in Russia](9ed45a75-ed1f-4011-b485-7faaaf9524a0.md) · *ft*
 - [Uniqlo owner warns of big profit drop in China due to Covid-19 curbs](0b9641f2-2145-4358-bd45-61675f5c6b1b.md) · *ft*
 - [Ericsson admits US fines ‘likely’ over possible Isis payments](7338a0f3-54d2-41f7-9e35-356bad48a5a8.md) · *ft*
+- [Morgan Stanley beats expectations as M&A and trading cushion impact of war in Ukraine](e8dd8edc-8ecb-49ce-b501-b364a1b56e11.md) · *ft*
 - [Barry Callebaut: shockproof chocs should egg on investors](8beac7da-14d6-4b21-9293-52bac3856634.md) · *lex*
 - [Ukraine war is ‘massive setback’ for global economic recovery, says IMF chief](945d68f2-dca6-4198-8475-fa254ad79545.md) · *ft*
 - [TSMC raises revenue forecast as global chip shortage persists](b2a2ae22-ab5f-4503-95c4-dd903576b585.md) · *technology*
@@ -75,11 +81,13 @@
 - [You Don’t Know Us Negroes — Zora Neale Hurston, the great American provocateur](8af641b5-f585-48fe-9ca1-8e4d0e6388c4.md) · *ft*
 - [Hot property: five homes for sale in the San Francisco Bay Area](50edd193-ae14-4ee3-9da2-b780c53ffc9c.md) · *ft*
 - [Western voters face a choice: peace in Ukraine or keeping on the air con](4701a06d-19aa-4e8d-ae78-d685bcc11ecc.md) · *gillian-tett*
+- [Coronavirus infections start to fall in England](0c2fc3ce-be3f-41b1-8b1f-e1b729882720.md) · *ft*
 - [FirstFT quiz: the week in news](f8fca3dd-0c2e-45dd-b453-53f73b08b012.md) · *ft*
 - [Pique Dame, Baden-Baden — extraordinary refinement from the Berlin Phil](3e06c660-a4b8-4d23-a29d-fc43b8419b73.md) · *ft*
 - [Do your cushions have the quirk factor?](94568c38-f04b-41d9-b183-0770499a6070.md) · *ft*
 - [UK freezes £10bn of assets held by associates of Roman Abramovich](b60b589f-afe6-4d1c-94c9-31fee65f0e56.md) · *ft*
 - [Britain after Brexit: swapping EU red tape for UK bureaucracy](4d4ddd42-e2ea-4bbd-ae9b-a077afb467b4.md) · *ft*
+- [Ashmore warns of growing inflation risks as clients pull $3.7bn](e01e56e1-82b0-40e1-b88e-fce1cc7c1323.md) · *markets*
 - [Ofgem warns UK energy suppliers over unjustified increases in direct debits](05570c88-2a77-4bd3-909a-80d993b7df8c.md) · *markets*
 - [US banks: Morgan’s solid virtues outshine Goldman’s glitz](adb1e914-6ac3-4f40-95ef-41d244ec70c7.md) · *lex*
 - [Elon Musk bids for Twitter: what happens next?](8c691cf6-742a-4d4f-b12a-8af42e6ec1d5.md) · *technology*
@@ -89,3 +97,4 @@
 - [Wall Street banks detail Russia losses and warn of more volatility](28366e93-3173-43f7-82e6-474b29d85ebd.md) · *ft*
 - [Russia says warship Moskva has sunk in the Black Sea](9604cdb2-63cc-4da6-8968-059948955cf1.md) · *technology*
 - [FirstFT: Elon Musk promises ‘plan B’ if hostile bid for Twitter fails](cc298e54-ad47-4d72-b8d2-1ad264b8fa8d.md) · *gillian-tett*
+- [BlackRock chief executive Larry Fink’s pay rose to $36mn in 2021](f9cffe7f-ab54-456d-a126-fbe43373ebb0.md) · *markets*

@@ -1,6 +1,6 @@
 # 2022-02-14
 
-146 articles · [February 2022](../README.md)
+147 articles · [February 2022](../README.md)
 
 - [Letter: Brussels is the yardstick for insurance rules reform](c35184b6-deb0-461d-a39b-672ac8c01575.md) · *ft*
 - [FT Crossword: Number 17,018](0a3317a7-7daf-444c-98eb-f0eaa474942c.md) · *ft*
@@ -99,6 +99,7 @@
 - [Turkey’s president in UAE for trade talks](34b89882-8cb4-45aa-b371-4572a313b5ff.md) · *ft*
 - [Keir Starmer receives death threats after Boris Johnson’s Savile claim](540e813f-d8f8-4c7f-b9b7-f6a06de7ae1c.md) · *ft*
 - [Crypto’s rookie year at Super Bowl](f84bc980-177c-4c5e-a92a-472caf40ace4.md) · *technology*
+- [Macron vs Le Pen: Latest polls for the French presidential election](6855ef17-643c-4cfd-b249-0bbbb9a85195.md) · *ft*
 - [Vale drops $1.2bn claim against Beny Steinmetz](4c782cbb-9d26-4813-8f1c-c2a19d6fcd1b.md) · *markets*
 - [Gove targets cladding companies in bid to protect England leaseholders](d1f15dd7-c85e-4d8a-8ec9-19423f5f4da1.md) · *ft*
 - [US banking regulators warn of risks in leveraged loan market](e640520a-a806-4fa7-a49f-e9c84252d177.md) · *markets*

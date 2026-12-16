@@ -1,0 +1,42 @@
+# 2022-05-01
+
+38 articles · [May 2022](../README.md)
+
+- [Zero-Covid pride of China’s ‘big leader’ Xi Jinping threatens economic fall](33b7fcb2-bc88-4a76-9b81-d561deaabc5c.md) · *ft*
+- [Robotic surgery group CMR urges more UK support for high-tech manufacturing](21d31df4-be22-4701-a800-9f4fe51a5376.md) · *technology*
+- [In a quiver about kinetic jewellery](a731e3e6-97bf-4e9d-ac80-30944157cea4.md) · *ft*
+- [Mental health and the pandemic: the growing crisis facing children](3982585c-d2f0-4dc7-8412-3679a62f3030.md) · *ft*
+- [UK visa scheme leaves Ukraine refugees trapped in precarious limbo](aabe3feb-2ba8-413a-9a31-24de9112ed8c.md) · *ft*
+- [Expedia’s Peter Kern: ‘Be straight with your people about how you feel’](5cc16f32-6ced-4e63-9235-e25eadcde419.md) · *ft*
+- [Africa’s top Covid vaccine plant faces uncertain future after production halted](ffaaff95-1c1d-41df-b02e-f7c31acdcadf.md) · *ft*
+- [It’s OK to be quiet in meetings](6d5942a2-a13a-49ea-a833-a6d5ce780ae3.md) · *ft*
+- [US-China Tech Race: brave new world](4c6dd34b-d3f4-47ed-a0f8-1dc2a3632b00.md) · *ft*
+- [Bill Gates calls for global surveillance team to spot pandemic threats](c8896c10-35da-46aa-957f-cf2b4e18cfce.md) · *ft*
+- [UK talent visas: governments vie to turn brain drains into brain gains](9c2b4039-e0b5-43c5-9394-06f60b847fc7.md) · *lex*
+- [Western multinationals sound alarm over China’s Covid lockdowns](81e6f019-c85a-478b-8b19-a5e6dce6dd78.md) · *ft*
+- [How far will the Fed and the Bank of England raise interest rates?](3c843bb9-b43a-4962-aa84-3d0eea36b836.md) · *ft*
+- [Scores of civilians evacuated from Mariupol steelworks in Ukraine](fa2d1ed8-303e-43b1-a377-737d8f5049db.md) · *ft*
+- [Sieving the alphabet soup of banks’ capital requirements](6f441821-02bb-4a3e-8dd7-1030c3f5f67c.md) · *markets* (ft-view)
+- [Silver screen fills with action as Netflix stumbles](f14ddcc3-69d1-48f8-b419-92a342c4cce4.md) · *ft*
+- [Western leaders must prepare public for a war economy](d8e565b0-c769-46cc-9be3-4ed9a806d8e8.md) · *ft*
+- [Alliance strives to break duopoly of Northern Ireland’s factional politics](555c17a4-10ed-4642-a3a4-e2bc092fa99c.md) · *ft*
+- [EU looks to provide further emergency lending to Ukraine](8d3a4174-6bcb-4867-a83e-47a258a918d0.md) · *ft*
+- [Peter Thiel re-emerges as political force by bankrolling Trump-friendly Senate bids](c52b1152-9d13-42dc-86ef-fdcbaed6b1cc.md) · *ft*
+- [MPs’ staff could be employed by parliament in jobs overhaul](d9278db0-3fa4-4951-b4ed-51f60969ab69.md) · *ft*
+- [EU steps up action on Russian oil sanctions](c8eedb92-9512-4648-8146-d1450fcbd7e9.md) · *markets*
+- [Cutting China tariffs will offer no respite from rising prices](37b2bff4-fdd9-4a52-ad4c-8be51e583a10.md) · *ft*
+- [British Virgin Islands premier rejects direct rule from London](dbed9bda-8ceb-4d02-b668-1d5fef90dd6a.md) · *ft*
+- [Mino Raiola, football agent, 1967-2022](cec54696-c96f-4292-aecd-a94591e0742f.md) · *ft*
+- [French May Day marches raise heat on Emmanuel Macron after election](ddfa3d82-8615-4ed7-b076-fc31055efda5.md) · *ft*
+- [Shortage of anaesthetists endangers NHS recovery](7f2676a2-9a6a-443f-b7b6-88644553c8b1.md) · *ft*
+- [Local elections with a national significance](b0f6f666-e1ad-490d-950c-8732489b2a4d.md) · *ft*
+- [Berkshire Hathaway jamboree highlights challenge facing Warren Buffett’s successor](049d1084-f2eb-439b-b01e-575ef0dea525.md) · *ft*
+- [Head of UK audit regulator in frame to chair HS2](ef21aaf2-28f2-442a-8d6f-e5b3ff5599f5.md) · *ft*
+- [Trucking shortage shifts from drivers to vehicles](c3243793-15d8-4e40-a5a1-72b0b07d7ad6.md) · *ft*
+- [FirstFT: US and UK hold high-level talks over China threat to Taiwan](82e4fffe-37c3-4132-8bde-399024564aff.md) · *ft*
+- [Greener getaways: Nikoi and Cempedak, two eco-paradises off Singapore](ccc2dc69-aa79-44c1-a316-51bd6ea6751b.md) · *ft*
+- [Letter: Energy independence is a German moral imperative](8a6500d0-099e-4bf8-88fc-8fa997fc79a3.md) · *ft*
+- [FT Crossword: Number 17,083](7332ec14-fa8a-42fc-8591-da82439f43e8.md) · *ft*
+- [Letter: Don’t expect France to give up its redistributive habits](3d9fcc34-be2e-4ef4-9b15-b8f0ad46068b.md) · *ft*
+- [Letter: The only justification is if cultural bans help Ukraine](87321f0c-1848-4ed7-9c36-121d8443c046.md) · *ft*
+- [European telcos seek network investment from Big Tech and streamers](2004d2df-c9c1-4876-bb56-4c42f80f4093.md) · *technology*

@@ -1,7 +1,9 @@
 # 2022-04-07
 
-121 articles · [April 2022](../README.md)
+155 articles · [April 2022](../README.md)
 
+- [Elon Musk takes 9% stake in Twitter](798458e0-b624-496b-9cc0-091926bf685f.md) · *ft*
+- [South Korea delays Santos gas loan after indigenous group files suit](7414e582-4721-4036-8b3c-a922de6252b2.md) · *markets*
 - [Samsung bumper profit forecast fails to dispel doubt over tech edge](fca17612-3b6d-49f4-af86-3a10202deead.md) · *technology*
 - [Warren Buffett’s Berkshire Hathaway buys $4.2bn stake in HP](2798e072-8e60-423a-a683-b3cea0dbb781.md) · *technology*
 - [Supermarkets braced for a cost of living bunfight](b96eb909-7a36-43eb-b1f5-c452aaf365a5.md) · *ft*
@@ -12,6 +14,7 @@
 - [Asia-Pacific start-ups seize growth at home amid travel shutdowns](7d5d134b-495e-4f15-8369-0789af568c30.md) · *ft*
 - [Japan launches university fund to spur innovation](5273734e-1768-4209-9321-b3a7e89d187e.md) · *technology*
 - [The top watch and clock trends for 2022](8f48a400-fd7e-44fd-894b-2ac5ca3fccc1.md) · *ft*
+- [Letter: Use data to hold industries to account for the climate](8a3cbf40-bece-4d84-b137-a3bde7864ba7.md) · *ft*
 - [Letter: Rajapaksa must heed calls of Sri Lankans and quit](a9f23714-e395-4cbb-8263-c65eec5eb33c.md) · *ft*
 - [Letter: Zelensky can avoid Korea’s experience of the tragedy of division](a8f7a078-cf52-402b-bd95-96110c0dc2d0.md) · *ft*
 - [French presidential election too close to call](9dc8bcf7-cd91-433d-aecc-a8450bfecf7f.md) · *ft*
@@ -28,16 +31,22 @@
 - [Can the Fed shrink its $9tn balance sheet without causing market mayhem?](6cbb371a-15f8-4cb3-b876-9a141e719770.md) · *markets*
 - [Russian attacks on Ukraine civilians stall peace talks, says Turkish mediator](c41c7ef0-e03a-4963-8793-e8931ba29e39.md) · *ft*
 - [Did AutoX risk safety to look good for investors?](e58306c9-9a0d-4a3a-9867-0eb138c10990.md) · *ft*
+- [Gold ETP inflows hit record high of $11.3bn in March](32cfa657-ac52-4c77-a163-8d9a221569d2.md) · *markets* (equities)
+- [New divorce rules may take some of the sting out of a split](80ff96f4-0021-422b-82ff-df55439baeef.md) · *markets*
 - [‘There is nothing else out there’: why Europe is hooked on Russian gas](20987a87-1b87-4f45-ab00-722f9ddcd2eb.md) · *markets*
+- [Sienna Miller and Rupert Friend on how Anatomy of a Scandal lays bare the arrogance of high office](7b956957-d457-4f0e-af9b-4b42decf6af6.md) · *ft*
 - [US brings foreign banks into intelligence-sharing fold](c039ac95-8fda-407b-bd02-1ab28020f4c0.md) · *technology*
 - [Shipping funds: plain sailing for investors?](faa0b1a0-2c2a-4881-aeba-c1e2fa674aec.md) · *markets*
+- [The Franciscan monk helping the Vatican take on — and tame — AI](1fa17d8b-5902-4aff-a69d-419b96722c83.md) · *technology*
 - [Financial warfare: will there be a backlash against the dollar?](220db8f2-2980-410f-aab8-f471369ac3cf.md) · *markets*
+- [Did AutoX risk safety to look good for investors?](721b48ca-0670-4b52-ac2d-9ff8b24bf786.md) · *ft*
 - [French presidential election too close to call](23f97e46-10e7-42ef-bdbc-6d9ffc5a0dfc.md) · *ft*
 - [Further reading](b6671f23-bf02-46d6-b195-ad76bfe0810e.md) · *alphaville*
 - [What to do about the eurozone bailout fund?](a5033417-889f-46ee-a778-60dedf25c1fb.md) · *ft*
 - [Chartbook X Unhedged: Europe](e5cd3c5b-ed5e-42e9-96d8-eebd693aac7f.md) · *unhedged* (markets)
 - [Chartbook X Unhedged: Europe](a415656c-42e0-49d4-a1f7-0202591f3852.md) · *ft*
 - [Ukraine asks for more lethal military aid ahead of Russian Donbas push](35c35c0a-b625-4ee9-915e-616d82ff020f.md) · *ft*
+- [Joanna Coles adds to corporate roles by joining tech rental start-up](6197160b-6f65-47ea-b7b7-5cb8909c5d92.md) · *technology*
 - [Shell expects up to $5bn hit from Russia exit](fd21805b-2b7c-4402-a13e-23d19db188f1.md) · *markets*
 - [JD.com founder Richard Liu steps down in latest Chinese tech chief exit](01bfa381-72f8-46b4-ba1f-29c5c35e943c.md) · *technology*
 - [US stocks stabilise while Treasury sell-off continues following Fed minutes](f36deac7-4f93-4f5c-b07c-26c9859088e0.md) · *markets* (equities)
@@ -45,7 +54,9 @@
 - [UK house prices reach record high in March as supply remains short](db2adf81-6a22-49ef-9294-9bdf27c7c71d.md) · *ft*
 - [Dinner with Joseph Johnson — portrait of a revolutionary bookseller](ebe7b376-5aac-4b22-a9d9-88a074c203c8.md) · *ft*
 - [Emmanuel Macron, the cleverest boy in class, faces his biggest test ever](d1f770ab-f0db-4f9e-a7c7-3ceb9ba1051f.md) · *ft*
+- [Hot property: five homes for sale in the English Cotswolds](681e6e15-cc67-4014-ac9a-211eddc8ccf1.md) · *ft*
 - [Shares in betting group 888 surge after it secures price cut in William Hill deal](c3e9f903-1936-4482-9ce1-0c147214636c.md) · *ft*
+- [Young Mungo — Douglas Stuart’s ‘Shuggie Bain’ follow-up revisits familiar ground](5f42f368-ed19-4aae-b288-43397938f983.md) · *ft*
 - [Whisper it quietly . . . .](926e94e5-4590-4e4f-b141-73aa82f73fdf.md) · *alphaville*
 - [UK’s new energy security strategy branded ‘missed opportunity’](e78f8178-b230-45d6-86d5-49b1e5b37ac4.md) · *ft*
 - [Turkey halts Khashoggi trial as Ankara and Riyadh seek to reset ties](cddb05e4-e1bb-4bfa-8d75-76f2f1803c32.md) · *ft*
@@ -53,36 +64,52 @@
 - [Documents reveal Channel 4’s failed bid to head off privatisation](b897bf61-8a80-4172-b57a-dcf153eb3384.md) · *ft*
 - [How to solve the ‘twin crises’ of energy and climate](c23a60ac-8756-4a6a-8d0a-f12b9827037f.md) · *martin-wolf*
 - [Frontline and Euronav in $4.2bn deal to create world’s biggest oil tanker fleet](88fadb26-c8e9-46a5-b3d7-72cda8790ca5.md) · *markets*
+- [JD.com/Richard Liu: another tech boss bites the dust](948f7a1e-f921-425b-b4a9-603dfac87ccd.md) · *lex* (technology)
 - [Tax experts attack UK chancellor’s wife’s ‘disingenuous’ defence of non-dom status](e3b9d2dc-87d5-4164-9111-104d95f98325.md) · *ft*
 - [Marine Le Pen open to appointing leftists if she wins French presidency](1d2bb0f0-a219-42e7-9ba9-634bdd11c396.md) · *ft*
+- [Does sterling’s slide into obscurity foreshadow the US dollar’s fate?](9ce54a9e-be11-4b61-bf49-f2cfe5b22628.md) · *alphaville* (markets)
+- [Preventing a crisis in emerging markets](7fcbfe93-f92a-4685-9618-d8e65b085ff2.md) · *ft-view*
+- [Ukraine recovery needs a debt write-off and help from the EU and China](58b74ced-fed6-4fc4-978e-d54f7ada4c41.md) · *ft*
 - [Twitter’s edit button will not rewrite your life](b99f537c-d75a-4231-bd87-7f43263d0ca9.md) · *technology*
 - [UK businesses face double challenge of rising costs and lower sales](da0f45c1-4680-4858-b0a7-cb73a348ab4c.md) · *ft*
 - [UK financial regulator to boost enforcement operations against ‘problem firms’](6abd8d81-74d4-4260-98de-2a7d9159ad0b.md) · *markets*
+- [Ketanji Brown Jackson confirmed to US Supreme Court](6c345ad8-0c99-4edc-976d-ce680a2ea492.md) · *ft*
 - [Shell/Russia: western knowhow is now a no-no in LNG project](814cab1b-1556-4597-b06d-f4bc6a4b2b99.md) · *markets* (lex)
 - [Pragmatism eclipses passion in series two of Gentleman Jack](7dd3c339-6038-47e7-9b6b-0a19f3a1b614.md) · *ft*
 - [The UK’s energy strategy flunks the key tests](ebfc8c0b-7acc-4695-b4be-45e0b8b0ba0f.md) · *ft*
+- [Brutto and Luca: London’s two best Italian restaurants](73408b1d-5a4a-4fca-9f47-6a462bd189fb.md) · *ft*
 - [David Zaslav overhauls leadership at Warner-Discovery](06cc6e38-2849-4b46-82eb-64594c8f50fe.md) · *technology*
+- [Vietnamese carmaker VinFast files for US IPO to fund shift to electric vehicles](7961604c-2d1b-47eb-b5eb-03fd08b06d86.md) · *markets*
 - [Atlantia/ACS/Blackstone: Benetton family infrastructure group is now a target](20dc1725-29de-4bdb-97ce-a9a1a06f9e6c.md) · *lex*
 - [Toshiba shares rise as conglomerate opens door to landmark take-private deal](3c5f07c0-f624-43c7-a219-bf26f6869297.md) · *markets* (technology)
 - [ECB inflation split deepens after hawks call for rate rises this summer](9f99d53a-d4ad-4762-990e-483152677917.md) · *ft*
+- [Yemen’s embattled president cedes power to ruling council](9c96e5ba-204e-4ff8-b5ef-23dba1611f8c.md) · *ft*
 - [Security guard at British embassy in Berlin denies spying for Russia](fb2d44bc-cb95-46aa-92bd-1b42114c471c.md) · *ft*
 - [Five stylish little ways to enhance your home](13c470bd-7234-47ab-80a6-1e661f6718f2.md) · *ft*
 - [FirstFT quiz: the week in news](f6f39af6-dcbb-459a-8ba7-4795d4aeba95.md) · *ft*
 - [JK Rowling’s magic touch splutters in Fantastic Beasts: The Secrets of Dumbledore](ab9170d6-df25-472d-b678-3fa905c9070a.md) · *ft*
 - [Documentary savours the unique flavours of Julia Child](dd8d571b-28d9-4257-8d18-f2efbee4ed3e.md) · *ft*
+- [Olaf Scholz defeated over plan for mandatory Covid vaccines in Germany](7d0610bf-3cf9-4edd-a392-e9d97dc9fade.md) · *ft*
 - [Fallout from Ukraine threatens the G20’s future](b4b335a1-f999-46ad-bbe1-1e5576152a2b.md) · *gillian-tett*
 - [A post-Brexit reckoning for services](ef77abc4-5d30-4c4b-93f3-62b0164bec8f.md) · *ft*
 - [Number of Britons with long Covid reaches new high](e62008ff-bebf-4f9f-bc3a-9bb54991fc30.md) · *ft*
+- [How Ukraine has created a rare moment of consensus](5ac6c89e-1e85-473f-bc05-ce34fa79b0c5.md) · *ft*
 - [Half of all new UK cars should be electric by 2028, says government](34e3d320-0672-4f8f-b1b9-74038af583e7.md) · *ft*
 - [The US needs to aim its financial punishment at Putin himself](c9a3605e-b9b5-46f3-ad72-f68a929c2ba0.md) · *ft*
 - [Nato states agree to supply heavy weapons to Ukraine](1c0e6e15-c8fe-4a84-99dc-12b6836bf0f4.md) · *ft*
+- [Cutting usage is key to UK energy security](b21e5d3b-a95d-4579-9718-52ce886cf8b7.md) · *ft-view*
+- [Sub-atomic particle discovery adds impetus to push into ‘new physics’](6c56b824-6e71-4805-8e2b-d5a92d0dd030.md) · *ft*
 - [Russian aluminium producer Rusal calls for investigation into alleged Bucha war crimes](edd298ef-7e19-4bb4-a2d0-76f4295c3240.md) · *ft*
+- [Lebanon reaches preliminary $3bn deal with IMF](4cd0e760-9e28-4b26-bfcc-4abaeeb20949.md) · *ft*
 - [Ex-Goldman banker banned by Fed over misuse of confidential information](029c4b31-aaeb-43ea-a0e7-5c0d72da1e6c.md) · *markets*
+- [Climate graphic of the week: Polar regions experience extremes as world warms](6f6cb610-b470-4db0-8b18-9ed5a6dbec56.md) · *ft*
 - [FirstFT: Nato states agree to supply heavy weapons to Ukraine](07c85373-98a6-4ec0-8006-6f996a213503.md) · *martin-wolf* (gillian-tett)
+- [Warren Buffett is bitcoin’s ‘enemy number one’, says PayPal founder Peter Thiel](8d832dac-c0da-4c2b-a43f-f98a4aad1a40.md) · *markets* (technology)
 - [FT Crossword: Number 17,064](13c57ef5-69a0-4f64-8351-de4537956cf7.md) · *ft*
 - [Dinosaur, killed on day of asteroid strike, found](98424539-fa0b-44df-acfd-572dfce1bbca.md) · *ft*
 - [Imperial College reinforces European links with French partnership](c6fa9647-768b-4f8b-a5fa-0501c1111bdf.md) · *ft*
 - [Letter: Time to stop blowing hot and cold on onshore wind](e20e9a5f-81de-4ab7-8eda-d99b96bc274c.md) · *ft*
+- [Letter: Flexible working can now be exposed for what it is](3e2c636f-72ef-456e-9bb3-c0df1b74bd44.md) · *ft*
 - [Letter: To stop AI brain drain, try funding research councils](d111af2e-e023-4958-bea0-9034ae1b5e28.md) · *ft*
 - [Letter: Trump in wartime — that’s a thought to conjure with!](d456f677-6146-415f-84c4-0cfd0c2c49d1.md) · *ft*
 - [Letter: Holding the FT to its word on non-executive directors](a87ddb66-bc41-4dc3-b8c2-1a12e105e8ce.md) · *ft*
@@ -106,7 +133,9 @@
 - [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](4c659210-09b5-42e2-98ec-de7ca6e847ea.md) · *ft*
 - [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](5941aad9-6eb4-4bbe-aeec-c7ef379fbb83.md) · *ft*
 - [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](68b3cf81-6262-439b-9556-f10ff8846163.md) · *ft*
+- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](7550ee26-5240-4a0c-bc51-981d679603c4.md) · *ft*
 - [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](89fb3dfd-fb4f-4bef-ba5c-560f6ef031c5.md) · *ft*
+- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](98734f53-6c41-4f06-a44c-cee4fb622a4a.md) · *ft*
 - [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](9a1fdb27-da57-4344-928b-491bb0dcebf9.md) · *ft*
 - [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](a55a4f8d-addc-499f-a47e-d7c48717f860.md) · *ft*
 - [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](a64f59cb-c641-4972-99f5-9f341706c109.md) · *ft*
@@ -120,6 +149,11 @@
 - [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](cb5b72f2-1d5f-478a-92ab-8d148086c6f3.md) · *ft*
 - [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](cde64817-1c1c-4961-b673-237abb9853c1.md) · *ft*
 - [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](cf2410be-7752-4b43-946c-5b773959b6a8.md) · *ft*
+- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](de2e0e0f-f851-4798-ad7f-72d601cb08c0.md) · *ft*
 - [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](df40e461-177b-43ef-b3ff-67f157f8424b.md) · *ft*
+- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](e765f730-dfc6-41a8-a81e-b3cdacf460c8.md) · *ft*
 - [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](ef721d7e-a0e8-4866-8cb6-dacc31400efc.md) · *ft*
+- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](f023ddb1-fde4-448d-b459-498faaecacc3.md) · *ft*
+- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](f920af98-8129-4345-b181-93c82aead19c.md) · *ft*
+- [Live news updates from April 8: ‘Dozens’ dead in east Ukraine town after missile strike on railway station, Global food prices hit record](ff02d332-b6c7-48fa-bfea-570f17fa83f8.md) · *ft*
 - [Mexico’s top court hands López Obrador a win on electricity reform](c62154f8-aae1-4478-ba24-5a65034bfe70.md) · *ft*

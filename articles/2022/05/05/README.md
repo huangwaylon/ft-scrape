@@ -1,0 +1,51 @@
+# 2022-05-05
+
+47 articles · [May 2022](../README.md)
+
+- [EU proposes ban on Russian oil](fafe4350-9676-4ea9-a7f8-2c67d2580224.md) · *ft*
+- [Boris Johnson bins plan to let workers keep tips](bbf6ca4b-0405-4ca7-bb31-990b55ee75cd.md) · *ft*
+- [Race to cut carbon emissions fuels climate tech boom](a814bf48-e281-4e0c-bebc-6f80bd6a7b45.md) · *technology*
+- [Nasdaq closes down 5% in sharpest fall since 2020](d8ba254c-74e3-4e33-903d-98813264ed4c.md) · *markets* (equities)
+- [Fashion designer Hiroki Nakamura on why he values all things vintage](9a00d6e6-7164-47bc-bc32-4342d851b650.md) · *ft*
+- [Your investments and why it’s right to diversify](c8536e2c-4ff6-44e5-9c46-c9d573b4537b.md) · *markets* (equities)
+- [Chef Daniel Humm’s perfect Saturday in New York](b0322e24-c898-4753-8d35-a92f267e72e8.md) · *ft*
+- [Rediscovered Egon Schiele painting to become an NFT](c3ed336a-66b0-4160-8e28-97b812d2264b.md) · *ft*
+- [Archegos considered becoming Deutsche Bank’s biggest shareholder via HNA stake](eac20a0b-174e-489b-a81f-0c10b99453ec.md) · *ft*
+- [Finland and Sweden face security dilemma ahead of Nato decisions](dee57930-13f8-4603-ad53-2070b0ee78fb.md) · *ft*
+- [Jodie Comer is a tour de force in Prima Facie at the Harold Pinter Theatre](ebb2f872-f371-473c-8f25-3521cd53322d.md) · *ft*
+- [Russian economy could weather impact of EU oil ban](82dfa0f1-2a16-4358-ae67-29c69f6938c3.md) · *markets*
+- [Instagram must stop the scammers targeting Gen Z](b2702828-a094-4edd-a440-154c4dbbd6c4.md) · *markets* (technology)
+- [Investors detect dovish undertones to Powell’s campaign against inflation](fa432de7-11f7-4f57-b6d7-ad90636143db.md) · *ft*
+- [Tiger Global gets mauled by the bear market](4d5a9ca9-8eb5-4c7a-a469-e0ad28e5c6c0.md) · *ft*
+- [EU nations lock horns over Russia sanctions](dba6b469-c38c-46b1-ba34-2bca94e2173c.md) · *ft*
+- [‘Buzz is back’ in London’s office-leasing market, says top developer](cad39905-e4d5-4634-a59b-8c84075e3aef.md) · *ft*
+- [Samuel Alito, the US conservative justice who drafted the leaked abortion ruling](5b0688de-135b-4796-b93b-5e3a44a6a4b2.md) · *ft*
+- [UK publisher Reach says advertising demand hit by Ukraine war](9b162e96-51e6-4409-9639-3d8cdda4edc4.md) · *ft*
+- [Are soaring US property prices here to stay?](d74bbe8c-9e24-4b60-b996-befc80818d5e.md) · *ft*
+- [Hot property: five homes for sale on England’s Jurassic Coast](73362607-0cbb-40bb-a667-deddd13e713d.md) · *ft*
+- [S4 Capital to publish delayed results](7c1d7a66-2436-48bc-8a61-b3e83e83edbb.md) · *technology*
+- [Is old age the last taboo of cinema?](e08fc939-be33-4b0d-9e11-be471fcd10b6.md) · *ft*
+- [The oil industry is flubbing its big test](4b8b79f2-10b4-44b7-aee2-77888e5749e4.md) · *markets*
+- [Bank of England warns of UK recession this year as it lifts interest rate](5001ffb8-96d6-4e1a-a9dc-5ad4470930c7.md) · *ft*
+- [Swiss Re pushed to loss as reinsurers count cost of Ukraine war](eccab9f3-9045-4347-a0e2-c4092f7600a4.md) · *ft*
+- [Fashion’s lavish destination shows are back — but not as before](b56301da-d0f7-4754-af2e-14f7d67f3150.md) · *ft*
+- [Opec+ sticks with modest output rise despite doubts over Russian production](64660514-6587-4122-a1ea-464d60a5648f.md) · *markets*
+- [Shopify shares fall as earnings underwhelm](80cfbacb-40cb-4b38-9817-b83a1b94ba27.md) · *technology*
+- [Mallorca, where mountains tower and house prices climb](72aaade6-3a68-4e88-8fce-60f95d95bd11.md) · *ft*
+- [Twitter’s bubbles are a blight on British politics](66df41ad-5835-4f8a-b9f8-7e819722d0c7.md) · *technology*
+- [UniCredit: Orcel confirms capital returns](5c35f0c0-9f91-4d83-b379-92462dc7a1bc.md) · *lex*
+- [German and French factories hit by Ukraine war and China lockdowns](df786fc6-5338-4806-9b99-3b07c54bf895.md) · *ft*
+- [Orbán says EU unity undermined by Russia oil embargo plan](c357d8ff-f19f-42ec-8870-7d292254cd55.md) · *ft*
+- [ICE/Black Knight: US exchange bets on mortgage market rebound](f72c298a-30b0-44d6-adea-f8e19d3f2a24.md) · *lex*
+- [Reversing Roe vs Wade would shatter women’s rights](d0cc3eb9-73d0-48ad-9cd2-efcaa09b88e5.md) · *ft-view*
+- [Roman Abramovich denies wanting repayment of £1.5bn Chelsea debt](e2cc172c-4154-47a0-99c0-25547915ba7f.md) · *ft*
+- [Boeing ditches Chicago headquarters for Washington area](8230637e-7bab-4b71-9e7b-3870fdc31885.md) · *ft*
+- [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](345fe848-960a-4a9b-822d-03eb17da9517.md) · *ft*
+- [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](3dd5dca6-e2fc-4c78-9b81-dad5c3315e37.md) · *ft*
+- [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](9816cd94-7e4c-4c44-99ff-121333d91537.md) · *ft*
+- [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](9e696b3f-6f69-47cb-8f79-62bb123c5894.md) · *ft*
+- [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](a3979a01-549a-4c5c-8150-7ff66fcd8067.md) · *ft*
+- [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](bf65c18d-5d47-421f-a995-a9d6b8f98c17.md) · *ft*
+- [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](db3c0667-859e-44e3-9cd4-9183aafdad55.md) · *ft*
+- [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](ef5b30c0-09c2-4ffe-bdba-820644ce8cd9.md) · *ft*
+- [FT Crossword: Number 17,087](f2c6f801-adf8-40b0-89a2-8c662244c522.md) · *ft*

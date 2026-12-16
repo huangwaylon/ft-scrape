@@ -1,10 +1,12 @@
 # 2022-04-05
 
-118 articles · [April 2022](../README.md)
+138 articles · [April 2022](../README.md)
 
 - [Letter: Bucha ‘massacre’ makes peace even more elusive](757b249d-5cfc-48ae-a316-eddf01ea6cea.md) · *ft*
+- [Letter: Onus is on bond issuers to prevent greenwashing](fffbe436-bae9-4cb0-8502-bbf164fd99b5.md) · *ft*
 - [Letter: Brands to adorn grandad’s repurposed evening suit](42679cdb-d432-40c8-9bb5-cd2fee7ac2db.md) · *ft*
 - [Letter: A teacher gives pupils a lesson in sartorial panache](30ef9a62-1af9-4f40-ba6c-821d7a1165a1.md) · *ft*
+- [Petrobras faces fresh turmoil as Brazilian government’s pick for chief withdraws](6c82f823-bfb3-4972-8c1e-b982fde071c3.md) · *markets*
 - [Alexei Mordashov: the oligarch scrambling to outpace sanctions](2f850c36-aafc-4f36-96c5-f2b533334c2c.md) · *ft*
 - [UK government seeks first female chief executive for competition watchdog](641213c2-0690-4303-8464-d93c93a91772.md) · *ft*
 - [Cognitive switch: six ways to reset your thinking game](4d4cfca8-4c22-4619-8d03-d7d850cecfcd.md) · *ft*
@@ -16,6 +18,7 @@
 - [Active funds underperformed during Covid market stress, watchdog finds](fbb3d1e7-f5a7-41fc-95c7-d7bf20e3cbed.md) · *markets*
 - [Rising Marine Le Pen energises final stretch of France’s presidential campaign](b29edc0b-e53a-4cf1-8f62-169c75306b1f.md) · *ft*
 - [US to donate more than 100mn children’s Covid doses to poorer countries](3e5f9359-67a5-4f24-971e-51761119899b.md) · *ft*
+- [Chief executives of mRNA vaccine groups earned $100mn in pandemic pay](dc823d0e-9871-4c71-8651-377d0dac9d77.md) · *ft*
 - [Nio in talks with rivals over licensing electric car battery swap technology](fdbbc1c6-682a-44c5-bebf-e286a1ddcb49.md) · *technology*
 - [Belleville rendezvous: bienvenue to Paris’s most exciting new food scene](18df49a3-8733-4210-9865-4ed3e28c08c2.md) · *ft*
 - [Meet the new faces of British menswear](fca442e9-e8e7-460e-ad81-94121f7878dc.md) · *ft*
@@ -30,16 +33,20 @@
 - [Royal Navy support vessels tender threatens new shipbuilding strategy](949c19bd-5d18-4a21-ad3b-c2f57b28d4d9.md) · *ft*
 - [Blockchain and financial markets: will computers push out brokers?](b0917d6b-69bc-4d48-ac21-33993bda8043.md) · *markets*
 - [Turn down thermostat by 1-2C to cut EU’s Russian gas dependence by 10%](597f1be4-4d81-4461-b757-88411e42a339.md) · *markets*
+- [Further reading](f7b53046-7e06-4524-bc9c-befde5591871.md) · *alphaville* (markets)
+- [FT ranking: The Americas’ Fastest-Growing Companies 2022](6ee8f978-a2e0-4644-b7c7-0718a334adb7.md) · *markets* (technology)
 - [Investors hit by globalisation retreat](51224dd4-86e8-417c-8289-a683ad4ef31c.md) · *ft*
 - [Australia should blame itself for Solomon Islands’ shift to China](14fc7739-feca-4555-a399-2aed3b682243.md) · *ft*
 - [Genre round-up — the best new audio books](6d680827-24a9-4217-b39b-c4b59ca66bd1.md) · *ft*
 - [Roman Abramovich: The ‘billionaire from nowhere’ and his back-channel diplomacy](06d2f595-cea0-4294-a9e3-e7ed1938f029.md) · *ft*
 - [Kim Jong Un’s sister condemns South Korean defence minister as a ‘lunatic’](6a737d99-4214-481b-81cd-e34031b2720e.md) · *ft*
 - [Atrocities prompt more calls to ban Russian energy](408f393f-d98a-411a-ab1d-1c5535009db4.md) · *ft*
+- [Ministers weigh sanctions’ impact on worsening economy](74b47d51-5913-473c-bd5a-21fe042df6c8.md) · *ft*
 - [Zelensky accuses Russia of plotting cover-up of ‘crimes’ in occupied territory](8cddff3e-8174-4236-89cc-e4cfe4236a38.md) · *ft*
 - [Normalising the ‘new different’ will be a hard task](6629a4ef-c03c-4e6c-a603-4463fc478875.md) · *ft*
 - [Government debt hit as traders weigh prospect of further Russia sanctions](751b216f-542d-4068-a946-9e44eb96598f.md) · *markets* (equities)
 - [Bigger investment in mining needed to meet climate goals, says LGIM](eed5d758-2d3c-4723-a1b1-666d82660af1.md) · *markets*
+- [Evergrande agrees to pay advisory fees to international bondholders](e801f827-5d95-4103-8835-27d3833a4ebc.md) · *markets*
 - [A wary China keeps its distance from Putin the gambler](541c7570-8df6-4d36-b580-e3d261daa4d7.md) · *ft*
 - [Money Clinic podcast: Should I save for a property or a pension?](ccd1866f-b52d-4b89-85e1-73244d1659d1.md) · *markets*
 - [El Salvador’s gang crackdown prompts fears of growing authoritarianism](e71cdf99-fd37-474d-af49-c917e650a4e7.md) · *ft*
@@ -48,7 +55,9 @@
 - [Eindhoven’s hotel-in-a-factory — an immersive experience for design devotees](550c9867-d153-45f7-b359-e296fd5f3b5a.md) · *ft*
 - [Amazon inks deals to send its internet satellites into space](86b6844c-c978-4d2b-aeb1-95616bbd0ed4.md) · *technology*
 - [Low-rise jeans? No thanks](ec83ba1d-bb88-4b3a-b5f4-653a3a73b4e4.md) · *ft*
+- [China food: lockdown-induced shortages boost prospects of GMOs](e0380127-7602-4e62-8c7d-b7d188dff05d.md) · *lex*
 - [UK developers edge towards cladding deal with government](b2248623-87ea-4e9b-a136-cb4a0ce13119.md) · *ft*
+- [Nosferatu at 100: why the vampire movie masterpiece still has bite](d1b1589e-9466-43a8-b547-113337214091.md) · *ft*
 - [Grant Thornton’s UK profits rise by more than a third](49707294-5dc1-4180-830d-1c9719771739.md) · *ft*
 - [EU prepares ban on Russian coal imports after atrocities in Ukraine](c57f1115-2f03-4022-8eaf-8a7145f0e694.md) · *ft*
 - [Channel 4 sale leaves potential buyers in a quandary](ae419cbe-510e-4dca-b934-965e1005207e.md) · *ft*
@@ -60,7 +69,9 @@
 - [It is time to curb imports of Russia’s gas](2a814b44-86a5-46f4-9386-eb3747760db5.md) · *markets* (martin-wolf)
 - [Shell reveals another tax-free year in UK North Sea](38068628-f1a7-4219-abca-ef421de4d237.md) · *markets*
 - [Meet the Roketsu man of Japanese cooking](454d0701-c036-45c3-88aa-9641ab1b8972.md) · *ft*
+- [Sell Us the Rope — a riveting portrayal of a young Stalin in London](7f812b0e-ef3f-4482-97bb-1ecccb4bb0bf.md) · *ft*
 - [‘Not my yacht’ — how murky structures cloud ownership of oligarch toys](2a5abdec-1bd1-4a5c-99a6-5aa1fc722d1b.md) · *ft*
+- [Contract bridge: winning line of play reveals itself from 180 degree change of view](e38d9f53-884a-4faf-854d-40dee1121a76.md) · *ft*
 - [Le Pen’s poll surge rattles French bonds and bank stocks](74348a66-9d71-4647-bb44-07f3c04e7182.md) · *markets*
 - [Zelensky tells UN that Russia must be ‘brought to justice’ over atrocities](57430013-3b96-4f97-9f47-daaeed1c58d5.md) · *ft*
 - [Inflationary forces spell long-term trouble for central banks, warns BIS head](e17f3abf-b0c0-4855-8b0f-8d0fa5a26872.md) · *ft*
@@ -69,6 +80,7 @@
 - [Sanctions: Wall Street is hapless conscript in attritional war](aa3415b9-66c4-4d9b-a1cf-4d0f55adb010.md) · *markets* (lex)
 - [Instagram cuts influencer payments for short videos](df2d753d-4346-49d8-88d7-441156dc8dc3.md) · *technology*
 - [Can rates get high on short supply without a crash?](933a614d-3bb3-4113-9aca-b152c9383b94.md) · *alphaville*
+- [Ivanka Trump to testify before January 6 committee](806b2f93-2f60-4389-8598-14075cb96bc0.md) · *ft*
 - [Go-Ahead chief to bring back dividend as he seeks to ‘reinstall trust’](671508c8-2702-4d9f-ab18-6cae570726ba.md) · *ft*
 - [Poland blocks EU move to sign up to minimum corporate tax](912528e9-1c1d-4e18-9366-fc067f4f524b.md) · *ft*
 - [Brussels ratchets up pressure on Budapest over alleged corruption](52215b5f-6e44-4363-b630-30f7516dcdc6.md) · *ft*
@@ -79,12 +91,15 @@
 - [FirstFT: US and EU to announce new sanctions against Russia](73f64187-73b3-465e-8ce7-5a124bdd13a1.md) · *martin-wolf*
 - [Is this the end of work as we know it?](0fc0cf76-d733-4f4c-85fd-51bdc023c63f.md) · *ft*
 - [Hong Kong stock exchange takes aim at boardroom ‘boys’ club’](8c558e9c-84f4-4a73-9e78-bbbdb4d76d6e.md) · *ft*
+- [Letter: London congestion charge can be a model for EVs too](7d48a4d0-3ea3-41e0-91cd-67d9c873f800.md) · *ft*
 - [Letter: Distressed funds still have role to play in Russia assets](8e584809-1217-4026-ab43-fe36edd553c0.md) · *ft*
 - [FT Crossword: Number 17,062](ab601452-225c-49ee-b3e4-a5cd7bc0e026.md) · *ft*
+- [Letter: Some North Sea tips from an oil industry veteran](8b4621a4-baaf-4091-a573-2258a13f6a23.md) · *ft*
 - [UK food industry faces risk of ‘permanent shrinkage’, MPs warn](55fa323f-d65f-4bbc-bbc1-55617c5b2288.md) · *ft*
 - [Covid infections rise fastest among older groups in England](08085e49-6d69-466b-b2a1-b8999b4e4b3c.md) · *ft*
 - [Uber adds planes and trains to cars in renewed ‘super app’ push](230b2160-35e1-4acc-9628-6a0dfe19eab1.md) · *technology*
 - [Apprenticeship levy opposed by most UK employers, survey finds](58912698-2d03-47cf-b664-d84ad1900ea3.md) · *ft*
+- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](014b52e2-e8fa-436d-9333-95bde55b310f.md) · *ft*
 - [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](0651164c-113a-468e-9c90-3da23221d54e.md) · *ft*
 - [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](0d4bfe3e-800f-4fb0-b0c9-c2244d0fa1ec.md) · *ft*
 - [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](1004b758-8c5b-4cc9-93a8-6ae3d30107ff.md) · *ft*
@@ -97,11 +112,13 @@
 - [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](52409521-0bd2-4db8-94c9-a29b3ba0f3ae.md) · *ft*
 - [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](54124053-5496-4f54-9645-6338529352b9.md) · *ft*
 - [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](58736264-d60f-4be0-a506-6064f5c3163b.md) · *ft*
+- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](61e430f0-faaa-4cef-a90b-313673dbab1e.md) · *ft*
 - [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](62984844-20f8-4071-906c-9c79b0fb4db3.md) · *ft*
 - [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](6a6e813c-e08e-43c1-b35d-1f3747e2ecd0.md) · *ft*
 - [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](6f09b7e6-2fe6-465b-99ee-285bff2c6356.md) · *ft*
 - [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](7943d43c-f001-45fd-aec1-7a22dd7f3e21.md) · *ft*
 - [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](7ca651c2-0456-4d76-9b3f-45137a744533.md) · *ft*
+- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](7fcb7590-b986-42ce-80a3-9e3799747334.md) · *ft*
 - [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](817c95f7-c58e-4b42-915d-78bd791588f8.md) · *ft*
 - [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](81ca9514-f1e4-44b5-89d6-81d30d5aa5c1.md) · *ft*
 - [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](8345938a-5c00-46a7-8c23-c15f98c61921.md) · *ft*
@@ -111,6 +128,9 @@
 - [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](92951198-5c99-466a-ae02-bee3db0be1fb.md) · *ft*
 - [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](99adf574-9475-46c8-8679-bf096b0c2f99.md) · *ft*
 - [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](9db3e4ce-906b-41f4-b07a-0d3d009ab348.md) · *ft*
+- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](a2e02566-f73d-450a-898b-5b3832fd6516.md) · *ft*
+- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](a34e70f7-4e29-46c3-ad43-b10e1b945f2f.md) · *ft*
+- [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](a68cfd28-15c8-4496-a549-d59b292fee6f.md) · *ft*
 - [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](bd380a26-e91a-4709-8b7b-5dd4f19e380a.md) · *ft*
 - [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](be7d4d4d-fa4a-406d-a9bb-9acca6e55c12.md) · *ft*
 - [Live news updates from March 6: US and UK impose new sanctions on Russian banks, Fed prepares to slash size of balance sheet](d0f3be12-fde0-4bcd-9f3e-44ad7c280507.md) · *ft*

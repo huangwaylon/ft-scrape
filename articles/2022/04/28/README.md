@@ -1,0 +1,122 @@
+# 2022-04-28
+
+118 articles · [April 2022](../README.md)
+
+- [Meta: Facebook pivots from metaverse to TikTok](22f75c34-71af-4ece-9951-7b863a17ccf5.md) · *lex* (technology)
+- [EU energy groups prepare to meet Vladimir Putin’s terms for Russian gas](5c4ecf3f-67c9-4ae6-b1a2-d70f2ef7ac05.md) · *markets*
+- [Nato in ‘proxy war’ in Ukraine, claims Kremlin](d1ff0b7d-ba98-4f60-b281-5a8cb5ff777a.md) · *ft*
+- [UK plans for Northern Ireland stoke Treasury fears of EU trade war](f77564a4-a240-4144-ba8f-fcdb0b5f584e.md) · *ft*
+- [Letter: Nordics face Nato quandary if Trump is re-elected](7cddf01f-49ba-4d26-9b2b-bbafd93aacb8.md) · *ft*
+- [Letter: Why has opioid plague not rattled American politics?](6411cb61-f6b0-4c1d-8c25-6ab2221acca4.md) · *ft*
+- [Letter: Asda deal highlights need for more scrutiny of PE valuations](c6a92215-02b3-4d7e-8373-84868d317b96.md) · *ft*
+- [Putin’s nuclear threat and China ‘friendship’](72862aa9-5a3d-4296-84b6-c29583b64315.md) · *ft*
+- [Bill Hwang is read his rights](fb647e2a-c5e7-42df-9404-5fb082db1ea2.md) · *ft*
+- [Dead in the Water — fire, fraud and murder on the high seas](58d1c2af-828d-4f49-a337-029b24ad5660.md) · *ft*
+- [RSM buys out shares of former UK partners in wake of boardroom coup](45fb93fc-b08a-4367-8713-ec76a85f6cb6.md) · *ft*
+- [Logic threatens to take a back seat to revenge on France’s far right](376602fd-5ec5-4846-81bf-9332477a1a28.md) · *ft*
+- [Why the UK joined the race to woo the crypto industry](65eb9636-d253-42af-8526-50d70c41a19b.md) · *markets*
+- [The miracle medicines of a playboy trader and his crypto banker friend](8a928074-c415-44d6-904b-9357b759b3ea.md) · *alphaville* (markets)
+- [Could your bank account be frozen?](632b8c13-8728-4bc1-8544-9487e9fc1978.md) · *ft*
+- [Punchdrunk’s The Burnt City is a stunning immersion in the fall of Troy](5cce2325-a6da-49e8-9a91-2d837bb81341.md) · *ft*
+- [Musk’s Twitter financing tests Wall Street’s mettle: ‘What could go wrong?’](f60b6385-eef6-461e-9fcc-b3cb999a70c6.md) · *markets* (technology)
+- [On the hunt for oligarchs in the ‘wild west’ of corporate intelligence](c36f76da-b75f-43d7-b807-43812ac60ac8.md) · *ft*
+- [Why did Wall Street loan billions to alleged fraudster Bill Hwang?](7ece9e7d-a7c3-4276-9d3d-7ac47634f219.md) · *markets* (equities)
+- [Russia reduces number of Syrian and Wagner troops in Libya](88ab3d20-8a10-4ae2-a4c5-122acd6a8067.md) · *ft*
+- [White House makes last push to save some of Build Back Better bill](0a6265f4-0fb1-4f24-b893-22194342e78d.md) · *ft*
+- [Putin’s economic war on Europe](271ca21c-fbd9-4af1-92ae-e1ee08002698.md) · *ft*
+- [Further reading](97cee489-b1c5-4c01-9179-92e28e22e7da.md) · *alphaville*
+- [Russia halts some gas deliveries while EU readies oil restrictions](91f985b5-f9de-4aee-8547-7cdd8de3934c.md) · *ft*
+- [Standard Chartered beats estimates despite volatility in Asia](474e1af6-6b6a-4eff-9391-3f3515d0a019.md) · *ft*
+- [Sainsbury’s warns on profits amid ‘significant external pressures’](36123b56-54c6-4af8-b202-dac2d9c70c23.md) · *ft*
+- [UK launches post-Brexit shake-up of insurance rules](18da3415-e3dc-485e-aa10-95cb387777b4.md) · *markets*
+- [Barclays’ profits hit by jump in litigation and conduct charges](d5eb8728-fea1-4867-b162-c4bc218ed915.md) · *ft*
+- [FirstFT quiz: the week in news](03cb0d70-e549-4df9-a64f-8941cc0c465c.md) · *ft*
+- [Volvo looks beyond China for car parts as lockdowns spread](4268ce59-42f7-45b3-8f23-6dbd6cff43a1.md) · *ft*
+- [Inside Honor and Arm wrestling in China](7ba58577-a2b1-4c75-bc1e-6fb74269990f.md) · *technology*
+- [Glencore suffers shareholder rebuke on climate plan](5781b305-3547-4fc8-b5a1-0c6b8e4c862f.md) · *markets*
+- [Wall Street has its best day in a month ahead of Apple earnings](3a67a3b7-b2fd-406d-8ac4-a902aaacb5f8.md) · *markets* (equities)
+- [Birgit Troy: the tech start-up scene proves hard to resist](6bf12c31-0aba-4cd9-ae3b-9f354d448bd8.md) · *technology*
+- [Calgary start-ups show energy is not the only game in town](65a2948a-de64-44e0-9857-1574f1f437ee.md) · *markets* (technology)
+- [Healthcare joins leading pack of the Americas’ high-growth companies](43e72d09-b75c-4e99-8f91-5270387d83d1.md) · *markets* (technology)
+- [LatAm will squander pandemic gains without digital infrastructure push](d51d820d-f6ff-427a-8231-7b7e785f635d.md) · *markets* (technology)
+- [Unilever raises prices by 8% and warns inflation will accelerate](a7a716cf-0f74-410b-a12d-fbcadb6ef4b9.md) · *ft*
+- [Total steps up buybacks despite $4.1bn Russia-related charge](c52d0359-1f97-48a8-92a3-670649d75eaa.md) · *markets*
+- [Why Westminster has a sexual harassment problem](647e6413-6ef3-4749-8cfa-c34ea4d7ead8.md) · *ft*
+- [US economy contracts for first time since mid-2020](5b51bb09-19ff-4a11-9b93-5f0539567120.md) · *ft*
+- [We’re going la-la for Les Lalanne](b4dd0b2d-80e4-4404-a874-156d6af9dcbe.md) · *ft*
+- [Don’t say things that are obviously true, and other conference survival tips](d08877a3-f290-4f07-a763-08bf9cc61180.md) · *ft*
+- [Fish that makes you go ‘oof’](afd58d90-f0e4-40c2-aa1a-3b4ac2f47b33.md) · *ft*
+- [Enough — an impassioned plea to end violence against women](7d8aa57d-72bb-461a-8b91-c968a8ee015a.md) · *ft*
+- [EU takes bulk of €63bn in Russian fossil fuel exports during Ukraine war](7b372d64-1a26-4185-836a-31e6f93f9cfb.md) · *markets*
+- [Walter Sickert — British modernism’s man of mystery](8602e31c-771f-4499-85e6-b81ce19afd50.md) · *ft*
+- [Oil price surge will speed green shift, Goldman says](09f0114f-ee18-431d-8d65-2ad7560376cc.md) · *markets*
+- [The end of good taste](bd550be4-efba-4417-bf2d-f21c9be09b87.md) · *ft*
+- [China in ‘deep crisis’, says Hong Kong private equity chief](6bf52409-fe31-4f57-ae24-f2bd9146a698.md) · *markets*
+- [Apple to face fresh antitrust charges in Brussels](44e93ede-60b5-4eb2-8548-61ad13a7550e.md) · *technology*
+- [The return of the 20th century’s nuclear shadow](f492127b-9113-4098-8959-0d741e750cd5.md) · *ft*
+- [Rees-Mogg defends further delay to full post-Brexit border checks on EU imports](7a17454c-d3a8-49e4-80e4-41cb38c985ec.md) · *ft*
+- [Arm set to regain control of renegade China unit after near 2-year battle](2fa93008-5a63-4955-b813-c084b617f86b.md) · *technology*
+- [ECB issues mea culpa for poor inflation forecasts](58d45527-8d57-43c3-b2b0-d77a19d101b8.md) · *ft*
+- [Beijing grants first driverless robotaxi licenses to Baidu and Pony.ai](de57cadc-3622-4ae0-8b7d-ef0bf31395ef.md) · *technology*
+- [China’s Covid travel restrictions compound economic pain](ddecbd5b-2e8f-46e8-816d-b92ae1c1cd88.md) · *ft*
+- [Twitter admits overstating audience figures for 3 years](3184a769-4288-44e8-abea-300d27c1aa95.md) · *technology*
+- [Unilever/palm oil: export ban latest blow as inflation looms large](0b3f39e5-3e09-4ca6-90d5-f5f13f3b3d07.md) · *markets* (lex)
+- [KKR to take Hitachi Transport private in $5bn deal](e263b0a3-c911-4a3d-9692-245e9479dfd1.md) · *markets*
+- [‘World first’ airport for flying taxis opens . . . in a Coventry car park](36e55c8a-3739-4794-b9e9-396b0c2eaed8.md) · *ft*
+- [Dollar surges to highest level in 20 years](54f5231e-6157-4312-b3e4-a74335ca9bcc.md) · *markets*
+- [IB TOK class: Where are the black people in Old Master paintings?](2da62ef3-a399-4505-a271-b13dc364bff5.md) · *ft*
+- [Lancashire/aviation insurance: Ukraine losses make for a bumpy ride](73d8bab2-2340-41af-a150-2ca026097b03.md) · *lex*
+- [Erdogan’s embrace of Saudi crown prince signals end of dispute over Khashoggi murder](96ce82a0-e654-4d57-b10b-5be5ef6beab1.md) · *ft*
+- [SEC charges Vale with misleading investors over deadly dam disaster](6745d0a3-f343-4924-92a8-a9ee762db3ea.md) · *markets*
+- [Economics class: Cabinet split on plan to cut UK food tariffs as grocery bills rise 5.9%](a25a2d4a-89a2-4dca-b904-9452ab43fb3e.md) · *ft*
+- [UK healthcare is already being privatised, but not in the way you think](dbf166ce-1ebb-4a67-980e-9860fd170ba2.md) · *ft*
+- [China pension reforms lure international investors](cfdfb0bc-3624-49e9-8c4e-5f3b16032918.md) · *markets*
+- [Business insolvencies in England and Wales soar to 60-year high](ec8d97d3-ff39-4c7b-a6a2-ee7fc3234442.md) · *ft*
+- [The best travel gear for kids](8a7c9438-565a-4a32-b74a-467c96fd3f70.md) · *ft*
+- [The Mystery of Marilyn Monroe: The Unheard Truth — another postmortem-for-profit](7ce75c14-63cb-480b-80b4-affba4a42985.md) · *ft*
+- [Moroccan teens take up mics and turntables in Casablanca Beats](98f633f0-8552-48e6-9461-8faf956e6a83.md) · *ft*
+- [Downton Abbey: A New Era — film sequel’s Riviera relocation masks thin storyline](76c4aed5-f2fa-4d68-8e47-77bff2953748.md) · *ft*
+- [Brussels decides to watch and wait as Britain squares up to Europe](49083d9e-d3b8-4fce-b5e9-79153edcb4fd.md) · *ft*
+- [SFO outsources disclosure in G4S case after high-profile case failures](25f393ba-b22a-430d-83dd-205efccc2626.md) · *ft*
+- [Carvana: used car purveyor learns the hazards of Wall Street dependency](49b09474-1bb8-4d28-ad22-a62854c1fb9c.md) · *lex*
+- [Snap’s Evan Spiegel on Elon Musk, Twitter and the limits of self-expression](acbd47a4-e7f0-4c91-a780-58176cf4b524.md) · *technology*
+- [Elliott seeks overhaul at Suncor in bet on Canada’s oil sands](40560fde-79bb-4229-a7e9-38833f311fa1.md) · *markets*
+- [Mexico’s president seeks to tighten grip with electoral overhaul](82ce38ff-6ce0-4671-8269-ed6511977ec6.md) · *ft*
+- [Musk, Twitter and the need to vet new media owners](df901141-ef0b-4902-b745-34a3ecc85189.md) · *ft-view* (technology)
+- [UK taxpayer takes stake in cannabis products firm through Future Fund](51ffda7d-0de8-4c8a-be29-4ecac2e8f360.md) · *ft*
+- [Tories under pressure to expel MP for watching porn in Commons](79045ab5-1cb2-4031-ae39-c3767fbe4211.md) · *ft*
+- [Dropping of UK audit bill from Queen’s Speech comes under fire](2f74b385-32f0-4b6e-a30c-487c07bbaa57.md) · *markets*
+- [Eli Lilly says obesity drug has similar results to weight-loss surgery](2115ff2e-9437-4964-b2a5-166c7de53875.md) · *ft*
+- [Intel downbeat as Ukraine war and China lockdowns threaten PC sales](d80c8bdc-5839-4112-968d-5a8c1be2c0ad.md) · *technology*
+- [Amazon earnings weighed down by falling sales and high costs](c7392d63-0eb5-4345-9ef5-3edbf0c20f7c.md) · *technology*
+- [Apple forecasts up to $8bn hit from supply chain problems](5e3a4e49-151d-4e83-b7ca-c532addba11e.md) · *technology*
+- [Robinhood revenues tumble as retail trading loses steam](04d3b880-7c88-444c-aaea-af1911f87562.md) · *markets*
+- [FirstFT: Apple and Amazon send shockwaves through Wall Street](811e50ca-e3a4-4e3c-b14d-4c6434a7db68.md) · *gillian-tett*
+- [Live news updates from April 29: Nasdaq has biggest monthly drop since 2008, Russia running short of precision missiles, say western officials](1f150a10-462a-48f7-a36a-e45f25efd4f0.md) · *ft*
+- [Live news updates from April 29: Nasdaq has biggest monthly drop since 2008, Russia running short of precision missiles, say western officials](26fd101f-5082-4a12-b94f-cfba9e271381.md) · *ft*
+- [Live news updates from April 29: Nasdaq has biggest monthly drop since 2008, Russia running short of precision missiles, say western officials](3219ed7b-149f-4a84-b1a1-d8b377b07517.md) · *ft*
+- [Live news updates from April 29: Nasdaq has biggest monthly drop since 2008, Russia running short of precision missiles, say western officials](4db7e97d-b911-4a91-8354-5ddee1a26abf.md) · *ft*
+- [Live news updates from April 29: Nasdaq has biggest monthly drop since 2008, Russia running short of precision missiles, say western officials](571612bb-08a5-4c11-b3cd-5e2a2b65f5ca.md) · *ft*
+- [Live news updates from April 29: Nasdaq has biggest monthly drop since 2008, Russia running short of precision missiles, say western officials](597c9c1b-e0df-4104-9bd6-b0555bee05cb.md) · *ft*
+- [Live news updates from April 29: Nasdaq has biggest monthly drop since 2008, Russia running short of precision missiles, say western officials](6b55aaed-ccf5-46f9-8f5d-c2c9263fc1fb.md) · *ft*
+- [Live news updates from April 29: Nasdaq has biggest monthly drop since 2008, Russia running short of precision missiles, say western officials](77304a62-d897-4531-8be2-b8908583a250.md) · *ft*
+- [Live news updates from April 29: Nasdaq has biggest monthly drop since 2008, Russia running short of precision missiles, say western officials](7f7be00f-c4fb-4d62-8ece-a0273f1efe33.md) · *ft*
+- [Live news updates from April 29: Nasdaq has biggest monthly drop since 2008, Russia running short of precision missiles, say western officials](825ff9f6-906e-4cfe-9a20-b5e9fd09c6ae.md) · *ft*
+- [Live news updates from April 29: Nasdaq has biggest monthly drop since 2008, Russia running short of precision missiles, say western officials](83e65bef-c518-46c4-85f9-800ae3863982.md) · *ft*
+- [Live news updates from April 29: Nasdaq has biggest monthly drop since 2008, Russia running short of precision missiles, say western officials](8ca589a1-9104-4616-804a-b19cbbfc6168.md) · *ft*
+- [Live news updates from April 29: Nasdaq has biggest monthly drop since 2008, Russia running short of precision missiles, say western officials](8d82c56d-f7cd-43e5-893d-350a904ab519.md) · *ft*
+- [Live news updates from April 29: Nasdaq has biggest monthly drop since 2008, Russia running short of precision missiles, say western officials](9e352758-8efc-4d1e-9096-125a558adb31.md) · *ft*
+- [Live news updates from April 29: Nasdaq has biggest monthly drop since 2008, Russia running short of precision missiles, say western officials](a888d8ff-f318-4e14-9647-77902a085ad0.md) · *ft*
+- [Live news updates from April 29: Nasdaq has biggest monthly drop since 2008, Russia running short of precision missiles, say western officials](a8baa0f5-3f05-4f66-9999-6782d675fe40.md) · *ft*
+- [Live news updates from April 29: Nasdaq has biggest monthly drop since 2008, Russia running short of precision missiles, say western officials](aa17922a-0876-48d9-81ca-ded4da014b51.md) · *ft*
+- [Live news updates from April 29: Nasdaq has biggest monthly drop since 2008, Russia running short of precision missiles, say western officials](b30dfad0-bf46-405b-b137-20c536112c78.md) · *ft*
+- [Live news updates from April 29: Nasdaq has biggest monthly drop since 2008, Russia running short of precision missiles, say western officials](b711402a-a526-4201-afb4-7d651e6ef10e.md) · *ft*
+- [Live news updates from April 29: Nasdaq has biggest monthly drop since 2008, Russia running short of precision missiles, say western officials](bc852779-5c0b-4219-b33e-0f7a604d6bae.md) · *ft*
+- [Live news updates from April 29: Nasdaq has biggest monthly drop since 2008, Russia running short of precision missiles, say western officials](e0fc22c0-5f40-49ae-9bc9-45e9527d9f65.md) · *ft*
+- [Live news updates from April 29: Nasdaq has biggest monthly drop since 2008, Russia running short of precision missiles, say western officials](fadc085d-cc0b-4a03-ae2a-b43c153d3346.md) · *ft*
+- [British Virgin Islands premier arrested on drug trafficking charges](d003b064-8c41-4217-8bbf-4e2383915f1e.md) · *ft*
+- [Letter: Never underestimate an FT reader](cd6e5927-5fd4-4d5f-8e5b-578191e037d1.md) · *ft*
+- [FT Crossword: Number 17,081](21a4487d-d441-4323-949d-ee019dfbac8a.md) · *ft*
+- [Letter: America is scratching its head over tax changes too](60f2e904-12bd-45b4-89c1-c41ffd6241df.md) · *ft*
+- [Letter: Non-dom reforms require more than a residence test](a8da0a94-ea86-494f-bb5d-c959763b5641.md) · *ft*
+- [Correction: Bank of Ireland](9126b3a5-695a-4873-a2c5-538a4a04b089.md) · *ft*

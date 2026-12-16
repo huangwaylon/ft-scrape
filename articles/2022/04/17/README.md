@@ -1,23 +1,43 @@
 # 2022-04-17
 
-20 articles · [April 2022](../README.md)
+40 articles · [April 2022](../README.md)
 
 - [China first-quarter GDP: five things to watch](5f9e1d17-2f3f-44e7-8b3b-4273d0cfc791.md) · *ft*
+- [China’s Covid death data obscure true impact of Omicron, experts say](45f4b975-443f-44b7-92b8-5d2417491015.md) · *ft*
+- [China views Russian invasion as a ‘strategic utility’, says ex-Australia PM](bca38e46-df81-4cb6-b995-fbbb4601f6dd.md) · *ft*
 - [Coursera’s Jeff Maggioncalda: ‘Now we can go after the best people’](b5869b44-0044-40f1-9b14-e7037086ba17.md) · *technology*
 - [Where have all the older workers gone and will they ever come back?](f4b64153-b7da-46d6-b882-415907bb77f1.md) · *ft*
+- [Putin’s dictatorship is now based on fear rather than spin](e58832c5-a35a-4bf4-8be7-359b4563c1c9.md) · *ft*
+- [Shielding EU energy users from high prices may backfire, warn economists](f7894692-7229-43bc-909e-16a02d181a33.md) · *markets*
+- [Asian Americans take safety into their own hands after violent attacks](6322582d-b119-49ff-ac6c-c9345d0b8e49.md) · *ft*
+- [US-China Tech Race: Chips with Everything](9122802c-36bc-490e-8ded-838256dd904c.md) · *technology*
+- [Cheese theft: wheels of fortune](bab53b50-3126-4e13-955d-74c348aa6170.md) · *markets* (lex)
 - [A crucial week for France and for Europe](9a06e7e8-f139-40b0-b879-c52380b1e694.md) · *ft-view*
 - [War and inflation set to drag on corporate profits despite rising revenues](e347aae3-8098-4f82-a97a-28d17769fa3e.md) · *markets* (equities)
 - [Rwanda plan may not deter migrants from coming to Britain, says top official](25fecf58-22c9-48d0-80c7-917a0ff81e3f.md) · *ft*
 - [OK, boomer: generations aren’t real. Class is](902aa8c7-8eaa-4769-a992-428de9b4d8f3.md) · *ft*
 - [Cyprus counts cost of weaker Russia ties after Kremlin’s invasion of Ukraine](4e537bec-514f-4f03-8337-2f4777ffa53c.md) · *ft*
 - [Israel coalition squeezed by attacks and shock defection](a88378ce-bba3-47eb-b610-f916b71569a8.md) · *ft*
+- [Mexican president’s radical energy reform defeated in congress](728da54c-d2c5-43ee-9943-c3e22bb43bb0.md) · *ft*
 - [Sell-off in tech stocks spreads to private start-ups](298baba3-83c7-45d3-8932-d811d248ee97.md) · *technology*
 - [Ineos warns high energy costs threaten British manufacturing](e552ef85-085e-4199-96b2-ef1d77f6346d.md) · *markets*
+- [Companies used carbon credits created in oil extraction projects](b8500163-4618-48dd-9e0b-d395b793331f.md) · *markets*
+- [Hasty approval for Alzheimer’s drug offers a cautionary tale](50aefefb-2b11-4e9e-9628-a4cbd7396f52.md) · *ft*
+- [How are coronavirus lockdowns affecting China’s economic output?](9e0c8fec-26b4-4b46-8493-fe165fa01a51.md) · *ft*
 - [Waterstones turns new page as custodian of independent bookselling](7a44695f-9fde-4a29-9564-f0cf01524165.md) · *ft*
+- [Deloitte scales back London office space in stark shift to remote working](9c393011-516a-4269-b829-e770515f78c9.md) · *ft*
+- [Number of vacant NHS hospital beds falls to lowest level since start of pandemic](60b6e023-08b3-4c5f-a6e6-d4fa66b24f97.md) · *ft*
+- [Ukrainian troops mount last-ditch stand in tunnels of Mariupol](72e2aa57-190a-4797-ac8a-ad6710c2508e.md) · *ft*
 - [Five of the best vineyard restaurants](4521cc49-0510-49fd-a827-6e55ad807f84.md) · *ft*
+- [Four-day week: the wrong perk for Japan’s unshirking workers](7e44bada-9c98-4334-8daf-995b5b131b9c.md) · *lex*
 - [Living with Covid still has a cost](3c5d5bee-789e-44b7-953f-caca0aab66df.md) · *ft-view*
+- [War and stagflation threaten global economy as pandemic recovery slows](e2f2c5ab-ab3f-4a2f-b700-be6894fc179d.md) · *ft*
+- [UK proposes speeding up aviation industry recruitment](cec1222e-d2b6-49fd-bc76-51d366f1107d.md) · *ft*
 - [BMW pledges not to cut jobs in transition to electric vehicles](8bbdf64b-8e9e-4f18-915c-198b9ef8ec50.md) · *ft*
 - [Boris Johnson accused of demeaning his office after new partygate claims](498ea736-0868-42a1-a7c9-c9a2d4e33e2e.md) · *ft*
+- [FirstFT: China’s economy grows 4.8%, but lockdowns cloud outlook](64109f1e-d5bb-48ec-b2cc-f1dafc615de4.md) · *ft*
+- [Letter: Funding food programmes robs Peter to pay Paul](0b4d0c6e-5e8a-429e-b86f-9a232d752019.md) · *ft*
+- [Letter: Canada healthcare proves the market is not the cure](96ceba7e-2e6f-40ac-b5f8-5d98c0665502.md) · *ft*
 - [FT Crossword: Number 17,071](6ff2b9f6-034a-4466-a7e1-019dae7fb409.md) · *ft*
 - [Letter: Forward-thinking groups get the hydrogen bug](4db1b25b-ad2a-4754-a7f0-c982365b900b.md) · *ft*
 - [UK households cancel streaming subscriptions in record numbers](1c7e255e-a537-40e4-9dd7-6061175ba5f3.md) · *technology*

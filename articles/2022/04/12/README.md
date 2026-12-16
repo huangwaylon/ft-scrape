@@ -1,41 +1,58 @@
 # 2022-04-12
 
-105 articles · [April 2022](../README.md)
+131 articles · [April 2022](../README.md)
 
 - [Letter: NHS is not run for patients and, sadly, ’twas ever thus](660926ac-339c-43c5-a03a-4887460ab633.md) · *ft*
+- [Letter: Another reading of origins of the non-dom exemption](17c41e9f-c9a3-4c5c-8ba4-fada88af9bdb.md) · *ft*
+- [Letter: Customer-facing staff are bedrock of our economy](354233d5-c949-40cb-963d-bc9f041f8c4c.md) · *ft*
 - [Macron and Le Pen go through to second round of French presidential elections](f80b0a79-2d56-4718-a1b7-3235ce05f14c.md) · *ft*
 - [Scott Morrison’s party turns on prime minister in run-up to Australian election](b1333b37-d742-47b9-8766-26ecaa14a703.md) · *ft*
 - [The great medicines migration: how China controls key drug supplies](10ffe24b-9637-462b-9f91-2c85fa03cf5f.md) · *ft*
 - [Belgian shipping heir hits out at plan to create world’s largest oil tanker group](e4b8d708-5ebe-4322-9552-05a35cf30983.md) · *ft*
+- [BA and easyJet can’t play blame game over flights chaos](6fcb215c-6941-44d6-b64e-14d349e585da.md) · *ft*
 - [Tech stocks: cash, not growth, leads share prices](a526b822-8e60-4bdd-b6f2-2da00ab618af.md) · *lex* (technology)
 - [US orders non-essential consulate staff to leave Shanghai](a5fa8730-0e36-4a77-97cf-718b7f9d4266.md) · *ft*
 - [The glow getter behind cult brand Ami Colé](367587e7-680e-42ce-baab-3a1b00adbb8e.md) · *ft*
+- [How to make the most of your natural assets](4725d48a-6bc3-4d33-8847-b275f61ef55b.md) · *ft*
+- [Letter: Nuclear plan is eight steps forward, six steps back](0198b7af-fd3b-4eea-bb16-d0775e21a0cf.md) · *ft*
 - [Letter: The real news about Hong Kong judge resignations](f215efc9-c70e-42bc-b743-2aca7250473b.md) · *ft*
+- [Letter: Act now on food stocks to avert famine](4700b156-c024-4322-93fe-d31bb52e7940.md) · *ft*
+- [The rise of conservative shareholder activism](96d7a20d-2962-4d00-9d06-f0d8fb2e9bcd.md) · *ft*
 - [Weak yen hits demand for Treasuries as traders weigh up hedging costs](befedfdf-6738-48e4-9b00-56879485e05d.md) · *markets*
 - [Higher ground: a taste of the coffee revolution brewing in Miami Beach](413ea6a6-4483-4012-aec6-40f1a8e79403.md) · *ft*
 - [The rise of conservative shareholder activism](b8096a7c-781e-483d-873a-67e8feda2c72.md) · *ft*
 - [Further reading](4fbf54d8-2380-44df-9aaf-13b66a0ad221.md) · *alphaville* (markets)
+- [Leveraged buyouts are back, baby](2ef1752e-226d-4dc1-a604-8d8661a28898.md) · *markets*
 - [King Dollar is in no danger of losing its world financial crown](dec25b43-3548-4be6-9a7c-57286b266dcc.md) · *markets*
+- [The oil giants drilling among the giraffes in Uganda](e1670042-11bd-4c68-9bde-a599d94bd8c0.md) · *markets*
 - [iShares trims management fees on $200bn in emerging market and bond ETFs](34a4e9a4-1285-4686-aad1-bf43de327aab.md) · *markets*
+- [Hedge fund trader who won big on GameStop backs energy stocks](27fed2a8-7a3e-4cd6-81e5-04e20eb337ec.md) · *markets* (equities)
 - [Zurich Ballet relishes Crystal Pite’s gift for collective emotion](ee9c2b62-665d-45ba-bcdd-6b6389378b4d.md) · *ft*
 - [Russia relies on ‘payment theatre’ as bondholders prepare for default](9e248abf-aa48-4b32-9f0f-c13289ba44a7.md) · *markets*
+- [‘Living in a fantasy’: euro’s founding father rebukes ECB over inflation response](145b6795-2d21-48c6-984b-4b05d121ba16.md) · *ft*
 - [JPMorgan succession rekindles US debate over ‘imperial’ CEOs](a4703c18-8ed2-457c-8120-d995e46fac7d.md) · *ft*
+- [Mélenchon the kingmaker: Macron and Le Pen count on far-left votes in battle for French presidency](d85546db-9b52-4aa4-a017-0368a104895b.md) · *ft*
 - [US airlines seek end to Covid mask mandate despite passenger wariness](f66513ae-182e-4e3d-bd2b-b71447de2931.md) · *ft*
 - [Why retail investors shouldn’t overdiversify](663c0166-270a-4442-beb9-11468f5eb1a0.md) · *markets* (equities)
 - [Why the middle-class capture of apprenticeship matters](a90913f1-9f05-46a3-a3b3-e7dd4752ed38.md) · *ft*
+- [What the Rolling Stones roadies can teach you about money](80642963-f978-4868-a1b5-e7769b80cc3b.md) · *ft*
 - [Sanctions bite Russia, hard](4f2e7d17-9f09-48af-900c-4b149e1f9c4e.md) · *unhedged*
 - [Austrian chancellor tells Putin his soldiers commit war crimes](57070835-d327-4470-a6b3-a38866e0c105.md) · *ft*
 - [UK unemployment drops to pre-pandemic levels](c1145c4c-f1a1-4309-a231-37676ec3ce6e.md) · *ft*
 - [Deloitte under investigation by UK accounting regulator over Go-Ahead audits](7c4979df-1fc5-419d-80ec-241a97da381f.md) · *markets*
 - [EasyJet hit by wave of staff sickness as pressure grows on travel industry](7d2239fc-c6ae-4b6f-ac0a-39a648819ea1.md) · *ft*
+- [Asos reports sharp slowdown in profits and growth](4bc7f777-e80c-4da1-b5ba-31f0dbfe53a1.md) · *ft*
 - [US stocks reverse course and end lower as oil price rise stirs inflation fears](c62e0f24-2fd3-4715-a43a-5c56ea36b560.md) · *markets* (equities)
 - [Sri Lanka suspends bond payments as ‘last resort’](c06a762f-3d78-44d1-94d5-82c393dbd647.md) · *markets*
 - [US inflation hits 8.5% after surge in energy and food prices](b075001b-5cab-4641-a483-f3e470953166.md) · *ft*
 - [Biden eases ethanol restrictions in hopes of taming US fuel prices](c4991699-d380-41c7-b5ba-1e5014cfeb25.md) · *markets*
 - [Nokia joins rival Ericsson in exiting Russia](685d884e-1dc2-4ea7-9ace-d9d4b82dce47.md) · *ft*
 - [Floral furniture is this year’s freshest look](2ca2a743-46b3-40bd-8722-41f3b62e67a6.md) · *ft*
+- [Military briefing: Alexander Dvornikov, Russia’s new commander in Ukraine](7f90a244-f1da-4483-ab73-c80fa7248523.md) · *ft*
 - [The problem of low returns](fbe01594-8ed4-4cdc-b559-b2b5f7a3e86e.md) · *markets* (equities)
+- [Former Tory minister retracts criticism of MP’s sex assault conviction](960f7185-6d3e-4b16-9657-17504d983f7f.md) · *ft*
 - [Offshore centres: trade in secrecy is big business for small islands](c9410c52-e0b7-44a6-950c-ab82345f986c.md) · *lex*
+- [Who likes Biden’s big energy pivot?](316da109-dbac-42dc-9d57-bda8d7c6d1fe.md) · *markets*
 - [Taiwan makes big push on pipeline of electronic experts](4c3c1c4c-2154-46b5-94bb-4ce512166fa2.md) · *technology*
 - [New York State pension fund urges bank shareholders to back climate resolutions](acb01465-4305-4bea-b5a2-499f93707267.md) · *ft*
 - [What can games teach us about democracy?](622bf1d2-9229-4fb3-863f-1c5b62ad9f51.md) · *ft*
@@ -51,11 +68,15 @@
 - [How Religion Evolved — Robin Dunbar’s history of human belief](ba8e0f68-02fd-42e6-931b-ddd7ad26b8f7.md) · *ft*
 - [The rest of the world should watch what is happening in Shanghai](e85e86a9-db1e-4b31-8d90-d4558796a163.md) · *ft*
 - [Moscow CEOs cannot ignore the costs of Putin’s war](a2223583-bdaa-46c5-8c4b-97ae787555c0.md) · *ft*
+- [Sri Lanka: debt default threat strains the string of pearls](629d44a1-4e25-41f3-a931-d7cf81474c84.md) · *markets* (lex)
 - [Shares in Dubai’s biggest utility surge on market debut](ebc1f732-e799-408d-9fa0-2bc9c66e13ff.md) · *markets* (equities)
 - [Imran Khan may remain a political disrupter](8d7d24ff-7a62-49fe-a3e1-513365c724c3.md) · *ft-view*
+- [The party fine is shocking, but it’s probable Boris Johnson will keep clinging on](6509e29c-957e-444d-a208-2f363036fcbd.md) · *ft*
 - [Investor gloom over global growth worst in decades](a749575d-9567-4b9e-ba8a-fddf6a5ce4b6.md) · *markets* (equities)
 - [Police seek ‘person of interest’ in New York subway shooting](c7389c4e-a2d4-4829-a21e-b047d4d66bfa.md) · *ft*
 - [Labour needs big personalities to take on the Tories](9082bfed-c4ae-4a21-9731-72b809cc7157.md) · *ft*
+- [Down Mérida way: homebuyers flock to Mexico’s safest city](0b2daff8-e542-44f9-80eb-cf5e8510f633.md) · *ft*
+- [Dubai Electricity & Water Authority: emirate invigorates stock market with privatisations](4dac758e-b857-404d-9386-69b83b3a560f.md) · *markets* (lex)
 - [Why not join the kings of neon?](d16f1a3b-a5e2-462e-9a10-9f50426fc8f3.md) · *ft*
 - [Vladimir Putin says peace talks with Ukraine at ‘dead end’](6f6f74ae-56bd-45e7-ad40-51a87775f1a6.md) · *ft*
 - [WTO cuts growth forecast to 3% as Ukraine war disrupts global trade](8e6d6020-02cd-450b-a799-cb20e40a80d7.md) · *markets*
@@ -67,9 +88,12 @@
 - [LBO finance: buyout groups push into lucrative private credit](29f6cf4b-72ac-486d-a7cc-d772e92f5569.md) · *markets* (lex)
 - [How will UK’s fixed-fee scheme for antibiotics help tackle the growing health crisis?](e191f6cd-7af3-4baa-894d-b2ccf240f891.md) · *ft*
 - [LVMH sales jump despite fresh Covid-19 lockdowns in China](a3808171-2934-407c-a21a-b06660e8c7ac.md) · *ft*
+- [A British government squanders its legitimacy](252d07fc-5d56-4365-9ce2-8c6a5c32b58d.md) · *ft-view*
 - [FirstFT: Fed official says it is ‘fantasy’ to think modest rate rises will tame inflation](e3386d99-80f8-4c5c-9368-fa5763ad8413.md) · *ft*
 - [Pentagon to meet top arms makers to discuss stepping up aid to Ukraine](cd705814-287d-44aa-a5d6-05bc99b81ea5.md) · *ft*
+- [Breaking the silence on disability in the workplace](1a5a5f37-4036-483d-9985-15e59daf9f75.md) · *ft*
 - [Mexican truckers blockade US border crossings in protest over checks](d6e7d01d-61c9-4519-af6d-bd45f375b1d7.md) · *ft*
+- [Letter: Trump re-election in 2024 is nuclear war talking point](2065b597-becc-495c-9a59-e1821dd1c1e8.md) · *ft*
 - [Letter: Here’s one view of what a Le Pen victory might mean](c9b5c449-e965-4123-b081-3b76f565564c.md) · *ft*
 - [Letter: Boards must act on carbon emissions disclosure now](9ad3d96c-4138-48a8-b2c2-82a12e515520.md) · *ft*
 - [FT Crossword: Number 17,068](77de2229-ced1-46cd-9c6f-9bef6d624880.md) · *ft*
@@ -81,7 +105,9 @@
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](2c77210e-5068-4bad-bd48-2ed63e210692.md) · *ft*
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](2c8e66f6-b660-4c30-af63-843efe2f31ea.md) · *ft*
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](2f0c4131-886c-483b-8af5-c1aa18e1e7ba.md) · *ft*
+- [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](3367e7a9-3968-4554-8ca0-0714962c3d29.md) · *ft*
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](3acbc616-80c4-4bc1-93e0-10f2736e555f.md) · *ft*
+- [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](3bfd6d85-4196-4ed8-92f8-797ce7bb0c0d.md) · *ft*
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](452f1219-0d72-4425-87fa-c2076402496c.md) · *ft*
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](48410f40-b4f9-455a-b1d7-fd52cd49860f.md) · *ft*
 - [Live news updates from April 13: Jersey freezes $7bn worth of assets linked to Abramovich, Subway attack suspect arrested in New York City](60ba3ef5-34f3-4b40-861c-3e4888941d11.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-03-24
 
-140 articles · [March 2022](../README.md)
+147 articles · [March 2022](../README.md)
 
 - [Letter: Trump’s analysis of Nato was right on the money](206eac78-c2d8-4621-aefd-b91e65da7ea0.md) · *ft*
 - [Letter: Churchill saw a role for Russia in the new Europe](97820230-5cd4-4649-9603-858a4d74ef32.md) · *ft*
@@ -25,6 +25,8 @@
 - [Geely questions future in Russia despite opening for China’s carmakers](49d90df8-1f80-471c-a895-49914dbac3e4.md) · *ft*
 - [DeFi projects rife with hidden risks, global regulatory body warns](b0c581c8-96b2-4c34-abcc-5189d7283891.md) · *markets* (technology)
 - [Roman Abramovich’s yachts sail into Turkish squall over sanctions](9ff9742b-7e24-41d6-9389-44a9acfaa25a.md) · *ft*
+- [UK green savings bond sales ‘underwhelming’](d8d25f83-a1e7-4246-88cc-59a665a0e43c.md) · *markets*
+- [The pendulum of globalisation is swinging back](d992865e-eafd-4a18-8e17-c3bf778cc218.md) · *markets*
 - [Inside Ukraine’s online defence: the battle against Moscow’s cyber attacks](20544951-2c98-4d47-842d-b34a246a564f.md) · *technology*
 - [Should foreign owners of UK property worry about new registration rules?](d5384a4f-122c-42ee-bb2b-9fb1bb90e8d0.md) · *ft*
 - [Further reading](1a05cf77-2128-4c95-a823-e2019a1de268.md) · *alphaville*
@@ -55,6 +57,7 @@
 - [Spring Statement: Sunak misses an opportunity to help households out of a hole](1922012f-ad94-4b03-b521-6b2593b32ce0.md) · *ft*
 - [Rishi Sunak’s tax-cutting claims challenged by UK think-tanks](d7c26044-a770-4d9b-a668-b15f67a2f8bf.md) · *ft*
 - [Beijing closes in on security pact that would allow Chinese troops in Solomon Islands](0a214ac0-01ba-4496-96d6-3279fd26d0ff.md) · *ft*
+- [P&O chief admits breaking law over mass sackings](3fbc5918-ad04-4003-8e09-3df12d7dcd40.md) · *ft*
 - [SMBC Nikko bankers charged with market manipulation by Japan prosecutors](8838b53f-f89d-409d-8604-ba26110a4179.md) · *ft*
 - [North Korea raises tensions with missile launch into Sea of Japan](f1bb2846-7df6-4550-9c2a-98c4607e85c3.md) · *ft*
 - [Columnists Exchange: should Nato become engaged in the war in Ukraine?](7640ea89-cc1f-4e41-a64f-95e88de19454.md) · *martin-wolf*
@@ -69,6 +72,7 @@
 - [The Tinderbox — a polyphonic documentary on Israel-Palestine](462256e2-c369-4bf5-8b32-e90225d5a799.md) · *ft*
 - [It is in Nato’s interests to help Ukraine](871f5551-8f9d-4760-afc1-92c52b40a45c.md) · *ft*
 - [Russia’s Severstal on verge of default as Citi blocks interest payment](c4bd9f56-b1f1-40ce-ab6d-508f8f9c3226.md) · *ft*
+- [Uber to list New York City taxis on its app as old foes make peace](42e64879-6a5a-4c26-814e-604a82265817.md) · *technology*
 - [Germany sets out €16bn aid package to counter soaring energy costs](14958006-d7a7-4a8f-80e1-2f6e594cd832.md) · *ft*
 - [War in Ukraine underlines the need for Telegram to protect its users](bb4ff22c-ac64-4423-a679-f893d3a1d117.md) · *technology*
 - [Russian equities/inflation: local share market offers an uncertain hedge](23a4767a-8cce-4f2d-a232-bdcc01f194cb.md) · *lex*
@@ -78,6 +82,7 @@
 - [Harsh lessons on Covid catch-up for England’s schools](9d325373-f427-4dfc-8295-08de75df0060.md) · *ft*
 - [Bank of England postpones City stress tests over Ukraine war](fbae1a4d-70d4-475b-8a69-647377d552f4.md) · *markets*
 - [Paris comes out to play at the Maison & Objet design fair](b75428b2-d962-4b4e-8849-8ebd59933a7e.md) · *ft*
+- [Lloyd’s of London: insurance market is well covered to deal with war risks](4e938eb7-7041-400b-80b8-d85c9066b6ed.md) · *lex*
 - [The hidden risks of rising rates and high house prices](22b51c5b-7caf-4f89-8cc7-5ff968f8ad16.md) · *ft-view*
 - [US says hopes of resolution of audit impasse with China ‘premature’](f0225140-a424-4ae0-bf27-a90170b1d215.md) · *markets*
 - [Michael Grade appointed Ofcom chair after lengthy search](75afc192-1922-43a1-bfc1-b925538faf35.md) · *ft*
@@ -138,7 +143,9 @@
 - [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](a85c4c51-455b-4fa7-b4c5-a5516915d8f4.md) · *ft*
 - [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](c6f072cf-e3f7-4a04-94f3-83c24a80f8fd.md) · *ft*
 - [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](cea57072-1a4d-4f87-91a5-63cc6a9b7d53.md) · *ft*
+- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](d11cf297-13f2-4b40-bc0b-3731ad57d71d.md) · *ft*
 - [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](d676bb95-2e08-488e-aa97-78f257b8f3e0.md) · *ft*
+- [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](e6b14007-dff9-464d-b359-99851788bf01.md) · *ft*
 - [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](e98bcbab-8155-43f4-b4ab-24413f295d24.md) · *ft*
 - [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](f3940af9-d15f-4e01-9d0e-87f2dbbfbf56.md) · *ft*
 - [Ukraine war news from March 25: Russia says new ‘phase’ of offensive to focus on Donbas, US signals willingness to widen Russian sanctions](f813367f-c1f0-4ad2-98af-98471e0eb29a.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-03-21
 
-143 articles · [March 2022](../README.md)
+144 articles · [March 2022](../README.md)
 
 - [Letter: Putin risks fragmentation if he resorts to plebiscites](43457a96-ade2-4c70-9507-969396d8e534.md) · *ft*
 - [FT Crossword: Number 17,048](2dd0451b-f2ee-4197-a261-87faa0b578d6.md) · *ft*
@@ -79,6 +79,7 @@
 - [Citi’s Malaga hub, management teaching, MBA’s value](b3eed024-51dc-4c99-b72b-a635156f73b7.md) · *ft*
 - [UK whistleblower alleges Boris Johnson personally authorised Afghan animal charity airlift](fd5db57b-d4e0-407d-af22-d0f460bd34c3.md) · *ft*
 - [‘Grand Theft Aero’: Russia’s $10bn plane grab signals losses for lessors](61a2daab-2251-4a8b-8960-f69fde1f5642.md) · *ft*
+- [Europe can help Ukraine by ending Russia’s energy stranglehold](2d4d389c-c87a-40de-921b-71023898b0b7.md) · *markets*
 - [Russia’s local bonds drop as Moscow takes first steps towards reopening markets](d0390917-41e2-4f31-b355-6f73759e5782.md) · *markets*
 - [SEC moves towards requiring corporate climate disclosures](d9806361-c62d-40db-80d4-f51490709df5.md) · *markets*
 - [North Sea oil: don’t rule it out as part of the energy transition](3d403a67-86b7-4a49-9b32-fcf8c20fa20f.md) · *markets* (lex)

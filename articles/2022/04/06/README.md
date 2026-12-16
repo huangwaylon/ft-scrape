@@ -1,22 +1,26 @@
 # 2022-04-06
 
-112 articles · [April 2022](../README.md)
+135 articles · [April 2022](../README.md)
 
 - [Letter: UK judges should not prop up Hong Kong legal system](6a4471cb-12e2-41dd-a07f-4c35323dcf62.md) · *ft*
+- [Letter: Farmers are hit by duties on Moroccan phosphate](2cfdd42f-2a8f-4656-a973-17d612a621b7.md) · *ft*
 - [Oklahoma passes one of the toughest anti-abortion laws in the US](cee6a170-fa23-47cb-b554-d457d68f225b.md) · *ft*
 - [Chinese traditional medicine company’s shares surge on Covid outbreak](4330f5d0-6d3f-430c-bd3f-63c951e60916.md) · *ft*
 - [‘Singaporeans must benefit’: expats fleeing Hong Kong meet rising resentment](ad40fd1b-3d6b-49fe-ae52-184bafa96311.md) · *ft*
 - [China’s zero-Covid policy risks causing agricultural crisis and food shortages](17aaf112-be52-4695-9f2d-849a50ea3c2d.md) · *ft*
 - [How do I stop my manager blocking my career development?](98c6fca1-c01c-40f8-9231-8cbfbaaf4580.md) · *ft*
+- [What’s the point in privatising Channel 4?](383c90e2-a0a9-44dc-9288-8598c06eef08.md) · *ft*
 - [14 of the best bike upgrades](7bb7e960-909e-4e75-83b0-272d0e0d489e.md) · *ft*
 - [Letter: Mauritius’ claim to Chagos islands has wide support](1741fb37-9962-47fd-ab47-2f6c9eb4415c.md) · *ft*
 - [Letter: Woo foreign shipbuilders with freeports and a naval order book](c5ed4394-1a02-4c6f-9f25-ae923e0ac3c2.md) · *ft*
 - [Shanghai lockdown forces bankers to camp in offices](38963c87-cb97-4994-b2af-1e8be59cff58.md) · *ft*
 - [Investors seeking inflation hedge snap up US farmland](883c976f-c4fb-4874-8f2f-ad5e97980729.md) · *markets*
 - [Rightwing presidential candidates’ immigration ‘obsession’ belies reality of modern France](99f9e50b-1134-4af2-b85c-831c0e325157.md) · *ft*
+- [In French presidential race, style comes to the fore](8bddfc5e-89c2-49a9-8a7f-013ba50eba5a.md) · *ft*
 - [Military briefing: Nato’s ‘eyes in the sky’ keep watch as Ukraine war rages](2c7340bc-3f45-4948-b878-2d1d490ab94b.md) · *technology*
 - [VW to scrap dozens of models to focus on profitability](431c9f31-5438-439b-b0c7-ccb4d96d1733.md) · *ft*
 - [Portugal PM seeks to shelter economy from Ukraine fallout as he begins third term](8392e62b-9f83-42d0-bfef-e96af3041e9a.md) · *ft*
+- [Kutluğ Ataman — ‘The moment you step out of the system, you are no longer an artist’](1e0ccd2f-5189-4a2a-a972-f822d1a7ab1b.md) · *ft*
 - [‘A real stroke of genius’: US leads efforts to publicise Ukraine intelligence](9b3bc8c0-d511-4eec-9cbd-5a4f432f6909.md) · *ft*
 - [Carbon removal ‘unavoidable’ as climate change alarm bells ring](3df3f408-57a0-4718-b8d6-f8629118b7eb.md) · *ft*
 - [Weaponisation of finance: how the west unleashed ‘shock and awe’ on Russia](5b397d6b-bde4-4a8c-b9a4-080485d6c64a.md) · *ft*
@@ -30,6 +34,7 @@
 - [Are you in on the secret? Why alumni networks are flourishing](ffa67c61-6813-4542-95fe-9d0f8b6cd2a3.md) · *ft*
 - [Dubai lures clutch of big crypto firms with tailored regulations](228250b0-b5a8-48a7-8e38-513fe4af6d6f.md) · *markets*
 - [IPCC report calls for immediate action on climate change](338e49c8-25e4-4b7e-92d0-c59bb1380bdc.md) · *ft*
+- [The Fed gets scary](13d74b15-e4ba-408e-a912-0ccddd76e4a1.md) · *unhedged* (markets)
 - [Sri Lanka’s currency plunges to world’s worst-performing in economic meltdown](b6c91edf-d8b3-42d6-8eef-c42f2f2544b3.md) · *markets*
 - [Volodymyr Zelensky ratchets up criticism of UN Security Council](3d1315d7-b7b1-4ec6-8885-a1aeacf1fe61.md) · *ft*
 - [EU set to add high-profile Russian executives to sanctions list](da05eabe-161a-43ee-a2a1-5e1a212583b4.md) · *ft*
@@ -42,12 +47,16 @@
 - [Visions of France: land, liberté and literary salons](a005c933-4015-40b3-831d-42c054adc1a6.md) · *ft*
 - [Musk and Twitter: the timeline](d95f6255-010d-4f1b-93db-1cc26bf40538.md) · *alphaville* (technology)
 - [UK to renationalise electricity system oversight](1bec74ab-6781-4220-8752-f3b404e3dcd3.md) · *ft*
+- [Shrinking UK universities to boost vocational skills is short-sighted](8e64e356-0dcc-4e3e-a67b-f6bdfc35488f.md) · *ft*
+- [What we learned from the IPCC report](b451075c-0ec1-4904-96c4-8ea0aa993a66.md) · *markets*
 - [SEC rules against Amazon in dispute with investors over tax transparency](99481159-0f9a-416b-96cd-0012d0f2428e.md) · *markets*
 - [Hong Kong hardliner joins race to become city’s next leader](5fc7e72d-f969-4c85-b9c0-3127a52fda53.md) · *ft*
+- [The Lex Newsletter: here comes Elon, Twitter edition](a6c0c74c-7904-4923-b90f-faa007b7c520.md) · *lex* (technology)
 - [The world-changing meaning of Putin](186659fa-9408-4868-b00c-a7bb5d1704a0.md) · *ft*
 - [Russia to make dollar bond payments in roubles after US blockade](f10f7c1d-b7d2-44fd-b236-f58793637cb6.md) · *markets*
 - [To Kill a Mockingbird — stirring drama celebrates and scrutinises Harper Lee’s novel](1a41fbbe-b98c-4a36-87b8-4dc38636d640.md) · *ft*
 - [Global trade falls 2.8% as Russia’s war in Ukraine hits container traffic](ae48f5b4-4928-4582-803c-6c2e02615154.md) · *ft*
+- [Lookers says used car prices to remain high this year](7f18562c-fef3-4273-a9ad-5b654e68a8bc.md) · *ft*
 - [Proportion of EU workers in UK hospitality falls to lowest level since 2019](ded44c64-cfc6-45a0-a122-e7a834e9d661.md) · *ft*
 - [Asset managers: higher rates will not put brakes on M&A](8fa25427-55d3-4db3-8750-545e34c85917.md) · *markets* (lex)
 - [The Ukrainian refugees who are not made welcome](e7cdfb6f-05f3-49de-a927-82d749272c78.md) · *ft*
@@ -63,10 +72,12 @@
 - [Fashion designer Celine Aagaard’s guide to Oslo](8c0e0598-5d09-4cdf-8fc5-1285f395c673.md) · *ft*
 - [Working It: Welcome to the new world of work](6462897d-206b-4810-bea4-9220d6b3354b.md) · *ft*
 - [VTB Capital seeks to enter administration after ‘paralysing’ sanctions](cad88197-9049-4894-9351-04590cbad655.md) · *ft*
+- [Gymshark restructure will cut tenth of staff but create 100 jobs](091b0a5b-68c2-4695-8342-9bf1471499f7.md) · *ft*
 - [Former Credit Suisse investment bank chief was probed over misconduct](19d0f7b1-1c3a-469c-b8ea-09672d9f17f1.md) · *ft*
 - [NHS trusts in England declare critical incident as hospital admissions near January high](8dbb5830-768a-4eae-93a1-a03f9b7dc87f.md) · *ft*
 - [Global food production under strain](755e2d89-e381-4a96-a9c5-b1da0f0a28ca.md) · *martin-wolf*
 - [Hungary willing to pay for Russian gas in roubles, says Viktor Orban](afbf4147-ab72-42b9-a480-825e8846ed60.md) · *markets*
+- [French voters face a momentous choice](997382d1-8345-4c1d-a536-00a2807de573.md) · *ft-view*
 - [JetBlue/Spirit: rival bidders plot collision course with trust busters](dc3c8a2b-0450-4354-9edb-c542aa93a828.md) · *lex*
 - [Civilians in eastern Ukraine told to evacuate as Russian forces regroup](0e7c029f-028e-40e3-b4bb-e310a24ada18.md) · *ft*
 - [Democrats try to pin high fuel prices on oil CEOs amid voter discontent](cf655dea-3fad-4ccd-a69c-896e0a9fce45.md) · *markets*
@@ -75,12 +86,14 @@
 - [Threat of EU coal embargo leaves Russia miners pinning hopes on shift to Asia](83ed0382-6740-47a7-86e5-efea37756452.md) · *ft*
 - [Nine senior WarnerMedia executives quit on eve of Discovery takeover](c44a3934-3e32-475f-8945-d5319b3f898b.md) · *technology*
 - [Musk’s influential Twitter move](56b70983-4192-40ca-a6ed-23d053ee262b.md) · *technology*
+- [Makers of Axie Infinity game raise $150mn after massive crypto hack](a30186d7-5dd7-47cd-8f33-de0cffd3d500.md) · *markets* (technology)
 - [Facebook owner Meta targets finance with ‘Zuck Bucks’ and creator coins](50fbe9ba-32c8-4caf-a34e-234031019371.md) · *markets* (technology)
 - [Levi’s chief sees no end to Russia closures ‘any time soon’](da43a106-bf44-45c9-8e9f-9adf36b63c6f.md) · *ft*
 - [Boris Johnson aims for fivefold boost to UK’s offshore wind power capacity](1dc3de7c-87ee-4dbe-b089-91ad57c84908.md) · *ft*
 - [FirstFT: Russia plans new assault on eastern Ukraine](faa16f56-3568-44ba-9d1b-2aa6a2cf1d36.md) · *ft*
 - [Letter: Homes for Ukraine site caters for pets not people](4616c2c1-0431-4989-80f7-f2cd39883cbb.md) · *ft*
 - [FT Crossword: Number 17,063](e52ab50d-50bd-42e8-aac7-52d6d8f2ce61.md) · *ft*
+- [Letter: Yandex’s AppMetrica works like its global peers](6d524128-f790-443e-b0ca-c4101bcebbf3.md) · *ft*
 - [Letter: Keeping faith with ESG principles is hard to do](c2942dea-e19d-45f1-b253-7d9aeceb3750.md) · *ft*
 - [Letter: Milosevic, Saddam and Isis all seem legitimate targets](f4871c5e-952c-44cd-91f6-cc29fbe12dea.md) · *ft*
 - [Think-tank urges aligning UK tax rates on different income sources](beecf203-a2a5-46fc-be98-abc7a68cf74d.md) · *ft*
@@ -89,11 +102,20 @@
 - [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](12551210-8c1f-4944-b263-ab0269cb0251.md) · *ft*
 - [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](186c3566-aae1-4100-85d6-f5520ed796a8.md) · *ft*
 - [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](1dacea22-ff90-4382-ae5c-5651973d7084.md) · *ft*
+- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](2a777e2b-6821-41cc-983a-96c2c4429463.md) · *ft*
 - [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](34bd12e3-1eb4-4129-a524-889916fa4851.md) · *ft*
 - [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](3606dcc9-b816-458f-ad2b-df16a55d6678.md) · *ft*
 - [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](4906c353-abfd-478d-a1f4-6ce4b9c697a1.md) · *ft*
 - [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](49d52952-0610-4c9c-af90-b0b8a6761506.md) · *ft*
+- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](4aa95a89-1049-42d2-8b58-128a913a9a0f.md) · *ft*
+- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](4ece8e53-74c5-4f05-b97d-48a9b48b60d8.md) · *ft*
+- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](57ab0fbf-1972-4037-a536-e349236c9ccd.md) · *ft*
+- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](5d91d875-e89a-4868-9ca9-1f8f79bbb0fe.md) · *ft*
+- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](5f707502-1aea-46e1-94a5-d277e20e1939.md) · *ft*
+- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](6a3222d0-863f-46a3-ba74-b3e7a13efa90.md) · *ft*
+- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](6b6a33e7-0f0f-4c5e-8c83-160f89ccfefd.md) · *ft*
 - [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](6cedc8a1-41e8-4f87-a010-9ad7503eb49a.md) · *ft*
+- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](6cf38d7c-0c12-43e6-91e9-ae0b25dc27e4.md) · *ft*
 - [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](6dd36ad2-efff-482d-b2e3-fcea2d0cb66e.md) · *ft*
 - [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](928a9c68-77c0-48b5-9808-9e44ce59a0e5.md) · *ft*
 - [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](99e26323-2681-44f1-8914-49bf47dee1f3.md) · *ft*
@@ -103,6 +125,7 @@
 - [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](b5a8abc5-d19a-46ae-a80e-d71353e67d2e.md) · *ft*
 - [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](c97407b7-ff04-4672-ba63-ddfec152b41d.md) · *ft*
 - [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](d3d798d5-613f-47b5-a249-22e9b04ff125.md) · *ft*
+- [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](da3f8aeb-6e99-4e10-a3b8-7c03f663e62f.md) · *ft*
 - [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](dc60a8a8-35ca-4fd6-b528-d51776fa636a.md) · *ft*
 - [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](dcd38478-2f24-447c-93b1-4aa8e72cc3cd.md) · *ft*
 - [Live news updates from April 7: Nato to offer new weaponry to Ukraine, Russia admits to sustaining ‘significant’ casualties](e3d7fa59-e8e1-4a4c-9496-4e07bbe9df51.md) · *ft*

@@ -1,10 +1,11 @@
 # 2022-04-01
 
-150 articles · [April 2022](../README.md)
+168 articles · [April 2022](../README.md)
 
 - [Letter: New ferry network finds Scottish islanders all at sea](69eb8021-6295-4d42-b2ec-beba7cf163c5.md) · *ft*
 - [Letter: We need British farmers to produce nation’s food](cb70876c-53ce-4632-98f6-0f32ef92cebc.md) · *ft*
 - [Letter: Green energy plan that is more than adequate](2de4b531-8831-42ef-9ca7-356a4b4c7ad2.md) · *ft*
+- [Letter: Reducing dollar exposure makes economic sense](bd1b3c7a-a652-4cff-82a0-354fa0623d62.md) · *martin-wolf*
 - [Energy price hikes hit](88c84acf-1559-4726-aa33-a6023dd3b72d.md) · *ft*
 - [Hong Kong’s property tycoons braced for further losses from zero-Covid regime](132093fa-8209-4bec-a5e0-9b15cc485365.md) · *ft*
 - [Taliban restrictions signal dominance of the mullahs](281e4549-e016-4de2-8bc8-10f194b11195.md) · *ft*
@@ -14,6 +15,7 @@
 - [FCA rejects criticism over manager misconduct investigations](2beea2f6-1ae7-448a-ba41-a20df38fac0c.md) · *ft*
 - [Australian refinery close to producing country’s first lithium hydroxide for batteries](302e7a9f-6693-415c-88ef-f9f6da13dca7.md) · *markets*
 - [Mauritius: after the spending comes the reckoning](a84134f0-696a-4392-bcf1-d2dfa2bf7486.md) · *ft*
+- [Royal Mint strikes out with a lifestyle jewellery brand](f89d8a8e-c5cf-49b5-80d1-007670ca61d9.md) · *ft*
 - [Mauritius: offshore finance watchdogs sniff close to home](b9e6cd06-e094-43e4-9227-5be0e02ed8c7.md) · *ft*
 - [How Covid-19 interrupted the Mauritian economic miracle](224ab32e-f84a-4eec-a57b-da73e841d010.md) · *ft*
 - [Black market deals raise fears for ancient Afghan jewellery treasures](efbed10d-fce4-40b3-9f42-e835f5f775ac.md) · *ft*
@@ -32,8 +34,10 @@
 - [Mauritians’ cherished democracy comes under strain](1eb0ed18-a005-4a2c-8ed7-f6f0079d04b6.md) · *ft*
 - [How to spend enough to save the world](d5b3d849-f025-4fcc-b82f-dcb8c96ee067.md) · *ft*
 - [Letter: This will concentrate the minds of oligarchs](b4ceb5dc-2816-4e74-9395-36810e1acabe.md) · *ft*
+- [Letter: End the dependence on oil and gas in phases](d23ae32b-93fb-48f9-be08-7fe31e6b2d82.md) · *ft*
 - [Letter: Is LinkedIn’s ban on a Ukrainian’s posts a threat to free speech?](c625bea5-4f46-47f7-ad6f-204de20ac2f6.md) · *ft*
 - [Fund fees drop in most markets as competition hots up](98de62a1-7d8a-4c19-b82c-dafb582bcdd1.md) · *markets*
+- [Abu Dhabi state funds were used to buy Israeli spyware group NSO](09a289f1-1670-4b18-9ee2-5d9081e1773d.md) · *ft*
 - [Lasting Power of Attorney reforms cannot come soon enough](9223bc53-e959-40d5-bf0f-143df5aa9b1d.md) · *ft*
 - [Swedish extreme-metal veterans Meshuggah return with Immutable](3d740a17-ba95-43e1-a689-6664b83e98e4.md) · *ft*
 - [Camille Cottin on Killing Eve and why Hollywood agents are calling](449a2574-b163-4bb1-9638-779cdbd0bc26.md) · *ft*
@@ -44,9 +48,11 @@
 - [Russia steadies rouble with harsh capital controls and investment curbs](4ebde1bf-674c-468d-a8f0-2b306496962d.md) · *markets*
 - [‘We packed fast’: those who left Ukraine, in their own words](8c20f6ba-2428-4ca1-95ee-a44e9576f5a0.md) · *ft*
 - [Russian guardsmen case reveals dissent in security force over invasion of Ukraine](7a63fc25-2e34-4030-b957-81a1500b7012.md) · *ft*
+- [EUA carbon emissions permit ETF launches in Hong Kong](e9cfd839-d7c8-4eef-bee6-3fd4be7dee94.md) · *markets*
 - [What war in Ukraine means for the age of the autocrat](41b33e28-5611-4b08-ac09-a89079a2ed45.md) · *ft*
 - [Biden’s move to lower oil prices](03e2f578-12ac-4d24-9281-41038821ee3a.md) · *ft*
 - [Sir Martin Sorrell’s S4 runs into bookkeeping troubles](37cf2ac8-092e-4de3-965a-fc16042014b2.md) · *ft*
+- [Musicians turn to NFTs in hunt for fresh profits](de3de04f-2675-4d17-bcc9-20bec74bf567.md) · *markets* (technology)
 - [Military briefing: Ukraine uses guerrilla counter-attacks to take fight to Russia](9e3f0736-d60d-4627-95fa-ced2aa422a82.md) · *ft*
 - [The MoonSwatch craze is an Omega ad campaign](37deb2c5-d257-49dc-a8c6-67a0ad0f0deb.md) · *ft*
 - [Is it time to worry about an emerging markets crisis?](20377e61-a584-4206-8a12-a12b3b435c01.md) · *markets*
@@ -68,15 +74,18 @@
 - [Six hats to stand out from the crowd](3fcd3452-cf6e-4bac-ad23-c8c81469e593.md) · *ft*
 - [Why everyone wants a diamond in the rough](1e9c1148-5d33-4e46-8344-ba151feb636a.md) · *ft*
 - [Party shoes to dance the night away in](bd6a2c4f-d4f1-4588-9229-9cf6c9b14610.md) · *ft*
+- [Wedding dresses for modern brides](c2c5c7ab-a5f1-47d3-a4bb-a98264576d29.md) · *ft*
 - [Yes, we can! An ode to the anchovy, and other tinned-fish wonders](8608146b-5532-41c2-b913-244bc9ca7036.md) · *ft*
 - [Lauren Ridloff, the first deaf Marvel superhero, talks personal taste](637ea30c-f07a-4009-9ed2-daf675e5935e.md) · *ft*
 - [Six super-smart men’s shirts](412339e3-cf43-437e-965e-ea374801cb35.md) · *ft*
+- [The complete guide to wedding style](e55dcef5-1cb9-40ac-816e-a8bf7dcbe01e.md) · *ft*
 - [How to be best dressed at any wedding](a78c14cc-86da-4172-b605-0e071cceb7aa.md) · *ft*
 - [The local heroes of Balcaskie](6d89a682-f931-409d-a13a-a5a24154ea1a.md) · *ft*
 - [Bolla by Pajtim Statovci — refugee life writ large](60df6384-87b6-4acc-889b-e6ddb7019075.md) · *ft*
 - [These Days by Lucy Caldwell — haunted love in Belfast during the Blitz](1ce5dd3e-ed05-4460-b26e-703054de192a.md) · *ft*
 - [US economy gained 431,000 jobs in March as tight labour market persists](0de891b8-b6bb-4b91-b939-24d008511224.md) · *ft*
 - [Anne Frank’s potent words](ce16cf98-a700-4574-9f8d-8e2dc57cf147.md) · *ft*
+- [FT Alphaville’s Friday quiz, once again](d3bdc3ad-c308-43d4-a898-e74c54e14525.md) · *alphaville* (markets)
 - [The return of the opera glove](087307a6-b285-4b5b-88c9-bbbab8ef69d9.md) · *ft*
 - [The home in 50 objects from around the world #23: Big Mouth Billy Bass](b07eef77-b8d8-4a0a-9eba-bc6bca3793b8.md) · *ft*
 - [Carve out a space for sculpture in your home](4f676ed0-a388-4d46-b1f8-dba0dd1646c2.md) · *ft*
@@ -101,6 +110,7 @@
 - [Barclays’ galaxy-brain structured notes screw-up explained](f6422619-fd92-4a32-9ffd-6bd3cfbb083c.md) · *alphaville* (markets)
 - [End of Covid insurance scheme sparks warnings over UK film productions](084635b2-6f26-4dd2-abb6-bac0f016d2aa.md) · *ft*
 - [European gas buyers have at least 2 weeks to pay in roubles, says Kremlin](9525f625-c401-445f-af5a-ce997ce4ab5f.md) · *markets*
+- [Toshiba/Bain: buyout is best option for languishing legacy group](1cb410c6-a514-49fc-9f41-588f1f1be266.md) · *markets* (lex, technology)
 - [German energy rationing could take lessons from UK’s three-day week](a8c9e3e4-82c8-4a9d-b405-b004a6145b5f.md) · *markets*
 - [Peel Hunt/Numis: their franchise is the fate of British business](8aae4eb7-de09-4381-81b4-201b8ac88806.md) · *markets* (equities, lex)
 - [Postcard from Shropshire: all aboard for Britain’s latest steam railway](026b1309-5d8d-4e08-956f-e2fd00b568da.md) · *ft*
@@ -115,6 +125,7 @@
 - [Investors’ Chronicle: AG Barr, Team17, Michelmersh Brick](2a63d0d5-837a-455c-aae2-0daab37d48c0.md) · *ft*
 - [Directors’ Deals: Will Liontrust regain its roar?](c090cd69-28ea-4c6a-a1cb-404d1f117a9d.md) · *ft*
 - [UK offices empty fast as Covid infection rates reach record high](5f1f3233-bf0a-4670-ab5a-e60a957f57b7.md) · *ft*
+- [Unemployment continues to fall across US and Europe](eb8e0278-d915-4377-b834-b9d2e4072b64.md) · *gillian-tett*
 - [Living in a world of higher interest rates](84fa7a04-9e94-4c47-9e42-5bc6530334a9.md) · *ft-view*
 - [US tries to be the world’s swing crude producer](99f83e1d-20a9-4523-841c-fa2153e8bbf7.md) · *markets* (ft-view)
 - [Stock splits: playing to the Robinhood crowd](2ae4a9f0-9a51-4dbd-a8cb-f0f59fc40e21.md) · *markets* (equities, lex)
@@ -135,9 +146,15 @@
 - [Letter: Why not button up with a bolo?](6ccf32e0-d48d-415a-8b8c-1aefee7bd7fa.md) · *ft*
 - [Letter: On city trading floors, the nonconformists don ties](17ee455e-4865-4071-b563-d81ad222e654.md) · *ft*
 - [Letter: A climate-conscious home should be modest in size](844948ce-225e-4f47-ac17-f0a6f45943e6.md) · *ft*
+- [Letter: Subsidising tree planting hurts local communities](fac44301-18d3-48f4-ab91-29d7dca6a227.md) · *ft*
+- [Letter: Superyacht sinking feeling is shared by the poorest](d67eb691-162c-44df-85db-8bba00c44150.md) · *ft*
 - [Letter: Boatowners’ pleasure and the inverse proportion rule](74415aed-c242-4d67-92f7-8c7da3847fc7.md) · *ft*
 - [Letter: Not downwardly mobile but upwardly constrained](9613cd6f-85da-4693-946c-66497cc9bd31.md) · *ft*
+- [Letter: It’s what gave Surrealism its unsettling power](1532d98a-a975-4159-97c1-7f844d9d9ad8.md) · *ft*
+- [Letter: Russia’s guns-and-butter economic model tells a tale](159e8f33-e97d-4e41-89c9-915ce625ff8c.md) · *ft*
+- [Letter: Don’t forget Westphalia’s role in banishing of wars](b5a75389-67db-4365-b167-ef1d78e2af40.md) · *ft*
 - [Letter: Few remember Labour’s response to the ’74 oil crisis](29fecfcf-f30a-4515-a1f8-d73ed7d8c75b.md) · *ft*
+- [Letter: How a great British cyclist avoided joining the lotus eaters](fa33c340-60bc-4aa1-9c89-69a74dac6309.md) · *ft*
 - [Voluntary sector finds innovative ways to tackle UK cost of living crisis](356af481-ec69-432b-b9f2-601a3e3afb5e.md) · *ft*
 - [Why Will Smith deserves our compassion](d78eec43-2ac1-4dcb-9bd2-ef40c4d72431.md) · *ft*
 - [Airlines under pressure to pass on costs as fuel prices surge](40afb258-3433-43bd-a48d-ab7561aed44a.md) · *markets*
@@ -151,4 +168,5 @@
 - [Humanitarian convoy fails to reach besieged Mariupol](5699c18c-f43a-440e-896f-81c5dddc9e54.md) · *ft*
 - [FT Crossword: Number 17,059](0aad838c-e53c-4395-96b2-dc85f676b367.md) · *ft*
 - [FT Crossword: Polymath number 1172](8b2ddffa-0f12-44e7-8d6f-fe0393c14a8a.md) · *ft*
+- [Ghislaine Maxwell denied a new trial in US sex trafficking case](caa04090-1f2f-4705-bbb8-50a240523dc1.md) · *ft*
 - [Hong Kong expats boost Singapore housing market as they flee strict Covid rules](7eb91f0f-3631-4fdf-acd9-c4752a4734ca.md) · *ft*

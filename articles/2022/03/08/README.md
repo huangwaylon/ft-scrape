@@ -1,6 +1,6 @@
 # 2022-03-08
 
-167 articles · [March 2022](../README.md)
+168 articles · [March 2022](../README.md)
 
 - [Letter: Ordinary Germans are ready for energy embargo](96d270fa-f6db-4277-848f-8e3f90d88cb2.md) · *ft*
 - [FT Crossword: Number 17,037](6c22cd6a-1a23-4348-b110-18d9b5e4d8ae.md) · *ft*
@@ -24,6 +24,7 @@
 - [Essay contest: women in leadership in climate change](a4cf98df-34c4-43cc-a00f-74430a60fa69.md) · *ft*
 - [Nica Burns: risk-taker who worked to reopen London’s theatreland](1ab09203-c0c4-4728-ac0a-9a352fb04cd2.md) · *ft*
 - [Female-led start-ups embrace Plan B — then C, D, E . . .](b41e1ada-6b0a-4aac-9b52-ad811e759336.md) · *ft*
+- [Working from home has turned women’s hair grey](cebb205c-dfa8-448c-a22d-c127d66f0519.md) · *ft*
 - [Tuition fee freeze in England tightens screw on universities](bf9e04c2-049d-4135-b1ba-101fb850ca3f.md) · *ft*
 - [Adidas replaces China chief as sales suffer after consumer boycott over Xinjiang](71730099-a086-4379-bbb6-3119310779de.md) · *ft*
 - [European industry braced for pain from latest surge in oil and gas prices](82340b2a-f027-4b0e-8217-d016135f1e83.md) · *markets*

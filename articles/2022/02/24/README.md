@@ -1,6 +1,6 @@
 # 2022-02-24
 
-196 articles · [February 2022](../README.md)
+197 articles · [February 2022](../README.md)
 
 - [Letter: Short selling has as much carbon impact as divesting](5523025f-494f-4cd5-94c1-d20ebd374c58.md) · *ft*
 - [Letter: Slogans are not enough for Biden and Johnson voters](a25caa77-dc11-4feb-b05d-cf51a70dba38.md) · *martin-wolf*
@@ -117,6 +117,7 @@
 - [No place like home for craft fair Collect](e71d8636-8303-436b-910d-b01292dc2d33.md) · *ft*
 - [Fighting Russia’s disinformation invasion](829b337a-d593-4550-bee1-bd0d0034d020.md) · *technology*
 - [Lower earning graduates in England will see student loan repayments more than double](bab462ef-731f-449b-b995-a373b24490a1.md) · *ft*
+- [Ukraine’s battle against Russia in maps and charts: latest updates](4351d5b0-0888-4b47-9368-6bc4dfbccbf5.md) · *ft*
 - [Rishi Sunak dragged into police ‘partygate’ probe](a35a4eb0-eaed-405a-97e0-49a74b85b576.md) · *ft*
 - [Elon Musk and brother under SEC investigation over share sales](3c4a8031-b2a5-42ea-a763-4b5b8afd5164.md) · *markets* (equities, technology)
 - [FirstFT: Russian forces enter outskirts of Kyiv as Zelensky warns he is on kill list](661f0112-cd5c-4d58-a5b5-75e1715b852b.md) · *equities* (gillian-tett)

@@ -1,6 +1,6 @@
 # 2022-03-20
 
-79 articles · [March 2022](../README.md)
+81 articles · [March 2022](../README.md)
 
 - [Chinese market rally disguises concerns over deglobalisation](88952aee-d0e4-4952-9b11-f93ef610a0ca.md) · *markets* (equities)
 - [Japanese start-up wants to cause real-life pain in the metaverse](4be5677b-bc03-4e46-bbbb-68074e8dda6c.md) · *technology*
@@ -55,6 +55,8 @@
 - [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](27e1fd4e-50cd-444e-ba4b-ad3a4cd04ca1.md) · *ft*
 - [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](288ec02b-58d9-4053-b260-b85dd2814be6.md) · *ft*
 - [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](3102d936-8fca-40e2-9846-7ea8ffe8070b.md) · *ft*
+- [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](36d44adc-be7e-4acc-b658-e5310e6e12f3.md) · *ft*
+- [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](3736d141-19f7-4278-94b3-0be0bc31a343.md) · *ft*
 - [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](3a4ce941-0c4c-4d35-93ff-2e09051c10f4.md) · *ft*
 - [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](469dc204-6079-41fc-bf7b-69992f870254.md) · *ft*
 - [Ukraine war news from March 21: Biden warns of possible Russian cyberattacks against US targets, Russia accused of illegal deportations from Mariupol](4898420b-ba2f-4b15-87cf-decd3c1b819f.md) · *ft*

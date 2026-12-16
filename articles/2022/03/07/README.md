@@ -1,6 +1,6 @@
 # 2022-03-07
 
-163 articles · [March 2022](../README.md)
+168 articles · [March 2022](../README.md)
 
 - [Letter: Why Nato assurances on troops is missing the point](5fc3c3d8-f616-4183-8b6d-1ec2bfe31d34.md) · *martin-wolf*
 - [Letter: BBC frontline reporters exemplify UK soft power](73336de0-8c54-4e8b-adb3-34e5eac3263b.md) · *ft*
@@ -23,11 +23,13 @@
 - [Tory MPs urge bigger ‘floating’ wind target to boost energy security](97b8bbc0-7e7e-41ef-9a85-607221b9f76e.md) · *ft*
 - [UK must borrow to improve ‘depressing’ growth outlook, says hedge fund boss](96dc133d-0b84-4878-9462-554eb7e0ef91.md) · *markets*
 - [UK falling behind EU rivals on tourist spending after duty changes](446dfa43-a7f1-4885-91f4-49ffb21f34e5.md) · *ft*
+- [TikTok becomes information battleground in Ukraine](e4bf8e23-c2aa-4cb6-aac8-c708ffd2f942.md) · *technology*
 - [Senior women bring experience and resilience to corporate leadership](162a607c-4072-4706-91fd-5a7fb252be91.md) · *ft*
 - [How pharma economics hold back antibiotic development](29292a3c-321d-4187-9ff0-59d70eb796f4.md) · *ft*
 - [Antibiotic resistance in Africa: ‘a pandemic that is already here’](95f150df-5ce6-43cf-aa8d-01ac3bdcf0ef.md) · *ft*
 - [Birkenstock: inside a $5bn brand](64c71db0-dd59-450d-94c6-5dea111dc752.md) · *ft*
 - [Russia’s war on Ukraine adds more turmoil to global shipping](cba4bdcf-4b15-4595-92ab-2a3c3d82f5f7.md) · *ft*
+- [Samuel L Jackson steals the show in dementia drama The Last Days of Ptolemy Grey](3698ba96-db10-4d02-9ea7-f806836c0c58.md) · *ft*
 - [Happy landings: how pilots tackle high winds](67cf0edd-c67a-4f95-9f81-0fd320473a97.md) · *ft*
 - [India’s uneven economic rebound creates winners and losers](b99a4329-d79f-4512-9076-c76b0f50f550.md) · *ft*
 - [BlackRock funds ride high on ethical investment inflows](14012ae6-6a3d-43fe-82c9-4c5378dc974c.md) · *markets*
@@ -80,11 +82,13 @@
 - [Bans bring back the bad old days of travel abortions](dd9a478b-9b0c-44a9-9b13-89114f7b96b2.md) · *ft*
 - [Punishing failure, best economics teaching](6144f10d-99b4-4b2e-bbf4-c030d5ca6b83.md) · *ft*
 - [US shale producers Oasis and Whiting in $6bn merger as crude prices soar](35652204-aff9-4c3b-82b2-fea7144b346a.md) · *markets*
+- [Transport: fuel price rises would ripple through world economy](0a4ef6b4-10dc-4da4-9200-8957acf35c63.md) · *markets* (lex)
 - [Big Tech faces a moral reckoning in Ukraine](d35c5e95-e0cb-4350-9dbd-e971e7070b63.md) · *technology*
 - [Carl Icahn cashes out stake in Occidental 2 years after activist battle](20049817-0d3d-465b-8a8f-9cc4ffb4d914.md) · *markets*
 - [Zelensky’s comedy series Servant of the People is as funny as it is heartbreaking](8b28fe6a-4f80-4939-b367-6b44b1c0c0a8.md) · *ft*
 - [Scientists identify genetic factors behind severe Covid symptoms](d7c35c45-10c5-46a5-afa7-cc938e292081.md) · *ft*
 - [Peter Grimes, Bavarian State Opera — slick but hollow](2ce2e204-dda4-464c-883a-7c339ded2b05.md) · *ft*
+- [Russian bonds: risk of defaults is high amid tit-for-tat sanctions battle](0f166495-cf22-404d-a161-346a08ae511c.md) · *markets* (lex)
 - [Go the whole hog with suckling pig](c26b1f3e-3da3-442b-bc63-16eea4e02f52.md) · *ft*
 - [Russia’s onslaught is brutal, but it is not ‘shock and awe’](eb3f3853-ab37-41f5-9cd2-bf5dfeee0dfb.md) · *ft*
 - [Commodities traders: self-sanctioning is already upending energy markets](3f1eff67-2c1a-4ec3-ae59-e6e3ec9810c2.md) · *markets* (lex)
@@ -100,6 +104,7 @@
 - [UK resists demands to loosen visa restrictions for Ukrainians fleeing war](61767b3e-36da-4daf-abe8-f69a9648a437.md) · *ft*
 - [‘People don’t want to go to Russia’: Putin’s ‘humanitarian corridors’ spark anger](36fac8f4-234c-4499-ac68-38e27f0a7f21.md) · *ft*
 - [Tech tightens Russian sanctions](dd760d0b-6bd5-4def-b741-bc78abd085a2.md) · *technology*
+- [US warns banks to be on high alert for Russia sanctions evasion](1dddb524-9ad1-42de-8c48-fad1051f2068.md) · *ft*
 - [Boris Johnson looks to increase North Sea oil and gas production](654b3cb4-f98c-49d5-bd80-0b87260b14f1.md) · *markets*
 - [Oil industry pleads with Wall Street to stop holding back investment](e45ab85c-f211-46d4-ba44-6b30de548ab4.md) · *markets*
 - [Political decisions are needed ‘in days’ to secure Iran nuclear deal](68a7569e-afb6-4e41-bf58-43fbb0cfb15d.md) · *ft*

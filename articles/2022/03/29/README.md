@@ -1,6 +1,6 @@
 # 2022-03-29
 
-134 articles · [March 2022](../README.md)
+156 articles · [March 2022](../README.md)
 
 - [Letter: German nuclear power phaseout is pure madness](793d2976-c12c-4752-a2df-98120a4efbc1.md) · *ft*
 - [FT Crossword: Number 17,055](4918d947-3bed-4e33-b3e8-f4da1aa19246.md) · *ft*
@@ -13,8 +13,11 @@
 - [Letter: Why R&D is the number you want](019937d1-ca35-4496-8ee9-d2e9fe678a25.md) · *ft*
 - [Letter: Let’s hope the US follows Europe’s crypto lead](c53e428b-3fc0-4229-89bf-643f102fd26c.md) · *ft*
 - [Jair Bolsonaro to replace Petrobras chief for second time in a year as fuel prices soar](8bb485c6-17e3-4dfd-8123-35e3b276f6bf.md) · *markets*
+- [Calls to ditch Queen after William and Kate’s disastrous tour of the Caribbean](12bd79dc-84f0-419b-a29e-644e094582d4.md) · *ft*
 - [Law firms battle it out for London’s top offices](2ec14d02-14af-4c68-989e-63b1cb1ff3a2.md) · *ft*
 - [Acquisition company to raise up to £500mn on London market](bbd8abfc-dc00-4ec3-b4f2-6f5f45e50e66.md) · *markets*
+- [UK ‘interested’ in creating joint first ministers in Northern Ireland](0d55970a-694d-4baf-8177-81720384de33.md) · *ft*
+- [Britishvolt teams up with Indonesia’s Bakrie family in nickel venture](729261f5-ba8f-4315-908a-7265f427ec4c.md) · *markets*
 - [Spring forward: fitness hacks for longer, lighter days](ff462018-4b3b-4471-81ae-8d3a5c43e123.md) · *ft*
 - [Letter: Don’t reproach India over fuel poverty efforts](21ae6c4d-24a6-47c5-ae19-b8a1c511986e.md) · *ft*
 - [Letter: Globalisation and overseas earnings trends are hard to reverse](6cb14b5e-9746-4063-928c-8099a0da7b76.md) · *ft*
@@ -22,14 +25,18 @@
 - [Jazz trumpeter Marquis Hill celebrates breakthrough album at Ronnie Scott’s](3822a0dc-5c9c-49e2-8f21-1a0dd8cef1e3.md) · *ft*
 - [Hungary’s opposition makes final push to prise voters away from Viktor Orban](55cd272d-50d0-4c2b-8817-b6b142f2493c.md) · *ft*
 - [Russia investors should put morals ahead of profiteering](61befa1c-aa57-47c8-b84d-c955056c3b13.md) · *markets*
+- [Ukraine war will increase poverty in developing economies, warns World Bank](f09f4864-fc81-4dbd-8086-25e70ed01019.md) · *ft*
 - [The P&O debacle shows that UK labour law needs an overhaul](f3adea93-69bf-4784-8b58-b7d9c9f9b78f.md) · *ft*
 - [Can US natural gas relieve Europe from Russian supply dependency?](d702e4cc-a688-4dba-a05a-dfbd1f9442f9.md) · *markets*
 - [Pompeii in Color — New York show brings ancient world vividly to life](cd4351cd-b700-4c69-beb7-001e75da3600.md) · *ft*
 - [Bolsonaro and Lula eye running mates for Brazil election](434c971b-acc3-424e-8f56-f375bfb39873.md) · *ft*
 - [Advertising gig platform Talenthouse to list in Zurich](2cb08226-454e-4a33-8c67-fb7a5ab44f8e.md) · *markets* (technology)
+- [Cleveland Clinic makes £1bn bet on London private healthcare](c42bc01c-346c-4ae7-a931-4bbf0605e3ec.md) · *ft*
 - [Art market bounced back in 2021, UBS/Art Basel report reveals](b533c29e-43cc-4ccc-b363-1f8bf220f567.md) · *ft*
 - [Can the Kremlin track me?](109e4f6d-e6a5-43c6-8fd5-bef5a56887a0.md) · *ft*
+- [How did the most serious legal case against Donald Trump unravel?](be2b68db-9d94-47e8-a884-e15e44792109.md) · *ft*
 - [Russian tech giant Yandex’s data harvesting raises security concerns](c02083b5-8a0a-48e5-b850-831a3e6406bb.md) · *technology*
+- [Corporate US broadens pay rises in face of galloping inflation](b19807d8-2d4f-4654-997b-1f12b2f9a511.md) · *ft*
 - [France votes: Macron’s frontrunner status conceals deep rifts in society](ec1ae567-4836-4cbf-8110-7c74a013ca82.md) · *ft*
 - [How sanctions on Russian energy exports could work](13580b5c-b158-4b4f-82fb-b476287e3a03.md) · *markets*
 - [‘Don’t confuse patriotism and Nazism’: Ukraine’s Azov forces face scrutiny](7191ec30-9677-423d-873c-e72b64725c2d.md) · *ft*
@@ -38,14 +45,20 @@
 - [Further reading](47a7d0d5-9513-4214-b457-5cbd9f853dbe.md) · *alphaville* (markets)
 - [Workers at Dubai Expo complain of poor treatment](4078db85-e1d0-497e-a202-19b211400470.md) · *ft*
 - [Time for an investment makeover](9b69a7fe-4ce0-4b34-bed1-614364803718.md) · *ft*
+- [Can the Kremlin track me?](ec2c9dcc-fba4-44b6-b23f-8957220303cf.md) · *ft*
 - [Spac bankers face a payday pinch](7a11f0d1-86e5-43c0-974b-d75d3badc5cf.md) · *ft*
 - [Money Clinic podcast: Time for an investment makeover?](7a932915-a0d6-43d5-ac14-45a542aa16fe.md) · *markets*
 - [Tina meets rising yields](2bce58ed-e1db-4e80-a06d-24f9496f08c7.md) · *unhedged* (markets, equities)
+- [Brussels calls for sanctioned oligarchs to lose EU citizenship](ad7e3ed6-59b0-45e2-816d-a4415a2236a2.md) · *ft*
+- [Russia says it will ‘dramatically reduce’ military activity around Kyiv](25584530-8cdb-48d4-b1b6-e900f557a222.md) · *ft*
 - [Global shares rally as traders focus on Russia-Ukraine peace talks](4ac25e08-4f31-4a45-a18f-1bf81cfb08f6.md) · *markets* (equities)
 - [UK house prices to continue to outpace inflation, says Bellway](a99c0f0a-fc1b-4a3e-b77b-65d7b29cfeb0.md) · *ft*
 - [US environment agency chief defends push for greater oil supply](52bb7283-ef3e-4a99-ba7b-bb6dbc0debb8.md) · *markets*
+- [Fresh calls for Boris Johnson to quit as police confirm first ‘partygate’ fines](90825166-ade1-4b44-b834-c023c97bbdbb.md) · *ft*
 - [SSE raises profit guidance as energy costs soar](2906a738-f7dc-4c6d-a00d-3fd019163a33.md) · *markets*
 - [Five gadgets for serious gamers](413c8dca-3e17-4571-b26f-64e751f318d9.md) · *technology*
+- [Horizons — a radical retelling of the history of science](9ec2cc7d-35a4-4244-b653-3a6590b7825c.md) · *ft*
+- [P&O rejects call from Grant Shapps to rehire UK crew](7b1b0a8e-b56c-4b81-9da3-6743d35d852a.md) · *ft*
 - [Australia delivers giveaway budget as general election looms](0ade33e5-a1a5-4d3c-9987-bea4ef869df2.md) · *ft*
 - [Horizon Forbidden West is the first game to show what the PS5 can really do](383609c2-8fee-4c60-b40c-7f1a8f74a8a4.md) · *ft*
 - [Top takeaways from our conversation with US environment chief](c03a5c30-e4ad-43bd-8322-7b9ff2105f8c.md) · *markets*
@@ -55,6 +68,7 @@
 - [Mizuho: Russian debt adds to credit challenge for SoftBank’s big backer](bba19f6b-5c80-4731-8e49-11ac57fc7164.md) · *lex*
 - [UK credit card debt hits record high as inflation and cost of living bite](929a4297-7517-432c-85a3-6616b45e8fe1.md) · *ft*
 - [Kevin Mandia: We’re braced for the impact of Russian cyber attacks](018dc68e-0975-4443-b003-f44ab567bd96.md) · *technology*
+- [Elliott and Brookfield to buy TV ratings group Nielsen for $16bn](46018f28-118e-45f0-a0a3-c8c61285dc25.md) · *markets*
 - [The Ukraine war is not the end of Donald Trump](047803e1-0785-4b8e-87be-46a99b42438e.md) · *ft*
 - [Civil society must be part of the Digital Services Act](99bb6c10-bb09-40c0-bdd9-5b74224a5086.md) · *technology*
 - [Avolon chief warns aircraft leasing sector faces ‘significant’ write-offs over planes stuck in Russia](fa5d99f6-ffe1-4b5e-a058-2b32a29de002.md) · *ft*
@@ -69,6 +83,7 @@
 - [A new world of currency disorder looms](f18cf835-02a0-44ff-875f-7de7facba54e.md) · *markets* (martin-wolf)
 - [Nashville’s chart-topping house prices](17bce846-3e36-4f79-9924-1a249a5fe920.md) · *ft*
 - [Lithium/EVs: fears of a battery shortage will power up prices](94b79cc6-88e5-4377-a706-06dabd667761.md) · *markets* (lex)
+- [Antigua investigates yacht with possible Abramovich ties](51b9d1fe-3a20-498c-9828-cac56d04305b.md) · *ft*
 - [Big Four under growing pressure as Chinese developers delay audits](1114aeee-4a8a-479a-815f-1828aa6b12e6.md) · *ft*
 - [Does the UK need to change its defence strategy after the Ukraine war?](413f6ce6-c66c-4916-bb5c-c59f1f7bb81c.md) · *ft*
 - [Russian oil: flaws in tax plan mean Europeans cannot duck moral choice](a4512ca5-23af-467d-8740-b752cd2e24ba.md) · *markets* (lex)
@@ -80,6 +95,7 @@
 - [Fortescue and E.ON sign deal to replace Russian gas with Australian green hydrogen](0d14e8e9-63a1-400b-81af-e705d6eaaba9.md) · *markets*
 - [Spain approves ‘shock plan’ to limit economic fallout from Ukraine war](713ef01c-c858-4394-bacc-8284b8f841bb.md) · *ft*
 - [Nielsen/private equity: TV ratings buy should yield positive feedback](590a4f14-7ff4-4773-a3ae-57bceb627e8a.md) · *markets* (lex)
+- [Democrats push for Supreme Court ethics code following Ginni Thomas revelations](d88edec4-fc36-43c4-a8fc-30e0b495ab19.md) · *ft*
 - [Now is not the time for a light touch on banking](efa60679-f762-47aa-afa4-2674dbe7b2bc.md) · *markets* (ft-view)
 - [EU and Russia in stand-off over rouble payments for gas](7137b5da-f877-4032-b98e-fab6ffb78344.md) · *markets*
 - [Barclays halts new US retail structured products after $15bn error](8b455325-de41-47c8-92e3-a1ed333345a6.md) · *ft*
@@ -89,15 +105,19 @@
 - [Russian-owned superyacht seized in London is owned by Motiv Telecom founder](b6a478a0-e82a-4fb9-93cf-c0c41b4b4737.md) · *ft*
 - [UK explores fourth delay to imposing checks on EU imports](53636e5d-eaaf-4d45-a3bc-a827d4b551a0.md) · *ft*
 - [Vetting advice on peerage for Lebedev to be published](a5dc21b3-1e77-4afc-bee0-65e98b6c987c.md) · *ft*
+- [US yield curve inverts in possible recession signal](abb3f7a7-b878-423a-a691-d5214639cbc3.md) · *markets*
 - [Vitol generates record net profit of $4bn in 2021](5e8b9698-7ba7-4abe-a7e0-d0644026fbe8.md) · *markets*
 - [FirstFT: Germany takes first steps towards gas rationing](ac23d791-7b85-48a8-aa94-effc2432e03a.md) · *martin-wolf*
 - [Are dogs the key to workplace happiness?](aefbebf8-dfb1-472d-9c5c-da5515b3da81.md) · *ft*
 - [Clarification: offshore wind power capacity](933568c1-b146-4f4a-a40c-248e81ede704.md) · *ft*
 - [China reverses roles in arms trade with Russia](dc4bc03c-3d9d-43bd-91db-1ede084e0798.md) · *ft*
 - [UK to push ahead with reform to pension charges despite backlash](55757958-1c7e-4382-a635-0bfc8a6e6426.md) · *markets*
+- [Public satisfaction with the NHS falls to 25-year low across Britain](799aad7d-b430-488a-ae2d-e9e1151d1ffd.md) · *ft*
 - [Billions still at risk from Covid PPE contracts, says UK spending watchdog](3abcd250-84e4-48a7-8076-adab4e61bbb5.md) · *ft*
+- [Shanghai’s alternating Covid lockdown batters bankers and vegetable buyers](00362e61-d3d5-4364-9069-196aaa0592d5.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](0c1cd7ba-8642-4a46-9e67-c6c2cb9075fe.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](13364488-fd58-4280-adb1-0a7e252e756d.md) · *ft*
+- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](151aa207-63d6-4dcd-ade6-e1d54099d6f5.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](1ab957c5-f16d-42aa-b400-34cceb626cc4.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](20516887-c873-4baa-a388-95915c311526.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](2ed53d34-2a9d-4152-91bc-617fb4d5a64b.md) · *ft*
@@ -127,9 +147,11 @@
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](a0a442e6-5603-4b16-8218-e5fd36b0e1bf.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](a0aca5a3-2c04-486f-98a8-bc6795b9505d.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](a13709d9-e619-43f6-acef-dfb9ecb18004.md) · *ft*
+- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](b38e3c9e-e629-463b-94e7-beae44cdedf5.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](c9d57629-bd4a-4e99-a006-d491ab1b14b4.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](ce6d4178-c394-46de-adcb-a70bb5fb497b.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](ce8517e8-f293-456e-9ec9-2c34feb43937.md) · *ft*
+- [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](db482b70-991d-4cdb-bd67-af5973e9931f.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](dede05f1-ad09-4808-9b5d-2b253ca379b2.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](e4db2e06-cd5a-4757-8a5d-813c2df55945.md) · *ft*
 - [Live news from March 30: Pentagon says Russia moving only ‘small percentage’ of forces from Kyiv, Kremlin claims ‘substantial progress’ in peace talks](ec1ca32b-fe4e-4d59-9939-3e8440d2a216.md) · *ft*

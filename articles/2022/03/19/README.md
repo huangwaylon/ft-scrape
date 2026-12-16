@@ -1,6 +1,6 @@
 # 2022-03-19
 
-40 articles · [March 2022](../README.md)
+47 articles · [March 2022](../README.md)
 
 - [FT Crossword: Polymath number 1170](52dbb81c-f803-4dbe-a600-07605dec50b8.md) · *ft*
 - [FT Crossword: Number 17,047](52265269-2f08-4493-a78a-601047a7733c.md) · *ft*
@@ -8,24 +8,31 @@
 - [Disney chief’s ‘Don’t Say Gay’ drama is a crisis of his own making](0e3c232f-594f-40fd-8daf-702012478435.md) · *ft*
 - [Adam Aron, meme-stock marketer driving AMC’s wild ride](e3260543-21d2-4805-889c-c9b86d125066.md) · *ft*
 - [Beijing digs in to avoid repeating Hong Kong’s Covid mistakes](91e91ac6-6264-468b-8c7f-bd7c53a37ecf.md) · *ft*
+- [This is how Russia weaponizes disinformation](149fc7ca-4ab2-4e45-a0dd-153dd390360e.md) · *ft*
 - [FT Weekend: How Russia weaponizes disinformation](43aa5e15-9806-42b8-a2df-0d620d9aed3c.md) · *ft*
+- [Working poor look to Sunak to soften blow of rising UK fuel costs](6f6eed94-8e3d-4346-86cd-38cabf2b81ca.md) · *ft*
 - [The rise of ‘extreme weather attribution’](fe51a803-7ece-4652-bce4-23ba7ed21a12.md) · *ft*
 - [Climate tech investment boom offers hope](f65cf838-5adf-4720-92f2-e52abae74bc1.md) · *technology*
 - [Climate threat sparks youth action](6204a9d2-fc45-4a6d-ace5-543031ad7064.md) · *ft*
 - [Why politics limits climate ambitions](0bdf9dd2-9e53-4aa1-8916-476e376c59ee.md) · *ft*
+- [Carbon counting: how much do your lifestyle choices cost the planet?](1db76427-fbd8-498c-9f27-7e6427cad43f.md) · *ft*
 - [Student climate champions around the world](c9af90f2-7638-4476-83fa-c54186cba233.md) · *ft*
 - [We must pay the cost of carbon if we are to cut it](4c1a780b-3e05-4752-80b6-283589d56923.md) · *ft*
 - [The race to curb global warming](7fb14f50-3308-47dd-8448-28499143d55e.md) · *ft*
+- [How savings can help save the planet](88d71e49-e558-4ad2-b030-ce18fe537995.md) · *markets*
 - [Liz Thomas: my career drilling ice cores in Antarctica](a57ff980-59fc-431e-9efd-685e80ebc819.md) · *ft*
 - [How a remote programme transformed my baby’s nightmarish sleep cycle](020ecada-b032-44bf-8885-00d30f514894.md) · *ft*
+- [Boom in ESG ratings leaves trail of confusion](c34fe314-838b-4b00-ae25-9a4f0d93f822.md) · *markets*
 - [Postcard from Montreuil-sur-Mer: treats for the tastebuds](b4161c84-017c-4dde-abb2-68f8b80462fb.md) · *ft*
 - [Sit up and take notice: chairs that cheer a room](3a755a31-5427-4739-93f3-b54115746310.md) · *ft*
 - [Traders in uproar over the LME](3a4748f7-f47e-4891-95be-377561666b48.md) · *markets*
 - [Bellingcat founder: Don’t let Putin’s disinformation distract from his war crimes](12865cb3-5a7f-480c-bbaa-eaa285f97b43.md) · *ft*
+- [Foreign investors dump Chinese stocks at record pace](1554991d-ffed-47a0-adde-13844b46f42d.md) · *markets* (equities)
 - [Jean-Baptiste Lécaillon’s passion for perfecting Cristal champagne](0126b25d-110a-473d-9464-2a2cf89ffbaa.md) · *ft*
 - [Polly Walker: ‘My greatest achievement? Continuing to work in this business in my fifties’](9e599b40-ad1b-42a5-b749-654498db3df2.md) · *ft*
 - [Gambling groups hedge their bets as Brazilian market opens](d2b9475a-ac75-46cb-ad7d-ae483d52954b.md) · *ft*
 - [Nazanin returns and Spring Statement preview](2102d9dc-fd2e-4856-8bed-12c68601cb9b.md) · *ft*
+- [Tate director Maria Balshaw: ‘A museum can hold dissent and disagreement’](2bf30b5c-e7da-4db6-b507-100e7092c000.md) · *ft*
 - [Lotteries/Camelot: UK’s Czech mate overturns under-rewarding operator](33db6011-bb3a-465b-b563-c2ba65b3c30e.md) · *lex*
 - [CVC plans Amsterdam listing in blow to London market](831a0d91-ee4d-476c-bd69-8d87c533065f.md) · *markets* (equities)
 - [Stalled Russian offensive increases pressure on Belarus to join invasion](8649947b-9280-4863-b354-cfa815babf2d.md) · *ft*

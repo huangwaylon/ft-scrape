@@ -1,48 +1,135 @@
 # 2022-04-21
 
-44 articles · [April 2022](../README.md)
+131 articles · [April 2022](../README.md)
 
+- [Foreign investors ditch Chinese debt at record pace as US yields soar](62776836-724d-4fea-b7ac-3b1745fa7098.md) · *markets*
+- [UN asks Sri Lanka to negotiate ‘debt-for-nature’ swaps to ease economic meltdown](3e071d7a-2b6d-40a9-8aaf-a4fb3992d592.md) · *markets*
+- [How a post-Soviet pioneer has kept alcoholic drinks flowing in Ukraine](72c4ee23-e6eb-4dcc-b763-c15cc76e16d4.md) · *ft*
+- [Letter: King Dollar’s rebound is a legacy of the 2008 crisis](72dbbe49-22b9-4154-8b37-afe19cfda0a2.md) · *ft*
 - [Letter: Pakistan’s new PM must prioritise the economy](35bd1e37-7997-4647-a93a-802b19fa80e9.md) · *ft*
+- [Letter: It is the state’s job to make companies respond to society’s needs](77d42e40-dad3-4884-9096-9e9e75033a5f.md) · *ft*
+- [Le Pen, patriots and the anti-globalist movement](934e63d3-85d2-4a4f-b3d5-813e1b9428ee.md) · *ft*
 - [Algeria struggles to meet Europe’s rising demand for gas](d7d03834-d470-46de-a010-27fb3041c427.md) · *markets*
 - [Salzburg Easter Festival’s Lohengrin turns Wagner into thriller](a7706b52-1837-4238-b378-75fbe6d4049d.md) · *ft*
+- [Will women leaders change the future of management?](6bf98d62-0ff4-4f19-a37d-e53f40abf6f2.md) · *ft*
 - [European banks ripe for activists — and investors](fb1e722d-76a3-4d13-982f-fb58e0361bd3.md) · *ft*
+- [Restoration comedy romps into the 21st century in Scandaltown](a26ff687-990e-4f80-bb66-2cda0cd98a10.md) · *ft*
+- [Hedge funds and brokers take aim at post-Archegos trading reforms](1809f070-6f51-4743-b3dd-233640c854e3.md) · *markets*
+- [Julia Roberts is magnetic in Watergate drama Gaslit](9d32ed65-46b5-4836-a17e-bf6afee3f743.md) · *ft*
+- [Will no-fault divorce law affect my financial settlement?](4d1e1d39-ea7e-44a7-ad9c-75d3a4e47112.md) · *ft*
+- [‘Worst crisis since the second world war’: Germany prepares for a Russian gas embargo](e82b11a1-cf1f-4543-9f9f-6ab70da6b746.md) · *markets*
 - [France must balance diplomatic panache with a dash of humility](b000bc10-0551-4076-b213-474c167c1d40.md) · *ft*
 - [Goldman Sachs sought to woo FTX at Caribbean meeting](53dde228-02bb-4193-b47e-0d171ae96073.md) · *markets*
 - [Goldman Sachs flagged Morgan Stanley block trades to Hong Kong regulator](0b55f400-0567-407d-bfbc-52436dc631d4.md) · *markets*
 - [Inflation rears its head in central and eastern Europe](0e8b905f-1c4a-469e-99a7-cebea61a63fe.md) · *ft*
+- [No taxes. No welfare. Welcome to libertarian paradise island](ee25056f-1918-4c24-9f64-ce4e9131780b.md) · *ft*
+- [Nato entry finds favour with Swedish and Finnish companies](7aff6128-af80-4e44-93a7-0080493292d7.md) · *ft*
+- [Samsung Asset Management buys stake in US’s Amplify ETF business](8b244962-6702-4eb6-9382-720b41f58201.md) · *markets*
+- [Few galleries selling NFTs, despite the hype](b2e1d22f-49b0-4d02-a0ab-6d2919a02c69.md) · *ft*
+- [No, you did not see the Netflix mess coming](afbf67d1-7349-4fd3-9161-af89b632ba70.md) · *unhedged* (markets, technology)
+- [Amazon criticised over charity work scheme for injured warehouse staff](a77a1adf-723c-48d4-99ae-6df9855e1bdc.md) · *technology*
 - [Serbia’s president Aleksandar Vucic rejects sanctions on Russia](0041d1a9-7fbd-4ea3-8176-e8b7d99e4a92.md) · *ft*
+- [Algeria struggles to meet Europe’s rising demand for gas](18c1b459-76e4-48dc-9f07-a61d19725780.md) · *ft*
+- [The Climate Game cheat sheet: how to get to net zero by 2050](ff6c1eba-4111-44cf-b37d-01b477a3761d.md) · *ft*
 - [Freezing Order — Bill Browder on the trail of dirty Russian money](ad4b72a5-4341-4801-953f-c52871946ab2.md) · *ft*
+- [Private equity’s new power play: the twice-leveraged buyout](3d3a7024-2685-401a-9ae2-156a40e01f65.md) · *markets*
 - [North Korea’s sanctions evasion points way for Russians to bypass the west](10a5fcb0-8777-4d48-aa0b-630f671ed3c1.md) · *ft*
+- [Le Pen, patriots and the anti-globalist movement](1fd8a3d6-f156-449d-b521-981ae9428ae0.md) · *ft*
+- [EU seeks to improve ties with India despite disagreements over Russia](09c528b5-9358-4b8b-b8c3-c28e521f958a.md) · *ft*
+- [Meatpacker JBS comes under fire over 50% emissions rise](92904829-3a28-4d6e-aab7-467c625497c7.md) · *ft*
 - [Further reading](0e33fabe-5574-46c7-8ca6-7d41e932aa26.md) · *alphaville*
 - [Drivers to be allowed to watch TV in self drive cars](269ba6c3-1b4f-4403-b090-42be648a0d11.md) · *ft*
+- [THG says it received ‘unacceptable’ proposals for company](12dadc78-9e35-4b8b-89c1-c5e2b83a05c4.md) · *ft*
 - [Nestlé boosts sales with 5% price increase](125e6907-2e35-4197-84a2-784f080dc758.md) · *ft*
+- [British politics should take note of Netflix’s share prices](fb0ffa51-bd39-4c11-8b78-8f0529ed5ba1.md) · *ft*
 - [Treasuries sell off on bets of aggressive interest rate rises](41a62c24-2247-4aeb-b54d-9915b4d8440f.md) · *markets* (equities)
+- [Tesla: after Netflix, the sober, reliable world of Elon Musk](e742c84c-8e17-4d87-9bb7-ef8f02d0890c.md) · *lex*
 - [Cnooc shares soar on Shanghai debut after US delisting on security grounds](8f6c58d0-7e0b-4c3d-9724-3865320f57c2.md) · *markets* (equities)
+- [Putin claims ‘liberation’ of Mariupol despite fighters holding out at steelworks](1e9e0d5f-2708-4e38-9a02-6a1e5433c0a9.md) · *ft*
+- [The many challenges faced at the World Bank/IMF spring meetings](c10c6988-d853-43bf-aa18-9d1e2ac7e382.md) · *ft*
 - [My slightly mad quest for the perfect spoon](22379db2-13da-4f76-8035-d2074bdacd61.md) · *ft*
+- [Hot property: five waterside homes for sale in London](91e75977-9812-4d86-b34e-da97d996174c.md) · *ft*
+- [The Rise and Fall of the Neoliberal Order — an instant classic](129977c8-e7de-4a9d-afc8-9aaf24d81d02.md) · *ft*
 - [Why the French think they’ve never had it so bad](6ecb7c7d-7c68-4eba-a33a-95db82c3a655.md) · *ft*
+- [Oatly poaches Mars and Danone execs to help regain momentum](60697bc4-ea13-4135-a6f2-61a00caadf62.md) · *ft*
+- [The UK growth problem will not fix itself](774b191a-d2af-4990-a48c-83d3b01a610c.md) · *ft-view*
+- [God joins the Tories’ list of institutions in need of reform](33074af5-c41c-4c53-b9d0-e56e7263b31f.md) · *ft*
+- [‘Sticker shock’ in the oil patch](6ee2ca0a-e4d7-41ce-a611-79b3cf011ea5.md) · *markets*
 - [China to launch private pensions in bid to unlock vast savings stockpile](06a8e069-20c7-44be-bc55-bd8774aff3af.md) · *ft*
+- [Boris Johnson faces probe into whether he misled parliament](0133484e-c27a-4cb4-99a9-4909ccca73c6.md) · *ft*
 - [Cnooc/China IPOs: enjoy the prodigal returns while they last](3bd359aa-d9ba-4dc2-83d2-8d63007fcc79.md) · *markets* (lex)
 - [Carlsberg takes $1.4bn hit from sale of Russian business](309f6bc7-4a5c-4fbd-b63f-1d77f7d63364.md) · *ft*
+- [Ukrainian PM: We need heavy weapons and budget support from the west](8b6a2b9d-8dad-450d-b830-550ed8f080d1.md) · *ft*
+- [UAE freezes assets of Kinahan drug trafficking gang](96082e8e-bcf2-441b-b5d4-1805f5f5874d.md) · *ft*
 - [Weather and Covid cause weak start to year for Anglo American](33f2cabe-9923-46ec-a87d-61cfbc860408.md) · *markets*
+- [WarnerMedia to shut down CNN Plus just a month after launch](6795270a-87d6-4a3c-b3ba-bdd0c9d3c18c.md) · *technology*
+- [Akzo Nobel warns of disruption from US truck driver shortage](15665950-ac99-44ee-8fd0-a1819b9d9fa8.md) · *ft*
+- [Recruiter Hays predicts strongest jobs market since Lehman collapse](24f350ab-1f26-44e0-a27e-8ac44b052a6e.md) · *ft*
+- [UBS could be subject to 10-year ban from Papua New Guinea over oil loan](d82c4b3a-24c8-4506-b937-fcc37f6ebd2b.md) · *ft*
 - [Harrison Birtwistle, composer, 1934-2022](f2b24e34-0c4f-404a-a971-4c787aaace99.md) · *ft*
+- [Adler and Aggregate’s Azeri triangle comes full circle](a580667e-f1ce-47c1-b505-12b7d28c34af.md) · *alphaville*
 - [Wirecard middleman pleads guilty to hacking](3407547b-7709-4a18-bc65-654903f8d6c8.md) · *technology*
 - [David Gardner, FT journalist, 1952-2022](18068dc7-7969-4477-a443-e53747ea099e.md) · *martin-wolf*
 - [Serena Williams and Lewis Hamilton join bid for Chelsea FC](0ba24070-202f-4ce0-b0f5-888ca3acbc25.md) · *ft*
+- [Elon Musk unveils $46.5bn financing package to fund Twitter bid](37c18d58-dae8-4816-bbdd-879338332152.md) · *markets* (technology)
 - [China investor Anatole redirects funds to US companies](b93a462f-e6a2-4cbc-9d0b-dfdd45a476e2.md) · *markets*
+- [Generali: tussle in Trieste requires conclusive outcome](249b9222-1bf5-4c5a-9a47-ccad38f50e1e.md) · *lex*
 - [Man Group: hedge fund specialist grinds its way upward](48f567ea-1827-4693-9951-12073de86cad.md) · *markets* (equities, lex)
 - [UK households investing less as cost of living rises, warns AJ Bell](49be84ba-73ab-4a31-90be-f7dd0a0e7943.md) · *ft*
+- [Disaster looms for patients if US states can set abortion laws](967e4e39-e533-462f-87ca-fa3307287b5d.md) · *ft*
+- [For homebuyers, the Brecon Beacons beckon](7f5e8a2e-c2bd-4268-8f1c-206309862fc3.md) · *ft*
+- [Saxophonist Melissa Aldana controls moods and dynamics at Ronnie Scott’s](11314208-27e3-4e01-954a-eac40c93f303.md) · *ft*
+- [THG deal talk tarts up its troubles](6503cb9d-9bd2-4dfb-9d2f-763b5735e246.md) · *ft*
+- [‘A demand for dignity’: How French Muslims lost faith in Macron after security shift](8254e5ee-304a-41ac-b57b-90d6bd02fb0b.md) · *ft*
 - [Beware the rich persons’ savings glut](90404d0b-57aa-4163-b612-6e6ac594afe7.md) · *gillian-tett*
+- [Playground — vérité Belgian marvel captures the dynamics of childhood](ce067f6b-ec65-49e3-a954-387e8721619d.md) · *ft*
+- [Happening is a bold, clear-eyed abortion drama](5c5e45ff-ef9c-4cd1-bee5-f85bae40f5ad.md) · *ft*
 - [Ennio — burnished portrait of Morricone, the soundtrack maestro](3fc612af-8e2e-4678-8947-e9d45edf61ef.md) · *ft*
+- [Your essential guide to Northern Ireland’s elections](aedada1d-8192-4f8f-b949-287e8f22d9c8.md) · *ft*
+- [Libyan strongman blamed for closure of oil facilities](75e00c90-995d-417f-8cac-7c2bdcd92e03.md) · *markets*
 - [A nightmare with its roots in Hong Kong](d4ee4e93-d8fa-4852-8241-abe1736020a2.md) · *ft*
+- [Macro questions mount for tech sector](093738c4-574a-43cc-bd71-aee1b0700caa.md) · *technology*
+- [Ensuring a healthy Covid legacy for poorer nations](09bfb504-6fa0-45cd-923a-27e46f68e899.md) · *ft-view*
 - [Twitter: the singular assurance of Elon Musk’s self-funded M&A blockbuster](fac56c43-1745-4ce0-bef9-7b7e802bda7c.md) · *lex* (technology)
+- [Janet Yellen calls for EU caution on Russian energy ban](0738a816-cb3c-44f9-9257-7a8489bf4c9c.md) · *ft*
+- [Musk sets the tender trap](eb07a476-d35e-4f28-a34c-09e3e6c605c2.md) · *technology*
+- [Ofwat appoints new chief with pledge to improve sector’s poor performance](ba89fcc9-e961-4e32-8188-76c50ae2de79.md) · *ft*
 - [Bailey warns of risk of persistent inflation from strong UK labour market](d0054594-4ae8-4883-81a7-384e654cc745.md) · *ft*
 - [Florida governor signs bill to strip Disney’s special tax status](b50f2f2e-591a-49bb-a4f3-ae2709c62440.md) · *ft*
+- [UK prepares law to give ministers power to tear up N Ireland trade deal](58a94b1d-d1f5-4e97-9c51-a83b5bd2b050.md) · *ft*
+- [Boris Johnson insists he will not scrap ‘green levy’ on electricity bills](5fd74838-0052-4cec-ac13-e024de6bdd5d.md) · *ft*
 - [Boris Johnson set to offer Narendra Modi increased UK-India defence co-operation](7cd277bd-d17c-426e-9d63-addcb5405523.md) · *ft*
 - [WHO urges Pfizer to make Covid antiviral drug pricing more transparent](817e3224-da96-437a-8105-5dab45ee3d52.md) · *ft*
 - [Letter: Keep EU to back-seat role in Ukraine reconstruction](1c3526be-f593-4aa9-bbf7-2decb0c1cc46.md) · *ft*
 - [FT Crossword: Number 17,075](f489cadd-6b92-4eed-bf15-7d3f05aa48e8.md) · *ft*
+- [UK consumer confidence plunges to near-record low](113d93fb-add5-46e2-a482-114cab7b00ea.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](03d8a8be-1e32-465e-9ad9-96db25e3d705.md) · *ft*
 - [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](122adf68-26e8-4f56-bd3c-1c0c1ed19f7f.md) · *ft*
 - [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](1354d7fa-ca68-463e-babc-dfff14e8aef0.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](1d469d3d-2d6e-4b06-9c9b-658a4cee057c.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](2e0e9a00-4a4c-4c10-9576-6c57d8a119b7.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](2eb0660e-f814-4c6a-9df7-114795ce4510.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](30224b62-4537-4b70-ac58-1fc8afa18003.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](3068166b-4516-4e0b-8109-80558eb5f04c.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](38399dbe-8e1a-499f-87b6-0b38b98326f5.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](410cf973-f6d0-401b-b914-aa75f57f9fd7.md) · *ft*
 - [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](4a44c072-8d4f-492b-bab6-b4c7b0fab2fd.md) · *ft*
 - [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](77b26333-9001-4adf-8589-0f30945ad1e6.md) · *ft*
 - [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](81697a00-1b3d-426a-a158-5546057287a0.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](875938d8-e681-475f-a56e-892ff53c5c79.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](8ba95b01-d797-4d9c-b125-60dc82e5fa36.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](9236a1bf-4827-4d20-8083-ff0e5d1f4872.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](98eadbcc-2eaf-4a05-a509-6d91dcbcb583.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](9909e5ae-ddcc-4b06-95b6-682d75c40990.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](a4455f4f-fbf5-4bbf-93ac-9fa7e96173de.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](b90bbcc8-d4d3-4334-af40-db8e1b7f5601.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](c1cea9ed-30d8-4824-87b9-e435999b6a54.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](c75d8d4d-906c-4c4a-8112-76fe14dc74b6.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](ca0226eb-cc0a-49c0-beca-edb47651cc00.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](cd2c0067-976a-4719-a497-575d7c5afa01.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](d120eaea-16d6-4cd8-b7b5-20e10e294818.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](d3a80027-e0fc-4ff2-aaf4-a69260ccbeea.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](d5e37296-256a-42be-9af5-65602c61356c.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](d5f60b2c-e43d-4de2-95aa-1b110f95f083.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](ef3866fc-b17e-4728-85d0-228ed4b605db.md) · *ft*
+- [Live news updates from April 22: S&P 500 drops the most in 7 weeks, Russia seeks to gain total control of Ukraine’s Donbas, says commander,](f6d6938d-ce2d-4896-97ad-c167e80bfc70.md) · *ft*

@@ -1,0 +1,78 @@
+# 2022-05-04
+
+74 articles · [May 2022](../README.md)
+
+- [Letter: The US economy bears brunt of tariffs policy](a538043a-cb0e-40b1-a968-cda6946d94fe.md) · *ft*
+- [Letter: Capital reforms let banks act as they’ve always done](7d898ea7-9b94-462a-b6e2-4930cdb0d9c1.md) · *ft*
+- [New UK retail lobby group ‘open to’ online sales levy](2b019875-0c7e-42ac-b9b3-d1e7601e9612.md) · *ft*
+- [Pop Mart: toymaker behind China’s collectibles craze looks to the west](a9a85d07-8d10-42b0-9b9c-138adba211bb.md) · *ft*
+- [How Cartier’s classic Trinity got the Sacai spin](b6fd37a9-acb6-42e3-8159-02413806cde8.md) · *ft*
+- [Letter: A fuel saving to appeal to Qantas customers](12fca488-e576-4f6b-9cde-ebfa99a7821a.md) · *ft*
+- [Letter: Reparation and apology is price UK must pay for colonial sins](11d60e3d-4d87-4ed9-8f19-0f076e7b1233.md) · *ft*
+- [Alibaba targets bargain-hunting shoppers to boost slowing sales growth](191c29da-a68f-4ad4-8892-ef2b5f2bf766.md) · *ft*
+- [Distressed debt levels double in US corporate bond market](4153d2e3-af2b-43f3-b346-c83df0cdb690.md) · *markets*
+- [BlackRock targets ‘industrial renaissance’ with new ETFs](849197fd-d157-4171-9230-842489fdab56.md) · *markets*
+- [Zambia must restore foreign confidence to revitalise its mining sector](056f5bb7-b9b4-4e81-ac83-335bba164b3c.md) · *markets*
+- [Providence seeks to exit music market with $600mn song sale](88654a3a-d7c5-4ba0-81a4-0f5bd7108dfc.md) · *markets*
+- [Germany’s Olaf Scholz struggles to get his message across on Ukraine](1dbf9a05-09b2-4706-b44c-717ec934d6c5.md) · *ft*
+- [Bond bull market ‘has come to an end’, Guggenheim’s Minerd says](44558dfa-8ca0-4c1c-9f76-645565187eb9.md) · *markets*
+- [Rapper Fivio Foreign: ‘We made drill different. We made it mainstream’](4b42b942-3115-4635-b456-010b82b5ca64.md) · *ft*
+- [Why Chinese insurer Ping An is calling for a break-up of HSBC](d38fbe3d-d093-4ffa-a340-fb4b90cd342f.md) · *ft*
+- [Nato’s eastern front: will the military build-up make Europe safer?](a1a242c3-9000-454d-bec7-c49077b2cc6c.md) · *ft*
+- [A historic break-up brews at HSBC](26f32d30-84e8-4e3b-b211-eebff670d823.md) · *ft*
+- [War in Ukraine prompts rethink of EU architecture](16fca6a7-e736-4195-9943-6e33fd4d5fd9.md) · *ft*
+- [US moves towards imposing sanctions on Chinese tech group Hikvision](7bc70335-138e-4f56-afe1-ae4383eefb2b.md) · *technology*
+- [Russian missiles strike Ukrainian rail network for second day](2dd5de23-7681-446c-87a4-c03027258f38.md) · *ft*
+- [King & King’s audits of Sanjeev Gupta companies probed by UK regulator](089d2d9d-81d9-4d06-8f70-6ab64797f08f.md) · *ft*
+- [UK electricity network penalised over customer treatment](233d0451-f727-4ed0-83f3-631e849958a5.md) · *ft*
+- [US stocks rally after Powell takes bigger rate rise off table](627f9135-a893-4ed0-bc3a-b1c6aacca1e9.md) · *markets* (equities)
+- [Direct Line cools new business over inflation concerns](8f42261c-8f5f-4d72-9bf7-63852b2e9c0f.md) · *ft*
+- [Boohoo’s sob story continues with fresh sales warning](0889f2b8-02ad-4b0e-bbfc-cc98760622c8.md) · *ft*
+- [Cardamom ice cream and eastern coffee affogato — a Honey & Co recipe](7985bbae-3250-477b-937a-33a620bf1d5e.md) · *ft*
+- [Der Schatzgräber in Berlin — the score is the star of Franz Schreker’s opera](8f2f8708-14b2-4cad-872e-15d4418d077c.md) · *ft*
+- [VW sells out of electric cars in Europe and US](96b7acaf-7984-4eab-83d7-940aa4ca20d4.md) · *ft*
+- [Chess: countdown to candidates as favourite Firouzja reappears after five months](6cdaef02-ecad-4026-88dc-6cc6e24673ee.md) · *ft*
+- [Sharp fall in retail sales adds to eurozone economic gloom](1b58e990-e652-4004-a7ad-76364a2a9f26.md) · *ft*
+- [Uber’s ride-hailing business recovers as rival Lyft struggles](caa2e8dd-0388-459c-a438-84c0a4cbeb21.md) · *technology*
+- [A Minsky moment for venture capital?](077de7e3-e4e3-49d5-8a76-3cbbc4f492f5.md) · *alphaville* (markets, technology)
+- [Are collectible trading cards NFTs-in-waiting? Some investors hope so](42212d02-5584-4a91-8ae4-46f148428a91.md) · *markets* (technology)
+- [Why the UK will pay for its delay over Big Tech](33349af8-8b62-429e-b74b-13a8a476813b.md) · *technology*
+- [A visit to conservative Kashan unveils Iran’s gradual social change](68feade5-e641-4436-a74d-379491329bab.md) · *ft*
+- [Doctor Strange in the Multiverse of Madness — Benedict Cumberbatch anchors a careening creepshow](cc4f107e-6b6d-4467-95b4-171b601e4ba3.md) · *ft*
+- [UK businesses and unions warn against plan to ditch audit legislation](67167306-8018-494a-ad66-12c202714eba.md) · *ft*
+- [Refugees can be a welcome boost for companies seeking talent](0dc684c1-b5f6-4a73-b675-e2f3a44e0bdd.md) · *technology*
+- [The supply chain crisis kicks off a dangerous spiral of state subsidies](9a287e89-094b-41c2-ac34-48f92fc04a9b.md) · *ft*
+- [Hungary holds up EU plan to ban Russian oil](301a7e84-1894-49bf-8f33-a2643004a0d4.md) · *ft*
+- [Pakistan’s economy is on the brink](23f50890-c184-4ee8-bb53-794db2673171.md) · *ft*
+- [Labour figures fear ‘beergate’ claim against Starmer will damage party](529efd81-2c03-4bc1-8392-8ae6a8de5571.md) · *ft*
+- [Investors drop off Uber and Lyft shares](45ac9e5a-5841-4e8e-9ff7-bf2246e43b59.md) · *technology*
+- [Yorkshire dealer used illegal cash to export gold to Dubai, court told](2e375209-40db-4950-9f33-357f22d1098f.md) · *ft*
+- [Airbus pushes ahead with aggressive plans to increase production](4fe8fee2-7193-4f1f-9fb3-b5c8e08fcdf0.md) · *ft*
+- [Standard Chartered shareholders lodge protest vote against executive pay](2909c797-984f-45a3-8c98-53fdad76331d.md) · *ft*
+- [ICE expands in mortgage tech with $13bn deal for Black Knight](42af04d4-992a-4962-851e-15870c5a5a05.md) · *ft*
+- [Morgan Stanley warns of civil liability over block trading claims](495adfa7-daa9-4d25-86ba-0faca83c9296.md) · *equities*
+- [Live news updates from May 5: Nasdaq sinks 5% following wave of central bank rate rises, Hungary rejects new Russia sanctions and lashes out at Brussels](05a8e636-26ff-451d-8160-13ea9edf1e22.md) · *ft*
+- [Live news updates from May 5: Nasdaq sinks 5% following wave of central bank rate rises, Hungary rejects new Russia sanctions and lashes out at Brussels](30a9d7b9-ef8e-475f-b9aa-4d05f6abcbb5.md) · *ft*
+- [Live news updates from May 5: Nasdaq sinks 5% following wave of central bank rate rises, Hungary rejects new Russia sanctions and lashes out at Brussels](3d04ff26-8e27-4099-93c6-79c44e63bd5d.md) · *ft*
+- [Live news updates from May 5: Nasdaq sinks 5% following wave of central bank rate rises, Hungary rejects new Russia sanctions and lashes out at Brussels](454401aa-9fab-4596-aaba-3316a460c790.md) · *ft*
+- [Live news updates from May 5: Nasdaq sinks 5% following wave of central bank rate rises, Hungary rejects new Russia sanctions and lashes out at Brussels](4744f816-4454-42a9-b35d-9ffa2df768e0.md) · *ft*
+- [Live news updates from May 5: Nasdaq sinks 5% following wave of central bank rate rises, Hungary rejects new Russia sanctions and lashes out at Brussels](56de12b0-328b-4c65-be10-847e49b63eba.md) · *ft*
+- [Live news updates from May 5: Nasdaq sinks 5% following wave of central bank rate rises, Hungary rejects new Russia sanctions and lashes out at Brussels](58925442-c98b-4f17-84cd-76a9fe8bb9f3.md) · *ft*
+- [Live news updates from May 5: Nasdaq sinks 5% following wave of central bank rate rises, Hungary rejects new Russia sanctions and lashes out at Brussels](6074cf1d-37a3-486b-9bca-f2b3c20c1110.md) · *ft*
+- [Live news updates from May 5: Nasdaq sinks 5% following wave of central bank rate rises, Hungary rejects new Russia sanctions and lashes out at Brussels](6616131c-40df-4de1-86ad-e2847ec9197c.md) · *ft*
+- [Live news updates from May 5: Nasdaq sinks 5% following wave of central bank rate rises, Hungary rejects new Russia sanctions and lashes out at Brussels](662e6343-edf7-4be2-af3a-cb6d2a897a2a.md) · *ft*
+- [Live news updates from May 5: Nasdaq sinks 5% following wave of central bank rate rises, Hungary rejects new Russia sanctions and lashes out at Brussels](7bb6d120-8439-4629-8ead-8a88bc8769a6.md) · *ft*
+- [Live news updates from May 5: Nasdaq sinks 5% following wave of central bank rate rises, Hungary rejects new Russia sanctions and lashes out at Brussels](7fb56304-5486-4d88-9970-ed280f60d0d4.md) · *ft*
+- [Live news updates from May 5: Nasdaq sinks 5% following wave of central bank rate rises, Hungary rejects new Russia sanctions and lashes out at Brussels](8ee93763-1fcf-416f-9f70-bfe3112e2657.md) · *ft*
+- [Live news updates from May 5: Nasdaq sinks 5% following wave of central bank rate rises, Hungary rejects new Russia sanctions and lashes out at Brussels](93c09696-8d6d-4a6e-aadd-2d0c413fee48.md) · *ft*
+- [Live news updates from May 5: Nasdaq sinks 5% following wave of central bank rate rises, Hungary rejects new Russia sanctions and lashes out at Brussels](a67681b7-c0ef-4434-97f0-676a9d315017.md) · *ft*
+- [Live news updates from May 5: Nasdaq sinks 5% following wave of central bank rate rises, Hungary rejects new Russia sanctions and lashes out at Brussels](ab877c1e-4046-4c6b-adf4-8f70c2bcdcde.md) · *ft*
+- [Live news updates from May 5: Nasdaq sinks 5% following wave of central bank rate rises, Hungary rejects new Russia sanctions and lashes out at Brussels](b1445d0f-c49d-4e52-9662-e24221ef2fb3.md) · *ft*
+- [Live news updates from May 5: Nasdaq sinks 5% following wave of central bank rate rises, Hungary rejects new Russia sanctions and lashes out at Brussels](b4cd99e4-4b07-4098-861d-3598bf56de70.md) · *ft*
+- [Live news updates from May 5: Nasdaq sinks 5% following wave of central bank rate rises, Hungary rejects new Russia sanctions and lashes out at Brussels](bfc7b9af-555a-4092-8f3b-635ce325d446.md) · *ft*
+- [Live news updates from May 5: Nasdaq sinks 5% following wave of central bank rate rises, Hungary rejects new Russia sanctions and lashes out at Brussels](f05de101-e9f9-46f3-9a4d-b65a7ed919e1.md) · *ft*
+- [Letter: Women find better uses for their time (says a man)](49f3328c-26d1-4734-9dd1-0765cf0a89d3.md) · *ft*
+- [FT Crossword: Number 17,086](2bcea6e7-ae21-4869-8ad8-64366abd6342.md) · *ft*
+- [Letter: Glad to be a quota booster](60711f52-7679-4850-997b-a015222b9980.md) · *ft*
+- [Letter: Give that word the chop](596ea59a-5844-4b4a-a782-edd7ee419997.md) · *ft*
+- [The Netflix subscriber wobble raises new questions for Sony](6608a75f-7c72-4437-a26f-36fc97b5f08d.md) · *technology*

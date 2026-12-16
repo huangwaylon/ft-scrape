@@ -1,6 +1,6 @@
 # 2022-04-15
 
-84 articles · [April 2022](../README.md)
+95 articles · [April 2022](../README.md)
 
 - [Bookings for remote UK holiday cottages hit by surge in fuel prices](3227fd19-374b-43d1-9348-9f01c33e9872.md) · *ft*
 - [FT business books — April edition](fc7b9ef2-3e45-48bd-9fde-82c6138c8df6.md) · *ft*
@@ -15,11 +15,13 @@
 - [TikTok under US government investigation on child sexual abuse material](d5549d48-8f02-464c-9c7d-17404a5b6d02.md) · *technology*
 - [Marine Le Pen exploits cost of living fears as French run-off vote looms](c606a189-4fe6-4c50-b7e5-5ed743c50a70.md) · *ft*
 - [How Elon Musk could fund his $43bn Twitter takeover](e25d30df-d3e7-41fb-8b05-2429ab19c0f1.md) · *markets* (technology)
+- [Planting trees in Scotland will not fix climate change](1e0063dc-d40c-4243-a02c-d209fecbdfa3.md) · *ft*
 - [Young Instagram users in UK face surge in impersonation scams](db2e5cb7-63ed-4bd9-bdf1-f3ba448ee603.md) · *technology*
 - [House prices to fall? Definitely, but not quite yet](54f979d1-5d71-4e0b-88d9-ba6f2c8eb745.md) · *ft*
 - [Show us the money, Elon](826ae398-9945-4429-bd2f-29c5e14d6edd.md) · *technology*
 - [US corporate bond trades fail as banks avoid Russia links](a60018df-1a7b-4560-9479-7baea28623df.md) · *markets*
 - [Natalia Sindeyeva: Russia’s unlikely media revolutionary](1dd13ae4-fbdc-4c7b-93fa-f4675577b897.md) · *ft*
+- [Slowing growth to the rescue](1c293b56-0a6b-4024-be0c-ed5a49417186.md) · *unhedged* (markets)
 - [Joel Ross: The Parable of the Poet — a novel approach with historical roots](853fa2a0-e11d-44cb-87bb-6e78821c10d3.md) · *ft*
 - [London Chamber Orchestra take on Ruth Gipps with Winds of Change](44f20d33-d9ef-454d-9298-f60df7e766c5.md) · *ft*
 - [Jon Balke and Siwan’s Hafla captures love in 11th-century Al-Andalus](9c78d4ce-8f3a-4fb8-96e2-4834bdaf974f.md) · *ft*
@@ -29,9 +31,11 @@
 - [Northern & Shell joins Camelot in taking legal action over National Lottery](7c9e3747-ff5f-488e-9552-a51f8141a175.md) · *ft*
 - [How to grow your own meadow](dd2d8537-6518-4339-b177-bb5b5e57a980.md) · *ft*
 - [Dolce & Gabbana have got designs on your home](9fb29ae8-8eb6-41e7-94b4-15b03001c30d.md) · *ft*
+- [Kae Tempest: The Line Is a Curve — gripping intensity](f59282ef-b6b1-4af9-b5be-ce08b1e21f5b.md) · *ft*
 - [Biden nominates former US Treasury official to lead Fed regulation](5a47229a-ee20-4200-b8ad-2dee63fc0d5a.md) · *markets*
 - [Jack White channels an arresting sense of theatre in Fear of the Dawn](b55c0438-013d-493b-814f-965d59688fda.md) · *ft*
 - [The Young Pretender by Michael Arditti — what Master Betty did next](72cbc244-f0fa-4def-ab4a-bb37194da204.md) · *ft*
+- [FT Weekend Quiz: ‘The Weakest Link’, ‘Tintin’ and the Death Card](2596b08a-5a9a-461b-add9-125838d51954.md) · *ft*
 - [Joe Biden’s genocide comments escalate rhetoric against Russia](d15a3743-f2ae-4710-a305-14f1326e5eb9.md) · *ft*
 - [Rishi Sunak’s tax row and why it’s hard to put a politician off politics](0e553d79-f199-4445-9e6a-2a1776278f55.md) · *ft*
 - [The balcony scene: how to grow veg in a small urban space](7a0e7876-9233-44ed-8b8a-434ee10920aa.md) · *ft*
@@ -40,12 +44,15 @@
 - [A confused market leaves investors groping for answers](47f0fa79-f1be-44a7-b505-0098f61b5994.md) · *markets* (equities)
 - [Ericsson/Iraq: shareholders can tune out until corruption case is resolved](ac236d47-90b3-45dd-97d8-bb1488f9211e.md) · *lex*
 - [It is time to relearn the painful inflation lessons of the 1970s](ae07d163-33bf-4fa9-bed5-25d3f90bf9c9.md) · *ft*
+- [Valneva/Covid: the going gets ever harder for vaccine laggards](fe6ed1be-b832-4039-b391-e4f061d54c66.md) · *lex*
+- [Elon Musk and the mirror Twitter holds](27ae38d6-ac8d-4750-bd70-a16793080f1d.md) · *technology*
 - [Investors’ voices are missing in corporate flight from Russia](c890322f-5391-458a-9cc1-f8fff6c39ca5.md) · *ft*
 - [FT Weekend Magazine Crossword Number 585](001cad95-5a4a-4480-b7cc-027b8604cd4e.md) · *ft*
 - [ESG darlings face fresh risk over social issues](2dfc8ad7-c227-4f89-8e8c-18655c8de3f9.md) · *markets*
 - [Finland and Sweden seek the security of Nato’s embrace](6afadab3-4e8c-45aa-803e-48bca1c26586.md) · *ft*
 - [Alphaville is closed for Easter . . .](f7cf7d5e-d5f8-4945-82dd-cff0d1b3e502.md) · *alphaville*
 - [Baillie Gifford’s James Anderson: ‘There will always be the Ides of March out there’](e962ac7d-2bf7-415e-bb3f-ffed3238463f.md) · *ft*
+- [Russia’s war should accelerate the green transition](1f8c968c-46ab-4556-ba27-4e9365c06001.md) · *markets* (ft-view)
 - [Peloton/supervoting shares: an asymmetric structure that impedes sale](b1c22ee4-47ea-4283-848d-70e9434631cc.md) · *lex*
 - [Ditching a prime minister in time of war has well-founded precedents](e131059e-c6e0-4150-a6d5-dd680f35c387.md) · *ft*
 - [Russian trucks stuck in long queues to leave Poland as EU ban deadline looms](6eedbb36-9daa-4b59-98dc-b26c5a0996fd.md) · *ft*
@@ -55,10 +62,12 @@
 - [Mimi Reinhard, compiler of Schindler’s lists, 1915-2022](3b70918d-6d11-46b3-8bac-27a8042c4ce8.md) · *ft*
 - [Macron urges EU-wide executive pay curbs in campaign battle with Le Pen](ed9d2ba1-8599-437a-8266-68cba91216e8.md) · *ft*
 - [US says Ukraine missiles hit Russian warship as Moscow threatens Kyiv](d73a3262-09f4-4045-8ce0-7bfe3ddc896e.md) · *ft*
+- [Root resigns as England men’s Test cricket captain after poor spell](20f3a6d7-01df-4f63-89ea-579f4703d105.md) · *ft*
 - [Investcorp in exclusive talks with Elliott to buy AC Milan](3a4f2296-96ab-49a8-904d-df10e015b900.md) · *ft*
 - [The wonder of Wiener Werkstätte](57d2b4aa-31b1-4993-9591-703378d13f39.md) · *ft*
 - [Six tips to bring new life to your garden at Easter](2875c4d6-d970-49b1-b97f-33e525f7bb7f.md) · *ft*
 - [Israeli security forces and Palestinian worshippers clash in Jerusalem](3ca09e55-cfca-4596-a474-dbaca861c20f.md) · *ft*
+- [Twitter launches poison pill to thwart $43bn bid by Elon Musk](0de89960-7cea-4fe2-bed2-54f221d5ba6d.md) · *technology*
 - [UK deportation plan puts Rwanda’s treatment of refugees back in focus](881b9b0f-124f-4ccd-bed4-d60b976355b1.md) · *ft*
 - [Britain is shamed by its treatment of refugees](60dfa307-ed89-4fd4-9e5b-3cdb36a6ac85.md) · *ft-view*
 - [A presidential election that has revealed a fractured France](492add21-ce0a-4a54-b2fb-76b8cf8fdc9c.md) · *ft*
@@ -72,8 +81,10 @@
 - [Letter: An electric white van may be right up his Straße](5fb55613-99ff-4585-a211-b51a7b7fa05b.md) · *ft*
 - [Letter: Ramming home the message of old techniques](da8ad924-ce8e-4e42-aa1a-1c3885c4ca88.md) · *ft*
 - [Letter: Michelangelo’s observation inspires entrepreneurs too](5d09276d-61b7-4ece-b22f-ecda3b1cc2b3.md) · *ft*
+- [Letter: Just imagine if AI could rewrite Christian theology](9e04b201-623b-4d66-8874-4b95bdb98fb5.md) · *ft*
 - [Letter: Central banker chattiness is a flawed PR strategy](8364c433-9220-4d3a-9568-963c9e0fe387.md) · *ft*
 - [Letter: Directors ought to know the UK Companies Act](a089e294-9659-4ff7-9012-7425b0ecbc17.md) · *ft*
+- [Letter: Better not speak ill of the death worker](362e7f01-df53-414c-935b-96f94705e8da.md) · *ft*
 - [Letter: A lunchtime engagement leaves lots to chew over](2003052c-8e64-4f63-9681-48655d38189c.md) · *ft*
 - [Letter: With digital media, Putin can’t go ‘back to the USSR’](95558fc9-3400-4dab-a7fa-d4389587099d.md) · *gillian-tett*
 - [Letter: Story of female autocratic leaders is a fairly slim tome](4317b582-ac4b-4055-8291-6bbd9a59de22.md) · *ft*

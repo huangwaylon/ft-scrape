@@ -1,18 +1,36 @@
 # 2022-04-19
 
-64 articles · [April 2022](../README.md)
+118 articles · [April 2022](../README.md)
 
 - [Letter: Sweden’s no-blame culture curbs healthcare accidents](3561e17a-8889-41e4-b6bd-3bf64e8ba662.md) · *ft*
 - [Letter: Look closer to home to maximise food supply](ed2dad9a-2a25-4d4f-a221-d06d74f8d28e.md) · *ft*
+- [Girths broaden in wake of Easter holiday](62a436b4-7d71-47f7-977e-3d3d5907c571.md) · *ft*
+- [Korean Air urges government to ease restrictions on inbound arrivals](8a22ff15-670b-4040-af59-0afa2cd39c06.md) · *ft*
+- [Brexit friction pushes UK companies to set up Dutch trade hubs](60cedff7-79a8-4595-8ba0-84de2457db1b.md) · *ft*
 - [Rugby union bets on converting America as World Cup decision nears](d1534e63-ffa6-463f-8228-b4960914dcae.md) · *ft*
 - [Cambridge start-up searches for next Covid jab in animal faeces](1b5323b9-3e1b-4df1-afa5-1d322f7bc019.md) · *technology*
+- [Lessons for Channel 4 from Royal Mail’s privatisation](09a9b6de-a710-466c-b809-4d349816464e.md) · *ft*
 - [Elite US law firms promote more associates to salaried partner](48e64077-454a-4b1f-a0f2-db8c638a212f.md) · *ft*
 - [Fund managers locked in battle for talent as push into private assets gains pace](345f7e06-e6d7-404b-8acf-dbd69f56ce4f.md) · *markets*
 - [Letter: Stalingrad and Mariupol see Russian role reversal](2252e037-9a28-468c-bd98-5bb36ec84c2f.md) · *ft*
+- [Letter: Thatcher was one Tory premier ousted in wartime](2b099f7a-10b8-4b0b-86fb-8c3035d35806.md) · *ft*
+- [Letter: Ukraine’s oligarchs must share the cost of reconstruction too](310bad2c-20dc-47f7-8692-c96dee557e1a.md) · *ft*
+- [Should I spend, save or invest my bonus?](89548580-28cd-40ea-9f64-61666f3ada50.md) · *ft*
+- [US Treasury ‘real yields’ about to eclipse inflation expectations](28ec3920-5280-43d9-a610-a0e87578efc3.md) · *ft*
+- [Ten Thousand Birds, Park Avenue Armory — ornithological music that moves](6a59a816-7025-4356-af6d-5d3808f3bcb7.md) · *ft*
+- [Baby bust: Pandemic accelerates fall in China’s birth rate](a1389fba-ffd6-474e-8eed-ac9198453e94.md) · *ft*
 - [UK government threatened with legal action over offshore wind farms](1b772b97-30f4-483f-b4b6-4d6ae487a68f.md) · *ft*
+- [Last Call at the Hotel Imperial by Deborah Cohen — when reporters became the news](e7499b91-af4b-4557-9771-e220ae7b1c1c.md) · *ft*
 - [Faith Ringgold: American People — rewriting history, one quilt at a time](b72f2463-35fb-4649-af50-c01dfa368859.md) · *ft*
+- [Passive funds could threaten UK climate transition, warns think-tank](6868ce93-96a8-4e8e-93ae-766d39d3aa26.md) · *markets*
+- [Fed tightening sends US ‘real yields’ to brink of positive territory](300de65b-e3de-463b-975f-9d25f1c28783.md) · *markets*
+- [Binance: crypto platform’s US affiliate could find chilly market reception](33ac3a8f-c549-4b74-ab76-88f3710bfb45.md) · *markets* (lex)
 - [UK fraud agency under scrutiny as probe into Unaoil fiasco nears end](b272afc7-9bda-4a1c-80e8-c560154e4253.md) · *markets*
+- [Further reading](7581a6fd-684e-4cfe-bf73-9f99a6b7daa4.md) · *alphaville* (markets)
 - [Musk’s bid will change Twitter even if it fails](5cc5e5ed-7ff5-44e5-bce6-6146d241117e.md) · *technology*
+- [Cancer research under pressure as clinicians battle with Covid](efa5590b-35a9-4fd0-a327-cc2685c21304.md) · *ft*
+- [How to make 20 times your money in private equity](692f764e-e543-45df-9be4-80835062e76e.md) · *ft*
+- [US Treasury ‘real yields’ about to eclipse inflation expectations](200f5496-5d7e-4fac-9492-258f2b0d2481.md) · *ft*
 - [Bank of England stumbles over FX trading gold mine](17c81729-f6af-4782-bdd1-44673b1bf5e5.md) · *alphaville* (markets)
 - [White House forced to defend Biden’s climate agenda after setbacks](43394250-4b94-44de-9110-db4c0e29b669.md) · *markets*
 - [China unveils support measures as lockdowns batter economy](2abec95a-445f-45ad-9779-e6430c2c7c15.md) · *ft*
@@ -27,42 +45,78 @@
 - [LG Energy signs $9bn EV supply chain deal in Indonesia](5a5b1cfb-bc18-44c4-8600-df2d7d6c8b14.md) · *markets*
 - [The Kremlin’s ‘holy war’ against Ukraine](01cd44a4-a70a-4019-b4d9-df5d5a4bbd6e.md) · *ft-view*
 - [Tunic brings the joy of discovery back to games — if you look for it](dfe3d5f6-a040-40ba-8a9b-a14e5b5367c8.md) · *ft*
+- [Japan stocks: weak yen no longer boosts economy via manufacturing](09a9e917-1897-4d4f-ba17-6cb1f83aa09e.md) · *markets* (equities, lex)
 - [Gunvor reports highest full-year profit since 2015](b2b4993f-ec58-49be-aac3-6729a335bff7.md) · *markets*
 - [Contract bridge: match controlled aggression in the auction with discipline in the play](8b90f82e-956b-4329-afa6-f926f1b6f326.md) · *ft*
 - [Republicans are overreaching in the culture war](463935db-881f-4d60-85d9-b70a7a07acd9.md) · *ft*
+- [China and Solomon Islands sign security deal ahead of US visit](780f54d2-ce92-4230-b87e-c0a790a4adf0.md) · *ft*
+- [Russia plans to sue over frozen currency reserves, central bank says](055231b1-e3bc-44fe-a7fb-6eaaa0933f72.md) · *markets*
 - [Russia says invasion of Ukraine has entered new phase](27327465-408b-4b38-a426-db55d74a91c3.md) · *ft*
 - [America’s rightwing populists have a style problem](aa7f464c-381e-4981-8123-5cbc1d0a51e1.md) · *ft*
+- [Moderna and Pfizer urged to share vaccine technology with developing world](2017ca6d-406c-4b1f-bc9d-1cfa919b24eb.md) · *ft*
+- [Lost & Found — a luminescent meditation on love and grief](fc1a4ebb-002e-4290-8cfb-64fe0e126721.md) · *ft*
 - [Judges need more powers in UK to stop oligarchs’ ‘lawfare’](8f6489e5-f6a5-4247-b0e5-ad96fd0e5f24.md) · *ft*
+- [Scholz defends German decision not to supply heavy weapons to Kyiv](2e2ab640-54e3-4e02-8ceb-a2f747ae3f93.md) · *ft*
 - [Emerging markets risk financial distress as rates begin to rise, IMF warns](b3b8e145-d77f-4e8c-a5c5-6cf376a6b209.md) · *markets*
 - [Blackstone strikes $13bn deal for US student housing portfolio](8e6ba0f7-66f7-4e98-82c9-976fe82d8fb7.md) · *markets*
+- [Central bankers should think twice before pressing the brake even harder](41c248a2-4d30-4a47-a10c-7e37459e1829.md) · *ft*
 - [New York Times appoints Joseph Kahn as executive editor](804eeb92-bbc3-45cb-b3f3-4c7d830a7551.md) · *ft*
 - [Pakistan cabinet sworn in as Sharif’s coalition fights calls for early polls](91927ae7-0d65-498a-82f7-5ae21b200a4e.md) · *ft*
+- [The IMF weighs in on LMAO’s nickel debacle](c9d9c57b-46da-486a-8d89-f74b040b2e56.md) · *alphaville*
+- [Mike Westbrook’s Duke Ellington tribute offers kaleidoscopic jazz](0f178cb1-d407-4093-af98-affcb113fa39.md) · *ft*
+- [Boris Johnson apologises for lockdown breach but denies misleading parliament](4565b15c-0f53-4e0a-8e6d-7d945510eb8d.md) · *ft*
 - [Stanley Gibbons expects inflation boost to dealing in stamps and coins](81550b97-ae91-41f4-a039-2a989587137d.md) · *markets*
+- [UK to have slowest growth of G7 nations in 2023, says IMF](4ac7e454-5a0c-4094-90af-fb54404d45a0.md) · *ft*
+- [Kirkbi: Lego owner builds a case for diversification, brick by brick](858b1cb9-6a15-40fe-b183-af3ef736013c.md) · *lex*
+- [Airlines split on masks after US judge throws out mandate](5f1c1a25-cb92-4b2c-8497-cfd27ba40ff5.md) · *ft*
+- [UK plans to strip Moscow stock bourse of recognised exchange status](41112278-39d4-4377-a73b-1eba2fd2519b.md) · *ft*
+- [Deezer: Pinault and Blavatnik wield Spac to whack Spotify](b7495d0c-7bbc-4da6-ad71-57575e05997f.md) · *markets* (lex, technology)
+- [Chess: France’s Firouzja leads four teens with eyes on Carlsen’s crown](4037fd9d-29c7-4c25-b3c9-dba37890c3ac.md) · *ft*
 - [Uber threatened with legal action over lack of sharia-compliant pension](950badda-f1ba-44f5-9160-4bd957cf7465.md) · *technology*
+- [Glencore’s ‘deadly addiction’ will keep causing problems](74e67088-0ca5-4f17-a557-6bb7389f522e.md) · *ft*
 - [Melinda French Gates: Helping informal women workers is key to jump-starting recovery](09ad7dd1-bdb2-4244-9a8f-c0e83922ed5c.md) · *ft*
 - [Russian aggression may cause global starvation](04f431cb-f5f6-47de-bef5-b23f435f7c55.md) · *ft-view*
 - [Home secretary’s Rwanda migrant plan under fire from ex-ministers](6b578dbe-95c5-4a51-bcb3-a3b0d4ae6137.md) · *ft*
 - [Warner-Discovery suspends marketing spend for CNN streaming service](fa0fc775-0424-44b1-ab7c-13baa0adb83a.md) · *technology*
+- [Biden administration urged to ban UK lawyers who ‘enabled’ oligarchs](08744ab8-6574-4ae1-bb48-5713a31315e3.md) · *ft*
 - [US will send more artillery to help Ukraine repel Russian assault](116c4be0-6a80-4c8e-81cd-3800e73e4a98.md) · *ft*
+- [FirstFT: Netflix loses subscribers for first time in a decade](be925177-92a2-405f-9c5b-97b71875b0b7.md) · *ft*
 - [The Great Resignation: How to stop your staff from quitting](b6dfd7a4-f76a-4df7-ab53-fc8c5e4d0bb1.md) · *ft*
+- [Letter: No country is better placed than Canada to fix the G20](2f7121bc-ce18-4a33-b733-ce85a33e3207.md) · *gillian-tett*
+- [Letter: Tory shenanigans start to resemble musical chairs](bed6264d-10b7-42b3-b7b9-b900fbada672.md) · *ft*
 - [FT Crossword: Number 17,073](69babf3b-feb8-475d-8f07-46793c6ee8ce.md) · *ft*
 - [Letter: Honda India story shows why it resists EVs’ siren call](716252e2-8519-481d-9135-7f3687f69021.md) · *ft*
+- [Letter: End abusive executive pay with 90% top rate of tax](02764d73-30db-4245-a54e-7608cc199a76.md) · *ft*
 - [Investors wary of Australia’s green hydrogen hype](6bdfba87-2ea2-4e47-abdf-ed853a22c15d.md) · *ft*
 - [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](01e01d65-f590-4863-96c8-53cbf3e020fd.md) · *ft*
+- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](062c4e91-43b2-4519-ac6b-0c2e00cd1b91.md) · *ft*
 - [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](06ae5cf8-79fb-461f-965b-144e24846e04.md) · *ft*
 - [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](06e14935-c426-4699-8d98-d0b9443c7e1b.md) · *ft*
 - [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](0aaa65ce-3974-48c9-b780-800c930271be.md) · *ft*
 - [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](195bcb87-eecf-4a33-b262-77fa6d13b5fb.md) · *ft*
+- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](254cc857-ff4c-4c42-aa67-1142fdd50689.md) · *ft*
+- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](302d10aa-1d46-4d1f-a320-98d15e97686b.md) · *ft*
 - [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](44884cb0-a860-4430-9005-2fd88c234a6f.md) · *ft*
+- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](575cfef9-15e3-419b-b993-74fd533274f1.md) · *ft*
+- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](5c3eaecb-63bf-497a-9ef1-69806aa1a0b0.md) · *ft*
+- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](719a3ffa-46a3-436f-89ef-1dfd02d932fe.md) · *ft*
 - [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](754e80ae-3b11-46bc-9cfd-6f0e5cc75d83.md) · *ft*
+- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](7fb0fe84-f2da-45c9-82c4-612e9c65d63b.md) · *ft*
+- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](87185e9f-c518-497c-96d3-3e9d4a5c0387.md) · *ft*
 - [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](9cee8527-060e-4394-881c-863100f82891.md) · *ft*
 - [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](9d548142-e30e-45fc-95c2-c1b5afcc59b5.md) · *ft*
+- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](ac596dcb-9f1a-4399-9395-f540b6bf351a.md) · *ft*
+- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](bbfd4597-ebd5-439f-8cf8-8179e7c86ac1.md) · *ft*
 - [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](bef047f0-8c5f-4105-9135-2e6454bd8119.md) · *ft*
 - [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](c1540b27-6f92-4425-bdfa-173f0f22c258.md) · *ft*
 - [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](cc1ff57a-1abd-4c9a-9239-a904c7a25898.md) · *ft*
 - [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](d423affb-cc9c-4337-9d15-02091c04d0c5.md) · *ft*
+- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](ec191409-1fe7-4929-be90-fb24f756cdbd.md) · *ft*
 - [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](ee16756e-a18b-49a9-b6de-b6cc52cab640.md) · *ft*
 - [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](ee970c33-b034-4812-8ff2-844b6ab7bd2f.md) · *ft*
+- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](f3111bb9-7af2-483b-9137-e7a6c67b5e6f.md) · *ft*
 - [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](f3e626bb-3378-41c4-a26c-a51893b990fd.md) · *ft*
+- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](f3ff55e3-8a43-449f-bf5c-27cb1f69638d.md) · *ft*
 - [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](f4046359-c054-46e4-b135-1f379e51e567.md) · *ft*
 - [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](fbd2d083-65c3-43ec-9dcc-00a2d3753b00.md) · *ft*
+- [Live news updates from April 20: Netflix plunges 35% on subscriber growth warning, Ukraine blames Russia for failed Mariupol evacuation](feddc32b-99e2-4af1-ab86-e65516710a3a.md) · *ft*

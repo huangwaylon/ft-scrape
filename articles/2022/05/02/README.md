@@ -1,0 +1,94 @@
+# 2022-05-02
+
+90 articles · [May 2022](../README.md)
+
+- [Letter: Business needs audit reform to be accelerated](864730b8-7d64-4d77-882a-a47336d31c9d.md) · *ft*
+- [Australian island draws gas prospectors seeking pot of ‘gold’ hydrogen](7d02ded4-e15c-4669-8396-cc206901be6b.md) · *ft*
+- [Letter: Remember US soldiers died in Solomon Islands](010e908b-ae74-438f-a6b1-4f539de2e5b9.md) · *ft*
+- [UK risks ‘sleepwalking into skills stagnation’, says report](f7d3f885-3a6d-4c7d-9db7-046f0054f812.md) · *ft*
+- [The Avoidable War — averting a conflict between the US and China](07f0a694-76b1-4012-92a7-8660f46f574b.md) · *ft*
+- [World’s biggest coach maker predicts slow recovery in demand](5c918389-c92d-44ce-8cec-dab5da6f8e01.md) · *ft*
+- [India’s Tata Steel shuns Russian coal](25fde8d4-bbf0-4d08-8c7b-94b5f854d865.md) · *markets*
+- [Landsec shifts focus out of London in face of stiff competition on deals](dc352a33-a26a-49f9-afba-f9530c59569d.md) · *markets*
+- [Business cannot brush off ESG as a mere PR challenge](bb936240-926d-4fb5-bfe7-7dd07adc6a9d.md) · *markets*
+- [The moment that changed everything for me…](e7919135-2bfc-4503-9fa3-ff32ebb0fcad.md) · *ft*
+- [Letter: Schröder, not Merkel has caused Berlin’s gas crunch](316d431b-b8e7-447b-8904-502792c9b242.md) · *ft*
+- [Letter: UK is sleepwalking into a bigger savings crisis](e97dbfcf-0f68-41b1-847d-51bc28fef3c4.md) · *ft*
+- [US-China Tech Race: The great decoupling](57b849bc-0022-44d3-a443-01524338422d.md) · *technology*
+- [Investors face volatility as demand stalls amid supply disruptions](314c4eb3-dc48-4c53-b818-220e71631d9b.md) · *markets*
+- [The failures of stakeholder capitalism](f7f76d7c-2d01-4129-b87d-fcc9815e3a77.md) · *ft*
+- [US-China Tech Race: the great decoupling](c61ab7b8-65e1-4c4a-b597-57b3e9b4b70b.md) · *ft*
+- [An Octoroon — path-breaking satire on race and theatre](4f3debd2-e40c-4b87-b2dd-ad7c989620c9.md) · *ft*
+- [The west should guarantee Ukraine’s war bonds](f06484d4-9253-4789-9375-e7498af69a1b.md) · *markets*
+- [The mountainous West African island that is heaven for hikers](eea9685a-3959-4c41-bfe5-e2fa644db88a.md) · *ft*
+- [Republicans try to prove they are not the party of climate denial](6089c82b-4cb7-462e-84fa-5fe5312d842e.md) · *ft*
+- [Surge of investment into carbon credits creates boom time for brokers](739a5517-4de6-43f7-ae47-1ce8d4774d50.md) · *markets*
+- [Colin Firth stars in suspenseful murder trial saga The Staircase](b948c011-993a-41b0-920e-3dda67d27cee.md) · *ft*
+- [How cross-Channel routes became a huge challenge for P&O](e5b941bf-ed76-44bd-8c62-bf67667bd100.md) · *ft*
+- [Lego to expand online ambitions by tripling total of software engineers](23b8225c-0abe-477a-a26a-21d048b8430d.md) · *technology*
+- [Revulsion at Ukraine war ends Rome’s old amity with Moscow](70d99402-98c4-4f1b-a693-2f25739b2455.md) · *ft*
+- [The Line of Fire — a candid podcast about journalists in war zones](516dec43-d58a-4955-8c3f-63f4ae54dc54.md) · *ft*
+- [Italy’s tough new approach to Russia](d8d25610-db83-4f7c-a1d0-83c4ca616e36.md) · *ft*
+- [William Jackson Harper brings starlike charisma to Love Life series 2](c9b32a68-bd4f-4aa2-8872-bbee631b35d7.md) · *ft*
+- [ArcelorMittal successfully tests use of green hydrogen at Canadian plant](cce5439a-3c26-4331-9455-094edb638df4.md) · *markets*
+- [The global stagflation shock of 2022: how bad could it get?](d490ef4e-3187-471e-84ff-9c065871a1a5.md) · *ft*
+- [Further reading](db26c142-73aa-4276-b525-1f768921fdeb.md) · *alphaville* (technology)
+- [Dollar-denominated trade is the devil’s doughnut](e6e845a5-861b-4496-a93a-a29297196297.md) · *alphaville* (markets)
+- [Divergent views on China’s investment landscape](72a16c35-79a5-4cb1-9ee4-b34fbb4be3d6.md) · *ft*
+- [Why for some EU capitals, Russian oil is thicker than blood](c679614a-a774-4592-9eb6-fb7709df00e8.md) · *technology*
+- [The horror that is 2022](61e362e0-e739-48c9-be3c-be9c0bc59a93.md) · *unhedged* (markets, equities)
+- [Qantas signs Airbus order for world’s longest direct flights from Australia](8114e315-7ce7-45da-8429-deb1275ed2ae.md) · *ft*
+- [Beijing teeters on edge of Covid lockdown](ed8bc95c-612b-4847-b555-bc6bd9a0d623.md) · *ft*
+- [US 10-year Treasury yield reaches 3% for first time since 2018](b164866c-90b4-47fc-bf17-8f5b300564e3.md) · *markets* (equities)
+- [Finnish group abandons plans for Russia-backed nuclear power plant](5e7730b5-be55-48a5-8f55-f67d6fb80d77.md) · *ft*
+- [Emotion alone is not enough in welcoming refugees](066b8abd-4cda-4ce2-8818-b6f9b60058ad.md) · *ft*
+- [Adler shares plunge 45% after KPMG refuses to sign off results](ebd38553-50b6-4ab5-9e9d-8cd3d9a357ab.md) · *ft*
+- [Xiaomi/India: political tensions put leading market share at risk](67026417-a9b0-4dbc-a9fc-d7796ba13051.md) · *lex* (technology)
+- [Global trade without common values](c709bcec-36d7-4b93-8cff-05aa8bf8825e.md) · *martin-wolf* (gillian-tett)
+- [US Big Tech faces fresh governance risks](ecee825e-1554-4627-85b1-45cabe463b4b.md) · *markets* (gillian-tett)
+- [Russia could still default this week](c2c3e27d-4797-47f8-a163-d1b2cbefa6c8.md) · *alphaville* (markets)
+- [Tech billionaire Mike Cannon-Brookes launches corporate raid on power producer AGL](344dac7d-e6e7-4974-b3df-cec6bc03e60e.md) · *markets*
+- [Apple charged by Brussels with abusing its market power in mobile payments](de7a0c50-e087-4db3-9cb3-ed1d3c1a4b8b.md) · *markets* (technology)
+- [Slamming export controls on Russia brings the US and EU together](23c5b1c3-806a-4d8c-84bc-b378da9e9bb2.md) · *martin-wolf*
+- [Triumphalism returns to haunt Xi Jinping](934bbcf1-304f-49bb-a956-8a6cdd3139fd.md) · *ft*
+- [Retail investors: still trading, just not on Robinhood](4b0ac20e-ce1c-4c36-8b49-8599597970b8.md) · *markets* (lex)
+- [Multilateral development banks’ balance sheets strained by global crises](13583398-6878-4fbb-bae0-4f0ded662460.md) · *ft*
+- [Spanish PM Pedro Sánchez’s phone hacked using Pegasus spyware](e24bc019-7619-4f87-8518-cfea0f37210a.md) · *technology*
+- [Bank of England poised to raise interest rates further to curb inflation](3e36d50f-49a3-42c5-8dd9-9de7891550aa.md) · *ft*
+- [Carbon capture and storage: long-promised fix depends on higher traded prices and lower costs](7c2f57f3-a4d8-4200-a569-ecf0c2ad8cc8.md) · *lex*
+- [Geography class: EU takes bulk of €63bn in Russian fossil fuel exports during Ukraine war](8a5e2633-06bc-4fdd-8aa0-b4179c623080.md) · *ft*
+- [FT Schools competition: Young Economist of the Year](a2d41f09-bf74-4602-8b34-cd0e0f54a48f.md) · *ft*
+- [The Cause: the women spreading hope through house plants](ea44571d-36c2-4bfa-84d4-9b3d642d0a40.md) · *ft*
+- [The EU has fired the starting gun in the fightback against Big Tech](31f49915-0f85-48b0-bf81-131960318967.md) · *technology*
+- [Germany warns EU to expect economic cost from Russian oil embargo](e1218d5d-b278-463d-8c1b-bd2da919d587.md) · *markets*
+- [French utility Engie buys US natural gas as Europe looks beyond Russia](920881a4-e72f-4c7e-89d3-587a5d34e0c1.md) · *markets*
+- [Spirit Airlines rejects JetBlue’s acquisition offer](ebf4fc78-16a2-411d-ba52-e37636b9d075.md) · *ft*
+- [Boris Johnson seeks to revive ‘Right to Buy’ plans for housing association tenants](1a618c76-5775-4fbf-9451-45dec8fde773.md) · *ft*
+- [Crypto crackdown stifles China’s ability to offshore cash](d5041506-958d-4861-9d2f-aac0052c7eb8.md) · *markets*
+- [Modi invited to G7 summit as west seeks to weaken New Delhi’s Russian ties](f0e78415-66a7-4007-beb3-8dcc347c66b6.md) · *ft*
+- [Strikes at UK financial regulator due to start this week](7ed39649-a99b-4662-b03f-793d5b8abdfe.md) · *markets*
+- [Russian tycoon Tinkov claims he was forced to sell bank stake after denouncing ‘crazy war’](41b887c4-ed52-4cf0-8a6f-394d578ea6a2.md) · *ft*
+- [Nikola: fallen Spac darling now dependent on rescue capital](bd350d4d-e4e4-49ae-ac32-d1ecd3488456.md) · *markets* (lex)
+- [Migrants resume Channel crossings despite UK-Rwanda asylum deal](55058ac5-1b7c-44d9-8fb0-fab0407a8342.md) · *ft*
+- [Amazon union dealt a setback as it loses vote at second NY warehouse](e04e2dda-bb1e-4469-b6b3-fe959e44d422.md) · *ft*
+- [Boris Johnson joins last-ditch bid to win Arm listing for London](c6bdcc94-b30f-4a27-bf27-7b0c8c328f47.md) · *markets* (technology)
+- [FirstFT: Leak suggests Roe vs Wade to be swept aside](05162ab9-1ebb-4a67-9be4-c9262a96fe7b.md) · *ft*
+- [Draghi to extend Italian windfall tax on energy groups](9d077a0a-d3b8-402f-ade4-2ced9afa735b.md) · *markets*
+- [HSBC to leave longtime New York headquarters for new west side tower](4a5f8800-baf0-4823-a06d-30397f6b9bb4.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](05d3083a-1ee6-4b82-a9cf-a1e57846bca6.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](066b3f1a-780d-474e-b8e0-f94611761376.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](33a5443a-583b-4372-87c1-d90165088513.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](59ae15f3-3b0f-48ed-ada7-1be1549ab029.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](6edf26f1-68f0-444f-bfdb-0aea8b3e5a80.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](895421f3-b1a2-4acf-a511-47617328a3e7.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](a1cdab87-43cf-4552-9199-2afe53e7a65a.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](b0319336-aa47-4637-877c-d190a53099f1.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](ba2f0e87-79ff-40a2-ab44-00bc871c975c.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](ba70e78a-d743-4ea4-9e88-d2b83b095814.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](bea7170b-13c9-4110-955e-ac1ab3a43df8.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](e3f77cc6-9b33-4826-b4a9-647f710035f9.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](f49b2c72-55fd-4874-ad2f-afdc19d3baf9.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](fb2a9f7d-263d-4723-9b2d-5cd9e524ea6a.md) · *ft*
+- [Live news updates from May 3: Putin and Macron discuss Ukraine and Mariupol evacuation, Australia’s rate rise triggers bond market volatility](fb424f18-8d58-4a5b-a557-b073ff42f54d.md) · *ft*
+- [FT Crossword: Number 17,084](97ffd40b-f52f-4eff-b21a-39beef69e3b5.md) · *ft*
+- [Politics class: The UK’s next general election hangs on NHS waiting lists](968853f2-fab8-4d1e-b4a6-82dd7771f022.md) · *ft*

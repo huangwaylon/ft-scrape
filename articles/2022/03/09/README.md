@@ -1,8 +1,9 @@
 # 2022-03-09
 
-175 articles · [March 2022](../README.md)
+177 articles · [March 2022](../README.md)
 
 - [Letter: Europe’s leaders have two tasks at Versailles meeting](8cac1c1f-63da-4487-a7bf-0b35523fbb05.md) · *ft*
+- [FT Crossword: Number 17,038](faf6efeb-086f-4333-bf67-e7d96290e138.md) · *ft*
 - [Vladimir Putin keeps world guessing over use of nuclear weapons](07169825-a3ac-4e19-a0d9-59ddbc9d8c55.md) · *ft*
 - [Letter: Priority should be to beef up Nato, not the EU](6d340a60-bebc-43dc-acdf-a54323242c79.md) · *ft*
 - [Letter: A deal on Iran’s stored oil would suit both sides](206a735e-640c-4b8d-9362-adf500c822ab.md) · *ft*
@@ -88,6 +89,7 @@
 - [Will and Testament by Taras Shevchenko — a Ukrainian poem that resonates today](1e227089-e764-4b6d-8610-3075654fca4b.md) · *ft*
 - [Chernobyl fighting stokes Ukraine fears over safety of nuclear sites](c80c0216-def3-4003-a187-d59fd64cafec.md) · *ft*
 - [Collectable whiskies with Prohibition spirit](ac6172a3-a148-4e26-a148-e55de7bc42cc.md) · *ft*
+- [Trouble in Costa Rica’s eco-paradise as homebuyers heat up market](fc58e8ee-0f87-4285-91bc-2d46e1052d61.md) · *ft*
 - [Doom-scrollers, beware the feel-good social media posts in times of war](4127e072-ef9c-4f98-b823-75299c2970fe.md) · *technology*
 - [Chile can set an example again for the developing world](721aa7d7-0aca-4a2c-bba7-3944dbdcefd3.md) · *ft-view*
 - [Citigroup ‘running out of options’ in push to sell Russian bank](894144b6-c785-4fd5-8a3b-76747bc534dc.md) · *ft*

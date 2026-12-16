@@ -1,7 +1,10 @@
 # 2022-03-15
 
-140 articles · [March 2022](../README.md)
+161 articles · [March 2022](../README.md)
 
+- [Letter: How Kissinger got it wrong predicting a ‘civil conflict’](34f6aabb-fa3d-4dbd-8a34-d112d3dc5b24.md) · *ft*
+- [FT Crossword: Number 17,043](6ec4fef5-9abb-40df-9659-eebdcfbde9c5.md) · *ft*
+- [Letter: Justice is blind, but without data so is the court service](4f618c03-55e1-4aca-8849-26208c9b6845.md) · *ft*
 - [Climate group prepares legal action against Shell directors](d7feaa8a-7555-47ae-828b-274527c6f89c.md) · *ft*
 - [Investors in Taiwan seek to hedge against risk of conflict with China](f5c45861-599d-412f-85e7-13f86963f5bb.md) · *markets* (equities)
 - [Four of Hong Kong’s most intriguing heritage hikes](b08da2f9-1292-4346-ada9-531cb13ce1e1.md) · *ft*
@@ -10,15 +13,18 @@
 - [British publishers censor books for western readers to appease China](63cbf209-656f-4f99-9ee3-722755c228ed.md) · *ft*
 - [Letter: A novel job application from an FT letter writer](762903b7-286a-4833-9f8c-090f233fe9d4.md) · *ft*
 - [Letter: Let the crypto platform providers set best practice](331093e4-c073-493c-b19f-72b681fdb386.md) · *ft*
+- [Oil falls below $100 a barrel as China lockdowns threaten demand](2fc9a451-d3f1-4138-92cd-bca8e56e6487.md) · *markets* (equities)
 - [Letter: Leaders require co-ordinated response to beat stagflation](ef7f85f4-72d8-44a3-9d78-43aa9c7d7511.md) · *ft*
 - [Letter: Formula One is in danger of inhibiting innovation](963fb1c9-9e30-4c63-ac01-0146005ae43b.md) · *ft*
 - [Letter: British army reforms must be stopped in their tracks](e2e61237-5d37-47f1-86d4-e58292124f4f.md) · *ft*
 - [The mystery of Sutton Place](0f4685ef-3e8a-420f-928d-a3a479f94813.md) · *ft*
+- [The Soviet pipeline that keeps Europe hooked on Moscow’s oil](865ee6bd-673e-4810-8726-6f7e007d5d0a.md) · *markets*
 - [Stay or sell? Russia’s war shows the difficulties of nuance in responsible investing](01f02bbd-d2b9-4f03-84b7-c44fd0856a6a.md) · *markets*
 - [US visitors wary of Ukraine threaten European travel recovery](8e872df9-20ca-4c83-84ee-51916f85bf99.md) · *ft*
 - [Tim Leissner’s testimony in 1MDB trial shines light on vast fraud](829f619d-7a9c-4c4b-9e1d-82ee8706e085.md) · *ft*
 - [The FT guide to men’s grooming](e6eb2188-4574-4b99-9afd-e59071b0f05a.md) · *ft*
 - [Biden turns to autocrats for oil](2d980c20-f460-415b-a2f1-cc20bc3b56ce.md) · *ft*
+- [Budget to beat the rising cost of living](26eb3876-4545-4690-bf72-c6f51bee985c.md) · *ft*
 - [Market fallout from Ukraine war combines the risks of past crises](db9e3706-84dd-47bc-a943-90d7dfef6abe.md) · *markets*
 - [Serbia under pressure to choose EU as Ukraine war raises stakes for Vucic](45d30dc9-c2c9-48dd-9ce5-5350e7ffc49a.md) · *ft*
 - [Disillusioned Lebanese lose faith with politicians ahead of poll](ebe32abf-522d-40b5-ba8b-e94e25d9bf0e.md) · *ft*
@@ -29,13 +35,17 @@
 - [Will ‘open-source’ vaccines narrow the inequality gap exposed by Covid?](61e1d51e-b415-4161-b157-032e5207ab7f.md) · *ft*
 - [How can I protect the proceeds of my business sale abroad?](b3a1d82a-a7e5-4682-af33-b817d49c597c.md) · *ft*
 - [Chechen ‘wild card’ Ramzan Kadyrov joins Russian war effort](a3d1a964-ad3c-4924-a563-5729e8c93bc2.md) · *ft*
+- [New anti-money laundering standards can also help sanctions find their Russian targets](8dbd6199-4ffc-40c2-b369-6ea40ca68b1d.md) · *ft*
 - [Western leaders must be honest about what it takes to stand up to Putin](aa10a760-ee4f-4c40-8c9c-670004547260.md) · *ft*
 - [Russians bid hasty farewell to Instagram](7da0f4a0-3050-4794-8851-c25ecd562392.md) · *technology*
+- [Liberalism and Its Discontents — Francis Fukuyama on fixing democracy](1c4afa51-ab6b-482f-87ed-46cbefb1a9e6.md) · *ft*
+- [EU regulators rule out ban on bank payouts in response to Ukraine crisis](63b96976-233a-47ec-919a-c1192eb4071e.md) · *markets*
 - [The main currency of NFTs is attention](5c7077d9-0de0-4647-8aa5-0b3f1e3b1b8c.md) · *markets* (technology)
 - [What to expect as Russia warns of historic debt default](9ed033f2-eaa4-4cce-974d-78592a3075af.md) · *markets*
 - [Build wind farms to cut UK reliance on Russian gas imports, says renewables chief](ffc6b372-48d9-49de-b909-1087fbcf5d67.md) · *ft*
 - [Live free or pump gas](d7f6f028-05a5-460b-8af0-a20e6e472e66.md) · *alphaville* (markets)
 - [NCA calls for regulation of crypto mixers used in ‘churning criminal cash’](c6df2b68-a244-4560-9911-88cc1fa61576.md) · *markets* (technology)
+- [Biden turns to autocrats for oil](81e86bc4-2eaf-44da-b60e-1814bea4353f.md) · *ft*
 - [Dance Reflections — important works excitingly revived](7d42272e-7864-42d4-b0ce-244780f1847b.md) · *ft*
 - [Further reading](f909128b-efae-4a7f-901b-39b57ae09e57.md) · *alphaville* (markets)
 - [Banks on alert for Russian reprisal cyber attacks on Swift](a2bdba3b-f1dd-4c9f-a0de-9ffff6e744e4.md) · *technology*
@@ -45,7 +55,9 @@
 - [Nun’s landmark coal mine victory quashed by Australian court](bd201bfe-6501-48ae-b6c3-8a6a1088e24f.md) · *ft*
 - [Warsaw mayor appeals for help with Ukrainian refugees](4945548c-d344-4294-a57b-c15ff651b6f0.md) · *ft*
 - [Indonesian superapp GoTo looks to raise $1.3bn in IPO](02993daa-f3b8-4b1a-9b18-e2cc7a29091c.md) · *markets* (technology)
+- [Eastern European leaders visit Kyiv as Russian shelling continues](34d04786-ab02-4c44-9b47-65c37449422e.md) · *ft*
 - [UK unfilled vacancies hit record as workers leave labour market](60a79b3e-5d94-400c-84c5-a8b812619e2f.md) · *ft*
+- [China warns of retaliation if hit by Russia sanctions fallout](2b46df50-c6ab-4d58-9eef-5d3fb86905b1.md) · *ft*
 - [UK National Lottery awarded to Czech group Allwyn ahead of Camelot](f8cc23ee-2972-4593-a6b2-01b3068c6f56.md) · *ft*
 - [Orsted’s North America chief says $4.4bn wind auction was ‘missed opportunity’](e39f4f86-3986-4ee5-bb33-05e28bb5b433.md) · *ft*
 - [Volkswagen to consider expansion outside Europe if Ukraine war continues](9a9bb642-812d-40a1-b002-7af18e6ec1aa.md) · *ft*
@@ -56,17 +68,22 @@
 - [Roman Abramovich and other oligarchs hit with new EU and UK sanctions](86285e33-da81-4846-bee1-f7eefa44741a.md) · *ft*
 - [Our analysis of BP’s energy outlook](c2ea3970-477c-4d96-a252-214346fa9ab8.md) · *markets*
 - [Posted without comment](ef488b74-db73-478c-99b9-717c4f2db9b4.md) · *alphaville*
+- [Dubai launches privatisation drive with power and water IPO](72df71a5-47e8-46dc-bf9d-1c33f45f53d9.md) · *markets*
 - [Drive to Survive — Netflix’s F1 thrill ride returns but is it good for the sport?](ae690b01-7ee3-4043-bf41-8f0f696a7e3e.md) · *ft*
 - [The gaming industry unites to support Ukraine and boycott Russia](a72482a0-24d9-490b-9af3-5e8c235e05ad.md) · *technology*
+- [Arm to axe up to 1,000 jobs as chip designer prepares for IPO](3ab4b053-4f7b-4dd8-9895-17e8be93afef.md) · *markets* (technology)
 - [Informa shrugs off fresh China lockdowns as it returns to profit](78ff9a38-cd4e-4cb0-b7ba-9fdc85525b04.md) · *ft*
 - [Peabody Energy: soaring commodity prices make headaches of hedges for producers](f954479a-35bf-40f3-87fa-39ef0549692f.md) · *markets* (lex)
+- [Brussels to bring in powers to handicap foreign bids for state contracts](8532ffc0-f064-40e0-b8b2-7841ae9dc281.md) · *ft*
 - [Intel pours €30bn into chip manufacturing in Europe](3f7e4a87-f0c4-469a-b0cf-7bb3570e31f4.md) · *technology*
 - [Want to impoverish oligarchs? GLWT](5e0cda67-1a35-442c-9797-f2922338dbbb.md) · *alphaville*
 - [China stocks: sanctions and lockdowns spell disaster for shares](63d686c3-1f89-4a57-aa22-4b6ad34cdf19.md) · *markets* (equities, lex)
 - [US PPI rose 10% annually in February to keep Fed on track for rate rise](dfe654df-4fd3-4f88-9d8c-e8f05c8624dc.md) · *ft*
 - [HSBC to close tenth of UK branches in favour of online business](65d26f6c-7730-4729-95d1-a3ddcee17637.md) · *ft*
 - [A divided US hangs together on the question of Ukraine](0487b4ec-e6c6-4256-bff2-5499e78a98f2.md) · *ft*
+- [Ninety One chair’s Russia role is a governance failure for City asset manager](6f32fe56-41e2-4f27-b8e9-08b552db05c3.md) · *markets*
 - [Francis Kéré becomes first African architect to win Pritzker Prize](8f1911bb-c82c-4357-886c-2d46b5b3cf2c.md) · *ft*
+- [What Japanese car auctions are signalling on the global economy](7e78c64b-05f6-4013-95b9-8e4ff9049a36.md) · *markets*
 - [Crypto mixers: regulatory clampdown will struggle to keep pace with an agile industry](05eb038c-914e-4ba0-9edb-66da348710a9.md) · *markets* (lex)
 - [Ethereum co-founder hits out at economics of fast-growing Solana blockchain](47279272-db0c-4acc-a65d-677aafaf15e0.md) · *markets* (technology)
 - [Germany’s biggest power supplier warns against axing Russian imports](3d63d1de-2af8-41ba-b579-54b9e2643eb3.md) · *markets*
@@ -83,6 +100,7 @@
 - [The courage of Ukraine’s unlikely wartime leader](3e637a26-b608-4f45-9501-bd64753480c9.md) · *ft-view*
 - [Eli Lilly to halt exports of non-essential medicines to Russia](8268d17e-7291-4bb4-8538-b6934f2d55a4.md) · *ft*
 - [Ukraine war will deliver a ‘severe’ hit to EU growth, Brussels warns](2be6b385-6d96-4745-9c6a-2a835da645e9.md) · *ft*
+- [AMC Entertainment: some shareholders are invested merely for the show](43cad2e0-133a-452b-9d7b-95574287128f.md) · *markets* (lex)
 - [Intel: heavy spending is no guarantee of a return to a leading position](c707c0fc-c7d9-4a02-89f9-6c257453c026.md) · *lex* (technology)
 - [Russian state TV editor fined for video condemning war in Ukraine](bbcf04aa-3169-450a-bbac-dc3cde36c125.md) · *ft*
 - [China risks ‘losing the west’ over Ukraine](076e6c1e-8b13-445c-ad23-7eb2533ea203.md) · *ft-view*
@@ -90,6 +108,7 @@
 - [Holland & Barrett’s owner escapes sanctions despite Russian links](26fa3aa9-d0b3-496a-a1cb-7b8c879b6ba0.md) · *ft*
 - [UK scheme to house Ukraine refugees draws 120,000 offers in 24 hours](c2a2a7e6-9d46-4178-ae25-3fa978250161.md) · *ft*
 - [Calls for reform of England’s libel laws to prevent abuse by wealthy litigants](ae8512d3-663e-4039-ba3e-6de4f8ca5120.md) · *ft*
+- [Stronger UK public finances set to increase pressure on Rishi Sunak](20477fbf-847a-496d-912b-1ed995f21b08.md) · *ft*
 - [Expert review backs keeping rules on ringfencing UK retail banks](18bcf91c-62ea-4aea-9464-004697adeece.md) · *markets*
 - [Delta Air Lines to raise ticket prices in response to higher fuel costs](8854e46b-2e79-433e-b514-566e906e1c8b.md) · *ft*
 - [Sarah Bloom Raskin withdraws nomination for top Fed watchdog role](89b29784-2ce0-43cb-85e7-c55683826a60.md) · *markets*
@@ -106,6 +125,8 @@
 - [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](2efbf299-eaff-4eb9-bdf4-621621c04676.md) · *ft*
 - [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](30c0d2d3-88a6-4fc6-a6e6-b89c9129d797.md) · *ft*
 - [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](34effb67-c950-4c14-80fd-3ed127db84eb.md) · *ft*
+- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](37a5d682-75a9-4eb7-8054-bbbb744287a8.md) · *ft*
+- [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](3800e1ee-d019-4345-aac0-b4dcc5277ddb.md) · *ft*
 - [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](38b607fa-bd9b-4eb2-aa13-0cddd79ff932.md) · *ft*
 - [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](3dfda8f5-f2ce-4079-8ce0-573a682e4e5e.md) · *ft*
 - [Ukraine war news from March 16: Biden calls Putin a ‘war criminal’, US to send Ukraine armed drones](3f21d053-d3e1-4b82-afac-7ac3df97e29b.md) · *ft*

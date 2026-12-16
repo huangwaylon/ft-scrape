@@ -1,6 +1,6 @@
 # 2022-03-23
 
-170 articles · [March 2022](../README.md)
+190 articles · [March 2022](../README.md)
 
 - [Letter: Fed’s postwar yield curve controls may need reviving](8ba7dd35-ca02-431d-9d65-4e3348694213.md) · *ft*
 - [Letter: China’s communist cadres miss the obvious lesson](359a442a-188a-41a2-af93-cad4908eae54.md) · *ft*
@@ -15,6 +15,7 @@
 - [South Korean super app Toss takes on SoftBank-backed Grab in south-east Asia](db718634-b7ef-4cca-a646-05bbd506645f.md) · *markets* (technology)
 - [China-backed Malaysia megacity project struggles to gain momentum](c27bcaf6-770f-4f5b-9712-14faa50efeeb.md) · *ft*
 - [Letter: UK regulator should be more welcoming to crypto groups](bcf40352-fafe-4e81-a67c-88b5eb292794.md) · *ft*
+- [Letter: Lancashire cotton workers saw value in globalisation](7630f461-e100-4411-9500-cbf95d1e0571.md) · *ft*
 - [Letter: A defence attaché despairs at inevitability of conflict](857d2ccd-2853-43ba-b6b9-88e04b42ba93.md) · *ft*
 - [Is it too high risk to leave my UK job?](05c597d3-5e39-43a5-99a0-e0296a098acf.md) · *ft*
 - [Levelling up chief warns inflation will make tackling UK inequalities harder](6f47aae1-d853-4cd9-b53e-87b44c2f7d30.md) · *ft*
@@ -36,13 +37,18 @@
 - [The other Orcel](246581e7-ecf9-4250-aa82-a5b81c55b60e.md) · *ft*
 - [Wirecard: the case against Markus Braun](4901a824-f862-4b7c-8b16-7e1ae088e729.md) · *ft*
 - [The secret psychology of taste, from raw oysters to tequila](b1f641b2-c63d-4d42-a792-84fe28e0bbec.md) · *ft*
+- [How a film about fearless Indian female reporters made it to the Oscars](802a4423-1f7a-499f-b0e8-a556e6a00c70.md) · *ft*
 - [Surge into plastic recycling by chemicals and oil groups meets pushback](901c78e6-b4d0-467c-ab87-6fc44c8a004c.md) · *markets*
 - [EU warned to avoid fight for gas deals in rush to replace Russian supplies](b67b7c97-560b-49fd-8cdd-77e802fdf190.md) · *markets*
 - [Why ‘shrinkflation’ means you are paying the same for less](042af8db-a201-4d9d-9f61-cc783be0d725.md) · *ft*
 - [Dispatch from Kyiv](48676f10-e6f5-442a-b2f2-26e944101d0d.md) · *ft*
 - [Hearing out the China bulls](3b2b7050-58c2-4777-a4a5-df6a8c41318e.md) · *unhedged*
+- [EU floats joint gas purchasing as way out of crisis](7b979a43-29be-4248-a1c2-8c311244e529.md) · *ft*
 - [Evergrande bondholders threaten to sue after being blindsided by $2bn claim](4bc5fe50-75a4-4069-b40d-e140a844157c.md) · *ft*
 - [World’s top women’s tennis player Ashleigh Barty quits, saying she is ‘spent’](dd77305c-099c-4b56-b193-c1e9d08d1248.md) · *ft*
+- [UK inflation accelerates to 30-year high of 6.2%](6982f7d7-0c8f-434f-b370-7644a0bb4b5e.md) · *ft*
+- [Nato to provide Ukraine with defences against chemical and nuclear weapons](66c2d54a-98bf-480d-a07c-ccfb955425af.md) · *ft*
+- [Ukraine war to have ‘long-term impact’ on chip industry](777504cb-bae8-4180-812d-06d5a73d2548.md) · *technology*
 - [Further reading](b1740d0f-72e6-4fa8-ae7e-c66a3e287efc.md) · *alphaville*
 - [US and European stocks fall as traders weigh monetary policy direction](7c50ffa9-1a78-4d77-9b68-1dcebb1efe08.md) · *markets* (equities)
 - [Taliban reverse decision to allow girls to attend secondary school in Afghanistan](c7208e78-84a3-47e8-a9da-9e714cc509d7.md) · *ft*
@@ -57,6 +63,8 @@
 - [UK Spring Statement updates from March 23: Sunak cuts fuel duty and promises lower income tax](47eb6767-8d4a-47dd-8e39-d3252aac99be.md) · *ft*
 - [UK Spring Statement updates from March 23: Sunak cuts fuel duty and promises lower income tax](48e32c82-8b83-437f-b278-304a27bf7c13.md) · *ft*
 - [UK Spring Statement updates from March 23: Sunak cuts fuel duty and promises lower income tax](52a31f15-adee-49c6-9111-db18db903fb5.md) · *ft*
+- [UK Spring Statement updates from March 23: Sunak cuts fuel duty and promises lower income tax](6289f0ea-ce09-4ffa-9483-58226d89017c.md) · *ft*
+- [UK Spring Statement updates from March 23: Sunak cuts fuel duty and promises lower income tax](72ee719b-fcf1-4a14-8866-0ac3dcdd196e.md) · *ft*
 - [UK Spring Statement updates from March 23: Sunak cuts fuel duty and promises lower income tax](8054a458-9009-4224-b90a-59560eb29871.md) · *ft*
 - [UK Spring Statement updates from March 23: Sunak cuts fuel duty and promises lower income tax](906ac7dd-af1e-49da-9267-b93d93b7a00b.md) · *ft*
 - [UK Spring Statement updates from March 23: Sunak cuts fuel duty and promises lower income tax](9b7b52e5-c0dc-4b02-ac04-9c51a05d1bbf.md) · *ft*
@@ -78,6 +86,8 @@
 - [Olaf Scholz warns immediate Russian energy ban would trigger recession in Europe](c95634ad-e01a-4af5-b7e8-4616618b7431.md) · *ft*
 - [Trafigura’s finance chief warns of commodity industry stress](264173c2-794e-423b-b345-60868265d92b.md) · *markets*
 - [The Lex Newsletter: UK needs to stop money launderers hiding in plain sight](46eb3935-f81e-4913-9249-af150f898615.md) · *lex*
+- [Japan’s regulator calls for indictment of top brokerage and traders](7c4ba97b-5898-4385-aba7-97645732f133.md) · *ft*
+- [Activist shareholders battle Toshiba in critical vote on company’s future](7a544253-f46e-4b7a-8d9d-883a7181e7dd.md) · *ft*
 - [Photographer Dayanita Singh: ‘I don’t like the way art gets frozen in a gallery’](fb12bb3d-9d21-42ea-b626-e409daac87dd.md) · *ft*
 - [US activist urges TP ICAP to sell](eda6edd3-f51a-4e7a-8450-2d7be455a755.md) · *ft*
 - [We should not abandon Russian citizens to a culture of brutality](e0da5dc1-0e68-4156-9153-d7f501be487a.md) · *ft*
@@ -101,15 +111,20 @@
 - [A more appealing Ealing: can Crossrail enliven the ‘Queen of the Suburbs’?](58341eb3-a5de-4ebd-846c-c100e8696e02.md) · *ft*
 - [Nato to discuss extending Jens Stoltenberg’s term as secretary-general](213f2a0f-b666-4138-b31f-76886178f5bc.md) · *ft*
 - [Businesses attack UK chancellor over ‘sticking plaster’ support as costs soar](ab37f052-452e-4751-85e8-774b0b122d2f.md) · *ft*
+- [Russia to switch gas invoicing to roubles for European buyers](75fe861a-65bc-4248-9da5-9b5a88897a50.md) · *markets*
 - [My gothic revival](7d118e8d-0a2e-4b60-828c-d2781e818ec4.md) · *ft*
+- [Cypriot bank RCB to close retail business in wake of Ukraine war](6e0224d3-280a-4c9e-9647-31dbab98ef76.md) · *ft*
 - [Ruth Wilson shines in a beautiful, flawed revival of The Human Voice](47660408-3e0a-4547-9755-c9a9b3041dfc.md) · *ft*
+- [UK chancellor promises tax cuts for business investment](70d20c77-66b4-4bab-a49f-6f197fe32e7c.md) · *ft*
 - [Bond markets in historic downturn as central banks battle inflation](40237918-8153-4ade-af3d-f4f1de724de8.md) · *markets* (equities)
 - [Tensions intensify at Generali as rival CEO candidate suspended](2665a524-8b62-4feb-84b7-4faffb0911b4.md) · *ft*
 - [‘Low tax’ Rishi Sunak struggles with ratings deflation](350c1bc2-c1db-4e6c-bccc-221eac30fb7b.md) · *ft*
 - [Sunak tries to restore his fortunes with help for Tory targets](cfed9831-f63b-44aa-8a10-9f101bb1d9c0.md) · *ft*
 - [Apple buys UK fintech start-up Credit Kudos](26d3c862-ef06-4b53-865b-57d675f13827.md) · *markets* (technology)
+- [Tax cut a sign of Sunak’s grim political and economic situation](55d8f6c4-5bce-4a1f-81e8-440ec17607e4.md) · *ft*
 - [UK capital allowances: Sunak seeks tax system overhaul to boost business investment](f3adde74-e1cc-4078-bca2-2686287e1d95.md) · *lex*
 - [Major Russian pipeline fully halts oil exports, sending crude prices higher](9d6fe3e6-597f-4089-a553-3f8a0edc18e8.md) · *markets*
+- [Rishi Sunak sets up war chest for pre-election UK tax cut](826d6b5a-009b-4662-ae7c-6beaa8091314.md) · *martin-wolf*
 - [Rishi Sunak’s very political Spring Statement](c0c8b0ed-efa5-4c53-bedf-0868b6443086.md) · *ft-view*
 - [Boston Consulting Group sues GameStop claiming $30mn in unpaid fees](f77d1ddb-32d3-4e28-ae1e-27f7938f25b0.md) · *markets* (equities, technology)
 - [Rishi Sunak fails to address the hit to living standards](c1f556de-b8e9-400f-a557-c9e8f32461b5.md) · *martin-wolf*
@@ -120,14 +135,17 @@
 - [Madeleine Albright, first woman to serve as US secretary of state, dies aged 84](670e92be-52d5-462a-984f-60e5b127cc83.md) · *ft*
 - [Britain’s poorest left to bear brunt of squeeze on cost of living](df46962a-f7b0-44fb-85ee-e46ee8eea087.md) · *ft*
 - [England’s hospitals and schools warn of cuts after Sunak snub](23511793-df6e-4ec4-b412-cd70edf7da68.md) · *ft*
+- [Sunak serves up weak sauce for business](806b0d17-8083-479c-95b9-bb9681c68380.md) · *ft*
 - [US formally determines Russia has committed war crimes in Ukraine](c946f33b-636d-47bb-8248-a1868ae5ce38.md) · *ft*
 - [Sunak’s cost of living measures fail to impress in Leicester](c041350e-5822-4c58-9d78-ea256629f20c.md) · *ft*
+- [Egypt asks for IMF support to help it weather Ukraine crisis](8d91db0f-8b8d-4184-b81f-0adca85ca692.md) · *markets*
 - [Chelsea FC to be allowed £30mn cash injection from parent company](c5c50dde-d601-4ca0-9a69-d33a23a2a01f.md) · *ft*
 - [Instacart to build micro-warehouses in push to regain delivery edge](ea6960b0-f163-41aa-99ff-b25e38ae6fb1.md) · *technology*
 - [FirstFT: Zelensky pleads for more western weapons ahead of Nato summit](a3d97c4e-f80d-43f4-9419-ba276e4bd08f.md) · *equities*
 - [Madeleine Albright, US secretary of state, 1937-2022](368fcee5-407e-4e34-a81c-50291a57c94e.md) · *ft*
 - [Credit Suisse loses case over banker who stole from billionaire clients](dbc5af3c-12ae-41be-9259-39ff00f93dce.md) · *ft*
 - [Renault suspends Russia business and looks at options for AvtoVaz stake](1e87cfc9-08da-4fd4-9378-6c6cf16da5f7.md) · *ft*
+- [Adobe: Russian losses must be offset by rising prices](62ff91ee-df6c-4d2a-9cf0-9a3af57a5785.md) · *lex* (technology)
 - [Ukraine war news from March 24: Biden warns on chemical weapons, G7 cracks down on Russia’s ability to sell gold](04c76d58-c409-4678-a7b0-ee24ddd699b6.md) · *ft*
 - [Ukraine war news from March 24: Biden warns on chemical weapons, G7 cracks down on Russia’s ability to sell gold](0c3227be-bcfd-4e7e-bdfb-2c077157876d.md) · *ft*
 - [Ukraine war news from March 24: Biden warns on chemical weapons, G7 cracks down on Russia’s ability to sell gold](125d9f66-ae68-498c-925b-e64e84459758.md) · *ft*
@@ -141,6 +159,7 @@
 - [Ukraine war news from March 24: Biden warns on chemical weapons, G7 cracks down on Russia’s ability to sell gold](3cab2ac0-20aa-4264-a1c0-b8b9cf793339.md) · *ft*
 - [Ukraine war news from March 24: Biden warns on chemical weapons, G7 cracks down on Russia’s ability to sell gold](42b1920c-6f34-439d-8e52-4f5872cd47b8.md) · *ft*
 - [Ukraine war news from March 24: Biden warns on chemical weapons, G7 cracks down on Russia’s ability to sell gold](44684fff-0e93-4473-a96a-a0a568338efd.md) · *ft*
+- [Ukraine war news from March 24: Biden warns on chemical weapons, G7 cracks down on Russia’s ability to sell gold](4505f9f1-d279-4ec6-ab90-d667eed42c3f.md) · *ft*
 - [Ukraine war news from March 24: Biden warns on chemical weapons, G7 cracks down on Russia’s ability to sell gold](4c86c08c-5815-4896-943a-e2954b976533.md) · *ft*
 - [Ukraine war news from March 24: Biden warns on chemical weapons, G7 cracks down on Russia’s ability to sell gold](5f7fd455-0875-4e25-9fd3-d6dec461067f.md) · *ft*
 - [Ukraine war news from March 24: Biden warns on chemical weapons, G7 cracks down on Russia’s ability to sell gold](61f0be73-8dc2-4950-bf8e-5a9320b00658.md) · *ft*
@@ -148,6 +167,7 @@
 - [Ukraine war news from March 24: Biden warns on chemical weapons, G7 cracks down on Russia’s ability to sell gold](70b54150-1f31-44dc-8e1b-dbf9ccc3387c.md) · *ft*
 - [Ukraine war news from March 24: Biden warns on chemical weapons, G7 cracks down on Russia’s ability to sell gold](7e564d32-c368-467b-816c-43bc38ff3453.md) · *ft*
 - [Ukraine war news from March 24: Biden warns on chemical weapons, G7 cracks down on Russia’s ability to sell gold](8a85ba8f-f045-40c1-8d81-1aa53cb2ea31.md) · *ft*
+- [Ukraine war news from March 24: Biden warns on chemical weapons, G7 cracks down on Russia’s ability to sell gold](8b5a3daa-7c5e-4fd1-bbf6-9aadb9ba7218.md) · *ft*
 - [Ukraine war news from March 24: Biden warns on chemical weapons, G7 cracks down on Russia’s ability to sell gold](8e14f849-457c-40b6-84a4-713af2d8c23c.md) · *ft*
 - [Ukraine war news from March 24: Biden warns on chemical weapons, G7 cracks down on Russia’s ability to sell gold](8eaf7960-f696-4a70-af92-1d239196c19a.md) · *ft*
 - [Ukraine war news from March 24: Biden warns on chemical weapons, G7 cracks down on Russia’s ability to sell gold](905b1c55-8751-462f-895a-21a19f9a4768.md) · *ft*

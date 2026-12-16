@@ -1,6 +1,6 @@
 # 2022-03-10
 
-161 articles · [March 2022](../README.md)
+163 articles · [March 2022](../README.md)
 
 - [Europe awash with colours of Ukraine in face of Putin invasion](6002bea0-9811-440c-b63b-c84689a7b397.md) · *ft*
 - [FT Crossword: Number 17,039](4cae76ae-a959-468e-ada9-94b53a409539.md) · *ft*
@@ -75,6 +75,7 @@
 - [Toshiba’s biggest shareholder comes out against plan to split company in two](d1494a86-7f3a-4508-a4ff-a51953cd333d.md) · *ft*
 - [Priti Patel simplifies UK’s Ukraine family refugee scheme](b8474b69-75e0-4da1-b25a-7f7944a65564.md) · *ft*
 - [Funding Circle exits peer-to-peer lending for retail investors](6bab1a76-8ad8-4165-b812-1d817d2c5970.md) · *ft*
+- [Chelsea plunged into crisis as UK imposes sanctions on Roman Abramovich](0e9ba503-3815-4643-b672-8c958109a3de.md) · *ft*
 - [It’s time to nationalise Chelsea FC](499013d3-4dfc-43b4-bff5-205209053f2b.md) · *ft*
 - [Big Tech raises its bets on chips](4db69e3c-c901-4776-970e-c57e99f71aba.md) · *technology*
 - [Nickel/LME: damages to credibility bigger than margin call losses](28a62f18-b25f-48fc-ad45-dc89c6ee7207.md) · *markets* (lex)
@@ -110,6 +111,7 @@
 - [MPs demand proof education catch-up scheme for England is working](c63520c3-9282-41e4-8088-4c01872cef60.md) · *ft*
 - [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](02a13174-a071-451a-91d2-8180eac63ffe.md) · *ft*
 - [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](05003142-f622-44ae-89cb-854c60007149.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](07077515-08a9-406e-bb13-b519567f5764.md) · *ft*
 - [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](0737ff8e-2e55-47a9-a5e0-b97a8980fb48.md) · *ft*
 - [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](0f9e9764-1f95-4527-b91a-3d814387064f.md) · *ft*
 - [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](136a1500-1642-4bdf-869f-589c9e05ac6d.md) · *ft*

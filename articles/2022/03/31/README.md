@@ -1,12 +1,14 @@
 # 2022-03-31
 
-131 articles · [March 2022](../README.md)
+144 articles · [March 2022](../README.md)
 
 - [Letter: Any trial would easily establish Russian guilt](1fe9e053-46ff-456b-ac82-5342d93c797a.md) · *ft*
 - [Letter: Finding a single point of failure in GPS signal](c033750a-8880-4ead-a57d-c117c982a638.md) · *ft*
 - [Letter: Foreign reserves are best held as commodities](fbb1be76-a5d6-4829-97e6-0b08ff1747aa.md) · *ft*
 - [Huawei faces dilemma over Russia links that risk further US sanctions](3c3c1db5-21d5-45e7-85a8-d5d25cc9ad7b.md) · *technology*
+- [Will Smith faces possible suspension from Academy after Oscar slap](cf0f0dee-571e-4c8e-819b-c6e1824e4b87.md) · *ft*
 - [Letter: Could fertiliser prices really be inflationary?](b551624a-79a1-4894-8243-282311e8d36f.md) · *ft*
+- [Letter: West should look at its own violation of the law](d74eea6e-d9a5-4c9d-a5bf-6204ab816253.md) · *ft*
 - [Joe Biden set to announce biggest ever release of US oil reserves](c1440a89-5575-4ccb-9dbd-293dab8a4048.md) · *markets*
 - [Breakfast, lunch and dinner… Why Tiffany’s is hungry for more](d9572159-989f-43d1-8629-5ec7f2a8ee0a.md) · *ft*
 - [Letter: Hong Kongers feel the strain of strict Covid rules](ece85983-7ca4-4886-af89-9b7ee6486e3b.md) · *ft*
@@ -30,6 +32,7 @@
 - [21 days in Ukraine: a diary](391232c8-b05c-480f-a189-4e9e21d1bd4a.md) · *ft*
 - [China ETF investors endure ‘dark’ month as macro factors take over](8468a49f-0086-438c-bfa0-145fdc61c038.md) · *markets* (equities)
 - [Europe’s workers face bigger squeeze from real wage cuts](ed477fe9-46fa-43d0-b315-4170763261c2.md) · *ft*
+- [What happens at SoftBank . . . ends up in DD](005574bc-1702-4da4-8ae3-6c569e7d0672.md) · *technology*
 - [Russia squeezes Germany over gas](299cf320-0a64-44e1-8e2c-e6c5e7c9248a.md) · *ft*
 - [Putin and his entourage](764a455b-5592-46c3-b16f-41ba09a8ac4a.md) · *ft*
 - [Russia squeezes Germany over gas](56fdb119-b437-44e1-a5e2-6f139d61155e.md) · *ft*
@@ -57,11 +60,15 @@
 - [A £33 omelette? At the Hand and Flowers in Marlow, it’s worth it](cc0ca460-e1ba-47cb-9262-f87f59160aae.md) · *ft*
 - [Biden, Putin and the danger of Versailles](afce4687-08f8-4018-a2d4-3c8940eaa19a.md) · *ft*
 - [BNY offers to swap overseas shares in Russian groups with local stocks](14376f35-901c-4c4e-8c05-f11104e19d24.md) · *markets*
+- [UK house prices rise at fastest pace in 18 years](e5b51a05-db58-4e61-8de1-602465b942e0.md) · *ft*
 - [Natural language processing: when chatbots rule the world](f7c5dffc-5382-43eb-8072-8ea1c5b7d491.md) · *lex* (technology)
+- [Russian sanctions: start-ups feel the freeze](d3e7e101-99ec-4d76-8dcb-2dd9885cf434.md) · *lex* (technology)
 - [The Candy House by Jennifer Egan — a stylish follow-up to the Goon Squad](e092aed0-afcf-42b9-adc6-fd7db2b98adc.md) · *ft*
 - [The investigation that threatens to sink US solar](cb81f579-29c1-4836-a047-6d78404dd66a.md) · *markets*
 - [Holland & Barrett makes delayed loan payment after sanctions assurances](4acfbff2-92bf-44f6-a3fa-5a383fd5b322.md) · *ft*
 - [Turkish prosecutor asks court to transfer Khashoggi case to Saudi Arabia](2d56d39d-e1c0-4397-997f-d0c6728d8d3d.md) · *ft*
+- [ESG: investors must stop trying to do the right thing for the wrong reasons](f4f884b7-feb5-4552-978a-6bc70030279e.md) · *markets* (lex)
+- [CNOOC/China oil: asset sales and dividends will add to gains](cc3b741e-69c0-43b8-b101-99906c713a3b.md) · *markets* (lex)
 - [Tunisia’s political crisis worsens as president dissolves parliament](72f58982-3e44-4ec8-b087-51a50dc0813c.md) · *ft*
 - [Randstad axed from government’s flagship Covid catch-up scheme](71c3d2fb-7a5b-42fa-b1af-c0bd47166107.md) · *ft*
 - [Kyōsai at the Royal Academy — meet Japan’s drunken demon painter](04925ea5-ed10-4608-b0bb-37f77092408c.md) · *ft*
@@ -79,9 +86,11 @@
 - [Supply chain crises force corporate America into a ‘what if’ mindset](ee4704b9-debb-4526-b337-cc883be91994.md) · *gillian-tett*
 - [Djeco Group: the US Treasury reveals all](7ff5d2c0-44d8-45b6-9ce5-0d2e7bb20f3c.md) · *alphaville*
 - [How vintage scooters got the market in a buzz](5ed5fdf5-ad41-49e1-99e1-f6874f167475.md) · *ft*
+- [Kaufmann and Damrau luxuriate in Lieder and the LPO launches SoundState festival](8f5706a3-6f0b-4f00-8790-563fb4dca428.md) · *ft*
 - [Animalistic crime caper The Bad Guys delivers rapid-fire gags](256fbda7-2bfa-4776-b600-3a83e8751a33.md) · *ft*
 - [Ruth Wilson succumbs to erotic obsession in the woozy True Things](4edc5853-d246-4400-a472-8a2662a8e638.md) · *ft*
 - [Morbius review — vampiric Marvel movie is a bloody mess](f73de176-f3a6-44c3-84fe-28904ab31e67.md) · *ft*
+- [UK or EU law? Time to decide](82dabc0f-80e9-40af-b322-ce8c8cd97173.md) · *ft*
 - [Morale falling among Russian troops in Ukraine, says British military chief](8dec0226-bef9-40c9-88e1-7894e88f6be2.md) · *ft*
 - [China’s Indo-Pacific fears show need for diplomacy](1abd8d31-fad3-43a9-81cc-6654a0adcbba.md) · *ft-view*
 - [Spacs: after the boom come the lawsuits](18bd5988-30e5-4603-922e-74c1e0cb1960.md) · *lex* (technology)
@@ -93,6 +102,7 @@
 - [Capitol Hill’s crypto caucus](4d479c34-e616-4635-a763-0341e38f3077.md) · *markets* (technology)
 - [Centrist Sérgio Moro pulls out of Brazil’s polarised presidential race](4aa571ca-5009-4825-baa3-258299d5c23f.md) · *ft*
 - [Hong Kong, Singapore investors tread carefully on Spac listings](620945a2-301f-44bc-9096-a8317a4b4a5e.md) · *markets*
+- [FirstFT: Historic oil release pushes prices lower](ff54687a-f6ea-4bdf-8933-1aadb470e1ed.md) · *gillian-tett*
 - [Amazon workers in Staten Island vote to form first US union](7c9fe555-6ac7-47ff-bff2-877a43b0b871.md) · *technology*
 - [FT Crossword: Number 17,058](3e0dec6d-6fa4-41fa-829c-270c92b46149.md) · *ft*
 - [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](1c016350-effb-4ad3-9252-2fc64601a9f6.md) · *ft*
@@ -128,8 +138,11 @@
 - [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](b88142b6-7d25-49a7-9d89-84dfbe6676a8.md) · *ft*
 - [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](bc1b2889-4e7d-4216-9787-2a190a364aa1.md) · *ft*
 - [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](be9fc130-d959-4277-b807-bb4ed6514a2d.md) · *ft*
+- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](c8c478ab-0ed1-4681-a836-0afb7802cbc6.md) · *ft*
 - [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](cba30f40-c016-42ef-8f96-b7ff6c78688c.md) · *ft*
+- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](d6a9f48a-6f5d-4040-876a-f7f01a1dd4f7.md) · *ft*
 - [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](e2aaeec2-845e-4c02-8b3f-8018ab70623c.md) · *ft*
 - [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](e341310b-c766-412c-a51a-be5e9559b10a.md) · *ft*
 - [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](ebaaf050-f2d8-4fe5-beee-02a81ab82fd3.md) · *ft*
 - [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](ede335fd-8114-49aa-a2b1-0f052f2307c8.md) · *ft*
+- [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](f1059f6a-7800-4afe-9cd2-8a849603beaa.md) · *ft*
