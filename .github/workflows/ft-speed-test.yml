@@ -20,7 +20,11 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        args: ['trace 3', 'block BLOCK 3', 'parallel 2 10', 'parallel 4 12']
+        include:
+          - { args: 'trace 3', header: navigate, noext: '0' }
+          - { args: 'trace 3', header: navigate, noext: '1' }
+          - { args: 'trace 3', header: extra, noext: '1' }
+          - { args: 'parallel 4 12', header: navigate, noext: '0' }
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
@@ -28,8 +32,10 @@ jobs:
       - uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
         with:
           node-version: 22
-      - name: ${{ matrix.args }}
+      - name: ${{ matrix.args }} (headers ${{ matrix.header }}, no-extension ${{ matrix.noext }})
         env:
+          HEADER_MODE: ${{ matrix.header }}
+          FT_NO_EXTENSION: ${{ matrix.noext }}
           FT_BROWSER_BIN: /usr/bin/google-chrome
           FT_PROFILE_DIR: /tmp/ft-test-profile
           ARGS: ${{ matrix.args }}

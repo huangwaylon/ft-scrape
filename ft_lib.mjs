@@ -213,7 +213,13 @@ export const disposeContext = (cdp, browserContextId) =>
 // opts.browserContextId: open the tab in this (caller-owned) context.
 // opts.freshContext: create a throwaway context for this one call (= 'attempt' mode).
 // opts.blockedUrls: Network.setBlockedURLs patterns (e.g. a hanging challenge sub-request).
-export async function fetchArticle(cdp, url, { spoofHeaders = false, freshContext = false, browserContextId: ctxIn, blockedUrls } = {}) {
+// opts.headerMode (with spoofHeaders):
+//  'extra'    - Network.setExtraHTTPHeaders: Referer+Cookie forced onto EVERY request,
+//               incl. Cloudflare's cross-site Turnstile iframe, which Chrome then cancels
+//               (net::ERR_BLOCKED_BY_CLIENT): the challenge stalls ~45s (CI trace 2026-12-16)
+//  'navigate' - Referer only on our navigation (Page.navigate referrer), consent as a
+//               real cookie; the challenge's own requests go out untouched
+export async function fetchArticle(cdp, url, { spoofHeaders = false, freshContext = false, browserContextId: ctxIn, blockedUrls, headerMode = 'extra' } = {}) {
   const ownCtx = !ctxIn && freshContext ? await newContext(cdp) : undefined;
   const browserContextId = ctxIn ?? ownCtx;
   let targetId, s;
@@ -226,16 +232,20 @@ export async function fetchArticle(cdp, url, { spoofHeaders = false, freshContex
       // Extension-free header spoof (Chrome ignores the DNR rules; Brave doesn't).
       await cdp.send('Network.enable', {}, s);
       await cdp.send('Network.setUserAgentOverride', { userAgent: 'Twitterbot/1.0' }, s);
-      await cdp.send('Network.setExtraHTTPHeaders', {
-        headers: { 'Referer': 'https://twitter.com', 'Cookie': 'FTCookieConsentGDPR=true' },
-      }, s);
+      if (headerMode === 'navigate') {
+        await cdp.send('Network.setCookie', { name: 'FTCookieConsentGDPR', value: 'true', domain: '.ft.com', path: '/', secure: true }, s);
+      } else {
+        await cdp.send('Network.setExtraHTTPHeaders', {
+          headers: { 'Referer': 'https://twitter.com', 'Cookie': 'FTCookieConsentGDPR=true' },
+        }, s);
+      }
     }
     if (blockedUrls?.length) {
       await cdp.send('Network.enable', {}, s);
       await cdp.send('Network.setBlockedURLs', { urls: blockedUrls }, s);
     }
     const t0 = Date.now();
-    const nav = await cdp.send('Page.navigate', { url }, s);
+    const nav = await cdp.send('Page.navigate', { url, ...(spoofHeaders && headerMode === 'navigate' ? { referrer: 'https://twitter.com/' } : {}) }, s);
     if (nav?.errorText) throw new Error(`navigation failed: ${nav.errorText}`);
 
     // One 1s polling loop, no wait for the load event (ads/trackers delay it
@@ -299,7 +309,7 @@ const fmtTiming = (t) => !t ? '?' : `${(t.totalMs / 1000).toFixed(1)}s`
 export async function fetchArticleWithRetry(cdp, url, attempts = 3, opts = {}) {
   const mode = opts.contextMode ?? (opts.freshContext ? 'attempt' : 'article');
   if (!CONTEXT_MODES.includes(mode)) throw new Error(`bad contextMode ${mode}`);
-  const fetchOpts = { spoofHeaders: opts.spoofHeaders, freshContext: mode === 'attempt', blockedUrls: opts.blockedUrls };
+  const fetchOpts = { spoofHeaders: opts.spoofHeaders, freshContext: mode === 'attempt', blockedUrls: opts.blockedUrls, headerMode: opts.headerMode };
   let ctx = null; // 'article' mode: one context for all of this article's attempts
   let last = 'unknown';
   try {

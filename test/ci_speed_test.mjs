@@ -11,6 +11,8 @@ import { join } from 'node:path';
 import { articleStatus, CDP, ensureBrave, fetchArticle, fetchArticleWithRetry, HERE, newContext, disposeContext, sleep } from '../ft_lib.mjs';
 
 const [what, a1, a2] = process.argv.slice(2);
+const headerMode = process.env.HEADER_MODE ?? 'extra';
+console.log(`headerMode=${headerMode} extension=${process.env.FT_NO_EXTENSION === '1' ? 'off' : 'on'}`);
 const cdp = new CDP(await ensureBrave({ port: 9222 }));
 await cdp.open();
 
@@ -43,7 +45,7 @@ async function traced(slug, blocked) {
   const ctx = await newContext(cdp);
   try {
     // attempt 1 (the challenged one), traced; blocking happens via a pre-created tab hook below
-    const res = await fetchArticle(cdp, `https://www.ft.com/content/${slug}`, { spoofHeaders: true, browserContextId: ctx, blockedUrls: blocked });
+    const res = await fetchArticle(cdp, `https://www.ft.com/content/${slug}`, { spoofHeaders: true, browserContextId: ctx, blockedUrls: blocked, headerMode });
     const tEnd = Math.max(...[...reqs.values()].map((r) => r.end ?? r.start));
     console.log(`TRACE ${slug} total=${(res.timing.totalMs / 1000).toFixed(1)}s ready=${res.timing.readyMs} challenge=${res.challengeSeen} paras=${res.article?.paragraphCount ?? 0} requests=${reqs.size} navs=${navs.map(short).join(' > ')}`);
     const rows = [...reqs.values()].map((r) => ({ ...r, s: r.start - t0, d: (r.end ?? tEnd) - r.start }));
@@ -56,8 +58,9 @@ async function traced(slug, blocked) {
     const starts = rows.map((r) => r.s);
     for (let i = 1; i < starts.length; i++) if (starts[i] - starts[i - 1] > 3) console.log(`  GAP ${starts[i - 1].toFixed(1)}s -> ${starts[i].toFixed(1)}s (no new requests)`);
     // the retry, untraced, to confirm the jar passes
-    const r2 = await fetchArticle(cdp, `https://www.ft.com/content/${slug}`, { spoofHeaders: true, browserContextId: ctx });
-    console.log(`  retry: ${(r2.timing.totalMs / 1000).toFixed(1)}s paras=${r2.article?.paragraphCount ?? 0} challenge=${r2.challengeSeen}`);
+    const r2 = await fetchArticle(cdp, `https://www.ft.com/content/${slug}`, { spoofHeaders: true, browserContextId: ctx, headerMode });
+    console.log(`  retry: ${(r2.timing.totalMs / 1000).toFixed(1)}s paras=${r2.article?.paragraphCount ?? 0} truncated=${r2.article?.truncated} barrier=${r2.article?.barrier} challenge=${r2.challengeSeen}`);
+    console.log(`  attempt1: paras=${res.article?.paragraphCount ?? 0} truncated=${res.article?.truncated} barrier=${res.article?.barrier}`);
   } finally { off(); await disposeContext(cdp, ctx); }
 }
 
@@ -75,7 +78,7 @@ if (what === 'parallel') {
     await sleep(w * 3000); // stagger starts
     while (queue.length) {
       const slug = queue.shift(); const t = Date.now();
-      const res = await fetchArticleWithRetry(cdp, `https://www.ft.com/content/${slug}`, 3, { spoofHeaders: true, contextMode: 'article' });
+      const res = await fetchArticleWithRetry(cdp, `https://www.ft.com/content/${slug}`, 3, { spoofHeaders: true, contextMode: 'article', headerMode });
       const st = articleStatus(res);
       results.push(st);
       console.log(`[w${w}] ${st} attempt=${res.attempt ?? '-'} ${Math.round((Date.now() - t) / 1000)}s`);
