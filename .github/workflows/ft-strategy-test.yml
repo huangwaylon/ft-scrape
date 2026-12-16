@@ -1,0 +1,56 @@
+# FT strategy test: which Cloudflare cookie-jar strategy works on GitHub
+# runners (test/ci_strategy_test.mjs), plus stream-cap and search probes for
+# index discovery. One runner per strategy. Logs counts/titles only.
+name: FT strategy test
+
+on:
+  workflow_dispatch:
+    inputs:
+      n:
+        description: 'Articles per strategy'
+        default: '8'
+
+permissions:
+  contents: read
+
+jobs:
+  articles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [shared, article, attempt]
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
+        with:
+          node-version: 22
+      - name: Articles (${{ matrix.mode }})
+        env:
+          FT_BROWSER_BIN: /usr/bin/google-chrome
+          FT_PROFILE_DIR: /tmp/ft-test-profile
+        run: xvfb-run -a node test/ci_strategy_test.mjs articles ${{ matrix.mode }} ${{ inputs.n || '8' }}
+
+  streams:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [shared, fresh]
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
+        with:
+          node-version: 22
+      - name: Streams + search (${{ matrix.mode }})
+        env:
+          FT_BROWSER_BIN: /usr/bin/google-chrome
+          FT_PROFILE_DIR: /tmp/ft-test-profile
+          FT_NO_EXTENSION: '1'
+        run: xvfb-run -a node test/ci_strategy_test.mjs streams ${{ matrix.mode }}

@@ -189,14 +189,32 @@ export const EXTRACT_JS = `(() => {
 const CHALLENGE_RE = /security verification|just a moment|attention required/i;
 const FETCH_DEADLINE_MS = 75000; // per attempt: challenge + hydration
 const SHELL_GRACE_MS = 10000;    // page ready but no body for this long -> empty shell
+// After a Cloudflare challenge the swapped-in document is an empty shell that
+// never hydrates (CI, 2026-12-15); the *next* navigation in the same cookie jar
+// passes in ~4s. So don't wait long on a post-challenge shell.
+const SHELL_GRACE_AFTER_CHALLENGE_MS = 3000;
 
-export async function fetchArticle(cdp, url, { spoofHeaders = false, freshContext = false } = {}) {
-  // freshContext: a throwaway incognito-style browser context (own cookie
-  // jar) per fetch. Cloudflare lets a clean jar's first navigation straight
-  // through but challenges (~60s) most later ones from the same jar.
-  const browserContextId = freshContext
-    ? (await cdp.send('Target.createBrowserContext', { disposeOnDetach: true })).browserContextId
-    : undefined;
+// Cookie-jar strategy for article fetches (fetchArticleWithRetry opts.contextMode):
+//  'shared'  - the browser's default context (one jar for the whole run)
+//  'article' - a throwaway context per article, reused across its retries, so the
+//              cf_clearance earned by a challenged attempt carries to the retry
+//  'attempt' - a throwaway context per attempt. Fast locally (a clean jar's first
+//              navigation is rarely challenged) but on CI every attempt was
+//              challenged and the clearance was thrown away with the context:
+//              ~90% failures (2026-12-15 14:00-00:47 UTC). Don't use on CI.
+export const CONTEXT_MODES = ['shared', 'article', 'attempt'];
+
+export async function newContext(cdp) {
+  return (await cdp.send('Target.createBrowserContext', { disposeOnDetach: true })).browserContextId;
+}
+export const disposeContext = (cdp, browserContextId) =>
+  browserContextId ? cdp.send('Target.disposeBrowserContext', { browserContextId }).catch(() => {}) : Promise.resolve();
+
+// opts.browserContextId: open the tab in this (caller-owned) context.
+// opts.freshContext: create a throwaway context for this one call (= 'attempt' mode).
+export async function fetchArticle(cdp, url, { spoofHeaders = false, freshContext = false, browserContextId: ctxIn } = {}) {
+  const ownCtx = !ctxIn && freshContext ? await newContext(cdp) : undefined;
+  const browserContextId = ctxIn ?? ownCtx;
   let targetId, s;
   try {
     ({ targetId } = await cdp.send('Target.createTarget', { url: 'about:blank', ...(browserContextId ? { browserContextId } : {}) }));
@@ -217,14 +235,10 @@ export async function fetchArticle(cdp, url, { spoofHeaders = false, freshContex
 
     // One 1s polling loop, no wait for the load event (ads/trackers delay it
     // by tens of seconds and the article doesn't need it):
-    //  - challenge title -> keep waiting (the CF challenge auto-submits and
-    //    swaps the article into the same document)
+    //  - challenge title -> keep waiting (the CF challenge auto-submits)
     //  - body paragraphs or a content barrier -> done
-    //  - page ready but still empty after SHELL_GRACE_MS -> give up this attempt.
-    //    On CI the first navigation to an article is usually an empty shell
-    //    that never hydrates (measured: 0 paragraphs for the full 40s the old
-    //    loop waited) while the retry hydrates within seconds, so waiting
-    //    longer only burns time.
+    //  - page ready but still empty after the shell grace -> give up this
+    //    attempt; the retry (same jar) is what passes.
     const timing = { challengeMs: null, readyMs: null, hydratedMs: null };
     let article = null, readyAt = null, challengeSeen = false;
     while (Date.now() - t0 < FETCH_DEADLINE_MS) {
@@ -244,7 +258,7 @@ export async function fetchArticle(cdp, url, { spoofHeaders = false, freshContex
       const r = await cdp.send('Runtime.evaluate', { expression: EXTRACT_JS, returnByValue: true }, s);
       article = r.result.value;
       if (article && (article.paragraphCount > 0 || article.barrier)) { timing.hydratedMs = Date.now() - t0; break; }
-      if (Date.now() - readyAt > SHELL_GRACE_MS) break; // empty shell: retry instead
+      if (Date.now() - readyAt > (challengeSeen ? SHELL_GRACE_AFTER_CHALLENGE_MS : SHELL_GRACE_MS)) break;
     }
     if (!article) {
       // challenge never cleared within the deadline: report what the page is
@@ -259,10 +273,10 @@ export async function fetchArticle(cdp, url, { spoofHeaders = false, freshContex
       if (r.result.value?.paragraphCount >= article.paragraphCount) article = r.result.value;
     }
     timing.totalMs = Date.now() - t0;
-    return { ok: true, challengeCleared: readyAt !== null, article, timing };
+    return { ok: true, challengeCleared: readyAt !== null, challengeSeen, article, timing };
   } finally {
     if (targetId) await cdp.send('Target.closeTarget', { targetId }).catch(() => {});
-    if (browserContextId) await cdp.send('Target.disposeBrowserContext', { browserContextId }).catch(() => {});
+    await disposeContext(cdp, ownCtx);
   }
 }
 
@@ -271,33 +285,47 @@ export async function fetchArticle(cdp, url, { spoofHeaders = false, freshContex
 //  - 'challenge-stuck' is transient: retried like a failure, never surfaced as a barrier
 //  - opts.reconnect() (optional) is awaited after a CDP/socket error and must return a fresh open CDP
 //  - result.cdp is the CDP to keep using (it changes after a reconnect)
+//  - opts.contextMode: see CONTEXT_MODES (default 'article'; legacy freshContext:true = 'attempt')
 const fmtTiming = (t) => !t ? '?' : `${(t.totalMs / 1000).toFixed(1)}s`
   + ` (ready ${t.readyMs === null ? '-' : (t.readyMs / 1000).toFixed(1) + 's'}`
   + `${t.challengeMs !== null ? ', after challenge' : ''}`
   + `, body ${t.hydratedMs === null ? '-' : (t.hydratedMs / 1000).toFixed(1) + 's'})`;
 
 export async function fetchArticleWithRetry(cdp, url, attempts = 3, opts = {}) {
+  const mode = opts.contextMode ?? (opts.freshContext ? 'attempt' : 'article');
+  if (!CONTEXT_MODES.includes(mode)) throw new Error(`bad contextMode ${mode}`);
+  const fetchOpts = { spoofHeaders: opts.spoofHeaders, freshContext: mode === 'attempt' };
+  let ctx = null; // 'article' mode: one context for all of this article's attempts
   let last = 'unknown';
-  for (let attempt = 1; attempt <= attempts; attempt++) {
-    try {
-      const res = await fetchArticle(cdp, url, opts);
-      const a = res.article;
-      if (!a) last = 'no-article';
-      else if (a.barrier === 'challenge-stuck') last = 'challenge-stuck';
-      else if (a.paragraphCount === 0 && !a.barrier) last = 'empty-shell';
-      else {
-        console.error(`[ft_lib] attempt ${attempt}/${attempts} ok in ${fmtTiming(res.timing)}`);
-        return { ...res, cdp };
+  try {
+    for (let attempt = 1; attempt <= attempts; attempt++) {
+      let challenged = false;
+      try {
+        if (mode === 'article' && !ctx) ctx = await newContext(cdp);
+        const res = await fetchArticle(cdp, url, { ...fetchOpts, browserContextId: ctx ?? undefined });
+        challenged = res.challengeSeen;
+        const a = res.article;
+        if (!a) last = 'no-article';
+        else if (a.barrier === 'challenge-stuck') last = 'challenge-stuck';
+        else if (a.paragraphCount === 0 && !a.barrier) last = 'empty-shell';
+        else {
+          console.error(`[ft_lib] attempt ${attempt}/${attempts} ok in ${fmtTiming(res.timing)}`);
+          return { ...res, cdp, attempt };
+        }
+        console.error(`[ft_lib] attempt ${attempt}/${attempts} ${last} for ${url} (${fmtTiming(res.timing)})`);
+      } catch (e) {
+        last = String(e.message || e);
+        console.error(`[ft_lib] attempt ${attempt}/${attempts} failed for ${url}: ${last}`);
+        if (opts.reconnect && /closed|websocket|timed out/i.test(last)) {
+          ctx = null; // contexts die with the connection/browser
+          try { cdp = await opts.reconnect(); } catch (re) { last = `reconnect failed: ${re.message}`; }
+        }
       }
-      console.error(`[ft_lib] attempt ${attempt}/${attempts} ${last} for ${url} (${fmtTiming(res.timing)})`);
-    } catch (e) {
-      last = String(e.message || e);
-      console.error(`[ft_lib] attempt ${attempt}/${attempts} failed for ${url}: ${last}`);
-      if (opts.reconnect && /closed|websocket|timed out/i.test(last)) {
-        try { cdp = await opts.reconnect(); } catch (re) { last = `reconnect failed: ${re.message}`; }
-      }
+      // A cleared challenge left a clearance cookie in this jar: use it at once.
+      if (attempt < attempts) await sleep(challenged && mode !== 'attempt' ? 500 : 2000 * attempt);
     }
-    if (attempt < attempts) await sleep(2000 * attempt);
+  } finally {
+    if (ctx) await disposeContext(cdp, ctx);
   }
   return { ok: false, error: last, cdp };
 }

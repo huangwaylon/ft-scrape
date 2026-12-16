@@ -39,13 +39,17 @@ export const LIST_JS = `(() => {
     bodyStart: document.body.innerText.slice(0, 300) };
 })()`;
 
-// freshContext: throwaway browser context (own cookie jar) per page — a clean
-// jar's first navigation skips the Cloudflare challenge most later ones get.
-export async function loadStream(cdp, url, { freshContext = false } = {}) {
-  const browserContextId = freshContext
+// freshContext: throwaway browser context (own cookie jar) for this one call.
+// browserContextId: open the tab in a caller-owned context instead (so retries
+// of a challenged page keep the clearance cookie).
+// Result: { title, n, items, next, bodyStart, loaded, challengeSeen }. loaded=false
+// means the page never got past a blank/challenge title — NOT an empty stream.
+export async function loadStream(cdp, url, { freshContext = false, browserContextId: ctxIn } = {}) {
+  const ownCtx = !ctxIn && freshContext
     ? (await cdp.send('Target.createBrowserContext', { disposeOnDetach: true })).browserContextId
     : undefined;
-  let targetId;
+  const browserContextId = ctxIn ?? ownCtx;
+  let targetId, challengeSeen = false, loaded = false;
   try {
     ({ targetId } = await cdp.send('Target.createTarget', { url: 'about:blank', ...(browserContextId ? { browserContextId } : {}) }));
     const { sessionId: s } = await cdp.send('Target.attachToTarget', { targetId, flatten: true });
@@ -56,15 +60,19 @@ export async function loadStream(cdp, url, { freshContext = false } = {}) {
     for (let i = 0; i < 45; i++) {
       await sleep(2000);
       const t = await cdp.send('Runtime.evaluate', { expression: 'document.title', returnByValue: true }, s);
-      if (!t.result.value || /security verification|just a moment/i.test(t.result.value)) continue;
+      if (!t.result.value || /security verification|just a moment|attention required/i.test(t.result.value)) {
+        if (t.result.value) challengeSeen = true;
+        continue;
+      }
+      loaded = true;
       const r = await cdp.send('Runtime.evaluate', { expression: LIST_JS, returnByValue: true }, s);
       v = r.result.value;
       if (v?.items?.length) break;
     }
-    return v ?? { title: '', n: 0, items: [], next: null, bodyStart: '' };
+    return { ...(v ?? { title: '', n: 0, items: [], next: null, bodyStart: '' }), loaded, challengeSeen };
   } finally {
     if (targetId) await cdp.send('Target.closeTarget', { targetId }).catch(() => {});
-    if (browserContextId) await cdp.send('Target.disposeBrowserContext', { browserContextId }).catch(() => {});
+    if (ownCtx) await cdp.send('Target.disposeBrowserContext', { browserContextId: ownCtx }).catch(() => {});
   }
 }
 

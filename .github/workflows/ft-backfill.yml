@@ -25,7 +25,7 @@ on:
         default: '2021-12-01'
       shards:
         description: 'Number of parallel shards'
-        default: '16'
+        default: '4'
       budget_minutes:
         description: "A shard's fetch budget (job limit 350)"
         default: '320'
@@ -46,7 +46,7 @@ jobs:
     steps:
       - id: s
         run: |
-          N=${{ inputs.shards || '16' }}
+          N=${{ inputs.shards || '4' }}
           echo "shards=$(node -e "console.log(JSON.stringify([...Array(Number('$N')).keys()]))")" >> "$GITHUB_OUTPUT"
 
   fetch:
@@ -69,7 +69,7 @@ jobs:
         run: >-
           xvfb-run -a node scripts/backfill_shard.mjs
           --shard ${{ matrix.shard }}
-          --of ${{ inputs.shards || '16' }}
+          --of ${{ inputs.shards || '4' }}
           --sections '${{ inputs.sections || 'alphaville,unhedged,markets,equities' }}'
           --since '${{ inputs.since || '2021-12-01' }}'
           --budget-minutes '${{ inputs.budget_minutes || '320' }}'
@@ -125,7 +125,7 @@ jobs:
             gh workflow run ft-backfill.yml --ref main \
               -f sections='${{ inputs.sections || 'alphaville,unhedged,markets,equities' }}' \
               -f since='${{ inputs.since || '2021-12-01' }}' \
-              -f shards='${{ inputs.shards || '16' }}' \
+              -f shards='${{ inputs.shards || '4' }}' \
               -f budget_minutes='${{ inputs.budget_minutes || '320' }}'
           else
             echo 'nothing left or no progress this round, stopping chain'
