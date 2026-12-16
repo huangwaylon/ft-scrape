@@ -1,44 +1,105 @@
 # 2022-03-16
 
-57 articles · [March 2022](../README.md)
+130 articles · [March 2022](../README.md)
 
+- [FT Crossword: Number 17,044](0a71cd2b-6b3f-4fd6-9520-4855147056be.md) · *ft*
+- [Letter: Recalling another icon of that Antarctic epic](7d5f61a4-ec25-444f-ab46-15defb4062c4.md) · *ft*
+- [Letter: Career progression, female health and family life](abef1aa3-a0a0-438e-adae-df56f0fb001d.md) · *ft*
 - [Letter: Monitoring staff can help aid workplace experience](95862774-b83a-4f3a-8028-a21b4a0bcda0.md) · *ft*
+- [Digital renminbi will not help Russia evade sanctions](cb13c87c-90d5-4266-8d62-e7e50be14f01.md) · *markets*
+- [Cricket in Pakistan is more than just a game](1b4f22a9-3529-4220-b154-a96f54b2b673.md) · *ft*
 - [Whitehall ‘lacks plan’ to turn extra NHS funding into better care, MPs warn](d7a2c728-1fbe-40cd-928c-f372b6a2b034.md) · *ft*
 - [Pakistan presses ahead with Russian-built gas pipeline](9294890a-593c-442b-bc53-13099d14d36f.md) · *markets*
+- [Indian cigarette giant ITC bets on tobacco even as it touts ESG push](95e8e3e5-6e95-4363-ad26-acbc25c5f8b3.md) · *markets*
 - [Letter: A word of encouragement from a Japanese folk tale](29daf062-63dc-41e3-bb3d-c5627fc838e9.md) · *ft*
 - [Letter: The BBC’s decision is on the right wavelength](d4bf9305-d28f-4188-9495-606bfa5fb1c6.md) · *ft*
+- [Letter: The EU played a reprehensible role in origins of present crisis](87aeca06-7257-457c-9dd2-540fef7425ee.md) · *ft*
 - [Letter: The ghost of my late father compels me to protest](4cef8f3c-f176-4181-ab02-37861ad19628.md) · *ft*
 - [Letter: India’s strategic autonomy beats bilateral bonhomie](90233f28-f3c5-47a4-ae32-e6783930fcfd.md) · *ft*
+- [FTSE 100 companies hit boardroom diversity targets](a69e016d-0d10-45a8-bd95-76e314a14f38.md) · *ft*
+- [UK law firms rethink ageism](637d91d1-3dd8-4ad8-ad06-60245bf1ecee.md) · *ft*
+- [Europe’s car plants halted by lack of low-cost Ukrainian component](1d0522d0-5bb2-4c49-8978-6fb99fec7e24.md) · *ft*
+- [Hong Kong stocks climb on China’s pledge to support markets](8363b154-61ed-495b-bb10-55a5e6d4d027.md) · *markets* (equities)
 - [The best sports headphones](8f230fa1-8c3b-489c-831c-6597c531d303.md) · *technology*
+- [EU and UK impose new sanctions on Russian oligarchs](b5122fba-98ba-451c-a88b-4dd5813c5177.md) · *markets* (equities)
 - [Writers on the front line of Ukraine’s war of words](777520eb-1f01-4b72-8fd7-3b66f8b058d4.md) · *ft*
+- [Mistrust between the US and the Gulf underscores the need to reset relations](7bba37b9-a18a-4ea4-b139-9b26a6fded26.md) · *ft*
+- [Everton FC in financing talks after cutting Usmanov ties](725912a4-b4d8-4d45-8ce5-740a81572734.md) · *ft*
 - [Foxtons urged to sell itself by activist investor](47af2e60-a837-4674-ac42-046d9b558900.md) · *ft*
+- [US lobbyists made millions from Russian clients with Kremlin links](93cb5eee-0684-4276-9479-d867f0e4cdea.md) · *ft*
+- [BlackRock to move €1.4bn corporate bond ETF to ESG index](c9dd64ae-1c32-45e5-817c-37801656110f.md) · *markets*
+- [US and allies weigh ‘red lines’ in Putin’s assault on Ukraine](b8f53766-aa15-4d31-922c-f72f8ea68854.md) · *ft*
+- [Further reading](ac146803-7165-4902-8909-dabf5de56775.md) · *alphaville*
+- [Dries Van Noten: fragrance is ‘another layer, another emotion’](1fd0f8e7-0969-4890-b775-8e314fe820c8.md) · *ft*
+- [Pledging allegiance: Adler, Aggregate and the Azeris](f84a7e83-02ed-4f46-9b46-d68120a6140f.md) · *alphaville*
 - [Life under occupation: how Ukrainians are resisting Russian rule](57a316b2-0bfd-463c-a26e-3ca291e9e04b.md) · *ft*
 - [How is Ukraine using western weapons to exploit Russian weaknesses?](f5fb2996-f816-4011-a440-30350fa48831.md) · *technology*
+- [Hedge funds make retreat from US stocks after big swings hurt returns](8a603387-49af-4594-8f80-4a0158d78cc4.md) · *markets* (equities)
+- [China must make Moscow see sense](6d7a6f02-420a-45e9-8470-8773848d2c32.md) · *ft*
+- [EU and UK impose new sanctions on Russian oligarchs](94a25824-81cd-484d-9549-148439c84806.md) · *ft*
+- [Investing in a lower-carbon future](9f4a133b-a367-4c40-bfb7-5fc01ac70265.md) · *markets*
 - [Call My Agent! showrunner Fanny Herrero: ‘I didn’t want to be on the red carpet any more’](780ad93c-c2fe-4043-b6ef-89e2a170f1e5.md) · *ft*
 - [The scandal that keeps haunting Goldman Sachs](4a8c2561-f627-4481-97b4-e1cc7cd04254.md) · *ft*
+- [My First Million: Rob Bridgman, founder of sofa maker Snug](e22d5612-56be-4d8e-8ccc-4d5f5ee423ef.md) · *ft*
 - [Volkswagen and China: the risks of relying on authoritarian states](7fe10b69-bc19-4aff-9b46-e0233e00c638.md) · *ft*
 - [Ardern accelerates border reopening as ‘Jacindamania’ wanes](78321fca-8eda-491a-ad1b-9783f09d9028.md) · *ft*
+- [Quo vadis Nato after Russia’s war in Ukraine?](e00ef7bd-6998-4e24-9ddb-1f100f347fae.md) · *markets* (technology)
 - [Ukraine and Russia explore neutrality plan in peace talks](7b341e46-d375-4817-be67-802b7fa77ef1.md) · *ft*
+- [Inflation soars amid cost of living crisis](ae789dba-8704-462e-81b9-9073d497769f.md) · *ft*
+- [Inditex aims for global growth to offset Russia hit](3aafd4d2-f9f7-400d-a524-97a05449f896.md) · *ft*
+- [Fed announces first rate rise since 2018 amid surging inflation](4cd13c43-3387-4af8-9866-2d618c936d2b.md) · *ft*
 - [China takes a key step toward chip self-sufficiency](557773a7-0dba-4075-9bde-d03407c3bf42.md) · *technology*
 - [China makes rare intervention to bolster confidence after market rout](8d6d1394-c10a-45e2-bcc4-374439fd6760.md) · *markets* (equities)
+- [US stocks close 2.2% higher after Fed raises interest rates](91461221-4325-44fc-aab3-0be305d0a30d.md) · *markets* (equities)
+- [Chinese house prices slip lower despite policy loosening](c6e9f843-ed7a-4ca1-a5e7-396749ea0bd2.md) · *ft*
+- [EQT ramps up Asia presence with €6.8bn Baring deal](b9e12a26-71a7-40b0-a9af-4d86c54061e5.md) · *markets*
+- [Kim Jong Un’s regime suffers dangerous missile launch failure](aa41e18b-8167-4694-a9d9-76c2fa65702e.md) · *ft*
+- [London Metal Exchange suffers fresh glitch during nickel trading](6a640cd5-3d9b-421d-bc71-8e4d0f2f9522.md) · *markets*
 - [Olga — story of a fiercely determined Ukrainian gymnast has new resonance](45b263e6-5435-4732-9151-c19adf9da8f9.md) · *ft*
 - [Western oilfield services companies stay the course in Russia](9dc2624b-63cb-40d2-af35-246e5e60f261.md) · *markets*
+- [The UK’s insufficient embrace of devolution](c8120dc6-a652-4e96-a9e5-0874adfbe713.md) · *ft-view*
+- [Default looms as Russia hits deadline for dollar bond payments](2c0d7a8b-a48b-4287-ac3a-376603347ba3.md) · *markets*
 - [Nazanin Zaghari-Ratcliffe arrives back in UK after release by Iran](cdbeaf46-a4d8-4e54-8d7f-c0eaf088af7e.md) · *ft*
+- [Biden team hits stumbling blocks in greening the US financial system](c6c7192b-4cd7-4809-abe9-efced48c68c7.md) · *markets*
 - [WeCrashed — Jared Leto and Anne Hathaway take on WeWork’s excess](7d8b30a6-2fcb-4fbc-83f4-9a2575657bf0.md) · *ft*
+- [FAWUK: the answers](7de853ea-0469-4f62-84e6-9b0df1f8cccc.md) · *alphaville* (markets)
 - [Foxconn: EV venture is flimsy hedge against Apple dependence](48dea7eb-62f8-4fb1-9ff3-f40552d889d1.md) · *lex* (technology)
+- [The Lex Newsletter: Spac-tacular no more](9491634a-4d0d-4bc0-902d-62d59b50683c.md) · *markets* (lex)
+- [China lockdowns create latest supply chain shock to global tech](483ef3bc-e600-4c2d-bbf3-15208e52020c.md) · *technology*
+- [Howard Schultz returns to Starbucks as interim chief](a5bdfdb0-fc29-4b2a-8c4d-d1f49bf7b618.md) · *ft*
+- [NortonLifeLock’s $8bn Avast deal hits snag as UK regulator raises concerns](080c194b-cebe-4f49-8b25-572a175f43ff.md) · *markets* (technology)
+- [The anti-Putin geopolitical alliance will struggle to broaden its reach](902132a0-e4fd-4776-bdbe-ce6d0590ce2f.md) · *ft*
+- [Lloyd’s of London issues its largest fine after ‘boys’ night out’ bullying](8bc2418b-ca88-433f-aede-2d395aba3e88.md) · *ft*
+- [UK focuses on green tech as it seeks to revive shipbuilding sector](230cd8d8-51cd-40de-b0e2-0ed25e49ede1.md) · *ft*
+- [Energy traders call for ‘emergency’ central bank intervention](6cdc4859-db8c-4137-8436-2a10cb50f579.md) · *markets*
+- [Nigeria’s health system requires radical overhaul, experts warn](179598fd-7697-451c-81fc-b2daf03d9a70.md) · *ft*
 - [EQT/BPEA: Asia deal boosts global ambitions for Swedish private equity](082a8180-1bea-46e2-ba71-3d9c5ff8642f.md) · *markets* (lex)
 - [Nikko scandal puts Japan’s financial regulator to the test](b7851788-bdb4-4306-8333-fd8338b095bc.md) · *ft*
 - [What would a Ukraine peace deal look like?](7797f633-d0fd-4d1d-9d1c-499a18e25aa1.md) · *ft*
 - [Endless crises are frustrating Boris Johnson’s vision for Britain](e0e34a80-3407-4490-8552-d653d5ac597f.md) · *ft*
+- [Binance forges links in the Gulf as it seeks fixed base](747a9b43-caf3-4db8-856d-725d82cb44d6.md) · *markets*
+- [Oaktree prepares offer for Chelsea as race to buy football club heats up](c031e021-9b76-45e6-be61-62ddec48c36a.md) · *ft*
 - [US to send armed drones to Ukraine following Zelensky’s plea for help](8e279842-ff80-4342-86da-df15eb3b7d09.md) · *ft*
+- [Oil supply chain: spiralling margin calls elevate risk of Lehman moment](174bdfec-8840-4e39-9b18-58dc877177a5.md) · *markets* (lex)
 - [Why I should have listened to Garry Kasparov about Putin](4079c3f7-75f0-4d5e-9c9d-bc673d26cfd9.md) · *gillian-tett*
+- [IMF board suspends role held by Russian representative](c10c5fe6-6c17-4ff3-a66f-59233c30cc43.md) · *ft*
+- [Powerful Japan earthquake leaves two dead and more than 100 injured](b5f872db-1661-435e-9907-e05a6d1caf06.md) · *ft*
 - [How to wear it like André Leon Talley](8d5bed00-6e0c-48f5-bac4-21214cf3004b.md) · *ft*
 - [Putin vows to raise Russian salaries and pensions to cushion sanctions](4a3c500f-708c-4879-b1c7-ecd1be0f99a5.md) · *ft*
+- [Safe as houses? War rips apart the sanctuary of home](caaef25c-6219-4a21-b325-3f3494e31ba3.md) · *ft*
 - [British Business Bank chief Catherine Lewis La Torre stands aside](01508ef7-3403-4cd3-a442-3079e3878167.md) · *ft*
+- [China intervenes to reassure nervous investors](7305bfad-267e-475f-b5c2-6daa1a956e58.md) · *martin-wolf*
+- [Carney steps back into advisory role in overhaul of carbon offsets group](bb4c21c2-186f-4ce9-8737-243e44dea459.md) · *ft*
+- [China plans audit concession in face of US delisting threat](0463c70d-4d24-4b9b-b7e5-ace22409d8e2.md) · *markets*
+- [Bond default: Russia shows it is fluent in payments propaganda](50a6b67a-200a-4800-8e7b-3ae076362183.md) · *markets* (lex)
+- [Rishi Sunak prepares big overhaul of UK corporate tax system](cd7e7110-7507-4047-8513-f51ff1f8ace6.md) · *ft*
+- [The consequences of a Russian default](6cfb5fef-4b61-4432-a5de-4486c95f1d19.md) · *markets* (ft-view)
 - [UK tax receipts set to rise £12.5bn more than expected due to inflation](26e3a9de-5675-4457-bc99-412f5501687a.md) · *ft*
+- [Britons less cautious over Covid than at any point during pandemic](abb2f882-0eff-42df-969a-a02f22f3a4a1.md) · *ft*
 - [Boris Johnson alerted to concerns about Evgeny Lebedev peerage plan, Dominic Cummings claims](253a2fb9-0d65-447f-b7b7-608c0c8d9b3e.md) · *ft*
 - [Foxconn’s pandemic-hit production line](0fb2fad1-95a2-4e5c-8f43-c4ec8d02ed59.md) · *technology*
 - [Boris Johnson returns from trip to Saudi Arabia without commitment on oil](7d8f3962-e88a-489a-b98d-312f3a82a174.md) · *markets*
+- [Occidental loses bid to throw out green investor resolution](b5e7d25b-4e0c-4972-9c7b-57e8c9696d30.md) · *markets*
 - [FirstFT: Markets rally after first US rate rise since 2018](acc26e15-8efb-4b29-bab8-a97c1c655bc3.md) · *ft*
 - [Dissidents targeted on behalf of China’s secret police, US prosecutors allege](dab900e3-8bb4-4cda-9e31-9a38297637ce.md) · *ft*
 - [Details of UK online safety bill to be unveiled in bid to take on Big Tech](7a0b5d46-5b19-4bb3-ac1b-5c9cd8589d69.md) · *technology*
@@ -49,13 +110,25 @@
 - [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](54e09d9d-fe3e-44c3-8696-e0fe9cf3172d.md) · *ft*
 - [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](69f610ae-0886-46c6-a6c2-3a8da9cbddfc.md) · *ft*
 - [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](7143bb9e-e24c-4b31-818f-c3a2358e3a58.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](79c40f01-dfd2-4b34-9e92-9f5e4366c20e.md) · *ft*
 - [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](7d1becc3-6247-4b5c-a1c9-d99e51e8bd6f.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](8a15a801-343c-41e8-b795-88a9a1c943c7.md) · *ft*
 - [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](9290cef7-9983-41d0-b438-8f9446b3186d.md) · *ft*
 - [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](962197f9-fcce-4716-90ef-fc95532b44a7.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](96d18d62-daa9-4bb0-931d-a7ea524c52bc.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](97b5823b-7c4c-4071-b5e9-edcbb21a7408.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](9ae8fbdb-d468-4c26-a9c5-f969488d0279.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](a237bdb1-4fce-403a-b826-3fc0ddd6582b.md) · *ft*
 - [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](a40595ef-38f3-4927-9de6-87508f503d73.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](a5f1858a-ef69-43b4-bf2e-fe04cc11ff75.md) · *ft*
 - [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](a70f3129-dbce-44d5-88aa-e7b1a2303d38.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](addb25d5-5be4-43f6-8d2f-3ee5272aaed0.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](af4e44f2-1e83-4a4b-beee-a628f9acbcd5.md) · *ft*
 - [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](aff9f7c1-859c-4f98-80a0-b4bb01ed1fb2.md) · *ft*
 - [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](b978a1c7-226f-470f-a7a1-b4e36d7a7bf7.md) · *ft*
 - [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](c4f7b712-0ef7-4003-a89d-1ee058f897bb.md) · *ft*
 - [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](cb136b11-1046-4d70-9709-e151deb3999f.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](cd23ca30-bc2c-415f-b656-15600c437dae.md) · *ft*
 - [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](ce2b89e4-43b4-4c41-808d-7dd6845a7ef3.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](edd94635-8810-415d-bc51-a150574b3725.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](eea03ead-9b65-4afa-9028-64298f5bea74.md) · *ft*

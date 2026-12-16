@@ -1,24 +1,53 @@
 # 2022-03-31
 
-27 articles · [March 2022](../README.md)
+56 articles · [March 2022](../README.md)
 
 - [Letter: Could fertiliser prices really be inflationary?](b551624a-79a1-4894-8243-282311e8d36f.md) · *ft*
 - [Joe Biden set to announce biggest ever release of US oil reserves](c1440a89-5575-4ccb-9dbd-293dab8a4048.md) · *markets*
 - [Letter: Hong Kongers feel the strain of strict Covid rules](ece85983-7ca4-4886-af89-9b7ee6486e3b.md) · *ft*
 - [Letter: It’s time to eliminate our dependence on imported oil and gas](c25b005c-bf1d-4997-8193-3f02ff6be336.md) · *ft*
+- [Putin and his entourage](322f6f91-1da0-4e13-8676-87c7214a8728.md) · *ft*
+- [Hungary’s PM Orban faces voters at home — and isolation abroad](85997a6d-eec9-4912-a040-cf0616e633b2.md) · *ft*
+- [Emerging markets — where to put your money with Russia at war](3a064a23-e62b-4f17-92ab-dd04acad37d9.md) · *markets* (equities)
+- [Mirae Asset targets ESG and active strategies with new Hong Kong ETF listings](68a1e954-1e07-4070-9487-d81fd92af7c1.md) · *markets* (equities)
 - [Meet the ‘crypto caucus’: the US lawmakers defending digital coins](29f32905-1933-458e-aa29-7f1685109ea1.md) · *markets* (technology)
+- [Hacks — a well-timed comedy series about jokes that turn sour](473f5c20-e917-46c3-b31b-259ac50449de.md) · *ft*
 - [Russia sanctions threaten to erode dominance of US dollar, says IMF](3e0760d4-8127-41db-9546-e62b6f8f5773.md) · *markets*
+- [The West Coast designers making waves in fashion](e0ca16b0-b1bb-4fe0-9eb5-63f59d72c8ef.md) · *ft*
+- [The National Theatre’s trimmed-down Hamlet for children is vivid and intelligent](195e42bd-a851-4776-85b8-0ddcfa3a790a.md) · *ft*
+- [China ETF investors endure ‘dark’ month as macro factors take over](8468a49f-0086-438c-bfa0-145fdc61c038.md) · *markets* (equities)
+- [Russia squeezes Germany over gas](299cf320-0a64-44e1-8e2c-e6c5e7c9248a.md) · *ft*
+- [Putin and his entourage](764a455b-5592-46c3-b16f-41ba09a8ac4a.md) · *ft*
+- [Russia squeezes Germany over gas](56fdb119-b437-44e1-a5e2-6f139d61155e.md) · *ft*
+- [Further reading](763fa787-1a92-4a83-9198-bf65a5ff50c5.md) · *alphaville*
+- [How Hermès watches ticked up as rivals lagged behind](0adffdcc-4eab-4ff3-9f99-0c0048f56381.md) · *ft*
+- [The end of globalisation as we know it](0fb90fd5-d99c-4220-99dd-3f3a38525284.md) · *ft*
+- [Ukraine peace talks prompt scepticism](60629847-0525-4f78-82c8-06e5dfaf1e19.md) · *ft*
+- [Putin ‘massively misjudged’ Ukraine war, says UK spy chief](52905585-d142-4610-9089-c9b973c83e0b.md) · *ft*
 - [H&M sales growth slows as Ukraine war hits consumer sentiment](bf34f05f-0915-4f3b-b75b-20686b053364.md) · *ft*
 - [UK energy bills soar as benefits fall and inflation curbs consumer spending](24222949-ca7c-484a-903e-6e2f0a5b52d7.md) · *ft*
 - [Costa Rica’s presidential race leaves voters cold: ‘More negatives than positives’](6d2bc6bc-5a02-4a4a-b85e-cf61100a7fe9.md) · *ft*
 - [Banks face new standards on carbon emissions disclosure](ee972b3c-e8f1-43de-afd0-72162c230404.md) · *markets*
+- [FirstFT quiz: the week in news](14b182d6-9cb4-4ac5-b575-62fefa91b0ba.md) · *ft*
+- [The war in Ukraine reveals the discreet charms of liberal democracy](06b0da28-6a94-446d-9517-f08245d2542d.md) · *ft*
+- [A £33 omelette? At the Hand and Flowers in Marlow, it’s worth it](cc0ca460-e1ba-47cb-9262-f87f59160aae.md) · *ft*
 - [Biden, Putin and the danger of Versailles](afce4687-08f8-4018-a2d4-3c8940eaa19a.md) · *ft*
 - [Natural language processing: when chatbots rule the world](f7c5dffc-5382-43eb-8072-8ea1c5b7d491.md) · *lex* (technology)
+- [The Candy House by Jennifer Egan — a stylish follow-up to the Goon Squad](e092aed0-afcf-42b9-adc6-fd7db2b98adc.md) · *ft*
+- [The investigation that threatens to sink US solar](cb81f579-29c1-4836-a047-6d78404dd66a.md) · *markets*
+- [Turkish prosecutor asks court to transfer Khashoggi case to Saudi Arabia](2d56d39d-e1c0-4397-997f-d0c6728d8d3d.md) · *ft*
+- [Randstad axed from government’s flagship Covid catch-up scheme](71c3d2fb-7a5b-42fa-b1af-c0bd47166107.md) · *ft*
+- [Kyōsai at the Royal Academy — meet Japan’s drunken demon painter](04925ea5-ed10-4608-b0bb-37f77092408c.md) · *ft*
 - [Ukraine says Mariupol still under attack despite Russian ceasefire pledge](c16c04dd-9783-408f-a45e-53658dac5a10.md) · *ft*
+- [BoJ to boost bond buying even as yen suffers worst month since 2016](ff660cea-1511-4242-8b2f-f17aa8f401d5.md) · *markets*
+- [US orders record oil release from strategic reserves](030b0042-9e51-44ae-8f62-e14f439450ef.md) · *markets*
 - [Supply chain crises force corporate America into a ‘what if’ mindset](ee4704b9-debb-4526-b337-cc883be91994.md) · *gillian-tett*
 - [Ruth Wilson succumbs to erotic obsession in the woozy True Things](4edc5853-d246-4400-a472-8a2662a8e638.md) · *ft*
+- [China’s Indo-Pacific fears show need for diplomacy](1abd8d31-fad3-43a9-81cc-6654a0adcbba.md) · *ft-view*
 - [Hungarian election authorities report suspected voter fraud](ed569a82-8317-48f3-83f7-21f72da6a3ee.md) · *ft*
+- [Putin’s gas ploy may rebound on Russia](6c924326-815d-45a6-ba54-aa7f73175282.md) · *markets* (ft-view)
 - [Why does Putin want Europeans to pay for gas supplies in roubles?](f4699b68-cf17-4b97-aaf0-336b541bb7f1.md) · *markets*
+- [Centrist Sérgio Moro pulls out of Brazil’s polarised presidential race](4aa571ca-5009-4825-baa3-258299d5c23f.md) · *ft*
 - [Amazon workers in Staten Island vote to form first US union](7c9fe555-6ac7-47ff-bff2-877a43b0b871.md) · *technology*
 - [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](2a9c7bd0-be4f-4d3d-b8c4-9c3ab111e028.md) · *ft*
 - [Live news from April 1: Russia accuses Ukraine of attacking fuel depot, US economy adds 431,000 jobs](3925e09e-213c-4715-90fb-bf8b849d3a5d.md) · *ft*

@@ -1,10 +1,42 @@
 # 2022-03-19
 
-6 articles · [March 2022](../README.md)
+38 articles · [March 2022](../README.md)
 
+- [FT Crossword: Polymath number 1170](52dbb81c-f803-4dbe-a600-07605dec50b8.md) · *ft*
+- [FT Crossword: Number 17,047](52265269-2f08-4493-a78a-601047a7733c.md) · *ft*
+- [British holidaymakers flock to Mexico](ce361e70-d828-477f-a8b7-6f3fbf7e1c96.md) · *markets*
+- [Disney chief’s ‘Don’t Say Gay’ drama is a crisis of his own making](0e3c232f-594f-40fd-8daf-702012478435.md) · *ft*
+- [Adam Aron, meme-stock marketer driving AMC’s wild ride](e3260543-21d2-4805-889c-c9b86d125066.md) · *ft*
+- [Beijing digs in to avoid repeating Hong Kong’s Covid mistakes](91e91ac6-6264-468b-8c7f-bd7c53a37ecf.md) · *ft*
+- [FT Weekend: How Russia weaponizes disinformation](43aa5e15-9806-42b8-a2df-0d620d9aed3c.md) · *ft*
 - [The rise of ‘extreme weather attribution’](fe51a803-7ece-4652-bce4-23ba7ed21a12.md) · *ft*
+- [Climate tech investment boom offers hope](f65cf838-5adf-4720-92f2-e52abae74bc1.md) · *technology*
 - [Climate threat sparks youth action](6204a9d2-fc45-4a6d-ace5-543031ad7064.md) · *ft*
 - [Why politics limits climate ambitions](0bdf9dd2-9e53-4aa1-8916-476e376c59ee.md) · *ft*
+- [Student climate champions around the world](c9af90f2-7638-4476-83fa-c54186cba233.md) · *ft*
 - [We must pay the cost of carbon if we are to cut it](4c1a780b-3e05-4752-80b6-283589d56923.md) · *ft*
+- [The race to curb global warming](7fb14f50-3308-47dd-8448-28499143d55e.md) · *ft*
+- [Liz Thomas: my career drilling ice cores in Antarctica](a57ff980-59fc-431e-9efd-685e80ebc819.md) · *ft*
+- [How a remote programme transformed my baby’s nightmarish sleep cycle](020ecada-b032-44bf-8885-00d30f514894.md) · *ft*
+- [Postcard from Montreuil-sur-Mer: treats for the tastebuds](b4161c84-017c-4dde-abb2-68f8b80462fb.md) · *ft*
 - [Sit up and take notice: chairs that cheer a room](3a755a31-5427-4739-93f3-b54115746310.md) · *ft*
+- [Traders in uproar over the LME](3a4748f7-f47e-4891-95be-377561666b48.md) · *markets*
+- [Bellingcat founder: Don’t let Putin’s disinformation distract from his war crimes](12865cb3-5a7f-480c-bbaa-eaa285f97b43.md) · *ft*
+- [Jean-Baptiste Lécaillon’s passion for perfecting Cristal champagne](0126b25d-110a-473d-9464-2a2cf89ffbaa.md) · *ft*
+- [Polly Walker: ‘My greatest achievement? Continuing to work in this business in my fifties’](9e599b40-ad1b-42a5-b749-654498db3df2.md) · *ft*
+- [Gambling groups hedge their bets as Brazilian market opens](d2b9475a-ac75-46cb-ad7d-ae483d52954b.md) · *ft*
+- [Nazanin returns and Spring Statement preview](2102d9dc-fd2e-4856-8bed-12c68601cb9b.md) · *ft*
+- [Lotteries/Camelot: UK’s Czech mate overturns under-rewarding operator](33db6011-bb3a-465b-b563-c2ba65b3c30e.md) · *lex*
+- [CVC plans Amsterdam listing in blow to London market](831a0d91-ee4d-476c-bd69-8d87c533065f.md) · *markets* (equities)
+- [Stalled Russian offensive increases pressure on Belarus to join invasion](8649947b-9280-4863-b354-cfa815babf2d.md) · *ft*
+- [South Africa stays silent on Russian aggression after Ukraine invasion](36dc93ac-1908-481e-8444-8008f1c02693.md) · *ft*
+- [Why Formula One is counting on a shake-up](83039c37-6092-4c51-9c76-4b5f1c1d0716.md) · *ft*
+- [Wealthy Russian property owners leave Manhattan with a whisper](472866f8-0853-40c5-a1d0-b2db0d1ece81.md) · *ft*
+- [Bill Gross warns Fed rate rises will ‘crack the US economy’](5ab01f85-bcc3-4dd7-b2ff-31195425be43.md) · *ft*
+- [Oil supply shortage fears add to price volatility](4b10002a-d17a-42c6-b558-f1dfdbc9cc7b.md) · *markets*
 - [Shortcuts: Cunard’s new liner, a record ski season and the tour operators helping Ukrainian refugees](8acc1811-12cd-403e-9e4c-eb0df26fe4a7.md) · *ft*
+- [Russia regroups for assault on Kyiv as it tightens grip on Mariupol](1e44a13e-fd31-4211-9090-bfd96dbe58b1.md) · *ft*
+- [How Ukraine embraced cryptocurrencies in response to war](f3778d00-4c9b-40bb-b91c-84b60dd09698.md) · *markets* (technology)
+- [Economics class: Stronger UK public finances set to increase pressure on Rishi Sunak](287621fa-7623-4b2b-8a21-e90ffb2333e3.md) · *ft*
+- [Economics class: UK unfilled vacancies hit record as workers leave labour market](1ee41392-263e-471a-a1bc-8819510632c1.md) · *ft*
+- [Can Billie Eilish reboot the celebrity fragrance market?](04081ee2-92be-4488-a26b-bb1f9f751b1e.md) · *ft*

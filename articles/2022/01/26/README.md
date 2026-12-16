@@ -1,6 +1,6 @@
 # 2022-01-26
 
-163 articles · [January 2022](../README.md)
+164 articles · [January 2022](../README.md)
 
 - [Letter: The figure missing in EU gas market analysis](64b577c2-7813-427b-add2-fc860cff1e86.md) · *ft*
 - [Letter: Putin’s ‘near-abroad’ is akin to US Monroe Doctrine](30752f03-fb1f-4230-a6fa-5b59b2959489.md) · *ft*
@@ -143,6 +143,7 @@
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](6f37ab54-a416-483c-9409-7fd8bcdfc378.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](76c7be26-3d6d-4516-befe-c7eb12285b9b.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](77bd350c-84a7-43e5-88c5-70bf62b7a937.md) · *ft*
+- [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](801e0078-8482-4b41-8e2c-c3ea3bad7ee6.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](88f227c1-91ee-4858-9190-8b30382939b5.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](89178267-a2b2-49f1-bd38-2393be28557c.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](8aa05d2c-0a1c-476a-bd33-323124d409c6.md) · *ft*

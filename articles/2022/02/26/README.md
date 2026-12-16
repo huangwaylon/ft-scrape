@@ -1,6 +1,6 @@
 # 2022-02-26
 
-87 articles · [February 2022](../README.md)
+88 articles · [February 2022](../README.md)
 
 - [FT Crossword: Polymath number 1167](cdcbeef6-69cd-4e49-b341-bd7a6e42a57d.md) · *ft*
 - [Companies rush to build cyber defences in wake of Ukraine-Russia conflict](7265e45f-12bc-4ba6-a1f2-f9c60bee9a0a.md) · *technology*
@@ -56,6 +56,7 @@
 - [Ukraine war news from February 26: Ukraine repels Russian advance, Kyiv orders curfew, western allies cut some Russian banks from Swift](ac31f3da-6b36-4ce2-a9b0-e61ff2a23952.md) · *ft*
 - [Ukraine war news from February 26: Ukraine repels Russian advance, Kyiv orders curfew, western allies cut some Russian banks from Swift](b4db6bdd-a88d-4a4a-ac91-3ffbc3e94e0d.md) · *ft*
 - [Ukraine war news from February 26: Ukraine repels Russian advance, Kyiv orders curfew, western allies cut some Russian banks from Swift](bc501a8f-6b31-4fd0-8820-d4c8f828eec4.md) · *ft*
+- [Ukraine war news from February 26: Ukraine repels Russian advance, Kyiv orders curfew, western allies cut some Russian banks from Swift](befd991a-5e71-4505-9eba-9dc583993bfd.md) · *ft*
 - [Ukraine war news from February 26: Ukraine repels Russian advance, Kyiv orders curfew, western allies cut some Russian banks from Swift](bf1118e6-3c9c-44d5-b365-86f37c5dff84.md) · *ft*
 - [Ukraine war news from February 26: Ukraine repels Russian advance, Kyiv orders curfew, western allies cut some Russian banks from Swift](bf2d8b11-d6a7-4361-b7af-f61ea3158809.md) · *ft*
 - [Ukraine war news from February 26: Ukraine repels Russian advance, Kyiv orders curfew, western allies cut some Russian banks from Swift](bf97251e-543c-4b61-b209-7a398639b350.md) · *ft*

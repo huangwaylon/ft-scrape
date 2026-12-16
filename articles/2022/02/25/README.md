@@ -1,6 +1,6 @@
 # 2022-02-25
 
-141 articles · [February 2022](../README.md)
+144 articles · [February 2022](../README.md)
 
 - [Letter: German energy policy is a ‘butterfly effect’ case study](51051688-3e76-4375-a0c3-38d78c3e6c6e.md) · *ft*
 - [Letter: Renewables must replace gas as geopolitical priority](e2710513-8859-4ab0-a11d-c9daebf7b131.md) · *ft*
@@ -15,6 +15,7 @@
 - [Letter: Inflation is always a monetary phenomenon](2be31606-0476-4c35-943c-177dec908f6e.md) · *martin-wolf*
 - [Letter: Where are the Brexit ‘hard truths’ in the IMF report?](c1a9c10a-c26c-4e99-a9cd-f6ad091dcd9c.md) · *ft*
 - [Calls for City of London to distance itself from dirty Russian money as Putin invades Ukraine](d44874da-cfe1-43d4-87c2-eb6554856390.md) · *ft*
+- [Letter: Algos hold a mirror to our management biases](7179d4b9-c08f-4010-b882-71e3028110ae.md) · *ft*
 - [Letter: Defining sustainability is a challenge for investors](41b82ca4-5ed7-44ec-b7ff-fbc419005279.md) · *ft*
 - [Letter: Clarifying the origins of the Man City fans’ chant](e60eafcd-6541-46d5-9329-4ed783bb41d5.md) · *ft*
 - [Morgan Stanley casts the net wider for new investment banking recruits](ff43cb11-bead-4d6a-a9ad-8f757bb576f7.md) · *ft*
@@ -23,6 +24,7 @@
 - [War in Ukraine shocks markets](af4640e3-e8d5-4263-b01b-8a576ee581a3.md) · *ft*
 - [Jenny Holzer on Louise Bourgeois — ‘She. Is. Bodacious’](d0b7f1be-d00b-4ea2-ab1b-6f9df9a793ed.md) · *ft*
 - [The Outernet development is a disaster at the heart of London](14ed2a5c-d794-400d-a223-acb5e072bfa7.md) · *ft*
+- [Capital markets union is key to a sovereign EU](6b5008f0-d101-4ed5-9270-bae5c32d7389.md) · *markets*
 - [Russia’s Ukraine invasion rattles banks, boardrooms and supply chains](e05eec98-a9a7-498e-b1e8-d132cd2e330e.md) · *ft*
 - [Is there a new supercycle in metals and minerals?](975b92c0-8f70-48c2-8e50-f615db68228d.md) · *markets*
 - [Manufacturers lobby to weaken UN global plastics treaty proposal](a7d272c8-a1e0-4975-92de-88c99d763157.md) · *ft*
@@ -31,6 +33,7 @@
 - [Swift delay highlights divisions in US-led sanctions alliance against Russia](fd5e7285-728e-4802-9bbf-a4b9a0622533.md) · *ft*
 - [Further reading](601c6db5-6315-40dc-a39a-6573cf339b4c.md) · *alphaville*
 - [Soaring oil prices constrain US ability to crack down on Putin over Ukraine](35d50bc3-bc44-48a3-9e7d-98dc48a901db.md) · *markets*
+- [Russia, Ukraine and the 30-year quest for a post-Soviet order](742f15fc-675a-4622-b022-cbec444651cf.md) · *ft*
 - [A short history of royals behaving blamelessly](77e17601-58f6-4b4d-a187-098963d28c0f.md) · *ft*
 - [How will Russia’s invasion of Ukraine hit the global economy?](a6227910-751b-443c-883f-2ed41a828426.md) · *ft*
 - [Even in war with Ukraine, some US conservatives share Trump’s embrace of ‘genius’ Putin](f0a47119-8c62-4137-ac1f-9e0ac098c12b.md) · *ft*

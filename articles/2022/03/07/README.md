@@ -1,7 +1,8 @@
 # 2022-03-07
 
-119 articles · [March 2022](../README.md)
+157 articles · [March 2022](../README.md)
 
+- [Letter: Why Nato assurances on troops is missing the point](5fc3c3d8-f616-4183-8b6d-1ec2bfe31d34.md) · *martin-wolf*
 - [Letter: BBC frontline reporters exemplify UK soft power](73336de0-8c54-4e8b-adb3-34e5eac3263b.md) · *ft*
 - [Letter: Debating the pejorative ‘boo word’— neoliberalism](e4fa56d4-ddce-48d1-84a4-47231f506c38.md) · *ft*
 - [FT Crossword: Number 17,036](a94e04cc-7064-4c00-8cb3-9a7416ce327a.md) · *ft*
@@ -9,7 +10,9 @@
 - [Unilever to set new healthy food targets after investor pressure](5d96441f-2bfd-4602-a8f7-df51e7a5e21b.md) · *ft*
 - [Australia’s Aware Super joins megafund rush into Europe](91ccdae9-70ea-4385-939b-b74ef7481a45.md) · *ft*
 - [Letter: Just £15 a concert and, yes, there is a bar!](969e294b-1e16-4a99-a6c7-24fff0d35b8c.md) · *ft*
+- [Letter: Recalling a wartime cartoon offers little solace](e229d6bd-655d-48a8-b1eb-1e037d0082e9.md) · *ft*
 - [Letter: Advance on Kyiv is only narrative Russians believe](602c7710-37b9-4101-bf4c-f710a7a6c7a4.md) · *ft*
+- [Oil price rises to highest level since 2008 on talk of Russia oil sanctions](30b22986-85fd-450f-9e62-22b4fc61122c.md) · *markets*
 - [China’s Didi cancels exit from Russia under public pressure](c876cf4c-e91c-4a42-9f16-c424743eca71.md) · *technology*
 - [Military Briefing: Ukraine holds out against Russian advance but fears mount over Moscow tactics](f97c09f1-8823-4588-a283-bae259ae6ed8.md) · *ft*
 - [Markets rattled by push for Russian oil ban in reaction to Ukraine war](19ce052e-9b88-460b-bf26-9d38450413b1.md) · *markets* (equities)
@@ -21,6 +24,7 @@
 - [UK must borrow to improve ‘depressing’ growth outlook, says hedge fund boss](96dc133d-0b84-4878-9462-554eb7e0ef91.md) · *markets*
 - [UK falling behind EU rivals on tourist spending after duty changes](446dfa43-a7f1-4885-91f4-49ffb21f34e5.md) · *ft*
 - [Senior women bring experience and resilience to corporate leadership](162a607c-4072-4706-91fd-5a7fb252be91.md) · *ft*
+- [How pharma economics hold back antibiotic development](29292a3c-321d-4187-9ff0-59d70eb796f4.md) · *ft*
 - [Antibiotic resistance in Africa: ‘a pandemic that is already here’](95f150df-5ce6-43cf-aa8d-01ac3bdcf0ef.md) · *ft*
 - [Birkenstock: inside a $5bn brand](64c71db0-dd59-450d-94c6-5dea111dc752.md) · *ft*
 - [Russia’s war on Ukraine adds more turmoil to global shipping](cba4bdcf-4b15-4595-92ab-2a3c3d82f5f7.md) · *ft*
@@ -31,13 +35,16 @@
 - [The chilling effect of sanctions on Russia](97c07bd5-4d57-44bf-8ac1-09f1879b97c7.md) · *ft*
 - [Genre round-up — the best new science fiction](0b11c842-36c5-44ff-9cc6-e8604323f77f.md) · *ft*
 - [Spacs tap alternative funds in desperate hunt for cash](991d89ec-1036-4a9e-b456-27a4a2256d30.md) · *ft*
+- [Lebanon faces exodus of its most educated citizens](44633cbe-77e7-4c3f-a8b2-cce88b0af331.md) · *ft*
 - [To Kill a Mockingbird director Bartlett Sher: ‘Theatre is not about wrong and right’](3f02fe2f-13c7-4692-ac5e-a300ef4cb779.md) · *ft*
 - [Tim Key channels David Brent in BBC comedy The Witchfinder](64342a04-941d-4430-8f16-96416c11957c.md) · *ft*
 - [Thematic ETFs tend to launch just before a steep fall in returns](e97342b7-51cb-45bd-8bc6-642092e5f05e.md) · *markets*
 - [Trendy funds remain in fashion despite hits from market falls](974efebb-64b8-4aa3-aea6-7ccaca6db8b9.md) · *markets* (equities)
+- [Hungary’s Viktor Orban faces watershed moment on Russia and Ukraine](4f1a05cb-f879-43bc-84f0-ce2fd6880033.md) · *ft*
 - [Putin puts world on alert with high-stakes nuclear posturing](6d236d2d-26c6-40f1-8d12-e6cc2a3aacf0.md) · *ft*
 - [Myth-busting podcast Science Vs challenges Covid claims](08f1a35d-42c8-46ef-a9be-f3dafc47ed4e.md) · *ft*
 - [BGC partner claims he was ‘unwitting dupe’ in alleged $35mn fraud](e3e140dd-786d-41c6-86de-46a1794f8d4b.md) · *ft*
+- [Ukraine reveals nature of war in the age of weaponised networks](14511f47-103a-4fce-b87e-4c26877a33c5.md) · *ft*
 - [Live and kicking: 10 of London’s top music venues](ce93c813-d389-48b7-b2e1-7d1265ba3b82.md) · *ft*
 - [Further reading](67403175-ef6a-4ec3-a4d9-82505bd73d7a.md) · *alphaville*
 - [Watchdogs divide over opening up retail risk of crypto funds](80fcb9c0-4df2-458c-8d45-6ba175c0081a.md) · *markets*
@@ -45,10 +52,14 @@
 - [Fund followers struggle to capture value of fickle fashion](16f4f60f-e079-4bf0-ab5d-f261d8826f60.md) · *markets*
 - [Flight to ‘safe haven’ funds runs its own risks](fea79934-139b-44f2-93bb-d9841a148d31.md) · *markets*
 - [EU to step up push for clean power as Ukraine conflict escalates](9e9e4710-cf90-41dd-8370-b2949ca2d2e2.md) · *markets*
+- [Russia’s war on Ukraine adds more turmoil to global shipping](396a7101-e08d-45bc-a20d-239c260b2e08.md) · *ft*
 - [Cathie Wood: ‘a boom or bust investor’ tries to keep a sinking Ark afloat](73de19a0-25fe-4461-b2c9-32a3a6677aa7.md) · *ft*
+- [EU considers relaxing state aid rules in response to war](94b88df8-0f14-48ca-8de1-ec6f8ade3b37.md) · *ft*
 - [Australia plans submarine base as ‘autocrats’ take aim at the world order](b537f944-bba0-43a6-99fe-305f8ad49602.md) · *ft*
 - [Ukraine pours scorn on Putin proposal to evacuate citizens to Russia](a44d9433-4391-44ba-ae8c-7edaadcb9fbc.md) · *ft*
 - [EN+ executive chair Greg Barker to step down](df2d0c59-da76-4bcd-8c07-5bd797a509cc.md) · *markets*
+- [Toyota truck unit shares plunge after it admits cheating on emissions data](243e3fce-218c-4629-9c7c-6d494f3f1cdd.md) · *ft*
+- [UBS reveals $10mn of loans to sanction-hit clients](6515cad0-f5a3-4ea1-908b-1e05f72105d8.md) · *ft*
 - [EY and Deloitte exit Russian operations over Ukraine invasion](5b26e0e8-af55-4b33-b55e-4894875c5692.md) · *ft*
 - [Spectris abandons takeover offer for Oxford Instruments due to Ukraine conflict](037aea72-9dcd-4ad8-8299-603e1c83ed05.md) · *ft*
 - [Senior Democrat warns against tough clampdown on crypto](3c5cb48a-6115-40cf-ac41-9b0ed9a744bf.md) · *markets* (technology)
@@ -56,6 +67,7 @@
 - [A grand bargain on energy?](2ca6c0a0-0423-4b51-ae35-719b913c2b2a.md) · *markets*
 - [Three ways to watch corporate responses to the Ukraine conflict](e57478a5-f0e5-438c-84fe-072336107e9d.md) · *markets* (gillian-tett)
 - [Russia is once again behind an iron curtain](a4929b08-e6ba-49b0-81cd-886d835a5580.md) · *ft*
+- [HMRC drops lawsuits to close Sanjeev Gupta companies over unpaid tax](ee590801-4882-4cb8-a048-05419c4ef8e0.md) · *ft*
 - [UK regulator hints at potential return to lending for Amigo Loans](7537a0a7-31a1-4ea4-9fd5-ba8e082eef88.md) · *ft*
 - [Chess: England trio play No1 for Bundesliga clubs as absent Ukrainians are honoured with sunflowers](48d573ab-5b2b-4665-91e4-f9a96e1a01fe.md) · *ft*
 - [Russia sanctions spur surprising new relationships](1ed5d2f8-e38c-49c5-9ce4-d98bdbeaa70d.md) · *ft*
@@ -64,21 +76,31 @@
 - [Commodities go crazy](7db838e3-6dc0-45e1-83ba-c8ce1c5544a5.md) · *alphaville* (markets)
 - [An emotional evening at the Royal Ballet’s Swan Lake](53da4e8e-ad6a-456d-a5b9-01fe92ec74e2.md) · *ft*
 - [Toyota/Hino: truck unit not strong enough to overcome emissions data scandal](2bcfd6ca-da08-4d22-98da-fbcd23ddff3c.md) · *lex*
+- [Russia’s war on Ukraine threatens a global food security crisis](02095093-329b-4b66-9f80-13d07350014c.md) · *ft*
+- [Bans bring back the bad old days of travel abortions](dd9a478b-9b0c-44a9-9b13-89114f7b96b2.md) · *ft*
 - [Punishing failure, best economics teaching](6144f10d-99b4-4b2e-bbf4-c030d5ca6b83.md) · *ft*
 - [US shale producers Oasis and Whiting in $6bn merger as crude prices soar](35652204-aff9-4c3b-82b2-fea7144b346a.md) · *markets*
 - [Big Tech faces a moral reckoning in Ukraine](d35c5e95-e0cb-4350-9dbd-e971e7070b63.md) · *technology*
 - [Carl Icahn cashes out stake in Occidental 2 years after activist battle](20049817-0d3d-465b-8a8f-9cc4ffb4d914.md) · *markets*
 - [Zelensky’s comedy series Servant of the People is as funny as it is heartbreaking](8b28fe6a-4f80-4939-b367-6b44b1c0c0a8.md) · *ft*
 - [Scientists identify genetic factors behind severe Covid symptoms](d7c35c45-10c5-46a5-afa7-cc938e292081.md) · *ft*
+- [Peter Grimes, Bavarian State Opera — slick but hollow](2ce2e204-dda4-464c-883a-7c339ded2b05.md) · *ft*
+- [Go the whole hog with suckling pig](c26b1f3e-3da3-442b-bc63-16eea4e02f52.md) · *ft*
 - [Russia’s onslaught is brutal, but it is not ‘shock and awe’](eb3f3853-ab37-41f5-9cd2-bf5dfeee0dfb.md) · *ft*
+- [Commodities traders: self-sanctioning is already upending energy markets](3f1eff67-2c1a-4ec3-ae59-e6e3ec9810c2.md) · *markets* (lex)
+- [Amazon rainforest is losing its ability to recover from destruction](9bb87474-49de-4ac1-92f0-cc291f789357.md) · *ft*
 - [Former Mishcon partner fined for breaking anti-money laundering rules](85a863e0-f98f-458d-bb31-bb523913259f.md) · *ft*
 - [How one Russian-born founder is trying to help Ukrainian refugees rebuild](8331e423-8793-4e87-8990-9a17a09eeed4.md) · *ft*
 - [Debate intensifies over proposals for Russian oil ban](274ef590-6af9-4276-9c4c-c38b7ac840ad.md) · *markets* (martin-wolf)
 - [UK housing secretary threatens industry over tower block safety](09589cf5-63a9-4400-acb6-0b63e9102d6d.md) · *ft*
 - [Vladimir Putin’s stealthy reabsorption of Belarus](160ebb62-c5d0-4d5f-b31c-52b4dc37e77c.md) · *ft-view*
 - [Occidental/Icahn/Buffett: oil rally helps titans close or extend wagers](1d267e8b-4788-4431-80d3-fa319f9ee5dd.md) · *markets* (lex)
+- [Tackling the Covid pay gap](c6f4176c-4aba-46c3-9ceb-1d88491b2d18.md) · *ft-view*
+- [Foreign secretary admits UK has been ‘slower’ on Russian sanctions](04a52ec8-7049-4148-b161-4ab5b6b91044.md) · *ft*
+- [UK resists demands to loosen visa restrictions for Ukrainians fleeing war](61767b3e-36da-4daf-abe8-f69a9648a437.md) · *ft*
 - [‘People don’t want to go to Russia’: Putin’s ‘humanitarian corridors’ spark anger](36fac8f4-234c-4499-ac68-38e27f0a7f21.md) · *ft*
 - [Tech tightens Russian sanctions](dd760d0b-6bd5-4def-b741-bc78abd085a2.md) · *technology*
+- [Boris Johnson looks to increase North Sea oil and gas production](654b3cb4-f98c-49d5-bd80-0b87260b14f1.md) · *markets*
 - [Oil industry pleads with Wall Street to stop holding back investment](e45ab85c-f211-46d4-ba44-6b30de548ab4.md) · *markets*
 - [Political decisions are needed ‘in days’ to secure Iran nuclear deal](68a7569e-afb6-4e41-bf58-43fbb0cfb15d.md) · *ft*
 - [Russia escalates shelling of cities as land advance stalls](9acf1660-4ed5-4732-8c47-6051babf3c36.md) · *ft*
@@ -92,19 +114,35 @@
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](0abd49b5-8a3c-4079-9212-78a24efefe72.md) · *ft*
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](0b8a1ea1-3774-48ab-8d42-6070853fbb99.md) · *ft*
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](1036e306-11aa-45ba-b943-764be72246ae.md) · *ft*
+- [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](2433da24-638d-4d84-806d-6d58968b1977.md) · *ft*
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](25a53dad-b534-4e09-a8ed-343d66a6cb01.md) · *ft*
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](30d9b168-6e11-43b2-ac0c-4207d54c8f94.md) · *ft*
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](321da4eb-953c-469e-87ea-1ab6eb000f3a.md) · *ft*
+- [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](3b75bcc4-57ea-4fdf-a64d-3631a645d249.md) · *ft*
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](3e454fc7-7f10-4ae7-b8e2-f374f5280d5b.md) · *ft*
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](45329a09-a7b3-4ddd-a40c-a63b51609d4e.md) · *ft*
+- [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](49a0bd37-d414-47ac-b50d-cf26a3568dc7.md) · *ft*
+- [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](50bff975-c80d-4ca8-a2f7-4af4fe83ef95.md) · *ft*
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](50e8e9c6-4cc6-484d-aaf7-a5aa8e21fe74.md) · *ft*
+- [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](52add900-3ed5-496d-b8d8-ad111a818651.md) · *ft*
+- [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](52d38223-1e9f-46e8-9ba8-5d4e449fad12.md) · *ft*
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](558c4224-1715-435c-86da-4b61b18ce050.md) · *ft*
+- [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](5716e196-6ace-40da-bf76-c0d0b4588d7c.md) · *ft*
+- [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](6888ce69-cc04-4257-9634-6f6b8eda287a.md) · *ft*
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](6973b733-4be8-4798-85cd-56bbae6ae606.md) · *ft*
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](69aca9da-ea23-439f-ab0d-4ba37f984507.md) · *ft*
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](6e9ef3a7-b349-4407-924e-1e36ab1c12d8.md) · *ft*
+- [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](7d220fab-99b7-4c53-842b-5f6408fc3ebc.md) · *ft*
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](7fe7a7bf-63b3-4692-8f5f-e9222bf16457.md) · *ft*
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](7ff54ff6-ee20-4795-879c-b8ad920a8de6.md) · *ft*
+- [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](8616d6ce-b8fc-43c5-86eb-87f0308b6409.md) · *ft*
+- [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](8710dd08-1a68-45f4-8d09-0bac9ea647bc.md) · *ft*
+- [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](8a29d882-3552-4b5a-98cb-0c78e6f1ebfd.md) · *ft*
+- [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](8fad642a-4f8c-46df-a392-770ebaac3ae0.md) · *ft*
+- [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](918657aa-a3bd-4d8f-8084-5291162299f8.md) · *ft*
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](94655bfa-81ae-42aa-9698-de4592205fa6.md) · *ft*
+- [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](97dc6cff-bc25-4b28-a71f-b2c1fe980aa5.md) · *ft*
+- [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](9e90ea3d-84b5-4ffe-b014-8e7689a43ea5.md) · *ft*
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](a29d2d7d-fb07-4976-bd76-45100df07bbf.md) · *ft*
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](aa8fc095-6665-4600-8d38-1b68558ea5c9.md) · *ft*
 - [Ukraine war news from March 8: US and UK announce bans on Russian oil, McDonald’s leads latest corporate exodus from Russia](ab888337-1e49-44d7-ac7f-91106960b977.md) · *ft*

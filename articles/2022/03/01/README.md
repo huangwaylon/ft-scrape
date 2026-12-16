@@ -1,12 +1,13 @@
 # 2022-03-01
 
-120 articles · [March 2022](../README.md)
+162 articles · [March 2022](../README.md)
 
 - [FT Crossword: Number 17,031](de285c4b-b068-4439-a813-c92ad7a84ac5.md) · *ft*
 - [Letter: Putin’s security concerns were always a red herring](9c6757e9-9021-4780-a054-1b09bfdf5d8f.md) · *ft*
 - [Letter: Finessing the bitcoin prisoner’s dilemma](e50cf5c9-9d21-4aa7-a429-b0dd04508433.md) · *ft*
 - [Letter: Corporate culture comes in all shapes and sizes](b725f962-2889-4e0a-b90f-dbed0986676b.md) · *ft*
 - [Hong Kong airport is falling off the radar](9c199af4-5934-44c1-bea8-33189b9dd1bc.md) · *ft*
+- [India sticks with Russia after Vladimir Putin’s invasion of Ukraine](6c52b083-d38a-40c9-9e23-2747c913065f.md) · *ft*
 - [Global dividend growth set to stall in 2022](b2206887-215f-4989-915b-fb3a0ffe20cc.md) · *markets* (equities)
 - [UK stake in OneWeb no guarantee production will shift from US, big shareholder says](4c351556-bd84-4f4f-bca4-297f2122460c.md) · *technology*
 - [Ukraine seeks EU membership](f2f1b7d5-2270-4612-86a8-c532548b9bde.md) · *ft*
@@ -15,33 +16,46 @@
 - [Letter: Obituaries for neoliberalism are premature](e2b82257-cdf9-4e68-83d1-5870c8a613f3.md) · *ft*
 - [Letter: Redefining role of business in society has wide support](0fb937bc-c236-4a6c-b49e-b9ff82a1a3ee.md) · *ft*
 - [Letter: Use Afghan frozen assets for its starving children](132eb7c1-e8ef-44f3-84b3-a6cbe5355564.md) · *ft*
+- [Londongrad will stand so long as enforcement stays weak](79b8bcbe-95cd-4db7-9be5-d6a821d3c569.md) · *markets*
+- [UK insurers reveal misgivings over reform aimed at freeing up billions for investment](c32128d0-5619-4824-b994-820bc76e8414.md) · *markets*
 - [Wall Street and European stocks drop as traders seek shelter from risk](3d625fca-308c-461c-b66a-cdcbe6daeb56.md) · *markets* (equities)
 - [Brazil’s beef industry starts to tackle methane emissions](ab9ceb79-0777-499e-a04a-beb412039159.md) · *ft*
 - [Farm workers feel the heat from climate change](f2d386c2-f5c2-44ae-be24-d5a670a51c84.md) · *ft*
 - [Something in the water – the rise of aquatic art](cba04fd9-64f4-464e-ab1b-eba6caa24acf.md) · *ft*
+- [The therapeutic power of water](60c9b3d7-a151-4203-abbd-ad617e552155.md) · *ft*
 - [The squeeze on Russia continues](e62afa5d-d6cc-40fb-8f46-7d270d5329b4.md) · *ft*
 - [Further reading](0870d9fd-0cc4-44e5-a0c2-2746cfc59e4b.md) · *alphaville* (markets)
 - [India’s biggest biscuit maker Britannia has appetite for acquisitions](4695a105-3d04-49df-9f76-24413fcf1752.md) · *ft*
+- [UK energy group ditches North Sea deal with Gazprom](743b65c6-9084-4bed-a581-8d935b0e88d4.md) · *markets*
 - [Better UK sick pay will help us live with Covid](3a6d86b7-58d1-40cf-a6b9-10e58935559d.md) · *ft*
+- [Putin’s war: businesses and billionaires forced to pick sides](899d35d8-c5d3-463c-9d95-a998faf585cb.md) · *ft*
 - [Labour shortages and inflation: why UK labour relations are hotting up](8b601e59-1dd3-451c-84a0-e60b4d2eb835.md) · *ft*
 - [Polished performances: the world’s top shoeshining services](7919d70f-cd9c-46f8-899e-3b8c0ff37743.md) · *ft*
 - [Digital income tax pilot must be expanded](f86adfbb-dbe6-4392-9144-5a9342780880.md) · *ft*
+- [Succession dramas add impetus to UAE’s draft family business law](d8e60a80-559c-4558-8a15-a78fc880800d.md) · *ft*
 - [Suzy Klein: on a mission to make culture a BBC fixture](999d1bb3-7370-4726-9f6f-676de28d2414.md) · *ft*
 - [What is the best way to fund long-term care?](60262c5c-2723-4c2c-8739-970891db4b6b.md) · *ft*
 - [Risks to global supply chains rising as climate change worsens, IPCC warns](83f0e5c3-f399-444e-be46-23b3a7e33630.md) · *ft*
 - [Shanghai ETF assets surge by 26% in 2021](e7f6b48a-80c6-4317-a835-e8b810fcadf2.md) · *markets*
 - [Ukraine seeks fast-track membership of the EU](a64c2b7a-dda4-4452-ad04-f308ff26e694.md) · *ft*
+- [US focus on Ukraine stokes worries about Joe Biden’s commitment to Taiwan](39e4c693-0678-41c5-9cd8-8ff6aeb27a94.md) · *ft*
+- [Australia’s Crown Resorts sued by financial watchdog for alleged money laundering](36fee173-25d7-4606-916e-0f00d101850d.md) · *ft*
 - [Military briefing: Russia rethinks line of attack](88c4e349-9179-4bce-85d4-9d772304b13b.md) · *ft*
+- [Israeli judge lifts gagging order revealing Celsius Network CFO’s arrest](b379157c-93ae-4e28-8bf0-9f777811efd3.md) · *markets* (technology)
+- [Biden to call for global unity on Ukraine in first State of the Union speech](bb787a48-dafb-4d3e-915f-acb0c6f690f1.md) · *ft*
 - [Hong Kong residents empty store shelves as lockdown looms](c3fe00fb-5f82-4bc1-b15d-52e108143ec3.md) · *ft*
 - [Daily Mirror publisher warns inflation will hit profits](00980909-6df2-4d92-8adc-542ba65e3149.md) · *ft*
 - [UK fund manager Abrdn rules out Russia investment for ‘foreseeable future’](93ca8857-92de-4b95-a6a9-6273addcf1e0.md) · *markets*
+- [From Fellini to Doja Cat: Flora Yukhnovich’s vision of Venus](3c317f11-7cbe-4ef8-bb0f-c627b2e6fd08.md) · *ft*
 - [Archegos and banks in settlement talks amid block trades probe](96d549b5-31c0-4d24-9a57-dc58a203ec8e.md) · *ft*
 - [Tears of relief on Polish border as flow of refugees inches to safety](6312a4ae-14bb-4540-bd33-2ceb8479d0fe.md) · *ft*
 - [How Putin’s assault on Ukraine turned Europe’s Russia policy on its head](c60bf50e-27f2-495f-a57c-d025416f6ab3.md) · *ft*
 - [Russia steps up bombardment of Ukraine’s biggest cities](e51014c3-0b97-4a3d-8a19-bc49b3ccd042.md) · *ft*
 - [Flutter profits hit by efforts to tackle problem gambling](c71d66de-4b93-48df-a4c7-899e69b5f3a2.md) · *ft*
+- [What the Ukraine war means for the energy sector](87f81724-7d31-4e84-a942-3d4f26e1bf0c.md) · *markets*
 - [The tricky world of game censorship](c179cc8a-e721-4fbf-be89-68c10b55be3b.md) · *technology*
 - [Ukraine war likely to delay interest rate rises, says Man Group chief](76eaa674-1dc9-4faa-8060-695ef540ebc6.md) · *markets*
+- [The incoherence at the heart of anti-westernism](d1c99cbb-3494-45dc-87bc-1b76d5fca77b.md) · *ft*
 - [Toyota: cyber attack lames lean manufacturing exemplar](856bba29-6396-4b71-aa54-516de87a1ce8.md) · *lex* (technology)
 - [US bankruptcy/J&J: new turn for Texas two-step](3030b265-1b1f-4e13-bd4c-dd12a5f6c3fd.md) · *lex*
 - [Keir Starmer is taking on the Labour left over Ukraine](428b94c0-8530-4583-8326-6f15dcc65353.md) · *ft*
@@ -49,22 +63,33 @@
 - [Investors bet Ukraine crisis will slow pace of ECB and Fed tightening](0886ebb2-a9a5-45d6-9577-559aab413286.md) · *markets*
 - [EU weighs cutting off Russian banks VTB and VEB from Swift](e3981063-0f72-480b-af81-c439b9de9cbc.md) · *ft*
 - [FAWUK: the answers](deb4754f-ad9b-42c5-a438-3c562f94f472.md) · *alphaville* (markets)
+- [Germany’s defence industry transformed by Scholz’s €100bn response to Ukraine crisis](3cff6597-a013-414b-914b-81769aa27c6f.md) · *ft*
 - [Iran’s experience signals banning Swift will not work as expected](e8705d48-bfea-4f95-af3b-af13c1e4305d.md) · *alphaville*
 - [World’s biggest shipping groups suspend Russian cargo bookings](a0b51d7e-a33a-4018-98b9-4ce486080ccf.md) · *markets*
 - [The Batman — Robert Pattinson’s grungy avenger is more sleuth than superhero](b5caee49-780d-494f-9916-8a75841b22a1.md) · *ft*
 - [Get Rich or Lie Trying — how the influencer industry really works](39d9d15d-74c4-49cb-b7a3-13d0080f550d.md) · *technology*
+- [Target delivers upbeat outlook after rapid growth in pandemic](bd9c06a6-938b-49b0-ade8-d299427da9cb.md) · *ft*
 - [China ready to ‘play a role’ in Ukraine ceasefire](e32aaff8-af24-46e1-8c7c-2a7d09387e45.md) · *ft*
 - [Russian magnate Mikhail Fridman says direct criticism of Putin risks reprisals](d3eda5d8-0650-4bf9-b327-1d3437851df0.md) · *ft*
+- [International Criminal Court to investigate alleged war crimes by Russia in Ukraine](b1a8f38a-d405-469a-b697-f53a18d6f61d.md) · *ft*
 - [A Duty of Care by Peter Hennessy — building a better post-Covid UK](5c6278f7-682a-4aad-96c3-ad28153c13a8.md) · *ft*
+- [Intelligence failures hamper Russia’s Ukraine mission](ba440d90-b0ba-4a73-a138-9cb1229b6cac.md) · *ft*
 - [Euroclear shuts off exit route for rouble bond investors](26d7d317-098e-4777-8593-8bee658b566c.md) · *markets*
+- [Putin has reignited the conflict between tyranny and liberal democracy](be932917-e467-4b7d-82b8-3ff4015874b3.md) · *martin-wolf*
+- [Russia’s oligarchs powerless to oppose Putin over Ukraine invasion](5cd2c951-6b23-4e07-a72d-4731f7a71b58.md) · *ft*
 - [Kyiv keeps wheels of state turning under Russian bombardment](cd9e7068-b721-4c59-915d-e575018cf16f.md) · *ft*
 - [Non-EU migration into UK offset by drop in European workers](cf6f2e06-b8c1-4113-8889-de1c3132cbb2.md) · *ft*
+- [Ukraine/Russia: bitcoin, potential sanctions buster](6a7fb1a5-639e-4ed6-92ce-b37619361efc.md) · *markets* (lex)
 - [Moscow to ban foreign investors from selling Russian assets](1a04fd70-1a64-4277-8c0d-00e49402c3be.md) · *ft*
+- [It’s like the Napa Valley. . . in Hampshire](58ec2d72-6b79-4b18-a4fd-ed059279ba84.md) · *ft*
+- [IEA members agree 60mn-barrel oil release in response to Ukraine war](bfdacf01-ea21-4184-aa39-bd3a5577c3d1.md) · *markets*
 - [Italy’s economy bounces back after pandemic](04987ba4-1ac8-4fd6-b44a-2b83895f6256.md) · *ft*
+- [Priti Patel bows to pressure to widen Ukrainian refugee rights](72015d6b-1f0c-4438-b1b5-6bd38748eb18.md) · *ft*
 - [Latvia’s president calls on EU to embrace ‘moment in history’ and admit Ukraine](51c033d1-cc11-4c72-b873-26e13c28845c.md) · *ft*
 - [Germany’s foreign policy shift is about more than Ukraine](2a0c5c3c-acba-4d34-953b-a6ee9407ebfc.md) · *ft*
 - [Stellantis plans to double sales by 2030 in electric shift](a2d6ff38-b8dc-4916-af50-139a7f512c3c.md) · *ft*
 - [Russia-focused funds with more than €4bn in assets freeze redemptions](471a38c2-9bf5-4f1b-9bcd-82463b9323ab.md) · *markets*
+- [Russia’s invasion of Ukraine leaves China facing a difficult balancing act](086e7ea0-c52a-445d-bf87-1431a9182633.md) · *ft*
 - [A sea change is needed to tackle climate change](af1b92e0-6d38-4b76-9737-e6708b4707d2.md) · *ft-view*
 - [Boots sale thrown off course by fewer buyers and market turmoil](d42a88a7-1c9c-43ce-add9-cbc60dc5d38e.md) · *markets*
 - [Raiffeisen chief commits to Russia but suspends dividend](9592d376-de4b-47a0-b1ec-1934b65b569b.md) · *ft*
@@ -73,9 +98,13 @@
 - [UK starts urgent review of exposure to Russian gas and energy groups](41620abc-2a5d-401a-bae0-24652169b5c2.md) · *markets*
 - [UK moves to regulate minibonds in capital markets shake-up](33a918d5-08f5-4d5a-b5a9-ee13733be361.md) · *markets*
 - [What are the main points of the UK’s economic crime bill?](7522fe69-f8a7-480c-bd4c-af5f7a266165.md) · *markets*
+- [ExxonMobil to exit Russia operations as it condemns Ukraine invasion](76db0e18-7c7e-4b96-9ee5-81dcfca18f34.md) · *markets*
+- [South Africa judicial inquiry points to ‘widespread corruption’ under Zuma](45606e25-bb9d-44ba-b218-90cc97c84426.md) · *ft*
 - [The music stops as Russia’s artists and athletes become cultural pariahs](041eccb5-0d06-489a-bc47-e800a89d1876.md) · *ft*
 - [FirstFT: Biden says Putin will ‘pay the price’ of Ukraine invasion](98dcfc66-e820-4417-af44-d7ecc3271a65.md) · *martin-wolf*
 - [Biden declares Putin ‘isolated from the world’ and hints at more sanctions](8c83b28c-f66a-40b7-8891-580cee99ce21.md) · *ft*
+- [Sberbank’s Austrian unit is first bank to fail after sanctions on Moscow](7cc30484-9fc1-4bdf-8fd4-51409f82da1f.md) · *markets*
+- [Is paternity leave the key to workplace equality?](41c1d838-8f48-4a94-bdc5-3f33f0aa944c.md) · *ft*
 - [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](01d3e0ce-3581-4d11-8a7e-166e8e7cdb48.md) · *ft*
 - [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](097303cc-b7be-4421-bef7-0f2acaf63d76.md) · *ft*
 - [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](0a0befcf-2164-4797-a55e-c809483c487e.md) · *ft*
@@ -87,13 +116,23 @@
 - [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](255c9de2-4ff7-4ce5-9202-c35b6ecb1585.md) · *ft*
 - [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](2d60678f-ce96-4329-bf79-1e3ff1f8843e.md) · *ft*
 - [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](2f05ee2e-bf60-4206-9410-6a1fad0bae7a.md) · *ft*
+- [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](30d19ace-afb1-49c8-9921-3cb8e9aeab0f.md) · *ft*
+- [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](3870cfab-c927-4f4b-8179-d5abe269c301.md) · *ft*
+- [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](388587dc-fbce-4faa-85a7-d8ce46d663a5.md) · *ft*
 - [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](38ce6ab8-de63-4474-92df-869a7bf8ce57.md) · *ft*
+- [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](4043f84e-d594-456d-bda1-4119ae1622d5.md) · *ft*
+- [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](40811222-aca2-4ddf-9678-db2e01cc088c.md) · *ft*
+- [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](49442077-547b-477c-98fe-5190d36b9135.md) · *ft*
 - [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](4cdc4a06-6db9-4989-968c-a59bad5c0b49.md) · *ft*
 - [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](4e20b42f-741d-4bbd-85a0-93fd8e636b67.md) · *ft*
+- [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](50def653-7ee0-450a-afbb-c721f3f7faa9.md) · *ft*
 - [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](530ef572-101e-4a2d-8e8d-9292caf9f90a.md) · *ft*
 - [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](55d375a4-8185-4000-ab12-b9905365ebd5.md) · *ft*
+- [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](562e1c42-b26a-4915-a20f-14116be1976b.md) · *ft*
 - [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](58b79984-6f87-46ab-9c32-0b87c37c34da.md) · *ft*
+- [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](59907817-fbba-4c6f-b3f5-28c886667ce0.md) · *ft*
 - [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](624938e5-0fb3-4c82-8d04-2248e0fec2b1.md) · *ft*
+- [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](769e767c-8355-4c71-af6b-cda86f955721.md) · *ft*
 - [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](80aff2c7-a902-4302-802c-f048b67d6af1.md) · *ft*
 - [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](818f221e-7b63-49d1-ac76-615a398c6c39.md) · *ft*
 - [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](86f8a88c-8e13-471e-9f31-b33ed017b246.md) · *ft*
@@ -109,6 +148,8 @@
 - [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](bc8c7ef1-c75d-4568-942c-4e2bf5b24bcb.md) · *ft*
 - [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](c12bde3c-1e53-4abe-9644-431288875876.md) · *ft*
 - [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](c68e1e52-f030-4beb-bde4-0b6e2b8c1085.md) · *ft*
+- [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](cb34f970-62fb-458b-a164-d04fb93411ae.md) · *ft*
+- [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](cb3924d8-b554-4b31-93e3-b447f7714bdf.md) · *ft*
 - [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](cc136d01-0c17-4df8-a9b1-aa4f66146c69.md) · *ft*
 - [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](cdb28372-ae8b-4ddd-a6f3-23e4600069f4.md) · *ft*
 - [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](cde1a3c5-9143-457c-9e9f-a09edfec8148.md) · *ft*
@@ -121,4 +162,5 @@
 - [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](f142e84c-5e4a-4b0b-ae6e-5e4f182fc956.md) · *ft*
 - [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](f65a1c06-0085-4694-a6aa-cc324003f006.md) · *ft*
 - [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](f959c4e5-d33b-4903-9936-112cbb9999bc.md) · *ft*
+- [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](ff209e9b-4848-41f2-8328-5a24fa83e825.md) · *ft*
 - [Ukraine war news from March 2: Russian forces bombard cities, Pentagon says advance on Kyiv stalled](ff8f63c4-ea05-4225-bf79-9b1be61169ea.md) · *ft*

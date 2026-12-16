@@ -1,6 +1,6 @@
 # 2022-02-03
 
-171 articles · [February 2022](../README.md)
+172 articles · [February 2022](../README.md)
 
 - [Letter: The seductive allure of celebrity endorsement](90f3ef93-bfa2-43bf-9f32-b1ddce2474e6.md) · *ft*
 - [FT Crossword: Number 17,009](e4dd81bc-1fdf-43c2-b03c-ba9e218a24cc.md) · *ft*
@@ -111,6 +111,7 @@
 - [Russia halts broadcasts by German media outlet and annuls journalist accreditations](6c63f0ef-0996-40b0-839a-9c77c6454421.md) · *ft*
 - [Google and TikTok give Meta an AI lesson](acfcf78f-fdfc-4c50-9ea1-14a8cf2e636e.md) · *technology*
 - [Future shareholders reject pay proposals worth more than £40mn for chief](7236d9d2-6a31-4d23-a4d6-3736b43032f0.md) · *ft*
+- [Argentina’s IMF deal offers a warning on emerging market debt](c4aee76a-0415-47ed-b1ab-285bdc2baa4e.md) · *gillian-tett*
 - [Space disaster epic Moonfall asks: what would Elon do?](396c8b60-da86-4146-abce-2e66c9dccad4.md) · *ft*
 - [Vote cast in error allows Spain labour reform to squeeze through parliament](d8489e04-3e46-465b-9caf-e9f26b770384.md) · *ft*
 - [US says Russia plotting to fabricate pretext for Ukraine invasion](56235d18-b5fb-47c9-97a7-93720cff62a2.md) · *ft*

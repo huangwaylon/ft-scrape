@@ -1,6 +1,6 @@
 # 2022-03-02
 
-138 articles · [March 2022](../README.md)
+164 articles · [March 2022](../README.md)
 
 - [Letter: On sustainability, business schools must walk, not talk](eeb41085-f11c-4fbf-af4f-4a395baeac18.md) · *ft*
 - [Letter: It’s sensible to think twice before installing an app](64ab18ed-6679-4f65-af73-b1a8888568d1.md) · *ft*
@@ -11,9 +11,11 @@
 - [Chinese people stranded in Kyiv become target of Ukrainian anger](af0dbe39-e31a-4db0-8ea9-6e0cb842f7b4.md) · *ft*
 - [Letter: Shareholder capitalism is opposite of competitive](659511d7-6399-430e-a7e0-1fc9037eb991.md) · *ft*
 - [UK regulator says Floki Inu breached advertising standards](eecfbebc-89b6-4edd-9453-48a2ce711d06.md) · *markets*
+- [Ukraine cities under attack as Putin threatens use of nuclear weapons](6bef2083-9055-46ee-904a-a7188d3534ed.md) · *ft*
 - [Wall Street stocks rise as government debt comes under pressure](8fa4f034-6466-4c92-a5e7-e0ffe80df74f.md) · *markets* (equities)
 - [Letter: Make funds measure their ESG impact to deter greenwashing](14cdfe32-d5f9-4c71-a3f2-0cecedb0d22a.md) · *ft*
 - [Letter: Risk for west is backing a strongman into a corner](a2e20510-11d1-47fc-b824-2c10d38973f9.md) · *ft*
+- [Letter: Is this Zuckerberg’s idea of a joke](da1caac3-8709-476f-b33c-a30393336c4f.md) · *ft*
 - [GSK and Haleon will need time to thrive apart](eecaa279-3cf0-456d-a7f1-8c9c09a8b9d3.md) · *ft*
 - [How to haute desk](83ca9b1a-3351-4933-9f5d-06b533d52a47.md) · *ft*
 - [China shifts stance on Ukraine](b65b97a8-a291-433b-b985-c732cf83d9b9.md) · *markets*
@@ -23,6 +25,7 @@
 - [The big smoke: the top places to drink mezcal in London](a660f35e-15f8-4103-8ecd-a9acc9f5c5a5.md) · *ft*
 - [The $300bn question facing central banks](37e18087-8674-4d4e-92ac-2613ac7eb546.md) · *alphaville* (markets)
 - [Further reading](969ba9ed-2c98-4bb5-b559-8819c5dd2f5d.md) · *alphaville*
+- [War in Ukraine: when political risks upturn commodity markets](cf0212cf-21f3-4520-ae5f-136ce3f78afc.md) · *markets*
 - [Investors can no longer afford to ignore geopolitical risk](1f2c3627-120b-4a09-93e5-4bf265eb76e1.md) · *markets*
 - [Credit Suisse asks investors to destroy documents linked to oligarch and tycoon yacht loans](bfea0069-4143-4e4b-accb-9712ce95a282.md) · *ft*
 - [China shifts stance on Ukraine](523a1a1d-ba16-46da-a1fd-340184a21767.md) · *ft*
@@ -35,12 +38,15 @@
 - [Higher earners still facing tax bills over child benefit claims](ad9ec1c4-ef39-4b7c-846d-468c2810fbb3.md) · *ft*
 - [Joe Biden forced on to the defensive ahead of tough midterms challenge](269f909b-31b5-4f5f-883c-212767a4e494.md) · *ft*
 - [European bonds in wartime](5a9bff81-9259-4883-84b3-f9f2d4b8bb1d.md) · *unhedged* (markets)
+- [The painful birth of EU’s latest sanctions](ec871b0d-9ef0-487c-9818-27210e1da84b.md) · *ft*
 - [Sibanye heading for $1.2bn London legal battle over Brazil mine deal](e8bd203e-f3ad-4081-a934-6dbc3d241cc8.md) · *markets*
+- [Consumer spending drives Australia’s Covid recovery](37c8074f-be3b-4254-9682-24f1c836156e.md) · *ft*
 - [Moscow acknowledges heavy casualties as missiles rain on Ukraine](0f0030d6-b8bd-4122-921d-1369be6a5027.md) · *ft*
 - [UK house prices surge in February despite rising mortgage rates](a1a6e982-a596-4b53-b82c-f52308423f73.md) · *ft*
 - [Ericsson’s Iraq crisis deepens after DoJ says deal breached again](48ae395c-6fe9-46aa-8646-0d51b6504cd3.md) · *technology*
 - [Ukraine confronts cold reality in quest for EU membership](13ce2318-8e6c-467f-ab55-fc8b090e9e56.md) · *ft*
 - [Military briefing: Kyiv and Kharkiv under siege](86c8c97e-c6f3-4a5f-96e1-770ffb1887d9.md) · *ft*
+- [Oil soars to $113 as European energy groups shun Russian crude](dc93a656-5305-4642-9bc5-6922e33faa06.md) · *markets*
 - [Floods in Australia decimate insurers’ natural hazard budgets](d23b746e-5e3f-4771-845c-56a79c316635.md) · *ft*
 - [Is paternity leave the key to workplace equality?](9cd2d174-c7e1-426d-8740-1b0404a57b02.md) · *ft*
 - [China shifts stance on Ukraine](cca053dc-df6f-48eb-9893-751382c9d675.md) · *ft*
@@ -57,6 +63,7 @@
 - [Ford steps up electric ambitions with higher sales targets](30d5eac4-5c77-4a05-8da1-b9aa0be69bf0.md) · *ft*
 - [Siemens suspends operations in Russia following Ukraine invasion](b9f3bc37-396c-4097-8d00-61f096bf8b7e.md) · *ft*
 - [Aviva lifts capital return to £4.75bn](159d8cd1-9c0d-4ba7-8ae7-292f7cc0bf92.md) · *ft*
+- [Ukraine marks an end to Brexit illusions](76614c19-65a3-4fb5-8f40-c7951ba2ef68.md) · *ft*
 - [Hong Kong top lawyer leaves city abruptly after police questioning](0f70fb83-89e3-467f-87c1-106c14fb077f.md) · *ft*
 - [Contract bridge: compound No-trump deal challenges Teams players](d1453e88-f32d-4252-b468-e49db4d02c6e.md) · *ft*
 - [The Lex Newsletter: bright prospects for neon price dim chip outlook](056d4553-46df-4967-b8f6-d5aeb124c0e8.md) · *markets* (lex, technology)
@@ -66,6 +73,7 @@
 - [Powell backs quarter-point rate rise in March despite Ukraine war effects](b947c196-7b5c-44b0-8769-ef6f66580356.md) · *ft*
 - [Western allies must respond to Putin without risking escalation](b3d2bce8-11d7-4808-82fd-bd0417bd2ded.md) · *ft*
 - [UAE suspends visa-free travel for Ukrainians](502225bb-9bd8-4b3d-889b-0273f37e15eb.md) · *ft*
+- [Paris Fashion Week opens in sombre mood](725f6400-ca80-4c49-b04e-113f07df4999.md) · *ft*
 - [Russian shares traded abroad plunge as sanctions trigger ‘panicky’ selling](aef419fa-c8e4-4b78-ae6b-1aedd0ddebc6.md) · *markets* (equities)
 - [Help to Buy’s legacy: higher prices and richer builders](f1a7bd5c-eb1a-47f8-ae85-6366397b3877.md) · *ft*
 - [Extreme North by Bernd Brunner — a voyage through an imagined past](a9a0da9d-c2a5-420b-bf98-341ff34b495c.md) · *ft*
@@ -76,6 +84,7 @@
 - [Gold fetishism has had its day](1de156dc-e4aa-4afb-accf-69c62193cbc6.md) · *alphaville* (markets)
 - [Air power counts for little in Ukraine war as caution prevails on both sides](faf80b4a-1f17-48b1-8df3-1522ad3cb3a0.md) · *technology*
 - [Clement Crisp — FT dance critic of 60 years who wrote with eloquence and wit](7f17363f-4bde-4902-85d8-10196eda96bc.md) · *ft*
+- [Citigroup warns it risks losing $4bn from Russia exposure](43746558-e6c7-4e87-9564-e7aab4592be0.md) · *ft*
 - [Russian banks: sanctions raise risk of liquidity shocks](2cca7780-36fd-4232-a27c-3cf764264241.md) · *lex*
 - [World leaders agree to draw up ‘historic’ treaty on plastic pollution](88e47798-a128-44be-a4b0-712ef7d83cf8.md) · *ft*
 - [Mikhail Fridman loses control of LetterOne after sanctions](c1837a20-6147-45c5-876c-add96ee8432c.md) · *ft*
@@ -85,16 +94,22 @@
 - [Ukraine crisis fuels political tensions over commodities](0cc55f85-5a4a-4dd6-9f24-9ec21f43960c.md) · *ft*
 - [Pharo Management takes a hit from tumbling Russian debt prices](bf5d732f-b2e0-4b3b-a545-64cdf85aeec5.md) · *markets*
 - [Wintershall Dea to receive no Russian revenues until sanctions lifted](ab944599-04d5-4389-bb2c-64cb9aa266d8.md) · *markets*
+- [Ford: EV segment breakout poses internal challenge](5920158f-f000-4a8b-8c82-f8428cde6c30.md) · *lex*
 - [China must press Russia over Ukraine ceasefire](db080665-a68b-41aa-bcc5-8affe76310cb.md) · *ft-view*
 - [Everton FC suspends sponsorship deals with Usmanov-linked companies](fc2843e2-36b0-49e0-b240-0a25f2062580.md) · *ft*
 - [EG Group seeks audit delay for third year running](4d9985ad-b3d8-4cd9-b5bf-efffe7019e67.md) · *ft*
 - [Russia ETFs: brave or foolhardy, some investors are buying the dip](1a519aa3-7907-4e36-985f-ca550f1ba564.md) · *markets* (equities, lex)
 - [Sunak plans overhaul of ‘generous’ R&D tax credits](c948c5c5-06cb-4770-a789-e8146df49014.md) · *ft*
+- [UK eyes seizing the property of oligarchs hit with sanctions](71a856af-061b-49cc-8c30-7819d2296f96.md) · *ft*
 - [Libel claim against Financial Times journalist thrown out](09e83e6e-62ca-4dc4-907d-759f097f1570.md) · *ft*
 - [Apple’s Russian withdrawal](5045e44f-619b-4a8e-aa69-99f681c71df8.md) · *technology*
 - [EU seeks to prevent use of crypto to avoid Russia sanctions](325864c5-01c5-4373-bdd2-aaa56400b30b.md) · *markets*
+- [FirstFT: Russia captures first major city in Ukraine](cbfeb0f2-e2c2-4f94-9c21-0ae840cd3bd3.md) · *gillian-tett*
 - [US delays missile test days after Putin declares Russian nuclear alert](21c6c6bc-9fb1-4b1c-9319-ab11ff527f3a.md) · *ft*
+- [British Land aims to end London rental contract with Gazprom](16c285ee-016b-4d0f-ac84-d3a50a7f5cad.md) · *markets*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](012cf7e4-f4dc-4aa7-9db6-1702fe4d3d80.md) · *ft*
+- [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](045cfd7d-677b-4832-b40f-92668c34454f.md) · *ft*
+- [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](0793cded-b614-44fd-bb60-35828495aec9.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](0e4b5fe5-51d4-49fd-859c-371d7db9a5e5.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](1a40a6fa-565d-40d2-a75b-5055f48745c6.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](1d52ed8c-5468-491a-9d34-9b8d57634044.md) · *ft*
@@ -104,30 +119,41 @@
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](26d019d7-5481-4523-970e-cd8dd28ccd4e.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](2f54350b-18b1-4fd1-a3a2-51a9ad6a3af3.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](3072cd98-423f-4891-9cad-cafbb91e515a.md) · *ft*
+- [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](3445e95b-cb08-4944-965b-877d8cc7ed22.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](376668fb-c81e-4f77-a362-cad8fae340a0.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](39072241-bdce-477d-8919-734d34447fe4.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](39a842aa-cff9-4843-ae42-bc18a8b128ef.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](39aeecb9-7369-4382-ae90-57f8c3f4b5dd.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](4bb8ea51-118f-4343-85df-77498e4969bf.md) · *ft*
+- [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](4e5f1353-a65c-44dd-9e5b-a046036782c9.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](5182852f-9771-4b91-90ca-e628be983982.md) · *ft*
+- [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](53afb644-7dce-45bf-b5de-d47543cd2c52.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](59b07f87-b636-42e1-b489-b040ff21cdea.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](5c7eaa6d-2b1b-400c-be6a-2c476b8b4437.md) · *ft*
+- [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](66190b93-59b3-492b-bc9b-ce95b9d712be.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](70632e1e-94fa-4328-8602-2e10754b8d71.md) · *ft*
+- [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](70efc4e9-510c-45f7-a500-daeb2bb28683.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](71af640f-e916-4812-8584-25c712bcfa45.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](76a956ae-3b3a-4af6-9dda-b70fe0fc087e.md) · *ft*
+- [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](7824e67e-bc02-46d6-83dd-de31010cba11.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](8014dbce-0596-4b60-b9c1-5eced7798e33.md) · *ft*
+- [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](838953f9-40ea-4333-b1c6-2784374df901.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](84c221b3-a5e9-44e0-a7f8-2425b76272e5.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](8d7387bb-3673-4425-810d-b0ae5f857996.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](8fa1746d-f223-4382-894e-36b75bce33ea.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](90607abd-1bd9-459a-bee6-c821d7c99f98.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](960b8c40-06d2-483a-a779-b66259a07e4d.md) · *ft*
+- [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](98ed3b96-e793-4684-b5a8-b3b64df1c682.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](a13b35ea-ba86-4669-a71a-00a44cc0925d.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](a42ab271-d050-4e71-87ea-ece98e2ab76d.md) · *ft*
+- [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](a93fe803-db9b-44ba-9f66-19beab405b37.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](ac93fc0f-c111-403b-ab9b-f9436b0ebf99.md) · *ft*
+- [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](ae266d91-8ef6-44a8-ab16-237680a3b14d.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](b4e448de-a9b4-4f8b-a68a-2d4470333351.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](bfd65116-353f-4bd5-a6bb-aadef4571ab8.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](c40c0b27-7099-4e75-80f1-2da50c3f47ea.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](ca6abdac-31af-45fe-b85c-b92a9b8d6431.md) · *ft*
+- [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](cfe19203-5b99-4a35-ab3e-7c60978fe1ad.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](d128c51b-e17b-4216-aec3-42b06385b965.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](d6b51709-da5b-4cab-9bbc-cf1094707ef7.md) · *ft*
 - [Ukraine war news from March 3: Russian forces continue missile strikes, US unveils new sanctions on oligarchs](d998aa88-d06c-4352-beda-45e82ed8052e.md) · *ft*

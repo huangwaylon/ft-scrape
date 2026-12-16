@@ -1,6 +1,6 @@
 # 2022-02-09
 
-164 articles · [February 2022](../README.md)
+172 articles · [February 2022](../README.md)
 
 - [Letter: Keir Starmer should back Boris Johnson on levelling up](a8ebab9b-3bcb-4941-90df-3a9830d0bdd6.md) · *martin-wolf*
 - [FT Crossword: Number 17,014](d481f1c9-8f50-4ddd-9c86-700708846fda.md) · *ft*
@@ -21,6 +21,8 @@
 - [Letter: Von der Leyen quip recalls master of the malapropism](275a83d0-47b8-4d45-8727-47e62d398ed2.md) · *ft*
 - [UK’s small business support scheme suffers slow take-up](af70fc65-dacb-4085-92da-7c97f0b9cae0.md) · *ft*
 - [With financial tech and AI ethics expertise — what do I do next?](d8c4b5f1-7cef-485d-affd-1ae6b683d86d.md) · *technology*
+- [Women MBAs still lag behind men in salary and career progression](c0e167e5-8276-437e-a346-7547ce83a836.md) · *ft*
+- [Is this the right time for an MBA?](d7799c4a-9c37-4b2c-ac54-021e734b2502.md) · *ft*
 - [‘I want to take the stigma out of second-hand’](878c25b0-c338-4bb8-b41e-aa997d283d35.md) · *ft*
 - [London and Paris at impasse over migrants](eeaf99d5-2896-47de-884c-3516530b7267.md) · *ft*
 - [Credit Suisse shareholders take aim at vice-chair following scandals](629644e4-2ae5-44da-858c-eaff8b224c8f.md) · *ft*
@@ -49,6 +51,7 @@
 - [GSK pledges to step up growth as it prepares for consumer unit spin-off](1b54fbb5-d3f2-48c6-bde7-5100bc82f32c.md) · *ft*
 - [GSK hails ‘step change in growth’ ahead of split](c7481e53-cc5e-498c-8003-f86dce2cd1f0.md) · *ft*
 - [Maersk expects supply chain problems to ease this year](d24aad7f-fd44-4f39-90ad-8dc82df38c36.md) · *ft*
+- [Wall Street stocks rise as pressure eases on government bonds](9909df38-41cc-4422-ab75-d6c24d246b66.md) · *markets* (equities, technology)
 - [Digital payments group Adyen reports 70% jump in transaction volumes](9384f23b-f7ab-43da-bd7a-7c48e66ab9f1.md) · *technology*
 - [Higher black unemployment tests Fed’s goal to be more inclusive](3416e5bd-aa26-4b1c-b6d7-b0207227ed94.md) · *ft*
 - [Housing demand still running high, says developer Barratt](d928497d-a594-43fe-a809-3f07e3b1abb1.md) · *ft*
@@ -88,11 +91,13 @@
 - [Contract bridge: ambitiously punted slam brought home by utilising auction information](0eab6106-1a0b-4661-8e40-ca927921daa7.md) · *ft*
 - [Amundi: big and diversified means asset manager is ahead of the pack](055e0505-641d-4f2e-80d6-ccecd875b7e7.md) · *markets* (lex)
 - [UBS faces $500mn claim after judge rules lawsuit can be heard in London](3e9c5459-cda0-4209-9b81-18fc1dbf51f5.md) · *ft*
+- [History may finally come knocking for Erdogan](de5aa78d-17cf-4c3a-af36-8f2d2dffb062.md) · *ft*
 - [Bel-Air — fresh take on the Fresh Prince gets serious](b0ad96f5-35bd-4639-acc6-f2b5f44bad83.md) · *ft*
 - [It’s time for us all to speak more like the Dutch](29d360f8-fa26-4ade-adb8-298cb2ee1913.md) · *gillian-tett*
 - [WeWork’s London Southbank office hits the market for almost £1bn](3706b827-bf2f-4a25-af12-a41a34b7403e.md) · *ft*
 - [Turkey to target ‘under the mattress’ gold in effort to bolster the lira](b015842e-fcbd-40f8-b3f7-f3bc6d5c43a8.md) · *markets*
 - [Police to question more than 50 people over Downing St Covid parties](08d3434a-34c5-40a2-9a02-c836ee8d0396.md) · *ft*
+- [Iliad bids more than €11bn for Vodafone’s Italian business](c6ac627f-a898-44b1-8a1f-960b34067585.md) · *ft*
 - [Hot property: five homes for sale in Paris](08289e08-3ace-4943-82dd-71bf974f1b2c.md) · *ft*
 - [Petrov’s Flu — a feverish malady runs riot in Russia](058951d8-61e5-4e13-a147-ec563542565f.md) · *ft*
 - [Lip gloss you’ll want to pout about](26998986-00e7-488f-865d-afb693be9f76.md) · *ft*
@@ -100,6 +105,7 @@
 - [PR guru Declan Kelly plots comeback after sexual harassment claims](9a509b20-ebc3-4c05-94d5-bf7cef3b9716.md) · *ft*
 - [FT business books: February edition](925ffabf-4908-4f4e-bd8b-6ee5cef06b7a.md) · *ft*
 - [Credit Suisse paid scant attention to compliance in race to win rich clients, court hears](67655dbd-50a5-467f-88c4-9eefda220930.md) · *ft*
+- [Microsoft pledges to play fair on games as it tries to sell Activision deal](be77fc42-c72c-4f7b-9283-65b49b1370c3.md) · *technology*
 - [Colleges rise to challenge of tackling Britain’s skills shortage](12754e88-3ee7-47ba-b9d0-a72938ba7b3c.md) · *ft*
 - [Malaria research holds lessons for childhood Covid vaccination](aab1e2d8-ecda-4f35-8e4f-9dcc1659e0c3.md) · *ft*
 - [UK to emphasise ‘deterrence’ message in Moscow after Emmanuel Macron’s Kremlin visit](666ba17a-3fa3-415d-ae76-dc7a860467ac.md) · *ft*
@@ -108,6 +114,7 @@
 - [Is that light at the end of the tunnel?](17b50f97-153e-4275-a437-01bf02e634e9.md) · *martin-wolf*
 - [Chipotle: burrito index reflects inflationary guac attack](e857ce2c-9562-46c2-8d67-86258cbd864a.md) · *lex*
 - [Private equity: SEC seeks eternal sunshine of the spotless fee sheet](93d8f393-24e2-4fac-ba03-1f1c6e7e8e09.md) · *markets* (lex)
+- [‘Infinite appetite for beauty’ drives record sales at L’Oréal](c46320a8-d0e1-4212-bab0-2f7ef9d53569.md) · *ft*
 - [SEC regulation is welcome news](ead993e0-fa67-484d-9b60-f87e37bea3c1.md) · *markets* (ft-view)
 - [EU to provide €125mn to help Covid vaccine distribution in Africa](f98c9081-76bb-47d7-8dd5-14b81690d1f7.md) · *ft*
 - [Accounts of Captain Tom Moore charity come under scrutiny](962e9568-0f72-4cf4-a660-dfb8688cbaba.md) · *ft*
@@ -161,6 +168,7 @@
 - [Live news from February 10: US inflation surges to 7.5% in fastest annual rise in 40 years, Head of UK’s Metropolitan Police quits after scandals, Credit Suisse sinks to $2.2bn fourth-quarter loss](dcfa9158-5d37-4240-a00e-fe9dd587a78b.md) · *ft*
 - [Live news from February 10: US inflation surges to 7.5% in fastest annual rise in 40 years, Head of UK’s Metropolitan Police quits after scandals, Credit Suisse sinks to $2.2bn fourth-quarter loss](dd0eb36c-eb8a-4b80-a2b4-d50c0d4d6e48.md) · *ft*
 - [Live news from February 10: US inflation surges to 7.5% in fastest annual rise in 40 years, Head of UK’s Metropolitan Police quits after scandals, Credit Suisse sinks to $2.2bn fourth-quarter loss](e4a68c9e-e0d6-4eea-8725-29070430ce40.md) · *ft*
+- [Live news from February 10: US inflation surges to 7.5% in fastest annual rise in 40 years, Head of UK’s Metropolitan Police quits after scandals, Credit Suisse sinks to $2.2bn fourth-quarter loss](eae29741-09f8-4b37-89ae-159812097a8b.md) · *ft*
 - [Live news from February 10: US inflation surges to 7.5% in fastest annual rise in 40 years, Head of UK’s Metropolitan Police quits after scandals, Credit Suisse sinks to $2.2bn fourth-quarter loss](ebf4f757-89e7-4680-b1e4-e3aa25985e11.md) · *ft*
 - [Live news from February 10: US inflation surges to 7.5% in fastest annual rise in 40 years, Head of UK’s Metropolitan Police quits after scandals, Credit Suisse sinks to $2.2bn fourth-quarter loss](f81c0a18-1054-4025-b123-b08565ff289c.md) · *ft*
 - [Live news from February 10: US inflation surges to 7.5% in fastest annual rise in 40 years, Head of UK’s Metropolitan Police quits after scandals, Credit Suisse sinks to $2.2bn fourth-quarter loss](f8f2a093-3b42-4602-a9f0-5a1925a0e326.md) · *ft*

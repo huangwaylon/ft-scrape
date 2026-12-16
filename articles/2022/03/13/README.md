@@ -1,42 +1,80 @@
 # 2022-03-13
 
-45 articles · [March 2022](../README.md)
+86 articles · [March 2022](../README.md)
 
+- [Having frozen out Putin, Biden is warming to other autocrats](38fdb1cc-0925-4bb9-b0f5-442305c49b74.md) · *markets*
 - [Kirin looks beyond beer with $870mn push into healthcare and pharma](1d99a0be-6e76-4327-8516-da549a5f767e.md) · *ft*
+- [SMBC Nikko trading scandal threatens future of brokerage’s equities division](474feb2b-0fd5-4022-82c8-f539b64ba694.md) · *ft*
 - [Meet the Mozart of watchmaking – and his mentor](609a16f8-706c-4db3-a0ae-8b61165e0f4f.md) · *ft*
 - [The truth about ‘shadowbanning’ is more complicated than influencers think](532d7a85-33c8-4488-a57d-9b226c77417a.md) · *technology*
+- [The kindness of strangers: Polish volunteers mount vast Ukraine relief effort](83e0a594-1b9f-45e1-a811-e4a8d97a8cea.md) · *ft*
 - [The worry of what to wear to work is shifting](ebb02781-8817-417c-af0a-21379b8606f9.md) · *ft*
 - [Rival Libya leader sets sights on Tripoli to replace administration](a685f82d-ac20-4131-bbb9-dd3cab921732.md) · *ft*
 - [Russia’s invasion to have ‘enormous impact’ on world food supplies](ad225932-5600-432f-b8bf-e31b8050c73a.md) · *markets*
+- [Engrossing interplay from Kenny Barron and Dado Moroni at Pizza Express Jazz Club](80be7cb3-6d63-4fbc-8eb2-35b85d66f0ad.md) · *ft*
+- [How can genomic sequencing spot the next coronavirus variant?](bdb5e0ff-65fc-4dd7-a7bc-7fe2510476de.md) · *ft*
 - [Oxfam GB chief: ‘Doing good can’t be an excuse for tolerating harm’](4ab445ff-04e9-4410-8f15-dcbea76abe4d.md) · *ft*
+- [The hyperlocal governments entrusted with reviving the English state](9da58a87-2e95-4ab6-8bc1-4590a1c80a1f.md) · *ft*
+- [Russian vs Chinese: language learning tracks geopolitics](c7308414-cc9a-40ff-8109-487758d4d8d0.md) · *lex*
 - [Russian strike at west Ukraine base kills 35 as offensive widens](8a9c8e30-eada-4061-9765-9d8e71805512.md) · *ft*
+- [Will US and UK central banks raise interest rates despite the threat to growth?](f0a6303f-336b-49e8-a253-f21a101dd029.md) · *markets*
 - [India’s disappointing silence over Ukraine](9e8af1a9-da07-4fb4-ae0e-6f6986ea5b75.md) · *ft-view*
+- [Aid efforts struggle to contain Ukraine’s multiple health crises](beb91ae9-8637-48ad-a07b-c833569017ac.md) · *ft*
 - [El Salvador prepares to launch bitcoin bond: ‘If this fails, a lot of doors close’](5972099a-8a8c-4a85-8216-912cd78b710b.md) · *markets*
+- [Cyanide maker suspends Europe production as energy costs soar](c134f7d2-55f0-4c31-adb1-f5358a633a66.md) · *markets*
 - [UK plans to overhaul human rights laws come under fire](5a27d19c-af2e-4737-9c22-9b6cad4f3aa6.md) · *ft*
+- [We need a grand bargain on energy](5c1140e8-5cd5-4b74-8ee6-4b70f22ca6ba.md) · *markets*
 - [US and China to meet in Rome for high-level talks focusing on Ukraine](c8b3153f-02a9-473a-a52f-86fb59f5c838.md) · *ft*
+- [The west and Ukraine must start planning for the peace they want now](d18a8585-34a0-4339-a0dc-5c24a58b7a63.md) · *ft*
+- [Five super-scenic hot springs](4c03b0a2-b0a3-4cff-ada7-4d7272c3f3ae.md) · *ft*
 - [Daniel Pink: regret can be a rich source of inspiration](df661f84-9c77-4c01-b8fe-1b8508867313.md) · *ft*
+- [Grants for UK-Russian research projects suspended](e60b3ab1-63f8-48b8-8677-c92400562f7c.md) · *ft*
 - [Iran’s Revolutionary Guards claim strike on Israeli target in Iraq](795ff1cc-fb59-4256-a87f-fdc4020d4853.md) · *ft*
+- [Russian strike on base close to Poland sends stark message to Nato](2443a46b-aad5-4360-8847-b61daa71ac01.md) · *ft*
+- [How to puncture Russia’s disinformation bubble](c29fab4f-d386-406d-a5c1-e6119c7a9177.md) · *ft-view* (technology)
 - [‘Great resignation’ adds to appeal of online MBAs](0137c5e7-a04f-4c10-90e6-5e0a3c808d63.md) · *ft*
 - [Do online MBAs broaden access to business education?](17619575-fb4e-4faf-8b69-52033be56fd3.md) · *ft*
+- [Pandemic fuels demand for courses on remote leadership](8841d366-1c76-405a-9146-7af3dd4c9623.md) · *ft*
 - [How to choose your ideal online MBA — and get a place](7ecda4ec-c03d-4671-ac9d-234f1a6857e1.md) · *ft*
 - [Business schools look to AI and VR to enhance digital courses](25aa54ff-21ec-4639-b0ea-37d24e50560e.md) · *technology*
 - [Moocs face challenge from new generation of course providers](6c185bf2-448a-4a6f-8690-d7dd3b387b9b.md) · *technology*
 - [School flexibility helps students handle online MBA pressure](b9ddf201-ba0f-441d-bc16-5da1041c1c25.md) · *ft*
+- [How to make sure the remote workforce is a winning team](d5f50a3c-6494-4510-af47-4cb110948d80.md) · *ft*
+- [Oil price rise sparks growth fears as investors punish energy users](4130028c-c5fb-4643-bdc7-c6da3b3bc0c9.md) · *markets*
+- [Russia threatens to make external debt payments in roubles](299c95ec-8c01-472e-99ec-feeb1a4b2c66.md) · *markets*
 - [An active week for alliances](1e479392-b479-4fad-8ee7-5443e65022db.md) · *ft*
+- [EU in talks over targeting Roman Abramovich in latest round of sanctions](e4ebb442-bbe9-442d-bb29-e490c7c20ae6.md) · *ft*
 - [Russia has asked China for military help in Ukraine, US officials say](30850470-8c8c-4b53-aa39-01497064a7b7.md) · *ft*
+- [Banks told to provide information on oligarchs under sanctions](8ee01734-f392-401f-908b-555fce71fb39.md) · *markets*
+- [Labour calls for probe into peerage for Russian businessman](7262037a-cc4f-484d-875c-08d38504ca60.md) · *ft*
 - [Politics class: UK plans to overhaul human rights law come under fire](97ec74ce-e98b-44d2-baf0-56d45290df23.md) · *ft*
 - [Geography class: Russia’s invasion to have ‘enormous impact’ on world food supplies](1f467b98-1a51-4b66-b72e-8bdd034a0a8c.md) · *ft*
+- [Iran nuclear talks stumble as US rebuffs Russian demands](c4f72460-cdc1-416b-bf0a-0c64fcf31b97.md) · *ft*
+- [Russia turns to Syria playbook with shifting claims over grounds for war](7493b033-171c-4a6e-bead-df55d640230f.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](086baa89-f158-45f0-a5e0-d0a86d5fbcef.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](09b19509-692c-447f-950f-39fb398f4d2f.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](1b125444-5084-47ed-841f-d3f523cbe1ea.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](2919e76a-6603-43c8-af0c-d7819000a104.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](364ea58e-efb3-4a35-a80d-27da869c4436.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](397a6421-5434-4951-aab1-bb6371bec691.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](4971f461-5e83-488f-8b18-38c7951eed08.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](4d05382a-4e95-4ec7-86f4-b4a196cc9c41.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](61c52ff8-555c-4c5e-aa2e-7ddc420e5529.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](6930a448-73e9-470b-bd28-e257d1184b0f.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](71c0fc9f-e57c-419e-9434-fa9028627c61.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](76a15962-23c0-4e16-b2cf-0fca7ef4f4a5.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](80114ea5-9887-4578-8ca6-a3231058955c.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](88358db6-fbee-4638-9a60-a73d4718b8b4.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](930a75da-5960-4316-a0bf-8d09717d84a1.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](9b886eea-2c39-428d-9c19-172221d55f6b.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](a15d0054-8f55-4951-a55a-61321dc73f6e.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](a2abbdfa-cf3f-47f5-8682-d2519f102c94.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](a3014a74-e8f4-4b55-bda6-4c942be99714.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](a4ff0412-6aa9-4179-ae23-7c348288bbff.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](a97a1b96-7052-417e-bc84-edd725958041.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](b132d619-47b5-47e7-9f24-907ef75f3b3f.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](bd2d5e70-ed1d-4274-a99b-6c287b077771.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](bececf12-49c9-403a-8e0f-715e29229a48.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](bee7dc0a-5b4a-4c12-b001-78006494f7e7.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](dc41ff80-d5e7-49f6-9b61-fa67215daa96.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](e21c2285-f0bc-45b9-b601-6acfd76ffcb3.md) · *ft*
@@ -44,6 +82,9 @@
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](e926ccc4-db65-44a2-8dac-f36c45f10325.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](f8c8669f-40d4-4893-b67c-fc82ca18f797.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](fa5d6b00-33f6-46ed-8ba0-3496f92dfe0c.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](fb6feebc-c8ea-4aa5-b6c7-662bf793db0c.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](fc950b30-76b8-4fd8-83e8-cf27b75eb21f.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](fce9e347-8c36-4591-a9c5-a75a39f0684e.md) · *ft*
 - [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](fe7ebf8c-e89d-4b0d-b827-e2914c1d29bd.md) · *ft*
 - [Economics class: Cash Isas remain popular despite the drain of inflation](3c3b8a11-6ede-4f4e-8915-8b3888f761ca.md) · *ft*
+- [Economics class: English water companies face probe over sewage treatment](237b3f84-cfda-45c2-a87e-ef11401359ed.md) · *ft*

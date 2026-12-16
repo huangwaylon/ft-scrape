@@ -1,6 +1,6 @@
 # 2022-02-18
 
-133 articles · [February 2022](../README.md)
+135 articles · [February 2022](../README.md)
 
 - [FT Crossword: Number 17,022](fef0b42d-c202-4f94-b8ea-1a8fc970d35e.md) · *ft*
 - [Letter: Surprising assumptions about economic theory](da107661-3833-4920-b660-1dbcfa45bd9b.md) · *ft*
@@ -117,9 +117,11 @@
 - [Letter: A takeover euphemism causes ex-banker to smile](75d7289a-0a31-4a4c-b573-504fcf008baa.md) · *ft*
 - [Letter: How Japanese-American internees set medal record](f409b37d-b372-40fb-8bbb-4052e92dec60.md) · *ft*
 - [Letter: Copernicus was right on central bank independence](7ea7e6a2-7479-4670-a3f3-b5eae98642b6.md) · *ft*
+- [Letter: Clark’s ‘Civilisation’ avoids cultural appropriation](09b51729-46fe-45db-a4be-865adc0fc887.md) · *ft*
 - [Letter: Praise for a columnist not afraid to offend](41df9274-6652-4164-871d-2c9fe44f6f1f.md) · *ft*
 - [Letter: Why it made sense to close Centrica’s gas storage plant](ed084762-698c-4375-91a2-d1f29087ba9e.md) · *ft*
 - [Letter: A Netherlands reader gets straight to the point](0adf9db0-3523-40f7-b3ca-edc085e372b2.md) · *gillian-tett*
+- [Letter: English usage can often seem ‘double Dutch’](7ee95d67-4fbe-4952-8634-56c8c5e23578.md) · *gillian-tett*
 - [Letter: Odesans looked on Putin as a tiresome drunk](d533add1-9ec3-4493-a961-e4b3773d4bee.md) · *ft*
 - [Letter: Not a great idea for those with a heart condition](bf21e8a5-9083-466a-937a-aed9a04d0caa.md) · *ft*
 - [Letter: Nixon’s China trip led to decades of disappointment](f77f4750-e56d-4314-9e37-36a75038bc3a.md) · *ft*

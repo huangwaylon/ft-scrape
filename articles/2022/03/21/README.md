@@ -1,24 +1,106 @@
 # 2022-03-21
 
-20 articles · [March 2022](../README.md)
+102 articles · [March 2022](../README.md)
 
+- [Letter: Putin risks fragmentation if he resorts to plebiscites](43457a96-ade2-4c70-9507-969396d8e534.md) · *ft*
+- [FT Crossword: Number 17,048](2dd0451b-f2ee-4197-a261-87faa0b578d6.md) · *ft*
 - [Letter: Humanitarian airlift has cold war precedent](3c62e0de-cd64-45b0-b3fd-01e541b7b6f1.md) · *ft*
 - [Letter: Let monied teams go and focus on grassroots football](9bcdc5dd-0c62-478e-b25d-70be4e255932.md) · *ft*
 - [UK looks to North Sea oil and gas in race to secure domestic energy supplies](3c958f6b-2f71-4a86-97eb-97c71434df1d.md) · *markets*
 - [Samsung Biologics capitalises on pandemic boom to expand in US and Europe](e7db1c0f-2e68-418b-953b-b65f4d338b9b.md) · *ft*
+- [Letter: Pandemic teaches social, not just technical, lessons](f61d2c2b-41aa-4d08-8fd6-cac3ada12813.md) · *ft*
 - [Letter: Defend liberal values in face of blinkered self-harm](3a34da14-7be0-4e3f-9327-c2ad48fbd07d.md) · *ft*
+- [Australia’s cataclysmic floods raise spectre of communities’ permanent retreat](f669a4ce-0b61-4de6-a3fa-32d15e5faefa.md) · *ft*
+- [Help wanted: tech firms in Vietnam seek Chinese speakers](11645070-8a85-41ef-afbe-37f21f79ad0b.md) · *technology*
 - [Letter: Redirect savings to fund energy transition](a00d4c76-28e9-4467-b1ba-c77e84c463f1.md) · *martin-wolf*
+- [Letter: Freedom to trade at odds with despotic ambitions](bfd2a5e1-5db9-46be-816d-88a62c8f3054.md) · *ft*
+- [Letter: Would Moscow follow Togoland’s example?](ab078fa2-3772-4f63-b3a0-40ba3eff0c10.md) · *ft*
+- [Sustainable investing boom prompts fierce fight for talent](fe5853a4-ba3e-434a-abe0-1b43c094ae85.md) · *markets*
+- [GPs warn about patient safety as they tackle care backlog in UK](88df80b1-38c7-4dfe-bda7-b5055d792434.md) · *ft*
+- [Finance, culture, talent: why Europe struggles to commercialise its biotech expertise](e95c5af8-e6ce-4625-8604-94af5d518ac0.md) · *ft*
+- [Start-ups should not let a good energy crisis go to waste](018aab32-07f1-427a-aea5-7794414b019c.md) · *technology*
+- [Brighton & Hove FC: how promotion transformed the club’s fortunes](de31fe8e-6550-4f95-8c42-1c4b005fc0e3.md) · *ft*
+- [Barcelona’s tech talent hub seeks more government support](01c89a2d-87e7-41bd-a4e3-67ca94dd2a24.md) · *technology*
+- [Tech embraces sustainability in drive for growth](52fff0ab-adb9-43ab-929a-656d0fc4b981.md) · *technology*
+- [Swappie takes top spot on FT ranking with focus on sustainability](3d7c33a7-1107-4406-816b-2c302e9ab854.md) · *technology*
+- [Pandemic delivers rich pickings for niche food start-ups](13fdd416-c6d2-40d4-841e-1d407e4f2e17.md) · *ft*
+- [Russian debt default fears stalk bond markets](3f53ad5e-17a3-432b-bf20-99e5256345dd.md) · *markets*
 - [For lessons on fighting inflation, skip Volcker and remember 1946](f6bf6064-a348-4f37-b784-5b9e7ba05448.md) · *ft*
+- [Active funds take more of the fixed income ETF pie](fc4b50a0-a7d0-4561-869f-de185fbdf3d7.md) · *markets*
+- [What makes art collectors leave London for a Scottish castle?](7a601a05-15fc-4bba-be82-7041f979709c.md) · *ft*
+- [Biohacked podcast — the woman with 100 siblings and other stories](2a7d779b-7f65-499e-a2e6-17cff021b325.md) · *ft*
 - [Valérie Pécresse struggles to navigate ‘narrow space’ in French presidential poll](e5e5c836-1ba3-48b8-b8d7-672fb53bd4cc.md) · *ft*
+- [How Big Tech lost the antitrust battle with Europe](cbb1fe40-860d-4013-bfcf-b75ee6e30206.md) · *technology*
 - [Panicked Russian consumers stock up on staples](fdc87501-c4da-4415-a09a-e4fd90991216.md) · *ft*
+- [ESG fund boom masks mispricing dangers for investors](1a4abf9d-b800-4079-94e0-9638ad3bf393.md) · *markets*
+- [Fears rise over ‘greenwash’ bonds](178449a7-8897-4359-b23a-e85524c3e227.md) · *markets*
 - [Central banks weigh dangers of inflation and war ‘shocks’](c0117912-8a2a-4814-810d-120a16463f18.md) · *markets*
+- [Bitcoin bond set for baptism of fire in El Salvador](76e1293d-89fd-431a-abb4-9988b4343157.md) · *markets*
+- [Private equity facing more fractured world after invasion of Ukraine](04db6c75-24fc-49ec-9eaa-95dad2098d86.md) · *markets*
+- [How war is changing business](742d7df6-0d74-424f-81c2-bcd4cbbdbfd0.md) · *technology*
+- [Hong Kong eases travel curbs that hit economy and sparked an exodus](4c8e74fb-7602-49da-9ee5-0e5ecc8dac52.md) · *ft*
 - [Could housing crack before inflation does?](812c6df1-2f54-43f8-b60d-eed613ccceff.md) · *unhedged* (markets)
+- [Anaplan agrees $10.7bn sale to private equity firm Thoma Bravo](0162c708-a7e7-408d-9129-b289952c019e.md) · *markets* (technology)
+- [Transatlantic summitry to sketch out tough message to China](835aff87-e546-42fb-b746-76464628ad5d.md) · *ft*
+- [Ukraine rejects Russia’s ultimatum to surrender Mariupol](5cf1d56a-1474-482b-be7c-5f928155c4a6.md) · *ft*
+- [Further reading](15ec303e-b01a-4101-b4b0-d7e634907888.md) · *alphaville* (markets)
 - [Biden’s Supreme Court nominee emphasises ‘neutral’ approach to cases](fa20cc30-4d29-4725-be22-61b02a98c207.md) · *ft*
+- [Schools digest: Climate change, Russia’s mistakes, College Sports](fee69321-7c2a-47b8-85ea-1e631b7b895c.md) · *ft*
+- [Ukraine war forces 10mn people to flee homes, says UN agency](3a9dc1bb-e0c5-47b8-8533-2343c165976a.md) · *ft*
+- [Boeing 737 passenger plane crashes in southern China](d9baeafb-2430-427f-afa2-42f52db9c4e4.md) · *ft*
+- [All eyes on Lagos: an artistic homecoming](f68e3681-5dc3-4039-92b7-d504edc2af19.md) · *ft*
 - [A turning point for corporate climate disclosures](e0f78b12-57ea-4c89-99a5-476c9d839498.md) · *markets* (gillian-tett, technology)
+- [Nestlé justifies staying in Russia as criticism mounts](1484606c-3e8f-494e-9e88-528a79aeeeaa.md) · *ft*
+- [Digital advertising: companies reliant on behavioural technology need new workarounds](1e89831e-b7d7-40a3-8312-698ace01a1f4.md) · *lex* (technology)
+- [Do not expect the war in Ukraine to end quickly](63fc662c-098d-4263-b69b-34d55c9f5e0a.md) · *ft*
+- [Another day, another false alarm about the death of the dollar](ee8a4efc-03fc-473e-89b5-ca89265a35f2.md) · *markets*
+- [Saudi Arabia ‘will not bear responsibility’ for global oil shortages](e84a0a90-58b2-42e3-ab0c-540255e4ad6b.md) · *markets*
 - [Kremlin behind hoax calls to two UK cabinet ministers, says Downing Street](2a2e1644-06b6-49bc-a4c5-06254231bf0b.md) · *ft*
+- [UK whistleblower alleges Boris Johnson personally authorised Afghan animal charity airlift](fd5db57b-d4e0-407d-af22-d0f460bd34c3.md) · *ft*
+- [‘Grand Theft Aero’: Russia’s $10bn plane grab signals losses for lessors](61a2daab-2251-4a8b-8960-f69fde1f5642.md) · *ft*
+- [Zaghari-Ratcliffe criticises UK officials over delays to securing her release](164de72f-c96d-4df0-985e-91a0989f25b9.md) · *ft*
+- [NMC sells stake in Saudi medical group as it prepares to exit administration](90073b74-ed62-4f3f-bbd7-f8b907c46f87.md) · *ft*
 - [Vitol urges regulators to maintain ‘integrity’ of financial markets](8eb6aa76-4194-4b1a-83a8-d5fd670894ce.md) · *markets*
+- [UK nuclear energy: small reactors could power a generational shift](3f625ef9-5721-4637-bcab-4589d3a75107.md) · *lex*
+- [Republican stance on free markets is shifting when it comes to China](58700e3e-b46f-4aa4-bee6-f2d86db921fa.md) · *ft*
+- [US government bond market suffering worst month since Trump elected](4ae7d6fc-49d3-43dc-9fce-8aaa6c94999b.md) · *markets*
 - [The Irish rush to help Ukrainian surrogate mothers](034a00de-f401-4459-b60a-ae87ba982abd.md) · *ft*
+- [White House tells CEOs that Russian cyber attack on US is ‘coming’](64ff5e7d-aeb9-48ca-a959-7bbbc8e374d4.md) · *technology*
+- [Euroclear/Fnality: tokenised stocks and bonds have clear advantages](6584f6df-b1eb-48ba-abab-02917cfdd50a.md) · *markets* (lex)
+- [Agricultural stocks: higher food prices no guarantee of greener pastures](9519b693-4657-401f-af22-54919221ac79.md) · *markets* (lex)
 - [Pandemic and war force rethink of business models](d7283529-0a25-43a0-8614-a8d415d9a094.md) · *martin-wolf*
+- [P&O’s scant regard for employee protections](ecd8c45c-b749-4206-8482-ff13b5b037b0.md) · *ft-view*
+- [‘Islamist terrorist’ accused of MP’s murder also targeted Gove, trial told](48775ec5-d791-4a0c-84e7-2826eac01b13.md) · *ft*
+- [Evraz says bond payment blocked over Abramovich sanctions](00b8e832-4a08-4f6e-9644-46b00f7e8b1d.md) · *ft*
+- [ECB must contend with the uncertainties of war](cb0e93d0-4913-4351-b538-0c51171599ce.md) · *ft-view*
+- [What happened to Russia’s cyber-assault on Ukraine?](16616801-ad0d-4192-96ed-34b259edc416.md) · *technology*
+- [UK nuclear task force proposed to fast track building power plants](f97ffa0c-adce-4657-b37d-840b21f3b628.md) · *ft*
+- [FirstFT: Biden warns of chemical attack threat](fe2f7b73-6c99-46d2-af1b-f84132b0d5d8.md) · *ft*
+- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](0328690b-fc72-4a01-b09b-f8a757b463b6.md) · *ft*
 - [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](0e2ff9f1-0369-4b53-89bf-47273d925095.md) · *ft*
 - [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](164c3fe2-9c35-43ce-ab4f-cea584b2c2b2.md) · *ft*
+- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](23833fbb-7c53-45b8-a0cd-46dd81650d9f.md) · *ft*
+- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](34c57249-92e9-483a-94e4-77c5852dd31c.md) · *ft*
+- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](3683c69b-7083-4e8c-849f-9122616b98c7.md) · *ft*
+- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](3de129c5-52de-4d50-9714-81427f8dbd82.md) · *ft*
+- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](42121ab5-018c-4aff-a7a3-c456b08d3330.md) · *ft*
+- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](425bc1aa-6400-4ac9-9ed6-7f2a9f842620.md) · *ft*
+- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](46382d8f-8e05-4fa9-b380-69650992c492.md) · *ft*
+- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](625f9431-cf97-4c46-9ce2-6498dcea4fdc.md) · *ft*
+- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](69df8870-8665-4614-adcb-7b3507f39c9e.md) · *ft*
 - [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](75df5b31-7885-4505-951a-e064187c2877.md) · *ft*
+- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](795b432f-b189-4c91-b202-bbcb2c8b655a.md) · *ft*
+- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](7f926e93-e579-426d-82fd-5cee0fc1fe67.md) · *ft*
+- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](840b80f6-dd82-4f4a-80b7-0b8a0839e05b.md) · *ft*
+- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](86a9b7ea-65db-4cd1-950b-caeb067847ab.md) · *ft*
+- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](87ec6159-9bdb-48d4-a806-ebf7b96edbed.md) · *ft*
+- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](894dac0b-1f8c-4d7e-b3e1-32d4dee6fcc7.md) · *ft*
+- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](8d62bd72-a0d5-4601-8cce-0dee4e3e29e7.md) · *ft*
+- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](9c4bc4a6-57cd-43d5-8ea8-caa7577265d5.md) · *ft*
+- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](9ea9353c-4ec7-40cc-bf3a-8e75dfd61b39.md) · *ft*
+- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](a2ed7fa8-f082-4aae-97c5-f02ec082d30a.md) · *ft*
+- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](a75bdd98-289c-4ab2-a6b8-5a1d384603af.md) · *ft*
+- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](d8658ced-c5d7-4bd7-a4c5-96e5f962f636.md) · *ft*
+- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](dbeb2e59-5e17-4d79-8078-1209366fc865.md) · *ft*
+- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](e6b45296-50fd-4ab5-b920-57837d246591.md) · *ft*
+- [Ukraine war latest from March 22: US and European allies to escalate Russia sanctions, Ukraine urges international banks to leave Russia](f3f72c4f-8ac8-4739-b6f6-e5b7e66f5609.md) · *ft*

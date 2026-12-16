@@ -1,55 +1,91 @@
 # 2022-03-06
 
-73 articles · [March 2022](../README.md)
+114 articles · [March 2022](../README.md)
 
 - [Visa, Mastercard and American Express suspend operations in Russia](08119b95-ee26-4f64-be43-49c57c75b030.md) · *technology*
+- [Red Bull Racing’s Christian Horner: ‘My job is to push as hard as I can’](4a8cc389-2b98-434f-a16d-84fdb12183c7.md) · *ft*
 - [Lex in-depth: why is the UK stock market so cheap?](2b40824f-69c6-4768-b313-a544fc1a00d7.md) · *markets* (equities)
+- [The office is fine but the commute is still atrocious](8d7e40da-0cf3-453e-9eb3-40036d4e2582.md) · *ft*
 - [Investors fret over default protection for Russian bonds](951f033c-51f9-4191-8fa3-4b7bdf1d2af2.md) · *markets*
 - [Food crisis looms as Ukrainian wheat shipments grind to halt](457ba29e-f29b-4677-b69e-a6e5b973cad6.md) · *markets*
+- [Amazon under investor pressure over tax transparency](6e8a3223-40c8-43ba-83f4-738a88779df5.md) · *markets* (technology)
+- [UK steps up efforts to target unvaccinated](405ade92-b32e-419a-a4b7-33fb87a0493b.md) · *ft*
 - [Ukraine invasion nudges Germany towards new security mindset](9449a6bd-12ea-4ed0-bd54-b226326bd0fc.md) · *ft*
+- [Driverless cars: convenience means congestion](9e442127-39ca-48cf-a118-35aefb4d06c8.md) · *lex*
+- [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](04c79042-277c-4c2e-ba87-7bb364f9b593.md) · *ft*
 - [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](052f191d-0003-4e63-997a-0f6da8e078ea.md) · *ft*
 - [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](062c9925-0a41-4585-8b0e-746c2a159f59.md) · *ft*
 - [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](0e5dffe7-d036-4509-a24a-47613e4f0180.md) · *ft*
+- [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](0fbf1505-822f-4f47-b054-96700ae360d8.md) · *ft*
+- [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](1be1f596-0a3d-4530-b597-4c105b79547a.md) · *ft*
 - [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](24bbaf84-833c-4b1c-8f28-aab9c8cc5326.md) · *ft*
+- [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](2ed66a72-b93b-4158-b988-b905be070806.md) · *ft*
+- [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](319c152f-6784-4e3b-bd89-8c916114dd9b.md) · *ft*
+- [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](44a76ad1-d7ba-4c4d-bec2-e71d6deee51a.md) · *ft*
+- [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](5718809f-8c3f-4e68-9efc-fd71b51f4579.md) · *ft*
 - [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](5a543c9f-cf96-4f61-b1dc-f0fa8103c4b2.md) · *ft*
 - [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](748547de-4cb7-46bd-bd60-0658de110b40.md) · *ft*
+- [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](94dfd935-53f4-41ea-817f-0fc81122f3e5.md) · *ft*
 - [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](9d298209-47cc-463b-998b-19931578b7de.md) · *ft*
+- [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](a2376f0d-4a58-48ea-abd5-a93050822c5f.md) · *ft*
 - [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](a4496d8b-c23c-4efc-a88b-8a35fee0094a.md) · *ft*
+- [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](aeca0a3e-8091-4d98-b8dd-2af588a16940.md) · *ft*
+- [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](bb21dab6-09f5-46f4-9bcb-4f5355007363.md) · *ft*
 - [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](d249111b-ac51-4318-8e45-52d82c85c5c2.md) · *ft*
+- [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](d716e9d6-7161-4f94-8bb7-0ecebfa4b2bb.md) · *ft*
 - [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](d9a975db-6be8-4041-9f1a-0fb8efffb03e.md) · *ft*
+- [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](dc412d57-b978-445b-b7fa-1bb0fbd706b0.md) · *ft*
 - [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](dffccffc-415c-45b4-bc7d-973f1d0a7c51.md) · *ft*
 - [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](e1bb192b-122c-49f3-9f0f-d4dbf8afb101.md) · *ft*
 - [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](e964a76d-4ece-46f4-9717-904ded9c6397.md) · *ft*
 - [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](eb78e88b-d49c-48b3-a1e0-c7fa1318d426.md) · *ft*
+- [Ukraine war news from March 6: US in talks to ban Russian oil, Netflix suspends Russian service; Ukrainian nuclear power plant under Russian command](f389158c-7f25-42e6-8e5c-687f1b0c646f.md) · *ft*
 - [Ukraine says China is ready to act as a peacemaker](1e3c79e6-7d07-466b-b159-0742a8393ea7.md) · *ft*
+- [Crude price jumps on talk of US oil ban as Russia steps up shelling of civilian areas](5f08826e-55ca-4e5b-a72c-52d034278576.md) · *ft*
 - [Brookfield walks away from AGL after second bid rejected](901357d8-a2fd-4a0c-8cb8-9300547fa5d6.md) · *ft*
+- [J&J targets Chinese biotech deals as western pharma groups look east](bbd79e8e-8eea-4852-a6dd-ff61946b8fac.md) · *ft*
 - [Four sunny escapes for spring-summer](a7229288-a86e-404a-8e1c-7637aa8f96ed.md) · *ft*
 - [UK companies set sights on M&A spree](d3a8c6e6-4f19-48ed-a090-feb44b93d39a.md) · *ft*
+- [A new Europe is emerging from the tragedy of Ukraine](82323347-ebf6-49ae-9099-4e8d5c1c0930.md) · *ft*
+- [How Russia’s airline industry was pushed to the brink in a week](9a24a4b3-a3fa-4a37-b783-cbe393461473.md) · *ft*
+- [Europe faces building material shortages as energy prices soar](53ffd3fc-8c7b-40ba-a29a-7a31cdd933e4.md) · *ft*
 - [Shane Warne, Australian cricketer, 1969-2022](cfe12eef-b863-4885-a844-877e40cef26c.md) · *ft*
+- [Ukraine invasion fuels ‘fastest growing refugee crisis in Europe since second world war’](7772e7b4-4bbb-464b-be18-d27c58bf155e.md) · *ft*
 - [Will the Ukraine crisis alter the ECB’s monetary policy stance?](a1a139d4-4b81-47dc-9862-fe7bb10e9b6e.md) · *ft*
+- [Rishi Sunak owes Britain more than warmed-over Thatcherism](7bc81120-d4c6-4fba-9faf-60380461267b.md) · *martin-wolf*
+- [Mexico’s leader should learn from his mistakes](666da993-bb64-4990-a4a5-60e815342731.md) · *ft-view*
 - [Sony and Honda’s EV venture is a lesson for corporate Japan](fb421729-7833-4ae2-89f7-26bbd9daf05e.md) · *technology*
 - [Boomerang employees: returning with new skills and experience](ed75bd19-9f3c-4930-a570-c4476483e606.md) · *ft*
 - [Oil major Total sticks with Russia despite exit of rivals](4adac2e1-0288-4eb0-a593-479c1815c864.md) · *markets*
 - [Sanctions-hit Russian bank VTB prepares to pull out of Europe](27adf446-517a-4c4b-89e8-dee8757252e9.md) · *ft*
+- [Starmer calls for referral of Johnson’s peerage nomination for Russian businessman](25b7ee93-5b0b-4a23-87e9-125793e8c111.md) · *ft*
 - [US officials hold Venezuela meetings amid hunt for alternative oil supplies](913af3e8-1a6a-46d2-a108-48e1ef74514f.md) · *markets*
+- [Putin’s war on Ukraine is taking a grave human toll](47b2c00b-a96a-4fa4-b5a1-1ede24c1f5e2.md) · *ft-view*
 - [European summits with Ukrainian questions on the agenda](2a64d483-ba14-44f8-b8e2-846f59cf2f90.md) · *ft*
 - [Dutch warn against relaxing EU fiscal rules to spur defence spending](5027a248-385a-4e8b-8a5f-2f186a25a867.md) · *ft*
 - [France urges UK to solve ‘inhumane’ visa blockage for Ukrainian refugees](f7b6027e-018e-49d8-afd8-9dffaf84f8e1.md) · *ft*
+- [FirstFT: US holds ‘active discussions’ about banning Russian oil imports](eaaa0293-93ec-4d93-a0a7-af78616fc635.md) · *martin-wolf*
+- [PwC and KPMG exit Russia and Belarus in wake of Ukraine invasion](be3d59a3-d9b2-4303-946d-d61d32c2ff08.md) · *ft*
+- [Economics class: Turkish inflation hits 20-year high of 54%](d575e0f1-e080-46d7-bb9e-e5d015cd9835.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](01c858b7-04ff-47ce-a498-884a216d3cc4.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](02f9cb2b-70bf-4fe2-a77a-415b34085445.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](0a1f0b6a-42cd-4031-bf5a-7ea47dafa24a.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](0cfa113b-ffc9-4fef-abac-a383cdf3b5c3.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](0dc2a5b0-3b53-46be-8d1e-c4799d7c8a76.md) · *ft*
+- [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](16bb9877-a40c-4a7a-816d-2ac7f7e19825.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](184c885e-bc67-43d9-98fd-8f7ba8edb4e6.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](2613f2b7-ea10-4e24-8182-fd608c2cd382.md) · *ft*
+- [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](28c15d0d-b9d2-440b-a236-01a63273f5dd.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](2be185eb-1125-4ef3-aefb-bc88ca2034e1.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](2be66d39-94f4-4d7b-9434-3c43bbf909b1.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](2e1a1580-f327-4023-b174-0b16abba7ddf.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](3fb896b6-ace3-4349-90a8-3f546161a947.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](438acf2e-09b9-4bd3-8df8-b61db84ae0d1.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](43aba439-0a86-4701-aa1a-363e811a3b66.md) · *ft*
+- [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](4e4694a0-e747-42c0-87ca-f4be0bd0e85c.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](50affe0c-50d8-4a89-92d1-468da4e6217d.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](52849990-c24d-4886-9e39-a8dc595eb4fd.md) · *ft*
+- [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](54470f8d-3a0a-4592-9868-dfa74b6ec673.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](685df53f-350f-4f13-b2b0-258a6d1b4ba2.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](6db3c4e6-27eb-413c-b040-293e1e1ee837.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](778f4817-510f-42a6-96d9-38f388caa9c2.md) · *ft*
@@ -57,6 +93,7 @@
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](82420457-8921-435d-a9ac-f9ce54f77b79.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](83e787eb-e81e-43af-8bb0-2069c55c6d53.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](86b6dd7f-2131-4ed7-9f89-c95624c7f380.md) · *ft*
+- [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](8c414555-acf1-49b7-87d2-3207a3977d7d.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](8fd863db-f9d0-4605-aaee-767ca9cc8fe9.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](94b12297-b7c7-4923-9d95-86f196e90503.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](9a039b2d-bd22-402e-bd19-a1394d30172d.md) · *ft*
@@ -64,14 +101,18 @@
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](a03401a7-c1bd-48fc-8466-bada42077ed8.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](b012f873-16d2-459a-abfa-d6e6d8655bc1.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](b0ff2198-de4f-486b-8fea-65b5f0060aea.md) · *ft*
+- [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](b7a30bf2-a1b8-4be4-bedf-b32757a5b69c.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](b8666262-9843-48af-b44b-1ec8f582dd39.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](bd403335-6480-4094-9606-25edde0a038a.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](daf22989-61ad-4626-ae78-fe13d63134c3.md) · *ft*
+- [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](df1e7ce0-99d2-42fd-b225-efad7c44b2b1.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](e7e747a7-cd60-4b43-b082-fa057b4f4229.md) · *ft*
+- [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](e7f89915-9d80-4a08-9c00-1f9618a0f66c.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](e9615bfa-7851-4735-99ba-4f3af8927ecf.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](eb2de120-ac69-4989-94db-bb9d8a57b029.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](eee1a4f1-a331-4713-ac56-92073430ef89.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](f603378b-c709-4b88-a564-ea44094c2b2c.md) · *ft*
 - [Ukraine war news from March 7: Oil surges on prospect of Russian crude ban, latest peace talks end without breakthrough](fdbe50f4-4c02-4375-8fde-fecb3d1ead3b.md) · *ft*
+- [Economics class: Boris Johnson warns of UK energy price shock](aa12c5e0-a309-4ba9-8186-35b3ade10fee.md) · *ft*
 - [Geography class: War in Ukraine reminds us that maps can be weapons](b9d8ae0f-505f-413d-ae1e-a1c2f85cc4b9.md) · *ft*
 - [Politics class: Biden tries to renew an ailing presidency](f0a0372a-6280-4a4d-b75f-37f693bdc5b3.md) · *ft*

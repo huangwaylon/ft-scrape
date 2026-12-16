@@ -1,6 +1,6 @@
 # 2022-02-22
 
-130 articles · [February 2022](../README.md)
+140 articles · [February 2022](../README.md)
 
 - [Letter: Labour’s windfall tax on oil companies is a bad idea](59dc3a61-42cb-4ced-94f3-815adc4720ac.md) · *ft*
 - [Letter: How Cockney rhyming slang can rescue Pennon](3c1f48ae-87c7-4333-93b5-2908efb46dfc.md) · *ft*
@@ -19,6 +19,7 @@
 - [Nimble UK regulator is a draw for drugmakers, says former vaccines chief](eb35cb91-d3e8-419e-9862-2e287ed7a8cb.md) · *ft*
 - [Founders, be careful about who you invite to the table](7f6ab5f4-0136-4597-9e64-344446951f58.md) · *technology*
 - [PepsiCo squares up to supply chain emissions challenge](69c756f4-3bd9-41c3-bd9b-91706c5e34d5.md) · *ft*
+- [Start-ups smooth path to market for Kenya’s smallholders](37e8cef2-595a-4097-9eed-7febc5dfa71b.md) · *ft*
 - [Five great off-road adventures](b8600697-d07a-41d3-8fbe-c8e69d0e01f7.md) · *ft*
 - [Putin Moves Into Ukraine](4f693288-481d-4b0a-ae5d-71af36d48898.md) · *ft*
 - [Mumford & Sons member raises new funds for music venue business TVG](7b5333a7-1b62-4f18-8bfd-461071c57818.md) · *ft*
@@ -28,6 +29,7 @@
 - [WeBuild boss welcomes EU Covid funds as historic chance for reform in Italy](d7482635-cd87-4b56-952a-4cefd3357f52.md) · *ft*
 - [Hold the bacon: Icahn orders a proxy battle at McDonald’s](275297c3-7b9d-4082-bd4c-edfdc3d58027.md) · *ft*
 - [Energy bills recharge the case for solar panels](a14dc9f0-ef48-4b06-bebd-52cdd01f4800.md) · *ft*
+- [Why European bank shares are experiencing a false dawn](027d958d-ff41-4a10-bb38-6857fee17ba3.md) · *markets* (equities)
 - [MSCI needs to add Israel to its Europe index](93e21cdc-17a1-4b70-9543-30f3beac8b2d.md) · *markets*
 - [Further reading](cc05f756-b9d7-4d11-9c9c-09f24bbab6c7.md) · *alphaville* (markets)
 - [Brookfield weighs the value of a new pillar in its complex structure](ec01e76b-9829-4c4f-8e64-fc94eba9e809.md) · *markets*
@@ -42,6 +44,7 @@
 - [Hungary’s opposition struggles to unite against Orban party machine](0650ddc5-9b52-4bea-80fa-846bef71c147.md) · *ft*
 - [Tech begins to raise its dividend game](bc019351-524d-461e-8a18-c1de9360f6e5.md) · *markets* (equities, technology)
 - [EU to blacklist officials after Moscow sends troops into Ukraine](b90ef32f-77d7-48a7-8ea6-375c0c0a8a8a.md) · *ft*
+- [HSBC takes charge on Chinese real estate and warns of wealth slowdown](4467b39d-0e89-41d9-94b8-ac21ed78cfb7.md) · *ft*
 - [Where the value rotation is now](97eef852-467c-413d-8bdb-2aca66a37d89.md) · *unhedged* (markets, equities)
 - [UK public sector borrowing lower than forecast in first 10 months of fiscal year](a025dbe7-63a5-4c84-8410-f9310b68407f.md) · *ft*
 - [IHG says travel is back, as demand edges towards pre-pandemic levels](0c228461-a956-4a94-b381-2ffc42b5681f.md) · *ft*
@@ -54,14 +57,17 @@
 - [Hargreaves Lansdown profit fall overshadows plan for digital growth](38c2f000-d0fc-4c22-b698-e3ce052dc6d9.md) · *markets*
 - [Roll up, roll up: the father-and-son duo championing the work of Afghan weavers](5bf3b7e0-ca29-42da-abb4-49daf448108e.md) · *ft*
 - [Toronto bakery is burnt by a cultural appropriation feud](74e4e0cc-1a92-40ed-a8a9-f55699e981d2.md) · *ft*
+- [Lucky Breaks — Ukrainian encounters in the shadow of war](4915ce6e-8e7a-47e3-999d-2cc381bb210a.md) · *ft*
 - [Russian stocks swing higher as investors weigh sanctions risks](9b6d0a0c-e95f-4e3a-af96-d5adbfa57b56.md) · *markets* (equities)
 - [Hong Kong announces mandatory Covid testing for all residents](1ca6533b-c01b-4f48-80b9-b0c35790522a.md) · *ft*
 - [Denim and Leather — how the New Wave of British Heavy Metal was forged](41fc6f19-bd11-4069-ab24-87365c38ced0.md) · *ft*
 - [What are Putin’s options after recognising breakaway regions in Ukraine?](a8041651-3cb9-47f0-893f-b86f40069baf.md) · *ft*
+- [Woodside turns to natural gas to mop up its oil business](445623f4-55de-4b37-aa98-84ac5842df97.md) · *markets*
 - [Putin’s distortion of Ukraine’s history lays ground for further operations](50a428bb-91c3-4097-9f28-025fd147df6b.md) · *ft*
 - [HSBC: wandering wealthy challenge Asia strategy](bb9b3fc2-dfb7-4089-ab5d-66f790ec3b91.md) · *lex*
 - [Silicon Valley has learnt little from Elizabeth Holmes](66f11e1f-9ec9-406d-868f-d0f757a915d6.md) · *technology*
 - [Why I’m taking on the mini skirt](4a5a0cdc-5e8d-4542-8203-fc07b5f1ead0.md) · *ft*
+- [AllianzGI to vote against European companies that fail to link pay to ESG](323d8f16-9fca-4350-ae74-b77aca1cfcac.md) · *markets*
 - [Nato membership must remain an option for Ukraine, says Finland](d6059e77-0f1e-478e-b522-7a8d97dc1d5e.md) · *markets*
 - [Here are the FAWUK’ing answers](4ecb08eb-3d6b-4835-9b22-a5139c881734.md) · *alphaville* (markets)
 - [Vonovia seizes a fifth of rival Adler after failed margin call](496cb1a8-9a5d-43e8-9f0e-c7b4f9f15643.md) · *ft*
@@ -75,6 +81,7 @@
 - [As inflation rises, the monetarist dog is having its day](0cd1d666-8842-4c82-8344-07c4e433a408.md) · *martin-wolf*
 - [Boris Johnson under fire over ‘peashooter’ Russian sanctions](d9ec9b5d-1181-43fb-b6d2-44f0b5995d24.md) · *ft*
 - [Concern for Ukraine is no longer enough — the west’s diplomats must act](76b069a3-c7e6-4ed2-9746-743177059612.md) · *ft*
+- [Contractors in UK can escape tax if new hiring rules are misapplied](4538f628-ae31-455c-9d98-0b386c8bc1ae.md) · *ft*
 - [Bank of England deputy governor signals ‘modest tightening’ of monetary policy](502b019b-1f16-4179-95bb-a5f8784a442b.md) · *ft*
 - [Chinese education group New Oriental posts $876mn loss after Beijing clampdown](12639f79-4d2a-468b-891c-30511c52aa9b.md) · *ft*
 - [Bacon in Moscow — how a western artist stormed the Iron Curtain](e287636a-1868-49ef-b307-460e7ab795eb.md) · *ft*
@@ -99,6 +106,7 @@
 - [Why does my boss write such rude emails?](5943fe5d-739c-49cd-8061-c65af48eb61f.md) · *ft*
 - [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](09c615ea-6f9f-4976-94ab-fe84e06110e3.md) · *ft*
 - [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](0d4ed402-10ab-4411-8769-0658c08b6913.md) · *ft*
+- [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](1fa3626b-54d6-4b5d-9337-830a027e1f5b.md) · *ft*
 - [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](296c1845-69bf-4f4f-a5a9-deb72c04acdf.md) · *ft*
 - [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](2ec3e55b-53ed-4265-96e1-a161f5279796.md) · *ft*
 - [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](331a7830-8895-45e9-910b-12544b4b77fb.md) · *ft*
@@ -132,3 +140,5 @@
 - [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](e1b56151-1dbb-460d-90eb-2f55e9e44214.md) · *ft*
 - [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](f8fa056b-7785-4b58-8f67-19a5460fcbac.md) · *ft*
 - [Ukraine news from February 23: Ukraine urges citizens to leave Russia, US warns invasion may be imminent, Kremlin says separatists asked Putin to ‘repel’ Ukraine](f9fd4998-0295-4fa7-a433-e47b58fe12b5.md) · *ft*
+- [Correction: BP](3a974640-682c-4b9b-93a0-f256937e4582.md) · *ft*
+- [West’s first wave of Russia sanctions over Ukraine ‘just the beginning’](40b149bd-cbaa-418c-90df-00fa861e22f4.md) · *ft*

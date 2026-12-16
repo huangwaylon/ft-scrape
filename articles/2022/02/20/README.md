@@ -1,17 +1,24 @@
 # 2022-02-20
 
-74 articles · [February 2022](../README.md)
+83 articles · [February 2022](../README.md)
 
+- [Japan’s ‘national resilience’ has taken a battering](89b66c3e-20a5-490b-8a0d-4da03a777860.md) · *ft*
 - [Five chic city stays for £200 or less](37839ee5-e3b6-48bf-adcc-87f6b02c792a.md) · *ft*
+- [‘Paw Patrol’ to the rescue for children’s TV creator Keith Chapman](20d62cd0-4f69-438e-abb9-9f448209c3c5.md) · *ft*
 - [Green investing: the risk of a new mis-selling scandal](ae78c05a-0481-4774-8f9b-d3f02e4f2c6f.md) · *markets*
 - [Tanker companies warn of rise in armada of ghost ships](af236fd9-f757-4acd-b3bc-f78b44d40625.md) · *markets*
+- [Hybrid working enters a third dimension](538f3649-8a30-4b35-a2ee-bd1392180b25.md) · *ft*
+- [Big Oil on course for near-record $38bn in share buybacks](2852b800-4a03-4cf6-a47f-65c306a22657.md) · *markets* (equities)
+- [Europe’s companies languish in slow lane as US dominates corporate landscape](d504a4e4-6e23-4902-8787-5a14ad103a21.md) · *ft*
 - [Chinese naval vessel aims laser at Australian surveillance plane](ab9b6235-762e-494e-a698-0ff510d21cbd.md) · *ft*
 - [Life expectancy: healthy living helps beat the odds](3843827d-759f-42f6-bc6f-72b108d11a54.md) · *lex*
 - [Cape Town to source its own power as state-owned monopoly Eskom falters](69f84a8c-ad42-4b78-b648-7d112139025e.md) · *ft*
 - [How will geopolitical tensions affect markets?](6f198784-c938-4674-af6f-d760b18fcb2d.md) · *markets* (equities)
+- [Pandemic financial response ignored poor countries’ concerns, says Ghana minister](9a47389e-f168-49bb-8b01-0817ccf45062.md) · *markets*
 - [Baltic states fear encirclement as Russia security threat rises](38b1906f-4302-4a09-b304-dc2ecf5dc771.md) · *ft*
 - [Strongman rulers hold the upper hand in Hungary and Serbia](3f1ebb1d-971c-4fd0-954d-da802d6604a3.md) · *ft*
 - [Brookfield launches bid for Australian utility AGL](48cda373-e508-41ed-92c2-7bbfe56dc8ff.md) · *ft*
+- [Shareholder capitalism works best for society](5de69931-7a51-4d84-96b1-83a68ce06af1.md) · *markets*
 - [Abu Dhabi wealth fund bets on scientific approach using quant experts](2c3065b6-7caf-4394-afe5-956ec5d4fe2c.md) · *markets*
 - [US companies add environmental and social targets to executive bonuses](86102111-3361-43e6-8e86-3dc6dfe7bb6f.md) · *markets*
 - [Joe Biden and Vladimir Putin agree ‘in principle’ to hold summit on Ukraine](22996c27-4882-4297-a845-228857bc382e.md) · *ft*
@@ -32,6 +39,7 @@
 - [Inflationary pressures and loosening of Covid restrictions](423f6864-f0f3-4c21-a18d-a611a6416b41.md) · *ft*
 - [Clipper Logistics welcomes possible £1bn offer from US rival GXO](f855384e-0471-4cd1-a595-4f5c7c9cd2df.md) · *ft*
 - [West considers support for Ukrainian resistance if Russia invades](51fb7e97-db8d-4d77-a10a-23b807c5a7a1.md) · *ft*
+- [Geography class: What teenagers can teach us about creating better places to live](df016c36-4929-43e2-a47a-fa384c5025b5.md) · *ft*
 - [Carl Icahn launches board fight at McDonald’s over treatment of pigs](a4a6bca4-d60e-425a-919e-61015eb3300d.md) · *ft*
 - [FirstFT: Biden and Putin agree ‘in principle’ to Ukraine summit](d4bb2c7f-bd99-4ae9-8efb-08715487dc52.md) · *ft*
 - [Richard Nixon in China: 50 years on](5546e1d9-f222-4136-bd8a-2b6932f0028d.md) · *ft*
@@ -40,6 +48,7 @@
 - [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](1082fb32-4001-4a65-abb9-b684f59c6483.md) · *ft*
 - [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](12e49ebc-4b92-43e1-b014-c12fdf854d65.md) · *ft*
 - [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](13afd867-3240-4008-8e25-8c37fc32801a.md) · *ft*
+- [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](14939313-25e4-4f13-9ee2-8f5d7fbe7187.md) · *ft*
 - [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](1b1ce887-9999-4d31-979b-01f581a08faa.md) · *ft*
 - [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](1b4212b9-ffb0-43cd-98ce-0205528d1010.md) · *ft*
 - [Live news from February 21: Putin recognises separatist regions; US and UK plan sanctions; UK government relaxes Covid measures](1b6c17ea-6f27-4118-a347-83129d41ee84.md) · *ft*

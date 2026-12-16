@@ -1,70 +1,123 @@
 # 2022-03-08
 
-89 articles · [March 2022](../README.md)
+150 articles · [March 2022](../README.md)
 
+- [Letter: Ordinary Germans are ready for energy embargo](96d270fa-f6db-4277-848f-8e3f90d88cb2.md) · *ft*
 - [Letter: Mass exodus of refugees now seems the playbook](d5d43873-251c-4e75-a209-f748806cae36.md) · *ft*
 - [Letter: Soviets accepted Ukraine’s nationhood with a UN seat](ab10910b-dba3-4573-b827-55124195348a.md) · *ft*
 - [India’s ‘Aramco’ moment faces test as market turbulence hits LIC IPO](e757942a-9ab4-4441-b7a9-37198a7622b1.md) · *markets*
 - [Moderna vows never to enforce Covid jab patents in policy U-turn](425ec5ad-1ae0-4460-a588-6aadfe5d52d6.md) · *ft*
+- [Families fleeing war-torn Ukraine rebuffed by UK](832c3ce5-8da6-4eea-86a9-c46fed173d9f.md) · *ft*
+- [Ukraine war serves as wake-up call for Taiwan over China threat](165d676e-e2e2-44e9-bf83-cf5dd19b8444.md) · *ft*
+- [How the Ukraine war could boost China’s global finance ambitions](d5346dcd-d23c-4f82-abc9-e29dc53a0fb5.md) · *markets*
 - [Letter: Invest in companies that put back into society](d9c20429-777e-4596-b347-6bb3b1ac8f03.md) · *ft*
 - [China’s chained woman exposes horror of Beijing’s one-child policy](50590ab4-aef3-419d-86b6-8523341b0ded.md) · *ft*
 - [Asia’s femtech revolution: the quest for better women’s health](55459493-cf69-450c-b9c1-0c356347de97.md) · *technology*
 - [DAOs: leaderless online crypto clubs could be the future of companies](cb1c9ace-0033-42c6-8c02-e1d5c4ec0288.md) · *markets* (lex)
 - [Oil climbs and Wall Street retreats after US ban on Russian energy imports](169e54db-d913-4527-bd43-97cdf934e93a.md) · *markets* (equities)
 - [Letter: Why prescribe a drug if it’s ‘no better than a placebo’?](2e0cd78f-9391-4dde-82be-e1b697da51a0.md) · *ft*
+- [Letter: The International Criminal Court should take note](4982aa11-23ab-46f6-b2c5-7e632af529de.md) · *ft*
 - [Essay contest: women in leadership in climate change](a4cf98df-34c4-43cc-a00f-74430a60fa69.md) · *ft*
+- [Nica Burns: risk-taker who worked to reopen London’s theatreland](1ab09203-c0c4-4728-ac0a-9a352fb04cd2.md) · *ft*
 - [Female-led start-ups embrace Plan B — then C, D, E . . .](b41e1ada-6b0a-4aac-9b52-ad811e759336.md) · *ft*
 - [Tuition fee freeze in England tightens screw on universities](bf9e04c2-049d-4135-b1ba-101fb850ca3f.md) · *ft*
 - [Adidas replaces China chief as sales suffer after consumer boycott over Xinjiang](71730099-a086-4379-bbb6-3119310779de.md) · *ft*
+- [European industry braced for pain from latest surge in oil and gas prices](82340b2a-f027-4b0e-8217-d016135f1e83.md) · *markets*
 - [Health groups urge greater funding to combat future pandemic](702f2841-005b-4278-8ffa-8b65dc84c70e.md) · *ft*
 - [Practical ways for women to reshape their careers](d4aa8c9a-f37c-4f11-96d5-70c9cfd1796a.md) · *ft*
+- [France makes patchy progress on pay and promotions for women](614c66d3-51e0-4fd1-bc62-0cc0d69945d0.md) · *ft*
+- [The best financial rule I ever learnt? Open the bills](3df5fa12-8fc7-44f2-8a93-799d8b9b1775.md) · *ft*
 - [Women’s patience is running out over so-called banter](b715a22d-002b-4ef2-9c40-5cac2330672c.md) · *ft*
 - [UK taxpayer potentially on hook for £50mn in Russian loan guarantees](eea84abc-e0e6-48de-a5c2-2fb7f4cd2860.md) · *ft*
 - [Covid disappointments spur Africa’s homegrown vaccine makers](43cbe4b1-ac0c-43f0-9d74-ea5db93a1201.md) · *ft*
+- [The UK ‘back to the office budget’ does not add up for women](143c2613-3e3a-48bb-8e2c-c7d479860f0f.md) · *ft*
+- [Why US mothers deserve a $2,400 pay cheque](332ce61f-91b8-4749-a9ac-1a374fb5eea9.md) · *ft*
 - [Wanted: more architectural careers designed for women](5cc8e9b7-acd6-4f2a-a9a6-e7285e025904.md) · *ft*
+- [Four big lessons for getting the most out of a career change](22e6b8ee-1376-49c9-8a16-f3c47cb6e209.md) · *ft*
 - [The City of London’s Russia ties need to be cut](27baeaf0-e568-456f-aa3d-0c266f1341f9.md) · *ft*
 - [Rewriting the post-Covid contract for dual-career couples](3764fe75-1dee-48f6-abc2-b3531b9b1e23.md) · *ft*
 - [Arundhati Bhattacharya: from veteran banker in male-dominated field to Salesforce’s India CEO](b46f06d9-2661-4685-9b5b-a3fd1791d64c.md) · *ft*
+- [In photos: biotech start-ups challenge dairy industry](2a813118-67cc-4dde-9afd-eedf204bf7af.md) · *technology*
+- [Colombian gene bank provides hedge against climate change](71d01ed6-f5ca-4a96-b38d-241ae78f79f1.md) · *ft*
 - [America’s black farmers face federal aid delays](7209e6cf-9ce5-47f7-9c3d-02824433e5b9.md) · *ft*
+- [Gender pay gap needs to rise up the agenda of investors](6040c73a-db9c-4fc0-9e63-4d04ea89e11d.md) · *ft*
 - [Ukraine crisis triggers ‘stagflationary shock’ for European stocks](73b3f45e-b096-436c-b6d0-3402a1e2b053.md) · *markets* (equities)
 - [Curbs on Russian exports raise risk of oil shock and recession in Europe](cc513e50-eb68-43aa-b718-fcb4f8031c03.md) · *markets*
+- [Carlo Crivelli — Renaissance master who challenged God](010dc7fb-730c-40b5-8655-18f7ef6fbf0c.md) · *ft*
+- [Russia/payments: China is no shelter from sanction storm](3e9c74da-923f-4c54-bf19-4e03786ab9af.md) · *lex*
+- [Oligarch thrills turn into UK establishment chills](cd16fda6-eb39-4daf-a26a-6c4f4318b56f.md) · *ft*
 - [Che buono! London’s top Italian delicatessens](d33b1cc8-90dd-4c7c-8e99-7c56df2893e0.md) · *ft*
+- [Growth at Amazon Web Services continues despite ‘painful’ outages, says chief](aaced9d6-5f2a-466d-aec1-b85c7572c1a3.md) · *technology*
+- [‘This is Putin’s fault’: Russian diaspora feels growing distress over Ukraine war](829b3108-b6ff-4c9f-ab34-868f0b1e3ed9.md) · *ft*
+- [Will the Ukraine war derail the green energy transition?](93eb06ec-ba6c-4ad2-8fae-5b66235632b2.md) · *markets*
 - [Can I stop plans to build on top of my penthouse apartment?](896f8bef-575d-48be-b5dc-dfa7b237eac9.md) · *ft*
+- [My phone was controlling me, so I went on a digital diet](7b3a0763-9978-4200-be64-06ccd465c615.md) · *technology*
 - [Russia’s banks turn from global ambitions to survival](d8ceaee9-aac4-42b7-b698-c3bf2a616f36.md) · *ft*
+- [‘Brutal’ selling in speculative tech stocks knocks Tiger Cub hedge funds](4af5c796-b8a5-4046-baf4-c9c7411929c2.md) · *markets* (technology)
+- [A new season of Money Clinic](a481fdd0-1531-4d90-b243-56998f9eb8bd.md) · *ft*
+- [Russia’s war on Ukraine boosts China’s financial ambitions](a92ec519-396f-4171-94c9-6079f43131b9.md) · *markets*
 - [Disney plots sports betting push in bid to revitalise ESPN](c6b81bfa-a654-4263-a7c4-44720a2f551c.md) · *technology*
 - [Maduro hails ‘cordial’ talks with US as west seeks new oil supplies](276aac3e-25bd-45c2-b5f4-8459240c9462.md) · *markets*
+- [Russia’s war on Ukraine boosts China’s financial ambitions](2ab8c081-d586-4df4-ab26-e898bc4ff46d.md) · *ft*
+- [Why Europe is wary of a block on Russian oil](5f46b168-15f8-4560-9d9c-d9043b0856d0.md) · *markets*
 - [Oil shocks need not stoke inflation](f6db5ef9-789b-4eac-9cf3-d81b29ac0ebc.md) · *unhedged* (markets)
+- [Investors dump European ETFs for commodities funds](54aa641b-39c9-47df-b3cf-1e4bfcca40ee.md) · *markets* (equities)
 - [Military Briefing: Russia boosts use of long-range weapons as advance slows near Kyiv](fcbe7584-bf5d-46e2-bdd6-987f4b478b1f.md) · *ft*
 - [Danone chief defends staying in Russia as he sets out global strategy](a812ec18-058c-49b2-8a70-e8791ea1e43a.md) · *ft*
+- [Toymaker Lego assembles record results](31d8c9ec-59e0-4251-983f-5de77e1522e3.md) · *ft*
 - [Chinese metals tycoon faces steep losses on nickel price surge](0269cdda-ef67-43c8-b820-a919c919b5fa.md) · *markets*
 - [KPMG fined again for audit shortcomings](c71a9ee4-15ae-4c74-9565-7ffe66cf3750.md) · *ft*
 - [Russia opens new Kyiv front as Putin tries to ‘grind down’ resistance](ac0920c7-5394-4e02-b95d-b6d61b0c2b4b.md) · *ft*
+- [Greggs hit as Ukraine crisis prompts surge in cost of wheat](4fd72f0b-ae2f-42ee-aee7-4e6dc2d92fbe.md) · *ft*
 - [Orange and MasMovil in exclusive talks to form €19.6bn Spanish joint venture](d87edda4-81f9-40a1-ab15-3dc5e1859133.md) · *ft*
 - [Women’s horrific experiences mean we need a law for misogyny](d42f3c45-be2f-4b57-a0f0-06a3666b2c7a.md) · *ft*
 - [Why music matters](a53335ef-7e54-479a-9e34-1b98a8256a66.md) · *ft*
+- [Commodities go crazy: nickel edition](1a59d601-2bdd-4d17-99ca-03f589fbf9d8.md) · *alphaville* (markets)
 - [Uniper takes €1bn Nord Stream 2 hit and signals shift from Russian gas](e1baff27-1032-47ee-8bbf-630a1c05c999.md) · *markets*
+- [Barbados PM defends fossil fuel exploration off coast of island nation](3554b0b3-973a-491a-b5c6-8669f057c2d5.md) · *markets*
+- [Qatar mediates between Iran and US in nuclear talks](1d93fef9-06f4-459f-9266-5d3b9272a495.md) · *ft*
+- [FT Schools challenge: How to help girls stay in education](8601c7d7-7ac7-4b3c-a2e9-5f51b1e16c5e.md) · *ft*
 - [M&G reports net inflow as turnround begins to bear fruit](df02d826-adba-4538-9395-5de4a380f896.md) · *markets*
+- [How To Give It on International Women’s Day ’22](0e4ccaa5-b39f-493a-bf88-9bcf6d468da7.md) · *ft*
 - [Why gamers are sceptical of Zuckerberg’s metaverse](0c0e45dc-b0df-4a1a-8dd0-70668ce64a99.md) · *technology*
 - [UK insurance reform hits new customers with price rises](63f69617-029c-4a63-b23b-53e46a136fff.md) · *ft*
 - [Oceans of Grain — America, Russia and Ukraine’s breadbasket in flames](61c4032c-4a68-4cc3-b84c-e83a15d0bbe2.md) · *markets*
+- [Why the Ukraine crisis is so bad for western populists](62b6bc6d-5c5d-400f-9305-999fa6bf4487.md) · *ft*
 - [IEA ready to release more oil to ease soaring energy prices, says chief](bfee515e-fd50-4352-b78c-de85d9dd01d7.md) · *markets*
 - [Google buys cyber security company Mandiant for $5.4bn](0eabf63d-29d6-49f0-bce8-1ef1d33467e2.md) · *technology*
+- [Made.com losses more than double to £31.4mn on higher freight costs](aaa8804a-6731-421d-aa29-2458c0f94f14.md) · *ft*
+- [Hong Kong is stuck in limbo as Covid cases soar](2b250bf5-4475-4596-8729-86e1d342dd9e.md) · *ft*
 - [US and UK ban Russian oil and gas imports in drive to punish Putin](2e0b1d84-e595-4c5a-be4e-928417b9c7cc.md) · *markets*
 - [Rishi Sunak feels the heat as economic effect of Ukraine war hits UK](e7daa9b4-a8f4-4b05-a4ef-8dec5612f538.md) · *ft*
+- [Former Commons speaker John Bercow labelled a ‘serial bully’ by expert panel](60e87595-237f-4784-b0e4-a05949a616fe.md) · *ft*
+- [ECJ rules UK failed to stop undervalued Chinese goods from entering EU](72fdea45-ed3b-4562-a1c9-fa4bc63d1060.md) · *ft*
+- [Nickel/LME: chaos from margin calls may recur in other asset classes](55aa1a0e-716c-4fab-bfe6-8e671fe04938.md) · *markets* (lex)
+- [Orange/MasMovil: everyone expects the Spanish acquisition](87bf423f-b0f6-48e5-a5d8-87c0abc4b788.md) · *lex*
 - [This Mortal Coil — matters of life, death and longevity](046df004-8550-43d5-99e6-4b3ee05d9203.md) · *ft*
+- [Hot property: five homes for sale with sustainable features](158cf335-668d-4d40-af79-08f800ae27f2.md) · *ft*
 - [Top US pension fund rejects calls for fossil fuel divestment](c9430eb5-201c-46e8-a10d-d9c098c9d4b4.md) · *markets*
 - [There are no good choices for the west on Ukraine](6ec8777e-e6b3-4be6-9e64-8cfaf71d1e18.md) · *martin-wolf*
 - [Former Apollo executive Josh Harris explores bid for Chelsea FC](1a266513-3cd8-4e32-bc10-208a5bbb4c0f.md) · *ft*
+- [Hacktivism can help Ukraine, within limits](490d1b80-0e25-4b83-a489-db9737e9719c.md) · *ft-view* (technology)
+- [Sweden’s PM says push to join Nato would destabilise northern Europe](297fe2f5-e424-44c5-9f9c-676c02827343.md) · *ft*
 - [WEAT price soars above ETF’s underlying value](54a1c522-7141-4794-8b5c-1b5fdd47d968.md) · *markets*
+- [Google/Mandiant: cyber security buy will bolster underweight cloud unit](67bcd092-fc6d-42e8-af99-94bee1e8b7bd.md) · *lex* (technology)
+- [The UK’s shameful Ukrainian refugee policy](2d3fca5f-7dd1-4cc7-a899-25d119158eff.md) · *ft-view*
 - [McDonald’s leads fresh exodus of western consumer brands from Russia](21e27317-5151-43c8-b0be-40f37542698d.md) · *ft*
 - [British drivers advised to limit speed to 55mph to battle against Putin](364b27e3-0ba9-4b0a-9fa7-c48fb6350d36.md) · *markets*
+- [Priti Patel faces call to resign over handling of Ukraine refugee crisis](1fdbfe2c-e156-44a1-b4f6-73e26a2ff7d0.md) · *ft*
+- [Spanish steps to Europe’s mobile consolidation](4ca2f161-bc57-4c0a-945e-910d927d6a69.md) · *technology*
+- [Russia lodges appeal over Uefa and Fifa bans](294676a6-cf3d-4382-88ad-228d3c1baaad.md) · *ft*
 - [Polish offer of fighter jets to help Kyiv runs into resistance from US](ef66f458-68a8-4612-bbb7-b9f19934cd15.md) · *ft*
+- [Apple launches high-end PC in drive to leverage homegrown chips](56c6d96c-65cf-4d72-9e34-5e58a1416bb6.md) · *technology*
 - [FirstFT: US blocks Poland’s offer to send fighter jets to Ukraine](1ebcdfc9-d925-4da7-ad01-1bfdacfb23ad.md) · *martin-wolf*
+- [UK targets online scams in latest internet safety drive](5095d033-c17d-48cd-9670-b1a06500501c.md) · *technology*
 - [Why menopause is such a hot topic at work](779e0e69-ead6-4500-abb1-e0a8d0ac4a37.md) · *ft*
 - [Correction: Chinese imports from Ukraine](6813fbf2-f5f1-40a9-bbbe-b0a7d373bf97.md) · *ft*
 - [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](00f3d693-f6e9-467a-9219-3b1ef11149b6.md) · *ft*
 - [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](028f6954-bf33-4626-b595-3d38e7a60431.md) · *ft*
 - [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](05a800c2-be79-4a4f-bc85-92173c716cbf.md) · *ft*
+- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](15144d20-1fe1-4084-a907-179d4b56fc43.md) · *ft*
 - [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](18e1e766-613b-466a-b5dd-508bab5c5b92.md) · *ft*
 - [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](25ae640c-9388-4396-8248-c7c510f3d5eb.md) · *ft*
 - [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](2cbdca1d-d93f-4a13-ae0d-79484b55750a.md) · *ft*
@@ -75,19 +128,27 @@
 - [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](46153044-1bef-4b5f-9fdf-0451809e840e.md) · *ft*
 - [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](4dc81c07-8cf1-4dac-b0be-474442109042.md) · *ft*
 - [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](4f5db7df-3621-4d38-be43-0d33b1c1b3e4.md) · *ft*
+- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](5073ef1b-cddd-4219-9dcf-26ed716a5bde.md) · *ft*
 - [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](5327eba1-5da1-4532-90ac-bf19d8d18e2f.md) · *ft*
 - [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](5333fc24-a1ac-4507-9bea-00374c4562ce.md) · *ft*
 - [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](55ca2fe5-70e6-43ad-81bf-c91c08edad3c.md) · *ft*
+- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](5bb5767a-81bc-4cc3-939c-789d7288fbd3.md) · *ft*
+- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](6ea4bf12-e363-4efd-821c-42b7e3a36372.md) · *ft*
 - [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](7488a1a8-d734-49f5-a5f0-fb54635d0166.md) · *ft*
+- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](7be344b5-529f-463e-a5b5-b0688116c958.md) · *ft*
 - [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](81630924-deb4-4ee8-abed-006a90972bb0.md) · *ft*
 - [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](8b8e3d38-d329-4dba-a07e-8a62bc0c006f.md) · *ft*
 - [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](a2f76f7c-6057-4872-9fc7-bbdb37be35dc.md) · *ft*
 - [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](ae91923c-30ec-472f-a802-2b4988981fa8.md) · *ft*
+- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](ba40ed0c-5616-46a0-b0a0-87932a0c9bf0.md) · *ft*
 - [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](bc3ccbd1-62e2-410a-8874-4460c5a732ff.md) · *ft*
 - [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](c0aa5d5b-ffa0-46ca-9be3-4b3597137a7e.md) · *ft*
+- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](debe5a2f-6d42-4c0f-93ef-383730b9adeb.md) · *ft*
 - [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](e4841e5a-fefb-4044-8ee3-57379b8aec37.md) · *ft*
 - [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](e5298810-a724-45e4-961b-34fc15a833e3.md) · *ft*
 - [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](e769fe14-b62f-4c25-921d-2e2340553c9b.md) · *ft*
+- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](f4ac2b60-02b6-43c5-823b-dfd56b01326f.md) · *ft*
 - [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](fa0d65b7-e826-4261-9acd-dedfe469011d.md) · *ft*
+- [Ukraine war news from March 9: Ukraine accuses Russia of destroying hospital maternity ward, US scraps plans for fighter jet transfer](ff0c4a50-24a9-403c-8091-8d005d0f9201.md) · *ft*
 - [Correction: Whiting Petroleum and Oasis Petroleum](0c7dfb3d-4250-4d3e-91b7-7b26ff1a4355.md) · *ft*
 - [Correction: EU LNG imports](1108078b-e2eb-4502-80da-fb5e6ead9d98.md) · *ft*

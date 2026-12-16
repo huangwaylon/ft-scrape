@@ -1,6 +1,6 @@
 # 2022-02-21
 
-136 articles · [February 2022](../README.md)
+143 articles · [February 2022](../README.md)
 
 - [Letter: Curb profit margins not workers’ wages](ea1786dd-362e-4b44-ad82-aa4ccb96e111.md) · *ft*
 - [Letter: Ageism is nothing new](cb468994-c7fa-4f2e-89c1-32bc777a3301.md) · *ft*
@@ -28,6 +28,8 @@
 - [Is corporate America becoming more inclusive?](19119485-a1ee-48f2-a8ca-8424ab07812e.md) · *ft*
 - [Maersk has learnt from past mistakes, new chair insists](dcf96332-b013-46d3-9e19-f9ad1e5adffa.md) · *ft*
 - [Insurer-owned fund managers lose out in hunt for returns](f4662b44-c0a2-4503-bbb5-bddaca500c36.md) · *markets*
+- [It’s not just the economy, stupid](f6d53cd7-e384-457e-8b6d-fc7a815dda1c.md) · *ft*
+- [Isla Fisher and Josh Gad star in strange romance Wolf Like Me](f9435de0-ef84-4684-9bb4-ee7d206a8229.md) · *ft*
 - [European energy groups seek €4bn damages over fossil fuel projects](b02ae9da-feae-4120-9db9-fa6341f661ab.md) · *markets*
 - [Investors spurn minimum volatility ETFs despite surging market turmoil](e8cf3bb9-0df4-4e9d-89fd-52b4cc3e7cdf.md) · *markets* (equities)
 - [Sports car maker Lotus explores IPO options to fund global expansion](0bdbe049-b674-4873-99d8-8e096f0e2fef.md) · *markets*
@@ -57,6 +59,7 @@
 - [Frankie Boyle brings life and laughter to Endgame in Dublin](64fc3f6f-0619-4b83-9642-7d812b6798a3.md) · *ft*
 - [English National Opera’s Cunning Little Vixen teems with life](6668cb84-f7ca-4315-83fd-7970241718b2.md) · *ft*
 - [Vladimir Putin orders troops into eastern Ukraine after recognising breakaway republics](b4bf6296-eb4d-4a26-9d46-e252b92b9837.md) · *ft*
+- [After Covid, Britain must learn to plan properly for extreme risk](fcc400e4-36c6-4fbd-86a0-495138b17753.md) · *ft*
 - [Crossrail opening heralds era of uncertainty for UK public transport](ed034408-9b56-4de6-95a8-df39021c41e0.md) · *ft*
 - [Hybrid working, best entrepreneurship teaching, German schools](237d8458-897c-4beb-82f9-a2736987f2d0.md) · *ft*
 - [Virgin Hyperloop axes half its staff to focus on freight](d87f77bd-0a0a-4512-b983-197f184f5352.md) · *technology*
@@ -80,6 +83,7 @@
 - [Tencent-backed academic network to launch ‘open access’ journals](338e7d86-4a42-46cf-a0e9-9081b136bec7.md) · *ft*
 - [Governments should not foot the bill for stranded assets](6e480f92-894a-494e-90ee-c60d20ce22f9.md) · *markets* (ft-view)
 - [Donald Trump launches Truth Social app in attempt to circumvent tech groups](d6ce5b35-65ad-4ce8-aa4d-f3186133618b.md) · *technology*
+- [No 10 distances itself from idea UK might scrap new goods testing regime](e5d440ac-1fbf-4fb7-a2d2-5ae71eb7f267.md) · *ft*
 - [Putin’s made-for-TV security debate gives him answers he wants to hear on Ukraine](95074e66-2da9-431e-8959-2039f5d3c08d.md) · *ft*
 - [Jamal Edwards, music entrepreneur, 1990-2022](23e6d19b-6e1d-40d6-bc1d-bff67ba3910b.md) · *ft*
 - [Hyperloop takes cargo route](d6e58613-922a-417a-b2e4-7b1d5004d6cb.md) · *technology*
@@ -97,16 +101,19 @@
 - [Ukraine news from February 22: US and EU unveil new sanctions against Russia, Biden accuses Putin of beginning Ukraine invasion, Nato says Russia planning for ‘full-scale attack’](235ee5fd-9037-4993-bb4e-c3ccd52371c6.md) · *ft*
 - [Ukraine news from February 22: US and EU unveil new sanctions against Russia, Biden accuses Putin of beginning Ukraine invasion, Nato says Russia planning for ‘full-scale attack’](24f6e3ee-bb1c-4754-a86d-25ca7d90a3a7.md) · *ft*
 - [Ukraine news from February 22: US and EU unveil new sanctions against Russia, Biden accuses Putin of beginning Ukraine invasion, Nato says Russia planning for ‘full-scale attack’](2542c463-1579-4d2b-b957-5ae87c2750c6.md) · *ft*
+- [Ukraine news from February 22: US and EU unveil new sanctions against Russia, Biden accuses Putin of beginning Ukraine invasion, Nato says Russia planning for ‘full-scale attack’](27b62d14-7395-4dc4-a27c-54da70cf8414.md) · *ft*
 - [Ukraine news from February 22: US and EU unveil new sanctions against Russia, Biden accuses Putin of beginning Ukraine invasion, Nato says Russia planning for ‘full-scale attack’](3028fecd-d2f3-4f5c-9b1e-2a4d5e188906.md) · *ft*
 - [Ukraine news from February 22: US and EU unveil new sanctions against Russia, Biden accuses Putin of beginning Ukraine invasion, Nato says Russia planning for ‘full-scale attack’](3a0ac444-dea0-492e-9cc4-8989508e3809.md) · *ft*
 - [Ukraine news from February 22: US and EU unveil new sanctions against Russia, Biden accuses Putin of beginning Ukraine invasion, Nato says Russia planning for ‘full-scale attack’](42057316-83bb-4abe-a318-c17f8ccb57f9.md) · *ft*
 - [Ukraine news from February 22: US and EU unveil new sanctions against Russia, Biden accuses Putin of beginning Ukraine invasion, Nato says Russia planning for ‘full-scale attack’](43e9f11e-b288-4271-9401-b570064f3e6c.md) · *ft*
 - [Ukraine news from February 22: US and EU unveil new sanctions against Russia, Biden accuses Putin of beginning Ukraine invasion, Nato says Russia planning for ‘full-scale attack’](4a5e9767-1595-4959-b0ef-5e592d986e6e.md) · *ft*
+- [Ukraine news from February 22: US and EU unveil new sanctions against Russia, Biden accuses Putin of beginning Ukraine invasion, Nato says Russia planning for ‘full-scale attack’](4b45b5de-0423-4068-bfa9-7ba70d132d2b.md) · *ft*
 - [Ukraine news from February 22: US and EU unveil new sanctions against Russia, Biden accuses Putin of beginning Ukraine invasion, Nato says Russia planning for ‘full-scale attack’](5668228f-74e1-43b7-83b2-9ecf337e2b92.md) · *ft*
 - [Ukraine news from February 22: US and EU unveil new sanctions against Russia, Biden accuses Putin of beginning Ukraine invasion, Nato says Russia planning for ‘full-scale attack’](575d98d9-902b-4065-81d2-7872c6c16275.md) · *ft*
 - [Ukraine news from February 22: US and EU unveil new sanctions against Russia, Biden accuses Putin of beginning Ukraine invasion, Nato says Russia planning for ‘full-scale attack’](5a444e68-071a-43bd-a9e9-306a895b657a.md) · *ft*
 - [Ukraine news from February 22: US and EU unveil new sanctions against Russia, Biden accuses Putin of beginning Ukraine invasion, Nato says Russia planning for ‘full-scale attack’](5f412911-fb3d-4c95-bd15-8824bc8cbf45.md) · *ft*
 - [Ukraine news from February 22: US and EU unveil new sanctions against Russia, Biden accuses Putin of beginning Ukraine invasion, Nato says Russia planning for ‘full-scale attack’](625adcdd-ea8b-4f0f-a988-8f0196cefc0b.md) · *ft*
+- [Ukraine news from February 22: US and EU unveil new sanctions against Russia, Biden accuses Putin of beginning Ukraine invasion, Nato says Russia planning for ‘full-scale attack’](6476f2d9-078f-4267-a802-9aa0feae8758.md) · *ft*
 - [Ukraine news from February 22: US and EU unveil new sanctions against Russia, Biden accuses Putin of beginning Ukraine invasion, Nato says Russia planning for ‘full-scale attack’](6b9ea527-c956-431b-9fb5-4ecd0f68911c.md) · *ft*
 - [Ukraine news from February 22: US and EU unveil new sanctions against Russia, Biden accuses Putin of beginning Ukraine invasion, Nato says Russia planning for ‘full-scale attack’](740ef322-7d1c-4d11-a4a0-6b6d30202b79.md) · *ft*
 - [Ukraine news from February 22: US and EU unveil new sanctions against Russia, Biden accuses Putin of beginning Ukraine invasion, Nato says Russia planning for ‘full-scale attack’](74e460e8-854f-4902-9d4f-c71b184414fd.md) · *ft*

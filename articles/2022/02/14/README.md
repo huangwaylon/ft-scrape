@@ -1,11 +1,12 @@
 # 2022-02-14
 
-125 articles · [February 2022](../README.md)
+146 articles · [February 2022](../README.md)
 
 - [Letter: Brussels is the yardstick for insurance rules reform](c35184b6-deb0-461d-a39b-672ac8c01575.md) · *ft*
 - [FT Crossword: Number 17,018](0a3317a7-7daf-444c-98eb-f0eaa474942c.md) · *ft*
 - [Letter: It’s clear who is responsible for Argentina’s debt habit](3a72a3e6-ee61-4350-b4a1-bca851d19e0f.md) · *ft*
 - [Letter: Magic Circle firms are a law unto themselves](b66794a7-2acc-468a-947c-71e4feda5476.md) · *ft*
+- [Letter: Waging war on encryption makes online users unsafe](448280d3-e580-4fd8-bf7c-5f6920f690b9.md) · *ft*
 - [Letter: Johnson should not dilute power of the BBC brand](d572fdc9-7d72-44e5-aa03-be120f4b0944.md) · *martin-wolf*
 - [Letter: End the Treasury’s chokehold on devolution](f3ad8ffb-ce6e-4e5e-a5a1-2190f589813c.md) · *ft*
 - [Boris Johnson attempts to move on from questions over his leadership](bb12132f-b310-41fd-9bbe-b959d95d8453.md) · *ft*
@@ -16,12 +17,18 @@
 - [Letter: Prada or Primark, the super-rich just don’t care](8c862191-a7a7-43e7-9cd8-6fbd9c60c807.md) · *ft*
 - [Letter: Europe’s telecoms market risks falling behind rivals](68f989f5-96e6-440e-90f4-2a11840d9c99.md) · *ft*
 - [Companies face soaring prices for cyber insurance](60ddc050-a846-461a-aa10-5aaabf6b35a5.md) · *technology*
+- [Why supply chain crisis is a ‘big’ problem for furniture](10805068-2891-407f-827a-e446485a5d96.md) · *ft*
 - [Activist investor sets out plan for Glencore coal demerger](9c0a4be1-b2bc-4bad-a4d6-78d2bdd6b4ef.md) · *markets*
+- [Moderna in talks to set up UK research and manufacturing](1abd1afe-5774-439e-b2e4-974caa5c0aef.md) · *ft*
 - [How to help your staff love a takeover threat](4cffe71b-d4b2-4654-b207-6591fe325efb.md) · *ft*
+- [English football: is it time to adopt compulsory hiring quotas for minorities?](504e7fd8-7d60-4250-8ee3-2778e59d6f08.md) · *ft*
 - [Telecoms chiefs urge EU lawmakers to press tech groups on internet investment](1e99afea-acd4-4ee3-b655-ef60f8715f40.md) · *technology*
+- [A unicorn Maserati goes under the hammer](56ffa515-48c3-4ace-b504-12f53f080254.md) · *ft*
+- [The FT investigates Axel Springer’s #MeToo moment](27a8e5ad-f87b-4303-bc69-dfb157140a10.md) · *markets*
 - [Alecky Blythe returns to verbatim theatre with Our Generation](fbfe9e60-5ed4-473b-899c-6ecfeae37d59.md) · *ft*
 - [Putin leaves the west guessing as Ukraine crisis intensifies](3153ca09-2a4c-4ac8-b1cb-62ba9c8700c5.md) · *ft*
 - [Jay Powell keeps options open as he seeks Fed consensus on rate move](87384b19-92f1-47bc-bdb0-efc527ad947c.md) · *ft*
+- [Celebrities and food make an appetising combination in The River Café’s podcast](20a0043d-743b-4176-bd10-6d6382eb3f91.md) · *ft*
 - [Landlords opt for energy-efficient homes ahead of rule changes](b5a77a58-7023-4bc2-ac79-a4cb841a5abc.md) · *ft*
 - [Balyasny chief pushes hedge fund deeper into private start-ups](84c93190-ae82-40cf-91e2-fee354c8c97a.md) · *markets*
 - [HSBC trims private bank staff and reduces office space in Switzerland](428f6d3b-d100-4212-9d6e-8e40f089ae67.md) · *ft*
@@ -30,9 +37,12 @@
 - [Severance on Apple TV Plus is a brilliant alternate-reality thriller](102ba3d3-1541-4879-80b0-b0e4525121e8.md) · *ft*
 - [Can Saudi Arabia become the world’s biggest hydrogen producer?](6dce7e6b-0cce-49f4-a9f8-f80597d1653a.md) · *markets*
 - [Will this truly, finally be ‘the year of the stockpicker’?](834c8c4f-3a3c-4ca6-9b12-d2b42deab161.md) · *markets* (equities)
+- [Emmanuel Macron gambles on economic record to win a second term in France](5b8021b3-ab0d-4bdf-afb2-c65a3706ed87.md) · *ft*
 - [Further reading](0e50798a-a94d-420f-b6f7-de1926a51781.md) · *alphaville* (markets)
+- [State looms over Latin America’s hopes to exploit ‘white gold’ of lithium](359d5287-d0ab-46ae-9c6b-09517ec9fb0c.md) · *markets*
 - [Slower growth and higher inflation are the hallmarks of a post-Covid world](6c6f4e5d-8db9-435c-aa43-505fdcd538a4.md) · *ft*
 - [Little wonders: six of London’s most delicious small restaurants](1556903f-0361-4f09-9997-75858801176d.md) · *ft*
+- [Global stocks drop over fears of Russian attack on Ukraine](88fca996-6447-464a-b25d-9fb76a4fc42f.md) · *markets* (equities)
 - [Crown Resorts recommends Blackstone’s $6.4bn bid](19f84556-3ca8-4e62-9a7f-1e880260e1e5.md) · *markets*
 - [The FT investigates Axel Springer’s #MeToo moment](a595a4fc-b6be-43e1-aed0-e0225913a327.md) · *ft*
 - [Arm’s IPO: soul searching and the City](6f25bff0-1165-43a5-b905-e216905c4a10.md) · *markets*
@@ -48,9 +58,11 @@
 - [BCG’s Christoph Schweizer calls for ‘climate activists’ to join consultancy](010ff3bd-9f86-43dc-a2b4-46741e5312e7.md) · *ft*
 - [Ministers to set out long-awaited shake-up of UK audit regulations](f33f38ea-0019-4c40-ab8c-b0009f5ca514.md) · *ft*
 - [New Peloton chief dismisses suggestions company will be sold](034ef665-6604-4cb9-b1af-b09e8b5ede39.md) · *technology*
+- [JD Sports and Footasylum fined £5mn for sharing information after merger blocked](3ba2a417-83c2-4ad5-b6e8-2f99af471e66.md) · *markets*
 - [FCA makes ‘buy now, pay later’ schemes redraft terms](ca428bc8-65c3-49ed-8ba6-0d6f206098aa.md) · *markets*
 - [Sleuths to stimulate the little grey cells — a round-up of the latest crime novels](ee96a2b9-09c7-4c56-aba4-c7954fcf9d1f.md) · *ft*
 - [Millicom fortifies strategy on unloved Central America with $3bn investment](98288de3-43a4-405f-812d-35e381cec3ca.md) · *ft*
+- [Falling out of love with stakeholder capitalism](443f3213-28cf-4c91-9545-854c0fb9d1a8.md) · *markets* (gillian-tett)
 - [Driving Europe’s last steam train](a33b9c53-a08b-4a71-9175-f5fe99a5f247.md) · *ft*
 - [Dark money comes into the light](2ba84b00-d61f-499f-9f73-f1c47aa6af50.md) · *markets*
 - [Digital currencies carry threats as well as promises](0ba1da77-cbec-48a3-84d2-9682a5d2f1c9.md) · *markets*
@@ -80,25 +92,31 @@
 - [London Tube and bus fares face biggest hike for a decade](5a3f74f1-05ca-4279-9543-e418a87bed51.md) · *ft*
 - [A Russian soul with a heart in Ukraine](2c4174dd-cc95-4938-8d88-29864887aed1.md) · *ft*
 - [Justin Trudeau invokes emergency powers to clear trucker protests](4cb0d1c3-463d-4e75-8f33-c223dd23a186.md) · *ft*
+- [Glencore split proposal shows how tricky it is to clean up coal](0eda0f2c-d32b-4e07-888b-887b26189d32.md) · *ft*
 - [Greek citizens killed by Ukraine soldiers in eastern conflict zone](d71cf781-d0c8-4480-83e1-49d25741b186.md) · *ft*
 - [Merger arbitrage: busted rocket deal shows hedge funds the opportunity in antitrust risk](b593a6d3-1a9a-4cba-9fe5-7119d3de12da.md) · *lex*
 - [Pandemic bridging loan scheme for larger UK companies still owed £1.4bn](c8573c6a-11d6-4c95-b60f-2b2193bdd450.md) · *ft*
 - [Turkey’s president in UAE for trade talks](34b89882-8cb4-45aa-b371-4572a313b5ff.md) · *ft*
+- [Keir Starmer receives death threats after Boris Johnson’s Savile claim](540e813f-d8f8-4c7f-b9b7-f6a06de7ae1c.md) · *ft*
 - [Crypto’s rookie year at Super Bowl](f84bc980-177c-4c5e-a92a-472caf40ace4.md) · *technology*
+- [Vale drops $1.2bn claim against Beny Steinmetz](4c782cbb-9d26-4813-8f1c-c2a19d6fcd1b.md) · *markets*
 - [Gove targets cladding companies in bid to protect England leaseholders](d1f15dd7-c85e-4d8a-8ec9-19423f5f4da1.md) · *ft*
 - [US banking regulators warn of risks in leveraged loan market](e640520a-a806-4fa7-a49f-e9c84252d177.md) · *markets*
 - [FirstFT: Russia says it has pulled back some troops from near Ukraine](c94c7f54-553f-4bd0-9ea9-d3cfab9ae02a.md) · *ft*
 - [Donald Trump’s accountant says financial statements should ‘no longer be relied upon’](09c4e4b7-3631-4e00-8455-11b07f9b8012.md) · *ft*
 - [Super Bowl was a blockbuster for bets, online gambling sites say](a6590292-342c-42d2-b776-ffd597284304.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](08c80dd1-31ff-4ba5-95e7-81b039755c00.md) · *ft*
+- [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](09bce4b5-7b85-4d8f-adcd-5cd4c5404ef7.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](0a4df637-1fca-4880-b46f-40d722c86a00.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](0b65e3b0-a95f-42d7-a54a-8db9f2e02647.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](0c314cb0-d237-43bc-8475-c2925a8784a1.md) · *ft*
+- [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](1a67c335-51b9-400f-8fa1-a4d823c26db7.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](1f687dea-71b7-44b2-a669-e67c6db35e18.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](2a29059c-fdc0-4f02-87b4-4ef6b089c1db.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](3048de1c-86d0-4a60-836c-330cdc4db020.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](36e1f9c0-91a3-4814-b044-1229053d770c.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](39ac0d3c-b242-4cda-b174-deef0ab954aa.md) · *ft*
+- [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](3c1b2b6c-b3e9-44d7-836a-2c129a5f2042.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](547cdb36-5434-4bec-847c-4b6b9e8e61e1.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](56b2593c-6d45-4384-ba20-dcb212d6aa2a.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](5e2f5283-fb78-4cd9-b15c-f88dcb07df59.md) · *ft*
@@ -111,6 +129,7 @@
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](7fd67cb8-1fe4-475a-b416-9e2a2d6a9936.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](8b70b14a-30c5-4507-a233-69040ffb905d.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](9453d27f-7066-4804-93ff-183ee15690f0.md) · *ft*
+- [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](9a716ed7-c3eb-4e53-b1cb-0ac3f3de9d67.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](a350e5ae-7847-4717-9e0e-60a1e35952e7.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](a866a964-463f-4ae2-9735-aac38d588bbe.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](aa5bd606-6098-4a13-8cbf-12e168dff7ec.md) · *ft*
@@ -118,6 +137,7 @@
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](b80187db-9731-4ddb-a23e-5c01ab85d4ad.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](bd612f08-0365-4417-8e60-d97b18a0210c.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](c31bc358-ed28-499f-952f-17d581aca7c4.md) · *ft*
+- [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](c32761a8-2df7-40f8-bf87-7ae1702c73ce.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](c9e01cd2-541d-4b4e-95c2-66f8fbb89dee.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](cb2d7d9e-02e8-4c71-8081-a2c5592e247a.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](cc87d7ba-83ec-4c5e-b5cf-0c63ec7404cb.md) · *ft*
@@ -126,4 +146,5 @@
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](f14a4594-9e83-464d-84ce-54db4757dbe2.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](f33c3ab2-7aee-4f5c-8e02-f6a67f920957.md) · *ft*
 - [Warren Buffett bought $1bn stake in Activision weeks before Microsoft deal](df83a28f-4d65-483f-acc9-97466c120e91.md) · *technology*
+- [Correction: Mohammed bin Salman](9c6523a1-741e-4cb2-84ba-21bc9fc5824e.md) · *ft*
 - [US damps hopes for diplomatic solution to Ukraine crisis with Russia](bb04e043-8425-416c-a088-26d04226433e.md) · *ft*

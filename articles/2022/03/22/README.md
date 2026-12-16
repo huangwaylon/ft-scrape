@@ -1,21 +1,140 @@
 # 2022-03-22
 
-17 articles · [March 2022](../README.md)
+136 articles · [March 2022](../README.md)
 
+- [Letter: Green investing needs profits for growing returns](cdeec0ac-2aa5-41c1-9d19-e2a20b94cf8c.md) · *ft*
+- [FT Crossword: Number 17,049](9388f513-c4b5-4dee-bf1d-93e1a2602f01.md) · *ft*
+- [Letter: Fewer London resources will risk further inequality](873dfd53-4a70-40b0-80c5-f8ebc74235cd.md) · *ft*
+- [Letter: It’s time the Fed tackled institutions over climate](d9e8f5d2-941b-4aa0-80ed-acfdb527a5f0.md) · *ft*
+- [UK ads regulator raises pressure on crypto](1ffd3739-86de-4c66-9980-3eee7c9c49e5.md) · *markets*
+- [Citizens Advice finds ‘ethnicity penalty’ in UK car insurance](d02f3078-a278-4fac-b0c5-b1dac1871d48.md) · *ft*
+- [Digital assets: in defence of NFTs](11b5bc64-e114-4911-ba8d-e802f8c7eb0e.md) · *markets* (lex)
 - [Chinese companies weigh business and politics in Russia after war](ef9f2c78-a066-4557-acf2-9ca983447c6b.md) · *ft*
+- [Hong Kong expats drive unprecedented demand for Singapore school places](47d84ad3-1dde-4a6e-aacd-78a5cf7d3ae3.md) · *ft*
+- [Letter: When informal greetings are a bridge too far](e48fbf8a-b09a-4559-b284-f4121844b320.md) · *ft*
+- [Letter: Compensate Kyiv through a Security Council fund](bfb8346d-c315-4b7d-8073-c41f87a0ae1c.md) · *ft*
+- [Letter: Can’t we drop flowers from above to end the war?](d141d60f-9491-4515-b16e-d5735fbd1f6f.md) · *ft*
+- [PM Johnson compares Ukraine war to Brexit](c45bdec4-b1bd-4488-97f6-c16822d388b5.md) · *ft*
+- [Australia warned it faces ‘national emergency’ as commercial shipping fleet dwindles](d1db32d1-91d1-4c5e-b427-b6a5ffa3d0df.md) · *ft*
+- [Letter: Rethink the workplace to be more inclusive](282e48fc-856e-4f8c-a5d4-083e8c1e8bca.md) · *ft*
+- [Letter: Sanctions and the threat of a ‘Versailles moment’](e75c5bec-57ee-4b75-b827-c899af5445d2.md) · *ft*
+- [Letter: Sunak is blowing the same Thatcherite whistle](aed49b4d-91bf-435b-aaa3-876f590d67af.md) · *ft*
+- [Why some Western companies are staying in Russia](875625bb-8d78-4699-848d-c560a3c8ac8a.md) · *ft*
 - [Young people scammed on Instagram highlight UK surge in online crime](be3d8f59-3474-40e1-9236-fddee98e6aea.md) · *ft*
+- [Sunak told to show government on side of struggling Britons](df8e4ed2-4b9a-4a2e-a18d-c2b2bc51c076.md) · *ft*
 - [Electricity saving averts Tokyo blackout after earthquake shuts power plants](8448494e-6338-4ffa-b58b-4447de9f52f9.md) · *ft*
+- [US stocks rise and government bonds sell off as traders anticipate rate rises](127a142c-79a7-423a-8ba7-e667d89bb256.md) · *markets* (equities)
+- [Alibaba increases share buyback programme to $25bn in boost to stock](5954d44f-af4d-4a48-bd3f-07b3372ac5ea.md) · *technology*
+- [Why I switched to solar time](3d7e6acf-c2b4-4a94-b57c-31b45236ee25.md) · *ft*
+- [Different ways to live and work](03f66bb9-519f-4f14-91c4-04c68901eaf0.md) · *ft*
+- [Is gold the safest place to invest?](c55126cf-8c09-4735-9a19-f8ca3cced325.md) · *ft*
+- [US ruling on bond ETFs raises a market risk](44587d06-c086-4806-98c2-d7c170dc983e.md) · *markets*
+- [Offally good: the best places in Rome to sample this sustainable, traditional — and delicious — staple](990372e9-1852-4a05-9cb5-a1576da1e9d2.md) · *ft*
+- [A Bavarian village gears up for its once-a-decade moment of fame](01ecf367-6a04-4f0e-8072-7fc0b369f7cc.md) · *ft*
+- [Military briefing: how the battle for Ukraine became a battle for its cities](0f2ddbeb-9681-4130-97b2-bfb74f8e58e8.md) · *ft*
+- [Five of the best works of fiction about Ukraine](d75cc688-312a-4114-8a3e-51a75636f527.md) · *ft*
+- [Moldova calls for help to stay on feet following invasion of Ukraine](14de38d5-acee-4408-aa83-095d2f33c8c8.md) · *ft*
+- [Spanish PM urges EU to cut energy costs or be Putin’s ‘hostage’](49542d72-8524-4aa0-9494-2c15feae362b.md) · *ft*
+- [Why San Francisco turned sour on Uber, Lyft and other ride-hailing apps](2b41364b-d01a-4b5f-8ee1-0e3d06d95c2c.md) · *technology*
 - [1mn UK trusts must register on government list](6ff31673-d7f0-484a-99fb-c78fc76ad89c.md) · *ft*
+- [Petrobras becomes a political football in upcoming Brazilian elections](3a272966-a444-4076-918f-d2b97da26e6b.md) · *markets*
+- [US companies forced to pay up to borrow through debt markets](82d505d8-e18d-4537-8e6c-1a9449ea8474.md) · *markets* (equities)
+- [Why did P&O not fear political blowback over mass sackings?](0aacbfa0-0958-40bd-985e-0c69d0db1446.md) · *ft*
+- [A four-day week might benefit employers as well](07865961-5d13-4559-97ee-ff92bbe2ee3b.md) · *ft*
+- [Further reading](3705988b-9ff9-4eff-9975-d857ca232139.md) · *alphaville* (markets)
+- [Buffett dips into Berkshire’s $147bn cash pile](4c69bd27-902c-4975-a895-b9c2c33bfd74.md) · *ft*
+- [Ethics of cobalt mining must be taken seriously by traders](77011f71-6619-4c49-ac80-d1de033e4b74.md) · *markets*
+- [Double-digit rise in Asian active ETF assets set to spur more growth](0f95e29a-00ce-4a65-bd30-5a624101f274.md) · *markets*
+- [The end of the necktie and the last stylish man](db8ac87f-0765-456b-994f-f66f8a140585.md) · *ft*
+- [Propaganda spread by Russian embassy accounts puts Big Tech in bind](49c7069f-3f39-4eb5-bab1-4d1edb98ba8a.md) · *technology*
+- [Refurbished Burrell Collection keeps its wonder, if not its integrity](45c53b5d-9d4a-455e-a565-8e8beb2df12d.md) · *ft*
+- [Why some western companies are staying in Russia](eb272791-ccf1-49a9-bc67-89f202b637b9.md) · *ft*
+- [The yield curve might be wrong](40584b18-1b37-4580-b605-26f7aca09c0a.md) · *unhedged* (markets)
+- [Money Clinic podcast: How can investors buy gold?](a57a31d3-d689-4a4c-8630-245b39ad077a.md) · *markets*
 - [China’s Evergrande says lenders have claimed $2bn in cash](86c69b62-a996-4102-ba11-acf8304fdc66.md) · *ft*
+- [EU energy proposals to focus on gas storage](c482f62a-2977-458d-b74c-0ff71be2cdf2.md) · *markets*
+- [Rescue teams find no survivors from Boeing 737 crash in China](6d16194e-8003-4a0b-bbe5-9e6e7a9ddb44.md) · *ft*
 - [Public finance windfall for Rishi Sunak ahead of Spring Statement](07da8020-13ee-4cdb-9e55-2cfcc915e6ed.md) · *ft*
+- [THG picks former ITV chief as chair in corporate governance shake-up](93c67eea-9341-4afe-a83a-0c1fea51d0e4.md) · *ft*
+- [Biden steps up warnings Putin may use chemical weapons in Ukraine](cb52ed79-8ba6-4f55-a766-d58b959e2ca9.md) · *ft*
+- [Polymetal appoints Riccardo Orcel as chair](8e48a361-4278-4406-bfd5-41604491c61b.md) · *ft*
+- [The unstoppable buzz around Hermès beauty](bf149256-de07-43cf-a30b-f0ed0e729fb1.md) · *ft*
 - [Oil is becoming a weapon](e1968d11-8e4a-4c65-8aba-b1c91b14ef7a.md) · *markets*
+- [Leftist aims to upset France’s apple cart](92c1cbff-8853-4c12-a3ae-7aa5d31aa3ef.md) · *ft*
+- [The Parrot in the Mirror — our similarity to our feathered friends](fda3232d-5fac-403e-b5d1-8a0ca2b0e190.md) · *ft*
+- [Afghanistan must not turn into the world’s forgotten crisis](245d4311-41a8-4ac3-80d9-324e29287998.md) · *ft*
+- [Elden Ring review — cult developer’s latest game is an untidy masterpiece](79d0cfa1-5ee4-4ace-b3f8-d4d69b3f19c8.md) · *ft*
+- [Alexei Navalny handed nine-year jail term after new fraud conviction](ce56e0bc-8d5b-4b67-9c4c-354458c31540.md) · *ft*
+- [The Ukraine war is not about democracy versus autocracy](182adfa1-daae-449a-bdd9-8fe4265c20ed.md) · *ft*
+- [Auto loans: rising rates and fuel prices will make lenders shift gears](6ebfd1ab-9421-4813-916b-60e888e335ce.md) · *lex*
+- [Kingfisher bets DIY boom to continue as it makes record profits](66a04d0e-674d-43ed-99e5-774e7ed8b70a.md) · *ft*
+- [Traders warn of looming global diesel shortage](31f73f95-d914-46a1-b610-0c7fc5da493c.md) · *markets*
+- [Rishi Sunak sets up compensation scheme for postmasters who brought High Court action](aa1cedab-4767-4176-97ef-e34d8c8fd9b7.md) · *ft*
+- [Mario Draghi endorses Ukraine’s bid for EU membership](dd2f9015-37cd-4a5b-a825-a156189c8826.md) · *ft*
 - [Yen hits six-year low against dollar as Fed signals aggressive rate rise](4c80c8c6-8457-4a16-8a7c-e1101f8956dc.md) · *markets*
+- [Putin’s war threatens millions with hunger](2041e0b3-bd80-44c7-a463-6c617f0facdb.md) · *markets* (ft-view)
+- [Trustpilot: market gives poor feedback on reviews business](03f94f9f-449d-4b94-8208-b0a251cb9891.md) · *lex*
+- [The best new books on climate change](53c2b185-6cb9-4097-9ff7-efb53041430c.md) · *ft*
+- [Metropolitan Police’s anti-corruption measures found to have ‘substantial weaknesses’](1731b995-738f-47a7-b46e-591d7e5d0882.md) · *ft*
+- [Lebanon’s veteran central bank chief charged with money laundering](3c6409ea-c33c-46cd-8c48-35519e8e581b.md) · *ft*
+- [Deutsche Bank/Bill Hwang: courting disgraced investor dents lender’s reputation](b7ca8827-f4dc-426e-9a96-9ec60d5e4a2e.md) · *lex*
+- [Why THG needs more change than a City-friendly chair](c48b3f05-1a55-4cc6-88bf-c78df808219d.md) · *ft*
+- [Putin’s war demands a concerted global economic response](fc9e7fd7-0476-4e37-a135-538aeecbe5b2.md) · *martin-wolf*
 - [Rioja revisited](0731d280-b1f6-4201-9f62-63c105e45eb8.md) · *ft*
+- [All the Living and the Dead — would facing death make us fear it less?](d9222d2b-2ad4-428e-81d3-3f59577ea5cc.md) · *ft*
 - [Ireland unveils €12mn crop-growing scheme as Ukraine war hits supply](a6f6e451-47a7-4c1e-8e59-d0714ad636b4.md) · *markets*
+- [North Sea sector confident Sunak tax plans will not target energy profits](1fb1fa41-90db-46cf-a80f-e3a73643774e.md) · *markets*
+- [UK farms race to recruit harvest pickers as Ukrainians trapped by war](3095b3b3-acfb-4b70-95ea-f7bffe102b31.md) · *ft*
+- [Ketanji Brown Jackson fends off Republican criticism on legal record](64561aed-3c00-45d7-8782-56743b80cf83.md) · *ft*
+- [Nike: direct sales keep this long-distance runner in the lead](015cb9f7-acba-48f4-a652-84511cd5ecd4.md) · *lex*
+- [German regulator prepares for potential energy rationing next winter](0792810c-7dfc-466c-983a-9e4d35712102.md) · *ft*
 - [The Kremlin’s assault on Navalny and the truth](0980c802-0a8f-4e71-90ac-33fbebc2b40b.md) · *ft-view*
+- [Central banks unlikely to offer immediate support to energy markets](567bebdb-6ebe-414f-9e57-d8aac819ba63.md) · *markets*
+- [P&O Ferries offered payouts of up to £170,000 to sacked crew members](056c358c-a442-4e0e-b01a-d0451f62edd0.md) · *ft*
+- [US and European allies to escalate sanctions on Russia](ffbe7479-bf0e-4c62-a398-dd815a22b7f6.md) · *ft*
+- [Back to the future: driverless cars become reality](464c32a1-e0b7-4b55-b7fc-3f5e2873a6b9.md) · *technology*
+- [Plight of ‘too big to fail’ Gazprom UK prompts industry alarm](5ca598ad-3117-4ceb-8837-f860c427408e.md) · *ft*
+- [TotalEnergies to phase out buying oil from Russia by end of year](a7263347-f2c2-425b-85d7-0bcbd0091e52.md) · *markets*
+- [Russia chokes major oil pipeline in further threat to global supplies](c7b4cc17-3258-43e5-ba3d-c006f5843f0d.md) · *markets*
+- [US agrees to ease tariffs on UK steel and aluminium imports](67d7b405-6877-4607-9ae0-a04b96a9b437.md) · *markets*
+- [Sunak to keep part of windfall cash despite appeals to cushion cost of living crisis](1456490b-608d-43cf-a471-305b4685d583.md) · *ft*
+- [Does office romance actually make you a better worker?](89939302-cfc6-42b1-a450-5becee018030.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](0006def7-8016-46b2-bcc5-d3a4bbd6a063.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](05dfee7f-1679-4590-a514-f422815a6032.md) · *ft*
 - [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](1834b3a7-bde5-4498-8c1c-521aa11f048f.md) · *ft*
 - [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](2213e7fc-c77e-48a2-996e-885a2d166643.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](25d23e12-a9b5-4b83-a151-ee662bec7f7b.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](2e0a2595-7fb9-4356-a59c-1bf97513b88e.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](404ef232-bdb5-4908-a948-447abe2a50b3.md) · *ft*
 - [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](47294bd3-c55c-4b8b-9828-a5a295495d15.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](516ef077-1e8b-4746-8ce2-2cb12377ccc0.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](55c5b430-bacf-498f-b3f5-d634a645da5a.md) · *ft*
 - [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](5d969d34-c8a7-4254-a5cc-0186f9c0dd88.md) · *ft*
 - [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](665143bc-1fb8-4f95-9938-3fcdad26c652.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](74b5d35a-58d5-466f-af81-57d98fa24fc5.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](75f3f6bd-48c5-48eb-a952-109c31ef6892.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](85ce6049-07b0-4054-8e0a-55a3eb60ff0e.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](8eea68de-3b9b-4050-9861-9d9076761e1a.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](a965eb6a-dc16-4925-87dc-c8adcfdd5c45.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](afd8274a-bc1a-43c9-8779-bcdc46e3dc9e.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](b50f343c-6e57-453f-932b-68c59682d324.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](b658c3f5-c9b2-44e0-877b-62dd5ccc5a5a.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](b9f838a0-3452-4e71-8483-abb8ba15cd3a.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](baeaf699-e341-45bb-a978-93dc970e8e40.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](bcf22f45-0901-476b-83fd-3a16943d7176.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](c6a8d0a1-e18d-456d-90f3-d7369595d3e5.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](c85af5c0-f9b6-41be-a1ad-9306aeab3a1f.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](cf252045-5d7f-49b7-9c04-70afb6a2f7c6.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](d02a5d11-ff17-4b78-b8df-f1dbea9a2088.md) · *ft*
 - [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](d70f3d19-45ff-4baa-a0a6-fa025d505b08.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](dc4f089b-b082-4cdd-a566-883822a4c0d7.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](dc71ee28-47d2-4d69-80c4-4fbfcf87395e.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](dd0817a7-b00e-4487-8534-a9101e07550b.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](ddfa41e1-8035-421d-a1c0-6c3771473215.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](df003afd-1244-4f7c-aec0-b02027c0217e.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](e6137d10-ab12-44dc-800b-df26577578cb.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](ee839e58-d1b1-43f2-95e9-ad4ef74efd62.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](f609aa9f-d544-4a7b-8d65-280d046af407.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](fcccd7cc-33f3-4371-8aab-7ae36938568c.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](fe9c4986-f467-49c7-a5d6-65f4e8d8fc9c.md) · *ft*
+- [Ukraine war news from March 23: US says Russia committed war crimes in Ukraine, Russia to switch gas invoicing to roubles for European buyers](ff037d78-a97f-4d01-a5c6-3539ada9086e.md) · *ft*

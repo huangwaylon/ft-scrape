@@ -1,6 +1,6 @@
 # 2022-02-12
 
-37 articles · [February 2022](../README.md)
+38 articles · [February 2022](../README.md)
 
 - [FT Crossword: Polymath number 1165](7cc092f0-e129-4be9-801e-abe75614a8be.md) · *ft*
 - [FT Crossword: Number 17,017](3d00f8b4-3f42-4cbc-ace2-ee3fec0bbfb7.md) · *ft*
@@ -39,3 +39,4 @@
 - [IB DP History Class: Merchants by Edmond Smith — the profit motive that propelled an empire](5bef30ef-22c6-47c2-8be9-856fc656dc71.md) · *ft*
 - [IB DP History Class: How Africa made the modern world](90be7cf9-8d6b-4906-87d2-db163d8f7c4c.md) · *ft*
 - [IB DP History Class: Ukraine through the lens of history](6152b3c0-0b63-4cd8-92df-afda4d6f7aad.md) · *ft*
+- [Canada-US border crossing reopens after police remove protesters](1f57b7f4-46e9-470e-a6ca-bd9c2c540f2a.md) · *ft*
