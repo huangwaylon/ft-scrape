@@ -12,7 +12,8 @@ import { articleStatus, CDP, ensureBrave, fetchArticle, fetchArticleWithRetry, H
 
 const [what, a1, a2] = process.argv.slice(2);
 const headerMode = process.env.HEADER_MODE ?? 'extra';
-console.log(`headerMode=${headerMode} extension=${process.env.FT_NO_EXTENSION === '1' ? 'off' : 'on'}`);
+const challengeBailMs = process.env.CHALLENGE_BAIL_MS ? Number(process.env.CHALLENGE_BAIL_MS) : null;
+console.log(`bail=${challengeBailMs} headerMode=${headerMode} extension=${process.env.FT_NO_EXTENSION === '1' ? 'off' : 'on'}`);
 const cdp = new CDP(await ensureBrave({ port: 9222 }));
 await cdp.open();
 
@@ -72,16 +73,17 @@ if (what === 'trace' || what === 'block') {
 
 if (what === 'parallel') {
   const K = Number(a1), N = Number(a2 ?? 12);
-  const queue = slugs(N, 60 + K * 20);
+  const queue = slugs(N, Number(process.env.SLUG_OFFSET ?? 60 + K * 20));
   const t0 = Date.now(); const results = [];
   await Promise.all(Array.from({ length: K }, async (_, w) => {
     await sleep(w * 3000); // stagger starts
     while (queue.length) {
       const slug = queue.shift(); const t = Date.now();
-      const res = await fetchArticleWithRetry(cdp, `https://www.ft.com/content/${slug}`, 3, { spoofHeaders: true, contextMode: 'article', headerMode });
+      const res = await fetchArticleWithRetry(cdp, `https://www.ft.com/content/${slug}`, 3, { spoofHeaders: true, contextMode: 'article', headerMode, challengeBailMs });
       const st = articleStatus(res);
       results.push(st);
-      console.log(`[w${w}] ${st} attempt=${res.attempt ?? '-'} ${Math.round((Date.now() - t) / 1000)}s`);
+      if (st === 'ok' && res.article?.truncated) console.log('  TRUNCATED?');
+      console.log(`[w${w}] ${st} attempt=${res.attempt ?? '-'} ${((Date.now() - t) / 1000).toFixed(1)}s paras=${res.article?.paragraphCount ?? 0} words~${(res.article?.body ?? '').split(/\s+/).length} decl=${res.article?.jsonld?.wordCount ?? '?'}`);
     }
   }));
   const wall = (Date.now() - t0) / 1000, ok = results.filter((x) => x === 'ok').length;

@@ -219,7 +219,11 @@ export const disposeContext = (cdp, browserContextId) =>
 //               (net::ERR_BLOCKED_BY_CLIENT): the challenge stalls ~45s (CI trace 2026-12-16)
 //  'navigate' - Referer only on our navigation (Page.navigate referrer), consent as a
 //               real cookie; the challenge's own requests go out untouched
-export async function fetchArticle(cdp, url, { spoofHeaders = false, freshContext = false, browserContextId: ctxIn, blockedUrls, headerMode = 'extra' } = {}) {
+// opts.challengeBailMs: give up on a Cloudflare challenge page after this long instead of
+//   waiting it out. On CI the retry in the same jar passes whether or not the challenge
+//   ever completed (2026-12-16 trace: never-completing challenges, retry ok in ~3.5s),
+//   so waiting is pure loss. null = wait until FETCH_DEADLINE_MS.
+export async function fetchArticle(cdp, url, { spoofHeaders = false, freshContext = false, browserContextId: ctxIn, blockedUrls, headerMode = 'extra', challengeBailMs = null } = {}) {
   const ownCtx = !ctxIn && freshContext ? await newContext(cdp) : undefined;
   const browserContextId = ctxIn ?? ownCtx;
   let targetId, s;
@@ -263,7 +267,11 @@ export async function fetchArticle(cdp, url, { spoofHeaders = false, freshContex
         returnByValue: true,
       }, s);
       const [title, ready] = String(p.result.value ?? '').split('\u0000');
-      if (!title || CHALLENGE_RE.test(title)) { if (title) challengeSeen = true; continue; }
+      if (!title || CHALLENGE_RE.test(title)) {
+        if (title) challengeSeen = true;
+        if (challengeSeen && challengeBailMs !== null && Date.now() - t0 >= challengeBailMs) break;
+        continue;
+      }
       if (ready === 'loading') continue;
       if (readyAt === null) {
         readyAt = Date.now();
@@ -309,7 +317,7 @@ const fmtTiming = (t) => !t ? '?' : `${(t.totalMs / 1000).toFixed(1)}s`
 export async function fetchArticleWithRetry(cdp, url, attempts = 3, opts = {}) {
   const mode = opts.contextMode ?? (opts.freshContext ? 'attempt' : 'article');
   if (!CONTEXT_MODES.includes(mode)) throw new Error(`bad contextMode ${mode}`);
-  const fetchOpts = { spoofHeaders: opts.spoofHeaders, freshContext: mode === 'attempt', blockedUrls: opts.blockedUrls, headerMode: opts.headerMode };
+  const fetchOpts = { spoofHeaders: opts.spoofHeaders, freshContext: mode === 'attempt', blockedUrls: opts.blockedUrls, headerMode: opts.headerMode, challengeBailMs: opts.challengeBailMs ?? null };
   let ctx = null; // 'article' mode: one context for all of this article's attempts
   let last = 'unknown';
   try {

@@ -21,10 +21,11 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { args: 'trace 3', header: navigate, noext: '0' }
-          - { args: 'trace 3', header: navigate, noext: '1' }
-          - { args: 'trace 3', header: extra, noext: '1' }
-          - { args: 'parallel 4 12', header: navigate, noext: '0' }
+          - { args: 'parallel 1 8', header: extra, bail: '1000', off: '100' }
+          - { args: 'parallel 1 8', header: extra, bail: '3000', off: '110' }
+          - { args: 'parallel 1 8', header: navigate, bail: '1000', off: '120' }
+          - { args: 'parallel 1 8', header: navigate, bail: '3000', off: '130' }
+          - { args: 'parallel 4 16', header: extra, bail: '3000', off: '140' }
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
@@ -32,10 +33,11 @@ jobs:
       - uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
         with:
           node-version: 22
-      - name: ${{ matrix.args }} (headers ${{ matrix.header }}, no-extension ${{ matrix.noext }})
+      - name: ${{ matrix.args }} (headers ${{ matrix.header }}, bail ${{ matrix.bail }})
         env:
           HEADER_MODE: ${{ matrix.header }}
-          FT_NO_EXTENSION: ${{ matrix.noext }}
+          CHALLENGE_BAIL_MS: ${{ matrix.bail }}
+          SLUG_OFFSET: ${{ matrix.off }}
           FT_BROWSER_BIN: /usr/bin/google-chrome
           FT_PROFILE_DIR: /tmp/ft-test-profile
           ARGS: ${{ matrix.args }}
