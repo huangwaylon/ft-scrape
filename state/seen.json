@@ -366,9 +366,9 @@
   },
   "6bdd1028-e80d-47cd-80bb-2c6d2d996441": {
     "firstSeen": "2026-12-15T13:56:37.394Z",
-    "feed": "world",
+    "feed": "opinion",
     "title": "Westminster’s renovation debate is an unholy mess",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -430,9 +430,9 @@
   },
   "8bc3759a-70f8-4ce7-8bcd-cda83a6b3dc9": {
     "firstSeen": "2026-12-15T13:56:37.394Z",
-    "feed": "companies",
+    "feed": "opinion",
     "title": "Sensodyne maker Haleon needs a minty-fresh new approach",
-    "ok": false,
+    "ok": true,
     "barrier": null,
     "attempts": 0
   },
@@ -760,6 +760,222 @@
     "firstSeen": "2026-12-16T01:14:43.568Z",
     "feed": "markets",
     "title": "UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01": {
+    "firstSeen": "2026-12-16T02:14:48.043Z",
+    "feed": "home",
+    "title": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "c8131ed3-b2cf-490b-8a24-a3167e096e0e": {
+    "firstSeen": "2026-12-16T02:14:48.043Z",
+    "feed": "markets",
+    "title": "North Sea oil is now in the hands of the B-team",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "b2d8c075-6bcd-4dce-ae3f-0cd249a975e1": {
+    "firstSeen": "2026-12-16T02:14:48.043Z",
+    "feed": "markets",
+    "title": "Biggest Middle Eastern oil producers lift output to prewar levels, says Opec",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "83e607d2-6fa4-47f0-98c9-dc6100eddb0f": {
+    "firstSeen": "2026-12-16T02:14:48.043Z",
+    "feed": "opinion",
+    "title": "Jet2 is taking a holiday flight through turbulence",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "657eaceb-9323-43a6-9e97-bd1751f9f22f": {
+    "firstSeen": "2026-12-16T02:14:48.043Z",
+    "feed": "opinion",
+    "title": "Where globalisation is still alive and well",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "25537a16-34ea-4e36-9df9-dc1d09f9016e": {
+    "firstSeen": "2026-12-16T02:14:48.043Z",
+    "feed": "opinion",
+    "title": "Burnham must avoid the consensus trap on social care",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "89664f1a-4c2b-4f86-afa9-efd787585ddb": {
+    "firstSeen": "2026-12-16T02:14:48.043Z",
+    "feed": "opinion",
+    "title": "In praise of pointless diplomacy",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "ad6944ab-31c7-444e-8236-b2ae1d65eddc": {
+    "firstSeen": "2026-12-16T02:14:48.043Z",
+    "feed": "opinion",
+    "title": "The world’s best bar is now in Hong Kong",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "db0d70eb-e180-4460-89ff-5ece9555c6fb": {
+    "firstSeen": "2026-12-16T02:14:48.043Z",
+    "feed": "opinion",
+    "title": "Help, our AI agents want to unionise.",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "215f85be-d653-436d-be01-cc5ba560d325": {
+    "firstSeen": "2026-12-16T02:14:48.043Z",
+    "feed": "opinion",
+    "title": "Stop moving the goalposts on the green transition",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "53b656af-955c-4474-9fd6-76dedeb1b5e0": {
+    "firstSeen": "2026-12-16T02:14:48.043Z",
+    "feed": "opinion",
+    "title": "Everybody should have a 10-year plan",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "84e92c75-df62-47ae-be78-660e0ada6433": {
+    "firstSeen": "2026-12-16T02:14:48.043Z",
+    "feed": "lex",
+    "title": "At least there’s one UK company that will not get taken over on the cheap",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "ee194e50-da04-489d-a6ac-4e0e9c90829a": {
+    "firstSeen": "2026-12-16T02:14:48.043Z",
+    "feed": "lex",
+    "title": "Birkenstock’s anti-fashion pitch comes undone",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "020ccea6-8c40-44bf-b524-6737a75778b7": {
+    "firstSeen": "2026-12-16T02:14:48.043Z",
+    "feed": "lex",
+    "title": "How bike maker Brompton can ride out the cycle",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "92dcb18e-f424-4f96-a080-c6bc40511d61": {
+    "firstSeen": "2026-12-16T02:14:48.043Z",
+    "feed": "lex",
+    "title": "Offices are busy again — so why won’t investors buy them?",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "691b8278-63bc-494b-94fd-1854e84d4357": {
+    "firstSeen": "2026-12-16T02:14:48.043Z",
+    "feed": "lex",
+    "title": "Low tide approaches for indebted AI builders",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "847bf540-6066-4970-a1ce-6e5ccb2ce775": {
+    "firstSeen": "2026-12-16T02:14:48.043Z",
+    "feed": "lex",
+    "title": "Investors aren’t buying the AI-adjacent M&A boom",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "e36d3636-6996-4fb7-b794-c88923467a89": {
+    "firstSeen": "2026-12-16T02:14:48.043Z",
+    "feed": "lex",
+    "title": "New York Times puts its faith in the power of ‘the bundle’",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "d7441f5a-356b-4a6b-9fad-7e78a5399d53": {
+    "firstSeen": "2026-12-16T02:14:48.043Z",
+    "feed": "lex",
+    "title": "Private equity can pay more for a prize like Melrose",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "095f378f-3d84-4c3f-ab27-b50da4009bd7": {
+    "firstSeen": "2026-12-16T02:14:48.043Z",
+    "feed": "lex",
+    "title": "Funding the BBC requires honesty, not clever taxes",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "4794d11a-11b6-46c0-b6d6-a0074860a61e": {
+    "firstSeen": "2026-12-16T02:14:48.043Z",
+    "feed": "lex",
+    "title": "M&S is giving British board pay a helpful makeover",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "015d06d2-d185-48b6-8678-7bae8c433eef": {
+    "firstSeen": "2026-12-16T02:14:48.043Z",
+    "feed": "lex",
+    "title": "Europe’s corporate borrowers are leaning back into leverage",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "a9adb1f6-8132-4cad-becc-1da291374177": {
+    "firstSeen": "2026-12-16T02:14:48.043Z",
+    "feed": "lex",
+    "title": "SpaceX-Tesla mega-merger is still more ‘when’ than ‘if’",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "39a01fe0-060e-45ef-8013-9dbcae2070ae": {
+    "firstSeen": "2026-12-16T02:14:48.043Z",
+    "feed": "lex",
+    "title": "The small group flashing a big warning for the UK economy",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "7f23751b-fa86-41e1-826e-1092eddcef8d": {
+    "firstSeen": "2026-12-16T02:14:48.043Z",
+    "feed": "lex",
+    "title": "Luxury turnarounds borrow from the bog-standard kind",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "10685c0e-7a31-4c75-a3a0-cc34aaad4751": {
+    "firstSeen": "2026-12-16T02:14:48.043Z",
+    "feed": "lex",
+    "title": "The improbable maths of Elon Musk’s mega-merger",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "845fb0f2-6718-4c79-9fa0-0f7b5bac19fd": {
+    "firstSeen": "2026-12-16T02:14:48.043Z",
+    "feed": "lex",
+    "title": "UK housebuilders are paying the price for fire safety foot-dragging",
     "ok": true,
     "barrier": null,
     "attempts": 0
