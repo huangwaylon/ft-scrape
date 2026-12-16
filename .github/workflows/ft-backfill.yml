@@ -27,8 +27,8 @@ on:
         description: 'Number of parallel shards'
         default: '4'
       budget_minutes:
-        description: "A shard's fetch budget (job limit 350)"
-        default: '320'
+        description: "A shard's fetch budget (job limit 350). Short rounds = hourly commits (visibility) and fresh runner IPs each round"
+        default: '50'
       context_mode:
         description: 'Cookie-jar strategy: shared | article | attempt (see ft_lib CONTEXT_MODES)'
         default: 'article'
@@ -92,7 +92,7 @@ jobs:
           --of ${{ inputs.shards || '4' }}
           --sections '${{ inputs.sections || 'all' }}'
           --since '${{ inputs.since || '2021-12-01' }}'
-          --budget-minutes '${{ inputs.budget_minutes || '320' }}'
+          --budget-minutes '${{ inputs.budget_minutes || '50' }}'
           --context-mode '${{ inputs.context_mode || 'article' }}'
           --concurrency '${{ inputs.concurrency || '4' }}'
           --sweep '${{ inputs.sweep || '1' }}'
@@ -152,7 +152,7 @@ jobs:
               -f sections='${{ inputs.sections || 'all' }}' \
               -f since='${{ inputs.since || '2021-12-01' }}' \
               -f shards='${{ inputs.shards || '4' }}' \
-              -f budget_minutes='${{ inputs.budget_minutes || '320' }}' \
+              -f budget_minutes='${{ inputs.budget_minutes || '50' }}' \
               -f context_mode='${{ inputs.context_mode || 'article' }}' \
               -f concurrency='${{ inputs.concurrency || '4' }}' \
               -f sweep='${{ inputs.sweep || '1' }}'
