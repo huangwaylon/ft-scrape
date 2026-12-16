@@ -1,8 +1,9 @@
 # 2026-02-11
 
-38 articles · [February 2026](../README.md)
+39 articles · [February 2026](../README.md)
 
 - [Disclosure rules for ‘buy now, pay later’ lenders diluted by UK regulator](877c52d9-e2f6-40cc-bf7a-e01818fafb62.md) · *markets*
+- [Co-founders of Elon Musk’s xAI join exodus from start-up’s tech team](3d4a9683-b70a-4953-b21b-b3ea07d693a3.md) · *technology*
 - [How a ‘zombie’ chipmaker became Nvidia’s vital AI ally](3cb37eb1-97e8-44d9-9fa4-ef2a5649da8e.md) · *technology*
 - [Artificial intimacy: How to fall in love with AI](15b014ea-db34-472b-b7f7-e5905f611e9b.md) · *technology*
 - [Why small caps belong in your portfolio](4e3baaf1-e371-43c2-8b66-a2beb1692814.md) · *markets*

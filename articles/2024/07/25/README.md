@@ -1,6 +1,6 @@
 # 2024-07-25
 
-13 articles · [July 2024](../README.md)
+14 articles · [July 2024](../README.md)
 
 - [Wall Street extends tech rout for third day](c42f5767-4d75-4334-a99a-fcea644d55f9.md) · *equities*
 - [FTAV’s further reading](c6911723-e1e7-45d7-9574-cc72bd01c010.md) · *alphaville*
@@ -8,6 +8,7 @@
 - [An ill wind blows for China’s renewable groups](3c47c243-e7fe-4331-bc83-fc4cf91cbb12.md) · *lex*
 - [I’m a commodities sceptic, but even I see an opportunity in the green transition](815d3c46-2874-41dd-9402-0b627225ff07.md) · *equities*
 - [Investor appetite returns to Britain](b4ca2c51-1899-49be-a1a5-4fe38477a845.md) · *equities*
+- [The yen’s short-smashing, carry-crunching Trump jump](972b0aee-2141-41be-9649-5bb2226a9591.md) · *alphaville*
 - [Is the yen behind the tech sell-off?](99a01538-f944-4a55-9853-bec5a0ec142d.md) · *equities*
 - [Carmakers face a painful hit from this consumer crash](2fbfb7bc-e6c3-4f66-a22c-0c566767969e.md) · *equities*
 - [Revolut’s banking licence won’t silence doubters](23e045e6-b04c-4581-b4c3-333949a21921.md) · *lex*

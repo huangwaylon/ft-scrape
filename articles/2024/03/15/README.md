@@ -1,6 +1,6 @@
 # 2024-03-15
 
-12 articles · [March 2024](../README.md)
+13 articles · [March 2024](../README.md)
 
 - [Corporate backsliding on climate pledges can’t be justified](f54bd007-4409-4a75-b516-ece83ac9c384.md) · *lex*
 - [US private funds struggle to cash out from China](e94cabbb-022f-444a-a58f-15cabdaa4fbd.md) · *equities*
@@ -14,3 +14,4 @@
 - [Porsche’s bold EV ambitions keep shareholders idling in the pits](410e33d7-1b30-4453-a6b3-d5c538e0ba02.md) · *lex*
 - [The Lex Newsletter: Living in an Ozempic world](7f8a01cf-8ad2-412d-b43c-d6ba3f9a0ea9.md) · *lex*
 - [Two paths for profits](479eb337-1588-4faf-8a20-ad7c48037bcc.md) · *alphaville*
+- [Timing the tricky first rate cut](336139af-e40d-497e-89c0-a28d8b296687.md) · *ft-view*

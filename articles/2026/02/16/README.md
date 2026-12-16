@@ -1,6 +1,6 @@
 # 2026-02-16
 
-27 articles · [February 2026](../README.md)
+28 articles · [February 2026](../README.md)
 
 - [OpenAI hires OpenClaw founder Peter Steinberger](45b172e6-df8c-41a7-bba9-3e21e361d3aa.md) · *technology*
 - [KPMG partner fined over using AI to pass AI test](c30ded60-bece-45e0-981d-653e1e3e9818.md) · *technology*
@@ -11,6 +11,7 @@
 - [Dollar weakness unlikely to trigger reaction from global central banks](dd9138ba-b746-493a-99f8-ad3dc0888398.md) · *markets*
 - [Soaring gold price forces vaults to reduce insurance cover](c5160af2-3a59-41a2-9948-84566019f4f4.md) · *markets*
 - [Schroders sells out to US rival](7d0d3c62-2b0e-4f7b-86e9-312e0323c565.md) · *markets*
+- [The 1,000 tonnes of uranium in the crosshairs of Isis](11f4bbdf-51ed-4ac4-80fb-1d6872f1abc6.md) · *markets*
 - [Getir founders sue Mubadala for $700mn over break-up of assets](64729378-9a91-4c4f-bd4c-f51fd9b78b1f.md) · *technology*
 - [Student loans show that hard policy choices will only get harder](131f0e09-88ed-4597-8408-e76a50e36618.md) · *martin-wolf*
 - [EU cross-border banking deals jump to highest since 2008 crisis](cef569ea-f8ed-4a5d-89d5-d9f1865c854a.md) · *markets*

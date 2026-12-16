@@ -1,7 +1,8 @@
 # 2025-05-29
 
-9 articles · [May 2025](../README.md)
+10 articles · [May 2025](../README.md)
 
+- [Behold that rare beast: a fintech that has stuck to its knitting](2087a582-af6b-43e7-bf5b-778367fb4c50.md) · *lex*
 - [The $1tn shadow bank lending boom](b7729107-afb1-4fd7-bfd2-434d1ef7edbb.md) · *alphaville*
 - [FTAV’s further reading](9a2ed4f5-5009-4d78-83d0-b90b0fcac9d6.md) · *alphaville*
 - [SLR reform and the ‘doom loop’](20df1236-4370-4c7d-b2ed-09e95aa04f01.md) · *unhedged*

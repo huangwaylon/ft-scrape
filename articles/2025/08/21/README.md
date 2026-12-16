@@ -1,7 +1,8 @@
 # 2025-08-21
 
-11 articles · [August 2025](../README.md)
+12 articles · [August 2025](../README.md)
 
+- [Securitisation as the baddie? Europe can flip that script](137a4930-a136-4ea9-8bef-817a84c7729f.md) · *lex*
 - [For stockpickers, AI is already both co-pilot and competitor](3ecf7a45-0c4f-4476-8b09-2eeb21cc7803.md) · *equities*
 - [It’s not a default if you never ask for cash — right?](db8fcc7a-ef7b-475c-b1c2-df57631d21ff.md) · *alphaville*
 - [The tech ‘sell-off’](2c02b81b-076f-41fc-9971-5565a2648859.md) · *unhedged*

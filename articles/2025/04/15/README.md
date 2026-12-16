@@ -1,6 +1,6 @@
 # 2025-04-15
 
-11 articles · [April 2025](../README.md)
+12 articles · [April 2025](../README.md)
 
 - [British Steel needs a forever subsidy](ffad3df5-1fcb-4857-a5ad-e7a8a4559659.md) · *lex*
 - [How Wall Street got Donald Trump wrong](e0b28b01-3cdb-4c64-be28-93f51b4a21e6.md) · *equities*
@@ -13,3 +13,4 @@
 - [Wall Street isn’t pricing in recession risk](64b72391-ccaa-487b-9593-acab2106aa4f.md) · *equities*
 - [Luxury waits for the US kitten-heeled mule to drop](d73bfb43-9169-4e1b-bcfb-a799e2666bad.md) · *lex*
 - [The economic consequences of a mad king](a3e6174c-25e9-4428-9109-16e37319e9e2.md) · *martin-wolf*
+- [The UK government needs a proper plan for steel](7a9f14e0-37ac-44c0-874f-a73c16a6f515.md) · *ft-view*

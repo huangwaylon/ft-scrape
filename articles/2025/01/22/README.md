@@ -1,7 +1,8 @@
 # 2025-01-22
 
-10 articles · [January 2025](../README.md)
+11 articles · [January 2025](../README.md)
 
+- [Netflix is winning streaming’s battle royale](fc97cff3-d5ec-43a0-ae43-d789c0144f00.md) · *lex*
 - [Markets brace for Trump-era volatility](b4358da9-eb96-4153-9a5c-2737297ee54a.md) · *equities*
 - [Why so few women partners? Ask the Big Four](a30dc1d9-3794-4ebc-9148-94b7f88e111c.md) · *lex*
 - [No volatility in volatile times](5873ea56-1b9e-4e73-8cdc-1ab36e98bb4e.md) · *unhedged*

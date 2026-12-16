@@ -1,8 +1,9 @@
 # 2024-11-06
 
-8 articles · [November 2024](../README.md)
+9 articles · [November 2024](../README.md)
 
 - [FTAV’s further reading](075ff71c-8914-4548-b776-2587d7ea2226.md) · *alphaville*
+- [The winner’s winners](94ffaf62-7646-452d-afe4-aa0a919a4d4c.md) · *unhedged*
 - [US stocks hit record high and investors dump bonds after Donald Trump clinches victory](6804f4d4-3083-47db-a60b-a86f360e9341.md) · *equities*
 - [Tesla and US bank stocks jump in post-election trades as renewables slump](6e323b66-a873-439b-9b32-6a869f54d1b1.md) · *equities*
 - [Hurricane Trump will blow Europe’s wind power recovery off course](b24a1bd3-6e14-4007-ac44-89509608a97a.md) · *lex*

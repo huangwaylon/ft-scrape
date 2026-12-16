@@ -1,6 +1,6 @@
 # January 2026
 
-491 articles · [2026](../README.md) · [manifest.jsonl](manifest.jsonl)
+500 articles · [2026](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -21,7 +21,7 @@
 | [2026-01-17](17/) | 7 |
 | [2026-01-16](16/) | 18 |
 | [2026-01-15](15/) | 19 |
-| [2026-01-14](14/) | 22 |
+| [2026-01-14](14/) | 31 |
 | [2026-01-13](13/) | 19 |
 | [2026-01-12](12/) | 18 |
 | [2026-01-11](11/) | 6 |
@@ -36,6 +36,6 @@
 | [2026-01-02](02/) | 14 |
 | [2026-01-01](01/) | 13 |
 
-**By section** (an article can be in several): technology 229 · alphaville 82 · lex 63 · equities 58 · ft-view 25 · unhedged 23 · martin-wolf 6 · gillian-tett 5
+**By section** (an article can be in several): technology 235 · alphaville 82 · lex 63 · equities 60 · ft-view 26 · unhedged 23 · martin-wolf 6 · gillian-tett 5
 
-**By source**: listing 491
+**By source**: listing 500

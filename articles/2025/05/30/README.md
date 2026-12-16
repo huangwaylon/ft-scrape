@@ -1,8 +1,11 @@
 # 2025-05-30
 
-11 articles · [May 2025](../README.md)
+14 articles · [May 2025](../README.md)
 
+- [There’s a ticking time bomb in Trump’s ‘big, beautiful bill’](96e9d529-32d0-424e-8024-d62235df0efd.md) · *gillian-tett*
 - [Investment managers accused of misleading market over ‘active’ ETFs](1b4c6b2c-a08d-4d38-b356-6abae01fb085.md) · *equities*
+- [Alan Taylor: we have flipped the switch from the ‘great moderation’](e842038f-e4df-4e99-a5be-8b6f12312a12.md) · *martin-wolf*
+- [Bank of England policymaker plays down inflation risk in call for rate cuts](565e116e-7150-4d9a-a85d-9e025ce5fabd.md) · *martin-wolf*
 - [McKinsey & Co runs the consultancy playbook on itself](da57d309-4e79-4f7b-a7a4-2702bcb2201b.md) · *lex*
 - [FTAV’s further reading](20a39ae6-5697-4150-86bb-6736fef1114e.md) · *alphaville*
 - [Tariff revenues and the deficit](38549e96-dcc1-4b8a-bfe5-3a713ef66f00.md) · *unhedged*

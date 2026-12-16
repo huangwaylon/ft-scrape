@@ -1,9 +1,10 @@
 # 2025-11-11
 
-18 articles · [November 2025](../README.md)
+19 articles · [November 2025](../README.md)
 
 - [Intel’s top AI executive leaves for OpenAI after 6 months in role](9a1faf53-1bf0-48dd-8ac8-ff07b3ee57c5.md) · *technology*
 - [Maga + AI is not a recipe for stability](ac770d89-3c21-45fe-9aea-189bbfe412ef.md) · *technology*
+- [Jack Ma’s wife buys former Italian embassy in London for £19.5mn](39bc0a41-8ee6-4e00-8c58-1b957f8a640e.md) · *technology*
 - [Gold rally tempts jewellers with a literal debasement trade](157d6029-5190-437f-ae26-8192ad117b2f.md) · *lex*
 - [Investor angst over Big Tech’s AI spending spills into bond market](d2bf6c25-fb42-4f13-b81c-a72883632f50.md) · *technology*
 - [A tale of two Christmas adverts: Coca-Cola vs John Lewis](c79a228e-0946-40a5-90a8-85a862dee160.md) · *technology*

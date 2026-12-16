@@ -1,12 +1,13 @@
 # June 2024
 
-166 articles · [2024](../README.md) · [manifest.jsonl](manifest.jsonl)
+186 articles · [2024](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
 | [2024-06-30](30/) | 2 |
-| [2024-06-28](28/) | 12 |
-| [2024-06-27](27/) | 10 |
+| [2024-06-29](29/) | 3 |
+| [2024-06-28](28/) | 13 |
+| [2024-06-27](27/) | 11 |
 | [2024-06-26](26/) | 10 |
 | [2024-06-25](25/) | 10 |
 | [2024-06-24](24/) | 14 |
@@ -24,13 +25,16 @@
 | [2024-06-12](12/) | 9 |
 | [2024-06-11](11/) | 6 |
 | [2024-06-10](10/) | 3 |
-| [2024-06-07](07/) | 2 |
-| [2024-06-05](05/) | 4 |
-| [2024-06-04](04/) | 4 |
+| [2024-06-09](09/) | 1 |
+| [2024-06-08](08/) | 1 |
+| [2024-06-07](07/) | 8 |
+| [2024-06-06](06/) | 1 |
+| [2024-06-05](05/) | 6 |
+| [2024-06-04](04/) | 8 |
 | [2024-06-03](03/) | 6 |
 | [2024-06-02](02/) | 2 |
 | [2024-06-01](01/) | 1 |
 
-**By section** (an article can be in several): lex 48 · alphaville 44 · equities 36 · ft-view 15 · unhedged 14 · martin-wolf 6 · gillian-tett 3
+**By section** (an article can be in several): lex 56 · alphaville 46 · equities 44 · ft-view 16 · unhedged 14 · martin-wolf 6 · gillian-tett 4
 
-**By source**: listing 166
+**By source**: listing 186

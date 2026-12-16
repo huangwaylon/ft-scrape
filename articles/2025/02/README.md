@@ -1,6 +1,6 @@
 # February 2025
 
-236 articles · [2025](../README.md) · [manifest.jsonl](manifest.jsonl)
+241 articles · [2025](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -14,13 +14,13 @@
 | [2025-02-21](21/) | 12 |
 | [2025-02-20](20/) | 9 |
 | [2025-02-19](19/) | 11 |
-| [2025-02-18](18/) | 12 |
-| [2025-02-17](17/) | 7 |
+| [2025-02-18](18/) | 13 |
+| [2025-02-17](17/) | 8 |
 | [2025-02-16](16/) | 2 |
-| [2025-02-15](15/) | 1 |
+| [2025-02-15](15/) | 2 |
 | [2025-02-14](14/) | 11 |
-| [2025-02-13](13/) | 11 |
-| [2025-02-12](12/) | 11 |
+| [2025-02-13](13/) | 12 |
+| [2025-02-12](12/) | 12 |
 | [2025-02-11](11/) | 6 |
 | [2025-02-10](10/) | 8 |
 | [2025-02-09](09/) | 2 |
@@ -33,6 +33,6 @@
 | [2025-02-02](02/) | 5 |
 | [2025-02-01](01/) | 2 |
 
-**By section** (an article can be in several): alphaville 72 · equities 64 · lex 49 · ft-view 23 · unhedged 18 · martin-wolf 6 · gillian-tett 4
+**By section** (an article can be in several): alphaville 73 · equities 64 · lex 52 · ft-view 24 · unhedged 18 · martin-wolf 6 · gillian-tett 4
 
-**By source**: listing 236
+**By source**: listing 241

@@ -1,6 +1,6 @@
 # September 2024
 
-211 articles · [2024](../README.md) · [manifest.jsonl](manifest.jsonl)
+225 articles · [2024](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -8,13 +8,13 @@
 | [2024-09-29](29/) | 3 |
 | [2024-09-28](28/) | 2 |
 | [2024-09-27](27/) | 15 |
-| [2024-09-26](26/) | 4 |
-| [2024-09-25](25/) | 8 |
-| [2024-09-24](24/) | 7 |
-| [2024-09-23](23/) | 6 |
-| [2024-09-22](22/) | 1 |
+| [2024-09-26](26/) | 7 |
+| [2024-09-25](25/) | 11 |
+| [2024-09-24](24/) | 10 |
+| [2024-09-23](23/) | 9 |
+| [2024-09-22](22/) | 2 |
 | [2024-09-21](21/) | 2 |
-| [2024-09-20](20/) | 7 |
+| [2024-09-20](20/) | 8 |
 | [2024-09-19](19/) | 10 |
 | [2024-09-18](18/) | 8 |
 | [2024-09-17](17/) | 11 |
@@ -34,6 +34,6 @@
 | [2024-09-02](02/) | 3 |
 | [2024-09-01](01/) | 3 |
 
-**By section** (an article can be in several): alphaville 70 · lex 51 · equities 40 · ft-view 21 · unhedged 18 · martin-wolf 7 · gillian-tett 4
+**By section** (an article can be in several): alphaville 74 · lex 54 · equities 43 · ft-view 24 · unhedged 19 · martin-wolf 7 · gillian-tett 4
 
-**By source**: listing 211
+**By source**: listing 225

@@ -1,8 +1,9 @@
 # 2025-04-10
 
-9 articles · [April 2025](../README.md)
+10 articles · [April 2025](../README.md)
 
 - [China musters ‘national team’ to fight on front line in trade war](35a27906-703c-44f1-962d-aa2bf3b1c973.md) · *equities*
+- [Private equity is more stuck than ever — and secondaries will benefit](35b0c461-cf6d-49f0-a541-b798415c0c5b.md) · *lex*
 - [Markets 1, Trump 0](c521be94-81b4-4807-94ba-9f0fa422eb6d.md) · *unhedged*
 - [A Treasury market meltdown postmortem](af032e00-982c-4507-8ae7-5acbedbc1b30.md) · *alphaville*
 - [Airline stocks get a nasty dose of wind shear](c7d13af2-2bd0-4404-ad63-2ac7331bdae2.md) · *lex*

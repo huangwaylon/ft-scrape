@@ -1,6 +1,6 @@
 # July 2025
 
-268 articles · [2025](../README.md) · [manifest.jsonl](manifest.jsonl)
+270 articles · [2025](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -14,7 +14,7 @@
 | [2025-07-24](24/) | 10 |
 | [2025-07-23](23/) | 9 |
 | [2025-07-22](22/) | 10 |
-| [2025-07-21](21/) | 7 |
+| [2025-07-21](21/) | 9 |
 | [2025-07-20](20/) | 3 |
 | [2025-07-19](19/) | 3 |
 | [2025-07-18](18/) | 14 |
@@ -36,6 +36,6 @@
 | [2025-07-02](02/) | 12 |
 | [2025-07-01](01/) | 13 |
 
-**By section** (an article can be in several): alphaville 82 · equities 64 · lex 64 · ft-view 24 · unhedged 22 · martin-wolf 8 · gillian-tett 4
+**By section** (an article can be in several): alphaville 83 · equities 64 · lex 64 · ft-view 25 · unhedged 22 · martin-wolf 8 · gillian-tett 4
 
-**By source**: listing 268
+**By source**: listing 270

@@ -1,7 +1,8 @@
 # 2025-09-09
 
-10 articles · [September 2025](../README.md)
+11 articles · [September 2025](../README.md)
 
+- [Taylor Swift hands diamonds a moment to shine](a21ddad4-18d4-496f-a7f3-6abb34fa22e3.md) · *lex*
 - [Hong Kong: a comeback with Chinese characteristics](ae2ccf6e-45e6-40d8-a0d6-b9085e5788c8.md) · *equities*
 - [Looming listings put ailing European IPO market to test](b0f3221a-9ed1-48cf-aca1-c6365a8ee279.md) · *equities*
 - [Does valuation matter any more in the age of AI?](97effb37-29c8-4649-958c-814cbde7ce69.md) · *equities*

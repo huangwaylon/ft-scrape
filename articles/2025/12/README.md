@@ -1,6 +1,6 @@
 # December 2025
 
-486 articles · [2025](../README.md) · [manifest.jsonl](manifest.jsonl)
+488 articles · [2025](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -27,15 +27,15 @@
 | [2025-12-11](11/) | 23 |
 | [2025-12-10](10/) | 20 |
 | [2025-12-09](09/) | 21 |
-| [2025-12-08](08/) | 29 |
+| [2025-12-08](08/) | 30 |
 | [2025-12-07](07/) | 7 |
 | [2025-12-06](06/) | 8 |
-| [2025-12-05](05/) | 29 |
+| [2025-12-05](05/) | 30 |
 | [2025-12-04](04/) | 22 |
 | [2025-12-03](03/) | 33 |
 | [2025-12-02](02/) | 19 |
 | [2025-12-01](01/) | 18 |
 
-**By section** (an article can be in several): technology 232 · equities 74 · alphaville 63 · lex 60 · ft-view 23 · unhedged 20 · martin-wolf 10 · gillian-tett 4
+**By section** (an article can be in several): technology 233 · equities 74 · alphaville 63 · lex 61 · ft-view 23 · unhedged 20 · martin-wolf 10 · gillian-tett 4
 
-**By source**: listing 486
+**By source**: listing 488

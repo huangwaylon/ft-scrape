@@ -1,8 +1,9 @@
 # 2025-09-02
 
-10 articles · [September 2025](../README.md)
+11 articles · [September 2025](../README.md)
 
 - [French banks pay over the odds for Bayrou’s gamble](8140635d-78a7-4f60-a5b4-ff3c5cebf211.md) · *equities*
+- [FTAV’s further reading](705efb7e-de4e-48a9-a421-88780098e420.md) · *alphaville*
 - [Why the market is ignoring the attack on the Fed](3a809f98-c2f8-4a13-9b23-d29b15759cd3.md) · *unhedged*
 - [How much does it cost to feed a bank regulator?](28ea83b6-65b7-4979-8b3d-82c90bf0ecac.md) · *alphaville*
 - [US stocks fall as global bond sell-off deepens](cf711815-09dc-4ef3-8bb7-de6b7cb1fb24.md) · *equities*

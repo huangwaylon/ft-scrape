@@ -1,7 +1,10 @@
 # 2024-07-02
 
-8 articles · [July 2024](../README.md)
+11 articles · [July 2024](../README.md)
 
+- [The Trump trade](f7ac076b-b3e9-43d3-b4b2-690f718381cd.md) · *unhedged*
+- [FTAV’s further reading](61ae27c8-81cc-48f1-b145-b2b2eb7a3b11.md) · *alphaville*
+- [Caption competition: PM visits Ocado](aee84399-3209-43b2-b075-b990a46d73b3.md) · *alphaville*
 - [Old-style pensions are fixed. Now for their poorly funded successors](3d1aa54d-e54f-46dc-b142-acbb9f174c11.md) · *lex*
 - [How the ‘strong’ US economy feels for poorer Americans, in five charts](7755c27e-40be-431d-b912-111f93a15da5.md) · *alphaville*
 - [How to (maybe) solve the UK’s quantitative tightening puzzle](bcbe594b-b392-4223-a486-74b0edf41a1a.md) · *alphaville*

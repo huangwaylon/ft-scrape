@@ -1,6 +1,6 @@
 # February 2026
 
-783 articles · [2026](../README.md) · [manifest.jsonl](manifest.jsonl)
+788 articles · [2026](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -16,12 +16,12 @@
 | [2026-02-19](19/) | 37 |
 | [2026-02-18](18/) | 36 |
 | [2026-02-17](17/) | 30 |
-| [2026-02-16](16/) | 27 |
+| [2026-02-16](16/) | 28 |
 | [2026-02-15](15/) | 12 |
-| [2026-02-14](14/) | 6 |
+| [2026-02-14](14/) | 9 |
 | [2026-02-13](13/) | 31 |
 | [2026-02-12](12/) | 39 |
-| [2026-02-11](11/) | 38 |
+| [2026-02-11](11/) | 39 |
 | [2026-02-10](10/) | 37 |
 | [2026-02-09](09/) | 32 |
 | [2026-02-08](08/) | 11 |
@@ -33,6 +33,6 @@
 | [2026-02-02](02/) | 19 |
 | [2026-02-01](01/) | 11 |
 
-**By section** (an article can be in several): markets 360 · technology 228 · alphaville 94 · lex 45 · unhedged 23 · ft-view 22 · martin-wolf 6 · gillian-tett 3 · equities 2
+**By section** (an article can be in several): markets 363 · technology 230 · alphaville 94 · lex 45 · unhedged 23 · ft-view 22 · martin-wolf 6 · gillian-tett 3 · equities 2
 
-**By source**: listing 783
+**By source**: listing 788

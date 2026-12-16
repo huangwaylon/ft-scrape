@@ -1,6 +1,6 @@
 # 2025-10-24
 
-17 articles · [October 2025](../README.md)
+18 articles · [October 2025](../README.md)
 
 - [America’s risky bid to make Argentina great again](6965ed28-4fb0-47dd-8a76-a8c3c39a9ca8.md) · *gillian-tett*
 - [Will AI lengthen lifespans or shorten them?](eac9e5e4-5401-4411-9a69-c037b609c0cb.md) · *technology*
@@ -16,6 +16,7 @@
 - [Rare earth miners are set to come back down to earth](c8b061cc-c1e2-4589-9c08-88ce90781f1e.md) · *lex*
 - [Trump Jr-linked drone company wins Pentagon contract](4cedc140-4a02-4ab6-9f78-93dd8c51aeef.md) · *technology*
 - [Stockpickers: Softcat, Whitbread, Bloomsbury Publishing](55b22a26-3d03-4f8c-b902-5f939e44a75f.md) · *equities*
+- [Labour’s Welsh humiliation marks a realignment of UK politics](b659fa0b-23a2-4117-bf3a-7a7f7458d4ba.md) · *ft-view*
 - [Nuclear treaties offer a blueprint for how to handle AI](767d1feb-2c6a-4385-b091-5c0fc564b4ee.md) · *technology*
 - [US stocks hit fresh highs after softer than expected inflation figures](f686f0db-87fd-4a06-bb5a-aa5d4213e328.md) · *equities*
 - [X’s advertising boss leaves in latest departure from Elon Musk’s businesses](9a11ffa8-aa4c-40d4-982e-ede163b8a0b2.md) · *technology*

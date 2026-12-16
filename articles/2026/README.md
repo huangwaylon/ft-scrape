@@ -1,6 +1,6 @@
 # 2026
 
-9766 articles · [all years](../README.md)
+9780 articles · [all years](../README.md)
 
 | Month | Articles |
 |---|---|
@@ -14,5 +14,5 @@
 | [May](05/) | 875 |
 | [April](04/) | 892 |
 | [March](03/) | 1006 |
-| [February](02/) | 783 |
-| [January](01/) | 491 |
+| [February](02/) | 788 |
+| [January](01/) | 500 |

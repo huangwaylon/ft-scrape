@@ -1,6 +1,6 @@
 # April 2024
 
-137 articles · [2024](../README.md) · [manifest.jsonl](manifest.jsonl)
+147 articles · [2024](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -28,11 +28,11 @@
 | [2024-04-07](07/) | 1 |
 | [2024-04-06](06/) | 1 |
 | [2024-04-05](05/) | 10 |
-| [2024-04-04](04/) | 7 |
-| [2024-04-03](03/) | 3 |
-| [2024-04-02](02/) | 3 |
-| [2024-04-01](01/) | 3 |
+| [2024-04-04](04/) | 8 |
+| [2024-04-03](03/) | 4 |
+| [2024-04-02](02/) | 8 |
+| [2024-04-01](01/) | 6 |
 
-**By section** (an article can be in several): alphaville 43 · equities 39 · lex 37 · ft-view 10 · unhedged 4 · gillian-tett 2 · martin-wolf 2
+**By section** (an article can be in several): equities 43 · alphaville 43 · lex 40 · ft-view 11 · unhedged 6 · gillian-tett 2 · martin-wolf 2
 
-**By source**: listing 137
+**By source**: listing 147

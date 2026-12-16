@@ -1,8 +1,9 @@
 # 2025-04-08
 
-17 articles · [April 2025](../README.md)
+18 articles · [April 2025](../README.md)
 
 - [Trump tariffs day 5 as it happened: US to proceed with extra 50% tariff on China; US stocks resume sell-off](50a3e1f6-5c10-4fe9-b2b8-4659f6f26aee.md) · *equities*
+- [India's tech stocks take a beating](bad3cbbe-a6a2-4037-93fe-88417c332501.md) · *equities*
 - [Donald Trump to proceed with extra 50% tariff on China as trade war escalates](f91a45e4-5daf-4891-95d8-9771ee3e035d.md) · *equities*
 - [Masters of the Universe survey Trump’s train wreck](a04df5f5-18f3-4c20-b60a-014e887e4a94.md) · *equities*
 - [Japan secures priority tariff negotiations with Donald Trump](849a4845-f05a-41d1-87fb-05b7c130e117.md) · *equities*

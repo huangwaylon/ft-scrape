@@ -1,6 +1,6 @@
 # 2025-12-05
 
-29 articles · [December 2025](../README.md)
+30 articles · [December 2025](../README.md)
 
 - [Cantor has cut its Strategy price target by 60%, but wants you to know everything is going to be OK](3520dbe0-a611-43fe-b72f-c6243f8f2933.md) · *alphaville*
 - [Chinese challenger to Nvidia surges 425% in market debut](66c118af-a64c-4dc9-a2fe-4110bb230199.md) · *equities*
@@ -22,6 +22,7 @@
 - [Elon Musk’s X fined €120mn by EU for transparency violations](cf1ece65-3544-4267-95b4-61ed5372288c.md) · *technology*
 - [Netflix agrees $83bn takeover of Warner Bros Discovery](6532be94-c0bf-4101-8126-f249aa6be3c5.md) · *technology*
 - [FTAV’s Friday chart quiz](c3cdb9cf-6885-4a36-8ffb-2622eaff78fd.md) · *alphaville*
+- [In future ‘books could respond’ says winning author Stephen Witt](9058c29f-d868-4089-8493-298976848846.md) · *technology*
 - [How science can phase out animal testing](4d4e0f4b-b564-432e-a2aa-cba0000013f9.md) · *ft-view*
 - [Are Warner takeovers the harbingers of financial apocalypse?](c4032a50-f6e4-4dde-9faf-13d24ce6743f.md) · *alphaville*
 - [Dario Amodei, ‘safe AI’ evangelist, eyes Anthropic IPO](3dd07583-21f7-42ec-be8f-78c58279ecc4.md) · *technology*

@@ -1,6 +1,6 @@
 # 2025-08-15
 
-13 articles · [August 2025](../README.md)
+14 articles · [August 2025](../README.md)
 
 - [How to invest in a stock market bubble](5efd8714-e0cf-4d4b-961f-f3c5b3a4f16d.md) · *equities*
 - [Reports of the death of Canary Wharf were exaggerated](44cd3337-a963-40a9-b276-19c02639de45.md) · *lex*
@@ -15,3 +15,4 @@
 - [Directors’ Deals: London Stock Exchange directors see a chance to buy](202aa9b0-d2ee-4e43-9005-a1448cfb2499.md) · *equities*
 - [Lost in translation](c9f32020-0499-4f49-9a46-1a3f491847d4.md) · *ft-view*
 - [Weight-loss weariness and Trump threats wipe $250bn off Novo Nordisk and Eli Lilly](68c45bea-c4ae-43ee-a250-e70573fd8622.md) · *equities*
+- [CoreWeave investors sell more than $1bn in shares as IPO lock-up ends](e1281a73-61bf-4161-bd00-2be6a53cf074.md) · *equities*
