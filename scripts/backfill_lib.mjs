@@ -47,7 +47,8 @@ export function mergeShardStates(states, slugs) {
 // per attempt: slug, status, attempts, at, published (YYYY-MM-DD), sections (comma list).
 // Within a file the last line for a slug wins; across files (after a shard-count change)
 // a terminal status beats a retryable one, then the later `at`.
-export const SWEEP_TERMINAL = new Set(['ok', 'offsection', 'old', 'gaveup']);
+// 'offsection'/'old' are from the first sweep design (discarding); kept terminal for compat.
+export const SWEEP_TERMINAL = new Set(['ok', 'nobody', 'gaveup', 'offsection', 'old']);
 export function sweepLine({ slug, status, attempts = 0, at, published = '', sections = [] }) {
   return [slug, status, attempts, at, (published ?? '').slice(0, 10), sections.join(',')].join('\t');
 }

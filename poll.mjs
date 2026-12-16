@@ -171,7 +171,7 @@ for (const item of newItems) {
     if (existingSlugs.has(item.slug)) {
       record.skippedExisting = true; // a good copy already exists (e.g. from backfill)
     } else {
-      const rss = { feed: item.feed, title: item.title, pubDate: item.pubDate };
+      const rss = { feed: item.feed, title: item.title, pubDate: item.pubDate, concepts: a.concepts ?? [], source: 'poll' };
       const dir = join(outDir, pubDateDir(a, rss, startedAt)); // filed by publication date
       mkdirSync(dir, { recursive: true });
       const file = join(dir, `${item.slug}.${format}`);

@@ -13,10 +13,12 @@
 //
 // --sweep 1 (default): after the index slice, work through this shard's share of the
 // sitemap candidates (index/sitemap/*.txt, every FT article modified since 2021-12, minus
-// everything in a section index). Each is fetched and filed under the first section whose
-// concept id (sections.txt) is in its HTML; non-members are recorded 'offsection' and
-// published-before-since members 'old', both terminal. This reaches articles older than
-// the listings' 200-page cap. Sweep state: state/sweep-shard-<k>.tsv (append-only).
+// everything in a section index). EVERY article with text is kept (filter later): its
+// frontmatter records the sections.txt sections whose concept id is in its HTML (may be
+// none), the page's concept ids, and its publish date (older ones too — the sitemap is by
+// last-modified). Pages with no article text (video, podcast, interactive) are 'nobody'.
+// This reaches articles older than the listings' 200-page cap. Sweep state:
+// state/sweep-shard-<k>.tsv (append-only; terminal: ok, nobody, gaveup).
 //
 // Writes into --staging (default backfill-out/shard-<k>/):
 //   articles/YYYY-MM-DD/<slug>.md     fetched articles (markdown corpus format)
@@ -98,6 +100,7 @@ if (existsSync(stateFile)) Object.assign(state, JSON.parse(readFileSync(stateFil
 // Only terminal states count as done; 'barrier'/'failed' entries are retried
 // (their attempts counter carries over until it reaches 5 -> 'gaveup').
 for (const [slug, v] of Object.entries(state)) if (v.status === 'ok' || v.status === 'gaveup') done.add(slug);
+// (fetch jobs use a sparse checkout without articles/; state + seen.json carry the done set)
 const articlesDir = join(HERE, 'articles');
 if (existsSync(articlesDir)) {
   for (const d of readdirSync(articlesDir)) {
@@ -162,7 +165,7 @@ const writeJsonAtomic = (file, obj) => {
 const saveState = () => writeJsonAtomic(stateFile, state);
 const startedAt = Date.now();
 const counts = { fetched: 0, barrier: 0, failed: 0, gaveup: 0, skippedDone: slice.length - todo.length, remaining: todo.length + sweepTodo.length,
-  sweepFetched: 0, offsection: 0, old: 0, sweepRemaining: sweepTodo.length };
+  sweepFetched: 0, nobody: 0, sweepRemaining: sweepTodo.length };
 const saveSummary = () => writeJsonAtomic(join(STAGING, 'summary.json'), { shard: SHARD, of: OF, ...counts });
 saveSummary(); // present even if the job is killed before the first article
 
@@ -190,26 +193,24 @@ async function handleSweep(it, w) {
   const res = await fetchArticleWithRetry(cdp, url, 3, {
     spoofHeaders: true, contextMode: CONTEXT_MODE, challengeBailMs: CHALLENGE_BAIL_MS, lean: LEAN, reconnect,
     extraJs: SWEEP_JS, shellGraceMs: 5000,
-    // a genuine FT page with no section id (or a live blog) is decided without a body
-    settle: (r) => !!(r.extra?.real && !r.challengeSeen && (r.extra.live || r.extra.ids.length === 0)),
+    // a genuine, unchallenged FT page still without article text after the grace period is
+    // not an article (video/podcast/interactive): record it instead of retrying 3x5 times
+    settle: (r) => !!(r.extra?.real && !r.challengeSeen && !r.article?.barrier && (r.article?.paragraphCount ?? 0) === 0),
   });
   const prev = sweepState.get(it.slug);
   const a = res.article;
   const published = a?.published ?? a?.jsonld?.datePublished ?? '';
   let status, sections = [];
-  if (res.settled) status = 'offsection';
+  if (res.settled) status = 'nobody';
   else {
     status = articleStatus(res);
-    if (status === 'ok') {
-      sections = sweepSections(res.extra?.ids ?? [], TABLE, { live: res.extra?.live });
-      if (!sections.length) status = 'offsection';
-      else if (published && published.slice(0, 10) < SINCE) status = 'old';
-    }
+    // membership is recorded, not used to discard: keep every article (filter later)
+    if (status === 'ok') sections = sweepSections(res.extra?.ids ?? [], TABLE, { live: res.extra?.live });
   }
   const attempts = SWEEP_TERMINAL.has(status) ? (prev?.attempts ?? 0) : (prev?.attempts ?? 0) + 1;
   if (!SWEEP_TERMINAL.has(status) && attempts >= 5) status = 'gaveup';
   if (status === 'ok') {
-    const rss = { feed: sections[0], title: a.title, pubDate: published };
+    const rss = { feed: sections[0] ?? 'ft', title: a.title, pubDate: published, sections, concepts: a.concepts ?? [], source: 'sweep' };
     const dir = join(STAGING, 'articles', pubDateDir(a, rss));
     mkdirSync(dir, { recursive: true });
     writeFileSync(join(dir, `${it.slug}.md`), articleToMarkdown(a, rss));
@@ -218,8 +219,7 @@ async function handleSweep(it, w) {
   sweepState.set(it.slug, rec);
   appendFileSync(sweepFile, sweepLine(rec) + '\n');
   if (status === 'ok') counts.sweepFetched++;
-  else if (status === 'offsection' || status === 'old') counts[status]++;
-  else counts[status]++; // barrier / failed / gaveup
+  else counts[status]++; // nobody / barrier / failed / gaveup
   counts.remaining--; counts.sweepRemaining--;
   saveSummary();
   if (status === 'ok' || !SWEEP_TERMINAL.has(status)) {
@@ -237,7 +237,7 @@ async function handle(it, w) {
   if (status !== 'ok' && attempts >= 5) status = 'gaveup';
   if (status === 'ok') {
     const a = res.article;
-    const rss = { feed: it.section, title: it.title, pubDate: it.datetime };
+    const rss = { feed: it.section, title: it.title, pubDate: it.datetime, sections: [it.section], concepts: a.concepts ?? [], source: 'listing' };
     const dir = join(STAGING, 'articles', pubDateDir(a, rss)); // filed by publication date
     mkdirSync(dir, { recursive: true });
     writeFileSync(join(dir, `${it.slug}.md`), articleToMarkdown(a, rss));

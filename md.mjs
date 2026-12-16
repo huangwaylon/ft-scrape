@@ -26,6 +26,12 @@ export function articleToMarkdown(article, rss = {}) {
     `word_count: ${a.jsonld?.wordCount === null || a.jsonld?.wordCount === undefined ? 'null' : yamlStr(a.jsonld.wordCount)}`,
     `paragraphs: ${a.paragraphCount ?? 0}`,
     `fetched_at: ${yamlStr(a.fetchedAt)}`,
+    // optional, for filtering later (JSON arrays are valid YAML flow sequences):
+    // sections = which sections.txt sections list/tag it (may be empty for sweep articles),
+    // concepts = FT concept ids on the page, source = listing | sweep | poll
+    ...(rss.sections ? [`sections: ${JSON.stringify(rss.sections)}`] : []),
+    ...(rss.concepts ? [`concepts: ${JSON.stringify(rss.concepts)}`] : []),
+    ...(rss.source ? [`source: ${yamlStr(rss.source)}`] : []),
     '---',
   ];
 

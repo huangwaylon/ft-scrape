@@ -68,6 +68,15 @@ jobs:
         shard: ${{ fromJSON(needs.plan.outputs.shards) }}
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          # the corpus (articles/, heading for ~200K files) isn't needed to fetch:
+          # the done set comes from state/ + seen.json. Root files are always included.
+          sparse-checkout: |
+            .github
+            scripts
+            index
+            state
+            extension-ft-login
       - uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
         with:
           node-version: 22
@@ -130,7 +139,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          counts=$({ cat /tmp/shards/shard-*/summary.json 2>/dev/null || true; } | node -e "let d='';process.stdin.on('data',c=>d+=c).on('end',()=>{let rem=0,att=0;for(const m of d.matchAll(/\"(remaining|fetched|barrier|failed|sweepFetched|offsection|old)\":\s*(\d+)/g)){if(m[1]==='remaining')rem+=+m[2];else att+=+m[2]}console.log(rem+' '+att)})")
+          counts=$({ cat /tmp/shards/shard-*/summary.json 2>/dev/null || true; } | node -e "let d='';process.stdin.on('data',c=>d+=c).on('end',()=>{let rem=0,att=0;for(const m of d.matchAll(/\"(remaining|fetched|barrier|failed|sweepFetched|nobody)\":\s*(\d+)/g)){if(m[1]==='remaining')rem+=+m[2];else att+=+m[2]}console.log(rem+' '+att)})")
           remaining=${counts% *}
           attempted=${counts#* }
           echo "remaining across shards: ${remaining:-0}, attempted (fetched+barrier+failed+sweep): ${attempted:-0}"

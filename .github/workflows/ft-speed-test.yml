@@ -34,6 +34,6 @@ jobs:
           xvfb-run -a node scripts/backfill_shard.mjs --shard 3 --of 16 --sections martin-wolf --budget-minutes 4 --concurrency 4 --staging /tmp/smoke
           cat /tmp/smoke/summary.json
           echo "SWEEP_STATUS $(cut -f2 /tmp/smoke/sweep.tsv | sort | uniq -c | tr '\n' ' ')"
-          echo "SWEEP_SECTIONS $(awk -F'\t' '$2=="ok"||$2=="old"{print $6}' /tmp/smoke/sweep.tsv | sort | uniq -c | tr '\n' ' ')"
+          echo "SWEEP_SECTIONS $(awk -F'\t' '$2=="ok"{print ($6==""?"(none)":$6)}' /tmp/smoke/sweep.tsv | sort | uniq -c | tr '\n' ' ')"
           echo "SWEEP_PUBYEARS $(awk -F'\t' '$2=="ok"{print substr($5,1,4)}' /tmp/smoke/sweep.tsv | sort | uniq -c | tr '\n' ' ')"
-          find /tmp/smoke/articles -name '*.md' | head -3 | xargs -I{} sh -c 'head -12 {} | grep -E "^(title|feed|published|word_count|paragraphs):"'
+          find /tmp/smoke/articles -name '*.md' | head -3 | xargs -I{} sh -c 'head -18 {} | grep -E "^(title|feed|published|word_count|paragraphs|sections|source):"'
