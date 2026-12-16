@@ -75,6 +75,7 @@ export async function loadStream(cdp, url, { freshContext = false, browserContex
       const r = await cdp.send('Runtime.evaluate', { expression: LIST_JS, returnByValue: true }, s);
       v = r.result.value;
       if (v?.items?.length) break;
+      if (/client error/i.test(v?.title ?? '')) break; // past the last page: nothing will render
     }
     const out = v ?? { title: '', n: 0, items: [], next: null, bodyStart: '' };
     return { ...out, loaded, challengeSeen, capped: loaded && !out.items?.length && /client error/i.test(out.title ?? '') };
