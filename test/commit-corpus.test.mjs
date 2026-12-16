@@ -108,3 +108,47 @@ test('nothing staged: exits cleanly without committing', () => {
   } finally { cleanup(); }
 });
 
+
+test('a commit touching thousands of article files still pushes (no SIGPIPE abort)', () => {
+  const { a, origin, root, cleanup } = setup();
+  try {
+    const dir = join(a, 'articles', '2024', '02', '01');
+    mkdirSync(dir, { recursive: true });
+    for (let i = 0; i < 3000; i++) writeFileSync(join(dir, `x${i}.md`), article(`X${i}`));
+    assert.match(commitCorpus(a, 'big', 'articles'), /pushed: big/);
+    const check = join(root, 'check');
+    git(root, 'clone', '-q', origin, check);
+    assert.match(readFileSync(join(check, 'articles', 'README.md'), 'utf8'), /3001 articles/);
+  } finally { cleanup(); }
+});
+
+test('the same article written by two pushers: upstream copy wins, push succeeds', () => {
+  const { a, b, origin, root, cleanup } = setup();
+  try {
+    for (const [c, who] of [[a, 'poll'], [b, 'backfill']]) {
+      mkdirSync(join(c, 'articles', '2024', '01', '09'), { recursive: true });
+      writeFileSync(join(c, 'articles', '2024', '01', '09', 'same.md'), article(`Same via ${who}`));
+    }
+    commitCorpus(a, 'a', 'articles');
+    assert.match(commitCorpus(b, 'b', 'articles'), /pushed: b|nothing to push/);
+    const check = join(root, 'check');
+    git(root, 'clone', '-q', origin, check);
+    assert.match(readFileSync(join(check, 'articles', '2024', '01', '09', 'same.md'), 'utf8'), /Same via poll/);
+  } finally { cleanup(); }
+});
+
+test('conflicting state/shard-*.tsv appends are unioned', () => {
+  const { a, b, origin, root, cleanup } = setup();
+  try {
+    for (const [c, line] of [[a, 'x\tok\t0\t2026-12-16T01:00\t\t'], [b, 'y\tfailed\t1\t2026-12-16T01:01\t\t']]) {
+      mkdirSync(join(c, 'state'), { recursive: true });
+      writeFileSync(join(c, 'state', 'shard-0.tsv'), line + '\n');
+    }
+    commitCorpus(a, 'a', 'state');
+    commitCorpus(b, 'b', 'state');
+    const check = join(root, 'check');
+    git(root, 'clone', '-q', origin, check);
+    const lines = readFileSync(join(check, 'state', 'shard-0.tsv'), 'utf8').trim().split('\n');
+    assert.deepEqual(lines.map((l) => l.split('\t')[0]).sort(), ['x', 'y']);
+  } finally { cleanup(); }
+});

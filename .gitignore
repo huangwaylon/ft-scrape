@@ -1,15 +1,6 @@
 .DS_Store
-node_modules/
-# local browser profiles (cookies)
+# local browser profiles (lib/browser.mjs) and outputs
 .profiles/
-brave-profile/
-index-profile/
-ua-test-profile/
-# local outputs
 out/
-test/out/
 backfill-out/
 *.tmp
-.env
-.wrangler/
-.wrangler-home/

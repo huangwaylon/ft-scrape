@@ -180,3 +180,54 @@ test('rebuildIndex: READMEs at every level, manifests (also the cache), stale pa
   assert.match(readFileSync(mf, 'utf8'), /"title":"Beta, edited headline"/);
   assert.deepEqual(readdirSync(join(dir, '2024')).sort(), ['01', '02', 'README.md']);
 });
+
+test('parseState is order-independent (a conflict union may sort lines)', async () => {
+  const { parseState: ps } = await import('../lib/state.mjs');
+  const lines = ['s\tfailed\t1\t2026-12-16T01:00\t\t', 's\tbarrier\t2\t2026-12-16T02:00\t\t', 's\tfailed\t3\t2026-12-16T03:00\t\t'];
+  for (const order of [lines, [...lines].reverse(), [...lines].sort()]) assert.deepEqual(ps([order.join('\n')]).get('s').attempts, 3);
+  assert.equal(ps([[...lines, 't\tok\t0\t2026-12-16T00:00\t\t', 't\tfailed\t4\t2026-12-16T05:00\t\t'].join('\n')]).get('t').status, 'ok');
+});
+
+test('merge_shard_state edge cases: no trailing newline, missing target, missing state.tsv, rerun', () => {
+  const dir = tmp();
+  execFileSync('cp', ['-R', join(HERE, 'lib'), join(HERE, 'scripts'), join(HERE, 'sites'), dir]);
+  mkdirSync(join(dir, 'state')); mkdirSync(join(dir, 'art', 'shard-1'), { recursive: true }); mkdirSync(join(dir, 'art', 'shard-2'), { recursive: true });
+  const run = (k) => execFileSync('node', [join(dir, 'scripts', 'merge_shard_state.mjs'), join(dir, 'art', `shard-${k}`)], { cwd: dir });
+  writeFileSync(join(dir, 'state', 'shard-1.tsv'), 'a\tok\t0\tt1\t\t'); // no trailing newline
+  writeFileSync(join(dir, 'art', 'shard-1', 'state.tsv'), 'b\tok\t0\tt2\t\t\n');
+  run(1); run(1);
+  assert.equal(readFileSync(join(dir, 'state', 'shard-1.tsv'), 'utf8'), 'a\tok\t0\tt1\t\t\nb\tok\t0\tt2\t\t\n');
+  run(2); // no state.tsv in the artifact: nothing created
+  assert.ok(!existsSync(join(dir, 'state', 'shard-2.tsv')));
+  writeFileSync(join(dir, 'art', 'shard-2', 'state.tsv'), 'c\tnobody\t0\tt3\t\t\n');
+  run(2);
+  assert.equal(readFileSync(join(dir, 'state', 'shard-2.tsv'), 'utf8'), 'c\tnobody\t0\tt3\t\t\n');
+});
+
+test('makeBreaker: trips at 12/16, pauses 3/6/12 min, stops after 3 trips, 4 successes reset', async () => {
+  const { makeBreaker } = await import('../lib/state.mjs');
+  let t = 0;
+  const b = makeBreaker({ now: () => t });
+  for (let i = 0; i < 5; i++) b.record(false);
+  for (let i = 0; i < 11; i++) assert.equal(b.record(true), null); // 11 of 16 failed: no trip
+  assert.equal(b.record(true), 3);                                   // 12 of 16: pause 3 min
+  for (let i = 0; i < 3; i++) assert.equal(b.record(true), null);    // in-flight failures during the pause don't trip
+  t += 3 * 60_000 + 1;
+  let next = null, n = 0;
+  while (next === null && n < 16) { next = b.record(true); n++; }   // still failing after the pause: escalate
+  assert.equal(next, 6);
+  t += 6 * 60_000 + 1;
+  for (let i = 0; i < 4; i++) b.record(false);                       // recovery resets trips
+  assert.equal(b.trips, 0);
+  for (let trip = 1; trip <= 3; trip++) { for (let i = 0; i < 16; i++) b.record(true); t += 60 * 60_000; }
+  for (let i = 0; i < 16; i++) b.record(true);
+  assert.match(b.stop, /circuit breaker/);
+});
+
+test('pollTodo: skips corpus ids, fetched-ok and exhausted items; retries failed; honours max', async () => {
+  const { pollTodo } = await import('../lib/state.mjs');
+  const items = ['a', 'b', 'c', 'd', 'e', 'f'].map((slug) => ({ slug }));
+  const seen = { b: { ok: true, attempts: 0 }, c: { ok: false, attempts: MAX_LIVES }, d: { ok: false, attempts: 2 } };
+  assert.deepEqual(pollTodo(items, seen, new Set(['a'])).map((x) => x.slug), ['d', 'e', 'f']);
+  assert.deepEqual(pollTodo(items, seen, new Set(['a']), 2).map((x) => x.slug), ['d', 'e']);
+});

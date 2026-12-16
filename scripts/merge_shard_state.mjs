@@ -10,7 +10,8 @@ const dir = process.argv[2];
 const src = `${dir}/state.tsv`;
 if (!existsSync(src)) process.exit(0);
 const target = dataDir('state', `${basename(dir.replace(/\/$/, ''))}.tsv`); // shard-N.tsv
-const have = new Set(existsSync(target) ? readFileSync(target, 'utf8').split('\n') : []);
+const text = existsSync(target) ? readFileSync(target, 'utf8') : '';
+const have = new Set(text.split('\n'));
 const add = readFileSync(src, 'utf8').split('\n').filter((l) => l && !have.has(l));
-if (add.length) appendFileSync(target, add.join('\n') + '\n');
+if (add.length) appendFileSync(target, (text && !text.endsWith('\n') ? '\n' : '') + add.join('\n') + '\n');
 console.log(`${target}: +${add.length} lines`);

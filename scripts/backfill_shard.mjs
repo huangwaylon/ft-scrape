@@ -13,13 +13,13 @@
 // state.tsv (this run's state lines; merge_shard_state.mjs appends them to
 // state/shard-<k>.tsv) and summary.json. Done = ids in the corpus manifests + terminal
 // state. Logs counts and titles only (the repo is public).
-import { appendFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { appendFileSync, existsSync, mkdirSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { openBrowser } from '../lib/browser.mjs';
-import { articleToMarkdown, corpusIds, pubDateDir } from '../lib/corpus.mjs';
-import { articleStatus, CHALLENGE_RE, fetchArticleWithRetry } from '../lib/page.mjs';
+import { corpusIds, saveArticle } from '../lib/corpus.mjs';
+import { articleStatus, CHALLENGE_RE, fetchArticleWithRetry, pageScript, rx } from '../lib/page.mjs';
 import { dataDir, resolveSections, sectionTable, site, slugOf } from '../lib/site.mjs';
-import { buildSlice, buildSweepSlice, parseState, stateLine, sweepSections } from '../lib/state.mjs';
+import { buildSlice, buildSweepSlice, makeBreaker, parseState, stateLine, sweepSections } from '../lib/state.mjs';
 import { cli, HERE, log as mklog, nextAttempt, readJsonl, sleep, TERMINAL, writeAtomic } from '../lib/util.mjs';
 
 const args = cli({ shard: undefined, of: 4, sections: 'all', since: site.since, 'budget-minutes': 50, concurrency: 4, sweep: '1', staging: undefined });
@@ -71,20 +71,26 @@ log(`listing todo ${listing.length}, sweep todo ${sweep.length}, done ${done.siz
 // On a loaded sweep page: which section tag ids are in the HTML, is it a live blog, and is
 // it a genuine site page (not a challenge interstitial or error shell) — only then may a
 // page without a body be settled as 'nobody'.
-const SWEEP_JS = `(() => {
+function sweepInPage(cfg) {
   const h = document.documentElement.outerHTML;
-  const ids = ${JSON.stringify(TABLE.map((r) => r.id).filter(Boolean))}.filter((i) => h.includes(i));
   const ld = [...document.querySelectorAll('script[type="application/ld+json"]')].map((x) => x.textContent).join(' ');
-  const live = /LiveBlogPosting/.test(ld) || !!document.querySelector(${JSON.stringify(site.extract.live)});
-  const real = location.hostname === ${JSON.stringify(new URL(site.origin).hostname)}
-    && !!document.querySelector('meta[property="og:title"]') && !new RegExp(${JSON.stringify(CHALLENGE_RE.source)}, 'i').test(document.title);
-  return { ids, live, real };
-})()`;
+  return {
+    ids: cfg.ids.filter((i) => h.includes(i)),
+    live: /LiveBlogPosting/.test(ld) || !!document.querySelector(cfg.live),
+    real: location.hostname === cfg.host && !!document.querySelector('meta[property="og:title"]')
+      && !new RegExp(cfg.challenge[0], cfg.challenge[1]).test(document.title),
+  };
+}
+const SWEEP_JS = pageScript(sweepInPage, { ids: TABLE.map((r) => r.id).filter(Boolean), live: site.extract.live,
+  host: new URL(site.origin).hostname, challenge: rx(CHALLENGE_RE) });
 
 // ---------- fetch ----------
 const counts = { listing: {}, sweep: {} };
-let attempted = 0;
-const saveSummary = () => writeAtomic(join(STAGING, 'summary.json'), { shard: SHARD, of: OF, remaining: queue.length - attempted, attempted, ...counts });
+let attempted = 0, retryable = 0;
+// remaining = untouched items + this run's retryable outcomes (failed/barrier): the chain
+// keeps going while either is > 0
+const summary = () => ({ shard: SHARD, of: OF, remaining: queue.length - attempted + retryable, attempted, ...counts });
+const saveSummary = () => writeAtomic(join(STAGING, 'summary.json'), summary());
 saveSummary(); // present even if the job is killed before the first article
 
 async function handle(conn, it, w) {
@@ -102,39 +108,21 @@ async function handle(conn, it, w) {
   const sections = isSweep ? (res.extra ? sweepSections(res.extra.ids, TABLE, { live: res.extra.live }) : []) : [it.section];
   const { status, attempts } = nextAttempt(res.settled ? 'nobody' : articleStatus(res), state.get(it.slug)?.attempts);
   if (status === 'ok') {
-    const meta = { feed: sections[0] ?? site.name, title: isSweep ? a.title : it.title, pubDate: published || it.lastmod,
-      sections, tags: a.tags ?? [], source: it.kind };
-    const dir = join(STAGING, 'articles', pubDateDir(a, meta));
-    mkdirSync(dir, { recursive: true });
-    writeFileSync(join(dir, `${it.slug}.md`), articleToMarkdown(a, meta));
+    saveArticle(join(STAGING, 'articles'), it.slug, a, { feed: sections[0] ?? site.name, title: isSweep ? a.title : it.title,
+      pubDate: published || it.lastmod, sections, tags: a.tags ?? [], source: it.kind });
   }
   const rec = { slug: it.slug, status, attempts, at: new Date().toISOString().slice(0, 16), published, sections };
   state.set(it.slug, rec);
   appendFileSync(stagingState, stateLine(rec) + '\n');
   counts[it.kind][status] = (counts[it.kind][status] ?? 0) + 1;
   attempted++;
+  if (status === 'failed' || status === 'barrier') retryable++;
   saveSummary();
   if (status !== 'nobody') log(`w${w} ${it.kind} ${status} ${it.slug} ${sections.join(',')} "${(a?.title ?? it.title ?? '').slice(0, 60)}"`);
   return status;
 }
 
-// Circuit breaker: Cloudflare sometimes escalates one runner's IP so even same-jar retries
-// are re-challenged (CI: 30 ok, then 89 straight failures in 3 min). Failures burn items'
-// lives, so when >= 12 of the last 16 outcomes failed every worker pauses (3, 6, 12 min);
-// after 3 pauses without recovery the shard ends its round early (untouched items keep
-// their lives; the next round runs on fresh runners with new IPs).
-const breaker = { recent: [], trips: 0, pausedUntil: 0, stop: null };
-function record(failed) {
-  const b = breaker;
-  b.recent.push(failed); if (b.recent.length > 16) b.recent.shift();
-  if (!failed) { if (b.trips && b.recent.slice(-4).every((f) => !f)) b.trips = 0; return; }
-  if (b.pausedUntil > Date.now() || b.recent.length < 16 || b.recent.filter(Boolean).length < 12) return;
-  b.trips++; b.recent.length = 0;
-  if (b.trips > 3) { b.stop = 'circuit breaker: still failing after 3 pauses'; return; }
-  const mins = 3 * 2 ** (b.trips - 1);
-  b.pausedUntil = Date.now() + mins * 60_000;
-  log(`circuit breaker trip ${b.trips}: pausing ${mins} min`);
-}
+const breaker = makeBreaker(); // see lib/state.mjs
 
 const startedAt = Date.now();
 let conn = null;
@@ -144,15 +132,16 @@ try {
     let next = 0;
     await Promise.all(Array.from({ length: Math.min(CONCURRENCY, queue.length) }, async (_, w) => {
       await sleep(w * 1500); // stagger the first navigations
-      while (next < queue.length && !breaker.stop) {
-        if (Date.now() - startedAt > BUDGET_MS) return;
+      const overBudget = () => Date.now() - startedAt > BUDGET_MS;
+      while (next < queue.length && !breaker.stop && !overBudget()) {
         while (breaker.pausedUntil > Date.now() && !breaker.stop) await sleep(Math.min(5000, breaker.pausedUntil - Date.now()));
-        if (breaker.stop) return;
+        if (breaker.stop || overBudget()) return;
         const it = queue[next++];
         let status = 'failed';
         try { status = await handle(conn, it, w); }
         catch (e) { log(`w${w} error ${it.slug}: ${e.message}`); } // left for the next round
-        record(status !== 'ok' && status !== 'nobody');
+        const paused = breaker.record(status !== 'ok' && status !== 'nobody');
+        if (paused) log(`circuit breaker trip ${breaker.trips}: pausing ${paused} min`);
         await sleep(1500);
       }
     }));
@@ -163,4 +152,4 @@ try {
   conn?.close();
   saveSummary();
 }
-log(`done: ${JSON.stringify({ remaining: queue.length - attempted, attempted, ...counts })}`);
+log(`done: ${JSON.stringify(summary())}`);

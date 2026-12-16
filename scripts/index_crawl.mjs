@@ -6,11 +6,11 @@
 //       [--concurrency 4] [--delay 1500] [--print-incomplete]
 //
 // Writes index/<section>.jsonl (deduped by url) and index/state.json (resume point). A section
-// is done when it reaches --since, its listing ends (two rendered-but-empty pages) or the
+// is done when it reaches --since, its listing ends (two rendered-but-empty pages), --max-pages or the
 // site's pagination cap; done sections only get a head refresh (new articles at the top).
 // --print-incomplete: print the comma list of not-done sections and exit (for the workflow).
 import { appendFileSync, existsSync, mkdirSync, readFileSync } from 'node:fs';
-import { openBrowser, newContext, disposeContext } from '../lib/browser.mjs';
+import { cookieJar, openBrowser } from '../lib/browser.mjs';
 import { loadListing } from '../lib/page.mjs';
 import { dataDir, resolveSections, site } from '../lib/site.mjs';
 import { cli, log as mklog, readJsonl, sleep, writeAtomic } from '../lib/util.mjs';
@@ -35,13 +35,15 @@ const conn = await openBrowser({ port: 9224 });
 // a blank/challenged page is NOT an empty listing (that once marked every section done).
 async function loadPage(section, page) {
   const url = site.listing.pageUrl(section, page);
-  let v = null, ctx = null;
+  const jar = cookieJar(conn);
+  let v = null;
   try {
     for (let attempt = 1; attempt <= 5; attempt++) {
-      const cdp = conn.cdp;
+      let cdp = conn.cdp;
       try {
-        ctx ??= await newContext(cdp);
-        v = await withTimeout(loadListing(cdp, url, { site, context: ctx }), 120000);
+        const got = await jar.get();
+        cdp = got.cdp;
+        v = await withTimeout(loadListing(cdp, url, { site, context: got.ctx }), 120000);
         if (v.items.length || v.capped) return v;
         if (v.loaded && attempt >= 2) return v; // rendered but empty twice: believable
         log(`${section} p${page} attempt ${attempt}: ${v.loaded ? 'empty' : 'never loaded'} ("${v.title}")`);
@@ -49,11 +51,12 @@ async function loadPage(section, page) {
       } catch (e) {
         log(`${section} p${page} attempt ${attempt} failed: ${e.message}`);
         v = null;
-        if (cdp.closed || /closed|websocket/i.test(e.message)) { ctx = null; await conn.reconnect(cdp).catch(() => {}); }
+        jar.drop(); // a hung page may still hold the old jar: start the next attempt fresh
+        await jar.failed(cdp);
         await sleep(3000 * attempt);
       }
     }
-  } finally { await disposeContext(conn.cdp, ctx); }
+  } finally { await jar.dispose(); }
   return v?.loaded ? v : null;
 }
 

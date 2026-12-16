@@ -9,8 +9,7 @@ export default {
   dataRoot: '', // corpus + state at the repo root (articles/, index/, state/)
   since: '2021-12-01', // backfill horizon
 
-  // article identity: the id is the filename stem everywhere
-  idRe: new RegExp(`^${ID}$`),
+  // article identity: the id (first group) is the filename stem everywhere
   articleUrlRe: new RegExp(`/content/(${ID})$`),
   articleUrl: (id) => `https://www.ft.com/content/${id}`,
 

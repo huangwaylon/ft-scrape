@@ -3,8 +3,8 @@
 Archive a news site's articles as markdown, fetched through a real browser over the Chrome
 DevTools Protocol (Node >= 22, no npm dependencies) and run entirely on GitHub Actions.
 Everything site-specific lives in one profile, `sites/<name>/site.mjs`, selected with
-`SITE=<name>` (default `ft`, the Financial Times). Findings for the FT profile are in
-[`docs/`](docs/) — start with [`docs/2026-12-14-findings.md`](docs/2026-12-14-findings.md).
+`SITE=<name>` (default `ft`, the Financial Times). Research notes behind the FT profile
+(historical) are in [`docs/`](docs/).
 
 ## Layout
 

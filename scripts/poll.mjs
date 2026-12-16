@@ -5,13 +5,14 @@
 //
 // Writes articles/YYYY/MM/DD/<id>.md, state/seen.json (id -> outcome; failed/barrier items
 // are retried until MAX_LIVES) and one summary line per run in articles/latest.log.
-import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { appendFileSync, existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { openBrowser } from '../lib/browser.mjs';
-import { articleToMarkdown, corpusIds, pubDateDir } from '../lib/corpus.mjs';
+import { corpusIds, saveArticle } from '../lib/corpus.mjs';
 import { articleStatus, fetchArticleWithRetry } from '../lib/page.mjs';
 import { dataDir, site, slugOf } from '../lib/site.mjs';
-import { cli, log as mklog, MAX_LIVES, nextAttempt, sleep, UA, writeAtomic } from '../lib/util.mjs';
+import { pollTodo } from '../lib/state.mjs';
+import { cli, log as mklog, nextAttempt, sleep, UA, writeAtomic } from '../lib/util.mjs';
 
 const args = cli({ feeds: site.rss.feeds.join(','), max: undefined, 'budget-minutes': undefined, headless: false, 'dry-run': false });
 const feeds = args.feeds.split(',').map((s) => s.trim()).filter(Boolean);
@@ -50,10 +51,7 @@ for (const feed of feeds) {
   } catch (e) { feedErrors.push(`${feed}: ${e.message}`); }
   await sleep(400);
 }
-const todo = [...all.values()].filter((it) => {
-  const s = seen[it.slug];
-  return !existing.has(it.slug) && !(s?.ok && !s.barrier) && (s?.attempts ?? 0) < MAX_LIVES;
-}).slice(0, max);
+const todo = pollTodo([...all.values()], seen, existing, max);
 log(`${all.size} items across ${feeds.length} feeds, ${todo.length} new`);
 for (const e of feedErrors) log(`feed error: ${e}`);
 if (args['dry-run']) { for (const it of todo) console.log(JSON.stringify(it)); process.exit(0); }
@@ -68,10 +66,7 @@ try {
     const prev = seen[it.slug];
     const { status, attempts } = nextAttempt(articleStatus(res), prev?.attempts);
     if (status === 'ok') {
-      const meta = { feed: it.feed, title: it.title, pubDate: it.pubDate, tags: res.article.tags ?? [], source: 'poll' };
-      const dir = join(outDir, pubDateDir(res.article, meta, startedAt));
-      mkdirSync(dir, { recursive: true });
-      writeFileSync(join(dir, `${it.slug}.md`), articleToMarkdown(res.article, meta));
+      saveArticle(outDir, it.slug, res.article, { feed: it.feed, title: it.title, pubDate: it.pubDate, tags: res.article.tags ?? [], source: 'poll' }, startedAt);
     }
     seen[it.slug] = { firstSeen: prev?.firstSeen ?? startedAt.toISOString(), feed: it.feed, title: it.title,
       ok: status === 'ok', barrier: status === 'ok' ? null : res.article?.barrier ?? null, attempts };

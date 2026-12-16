@@ -56,6 +56,7 @@ jobs:
         run: node scripts/sitemap_index.mjs ${SINCE:+--since "$SINCE"}
       - name: Crawl listings
         id: crawl
+        timeout-minutes: 300 # fail (not cancel) before the job limit, so the commit still runs
         run: |
           cp index/state.json /tmp/state-before.json 2>/dev/null || echo '{}' > /tmp/state-before.json
           xvfb-run -a node scripts/index_crawl.mjs --sections "$SECTIONS" ${SINCE:+--since "$SINCE"} --max-pages "$MAX_PAGES" --concurrency "$CONCURRENCY"
@@ -74,4 +75,4 @@ jobs:
           if [ -z "$left" ]; then echo 'all sections complete'; exit 0; fi
           if cmp -s index/state.json /tmp/state-before.json; then echo "no progress (incomplete: $left), stopping"; exit 0; fi
           echo "incomplete: $left — dispatching the next crawl"
-          echo "$INPUTS" | gh workflow run index.yml --ref main --json
+          jq -c '. // {}' <<< "$INPUTS" | gh workflow run index.yml --ref main --json

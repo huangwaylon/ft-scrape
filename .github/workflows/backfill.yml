@@ -49,7 +49,7 @@ jobs:
       shards: ${{ steps.s.outputs.shards }}
     steps:
       - id: s
-        run: echo "shards=$(seq -s, 0 $((SHARDS - 1)) | sed 's/^/[/; s/$/]/')" >> "$GITHUB_OUTPUT"
+        run: echo "shards=$(jq -cn "[range($SHARDS)]")" >> "$GITHUB_OUTPUT"
 
   fetch:
     needs: plan
@@ -114,7 +114,7 @@ jobs:
             [ -d "$d" ] || continue
             cp -r "$d"articles/. articles/ 2>/dev/null || true
             node scripts/merge_shard_state.mjs "$d"  # append-only, never overwrite
-            cat "$d/summary.json" 2>/dev/null; echo
+            [ -f "$d/summary.json" ] && cat "$d/summary.json" && echo
           done
       - name: Commit the corpus
         id: commit
@@ -129,7 +129,7 @@ jobs:
           read -r remaining attempted < <(jq -rs '[(map(.remaining) | add // 0), (map(.attempted) | add // 0)] | @tsv' /tmp/shards/shard-*/summary.json 2>/dev/null || echo '0 0')
           echo "remaining $remaining, attempted this round $attempted"
           if [ "${remaining:-0}" -gt 0 ] && [ "${attempted:-0}" -gt 0 ]; then
-            echo "$INPUTS" | gh workflow run backfill.yml --ref main --json
+            jq -c '. // {}' <<< "$INPUTS" | gh workflow run backfill.yml --ref main --json
           else
             echo 'nothing left or no progress this round, stopping chain'
           fi
