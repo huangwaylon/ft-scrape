@@ -1,20 +1,25 @@
 # 2021-12-22
 
-112 articles · [December 2021](../README.md)
+132 articles · [December 2021](../README.md)
 
+- [Israel plans to administer fourth dose of Covid vaccine](6ad2496c-a51b-468f-b9cf-8015cec18662.md) · *ft*
 - [Letter: BoE rate rise and the Fed tapering are right response](3dba47e8-92c8-47f0-8338-d7bef9502b42.md) · *ft*
+- [Letter: Here’s an easy way to avoid a song’s controversial lyrics](9ac003fe-aa79-44d4-b79a-d2097dbd6c18.md) · *ft*
 - [Letter: Beijing should have more confidence in itself](16215837-31b9-447b-99d3-517bb18a41a5.md) · *ft*
 - [FT Crossword: Number 16,975](f26dde73-2c3a-45e3-a174-2a3ab2179224.md) · *ft*
 - [Letter: Financial illiteracy is also an issue for policymakers](4d0347dd-f46d-44df-98f3-a4493f3072b8.md) · *ft*
 - [Letter: Central banks are only independent up to a point](ffdb6cda-a0fa-4a76-959e-51d8ddb4209b.md) · *ft*
+- [Letter: How one by-election has upended Tory calculations](5be08e05-11ce-485d-b9ea-1b10ac3e305d.md) · *ft*
 - [Letter: Bid to change poverty narrative wins plaudits](0eacfd90-87b9-4abd-8d98-261bfae3f679.md) · *ft*
 - [Letter: Politicians must back procurement reforms to clean up sleaze](57a4c679-b3b2-49d7-a5b5-42021de07bdf.md) · *ft*
 - [Chinese investors pick luxury watches over houses](a9a34f94-9a49-4938-ae9e-ec4e6d2f4838.md) · *ft*
+- [The old lessons from gold’s new existential crisis](83d3dbc9-8d74-4d15-8cee-fe667645968e.md) · *markets*
 - [Commerzbank says state support boosted restructuring efforts](daa2cdf3-a616-4fcb-8576-f07dfb5b0da0.md) · *ft*
 - [How to quit: an outgoing founder’s advice on succession planning](7bfde760-1916-469e-a5b0-1372840deb18.md) · *ft*
 - [If Boris Johnson is ousted, who might replace him as UK prime minister?](f6d9bafe-f5a9-4d63-a672-79949c7f2881.md) · *ft*
 - [Six of the best new art and photography books](c02caf4c-496e-42ed-93ff-caf8151d87c4.md) · *ft*
 - [America’s segregated banking](326d2aee-7538-43fb-9632-0b24877974a2.md) · *ft*
+- [James Webb telescope blasts off on mission to observe infant universe](ebc84a97-961a-4ac0-bba1-678580d11a71.md) · *ft*
 - [EU urged not to undermine debt rules with green spending incentives](2348a5e6-bac5-49e3-a245-03727180d758.md) · *ft*
 - [US Treasury market needs to enter modern age](6d253278-5ea6-4744-abc5-dd26b49b377e.md) · *markets*
 - [Arsenal football club censured for ‘irresponsible’ adverts for crypto-related fan tokens](f021c1b7-9207-4f04-90e6-885c48cd12ad.md) · *markets*
@@ -26,12 +31,15 @@
 - [Afghanistan’s looming famine: will the US help the Taliban?](bdbb57ab-84a8-48b2-ae6f-6177f7830064.md) · *ft*
 - [BNP Paribas lays down markers of its investment banking ambitions](2c269c1a-caeb-45d2-94cc-4986aeb95d19.md) · *ft*
 - [Luxury houses bet on virtual bling](6ac0e616-cb6b-473e-bcda-deb2bfe66e82.md) · *markets*
+- [England’s water groups slashed investment in sewage network in recent decades](86ac79f2-1169-4c2e-b28c-b18ff74aac10.md) · *ft*
 - [Calpers chief Marcie Frost says hedge fund fees remain ‘problematic’](f71d21aa-82f5-47f9-ad3b-c1b41779e50e.md) · *markets*
 - [The e-bike that encapsulates the global supply chain crisis](33046396-15ec-460f-9724-faf6443c80b8.md) · *ft*
+- [Dealmakers’ worst nightmare: antitrust agencies form their own monopoly](a120fdc5-4ab1-4761-8cb2-b2b0e176d02b.md) · *markets*
 - [Nick Bloom: ‘It is becoming pretty clear now that hybrid working is here to stay’](c3ada896-c7df-46a0-bb23-10aa723fd1e9.md) · *ft*
 - [Lax rules are allowing corporate fat cats to dump stock](a736a118-4f06-4bf2-9a27-0bfe029804c3.md) · *markets* (equities)
 - [US stock exchanges seek new listings as Chinese companies retreat](4800e080-816c-415c-8269-5268ab81b91a.md) · *markets* (equities)
 - [Only a third of UK-based active equity funds outperform passives](06317e0e-b6bf-4fdc-9255-cf664cb92062.md) · *markets* (equities)
+- [Turkey needs the world to believe](81341a1f-505d-4608-9221-2a2c6fdc2fba.md) · *unhedged* (markets, equities)
 - [China tech stocks stage muted rebound](c5019869-1edc-429c-b06d-757706ab023e.md) · *markets* (equities, technology)
 - [China developers hit by record rating downgrades after Evergrande crisis](6b96ecba-1534-4b94-b0b1-b18de668f938.md) · *markets*
 - [UK economy grew at slower pace than first thought in third quarter](472cbc41-9c79-47f5-ae5e-0432f2a03910.md) · *ft*
@@ -56,6 +64,7 @@
 - [Rio Tinto adds to lithium business with $825m Argentina deal](bd1a1ae1-745e-4953-9f17-eab52ce7051c.md) · *markets*
 - [Omicron has revealed a world still underprepared](4e5fe36b-7745-4471-a88d-606b8dfa67b0.md) · *ft-view*
 - [UPS/FedEx: not all delivery companies benefit from ecommerce boom](3d0a6742-c9dd-45a0-818c-4eeb94f2be61.md) · *lex*
+- [Xi fails to signal support for a second term for Hong Kong’s Carrie Lam](92a9d574-1fc4-466f-be0e-07a051d306c8.md) · *ft*
 - [Denzel Washington and Frances McDormand star in a brooding The Tragedy of Macbeth](f33597f7-5f24-465b-acdf-c2025853a356.md) · *ft*
 - [Credit Suisse fires two managers responsible for Greensill funds](b6b49eb1-5f3c-49c2-be6d-09ca1acda464.md) · *ft*
 - [Roman Abramovich settles libel claim with HarperCollins over Putin book](1d4b166a-3be2-40d6-ba6f-ef227277092c.md) · *ft*
@@ -68,14 +77,17 @@
 - [OnlyFans: blue cast lures eyeballs, deters ads](48eeb2f0-6c02-4b02-adf5-1b0874d2ea44.md) · *lex* (technology)
 - [Year in a word: Meme stock](173efc91-8124-4b06-88ab-66f1d882a707.md) · *markets*
 - [Tokyo Olympics cost almost twice as much as predicted](1783b893-431a-4054-b677-f7667563aae2.md) · *ft*
+- [Pret A Manger: mispriced smoothie deal goes far from smoothly](5bae4663-83a9-4f85-a5f8-4674a7023413.md) · *lex*
 - [Arndt Ellinghorst’s parting shots](5a38030d-f321-4ec3-98fc-1c6ce8b28540.md) · *alphaville*
 - [Brands, be more Ryanair](f19e4863-e753-4ce1-bcd4-c4774e070ed4.md) · *technology*
 - [Turkish lira savings: a sticking plaster that will not heal wounded credibility](e6b0452d-10cf-4f0f-83a4-f4e97d551c81.md) · *markets* (lex)
 - [Only vulnerable eligible for Covid jab in UK rollout for 5- to 11-year-olds](f7c07523-0001-44e2-a2d3-9c8577a86c89.md) · *ft*
 - [Omicron cases less likely to require hospital treatment, studies show](19065fba-025c-43fd-bd76-37234af97953.md) · *ft*
+- [House party: the new generation of ‘hype’ slippers](7245ebef-3415-4e5d-8ead-7b3016482f7a.md) · *ft*
 - [Draghi says Europe lacks means to deter Russia over Ukraine](dd808ad2-585c-488d-a62b-8f963b1a4bb7.md) · *ft*
 - [Averting the risk of a China-US conflict](638a4652-7aad-4936-bddc-ee03a1ff5bb0.md) · *ft-view*
 - [Turkey’s tumbling foreign assets hint at ‘aggressive’ lira intervention](ac397d03-d738-42ca-8a59-4a2179a6f8b4.md) · *markets*
+- [UK and EU strike deal on access to fish stocks in 2022](8c8b2d9d-265f-4690-b688-6f4b797d3508.md) · *ft*
 - [Threat of Christmas staff absences hangs over UK health and hospitality](6d3f6102-ec97-43db-b3ed-64637ab0ac7f.md) · *ft*
 - [Ryanair doubles forecast of full-year losses as Omicron spread hits bookings](76c003f6-5e90-46a9-beb6-a6b440926f82.md) · *ft*
 - [UK reports record 106,000 coronavirus cases](d3b3bf81-277a-4fb5-9606-a67bda155605.md) · *ft*
@@ -99,9 +111,17 @@
 - [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](72a60b1d-7dd2-4f8f-bdb4-d41241faa3a8.md) · *ft*
 - [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](79e81881-50cb-4d2f-9eec-38caa5fff5cb.md) · *ft*
 - [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](7aa82e69-283c-4a6e-97cd-78b7aa04b68e.md) · *ft*
+- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](7f878496-bae5-4381-bc55-5e8b41b8adb4.md) · *ft*
+- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](82b68fc7-1a11-4e98-8c3d-da8b51c6ccb7.md) · *ft*
 - [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](8b52333f-58fa-4d08-8334-bb0687e7f8b4.md) · *ft*
 - [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](90b8f7a7-555b-4741-8c80-5a157b0a516f.md) · *ft*
+- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](a5037fa7-0cb8-4df3-9068-c963d027acd8.md) · *ft*
+- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](a872cf5e-94ba-4ea7-9d60-194b76d4917e.md) · *ft*
+- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](ac07dd08-4df1-4029-9e45-1b74b6258057.md) · *ft*
+- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](adc81831-39a6-4982-a1e2-77d4601de2ca.md) · *ft*
+- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](ae43c0b7-06e6-4987-be08-60f24b0fac6a.md) · *ft*
 - [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](b17d1df4-f4f2-4237-97bc-380ea5a75569.md) · *ft*
+- [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](c515e11f-3fb7-432c-924f-4d17c82add48.md) · *ft*
 - [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](d8741069-9517-4cc8-ae3b-e585ee6cb5a1.md) · *ft*
 - [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](db1f5744-1c57-4758-bd7e-5406fec8a969.md) · *ft*
 - [Live news from December 23: UK daily Covid infections hit record of almost 120,000, S&P 500 closes at record high, US and Russia to hold talks in early January, says Putin](dd55b50a-d097-4cac-93a0-45ead8ea183f.md) · *ft*

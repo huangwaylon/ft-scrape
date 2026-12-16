@@ -1,6 +1,6 @@
 # 2021-12-20
 
-150 articles · [December 2021](../README.md)
+155 articles · [December 2021](../README.md)
 
 - [Letter: Johnson displays worrying attitude to climate crises](2eac625b-80ba-45d1-aa88-7a36328b0902.md) · *ft*
 - [Letter: Gadflies should consider opinions before swooping](b7c3b447-03ff-444f-89a6-0b15cd892ff7.md) · *ft*
@@ -10,6 +10,8 @@
 - [FT Crossword: Number 16,973](45ba7f7f-8f2e-4f9c-bd8c-defba7164b4a.md) · *ft*
 - [Letter: Putin’s policies reflect country’s siege mentality](e8a540de-9d30-448d-9973-96fa1759caea.md) · *ft*
 - [Letter: Let’s keep our peace of mind in the tech age](c364c0a6-3d4c-45fe-9bdc-f262e6d5bccb.md) · *ft*
+- [South Korea politicians raise concerns over crypto brain drain](4aa6a2e5-378f-4d9c-83cd-6c1c9747432e.md) · *markets*
+- [Scotland lags UK average in majority of productivity indicators, study finds](9d6ff6f9-f36e-443f-8dfd-83bbf4308a44.md) · *ft*
 - [Correction: Scott Barshay](ce91ee40-d8e0-4043-9e6c-c982f6586116.md) · *ft*
 - [Letter: Temper those celebrations](a88b72ea-815a-450c-b6dd-818290559c35.md) · *ft*
 - [Tennis star Peng Shuai denies claims she was sexually assaulted by Chinese official](295ee5fa-b6e8-42f7-af8a-1d8abcd46713.md) · *ft*
@@ -54,10 +56,12 @@
 - [Stocks and oil drop further as Omicron variant prompts recovery concerns](e2759946-e201-41f0-afdf-1ee3994594ad.md) · *markets* (equities)
 - [Standard Chartered fined £46m over regulatory reporting failures](956cc32f-d114-4300-9806-96939e96f45c.md) · *markets*
 - [Iranians seek foreign shores as reform hopes dim](c33b2018-5081-44ba-9a9a-d0f10b84c381.md) · *ft*
+- [Standard Chartered hit with £47m PRA fine](481dc83c-b20b-4886-994a-8978cf07c2e2.md) · *ft*
 - [Coming-of-age series The Wonder Years gets a change of race](ee542ed1-90ea-4d33-b498-d07498df3819.md) · *ft*
 - [Turkish lira gyrates as Erdogan vows ‘no going back’ on rate cuts](1a365ce5-8921-4721-a18a-8b8bfcfd2786.md) · *markets*
 - [Hong Kong elections marred by record low turnout as voters snub poll](c1f999e8-b685-42d5-8625-4577bd781fd1.md) · *ft*
 - [The Democrats need to do more on crime](37d9ab73-5967-408f-9216-c37166fa9f4a.md) · *ft-view*
+- [Further reading](625cbcf3-e20d-4f47-bfcc-6a311eb839bb.md) · *alphaville* (markets)
 - [BNP Paribas to exit US retail market with $16.3bn Bank of the West sale](a8cd3541-8869-4ef7-ac96-f0c528edbc02.md) · *ft*
 - [Moderna Covid booster produces strong antibody response against Omicron](aebff238-3155-4131-8b3e-4be76b22a177.md) · *ft*
 - [China easing fails to calm Evergrande jitters in property sector](3850988e-04d2-4c89-950d-ce38d9ea2445.md) · *ft*
@@ -87,6 +91,7 @@
 - [Melania Trump is flogging fungible NFTs](9600d12d-f9ae-4021-8dab-8807b4dfe3eb.md) · *alphaville* (markets, technology)
 - [BNP Paribas: French bank says goodbye to US retail lender](125b1f2c-c7ed-4f0c-a2d0-78eddb97f59c.md) · *lex*
 - [We should welcome the workers’ paradise at Wetherspoons](62698030-ddb7-4b38-9382-8f81c3d0180d.md) · *ft*
+- [Chileans ask: ‘Which Gabriel Boric will be president?’](49433176-3f36-4e14-83d0-52ed7b1f5a87.md) · *ft*
 - [Three small UK companies reflect on business in first year after Brexit](bc0563c8-f6ac-40f0-83d4-943ed08a2d79.md) · *ft*
 - [Departing Credit Suisse executive could face $10m clawback](a730fa1f-c8e1-4f41-a3d8-2825ff242bb0.md) · *ft*
 - [The spies who struggle to love James Bond](18ded85b-557e-4380-8d5f-4d50fa3f5881.md) · *ft*

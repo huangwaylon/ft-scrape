@@ -1,21 +1,27 @@
 # 2022-01-24
 
-104 articles · [January 2022](../README.md)
+137 articles · [January 2022](../README.md)
 
 - [FT Crossword: Number 17,000](a10550a0-ffe5-454c-ae06-03f914aa4035.md) · *ft*
+- [Letter: Sleeping on the job is encouraged in Russia](326a9c8d-d8bb-4215-965a-e4bb5582af9d.md) · *ft*
 - [Letter: Our democratic system needs continuous reform](a87ed98a-5fce-4679-8596-d30e0c499247.md) · *ft*
 - [Letter: Johnson saga holds lessons for US politicians](c23e3169-9dd6-42ea-9ec6-5de940f68b0b.md) · *ft*
 - [Letter: Putin uses gas supplies as leverage on Nord Stream](65fa1e2e-e22e-431b-b1d2-ca90187bc247.md) · *ft*
 - [Letter: International edition focuses too much on US](65ee9782-e721-45a9-a825-a834056bb4b2.md) · *ft*
+- [Letter: Culling pets over Covid fears is a step too far](500c6b99-6d5d-4bcb-bb40-658539c2ea23.md) · *ft*
 - [UK ‘overstretched’ and ‘outgunned’ in economic crime fight, says report](aa43fe76-4f1d-49d1-be62-f78d17e982f2.md) · *ft*
 - [Airlines forecast increased ‘ghost flights’ to retain UK landing rights](7efd4802-d960-49d3-bfde-1a89a21cab15.md) · *ft*
 - [Latin American VC investments triple record to pass $15bn in 2021](6f08aa97-ce65-44c8-9fe2-e5ed342c3cef.md) · *markets* (technology)
+- [China raises threat to Taiwan with naval presence east of island](b6d0ea59-8439-4325-a5fe-edce8db9b3dd.md) · *ft*
 - [4,000 volunteer magistrates to be recruited in England and Wales](af0ffe27-5ab0-4b73-ae77-832ec4d33ea2.md) · *ft*
+- [Mukesh Ambani’s Reliance wants to shake up India’s retail supply chain](ceeab677-f702-40d0-bf20-96e1ed9c630a.md) · *ft*
 - [Letter: Corbyn hostiles must be gluttons for punishment](1f74899f-dcea-43b1-a043-99132a2263df.md) · *ft*
 - [Letter: Patents reveal race to populate the metaverse](69474be6-83a8-4dff-8cfe-e1ad38f50eaa.md) · *ft*
 - [Italy needs reform to be ‘business-friendly’, says Mediobanca chief](67bffda0-76c8-4328-84e2-a991756bb9a5.md) · *ft*
+- [When to doubt masked leaders and when to believe them](729d9bc6-7ff7-49cc-937d-232b7212c3fe.md) · *ft*
 - [How cronyism corrodes workplace relations and trust](98fdcde8-eba1-45b3-98a6-eceb5269e07c.md) · *ft*
 - [Gambling operators braced for next round of tougher UK regulation](fb2139e8-b1c7-443c-82b2-7cc36784274c.md) · *ft*
+- [The rise of the really, really, really big sandwich](4f68d2ab-1631-4723-8c74-c3d841ba7cac.md) · *ft*
 - [Discontent at Unilever](1106ddd5-9e8a-4c51-a2d6-48372a5b8f7d.md) · *technology*
 - [Joseph E Yoakum’s visionary landscapes at MoMA](18caf22e-e7fc-4581-bf46-8b763a940347.md) · *ft*
 - [Bold policy response needed to restore Fed credibility on inflation](6bed7dff-f5e2-4105-a948-449f2d80ad32.md) · *ft*
@@ -26,6 +32,7 @@
 - [How the west went public to stop a war in Ukraine](3510f7cb-294f-4783-969b-34f391e73b66.md) · *ft*
 - [Discontent at Unilever](f5521873-501c-4b28-a2bf-3aba2f15fe3b.md) · *ft*
 - [Further reading](c4bf90a3-0697-47bc-ba09-1b889a897dac.md) · *alphaville* (markets)
+- [Oscar-winners Phil Lord and Christopher Miller host The Afterparty](8625bfca-5828-4a89-b829-77dd96129693.md) · *ft*
 - [Wild Things podcast tells the colourful story of two Las Vegas showmen](b70c920b-e06f-4912-88af-e59a01fb0330.md) · *ft*
 - [China envoy appointment signals deeper ties with Horn of Africa](71535e80-b862-4946-b1b2-d15bbe51f3f5.md) · *ft*
 - [ANC rival steps up attacks on South Africa’s judiciary](f6ecfe57-b64c-4508-98ed-afbb55274cae.md) · *ft*
@@ -34,47 +41,64 @@
 - [Episode 76](b70fc267-aaf2-402e-9c9a-b770ebd6e4fd.md) · *ft*
 - [Brussels prepares stricter rules on supply chain liability](9e531e79-864a-4c0b-8245-f2d21bfd497d.md) · *ft*
 - [Don’t push the panic button](7a06a5b2-6964-41b5-97fe-44ef112cf20f.md) · *unhedged* (markets, equities)
+- [US stocks reverse severe losses as buyers step in](dbc738b8-4f9c-49e6-814e-39d205bbf766.md) · *markets* (equities)
 - [Fortescue buys Williams F1 battery unit to drive green energy transition](6a990ec3-eeda-4305-b6a6-43754233ceab.md) · *ft*
 - [Supply chains cause diverging fortunes at City stalwarts](0b8188af-b0e5-4af0-bfc7-5e6286776c90.md) · *ft*
 - [UAE intercepts ballistic missiles fired by Houthis over Abu Dhabi](93108d2c-e472-40dc-aad6-1a4d6ee1c38e.md) · *ft*
+- [De La Rue shares plunge as banknote maker warns on profit](1c245701-55ea-42b2-8195-5cb6ce65e167.md) · *ft*
+- [Downing Street orders inquiry into Islamophobia allegations](453ba56f-368f-4a20-8b0d-89140f20986c.md) · *ft*
 - [China’s vape queen hit by Beijing investigation](4a3a597b-38d3-462f-adf9-63011845455e.md) · *ft*
 - [Unilever plans to cut thousands of management jobs in growth drive](c9887dd3-14bd-472c-94ca-22da934829f4.md) · *ft*
 - [Norwegian oil and gas group Vaar Energi plans Oslo IPO](b743ab7a-3ba2-415a-a246-c7a4840b3dd5.md) · *markets*
 - [KKR-led consortium to buy owner of Raleigh bikes in €1.56bn takeover](4e5853cc-2bb8-427a-b40f-19b32288f0a9.md) · *markets*
 - [Smart gadgets for the shower room](7215396b-f478-4fad-9476-def6af378758.md) · *technology*
 - [Investors sold out of IPOs early at record rates last year](13024bb1-8a46-4a87-979e-6a18a00a11e7.md) · *markets* (equities)
+- [Mia Mottley takes global view after landslide re-election in Barbados](7b9fa9e7-1313-48da-be26-410ba235e0f1.md) · *ft*
 - [Russia plans to target Ukraine capital in ‘lightning war’, UK warns](c5e6141d-60c0-4333-ad15-e5fdaf4dde71.md) · *ft*
 - [Omicron hits eurozone business despite fewer supply chain snags, PMIs show](b5c997d1-188b-4684-ab75-95cdbb38ab9a.md) · *ft*
+- [Schools digest: Games vs movies, Hong Kong pets, Climate champions](f93be01c-2b47-43b9-94d1-ca728d098939.md) · *ft*
 - [Rebels Against the Raj — the westerners in India who fought for independence](5fca83ce-eeaa-4153-a527-939f5b97a36d.md) · *ft*
+- [Episode 77](618f81ad-0ed6-45c6-a021-fdf4e5025ed4.md) · *ft*
 - [China vaping: Chu probe reflects broader e-cigarette crackdown](57d5b0b7-d55f-42c3-bdc7-30640df63da0.md) · *lex*
 - [The rise and rise of crypto](971932a1-e503-43da-a8a0-4f6b60d9abee.md) · *markets*
 - [Should we worry about a green bubble?](7a4318bf-49be-489b-a671-a7b17daf5d8d.md) · *markets* (gillian-tett)
 - [China trade surplus that can’t be fixed from outside](54334d94-de69-4254-9f74-e56f62b33f6c.md) · *ft*
 - [UK economic activity misses forecasts and drops to 11-month low](ece46a25-291d-4c73-a229-79435a217058.md) · *ft*
 - [Episode 78](280a332f-4f4d-451f-b0dc-428be5f41bec.md) · *ft*
+- [M&C Saatchi rejects sweetened takeover approach](e063516e-929d-46dd-824e-d575dcae9824.md) · *ft*
+- [The US’s hidden minority hit hard by Covid](c4b38ba5-1c98-4903-b6de-90fd0cebf29c.md) · *ft*
 - [Crypto is crashing but it’s all going to be OK, OK?](0f3815da-861c-4274-ba5f-fa2d6c377baf.md) · *alphaville* (markets, technology)
 - [Activist investor urges Peloton to fire chief and explore sale](41c29068-ed4f-4ecb-b7e6-79fb27cec280.md) · *technology*
 - [Work persona, academic research winners](85920006-3745-424b-bd48-f37b36ec14e3.md) · *ft*
+- [Boeing pumps extra $450m into self-flying air taxi start-up](1cfb0986-07a0-4b6a-8145-aca083868141.md) · *technology*
+- [Critics of ‘woke’ capitalism are wrong](34cf61c7-345d-4277-bf18-c1dbdd8a91fc.md) · *markets*
 - [Salmon M&A: NTS deal would give Mowi economies of scale](12ce600c-0a97-4eac-b7c4-3627f131ddce.md) · *lex*
 - [Sibanye seeks to scrap $1bn nickel deal](fee12ffe-378b-49ab-b11d-d0283513605a.md) · *markets*
 - [A divided Europe gazes at its navel](2afaeadd-4663-46e8-a7c3-2668e3b78659.md) · *ft*
+- [UK anti-fraud minister quits over ‘lamentable’ Covid loan oversight](805fa759-fabc-4d04-acdf-3616932d2164.md) · *ft*
 - [Eni/Var Energi: unfavoured Italian oil group taps cash gusher for investors](541c56d9-3378-49e1-b8e1-8ff5cfcc94da.md) · *markets* (lex)
+- [Burkina Faso’s president overthrown in military coup](fec69667-c9f6-4c14-bc9c-ad2887d0f310.md) · *ft*
 - [Amigo: subprime lender needs friends and funds fast](e2ccda93-0961-4b97-8380-bed795f26beb.md) · *lex*
 - [Crypto stocks sink as Bitcoin tumbles to new six-month low](9f1b6c96-7ef3-49ed-b068-a506e24a3e99.md) · *markets*
 - [Renée Fleming and Uma Thurman perform an uneven Penelope](be2173a2-8952-44a7-873d-0e35f71fe0a8.md) · *ft*
+- [Turkish industry hit by power cuts amid gas supply troubles](65fd1e40-c2cc-4098-81fc-2f3cbe3f66cf.md) · *markets*
 - [Tumblr picks itself up again after years of struggle](58e7398f-ac93-4f04-9d72-be3dcf26c196.md) · *technology*
 - [Virgil Abloh’s final Louis Vuitton show, and other highlights from Paris Men’s Fashion Week](6c9e3a2b-aeab-4b3f-9179-26c2095b6290.md) · *ft*
 - [There is a diplomatic route out of the Ukraine crisis](809ff466-42f2-4ac9-b0a1-261a1cc22d99.md) · *ft*
 - [Tesla strikes back at JPMorgan in legal fight tied to Elon Musk’s take-private tweet](d005b00a-ddd5-41de-94fd-7160a77ebc61.md) · *ft*
 - [Investors trounce tech and batter bitcoin](cd3ac39d-9902-4bfe-ab8d-2f8917febec0.md) · *martin-wolf* (technology)
 - [A digital dollar is worth consideration](a89f3190-3e25-4ddd-98ff-a216805afb25.md) · *markets* (ft-view)
+- [Global business activity slows but optimism remains for the year ahead](826fc4ab-682d-4089-a355-ba29e75670cb.md) · *ft*
 - [The new bank on the block](b26e856c-b135-4f9d-8d40-7ad210e5536c.md) · *markets* (technology)
 - [Boris Johnson refuses to say if national insurance rise will go ahead](a04bd0c4-797f-459b-9250-32d4d8b931d9.md) · *ft*
+- [Kohl’s: all-cash bid may tip argument in private capital’s favour](343ded97-e9a0-4906-aa84-ce78084323a5.md) · *markets* (lex)
 - [Peloton: exercise bike maker must peddle its wares](a8abebf5-8336-4259-b361-dbb592e103b5.md) · *lex*
+- [Tories must show intolerance of Islamophobia](2c35600b-3011-4277-95ba-492d15006c58.md) · *ft-view*
 - [Fraud is rampant — and no one in government is paying attention](e7973f2e-32c2-4cab-9b12-13add89f8891.md) · *ft*
 - [Boris Johnson rocked by new Downing Street lockdown party allegation](4467ed73-5d56-4a6e-adac-41c02e6f65d0.md) · *ft*
 - [Lufthansa and MSC consider taking majority stake in Alitalia successor](6b6ec845-7205-47ee-864b-9decd2460586.md) · *ft*
 - [US puts 8,500 troops on alert as Nato leaders meet over Ukraine](618cfd17-ca27-435b-9cbf-cf1be46f5aed.md) · *ft*
+- [Italy lawmakers cast blank ballots in presidential election impasse](1832979e-080b-41f6-a0cf-38d57dbc2f51.md) · *ft*
 - [Peru threatens Repsol unit with fines over ‘ecocide’ oil spill](b74987a3-bda4-4d8c-a134-1307ce32e70e.md) · *markets*
 - [FirstFT: US puts 8,500 troops on alert to support Ukraine](9850500c-6b46-41ac-a56f-e3438677e7cb.md) · *ft*
 - [7-Eleven owner faces investor calls to split up](73b8a0d3-375c-45d4-a40c-941be18ad569.md) · *ft*
@@ -85,17 +109,24 @@
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](22fd9010-1109-432d-b905-24b461ce4a7a.md) · *ft*
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](2c00675d-8519-4577-91b7-f451b575feac.md) · *ft*
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](2eae7bff-76f8-411b-98b6-83674f79facd.md) · *ft*
+- [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](37218a26-0984-4397-90e1-9f81c922c166.md) · *ft*
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](3e073460-fd37-4ab5-9f52-4b616d3e2568.md) · *ft*
+- [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](47f82799-8f1d-4865-8501-95506eca807b.md) · *ft*
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](4b213d15-1e8a-48b4-a29a-a96f26ab88bb.md) · *ft*
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](65379055-b793-411b-93cf-d31852cf38df.md) · *ft*
+- [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](6867312f-6028-43ea-a7d6-35a4ec203d31.md) · *ft*
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](6bbcbe98-55e8-46e4-9b0b-6768fe53b37e.md) · *ft*
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](76d28b79-f93a-45fa-88ae-7fbff945595e.md) · *ft*
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](7ad30b1f-efb1-40b2-b34e-c464533223bd.md) · *ft*
+- [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](7db062b4-764b-46d8-887d-80527bacc9a1.md) · *ft*
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](7fc2440f-77e0-4ce4-866d-098236c90de6.md) · *ft*
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](89493882-6a91-4bd7-aebf-34537591fa04.md) · *ft*
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](8d25dd33-4b84-4580-bc71-9357b5e16a56.md) · *ft*
+- [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](8e3efd84-9561-426f-9129-c0264bf4c7a9.md) · *ft*
+- [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](9199989c-ce53-4563-a8a8-248834c97e7c.md) · *ft*
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](93f1469a-f399-4464-a6dc-f8f91d23b839.md) · *ft*
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](98cf9084-a6b1-481e-b633-f1a74bedf091.md) · *ft*
+- [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](9c79646c-c195-4034-be2b-fc00d3852158.md) · *ft*
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](9d2d2b66-b1c6-4d88-9512-7eded5e99467.md) · *ft*
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](b568cceb-35d7-43fb-b375-b0ad027f3823.md) · *ft*
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](b8ab8e0b-0928-43e2-9564-ec3d882525e5.md) · *ft*
@@ -103,6 +134,8 @@
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](c6508dc5-288a-41c6-8ac9-d2906c8a74cb.md) · *ft*
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](c7e43aed-1791-40d4-9725-ec4a1a13c480.md) · *ft*
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](cc7bd4c1-9a32-4ce4-9c24-d092e9edfac5.md) · *ft*
+- [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](d5b1dac7-a46e-4557-819b-4437963bfa5c.md) · *ft*
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](d8249926-0b62-4a3d-b880-891169101b8e.md) · *ft*
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](e824eeae-5d5e-4da4-ba90-d3fc088efab3.md) · *ft*
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](f2776384-b761-4749-ad6e-7d5a60172929.md) · *ft*
+- [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](f4750588-0e59-4afd-a9a0-55138ef6a2e8.md) · *ft*

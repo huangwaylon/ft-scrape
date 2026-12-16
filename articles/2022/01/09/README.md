@@ -1,6 +1,6 @@
 # 2022-01-09
 
-63 articles · [January 2022](../README.md)
+64 articles · [January 2022](../README.md)
 
 - [UK’s post-Brexit farm payment overhaul fuelled by ‘blind optimism’](c975d41a-4c1a-44b2-b6ca-9efe94095421.md) · *ft*
 - [Japan’s New Year’s resolutions are bound to fail](0ae82b33-94cf-49b3-aad6-9161204f84bf.md) · *ft*
@@ -29,6 +29,7 @@
 - [Solving Britain’s high energy bill dilemma](b18ad407-7b2a-460a-a373-c6d0b1062330.md) · *ft-view*
 - [West treads narrow path to common ground in Russia talks](a1311bb7-7083-4491-89d7-2912289ebe68.md) · *ft*
 - [Easing of Covid travel rules and upbeat retail data should assuage new year blues](254cbfd5-061f-4cc4-8f78-74c85cc9fd6a.md) · *ft*
+- [Developers resist Gove plans to meet bill for fixing cladding crisis](6cf323fd-e958-4320-a184-ff1295ff55d7.md) · *ft*
 - [Fire in New York City apartment block kills 19](85bec79a-fa70-40c8-8395-1b8ea7d7f718.md) · *ft*
 - [FirstFT: Russia warns west to back down over Ukraine](e2142d8f-9176-4043-a286-ee2ef7d97b3d.md) · *ft*
 - [Malaysia’s Karex: Covid lockdowns dented condom demand](7cd804e0-62d9-4eee-9cfe-be8af763b114.md) · *ft*

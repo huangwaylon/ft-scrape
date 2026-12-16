@@ -1,6 +1,6 @@
 # 2022-01-19
 
-117 articles · [January 2022](../README.md)
+154 articles · [January 2022](../README.md)
 
 - [FT Crossword: Number 16,996](99f311af-9c12-492d-b09c-9bdf137c8941.md) · *ft*
 - [Letter: Requiring the unvaxxed to pay for care is inequitable](fe5d1076-4569-4a23-914f-612ee2eb540c.md) · *ft*
@@ -8,35 +8,44 @@
 - [Letter: Carbon fee and dividend is win for climate and society](118c0045-eb3d-4237-8497-c15c9923189d.md) · *ft*
 - [Letter: Downside of tripping over a partner at home 24/7](3f2ff0cb-edbd-426a-8846-58e2d91ccee3.md) · *ft*
 - [Japan scales back listing shake-up](4353100c-06f7-4fcc-9bb4-97e562366c61.md) · *markets* (equities)
+- [Letter: ‘Partygate’ shows No 10 is unsuitable for modern government](8e188b95-f99a-429e-a5f0-577762b9547d.md) · *ft*
 - [Social media sites should not ban misleading content, UK scientists say](9cf1ee59-985c-4a71-ac96-895cd6413703.md) · *technology*
 - [Tories threaten future of the BBC](4147b6c7-c251-4db5-a607-ab4f97f01520.md) · *ft*
 - [Taliban victory unleashes hardline forces in Pakistan](6c1ac211-df0f-4607-9f1e-c9b15e16d609.md) · *ft*
 - [Letter: Prognosis of Davos elite should be more gloomy](25ee193c-7754-4b93-864f-8fb275ce1a0c.md) · *gillian-tett*
 - [Letter: Sagan’s amusing quip was aliens are already here](13a008b5-2f54-4dca-813d-e5de4cf53875.md) · *ft*
 - [Cabinet opposition forced climbdown on ending BBC licence fee](6c7f9bfa-617e-47b2-a45a-a1038c76d20d.md) · *ft*
+- [Vodafone launches first 5G ‘open RAN’ site in UK](0055201f-086c-439a-a252-4f07dbf23b62.md) · *technology*
 - [Fired manager accuses Deloitte of defrauding VW and a #MeToo cover-up](475e29d5-0eae-4ab9-99ec-3c16ddd9b87a.md) · *ft*
+- [Carmakers criticise French plan for health warning on adverts](ea3e2497-120f-4f24-82be-e01ab5f85b82.md) · *ft*
 - [Ultra bid set to test UK’s stance on foreign takeovers of strategic companies](93986b38-bebe-483a-ac9c-9babfdbe6a7b.md) · *ft*
 - [Sony shares fall 13% after Microsoft’s Activision Blizzard deal](acb50daf-0fb2-4f51-8b25-c501488fb6fa.md) · *markets* (equities, technology)
 - [China’s high-tech rise sharpens rivalry with the US](aef33e33-523d-4360-981a-2daee579d9b5.md) · *ft*
 - [Profound risks lurk despite strength of economic rebound](7376df21-21ec-4489-9df1-56fa0d1d80dc.md) · *martin-wolf*
 - [Politicians are the biggest threat to supply chains](7eb39b4d-d6dc-421f-9d2a-2101f373407f.md) · *ft*
 - [Biden’s year of living dangerously](9fe405b5-7ea8-4dd1-8f59-ee9398205380.md) · *ft*
+- [Pandemic exposes a world of healthcare inequalities](258588c0-93c8-4978-8e73-5eb28d43f12a.md) · *ft*
 - [Hawks and doves play chicken on central bank decisions](6ecf9753-ffc4-4f2e-bbc4-cda4754ff41e.md) · *markets*
 - [Big Tech braces for a year of regulatory pressure](825eca35-8bf1-47dd-814a-8e22f40e6761.md) · *technology*
+- [We are all complicit in climate change — so we should all pay to fix it](13702f42-a923-4cd8-a6c7-03f775a0742b.md) · *ft*
 - [Davos cancellation highlights Covid’s power to divide](3ddc21de-885d-43cc-b9d5-87693e03f500.md) · *ft*
 - [Can Bentley crack the EV market?](4b0f88d8-f0ff-4145-94fd-9c3037446442.md) · *ft*
 - [Microsoft and Activision’s shared virtual universe](f57a3e4e-d7d2-48cd-9554-94d36bc56fcb.md) · *technology*
 - [Alumni change maker award: passion meets purpose](5d3453fc-ff14-4aec-8d8f-306e1a015666.md) · *markets*
+- [Ways to invest your bonus for the long term](cc7d1b18-2541-46d5-9db3-b2d69b5fbd58.md) · *ft*
 - [Bundesbank warns German lenders of complacency as house prices soar](e554582c-dedc-4368-af9f-05a628f4dd8d.md) · *ft*
+- [EU struggles to define a trigger for Russia sanctions](dedf5460-f4ff-4580-abfd-eedc0cb43372.md) · *ft*
 - [Awards celebrate schools that put purpose beside profit](531fa4d9-03ed-432d-a9bf-cce17bb82984.md) · *ft*
 - [Ready, player one: the $75bn deal launching Microsoft into the metaverse](645ff3e9-512e-497a-a898-f9252b500702.md) · *ft*
 - [John Francis Flynn is leading Ireland’s folk music renaissance](47853887-3503-4b31-90e5-7919583df028.md) · *ft*
 - [Microsoft and Activision’s shared virtual universe](13ac143f-edc2-4bf2-b24c-15da5147c0cc.md) · *ft*
 - [Vladimir Putin’s deepest fear is the freedom of Russia’s neighbours](6c0c9e21-0cf7-4732-a445-bc117fb5d6f8.md) · *ft*
 - [Academic research award: smart ideas with real-world impact](d5ca2a09-333b-4f86-9e99-3a3bf1b86c75.md) · *ft*
+- [Why is 5G wireless service causing problems for US airlines?](003f6e5e-88a8-4c65-98bb-3ef63860ec81.md) · *ft*
 - [Houthi attack tests UAE effort to ease tensions with Iran](67fed7c0-6e83-475b-b4ec-d66d39cacbd2.md) · *ft*
 - [Tencent pursues quieter investment strategy amid China’s Big Tech crackdown](dcfb2481-29c3-4e50-9a72-c28bbdba696d.md) · *technology*
 - [Responsible Business Education Awards: full shortlists](6e7a2d28-d02b-497a-ad99-9ec5b8d8a65a.md) · *ft*
+- [Why do so many investors sell out too early?](0b4be1bc-1790-49bc-b5c6-bfff2e52e02b.md) · *markets* (equities)
 - [How Novak Djokovic broke my heart](77bd5c58-cec3-4b57-b762-47db29b76312.md) · *ft*
 - [Ex-chief of money laundering task force warns remedies have fallen short](8031e60a-a452-4003-8e1c-899d7e7e01af.md) · *markets*
 - [How the UK high street was hit by the pandemic: look up your area](9348c644-288f-42e7-9f4b-edea8b71be5b.md) · *ft*
@@ -48,10 +57,14 @@
 - [Switch to ESG indices has not pleased all European investors](5fc7031c-d723-40ff-8229-5d90de7bab13.md) · *markets*
 - [What happens when the Fed balance sheet shrinks?](42174ba1-f721-48bd-8578-dbe820e564b6.md) · *unhedged* (markets)
 - [European parliament seeks to restore influence with leadership reshuffle](06fc76e3-b019-40a8-a1f8-cfe320af3d5c.md) · *ft*
+- [Cathay Pacific offers $3,700 bonuses to pilots to fly into Hong Kong](d9684ce9-ee39-429e-9283-e74c8fe9ad47.md) · *ft*
 - [UK inflation jumps to highest level in 30 years](9188e191-4c1c-4968-a3af-9a43f086de6b.md) · *ft*
+- [Germany’s 10-year Bund yield turns positive for first time since 2019](cd81b2e6-652b-4c0e-ba17-ed2679c34762.md) · *markets*
 - [SoftBank faces test of new China strategy](25be1238-6f7c-440a-ad89-6ba88a59386a.md) · *technology*
+- [BHP flags disruption risk for iron ore business](3b76dce2-c651-4995-90b6-614db61003d0.md) · *markets*
 - [Pearson lifts 2021 profit forecast as education publisher bets on new strategy](d44c73cd-8dd4-44d1-b225-855ed4f34588.md) · *ft*
 - [UK inflation jumps to 30-year high](adf8219c-45f4-4fa7-8c0d-01d1a1e998c1.md) · *ft*
+- [GSK loses top scientist to anti-ageing start-up](2b869472-6b70-4e32-81a5-0d28788e8dd4.md) · *ft*
 - [UAE agrees deal to boost Turkey’s central bank reserves](69b8e713-fb8a-4fec-ba86-63c3164df877.md) · *markets*
 - [Wetherspoons warns of first-half losses](a2f89ffb-5697-4be8-af04-c00611b5c6e6.md) · *ft*
 - [UK financial watchdog proposes tougher rules for crypto adverts](1a8b0285-9003-4c2f-8974-73137f323acd.md) · *markets*
@@ -61,44 +74,66 @@
 - [Microsoft’s $75bn bet on Activision sets off content wars in gaming](b96246ec-e70e-48b6-9a70-fb0800f79bd8.md) · *technology*
 - [Nasdaq closes in correction territory after 10% drop in 2 months](e93b0d14-c6e0-448d-bb18-805756b75992.md) · *markets* (equities)
 - [Iran’s president visits Moscow in effort to boost relations](66b4b395-2b16-4689-bbb1-281dd172ec2a.md) · *ft*
+- [Growth is Latin America’s big challenge](c53ac469-4f3e-4cb3-af4a-e2c9c842aa36.md) · *ft-view*
 - [Sony/Microsoft: Activision deal will activate copycat M&A wave](1a716d01-2405-439a-a047-6e85ca573b30.md) · *lex* (technology)
 - [Gainsborough’s Blue Boy makes a glowing return to the UK after a century](3a94a9d9-c494-4113-b8df-533de59461fe.md) · *ft*
 - [Can Cliveden’s CBD spa cure insomniac Lucy Kellaway?](a5a360c3-a129-46b7-9af1-ce2405d6eb0d.md) · *ft*
+- [Substack is bringing writers closer to their readers](0b566d11-e5d7-4180-a696-ab7dc47400b3.md) · *ft*
 - [When it comes to protectionism, the restricted EU is better off than the US](5a2465d8-6a97-4611-a6c8-c569db68cf0a.md) · *ft*
 - [Episode 68](6f0ae352-e92b-4d20-a1b8-6c1b9009d27d.md) · *ft*
 - [Chess: Carlsen’s bid for record rating stalls as India’s teenagers shine at Wijk](71674c8b-6734-4afa-bd44-738c1822a895.md) · *ft*
 - [Unpicking Larry Fink’s latest letter](d7d9b198-4432-4d73-8f7e-dd33fc91bf78.md) · *markets* (gillian-tett)
 - [Central banks must reduce their balance sheets more aggressively](c5d408e5-d52c-4b85-b82f-c88b764247de.md) · *ft*
+- [UK ethnic minorities face a breathtaking legal onslaught](a63e827c-14a9-433c-951d-6ab43aa48567.md) · *ft*
 - [ByteDance disbands investment team amid China’s Big Tech clampdown](8de842c5-25fc-4c8c-a4e1-fd27f39c187e.md) · *technology*
 - [Nobody home: the story of Quintessentially’s Amex bill](670af5d1-9b7b-4ce4-a6c1-704dd9423af7.md) · *alphaville*
 - [The Lex Newsletter: Nadella wants Activision sales more than metaverse](dd06909c-d09e-4cf9-bfee-ef2de48c860d.md) · *lex* (technology)
 - [Bank of America projects ‘robust’ interest income growth as loans rebound](48ac87fd-2cd5-4cff-8a13-678b6bbc86e6.md) · *ft*
 - [Episode 69](d2f81bdd-5085-4bb3-8624-57792ab4cc50.md) · *ft*
+- [Morgan Stanley lifts profitability target as it seeks $10tn in client assets](b7c1961f-09c4-4109-8c25-89acb00264b9.md) · *ft*
 - [New York attorney-general claims ‘significant evidence’ of Trump fraud](0e8e1f80-9c02-4a24-b8e4-0f43fd9a8d36.md) · *ft*
 - [Boris Johnson’s fall would not change the Conservative agenda](9f239dab-0a72-4a0b-9ffc-579be440eaec.md) · *ft*
+- [Biden backs Fed’s shift to monetary tightening to curb inflation](2225a9b9-a40d-47c3-9b48-4a852610f252.md) · *ft*
 - [Ulysses at 100: the birth of the modern](609d5d0d-b666-4af8-af39-82ddaf5f28de.md) · *ft*
 - [UK retail bank ringfencing has not damaged sector, Treasury review finds](6953d7ac-492e-4a71-aabb-ca1368856b3d.md) · *markets*
 - [A year on, we haven’t absorbed the lessons of the GameStop saga](8bbd2ef9-41fe-4dfa-8f02-28b3f3dac200.md) · *gillian-tett*
+- [EQT: public investor ardour for private capital will continue](df3e4581-e69e-4eb1-b281-249070de6677.md) · *markets* (lex)
+- [Art and Crime — hair-raising tales of thieves, forgers and fraudsters](ec9a7a11-00d6-4e02-b6f0-c907291e0d22.md) · *ft*
+- [Luckin Coffee plots relisting in US two years after $300m fraud](f8327af5-5203-44fd-acc7-267c7b475fa7.md) · *markets* (equities)
 - [Wirecard investors’ case against German regulator BaFin dismissed by court](9fab6842-4ee6-4114-a35c-09bf9c62a94a.md) · *markets*
+- [UK regulation: justified crackdown inches cryptos closer to mainstream](94d4c155-9ca6-4c0a-a9c6-da9e35fb0114.md) · *markets* (lex)
+- [Open your mind to meditative art](1019e98b-ce1b-4c91-8381-9c06e4e8298c.md) · *ft*
+- [London International Mime Festival launches with joyous juggling](9d99e2e9-3ae3-479b-a3ad-3b62a65c47e3.md) · *ft*
 - [Unilever rules out increasing £50bn bid for GSK unit after backlash](1f7f4dfd-ebbf-466a-92ae-5b2e4eb5827c.md) · *ft*
+- [Macron floats EU security pact with Russia, risking western split over Ukraine](0db12864-a154-4607-a0e8-c9722e956424.md) · *ft*
+- [Go-Ahead suffers vote miscount in latest embarrassing blunder](c6782aec-10a4-4ff4-a0b4-d35f6180de3f.md) · *ft*
 - [The BBC needs defenders in an age of misinformation](32ae622c-1cfb-4ad2-85be-fc3706049389.md) · *ft*
 - [UK cost of living crisis intensifies](3218692c-70bd-4d2c-ada3-3384c67082c5.md) · *ft*
 - [US antitrust law: new rules for a new economy](5e6f2e81-0f43-4157-bb24-32fb5f0732aa.md) · *lex*
+- [The cracks in the UK’s crypto crackdown](14efecc8-224d-4fc4-bd14-beb18233741e.md) · *markets* (ft-view)
 - [Morgan Stanley/BoA: bucking the bank earning trends](1d747ddd-97b5-4055-8e38-76323319062b.md) · *lex*
 - [Businesses hail lifting of most coronavirus restrictions in England](c972b215-7c03-4abf-adb0-318df1651645.md) · *ft*
+- [Failed power supplier Bulb owed £254m to customers from prepaid bills](f4c67d71-4c87-414d-9310-f8d14915181a.md) · *ft*
+- [Sony suffers fallout from Call of Duty deal](8e18749f-12ef-45d6-968f-c64800a1c6c5.md) · *technology*
 - [Rebel Conservatives struggle to deliver knockout blow against PM](beb00296-2309-48c1-83eb-6b89be3eb62c.md) · *ft*
+- [Boris Johnson buys time as Tories rally behind embattled leader](eadd09d2-4617-456c-b97f-8ce970a345b9.md) · *ft*
+- [Labour party is now ‘pro-business’, vows Rachel Reeves](ac897020-d165-46c3-8cb9-a76bcde5c2f7.md) · *ft*
+- [Hacked emails and torture claims: how top lawyer Neil Gerrard became engulfed in serious allegations](33002414-4a9c-4ffd-86af-41b46bf59f22.md) · *ft*
 - [FirstFT: Biden predicts Russia will ‘move in’ on Ukraine](0c501851-bf71-4265-a84e-5d4e4c983104.md) · *gillian-tett*
 - [Live news from January 20: Ukraine’s president rebukes Biden for suggestion of ‘minor’ Russian attack, Lagarde rejects calls for ECB to act faster on inflation, Netflix shares tumble on slowdown in subscriber growth](066ccaf5-dcd9-4aa5-b833-ed2a3d967877.md) · *ft*
 - [Live news from January 20: Ukraine’s president rebukes Biden for suggestion of ‘minor’ Russian attack, Lagarde rejects calls for ECB to act faster on inflation, Netflix shares tumble on slowdown in subscriber growth](0ce0ed6e-3541-43dd-a933-eacde947591e.md) · *ft*
 - [Live news from January 20: Ukraine’s president rebukes Biden for suggestion of ‘minor’ Russian attack, Lagarde rejects calls for ECB to act faster on inflation, Netflix shares tumble on slowdown in subscriber growth](108c6081-e5b7-444b-ab27-cb27ddcbb499.md) · *ft*
 - [Live news from January 20: Ukraine’s president rebukes Biden for suggestion of ‘minor’ Russian attack, Lagarde rejects calls for ECB to act faster on inflation, Netflix shares tumble on slowdown in subscriber growth](1287f7b3-909d-46ce-a85f-792d79276e88.md) · *ft*
+- [Live news from January 20: Ukraine’s president rebukes Biden for suggestion of ‘minor’ Russian attack, Lagarde rejects calls for ECB to act faster on inflation, Netflix shares tumble on slowdown in subscriber growth](224d514b-6882-4c44-93d3-631bbadc60b2.md) · *ft*
 - [Live news from January 20: Ukraine’s president rebukes Biden for suggestion of ‘minor’ Russian attack, Lagarde rejects calls for ECB to act faster on inflation, Netflix shares tumble on slowdown in subscriber growth](23247f94-efc4-40c6-be0e-0eb7e1f92633.md) · *ft*
 - [Live news from January 20: Ukraine’s president rebukes Biden for suggestion of ‘minor’ Russian attack, Lagarde rejects calls for ECB to act faster on inflation, Netflix shares tumble on slowdown in subscriber growth](2c17c5b5-3850-404c-ac8a-90cfeecce6e7.md) · *ft*
+- [Live news from January 20: Ukraine’s president rebukes Biden for suggestion of ‘minor’ Russian attack, Lagarde rejects calls for ECB to act faster on inflation, Netflix shares tumble on slowdown in subscriber growth](2f76678f-f283-4d12-9956-504185bdaa64.md) · *ft*
 - [Live news from January 20: Ukraine’s president rebukes Biden for suggestion of ‘minor’ Russian attack, Lagarde rejects calls for ECB to act faster on inflation, Netflix shares tumble on slowdown in subscriber growth](32178978-c7fc-4f6e-9b27-e5c642580a33.md) · *ft*
 - [Live news from January 20: Ukraine’s president rebukes Biden for suggestion of ‘minor’ Russian attack, Lagarde rejects calls for ECB to act faster on inflation, Netflix shares tumble on slowdown in subscriber growth](394277cc-01ab-45d6-b4b8-f38149ce86ce.md) · *ft*
 - [Live news from January 20: Ukraine’s president rebukes Biden for suggestion of ‘minor’ Russian attack, Lagarde rejects calls for ECB to act faster on inflation, Netflix shares tumble on slowdown in subscriber growth](4507f7fb-7272-41a2-898b-2b6daccf1d20.md) · *ft*
 - [Live news from January 20: Ukraine’s president rebukes Biden for suggestion of ‘minor’ Russian attack, Lagarde rejects calls for ECB to act faster on inflation, Netflix shares tumble on slowdown in subscriber growth](474bc315-44f6-4aaa-a564-e8e2f08422ba.md) · *ft*
 - [Live news from January 20: Ukraine’s president rebukes Biden for suggestion of ‘minor’ Russian attack, Lagarde rejects calls for ECB to act faster on inflation, Netflix shares tumble on slowdown in subscriber growth](62123108-d827-46f6-b79a-b03751e6cf59.md) · *ft*
+- [Live news from January 20: Ukraine’s president rebukes Biden for suggestion of ‘minor’ Russian attack, Lagarde rejects calls for ECB to act faster on inflation, Netflix shares tumble on slowdown in subscriber growth](69b0d955-ad0c-4bb4-a0d3-35a6bc256b0b.md) · *ft*
 - [Live news from January 20: Ukraine’s president rebukes Biden for suggestion of ‘minor’ Russian attack, Lagarde rejects calls for ECB to act faster on inflation, Netflix shares tumble on slowdown in subscriber growth](6a732956-46c3-458d-b7fa-410f0c2f1d76.md) · *ft*
 - [Live news from January 20: Ukraine’s president rebukes Biden for suggestion of ‘minor’ Russian attack, Lagarde rejects calls for ECB to act faster on inflation, Netflix shares tumble on slowdown in subscriber growth](74d7faa5-1739-4c23-bda7-0d5e5725e25f.md) · *ft*
 - [Live news from January 20: Ukraine’s president rebukes Biden for suggestion of ‘minor’ Russian attack, Lagarde rejects calls for ECB to act faster on inflation, Netflix shares tumble on slowdown in subscriber growth](79b1a7f5-3310-4978-b76e-46388e64af2f.md) · *ft*
@@ -107,8 +142,10 @@
 - [Live news from January 20: Ukraine’s president rebukes Biden for suggestion of ‘minor’ Russian attack, Lagarde rejects calls for ECB to act faster on inflation, Netflix shares tumble on slowdown in subscriber growth](a30b5fe2-6f16-4202-8ec8-7ddebf2c345a.md) · *ft*
 - [Live news from January 20: Ukraine’s president rebukes Biden for suggestion of ‘minor’ Russian attack, Lagarde rejects calls for ECB to act faster on inflation, Netflix shares tumble on slowdown in subscriber growth](bf072a9a-aa08-443f-8061-fa8026cdd3c5.md) · *ft*
 - [Live news from January 20: Ukraine’s president rebukes Biden for suggestion of ‘minor’ Russian attack, Lagarde rejects calls for ECB to act faster on inflation, Netflix shares tumble on slowdown in subscriber growth](c078a8fa-e2f8-41eb-b979-1d5280e44fc7.md) · *ft*
+- [Live news from January 20: Ukraine’s president rebukes Biden for suggestion of ‘minor’ Russian attack, Lagarde rejects calls for ECB to act faster on inflation, Netflix shares tumble on slowdown in subscriber growth](cbc43401-85be-4b9b-9001-50890f4cbfcc.md) · *ft*
 - [Live news from January 20: Ukraine’s president rebukes Biden for suggestion of ‘minor’ Russian attack, Lagarde rejects calls for ECB to act faster on inflation, Netflix shares tumble on slowdown in subscriber growth](ceec7c1b-9b2e-460b-949c-ba94baf0c1a0.md) · *ft*
 - [Live news from January 20: Ukraine’s president rebukes Biden for suggestion of ‘minor’ Russian attack, Lagarde rejects calls for ECB to act faster on inflation, Netflix shares tumble on slowdown in subscriber growth](cf8690d9-ac91-4970-a2a6-9da6c2a52f08.md) · *ft*
+- [Live news from January 20: Ukraine’s president rebukes Biden for suggestion of ‘minor’ Russian attack, Lagarde rejects calls for ECB to act faster on inflation, Netflix shares tumble on slowdown in subscriber growth](d66c27e3-ea6d-47b1-8c8b-260baa367d86.md) · *ft*
 - [Live news from January 20: Ukraine’s president rebukes Biden for suggestion of ‘minor’ Russian attack, Lagarde rejects calls for ECB to act faster on inflation, Netflix shares tumble on slowdown in subscriber growth](d76b44b7-4a95-4217-a832-c9d7c7e1d646.md) · *ft*
 - [Live news from January 20: Ukraine’s president rebukes Biden for suggestion of ‘minor’ Russian attack, Lagarde rejects calls for ECB to act faster on inflation, Netflix shares tumble on slowdown in subscriber growth](d870f7f5-537b-4842-ba23-9c69ddd194b2.md) · *ft*
 - [Live news from January 20: Ukraine’s president rebukes Biden for suggestion of ‘minor’ Russian attack, Lagarde rejects calls for ECB to act faster on inflation, Netflix shares tumble on slowdown in subscriber growth](de9b1c4e-f141-4dcb-b645-24f8bc5515d0.md) · *ft*

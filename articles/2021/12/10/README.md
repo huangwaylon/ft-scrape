@@ -1,6 +1,6 @@
 # 2021-12-10
 
-154 articles · [December 2021](../README.md)
+155 articles · [December 2021](../README.md)
 
 - [Letter: Populist exasperation with political and financial elites](58c8f033-0198-434f-8443-aa59727b94e3.md) · *ft*
 - [FT Crossword: Number 16,965](1054e832-6313-4e07-8237-800d4a6694e7.md) · *ft*
@@ -135,6 +135,7 @@
 - [FT North American Innovative Lawyers Awards 2021 — winners announced](3d587753-8dcd-43c9-9d5f-11b06f823be1.md) · *ft*
 - [Hermès clashes with artist who created MetaBirkins NFT](7953d195-53f6-48d2-8514-460a0ebd9aee.md) · *markets* (technology)
 - [Getty Images/Spac: not the most alluring image](7b798433-c678-48ad-83f8-464e5b9e7461.md) · *lex*
+- [Covid booster shots up to 75% effective against Omicron, UK study finds](2b309e14-046e-4dbd-976f-1bffb66188ab.md) · *ft*
 - [Russia demands Nato retract pledge to admit Ukraine and Georgia](d86f8961-15c1-4f73-8cee-8251ab139204.md) · *ft*
 - [Ukraine: what does Vladimir Putin want?](f3aaf2de-994d-4870-92ac-2953cf56414e.md) · *ft*
 - [UK offers big concession over Northern Ireland trading relations](d59d2bdb-9596-46a8-9bf1-835ee4999913.md) · *ft*

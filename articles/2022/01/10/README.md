@@ -1,6 +1,6 @@
 # 2022-01-10
 
-134 articles · [January 2022](../README.md)
+143 articles · [January 2022](../README.md)
 
 - [FT Crossword: Number 16,988](1c7e28a4-a058-4afb-a97b-e456d44bfb87.md) · *ft*
 - [Letter: An insolvency watchdog must measure jobs lost too](b6171830-d720-40bc-8fff-e7cb8680d64d.md) · *ft*
@@ -31,6 +31,7 @@
 - [Washington’s Arts and Industries Building gets a new lease of life](2482416a-8123-4ea2-8317-72798942f9a3.md) · *ft*
 - [Many happy returns: the city spaces that bring joy to our correspondents and writers](0edf3051-623f-45c7-b4ab-7b83b81e22cb.md) · *martin-wolf* (gillian-tett)
 - [The flaws in the Fed’s approach to inflation](f14f140d-3351-426c-a999-3b1496e57528.md) · *markets*
+- [Investors gear up for ‘gold rush’ in metaverse hardware](51351f23-63b8-458c-9ee2-a7cbda43c287.md) · *ft*
 - [Further reading](30b7a754-e192-45cf-afda-f2bb1be0f704.md) · *alphaville*
 - [French left struggles to find its voice ahead of 2022 election](af0f907a-7865-4cd6-be31-f9f82ad9738a.md) · *ft*
 - [Licence to kill: why a 0.007% yield could be dangerous](50042cce-1eff-4526-926c-b8c48fbe3075.md) · *markets*
@@ -44,6 +45,7 @@
 - [‘Insider sales’ among companies held by flagship Ark fund pick up](07d9b3c3-9c8a-4d0f-bf25-a9e419d5b949.md) · *markets* (equities, technology)
 - [China tightens restrictions in city of 14m after first local Omicron cases](e0d01826-09d7-4597-ad46-75cd19403e1a.md) · *ft*
 - [Bill Gates-backed fund aims to invest $15bn in clean tech](f25fd95d-e2d8-43f8-b786-1552a1f0059e.md) · *technology*
+- [Asset managers and the wreck of ‘spec-tech’](8a77fa59-8a0e-4190-9d7a-5da51ab11982.md) · *markets*
 - [Must tech fall when rates rise?](cd4a63d0-92f4-4c91-bb0e-a5b526860adc.md) · *unhedged* (markets, equities)
 - [Putin’s gamble: West holds talks with Russia about Ukraine](3179ed8b-d32d-4d1a-890f-cd64c2596a49.md) · *ft*
 - [BHP to invest $100m in Tanzania nickel supply](98a3e95c-acda-48c1-987d-2253059e6162.md) · *markets*
@@ -58,6 +60,7 @@
 - [The shadows hanging over the Middle East](39064653-25ba-4232-bb58-aa63103941b9.md) · *ft-view*
 - [Five new nose-to-tail dining destinations](76aa3ccf-d0f4-44c8-b573-bc2cc468773c.md) · *ft*
 - [Mali’s neighbours impose sanctions over election delay](f4525017-eb6f-47ee-b05e-d381e1b05407.md) · *ft*
+- [LG Energy Solution readies IPO to take on Chinese EV battery rivals](4cea4041-7ff8-4750-a9b9-52d951c3902d.md) · *ft*
 - [Credit Suisse disputes SoftBank chief’s account of Greensill deal](0014a450-081b-4a8d-b3f5-6bc121bc1212.md) · *ft*
 - [HBO Max tries to close gap with Netflix and Disney in streaming wars](10d41405-4e0c-4a58-95c0-f02586081b6a.md) · *technology*
 - [Vladimir Putin vows to stop ‘colour revolutions’ after sending troops to Kazakhstan](ee9005ee-7269-4081-801a-61011b233e78.md) · *ft*
@@ -65,14 +68,17 @@
 - [What’s on my mind for 2022](af3ee725-533e-4ff2-ab06-ceb016c0a863.md) · *gillian-tett*
 - [2021 among seven hottest years on record as greenhouse gas emissions surge](28cf2f30-8a8d-494d-9599-0ea723db519e.md) · *ft*
 - [ARK’s stock picks still look extremely expensive . . .](d7b4c3c4-fec2-4ef6-996c-39d676104052.md) · *alphaville* (markets, equities)
+- [Trade in 2022 — a minefield awaits](6f3289c3-7843-4aa1-b0f3-3aa9ab39145f.md) · *ft*
 - [Take-Two buys gaming group Zynga in $12.7bn deal](d2b100b6-2916-4d0d-b23e-f0dd240757aa.md) · *technology*
 - [Putin’s threats disguise a weakening position](aceeaeb4-f687-41f8-858e-b3b60cd21324.md) · *ft*
+- [Rolls-Royce car sales helped by ‘life can be short’ mentality](4fe2cec5-8a34-4125-9fff-46c01d5fc60e.md) · *ft*
 - [Aldi commits to ‘lowest prices’ after strong Christmas trading](69cd2330-4908-4aab-bcfd-5ef5efe6c620.md) · *ft*
 - [A rare week of English chess achievement](7165d82a-4eff-46be-82b3-0c319eb311f8.md) · *ft*
 - [Russia/Ukraine: markets have not priced in worst-case scenarios](fff1d38c-e2fb-45eb-b971-0878a3e74ebf.md) · *markets* (lex)
 - [Chinese education group New Oriental fires 60,000 workers](9f296efd-bb51-4468-8374-f2e847d86269.md) · *technology*
 - [Business School Briefing: Covid hits live shows, help improve our newsletter](d46b8099-450a-412d-a810-6226d029c4c6.md) · *ft*
 - [Simon Rattle makes the most of his remaining time with the LSO](d82fa803-3397-4c17-a8e7-7626aeff2d70.md) · *ft*
+- [Schools digest: 2022 predictions, 2021 reflections](61dbd721-18e3-4ae3-94cd-5a81cd2e32c1.md) · *ft*
 - [A hunting boom in the Midwest prompts soul-searching](ef40e4a0-16dd-4ece-acbd-16fcdd47726f.md) · *ft*
 - [Greater online transparency is the key to defending democracy](0e1d1cd8-73af-4a63-b426-e0ee5a7bf834.md) · *technology*
 - [Impact of Omicron on UK economy expected to be modest](ee5f9929-eb24-4c49-a48f-7ee700a676f3.md) · *ft*
@@ -94,8 +100,11 @@
 - [Cuddle your pet to keep down bills, says energy supplier Ovo](d9b37011-b32a-4209-b6e8-f23b9c7ffda2.md) · *ft*
 - [KPMG admits ‘misconduct’ as regulator alleges forgery by Carillion auditors](fb22432a-ebd1-45ea-8966-0bac7953efd3.md) · *ft*
 - [Airbus retains crown over Boeing as biggest jet maker for 3rd year in row](fdbcd101-096c-4d51-aa61-24c082786727.md) · *ft*
+- [Ministers optimistic many Covid restrictions in England will end this month](583e27d3-8a6f-4a1f-8902-c65ed18062a5.md) · *ft*
+- [What happened in Vegas for CES](68b99384-c9bd-4bc6-a904-35e0d6a43b17.md) · *technology*
 - [Boris Johnson attended Downing Street ‘bring your own booze’ event in lockdown](2b1c6d09-94e2-4f86-9746-8b5d0ea728b4.md) · *ft*
 - [Federal Reserve’s second-in-command resigns after trading scandal](a63071a4-75c1-4916-a3a8-b155a329bd1f.md) · *ft*
+- [Encrypted messaging app Signal’s chief executive steps down](707b5619-f01e-45a1-9300-2c9e46c0b99c.md) · *technology*
 - [FirstFT: Fed’s second-in-command resigns over trading scandal](cb75cec1-a908-406b-94bb-c2abc934434a.md) · *ft*
 - [Boris Johnson under mounting pressure on cost-of-living crisis](d8386b89-1814-4db4-bb39-212e6ebdeecb.md) · *ft*
 - [High inflation is ‘severe threat’ to US jobs recovery, Jay Powell warns](ddd02d7a-1557-4357-af6f-7c433da1b406.md) · *ft*

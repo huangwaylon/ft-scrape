@@ -1,64 +1,92 @@
 # 2022-01-25
 
-104 articles · [January 2022](../README.md)
+139 articles · [January 2022](../README.md)
 
+- [Letter: A mayonnaise challenge for Unilever’s Jope](30d706b9-3972-4c21-a44b-86ab5a635841.md) · *ft*
+- [Letter: Two innovations the BBC could consider](a7cd0320-dbf1-4207-a02a-131c3455a6ee.md) · *ft*
+- [Letter: It’s for companies to take initiative on social goals](94b911d6-0c68-4cf4-a668-b55853c06cc2.md) · *ft*
 - [Letter: Cornwall is hoping for an investment volte-face](367d240e-ed3f-47d0-acec-4aeda78b6e7f.md) · *ft*
 - [FT Crossword: Number 17,001](f0647fc5-8fda-42f7-96f9-b7bd73fd81a0.md) · *ft*
+- [Letter: Britain should follow US lead in fighting money laundering](b2aad3e0-ee1a-4181-a057-733006da1afc.md) · *ft*
 - [Stay or go: the dilemma for multinationals in Myanmar](f8f9ba4e-296c-4c44-bd3a-343b55837695.md) · *ft*
 - [Rise in UK state pension age drives record employment among 65-year-olds](c6d03811-2220-4b11-9ce7-f9900db48083.md) · *ft*
 - [Influential asset owners group lifts its climate change game](f3680b9f-76a6-45dc-a7aa-b4e536ae9375.md) · *markets*
 - [US antitrust head will look to block deals that ‘lessen competition’](d8b0f1de-b4c2-49da-a8ae-a1eacf89394f.md) · *markets*
+- [Letter: One schoolboy memory of Monty’s Moscow warning](91669294-266a-48d8-a267-740a42c1e134.md) · *ft*
+- [Letter: Davis failed to quote key line in Cromwell’s speech](8cb00042-7a51-4a10-bb19-9b798ffee613.md) · *ft*
 - [Australian inflation surge fuels expectations of interest rate rise](d5864aaa-28f5-4a4a-9625-74095c90f5f0.md) · *ft*
+- [Why supermarkets should listen to Jack Monroe](60456feb-03c5-4b4f-bb35-65760f462901.md) · *ft*
 - [Carrefour at crossroads in battle to win back French shoppers](3078c47e-8a30-4c33-a4bc-1f2b390b5226.md) · *ft*
 - [UK businesses count the cost of surging inflation](c101a6b0-555d-4e7e-bd75-6a3949d54eb7.md) · *ft*
 - [Wellbeing and fitness: the world’s most brutally beautiful sporting adventures](d6d89ebe-a772-474a-8621-d34fc341fbac.md) · *ft*
 - [The Big Dip](9b74e886-ee4f-4ee0-8f6c-3eef8de02ab0.md) · *ft*
+- [Anaïs Mitchell on going solo again after her hit musical Hadestown](5332e0bf-b931-4526-8d15-a7a134c6d5cf.md) · *ft*
 - [Employee share schemes: a compelling loyalty bonus](dd56e5fd-5a0c-4cc0-8640-cdf018fd3041.md) · *ft*
 - [Ukraine crisis revives Nato debate in Finland and Sweden](f30ab615-19ce-417d-8b35-abbf80e088fb.md) · *ft*
+- [Further reading](144b52ea-11ac-4135-8d72-fb8e61ccfc20.md) · *alphaville* (markets)
 - [‘Global Britain’ seeks to show its military worth in Ukraine](5b68d1a1-ed2d-4d65-b8ba-38c3fde0227f.md) · *ft*
 - [UK dividend payouts set to drop in 2022](a59cbd7e-ffdc-4a6c-9739-a59687fc3002.md) · *ft*
 - [Skiing’s longest run](8b02efc0-45e6-42dd-96c5-ef9d82301df7.md) · *ft*
 - [Kazakhstan unrest shows Erdogan that Putin is still the regional ‘big boss’](7cfbf1c9-d7e5-4329-9e8d-7dfb031b1e71.md) · *ft*
 - [US solar energy boom ‘stuck’ as industry confronts obstacles](6b8e7b33-34d6-411c-91ed-a3ef4f9a0ff8.md) · *ft*
+- [Cash bonuses for interviews a sign of the times in eurozone jobs boom](73a589fa-e115-4286-9f8a-610f6da7cf1a.md) · *ft*
 - [DWS chief under scrutiny over €160,000 ‘Porsche payment’](9f83cc27-f1a6-4da8-82d4-8b5d2061fbd9.md) · *ft*
 - [Gideon Rachman selects some of the best new writing on politics](fe0dc8fd-a23d-4c31-9160-32ad53d39ec8.md) · *ft*
 - [Start-up Muzmatch entwined in naming battle with dating giant Match](85b20991-b069-4c4f-a423-a9ea2071471c.md) · *technology*
 - [Is Kanye West good for Gap?](1c7dc3a0-57d8-4dcd-bf96-8e9bc7b54450.md) · *ft*
+- [Four million Britons yet to file their tax return](6fdca813-1e08-467f-9394-4dec4191aa4c.md) · *ft*
+- [Attacks on UAE raise stakes in Yemen’s seven-year war](493f997e-6e85-4fbd-83b1-f580061a508e.md) · *ft*
+- [Should I sell my house without an agent?](48ae6051-26ae-4f0a-8a29-f62724b1912e.md) · *ft*
+- [The true flaw of driverless cars isn’t the tech](189f75e7-da81-4f96-bbfc-4b3f7f6b1f2a.md) · *ft*
 - [Music composed in the Nazi camps that still longs to be heard](f241e6a9-398b-4565-bf33-599c9e8eaf16.md) · *ft*
 - [The Big Dip](f48c1f76-bf83-4a4f-bd28-de75de09225a.md) · *ft*
 - [Citadel Securities: how the Wall Street outsider became ‘the Amazon of financial markets’](d4202685-9ef4-484f-a3f3-a7c731418935.md) · *ft*
+- [A day in New York with five-star hotelier James McBride](7e9e31f6-dfb6-444e-b0f5-20ee09284c3c.md) · *ft*
 - [Unilever wanted a mega-deal. It got Nelson Peltz instead](f94733f5-2f18-4b1b-87a2-05f36ae481f1.md) · *ft*
+- [Second supply chain ETF debuts in China despite Omicron lockdowns](a1d706c6-e6c9-4b60-89cd-ebf1f0c24a1d.md) · *markets*
+- [Australian Open backtracks on Peng Shuai T-shirt ban after ejecting spectators](bcf74939-ecd3-45af-aa4b-b2369d2a8726.md) · *ft*
 - [Episode 79](3294460e-93a0-4831-bdb5-f8a521857a56.md) · *ft*
 - [EU treads carefully on Ukraine invasion threat](87fad198-902a-4cec-8e78-21f333277de4.md) · *ft*
 - [The storm at the centre of the calm](87093f2e-8653-4071-8499-93a776150fc3.md) · *unhedged* (markets, equities)
 - [Lower public borrowing gives Sunak room to stall national insurance rise](7e4b9e78-1ea0-4966-9e94-929fa100085c.md) · *ft*
 - [China launches internet ‘purification’ campaign for lunar new year](285059f7-3f0e-4083-b01f-02e48eccff88.md) · *technology*
+- [Rio Tinto to push ahead with Mongolian copper project](1a926157-74e7-4422-87f7-5e0445c6ee0e.md) · *markets*
 - [Legal aid needs more than a sticking plaster](daa5085e-4fd7-4459-9f83-01761dd8aca0.md) · *ft-view*
 - [Temasek buys UK testing group Element in $7bn deal](cb193ec1-fc47-46c6-87bf-8917194670c2.md) · *markets*
 - [Police to investigate Downing Street lockdown parties](8f849ae3-d8d0-4460-bf1e-43a35acb2ec1.md) · *ft*
 - [Royal Mail to axe 700 jobs in overhaul that will hit profits](2f5f256b-8047-428a-a3e3-ed6f41f40f2f.md) · *ft*
 - [The blossoming of Japanese plum wine](eafefba0-ab9d-41f5-8c04-df40419dc63a.md) · *ft*
+- [Former Farc captive runs for Colombian presidency](16200884-9854-4b98-a48d-0388f53218ac.md) · *ft*
 - [Episode 80](f91eb5be-35af-4f51-9416-bf8721d18096.md) · *ft*
 - [BioNTech/Pfizer start clinical trial of Omicron vaccine](660a8d64-7e60-45fc-8fa9-fd59f543f815.md) · *ft*
 - [Shale’s last chance to win back Wall Street](1091740e-36b7-424b-adf9-edff9a608d0f.md) · *markets*
 - [Chesapeake rebuilds on US shale patch with $2.6bn gas deal](25552b7f-cbd0-46f5-8ca5-dd4e67b420fe.md) · *markets*
+- [Brazilian fintech Creditas hits $4.8bn valuation after funding round](39e49e6d-b4bb-4dab-826e-04d4f5abcff3.md) · *markets* (technology)
+- [How the World Really Works by Vaclav Smil — what powers our economies](71072c77-53b3-4efd-92ae-c92dc02f09ad.md) · *ft*
 - [All digital creations are NFTs. We just don’t know it yet.](f4531e92-0842-4bcc-9879-04c71d44d83c.md) · *alphaville* (markets)
 - [Leon Black says former Apollo protégé conspiring to ‘destroy’ him](395f2bf1-99d1-4104-baeb-90d55e168142.md) · *ft*
 - [Google changes course on cookies plans following advertising industry backlash](69b0fdac-1f26-4b10-be25-4efa1aadaf09.md) · *technology*
 - [How the Ukraine question divides the American right](c270449b-d467-4f3e-b923-207149c10c2f.md) · *ft*
+- [An East London night school that built an artistic movement](75a35b66-07df-4159-9348-a4af518dacd1.md) · *ft*
 - [What on earth happened on Monday?](f48f8398-1f81-4860-9a7f-aa1d38b409d2.md) · *alphaville* (markets, equities)
+- [Israeli panel recommends fourth Covid vaccine dose for all adults](8fa9fb5e-8aa8-40c0-a889-99d16e179644.md) · *ft*
 - [Incoming chair of UK accounting watchdog commits to shake-up within months](c5342cbb-5c88-4a69-8054-2a5df07f14da.md) · *markets*
+- [Covid-related absences in English schools reach record high for academic year](a31767f9-4e5a-4efa-b3e5-2b37663144f8.md) · *ft*
 - [Europe must get serious about renovating homes to ease energy crisis](a0dab19e-1b76-49fa-90aa-4973c7ba7341.md) · *markets*
 - [Russia: invasion would wreak havoc on economy, as well as Ukraine](65115f98-5b02-45b1-a5cf-d4ab4006ac0c.md) · *lex*
 - [Unilever: ice cream split is the cherry on top of lacklustre management reshuffle](6f9a49ec-4dcf-4510-b8ad-9e714ddeaaa0.md) · *lex*
 - [GE revenue misses expectations as tangled supply chains take toll](eecc277f-20d8-4d4a-b2e7-ffc964f456ac.md) · *ft*
 - [Gaps in probation support raise risk of reoffending, say watchdogs](044e1441-9924-4443-aff0-f710e6c2ace0.md) · *ft*
 - [You call that a party, Boris Johnson?](8d0a3251-d356-4e7a-b880-ea5ff5fe5be7.md) · *ft*
+- [11 of the best fleeces and outdoor jackets](9cfb8e07-5195-44cc-b3de-69f5871ea107.md) · *ft*
+- [US and EU close in on agreeing Russian financial sanctions over Ukraine](475d6954-ea9b-4ad4-a884-a4afb38cfc14.md) · *ft*
 - [Wolseley owner Corbin & King forced into administration](e1438dcf-c18f-4e8f-b4f4-f1778687e1c9.md) · *ft*
+- [Martin Gilbert’s AssetCo agrees its biggest takeover](b836d827-fb74-469f-9b51-934ac9ceea28.md) · *markets*
 - [The winding road to global recovery is through a thicket of risks](f681bdeb-f93a-4ec4-8356-77caf70f1c28.md) · *martin-wolf*
 - [Vladimir Putin to meet Italian CEOs about ‘expanding ties’ amid Ukraine tensions](e43a2328-48cb-474e-9ac1-5fac78ad0c55.md) · *ft*
 - [Why a spat with staff is the wrong battle for City watchdog](8840e3f6-5bc3-4f34-aa23-a570ac7741b8.md) · *markets*
 - [Boris Johnson’s strange constitutional predicament](1b8c0d64-7947-4869-9adf-afd456777292.md) · *ft*
+- [Joe Biden can still reboot his presidency](61914024-532f-47bb-9898-3537600f07ec.md) · *ft-view*
 - [US warns of fragile chip supply as inventory falls to just five days](71958118-8daa-47a7-b8a4-11608d6805f4.md) · *technology*
 - [Amex/credit cards: awesome rewards are the jokers in the pack](4f1edfe2-dbdf-49fd-8fe5-9e28320d9a59.md) · *lex*
 - [Nvidia falls flat as Arm deal flounders](eea17031-da02-4b55-ac54-e9453d4c2618.md) · *technology*
@@ -70,12 +98,15 @@
 - [Correction: Lianhe Zaobao](29978a70-ccfd-4fa5-85ce-4f9175bc0847.md) · *ft*
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](09f0bbeb-b7ec-4012-8823-525aff5cde43.md) · *ft*
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](0cdd320a-5203-4933-af32-aec677047696.md) · *ft*
+- [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](176182ef-5118-4e87-8e81-94380777b854.md) · *ft*
+- [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](19f6f860-7f91-4b32-85eb-10c9f059cf98.md) · *ft*
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](215c463d-5803-4048-b3da-3147242feff4.md) · *ft*
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](23bbfc23-000f-46d5-94c6-92643eb68c2f.md) · *ft*
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](267f3697-92bf-4170-846a-55cc0a376a69.md) · *ft*
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](2d65c9ee-ccce-4f0d-a794-42f5ec75e6a1.md) · *ft*
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](3b9f9744-45c5-4dc2-a4a0-c7d9d75418db.md) · *ft*
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](50bbfa54-087b-40ef-a8fb-2c6e162bdb8f.md) · *ft*
+- [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](5cdf00d3-ff0b-4d49-95a1-fcd5112bbbcb.md) · *ft*
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](62c5f37c-daab-4d08-986c-31fb8e51a790.md) · *ft*
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](638463de-0896-4844-83e9-3a2d67c7352f.md) · *ft*
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](6466d062-f678-4de8-b997-40a8c6a9355f.md) · *ft*
@@ -86,9 +117,11 @@
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](6f15f3f5-8a3f-41c0-a94c-c211b79b5617.md) · *ft*
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](7d79d973-9a6c-4e55-ba43-3923859ead74.md) · *ft*
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](7f05024a-afa0-433b-a79a-07a7c64140c3.md) · *ft*
+- [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](924ace55-3528-4a63-9437-eda02fe9c0b4.md) · *ft*
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](9aa28a48-af0f-4816-acdc-3319c18a8e55.md) · *ft*
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](a8928001-0ed7-4958-aa2d-c06388798c7b.md) · *ft*
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](a8bd289d-8155-4f67-967d-92b71455ea2a.md) · *ft*
+- [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](afd1fad6-4ccc-48f1-a958-1b86e52df869.md) · *ft*
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](b7dfaacd-9271-4d7f-8957-f9098a8f506b.md) · *ft*
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](be7cfb20-e0ae-456c-b12d-c1b4b63a9a17.md) · *ft*
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](beda38b0-236e-40ed-a455-ce8b3c3ac072.md) · *ft*
@@ -96,6 +129,7 @@
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](cb68932f-3f80-4477-b851-0345025b0976.md) · *ft*
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](cf990266-c54b-41b7-85cb-ac7a43f7a151.md) · *ft*
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](d802ee5f-f6c1-4aac-8371-bab8826b7d88.md) · *ft*
+- [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](da015ed6-d3a8-4e19-ab0e-7c4585b06575.md) · *ft*
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](dee2d79e-8694-4f3e-b576-6e01e8874b7b.md) · *ft*
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](e5369528-9628-4b2c-a412-ab47809d438d.md) · *ft*
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](e557beae-5320-4a86-afd1-f6c558704525.md) · *ft*
@@ -104,5 +138,6 @@
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](f1ea9320-8036-4764-85e9-f337243d8007.md) · *ft*
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](ffe5506c-1980-444d-8b84-354af7b62823.md) · *ft*
 - [Live news from January 26: Fed signals it will raise rates in March as it fights rampant inflation, Oil tops $90 for first time since 2014, Tesla warns supply chain constraints will persist in 2022](fff2143e-ebbe-4176-aaa4-1e70216160a5.md) · *ft*
+- [Is it time to put an end to working from home?](1459eb02-4fcd-4118-8ca1-1bb390ad9ee0.md) · *ft*
 - [LG battery division seeks global dominance after blockbuster IPO](6e8f490f-645e-4c7b-a371-0d396baa5695.md) · *markets* (technology)
 - [Singapore clamps down on ads for ‘highly risky’ crypto trading](60c4868b-0122-4101-ba80-7185eba9d95c.md) · *markets*

@@ -1,8 +1,10 @@
 # 2021-12-23
 
-79 articles · [December 2021](../README.md)
+89 articles · [December 2021](../README.md)
 
 - [Letter: Impact giving is for shrewd donors, not for Scrooges](f836a5ee-26df-4d71-bc87-a96c545ee849.md) · *ft*
+- [Letter: Use furlough as template for universal basic income](88f9cc4c-1691-4193-94ef-ff3a13d648a6.md) · *ft*
+- [Letter: A professor’s outstanding work is acknowledged](5c86bd82-7bc0-412e-9713-abfb2cff1e65.md) · *ft*
 - [Letter: Chilean democracy needs Boric to succeed](7a291e14-0e60-46c9-8310-249a5aafc625.md) · *ft*
 - [FT Crossword: Number 16,976](649d624d-34ec-469f-8c42-6d0afc4b66e3.md) · *ft*
 - [Letter: Give the last word to a career criminal](02102545-0938-4b9b-ac95-c390bc229cce.md) · *ft*
@@ -16,12 +18,15 @@
 - [Letter: America’s decline has been wrongly predicted before](d7ab2f94-464b-4176-98b1-9064cd589b8d.md) · *ft*
 - [Shake-up of UK motor and home insurance promises £4bn in savings](e9530b70-c0b1-44f2-a08d-9dcedba9e266.md) · *ft*
 - [Do not write off London’s IPO market as a lost cause](24ae0c8d-2d1e-443f-a6ce-184df1b88908.md) · *markets* (technology)
+- [Mark Cavendish: how to get the best from winter cycling](6ebbd822-59a7-4696-9119-11ad4a209e9b.md) · *ft*
 - [Gideon and his team review 2021](3b1de6c8-1682-4ccc-9126-d8c8ab983c6f.md) · *martin-wolf* (gillian-tett)
 - [Who made up the metaverse?](d509aa49-3980-4916-a9f6-be34c184edcc.md) · *markets* (equities, technology)
+- [Who made up the Metaverse?](693b3337-ce80-4150-866a-01e1c3730fad.md) · *ft*
 - [Moscow Diary: What the success of a US soap says about modern Russia](6e00aada-73d7-413b-99d8-445ea225a49e.md) · *ft*
 - [Business appears complacent about US democratic stability](2e1d032a-4a21-4814-9b73-126dd5d054a6.md) · *ft*
 - [Top tips from a master of the UK M&A game](97b57ea6-d513-41aa-9607-cb761e0da4c2.md) · *ft*
 - [Further reading](4263de11-b24b-4de0-9fdb-6ac245a5a925.md) · *alphaville* (markets)
+- [Christmas illuminates our need for hope in troubled times](c0196b01-757d-416d-8be7-75e11c144d90.md) · *ft*
 - [Brazil: Bolsonaro embraces the politics he once vowed to abolish](324df26b-eac0-468b-b738-9258f5d82aa5.md) · *ft*
 - [Turks wary of ‘Erdogan dollars’ despite hard sell](f6c3f33f-356c-47b8-8156-5fe07ffe6237.md) · *ft*
 - [Big Tech split leads to demise of Internet Association](d484d31a-cc16-4edc-9c21-88ce971451d2.md) · *technology*
@@ -34,9 +39,13 @@
 - [Gideon and his team review 2021](03234d8d-0548-4e84-b7c9-5ed87b2b7a57.md) · *martin-wolf* (gillian-tett)
 - [Non-transparent ETFs face up to first big tax test](ecae6944-bb3c-4280-b16d-91d169e7623f.md) · *markets*
 - [‘The Art of Conversation’ by Kristen Radtke — an FT illustrated story](54298c44-7fdf-4f4d-9749-8d456f38179d.md) · *ft*
+- [Hong Kong university removes ‘Pillar of Shame’ Tiananmen memorial](84b573fe-2b53-43c8-9871-0ba430ddba01.md) · *ft*
 - [China locks down 13m to contain Covid outbreak ahead of Winter Olympics](e202b954-4461-4413-9ba3-ebd5de50c098.md) · *ft*
+- [Claire Foy brings complexity to a disgraced duchess in A Very British Scandal](ad0bf70d-b081-49c8-a813-62c03dcb10b9.md) · *ft*
+- [Makaya McCraven: Deciphering the Message — ambiguous moods](a28117ec-f264-409e-9d0c-9a0a3973fb37.md) · *ft*
 - [One Night In Pelican: Afro Modern Dreams 1974-77 — homage to Soweto jazz](c571d3ca-ae47-4861-b89c-226a4994ff2f.md) · *ft*
 - [Christiane Karg: Licht der Welt (A Christmas Promenade) — gentle and sweet-toothed](5d213370-ebc3-4375-af09-90ecce8aa3c7.md) · *ft*
+- [Tencent divests $16bn of JD.com in first move to unwind portfolio](64beca53-6359-411f-9c23-138c81ba6ef0.md) · *markets* (equities, technology)
 - [US stocks close at a record high as Omicron fears abate](74c7bed2-c9af-42bb-937c-3add4843dbdf.md) · *markets* (equities)
 - [Flutter gambles on Italian growth](5f22b72d-6d41-4bb3-8c62-454a639ec368.md) · *ft*
 - [China merges 3 rare earths miners to strengthen dominance of sector](4dc538e8-c53e-41df-82e3-b70a1c5bae0c.md) · *markets*
@@ -50,6 +59,7 @@
 - [AstraZeneca booster raises antibodies against Omicron less than Pfizer, study shows](55b7bdc6-5bd3-41b6-8d01-91e2f92cff4c.md) · *ft*
 - [Mario Draghi and Emmanuel Macron: The EU’s fiscal rules must be reformed](ecbdd1ad-fcb0-4908-a29a-5a3e14185966.md) · *ft*
 - [Quentin Blake: The Drawing of My Life — charming portrait of a prolific illustrator](0e9ad241-b2fd-43f4-998c-e4ef416c0906.md) · *ft*
+- [Third Point fund chair quits after ‘personal threats’ in escalating activist spat](8682da7c-079f-44fd-a505-b9dab8629257.md) · *ft*
 - [Billionaire businessman targets UK listing for ‘caviar of iron ore’ project](892d78fd-a255-4d92-951c-d384b77d0742.md) · *markets*
 - [Person of Interest 2021: The Longlist](0913ed01-e185-4e59-85ae-560cf9aa7e02.md) · *alphaville*
 - [Around the World in 80 Days — a welcome escape from travel bans](c9d41191-ad37-4dce-a45a-3af9f9352bf1.md) · *ft*

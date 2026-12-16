@@ -1,6 +1,6 @@
 # 2022-01-13
 
-151 articles · [January 2022](../README.md)
+153 articles · [January 2022](../README.md)
 
 - [Letter: Britain must encourage more affordable housing](4a98991f-b312-4d79-bbbf-75a458f08c0d.md) · *ft*
 - [Letter: Logically, pension funds ought to favour equities](14ac5d27-7f4d-46d1-9942-c7dc83c20eff.md) · *ft*
@@ -12,6 +12,7 @@
 - [Letter: An auditor’s main responsibility is to investors and lenders](d02b5913-ea0b-4df6-b9cc-ae25a0590c85.md) · *ft*
 - [MPs attack regulators for turning ‘blind eye’ to sewage pollution](92c869bf-8fe2-4430-abb3-fd0cd2d26a6c.md) · *ft*
 - [House of Lords warns Bank of England on risks of state-backed digital currency](24dce837-4caf-4f29-b0e4-d50ad6352f38.md) · *markets*
+- [Blackstone nears $6.5bn deal to buy James Packer’s Crown casino group](b3c7ad7c-30fb-43d8-96ea-955c0b4d2acc.md) · *markets*
 - [China GDP: five things to watch ahead of Xi’s push for a third term](98f76294-dbb4-4567-9c77-32f447dd03c5.md) · *ft*
 - [Messaging apps: Signal’s experiment with anonymous payments could stymie future endeavours](52b18524-f2e7-414d-8ddf-f2d121299aa8.md) · *markets* (lex, technology)
 - [Letter: China’s revanchist claims on its southern neighbour](4d313322-4627-4eba-8460-9d4a0e46433a.md) · *ft*
@@ -152,4 +153,5 @@
 - [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](b0900009-04e9-4d70-90ae-a1a7422d3425.md) · *ft*
 - [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](c3671b20-eb5a-442b-9796-0741c7a26597.md) · *ft*
 - [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](d4953f06-a609-4613-8fd4-fe74483704ad.md) · *ft*
+- [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](d961c659-a514-48d9-9901-2ecabb0f6027.md) · *ft*
 - [Live news from January 14: Downing Street apologises to Buckingham Palace over parties, US retail sales fall by most in 10 months, Ukraine says government websites hit by ‘massive cyber attack’](fcf7b424-b5fb-4e83-9232-d35c4b34f3a0.md) · *ft*

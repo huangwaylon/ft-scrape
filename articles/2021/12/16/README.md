@@ -1,6 +1,6 @@
 # 2021-12-16
 
-150 articles · [December 2021](../README.md)
+155 articles · [December 2021](../README.md)
 
 - [Letter: Open-door immigration is at odds with welfare states](4dd1423b-7d36-4f83-b7ae-8ebff62d6d3a.md) · *ft*
 - [Letter: NatWest scandal prompts a high street nostalgia](5f7125c9-4d9e-4c5a-82c9-001a40e2d701.md) · *ft*
@@ -21,6 +21,8 @@
 - [The Fed expects three interest rate rises for next year](074d0112-321e-4814-a8e1-c98a709f81af.md) · *ft*
 - [The underside of globalisation](41cc406b-7582-48aa-b56f-9b36af5f3596.md) · *ft*
 - [Goldman Sachs orders New York bankers to cancel parties](d055d4da-d85f-41a0-b63f-e7b20d623008.md) · *ft*
+- [Climate change: opportunities and risks for investors](62106673-8677-4b37-9e9f-b294a986bf3f.md) · *ft*
+- [US borrowers breach loan limit guidance at record pace](67b625e7-87ab-478e-aca1-995f150e6b9c.md) · *markets*
 - [‘Silicon Saxony’ aims to be EU chipmaking hub](75841b94-196e-466f-ad1b-72d3809c33fc.md) · *technology*
 - [Uefa picks US bank to lead €7bn football financing package](25a79b68-ba14-466a-bffd-fcda2a1103a7.md) · *ft*
 - [Hiden — Japanese Curry Lab, London: ‘A chef of incomprehensible intensity’ — restaurant review](08f888c1-ba21-4f77-91d7-c1a24f2bdb8a.md) · *ft*
@@ -134,8 +136,11 @@
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](5e813077-d5e8-4766-af28-cab471918f67.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](6f979200-23a8-42d3-a053-58c028aa14f0.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](85677be3-27d2-4b2f-969d-9e63b278ce69.md) · *ft*
+- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](856f0dcc-a2c8-4437-8aef-e4a95203ba92.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](9502b861-4ac7-4420-a0b7-65a6c3b44199.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](9edf18ad-fb67-4ea1-b59e-11aa65d4060e.md) · *ft*
+- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](a297d1e0-afb5-4a94-a8ef-e15150a86546.md) · *ft*
+- [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](a49955ac-75ae-42d2-9899-5bc215caf5f3.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](a8bfb347-5ad1-4eb2-8842-8846730154ee.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](b1ffbba6-979a-4dd8-850c-d7e4b5c27cca.md) · *ft*
 - [Live news from December 17: Turkey suspends stock trading, France makes vaccination compulsory for restaurants and bars, New York reports record daily rise in Covid cases](bee25893-fddb-4a77-b84e-f2ba073f8203.md) · *ft*

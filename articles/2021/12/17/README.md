@@ -1,17 +1,19 @@
 # 2021-12-17
 
-159 articles · [December 2021](../README.md)
+166 articles · [December 2021](../README.md)
 
 - [Letter: Buzzwords won’t deliver results for Green party](3383d950-d22c-48f5-8e51-00eaba0e0af9.md) · *ft*
 - [Letter: Innovative ideas are needed on immigration](22448837-8e6b-428c-8fc0-99572a85c3f6.md) · *ft*
 - [Letter: Metaverse gives the body politic a makeover](b4650124-f89e-4a56-8c9a-d8e9a8a67358.md) · *ft*
 - [Letter: Don’t make Modi a scapegoat for India’s ills](9b389fcb-05df-4174-97da-9c3be24de938.md) · *ft*
+- [FT Crossword: Number 16,971](a129a8a2-5f17-4422-9a1e-9f40a90a3a4f.md) · *ft*
 - [Letter: Pronouns can get lost in translation on the street](01d5c6d8-40a1-4643-863a-66c3f98a7c75.md) · *ft*
 - [Letter: Democracies have more heart than dictatorships](afccf9e0-d030-4286-88ba-a800e7a11aa2.md) · *ft*
 - [Correction: Altice](c27e4f11-6cc1-48a7-ab22-c918fc3e3606.md) · *ft*
 - [Letter: ‘Libertarian’ Tories are at least well informed](519ff8a6-1fa3-4a57-a16c-ea7efc2c1052.md) · *ft*
 - [Repeats account for almost a third of BBC One output, watchdog finds](25db91b9-2d9a-4bc7-8e31-2861a5566d78.md) · *ft*
 - [Credit Suisse executive tied to Greensill funds in talks over exit](4e1dd3a9-8765-4afc-8d15-72fd353a5446.md) · *ft*
+- [KPMG among businesses backing Hong Kong’s ‘patriots’ election](7ca089b2-5717-4bb8-945f-e68820371527.md) · *ft*
 - [Public advised to distance as Omicron variant thrives](7c4dad4e-45e0-457c-886d-5d52a5d4fe74.md) · *ft*
 - [Biden says it may take ‘weeks’ to pass $1.75tn Build Back Better bill](d4255e48-2ab1-4f4f-a33a-c56f92973e31.md) · *ft*
 - [Oracle nears deal to buy health IT company Cerner for $30bn](9bf80646-fdfb-44ff-ab51-7a4236091afa.md) · *technology*
@@ -40,6 +42,7 @@
 - [Psychological mind games dominate in The Girl Before on BBC1](0432f7c8-48c4-414f-b7ac-f494a0f19fa4.md) · *ft*
 - [Palantir to reshore all UK data processing from US before regulatory ‘tsunami’ hits](76fa6a3f-a818-4e88-be14-b578ae378d7c.md) · *technology*
 - [The Bored Ape Yacht Club is more than an NFT joke](bd7c31c8-7212-4ad8-b560-0c99529091f4.md) · *markets*
+- [Letter: Solzhenitsyn provided a warning from history](a4fe8bae-b89c-4bae-ba08-d961ac362b37.md) · *ft*
 - [The next blockbuster private equity IPO](65a6274c-e4c4-4c27-a44b-de9a86c7e49b.md) · *markets*
 - [Makhtar Diop: Africa’s path to funding sustainable development](e9407352-156d-482a-92e7-33ee865aaec5.md) · *markets*
 - [Refugees in Kenya bank on their future](612c5981-6432-478b-9e72-454ba80cee6b.md) · *ft*
@@ -71,6 +74,8 @@
 - [HSBC fined £64m for failures on anti-money laundering](304f7abb-981d-47c1-bf89-4168597b9443.md) · *markets*
 - [Power generation from coal set to hit record level](ab8933bc-84f3-43dc-b5ef-cd259ef77a11.md) · *markets*
 - [HSBC fined £64m for anti-money laundering failings](b41bd1ca-3c24-4e26-94a1-8d78cc8a1ef1.md) · *ft*
+- [Global stocks fall at end of week dominated by monetary policy](8ebb04c7-bb58-445a-b171-3a1bccdb9a06.md) · *markets* (equities)
+- [Hyundai overhauls management in electric vehicle push](99ce801f-c7cb-49b0-b068-40f8dab418d5.md) · *ft*
 - [Soak up the hot springs in Nozawa Onsen](c7ac5bee-89b4-43e6-b6af-5819dd2a0284.md) · *ft*
 - [Padma Lakshmi on the pleasures of a first edition](6e74edd0-e1e8-4627-99db-de5c4bd0e966.md) · *ft*
 - [Paula Rego: ‘Does art offer the best revenge? It’s the only method I’ve found’](e3315ff0-eca7-469f-9c68-54be3b384497.md) · *ft*
@@ -136,6 +141,7 @@
 - [Investors’ Chronicle: Begbies Traynor, RWS, Currys](631f18c4-caa9-444e-b204-596bf5b52d2f.md) · *ft*
 - [Big Yellow chair’s wife sells £2.9m stake](2fc2ddf7-2d2c-4fe2-9a2e-b8f6c9dc243f.md) · *ft*
 - [TotalEnergies and Shell among winners in Brazil oil auction](728ebfb6-3502-4512-962c-94597e6a390c.md) · *markets*
+- [Central banks get serious on inflation](aefa2e83-865a-4d08-bb07-445e35969af3.md) · *ft*
 - [Michael Nesmith, musician and songwriter, 1942-2021](9406415f-dc97-49a1-baca-f0aec41e5893.md) · *ft*
 - [Boris Johnson’s woes threaten a vacuum of leadership](0dc61db3-dc3a-4e39-98e9-30002ec4d1d6.md) · *ft-view*
 - [JPM/WFH: devices prove divisive as remote working makes monitoring staff harder](4790a946-d57d-49a2-8529-96e737362629.md) · *markets* (lex, technology)
@@ -154,6 +160,7 @@
 - [Letter: Hot under the collar while shopping for a sweater](f7c0b599-ff76-48cb-8fe7-4cfad07ff191.md) · *ft*
 - [Letter: A woman who loved and lost in Regency England](3bff3f75-aead-40f9-b489-23ff48b3682d.md) · *ft*
 - [Letter: Skilled manual jobs remain at the cutting edge](e82f5bbb-29e5-4988-b527-cfdceb3ee9ac.md) · *ft*
+- [Letter: Marriage can be the path to self-actualisation](91e9e160-a5fb-495e-a2bd-b331b27afddc.md) · *ft*
 - [Letter: Ferry’s song wasn’t such a foolish thing after all](e17bb733-326d-4cf3-b6c6-5509a4ae7aee.md) · *ft*
 - [Letter: When scientific progress comes at an ecological cost](ef9dc34e-30c3-4999-9510-8195d52b38b5.md) · *ft*
 - [Letter: Evergrande blows away cosy assumptions about risk pricing](553b95cd-37fe-4b60-a58b-db7d82e25c29.md) · *ft*

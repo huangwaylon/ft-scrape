@@ -1,6 +1,6 @@
 # 2022-01-07
 
-129 articles · [January 2022](../README.md)
+133 articles · [January 2022](../README.md)
 
 - [Letter: Funding the NHS ensures the health of the economy](811578af-c1fb-4f7b-a6b1-fe1af188ff0d.md) · *ft*
 - [Letter: Politicians will be punished for pandemic parochialism](8a31b3fb-5a7b-4f8c-a92e-ca0c481726f7.md) · *ft*
@@ -11,6 +11,7 @@
 - [Schools in England ‘teetering on edge’ from Covid-related absences](edc57680-c9f0-4103-a98a-de297e5ef2e4.md) · *ft*
 - [Pay gap between UK workers and executives narrows](8fafcf95-f443-4e97-a56f-9e1ef6b24bc3.md) · *ft*
 - [Military deployed in London hospitals to ease Covid-19 staff shortages](25b33b31-f2ec-489d-9de5-33bfd58a8ea5.md) · *ft*
+- [Masks mandatory in UK schools](a1f83568-0f87-4d5b-aa03-b02edcc4acc8.md) · *ft*
 - [The skimpy crop-tops that are infuriating Thai authorities](701eb617-b5d7-4be1-9c9a-b4cd96b94db2.md) · *ft*
 - [Letter: Why Putin and Xi’s threats echo Auden’s foreboding](d18d875e-daa8-47aa-a4cf-485b9133efb5.md) · *ft*
 - [Letter: Auditors should recall a Chinese sage’s advice](7c2662fc-e221-463b-bae4-90b9fbef1d99.md) · *ft*
@@ -49,6 +50,7 @@
 - [Shell to proceed with share buybacks as higher gas prices boost trading](53d26b4a-a994-4f42-8f37-7a0655cb9b36.md) · *markets* (equities)
 - [US Treasuries and tech shares fall after strong jobs report](187161ca-d173-46bc-9fba-2a06f9dd1dfc.md) · *markets* (equities)
 - [Chris Rokos: the trader receiving $1bn ‘benefit of the doubt’ after big losses](f44710d0-2ee0-4df2-8927-7abcec5b5954.md) · *markets*
+- [The best new spas for 2022](a510fe9b-d0fe-435e-8f35-6178da0e9838.md) · *ft*
 - [The joy of New Mexico’s geothermal waters](0100ac44-64f0-49e1-a7ae-55b81050220b.md) · *ft*
 - [Sportswear with flexible interest](0bb908a7-f9e1-4d54-ba7e-5889d604537a.md) · *ft*
 - [Departing Andreessen partner seeks to raise at least $900m for crypto funds](e08066ee-8dfc-4899-afc4-3885d85fa348.md) · *markets* (technology)
@@ -61,6 +63,7 @@
 - [Turkey spent at least $7.3bn propping up lira in December](0fb17405-4b34-445c-ac90-8522f2c2d2d3.md) · *markets*
 - [Aston Martin chair denies he is looking for a new chief executive](10960aad-585d-448e-976a-e206656e6808.md) · *ft*
 - [FT Weekend Quiz solutions](124c87f8-ee31-401c-b47c-e139d305afd8.md) · *ft*
+- [Why brilliant art gets me through the long British winter](a8817466-a0f8-475c-885f-7aeca3e74a5c.md) · *ft*
 - [FT Weekend Quiz: ‘Strictly Come Dancing’, Evelyn Waugh and Dr Frank-N-Furter](c4794988-2ff6-42ac-b30e-8889a5bbf412.md) · *ft*
 - [South Africa offers clues to life after Omicron](b0cd9239-f2df-4afc-912f-b3f87fc676ff.md) · *ft*
 - [The triffid’s day has come: designing with invasive plants](44be0d38-050f-4255-afc1-3d123b5b5d45.md) · *ft*
@@ -98,6 +101,7 @@
 - [Djokovic’s unforced error on vaccinations](6a2f9240-0b0c-4342-b404-a79d5f9c8f38.md) · *ft-view*
 - [How to Spend It in... Bregenzerwald](24f91311-8f48-4948-ba91-95ef0711c7cd.md) · *ft*
 - [A bravura badger panto for New Year](cde55f69-f06d-4bd4-8240-a3b0f2ade238.md) · *ft*
+- [Middle England plays its part in countering Omicron](99e61948-01c5-43e5-b626-64c32b9a2778.md) · *ft*
 - [Sidney Poitier, actor, 1927-2022](35039c29-b244-447f-9a7d-4f876f374ce6.md) · *ft*
 - [PageGroup chief sells half of his shares](8ad9de31-2c58-487b-a1de-87dfcd5c40e9.md) · *ft*
 - [Investors’ Chronicle: Rolls-Royce, SigmaRoc, Capita](74d3f81c-e980-41c8-9403-eda005486aea.md) · *ft*

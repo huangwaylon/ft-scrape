@@ -1,8 +1,9 @@
 # 2022-01-26
 
-124 articles · [January 2022](../README.md)
+156 articles · [January 2022](../README.md)
 
 - [Letter: The figure missing in EU gas market analysis](64b577c2-7813-427b-add2-fc860cff1e86.md) · *ft*
+- [Letter: Putin’s ‘near-abroad’ is akin to US Monroe Doctrine](30752f03-fb1f-4230-a6fa-5b59b2959489.md) · *ft*
 - [Letter: Applying Pynchon’s logic to long-term interest rates](294d53b6-93ab-4b3e-bfcc-e4c893d796c5.md) · *ft*
 - [FT Crossword: Number 17,002](a8f7491a-650f-4b7c-9ef9-913386448ee4.md) · *ft*
 - [Letter: Why BBC licence fee freeze feels like political revenge](777ef60c-a64c-4220-9f11-b61edcb61fed.md) · *ft*
@@ -12,6 +13,7 @@
 - [South Korean crypto exchange plans ‘eco-friendly’ NFTs for K-pop fans](bb8c5995-c6d7-43c5-a12e-381901be2a31.md) · *markets*
 - [Microsoft: Activision mega-deal sidelined by strong earnings](0426be41-c8ea-43d5-a0bb-a152ceb260fa.md) · *lex* (technology)
 - [Australia Day opens wounds over treatment of indigenous groups](d6565b37-a74e-428b-a412-7d93838f0a45.md) · *ft*
+- [Letter: Suburban sprawl is ruining a ‘green and pleasant land’](b0a72569-d0c3-454c-ba20-a24950e4fa33.md) · *ft*
 - [Letter: Is neutral postwar Austria a model for Ukraine?](f1ffea73-1b2a-407c-9b23-c7a65a79a4f0.md) · *ft*
 - [Britons develop appreciation of vital role of truckers during pandemic](a31d113f-9b5d-41c3-9259-e4527f5be35f.md) · *ft*
 - [How do I become a non-executive director?](642cc2e5-c04c-4075-9978-03eb6eb44fca.md) · *ft*
@@ -25,6 +27,7 @@
 - [Amazon abandons influence campaign designed to attract staff](90b9a68b-807a-4053-8573-4ceab42909a6.md) · *technology*
 - [Flavio Toxvaerd: ‘We can’t tackle Covid unless economists and epidemiologists talk to each other’](04a77140-81d8-43f7-98db-d9785450b7dd.md) · *ft*
 - [Far-right party’s poll gains show Portugal not immune to populism](07bf67e8-7f23-48f1-ae1e-b7841aab72f0.md) · *ft*
+- [Omicron exposes fragile state of health system in Mexico](cc974bbd-dc93-4330-8676-5207d612a871.md) · *ft*
 - [Shiny storage — the Boijmans Depot and the future of museum archives](05c351f6-0f35-40d2-baae-c2341aef7cff.md) · *ft*
 - [The banker, the Porsche deal and the Deutsche Bank investigation](12dcace4-13a0-4b2d-8831-74d77fa46a94.md) · *ft*
 - [Jennifer Packer at the Whitney in New York — paintings both decorative and deep](337a55ee-3982-4816-920e-e362fde0f3ad.md) · *ft*
@@ -32,11 +35,14 @@
 - [Hedge fund short sellers take aim at green energy stocks](05d218ea-982b-4e95-add1-26550316b2f0.md) · *markets* (equities)
 - [Why are men burning their overalls?](4b4a2865-5160-4978-8612-d5cb53248056.md) · *ft*
 - [Switzerland’s crypto valley looks past cold market winds](b827f5c4-1278-4e36-8c5e-e450a325c16f.md) · *markets*
+- [Citi plans £100m revamp of Canary Wharf tower](7d1be767-0121-45aa-8f94-b3a04ea3c4d0.md) · *ft*
 - [JPMorgan to start converting $9bn in mutual funds to ETFs in April](1bc5829f-cc94-4342-982e-35a8ed0401ca.md) · *markets*
 - [Poland lashes out at Germany over Ukraine weapons sales](9b03da17-60f6-43af-be5b-5eac5a057933.md) · *ft*
 - [Episode 82](7eaf15e7-acb5-46f9-96b7-2b8371cfe3d6.md) · *ft*
+- [The Draghi dilemma](523a68c2-66d6-4b88-90c6-4098e464f82a.md) · *ft*
 - [Meanwhile, in Ukraine](ffb2e754-b9ae-4018-8173-168bc37cf1e6.md) · *unhedged* (markets, equities)
 - [Xi Jinping meets Olympics chief for Covid containment talks ahead of Winter Games](9f6fc66d-3efd-4465-84ba-f058b6ea9d43.md) · *ft*
+- [Vestas warns of further turbulence for wind turbine makers](b4914304-12c5-4fbd-90ba-455d838688d3.md) · *ft*
 - [China’s chip self-sufficiency ambitions suffer a big blow](76e88f0e-8417-45e1-adb5-e2b23a794d2a.md) · *technology*
 - [Wizz Air warns of more losses before summer rebound](8492366e-47e3-4965-9ed8-5a950e3596ff.md) · *ft*
 - [Boris Johnson vows he will not quit as he awaits ‘partygate’ report](1e625e52-224f-46fa-8bf9-4a12ea2394b1.md) · *ft*
@@ -53,11 +59,16 @@
 - [Episode 83](939475ec-9864-469e-be55-1aef732913c2.md) · *ft*
 - [Glencore backed Viterra to acquire US grain trader Gavilon for $1.1bn](042373fd-6a1a-4003-93a9-02c91ac8719a.md) · *markets*
 - [Asset owners push the pace to reach net zero](8db2356e-b5fd-4ccc-9d1a-ce5301e3db1c.md) · *markets*
+- [FT readers respond: why is it still considered OK to be ageist?](e53ba650-5b1d-412e-95c0-b1ff001a19c4.md) · *ft*
+- [How to make the most of herbs: three delicious recipes from Ravinder Bhogal](1f9a7c29-8933-4f29-85fd-3bb43901b055.md) · *ft*
 - [US stocks and the market regime change](d28055a6-3538-4b73-9a1e-cf078c62b416.md) · *markets* (equities, technology)
+- [The Lex Newsletter: Nissan seeks EV niche in trickle-charging Japan](c38dc205-11f6-47b5-99f8-43061718f4ae.md) · *lex*
 - [Mona — wry shenanigans at a Swedish literary gathering](042a72ab-783e-4b19-8741-6a915c638686.md) · *ft*
 - [Emerging markets must ‘make haste slowly’ on CBDCs](4c6b43d7-dbb5-4735-9d4e-a6ae72f7add6.md) · *markets*
 - [Lindt: time for Swiss chocolatier to raise the bar](1f148009-5787-46a3-893e-d4b76c19e738.md) · *lex*
+- [El Risitas: the bear-market harbinger cometh](6136b589-41e7-450b-b443-18113d785e2c.md) · *alphaville* (markets, equities, technology)
 - [Episode 84](57797533-bfa0-4050-a1fc-9569a0a8b4d6.md) · *ft*
+- [Mike Lynch loses latest legal fight against US extradition](27e0c100-dd15-4686-8a9c-d5e881112779.md) · *technology*
 - [Bill & Melinda Gates Foundation plans massive giving expansion](45bb12a7-24ee-4f6e-b839-aafb9e46500d.md) · *ft*
 - [Vestas/hedge funds: only ESG sceptics have tailwinds short term](69e96499-dbc7-4066-b03b-a970f6767b45.md) · *lex*
 - [The EU’s missteps in Ukraine show the limits of trade as foreign policy](a0cf231c-bd58-42c5-9774-5f19d87d0afd.md) · *ft*
@@ -69,11 +80,13 @@
 - [WarnerMedia beats Netflix on new US subscribers in fourth quarter](05770d6b-6a01-4884-addd-b5336e7b44cc.md) · *technology*
 - [Sundance Film Festival — star turns for Emma Thompson, John Boyega and Sigourney Weaver](f41bb66f-f77d-4b20-a0ae-fb1ce3e12d07.md) · *ft*
 - [The future of war](2e50d8e2-d4dd-4200-99e7-d5bb4a5d67af.md) · *technology*
+- [Conservatives have to bring this leadership crisis to a head](a9be3fae-429c-4864-958b-4fa3d1edf2af.md) · *ft*
 - [How the politics of counting Americans got so twisted](3ff6dc02-04b6-4c6c-b2da-3e7cfb6f3a23.md) · *gillian-tett*
 - [The plight of the UK’s first-time buyers](0ed7043b-7f92-42cb-9e6c-41701a07f329.md) · *ft*
 - [UK faces unintended consequences of post-Brexit financial regulation](bebc1162-55f5-4be8-af8b-4c66d422510e.md) · *markets*
 - [Putin should beware the cost of war with Ukraine](e5228fc9-6ef9-4fb8-a6ee-65b52de1c2cd.md) · *markets*
 - [LNG tanker near Russia’s Baltic territory draws scrutiny amid Ukraine crisis](646b11bc-1955-4222-9f24-92ed95490c04.md) · *markets*
+- [Deloitte introduces flexible public holidays for UK staff](fccd8799-3c8b-4d11-bcda-74428de57069.md) · *ft*
 - [Paper flowers that make the cut](906ec92b-5677-4228-a34c-90a8497432fb.md) · *ft*
 - [Self-driving cars: liabilities shift to automakers when algos are driving](05a8b7d6-225d-4db4-aaaf-62e6bd5424ee.md) · *lex* (technology)
 - [Theatre director Jamie Lloyd on Cyrano, Pinter and pythons in the pool](6e4fc7a3-58c0-4253-b6d0-4446c657ca4c.md) · *ft*
@@ -83,6 +96,8 @@
 - [Ocado deploys lightweight robots in battle with delivery start-ups](7545d1e4-4e85-46ff-9908-4f253a775b81.md) · *technology*
 - [Mattel wins back rights to ‘Frozen’ and Disney princess toys from rival Hasbro](af06256b-135c-4eb9-8cb9-9fce4a5fc038.md) · *ft*
 - [James Murdoch in talks for stake in India’s Viacom18](659568e7-ab67-4722-a80e-3fbe0a2cc45b.md) · *ft*
+- [Stephen Breyer planning to retire from US Supreme Court](f23fc3df-d92a-43c9-81d9-f0164986dbbb.md) · *ft*
+- [IMF downgrades forecasts and warns of challenges to recovery](5f72e72a-15cc-4070-bade-53e56cb4311c.md) · *martin-wolf*
 - [Fidelity accused of ‘unethical’ process for options trading approvals](818a7391-8ac6-4629-ab6b-99fbdf905bba.md) · *markets* (equities)
 - [Fresnillo shares drop 14 per cent after guidance cut](005ece9c-a8a0-4d91-bdf6-6d8ec8c0c4b7.md) · *markets*
 - [West tells Russia it is committed to keeping Nato open to new members](e3e47867-e909-4be8-a2d2-c49b7f9570ff.md) · *ft*
@@ -90,24 +105,36 @@
 - [UBS targets US millennials with Wealthfront acquisition](382aad01-ed32-4832-9e20-27b019db8918.md) · *markets*
 - [Mattel: princesses cannot guarantee a happy ending](df248d8f-e27d-4b2f-9861-bbefebf5e90c.md) · *lex*
 - [Chips fall to five days’ supply](48c44813-e5a2-4fe2-a984-8bd4ae2e0ded.md) · *technology*
+- [Western solidarity on Russia needs German support](47f27d39-480c-4793-9960-fd73a920f72d.md) · *ft-view*
 - [Italy’s business leaders talk climate change with Vladimir Putin as Ukraine crisis heats up](da18b7ef-467a-415e-ae3e-07afaf812543.md) · *ft*
 - [Only a handful of companies show they are ready for EU green rules](88e6c7b4-cd94-48de-bfaa-5b069b4428ef.md) · *markets*
 - [Israel’s NSO Group in sale talks with company run by ex-US soldiers](b4ad167b-cb3a-4e0b-a6a0-bb2608679721.md) · *technology*
 - [JPMorgan fights nuns and activists over climate disclosure proposals](70d783fd-64cd-41dc-9847-9d5dc0c8630c.md) · *ft*
+- [FirstFT: Hawkish Fed shakes investors](3bdecddc-ee73-4fba-bfe4-7a25638ef167.md) · *martin-wolf*
 - [Tesla warns of supply chain constraints as it reports record profit](29866bf3-5c8c-4c9f-9771-f0a5032f0f0e.md) · *technology*
 - [Correction: S&P 500 and Nasdaq Composite indices graphic](00dc7d1f-563e-4689-b769-7f13fead57f8.md) · *ft*
+- [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](0f30669c-b243-411f-bbff-c2f947ee24e0.md) · *ft*
+- [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](1157b5bf-3ca0-49d4-abd3-01d11171f220.md) · *ft*
+- [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](1238a5ff-6765-48cd-bb1d-a6d1dbf12459.md) · *ft*
+- [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](219d10c9-813d-4f41-9d4e-cafb86cbfae9.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](25f70637-fd62-4912-9c45-29b6d717f6d8.md) · *ft*
+- [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](3296c6fe-d0e7-42a2-a592-71a1825d08b1.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](3379f055-067d-402b-83bf-a8b3f5470f1e.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](3ea43b5a-e49e-4849-81f5-4c9a39d315cb.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](3f438472-4cc7-43ce-a8f7-5e80224f056a.md) · *ft*
+- [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](451b3c8f-7f8a-4515-bbbe-22efdc2234da.md) · *ft*
+- [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](45682ee1-f248-4466-9294-07ca78f029a0.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](4748a9a6-4788-4b19-b92f-b73a4f96aee4.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](4d4bf04e-d20c-4b87-9772-026a3077253a.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](4dfe48ee-de9a-4d4c-b873-e55f26efebb5.md) · *ft*
+- [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](5084578c-0f64-408b-89dc-2b280bfdefde.md) · *ft*
+- [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](5243d9c8-334d-4930-ac9d-aa98feadd6f8.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](53c27503-4fd9-4c57-ab36-610440a33db1.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](58d91a48-cbb7-4d50-a9a1-c6dbbbfae3a0.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](5a020f29-7018-429f-8568-aca2511136bb.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](62ffeb99-0890-43c7-801b-ed822e5475af.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](6451fcea-0544-4156-b113-44be4b14dc95.md) · *ft*
+- [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](6c1a050e-c9f0-4a74-84fc-eb254fbc133d.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](6f37ab54-a416-483c-9409-7fd8bcdfc378.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](77bd350c-84a7-43e5-88c5-70bf62b7a937.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](89178267-a2b2-49f1-bd38-2393be28557c.md) · *ft*
@@ -115,14 +142,19 @@
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](8c5955b2-7c2e-4a45-b4ed-e9359e453701.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](98bfde19-f625-49f1-9b73-e264e9cfdfed.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](9da4e7c4-6f9d-4f6b-b36b-589108a4e584.md) · *ft*
+- [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](ae203850-ef24-4351-8c78-c679d15bff9c.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](aebd26df-9e01-4d76-9b31-2ce82766399c.md) · *ft*
+- [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](c7ad686d-a181-4533-8c08-6727a1d7a5b8.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](d402d072-f19a-4f75-80c6-e6973c3137cd.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](d7d04621-f61e-4cb9-bcb1-616e6b7b9afd.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](dcd8cea1-2358-41fa-91e0-0b8e6d3c3a04.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](e0f774bf-d3f7-4b6a-bf79-c03471302c53.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](eaff3d9d-728d-4d08-8d1b-11d7b15b3e1f.md) · *ft*
+- [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](ec58dc32-a9fd-4c6b-a2c1-5a993fa25bbd.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](ee4ecadb-9f11-47c4-a71a-cabf0b061125.md) · *ft*
+- [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](ef4385d9-3742-4d08-8446-1f6f592ebdc4.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](fc4b2677-0480-4c65-9da4-6c219613962d.md) · *ft*
 - [Correction: LG Energy Solution](2d029778-5f4b-442c-9797-283c8b1b4b6c.md) · *ft*
 - [Bank of America examines relocating staff from Hong Kong to Singapore](a2f645e8-d093-4d93-94fb-23f3cb690bd7.md) · *ft*
 - [Nomura launches fund to help ‘greying’ companies find young executives](14a31253-8789-43d0-b942-d4c27b363a78.md) · *ft*
+- [Bill Ackman buys Netflix stake worth $1.1bn after stock sell-off](ba5ab83c-3a84-4544-8b7f-3158b358ef69.md) · *technology*

@@ -1,12 +1,13 @@
 # 2022-01-14
 
-126 articles · [January 2022](../README.md)
+136 articles · [January 2022](../README.md)
 
 - [FT Crossword: Number 16,992](20eaf493-f855-44ae-b722-f1bd5a582bca.md) · *ft*
 - [Letter: Court opioids ruling has read-across for gambling](bf2f8b66-ce10-40c6-928a-28a20b0a9df5.md) · *ft*
 - [Letter: Clients, not law firms, always foot the bill](0415e15c-39a1-4149-86a6-aca948d86a21.md) · *ft*
 - [Letter: Recalling the Brussels brush-off given to Ukraine](190ad178-c6ea-4646-8fa9-1212cab20128.md) · *ft*
 - [Letter: The CCP is bigger threat to Hong Kong’s hub status](8fb4888d-70e7-4a4c-a0f9-13f0db63ca79.md) · *ft*
+- [Letter: Is a free market for airlines simply pie in the sky?](5cbd1c40-1463-4a84-b37a-6afc8adc441d.md) · *ft*
 - [Letter: More power to Biden’s octogenarian elbow!](7a3fb854-bcd4-459e-ad1b-155ef1aeae71.md) · *ft*
 - [English cricket should face state funding cut over racism, say MPs](6cdcafe3-9867-4727-81d7-9eea9e8df45a.md) · *ft*
 - [Letter: Kazakh unrest shows the perils of ignoring grassroots’ voices](52a0ba77-8ea9-4958-8a83-75088edf5ec6.md) · *ft*
@@ -28,6 +29,7 @@
 - [State pension plans: pressure set to grow on UK government](7849ccac-270d-469c-b3b2-847ef12bae9f.md) · *markets*
 - [Bridgewater’s return to co-CEO model rekindles management concerns](a49554e5-13a2-4746-a9c9-d9c0d9e94f3f.md) · *ft*
 - [Bain & Co, tax and Jacob Zuma: a tale of ‘state capture’ in South Africa](b1bb5dd0-e7ce-4e15-ac48-05d2d990f6c7.md) · *ft*
+- [Negative-yielding debt total tumbles to $10tn as bond prices drop](eaa498c0-6f1c-444f-aad7-47f19b758867.md) · *markets*
 - [Her Hidden Genius — DNA’s ‘dark lady’ Rosalind Franklin brought to life](d30c5ebc-8ef9-4a37-b974-b48f29ef6585.md) · *ft*
 - [In ‘Touriste’, heroic Russians save the Central African Republic. The truth is even stranger](11ac95c4-fdd4-401f-9b50-ec3230a22737.md) · *ft*
 - [Recruiters reap benefit of UK staff shortage crisis](2db8aef6-720e-478d-9532-5da4b06c2522.md) · *ft*
@@ -53,8 +55,10 @@
 - [Fred Hersch: Breath by Breath — impressively balanced](d8978ce8-81ea-4f71-8802-f071b20491a9.md) · *ft*
 - [Australia cancels Novak Djokovic’s visa for a second time](1fc88d75-569e-4c5f-b386-95a8710b7f61.md) · *ft*
 - [UK economy grew beyond pre-pandemic size before Omicron hit](37eb7c9d-c4bf-498d-a5ab-ff28d9d2f9c8.md) · *ft*
+- [Supply chain problems dent Christmas trading at Currys](d9075de2-f607-4fa1-943a-7b50c94c646e.md) · *ft*
 - [Currys’ Christmas disrupted by supply shortages and ‘uneven’ demand](2e7db38f-578b-41a3-b8e0-5c227dd0fe87.md) · *ft*
 - [EDF slides after warning of €8.4bn hit from French energy price cap](b7076bd0-58cf-4da6-91d4-6423d7317c15.md) · *ft*
+- [Financial stocks slide in volatile end to week in US markets](d35efb2a-915a-473e-adad-0f2f210c4ece.md) · *markets* (equities)
 - [US accuses Russia of planning ‘false-flag operation’ in eastern Ukraine](ac431782-62c6-4f3a-a08e-d832fc4ac2a1.md) · *technology*
 - [Jack Ma’s Ant Group faces restructuring obstacle as state investor withdraws](e0b4730d-e300-43c8-b225-99b925d8e46c.md) · *markets* (technology)
 - [HSBC investment bank co-head to take 6-month sabbatical](141c06ca-19ed-45f2-8c8a-491c98bda1cb.md) · *ft*
@@ -83,12 +87,15 @@
 - [Hot property: five homes in the Florida Keys](3b0f436c-ee40-4cbe-a298-1e068ba39e68.md) · *ft*
 - [Chinese food: inflationary climate heralds a new ice age](cf22c449-13f7-4b76-be30-5919b35358e3.md) · *lex*
 - [Citigroup ditches global consumer banking division after 20 years](61be79f7-a552-4148-8eb5-3dd894d20371.md) · *ft*
+- [Virgin Galactic returns to planet earth](eabf29fb-82b4-42e9-b398-eb71c414a603.md) · *alphaville* (markets, equities)
 - [Turkish and Armenian envoys meet for normalisation talks](1f5dc997-c5ff-456c-b58a-11becaecd892.md) · *ft*
 - [Bolt increases fares 10% for London rides](8526df0c-2fff-4fb8-b947-0b4189f9d654.md) · *technology*
 - [European gas prices jump after collapse of Russia’s talks with US and Nato](6f09cfb7-ea4a-4640-940c-750491703f68.md) · *markets*
 - [Financial fatalism fuels a gambling gold rush](96af6536-6e5e-4a32-b08b-f6bf87aa4d5e.md) · *markets*
 - [‘Partygate’ should prove fatal for a malevolent, cavalier Boris Johnson](3e81d26f-2902-458d-bb8c-a36fe6b59ddf.md) · *ft*
 - [Rückstand durch Technik](9deb3683-8028-4f8b-9bae-4d83beb05d50.md) · *alphaville*
+- [If air travel has lost its charm, that’s no bad thing](db1ba7ed-bc45-42d7-b40b-b26a84bab012.md) · *ft*
+- [Western unity will prevail in the stand-off with Putin](e8e76e52-8346-4bea-b996-8f901c13a985.md) · *ft*
 - [Artist Laurie Anderson: ‘Nothing stays the same for more than a few seconds’](48748bfe-64e0-49eb-a8d9-3d5975a1487e.md) · *ft*
 - [EDF/energy prices: payback demands wipe out gains for nuclear champion](ce7e42e9-db0b-41e2-a499-121cfd49705e.md) · *lex*
 - [UK and EU to intensify talks on Northern Ireland trade arrangements](8b1f7981-a5b2-48e5-85f9-74d772850c12.md) · *ft*
@@ -102,6 +109,7 @@
 - [Danish spying scandal escalates as former minister charged](435c3b22-5ec5-451f-9644-3df41e2d20f7.md) · *ft*
 - [In defence of work](48289c1f-2eec-4417-b65b-9fef86f21e89.md) · *ft-view* (technology)
 - [Weather events cost the US $145bn in 2021 as climate change took hold](51ee7887-cff8-40d0-a74d-5a69e80bcb5c.md) · *ft*
+- [Timeline of UK government social gatherings held during Covid](42238323-5303-4037-b9b1-8ebeaf95b7f7.md) · *ft*
 - [Veolia boss aims to motivate and innovate after bruising Suez takeover](8d00f798-5c03-478c-b6ff-f35b8f7b8128.md) · *ft*
 - [Directors’ Deals: Buyback could be catalyst for Johnson Matthey shares](b20e3f10-35aa-4c9d-836a-06ca2b080625.md) · *markets* (equities)
 - [Investors’ Chronicle: JD Sports, Knights, Games Workshop](d1b47d02-4c3d-43a6-baec-6777c1f9edb7.md) · *ft*
@@ -112,6 +120,7 @@
 - [Boris Johnson’s future on knife edge after apology to Queen for lockdown party](721834ca-8a69-4a5b-a14a-270b451fe527.md) · *ft*
 - [Scientists warn on dropping England’s Plan B Covid curbs too soon](3de10f47-d579-4720-b85e-b6381ceb3916.md) · *ft*
 - [PCs are pandemic-primed for bigger role](75a4cb90-a419-41e3-b4dd-d3abacc50600.md) · *technology*
+- [Voices from Kazakhstan: protesters unbowed despite bloody crackdown](e22f928c-e2ab-4656-be77-25203773aa95.md) · *ft*
 - [Party’s over for Boris Johnson as boozy lockdown gatherings shatter trust](f135ebc7-158f-49a3-a4b7-7fa9cc496dce.md) · *ft*
 - [Letter: How to make Djokovic think outside the box](4d8ffb1a-4a1a-4570-9a0e-a8877d02f265.md) · *ft*
 - [Letter: A punishment society once regarded as intolerable](e5821259-ec6c-4eec-bbc2-4a183e3a3af5.md) · *ft*
@@ -128,3 +137,4 @@
 - [UK homes face fresh energy pain with price cap set to hit £2,400 this year](d246f8b4-80ef-498f-b9f1-7779acc5efd7.md) · *ft*
 - [The view from Swindon: ‘Johnson is going to be replaced’](6977c554-387e-4a65-b18b-b27efe56e5ac.md) · *ft*
 - [How the world went wild for Wordle](906a863a-2bfe-48b1-a03d-e0c0d5ab4bb0.md) · *technology*
+- [Ken Griffin, financial prodigy turned industry giant](efd00f80-b436-4e21-8a66-edd1bb2f6ce7.md) · *ft*

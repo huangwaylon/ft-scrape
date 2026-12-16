@@ -1,6 +1,6 @@
 # 2022-01-12
 
-114 articles · [January 2022](../README.md)
+116 articles · [January 2022](../README.md)
 
 - [Unilever has ‘lost the plot’ by fixating on sustainability, says Terry Smith](7aa44a9a-7fec-4850-8edb-63feee1b837b.md) · *markets*
 - [Letter: Recalling Stalin’s quip about papal divisions](ce28f44e-ecab-4dce-af1e-7aeae634d351.md) · *ft*
@@ -16,6 +16,7 @@
 - [Letter: Putin sets up talks for failure, to justify incursion](d67f71d7-5a8e-40f2-9800-ca7ffbf46a3e.md) · *ft*
 - [Beware the lure of false precision in the battle over City regulation](db1ad3c7-db3d-4117-bf30-a76ea27f6001.md) · *markets*
 - [Exhaustion, pride and camaraderie: one London hospital trust’s experience of the pandemic](5b8ff061-3614-46e0-852a-1542bf5aa138.md) · *ft*
+- [How do I make the leap to chief investment officer?](3d35edb9-7ffd-4404-a5a2-7ee1741e0df4.md) · *ft*
 - [More allegations of drinks parties beleaguer PM Johnson](967c1816-dc4a-4465-b516-af60df50e24d.md) · *ft*
 - [The Fed’s Big Shrink](53665abd-79d6-4162-9eb5-803dc52f8099.md) · *technology*
 - [Photographer Jeff Wall takes on the Old Masters](aa875ba0-3422-4346-a1b6-16f787b17b5a.md) · *ft*
@@ -92,6 +93,7 @@
 - [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](3073e655-8da1-42c9-97c5-fdcd0f0b1b5b.md) · *ft*
 - [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](359f29b8-a529-4337-bf21-7252f2120961.md) · *ft*
 - [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](3d89d9ff-6177-4c32-8b48-bf5c683081c5.md) · *ft*
+- [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](3ea80dc0-1357-46ac-bcf4-8d103fe824c5.md) · *ft*
 - [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](4519c042-0397-406e-ac0c-4da8356cbf78.md) · *ft*
 - [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](48eec7e4-c918-4ded-ad74-af24ef1535e6.md) · *ft*
 - [Live news from January 13: US Supreme Court halts Biden’s Covid vaccine mandate for employers, England’s Covid self-isolation period reduced to five days, Private equity firm TPG hits $10bn valuation on first day of trading](4c459721-586c-4744-9586-3062cc06e9f2.md) · *ft*

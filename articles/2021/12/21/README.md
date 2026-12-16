@@ -1,6 +1,6 @@
 # 2021-12-21
 
-125 articles · [December 2021](../README.md)
+133 articles · [December 2021](../README.md)
 
 - [Letter: EU should ‘cultivate’ meat and forget testing insects](e274d4a3-07f8-4274-bc21-5deb58238347.md) · *ft*
 - [FT Crossword: Number 16,974](0ea7de07-fd11-4251-a3be-327ef6813ed5.md) · *ft*
@@ -94,6 +94,7 @@
 - [Kyrgyzstan says it seized mine over alleged environmental and safety breaches](cf26a247-58ab-4fe4-b36a-a3a886423895.md) · *markets*
 - [NatWest pleads guilty to US charges over spoofing Treasury markets](29b25a13-da44-43b6-be2f-1cb1a17707bd.md) · *markets*
 - [Oxford and AstraZeneca developing Omicron-targeted version of vaccine](e61faf47-d563-4a87-8f0c-dcf7b8b28b43.md) · *ft*
+- [FirstFT: US stock exchanges seek new listings as Chinese companies retreat](7108b30a-7293-4c87-afdc-1d4b0519c367.md) · *ft*
 - [Can you be too kind to your colleagues?](3e666e05-8859-47a3-a8b8-d60ee355c2a0.md) · *ft*
 - [Taiwan to restrict tech companies’ sales of China assets](429395a5-30c8-4646-98e3-7933122b3c33.md) · *technology*
 - [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](117e8d53-a953-4e98-955e-8f946bbe7641.md) · *ft*
@@ -109,13 +110,20 @@
 - [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](47f71b5b-b89f-4fe2-8213-f8ba6ba498cc.md) · *ft*
 - [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](4ca0979d-04a2-4acd-847e-10a7bfd399fd.md) · *ft*
 - [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](57d3d576-9ae3-49a7-bb7e-ca425a7fe8cd.md) · *ft*
+- [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](580654d8-4153-471f-b5c2-c677b9c2c429.md) · *ft*
 - [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](62c0cf92-a498-4cf1-a61b-d7fd698f419f.md) · *ft*
 - [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](6728c3fc-c73c-4468-991e-3eb185dfaf40.md) · *ft*
 - [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](699796d9-afdd-4994-aefe-d9ab550caa11.md) · *ft*
+- [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](726b2ad8-182c-418d-abbc-0136ad4ecb67.md) · *ft*
+- [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](760ca01e-5185-440c-84f6-c0ebc4c2b17c.md) · *ft*
+- [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](7b7d4cde-3acb-4693-8e79-2c6d1d4969fe.md) · *ft*
+- [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](7df84a48-142f-42f4-abec-9712205fb701.md) · *ft*
 - [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](8a6c5a68-203f-4c5b-8242-b4d484cfbf57.md) · *ft*
 - [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](91230cdd-6cfa-4375-b9ef-405c61ac1304.md) · *ft*
 - [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](a66b5dda-4c68-4f23-91c5-9c5ce5a6f8d1.md) · *ft*
 - [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](a774cfe8-1397-4f82-af9d-7e0d64079e44.md) · *ft*
+- [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](ac6db8a9-8acd-46c4-98e4-bf6d1c14e1b6.md) · *ft*
+- [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](add92bbe-519d-4e3d-8a52-7e7559e33aee.md) · *ft*
 - [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](afe6308a-e26b-40a5-ae7b-75939b232b93.md) · *ft*
 - [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](b4b63ed3-1702-443f-b53d-562807b1a397.md) · *ft*
 - [Live news from December 22: UK daily Covid cases top 100,000 to hit record, Europe not in a position to impose sanctions on Russia, says Draghi, German health minister says fourth vaccine dose may be needed](b61b73a9-ce5e-485a-ba5a-90a895bf3c66.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-01-11
 
-133 articles · [January 2022](../README.md)
+135 articles · [January 2022](../README.md)
 
 - [Letter: Carbon offsets risk adding to the global food crisis](0b8d58f4-9855-4d1e-81e7-677561b1c70e.md) · *ft*
 - [Letter: Don’t let sustainability skew other ESG priorities](fb5166be-1e44-40e0-b03e-1d8f61b7dbe9.md) · *ft*
@@ -12,6 +12,7 @@
 - [Letter: South Africa’s leaders should learn from Tutu’s township struggle](357853a5-9982-4461-a805-bb8e0ef98611.md) · *ft*
 - [Natural disasters drive North Korea’s embrace of international climate goals](d637c465-fc9e-4254-8191-193ac5eae30e.md) · *ft*
 - [Starbucks: coffee giant remains a daily fix](06442465-9ff9-4cd3-b33a-51e6c4165d71.md) · *lex*
+- [Japan’s yen at risk of further fall against US dollar in 2022, say analysts](42241c55-8437-4a8a-bac7-9ad69b89e832.md) · *markets*
 - [Novak Djokovic wins appeal over Australian visa cancellation](3799ad28-12c1-476d-8d6e-8f6414ab77c2.md) · *ft*
 - [Letter: Maersk is in choppy water with technology rebrand](9607385c-2153-4977-a739-1d14265978f2.md) · *ft*
 - [Letter: Frost’s line on neighbours and fences applies to aliens](ae87fd00-7cfd-45d4-af3b-05c3655ec2cb.md) · *ft*
@@ -49,6 +50,7 @@
 - [Heathrow passenger numbers drop below 2020 level](d4831088-100f-44b7-88f6-134f4bb7e87b.md) · *ft*
 - [European parliament president David Sassoli dies aged 65](9cb62a51-b244-44f0-85d7-9c158779d1be.md) · *ft*
 - [VW sells 10,000 fewer electric cars in China as chip crisis hits deliveries](75ad9bbe-d8ff-464c-8dbc-fbd8fd4660b0.md) · *technology*
+- [Boris Johnson faces barrage of criticism over Downing Street lockdown garden party](3cf6068e-305b-4d2d-a3c1-9ce7969cf043.md) · *ft*
 - [UK energy supplier Bulb’s hedging strategy led to collapse, report shows](8bdc2216-ac34-4185-90a1-92613f622680.md) · *ft*
 - [Heathrow carries fewer passengers in 2021 than first year of pandemic](92a88dcc-c1ac-4ffa-bbb3-fed3dfa2605f.md) · *ft*
 - [UK recruiter warns of wage inflation during fierce battle for staff](11b8981a-f9e5-4d6f-9bb6-ff5c21d95a01.md) · *ft*

@@ -1,6 +1,6 @@
 # 2021-12-31
 
-37 articles · [December 2021](../README.md)
+38 articles · [December 2021](../README.md)
 
 - [FT Crossword: Polymath number 1159](4a6491dd-67ee-4ee9-9a35-72e65059e0d2.md) · *ft*
 - [FT Crossword: Number 16,981](c91774c4-e8ca-44de-bab8-ea98fdecb800.md) · *ft*
@@ -26,6 +26,7 @@
 - [Year in a word: NFT](4d2cca31-7bb0-4f16-8c64-4b576219c458.md) · *markets* (technology)
 - [How NFTs became a $40bn market in 2021](e95f5ac2-0476-41f4-abd4-8a99faa7737d.md) · *markets*
 - [Debuts in active ETFs surge as US investors’ appetite grows](1532b039-855b-40a1-ae7e-3499ec814138.md) · *markets*
+- [Hong Kong leader lambasts Cathay Pacific over Omicron cases](8f989127-ac55-41e9-81b7-89d463f58329.md) · *ft*
 - [US struggles to measure jobs growth as pandemic distorts labour market data](4f1155be-1a5f-4fd2-ba57-b15bdb273c00.md) · *ft*
 - [Royal insider Anne Glenconner: ‘I’m not frightened of anything’](b4e3f39c-008f-4096-94b6-1aecefa4bc61.md) · *ft*
 - [Germany gears up for new year vaccination offensive](168f1891-178b-4440-b056-b9434c64179e.md) · *ft*

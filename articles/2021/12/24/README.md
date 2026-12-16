@@ -1,6 +1,6 @@
 # 2021-12-24
 
-37 articles · [December 2021](../README.md)
+42 articles · [December 2021](../README.md)
 
 - [FT Crossword: Polymath number 1158](f32073f6-6beb-4d21-8a65-a430d8164e32.md) · *ft*
 - [FT Crossword: Number 16,977](0f7ce485-1027-48af-9129-b3b2a0788258.md) · *ft*
@@ -20,6 +20,7 @@
 - [Festive reading](3eb83bfa-945a-4da7-98c3-f2f67a5b0681.md) · *alphaville*
 - [‘Things can change in a second’: Broadway cancels shows as Omicron cases hit New York](2c30f551-33a9-422e-ad8d-aa55276a826c.md) · *ft*
 - [John Paul Rathbone’s fantasy dinner party: Fellini, Katharine Hepburn and a giant conga line](fccfb04f-db26-45b8-978e-420e5f02ca13.md) · *ft*
+- [DD, wrapped: our top 10 stories of the year](f43b9c43-4f78-464b-9192-b8496fc96b75.md) · *ft*
 - [Investors braced for test of nerves in 2022](85f2c733-9799-46fd-b9a2-1ff621a2ece1.md) · *markets* (equities)
 - [The best art of 2021, from Goya via the Turbine Hall to a revived Courtauld](7fe8584a-47ab-4ebb-90f8-b86362b77812.md) · *ft*
 - [Facebook to build metaverse with start-up that had US military contracts](18d50b48-f11d-49b2-9287-e5595b25f656.md) · *technology*
@@ -29,12 +30,16 @@
 - [Farmer-writer James Rebanks: ‘The older I get, I think: cut yourself some slack’](a1e2969f-2c0f-40ba-bc81-71c5263b7775.md) · *ft*
 - [South Korea’s former president Park Geun-hye receives pardon](faaee016-95e4-402e-8f81-dee39634bfb6.md) · *ft*
 - [Hong Kong’s CK Asset Holdings to sell airline leasing businesses](9044fd54-d8c5-45f9-aaa3-4296641ac02f.md) · *ft*
+- [Brussels signals cross-border banking curbs will not be sweeping](c7601940-89d5-4a38-9e15-1355f84af242.md) · *markets*
 - [Reckitt to sell E45 skincare brand for £200m](1b3c65b7-b985-4b5d-b4dd-aec3b466a60a.md) · *ft*
 - [UK reports a record 122,000 new coronavirus cases](87bcd1c6-31e1-4701-a9a6-0d2ae3af60dd.md) · *ft*
 - [Space, the final frontier of housebuilding](ba83b897-e8f5-48b2-a7d5-7c4841314262.md) · *ft*
+- [Polish opposition politician targeted by NSO spyware, cyber expert says](c5e36c2c-7986-4325-83a2-3f9a3bd18ee0.md) · *technology*
 - [UK stocks touch highest level since February 2020](ac0d3cc0-1d5c-434f-aa6f-32a8d0053f2f.md) · *markets* (equities)
+- [UK allows overseas workers to fill staff gaps in agriculture and care](f3043315-ca61-4d10-b7ba-bf7514dc00e3.md) · *ft*
 - [Joan Didion, writer, 1934-2021](21e8efda-d0e6-4bd8-8b8c-6bd13db80e81.md) · *ft*
 - [US and Australian airlines cancel hundreds of flights after Omicron causes staff shortages](ed39f8ed-9eed-4482-b0a0-47940e126b62.md) · *ft*
+- [Credit Suisse launches legal action against SoftBank](f0a984fc-9c97-4cc9-95b0-b530bee6672d.md) · *ft*
 - [China Cinda takes 24% stake in Ant’s consumer credit unit](97b3cd0b-7ef4-4152-80c8-8c92e30f5482.md) · *ft*
 - [US to lift Covid-related travel bans on eight African countries](5d739654-3006-4e0a-a28a-9388c1c15103.md) · *ft*
 - [Apollo in £1.2bn deal to buy UK housebuilder from Bridgepoint](a745f40a-8505-4fcd-9336-e25a63f94306.md) · *markets*

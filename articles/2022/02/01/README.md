@@ -1,26 +1,127 @@
 # 2022-02-01
 
-22 articles · [February 2022](../README.md)
+123 articles · [February 2022](../README.md)
 
+- [FT Crossword: Number 17,007](59ec28fc-a4cf-4542-bdae-9e0f4d23d207.md) · *ft*
+- [Wall Street’s frustrations in China and Hong Kong rise](83afb46c-ebb1-4d04-b6e8-2021ddc5e103.md) · *ft*
 - [City veteran moves to drive cut in companies’ carbon emissions](4883233c-2b79-4c10-82fc-8bc39855d9bb.md) · *ft*
+- [Myanmar businesses defy army nationalisation threat and join strike](d350ec4e-214d-463d-9ab5-60e0b9a7a443.md) · *ft*
+- [EU wind and solar push not enough to limit global warming as coal use remains stubborn](ac0ce0e4-1c94-4c94-a883-d12654daa152.md) · *ft*
+- [Letter: Credit must be extended to those in financial straits](a6f39eff-2731-4ef0-a39a-feed8488fe16.md) · *ft*
+- [Letter: Lib Dem voters in Tory seats will be election key](b331d4e2-3b62-4393-8d0b-8311b73a7652.md) · *ft*
+- [Letter: Autonomous vehicles are no miracle cure for crashes](261a5b2a-f906-471e-a3ab-575e6787d5c3.md) · *ft*
+- [Letter: US Supreme Court does not deserve to be called conservative](db813a21-1a6e-432d-97a2-6570882e4c5d.md) · *ft*
 - [Anti-vax podcast causes problems for Spotify](f180a99c-247f-45a7-a23c-f505099ca95e.md) · *ft*
+- [Resignation of Peronist leader triggers crisis over Argentina’s $44.5bn IMF deal](400d765b-e838-494b-822e-70cd1958a2c7.md) · *ft*
+- [Letter: Celebrate the generation that pogoed to punk](a31fd23e-3e4f-4512-be2f-73ed8a365804.md) · *ft*
+- [Australian pension savers risk being bamboozled by choice, says regulator](663ea2bc-f78d-4899-a224-a1ee8fabead7.md) · *ft*
+- [You do not need to be a Stem genius to succeed in finance and tech](b92d90fe-8453-42ae-8065-c5bdf4304313.md) · *technology*
+- [Cevian’s existential challenge for Vodafone](61c278e5-e3c0-4a76-855c-0a4ddd15a0f7.md) · *ft*
+- [Berlin blocks takeover of chip supplier by Taiwan rival](518c9f67-1a28-4639-a48a-d728e0a539be.md) · *technology*
+- [January stocks hit the skids](8092ed51-be2f-4a62-b466-2d903cbfd71b.md) · *markets* (equities)
+- [Postcard from Greece: snow in Syros](cdbffe44-450b-415f-9931-f0bff2f534ae.md) · *ft*
+- [Navigating delays in portfolio transfers](7ca0a498-2a55-47aa-be51-26966465508e.md) · *ft*
 - [Ask the awkward questions about green investing](2762ca0b-190b-426e-83f1-fa113de4e951.md) · *markets*
+- [Countries weigh how to buy vaccines for the next pandemic](9147b3e4-7426-479d-881d-6b8731f3dba2.md) · *ft*
+- [Body Vessel Clay — black female ceramicists across 70 years](a1f8bd5a-9531-4090-baf8-1e100a40ff15.md) · *ft*
+- [Further reading](ad470246-0804-4ba3-b049-68d407bb64c5.md) · *alphaville* (markets)
+- [FT readers: the spaces that make you feel good in your city](6e3aca28-c605-404a-8033-2eec2570aaac.md) · *ft*
+- [The activists are coming for UK plc](2333b9c0-c79b-4fd7-aaca-a35821c76da3.md) · *markets*
+- [Ireland’s coalition under strain from scandal and voter fatigue](bd1d16a6-9bdf-4db0-8876-0b71839e57f1.md) · *ft*
+- [Relations between airlines and airports nosedive as pandemic savages profits](9314ac84-4292-4824-ae34-8c11fd136a1f.md) · *ft*
+- [January stocks hit the skids](98e56200-5853-4a30-824e-63859041aac2.md) · *ft*
+- [Who benefits from Japan’s panic over ageing?](980c49e8-e90c-47a6-b892-138a3b83d646.md) · *technology*
 - [Closed China: why Xi Jinping is sticking with his zero-Covid policy](0e6914ed-3ce5-4f7f-ab91-ce7b0ad68f2c.md) · *ft*
+- [How could the west punish Russia if it invades Ukraine?](9eb695d4-4fb9-43a8-a0a9-8b7a6da480a0.md) · *ft*
+- [WTO chief warns of continued bottlenecks in global supply chains](4938ca14-1039-4a0c-8734-2deef8070ac4.md) · *ft*
 - [Majority of planned ETFs in Europe to have ESG tilt, PwC says](d847c170-cf0c-4f19-b659-60a1a4dca235.md) · *markets*
+- [A Hungarian in Moscow: Orban meets Putin on Ukraine](8df1b0d0-f2bf-46ba-978b-6d84d2e22a55.md) · *ft*
+- [Bad economic data! Everybody be cool!](d34131fc-83db-4236-9bd7-2219a05dc3f7.md) · *unhedged* (markets)
+- [Rio Tinto reveals sexual assaults and culture of ‘systemic’ bullying](56ba4839-8110-4312-95d7-93425eebd44f.md) · *ft*
+- [UBS doubles buybacks as profits reach 15-year high](29197a80-06a9-4375-ac39-82db3b3b972c.md) · *ft*
+- [Why we’re no longer ‘team transitory’](b658f41f-1543-4be8-bd95-0bc60e67821a.md) · *alphaville*
+- [Israel reacts to ‘apartheid’ label from Amnesty International](870ab8ec-fd92-41b2-b9fa-41cd530b9cda.md) · *ft*
+- [Downing Street standards were ‘not as they should have been’, says Dominic Raab](fdafbb13-1c35-4bcd-9190-90c5ed73a3b4.md) · *ft*
+- [KPMG hands UK partners biggest payday since 2014](e1654a46-169c-47a6-a27f-955a9b2638f9.md) · *ft*
+- [The world cannot afford inaction on the security challenges facing west Africa](1b8be084-9afb-40cc-928b-f0d3bef3d6c3.md) · *ft*
+- [Donald Trump’s machine kicks off 2022 with war chest of more than $100mn](2513e9c5-2a49-4e1e-a2b8-9d237c826429.md) · *ft*
+- [How ‘This is Going to Hurt’ turns life on the NHS frontline into TV drama](51173ae8-51ba-4249-8283-b61294ee097a.md) · *ft*
+- [Biden’s environmental justice push stalls](8a285e71-9512-4168-9cd6-3b3ae77c5957.md) · *ft*
+- [India ramps up spending to reclaim place as fastest-growing economy](a0a6cf20-c4c0-43a0-a717-010167dbf1e7.md) · *ft*
 - [Tech M&A: Sony needs game-changers, not game titles](32da1e32-6a43-47d8-8310-c1c845ce219a.md) · *lex* (technology)
+- [Oil and gas group Parkmead moves into onshore wind](86d9a190-8bac-4963-839e-4434f82da9dd.md) · *markets*
+- [Economics class: UK homeowners secure £800bn windfall with house price rise](a786da97-0b46-411d-9dce-3700dae478aa.md) · *ft*
+- [Tesla’s inflated Australian delivery numbers](3ad93650-9e28-45b0-9b74-84f37cb1b821.md) · *alphaville*
+- [Amazon doubles UK parcel lockers to take strain off delivery staff](597e6b7a-e7a9-4275-9b42-9936abf4e36c.md) · *ft*
 - [Tesla agrees to fix ‘rolling stop’ feature over safety concerns](4b575502-d8e3-4cd2-8e6c-236d75b2fb70.md) · *technology*
+- [Aston Martin to phase out combustion engine-only cars by 2026](2a50759a-626b-4ab6-8acb-78ec89e5dcfd.md) · *ft*
 - [Ukraine through the lens of history](1400d8ff-6590-43e9-bc1b-3aa6591eaec1.md) · *ft*
+- [How the Republicans stopped losing the US culture war](7d872cdd-01fa-47a2-8a0e-32314e9fdacf.md) · *ft*
 - [UK consumers save less and borrow more as living costs rise](eff60c38-7421-49fd-b424-7ca95332aa42.md) · *ft*
+- [Exxon registers highest profit since 2014 after boost from oil and gas prices](6a62453f-5cfb-42c4-bc57-902d673b8b93.md) · *markets*
+- [Nelson Peltz wins board seat at Janus Henderson](6acc30d7-ae37-4d63-9379-0aeb240584e0.md) · *markets*
+- [Pole-dancers, dissidents and Joyce DiDonato in a triumphant Theodora](aa08c4a9-3006-4786-ad7a-df95e928ff59.md) · *ft*
+- [UBS: Hamers nails on high expectations as markets wane](9c7028d2-5bf2-45d5-8451-e410eecf3404.md) · *lex*
 - [Investigation into Met uncovers ‘disgraceful’ culture](5d639b30-5bf8-4c50-8783-b5f7a2388b68.md) · *ft*
 - [Virgin Money mortgage book shrinks despite roaring UK housing market](ce7533ac-aea9-4e10-bc07-9495d6d293a5.md) · *ft*
+- [India.Arie wants to leave Spotify but albums remain on the service](6ee2c823-116d-4598-b61b-42f26156165b.md) · *technology*
+- [Markets signal expectations of at least two ECB rate rises in 2022](304c8a23-aa5d-44a3-8903-bfd6f1e2b12a.md) · *markets*
+- [Tory plotters know they have no obvious rival to Boris Johnson](8d6af9f5-4d23-4884-b2cc-ebe3507166fa.md) · *ft*
 - [HBO series Station Eleven imagines life after a pandemic apocalypse](af2f61b9-eef5-4a78-b156-c311c56e079f.md) · *ft*
+- [Carbon dioxide agreement staves off food crisis in Britain](50686656-7ee8-460a-ae28-6af1a1e3228c.md) · *ft*
 - [Total gives green light to $10bn Uganda oil project](324987e5-43c9-41fe-905a-7c4657a9ee59.md) · *markets*
+- [Private equity firms consider bids of $25bn for Novartis generics unit](7a3de902-fed1-4453-a284-353cd7447e18.md) · *markets*
+- [Rio Tinto: mining’s toxic culture must change](3622a720-0ec9-488e-91c9-dbfaea4c1167.md) · *lex*
 - [UK squanders £10bn on defective or unsuitable PPE during pandemic](740aa990-9bed-4cd3-b75b-0a5ce50b55c8.md) · *ft*
+- [Around the world in 5,000 bottles](fc8f02cb-b93c-4899-b624-cdbccfa816fd.md) · *ft*
+- [The rush to buy rural homes in Scotland](f0440e67-073a-4af4-b58b-f373ffeb9449.md) · *ft*
+- [Contract bridge: never leave your opponents to play in an 8-card fit at the 2-level](9ab932c2-724d-4425-b087-839cc52166b2.md) · *ft*
+- [If the UK plans to level up, it needs to fix planning](b353b6bd-3035-4ee5-8342-17f7537e8d05.md) · *ft*
+- [UK financial watchdog faces unrest as union members back industrial action](69e7bbe3-a4e2-4bcc-a875-aa1e4590a994.md) · *markets*
+- [Novartis/private equity: divestment has generic appeal](7db818e1-0bd9-4412-b1a0-6409298a1e58.md) · *markets* (lex)
+- [The great resignation is not going away](857bdeba-b61b-4012-ab82-3c9eb19506df.md) · *ft-view*
+- [Fresh party allegations pile pressure on Boris Johnson](0ded7a34-8560-4188-8137-5b71d4e36ff2.md) · *ft*
+- [Gupta brothers secured $2.7bn business from S Africa’s Transnet](d47ee25a-fefa-488c-8def-6b6cd2096f68.md) · *ft*
 - [Can the UK avoid a wage-price spiral?](b49d95f3-1853-4fcf-95f8-5f6103dea989.md) · *ft*
+- [Attempted coup in Guinea-Bissau thwarted](afced080-1fcd-4881-9626-f1b342df8920.md) · *ft*
+- [US still struggling to fill job openings as labour market tightness persists](f4450c59-f2a6-49ff-acb5-257a55f141cd.md) · *ft*
+- [GM’s Cruise launches robotaxi service in San Francisco](d58d91a3-8cf0-48fc-9492-6e9e6567bd8d.md) · *technology*
 - [Boris Johnson prepares to overhaul his Downing Street operation](c82e4adf-a95d-4312-b909-a128fe637299.md) · *ft*
+- [FirstFT: Google announces stock split as shares hit record](c912140c-7c77-44c4-8fcc-3059fd1cdcf6.md) · *martin-wolf*
+- [Google parent Alphabet posts surge in search advertising revenue](bd26296f-2d77-45e3-bc88-9e823e4a4be4.md) · *technology*
+- [The reality of whistleblowing at work](5d1fcc6b-ea9b-4308-9f09-0adcec00a88d.md) · *ft*
+- [Peru’s embattled president picks third cabinet in six months](f76de6b3-48f6-4f37-a0fe-f3b113dd028e.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](05c3be6a-2e9a-41f8-aa3d-4f68c35be357.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](05f32cdb-8504-49f4-8516-682a98230884.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](0d8b5a59-3544-4024-a223-ee3810ac76aa.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](2f25cf23-182c-463b-990c-78283085f192.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](41762ea0-526b-48a7-8166-395ac3dfb6ba.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](5f8567c2-5767-4c2d-9e3a-2bbb4540b466.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](62d0f9f7-d0a7-4755-b95f-bfa30bd88968.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](67efa0df-ed34-45c8-a39e-3e06ac6ef528.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](6efef0e6-8d8b-47b9-808a-9a238003c043.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](7255f1a3-1033-48ab-b8b2-e44ea2c18832.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](7cf6178c-3fa6-47be-957b-e6551575ecfc.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](83512c01-d318-4641-89d7-e28baf9e993a.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](87dfdadd-5309-440e-abd6-db373b6ea36c.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](89459e73-a1d8-40e3-b03b-bd11991cf8d0.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](8f0e476f-65e7-4518-a85b-a5e9f5e4fdfd.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](8fd07483-0fce-42d4-b020-e19225dec720.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](9721ad07-728d-42e4-8112-4b903d16dfa5.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](a79e0022-32f1-4648-aa45-3bb62525588a.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](b1b5e0c8-4c41-4998-ad5c-4cf848a1c9de.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](b1e214bb-d557-4efc-b1de-08348a799421.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](b23273a1-685e-4ed1-a97b-75394608984a.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](b60b1d82-56f8-4e49-a706-cea7ad6155ed.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](bab5a1cc-9cc9-4a0b-9805-6dd701cee2e7.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](bee57bb9-911f-4094-8586-62cd98345eff.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](c035fe88-19e4-4b21-b86f-3ffdb9600588.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](c40a3e5b-9a95-4c8e-808d-eb70f250668d.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](cc33b439-2ab8-4a6a-ae18-44e117b5f47e.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](d4043b1b-487f-4db4-9e38-cf79c6f7f147.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](d90dc1e4-bc10-4411-9c7f-f7be6d0fec2a.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](e2830f07-3deb-40f6-a0bd-8a41a295654d.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](f6b3589b-55a8-4e1b-bfa0-9e95de77aeac.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](f6d714e0-4f3e-49b7-b849-fad2c6431418.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](fb1369a8-9c91-406a-bb7f-022c36b7dd2c.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](fd4aa1a0-0e29-45cc-88e8-1236e248e14f.md) · *ft*
