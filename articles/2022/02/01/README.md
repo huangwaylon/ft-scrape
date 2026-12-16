@@ -1,6 +1,6 @@
 # 2022-02-01
 
-150 articles · [February 2022](../README.md)
+160 articles · [February 2022](../README.md)
 
 - [FT Crossword: Number 17,007](59ec28fc-a4cf-4542-bdae-9e0f4d23d207.md) · *ft*
 - [Wall Street’s frustrations in China and Hong Kong rise](83afb46c-ebb1-4d04-b6e8-2021ddc5e103.md) · *ft*
@@ -11,6 +11,7 @@
 - [Letter: Credit must be extended to those in financial straits](a6f39eff-2731-4ef0-a39a-feed8488fe16.md) · *ft*
 - [Letter: Lib Dem voters in Tory seats will be election key](b331d4e2-3b62-4393-8d0b-8311b73a7652.md) · *ft*
 - [Letter: Autonomous vehicles are no miracle cure for crashes](261a5b2a-f906-471e-a3ab-575e6787d5c3.md) · *ft*
+- [Letter: How the ‘Star Trek’ joke and Banx cartoon align](f182e564-9794-4b6b-bdb4-c92a026cf581.md) · *ft*
 - [Letter: US Supreme Court does not deserve to be called conservative](db813a21-1a6e-432d-97a2-6570882e4c5d.md) · *ft*
 - [Anti-vax podcast causes problems for Spotify](f180a99c-247f-45a7-a23c-f505099ca95e.md) · *ft*
 - [High taxes on battery imports undermine India’s renewable energy drive](1346531a-13b3-4b40-916e-bdb51ce027ea.md) · *ft*
@@ -116,6 +117,7 @@
 - [Trust in government leads to lower Covid infection rates, study finds](47a07195-ff29-40fe-9e76-cfb96ae7efef.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](05c3be6a-2e9a-41f8-aa3d-4f68c35be357.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](05f32cdb-8504-49f4-8516-682a98230884.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](0bd6862e-3b32-4eb3-855c-62f88fd8fb24.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](0d8b5a59-3544-4024-a223-ee3810ac76aa.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](27038ed6-74bd-4970-816c-b44a9ec3e518.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](28ceb5dd-b3b5-4040-b76b-ce8d3ddf395b.md) · *ft*
@@ -125,16 +127,22 @@
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](41762ea0-526b-48a7-8166-395ac3dfb6ba.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](5f8567c2-5767-4c2d-9e3a-2bbb4540b466.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](62d0f9f7-d0a7-4755-b95f-bfa30bd88968.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](653466c3-0585-43e8-98c8-3bf55112f4e8.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](67efa0df-ed34-45c8-a39e-3e06ac6ef528.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](6a733c4e-05e2-4003-a71d-58cc0cd83ec5.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](6efef0e6-8d8b-47b9-808a-9a238003c043.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](7255f1a3-1033-48ab-b8b2-e44ea2c18832.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](7517b9b2-ed0d-46e8-8969-7275e0eb6626.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](7cf6178c-3fa6-47be-957b-e6551575ecfc.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](805152ba-351e-47ec-bb21-4d7c8e38cc79.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](83512c01-d318-4641-89d7-e28baf9e993a.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](85c0adde-6862-4a4b-83d2-7be401027c15.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](87dfdadd-5309-440e-abd6-db373b6ea36c.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](89459e73-a1d8-40e3-b03b-bd11991cf8d0.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](8f0e476f-65e7-4518-a85b-a5e9f5e4fdfd.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](8fd07483-0fce-42d4-b020-e19225dec720.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](9721ad07-728d-42e4-8112-4b903d16dfa5.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](a779ec85-2950-476f-b7f2-ab5b34cf73f7.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](a79e0022-32f1-4648-aa45-3bb62525588a.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](b1b5e0c8-4c41-4998-ad5c-4cf848a1c9de.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](b1e214bb-d557-4efc-b1de-08348a799421.md) · *ft*
@@ -148,6 +156,8 @@
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](d4043b1b-487f-4db4-9e38-cf79c6f7f147.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](d90dc1e4-bc10-4411-9c7f-f7be6d0fec2a.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](e2830f07-3deb-40f6-a0bd-8a41a295654d.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](e2c2d1e2-4f7b-4a02-bcbd-c98d1bac0c6c.md) · *ft*
+- [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](eab71556-c789-407b-ab63-e3ce88d269ba.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](f6b3589b-55a8-4e1b-bfa0-9e95de77aeac.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](f6d714e0-4f3e-49b7-b849-fad2c6431418.md) · *ft*
 - [Live news from February 2: Spotify and Facebook owner Meta plunge after earnings, US deploys 3,000 troops to eastern Europe, CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](fb1369a8-9c91-406a-bb7f-022c36b7dd2c.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-01-23
 
-81 articles · [January 2022](../README.md)
+82 articles · [January 2022](../README.md)
 
 - [Australia’s Cbus on acquisition hunt to hit ‘megafund’ status](ae95225c-2026-4968-9335-ec15703a9603.md) · *ft*
 - [Myanmar junta’s air strikes force thousands of people to flee to Thailand](656c84a1-ca69-4357-a1db-287313989aff.md) · *ft*
@@ -45,6 +45,7 @@
 - [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](0c811e8a-c19f-4f06-9c4a-1cf83c75b766.md) · *ft*
 - [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](0d9729a3-9ff6-433d-b85a-5ea507f501e3.md) · *ft*
 - [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](128e0dde-9849-4bd5-83da-db9a4b8bf585.md) · *ft*
+- [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](12d196f3-2ea5-4fbf-a72a-90523753d77b.md) · *ft*
 - [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](24b757b7-83cc-420e-af6c-8acbf5c2f0e4.md) · *ft*
 - [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](25293311-78e5-4d08-8999-46e1c1b4713c.md) · *ft*
 - [Live news from January 24: US puts 8,500 troops on standby ahead of Nato meeting on Ukraine, Wall St stocks buck global sell-off to close higher, Johnson rocked by new Downing Street lockdown party allegation](2c1f09c6-a8d6-48bb-a903-63a8cdf147cf.md) · *ft*

@@ -1,13 +1,15 @@
 # 2022-02-10
 
-150 articles · [February 2022](../README.md)
+165 articles · [February 2022](../README.md)
 
 - [Letter: EU science programme aids small companies too](4f1c19f9-9d9a-4a61-9c13-0671e31b93c7.md) · *ft*
 - [FT Crossword: Number 17,015](dd77dfd1-8814-42a7-a736-96a1bd2eaba8.md) · *ft*
 - [Letter: Battery recycling will help make EVs sustainable](fc35425c-4362-48bd-be02-9291b0f4706e.md) · *ft*
 - [Letter: Cryptos and Spacs pose risk to financial stability](5d241d7f-9a63-44f6-b317-2b774156e6b9.md) · *ft*
 - [Letter: Debating the semantics behind the nuclear option](16b146af-eeb1-49a6-91fd-ae4ada72bd90.md) · *ft*
+- [Letter: Hold the front page: BP is opposed to a windfall tax](07f7594b-afde-4184-9b87-8c8ff21e39cb.md) · *ft*
 - [Letter: Central banks are circumspect on inflation for a reason](45881d2a-a3be-4ef9-9301-6b49add72852.md) · *ft*
+- [HMRC warned of ‘risks’ it faces policing new pay rules for freelancers](bec8cce2-b5f2-4f8e-8f95-3f766b62372c.md) · *ft*
 - [UK government to pool health and social care budgets in England](3c426429-87f5-47d7-a27e-e1569d1f7c94.md) · *ft*
 - [Mandarin Oriental chief pushes for execs to temporarily relocate from Hong Kong](9b503f89-7ec4-438a-8f67-357c1d0c3253.md) · *ft*
 - [Beijing Winter Olympics star Eileen Gu wins over public and brands by avoiding politics](ead1b26f-c060-4d54-aebd-5ebde5c5924a.md) · *ft*
@@ -20,6 +22,7 @@
 - [Letter: Politicians made South Africa’s looting possible](fc6f2c31-2d37-4dd0-bb21-ff2008a563e1.md) · *ft*
 - [Peloton’s turmoil could be appealing](400e6e19-e5c8-478e-b5af-58596bf2dbd7.md) · *ft*
 - [Why countries should restructure debts sooner rather than later](7489e312-085f-44f6-b9cd-9b19ceb45bd5.md) · *markets*
+- [Energy grid tech is on the charge](d27a2526-07d0-4ed6-895a-269aba65275f.md) · *markets*
 - [Return to the superspreader ski resort](fc09c849-6971-4d0c-b11e-2ee800e513ee.md) · *ft*
 - [Craig Green returns to the runway](2b1f0f8e-bb4e-4259-8b0f-08b00214554c.md) · *ft*
 - [Malawi struggles to vaccinate against Covid in Africa’s crunch year for jabs](4cdca5be-b236-417d-92c5-a17ac83ed288.md) · *ft*
@@ -44,6 +47,7 @@
 - [Peloton’s turmoil could be appealing](6a0322ff-5301-4c34-ad9e-9d835dfabfed.md) · *ft*
 - [No One Round Here Reads Tolstoy by Mark Hodkinson — memoirs of a working-class bibliophile](d370e97c-0423-419b-8704-7cfc97d40767.md) · *ft*
 - [Australia foils ‘Puppeteer’ plot to infiltrate parliament](0eee8866-07ec-4ebc-9a5a-d32a883f2ae4.md) · *ft*
+- [Asian fried chicken giant Jollibee to expand in the US and China](8549e0e5-0dbe-4d94-bf23-b4d9863e35af.md) · *ft*
 - [Poland’s rule of law dispute with EU likely to flare up again](68b7fbd3-3b97-4ba1-94a6-7ca2e0e06076.md) · *ft*
 - [Credit parties on](721533ac-03d0-4702-904a-8c4b0339d892.md) · *unhedged* (markets, technology)
 - [Beijing Winter Olympics delays team figure-skating medals over ‘legal case’](cb964b4e-0b0c-41d6-a85c-7cb854ee03bc.md) · *ft*
@@ -55,6 +59,7 @@
 - [Unilever says inflation will hit profitability despite price rises](70c96cdb-35da-4735-9153-63ebb1a400e8.md) · *ft*
 - [UK accounting regulator to probe auditor of Sanjeev Gupta’s Liberty Commodities](9868a913-7396-4a89-9928-e3778190db36.md) · *ft*
 - [US stocks and Treasuries drop after inflation hits 40-year high](84093f38-fd30-4285-88b6-106caeb5be29.md) · *markets* (equities)
+- [Germany’s shrinking conglomerates enjoy profits surge after streamlining](be06fa73-87ae-4f5d-8351-29f2d0d378b6.md) · *ft*
 - [Further reading](78ce9475-962f-4562-b8bd-7ca4ddaa7877.md) · *alphaville* (markets)
 - [US inflation surges to 7.5% in fastest annual rise for 40 years](7a0213d2-ad59-485f-bcc9-fc0e10a11988.md) · *ft*
 - [The class warriors at the Bank of England](f5fa4747-f9c1-4e95-878f-6e9b5db5579c.md) · *ft*
@@ -65,6 +70,7 @@
 - [Bench, Nether Edge, Sheffield: ‘The staff are disorientingly friendly’ — restaurant review](21ca1a68-b625-44b7-9140-eacce4deb466.md) · *ft*
 - [My Pen is the Wing of a Bird — powerful short stories by Afghan women](e3cde59a-549d-4882-9529-b74e1b5f8b78.md) · *ft*
 - [Making history via text message](28160563-1eaa-4304-a4d6-5b24179a5b24.md) · *ft*
+- [FRED merchandise hit by supply crunch](0437c7e8-a35f-4cf4-a5cc-57afffa656c4.md) · *alphaville*
 - [Total to launch $2bn buyback after bumper quarterly profits](4669500c-412d-4dce-9802-ca8061de049a.md) · *markets*
 - [Brookfield considers spinning off its asset management business](88aed216-caa0-4097-b6bc-0bdf98e0228a.md) · *markets*
 - [The Fear Index — Sky’s new financial thriller is a dizzying rush](f5afc707-c1b3-4845-ac40-ce18b8879b94.md) · *ft*
@@ -79,13 +85,17 @@
 - [Russian and British foreign ministers exchange barbs after frosty Moscow meeting](3a1d520d-228a-426a-b234-92b2229afca3.md) · *ft*
 - [China infrastructure: slower growth means faster state spending](d8943fba-f670-435f-8017-e153d81ad94b.md) · *lex*
 - [Twitter dodges Apple changes as sales rise 22%](ee2d7767-d55b-4656-9b29-cf7dfd4515df.md) · *technology*
+- [Stakeholder capitalism depends on full disclosure from corporate America](fe148362-595f-42ce-a967-c3cc333c82f1.md) · *ft*
 - [Binance plans to take $200mn stake in US business media group Forbes](228ac1a6-6c4f-4e42-bac1-b615fe2257f5.md) · *markets*
 - [ArcelorMittal’s earnings surge as it warns steel demand will slow](dc00945a-e532-4e69-bc27-102c66531691.md) · *markets*
 - [Boris Johnson to face confidence vote if fined over ‘partygate’, say Tories](04690772-e9af-4bd8-927a-1c1474efd3c0.md) · *ft*
+- [Ardern must show she is a leader for all seasons](97ce759c-e3ae-4e29-b996-978d1246faea.md) · *ft-view*
 - [HMRC seeks to shut down Sanjeev Gupta businesses over £26mn tax bill](276d5655-7190-4813-a4d8-e40c66e94e64.md) · *ft*
 - [US landlord Hines appoints co-CEO to focus on diversity and emissions](adc78bdf-4943-4539-a8eb-4fceb2648e95.md) · *ft*
 - [The hidden leverage of stock-based compensation](9998720e-bc80-44e6-950c-d47469a1862a.md) · *alphaville* (markets, equities)
 - [The toxic culture of the Met threatens policing by consent](b7e5840d-1b38-46d5-b2c1-1a0d7205916c.md) · *ft*
+- [Vodafone/Iliad: Italian sale could presage broader break-up](d084466f-d31e-4668-a344-24818995112e.md) · *lex*
+- [Vodafone rejects €11bn Iliad offer for its Italian business](b3859006-7bda-4cf3-aeb4-2fce3d52ef30.md) · *ft*
 - [Coal titan turns round as demand strengthens for dirtiest fossil fuel](208148df-97ef-45b7-9d6a-4de7ca48e349.md) · *markets*
 - [ECB warns eurozone lenders over leveraged loan risk](fef81b3c-2b70-49e5-8157-ef217df1e324.md) · *markets*
 - [Flee combines a harrowing refugee story with child-like wonder](0d8cce44-306b-4586-99fd-b67a18149f29.md) · *ft*
@@ -94,10 +104,14 @@
 - [Russia starts military drills in Belarus and Black Sea as Ukraine tensions rise](bd3588ac-75a5-42ad-a9fd-c51860299944.md) · *ft*
 - [Denmark in talks to allow in US troops for first time in decades](8c84698b-9939-4965-b4f7-bf3c34118898.md) · *ft*
 - [Aston Martin hypercars will take longer than expected to build, says chair](abf7d63d-d1e9-4eaa-8a29-3cbf817a7d92.md) · *ft*
+- [Unilever: new levers of growth fall short of a compelling pivot](859468f2-9473-4d42-aba6-24700914f5a8.md) · *lex*
 - [Rate rises fail to stem Latin America inflation, Chile finance minister warns](b17babc7-8cdc-4270-b2ff-3b41596d3855.md) · *ft*
 - [Canadian trucker protests force GM and Toyota to curb operations](0763a42a-a4af-4b9d-a59e-a6947e6e977a.md) · *ft*
+- [‘Credit Suisse managers knew clients were potential criminals’](c268d9a5-5d0b-4512-8dfa-5b8ea0de15cb.md) · *ft*
+- [19 stylish ways to love your curves](0a66ac1f-dc16-48e5-bb89-93f38aff88f0.md) · *ft*
 - [Rees-Mogg’s populist approach will not help business](dc929168-8537-43d7-ac8d-4d8fcf15851c.md) · *martin-wolf*
 - [Beware the algorithms driving up oil prices](6e24689d-679f-4b45-ac73-dc1ace2ff69e.md) · *markets* (gillian-tett)
+- [City bosses warn over erosion of trust across UK politics and business](d6b5d98b-ed0e-491c-987b-21dd19487b6a.md) · *ft*
 - [Indian cosmetic start-ups harness the rise of ‘boss lady’ energy](dff3b960-d847-4f60-b3f0-df590872bdd0.md) · *ft*
 - [National Savings lifts rates on two accounts](4bbe754c-dd96-4118-9005-0b5a013c9fae.md) · *ft*
 - [Macron restarts France’s ‘nuclear adventure’ with plans for 6 reactors](4fa9478e-eed3-4aa1-b6fc-834a34cece6d.md) · *ft*
@@ -116,6 +130,7 @@
 - [Zeleidy Crespo steals the show in Carlos Acosta’s 100% Cuban](289a54cd-222f-40c2-9149-091f4f411167.md) · *ft*
 - [Affirm shares plunge after botched earnings release shows wider losses](028c74e0-906a-4ae3-bc52-9288c39f81ec.md) · *markets*
 - [FirstFT: Fed under pressure to raise rates faster as inflation surges](3ec129b7-74c4-42de-b4e5-463653ce875c.md) · *gillian-tett*
+- [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](04c676eb-c72b-47a9-ab71-a39a57fed1c8.md) · *ft*
 - [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](0ca4b095-ad75-4e5e-abd3-f7d325276449.md) · *ft*
 - [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](1587dc75-f428-4973-8dab-599bea87c79c.md) · *ft*
 - [Live news from February 11: Brent crude breaks $95 on prospect of Ukraine invasion, US inflation surge knocks consumer sentiment to lowest level since 2011, Biden administration prepares for end of ‘full-blown’ pandemic](17d82513-f6e3-46f3-825e-5c666b737d09.md) · *ft*

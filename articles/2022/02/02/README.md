@@ -1,18 +1,22 @@
 # 2022-02-02
 
-150 articles · [February 2022](../README.md)
+174 articles · [February 2022](../README.md)
 
 - [Letter: A premiership that will forever be linked with food](ce24720e-95ac-407b-bf28-b4510c28ec74.md) · *ft*
 - [FT Crossword: Number 17,008](030bfa8a-51a2-41be-a178-ca389c2b6d3e.md) · *ft*
 - [Letter: A path to peace exists in the Russia-Ukraine dispute](cc52db0a-6a38-41b1-bca6-e22e359063bf.md) · *ft*
+- [Letter: Three thoughts on our negative attitude to ageing](69fbda6a-33cf-4cde-b8e5-f20e664f648e.md) · *ft*
 - [Letter: Germany’s business ties do not lessen risk of war](0bd0fbc7-6a4e-4a14-b643-b6c0d603953c.md) · *ft*
 - [Letter: HMRC’s digital pilot gives one reader the giggles](d1d88f24-ccd7-47c3-b99e-05209c9d0aad.md) · *ft*
 - [Over 7mn at risk of ‘financial exclusion’](150e1a13-c2bd-4aff-8cfd-5cb55373a09c.md) · *ft*
 - [Amazon adds 25,000 workers in UK to handle Covid sales boom](354328ff-e8a1-48b0-8594-0633de1e149d.md) · *technology*
 - [Letter: Investors need the short sellers to provide a market corrective](50373787-b9c7-45cd-ab1e-a6c9e5472777.md) · *ft*
+- [Levelling-up blueprint devolves Whitehall powers to regions](03b9557e-4ee2-4401-b2cf-ddac4f4c6c7a.md) · *ft*
 - [MPs call for single agency to fight fraud and economic crime](701c89fb-d7a8-4fc2-9305-beb2f0ce71f4.md) · *ft*
 - [NFL sued for racial discrimination by ex-Miami Dolphins coach](4a83c01b-7db4-4603-80b7-39c15d85e95f.md) · *ft*
+- [Boris Johnson’s Commons apology fails to win round electorate](0c8449e6-14a0-41e7-88f1-fa9c2bfd51f2.md) · *ft*
 - [Western Australia keeps border shut to protect world-leading mines](8106a3b4-94a4-489d-8c9e-c3ad3345dd58.md) · *ft*
+- [Alphabet: ignore the stock split, look at how revenue is divided](50d2fbb7-8e2f-4484-81d5-32b5aa2fb15a.md) · *markets* (equities, lex, technology)
 - [Letter: Putting Man Utd’s links with Aeroflot in spotlight](cb45a8ea-2c67-433a-a746-4163931d558b.md) · *ft*
 - [Letter: Why No 10 parties seem ‘entirely understandable’](66ee3345-e5c0-4c2c-a64e-0761d8ca4b32.md) · *ft*
 - [EDF stand-off with Paris revives nationalisation talk](36a20ace-7c6a-4dd8-b270-372a37f5aa53.md) · *ft*
@@ -31,6 +35,7 @@
 - [Big Oil groups regain swagger with largest profits in years](08a4bff4-29c3-46ac-b026-7202afddb794.md) · *markets*
 - [Gene editing: pig hearts and the new era of organ transplants](72c888a8-c0e3-4d66-8446-b554ad523529.md) · *ft*
 - [Miners place next bets on Russia with $15bn copper plans](d2c1cdad-f075-42a9-9372-2b54269f6316.md) · *markets*
+- [Addressing poverty means financial education in primary schools](21f7c59c-985f-4d13-81ae-1d84f6915dd3.md) · *ft*
 - [Further reading](ff6061f9-3e0c-4488-9a59-c5955316cbfc.md) · *alphaville*
 - [EU to outline tech standards plan to counter China influence](531194f3-feb3-4222-a949-f9f17618b618.md) · *technology*
 - [Activist investors descend on ‘bargain basement’ UK companies](d50a5760-7398-477e-a525-09898509a40c.md) · *ft*
@@ -38,10 +43,14 @@
 - [Edinburgh bids for tech glory — again](02896280-4a97-41de-b050-176f6cf1f26b.md) · *technology*
 - [Do I owe tax on my cryptocurrency portfolio?](3a8e4039-c9a2-471f-916c-705282f45135.md) · *markets*
 - [CTM festival, Berlin — organs in crematoriums, drag queens in Kreuzberg](60609fc8-8549-4f82-9cc0-eb122626f01b.md) · *ft*
+- [KPMG partners who were told to ‘stop moaning’ last year receive a pay bump](8136ef94-4c20-4be2-b70e-6e607ecfa2b3.md) · *ft*
 - [Has the Fed ‘put’ been put to bed?](9e2a743d-5420-4470-a204-abaa2253475e.md) · *markets*
+- [China pours money into Iraq as US retreats from Middle East](f2ef2f3f-c663-4ce8-82d8-8c95ba23de97.md) · *ft*
 - [Has plant-based meat peaked?](458eb848-5bf2-49d3-8b36-d38acb139f0f.md) · *ft*
+- [Amundi defends passive approach to ESG after ETF assets soar](8871ff05-7133-4c17-86d1-c580908b00c2.md) · *markets*
 - [EU sustainable finance rules to defy greenwashing accusations](cde95c15-e2e5-4d4e-a485-210b10947fc3.md) · *ft*
 - [Australia backs rare earths mine to reduce China’s supply dominance](552274c4-221a-49ac-91dd-562c51655e76.md) · *markets*
+- [The Fed says nothing, and the market won’t listen](82b3e7a0-1e09-48a0-a774-77369a300322.md) · *unhedged* (markets, martin-wolf)
 - [Santander pledges to raise shareholder payouts as profits recover](e13af549-5780-4352-b998-7fc04e25bddc.md) · *ft*
 - [South-east Asia’s tech funding ‘gold rush’](0777851d-b854-4d4e-8682-c3c42230a106.md) · *technology*
 - [Aristocrat’s £2.7bn acquisition of Playtech unravels after lack of support](409d624c-ef30-40dd-8ebc-24b41252a0bf.md) · *ft*
@@ -57,15 +66,19 @@
 - [Eurozone inflation hits record 5.1% in January](ef5ce3b5-f8a6-43ca-9a4d-3a507d12ddab.md) · *markets*
 - [Orsted gas assets offset slow winds and energy crisis](a9193b58-fb06-4fac-ab16-82aa5f844820.md) · *ft*
 - [Novartis says all options open on Sandoz after private equity interest emerges](fab339f9-3cde-49d9-b52d-5f76235c572c.md) · *markets*
+- [Hot and sour chicken and pineapple soup with rice noodles — a Ravinder Bhogal recipe](5f3653c4-31f4-412f-9700-595f37213b7d.md) · *ft*
 - [Love Marriage by Monica Ali — matrimony under the microscope](2c9dd3e6-6843-4606-99dd-58db8c3ec159.md) · *ft*
 - [Natural wonder — the leafy luxury of São Paulo’s newest hotel](d97a65f8-c823-4fa5-9109-9bcccb5f5e48.md) · *ft*
+- [Strikes: soaring UK inflation spells an end to industrial inaction](2d043531-9a0b-4740-98e2-8f67606e5677.md) · *lex*
 - [‘It’s greenwashing’: Climate Action 100+ members let standards slip](911da247-43fb-41a9-836e-8388788eb6d8.md) · *markets*
+- [Sony bets on multiplayer games in battle with Microsoft](526729f0-cd84-43a3-b3b9-ab2f635460ea.md) · *technology*
 - [Harbour Energy’s Phil Kirk to step down](42f8ca22-b373-439d-86ca-15cc562f4848.md) · *markets*
 - [The Lex Newsletter: Brexit red-tape bonfire is more of a slow smoulder](435aa323-43ea-4aa6-bf97-9e4eb28464ae.md) · *lex*
 - [Former Orpea boss in spotlight over share sale as care scandal deepens](655e092f-fd14-4428-a56d-0eaec68c6096.md) · *ft*
 - [Van Gogh self-portraits — a landmark exhibition at the Courtauld](c1a500a5-f779-4036-a7cb-c48b40e940a5.md) · *ft*
 - [Europe must act to save the peace settlement in Bosnia](bde081bf-c1ac-4edc-b450-1992b14f0721.md) · *ft*
 - [Opec and allies agree further gradual increase in oil production](9da4cd41-fcc4-4c13-938d-00ff8bc1d499.md) · *markets*
+- [Boris Johnson’s survival shows Tories do not fear Labour](b9ef63d9-fdfe-47aa-81e3-e860e0521432.md) · *ft*
 - [Annington Homes offers £105mn to settle MoD housing estates claim](131c16b4-011c-4715-bc7d-4e3ab051dab1.md) · *ft*
 - [The US doesn’t need CPTPP to assert itself in the Asia-Pacific](725f3bdb-c5b9-424e-83f5-62a2f395172f.md) · *ft*
 - [EU faces down critics over green investment label for gas and nuclear power](0acb5e0f-8322-413f-911d-fda09951ea99.md) · *ft*
@@ -77,10 +90,12 @@
 - [The Georgians — the age that shaped Britain, for good and bad](5802c43c-5548-4a96-a527-b8b55dd16e95.md) · *ft*
 - [FCA research backs overhaul of ‘capital at risk’ warnings](33e96ee2-6a81-49e3-ac18-b8d5386a8b3b.md) · *markets*
 - [Vodafone/Cevian: slow-moving giant is natural target for activist](a920398f-1f8f-4198-80ab-e750d7825f14.md) · *lex*
+- [The kids aren’t alright — and neither are their parents](965baa58-af12-4d69-b6b6-d9ed064554a5.md) · *ft*
 - [CNN chief Jeff Zucker resigns after failing to disclose relationship with colleague](8c7d48b0-eaac-421e-a38e-c54f354becdc.md) · *ft*
 - [Top German court instructs Facebook to divulge data on users who insulted MP](21669843-a9da-4382-a6ae-a82d1a9d375f.md) · *technology*
 - [Mikaela Shiffrin’s guide to Colorado](af148242-8c5a-44a5-ba48-7ef7a4d7e35e.md) · *ft*
 - [PayPal shares plummet after warning of weaker growth](41eb5628-79d3-416b-8432-b11fd1ceb905.md) · *markets* (equities, technology)
+- [Why US workers will return to the labour market](8ddfe856-e5a6-47d9-903f-67e863d25ff5.md) · *ft*
 - [Flashes of genius in Opera de Paris’s Nozze di Figaro and Khovantchina](579fad7e-e666-4a98-8397-25d63c7cca7d.md) · *ft*
 - [Gabriel Byrne is captivating in one-man show Walking with Ghosts](88f1c3c3-92b4-4bbc-83d5-2c58ba436e78.md) · *ft*
 - [Hot property: California wine country](b9fa6f9b-9233-4122-b2d9-38955272284f.md) · *ft*
@@ -88,6 +103,7 @@
 - [Spotify spat shows why Joe Rogan and his podcast matter](0f988d96-3262-4dda-8d49-89ff0a30c462.md) · *technology*
 - [Pandemic forces rethink over traditional working patterns](d6f3c5a1-b606-422e-8f53-252896ef9893.md) · *martin-wolf*
 - [PayPal: fake awakening leaves payments group undervalued](989bd4a1-2ed7-4a8c-95d6-480aceb61671.md) · *lex* (technology)
+- [The limits of western sanctions on Russia](82726ce6-da91-4efe-b1f1-637cad4053c8.md) · *ft-view*
 - [Alphabet spells out people power](51764705-67cf-46c1-8fcd-628a7f8b9db4.md) · *technology*
 - [Government unveils signature policy to ‘level up’ the UK](9b309b98-6b16-46e8-9fab-25e5076d2655.md) · *ft*
 - [Treasury and BoE work in tandem to head off UK ‘cost of living catastrophe’](c7e04d5d-1074-4e2a-8107-776ea227033a.md) · *ft*
@@ -100,6 +116,7 @@
 - [AMC’s meme-stock recovery helps it cut debt costs with fresh $1bn deal](7ee7d7ec-93eb-44ad-b7d7-29dbba3c00e4.md) · *markets*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](007c9224-480a-4013-b951-a2563c33812c.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](0262677b-3bb6-44a0-a86a-3e71ee279c1c.md) · *ft*
+- [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](05c562ad-7ba1-4b40-ba31-bbe91fe98091.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](0a242cee-3184-4780-a89a-9f768ab99c24.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](0fa6d15c-b395-48be-b8ad-69b512132927.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](11202da4-db1b-4739-af25-f436a57ba451.md) · *ft*
@@ -113,6 +130,7 @@
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](37de6b14-e572-420b-a300-120caf251028.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](3807bf44-3874-4d3a-bbae-d86ee0863c4c.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](40597da3-e44c-4d12-b125-8044e69f243a.md) · *ft*
+- [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](4569d666-32c3-4a83-936a-098820cdc7bd.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](4f1cdf28-13fb-40e8-96a7-5ed9857bc1d7.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](656e031c-94ff-414e-b79f-173392f4ca26.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](69d8c042-a4e3-43b8-bba7-fe2cbdbeb761.md) · *ft*
@@ -122,21 +140,27 @@
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](78614484-6550-4ed2-86ce-84a37e1ffeeb.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](7ec1bcdd-a1ab-40ac-b41a-6ef707661b9b.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](82b6546d-3324-4cb8-8ea2-784763eaf83e.md) · *ft*
+- [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](82ebc485-3927-4216-918c-d6c04ea5b661.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](83a130d5-18ca-414c-8387-db7570d4c7b4.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](8cb7d8e6-40da-443c-ba23-4c5b216c8d31.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](8d659a61-d734-4f4f-a401-6f0a17c61cd1.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](9180bae6-41db-403c-93c1-41754b11ce18.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](91baa6e9-0256-4d31-ac33-3decf1ebf47a.md) · *ft*
+- [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](958fee8a-2a24-406f-b80d-039c78eb2f68.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](989761fc-e2bb-4dd3-82ac-d8f54085edef.md) · *ft*
+- [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](99f5eb03-0853-46c1-a95c-158b0e1b69d6.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](9ea5086b-4b21-48cc-bfb3-00be526205ec.md) · *ft*
+- [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](a0182565-e4d5-4ac7-9cab-831d992328fb.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](a0298652-0c35-48f3-9a38-4fcf2bf09f45.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](a08e3242-16c0-463a-85e4-f23e2a2bbeb9.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](aa337482-331a-45f6-abe2-d09f06b9ce68.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](acd67391-67e7-47d7-8690-42cf9838b685.md) · *ft*
+- [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](b4809c5f-b4eb-4c8d-a3f0-80a3621d1f68.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](b5657999-5b10-4848-bfe4-7ca1a3dfa228.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](b58f7f38-4dae-4fb1-ac50-e14156d4e5ca.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](be4893aa-38f3-40c5-bb01-994ede0b4284.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](c1d909c2-76ff-4694-807b-9af818964290.md) · *ft*
+- [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](ca50d41f-2964-45e3-ab11-def40acc76f7.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](cb861c1e-e0c3-4d04-b544-928b60d13540.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](cc6d2ebe-d00f-4556-97c8-4d2c9bdfeadc.md) · *ft*
 - [Live news from February 3: Bank of England raises UK interest rates, US stocks suffer worst day in almost a year, Amazon to raise Prime membership fee](d0d4d73a-999c-4407-95a7-b040922c21cd.md) · *ft*

@@ -1,0 +1,49 @@
+# 2022-03-13
+
+45 articles · [March 2022](../README.md)
+
+- [Kirin looks beyond beer with $870mn push into healthcare and pharma](1d99a0be-6e76-4327-8516-da549a5f767e.md) · *ft*
+- [Meet the Mozart of watchmaking – and his mentor](609a16f8-706c-4db3-a0ae-8b61165e0f4f.md) · *ft*
+- [The truth about ‘shadowbanning’ is more complicated than influencers think](532d7a85-33c8-4488-a57d-9b226c77417a.md) · *technology*
+- [The worry of what to wear to work is shifting](ebb02781-8817-417c-af0a-21379b8606f9.md) · *ft*
+- [Rival Libya leader sets sights on Tripoli to replace administration](a685f82d-ac20-4131-bbb9-dd3cab921732.md) · *ft*
+- [Russia’s invasion to have ‘enormous impact’ on world food supplies](ad225932-5600-432f-b8bf-e31b8050c73a.md) · *markets*
+- [Oxfam GB chief: ‘Doing good can’t be an excuse for tolerating harm’](4ab445ff-04e9-4410-8f15-dcbea76abe4d.md) · *ft*
+- [Russian strike at west Ukraine base kills 35 as offensive widens](8a9c8e30-eada-4061-9765-9d8e71805512.md) · *ft*
+- [India’s disappointing silence over Ukraine](9e8af1a9-da07-4fb4-ae0e-6f6986ea5b75.md) · *ft-view*
+- [El Salvador prepares to launch bitcoin bond: ‘If this fails, a lot of doors close’](5972099a-8a8c-4a85-8216-912cd78b710b.md) · *markets*
+- [UK plans to overhaul human rights laws come under fire](5a27d19c-af2e-4737-9c22-9b6cad4f3aa6.md) · *ft*
+- [US and China to meet in Rome for high-level talks focusing on Ukraine](c8b3153f-02a9-473a-a52f-86fb59f5c838.md) · *ft*
+- [Daniel Pink: regret can be a rich source of inspiration](df661f84-9c77-4c01-b8fe-1b8508867313.md) · *ft*
+- [Iran’s Revolutionary Guards claim strike on Israeli target in Iraq](795ff1cc-fb59-4256-a87f-fdc4020d4853.md) · *ft*
+- [‘Great resignation’ adds to appeal of online MBAs](0137c5e7-a04f-4c10-90e6-5e0a3c808d63.md) · *ft*
+- [Do online MBAs broaden access to business education?](17619575-fb4e-4faf-8b69-52033be56fd3.md) · *ft*
+- [How to choose your ideal online MBA — and get a place](7ecda4ec-c03d-4671-ac9d-234f1a6857e1.md) · *ft*
+- [Business schools look to AI and VR to enhance digital courses](25aa54ff-21ec-4639-b0ea-37d24e50560e.md) · *technology*
+- [Moocs face challenge from new generation of course providers](6c185bf2-448a-4a6f-8690-d7dd3b387b9b.md) · *technology*
+- [School flexibility helps students handle online MBA pressure](b9ddf201-ba0f-441d-bc16-5da1041c1c25.md) · *ft*
+- [An active week for alliances](1e479392-b479-4fad-8ee7-5443e65022db.md) · *ft*
+- [Russia has asked China for military help in Ukraine, US officials say](30850470-8c8c-4b53-aa39-01497064a7b7.md) · *ft*
+- [Politics class: UK plans to overhaul human rights law come under fire](97ec74ce-e98b-44d2-baf0-56d45290df23.md) · *ft*
+- [Geography class: Russia’s invasion to have ‘enormous impact’ on world food supplies](1f467b98-1a51-4b66-b72e-8bdd034a0a8c.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](086baa89-f158-45f0-a5e0-d0a86d5fbcef.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](2919e76a-6603-43c8-af0c-d7819000a104.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](364ea58e-efb3-4a35-a80d-27da869c4436.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](397a6421-5434-4951-aab1-bb6371bec691.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](4d05382a-4e95-4ec7-86f4-b4a196cc9c41.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](61c52ff8-555c-4c5e-aa2e-7ddc420e5529.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](80114ea5-9887-4578-8ca6-a3231058955c.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](88358db6-fbee-4638-9a60-a73d4718b8b4.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](930a75da-5960-4316-a0bf-8d09717d84a1.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](a15d0054-8f55-4951-a55a-61321dc73f6e.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](b132d619-47b5-47e7-9f24-907ef75f3b3f.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](bee7dc0a-5b4a-4c12-b001-78006494f7e7.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](dc41ff80-d5e7-49f6-9b61-fa67215daa96.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](e21c2285-f0bc-45b9-b601-6acfd76ffcb3.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](e827a7de-1da1-4256-bbac-4e4fa64d6e09.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](e926ccc4-db65-44a2-8dac-f36c45f10325.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](f8c8669f-40d4-4893-b67c-fc82ca18f797.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](fa5d6b00-33f6-46ed-8ba0-3496f92dfe0c.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](fc950b30-76b8-4fd8-83e8-cf27b75eb21f.md) · *ft*
+- [Ukraine war news from March 14: US officials say Russia asked China for military help, Johnson to press Saudi Arabia on oil production](fe7ebf8c-e89d-4b0d-b827-e2914c1d29bd.md) · *ft*
+- [Economics class: Cash Isas remain popular despite the drain of inflation](3c3b8a11-6ede-4f4e-8915-8b3888f761ca.md) · *ft*

@@ -1,0 +1,97 @@
+# 2022-03-11
+
+93 articles · [March 2022](../README.md)
+
+- [Letter: Offshore wind will make high prices permanent](ee6fa7c6-b02c-433f-a5e2-8166a33836dc.md) · *ft*
+- [Letter: Zelensky has hard choices to bring conflict to a close](81a3975c-3e7e-4351-9643-0491e8005d03.md) · *martin-wolf*
+- [FT Crossword: Number 17,040](fa357f11-4679-425c-b755-08f66a4417eb.md) · *ft*
+- [UK’s troubled new armoured vehicle puts army overhaul at risk](7e829f74-7772-4685-83f4-c7808b8175a1.md) · *ft*
+- [Ukraine war hardens Washington’s Asia allies on China](bcf45320-78f4-41d4-9ed3-668e29f5bdff.md) · *ft*
+- [Letter: UK plc is short-changed by its fund managers](f436dc25-25d7-4702-8b51-e5d0ac2eef0a.md) · *ft*
+- [Letter: Cyber security defence requires some basic steps](58fa2c87-ade3-40eb-91f8-90f914612f5d.md) · *ft*
+- [Letter: Accident lawsuits could ruin self-drive car brands](ab028478-04b6-4c32-9b5a-2f9c5fe2be42.md) · *ft*
+- [Letter: Give fathers an incentive to help out with childcare](a1d51c8d-342b-4a13-b27b-9daa50ac03f2.md) · *ft*
+- [Critics call foul over GlaxoSmithKline’s vaccine push](8af1af89-4705-42cd-ba3b-c1c57ed4f1a3.md) · *ft*
+- [Tommy Hilfiger: ‘I always thought cowboys were so cool’](9b0765ff-1bc4-4210-b4a6-6a17d03aaed0.md) · *ft*
+- [A message from Moscow: ‘It’s like I’m in a nightmare. And I can’t wake up.’](9222a830-c34d-4862-b89a-279d036d6e51.md) · *ft*
+- [Poland welcomes Ukrainian refugees](c48c79ff-de59-4008-9b17-c3b5e742514e.md) · *ft*
+- [Roman Abramovich’s London empire crumbles](503d9987-4494-44be-b8c7-a2e43fba48ba.md) · *ft*
+- [China’s tech platforms become propaganda tools in Putin’s war](d460c6f6-ffc7-4d61-9350-bef378fcc5c5.md) · *markets* (equities, technology)
+- [Further reading](77e2a83e-45f4-4826-b701-3d2a113a5047.md) · *alphaville* (markets)
+- [What Le Corbusier got right about office space](605c605b-89e2-47af-b908-3d77cb889689.md) · *ft*
+- [Cinema tickets for ‘The Batman’ take flight](8a71e787-24ef-4c27-bc77-621a97f6ed8c.md) · *ft*
+- [Inside Putin’s circle — the real Russian elite](503fb110-f91e-4bed-b6dc-0d09582dd007.md) · *ft*
+- [The great NFT sell-off: has the digital collectibles craze hit its peak?](46349496-790a-4223-8c65-d6a0bde897bc.md) · *markets* (technology)
+- [Endgame in Ukraine: how could the war play out?](e2663cb2-d1ad-4c67-bbbf-dda0330da075.md) · *ft*
+- [How to take a hands-on approach to your Isa](e000e9a9-950d-4ef0-894a-906424d5f2fa.md) · *ft*
+- [Poland welcomes Ukrainian refugees](21eb104a-fbb4-489c-8999-5dcba0792b65.md) · *ft*
+- [ESG investors accused of ‘failing’ over Russia](fad3e241-08fa-47fc-bdbd-32dd5b72403d.md) · *markets*
+- [Versailles summit debates Ukraine membership and EU energy independence](70ab27d6-d93a-4b10-99f0-f2d470ead786.md) · *ft*
+- [Fatoumata Diawara: Maliba — songs inspired by the manuscripts of Timbuktu](b5aba237-d18d-4dfd-af2e-b10746f392d0.md) · *ft*
+- [Cécile McLorin Salvant: Ghost Song — gripping juxtapositions](946e9bb7-85ea-4491-a89d-64ba05c46cd9.md) · *ft*
+- [Russia targets new cities and calls on foreign ‘volunteers’ to join fight](e4778432-ec5f-4bad-a7f3-6c8cdb7143d9.md) · *ft*
+- [UK economy rebounds but Ukraine war clouds outlook](5baf3de4-918f-4bab-9844-45f89dcc1495.md) · *ft*
+- [China tech stocks set for worst week in a year on regulatory woes](ab437a88-bed4-44b4-807b-db64184806a3.md) · *markets* (equities, technology)
+- [EU and UK open antitrust probe into Google and Meta over online ads](5e9540ea-cd7e-4bbb-9fe5-2e4251118064.md) · *technology*
+- [Evraz directors quit in wake of UK sanctions](fcc0f2c7-e687-4d9d-986e-11a32bf481c1.md) · *ft*
+- [What’s the flap about butterflies?](baa00f0a-85d1-478a-80ac-64a880b4687c.md) · *ft*
+- [Tailoring icon Gianluca Isaia’s guide to Naples](00452db5-8ee5-491c-a338-421badbd21ae.md) · *ft*
+- [Gender fluidity in fashion is older than you think](7c3766f2-4e00-4ee6-a782-877e12e1151c.md) · *ft*
+- [Kojey Radical’s Reason to Smile — a family affair](3ccee0ea-df61-4322-ba47-237e8f9c186e.md) · *ft*
+- [Deutsche Bank board nets bigger bonus rise than lower ranks](8da4356a-d5e7-4be2-80a1-5c45997cf609.md) · *ft*
+- [In the Margins, by Elena Ferrante — an ode to reading and writing](6e7e9ae5-8676-4bdf-82e7-f0b0251052c3.md) · *ft*
+- [Isa Guide 2022](e4291e81-3a20-4382-a702-5cfd0344c81f.md) · *ft*
+- [FT Weekend Quiz solutions](7212922d-e8d9-4298-9265-5405c5091059.md) · *ft*
+- [Eco trip: beautiful and sustainable homeware](f49cfc8c-25a0-467f-9ee4-8278eca28524.md) · *ft*
+- [The Exhibitionist by Charlotte Mendelson — a vivid family portrait](6763b8ce-7fd7-4ee2-bd79-4e3abefe5b1f.md) · *ft*
+- [FT Weekend Magazine Crossword Number 580](e4f173cd-0aaf-4066-bf52-2059f2735f12.md) · *ft*
+- [FT Weekend Quiz: Robbie Williams, Simone de Beauvoir and ‘The Waltz of the Little Dog’](0a80472b-08c0-4846-86c5-46d414b2a36f.md) · *ft*
+- [The Slowworm’s Song — a voice of confession from Belfast’s Troubles](0f551d93-d445-4b76-b4fe-9c4bab018291.md) · *ft*
+- [FAWUK out below!](c2429bb6-7aef-4f6f-afc2-5f7157e5c67a.md) · *alphaville* (markets)
+- [JPMorgan accelerates senior relocations from Hong Kong to Shanghai](1f17267c-9f53-4f56-b54f-b790a73bf808.md) · *ft*
+- [Sticky inflation is just the beginning](e7b5570d-0d27-4d0e-a2fa-0311241caa80.md) · *unhedged*
+- [BlackRock funds hit by $17bn in losses on Russian exposure](e7967c06-77f3-45f6-9bf5-f141f899dba5.md) · *markets*
+- [‘We’re at the limits of our capacity’: Lviv struggles under weight of refugee crisis](d40e0091-a972-4bf9-863d-800debb0a1f3.md) · *ft*
+- [Pearson rejected £7bn takeover bid from Apollo](b71a591f-e773-41df-ba90-221fd23cc53c.md) · *ft*
+- [Can indigenous knowledge help us design a more sustainable future?](fdad3be6-89ca-4ae5-a438-50f2c2b7a4a2.md) · *ft*
+- [Happy birthday to Europe’s sustainable finance directive](c1ef2bb9-282f-420e-9237-65de009ba952.md) · *markets*
+- [UK to impose sanctions on 386 members of Russian Duma](76b08c8d-3b49-4f40-9cda-30ff561c4ac9.md) · *ft*
+- [China developers: record junk yields keep pushing limits](3b45b141-a7f1-4b18-9515-74008e8f6105.md) · *markets* (lex)
+- [The Lex Newsletter: Europe’s Faustian pact with Putin has unravelled spectacularly](c2137731-19d3-40ec-812f-d7c2a1aca7ee.md) · *lex*
+- [FT Europe Innovative Lawyers 2022 open for submissions](59a1d3ad-4a19-408a-91cf-f4378f3c9c5d.md) · *ft*
+- [Britain welcomed me kindly but Ukrainians are being betrayed](a47f19c2-bb0a-4897-99f4-c5c2dc57b758.md) · *ft*
+- [Argentina’s congress approves $45bn debt deal with IMF](4a59f631-7a86-49f2-9081-0b08d0407243.md) · *ft*
+- [Sustainable Living Special](d1a33ddf-beca-4ee5-ac12-fea90851e2ad.md) · *ft*
+- [Bond investors left in the dark after some Russian borrowers pay up](c4251d70-23c6-43d5-b427-faceab23d646.md) · *markets*
+- [Iran nuclear talks should be paused, says EU’s foreign policy chief](7a0c9779-908a-4e25-9d96-9bbf69376e4f.md) · *ft*
+- [Investors buy gold in response to Ukraine war](135418bb-9b86-43ac-b7d4-de2bf4c1a327.md) · *markets*
+- [Deutsche Bank: more pay stretches targets](135b95f0-6a75-4a13-9407-b14d03f3381b.md) · *lex*
+- [Met police breached rights of Sarah Everard vigil organisers, court rules](254bd435-6588-44db-b55a-d205830709f5.md) · *ft*
+- [Lessons for the next pandemic from two years of Covid](c9640c9c-5a65-49fa-a8b2-c22cc1ffe508.md) · *ft-view*
+- [Forget Endurance: the real star of Shackleton’s escape rests quietly in suburbia](efcc8626-f759-462e-b10d-a03998cbf9ee.md) · *ft*
+- [Dozens of US legislators back resolution against Northern Ireland amnesty](f1407ff1-30dd-4372-9bd5-3a0fdf768f32.md) · *ft*
+- [North-east England outpaces London in buy-to-let returns](a0c54328-caba-4d7a-a35b-e5c9b78bc22a.md) · *ft*
+- [The rediscovered Georgian landscapes of painter Thomas Robins](ceae74ef-89f2-4982-9e00-240c16e7051c.md) · *ft*
+- [UK to loosen Chelsea restrictions amid Abramovich sanctions crisis](f1e162dc-ea02-4193-ac67-f9f2548dd41e.md) · *ft*
+- [War brings echoes of the 1970s oil shock](0153f1e8-58f8-4d5a-a2f3-ec0d32919edc.md) · *markets* (ft-view)
+- [Inflation alarm focuses the minds of investors](c57776ee-232e-426d-834a-47df81f50ff3.md) · *markets*
+- [Biden warns Russia would pay ‘severe price’ for using chemical weapons in Ukraine](7fe6a5d4-78e0-4c40-9a42-cfce12cbae4d.md) · *ft*
+- [Burberry celebrates what it does best](bbf804a8-872f-4f71-a196-32ac60151c67.md) · *ft*
+- [Investors’ Chronicle: Prudential, Domino’s Pizza, Fresnillo](ad50ba23-fade-4519-b52c-a5f886cee0d5.md) · *markets* (equities)
+- [Directors’ Deals: Abrdn insiders top up after weak results](16c13592-4e49-4309-926e-124911c84533.md) · *ft*
+- [‘It’s medieval’: Mariupol’s signal fades under Russian siege](5a365f22-e751-4db6-b111-5c858c8236c7.md) · *ft*
+- [Pearson: Apollo can offer a lesson in restructuring](bbeed09d-6785-4ea2-b007-24bb40ec1e48.md) · *markets* (lex)
+- [Big Tech’s Jedi empire under scrutiny](799894e0-394e-44dc-82e8-93239700df71.md) · *technology*
+- [UK public urged to open homes to Ukrainian refugees](7db173be-692b-4d90-b0d6-1e140a1685d2.md) · *ft*
+- [Swap or supercharge: picking a winner in the electric car range race](1ce0fa53-3955-4ad3-964c-c991c5e7cde6.md) · *ft*
+- [Big investors to shift billions from bonds into stock markets](2a10855b-cb97-43bd-a553-275190dc9491.md) · *markets* (equities)
+- [Letter: So that is how Britain’s defence budget is spent](e69f695d-f4e9-4c4b-903d-b0ef2ef292da.md) · *ft*
+- [Letter: Consequences of invasion will affect us for years](814ffa78-fe9f-44a1-aaff-7ef383ccb4a5.md) · *ft*
+- [Letter: Europe failed to dismantle Nato after fall of the wall](6f6eca2f-e1f3-4ee4-bb1a-835627ecdde4.md) · *ft*
+- [Letter: Plaudits for the FT and its ‘longue durée’ coverage](aaad7b53-34bd-498e-91bc-cc28b5efdd01.md) · *gillian-tett*
+- [Letter: Russia’s psyche was forged in very different furnaces](c4178722-d4a4-4574-945a-d339729ef23f.md) · *ft*
+- [Letter: What Napoleon’s retreat from Moscow can teach us](30ae8e3c-d281-4d0c-9d3c-7dfcb4f757e1.md) · *ft*
+- [Letter: Wodehouse character can buttle with best of them](6f2a0977-6e31-4ddf-8c52-f658e8fc6f00.md) · *ft*
+- [Letter: Hydrogen is the ideal complement to renewable electricity](ea259c7c-039a-4450-a62d-92dfb2ce14b0.md) · *ft*
+- [Russia to block Instagram in widening of media crackdown](e208d218-0a62-4bfd-9018-6df69fa80e88.md) · *technology*
+- [Kharkiv: a personal chronicle of war](74a758f7-d3ef-4ba5-bd9f-155d648f9e5e.md) · *ft*

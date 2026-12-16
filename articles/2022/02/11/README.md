@@ -1,6 +1,6 @@
 # 2022-02-11
 
-138 articles · [February 2022](../README.md)
+144 articles · [February 2022](../README.md)
 
 - [Letter: How money laundering will do job of levelling up](1de04812-8c5d-4810-a677-616c8f4c6740.md) · *ft*
 - [Letter: QE required better odds than a ‘fighting chance’](e34ee13f-00df-4f50-a271-51d9bc392975.md) · *ft*
@@ -67,6 +67,8 @@
 - [The home in 50 objects from around the world #16: the cabbage plate](0afa1db9-d346-4c1f-a5d8-91f30cc3fced.md) · *ft*
 - [Ben Sakoguchi’s art from America’s concentration camps](02a014c0-7d1b-4a77-9914-255eaf2b7839.md) · *ft*
 - [Frieze Week LA unites a city that refuses to be centralised](59ba8b45-4765-4f4e-840f-f57d00efeb31.md) · *ft*
+- [FT Weekend Magazine Crossword Number 576](1921d7ef-47ab-4f2b-a741-0b13b9c7080c.md) · *ft*
+- [FT Weekend Quiz: a city in Maine, Pinkie Brown and the House of Saxe-Coburg-Gotha](1bb48b9a-376b-4476-ab7e-eea4eac321d0.md) · *ft*
 - [Christine Messineo, new director of Frieze LA and Frieze NY, on loving the local](1a4a140d-3f77-4650-8814-ef8be0c3b820.md) · *ft*
 - [On comedy, Jimmy Carr and freedom](b4c95d19-602d-4c5c-92c0-90eaa0bd678a.md) · *ft*
 - [Lisson Gallery joins the LA art-world influx](6663c7eb-0cea-4af6-998d-af93d9d38019.md) · *ft*
@@ -88,10 +90,12 @@
 - [Brie spirits: accessories for cheese and wine parties](f17395bf-709e-4992-aeba-702767c022ab.md) · *ft*
 - [Why the British love quizzes](bbd53e5a-a581-4485-b6b8-174d4831bda4.md) · *ft*
 - [Russia’s central bank raises interest rates to five-year high](74c2df25-278b-4d42-bc11-9985926ced34.md) · *ft*
+- [David Chalmers: ‘We are the gods of the virtual worlds we create’](1acecec4-e157-47c5-921e-e2c727f1c53d.md) · *technology*
 - [The Lex Newsletter: soaring inflation adds urgency to search for pricing power](cbccbf57-ecbd-44b9-8615-0e74e8f4a370.md) · *lex*
 - [Saab chief defends ESG credentials of defence industry](b9e84dd5-fdae-40a6-83c9-b2897f8f78f2.md) · *ft*
 - [Barry McCarthy signs up for tough workout as Peloton chief](f316e3a0-9bae-4ff5-bc79-5a28e18b786b.md) · *technology*
 - [Vapes and heated tobacco bolster sales at British American Tobacco](b7801e17-012c-4914-a445-07a6e77ab3ef.md) · *ft*
+- [Watchdog sounds alarm on financial risks of Europe’s property boom](02d474fb-0ec4-4994-93c4-25067e39d8ba.md) · *ft*
 - [GFG disputes it offered only £500 a month towards unpaid £20mn tax bill](6d34f9f3-202b-4753-a40a-dffb61fff46f.md) · *ft*
 - [Freetrade ordered to remove social media posts by FCA](dfbd6e43-9a04-4bb5-a1e0-8ab1b5b356a0.md) · *technology*
 - [Lata Mangeshkar, Bollywood playback singer, 1929-2022](b9d5dcff-34ef-46a2-aac6-f2f3a7df4e55.md) · *ft*
@@ -110,6 +114,7 @@
 - [Directors’ Deals: Wizz boss offloads shares as reported loss doubles](e5a7ef91-9238-4723-96b7-3ac4fa62251e.md) · *ft*
 - [Investors bet on firmer Fed action as US inflation soars](65987778-5eb7-43f9-a407-f768a80a5153.md) · *ft*
 - [Zillow/super app: creating new businesses adds risk premium](54c68386-44b1-4caf-9b29-6f0469535b67.md) · *lex* (technology)
+- [Ex-Redcentric directors convicted over accounting scandal](14d4638b-dac9-40a0-95b5-61a355375e5e.md) · *ft*
 - [Arm float in troubled waters](c8e6ae23-ac47-4c9c-82c7-2bd08831f3d3.md) · *technology*
 - [The Met police chief finally falls on her sword](036aa8d5-c90e-46ce-82d0-8866b8aa1bbd.md) · *ft-view*
 - [Former FCA board member criticises Solvency II reforms](8029fa66-4ab6-4763-bd32-358b93d2b4a5.md) · *markets*
@@ -118,6 +123,7 @@
 - [Boris Johnson seeks to forge closer economic ties with China](321ffeaf-58b7-4ed5-a367-4d175edbab8a.md) · *ft*
 - [UK edges toward accord over Northern Ireland trade checks](ec8b211e-315e-4527-a1e0-08fff2263566.md) · *ft*
 - [Pfizer’s Covid vaccine for kids delayed after FDA postpones meeting](7f6c133c-3ced-4c07-92e2-7750e6030acd.md) · *ft*
+- [Correction: ‘noble cause corruption’](1808fe19-7dbe-4676-84ab-44ab383c1de8.md) · *ft*
 - [Correction: energy price cap](c1bf209b-56cf-4df9-9c58-c060f529a6d7.md) · *ft*
 - [Letter: Anthropomorphism is not something to worry about](c3b0610d-8d04-4cfe-af46-796db33b4cbb.md) · *ft*
 - [Letter: I object to being called ‘technologically backward’](2ceb75a5-56ea-4190-ac85-9932dc1bec30.md) · *ft*

@@ -1,0 +1,113 @@
+# 2022-03-09
+
+109 articles · [March 2022](../README.md)
+
+- [Letter: Europe’s leaders have two tasks at Versailles meeting](8cac1c1f-63da-4487-a7bf-0b35523fbb05.md) · *ft*
+- [Vladimir Putin keeps world guessing over use of nuclear weapons](07169825-a3ac-4e19-a0d9-59ddbc9d8c55.md) · *ft*
+- [Letter: Priority should be to beef up Nato, not the EU](6d340a60-bebc-43dc-acdf-a54323242c79.md) · *ft*
+- [Letter: A deal on Iran’s stored oil would suit both sides](206a735e-640c-4b8d-9362-adf500c822ab.md) · *ft*
+- [Letter: Pierre Trudeau saved Canada from disaster](8d99bb43-9d61-4d22-9b77-aed410cdbcb0.md) · *ft*
+- [SMBC Nikko complained to regulators over trader’s death after questioning](33c9f47c-d55e-4b74-a3a2-7043f4a67bd5.md) · *ft*
+- [Letter: Zelensky’s steadfastness recalls King George VI](893899fd-6a10-4b7b-9d6c-414fd5996a2b.md) · *ft*
+- [Letter: Big Four’s exit strategies need market scrutiny](8d08318e-cec6-4cc3-9130-8d00fae9e92a.md) · *ft*
+- [Willis chief responds to activist criticism after failed Aon tie-up](e146bb21-a7b5-436a-b5e8-4f125669b00d.md) · *ft*
+- [UK’s sanctions struggle may have broader lessons](02b31099-8825-4d5c-b39c-7d424dd8cdf8.md) · *ft*
+- [When should business take a stand?](5ceffa36-899a-4457-919f-b70902162f64.md) · *markets*
+- [How to hold on to your hair](0dc85436-7a3d-4f1f-bcc6-4a1d2fcc4380.md) · *ft*
+- [Russia’s techies flee country they fear is ‘flying into an abyss’](a8b53d7a-08c5-484e-9dc6-cd4b2d889e3f.md) · *ft*
+- [Denial of denim: Levi’s Russia pullback sparks memories of Soviet era](087fcb3d-d5cb-45e7-84df-30a9020ca103.md) · *ft*
+- [The Andy Warhol Diaries on Netflix — a revealing self-portrait](cc893f9c-55e4-4b90-8c64-9e62ace86d9a.md) · *ft*
+- [The secret US mission to bolster Ukraine’s cyber defences ahead of Russia’s invasion](1fb2f592-4806-42fd-a6d5-735578651471.md) · *technology*
+- [Virtual Veronese at London’s National Gallery — miracles of art and technology](3012b87f-87c0-461e-ad08-07ff2431848a.md) · *ft*
+- [Think big — there’s a lot to like about oversized jackets](302ee462-dbd6-41f6-bf70-ac70a7fad7d4.md) · *ft*
+- [‘Tech wreck’ looks more like another dotcom bubble bursting](74171839-0892-4270-b4b4-abea037ea0c4.md) · *markets* (equities, technology)
+- [What’s going on at Tiger Global?](9f9f44da-c511-42f9-b610-9ed23b9c9559.md) · *ft*
+- [ECB pursues flexibility as divisions deepen over Ukraine crisis](2e2da65d-d611-409e-9981-3b50ef2699bd.md) · *ft*
+- [Beijing takes ‘war lessons’ from Russia’s military tactics in Ukraine](4523d326-f79e-4924-aefc-ef3ceed93a01.md) · *ft*
+- [What does banning Russian oil mean for global energy markets?](f98e62e3-7008-4a3e-b835-55568b74ee30.md) · *markets*
+- [Banks review relationship with telecoms group linked to Mikhail Fridman](519be222-19ca-4af3-b1e5-1eaee4b8210e.md) · *ft*
+- [The stalled green transition](4b4406ff-236e-485f-9e65-c4d0f5788182.md) · *ft*
+- [Tech: young Russians will have to make their own entertainment](a8af7ec1-bd37-48ea-85a3-4b7b92f73af8.md) · *lex* (technology)
+- [Macron’s summit seeks fast-track ‘sovereign Europe’](e6a78529-62dc-4137-8f50-0eea5aef482e.md) · *martin-wolf*
+- [Ukraine accuses Russia of Mariupol hospital bombing ‘atrocity’](717c4244-0dda-4564-8380-6cb1352afd68.md) · *ft*
+- [Stagecoach agrees rival £595mn offer from DWS in blow to National Express](518fb08a-dd65-4bf3-bdc8-76b3c918900c.md) · *ft*
+- [Russian invasion and soaring fuel prices shake airline industry](2bbb3a7d-00e2-4043-b85a-593eb116a9fe.md) · *ft*
+- [UniCredit warns €7bn at risk in ‘extreme scenario’ of Russia unit being wiped out](fae7d5b7-112b-4b41-931c-e53643ab4d36.md) · *ft*
+- [Prudential continues pivot to Hong Kong despite ‘difficult’ conditions](1885f89c-e76e-4315-a677-c0856e695796.md) · *ft*
+- [Grapefruit and tequila jellies, with grapefruit posset top — a Honey & Co recipe](87e14616-9ebb-4b6e-acaf-e1c92a8e761e.md) · *ft*
+- [Cathay Pacific back to burning cash as Hong Kong reels from Covid outbreak](4b9db7b2-380e-47ac-b837-9b26c9328ae7.md) · *ft*
+- [FAWUK: the answers](165636ec-0d19-470c-a6b8-3d9a4d81ecd8.md) · *alphaville*
+- [Investors bet on higher long-term US inflation](0a82b443-57ba-4e79-a75a-77aef0242e63.md) · *markets*
+- [Marguerite Steed Hoffman: ‘You can’t make a great museum by acquiring works one by one’](28b8fe42-5a0d-40dc-b0e1-8bf99b3513e1.md) · *ft*
+- [Seven Games by Oliver Roeder — let us play](4bab3a03-1c91-4b4a-a6d1-5298ccd991ee.md) · *ft*
+- [Binance plots M&A spree as regulators scrutinise crypto trading unit](a3097add-feff-4ecd-8e3d-c5141bff3f8b.md) · *markets*
+- [Sanctions more than ethics have spurred corporate flight from Russia](fed1ebb5-e97d-424f-a313-2bb0d1cb8181.md) · *ft*
+- [Architect of Sweden’s no-lockdown Covid strategy resigns](8769c68b-8bbd-47de-a4a1-6dcdbcb4fcf4.md) · *ft*
+- [Ernest Shackleton’s lost ship ‘Endurance’ found after more than a century](a2e63b23-edf3-46b4-afcf-61f31c7ccbfc.md) · *ft*
+- [Ravi Shankar’s centenary celebrated with family, sitars and superb music](1d9f62b0-6456-4624-b860-e7959612514a.md) · *ft*
+- [English water companies face probe over sewage treatment](38ded0ea-5409-434a-bc48-6280e577cb04.md) · *ft*
+- [Ukraine has saved Boris Johnson for now, but dangers remain](4d85e4f0-1a7b-4a52-aabf-78ecdc008c48.md) · *ft*
+- [Jean Arnault, scion of LVMH, on watchmaking’s Gen Z appeal](e86afcee-72ba-4aa7-a46a-4c44c613928f.md) · *ft*
+- [Tim Cook pay vote shows ISS should not be judge and jury](3aa8470a-7303-4cf0-a747-43cf68a792c8.md) · *ft*
+- [What Google knows about the future of war](344ce524-dc50-4a77-9757-0fde985baca2.md) · *gillian-tett* (technology)
+- [Will and Testament by Taras Shevchenko — a Ukrainian poem that resonates today](1e227089-e764-4b6d-8610-3075654fca4b.md) · *ft*
+- [Doom-scrollers, beware the feel-good social media posts in times of war](4127e072-ef9c-4f98-b823-75299c2970fe.md) · *technology*
+- [Citigroup ‘running out of options’ in push to sell Russian bank](894144b6-c785-4fd5-8a3b-76747bc534dc.md) · *ft*
+- [US probes Barry Diller and David Geffen over Activision trades before $75bn merger](62fb944e-4827-4d90-9cd4-69e0f1f7944d.md) · *markets* (technology)
+- [Marine Le Pen received loan from Hungarian bank with ties to Viktor Orban](808cc9de-221e-4b10-83a4-0e67c01bf21e.md) · *ft*
+- [Dmytro Kuleba: the EU must grant Ukraine membership now](16f6b1f2-4019-4c1b-82a2-a18594932038.md) · *ft*
+- [US ban on Russian oil will have limited effect](619a2b8b-5d72-4e55-a883-f8acd1255d8c.md) · *markets* (ft-view)
+- [Principle or pragmatism? Big brands quit Russia](f2469700-abea-4099-a1d9-2b17cb00a780.md) · *ft*
+- [Boris Johnson faces further calls to soften refugee policy on Ukrainians](2fb6771b-c815-4fcb-bc95-063f7a92b874.md) · *ft*
+- [Vivendi aims for expansion in pay-TV and magazines](092f4e1d-a7f5-4682-a733-75b693639ad6.md) · *ft*
+- [Russia/US brands: cutting business ties is easier said than done](84cae29a-23b2-4508-a715-a4bb3c54307e.md) · *lex*
+- [Amazon accused of possible illegal obstruction of US House antitrust probe](e5c2a3d1-04a5-4ad4-a532-48a936f147e4.md) · *technology*
+- [US IPOs: breakdown of unelectric vehicles leaves floats Oatly dispirited](3c9f9e65-9b43-455b-97d2-eb0c9536b43b.md) · *markets* (equities, lex)
+- [United Arab Emirates to nudge Opec allies to increase oil production](cd26f107-6217-4c8d-befe-11772b40ca66.md) · *markets*
+- [US strengthens Ukraine’s cyber defences](b68b860e-925d-431a-b7a8-88004a74e82a.md) · *gillian-tett* (technology)
+- [Conservative Yoon Suk-yeol elected South Korean president](f9056776-454c-4c58-bff2-b0ca0d98e9b2.md) · *ft*
+- [White House tells oil industry ‘we need more’ as fuel prices soar](3e74e92f-33c6-4bd8-8fbd-23ab268329e7.md) · *markets*
+- [FirstFT: Ukraine and Russia talks fail to secure breakthrough](fdfdc4ff-f3e1-41f1-aa4f-65c68b178400.md) · *ft*
+- [US abandons plans to transfer Polish MiG-29s to Kyiv](8b704829-5c17-4bd1-a03b-d0d743dfcb59.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](02b388a0-a241-46f5-9968-6d659e74702a.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](032bd553-6e4f-476d-8f8f-0e10debb3d14.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](0a9d6a89-765e-43d0-80aa-4712d0d055b1.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](22690697-1487-4c6e-af08-c4595978912c.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](2a9832e4-6371-4deb-913a-d72f7b2ed74a.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](2bacf3ac-5f23-4b32-8c19-c454b20b88fd.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](2fbbedea-4ec5-496f-bbc5-c442b9a45545.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](3bb977a7-cd59-471e-8d05-6b3e37317384.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](3c21e8c8-8030-4164-8598-dc38e6cbe546.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](467cf973-3ae7-48a8-a973-aec27c8220d1.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](4ecdf327-14ec-4cd9-b49a-6445e785ea81.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](62b072c3-8d19-47e7-ad0e-6cd21e1c5852.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](66975f49-801a-4aae-9985-31661772665b.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](6b9bdecd-ddce-4920-a2fe-79086d39e0cb.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](6cf74377-1e70-4df7-b146-f147b3947c69.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](781c241e-f13b-4360-b597-8c6fe87038ab.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](783020b6-2b00-48c3-85a5-ab733536caf8.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](7a8f4958-4d4f-48f0-9606-a44a243875c6.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](8c92f0df-576d-4c8c-88ba-6fc74fe8f157.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](8f695c6e-a1b1-489b-9128-60e687e17ddb.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](8fefb453-3774-463b-af8c-862c532de413.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](96973e6e-ad6f-466f-ace0-474bf4b910a5.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](9cf63e1c-330d-4b0b-a4f9-1152fbda477d.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](a0065df9-a11b-4d38-8fb6-812c95341f6c.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](a0a77364-cb92-4735-a5af-7567067792c2.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](a2f7d9ff-6df3-4fd8-980b-91d8f1ac9787.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](a68ad2b1-dff2-470b-9a4e-ec0fdc61309e.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](aa330ff9-29c3-4432-97c6-22a07a3fdf3f.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](b1fbf518-2cb5-4bea-b81e-9787f80949ef.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](b31177f9-cdc3-4ed6-86ad-f5a27b09bdd2.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](b5cbfaab-0d22-4554-992e-5a84a74956a8.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](b6ddb7a3-c355-4728-95f3-f1e361551615.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](c850eb36-c4d3-414d-a928-232cd1cafcd7.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](d15b3943-9a61-48e7-88f0-d1539bf0b468.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](d30d159b-dbfe-4f01-9c1e-9573dcd5763f.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](dca73023-7b1f-40fe-829b-b028cb0f662d.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](dfc50c4b-9b1c-499c-a7d1-3ddc8c53e83e.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](e594deac-7a0f-4343-bd7c-42300296b0c3.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](ea7b93dd-12cc-4262-9ab3-a6898798b678.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](f5cd8371-0498-41a4-b7d1-433be5a7fa41.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](f981f695-b61d-4198-9291-29ba5e6de074.md) · *ft*
+- [Ukraine war news from March 10: UK sanctions seven more oligarchs including Abramovich, Goldman and JPMorgan withdraw from Russia](ff507d4d-58f3-4014-9e39-e1fab7499a75.md) · *ft*

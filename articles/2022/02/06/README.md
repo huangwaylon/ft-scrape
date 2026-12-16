@@ -1,15 +1,18 @@
 # 2022-02-06
 
-40 articles · [February 2022](../README.md)
+44 articles · [February 2022](../README.md)
 
 - [Tokyo reckons with the memory of its notorious ex-governor](8c3874d6-ee64-4f6f-a87b-5ef1c8361f4d.md) · *ft*
 - [North Korea: ‘Kim doesn’t just want more missiles, he wants better ones’](e50ceab9-6203-4af5-ba1b-18a304603728.md) · *ft*
 - [UK engineer Renishaw expects chip crunch to last another 2 years](c47e68a2-0b21-4d9e-a17f-e77439e385a0.md) · *technology*
 - [The jungles, urban or otherwise, to explore in 2022](174255f4-7290-4b76-aed5-4074c2667291.md) · *ft*
 - [Omicron sparks European health staff shortages but spares ICUs](dfea2eee-cc89-44bd-bad0-de04741cd179.md) · *ft*
+- [The nuclear power dilemma: where to put the lethal waste](246dad82-c107-4886-9be2-e3b3c4c4f315.md) · *ft*
+- [Alone in Kyoto: Pico Iyer on a winter without tourists](895bbbd1-b1e7-4f36-80f1-344242cc2478.md) · *ft*
 - [Pandemic teaches Go Ape’s co-founders the value of employee ownership](899b0b7f-a724-4183-ae03-c62c00f33b1e.md) · *ft*
 - [Private equity groups hunt for Hollywood deals to cash in on streaming boom](8ab84caf-fc4e-4e78-b117-19df8ebb2fc4.md) · *markets* (technology)
 - [China companies try to list in US in test for regulators after clampdown](bd9c7d38-896e-4db5-8894-1420778a0436.md) · *markets*
+- [Ukraine and Russia: how have relations soured since the fall of the Soviet Union?](0a44d4a1-b8b2-4c9d-b07b-63b029c9d6bb.md) · *ft*
 - [Employers beware: hybrid work weakens loyalty](abcb36c9-9099-44f9-bcca-7cc723e53d20.md) · *ft*
 - [Moving house: stay-at-home trend may hurt economy — and your mood](cbcb2049-b317-4d96-ad34-03505450b2c5.md) · *lex*
 - [Indian arrest of prominent Kashmiri journalist provokes outrage](8026f44e-a717-4a29-8d97-a9b636777084.md) · *ft*
@@ -24,6 +27,7 @@
 - [The levelling-up white paper is a necessary call to arms](19c28c15-cd88-40b6-bd7a-15115b624ef5.md) · *martin-wolf*
 - [Corporate corruption in South Africa demands global action in response](29e192d3-a8dc-4be7-a80f-b006fa4091f1.md) · *ft*
 - [Bond market signals room for Fed to raise rates without stalling economy](43612e00-ca6b-4435-bb22-a0985cd97bb1.md) · *markets*
+- [US trade policy needs a radical redesign](1abb98e8-576e-4a42-8c1d-97663f057f7d.md) · *ft*
 - [EU seeks to curb gas costs if Ukraine crisis hits energy supplies](907c85e0-7cbe-4eea-a725-db601895a84e.md) · *ft*
 - [Olaf Scholz heads to Washington to shore up Germany’s credibility over Ukraine](605091aa-6d9c-4960-85a6-7d2872590876.md) · *ft*
 - [US and France discuss Ukraine ahead of Macron-Putin meeting](61cbb9ef-ddf0-43c2-b7bf-50256bf3cc5b.md) · *ft*

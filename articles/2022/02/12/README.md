@@ -1,6 +1,6 @@
 # 2022-02-12
 
-35 articles · [February 2022](../README.md)
+37 articles · [February 2022](../README.md)
 
 - [FT Crossword: Polymath number 1165](7cc092f0-e129-4be9-801e-abe75614a8be.md) · *ft*
 - [FT Crossword: Number 17,017](3d00f8b4-3f42-4cbc-ace2-ee3fec0bbfb7.md) · *ft*
@@ -22,12 +22,14 @@
 - [The Real Charlie Chaplin — from the Tramp to TikTok](7845c203-6e6d-4577-80d6-0a406288a95d.md) · *ft*
 - [Transport: electric avenue opens up for unplugged charging](fe8675a0-e97e-4ce5-8339-a7a621484fe8.md) · *lex*
 - [John Adams at 75: ‘Creating music is all about self-discovery’](23458de6-2aa8-48d2-b545-3b96f5a5d8f5.md) · *ft*
+- [How to make a sports star for China](89eba275-6bb1-448c-9bae-6448a46081ca.md) · *ft*
 - [Fitch downgrades Turkish debt amid soaring inflation](d6799877-7bae-4f78-b53d-8d1828a41c82.md) · *markets*
 - [Estonia’s president warns of Russian hybrid warfare](681c08ec-797e-4042-a79b-de0460a94213.md) · *ft*
 - [HTSI editor’s letter: spring fashion special](93eca99b-2386-417c-a8ea-a90ee94a3806.md) · *ft*
 - [New York crypto couple implicated in ‘heist of the century’](ec447c39-2c6b-440a-a620-6de65f6fe491.md) · *markets*
 - [Poorest UK consumers risk losing £200 energy bill support](3a3984db-5539-4ff4-95f9-0b0d0d4f18b2.md) · *ft*
 - [Brazilian football aims to score investment as well as goals](69ef40fc-5b5c-48f9-a6ea-435c0b57e6a5.md) · *ft*
+- [‘Buy now pay later’ boom fuels consumer debt concerns as transactions soar](cf93cd47-21cb-4de3-b201-41f150f5a0e0.md) · *markets*
 - [US says Vladimir Putin intransigent over Ukraine invasion despite diplomatic efforts](214559c2-c5f1-414e-a6f3-8d8fbea9ec30.md) · *ft*
 - [Yield-hungry investors rush into mining stocks](c610192f-e271-4e67-b52a-aa0664f96653.md) · *markets* (equities)
 - [What next after COP26? Gas crisis shadows the road from Glasgow to Sharm el-Sheikh](7e291e43-3741-42f3-9a32-fb455bb33a08.md) · *ft*

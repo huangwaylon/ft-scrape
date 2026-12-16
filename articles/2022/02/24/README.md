@@ -1,20 +1,23 @@
 # 2022-02-24
 
-140 articles · [February 2022](../README.md)
+173 articles · [February 2022](../README.md)
 
 - [Letter: Short selling has as much carbon impact as divesting](5523025f-494f-4cd5-94c1-d20ebd374c58.md) · *ft*
 - [Letter: Slogans are not enough for Biden and Johnson voters](a25caa77-dc11-4feb-b05d-cf51a70dba38.md) · *martin-wolf*
+- [Letter: A paradox only the elite can appreciate](07d18fa0-434c-42bf-a7e8-50920536ac15.md) · *ft*
 - [UK warned future exploration of North Sea risks undermining climate credibility](a54061de-3406-4702-b56e-e25e49d50cfa.md) · *markets*
 - [UK graduates to pay more as repayment threshold on loans lowered](e7966012-7301-4bcb-9092-84d1128e4b57.md) · *ft*
 - [Letter: Why Russia’s security concern is hard to ignore](a266d151-6995-4f39-9736-215af2abbd14.md) · *ft*
 - [Letter: Whether to join Nato is Ukraine’s choice to make](4dc8734e-39eb-466b-aec8-57a2507861fb.md) · *ft*
 - [Volodymyr Zelensky’s appeal to Russians: ‘The people of Ukraine want peace’](649982cc-d054-4c73-94be-e907584fe69a.md) · *ft*
+- [Ebay: buyers are fleeing but at least sellers are paying more](22c27105-439b-4c76-bf42-2e54db3ffe3c.md) · *lex*
 - [US stocks rebound after sell-off in Europe following Ukraine invasion](d67df525-94b2-4462-903f-0dae153d63b0.md) · *markets* (equities)
 - [Russia mobilises for assault on Kyiv as its troops storm Ukraine](07bbc5c7-e620-4734-83b5-7bb261363c35.md) · *ft*
 - [PM Johnson criticised for scale of Russian sanctions](d5ab3628-e3ac-4683-9ea2-2475a5d1058b.md) · *ft*
 - [Letter: Social responsibility is how business becomes a force for good](a4c073cf-ecd5-46bc-880b-d30efff122eb.md) · *ft*
 - [Letter: Germany’s ‘sabotage’ law and Swiss bank secrecy](26bad650-bbf6-4971-b9e4-f200b624d6d8.md) · *ft*
 - [Letter: Desperately seeking sushi in the immaterial world](d1b362fa-4d66-4056-9c3e-1368f7f352d0.md) · *ft*
+- [Gaps still need plugging in private company oversight](80e87809-fea4-4be4-81a5-fa5d49cbba5f.md) · *markets*
 - [Netflix struggles with ambitions in India](47ade68f-c7b4-4db6-961a-720456ece68a.md) · *technology*
 - [China ready to soften economic blow to Russia from Ukraine sanctions](55d86391-2d05-4eb4-869c-83a7878b8942.md) · *ft*
 - [Under his spell – my life with Picasso](6831fa08-5dba-41b9-816f-7b703e92f2c4.md) · *ft*
@@ -27,15 +30,19 @@
 - [Siemens Energy’s struggling wind unit blows Germany’s largest spinout off course](1901cc04-8fa9-48c7-a499-6b5bbc78cfe6.md) · *ft*
 - [How Macron and the west failed to deter Putin on Ukraine](878727ab-c97d-4f4d-8493-9a472962749a.md) · *ft*
 - [Funding company growth: an investment opportunity](ddfc2e89-48a6-41e9-af1a-f500e3f35dd2.md) · *markets* (equities)
+- [It pays to be the boss of Barclays. It pays more to be second-in-command](577648a6-a78f-4d9e-ba00-093c50fbd053.md) · *ft*
 - [Russia shrugs off Germany’s Nord Stream 2 sanctions](c3adb2c2-2dd9-471a-88c1-8155a335c954.md) · *markets*
 - [How ordinary Ukrainians prepared for a Russian invasion](1cc734db-564e-44b4-8fa5-b37feecadec3.md) · *ft*
 - [Dog kennels, climbing walls and nail salons: developers gamble on the return to the office](17526bb6-2911-478e-99d7-b0c59fed8e60.md) · *ft*
 - [Further reading](570aab00-9e5c-47c8-a3d4-c67686910e9d.md) · *alphaville* (markets)
 - [Running the world’s toughest race](4673987c-cc93-432d-b570-074225eab738.md) · *ft*
+- [Putin orders start of ‘military operation’ in Ukraine](24ba4e28-8378-4938-aa91-b20499549790.md) · *ft*
 - [EU holds emergency summit after Russia attacks Ukraine](48fb42a9-b238-4079-a22a-870a1c716bb1.md) · *ft*
 - [West threatens reprisals after Vladimir Putin launches Ukraine invasion](0a4c9553-3d4e-4821-8dbe-177e25ff4758.md) · *ft*
 - [Putin orders start of ‘military operation’ in Ukraine](3dd7fff0-2efe-4776-bbf2-dbef89f02118.md) · *ft*
 - [WPP chief confident in outlook despite Ukraine conflict](37eb3405-8970-465e-8ebc-f2d637208973.md) · *ft*
+- [Russia’s Putin justifies war in menacing speech as Ukraine’s Zelensky appeals for peace](0783ea10-b493-4889-8da8-5a5ea75cb977.md) · *ft*
+- [Rolls-Royce shares tumble after it says chief Warren East is leaving](c2780aec-09ab-45e5-bcff-32a7e9ca6857.md) · *ft*
 - [Lloyds chief warns on threat of Russian cyber attack](a42a0831-09b3-46bd-9125-367a394ddd10.md) · *ft*
 - [Christie’s lines up £10mn eye-catching Old Masters](7be049b9-a02b-44c6-a174-8c8ccb814eb6.md) · *ft*
 - [Russian stocks plunge and rouble hits record low after Ukraine invasion](b9b860f6-912d-4758-a61e-16407f76f878.md) · *markets* (equities)
@@ -45,6 +52,7 @@
 - [20 ways to baroque your body](ad1e5c59-88c6-4433-b576-fdc1f145db27.md) · *ft*
 - [What western Europe can do for Ukrainians](226c5682-12dd-4c09-bdce-edaf0abd9765.md) · *ft*
 - [Prévost @ Haycock, Wansford: ‘an amazing project’ — restaurant review](6aae6bbb-3755-467e-9bc3-ea768698d8ce.md) · *ft*
+- [How to Solve a Crime by Dr Angela Gallop — a forensic eye for detail](1b9de57a-ce14-4a8c-9df4-75843c92815c.md) · *ft*
 - [Biggest Russian banks could be targeted as west prepares severe sanctions over Ukraine invasion](c43bd064-6250-4b99-aae9-5792217b2491.md) · *ft*
 - [‘What is the end game?’ Russia’s multipronged assault on Ukraine](948dca16-71b9-42c8-9faa-e66c0a76aca7.md) · *ft*
 - [Centrica profits double as households brace for energy price hike](7a330bb2-3e42-4d0c-988d-81a7225a76ac.md) · *markets*
@@ -52,12 +60,19 @@
 - [Russia’s invasion of Ukraine rattles markets](16d25a88-7f9c-4c23-bb80-5456b5c34d80.md) · *alphaville* (markets, equities)
 - [Nord Stream 2 backer Wintershall Dea says it expects compensation for investment](cb52943d-b79d-4a4b-86fe-2308e88df680.md) · *markets*
 - [What next for Pamela Adlon after the final season of ‘Better Things’?](52e9cc4b-4390-4c51-8faf-2e932f98fe26.md) · *ft*
+- [How Putin could weaponise energy exports](44e480af-a4a9-4223-be99-1dd018029249.md) · *markets*
+- [European gas prices soar and oil tops $105 after Russia attacks Ukraine](c6303127-5edf-4256-9c25-effa75766002.md) · *markets*
+- [Bank of America executive to leave Hong Kong in Covid exodus](4ffd263d-3c1d-4c25-9c8f-f76237607357.md) · *ft*
+- [Chess: Covid-hit Carlsen loses four games as Russian trio reach Airthings semi-finals](4050df6e-58e7-4efd-a30b-1db297ad395f.md) · *ft*
 - [Tango with Putin pays tribute to an un-killable Russian TV channel](481687e5-75a6-411f-a3a4-5f8f7f2c8947.md) · *ft*
 - [The Godfather — the Mona Lisa of movies back where it belongs](2f22fa43-aa52-4e78-81fc-64e7f2c556c2.md) · *ft*
 - [Cyrano — Peter Dinklage shines in a muddled musical retelling](b9af685f-a653-4115-bf55-32f710f0f62b.md) · *ft*
 - [Serco profits buoyed by government Covid contracts](b6741037-da9e-4762-8bda-aa680bd06bca.md) · *ft*
 - [BAE to benefit from government spending as geopolitical tensions rise](1ef56492-2a3b-4d0b-b54c-1ff06eef4cbe.md) · *ft*
+- [UK’s largest wealth manager SJP warns of slowing growth](28575894-b9da-41c2-8404-6432457c4006.md) · *ft*
 - [AB InBev posts annual sales rise as drinkers swallow higher prices](ebbc5d6c-6831-4003-a328-79812392b8f9.md) · *ft*
+- [Putin’s invasion of Ukraine plants a bomb under the Russian state](09c93ff8-13e6-43f6-901a-787483d46866.md) · *ft*
+- [Zelensky steps up in crisis to become Ukraine’s wartime commander-in-chief](6930cebb-9c20-4ae2-bd58-8a2fc78e7cd4.md) · *ft*
 - [Ukraine/energy: oil shock will hurt European economies](8b2df0e9-a87f-4c67-9a52-88e8ee12c25e.md) · *markets* (lex)
 - [Uefa poised to move Champions League final from Russia](e0938915-4493-4cca-8a88-f9b1185534bc.md) · *ft*
 - [War in Ukraine risks scrambling the logic of cyber security](60066343-4c5f-422a-b680-c597f2b24cbf.md) · *technology*
@@ -68,6 +83,8 @@
 - [Ukraine/food prices: war is a punch in the breadbasket for poor importers](b64f002c-8b9b-4f4e-b9ce-c65d8925cd40.md) · *markets* (lex)
 - [Russia attack on Ukraine set to hit global food supply chains](c0c9fe20-e219-45d4-b029-2cfbaf86a755.md) · *markets*
 - [Santander chair Ana Botín cedes power following ECB pressure](ae9ae0e0-f3fa-45d2-bb06-5366fa0423dc.md) · *ft*
+- [A shop for Tokyo’s stationery dreamers](014e0f87-5534-4cc2-b3ac-20ef43fadf7a.md) · *ft*
+- [London Fashion Week returns to form](30a27d63-6f2b-45a8-9eec-47560656cc3a.md) · *ft*
 - [So much for goods. What about services?](5358c854-e1f3-4ce7-ada2-8de9ebe79041.md) · *ft*
 - [Business leaders warn Ukraine invasion will fuel inflation and trigger disruption](c9a8453a-3b3e-407d-bd85-89dd654d4cd3.md) · *ft*
 - [EU-US data wrangle tests digital sovereignty](9c6278c3-4361-4a98-b85a-cac443d0f88e.md) · *technology*
@@ -77,9 +94,13 @@
 - [Contract bridge: strong defender given one extra chance to defeat contract](107bc321-24ff-475c-8688-c43ee7966d5b.md) · *ft*
 - [EU agrees new sanctions to hit Russian economy over Ukraine invasion](6a1e12c6-d1d0-4ecb-ac02-65f4284b2140.md) · *ft*
 - [Putin has brought conventional, bloody warfare back to Europe](baea3c63-8b7c-4dd7-a93e-fda97d3f509a.md) · *technology*
+- [UK imposes package of sanctions on Russia in response to Ukraine invasion](776ab0a8-0506-4858-8693-b141e01d771d.md) · *ft*
 - [Russia-focused ETF investors pay the price as short sellers cash in](db8503c2-d0b9-4776-8994-0ec7041f4e2b.md) · *markets* (equities)
+- [SeaWorld: theme park results show queues forming for in-person entertainment](197cfad6-8fe1-4060-b86f-212ad525a19d.md) · *lex*
 - [The corporate fallout from Russia’s invasion of Ukraine](be468d75-a085-462d-99c8-359abe8a4ae6.md) · *technology*
+- [Chancellor calls for ‘culture of enterprise’ as he sets out vision for UK economy](5e560a38-d681-4bcb-9de6-d9a1f708aa28.md) · *ft*
 - [Fighting Russia’s disinformation invasion](829b337a-d593-4550-bee1-bd0d0034d020.md) · *technology*
+- [Lower earning graduates in England will see student loan repayments more than double](bab462ef-731f-449b-b995-a373b24490a1.md) · *ft*
 - [Rishi Sunak dragged into police ‘partygate’ probe](a35a4eb0-eaed-405a-97e0-49a74b85b576.md) · *ft*
 - [Elon Musk and brother under SEC investigation over share sales](3c4a8031-b2a5-42ea-a763-4b5b8afd5164.md) · *markets* (equities, technology)
 - [FirstFT: Russian forces enter outskirts of Kyiv as Zelensky warns he is on kill list](661f0112-cd5c-4d58-a5b5-75e1715b852b.md) · *equities* (gillian-tett)
@@ -95,13 +116,18 @@
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](2be4bc96-37f7-4765-b034-8da84e357771.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](3016c1f4-d9a7-4cf8-bf10-0a5e110dcafa.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](30789232-99cc-4fdb-a220-e3687144a760.md) · *ft*
+- [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](30bc03b7-cdc7-4ac0-92f5-80a03e3e5887.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](33a4c66c-ac1e-4e77-ac4b-304e5d6ccac4.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](39e8d9e3-76a4-4652-8cd1-baafcca135eb.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](3a1ea24f-cc45-41cf-a9fe-272faeb3f771.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](3b74aaad-c8ac-43f9-8c05-56775624bcbb.md) · *ft*
+- [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](3cf7e363-76fb-4844-8a4d-35b525849398.md) · *ft*
+- [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](3d193292-777f-461b-88f8-a520989ea5b1.md) · *ft*
+- [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](41f79370-bac3-4dce-b553-4852a88a8c99.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](41f8d38e-343b-4e47-b901-08adc04858fb.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](44710ebd-4bd9-4751-a6d8-11e2de509446.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](450f9055-bb65-4dd2-a2b2-2f1366c9d9b9.md) · *ft*
+- [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](4cbfc1b3-4a47-448d-b0ee-289d8a0f26bc.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](4eecd0ca-1792-479b-94d2-10e77c8adc80.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](5849a7f2-dfc0-4a35-a234-ecb90b3f0d5f.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](6003cb7b-f88b-4882-be30-8f587e77e475.md) · *ft*
@@ -110,11 +136,14 @@
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](740b5777-2c49-4566-8de8-69a5878d194c.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](742ec357-9561-42af-a0b1-55159f88b9c7.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](78c458f9-b085-4136-ad8b-20da41bccc23.md) · *ft*
+- [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](7af0a9e7-96bb-4a01-89c2-1424d29be1ae.md) · *ft*
+- [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](7df9b787-c532-4d6c-9b9c-8c11190ce4fa.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](855cc608-4602-497a-9843-8cba5c741b18.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](86f4ad25-18d9-4b27-a013-f3c65c6755ec.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](88f55732-6070-4d5b-bee4-7b93d31812ca.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](88f7aa0c-c9b1-45de-a285-48153c4a817e.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](8d3bf287-936c-4f92-8b7f-d7ce492739ca.md) · *ft*
+- [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](93554a7e-f974-49fc-85ba-c111d253b002.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](9376f4d8-fac3-41a6-babf-d676ecb76ee7.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](99585b6d-d86b-4e95-a12c-03382a635355.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](9bf130b1-44fa-4ab4-8d4e-2f2e5ec91ffd.md) · *ft*
@@ -130,14 +159,18 @@
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](b2f604ab-8c27-4e18-a858-28fd86ed8895.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](b67a9071-e7bf-43c3-87d6-ecfab22cdcd7.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](b7289d5d-8b0d-4de9-886a-71340e235dc8.md) · *ft*
+- [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](b9e7bc75-706c-42ad-9c03-e087131be07b.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](ba03938a-6ef6-4c42-8eae-4ac2d9ee8663.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](ba54ad46-d4bf-4f8b-aeda-80de44ba8f35.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](c3889e4b-24f8-48ae-b425-b8b09fc9e9b4.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](c6640d97-2022-42ad-9922-599924c57b3f.md) · *ft*
+- [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](ca89a5d7-ace7-4593-8242-a90b18772f42.md) · *ft*
+- [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](d069ed1b-4bc2-4c90-8ef2-3b4cfe9b2238.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](d14af399-4ae7-4005-9695-e7ecb8908602.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](d27663f1-59c5-4b0f-a586-004b964ccd62.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](d355aae3-121f-4ac6-9b2d-bd2f54751658.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](d5aef44e-bbd5-456f-ba36-2901bed190f8.md) · *ft*
+- [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](d9f276ca-c4d5-4c17-996f-e1a098c2520a.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](db8bed56-9eac-422c-b152-7fe71590f60f.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](e567e7d4-0435-4741-b142-58a2d943a2db.md) · *ft*
 - [Ukraine war news from February 25: Kyiv suburbs breached, Russian forces face resistance, Zelensky warns Russia will ‘storm’ capital](e70ec946-565d-4403-aabb-72fce195163c.md) · *ft*

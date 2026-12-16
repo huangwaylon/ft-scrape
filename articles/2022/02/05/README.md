@@ -1,6 +1,6 @@
 # 2022-02-05
 
-30 articles · [February 2022](../README.md)
+37 articles · [February 2022](../README.md)
 
 - [FT Crossword: Number 17,011](610282fd-8c1c-4205-a740-960c395f4595.md) · *ft*
 - [FT Crossword: Polymath number 1164](211c09f1-47d7-4c88-8f2e-036cef35d140.md) · *ft*
@@ -10,6 +10,7 @@
 - [Cannabis stocks suffer as US federal legalisation stalls](ec4b78d4-8219-4c15-8f12-35930f22327b.md) · *markets* (equities)
 - [Does Peloton trick us into working out?](0f0d7fea-f1b7-4901-8a54-66d390e7f5f4.md) · *ft*
 - [The net tightens for Boris Johnson](a4498927-0f32-416c-aadd-519a6f1fe18f.md) · *ft*
+- [FT Weekend: Does Peloton trick us into working out?](f2fbe82a-24d7-4ddb-beb1-6dcad705eaed.md) · *ft*
 - [From cloud forest to desert canyon: hiking La Gomera](78a3b55d-6253-4cf9-872a-331ce919f74d.md) · *ft*
 - [Remembering Anthony Barton of Bordeaux](c13c7bd5-afef-4847-9a3e-d32b56abe835.md) · *ft*
 - [Ever more gimmicky cricket would leave WG Grace stumped](681de789-ce35-4c27-9ca7-50583ab042af.md) · *ft*
@@ -17,18 +18,24 @@
 - [Moneyspinning Ashes still weave their magic for viewers](62a732a6-83d0-4144-bfa2-e2c4ae540849.md) · *ft*
 - [English cricket’s diversity failure delivers new blow in testing times](0e378d82-461d-4141-b9f2-bb1c23191e5f.md) · *ft*
 - [Lithium price squeeze adds to cost of the energy transition](780f26ed-fd3a-4712-8378-fe3ab2cc3eab.md) · *markets*
+- [Absolutely everything you ever wanted to know about ginger](50d6c3cb-8234-49cc-88f6-6e367e6f2141.md) · *ft*
 - [Naoko Yamazaki: ‘Seeing the Earth from space, I was astonished by its beauty — and its fragility’](532cf86e-c6bb-4ee8-bee7-d5055eb72218.md) · *ft*
 - [Trigger points loom over equity markets](5de87cc7-fdbe-4886-98dc-f8756ca28f13.md) · *markets* (equities)
 - [Kit start-up sweeps into big league with England cricket deal](367b26c7-d33b-4146-b315-bd05d64749de.md) · *ft*
 - [Two-paced growth holds back global reach of women’s cricket](bd6d7788-0b9f-4bc5-a952-8801edbdfd83.md) · *ft*
 - [The Hundred plays a long game with the short format](9c70a412-c1eb-4a8e-81f0-7616bf499028.md) · *ft*
+- [Expanded IPL tightens its grip on world game](309e2588-5cc9-4347-8989-88ad263fd3b5.md) · *ft*
 - [The Queen and what she means to dress and style](b07d7503-cd73-4f1a-b8c5-4227337c5add.md) · *ft*
 - [How Oscars 2022 contender Flee shows the human face of war and migration](542ef0aa-5dfb-4871-84e2-76e7ec457d10.md) · *ft*
 - [Icebergs: breaking up is a shattering experience](bcbc48bc-db61-4b55-8abb-d9907bc6a045.md) · *lex*
 - [Queen’s jubilee offers a platinum opportunity to lift pandemic gloom](a8dc3e93-415c-40e3-aad4-b02e5f93879f.md) · *ft*
 - [US believes Russia plans nuclear exercise to warn west over Ukraine](a2e0340c-fe7b-4d89-aea5-e07ff84b20fb.md) · *ft*
+- [North Sea operators resist calls for windfall tax](8ca8884e-464b-4f87-9adc-d6ea6f56d532.md) · *markets*
+- [The NFL’s racism reckoning](7d74cf61-e832-4aea-821e-c2b92ca899b1.md) · *ft*
+- [HTSI editor’s letter: pageantry and progress](2c923ac7-c548-4e78-9b13-bd6a0b94f043.md) · *ft*
 - [Strong US jobs numbers vindicate Biden’s economic record, supporters say](af3d50c3-38f0-44d2-b661-f559d917e2b9.md) · *ft*
 - [Crypto investment products hit by record outflows at start of year](4b8a4443-084e-491c-bff8-e4c241b4d2ad.md) · *markets*
 - [The UK is facing two lost decades on living standards](7968048a-3f7f-4cb0-8fa1-e10aff14b94c.md) · *ft*
+- [US restores Iran sanctions waivers for civilian nuclear activity](bfc23f1b-f05b-4dae-91f4-a7d1c87131e5.md) · *ft*
 - [Investors brace for turbulence in US corporate bond market](cf1d717a-f3c1-489e-b3ac-c4db2124536d.md) · *markets*
 - [Boris Johnson loyalists appeal for more time for Downing St reset](4550a1fd-a991-413c-8a08-2ac61c1ad2b5.md) · *ft*

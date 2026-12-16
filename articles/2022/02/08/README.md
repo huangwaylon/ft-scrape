@@ -1,6 +1,6 @@
 # 2022-02-08
 
-132 articles · [February 2022](../README.md)
+147 articles · [February 2022](../README.md)
 
 - [Letter: Look to other cities to cure San Francisco’s lawlessness](c054d3de-4686-4d36-b9bc-7cc72ff5fe61.md) · *ft*
 - [Letter: Correcting the timeline on Ukraine’s EU relations](d5d6882e-9647-4e4a-8153-bb4a2b5ae7bf.md) · *ft*
@@ -73,6 +73,7 @@
 - [Why is Jeff Bezos such a terrible dresser?](a6ce9a0b-d09a-4881-a712-4151465b3b78.md) · *ft*
 - [A Class of Their Own — absurdist tales of tutoring the super-rich](9736ab34-1884-4ef2-ab0b-82de1aa1aa0a.md) · *ft*
 - [Pissarro — Impressionism’s overlooked outsider](fdd9f19f-e5f0-4d4b-a5d7-6f93b719e1c2.md) · *ft*
+- [BNP: reliable virtues leave French bank ‘friend zoned’ by investors](002e8618-f899-4fc2-9853-22a88608cd6a.md) · *markets* (equities, lex)
 - [Northern Ireland police engaged in ‘collusive behaviours’ with informants, report finds](50664fb7-25c2-4b0a-82bf-79475746e6cf.md) · *ft*
 - [Jacob Rees-Mogg told to prove benefits of Brexit](47478d4b-e859-467e-9df7-f20e0a75d5d6.md) · *ft*
 - [SSE: results provide more spin than feeble wind speeds](239ea17e-2f53-46c3-81fe-606262d404f8.md) · *lex*
@@ -81,6 +82,7 @@
 - [French trade deficit in goods hits record level despite economic rebound](6b591768-9555-4a6a-87ff-da52b4ba4502.md) · *ft*
 - [Pfizer’s 2022 outlook falls short of Wall Street’s lofty expectations](9e46b8f6-201e-4c38-91ee-13acfc7ef913.md) · *ft*
 - [Consumer goods get on their bike](9d501946-322a-4763-ac99-c315417aeb2e.md) · *alphaville*
+- [Small UK businesses count the cost of lingering Trump-era steel tariffs](0705d5d9-3293-4972-8c43-145aef3d9590.md) · *ft*
 - [Oscar nominations 2022: Netflix’s The Power of the Dog leads the pack](d9000eb2-11ec-40af-aa8f-2e5f654bde4e.md) · *ft*
 - [Economic sorrows come in battalions](b3ce49d0-1718-4edc-a100-012efdb068f8.md) · *martin-wolf*
 - [UK moves to stop children watching porn on social media platforms](bf67a94c-5a78-4dcc-aa78-d8ca4557d44a.md) · *technology*
@@ -95,6 +97,7 @@
 - [EU launches €43bn push for chip factories as shortages hit manufacturing](afbee42b-ba06-49c7-a053-7263e1a4c228.md) · *technology*
 - [US arrests two and seizes $3.6bn in cryptocurrency from Bitfinex hack](2d50d5ed-b652-4667-833d-9e2533a61555.md) · *markets* (technology)
 - [SoftBank looks to bypass UK in favour of Nasdaq Arm listing](8e1ca412-da98-4a59-9a9b-431e13b0f800.md) · *markets* (equities, technology)
+- [Emmanuel Macron says Vladimir Putin promises not to ‘escalate’ Ukraine crisis](16cd11e8-b800-4846-b977-c1349da38759.md) · *ft*
 - [Peloton/Amazon: sale would be healthy exorcise for zeitgeist peddler](e11e2fe1-69af-4913-843e-8eafbd562e94.md) · *lex*
 - [Euro bond markets risk getting carried away](0bb35912-a75a-4ea5-8e0e-9efa6aae570e.md) · *ft-view*
 - [Arm left in Nvidious position](b6309218-c6b7-42b3-b4f4-a66422504312.md) · *markets* (technology)
@@ -102,6 +105,7 @@
 - [Mrs (alleged) Bitfinex hack has a fascinating online footprint](5edfef68-7d35-4445-ba7c-629f692bd394.md) · *alphaville* (markets)
 - [FirstFT: Fauci: The full-blown phase of the pandemic is nearly over](0116f0f1-e905-42cd-935f-96cd903c4ce3.md) · *martin-wolf*
 - [Get ready for the four-day working week](f4c4e01a-c9ee-40e9-a6f5-e95b38839f42.md) · *ft*
+- [iPad deliveries remain squeezed as Apple prioritises iPhones](171ae73c-e24c-4a45-8593-45d7b75b74e0.md) · *technology*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](06eb2ff3-4210-4117-950c-fe78a55622c6.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](16b3ba0d-b8d5-4e71-be01-df42768a7b58.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](2861e83a-876e-4e3b-9d2f-ae3856699c0c.md) · *ft*
@@ -120,17 +124,28 @@
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](626ca8b8-7c07-4e35-b44b-6186d0d36a06.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](63440d8a-45e1-4f2d-9f8e-4df2985ff480.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](68de34ec-32ac-4df9-aede-7e8c0057ddb6.md) · *ft*
+- [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](6ab28d54-658b-4cdc-9db4-98910fc08772.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](6ef92e5c-4a9e-4a32-a70e-4fd6e5387a7d.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](771bca39-1103-45a7-9b77-9df1c853133d.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](7984e19d-d6ff-4b88-97ce-abcdb899f66c.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](7adb1285-d1b1-4816-8130-84c8265553f8.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](7df89126-17fe-44e6-8c4a-48fe401712d2.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](840ff185-101d-4fb2-bd36-084ade2fad41.md) · *ft*
+- [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](8458eff6-57b7-4bb2-91c4-849ccfcc2cd4.md) · *ft*
+- [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](85c3352b-4a03-44d0-8efc-d6b9307be4ed.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](87e43603-1d3f-46a4-85e5-61594e5d3885.md) · *ft*
+- [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](8a1180e0-3395-4713-8d74-7702eccc0066.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](8fbc454d-8f7b-44a5-b5ec-1ee3dbd86249.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](95a3dcb1-54de-4242-9e74-bca996605f76.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](9f24e98c-ccb8-4d9e-b1c1-16bf091d8daf.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](a04844ed-e511-4f77-b6eb-3f43b5bc6aa1.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](a8e3130b-5a9b-4a0e-95cf-5cddc681a6e3.md) · *ft*
+- [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](b29c3f2d-99d1-45c9-a237-09687185f57f.md) · *ft*
+- [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](b84b5828-82a0-4af0-a137-c4c2fba12993.md) · *ft*
+- [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](c00f5869-660f-4b38-b92e-110d2ea329d7.md) · *ft*
+- [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](e249b01f-a565-414d-a2d7-c3f13b4de386.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](e44af7ad-4499-422c-ad6f-03061844aded.md) · *ft*
 - [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](efe7988c-b694-4a5f-8f47-ecd2e2732e5b.md) · *ft*
+- [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](f33d7c6a-b3c5-4ae8-8986-cb2e73221ba4.md) · *ft*
+- [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](febcc24e-628c-4db4-9c7c-837a07ca472c.md) · *ft*
+- [Live news from February 9: England’s self-isolation rules could be scrapped ‘a full month early’, New York drops indoor mask mandate, Disney soars as streaming service makes gains](ff8a458b-717a-4f3b-b56d-9c88a2db6c4e.md) · *ft*

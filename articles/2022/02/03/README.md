@@ -1,6 +1,6 @@
 # 2022-02-03
 
-149 articles · [February 2022](../README.md)
+171 articles · [February 2022](../README.md)
 
 - [Letter: The seductive allure of celebrity endorsement](90f3ef93-bfa2-43bf-9f32-b1ddce2474e6.md) · *ft*
 - [FT Crossword: Number 17,009](e4dd81bc-1fdf-43c2-b03c-ba9e218a24cc.md) · *ft*
@@ -12,23 +12,29 @@
 - [Letter: Hong Kong should be free of China’s zero-Covid straitjacket](a86ae24e-856e-495c-b269-a47a6b94ac6e.md) · *ft*
 - [UK lacks clear plan to decarbonise heating and insulate homes, MPs warn](759591ed-611e-442f-beb7-c72148e2d341.md) · *ft*
 - [Glencore plans UK recycling plant for lithium-ion batteries](18c42872-aad9-4a95-a5c4-9e8f93077240.md) · *markets* (technology)
+- [Joe Biden’s nominee for top Fed watchdog defends views on climate risks](9c54aa8b-ebda-440b-abbb-aa4b809ac986.md) · *markets*
 - [Kim Jong Un ‘withered away’ on behalf of North Koreans, says state TV](63bbd157-0691-4208-8c6f-3d06e0567756.md) · *ft*
 - [Amid calls for Johnson to resign, Tories announce levelling up plans for north](ed0b5fa9-9faf-4aaf-97b3-130fbbabc27c.md) · *ft*
 - [Meta: reality bites social media group’s metaverse vision](563cd3d1-cc6e-4990-b4e9-629559cf42e3.md) · *lex* (technology)
 - [Letter: Correcting a detail about Sinn Féin’s provenance](185b2f98-e9d7-4082-a690-baacf5026618.md) · *ft*
+- [Letter: Withdrawal of QE is not as bad as ’70s oil price shock](5ff7b17c-5808-4aa8-9579-8276b1856f92.md) · *ft*
 - [UK’s ability to enforce sanctions brought into question](da0bdc19-abc4-44c4-8103-9d753b15d997.md) · *ft*
 - [British Airways has a nostalgia problem](c9240a70-0535-4961-85bc-c4a476e21efc.md) · *ft*
 - [Second-hand clothing apps give young shoppers new style twist](2a318727-8047-4dca-972e-dba9cfb4229e.md) · *ft*
 - [Recyclers tackle pandemic face masks and wrappings](5eba6fae-e394-4362-8a1e-69d3f5d66b93.md) · *ft*
 - [Olympic legacy of Japan’s experiment in urban mining](18b4c521-6c23-4384-8b4a-6caa22fd58ac.md) · *markets*
+- [Carmakers shift gear on using recycled materials](78008f55-b1b0-4e1a-aa9d-645b0cc90c9d.md) · *ft*
 - [We can learn from history about reusing and recycling our discarded things](2b9fa5f4-31d0-4c1a-b3cd-02e208ec9802.md) · *ft*
 - [Can kelp help? Investors eye sustainable harvest from seaweed](52e6ed83-f2ef-4391-9918-9734649bd4e4.md) · *ft*
+- [How to deal with farmers’ love of plastic](b98e547c-7a37-4fec-a448-763a23417ca3.md) · *ft*
 - [Cement makers focus on waste collection in quest to cut carbon](ea4d733f-7c3c-4058-b8f2-ff806ec32f44.md) · *ft*
 - [Why modular housing is stubbornly small-scale](4edb4bcf-77cd-412b-8f94-047c393f33c6.md) · *ft*
 - [Leftovers are key ingredient in food and drinks plans to ‘upcycle’](5d4fbb94-ec9d-4d3f-a3e4-e3b0a5652c13.md) · *ft*
 - [‘Right to repair’ campaign forces rethink by Big Tech](aabe2aee-cd2b-42e4-9a0b-51f838da89db.md) · *markets* (gillian-tett, technology)
 - [Why you should mix your precious metals](2546845a-8517-4e73-8113-f82e3402b2d9.md) · *ft*
 - [Is the Orban era coming to an end?](7dce9f57-3bb3-4109-9a4d-1d064328f590.md) · *ft*
+- [Spotify responds to the Joe Rogan fiasco](93b59607-8782-46d2-a755-e1ad3df201be.md) · *ft*
+- [London auction slump continues as buyers turn to Asia and Paris](6404ca7d-5fae-49d3-9995-976515675ace.md) · *ft*
 - [Ukraine stand-off stokes friction between Biden and Zelensky](4ac031ca-5329-43c2-b7f1-07c9f84d80ef.md) · *ft*
 - [Further reading](78d46a1b-c7bd-4541-ac3c-1f8246654c57.md) · *alphaville* (markets)
 - [Lithuania calls for more German troops to face Russia ‘threat’](f5a17609-2cc4-48ab-b70d-92f0e12b54c1.md) · *ft*
@@ -41,9 +47,12 @@
 - [Fed faces choices as challenging as any since the 1970s](af0a9f5d-1707-4121-97d0-3d9d89b273b4.md) · *markets*
 - [How Miami became the most important city in America](77ee0d8d-bf74-4cc3-bde0-a064ce074726.md) · *technology*
 - [BA.2: how dangerous is the fast-spreading new Omicron sub-variant?](efa3ceaf-b777-4a06-b4ef-bf1330f105d6.md) · *ft*
+- [Microsoft chief hails $75bn Activision deal as grand step into metaverse](95e17671-a6ac-4dcc-bae7-e9f34af1349c.md) · *technology*
 - [Beijing Winter Olympics: the new front line in the US-China cold war](debaebfe-672d-4b49-a3fc-a0e85e9718f6.md) · *ft*
 - [Is the Orban era coming to an end?](c6f59c40-890f-4934-9266-6a4cd7e209fc.md) · *ft*
 - [Caryl Churchill’s A Number returns to the London stage, asking huge questions](0bed3247-6c9b-41c3-845a-03810c3975d1.md) · *ft*
+- [Spotify responds to the Joe Rogan fiasco](2e64672b-82e9-49e0-927d-297c07a22c5e.md) · *ft*
+- [China CSI 300 index’s ‘most significant rebalancing’ tilts to industrials](8c5b0387-f416-47db-b48a-fbee8651c281.md) · *markets* (equities)
 - [New Zealand to reopen borders as support for Jacinda Ardern wanes](83084cfd-61f0-4d12-8292-1ad4d06fa211.md) · *ft*
 - [One Party After Another — the life and ruthless times of Nigel Farage](f2d1fd3e-f1be-4d3b-b552-b44652a03688.md) · *ft*
 - [ECB meeting to shed light on response to record inflation](eaed0c40-98ef-4b80-a2a4-522e9b7d40a3.md) · *ft*
@@ -54,6 +63,7 @@
 - [US stocks record worst day in almost a year as Meta plummets](affc87a3-3bc2-48c3-b9a7-0c7b5301ec49.md) · *markets* (equities)
 - [Shell lifts dividend and buyback as profits soar](670b71f2-e38d-4327-b0ff-ef3e265fb3e6.md) · *ft*
 - [Nokia to reinstate dividend after turnround](70cad69a-6f07-45b6-ad32-18e36c6ea2b8.md) · *ft*
+- [Isis leader dies during US raid in north-west Syria](868e266f-5090-40ee-bffe-f1287245c04a.md) · *ft*
 - [Texas power grid on storm watch a year after catastrophic blackouts](d1d0e71a-ca0e-464f-bd8f-cd33cc01d2f8.md) · *markets*
 - [Asset managers dismiss Biden’s methane clampdown as too lenient](724a0f76-72bc-4e42-a722-683cb28984a9.md) · *markets*
 - [Tech entrepreneur sweetens takeover bid for M&C Saatchi](f9acd542-8a9b-4106-9938-47ff9b9ee66c.md) · *ft*
@@ -61,10 +71,13 @@
 - [A manifesto for the vegan life](135b35e7-a18d-4260-ad6c-bc6fe35aa471.md) · *ft*
 - [A dangerous green tide of seaweed plagues French beaches](aae51332-3496-423e-bd8f-208418d53583.md) · *ft*
 - [After the Tories ditch Boris Johnson, they need to reset their values](3bde5fbf-720e-4dbc-8d42-19ce0d075c22.md) · *ft*
+- [Harrow by Joy Williams — an absurd and poignant end of days parable](5ebbb2e6-ef54-4543-886a-31d6ec42ac26.md) · *ft*
 - [‘Do I have to go back into heels?’](7063357b-f8c6-4e50-9741-14e0ec3f2b14.md) · *ft*
 - [The Seafood Bar, Soho, London: ‘The fruits de mer comes with a full tool kit’ — restaurant review](bbe78978-5bdc-4635-9d64-3f991fec407c.md) · *ft*
 - [Rishi Sunak unveils £9bn package to offset 54% jump in British energy bills](bf3e875b-649d-4834-8076-8be75347032c.md) · *ft*
+- [Singer Joy Crookes: ‘I wasn’t a performing arts school kid. I wasn’t doing jazz hands’](4adb1360-af57-4c4f-905e-426a8422038d.md) · *ft*
 - [America is in Europe to stay — thanks to Putin](d67a8e43-8edb-4f1d-8cd8-168539e07598.md) · *ft*
+- [Novogratz launches ESG programme to tackle bitcoin’s ‘dirty’ image](8792aed1-703a-4427-b534-865d540f5bea.md) · *markets*
 - [Missile attack on UAE shows Iran is unwilling to compromise](ef587b34-186e-414f-878d-a4d156ed0f08.md) · *ft*
 - [Carlyle plans M&A for growth after record earnings](c25e297d-c19b-4bcd-8389-5bcb666a5cc5.md) · *markets*
 - [Bored Ape start-up in investment talks with Andreessen Horowitz](acc635d6-bb05-4af6-b4da-b8462c06466d.md) · *markets* (technology)
@@ -75,9 +88,14 @@
 - [Northern Ireland first minister resigns over Brexit trade rules](83f1c57f-e914-4ba2-8d7f-5190a4b930a8.md) · *ft*
 - [Nintendo/games industry: Mario needs more pipes](b7f860ae-988f-45f4-bf50-73a67a7a921c.md) · *lex* (technology)
 - [Christine Lagarde fuels investor bets on ECB interest rate rises with hawkish shift](e47d4c52-1a5f-4ec4-b130-748bb3767e4b.md) · *markets*
+- [Meta’s perfect storm: fleeing users and Apple privacy changes hit ads business](8e80d420-ee96-4b2e-a58c-ed323d93ba74.md) · *technology*
+- [Threadneedle Street’s fuzzy logic](a7c299e0-09f8-4494-8828-5ea324d9cb46.md) · *alphaville*
 - [Covid entrepreneurs can lead a new wave of creative destruction](f4ea0d27-7e73-40a5-a985-a9a3306ceff1.md) · *ft*
+- [Turkish inflation at highest level of Erdogan era](8d7e220d-396f-4752-9d69-b3ad30310f01.md) · *ft*
 - [The lessons in Joe Rogan’s Spotify scandal](fb9253d1-2eaa-4bd2-af53-9defb9fa2cc5.md) · *ft-view* (technology)
+- [BT Sport/Discovery: a joint venture is more home draw than away win](a96c0d3a-80c3-4e08-9ad6-83020fd00376.md) · *lex*
 - [Chloe — BBC drama explores the gulf between real and online life](0f05a239-4a06-4131-aad4-98d726f60763.md) · *ft*
+- [KPMG sued for £1.3bn over Carillion audit](94c89c70-f8fb-4867-a283-4a8a151060ad.md) · *ft*
 - [Shell/hydrocarbons: rampant oil profits reduce incentive to cut carbon](20460bd5-2751-4707-9b22-3dcbf70e9878.md) · *markets* (lex)
 - [Can Macron be trusted when it comes to Russia?](c23575d4-f491-4691-84d7-6fd0e93e1ebe.md) · *ft*
 - [The true and fair economic outlook is pretty grim](6866cc83-358e-48ba-848d-b9bee7bc156e.md) · *ft*
@@ -85,6 +103,7 @@
 - [Jessica Chastain turns televangelist in campy biopic The Eyes of Tammy Faye](c69c2e63-9541-4c24-9720-240726613974.md) · *ft*
 - [Jockey — veteran’s story plays like a boxing movie in racing silks](67eaa54c-e3c0-4cc2-89f5-3db58ea8f66f.md) · *ft*
 - [Metaaaarghhhh](ce031a56-a769-4118-9fae-554425d9361a.md) · *alphaville* (markets, equities, technology)
+- [Olympics chief rejects talk of ‘political issues’ on eve of Beijing Winter Games](8cbf3b04-f6fc-4271-9fb2-090e30f48bff.md) · *ft*
 - [Government bond markets sell off as traders crank up bets on rate rises](0aaef09c-a5d9-48a7-844b-9f2487769f1b.md) · *markets*
 - [The Souvenir Part II — Joanna Hogg expands her own origin story](19612544-3ab9-43b7-810f-fd3a95067d3a.md) · *ft*
 - [Inside the Guggenheim of the jungle](888c6bc4-5ea1-40a8-a18b-870dca2015df.md) · *ft*
@@ -101,6 +120,7 @@
 - [Ken Griffin’s Citadel posts 5% gain during January’s market slump](ef1d71d5-eb9c-4c32-91ba-26f7fe73e3f2.md) · *markets* (equities)
 - [UK bus operators warn 30% of services at risk of disappearing](833e5119-d456-4a64-8607-503b70f57667.md) · *ft*
 - [UK cost of living crisis merits a full response](7d5aff7f-9e9f-494c-a8f1-a4dc72f98d88.md) · *ft-view*
+- [New HIV variant discovered in the Netherlands](c467fc5d-9d11-4736-8006-1ee7aea688ab.md) · *ft*
 - [Meta suffers mega losses](17bce6a9-dc91-4d46-80aa-e6168224554d.md) · *gillian-tett* (technology)
 - [Shortlist drawn up for chair of water regulator in England and Wales](df5bfff2-b288-4983-9aed-a56dfae3601e.md) · *ft*
 - [UK chancellor Rishi Sunak sets out £9bn in fuel relief with eye on polls](723aa2f5-90cb-4309-b292-390748ade090.md) · *ft*
@@ -149,5 +169,7 @@
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](db95b4ef-6b79-44b2-b921-b7710d8318f3.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](ed99be34-3a80-472e-9d9a-e137b961c9dc.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](ef3ba2ff-09a5-424e-800f-199486d99a80.md) · *ft*
+- [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](f3fbb0d4-69c2-4f6b-b6ca-c446b77ef02c.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](f5826466-fe4c-4295-825d-6aa3a8cf39e7.md) · *ft*
+- [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](f98e18a1-f410-4382-acbc-576eb33a2961.md) · *ft*
 - [Live news from February 4: US adds robust 467,000 jobs as economy shakes off Omicron wave, Bank of England’s chief economist says bank will act to control inflation, Murdoch’s News Corp hit by cyber attack](ff3fa03c-eeb2-42c5-b5f9-7a2b65f1ebd2.md) · *ft*

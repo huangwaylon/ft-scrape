@@ -1,0 +1,61 @@
+# 2022-03-16
+
+57 articles · [March 2022](../README.md)
+
+- [Letter: Monitoring staff can help aid workplace experience](95862774-b83a-4f3a-8028-a21b4a0bcda0.md) · *ft*
+- [Whitehall ‘lacks plan’ to turn extra NHS funding into better care, MPs warn](d7a2c728-1fbe-40cd-928c-f372b6a2b034.md) · *ft*
+- [Pakistan presses ahead with Russian-built gas pipeline](9294890a-593c-442b-bc53-13099d14d36f.md) · *markets*
+- [Letter: A word of encouragement from a Japanese folk tale](29daf062-63dc-41e3-bb3d-c5627fc838e9.md) · *ft*
+- [Letter: The BBC’s decision is on the right wavelength](d4bf9305-d28f-4188-9495-606bfa5fb1c6.md) · *ft*
+- [Letter: The ghost of my late father compels me to protest](4cef8f3c-f176-4181-ab02-37861ad19628.md) · *ft*
+- [Letter: India’s strategic autonomy beats bilateral bonhomie](90233f28-f3c5-47a4-ae32-e6783930fcfd.md) · *ft*
+- [The best sports headphones](8f230fa1-8c3b-489c-831c-6597c531d303.md) · *technology*
+- [Writers on the front line of Ukraine’s war of words](777520eb-1f01-4b72-8fd7-3b66f8b058d4.md) · *ft*
+- [Foxtons urged to sell itself by activist investor](47af2e60-a837-4674-ac42-046d9b558900.md) · *ft*
+- [Life under occupation: how Ukrainians are resisting Russian rule](57a316b2-0bfd-463c-a26e-3ca291e9e04b.md) · *ft*
+- [How is Ukraine using western weapons to exploit Russian weaknesses?](f5fb2996-f816-4011-a440-30350fa48831.md) · *technology*
+- [Call My Agent! showrunner Fanny Herrero: ‘I didn’t want to be on the red carpet any more’](780ad93c-c2fe-4043-b6ef-89e2a170f1e5.md) · *ft*
+- [The scandal that keeps haunting Goldman Sachs](4a8c2561-f627-4481-97b4-e1cc7cd04254.md) · *ft*
+- [Volkswagen and China: the risks of relying on authoritarian states](7fe10b69-bc19-4aff-9b46-e0233e00c638.md) · *ft*
+- [Ardern accelerates border reopening as ‘Jacindamania’ wanes](78321fca-8eda-491a-ad1b-9783f09d9028.md) · *ft*
+- [Ukraine and Russia explore neutrality plan in peace talks](7b341e46-d375-4817-be67-802b7fa77ef1.md) · *ft*
+- [China takes a key step toward chip self-sufficiency](557773a7-0dba-4075-9bde-d03407c3bf42.md) · *technology*
+- [China makes rare intervention to bolster confidence after market rout](8d6d1394-c10a-45e2-bcc4-374439fd6760.md) · *markets* (equities)
+- [Olga — story of a fiercely determined Ukrainian gymnast has new resonance](45b263e6-5435-4732-9151-c19adf9da8f9.md) · *ft*
+- [Western oilfield services companies stay the course in Russia](9dc2624b-63cb-40d2-af35-246e5e60f261.md) · *markets*
+- [Nazanin Zaghari-Ratcliffe arrives back in UK after release by Iran](cdbeaf46-a4d8-4e54-8d7f-c0eaf088af7e.md) · *ft*
+- [WeCrashed — Jared Leto and Anne Hathaway take on WeWork’s excess](7d8b30a6-2fcb-4fbc-83f4-9a2575657bf0.md) · *ft*
+- [Foxconn: EV venture is flimsy hedge against Apple dependence](48dea7eb-62f8-4fb1-9ff3-f40552d889d1.md) · *lex* (technology)
+- [EQT/BPEA: Asia deal boosts global ambitions for Swedish private equity](082a8180-1bea-46e2-ba71-3d9c5ff8642f.md) · *markets* (lex)
+- [Nikko scandal puts Japan’s financial regulator to the test](b7851788-bdb4-4306-8333-fd8338b095bc.md) · *ft*
+- [What would a Ukraine peace deal look like?](7797f633-d0fd-4d1d-9d1c-499a18e25aa1.md) · *ft*
+- [Endless crises are frustrating Boris Johnson’s vision for Britain](e0e34a80-3407-4490-8552-d653d5ac597f.md) · *ft*
+- [US to send armed drones to Ukraine following Zelensky’s plea for help](8e279842-ff80-4342-86da-df15eb3b7d09.md) · *ft*
+- [Why I should have listened to Garry Kasparov about Putin](4079c3f7-75f0-4d5e-9c9d-bc673d26cfd9.md) · *gillian-tett*
+- [How to wear it like André Leon Talley](8d5bed00-6e0c-48f5-bac4-21214cf3004b.md) · *ft*
+- [Putin vows to raise Russian salaries and pensions to cushion sanctions](4a3c500f-708c-4879-b1c7-ecd1be0f99a5.md) · *ft*
+- [British Business Bank chief Catherine Lewis La Torre stands aside](01508ef7-3403-4cd3-a442-3079e3878167.md) · *ft*
+- [UK tax receipts set to rise £12.5bn more than expected due to inflation](26e3a9de-5675-4457-bc99-412f5501687a.md) · *ft*
+- [Boris Johnson alerted to concerns about Evgeny Lebedev peerage plan, Dominic Cummings claims](253a2fb9-0d65-447f-b7b7-608c0c8d9b3e.md) · *ft*
+- [Foxconn’s pandemic-hit production line](0fb2fad1-95a2-4e5c-8f43-c4ec8d02ed59.md) · *technology*
+- [Boris Johnson returns from trip to Saudi Arabia without commitment on oil](7d8f3962-e88a-489a-b98d-312f3a82a174.md) · *markets*
+- [FirstFT: Markets rally after first US rate rise since 2018](acc26e15-8efb-4b29-bab8-a97c1c655bc3.md) · *ft*
+- [Dissidents targeted on behalf of China’s secret police, US prosecutors allege](dab900e3-8bb4-4cda-9e31-9a38297637ce.md) · *ft*
+- [Details of UK online safety bill to be unveiled in bid to take on Big Tech](7a0b5d46-5b19-4bb3-ac1b-5c9cd8589d69.md) · *technology*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](1dc1b0ad-8c06-4466-99d0-0d204ade306a.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](1dfabc9a-024b-4e66-9a10-ec246975db65.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](3f6302a1-e3fb-4bd3-ab50-9b16bd5858ae.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](46ee4a2e-35a6-4c9e-a916-f5bdc5345e75.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](54e09d9d-fe3e-44c3-8696-e0fe9cf3172d.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](69f610ae-0886-46c6-a6c2-3a8da9cbddfc.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](7143bb9e-e24c-4b31-818f-c3a2358e3a58.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](7d1becc3-6247-4b5c-a1c9-d99e51e8bd6f.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](9290cef7-9983-41d0-b438-8f9446b3186d.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](962197f9-fcce-4716-90ef-fc95532b44a7.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](a40595ef-38f3-4927-9de6-87508f503d73.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](a70f3129-dbce-44d5-88aa-e7b1a2303d38.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](aff9f7c1-859c-4f98-80a0-b4bb01ed1fb2.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](b978a1c7-226f-470f-a7a1-b4e36d7a7bf7.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](c4f7b712-0ef7-4003-a89d-1ee058f897bb.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](cb136b11-1046-4d70-9709-e151deb3999f.md) · *ft*
+- [Ukraine war news from March 17: Western officials cautious about peace talks, Zelensky warns Europe faces ‘new wall’](ce2b89e4-43b4-4c41-808d-7dd6845a7ef3.md) · *ft*

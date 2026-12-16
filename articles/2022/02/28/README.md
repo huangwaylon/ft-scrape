@@ -1,86 +1,213 @@
 # 2022-02-28
 
-82 articles · [February 2022](../README.md)
+209 articles · [February 2022](../README.md)
 
+- [Letter: Shelving plans for a fur ban earns warm welcome](38dd323b-3b4d-4cb5-b24a-4612516e234a.md) · *ft*
+- [Letter: Reversing an increase in rates is always less painful](0610be1a-f756-449c-a421-fcb32691fd10.md) · *ft*
 - [Letter: Open access is founding stone of science publishing](bf80db61-43e3-4642-b7a0-de632c10816b.md) · *ft*
 - [Chinese lenders squeeze African borrowers even harder](3f8c005d-df23-45fd-a502-770735a997a9.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](04c2804c-bbe2-4904-860f-08bfd1e39448.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](04ded65b-75f7-4fc0-864a-d90428f427c6.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](0c640af6-cb76-4ae7-97c5-d69cd07fb300.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](0ed16940-dcb2-4f9f-9308-8d4d3ff087ee.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](10bf6922-fae2-4903-97b0-f39ca9f6e58e.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](14f7cc37-fa70-4382-a978-dbad071c410d.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](1ab25452-b674-4536-978f-5fce717f0e06.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](1c966d9a-99c8-42b7-a227-c16e88b1e101.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](1f75a835-23d6-4fae-9e32-8d3f7dec430a.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](21972044-11ac-4b1f-92da-f3af4c19e672.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](21e30af5-6b18-49c0-8b13-4488d2336d93.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](24fc94f9-0f64-4cfa-8599-bff499aacb0a.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](2cb5b53b-318c-4c6e-8555-047a18362b8d.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](2ddf802c-4799-4e3e-b0b5-c9d90e460e21.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](2f89c4db-5ab3-4be8-85e2-d1cd23d9bbab.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](2fa528f4-754f-4a2f-b8bb-5540c7a85494.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](30228738-3fdc-499e-8fb4-a69c247f3265.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](3349f002-57a6-46c8-a662-40ad328a3592.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](35ef9f0c-2f37-41f9-a33e-7ec2f93f0aa0.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](3ccda469-457d-48fc-90b5-3b27456a5952.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](3da81317-bb14-4fed-a916-b7b86725d5fc.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](405775f5-284d-49d5-aadd-0f90e657939a.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](42207e37-6b9a-43cd-9a86-56c483ba0582.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](4767cd2c-32a9-4355-a441-5a6d0fbf78e2.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](4917c6f9-dd4c-4751-8862-0ffaa36ad9ee.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](52233f60-e220-40c9-80ea-04d590f35a32.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](52564edc-0cb8-41d7-b59d-f14642d8d797.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](571d8bb6-3f78-48c1-9374-f6dab6826845.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](5c2a6319-953c-4fb3-8d2b-964e13231bae.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](5ed079b0-9f84-4fe2-84e7-ca2dbcfe3086.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](64e5be79-71a8-411e-b452-36e4d0765c39.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](65a596f4-99b8-4640-8995-fcdf794f7090.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](68c364b4-973a-41e2-9800-c99950102dd3.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](690027bf-69ac-4ae3-a410-6bed16c8dca1.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](69e35e3d-5f00-434f-ac7b-c82df9a6b0c5.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](71c91ca3-2270-4f79-990d-9e90172690c0.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](72b181a9-9548-47c7-a439-5c6e0ec13e4c.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](7f7664b0-28cd-4558-98f2-90291810ec2e.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](80306207-c297-48de-b288-1bb8931afc5d.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](813dfdcc-5a26-4da1-8c39-136b7d7c50c1.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](8afd3127-bfea-45bc-925c-b4573bde9c7c.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](8c0a60f2-2e06-4e16-94a1-6becd781861b.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](8cdcf104-4a5e-49bc-a0e4-3beb03644094.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](975c3b4a-ec97-486d-9990-e9ce6940de36.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](97d69b33-c763-4160-aaab-24d526e7a762.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](97f6822d-b1a7-414b-ab0c-3b869b7b6f61.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](9a413491-823a-40aa-a8cb-4c5866d0f6e9.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](9b4f1fda-44d8-4517-a185-186ca13d5ea7.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](a2b28448-ddb4-4a5b-8be6-bb6dab06d3fc.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](a43a4f18-6d97-410f-8b3a-81b963a9ab85.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](ae9a4e32-3731-4a65-9cf5-eb43a45ae32b.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](b3edfbd7-8048-43df-9c3f-d23c5e56d184.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](b4edc4b6-917c-4f89-93c8-1465bbd0afaf.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](bf104f46-c64b-4088-85be-d99cb7a4d36d.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](c07e1de3-a6f9-4cfd-aef6-b4656f8da870.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](cb374e4d-e4bf-40cd-bf6b-6a5fd54682ad.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](d512153f-f144-4ee8-b959-4b3f3484c715.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](dbd4e598-7005-4eff-bfa5-15e3dd4775b4.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](df914150-4576-4b40-ac67-c4159e030530.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](dfa82ffd-4c0a-42e0-81fe-f88c0d416619.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](dfc6dd04-f340-47fc-ada8-956fab9e8a74.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](e0095f2c-14a1-4cb5-80e3-57732aa2facc.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](e3a781f9-42ad-4036-a7fd-8d73ff76510f.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](e6ff0cc6-c529-4e77-b7ba-9c5c1c7de9d7.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](e7b42383-9bb4-40d4-8919-4db0e0e386be.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](e7ea16bd-fe58-4447-af22-9f02775776b5.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](e808442a-268b-4f47-8f8a-11577d2b804a.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](eae69494-864c-47ca-b51d-9e164464130e.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](f50ff196-b8a0-445e-abc2-9b4de53eba0a.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](f744d3f0-b209-4807-9760-24fb0338ce33.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](fb247ef9-417e-494e-bc7f-236cfa58d4ef.md) · *ft*
+- [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](fcd02221-ebf2-4565-8b13-6e9c7db1f721.md) · *ft*
 - [Ukraine war news from February 28: Russian forces bombard Kharkiv, Ukraine holds on to major cities, talks end without ceasefire](ff459d7f-f689-4718-be39-d822da06b960.md) · *ft*
 - [Government brings forward bill to tackle UK’s ‘dirty money’](b0bda4c4-def4-4816-9563-febba4834f28.md) · *ft*
+- [Surveillance risks ‘spinning out of control’, warns UK workers’ union](c8135f25-7c42-4587-977f-577fd5dae156.md) · *technology*
+- [Chinese game developers drive $20bn market cap wipeout of South Korea rivals](1f22aa1f-c645-4980-95f8-ec48eacb974f.md) · *technology*
+- [Letter: Make Russia feel like a walled-off USSR](e35c8cb5-e79c-48da-9bf3-169d70063067.md) · *ft*
 - [Letter: South Africa shows sanctions do work](0b2af4cf-6c9e-4aff-8435-bcfcda1161f8.md) · *ft*
+- [Wall Street and European stocks slip as pressure builds on Russian financial system](5bf24f29-bb33-41bc-b589-3d6ba018aa9a.md) · *markets* (equities)
 - [Letter: Resorting to war ridicules the basic rules of the UN charter](c9c0c747-cf9d-42a2-9946-3b94c68d1262.md) · *ft*
+- [European aircraft lessors in race to recover $5bn of planes from Russia](fee2e47e-7121-4b9a-bc22-dc9b166b60f1.md) · *ft*
+- [‘I’m old, not an idiot’: the elderly are ill-served online](cdf03d65-5045-4c3a-8384-cae176cda2fb.md) · *markets* (technology)
 - [Business schools vie with digital providers for a slice of corporate training](d7413b55-90c4-4123-b2e1-df8bfdab8456.md) · *technology*
 - [No 10 urged to scrap UK borders bill as fears grow for fleeing Ukrainians](06e24371-ca7d-45d1-8da5-8c1556782d08.md) · *ft*
+- [Etihad chief warns climate change costs could hit airlines harder than pandemic](9f1b896a-cf63-40aa-b9c6-53dad9cbad9b.md) · *ft*
+- [Auditors warn of ‘organisational culture crisis’ at UK companies](1e36321b-7cd1-4eae-82d2-a7068721cde5.md) · *ft*
+- [How to support employees who find motivation in faith, not work](7761abe5-f7c8-4cf6-a452-1be3a2e24138.md) · *ft*
 - [Fraud and embezzlement allegations at Austrian group stun investors](1863ffcd-fd5a-4925-9adc-0e807352a900.md) · *ft*
 - [The best independent coffee shops in the world](aa9caaad-c19f-4451-b13b-e514b9c284a5.md) · *ft*
 - [Data sharing holds key to progress on rare diseases in Europe](02f890f0-ab6b-424e-80a9-953015cdc51a.md) · *ft*
 - [Spain’s centre-right weakened by internal feud as it battles Vox threat](456693f5-b663-446b-9876-0b59b2650150.md) · *ft*
 - [UK companies feel post-Brexit rules pain](a009ce74-b6a0-4939-95f0-5ea83771ca78.md) · *markets*
 - [Technology shifts automakers into high regulatory gear](2abaebd7-6924-481e-9c18-406d2c947cf2.md) · *technology*
+- [Breakout beginners — a round-up of the best debut fiction](bf9f5ad1-aa72-4f11-ab79-c303d9d9e4c9.md) · *ft*
+- [Further reading](c41ec0e3-0a51-4128-a9e9-3e715c0fcaf7.md) · *alphaville*
+- [Pharma dealmaking hit by greater scrutiny of prices and competition](697f27b3-6b23-4326-95b5-02c25623eee2.md) · *markets*
 - [‘Greenwashing’ warnings accelerate drive for business sustainability standards](95b45edf-fd9a-45e2-96f8-9803787ef860.md) · *ft*
 - [EU pandemic strategy tries to bridge drug companies and civil society](ae79998f-9bb7-4e49-ad14-9775a1d816f3.md) · *ft*
+- [How Brazil’s largest crime syndicate built a global drug empire](20fb5c77-baf1-45ab-a886-51cac68cfd4e.md) · *ft*
+- [Borderless crypto markets show need for global rules](0e0dc602-af91-4253-a230-c1598781b3b4.md) · *markets*
+- [The best bet for the 2020s is short tech, long commodities](f8e8d541-4c14-4a83-bc96-38a49a05df4f.md) · *markets* (technology)
+- [‘Brexit dividend’ rule change prompts fears over data flow with EU](8da85688-76f0-4a97-9e58-f701f3488d78.md) · *technology*
 - [AllianzGI and Cevian raise pressure over linking pay to climate goals](025d0de8-4e5c-4eaa-be10-858fb2843206.md) · *markets*
 - [Ukraine war unlikely to deflect Fed from path of interest rate rises](8ecaad99-74bb-48b4-83db-b9a50a606e25.md) · *ft*
+- [BP to sell its stake in Russia’s state-oil company Rosneft](5b0cbb79-35a2-413c-97bc-13d514320ff1.md) · *ft*
 - [Gulf states’ neutrality on Ukraine reflects deeper Russian ties](5e3b0998-705f-46c4-8010-9972b3c8a847.md) · *markets*
+- [Direxion files to launch suite of single-stock leveraged ETFs](f7074f22-5e54-4042-834f-4bfcf393752b.md) · *markets*
+- [How Russia’s attack on Ukraine blindsided investors](39667e62-60b9-4519-b07a-40c19b21bdd9.md) · *ft*
+- [Sanctions and markets](75b4737a-3390-4982-84f9-f9235bc88a38.md) · *unhedged* (markets)
+- [Catastrophic floods pile pressure on Australian government](e5c6d6c3-9ff3-4bd0-aeea-5a45fa9fd792.md) · *ft*
+- [Hong Kong mortuaries fill up as Covid cases surge](79eed1b9-78ab-45fb-99f6-c617d9d946fa.md) · *ft*
+- [Equinor and Daimler Truck cut Russia ties as Volvo and JLR halt car deliveries](e4b5ade3-01d1-4db8-b197-257051656684.md) · *ft*
+- [ECB says Sberbank’s European subsidiaries face failure because of Russia sanctions](1bce0494-6242-461b-bfe2-9501e7d88ab1.md) · *markets* (equities)
+- [Vested interests – the case for the sleeveless sweater](380bbb09-b5f1-4398-b76e-845b0e25f1d6.md) · *ft*
+- [US lawmakers plan bill to outlaw ‘Texas two-step’ bankruptcy ploy](2684c166-d0b7-4329-8714-84d506b99f15.md) · *ft*
 - [German defence shares soar after €100bn pledged for armed forces](df1cbca9-1f3f-4889-a626-8a36bdd43f65.md) · *markets* (equities)
+- [Russian bonds tumble as new sanctions trigger default fears](7a72d966-15ee-424a-bc62-1f46980827d4.md) · *markets*
 - [How ESG investors are responding to Russia’s invasion of Ukraine](a46a9c3b-4034-4e72-872f-56ad23b462be.md) · *markets* (gillian-tett)
+- [Paramount seeks to recast its role as ‘The Godfather’ turns 50](31576dc1-20d5-4d8b-9a74-da0e0a10078f.md) · *ft*
+- [The war in Ukraine and a decoupling world](336c1e9b-1e77-4c1a-a6e5-7e936411319b.md) · *markets*
+- [Emerging markets recoil from Ukraine war shock](1e0e652f-8d65-4894-8656-06d42dc2ea1e.md) · *markets* (equities)
+- [Putin’s war shakes loose the pieces of the international trade order](60e7c524-1655-4bc8-aa51-e8afcda8d90e.md) · *ft*
 - [Klarna’s widening losses driven by rapid expansion](8ff87375-476b-4322-bc33-a483a471b8fc.md) · *markets*
 - [GSK expects to spin off Haleon consumer business in July](a757bcdc-381f-47a9-8653-ae88b97884e7.md) · *ft*
 - [Payments: Russian banks may boost renminbi’s status via China’s ‘Swift’](9cf7dc2d-f512-4cdd-8c10-2c17734f6308.md) · *markets* (lex)
 - [Fifa and Uefa suspend Russia from global football](06677626-c933-4689-8123-41dc6f2143a9.md) · *ft*
+- [Big Tech caught in information war between west and Russia](e0a31741-ee65-42c0-b045-59c382a8a081.md) · *technology*
+- [Toyota to shut down Japanese plants after supplier hit by cyber attack](fd4ed303-8c62-48a3-99ff-cb1eaf28401a.md) · *technology*
 - [Putin’s use of military force is a crime of aggression](cbbdd146-4e36-42fb-95e1-50128506652c.md) · *ft*
+- [TD increases US presence with $13.4bn acquisition of First Horizon](5f1f74ec-f105-4c0b-9328-2b1c6f345c58.md) · *ft*
 - [US bans transactions with Russian central bank](9edbefc4-6bb6-4ab4-b440-c35701b9d05c.md) · *ft*
+- [Turkish opposition presents ‘historic’ pact to defeat Erdogan](59ae0ac9-e187-48e2-8a26-881920569dfb.md) · *ft*
+- [Ukrainian film-maker Sergei Loznitsa: ‘Lies bring us to the catastrophe we are facing today’](6918b609-2d2d-4fe0-be08-65e9c40962d7.md) · *ft*
 - [Airbus seeks $220mn in damages from Qatar Airways as legal dispute intensifies](883ab844-dad7-46e5-878c-e66af830e0b0.md) · *ft*
+- [Elderly customers, executive training, best strategy teaching](fa67fe69-9417-49fe-ab89-f109d7409dc4.md) · *ft*
+- [BP/Rosneft: divestment is long overdue](72ef7f27-e1fb-4fd6-a1a8-baaa963a825e.md) · *markets* (lex)
 - [SnapAV: follow the ETF](5d22d5f9-50e7-4401-8e17-4e2b1e797826.md) · *alphaville* (markets, equities)
+- [MSCI and JPMorgan under pressure to axe ‘uninvestable’ Russia from indices](3f990158-b8e8-4291-9ae1-997974533a45.md) · *markets*
 - [Top tech for the trip to work – and back again](65d6d403-e566-4397-8caa-605c8326fc2b.md) · *technology*
 - [US sends delegation of ex-defence officials to Taiwan in show of support](fdf0f21b-1f7b-4d10-a198-dad24634952f.md) · *ft*
 - [KKR co-founders each receive $100mn as private equity pay booms](adce2f87-6508-441b-81b6-6aefe34738fa.md) · *markets*
 - [Boris Johnson distances himself from Liz Truss’s Ukraine comments](efd1f8b1-928a-407d-884f-915c2252e58f.md) · *ft*
+- [Majority of Finns support Nato membership, poll shows](83deaf3e-6db9-43dd-a2dc-5e9493265c2d.md) · *ft*
 - [Polymetal shares tumble on Russia sanctions](64b5acd6-1239-4d37-a3cf-025ace27aa71.md) · *markets*
 - [The Ukraine crisis and the weaponisation of finance](b1c6c8be-6163-4104-96d1-eb6484e7b8da.md) · *ft*
+- [Windfall taxes on energy companies are a bad idea](9cdad006-b5bc-4a1d-bc6c-9c523d4aa5db.md) · *ft-view*
+- [Insurance brokerages recast as ‘fintechs’](cc1bb2c7-9688-4c3c-af3f-5eb603c39d56.md) · *markets*
+- [Ukraine to issue ‘war bonds’ to fund armed forces](faf894e7-f7a8-4a48-a7ce-2738441ac079.md) · *markets*
+- [Abramovich/Evraz: Russia’s best-known billionaire fields a limited defence](10acf71b-a1cc-4fca-a387-b62f54cac23f.md) · *lex*
+- [A watershed moment for Germany](ef26212e-2c3c-4403-a796-a5344ed40a0c.md) · *ft-view*
 - [EU freezes assets of Russia’s leading oligarchs and allies of Putin](85d76bd6-f585-4ac9-abae-b9abbf21e4bf.md) · *ft*
 - [Exits by BP and Shell from Russia put pressure on peers to follow suit](d85c2133-8917-4a00-8fba-6cef570ed5b7.md) · *markets*
+- [Oxford Instruments jumps on possible takeover by rival Spectris](5440a041-5d23-4254-a0b0-e1b3fe43c3eb.md) · *ft*
+- [Boris Johnson warns of UK energy price shock](baaa1a91-7e0b-4960-8346-80b499b69109.md) · *markets*
 - [Shell joins BP and Equinor in pullback from Russia](cf7f4bc0-f3a1-4863-809f-c08f6e48642a.md) · *markets*
+- [Citigroup discloses near-$10bn exposure to Russia as sanctions tighten](b51f1bb3-ddc2-49e3-bc26-b211d0f820cb.md) · *ft*
 - [UK resists pressure to loosen entry rules for Ukrainian refugees](8d2add3e-382a-4a15-8ca0-d0095c6ebfa6.md) · *ft*
+- [‘This is a mess’: anxious Russians grab cash and plot emigration](424d8ed3-34ce-4729-8d9c-eebf0c7f5d4d.md) · *ft*
 - [Big Tech dragged into online war](81163935-0ba1-4897-aa08-c255f98a3b2d.md) · *technology*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](04b2e8fc-e3cf-473c-a292-037240b8861f.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](04fe9f60-c8f5-45bc-9458-194e148a2d23.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](051dbf96-a2aa-4f01-b365-7026fadeeb2b.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](060ddaf8-ec33-428a-bfdc-dd499a37606d.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](0a525e97-d207-44ac-a623-747a19da1466.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](1fb514b6-a25f-4185-9dcb-4b761090c91a.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](476dc77b-031f-4294-988d-9d8acbb58f79.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](4cd4dced-15de-4bd9-ab63-48d899148a98.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](4db93109-d8ee-4d39-9a60-a61c86eb9b30.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](4fd09ed3-b6ca-4d21-859b-9ca357a7c230.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](54a97102-367a-4d4c-9290-e15839caf7af.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](556c46a2-10b0-448a-90a7-d8c3b749dcb6.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](5638bc2b-5014-443f-86c4-b30a4b12431b.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](69b2bab6-3b77-4005-b57d-b607c77dc6d5.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](6c79d12d-73bc-41df-a5dc-3b5d21c27683.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](6d73b249-9615-4eee-b93c-90c65c67d891.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](827233bc-5e60-4a61-8bbc-05ff327c558f.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](82fa8d5b-b39b-4aa4-94d7-dc8010d36102.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](83cd2809-9e4c-4b32-a629-c89bffb4198d.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](88494908-f542-4bc6-beb1-e30a0c3ecd08.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](884d1f93-1902-4db9-913c-085cf39cedde.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](888f4520-5387-4b8a-ba32-005ca9bc3d01.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](90e355ab-c8b8-4a96-9d8a-750b45e56404.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](954295d3-c057-4019-9bdf-fa92f424a01e.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](95517672-b582-4dda-9bcb-d4ce67d09ac5.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](9edcdabf-c557-4c3e-a33c-e9349de7602a.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](9f0b5485-b245-43d2-85d0-e38725338360.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](a723d627-d142-461c-aa87-0cc16d502051.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](a74faf14-0bd8-4a8d-8961-1fbafe74f094.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](a81a3122-b1b5-42ba-9a90-cab505032cd7.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](b42235a0-a761-4376-8132-27945214b6ee.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](b8983ca6-4a24-40f0-b415-3a9f8a5a74c3.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](ca970fe0-2dcb-4052-886e-1222e4d0237d.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](cea99484-efce-41de-917c-17177f871944.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](cfcdd1f4-bf56-4c5b-b94a-7a7be7c03b28.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](d1be3f85-479c-4d1c-b403-8a1c7a2f4ab9.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](d2420e6d-cc9d-4b48-9c1a-cf3ada538a10.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](d947a931-04a6-4135-8bf9-c649aa8d718f.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](db390e5a-6448-4863-a607-46c3819adb0e.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](e3526051-5d62-415f-b598-c94d6622e126.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](ec6bca4d-a458-48f5-a36a-e5a7a632283a.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](ec876d0b-5bcf-416a-894d-4987c0d6166a.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](f446f785-72ac-49c7-b061-6fae27a1981a.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](f8d648a7-7aed-43bb-b8fc-73f71d0e9e40.md) · *ft*
 - [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](fda0aacb-9f3a-4de9-99b2-24d3af3ff5ea.md) · *ft*
+- [Ukraine war news from March 1: Russia steps up attacks, missile strike hits Holocaust memorial, UK says heavy armour drawing closer to Kyiv](fe842b93-be1f-435f-9b9e-550126b750c0.md) · *ft*

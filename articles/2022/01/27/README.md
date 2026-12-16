@@ -1,6 +1,6 @@
 # 2022-01-27
 
-166 articles · [January 2022](../README.md)
+176 articles · [January 2022](../README.md)
 
 - [Letter: Boomers can’t complain if cult of youth was their idea](f55722eb-e321-4ac2-b67e-915f5cbc5f00.md) · *ft*
 - [Letter: UK firms can still fight for access to the single market](76f08735-70d5-495b-81ca-ba9f0b373df9.md) · *ft*
@@ -19,6 +19,7 @@
 - [Sue Gray report on ‘partygate’ publication eagerly anticipated](2240697d-f2e7-4419-b4c0-567e6ad199ce.md) · *ft*
 - [Japan’s tight border rules threaten foreign investment, business groups say](6a007e4a-2398-4ff2-8b79-ed7190a0e504.md) · *ft*
 - [Sri Lanka ‘trying all options’ to avoid default, says finance minister](21217f9e-9c4c-4483-968c-25433e62d9c0.md) · *markets*
+- [Tesla: production, not new products, will drive its stock](7639bfb0-a6ac-4ad2-9d46-300f73083809.md) · *lex* (technology)
 - [Letter: In Lee spy case, Britain toes line with Uncle Sam](d50c84e6-7423-4786-8da0-bb6f757a633d.md) · *ft*
 - [Letter: My countrymen’s stance on Kyiv crisis is shameful](0a011bca-a07b-4f2b-99b3-62b380e6d37d.md) · *ft*
 - [BlackRock’s active strategies threaten to steal the show](35ae2eb7-2caa-4abb-8fa2-15bcc4800113.md) · *markets*
@@ -57,6 +58,7 @@
 - [Facebook gives up on crypto ambitions with Diem asset sale](e237df96-7cc1-44e5-a92f-96170d34a9bb.md) · *markets* (technology)
 - [TSB returns to profit on record mortgage demand](0922d01e-c8c0-4269-b915-1fd79f9632ff.md) · *ft*
 - [Australia’s Woodside pulls out of Myanmar gas projects](102e06f1-de1d-4ed3-a9a4-39b3f40a107d.md) · *markets*
+- [EasyJet losses narrow as airlines brace for busy summer](82ca98ac-2257-41c8-8f14-469af6c17af3.md) · *ft*
 - [EasyJet confident of summer recovery after Omicron dents winter bookings](49e6d966-1c87-4655-8156-20c9816766ed.md) · *ft*
 - [Renault-Nissan alliance plans €23bn investment in electric cars](e4df6ef6-1c8d-47ef-94be-b39458e44a7d.md) · *ft*
 - [UK seeks to unwind £7.6bn housing deal with Guy Hands’ Annington Homes](281c9847-f76b-4def-a908-03b3d664feb3.md) · *ft*
@@ -105,6 +107,7 @@
 - [Saad Hariri’s retreat leaves a vacuum in Lebanon](cc11aa2b-2575-438e-ac1f-0bd083533039.md) · *ft*
 - [The scramble for semiconductors is our era’s industrial Great Game](c77d15e3-af1f-48fb-b349-202e095a7d40.md) · *technology*
 - [Deutsche Bank: squeezing overheads is tough during inflationary period](c9abe498-ec87-4b05-9403-eaa722f9a34a.md) · *lex*
+- [Apprenticeships in England rebound to pre-pandemic levels](5b591514-0b3a-44c4-8f86-e70f660b38f9.md) · *ft*
 - [Hot property: five homes for sale in northern Italy](b3e352d8-234c-431e-899d-4639037cdbdd.md) · *ft*
 - [LVMH growth booms as big spenders splash out on luxury](2ea64ea3-c44b-48a5-a2f7-39daa49d50b5.md) · *ft*
 - [The remaking of an It bag](f049bc25-3fa7-4aef-b1ec-ffe266ed2426.md) · *ft*
@@ -118,11 +121,14 @@
 - [Boris Johnson under pressure to postpone national insurance increase](b3d8272a-368e-4e53-8ecd-e8f71747c4fb.md) · *ft*
 - [Spacs are down but should not be out](e5e8fcc5-fd5b-4e11-bf14-34f2a778ba36.md) · *markets* (ft-view)
 - [Half of women in England and Wales do not have children by age 30](2928092e-1d57-4dff-9062-f66d8f64fb48.md) · *ft*
+- [Mastercard: payment processors win most from return of credit card spending](84195f77-874f-42dd-814b-d9d71e2ea7d5.md) · *markets* (lex)
 - [What did you do in the great pandemic? Bought handbags](a781f30f-f1c7-4839-b1e8-bd0294c38fa9.md) · *ft*
 - [UK universities face 10 days of walkouts over pay and pensions](b18f6057-0eae-4c60-a605-9d83b7ad9030.md) · *ft*
 - [Oaktree risks showdown with Beijing over Evergrande debt](bbfa3a40-472c-490e-bb47-8958b20889b1.md) · *ft*
 - [Marcelo Claure to depart SoftBank after long-running Masayoshi Son dispute](8fd10c38-10fe-4932-b409-f397bd226674.md) · *technology*
 - [Chips are down as Tesla and Apple suffer growth pains](f87b1918-f194-44ac-88ea-ea5992036fdf.md) · *technology*
+- [Police seek limits on content of Downing Street ‘partygate’ report](7f6879ac-d6a5-4185-9744-be9a1c0b18fc.md) · *ft*
+- [New Russian gas projects face sanctions if Ukraine attacked](8415b367-76e8-43f1-b99a-a69e896e60a2.md) · *markets*
 - [Liz Truss defends private-jet flight to Australia](74786959-2c26-4685-a2ae-8a7b8adda0fc.md) · *ft*
 - [Apple’s revenue hits another record as it navigates supply chain crunch](25450ffe-e080-4f7a-b8d5-94d23d52af77.md) · *technology*
 - [Ex-Deutsche Bank traders have Libor-rigging convictions overturned](2bba9f8d-12f7-4f7a-ba59-f49555f7f01d.md) · *markets*
@@ -146,11 +152,15 @@
 - [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](63d24774-23d6-46ee-8ba3-c631b1a6e1f7.md) · *ft*
 - [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](69cd42a3-e919-40e4-bbef-028ca3a972da.md) · *ft*
 - [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](6db1b512-47a8-4c62-84ba-1909c7fdf5b0.md) · *ft*
+- [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](753fb707-b5f4-4c70-aeb4-b4339697d6f5.md) · *ft*
 - [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](7b76aeef-21cd-4232-9d26-718a12555e28.md) · *ft*
 - [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](7d83b079-d460-4c06-b0bd-f009423ae334.md) · *ft*
 - [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](7e77f3f5-0d5a-4635-83ec-88afb99040c4.md) · *ft*
 - [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](8d18cf61-d97f-4f3a-824d-a6c0517c5ce9.md) · *ft*
+- [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](9610d5a3-f65d-471c-94b6-8ec1884f341d.md) · *ft*
+- [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](9857c2a2-db23-4471-a874-4ae4fcfaf636.md) · *ft*
 - [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](9a21f425-7b18-47a2-aaed-b6dc6019f051.md) · *ft*
+- [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](9c9e7ed5-139d-43bc-b8f3-d4a987b67d8a.md) · *ft*
 - [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](9e203681-d252-4c06-8541-d9acf26439da.md) · *ft*
 - [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](a2a4dfb7-0856-495d-9250-1bc9ec5a71da.md) · *ft*
 - [Live news from January 28: US warns Russia has sufficient military assets for Ukraine invasion, Argentina agrees deal with IMF to restructure $57bn bailout, Toyota retains global sales crown](a685602a-f642-43fd-8146-3fcc4ef4372d.md) · *ft*

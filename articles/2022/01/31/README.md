@@ -1,7 +1,8 @@
 # 2022-01-31
 
-172 articles · [January 2022](../README.md)
+179 articles · [January 2022](../README.md)
 
+- [Letter: It’s not just the court building that is crumbling](87aa913e-ae91-4d68-91e8-0bcdc615bde0.md) · *ft*
 - [Letter: Questions for Colombia’s comeback candidate](167b9dab-9ddd-4b7a-a972-08f9708a5b40.md) · *ft*
 - [Letter: What function do hedge fund short sellers serve?](86ecad67-5bea-4ee5-8ad8-a8f28b3112c6.md) · *ft*
 - [Letter: My headmistress could teach our politicians ethics](7b224458-ca9e-49c8-9a90-24d49453cafa.md) · *ft*
@@ -11,12 +12,14 @@
 - [Asian economic growth to outstrip Americas and Europe](e84f3a9e-e806-4719-aa80-2e447232911f.md) · *markets*
 - [Chinese ski hub buried in debt after Beijing Winter Olympics building spree](16ab552b-2c7e-4e32-9c77-c293270b5cd1.md) · *ft*
 - [UK devolved governments attack Boris Johnson’s post-Brexit plan](7dc8c707-71c6-4c85-ab3d-04464f5d16b9.md) · *ft*
+- [Many young Britons left with insecure work by the pandemic](5a588c9f-82a1-4ead-a7fa-3c2c76c0cbe8.md) · *ft*
 - [Letter: A nod to another film on Beach Boys’ co-founder](e34b7e0c-bbf3-4947-8aae-fd396fc450e5.md) · *ft*
 - [Letter: Neutrality is price Austria paid to end its occupation](0c978a0a-367e-4c0d-a4de-0bcf0d4cc3ef.md) · *ft*
 - [Tui raises €500m fund to finance new hotels](8f45929e-4509-4c36-940f-2d86e638c85e.md) · *markets*
 - [Bank of England predicted to raise rates for second time in quick succession](e18aa92f-1596-4e5d-95ad-92da9cc3174d.md) · *ft*
 - [Polish your storytelling skills to win a pay rise](09ce507b-914a-4988-9a56-cf5181e1678d.md) · *ft*
 - [The paradox that leads professionals into temptation](057203f9-23d2-4b42-b50a-dc4071759679.md) · *ft*
+- [Mikhail Fridman’s LetterOne to block BASF over Wintershall IPO](770d243e-2da7-47b0-b82a-2c61703c944c.md) · *markets*
 - [Three ways to ensure health tech innovation benefits all](8ac18a30-7554-41b2-bc28-cca2e37965ee.md) · *technology*
 - [Abrdn banks on £1.5bn ‘no brainer’ acquisition of Interactive Investor](f6f7fd5c-0e9a-4482-b25e-9767634477f4.md) · *markets*
 - [Air taxis: flight of fantasy or truly set for lift off?](d12b3b28-5472-4905-bc4e-4e116b2ff498.md) · *technology*
@@ -49,6 +52,7 @@
 - [Brazil demands for diversity boost black patient-focused platform](7cd65178-589a-4a97-9620-1132de376008.md) · *technology*
 - [Telemedicine in photos: Covid and virtues of the virtual view](ce1d4c48-927b-4ba6-809a-ffbbedc1a33e.md) · *ft*
 - [Pakistan start-up looks to break taboos around menstruation](e1bc10d8-d25b-45e7-93a3-43a024c80cd4.md) · *ft*
+- [AI harnessed for early identification of cardiovascular problems](6ff32188-8821-4272-80b9-53ac81463d97.md) · *technology*
 - [Pandemic-led healthcare advances raise ethical and political hurdles](99f5e5e0-b169-48b0-b13f-0635897051f6.md) · *technology*
 - [Young people must be given a voice in crafting their digital health futures](db9d7adc-d318-47f5-b5ea-79b4c6bd7b60.md) · *technology*
 - [Mexican platform advances digital diagnostics in Latin America](90564d73-8268-4160-8201-baa7140d143e.md) · *technology*
@@ -86,6 +90,7 @@
 - [Ukrainian police arrest suspects over alleged ‘mass riots’ plot](7ce051bf-4356-439b-8cea-8ffec4f76620.md) · *ft*
 - [Eurozone regains pre-crisis GDP level despite winter slowdown](294c604e-05af-4b4c-b799-287a54f844e4.md) · *ft*
 - [Ethics of gift-giving, what MBA students want](8fb7a825-c099-45c8-b1d2-3b008eec7b86.md) · *ft*
+- [Casino profit warning triggers sell-off in food retailer](6875c9e7-f3ab-45f9-bd24-c2f2f6a08948.md) · *ft*
 - [Thailand axes planned 15% cryptocurrency tax](df0dde72-5d2e-42cd-9792-de4d02b25b73.md) · *markets*
 - [Boris Johnson rejects calls to resign after scathing Sue Gray report on lockdown parties](95c5eea0-53c6-4b07-9720-cbe89f1250e5.md) · *ft*
 - [Why the US right wants to put workers in the boardroom](050e37b9-f5f9-4b4d-8b5d-a70e96981f28.md) · *ft*
@@ -120,6 +125,8 @@
 - [Sony buys Bungie for $3.6bn as dealmaking sweeps gaming sector](f34d42bb-776a-4163-b881-b0ede4f38301.md) · *technology*
 - [UK faces calls to tackle ‘dirty money’ as it targets Kremlin-linked oligarchs](17decdab-653c-4c36-846a-0f0368a7bca5.md) · *ft*
 - [The five things you need to know about Sue Gray’s ‘partygate’ report](3a8d74e7-1a02-4c7d-8d10-48452f369e4e.md) · *ft*
+- [Qatar Airways orders first 777X freighters from Boeing](6ce806da-5251-485e-921a-3e789b896250.md) · *ft*
+- [US stock markets endure worst January since global financial crisis](5cf5199c-5538-40b6-a059-d2c795108919.md) · *markets* (equities)
 - [FirstFT: US stock markets endure worst January since financial crisis](d97b005b-cb00-4e71-b6e8-2848bc5ee002.md) · *gillian-tett*
 - [New York Times buys internet game phenomenon Wordle](029701be-0095-4601-9610-dc96a4bd5cf9.md) · *technology*
 - [Peru’s prime minister quits in latest blow to leftwing government](4bd223ac-82a4-4ab2-b54a-496213b5cf15.md) · *ft*

@@ -1,0 +1,54 @@
+# 2022-03-17
+
+50 articles · [March 2022](../README.md)
+
+- [Letter: Send oligarchs home to share fruits of democracy](964c1565-5b31-474a-bf35-53d06367de95.md) · *ft*
+- [India explores ‘rupee-rouble’ exchange scheme to beat Russia sanctions](a5ee2d6b-693f-475d-80c6-0036c2657ef1.md) · *ft*
+- [Japan executives urge relaxation of virus travel curbs to revive M&A boom](e2bf7e8b-cd35-4fa6-9caa-f49b8a2ebf1d.md) · *ft*
+- [Letter: Time to revisit smaller bespoke nuclear stations](01d023f4-70b6-49b3-99a1-058ef1db2a75.md) · *ft*
+- [Letter: Knowing when to cash out is crucial for all gamblers](a7556100-646c-4bed-be19-1b0c90eb7468.md) · *ft*
+- [Letter: Companies ignoring ESG activists risk reputations](e9ed664d-1749-46df-911a-f5b9069dc8ed.md) · *ft*
+- [Turkish drone success in Ukraine sets stage for Asia roadshow](03812d1f-6fce-4191-a3c3-0f87afbabc83.md) · *technology*
+- [Letter: War requires bosses to manage political capital](629b6a19-4cdf-4aa4-a5ef-cf290c8e0a04.md) · *ft*
+- [Letter: Kindertransport survivors condemn Putin’s assault](4cad65ff-079a-4663-8c0b-49fecfde0171.md) · *ft*
+- [Number of independent retailers on UK high streets rises in 2021](c5f0a610-1dac-44ff-94c1-32502b5a74b4.md) · *ft*
+- [Why it’s hard to size up the Russia hit to earnings](c507c29b-4a29-4c4f-af07-a0369148a2c3.md) · *ft*
+- [Price surges and panic buying: Russia’s war empties shelves and wallets](a0beea33-cbc5-453b-a449-202ba605ee73.md) · *ft*
+- [Why I’ll never buy an active investment fund again](21ae7287-5fae-44c8-8af7-1919a47b78a0.md) · *markets* (equities)
+- [Chilean Poet by Alejandro Zambra — poems and parenthood](13b3c508-a347-461c-bc8a-d6162ee474bc.md) · *ft*
+- [The Federal Reserve finally raises rates](889d4527-3d9d-46e8-8f9f-20ef76ee3ec3.md) · *ft*
+- [The lobbyists who made millions from Kremlin-linked clients](ef442769-5b8e-42b6-90d2-72616a366cf0.md) · *ft*
+- [Ukraine crisis exposes ETF investors to the perils of herding](7190daff-bea6-4eb4-bdbd-9e75b853a79e.md) · *markets*
+- [Mukesh Ambani corners Jeff Bezos in battle for retail stores in India](fd628dfe-1e20-45cf-ba6e-950a11ae9e4c.md) · *technology*
+- [Ukraine war spurs decline of the affordable car](61ea7716-02e9-42f0-978b-44ee11b50ba3.md) · *ft*
+- [The Federal Reserve finally raises rates](4fe08c8b-5979-4129-880a-74a7eba5c535.md) · *ft*
+- [Honduras judge rules ex-president can be extradited to US on drug charges](4cb5a8b1-a4d1-4b2e-83cf-9009d51c4f7d.md) · *ft*
+- [What would a Ukraine peace deal look like?](3ca27828-4629-4cbd-8769-1c17c548a4e3.md) · *ft*
+- [Zelensky accuses Germany of letting down Ukraine](a2d9c938-fa52-4627-8e56-1898434497ae.md) · *ft*
+- [Getir valued at almost $12bn as investors bet on future profits](ec0e28de-4195-4b9b-94a5-ab466c5b8ec7.md) · *technology*
+- [Oil could see ‘biggest supply crisis in decades’, IEA says](5b86f249-dd21-487f-8109-eeadbfea2017.md) · *markets*
+- [2022 Oscars Best Director nominee Jane Campion: ‘Alpha males are a problem for everyone, including themselves’](e08f2f33-3e2a-4978-baa1-1d33ae012de7.md) · *ft*
+- [Bank of England raises interest rates again to curb inflation](d6cc373c-b45c-4c6e-821b-13f4f3bd3e32.md) · *ft*
+- [Ping An profits tumble due to Covid and property woes](a8c26194-13b3-46cf-ac53-2dfcb4566a1e.md) · *ft*
+- [Daisy Edgar-Jones and Sebastian Stan pair up for black comedy Fresh](727eaad7-0ef2-433a-873b-4b6c8ab22e06.md) · *ft*
+- [Mark Rylance is a golfing imposter in feelgood comedy The Phantom of the Open](818833e0-329e-4ecc-9b10-a1144b5795ae.md) · *ft*
+- [Serious talents collide in polysided love story Paris, 13th District](2864167e-0afc-490b-8917-c4ed1951a153.md) · *ft*
+- [British telecoms group distances itself from Roman Abramovich](8f7f3450-0473-45f3-9475-07e81102922f.md) · *ft*
+- [Sanctions claim London-listed Russian property company](4eed7205-4180-4940-9583-e860fae83f6b.md) · *ft*
+- [The truth about war is messy — just read Wikipedia](b2a9c0a0-1f6b-4a25-9cd2-42f17b2f5a51.md) · *technology*
+- [Jeff Zients to step down as White House Covid tsar](4ba298e8-117a-4558-93fb-03898989d475.md) · *ft*
+- [Amazon closes $8.45bn deal to acquire film studio MGM](e13b8ce0-fe99-4143-99cd-af59a30bf0cf.md) · *technology*
+- [Deliveroo: serving up appetising profit targets to long-suffering investors](a074c623-a795-47c8-bdfe-c757b222b2ca.md) · *lex*
+- [Outgoing Rolls-Royce chief sees pay package rise close to pre-Covid level](d7f520e6-0c0e-4a5c-a833-6abbbd842971.md) · *ft*
+- [UK paid ‘blood money’ to secure release of Iran detainees](9b2e75a3-751a-475c-ba18-5c2872644869.md) · *ft*
+- [Luxe redux: New York’s high-end homebuyers return](0fa3b953-f59b-48bf-a42c-543f6faa96e4.md) · *ft*
+- [P&O Ferries: rising inflation provides no excuse for brutal sackings](16a90e9a-1c2c-4c2a-a4fd-d6d2ad6f7ce7.md) · *lex*
+- [Ukraine gives Europe a key swing vote in the US-China rivalry](619b96e1-f937-45e4-8a05-7db6c7e77238.md) · *ft*
+- [Dollar General: inflation sends savvy shoppers to discount stores](05e41203-4a56-4b7d-a893-6114e4a2b6e0.md) · *lex*
+- [Neutralising oligarchs’ lawfare against critics](abdacdec-d2f8-4a51-8061-0f5acc8ba7a9.md) · *ft-view*
+- [US pours cold water on hopes of diplomatic solution in Ukraine](7deae048-a327-42a0-9dea-e612822c76ec.md) · *ft*
+- [GE chief Larry Culp agrees $10mn cut to annual stock incentive grant](3b554f23-9b8f-41f9-8a64-d773cf0e4f79.md) · *ft*
+- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](2601d78c-3b2f-4730-a5cd-26af2810edd1.md) · *ft*
+- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](427ac91f-eb6a-4ec1-800c-f7dba6049502.md) · *ft*
+- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](4c16d574-7c35-4a30-b58f-e68c11ba02b1.md) · *ft*
+- [Ukraine war news from March 18: Biden and Xi fail to bridge differences over Ukraine war, Germany calls G7 meeting](b3b2c8f8-3454-41cc-a69b-9f49d792cbf7.md) · *ft*

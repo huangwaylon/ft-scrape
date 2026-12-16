@@ -1,0 +1,108 @@
+# 2022-03-10
+
+104 articles · [March 2022](../README.md)
+
+- [Europe awash with colours of Ukraine in face of Putin invasion](6002bea0-9811-440c-b63b-c84689a7b397.md) · *ft*
+- [FT Crossword: Number 17,039](4cae76ae-a959-468e-ada9-94b53a409539.md) · *ft*
+- [UK stewardship code adds 74 new signatories](de6c94da-017f-443e-9750-7009a3b0f4ef.md) · *markets*
+- [Letter: Short selling hedge funds can be agents of decarbonisation](ecd54c84-b50f-4476-8c1c-ddb8e735e9ba.md) · *ft*
+- [Letter: An indictment of western policy since fall of the wall](5bdfb5a3-840a-4b71-ac08-b71b27b9ceaf.md) · *martin-wolf*
+- [Letter: A Kyiv refugee’s plea for solidarity in face of attack](74bd5e5e-b084-4289-9333-c7d16064b9b3.md) · *ft*
+- [Correction: Russia’s wheat](e5f33710-1f7b-4ce2-93b5-3e94c5178be9.md) · *ft*
+- [Global stocks and bonds drop as investors brace for tighter monetary policy](6818075e-fa23-491f-b056-35b7d7a08d82.md) · *markets* (equities)
+- [Letter: Ukraine’s mud could yet be Putin’s undoing](8e36a5de-ff37-4dbe-9e4a-c02c25927750.md) · *ft*
+- [Letter: Nato ‘defensive’ assertions will cut no ice in Kremlin](11a20d0a-88d6-46b5-bc5e-bdeb33d2c373.md) · *ft*
+- [Letter: The choice is between fossil fuels or nuclear](15f723ec-c0c6-4c34-afc3-a3f692679526.md) · *ft*
+- [FT business books: March edition](72dd8663-7c83-4a8c-9009-f88fac3b0a07.md) · *ft*
+- [Drake’s progress – the making of a cult menswear brand](95d5ee54-b30f-4c30-965e-e8d55c27f6c0.md) · *ft*
+- [Where is the Ukraine conflict heading?](0a55b6e2-8f0d-43db-9ae9-0946a26f0da2.md) · *ft*
+- [Canada pension fund leads £210mn fundraising in UK’s Lendable](c5064b4d-a38e-4268-a10a-18c621896abb.md) · *markets* (technology)
+- [Small Island, National Theatre — a vibrant, generous triumph](235a73c1-bfa7-495a-af41-64552ec95f19.md) · *ft*
+- [Israel’s premier acts as unlikely mediator in Ukraine conflict](3d714d13-7c90-4430-8df2-8670301cdb1b.md) · *ft*
+- [Pension transfer costs soar after 60% of advisers quit](4ea0c954-a94a-4dc3-b39d-91862c19d451.md) · *markets*
+- [Surreal styles and muted celebrations as Paris Fashion Week draws to a close](6f2100d5-b427-4b1e-850e-00838cfa375d.md) · *ft*
+- [Magritte showstopper makes £52mn in half-billion auction haul](6a3b2e0b-c790-4f42-958d-b5dda01b5a6c.md) · *ft*
+- [Norway hosts 30,000 Nato troops for exercises as Russia tensions rise](7d62ddb3-73f8-46c4-9cb7-70e43b8f33a2.md) · *ft*
+- [The rising costs of China’s friendship with Russia](50aa901a-0b32-438b-aef2-c6a4fc803a11.md) · *ft*
+- [Military briefing: how the west started the biggest arms push since the cold war](915e322b-3535-4b37-9112-1a721f5a968d.md) · *technology*
+- [Ukraine war boosts Macron’s re-election chances](91a12cd1-dca8-46ab-b807-16a0912545e0.md) · *ft*
+- [Letter: Japanese slang provides window on the economy](34e80138-e5ca-4fed-b724-2a3448a60f48.md) · *ft*
+- [Ukraine war boosts Macron’s re-election chances](4a5315d5-a2ee-4a73-8ff6-93e197b79af1.md) · *ft*
+- [A bet so good that JPMorgan called the Feds](2baa87f1-1fcc-464d-9dfd-f29ab6fb80c3.md) · *markets*
+- [Letter: Asia’s richest woman deployed a novel job title](b108ce68-cbbf-4ef3-874b-17533b15a606.md) · *ft*
+- [Facebook Libra: the inside story of how the company’s cryptocurrency dream died](a88fb591-72d5-4b6b-bb5d-223adfb893f3.md) · *markets* (technology)
+- [European Central Bank meets amid concerns about euro depreciation](99c48be6-4f80-4c42-afb4-dae5dd649b90.md) · *markets*
+- [Is the nickel in a nickel worth more than the nickel itself?](2b97227c-07c2-4c69-9db4-9e19f87a9a79.md) · *alphaville* (markets)
+- [Russia and Ukraine talks fail to yield progress](6db772be-9d16-412f-9f69-86f02681b1b8.md) · *ft*
+- [Wealthy Russians flock to Dubai as west tightens sanctions](d6d3b45a-35cc-4e32-b864-b9c0b1649a79.md) · *ft*
+- [Purplebricks chief to step down ‘due to personal reasons’](9d64b9aa-7dfd-4c43-ba7f-efc7903a4307.md) · *ft*
+- [Further reading](a738610e-4628-434e-8834-d91f453e9095.md) · *alphaville*
+- [Chileans pin hopes for change on youthful president](5056f88a-2ecf-41f8-8eea-0da528be042e.md) · *ft*
+- [US inflation reached 7.9% in February hitting new 40-year high](93953231-469e-4a2d-b1c8-897ec679ed67.md) · *ft*
+- [Australia’s media thrives after forcing Big Tech to pay for content](80db14de-8268-4356-b7fe-a184f319f331.md) · *technology*
+- [Europe must immediately join Washington’s energy embargo](e9d3d832-f862-47e6-99c8-f568c3960366.md) · *markets*
+- [Evraz shares suspended after UK imposes sanctions on Abramovich](a703b89c-1f09-49d9-9179-2dfd16f37354.md) · *markets* (equities)
+- [Amazon: stock splits and buybacks equal short-term thinking](bb9f3927-d30d-4f8c-a612-5132dacbb7fb.md) · *markets* (equities, lex, technology)
+- [Cyprus’s underwater sculpture park offers a deep dive into aquatic art](fc3ab857-07ac-4b5c-90e5-13d5aafed337.md) · *ft*
+- [How Norwegian romcom ‘The Worst Person in the World’ made it to the Oscars](4c9f8627-eb50-4f43-9d16-39ad0b1b0bdb.md) · *ft*
+- [Biden’s new energy strategy: Drill, baby, drill](7b147a67-8fb4-4136-bb22-72c060bded93.md) · *markets*
+- [More foster care should be state run, says UK competition regulator](7deefec7-d4e8-4935-bf79-fc0ace2fa441.md) · *ft*
+- [Emmanuel Macron plans second push to reform French pensions if re-elected](9e0973a6-3b7d-4010-8824-3573f2c70f11.md) · *ft*
+- [When do we declare the Covid pandemic over?](ac6bce1c-9936-4dc2-a7de-35ee23d773da.md) · *ft*
+- [Russia’s digital iron curtain will fail](26e88a2b-c7ba-46c7-8191-490188f4757b.md) · *technology*
+- [UAE energy minister signals commitment to Opec+](3d38d37a-5fb1-41e2-84bf-c773f4a2aea9.md) · *markets*
+- [Squid Game star makes terrific return in clever thriller Midnight](50ca4e8d-6362-4a5d-9296-bf061ed352e3.md) · *ft*
+- [Boy’s-own Netflix sci-fi The Adam Project takes on Pixar teen fable Turning Red](9abd7e48-b770-4794-8a3d-cbdfcb7ee2c7.md) · *ft*
+- [ECB scales back stimulus plan as Ukraine war drives up inflation expectations](4667f92c-2237-4a3c-8d91-9884531d363d.md) · *ft*
+- [Toshiba’s biggest shareholder comes out against plan to split company in two](d1494a86-7f3a-4508-a4ff-a51953cd333d.md) · *ft*
+- [It’s time to nationalise Chelsea FC](499013d3-4dfc-43b4-bff5-205209053f2b.md) · *ft*
+- [Big Tech raises its bets on chips](4db69e3c-c901-4776-970e-c57e99f71aba.md) · *technology*
+- [Marks and Spencer chief to step down](17643d6b-b712-4388-97c0-ebc8b002a0bd.md) · *ft*
+- [UK tech start-up Ve Global in ‘financial distress’](8ae1d901-b942-48b9-a96c-6fc598d27b59.md) · *technology*
+- [Food inflation: taking away the bread basket adds to higher bills](3234b36a-04f3-4db5-8e00-7288ca3e68cb.md) · *lex*
+- [Ukraine war could cause a ‘renewed downturn’ in UK, warn economists](28a13d3d-bfc1-4bc0-8fd6-360c9c797ae6.md) · *ft*
+- [Goldman Sachs and JPMorgan withdraw from Russia as Wall Street joins exodus](402a96df-fe97-44db-8df0-e0feba2fceaa.md) · *ft*
+- [Pierre Andurand posts blockbuster gains after bet on rising oil prices](3ef99b19-ffe1-4f8a-91cc-e352d7b2f6af.md) · *markets*
+- [Narendra Modi’s BJP sweeps to victory in Indian state elections](beeaee31-c325-4627-9432-0b9e39727cf2.md) · *ft*
+- [War in Ukraine could accelerate the growth of the crypto sector](f0700853-eac5-44f7-a238-d8dbe129858d.md) · *markets* (gillian-tett)
+- [Why hypebeasts are queuing for old New Balances](fca7f308-70aa-4afc-aa63-27b98e7c2505.md) · *ft*
+- [Xavier Rolet resigns from Russian fertiliser group hit by sanctions](1c61216f-504d-4d5c-958d-75c609bf98ad.md) · *ft*
+- [Russian gas: ending Europe’s dependence will not be as costly as maintaining it](23311e2d-753e-4129-b324-4439e670a4ed.md) · *markets* (lex)
+- [Abramovich/sanctions: west must move quicker to block asset sales](652868ca-1699-4cd8-bc7c-8a3f4dc13a55.md) · *lex*
+- [SEC sets clock for delisting Chinese companies over US audit demand](6ccdaab1-6334-47ae-81f4-84320922cb40.md) · *markets* (equities)
+- [Putin seeks ‘legal solutions’ to seize assets of companies exiting Russia](0284a4e6-c005-46e7-992a-9e1bdd5ad0d5.md) · *ft*
+- [What neutrality would mean for Ukraine, Russia and the war](714f74fa-08de-4085-99ac-5f786feb47ad.md) · *ft*
+- [Why the US didn’t carpe Diem](fd369e5d-39f0-484b-b0ff-01a5656f4d9e.md) · *gillian-tett* (technology)
+- [US warns of ‘serious escalation’ in North Korea’s military capability after missile tests](237d4d6a-da93-44be-944a-24ebe005b497.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](02a13174-a071-451a-91d2-8180eac63ffe.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](0f9e9764-1f95-4527-b91a-3d814387064f.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](23b9ffd7-0b4a-4dcf-833a-bdafded06412.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](2df2e0e9-35fa-43e9-9f61-c307a60b76f2.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](5b30b614-36f8-4770-beab-c09ab2d511cc.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](6671d74e-e03b-4ce3-85fc-4f1c6fd8f5a9.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](6da9abc5-b060-4f36-9ff7-908e12b0a500.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](730d14f9-c610-4c1d-9d46-97d2735b7c50.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](76db612a-c39d-422c-9a33-7e669664e6bf.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](841a94c7-a975-4899-99f6-8a46739fe058.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](8898f3a8-bfae-4455-8956-b619560fc34b.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](894e7ef1-373e-4aae-9bdd-313425ccd6ba.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](8e2ba874-c7eb-4be8-8aab-28bc04ac1979.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](9311234c-0225-404a-8b94-1004b653d82f.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](97c98ce4-a315-44a7-8cd8-8c019575a22f.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](97fbd7af-ec82-4ff5-b794-1b4ee81f6e4c.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](9fabe53c-c692-4524-84bd-8f65dee2dbe7.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](a8d3954f-1a42-4504-8311-d040df09f269.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](aac5f03a-6bfa-4349-8706-dbb1ffd23586.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](b8f33f85-67df-415f-b5d7-faa55e8fbdc1.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](ba422cef-6be9-4a3b-8f13-58e0ef4b3eac.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](bb68624e-7fbb-4961-a190-ec0c9bda430c.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](cfd3bf86-d207-45e3-8092-dbe321e7854c.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](d28a1600-c2b1-4f0c-9f03-5985e0246481.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](db1ae749-aa73-4c59-85da-91f693f2ed94.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](dd19f336-2f28-49c2-a15e-1e10040a4986.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](e2f28d35-2a6e-4b99-a3fb-11fb2c4ac575.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](ea9dd3fd-2257-4543-9cdb-ba5de7a005f8.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](ed5a2a88-5b64-4aac-80c4-e8c577a83f16.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](f97558e0-f1e6-41ed-975f-14f0174fdcc1.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](fa582365-1013-4abd-a759-69283dcbd6d7.md) · *ft*
+- [Ukraine war news from March 11: G7 moves to end normal trade relations with Russia, Macron warns of ‘massive further sanctions’](ffce43b1-f62b-4ab4-aa97-bd02189ea9b9.md) · *ft*

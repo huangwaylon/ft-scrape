@@ -1,8 +1,9 @@
 # 2022-02-04
 
-128 articles · [February 2022](../README.md)
+132 articles · [February 2022](../README.md)
 
 - [Letter: Sovereignty also means freedom to change policy](68c5cd29-57aa-4568-9da7-2f380969156f.md) · *ft*
+- [Letter: Negativity around the EU Spac market is misplaced](fc77172d-db51-4214-8d32-a1344447445f.md) · *ft*
 - [FT Crossword: Number 17,010](33d86d54-06f3-4be1-b298-a09113dcd1f5.md) · *ft*
 - [Letter: Creating jobs needs skills and training, not sanctions](1bb4d6ef-4ffe-4d1b-ad9b-2a074297ddec.md) · *ft*
 - [Letter: Europe can show Putin that threats to gas supply cut both ways](46a3e9af-d752-47f9-a1d0-1643d599dbf6.md) · *ft*
@@ -21,7 +22,9 @@
 - [Further reading](ac49ed32-8791-4521-ba4d-d771e5d1ec55.md) · *alphaville*
 - [Renewed tensions with Russia inject new lease of life into Nato](5cd8a8af-e97a-47c7-8422-d2f207465858.md) · *ft*
 - [Wordle and recipes are the secret sauce of news](2bf29211-c68f-4e0e-ab01-be248ada1e71.md) · *ft*
+- [Latin American leaders target economic prizes during Beijing Winter Olympics](e3e74224-0a8f-48d1-ad0e-c61cebbe2ce1.md) · *ft*
 - [Whatever happened to the waterbed?](47340990-7f9c-4411-ba1a-2f2ce70b14d0.md) · *ft*
+- [Traders struggle to transact shares in volatile US stock market](e4e33332-544b-4633-8b3b-a9594837baf1.md) · *markets* (equities)
 - [Six things I wish I’d known about money when I was 20](e0428e8f-76af-4b10-acc6-fa3d4768defd.md) · *ft*
 - [Boom time for trading outside the commodities benchmarks](97d27304-8a0b-4461-a155-37900bcaa47b.md) · *markets*
 - [Graciela Iturbide on grief, joy and the power of birds](47fb2801-dcb7-4c49-b1b7-3299c6169cbb.md) · *ft*
@@ -45,6 +48,7 @@
 - [SSP positive despite Omicron hit](a502adc7-b609-402b-9f29-19b84a3dceca.md) · *ft*
 - [US stocks shrug off Meta plunge for biggest weekly gains of 2022](633ee5a7-a467-4a47-9b86-44f1ea30d965.md) · *markets* (equities)
 - [Laila Gohar celebrates the “coldest night of the year”](53202e34-569b-43cf-a709-e7cbfc016b66.md) · *ft*
+- [19 ways to layer like a player](e0a59950-4fd7-4261-8b81-2986333a1ab8.md) · *ft*
 - [The secrets of Robin Birley’s new homewares collection](f74a2e9c-6a77-4d1a-b1f6-7fb348c464cb.md) · *ft*
 - [Ofgem proposes more frequent changes to Britain’s energy price cap](071f3d7b-efae-4544-ab4f-4d457e09b21a.md) · *markets*
 - [Cate Le Bon’s album Pompeii has puzzle-like pleasures](f997036d-ffc9-4b4c-9938-2a9ff12757ad.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-01-21
 
-129 articles · [January 2022](../README.md)
+136 articles · [January 2022](../README.md)
 
 - [FT Crossword: Number 16,998](f6eac6b8-71c3-4c4d-a52b-058a4fe3a1c9.md) · *ft*
 - [Letter: Washington metals list is a make-believe intervention](7d1ac16f-805f-4844-8bef-a9dca89a3c6d.md) · *ft*
@@ -44,6 +44,7 @@
 - [Activision workplace scandal turns gaming giant into prime target](96801e40-a949-46f7-893f-4c1d8235f7db.md) · *technology*
 - [Debit cards, electric cars and ghosts of technology past](6757e5e1-1efb-49f5-8c15-8e38f037e8c9.md) · *ft*
 - [Episode 73](e049d771-69c3-47dd-b443-2f691d1ab792.md) · *ft*
+- [US and Russia return to Geneva in effort to resolve invasion threat](5ade4019-443a-43a3-8485-fce2550d14ee.md) · *technology*
 - [Oil’s big surprise](8543fbfa-99b8-45e8-aecd-ad7734554acb.md) · *unhedged* (markets)
 - [Paul Lewis’s Brahms: Late Piano Works — glowing with warmth](d63f5716-8344-4d4a-b889-84d5a61212c0.md) · *ft*
 - [Stan Tracey Trio: The 1959 Sessions — confident swagger](1deaed27-bcee-4cbb-9b94-2838a5b98540.md) · *ft*
@@ -55,6 +56,7 @@
 - [How to spend your holidays – and do good at the same time](ed3bbcae-46b9-429f-ac3f-50bd3297578b.md) · *ft*
 - [Take the plunge – seven things you need to wild swim this winter](4d9859aa-78e9-4270-a4b2-06a9b6c82bc9.md) · *ft*
 - [Jamie Dornan’s guide to Belfast](50d9d43b-ea3f-48b9-92b1-54808f901a0b.md) · *ft*
+- [Spac kings lose their touch](af62d6b2-daad-44a2-9aa2-73f91c744d28.md) · *ft*
 - [Years & Years: Night Call — Olly Alexander lacks charge](5bc2158a-12c2-47c0-aa0c-735fe288dbd5.md) · *ft*
 - [Yard Act can’t help but recall The Fall with debut album The Overload](2c732c00-290c-4a8a-8ed3-7a209bae2ef3.md) · *ft*
 - [Head of London Metal Exchange quits for crypto start-up](04aafa92-9f4b-4295-ab2d-b18c9c5d04e5.md) · *markets*
@@ -64,7 +66,9 @@
 - [US and Russia plan more Ukraine talks after Blinken-Lavrov meeting](c237a37b-eeca-45b1-99b2-746c9d10a059.md) · *ft*
 - [FT Weekend Magazine Crossword Number 573](cbd1f120-1e58-4de1-81fd-136e7e255fd8.md) · *ft*
 - [Robert Gates: Putin has overplayed his hand on Ukraine](31a6f5b0-402d-4a84-bf3b-8c72a254eb81.md) · *ft*
+- [With stag parties a Covid casualty, Prague draws local homebuyers](a7713281-86e9-45cf-9522-c83ae23c967c.md) · *ft*
 - [FT Weekend Quiz solutions](c2889cfb-a75e-4fa7-9cad-6daa3314b489.md) · *ft*
+- [FT Weekend Quiz: Volkswagen, Melbourne Cup and ‘These Foolish Things’](7c0cafbc-f195-481a-b00e-ac7cc4cd8b4c.md) · *ft*
 - [Why nothing can redeem Neville Chamberlain](2305d86e-95c7-41cb-b5f2-b1774b6ea430.md) · *ft*
 - [The dangerous allure of the garden party](42c421b0-beae-4edc-9b07-40eaa26d9b78.md) · *ft*
 - [Memphis state of mind: the world of Ettore Sottsass](84b2d13d-4b27-4cf0-ba87-0daad664e0bb.md) · *ft*
@@ -72,8 +76,10 @@
 - [Britain needs a new era of serious leaders](dec2e1ed-d827-41de-a827-b9d7fbf06fd0.md) · *ft*
 - [The Ukraine problem looks horribly insoluble](12cfb5ca-a5d9-4137-a8d4-cf2454d95e8c.md) · *ft*
 - [Amazon and Starbucks spur investors to engage on unions](b8287fda-805a-46b8-94e5-2b396b720e4d.md) · *markets*
+- [Episode 74](7dba22b0-5867-4cca-ae28-3e8781a209a6.md) · *ft*
 - [M&C Saatchi boosted as FCA drops accounting investigation](a2809b4d-97b4-4892-bbb0-94c8bcbefcc3.md) · *ft*
 - [How connected fitness became the new obsession](8fe94eef-1077-4eaa-8192-26013f7931ea.md) · *ft*
+- [The Lex Newsletter: putting the brakes on M&A](523c35be-8674-42bb-adb6-89674a7b78cf.md) · *lex*
 - [André Leon Talley, fashion journalist, 1948-2022](12bf6cc4-ec59-4f16-8d84-3f3dddc6c01c.md) · *ft*
 - [The regulatory threats to crypto are mounting](d16c9481-f56b-423d-b3ba-c3dda36ce3c1.md) · *alphaville*
 - [Toyota: just in time now just means more disruptions](6317f65d-672b-4283-832a-1557f4b15783.md) · *lex*
@@ -118,6 +124,7 @@
 - [Letter: Tourists can still tread carefully to hot springs](d5c0d6d9-f5bc-4981-8122-b88c57874e27.md) · *ft*
 - [Letter: Wielding power with your stocks can be expensive](cc33cf92-82f4-4c3c-8d90-a78c14784ded.md) · *ft*
 - [Letter: A glowing tribute to energetic women](ffa4f085-d627-44fb-a13f-830c1c64b085.md) · *ft*
+- [Letter: British PM set the bar low on standards for his staff](98529648-d2a9-45ef-949d-79da1f966adb.md) · *ft*
 - [Letter: Norwich’s treasures rarely grace your weekend pages](0acd56a0-f0c4-411d-81c5-635634d2dae0.md) · *ft*
 - [Letter: Cost savings were at the root of price index shift](7f3c20a2-4c1d-4562-ba77-b8f99f16742b.md) · *ft*
 - [Letter: The Beatles biopic strikes a chord with musicians](c503f6ff-4dec-41a5-a11a-d51151efc071.md) · *ft*

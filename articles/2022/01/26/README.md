@@ -1,6 +1,6 @@
 # 2022-01-26
 
-159 articles · [January 2022](../README.md)
+163 articles · [January 2022](../README.md)
 
 - [Letter: The figure missing in EU gas market analysis](64b577c2-7813-427b-add2-fc860cff1e86.md) · *ft*
 - [Letter: Putin’s ‘near-abroad’ is akin to US Monroe Doctrine](30752f03-fb1f-4230-a6fa-5b59b2959489.md) · *ft*
@@ -28,6 +28,7 @@
 - [Amazon abandons influence campaign designed to attract staff](90b9a68b-807a-4053-8573-4ceab42909a6.md) · *technology*
 - [Flavio Toxvaerd: ‘We can’t tackle Covid unless economists and epidemiologists talk to each other’](04a77140-81d8-43f7-98db-d9785450b7dd.md) · *ft*
 - [Far-right party’s poll gains show Portugal not immune to populism](07bf67e8-7f23-48f1-ae1e-b7841aab72f0.md) · *ft*
+- [Cloned news sites: ad fraud raises the stakes of the imitation game](6b4761a5-4f4c-401e-9e51-ce7ed8b007af.md) · *lex* (technology)
 - [Omicron exposes fragile state of health system in Mexico](cc974bbd-dc93-4330-8676-5207d612a871.md) · *ft*
 - [Shiny storage — the Boijmans Depot and the future of museum archives](05c351f6-0f35-40d2-baae-c2341aef7cff.md) · *ft*
 - [The banker, the Porsche deal and the Deutsche Bank investigation](12dcace4-13a0-4b2d-8831-74d77fa46a94.md) · *ft*
@@ -80,6 +81,7 @@
 - [Tunisia’s president is leading it down a dangerous path](cc0edad1-2523-455c-b717-f51817545f1a.md) · *ft-view*
 - [WarnerMedia beats Netflix on new US subscribers in fourth quarter](05770d6b-6a01-4884-addd-b5336e7b44cc.md) · *technology*
 - [Sundance Film Festival — star turns for Emma Thompson, John Boyega and Sigourney Weaver](f41bb66f-f77d-4b20-a0ae-fb1ce3e12d07.md) · *ft*
+- [Denmark becomes latest European country to lift almost all Covid curbs](789f0799-8583-4cbb-b513-8924561caf74.md) · *ft*
 - [The future of war](2e50d8e2-d4dd-4200-99e7-d5bb4a5d67af.md) · *technology*
 - [Conservatives have to bring this leadership crisis to a head](a9be3fae-429c-4864-958b-4fa3d1edf2af.md) · *ft*
 - [How the politics of counting Americans got so twisted](3ff6dc02-04b6-4c6c-b2da-3e7cfb6f3a23.md) · *gillian-tett*
@@ -139,7 +141,9 @@
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](6451fcea-0544-4156-b113-44be4b14dc95.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](6c1a050e-c9f0-4a74-84fc-eb254fbc133d.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](6f37ab54-a416-483c-9409-7fd8bcdfc378.md) · *ft*
+- [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](76c7be26-3d6d-4516-befe-c7eb12285b9b.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](77bd350c-84a7-43e5-88c5-70bf62b7a937.md) · *ft*
+- [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](88f227c1-91ee-4858-9190-8b30382939b5.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](89178267-a2b2-49f1-bd38-2393be28557c.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](8aa05d2c-0a1c-476a-bd33-323124d409c6.md) · *ft*
 - [Live news from January 27: US economic growth accelerated in fourth quarter, Apple’s revenue hits record despite supply chain issues, Russia has ‘little cause for optimism’ after US rejects its Nato demands](8c5955b2-7c2e-4a45-b4ed-e9359e453701.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-01-30
 
-91 articles · [January 2022](../README.md)
+95 articles · [January 2022](../README.md)
 
 - [Japan’s immigration experiment under cover of Covid](74bfd3fb-6987-4618-91a8-7e2c8f876fd6.md) · *ft*
 - [Hello Kitty prepares to charm metaverse](a39b6744-d2e9-4852-8c92-d034fa0c236b.md) · *ft*
@@ -68,8 +68,12 @@
 - [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](5c970ed0-b7c9-4783-8a56-1c7b763f247b.md) · *ft*
 - [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](63bda749-f745-4c3b-b2c2-8f0dd69f6cde.md) · *ft*
 - [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](6ab8544d-b1b2-428a-af3c-b97fc8f296af.md) · *ft*
+- [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](6b2ca5a9-6be1-446b-b121-3409b8be07f6.md) · *ft*
+- [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](6b554a05-dbdc-4713-a2c6-f7f5a0ebc4a7.md) · *ft*
 - [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](701872fc-fb01-4ade-8c68-24420be0e657.md) · *ft*
+- [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](7155f10c-e928-4b9c-ae16-6335eade31c3.md) · *ft*
 - [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](78adea22-ce47-4e13-bb0c-4ca74f0cf248.md) · *ft*
+- [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](7bca0ab6-3bd8-4bfd-8f36-67b004c55ec9.md) · *ft*
 - [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](815eefd5-beaf-4636-aaa7-bb6276fa0c9e.md) · *ft*
 - [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](8670df35-b053-4cf1-84bb-cbdab9d39baa.md) · *ft*
 - [Live news from January 31: Johnson apologises after Gray report and vows to overhaul Downing Street, US stocks endure worst January since financial crisis, Sony buys game maker Bungie for $3.6bn](89683241-e9a5-4a4f-b155-63cfeaf6ed24.md) · *ft*

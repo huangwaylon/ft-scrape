@@ -1,18 +1,20 @@
 # 2022-01-28
 
-156 articles · [January 2022](../README.md)
+167 articles · [January 2022](../README.md)
 
 - [Letter: Companies can be colleges of life-long learning too](27654922-ffd5-447c-9afd-633604730fec.md) · *ft*
 - [Letter: PM is not responsible for civil service misbehaviour](6cbe0e2c-0ca4-4d9d-8f2a-07af06a9c6ac.md) · *ft*
 - [Letter: Political affiliation is the big Covid differentiator](9218a5f6-7b90-493a-a1c6-70d1e5a0d596.md) · *ft*
 - [PM Johnson denies lying about authorising Afghanistan evacuation of animals](f37550d8-da42-49bd-ab83-f24f97c0a12b.md) · *ft*
 - [FT Crossword: Number 17,004](3bffd251-e21f-4ce7-a536-db8a8501f993.md) · *ft*
+- [Letter: There’s more to the Swiss than chocolate or watches](74914643-39a8-4f15-b1f3-bc12398ef446.md) · *ft*
 - [Letter: EU lawmakers must resist Big Tech’s blandishments](6f8a6e24-e9d5-4209-ad34-14d479084def.md) · *ft*
 - [UK businesses urged to prepare for Russian state cyber attacks](a89d3c5d-b35d-4cbd-8485-db8c7077bd20.md) · *technology*
 - [Climate meeting of ministers discusses national plans to cut methane emissions](00f452ee-a234-4a30-bc0f-858c136781d8.md) · *ft*
 - [Letter: Look at all media claims for support, not just BBC’s](76068509-df8f-4b3c-a333-4c39a2920889.md) · *martin-wolf*
 - [Letter: Rushing reform on legal aid will serve no one](203503aa-5743-4ae5-8188-53ec848122af.md) · *ft*
 - [Dubai Watch Week offers clues for the future of fairs](e44447f6-a611-4855-a67e-39a3c7273cc0.md) · *ft*
+- [Signet rings: bold jewellery designs win seal of approval across the sexes](91e44ec0-2efd-4795-bdb1-b28ef1d86c8c.md) · *ft*
 - [Hotel ventures here to stay for jewellery houses](7c496ee1-5534-42a5-b538-c830eeda0541.md) · *ft*
 - [Fund managers’ £60m payday puts Jupiter FM on the defensive](efc904d2-4a75-4ea8-92f8-9c3a7683fca2.md) · *ft*
 - [William Wood: the watchmaker recycling firefighters’ kit](22698f0b-bd36-4d8f-8d42-8e8a3d14b489.md) · *ft*
@@ -54,6 +56,7 @@
 - [It’s time to confront the pandemic of antibiotic resistance](da746047-ecbc-4c4f-b95d-401421ce13c1.md) · *ft*
 - [The US distressed debt investor picking a fight with China](ede952b9-c23c-46e4-adc1-3fe01ed34ff4.md) · *ft*
 - [Turkish lira steadies after tumbling 44% in tumultuous 2021](ed5918a8-d699-417b-a0f8-4e947fee3dc7.md) · *markets*
+- [Further reading](9235ef97-8da5-4b08-ba3a-bb848fa6f77b.md) · *alphaville*
 - [Apple: iPhone bump supports buyback boom](e321b4d9-9153-4f52-b4e6-c87ce0d076d7.md) · *markets* (equities, lex, technology)
 - [Australia pledges $700m to protect the Great Barrier Reef](d4b891c6-f77e-4506-a3b7-4435ac2ef10c.md) · *ft*
 - [Episode 88](a265cedd-4301-4108-b59e-53e8eb5aee3f.md) · *ft*
@@ -83,15 +86,18 @@
 - [Bird of honour: feeders and houses for wintering avians](ff5d86ee-98f3-4544-876e-7b2c4b827f9e.md) · *ft*
 - [FT Weekend Quiz solutions](4cd5b195-55fb-4983-9a52-b1775f0a958f.md) · *ft*
 - [What is drawing more homebuyers to Streatham?](df2d8e07-9538-4701-9787-fbdd09af1212.md) · *ft*
+- [Winchelsea — an 18th-century yarn of piracy, bloodlust and vengeance](6e268499-e43e-4cd7-afc1-ac8cc4f5b251.md) · *ft*
 - [Solving our road rage will take more than a new Highway Code](8c9ad189-c149-428c-8125-05d41554ec6e.md) · *ft*
 - [Decor regrets? I’ve had a few . . .](0cded2ee-a124-4e21-b325-0e4daa2ab9ea.md) · *ft*
 - [Apple vs Epic lawsuit twist as DoJ and 35 US states weigh in](de5c64d4-384e-4f07-9b0f-ba36ec72f7b5.md) · *technology*
 - [Episode 89](302bdc42-1d48-4f48-930c-638db7a68005.md) · *ft*
 - [Literature’s ‘enfant misérable’: the driving force behind Michel Houellebecq](bdbdd1f1-f135-4f49-a601-0007397247ae.md) · *ft*
 - [A very different Beijing Olympics](35fdfaa5-579a-428e-b4cd-ff62e04a4020.md) · *ft-view*
+- [Chevron reports $5bn profit amid surging crude and natural gas prices](984501a6-f880-485e-abd1-cd03bd7b5b67.md) · *markets*
 - [Credit Suisse changes bonus rules in a bid to retain senior staff](4204df00-741c-4302-ba69-dd07aa750887.md) · *ft*
 - [Pure Colour by Sheila Heti — a philosophical fable with surreal twists](9fde7eb7-2ec4-4ea0-b615-3dbff56e1222.md) · *ft*
 - [Please keep your eye on India’s Modi](c16f05b8-31f2-434d-935f-da5fd151a758.md) · *ft*
+- [Suspicion on Apple TV Plus is a tense but baggy thriller](8a276f96-d1e6-491b-9a0a-09243e16cecc.md) · *ft*
 - [UK inflation ‘similar’ for poorer and richer households, says ONS](92952a65-a5f7-4259-a55a-1ba1846c58dd.md) · *ft*
 - [French economy boosts Macron with fastest growth in 52 years](92757d6d-1d7a-45e0-8b88-b4d18e5ace89.md) · *ft*
 - [The rising costs of climate change for banks](500a86e2-00b2-4af2-8d8a-1fefa003d204.md) · *markets* (gillian-tett)
@@ -126,6 +132,7 @@
 - [No, Prime Minister: why the civil service has to stand up to Downing Street](e5e04cdb-3af1-48ee-9fe2-dfb29cb3cd58.md) · *ft*
 - [Masayoshi Son and Marcelo Claure: inside the expensive divorce at SoftBank](2bb689ee-71a5-4952-99b7-a60ee7216303.md) · *technology*
 - [Putin says US has not met Russian demands over Ukraine](6a393300-996d-42ee-8f63-c3c8e8e12128.md) · *ft*
+- [Argentina agrees deal with IMF to restructure $44.5bn of debt from bailout](9ac4d53c-fafe-4e08-969d-d2ae927bc912.md) · *ft*
 - [Directors’ Deals: Arora brothers enjoy a Christmas bonus](3a45a9da-db1e-45f7-8fc8-d49b3febc33b.md) · *ft*
 - [Investors’ Chronicle: Pets at Home, AO World, De la Rue](5db9a797-b107-460c-837c-78f93a019535.md) · *markets* (equities)
 - [CVC co-founder Steve Koltes to step down as firm plans to float](872b42a8-7685-4684-ac0c-c3c8f5f0be8e.md) · *markets*
@@ -134,10 +141,12 @@
 - [When the chips are down, revenue goes down too](8ecd540d-00de-46d3-a4ab-c5b97a52ef91.md) · *ft*
 - [Leader of Germany’s AfD quits over party’s drift to radical right](307107dd-9ebe-486d-b894-f5e0cb92764d.md) · *ft*
 - [Labour expresses ‘grave concern’ over Zahawi’s role in Greensill loans](aebc6853-ff48-4734-a55f-20c7d564e4ea.md) · *ft*
+- [Global warming effect of methane from US Permian draws fresh scrutiny](82addbf5-4897-4f4b-909c-1cc6c616dff4.md) · *markets*
 - [Tory MPs urge Boris Johnson to revive bill tackling UK’s dirty money](1d9fe70a-10d3-44be-b472-9da937034fb4.md) · *ft*
 - [Apple soars above supply problems](362543c0-f53c-41a4-8338-8a1863e97cd7.md) · *technology*
 - [Boris Johnson tries to reassert his authority by sticking with tax rise](dfd1b090-5560-4d07-b820-acbf117a2133.md) · *ft*
 - [Thierry Mugler, fashion designer, 1948-2022](ae2659fe-fef0-40b6-b3fd-b29a0e75b920.md) · *ft*
+- [Ukraine to the world: keep calm and stop spreading panic](97d15970-3c36-439d-aa38-7402f732efbc.md) · *ft*
 - [Met accused of ‘stitch-up’ over delayed Gray report](34c3ab83-6a59-4d17-be76-013012097dea.md) · *ft*
 - [‘Pandemic vs endemic’ sets up two conflicting Covid endgames](037a3ac9-830b-4592-9ff3-feed2008bdb7.md) · *ft*
 - [Portugal PM calls on supporters to keep faith ahead of tight election](d8eff72c-bde2-4c0a-9a05-a882ab586593.md) · *ft*
@@ -156,5 +165,7 @@
 - [Letter: China’s I Ching was really prototype computer code](ea7c9d64-681b-4f65-9728-b7821b3282ff.md) · *ft*
 - [Letter: Mankind’s addiction to growth is only one climate challenge](9b9b10c5-430c-4eb2-837b-2ca226f24874.md) · *ft*
 - [Darker market mood sets in, one year after GameStop frenzy](2e8fc97c-1e4f-41f4-9b44-109933384308.md) · *markets* (equities)
+- [Wolseley founder insists ‘under siege’ London eatery is in ‘rude health’](69dea6f5-fcd3-49b9-b8d0-cd69d93f7f9b.md) · *ft*
 - [A market crash will depend on which bit of the equation investors got wrong](0f763575-ac5f-4a20-a6a8-279e4613e048.md) · *markets* (equities)
+- [Brussels seeks powers to intervene over chip supply issues](7366ad69-964c-4f09-8023-1a80895cd9db.md) · *technology*
 - [Goldman pays chief David Solomon $35m after record profits last year](b1571bdc-25f8-4e3a-a07a-3b6b07a9498e.md) · *ft*

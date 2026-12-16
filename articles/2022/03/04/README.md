@@ -1,0 +1,87 @@
+# 2022-03-04
+
+83 articles · [March 2022](../README.md)
+
+- [Letter: Recalling 1939 and the crisis over Czechoslovakia](6ce6e107-c593-4f96-9a6e-e01b3f8603db.md) · *ft*
+- [Letter: California bill to protect children’s data sets example for others](4d114408-3fd5-444a-aaf6-f799f188b1e9.md) · *ft*
+- [Letter: How to increase female representation in C-suite](11b1a216-58c3-4ab5-bf60-caa505565afd.md) · *ft*
+- [Letter: Paramount had its own behind-the-scenes dramas](37128f9d-b499-46a3-a92c-d47eaa6c19bf.md) · *ft*
+- [Russian banks suffering as sanctions bite](e098d5bc-9242-4dc8-8ed5-ba884fd9ba86.md) · *ft*
+- [Russia condemned across world for ‘reckless’ nuclear plant attack](f085b5e3-f47c-4c4a-a0db-f6b030bffc9e.md) · *ft*
+- [US stocks fall and oil surges as Ukraine worries mount](f6553a0a-c317-4ace-bf64-5757e72fe7c2.md) · *markets* (equities)
+- [War in Ukraine puts City PRs in a spin](8b5e126e-f4ce-48af-97a9-257a2926794b.md) · *ft*
+- [Laila Gohar throws a potato party](9cc7c44b-a1b5-4192-816c-4844c0949ab5.md) · *ft*
+- [Billions required to prevent next pandemic, warns epidemic expert](dc0d8407-446d-4fb5-86a5-a628bed4d786.md) · *ft*
+- [Letter: Just look at the map to see Moscow’s point of view](76d693f9-5b85-4365-84df-62c3f2b24894.md) · *martin-wolf*
+- [Ukraine has shaken the world’s older democracies out of our malaise](f49f3b91-23fe-4f76-a1a5-f99568aa95ac.md) · *ft*
+- [Road-testing the world’s first carry-on wheelchair](0c134b70-cf2c-4069-aff1-cda60d39b6b8.md) · *ft*
+- [The King of Spacs and Queen of stonks face reality](66cf023e-af7f-47c2-8aa2-8e71d9312229.md) · *ft*
+- [Emerging markets: where investing and politics meet](fff4b115-c490-4c2b-ad56-e3f363ed9504.md) · *markets*
+- [Borrowed money funded share purchases by ‘Spac king’ Palihapitiya](e7362411-33b2-4150-b347-a32cc4657360.md) · *markets* (equities)
+- [Ukraine war will ‘amplify’ inflation problems, says Norway’s oil fund chief](06a6d4f8-c3c0-4bc9-988d-d9f58fc5358f.md) · *ft*
+- [Putin’s actions make no sense. That is his strength](d7e38b1e-9a5a-422d-86f6-b74c729717fa.md) · *ft*
+- [Francis Fukuyama: Putin’s war on the liberal order](d0331b51-5d0e-4132-9f97-c3f41c7d75b3.md) · *ft*
+- [Letter: Bolshoi offers its own tribute to FT’s ballet critic](0d2d760c-fd54-48d7-81da-f8c95a4ffb10.md) · *ft*
+- [US, EU discuss latest Russia sanctions, as some call for more](344d0dd2-e82a-4e3a-a622-b4ee43166e2d.md) · *ft*
+- [Berkshire has a moment](c4b5f29e-545d-4f24-8025-0350de06c37c.md) · *unhedged* (markets)
+- [Soul Revivers’ On the Grove explores reggae links between London and Kingston](259fad07-56ed-495c-a300-7884fe7b11a1.md) · *ft*
+- [Labour holds on to Birmingham Erdington seat in by-election](bb5ffb80-349e-40e1-8354-c8366ec31844.md) · *ft*
+- [Sony and Honda plan electric vehicle tie-up to take on Tesla](0d6b80ed-964a-4783-aab5-0e7bb68ba5e5.md) · *technology*
+- [Russia’s nuclear alert means Nato must tread carefully](b6bfd338-f2e0-43c2-96f2-0cd918303ea2.md) · *ft*
+- [US economy added 678,000 jobs in February, cementing case for rate rises](d5c8010d-5993-4dcb-884d-2dadfcdf37aa.md) · *ft*
+- [Belcea Quartet’s Brahms: String Sextets — a mellifluous blend of sound](ab903737-c443-4ecc-8cb4-2deaf1420ada.md) · *ft*
+- [France’s Macron pledges further tax cuts as he launches re-election bid](8f11d235-7748-4353-8ac9-e633e29e12bf.md) · *ft*
+- [Hammerson confident of a bright future for UK shopping centres](bc5e10b4-6938-44fd-8a00-16459e53632f.md) · *ft*
+- [Not Everybody Lives the Same Way — the mystery of a beleaguered dreamer](32f14aca-d294-4370-9f93-5d10c58ea7d6.md) · *ft*
+- [FT Weekend Magazine Crossword Number 579](451cf704-1bca-455c-b3ee-b7ee8fa0a11d.md) · *ft*
+- [FT Weekend Quiz solutions](099d4a01-4306-48fa-88c6-0a486b90e024.md) · *ft*
+- [Interiors on a plate: rise of the online homeware curators](71ce42c3-44ff-407a-bb82-47218666feb9.md) · *ft*
+- [Canada inspires other nations to consider tariffs on Russian trade](88b1b680-cc23-4e69-ba2d-69c7d96910b0.md) · *ft*
+- [Wheat prices hit record highs as war halts exports from Ukraine and Russia](e6a28dd9-ecea-4d67-b6b5-a50301b731b2.md) · *markets*
+- [Eastern Europe central banks step in as currencies slide](020ce1eb-68cf-4c47-8862-8b42f6fd3e39.md) · *markets*
+- [Would Putin ever really go nuclear?](57b1caae-c9d8-4d9c-928c-66e2190ee653.md) · *ft*
+- [The Instant, by Amy Liptrot — swipe left](38a5679f-411f-45de-9053-f8c23bddd686.md) · *ft*
+- [Iran inches closer to nuclear deal](eb663500-0eb1-4094-9996-9d3d8d91535d.md) · *ft*
+- [The Lex Newsletter: sanctions against Russia should go much further](ea484197-c7ba-4e58-b35a-d3e5f5f4d436.md) · *lex*
+- [Mikhail Fridman and Petr Aven: oligarchs caught between Putin and the west](2797a5ec-9c02-47dc-ad13-b4348edb51e7.md) · *ft*
+- [H2O fund carried outsized Russia bet ahead of Ukraine war](63c8dbc5-f8cb-4db7-b504-3b37409437b3.md) · *markets*
+- [Chanel lifts prices in Europe and Asia to match levels across the world](cde5580d-38eb-4674-9ff1-b23f15d433f6.md) · *ft*
+- [Further reading](0c0c5412-d3be-48b8-8003-6864e4d50554.md) · *alphaville*
+- [Letter from Ukraine: the language of war](367fffa1-0ba8-418d-ba05-e63c70cc0c1b.md) · *ft*
+- [Russia/luxury goods: limited exposure to conflict risks](b5f8e51a-de6d-4ae3-a27e-bc67cd69cdf2.md) · *lex*
+- [The legal fallout from the Russia sanctions](88d9a6b4-4a5a-4306-adb0-87236a615d1d.md) · *alphaville*
+- [Tesla wins approval for first European gigafactory](e80ce085-f609-4c3a-b5d2-8e2f02b5be0b.md) · *technology*
+- [England’s law, not its lawyers, is to blame for the oligarch gold rush](e6c7b0e1-f02c-413c-a318-f0c4030d07b8.md) · *ft*
+- [Web3 allows tech to indulge in its love of both speculation and idealism](879ae372-bb3b-4aa1-a264-ce32304a77d9.md) · *markets* (technology)
+- [Bitten by the plug-plant bug](25258438-2334-423f-9f34-8455a165cfa1.md) · *ft*
+- [Shelving UK’s ‘Silicon Valley’ could cost economy £50bn](d6eb3d5f-a492-4681-84e1-b9d694781d09.md) · *ft*
+- [A push for power dressing at muted Paris Fashion Week](2c19b8a1-e814-4e0e-9e61-5decdba5c39b.md) · *ft*
+- [UK households feel the pain of inflation](269bcf8d-7ee1-4050-9947-12fbb321ff03.md) · *ft*
+- [Yandex, considered ‘Russia’s Google’, shaken and isolated by Putin’s war](5db2e1b0-ad8b-46f2-9c34-dc02af783cae.md) · *technology*
+- [Exchanges halt trading in multiple Russia ETFs after wild price swings](134689f5-eac9-444e-81c0-19bdf0551d7a.md) · *markets* (equities)
+- [Top shale oil boss warns US can’t replace any Russia shortfall](1b517f6d-9056-41ba-9d1e-324e495b5041.md) · *markets*
+- [The week the world changed](24479e59-a392-4530-81fb-15f027be8252.md) · *ft-view*
+- [Gap: Kanye West offers no fashion fix for sales](a1a5ab71-8f49-4971-a0e6-adcbbef3477b.md) · *lex*
+- [War in Ukraine sparks a commodity crisis](555b7167-eaf2-43a0-a66f-802e39cccf36.md) · *markets* (ft-view)
+- [Australian cricket legend Shane Warne dies](40a02f56-2f2a-4334-a1f1-316bc43eb717.md) · *ft*
+- [CMA investigates Mitie over immigration centre bids](daeee5a3-423c-40b6-876c-5cc09f242d79.md) · *ft*
+- [Investors’ Chronicle: Aviva, Polymetal, Travis Perkins](d26f0f2a-5472-4be2-9ce7-2a130c6bce15.md) · *ft*
+- [The west’s hybrid war on Russia](ff95ee3f-a1b8-4a54-9657-6a1aaecc105f.md) · *ft*
+- [Ukraine invasion in pictures: Russia bombards cities](fd071659-01b1-48fe-99ad-8d4c12235822.md) · *ft*
+- [Zelensky’s call for volunteers to defend Ukraine heeded by thousands from abroad](2a877400-50df-4878-8815-605405e92c68.md) · *ft*
+- [‘They are trying to exterminate us’: Mariupol comes under Russian onslaught](4213de46-9b7b-46c8-87a4-f0aa4927cfe0.md) · *ft*
+- [Shell stands to make $20mn from contentious Russian oil trade](9aecf062-7882-4418-ae50-a92eb7523adf.md) · *markets*
+- [KKR and Macquarie in talks to buy UK Power Networks](cd6db99a-3de3-4fda-b1bb-0c8e35794472.md) · *ft*
+- [Letter: How Russians contemplate the journey ahead](cc0e77ef-8b06-49e3-81db-4c805ed0d325.md) · *ft*
+- [Letter: Villa particulars stir revolutionary memories](c0444d22-b163-497f-8530-89a615ad5588.md) · *ft*
+- [Letter: Medicine must harness mind-body interactions](d00c69f8-cbcf-44eb-841b-1333a3da4536.md) · *ft*
+- [Letter: Talk of healthy living drives one reader to drink](1f006af1-5af3-4c74-9a9b-9aa282214c1d.md) · *ft*
+- [Letter: Goading the nuclear bear has consequences](b7fc9bb7-ac09-4d9d-b1dc-6b79de064594.md) · *ft*
+- [Letter: Swiss federalism may offer model for Irish unification](0982384d-afdf-4825-b944-f9c917348408.md) · *ft*
+- [Letter: MCC presidents are nominated, not elected](ee6d37d8-6d3e-463a-ad91-cbe86574c6db.md) · *ft*
+- [Letter: Trudeau should recall how his father’s use of martial law failed](2bf6096c-d607-4f75-aea2-bfb83391b8fd.md) · *ft*
+- [Post-Brexit turmoil strains English farmers’ ties to Tory party](16851891-73f7-490f-b3ab-76fce2a297ac.md) · *ft*
+- [Investors face deep losses on $170bn in Russian assets](dca77dfb-f5a8-4e99-a53f-a2778d115410.md) · *markets*
+- [Boris Johnson vows to step up pressure over money laundering in UK](f799da1b-d27d-45f5-aa1e-053290f8bd0c.md) · *ft*
+- [How do I tell my daughter about the war?](120ce363-ab67-43a3-8436-e6ae92971801.md) · *ft*
+- [Kyiv diary: ‘Was I right not to leave?’](307c8729-bf83-47e1-8e23-1c23abd0067b.md) · *ft*

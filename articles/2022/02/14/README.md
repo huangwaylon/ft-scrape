@@ -1,6 +1,6 @@
 # 2022-02-14
 
-105 articles · [February 2022](../README.md)
+125 articles · [February 2022](../README.md)
 
 - [Letter: Brussels is the yardstick for insurance rules reform](c35184b6-deb0-461d-a39b-672ac8c01575.md) · *ft*
 - [FT Crossword: Number 17,018](0a3317a7-7daf-444c-98eb-f0eaa474942c.md) · *ft*
@@ -10,11 +10,15 @@
 - [Letter: End the Treasury’s chokehold on devolution](f3ad8ffb-ce6e-4e5e-a5a1-2190f589813c.md) · *ft*
 - [Boris Johnson attempts to move on from questions over his leadership](bb12132f-b310-41fd-9bbe-b959d95d8453.md) · *ft*
 - [UK university pension fund sets ‘staging post’ emissions goals](ee5d70d1-e9c8-4ed2-bdf9-2fa26f88601c.md) · *markets*
+- [High street spending recovers faster in smaller regional centres than in London](34bb0897-ad1a-4748-b4da-9e13426d55e8.md) · *ft*
 - [‘Speed dating’ with Xi: China shows off its new friends at Beijing Winter Olympics](eb7ec845-fe2a-4250-899d-5fc0dd56e2ce.md) · *ft*
 - [Lockheed drops deal for rocket engine maker after US legal challenge](ceb4116a-ce1f-4501-8b5c-413810ebb1e7.md) · *ft*
 - [Letter: Prada or Primark, the super-rich just don’t care](8c862191-a7a7-43e7-9cd8-6fbd9c60c807.md) · *ft*
+- [Letter: Europe’s telecoms market risks falling behind rivals](68f989f5-96e6-440e-90f4-2a11840d9c99.md) · *ft*
+- [Companies face soaring prices for cyber insurance](60ddc050-a846-461a-aa10-5aaabf6b35a5.md) · *technology*
 - [Activist investor sets out plan for Glencore coal demerger](9c0a4be1-b2bc-4bad-a4d6-78d2bdd6b4ef.md) · *markets*
 - [How to help your staff love a takeover threat](4cffe71b-d4b2-4654-b207-6591fe325efb.md) · *ft*
+- [Telecoms chiefs urge EU lawmakers to press tech groups on internet investment](1e99afea-acd4-4ee3-b655-ef60f8715f40.md) · *technology*
 - [Alecky Blythe returns to verbatim theatre with Our Generation](fbfe9e60-5ed4-473b-899c-6ecfeae37d59.md) · *ft*
 - [Putin leaves the west guessing as Ukraine crisis intensifies](3153ca09-2a4c-4ac8-b1cb-62ba9c8700c5.md) · *ft*
 - [Jay Powell keeps options open as he seeks Fed consensus on rate move](87384b19-92f1-47bc-bdb0-efc527ad947c.md) · *ft*
@@ -22,11 +26,14 @@
 - [Balyasny chief pushes hedge fund deeper into private start-ups](84c93190-ae82-40cf-91e2-fee354c8c97a.md) · *markets*
 - [HSBC trims private bank staff and reduces office space in Switzerland](428f6d3b-d100-4212-9d6e-8e40f089ae67.md) · *ft*
 - [US stocks fall from grace with ETF investors](32f0ba08-31c1-4994-a674-59ee11e677c5.md) · *markets* (equities)
+- [How SoftBank’s costly bet on the ‘internet of things’ backfired at Arm](29cbb67e-5e06-4eef-a9dd-a46379b9f8da.md) · *technology*
 - [Severance on Apple TV Plus is a brilliant alternate-reality thriller](102ba3d3-1541-4879-80b0-b0e4525121e8.md) · *ft*
 - [Can Saudi Arabia become the world’s biggest hydrogen producer?](6dce7e6b-0cce-49f4-a9f8-f80597d1653a.md) · *markets*
 - [Will this truly, finally be ‘the year of the stockpicker’?](834c8c4f-3a3c-4ca6-9b12-d2b42deab161.md) · *markets* (equities)
 - [Further reading](0e50798a-a94d-420f-b6f7-de1926a51781.md) · *alphaville* (markets)
 - [Slower growth and higher inflation are the hallmarks of a post-Covid world](6c6f4e5d-8db9-435c-aa43-505fdcd538a4.md) · *ft*
+- [Little wonders: six of London’s most delicious small restaurants](1556903f-0361-4f09-9997-75858801176d.md) · *ft*
+- [Crown Resorts recommends Blackstone’s $6.4bn bid](19f84556-3ca8-4e62-9a7f-1e880260e1e5.md) · *markets*
 - [The FT investigates Axel Springer’s #MeToo moment](a595a4fc-b6be-43e1-aed0-e0225913a327.md) · *ft*
 - [Arm’s IPO: soul searching and the City](6f25bff0-1165-43a5-b905-e216905c4a10.md) · *markets*
 - [Europe prepares contingency plans as troops mass on Ukraine border](d108e77d-8832-437e-9d08-fbac196c8bc1.md) · *ft*
@@ -37,21 +44,30 @@
 - [Peru deserves a fresh political start](6bf19350-4882-4d2f-905b-3230c1b068b0.md) · *ft-view*
 - [Prosecutors allege ex-Goldman banker pocketed millions from 1MDB scandal](d12b19ad-9c0b-4ebc-8598-f936862c0044.md) · *ft*
 - [Architects of ‘Texas two-step’ lambast J&J for its use of the manoeuvre](025e7678-ced9-4c53-aa17-c539d621bde7.md) · *ft*
+- [Record remittances boost Central America’s pandemic recovery](1307e221-b12d-4eb9-9c9d-d2e16c08d906.md) · *ft*
+- [BCG’s Christoph Schweizer calls for ‘climate activists’ to join consultancy](010ff3bd-9f86-43dc-a2b4-46741e5312e7.md) · *ft*
 - [Ministers to set out long-awaited shake-up of UK audit regulations](f33f38ea-0019-4c40-ab8c-b0009f5ca514.md) · *ft*
 - [New Peloton chief dismisses suggestions company will be sold](034ef665-6604-4cb9-b1af-b09e8b5ede39.md) · *technology*
 - [FCA makes ‘buy now, pay later’ schemes redraft terms](ca428bc8-65c3-49ed-8ba6-0d6f206098aa.md) · *markets*
 - [Sleuths to stimulate the little grey cells — a round-up of the latest crime novels](ee96a2b9-09c7-4c56-aba4-c7954fcf9d1f.md) · *ft*
+- [Millicom fortifies strategy on unloved Central America with $3bn investment](98288de3-43a4-405f-812d-35e381cec3ca.md) · *ft*
 - [Driving Europe’s last steam train](a33b9c53-a08b-4a71-9175-f5fe99a5f247.md) · *ft*
+- [Dark money comes into the light](2ba84b00-d61f-499f-9f73-f1c47aa6af50.md) · *markets*
+- [Digital currencies carry threats as well as promises](0ba1da77-cbec-48a3-84d2-9682a5d2f1c9.md) · *markets*
 - [Singapore banks/DBS: buying billionaire clients is the right strategy](6538c018-fcb5-45ab-8df1-bda346b07a74.md) · *lex*
 - [Why import bans to combat forced labour may backfire](4a5dafa9-a867-4d0a-b611-4f9a8a2e7194.md) · *ft*
 - [Best MBAs, CLO survey, takeover threats](c07577ab-4640-4dd5-931d-840416df2ce5.md) · *ft*
 - [Modern warfare is catching companies in its crossfire](f6a726e2-0d50-4214-a32b-630dd747bf6e.md) · *technology*
 - [Russian foreign minister stresses diplomatic ‘way forward’ in Ukraine crisis](b3e97dab-d884-4177-a708-da44b5ade443.md) · *ft*
 - [Russian figure skater furore sparks fresh anger over Olympic doping](de49236d-e720-4824-a6e9-1133003fcac4.md) · *ft*
+- [Contract bridge: Vertiginous slam requires careful play to succeed](677f9509-bae9-4c01-b2ff-034baae66edc.md) · *ft*
 - [UK retail: shop strategies need to adapt to needs of big cities](c87d6141-9536-4941-a758-aca3d1c54a38.md) · *lex*
 - [Chess: British league returns as over the board chess revives](0e299d07-83b7-47e4-be42-9c57aa3c7394.md) · *ft*
 - [Bond market signals concern Fed’s bid to cool inflation will backfire](8b97213d-a9b4-4263-8248-3f66b17f5d29.md) · *markets*
 - [Hacking/insurance: companies should expect to pay a high price for cyber protection](d6da6e7c-0b95-4e45-a1ad-082e7ae4e4e0.md) · *lex* (technology)
+- [Did Scotland’s cautious coronavirus approach yield results?](0eccfeef-2913-43a7-9518-6728f15e556e.md) · *ft*
+- [Crypto platform BlockFi to pay $100mn penalty over interest-bearing accounts](7b91db8e-3a11-4e6f-b0cd-f42fc74548c6.md) · *markets*
+- [DNA detectives use elephant tusk analysis to track ivory smugglers](ea75b502-058e-4b33-bcd6-34924d8fc57e.md) · *ft*
 - [Clariant/Saudi Aramco: whistleblowers rock Swiss chemicals group](8214feb3-1e0f-4bf6-b191-2ef17f0a65c7.md) · *lex*
 - [In a tight spot? Here’s the latest on hosiery](21b0a6a6-ab1c-4be9-88ca-7148e7418a5a.md) · *ft*
 - [Medical leaders call on UK ministers to end new fossil fuel exploration](1f2f2ea1-21a9-4675-9c5e-51304759f635.md) · *markets*
@@ -60,7 +76,9 @@
 - [Fintech executives call for better industry data on diversity](24e16fcd-c4ab-423e-91cc-506e1c6898f4.md) · *ft*
 - [Ukraine tension fuels commodities crunch](fb12c3e8-3927-4942-bc7e-ba3216773cfc.md) · *ft*
 - [Facebook owner Meta sued by Texas over facial recognition system](db2931a4-08d1-479e-be4d-b4048571422d.md) · *technology*
+- [HMRC’s NFT seizure ‘a warning’ to investors and tax cheats](3695637a-9f8f-4001-9e3b-c65adffef4db.md) · *markets*
 - [London Tube and bus fares face biggest hike for a decade](5a3f74f1-05ca-4279-9543-e418a87bed51.md) · *ft*
+- [A Russian soul with a heart in Ukraine](2c4174dd-cc95-4938-8d88-29864887aed1.md) · *ft*
 - [Justin Trudeau invokes emergency powers to clear trucker protests](4cb0d1c3-463d-4e75-8f33-c223dd23a186.md) · *ft*
 - [Greek citizens killed by Ukraine soldiers in eastern conflict zone](d71cf781-d0c8-4480-83e1-49d25741b186.md) · *ft*
 - [Merger arbitrage: busted rocket deal shows hedge funds the opportunity in antitrust risk](b593a6d3-1a9a-4cba-9fe5-7119d3de12da.md) · *lex*
@@ -70,6 +88,7 @@
 - [Gove targets cladding companies in bid to protect England leaseholders](d1f15dd7-c85e-4d8a-8ec9-19423f5f4da1.md) · *ft*
 - [US banking regulators warn of risks in leveraged loan market](e640520a-a806-4fa7-a49f-e9c84252d177.md) · *markets*
 - [FirstFT: Russia says it has pulled back some troops from near Ukraine](c94c7f54-553f-4bd0-9ea9-d3cfab9ae02a.md) · *ft*
+- [Donald Trump’s accountant says financial statements should ‘no longer be relied upon’](09c4e4b7-3631-4e00-8455-11b07f9b8012.md) · *ft*
 - [Super Bowl was a blockbuster for bets, online gambling sites say](a6590292-342c-42d2-b776-ffd597284304.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](08c80dd1-31ff-4ba5-95e7-81b039755c00.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](0a4df637-1fca-4880-b46f-40d722c86a00.md) · *ft*
@@ -103,6 +122,7 @@
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](cb2d7d9e-02e8-4c71-8081-a2c5592e247a.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](cc87d7ba-83ec-4c5e-b5cf-0c63ec7404cb.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](dbe63fcd-c70a-4694-8f47-d7e933216141.md) · *ft*
+- [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](e48d8627-cab5-4228-8953-16650ca97780.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](f14a4594-9e83-464d-84ce-54db4757dbe2.md) · *ft*
 - [Live news from February 15: Biden says there is still ‘room for diplomacy’ to avoid Ukraine crisis, global stocks rise after Russia says some troops returning to base, Prince Andrew settles with Virginia Giuffre over sexual abuse allegations](f33c3ab2-7aee-4f5c-8e02-f6a67f920957.md) · *ft*
 - [Warren Buffett bought $1bn stake in Activision weeks before Microsoft deal](df83a28f-4d65-483f-acc9-97466c120e91.md) · *technology*

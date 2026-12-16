@@ -1,0 +1,64 @@
+# 2022-03-14
+
+60 articles · [March 2022](../README.md)
+
+- [Letter: History shows plebiscites can end border disputes](87ec4d55-d615-4931-8d9d-74fd3a3fbc41.md) · *ft*
+- [Letter: Sunak must tread with caution on R&D tax rejig](371084f1-e5f6-480b-8a6e-6172d5839df3.md) · *martin-wolf*
+- [FT Crossword: Number 17,042](23d59013-7f77-41bd-b686-1402af392f8a.md) · *ft*
+- [What you need to know about South Korea’s new conservative president](a1525d04-6711-49dd-b282-c630fd7eeb24.md) · *ft*
+- [Letter: This leader doesn’t deserve a derogatory ‘populist’ tag](270c6e7c-beb9-4abc-a412-51599adb89e8.md) · *ft*
+- [US government bond prices drop ahead of Federal Reserve meeting](604f3eec-c95b-4d3e-89b9-b618b6d991cc.md) · *markets* (equities)
+- [Aircraft-backed bonds hit as lessors try to recover planes from Russia](9afca501-e18f-4ad0-a026-1d1bfd88329c.md) · *markets*
+- [Gas crunch set to power recovery for shipbuilders from prolonged slump](aeb62612-ae02-4d00-bab3-84ecf19ac91d.md) · *markets*
+- [Tate cuts links with two billionaires hit with sanctions over Ukraine invasion](4b36fda5-e5b8-49c6-89b1-d93ac8f130d2.md) · *ft*
+- [US retreats on Venezuela oil talks after Nicolás Maduro meeting criticism](503e557e-947c-4993-8016-69b2135f4432.md) · *markets*
+- [Risks grow for Fed as Ukraine clouds outlook on eve of rate rise](7e59b4d1-35e2-4c2c-972d-381b1eb9eb60.md) · *ft*
+- [Gas and electricity networks top UK profit margin rankings](aff47fb4-34ec-49c7-8aca-ebd462f4142b.md) · *markets*
+- [StanChart searches for new risk head and starts planning for next CFO](fbe47108-a23b-4d1c-b2b6-4f6365ce0246.md) · *ft*
+- [Ukrainians describe their new reality in a devastating podcast series](00c30bad-06a7-4f74-84d8-4e55e743ec64.md) · *ft*
+- [Winter of protests exposes economic pressures in Iran as nuclear talks stall](86e0e8cc-7770-416e-a49a-659616dc28a4.md) · *ft*
+- [Companies’ flight from Moscow sets some hard precedents](8d946204-6c74-4bfb-a649-c0335557b4ed.md) · *ft*
+- [‘Pragmatic’ Le Pen re-emerges as main challenger to Macron in French election](fcec87bd-c010-4744-b282-4ce34627b1a6.md) · *ft*
+- [Germans steel themselves to sever links with Russia](6560170c-95f5-478e-860f-eec683c049af.md) · *ft*
+- [Top Boy is back for a second Netflix series](536f70d7-1b3c-4a45-b6fa-01ce4c4fe97a.md) · *ft*
+- [SoftBank-backed Paytm shares tumble 13% after central bank crackdown](3e521cec-f3ac-43a9-b3c8-ee2d38f0b7fb.md) · *technology*
+- [Further reading](5e9fdc8e-57ec-45bf-bf9a-4da2263dbbfa.md) · *alphaville*
+- [Law firm DLA Piper to exit Russia as industry split deepens](956d85d4-a8de-4040-9b6d-e46f46c94671.md) · *ft*
+- [Sports bras and pet accessories added to UK inflation ‘shopping basket’](c6348720-10e9-4825-8bcf-ee850faf9a8e.md) · *ft*
+- [EDF warns of €26bn hit from output curbs and energy price caps](58e31e69-3089-4383-a49e-87d96dd2f233.md) · *ft*
+- [Is it time to separate ‘E’ from ‘S’ and ‘G?](b8df3190-e91e-4138-be00-142b5603eb92.md) · *markets* (gillian-tett)
+- [Xi Jinping faces a fateful decision on Ukraine](75701f79-2edd-4a46-98e7-620473ffabce.md) · *ft*
+- [The case against punishing Russia at the WTO](985915ed-0d0b-4f4b-a7a3-6fcaa95c5d03.md) · *ft*
+- [City grandees: time to leave the ‘Caviar Express’](9cc13fdc-9517-46ba-8ed6-78e3f66b93b9.md) · *lex*
+- [Gustavo Dudamel’s Schumann cycle in New York — a harsh First, a lyrical Second](521c86ac-87a1-470b-b0c3-bec22d276a00.md) · *ft*
+- [China stocks suffer worst fall since 2008 as Omicron spooks investors](243bcb9a-6a49-4345-9348-1b3825dbad2d.md) · *markets* (equities, technology)
+- [Cornish towns fear losing out from post-Brexit regional funding scheme](e65dacbc-dd36-4556-883e-dfd5f6ee2d55.md) · *ft*
+- [The fate of Ukraine’s debts](27f279e6-d3b2-497f-b61e-195808201091.md) · *alphaville*
+- [Russia law raises stakes for lessors rushing to recover aircraft](91d33599-7464-4ebb-81c1-f6917380a902.md) · *ft*
+- [Unexpected Turkish electoral reforms could hit Erdogan’s opponents](2613206f-e33f-452b-803a-eed3edc8ce2d.md) · *ft*
+- [Rio Tinto/Turquoise Hill: paying up to simplify a messy structure](64095df0-74bb-4737-bc8a-9ff59b75808c.md) · *lex*
+- [Why European fintechs struggle to make it in the US](fd1f37a4-4441-42ce-888e-d4a87623ecb0.md) · *markets*
+- [Joe Manchin to oppose nomination of Sarah Bloom Raskin for top Fed watchdog role](92f9cd4f-de83-4ba3-ab18-025cf7a790d2.md) · *ft*
+- [War leaves central banks with tough choices](c57ae319-07fc-4817-af1f-39bb9314afaf.md) · *ft-view*
+- [Telecom Italia: company break-up brings KKR back in play](c21b5999-9ddb-40cf-b95b-bec30f36e9b7.md) · *markets* (lex)
+- [Europe scrambles for solutions to energy market disruption](0bc99c28-54d2-4bc5-b581-8811ec127b00.md) · *ft*
+- [Pregnant woman and baby caught in Mariupol hospital air strike die](75149169-4d77-448a-a5b7-93666e104084.md) · *ft*
+- [UK fast-tracks new law and prepares to expand Russian sanctions list](a1b68eea-408d-43b0-ba4d-5b0c2c3ba195.md) · *ft*
+- [Covid care home policy a ‘devastating failure’, High Court told](fa5403a3-334b-4371-9dfc-d9d8bf018edb.md) · *ft*
+- [Pressure on Rishi Sunak as experts warn of misery at the pumps](1d3b35e9-118c-4a33-8de5-1633d9e95da0.md) · *markets*
+- [Russian TV editor interrupts news broadcast with ‘stop the war’ protest](056314ff-1cf9-401a-8401-2d2492f781cd.md) · *ft*
+- [Ukraine war news from March 15: Nato calls Brussels summit, refugees fleeing Ukraine hit 3mn mark](082c62dc-96c3-4891-9af6-8bb3d9fe76e7.md) · *ft*
+- [Ukraine war news from March 15: Nato calls Brussels summit, refugees fleeing Ukraine hit 3mn mark](0ff3458f-a940-4ba0-927b-0584913fb932.md) · *ft*
+- [Ukraine war news from March 15: Nato calls Brussels summit, refugees fleeing Ukraine hit 3mn mark](12aa18ca-6b0d-4f64-92b4-0c069ec8a19e.md) · *ft*
+- [Ukraine war news from March 15: Nato calls Brussels summit, refugees fleeing Ukraine hit 3mn mark](25058d5f-bc61-4d7a-acd5-b05a2d65aaca.md) · *ft*
+- [Ukraine war news from March 15: Nato calls Brussels summit, refugees fleeing Ukraine hit 3mn mark](3462a7d5-5a75-4069-8b1c-83fed1a987aa.md) · *ft*
+- [Ukraine war news from March 15: Nato calls Brussels summit, refugees fleeing Ukraine hit 3mn mark](35c05488-d897-4b61-a7b2-efc3ce7811a3.md) · *ft*
+- [Ukraine war news from March 15: Nato calls Brussels summit, refugees fleeing Ukraine hit 3mn mark](3eccc85b-f831-43ab-ad4c-998e73937799.md) · *ft*
+- [Ukraine war news from March 15: Nato calls Brussels summit, refugees fleeing Ukraine hit 3mn mark](483ced3f-1ea7-49f6-aea4-9d8728064a37.md) · *ft*
+- [Ukraine war news from March 15: Nato calls Brussels summit, refugees fleeing Ukraine hit 3mn mark](512009d1-6682-407c-979b-803abbb50f58.md) · *ft*
+- [Ukraine war news from March 15: Nato calls Brussels summit, refugees fleeing Ukraine hit 3mn mark](6b102cce-bb4a-4bfd-9808-365f1f023ca0.md) · *ft*
+- [Ukraine war news from March 15: Nato calls Brussels summit, refugees fleeing Ukraine hit 3mn mark](7db06d9c-fe12-4380-b2ae-ea07fadb8142.md) · *ft*
+- [Ukraine war news from March 15: Nato calls Brussels summit, refugees fleeing Ukraine hit 3mn mark](aa5e8fbd-95e7-46cc-891d-87d4783b769f.md) · *ft*
+- [Ukraine war news from March 15: Nato calls Brussels summit, refugees fleeing Ukraine hit 3mn mark](b2251bca-d977-4f9b-8300-d51c5f0e439c.md) · *ft*
+- [Ukraine war news from March 15: Nato calls Brussels summit, refugees fleeing Ukraine hit 3mn mark](dfd71f26-3ba5-417d-bd25-995ec86ccceb.md) · *ft*
+- [Ukraine war news from March 15: Nato calls Brussels summit, refugees fleeing Ukraine hit 3mn mark](f01faeb1-50c6-4d89-84c6-ff8fa4ec63d3.md) · *ft*

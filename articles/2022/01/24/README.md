@@ -1,6 +1,6 @@
 # 2022-01-24
 
-147 articles · [January 2022](../README.md)
+151 articles · [January 2022](../README.md)
 
 - [FT Crossword: Number 17,000](a10550a0-ffe5-454c-ae06-03f914aa4035.md) · *ft*
 - [Letter: Sleeping on the job is encouraged in Russia](326a9c8d-d8bb-4215-965a-e4bb5582af9d.md) · *ft*
@@ -40,8 +40,10 @@
 - [Oscar-winners Phil Lord and Christopher Miller host The Afterparty](8625bfca-5828-4a89-b829-77dd96129693.md) · *ft*
 - [Wild Things podcast tells the colourful story of two Las Vegas showmen](b70c920b-e06f-4912-88af-e59a01fb0330.md) · *ft*
 - [China envoy appointment signals deeper ties with Horn of Africa](71535e80-b862-4946-b1b2-d15bbe51f3f5.md) · *ft*
+- [Storebrand urges agricultural traders to act on Brazil deforestation risk](136e52d2-f681-4839-b535-31c28263866f.md) · *markets*
 - [ANC rival steps up attacks on South Africa’s judiciary](f6ecfe57-b64c-4508-98ed-afbb55274cae.md) · *ft*
 - [Brookfield expands hedge fund business into Europe](bbdf8ead-1dc2-4578-a070-453a7265393e.md) · *markets*
+- [US investors shun currency-hedged ETFs despite outsized returns](1af6722e-ba2f-4683-ae32-f8b0820f128d.md) · *markets* (equities)
 - [The sage of Omaha vs the ‘Queen of the bull market’](deaaf1cf-d7fd-45f9-82d5-b4e6a58a2551.md) · *markets*
 - [Episode 76](b70fc267-aaf2-402e-9c9a-b770ebd6e4fd.md) · *ft*
 - [Brussels prepares stricter rules on supply chain liability](9e531e79-864a-4c0b-8245-f2d21bfd497d.md) · *ft*
@@ -143,7 +145,9 @@
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](c5a57f82-a90c-4078-b954-8524b1fb02f2.md) · *ft*
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](c6508dc5-288a-41c6-8ac9-d2906c8a74cb.md) · *ft*
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](c7e43aed-1791-40d4-9725-ec4a1a13c480.md) · *ft*
+- [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](c8b051f6-9dda-49e7-8b12-6cf58c896854.md) · *ft*
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](cc7bd4c1-9a32-4ce4-9c24-d092e9edfac5.md) · *ft*
+- [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](cf522648-2758-4157-9141-62f519be55a9.md) · *ft*
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](d5b1dac7-a46e-4557-819b-4437963bfa5c.md) · *ft*
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](d8249926-0b62-4a3d-b880-891169101b8e.md) · *ft*
 - [Live news from January 25: US and EU close in on agreeing Russian financial sanctions over Ukraine, Cloud services buoy another solid quarter for Microsoft, London’s Met police to investigate Downing Street lockdown parties](e824eeae-5d5e-4da4-ba90-d3fc088efab3.md) · *ft*

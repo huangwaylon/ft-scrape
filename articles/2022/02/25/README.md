@@ -1,19 +1,24 @@
 # 2022-02-25
 
-117 articles · [February 2022](../README.md)
+141 articles · [February 2022](../README.md)
 
 - [Letter: German energy policy is a ‘butterfly effect’ case study](51051688-3e76-4375-a0c3-38d78c3e6c6e.md) · *ft*
 - [Letter: Renewables must replace gas as geopolitical priority](e2710513-8859-4ab0-a11d-c9daebf7b131.md) · *ft*
 - [FT Crossword: Number 17,028](7a8b9ce0-137d-48a8-b837-edde24c8ff7d.md) · *ft*
 - [Letter: A question for banks and for business schools](b5161767-16d9-44ff-9529-0a78d44bf47a.md) · *ft*
 - [Call for special UK ‘rape courts’ to tackle 2-year wait for trial](507bc29f-1dc4-494a-8f59-a50070fd803e.md) · *ft*
+- [£1.9bn youth employment scheme failed to deliver, say MPs](63c731ce-c469-47d8-9b3b-f73cbb527e1b.md) · *ft*
 - [UK consumer confidence plunges as surging living costs take toll](8d4a29e6-4bef-4c52-92c4-ab588f6af51f.md) · *ft*
 - [Beyond Meat takes a beating as plant-based sector reports slowing sales](9ccf053a-e710-462f-9a8e-1dd0db13a523.md) · *ft*
 - [Short on South Korea biotech company turns into $1bn trader nightmare](cc21e7b9-f931-4481-a82b-4ed892aa9e10.md) · *markets* (equities)
 - [Letter: Regulators may not clock blockchain security risks](ee6fddbe-2838-4eea-9679-21bee5a8d96a.md) · *gillian-tett*
 - [Letter: Inflation is always a monetary phenomenon](2be31606-0476-4c35-943c-177dec908f6e.md) · *martin-wolf*
 - [Letter: Where are the Brexit ‘hard truths’ in the IMF report?](c1a9c10a-c26c-4e99-a9cd-f6ad091dcd9c.md) · *ft*
+- [Calls for City of London to distance itself from dirty Russian money as Putin invades Ukraine](d44874da-cfe1-43d4-87c2-eb6554856390.md) · *ft*
+- [Letter: Defining sustainability is a challenge for investors](41b82ca4-5ed7-44ec-b7ff-fbc419005279.md) · *ft*
 - [Letter: Clarifying the origins of the Man City fans’ chant](e60eafcd-6541-46d5-9329-4ed783bb41d5.md) · *ft*
+- [Morgan Stanley casts the net wider for new investment banking recruits](ff43cb11-bead-4d6a-a9ad-8f757bb576f7.md) · *ft*
+- [Rolls-Royce boss’s exit leaves an unending revival quest unfinished](69edd740-9002-42e3-ad6d-baff81f6f303.md) · *ft*
 - [Actor Matthew Broderick’s guide to Broadway](30ad4b04-7251-4a20-9c22-13298a560e36.md) · *ft*
 - [War in Ukraine shocks markets](af4640e3-e8d5-4263-b01b-8a576ee581a3.md) · *ft*
 - [Jenny Holzer on Louise Bourgeois — ‘She. Is. Bodacious’](d0b7f1be-d00b-4ea2-ab1b-6f9df9a793ed.md) · *ft*
@@ -21,6 +26,8 @@
 - [Russia’s Ukraine invasion rattles banks, boardrooms and supply chains](e05eec98-a9a7-498e-b1e8-d132cd2e330e.md) · *ft*
 - [Is there a new supercycle in metals and minerals?](975b92c0-8f70-48c2-8e50-f615db68228d.md) · *markets*
 - [Manufacturers lobby to weaken UN global plastics treaty proposal](a7d272c8-a1e0-4975-92de-88c99d763157.md) · *ft*
+- [Wind power companies bid more than $4bn for ocean waters near New York](eb23b93d-929e-4a67-82f3-352fb9fc5030.md) · *markets*
+- [UK savers withdraw £7bn from cash Isas](41669522-4f73-4a76-865f-98ec2b884dca.md) · *ft*
 - [Swift delay highlights divisions in US-led sanctions alliance against Russia](fd5e7285-728e-4802-9bbf-a4b9a0622533.md) · *ft*
 - [Further reading](601c6db5-6315-40dc-a39a-6573cf339b4c.md) · *alphaville*
 - [Soaring oil prices constrain US ability to crack down on Putin over Ukraine](35d50bc3-bc44-48a3-9e7d-98dc48a901db.md) · *markets*
@@ -32,21 +39,26 @@
 - [Why do some great ideas just fail to scale?](ad2e7264-b485-4a41-af0f-c59844daf722.md) · *ft*
 - [Taxpayers ‘waiting months’ for refunds from HMRC](7a5f3fda-2c37-4b9d-82f0-878d5c1c9670.md) · *ft*
 - [Student loans: Should the Bank of Mum and Dad step in?](457f32fe-4187-4ea9-8fdc-55503407da1c.md) · *ft*
+- [Cryptocurrencies/Coinbase: revenues rise but bitcoin’s risky asset status hurts](73622cb1-ecf8-4ad5-987e-cbcbb1a1530e.md) · *markets* (lex)
 - [Zelensky urges Ukrainians to resist as Russian forces battle for Kyiv](60170757-2fad-4db9-b959-2fc088cc4bc6.md) · *ft*
 - [EU leaders agree more Russia sanctions, but save some for later](8b99b33b-92b0-42f4-ac02-ecbc9fae4c4c.md) · *ft*
 - [Ukraine is not yet a markets crisis](63054434-0904-4ec1-9004-dc6942413628.md) · *unhedged* (markets)
 - [Binker & Moses’s Feeding the Machine fuses free-jazz with synths](75592c4b-0af3-4f64-bb0b-c4a3c0fec163.md) · *ft*
+- [Hurray for the Riff Raff croon, wail and wallow in Life on Earth](42818073-2075-4581-9c87-bc105bc682fa.md) · *ft*
 - [Iestyn Davies is marvellously expressive in Bach’s Cantatas Nos 35 and 169](2c1b6b7e-37f1-4728-ad30-9272b2c1c34c.md) · *ft*
 - [Foreign evacuations gather pace as Russian troops bear down on Kyiv](09310cc2-7101-4cce-aa57-90c373f15d4c.md) · *ft*
 - [UK airline recovery dealt a blow as Russia imposes ban on its airspace](e5803eba-de5d-4fc9-809a-243bf8e4f80d.md) · *ft*
 - [New Zealand anti-vaccine mandate protests defy Jacinda Ardern](377aad26-09f3-4337-9d25-c244ca01fbc4.md) · *ft*
 - [Ferrexpo warns on contracts after Ukraine port closures](628a36e7-7483-4660-8b6a-f131ba283a09.md) · *markets*
 - [The impact of throwing Russia out of Swift](7a6613c7-f2f0-4111-aaca-88867c9b8a0a.md) · *alphaville*
+- [Rightmove predicts property transactions return to ‘pre-pandemic levels’ this year](a7f48822-66f5-4cad-b6ac-aa83a7d5b49a.md) · *ft*
 - [Anish Kapoor’s ‘mad, mad project’](6a371cb7-9042-4f6f-8cc3-5a7f0f8444ad.md) · *ft*
 - [Dua Lipa: ‘Heaven is a pool of green garlic butter – and me in it’](6a80704e-6ff3-47a4-ab30-f922d922ae89.md) · *ft*
+- [Swiss Re takes $4bn hit from Covid and natural disasters](ce76faa1-812a-491b-b80e-78d108833661.md) · *ft*
 - [VW to offer only non-voting shares to public in €20bn Porsche listing](c33f309d-c027-4c25-8654-1455452cdbe5.md) · *markets*
 - [Tears for Fears are older, wiser and still anguished in The Tipping Point](c606ee23-4985-4e9c-8eef-d4bd19448121.md) · *ft*
 - [Fed inflation gauge heats up, raising pressure on officials to tighten policy](5fe1d820-c88a-4dd1-aedf-3ab1db815c82.md) · *ft*
+- [Robert Glasper: Black Radio III — funk-rap and social commentary](ca88745e-9148-471f-93f7-36dbb4a49c99.md) · *ft*
 - [Shortcuts: troglodyte luxury on Serifos](28732c2c-6ffc-4ae3-90d7-dbbf72041832.md) · *ft*
 - [Jupiter fails to stem client exodus after third year of net withdrawals](bd64fbcd-0a1b-4aee-807d-62422fd6392b.md) · *markets*
 - [We Were Young — a timely tale of a Dublin drifter](4efba50e-d0ac-4aae-b319-b4c37df79397.md) · *ft*
@@ -67,17 +79,23 @@
 - [Met police veteran Leroy Logan: ‘The force has always had an issue about race’](7239a35e-8787-4230-b5e6-3d97da83e7ba.md) · *ft*
 - [Western sanctions disrupt traders’ ability to buy and sell Russian assets](ae865a6e-2b12-4a4f-9531-32e048a67fc3.md) · *markets*
 - [The politics of ‘iron and blood’ return to Europe](72596c72-327c-42d9-a967-bda292bbdfd7.md) · *ft*
+- [EU warns of Hong Kong exodus as diplomats oppose Covid controls](f098a9cf-c1ad-4f51-8945-b80a628d8c97.md) · *ft*
 - [Pearson seeks to tap pandemic resignation trend with training offers](83ae4c4c-0fd0-4eb2-a5c5-643aabe8acb4.md) · *ft*
 - [‘Brutal’ battle for Kyiv looms as Russian troops enter Ukraine’s capital](c48390ea-37b0-4bfa-b3af-4c8ccbf01b88.md) · *ft*
 - [China/coal: world’s biggest consumer will not suffer from disruption to Russian supplies](6908af11-880f-4176-9321-5d3aeb3cce70.md) · *markets* (lex)
 - [Western powers hit Putin and Lavrov with sanctions](5e7282fc-4ea0-482d-a81a-8abb52228472.md) · *ft*
+- [Brompton to fold up London base as capital’s rental costs surge](fbe6796c-c2c7-46a1-a186-0e2b35cd8fac.md) · *ft*
+- [Gas prices drop after US sanctions spare Russian energy sector](ebaf8ea2-e1d5-461b-be6e-c3db62705038.md) · *markets*
 - [Britain’s youngsters are scarred by post-pandemic anxiety](dee299a9-06e6-43fc-beee-9023cedaa7a5.md) · *ft*
 - [Kyiv awaits Russian invaders with petrol bombs and dark humour](3cae9f4b-469b-4433-a962-4316148891e2.md) · *ft*
 - [Polish PM: Europe must abandon all illusions about Russia](315a342d-d646-4061-ab4a-d2455b6a7221.md) · *ft*
 - [Russia/air travel: avoiding the unfriendly skies now a requirement](3ccebc0e-d675-4e22-baf6-40ef15567152.md) · *lex*
 - [Biden nominates Ketanji Brown Jackson for Supreme Court seat](315c9059-36c5-4362-ad42-8d27111a1125.md) · *ft*
+- [Ukrainians flee over borders to escape Russian troops and conscription](46bcd8ac-9931-4f74-8b1d-0cc13489f9f8.md) · *ft*
 - [Insurers brace for payouts after Wolseley owner wins Covid case](33670656-4a18-4172-9a50-b3b18f3156d8.md) · *ft*
+- [‘No one needs this except Putin’: Russians take to streets to protest against Ukraine war](f7a0049c-95ad-4b63-b872-56919c5c506e.md) · *ft*
 - [Porsche: on a winding road to its IPO](6a858647-0e39-4fad-9ca3-9cb70ff34f23.md) · *markets* (lex)
+- [The crisis in Ukraine adds a further dose of uncertainty to markets](daa66e5b-be6a-4799-81ee-6085bb396ebf.md) · *markets* (equities)
 - [London’s transport network given temporary funding settlement](9ff97979-9976-4d18-bf81-6f043b8e9664.md) · *ft*
 - [SEC proposes new short selling disclosure rule](f75a4c7a-9564-438b-82d3-83b957dc38e8.md) · *markets* (equities)
 - [What if Donald Trump were still president?](8e43e441-0def-4e49-8709-64b0a0eefc22.md) · *ft*
@@ -95,6 +113,7 @@
 - [Cold market logic kicks in after Putin blindsides fund pros](b72b63a8-1d31-4dce-a3ea-cbd1973550fb.md) · *markets*
 - [J&J can proceed with controversial bankruptcy strategy, judge rules](4bff8f60-8fdd-4e52-aaaf-5ada92d4311d.md) · *ft*
 - [BoE signals ‘very gradual’ approach to quantitative tightening](67aa9433-db2b-400a-90cd-2019b404f8eb.md) · *ft*
+- [A tragedy for Ukraine and all of Europe](77d3689d-efd4-473e-99e6-1ea6f56b7d7f.md) · *ft-view*
 - [Johnson sees blood on Putin's hands](b78c41f0-584d-4f10-b7fa-2b88997e34ed.md) · *ft*
 - [West prepares to play ‘long game’ on Russian sanctions](04742974-bc28-4ae9-93bd-6803bcc4dc95.md) · *ft*
 - [‘Step change’ needed to ensure new UK energy infrastructure delivers on climate change target](586abbc1-415c-4e76-b991-b1538a4987ac.md) · *ft*
@@ -103,9 +122,13 @@
 - [Ukraine fights unconventional cyber war](74a51978-5cd2-4f9e-854f-9cffc779f8f7.md) · *technology*
 - [Letter: Is it Yogi Bull or Yogi Bear?](bfebb8ca-4d47-49de-a39b-707d96f2e60a.md) · *ft*
 - [Letter: Racking up conjugal credit](b003a526-3c09-48e1-950f-04e56c7e4c26.md) · *ft*
+- [Letter: Imagine stars of yesterday on our manicured pitches](786c0b5e-c918-4c57-b425-d8b9f030ebb1.md) · *ft*
 - [Letter: Set an objective definition of beauty to save our cities](ca5f6655-919c-4911-b603-3774880187cb.md) · *ft*
+- [Letter: The frequency of the beat that may explain the hum](6237db23-8b5c-4fbc-ac53-d323c58121d7.md) · *ft*
 - [Letter: Remember, a few East Germans defied the Stasi](ac69db28-139e-48c5-b520-e4566caf1189.md) · *ft*
 - [Letter: A column left this reader stranded in twilight zone](f08db462-d712-4277-835b-de5ad1edc847.md) · *ft*
+- [Letter: Saving the planet is like a medieval indulgence](5cdc1cf8-5c50-466a-95b6-302d20288d25.md) · *ft*
+- [Letter: America’s foreign policy guru would be appalled](fabec169-8676-4fc5-a0f4-3d2f342ee8bf.md) · *ft*
 - [Letter: Intergenerational fairness is nothing but a sound bite](19c64aca-5777-497d-b09d-7279837181c4.md) · *ft*
 - [Letter: Elizabeth R may be shy but is not retiring](cfe13b06-fc8a-49f5-96f3-7c11381f960f.md) · *ft*
 - [Letter: How Descartes’ dualistic model still drives modern medicine](472e1bc4-6b21-48be-9a69-d6c4fce92195.md) · *ft*
@@ -118,4 +141,5 @@
 - [From catwalk to Kanye — the new politics of mask-wearing](f6242a39-b9c8-42ae-9f8a-ea7162d490fc.md) · *ft*
 - [Why we break bread](36cac8af-e107-4049-b231-8f5343375493.md) · *ft*
 - [Vladimir Putin, Russia’s resentful leader, takes the world to war](c039db89-7201-4875-b31f-b41a511496f1.md) · *ft*
+- [China demands Morgan Stanley share details on US block trade probe](f3f7b990-9bc8-41e1-b1f8-59f470e8c778.md) · *markets* (equities)
 - [Consummate corporate raider Carl Icahn tries on a softer side for size](61f5d578-608c-4ec5-b378-2a84cf9fe5d3.md) · *ft*
