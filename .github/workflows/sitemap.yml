@@ -1,0 +1,38 @@
+# sitemap: refresh the backfill's candidate list from the site's archive sitemaps (plain HTTP,
+# no browser): new months + the 2 most recent, into index/sitemap/YYYY-MM.txt.
+name: sitemap
+
+on:
+  schedule:
+    - cron: '47 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write # index commit
+
+concurrency:
+  group: sitemap
+  cancel-in-progress: false
+
+env:
+  SITE: ${{ vars.SITE || 'ft' }}
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false # everything but the corpus
+          sparse-checkout: |
+            /*
+            !/articles/*
+      - uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
+        with:
+          node-version: 22
+      - run: node scripts/sitemap_index.mjs
+      - name: Commit
+        run: |
+          .github/scripts/commit-corpus.sh "sitemap: $(date -u +'%Y-%m-%d %H:%MZ')" index

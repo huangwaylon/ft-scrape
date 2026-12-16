@@ -7,7 +7,7 @@ export default {
   title: 'FT article corpus',
   origin: 'https://www.ft.com',
   dataRoot: '', // corpus + state at the repo root (articles/, index/, state/)
-  since: '2021-12-01', // backfill horizon
+  since: '2021-12', // backfill horizon: archive sitemap months from here on
 
   // article identity: the id (first group) is the filename stem everywhere
   articleUrlRe: new RegExp(`/content/(${ID})$`),
@@ -18,21 +18,11 @@ export default {
     url: (feed) => `https://www.ft.com/rss/${feed}`,
   },
 
-  // monthly archive sitemaps, keyed by last-modified month, no section info
+  // monthly archive sitemaps (every article), keyed by last-modified month, no section info
   sitemap: {
     index: 'https://www.ft.com/sitemaps/index.xml',
     archiveRe: /archive-(\d{4})-(\d{1,2})\.xml/g,
     archiveUrl: (y, m) => `https://www.ft.com/sitemaps/archive-${y}-${Number(m)}.xml`,
-  },
-
-  // paginated section listings (FT serves "Client error" past page 200)
-  listing: {
-    pageUrl: (section, page) => `https://www.ft.com/${section}${page > 1 ? `?page=${page}` : ''}`,
-    item: 'li.o-teaser-collection__item, .stream-item, [data-trackable="stream"] li, .o-teaser',
-    link: 'a.js-teaser-heading-link, a[data-trackable="heading-link"], .o-teaser__heading a',
-    standfirst: '.o-teaser__standfirst',
-    tag: '.o-teaser__tag',
-    cappedTitleRe: /client error/i,
   },
 
   // full article bodies are served to Twitter's link-preview crawler arriving from twitter.com
@@ -63,12 +53,8 @@ export default {
   // lean tabs only load these hosts (plus no images/fonts/media)
   leanHosts: ['ft.com', 'ft.net', 'ftstatic.com', 'cloudflare.com'],
 
-  // house-ad teasers in listings (deliberately narrow: real posts mention sales too)
-  promoTitleRe: /^(black friday|cyber monday|summer|spring|winter|flash) sale\b|\bswag (shop|store)\b/i,
-
-  // sections to index and backfill: [listing path, tag id]. The tag id is the listing page's
-  // data-concept-id; the sweep records a section when its id appears in an article's HTML.
-  // Order matters only for labelling: an article in several sections is filed under the first.
+  // sections, as labels only: [name, tag id] (the section page's data-concept-id). An article's
+  // frontmatter `sections` lists every section whose id appears in its HTML; `feed` is the first.
   sections: [
     ['alphaville', '89d15f70-640d-11e4-9803-0800200c9a66'],
     ['unhedged', 'db8de0a9-7c15-46c8-b0cc-3977c6bd5e8b'],

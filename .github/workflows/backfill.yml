@@ -1,6 +1,6 @@
-# backfill: fetch the archive in parallel shards (listing items, then the sitemap sweep).
-# Each shard fetches its deterministic slice from the committed index and uploads markdown +
-# state lines; one merge job folds them in and makes one commit. Short rounds (50 min) give
+# backfill: fetch every article in the archive sitemaps (index/sitemap) in parallel shards.
+# Each shard fetches its deterministic slice and uploads markdown + state lines; one merge job
+# folds them in and makes one commit. Short rounds (50 min) give
 # hourly commits and fresh runner IPs; the merge re-dispatches while work remains.
 # Shards stay few: the account's runner pool is shared with other repos.
 # Kill switch: SCRAPE_CHAIN=off. Logs counts and titles only (public repo).
@@ -11,12 +11,6 @@ on:
     - cron: '11 */6 * * *' # backstop
   workflow_dispatch:
     inputs:
-      sections:
-        description: "Comma-separated sections (must be indexed), or 'all'"
-        default: 'all'
-      since:
-        description: 'Fetch listing items published since this ISO date (empty = profile default)'
-        default: ''
       shards:
         description: 'Parallel shards (runners)'
         default: '4'
@@ -26,9 +20,6 @@ on:
       concurrency:
         description: 'Articles in flight per runner (4 = the per-IP ceiling)'
         default: '4'
-      sweep:
-        description: 'After listing items, sweep sitemap candidates (1/0)'
-        default: '1'
 
 permissions:
   contents: write # merge commit
@@ -74,15 +65,11 @@ jobs:
           node-version: 22
       - name: Fetch shard ${{ matrix.shard }}
         env:
-          SECTIONS: ${{ inputs.sections || 'all' }}
-          SINCE: ${{ inputs.since }}
           BUDGET: ${{ inputs.budget_minutes || '50' }}
           CONCURRENCY: ${{ inputs.concurrency || '4' }}
-          SWEEP: ${{ inputs.sweep || '1' }}
         run: >-
           xvfb-run -a node scripts/backfill_shard.mjs --shard ${{ matrix.shard }} --of "$SHARDS"
-          --sections "$SECTIONS" ${SINCE:+--since "$SINCE"} --budget-minutes "$BUDGET"
-          --concurrency "$CONCURRENCY" --sweep "$SWEEP"
+          --budget-minutes "$BUDGET" --concurrency "$CONCURRENCY"
       - name: Upload shard result
         if: always() # the state lines matter even when the fetch was killed
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2

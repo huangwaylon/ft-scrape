@@ -1,13 +1,11 @@
 #!/usr/bin/env node
-// backfill_shard.mjs — fetch one deterministic shard (fnv1a(id) % of == shard) of:
-//   1. listing items: index/<section>.jsonl entries published >= --since, newest first
-//   2. sweep items (--sweep 1): every article in the archive sitemaps (index/sitemap/*.txt)
-//      that no listing covers, oldest lastmod first. Every article with text is kept; its
-//      frontmatter records the profile sections whose tag id is in its HTML (may be none).
-//      Pages without article text (video/podcast/interactive) are recorded 'nobody'.
+// backfill_shard.mjs — fetch one deterministic shard (fnv1a(id) % of == shard) of the archive:
+// every article in the site's archive sitemaps (index/sitemap/*.txt) not yet done, oldest
+// lastmod first. Every article with text is kept; its frontmatter records the profile
+// sections whose tag id is in its HTML (may be none). Pages without article text
+// (video/podcast/interactive) are recorded 'nobody'.
 //
-//   node scripts/backfill_shard.mjs --shard 0 --of 4 [--sections all] [--since <profile>]
-//       [--budget-minutes 50] [--concurrency 4] [--sweep 1] [--staging dir]
+//   node scripts/backfill_shard.mjs --shard 0 --of 4 [--budget-minutes 50] [--concurrency 4] [--staging dir]
 //
 // Writes --staging (default backfill-out/shard-<k>/): articles/YYYY/MM/DD/<id>.md,
 // state.tsv (this run's state lines; merge_shard_state.mjs appends them to
@@ -18,14 +16,13 @@ import { join } from 'node:path';
 import { openBrowser } from '../lib/browser.mjs';
 import { corpusIds, saveArticle } from '../lib/corpus.mjs';
 import { articleStatus, CHALLENGE_RE, fetchArticleWithRetry, pageScript, rx } from '../lib/page.mjs';
-import { dataDir, resolveSections, sectionTable, site, slugOf } from '../lib/site.mjs';
-import { buildSlice, buildSweepSlice, makeBreaker, parseState, stateLine, sweepSections } from '../lib/state.mjs';
-import { cli, HERE, log as mklog, nextAttempt, readJsonl, sleep, TERMINAL, writeAtomic } from '../lib/util.mjs';
+import { dataDir, sectionTable, site } from '../lib/site.mjs';
+import { makeBreaker, parseState, shardSlice, stateLine, sweepSections } from '../lib/state.mjs';
+import { cli, HERE, log as mklog, nextAttempt, sleep, TERMINAL, writeAtomic } from '../lib/util.mjs';
 
-const args = cli({ shard: undefined, of: 4, sections: 'all', since: site.since, 'budget-minutes': 50, concurrency: 4, sweep: '1', staging: undefined });
+const args = cli({ shard: undefined, of: 4, 'budget-minutes': 50, concurrency: 4, staging: undefined });
 const SHARD = Number(args.shard), OF = Number(args.of);
 if (!Number.isInteger(SHARD) || SHARD < 0 || SHARD >= OF) { console.error(`bad --shard ${args.shard} (of ${OF})`); process.exit(2); }
-const SINCE = args.since;
 const BUDGET_MS = Number(args['budget-minutes']) * 60_000;
 // Articles in flight per runner, each in its own cookie jar. 4 is the per-IP ceiling on CI:
 // 8/12 in flight give the same throughput plus failures. Shards stay few (shared runner pool).
@@ -33,7 +30,6 @@ const CONCURRENCY = Math.max(1, Number(args.concurrency));
 const STAGING = args.staging ?? join(HERE, 'backfill-out', `shard-${SHARD}`);
 const log = mklog(`[shard ${SHARD}]`);
 const TABLE = sectionTable();
-const SECTIONS = new Set(resolveSections(args.sections));
 
 // ---------- what is already done ----------
 const done = corpusIds(dataDir('articles')); // the manifests are in the fetch jobs' sparse checkout
@@ -47,30 +43,15 @@ const state = parseState(stateTexts);
 for (const [slug, r] of state) if (TERMINAL.has(r.status)) done.add(slug);
 
 // ---------- the queue ----------
-const entries = [], indexed = new Set();
-for (const { name } of TABLE) {
-  for (const item of readJsonl(dataDir('index', `${name}.jsonl`))) {
-    const slug = slugOf(item.url);
-    if (slug) indexed.add(slug);
-    if (SECTIONS.has(name)) entries.push({ section: name, item });
-  }
-}
-const listing = buildSlice(entries, { since: SINCE, shard: SHARD, of: OF, slugOf, promoRe: site.promoTitleRe })
-  .filter((it) => !done.has(it.slug)).map((it) => ({ ...it, kind: 'listing' }));
-let sweep = [];
-if (args.sweep !== '0') {
-  const dir = dataDir('index', 'sitemap');
-  const rows = existsSync(dir) ? readdirSync(dir).filter((f) => /^\d{4}-\d{2}\.txt$/.test(f))
-    .flatMap((f) => readFileSync(join(dir, f), 'utf8').split('\n').map((l) => { const [slug, lastmod] = l.split(' '); return { slug, lastmod }; })) : [];
-  const exclude = new Set([...done, ...indexed]);
-  sweep = buildSweepSlice(rows, { shard: SHARD, of: OF, exclude }).map((it) => ({ ...it, kind: 'sweep', url: site.articleUrl(it.slug) }));
-}
-const queue = [...listing, ...sweep]; // listing items first: all relevant
-log(`listing todo ${listing.length}, sweep todo ${sweep.length}, done ${done.size}, ${CONCURRENCY} in flight`);
+const dir = dataDir('index', 'sitemap');
+const rows = existsSync(dir) ? readdirSync(dir).filter((f) => /^\d{4}-\d{2}\.txt$/.test(f))
+  .flatMap((f) => readFileSync(join(dir, f), 'utf8').split('\n').map((l) => { const [slug, lastmod] = l.split(' '); return { slug, lastmod }; })) : [];
+const queue = shardSlice(rows, { shard: SHARD, of: OF, exclude: done }).map((it) => ({ ...it, url: site.articleUrl(it.slug) }));
+log(`todo ${queue.length}, done ${done.size}, ${CONCURRENCY} in flight`);
 
-// On a loaded sweep page: which section tag ids are in the HTML, is it a live blog, and is
-// it a genuine site page (not a challenge interstitial or error shell) — only then may a
-// page without a body be settled as 'nobody'.
+// On a loaded page: which section tag ids are in the HTML, is it a live blog, and is it a
+// genuine site page (not a challenge interstitial or error shell) — only then may a page
+// without a body be settled as 'nobody'.
 function sweepInPage(cfg) {
   const h = document.documentElement.outerHTML;
   const ld = [...document.querySelectorAll('script[type="application/ld+json"]')].map((x) => x.textContent).join(' ');
@@ -85,40 +66,36 @@ const SWEEP_JS = pageScript(sweepInPage, { ids: TABLE.map((r) => r.id).filter(Bo
   host: new URL(site.origin).hostname, challenge: rx(CHALLENGE_RE) });
 
 // ---------- fetch ----------
-const counts = { listing: {}, sweep: {} };
+const counts = {};
 let attempted = 0, retryable = 0;
 // remaining = untouched items + this run's retryable outcomes (failed/barrier): the chain
 // keeps going while either is > 0
-const summary = () => ({ shard: SHARD, of: OF, remaining: queue.length - attempted + retryable, attempted, ...counts });
+const summary = () => ({ shard: SHARD, of: OF, remaining: queue.length - attempted + retryable, attempted, counts });
 const saveSummary = () => writeAtomic(join(STAGING, 'summary.json'), summary());
 saveSummary(); // present even if the job is killed before the first article
 
 async function handle(conn, it, w) {
-  const isSweep = it.kind === 'sweep';
   const res = await fetchArticleWithRetry(conn, it.url, {
-    site, label: `${SHARD}/w${w}`,
-    ...(isSweep && {
-      extraJs: SWEEP_JS, shellGraceMs: 5000,
-      // a genuine, unchallenged page still without text after the grace period isn't an article
-      settle: (r) => !!(r.extra?.real && !r.timing.challenge && !r.article?.barrier && !(r.article?.paragraphCount > 0)),
-    }),
+    site, label: `${SHARD}/w${w}`, extraJs: SWEEP_JS, shellGraceMs: 5000,
+    // a genuine, unchallenged page still without text after the grace period isn't an article
+    settle: (r) => !!(r.extra?.real && !r.timing.challenge && !r.article?.barrier && !(r.article?.paragraphCount > 0)),
   });
   const a = res.article;
-  const published = a?.published ?? (isSweep ? '' : it.datetime);
-  const sections = isSweep ? (res.extra ? sweepSections(res.extra.ids, TABLE, { live: res.extra.live }) : []) : [it.section];
+  const published = a?.published ?? '';
+  const sections = res.extra ? sweepSections(res.extra.ids, TABLE, { live: res.extra.live }) : [];
   const { status, attempts } = nextAttempt(res.settled ? 'nobody' : articleStatus(res), state.get(it.slug)?.attempts);
   if (status === 'ok') {
-    saveArticle(join(STAGING, 'articles'), it.slug, a, { feed: sections[0] ?? site.name, title: isSweep ? a.title : it.title,
-      pubDate: published || it.lastmod, sections, tags: a.tags ?? [], source: it.kind });
+    saveArticle(join(STAGING, 'articles'), it.slug, a, { feed: sections[0] ?? site.name, title: a.title,
+      pubDate: published || it.lastmod, sections, tags: a.tags ?? [], source: 'sweep' });
   }
   const rec = { slug: it.slug, status, attempts, at: new Date().toISOString().slice(0, 16), published, sections };
   state.set(it.slug, rec);
   appendFileSync(stagingState, stateLine(rec) + '\n');
-  counts[it.kind][status] = (counts[it.kind][status] ?? 0) + 1;
+  counts[status] = (counts[status] ?? 0) + 1;
   attempted++;
   if (status === 'failed' || status === 'barrier') retryable++;
   saveSummary();
-  if (status !== 'nobody') log(`w${w} ${it.kind} ${status} ${it.slug} ${sections.join(',')} "${(a?.title ?? it.title ?? '').slice(0, 60)}"`);
+  if (status !== 'nobody') log(`w${w} ${status} ${it.slug} ${sections.join(',')} "${(a?.title ?? '').slice(0, 60)}"`);
   return status;
 }
 

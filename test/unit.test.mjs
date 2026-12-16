@@ -8,8 +8,8 @@ import { join } from 'node:path';
 import { leanAllows } from '../lib/browser.mjs';
 import { articleToMarkdown, corpusIds, pubDateDir, rebuildIndex, walkArticles } from '../lib/corpus.mjs';
 import { articleStatus, extractJs } from '../lib/page.mjs';
-import { resolveSections, sectionTable, site, slugOf } from '../lib/site.mjs';
-import { buildSlice, buildSweepSlice, fnv1a, parseState, stateLine, sweepSections } from '../lib/state.mjs';
+import { sectionTable, site, slugOf } from '../lib/site.mjs';
+import { fnv1a, parseState, shardSlice, stateLine, sweepSections } from '../lib/state.mjs';
 import { HERE, MAX_LIVES, nextAttempt, readJsonl } from '../lib/util.mjs';
 
 const U = (n) => `https://www.ft.com/content/0000000${n}-0000-4000-8000-000000000000`;
@@ -19,8 +19,6 @@ test('site profile: ids from article urls, sections, page scripts compile', () =
   assert.equal(slugOf(U(1) + '?ref=x'), '00000001-0000-4000-8000-000000000000');
   assert.equal(slugOf('https://www.ft.com/markets'), null);
   assert.equal(site.articleUrl(slugOf(U(2))), U(2));
-  assert.deepEqual(resolveSections('lex, technology'), ['lex', 'technology']);
-  assert.equal(resolveSections('all').length, site.sections.length);
   assert.ok(sectionTable().every((r) => /^[a-z0-9-]+$/.test(r.name) && r.id));
   assert.doesNotThrow(() => new Function(`return ${extractJs(site)}`)); // parses (runs only in a page)
 });
@@ -66,27 +64,9 @@ test('fnv1a matches reference FNV-1a 32-bit values', () => {
   assert.equal(fnv1a('foobar'), 0xbf9cf968);
 });
 
-test('buildSlice: dedupes across sections, filters date + promos, shards exactly once, newest first', () => {
-  const entries = [
-    { section: 'markets', item: { url: U(1), title: 'one', datetime: '2024-01-02' } },
-    { section: 'equities', item: { url: U(1) + '?ref=x', title: 'one', datetime: '2024-01-02' } },
-    { section: 'markets', item: { url: U(2), title: 'two', datetime: '2024-03-01' } },
-    { section: 'markets', item: { url: U(3), title: 'old', datetime: '2020-01-01' } },
-    { section: 'markets', item: { url: U(4), title: 'undated' } },
-    { section: 'alphaville', item: { url: U(5), title: 'Black Friday Sale Now On', datetime: '2024-11-24' } },
-    { section: 'alphaville', item: { url: U(6), title: 'For sale: Saba repellent', datetime: '2024-07-29' } },
-  ];
-  const opts = { since: '2021-12-01', slugOf, promoRe: site.promoTitleRe };
-  const all = buildSlice(entries, { ...opts, shard: 0, of: 1 });
-  assert.deepEqual(all.map((x) => [x.slug.slice(0, 8), x.section]), [['00000006', 'alphaville'], ['00000002', 'markets'], ['00000001', 'markets']]);
-  assert.ok(all.every((x) => !x.url.includes('?')));
-  const parts = [0, 1, 2].map((shard) => buildSlice(entries, { ...opts, shard, of: 3 }).map((x) => x.slug));
-  assert.deepEqual(parts.flat().sort(), all.map((x) => x.slug).sort());
-});
-
-test('buildSweepSlice: excludes, shards, oldest lastmod first', () => {
+test('shardSlice: excludes, shards exactly once, oldest lastmod first', () => {
   const rows = Array.from({ length: 40 }, (_, i) => ({ slug: `00000000-0000-0000-0000-${String(i).padStart(12, '0')}`, lastmod: `2024-0${(i % 9) + 1}-01` }));
-  const parts = [0, 1, 2].map((shard) => buildSweepSlice(rows, { shard, of: 3, exclude: new Set([rows[0].slug]) }));
+  const parts = [0, 1, 2].map((shard) => shardSlice(rows, { shard, of: 3, exclude: new Set([rows[0].slug]) }));
   assert.equal(parts.flat().length, 39);
   for (const [shard, p] of parts.entries()) for (const r of p) assert.equal(fnv1a(r.slug) % 3, shard);
   for (const p of parts) for (let i = 1; i < p.length; i++) assert.ok(p[i - 1].lastmod <= p[i].lastmod);

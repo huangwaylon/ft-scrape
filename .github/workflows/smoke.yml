@@ -1,5 +1,5 @@
 # smoke: exercise the real fetch paths on a runner without committing anything — a short
-# backfill shard (listing + sweep), a listing head-refresh, an RSS dry run, one article fetch.
+# backfill shard, an RSS dry run, one article fetch.
 name: smoke
 
 on:
@@ -33,8 +33,6 @@ jobs:
           cat /tmp/smoke/summary.json; echo
           echo "STATUS $(cut -f2 /tmp/smoke/state.tsv | sort | uniq -c | tr '\n' ' ')"
           find /tmp/smoke/articles -name '*.md' | head -3 | xargs -I{} sh -c 'grep -E "^(title|feed|published|word_count|paragraphs|sections|source):" {}; echo'
-      - name: Listing head refresh (one section)
-        run: xvfb-run -a node scripts/index_crawl.mjs --sections unhedged --concurrency 2
       - name: RSS dry run
         run: node scripts/poll.mjs --dry-run --max 3
       - name: Fetch one article
