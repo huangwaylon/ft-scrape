@@ -1,0 +1,67 @@
+# 2022-08-04
+
+63 articles · [August 2022](../README.md)
+
+- [Letter: West may have interest in Ukraine’s globalisation too](a90fea98-3829-480a-a3bd-d3499007ef2c.md) · *ft*
+- [Letter: Rolls-Royce sends signal on achieving ESG goals](6ad2163d-f571-45fd-a535-65539aa23b90.md) · *ft*
+- [Argentina’s new economy minister pledges to restore fiscal order](d9ebea40-c646-4a8d-a030-f17ac07be00b.md) · *markets*
+- [Food & Drink mini-series: Ayesha Nurdjaja on finding flavour](ddd28214-bdcd-44bf-bc67-70b1825dc795.md) · *ft*
+- [Rural Tory faithful weigh up contenders to be next UK PM](21d7c38c-f374-4b86-89f8-272f0c08b940.md) · *ft*
+- [Why are we still not punishing bosses for failure?](f203346e-8a0e-40df-9d85-c117fb60f72f.md) · *markets*
+- [SoftBank moves to sell down its stake in Alibaba](a8848591-9402-4d8e-8560-056a1ac88365.md) · *ft*
+- [How to broker a deal between Russia and Ukraine](b86cfd68-787e-44e5-a485-8c694467e664.md) · *ft*
+- [‘Perfect storm’ wipes nearly $400bn off value of large US media groups this year](4dda85be-a1b0-4e0e-b4c1-1326ef040016.md) · *markets* (equities, technology)
+- [The genius of the uncool vacation](f1a5d4d0-3deb-48be-a383-5da49f1fa09a.md) · *ft*
+- [Colombia’s military eyes new president Gustavo Petro with ‘deep unease’](bcee1596-2caf-43d0-89c5-43d533f01da0.md) · *ft*
+- [The Lazarus Heist — a rollicking ride through North Korean cyber crime](7c87084f-e4f5-496c-b94e-1cb460531b96.md) · *ft*
+- [How to manage the soaring costs of private school fees](871ab998-bd4e-4c82-9504-43eae163c2cb.md) · *ft*
+- [These Senate hopefuls won Trump’s endorsement. Now they are struggling](88ee0e7e-ec32-4878-9e80-b702423360d5.md) · *ft*
+- [All or Nothing: Arsenal, TV review — behind the scenes of the Premier League club](fe664fce-ea8d-42d9-ab37-e813172d3c87.md) · *ft*
+- [How to broker a deal between Russia and Ukraine](ec4256e9-17b3-4749-9ab7-e2a71e67cbde.md) · *ft*
+- [China fires ballistic missiles around Taiwan after Nancy Pelosi’s trip](15877208-4628-45fd-a8ff-2db7a3d57f1c.md) · *ft*
+- [Next lifts profit forecast as shoppers return to stores](960d6397-9d02-4040-a94e-fa036ac6b03c.md) · *ft*
+- [Oil and government bond yields slip after Bank of England forecasts](7b4f0240-420c-49f4-a08e-7e9eea709e9d.md) · *markets* (equities)
+- [London-listed hospital group Mediclinic accepts £3.7bn offer](9459b9a8-4dd0-4453-aa62-46d9076ef0c6.md) · *ft*
+- [South Korean president snubs Nancy Pelosi as China tensions rise](73d0ce63-0b2a-47d7-9d97-9ecf367ef924.md) · *ft*
+- [Ofgem’s move to alter UK energy price cap criticised by campaigners](4372d528-0b00-42cc-8547-c8c20ef344b9.md) · *ft*
+- [Tech at the mercy of politics and a global EV scramble](c17b8aec-4013-41e4-afa4-67b7688f685a.md) · *technology*
+- [Porsche: demerger would still leave sports car maker chained to VW](ea79372a-9df9-4f6b-91bb-e1c8dcbe1b5c.md) · *markets* (lex)
+- [The Latecomer by Jean Hanff Korelitz — a New York family saga](aeac859b-0db0-4776-9e75-20cf9b0c51b3.md) · *ft*
+- [‘Levelling up’ has been sidelined by Truss and Sunak](67712175-54eb-4f81-8f57-263fe60ce2bf.md) · *ft*
+- [Mohsin Hamid: ‘The me who could have written in Urdu ended when I was three’](659ca6ef-79fa-4117-a5d9-4322fbb4aaf6.md) · *ft*
+- [Economists’ models miss the gains from more women in the workforce](e545589d-907d-4961-ac13-a4aab45edb06.md) · *ft*
+- [Bank of England raises rates sharply and warns of 13% inflation by end of year](571dbb52-971f-49e5-9159-3bc73b497742.md) · *ft*
+- [The future of global retail will be local](7d11fd67-5923-4430-b59a-ef6578d21159.md) · *technology*
+- [Lufthansa forecasts profits boost from wealthy passengers](890cc281-5a96-4128-9fae-9048014399c3.md) · *ft*
+- [UK construction activity falls for first time since start of 2021](489b2098-6bc4-44c7-8e53-18cadac0609b.md) · *ft*
+- [Great gadgets for kids (and your own inner child)](ba096b1f-4e50-4e4a-888f-f1ae12f17efd.md) · *ft*
+- [Oil Leaders by Ibrahim AlMuhanna — pulling Opec’s strings](933d1b62-b8ef-4ad3-bff1-e9f8e78e7bd5.md) · *markets*
+- [Fadia’s Tree review — remarkable film about memory, migration and a mulberry in Palestine](322a44a6-d77f-46c7-be17-995160851768.md) · *ft*
+- [US jobless claims hit six-month high as labour demand cools](cfe2ff78-12bd-42b6-b107-612655d91aca.md) · *ft*
+- [Liz Truss backers step up attacks on Bank of England over inflation](a5867bd6-6034-4227-a129-8055116e7baa.md) · *ft*
+- [Russian court sentences Brittney Griner to 9 years in prison](12e7d56c-6609-407b-84eb-831657f75f68.md) · *ft*
+- [Levelling up to tackle the UK’s economic malaise](b1908aae-fd46-43a2-a048-b9cfef93ef9f.md) · *ft-view*
+- [Britain faces growing competition to attract global talent](5c8aa55c-7aee-4e37-a8d1-8c0a2190855a.md) · *ft*
+- [Hedge funds vs private equity: private assets avoid the public rout](a34b080c-7f58-4864-8f3a-19bc585a6e56.md) · *markets* (lex)
+- [Facial gym studio among Future Fund start-ups invested in by UK taxpayers](816e2907-3736-4c15-a703-c5d6ebe62620.md) · *ft*
+- [Bank of America’s view on the labour market isn’t actually evil](5c7e6158-f181-439c-8589-cb3242866bf2.md) · *alphaville*
+- [Bank of England serves up a shock with its intensely gloomy outlook](c5f773a2-ae0d-466d-84aa-da5aace24acf.md) · *ft*
+- [Visa and Mastercard cut ties with ad arm of Pornhub owner MindGeek](212a88e6-8fae-4f0e-9caf-e122e8e8c7e4.md) · *markets*
+- [Truss claims UK recession can be averted](39804c57-e8df-4c44-bee6-5aec035661a0.md) · *ft*
+- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](09c3d85f-858b-4726-9929-1d45db8bebc4.md) · *ft*
+- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](180fa717-09ba-4c7a-9d43-48a6a5a63bc6.md) · *ft*
+- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](3c1451ad-b1ae-465f-ad58-701974c23697.md) · *ft*
+- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](4e84c3dd-9933-4a49-9dad-1e78619a86ab.md) · *ft*
+- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](6241a553-e419-4e63-87af-50ffde21a6ca.md) · *ft*
+- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](68a44426-17be-48aa-8760-b021de75e5ab.md) · *ft*
+- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](86737208-551c-45a4-9a3b-e11ab57a372a.md) · *ft*
+- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](a56d545a-a670-4844-8bd3-f70d39eb46b0.md) · *ft*
+- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](afcb2732-c015-4b1e-a837-8e34e412e4b4.md) · *ft*
+- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](b22a76d3-fd4f-423a-856b-b81f7c7ada2b.md) · *ft*
+- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](edc07358-8b8e-4e83-8090-b55938de04f3.md) · *ft*
+- [Live news updates from August 5: Russia and Turkey close to trade deal US reports surprise job gain](fa563dd6-d68a-4edd-b696-3e45dbcaf012.md) · *ft*
+- [Letter: Ins and outs of a U-turn](91a31c51-0253-45f9-881a-ff216d854c54.md) · *ft*
+- [Letter: Governance, not code, makes business better](35fa41f5-b537-4be5-b1f8-8791687fc93b.md) · *ft*
+- [Letter: Member states still thrive with all their regulations](a641030a-0236-4134-a2ea-16c83619d951.md) · *ft*
+- [Letter: China isn’t to blame for debt woes of BRI nations](6255bb5b-7eed-4600-a2e1-5cfece052c7f.md) · *ft*
+- [Nervous central bankers are watching Australia closely](3a70759d-2673-4179-83f1-cdea77f9553f.md) · *ft*

@@ -1,35 +1,127 @@
 # 2022-07-25
 
-31 articles · [July 2022](../README.md)
+123 articles · [July 2022](../README.md)
 
 - [Letter: NHS will struggle as long as chronic disease persists](6871a5aa-0260-4df2-a43b-ef048b357bba.md) · *ft*
+- [Letter: An out-of-court settlement is letting Musk off the hook](d0ef96d1-0267-4132-aaff-6110a748d4d7.md) · *ft*
+- [Letter: It’s 10 years since Draghi’s ‘Whatever it takes’ speech](e13d4e93-2560-41fa-acfd-4af614ba8c07.md) · *ft*
 - [Inverted yield curve in China savings rates signals sustained economic slowdown](5eee9c91-49e7-4ae8-ad10-158b5ac3c348.md) · *markets*
+- [UK Treasury blocks ‘non-essential’ overseas aid payments](df86bc7e-5f9d-488a-8eaa-1335c4b56182.md) · *ft*
+- [Private equity firm CVC sells TMF Group stake to its own fund](3f42e303-40df-4589-86e6-84d1642c06ef.md) · *markets*
 - [Insolvency Service uses new UK powers to ban Covid loan fraudsters](d0a50e28-fb54-4e49-a942-1a29a2bc69f5.md) · *ft*
+- [How to stop feeling lonely at the top](a4ef9d57-414a-4a61-9b8c-3edfd08797d3.md) · *ft*
+- [London office sector faces major ‘reset’ as sales drop sharply](d2dfe93e-206f-447c-8a96-a60474c6757d.md) · *ft*
+- [Letter: A green economy means curbing growth of the financial sector](8f7ecb5a-5205-4118-99c5-ccc9a6d7db8b.md) · *ft*
+- [Letter: Artillery shortages were vital in first world war too](aa5081e7-10a9-4beb-a8f2-dfc352a7361d.md) · *ft*
+- [Letter: Why cinema chain boss fails investors’ screen test](f3e34bbf-4186-49e7-97da-006505865d17.md) · *ft*
+- [European banks set to benefit from rising interest rates](cef43752-d602-443b-a9b6-df88c9e1743d.md) · *markets*
 - [Traders expect European gas prices to remain elevated for years to come](e11ca7cf-dd7a-43a9-a4e7-0dbd12f244d7.md) · *markets*
+- [Syria: what is Turkey’s grand plan?](a14241de-8dbf-4a69-b064-2991f5992503.md) · *ft*
+- [Hedge funds help China ETFs shine](a077af97-dc64-4093-8806-a3674bbd78e5.md) · *markets* (equities)
+- [What to do when your luggage gets lost](d16b11bc-a4ca-4ca6-8ced-f9fafd91482d.md) · *ft*
+- [KKR backs medicine start-up as private equity pushes into sector](a2d520e7-449a-4969-88f2-6d9ac3588a71.md) · *ft*
+- [Strong dollar wipes billions off US corporate earnings](6d06181f-d0e0-4c5a-bcfd-8bda44cc31a2.md) · *markets*
+- [Fed to implement second 0.75 point rate rise amid uncertainty over next steps](f3c1e89b-6cd6-4dcc-ba59-ae57d912a460.md) · *ft*
+- [How to invest in emerging markets](b7e51216-58e6-4eda-8bd2-ea4e8d8d68c6.md) · *markets* (equities)
 - [Slow uptake of Pfizer’s Covid drug hints at end to sales boom](0eb0b444-c516-4abf-85a2-8cc9326cf84e.md) · *ft*
 - [Quentin Tarantino and Roger Avary reminisce in Video Archives podcast — review](660bee72-196a-4dee-b230-57c39f792445.md) · *ft*
+- [Companies cannot win America’s culture wars](248941e5-c95c-439a-a160-1ea344ddd2c0.md) · *ft*
+- [Seven of the best spots for open-air swimming in Frankfurt](f28183de-074b-46fa-a021-729fe6420d86.md) · *ft*
 - [Under the Banner of Heaven review — Mormon murder drama probes questions of faith](3ceac0b7-25ab-4431-95bc-0931050ae7d3.md) · *ft*
 - [The chefs taking spiciness to new extremes](debe7448-b8f6-45f8-9169-ae73b1a74cac.md) · *ft*
 - [How the Morrisons buyout turned into a nightmare for Goldman Sachs](b22a85ae-3d44-499c-a603-250ecb1158ef.md) · *markets*
+- [Global shortage of fibre optic cable threatens digital growth](37e8c5fc-2af3-4343-bfb8-13f34e292392.md) · *technology*
+- [Ever younger ‘kidfluencers’ face online dangers](e1f8a8f9-3c72-455e-b98f-348d757519a1.md) · *technology*
+- [‘I’m so bearish that I’m bullish?’](75f7f159-e798-4a68-b527-ffe548580ffa.md) · *ft*
+- [Why EU’s gas reduction plans are being watered down](815f971f-f127-4e75-bb24-e6dbeab65e93.md) · *ft*
 - [Further reading](6db417c9-51dc-402d-8b9d-f4e0ea97d8d8.md) · *alphaville*
 - [Ryanair warns days of cheap fares are coming to an end](1da8eff7-3da8-45db-98de-866b1f68817c.md) · *ft*
+- [KPMG receives its largest UK fine for misleading regulator](ef2c5ff2-bada-4ffc-8900-4a74e9d8c7a3.md) · *markets*
+- [US stocks mixed ahead of tech earnings and Fed decision](7c2b5b8c-f2e2-4eee-9659-0e3880732555.md) · *markets* (equities)
+- [Eutelsat shares tumble after confirming OneWeb deal talks](4d96a7a7-bc55-442f-af90-8ffa6336c177.md) · *technology*
+- [Big Oil v The World review — forensic documentary examines climate change’s culprits](44a3f8de-1e1f-4cae-a1fd-b197452c2ec9.md) · *markets*
+- [Chinese property stocks rally on $44bn bailout hopes](b26156d3-9d2d-4681-9e2e-b7f98d75ace4.md) · *markets* (equities)
+- [Serica Energy rejects improved Kistos offer](759b0871-77d8-4d87-b7b0-eddbde910c3e.md) · *ft*
 - [The Passengers by Will Ashon — voices of present-day Britain](8eb550eb-f91c-4487-b2c1-83124f8e50cd.md) · *ft*
 - [Argentines turn to black market dollars as crisis worsens](a27ee254-6042-4632-a161-8ae005bdab1c.md) · *markets*
+- [Chess: USA Olympiad favourites, as hosts India challenge and England target top six](d733a57b-4db5-4a6a-a6c3-2f967b65010d.md) · *ft*
 - [Vodafone boosted by growth in UK business](9f31c1b5-8f8f-40fc-baaa-c90e44412f09.md) · *ft*
+- [Taiwan fears fallout from planned Nancy Pelosi visit threatens US security commitment](8145aa97-1c46-4e5e-9ec8-1afa139a4a54.md) · *ft*
+- [ESG under fire in US state capitols](c159885e-f9bb-4ed4-8155-5f21ae007c88.md) · *markets*
 - [Socialist splendour: Yugoslavia’s grandest hotel gets a reboot](c3aa68b3-827b-48a4-8373-c9d9232a0ceb.md) · *ft*
+- [Julius Baer profit plunges in ‘worst’ market in decades](38bed217-84f8-4274-8e78-ea4cc4797df5.md) · *ft*
 - [The year so far in trade: nasty shocks, smart companies, mediocre policy](7616f71a-81bc-420e-863b-b055a568b943.md) · *ft*
 - [German recession looms as business confidence slumps to two-year low](70b31cd7-9074-4caa-a6c3-c61349e8dfd7.md) · *ft*
+- [Vaison Danses celebrates the evergreen Carolyn Carlson](57d33bc1-0f5a-4e60-a4b8-e60d87f39061.md) · *ft*
+- [Liz Truss pledges sweeping changes to UK trade union laws](deab4e48-b22d-4278-b31c-f018a534ddbc.md) · *ft*
+- [London’s financial markets need more reform to beat rivals, adviser says](737ab2a1-386f-4440-9657-8f6dc674fd90.md) · *markets*
+- [Cost cuts loom on Wall Street as balance of power with staff shifts](9f1aa4c6-7aee-4d19-b13d-aa469a6ada06.md) · *ft*
+- [Philips blames China and supply logjams for latest guidance cut](3bbaaaa9-be46-4a65-8d52-f9171f75f4b2.md) · *ft*
+- [Tech bros prosper in New York, but won’t overrun it](2baf925e-8553-4384-a1f4-65c342811c50.md) · *technology*
+- [Julius Baer: tough markets matter more than rate rises](8141a3d7-605c-4229-9a05-0f987033599f.md) · *lex*
+- [KPMG/Carillion: fines keep the spotlight on audit deficiencies](0f703e4b-1e22-464d-8e3d-2fabf4e02638.md) · *lex*
 - [Michigan prepares for ballot to decide on abortion](5289be3c-ea03-48cb-bee9-583be433d154.md) · *ft*
+- [Ukraine hopes Black Sea grain shipping is imminent](4a40d584-0a33-489a-a0f4-00165c67848c.md) · *ft*
+- [Eutelsat’s UK moonshot crashes back to earth](2b1bdc0e-b4d1-4f6d-b8a9-a4ba09f7c04d.md) · *alphaville*
 - [Russia cuts gas deliveries to Europe via Nord Stream 1](b193dc11-5069-41f5-ba86-2a83ea78f911.md) · *markets*
+- [Independent review finds ‘institutional racism’ in Scottish cricket](33710c5a-8826-4160-bb2e-3c5caaecc8c7.md) · *ft*
+- [Stalwart acts dominate headline slots at Latitude Festival](ee8cf3ed-ddc3-4cbe-a4bf-ba2c0ef86896.md) · *ft*
+- [Aldi raises UK store staff pay as living costs soar](c8a0280d-e29c-453a-94bf-69041f53acc3.md) · *ft*
+- [Scam victims face betrayal if online safety bill is revisited](5a5801fe-bb2f-4e7f-9823-9c795b1e4cc2.md) · *technology*
 - [Gold: rising production costs add to price pressure](fb18dd5d-4b41-45e5-8f8e-d0e241b40c76.md) · *markets* (lex)
+- [Sam Bankman-Fried/Voyager: a Wall Street vulture investor at heart](4921cca9-428e-4eb9-8f84-276cee411a9a.md) · *markets* (lex)
+- [Planes, trains and automobiles](fc6ee7a5-08a7-4380-83f6-9e1993d2dee8.md) · *ft*
+- [Asset managers aren’t done with blockchain yet](5a9c9be2-6cfe-4a05-836f-694fa8537840.md) · *markets*
 - [Russia cynically threatens the Black Sea grain export deal](1f1e0265-8960-494b-b707-f88160c88274.md) · *ft-view*
+- [Will Channel travel chaos become a regular feature of British summer?](9cc3e31e-0233-4d61-8329-8c1e171f8236.md) · *ft*
 - [Former Goldman banker accused of passing inside tips to squash partner](e7abb3d2-6dfd-4123-a114-98b754cc4df1.md) · *markets*
+- [Business tycoon accused of reneging on divorce settlement](613e9c46-2263-42db-93f2-5cb55efcf3f6.md) · *ft*
+- [Anglo-French concordance on Big Tech space threat](0cbbd3cb-b837-4146-9071-6e7cfadeb31c.md) · *gillian-tett* (technology)
+- [UK chemicals sector hit by £2bn Brexit red tape bill](f41e3350-c870-41a7-b350-80d3a483ef8d.md) · *ft*
 - [South Africa to open up power generation to tackle energy crisis](159dcb0e-c24a-405f-bc13-1c674b8449b6.md) · *ft*
 - [Walmart issues profit warning as soaring inflation hits customers](664f16d0-2faf-4b7b-af72-236e370dbd08.md) · *ft*
+- [Reinventing the wheel with web3, drug research edition](3fbfde71-cec0-4a94-8a6c-e964dc7cfb1f.md) · *alphaville* (markets)
+- [David Trimble: key architect of Good Friday Agreement dies](acd7fcae-5886-4da9-bc0c-11f4f6ead29d.md) · *ft*
+- [Tory TV debate stokes leadership contest’s acrimony](be82659f-f6eb-42cd-9a08-e3e49c35c11e.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](10d477b0-01c6-4f6a-a59b-c6b329f394d9.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](1994e426-451f-4d3a-9f37-6cfc2157da9f.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](20148944-a4e9-4446-9724-241b496cf4d8.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](351d0ac0-3972-4537-b898-bbff9cc78667.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](3ef52abb-b21f-44f9-8024-6bbd207ebadf.md) · *ft*
 - [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](439a8068-77ab-4377-a904-f663f3103099.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](4aeb987c-3f74-4771-9fe4-85aec4f249e0.md) · *ft*
 - [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](4e5c3e97-fef0-4969-9d2b-5c9859479b29.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](53b8ac1e-4d76-406a-9933-45968bb1300e.md) · *ft*
 - [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](59ca0c00-37c1-4a31-9ece-96854d54efb1.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](66bf01be-6495-488d-9c4f-704433c47214.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](9dc321a4-f870-41dc-aee3-875c4dbc85a2.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](a811d55f-bf83-482f-ba99-b5330c4a4c27.md) · *ft*
 - [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](aa0584cf-7818-4ec9-a167-af3d8a04f77b.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](b4dc32db-b671-4da9-847f-a732b5c5101f.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](b60fa599-dccf-4344-a038-f8a7579ceb35.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](c17d220d-fa4b-4651-b8d3-ea790c848474.md) · *ft*
 - [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](c43fbcc2-158f-4335-b4fc-4521fcb3420c.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](c575dd9a-7a84-4287-aa61-5eac0ff53054.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](caef3e38-de22-4f60-bb63-66ba024f43a5.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](cba9667a-8287-4da4-9fe3-65438d64e034.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](ce1cc65b-fa47-4f62-8721-b339722a254f.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](ce322d58-b6b0-44b8-bc38-a909ff418ff6.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](d0fbea33-2e0f-47fb-8d2a-94b732d74d92.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](d52ad1ea-7ef8-4e9d-a635-ea262a62d542.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](d62b2e3f-9b9d-4648-9e11-ecff117fbd8a.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](d69556e2-35b0-4ff8-820a-433c911ea4bd.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](e895e6db-497a-4077-ae19-e10700317d66.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](f1776537-af77-4399-9c53-b2e55878215b.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](f5c0eda7-9cb9-4573-96e2-211314556942.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](f6ab4761-3518-470c-a466-b5762b021836.md) · *ft*
 - [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](f8b1baf0-e0fe-40c7-8071-eb285e86ee51.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](f8f76baa-95f5-4f1f-b27a-ccf6b9c365b3.md) · *ft*
+- [Live news updates from July 26: Microsoft and Alphabet report growth slowdowns, Körner set to replace Gottstein as Credit Suisse chief](fb20e032-fdc7-4426-aee7-1197d8d3b3c5.md) · *ft*
+- [Letter: Grow food locally to enhance community life](18b2e592-3258-4c6a-9abd-3b2d73a15df3.md) · *ft*
+- [Letter: Where are the sizzling plots about saving Earth?](f5953e74-4886-4dfa-9d68-b1057677a8c8.md) · *ft*
+- [Letter: Chaos at Dover Port comes as no surprise](6f4ec5cb-5fd3-43e3-8a20-9fc80a2b380e.md) · *ft*
+- [Platform boosts investors’ participation in shareholder votes](b780acce-8319-4395-81be-a30ee03df04b.md) · *markets*
+- [HSBC’s past may not help its future](8b408b6b-7c91-49ae-a616-ee54f3557387.md) · *ft*
+- [England’s pandemic ‘traffic-light’ travel system under fire from MPs](9af5a516-72fc-4f44-8418-a2407027016a.md) · *ft*
 - [UK government must do more to help with household energy bills, say MPs](b064e660-0103-454e-8b95-76fb952b3390.md) · *ft*
+- [Letter: Italy’s political upheavals must not become an economic crisis](3a79236b-38fc-4c0c-b47d-12803bd3ddad.md) · *ft*

@@ -1,26 +1,110 @@
 # 2022-07-28
 
-22 articles · [July 2022](../README.md)
+106 articles · [July 2022](../README.md)
 
 - [Letter: Italians can use polls to decide on the euro](c22c87a4-0db5-4482-bba0-a52235191907.md) · *ft*
+- [Letter: ‘First past the post’ gives hope on manifesto pledges](a6000d18-73ea-41b5-8735-cb90d5f8fb04.md) · *ft*
 - [The mystery of London’s missing money](9d629147-f2aa-41e8-9a8a-eccf8b9c0186.md) · *ft*
+- [Commonwealth Games looks to change track as it struggles for relevance in crowded field](5d6bef6d-af8a-4489-bb1b-7fdc9ab1656b.md) · *ft*
+- [Why are investors pouring money into legal technology?](b6f0796e-0265-40c6-ad4c-a900cd788c39.md) · *technology*
 - [Letter: Argentines have always favoured dollar over peso](9f116923-97fd-40c0-b3d8-00f5ee433b9f.md) · *ft*
+- [Letter: Debt markets must pay attention to corruption](2e0b93c1-74bc-4e81-8c08-3596ee83769f.md) · *ft*
+- [How social media platforms put profits before people](4882f563-8eec-4adf-8a10-7ada29d92546.md) · *technology*
 - [The maximalist world of Lisa Corti](eb448105-30fd-402d-8e85-95685bd650cf.md) · *ft*
 - [Italian companies braced for more political uncertainty](869242c1-2af0-422c-93db-e5a8d429d8c1.md) · *ft*
+- [Six quick fixes to brighten your week](bea60c19-e424-4768-949a-171fb15b506d.md) · *ft*
+- [Crazy for You review — deliriously daft musical is revived in Chichester](4408b395-97fb-4c72-b3fa-7a5ec1570c44.md) · *ft*
+- [Gas crisis raises recession risk for inflation-hit eurozone economy](9da387f3-7be8-4069-953f-01bdc9898913.md) · *ft*
+- [EMQQ partnership brings its flagship ETF to Hong Kong investors](ca769ea8-8414-43f3-9d79-030487ca5b18.md) · *markets*
 - [US economy shrinks for second consecutive quarter](8e4caa59-5799-430b-9896-e494369900dc.md) · *ft*
+- [Fed’s Jay Powell calls time on running commentary for rate rises](997d7d73-ec13-4d2c-9f88-910430789380.md) · *markets*
+- [Signature Bank bet big on crypto — and must now reckon with the crash](34df0a7d-c0ea-41ee-b36e-1a5802c8360b.md) · *markets*
+- [‘Uli the Knife’ takes a stab at fixing Credit Suisse](496f2b1f-cd79-481c-b604-ad212dca91cd.md) · *ft*
+- [Fed hikes rates, but next steps are uncertain](3b0ba6d8-fefb-40ba-b8e5-69f0db7b3fa8.md) · *ft*
 - [Twitter ‘rudderless’ as Musk saga hurts advertising business](af8f7459-2152-42da-956a-cc322651ed9d.md) · *technology*
+- [How social media platforms put profits before people](62805ce1-ac7d-4ef9-bf4b-99876960af08.md) · *ft*
+- [The Spanish game](e78f86b8-d1c8-4f88-9fd8-40b3d4fe307c.md) · *ft*
+- [Fed hikes rates, but next steps are uncertain](63defc8f-b342-4e74-874a-5f363a548683.md) · *technology*
+- [US government bonds rally after disappointing GDP data](791c4fcc-1218-4218-af79-38d4d28e2d57.md) · *markets* (equities)
+- [Food & Drink mini-series: Andy Baraghani on finding your home cooking style](ee71c9eb-a0d6-4840-abd3-f28e0eb01588.md) · *ft*
+- [Nestlé raises prices but takes hit to margins](06a00c28-90e3-450c-b90e-3f6d3cd5af14.md) · *ft*
 - [French energy group EDF records €5.3bn loss ahead of renationalisation](993bbbda-e74a-4f32-9479-019d6c3f5f6a.md) · *ft*
+- [Further reading](7daf5cab-3f2b-4a0f-ad8f-58789e6fe717.md) · *alphaville*
+- [Shell reports record profits on surging oil and gas prices](39cc3cb6-b054-438b-819d-e391c0701e44.md) · *markets* (equities)
+- [Centrica reinstates dividend as profits soar during energy crisis](403426e9-c3b2-4108-bab4-ff8692e789b9.md) · *markets*
+- [Barclays’ profit halves after misconduct provisions wipe out trading gains](2b5de0c3-0870-4c9a-9cc3-7e48287141d4.md) · *ft*
 - [Anglo American warns on investment threat to energy transition](b95c2d8d-6702-4590-b718-167f3022c1bd.md) · *ft*
+- [BAE and Babcock defy supply woes and inflation as profits rise](da909028-37c6-4081-b465-b90fda8c4f85.md) · *ft*
+- [Stellantis hits record profits but warns on economic clouds](f52595aa-fe7f-48bd-9d9e-be288dc5c9f4.md) · *ft*
+- [The myth of chip resilience and a homesick Alibaba](1a89efd9-282a-4c56-85d2-1d8a213657b5.md) · *technology*
+- [Kim Jong Un says Korean peninsula on the ‘brink of war’](7fdf4933-ea2d-4151-8f09-f98e2715e8c7.md) · *ft*
+- [The Fed’s rate increases are a matter of high interest for everyone](db77664b-084a-462e-8dc1-1b127fac1b35.md) · *martin-wolf*
+- [Nazi Billionaires — the murky origins of German industrialist wealth](aea364f3-7b9d-499f-b3be-cb5051e39fdb.md) · *ft*
+- [The Night Ship by Jess Kidd — hell and high water](6a9dff3b-ee1a-42a0-9d3b-a773927e74b2.md) · *ft*
+- [Splendid isolation? Most people prefer globalisation](a4e0f0d2-2d4c-485c-a26a-fa85ee428f49.md) · *ft*
+- [Millions of UK residents face poisoning risk from lead water pipes](7107f067-43d5-4030-afbc-123da2313771.md) · *ft*
+- [Extreme heat is a wake-up call for investors on infrastructure](0f4d6bfc-530b-4985-b1dc-ce0ed493a0af.md) · *markets*
+- [BT boss says pay deal is ‘history’ ahead of two-day strike action](0271a267-19cf-46c6-a29c-3e99021e77da.md) · *ft*
+- [The Resort review — enjoyable mystery set in a beachside hotel](426d80a5-c26a-4fbc-b62d-ec23a1ced2d0.md) · *ft*
+- [DeepMind research cracks structure of almost every known protein](6a088953-66d7-48db-b61c-79005a0a351a.md) · *technology*
+- [KPMG hit with half of UK accounting fines as penalties reach new record](73e48574-673a-4725-9b78-ba940a8060f5.md) · *ft*
+- [Santander profits hit record level as Spain unveils annual windfall tax](1a8a407d-cd90-4a07-b2e6-cd6daaa13833.md) · *ft*
+- [JetBlue agrees to buy Spirit Airlines for $7.6bn](703fa432-44a9-433f-a462-1fd4fc42ef20.md) · *ft*
+- [Inflation is a friend of your trend](5d55b053-bd2a-450c-8f78-ed4e17b39892.md) · *alphaville*
+- [The Last Revolutionaries — the political trial that changed France](bfe93ab5-a65c-4091-bc38-ab5d5618b83a.md) · *ft*
+- [Inheritance tax receipts jump 14% in UK to £6.1bn](e6ad4ef2-5864-435c-bed7-b9c8cdae174d.md) · *ft*
+- [Barclays: narrative buried under brain-frying numbers, by Jove](09fb4faa-f764-477a-9c77-4822784f696a.md) · *lex*
+- [Five homes for sale in the Peloponnese](71324098-1f26-47db-b97d-18898dab43d0.md) · *ft*
+- [Fake news causes an erectile dysfunction pill maker to go vertical](53bc63ef-c911-45f3-bf4c-9e600eca5c78.md) · *alphaville* (markets, equities)
+- [Fire of Love film review — volcano love story is one of the year’s best](c0a5ee3c-45bc-4187-b0ad-deb1819ea372.md) · *ft*
+- [Hit the Road — Iranian crowdpleaser given new meaning by actual events](a9fd371e-f2de-4dcf-b251-eb13cdf262e9.md) · *ft*
+- [Would prime minister Truss carry on playing chicken with the EU?](6a28c9fb-5eb4-404c-8f76-65978abef7d9.md) · *ft*
+- [Tory rivals should spend less and reform creaking Britain more](8efd8261-8ef2-4734-a58f-3ee5364347aa.md) · *ft*
+- [Meta’s existential risks mount](6ba3fa7b-502c-443d-94e5-1c785bb9b078.md) · *technology*
+- [Xi warns Biden not to ‘play with fire’ ahead of potential Taiwan trip by Nancy Pelosi](c8fc6efa-5429-4873-92c0-aae1134c7a14.md) · *ft*
+- [Biden’s Lazarus-like opportunity](ace41d28-8ec7-494b-832d-1e1b51a305ba.md) · *ft*
 - [Vivendi offers to spin off book publisher Editis in regulatory battle](036a9f9f-8bf2-4b70-b6a8-2769fb4b40d5.md) · *ft*
+- [What Bangladesh can teach others about development](9022be83-8a52-4b95-a213-951ecfb8335d.md) · *ft*
 - [UK banks handed £352mn by government to cover Covid loan losses](c1a6f056-409d-4872-bc16-e043bad70720.md) · *ft*
 - [Hard-fought deal reached on cutting Irish farms’ greenhouse emissions](ce6433a2-7756-498e-b26a-c4c0fc3050ed.md) · *ft*
+- [US Senate spending bill takes aim at prized tax break of buyout bosses](4f79272a-72d6-4382-b93a-2e91298f57c8.md) · *markets*
+- [EY set to record global revenues of $45.4bn as talks over split drag on](762a5863-9fb9-47f5-9bd1-d16718835409.md) · *markets*
+- [Apple ekes out revenue growth on iPhone sales and services](3892fd43-d03c-4c5b-9012-d2a64f94c103.md) · *technology*
+- [FirstFT: Biden celebrates rare legislative success](e60e6048-247e-49cc-a5e7-be13db2761e1.md) · *ft*
+- [Liz Truss rejects windfall tax on energy sector as Rishi Sunak denies backtracking on VAT](3867ad2d-bc04-46b9-89de-5995a346e0a1.md) · *ft*
+- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](022b793f-f102-45ee-b4cb-82b03c25b872.md) · *ft*
+- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](0c3469b3-d3dd-4d06-8003-d7801005e334.md) · *ft*
+- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](2754f55a-aee2-4b5d-bee5-13af6e0ca3ed.md) · *ft*
+- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](329039b3-29a6-4b3e-a9b0-96210d8ce638.md) · *ft*
 - [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](389f082c-cd69-47a7-9e82-b5f70a83cbf8.md) · *ft*
+- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](3931e9ba-1001-4799-8358-d08a6a5a925d.md) · *ft*
+- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](452d0ce7-9887-453a-95e5-7befb16005c0.md) · *ft*
+- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](48b73f0c-da05-4d84-b7dd-1954b1cace37.md) · *ft*
 - [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](4ea7a721-23dc-4e56-b5bf-c587d56898b1.md) · *ft*
 - [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](67980f54-03ae-4dcd-a886-062cc9daf120.md) · *ft*
+- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](6973f911-9db9-4d3b-9b1f-ecedbf834852.md) · *ft*
+- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](6ad0babc-da1f-44ad-a9f5-c07f89853d51.md) · *ft*
 - [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](6f1a92b1-f441-4f2e-b80d-fb5e3c989032.md) · *ft*
 - [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](7542b218-3aff-41d8-9e07-d1fc52bd5bd0.md) · *ft*
+- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](776e92c1-5a2e-4796-a086-4d1fc4b5e170.md) · *ft*
+- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](7a713a9a-2d66-4c12-8256-cefb43697543.md) · *ft*
+- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](8dedcdea-a99a-4601-83a3-bea380ebbf57.md) · *ft*
+- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](a16fd77d-d6a9-49ce-b4af-de7c6d2e20bb.md) · *ft*
+- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](a4361252-1186-4a40-be80-0894508a8f4a.md) · *ft*
+- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](aef6ae4f-42a5-4804-a0c3-521f487252a0.md) · *ft*
 - [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](b31f5b96-6989-45c0-aebb-68db25c85123.md) · *ft*
+- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](be698f99-a3fc-4dc2-9bcc-9babdfe8ada4.md) · *ft*
+- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](cfb70ebd-5767-4409-830e-28e9ccea1e38.md) · *ft*
+- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](cfc449d8-c058-46bf-bdd9-80fcd7ddec64.md) · *ft*
+- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](d5e6067b-2ebb-4df3-a5b8-cbb04fc90e0a.md) · *ft*
 - [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](e23bd634-13ed-49e2-83f5-b9089002b8bc.md) · *ft*
+- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](e5dae1b3-38a3-47a4-a343-73c11aca6424.md) · *ft*
+- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](e5e4f975-3315-4a27-b57a-fe6b1b7d7629.md) · *ft*
+- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](eac5cab3-1c72-4b5d-bbf3-7a932f9ee470.md) · *ft*
+- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](eee3800d-12b4-4abb-8f11-2ead81e5791f.md) · *ft*
+- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](eeebdc02-51c0-41ba-b36c-bb2076f63771.md) · *ft*
+- [Live news updates from July 29: Musk countersues Twitter, ExxonMobil and Chevron hit record profits](f822e7ee-24fd-4ef9-b732-500e966418bb.md) · *ft*
 - [FT Crossword: Number 17,159](a70c64cc-a475-4d50-a5c8-8925db698095.md) · *ft*
 - [Letter: Emerging markets are people, not just numbers](9789b496-c31f-4f5d-a98d-af80c3ba7bb8.md) · *ft*
 - [Letter: UK needs more innovative equity investment policies](aa6522b3-1749-4207-813d-efad74b63ff1.md) · *ft*
+- [Letter: ECB has to avoid mislabelling and own up to its TPI agenda](211c0b48-f649-4ed0-8639-8e3b864179b7.md) · *ft*

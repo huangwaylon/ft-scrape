@@ -1,35 +1,60 @@
 # 2022-07-12
 
-78 articles · [July 2022](../README.md)
+121 articles · [July 2022](../README.md)
 
+- [Covid-19 and the curious case of the rental bust-up that never came](af278cf8-fab0-4307-9ea6-db2463bc8535.md) · *ft*
 - [Schools in England warn of teaching staff cuts as energy costs bite](3eebb422-5378-45c5-a5ea-afdef7d01c15.md) · *ft*
 - [Gap chief Sonia Syngal exits as company struggles to win back US shoppers](05173c4c-951b-491f-ac99-fbff291bbd4f.md) · *ft*
 - [Highs on a hill – inside the fitness festivals of 2022](6b0fd338-718f-43cf-bcda-c07518afa170.md) · *ft*
 - [What we know about the Abe murder](72debb99-4f1a-457a-ae79-e998c817e0b2.md) · *ft*
+- [I’ve been defrauded - why won’t my bank refund me?](1b4baf8b-36c7-4c49-af7a-485d5aedaea2.md) · *markets*
 - [Valuations are turning realistic but risks remain](6e03cd99-af5c-4a71-9e3f-fae220a365e9.md) · *ft*
+- [Marvel directors Anthony and Joe Russo on The Gray Man: ‘Netflix is the least intrusive place we’ve worked’](3e8aa095-864c-4d79-9717-8bf6a132e850.md) · *ft*
+- [Wall Street recession fears stoked by patchy US economic data](51037dc0-2426-41b9-939a-ad6c8e3ea19a.md) · *markets*
 - [Tunisia’s scarred economy dealt further blow by war in Ukraine](fd63be06-1436-41e5-b368-a30478d5512c.md) · *ft*
+- [Hedge funds cut back trading after LME nickel chaos](6c8385bf-b477-41f6-bfdc-10044f5ec0d7.md) · *markets*
 - [Meet Me by the Fountain — shoppers’ delight](3ba2c027-651e-420a-9e27-35c569425894.md) · *martin-wolf*
 - [Lipsticks, lattes . . . and now labradors: JAB’s bet on pets](f32bee39-0ddf-47a3-8560-67838e7c9089.md) · *markets*
+- [Elon Musk’s new moonshot: toppling corporate law](554991e6-7700-4d68-920f-12763c63f85e.md) · *technology*
+- [Executives seek briefings on Taiwan war risk](8c753573-b2d7-42a9-810f-25ab37eb0099.md) · *ft*
+- [China-South Korea ETF cross-listing scheme stalls](03da4ec5-c6b3-4fce-b347-281e74dba8aa.md) · *markets*
 - [Can the Conservatives change to win again?](458a3936-76ee-428c-9c01-0bea96278fdb.md) · *ft*
+- [Wall Street billionaire’s son Alex Lasry pledges to spend big in Wisconsin Senate race](8e2789e4-fe3d-4d52-a2b0-0e5a35973057.md) · *ft*
 - [Macron shakes up French state media with funding overhaul plans](259036b3-a33d-45d2-8c75-5ad1d7fcc320.md) · *ft*
+- [Petronas subsidiaries seized as lawyers press $15bn claim on Malaysia](659437c7-dcc5-4756-821d-12d56d569732.md) · *markets*
+- [What we know about the Abe murder](1d969232-5fcf-4904-9643-f1100945968d.md) · *ft*
 - [Female entrepreneurs may cope better in harsh investing climate](38171578-72ac-4444-8821-bf81748d22ca.md) · *ft*
+- [Business leaders warn Tory candidates over focus on corporation tax cuts](365eb86d-6fcf-4606-8be8-7e19ca6ca3f3.md) · *ft*
+- [America’s new agricultural frontier: vertical farms](4263fbe2-db0e-4a8e-8cb4-32405ee2c9b6.md) · *ft*
 - [Why Parisians are wearing crop tops this summer](dea1282f-41ca-4697-a435-9b9460296266.md) · *ft*
+- [Wefox gains $4.5bn valuation in face of insurtech sell-off](33f049b8-2db8-41d4-b8fe-7aa74d9fecff.md) · *ft*
 - [China’s contrasting path offers the potential for uncorrelated returns](bf68a150-34d4-4777-b98c-0651bab23065.md) · *markets* (equities)
+- [Europe’s economic outlook to worsen amid gas supply disruptions](0dbb2692-09cf-4c1b-b455-e63aa4d1cb33.md) · *ft*
+- [The case for T-bills and patience](4ea1dc1d-9bfb-4a8c-90a3-6f76aedc0b8c.md) · *unhedged*
 - [Tory party leadership race kicks off](bcb2254c-a598-4072-b9dd-e30bfeb80634.md) · *ft*
 - [Tory leadership focus turns to who can take on Rishi Sunak](a73109ed-bc2b-4489-b1db-54dc813b75b0.md) · *ft*
 - [Euro approaches dollar parity and government bonds rally](d939c48a-9438-46fb-beb5-a722fd52b01a.md) · *markets* (equities)
+- [Further reading](7a0a1c99-a67c-42a0-ac8a-7ccb12c2473c.md) · *alphaville*
+- [Serica Energy’s board rejects £1bn bid from smaller oil and gas rival Kistos](8395f123-1760-4a87-bf2b-4f8af00c832b.md) · *markets*
 - [US woos Pacific island nations in effort to push back against China](ffccfb28-280e-4df6-8170-036da0b07ecd.md) · *ft*
 - [Petropavlovsk shares suspended after indebted miner files for administration](e4371df1-30bb-48a7-b5c6-fdc47cdfdd84.md) · *markets*
 - [Liz Truss pitched by backers to unite the Tory right](150b5321-1bb6-4d89-af8b-ac887cecfff2.md) · *ft*
 - [BYD shares tumble on speculation over Warren Buffett exit](23a53509-d732-41ce-aa40-87c7a9de8f31.md) · *markets* (equities)
 - [Donald Trump ‘electrified’ mob ahead of January 6 riot, committee says](3363fb1b-ee1d-4071-8a7d-150495a0b702.md) · *ft*
 - [Argentina’s new finance minister pledges to bring ‘order and balance’](77fb34f1-9012-4e57-9493-9fd897995962.md) · *markets*
+- [24 hour parity people](776c2d21-4711-42b4-90a2-b913332ad555.md) · *alphaville* (markets)
 - [Heathrow tells airlines to stop selling tickets for flights this summer](9e76ca20-406f-46a8-8cec-d7627ea38f91.md) · *ft*
+- [China restaurants/Haidilao: hotpot chain spin-off faces inflation test](2262ba7a-a112-4dcc-9c63-cbc9dd919706.md) · *lex*
 - [Neon White and the gaming subculture where speed is everything](eba150be-ef18-43e1-9017-36880f2334be.md) · *ft*
 - [Biden’s ‘climate presidency’ is on the line](d03c0ef1-15d3-4dcd-84ba-a05ae5ca1257.md) · *markets*
+- [France’s great Dijon mustard crisis](67f178bc-f6a3-48d7-a6e7-8f023872245d.md) · *ft*
 - [Rishi Sunak launches Tory leadership campaign with backing of top ministers](e6df729d-272b-4530-b4f4-ef9d58d4078c.md) · *ft*
 - [FT reader poll: have your say on who should be the new Tory leader and UK prime minister](1d202ac7-a180-4370-9901-c1c51127e3a4.md) · *ft*
+- [FT reader poll: have your say on who should be the new Tory leader and UK prime minister](31e56a59-243f-4e38-9083-ed7a11f0c8ac.md) · *ft*
 - [PepsiCo warns of more price rises as consumers stomach gains](b4baa795-66b1-4517-9c38-915166e4d638.md) · *ft*
+- [Trian: UK activist holds up unflattering mirror for Peltz](bdcf287c-1a00-443d-81a8-6a83e9ea180e.md) · *lex*
+- [Activist investors wage record number of campaigns in Europe](68f990b2-ef3d-4941-aabd-8e00bf091bdb.md) · *ft*
+- [BBC commercial arm reports record profit as broadcaster faces funding squeeze](1c9a117b-f6e9-4907-93bc-3fba9a9dceb7.md) · *ft*
 - [Beware the coming wave of competent populists](64a123fb-fa87-4287-a5c6-471a24c4e8c0.md) · *ft*
 - [Peloton to halt in-house production of exercise bikes in latest U-turn](c1c91d48-d8cd-4066-87ea-8ece5b5f47c8.md) · *technology*
 - [Money Clinic Podcast: Fraud and the fight to get your money back](de9d1b72-1b79-4f5d-a5f0-830e82c0c2b1.md) · *ft*
@@ -37,15 +62,26 @@
 - [DNB: Nordic bank feels the warmth of rate rises](f30e2afe-0b22-4b13-bf8b-4354a65b7391.md) · *lex*
 - [Tory leadership/UK politics: sugar high of tax cuts will not fix economic woes](57f90d38-fafe-4de6-ab4d-54dc3f89ea07.md) · *lex*
 - [Baker McKenzie increases junior lawyer pay while rivals freeze salaries](4d1bd59f-5ac6-4eb4-8e41-b8cc81123208.md) · *ft*
+- [Inflation is a political challenge as well as an economic one](2022df1d-57c5-44a4-93e6-73f5f5274ca8.md) · *martin-wolf*
+- [Tory leadership election tracker: Rishi Sunak and Liz Truss remain in race to be PM](5ed407bd-ac0d-4293-a0fe-c01dfa15d9d2.md) · *ft*
+- [Goldman hires senior Google executive for new innovation group](36d5eb1d-e140-473c-8e3a-478470200a80.md) · *ft*
 - [Opec forecasts booming oil demand will test its production capacity](f29ef92d-7a3b-4599-bdb4-a3c35ebe2696.md) · *markets*
+- [UK watchdog warns banks over treatment of struggling small businesses](b083fb25-4698-404d-9063-e41873bcb1eb.md) · *ft*
+- [Shinzo Abe’s death gives Fumio Kishida a chance to make his mark](4084eab3-782f-4694-a026-478d79372f73.md) · *ft*
 - [SEC warns investors about new single-stock leveraged ETFs](87e15de9-798d-4085-8af8-689acd74f17a.md) · *markets*
 - [Singapore’s Temasek to slow pace of investment after drop in returns](df58785a-2958-42aa-b7f6-1762286b540b.md) · *ft*
 - [Insurance rules should prioritise policyholders over politics](d4678386-b19a-4fe3-aed4-cdf95d3de48a.md) · *markets* (ft-view)
 - [Bill Ackman: Spac failure leads to Sparc innovation](04b944bc-3a9d-4683-8d13-098bed657ef9.md) · *lex*
+- [British MPs call for inquiry into SAS ‘death squad’ killings in Afghanistan](353812b3-4987-4290-a2c8-75d085280c51.md) · *ft*
 - [Eight make ballot to succeed Boris Johnson as UK Tory leader and PM](2c8821d7-7c53-4f72-8340-8b77aa5f5aec.md) · *ft*
+- [Households of the world — consume!](9f15b398-b6f2-4abd-bb49-249e80ee36a9.md) · *alphaville*
+- [London say it is ‘premature’ for Supreme Court to rule on Scottish referendum](42ecaf4a-084a-4d0c-9884-c79e3dd87869.md) · *ft*
 - [Amazon’s shifting Prime location](dab81ae4-c6ee-4ca3-9886-95a6263107ee.md) · *technology*
 - [UK ministers to tear up post-Brexit trade deal](0d9820a2-6c44-428f-80b2-c43c4ce2c832.md) · *ft*
 - [Network Rail offers workers pay rises in bid to avert further strikes](f967ea3a-140d-42c9-a46c-ebcf6e963eae.md) · *ft*
+- [Bailey pledges to bring UK inflation back down to 2% target](0a4fd7d9-ab42-4a5d-ab97-4dddff4d80bd.md) · *ft*
+- [Fake US inflation report circulates a day before data release](7dc56e29-e1a8-4611-b482-2f3c674c1d2e.md) · *ft*
+- [Friendship in the workplace: It’s lonely at the top](102d6d9b-289d-452a-8570-1a5d782c6c1c.md) · *ft*
 - [UBS appoints Iqbal Khan as sole head of wealth management unit](dac8945a-9070-4544-bc79-f231dfe7df82.md) · *ft*
 - [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](06157fc6-d2a9-4e3a-ae80-ca3380152369.md) · *ft*
 - [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](0b962598-fb5c-48d0-851a-ca0fd5f868d4.md) · *ft*
@@ -55,16 +91,22 @@
 - [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](251486a4-e46a-45e6-803b-6ef072991a3e.md) · *ft*
 - [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](26f99656-2f9b-4c43-b1b9-0a6ecaa0e740.md) · *ft*
 - [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](3144659b-0c3e-4c6c-8c52-2ed369edf960.md) · *ft*
+- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](4334b91e-cb10-427f-95b7-4d59f9d38caf.md) · *ft*
 - [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](482bc231-53ee-4ccf-83b1-706d9cdb62ea.md) · *ft*
 - [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](4c9f7161-b33f-4b07-afc9-71495eca959f.md) · *ft*
 - [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](5a2599da-6eb0-4b44-9b02-2da339fd5cd6.md) · *ft*
+- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](5b07dd70-10ac-4f2c-ade7-33c02662af77.md) · *ft*
+- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](5d7261e9-dd42-48e6-8b2c-3458d57cf524.md) · *ft*
+- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](5d9fee6b-6782-499b-b00d-961003eb9069.md) · *ft*
 - [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](63f6ade9-fdb0-484f-afc3-51af74050de0.md) · *ft*
 - [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](6ab6ad04-e2c6-4ee3-a8be-b5822b72943c.md) · *ft*
 - [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](6e089e07-681d-4220-8888-3295e41a16d4.md) · *ft*
+- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](74e19e07-6bb8-46f1-a783-2efd7fa318f3.md) · *ft*
 - [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](75eceec8-215e-4ebf-a807-8c7082547ccd.md) · *ft*
 - [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](7ac445ef-7264-4981-bec4-b24c1301322e.md) · *ft*
 - [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](82392077-76df-4d56-a361-a1b6fa2a9c4f.md) · *ft*
 - [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](8a73544f-3071-419e-a8d2-e8c10701f228.md) · *ft*
+- [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](8dee318a-ae71-4e86-abdf-75ae4e054283.md) · *ft*
 - [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](aeea9ef2-d31d-45e6-816b-d9e7603e0318.md) · *ft*
 - [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](bb0203fa-a09c-42f8-834e-adc5b6698dcc.md) · *ft*
 - [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](be70a011-9c74-4418-a0c3-5dd161dc587e.md) · *ft*
@@ -77,6 +119,7 @@
 - [Live news updates from July 13: Sunak leads Tory leadership race, US inflation hits 9.1% in June](fe2ac408-5017-48f2-b400-31e7b8093ba1.md) · *ft*
 - [Letter: Confusion reigns over Conservative tax policy](0ee33e4a-8c95-4556-a02d-5fe74b6fb193.md) · *martin-wolf*
 - [Letter: Accountability efforts in Syria will help Ukraine](cd6d3ae9-f9e6-4ffe-86b9-bf77636686e1.md) · *ft*
+- [FT Crossword: Number 17,145](57147431-2ac6-42b4-8c59-5f0d4ada78ce.md) · *ft*
 - [Letter: Interest rates, inflation and a quantum of debt](ff5d6f31-feb2-4c4f-945e-8e5b1361e792.md) · *ft*
 - [UK economic strategy needs more than tax cuts, warn three reports](f27f67c6-ce22-41a9-83f7-67477e95f3df.md) · *ft*
 - [England’s health bosses should not ‘take eye off ball’ on Covid jab rollout, say MPs](02c74721-7c41-4512-b453-a0d7a8249807.md) · *ft*

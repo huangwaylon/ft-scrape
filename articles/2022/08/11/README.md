@@ -1,0 +1,59 @@
+# 2022-08-11
+
+55 articles · [August 2022](../README.md)
+
+- [India pivots to online regulation after scrapping personal data bill](e8cb4554-4de5-4570-a0f7-c5f57cce5786.md) · *technology*
+- [Ukraine war leaves Indian students stranded and desperate to finish degrees](8bd74008-fa44-4201-9d44-78fed66ec345.md) · *ft*
+- [The Cause: the jeweller using his legacy to make a wish come true](f6750934-72f5-4227-940a-c527083818f9.md) · *ft*
+- [Active funds can beat passive if fees are low enough, study shows](5e1da0a7-54a7-4452-8a9c-37f861894562.md) · *markets*
+- [All of Us, National Theatre review — furious drama of disability, politics and society](c9ca5573-0488-4310-9c42-a24cd1039f99.md) · *ft*
+- [Fed’s Mary Daly says it is too early to ‘declare victory’ on inflation fight](0aae2c99-69f1-49d8-bfab-0599add9e491.md) · *ft*
+- [From Europe’s powerhouse to its weak link: Germany’s economy stutters](2298fb20-8a42-4109-bb7d-487c06dc90b8.md) · *ft*
+- [‘We’re going to fight until the end’: FBI Mar-a-Lago raid fires up Trump’s base](3eb878a9-bd37-44a3-82c9-014bd0571001.md) · *ft*
+- [Mortgage wake-up call for middle classes](3c00e3a5-e3ca-416e-9b18-20e36b50bcb8.md) · *ft*
+- [Can Tesla’s stock rally pay for Twitter?](09a2c37a-383a-4eaf-ac43-9063ba3f8999.md) · *technology*
+- [US inflation finally takes a breather](4058998c-70b7-4186-9f5c-148e0c12b67b.md) · *ft*
+- [North Korea declares ‘victory’ over Covid](4f82c57b-fb10-4945-b6ab-df9445c57715.md) · *ft*
+- [Driverless taxis in China and online loan-sharks in India](bc2b1059-7ad6-4307-b899-1f589f3051dc.md) · *technology*
+- [US stocks dip after signs of steadying inflation](9d94b139-b85b-4f6d-aa2d-6e51ebeb3fb3.md) · *markets* (equities)
+- [US petrol prices fall below $4 a gallon in sign of lower inflation](0c0c67b7-6e7d-41e2-846c-e0770fa8661c.md) · *markets*
+- [Higher interest rates and Ukraine war threaten property recovery, says Savills](5bb93c9f-976f-4f11-95a0-0decedb78587.md) · *ft*
+- [Inflation’s decline will not be as dramatic as its rise](a28d7978-0916-42c6-9aa1-e7b7870d0684.md) · *ft*
+- [Ping An doubles down on campaign to break up HSBC](5e393254-3a78-415c-903c-6de669228c78.md) · *ft*
+- [Why computers in the classroom need a reboot](cf187902-2676-4bdb-b803-9ff1fec0f20a.md) · *technology*
+- [London’s Groucho Club sold for £40mn](5826fe1c-658f-402d-9e91-94d4d1b352fd.md) · *ft*
+- [Zurich chief says excess capital could fund deals after $1.9bn share buyback](b38e5502-501f-4d93-b2c9-d6f6289ed770.md) · *markets* (equities)
+- [British energy bills forecast to soar above £5,000 next year](048c0271-75d3-4d4e-9a00-e8fd0bf62691.md) · *ft*
+- [Drax/Kwarteng: biomass is a bad solution to renewables challenge](6ab93799-e7b9-479c-bd60-8e0ef64eb722.md) · *lex*
+- [France summons European help to deal with spate of wildfires](cf8bf895-7d18-477d-840d-7ce3463a1b16.md) · *ft*
+- [Savills: inflation and higher interest rates rattle real estate investors](fbbafcd5-e03b-488f-a670-b08c575db90a.md) · *lex*
+- [Mark Carney to become chair of Brookfield’s asset management spin-off](4884af97-ffac-4dc4-872f-01cc828f19c3.md) · *ft*
+- [FirstFT quiz: the week in news](69db0cb7-3725-4cdf-803f-5f6e06660b7a.md) · *ft*
+- [If It’s Smart, It’s Vulnerable by Mikko Hypponen — cyber space and how to defend it](5d35b335-48f4-40c2-bbae-03d34b430d37.md) · *technology*
+- [Ex-Arm chief resigns from board of China’s largest chipmaker](de462b49-af36-49e7-aace-40d1ef46cc34.md) · *technology*
+- [Number of A&E patients waiting for over 12 hours in England soars in July](ce7a8c29-ee2e-490b-85b7-20ae16ef772f.md) · *ft*
+- [Where Is Anne Frank, review — animated film explores the disconnect between myth and history](df9be614-034b-464f-9eb9-1b22a9d1c60b.md) · *ft*
+- [Companies are struggling to adjust as consumers go cold on goods](95e2f718-3feb-414d-bf1a-9ac0e5477385.md) · *ft*
+- [Russia’s energy squeeze on Europe thaws icy UK-EU relations](455ebd9e-0ebb-4a9c-9e65-aa77943e3cf3.md) · *ft*
+- [Bank of England warns Truss and Sunak over City regulation plans](633e164e-53e2-42a4-a11c-e7c202290db7.md) · *markets*
+- [Pharma groups lose £30bn of value on heartburn drug lawsuit worries](6cb2bc93-fc61-4559-a876-2cf1b78fa756.md) · *ft*
+- [Western companies wake up to China risk](0a03a58c-01ed-4b7e-8891-c9267f2dd7e6.md) · *ft-view*
+- [Nigeria’s president drops support for ExxonMobil deal](e0f4a37b-0fdc-4157-aedc-203a21fae42b.md) · *markets*
+- [US streaming wars: big bets by Hollywood titans remain uneven](4d484bb7-6423-415d-8ffa-ffabec9f530a.md) · *lex* (technology)
+- [Train drivers’ union boss warns members are in for ‘long haul’ in UK rail dispute](47dee2ab-2e62-4313-990d-ea415b7d036a.md) · *ft*
+- [Stablecoins do not make for a stable financial system](0f979c98-ea78-4848-8282-52c2b68a9d19.md) · *alphaville* (markets)
+- [Ralph Halpern, high street retailer, dies at 83](4f4d0330-e85c-438a-aa0f-1542dfd08ae2.md) · *ft*
+- [Scooters/Bird: mobility craze crashes into the kerb](8c890c7f-9c51-48b4-89a0-a3190a001ed4.md) · *lex* (technology)
+- [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](17a4c60b-8f28-4d93-a3ad-c7d569fdece8.md) · *ft*
+- [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](1c5a739c-3250-4b5f-8fbe-35ef7289427b.md) · *ft*
+- [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](59a36151-6b2b-4437-9191-1cd1f8a28864.md) · *ft*
+- [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](875dac71-8cef-4410-ba65-91928a9dbb1a.md) · *ft*
+- [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](888b8db4-dad4-4f04-89cf-83add7c70450.md) · *ft*
+- [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](94ebce01-20a4-4bee-bd33-444216fd97a0.md) · *ft*
+- [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](bfafb05d-7ec8-426c-8db4-af252a3c3f0c.md) · *ft*
+- [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](c5d3443d-61ac-423b-9984-a79c527b53ff.md) · *ft*
+- [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](db668a67-9cb6-43a4-b054-16bf885c2fb3.md) · *ft*
+- [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](edf527fb-b639-4113-af4f-f76066a16c83.md) · *ft*
+- [Live news updates from August 12: Trump under Espionage Act investigation, Salman Rushdie stabbed in western New York](f7101046-15d3-4e73-bbcf-bb6f26927894.md) · *ft*
+- [Letter: Tory leadership race has ingredients of comic opera](0cb7d03a-0c90-4f2c-9e2a-4dbb115f0f46.md) · *ft*
+- [Letter: Thatcher, Brexit and the pro-growth mantra](1602b1fe-3af2-4c47-b93e-d53ac2535f43.md) · *ft*

@@ -1,9 +1,10 @@
 # 2022-06-26
 
-74 articles · [June 2022](../README.md)
+83 articles · [June 2022](../README.md)
 
 - [Japan’s biggest chipmakers from Toshiba to Sony brace for engineer shortage](b90da329-a2e5-486a-860f-a20a3afc707a.md) · *technology*
 - [Malaysia’s $30bn wealth fund to stand by carbon-emitting state companies](549c3bee-adc2-451d-9488-e99b3314a60e.md) · *ft*
+- [Sea-Suite: new boating and beach adventures for summer 2022](6b6a88bb-8946-4561-ad41-a83747a155b9.md) · *ft*
 - [Time is ripe to snap up bargains, says debt investor Howard Marks](a3f14c51-0b1c-416e-84db-0fa0fc842f1f.md) · *markets* (equities)
 - [If you want to be more likeable, try showing more stress](e29805d9-2d28-4ba0-a5e9-506f56f4c58c.md) · *ft*
 - [European energy crisis reignites debate over closure of Groningen reserve](8edef067-f4d8-4cc8-8265-965676c00095.md) · *markets*
@@ -21,13 +22,18 @@
 - [Emmanuel Macron backs PM Élisabeth Borne and vows to press ahead with reforms](a1947386-f340-4b57-a8bc-4f6c1acb33e3.md) · *ft*
 - [How the beauty industry left Revlon behind](475c0a97-b26f-4687-a775-fcc01253d1ba.md) · *ft*
 - [Liz Truss: we have a duty to fix the problems of the Northern Ireland protocol](78a0998c-64c7-47a6-b5e5-5cf132fa3b55.md) · *ft*
+- [G7 aims to hurt Russia with price cap on oil exports](ee090a48-5407-496f-b0e4-1fe78f37495d.md) · *markets*
 - [Germany is struggling to give shape to a new foreign policy](042dd1c2-89ef-4ab7-b2df-79c880bb68a0.md) · *ft*
 - [Rights groups call for probe after more than 20 migrants killed at Spanish enclave](8a6e7c9c-f58d-4388-9bf3-a138291484c1.md) · *ft*
+- [UK’s local builders disappear in their thousands as costs soar](68bb82f6-9eaa-42d9-afd2-a7af05226a91.md) · *ft*
 - [Grim times lie ahead for UK as inflation combines with low growth](a877d530-059d-4238-93cd-0c1cea5053ab.md) · *martin-wolf*
 - [Patisserie Valerie settles with Grant Thornton over £200mn claim](a545132e-44a9-4855-bb4c-a395e8668d59.md) · *ft*
 - [Glastonbury Festival: generations bond over return of a national treasure](045f6787-82e9-4747-8093-2b61b3caecba.md) · *ft*
 - [UK defence minister gets popularity dividend for role in Ukraine](f5bda339-a945-4a96-8b41-bf9541eaea5c.md) · *ft*
+- [Can Brexit be Sturgeon’s game-changer to secure Scottish independence?](52b90df4-08e2-4660-adfc-2c1ef1f8692a.md) · *ft*
+- [Battle over abortion shifts to US states after Roe vs Wade struck down](6c31c023-0d18-41a4-821c-ef6533f39944.md) · *ft*
 - [Gatherings for central bankers and military chiefs](0bf549cb-8a7b-417c-bd84-6df1b1bf7845.md) · *ft*
+- [Boris Johnson faces backlash over ambition to stay in power until 2030s](ea8bf766-44ac-4cee-b384-4a9317c3a981.md) · *ft*
 - [RWE warns UK tax on electricity generators would risk £15bn investment in renewables](fd114fd5-0750-40db-bd55-5d726d86a31b.md) · *ft*
 - [Philosophy class: A tale of two Facebook whistleblowers](2ae1af7d-f16b-4129-9da9-f12aaf316ffb.md) · *ft*
 - [Philosophy class: Crucial passages from the US Supreme Court on abortion rights](374a3897-a297-4fda-8e17-9591e34c9621.md) · *ft*
@@ -35,6 +41,7 @@
 - [UK proceeds with legislation to change Northern Ireland trading regime](4a3cbecb-ce3f-49fb-b012-d534a5b9fc22.md) · *ft*
 - [FirstFT: Abortion battle shifts to states](25801d0b-81ff-45f8-ad08-39acc4a7115a.md) · *martin-wolf*
 - [China’s Yangtze Memory takes on rivals with new chip plant](8fc3224a-7fe9-410b-aeb8-0c308a37fb3e.md) · *technology*
+- [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](030d0f74-b7aa-47a8-92ea-1e6d26f9aa64.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](05020302-dea5-440b-9acc-7696e9f7b75c.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](14b47435-25f1-4321-b31a-9b31c9eefd49.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](1e46bfc0-3ad7-4c06-8097-6058e9c41df7.md) · *ft*
@@ -42,6 +49,7 @@
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](3a27fbd1-c800-4364-bee5-855244f58954.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](3b810973-2d22-4c8d-bbc5-960c30bf985d.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](4418ceaf-4de5-4c27-8992-5d056bbfeaf9.md) · *ft*
+- [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](4547e448-aa6b-4ca6-8f1f-558e20375b56.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](45ae7a92-927a-42c1-bbbc-3e33f4609242.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](4dca89e1-1669-4dfd-ba76-a1a63db43315.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](532230ce-26db-4d83-9f82-0c5c87b90351.md) · *ft*
@@ -73,6 +81,7 @@
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](f8e8fe11-7ee4-43c1-bb77-000048d7b403.md) · *ft*
 - [Live news updates from June 27: G7 to impose new sanctions on Russian arms industry, Property developer Evergrande faces winding-up petition](fb11fe97-b623-46c0-8dea-f3eb30b63e06.md) · *ft*
 - [FT Crossword: Number 17,131](1af660bf-f3e7-42da-8ae7-fb289ff5a352.md) · *ft*
+- [Letter: Quantitative tightening is the last thing the US needs](2e4fccdb-b00d-42b7-b4fa-9a814af25b14.md) · *ft*
 - [Letter: Student loan forgiveness will earn Biden votes](391335ab-58f5-4a45-afb9-23ca6d7f93df.md) · *ft*
 - [Letter: Ongoing uncertainty puts UK closer to recession](c3695c66-944a-436c-aabf-5a3ab5494547.md) · *ft*
 - [Barristers in England and Wales go on strike over legal aid fees](22acd897-e3a7-435f-af49-9fad27d14a00.md) · *ft*

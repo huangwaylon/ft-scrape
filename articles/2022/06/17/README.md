@@ -1,8 +1,9 @@
 # 2022-06-17
 
-138 articles · [June 2022](../README.md)
+144 articles · [June 2022](../README.md)
 
 - [Letter: Germans drink beer in a Maß or Krug, never a stein](c765ce5e-cc9f-4f23-9ba0-dc8050c6f9cb.md) · *ft*
+- [Letter: Recalling what happened on Lüneburg Heath](1f3f2f19-6611-470d-a25c-76bbac6af329.md) · *ft*
 - [UK government threatens to pull out of ECHR in wake of Rwanda refugee fiasco](33241bef-f8ae-4596-93c2-2bca1f9ca6a1.md) · *ft*
 - [Does the consumer world need to tone down the green talk, for its own good?](b15be74a-c969-458e-b6cd-157d184ec2b9.md) · *markets*
 - [Stocks suffer steepest weekly fall since onset of pandemic](80d79903-415b-4c8e-8715-2eeb86e09300.md) · *markets* (equities)
@@ -50,6 +51,7 @@
 - [Russia reduces gas flows to Europe as leaders show support for Ukraine](b48b8a17-2d2c-49df-9149-bdfca93d8820.md) · *ft*
 - [How fast is the US economy slowing?](e5ad6a65-5675-43d7-9de1-6378c9e3f3f0.md) · *unhedged* (markets)
 - [Joan Shelley: The Spur — songs of isolation and retreat](dcf06596-fd99-4601-b9f4-16226f20167e.md) · *ft*
+- [Foals: Life is Yours — vibrant-sounding but thinner in scope](016660f3-e725-4ce3-ad31-b865351e7b74.md) · *ft*
 - [Binker Golding: Dream Like a Dogwood Wild Boy — warm-toned and expansive](ed7804ce-f865-49bd-83b0-020ecf2894e6.md) · *ft*
 - [John Williams’ Violin Concerto No. 2 receives an energetic debut recording](271643dd-e3ad-4826-9dd1-9f6a608a80bf.md) · *ft*
 - [Alanis Morissette releases ambient meditation album The Storm Before the Calm](e536a7c6-d6bb-4817-9397-525852409730.md) · *ft*
@@ -65,6 +67,7 @@
 - [The Bank of Japan will not be bullied](cc054493-8339-4c53-a60c-a413b05404f9.md) · *alphaville* (markets)
 - [China launches new aircraft carrier in bid to catch up with US capability](69cf9d53-b519-454b-8e8f-d40902dad252.md) · *ft*
 - [Tesco shoppers switch to cheaper goods as they suffer surge in cost of living](f231ecc3-c536-4667-8b10-cd2e8d95b73f.md) · *ft*
+- [The pros and cons of stone buildings](4164ec5a-130c-4f16-b0cb-ff8f0b406e07.md) · *ft*
 - [How to host a garden party](bf46d2a1-c338-4f84-b48a-424f3b9b18ca.md) · *ft*
 - [Stitches across time: 150 years of the Royal School of Needlework](29080068-06e7-48fa-a9d6-6cfefa53c144.md) · *ft*
 - [The home in 50 objects from around the world #34: the iMac G3 Bondi Blue PC (1998)](fde0b73b-65e7-4e7d-94c0-e18b47212237.md) · *technology*
@@ -109,6 +112,7 @@
 - [Time for strong medicine: How central banks got tough on inflation](6532b026-e007-441b-b9dd-ffd5619504d7.md) · *markets*
 - [UK lenders raise mortgage rates ahead of further anticipated BoE hikes](6935a785-8be5-4b14-bba6-7334e6c93e49.md) · *ft*
 - [Boris Johnson makes surprise Kyiv visit for talks with Volodymyr Zelenskyy](d823e343-ec4d-467d-94dd-d02c3e5b7ac1.md) · *ft*
+- [Coinbase refuses to rule out further job cuts](65333bc8-8add-4d43-8207-5959bb24445e.md) · *markets*
 - [Geidt says he quit over ‘deliberate breaches’ of international law](16f27adf-09b1-4246-90cc-e32256ecae31.md) · *ft*
 - [Roman Ratushnyi, Ukrainian activist, 1997—2022](fe988de0-c2a0-4731-811d-7ec822434f21.md) · *ft*
 - [UK treads fine line with GDPR changes](98a68b9b-cf3f-4800-a372-6fbff558a0f6.md) · *technology*
@@ -139,4 +143,6 @@
 - [The consequences of Boris Johnson and Brexit are coming home to roost](d95a0712-6ad0-4a18-858b-dffd8fce7dea.md) · *ft*
 - [The art of letter-writing and words that make worlds](4f2d732b-348f-4463-9587-add5fa38b189.md) · *ft*
 - [Klarna tries to raise cash at less than half its peak $46bn valuation](2b6ff18d-e990-4578-886b-a22cb1878a5e.md) · *markets*
+- [FT Crossword: Polymath number 1183](03f1300b-ad14-4ab7-bb3f-34a4806b72e8.md) · *ft*
 - [FT Crossword: Number 17,124](f482cbb3-b6b7-4af5-a3c9-9c722d805886.md) · *ft*
+- [Alex Mashinsky, Celsius founder feeling the heat](18b6fb80-44dd-40ed-b5ea-3f3bf2814c7d.md) · *markets*

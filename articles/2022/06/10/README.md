@@ -1,6 +1,6 @@
 # 2022-06-10
 
-166 articles · [June 2022](../README.md)
+170 articles · [June 2022](../README.md)
 
 - [Letter: Tech groups offer investors sanctuary in IPO tempest](55f840a6-eaad-4d1a-ba5c-6c4fc7802e8e.md) · *ft*
 - [Letter: Kitten committee for head of state, now that’s an idea](10c5b390-659c-41bc-8692-612ba785b47c.md) · *ft*
@@ -10,6 +10,8 @@
 - [Disney prepares for title defence in $5bn Indian cricket media rights battle](32196d83-db92-4e1e-a636-08ea1e8be8d3.md) · *ft*
 - [The UK’s credit gap will gape in this cost of living crisis](27483443-81d9-40df-ad48-e40204f12379.md) · *markets*
 - [‘Super deductor’ tax break fails to boost UK business investment](74eafecd-5f73-4e9e-a546-26b5c1032780.md) · *ft*
+- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](077f5e7c-8e38-4f9b-bfb3-24273018d564.md) · *ft*
+- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](094dd37f-6ebd-4d5e-9e47-565cc1171d98.md) · *ft*
 - [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](1da467e4-9f11-4df4-812e-042282656f1e.md) · *ft*
 - [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](21014eaa-8ed0-4adf-ad78-040b611d83a1.md) · *ft*
 - [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](2b13c177-c7c0-4a46-8fae-becff6e07e72.md) · *ft*
@@ -58,6 +60,7 @@
 - [ECB to raise interest rates for first time since 2011](258d1804-895c-4a3b-be3a-841240fb6eb1.md) · *ft*
 - [Regulate stablecoins. Please!](981c380f-bb1c-45bd-8d0d-a95b15d96a00.md) · *markets*
 - [To investors seeking income — there’s still plenty of it about](c589603c-1fab-4c75-a7a2-6b0e1eb1b3a8.md) · *markets* (equities)
+- [Driven round the bend by cashless parking](0fd91ff5-a7b0-46ad-965c-a88d343cb3e5.md) · *markets* (technology)
 - [Investors bet against pound over ‘dire’ threat of stagflation](0f4dc49f-070e-455b-b441-cbfd395fe4d7.md) · *markets*
 - [Art Basel welcomes newcomers as art-world power shifts](61b55e0d-d9fd-4bf6-9c4b-494a27bf0d86.md) · *ft*
 - [US gas heartland woos foreign buyers as Europe’s energy crisis deepens](08af2fc4-2fcc-4f0a-b817-b611ce4fffdd.md) · *markets*
@@ -112,6 +115,7 @@
 - [Heidegger and Bart Simpson do crypto](63183740-07c3-4e63-af02-7316e99e13f4.md) · *alphaville* (markets)
 - [Japanese finance officials make rare statement on yen’s decline](74eb396d-8fe5-449c-957c-5991edaf2647.md) · *markets*
 - [The Lex Newsletter: chaotic drift at Credit Suisse — and in world affairs](7c99a34c-039d-46f9-8d59-306de3acdbd8.md) · *lex*
+- [Jarvis Cocker: ‘I was like the Kofi Annan of Blur vs Oasis’](03d6e4b0-1d7b-4327-8e20-f7caa07b0d31.md) · *ft*
 - [Top investor calls for Gold Fields to scrap $5.3bn Yamana deal](d6b1a319-3de4-4773-92f0-58504c8e9871.md) · *markets*
 - [The Rolling Stones at Anfield, Liverpool: review — a punchy and highly entertaining show](666d8aca-75d2-4229-a192-85ccfdc6cdbe.md) · *ft*
 - [Apple and Google face UK probe over mobile browser dominance](c30c260e-e2ba-4a91-b969-7c42a7fedf00.md) · *technology*

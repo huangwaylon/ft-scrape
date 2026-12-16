@@ -1,12 +1,13 @@
 # 2022-06-27
 
-145 articles · [June 2022](../README.md)
+159 articles · [June 2022](../README.md)
 
 - [Letter: Holding a referendum on a complex matter is flawed](94bdd074-7bbf-48b0-a25f-bc4fb9602732.md) · *ft*
 - [Letter: Individuality can detract from the common good](ffeddb75-bdfe-4166-9e8c-354804b68ce8.md) · *ft*
 - [Letter: Cash transfers work to pull children out of poverty](bcc41a57-a59a-4ac8-8fc8-d7bf44a3d6e1.md) · *ft*
 - [A Strange Loop, the Tony-winning queer black best new musical](efbab270-36af-47ec-a29a-5210d5239b02.md) · *ft*
 - [Crypto swindlers prey on ethnic Chinese women looking for love](b325b37a-ae62-4af1-ba56-568598d2dbe7.md) · *markets*
+- [Cities innovate to shrink their environmental footprints](ef9d5031-4644-49b0-af3f-90a6e82817b8.md) · *ft*
 - [What history and Covid tell us about building healthy cities](e35770d3-74ef-45d6-a9d8-08940cf96379.md) · *ft*
 - [New York landmark is reinvented for the interactive age](9967f81b-9ef2-4b57-a181-cd70c48fd186.md) · *ft*
 - [‘Exactly how much virtue do you really want to signal?’](68d060fa-e8d1-43d8-9416-ec34ffb26789.md) · *ft*
@@ -25,6 +26,7 @@
 - [The Onassis Foundation cultural director’s guide to Athens](7acdf372-d09a-47d1-8e8c-73c8b8c3fa46.md) · *ft*
 - [Letter: Updated Lenin quote for our violent present](15355846-ca01-4a97-896d-c1993797910d.md) · *ft*
 - [Letter: Raising a family is economically productive](bdd760ff-48c9-41b2-888b-1d5597be3eae.md) · *ft*
+- [Letter: The EU is big enough to face down Moscow over gas supply](21fe8c66-f62a-40c5-9c0f-08c498e79059.md) · *ft*
 - [Listener question: Should the UK cut arts funding?](fb7c704f-6249-4e3e-90af-e8b96d13d200.md) · *ft*
 - [What to wear at Wimbledon](899c30df-54d3-45f1-a5fe-3b18ec3b5d92.md) · *ft*
 - [The Undeclared War, Channel 4 review — secret service thriller stars Mark Rylance and Simon Pegg](2fecc213-855f-4e50-88aa-17309471bff2.md) · *ft*
@@ -41,18 +43,22 @@
 - [UBS courts US investment heavyweights to boost valuation](9b391249-f2e3-453e-bcdc-ed4e59a9b8c7.md) · *ft*
 - [UK Treasury takes a stake in sex party planner Killing Kittens](7186f89a-8953-46ea-85d3-208e9b5cfe8f.md) · *ft*
 - [Biden’s about-turn on Saudi war in Yemen](ae4db53a-a17e-4c9d-ae40-ff0c00d3fcf9.md) · *ft*
+- [Crypto and meme corporate bonds may follow their own path](0d95cf21-eb78-4a45-a4c9-ac0071fe6aca.md) · *markets*
 - [Listener question: Should the UK cut arts funding?](f68ddb42-b216-4a99-9afe-15875376b899.md) · *ft*
+- [The best books of 2022 so far — picked by FT readers](1866f276-18b2-47a2-b8df-ed73fd47b446.md) · *ft*
 - [The wonder of Wimbledon](28d677f3-a86d-4b4e-a44f-238dd35a0c5c.md) · *ft*
 - [Severodonetsk retreat ‘tactical’, Ukraine military spy chief says](db19d87e-3c76-4f06-8b74-d62e784e17ad.md) · *ft*
 - [Covid in China: Xi’s fraying relationship with the middle class](8f4b6e8b-9b59-433e-b862-425c78a378b4.md) · *ft*
 - [‘We will humble them’: four fuel traders took on Wall Street and saved $1.2bn](0d5c60fd-ccba-4c69-bbfd-0b7591651771.md) · *markets*
 - [Rise of ETFs ‘destabilising’ emerging markets](66c70d86-9333-4e06-b3b8-5b4da27710ab.md) · *markets* (equities)
 - [Nato to increase forces on high alert to 300,000](39caeff3-38cf-44e2-9270-835ab28f13c8.md) · *ft*
+- [Asset Management: Howard Marks on bargain hunting, bull markets and bitcoin](d44bd63f-f37b-4800-bab5-e2b092cfea63.md) · *martin-wolf*
 - [How G7 leaders seek to convince rest of the world on Ukraine](ed68cb32-dc24-4944-8d06-e24a17565502.md) · *ft*
 - [Recession rally?](f95f7f5d-6552-4bc6-9104-03544a369d64.md) · *unhedged* (markets, equities)
 - [Russia set for first debt default since 1998 as payment deadline passes](28817b4e-427c-44c1-88b4-38b79e3da7f0.md) · *markets*
 - [Further reading](6dcde169-0872-444e-abbe-4a8f7eae1255.md) · *alphaville*
 - [UK financial watchdog investigates Wise chief over tax default](45ee4fe8-05aa-4b7d-a6cf-22c05b5d160d.md) · *ft*
+- [US stocks struggle for direction as traders reassess rate rise outlook](cc53c4ea-d872-4c3d-8424-c5c29d77e8c3.md) · *markets* (equities)
 - [Centre ground politics helps keep Boris Johnson safe in office](e5d2db1a-8423-40df-9e60-5f155ebb1f29.md) · *martin-wolf*
 - [Japan tells business and public to save power to avert Tokyo blackout](5756305e-5f06-4fec-ac07-c117c45cada0.md) · *ft*
 - [Inside New York’s dining revolution](9bbd0dbc-b9f0-44a6-ac3d-6047ceea970a.md) · *ft*
@@ -80,11 +86,13 @@
 - [Russia/sanctions: G7 seeks more damage to the war machine, less to its own economies](fe54d9e1-286b-4ccf-a5e1-d3b47a7840c2.md) · *markets* (lex)
 - [Bob Diamond’s private equity firm raises funding from Qatar](de416134-35a6-4329-87c4-2243d80ad2d1.md) · *markets*
 - [Sunday at Glastonbury — a next-level performance from Kendrick Lamar closes the festival](3efc0e3a-e70f-48d3-9d66-224df96dd7f7.md) · *ft*
+- [Abortion providers are doing all we can — but we can only do so much](12bb8047-609d-4018-bcaf-0754227ecc6e.md) · *ft*
 - [Can we avoid disasters, and should we even bother trying?](e82a6d21-7d14-4ce7-9dc2-4eb29ef87c02.md) · *ft*
 - [Big Tech: bloated overheads mean earnings risk ahead](64447173-ef23-4042-b15e-b7d58c54e616.md) · *lex* (technology)
 - [UK food standards bodies warn ministers over checks for EU imports](fabb9bc3-52ac-4878-86ec-e64a6937ac6f.md) · *ft*
 - [Boris Johnson prepares to extend tariffs to protect UK steel industry](5ac6e2ad-7db3-4363-9593-ab8ece50e226.md) · *markets*
 - [Transformational business awards, emotions, the finance gender gap](58121f0b-739d-4835-b50f-1fd337138da6.md) · *ft*
+- [US Supreme Court finds for high-school coach in religious freedom case](1fcb7fe9-f432-43a5-952e-83c5db1651b5.md) · *ft*
 - [World leaders step up pressure on Russia](25d3ad6e-9496-4130-9e02-8736e40d86b7.md) · *martin-wolf*
 - [Nato must show it is serious about defending its eastern flank](8c45da56-e8af-465b-882a-7fc8455a03d5.md) · *ft-view*
 - [Boris Johnson insists he has ‘new mandate’ to lead Conservatives](15d70ac0-79cd-4241-a175-5ffe243a0485.md) · *ft*
@@ -106,7 +114,9 @@
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](1d7ec1cb-6b11-498f-8dbe-0678cb7a7011.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](1db4af77-d7a6-4b17-ac0f-989f0d83ad9e.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](2ca3fa89-c5a6-47db-b411-a12cdec6f890.md) · *ft*
+- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](4258b162-c03a-493c-b6c2-12b351d42f82.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](45118f0e-ba8f-4c8c-be70-49311107f59b.md) · *ft*
+- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](4571f25c-a4be-48e9-8ae2-9bd071e2b6fb.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](464316e6-22ae-4e10-bea3-9d40c3123c1a.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](46c923dd-3c6f-4379-9bf6-25ecb27fa468.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](4a0935c2-0cb2-4cc2-af35-a71360c52457.md) · *ft*
@@ -122,15 +132,19 @@
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](8bc02cdb-ccfa-41ac-a845-9bd578095005.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](979ddf48-b860-4d93-8d49-fc16e82915cb.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](98f32647-5ae8-44d6-ad79-e813b265dd3a.md) · *ft*
+- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](9eb5c90f-0d34-436e-a6ab-137434f5b271.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](a07ebb08-ed7d-4c79-9757-1e7039416765.md) · *ft*
+- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](abc3cd06-fd0b-4fe5-883d-aee22ef4fe78.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](b24bf9b4-55ed-4a84-96ba-5ed39838fb3d.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](b4ded146-501b-4aa5-af45-0b45c95a85d7.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](babcd338-8e40-4561-ad09-7fd91a2755bc.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](beffe937-558b-44dc-8cff-85cc764721ca.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](cb48ee78-cc86-4809-8b68-cc2733621301.md) · *ft*
+- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](d1b7fb02-be8d-4944-85b0-f8b59c16e4c6.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](d3bcfa47-64b0-45b6-bf18-443395b2a6c6.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](d51c2511-d499-4f5c-92b3-72b2d3debfbc.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](d71b9fd8-9f10-4ced-9bbf-0476bbe044ee.md) · *ft*
+- [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](dd2d88e8-e4fc-4dcc-9d89-c156323228b9.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](e7d8b40f-74e2-47de-a07c-ea458bea3ffa.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](ea397ecc-180e-4068-91c4-876c8d23480d.md) · *ft*
 - [Live news updates from June 28: Turkey drops veto on Finland and Sweden Nato membership, Trump wanted to march on Capitol with mob, committee hears](ebc047cf-5405-447e-92c6-449261b85fe2.md) · *ft*

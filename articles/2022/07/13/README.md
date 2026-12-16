@@ -1,12 +1,13 @@
 # 2022-07-13
 
-98 articles · [July 2022](../README.md)
+134 articles · [July 2022](../README.md)
 
 - [Letter: This sounds like a case of the emperor’s new clothes](ecd7f30b-5e1b-4df1-9cd3-ac9080fec326.md) · *ft*
 - [‘A train wreck in slow motion’: government missteps ignite Sri Lanka street revolt](c2d1267a-064c-477e-85d4-b7cf1ce751c2.md) · *ft*
 - [Kim Jong Un regime blames South Korea balloons for Covid spread](29e75263-6070-4e2b-9dd8-29954c8ddf00.md) · *ft*
 - [FT business books: what to read this month](db769ad8-79ed-4097-97c7-637496f5da0b.md) · *ft*
 - [Pre-emption changes should force modernisation for London](8505475a-c32a-46dd-a643-64e284fdc96c.md) · *markets*
+- [India takes political gamble on $1.3bn battle with satellite firm](50374dd2-b0b7-4e5c-af1a-5025b85bfdf6.md) · *ft*
 - [How do I side step into a job in international trade?](27bce05a-133a-4800-870c-8aa6bc74a3ff.md) · *ft*
 - [Sri Lanka’s president flees for the Maldives as prime minister declares emergency](abaebbe1-146b-469d-9167-440ef35b95d5.md) · *ft*
 - [Letter: Reforms are a rare piece of good news for retail investors](7f0042f2-f8de-4365-b365-823017a94257.md) · *ft*
@@ -17,27 +18,40 @@
 - [Gasoline surge pushes up costs for chemicals used in essential goods](3f2297ee-6130-4c73-90c7-67645985b7e3.md) · *markets*
 - [‘A nerdy group of misfits’: the US company behind Ukraine’s ‘kamikaze’ drones](70d7fb39-4dbd-4b65-8b49-6969faf2d184.md) · *technology*
 - [Israel and Saudi Arabia courtship grows but Riyadh plays hard to get](5f11701d-38d4-4995-b8c2-db588769d469.md) · *ft*
+- [Business worries mount that Macron’s reform push will stall](7781e2b8-5744-4aec-944e-939d6bddfb08.md) · *ft*
 - [McEnroe film review — documentary probes the mind of a volatile sporting great](46566f01-1693-42dc-8cea-3ce65eb4ceaf.md) · *ft*
 - [Hunger games: California’s cult boot camp opens in Italy](2d467353-3611-4176-8cf4-fbaf70d93f97.md) · *ft*
 - [Why one of Europe’s biggest fortunes is betting on pets](692662cc-d5f6-4bc8-ad20-c927785d5326.md) · *ft*
 - [Len Blavatnik’s streaming group DAZN in talks to buy rival Eleven Sports](bc706d82-9d66-43c4-b597-493db697e905.md) · *ft*
+- [Allies sound alarm over plight of Ukraine’s public finances](141a9e85-19ed-47d4-be48-bb9febc76c98.md) · *ft*
 - [Euro’s slide towards dollar parity reflects heavier hit from Ukraine war](f3043f9b-5fb8-4147-b34a-5595b9621746.md) · *markets*
 - [Twitter turns Elon Musk’s own Tweets against him to build case for $44bn deal](e1e69394-9eba-4f38-bf50-2fbf542b0f01.md) · *technology*
 - [How to make sustainable investing work](911a90ea-0438-436f-9ae4-17c15ba2481c.md) · *markets*
 - [Why Pfizer’s ‘living with Covid’ pill is not a miracle drug](671e7315-cd1f-47f2-80c9-c4dbfff030c9.md) · *ft*
 - [What can the UK learn from the Dutch approach to end-of-life care?](bd248774-089b-4e20-b157-40ced3917b84.md) · *ft*
+- [Snap explores plans to let users showcase NFTs as filters](d6a89a18-4ad4-415a-a810-0ca1668cddc9.md) · *markets* (technology)
 - [A new era of astronomy has begun](065848bc-6220-445a-94b7-9e9edb7507ad.md) · *ft*
 - [Inside Celsius: how one of crypto’s biggest lenders ground to a halt](4fa06516-119b-4722-946b-944e38b02f45.md) · *markets*
+- [Biden in the Middle East](82083e87-3502-45f6-9f01-ffc810cb81db.md) · *ft*
+- [EU agrees thin slice of financial assistance to Ukraine](df1b870c-308b-4344-b7d5-90d4d8145624.md) · *ft*
 - [Will recession kill inflation?](289f8abd-3f7e-4852-8274-1357af83c5f6.md) · *unhedged*
 - [UK economy defies forecasts and returns to growth in May](47ca3ac1-7237-4f4c-acd6-0245edab1f6d.md) · *ft*
+- [US employs ‘tuna politics’ to resist China’s Pacific push](7b38c2b9-387d-4770-aa17-7d82d13a69a0.md) · *ft*
+- [Further reading](90540a37-fb58-4516-bb05-b903fd2447a5.md) · *alphaville*
 - [Global regulator calls for ‘vigilance’ amid confluence of risks](0cc1e2d9-57e5-4f77-bbae-a9e40c342d46.md) · *markets*
+- [UK regulator opens probe into groups including BT and Sky over sports broadcasts](dfe729ce-fa6f-43b0-8a78-72f94fc99f3e.md) · *markets*
+- [US Treasury curve most inverted since 2000](4f4c3414-9249-4347-91e1-6049081ec431.md) · *markets* (equities)
+- [Accounting watchdog fines auditor over Laura Ashley failings](e18451f8-2bee-47f2-9e12-c63f133810ee.md) · *ft*
 - [Can Penny Mordaunt last the distance?](61e52526-34e0-4424-b7ef-f5a7de7680b1.md) · *ft*
+- [Wheat: supply crunch remains threat to commodity prices](67d56545-ee06-49b8-baed-569a0b1185ac.md) · *markets* (lex)
 - [US inflation hits 9.1% as pressure grows on Federal Reserve](b15ee858-f9e4-492e-8f4d-ebe919c12f9a.md) · *ft*
 - [Wetherspoons warns of £30mn full-year loss driven by rising staff costs](3a58c426-6770-44c0-a8bd-442b6ac59216.md) · *ft*
 - [How we became a Covid high-risk family](cbfed1aa-91a4-4957-b450-6b7f875dee5f.md) · *ft*
 - [Cardamom mandazi with Kenyan chai — a Ravinder Bhogal recipe](4bf809e8-d843-45c7-a80c-be93cfa117d2.md) · *ft*
 - [Save for retirement or just put it all on red?](081c4208-8599-4509-bf1b-5a0abc0b19ed.md) · *markets* (equities)
+- [An iPhone on wheels: the existential challenge for carmakers](e8b92f41-2a17-44d9-8e1e-110f86be4ea9.md) · *technology*
 - [How can investors help save the Amazon?](d153cff7-bf1f-4d83-abac-8bebfd2e38a6.md) · *markets*
+- [Soaring fuel prices are hitting oil demand in developed countries, says IEA](62da7352-298f-4ecf-b963-7ef36b9aa604.md) · *markets*
 - [Robert Colescott, New Museum review — painter who used racist stereotypes to make America think](91b68f9e-3d52-4481-bb37-8b7598d446a4.md) · *ft*
 - [Hong Kong IPOs: lithium giant’s disappointing listing spells trouble](64cd0ab9-ecbe-4478-a372-c6190678374e.md) · *markets* (lex)
 - [The Lex Newsletter: will retail zombies rise again?](20205c79-7793-483c-8b56-75ea9110cc63.md) · *lex*
@@ -51,11 +65,13 @@
 - [EU court ruling expands Brussels’ powers to scrutinise tech mergers](015cca37-4f9d-4dfd-9991-f86ac227e30a.md) · *technology*
 - [Five British energy suppliers threatened with fines over direct debit rises](c4ed6c05-aa81-4450-8c7e-cb242248f5b7.md) · *markets*
 - [UK rail workers to strike on July 27 after rejecting ‘paltry’ pay offer](470bacf8-6558-4ba4-b704-0f9872f221a5.md) · *ft*
+- [Why CEOs are so WTF about WFH](8a3f1fa7-8c0c-4068-b0d9-f12c84f0b8d6.md) · *gillian-tett*
 - [Up to 800 jobs at risk as electric vehicle start-up Arrival slashes costs](14d8c49f-f8f8-4fe4-a88a-7542aeb8335a.md) · *technology*
 - [Bill Gates donates another $20bn to his charitable foundation](5e6808b1-3061-4af2-a54b-6c58cd6b8f74.md) · *ft*
 - [DB Cooper: Where Are You?! TV review — why an unsolved hijacking still fascinates after 50 years](4a4b4f3d-3ab3-46df-b0f2-2820ed4602aa.md) · *ft*
 - [Spanish banks: populist hopes to tap into higher bank profits](5a054d12-7238-4cad-9dc8-c9ff26bf9ae7.md) · *lex*
 - [Hear that? That’s the sound of 100 basis points](46ad446e-4658-4874-96c6-66fe22be409e.md) · *alphaville*
+- [Canada surprises with 100bp interest rate rise](804879da-b68b-4424-ab6c-1d3d4c89cff4.md) · *ft*
 - [US inflation surge signals tough times ahead](f8185c63-72c0-479d-80e9-e9c0bf8eb8c5.md) · *markets*
 - [Female founders are more successful than ever](a6765050-7cb1-4817-9d95-8fce323a490c.md) · *ft*
 - [Otello, Royal Opera House review — stunning revival breaks new ground](a18c3018-5eae-44c6-853a-8deadb1641f7.md) · *ft*
@@ -63,36 +79,56 @@
 - [PageGroup: investors are not swayed by recruiters’ confidence](a94736bb-61da-4499-b1ef-340e5d932eef.md) · *lex*
 - [Rishi Sunak and Penny Mordaunt become frontrunners in Conservative leadership race](0c8ae5cd-2eda-4dfe-bf86-fc13a16cd52e.md) · *ft*
 - [Sri Lanka’s woes are a warning to other developing nations](08c6d823-9d2b-4e63-b5b9-d343121f7648.md) · *markets* (ft-view)
+- [Fans not to blame for Champions League unrest, says French Senate](fe9885ca-586e-4f16-9227-914fe5a3a4d4.md) · *ft*
 - [UK steelmakers outraged at plan to ease anti-dumping measures on China](59f9d0a6-229f-4b70-99be-9df4be202b99.md) · *ft*
 - [Libya’s prime minister pushes for new chief of state oil company](a6c6fca9-5f01-4b15-b9ef-f66465087b35.md) · *markets*
+- [Trafigura sells stake in Putin-backed oil project to obscure HK trading outfit](62cc84da-3737-41eb-8d3c-d26590506430.md) · *markets*
 - [Musk cast as prankish Twitter titterer](c33bb92e-c5dc-4299-b6a6-437b2f192bc5.md) · *technology*
+- [Joe Biden needs Saudi oil but must not ignore its human rights record](42d3ccba-65e2-4bd8-b1e8-798747415e9c.md) · *ft*
 - [Tory leadership campaign turns ugly as Mordaunt finds grassroots appeal](9368dac6-c331-46ac-b7b9-a174608f6ac9.md) · *ft*
 - [Ukraine and Russia making progress on grain talks, says UN](13ee2c98-74f0-4bed-b78f-36c5070a5083.md) · *ft*
+- [FirstFT: Pressure grows on Fed to abandon guidance again](00ced180-c462-4a4b-8682-aa749444fe5c.md) · *ft*
 - [Correction: 30% Club](4cecac28-7716-4634-a44e-7f0b9b9632ba.md) · *ft*
+- [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](04d0bd60-91dc-448e-bb68-205dfa1bc592.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](06de5c97-97f3-48bb-a462-5cdf89386bdb.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](0ce03300-2e27-4c39-a330-2ad55981055c.md) · *ft*
+- [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](175d8298-97cf-4d90-a0be-418cb906b708.md) · *ft*
+- [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](1935f22a-29ed-4d7c-893d-e2ea62f6d982.md) · *ft*
+- [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](23974d6c-4cd9-4d17-b6d7-8625d632d5c1.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](313b369e-c08f-43c5-aeb6-bc6fb8709bd9.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](36d7a2e1-9ba7-465b-80da-dda99a28fca0.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](3e69a520-3a6a-4f8c-b7be-eec90cecb98f.md) · *ft*
+- [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](40bc173e-c0bf-4531-97b6-67e996ee83a8.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](510a85ce-89f7-4f83-ad44-eed01e6c31be.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](61f25af7-fab5-48df-ad4d-ff47cbf09006.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](6e7660c4-3c36-4e78-86c2-e7e205d96878.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](713681f7-e7bf-4228-8b68-d45db9b76dd8.md) · *ft*
+- [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](762fb432-5fc4-482c-9415-57ee3bb15061.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](7be33f22-5bed-4150-983e-e9f8cf74d925.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](80577a94-a708-4a9b-9b1c-a5ae57085098.md) · *ft*
+- [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](8fa3d70f-b864-4515-9686-034e53be0ae0.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](9fdf812e-bb21-47ba-b016-13c6669ec0ef.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](a473017b-0799-496d-89a9-329c90f02cc5.md) · *ft*
+- [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](a504f33d-1c69-4b91-b55d-c7fdcb543f46.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](ab9410b0-908a-4198-8eb2-9e3f682cc802.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](af72fc28-e646-4225-8567-a2520e51ca06.md) · *ft*
+- [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](afbadf68-d0ba-4a5b-b954-610a00891bae.md) · *ft*
+- [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](b2803131-bb04-49d6-87bf-0ef7558a8a6d.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](b45cf0b9-8956-4cdd-bdb5-861b9757b525.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](bb5f0e5b-496f-4454-872e-c9527e9ac129.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](bc9234d2-b7ce-4faf-b0d5-1d0e4d5fdc42.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](bdcb4414-0598-4325-a8ff-c88406d19e67.md) · *ft*
+- [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](c02931d9-7931-4f25-8ef3-76345ff7a632.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](c2c2df74-065c-4018-93e5-f6558d88d212.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](cb70e9ac-fcb9-43fe-bfce-77ce282d2dd8.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](cd1d3389-7005-4c79-a342-e05815fcdaf2.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](d9057a7c-9669-4cea-b2c1-9f7d6c2af4ca.md) · *ft*
 - [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](ddc9814a-25cd-4d3b-ad53-ca2b360fb4e5.md) · *ft*
+- [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](e4159fda-c753-419d-8b10-a55615524f95.md) · *ft*
+- [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](e71c60dd-4ede-4ac3-b2f3-9a7a284e69d6.md) · *ft*
+- [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](e76b110b-78a9-43ff-ae83-14cdbb2f103c.md) · *ft*
+- [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](e78ab5ec-e95a-4dd6-ac5d-555711871304.md) · *ft*
+- [Live news updates from July 14: Oil demand slides to 26-year low, Draghi’s resignation offer is rejected](fdd60ad9-2ba6-46de-b836-d910f836d5af.md) · *ft*
 - [FT Crossword: Number 17,146](45c9697c-ce46-4ce5-a36c-5e3dcca99594.md) · *ft*
 - [Letter: Defence assurances on stockholdings fall short](cad8f725-ac57-4d3a-8fac-e1ad0f18451d.md) · *ft*
 - [Four of Hong Kong’s best places for char siu](03967658-f1f5-479c-a225-68e3f668738c.md) · *ft*

@@ -1,0 +1,59 @@
+# 2022-08-12
+
+55 articles · [August 2022](../README.md)
+
+- [Letter: Politicians should heed voters’ population worries](e034d831-190a-48a1-ae25-c97a5eb64eca.md) · *ft*
+- [Singapore fund scheme lures investors as scrutiny of offshore tax havens grows](fee828ab-d3fd-4295-bc05-ff6d47dba2cf.md) · *ft*
+- [Luxury watch prices plummet on weak Chinese consumer confidence](3b6559e1-1659-40ea-b12d-0263da809191.md) · *ft*
+- [Letter: Is political donation hedge fund ‘deal of the century’?](20c274fa-171d-4ab3-931d-638f047637ba.md) · *ft*
+- [Letter: Saudi’s new city deserves brickbats FT dishes out](b320e885-a126-4edb-8448-3fed352de9d6.md) · *ft*
+- [Hosepipe ban to be introduced as heatwave causes drought](344eeb14-eacb-4dcf-a311-d1301ea66747.md) · *ft*
+- [With a bike, you can conquer countries and continents](b41d8fb6-e6c4-4aa7-b6be-fa38ee8ef7da.md) · *ft*
+- [Rapper Denzel Curry: ‘Yes, I am the best’](149c382b-b0ea-422c-8976-c0f21bd4c0ca.md) · *ft*
+- [Six key issues for expats returning to the UK](c954b857-ccc2-426b-9c2f-c2defde41df0.md) · *markets*
+- [Amazon’s A League of Their Own is a compellingly modern adaptation — review](6f7ab004-461a-404f-b6a0-0c957d514b3a.md) · *ft*
+- [Roar of the live music crowd drowns out stadium income from sport](919f6d82-38f5-4900-b20a-ded441ab680b.md) · *ft*
+- [The hottest swimwear — influenced by cold water sport](67826122-bef2-4f15-bc8f-86a69ccd2265.md) · *ft*
+- [Rhine’s low water level blights German industry](d6317b92-9c13-4f80-b5c8-de966adb6fcf.md) · *ft*
+- [House approves Biden’s flagship climate and tax package](51270cbf-c030-4fa5-a650-d43d7a551ce0.md) · *ft*
+- [HSBC feels the heat from its biggest shareholder](67a82191-58e8-40d2-8c7a-aa480f34cfbf.md) · *ft*
+- [The services inflation floor](f28523bd-8e1e-4cf5-95b4-407c1ff2b99b.md) · *unhedged* (markets, equities)
+- [China’s top chipmaker says geopolitical tension adds to industry ‘panic’](29da816b-77bb-4cdb-a5e3-54c80bb94c2a.md) · *technology*
+- [Trio SR9: Déjà Vu album review — stripped-back contemporary pop covers](36916f07-3629-4afc-b3ec-9173b71158bb.md) · *ft*
+- [Evgeny Kissin: The Salzburg Recital album review — clear and decisive](1d56a9b8-5206-4c01-a8a0-ce558a46a7a9.md) · *ft*
+- [Samsung heir Lee Jae-yong to win presidential pardon](ae44aa90-019c-4117-81da-ea4ed433e0af.md) · *technology*
+- [US stocks close higher to mark fourth straight week of gains](60b2bbc5-e2c3-45fd-89ca-9db0db24c531.md) · *markets* (equities)
+- [The gorgeous world of Oscar Ghiglia](5d0cb5b8-5874-400c-bfc0-424955edc14d.md) · *ft*
+- [The world’s greatest ice-cream stores](11a41f13-8f1e-412f-8168-3c17b5a6c2ae.md) · *ft*
+- [The Qantas chief who brought a new travel disruption term to Australian vernacular](ff2a9841-5892-4cad-9a41-600400801428.md) · *ft*
+- [Osees: A Foul Form album review — a brash fan letter to hardcore punk](2cae9362-94f1-4625-a714-9c4533350f36.md) · *ft*
+- [Colombia’s Petro pushes tax reform to fund ambitious social agenda](35d3eae3-5166-42f6-b0b0-a66c6c709116.md) · *ft*
+- [Flutter and 888 take revenue hit after safer gambling moves](ec7c003c-0d98-43a4-9cac-5f1f87df418d.md) · *ft*
+- [Is the UK housing market at a turning point?](1a6ea769-d4ec-4cff-8497-e7a398096039.md) · *ft*
+- [The postmodern garden of Througham Court in the Cotswolds](5a2cfcc8-7d7c-4f9c-b97e-7b173e54dfaa.md) · *ft*
+- [Punishment by Ferdinand von Schirach — the process of guilt](0942838e-5d48-4c08-8d8b-6fd18ca2866c.md) · *ft*
+- [The looming fight over net zero](6472dfe1-1c6f-49d9-98a4-6762d071ad64.md) · *markets*
+- [FT Weekend Quiz: C-SPAN, ‘EastEnders’ and ‘Beauty and the Beast’](eea255e6-77da-415a-9911-dc14dbe11344.md) · *ft*
+- [FT Weekend Magazine Crossword Number 602](df80f0a2-d0e0-4eb7-baed-b4f82d61b2f5.md) · *ft*
+- [Issey Miyake, fashion designer, 1938-2022](6b1d879c-610d-42d1-8b06-a31cdd06876d.md) · *ft*
+- [Gerhard Schröder sues German parliament for shutting down his office](9e247df5-9066-4fca-85e7-bf5f3aabb00b.md) · *ft*
+- [Drought declared across large parts of England](33cd656f-e813-4b09-b9ad-7599d76b40c3.md) · *ft*
+- [Boris Johnson admits UK’s cost of living support is not enough](e133beed-32fa-4d3b-9248-b28cf7809cd7.md) · *ft*
+- [Barcelona races to comply with Spain’s football league financial rules](7329e899-fc58-4617-9d17-e27640db05a5.md) · *ft*
+- [Farmers fight to save stunted crops in record UK heat](2ed52263-9269-40ee-853b-11dd54d043a6.md) · *ft*
+- [GSK/Sanofi: Zantac tussle may be long and painful, precedents show](d9c1925c-682b-449b-b5b1-7d8f971283e4.md) · *lex*
+- [We bought Hugh Hendry’s £81 hat and can confirm: it’s a hat](ba912e9d-d085-4955-a700-f961de017a2e.md) · *alphaville*
+- [German nuclear operators push on with shutdowns despite rethink](0257588e-0ebe-4696-8c4e-77f0a192b616.md) · *ft*
+- [Flutter: bookie must capitalise on US success to override heavy UK going](0ded3401-f84e-433d-9fc4-eab3181b1f78.md) · *lex*
+- [Norse aims to crack challenge of low-cost transatlantic travel](7d8bfa7f-b911-4207-9df1-4ecbfe6091df.md) · *ft*
+- [Russia rebuffs calls to allow access to Ukraine nuclear plant](2c4c917d-1cb9-4689-9795-f0673b89e827.md) · *ft*
+- [Taiwan greets Chinese military intimidation with parties rather than panic](6daf911e-0adb-428a-8c12-74fa02628492.md) · *ft*
+- [Debt defaults start to loom more over markets](1a9b97c1-082d-4b85-ba11-622b63503a78.md) · *markets*
+- [Letter: If Russell was a pathfinder, Kareem is a 6-lane highway](79866906-de94-4e34-a6b7-e332b104d47b.md) · *ft*
+- [Letter: Imagine China welcoming Pelosi, with no loss of face](65f3e69a-0238-41ca-9143-0b61ed1c4c91.md) · *ft*
+- [Letter: UK’s new PM must stick with the established order](d7c3fe54-4fb5-4f20-9757-82f709374aeb.md) · *ft*
+- [Letter: The Parthenon Marbles belong under Attican skies](303f4fa4-c647-4691-bf35-c649fdd4f695.md) · *ft*
+- [Letter: America’s malls can plant trees to help the climate](e3a1279a-0fd4-4ed9-a1b5-51b71e6d1402.md) · *ft*
+- [Volvo dips in to Europe’s ‘seized up’ bond markets](43b3d530-30ae-43b2-9701-b34ff05ac44c.md) · *markets*
+- [Why the urban rebirth surprised the media](08d5c706-82d7-47b1-a5e8-28c0e38511b1.md) · *ft*
+- [FT Crossword: Polymath number 1191](e02f57a9-b21f-46a7-81e6-95c75d4a77df.md) · *ft*

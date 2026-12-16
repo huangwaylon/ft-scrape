@@ -1,6 +1,6 @@
 # 2022-06-05
 
-72 articles · [June 2022](../README.md)
+74 articles · [June 2022](../README.md)
 
 - [China’s international school sector threatened by Covid and crackdown](2ae60e40-2c95-47ad-9c97-47ef643fad80.md) · *ft*
 - [Cassandra Ellis sets the tone](f6c9961c-9795-4c07-a2fd-7fb152d97a5e.md) · *ft*
@@ -20,6 +20,7 @@
 - [Rumours that Xi Jinping is losing his grip on power are greatly exaggerated](5e14bfb2-f0a9-4259-9d4c-a1b0ff607560.md) · *ft*
 - [‘The people are heroic’: Ukrainian fights for her homeland in Congress](a3ca9de9-c360-4e9e-89d2-83b116d90fcd.md) · *ft*
 - [US sparks bickering over guest list to Summit of Americas](afd67e97-485c-4ac3-881b-73e8fce07bf1.md) · *ft*
+- [The cost of complexity in supply chains](ff96f6f9-2c53-4e55-8a54-75a5c67e0d19.md) · *ft*
 - [Ukraine hits back at Macron’s warning against ‘humiliating’ Putin](ebc3717e-65cc-43da-87fa-f67f37baf3b7.md) · *ft*
 - [US Treasury takes aim at World Bank over climate change inaction](57963fee-ad5c-47af-a125-79db9cba06fd.md) · *ft*
 - [AstraZeneca-Daiichi drug sharply raises breast cancer survival rate, trial shows](9a9a3650-4e5b-4dcb-aeb7-1aa8533fd6d5.md) · *ft*
@@ -52,6 +53,7 @@
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](6b1d5372-36bf-42c2-ac79-4d5d89bcdafc.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](6f1eb9dd-28b6-4093-a858-ae902c79e9e5.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](715340a8-fbe2-47fa-a282-7efd2033ba20.md) · *ft*
+- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](7e7d59c8-ab48-435f-8b24-f226a95478f2.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](86a46eee-61b7-45d5-bd61-fd1a24d54bb7.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](94f71f9b-3ada-49f8-a953-548f5e98db22.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](ad941fa0-58fd-4ba0-80d8-5644b08524b3.md) · *ft*

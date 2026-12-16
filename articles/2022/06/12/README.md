@@ -1,6 +1,6 @@
 # 2022-06-12
 
-100 articles · [June 2022](../README.md)
+101 articles · [June 2022](../README.md)
 
 - [Five small hotels with outsize style](0435c90a-a9f6-4957-9997-f24c70131e1c.md) · *ft*
 - [How Xi Jinping is reshaping China’s capital markets](d5b81ea0-5955-414c-b2eb-886dfed4dffe.md) · *markets* (equities)
@@ -48,6 +48,7 @@
 - [UK regulator puts Credit Suisse on watchlist after scandals](442f0e26-05c7-4464-8b85-52af3f14199e.md) · *markets*
 - [Google agrees $118mn settlement over claim it underpaid women](20be9187-fc4d-488a-83a4-ca0d4c893e39.md) · *technology*
 - [European pension funds attack Toyota for not going ‘all in’ on electric cars](dfb0b5c9-4c74-4d67-995d-83556980b7c3.md) · *ft*
+- [FirstFT: Economists warn US set for recession](f97cc441-fdd8-410f-83b8-f4b079dc5258.md) · *ft*
 - [Disappearance of China’s online sales king is blow to Alibaba](469aa407-9f0e-48a8-8f21-1e78267b3d92.md) · *ft*
 - [Correction: Gerald Ratner](d8cc82bd-26ea-4e3e-b6f8-8ffe771c3b30.md) · *ft*
 - [Economics class: Boris Johnson makes boosting economic growth his top priority](5a543a5c-5a78-49ca-b9b2-a69be346f0aa.md) · *ft*

@@ -1,39 +1,140 @@
 # 2022-07-21
 
-35 articles · [July 2022](../README.md)
+136 articles · [July 2022](../README.md)
 
+- [Why ending favouritism is the key to building a diverse workforce](535f7e8c-5ad3-4cf3-b127-2d5fecdb8004.md) · *ft*
+- [Cooling on net zero isn’t good for business](7b50c081-9027-4e88-b31b-4dc6220a499a.md) · *ft*
+- [Donald Trump’s fundraising slows as Republican donors eye alternatives for 2024](68c9b939-d616-4e23-97fb-6851af63888b.md) · *ft*
+- [Can Turkey help end the Ukraine grain crisis?](bc7ca23e-5e29-4526-a31e-7105229e44f0.md) · *ft*
+- [The big collateral call facing UK pension funds](83927688-e0d1-4934-8d91-e279da6d6b6c.md) · *markets* (equities)
 - [Raytheon chief says Ukraine war will change west’s weapon-buying priorities](44be1176-4fd9-4a15-bbd8-1f4dbd74fb3f.md) · *technology*
+- [Shell boss van Beurden: ‘Supply needs to adjust but to less demand’](fe3247bf-8868-49fb-9b7d-5869f59e2bef.md) · *markets*
+- [Donald Trump was glued to Fox News as January 6 riot unfolded, committee hears](d7788f29-7278-4a22-8507-6c82a2d7d99f.md) · *ft*
+- [BT Sport and Sky Sports consulted on freelance pay rates, suggests email](3b66fac2-5cb6-4228-9510-d4585a916034.md) · *ft*
+- [China reckons with its first overseas debt crisis](ccbe2b80-0c3e-4d58-a182-8728b443df9a.md) · *ft*
+- [Would you buy your skincare from a members’ club?](66f701a2-ac8b-4d38-be30-3c77ced36d09.md) · *ft*
 - [Positive feedback: the science of criticism that actually works](a681ac3c-73b8-459b-843c-0d796f15020e.md) · *ft*
+- [BMG to spend up to $1bn on music rights this year as others pull back](8a38a310-45bf-44c1-9361-f08710027976.md) · *ft*
+- [What happened to growing old disgracefully?](1f20870d-7b00-4cf0-833a-f4581a11849c.md) · *technology*
+- [The man engineering a once-in-a-generation break-up](298fb35f-a25a-4511-b324-4adb761acf47.md) · *ft*
+- [Pensions — a Roman legacy needing reform](51c06df6-bb80-4a1d-bc61-614903ee44f6.md) · *ft*
+- [Global market tumult slows growth in ETF industry](538aa64b-089b-4e2d-aff3-2279766e9e28.md) · *markets*
+- [Are you due a share of £50bn of lost assets?](e3e91313-fc53-495b-9281-0e80096c0a4b.md) · *ft*
+- [How the EU is helping preserve Ukrainian culture during the war](3b7a497f-80ac-4ae0-ac82-ad195213d0ad.md) · *ft*
 - [Confidence in HMRC slumps with depleted service levels](5039cf5f-5cb5-44f6-8553-25441824961f.md) · *ft*
+- [KPMG to rerun election of UAE boss after governance complaints](70e76e6b-3e6f-468a-a7e8-00e91f377738.md) · *ft*
 - [Back in the USSR: the best new political thrillers to read now](08c97ba5-60de-44b2-87c0-a0b30f57628c.md) · *ft*
 - [Tesla shines despite production disruptions](671f8be0-9fa2-44a0-a8b0-c22f55542453.md) · *ft*
+- [Tesla shines despite production disruptions](b4374304-6d23-4d36-8618-fe55a5023452.md) · *ft*
+- [How is the jet stream connected to simultaneous heatwaves across the globe?](bb9ecca3-c914-489d-af7d-06df6010d1ea.md) · *ft*
+- [Why EU’s winter gas plans face an uphill struggle](4b8f1032-58c5-466a-ab54-a5fa3520f413.md) · *ft*
+- [Value stocks are ready for their moment](e3fb3c34-b982-4827-9762-f5b9a8d33dc5.md) · *unhedged* (markets, equities)
+- [New Chelsea FC owners raise £800mn of debt to reshape club](430147b0-4792-41ef-9119-528117abcc53.md) · *ft*
 - [Didi fined over $1bn by Beijing for ‘vile’ breaches of data laws](a7f0ac8a-ba8a-495b-9981-b784e7b9cd8f.md) · *technology*
 - [Russia resumes partial gas flows to Europe through Nord Stream 1](914f61fd-da0e-4e7a-9cbb-5fc4096bbff6.md) · *markets*
 - [Shares in Martin Sorrell’s S4 Capital halve after profit warning](28ff7164-d191-44db-a157-5b8c0f4a699e.md) · *ft*
+- [Frasers Group forecasts profits to jump by up to 45%](fea37d95-7280-4b42-969f-18c4e179f33a.md) · *ft*
+- [Marks and Spencer finance chief to depart retailer and join Primark owner ABF](e6c23a25-dc93-45f3-9f4b-4f50240eff8e.md) · *ft*
 - [Further reading](46c3f3b5-64ff-4cb3-a9d1-08c22bbd5c0c.md) · *alphaville*
+- [Russia threatens to cut gas supplies to western Europe](ded6b9ad-9a59-402c-b43c-96ca9db18263.md) · *ft*
+- [Roche’s chief executive to step down and become chair](d8daa050-1249-49e8-86ff-68a76da93143.md) · *ft*
 - [Italy president calls snap elections after Draghi quits as PM](800d1dc1-7d26-41d2-b5ca-3a4850e95b98.md) · *ft*
+- [Italian bonds sell off after Draghi resigns and ECB boosts rates](78a0a6eb-f325-4527-9652-3203db4bfe16.md) · *markets* (equities)
 - [Is it too late for Rishi Sunak to win over Tory members?](c685839d-3a84-4acb-8dc1-8757a78d02ec.md) · *ft*
 - [Liz Truss attacks Rishi Sunak’s economic record in bruising fight to be PM](b6949a14-df18-4821-b556-68a9ffdc8fff.md) · *ft*
+- [Starling Bank turns a profit on mortgage loan growth](b7aabc11-3ee3-496e-b357-84773b1061f0.md) · *markets*
+- [Italy loses Mario Draghi at perilous moment](3e051b35-7752-4f84-9a2d-786c804a92fc.md) · *ft*
 - [Reasons to think differently about inflation](bc369172-328c-483c-947d-6ccf8fced23a.md) · *ft*
+- [Exiles by William Atkins — crime and banishment](208bcd9f-928e-475b-bc90-02d7dbb39a1d.md) · *ft*
+- [Why Swedes get better jobs than Lithuanians](2e75c837-c92b-4f2c-b891-8bbb1041553b.md) · *ft*
+- [At The Bell Inn, Tim Hayward faces his fears: liver and Oxfordshire](a45e47b9-e9bc-4da2-ae28-d570bf0d349d.md) · *ft*
 - [Big Tech signs up to Indonesia's strict content law](6f9eebf5-6025-44b6-8815-9e0ee4096726.md) · *technology*
+- [Broker IG reports record revenue after strong US growth](bea9cb52-0b1e-468b-a40a-cca5702decf0.md) · *markets*
+- [Heat stress disproportionately kills black New Yorkers](7766a0b5-8fb0-4b78-88e9-19df639a9269.md) · *ft*
+- [Blackstone reports surging inflows but warns of economic slowdown](9d67699d-0fa7-4308-8157-192176cfe664.md) · *markets*
+- [New rules are needed for a diminished UK economy](20129a92-45c3-4518-80b6-63d39c6b4aae.md) · *ft*
+- [Hydrogen start-up Tree Energy secures €65mn in latest funding round](e0b366d6-5dbe-41eb-96f7-e49c24f9a2c4.md) · *ft*
+- [Former Fortis banker arrested in Mallorca over ‘cum-ex’ tax scandal](3af7fa6a-b1e1-41a6-b9fc-c72afa9020e4.md) · *ft*
+- [Robotaxis/Baidu: driverless cars are the future in China](ced77258-936e-42a0-b3d9-e916273ba671.md) · *lex* (technology)
+- [ECB raises rates for first time in more than a decade](42b002c0-434e-4688-bdb7-33e0a7c2323f.md) · *markets*
+- [Iraq accuses Turkey of killing eight in Kurdistan resort artillery attack](4e337611-89cf-49df-af1e-94cff08326fb.md) · *ft*
 - [The Bewitching by Jill Dawson — cancel culture](5d1694f5-fe07-4b87-9742-976916ec167b.md) · *ft*
+- [Marcus Miller adds something new to Miles Davis classics in seductive show](23c93f07-bfb6-4a32-a21d-6010dbfa2b29.md) · *ft*
+- [Amazon to acquire One Medical for $3.9bn](e81b6b94-8c95-44ff-9012-cf20b2073e4b.md) · *technology*
+- [Who really deserves a pay rise in the cost of living crisis?](38378af9-6f55-4bde-8c04-d13ee35cac07.md) · *ft*
+- [Pfizer and Flynn fined £70mn by UK regulator for epilepsy drug price rises](d2cd064d-55b2-484d-ab2c-d9a2f29bfc75.md) · *ft*
 - [S4 Capital: shares nosedive as rising overheads weigh heavily](64e1814f-a0aa-423d-81ba-fe88a1f3eeb0.md) · *lex*
+- [Chronic illness makes UK workforce the sickest in developed world](c333a6d8-0a56-488c-aeb8-eeb1c05a34d2.md) · *ft*
 - [Asset management: higher rates and volatile markets pile on the pressure](a9b86e5e-21d8-468b-b913-8092710380f8.md) · *markets* (equities, lex)
+- [Joe Biden has contracted Covid, White House says](23f11861-a9ea-4606-b74f-1d4f7118d4e1.md) · *ft*
 - [Housebuilders criticise plans to boost supply in polluted areas of England](5eb87f68-e9f9-4ac4-9bef-dbbde1ef5aea.md) · *ft*
 - [UK regulators warn airlines over ‘serious problems’ ahead of summer peak](35fe0792-1f8b-4a54-89cc-513321028c48.md) · *ft*
+- [EU lawmaker calls for ban on ‘payment for order flow’](2b4c8493-5264-435d-9fb8-8f1c6141c329.md) · *markets*
 - [Home buyers return to the Costa Smeralda](47d4fbca-bbab-43fc-9b76-795b27abf7ab.md) · *ft*
+- [Conservative leadership candidates should return to reality](91ae57f3-f571-40c9-a0c2-c06f44a39642.md) · *ft-view*
 - [Help wanted to prop up UK economy](768ff2e7-578d-4d32-aa76-4cf0102a0049.md) · *alphaville*
+- [Where the Crawdads Sing film review — marshland murder novel gets muddy adaptation](51c79636-15fc-427d-82d8-4f0bb2a4a06f.md) · *ft*
+- [Notre-Dame on Fire film review — tragedy meets farce in dramatised disaster](e9af7be0-50e7-4915-975b-c4c240c9bbe1.md) · *ft*
+- [She Will, film review — star turn from Alice Krige in stylised horror](31e5fe96-709b-4e33-ac08-405c37c0d202.md) · *ft*
+- [We Are Russia film review — furious documentary about the lost hope for a new president](5650bca6-92ba-40f1-8ebf-92bc3f25b79b.md) · *ft*
+- [Sam Fender at Finsbury Park — boisterous and joyfully defiant](3ec53534-f8f0-4dd1-a368-3487daaeb02d.md) · *ft*
+- [The semiconductor chip pendulum is slowly swinging west](1dd8a704-9412-4f6c-a7c2-80ab171b026d.md) · *gillian-tett* (technology)
 - [Who are the Tory party members picking the next UK prime minister?](1454fe21-5b2e-459c-966c-65fd48d52f8f.md) · *ft*
 - [South Africa announces biggest interest rate rise in nearly 20 years](97c4c938-854a-4130-b866-9a14383c1150.md) · *ft*
+- [The ECB reminds everyone who really has the authority](3f1e6cb3-1a63-412e-bb1f-a8624760fd86.md) · *markets*
+- [US charges former Coinbase employee with insider trading](b1687d9d-22f2-43bd-8a0a-8dc40b6930ab.md) · *markets*
+- [Hungary sends foreign minister to Moscow to ask Russia for more gas](bc68bae2-dbac-4e0c-a424-531258c094e6.md) · *ft*
+- [No 10 accused of ‘reheating’ deals for cost of living campaign](78b9dd92-f98a-4c2d-85f0-51e8fbbe2f1b.md) · *ft*
 - [Big tech hits the pause button on hiring](9e0185eb-66d9-4686-afe2-e7b1d12b4920.md) · *technology*
+- [Tata threatens to close Port Talbot steelworks without £1.5bn of aid](d4ff1619-bff6-44c8-8d56-78078bf0df5b.md) · *markets*
+- [First use of UK law to ban foreign deal marks ‘stark’ trend, warns ex-minister](dee8c799-0bbb-4869-96c2-4a733e72bd83.md) · *technology*
+- [SFO head criticised for failings that denied defendant fair trial](1703c733-044b-4992-9e42-bd2c8d22db2d.md) · *ft*
+- [Ukraine and Russia poised for deal to release millions of tonnes of grain](3060a049-6a84-4c89-9a7e-4d5e04135b17.md) · *ft*
+- [The SEC decides some alt-coins are securities](32e7ab66-d2dc-47bd-9e1d-ae397d7fe969.md) · *alphaville* (markets)
+- [Ukraine war spurs LNG demand in Japan despite fossil fuel activism](963434aa-1353-4233-81db-47ee538f7969.md) · *markets*
+- [Japanese carmakers race to champion ‘green’ combustion engines](f33ed471-158f-48b0-bdf2-a0c67c516456.md) · *ft*
+- [Drugmaker Eisai secures ESG money by linking investments to value](481d4e1a-49f0-41bc-84f8-5300409e2ffd.md) · *markets*
+- [Japan’s nuclear restart debate fires up as power crunch bites](157854a8-964e-4bd4-82fd-10af8c1f2522.md) · *ft*
+- [Renewables in the mix for Japan’s financing of African development](8d45359a-99c1-4304-8d0e-2306dedf1b9e.md) · *ft*
+- [Japan faces scrutiny over details of $1.1tn climate plan](c45e032e-1920-47a9-bdd4-5ee81e1e3743.md) · *ft*
+- [Pandemic piques employee interest in Japan’s social enterprises](8d0dbb48-f166-478b-b663-695e8d33711a.md) · *ft*
+- [Fish farms innovate to meet Japan’s demand for bluefin tuna](b49b58f8-af43-4cdc-a360-c97e17fdf084.md) · *ft*
 - [FirstFT: Donald Trump was glued to Fox News as January 6 riot unfolded](ae47e692-de7c-4263-9184-957b3058946b.md) · *gillian-tett*
+- [Barcelona seals further €300mn from US group Sixth Street](31c59273-d04c-428a-80a5-d11c4c75a484.md) · *ft*
+- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](0705f6dc-2164-4c0d-8643-6c379565f815.md) · *ft*
+- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](0fcbadc4-a1d2-4e20-a9a7-faa751afa612.md) · *ft*
 - [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](2b52b57e-4434-493f-a6e4-fbe64b8bc0b6.md) · *ft*
+- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](36b6551d-45c5-4358-bc25-95690f2367a2.md) · *ft*
 - [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](3d17fe11-9f47-4a01-b59f-0750751628b0.md) · *ft*
+- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](3f6da92d-0b10-4d16-9e5d-7936da6bd94c.md) · *ft*
+- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](4b4598dc-74e4-42c7-9888-4325ac6a7733.md) · *ft*
+- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](53f126f0-84b1-4a98-b105-2639e80e2a07.md) · *ft*
 - [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](5486edbe-e566-4a58-a70c-40c9d2c1bf4c.md) · *ft*
 - [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](55e87058-4cc2-45c4-bc4e-c958c308c451.md) · *ft*
+- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](55fdd9e4-47c6-4ed2-bfea-5f48e9877682.md) · *ft*
+- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](5a6279f0-cf41-43a2-9411-1950f7b525b5.md) · *ft*
+- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](5cdea1f6-df4f-402b-bd00-d152e1f97e64.md) · *ft*
 - [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](68dacbbd-0a34-49c7-9dee-64e623454eb7.md) · *ft*
+- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](6ce470d2-ed0b-427e-98c0-afc9ba3363d3.md) · *ft*
+- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](7250eead-8485-456b-8271-cfb5b86c1eb4.md) · *ft*
+- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](77f7dccb-0579-4bd9-9645-f1e07058f2ad.md) · *ft*
+- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](8333213d-294b-4d7b-9b5c-e533cfff4bc2.md) · *ft*
+- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](8cfb016a-b260-46c9-8137-373b11acc7ef.md) · *ft*
 - [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](8d92d668-960a-4f73-a5bb-c3475f3ff9ee.md) · *ft*
 - [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](91b9e00e-67b3-46b8-b7ef-9a69ff2564bd.md) · *ft*
+- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](949a1d48-15f7-4662-ac45-d74f489cab26.md) · *ft*
+- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](a06dc29b-c9b6-45e6-8033-a26ad65bab74.md) · *ft*
+- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](b14be107-7445-4bc3-a491-a5f0c4962e79.md) · *ft*
+- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](c4f1a9d7-e73e-4fdb-a5ab-eb3ba8088843.md) · *ft*
+- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](c87dd73b-d6de-4fc8-a6ce-b68c9d5e90f4.md) · *ft*
+- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](cc25abf0-01ca-4cd6-a196-bf05e591d2fd.md) · *ft*
 - [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](dbebac9c-b867-45f7-9fcf-47b8a0746f24.md) · *ft*
+- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](e71dd6d5-dac8-4c54-960b-dd137d2e568e.md) · *ft*
+- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](ec9cc924-73ea-4802-b853-2521c7af9632.md) · *ft*
+- [Live news updates from July 22: Russia and Ukraine sign grain deal, Volkswagen ousts CEO Diess](effab6f8-6d54-4cdf-b698-dbde7c9d7e94.md) · *ft*
 - [Letter: It’s right party activists pick Johnson’s successor](1718d89f-4f4f-476b-bea5-d1f5b4768570.md) · *ft*
+- [Letter: Don’t throw the baby out with the bathwater](29affd6c-2ea2-4774-9bc9-e4b02bb89acf.md) · *ft*
+- [FT Crossword: Number 17,153](b356104d-5d27-4a41-a5a0-833d7d1465cb.md) · *ft*
 - [Letter: Thatcher’s acronyms seem ready-made for new leader](15b405d2-9fd7-482f-bbdb-41e55979d34d.md) · *ft*
+- [Experts cast doubts over UK’s first rare earths processing site](1ccd480b-4926-45ca-b70a-bd8ba3058d10.md) · *markets*
+- [EDF pushes UK government to alter Hinkley Point C penalty clauses](cb715de2-1c95-4a13-8b48-33717b1dcc44.md) · *ft*

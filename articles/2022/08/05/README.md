@@ -1,0 +1,47 @@
+# 2022-08-05
+
+43 articles · [August 2022](../README.md)
+
+- [Didi fears further retribution from China’s regulators](5396f19c-af43-4f8f-8849-26a8218ac9fb.md) · *technology*
+- [Kyrsten Sinema backs Joe Biden’s flagship climate, health and tax bill](a793ffb3-058e-44fd-8f99-f50eb10c3fff.md) · *ft*
+- [An inflation wheeze is dialling up sales for telecoms providers](eb9a1474-158d-4881-badc-c9f872fcd6ee.md) · *ft*
+- [Economists must get more in touch with our feelings](598c905e-c1ab-4dbd-9d04-3980b556fec2.md) · *ft*
+- [Wildfires destroy almost all forest carbon offsets in 100-year reserve, study says](d54d5526-6f56-4c01-8207-7fa7e532fa09.md) · *ft*
+- [Paying a heavy price for central banks’ money creation](5972f96e-ee78-46a8-8fac-dd21e5c475b7.md) · *markets*
+- [Ukraine calls for Black Sea grain deal to extend to other products](f1cdce9c-3c14-4300-bb64-473b6ab5a900.md) · *ft*
+- [Market rally delivers hard lessons for fund managers](996c3b02-f899-4c28-b670-82d46ad18746.md) · *markets* (equities)
+- [Bill Russell, basketball star and activist, 1934-2022](afc21d8f-a56d-42b5-b495-7ad7178581b6.md) · *ft*
+- [New US unemployment claims hit six-month high](98f48b95-f702-4266-a01d-afe1107810cc.md) · *ft*
+- [Losers can keep losing](ed31966d-bc5e-416c-b36c-b04cce5945d9.md) · *unhedged* (markets, equities)
+- [Kobo Town: Carnival of the Ghosts review — calypso music with existential themes](6f49ce4a-be23-40e4-a5b3-6f9e107a9b06.md) · *ft*
+- [US government bonds tumble after hot jobs report](010544f6-95ba-4d42-8c99-4556b1590816.md) · *markets* (equities)
+- [Bleak forecasts could spell early election this year](92ea55f6-ff79-479c-9a72-a78f096cb6af.md) · *ft*
+- [Bank of England governor defends mandate and vows to tame inflation](746de37c-4ef8-4605-a1d4-06ec90f408b2.md) · *ft*
+- [Pimco hit by €29bn outflows as bond market turns](ba164993-53f0-456f-9a8d-dd45742b4677.md) · *markets*
+- [Eden by Jim Crace — what happened after Adam and Eve](ef5f8113-0692-4939-83f0-97bf315fdd63.md) · *ft*
+- [The best plants to grow as summer wanes](af0f6418-879b-46b9-8249-b4c0d55e05e3.md) · *ft*
+- [The Tory leadership race keeps on giving](bb91d8df-a469-47ba-b3c5-41cfb0e16ed8.md) · *ft*
+- [Telluria by Vladimir Sorokin — the past as future](127537b9-80d5-4406-ac11-522a5eb1f4c1.md) · *ft*
+- [Milk Teeth — a rare, raw story of desire and self-destruction](f1cc5885-766d-4efb-95cd-136dd4b610e8.md) · *ft*
+- [UK regulator fines Christopher Gent £80,000 for disclosing inside information](90c53e15-5455-40b6-83cc-fbfe2a28b78c.md) · *ft*
+- [‘Grotesque greed’ — but are energy windfall taxes the answer?](47d55d0e-a967-46ed-b26b-578fb2d87dd5.md) · *markets*
+- [Nazanin Zaghari-Ratcliffe: ‘I don’t know how I survived’](ca2e1e3b-06ab-46bf-9666-dcaada73f6a1.md) · *ft*
+- [Britain must take this chance to make wellbeing a priority again](7388fe9d-6cc1-4223-ae04-fc7ae4cf56a5.md) · *ft*
+- [As top executives flee Silicon Valley, Meta becomes truly virtual](ebbd1353-ea16-4d51-8bff-603f46d59ca1.md) · *technology*
+- [The Lex Newsletter: the prang’s the thang](f6183767-271b-45fe-b2a2-4e6f40ce1302.md) · *lex*
+- [Are you a UK expat thinking of returning home?](28488d12-c4f2-4c4c-be26-e491a1ee37ff.md) · *ft*
+- [Bank of England: Trussonomics could be costly for investors](06cce86b-7f6f-40e8-befd-896efdba7b4c.md) · *lex*
+- [Chris Gent fined £80,000 for trying his best](9d1351e0-e083-4e7a-844b-f20c99b94bcf.md) · *alphaville*
+- [Investors’ Chronicle: Domino’s Pizza, Travis Perkins, Direct Line](20a7705c-4929-4bf9-960b-8299f5ccec8f.md) · *ft*
+- [Directors’ Deals: Harbour Energy key shareholder cuts stake](08431255-1ecf-4d12-a39a-f93bd165102b.md) · *markets*
+- [Tory donor charged in Puerto Rico bribery scheme](7144a19a-0d8a-4b11-9981-46b7cda3c1df.md) · *ft*
+- [Hot US labour data fuel rate rise expectations](1ab6589f-ff07-495e-ae12-23476de54652.md) · *ft*
+- [‘Russification’ erodes Ukraine’s sovereignty in occupied Kherson](f7712aab-ae01-46ba-b64d-cb8ab093b9e5.md) · *ft*
+- [Pfizer in talks to buy Global Blood Therapeutics for roughly $5bn](fda3e824-5db0-4782-92ce-b98777a5aa68.md) · *ft*
+- [World’s biggest fine wine trader toasts rising sales as consumers seek to hedge against inflation](99fd5338-44ef-49dc-b8bc-c8c5710e1c8d.md) · *ft*
+- [Letter: Singapore is not alone in capital punishment laws](417d033e-a934-4b4c-ab74-904b4543e6e4.md) · *ft*
+- [Letter: Recipe book sheds more light on Nazi-era theft](4e6c244d-2d74-460d-a17e-b12328bfbcdd.md) · *ft*
+- [Letter: Why Aristotle would have turned his nose up](ddc0a912-f11a-48cd-93c9-e9f975f75108.md) · *ft*
+- [Letter: Korea may have a bigger problem than Japan on church vs state](4e8f303e-48ea-44c1-8158-ffadd5520083.md) · *ft*
+- [Big US job gains give Fed ‘a lot more work to do’ on taming inflation](1455576f-d461-4e90-8b1d-b0eedb2c857d.md) · *ft*
+- [FT Crossword: Number 17,166](7ece2bad-90cc-4828-89c7-647be9ae160a.md) · *ft*

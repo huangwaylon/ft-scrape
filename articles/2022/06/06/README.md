@@ -1,6 +1,6 @@
 # 2022-06-06
 
-122 articles · [June 2022](../README.md)
+136 articles · [June 2022](../README.md)
 
 - [Letter: Disruption — the world’s looming existential threat](6e5c867d-1b66-40ff-a4ce-db57be950e16.md) · *martin-wolf*
 - [South Korean steelmaker warns green push will benefit China and India](714208c6-32f4-4973-a398-6a730d54d59e.md) · *markets*
@@ -15,16 +15,20 @@
 - [US investors rebel against high executive pay](a7674cca-1cfb-419f-af5f-b05bbb5b2644.md) · *markets*
 - [How to be a good middle manager](fbbe93d7-12e6-4e27-abc7-7b19e5ac9f15.md) · *ft*
 - [Caw blimey! Behind the wheel of a legendary Gullwing](f8ecf1fc-f93f-4992-aba0-9ec025607309.md) · *ft*
+- [Letter: Small-town America rolls out carpet for army cadets](9338b77b-7b2b-4524-89e8-f31b28064111.md) · *ft*
 - [Letter: Inflation, oil price and why US must return to JCPOA](eeb1cc9d-293f-4711-a9f7-c8fa85492b11.md) · *ft*
 - [Letter: The four steps that clear a political path to EU banking union](3bf203f8-37bb-4e08-8198-aab0d7d31c4d.md) · *ft*
 - [Slow Burn review — podcast exploring flashpoints in history turns to abortion](18942132-72fc-4464-89b4-b6c79b6fad1a.md) · *ft*
 - [How ESG investing came to a reckoning](5ec1dfcf-eea3-42af-aea2-19d739ef8a55.md) · *markets*
 - [The 7.03 to fly fishing heaven](07fbb794-8e68-4063-a4aa-62954689c811.md) · *ft*
+- [Head of US property group Greystar shrugs off UK economy worries](7e8041c5-b154-44ee-8041-78f2a9f8cfcc.md) · *ft*
 - [UK ready to abandon EU’s €95bn science fund in Brexit dispute](f84e270c-08d7-42b2-881a-173a50fcd56c.md) · *ft*
 - [Singer George Ezra: ‘I am aware of who I am in the public eye’](4f27d908-a65f-4c96-a114-d559312c4cac.md) · *ft*
 - [There is another act to come in this market drama](53c7a5a4-e183-493c-8d62-be0c79123f24.md) · *markets* (equities)
+- [Big Tech pulls out all the stops to halt ‘self-preferencing’ antitrust bill](8c64e651-c073-449e-bc6b-ca55ed7165ca.md) · *technology*
 - [Mind the transatlantic bond gap](e6a0ffe1-edfb-461c-be52-d59dfa9977b9.md) · *markets*
 - [LNG revolution: Germany’s plan to wean itself off Russian gas takes shape](6c6352c3-cb60-48e5-aa5e-7cf02328f544.md) · *markets*
+- [Fuel shortages across Africa hit motorists, airlines and radio stations](5f5e1550-f750-4ca6-8c10-873e3372d73e.md) · *markets*
 - [Passive fund ownership of US stocks overtakes active for first time](27b5e047-5080-4ebb-b02a-0bf4a3b9bc08.md) · *markets* (equities)
 - [ECB to firm up plans to ward off bond market stress](e14d4cba-10a4-49f5-a4f2-dd14b65f5dd2.md) · *markets*
 - [The war on ‘woke’ capitalism](f4b5aced-388d-4442-bf0c-3c1a30c29289.md) · *ft*
@@ -51,12 +55,17 @@
 - [France gets its way, thanks to Brexit](56a8357d-1985-4077-9fba-adfe6c237911.md) · *ft*
 - [Sweden must not bow to Turkey over Nato bid, Kurdish-born MP warns](c97ee60b-15d6-4b80-85dd-8d092573b72d.md) · *ft*
 - [The royals choose pared back outfits for the jubilee pageantry](b51de9e3-110d-4d82-a7e2-b7a146e879a2.md) · *ft*
+- [Gohar World x Gucci Vault – chic tableware for every day](92bf1809-a1c6-41dd-8b68-de7f1ef3a270.md) · *ft*
 - [M&C Saatchi ejects top shareholder from board after agreeing deal](7dd62632-1f27-440c-930b-b7dbdd77107c.md) · *ft*
 - [Ukraine in ‘very difficult’ fight after Russia’s Donbas advance, says top security official](cf4ebab0-419b-4533-aa3f-589120e2b8cc.md) · *ft*
 - [A defeat for Boris Johnson could test Britain’s unwritten constitution](56f74dc1-9c4e-4bf5-8694-7c84142a658b.md) · *ft*
+- [Elon Musk threatens to abandon $44bn Twitter takeover](85436ff9-2c06-45be-bb4f-ac195b043d8a.md) · *technology*
+- [Canadian pension fund makes $2.5bn bet on Dubai Ports](8ef776b3-825d-434e-9a00-b56270228f28.md) · *ft*
 - [Fashion brands fail to tackle waste and unfair pay, says industry report](39847318-ab6c-45f2-80b1-e1ea384f3596.md) · *ft*
 - [Garsington Opera is on a roll with an atmospheric Orfeo — review](40011a8e-67db-4b64-85d6-5e85fd768f66.md) · *ft*
 - [The Siege of Loyalty House by Jessie Childs — a most uncivil war](f534da7d-30a2-417b-be68-7f4ca3e8b77d.md) · *ft*
+- [Gulf states condemn India’s ruling BJP over insults to Islam](9454a792-db23-4e3e-8cfa-e13553b52468.md) · *ft*
+- [Gun makers: a lethal product and a lacklustre business](ac91d53f-2504-4208-be20-738f66b318eb.md) · *lex*
 - [Bias in public debt forecasts spells danger](b7383fea-435d-46ad-ae91-b041068f2347.md) · *ft*
 - [J Sainsbury/wages: business case for higher wages weaker than moral one](43b02300-d2dc-4c7e-b2ce-9b284369fed7.md) · *lex*
 - [DP World/CDPQ: value of Dubai deal is beyond dubiety](b6c0072c-52d0-4f4f-8807-c8fc9d013680.md) · *lex*
@@ -70,6 +79,7 @@
 - [Elliott’s lawsuit could give the City’s metal trading scandal a proper airing](2a4a693d-e2e1-4fdd-b445-c7c71ab51426.md) · *markets*
 - [Europe’s era of lofty fintech valuations may be coming to an end](4a704120-7c01-4c2e-a1bb-980fc4618c04.md) · *ft*
 - [Musk gets tough on Twitter and Tesla](3eb8b72b-47a1-4aa5-a6cf-54e622dbcbc4.md) · *technology*
+- [The biggest ever experiment in flexible working](653bdd80-605b-4236-b895-b1735c049fca.md) · *ft*
 - [Mexico’s opposition loses ground to president in state governor elections](d27916b1-41c3-434a-b8bd-b6baa48fa56b.md) · *ft*
 - [Sunak backs PM and denies claims about timing of cost of living aid](1d02b333-4e65-43e4-a827-bc968867ec78.md) · *ft*
 - [Musk/Twitter: Wall Street should resist conscription into Elon’s war](b616a5bb-1ba7-4411-9f32-dd4f71acde15.md) · *lex* (technology)
@@ -101,7 +111,9 @@
 - [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](5c24f8a3-8499-470e-81c1-b69beb4cf3eb.md) · *ft*
 - [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](645ceb72-8de6-463d-8df5-f0594517602c.md) · *ft*
 - [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](686994cf-1071-4f8b-933e-2fee2f2f4f59.md) · *ft*
+- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](75317240-3937-4712-ae54-b9b3057e9e4a.md) · *ft*
 - [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](77cd9133-8e17-4bfe-84af-b932338d4041.md) · *ft*
+- [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](7a039027-6572-4c84-8eb7-9f9b3b806fe6.md) · *ft*
 - [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](8abaf64a-e3f0-4267-94ed-d80d540ff045.md) · *ft*
 - [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](9bc11a26-84e5-4fd7-b37c-3089a2fe0779.md) · *ft*
 - [Live news updates from June 7: Zelenskyy says stalemate with Russia ‘is not an option’, Yellen urges Congress to step up inflation fight](a269f96d-22df-4e94-8b15-d670985ed303.md) · *ft*
@@ -124,3 +136,5 @@
 - [Letter: How to keep Elizabeth but ditch the monarchy](5dcc4645-5037-45bc-b5ab-94ec9ad3fed2.md) · *ft*
 - [Letter: Boris Johnson may be toxic, but who will replace him?](4217bc0c-bf0a-4298-9cad-b5ae720e8116.md) · *ft*
 - [Spy agencies must realise the power of open source intelligence](83f87d4d-af3c-4e27-8066-2db27f026c38.md) · *technology*
+- [Cost of living crunch hits UK consumers hard](b7ec07c4-56ae-4ead-8598-502b9d2c7838.md) · *ft*
+- [Israeli coalition suffers defeat over West Bank laws vote](a661f59f-4dc0-4d6d-91a3-279d9f1ee0ef.md) · *ft*

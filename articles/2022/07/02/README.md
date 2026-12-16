@@ -1,8 +1,9 @@
 # 2022-07-02
 
-28 articles · [July 2022](../README.md)
+29 articles · [July 2022](../README.md)
 
 - [Crypto hedge fund Three Arrows files for US bankruptcy](8e4538cc-e8c5-4cc2-9448-053074f72f67.md) · *markets*
+- [UK science minister in dispute with Treasury over post-Brexit funding](f471d783-5942-4495-892a-361bb0b6aaf0.md) · *ft*
 - [Boris Johnson lands back to earth](802ba4e3-1fdc-4e4b-b54c-78e38879adab.md) · *ft*
 - [FT Weekend: How to live forever](c1aa4292-d764-4e7a-9cca-2ab2b935583e.md) · *ft*
 - [Chef Romy Gill’s Fantasy Dinner — Poirot and Anthony Bourdain visit idyllic rural Punjab](4595aa23-0edd-45d2-8887-128aca108a06.md) · *ft*

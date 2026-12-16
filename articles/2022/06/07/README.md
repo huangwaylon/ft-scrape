@@ -1,6 +1,6 @@
 # 2022-06-07
 
-151 articles · [June 2022](../README.md)
+152 articles · [June 2022](../README.md)
 
 - [Letter: Tether shows there’s no such thing as a free lunch](ca8ecdc3-61c3-4047-8d0f-8ba56b41da4f.md) · *ft*
 - [BYD pollution probe heaps pressure on China’s stuttering electric vehicle sector](1b61d2e2-c635-46b4-9e21-3a1ea0a5fecf.md) · *ft*
@@ -128,6 +128,7 @@
 - [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](64e1ca0d-38d4-4e21-9c1a-45fd7a46cd89.md) · *ft*
 - [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](669c111e-ea31-4a6b-81a8-fd631f6f26b3.md) · *ft*
 - [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](74d6344c-d62b-485c-b7ed-152e292b2ac2.md) · *ft*
+- [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](836c6b89-e2d7-4135-a7b2-fa946a96b3ab.md) · *ft*
 - [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](886c4b4f-e6fc-4eb9-a19b-355169d803da.md) · *ft*
 - [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](903ab429-b605-4eb7-9380-0380b3611018.md) · *ft*
 - [Live news updates from June 8: Twitter to share ‘fire hose’ of data with Musk, Turkey warns Ukraine war fueling food crisis](a5c3d214-b064-4595-bce4-6595afa1b3b4.md) · *ft*

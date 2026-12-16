@@ -1,6 +1,6 @@
 # 2022-06-08
 
-154 articles · [June 2022](../README.md)
+160 articles · [June 2022](../README.md)
 
 - [Letter: Rallying to the defence of under-fire economists](0f5e7bb0-cb71-4994-a752-ab48106d565a.md) · *gillian-tett*
 - [‘Now or never’: Japan and South Korea seek a relationship reset](b430ea7a-1827-4ee7-b548-fe9b064d4e2b.md) · *ft*
@@ -40,6 +40,7 @@
 - [Unease in Tory party as Boris Johnson claims confidence vote ‘convincing victory’](fb74c35f-f9f4-462d-b0c8-cd2ed6ed1eda.md) · *ft*
 - [Russia’s war forces EU to burn through its rainy day fund](43cf2f26-7830-4dfb-bf1b-39c55a2b0252.md) · *technology*
 - [Readers see a recession](156df2c2-7636-40b2-87e1-da8efb64ee47.md) · *unhedged* (markets, equities)
+- [Credit Suisse issues third profit warning this year](83206826-ba9f-48df-af4e-f590ef2de683.md) · *ft*
 - [Singapore’s Grab to start selling map data to businesses](8aad11fa-a05c-4743-ba3d-0d201033efd7.md) · *technology*
 - [Further reading](b2b093ec-1f5a-4a55-a42d-c79b6f79cc69.md) · *alphaville*
 - [Berkeley names Schroders veteran Michael Dobson as chair](153b2ec1-0e5b-4159-91f5-29da7d071491.md) · *ft*
@@ -131,12 +132,17 @@
 - [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](5294063a-7096-463d-a752-d5adb5c0f1c8.md) · *ft*
 - [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](552b1a69-7b4c-47c8-834e-af399580db1d.md) · *ft*
 - [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](5a93d0c3-08f1-4cfd-a490-d7b7668eb692.md) · *ft*
+- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](6bc291b0-8777-42cc-ac25-ef93d3b7c6f9.md) · *ft*
 - [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](6c9441fa-d3e4-41c3-95ae-0f85045768be.md) · *ft*
+- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](718607e5-389c-48c2-8f1c-ae649b712900.md) · *ft*
 - [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](7420a23b-1964-48cb-ba54-e5e83203ea5b.md) · *ft*
 - [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](78ec8b35-b537-4eb0-84db-a9e2713d70d6.md) · *ft*
+- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](895678fc-e325-4a2a-962f-eb25792b1d42.md) · *ft*
 - [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](9a34202a-8cc0-4dc8-8dcb-9ffbe0e8d94d.md) · *ft*
 - [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](9f6aa302-e477-4fc5-af9c-f06f99dd385a.md) · *ft*
 - [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](a97e9565-a501-4b32-9187-6b30ebb0a699.md) · *ft*
+- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](ab846c4d-a2ac-437e-8a13-5799a358741f.md) · *ft*
+- [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](ad88f244-a003-4fb9-8054-49e28fecf557.md) · *ft*
 - [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](ae45ac97-3ec3-4f59-98c2-2fceabaa1992.md) · *ft*
 - [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](bf6c85da-fc22-4372-9b58-235bdd941007.md) · *ft*
 - [Live news updates from June 9: Putin determined to ‘return’ territories to Russia, CEOs urge US Senate to act on gun violence](c1e4355f-afee-4cd1-9b71-cff097f4a16a.md) · *ft*

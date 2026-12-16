@@ -1,6 +1,6 @@
 # 2022-06-25
 
-31 articles · [June 2022](../README.md)
+34 articles · [June 2022](../README.md)
 
 - [Abortion battle shifts to US Congress and midterm elections](f42d6a68-c7bf-48b6-bf1c-e024195910a8.md) · *ft*
 - [Travel chaos and cost of living leave Britons holidaying at home](6fd45ffd-463c-4d83-8993-f1a8dd1982f8.md) · *ft*
@@ -12,6 +12,7 @@
 - [Fourteen hours, 48 wines. Lessons from my longest-ever tasting](71e1c09e-535a-4d32-9b2d-b556190d8838.md) · *ft*
 - [A new chapter for New York’s Morgan Library](144bd9f5-8804-4e52-86c7-fba3973b7032.md) · *ft*
 - [Tofu is a cornucopia of taste. No really](ea3d24e8-fd27-42e8-8f9d-805da91769d1.md) · *ft*
+- [Roll up, roll up for the great blue-chip corporate bond sale!](986f1630-0f0f-4ead-a39c-1a24c6a5a4fb.md) · *markets*
 - [Best summer books of 2022: Pop music](0b01283e-8787-4d7e-971f-09c26ea3ae82.md) · *ft*
 - [Artist Markus Selg: ‘We’re further in the metaverse than most of us think’](1efba8e4-4283-4be8-afa1-c64aa776d084.md) · *technology*
 - [Best summer books of 2022: Critics’ picks](b82aee21-566c-49d4-b1f4-bee777bc2f60.md) · *martin-wolf* (gillian-tett)
@@ -24,7 +25,9 @@
 - [Swimming ban increases pressure on sports to clarify trans policy](d50f6c76-6ac7-4fa9-b793-b9da4afc2a6d.md) · *ft*
 - [Why Wimbledon’s global pull defies Russian row](6e24f2cd-7848-4256-adf3-30ecdb621163.md) · *ft*
 - [Abortion ruling shows growing might of US Supreme Court’s conservatives](ac3e5ef8-82b4-466c-8c43-d1abbf17f720.md) · *ft*
+- [A gust of instability unsettles European politics](bf0bc02f-c1ae-491f-8bd5-ad26556eefd4.md) · *ft*
 - [Violent protests over food and fuel prices bring Ecuador to a standstill](cb20a5e6-7f8f-42f9-bc48-627a5046888f.md) · *ft*
+- [Ukraine urges Nato to recognise its central role in European security](f63b193a-8963-4dda-8ccb-6d364245ca5b.md) · *ft*
 - [Boris Johnson pledges to stay in power until the 2030s](4711150d-1d2d-417d-a14b-9a0c4fb1d8f3.md) · *ft*
 - [History says US stock market has further to fall](0ea7bcc1-d3a6-4897-8da3-98798c3be487.md) · *markets* (equities)
 - [Economics class video: The extraordinary Toshiba saga](06c4b294-9374-4633-af67-e433c07393bf.md) · *ft*

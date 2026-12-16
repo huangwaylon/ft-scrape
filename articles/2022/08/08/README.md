@@ -1,0 +1,53 @@
+# 2022-08-08
+
+49 articles · [August 2022](../README.md)
+
+- [Letter: Money, machines and fundamental mistakes](477e713c-25af-4b7f-a4a4-be5f774b93fd.md) · *ft*
+- [Letter: Please explain](f976be4c-7ff5-4867-91bf-4866e8f15617.md) · *ft*
+- [Letter: Conservative party is like an unfashionable store](ddbbc20c-3775-4b00-9cdf-97fd5ebacee0.md) · *ft*
+- [Royal Mail faces clash with union over plans for UK business](7900df26-40d7-44c8-af9c-d104bf8a0f1a.md) · *ft*
+- [Letter: Reward firms using model of customer satisfaction](5cdfd56f-49c7-4f57-a820-e2c33073b163.md) · *ft*
+- [European men struggle to access monkeypox jabs](0ab4974c-1dfe-486d-9751-58c587466b3f.md) · *ft*
+- [Brussels set for clash over online political advertising](b9f7da07-3ff6-4358-96a3-f833be3689d2.md) · *technology*
+- [Gentle parenting, yes or no? FT readers respond](adaaed72-56e1-4554-9f91-d58dbb0399ee.md) · *ft*
+- [Apple under scrutiny for mishandling misconduct claims](4525f453-8312-4831-9328-3e317324ed91.md) · *ft*
+- [In defence of stablecoins](39681aa2-aa01-4d60-b399-8ecb236c627e.md) · *markets*
+- [Credit crunch: how the cost of living crisis is pushing households to breaking point](45deb236-985b-44e7-a3c1-a39d88ce79b2.md) · *ft*
+- [String of legislative wins offers glimmer of hope for Joe Biden](06986e14-0b9e-4b06-a21b-57f1200d2234.md) · *ft*
+- [XTX Markets sues Mazars for discrimination over Russian founder](3e1e10e9-c1ee-440f-b305-7206386b1c1b.md) · *ft*
+- [Bad news for Big Tech](bf964c0a-9994-4718-bf1e-71ade14c1327.md) · *technology*
+- [Carlyle’s chief executive resigns after breakdown in contract talks](4737c65e-8994-4306-ad9c-f5597610571e.md) · *markets*
+- [BlackRock comes to Coinbase’s rescue](7de55762-8082-4e5d-b125-32cff23e1907.md) · *ft*
+- [China extends military drills around Taiwan and ramps up propaganda](7df893b3-f6d8-4ee5-88f6-0ed58660e4d4.md) · *ft*
+- [Oz Minerals rebuffs BHP’s $5.8bn offer](1bff4541-2bf0-4b18-b276-92fa55b42c4e.md) · *markets*
+- [Five of the best places in London for ‘free-from’ pastries](0e75c63d-54ea-412e-89b0-20c2a719b77a.md) · *ft*
+- [US stocks tick lower as traders assess outlook for rate rises](69d84d9f-6765-40c3-9eaa-0c758194eddf.md) · *markets* (equities)
+- [World’s largest shipbroker lifted by surge in oil production activity](0f19e7de-a2ee-4c42-87a5-4229d47c5a7c.md) · *ft*
+- [Embattled Trump fans dig in at Michigan county fair](4df22957-b4e4-4489-b3d3-34e51413f729.md) · *ft*
+- [PwC fined £1.75mn over BT audit after alleged Italian fraud](530e3d41-c2fe-4735-a374-f39ddc99a78c.md) · *markets*
+- [Coinbase: BlackRock deal will not put crypto platform in the black](82576509-090d-478f-a0d7-b0de297b2d81.md) · *markets* (lex, technology)
+- [Greek prime minister ‘unaware’ opposition politician’s phone was bugged](6fdd4e11-e684-4ab1-a631-d65b62d4c5f2.md) · *ft*
+- [Axios to be sold to Cox Enterprises as legacy media pursue start-ups](f2faa2d6-13f6-4905-8034-d753062b0141.md) · *technology*
+- [England’s metro mayors seek powers to train up regional workforces](80b53c00-e065-42b7-bf15-81eb889b46bc.md) · *ft*
+- [Why courts have a place in policy debates](544fb5d1-7e65-4f22-8246-5bb2f74c26cd.md) · *ft*
+- [US Treasury imposes sanctions on ‘crypto mixer’ over alleged laundering](7b6b7513-8b57-4582-9c98-82c48f756f94.md) · *markets*
+- [Carlyle/Kewsong Lee: checkout time comes early for outsider chief](9d697188-5566-4998-8c65-b78ffa7ee3bd.md) · *markets* (lex)
+- [EU mediators submit ‘final text’ in effort to revive Iran nuclear deal](93138831-1734-41c6-adf1-50e6458ef973.md) · *ft*
+- [Monetising the rot is a tough business](4879680d-8f9d-4547-ad92-1c4777c0ae24.md) · *alphaville* (technology)
+- [UK’s west coast mainline axes almost half of rail services](2ea3c2f3-b4c2-4ec9-868d-057e3e5aa717.md) · *ft*
+- [Amazon/iRobot: panic over deal to buy Roomba creator makes little sense](7e39bbd9-1e02-4015-8619-d93835f73b61.md) · *lex* (technology)
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](01d0fbd3-e936-4189-877f-c3890ed0941a.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](02f58974-ca4c-4b61-91f3-5d03bc58a5bd.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](1ab5253d-123d-46bd-91ec-b1c2dc066189.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](262deb6d-8967-49af-b301-097b6cfc0665.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](469257fa-805f-403f-9b71-dc68adfff92b.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](4ab6f445-fecf-4bec-ace3-5c98a19962f8.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](7989c292-d8d5-45e4-b167-8963efcd0a58.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](944c74a4-233c-43e1-aa32-8d105b8c9320.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](ac7a32f4-6a26-40ef-829d-8c827ece354f.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](bd29a116-024c-49fb-994b-37e6d4111740.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](df56c4d2-9006-42db-97d2-3bb887c0d076.md) · *ft*
+- [Live news updates from August 9: Explosions shake air base in Crimea, SoftBank shares drop on $23bn loss](f395ffb9-2e63-4364-8c60-d66d43018f38.md) · *ft*
+- [FT Crossword: Number 17,168](3b7d7b1f-61dd-47e4-b764-231eb91612d1.md) · *ft*
+- [Letter: Germany’s fear of Russian gas squeeze is misplaced](3f199702-a2f7-4079-8211-4b0c931d6243.md) · *ft*
+- [Vote on pay by UK nurses raises prospect of first ever strike](d624c986-4753-4e6d-b8ab-0c4afdd1ba8e.md) · *ft*

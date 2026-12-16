@@ -1,6 +1,6 @@
 # 2022-06-24
 
-139 articles · [June 2022](../README.md)
+147 articles · [June 2022](../README.md)
 
 - [Letter: Germans clearly missed the memo on climate](471a545e-a088-4ac5-89d1-b4bb290394a8.md) · *ft*
 - [Letter: Why is Kremlin not liable for damage in Ukraine?](2bba3e30-d12e-468a-a3df-e4decde980f6.md) · *ft*
@@ -14,6 +14,7 @@
 - [Letter: Nuclear deterrent is only way to keep Putin in check](e760b0c9-1c19-43f9-8012-93d0ee41c890.md) · *ft*
 - [Letter: Johnson lacks Thatcher’s conviction on Ireland relations](99f0fe5d-c234-4dfa-a279-3f8b1bc1ba5c.md) · *ft*
 - [Ukraine in the EU?](154ee9e2-d0a6-4d73-8246-b93cff14550c.md) · *ft*
+- [SEC chair urges ‘one rule book’ for crypto to avoid gaps in oversight](b9466a10-a2a6-412d-acf4-086609283df2.md) · *markets*
 - [Fintechs face reckoning as easy money dries up](2c0028ad-72a7-4176-8922-6729f6a3cc75.md) · *markets* (technology)
 - [Best summer books of 2022: Crime](27d512df-508b-4808-b8b1-4d0901421660.md) · *ft*
 - [Jewellery by artists from Picasso to Grayson Perry reaches new heights](5a1e078c-cb0f-49dc-a894-9453b560d807.md) · *ft*
@@ -60,6 +61,7 @@
 - [Zalando warning sends shares below 2014 listing price before late revival](d20f4f7e-fb40-46da-8198-9f1800d3871e.md) · *ft*
 - [Jewellery that is all smiles](428c68a5-e9ae-49d5-9bc9-0aa303fd235e.md) · *ft*
 - [A closer look at those manufacturing PMIs](c759195f-7490-456e-8b68-1df884894062.md) · *alphaville*
+- [Ukrainian troops ordered to retreat from Severodonetsk](a0a0ae95-b8be-4ffa-bf3a-0117ee0c3c68.md) · *ft*
 - [Monkeypox thought to be mutating faster than anticipated, study finds](4e8fb27c-7d79-44ba-9c5a-47cba619d4d2.md) · *ft*
 - [A voyage round my decor: where to go for interiors inspiration](8e06c4c4-7285-41db-9f39-b4f16db9be6c.md) · *ft*
 - [Best summer books of 2022: Food and drink](71f83984-2eeb-45d9-89e7-677286f497e3.md) · *ft*
@@ -70,6 +72,7 @@
 - [Gardening’s great, unless you’re my plants](6b9b1b84-2662-4f00-b402-2e541c6cbf74.md) · *ft*
 - [Tui chief Fritz Joussen to quit after guiding travel group through pandemic](c8fc67fb-016b-4d25-a3aa-b4ad891a20dc.md) · *ft*
 - [Living with Covid-19 requires caution, not complacency](89451b07-9121-4a6d-b2f8-097c8cb02b67.md) · *ft-view*
+- [No one is in charge of Britain’s chaotic railways](b15a7269-10c5-4ae2-8a29-a576594b7f3c.md) · *ft*
 - [Lessons for Conservatives from the double by-election blow](92685858-90cf-42b5-8f63-ae882114fad5.md) · *ft*
 - [Ruth Asawa, Modern Art Oxford review — a revelatory retrospective](40684fba-fe47-47e2-9f8b-77e206e38276.md) · *ft*
 - [Wimbledon relies on its star power to outshine Russia row](c71cee7f-ce50-42c3-8477-7ba32ae1e8bc.md) · *ft*
@@ -85,8 +88,10 @@
 - [Boris Johnson’s electoral coalition shows signs of unravelling](37dcf5f9-5f7c-4689-82fc-da78ee220a8b.md) · *ft*
 - [Beyoncé is Black America’s great communicator](81de56d8-716b-4ea8-8034-b2db489cc624.md) · *ft*
 - [Best summer books of 2022: Sport](33fb71b6-96d7-49ea-985c-678099d478bd.md) · *ft*
+- [Covid infections rise 20% in England as new Omicron variants spread](825af088-a63a-40c5-a038-9701d4f3651a.md) · *ft*
 - [Welcome to the bankers’ panopticon](f59249dc-3bef-49f7-8198-5f54a30c3f0a.md) · *alphaville* (markets, technology)
 - [Why Japanese corporates are less reliant on dollar-yen rate for profits](2285516e-ac5f-4cef-8e22-edbc64303f4a.md) · *markets* (equities)
+- [European Tour fines Saudi golf defectors £100,000 each in battle for game’s future](167f18f1-7c61-4486-be0e-192441034fcf.md) · *ft*
 - [Robinhood’s depiction of liquidity during ‘meme stock’ frenzy questioned](3dee865b-265e-4907-8415-b84632c92159.md) · *markets*
 - [Bulgaria vote buoys prospect of EU expansion into western Balkans](1905ab99-dbfa-473a-af2c-0b9ea958609d.md) · *ft*
 - [US Supreme Court overturns Roe vs Wade in major blow to abortion rights](28650a51-0386-466a-9d7c-bfc9700b9287.md) · *ft*
@@ -94,7 +99,9 @@
 - [Third rail strike to cripple services across Britain as talks fail to reach deal](900fc467-aed0-45d1-996d-ebbee8dda31a.md) · *ft*
 - [Investors are on recession watch](3b69de1d-0d56-4c3a-bb13-e46c622cfb94.md) · *markets* (equities)
 - [Barclays/Kensington: ability to value complex mortgage risk gets a premium](a1c7b81c-7d05-4a3d-a79d-9dd5e1296dfd.md) · *lex*
+- [Best summer books of 2022: Poetry](79524d92-f0b5-4883-a22b-71747fedaff3.md) · *ft*
 - [Heaven on Perth: a priceless collection of rare alpines in Scotland](261368a2-d6f7-48a8-b0b4-20f33d2a9f71.md) · *ft*
+- [The Lex Newsletter: Ponzi screen shows other failings in crypto and VC](8d22f13f-0f1b-440f-ad48-66bf43e0e753.md) · *lex*
 - [Far from the battlefield, Moscow’s generals fight a falling birth rate](a72aa22a-6583-4600-ac45-0c685f8c986a.md) · *ft*
 - [Credit Suisse agrees deal with mining group over Greensill debt](f8b94689-d013-48e4-92e5-faeaf25d028b.md) · *ft*
 - [Investors’ Chronicle: JD Sports, James Cropper, Telecom Plus](044db7e6-fab5-47de-901f-7a15a50b0ade.md) · *ft*
@@ -126,6 +133,7 @@
 - [Letter: We need to take young consumers back to basics](32e10306-e3ad-4532-8552-c08aa5c97439.md) · *ft*
 - [Letter: I was taught the papacy opposed predestination](ee5b53bb-05a2-44e9-9f8e-e7e5911ba8e7.md) · *ft*
 - [Letter: Improve Brexit deal and then give it a chance](fdff69b0-5d9b-48f4-bc36-5c7ab26c17bc.md) · *ft*
+- [Letter: Dionysius was not Athens’ first Christian convert](b6601d64-2a99-47bf-8734-65a474ca6f1a.md) · *ft*
 - [Crypto feels the shockwaves from its own ‘credit crisis’](032b95dc-7feb-4a2d-8eac-c71235643c07.md) · *markets*
 - [Letter: Aircraft industry has to find sustainable model](f3149563-f840-41c7-9e4c-95093831a6f8.md) · *ft*
 - [Letter: Negativity towards the elderly has hardly changed in a decade](ed06fbdd-71fd-4649-8520-dfa8f94f0350.md) · *ft*

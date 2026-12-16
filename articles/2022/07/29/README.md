@@ -1,20 +1,71 @@
 # 2022-07-29
 
-16 articles · [July 2022](../README.md)
+67 articles · [July 2022](../README.md)
 
+- [Argentina appoints veteran politician to lead new economy ‘super ministry’](bf63b21d-aa41-402f-b02c-d1b6f4e9e4a3.md) · *ft*
+- [Edvard Munch and black metallers Satyricon — a meeting of dark minds](9cf2b1bf-221c-49bd-917b-2eac97ef603b.md) · *ft*
+- [To tackle obesity, we must change conditions not people](dcd36099-68e0-4b66-9d27-2b8284781f9d.md) · *ft*
+- [Rich People’s Problems: Should I ditch my Amex Centurion card?](e4240fc7-0ad6-4b35-ac20-f6d977533628.md) · *ft*
+- [Tesla volatility spurs creation of first hedged single-stock ETF](9e49b46f-6e2c-4e36-acc7-e2a6a153ec78.md) · *markets* (equities)
+- [Red trousers and a yacht brawl: the trials of a powerful tycoon](583f888b-a087-4cbf-a296-6ec908282a83.md) · *ft*
 - [Women’s football: the case for reparations](782659ef-81dd-4238-9b20-968c9c318b37.md) · *ft*
+- [Inside the Kuwait Investment Authority: ‘It’s chaos there now’](e2d7b536-c4c6-49ee-9a2c-63d6a81cff0f.md) · *ft*
 - [Is the US in a recession?](9c047619-eced-4093-91ee-b0075a8b37ae.md) · *ft*
 - [Investors clutch at reasons to hope](2a952f27-acdd-49f3-bd42-572487f781e3.md) · *markets*
 - [HTSI Aesthetes on what to read and listen to this summer](99b9352a-2f19-448a-a10d-1ddc6e8791ec.md) · *ft*
+- [Poland battles ‘forgotten’ refugee crisis by building Belarus border fence](d56323fe-e63c-423f-a4eb-baa8a9f9d202.md) · *ft*
+- [‘Here we go’: FTC’s Meta case puts Lina Khan’s antitrust vision to the test](2e7a2700-2122-42b0-93c5-f2f2973ee45c.md) · *technology*
+- [Unwanted debt from buyout boom stuck at investment banks](3989312e-489b-4cb8-86bf-55b078d96dc9.md) · *markets*
 - [Chamber Orchestra of Europe bring clear playing to Beethoven’s symphonies — album review](2abb6c61-0957-4787-9298-6d28baf50c73.md) · *ft*
+- [The Movers’ boisterous music celebrated in new compilation — review](e956dcec-e16b-4886-932c-fd95d55c30c4.md) · *ft*
 - [Further reading](b4aa15e3-d75f-4f1d-b1ba-fe18d78ed019.md) · *alphaville*
+- [Renault raises full-year forecasts despite loss from Russia exit](c29014cf-8663-4020-9300-3d8fa7f40358.md) · *ft*
+- [UK competition watchdog to probe fashion retailers over greenwashing](f0a4c6b7-1847-44a3-a0af-54a0bccf6ba8.md) · *ft*
+- [Ant Group IPO set for further delay as Jack Ma plans to give up control](31206a8e-8de9-4968-ab06-fa07680128f7.md) · *markets* (technology)
 - [Aston Martin losses soar after parts shortages](29c78e27-cc35-4b9f-aec0-6421bdaf6893.md) · *ft*
+- [British Airways owner IAG returns to profit for first time since pandemic](5536d076-9432-4b25-8bce-b5e3083b7f82.md) · *ft*
+- [NatWest set to pay out £2bn in dividends after profits beat forecasts](9e00676e-03db-487e-88c7-8f0d54e596da.md) · *ft*
+- [Fears over US energy security help unlock historic $369bn climate bill](b27ced7c-3034-4909-83e4-e669b143ac3f.md) · *markets*
+- [US stocks spring higher to close out best month since 2020](37e49144-2b1d-45f1-9516-73cda646261d.md) · *markets* (equities)
+- [Insecurity and poor insulation rack UK renters](0368cf30-5230-4c8d-a5f9-ad3fb200b924.md) · *ft*
+- [LeBron James invests in Canyon as global bicycle boom continues](51e814c9-bf31-4234-840d-e73f87597547.md) · *ft*
 - [The Lord: Forest Nocturne album review — an enticing atmosphere of dread](a47e49a0-5ac7-48e3-8555-b8318fc058b9.md) · *ft*
+- [Children of Paradise by Camilla Grudova — the last picture show](8fefb547-1af8-479a-82a4-89f7ed733c48.md) · *ft*
+- [The home in 50 objects from around the world #39: Isamu Noguchi’s Akari paper lantern](39f4d1ce-9ae2-4b47-a64d-682c3656e941.md) · *ft*
 - [Folklore, foraging and floral recipes at Slovenia’s wild flower festival](8620057b-86d0-42e0-b1f7-5c1b55dd39cd.md) · *ft*
+- [Innovate to pollinate: hi-tech ways to welcome insects into your garden](e7767a2b-a531-413e-88ea-8d5d79ee7d90.md) · *technology*
+- [Alibaba/Jack Ma: sightings in Europe will no longer boost falling stock](46bac9e7-ed63-4263-8ae6-4de7cabbf1a0.md) · *markets* (lex, technology)
+- [FT Weekend Quiz solutions](4b504bd1-3c95-46ce-8b79-bf19a7bdd448.md) · *ft*
+- [Aeroméxico’s flight to the US illustrates woes of Latin America’s bourses](3a4cd42c-fa7a-4069-91a9-fb101121451d.md) · *ft*
+- [Net zero group cites antitrust threat — legal experts don’t buy it](ec338dd9-1401-4076-b58c-97de52cd4c2d.md) · *markets*
+- [FT Weekend Quiz: ‘Inspector Gadget’, EMI and Joe DiMaggio](70737212-796f-4c85-bd1c-6de8c180e5c7.md) · *ft*
+- [Virgin Media O2 secures £4.5bn investment to expand fibre footprint](b51c010c-69dc-4642-a15e-c4eca97196c8.md) · *ft*
 - [Ukrainian billionaire Dmitry Firtash: ‘Putin will go further. What will Europe do then?’](18184ed1-d96f-4c4b-a5e9-8e22e10a2890.md) · *ft*
+- [Pelosi’s Taiwan visit will inflame US-China crisis, analysts warn](1ed04488-dbf6-44b1-910a-de04eb3b08e2.md) · *ft*
+- [FT Cryptofinance: US regulators vie for crypto control](673c4dc2-73d2-4b7e-8e14-4504235c7441.md) · *markets*
 - [Covid infections fall in England, Wales and Scotland](3aeaa6b2-91f8-4341-a163-5e3ea27f398a.md) · *ft*
+- [Volodymyr Zelenskyy visits Black Sea port as Ukraine prepares to resume grain shipments](4e773818-eb4b-405b-9b84-754cd2e4a63b.md) · *ft*
+- [A sea of troubles surrounds the question of whether to prosecute Trump](8263e5c9-d886-4c81-807b-f9eb0d92508f.md) · *ft*
+- [Jumps in US wage and inflation figures keep pressure on Fed](f0629fe3-8210-4c4c-957b-7e8811895061.md) · *ft*
+- [Is the US in recession? Measuring the slowdown in the world’s largest economy](50aac432-9dbe-4d82-a2c0-9e8823823ac9.md) · *ft*
 - [UK consumer borrowing doubles as cost of living bites](090deb71-fd0d-4eed-812a-ebba7e65e75e.md) · *ft*
+- [Beyoncé falls short of dancefloor utopia with new album Renaissance — review](c04861ba-0125-49f8-8c43-7216a8e89674.md) · *ft*
 - [NatWest: no danger that bank will waste a good crisis](a5aae0ad-b505-42af-9365-af595e3f88c6.md) · *lex*
+- [The Lex Newsletter: jolly boating weather for lenders](8af691ab-9141-4f26-a759-cf03fa77855d.md) · *lex*
+- [David Trimble, Northern Irish politician, 1944-2022](820fbbf4-e20e-472e-a254-559fbbfab165.md) · *ft*
+- [Strong dollar is a major headache for other countries](ebd5e08b-f560-49c2-9a4a-54309695774f.md) · *markets* (ft-view)
+- [Eurozone health check: growth is up but so is inflation](2dec4a3f-0c42-4c5b-a6ad-19ccddc158d4.md) · *markets* (technology)
+- [Biomedical financing must not be a casualty of the current downturn](c607105b-eac7-4a60-b509-4905ca23c425.md) · *markets*
+- [Housing development in England under threat as electricity capacity nears limits](3f3535b8-02ed-4789-86dd-68283bfe2901.md) · *ft*
 - [Letter: Better late than never for FT Weekend pleasures](67d8e86c-c162-4df8-aac9-cfaab0233719.md) · *ft*
 - [Letter: ‘Supple’ has many interpretations in politics](9067d197-f151-401e-9745-deddab20e117.md) · *ft*
+- [Letter: Monetary policy has inflated stock markets](0a9d0c15-831b-4dc5-b9fb-9af10b8efecf.md) · *ft*
+- [Letter: Party activists hold the answers to Truss’s lead](8dc9a396-bf03-45ac-b5b4-94fd1417fecb.md) · *ft*
+- [Hot July tech lifts markets](712717dc-10d5-4ac0-82ab-e8b58d517f75.md) · *technology*
+- [UK plc is cutting ties to China, says CBI boss](cd93dd29-7069-4e2e-baa8-7081b385c0c6.md) · *ft*
+- [Liz Truss, a restless radical aims for Downing Street](344f36bd-9b69-4594-8697-f66e6d4e00c1.md) · *ft*
+- [Pride of the nation: Can the Lionesses tackle the challenges still facing the game?](49318256-ddc2-4bbc-8943-761705efd76d.md) · *ft*
+- [Golf may be changing but its lure for men behaving badly remains](c9a0f35b-414a-46e9-9eab-55121ae397b7.md) · *ft*
 - [When elites are too effective for their own good](7ca086a6-8abb-40e7-aa0e-00d319098ba8.md) · *ft*
+- [Pawnbroking surges in UK amid cost of living squeeze](d2ed0b8c-38d1-4e07-8e7b-206a18b28035.md) · *ft*
+- [Sunak says he will call out ‘poor leadership’ in NHS](12f32718-4d71-4cfb-96a5-c2bc64e58ff0.md) · *ft*

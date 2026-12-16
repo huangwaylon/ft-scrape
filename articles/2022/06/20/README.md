@@ -1,6 +1,6 @@
 # 2022-06-20
 
-156 articles · [June 2022](../README.md)
+159 articles · [June 2022](../README.md)
 
 - [Letter: Iran computer salesmen cock a snook at sanctions](b2e37024-c406-4ca1-bc18-8b77fceed0ef.md) · *ft*
 - [Letter: Statement sums up Hong Kong boss’s tragic tenure](0221472e-7459-49e7-8492-6974d5d4e77a.md) · *ft*
@@ -53,6 +53,7 @@
 - [Designers find beauty in all things](cb38b2bf-d0ad-4f9e-8275-16548ff94e8f.md) · *ft*
 - [Scotland’s whisky producers face supply chain and interest rate rise hits](d697ec2a-6b18-4efa-9597-16110f376c15.md) · *ft*
 - [Abbott Elementary, Disney Plus/Hulu review — witty mockumentary enters the classroom](5b130da1-b605-4a1f-aa32-f0b6bcec6af3.md) · *ft*
+- [Tim Sweeney on Epic's metaverse](338eeb91-c5c3-44a9-852d-48b25271571b.md) · *markets* (technology)
 - [The Art of Fashion: jewellery 2022](769cb590-87d1-4a0b-a3fc-3490f9ad8838.md) · *ft*
 - [Larry Fink and the financial industry’s new emperors](c58c9d3f-c2d2-45de-8899-9eb4afb18cdd.md) · *markets*
 - [French voters deal blow to Macron agenda](bf51a380-ed0d-4c72-a048-e60effb0a5d1.md) · *ft*
@@ -112,6 +113,7 @@
 - [‘Ungovernable’ French parliament to stymie Emmanuel Macron’s reform drive](7185872a-1ce5-4acf-a7a6-e1229f3fdae8.md) · *ft*
 - [Bitcoin close to wipeout territory](f8c88ead-edfe-4f8d-9874-a3afd0674b5b.md) · *technology*
 - [FirstFT: Banks undergo stress tests as recession looms](cafed9bc-e532-4afd-ab4d-ac5e326fa2b6.md) · *ft*
+- [Rolls-Royce offers workers £2,000 to help ease cost of living crisis](39f73e60-e591-435a-a8e6-554d47616c19.md) · *ft*
 - [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](035c1097-0be5-4f63-a197-eddbb9380933.md) · *ft*
 - [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](048f7480-37d9-4ccd-9f95-43e7feacc859.md) · *ft*
 - [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](07352260-da09-4596-9b0c-e6f5579ad60d.md) · *ft*
@@ -144,6 +146,7 @@
 - [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](b32f147e-1792-4e48-90e1-eaaac9fb67b4.md) · *ft*
 - [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](b682f57f-1294-4fda-a08b-9e288cbe70ea.md) · *ft*
 - [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](c358e798-ddc3-45ca-9d68-e41a6b96f800.md) · *ft*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](c7495d05-a9ea-4d26-b376-569283cce977.md) · *ft*
 - [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](c7c93109-c965-41b2-8cc0-9316ccbb3440.md) · *ft*
 - [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](d3127a8c-4a53-44d3-8e75-11ec22168796.md) · *ft*
 - [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](d4873396-77c0-4b53-86b7-2d25b13c1772.md) · *ft*

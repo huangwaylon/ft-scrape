@@ -1,6 +1,6 @@
 # 2022-06-16
 
-144 articles · [June 2022](../README.md)
+158 articles · [June 2022](../README.md)
 
 - [Bitcoin value plunges](5e7db070-dcb0-43dd-8cd1-59a40260d977.md) · *ft*
 - [‘Let it rot’: China’s tech workers struggle to find jobs](cc3e25c3-a8a4-4b4c-9f0c-77cf0777fd4b.md) · *technology*
@@ -36,6 +36,7 @@
 - [Inside ‘gentle parenting’: No punishments. No timeouts. No bribery.](91918955-db14-4327-bda5-ab776926d15a.md) · *ft*
 - [Spain bets green hydrogen will be more than a bubble](fe9086de-61e7-4d37-9b8c-56f6eaa0c950.md) · *ft*
 - [The banking billionaire making a $3.7bn bet on Colombia](e975ea02-2c7e-449f-ad89-d80265c54bab.md) · *ft*
+- [Bitcoin miners stung as fallout from price collapse widens](60a8a0ad-3946-4aeb-a0f5-f32a1b3d2637.md) · *markets*
 - [Angola seizes stake in diamond miner](69651ee4-6855-48eb-af1c-65a4e1f96e78.md) · *markets*
 - [Boots is cautionary tale of how buyout boom went bad](5d40fb2b-9793-40e3-9c5f-707b311df0f9.md) · *markets*
 - [BlackRock to launch energy security and transition infrastructure programme](bfb1def6-fcba-4eab-8bf3-bb3a1624af40.md) · *markets*
@@ -56,10 +57,12 @@
 - [E-bikes in Indonesia and stormy skies for China’s cloud giants](ca5f553c-2c2e-42c1-9a46-6499366f94f6.md) · *technology*
 - [About FT Alphaville](35840fe7-e9fa-44d7-af67-1f2a7cd848d7.md) · *alphaville*
 - [Trump’s pressure on Pence to overturn 2020 US election was illegal, January 6 committee hears](4a0478fb-b947-4cc3-89b5-a47cd3dde148.md) · *ft*
+- [How food inflation is swallowing Latin America’s dietary staples](144770cb-675a-4316-8752-b299ab6fcb69.md) · *ft*
 - [Art Basel’s Swiss fair defies gloomy economy with soaring sales](fd356f97-3f0a-479d-ad8b-00398ed94869.md) · *ft*
 - [Veolia promises to sell UK units to appease competition watchdog](e7896672-6feb-491c-a4f2-9f25bfca80e8.md) · *ft*
 - [The dead end of the UK’s new Northern Ireland bill](97b19692-e7c9-4e33-b899-7e16635eb6c2.md) · *ft*
 - [The best new sun creams for summer 2022](c19dd28a-3651-40a7-b7f3-624de2465510.md) · *ft*
+- [The Lazarus Project, Sky Max review — mass extinction made worse by mass exposition](efabdc89-7e62-45e6-9ab4-baa7f34e2425.md) · *ft*
 - [Horse by Geraldine Brooks — broken shackles](31e8b2b7-b475-4bd9-a146-a845db46156c.md) · *ft*
 - [When Armageddon comes, I want to be in Bristol](bef0feaf-0419-43d5-a62d-9fbc468cf255.md) · *ft*
 - [Western Europe’s cynicism about Ukrainian suffering](26b5ad51-a8a4-4a6a-b7c4-a0d4902357e9.md) · *ft*
@@ -74,6 +77,8 @@
 - [McDonald’s agrees to pay €1.25bn to settle French tax dispute](021406a7-573e-4091-8cde-62aff9244524.md) · *ft*
 - [Bank of England raises interest rates by 0.25 percentage points](6dea82f3-59ea-4736-a0db-b808f08bab6a.md) · *ft*
 - [UK secures extra winter gas from Norway via Centrica-Equinor deal](d1f38d3c-e21e-4ad0-af91-1a9429e7d686.md) · *markets*
+- [Revlon files for bankruptcy after supply chain woes and competition struggles](65370f08-2378-4da0-83c7-05bf9c519750.md) · *ft*
+- [Transport secretary warns UK rail strikes risk thousands of job losses](7b5ca7c7-8240-4152-bb75-2dfabc9b7211.md) · *ft*
 - [PM’s ethics adviser resigned complaining of ‘odious’ position](8898b89c-850f-4872-9c68-74b5d4bb7c8c.md) · *ft*
 - [Democrats have stopped listening to America’s voters](86752d68-8039-47c6-875a-559aca88b47c.md) · *ft*
 - [Josephine Baker inspires a glimmering retrospective](63d4854d-e01b-4371-98b8-5855c0d9ff16.md) · *ft*
@@ -86,8 +91,11 @@
 - [Life Time — how to revolutionise your sleep](dd42cc6f-68ba-4f54-9da9-202199f8d532.md) · *ft*
 - [SEC looks at stricter rules for index providers](55cc788b-2437-4d49-86e1-b2473ab26956.md) · *markets* (equities)
 - [Asos: flagging discretionary spend leaves fast fashion off the pace](92a260d7-b4d5-468b-9a7d-aa15c5191dc9.md) · *lex*
+- [FirstFT quiz: the week in news](25a25e4b-4826-44ec-a094-e9d74759fa34.md) · *ft*
+- [Sales slow down in Sydney’s suburbia-on-sea](ad7fef0a-8688-44ea-815e-69393a653677.md) · *ft*
 - [Allies fret that Starmer’s caution hampers Labour’s hopes of governing](44df4156-c035-4b0f-b576-b79fdd13b23c.md) · *ft*
 - [22 ways to stay cool by the pool](745cb090-7a02-462b-b9e7-e30d07df68be.md) · *ft*
+- [Everything Went Fine film review — French family saga handles death with a light touch](7e80055c-531e-421c-a137-c5d82d5ef376.md) · *ft*
 - [The Secret Lives of Church Ladies by Deesha Philyaw — portrait of a community](1f5cb8d5-ef3e-4e16-8b46-b8aac906b584.md) · *ft*
 - [Pleasure film review — a shockingly blunt and dispassionate view of the porn game](28b09748-b186-4a0f-9738-3cd15c546b6e.md) · *ft*
 - [Spiderhead film review — Chris Hemsworth is miscast in Netflix’s botched drugs experiment](3fb2b8ed-258e-47ee-b1e4-6ca74add3bd6.md) · *ft*
@@ -95,6 +103,7 @@
 - [UK’s approach to solving the protocol problems is illegal](5ba7a266-5c67-4f8c-9860-5bdcc9aecf7f.md) · *ft*
 - [Clariant: Swiss chemicals group offers too much bang for your buck](3e5d6221-4717-456c-a1dc-51e685dfd417.md) · *lex*
 - [The Fed’s war on inflation is also a battle for the minds of consumers](2c41cfc6-57fd-4a44-9cb1-fd37fb619573.md) · *gillian-tett*
+- [Fortescue founder slams EU buyers of Russian gas](c46f010c-a2b1-4e6c-8971-818be5e4e9a5.md) · *markets*
 - [Whitehall can no longer rely on the ‘good chap’ theory of government](cd51a1c1-9005-4f48-8e34-cac0164d12a9.md) · *ft*
 - [Men stepping up at home is key to boosting birth rates](6a6a7695-4756-42d1-b03d-283ad5e57d5f.md) · *ft*
 - [Pandemic dividend fades into a distant memory for ecommerce](a02dfa04-94b6-45da-917a-087f821cba29.md) · *technology*
@@ -102,6 +111,7 @@
 - [UK commits to overhaul of consumer credit legislation](6679950f-9e0f-4240-aad2-28aa3d47c8a2.md) · *markets*
 - [UK plans to prevent Strasbourg court from Rwanda-style interventions](2c09f5cb-3ac9-4444-8262-06f7bc3e70da.md) · *ft*
 - [Beleaguered Credit Suisse to pay almost 10% rate on bonds](7ff9ccba-1384-48d3-90f1-ee6b96288ade.md) · *markets*
+- [US home mortgage rates jump by the most since 1987](6606dc17-162a-48f9-9dbe-49a9322525c6.md) · *ft*
 - [Revlon: Chapter 11 marks end of easy money era for US financiers](2445e5c8-de46-4b32-8685-f8ae9571613f.md) · *lex*
 - [Emerging markets: rising rates will add to debt pressures](187c1d61-78b1-4b9e-88a2-2d07db0127ad.md) · *lex*
 - [Andy Bell to step down from his investment platform after 27 years](6929af0b-8ba0-4155-b452-1c4f9996b497.md) · *ft*
@@ -120,9 +130,12 @@
 - [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](1b168256-3c98-4898-a3f5-0103e656cbdb.md) · *ft*
 - [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](1c5c34af-55ce-4a1c-875d-cac0a391e2c8.md) · *ft*
 - [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](21e427c1-d426-48a4-8697-58aa4545e8b8.md) · *ft*
+- [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](26ac7800-4cfe-4249-9c05-83ca45d8e83e.md) · *ft*
 - [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](44d6bcf5-86d9-4376-93c0-885527b71e91.md) · *ft*
 - [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](47f41fb6-1ea8-4b1e-b196-7cf40c97a353.md) · *ft*
+- [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](4882e90b-977a-43fd-b879-064fc3090bbb.md) · *ft*
 - [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](534c27e1-44da-433f-96ce-8ba86fdeb999.md) · *ft*
+- [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](5772661f-5db4-4980-81b1-41b9938547e1.md) · *ft*
 - [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](5a229218-01e5-4958-87a4-eb2742284521.md) · *ft*
 - [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](671c400c-f24b-4746-a417-41aeca43d7b0.md) · *ft*
 - [Live news updates from June 17: European Commission supports Ukraine’s EU bid, US stocks fall most since March 2020](72aef4f3-f4f8-4231-87f2-95676e2a720d.md) · *ft*
@@ -145,4 +158,5 @@
 - [Letter: Eat meat, but don’t claim it’s good for the planet](63fba7ee-9bfa-40d0-9760-78f1af337a3c.md) · *ft*
 - [Gatwick to cancel hundreds of flights over staff shortages](983ba62a-d9b5-4e56-b9d6-945350f225f6.md) · *ft*
 - [Letter: There are two big risks in Sunak’s handouts plan](242f4cfa-8862-4eb7-baf6-348a56abf79f.md) · *ft*
+- [FT Crossword: Number 17,123](613e0d70-600d-44ca-a6f4-7dec3ded0306.md) · *ft*
 - [Corporate bond funds bleed billions as Fed ramps up inflation fight](79ddfe64-0dcf-4abf-a7e9-05ded68929d5.md) · *markets*

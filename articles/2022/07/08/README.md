@@ -1,6 +1,6 @@
 # 2022-07-08
 
-121 articles · [July 2022](../README.md)
+152 articles · [July 2022](../README.md)
 
 - [Letter: G7 should be offering Opec a minimum oil price](a4afe690-e883-4c13-82ee-e73f103c058a.md) · *ft*
 - [Letter: What NHS outcomes tell us about Scots home rule](76a6708e-779b-4a8c-9127-fc224ba46f74.md) · *ft*
@@ -19,6 +19,7 @@
 - [Audemars Piguet expands into luxury hospitality with hotel opening](2f3409db-6e86-46ee-b11f-55cdcadd2817.md) · *ft*
 - [Jewellers pay tribute to Queen’s 70 years on throne](c2482272-849d-4952-b892-01d2dd4de8cb.md) · *ft*
 - [US urges Japan to step up pressure on crypto miners with links to Russia](639be0d5-04a2-4b3a-90eb-a18139f6e769.md) · *markets*
+- [Rule books alone cannot govern the rise of the robots](973efb17-6b8b-420e-a89d-dbddee06adf4.md) · *alphaville* (markets, technology)
 - [Watchmakers capitalise on rising popularity of tennis](9c52eed2-64a9-4dd1-8ca8-cf212d384a28.md) · *ft*
 - [African jewellery designers bask in London V&A limelight](8cdf16ff-3b38-4f39-9410-23cc79414c0a.md) · *ft*
 - [Jewellery houses woo VIPs with first dibs to high ticket items](3d14697d-a6a6-4965-9e44-f4fc9592c9ed.md) · *ft*
@@ -26,29 +27,39 @@
 - [Industry promises green mindset but remains dedicated follower of fashion](35fd0dbc-dbfd-4be5-8191-e47b58d3ab47.md) · *markets*
 - [Japan’s former prime minister Shinzo Abe shot and killed](de7116d5-f68b-46c9-9681-368f97f7ad15.md) · *ft*
 - [Ashley Alder to chair scandal-hit UK Financial Conduct Authority](6db263ca-059d-4d36-8d1d-6d4ce8accb46.md) · *markets*
+- [Letter: Merkel’s record deserves a more generous assessment](aef32bb2-3d5d-4c77-baf3-5c7e2635b3fb.md) · *ft*
 - [Letter: Macca’s Glastonbury show captures economic mood](0c2c8da7-5b7b-4227-b1cb-6d07629386d2.md) · *ft*
 - [Letter: Nato should be ready to suspend Turkey’s membership](f6292e9a-7608-4df8-8a88-b175a873dbec.md) · *ft*
+- [Britain after Boris](6e8a95cf-64ac-44f1-bc30-c68be8ec89be.md) · *ft*
 - [Western investors flock to China equity ETFs](9fffc0b6-86b3-4b53-8f11-9b9f57fd1164.md) · *markets* (equities)
 - [Twitter’s CEO seeks to ‘swing back’ in Elon Musk takeover battle](3a492625-75b0-4265-99b5-2d4490403809.md) · *technology*
 - [How to really change someone’s mind](fbaafd3b-68b3-4832-bebf-b572dc0472c3.md) · *ft*
+- [US rolls out Covid jabs for under-5s as others weigh up similar move](c082dcc6-513a-4b71-846a-c0f2cdf66a9d.md) · *ft*
 - [Should artists have a stake in their own work?](457b89b8-8a60-42ed-a71c-f6c504b10864.md) · *ft*
 - [British retail investors keep faith with US stocks](199670fe-063b-48cd-8bf5-7be80b3e0f19.md) · *markets* (equities)
 - [How retail investors can navigate the rough terrain of US equities](ee21a9c4-2162-4508-9a17-4f01d8c2d3d5.md) · *markets* (equities)
+- [The brash, bleak urban visions of photographer William Klein](9346d547-b8a6-4314-852b-973b4195b5df.md) · *ft*
 - [Her husband was abusive. He was also a cop. Is there a link?](9c4f8ad9-f781-4a3d-b2bc-61218231617a.md) · *ft*
+- [Covid’s chronic effects loom increasingly large](63dcc4d1-8b53-4110-bd44-10e3d1d98585.md) · *ft*
 - [Boris Johnson/leadership: in business and politics, turnover is on the rise](dd9471d9-34f6-47e5-8023-3ed15386f646.md) · *lex*
 - [Post-Johnson Britain must reset relations with Europe](8b5df060-b7fc-48ac-9d31-6731a5be73c3.md) · *ft*
+- [Uncomfortable echoes of the 1970s](61f84a77-a9dc-4198-9819-5e70057cfb24.md) · *ft*
 - [Lloyd’s of London set to stay in landmark City building](0b0837a7-6d11-40b9-a6b5-5afa2cd5c925.md) · *ft*
 - [Farmers feel heat as northern Italy suffers worst drought in decades](d4d75c22-3a14-4a6a-bd8f-4aaff510557f.md) · *markets*
 - [The Lovers by Paolo Cognetti and Impossible by Erri De Luca — mountains of the mind](e98d68d4-da0e-4de4-98b5-b41f52420f92.md) · *ft*
 - [Nail it like Nadal: the ultimate tennis holiday — coached by Rafa’s mentor](0e22b6f9-1bb2-4dff-84f0-75aee16bfbff.md) · *ft*
 - [Germany dims the lights to cope with Russia gas supply crunch](d0c5815f-f0a2-49ad-8772-f4b0fbbd2c94.md) · *ft*
+- [Britain after Boris](800fae65-40af-4a81-ad79-616d5ec63e6d.md) · *martin-wolf*
 - [A SoftBank trader pulls the escape cord](86b0b754-cad3-4035-9ac3-517eda59af55.md) · *technology*
 - [What Boris succession could mean for Northern Ireland](e9d3f05d-6eb4-4954-bfe3-fe653146d72d.md) · *ft*
+- [Crypto is working without a net](a8f290b4-aa92-429e-9ab4-725bdf830753.md) · *unhedged* (markets)
 - [Bella Hardy: Love Songs review — folk music with a punk energy](046c0816-a3cb-407a-babc-9e2c95d7719a.md) · *ft*
 - [World leaders stunned by fatal shooting of Shinzo Abe](939ea9cc-bd25-46d6-8df7-8717d7a08dc9.md) · *ft*
 - [Further reading](fa2676df-b338-400d-b14b-e1787c29b083.md) · *alphaville*
 - [US government debt under pressure after strong employment data](48c7041f-1fa4-42ee-99f6-4a5955668fb6.md) · *markets* (equities)
 - [Vistry stays upbeat on robust demand for new homes](b97697ab-235c-4bfc-bfbc-abec65664261.md) · *ft*
+- [Persuasion film review — all the joys of Regency England with none of the cholera](7a7d51cc-37e4-4582-86f4-c29be9a90005.md) · *ft*
+- [Looming energy bill blow to UK households adds urgency to leadership race](66d629df-d29f-40ee-b75f-f4375ce31d8d.md) · *ft*
 - [‘In London, Mercury was never in retrograde’](0e4088aa-73de-497a-a6ca-380a789225d4.md) · *ft*
 - [EU securities regulator warns it would ‘struggle’ to run live trading databases](5e96ca79-bcab-4d68-a52b-fc0b9ff1cdf1.md) · *markets*
 - [Guggenheim director Richard Armstrong: ‘I’m calm about the whole future of museums’](3e13c600-0f35-421e-9d81-aa9cef7d70cd.md) · *ft*
@@ -56,26 +67,41 @@
 - [Wu-Lu: Loggerhead review — an anti-gentrified soundworld](c433d8bd-c070-4ea6-a99d-938c37ab3ca5.md) · *ft*
 - [Burna Boy: Love, Damini review — Afrofusion star and famous friends offer plenty to enjoy](6442fefd-3d09-45a6-af29-a7f96c3958fa.md) · *ft*
 - [Aircraft leasing group SMBC Capital takes $1.6bn hit from Russia](f28d499c-c1df-4811-a2a8-43101e040a9e.md) · *ft*
+- [The home in 50 objects from around the world #36: the Lamport Gnome](7ba9f444-72fd-44bd-ad91-877775e8b4c2.md) · *ft*
 - [Magnificent meadows: the revival of a vanishing habitat](ac0fd821-7b21-4fce-a989-ed8f14e05b1d.md) · *ft*
 - [The Saint of Lost Things by Tish Delaney — sins of the mother](ea4e2595-7dab-4525-9909-504891258aad.md) · *ft*
 - [Briefly, a Delicious Life by Nell Stevens — a voluptuous delight](ff5eb00a-5610-4344-8c03-766998c5c980.md) · *ft*
+- [Venomous Lumpsucker by Ned Beauman — brilliant creatures](5b19eee2-772c-45ad-8290-35eca63bc471.md) · *ft*
+- [Hollywood Ending by Ken Auletta — the rise and fall of Harvey Weinstein](75067c4f-7b01-4fbb-9227-4cc36cfe0814.md) · *ft*
+- [Boris Johnson’s parting gift to conversation](9f28eefd-c678-49f4-81a6-6e9ca0a2852f.md) · *ft*
 - [Why we must protect our cities’ adventure playgrounds](67b28ff8-9b86-4cbf-a9e3-5c99a889d365.md) · *ft*
 - [End of the affair: London’s super-prime market breaks up with Russian money](9db4fb78-6ead-4da8-b13c-5684d8191b2e.md) · *ft*
+- [JD Sports hires Morrisons’ Andy Higginson as chair](6c18ac2c-1cc4-4600-8830-299989ecf0c0.md) · *ft*
+- [Les Siècles breathe fresh life into Ravel’s piano concertos](8b0779b6-2d5c-44d5-9579-9a23260a8cbe.md) · *ft*
 - [Cardenas, Allison & Nash capture the healing power of the blues](ef5aa178-eacd-440a-8807-ffc12e1a66c8.md) · *ft*
 - [Amigo warns on cost of living crisis as it seeks to restart lending](d6eaccf0-fe26-4c31-bf74-cf0dce26172b.md) · *ft*
+- [FT Weekend Quiz solutions](0ce52372-4c55-44ea-8ffb-92b8e4bc9b1d.md) · *ft*
 - [The high cost of British frivolity](bf44c48b-2deb-477c-bcc0-1591a3d605dc.md) · *martin-wolf* (gillian-tett)
+- [Are gas and nuclear green? It depends who you ask](a2c394be-1a57-4ee6-b0e9-f9367bb864ff.md) · *markets* (gillian-tett)
+- [The return of an Arctic survivor](6605a6bd-3fb1-45a2-8003-4e99187178d5.md) · *ft*
 - [FT Weekend Quiz: Simply Red, Beatrix Potter and John McClane](362d4613-7eb6-4670-99f2-f3840f8ed550.md) · *ft*
+- [FT Weekend Magazine Crossword Number 597](88b7d12c-585f-46f1-9d07-be9b188f7da5.md) · *ft*
 - [Sepp Blatter and Michel Platini acquitted of fraud by Swiss court](1a9a46a4-49f6-4e96-86ad-a38e2f9fabec.md) · *ft*
 - [Emily Oster: ‘When you write about parenting, everything is polarising’](d17fb7c8-9055-49ab-9741-1c4a8ea9e6ab.md) · *ft*
+- [Bonds regain some sparkle after grim reset](712948a6-1758-42c3-8ec5-a3348bd3d2bc.md) · *markets*
 - [Keir Starmer cleared after UK police complete ‘beergate’ probe](3e1f2773-8503-4710-83b7-95a41530c00a.md) · *ft*
 - [The Lex Newsletter: how long is too long at the top?](ac4a183c-f1b4-4580-83db-d069c5c0771f.md) · *lex*
 - [Boris Johnson under fire for staying in Number 10](5cbe4417-41be-4e2f-97fa-9db8ed8997b1.md) · *ft*
+- [Crypto lender Celsius sued by its own ‘hapless’ money manager](773a963a-e6d0-415f-bf0a-8f3fcc8022c3.md) · *alphaville*
 - [Shinzo Abe, influential Japanese prime minister, 1954-2022](815266b9-30af-475d-b0bb-f34438206488.md) · *ft*
 - [BHP will face £5bn High Court lawsuit over Brazilian dam disaster](75ffb4eb-195f-460c-b2b0-dfece3b60ab9.md) · *markets*
 - [Japan property: weak yen not enough to boost local Reits](2a3fd209-33eb-4345-bd85-736a9e6c4ae9.md) · *lex*
 - [Lufthansa and KLM cancel flights and limit sales of cheaper tickets](01652079-737b-49e2-bf15-c123cedf8014.md) · *ft*
 - [Gold falls below $1,800 as investor appetite wanes](ace6ca66-2843-4405-8b46-514a986dd636.md) · *markets*
 - [Banks line up for French state buyout of EDF](96336649-eff5-44af-850b-8996d4bde19c.md) · *ft*
+- [UK fuel retailers are not inflating pump prices, finds probe](8b15e8cd-ddf4-4a50-80ac-87e821d4aa26.md) · *markets*
+- [Biden signs executive order aimed at protecting abortion access](906c1135-32f5-498d-9bcd-f6edfda85018.md) · *ft*
+- [The fall of Boris Johnson](7d88807d-f487-4734-974d-e9a27a138787.md) · *ft*
 - [EasyJet under fire as flight chaos exposes carrier’s operating model](ada5dfc3-0e6b-4657-a662-2e6e72968e44.md) · *ft*
 - [BoE says overhaul of insurance rules cannot be a ‘free lunch’ for sector](d93b1154-b66c-4ade-98b5-fea7ed053615.md) · *markets*
 - [Mark Rowley named London Met Police commissioner](1de1380a-c423-43c3-a223-a4ee82e2fabe.md) · *ft*
@@ -90,6 +116,7 @@
 - [Aix Festival reviews — a spellbinding Moses and Pharaoh, a gut-wrenching Resurrection](cb196d33-7cc6-449d-9901-e2ea78563bae.md) · *ft*
 - [Global Britain’s non-dom dependence](6de462e3-0634-4ced-994f-7c1a72d95687.md) · *alphaville*
 - [Top Fed official warns of ‘serious vulnerabilities’ in crypto industry](f829b649-a358-43e5-8b3e-e6748788e76b.md) · *markets*
+- [Citi forced to update disclosures on Russia exposure by SEC](76a0e62c-83b1-4e05-9850-c9e96cef1a03.md) · *markets*
 - [Angola’s former strongman José Eduardo dos Santos dies](3f7fba0e-72df-42a0-8f0f-ab595dc7d46e.md) · *ft*
 - [What the Conservative party wants from its next leader](54f88e66-6f1a-41b2-b299-2d6f57892b98.md) · *ft*
 - [Directors’ Deals: Chair adds abandoned THG to shopping cart](43b13ee7-64c6-4bda-bbb4-1e13cb26d948.md) · *markets*
@@ -108,6 +135,7 @@
 - [Twitter steps up efforts to seal Musk deal](fda1961e-cc75-4d1e-bac8-e6365aeb71c2.md) · *technology*
 - [After the fall: the legacy of Boris Johnson](a2839a82-d5a2-4ae7-ae6e-b8089502933c.md) · *ft*
 - [Odesa reduced to eerie silence as port city endures crippling Russian blockade](48a124e3-8c3e-4553-8190-83f3aa984e56.md) · *ft*
+- [Letter: Out in the sticks, cashless banking fails to catch on](b25684f4-a44d-4c2e-b443-e4c40c901454.md) · *ft*
 - [Letter: Social housing that looks and feels right for today](51f644b5-8b5d-46b3-94cc-e4e3a3f21d74.md) · *ft*
 - [Letter: Beware the chemical threat that cosmetics pose](e5f31038-7b5f-4c7e-980f-5f3a6dd4c8a3.md) · *ft*
 - [Letter: Law firms’ billable hours are a pernicious practice](009d07aa-d8e0-4749-9f1f-b4dba15f8f92.md) · *ft*
@@ -115,11 +143,14 @@
 - [Letter: Heathrow baggage reclaim is quite enough friction](424b07da-6103-4565-8e4c-aa396e8186c7.md) · *ft*
 - [Letter: Republicans were once big advocates of green policies](caf0ab6c-32c2-40c7-8e69-f27fee504323.md) · *gillian-tett*
 - [Letter: Legacy of London’s Olympics shows the regeneration challenge](549869a8-fb9a-4f97-aead-c2095280bc57.md) · *ft*
+- [Correction: Clarence Thomas](b41d15cd-44a8-40f6-a74e-c4ec9b08f067.md) · *ft*
 - [Correction: Fusilier Lee Rigby Islamist killers](55025c88-19aa-4634-8422-b8123c092c61.md) · *ft*
 - [Crypto exchanges and retail brokers vie for customers as trading ardour cools](428fc178-c563-428b-ad10-c789c8beb674.md) · *markets*
+- [Nobody does the beach better than the French](588dc1fb-ce06-4b24-808e-570ff25ae7af.md) · *ft*
 - [The nation that laughed itself stupid](b8af793b-9189-4d44-a2ee-4ce9ac6dafe4.md) · *ft*
 - [Home truths: how our domestic spaces shape the way we live](1a557aaa-7586-40bc-a909-f2bae81324c2.md) · *ft*
 - [Elon Musk says he is terminating $44bn Twitter deal](30a85550-0586-4b99-8763-609dd7e45508.md) · *technology*
 - [The ‘nutty’ professor behind rise of China’s electric vehicle giant](367af909-5cdb-4780-a577-b84f815bcddd.md) · *ft*
 - [FT Crossword: Polymath number 1186](70bb44ec-2eb0-4705-8c75-b20d43147e6b.md) · *ft*
+- [FT Crossword: Number 17,142](5d4d6489-979b-4cc5-a374-482aae354062.md) · *ft*
 - [Former JPMorgan employees ‘scammed the metals market’, prosecutors say](cbfd2c18-633b-479c-bc8c-d643dae60784.md) · *markets*

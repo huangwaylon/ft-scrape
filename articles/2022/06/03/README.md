@@ -1,25 +1,32 @@
 # 2022-06-03
 
-113 articles · [June 2022](../README.md)
+123 articles · [June 2022](../README.md)
 
+- [‘All the power is in his hands’: why Xi Jinping remains supreme](20b0ffef-1cd1-437b-9552-a47924845521.md) · *ft*
 - [Hargreaves Lansdown bets on ‘hybrid’ financial advice to keep aspiring retirees on board](0803ab39-471c-48d3-b798-688746d455fc.md) · *markets*
+- [Further reading](66b57562-76ac-4194-aef9-fd3972c5e553.md) · *alphaville*
 - [David Canzini, the low-profile figure behind Downing Street’s reset](97bae2cb-57ba-4385-9364-e77af497dc7c.md) · *ft*
 - [Gas traders rush to secure LNG tankers](bc66773f-b1fb-4105-83c6-582a2c7735cb.md) · *markets*
 - [Queen celebrates her platinum jubilee](41ed3996-1dea-42fa-ad9c-f19d05824dcb.md) · *ft*
 - [Chickenomics highlights Fed’s challenge](3eacab7b-f884-4848-9bba-39b70e14db41.md) · *alphaville*
 - [The art of the greenhouse](46274a13-1b48-4e54-b12f-58d281733793.md) · *ft*
+- [Letter: Why Britons are blinded by the monarchy’s appeal](5a58f9ef-ba02-4346-b77a-107e13d6ba00.md) · *ft*
 - [Letter: Let’s hope UAE-Israel pact has regional domino effect](185d1dc6-be8a-4d3c-9f85-680b44fbaa65.md) · *ft*
 - [Letter: Constant focus on chief executive pay can be counterproductive](14fcff47-403f-4185-a1fc-a58e802d2425.md) · *ft*
 - [Luna crash sends a chill through decentralised finance market](c10bc6f7-abbe-45dc-9367-042186c3336f.md) · *markets*
 - [‘They break the rules of war’: Ukraine conflict fuels Russian military brutality](fb593be7-f1a1-4965-b6ab-1290fe2a8086.md) · *ft*
 - [Bukalapak races to bring Indonesian roadside kiosks online](bab714a4-da82-4264-9252-b5ccee01f635.md) · *technology*
+- [Sandberg’s legacy: ‘Facebook would not be Facebook without Sheryl’](54a1ad4b-46d7-40cd-8c45-814f2c98c8dd.md) · *technology*
 - [Dubai’s resurrected ‘World’ archipelago gets its first hotel](85b2df01-d652-4bc8-9005-25fc2a57a093.md) · *ft*
 - [For men, summer hats are a tricky thing](e8483bfb-e9b1-4af4-ae0c-f7332c9c4bcf.md) · *ft*
+- [Investors return to Chinese stocks after sell-off triggered by Covid and geopolitics](5368c65d-3cf0-4a96-ad10-820f854d01f0.md) · *markets* (equities)
 - [The trouble with pension projections](451b0b62-a8d3-42ca-806e-3fac4cacdb7e.md) · *markets*
+- [Draghi reforms make waves on Italy’s beaches](7d0458d7-c99d-44e0-8690-be916a127558.md) · *ft*
 - [Matthew Bourne: ‘We tell stories. It’s what we’re best at’](b64b652f-1c6b-4179-a370-35ea8bcbee3d.md) · *ft*
 - [A constant Queen for a changing realm](711102b5-dddc-48fe-9e26-22ae752c55d8.md) · *ft*
 - [Global energy upheaval offers Argentina’s ‘Dead Cow’ a new lease of life](e8c4b618-0093-4bc1-ade5-81bd4bf1cbb0.md) · *markets*
 - [Ben Okri: three sonatas for a Queen](27f22f1c-0b14-4d49-940a-981cc9ae978b.md) · *ft*
+- [ESG exposed in a world of changing priorities](6356cc05-93a5-4f56-9d18-85218bc8bb0c.md) · *markets* (gillian-tett, technology)
 - [Elizabeth in India: the steel beneath the hats](f25a0504-92aa-423a-aff9-59e9b1f5d3b5.md) · *ft*
 - [Even when you do succeed, sometimes it pays to try again](c8f8a57e-4c78-45be-9aeb-0fe709ce96ea.md) · *ft*
 - [Jamie Dimon: Wall Street’s least woke weatherman](df0f030c-0a4d-4b18-a08c-c1630ae94d12.md) · *ft*
@@ -84,6 +91,7 @@
 - [The Queen’s absence from St Paul’s shows a monarchy in transition](9d663855-cf91-43f1-9990-30a201d098a0.md) · *ft*
 - [UK to unveil new digital strategy to nurture technology sector](25a6bad0-c15a-4442-ba34-53bd66297bc7.md) · *technology*
 - [17 stylish buys from Ukrainian designers](d004dcb2-4578-4089-ade8-f41a9c2034ba.md) · *ft*
+- [Robert Mapplethorpe’s flowers of romanticism and rage](73430f17-8c6a-4091-ae8f-f4734754a8ea.md) · *ft*
 - [Rejecting top graduates is no way to run a government — or a business](057738a3-a613-448e-9abc-f262e8e0412a.md) · *ft*
 - [Germany approves €100bn fund to modernise its armed forces](d24a5196-fa4e-415c-a9d5-bc19fad93197.md) · *ft*
 - [Administrators of Neil Woodford’s collapsed fund hit by lawsuit](ab77dd34-1e7f-43a7-9667-27e40e7873b5.md) · *markets*
@@ -100,11 +108,13 @@
 - [Letter: Isn’t England the Union’s real problem child?](df8d184d-7d3f-4b60-a028-1b8c4e742576.md) · *ft*
 - [Letter: Pivot to bullshit for a prosperous retirement](745b3c15-0b0e-438f-9f31-52113cde1d69.md) · *ft*
 - [Letter: Why space junk may explain UFO sightings](b7390597-9b93-4b7a-ad5b-c9f56e1ce4c4.md) · *ft*
+- [Letter: Abortion pits democracy against authoritarianism](78b6b3d4-5946-4490-bd03-0c5a0ec69b7c.md) · *ft*
 - [Letter: Sunak handouts highlight the case for land value tax](3b1372b9-089c-4af8-b507-8189e5265da1.md) · *ft*
 - [Letter: It’s OK to say a female boss is not ‘the man for the job’](24228b3c-0912-467b-9156-0ebd637d2608.md) · *ft*
 - [Letter: Palaeontologists would never make such an error](9c054b3c-a63e-49ab-8fc5-a57535353a65.md) · *ft*
 - [Letter: Architectural historian recalls a concrete example](2b618294-9150-43f5-b8b3-cd4ef2ced843.md) · *ft*
 - [Letter: Let’s hallmark green investments like the City guilds of old](55b84a92-a63c-4dcf-b912-e3ad6bc2547c.md) · *ft*
+- [Roman Abramovich-owned UK telecoms group to be sold for £1 to tech entrepreneurs](624482dd-0a83-4377-b846-a6bc7dad7cef.md) · *ft*
 - [A northern English town lauds the ‘Shakespeare effect’](df6ad3df-c0f4-41da-b80e-6d4617be7bbb.md) · *ft*
 - [Don’t romanticise the global south](fcb92b61-2bdd-4ed0-8742-d0b5c04c36f4.md) · *ft*
 - [A memoir of the Queen in her early years on the throne](f93c872f-0d07-4e8c-80e0-22f26f8456d9.md) · *ft*

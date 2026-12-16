@@ -1,11 +1,12 @@
 # 2022-07-01
 
-148 articles · [July 2022](../README.md)
+155 articles · [July 2022](../README.md)
 
 - [Letter: War in Ukraine highlights decline in US power](0f2688d8-4238-44c0-941d-7dbb760e7252.md) · *ft*
 - [Central banks look to China’s renminbi to diversify foreign currency reserves](ce09687f-f7e5-499a-9521-d98cbd4c5ac1.md) · *markets*
 - [Letter: Africa needs the world’s help to build its economies](37b67104-dfc4-468b-9a5e-f964847c35fc.md) · *ft*
 - [The ‘quislings’ who helped Beijing crush Hong Kong’s pro-democracy campaign](f5346408-cebd-495c-8dae-23f762c8e8ca.md) · *ft*
+- [Record rise in sea levels as UN issues climate warning](e659c92e-96ae-4cc6-8c6a-528c5a182df5.md) · *ft*
 - [UK ministers clash with watchdog over insurance rules shake-up](9ad560b5-071b-4ac9-9abe-7d2de1b57e7b.md) · *markets*
 - [Simple changes to the UK energy levy can help restore confidence](5be6f779-7786-4c3b-b254-a7e7271a5d81.md) · *markets*
 - [Geographical diversification driving wealth to Asian region](934b24da-ec04-4239-9752-5f86361b61ab.md) · *ft*
@@ -15,6 +16,7 @@
 - [Letter: There’s no point blaming Merkel for Russia conflict](b5239706-d602-4e5e-af90-2876c4c4c25c.md) · *ft*
 - [Letter: Brexit, not the protocol, challenges Good Friday Agreement](8a3a6791-989b-4b8b-b6a7-e67875deb305.md) · *ft*
 - [How to train for tennis — and recover](07072c6c-4eb0-436c-81b5-1b003456752a.md) · *ft*
+- [How to spend responsibly in retirement](01faeb10-5880-4dea-8d6b-8affa3f6591c.md) · *ft*
 - [How the England men’s Test cricket team have transformed their fortunes](b425f198-afea-4402-96a8-7295a2dc7627.md) · *ft*
 - [How to save more lives and avoid a privacy apocalypse](fa2683ec-fca0-4c5f-805c-531f1412831e.md) · *technology*
 - [US Supreme Court’s blockbuster term reverberates through America](89cf1e13-aa69-495a-aa85-df56a2100c24.md) · *ft*
@@ -37,6 +39,7 @@
 - [Britain’s star-spangled Spac disaster](b9ef6684-ac59-459e-91ad-074b3eba7881.md) · *ft*
 - [China’s middle class dreams of leaving](92f3665c-3d89-4ed7-9147-3d8bf50d01bf.md) · *ft*
 - [Introducing: Hot Money](e8798f9f-b966-456f-97f4-3fbdc2f6e41b.md) · *ft*
+- [We may not agree with the Taliban but we should help Afghanistan](c5d735a0-c037-4e44-a6b1-6b6962900504.md) · *ft*
 - [China’s middle class dreams of leaving](6e1c3f30-f052-47e2-a987-19335e27836a.md) · *ft*
 - [Xi Jinping marks Hong Kong handover with call for ‘patriots’ to bring order](05b57511-333f-41da-a532-5d94f77b57a2.md) · *ft*
 - [Prague takes over EU baton from Paris](aeea1456-1952-4879-895a-def582d1706b.md) · *ft*
@@ -63,6 +66,7 @@
 - [Klaus Schulze finds cosmic beauty in the sci-fi-inspired Deus Arrakis](4d161e71-a7db-4baf-914c-5b841f3606aa.md) · *ft*
 - [The looming risks in private equity returns](b8bb3343-5eb0-422b-ac0c-95ddb5762b50.md) · *markets* (equities)
 - [Volvo to open dedicated electric car plant in Slovakia](05fbe222-e20f-4b2a-82de-2fe2e7251d6c.md) · *ft*
+- [Citi in talks with Russian buyers over sale of local operations](d8853759-418b-41d1-99d5-5165a0342244.md) · *ft*
 - [Russian missile strikes on building near Odesa kill 20, says Ukraine](1734e646-6b7b-4018-a26c-d0e4ab62d324.md) · *ft*
 - [Eurozone inflation hits record 8.6% in June](cb77a45e-0b61-4be3-a7c2-54498c78c808.md) · *ft*
 - [Emergency by Daisy Hildyard — a complicated hymn to nature](e74629c1-20ac-4912-8d18-ea6d05ccd260.md) · *ft*
@@ -89,6 +93,7 @@
 - [Amazon signs Champions League football streaming deal in UK](0de893be-ecdd-4430-9092-c873775716c2.md) · *technology*
 - [The Lex Newsletter: stress tests, sanctions and strikes](684e196b-018a-4a6d-9e2f-aee44ce2c9a1.md) · *lex*
 - [Serhii Plokhy: Putin’s imperialist narrative ‘is being crushed’](05bdabc8-e027-4600-a20e-aaad1d6c2f2d.md) · *ft*
+- [Walgreens: without a sale of Boots, US group needs a health check](d5d37298-d4ee-49c4-ae5c-69890706be71.md) · *lex*
 - [Holidays from hell: tell us your experiences](c091e8e7-5c03-4d20-b282-4190fda41a31.md) · *ft*
 - [Booze’s squeezed middle](628a6c48-05f3-49f8-a0c3-9b6b5fbb8876.md) · *alphaville* (markets, equities)
 - [Omicron variants drive 34% jump in England’s Covid infections](f765fd55-3a2c-4dd6-b863-61854c9a7e67.md) · *ft*
@@ -129,6 +134,7 @@
 - [Letter: The protocol isn’t a threat to Good Friday Agreement](fa4683a8-82c5-4228-9adb-170138f41a13.md) · *ft*
 - [Letter: No link between board diversity and profitability](3080dfc4-94dc-4a69-89e7-36d40bfe8cf3.md) · *ft*
 - [Letter: Women’s abortion rights usurped by Christian right](27134a91-3e58-47f1-882f-e91c3152fc5b.md) · *ft*
+- [Letter: Let’s hope China doesn’t follow Russia’s example](4d6f5655-a4c8-49d2-8572-4f7276302d6d.md) · *ft*
 - [Letter: Henry VII’s mass appeal](8c9882e0-40b0-409d-a042-de8c72cc7bfe.md) · *ft*
 - [Mexico presses ahead with multibillion-dollar bet on fossil fuels](10e00147-7f47-439a-8201-ff0e8884f0aa.md) · *markets*
 - [Tech’s downturn and two half hitches](542b2363-c43d-49b3-a4a1-6441d3864cec.md) · *technology*
@@ -148,5 +154,6 @@
 - [Economics class video: Farming — the difficult first step towards net zero](2aa8f89e-6cb4-4538-86ef-587173741a32.md) · *ft*
 - [FT Crossword: Number 17,136](b9f7d23c-a74b-4d37-abd3-5b08cd682b76.md) · *ft*
 - [FT Crossword: Polymath number 1185](66dd7707-de08-49b6-9552-db4f6c98c35e.md) · *ft*
+- [Covid could not sink cruise lines — but they now face an iceberg of debt](7a486b7b-e92f-47b7-a6bd-9da9637b42ac.md) · *ft*
 - [Boots left in limbo as bids fail to emerge](ef04cc7c-0b51-404e-9e40-58e10e9b8f75.md) · *ft*
 - [Biden administration floats new oil leasing plan in Gulf of Mexico](352462d9-50bb-4249-ba4e-d10422913bb4.md) · *markets*

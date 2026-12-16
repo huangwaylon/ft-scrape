@@ -1,8 +1,10 @@
 # 2022-07-07
 
-126 articles · [July 2022](../README.md)
+151 articles · [July 2022](../README.md)
 
+- [India and UK to seal trade deal in ‘next few months’, minister says](ba1c2233-8e1d-4c35-bbe3-0a703fcbdc1d.md) · *ft*
 - [New Covid variants threaten China’s mRNA vaccine hopes](1ce91ee9-5e74-40db-80ec-fc2cbe97533d.md) · *ft*
+- [Europe’s biggest biogas producer warns EU targets unachievable](4b58d5d0-422d-4aeb-a455-5e11ffc8339a.md) · *markets*
 - [English farmers count cost of changes to subsidy regime](a0545e8f-c2be-4eb4-95e4-3fe5cc962463.md) · *ft*
 - [AO World pressure heralds a different kind of retail crisis](0efcbb45-70bb-4349-abf0-fad6033b2160.md) · *ft*
 - [Russian oligarch-backed LetterOne sues PE firm that manages its billions](6545e2a0-2b4d-4067-9ce8-8bbcdfee41b0.md) · *markets*
@@ -10,13 +12,18 @@
 - [How China’s BYD played catch-up with Tesla](ca84dfad-328b-4893-ab03-cf7c8205994e.md) · *ft*
 - [The soft power of Emilia Wickstead](7aa87fa7-81b9-4089-9f44-35d5813be8ba.md) · *ft*
 - [Marxism degrees are having a moment in China](0b82a602-063a-4d38-ba08-b6c30616de04.md) · *markets*
+- [Tennis star Johanna Konta’s favourite places in London](c31980e4-a890-434e-b0e0-9eb28455d154.md) · *ft*
+- [Cathie Wood’s flagship Ark fund draws in $1.5bn even as tech stocks tumble](550a21d0-de2f-43dd-8f9c-9a87e6643d6e.md) · *markets*
 - [What can pension savers do in bleak markets?](69bd825a-f84b-40f7-9d72-ab6c00eddd13.md) · *markets*
 - [Amazon pins hopes on influencers to crack livestream shopping market](7a7766aa-11d7-4f9d-a440-79841fee7c09.md) · *technology*
 - [‘No big company is coming to the city’: biotech developer bemoans New York’s status](0b37f8a9-abac-4a44-aefe-199769d5f256.md) · *ft*
 - [How three brothers ‘captured’ a country](0b13099f-a152-45fe-b363-bfd2d6aee056.md) · *ft*
+- [UK fund managers lobby for approval of blockchain-traded funds](b29b8e67-01ae-41b2-a238-aecfa7be0609.md) · *markets*
 - [In the ultimate coup for the right, it’s Justice Thomas’s Supreme Court now](b188c7dc-8374-47da-9222-a53141a04bbd.md) · *ft*
+- [HMRC victory in Alan Parry tax case raises uncertainty for freelance workers](bbdf8409-07b7-4293-91d9-648955bf04cb.md) · *ft*
 - [Russia prepares to mobilise economy for longer war in Ukraine](fe233252-69fa-4259-8b35-a34d8738b968.md) · *ft*
 - [Failure of US climate leadership compounds fears for COP27 summit](43f24ec0-fe06-4705-8298-c060bce8286c.md) · *ft*
+- [Fruit becomes a luxury in Erdoğan’s Turkey as inflation threatens re-election bid](aeac051e-9ab7-45e8-87a6-a728fc9a0f94.md) · *ft*
 - [The RSC’s Richard III is a powerful portrait of savagery — review](4ac051be-9247-4995-aab6-e2aa6a3518c9.md) · *ft*
 - [French finance minister says EU debt rules are ‘obsolete’](dde19dbd-80fe-4bda-95a8-55cf38ebfa82.md) · *ft*
 - [Can a private equity firm cut ties with its biggest investor?](0fcf2b2f-74fe-4c9d-81cf-ec3d3d34d970.md) · *markets*
@@ -24,10 +31,14 @@
 - [Ukraine: a view from the Baltics](6c4ecab4-37fe-49ea-a7ba-02fef4ac55f8.md) · *ft*
 - [Leadership: Six Studies in World Strategy by Henry Kissinger](0e70845c-43c2-49f9-8138-7a9c176c9938.md) · *ft*
 - [Niger: the west’s bulwark against jihadis and Russian influence in Africa](744bea94-3b18-47d5-8e53-e87ab9efef9a.md) · *ft*
+- [Marxism degrees are having a moment in China](4800398d-bfd6-4848-bd05-17bb645a1828.md) · *ft*
+- [Increasing calls for Boris Johnson to resign](1fe5dc5f-1300-4cff-b8b2-e33c235a9004.md) · *ft*
 - [Rethinking the value of collateral for money markets](cc36ba26-edc5-441c-b05e-f270843f84c7.md) · *alphaville* (markets)
 - [Hungary and Poland: Decoupled but still waiting for EU money](11081521-2377-4462-878a-486bdd223e3f.md) · *ft*
 - [IEA warns on China’s dominance of solar panel supply chain](6b17331c-8ea1-49ab-a95a-9d72e84493cf.md) · *ft*
 - [Recession speculation comes for commodities](5018e71b-71c8-4c3b-886f-9fe7e4cfdcba.md) · *unhedged* (markets)
+- [Private equity platform doubles assets under management](09013767-908e-46d2-9171-7dc871cb0bc1.md) · *markets*
+- [Jacinda Ardern warns against ‘self-fulfilling prophesy’ of war in Pacific](737bf178-0b81-49b5-943b-cf21e1c8b1f8.md) · *ft*
 - [Currys and Entain warn consumer slowdown will hit growth](92cb2c1b-369d-4f51-8d0c-521e9a2d6f93.md) · *ft*
 - [Boris Johnson to resign as prime minister as UK government crumbles](57dd3b64-06a8-4c2b-9a84-f5e8381f3b6c.md) · *ft*
 - [Samsung’s subdued profits reflect fading pandemic electronics surge](6e9143e2-0aff-4800-adf3-a7189317b363.md) · *technology*
@@ -41,9 +52,11 @@
 - [Boris Johnson had to resign — junior ministers forced his hand](8579ad9a-5b2d-47ee-bd2f-77fb85155608.md) · *ft*
 - [Beijing decries India’s ‘frequent’ probes after raid of phonemaker Vivo](308b9ef8-02c5-4d0b-9062-ee2e19dc986b.md) · *technology*
 - [Fashion buys with fringe benefits](c2ada59b-29e5-47b2-948b-bc3011067d37.md) · *ft*
+- [UK public finances on ‘unsustainable path’, says OBR](ae63f4fb-184e-42b0-8d46-7a8a9be89cf4.md) · *ft*
 - [A Brit chef’s French adventure ticks all the boxes in Languedoc](67287f6b-de8b-4408-81b2-a323177b4577.md) · *ft*
 - [Is the west’s increased defence spending even necessary?](8934b417-fd72-404f-96a8-de4c26e08be4.md) · *ft*
 - [Ukraine’s reconstruction plans are appropriately ambitious](3087aeb3-fc37-4ff6-8645-3e428a6568fc.md) · *ft*
+- [UK unveils biggest round of clean energy subsidies](1edba6f4-295e-44b8-9d97-82bc4d3c04ec.md) · *ft*
 - [Jet2 warns UK airports are ‘woefully ill-prepared’ for holiday season](12d9094a-3f34-4a77-a84a-18ffcd12458b.md) · *ft*
 - [Boris Johnson goes, but what comes next?](c0ae7f35-bb9b-465f-8701-5c21e61b5530.md) · *ft*
 - [The Baby, TV review — horror-comedy fails to raise laughs or goosebumps](de1eff96-9865-44ad-b715-8c742b373709.md) · *ft*
@@ -54,11 +67,13 @@
 - [Johnson’s successor will have to repair Britain’s status abroad](a97f4c19-a3b1-4bf0-a864-060c3f15bcf9.md) · *ft*
 - [Islam revisited — painting a more realistic portrait of the faith](e8ef92c6-acda-4cf4-95d8-9b7d396438cc.md) · *ft*
 - [London sales show signs of buyer fatigue](0d949c37-6335-4125-9a00-2bcde296f632.md) · *ft*
+- [Author Jamaica Kincaid: ‘I didn’t know I should be afraid’](4b54c84f-ecbb-4122-8ae8-ba299a01c88a.md) · *ft*
 - [Evergrande changes gear with launch of first electric car to shore up revenue](3feb723a-ca62-4f37-af8e-0636aed62ec5.md) · *ft*
 - [Pound climbs as UK prime minister Boris Johnson resigns](bc0eecf8-d685-4fba-ac37-d9660fa5c529.md) · *markets*
 - [FirstFT quiz: the week in news](57ef043c-4dfd-4ec3-88f1-499fd3d07cb5.md) · *ft*
 - [Tesla cannot unsync from the politics of US-China relations](901c8cb3-97c2-453f-b15c-c36ef28e5b33.md) · *technology*
 - [A red-blooded Cavalleria rusticana and Pagliacci at the Royal Opera House — review](b63a8b37-c6c1-4ca2-8663-5f2bbad5357c.md) · *ft*
+- [Cutting taxes will not magically improve the UK’s economic performance](39171410-a124-4583-8153-4ba19894600a.md) · *ft*
 - [China bonds: higher yields are required to repay debts](f73e238d-1ff7-4ce7-8b32-6111b38ef99c.md) · *markets* (lex)
 - [Boris Johnson’s resignation speech in full](0d650a9c-b8ab-40d0-82f3-e2d0b2afbc98.md) · *ft*
 - [Shell: rising prices are already crimping demand](64f8b6c4-422a-4cf6-8da9-ba94c600d3f8.md) · *markets* (lex)
@@ -72,18 +87,23 @@
 - [Mission accomplished?](31624201-7ed4-4921-abb2-558f947c4d1d.md) · *alphaville*
 - [UK businesses urge swift action to restore confidence after Johnson’s resignation](264b468b-175d-477b-a84c-2369cdd5e950.md) · *ft*
 - [Sports tech that’ll set your pulse racing](42ca63ff-dd61-4fcb-ab31-49be0bf9f980.md) · *technology*
+- [Futura film review — young Italians look forward, but to what?](b4f7cc25-5b00-4f8f-adb5-1430abd579f1.md) · *ft*
 - [Ithaka film review — Julian Assange’s story told through the eyes of his family](6970fcc1-844d-463c-9d4a-22d59d22f926.md) · *ft*
 - [What next for Boris Johnson’s defining legacy?](4da8e67c-e57e-4011-8e4c-bd670c794ab2.md) · *ft*
 - [US basketball star Brittney Griner pleads guilty to drugs charges in Russia](ce086062-f059-493f-80d1-d98053896130.md) · *ft*
 - [Wage growth poses a dilemma for union-friendly Biden](ba1c68e7-2c57-4224-9c72-068db8592484.md) · *gillian-tett*
 - [Boris Johnson could still cause real problems over the next few months](ae284a8f-03b5-4082-9612-1f2f44e3b095.md) · *ft*
 - [China hacked off at spying claims](30642cea-f529-438a-bede-72d0c4104d1b.md) · *technology*
+- [After Boris Johnson, Britain needs a different kind of politics](6b289bc7-d0f9-4e82-af0b-4270aa0b0461.md) · *ft-view*
 - [Dahye Jeong wins the Loewe Foundation Craft Prize](7ed43f7b-8a36-4da1-9378-131b82a46b8e.md) · *ft*
+- [A return to decadence at Paris couture](29218f9a-d134-47da-afce-800d2bbbdff3.md) · *ft*
 - [Media companies grit their teeth as investors dump their stocks](872951c7-3da1-41b0-a4a8-be7a57af2193.md) · *ft*
 - [Merck in talks over $40bn deal for cancer biotech SeaGen](55da1602-1742-4746-b5f3-7f03c23a3cd1.md) · *ft*
+- [US mortgage rates in sharp fall as economic jitters seep into housing](bc117e72-418c-4875-941f-051588400ac3.md) · *ft*
 - [Stock option re-pricing: downtrodden companies reward workers](dcacd2dc-8802-47c9-8add-24303b72cefc.md) · *lex*
 - [Canadian banks: Big Six are well prepared for a downturn](306b012e-c467-423a-b473-b9ad8b83733c.md) · *lex*
 - [EU gave up on Boris Johnson but expects more of same from successor](bc8dc1aa-e00c-4315-a2eb-54b6e0f8be8a.md) · *ft*
+- [New UK prime minister to be chosen by early September](87af8858-e427-47f9-b801-be7a50f65d6e.md) · *ft*
 - [Former Theranos executive Sunny Balwani convicted of fraud](661d80e9-1b65-4228-9a18-8c5310d77a7a.md) · *ft*
 - [After three years in office, Boris Johnson loses his party and country](81950037-c7f2-4edf-94d5-af6df76a131e.md) · *ft*
 - [‘Fed’s credibility’ strained as inflation rages, senior official says](5d138b4c-ffdf-4e67-941c-34175aa8904f.md) · *ft*
@@ -99,19 +119,24 @@
 - [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](10d19e69-012c-4e22-a4c7-6e439e6fd5c3.md) · *ft*
 - [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](1525cd24-e03f-4f1b-9f58-2f1e90a57116.md) · *ft*
 - [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](19f33338-4f45-4965-8505-aeb3b2b34aee.md) · *ft*
+- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](2761505b-4b99-4e3c-a9ce-9fe5f69d3015.md) · *ft*
 - [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](362b86bb-1d92-4246-8a0b-0b947f0c6701.md) · *ft*
 - [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](4baff32c-62f2-4fdd-ade8-0d3287dc52d8.md) · *ft*
 - [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](4d2d49c0-19fe-4962-a867-dba49b4e2094.md) · *ft*
 - [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](4fc42df3-6a83-46a8-9f20-08380a27ea05.md) · *ft*
 - [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](555b8849-f421-4736-9150-48fa3f4d23e6.md) · *ft*
+- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](668de219-7caf-4c05-b3d7-de1d0f59e87d.md) · *ft*
 - [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](693439f5-78e3-4bdb-a0ea-667d32caa9bf.md) · *ft*
 - [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](7b3e1f28-cfcf-464b-ba86-b0e825742d8c.md) · *ft*
+- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](8a88d082-d150-46ec-ba83-8b19152b233b.md) · *ft*
 - [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](93c43608-1550-4a50-ba98-15aab5757a04.md) · *ft*
 - [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](96dd3d9b-b1a4-4289-b150-67dd379cfa91.md) · *ft*
 - [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](9e83ef8e-cde6-4ade-a7df-bc6e11dcc03a.md) · *ft*
 - [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](a01c891c-2d1b-4241-b2ca-100baaa36c88.md) · *ft*
 - [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](a22eecbc-c603-46f6-a4c0-6b6a321c8245.md) · *ft*
+- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](aa3b5889-549a-422e-b87e-f764fdc4ab2c.md) · *ft*
 - [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](b4e10a7f-8462-4550-a741-6a93eba52ced.md) · *ft*
+- [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](b673c96c-c38a-4833-a1dc-c4e0a6d400e9.md) · *ft*
 - [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](bd07aee2-77ab-48e5-a913-fc46c25dadc3.md) · *ft*
 - [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](bf0c62e1-650f-4f45-baaf-3359c95c7ee5.md) · *ft*
 - [Live news updates from July 8: Japan’s former prime minister Shinzo Abe shot and killed, Musk says he is terminating Twitter deal](c008e59f-bd31-47cd-9834-a0b892df40ee.md) · *ft*

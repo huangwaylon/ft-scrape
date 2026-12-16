@@ -1,31 +1,121 @@
 # 2022-07-22
 
-27 articles · [July 2022](../README.md)
+117 articles · [July 2022](../README.md)
 
+- [Letter: Putting net zero back in the (electric) driving seat](2887eaf5-e18d-4f49-895f-55d9d530f6ae.md) · *ft*
+- [Letter: Ending culture wars is the only way to beat Labour](2771add8-3fd4-4353-a54d-f16ed0ae0d90.md) · *ft*
+- [Pakistan’s rupee falls fast as default fears intensify](31f9fbd5-996a-4c24-8c5d-3fcf824c0d93.md) · *markets*
+- [Bargain hunting Chinese shoppers stoke craze for soon-to-expire food](67096be5-7828-48e7-9826-418bf9aa0c9c.md) · *ft*
+- [Only two left in Tory leadership race](2ec3d9ce-878d-4285-934a-14b38ed75d70.md) · *ft*
+- [Japan sounds alarm over Russian and Chinese military co-operation](b0871d13-282d-4553-b4b9-d8f285326813.md) · *ft*
+- [Letter: Another case of when in Rome, do as the Romans](05aa3633-9cc4-433d-a5ba-9cbb6782d783.md) · *ft*
 - [Letter: Gazprom, force majeure and conflict in Ukraine](74d9e5ac-b32e-40d4-9ce1-19eefb2091c6.md) · *ft*
+- [Letter: Action now on Africa would help bolster a global recovery](77f5bc21-0dd5-4885-925c-7ac94f4c6ef1.md) · *martin-wolf*
+- [How Liz Truss went from also-ran to frontrunner in Tory leadership race](54ad37e8-addc-40cd-99e3-4969c2482546.md) · *ft*
+- [‘Star of the show’: how Liz Cheney led the charge against Donald Trump](551d92eb-5bb3-4d79-9d1c-ca1168eca769.md) · *ft*
+- [Home and away: four new art books explore the meaning of home](8fd4ecb9-cf13-4596-8dff-a1fed1fad8e3.md) · *ft*
+- [Thematic ETFs fell down to earth — is it time to look again?](6791b97d-51dc-40e8-a486-b88ea686ecf8.md) · *markets*
+- [ECB raises rates amid Italian turmoil](5555a49d-3882-430f-b7c3-271ca4d9d11b.md) · *ft*
+- [Abortion and women in America: what the data tells us](3bb70c6a-1a54-4840-bc56-234b5a0f04db.md) · *ft*
 - [Captured nuclear plant doubles as launch pad for relentless Russian rocket attacks](857ee467-c920-4ba0-b915-684e0afbf594.md) · *ft*
+- [Investing in Europe’s holiday hotspots](5326d5e3-29ca-49f0-90a0-949d1cb99775.md) · *markets* (equities)
+- [Spain blasts EU plan to slash gas use as bloc’s solidarity tested](cf84dde3-9020-4ee7-a6d0-2809863da2d8.md) · *ft*
+- [Sports rights to sports betting: what next for Blavatnik-backed DAZN?](0f3c28e1-7882-4532-a1f5-96b3bc15d3c4.md) · *ft*
 - [Iranian director Panah Panahi on Hit the Road: ‘I don’t feel like a film-maker in my own country yet’](957c9372-cbb9-4fd3-b999-d1b2685f0b31.md) · *ft*
+- [Peter Spiller: Look at the 1960s, not 1970s, for economic lessons](23b7b397-45fe-417d-9717-3baebd3936ac.md) · *markets*
 - [Top Centrica investors call on energy group to reinstate dividend](55d45e64-1b23-47b6-8f48-2f68f9e9ba42.md) · *ft*
 - [Pro-Putin biker gang rides into EU sanctions roadblock](bcc88757-1ce6-4510-b98a-eef1b8f4204b.md) · *ft*
+- [Planting trees is not a panacea — we need to save existing forests](40498048-da55-40df-883d-20e61dbe6895.md) · *ft*
+- [‘Draghi walked into a trap’: leader’s ultimatum shatters Italy’s stability](f5fd0ed1-254e-4dee-8959-783a1d3883b4.md) · *ft*
+- [A uniquely British festival of the working class welcomes its new hero](6aa489d8-32bb-4ac7-b064-d2efb9329eff.md) · *ft*
+- [The rising risk of ‘audit orphans’ in a dysfunctional UK market](b70244b3-2585-49a0-beb4-973fb9faef47.md) · *ft*
+- [Bhutan’s bold plan to introduce the world’s highest tourist levy](9baed03d-ce88-4023-a656-52e772d7864d.md) · *ft*
+- [National Savings lifts rates on key accounts](d89ca023-c2d5-49d5-bea4-7cfa1dd447b5.md) · *ft*
+- [Inside Ukraine’s open-source war](297d3300-1a65-4793-982b-1ba2372241a3.md) · *gillian-tett* (technology)
+- [‘Alexa, get me a doctor’: Amazon’s push into healthcare](9bebcd73-34bf-4343-ab61-f9e363be7378.md) · *ft*
 - [ECB raises rates amid Italian turmoil](384675c9-c239-4a9b-a6d3-d71fef01c89e.md) · *ft*
+- [Farewell to forward guidance](e6471580-e386-4112-8b65-555e1161e0b4.md) · *unhedged* (markets)
+- [The Rough Guide to the Music of Yunnan — modern reworkings of Chinese songs](e4570724-5e54-46f0-9252-6567c367f475.md) · *ft*
+- [John Eliot Gardiner’s Monteverdi: L’incoronazione di Poppea review — intimate and intense](3db8e06a-62ca-40f1-8ce2-c7d2cb936856.md) · *ft*
+- [Trumpeter Theo Croker displays his sonic mastery in Love Quantum](ce4af268-f1af-44b0-bbb0-e49795dce77b.md) · *ft*
 - [What comes next for Italy and the European Central Bank](57f5ed13-ef62-4c34-90a4-0d8440d60c01.md) · *ft*
+- [Insurer Beazley takes $193mn investment hit as markets sour](a27170c3-7770-44ee-b23e-8281cebaa588.md) · *ft*
+- [Stanley Gibbons proposes delisting under shareholder pressure](3c7cd241-076f-4fcb-9825-90297640aa44.md) · *markets* (equities)
 - [Government bonds rally as weak business surveys darken outlook](7258ec8d-3a3d-4fe2-a390-daeb12bb3b42.md) · *markets* (equities)
 - [A beach-lover’s guide to hidden Pembrokeshire](4dacb843-18ae-44de-ad94-bf3948abd4dc.md) · *ft*
+- [Lizzo genre-shifts with aplomb on new album Special](2e58f659-c11c-4b57-8807-aa921b986800.md) · *ft*
+- [Jack White: Entering Heaven Alive — charmingly offbeat love songs](9629fba4-23b3-4d67-adba-dd12c5a837ee.md) · *ft*
 - [Eurozone business activity falls to 17-month low, raising recession fears](38aabcaa-e954-4d51-b2ab-780f2fcf1462.md) · *ft*
+- [Amazon: how ecommerce group became the world’s third largest digital advertising player](dd3ab99e-6d7a-4258-8759-03655af21146.md) · *lex* (technology)
+- [How to create a wedding list](7c548114-cb81-4914-9e63-a2027358fc23.md) · *ft*
+- [Hello, folly! A 21st-century take on an 18th-century oddity](7ec953c9-3ac3-4720-9182-c5458b1c05fd.md) · *ft*
+- [Too hot to sleep? Take the bed outside](b3104772-a09d-4066-b06c-ffb8866aee09.md) · *ft*
 - [Hobby dazzlers: from brassy chess sets to table tennis with style](b948f364-8791-43cb-a484-34e81f091dcc.md) · *ft*
+- [The Mermaid’s Tale by Lee Wei-Jing — not strictly ballroom](94a1a915-8075-48ef-a4e9-b0e3c086917e.md) · *ft*
+- [How Minds Change by David McRaney — the power of persuasion](81780402-5616-4887-9648-b93a5ca66e08.md) · *ft*
+- [The Wrath to Come — American myths and white supremacism](ecc84493-9fcb-402a-bbe4-7e9d6bf69e06.md) · *ft*
+- [The antitrust threat to climate action](94707d59-9314-4de1-bcdf-277e3382e7cc.md) · *markets*
+- [The home in 50 objects from around the world #38: Tupperware](a324ffce-b73f-4d0e-989b-05d03b6ee8a1.md) · *ft*
+- [FT Weekend Quiz solutions](2ba2c96f-a084-4837-b330-9966fb124629.md) · *ft*
 - [FT Weekend Quiz: Regent bridge, South by Southwest and ‘Odyssey’](69e144ac-031a-4fec-a0d3-ceab40f5ac90.md) · *ft*
 - [FT Weekend Magazine Crossword Number 599](9ce1f8ef-4a7b-4e9a-b874-576287c8899d.md) · *ft*
+- [Melvyn Bragg: ‘Oxford was great. But it wasn’t as good as Wigton’](6f5b99bb-e5b2-4e6b-b538-afa5ad208fc4.md) · *ft*
 - [FT Cryptofinance: Digital asset groups rush to scoop up crypto registrations in Europe](d2f24d49-cd22-41e9-8861-b81ddded8dbc.md) · *markets*
+- [The Fed must emulate the tactics of Volcker’s fight against inflation](b82082c9-d26a-47a5-8b1a-34121f572645.md) · *markets*
+- [Germany ploughs €15bn into struggling energy group Uniper](7c9fdaae-18d6-47af-912f-646c5ce45f42.md) · *ft*
+- [China appliance makers: demand from overheating Europeans will help local sector](aa468d37-093e-4268-858d-653c945c6b6a.md) · *lex*
 - [Dover set for more chaos as ‘critical incident’ declared](cf5d9a52-f193-4c7a-b5d0-4182b6ddcf3d.md) · *ft*
+- [TotalEnergies to cut fuel prices in France](849de9e7-68b3-47cc-a310-93bffcff6f50.md) · *markets*
+- [Kirkland & Ellis brings bankruptcy knowhow to crypto casualties](f0ce15e2-af7a-41aa-adab-2402513ec7c3.md) · *markets*
+- [UK business secretary defers Tata steelworks decision to next prime minister](a2236a63-f829-4c36-b65f-ad03944eb66f.md) · *markets*
+- [Football finances: US money is driving up the price of top players](bda27c6e-10c0-494f-bcbf-a6f9e188cb0e.md) · *lex*
+- [Twitter blames Elon Musk and advertising slump for revenue miss](9d85b78f-070f-4de6-a62d-95a1bf7b08ab.md) · *technology*
+- [Russia and Ukraine sign grain deal to avert global food crisis](126de7b0-cf7a-4703-9429-6c63cb162b02.md) · *markets*
 - [Markets will test the ECB’s resolve](a9851c45-f2bb-4e00-9a8a-000038308f0e.md) · *markets*
+- [Haim at the O2 Arena, review — buoyant show with a megastar cameo](1744809a-acb0-4691-bba5-21527d8dc544.md) · *ft*
+- [The Newsreader review — charming 1980s-set drama with strong performances](c4a838cb-0314-4ba0-a8ad-cbe4d7dd69f3.md) · *ft*
+- [Carmine Di Sibio: The EY boss planning the most radical Big Four split in a generation](e9a3237a-514e-48b7-8451-fc4df50905f0.md) · *ft*
+- [Conservative leadership rivals square up for a summer of sparring](a0459986-a8a7-48f2-93b8-3ff379d34339.md) · *ft*
+- [Schlumberger raises outlook as war in Ukraine pushes oil prices higher](7b5dc0ef-0b8b-4ad8-9d5e-7a56c1eced0b.md) · *markets*
+- [Plants that keep their cool in the heat](2fda1b59-60e1-41d6-8af0-6aa7c711f926.md) · *ft*
 - [A hot night of music from the Mostly Mozart Festival Orchestra in New York](afdfed4f-4523-4409-9085-d4e66ecce48c.md) · *ft*
 - [Twitter’s problem is that it is fighting the wrong Musk persona](91660a81-0f07-4a5d-934d-0cd4effc4d74.md) · *technology*
+- [Can cities adapt to an era of extreme heat?](8efa341b-f447-4027-8e62-ca06dfe930dc.md) · *ft*
+- [Herbert Diess ousted as Volkswagen boss](f73ee239-8c2a-4344-b042-2d78c646506b.md) · *ft*
+- [Number of UK mothers in work reaches highest level for 20 years](ae550d38-084e-4949-8497-e8b841a2b62b.md) · *ft*
+- [The ECB arms itself against bond market pessimism](aed7b9f8-87d3-4da4-83af-a476a8c2b850.md) · *markets* (ft-view)
+- [Directors’ Deals: Victorian Plumbing directors unblock holdings](c4648eb1-9c34-4e5d-9c6a-453db35ee7cc.md) · *markets* (equities)
+- [How do leadership rivals Liz Truss and Rishi Sunak differ on UK economic policy?](61b1f0a5-63cb-4ca0-8b75-e27afc00d106.md) · *ft*
+- [Investors’ Chronicle: Begbies Traynor, Victoria, AudioBoom](15997658-9af9-43da-bf90-5613fbcb8666.md) · *markets* (equities)
+- [‘We are not offering forward guidance’: ECB ditches policy that blocked earlier rate rise](58d173b3-dc32-4a88-b36b-1f58fd396fa8.md) · *ft*
+- [Turbulent times continue for Europe](2c951e26-d726-4795-a0e6-8676e5ed1e3c.md) · *ft*
 - [Russia cuts rates sharply as inflation outlook improves](aa7671a1-0589-42d1-8868-c4512661d384.md) · *ft*
+- [Meta fiddles while social burns](75d3076f-d671-4a7d-9ca4-926f657329f1.md) · *gillian-tett* (technology)
+- [Airbnb hires former White House press secretary Jay Carney from Amazon](71345e19-c06e-47e7-a63d-47cf76ed98ff.md) · *technology*
+- [Letter: Prufrock’s peach paranoia](fff29e8d-8581-4258-a512-bbd7d4245d9b.md) · *ft*
+- [Passengers face chaotic trips as flight disruption sweeps Europe](36b2ecf1-e9c4-43d5-b14d-3c0a37be33c7.md) · *ft*
 - [Correction: global internet users](3e4634e4-fba7-4305-b598-8f92955f84b5.md) · *ft*
+- [Correction: Saxenda approval](c45f69c0-5583-4c99-ac17-50aeb34e030e.md) · *ft*
 - [Correction: Costa Smeralda](89f5cfe1-fc99-4feb-bc87-ec17973b3ef3.md) · *ft*
+- [Letter: How science fiction writers portend the future](06dd0558-fcdc-4aaa-a148-bc5d97a185fc.md) · *ft*
 - [Letter: Not all state agencies stalled on Johnson’s watch](5478a426-59e8-43ca-98c3-8e03fdc6829e.md) · *ft*
+- [Letter: Blame the Laffer curve and Reagan small government](b2d112e9-dcdb-4de3-b21e-f6ffeb6916e9.md) · *ft*
 - [Letter: Essay on populism leaves one reader mystified](dac243ca-ea52-4e38-8eb2-c58beb1f70a2.md) · *ft*
+- [Letter: A piece that brought the cost of living crisis to life](3799ebf3-f5a3-4c91-b776-3aeeeafb3be6.md) · *ft*
+- [Letter: One British boffin’s answer to jet lag](53260c68-0fef-4ac8-9847-1f99f513f971.md) · *ft*
+- [“Sitting on your arse waiting for something to happen”](2344bb14-ed59-4800-9597-0c9cec4f7a8d.md) · *alphaville* (technology)
 - [Cost of living crisis could force consumers to cut back on insurance, FCA warns](b4246b26-cef3-4522-8236-b00a633b62a2.md) · *ft*
 - [Sales of £5mn-plus London homes hit record level](49a44b12-c8e1-40bb-9c88-c87741bf5206.md) · *ft*
+- [Letter: Putin threatens foreign businesses like the Bolsheviks of old](24c60c6f-360a-4b60-896b-0c28e01e6844.md) · *ft*
+- [Credit Suisse to pay $22.6mn in restitution in Mozambique ‘tuna bonds’ case](69e632d5-36f1-481d-a205-9d4f727eeb8b.md) · *markets*
+- [Has New York lost its edge?](1ffb36b0-fd8b-4b84-9158-c86f4f4e2034.md) · *ft*
 - [Draghi’s undesirable exit reflects time-honoured tradition in Italian politics](9bf3b31e-da1a-4032-8922-a90feb767f77.md) · *ft*
+- [The dishonourable history of honouring a PM’s acolytes](589a3007-7e96-4a36-b8d6-3a21649d50b3.md) · *ft*
 - [Climate change has brought new dangers for firefighters](54020801-5298-4710-8b6a-5d5d97aa7560.md) · *ft*
+- [LA’s bridge over troubled waters](187b8a0a-f131-4bb3-8f00-afafb6cf442a.md) · *ft*
+- [The future of space exploration belongs to robots and billionaires](8025156f-5e82-4f14-b195-66fd08195002.md) · *ft*
+- [Claes Oldenburg, Pop artist, 1929-2022](891815e0-5af0-4b56-bcbe-dfbc77969d65.md) · *ft*
+- [Howard Schultz seeks to bring Starbucks back up to full strength](7556b140-6002-4f87-894f-3a08b064ce7a.md) · *ft*
+- [Fast fashion retailers end ‘real pain’ of free returns](792c2893-4108-4faf-abf7-128b1aeda6c2.md) · *ft*
+- [FT Crossword: Number 17,154](dd04a2ca-9378-4a0c-8c00-70aa8524a794.md) · *ft*
+- [FT Crossword: Polymath number 1188](959cd929-97b9-4dbc-8891-ea64a0ded9cc.md) · *ft*

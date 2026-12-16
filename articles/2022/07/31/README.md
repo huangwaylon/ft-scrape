@@ -1,0 +1,41 @@
+# 2022-07-31
+
+37 articles · [July 2022](../README.md)
+
+- [China’s ‘dim sum’ bond sales surge on demand from domestic investors](ac31d244-33b7-4375-8b0d-696140d1bda0.md) · *markets*
+- [Mitsubishi Heavy warns survival of Japan’s defence industry at stake](9f1edb02-2e71-4df9-9d67-7808013b7f52.md) · *ft*
+- [‘My heart is crying’: Singapore accelerates pace of executions](c351e9b9-35e5-4df9-a81d-f1beea2f19ae.md) · *ft*
+- [Generation Z: how to recruit and retain them](9eb9e9d2-6340-44e6-9d56-f2a140f7dee9.md) · *ft*
+- [Roast the chickens earlier and dim the lights: French retailers prepare for power shortages](49ee8119-be4f-4778-bf62-a6f2f0cac35b.md) · *ft*
+- [Six superb seaside hideouts in England and Wales](e8c02afb-7d9f-4066-8375-9fdfc15b593c.md) · *ft*
+- [Academic publishers forced to delay new titles in supply chain crunch](8d17ccc7-ab8f-4896-9f54-6d2739b59a8f.md) · *ft*
+- [US abortion pill boom raises legal and ethical questions](b5383fd1-d71c-407e-abd6-d71f8118df32.md) · *ft*
+- [How the great British sandwich trade was derailed by Brexit, Covid and inflation](b2b6507c-c58d-4003-920a-6aa72632a3cf.md) · *ft*
+- [Chinese anger over Taiwan visit grows after Nancy Pelosi departs on Asia tour](9abd2646-5562-4a32-9bb8-19645ed8601f.md) · *ft*
+- [Sri Lanka’s president warns IMF loan agreement pushed back until September](78a2bafd-b74e-4596-810c-f48dda093892.md) · *ft*
+- [Greater employee ownership can make work fairer](2845f773-8d6d-4ecb-ad0e-23bcf0129dce.md) · *ft*
+- [Cracks in office property could cause structural damage](766c3441-4213-4751-92ea-ccf459d36381.md) · *ft-view*
+- [UK companies face ‘iceberg’ of business rates next year](af165222-b3bf-46dc-8155-09a149f234ca.md) · *ft*
+- [West eases efforts to restrict Russian oil trading as inflation and energy risks mount](333f7447-aed8-40d2-87e9-f8d289162707.md) · *markets*
+- [Week Ahead: ballot papers to go out to Conservative party members](08fe46be-1ad6-4332-bbda-57a45a1f5281.md) · *ft*
+- [Colleges in England struggle to find teachers for critical skills subjects](cd5e8335-bc51-493d-928e-52e8e9b6df3c.md) · *ft*
+- [England crowned Euro 2022 champions with 2-1 win over Germany](fa6eb8ab-b244-4350-8775-5467f5eca724.md) · *ft*
+- [FirstFT: China steps up warnings as Pelosi begins Asia trip](0d6d5bfa-8ac7-4bb0-98fd-752b76068f03.md) · *ft*
+- [FT Crossword: Number 17,161](8981d901-0d2e-4d6a-b492-edb4bd365af2.md) · *ft*
+- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](005acfc8-ddcc-460e-82f6-d36ed4b015c7.md) · *ft*
+- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](198ca15a-7463-4c4f-aa57-9365094b6d55.md) · *ft*
+- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](2d16ec60-266c-48c1-bdaa-dcb574161be2.md) · *ft*
+- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](2fff3318-46e7-46bd-940a-b6072f00fc7d.md) · *ft*
+- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](4a3a9377-5064-422a-bc98-b5a3f71b9a6e.md) · *ft*
+- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](558ada9b-ba23-4065-b664-76ff6de0e7d0.md) · *ft*
+- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](6752646c-0d54-451c-8ecc-4d02d64c7330.md) · *ft*
+- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](708a7cdc-0b97-4fcf-ad02-7a929cd1abe5.md) · *ft*
+- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](7a7d596a-6523-484e-8aaa-f867b73801bd.md) · *ft*
+- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](9ebf465b-4199-4da4-a35b-38d4f6ab97f7.md) · *ft*
+- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](a54601fa-a813-47b1-8c60-b94d1750d91c.md) · *ft*
+- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](a61efc81-5658-499c-b2c4-a0b6dfd0f8a5.md) · *ft*
+- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](bd2a70d1-9f06-47a1-9eee-f5a5abe51ae8.md) · *ft*
+- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](cea601a2-0362-4944-850f-6f90c6fe5a90.md) · *ft*
+- [Live news updates from August 1: Pelosi to meet Taiwanese president on Wednesday, Aramco to buy Valvoline division for $2.65bn](f22a9f35-ae90-41c0-82a5-6e84546cbc2e.md) · *ft*
+- [UK launches property register to curb flow of £100bn ‘dirty money’](6c35830c-875f-41a3-8173-83efaefa011c.md) · *ft*
+- [Letter: Technology holds key to useful and private data](c06ffbe5-1a1c-4941-887a-c45657d18fd0.md) · *ft*

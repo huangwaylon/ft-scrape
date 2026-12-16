@@ -1,36 +1,128 @@
 # 2022-07-27
 
-32 articles · [July 2022](../README.md)
+124 articles · [July 2022](../README.md)
 
+- [Letter: West was complicit in Putin’s energy stranglehold](71bea86d-a748-48b7-8842-e70305c2955c.md) · *ft*
 - [Netflix dominance falters as it loses subscribers](8dcca8e7-fcf4-418c-810d-feb168ba27bb.md) · *ft*
 - [Letter: Is Truss emulating Reagan-era tax incentives?](d3f51742-c68f-4340-9539-78438d062da4.md) · *ft*
+- [El Salvador seeks to allay default fears with sovereign bond buyback](23d39cec-188e-4ec1-ae01-dd599a77b835.md) · *markets*
+- [The white elephants stoking fury over Sri Lanka’s debt crisis](83686628-30bc-42b9-a392-0ac189d54e1b.md) · *ft*
+- [Australia’s oversupply of avocados forces farmers to look to Asia and UK for sales](341f02f8-c59a-429d-97ff-0ecfb333eb07.md) · *markets*
+- [The UK won’t take fraud seriously until we take the SFO seriously](ca236cc5-6e94-4e5d-935b-62047ccb8486.md) · *ft*
+- [Letter: UK should fund transition to zero-emissions steel](bdc2ae68-9d75-4619-8725-6053c4ef98f5.md) · *ft*
+- [Letter: Marine ecology is being overshadowed by trees](91fee3c3-2863-4b13-b907-20ba6227b908.md) · *ft*
+- [Letter: Arable land deals may evaporate amid water protectionism](125dc6c3-cad3-4bd2-99b5-d546813f35cc.md) · *ft*
 - [Is Sri Lanka’s economic crisis a canary in the coal mine?](d1d26050-0032-4c4b-981b-803eebca7b94.md) · *ft*
 - [Singapore’s SGX links up with NYSE to develop ETFs and ESG funds](09632619-11fb-4712-ad23-3b57e0f5c159.md) · *markets*
+- [Turkey’s new power plant exposes ‘huge contradictions’ of net zero pledge](1aa8c98b-ff80-461b-bad6-b3232377f904.md) · *ft*
+- [Will the next Tory prime minister forget about levelling up the UK?](af661dc9-7500-4447-890e-700f9ac9a731.md) · *ft*
+- [Memo to Wall Street: don’t touch that delete button!](c07df6f9-75b1-4f9c-ba55-a819ea9cc092.md) · *technology*
 - [Italy told to retain €200bn Covid recovery plan after Mario Draghi’s exit](a0d78778-2d10-47e6-88a9-6fc70356fa9d.md) · *ft*
 - [Is my trust affected by new HMRC rules?](052e5efe-eee0-42e8-b769-946a393089cc.md) · *ft*
 - [Actor Gugu Mbatha-Raw: ‘It’s nice not to be encouraged to stay in your lane’](1ed13893-ca0e-47b4-9b68-0e9b9fa1574c.md) · *ft*
+- [Hungary’s economic woes force Viktor Orbán to bow to EU and investors](a0f46e66-9f94-4b1a-ac67-e1b3054c4969.md) · *ft*
+- [US warns of surge in fuel costs as it renews push for Russian oil price cap](2cc9e478-2594-4254-9fe0-d7a5efd686fe.md) · *markets*
+- [Iceland warns of energy cost hit from running freezers](2243b368-8c47-49ce-ba26-03628d46f02f.md) · *ft*
+- [Mike Pence squares up to Donald Trump as former running mates eye 2024 bids](86911121-f78e-48b2-bba1-26c7c0949d8b.md) · *ft*
+- [Why are smartphone gaming apps lying to us with their online adverts?](35534708-93ae-43de-8f6e-de035f9f5fc0.md) · *technology*
 - [The law firm vs the crypto billionaire](d1a4e33f-b61b-4bd7-a848-4bf1b977d029.md) · *ft*
+- [Fed raises rates by 0.75 points for second month in a row](7fd352f9-7dae-42ed-af3a-8d53905e0acb.md) · *ft*
+- [Top US regulator fires warning shot after Apple’s push into lending](399c177f-e5da-491a-b653-afe953bbdce0.md) · *markets* (technology)
+- [A new CEO for Credit Suisse](1d9a048c-ae9a-483f-bd23-4b968f4e60a2.md) · *ft*
+- [Is Sri Lanka’s economic crisis a canary in the coal mine?](0abe5b53-27ec-49e7-95fd-56612ec3e0b8.md) · *ft*
+- [Why EU’s gas deal is a dry run for more painful negotiations](6e59bc2d-1b79-4f09-8c64-e02fab5896af.md) · *ft*
+- [Credit Suisse to scale back investment bank under new chief](229ec946-0902-442a-baf8-2f9a14212296.md) · *ft*
+- [Deutsche Bank reduces cost cut target and warns of challenging next half](ff5339e1-2f80-45ee-a184-4cf9e25ce20e.md) · *ft*
+- [Further reading](3981b3b0-3485-42cf-98a1-49cf36256079.md) · *alphaville*
+- [GSK raises profit guidance after strong sales of shingles vaccine](35b1fd1d-9397-48e1-8a7b-a2b7d66c9233.md) · *ft*
 - [Macron wins French legislators’ backing for budget to tackle inflation](d5177ce3-83e2-4c4c-bc6c-ccb6383dd75b.md) · *ft*
+- [Wall Street rallies after Fed chair suggests rate rises may slow](9298142e-77c2-4c92-80f2-a5f6c3d28b79.md) · *markets* (equities)
+- [Lloyds beats profit forecasts on back of rising interest rates](652ee933-c0f4-4a10-a76b-283a3764d8fc.md) · *ft*
 - [Reckitt gains from rising medicine sales as Covid-19 beds in](97251fb7-bcaa-4369-aa7d-49bf6f6cbf5e.md) · *ft*
+- [Country Garden shares suffer 15% hit on $360mn share sale discount](b6badeed-e5ba-4cd3-8e91-47647890930d.md) · *ft*
 - [Pixar pioneer hopes for animation comeback after Disney ousting](a56b1563-d788-4721-8e66-77c34959ec63.md) · *ft*
 - [Unite Group profits buoyed by overseas students](8acf39ac-0cec-41e0-8a57-86f1552480db.md) · *ft*
+- [European gas price rise accelerates as Russia cuts flows](283f2ed2-0334-4507-a4f4-11c80be5991a.md) · *markets*
+- [Chinese retailer Miniso’s shares plunge after short-seller report](98932b75-9c67-4acf-a548-bfe84e9f9b05.md) · *ft*
+- [Mercedes raises guidance as luxury demand boosts revenue](91f85ab5-b60a-4a61-a9f8-cddf68e6d2ee.md) · *ft*
 - [Cayman-style prawn curry with ‘buss up shut’ roti — a Ravinder Bhogal recipe](b6556523-198f-4ac7-8441-021896f35ddc.md) · *ft*
+- [Oil and gas majors: time for a transformative clean energy deal?](760ba17c-3437-45eb-841a-e5980bf3ae22.md) · *markets*
+- [I want to become a TV presenter but can’t see a way into the industry](52dd8741-85af-444a-a9d2-75cb76fa7fd9.md) · *ft*
 - [Palm oil: producers fumble a chance to fatten margins](2fd78a47-9eac-4672-96a2-e7b0c599a64f.md) · *markets* (lex)
+- [European energy groups Equinor and Iberdrola report jump in profits](57bc7a79-6d40-46ad-aee9-ecaad1f176d5.md) · *markets*
 - [Kraftwerk’s Karl Bartos: ‘We were overwhelmed by technology’](827295d2-849e-442e-a676-ee57621fffd8.md) · *ft*
 - [What does Boris Johnson’s exit mean for the UK’s green agenda?](c879a41e-e642-4fa3-9c12-c38bfc5cbf44.md) · *markets*
+- [Nationwide rail strike disrupts travel for millions in UK](6c641fd6-998c-4e99-84aa-c6d37322f11f.md) · *ft*
 - [The Lex Newsletter: Americans eke out sneaky savings to leave retailers beat](97199e50-efe4-4edf-9ea4-3ca8dafcb7e3.md) · *lex*
 - [India’s roaring post-pandemic recovery at risk from inflation](30a87a08-6ca6-40a7-9372-16c8e0cee323.md) · *ft*
+- [Viktor Orbán adviser resigns after Hungarian premier’s ‘mixed race’ speech](0a47ae01-5ca2-44c0-bcde-701c7cf90258.md) · *ft*
 - [Spotify adds more subscribers than forecast in second quarter](3ff9ed51-8562-4ce7-a748-6485397c58fd.md) · *technology*
+- [US and China are entering a trap of their own making](0ef0aac8-64d9-4b4b-8aa4-6edba344624a.md) · *ft*
+- [Credit Suisse: going gets tough, so Gottstein gets going](c9e8214a-ecce-4320-95d1-bdb64d75b809.md) · *lex*
+- [McDonald’s raises price of 99p cheeseburger for first time in 14 years](979673ff-420c-48fa-9701-3d24d9831a17.md) · *ft*
+- [Don’t strengthen the UK corporate governance code — abolish it](057accea-5135-4a26-a5ed-e428184bc209.md) · *ft*
+- [Liz Truss is the right choice for this Conservative party](f8f8d943-35e9-423a-9a9a-b6074a6cf29d.md) · *ft*
 - [Uncoupled, Netflix review — middle-aged gay romcom could do with fresher jokes](434238b1-55cc-41bf-84d4-a4d4823bd005.md) · *ft*
+- [The euro’s drama is not an existential crisis](725f3ac4-77ea-4d7c-a8ff-5947b9d04231.md) · *markets*
+- [South Korea probes $3.1bn crypto-linked forex transactions](6ced35b7-fe87-4307-b8fa-c1981afdd91c.md) · *markets*
 - [Europe’s wrong-type-of-inflation problem](c65d61af-4bf7-4b6b-a31e-6bf41ecf3822.md) · *alphaville*
+- [Boeing profit drops as charges in defence unit offset commercial jet recovery](101c3d5a-c52c-4fc4-a778-ab2935517ca4.md) · *ft*
 - [Haleon/Reckitt Benckiser: Covid offers cold cure makers a long-lasting boost](a37d2caa-0adc-4733-be50-796fddf8d00b.md) · *lex*
+- [Lloyds: clean banking proposition shows benefits of rising rates](7cdf8495-e948-4ddf-ac8a-bfbcbf5404ba.md) · *lex*
 - [Food & Drink mini-series: Andy Baraghani on finding your home cooking style](2c4e1de1-2288-42ab-982b-0e25f6392e4c.md) · *ft*
+- [The best beach and swimming gear for kids](98e0abba-be37-47c4-a9e4-67655ec2b287.md) · *ft*
+- [M&G veteran to step down as chief investment officer](6027f843-b0ee-4cb3-94fc-2e353a04995b.md) · *markets*
+- [Working from home debates must include what ‘home’ actually is](477c5f51-77b7-4e06-9e4b-72b73539d495.md) · *ft*
 - [Energy crisis intensifies as gas prices surge](e11a0287-ed23-4ab6-a74f-7f20b47e9548.md) · *martin-wolf*
 - [Brazil’s civil society defends democracy against Jair Bolsonaro attacks](858e34de-cd74-4902-bb02-8bbad747c286.md) · *ft*
+- [Spotify/Netflix: music streaming is proving sticky, but not necessarily more profitable](6ed466ee-e9e8-43ad-9d30-96387ee0afec.md) · *lex* (technology)
+- [Credit Suisse turns to ‘Uli the knife’ to cut bank loose from scandal](4aeec6d7-8541-4702-a7d9-d66e58cdead2.md) · *ft*
+- [Boris Johnson to increase House of Lords numbers despite downsizing pledge](5d03de51-a47f-469c-b850-a67d2ffed104.md) · *ft*
+- [UK energy bills for most vulnerable to hit £500 a month in January](dcf47d6c-d1af-45db-94b5-0c9306de3a62.md) · *markets*
+- [Airbus cuts delivery target amid supply chain constraints](8b72c4cb-a749-4665-a2b9-b3379a6329e4.md) · *ft*
+- [BAE set to name Cressida Hogg as first female chair](baee1e21-bb5b-477a-8b04-a6400632239f.md) · *ft*
+- [FTC sues Meta to block acquisition of VR fitness app maker Within](6ba7e286-6f3f-4ffc-a19d-5ae50d2e0987.md) · *technology*
+- [Unions square up to Tories over attack on ‘fundamental liberty’](a87b4116-7b30-4f3f-a7f9-fcc46539beb3.md) · *ft*
+- [Facebook parent Meta reports first decline in revenue](7933227e-4ab8-428f-b68c-abdece3c8200.md) · *technology*
+- [Big Tech gets cloud cover](4459ff25-bca7-4dbf-8925-fd6cddb41e5c.md) · *technology*
+- [Rishi Sunak shakes off claims of faltering leadership bid](ecd0cb1f-5fad-4ec9-982f-57d399e5efc9.md) · *ft*
+- [Asia’s new food frontier: the rise of edible tech](02fa9c19-ab64-4311-aeb2-39e2b50dd3d0.md) · *ft*
+- [Germany books final spot as Euro 2022 approaches fever pitch](6a7c18e4-7cb8-4cc2-b2d0-265b4a5d833f.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](0f8167f2-f1ca-43d5-8fde-d96c65224e00.md) · *ft*
 - [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](10542e5d-f27e-4212-938d-3b6956c6eb09.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](31b56f2d-39cd-43f8-b039-6de0a86ce0ce.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](33423f6d-3b9f-4567-890f-71c5dc7f3c09.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](364ed573-ecad-4c45-8a4d-6f755a9acd3c.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](36c4721b-a940-4252-ae90-8f1e82fdc8ae.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](3ee0dd3b-4506-4b86-a96f-c1cedb16864c.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](4a155c11-50dc-4af8-bf9f-37f16fbe9fb4.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](621f53b9-f94b-4786-9324-03ec8a4eb397.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](654e9105-41dd-416e-bd84-827d577907d0.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](7028d269-9878-4eab-8dff-a098fe9752b2.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](730e8e87-1922-402d-9014-c15bb1fb61df.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](74e9fcfe-f312-45a1-aebf-3e56f5db67af.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](7b1e8db3-7104-47eb-a7ea-b4444f928717.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](8263cfc6-0e72-4602-be0a-6b767167d788.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](8368398e-873c-49fa-84b4-9ddf12443554.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](88aabfdf-ab49-4318-8e97-6712a9dce391.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](9531d053-9a93-41cd-a346-a163759b9a0d.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](9ae17123-ed36-445e-b6c5-db53ffa3b924.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](9fcdb8e8-8d35-4e0a-8d19-a3e1cad29c98.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](a117e29c-e9cf-4c94-9416-e3f0a061665a.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](a8bd61e9-e347-4656-9a44-5d64206e06e9.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](afba4c98-86b8-44bf-bf67-a00f3836d398.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](b3475a8d-ee05-4ec0-8f72-a1e4247c99a0.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](b7951cf1-180b-4948-8a48-2d56a36fc4af.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](bad582c5-a155-4cf7-9f8b-e699c4eead20.md) · *ft*
 - [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](bdbfb316-1a28-4425-bc92-a2da1447e551.md) · *ft*
 - [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](cde5a8d1-e0cb-4fd6-8e5d-f54bf820d991.md) · *ft*
 - [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](e776df8f-ca73-413d-b5de-fcf8dd2b6b05.md) · *ft*
 - [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](f72e7ecb-441d-4cc4-9c16-7d7f241f86cf.md) · *ft*
+- [Live news updates from July 28: Xi warns Biden on Taiwan, US enters technical recession](ffc2a754-b698-41bf-a5b5-637cb5ad38f5.md) · *ft*
 - [Letter: North Macedonia’s bloc ambitions given hope](e901cfe7-c665-44d7-a715-f204d5cb1af6.md) · *ft*
+- [Letter: Offer companies more incentives to reinvest](8bf70592-bdc3-441d-b954-ace57569e76c.md) · *ft*
 - [Letter: Russia is not the only state using resources leverage](75c37e84-56d7-4261-8599-be05459b7afe.md) · *ft*
+- [FT Crossword: Number 17,158](ffbda5d7-6921-41b5-abcc-32ebdfc75670.md) · *ft*
+- [UK ministers ‘arrogant and unwilling to learn’ on military strategy](98db636b-9b25-48fc-9fd0-e6a773345993.md) · *ft*
+- [UK car production driven down by global chip shortage](a422455a-8f7b-417f-a540-5fdedee2a2ef.md) · *ft*
+- [UK dividends increase but concerns rise over mining payouts](6e872eff-5e0f-4fe3-a768-a9584929698c.md) · *markets* (equities)

@@ -1,6 +1,6 @@
 # 2022-07-03
 
-52 articles · [July 2022](../README.md)
+70 articles · [July 2022](../README.md)
 
 - [Special treatment for Tesla not in India’s ‘interest’, Ola says](aaf5bb36-6e74-49e8-bba4-4d164e8353c8.md) · *technology*
 - [China’s self-styled Warren Buffett haunted by Fosun’s $40bn debt](6e070719-6c4e-492d-8215-c050c4fd8068.md) · *ft*
@@ -13,8 +13,11 @@
 - [Why Mexico is missing its chance to profit from US-China decoupling](7fc2adf0-0577-4e13-b9a3-218dda2ddd5b.md) · *ft*
 - [Help truly wanted, even if you’ve been in jail](948f3601-1a95-420d-afa5-29e797a4b238.md) · *ft*
 - [Scrutiny of ESG claims for private investments grows](43a802a0-0859-4146-b647-405d8756fb13.md) · *ft*
+- [War costs Russia its influence with Ukraine’s Orthodox believers](57d684cb-f7d7-4e2c-89c9-41b0749f9ba5.md) · *ft*
 - [Labour shortfall leading to ‘catastrophic’ food waste, UK farmers warn](695d9cfb-ce13-4328-984c-48d277e9376b.md) · *ft*
 - [Humanities degrees: ave atque vale](8b46140f-bab7-4430-9a9f-fd6d88559c3a.md) · *lex*
+- [Child’s play: 20 buys for cool kids (and kids at heart)](5d4a67b5-dcf5-465d-950d-18deef7a1092.md) · *ft*
+- [Dockworkers’ labour contract expires at vital link in US supply chain](c198dce1-1320-4cf0-9c82-1e5027227db2.md) · *ft*
 - [UK needs to decide how it will share the economic pain](fd3baf2d-d6c3-4227-bff8-dcecbf779ce4.md) · *ft-view*
 - [Crypto evangelists keep the faith as prices fall](e15fdb19-9f5f-4fa9-b12c-fb2d1263ab16.md) · *markets*
 - [Germany and Ireland accuse UK of not acting in ‘good faith’ over Northern Ireland](bd6eac54-18ae-4509-82f0-29ccf443f9e6.md) · *ft*
@@ -22,17 +25,27 @@
 - [Credibility of Scottish census damaged by poor participation rates](06700594-5b27-4a5a-ab77-46e0fd1a8a55.md) · *ft*
 - [Russia claims full control of Luhansk region after seizing last stronghold](9f0318d5-5789-4f69-b6db-30179657c456.md) · *ft*
 - [Israel shoots down Hizbollah drones heading for gasfield](96d8f1be-76a0-43e1-80c5-d140a8a1bedf.md) · *ft*
+- [Pressure mounts on Boris Johnson over Chris Pincher appointment](c4ea1346-5a85-467e-83c4-5238fcb80b61.md) · *ft*
+- [Central banks should keep their cool on inflation](c1fe1e65-7bf8-4c2b-aca7-6d7eecfc4db1.md) · *ft*
+- [America needs to get women back into work](eb36dc5c-ec5d-4c8e-8eb3-c8f501ae56ac.md) · *ft*
 - [Has US hiring started to cool?](b2dafd65-2089-494f-9074-06433d67b0a0.md) · *ft*
+- [UK mortgage holders face higher bills as their fixed-rate contracts expire](750b9ce8-ca4d-41f0-8d44-03f07bb381ff.md) · *ft*
 - [UK moves closer to US-style class actions](97df2830-1008-49f1-a3e7-5c0d818a545c.md) · *ft*
 - [Argentina’s crisis deepens as finance minister quits](cdf02358-7ba8-4326-b1a5-66c7fffbf7ab.md) · *ft*
 - [A week of independence days](237fe9a5-418b-4f9d-af44-3e120c1fe811.md) · *ft*
+- [Ukraine says Turkey has halted Russian vessel carrying looted grain](e7b91a88-9025-4ec9-a17d-52f81b639630.md) · *ft*
 - [Uzbek government backs down after plan for constitution sparks protests](020eb3ac-fe95-4bff-97bf-2aa71388e992.md) · *ft*
 - [ECB to discuss blocking banks from multibillion-euro windfall as rates rise](5ce8f458-8a59-4789-820a-8c59ed67f416.md) · *ft*
 - [Several dead in Copenhagen mall shooting](70b4587a-03d3-44e7-82e4-1ef36962fb3d.md) · *ft*
 - [Jeff Bezos clashes with Biden administration again over inflation](b7ac1a47-c42c-4eb1-90e6-f10b18693c72.md) · *markets*
+- [FirstFT: Bezos and Biden again clash over inflation](43f8345b-801b-472f-98b1-fff14b8b90a5.md) · *ft*
 - [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](05b180d9-bb3b-467d-821f-8fc9df0d4dde.md) · *ft*
 - [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](203109f5-a9f5-4bfa-a9b1-cd861e54b7e6.md) · *ft*
 - [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](259cc1f4-c162-4901-b7d7-473e3d1931c9.md) · *ft*
+- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](2fc13cfe-739e-4da0-9f7a-edb5d63a0610.md) · *ft*
+- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](360ed5ef-d55d-4c45-8bd6-8fac157f0177.md) · *ft*
+- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](38c9ca0a-7c18-4e89-9a62-6493017ccc6f.md) · *ft*
+- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](3d7fdef6-d0ef-45a4-9963-a01826596e16.md) · *ft*
 - [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](44a77dcb-2221-4055-828d-b43b457285e2.md) · *ft*
 - [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](4938f8c9-a8e6-4891-ac1a-dd266dc3d21c.md) · *ft*
 - [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](4db38eb3-a7f3-47d3-af04-f18b30ead6c9.md) · *ft*
@@ -40,10 +53,15 @@
 - [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](65395112-4047-426c-842c-0cdbb652d147.md) · *ft*
 - [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](67f14a1b-54f8-4bb4-8861-12002b834a06.md) · *ft*
 - [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](6be442d2-7925-4404-bf78-6aec2674a415.md) · *ft*
+- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](7769c79f-7332-4080-b8b2-f6c83f687dda.md) · *ft*
 - [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](7b1d9737-c69c-49e5-ae63-050879b8c739.md) · *ft*
+- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](8dc13631-351a-4510-ac25-c46f2bd0f465.md) · *ft*
+- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](92e426a0-3785-4afe-9494-4d20ddaab987.md) · *ft*
 - [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](a7bf67de-6a41-4e73-bcad-21d908a936d3.md) · *ft*
 - [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](a9a3e8f7-d9d3-4d4b-9625-2986e594f997.md) · *ft*
 - [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](d01cf76a-bf28-4a1e-8b51-1f357409a425.md) · *ft*
+- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](e412e215-c37a-4f1c-87d8-866beb219c07.md) · *ft*
+- [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](ead51769-5c94-46aa-8287-8bde074dfeb7.md) · *ft*
 - [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](ead5b9f1-71d8-4808-867d-86a89c5f0152.md) · *ft*
 - [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](ef64a4b4-e766-48e6-9729-b7186d0814ce.md) · *ft*
 - [Live news updates from July 4: Ukraine’s national recovery plan to cost $750bn, inflation in Turkey nears 80%](f25ee2ff-b2d8-4bce-9b1e-4819ad77be27.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-06-19
 
-86 articles · [June 2022](../README.md)
+87 articles · [June 2022](../README.md)
 
 - [Japan’s largest ¥100 discount store Daiso besieged by sinking yen](acae6e37-3b4f-4c6a-ab96-7dd91516c60b.md) · *markets*
 - [Chinese state-owned company accused of endangering rare orang-utans](b15d75ea-cced-4204-8540-912f9e693a5e.md) · *markets*
@@ -41,6 +41,7 @@
 - [A British remake of planes, trains and automobiles](06db3b0b-6072-4901-bf31-40ccd19186c2.md) · *ft*
 - [EU plans sanctions if partner countries breach labour and sustainability rules](9bce0d92-4b9f-49da-9963-6ef9fc708d28.md) · *ft*
 - [Emmanuel Macron loses majority in French assembly](822d003c-028e-4a6b-9e10-97f809ca4f7b.md) · *ft*
+- [Spain’s conservative opposition wins decisive victory in Andalucía](2a54ace6-3dcd-4c2e-abe4-6ea77f1f9b6a.md) · *ft*
 - [UK property company insolvencies soar as interest rates rise](481412c6-2f7e-4bad-a11f-46fd4ad4ed5a.md) · *ft*
 - [Global trade is not going into reverse, says Maersk boss](1674cdce-24a9-4266-9083-8275ac0712b9.md) · *ft*
 - [City bosses warn of UK recession this year](46be2022-d9ad-4b4f-a189-1f58c1759fc1.md) · *ft*

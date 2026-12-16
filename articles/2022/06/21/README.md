@@ -1,6 +1,6 @@
 # 2022-06-21
 
-138 articles · [June 2022](../README.md)
+144 articles · [June 2022](../README.md)
 
 - [Macau’s Covid crackdown leaves Stanley Ho’s SJM casino group burning cash](83a6b9a0-de6a-49d6-8176-3ff34d55caec.md) · *ft*
 - [Elon Musk’s Starlink aid to Ukraine triggers scrutiny in China over US military links](df032357-51e7-4635-baaa-f053dcc0c4c1.md) · *technology*
@@ -32,9 +32,11 @@
 - [Monetary policy on the cheap? Let’s reserve judgement](e363d342-6cb8-4d44-83ae-17ca0f64c879.md) · *alphaville*
 - [Why EU enlargement debate remains fraught ahead of summit](cedd1eec-4940-43dc-9109-2e6394bc6c85.md) · *ft*
 - [Has the credit sell-off overshot?](2f5bd7df-35aa-4df6-b3d1-b37d4af1bff1.md) · *unhedged* (markets)
+- [Ocado raises £575mn to fund grocery ecommerce technology rollout](d7d5cfbb-7523-4e0a-aa86-66ca5cdfd499.md) · *ft*
 - [Selling to yourself: the private equity groups that buy companies they own](11549c33-b97d-468b-8990-e6fd64294f85.md) · *markets*
 - [Further reading](c6c24eab-ee5b-4d10-8530-cc7b41d16057.md) · *alphaville*
 - [Global steelmakers face $518bn in stranded asset risk](d1a7ecf0-7f10-4faa-94cf-8a6a8cf3feb7.md) · *markets*
+- [Hong Kong exchange sets terms for Evergrande to avoid delisting](ab9253b1-8eb2-4cf8-a1b7-89bd5c113f8d.md) · *ft*
 - [Glencore and BHP say methane from ‘gassy’ open-cut coal mines cannot be captured](387accfa-03ec-4103-9623-98ad174abb38.md) · *markets* (technology)
 - [S&P 500 bounces 2.4% after sharp weekly decline](fbbc1666-5d9b-4b55-bbb2-e0f4350f479b.md) · *markets* (equities)
 - [Telecom Plus raises guidance as customers flock to energy deals](b557dfee-1a1e-439b-8529-b4a0237c2505.md) · *ft*
@@ -81,6 +83,7 @@
 - [Accor and Hoxton boutique hotel venture valued at more than €2bn ahead of deal](014e9dcb-b8b0-4339-b233-c91ff34a5dc4.md) · *ft*
 - [Kellogg: split-up creates opportunity for hungry PE firms](31c39731-8760-445c-beed-e460d5c752e7.md) · *lex*
 - [Labour frontbenchers defy Starmer’s rail strike picket line ban](d870f6e1-f60e-466a-8ba5-faa33e648755.md) · *ft*
+- [Showdown on Britain’s railways portends a summer of strife](d77a5a14-6081-42ba-bf0a-ed74a4008176.md) · *ft-view*
 - [Donald Trump pressed state officials to overturn election, committee says](b6a3bcff-6d57-468a-b1da-354dbabb1c28.md) · *ft*
 - [Students call for better pandemic teaching methods and learning materials](882970a5-cc53-4ff1-9678-503ee0559238.md) · *ft*
 - [Olaf Scholz aide’s comments on future links with Russia trigger dismay](e1deaa1d-e87f-49c9-8db2-34728155a284.md) · *ft*
@@ -91,12 +94,15 @@
 - [Major metaverse movers talk standards](18192c04-0944-4372-8123-dc2a87f725aa.md) · *technology*
 - [Regrets? We’ve all had a few but they can help your career](957c05e6-d2aa-4024-84e2-f495fb94fce3.md) · *ft*
 - [Pornhub owner MindGeek loses top two executives](4881e8d7-751e-4316-a1aa-63eaae890566.md) · *technology*
+- [Joe Biden blasts Chevron chief as ‘sensitive’ after fuel-price criticism](d6a9e937-1b5e-4c5b-8338-1e112ee0be0d.md) · *markets*
 - [Correction: Datawatch graphic](4df1d837-de74-43ad-abd3-6f2bfc9dc6a1.md) · *ft*
 - [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](0f3c26cb-1651-4527-add4-30d62c06ca98.md) · *ft*
+- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](10239099-fe1f-4408-9edf-222d319d2fd3.md) · *ft*
 - [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](1264e368-f598-4f86-a431-e1651e5fecdf.md) · *ft*
 - [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](13959de6-c859-4bbe-9a7a-d2f4f8120f4e.md) · *ft*
 - [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](15b1b50f-cde7-4e54-8d09-717cc4c05229.md) · *ft*
 - [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](184c4da2-7e6f-4361-88d8-75838eca491a.md) · *ft*
+- [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](2142b5b7-a478-4069-a2c9-b63d2c0b8aeb.md) · *ft*
 - [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](21c0e381-ed7b-4ed9-8583-05f46a253b43.md) · *ft*
 - [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](25491b20-6288-40c7-bcfd-8711196883ef.md) · *ft*
 - [Live news updates from June 22: Powell warns US recession is ‘certainly a possibility’, Scholz rules out return to normal relations with Russia](258fad21-8454-45c7-8031-f81e44b15051.md) · *ft*

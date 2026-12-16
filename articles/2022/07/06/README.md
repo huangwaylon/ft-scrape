@@ -1,6 +1,6 @@
 # 2022-07-06
 
-121 articles · [July 2022](../README.md)
+151 articles · [July 2022](../README.md)
 
 - [Letter: Britain has real expertise in managing extreme risks](390afd3d-57fe-4cc0-8823-348fbb1355a1.md) · *ft*
 - [Letter: Here’s a job for the Pensions Regulator](b18f8d1c-6e7d-4315-a645-dba8d6d7769d.md) · *ft*
@@ -8,12 +8,17 @@
 - [Japan election offers Fumio Kishida ‘golden’ chance to reform pacifist constitution](8f8117a6-69fe-41dd-82e6-16630761d5e1.md) · *ft*
 - [An electric moment for China](d5f5a3b1-acad-4a64-b815-b7a5c1bda019.md) · *technology*
 - [Property set to cool as investors face ‘new paradigm’, Brookfield warns](a7b0ec0e-6b92-4e36-9948-2d68cd08153a.md) · *ft*
+- [Employers urged to help workers navigate stresses of cost of living crisis](ce396934-23f0-4721-abcd-d5b491d8c828.md) · *ft*
+- [Galápagos now: when a superyacht meets world heritage site](864d4e0b-72b8-48bc-8492-3870ef3d0cbe.md) · *ft*
 - [Letter: It took an American to seal the Good Friday deal](f2f98748-e518-4c9c-986e-4ff37ab8306f.md) · *ft*
+- [Letter: Use a more sophisticated lens to value degrees](2d14e20a-a4fa-44ad-9fbc-63387081794b.md) · *ft*
 - [Letter: US abortion debate deserves less strident media treatment](76c69ac5-8879-464c-b0f3-62dbb4ef549f.md) · *ft*
 - [How Spacs went splat](1c13119f-d08b-4024-9f90-da997add0582.md) · *markets* (equities)
+- [The race for electric vehicle supremacy](a73c8a68-00df-4802-aacd-8b011e0fc8ba.md) · *ft*
 - [Machines Behaving Badly — why AI can never be moral](9f98bff4-8533-49f4-a614-228d71201242.md) · *technology*
 - [Europe’s carmakers will still need suppliers to realise their electric dreams](94e5747f-904f-4741-956f-7f4b6788088f.md) · *ft*
 - [Postcard from Norfolk: the churches marooned behind army lines](db0648ba-c534-4337-a1d1-6b67ee8fd51e.md) · *ft*
+- [Facebook owner Meta to push ahead with digital collectibles plan](c035ed13-d646-493f-83be-0f56f8cb69c1.md) · *markets* (technology)
 - [ECB’s crisis-fighting scheme risks being tied up in legal and political knots](9a6499a5-42e9-45be-a400-92ba4d3c384f.md) · *markets*
 - [US retailers ditch talk of ‘Roaring Twenties’ boom amid consumer pinch](e6272214-0812-458a-98d2-c77e84ade187.md) · *ft*
 - [Church of England taps debt markets with ‘Cranmer’ bonds](cd64f2af-5c8c-435d-bd06-c85d5d5a511a.md) · *markets*
@@ -29,10 +34,15 @@
 - [Will the crypto crash derail the next web revolution?](454257b4-a64b-4d83-a419-fb0ea744df1a.md) · *markets* (technology)
 - [The race for electric vehicle supremacy](ad26b647-b348-421c-ad0f-5b8ece121994.md) · *ft*
 - [EU parliament to decide on green label for gas and nuclear](591c75f8-ad53-46f0-9ff0-5fa8a154dc89.md) · *ft*
+- [Finance’s big tech problem](41f400b6-f83f-4fa1-8dac-731acddcf8f2.md) · *alphaville* (technology)
+- [The stock market still has high hopes](0caf875f-c9c2-475d-a545-5b10f0fb7b8e.md) · *unhedged* (markets, equities)
 - [Just Stop Oil protesters glue themselves to public art](998d08c1-f487-4b9e-ba2a-550656a6a279.md) · *ft*
 - [Tiny Pacific Island Niue suffers Covid outbreak after opening borders to tourists](f0782b48-2149-4f30-9c7e-46baff09396a.md) · *ft*
 - [Amazon to share more data with rivals after EU antitrust deal](a6b5032f-1913-40e3-a5fc-0ea26dd48b8b.md) · *technology*
+- [Boost for Trainline as passengers flood back to European railways](66c52907-4875-4aa3-b67d-fd9a9a80d14a.md) · *ft*
+- [Voyager Digital files for bankruptcy protection as crypto crisis deepens](0b5b68d9-85f1-47ce-a9f7-34252e4fe2ce.md) · *markets*
 - [Treasury yields rise after Fed minutes show inflation concern](a570f319-fe65-43ce-a03c-45dc2918dfa5.md) · *markets* (equities)
+- [Boris Johnson is doomed, but it could drag on](175aafc1-c345-48a9-bbc3-ac8231dfc913.md) · *ft*
 - [Ben & Jerry’s sues owner Unilever over sale of Israel licence](2e9da02c-90f8-490a-9122-0de765da814e.md) · *ft*
 - [Nadhim Zahawi to review corporation tax rise as Boris Johnson battles to stay in office](7504568d-8057-4224-b29a-68f61aaa8968.md) · *ft*
 - [Amazon strikes deal with US food delivery service Grubhub](87bdf79b-bb21-4379-92db-52f60deeafbb.md) · *technology*
@@ -40,11 +50,15 @@
 - [Can I stay on a UK visa while my daughter is at boarding school?](8f2e75b4-284f-4e2c-8921-f640566467e6.md) · *ft*
 - [BA to cut another 10,300 flights escalating airline disruption](d1d4fd60-d4ca-4587-96ac-e53e10a673d8.md) · *ft*
 - [America’s unending horizon of mass shootings](a6656470-a11a-4156-bf60-a13ff08f04c0.md) · *ft*
+- [‘Safe haven’ Illinois braces for surge in abortion demand](4575f936-e24c-43fd-b738-4ad45db91e81.md) · *ft*
 - [MBA recruitment trends, Fintech assessment](92155b87-9c70-484e-b165-a05a122156c9.md) · *ft*
 - [WTF happened to WTI?](e0bf926d-e827-4920-9621-3702847836d2.md) · *alphaville* (markets)
+- [The Lex Newsletter: Europe’s aviation forecast looks gloomy](cae6e06c-f7f3-4cf8-8ff0-48bb8bdc3e8f.md) · *lex*
 - [AO World plans £40mn capital raise after sharp share price fall](fbb79082-2f37-4537-a4bf-3a463ed7e3e0.md) · *ft*
 - [Pound traders look past UK political turmoil](708a7f32-90a3-4082-b851-0ddae0b367ba.md) · *markets*
 - [Tianqi Lithium raises $1.7bn in biggest Hong Kong IPO of 2022](fe9e6dcd-b848-483b-8f73-ec808b8db8fd.md) · *markets*
+- [Booming pay and job moves boosts recruiter Robert Walters](0ed66cb7-e06e-4746-a5c8-5cb09d10403f.md) · *ft*
+- [Musician Carolina Eyck: ‘You can pull out emotions only possible on the theremin’](3f73848e-4fcd-417b-9eef-5489015e815a.md) · *ft*
 - [EU parliament votes to designate gas and nuclear as sustainable](0df04289-1014-406e-81c7-1e4a6b1ea5bc.md) · *markets*
 - [Cabinet ministers call on Boris Johnson to quit as UK prime minister](da4b0997-c678-49d8-9315-02ca1d833497.md) · *ft*
 - [Clam and chickpeas in chilli sauce — a Honey & Co recipe](e6cb72aa-9d65-429e-94de-8bd0406cbde1.md) · *ft*
@@ -54,11 +68,14 @@
 - [The big risks to America in bringing supply chains home](67f0b9dc-05a4-4f78-93b5-b2bb9cda75cf.md) · *ft*
 - [India’s aviation watchdog criticises SpiceJet over safety](42e33956-5e49-4a0e-bcc5-4afb714bb83c.md) · *ft*
 - [Bank of England’s chief economist signals willingness to step up rate rises](00e1a629-c792-4abd-99f0-5ea4c5655a3f.md) · *ft*
+- [Thor: Love and Thunder film review — a droll Marvel sequel aware of its own absurdity](03924d37-3259-4bd9-a615-25599a9b8236.md) · *ft*
 - [Whither Britain’s crypto masterplan?](8effa89c-a070-44a8-a3f5-8ebce8be4634.md) · *alphaville* (markets)
 - [Just Eat Takeaway: Amazon deal is less appetising than it appears](7bc7ff70-f967-4e6a-815b-863277e5da15.md) · *lex* (technology)
 - [French state plans to take full control of EDF](fd449ff6-9d33-42fe-b2e8-861c94382230.md) · *ft*
 - [It’s over for Boris Johnson as Tories rush to save themselves](c7ead474-3eeb-4664-a0d3-ce2a967508cb.md) · *ft*
 - [Why Eric Schmidt believes bioscience will change the world](96cb2dd3-b4cd-4b12-bc72-ff19e40a3b16.md) · *gillian-tett* (technology)
+- [Commodities slump as recession fears stamp out fierce rally](bdf6ef35-9ae4-4ea0-92e9-a2a4b251501f.md) · *markets*
+- [‘The current situation is untenable’: what MPs told Boris Johnson in letters of resignation](26317b2d-361d-415d-bc1f-398902a02d72.md) · *ft*
 - [Hot property: five homes for sale in the Pacific Northwest](a2b5785f-bf6f-40e3-bf02-faa9e546a5e4.md) · *ft*
 - [Judge holds Cushman & Wakefield in contempt in New York Trump probe](e2620e22-9593-4781-89f0-3b91a6bce694.md) · *ft*
 - [The fantastic spending habits of Mr Roald Dahl](a8fc33ef-4669-4d28-8e1a-7e2f0b7c5c12.md) · *ft*
@@ -67,13 +84,19 @@
 - [DraftKings/online gambling: betting boom is no winning ticket](7f69d828-5442-4091-85c5-875730965131.md) · *lex*
 - [GSK investor support for spin-off vindicates rejection of Unilever bid, says chief](772fe420-6012-4419-a9ff-b868093ec313.md) · *ft*
 - [Cash-strapped consumers add to retail pressure](c2c8efce-eb45-48fa-b5d8-9c86aad7645a.md) · *martin-wolf*
+- [Crypto bankruptcy: Voyager restructuring hinges on uncertain revival](10971cf7-c465-41d7-90ca-c81095a54d25.md) · *markets* (lex)
 - [Boris Johnson’s era is at an end as Tories rush for the exit](00d570be-9905-478a-baa5-ac7b49d521a9.md) · *ft*
 - [Lying politicians are a product of society’s devaluing of truth](954ffa4a-f2f3-4422-9817-8a914123a38b.md) · *ft*
+- [The departure of Boris Johnson is long overdue](79f922d3-ccdd-4e42-b786-4ca79a9becf6.md) · *ft-view*
+- [Now, Voyager joins crypto casualties](d6fe47e3-1a90-415a-90c8-3385d6105637.md) · *markets* (martin-wolf, technology)
 - [Resignation of John Glen as City minister greeted with dismay](a006309f-5cea-4b07-8ed0-4cda9dbcbc3e.md) · *ft*
 - [Federal Reserve officials warn entrenched inflation poses ‘significant risk’](8d7d4cca-02d9-4673-8ed4-fdf9e9d47343.md) · *ft*
+- [Boris Johnson rejects Nicola Sturgeon request for Scottish independence referendum](aacde0de-af34-436a-81ef-5724167d3731.md) · *ft*
 - [Boris Johnson sacks Michael Gove as even allies tell him ‘game’s up’](d2a3654b-5ba0-47b7-b0d9-5a85ade121fc.md) · *ft*
+- [Power seeps away from Boris Johnson](657efa45-7fbe-4b8e-bd64-e32d57a9c7bb.md) · *ft*
 - [Who will replace Boris Johnson as UK prime minister?](ce03a06f-c855-4065-a4a2-7378b6e97338.md) · *ft*
 - [Conte warns Draghi over any shift on financial aid to Italian people](436b166b-ac34-451e-a85e-9662b88ba0da.md) · *ft*
+- [South-east Asia manufacturers sweat as US mulls tougher tariff rules](b5c31e77-f04d-40ae-a6cc-1f0649154298.md) · *ft*
 - [FirstFT: Boris Johnson to resign](bf11aac0-dfde-4f93-8711-45fb17857728.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](00a8376f-653d-41c2-9f9b-3371f8f297e9.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](04733389-7e36-4c44-a20c-53738e4eb0cb.md) · *ft*
@@ -88,15 +111,21 @@
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](1d6220d7-5ace-400e-adb7-5507a63572cf.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](2995a279-7cd4-487a-856a-1214ca24df01.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](41e7f819-549d-43d1-929d-fe7687fe134d.md) · *ft*
+- [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](4353e6a9-9098-4946-9a74-7f790fd406c0.md) · *ft*
+- [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](43d93b25-c4da-4f5f-a37c-e6f4fea90182.md) · *ft*
+- [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](4692661c-7d59-48c9-afb2-fb151435962e.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](480c0c8d-1760-49fe-a660-63c802e4b4a0.md) · *ft*
+- [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](4d5adb6c-1836-45df-b240-ad50e673d2da.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](4f8d94cf-33d2-4d6f-83ba-85496df38ccb.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](5079934f-47a3-46b3-a404-005a35d5c4ab.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](55fdb4a7-68ac-40da-8839-92acd6476362.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](5712dd4b-a190-4cfa-a1fc-490efbf880df.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](57453af1-8bec-4532-9bc4-0d94fd94e61f.md) · *ft*
+- [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](5901a019-d8e1-4937-800e-f05da168f0af.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](64b78944-74ed-4a1c-8643-031fc0ad9196.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](6707fd81-e4e1-4f65-9c3a-a19c8d6d2eff.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](7045423e-7c94-43c4-9105-c783cc34de93.md) · *ft*
+- [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](71502e71-a47d-493e-bf8c-58d130031186.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](8a1e3dc5-ccc0-415e-a128-94b2b56fc307.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](8b51827d-7098-46de-aa82-aafe31ac502a.md) · *ft*
 - [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](90a75989-b8cd-4eee-8395-4b2201746e85.md) · *ft*
@@ -121,5 +150,6 @@
 - [FT Crossword: Number 17,140](3f74319e-adce-4850-9f4e-891070a6fdd3.md) · *ft*
 - [Letter: The other reason FOI requests are withheld](a7f85665-6125-4487-b631-6ac2683f440b.md) · *ft*
 - [Letter: Ministers can do better than play PM’s useful idiots](6879db1e-4ced-42fd-91ca-9e6cd5011507.md) · *ft*
+- [Letter: On Nato stand-off, Turks feel it takes two to tango](86c4b355-1523-4e44-a73e-c523ca205cc2.md) · *ft*
 - [Letter: Defend democracy by ending political donations](e69a7579-10fd-4892-9391-86159388b756.md) · *gillian-tett*
 - [Call for sharing of deepfake porn to be made illegal in the UK](dca5309d-2f54-4922-80ec-cc28c274f328.md) · *technology*

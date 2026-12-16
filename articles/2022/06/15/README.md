@@ -1,12 +1,14 @@
 # 2022-06-15
 
-161 articles · [June 2022](../README.md)
+172 articles · [June 2022](../README.md)
 
+- [Letter: To whom should we attribute the concept?](5ca25a8e-f8d5-4b42-af4f-48fb7633ed21.md) · *ft*
 - [British government reveals plans to scrap parts of NI protocol](23e3efb7-6b20-4e22-a016-44c9f9a56f10.md) · *ft*
 - [China under pressure to reform debt market as foreign inflows slow](879bbed4-4d1b-4223-b01e-d027461fc891.md) · *markets*
 - [Letter: Why commentators are guilty of double standards](d17a1f7b-7ba3-4785-b8da-3fe1c00035ec.md) · *ft*
 - [UK minister warns US politicians to mind their language over Northern Ireland](7b737d11-d2c7-4487-bf1a-1663106811d0.md) · *ft*
 - [The Tory politics behind the wrangling over Northern Ireland Brexit bill](2a11d759-36ba-488b-87af-cf8f6c636c20.md) · *ft*
+- [FT business books: what to read this month](7c522db4-5c11-468e-a7e1-143828819ec1.md) · *ft*
 - [Drop servicing: the new moneymaker for digital entrepreneurs](8470d6a5-cdb9-483e-ad53-8186a746bcb4.md) · *technology*
 - [Further reading](8a194e21-f362-4cb1-b634-f83bb0fe82f1.md) · *alphaville*
 - [Fashion for rent: the new style of ethical dressing](afa01dc2-0c64-4463-b0d5-c85f18a77bed.md) · *ft*
@@ -25,6 +27,7 @@
 - [SEC proposal on fund names looms over everything, not just ESG](cfc9a6db-59ef-4043-a45f-d6a78c63e52b.md) · *markets*
 - [Singer Arooj Aftab: ‘I’m a digger — I like old recordings and old texts’](8a942144-e8f7-43ee-9ad1-27a5c2b85400.md) · *ft*
 - [Ukraine war forces Swiss business to make choices on neutrality](2aea0e7f-41bd-48c4-afaa-9cc7a7b759d6.md) · *ft*
+- [Bankers, text at your own risk](2a790103-b422-48f9-bb20-377ed6d5e14b.md) · *markets*
 - [Leaving Horizon would make a mockery of Britain’s desire to be a science superpower](a66e17ee-2526-445a-ab52-df6ebe4c34d2.md) · *ft*
 - [Marine Le Pen’s RN gains ground after seeing off French far-right rival](2bd76416-da34-4387-b62f-f50ca2d805c8.md) · *ft*
 - [Greece’s first climate crisis minister prepares for summer heatwave](ad195d86-f598-4f1b-8128-7b81179080ad.md) · *ft*
@@ -35,11 +38,13 @@
 - [Oil vs human rights: Biden’s controversial mission to Saudi Arabia](b3c93eeb-9a79-49df-bd1a-3a82052319ff.md) · *ft*
 - [Italy’s media is being roiled by rows over Russian propaganda](c5a191a1-7172-4189-bfc9-b958512f86d9.md) · *ft*
 - [Crypto exchanges slash jobs as market turmoil triggers trading downturn](719cb1c6-1a12-4c7a-b845-3a08679cff4b.md) · *markets*
+- [Inside Johnson & Johnson’s bankruptcy two-step](ae33ad18-c1df-417b-af87-84efb9f1668c.md) · *ft*
 - [The CFA — Wall St’s toughest qualification — struggles to regain stature](eb6720ef-91d2-431f-9919-a2064f60b9ae.md) · *markets*
 - [Afghanistan’s lessons in superpower humility](c403a9ae-f3cb-4b55-b9e5-b61bc7d85457.md) · *ft*
 - [A make-or-break meeting for the WTO](ac11a2cb-0a55-4ab9-ad2b-379b47674b43.md) · *ft*
 - [My First Million: Jonathan Petrides, plant-based food pioneer](f02bf703-ba52-4078-80bd-318416b3c3d3.md) · *ft*
 - [EU lawmakers rebel against green label for gas and nuclear](709de59c-643b-417f-8288-4c2563030277.md) · *ft*
+- [The Fed rumour mill](4e57436a-acaa-43d3-b716-5fee04dc4bcc.md) · *unhedged* (markets)
 - [Boy band BTS rattles K-pop shares by announcing temporary break](f0ea4175-1fc6-4df6-8239-ab4c00ae2ca0.md) · *ft*
 - [China retail sales slide as lockdowns hit world’s biggest consumer market](dcf726f3-fd5a-4380-9396-07fb3aa6d5e7.md) · *ft*
 - [ECB to design new bond-buying plan to tackle market turmoil](c519e5d5-f4c3-4554-9484-ddca75cf9bf3.md) · *markets*
@@ -84,8 +89,11 @@
 - [Ammonia/BP: chemistry experiment may yield transports of delight](ee9b5423-2150-411f-97b8-174139397af2.md) · *markets* (lex)
 - [Scientists use ancient DNA samples to explain Black Death origins](697d2b25-9c15-4a6d-a261-54cc968384b7.md) · *ft*
 - [What my robot mop taught me about the future of artificial intelligence](4d82d813-8856-48af-a73b-f1eaaaf1689e.md) · *gillian-tett* (technology)
+- [Theatre director Gregory Doran: ‘In Richard III you see a whole society brutalised by war’](a33668e2-45b4-431c-96a0-ad2b548b8788.md) · *ft*
 - [The Crucible review — witch-hunt ballet casts a powerful spell](5cb82b01-cba2-4d8f-a74b-3fb99d8a7398.md) · *ft*
 - [Is this the first publicity stunt crash of crypto winter?](c8c7c1e4-43f7-4b57-b7ee-c9813d8d4399.md) · *alphaville* (markets)
+- [Israel and Egypt to boost gas deliveries to EU](2d82ceba-25c6-454e-8fb3-a772b25ee4e8.md) · *markets*
+- [Bloomsbury: ‘new adult’ readers will help sustain revival in book trade](294d897d-c4dd-48d5-a2cf-9939fe8d540f.md) · *lex*
 - [Ryanair scraps Afrikaans test imposed on S African travellers to UK](e7d64bc9-ea6f-4ae5-b599-b4a13d5965c4.md) · *ft*
 - [New Hong Kong school textbooks say city was not a British colony](1e93d278-e638-448c-939a-c3de9364934e.md) · *ft*
 - [Do the pebble dash](c3117c4e-7b8e-434d-ac66-31617696fc7e.md) · *ft*
@@ -93,6 +101,7 @@
 - [HSBC dismisses trader over personal messages to client](4da0da94-3be5-40a0-abad-113396d443f9.md) · *ft*
 - [Patel pledges to push ahead with Rwanda deportation plan](253313d2-cc88-406e-8cc4-da48e66781a4.md) · *ft*
 - [Why Ukraine’s EU candidacy should be approved](8a8d643c-8bbf-4c3f-aa51-410757e89ec9.md) · *ft-view*
+- [Brexit bill spells uncertainty for Northern Irish dairy farmers](67066ee4-e86c-4fb6-9df0-4f3eae163fbc.md) · *ft*
 - [US offers further $1bn in Ukraine aid as west steps up weapons supply](254ba087-7f42-487f-b3b5-4ca6eab6f1c1.md) · *ft*
 - [ECB steps in to address surge in borrowing costs](f02a8f16-2ee5-48b0-914b-d60c292d3c98.md) · *martin-wolf*
 - [Bitcoin tumble leaves the average buyer in the red](27cd8e4b-8be4-4efc-875d-bf7671727e9c.md) · *markets* (technology)
@@ -128,6 +137,7 @@
 - [Live news updates from June 16: US mortgage rates jump by most since 1987, European leaders back Ukraine’s EU candidate status](6e8906b7-19b3-416b-9e69-7b6c151ad4e7.md) · *ft*
 - [Live news updates from June 16: US mortgage rates jump by most since 1987, European leaders back Ukraine’s EU candidate status](74014ab9-0564-403d-a633-853270474709.md) · *ft*
 - [Live news updates from June 16: US mortgage rates jump by most since 1987, European leaders back Ukraine’s EU candidate status](7d69dba2-8ff5-445f-b174-643e4787513a.md) · *ft*
+- [Live news updates from June 16: US mortgage rates jump by most since 1987, European leaders back Ukraine’s EU candidate status](7eb7bd8d-d66f-4cc1-a5a9-46610212f70f.md) · *ft*
 - [Live news updates from June 16: US mortgage rates jump by most since 1987, European leaders back Ukraine’s EU candidate status](7f460f51-4b03-4d46-abb8-518f75c79876.md) · *ft*
 - [Live news updates from June 16: US mortgage rates jump by most since 1987, European leaders back Ukraine’s EU candidate status](87a19dd8-f309-40ee-bcca-83678a994c9a.md) · *ft*
 - [Live news updates from June 16: US mortgage rates jump by most since 1987, European leaders back Ukraine’s EU candidate status](87b6e2e7-57f8-41d0-9286-10337ee4cd9c.md) · *ft*
@@ -142,6 +152,7 @@
 - [Live news updates from June 16: US mortgage rates jump by most since 1987, European leaders back Ukraine’s EU candidate status](ba3ad7fa-3a18-4912-bcb1-535aff740626.md) · *ft*
 - [Live news updates from June 16: US mortgage rates jump by most since 1987, European leaders back Ukraine’s EU candidate status](bbef5981-ec1e-4103-be30-0d449d811e35.md) · *ft*
 - [Live news updates from June 16: US mortgage rates jump by most since 1987, European leaders back Ukraine’s EU candidate status](c35bed46-9e75-4bf6-a9f1-2f236af899f1.md) · *ft*
+- [Live news updates from June 16: US mortgage rates jump by most since 1987, European leaders back Ukraine’s EU candidate status](cfd3a19c-d2c3-4584-a7ff-032c6d9288b0.md) · *ft*
 - [Live news updates from June 16: US mortgage rates jump by most since 1987, European leaders back Ukraine’s EU candidate status](d394dd5c-3795-489c-b375-a00e64145b53.md) · *ft*
 - [Live news updates from June 16: US mortgage rates jump by most since 1987, European leaders back Ukraine’s EU candidate status](d41c6651-5d9f-45c2-95fb-d6b449970e3e.md) · *ft*
 - [Live news updates from June 16: US mortgage rates jump by most since 1987, European leaders back Ukraine’s EU candidate status](d56a9054-74eb-4bcc-ac34-0d49b2da65b6.md) · *ft*

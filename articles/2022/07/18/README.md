@@ -1,33 +1,128 @@
 # 2022-07-18
 
-29 articles · [July 2022](../README.md)
+124 articles · [July 2022](../README.md)
 
+- [Japan struggles with self-regulation during crypto meltdown](75a05077-6ac8-4365-a8c5-28fc8928b505.md) · *markets*
+- [Letter: UK steelmakers need help to save and create jobs](21f032a1-97da-42ef-b9fd-7ab3b7c97bbe.md) · *ft*
+- [Property developers bet on City of London’s appeal with new towers](1d95f26b-10ae-4104-8f6e-8f9c2a904ab1.md) · *ft*
+- [US companies’ confidence in the UK slips, survey finds](01deaee7-e893-4b8a-a8df-a1fc017e163c.md) · *ft*
 - [Corinne Le Quéré: ‘Could we just adapt to climate change? The answer is no’](94475cf3-df95-41bf-bef4-06e76a4df7df.md) · *ft*
+- [Why an executive coach is now a must-have for CEOs](5f734f71-5e84-4771-b267-589359b812c7.md) · *ft*
+- [Cut the meetings, make more friends](c95da4e0-ecd3-4f4d-9faa-ac2a3dc4fc15.md) · *ft*
 - [Letter: Philanthropes counter government cuts](5f2a3e22-9624-4c5e-b76e-eb867c39e872.md) · *ft*
 - [Letter: Amazonian nations must act now to save rainforest](80209d42-173a-4fe8-8d04-df2b37109f74.md) · *ft*
 - [Letter: Mexico’s government is boosting efforts to spur investment](04415241-6873-483b-aa3e-a095fafb05e9.md) · *ft*
+- [Sri Lanka picks a new leader](b55a160f-6ef5-4ee5-8fe9-77d850c78203.md) · *ft*
 - [UK aims to set the pace for corporate net zero plans](3a363ec9-bf2b-4fa1-b756-531bd29fbba7.md) · *markets*
+- [Energy crisis prompts ESG rethink on oil and gas](c45692c7-8695-438d-9414-33137be91e79.md) · *markets*
+- [What’s next after the crypto market crash? Q&A](f1f3197f-4e33-4dc1-99ea-1a13d765efd6.md) · *markets*
+- [The Bank of England’s bizarre mortgage decision](f6c8d623-f800-4d85-95c8-eb37d9a3502f.md) · *ft*
+- [Investors grapple with complexities of biodiversity](da6ddb23-ae10-4fd6-9e45-3af15e5a0c1e.md) · *markets*
 - [Rising green bond issuance erodes premiums](32dbf37c-8ff5-436b-88f3-9873fc864a7b.md) · *markets*
 - [Russian gas cuts threaten to shutter Germany industry](07df3f2e-6991-4842-a047-41f2b6fb853d.md) · *markets*
+- [Aerospace groups shore up cyber defence of ‘massive’ attack surface](eab3079d-ddc4-4f27-9608-3ba22e158064.md) · *technology*
 - [Which second-hand sports car should you buy?](43c9d7c9-9b9b-4cf0-ba71-92b428dfab65.md) · *ft*
+- [Milton Avery, Royal Academy review — summery delight from a postwar master painter](70c0ef30-fb76-457c-a65a-6652940fa78a.md) · *ft*
+- [Colombia and Venezuela poised for a reset of relations under Gustavo Petro](6056a67e-0873-4960-b46e-3ae25a7c44e4.md) · *ft*
+- [Russian supply concerns weigh on plane makers’ Covid recovery](b5da8c82-e08f-4a37-8194-8c478ae861ca.md) · *ft*
+- [Airbus climbs past Boeing in single-aisle market share](c08642f5-3aa3-447b-9028-c1c84b8e10fe.md) · *ft*
+- [My Mother Made Me — tender podcast captures conversations between parent and child](331d9b63-3220-47a1-9d4a-f3760a082a91.md) · *ft*
+- [Chief sustainability officers prosper as ESG risks mount](918fee50-5c3c-46eb-af6b-41f2d4393307.md) · *markets*
+- [Here’s how to solve the productivity paradox](1c7bba9f-4e01-4e54-921b-198369f25950.md) · *technology*
+- [Typhoon fights off stealthy F-35 competition to win new orders](54b6c683-ac3c-420e-a3ed-a3bfd8748d93.md) · *ft*
 - [Boeing chief defends his record amid production delays](a5735537-43af-4ddf-b119-7216b6000ccf.md) · *ft*
+- [Time to destigmatise ‘khaki finance’](45b0cb96-9cb6-405a-b15c-99e599836fc0.md) · *markets*
 - [Italian political upheaval provides test of ECB’s resolve](5b676830-b94c-48a2-9f95-36df3f0f0e6e.md) · *markets*
+- [Sri Lanka picks a new leader](de10e6de-f646-4b79-a37e-5e8205f2d28e.md) · *ft*
+- [The Twilight World by Werner Herzog — a director’s literary debut](74a7240b-cad9-465a-b61d-78762b119506.md) · *ft*
+- [Surging demand for cobalt spurs hunt for mineral in Australia’s mine waste](d142bb46-1bc0-49bd-8005-0833497b84e0.md) · *markets*
+- [EU to close sanctions loopholes amid looming Gazprom deadline](64eaccdc-871b-427d-8ba0-fabcc2bfa6e2.md) · *ft*
+- [Asset Management: Pimco’s Manny Roman: ‘I call that generational luck’](7892b5bd-610b-4bfe-bd91-9f252e3850ba.md) · *markets*
+- [The great squeeze](c6754739-9c2e-4854-b568-435ab2d1e529.md) · *unhedged* (markets)
+- [LV’s Mark Hartigan quits seven months after failed Bain deal](2495e183-7e2a-4d3c-a9e6-29491df41e16.md) · *ft*
+- [Swiss investment group GAM issues profit warning](202ae637-4454-4763-a601-719df87f8105.md) · *markets*
+- [Euromoney accepts £1.7bn private equity offer](af87ae1e-8aee-4ca3-abef-bd9113016fb5.md) · *markets*
+- [Race on the right fires up as Kemi Badenoch battles Liz Truss](1f9e5d8e-2a65-49d3-ad79-e2fa6e9c3694.md) · *ft*
 - [Debut of GSK consumer-health spin-off Haleon disappoints](45dc4b67-f4a5-4fac-8c35-1d63b823c065.md) · *ft*
 - [Imran Khan demands early elections after dominating Punjab poll](4061b75f-66c0-4a51-9a26-c9fd539c6624.md) · *ft*
+- [Mercedes’ F1 team to invest in sustainable flight fuel](fd0d1b71-3776-439f-a79c-c3b9c835ab5f.md) · *ft*
+- [Grant Thornton fined for ‘serious failings’ in Sports Direct audits](d992dcfb-3809-4a0f-aac4-beb381056f6e.md) · *markets*
+- [The best sandals for the office](6b5be38b-cb6e-46f0-8ac6-83fc840ab37d.md) · *ft*
+- [Tory leadership TV debate cancelled after Sunak and Truss pull out](2dfa5e56-5761-4b78-bf8f-abf185503e92.md) · *ft*
+- [Dutch central bank fines Binance in blow to exchange’s European push](75f6ba16-d259-45f3-b6c3-b15ba9f53e92.md) · *markets*
+- [Three reasons to think Trump will run again in 2024](f61e67a0-0386-447a-a0af-a475ce3f77eb.md) · *martin-wolf* (gillian-tett)
+- [Why Ukraine is condemning global banks over ‘war crimes’](1a827caa-280c-4bee-8429-3cbad88685c1.md) · *markets*
+- [Brussels sharpens a weapon that might end up spearing its friends](b3a41c87-ff37-49e6-8967-4120730179b5.md) · *ft*
+- [Stellantis retreats from lossmaking Jeep partnership in China](7300b7c0-1fe7-45f4-990c-fcd482bfb763.md) · *ft*
+- [Goldman Sachs warns of job cuts even as traders help beat profit forecasts](5c0c341f-6a02-4996-9b6c-e927e69273ea.md) · *ft*
 - [Deliveroo loses less by selling less](26596591-933c-4f88-8d57-5aa19dc8e353.md) · *alphaville*
+- [In the Tory leadership race, there are no style winners](2e3f8f9e-5829-4d61-8455-ab22c034cf26.md) · *ft*
+- [EU to call on member states to ‘immediately’ slash gas usage](0b42d3c8-e5ab-4be7-ae1c-1b973e0f47d5.md) · *markets*
+- [Democrats lack the tools they need to fight inflation](63daf2fa-46fd-4b22-9a48-3781bc43a756.md) · *markets*
+- [Chelsea FC appoints Tom Glick as president of business](383c24f0-eb83-4612-8d90-ea8dadc06ef5.md) · *ft*
+- [Reversing Roe has sharpened the data-mining threat](915c6d2b-3035-4d0c-b018-32e793a176f1.md) · *technology*
 - [Credit Suisse says Greensill recovery will cost clients $291mn](ab836145-6de3-45f7-bd97-6e36e6923e05.md) · *ft*
+- [Coal markets: unusual situation reflects China’s slowdown](26602159-0b16-4a00-9f14-96d9da70e28d.md) · *markets* (lex)
+- [Scottish consumers could pay less for electricity under UK proposals](59f91b22-67ed-4a39-bc37-6cbf851c9d0b.md) · *ft*
+- [The power held by UK political party members is no longer defensible](a2c25fe7-9620-4acc-bd8d-0f22a86aa4f6.md) · *ft*
+- [Direct Line: motor insurers cannot lift premiums fast enough to steer out of trouble](e52ed48c-285a-420a-8964-1ae7b53b8458.md) · *lex*
+- [UK strips guarantee from £400mn of Greensill loans to Gupta-linked companies](babd5812-7760-4341-b75b-42a97e797d35.md) · *ft*
 - [Time for the IMF to show Argentina some tough love](8fec3b10-7c55-4aad-adac-bc64fcf5e077.md) · *ft-view*
+- [US petrol prices edge lower as recession fears squash commodities rally](dd537b05-7a27-4da9-a85c-ca491b0349f3.md) · *markets*
+- [Ant Group expands global ambitions despite troubles at home](d9635e79-ddf2-4682-890b-ad3b8e111269.md) · *markets*
+- [‘Climate change shoved in our face’ — Europe wrestles with heatwave and forest fires](6e52be5f-4091-4b38-8156-9e3e7f4e4bf3.md) · *ft*
+- [UK to fly supersonic prototype of sixth-generation fighter by 2027](ab973924-6582-4a50-8310-b001886428b8.md) · *ft*
 - [Goldman Sachs: caution abounds both internally and externally](93c57154-970d-4466-a090-8e03e30cb1dd.md) · *lex*
 - [Suncor: Elliott sees value in Canadian oil sands](8f2dabf1-c2e6-48dc-b2e4-eb6f1cb51e07.md) · *markets* (lex)
+- [Trade unions prepare for strike action over UK public sector pay](8dac1948-dd32-4603-9ec2-eea9b6c5f7c3.md) · *ft*
+- [Britain feels the heat as it braces for record 40C temperatures](5fc8f41e-c66d-44cd-9abe-803d1008feaa.md) · *ft*
+- [The importance of networking](b92f6338-25ae-4c80-bbe9-1852eb71abe1.md) · *ft*
+- [Boris Johnson wins no-confidence vote days after being ousted](1c304f66-2a5e-41a5-8c73-7aff839057bd.md) · *ft*
 - [Deliveroo squeezed by belt-tightening consumers](946acced-9ffa-4cf1-85ae-8e08922a6fff.md) · *technology*
 - [The curious incident of the gas and the turbines](00236d38-703a-49b5-af9a-fbc57d95320c.md) · *alphaville* (markets)
 - [Liz Truss gains ground on Penny Mordaunt in Tory leadership race](a0131f46-3f8b-4225-9602-5612b7d314a8.md) · *ft*
+- [Court rules UK plan to hit net zero target for emissions too vague](e8fc8c51-4a28-4af3-8480-cb66c23c6f30.md) · *ft*
 - [SoftBank halts work on Arm’s London IPO following political turmoil](3913492f-ce8c-4df9-9d7f-7156daea326e.md) · *markets* (technology)
+- [Chuck Schumer aims for Tuesday vote on scaled-back chipmakers’ bill](2a5c33e9-16bf-4436-a4b9-ea5c1eda18a9.md) · *technology*
 - [FirstFT: Goldman Sachs warns of job cuts](7ee7edb3-1f1e-4f86-a76d-756144569c95.md) · *ft*
+- [UK chancellor sets out commitment to tackling inflation](88057939-af8a-4484-a4b4-8208ba873c9c.md) · *markets*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](0387bd5d-198f-45ea-8f9c-44996d4a7d1c.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](34860216-2cb3-41e4-8e6b-bd51927e8495.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](3c3400c8-3041-40f0-bd63-b612a1352210.md) · *ft*
 - [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](47bef494-277a-4813-9dc5-1b1081b18f7e.md) · *ft*
 - [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](487abf19-60b9-4874-ae3f-2200b1a05e53.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](4f49a9f4-6f4f-4c17-ac23-513b2c2d9a2a.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](50d3fba7-7512-4be5-968a-9da6185c2598.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](51ac8bdd-8c4a-4638-84f0-659516232174.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](527ad9b5-60e3-4012-b745-5e9c08584ed3.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](5d8aa1f2-a91f-4868-92a4-c4f706b9bb2e.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](5ddd6d89-b52d-4680-ae40-4c483ecbf1e7.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](605006a3-0e2c-4aeb-9f2c-7faf0dbc61d1.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](6237cb2f-6ee8-465c-b438-743d707367a1.md) · *ft*
 - [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](64996c3a-01cb-49b2-9e0b-c2d33c7ee9c6.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](6c6b2c25-d145-4d46-b747-23b600ce47d2.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](881bffe9-e5f8-484e-9e87-32d0f12ade75.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](8bf4b064-3ad1-4264-8bfe-7f9ad84c9ded.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](8e4d4d5c-f064-4234-807a-891f0846a177.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](8f3d6472-f6c1-4c71-8109-f17efb81c49b.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](945d38a9-6895-4804-99b1-16870c1dd17a.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](9ccddf82-7b47-4388-b046-25f0c928896f.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](a687a2c4-d9e9-4a9a-a374-6c872dd44ae9.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](b6e96842-eea2-429b-a2d9-f312dac7ce8e.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](bc3669a0-ebed-42a4-b9c8-915e6373fd3a.md) · *ft*
 - [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](bea30735-e809-4879-b317-0171712cc8bc.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](c2f663ab-ec7a-4ded-a3a8-77aba6f02516.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](d89b2333-de1d-4666-b5d9-66270804505f.md) · *ft*
 - [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](dd0ee8e9-3e94-4f72-80b0-b027877d6f20.md) · *ft*
 - [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](e671f268-8a86-4726-b856-e97e433a5414.md) · *ft*
 - [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](e7b7104b-f043-4316-9c62-46abbe64dcab.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](eaedd070-bb8a-4db8-adae-9ca8450f63d0.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](fb08ee80-8916-4a54-a7ac-869b3eacf22c.md) · *ft*
+- [Live news updates from July 19: Netflix loses 1mn subscribers, judge grants fast-track trial in Twitter case](fcb1fe2e-5d2d-4352-af25-e2771bd7a9c8.md) · *ft*
+- [Letter: Tennis elbow cure presents good match for inflation](21ad319f-1dab-470e-9e06-7a114a0f5c25.md) · *ft*
+- [Letter: Why legroom is also part of airlines’ falling emissions](3d233b43-a52c-4d4f-a803-8610f5eff2be.md) · *ft*
+- [FT Crossword: Number 17,150](caab8630-ef3f-45e9-8fdc-0d6f7bd2722d.md) · *ft*
+- [Letter: Tory leadership contest is chance to tackle race issue](bd398eea-2c02-4c56-8373-fa3748d49376.md) · *ft*
+- [Letter: Keeping a lid on ‘lo spread’ must be Rome’s priority](a25e24aa-4414-4cf3-970c-f88570cbbd13.md) · *ft*
+- [Letter: Heatwave hazards include the words to describe them](2aee886f-cc5d-4a77-bf4e-17fb97f4f0e2.md) · *ft*
+- [Letter: Don’t overstate the importance of Draghi to Italy’s economy](cee84692-3ab1-4334-a11d-590eac4e27e1.md) · *ft*

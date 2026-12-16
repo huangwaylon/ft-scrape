@@ -1,6 +1,6 @@
 # 2022-06-13
 
-143 articles · [June 2022](../README.md)
+152 articles · [June 2022](../README.md)
 
 - [Letter: An auditing change the UK can’t blame on Brussels](d12cdf6c-0e8c-4029-a2bf-3433344a6451.md) · *ft*
 - [Letter: Singapore stands by its record on migrant workers](3e91a1d1-80c2-4061-87d6-cfd7b932bf02.md) · *ft*
@@ -44,6 +44,7 @@
 - [Crunch time for Ukraine’s EU candidate status](fdc8aa44-7d6f-4b5e-9b36-91ae1acedcf6.md) · *ft*
 - [Sterling falls to 2-year low against dollar after UK economy contracts](a1ed5dbc-1830-41f4-acd5-79be4e37ec14.md) · *markets*
 - [US stocks sink 3.9% to close in bear market as inflation fears mount](106bfda4-f286-4c00-ae64-b9bab407f0b7.md) · *markets* (equities)
+- [Bitcoin tumbles after crypto lender Celsius blocks all redemptions](25ac1667-9f50-4f16-b553-448ea4582613.md) · *markets*
 - [Looming election presses Tory MPs to swallow sore Brexit measures](51a40d41-2db8-4b35-ad30-9cd3ed651b2e.md) · *ft*
 - [China tells banks to limit executive pay under ‘common prosperity’ drive](1c218805-876b-494d-86da-1409f82bee9a.md) · *markets*
 - [Sanofi and GSK report ‘positive’ results from Covid booster](8da80d74-9ba3-4e96-950f-d6501af39dd9.md) · *ft*
@@ -98,6 +99,7 @@
 - [Celsius/cryptos: heat is on](98a250fa-bebb-4269-97fe-605be597b2e7.md) · *markets* (lex)
 - [Joe Biden’s U-turn on Saudi Arabia lays bare the west’s energy dilemma](7472de46-07fe-4b99-a363-a368bdce4155.md) · *markets* (ft-view)
 - [UK Court of Appeal refuses to block Rwanda flights](759b33af-47e0-412c-80d9-7cbd5ffdf843.md) · *ft*
+- [UK still fighting to secure UK listing of Arm Holdings, says tech minister](ee38d755-73ac-49e4-a9af-a53ca863fdc8.md) · *markets* (technology)
 - [A chaotic week for regulators](0a9da9d4-bfad-47ab-ade6-ca4789d8cfc7.md) · *markets*
 - [Heat is on Celsius from crypto](a0f823ac-c186-427f-a2c1-fd1027346f53.md) · *technology*
 - [James Gorman defends US economy as markets shudder on recession fears](1bd49ace-b741-455a-8499-a91828d7ad5c.md) · *ft*
@@ -109,18 +111,25 @@
 - [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](0d7d1761-4bb0-435f-bc24-105f64aeaad0.md) · *ft*
 - [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](1db7fe33-b445-4c52-9098-c4aeec7110d5.md) · *ft*
 - [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](25577721-b1dd-432d-bc4d-b1ee77565aff.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](351d8338-8a87-457e-bf2a-d78e0842908f.md) · *ft*
 - [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](37a40cf9-a13c-4786-98fd-bcfe2a1de862.md) · *ft*
 - [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](40b85aa3-deff-4412-9578-6a0044207b1a.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](46726b8d-6320-4201-a6d2-63bdeba487eb.md) · *ft*
 - [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](4ae49946-7ad5-4921-910f-5e28502332da.md) · *ft*
 - [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](59c0325d-8432-45eb-ac6f-5eba839d947c.md) · *ft*
 - [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](6a7200e3-a7e0-4283-8db0-4e330b62d130.md) · *ft*
 - [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](7ee41ba5-cdd7-4c98-9944-3a2e100fc7e7.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](8154ff99-1468-4fdb-b85e-16791693e2d8.md) · *ft*
 - [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](8ab67533-e182-4da4-9782-b94aa4514132.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](8d0b629b-0cf6-4e4a-af39-44d30d34c000.md) · *ft*
 - [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](8d9d5804-686c-4ab2-b56d-005d6e94db82.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](9b7ad2f9-6f15-4a4c-a347-e51f8e25faa9.md) · *ft*
 - [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](a54bdc20-faae-42af-9e84-8d6f254f1d54.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](a637aefe-2317-4543-b27f-af1863ce15db.md) · *ft*
 - [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](a764872b-28a0-4478-a8ec-3e24512dea2c.md) · *ft*
 - [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](ae77dfe6-e456-46d2-a7dd-5b816361b52f.md) · *ft*
 - [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](af9dc0e4-70a9-4fdf-926e-7373ec89e57c.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](b11391b0-f680-4d1c-99e9-30e2518546a0.md) · *ft*
 - [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](b1327afb-89d6-405f-a9b4-a2a210396c34.md) · *ft*
 - [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](b274e8b9-a306-4ad3-a23a-809b10653b56.md) · *ft*
 - [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](b3bc6144-8770-4427-9e8b-1748a792745f.md) · *ft*

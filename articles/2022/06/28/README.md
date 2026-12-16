@@ -1,11 +1,12 @@
 # 2022-06-28
 
-127 articles · [June 2022](../README.md)
+141 articles · [June 2022](../README.md)
 
 - [‘Digital handcuffs’: China’s Covid health apps govern life but are ripe for abuse](dee6bcc6-3fc5-4edc-814d-46dc73e67c7e.md) · *ft*
 - [New ‘no-fault’ divorce laws may stimulate rise in amicable splits among the wealthy](b4f98738-e7bc-4a43-9c76-718d0045fa45.md) · *ft*
 - [Why the inflation boost to UK public finances is unlikely to last](965e000e-9c88-4d7e-9c84-00d7f51db942.md) · *ft*
 - [Steel yourself: UK trade policy is suffering post-Brexit drift](30abd5fa-1bb5-423b-bd5e-ca81ffb85dc5.md) · *ft*
+- [Europe’s Spacs scramble for targets as market hit by hangover](d732fe11-e18b-4b8b-8432-27827d22040e.md) · *markets*
 - [Fifty-one people found dead in tractor-trailer in Texas](a91d2985-ed3a-4c87-8596-cb2892ac8897.md) · *ft*
 - [‘Psycho chic’ – the reinvention of Schiaparelli](6981103a-aeb1-4703-bfa6-e3a826dbd2d9.md) · *ft*
 - [Busting the myths about credit scores](8baf4b53-36a8-40c7-b34e-67f5dcd89cb7.md) · *ft*
@@ -24,6 +25,7 @@
 - [What can the past tell us about bitcoin’s future?](a8f78e4e-6d79-43e6-9ab6-92be8ee207ee.md) · *markets*
 - [Nato to confront China risk alongside Russia threat at leaders’ summit](cb03d014-4b75-4fa2-b25e-a0404c2e8487.md) · *ft*
 - [Iranian hardliners back Raisi’s low-key approach despite protests](2873c01d-ad3e-4656-a935-3a2d393096f9.md) · *ft*
+- [The future of farming: how to feed a troubled world](e3f6a07d-3716-42d8-b45a-e066caeae28f.md) · *ft*
 - [China’s pivotal role under scrutiny as Zambia seeks debt relief](b965d49c-820c-4e7d-b2ca-f7d2a18e1165.md) · *ft*
 - [A stronger dollar might hit emerging economies harder this cycle](3e8737a0-b4c1-4e7c-b93f-f646e3c699dd.md) · *markets*
 - [Introducing: Hot Money](a87e6dc0-03c5-4a25-a4a7-593b909adda4.md) · *ft*
@@ -31,6 +33,7 @@
 - [Cheap bonds! Sort of!](2e50d797-f1f9-4975-8a17-02ba53df29d4.md) · *unhedged* (markets)
 - [London’s Heathrow airport told to cut landing charges](e844b697-bce9-423c-97c2-9277f2082ab5.md) · *ft*
 - [Rising costs take shine off strong revenue growth at Wise](47085c31-6fb9-4c97-8a2b-d4fa6cd32fa8.md) · *ft*
+- [Jupiter names new chief executive as Andrew Formica prepares to exit](c09f2ac0-dc23-438a-a651-8b5217d80d98.md) · *markets*
 - [Electric vehicle drive puts 22,000 UK jobs at risk, warns industry](319966d4-89ce-4e6c-b0c4-a6f8e500e46a.md) · *ft*
 - [Further reading](69dd684b-c26f-4c93-87c2-5ebbd7e66808.md) · *alphaville*
 - [BHP sets biodiversity targets in ‘social value’ push](2431cb73-bb10-44d9-ba18-588dfacfe557.md) · *markets*
@@ -62,18 +65,23 @@
 - [G7 accused of ‘backsliding’ on climate goals over energy security fears](cd97c64e-5d11-406b-8b66-24aa1c804a87.md) · *ft*
 - [Nicola Sturgeon sets date for fresh Scottish independence referendum](e5374e59-61f5-44f9-863a-ebbde4a5abb7.md) · *ft*
 - [VW chief claims carmaker can overtake ‘weakening’ Tesla by 2025](d75ec496-7fd9-457e-9f18-2deaba2bbe59.md) · *ft*
+- [In an era of disorder, open trade is at risk](df62d58c-e864-4e3b-9aa6-5587e8ef1667.md) · *martin-wolf*
 - [Jupiter: continuity candidate could struggle to stem outflows](04a7024d-c339-4cb8-82ae-af05f4ce12c9.md) · *markets* (lex)
 - [Criminal barristers’ strike: crime doesn’t pay for advocates](c51037a6-e33c-4120-914b-d49ad46296f8.md) · *lex*
 - [Indian journalist arrested over Twitter post](f2c729b7-c98c-4c1e-9f5e-37b8c81ad393.md) · *technology*
+- [Donald Trump wanted to march on Capitol with mob, January 6 committee hears](e45f8ca1-60a5-4185-9623-48f7b5c70008.md) · *ft*
 - [Bavarian State Opera’s The Devils of Loudun prompts walkouts, illness and rapturous applause — review](0d423b69-3177-4c37-aedf-f6b8498ee9e7.md) · *ft*
 - [Marc Jacobs gets political, nostalgic and artistic at surprise show](f677319f-4c5a-4777-8a20-c538dbcf512f.md) · *ft*
 - [At home with Champagne Charlie](73c4abae-16cd-445e-bc89-5ffd960055da.md) · *ft*
 - [Monkeypox makes pledges of pandemic solidarity look hollow](50e1444a-24e7-4ec4-a6cf-fa686db60829.md) · *ft*
 - [Report suggests bright future for central bank digital currencies](05753dfd-c5ed-44bb-be77-c54bd5e4f066.md) · *markets*
+- [Ex-Jones Day partner told client to ‘burn’ evidence in Ocado probe, court hears](c51c3b86-091e-43e3-8d82-4269199b4cf1.md) · *technology*
+- [Nike/China: consumer market is yet to fully open](c438cce3-c931-48bd-accf-c0a7ecd101a0.md) · *lex*
 - [US copper group Ivanhoe Electric raises $170mn in IPO](22016380-f45d-4795-bd74-aff8a018ce98.md) · *markets*
 - [Rishi Sunak cooling on windfall tax on UK electricity generators](3176baf0-b07d-4903-90bd-09feb85ee1c7.md) · *markets*
 - [Ireland’s virtual archive shows cultural memory can be saved](70e2aa29-78d9-4868-8ef9-1c2bd1e8f1a2.md) · *ft*
 - [London’s Metropolitan police put under special measures](2d9a905c-96ad-4fd8-a291-29696d2310c4.md) · *ft*
+- [Ministers urged to keep culturally important painting by Joshua Reynolds in Britain](e8283e2e-e740-4d24-9531-05468fac4e9b.md) · *ft*
 - [Letter: ‘Portrait of Omai’ is unique and must remain in Britain](c3480471-b9c8-4896-b7de-4c3b796cf735.md) · *ft*
 - [Cyril Ramaphosa has fallen short in rooting out ANC corruption](658d4114-9b62-4880-b10a-402a5c072b7c.md) · *ft-view*
 - [Bad news is good news again, but for how long?](023e6276-6e67-46d8-bf62-6d7de45a7fc5.md) · *alphaville*
@@ -81,6 +89,7 @@
 - [Spacs lack tech to back](ea4875cc-adda-4b72-b063-1d8e04a4ec95.md) · *technology*
 - [CME looks to lure retail traders with daily options frowned on in Europe](9d793bf3-2c82-42a0-a5fb-453968533b05.md) · *markets*
 - [Finland and Sweden poised to join Nato after Turkey drops veto](3801a72c-791c-4b0e-ab09-5fa583e6b6a5.md) · *ft*
+- [How the G7 countries plan to hurt Russia’s oil bonanza](4f31712e-8dea-4c59-9b93-6ccbfbdc9bb4.md) · *markets*
 - [FirstFT: Dramatic testimony sheds damning light on Donald Trump](47f5c7e7-4a7a-4384-b537-7b5ea87438f0.md) · *martin-wolf*
 - [Imposter syndrome: Turning self-doubt into a positive](c6726953-842e-4152-bd13-87634f82291c.md) · *ft*
 - [Companies braced for chaos as Xinjiang import ban starts in US](f205b47a-923e-431d-8d92-eb05ab12f216.md) · *ft*
@@ -97,6 +106,7 @@
 - [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](49013d6d-d89d-4084-9ca8-6ef67060d757.md) · *ft*
 - [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](5c34f3a9-fc0e-4f83-a3d8-19f257e82419.md) · *ft*
 - [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](69d22dad-6ce6-4bc0-90d0-0c35543d8aa6.md) · *ft*
+- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](6a4057c1-e233-4ab6-b52c-ea7bdeef5bbe.md) · *ft*
 - [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](6b03a8bc-1fae-4d30-b0a3-eea2c992bc28.md) · *ft*
 - [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](72468013-6c3a-4248-afa1-4e275f5ce2af.md) · *ft*
 - [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](74e2313b-366a-4d4a-b25d-a0a2ac906849.md) · *ft*
@@ -106,14 +116,18 @@
 - [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](85c24089-6643-4ab8-9a7a-dea2a1d034ed.md) · *ft*
 - [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](90659428-4d39-405f-857c-e301aefc0ee4.md) · *ft*
 - [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](96452f58-634d-45a4-a6c0-3da364777099.md) · *ft*
+- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](98af6bc8-3fd4-49af-8cea-fe7119d21a5e.md) · *ft*
 - [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](a765810f-905b-42b6-8edc-64d065e5c5b0.md) · *ft*
+- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](a895b4d2-60d8-40a7-bbad-de5b96228f50.md) · *ft*
 - [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](a96316d3-24d8-4323-968f-34e461adafa6.md) · *ft*
 - [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](ab882518-f5d2-4195-896a-17214f5862e3.md) · *ft*
+- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](abcddf9c-bd1b-4a0b-99f7-a1aa99f91cf8.md) · *ft*
 - [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](af5071a0-fea8-412d-825e-04318f66a228.md) · *ft*
 - [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](b017989d-d536-4976-9aea-4783d1db1caf.md) · *ft*
 - [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](b3fca537-7fc5-437a-aea6-e7d8eaca846c.md) · *ft*
 - [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](bdc5cfdb-887d-4fc2-9175-6c54d91904ed.md) · *ft*
 - [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](bf11acef-a0f4-41c4-882e-2006d9ea7483.md) · *ft*
+- [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](c01efc41-39b9-4741-a9a3-ee7d49172e45.md) · *ft*
 - [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](dea679bf-8526-451a-8470-fbf509a31fc7.md) · *ft*
 - [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](e2932067-4429-4acc-8e75-1e5c56c496a1.md) · *ft*
 - [Live news updates from June 29: Central bank chiefs call end to era of low rates, US indicates new openness to selling Turkey upgraded F-16s](e8728fe5-1a06-4959-979d-c11dc28fb0d1.md) · *ft*

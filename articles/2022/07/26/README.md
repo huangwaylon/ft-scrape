@@ -1,26 +1,120 @@
 # 2022-07-26
 
-22 articles · [July 2022](../README.md)
+116 articles · [July 2022](../README.md)
 
+- [Henan protests highlight concerns over China’s rural banking sector](c6dd4f10-61c5-4edf-b168-21306142dc66.md) · *ft*
 - [Brexit causing travel chaos for holidaymakers attempting to cross the Channel](fafb50bc-83c7-475a-8257-b8ab48754331.md) · *ft*
+- [Pakistan’s financing worries are ‘overblown’ insists central bank governor](ba25a90c-e319-470b-9b74-27eda1c4f291.md) · *ft*
+- [Amazon blames inflation as it increases cost of Prime in Europe](18a5c0df-cd83-449f-a5aa-95c434641a09.md) · *ft*
 - [Aviation sector will be disrupted for years, warns Qatar Airways chief](580e1831-9992-45d5-89c3-2d08aacbe0ec.md) · *ft*
+- [How much is high inflation costing you?](c094f6f0-e258-4333-88bc-87aac6a08e66.md) · *ft*
 - [Anglo-French merger would challenge Elon Musk’s SpaceX](f94e923b-4e9b-40ea-9fc0-12c804b36f06.md) · *ft*
+- [Air freight demand grows even as supply bottlenecks ease](ac7dc7bd-3daa-4458-92ca-64a0e342494d.md) · *ft*
 - [Reggae on Film: from the streets to the dancehall to the screen](f4647a34-8273-42ba-8c8b-7e905adf2c7e.md) · *ft*
+- [Russian foreign minister seeks to bolster alliances during Africa tour](234d6f3d-3e1e-4001-bf0f-edc170a8aa35.md) · *ft*
+- [Doubts over Italy’s access to €800bn EU Covid fund after Mario Draghi’s exit](8d896051-2ad4-4cba-a102-0fdb78737f24.md) · *ft*
+- [The oil dealmaker: Total’s Patrick Pouyanné is not backing down](7b6d9d2e-06d3-4b22-b358-eed5df448e65.md) · *markets*
+- [Time to think about UK currency risk?](0b8c6355-abcf-434a-a6cb-c2bef55cd0a6.md) · *markets* (equities)
+- [The Goldman Sachs dream ticket turned nightmare](d00139f4-c4c7-4808-91cd-77daf5ac7481.md) · *ft*
+- [Exploitation of migrants is rising as care homes struggle to fill jobs](2165c833-2886-4aa0-94a0-b6b7d80fbd25.md) · *ft*
+- [The madness of the oil market](2a2571f4-b4bc-4587-8028-b6084a07a827.md) · *markets*
 - [Rarities get a welcome outing at Opera Holland Park — review](fe33a4f0-9200-4b3c-9980-e9d3eb5b78bb.md) · *ft*
+- [Gold Fields defends $5.2bn Yamana bid](1787d7d7-767e-4a4e-9b42-130d88ef931f.md) · *markets*
+- [Ukraine shifts gear with debt deals as war takes toll on finances](65b63b3a-bb58-4b5a-b827-15ce48b24c1d.md) · *markets*
+- [Running in London: the return of the 10,000m race](91bf0325-84e7-4bf5-b0ad-f8021fce3ec6.md) · *ft*
+- [EU nears agreement on winter gas reduction plans](80a1209d-a9e4-4876-9a4c-8f5d92f42a76.md) · *ft*
+- [Markets bet on a perfect Fed pivot](bec6254b-c024-48f4-9c57-c653d984a57a.md) · *unhedged* (markets)
+- [SoftBank’s succession turmoil raises risks](753f5e75-5dee-483f-a718-622aca693d35.md) · *technology*
+- [UBS profit falls short as slumping markets hit clients](b4f0fc26-5752-4e4f-af8f-fb68d8be84bb.md) · *ft*
+- [Rolls-Royce picks Tufan Erginbilgic to succeed Warren East as CEO](2a8818bc-b33c-4c3a-a5d1-430f2eef5343.md) · *ft*
 - [Oil and lithium make diamonds in the EM rough for ETF investors](21ad4317-8458-4191-81b1-f3a1491158af.md) · *markets*
+- [Further reading](18e8d0de-2506-495a-85cd-a27918a25e77.md) · *alphaville*
+- [US retail stocks lead Wall Street lower after Walmart warns on profits](fbb5ea5d-45dc-4149-bb59-3eb7ffd94ead.md) · *markets* (equities)
+- [Why we cannot rely on bookmakers’ odds](c8552f58-cdfb-4923-8456-14e284b8a212.md) · *ft*
+- [Money Clinic Podcast: How much is high inflation costing you?](f6917b8d-00d8-4975-bd9e-1a5712b0a441.md) · *ft*
+- [European gas prices soar after Russia deepens supply cuts](f8450175-7332-4074-aaac-71534141e305.md) · *markets*
+- [Tether’s recovery of an $840mn loan scrutinised in Celsius bankruptcy](3e19e36e-b3c7-44ca-8afe-af7e43d7c7e4.md) · *markets*
 - [The oil market is more fragile than it appears](1c440244-a483-4a67-8036-99607778541e.md) · *markets*
+- [Cats rule the internet — can they now conquer gaming with Stray?](798de28b-dcfd-4231-b7ef-9d2b1c8834f8.md) · *ft*
 - [Alibaba: primary listings back home offer China tech giants price support](20268176-6f8d-481b-be5b-6e56947a8c4d.md) · *markets* (equities, lex, technology)
+- [Heathrow airport warns it could extend cap on flights](be4f65c7-c123-43ef-92e0-7145eff23f61.md) · *ft*
+- [3M earplugs unit files for bankruptcy amid lawsuits from military veterans](899b56c8-e03e-432e-8cd9-130ec272477f.md) · *ft*
+- [Sunak pledges to scrap VAT on household energy bills](eb919a28-7371-4ef1-9f26-7318145b9914.md) · *ft*
+- [Contract bridge: ambitious game contract reliant on both fortune and skill](acf1874b-f566-4ac2-b760-8c24e80befda.md) · *ft*
+- [England’s Premier League hires Whitbread chief Alison Brittain as new chair](36a81042-850a-4b1a-844d-bd7ca1504fca.md) · *ft*
 - [Clothes that deliver on design — and value](2e058e21-d6a2-41e1-9db0-161f24cbb722.md) · *ft*
+- [THG and SoftBank call off plan for $1.6bn investment in UK group](ceaa50e7-f0da-48b4-b936-1070e02687ed.md) · *ft*
+- [Now is the time to save the Iran nuclear deal](e759d274-7dba-4e78-851f-2775972f4c31.md) · *ft*
+- [Die schweigsame Frau, Bard College review — lesser-known Strauss opera delights](db886320-de36-443d-baa6-29881cbdea8d.md) · *ft*
+- [Rolls-Royce: Tailwind Tufan takes on an icon at the right time](1d6f0857-0eae-45db-9025-7f17e82e656c.md) · *lex*
+- [Can London’s new Met Police chief fix the force’s problems?](85797e6e-74da-4ab6-8d07-6a8034706107.md) · *ft*
+- [UK rail strike: solution should suit passengers, not staff or bosses](6caffd98-b6dd-495e-9672-f402e80ed880.md) · *lex*
+- [EU countries agree gas reduction deal to weather Russian supply curbs](8abdc56d-9b8e-417d-8e49-82684f9f8357.md) · *ft*
+- [Bordeaux and beyond: buyers head to France’s south-west](0270433f-a7ca-42af-8978-d4e26974f872.md) · *ft*
+- [The growing thirst for mood-boosting drinks](bcf78a49-5111-4240-9058-81e344030265.md) · *ft*
+- [To combat disease, science must look beyond the Kardashian of proteins](73423d69-e815-44dd-969e-3119901d1a55.md) · *ft*
+- [Italy is throwing away the chance for a proper debate on its future](b0e7072b-615d-4276-95b0-5b57ed30fc7a.md) · *ft*
 - [Tunisians back new constitution increasing president’s powers](f38b44d5-d18e-4fe5-b521-10cdf36a3653.md) · *ft*
 - [England faces hosepipe ban if hot and dry weather continues](11536282-c4f9-41cb-861e-17f9fe28bcc3.md) · *ft*
+- [Global disease body to work with UK agencies on monkeypox vaccines](b7344477-957a-402e-b490-a9eb246c5951.md) · *ft*
+- [European recovery helps LVMH weather China lockdowns](d8c4754d-ddfa-44ae-9fba-1faf3ef489ae.md) · *ft*
+- [David Trimble leaves a powerful legacy for Northern Ireland](fbac2a8b-79c2-4482-9c16-060405a4ac6d.md) · *ft-view*
+- [Germany rethinks nuclear power exit due to threat of winter energy crunch](cc422ece-92b3-41fa-a05c-900270bfe824.md) · *ft*
+- [3M: prodding a prodigal into the bankruptcy courts](ed9be591-2dd3-42eb-91cc-8b581bcb67a7.md) · *lex*
 - [Employers in England lose more than £3.3bn in unspent apprenticeship levy funds](32ace572-46c3-48b8-9202-b6d7ac27f8c9.md) · *ft*
+- [Nationwide rail strike set to shut down much of UK network](b790bcb8-b85d-47c0-8fdf-d00470dc64b6.md) · *ft*
 - [US defence contractors squeezed by shortages of labour and parts](f7352adb-9513-4c9e-a34a-0abfd1f2c897.md) · *ft*
+- [French television deal at risk after competition regulator report](95a562dd-ab6d-45f5-b6ad-789dd0b53d9f.md) · *technology*
+- [Alibaba eyes dual primary as Amazon raises Prime](7d7b17fa-5f4d-48c1-a20e-4c8db23040e2.md) · *technology*
 - [Saudi crown prince arrives on first EU trip since Jamal Khashoggi murder](ec3961b8-10af-4a82-9fd5-615d129c5aa5.md) · *ft*
+- [Credit Suisse set to name Ulrich Körner as chief executive](5feb1e73-6b77-48a9-9d8f-abc044a2fe3b.md) · *ft*
+- [England’s Lionesses roar into Euro 2022 final](cfed3844-478e-4302-8490-3df8fbfca8b4.md) · *ft*
+- [FirstFT: Tech earnings soothe investors](fc63e1b7-a58e-461c-8f2c-4347a56d3d82.md) · *martin-wolf*
+- [The great return to office stand-off: bosses vs staff](dae6fcde-d708-45f8-93dc-5bb41b0da3f4.md) · *ft*
+- [The great return to office standoff: bosses vs staff](cf5fba2f-5e18-47c0-92c9-a89d3f9a3dee.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](004f30e5-1fbc-41e3-962f-3982beb9f02e.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](00db809b-b398-42d2-ab4a-ab22539bb28e.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](01c5bc96-a365-4f66-a031-77fa9ad22176.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](1629c261-612e-47db-9971-4ec528609c77.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](1e3cf147-d9ac-4de7-9536-a4f3e0362327.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](22640880-0e05-4d06-be0c-3a971d461307.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](24107c92-b976-4c54-89a0-6a6cdcb49f89.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](2592857f-34e4-43c9-997d-98c54dcb4f41.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](2ae19c6e-559b-44a5-8ad6-27740e93e584.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](35cac4e2-cd01-4e70-a181-d0d688981880.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](35d7d98c-097b-4486-8168-b618f4442214.md) · *ft*
 - [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](36d29a81-1d52-43b3-8507-0a86a1da91dc.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](4245b549-a770-4b18-83e1-7458d1fd9250.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](450c0069-6e44-4069-b052-f76459048cf1.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](453fe563-eb44-459c-855a-284f0fa13542.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](53965aa8-eada-4b7f-a12e-922ae550db73.md) · *ft*
 - [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](55516f2f-cfb8-47ce-a74a-bb6263a0f842.md) · *ft*
 - [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](5a5b67af-dbe2-4381-80f6-3a0aa14d8c41.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](61d20a14-8837-416a-8355-f37e8162ff4b.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](62a629d5-6168-43a6-bac0-609544414198.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](665e8d5e-5596-4d9f-a9ef-b16b3b79add0.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](6a4a9070-9209-4cf7-81e6-b3893e39c07d.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](79e12de2-5ffb-4f4f-81f6-15e7f3149017.md) · *ft*
 - [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](7b8e79f0-2ce0-4961-9918-c8be428c8513.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](814eea28-cb17-48e4-bbf1-6d9535ed6475.md) · *ft*
 - [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](86fc36d8-4e4c-4810-8b9b-d0e513e4ab92.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](8796f968-5647-414f-9b6d-49d6be0fa3a8.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](89f4502b-420c-482c-aa70-7f62c49a7cc2.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](8d073177-63ef-412e-958b-e5b237f90ec8.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](920120e6-1ffe-4c54-9c36-3e7079f9961a.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](a88d2a97-70c1-4a39-9a93-6a60b63e179a.md) · *ft*
 - [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](a9e52f1f-fa15-463b-8166-d197e3b16f0c.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](aa4cabf6-ff34-4424-bccd-c183b6be5596.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](aca318de-0d3f-400c-b35e-b4d9c209bb08.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](c4138c0d-c96f-476e-8566-16615a83409c.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](e9ce0898-9ea3-46f8-892d-0906dc1ef7fa.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](ea9d16e3-51c1-4c66-9db3-da006dd689f3.md) · *ft*
 - [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](eb2f89ca-8e06-4390-b568-7878a596c52f.md) · *ft*
 - [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](f6e562ea-b940-4091-a4c3-a0e62e9007f2.md) · *ft*
+- [Live news updates from July 27: Fed raises rates by 0.75 points, Meta reports first decline in revenue](f847cfae-1ccf-4f7d-b8cd-f8090aef5dae.md) · *ft*
+- [Letter: Tackling famines depends on local African leadership](e26fb0b9-f0c7-45a7-8452-16a7e5e9c7da.md) · *ft*
+- [Letter: Effective democracy covers all the bases](dde5788e-0077-401a-8138-cab9c7498217.md) · *ft*
+- [Letter: Pelosi’s Taipei visit is not an independence move](855fde65-a851-4b24-8877-b5a938a087e9.md) · *ft*
+- [MPs criticise government award of £777mn Covid contracts to medical group Randox](2cd06598-5852-4042-99b6-26a678616c9e.md) · *ft*
+- [Long Covid to leave lasting mark on UK economy, says IFS](a48db365-ee15-440a-8028-0905f71194b1.md) · *ft*
+- [Biden and Xi to hold call as tensions grow over Pelosi visit to Taiwan](7f2bbb6d-cf87-45e4-b8a3-3ead0eb7a898.md) · *ft*

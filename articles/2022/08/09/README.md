@@ -1,0 +1,44 @@
+# 2022-08-09
+
+40 articles · [August 2022](../README.md)
+
+- [Xi Jinping grasps ‘knife’ of internal security to complete grip on power](cff2160d-a279-4562-ba43-3d56ba99f06d.md) · *ft*
+- [Colombia’s new president admits war on drugs is lost](fbc2b4d3-80f2-4bce-8c99-29506ed17dcd.md) · *ft*
+- [The UK government’s venture fund has a problem — with failure and success](0b972f35-bbbb-467c-b1d1-988022b032bf.md) · *ft*
+- [The power struggle at Carlyle Group](8834a6d6-7e18-4aab-9ced-1626f0324769.md) · *markets*
+- [Can my mother avoid using her home to fund care costs?](6e73fd0d-0823-4226-9c7a-0341481c636e.md) · *ft*
+- [Bayern Munich targets US fans to close financial gap with Premier League](787945a0-8112-4759-bbf9-680eadd89c89.md) · *ft*
+- [Where have all the UK’s self-employed gone?](9e8fe677-0abf-4fce-bbfc-8c0c87fd5c51.md) · *ft*
+- [Tourists by Lucy Lethbridge — should have stayed at home?](dc2c375c-9815-450c-b379-af30390450a3.md) · *ft*
+- [Small businesses count cost of Apple’s privacy changes](1959b06d-0a6e-4c37-9528-476f83626a86.md) · *technology*
+- [The private equity club: how corporate raiders became teams of rivals](aec70aab-7215-4fa7-9ee3-1224d967dc28.md) · *markets*
+- [News Corp profits almost double as subscriptions drive recovery from pandemic losses](7987da83-13ef-48c2-bbd8-06d8b562f413.md) · *ft*
+- [IHG launches $500mn buyback and raises dividend as travel rebounds](8668ddd9-f272-4d92-8858-6ab8f483ba2c.md) · *markets* (equities)
+- [US climate bill is a ‘generational opportunity’, energy execs say](da021137-82ea-4841-97d2-b2a0355f0f09.md) · *markets*
+- [China IPOs: peak listings presage tougher going in the second half](b4a76fd9-880a-405a-aabf-7cf98f8af2c2.md) · *markets* (equities, lex)
+- [Scotland’s school exam pass rate drops from pandemic peak](e9d04452-4398-4937-b7fe-d7770935b69d.md) · *ft*
+- [Don’t rule out a fifth term for the Tories](21db82dd-80c7-4e7d-a109-dd1cf11f0d17.md) · *ft*
+- [L&G boosted as companies rush to offload pension schemes](97114ca5-ee35-4297-9935-7b5b7f6ca44d.md) · *ft*
+- [Haven by Emma Donoghue — island of doubts and demons](dfe7570d-595d-4541-8624-96bdd4fa88fb.md) · *ft*
+- [SoftBank’s record $23bn loss could push Masayoshi Son to reconsider taking group private](d17b6e88-3ebe-466d-8cb8-ceb452ffeb4c.md) · *technology*
+- [Hot property: five homes for sale in Cape Cod](2d94222c-2e6c-4b4f-9559-1c2674f00feb.md) · *ft*
+- [L&G: Solvency II reform would hurt as well as help](fdd2f78d-eb4d-48c1-aa73-2dafcedcb258.md) · *lex*
+- [Joe Biden tax proposals fall short of OECD standards for minimum rate](ff0c15b7-2e34-469f-8c5e-9168bbb30c51.md) · *ft*
+- [Serena Williams to retire from tennis after US Open](bb4bdbcc-3eeb-4118-b1d2-584f10270936.md) · *ft*
+- [Rich and poor should mingle more](e43cbbbb-db1d-485e-ab4a-798735994866.md) · *ft*
+- [There are reasons to be optimistic about the US economy](df72c59d-f12e-4539-803d-96f5defc0beb.md) · *ft*
+- [Confronting the reality of the UK energy crisis](2fadc015-303c-4248-b023-cef3ddf73bcb.md) · *ft-view*
+- [Cuts to UK west coast rail service infuriate city mayors](4aba9cab-24a8-498d-a0c7-4328cb1530a6.md) · *ft*
+- [Carlyle boss quit after failed request for $300mn pay package](0d0187d3-e0fb-4e87-bbfb-2e63f467f9f4.md) · *markets*
+- [FirstFT: FBI raid casts cloud on Trump’s 2024 bid for presidency](6a92857f-a853-4b2e-a50f-a1523fe235dd.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](22b3351a-50ac-42aa-8682-1667a2798584.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](278cc211-52eb-468c-ac53-d03e71e46cdb.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](48375ad6-09c8-464a-83c8-94468dd622ea.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](52f088fa-eb16-4165-a846-f020b2540b05.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](5540cb4f-de27-4666-9376-d15768ab8ca4.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](64713f20-12a9-4cab-a0fd-05bc99a5d23b.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](6f69036e-27e8-4340-8f43-c8cd4916a99a.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](8a809ee7-f9fb-4493-a1ff-fd6eb42a0e75.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](9740eafb-d2f4-4613-a29c-cf1ecb270179.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](98a00c1d-961a-4366-947b-15145214c13f.md) · *ft*
+- [Letter: The ingredient missing in the Latin America leader](a9a99677-5007-47c5-86fb-49e0221b896c.md) · *ft*
