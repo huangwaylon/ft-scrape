@@ -68,8 +68,8 @@
   },
   "046984ab-9a7c-41fd-804c-fb356db28099": {
     "status": "failed",
-    "attempts": 2,
-    "at": "2026-12-15T19:27:39.975Z",
+    "attempts": 3,
+    "at": "2026-12-16T00:50:52.227Z",
     "section": "unhedged",
     "title": "From rotation to contagion"
   },
@@ -82,8 +82,8 @@
   },
   "c7ad2e0c-efd1-40c2-a5a8-819ced8acf5b": {
     "status": "failed",
-    "attempts": 2,
-    "at": "2026-12-15T19:32:40.585Z",
+    "attempts": 3,
+    "at": "2026-12-16T00:53:48.669Z",
     "section": "markets",
     "title": "Anthropic shares slide as tech stocks tumble"
   },

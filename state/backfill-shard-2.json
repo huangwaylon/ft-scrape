@@ -52,15 +52,15 @@
   },
   "637cfd22-c5cc-477f-b351-5c533fcba26d": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-15T14:00:55.763Z",
+    "attempts": 2,
+    "at": "2026-12-16T00:52:43.102Z",
     "section": "alphaville",
     "title": "FTAV’s further reading"
   },
   "364fece7-4303-4ed9-afc9-47e953bd4e9f": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-15T14:03:52.178Z",
+    "attempts": 2,
+    "at": "2026-12-16T00:55:39.516Z",
     "section": "alphaville",
     "title": "Private credit’s ‘alpha’ problem"
   },
