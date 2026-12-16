@@ -1,6 +1,6 @@
 # 2026-12-16
 
-54 articles · [December 2026](../README.md)
+59 articles · [December 2026](../README.md)
 
 - [Asia’s capex supercycle lives on](a03a4ada-a26b-45c3-95d0-6897f04f2c84.md) · *world*
 - [Every UK household to pay £150 levy to fund the BBC](93285e9e-72e3-44ca-87a7-adbd441e958f.md) · *world*
@@ -55,4 +55,9 @@
 - [Evri hit with UK fraud probe over driver payments](2f546327-a4bc-4966-8d68-25646e5de5f0.md) · *companies*
 - [Turkey threatens retaliation against ‘Made in Europe’ rules](8e56e6db-2f32-4ba7-ae63-ffeb0b027232.md) · *world*
 - [AI and responsibility: who shoulders the burden?](44f5285e-5808-483a-b8f8-9fa50b637022.md) · *technology*
+- [Tackling the global energy affordability challenge](a56e7e18-a810-452c-a8a0-1aa5c3416342.md) · *world*
 - [Why strongmen are so weak abroad](b8e5a35f-b590-455f-b623-422c037384d9.md) · *opinion*
+- [Hearn family explores £1bn-plus sale of boxing and darts empire](3818f71a-5d12-41b2-beb2-d4c447a3ed04.md) · *companies*
+- [BBC told to move HQ out of London as part of new funding deal](bf291329-7b4b-4006-a3e6-db7f63e80e5e.md) · *world*
+- [AI build-out ‘more than twice as expensive as the telecoms bubble’](006386b2-a53a-4d03-9504-eed5fc8b60a7.md) · *world*
+- [Alleged conman inserted himself into US-Iran talks](219b5814-aafc-4874-9586-4adc6dd5df82.md) · *home*

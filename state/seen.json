@@ -1395,5 +1395,45 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "219b5814-aafc-4874-9586-4adc6dd5df82": {
+    "firstSeen": "2026-12-16T15:34:30.377Z",
+    "feed": "home",
+    "title": "Alleged conman inserted himself into US-Iran talks",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "006386b2-a53a-4d03-9504-eed5fc8b60a7": {
+    "firstSeen": "2026-12-16T15:34:30.377Z",
+    "feed": "world",
+    "title": "AI build-out ‘more than twice as expensive as the telecoms bubble’",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "bf291329-7b4b-4006-a3e6-db7f63e80e5e": {
+    "firstSeen": "2026-12-16T15:34:30.377Z",
+    "feed": "world",
+    "title": "BBC told to move HQ out of London as part of new funding deal",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "a56e7e18-a810-452c-a8a0-1aa5c3416342": {
+    "firstSeen": "2026-12-16T15:34:30.377Z",
+    "feed": "world",
+    "title": "Tackling the global energy affordability challenge",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "3818f71a-5d12-41b2-beb2-d4c447a3ed04": {
+    "firstSeen": "2026-12-16T15:34:30.377Z",
+    "feed": "companies",
+    "title": "Hearn family explores £1bn-plus sale of boxing and darts empire",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
