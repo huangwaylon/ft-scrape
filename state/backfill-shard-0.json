@@ -59,60 +59,53 @@
     "title": "FTAV’s further reading"
   },
   "b6501c1e-5296-4214-925a-55032304816a": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-16T01:00:23.780Z",
+    "at": "2026-12-16T01:16:13.276Z",
     "section": "markets",
-    "title": "US tech stocks rise at end of bruising month",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "US tech stocks rise at end of bruising month"
   },
   "2586bde3-a1e1-463c-b5fc-0775e8512d28": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:26:50.910Z",
+    "at": "2026-12-16T01:17:08.791Z",
     "section": "markets",
-    "title": "Venezuelan oil magnate defends contentious deal with Trump",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Venezuelan oil magnate defends contentious deal with Trump"
   },
   "abca3bf7-8245-4490-840f-8c0548042f9a": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:29:47.424Z",
+    "at": "2026-12-16T01:18:59.014Z",
     "section": "markets",
-    "title": "Lex. The Beauty Tech Group is a reminder of London’s natural assets",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Lex. The Beauty Tech Group is a reminder of London’s natural assets"
   },
   "77678ba7-c93f-4d29-b101-b99931b065e9": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:32:43.898Z",
+    "at": "2026-12-16T01:24:28.390Z",
     "section": "alphaville",
-    "title": "BlackRock wants to launch private market ETFs. Because of course it does",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "BlackRock wants to launch private market ETFs. Because of course it does"
   },
   "d501198c-14a4-4b96-8880-c3997545902e": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:35:40.337Z",
+    "at": "2026-12-16T01:29:56.767Z",
     "section": "markets",
-    "title": "Did Anthropic and its bankers get a key call wrong after IPO?",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Did Anthropic and its bankers get a key call wrong after IPO?"
   },
   "22b3765d-ff3d-4f07-8982-5a222dbb862e": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:38:36.784Z",
+    "at": "2026-12-16T01:30:52.118Z",
     "section": "markets",
-    "title": "How can investors succeed in markets today?",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "How can investors succeed in markets today?"
   },
   "4224e2ed-116c-466b-97f4-54a5ef43a54e": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:41:33.252Z",
+    "at": "2026-12-16T01:39:08.239Z",
     "section": "alphaville",
-    "title": "Anthropic is a ‘must own’",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Anthropic is a ‘must own’"
   },
   "ea9051c2-cc56-46d5-b254-b13b484bc28a": {
     "status": "failed",
@@ -1039,36 +1032,32 @@
     "title": "Trafigura calls for greater European metals support after zinc shutdown"
   },
   "0f5a7285-fbf1-4120-86df-c9cca29644fc": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-16T01:00:14.463Z",
+    "at": "2026-12-16T01:26:18.060Z",
     "section": "equities",
-    "title": "Nasdaq jumps 7% as Nvidia shares soar",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Nasdaq jumps 7% as Nvidia shares soar"
   },
   "0cb87e56-2b97-4c91-bfa7-a7ab616fd58e": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:30:06.859Z",
+    "at": "2026-12-16T01:36:23.354Z",
     "section": "markets",
-    "title": "Trump to host memecoin dinner as Democrats take aim at ‘conflicts of interest’",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Trump to host memecoin dinner as Democrats take aim at ‘conflicts of interest’"
   },
   "30d21725-f889-4e3d-a3a8-63ed6b55e4d8": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:33:03.309Z",
+    "at": "2026-12-16T01:38:13.274Z",
     "section": "markets",
-    "title": "More than 100,000 UK retail investors rush to buy Anthropic shares",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "More than 100,000 UK retail investors rush to buy Anthropic shares"
   },
   "fe1766dc-b899-4e34-b68e-a99df8d660f1": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:35:59.716Z",
+    "at": "2026-12-16T01:40:03.558Z",
     "section": "alphaville",
-    "title": "When’s the crash? Ask a journalist",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "When’s the crash? Ask a journalist"
   },
   "ed1318b0-b5c5-4d05-b058-9b5831f6550b": {
     "status": "failed",
@@ -1997,36 +1986,32 @@
     "title": "The Jensen put"
   },
   "67938df3-a9ce-4eb8-9299-af0ab80db87b": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-16T01:00:14.798Z",
+    "at": "2026-12-16T01:33:37.708Z",
     "section": "alphaville",
-    "title": "Anthropic market cap in line with Alphaville’s guess",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Anthropic market cap in line with Alphaville’s guess"
   },
   "a882d3a4-1930-45f9-8f73-d25c71790843": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:26:54.303Z",
+    "at": "2026-12-16T01:34:32.939Z",
     "section": "alphaville",
-    "title": "FTAV’s Friday chart quiz",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "FTAV’s Friday chart quiz"
   },
   "a5ea2860-6f59-4898-a98b-04aaa0583962": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:29:50.726Z",
+    "at": "2026-12-16T01:35:27.971Z",
     "section": "unhedged",
-    "title": "A bubble in . . . defensive stocks?",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "A bubble in . . . defensive stocks?"
   },
   "9c07ad42-0778-4a1c-b30b-f561f672f92e": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:32:47.178Z",
+    "at": "2026-12-16T01:37:18.380Z",
     "section": "markets",
-    "title": "Trump administration plans further cuts at US audit regulator",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Trump administration plans further cuts at US audit regulator"
   },
   "b5bdf7c5-242b-4078-b3fd-a86b488d5a3a": {
     "status": "failed",
@@ -3019,124 +3004,109 @@
     "title": "FTAV’s Friday charts quiz"
   },
   "0f537b6e-7426-43a1-b82c-4e444335507b": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:38:59.626Z",
+    "at": "2026-12-16T01:18:04.144Z",
     "section": "markets",
-    "title": "Big Oil looks to diversify with move into electricity generation",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Big Oil looks to diversify with move into electricity generation"
   },
   "0128d44e-8ca1-49b8-868b-b8fe0e4824c6": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:41:56.051Z",
+    "at": "2026-12-16T01:19:54.055Z",
     "section": "markets",
-    "title": "Shein to pay $100mn to resolve US allegations it deceived customers",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Shein to pay $100mn to resolve US allegations it deceived customers"
   },
   "bdbeeeff-d7d9-4062-bf9f-b37f180485d5": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:44:52.489Z",
+    "at": "2026-12-16T01:20:49.024Z",
     "section": "alphaville",
-    "title": "Under the hood of Global Auto Holdings",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Under the hood of Global Auto Holdings"
   },
   "9910163e-c103-46b5-8bbe-5a12ab5453e6": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:47:48.941Z",
+    "at": "2026-12-16T01:21:43.877Z",
     "section": "markets",
-    "title": "UK pensions watchdog ‘worried’ over schemes’ exposure to AI sector",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "UK pensions watchdog ‘worried’ over schemes’ exposure to AI sector"
   },
   "32e2579e-fbb1-47d3-b2f8-e71484eb2d39": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:50:45.339Z",
+    "at": "2026-12-16T01:22:38.663Z",
     "section": "markets",
-    "title": "Is the Booma-Huang a bad day for capitalism?",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Is the Booma-Huang a bad day for capitalism?"
   },
   "fda29491-ca21-4172-9889-52ffc6d4a25d": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:53:41.715Z",
+    "at": "2026-12-16T01:23:33.945Z",
     "section": "equities",
-    "title": "Lex. CrowdStrike bucks Silicon Valley’s invincible-founder trend",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Lex. CrowdStrike bucks Silicon Valley’s invincible-founder trend"
   },
   "45c49a84-53cc-44ed-9aab-0dc79f564278": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:56:38.107Z",
+    "at": "2026-12-16T01:25:23.257Z",
     "section": "equities",
-    "title": "China wanted families to put savings in shares not homes — then markets fell",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "China wanted families to put savings in shares not homes — then markets fell"
   },
   "771104b5-1c74-42e4-81a5-cc30bcbefb02": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:59:34.453Z",
+    "at": "2026-12-16T01:27:12.377Z",
     "section": "alphaville",
-    "title": "Is the solution to survey problems to make up the data?",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Is the solution to survey problems to make up the data?"
   },
   "be4b5919-1d5a-4706-a942-800ccf157601": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:02:30.816Z",
+    "at": "2026-12-16T01:28:06.977Z",
     "section": "markets",
-    "title": "The Federal Reserve’s balance sheet yo-yo",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "The Federal Reserve’s balance sheet yo-yo"
   },
   "78b01bf4-3550-41cb-ac52-2f3426b58232": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:05:27.162Z",
+    "at": "2026-12-16T01:29:02.215Z",
     "section": "markets",
-    "title": "Why private capital is betting big on mix-and-match deals",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Why private capital is betting big on mix-and-match deals"
   },
   "9f3c6ed6-c08f-4710-9683-ee2f5eb25841": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:08:23.533Z",
+    "at": "2026-12-16T01:31:47.314Z",
     "section": "markets",
-    "title": "US tech stocks plunge into bear market in worst week since Covid-19 crisis",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "US tech stocks plunge into bear market in worst week since Covid-19 crisis"
   },
   "b1b2e948-ff5e-48c4-bc3e-f8e75c9e4af1": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:11:19.914Z",
+    "at": "2026-12-16T01:32:42.359Z",
     "section": "markets",
-    "title": "The AI fever in markets is breaking",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "The AI fever in markets is breaking"
   },
   "74fdac03-bd9b-4e68-9e6e-dc023eb47be9": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:14:16.269Z",
+    "at": "2026-12-16T01:40:58.885Z",
     "section": "equities",
-    "title": "Wall Street expects corporate earnings growth to halve next year",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Wall Street expects corporate earnings growth to halve next year"
   },
   "f5e91cd6-ee54-49ad-83d4-4dec29cb13a7": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:17:12.645Z",
+    "at": "2026-12-16T01:41:53.879Z",
     "section": "markets",
-    "title": "AI might be a reason why the yen is back on intervention watch",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "AI might be a reason why the yen is back on intervention watch"
   },
   "115eeb4e-4d7c-468b-968d-0bbb74a229b1": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T20:20:09.015Z",
+    "at": "2026-12-16T01:42:48.440Z",
     "section": "alphaville",
-    "title": "Financing for next year’s AI build-out is looking increasingly funky",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Financing for next year’s AI build-out is looking increasingly funky"
   },
   "8e13baf8-fce7-4ebd-ac05-5692181f6d7e": {
     "status": "failed",

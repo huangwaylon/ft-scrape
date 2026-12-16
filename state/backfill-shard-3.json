@@ -52,60 +52,53 @@
     "title": "Chinese shares soar after Beijing signals more support"
   },
   "e9dea6f2-dcf8-4ec5-96ec-0415694bf897": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-16T01:01:07.987Z",
+    "at": "2026-12-16T01:22:10.758Z",
     "section": "markets",
-    "title": "British household energy bills to soar 26% from January",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "British household energy bills to soar 26% from January"
   },
   "047a6fec-f0da-41e1-94f6-f7698e4c8cb0": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:29:23.463Z",
+    "at": "2026-12-16T01:29:26.070Z",
     "section": "markets",
-    "title": "Pension fund managers complain they were fired for shunning tech stocks",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Pension fund managers complain they were fired for shunning tech stocks"
   },
   "a8a45cf2-f096-4f33-8df5-46a689bde104": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:32:19.895Z",
+    "at": "2026-12-16T01:32:10.832Z",
     "section": "markets",
-    "title": "Lex. US watchdogs pick a bad time to cut disclosure on executive pay",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Lex. US watchdogs pick a bad time to cut disclosure on executive pay"
   },
   "149d497e-0567-4467-bcfb-269b8b8eb157": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:35:16.308Z",
+    "at": "2026-12-16T01:33:05.421Z",
     "section": "markets",
-    "title": "Inside Anthropic’s historic IPO",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Inside Anthropic’s historic IPO"
   },
   "23fa83d8-e078-4853-959e-bd1f19d14ff5": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:38:12.794Z",
+    "at": "2026-12-16T01:34:00.095Z",
     "section": "markets",
-    "title": "Markets sell-off as it happened: Nasdaq 100 enters bear market, Anthropic shares drop 8.5% a day after blockbuster market debut",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Markets sell-off as it happened: Nasdaq 100 enters bear market, Anthropic shares drop 8.5% a day after blockbuster market debut"
   },
   "017044a9-76dc-4cb4-9259-a844a96f2757": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:41:09.224Z",
+    "at": "2026-12-16T01:35:48.948Z",
     "section": "alphaville",
-    "title": "So, Anthropic is finally a public company. What now?",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "So, Anthropic is finally a public company. What now?"
   },
   "a7e598c1-90b2-41c8-917c-f6fca2dfe5ea": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:44:05.794Z",
+    "at": "2026-12-16T01:40:22.597Z",
     "section": "markets",
-    "title": "Anthropic’s rocketing IPO",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Anthropic’s rocketing IPO"
   },
   "2c8ebea3-f202-44b6-8319-e7a466c51981": {
     "status": "failed",
@@ -1046,68 +1039,60 @@
     "title": "Trump media group dumps bitcoin to fund $1bn debt pay-off"
   },
   "98c0d32d-3cc4-4f6f-ad52-879dcf8d048c": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-16T01:00:14.487Z",
+    "at": "2026-12-16T01:15:43.420Z",
     "section": "alphaville",
-    "title": "And the FTAV charts quiz winner is…",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "And the FTAV charts quiz winner is…"
   },
   "3318a827-bf20-4826-947d-9327381c3c10": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:29:53.064Z",
+    "at": "2026-12-16T01:16:38.286Z",
     "section": "markets",
-    "title": "Trump’s Nvidia intervention has a cost for US stocks",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Trump’s Nvidia intervention has a cost for US stocks"
   },
   "50626b00-6d7b-47ac-b1f2-4b150ff9417e": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:32:49.515Z",
+    "at": "2026-12-16T01:17:32.887Z",
     "section": "markets",
-    "title": "Indonesia arrests three over alleged ‘deep fried’ market manipulation",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Indonesia arrests three over alleged ‘deep fried’ market manipulation"
   },
   "651b89f5-7262-43e8-a022-a068b935950b": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:35:46.095Z",
+    "at": "2026-12-16T01:20:21.464Z",
     "section": "markets",
-    "title": "Europe’s rearmament drive and its obsession with sovereignty",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Europe’s rearmament drive and its obsession with sovereignty"
   },
   "5a756dbf-fd0a-4dfb-81dd-a20069b00505": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:38:42.565Z",
+    "at": "2026-12-16T01:24:54.117Z",
     "section": "alphaville",
-    "title": "The non-league football club at the centre of a boardroom battle",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "The non-league football club at the centre of a boardroom battle"
   },
   "a216892d-190c-41dd-8473-03643a8c5350": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:41:39.072Z",
+    "at": "2026-12-16T01:30:20.603Z",
     "section": "markets",
-    "title": "Boost for £1bn Acorn carbon capture scheme as new developer buys stake",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Boost for £1bn Acorn carbon capture scheme as new developer buys stake"
   },
   "81d9e216-c04f-43f2-a221-d1da2a53ee50": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:44:35.543Z",
+    "at": "2026-12-16T01:34:54.674Z",
     "section": "markets",
-    "title": "Worldline bolstered cash flow through delayed payments and early receipts",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Worldline bolstered cash flow through delayed payments and early receipts"
   },
   "f085b811-fc20-425f-88d8-9f98e178636a": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:47:31.922Z",
+    "at": "2026-12-16T01:43:07.175Z",
     "section": "equities",
-    "title": "US tech stocks oscillate after Nvidia results",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "US tech stocks oscillate after Nvidia results"
   },
   "921b3589-6f88-44a6-b162-a13f5cc7e5e9": {
     "status": "failed",
@@ -2030,68 +2015,60 @@
     "title": "Global stocks climb after volatile US trading over AI risks"
   },
   "b7eb2472-557a-4c0f-b625-f6dbbb7391a8": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-16T01:00:29.673Z",
+    "at": "2026-12-16T01:18:27.352Z",
     "section": "markets",
-    "title": "FCA admits miscalculating compensation in £9bn car mis-selling redress scheme",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "FCA admits miscalculating compensation in £9bn car mis-selling redress scheme"
   },
   "c4f00955-c593-48d6-9d7f-2d4e86bcb561": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-16T00:54:19.647Z",
+    "at": "2026-12-16T01:19:21.924Z",
     "section": "alphaville",
-    "title": "Demography may be destiny, but what if we buy stonks?",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Demography may be destiny, but what if we buy stonks?"
   },
   "c62ca4c2-dfc4-4943-86a4-fee8fd5a1f4a": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:34:42.958Z",
+    "at": "2026-12-16T01:21:16.048Z",
     "section": "markets",
-    "title": "The FT View. The fund manager’s dilemma over AI",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "The FT View. The fund manager’s dilemma over AI"
   },
   "d6f458a2-41d2-4363-8561-c554c09a5745": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:37:39.427Z",
+    "at": "2026-12-16T01:23:05.292Z",
     "section": "markets",
-    "title": "M&G boss calls for stamp duty cut to halt London companies’ flight to New York",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "M&G boss calls for stamp duty cut to halt London companies’ flight to New York"
   },
   "189d0c46-3c66-420b-af7d-a1d0b78d68ac": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:40:35.855Z",
+    "at": "2026-12-16T01:23:59.816Z",
     "section": "markets",
-    "title": "Nscale says it has option to stay private as tech sell-off threatens $35bn IPO",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Nscale says it has option to stay private as tech sell-off threatens $35bn IPO"
   },
   "6a18ca6e-e85a-4f07-b8ff-08344b982609": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:43:32.235Z",
+    "at": "2026-12-16T01:26:42.966Z",
     "section": "alphaville",
-    "title": "The leveraged short Nvidia ETFs have just blown up",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "The leveraged short Nvidia ETFs have just blown up"
   },
   "5ddc1453-026e-4adb-a5eb-950e7d666abc": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:46:28.644Z",
+    "at": "2026-12-16T01:27:37.180Z",
     "section": "alphaville",
-    "title": "SpaceX’s big bad Black Friday bond hangover",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "SpaceX’s big bad Black Friday bond hangover"
   },
   "e72d4946-fb72-465e-a9f2-92ee4391d099": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:49:25.043Z",
+    "at": "2026-12-16T01:28:31.646Z",
     "section": "alphaville",
-    "title": "FTAV’s further reading",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "FTAV’s further reading"
   },
   "77bfc0d6-e494-4e8c-86ec-b15c5cb79688": {
     "status": "ok",
@@ -2101,12 +2078,11 @@
     "title": "Investors flip the switch on the AI trade"
   },
   "d299785f-dc83-4850-95b8-e08b9a643f98": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:52:21.504Z",
+    "at": "2026-12-16T01:31:16.101Z",
     "section": "markets",
-    "title": "Private equity backers flag fresh concerns about sell-to-yourself deals",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Private equity backers flag fresh concerns about sell-to-yourself deals"
   },
   "c5bcb64e-35b8-40b8-842e-e4b5c9b3150d": {
     "status": "ok",
@@ -2116,12 +2092,11 @@
     "title": "Going public, but only a little"
   },
   "562e278e-1e12-49d2-b7f7-91a289ffd660": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:55:17.959Z",
+    "at": "2026-12-16T01:36:43.803Z",
     "section": "markets",
-    "title": "Oil loses grip on bond markets as inflation ‘virus’ spreads",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Oil loses grip on bond markets as inflation ‘virus’ spreads"
   },
   "6f2ccfcd-2711-4ec2-9ac9-0998f858411a": {
     "status": "failed",
@@ -2997,60 +2972,53 @@
     "title": "Long-awaited gas boom takes shape"
   },
   "0d0a770d-39d6-45cd-89e4-7877d2448cf1": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-16T01:00:15.348Z",
+    "at": "2026-12-16T01:19:26.895Z",
     "section": "markets",
-    "title": "The debtlike deals beating buyouts",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "The debtlike deals beating buyouts"
   },
   "67b0a070-c2a9-4229-885a-383cca657763": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:27:08.564Z",
+    "at": "2026-12-16T01:25:48.702Z",
     "section": "equities",
-    "title": "Trump made up to $15mn on Nvidia shares after Huang’s return",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Trump made up to $15mn on Nvidia shares after Huang’s return"
   },
   "4f7cf30e-5c9a-489f-bd01-2283a6c9d0e9": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:30:04.984Z",
+    "at": "2026-12-16T01:37:38.481Z",
     "section": "markets",
-    "title": "Anthropic’s Wall Street stimulus fades",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Anthropic’s Wall Street stimulus fades"
   },
   "73e7d386-c5d1-4422-8abb-adbfaf92aa0d": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:33:01.443Z",
+    "at": "2026-12-16T01:38:33.561Z",
     "section": "markets",
-    "title": "China seeks to re-enter US private equity with ‘disaster scenario’ protections",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "China seeks to re-enter US private equity with ‘disaster scenario’ protections"
   },
   "33b5643c-2957-4d42-9116-5e34a3c54e29": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:35:57.852Z",
+    "at": "2026-12-16T01:39:28.114Z",
     "section": "markets",
-    "title": "Lenders aim to bar SpaceX from launching $40bn of chips into orbit",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Lenders aim to bar SpaceX from launching $40bn of chips into orbit"
   },
   "2b203097-7c61-464f-810f-962912a133dd": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:38:54.263Z",
+    "at": "2026-12-16T01:41:17.480Z",
     "section": "markets",
-    "title": "Anthropic shares jump 17% after record Wall Street listing",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Anthropic shares jump 17% after record Wall Street listing"
   },
   "38c122d6-b533-4595-9554-3852c52e580f": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 0,
-    "at": "2026-12-15T19:41:50.684Z",
+    "at": "2026-12-16T01:42:12.368Z",
     "section": "equities",
-    "title": "Retail investors face squeeze in blockbuster IPO",
-    "note": "attempts reset 2026-12-16 (fresh-context regression)"
+    "title": "Retail investors face squeeze in blockbuster IPO"
   },
   "877e946c-606c-4f8c-baa1-ea07b0f67e4c": {
     "status": "failed",
