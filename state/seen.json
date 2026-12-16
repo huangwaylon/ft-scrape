@@ -1499,5 +1499,29 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "cd85648d-6aa1-474f-8ea3-7fdfdc9a8b89": {
+    "firstSeen": "2026-12-16T18:34:31.703Z",
+    "feed": "world",
+    "title": "Donald Trump’s tawdry G20 summit",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "c0639f38-e7fa-4623-a050-b76868d1b03c": {
+    "firstSeen": "2026-12-16T18:34:31.703Z",
+    "feed": "world",
+    "title": "No bonuses this year for British grid operator bosses after damning report",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "0ab97981-5e72-47f4-8f33-e0faaa827de7": {
+    "firstSeen": "2026-12-16T18:34:31.703Z",
+    "feed": "technology",
+    "title": "Think smarter; work better",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

@@ -1,6 +1,6 @@
 # 2026-12-16
 
-67 articles · [December 2026](../README.md)
+70 articles · [December 2026](../README.md)
 
 - [Asia’s capex supercycle lives on](a03a4ada-a26b-45c3-95d0-6897f04f2c84.md) · *world*
 - [Every UK household to pay £150 levy to fund the BBC](93285e9e-72e3-44ca-87a7-adbd441e958f.md) · *world*
@@ -68,4 +68,7 @@
 - [Top Fed official warns of threat to financial stability from AI boom](23ab4256-96d2-4321-b0ef-de661412e14e.md) · *home*
 - [Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade](4cd7dc53-ae26-4334-bc1f-3c11f7c075c6.md) · *home*
 - [In Italy, football fans are cheering for Mussolini](9af56ac5-7d25-4b5b-a181-9e32fab24188.md) · *world*
+- [Think smarter; work better](0ab97981-5e72-47f4-8f33-e0faaa827de7.md) · *technology*
 - [Nvidia executive takes on duties of employee Huang had affair with](04bf845b-448b-40c5-b052-00b04f9f0436.md) · *world*
+- [No bonuses this year for British grid operator bosses after damning report](c0639f38-e7fa-4623-a050-b76868d1b03c.md) · *world*
+- [Donald Trump’s tawdry G20 summit](cd85648d-6aa1-474f-8ea3-7fdfdc9a8b89.md) · *world*
