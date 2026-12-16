@@ -157,6 +157,8 @@ export const EXTRACT_JS = `(() => {
       });
     }
   }
+  // FT concept ids the page carries (topics/authors/sections it's tagged with)
+  const concepts = [...new Set([...document.querySelectorAll('[data-concept-id]')].map((e) => e.dataset.conceptId).filter(Boolean))];
   const barrierText = document.body.innerText.slice(0, 3000);
   const barrier = /register to unlock this article/i.test(barrierText) ? 'register'
     : /subscribe to read/i.test(document.title) ? 'subscribe'
@@ -177,6 +179,7 @@ export const EXTRACT_JS = `(() => {
       author: jsonld.author, wordCount: jsonld.wordCount,
       hasArticleBody: typeof jsonld.articleBody === 'string' && jsonld.articleBody.length > 400,
     } : null,
+    concepts,
     paragraphCount: paragraphs.length,
     // a paywalled teaser: body far shorter than the article's declared length
     truncated: !!(jsonld && jsonld.wordCount > 150 &&
@@ -228,7 +231,8 @@ export const disposeContext = (cdp, browserContextId) =>
 //   Cloudflare's challenge hosts, minus images/fonts/media. Ads/analytics/trackers
 //   dominate a tab's CPU; on a 4-vCPU runner 8 full tabs saturated it (load 8-11,
 //   25% failures, CI 2026-12-16). CSS is kept: innerText depends on it.
-export async function fetchArticle(cdp, url, { spoofHeaders = false, freshContext = false, browserContextId: ctxIn, blockedUrls, headerMode = 'extra', challengeBailMs = null, lean = false } = {}) {
+// opts.extraJs: an expression evaluated on a successfully loaded page; result in res.extra.
+export async function fetchArticle(cdp, url, { spoofHeaders = false, freshContext = false, browserContextId: ctxIn, blockedUrls, headerMode = 'extra', challengeBailMs = null, lean = false, extraJs = null } = {}) {
   const ownCtx = !ctxIn && freshContext ? await newContext(cdp) : undefined;
   const browserContextId = ctxIn ?? ownCtx;
   let targetId, s, offLean = null;
@@ -302,7 +306,11 @@ export async function fetchArticle(cdp, url, { spoofHeaders = false, freshContex
       if (r.result.value?.paragraphCount >= article.paragraphCount) article = r.result.value;
     }
     timing.totalMs = Date.now() - t0;
-    return { ok: true, challengeCleared: readyAt !== null, challengeSeen, article, timing };
+    let extra;
+    if (extraJs && article?.paragraphCount > 0) {
+      extra = (await cdp.send('Runtime.evaluate', { expression: extraJs, returnByValue: true }, s).catch(() => null))?.result?.value;
+    }
+    return { ok: true, challengeCleared: readyAt !== null, challengeSeen, article, timing, extra };
   } finally {
     offLean?.();
     if (targetId) await cdp.send('Target.closeTarget', { targetId }).catch(() => {});
@@ -347,7 +355,7 @@ const fmtTiming = (t) => !t ? '?' : `${(t.totalMs / 1000).toFixed(1)}s`
 export async function fetchArticleWithRetry(cdp, url, attempts = 3, opts = {}) {
   const mode = opts.contextMode ?? (opts.freshContext ? 'attempt' : 'article');
   if (!CONTEXT_MODES.includes(mode)) throw new Error(`bad contextMode ${mode}`);
-  const fetchOpts = { spoofHeaders: opts.spoofHeaders, freshContext: mode === 'attempt', blockedUrls: opts.blockedUrls, headerMode: opts.headerMode, challengeBailMs: opts.challengeBailMs ?? null, lean: !!opts.lean };
+  const fetchOpts = { spoofHeaders: opts.spoofHeaders, freshContext: mode === 'attempt', blockedUrls: opts.blockedUrls, headerMode: opts.headerMode, challengeBailMs: opts.challengeBailMs ?? null, lean: !!opts.lean, extraJs: opts.extraJs ?? null };
   let ctx = null; // 'article' mode: one context for all of this article's attempts
   let last = 'unknown';
   try {

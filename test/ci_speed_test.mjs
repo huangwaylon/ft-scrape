@@ -262,5 +262,63 @@ if (what === 'recall') {
     }
   }
 }
+if (what === 'membership') {
+  // Does an article page reveal which stream sections list it? Truth = our listing indexes.
+  const SECS = readFileSync(join(HERE, 'sections.txt'), 'utf8').split('\n').map((l) => l.replace(/#.*/, '').trim()).filter(Boolean);
+  const members = new Map(); // slug -> Set(sections whose listing has it)
+  const bySec = {};
+  for (const sec of SECS) {
+    const items = readFileSync(join(HERE, 'index', `${sec}.jsonl`), 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l));
+    bySec[sec] = items;
+    for (const it of items) { const sl = it.url.match(/[0-9a-f-]{36}/)?.[0]; if (sl) (members.get(sl) ?? members.set(sl, new Set()).get(sl)).add(sec); }
+  }
+  // section concept ids from stream page 1
+  const conceptOf = {};
+  for (const sec of SECS) {
+    const ctx = await newContext(cdp);
+    try {
+      for (let a = 1; a <= 4 && !conceptOf[sec]; a++) {
+        const { targetId } = await cdp.send('Target.createTarget', { url: 'about:blank', browserContextId: ctx });
+        const { sessionId: s } = await cdp.send('Target.attachToTarget', { targetId, flatten: true });
+        await cdp.send('Page.enable', {}, s); await cdp.send('Page.navigate', { url: `https://www.ft.com/${sec}` }, s);
+        const t0 = Date.now();
+        while (Date.now() - t0 < 12000) {
+          await sleep(1000);
+          const v = (await cdp.send('Runtime.evaluate', { returnByValue: true, expression: `document.querySelector('#site-content')?.dataset.conceptId || document.querySelector('[data-concept-id]')?.dataset.conceptId || null` }, s)).result.value;
+          if (v) { conceptOf[sec] = v; break; }
+          if (Date.now() - t0 > 1500 && !(await cdp.send('Runtime.evaluate', { expression: 'document.title', returnByValue: true }, s)).result.value) break;
+        }
+        await cdp.send('Target.closeTarget', { targetId }).catch(() => {});
+      }
+    } finally { await disposeContext(cdp, ctx); }
+  }
+  console.log(`CONCEPTS ${JSON.stringify(conceptOf)}`);
+  const ids = Object.values(conceptOf);
+  const extraJs = `(() => { const h = document.documentElement.outerHTML; const ids = ${JSON.stringify(ids)};
+    const ld = [...document.querySelectorAll('script[type="application/ld+json"]')].map((x) => x.textContent).join(' ');
+    return { inHtml: ids.filter((i) => h.includes(i)), inLd: ids.filter((i) => ld.includes(i)),
+      topper: (document.querySelector('.o-topper__tags, .o-topper__topic, [data-trackable="primary-tag"], .topper__primary-theme')?.innerText ?? '').trim().slice(0, 40),
+      section: document.querySelector('meta[property="article:section"]')?.content ?? null }; })()`;
+  // samples: 3 known members per section (spread over the listing), + 10 random sitemap articles not in any listing
+  const samples = [];
+  for (const sec of SECS) { const it = bySec[sec]; for (const k of [0.1, 0.5, 0.9]) samples.push(it[Math.floor(it.length * k)].url.match(/[0-9a-f-]{36}/)[0]); }
+  const neg = (process.env.NEG ?? '').split(',').filter(Boolean);
+  samples.push(...neg);
+  const secOfId = Object.fromEntries(Object.entries(conceptOf).map(([k, v]) => [v, k]));
+  let tp = 0, fp = 0, fn = 0, tpC = 0, fpC = 0, fnC = 0;
+  for (const slug of samples) {
+    const res = await fetchArticleWithRetry(cdp, `https://www.ft.com/content/${slug}`, 3, { spoofHeaders: true, contextMode: 'article', challengeBailMs: 1000, lean: true, extraJs });
+    const truth = [...(members.get(slug) ?? [])].sort();
+    const viaHtml = (res.extra?.inHtml ?? []).map((i) => secOfId[i]).sort();
+    const viaConcepts = (res.article?.concepts ?? []).filter((i) => secOfId[i]).map((i) => secOfId[i]).sort();
+    for (const s2 of SECS) {
+      const t = truth.includes(s2), h = viaHtml.includes(s2), c = viaConcepts.includes(s2);
+      if (t && h) tp++; else if (!t && h) fp++; else if (t && !h) fn++;
+      if (t && c) tpC++; else if (!t && c) fpC++; else if (t && !c) fnC++;
+    }
+    console.log(`MEMBER ${slug.slice(0, 8)} ok=${articleStatus(res)} pub=${(res.article?.published ?? '').slice(0, 10)} truth=[${truth}] html=[${viaHtml}] concepts=[${viaConcepts}] nConcepts=${res.article?.concepts?.length ?? 0} topper="${res.extra?.topper ?? ''}" section=${res.extra?.section}`);
+  }
+  console.log(`SCORE html: tp=${tp} fp=${fp} fn=${fn} | data-concept-id: tp=${tpC} fp=${fpC} fn=${fnC}`);
+}
 cdp.close();
 process.exit(0);

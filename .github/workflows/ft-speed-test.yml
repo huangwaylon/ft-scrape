@@ -21,7 +21,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { args: 'recall', header: extra, bail: '1000', off: '0', noext: '1', lean: '0' }
+          - { args: 'membership', header: extra, bail: '1000', off: '0', noext: '0', lean: '1' }
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
@@ -36,6 +36,7 @@ jobs:
           SLUG_OFFSET: ${{ matrix.off }}
           FT_NO_EXTENSION: ${{ matrix.noext || '0' }}
           LEAN: ${{ matrix.lean || '0' }}
+          NEG: 00b704cf-d053-453a-a10a-5f2a610daaa0,1652b61e-cdeb-45df-935c-61e81fd30c55,2e5764d6-f169-454a-bee9-399b8f34a994,45376d28-8a1c-4ac8-85f1-bfe8e885c501,5de6e752-0f7a-4f7e-968f-86486e08726e,75a81bab-68d5-4cfa-b3dc-be59fa2220a2,8b3ce6cc-1fcf-4244-bdd8-0d63805c6070,a38056ff-12eb-4e65-810e-e20594f6c88d,bb6a57d6-8d54-43a7-95b4-110e51fbc5db,d4555d88-5d57-4998-ba8b-3d2c52485784
           FT_BROWSER_BIN: /usr/bin/google-chrome
           FT_PROFILE_DIR: /tmp/ft-test-profile
           ARGS: ${{ matrix.args }}
