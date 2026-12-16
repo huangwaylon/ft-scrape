@@ -10,6 +10,8 @@ barrier: null
 word_count: "546"
 paragraphs: 18
 fetched_at: "2026-12-16T03:10:29.970Z"
+sections: ["markets"]
+source: "listing"
 ---
 
 # UK borrowing costs surge as Starmer leadership crisis rattles bond markets

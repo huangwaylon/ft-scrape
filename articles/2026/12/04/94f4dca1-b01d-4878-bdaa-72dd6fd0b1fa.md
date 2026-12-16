@@ -10,6 +10,8 @@ barrier: null
 word_count: "310"
 paragraphs: 13
 fetched_at: "2026-12-16T02:42:41.969Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Burnham’s AI tipping point

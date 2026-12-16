@@ -10,6 +10,8 @@ barrier: null
 word_count: "726"
 paragraphs: 21
 fetched_at: "2026-12-16T03:07:25.836Z"
+sections: ["markets"]
+source: "listing"
 ---
 
 # Donald Trump’s Iran war drains US oil stocks to lowest level since 2004

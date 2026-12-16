@@ -10,6 +10,8 @@ barrier: null
 word_count: "629"
 paragraphs: 24
 fetched_at: "2026-12-16T02:55:36.703Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Germany blames Russia for Leipzig drone attack  

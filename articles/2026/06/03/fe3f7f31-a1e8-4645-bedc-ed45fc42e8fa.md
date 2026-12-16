@@ -10,6 +10,8 @@ barrier: null
 word_count: "610"
 paragraphs: 9
 fetched_at: "2026-12-16T03:02:11.641Z"
+sections: ["ft-view"]
+source: "listing"
 ---
 
 # Europe’s tightrope walk on tech sovereignty

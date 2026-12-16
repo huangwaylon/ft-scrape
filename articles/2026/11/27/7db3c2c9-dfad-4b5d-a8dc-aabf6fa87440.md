@@ -10,6 +10,8 @@ barrier: null
 word_count: "1093"
 paragraphs: 22
 fetched_at: "2026-12-16T02:44:04.926Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Engineers turn to tech to squeeze more out of constrained electricity grids

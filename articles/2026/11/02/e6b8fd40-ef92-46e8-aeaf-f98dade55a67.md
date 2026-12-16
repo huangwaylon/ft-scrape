@@ -10,6 +10,8 @@ barrier: null
 word_count: "549"
 paragraphs: 17
 fetched_at: "2026-12-16T02:46:43.172Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # OpenAI hires former US Army secretary as military seeks to expand AI use 

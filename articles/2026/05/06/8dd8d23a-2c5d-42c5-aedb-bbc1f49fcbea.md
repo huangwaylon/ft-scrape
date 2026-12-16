@@ -10,6 +10,8 @@ barrier: null
 word_count: null
 paragraphs: 16
 fetched_at: "2026-12-16T03:11:19.395Z"
+sections: ["markets"]
+source: "listing"
 ---
 
 # Middle East crisis day 68 as it happened: Iran says it is reviewing US-backed peace proposal

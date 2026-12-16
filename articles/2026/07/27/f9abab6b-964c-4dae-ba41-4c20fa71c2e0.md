@@ -10,6 +10,8 @@ barrier: null
 word_count: "411"
 paragraphs: 18
 fetched_at: "2026-12-16T03:00:04.718Z"
+sections: ["markets"]
+source: "listing"
 ---
 
 # Indonesia’s central bank chief resigns

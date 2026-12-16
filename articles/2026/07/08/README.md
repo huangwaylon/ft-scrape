@@ -1,26 +1,43 @@
 # 2026-07-08
 
-22 articles · [July 2026](../README.md)
+39 articles · [July 2026](../README.md)
 
+- [Apple interest thrusts China’s CXMT into memory chip spotlight](f4ac5c92-03be-4499-b16a-017a7e9ee228.md) · *technology*
 - [Japan’s borrowing costs soar to 30-year high on debt fears](851aa883-073f-4423-a43e-9b09fdbe7c86.md) · *markets*
 - [Indonesia’s stock market hit with second downgrade warning](dfb44d58-e8da-4f87-a65f-00eb5b1fc63c.md) · *markets*
 - [South Sea Bubble: the shoemaker’s son who sparked Britain’s first financial crisis](bcc8752b-c163-4d76-9a2c-3c9aeb11e5c0.md) · *markets*
+- [Rewiring sport: Is tech ruining sports fandom?](ca8dd558-26d2-4c61-a026-4b74a168d487.md) · *technology*
+- [Marine Le Pen’s risky comeback](d4a8bf35-e9ba-4157-b7ef-a30e3d1310aa.md) · *technology*
+- [Electric trucks are coming to a highway near you](505792f3-987e-4c55-8b1a-3e917128c362.md) · *lex*
 - [Why retail investors matter more than ever to investment trusts](f9bf24fc-ce45-484a-aff3-edeb0e31480d.md) · *markets*
+- [The price of Palantir’s politics](21038b20-646e-4773-a473-110c2d62ab15.md) · *technology*
 - [How a ‘complexity premium’ is fuelling paydays for megadeal traders](24cb1401-b6fc-47ec-9a73-a6e4e1cde6d6.md) · *markets*
+- [Streamers ignore omnivorous consumers at their peril](13ae8962-954d-4b83-bc90-29ca32c5e578.md) · *technology*
 - [Nest plans £1bn venture capital push for UK pension savers](7c938bef-fbb6-409b-ba64-1dbf316680dd.md) · *markets*
+- [Meta tests ‘super sensing’ AI glasses that can capture every moment](ac282450-91a8-4597-8f60-9e6ef416865a.md) · *technology*
 - [Rare earths from Trump-backed US mines sold to Asia](9a730895-05d9-4917-beb9-8b742bea1ab7.md) · *markets*
+- [Ocado’s troubles show the ‘founder trap’ in miniature](9b5dd7a7-e771-4d7f-bc83-84fb873b7572.md) · *lex*
 - [Value of UK takeover bids outstrips new London listings by 27 to 1](409bc7ea-2fc6-4021-bbe9-a91777ba354a.md) · *markets*
+- [The battle for the future of democratic republics](2dcabc77-4502-4eef-848f-b45db14ccd87.md) · *martin-wolf*
 - [The maths on London’s IPO drought](5e3e0748-e7d1-43ab-925f-681fc56929f1.md) · *markets*
 - [Inflation: If they don’t know, now you know?](fa8b4ad5-5431-44a2-8667-da13c60ee741.md) · *alphaville*
 - [The BoE vs AI exuberance](f625cb73-d432-4b54-9753-0dc7554048ab.md) · *unhedged*
 - [FTAV’s further reading](88af2190-1b18-4637-900f-772719f3d46e.md) · *alphaville*
+- [South Korea falls into bear market as traders fret over AI chipmakers’ prospects](2cb790fc-016b-4b15-a9d8-5b6057592e1a.md) · *markets*
 - [UniCredit secures 48% stake in Commerzbank](aa19cfe8-92a8-46f6-9395-60bb3ec66927.md) · *markets*
+- [Apple to buy $30bn of US-made chips from Broadcom](1bc10dd1-2aac-472d-b3d8-b76a83fb4abf.md) · *technology*
+- [Five gadgets to help you beat the heat](6d6b0257-ea29-40fe-ba07-2a40fa7b2dcc.md) · *technology*
 - [Family behind top US egg producer reaped $320mn after price surge](b3244fb3-6d23-4805-8f0c-60cda7e9969f.md) · *markets*
 - [The Newton’s Cradle of credit today](a109cf2e-22ed-447f-b9a1-460358e38d9c.md) · *alphaville*
 - [Inside the world’s biggest battery maker](7207ddd4-1a1f-4a81-803d-8297c8813ed4.md) · *markets*
+- [The great AI data centre cover-up](7800ba0f-1420-49fe-b260-9838632a19a4.md) · *technology*
+- [Maybe the trusty conglomerate playbook is due a rewrite](bb7dfcaf-b5cd-4701-83b1-df2e4865d6b3.md) · *lex*
+- [BBC and Channel 4 in talks to create British streaming champion](1318da1e-0061-4fe0-9839-e9ce7086c525.md) · *technology*
 - [Europe must have the financial power to match its economic heft](759a8eab-7574-4ab3-b6a0-32c895ad7e47.md) · *markets*
 - [Alphaville LLC initiates coverage of SpaceX with Buy recommendation](1344d22b-ee64-488d-bd02-170fe0c9de2b.md) · *alphaville*
+- [Scientist proposes tiny satellites to sniff out nuclear weapons in space](bc2fcd5a-317a-4988-a03b-7e16421d8267.md) · *technology*
 - [FCA says lenders want to let ‘foxes guard the henhouse’ on car finance](48e129fd-35f3-4543-bd22-be0b116cbb86.md) · *markets*
 - [Russia bans diesel exports in fuel crunch](c7fb56f4-33ed-4b4c-8661-ed73f2077b5d.md) · *markets*
 - [FCA charges lawyer with insider trading over Seraphine sale](68acdc68-c262-4606-930e-a8aa5bf612e7.md) · *markets*
+- [UniCredit’s bid for Commerzbank ends with a win and a puzzle](27760e26-bffb-455d-8386-d3e572bf11f4.md) · *lex*
 - [Warsh’s minute minutes](3bce2dd4-d0fc-4f3a-80a6-730d1065d4d9.md) · *alphaville*

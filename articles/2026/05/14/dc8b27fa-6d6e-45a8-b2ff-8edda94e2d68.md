@@ -10,6 +10,8 @@ barrier: null
 word_count: "498"
 paragraphs: 8
 fetched_at: "2026-12-16T03:10:01.873Z"
+sections: ["lex"]
+source: "listing"
 ---
 
 # Burberry tried to be Louis Vuitton; it should aim lower

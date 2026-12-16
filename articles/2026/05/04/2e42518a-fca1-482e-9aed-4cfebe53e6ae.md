@@ -10,6 +10,8 @@ barrier: null
 word_count: "911"
 paragraphs: 24
 fetched_at: "2026-12-16T03:11:30.054Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Restaurants lean on AI to cut waste and reduce costs

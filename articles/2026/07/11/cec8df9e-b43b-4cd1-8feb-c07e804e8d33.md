@@ -10,6 +10,8 @@ barrier: null
 word_count: "5294"
 paragraphs: 79
 fetched_at: "2026-12-16T03:02:23.109Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Who cleans up after the vibe-coding party?

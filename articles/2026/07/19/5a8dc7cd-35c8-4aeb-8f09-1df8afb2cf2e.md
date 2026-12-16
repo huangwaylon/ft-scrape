@@ -10,6 +10,8 @@ barrier: null
 word_count: "619"
 paragraphs: 18
 fetched_at: "2026-12-16T03:01:22.136Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Xpeng says China close to building ‘killer’ rival to Tesla Model Y 

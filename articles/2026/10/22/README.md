@@ -1,7 +1,8 @@
 # 2026-10-22
 
-15 articles · [October 2026](../README.md)
+17 articles · [October 2026](../README.md)
 
+- [Accountants fear £1.2bn hit from UK plan to exempt midsized groups from audits](490cfe91-f63c-430f-9f1f-418cb09dea4d.md) · *markets*
 - [‘Eat. Sleep. Securitize. Repeat.’](7092a3c3-e62d-47d8-bb2d-757e38fd2346.md) · *markets*
 - [Guess these gilet prices and we’ll predict which bank you work at](2588749b-272c-48c8-836a-0a6b0ed9090b.md) · *alphaville*
 - [Hyperscalers and how to rate them](9b1d9f37-bab2-448a-8a1a-e41c12bf9952.md) · *unhedged*
@@ -9,6 +10,7 @@
 - [Nasdaq tumbles while Treasuries soar as Meta rekindles AI spending fears](6e318b81-a771-4842-9754-e265fef2852f.md) · *markets*
 - [Europe’s underrated digital trailblazing](120fad19-1279-4e3c-8f60-2319acc21d11.md) · *markets*
 - [Europe’s bracing reality on US bond yields](92e1700d-7990-4c6a-bd3f-63685df2fdf6.md) · *markets*
+- [Malcolm Wiener, financier and scholar, 1935-2026](1d24bf32-faef-4d28-ade1-2242c754249f.md) · *martin-wolf*
 - [Why climate could soon move back up the global agenda](e6185f87-0f7a-4e95-80db-94462133c266.md) · *markets*
 - [A bond is like a party balloon](7cd54d93-eff8-413a-896a-4fe5583147d7.md) · *alphaville*
 - [Shell and Exxon’s $8bn UK chemicals unit put up for sale](2d4876ae-c707-4df5-a3ae-ae3268343ef2.md) · *markets*

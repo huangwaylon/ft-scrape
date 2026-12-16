@@ -10,6 +10,8 @@ barrier: null
 word_count: "462"
 paragraphs: 12
 fetched_at: "2026-12-16T03:11:25.386Z"
+sections: ["markets"]
+source: "listing"
 ---
 
 # Greece wins High Court ruling over 2012 sovereign debt restructuring

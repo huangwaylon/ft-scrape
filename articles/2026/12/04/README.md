@@ -1,18 +1,44 @@
 # 2026-12-04
 
-14 articles · [December 2026](../README.md)
+40 articles · [December 2026](../README.md)
 
+- [Tesla chair points to ‘progress’ on SpaceX merger](0ea9bfb3-5b57-4492-b95c-4c2abddfeb0d.md) · *technology*
+- [Six crucial moments from Nvidia chief Jensen Huang’s Senate testimony](1a0de6c1-1796-4b4a-b803-87d56a705c49.md) · *technology*
 - [Nvidia stock tumbles as new AI concerns spook investors](d4683754-27ca-4f4a-af3c-665924c0580f.md) · *markets*
+- [Anthropic data centre partner looks to raise $5bn in first post-IPO deal](e72636f9-7cc4-483f-b280-7244627dbb56.md) · *markets*
+- [Is France heading for a debt crisis? With Alexandra Roulet](f81d5092-889b-482d-ba59-d24ca04f8852.md) · *technology*
+- [US senators eviscerate Jensen Huang over AI chip smuggling](fb9bc002-1ad3-447d-9eea-9693820178b0.md) · *technology*
+- [The incredible inefficiency of global trade](5de60238-22b6-47e1-8cd7-95ff05079f39.md) · *technology*
+- [Peter Thiel’s Europe defence footprint highlights sovereignty paradox](ded3df21-03d4-413e-a001-82401ae2240b.md) · *technology*
+- [Google data centres in Saudi Arabia buy political violence cover](cb897c0d-229f-49bb-a41e-5abec2392a63.md) · *technology*
+- [These gadgets will help your content click](907e17e6-92f2-42b8-b345-4582e82ee2f7.md) · *technology*
+- [China’s DeepSeek and Moonshot push into ‘physical AI’ for robots](8591fdf6-be02-4d6c-838c-083c67a6c0de.md) · *technology*
 - [Gold has taken a turn for the weird](35452605-d1f0-4e60-893a-374b4399c4b7.md) · *equities*
+- [British defence start-ups warn they risk missing out on military boom](6d261dc5-0c59-45ac-b8bf-6b74ad46f275.md) · *technology*
+- [Gold Fields goes against the commodity M&A rule book](9ddc4b05-6764-4531-ad43-59b526780e92.md) · *markets*
 - [Bitcoin plunges below $42,000 on fears AI could crack its security](3e510b20-6ac5-4051-878b-f6c85515e5ac.md) · *markets*
 - [FTAV’s further reading](5477cfa0-a925-47c0-8b84-f6a5504a19ce.md) · *alphaville*
 - [Indonesia and MSCI](3f0535df-5489-4a49-b7b0-9e5dcbf7df1c.md) · *unhedged*
 - [Anthropic to join Nasdaq 100 on December 21](70191d93-55a9-415c-98a0-b0791749739d.md) · *markets*
 - [Inside Ineos’ Grenadier-based tax assets](34ee4101-a3ee-4ea7-999a-afea8b807b57.md) · *alphaville*
+- [AI-led attacks pose ‘significant’ threat to economies, OECD warns](e679c206-424e-4ccb-a84d-33278344b0ab.md) · *technology*
+- [BBC warns that AI companies pose ‘real jeopardy’ for UK media](633894cf-74a2-4aeb-a7ad-6eb3bd804c58.md) · *technology*
+- [‘Grand Theft Auto VI’ sparks outrage in China over Taiwanese flag](5feeaaa9-e3d0-4d3b-b861-6af23a4bb13a.md) · *technology*
+- [The humbling of Jensen Huang](85e78bb6-9e5e-4acf-a0c2-1290c81d1c46.md) · *technology*
 - [The CEO twist to work-from-home](afbae471-a22b-4e18-b917-bf13db243f17.md) · *alphaville*
 - [How I defeated Lord Vol-demort in November](13385607-f507-4ccb-b8dc-66bb5190fd19.md) · *markets*
+- [What’s the matter with Britain? Martin Wolf talks to economist John Van Reenen](f59c350a-6b03-4671-9da7-ee7f78bb7874.md) · *martin-wolf*
 - [UK housebuilders are paying the price for fire safety foot-dragging](845fb0f2-6718-4c79-9fa0-0f7b5bac19fd.md) · *lex*
+- [Burnham’s AI tipping point](94f4dca1-b01d-4878-bdaa-72dd6fd0b1fa.md) · *technology*
+- [Anthropic refuses to provide MPs with ‘serious’ report](53bfff55-c5ef-4a5c-90fc-bc70e3dcd48a.md) · *technology*
 - [Trump Media’s hype men](4dc7554e-318e-4b56-b58b-5223bc43ecb4.md) · *alphaville*
+- [Donald Trump says he ‘saw nothing criminal’ in Jensen Huang testimony](58765f40-01dc-4a5e-9534-5abab8f43306.md) · *technology*
+- [The meaning of Warren Buffett](66ecbc70-6295-472d-bab1-9568e0a0d6ba.md) · *ft-view*
 - [Little dollar threats, everywhere](d2306392-30dc-44fa-bdcf-1968484b0249.md) · *markets*
+- [Directors’ Deals: Next boss keeps selling shares despite cyber blip](6cb97662-1cb5-436a-b86f-e2b82380d84a.md) · *technology*
+- [Burnham close to hiring new AI adviser after months-long vacancy](1f069bc4-fa61-4723-ad73-7ef96590fd1c.md) · *technology*
 - [FTAV’s Friday charts quiz](ec49c98f-7415-4a2e-a15f-4f13fad490b2.md) · *alphaville*
 - [Kazakh billionaire charged with $4bn fraud by SEC](cab52a5f-f4b6-431d-9450-b9fd81d86910.md) · *markets*
+- [Anthropic and OpenAI systems vulnerable to Chinese state hackers](a44619d4-8c3f-4443-8c36-592be4814df3.md) · *technology*
+- [YouTube to stop paying subscription royalties for AI-made music](b28b124c-f509-4c3e-80cf-2ae3af68b0f2.md) · *technology*
+- [Nvidia finds ‘material weaknesses’ in controls over financial reporting](5b6c122b-1b13-4d06-8f4e-b43705b68803.md) · *technology*

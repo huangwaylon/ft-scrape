@@ -10,6 +10,8 @@ barrier: null
 word_count: "673"
 paragraphs: 22
 fetched_at: "2026-12-16T02:51:39.683Z"
+sections: ["markets"]
+source: "listing"
 ---
 
 # US to receive potash shipment from Belarus as relations thaw

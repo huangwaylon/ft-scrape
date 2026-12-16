@@ -10,6 +10,8 @@ barrier: null
 word_count: "554"
 paragraphs: 14
 fetched_at: "2026-12-16T02:46:11.698Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Maga architects blame Big Tech and AI data centres for midterms rout 

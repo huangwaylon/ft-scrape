@@ -10,6 +10,8 @@ barrier: null
 word_count: "493"
 paragraphs: 15
 fetched_at: "2026-12-16T02:50:23.763Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # US satellite maker Planet Labs opens Berlin factory as military demand booms

@@ -10,6 +10,8 @@ barrier: null
 word_count: "885"
 paragraphs: 15
 fetched_at: "2026-12-16T02:45:01.982Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # The problem with the circular AI economy

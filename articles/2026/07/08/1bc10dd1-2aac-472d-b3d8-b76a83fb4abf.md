@@ -10,6 +10,8 @@ barrier: null
 word_count: "495"
 paragraphs: 14
 fetched_at: "2026-12-16T03:02:41.401Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Apple to buy $30bn of US-made chips from Broadcom

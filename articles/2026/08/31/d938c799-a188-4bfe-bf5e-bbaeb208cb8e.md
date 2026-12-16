@@ -10,6 +10,8 @@ barrier: null
 word_count: "359"
 paragraphs: 9
 fetched_at: "2026-12-16T02:56:51.895Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Activist pushes EPAM Systems for buybacks as AI hits its shares

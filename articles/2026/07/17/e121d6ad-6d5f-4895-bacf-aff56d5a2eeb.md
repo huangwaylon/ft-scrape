@@ -10,6 +10,8 @@ barrier: null
 word_count: "524"
 paragraphs: 13
 fetched_at: "2026-12-16T03:01:29.681Z"
+sections: ["markets"]
+source: "listing"
 ---
 
 # EU set to delay fines for breaking methane rules after US pressure

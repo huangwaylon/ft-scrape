@@ -10,6 +10,8 @@ barrier: null
 word_count: "607"
 paragraphs: 19
 fetched_at: "2026-12-16T02:58:01.286Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Apple paid $17bn in taxes to Ireland after court ruling on back levies

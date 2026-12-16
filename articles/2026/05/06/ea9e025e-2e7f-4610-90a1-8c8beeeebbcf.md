@@ -10,6 +10,8 @@ barrier: null
 word_count: "483"
 paragraphs: 17
 fetched_at: "2026-12-16T03:11:20.449Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Arm projects $2bn in sales of its new AI chip from next year

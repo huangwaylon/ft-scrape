@@ -1,13 +1,23 @@
 # 2026-09-02
 
-9 articles · [September 2026](../README.md)
+19 articles · [September 2026](../README.md)
 
+- [Shein searches for growth after cut-price IPO](f0f92f44-e779-4d7d-8008-c5d35cac4502.md) · *markets*
+- [Russia secretly helping Iran develop supersonic missiles](8812dfb4-8bae-4459-8de5-016d919c43ff.md) · *markets*
+- [Back to school: meet PE’s new headmasters](2a2d9bab-7441-446b-8e2e-7463583738c2.md) · *markets*
 - [So how big *was* Bessent’s yentervention?](958aa5ab-78e0-40cb-9a18-25e9fd5de233.md) · *alphaville*
 - [FTAV’s further reading](8ffc1886-f06f-4ac6-bb19-b9993d657712.md) · *alphaville*
 - [France’s debt crisis-in-waiting](16081c0e-5471-4c00-8b12-29cac20a69d2.md) · *unhedged*
+- [BP names new chair as it tries to move on from Albert Manifold](d7e8d76b-d67b-46af-9d95-a384cb90b5d2.md) · *markets*
 - [Energy price surge hits bond markets as European gas reaches three-year high](f73c2c95-5c73-4b2f-9f00-9fa8c12c10c9.md) · *markets*
+- [Ukraine tells airlines to stop using Russian airspace](806ed56b-f5b2-4ae4-8164-231ccaebdd21.md) · *technology*
+- [The best, worst and strangest ways AI is really being used at work](9877ee0d-8c13-41b4-b102-9f2b280787ea.md) · *technology*
 - [Chevron to double Venezuela oil production with $7bn pledge](a76721db-36e1-4198-aad8-8c90137aace9.md) · *markets*
+- [Andy Burnham tries to calm bond markets as public spending fears mount](55ea0ee5-d067-4fc0-81cb-82293e9285de.md) · *markets*
+- [AI spots cyber gaps faster than financial firms can fix them](c4f84da3-bfc6-49a0-90bd-9a1611864ac4.md) · *markets*
 - [The wrong way to revive Venezuela’s economy](1fef1e44-2a79-4057-89e5-33417e5a7763.md) · *markets*
 - [Dutch central bank moves gold bars out of New York over ‘geopolitical unrest’](1749e753-9c90-4ff5-91ec-8df764f3b26d.md) · *markets*
+- [Time is running out for the leap second](c5cae5a4-b164-4bda-8207-6d85098316bd.md) · *technology*
+- [Trump administration backs OpenAI in New York Times copyright battle](d5d6e4c9-718a-4d98-b094-97157565f336.md) · *technology*
 - [JPMorgan curbed lending to Jane Street as trading firm muscled into bond market](07e849ac-ea87-4227-81d4-7f18b0d7d473.md) · *markets*
 - [Visualising the Premier League’s incestuous spending in one rubbish chart](f248df96-69e8-4cf2-8404-59a39f0888af.md) · *alphaville*

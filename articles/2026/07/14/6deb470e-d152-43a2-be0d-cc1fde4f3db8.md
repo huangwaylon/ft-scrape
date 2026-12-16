@@ -10,6 +10,8 @@ barrier: null
 word_count: "418"
 paragraphs: 15
 fetched_at: "2026-12-16T03:02:35.523Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # DeepSeek weighs new fundraising a month after closing first round

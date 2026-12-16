@@ -1,15 +1,23 @@
 # 2026-11-06
 
-25 articles · [November 2026](../README.md)
+37 articles · [November 2026](../README.md)
 
+- [China’s block on SoftBank deal fires the starting gun on the robot wars](77b31f52-0485-414b-be6a-198d71fabc1a.md) · *lex*
+- [Blackstone doubles lock-up periods for some Asian investors](97215edc-736f-45f3-84ee-c1ae0c89493a.md) · *markets*
+- [US lawmakers summon Jensen Huang over Chinese spying concerns](20119746-a285-482e-a0ae-336ce13b26bc.md) · *technology*
 - [Japanese stocks post biggest one-day fall since ‘liberation day’ chaos](b77ebe43-a017-4e63-af84-5bdec8f47648.md) · *markets*
 - [Why investors soured on the Democrats](f49c25d4-d77c-415d-b25b-5aaf7aaaac4a.md) · *equities*
+- [Iran-linked ships hover over subsea cables after threats](492b2c62-8e15-47b3-bf24-842ae62e7217.md) · *technology*
+- [The AI gamble strains for more cash](4e0dbca4-5917-483f-b524-8b8a2b4c54b2.md) · *markets*
+- [Britain’s gas use set to surge due to data centres](eb1621c8-e50d-4974-b1e4-d175813ee8a7.md) · *technology*
+- [America turns on Donald Trump’s tech cheerleaders](bda53f77-f391-4750-ab5d-55e09cbbdb7c.md) · *technology*
 - [Ark Invest wants to bring some ‘disruptive innovation’ to interval funds](dce2b9da-a4c6-4016-af78-7c41ac41a6b0.md) · *alphaville*
 - [FTAV’s further reading](95763dcc-eb50-4adc-b973-fd0ab789b796.md) · *alphaville*
 - [The sell-off gets deep](4ea585dd-6532-4839-a042-c9d1ad2e23f7.md) · *unhedged*
 - [Is the AI stock bubble finally bursting?](e185d576-c4a6-4fb0-aa03-deda69c900c8.md) · *markets*
 - [Markets moves as they happened: US stocks recover after tech rout](642b32dc-e3a1-4df8-ae91-5c84bdeb89e0.md) · *markets*
 - [FTAV’s Friday charts quiz](eab3c04c-421a-42fe-af5e-b3a9d5530da6.md) · *alphaville*
+- [Tesla to axe Cybertruck as Musk shifts focus to robotics and AI](8ec923a8-a581-4995-a92c-c08e16bf2e98.md) · *technology*
 - [DraftKings slashes earnings guidance as it bets on new prediction-market business](5640c74d-24e5-465b-8119-a2595dac7748.md) · *markets*
 - [Spanish farmers told to keep olive oil off the market after bumper harvest](7dbff765-cf48-4f78-87dc-09a56aee27fe.md) · *markets*
 - [Telecoms entrepreneur behind ‘breathtaking fraud’ hit with freezing orders](aa99a49b-d6fa-473e-9e8a-7d7906ab4f79.md) · *markets*
@@ -17,6 +25,8 @@
 - [Taking stock of the flight-to-quality](11ea58b9-008e-4e09-b384-44b3b7bf5d46.md) · *alphaville*
 - [US economy outstrips forecasts to add 165,000 jobs in October](f84c722c-99a9-4628-84dc-c42a192cb35c.md) · *markets*
 - [My portfolio returns went from hero to zero (actually I’d take zero)](44211bf7-0f18-4e55-81b8-01e750ae785f.md) · *markets*
+- [Alas, poor Elon](a0de0506-d647-4a8c-a94a-751f56925ed0.md) · *technology*
+- [Low-profile Wall Street firm to double down on Anthropic despite tech rout](538bfe46-7051-4e3d-8ff3-ad71c861a1f7.md) · *technology*
 - [Interpath executive in talks over Grant Thornton switch after tensions](eecbeefc-930c-4492-962b-4b9ec6cebfe3.md) · *markets*
 - [Arini’s credit troubles suggest roach-hunting season is back](59a3bb17-5b09-4223-9077-413140b8a05b.md) · *markets*
 - [UK retail investors buy the dip after bruising tech sell-off](64c72979-1f97-4d25-8dc9-7c47c6089191.md) · *markets*
@@ -24,6 +34,8 @@
 - [‘De-extinction’ start-up Colossal accuses ex-staffer of stealing secrets](3a70a224-6d6c-4480-bd14-241fe3f6a987.md) · *markets*
 - [Anthropic lines up UK retail offer as AI stocks wobble](d0be1646-7d2a-4d9d-8412-7488f3c8b203.md) · *markets*
 - [US warns China it must ‘immediately’ meet terms of Busan trade deal](391bb785-0247-4c39-b53b-35007187d603.md) · *markets*
+- [Tesla’s Cybertruck is a masterclass in failing upwards](675d9559-acb0-49a0-8108-f7dc433176fc.md) · *lex*
 - [A new phase in the tech market correction](a91d70f1-d335-4d58-a6d8-1052658211ba.md) · *markets*
+- [Ex-OpenAI employee accused of spying pleads not guilty](daee9cd2-3477-4fcc-859f-46acb9fdfbd9.md) · *technology*
 - [Anthropic to press ahead with IPO targeting $1.5tn valuation](314e17df-e7af-4814-b208-70a0557cb452.md) · *markets*
 - [US stocks stage tepid recovery after $3.2tn rout fuelled by AI fears](088ed252-ea9c-4b61-b2d1-37295fd0f7c2.md) · *markets*

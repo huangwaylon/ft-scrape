@@ -10,6 +10,8 @@ barrier: null
 word_count: "1042"
 paragraphs: 29
 fetched_at: "2026-12-16T02:45:57.259Z"
+sections: ["markets"]
+source: "listing"
 ---
 
 # ECB contender Klaas Knot ‘won’t hesitate’ to act in a debt crisis

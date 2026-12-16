@@ -10,6 +10,8 @@ barrier: null
 word_count: "873"
 paragraphs: 18
 fetched_at: "2026-12-16T03:03:41.738Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # How AI and an astronomer’s laptop can bring new galaxies within reach

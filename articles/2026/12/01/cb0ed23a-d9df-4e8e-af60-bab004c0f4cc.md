@@ -10,6 +10,8 @@ barrier: null
 word_count: "516"
 paragraphs: 18
 fetched_at: "2026-12-16T02:43:18.173Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # OpenAI’s frontier models take ‘major step’ in cyber capability, UK watchdog says

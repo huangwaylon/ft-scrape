@@ -10,6 +10,8 @@ barrier: null
 word_count: "1106"
 paragraphs: 34
 fetched_at: "2026-12-16T02:55:07.972Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # ‘RAMageddon’ hits consumer electronics as AI drains chip supply

@@ -10,6 +10,8 @@ barrier: null
 word_count: "597"
 paragraphs: 33
 fetched_at: "2026-12-16T02:58:46.016Z"
+sections: ["markets"]
+source: "listing"
 ---
 
 # How Donald Trump earned more than $1bn in crypto ventures

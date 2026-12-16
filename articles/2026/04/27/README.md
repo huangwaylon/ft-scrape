@@ -1,7 +1,10 @@
 # 2026-04-27
 
-12 articles · [April 2026](../README.md)
+15 articles · [April 2026](../README.md)
 
+- [Chip toolmaker Tokyo Electron cuts ties with executive linked to Chinese rivals](dcc1b342-0d2a-4c1d-8e69-8d201dd2dec6.md) · *technology*
+- [Brands look beyond search engines as customer habits shift](e41592d2-9916-4503-988e-1245c3a07d9b.md) · *technology*
+- [End of the road for the ‘Mad Men’ as AI moves into advertising](a6b3a50c-4c6c-4e6f-9945-3af9fadb50ce.md) · *technology*
 - [Private equity backers raise new conflict concerns over sweetheart deals](ded6dc6f-9632-450d-ac62-ad80614436da.md) · *markets*
 - [Anthropic investors pay sharply different fees for access](25ac9fa0-2b69-4779-a598-7e095f11d73a.md) · *markets*
 - [FTAV’s further reading](1274f041-64b4-474f-ae53-ac0fc7e97a56.md) · *alphaville*

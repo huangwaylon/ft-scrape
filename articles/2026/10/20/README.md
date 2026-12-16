@@ -1,7 +1,8 @@
 # 2026-10-20
 
-15 articles · [October 2026](../README.md)
+18 articles · [October 2026](../README.md)
 
+- [China’s villages pay the price for Beijing’s AI ambitions](51a0afc0-65f3-4a51-b1af-5c6fb40a313e.md) · *technology*
 - [Ambani looks to pull off India’s biggest IPO](94f983a8-aa6b-4153-8796-f0b46b046ed0.md) · *markets*
 - [South Korean data centre builder tumbles 32% on trading debut](cddafc0a-1ae6-467b-84b8-34c172002b6a.md) · *markets*
 - [The unlikely winners from Trump’s Iran war](cfa976d5-e320-4ee8-8c86-84733471a4a1.md) · *markets*
@@ -16,4 +17,6 @@
 - [Do not worry too much about European gas prices](31df1d21-159c-4c24-be0a-566c00c2d100.md) · *markets*
 - [Is CoreWeave the Silicon Valley Bank of 2026?](4fb42dd7-a72c-4e20-9e7c-cdc9d3215159.md) · *alphaville*
 - [Gilt market catches up with peers as investor worries over Budget ease](31f86452-c16a-4fbf-b393-bb5282c1cb59.md) · *markets*
+- [Britain’s budget should build on its economic resilience](8be29348-e112-462f-96eb-44a699ca61a6.md) · *ft-view*
 - [Audit regulator takes control of inquiry into Man City accounts](eb8c6c38-3362-49cb-bfd6-4e164d82966d.md) · *markets*
+- [Pensions invest £11bn in UK private markets despite challenges](98abe089-3c07-4ce3-8ba5-6b6353520c68.md) · *markets*

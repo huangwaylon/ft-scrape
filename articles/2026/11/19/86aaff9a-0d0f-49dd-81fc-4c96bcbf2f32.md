@@ -10,6 +10,8 @@ barrier: null
 word_count: "927"
 paragraphs: 27
 fetched_at: "2026-12-16T02:45:15.818Z"
+sections: ["markets"]
+source: "listing"
 ---
 
 # Gold loses its lustre for investors

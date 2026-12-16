@@ -10,6 +10,8 @@ barrier: null
 word_count: "256"
 paragraphs: 16
 fetched_at: "2026-12-16T02:59:44.466Z"
+sections: ["markets"]
+source: "listing"
 ---
 
 # Fed holds rates as inflation fears grow

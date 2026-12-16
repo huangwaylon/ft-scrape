@@ -10,6 +10,8 @@ barrier: null
 word_count: "440"
 paragraphs: 13
 fetched_at: "2026-12-16T02:47:50.903Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # UK sets up AI lab to monitor biosecurity threats

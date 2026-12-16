@@ -1,6 +1,6 @@
 # 2026-09-07
 
-21 articles · [September 2026](../README.md)
+24 articles · [September 2026](../README.md)
 
 - [ArcelorMittal faces green steel price test at flagship low-carbon plant](d6b990f3-7cd8-49b6-b310-53356ea14c90.md) · *markets*
 - [Russia’s uranium push raises concern over nuclear fuel supply](b7117775-81cc-4649-8235-1330891b2276.md) · *markets*
@@ -20,6 +20,9 @@
 - [Yen surges to six-month high as traders stay alert for signs of intervention](d86643d2-c98c-4e19-b066-c97b50819b7e.md) · *markets*
 - [US shale pioneer takes fracking to Australia’s remote gas frontier](4f3d6511-782b-4f10-9459-823a5ba7c669.md) · *markets*
 - [And the FTAV charts quiz winner is…](380e0539-c591-4b51-bfa1-91079b18de3a.md) · *alphaville*
+- [Law schools tell students to put AI away](8ddd3668-5858-45c3-b34f-a6bafc678187.md) · *technology*
 - [Oil closes in on $100 as renewed supply crunch looms](c8167dc7-f472-4846-8005-ee18b23736a8.md) · *markets*
+- [Belgian-Chinese researcher arrested over suspected theft of chip secrets](356cf253-7711-4a89-8139-5b0152824975.md) · *technology*
 - [Africa’s richest man seeks to raise $1.6bn in continent’s biggest IPO](cc750a77-fd63-40e9-be6e-99bd7c9a96a5.md) · *markets*
 - [Pricey oil is laying the groundwork for its own decline](f7f164ea-83eb-44d6-93e5-ecec8b2648d9.md) · *markets*
+- [Germany’s Merz is running out of time](63573658-c54d-44ef-87b8-cfecb1dd1f3c.md) · *ft-view*

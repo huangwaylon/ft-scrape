@@ -10,6 +10,8 @@ barrier: null
 word_count: "315"
 paragraphs: 11
 fetched_at: "2026-12-16T02:59:20.746Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # NXP in talks to buy $3bn-plus designer of camera chips for self-driving cars

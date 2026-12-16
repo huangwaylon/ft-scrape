@@ -1,12 +1,19 @@
 # 2026-05-10
 
-8 articles · [May 2026](../README.md)
+15 articles · [May 2026](../README.md)
 
+- [Women at the sharp end as AI takes over administrative roles](946650d6-f61f-4b98-8bb5-c0020c8a205f.md) · *technology*
+- [Retail investors cool on private equity as jitters spread](5150683e-08f5-4e28-b203-d460d4382512.md) · *markets*
+- [Iran war boosts Panama Canal’s revenues by up to 15%](0dd9368e-33e5-488e-a0b3-c7ad1f7953d3.md) · *markets*
+- [Buckle up: plane tickets could still get much more expensive](b9785da0-3930-4ac3-aa5a-4368b9397e40.md) · *markets*
+- [Goldman-backed Lendable plots US expansion after outpacing banks on loans](82da8449-7672-4d9c-a0c3-bccfa90b5a2c.md) · *markets*
+- [Saudi Aramco profits rise as oil price surge and pipeline offset Iran war hit](19c03559-1ed6-49bd-b2c1-98961d768f83.md) · *markets*
 - [Tank maker KNDS pushes Berlin to decide on taking stake before IPO](81f58094-c0c1-4163-b43d-e802e79de793.md) · *markets*
 - [How top Wall Street law firms became a pipeline for insider trading](35d63fa0-7175-4204-9ba8-5a0c1f10ba5a.md) · *markets*
 - [How much is the Iran war affecting US inflation?](4e7b939d-1a8e-44e6-ab06-d80f5c157194.md) · *markets*
 - [A Keynesian solution to global imbalances](193eebad-3a12-4b2f-b33e-f4bae1a752a2.md) · *markets*
 - [Qatar gas shipment clears Strait of Hormuz after Pakistan-Iran talks](2b2a9375-829c-4b4a-af98-c5e1e963c493.md) · *markets*
 - [Iran war could prompt Federal Reserve to raise rates, Pimco says](ba919246-ff50-4b8d-931c-43ee8d37795d.md) · *markets*
+- [Trump’s war has given China an economic opening](27ecd13b-c544-4304-8f76-0f2d4ed296e1.md) · *ft-view*
 - [Donald Trump says Iran’s response to peace proposal ‘unacceptable’](f66186e7-8e14-466d-b4de-114ee70c3e62.md) · *markets*
 - [UK government unit targets £99bn of investment from Australian pension funds](c372fe8d-57a6-473b-8c6e-67760b24b352.md) · *markets*

@@ -10,6 +10,8 @@ barrier: null
 word_count: "1290"
 paragraphs: 21
 fetched_at: "2026-12-16T02:46:06.596Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # The AI Shift: How can we create ‘supercooperative AI’?

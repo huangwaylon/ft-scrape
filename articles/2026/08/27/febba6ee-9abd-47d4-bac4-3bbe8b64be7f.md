@@ -10,6 +10,8 @@ barrier: null
 word_count: "768"
 paragraphs: 16
 fetched_at: "2026-12-16T02:57:14.953Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # ‘Headless software’ signals further AI-led shake-up

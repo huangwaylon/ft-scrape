@@ -10,6 +10,8 @@ barrier: null
 word_count: "228"
 paragraphs: 13
 fetched_at: "2026-12-16T02:43:16.209Z"
+sections: ["markets"]
+source: "listing"
 ---
 
 # Nvidia CEO Jensen Huang to publicly testify about spy scandal

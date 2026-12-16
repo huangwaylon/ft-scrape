@@ -10,6 +10,8 @@ barrier: null
 word_count: "503"
 paragraphs: 15
 fetched_at: "2026-12-16T02:59:50.966Z"
+sections: ["markets"]
+source: "listing"
 ---
 
 # UBS fined $125mn over lax money laundering controls

@@ -10,6 +10,8 @@ barrier: null
 word_count: "1114"
 paragraphs: 31
 fetched_at: "2026-12-16T02:54:23.898Z"
+sections: ["markets"]
+source: "listing"
 ---
 
 # Digital gold, copper and uranium: prospectors stake bets on metals-crypto fusion

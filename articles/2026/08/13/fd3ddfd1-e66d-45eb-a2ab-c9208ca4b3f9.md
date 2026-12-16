@@ -10,6 +10,8 @@ barrier: null
 word_count: "1442"
 paragraphs: 25
 fetched_at: "2026-12-16T02:58:54.128Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # The AI Shift: Has AI made it harder for Gen Z to find jobs?

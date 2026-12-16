@@ -10,6 +10,8 @@ barrier: null
 word_count: "880"
 paragraphs: 26
 fetched_at: "2026-12-16T02:46:36.122Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Apple warns ‘unprecedented’ memory chip costs will hit margins

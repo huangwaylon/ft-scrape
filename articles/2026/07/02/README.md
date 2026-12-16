@@ -1,10 +1,43 @@
 # 2026-07-02
 
-6 articles · [July 2026](../README.md)
+39 articles · [July 2026](../README.md)
 
 - [‘China’s Instagram’ targets male users as RedNote readies for IPO](bed4b1c8-6345-4a89-b356-4479783a9157.md) · *markets*
+- [Sony is first console giant to stop making physical games](c1a7b7de-2d82-469b-80d5-0f9ef0e95420.md) · *technology*
+- [Argentina angered by prospect of oil boom in Falklands](ce25f41d-49e2-42e3-956e-dab0de9301e4.md) · *markets*
+- [City on the Edge — can San Francisco’s soul survive techno-capitalism?](e9a5639c-eaad-4c24-997b-1cdf9348851d.md) · *technology*
+- [AI is helping workers sue their bosses. It may be breaking the system](f2b02e7d-c3ca-42d0-a575-ea1f62550900.md) · *technology*
+- [Digital finance could spur Eurozone integration](64dfac6c-c9c2-461e-a4c1-28281b2ff35f.md) · *markets*
+- [The stablecoin bandwagon is getting crowded](fccf725b-24fb-4bc6-8d45-369b029b4f80.md) · *markets*
+- [Battery start-ups see ‘crazy’ demand to smooth power surges in data centres](55c10ef1-1589-47b2-9fa8-a2a04f5cf316.md) · *technology*
+- [How to lift Europe out of high-tech mediocrity](07e842e2-3f37-4539-b69a-a3d778e83e0c.md) · *lex*
+- [EU weighs weaker data centre climate rules in win for Big Tech](21358a9a-b93b-443c-8a68-6fed89c8b3a6.md) · *technology*
+- [Bank of England to push ahead with plan to limit hedge fund leverage](ea2f743d-c98e-4ae8-882a-a49bce5fae08.md) · *markets*
+- [Andy Burnham’s team looks to revamp UK’s AI strategy](5f2fce3c-7ae7-48e6-9d95-5ad7f49328df.md) · *technology*
+- [OpenAI proposes handing Trump administration 5% stake](7c803eab-8e80-4431-9a87-e943bf00e00b.md) · *technology*
 - [FTAV’s further reading](f914035d-c9f1-4ec6-aa90-af14fa328868.md) · *alphaville*
 - [What are the rules on insider betting, really?](8f5cc51e-95c6-4c44-ac76-6ce57b1370dc.md) · *alphaville*
 - [Chinese energy group’s shares triple in Asia’s biggest IPO this year](a5ebd692-f63c-437f-a561-b45ceb178a3f.md) · *equities*
 - [Woah-oh, we’re halfway there](2bb1e60b-92d9-42d1-90b4-e412272b1296.md) · *unhedged*
+- [Quantum Systems weighs merger with kamikaze drone start-up Stark](e295af40-1e3a-45df-8ae3-886bffe23df9.md) · *technology*
+- [AI’s big questions for humanity and Japan’s start-up mojo](47852145-0002-4b3e-9e11-19efe98a610e.md) · *technology*
+- [Google loses appeal against record €4.1bn EU fine over Android](b2eb8225-54fd-4e6f-889e-d48fcb84faf4.md) · *technology*
+- [Forvis Mazars fined £600,000 for ‘pervasive’ audit failings](4601b4df-36e0-4d18-b04b-b69751ee5269.md) · *markets*
 - [Yet another ‘quant tremor’ strikes systematic investors](d569983b-c7dc-4783-b75d-d1e2d9f287ee.md) · *alphaville*
+- [How AI could make markets worse](348a2525-8401-44c3-ba65-46c5458127a9.md) · *technology*
+- [US energy regulator sets ultimatum for data centres](5055a170-69d9-4eb6-ad93-be953bbad263.md) · *technology*
+- [The AI Shift: How capable is AI? It depends what you’re worried about](40a8abaa-cdb1-4568-b1a6-28219696a1c0.md) · *technology*
+- [UK car finance compensation delayed as tribunal pauses scheme](43e848b0-dd0d-4db2-a32d-0e2c30a219d4.md) · *markets*
+- [Blue Owl hit by $4.7bn of redemption requests as investor exodus persists](b302a86d-f6eb-4d47-b90b-523c1c19b3fa.md) · *markets*
+- [How Donald Trump earned more than $1bn in crypto ventures](0caeeae7-8bac-4b57-a13f-a457a61cf5fe.md) · *markets*
+- [There will be no more games like Minecraft without maths](ecb19335-a6ad-4cb5-936f-5ccb23805b34.md) · *technology*
+- [Altman’s AI safety proposal: let us win, or everybody loses](5e92ffa4-c164-4fdd-8219-de08053d4076.md) · *lex*
+- [FCA criticises investment firms for unintelligible disclosure documents](18ead4af-5dfc-4a49-83e0-2e69ee28023b.md) · *markets*
+- [Spotify deletes streams of chart-topping song after suspicious Kalshi bets](2e10851c-9f47-410d-b46e-2a617118b05a.md) · *technology*
+- [Apollo struggles to sell Hispanic grocer after US immigration raids hit sales](556a939d-b080-4fc4-a799-2807c465ea29.md) · *markets*
+- [The faltering engine of Germany’s auto industry](f97cb278-be62-41b0-9d14-c8acb2d77f5f.md) · *ft-view*
+- [Sandwich chain Jersey Mike’s files for IPO as Blackstone eyes windfall](e6a97eaf-b19f-4016-827b-ae069f0ce08a.md) · *markets*
+- [Healthcare group owned by Ardian has its bank accounts seized](6673250d-3bef-4429-b092-418ab01ccb1f.md) · *markets*
+- [Halftime for the markets](84c69be1-72ff-4500-91d0-46047c9e8b95.md) · *markets*
+- [Lockheed in lead to buy naval tech group Ultra Maritime in $3.5bn deal](5599eca5-5b23-4a10-a1fb-03db2d18bc69.md) · *markets*
+- [Blackstone’s QTS ends Virginia data centre project after protests](671fbc14-9cc5-4177-932b-b96ae32cb7d3.md) · *technology*

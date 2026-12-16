@@ -1,8 +1,9 @@
 # 2026-05-05
 
-21 articles · [May 2026](../README.md)
+23 articles · [May 2026](../README.md)
 
 - [Middle East crisis day 67 as it happened: Trump says US will ‘pause’ plan to guide ships through Strait of Hormuz](2e483f6e-4ecc-4063-acac-9e2509ccda98.md) · *markets*
+- [Disney’s new CEO faces first challenge](d9fba510-a610-45ad-b202-1926f008fb45.md) · *technology*
 - [Why the Iran war might not spur a faster transition to low-carbon energy](2dc28c0c-ff06-4eea-bd19-60939c0da9bb.md) · *markets*
 - [Join FT Alphaville for drinks this Thursday from 9pm at Market Place St Paul’s](78639475-5a87-4e3b-9b6d-b58400634a4e.md) · *alphaville*
 - [FTAV’s further reading](69ef3294-d714-4a9c-8692-6d3d388f104c.md) · *alphaville*
@@ -23,3 +24,4 @@
 - [Bypassing the Strait of Hormuz](ce817c4b-f950-4a65-b182-9ab5c770e2cd.md) · *markets*
 - [Global oil reserves plunge at record pace as Middle East war strains supplies](3beeb26f-6c35-46a9-b116-42edbe6552fd.md) · *markets*
 - [Are AI stocks the new railroad bonds?](f9cad13c-0635-4a30-b286-c2713fd6ebca.md) · *markets*
+- [Apple reaches $250mn settlement over delayed ‘AI Siri’](f2c6a27e-8ed9-487c-9384-7e0f0dca3061.md) · *technology*

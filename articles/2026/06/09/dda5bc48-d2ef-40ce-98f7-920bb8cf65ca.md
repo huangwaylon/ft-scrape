@@ -10,6 +10,8 @@ barrier: null
 word_count: "374"
 paragraphs: 8
 fetched_at: "2026-12-16T03:07:34.206Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Brussels orders Meta to open WhatsApp to rival AI agents

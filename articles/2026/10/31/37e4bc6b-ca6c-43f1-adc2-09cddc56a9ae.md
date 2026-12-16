@@ -10,6 +10,8 @@ barrier: null
 word_count: "233"
 paragraphs: 15
 fetched_at: "2026-12-16T02:47:29.476Z"
+sections: ["martin-wolf"]
+source: "listing"
 ---
 
 # Martin Wolf on the US midterms: What’s the risk of political violence?

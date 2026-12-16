@@ -10,6 +10,8 @@ barrier: null
 word_count: "799"
 paragraphs: 24
 fetched_at: "2026-12-16T02:43:03.582Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Jensen Huang vows to ‘keep national security in mind’ after Washington grilling

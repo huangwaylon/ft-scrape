@@ -10,6 +10,8 @@ barrier: null
 word_count: "583"
 paragraphs: 20
 fetched_at: "2026-12-16T02:42:41.009Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Anthropic refuses to provide MPs with ‘serious’ report 

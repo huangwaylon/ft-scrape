@@ -1,8 +1,9 @@
 # 2026-09-21
 
-27 articles · [September 2026](../README.md)
+37 articles · [September 2026](../README.md)
 
 - [Nik Storonsky’s plan for Revolut: a global bank with ‘effectively zero risk’](df52a49a-ab6a-4997-a609-169e830a26fa.md) · *markets*
+- [Investors need to know you are ahead in the race to destroy humanity](780c0432-22ea-48a6-9346-4f3f3687ac1c.md) · *technology*
 - [Grant Thornton boss defends private equity ownership](3ce6132f-d2c0-4bdd-b995-628aa2da25d2.md) · *markets*
 - [Fed and BoE step up scrutiny of bank exposure to trading firms after Jane Street loss](f1d9d398-0666-44cf-96f4-390e6c3f5173.md) · *markets*
 - [Why the world’s hottest stock market is a national liability](6f0ceb7d-597d-4c83-ac8b-0fe7c8bd74f9.md) · *markets*
@@ -19,13 +20,22 @@
 - [SoftBank launches one of biggest junk bond deals to fund OpenAI bet](4e7004b7-d262-40c8-b979-fdf7f237adda.md) · *markets*
 - [Meta leads tech rally as oil prices fall](18f9e0ac-b7d9-4648-803f-3e894990c626.md) · *markets*
 - [Digital euro makes debut in wholesale financial markets](9f57e612-1068-43ab-889a-febad1602c4a.md) · *markets*
+- [How TikTok creators are cashing in on the Lindsay Clancy murder trial](1053717b-be89-4044-bf43-59603247dd3f.md) · *technology*
 - [Donald Trump presses Volodymyr Zelenskyy to stop hitting Russian refineries](adb80fa3-b54a-4b3d-8ed2-0ebe55a5e05e.md) · *markets*
+- [Meta gives union access to recruit UK staff for first time](f9ddd64e-1656-4a15-a67a-f68087cefa79.md) · *technology*
 - [Saudi wealth fund presses LIV Golf’s saviour to prove its commitment to tour](b0125efa-396b-4650-be90-a8a5a7fc51e6.md) · *markets*
+- [There’s room in space for more than just Elon Musk](b605dc28-567d-4d8e-8489-0be69aef0e45.md) · *lex*
 - [And the charts quiz winner is . . .](36175b45-b177-448c-95d0-3221d539ab89.md) · *alphaville*
+- [Stop asking AI CEOs what society needs](adbbbf54-330a-47f8-9d4f-d808cc030d96.md) · *technology*
 - [Where are the biggest market risks? You asked, Katie Martin and Robert Armstrong answered](79976fed-30c3-46e7-ba90-59e0633575d5.md) · *markets*
+- [Federal Reserve will need to be ‘aggressive’ on inflation, says top official](e173bec6-352b-4b51-b3a4-382a9229bc86.md) · *technology*
 - [US data centres ‘are short six NYCs of electricity’](f29de45a-3d32-4d9f-90cd-615f7466c1de.md) · *alphaville*
+- [Novo’s prospects beyond weight-loss drugs look surprisingly lean](c586a8c2-4772-4a90-85a5-5ca879a32442.md) · *lex*
+- [OpenAI joins call for US-led global AI standards](4e502288-b611-4193-acdb-46ef34b1e3b0.md) · *technology*
+- [Merz’s last chance to reform Germany](f0b37ddf-3a4f-4631-b664-887b0cdd281c.md) · *ft-view*
 - [‘Stop the bleeding’: top Republicans tell Donald Trump to ban US diesel exports ahead of midterms](319c7b67-b585-407e-a0da-6e23b1612180.md) · *markets*
 - [Kremlin-backed forgery scheme moved $6.9bn through global banks](3848a4ad-1426-4352-ba86-ef1279c4ffd1.md) · *markets*
 - [World’s biggest derivatives exchange finally set for $46bn market debut](23da023b-8be8-433d-9b11-49bc825076c9.md) · *markets*
 - [France calls on EU to take immediate action to lower energy prices](07c05f00-5c05-4b6d-837b-17118b266ecd.md) · *markets*
+- [Burnham to call for global effort to control threats posed by AI](697c5196-3aa4-4c59-bad9-a455bcc1858f.md) · *technology*
 - [SoftBank’s $50bn data centre group slows IPO](4a80f076-d1bb-4492-a854-0833d981d5f4.md) · *markets*

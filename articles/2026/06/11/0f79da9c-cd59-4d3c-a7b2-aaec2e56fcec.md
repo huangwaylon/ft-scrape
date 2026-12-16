@@ -10,6 +10,8 @@ barrier: null
 word_count: "653"
 paragraphs: 19
 fetched_at: "2026-12-16T03:07:19.170Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Four in five UK boards discussing which decisions should be led by AI

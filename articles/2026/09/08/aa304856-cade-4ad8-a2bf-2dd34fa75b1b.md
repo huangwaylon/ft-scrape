@@ -10,6 +10,8 @@ barrier: null
 word_count: "983"
 paragraphs: 32
 fetched_at: "2026-12-16T02:54:45.264Z"
+sections: ["markets"]
+source: "listing"
 ---
 
 # Anthropic and OpenAI bankers push for top-tier credit ratings post-IPO

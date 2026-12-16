@@ -10,6 +10,8 @@ barrier: null
 word_count: "461"
 paragraphs: 7
 fetched_at: "2026-12-16T03:10:02.342Z"
+sections: ["lex"]
+source: "listing"
 ---
 
 # Estée Lauder — Puig mix-and-match would be hard to absorb

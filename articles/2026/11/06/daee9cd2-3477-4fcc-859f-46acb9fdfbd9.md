@@ -10,6 +10,8 @@ barrier: null
 word_count: "529"
 paragraphs: 16
 fetched_at: "2026-12-16T02:46:10.536Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Ex-OpenAI employee accused of spying pleads not guilty

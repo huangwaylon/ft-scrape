@@ -10,6 +10,8 @@ barrier: null
 word_count: "653"
 paragraphs: 7
 fetched_at: "2026-12-16T02:58:00.377Z"
+sections: ["ft-view"]
+source: "listing"
 ---
 
 # Why Homer will outlast us all

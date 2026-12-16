@@ -10,6 +10,8 @@ barrier: null
 word_count: "716"
 paragraphs: 23
 fetched_at: "2026-12-16T03:10:31.754Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Supermicro drops 33% after co-founder charged with smuggling Nvidia chips to China

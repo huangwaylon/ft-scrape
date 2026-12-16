@@ -1,6 +1,6 @@
 # 2026-03-13
 
-19 articles · [March 2026](../README.md)
+20 articles · [March 2026](../README.md)
 
 - [Carlyle overhauls European private equity team after poor performance](247da046-afbe-4c3c-9ef3-02073cc61dd2.md) · *markets*
 - [Five-minute bets are the new craze sweeping crypto markets](af1f4bba-f129-499d-96b6-d85d30083df5.md) · *markets*
@@ -14,6 +14,7 @@
 - [Gulf oil shock deepens crisis for Asia’s petrochemicals industry](cb21c436-3bcc-4211-8f92-8041e5a1c698.md) · *markets*
 - [FTAV’s Friday charts quiz](1528f565-55d5-41ec-abdd-1c3ebbc66bdd.md) · *alphaville*
 - [Hong Kong plans to ‘name and shame’ lawyers and auditors for sloppy IPO work](ba5aa21f-19ec-446b-be25-c291e7c20a1c.md) · *markets*
+- [Are markets heading for a shock? You asked, Katie Martin answered](4cede290-e742-44d7-ac4d-9f3eb24d5d90.md) · *markets*
 - [Cancelling the UK national debt, £1.7mn at a time](da00909d-cec6-4c82-b2b6-ef18fffbc4c3.md) · *alphaville*
 - [King Charles’s green Davos in a Tudor palace](6241e8cb-f5e1-4d08-b722-7d75b3991f6f.md) · *markets*
 - [France and Italy open talks with Iran in hope of securing safe Hormuz passage](96b8e0a4-9ecb-4e07-a96d-7debcfe3bfa6.md) · *markets*

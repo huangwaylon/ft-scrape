@@ -10,6 +10,8 @@ barrier: null
 word_count: "786"
 paragraphs: 15
 fetched_at: "2026-12-16T02:58:22.254Z"
+sections: ["markets"]
+source: "listing"
 ---
 
 # Welcome to the age of the Profit Dollar

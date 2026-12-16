@@ -1,9 +1,13 @@
 # 2026-11-19
 
-15 articles · [November 2026](../README.md)
+19 articles · [November 2026](../README.md)
 
+- [City firms told to tighten cyber defences as AI exposes vulnerabilities](7cd81085-95d0-4511-b640-300a2c8791ff.md) · *markets*
+- [What a new US social contract with tech could look like](4a1c18f2-697f-43f1-a708-f0d305922d75.md) · *technology*
+- [Gold loses its lustre for investors](86aaff9a-0d0f-49dd-81fc-4c96bcbf2f32.md) · *markets*
 - [Anthropic retail investors face squeeze in blockbuster IPO](38c122d6-b533-4595-9554-3852c52e580f.md) · *equities*
 - [Whey too much cheese](6b33cab8-69d4-48c3-9948-1d9777be9be8.md) · *alphaville*
+- [Brussels failing to deliver on competitiveness, says Booking.com chief](31447aee-2e10-4170-8792-bd7d60d5bc40.md) · *markets*
 - [FTAV’s further reading](34df1c60-21ea-4589-8ae3-5d85c9a060f0.md) · *alphaville*
 - [Anthropic revenue target: $600bn, soonish](ea8434c7-59d9-42cf-afd4-97cf42544c59.md) · *unhedged*
 - [Anthropic debut as it happened: Shares in Claude maker close 17% higher after record IPO, US stocks end 2% lower](7a6b211d-c73b-4953-97ee-ed92dab8ee07.md) · *markets*

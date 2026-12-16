@@ -10,6 +10,8 @@ barrier: null
 word_count: "565"
 paragraphs: 18
 fetched_at: "2026-12-16T03:06:15.569Z"
+sections: ["markets"]
+source: "listing"
 ---
 
 # Warburg Pincus and KKR tap buyers for UK broadband businesses 

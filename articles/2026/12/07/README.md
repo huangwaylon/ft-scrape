@@ -1,15 +1,46 @@
 # 2026-12-07
 
-11 articles · [December 2026](../README.md)
+42 articles · [December 2026](../README.md)
 
 - [Wall Street begins 23-hour trading](091cb611-555f-4ff0-b295-cfec7b645651.md) · *equities*
 - [How much will food contribute to higher inflation in 2027?](4eca5c9c-fcc7-44c1-ae9d-8d8db8cb179b.md) · *markets*
 - [Gadi Eisenkot says he’s formed a new Israeli government](9cf34871-3b7b-448b-a044-91ad3858f542.md) · *markets*
+- [AI breaks new ground in world of mining](629c6fa6-1a4b-4bce-a7bd-680f0094156a.md) · *technology*
+- [Europe’s carmakers in AI face off with Chinese](57d4a85d-7438-4264-bef8-76f1f81ae5e5.md) · *technology*
+- [Can AI transform the railways?](ebdc6568-daed-4529-a297-d5a9938970ab.md) · *technology*
+- [The digital copper: AI joins fight against crime](07fa0e7b-6a5a-49bb-9565-c61c8c046567.md) · *technology*
 - [Russia’s A7 payments group met senior Ghanaians over gold-for-oil deal](c6cc10a7-b5c6-40ed-ab3d-a83438241730.md) · *markets*
+- [Hospitals weigh the side effects of AI adoption](bbf248ce-bf89-4242-b67f-9ff09f9eb90a.md) · *technology*
+- [Will AI kill the fine art of bank dealmaking?](5bfeb0af-cdc2-40d8-8c0f-72a7ccfb6ddf.md) · *technology*
+- [The bond yield that rules the world](1d222396-7af9-45f5-a2b7-92e50b906f67.md) · *markets*
+- [Asset managers revamp their websites to lure AI agents](f2fb16c9-1f39-48ca-966e-923d6db479e1.md) · *markets*
+- [How Blackstone became Big Pharma’s banker](4e725da6-c730-402a-bd89-bf7327fc5954.md) · *markets*
+- [UK will finally scrap paper shares next year in digital transformation](3af02ff4-2e0f-4468-8686-d31a0c927d39.md) · *markets*
+- [The case for collective defined contribution pension schemes](f013fe97-75a8-4c54-a602-dff90ba95ab4.md) · *markets*
+- [US private equity group Clearlake to sell stake to Hunter Point Capital](686d7255-7ffd-4e83-b1af-cce3c80dac2f.md) · *markets*
+- [Cyber attack derails Japan’s biggest IPO this year](0e9a2473-a814-4c82-8099-1a7838484300.md) · *technology*
 - [The limits to Strategy’s radical transparency](5ff0270f-81bd-4644-8771-d7b1c0417c61.md) · *alphaville*
 - [FTAV’s further reading](91fc810a-80fa-4e8d-af75-ccc07eadbf32.md) · *alphaville*
 - [The real bad news is wages, not payrolls](ff557d31-9771-42ee-84bf-537e103ec800.md) · *unhedged*
+- [US insurer Brighthouse walks away from $4.1bn sale](ae66c6ae-be07-4620-ad56-aa1618091e99.md) · *markets*
 - [Nvidia shares fall 6% after delay to quarterly report](54af2c26-88e7-4e4a-8371-a02648bab32a.md) · *equities*
+- [Amazon backs founder Jeff Bezos’s Blue Origin at $140bn valuation](5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3.md) · *technology*
+- [Tesla and SpaceX end talks over blockbuster merger](28e30186-b30d-43b6-bb07-c03611ba39b2.md) · *technology*
+- [How US-China rivalry makes AI more dangerous](106d0898-d734-4ece-973d-621cdd721324.md) · *technology*
 - [The small group flashing a big warning for the UK economy](39a01fe0-060e-45ef-8013-9dbcae2070ae.md) · *lex*
+- [Ballooning AI debt could crowd out weak government borrowers, BIS warns](c68998ea-adac-4f47-9fc3-a1593f0778af.md) · *markets*
+- [AI encryption warnings prompt ‘panic and confusion’ in corporate America](28094d29-b65b-4a39-8c40-30ad0b4390ce.md) · *technology*
+- [Crypto companies accelerate plans to tackle AI security threat](41f99224-273b-444b-9823-3da7eee1bc1b.md) · *markets*
+- [Risks ahead in 2027](ec56949f-7365-47e0-bb84-e0f80b5d26d4.md) · *markets*
+- [Glencore boss says case for Rio Tinto mega-merger ‘hasn’t changed’](3fc10956-d09c-4292-a029-633850b6dcad.md) · *markets*
 - [SpaceX-Tesla mega-merger is still more ‘when’ than ‘if’](a9adb1f6-8132-4cad-becc-1da291374177.md) · *lex*
+- [AI could break Nato’s encryption sooner than feared, chief warns](0835c509-4463-4243-8a7c-4fa95bb553a7.md) · *technology*
+- [Next ECB president vows to ‘act decisively’ in event of bond market turmoil](589c8baf-7859-42d5-bc22-a96b5ee6a461.md) · *markets*
+- [Lula needs to do much more to save the Brazilian Amazon](8ab3d901-fc07-4932-beac-461e5328a607.md) · *markets*
 - [And the FTAV charts quiz winner isn’t…](0837230a-8f8b-43de-ba6c-32244907fd2b.md) · *alphaville*
+- [What happens if AI cracks encryption? You asked, we answered](608e1729-05e2-4d06-aa8c-43ff3c371557.md) · *technology*
+- [Reducing friction isn’t always a good idea](8daaf8d4-dd1a-4c1f-afe8-43080cb75f6f.md) · *technology*
+- [The BBC needs a sustainable financial future](e1e12d8c-a36a-4099-827c-e82fe703abec.md) · *ft-view*
+- [Tories promise stamp duty cut on shares and Isa shake-up](1aa9c0a7-a336-4332-8661-b290ff6da497.md) · *markets*
+- [The City must be freed to function](0f2d8ad1-d32e-43dc-a91d-e8649768edce.md) · *markets*
+- [UK social media ban for under-16s due to begin in May](b1292c0a-b98a-477c-b8b7-45fbc74c1cfa.md) · *technology*

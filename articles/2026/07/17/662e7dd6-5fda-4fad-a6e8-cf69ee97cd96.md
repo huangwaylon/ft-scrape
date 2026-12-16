@@ -10,6 +10,8 @@ barrier: null
 word_count: "240"
 paragraphs: 6
 fetched_at: "2026-12-16T03:02:09.749Z"
+sections: ["markets"]
+source: "listing"
 ---
 
 # Directors’ Deals: Middle East conflict casts shadow over Energean

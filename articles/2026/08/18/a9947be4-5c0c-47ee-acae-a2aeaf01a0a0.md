@@ -10,6 +10,8 @@ barrier: null
 word_count: "2334"
 paragraphs: 75
 fetched_at: "2026-12-16T02:57:40.961Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # AI hasn’t gone rogue. It’s worse than that

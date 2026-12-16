@@ -10,6 +10,8 @@ barrier: null
 word_count: "654"
 paragraphs: 20
 fetched_at: "2026-12-16T03:03:39.929Z"
+sections: ["markets"]
+source: "listing"
 ---
 
 # ‘Kill switches’ could be needed for AI-powered trading, BoE official says

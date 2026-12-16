@@ -10,6 +10,8 @@ barrier: null
 word_count: "545"
 paragraphs: 17
 fetched_at: "2026-12-16T02:47:13.261Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Uber picks up pace in robotaxi race 

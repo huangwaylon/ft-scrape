@@ -10,6 +10,8 @@ barrier: null
 word_count: "1232"
 paragraphs: 30
 fetched_at: "2026-12-16T02:56:13.128Z"
+sections: ["markets"]
+source: "listing"
 ---
 
 # Why the US and Iran keep escalating

@@ -10,6 +10,8 @@ barrier: null
 word_count: "459"
 paragraphs: 15
 fetched_at: "2026-12-16T03:03:38.960Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Defence groups strike $8bn of maritime tech deals

@@ -10,6 +10,8 @@ barrier: null
 word_count: "618"
 paragraphs: 22
 fetched_at: "2026-12-16T03:05:55.090Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Corporate climate plans arbiter draws critics on new ‘net zero’ rule book

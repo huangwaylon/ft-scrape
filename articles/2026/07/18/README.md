@@ -1,9 +1,13 @@
 # 2026-07-18
 
-6 articles · [July 2026](../README.md)
+10 articles · [July 2026](../README.md)
 
 - [The next crash: why this time might not be different](de2978b0-481c-4af5-9e77-9e34650fb20f.md) · *equities*
+- [‘Gullible and ridiculous’: Dave Eggers on why no one will read AI novels](1c833e7b-3cba-4b87-8b45-33d6c2bd468e.md) · *technology*
+- [Ageism: the silent but deadly threat to your retirement](b4bc3868-7684-4b36-a0e0-a5bf2b606162.md) · *technology*
 - [How long until there is a US markets reckoning over Trump’s damage?](fcbd9074-8870-4f04-b0a6-0c22a2aca70e.md) · *equities*
+- [Data errors mar UK regulator’s new short selling disclosure rules](e34cbb4d-1c40-4e71-9ef2-31b44331d642.md) · *markets*
+- [How Tour de France can fix its penny-farthing-shaped pay problem](ae6c5456-3b02-4995-b4b4-e4693460d931.md) · *lex*
 - [Asia AI bets power record equities run for Wall Street banks](2dc8d54c-89b7-4e57-bd43-084d9edf01a4.md) · *equities*
 - [The London IPO market isn’t as bad as it looks](0ac9aa5c-2807-49fc-9d7d-679b27cf3337.md) · *equities*
 - [Chart of the Week: Chips are nearly five times as volatile as the broader market](bcb38f82-d552-4d8d-af1f-87a8f06ec861.md) · *unhedged*

@@ -1,19 +1,41 @@
 # 2026-11-05
 
-15 articles · [November 2026](../README.md)
+37 articles · [November 2026](../README.md)
 
 - [China’s critical minerals dominance leaves UK ‘dangerously exposed’, MPs warn](9d1f6829-6385-491e-8561-2afd02489190.md) · *markets*
 - [Copper is booming but not everyone is striking gold](6c4d1285-535d-4e86-895b-afddd1d15491.md) · *markets*
+- [China blocks SoftBank’s $5.4bn takeover of ABB’s robotics division](f10c3e24-45e4-47ff-bde2-24a8de90aec4.md) · *technology*
 - [Asian tech stocks slide on post-midterm AI fears](21755495-c68a-45a9-90d8-64f698cd1952.md) · *equities*
+- [How will the Democrats’ sweep shape policy and markets?](d0f7a709-3c57-4cd4-8467-4516a58d9749.md) · *markets*
 - [Morning in America, twilight in the markets](d21e2a87-191b-447d-b81b-edcf7bc2f007.md) · *equities*
+- [A&O Shearman invests $1.1bn in AI](b832654a-79d1-4db0-9de8-d1a65251539d.md) · *technology*
+- [Russia deepened Iran support with missile launcher deal](19ec7782-9f22-4101-ba55-da88860310bc.md) · *technology*
+- [Thieves revealed how feeble my digital defences were](5a7fe0b8-07f0-4c29-b19a-1480b1978778.md) · *technology*
+- [Microsoft rejects multibillion-dollar AI deal with UK’s Nscale](668e6ef8-88a1-4bef-8664-8f495baf09f8.md) · *technology*
+- [Wall Street after the anti-Trump tsunami](1ec65f1e-fa8e-4e47-8b9e-612be738a900.md) · *technology*
 - [European rates go electric!](683ac0a1-3141-4e40-8e21-f786749e3184.md) · *alphaville*
 - [FTAV’s further reading](4c51eb96-50ce-4eed-b1c8-b2c46e4a4f37.md) · *alphaville*
 - [Markets surf the blue wave](04094401-1966-4bc1-8aa7-b91ea8bf680c.md) · *unhedged*
+- [China’s ‘swarm’ strategy for the space race](9f5f8b20-8e6c-4332-a137-3193a2137d85.md) · *technology*
+- [Taiwan’s chipmakers shine brightest in living memory](55cfdc9f-e465-4969-b8a5-f0cc52f43550.md) · *technology*
+- [Sony profits supercharged by new Spider-Man movie](d72fad65-f3dd-4a32-a9fb-4792d9a99bb6.md) · *technology*
+- [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](290cf85b-6d95-4c79-af9b-e2a3d79072f6.md) · *markets*
 - [European stocks overtake Wall Street following Democratic sweep](1ca182d6-8d16-4ddb-98fb-cf933b4c3073.md) · *equities*
+- [Democratic landslide raises big questions for US energy policy](bdf4430c-5514-433a-ba04-67b0f9cf0de9.md) · *markets*
+- [German government close to buying half of tank maker KNDS](198d3d9d-b7d4-4c3a-884e-ad7b4e359dfa.md) · *markets*
+- [Battle-tested European drone maker takes step towards €7bn IPO](58106ce0-31ec-4814-b1b4-bba34778e9e7.md) · *markets*
+- [Consultancies show that graduates can actually benefit from the rise of AI](fce32d1c-cff0-4c32-95ed-bdca21e8cda5.md) · *lex*
+- [French bank Crédit Mutuel Arkéa seeks to recover funds after €100mn hack](3f6ef089-f478-4d00-a080-21a88ffd721b.md) · *markets*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](7c6ceb4f-d7b1-49ec-9047-0e2e4cd2615c.md) · *equities*
 - [‘This time feels different’](58e795a0-af3e-4d49-85b8-d075bde1e358.md) · *alphaville*
+- [Top private equity dealmaker to quit UK for Greece](6f36556a-01e4-4767-b75d-806cee8e2a06.md) · *markets*
 - [So, about that Anthropic IPO . . .](2fbd60ee-060a-4957-b9c5-3b5a0ce88e1a.md) · *alphaville*
+- [Farewell to ‘SI’, an initialism gone before its time](a66657a8-c77a-4e67-b392-10d0904f31b6.md) · *lex*
 - [Monzo explores fundraising at £7.5bn valuation as private equity talks stall](6553ec40-00a8-4832-8ca5-c528b9da224a.md) · *markets*
+- [The UK-EU reset is a deal worth doing](ec6394d5-b4fb-4bf4-b231-300da1cd9bfb.md) · *ft-view*
+- [UK prepares to extend Palantir’s NHS contract as it draws up plans for potential replacement](bd35cc23-9c24-4ac5-8754-76ed8dd0c264.md) · *technology*
+- [Tech leaders need an urgent rethink of their political strategy](6b64ea5b-48c3-474f-944b-845163db9b40.md) · *technology*
 - [Hedge fund Walleye hands back capital as it slims down equity business](fb02c333-a439-4acd-b0b6-e50633ce863e.md) · *equities*
+- [Will Democrats stall the AI boom?](5dedb9bf-bd12-4956-b2b7-ce968e1e1371.md) · *technology*
 - [Wall Street sheds $3.2tn as Democratic midterm sweep triggers brutal AI rout](3d079b3d-580d-400b-bf9c-56af6a08f60f.md) · *equities*
 - [Taking stock of tumbling stocks](77afb479-14ce-4ede-80a6-cc10eb5d9ef4.md) · *equities*

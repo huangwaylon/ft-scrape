@@ -10,6 +10,8 @@ barrier: null
 word_count: "539"
 paragraphs: 18
 fetched_at: "2026-12-16T03:08:45.368Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Spotify chief defends AI-generated music

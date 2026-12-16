@@ -10,6 +10,8 @@ barrier: null
 word_count: "294"
 paragraphs: 15
 fetched_at: "2026-12-16T03:03:53.555Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # AI wakes up the sleepy US power sector

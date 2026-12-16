@@ -1,7 +1,8 @@
 # 2026-05-22
 
-16 articles · [May 2026](../README.md)
+26 articles · [May 2026](../README.md)
 
+- [Global buyout funds to exit China’s data centres with final $1bn deal](c6ded5c6-6343-4e9b-a170-7232ab28f63e.md) · *markets*
 - [Blockbuster IPOs to take Wall Street by storm](41d65ac2-c2b7-440e-8abd-a336ad035e4c.md) · *markets*
 - [Sir Ben Ainslie: ‘Sailing’s going primetime’](ba190a4f-4568-4a58-91b6-05ac466d14ec.md) · *markets*
 - [Crypto industry braces for quantum computing threat](99c1c1e7-1a1c-479c-9fc8-e21aea5c3f0e.md) · *markets*
@@ -17,4 +18,13 @@
 - [Carson Block: ‘Maybe the dumb money is the smart money’](58919bd7-37f6-40fd-a63a-efde27d253ed.md) · *unhedged*
 - [Rachel Reeves would like you to order off the kids’ menu](074bbce7-7527-4b38-b836-b336e5c5622a.md) · *alphaville*
 - [FTAV’s Friday charts quiz](c7ae436b-15ec-4261-9556-26512baf16d6.md) · *alphaville*
+- [Gilt relief rally sends yields to biggest weekly drop since 2023](7131f9e0-46b5-4a31-90f2-277ee2337f09.md) · *markets*
 - [China cracks down on illegal cross-border securities trading](c6b15d3a-a4b6-42c4-8804-84d5efe4b81f.md) · *equities*
+- [CVC consortium launches €10.9bn offer for Italian drugmaker Recordati](b16a0afe-d017-465e-94a3-c20e449d82b1.md) · *markets*
+- [If you think you understand bonds, you don’t](e7258e06-7be0-4578-80d1-994f27ba3c2b.md) · *markets*
+- [A gargantuan energy deal for the AI age](d70509da-493c-4648-921f-8a8a9a98395c.md) · *markets*
+- [How the British army simulated World War 3 in Charing Cross Tube station](53b33c4f-7e1e-496e-8f6b-e363aa1ba759.md) · *technology*
+- [The boutique bank that eschews blockbuster bragging rights](d8f5a076-a87c-4427-a043-24387e1170a2.md) · *markets*
+- [BrewDog co-founder to attempt comeback with ‘Second Best’ beer brand](cc479c63-1734-4411-b68f-680b6f3c31ab.md) · *markets*
+- [The risks to the legacy of Barney Frank](0a69e869-11ba-429d-94be-2801ec5133d4.md) · *markets*
+- [Trump administration to make foreigners leave US to apply for green cards](5d4c3de6-07d9-436e-8822-2dbafd10774a.md) · *technology*

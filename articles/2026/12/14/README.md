@@ -1,19 +1,25 @@
 # 2026-12-14
 
-35 articles · [December 2026](../README.md)
+41 articles · [December 2026](../README.md)
 
 - [Britain’s military capabilities will hit a low point next year, says defence chief](030c23f5-0a5e-46db-85ee-fc7304444635.md)
+- [BP brings down curtain on six decades in North Sea with $3.6bn asset sale](92d091a1-c303-4506-a122-774a6aeb3b4c.md) · *markets*
 - [Help, our AI agents want to unionise.](db0d70eb-e180-4460-89ff-5ece9555c6fb.md) · *opinion*
 - [US stocks sink as ‘Santa rally’ fades](aa064e99-6c4b-4173-bdac-d3c1f9fa7070.md) · *equities*
 - [The people who really write the rules on AI](57b389d7-7037-46c9-9c7d-f4fc1eeed99e.md)
 - [US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks](4349e327-add7-47de-bdfe-8de83ab09af1.md) · *home*
+- [Most UK utilities yet to start critical cyber defence work](46b416bf-d005-4b75-82b4-b4402f62abb1.md) · *technology*
 - [SoftBank bet the house on AI. Now its gamble is under threat](9a22fea9-e9da-4a3e-b09e-592d91b2d919.md)
 - [China keeps disappointing even the pessimists](aa930e3b-a67f-4e36-8bf4-41514d1b7e58.md)
+- [Pipeline politics weigh on Mark Carney’s plans for Canada’s oil sands](4edce59e-7db6-45f3-80a6-0fde6a2d6e68.md) · *markets*
 - [Hyperscaler valuations are not OK](3e9d5554-0c97-4af5-99f5-a051fc6078ff.md)
+- [How rating agencies raised grades](bec17da3-9c66-4251-a1e6-48d1f7f8e517.md) · *markets*
 - [Australia’s biggest retailer takes $117mn sales hit from cyber attacks](82fca8ee-ecdf-4170-a78f-896cda73e5d0.md) · *technology*
 - [Key Nvidia China partner cuts financing for chip purchases](d465f39d-13d1-492d-8e24-7030dde260b0.md) · *technology*
 - [Markets are not scared enough](3bac88d9-d504-4993-a8c6-8f86d4f58540.md) · *unhedged*
 - [Russian spies attacked UK energy sector this summer, says Burnham](f9807439-ae99-4d63-9994-a32091a36a31.md) · *technology*
+- [Watchdog warns private equity not to interfere in auditors’ work](09dad2bf-b8bb-4bd9-b1bb-cd2f5d6a3079.md) · *markets*
+- [Rio Tinto raises $7bn to turbocharge copper investment](ae7c9005-435a-445a-8f85-6f9682b3294c.md) · *markets*
 - [The world’s best bar is now in Hong Kong](ad6944ab-31c7-444e-8236-b2ae1d65eddc.md) · *opinion*
 - [AJ Bell hit by cyber attack](36fb060d-0837-4387-87a8-8ddd108de413.md) · *technology*
 - [In praise of pointless diplomacy](89664f1a-4c2b-4f86-afa9-efd787585ddb.md) · *opinion*

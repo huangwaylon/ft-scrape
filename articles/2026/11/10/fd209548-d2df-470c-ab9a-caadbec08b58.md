@@ -10,6 +10,8 @@ barrier: null
 word_count: "598"
 paragraphs: 16
 fetched_at: "2026-12-16T02:46:27.405Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Goldman Sachs expects Anthropic revenue to exceed $600bn by 2030

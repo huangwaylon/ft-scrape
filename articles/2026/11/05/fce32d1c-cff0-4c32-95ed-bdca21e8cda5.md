@@ -10,6 +10,8 @@ barrier: null
 word_count: "433"
 paragraphs: 8
 fetched_at: "2026-12-16T02:46:19.843Z"
+sections: ["lex"]
+source: "listing"
 ---
 
 # Consultancies show that graduates can actually benefit from the rise of AI 

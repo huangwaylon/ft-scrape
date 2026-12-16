@@ -10,6 +10,8 @@ barrier: null
 word_count: "791"
 paragraphs: 28
 fetched_at: "2026-12-16T02:56:53.567Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # UK energy companies on alert after ‘Iran-linked hackers’ shut down ‘peaker’ plant

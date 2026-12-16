@@ -1,6 +1,6 @@
 # 2026-03-24
 
-27 articles · [March 2026](../README.md)
+28 articles · [March 2026](../README.md)
 
 - [Indian markets face gloomy prospects even after Iran war ends](5fdd2b3a-9a7c-4559-88da-9b283fe6bb63.md) · *markets*
 - [After the endgame, a levelling down](532bab13-3617-4973-9153-28b2fd74b9af.md) · *alphaville*
@@ -27,5 +27,6 @@
 - [Indian cricket team Royal Challengers Bengaluru sold for $1.8bn](3fd64da8-821b-4a52-82f0-9a5bb563c3c9.md) · *markets*
 - [Vets and their private equity owners get a light ride from British competition watchdog](afb543af-a06e-4781-93e4-1f4745519f00.md) · *markets*
 - [Anglican clergy pension fund to vote against directors at NatWest, Santander and HSBC](4e400d11-8654-4da3-bcfa-ec4ae6750bdb.md) · *markets*
+- [Jefferies’ M&A possibility brings forward moment of reckoning](db2df93b-85e4-4598-8a0b-84fbc30dd438.md) · *lex*
 - [Why are markets listening to Trump?](2612d909-b013-4fe3-b0c3-e698196b8666.md) · *markets*
 - [Charting the OpenAI ‘ecosystem’](c26d916c-ca1a-4fbe-9b17-6f94d14f222a.md) · *alphaville*

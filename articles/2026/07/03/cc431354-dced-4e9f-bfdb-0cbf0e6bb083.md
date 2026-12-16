@@ -10,6 +10,8 @@ barrier: null
 word_count: "471"
 paragraphs: 9
 fetched_at: "2026-12-16T03:03:15.026Z"
+sections: ["lex"]
+source: "listing"
 ---
 
 # Adidas is outplaying Nike in the global sportswear competition

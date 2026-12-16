@@ -10,6 +10,8 @@ barrier: null
 word_count: "875"
 paragraphs: 24
 fetched_at: "2026-12-16T03:04:01.265Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Apple seeks to buy memory chips from blacklisted Chinese company

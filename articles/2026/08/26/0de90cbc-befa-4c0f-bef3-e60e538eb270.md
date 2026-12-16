@@ -10,6 +10,8 @@ barrier: null
 word_count: "218"
 paragraphs: 13
 fetched_at: "2026-12-16T02:56:44.783Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # The risks of investing $7tn in AI data centres

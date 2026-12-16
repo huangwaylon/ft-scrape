@@ -10,6 +10,8 @@ barrier: null
 word_count: "685"
 paragraphs: 20
 fetched_at: "2026-12-16T02:59:48.540Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Chinese space industry’s ‘stunning growth’ alarms US security experts

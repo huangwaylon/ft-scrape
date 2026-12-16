@@ -1,13 +1,21 @@
 # 2026-05-15
 
-28 articles · [May 2026](../README.md)
+39 articles · [May 2026](../README.md)
 
 - [Hong Kong listings boom sparks legal hiring spree](57213611-8331-41e6-bf66-7c5cf22c9e75.md) · *markets*
+- [Japanese text opens new legal tech chapter](8357fdf3-7131-4be8-aeb5-be5a25eeddb7.md) · *technology*
 - [Fallout from China housing slowdown grinds on in offshore courts](38df2dfe-0204-43a0-a232-92775ad3097c.md) · *markets*
+- [Australian law firms are taking a lead on navigating best use of AI](63e1f03f-9b98-4c02-a268-08e6713bd561.md) · *technology*
 - [Is it time to worry about India’s foreign exchange reserves?](a665b727-4a08-4ee3-8c0f-a67055e52a1b.md) · *markets*
 - [Obscure Japanese stock measure widens on global hunt for AI winners](f9bffe4e-30ca-44a5-ab2f-0ed85fbf00a7.md) · *markets*
+- [Brands think smarter on luxury wearable tech](02446e31-e51c-4a19-816f-a46947d45bd1.md) · *technology*
+- [McKinsey cuts partner cash share in post-AI pay revamp](07a10974-bdfd-4f31-9aff-9e284c8f8de8.md) · *technology*
 - [Why the oil futures curve is not a crystal ball](07b8ad0d-86d3-4874-a264-17c34ea3b036.md) · *markets*
+- [Saudi Arabia curbs complaints about jobs for foreigners](0fe4a1e7-cba8-4740-9891-523f34ad6392.md) · *technology*
+- [Euan Blair’s Multiverse hits $2.1bn valuation in AI workforce training push](ec5764f0-b783-48ac-9f16-a0ecb9da9636.md) · *technology*
+- [Britain’s debt cage](681c033e-de48-4edc-9214-339fde583c9a.md) · *markets*
 - [SpaceX IPO set to ensure Elon Musk cannot be fired](00382ab9-3dfe-468c-8966-853cd787dd43.md) · *markets*
+- [Why Warsh wants the Fed to keep quiet](216c5568-9900-4b69-b4ad-479d860ec225.md) · *gillian-tett*
 - [Abu Dhabi backs $13bn US gas plant as Middle East supplies falter](febf8069-df7c-44b3-9313-ffda3c00812a.md) · *markets*
 - [Big Tech goes beyond Wall Street for huge AI borrowing](d137f1a1-4188-4784-b274-f53082d27aa8.md) · *markets*
 - [The soft-on-crime era on Wall Street](14512dcb-3c30-4d40-be7e-05527fb7551b.md) · *markets*
@@ -16,7 +24,9 @@
 - [FTAV’s further reading](39e412d7-b58a-4967-8ba5-cb12d5e2d3b7.md) · *alphaville*
 - [The great global bond freakout](23e79562-6383-4ec1-ade6-c4285ebb062e.md) · *unhedged*
 - [Gilts fall as traders brace for Andy Burnham to challenge Keir Starmer](d9a66be6-fa98-43d0-badc-b23a13cc7525.md) · *markets*
+- [Chasing Utopia review — former Google exec warns against AI in measured documentary](6999a9cc-3669-467b-92d8-a3ee999968ea.md) · *technology*
 - [Schroders plans to exit China mutual funds business after just three years](af307ee3-1b50-436e-a2a2-70a197ab5c4d.md) · *markets*
+- [Elon Musk’s X promises stronger action on illegal hate and terror speech after Ofcom probe](ef82f383-81c0-4dbd-8a1c-81f9020b6761.md) · *technology*
 - [WallStreetBets versus the SEC](9cc70c08-6ee8-41ee-9be2-194b2de9deff.md) · *alphaville*
 - [The dawn of 24/7 solar power](b5c53f48-0f8c-4ef8-9152-53feffe60461.md) · *markets*
 - [Is the only way really down for stocks?](206e998a-d94d-4e3b-9368-cf5211b394cb.md) · *markets*
@@ -24,6 +34,7 @@
 - [Global bonds tumble on fears of inflation shock from Iran war](02015e49-fe11-488f-9e45-9fe70943d155.md) · *markets*
 - [Nobel laureate Al Roth and the economics of organ sales](4795aab2-542f-4a07-a6d5-e1c671845b47.md) · *alphaville*
 - [FTAV’s Friday charts quiz](7e2fb3e8-cb91-4428-9ba2-0da79f95d1e4.md) · *alphaville*
+- [EY retracts study after researchers discover AI hallucinations](a61cbcae-95e4-4449-86e1-ef40fb306f4e.md) · *technology*
 - [Ovo founder in line for £30mn payout ahead of Eon sale](bcdf7f55-981d-425f-ac35-ecbc7691499b.md) · *markets*
 - [Peru run-off pits autocrat’s daughter against leftwinger](5332646a-8c75-4c4b-9b97-e664ebdf9bd1.md) · *markets*
 - [Party time for stock markets cannot last for ever](87c5ebda-a18e-4eeb-8298-d13bdacf4d50.md) · *markets*

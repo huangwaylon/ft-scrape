@@ -10,6 +10,8 @@ barrier: null
 word_count: "666"
 paragraphs: 23
 fetched_at: "2026-12-16T02:42:14.368Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Scotland sets out plans to ‘significantly limit’ new data centres

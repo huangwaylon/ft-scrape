@@ -10,6 +10,8 @@ barrier: null
 word_count: "569"
 paragraphs: 21
 fetched_at: "2026-12-16T02:43:12.438Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Revolut backer Glade Brook raises fresh funds to capitalise on AI ‘shake-out’

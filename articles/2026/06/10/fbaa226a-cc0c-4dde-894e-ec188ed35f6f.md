@@ -10,6 +10,8 @@ barrier: null
 word_count: "511"
 paragraphs: 9
 fetched_at: "2026-12-16T03:06:11.075Z"
+sections: ["lex"]
+source: "listing"
 ---
 
 # Anthropic leans into AI’s nascent slice-and-dice era

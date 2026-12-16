@@ -10,6 +10,8 @@ barrier: null
 word_count: "461"
 paragraphs: 8
 fetched_at: "2026-12-16T02:54:26.160Z"
+sections: ["lex"]
+source: "listing"
 ---
 
 # Hyrox’s new owners hope to turn burpees into billions

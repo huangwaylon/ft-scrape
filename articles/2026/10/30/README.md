@@ -1,9 +1,18 @@
 # 2026-10-30
 
-18 articles · [October 2026](../README.md)
+33 articles · [October 2026](../README.md)
 
+- [Binance rushes to recover customer money after $6.3bn heist](c7f5e395-c3a9-430e-b757-5014527b4d49.md) · *markets*
+- [India could become digital colony without sovereign AI, says Sarvam’s Vivek Raghavan](b662e99e-764c-42cc-a2df-391214b2a56f.md) · *technology*
 - [US tech stocks tumble as concerns over AI spending intensify](3ba953ae-84bb-4de4-959e-baec3e908fb3.md) · *equities*
+- [Alphabet’s brutal day on the stock market](4ca8c7a2-1b83-4bfd-92d4-a17261d0b325.md) · *martin-wolf*
+- [AI tools aim to support staff without judgment](50b7ed72-30d0-4120-b271-f3003068db9a.md) · *technology*
+- [Judgment replaces expertise for leaders in the age of AI](a898fc98-b983-49d6-817a-6dc33ab41162.md) · *technology*
+- [How leaders can adapt to an unknowable AI future](2ab942a6-3430-4517-b09b-75ec8c2c7ada.md) · *technology*
+- [Channel 4’s Disney deal goes back to its disruptive roots](9e307967-4b12-42cd-a680-418ef2c572a7.md) · *lex*
 - [Gates-backed miner says China is frustrating DR Congo exploration efforts](d35c065f-0aef-44fa-a0d8-be1e0e5281c8.md) · *markets*
+- [Killer App — Pavel Durov and the story of Telegram](f006c111-e683-4dbb-8104-40a8df131ee6.md) · *technology*
+- [Spotify aims to launch AI music remix service early next year](50286bd0-7158-4347-81d8-011cd164f75b.md) · *technology*
 - [Oil spills from Iran’s tanker attacks wash up on UAE beaches](2ae8d419-e495-4aa9-9b00-361770a32242.md) · *markets*
 - [The story of Anthropic in three numbers](fe539e51-61d4-49e8-ab1f-65fd19a74b66.md) · *markets*
 - [What moves hyperscaler stocks?](e7f0fb01-fc76-4330-9015-e53096585a5a.md) · *unhedged*
@@ -20,3 +29,9 @@
 - [FTAV’s Friday charts quiz](0e8ed203-f896-4f9b-a600-82a865104c99.md) · *alphaville*
 - [Europe’s EV transition accelerates](a6629e05-5afc-403a-b305-67966854c7e3.md) · *markets*
 - [Did Anthropic value itself at $1.2tn in August?](60fb40ed-f1bf-416e-982b-1b9b80582ab4.md) · *alphaville*
+- [Partners plans to halve withdrawal limits on strained private equity fund](e42fabdb-2fa1-47ef-a014-9873639c40ae.md) · *markets*
+- [Anthropic may not secure investment-grade rating after IPO, Blackstone tells investors](59383c7f-8d82-493f-bf01-d2e862a1018f.md) · *markets*
+- [Apollo and Thrive capitalise on private equity’s generational shift](95480c09-5018-4400-b9c1-f2d53373a47c.md) · *markets*
+- [How to return big cities to pedestrians](e8b9c03f-5741-4c81-a103-d888db7f0242.md) · *ft-view*
+- [How AI might be deployed for better bank supervision](be6723d6-ab63-41ab-ac46-dc870c449da0.md) · *markets*
+- [$6.3bn in 30 minutes: how the world’s biggest heist unfolded](e84eceda-040b-4e5f-b906-09768085933a.md) · *markets*

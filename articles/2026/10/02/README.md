@@ -1,10 +1,12 @@
 # 2026-10-02
 
-22 articles · [October 2026](../README.md)
+25 articles · [October 2026](../README.md)
 
+- [Emerging markets outperform developed markets as bond rout deepens](0f69e39e-b41f-4cfe-9c25-f0e1e05a1198.md) · *markets*
 - [US refiners reap windfall profits as wars push up fuel prices for consumers](118785e7-8637-46ad-a60c-286e51370848.md) · *markets*
 - [Trump’s short-sighted diesel gamble](3ae16f02-bb00-46a4-abba-6bfea7f2b1ac.md) · *markets*
 - [Quant hedge funds reap big gains from global bond sell-off](75b0ab84-a252-4ea1-9058-c9ee7ca07f4f.md) · *markets*
+- [No, AI is not similar to the Manhattan Project](7b8336a1-6ac4-4f55-a987-b5f7cf6f4983.md) · *technology*
 - [Paramount picked a bad time to fund a $110bn leveraged buyout](1b5ddda2-ac55-4d66-8bf4-bce62b80450d.md) · *markets*
 - [Amazon seeks to offload $8bn of Nvidia chips to investors](97d8d346-519e-48fb-8df8-66cf5f12ef62.md) · *markets*
 - [IPO hopeful Zilch needs to prove it’s one of a kind](b72dc264-c1ce-4752-ab99-3c2dab6bfb15.md) · *markets*
@@ -21,6 +23,7 @@
 - [Gold miner M&A is finally producing something that glitters](64d54c96-0124-45d0-842c-587ab0641ee2.md) · *markets*
 - [US economy adds just 29,000 jobs in September as hiring slows sharply](7fc80097-1926-4306-81e0-83d90a3d8a1d.md) · *markets*
 - [I’m even more bullish about stocks than a year ago](4d0293d8-2f50-4f33-8fa3-702e48df0386.md) · *markets*
+- [Why does Anthropic’s IPO feel so weird?](69d2d0ec-c0d4-444f-84c5-4ca4f64b7899.md) · *technology*
 - [The Ellison credit complex gets a bit more complex](2c56ac58-87b2-4159-aa83-55567368149a.md) · *alphaville*
 - [Treasuries are losing their moneyness](7128ce19-5ea0-4d5d-9d47-1270404831a7.md) · *markets*
 - [Arctic sea routes boom as Gulf war and global warming divert shipping](2e0eb698-d4d3-4bcc-927a-2997df7709be.md) · *markets*

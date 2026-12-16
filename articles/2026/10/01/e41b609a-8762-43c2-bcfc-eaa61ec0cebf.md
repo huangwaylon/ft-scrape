@@ -10,6 +10,8 @@ barrier: null
 word_count: "1246"
 paragraphs: 38
 fetched_at: "2026-12-16T02:52:09.483Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Lab-grown meat: moral mission meets market realities

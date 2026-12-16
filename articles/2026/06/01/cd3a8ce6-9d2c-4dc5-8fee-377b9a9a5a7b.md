@@ -10,6 +10,8 @@ barrier: null
 word_count: "604"
 paragraphs: 18
 fetched_at: "2026-12-16T03:08:50.491Z"
+sections: ["markets"]
+source: "listing"
 ---
 
 # Global asset managers capture just 0.1% of Chinese market in 5 years

@@ -10,6 +10,8 @@ barrier: null
 word_count: "753"
 paragraphs: 15
 fetched_at: "2026-12-16T02:54:17.277Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # AI has opened up big holes in cyber security

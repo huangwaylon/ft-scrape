@@ -10,6 +10,8 @@ barrier: null
 word_count: "992"
 paragraphs: 31
 fetched_at: "2026-12-16T03:03:13.146Z"
+sections: ["markets"]
+source: "listing"
 ---
 
 # Iran war windfall puts Big Oil on collision course with Trump 

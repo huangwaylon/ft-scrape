@@ -10,6 +10,8 @@ barrier: null
 word_count: "749"
 paragraphs: 19
 fetched_at: "2026-12-16T02:58:40.363Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Ukraine presses drone attacks on Moscow and Russian logistics

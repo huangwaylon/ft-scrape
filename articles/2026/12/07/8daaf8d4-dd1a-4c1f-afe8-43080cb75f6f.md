@@ -10,6 +10,8 @@ barrier: null
 word_count: "829"
 paragraphs: 13
 fetched_at: "2026-12-16T02:42:32.197Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Reducing friction isn’t always a good idea

@@ -10,6 +10,8 @@ barrier: null
 word_count: "547"
 paragraphs: 18
 fetched_at: "2026-12-16T02:42:47.659Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # ‘Grand Theft Auto VI’ sparks outrage in China over Taiwanese flag

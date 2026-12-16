@@ -1,10 +1,15 @@
 # 2026-08-23
 
-6 articles · [August 2026](../README.md)
+11 articles · [August 2026](../README.md)
 
+- [Inside South Korea’s chipmaking cram schools](0c9c66a6-339a-420e-9e73-178195382259.md) · *technology*
 - [Investors try to catch ‘falling knife’ with bets on risky funds during chip rout](5e8072a7-cb99-47a6-9478-e46e7de3b4a2.md) · *markets*
 - [‘I don’t have any close friends in business’: Euronext CEO on a decade shaping Europe’s markets](72783ac2-d6d4-4507-b50f-88861506ad76.md) · *markets*
 - [India’s reliance on Russian oil hits all-time high](be3c0c6c-0a65-4add-b675-7a5876f625be.md) · *markets*
 - [Coffee chain Blank Street raises funds from General Atlantic to fuel expansion and ice cream push](c202d7aa-481a-466b-b34f-2c4451f787a5.md) · *markets*
 - [US buyers snap up Europe’s asset managers at fastest rate in decades](dd605c6f-8a6e-4664-970b-f4c07ea7a4d2.md) · *markets*
+- [UK energy companies on alert after ‘Iran-linked hackers’ shut down ‘peaker’ plant](bae67bb7-ebf8-44fc-8d55-bbfaada47eb7.md) · *technology*
 - [Occidental tries to free itself from the messy legacy of Anadarko deal](65e41dc2-aeb6-4a2b-976a-cc3f5f990dd5.md) · *markets*
+- [Trump’s South Korea snub raises questions in the Asia-Pacific](22530c4a-65b7-49f7-890d-1c8900f63853.md) · *ft-view*
+- [Government can bring robotics to life](a4147c6b-5634-4035-b1a8-ac7bf1eb497d.md) · *technology*
+- [Yahoo, the internet’s ‘OG’, wants to win over Gen Z](50c666af-1979-4411-9d62-34e18cc0ecc9.md) · *technology*

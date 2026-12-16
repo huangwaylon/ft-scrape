@@ -1,8 +1,16 @@
 # 2026-06-23
 
-13 articles · [June 2026](../README.md)
+25 articles · [June 2026](../README.md)
 
+- [Apollo’s flagship private credit fund hit by 17% redemption requests](0fa4c280-2fa0-4be0-9fac-054cd49e87fa.md) · *markets*
+- [KPMG Australia’s chair and senior partners to depart in wake of audit scandal](83998a0d-5c6a-47cb-913d-6a76f0ca40bd.md) · *technology*
+- [Eli Lilly deploys weight-loss cash on ‘App Store’ for scientists](d524396a-4986-46e9-9a93-a982e330d157.md) · *technology*
+- [Indonesia stock market reforms could prompt delistings](f7b73c2c-31f1-4087-a8a5-a3a399d58979.md) · *markets*
 - [South Koreans pour AI stock windfalls into overheated property market](4a7137ff-903f-4246-96bf-4919ccb53543.md) · *equities*
+- [Nvidia’s Kimberly Powell: We are reinventing the doctor experience](d82f357a-89f6-41e4-930c-00b52a2a5df9.md) · *technology*
+- [How Europe’s refineries helped save your summer holiday](90c952ad-5a85-4981-878c-e9abd6bbe3f6.md) · *markets*
+- [Private equity bosses turn to carried interest loans as payouts stall](1fe784c5-f52c-48c0-a99e-4d1b83546c32.md) · *markets*
+- [OpenAI pitches ChatGPT ads to Cannes marketers ahead of IPO](9717a042-fd09-4d08-972d-29b68f7985a4.md) · *technology*
 - [Kevin Warsh is throwing the reaction-function baby out with the dot-plot bathwater](8d6ab8b6-e4ce-4103-9f99-6cb2cb63a3fe.md) · *alphaville*
 - [Higher rates and US stocks](7076c493-7cc7-48df-b5ca-fadd3dd90b6d.md) · *unhedged*
 - [FTAV’s further reading](e168bcb2-5923-4ef6-9dd5-c08a67a17790.md) · *alphaville*
@@ -13,5 +21,9 @@
 - [Could the energy shock kick-start green steelmaking?](62426cb8-e60c-462a-b44a-34688f728ee1.md) · *markets*
 - [The Three AImigos versus The Magnificent Seven](98582580-20ed-4205-9ef2-4d56657b0004.md) · *alphaville*
 - [US rare earths miner Energy Fuels buys German magnet group for $1.9bn](7bac2a83-aa2e-412e-bcdd-e9454bd46f75.md) · *markets*
+- [Drone start-up Stark wins more funding from Peter Thiel-backed firm](b4ad236f-de4b-4ca3-a028-9575d0e61895.md) · *technology*
+- [Big Tech critic loses House race in New York as AI lobby flexes political power](e2ceff59-5afe-4cf2-9693-4c167a7fee2f.md) · *technology*
 - [SpaceX tests its reality-warping powers on bond market](9669a946-be26-4790-b52a-3ca7df055cd4.md) · *markets*
 - [The US Treasury market rests on shakier ground](fd5b3c1e-b5b2-41d2-839f-c437f5f40232.md) · *markets*
+- [Alibaba sues Pentagon over inclusion on Chinese military blacklist](23944164-b81a-4296-8b85-7d3648f1753c.md) · *technology*
+- [Hormuz closure strands almost 1,200 cargo ships with $125bn worth of goods](4d3dd2b7-cb6b-410b-8c15-203904f32294.md) · *markets*

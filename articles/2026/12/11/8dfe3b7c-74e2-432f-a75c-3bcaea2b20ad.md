@@ -10,6 +10,8 @@ barrier: null
 word_count: "600"
 paragraphs: 10
 fetched_at: "2026-12-16T02:41:41.044Z"
+sections: ["ft-view"]
+source: "listing"
 ---
 
 # Space is becoming the next battlefield

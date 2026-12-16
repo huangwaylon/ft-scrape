@@ -10,6 +10,8 @@ barrier: null
 word_count: "887"
 paragraphs: 26
 fetched_at: "2026-12-16T03:08:26.844Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Nvidia fails to dazzle investors despite lifting dividends 

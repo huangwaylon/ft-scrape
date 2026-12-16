@@ -10,6 +10,8 @@ barrier: null
 word_count: "484"
 paragraphs: 9
 fetched_at: "2026-12-16T03:04:44.123Z"
+sections: ["lex"]
+source: "listing"
 ---
 
 # Workers are emerging as the next big AI logjam

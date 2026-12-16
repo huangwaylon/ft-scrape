@@ -10,6 +10,8 @@ barrier: null
 word_count: "891"
 paragraphs: 22
 fetched_at: "2026-12-16T02:42:32.052Z"
+sections: ["technology"]
+source: "listing"
 ---
 
 # Will AI kill the fine art of bank dealmaking? 

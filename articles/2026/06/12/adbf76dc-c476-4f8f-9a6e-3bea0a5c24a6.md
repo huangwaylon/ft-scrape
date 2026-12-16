@@ -10,6 +10,8 @@ barrier: null
 word_count: "514"
 paragraphs: 19
 fetched_at: "2026-12-16T03:06:58.953Z"
+sections: ["markets"]
+source: "listing"
 ---
 
 # Sam Bankman-Fried loses fraud conviction appeal

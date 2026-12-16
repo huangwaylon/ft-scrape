@@ -10,6 +10,8 @@ barrier: null
 word_count: "639"
 paragraphs: 17
 fetched_at: "2026-12-16T02:41:47.365Z"
+sections: ["markets"]
+source: "listing"
 ---
 
 # Watchdog warns private equity not to interfere in auditors’ work

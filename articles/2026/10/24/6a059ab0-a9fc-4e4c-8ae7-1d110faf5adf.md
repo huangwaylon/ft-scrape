@@ -10,6 +10,8 @@ barrier: null
 word_count: "932"
 paragraphs: 17
 fetched_at: "2026-12-16T02:47:49.553Z"
+sections: ["markets"]
+source: "listing"
 ---
 
 # A little bit of luck is lifting UK Budget expectations 
