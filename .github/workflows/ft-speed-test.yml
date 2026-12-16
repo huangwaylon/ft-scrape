@@ -1,0 +1,37 @@
+# FT speed test: network-trace the ~46s Cloudflare challenge on a GitHub runner
+# and measure per-runner concurrency (test/ci_speed_test.mjs). Logs URL paths,
+# timings and counts only.
+name: FT speed test
+
+on:
+  workflow_dispatch:
+    inputs:
+      block:
+        description: 'Comma-separated Network.setBlockedURLs patterns for the block job'
+        default: '*challenge-platform/*/pat/*'
+
+permissions:
+  contents: read
+
+jobs:
+  speed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        args: ['trace 3', 'block BLOCK 3', 'parallel 2 10', 'parallel 4 12']
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
+        with:
+          node-version: 22
+      - name: ${{ matrix.args }}
+        env:
+          FT_BROWSER_BIN: /usr/bin/google-chrome
+          FT_PROFILE_DIR: /tmp/ft-test-profile
+          ARGS: ${{ matrix.args }}
+          BLOCK: ${{ inputs.block }}
+        run: set -f; xvfb-run -a node test/ci_speed_test.mjs ${ARGS/BLOCK/$BLOCK}

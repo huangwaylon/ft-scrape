@@ -212,7 +212,8 @@ export const disposeContext = (cdp, browserContextId) =>
 
 // opts.browserContextId: open the tab in this (caller-owned) context.
 // opts.freshContext: create a throwaway context for this one call (= 'attempt' mode).
-export async function fetchArticle(cdp, url, { spoofHeaders = false, freshContext = false, browserContextId: ctxIn } = {}) {
+// opts.blockedUrls: Network.setBlockedURLs patterns (e.g. a hanging challenge sub-request).
+export async function fetchArticle(cdp, url, { spoofHeaders = false, freshContext = false, browserContextId: ctxIn, blockedUrls } = {}) {
   const ownCtx = !ctxIn && freshContext ? await newContext(cdp) : undefined;
   const browserContextId = ctxIn ?? ownCtx;
   let targetId, s;
@@ -228,6 +229,10 @@ export async function fetchArticle(cdp, url, { spoofHeaders = false, freshContex
       await cdp.send('Network.setExtraHTTPHeaders', {
         headers: { 'Referer': 'https://twitter.com', 'Cookie': 'FTCookieConsentGDPR=true' },
       }, s);
+    }
+    if (blockedUrls?.length) {
+      await cdp.send('Network.enable', {}, s);
+      await cdp.send('Network.setBlockedURLs', { urls: blockedUrls }, s);
     }
     const t0 = Date.now();
     const nav = await cdp.send('Page.navigate', { url }, s);
@@ -294,7 +299,7 @@ const fmtTiming = (t) => !t ? '?' : `${(t.totalMs / 1000).toFixed(1)}s`
 export async function fetchArticleWithRetry(cdp, url, attempts = 3, opts = {}) {
   const mode = opts.contextMode ?? (opts.freshContext ? 'attempt' : 'article');
   if (!CONTEXT_MODES.includes(mode)) throw new Error(`bad contextMode ${mode}`);
-  const fetchOpts = { spoofHeaders: opts.spoofHeaders, freshContext: mode === 'attempt' };
+  const fetchOpts = { spoofHeaders: opts.spoofHeaders, freshContext: mode === 'attempt', blockedUrls: opts.blockedUrls };
   let ctx = null; // 'article' mode: one context for all of this article's attempts
   let last = 'unknown';
   try {
