@@ -1,38 +1,120 @@
 # 2022-10-10
 
-34 articles · [October 2022](../README.md)
+116 articles · [October 2022](../README.md)
 
+- [Letter: Stop fretting over LDI, that horse has bolted](b291c3a5-ce3e-464e-aad5-11bc18c01f4a.md) · *ft*
+- [Letter: Some apprenticeships woo more pupils than Oxbridge](cbfa49c6-f8bf-404a-a2a6-7b073f4d7286.md) · *ft*
+- [Letter: A Swede’s observations on Britain’s tax debate](7e65007a-8385-4117-b448-e4bad384c890.md) · *ft*
+- [Ageless and scandal-proof: Chinese tech groups bank on virtual influencers](e67086ad-81dc-4dd2-940c-1b0a5ae02f8c.md) · *technology*
+- [Letter: Emirates holding company model is worth considering](fa3c9cb4-8539-4ac4-8393-744613eab23b.md) · *ft*
+- [Letter: If you have a bad hand in poker, it’s time to twist](70f4fd52-baa8-4788-82fc-ec018fa9a445.md) · *ft*
+- [Letter: Incentives are the key to unlock UK economy](c08e1ebd-d758-4320-8479-b0cf3b1f5299.md) · *martin-wolf*
+- [Carmakers take control of supply sourcing as battery costs rise](e7dfb0de-d1b7-4ebe-b08d-248196e9d8ef.md) · *ft*
+- [‘Loss and damage’ debate set to dominate at COP27](3195ce2f-d4b3-4f9d-b6d4-6a05aa3da01a.md) · *ft*
 - [Food and energy crises threaten to distract from climate talks](6f352052-f2bc-401a-beed-b89d9e98a23d.md) · *ft*
+- [Beware the cold monetary shower](19cb0b8e-be85-47c4-833f-eaead61113e1.md) · *alphaville* (markets)
 - [French testing group Eurofins scouts for acquisitions in Asia](77d5d537-43ca-45b3-b6c7-dad89c81059c.md) · *ft*
+- [Forget the ‘toxic boss’ — meet the toxic underlings](a9c0c114-fb8a-4829-bfc0-2f52a2bbef9f.md) · *ft*
+- [Bank of England governor faces week of tough questions in Washington](4a48210d-7d44-412a-8812-1950a1d66581.md) · *markets*
 - [Saudi Arabia wealth fund commits $2.3bn to football sponsorships](ce556bac-30cc-49c6-b883-5cab67ce5379.md) · *ft*
+- [Campaign to make Big Tech pay for telecoms networks gathers pace](cb8d8dfa-5e8c-4dd7-b9c7-7535a52be5a0.md) · *technology*
+- [Renewables companies warn UK revenue cap could deter investment](ffb515dc-ac33-4b9e-adde-184a6dcdeeca.md) · *ft*
+- [Egypt’s climate activists fear consequences of COP27 protest](78c54f80-9c39-4c93-bb05-6571b597d534.md) · *ft*
+- [Jason Furman: ‘Everyone should wake up every morning figuring out how to get paid more’](ece81955-451d-48b2-84ef-8ca739ab72e9.md) · *ft*
+- [Oxford biotech raises funds to make RNA treatments for liver disease](e4298d57-cdbb-4100-ada1-ddff5c9136a0.md) · *ft*
 - [Learning to do business in an uncertain world](34ac549d-2ab4-42e2-a8ec-b2253c222b87.md) · *ft*
 - [China chip stocks lose $8.6bn in wipeout due to US export controls](63a408cf-b4cc-4825-a6aa-ad829142e335.md) · *markets* (equities, technology)
+- [The Walk-In, ITV review — alarming tale of a former far-right extremist](8f617c0f-14da-4ad6-9741-9461257c6f34.md) · *ft*
+- [The deal that showed Musk how hard it would be to exit Twitter bid](0b697b29-2727-4749-8837-bfc3ae78cc15.md) · *technology*
 - [A design lover’s guide to Toronto](522bce40-e4dd-4f0a-89c4-098c134894e7.md) · *ft*
+- [The joy of birds](ed161207-9646-40f8-839d-70b7e831108b.md) · *ft*
+- [Crackdowns, lawsuits and intimidation: the threat to freedom of expression in India](c6d19165-079f-442c-8a2c-47eb91ad9c72.md) · *technology*
+- [Whistleblowers accuse EY of whitewashing suspicious trades at longstanding client](427e9658-6d38-415e-8fb9-b2d2eebb1fc1.md) · *ft*
 - [Backlog of ships strains Ukraine-Russia Black Sea grain export deal](ea258113-ff60-4a2e-8f87-0ad8a39cddd0.md) · *ft*
 - [Artists who say: welcome to the museum of me](4163286f-5b53-4327-b301-005d635b3beb.md) · *ft*
+- [Transatlantic jobs market ‘coming off the boil’ as vacancy numbers drop](8cb3f526-84c0-4056-870b-57287aafc9b8.md) · *ft*
+- [Xi Jinping’s secretive life probed in new podcast The Prince](e3b0082c-e441-4121-bdb9-b28bdc20bfb6.md) · *ft*
+- [It’s not all about a Fed pivot](5131ac6c-816a-4131-ba25-552464f4a8b8.md) · *markets* (equities)
+- [Iranian song fuels anti-regime protests](f2fec861-883f-42ad-ae85-2c32308cde6d.md) · *ft*
+- [Iranian song fuels anti-regime protests](ce897953-0e28-4b80-b08c-0877da685450.md) · *ft*
+- [Are central banks going bankrupt?](ddc5d867-59fe-4c9b-a588-4066304318b6.md) · *alphaville*
+- [EU accelerates talks on lower gas prices from alternative suppliers](ae0a6891-32ec-4f94-9ef8-9f736a6509ea.md) · *ft*
+- [Asset Management: How bond market mayhem set off a pension ‘time bomb’](47466c70-d094-44ac-9477-5a1433935042.md) · *markets*
 - [Ailing lender Monte dei Paschi explores options as €2.5bn cash call falters](70ce7802-0d56-43ed-a7f6-7a00895df97c.md) · *ft*
+- [Vladimir Putin says Russia launched strikes on Ukraine over Crimea bridge explosion](24da8f9c-e27b-4522-a520-d2d29f8f2469.md) · *ft*
 - [Tesla hits China sales record as Beijing praises Musk’s Taiwan proposal](5be43694-0f72-4e6a-9264-6856e458fe6b.md) · *ft*
 - [UK gilts sell off as Bank of England fails to soothe market](c7ed9668-e316-4672-99fb-2bffa841b7e8.md) · *markets*
+- [Challenge against EU ‘green’ label for gas and nuclear energy steps up](42320458-dfeb-4f5e-9655-aba281cef662.md) · *markets*
+- [Further reading](15ee8604-371d-44fe-9407-c16201d73a72.md) · *alphaville*
 - [US banks to set aside $4bn for potential losses from bad loans](dded71a6-2637-45ec-b8b5-da0154455c8b.md) · *ft*
+- [Wall Street stocks drop ahead of fresh round of corporate earnings](f660095b-b507-4ebc-b46f-65168d1ef520.md) · *markets* (equities)
 - [Greggs: searching for the recipe for resilience](07fb51a5-0d0a-4e8d-8d62-ec668177ce1c.md) · *lex*
+- [Hydrogen fund Hy24 raises €2bn as investors seek to tap clean energy shift](b47465da-6167-4da1-bafc-334a398f907a.md) · *ft*
+- [US has few good options in countering Opec oil cuts](9cb0686e-9a44-4163-b0fb-bd88448dbd2f.md) · *markets*
+- [Chip embargo: US curbs will arrest development of Chinese tech](fdfbf5d2-0d24-46c7-b319-f524a72cff4d.md) · *lex* (technology)
 - [Alexander Whitley’s Anti-Body — digital dance project is weirdly retro](acd3befb-2838-4a3c-937b-6acd1b650f87.md) · *ft*
+- [Why I’d rather have Liz Truss than Xi Jinping as a leader](a04cd693-d833-4890-96d5-1bc8f55e4fc0.md) · *ft*
+- [UK companies face bigger cash calls from pension funds after LDI crunch](a58adfee-ed0b-40fd-8f6b-01cec1a8b8cb.md) · *markets*
+- [The policy that shall not be named](93c0a055-c31f-467d-8755-7e383a2a27b5.md) · *ft*
 - [David Malpass: a marked man?](0c239839-9800-49c2-afc5-ca832ff18227.md) · *markets* (gillian-tett)
+- [Inside Israel’s ultra-Orthodox tech scene](c59fe1da-eb8d-425b-9e79-b8773cca958a.md) · *technology*
 - [Qatar expands football interests after buying stake in Portuguese team](c82d8d73-fce9-4d29-ac6e-e5b500029615.md) · *ft*
 - [Why the untangling of global supply chains isn’t good news](41d7d772-acfb-4b5a-9527-e66d2c3e1655.md) · *ft*
+- [German commission of experts outlines €91bn energy aid package](1f7d8f63-8b3a-41db-bbc7-f7067316a53d.md) · *ft*
+- [Kwasi Kwarteng gives himself three weeks to come up with debt-cutting plan](0f670179-e178-4c2e-bd53-06d019d26c7d.md) · *ft*
 - [De Beers picks Equinor executive as next chief](f229ccdf-4b7e-4a94-adbb-5378ea13dc75.md) · *ft*
 - [Twitter/Musk: price discount overplays chance of deal fail](06af9aad-7841-4aca-8859-e26d27043d04.md) · *lex* (technology)
+- [Pension schemes’ rush for cash shakes UK corporate debt](d0b1b12b-2b5c-42d2-a1e7-53e67c903097.md) · *markets*
+- [Gilts: BoE helps LDI funds abseil off cliff edge](4848b650-4e7f-41f9-89c3-5fd7564952e9.md) · *markets* (lex)
 - [While Putin doubles down in Ukraine, his gas gambit is failing](be331b8e-3a24-4941-b6d0-aa3041f789cf.md) · *markets*
 - [Renault/Nissan: rare opportunity to reshape troubled alliance](737f87e1-e314-4fc7-830b-7cc52ebcda56.md) · *lex*
+- [Fed-led dash for higher rates risks ‘world recession’, warns top EU diplomat](0619b1e6-6afb-4705-9f4a-133102520d49.md) · *ft*
+- [A Nobel for an economic model with real world application](9ab8835e-6be4-41ca-aebb-477654f4fad6.md) · *markets*
 - [The risks of escalation in the Ukraine war are rising fast](c77e5760-ee81-419e-b7d6-ce568ae03160.md) · *ft*
 - [Moody’s blockchain blind spot](2d0e558e-2323-410b-a7d9-a3ecd24dd062.md) · *alphaville* (markets)
+- [The many-layered mystery of tiramisu](90a29986-ea8f-430a-b7a5-393e1dc4830a.md) · *ft*
+- [Does it matter who plays Stephen Bush on stage?](dc4db329-ecd4-4e9a-8274-f0d01796e62f.md) · *ft*
+- [Truss’s plan to ban solar on farmland risks £20bn of investment, sector warns](c40c33e2-0684-40de-a0af-1ec2e77e1abd.md) · *ft*
+- [Amazon-backed Rivian sinks on recall of almost all its electric trucks](c731b0e2-dfae-4fcf-95fa-b2ae218118f7.md) · *ft*
+- [Fixing bank runs (sort of) wins the Nobel prize](52f3a45f-548c-48de-b0f5-b1dd9f0bb814.md) · *alphaville*
+- [Diamond magnate set to lead Lesotho government](5b5360b4-e34e-4c1d-9886-82e653fb2111.md) · *ft*
+- [What is the new Bank of England short-term lending facility?](2aaea9cc-0458-4a12-ad9e-42ed8328d4dc.md) · *markets*
 - [UAE leader to meet Vladimir Putin in Moscow](33e1f9b6-79e4-4f58-a080-4c9ceba4cab3.md) · *ft*
+- [M&A advisers: tight money leaves specialists starved of deals](cc23e994-c4f7-40c2-b175-f2e95a32fdbf.md) · *lex*
 - [Hungary to help build oil pipeline to ship Russian crude to Serbia](f9174dff-15f5-46e3-ae3d-afa305ebfef1.md) · *markets*
+- [Investing apps seek a new spin](8b0c3e10-e7fa-4ef5-9838-6d612c427a0e.md) · *markets* (technology)
 - [Air France and Airbus reject responsibility for deadly 2009 crash](c90343ed-9d81-4dc3-9748-61b9aeaa5b71.md) · *ft*
+- [Vladimir Putin’s brutal vengeance on Ukraine](92d155c8-af60-404b-a018-8a57cd0dc157.md) · *ft-view*
 - [Getir in exclusive talks to rescue rapid delivery rival Gorillas](d595ce09-7151-49d6-9cb7-3cc2f44ba844.md) · *technology*
+- [Glencore hit with investor lawsuit after bribery conviction](a7a1980e-1fe4-438e-92a5-ddc53d07ab56.md) · *ft*
+- [JPMorgan chief Jamie Dimon warns US recession ‘likely’ in six to nine months](f9d90465-1036-430d-8f54-21d075a7b3ec.md) · *markets*
+- [Liz Truss shows a newfound belief in economic orthodoxy](7e3fd4b8-6df5-44a3-9d84-69284e17acba.md) · *ft*
+- [FirstFT: JPMorgan chief warns US recession is ‘likely’](0a12a04a-69d9-494a-b715-4668a7bf769d.md) · *ft*
 - [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](103b3ecd-cb4e-471f-9c69-0ad3bbf3f227.md) · *ft*
+- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](15ed24a1-fd09-4c84-9c01-7359b752e103.md) · *ft*
+- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](1aaf7e98-cc20-417a-9fd5-18f81989f754.md) · *ft*
+- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](20417fd0-0841-45b2-990f-3d53b8103e9d.md) · *ft*
+- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](2b0adcdd-3da2-41e1-a993-8805b0f71061.md) · *ft*
 - [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](4277c4f3-e301-467c-9872-7d7fb330fe17.md) · *ft*
+- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](44db2cab-2145-4110-a0c0-4eed5d30c7dc.md) · *ft*
+- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](4503b4e6-e5c3-43e9-bdb4-b5e90bdc4bf0.md) · *ft*
+- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](4b8729aa-bb2b-443d-b97f-1d635c73250f.md) · *ft*
 - [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](57fdaea8-8f4f-496b-ada6-d93c8b9585e7.md) · *ft*
+- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](6ff4d558-3a42-4cb7-bf23-43aab5037659.md) · *ft*
+- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](70b994a2-2d91-407d-95d9-a5cfac7fecab.md) · *ft*
+- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](7678c7c5-ebfc-4465-b9bb-0cbbade62ff2.md) · *ft*
 - [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](77d4ef66-85ae-49c6-ae59-a99357f32c22.md) · *ft*
+- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](7ea926eb-b805-427f-89ad-7b9e51b48520.md) · *ft*
+- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](80ba17aa-ae3f-4119-be16-d6353ce36288.md) · *ft*
 - [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](8e630680-98e0-4621-83a9-2c361ae5e83b.md) · *ft*
+- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](9f924eec-3ec9-479a-a6f7-97460d871165.md) · *ft*
+- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](a0267929-6258-4962-a3db-cb11e2dfbb9c.md) · *ft*
+- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](a6142562-3290-4a3d-bb86-69b129b957ee.md) · *ft*
+- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](df218a93-68ae-4052-bfb2-3616b5c5ab04.md) · *ft*
+- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](e513e64d-b9fb-4b6a-a4df-6505b77987da.md) · *ft*
+- [FT Crossword: Number 17,222](83912f5c-2b6f-40e1-8a17-6864852d7510.md) · *ft*
+- [Letter: Where QR codes put cards out of business](f3928b25-aa63-4e68-a730-de07266f5958.md) · *ft*
 - [Kwasi Kwarteng warned he faces £60bn bill to stabilise UK finances](96b27b5d-1a75-42aa-8e97-201ec3005915.md) · *ft*
+- [Letter: Chancellor’s tax changes make system too complex](a78a75e1-74b0-495b-88d5-57c3114e0900.md) · *ft*
+- [Letter: China needs to invest in semiconductors as matter of survival](0e998bce-fb13-43d8-a7c9-f7670a9838d4.md) · *ft*
 - [Nicola Sturgeon reveals she ‘detests Tories’](c8eb298f-1192-460d-8c4c-5cd70c41dd81.md) · *ft*

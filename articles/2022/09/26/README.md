@@ -1,42 +1,66 @@
 # 2022-09-26
 
-102 articles · [September 2022](../README.md)
+149 articles · [September 2022](../README.md)
 
 - [Letter: There’s gratitude for you, from across the pond](14f399aa-98bf-4311-824d-c96061c1bb0c.md) · *ft*
 - [Letter: Catchy descriptor does no justice to Japan](12aa2eea-b53b-4ede-893e-acaf1f3f8948.md) · *ft*
+- [Letter: Some headline confusion after Xi-Putin exchange](6fe87251-92cd-4a76-be9a-98642caa2348.md) · *ft*
+- [Letter: How would HSBC boss react to China-Taiwan war?](e51749a6-b69a-4832-ad8f-9e723af2a395.md) · *ft*
+- [End of Hong Kong’s Covid quarantine fuels hope of looser China rules](54245a20-99c0-4e18-b01d-6db561093cfb.md) · *ft*
 - [China’s Maike Metals will sell assets and restructure, says chair](7727449d-41ed-4bf0-b37a-826e1fb61b6d.md) · *markets*
 - [‘I say no’: meet Masayoshi Son’s financial guru at SoftBank](b900f1af-2bb4-4d4d-9f5c-f00de338a61c.md) · *ft*
 - [Pound resumes slide after BoE and Treasury seek to steady markets](c7f815b6-e7f2-43d2-b160-b7b3182e63b4.md) · *markets*
 - [Letter: Imagine the savings if we’d decarbonised 10 years ago](bf7ff78b-b853-4b64-b06b-951cac743ac9.md) · *ft*
+- [Letter: Brussels is right to call out Hungary’s PM](405e081b-a011-41cc-8dd0-027f266d6114.md) · *ft*
+- [Letter: How the funeral music provided a fitting and fond farewell](de35f2cb-32f9-4b2a-b2e0-d3512dbe0631.md) · *ft*
 - [Carlo Rovelli: ‘Science is not just about writing equations. It’s about reconceptualising the world’](a67761c1-0cda-4782-b89e-610abd3104d2.md) · *ft*
 - [Travel groups enjoy resilient demand despite economic headwinds](67400172-b5aa-404e-89bd-2cf4509471e3.md) · *ft*
 - [Brioni makes a break into womenswear](34d9c9fc-a392-4db5-9b16-11578f9e21df.md) · *ft*
+- [UK tax plan hurts investor confidence](e25cf91a-ecca-45b7-903d-c1971b1f783b.md) · *ft*
+- [Denmark warns on danger of spills from tankers carrying Russian oil](b295ec7c-3d6b-4f31-bf21-b420a9271832.md) · *markets*
 - [How abortion rights are upending the US midterm elections](32f69f8b-ff6f-4475-8a03-14295bbfecd5.md) · *ft*
 - [China’s business schools embrace the state agenda](3e5ee60a-00c9-4cc5-84ca-1480c5524cbd.md) · *ft*
+- [Kwasi Kwarteng has shaken investor confidence in the UK](e4c27153-455c-4ae4-aa1e-98ac34ad37f0.md) · *markets*
 - [KPMG boss in Dubai attempts to reassure clients amid discord](45f8d038-9bfa-4a7d-a016-31b3d0fc418b.md) · *ft*
 - [Chief of Boeing-backed electric air taxi venture predicts sector ‘shakeout’](8896f2da-23fe-466f-b995-79d6286cd42e.md) · *ft*
+- [European Commission cracks down on revolving door of law firm jobs](22a569ca-d742-4f5d-b052-38b71c17ad93.md) · *ft*
+- [Strong local demand buoys Asia’s business schools](f3cf1eb0-0bf3-4394-9a94-d72755ad287c.md) · *ft*
+- [Paternalistic leadership offers lessons for western executives](1e37ea95-d402-4dc4-91fb-08d5d70ae8ac.md) · *ft*
 - [Zero-Covid policy dents appeal of Hong Kong MBAs](73d6383f-7690-4d25-8e99-0223f285225c.md) · *ft*
 - [Foreign investment grows in north of England but falls in rest of UK](a8ae0664-4654-4646-910e-5b63d38631e7.md) · *ft*
 - [In charts: the business education landscape in Asia-Pacific](27959ef9-5785-4494-a028-5f8278443e93.md) · *ft*
+- [Military briefing: How will Russia’s mobilisation affect the war in Ukraine?](87e3ed67-0f31-49e2-a49d-5b49a12c39ec.md) · *ft*
+- [ETFs with largest inflows underperform rivals, studies show](c2cb1044-46f4-4ac9-a443-d75b97e99837.md) · *markets* (equities)
 - [Private equity’s biggest problem](5608ec19-1011-49ba-ba0d-ea19d389e73b.md) · *markets*
 - [Kwasi Kwarteng’s fiscal shift prompts split among Tory MPs](2a79c947-1f93-43a4-bd83-fdfc801d81aa.md) · *ft*
 - [Business school management degrees in Asia-Pacific 2022: data for future students](9016240e-04ce-4d8b-adea-c5ab024fec19.md) · *ft*
+- [Crypto industry is not as ethical as private equity, says buyout billionaire](c5dd6c35-d3e2-4602-a8e4-54266990cfd3.md) · *markets*
+- [Make Me Prime Minister review — new show channels The Apprentice to find the UK’s ‘alternative PM’](0662047a-f854-420f-b879-10d89d57eca1.md) · *ft*
 - [Australian business schools count on return of international students](95fbccae-4074-43cf-82b5-89365f07cd1f.md) · *ft*
 - [Jair Bolsonaro’s supporters reject bad news from Brazil election polls](ac7a3925-f315-417a-b550-9b741f1f9feb.md) · *ft*
 - [UK tax plan hurts investor confidence](69b50336-42e3-4576-a861-6d8d89941466.md) · *ft*
+- [Magical sailing destinations near Rome](c8a6fbc1-51b5-4ef3-bbf1-0051a2bc4baf.md) · *ft*
 - [Breaking the sovereign debt impasse](8cb037be-f17d-434d-9e93-f14bf4887335.md) · *alphaville* (markets)
 - [Asset Management: Rees-Mogg’s Somerset Capital in sale talks again](b1f1ee82-ec02-43b3-b317-9d77df759d88.md) · *markets*
 - [Italy veers right and away from EU’s centre of power](86d8e31f-68fb-4cf1-b5a8-b65eac942bd7.md) · *ft*
+- [What’s next](f14e328a-8c34-4fff-9b50-25eecdad9ea7.md) · *unhedged* (markets)
+- [Further reading](30721855-73c8-4d7f-8ce5-dadde8260d74.md) · *alphaville*
+- [Unilever chief Alan Jope to retire next year](e1b361e5-efd8-414a-ba69-e09ddc86c78b.md) · *ft*
 - [Pendragon receives £400mn takeover offer](51daa2f7-614f-4076-bd2c-221134f8d1b7.md) · *ft*
 - [Pounded](fdbed5d8-cef9-4817-a120-3b16a2184e59.md) · *alphaville* (markets)
 - [Public services needs may snag Truss and Kwarteng’s growth plans](400274e6-99d9-4c48-8ba9-ad7868668449.md) · *ft*
 - [Serial podcast returns to the murder of Hae Min Lee after Adnan Syed released](c48b30de-a719-494b-99b3-e901484ca8b0.md) · *ft*
 - [Liz Truss’s climate adviser urges investors to ditch shale gas](481b67e8-6f48-46f1-a6e7-b556e9d2ed90.md) · *ft*
+- [Navy Blue by Oona Doherty review — a choreographer’s growing pains](3261f87d-01ff-4daf-9506-dccdbcd759cf.md) · *ft*
+- [China property: Onewo float will need all its defensive properties](c362fc48-739e-4483-bfa7-4a056c19e11b.md) · *markets* (lex)
 - [Why Iwan and Manuela Wirth have hit the pub](e9864ad7-7c3e-4765-bc16-5f1860343e31.md) · *ft*
 - [Can Nigeria’s brain-drain be reversed?](ddaf0477-0122-4a1a-828e-cfd5badae869.md) · *ft*
 - [Eight themes to watch after UNGA week](d9b89a67-46b7-4d28-b5d6-546fdc720b50.md) · *markets* (gillian-tett)
+- [A no good, very bad week for autocrats](996fbc5c-e107-49dc-9dad-ec5334c9a8d2.md) · *ft*
 - [The teens making thousands thanks to TikTok](705a18d2-9c1d-4237-af2d-ab01c8c76fa4.md) · *technology*
+- [Apple expands iPhone production in India in shift away from China](d5fc0566-9916-449d-953f-85b4d325bcc0.md) · *technology*
 - [UK business from airlines to brewers braced for higher costs as sterling falls](7ded25f4-8348-433e-ba50-cf27f9c3d9ab.md) · *markets*
+- [Aldi vows to do ‘whatever it takes’ to keep UK price advantage](ae04e816-917a-4723-8fee-6f70ebfaefc3.md) · *ft*
 - [The dollar that Washington doesn’t yet want to weaken](e4ac19ae-08a6-497f-b90b-fdfeeac6aded.md) · *markets*
 - [Economic consensus is crumbling, but the Bank of England has not got the memo](53920add-da7e-46d5-a396-ef6bd018d523.md) · *ft*
 - [Russia says ‘no decision taken’ on border closures amid mobilisation anger](504f283d-a4c4-4e33-bec8-06cc3b7e3d73.md) · *ft*
@@ -46,29 +70,43 @@
 - [Fed official warns UK tax cuts increase risk of global recession](4eb509e8-9493-4ca4-bf0f-c5bde8a452b3.md) · *markets*
 - [Unilever/CEO: Jope’s exit leaves a growth job to do](5a7aa550-10c9-421b-be77-21260d2b3f81.md) · *lex*
 - [How significant is the sterling crisis?](712db0d4-d99d-4ac6-a8e2-e1a060307aef.md) · *markets*
+- [EasyJet to ditch landmark carbon offsetting scheme](e541240f-1ff6-46d0-917d-aee3d02f302b.md) · *ft*
 - [The mini-budget’s maxi impact: what it means for your money](ff2f6550-e71a-446d-8ef8-6eb909a4af53.md) · *ft*
+- [Defence of the realm, JPMorgan style](6cbae168-93c1-43f2-968c-5eb13d3b8e5b.md) · *alphaville*
 - [Matalan founder quits as chair to take part in sale ‘as a bidder’](94e35d8d-42a1-4532-8082-990a4b5124d8.md) · *ft*
 - [Andrew Bailey: ¯_(ツ)_/¯](a6a7a1a1-f72d-47b7-9066-463a7e8be80c.md) · *alphaville*
 - [Labour stands for ‘sound money’, Starmer to tell party conference](0ab8fb4a-4d18-474c-880e-9896d081029e.md) · *ft*
 - [Five gadgets that’ll make you see things differently](011e8f22-74db-4a8b-9441-a073644ad6f5.md) · *technology*
+- [France aims to shield bigger companies as recession fears deepen in Europe](ee6fd1ac-b156-467e-aa14-0aef380bd7cf.md) · *ft*
 - [Stop looking for a bogeyman to explain sterling’s collapse](1855a143-ffc2-4e09-b05c-105cc77e147f.md) · *markets*
 - [Far-right wild card Giorgia Meloni taps into Italians’ wish for radical change](a78315dc-f761-4a40-9375-6782299cfc64.md) · *ft*
 - [It’s hard to correct for the quirks of the education calendar](69bc1da6-540c-4747-a255-e379606fd185.md) · *ft*
 - [Donald Trump’s Spac changes address to mailbox at UPS store](ee706fed-c9dc-4674-8d78-d010e5c924ca.md) · *ft*
+- [UK stocks: sterling collapse has few silver linings](0546f5af-ac78-4d45-9c0e-5a12288a5bec.md) · *markets* (equities, lex)
 - [Investors rush to snap up shares ahead of Porsche IPO](7e59d4a6-0c01-49b8-9cad-62da3b50fb14.md) · *markets*
+- [Markets take fright over Britain’s economic strategy](d357477c-4021-4fb2-adfd-73cfc20f014c.md) · *ft-view*
+- [Sterling crisis puts spotlight on Bank of England and UK Treasury](c5ec4b5f-03b3-4ffe-84f6-cef224441338.md) · *markets*
 - [UK government borrowing costs suffer historic rise after hit to gilts](68105770-f158-4b44-a8c6-b026574e89e1.md) · *markets*
 - [Healthcare M&A: Titans on spree as regulatory crackdown falls flat](57a81d00-6305-4930-9cc2-b2d6ad196301.md) · *markets* (lex)
+- [The cost of compliance](02a2e140-6afa-49b2-ba18-bedd029282d7.md) · *markets*
 - [Robinhood: SEC decision on order payments is no cure for growing pains](4f8a3790-9d4a-4d4b-a72c-9bdcb88618e0.md) · *markets* (lex)
 - [UK lenders pause new mortgages amid market turmoil](a549fabb-da75-4935-a567-7128b7b04b76.md) · *ft*
 - [Meta apologises for harmful Instagram posts seen by Molly Russell](647205fa-3a8a-48d1-b557-367c44bf4a78.md) · *technology*
+- [Kwarteng faces growing Tory criticism after sterling slides](dd58ba2a-17e4-4b71-bb6e-1717fbdc6e78.md) · *markets*
 - [All my APEs gone (to the moon?)](4bfa5866-b393-4f94-bb2c-f7412d704616.md) · *alphaville*
 - [Kwasi Kwarteng’s fiscal thinking is put to the test](1843a603-c400-4e1d-9a32-e743de645570.md) · *ft*
 - [Two arrested on fraud charges linked to ‘$100mn deli’ in New Jersey](da4135f9-6e4d-4896-87c3-91691d3a9b41.md) · *markets*
+- [FirstFT: Joe Biden’s student loan forgiveness plan to cost $400bn](d501ee23-8676-4d7d-ad31-04ddd6081b72.md) · *ft*
+- [Inter-American Development Bank votes to oust Donald Trump-era president](6745c027-457a-4cae-a7d6-7f7d0e00b009.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](06789256-9740-455a-b5cd-267657a03381.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](0be20ba2-6ce5-4267-b51d-979fca69bf41.md) · *ft*
+- [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](0d27a6dd-ce14-4318-ad3b-ce4e8f84e536.md) · *ft*
+- [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](0f25748d-76cf-4c82-a15e-19bce3919fc4.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](13436d07-99bd-485b-8755-f7fa263bd7e8.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](2c9f1cb4-85d6-4128-a71d-206ebd76a599.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](2fc8ab3a-8bf6-4c07-914e-a1378565266a.md) · *ft*
+- [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](34ae1e01-f882-4cb1-a0de-d12f6b4b3d75.md) · *ft*
+- [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](4094fe00-3ac1-45f2-9a07-adfcb91bb85c.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](4516d997-a3be-4fd9-b4ca-85ffe53dcf5a.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](49642dc6-b758-4c78-93cf-797ea61a4780.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](4ccb93d1-f694-4a02-a4e6-b9f33382047e.md) · *ft*
@@ -77,6 +115,7 @@
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](60b62195-2faa-4d6e-bf56-ac6a97b75e6f.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](6883da0c-c44e-4d61-9614-af05b56c0a32.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](6abea216-b464-44f5-920f-db054b812154.md) · *ft*
+- [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](6ea44608-e2ff-4ddf-961a-02ef08fb3c25.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](6ebe2c32-f5a1-49a2-a0a1-a88d01a8e119.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](707ecf57-b1df-4c99-adf3-a680d7541337.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](71a8a708-6e0f-4075-ba03-6f8c079322c2.md) · *ft*
@@ -95,12 +134,20 @@
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](db771281-841a-45a3-aede-92f2bd2b5a4a.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](e24339ef-64ec-4334-8d5c-c8b372acf131.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](e3b55bfc-d844-4a7f-b371-07e65ef8f76a.md) · *ft*
+- [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](e808eb88-1fe4-432b-ad32-ffdc65cb3a9f.md) · *ft*
+- [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](eb673277-34a0-4ae4-b341-8b27806e60c7.md) · *ft*
+- [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](ebfaccba-6d30-442c-9fff-ec4a39df5602.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](ed59069b-0af4-4f2c-a594-8a4e16a7a17c.md) · *ft*
+- [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](f2adcb18-6dc1-48f3-9e61-6f503cbe25b0.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](fb4aeb2d-171a-4298-a8b4-5eb8ddc0668e.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](fe48d179-5b8c-42a8-a03d-f65c54b6c793.md) · *ft*
+- [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](fef3c151-c1c7-4486-9400-df2e1a02c9cb.md) · *ft*
+- [Joe Biden’s student loan forgiveness plan estimated to cost $400bn](a0558ecf-3c91-4069-bb2d-2ebf966ad98b.md) · *ft*
 - [Letter: Kwarteng’s mini-Budget is unlikely to be inflationary](24794f10-c7ab-4a3f-a81e-63c94e7d8d22.md) · *ft*
 - [Letter: Public needs reassurance on AI use in justice system](7e390fe7-0edd-4a10-8ee7-a17fae7062c5.md) · *ft*
 - [FT Crossword: Number 17,210](571e468f-a7fa-4798-b5b6-7e697c48703f.md) · *ft*
+- [Letter: Lift the bonus cap and banks just take more risks](9ddd714f-ef3f-4f3a-a3a9-ba2bb11273fd.md) · *ft*
 - [Ending UK non-dom regime could raise at least £3.2bn, study finds](02903c0c-0017-4a8e-8b8d-d7b081396278.md) · *ft*
+- [Letter: Vietnam’s female fund managers buck the trend](0fcd1bfd-1ae4-4076-8a21-8a95f2f670eb.md) · *ft*
 - [Letter: Italy PM’s ‘strongman’ tag](6141b2d2-39b2-4f37-bcfb-0d0d1865e0d9.md) · *ft*
 - [Letter: Don’t scoff at China’s curbs on video games](ebc3d68c-58de-4151-9b77-f7d2d47ba787.md) · *ft*

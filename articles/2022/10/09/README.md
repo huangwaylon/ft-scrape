@@ -1,30 +1,77 @@
 # 2022-10-09
 
-26 articles · [October 2022](../README.md)
+73 articles · [October 2022](../README.md)
 
+- [Indonesia plans to list unit of flagship oil group Pertamina this year](2fc71ec8-0502-428d-9aa3-63c75df043e1.md) · *markets*
 - [‘North Korea has already won’: US urged to abandon denuclearisation ‘farce’](bf3fd056-8d74-4626-ba80-08bad80ca7dd.md) · *ft*
+- [China’s chip industry set for deep pain from US export controls](e950f58c-0d8f-4121-b4f2-ece71d2cb267.md) · *technology*
+- [Christian Jankowoski, at home in Berlin](1e670dd7-3180-4abf-994b-1e0f0414f7b8.md) · *ft*
+- [It’s great to see a third female Tory PM . . .](e6f93649-7155-46ce-a3c9-1eafe564b2a3.md) · *ft*
 - [VanMoof says cost of living crisis ‘very good’ for ebike sales](156ed90d-b609-4a71-9a38-79805f23556a.md) · *ft*
+- [Takeovers and weak pound put spotlight on UK aerospace and defence](da3d0aff-d41f-4696-9482-3c4dac7318c3.md) · *markets*
+- [The future of farming: how global crises are reshaping agriculture](06626f2e-f32a-4021-a94b-6cd2cecd9747.md) · *markets*
 - [Security forces struggle to cope with upsurge in Sahel jihadi violence](f4dccdbc-1760-4b52-a290-ad62e99ea42b.md) · *ft*
+- [Opec oil production cuts bad for global economy, says Janet Yellen](04229ecd-bc58-402b-97f2-a2ecc1a384c5.md) · *markets*
+- [China on high alert as Covid cases rise ahead of Communist party congress](d9c2b333-0ce1-4444-9f21-54bb48193191.md) · *ft*
 - [Japan sets out its stall but visitors may not buy](6f50f398-14d6-44e5-ba3a-0ee40b98b631.md) · *ft*
+- [Is the ‘crypto winter’ melting into spring?](ceee127d-26f2-4a15-b7f7-904e1c33d1c9.md) · *ft*
 - [Algae start-ups: from pond slime to dinner time](5205ef80-7140-4431-a5fe-41bf9ed20016.md) · *lex*
+- [Central banks are risking the best jobs market in a generation](3d1092d1-5dec-47ce-81bc-be5cb99392cc.md) · *ft*
+- [Vladimir Putin blames Ukrainian ‘terrorism’ for Crimea bridge explosion](3b9e8b6e-f299-4303-bf22-1bd8ec97c10d.md) · *ft*
+- [UK’s older workers help fill the hospitality labour gap](6bc27022-6f38-426b-b26c-ab0e7015f0f4.md) · *ft*
 - [The new rules for business in a post-neoliberal world](e04bc664-04b2-4ef6-90f9-64e9c4c126aa.md) · *ft*
 - [London faces consumer growth slowdown, warn West End retailers](49b49aae-b8d3-48f6-b833-66f9fab945d0.md) · *ft*
 - [Economics class podcast: Truss vs the ‘anti-growth’ coalition](668d5daa-90a7-4962-a786-8779d8b51561.md) · *ft*
+- [Ireland’s reunification talk grows louder](c215d0d3-bce7-444c-8b92-94570a6e0338.md) · *ft*
+- [Politics class: Truss finally admits defeat on tax benefit for the wealth](e6ac7148-a83b-445e-9fb1-645616a9d5a7.md) · *ft*
 - [The coronation ceremony for Xi Jinping begins](2f40338a-7dcd-4a55-bbaf-3d62b7e0d8a1.md) · *martin-wolf*
 - [What caused the blast on the bridge to Crimea?](6e807a1a-f5b7-4e04-8770-6dec3835f13c.md) · *ft*
+- [Martin Gilbert exits Abrdn funds’ board over potential conflicts of interest](40d18991-8f83-44db-bdca-25de8b67b863.md) · *markets*
+- [Investors pile out of UK property funds after bond market shock](1335cdfa-9220-4841-8152-332270090d1c.md) · *markets*
 - [US Republicans pull $1bn from BlackRock over ESG investing concerns](41de28af-a487-473e-bc17-5e8cb71f4ced.md) · *markets*
+- [France reassures UK on maintaining winter electricity flows](97dd8bf7-3c32-45b6-8d5f-9e191e6d0532.md) · *ft*
 - [FirstFT: Transatlantic jobs market ‘coming off the boil’](e802d37b-4337-4eaf-8dce-95276a2160af.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](00f456b4-371d-4ef7-9e2c-95e6e892bb17.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](096d4bc0-2a22-40b2-a3ed-1e020023d61b.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](0ba55444-f616-4722-9808-954de7c6dc03.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](1ad300d2-2c3d-45ce-87b6-dce04d321426.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](2118e08a-ceae-432d-8374-8f652691a61b.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](298c49fb-1e36-4e1c-a2b8-e2ad88ef1237.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](32a6d66b-5227-4a9c-ad8e-d96818865c40.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](33205487-8d93-4055-93e5-380208edaa44.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](39920879-a52b-4975-b0bd-64bf14a68900.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](43e79d23-1eef-4bd7-9602-b35cce68b9e0.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](47e8ff4a-c1f4-4e78-92f3-1b441a1b924d.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](48468d09-1080-4e52-8a2c-ce190627837f.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](4e5aec92-767a-41c7-b45f-bd2b103e033c.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](4ef7b971-aa5f-46fe-bd7e-6544d9e34059.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](530f7533-dbb4-46bc-8746-fb5761778d09.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](543929a3-cf3a-49f1-bc7b-93f23f117db4.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](64a3ea1b-a639-42a8-8cef-4eb26fc2e43e.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](6d8d500e-4cbe-4d0c-ab66-3281553fb832.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](708df8c2-ae3c-40c7-a8c9-7a1be6ea48a8.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](79df2686-9b38-472c-bda3-6f7a34f0db3d.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](7ac0977d-84fc-42bb-9a0e-be9393d0cc4f.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](813a26a5-42cb-4d3c-ab44-4a513fc5c049.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](8840c67f-9a7d-4bd8-bc30-ff1331a633df.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](8aac3046-e39f-40e2-abab-e932b9384d26.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](923d3ab9-202f-47c1-92fd-61996015541d.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](97cfab82-06c6-41cc-bc25-fe84b41ef76b.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](a1da7cc7-ef1d-4dc2-9b2e-c28a0cd6100b.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](ac118930-e94f-4635-bfaa-52f23f05a883.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](b7243165-5679-4357-9906-6a325960d35f.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](ba5d2cf0-4463-4041-a46e-f4e54548d0ab.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](bca559bf-0fee-4b1e-bdf8-a829b2e5383a.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](c03ba13e-b2df-4688-9022-4bdbdb8bd9ce.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](c80b10b1-62c8-453d-9551-687ae8a1bae2.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](cf557971-4a33-4a57-8df3-a25691b6bbc9.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](f670c539-d0ef-4c43-9c25-398320f54b7a.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](f886ec18-e7eb-4f15-94bf-9a37327a0395.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](fb8df22a-3adb-40e7-9f8b-0004b6ba2d9b.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](fd1ed37e-e3d1-48ed-ae16-02dd4f991ca9.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](fdcf91db-463f-4822-9661-ecce422677d6.md) · *ft*
+- [Letter: A Europe ‘forged in crisis’ — as Monnet predicted](1bf561d9-9786-4cbb-89c8-49bbfeaf91af.md) · *ft*
+- [Letter: Bartenders and farmers are what US politics needs](7ab53dcb-7713-4bac-8c7d-5dde665876ae.md) · *ft*
 - [FT Crossword: Number 17,221](f0f3402a-62b3-420a-9157-62468d107417.md) · *ft*
+- [Nicola Sturgeon says Scottish independence will secure partnership of UK’s nations](a4c1d264-2712-4779-b0eb-3a02b6c7b729.md) · *ft*
+- [Geography class: Crimean bridge explosion leaves Russian supply lines exposed](9381ba43-2da8-4600-be60-a8793f2f9762.md) · *ft*

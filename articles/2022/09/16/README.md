@@ -1,11 +1,12 @@
 # 2022-09-16
 
-126 articles · [September 2022](../README.md)
+135 articles · [September 2022](../README.md)
 
 - [Letter: ‘There is no greater joy at the start of the day’](ea3041aa-3e0c-4b32-9619-2c35bc52ded0.md) · *ft*
 - [Letter: Quiet quitting; the French were at it 20 years ago](8d512a57-b339-4558-8cb3-195523f3d163.md) · *ft*
 - [Letter: Second-home feature shows FT’s Chinese walls](7eaeaa4c-630b-441f-8c89-feec2f60f00d.md) · *ft*
 - [Southern Indian blockbusters rival Bollywood tales as box-office hits](3109858d-f6b8-4c9b-8f1c-e190cac98d8e.md) · *ft*
+- [Ethereum: environmentally friendly ‘Merge’ update is just the first step](e7c2c6f3-50ac-4fdf-b037-050ab40a4a86.md) · *markets* (lex)
 - [New chancellor seeks to scrap bankers’ bonus cap](2ff93bbb-b208-4619-a30e-8564b1735d93.md) · *ft*
 - [Letter: British lack of deference didn’t help in Brexit vote](123a3538-7e33-4a52-a80b-36397c8386b9.md) · *ft*
 - [Letter: Why doubts persist about Melrose’s takeover of GKN](1c46da00-d104-4c46-8db7-02ad50bda9eb.md) · *ft*
@@ -34,11 +35,13 @@
 - [Italy’s disenchanted southern voters turn against Five Star](252cc6f7-5957-46b4-9922-9c40375619b1.md) · *ft*
 - [Wael Sawan, the Shell lifer taking helm to navigate energy transition](1ca96420-6f5c-4972-9c81-34fbec9a3576.md) · *ft*
 - [Inflation, the Hamptons and an $800 grocery cart](449f30ef-3849-4371-b259-1550867598fd.md) · *ft*
+- [EU energy plans face headwinds from governments as well as industry](f3aa9647-da9c-49c7-a2f7-ee8ad10fab3e.md) · *ft*
 - [Corporate bonds > equities?](03eb3942-82df-43ac-96f7-99ef3253267f.md) · *markets* (equities)
 - [Royal Philharmonic Orchestra: Leoncavallo’s Zingari album review — rich-toned](a4e7c7e5-b56b-4454-a209-e53f7a9b9e13.md) · *ft*
 - [Jake Blount: The New Faith album review — an imagined apocalypse](fc70f1f4-a0a6-4cb4-bf31-bbd361a7c563.md) · *ft*
 - [Julian Lage: View with a Room album review — a kaleidoscope of textures](e51e9132-c04c-43a0-bab2-9b16bc29b677.md) · *ft*
 - [Germany seizes control of Rosneft oil refineries](c1c66e25-ba3c-464e-bca8-b3fa70ebb747.md) · *markets*
+- [Pound hits 37-year low against dollar as UK recession fears mount](e8f0dd45-7480-4e27-a590-a94651b7ac61.md) · *markets*
 - [Falling Chinese birth rates set to drag down global milk formula market](ec401b29-7773-4037-b292-63f47d033112.md) · *ft*
 - [Naked Wines lures back former chief to advise board](82e5c4ae-c423-4255-8dff-b6420492a5e5.md) · *ft*
 - [Corporate bond watch: It’s quiet. Too quiet.](bf06fb94-a5c3-41d1-9702-5f0bc662d803.md) · *alphaville* (markets)
@@ -57,12 +60,14 @@
 - [The market is not an end in itself](0affdc86-0148-4d1e-80f3-4b7e0d2d5bc2.md) · *ft*
 - [The Queen and the difficult decision not to cancel this column](1188b5b5-e91c-4687-8b4a-dbf7d914393b.md) · *ft*
 - [Kamila Shamsie: ‘I write in the most selfish way possible — I write what I want’](8eabe77d-6404-4b78-9349-3ea59abec351.md) · *ft*
+- [The home in 50 objects from around the world #46: rangoli](e54b949e-c175-4847-8d9f-9260682ac5a3.md) · *ft*
 - [David Herbert: ‘This stuff is a looking glass into another world’](2c647253-6148-40af-b5a4-bb340bb80cff.md) · *ft*
 - [The hobbyist foresters buying ‘their little bit of England’](ce428685-f730-48b3-bc17-9f80828417aa.md) · *ft*
 - [Table lamps with a light touch](5a74a17b-d422-42aa-acbb-e4bec97df67a.md) · *ft*
 - [Radical carpenters: ‘The timber just pops’](be05aa95-c726-48d6-8a65-27e481f2c256.md) · *ft*
 - [The choreography of glassmaking](571ab1f8-5f7f-4193-8a68-12d81f939192.md) · *ft*
 - [Hopes raised of £300mn Woodford payout](457e11e3-a4be-4f9e-a877-8c4d7dc4e9ea.md) · *ft*
+- [FT Weekend Quiz solutions](feb8a0fe-ccdd-4059-becc-465a6bef2395.md) · *ft*
 - [Munich Games invokes 1972 massacre in new story of terrorism — TV review](e968b50a-d75d-46cf-bff3-24292d23c8ef.md) · *ft*
 - [A not so tearful farewell to Kenneth Starr](00098693-fcf6-440a-a033-7a6f947a2404.md) · *ft*
 - [FT Weekend Quiz: Andrew Lloyd Webber, ‘The Last Leg’ and ‘The Force Awakens’](2571babc-3582-409a-9c76-8a2db3598139.md) · *ft*
@@ -76,6 +81,7 @@
 - [Scottish business warns recycling scheme will split UK drinks market](c4b72c85-ed8d-4c2d-9e07-fced133a0ad2.md) · *ft*
 - [Gold dips to 2-year low on US rate rise fears](9657e5e1-63fe-490d-8b07-69b89e6dc6d4.md) · *markets*
 - [Tech giants’ dive follows a new Cult of Performance](5438f237-cdfe-45f7-9356-6b32684313b6.md) · *markets* (equities, technology)
+- [German drinks makers suffer as energy crisis hits carbon dioxide supplies](e1009754-3721-4769-a008-c4934284fb25.md) · *ft*
 - [Who escapes the great mortgage reset?](863d3425-306b-46fc-805d-b234db8f294a.md) · *ft*
 - [How to restructure sovereign debt](1f46e9ac-a930-4ec0-b399-0c042c9d147c.md) · *alphaville* (markets)
 - [LME faces new legal action over decision to cancel nickel trades](a84b3263-8cc2-41a3-bd0e-8ebe78319b3c.md) · *markets*
@@ -83,9 +89,11 @@
 - [Arm/SoftBank: float will not decide whether the City sinks or swims](227c26a9-9ef2-4fbb-99a7-f4c483828bcd.md) · *lex* (technology)
 - [Ukraine’s counter-offensive has left Putin encircled at home](1ca316d3-9997-4a1e-aa53-1c7b1fdd62db.md) · *ft*
 - [Russia cuts benchmark rate by 50 basis points](4167f658-40cf-45cc-a77b-f1eb0f2aca3c.md) · *ft*
+- [Nobody’s coming to save sterling](fba5c002-d8ba-4155-850e-92dea63772ed.md) · *alphaville* (markets)
 - [Corporate insolvencies jump in England and Wales as soaring costs bite](116c29df-8747-4c5d-8f27-65042eaa27db.md) · *ft*
 - [Britain has an opportunity to rebuild a global reputation](58e884a1-d642-40e0-af72-4073b11673bf.md) · *ft*
 - [The Lex Newsletter: banking is a reliable unreliable employer](a5de37d4-9acd-4631-ac8c-907f3c750aaa.md) · *lex*
+- [Copycat bank heists multiply as Lebanese depositors grow desperate](daa0b9ef-59f0-447c-8d9f-dbefad5ede41.md) · *ft*
 - [The City and the Treasury have a difficult balancing act](d9054d42-3ab9-45d9-a679-60ea0dab750a.md) · *markets*
 - [Commons Speaker bars Chinese delegation from Queen’s lying-in-state](e293ef14-12ee-42cf-927e-70b38da47968.md) · *ft*
 - [Investors’ Chronicle: Renishaw, Fevertree, Petra Diamonds](14580773-0861-41a9-9849-d7950ca84124.md) · *markets*
@@ -119,6 +127,7 @@
 - [Letter: Some megaprojects need breakthrough innovation](4843660b-4351-4df0-b8e1-0531b36e268f.md) · *ft*
 - [Letter: How the young princess stamped her mark](0fb9838f-dcff-4951-84cb-b44141436c56.md) · *ft*
 - [Letter: Lloyd George was not as fiendish as first thought](32eb9a0d-f265-4b66-a1ef-be31c1dd2e9d.md) · *ft*
+- [Letter: Advertising is right to splash the cash on talent](e05ff9f7-ce45-47c8-8fda-19e0cdbbed6f.md) · *ft*
 - [Letter: How the ‘Freight Train’ folkie acquired her freezer](387dea01-3652-4198-a147-ccb809bddd1a.md) · *ft*
 - [Letter: Trump embodies the Rotten vision of anarchy](5d70834a-c60a-4442-849f-9123a67ad435.md) · *ft*
 - [Letter: British Sikh believes discrimination is a thing of the past](7b00552b-d381-4a6b-a640-5e4985b9c4aa.md) · *ft*

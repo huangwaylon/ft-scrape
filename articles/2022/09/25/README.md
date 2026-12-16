@@ -1,39 +1,59 @@
 # 2022-09-25
 
-51 articles · [September 2022](../README.md)
+79 articles · [September 2022](../README.md)
 
 - [Battery recycling companies in South Korea plot overseas expansion](a042ded4-f197-4723-8570-aa00b513736a.md) · *markets*
 - [Kishida's popularity hit by decision to hold state funeral for Abe](de7b6866-63a4-494f-9498-78bdaac2c8c9.md) · *ft*
+- [Five Brazilian beach and wilderness hotels](cdedb3c9-3075-4bbd-94ea-27477aec9cc5.md) · *ft*
 - [France struggles to overcome its resistance to wind farms](4661b634-9a31-4b7b-a7a2-26b6e9aa6a4a.md) · *ft*
+- [As the energy crisis bites, remember the humble microwave](46fe9a5f-5504-403a-8874-ecf242a46127.md) · *ft*
 - [Unite union chief urges Labour party to set out clear vision for governing](efdb7f96-4de4-4703-8550-04cecf20d8dd.md) · *ft*
 - [EY UK boss defends split, saying it would boost audit quality](74fb6190-7819-4fa6-99be-994fee09edb8.md) · *ft*
+- [Some Saudis fear being left behind despite oil price boom](5970b3fb-6b57-489a-90ba-8348783e2d5c.md) · *ft*
+- [Men who get their legs broken to gain height are not entirely mad](ad8c753b-916c-4feb-ae6e-312b87a4aa6c.md) · *ft*
+- [Brazil’s election and the search for an economic revival](d0659b93-0f93-46b1-9aed-52ca04c6a9cf.md) · *ft*
 - [How NFTs shook up the art world](fe6380ea-1a45-4279-a28d-e5f6ae952dea.md) · *ft*
+- [CEO narcissism: big signatures signal inflated egos and poor performance](1cebaf40-7362-487c-bd33-d52e2265a5a8.md) · *lex*
+- [Italians go to the polls in closely watched election](22627c2f-5bf6-454d-9e8a-97b7ac1ece64.md) · *ft*
 - [Liz Truss to review visa schemes in bid to ease UK labour shortages](de5e54e2-c4e5-43eb-8821-860f52d5d1e3.md) · *ft*
 - [Death toll from Iranian protests climbs to 41](c2e002bf-296f-48fe-b928-64b866fbb4b1.md) · *ft*
 - [Step into these technicolour worlds](bf16976c-dd9d-46a9-9a16-e16f553fd372.md) · *ft*
+- [Inside Maison Colbert: at home with the modern surrealists](db81562b-1297-451a-9f2e-61f68b91d5f5.md) · *ft*
 - [US gas export pioneer’s venture flounders amid ravenous demand](689c3e6e-a529-49a1-a0f0-820f4f7d6830.md) · *markets*
+- [Labour unveils £8bn plan for green investments with private sector](331a0465-4125-49d7-bf79-d4eaf90ce60c.md) · *ft*
 - [Russian forces step up pounding of Ukrainian cities](ab4d0ced-2f32-419d-a015-a748a8c681f3.md) · *ft*
 - [IMF bailouts hit record high as global economic outlook worsens](eddedee3-669d-42cc-9597-33609a8bff99.md) · *ft*
 - [Superfans accuse Disney of taking the Mickey](b33d1a4c-ff13-4ebe-b923-741c7b259484.md) · *technology*
+- [Urgent rewriting of EU fiscal rule book will depend on trust](28f64f9f-8613-4c8d-85a8-30d387eba41e.md) · *ft*
 - [EU fears losing influence in Latin America as trade deals falter](ab8a14bd-beb7-4ffc-82c6-9bf5b8013712.md) · *ft*
+- [Kyiv’s western allies boost nuclear deterrence after Putin’s threats](e7212f93-6635-40eb-a356-c8e1bb14cea3.md) · *ft*
 - [Japan’s yen intervention is ineffectual but inoffensive](7fcbb839-1c52-46a2-9f96-8e6afb67f785.md) · *markets* (ft-view)
 - [The Ronan empire](496acf8a-efbe-4646-baec-416871460afc.md) · *ft*
 - [Liz Truss’s chief of staff is being paid via private lobbying firm](9f85f44c-a7ee-4eae-9202-0a38b06fc236.md) · *ft*
+- [Kwarteng invokes Thatcher but UK faces very different times](c41a1bf0-af55-476f-bb44-acf81cf454ac.md) · *ft*
 - [Anti-mobilisation protests spread in Russia](6b694942-3501-479e-9b6a-0eabd856b45c.md) · *ft*
 - [From ballots to blast-off](96a4993a-c8e9-4566-89a9-11c241be2f2b.md) · *ft*
 - [UAE agrees LNG deal with Germany as Berlin looks to replace Russian gas](0065dfcc-4519-41b6-9883-92e7ff13777d.md) · *markets*
 - [UK ministers review post-Brexit green subsidy plan for farmers](2533d2b8-54ff-4951-acf2-f3df2179af44.md) · *ft*
 - [Politics class: Keir Starmer under pressure from within Labour party to back UK electoral reform](ab80850e-5941-472b-b1ab-98ea9aaec4d4.md) · *ft*
+- [Economics class video: Rising temperatures can prove fatal for farm workers](fb67c6e4-973a-4d0a-9175-05d047cbc7f6.md) · *ft*
+- [Kwasi Kwarteng vows to stick with tax cuts despite investor jitters](5b9d1f87-dc78-4626-bb08-507561c6176a.md) · *markets*
+- [Giorgia Meloni’s rightwing bloc storms to Italian election victory](9b0cd8f3-61d8-410d-97c5-3756b91c24ab.md) · *ft*
 - [Economics class: UK’s yawning current account deficit raises financing risks](fd2839de-9ee8-497f-8499-6d17af9c417f.md) · *ft*
 - [Likely victory for Italian right portends risks but no lurch into extremism](5baf2c8a-4ed8-4061-9e10-467276e5f356.md) · *ft*
 - [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](117f3121-0738-4ee4-9e72-375ab3794565.md) · *ft*
 - [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](193ef45b-a59a-4775-903b-fe3a7658b3b9.md) · *ft*
 - [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](1c627860-645a-4360-969c-b1773bd2134b.md) · *ft*
 - [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](215b1907-cf94-4385-89b2-6dd0135f2bba.md) · *ft*
+- [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](227be0b9-85f3-42b2-a42f-6dc3eb9b1ddb.md) · *ft*
 - [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](24ae190b-a8ea-4f14-a610-149e3f200f52.md) · *ft*
 - [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](24fde3da-a31b-46ad-8852-61afa2bda9c8.md) · *ft*
 - [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](30f6105e-f05f-4cae-80d0-5eb89a3c77c5.md) · *ft*
+- [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](31f94db3-77c7-4d9a-8314-2deea109d5ba.md) · *ft*
+- [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](3ab609cd-d433-4888-9dc4-fc48299de3e2.md) · *ft*
+- [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](3de059e3-7431-4735-a903-b37704ebc615.md) · *ft*
 - [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](4c32d4a6-bdcb-458d-a83e-7a2713d4ab0a.md) · *ft*
+- [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](58504a33-14e7-4c2b-96fb-5774e3614268.md) · *ft*
 - [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](61290e9d-f52c-48ba-bf08-38af5ed36ab2.md) · *ft*
 - [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](67381a3b-a8d1-4093-a271-e5cbbe4a92b9.md) · *ft*
 - [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](6be41119-4c01-4721-b1da-024917202356.md) · *ft*
@@ -45,11 +65,19 @@
 - [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](7ead8f1c-0522-4d54-b3ac-538bb1c01524.md) · *ft*
 - [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](8a79e8ca-7669-4945-bca7-0e9e43592dbf.md) · *ft*
 - [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](a232b89a-8505-4365-bd88-6a447d9604bd.md) · *ft*
+- [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](a5732fbf-be09-477f-ba01-9742e8a4fc21.md) · *ft*
+- [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](a592a26f-08c2-4ea0-a11d-b4dd933e2697.md) · *ft*
 - [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](a5bb37c7-de74-432c-9ec0-97eec9ded43a.md) · *ft*
 - [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](aba85b00-3654-440e-b9c1-12de558ad92e.md) · *ft*
+- [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](ac80d510-40a9-4740-8431-3fdabaef0d1d.md) · *ft*
 - [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](b25dfe7a-6948-4661-b906-7620722027ff.md) · *ft*
+- [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](b470ec6a-fea9-4350-b733-30c8b4adb4f6.md) · *ft*
 - [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](b7a5b61f-f8a5-4380-8969-81f753c4f7ef.md) · *ft*
 - [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](bfc7b75c-728e-4518-bd41-de7cc9282524.md) · *ft*
 - [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](cfb7d346-795d-4273-a2d3-d82845a1fd96.md) · *ft*
+- [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](e69a3a9b-38d2-48ca-9258-5feae070d36e.md) · *ft*
+- [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](e6ab3b56-f510-4c6f-a865-40d0ffd99d53.md) · *ft*
+- [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](ece66b4e-0ce3-432b-96e6-1c50a562c8af.md) · *ft*
 - [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](fbebc2bc-12a6-40ff-aa82-3ed33bbb9082.md) · *ft*
 - [Letter: Job of pension trustees is to stop such investments](312241c3-4e18-4b92-b0e6-5bfc84ba84a5.md) · *martin-wolf*
+- [FT Crossword: Number 17,209](2307b26b-5a4e-459e-888e-6870ef120d25.md) · *ft*

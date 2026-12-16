@@ -1,9 +1,60 @@
 # 2022-10-26
 
-5 articles · [October 2022](../README.md)
+56 articles · [October 2022](../README.md)
 
+- [Rishi Sunak elevated to leadership of the Tory party and prime minister of UK](91d918c4-2d76-44d6-9099-b6a952b9b173.md) · *ft*
+- [Letter: Investors cannot ignore Hong Kong’s rights record](3309e653-d284-4972-a629-8b56789771df.md) · *ft*
+- [Letter: All states must vote down EU Energy Charter Treaty](975903c7-9ad3-4ac6-a690-4225726945b4.md) · *ft*
 - [Letter: Look both ways before stepping into a driverless car future](1647caa4-bd89-4901-b3df-edd0786e00cc.md) · *ft*
+- [Inside the world’s most expensive addiction clinic](5c2a4a9e-01a6-472c-8e56-ce6d9e9398c2.md) · *ft*
+- [The bear hasn’t broken passive yet](bac8a952-895b-4b0c-bf17-c4035a51266b.md) · *alphaville* (markets, equities)
+- [From East Berlin to Beijing, surveillance goes in circles](17a9f8eb-4887-4140-b3cc-798da9b23de8.md) · *technology*
+- [ECB to start talks on shrinking balance sheet amid bond market turmoil](a28fe5d6-3beb-4794-b49c-aff4fabc0cd7.md) · *ft*
+- [Google earnings fall on lower ad sales](17348109-7805-4841-bc57-1f616e536655.md) · *ft*
+- [A shock looms for governments over inflation-linked bonds](b80a6127-1eab-48f8-b2cb-37e8f22d6da7.md) · *markets*
 - [‘The greatest innovation in the history of bankruptcy’](1cad5ce3-6096-4c8d-b640-0ebea5f2c301.md) · *ft*
+- [SK Hynix calls US tech export controls to China ‘painful’ and slashes spending](4fe91d82-4a83-4ae3-840d-321c3dd54148.md) · *technology*
+- [Burnt-toast Britain](a5c6088c-d607-4375-ae40-fdeadc5df170.md) · *alphaville*
+- [Barclays profits beat estimates as trading revenues soar](254cf2b1-d090-4804-b6a4-0e0d43536ff3.md) · *ft*
+- [Peloton offered Barry McCarthy $168mn package to be chief executive](d93b7a10-8ebd-4137-bc25-c71100db7116.md) · *technology*
+- [Households forgo air fresheners and vitamins in cost of living squeeze](5f7f8943-5c86-4246-a338-116c5310cf26.md) · *ft*
+- [Germany allows Chinese shipping group a stake in its biggest seaport](9cd82f3e-4aa6-44eb-93a1-890f46c2f9f6.md) · *ft*
+- [Hunt seeks breathing space with new date for UK Autumn Statement](305fe7c4-69d3-4b9c-b484-96bd4a7920da.md) · *ft*
+- [Mind the gender gap on corporate climate action](88ff4f0e-1198-42d7-aeae-419be09eaab4.md) · *markets*
+- [The Lex Newsletter: Giorgia Meloni learns from Liz Truss’s fiscal disaster](57905da7-3084-49c4-a8aa-5d4f64f4ee8e.md) · *lex*
+- [America’s brittle consensus on Ukraine](99e4412c-b95a-4fb2-8149-670960b3034f.md) · *ft*
+- [Singapore proposes crypto rules to bolster consumer protection](9074c158-bd38-4355-92dc-30e3d4ea0c01.md) · *markets*
+- [Air Liquide: gas group has room for expansion](30aff5b0-ff4f-4abe-8486-99f683571bab.md) · *lex*
 - [Apple critics hit out at latest App Store changes](19d068c9-55d5-428b-8130-5fce338b33fb.md) · *technology*
+- [ICMA warns of eurozone repo “dysfunction”](9f4dadb1-c538-4c50-802b-55c5a22e098e.md) · *alphaville* (markets)
+- [Music business scrambles to contain fallout from Kanye West controversy](83126f95-1982-4062-b77c-41afe1d5afcf.md) · *technology*
 - [Barclays: bank sees no problems but prepares for them anyway](20eb00d9-f113-4d9b-a471-5f077bf639bf.md) · *lex*
+- [Sweden’s private schools set for boost from new government](7bf1fe8d-c440-4cf2-8615-ac06c40031b8.md) · *ft*
+- [South Africa to transfer up to two-thirds of Eskom debt to government](a7e86be5-8b9a-477f-bfd3-04645e9f1a81.md) · *ft*
+- [DUP unmoved by last-ditch attempt to restore Northern Ireland assembly](797f5416-c45b-4473-9a23-3085dde6e89a.md) · *ft*
+- [How to make free money less attractive in a credit crunch](7611c411-9917-437a-a5b6-cf42e4b0a7ba.md) · *alphaville*
+- [Bank of Canada nearing end of monetary tightening, says governor](3124c03b-db13-41a7-a8a2-abf5ea2edb4b.md) · *ft*
+- [Nigeria fails in request for compensation over Glencore corruption](351ad331-2be1-41e2-a503-195939cd8c71.md) · *ft*
+- [EU banks: loan lags pad easy quarter but economic pain only postponed](b8892acc-9fef-4ab2-83b9-8f8c0b3e56f5.md) · *lex*
+- [Europe’s Franco-German motor needs mending](cd26b534-cbdf-4407-ba1c-6430f0bdc918.md) · *ft-view*
+- [US exports record oil volumes as fuel price tensions build](c4adf3d8-e7fc-413d-a69d-eb7ae9207e0a.md) · *markets*
+- [Labour seek measure of new PM after combative Commons debut](b9062cc6-068c-4324-85d5-0ee1932a487f.md) · *ft*
+- [Meta’s value plunges by $89bn amid falling sales and rising costs](9e457f1a-ee9f-419d-b8aa-2b54f7809705.md) · *technology*
+- [FirstFT: ‘A historic moment for Credit Suisse’](a4d1fb97-8638-4dcd-9b2d-1379c53f124c.md) · *ft*
+- [Live news updates from October 27: Musk vows not to turn Twitter into a ‘hellscape’, Putin denies plans to use nuclear weapons](46f6e465-3efc-4ab4-bda8-fd41f32efafa.md) · *ft*
+- [Live news updates from October 27: Musk vows not to turn Twitter into a ‘hellscape’, Putin denies plans to use nuclear weapons](60d1dba7-12f4-4c3b-a278-a52c7087c16a.md) · *ft*
+- [Live news updates from October 27: Musk vows not to turn Twitter into a ‘hellscape’, Putin denies plans to use nuclear weapons](6668a6b4-9da8-42dc-bc5d-bf14b0b45f33.md) · *ft*
+- [Live news updates from October 27: Musk vows not to turn Twitter into a ‘hellscape’, Putin denies plans to use nuclear weapons](6b2c03fd-c430-4881-b4af-d6413995fc1e.md) · *ft*
+- [Live news updates from October 27: Musk vows not to turn Twitter into a ‘hellscape’, Putin denies plans to use nuclear weapons](6cb91ece-db87-4a2e-98c8-ba896acf0d18.md) · *ft*
+- [Live news updates from October 27: Musk vows not to turn Twitter into a ‘hellscape’, Putin denies plans to use nuclear weapons](a17a3172-68c3-442d-88db-f71cd11abbbc.md) · *ft*
+- [Live news updates from October 27: Musk vows not to turn Twitter into a ‘hellscape’, Putin denies plans to use nuclear weapons](c1eea933-3f47-4a3f-97ef-d6167f09abc4.md) · *ft*
+- [Live news updates from October 27: Musk vows not to turn Twitter into a ‘hellscape’, Putin denies plans to use nuclear weapons](ce9c9611-b949-4c59-89ef-b964ba28a65d.md) · *ft*
+- [Live news updates from October 27: Musk vows not to turn Twitter into a ‘hellscape’, Putin denies plans to use nuclear weapons](d13a76ca-fbfc-49af-a40d-ce5fe56f5903.md) · *ft*
+- [Live news updates from October 27: Musk vows not to turn Twitter into a ‘hellscape’, Putin denies plans to use nuclear weapons](d35be872-25e1-4ea0-979c-b01156bf237d.md) · *ft*
+- [Live news updates from October 27: Musk vows not to turn Twitter into a ‘hellscape’, Putin denies plans to use nuclear weapons](e14c5155-e429-49af-8ec3-03daf1e9c808.md) · *ft*
+- [Live news updates from October 27: Musk vows not to turn Twitter into a ‘hellscape’, Putin denies plans to use nuclear weapons](e795b917-1ddd-4000-b50f-87d82ddb4107.md) · *ft*
+- [Live news updates from October 27: Musk vows not to turn Twitter into a ‘hellscape’, Putin denies plans to use nuclear weapons](f9bb3c9f-4284-4f25-9f80-e417ef93cc11.md) · *ft*
+- [Live news updates from October 27: Musk vows not to turn Twitter into a ‘hellscape’, Putin denies plans to use nuclear weapons](ffc51567-7345-451a-b838-6f368255d544.md) · *ft*
 - [FT Crossword: Number 17,236](14cb9e95-b7e7-49c0-86a5-1856172bdee9.md) · *ft*
+- [Letter: Labour can reframe the debate around wealth tax](6d4caf4d-167d-4c27-bc65-1b896cdf4e2b.md) · *ft*
+- [Letter: Ukraine casts shadow over Pinker’s optimistic vision](db09abd1-5e92-45f4-87bc-241dd49f5adc.md) · *ft*

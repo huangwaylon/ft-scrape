@@ -1,6 +1,6 @@
 # 2022-08-25
 
-131 articles · [August 2022](../README.md)
+133 articles · [August 2022](../README.md)
 
 - [China’s distressed asset funds struggle to profit from collapsing property sector](d7cdd672-79cd-4487-9a37-b0abfa86dc04.md) · *ft*
 - [Tech IPOs: quiet market creates backlog of companies waiting to go public](a505a793-9601-485b-ac8a-55785f910b03.md) · *markets* (equities, lex, technology)
@@ -28,6 +28,7 @@
 - [Joe Biden’s student debt cancellation triggers ‘inflationary fire’ fears](64cf6021-53a9-47c0-9880-df310765b82e.md) · *ft*
 - [Germany needs its very own Marshall Plan](a80d0bee-5840-44ef-8c29-a9f7ce342762.md) · *ft*
 - [Agustín Carstens: ‘It’s very important central banks let people know what is happening’](bac15cb3-bbc4-48bf-88d0-7b67ad4949e7.md) · *ft*
+- [Can Jay Powell stick the landing?](7142b693-01e9-4ba1-a594-c1de24bad506.md) · *ft*
 - [Rich People’s Problems: Saving the dinner party with McDonald’s](abec900e-ecce-4c17-aae2-ac913ab9574d.md) · *ft*
 - [Do I have to give my ex shares in our business?](604f3900-f9fc-4e66-80e4-f0cc2d096ffc.md) · *ft*
 - [Fast, cheap, deadly: the budget drone changing global warfare](948605a1-cf6c-40ea-b403-9a97d72be2cf.md) · *technology*
@@ -48,6 +49,7 @@
 - [North Korea reports new Covid cases after claiming ‘victory’ over pandemic](0a4c486a-058b-48ca-b854-329ef20ccea7.md) · *ft*
 - [Markets bet UK interest rates will hit 4% by May](d5a5031e-1a55-45ac-8569-eef807f528b8.md) · *ft*
 - [The strange world of energy prices](ac8a54c3-d1ee-4e11-aa28-44c385b9131a.md) · *ft*
+- [The carbon footprint fixation is getting out of hand](7135e4d8-96ec-4c2f-984b-855f1c83300a.md) · *markets*
 - [Inside New York’s newest — and most expensive — hotel](b1956a5f-6492-43a4-8aa6-dbdf6492ec9d.md) · *ft*
 - [A Beautiful Ending by John Jeffries Martin — on the bright side](db2f5778-bb5a-4cbc-9d9d-38101a6fbca5.md) · *ft*
 - [Hackney’s Café Cecilia: a fashionable crowd and a pig called Arthur](0c1e3969-5b28-4938-b026-79c7fb6fd5e1.md) · *ft*

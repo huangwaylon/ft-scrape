@@ -1,6 +1,6 @@
 # 2022-08-09
 
-119 articles · [August 2022](../README.md)
+120 articles · [August 2022](../README.md)
 
 - [Xi Jinping grasps ‘knife’ of internal security to complete grip on power](cff2160d-a279-4562-ba43-3d56ba99f06d.md) · *ft*
 - [Colombia’s new president admits war on drugs is lost](fbc2b4d3-80f2-4bce-8c99-29506ed17dcd.md) · *ft*
@@ -88,6 +88,7 @@
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](22b3351a-50ac-42aa-8682-1667a2798584.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](278cc211-52eb-468c-ac53-d03e71e46cdb.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](320da56a-ac9c-4392-ac73-d315a0223658.md) · *ft*
+- [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](3bb67008-fb8f-44d7-9d2b-e22945cb7cd7.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](48375ad6-09c8-464a-83c8-94468dd622ea.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](49861c3e-86b7-4088-a6eb-793a03ddf5df.md) · *ft*
 - [Live news updates from August 10: US inflation eases slightly, Trump pleads Fifth Amendment in New York probe](52f088fa-eb16-4165-a846-f020b2540b05.md) · *ft*

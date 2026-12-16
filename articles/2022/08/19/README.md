@@ -1,6 +1,6 @@
 # 2022-08-19
 
-118 articles · [August 2022](../README.md)
+121 articles · [August 2022](../README.md)
 
 - [Letter: Charities need same loan access as small businesses](933af77b-17f4-45ce-90ed-9812483e840f.md) · *ft*
 - [Letter: Next up, let’s bring back the Zanzibar leopard](3335d26f-4059-44fd-8b01-45dc6c232dcb.md) · *ft*
@@ -63,14 +63,17 @@
 - [Wealth managers warn retail investors over rising inflation](a4b1250b-1730-4a7e-a75b-9fc2114380ae.md) · *ft*
 - [Oluwole Omofemi’s rapid rise to Nigerian art royalty](48217065-1aa9-403d-bf5d-feab6bd10cf1.md) · *ft*
 - [FT Weekend Quiz: ‘The Princess Diaries’, Tennyson and Laurence Oliver](f85a6890-4511-40be-be2e-9ee8ae324b6f.md) · *ft*
+- [FT Weekend Magazine Crossword Number 603](ca793162-4b06-409a-a08c-aa926d093779.md) · *ft*
 - [Where do landlords think the UK property market is going?](4b24b666-888c-42f2-8ba4-c0536afb9bb2.md) · *ft*
 - [More smelters face closure as Europe enters power-starved winter](0906df5d-1b92-4de1-95d6-3ae7b1055897.md) · *markets*
+- [UK’s FCA fines Citigroup £12.5mn for trading oversight failures](a180d226-10a6-4c9f-990e-8be719dd0bc2.md) · *markets*
 - [Starling Bank’s Anne Boden: ‘I was ashamed to be a banker’](f54013a5-ddd0-4d77-a4b5-a8d3d6c44a76.md) · *ft*
 - [Dating apps should spark love across the political divide](d3e53d5e-f9d5-425a-a728-d4851a352758.md) · *technology*
 - [FT Cryptofinance: Bitcoin needs a story to sell](14cfb2cb-79f4-4ef9-ad08-11264175ed9f.md) · *markets* (technology)
 - [Air travel chaos begins to ease but is there more trouble on the horizon?](a27f29e1-8a53-46c3-a778-f3785be5df8a.md) · *ft*
 - [WWE: body-slammed boss dives out as new champ grapples sale rumours](5f57fa3e-4aa8-47b8-9f49-7760434c93b3.md) · *lex*
 - [Italy election frontrunner says she will not put Covid funds at risk](50c53dc4-4976-453f-959e-512dd9454022.md) · *ft*
+- [How Tiger Global withdrew its claws when the tech bubble burst](a4ab8f36-f539-4673-bfa5-82e77cf34777.md) · *ft*
 - [Just Eat Takeaway: iFood sale will whet appetite for Grubhub disposal](b4f6cd39-8776-4e40-8f18-d52ffe48ec7a.md) · *lex* (technology)
 - [Heatwave leads to surge in housing subsidence claims across southern England](e2dd1e47-254c-43fe-8c86-0c6b52be5c21.md) · *ft*
 - [Privatising water was never going to work](f752468a-58e2-4928-9e3b-ee5bcce252aa.md) · *ft*

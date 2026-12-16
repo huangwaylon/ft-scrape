@@ -1,35 +1,114 @@
 # 2022-10-17
 
-31 articles · [October 2022](../README.md)
+110 articles · [October 2022](../README.md)
 
+- [Japan hopes surge in foreign tourist spending will offer upside to weak yen](7ca839e6-0a6b-43cd-b354-ab003724d1f4.md) · *ft*
+- [Japan’s biggest refiner Eneos on acquisition trail despite yen fall](5889ef8f-025c-4142-b25b-abfe199df706.md) · *markets*
+- [Letter: Pension fund chickens come home to roost](1dc71589-5f82-4b18-9613-ba540d834b31.md) · *ft*
+- [Letter: A welcome but tardy move from Citigroup](dcbb7733-3043-4dac-8692-9eb411efe327.md) · *ft*
+- [Letter: It’s not the Fed’s job to act as an aid worker](2de82968-b932-4d24-90d2-daccfb6bde0b.md) · *ft*
+- [Gilts and pound rally as Jeremy Hunt aims to steady market with fiscal plans](7a544189-68f2-425a-9cf7-def8960c505b.md) · *markets*
+- [Soaring gas prices put North Sea back on exploration map](35cd36fe-1272-4f88-8885-b84f6563c4f6.md) · *markets*
 - [Less elitism, more inclusion: the legal industry aims for change](39258b2b-845e-4155-a75c-2f7af9cff19b.md) · *ft*
 - [Chinese and Russian companies dominate in race to tap Bolivia’s lithium](7c12bb7e-26fe-49b3-939f-376cc1ee76e2.md) · *ft*
+- [Is it time to start sucking up to Labour?](11e49677-05bf-40b0-9ef6-b6ae1e14b278.md) · *ft*
+- [Letter: Complicated to explain, harder still to understand](63a8a31f-4b82-4ee7-b2cc-6e5a2d909e56.md) · *ft*
+- [Letter: LDI managers are like ill-prepared harriers](64ab4f0c-4998-4e78-a3df-a62dafe875e3.md) · *ft*
 - [America’s green revolution comes to coal country](70920b90-57ee-4bf1-834f-d584a9b360cf.md) · *ft*
+- [A collective will to tackle global challenges needs more tools](94c007db-727a-4624-8f41-e7277f6352ea.md) · *markets*
+- [Letter: Big Oil presents straw man arguments for the energy crunch](8e2c6c74-a2ab-42d6-a268-340d9ec947c4.md) · *ft*
 - [This man can find your dream watch](0e7fb207-06b8-44a0-ba35-55e4d0a1d279.md) · *ft*
 - [Free trade has not made us free](c8d550f9-c7c1-4eef-a6cc-3db3af298f1b.md) · *ft*
 - [Berlusconi’s sideswipe shows Meloni faces task to keep rivalries in check](42f588df-5632-4ca6-8f2b-f51e0fab0e04.md) · *ft*
+- [Shantaram, Apple TV Plus review — much-awaited adaptation is a wasted opportunity](2f637b6d-a9af-4523-b71b-fd5ad9faf86b.md) · *ft*
 - [Israeli work permits offer slight relief to ‘exhausted’ Gaza economy](b246af87-1ab9-4e1c-8935-31f2a277626b.md) · *ft*
+- [Greensill creditors turn focus to crucial insurance test case](390f22cb-390f-487e-8c55-8444ee358852.md) · *ft*
+- [Asset Management: Investors sound alarm on UK commercial property](9ef8c5d5-6d55-4796-b833-ea679df5d6c0.md) · *ft*
+- [EU seeks temporary power to set maximum gas price](99343eef-2386-42e9-95a9-ec210bf49392.md) · *ft*
+- [Jair Bolsonaro attacks Lula on corruption in first head-to-head debate](27e8a949-c3c8-4298-99c1-8c56c31231b1.md) · *ft*
+- [Why Silicon Valley has failed (so far) to disrupt the IPO circus](61262ad8-54b3-4b6c-b2c8-0b752145d0af.md) · *alphaville* (markets)
 - [Liz Truss apologises for chaos caused to Britain by mini-Budget](d4f8b0c9-1c45-464b-b7d1-c1c2d37311e6.md) · *ft*
 - [Credit Suisse reaches $495mn mortgage settlement with US prosecutors](182fb7d0-4906-47ea-9063-ac8efd633966.md) · *ft*
 - [Further reading](3acf5c04-c8c6-4c91-aaac-96bd9e6ab95f.md) · *alphaville*
+- [China delays GDP data release in middle of Communist party congress](7fde9d30-0754-48cd-8502-658c175cd99b.md) · *ft*
 - [Russia carries out drone strikes in central Kyiv](c33aed34-c2ea-4068-9ca1-457736887c5d.md) · *technology*
+- [Wall Street stocks rally as traders turn to corporate earnings](68f11b9f-ad85-456a-a398-6a1c54605c85.md) · *markets* (equities)
 - [China state banks step up dollar sales to support renminbi](b4a75f35-ccf1-4bec-8596-f3ed4ec6de6c.md) · *markets*
+- [Fumio Kishida orders probe of Moonies after outcry over Japan political ties](7bc566a7-1f98-4647-9d9c-db143e8c3001.md) · *ft*
+- [Disney warns France that future blockbusters could bypass cinemas](29fbbb2c-7eef-4b6b-8c46-f05d395f55cf.md) · *technology*
 - [A difficult truth plagues Tory pledges on tax and spending](373b82eb-bc48-4b90-910c-e9d653a34135.md) · *martin-wolf*
+- [South Korea launches military drills with the US as tensions mount with North](134adedd-844c-425d-b706-1248b5be5080.md) · *ft*
+- [Say hello to the ladderless tight](f47e6ae9-f37c-4411-b8e3-b875e7aebc0e.md) · *ft*
+- [Podcast review — Black and Gay, Back in the Day is a portal into the past](257c79c3-af80-4775-852c-6b5329f8e969.md) · *ft*
+- [Rambert Dance’s Peaky Blinders is an exhilarating spectacle — review](d84c37b8-12ca-4aee-9489-0b684fa3902d.md) · *ft*
+- [EU warns Iran of more sanctions over alleged weapon supplies to Russia](fb688526-5d09-4c03-9a43-16ccd18d4728.md) · *ft*
+- [Met chief calls for ‘radical overhaul’ of police force after damning review](9645a2ab-7974-45b1-b1e1-2d94bd998d95.md) · *ft*
+- [Diplomacy should not be a dirty word in the Ukraine war](6e0a904a-b6e1-482f-9e3f-437531396ebc.md) · *ft*
+- [The ups and downs of decoupling](24e0b2cf-d88a-4599-8fe2-8b90b98462d0.md) · *ft*
 - [Skills gaps will force companies to do right by their compatriots](a95840de-26f7-4fb1-8c15-eaf373779cd8.md) · *ft*
+- [Older women voters hold the power in the US midterms](3abe2d57-e328-468b-9a63-b14d197556a8.md) · *ft*
 - [The Polish problem for the EU’s green drive](d09c2e67-a25d-4874-9bd3-9d5aa35966b0.md) · *markets*
 - [Rummaging through the UK bargain bin](d20f8801-1bbf-4216-b87a-2709b2662b1f.md) · *alphaville* (markets, equities)
+- [Hans Niemann recovers well in St Louis, while 13-year-old becomes England’s youngest master](52ca2242-dab8-44f7-a8da-f42f8bbbff6c.md) · *ft*
+- [Kanye West to buy extreme ‘free speech’ app Parler](82129228-c827-4ad8-b935-2d3478bf8c02.md) · *technology*
+- [Gilts: Hunt sources his policies from the bond market crowd](42d6536d-c019-4e07-a741-5546f7f5bd98.md) · *markets* (lex)
+- [Shale oil pioneer Harold Hamm to take Continental Resources private](519686d6-8145-4711-a2e1-43d87167dc45.md) · *markets*
+- [Roxy Music blur past and present at the O2 Arena, London — review](6bfbe7ae-c7a7-4abe-ae6d-9cbc497d0b5a.md) · *ft*
+- [UK executives stunned as chancellor shreds ‘pro-business’ mini-Budget](b17a696e-2efd-4c44-b841-3042061b2710.md) · *ft*
+- [Juan Diego Flórez and Danielle de Niese light up Royal Opera’s La bohème](aa83f90e-bacb-42b5-8df1-2f97f7063fa5.md) · *ft*
+- [Meet Jacob Rees-Mogg, British sun god](1698582d-8ff3-4c40-a215-3ea0b15b5c77.md) · *alphaville*
 - [US and UK agree to bolster co-operation on Russia sanctions](928e0050-9737-4a28-816f-b2f039c2cee5.md) · *ft*
+- [Yen weakness sparks fresh questions about further Bank of Japan support](f7a05547-08a6-4e67-9754-9cdd3caba388.md) · *markets*
 - [National Grid warns Britons of blackouts on ‘really cold’ evenings](d31fbbd6-8325-43b7-94e4-29101cfe6045.md) · *markets*
+- [It’s not the Bank of England’s job to help ailing energy companies](6266e491-57b3-4979-9073-543f4a91a97c.md) · *ft*
 - [Swedish parliament backs Ulf Kristersson to be new prime minister](0b28d03f-20fc-4d29-82c6-6adc0fabdc04.md) · *ft*
+- [The drug wars don’t work, they just make it worse](59ecb472-fe39-486f-aee8-13ad475dca28.md) · *ft*
+- [UK high court rules insurers can include furlough scheme when assessing loss](5df371c3-9595-498a-b7e0-e03bcf1327bf.md) · *ft*
+- [Jeremy Hunt reads last rites over UK’s low-tax ‘mini’ Budget](0e8be9a0-191b-46a1-aaf6-1581da3c2c12.md) · *ft*
 - [Harold Hamm: buyout of Continental Resources relies on debt capacity](74565771-cae3-464b-a060-1454f74326fa.md) · *markets* (lex)
+- [The incumbents strike back](119f239b-d887-4863-bd6c-33cb61fb3ed0.md) · *markets* (technology)
+- [Trussonomics abandoned as UK re-embraces financial orthodoxy](34ab7ff5-a891-4725-9a7b-fdf3b27d2f6c.md) · *ft*
+- [Time running out for Liz Truss, say Tory MPs](5c4827ab-9882-4cbb-a2ba-049dc5f363bb.md) · *ft*
 - [Germany extends life of nuclear power plants until next April](3f48c18f-0348-46b0-a082-3bf07e14e589.md) · *ft*
+- [SoftBank writes off £450mn after dumping THG stake](859387a3-7f2e-4189-a91a-bae258c32789.md) · *technology*
+- [ExxonMobil accuses Russia of ‘expropriation’ as it exits oil project](3f46cfb0-68d2-4d29-b98e-1d7628d4638a.md) · *markets*
+- [EU weighs paying for Musk’s donated Starlink internet service in Ukraine](73a4b1b8-b266-40f2-af66-ea9f69a40a7e.md) · *technology*
+- [Shehan Karunatilaka scoops Booker Prize for genre-busting second novel](93087ed2-ce14-4958-a4c2-34882ab7abdb.md) · *ft*
+- [UK workers to suffer 20 years of lost wage growth, says TUC chief](36667457-dcea-4fc4-a2f0-74a86224ebe1.md) · *ft*
+- [FirstFT: Private equity circles fallen stars of pandemic IPO boom](12756661-4294-4361-bd64-cf65ca31f5c1.md) · *ft*
+- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](05facca8-3937-4512-ac06-ee149020c40c.md) · *ft*
+- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](07b9bd3b-3a6d-4869-9017-734b7cb49506.md) · *ft*
+- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](0812694f-d494-4e5e-ba97-d3039a93604b.md) · *ft*
+- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](0ced2874-e567-48d4-b615-ae121cf16956.md) · *ft*
+- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](1b5d563e-2a9f-47a1-9b74-1150fbd9f2c4.md) · *ft*
+- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](20f1cafb-2865-4528-8be2-cf4f6281d56f.md) · *ft*
+- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](352c0d66-0ee4-4280-a671-e9775e3bcf41.md) · *ft*
+- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](3f3d47fc-3f68-4c39-af1c-1d18680292a1.md) · *ft*
+- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](3f760ea0-20e4-4875-95f5-3f09f7f064a2.md) · *ft*
+- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](5fb18bcc-79d8-4180-9d4f-4c791d546975.md) · *ft*
+- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](6e5a27c8-74ae-4deb-a01a-a526a35fd295.md) · *ft*
+- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](764aa343-9804-42c4-bada-c9ab48f3aad3.md) · *ft*
+- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](7aaf06d0-4c81-42f2-bd76-6aef0313c812.md) · *ft*
 - [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](8b91d531-d530-4642-872e-667f82722331.md) · *ft*
+- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](955592d6-b60f-487b-9d47-a18b3795643e.md) · *ft*
 - [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](974238cd-3913-43eb-bfa4-41ea7eeee885.md) · *ft*
+- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](9dc2ae31-121d-4874-a25b-8994d7c9b323.md) · *ft*
 - [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](a154a2d8-93e3-4ad3-85a3-53437f67ac95.md) · *ft*
+- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](a75a45e8-80e6-4ccf-850a-1b45fe53e0d2.md) · *ft*
 - [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](b3db0459-4650-4477-a448-7e557f1b8739.md) · *ft*
 - [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](b9bb4523-3955-45cd-8a6f-9eaec061680d.md) · *ft*
 - [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](cefa1784-6164-4e68-8456-3d8e827d0056.md) · *ft*
+- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](d41e087d-9871-4565-8f8d-5b0ee6d1f908.md) · *ft*
 - [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](e85fd38a-ad32-40ed-b370-bbc3c10e8a1d.md) · *ft*
+- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](efb17905-6846-404e-b4d9-cca93bcb8f09.md) · *ft*
+- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](f0ab6cb6-ca6d-443a-981c-ce7affe1ee05.md) · *ft*
+- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](f408365a-ee69-474d-a7e7-6c9b74a1f5e8.md) · *ft*
 - [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](fefb0ddf-e03c-4d8b-8f5d-e5a38597d24d.md) · *ft*
+- [FT Crossword: Number 17,228](6a3e06c0-356c-435a-b56f-32ae90ee92b9.md) · *ft*
 - [Letter: NHS ‘sacred cow’status prevents balanced debate](0e5f9bb2-be16-4463-b822-52ee327917df.md) · *ft*
+- [Letter: Truss plight recalls Rome’s ‘year of the four emperors’](fb57dc95-473c-40bc-a631-0d0628baa85c.md) · *ft*
+- [What the eclipse of Tencent by a liquor company says about Xi’s China](61ac1bb2-63ed-4655-88b1-5d968f15e357.md) · *technology*
+- [Investing slows as UK cost of living crisis bites](aa304d07-e264-41e8-8e46-44d5756f2fd7.md) · *markets*
+- [Online fraud an ‘afterthought’ for crime agencies, say MPs](a2f7ae31-64c5-41e4-afcb-e8c06c67abe4.md) · *technology*
 - [Venture debt: down rounds push start-ups to seek funds elsewhere](19df688d-ece5-461a-bffb-9000c81b03b4.md) · *markets* (lex, technology)
+- [Letter: Farming can be more sustainable without cutting yield or profit](39a668a9-bb06-4084-a4a6-1b37c6a3d831.md) · *ft*

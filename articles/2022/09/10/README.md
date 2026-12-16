@@ -1,6 +1,6 @@
 # 2022-09-10
 
-20 articles · [September 2022](../README.md)
+21 articles · [September 2022](../README.md)
 
 - [US warns of sanctions for buyers that flout price cap on Russian oil](e5b63797-1aad-46cd-ab30-c1b5d014b140.md) · *markets*
 - [FT Weekend: The legacy of Queen Elizabeth II](fa445bed-ca24-43f3-b250-2040b85204c5.md) · *ft*
@@ -20,5 +20,6 @@
 - [Investors cool on property groups as tide of cheap money recedes](4c35e65d-acb5-4c0b-97f7-81637051e02f.md) · *ft*
 - [Lightning Ukraine offensive pushes Russia back 70km in a week](e6681e70-ea25-42b5-b590-b8675336bcd9.md) · *ft*
 - [Designer Alexandra Golovanoff’s guide to Paris](02732b68-cb74-4652-8ef1-46e5f67b176c.md) · *ft*
+- [Charles III proclaimed king in ceremony televised for first time](0f3cbd2b-aec8-4d76-8ae9-159f577cf147.md) · *ft*
 - [King Charles III in his own words](bd5e64c4-1d33-4ad7-807a-fb02b5b914f7.md) · *ft*
 - [Ukraine’s lightning advance near Kharkiv leaves Russian forces in disarray](2a26a9d9-9866-4479-b2c5-aeee791e6e0e.md) · *ft*

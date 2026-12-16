@@ -1,0 +1,41 @@
+# 2022-11-08
+
+37 articles · [November 2022](../README.md)
+
+- [Letter: Biden camp overstates the existential threat](cac28c3b-5aaf-4c62-bfb8-91ad001a0f5c.md) · *ft*
+- [Hong Kong takes on Singapore for Asia’s crypto crown](e90add6d-326e-4898-b8c1-78f98f2d6929.md) · *markets*
+- [One in 5 Britons have felt workplace discrimination, survey finds](e8799f48-77cf-4a83-a427-b5f92cbdd54a.md) · *ft*
+- [UN chief warns of ‘tipping point’ as world leaders meet for COP27](e43ebc6f-d5a4-482a-9bdb-0a3946479c7e.md) · *ft*
+- [‘Loss and damage’ stalemate is at breaking point as COP27 begins](e74f8b16-c2d4-40d7-97e4-aef733676cf3.md) · *ft*
+- [South Africa’s green deal on coal power cut fails to ignite](212bfb0c-dc50-4988-b62e-2bcd8202d92d.md) · *ft*
+- [Ocean fertilisation revived as climate change alarm grows](bff05e39-da22-4d2e-9be0-383fb46e94c9.md) · *ft*
+- [Power Failure by William D Cohan — a gripping chronicle of General Electric](0df26d6b-4c3f-4c49-aaf8-20c40acbebf0.md) · *ft*
+- [Middle management job cuts raise fears of US ‘white-collar recession’](b06bfbda-619c-4f16-ae9b-26a66d609db2.md) · *ft*
+- [Alex Katz at the Guggenheim, New York — consoling yet scintillating](ba53f8bb-7a1e-407b-bba2-11d33a70b418.md) · *ft*
+- [Climate tech to save the planet: Hype and hydrogen](3451bcd7-4044-4422-a594-d88daec54fb2.md) · *technology*
+- [Tech’s odd couple](cd6d3dc3-f2b1-41d9-9cc5-d42abf6fb39b.md) · *unhedged* (markets, technology)
+- [Shares of Indonesia’s Blibli climb in $509mn IPO](e5d055b5-1ecf-4a66-bfe6-7a1670fa76ca.md) · *markets* (technology)
+- [Primark struggles to restore sales growth in Europe](3c5ad38a-d502-4acf-8100-c8ad7a4277a9.md) · *ft*
+- [US stocks rise ahead of midterm election results](38e0e5fe-3b87-4b76-8a59-5edc0b665504.md) · *markets* (equities)
+- [Turkey raises $1.5bn in dollar bonds as emerging market sell-off cools](a2204a35-75bb-4cd3-bd53-62d188171f86.md) · *markets*
+- [Carlyle blames market volatility as fundraising slows to $6bn](3db42688-2714-4519-a17a-45e5fe6a88af.md) · *markets*
+- [Why is the Democratic economic message such a hard sell?](07d5c256-0d3a-400b-84f2-0fcc449e1e0d.md) · *ft*
+- [The energy crisis crashes the climate conference](3ef4fd07-2f61-49b3-a143-8469d501c8e6.md) · *markets*
+- [Bjørn Gulden confirmed as Adidas chief executive](066855d6-3ab8-4510-bf71-48a6dd61182a.md) · *ft*
+- [Kendrick Lamar at the O2 Arena, review — a beguiling blend of analysis and entertainment](017d4e8d-68c1-49b2-8b26-a4ab3bcf7733.md) · *ft*
+- [German police raid UBS over Usmanov money laundering probe](b2d52bfb-ed64-4fd8-b9cd-03fcc06a3319.md) · *ft*
+- [Europe should not be complacent on energy security](b2316953-be18-487d-ae28-050e599d958c.md) · *ft-view*
+- [UK university staff to stage ‘biggest ever’ strike in November](3ae47c30-2a1c-4457-a154-dae7a3ea010f.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](15f4d0d5-9d1f-417d-ab4e-52813c534f27.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](17cc50af-91aa-4ed3-8fad-0eea554e8fd5.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](2d769772-cd64-497c-879b-68afbc5ca939.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](4517312a-207d-4b10-96b2-17f3e90cdfe6.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](ac4ddc37-d35c-4581-968d-47155873d265.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](bab3819e-0228-4f2c-a4a5-5b20d99b8f73.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](bd847b37-68ea-4913-b2a0-7395ccfb107a.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](cd263c7e-d77a-4821-9cae-2b754ac24836.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](d699152f-8a8e-45fc-82cf-9eda6f026e05.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](e96e5710-3f51-401d-bcd5-f57bc81c4f7f.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](f465361b-4683-4bb5-a89f-629ef3742abf.md) · *ft*
+- [Brookfield quits insurer’s board in dispute over Josh Harris’s venture](a8304cc6-7a29-41b7-9584-30cd8c1f0049.md) · *markets*
+- [The loneliness of the long Covid employee](dfb725ec-4c87-4f9d-b3ee-889186aab5e8.md) · *ft*

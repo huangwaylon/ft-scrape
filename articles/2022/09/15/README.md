@@ -1,6 +1,6 @@
 # 2022-09-15
 
-125 articles · [September 2022](../README.md)
+129 articles · [September 2022](../README.md)
 
 - [Guo Guangchang’s empire under scrutiny as Fosun shares fall](eb25137a-13eb-43e1-b765-1b700be1d6c4.md) · *ft*
 - [Patreon: fight for talent makes creator economy more costly](31e13c3f-9d29-44a2-ba38-4b44b9269eaa.md) · *lex* (technology)
@@ -15,6 +15,7 @@
 - [Fortress China: Xi Jinping’s plan for economic independence](0496b125-7760-41ba-8895-8358a7f24685.md) · *technology*
 - [Citi insists its new Málaga office isn’t a gimmick](f77ecc75-e8f5-40d1-ab93-da1a7a4b268f.md) · *ft*
 - [Russia faces defeat in Ukraine](5805788e-38e0-44f7-9c73-536443405e09.md) · *ft*
+- [Uniqlo steps up clothing repair service](6902482f-8c2c-4713-964b-10bd660b3564.md) · *ft*
 - [Tax traps warning for over-65s returning to work](67f711c6-8ceb-4876-a63a-2b9e2c25df00.md) · *ft*
 - [Michael Palin: back on the road again](f9e4833d-fc58-4291-89e5-33239369ff44.md) · *ft*
 - [Who Killed My Father review — grief and poverty furiously warp a father-son relationship](84a82e39-3110-43bf-a9db-80494f56b774.md) · *ft*
@@ -25,6 +26,7 @@
 - [Workers’ push to link wage rises to inflation unsettles central bankers](3af9cfb0-df3d-4e64-9411-7747515577df.md) · *ft*
 - [Bridgewater unit ramped up bets on China Gold ETFs in Q2](83fe4012-860f-46f9-b4bc-5a0fbc441b54.md) · *markets*
 - [Russia faces defeat in Ukraine](966573a6-c7d3-4949-9672-524cf59ffb9d.md) · *ft*
+- [Artist Lorenzo Quinn scores with World Cup commission](7a97cac3-f6cd-4c6b-8b16-5a0b11a92654.md) · *ft*
 - [Putin and Xi: still partners with ‘no limits’?](78f43811-48d7-463d-aa34-e9f9a6713ab6.md) · *ft*
 - [US stocks are not cheap yet](ba13fcf3-cf84-4e4b-8bd1-a4ce3a21f273.md) · *unhedged* (markets, equities)
 - [Enhanced tax headaches](848de2fe-7c18-4cb5-8e71-848702cef556.md) · *alphaville*
@@ -49,6 +51,7 @@
 - [Why US shale won’t come to Europe’s rescue](56420a90-3347-444f-b310-5fefe8be0ff4.md) · *markets*
 - [The rollercoaster ahead for the economy and investors](4eb4cf2d-be59-4fb9-bef9-5e0dd9e8b031.md) · *markets*
 - [The Book of Goose — a tale of female friendship worthy of Elena Ferrante](99566218-14a7-4c8c-b926-5b5f4d49ad43.md) · *ft*
+- [FirstFT quiz: the week in news](7b20e9b3-d148-4591-a18f-3415f727ed06.md) · *ft*
 - [Smarter machines risk creating dumber humans](6dcd3779-5d9d-41af-92fc-ec8823f7ec62.md) · *technology*
 - [John Lewis warns staff over bonus as losses widen](78bb273d-0aca-4793-9185-84dfcbb90252.md) · *ft*
 - [Public confidence in Bank of England’s inflation stance at record low](8a54d5b7-485a-4050-a8d5-ac3ed98a166b.md) · *ft*
@@ -119,6 +122,7 @@
 - [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](d45c7038-5e5c-4575-8b00-9b3731d0366f.md) · *ft*
 - [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](dc9217d8-4ba4-4a5a-a3b6-860eff03ccea.md) · *ft*
 - [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](e010e064-a4fb-45f4-b351-3e5b0cca898e.md) · *ft*
+- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](e6a29023-15a0-441d-819c-034b0c4092a2.md) · *ft*
 - [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](f5bf73b4-6978-4065-b9ad-850ed6515418.md) · *ft*
 - [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](f87e928c-8c28-4a47-bab9-14742676daa7.md) · *ft*
 - [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](fffc48de-d2b9-4ab2-add2-38c730ccf691.md) · *ft*

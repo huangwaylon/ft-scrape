@@ -1,6 +1,6 @@
 # 2022-08-30
 
-116 articles · [August 2022](../README.md)
+127 articles · [August 2022](../README.md)
 
 - [Rakuten founder embroiled in scandal as investors pile on pressure](19e6d153-799e-4099-ac9f-ff182dde5583.md) · *markets* (technology)
 - [Water companies award themselves large bonuses while discharging sewage into UK seas and rivers](be419037-9ea0-4485-9a12-a7dd5569a97b.md) · *ft*
@@ -9,15 +9,19 @@
 - [Chinese borrowers pile pressure on banks with early mortgage payments](9e0f1270-4d26-446a-9755-31d30e413dfb.md) · *ft*
 - [Airlines braced for grim winter as economic slowdown threatens recovery](a12baa14-70ad-4db1-9bf9-46fde9d99a20.md) · *ft*
 - [Workers cut pension contributions amid cost of living crisis](97138d87-8091-44c2-a35b-12c4257369aa.md) · *ft*
+- [Investors stick to ESG commitments for a greener future](57cb6e86-f38d-412f-8fbe-8649dc0cab5b.md) · *markets*
 - [The daunting in-tray facing Britain’s next prime minister](da16c3a4-3466-4e25-b9f3-cd47ceb4f2ec.md) · *ft*
+- [UK electricity monopolies under scrutiny over network investment](4dbce4a9-24c4-481e-b803-e0a4a34c21cb.md) · *ft*
 - [Delays for new passports add to troubles for travelling Britons](ac3c8910-9892-41f4-a1af-649fc284ea63.md) · *ft*
 - [How the Prince of Wales turned perfumer](c620b3c0-b795-4187-99bb-900b0a393b01.md) · *ft*
 - [Best of Money Clinic: Flying solo with your finances: managing money as a single person](847618b7-9842-44c1-9bb1-528c15ce91dc.md) · *ft*
+- [Eurozone inflation forecast to stay higher for longer as gas prices surge](40cec809-3279-4066-add6-fbc31953e6c2.md) · *ft*
 - [Climate envoy John Kerry seeks restart to US emissions talks with China](a1007c8b-4b9d-4ba1-8587-6cee53ed43fa.md) · *ft*
 - [Sea kayaking in St Columba’s wake](fd5603b1-5796-44f7-80bf-1e6bb5fa07e5.md) · *ft*
 - [‘Everything is overpriced’: Tel Aviv balks at soaring cost of living](afa1137f-816f-4a42-8246-f89cdcfef3b0.md) · *ft*
 - [Jim Chanos vs private equity](85e7df72-df44-4528-b47e-b638c2c06468.md) · *markets*
 - [Actors worry that AI is taking centre stage](7c26a93f-88ec-4a50-8529-7df81af86208.md) · *technology*
+- [‘On a par with the Russians’: rise in Chinese espionage alarms Europe](282aed88-de6e-4356-8a46-5718943853c4.md) · *ft*
 - [Morgan Stanley orders internal lawyer to supervise block trading desk](540567ec-66b9-4858-bbe8-982e643c16fa.md) · *markets* (equities)
 - [Soul survivors from Motown’s golden age](f9a3a429-c5ac-48a5-ab5d-694b09fcbe39.md) · *ft*
 - [Big US mortgage lenders turn screws on smaller rivals as rates rise](7b9035b4-8da6-4721-b9ae-dd7712c28c8d.md) · *ft*
@@ -27,12 +31,14 @@
 - [Takeda targets global vaccine market after approval of dengue jab](e3bf8740-e239-4839-9dc5-0d01b49a67d5.md) · *ft*
 - [Morgan Stanley beefs up block trade supervision](4497c98f-e6a3-46c2-a77d-ae7d9919b869.md) · *ft*
 - [A sceptic’s guide to crypto: NFT mania](9c8d0c40-462a-48bb-8515-dabe4d646a35.md) · *technology*
+- [Regulator warns as South Korea investors pile into leveraged ETFs](5a9921cf-1486-4897-90eb-6f6dee8e6503.md) · *markets*
 - [Morgan Stanley beefs up block trade supervision](95811840-c193-405e-a7de-fe7c0cfcbcc3.md) · *ft*
 - [EU speeds up energy market intervention](0491a58d-b72a-497c-bf11-3de2a62e677d.md) · *ft*
 - [A sceptic’s guide to crypto: NFT mania](cd6651ef-fb78-4fd8-b6d4-8e4462be3715.md) · *ft*
 - [Woodside profits increase six-fold as demand for non-Russian gas soars](a4b8f7ac-ce42-4283-b6bf-830cd2c0f185.md) · *markets*
 - [Mahathir Mohamad urges Asean to move towards China after US’s Taiwan ‘provocation’](0f80bc63-7e07-4396-a496-2c125c597014.md) · *ft*
 - [Further reading](40650506-b1c4-4034-9a62-ae97dd7ae78e.md) · *alphaville* (markets)
+- [NFT.NYC party at the end of the world](51fb32b0-74e5-4b19-9eb5-bfeb1ccb5ac7.md) · *alphaville* (markets)
 - [Wall Street stocks drop for third straight day on rate rise expectations](ecd2e5fc-300b-4d7e-8238-75867009421e.md) · *markets* (equities)
 - [Inside Politics: Cold wind blows](ca46cd67-1c3e-419c-b181-cbe937868a5b.md) · *ft*
 - [Gazprom calls complete stop on gas deliveries to France’s Engie](d84041cb-a6df-4ea5-8eeb-87c47132d945.md) · *ft*
@@ -50,12 +56,14 @@
 - [Papers, Please — a game of agonising choices](b72cd338-98be-4b94-a0c0-17c7592f6270.md) · *ft*
 - [Heavy explosions in Kherson as Ukraine battles to retake city](0b13ad42-ec41-449a-aa90-3e1a46700639.md) · *ft*
 - [Elon Musk cites Twitter whistleblower as new grounds to cancel $44bn deal](a77d4001-628f-4d13-b864-f68d89b340b4.md) · *technology*
+- [Cleric’s supporters withdraw from Baghdad’s green zone after 30 die in unrest](49dc0b76-b6f6-43b3-aa70-c4e7f39d6bcb.md) · *ft*
 - [China’s intellectual property landscape is maturing](9080589c-b05a-425b-a5d7-6ee30d53a6f9.md) · *ft*
 - [China Communist party congress set to elevate Xi Jinping to third term in October](9f62035b-65a9-48bb-b9b9-ab69cfe627e9.md) · *ft*
 - [Syngenta IPO: climate change impels R&D push at agrochemicals group](bbb9ea98-f58b-4d2d-8aaf-afaf28ed75d0.md) · *markets* (lex)
 - [War in Ukraine has shaken the EU’s power dynamics](2206a011-8769-4205-a5d1-f98492cb73b5.md) · *ft*
 - [England’s councils plan ‘heat hubs’ as residents fear soaring bills](9222ebfe-b78b-4c12-b9db-c2526494ed30.md) · *ft*
 - [Investors bet against UK government bonds on rising inflation fears](6facf534-015b-4d5d-bf52-07d6277ab831.md) · *markets*
+- [Revolution Beauty shares to be suspended as results miss deadline](439f5221-7607-48db-8a5c-e7c31cbc0a58.md) · *markets* (equities)
 - [Inflation bites Wall Street where it matters](545b6d3a-85e3-4ee3-adca-76f094735b9d.md) · *alphaville*
 - [Tough economic times lie ahead](b2ca227e-9fd2-4f47-8a35-18b176a864f0.md) · *martin-wolf*
 - [Contract bridge: Best defence solves high-level competition question](4fa8de6e-9558-4270-be14-6894c357bf27.md) · *ft*
@@ -68,6 +76,8 @@
 - [Taiwan shoots at Chinese drone over outlying island for first time](8f74b570-f752-4315-859f-b2417a83a638.md) · *technology*
 - [O’Leary expects Ryanair to lure passengers from more expensive rivals](d9afe40a-29e5-406c-938f-84090095284e.md) · *ft*
 - [Kochava/FTC: crackdown could end private Idaho of adtech data brokers](799709dd-3840-4a26-b897-cc6a30986887.md) · *lex* (technology)
+- [Gas prices slide in UK after record-breaking rally](2da73f46-4de0-4eca-ac61-60052062493c.md) · *markets*
+- [London mayor warns of fare rises as TfL signs government support deal](39195056-f353-4ec0-a3a9-fe305388d4bb.md) · *ft*
 - [Rishi Sunak warns of risk that markets lose faith in UK economy](dd35044a-c568-41bc-bcdf-adf659c485d6.md) · *ft*
 - [Last Soviet leader Mikhail Gorbachev dies aged 91](8a5b8585-60a6-4678-a7d8-ce7f7f9f1fb3.md) · *ft*
 - [FirstFT: Trump accused of obstructing DoJ probe](eb46d7e8-92a8-48d6-ae09-3ac8046366c3.md) · *martin-wolf*
@@ -80,6 +90,7 @@
 - [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](04e12ea4-bab6-4bc6-9f16-d7ddb00db325.md) · *ft*
 - [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](0be6880f-3798-4217-beca-9bc8153eeda6.md) · *ft*
 - [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](12570677-3fe7-4bc6-b19a-cf4b36a27f25.md) · *ft*
+- [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](13331f8e-d608-4be9-80f6-a371a8d5ad5e.md) · *ft*
 - [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](1aee025f-4eb7-4075-badc-c33161032d07.md) · *ft*
 - [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](1b824369-5b90-4323-a246-64e82d47d1ed.md) · *ft*
 - [Live news updates from August 31: FDA approves Omicron vaccines, Eurozone inflation rises to record high](25456622-69f3-419d-a354-d161b7b1a377.md) · *ft*

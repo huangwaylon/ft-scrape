@@ -1,9 +1,11 @@
 # 2022-09-20
 
-161 articles · [September 2022](../README.md)
+186 articles · [September 2022](../README.md)
 
+- [Banks struggle to offload Citrix debt glut in sign of weak credit market](dd3a5dea-ec0d-4657-b536-8af68687bdab.md) · *markets*
 - [Hurricane Fiona leaves more than 1mn without electricity in Puerto Rico](15d37511-4aea-4129-8927-4abaef55d4dc.md) · *ft*
 - [ESG activists see executive pay as tool for raising standards](36e3143b-6c6f-4991-b310-46c07e7c3e02.md) · *markets*
+- [Fund targets transition for big industrial polluters](af261761-cd44-471f-9be8-4f0b29b4f572.md) · *markets*
 - [European companies forced to take a closer look at supply chains](9eb90a4f-2a97-4db4-b010-17b48c391ff6.md) · *ft*
 - [Biodiversity quickly rises up the ESG investing agenda](abbcec95-0154-40cd-83b9-d988bd3271b9.md) · *markets*
 - [‘Green’ funds warned of hazardous grey areas](716a039b-4267-4946-aa9e-389600c47937.md) · *markets*
@@ -16,15 +18,19 @@
 - [Beware the rise of the black box algorithm](3d5556c5-520e-497a-aa5e-2546c5bc50cf.md) · *technology*
 - [Boris Johnson and Covid dramatised in This England: ‘People might say we went too easy on him’](b9bca18e-13e2-4685-a785-0f3c6fed5c40.md) · *ft*
 - [Are the British really the worst idlers in the world?](65548d1a-42b7-497b-8ef3-20288704450b.md) · *ft*
+- [Spate of attacks leaves Brazilians on edge ahead of election](cb95f0c4-0933-4837-a109-bd6876632383.md) · *ft*
 - [Support urged for oil and gas workers wanting green reskilling](974babc6-4223-4c06-a2a9-87b23765575a.md) · *markets*
 - [Swamp Notes: US Democrats on the offensive](305e2f01-c23a-4cec-92cb-6c786ba0c189.md) · *ft*
 - [Goldman Sachs hunts new revenues in EU transaction banking push](01b65b53-f937-4816-9eee-ee4495e77df6.md) · *ft*
 - [Niger questions wisdom of sustaining world’s highest birth rate](312e4f7f-69a6-4a21-91a2-2657249fd6b4.md) · *ft*
 - [France sets course for a nuclear renaissance](ce27b34a-b6d3-4bb3-840b-f4b1c8436641.md) · *ft*
+- [Companies that buy Amazon marketplace sellers suffer as dealmaking dries up](fc30da6b-7d86-45b2-bf91-ae1193b5def4.md) · *technology*
+- [Europe lags China in race for electric car supply chain](a79e1277-6e34-4ece-b624-bc7fb5c93875.md) · *markets*
 - [Russia weaponisation of gas spurs clean energy push to secure supply](50816240-9b68-43a8-8541-c3a728d63799.md) · *markets*
 - [Federal Reserve under pressure to back up hawkishness with rate projections](5615d631-a8bd-4580-a34f-802a32791b8c.md) · *ft*
 - [We tried to buy our way into The Queue. Here’s what we learned](ecf50b47-4e1a-4cef-ba38-e4eff0ae33a9.md) · *alphaville*
 - [‘Fast charging needed’ to drive EV sales — BP future mobility chief](48dbf7ba-eb1a-4c3e-a71f-0fe52b021cec.md) · *ft*
+- [Hedge funds take aim at UK fund management groups](cbdfcb42-6c70-499c-999d-7e1cda0e4bd4.md) · *markets* (equities)
 - [Under-fire US fund manager pulls controversial sponsorship of climate sceptics](b4d1c0c5-b9e0-4df2-b7e0-c0f9f460fe7b.md) · *markets*
 - [End of sub-zero: Europe ditches negative rates as inflation surges](004a237a-adb3-4c01-be8f-2e04f2cfe295.md) · *ft*
 - [EU asylum agency accused of covering up ‘irregularities’](3cea0214-0260-44e0-ada2-ae942cbb4782.md) · *ft*
@@ -41,6 +47,7 @@
 - [China EV maker seeks $1bn in Hong Kong’s biggest IPO of 2022](ab14fdae-0c1b-4da0-9325-6da8f4243b5a.md) · *markets* (equities)
 - [Big Tech delivers](004856f4-c470-4eaa-a881-412c451528b9.md) · *unhedged* (markets, technology)
 - [Ecuador reaches $1.4bn debt restructuring deal with China](34f5a690-639d-4d70-a742-e088ee74bd62.md) · *ft*
+- [European banks make slow progress on gender diversity at the top](a64d91dd-b434-4b58-bfd6-9f804501cb9d.md) · *ft*
 - [Australian mining major Fortescue to invest $6.2bn in net zero push](18bcdc67-5d77-4b68-9975-71a057708a7f.md) · *gillian-tett*
 - [Live news updates from September 20: Lagarde says rates need to rise fast, ‘Spac king’ to return $1.5bn](0b0839ef-cb74-4e0f-b4bb-666976d7361d.md) · *ft*
 - [Live news updates from September 20: Lagarde says rates need to rise fast, ‘Spac king’ to return $1.5bn](1129fe80-ed66-432a-8c6e-87f2087fe97b.md) · *ft*
@@ -61,15 +68,21 @@
 - [Live news updates from September 20: Lagarde says rates need to rise fast, ‘Spac king’ to return $1.5bn](740394f8-d870-4942-9fdd-94f51bc96e3d.md) · *ft*
 - [Live news updates from September 20: Lagarde says rates need to rise fast, ‘Spac king’ to return $1.5bn](96e8e6db-e63e-4f3b-99c9-0a78c0abef69.md) · *ft*
 - [Live news updates from September 20: Lagarde says rates need to rise fast, ‘Spac king’ to return $1.5bn](a338fb68-86e7-4066-b635-62ae5e87dcb8.md) · *ft*
+- [Live news updates from September 20: Lagarde says rates need to rise fast, ‘Spac king’ to return $1.5bn](b067faf4-74f0-49a7-a7a9-d5b30dc2ee1b.md) · *ft*
 - [Live news updates from September 20: Lagarde says rates need to rise fast, ‘Spac king’ to return $1.5bn](b5655594-e04e-45ef-865d-a4de142a2d50.md) · *ft*
 - [Live news updates from September 20: Lagarde says rates need to rise fast, ‘Spac king’ to return $1.5bn](c8f143c1-3434-4dfa-b543-fd6d8a407c07.md) · *ft*
+- [Live news updates from September 20: Lagarde says rates need to rise fast, ‘Spac king’ to return $1.5bn](d3db391e-02a6-4495-a9ca-fd9085468879.md) · *ft*
 - [Live news updates from September 20: Lagarde says rates need to rise fast, ‘Spac king’ to return $1.5bn](ddfac790-8177-4c0c-bed7-8cb2d0fc028c.md) · *ft*
 - [Live news updates from September 20: Lagarde says rates need to rise fast, ‘Spac king’ to return $1.5bn](e240ce8d-e3c6-4119-a6d3-d5927f3049e2.md) · *ft*
 - [Live news updates from September 20: Lagarde says rates need to rise fast, ‘Spac king’ to return $1.5bn](e356f0ed-eba6-45c6-9099-9d3f21f285b3.md) · *ft*
 - [Live news updates from September 20: Lagarde says rates need to rise fast, ‘Spac king’ to return $1.5bn](e3aca2ca-e99d-459e-a4a4-b748af63b36b.md) · *ft*
+- [Live news updates from September 20: Lagarde says rates need to rise fast, ‘Spac king’ to return $1.5bn](f6cc5133-c288-4861-9f14-c9ff0e84a4a8.md) · *ft*
 - [Live news updates from September 20: Lagarde says rates need to rise fast, ‘Spac king’ to return $1.5bn](f6f6a71e-b22c-42e9-85c4-d6cb4c4ccebf.md) · *ft*
 - [Mike Ashley to step down as director of Frasers Group](9e3d6a66-3bd2-4df5-b48f-63b2c2243002.md) · *ft*
 - [Further reading](1e70b1c9-b715-46fb-b63e-e9a03aed9161.md) · *alphaville*
+- [US stocks retreat ahead of closely watched Fed rate decision](7d1be1d4-8dd1-4cbf-8d74-756812c83987.md) · *markets* (equities)
+- [European Investment Bank resists pressure to fund gas projects](b00ea2e5-78a0-46c5-b2b0-33e6a40b96af.md) · *markets*
+- [Pub group Fuller’s expects its energy costs to more than double](9d285935-6604-4a65-be8b-804c800328dd.md) · *ft*
 - [Polluted waterways are gaining political momentum](a709d2a8-47ed-4d3f-a62d-bb70f379d03f.md) · *martin-wolf*
 - [Sweden’s interest rate rise is biggest in three decades](9e04fd55-50a3-47f9-88c9-03f2bbd8b681.md) · *ft*
 - [Future chief’s planned departure hits share price](5acae985-cdcc-42c4-8ff5-92475a84ddc6.md) · *ft*
@@ -83,16 +96,21 @@
 - [Classic games prove lucrative in wave of nostalgia](10462d65-cab9-46f0-824e-66d3fdf3f230.md) · *ft*
 - [Leveraging up the World Bank to fund a global rescue](995bdadb-7ddd-43f8-9f67-6e41962be2cd.md) · *ft*
 - [How to do cryptic crosswords: a handy guide](711698d5-af60-4c9b-ab2e-83519844dbd1.md) · *ft*
+- [Britain’s love of tradition comes at a price](ca619b11-283a-4845-938a-c2300fd8eb5f.md) · *ft*
 - [Mmm – Margate: where the grub is as good as the galleries](ea6cb16c-4628-4205-8212-d8700be0e95d.md) · *ft*
 - [Sanjeev Gupta’s auditor quit after lack of evidence to complete work](62f29c35-70b4-4a86-8178-bdff0af91934.md) · *ft*
 - [Liz Truss vows to take on ‘vested interests’ and boost UK economic growth](d5fb57ae-ee9d-42ce-b283-da9a51961d21.md) · *ft*
 - [Blackstone sells Butlin’s back to former owner in £300mn deal](065f1dfd-b5f4-4db8-a43a-92e6f46ffba0.md) · *markets*
 - [Spac booster Chamath Palihapitiya throws in the towel](52afc374-2dbc-457b-a42d-dbb54496135c.md) · *markets*
 - [Chess: Carlsen resigns after one move in Niemann rematch](9fa38010-ece4-48aa-a640-c08236b6968f.md) · *ft*
+- [What We Owe the Future by William MacAskill — our obligation to the unborn billions](bd9e8141-b97e-4e7a-8038-8d1dbe99d54d.md) · *ft*
+- [Black, navy and pearls: how the royals dressed to mourn the Queen](af416ca8-3527-4ddd-ae95-23140b0353a9.md) · *ft*
 - [Mike Ashley: Frasers will benefit from shedding maverick status in City](86ee8c9d-9eca-43ac-a09d-cb54fb2d7564.md) · *lex*
+- [Contract bridge: Initial plan updated by information inferred from bidding and early play](ffb9e6be-ed2c-4387-ae08-91d945f12416.md) · *ft*
 - [New York climate week: John Kerry calls for reform of global financial bodies over climate change](931fe889-2b9f-4132-8803-c1b3222ff48c.md) · *ft*
 - [A look inside the FT’s nonexistent anti-entrepreneurial war room](5ac5846f-e434-4f85-89b3-68fecef8637d.md) · *alphaville*
 - [Cunk on Earth, BBC2 review — Diane Morgan’s airhead narrates the history of the world](e6e7e2db-33ee-4430-af7f-ada66786e1ff.md) · *ft*
+- [UK asset managers: hedge funds profit from the misfortunes of peers](bf57be83-a818-483d-a552-60d84f477820.md) · *markets* (lex)
 - [‘Magic numbers’ are clouding the climate debate](7e047a60-c2eb-47ed-b6bf-fff4260079c9.md) · *ft*
 - [Nato accuses Russia of escalating Ukraine war](5b941171-550b-415c-b95f-2f92ceedb89f.md) · *ft*
 - [Venezuelan security forces guilty of systemic abuse, UN report finds](bccecf57-039b-470f-9fc2-fdc7c1d55460.md) · *ft*
@@ -100,9 +118,12 @@
 - [US private equity firm in talks to buy Russian-owned refinery in Italy](559c2abc-d31c-40b3-885e-45578486e00f.md) · *markets*
 - [Nasdaq considers crypto trading as it pushes into digital assets](ae1a55c0-7151-45fa-afe0-4cbf246809ea.md) · *markets*
 - [The economic consequences of Liz Truss](a9be9db6-a91e-48e4-8d69-4bbfff7e0f5f.md) · *martin-wolf*
+- [Fresh UK rail strikes to hit Tory conference](9239f7e4-91cb-4f37-b934-0e987dda7fb9.md) · *ft*
+- [Netherlands raises minimum wage by 10 per cent as prices surge](a89051e1-b124-4ca5-8bf3-1e1d5a801be6.md) · *ft*
 - [A Meloni-led government need not spell disaster for Italy’s institutions](fc16fdcf-0e43-481c-8159-f12b1a41aa0b.md) · *ft*
 - [Germany poised to take control of struggling utility Uniper](f03f0623-6ccf-4e4a-9b26-92ddd858a119.md) · *ft*
 - [Private equity may become a ‘pyramid scheme’, warns Danish pension fund](f480a99c-4c7b-4208-b9dd-ef20103254b9.md) · *markets*
+- [Spac implosion: Palihapitiya’s retreat marks the end of an era](e4d80555-96db-4563-906d-f94ba42dce5f.md) · *markets* (lex)
 - [Investors in Donald Trump’s media Spac push for better terms as clock runs out](c8c343f9-c251-465e-9498-1c2032883eca.md) · *technology*
 - [Starbucks: revamp may not provide the buzz needed](d48030dd-0b5e-40d6-8fb4-d1430e805794.md) · *lex*
 - [Central banks must remain resolute in tackling inflation](7b9e3f7f-df95-429c-a780-c8ecf3578c27.md) · *ft-view*
@@ -118,8 +139,10 @@
 - [High at work: why so many people are microdosing](edb738b2-816c-4bf8-bb2d-deb67f3bf116.md) · *ft*
 - [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](034221eb-6a67-45c9-8a80-1462051d8e30.md) · *ft*
 - [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](0bdfb364-9ff7-4919-a35f-ac0fab22a867.md) · *ft*
+- [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](0d962b56-04f9-4dd1-9751-71cfdcb82ce5.md) · *ft*
 - [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](0e0a9c17-979b-4174-9402-b8ef9c759ca8.md) · *ft*
 - [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](12646d01-4480-469b-b9aa-958ebff24195.md) · *ft*
+- [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](12984bea-368e-4515-bb9e-26120e05763e.md) · *ft*
 - [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](1ad6557f-61a3-4621-860d-cab1cf9d4e2c.md) · *ft*
 - [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](1fca4159-49c9-4bd6-a15d-e8cb051c05f8.md) · *ft*
 - [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](38973c86-dc91-4f8e-a218-170e0465a13b.md) · *ft*
@@ -155,6 +178,7 @@
 - [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](d6bd1896-b69d-4f3b-b315-c82963917dbb.md) · *ft*
 - [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](d7f2b625-20ab-4b8a-9c95-05c8f6263acf.md) · *ft*
 - [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](e426bb94-fdc9-4fea-a300-71474db24afe.md) · *ft*
+- [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](e6712a29-7fe3-4fd2-8be1-594d91b44efb.md) · *ft*
 - [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](f64e057a-5a61-4875-8d9c-178c4f55fa04.md) · *ft*
 - [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](f9f4b549-62cc-486e-88e2-84b1a73dfb13.md) · *ft*
 - [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](faf60544-7396-4984-9acb-25dcfb7e2149.md) · *ft*
@@ -162,4 +186,5 @@
 - [FT Crossword: Number 17,205](7c8a6927-313c-47dc-bc0e-a7889a4406e1.md) · *ft*
 - [Letter: An idea for redirecting part of the banker bonus](b7217fa7-6125-4830-9d3e-287db9e89f35.md) · *ft*
 - [Letter: Citi jobs with beach views will not cut the mustard](438eb972-7109-4bf5-8149-fb954e53ab06.md) · *ft*
+- [Europe must resist industry efforts to cash in on energy crisis, says Al Gore](f7dc3078-bb19-454f-847c-119d3e488731.md) · *markets*
 - [Inter-American Development Bank head lashes out at misconduct probe](fc596544-f7bc-4f4a-ad4f-150fb68f6ffb.md) · *ft*

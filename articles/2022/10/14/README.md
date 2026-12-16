@@ -1,43 +1,131 @@
 # 2022-10-14
 
-39 articles · [October 2022](../README.md)
+127 articles · [October 2022](../README.md)
 
+- [Cannabis stocks: after years of hype it’s high time for profits](0d1daf18-7225-48ff-88b8-7e7954b72fa9.md) · *lex*
 - [China’s internet scrubbed of rare protest against ‘dictator’ Xi Jinping](caa6e91f-1289-443e-a47d-285aa8ab675f.md) · *technology*
 - [Letter: A bleeding-heart Belgian’s Brexit blues](1fd43301-d34a-4387-9e8b-d35404c9592f.md) · *ft*
+- [Tory MPs plotting Liz Truss downfall](960556f1-6728-4112-a86e-d256a0fad54d.md) · *ft*
 - [Big Four supermarket merger may be more palatable for regulator](2326b095-329f-4706-a1b1-b080897749c2.md) · *ft*
+- [Consultancy and law firm rivalries deepen as they blur dividing lines](8f3cf278-5d02-433f-8a5d-cf1410c2720d.md) · *technology*
+- [Ukrainian law firms set for reconstruction](8b8b0079-12cb-4f54-96ff-a428ba3560c8.md) · *ft*
+- [A bumper period but big changes are under way](f87fdc42-ebc3-4431-a47a-5dc0db86fd9b.md) · *ft*
+- [Lawyers look to ‘big picture’ apps](62184a6c-f7ce-4b1b-b92c-03f4056ae221.md) · *technology*
 - [Legal advisers who open doors for pioneering products](ad141f4b-08a5-4924-8780-52027804e857.md) · *ft*
+- [What makes a law firm ‘successful’?](ba7220ec-991c-49c0-9aaa-5f5bd74bdbc3.md) · *ft*
+- [Law firm leaders win out for business ideas](ec0a9073-813a-4438-b62d-f47abe56fa9d.md) · *ft*
+- [Law firms turn to pay and perks to keep their people happy](0cb02ecc-e024-4a10-a525-4d8c06f9067c.md) · *ft*
 - [Why a ‘tough legal crowd’ needs a hard sell](8444096b-d7fd-42b9-b7f2-b5094a26fcc9.md) · *technology*
 - [Lawyers zoom in on the metaverse](3f17960c-fa99-4d17-8397-1bb71f28be70.md) · *technology*
 - [Outstanding examples of in-house lawyers’ work](60678f7b-7754-44c7-b1c0-8c59f06ff37d.md) · *technology*
+- [Iberian law firms keep pace with UK rivals](7957940f-6327-41b4-92cc-5f0d05790842.md) · *ft*
 - [Law firms grapple with ‘how to innovate’ question](69456d52-82fc-46ee-878a-68cd0ef04e41.md) · *ft*
+- [Letter: China needs more than a change at the top](e44f6573-c0fd-4f3a-9d9c-486d3223e8d9.md) · *martin-wolf*
+- [Letter: India’s attacks on freedom recall Gandhi’s Emergency](aa28cf45-04eb-43fe-87f7-3951d678bc95.md) · *ft*
+- [From dandies to cruising, Art Basel talks probe life in Paris today](c2aecfb6-3b06-471a-92a3-4a2730fb5d4b.md) · *ft*
+- [Presents for skiers: our pick of this season’s new kit](7258d507-5ee2-434e-9eb3-ecd4e05bc233.md) · *ft*
 - [Art Basel’s latest emerging galleries section spans Beirut and Bogotá](4532f61b-e54c-4794-9093-20105f5723aa.md) · *ft*
+- [Prune Nourry is super-sizing her sculptures](27afbc28-401b-4f02-9494-53249fd43791.md) · *ft*
+- [HMRC whistleblower reports rise 70 per cent in two years](a5aab618-b4d1-44d2-86fe-d959f620d8d1.md) · *ft*
 - [A new fine arts fair in Paris challenges the declining market](3d03beb0-ae8d-444b-b89e-9150fb90e493.md) · *ft*
 - [In search of Japan’s perfect powder](276727e9-9cf1-4c47-9763-ee6597df2433.md) · *ft*
 - [Germany pushes back at ‘selfish’ claims over energy bailout](70ed1c3a-a774-4df2-a107-3a9abf21d07d.md) · *ft*
+- [Opus fair of ancient art tries to make the old new again in Paris](faa9a383-9aa6-4386-aa7c-baddfff7580b.md) · *ft*
+- [Up to 15 years of gains wiped from some gilt ETFs](288fdc8b-a388-42c4-9eb0-9fee27cd7a1a.md) · *markets*
+- [Daniela Cavallo, the trade union power behind the Volkswagen throne](d5aa5061-3cc5-4960-a8c5-99f482e05862.md) · *ft*
 - [Getting Lost — Annie Ernaux’s earlier work arrives in translation](57973a44-b069-41a9-a1e7-8e0959ca3a15.md) · *ft*
+- [Letter: Truss’s Israel embassy plan is dangerously inflammatory](bd70adcf-80cc-44a4-8ede-d7b94228f007.md) · *ft*
+- [Turn heads in shape-shifting fashion](8ac702de-b9e5-4a68-b56b-e61aaa2eb37b.md) · *ft*
 - [Who is *really* to blame for the gilt chaos?](e694e5e7-5b96-43a7-8909-2b35ad3e8d4b.md) · *alphaville* (markets)
+- [Has Verbier’s après-ski scene finally grown up?](4032aa56-7b64-4885-bdbf-11afae56d4be.md) · *ft*
+- [Pink Snow 2022: a winter sports special](9ad4ecd2-486e-4e14-b179-1e0c07b9c6a7.md) · *ft*
+- [Pub and restaurant owners face a bleak winter](8d928588-f6af-4047-bfd6-3fa96c58ab35.md) · *ft*
+- [Processing hold-ups at US custody bank exacerbated UK pension sell-off](6c08c96a-97ab-4f46-a9fb-47d822a15b59.md) · *markets*
+- [First tracks: news from the slopes](62ae520a-8675-4650-8db9-4a4dadaadb5b.md) · *ft*
 - [Art Basel’s new Paris fair marks city’s rise](9a35c5ef-844f-4b68-b106-f52bd2d5f6d0.md) · *ft*
+- [Adrian Vermeule’s legal theories illuminate a growing rift among US conservatives](5c615d7d-3b1a-47a2-86ab-34c7db363fe4.md) · *ft*
+- [Truss’s possible U-turn on tax cuts](ad990682-4de3-48d5-805a-0d44523d528b.md) · *ft*
+- [EU ready to sign off on training for Ukrainian troops](ea2e10fd-c029-4b4f-a7c1-a1ac0c569e52.md) · *ft*
+- [Bonny Light Horseman: Rolling Golden Holy album review — old songs meet modern lyrics](1cf70e3c-5da9-44ee-9b40-160e73b95c2d.md) · *ft*
+- [Dunedin Consort deliver bright performances in Bach: Orchestral Suites — album review](b4976a5c-d65e-4623-b6e1-05b4f08b2cc9.md) · *ft*
 - [China’s chip darling YMTC thrust into spotlight by US export controls](404d36cc-9e4a-4ac6-9291-b5580c27cc05.md) · *technology*
+- [Cambridge university library wins Riba Stirling Prize](edd5b491-b4c3-431f-9c2b-647297fff704.md) · *ft*
+- [Total accused of being complicit in Russian war crimes in Ukraine](8537a252-2f2c-4058-9313-f5e7e28eb56d.md) · *markets*
+- [Royal Mail weighs lower salaries as it seeks to cut 10,000 jobs](e005ae75-d21b-442a-9c9c-fd4f2ddea36f.md) · *ft*
+- [Cheers to Chicago, with photographer Paul Octavious](e8f09329-bfef-455c-8c1d-0357b7abfd56.md) · *ft*
+- [Inside Politics: The Tories can’t go on like this](8b95aa99-14a5-4406-b8aa-d9099316db65.md) · *ft*
+- [Stocks lose steam as survey points to higher US inflation pressures](7b10acc0-1b88-4006-92fd-0e1a7310722a.md) · *markets* (equities)
+- [Further reading](86169665-96f2-4e0a-a620-7be911b2e002.md) · *alphaville*
 - [Bill Callahan fights against the algorithm with new album YTILAER — review](653cecc6-53f8-4607-9898-36aae3b9d892.md) · *ft*
+- [The 1975 embrace their earlier, vibrant sound with Being Funny in a Foreign Language — album review](bbdfe051-2d73-45f7-863e-8c4e778ea217.md) · *ft*
+- [How to inherit a garden: the complexities of horticultural legacy](f7783db0-29dd-4502-850c-20ee317ad428.md) · *ft*
+- [Our Missing Hearts — Celeste Ng’s vision of a dystopian America](cd0d6f6b-b98d-4005-a4fa-25b624331f05.md) · *ft*
+- [The hell of the overdesigned hotel handbasin](842739f4-5801-44ec-a716-41c32f038c37.md) · *ft*
 - [Portable home office furniture that doesn’t scream ‘office’](0f060290-57d4-427f-ab11-d08a967b8bae.md) · *ft*
 - [‘The most stunning room in London’: inside the Leighton House restoration](7d46d8dd-0382-40e8-a124-5f178e34f433.md) · *ft*
 - [Jan Morris: Life From Both Sides — journey of a lifetime](efcb5285-e9a6-4778-8fbd-06860619e725.md) · *ft*
+- [Gilts in fresh slide as investors say Truss U-turn did not go far enough](627eab81-c8b1-4a92-bd48-cbb10690322a.md) · *markets*
 - [UK money funds draw ‘gigantic’ inflows as pension schemes build up war chests](a7bc72a6-ebe7-4cce-96c9-d5986a5793e4.md) · *markets*
+- [The US housing market’s big chill](b9df3102-a7d2-483d-8216-f507c0460d3d.md) · *ft*
 - [America is back to being world’s tallest dwarf](2c6a9bae-39ff-47bc-a17d-8e94f012ed15.md) · *ft*
+- [FT Weekend Quiz solutions](6ddc31ef-b9d3-4421-b775-f8b06673f892.md) · *ft*
+- [FT Weekend Quiz: Stephen King, University of Georgia and ‘Truly, Madly, Deeply’](1dded098-56b5-49ec-b9d3-0707787da7b7.md) · *ft*
 - [FT Weekend Magazine Crossword Number 611](564733d7-2e30-46cf-a000-8b16a4472532.md) · *ft*
 - [JPMorgan profit drops on higher loan loss provisions as headwinds increase](4aa2c82e-e8af-4c94-9048-58862a5477bf.md) · *ft*
+- [UK coroner calls for separate social media sites for children and adults](de71e1d8-8cce-47c6-8279-3beb66c71e72.md) · *technology*
+- [Saudi Aramco cricket deal marks kingdom’s latest move into sport](29c3caaf-4ac7-4a4e-9e24-530160d02762.md) · *markets*
+- [FT Cryptofinance: Crypto, sanctions and the First Amendment](6fa2d05f-26ff-483f-a285-15a9b95d70ea.md) · *markets*
+- [Pessimism mounts over a global economy facing multiple shocks](ab52e693-ec4a-43d9-ab88-4538a46c0778.md) · *ft*
+- [How Goldman’s derivatives saved a pension scheme](bd6a4ad1-3384-4b4a-9f9f-03a2ecba457f.md) · *markets*
+- [Wells Fargo books more losses tied to fake accounts scandal](557ca6a4-bd57-42a3-a5e9-32aa9087e358.md) · *ft*
+- [‘Trolling helps show the king has no clothes’: how Ukraine’s army conquered Twitter](b07224e1-414c-4fbd-8e2f-cfda052f7bb2.md) · *technology*
+- [Italian parliament elects pro-Putin Eurosceptic as Speaker](93fdba66-a437-43dc-9164-356d3b641258.md) · *ft*
+- [Kroger creates US grocery giant with $24.6bn deal for Albertsons](99cdbd23-8637-4c06-ac8c-4618196b817d.md) · *ft*
+- [US senators push for regulator crackdown on carbon offsets market](0305d45b-389f-4aad-9407-d923c954e741.md) · *ft*
+- [Idea: tax energy companies’ market cap instead of profits?](1de36bea-1337-4907-879b-6c8c56bf302d.md) · *alphaville*
+- [Citigroup accelerates exit from Russian operations](732324f6-465c-4ff1-80cf-eaac65be300d.md) · *ft*
+- [Hungary’s overnight interest rates jump in attack against forint short sellers](beb4601f-268b-47f0-a784-13f0586420ad.md) · *markets*
+- [Beyond Meat cuts jobs and sales forecast as inflation takes toll](14875c2c-baf2-422e-80b4-e3ed1d502bb1.md) · *ft*
 - [The Lex Newsletter: Kwarteng vs Bailey — how The Sexy Tortoise vanquished Mr Cliff Edge](3653f376-78fd-4f0b-9f24-b0d678e331ee.md) · *lex*
 - [‘The Boat’ at Somerset House — sculpture that makes us mourn and heal](66437b51-a95d-4373-8b36-8852ea71250a.md) · *ft*
 - [Truss becomes a zombie prime minister in record time](3e9b1ea1-325f-4098-ae61-a6b2216e5a64.md) · *ft*
+- [Britishvolt in emergency funding talks to avoid pre-Christmas collapse](a78898b4-de32-423e-92d8-7e4b397ca2d2.md) · *ft*
+- [Vladimir Putin signals end of Russia’s unpopular mobilisation drive](dbb7db99-d78f-4dde-8e49-4d0e6732e484.md) · *ft*
+- [Greek artist Andreas Angelidakis: on a quest to deconstruct ancient monuments](0f4f9ce4-d46c-4a02-9568-82cf1e4e15c9.md) · *ft*
+- [Can you beat the Alphaville Pub Quiz?](5b0dc145-e077-46d8-be6d-169959b2cc51.md) · *alphaville*
+- [UK corporate tax: U-turn signals the end of Trussonomics](1561b0f7-5b15-4a34-bc0f-7914f262a411.md) · *lex*
 - [Truss won’t restore Britain’s credibility simply by changing chancellor](2fc8b5b2-02cb-4a06-9fc1-212dc8260edb.md) · *ft*
+- [UK business demands fresh help after Truss U-turn on corporation tax](69e50608-a817-4df2-bbfd-29260cfc1c2c.md) · *ft*
+- [Ralph Lauren takes its show to LA](a20b9ef9-a04b-4057-81a3-0b1a03b46677.md) · *ft*
+- [Investors’ Chronicle: YouGov, Sanderson Design, Superdry](64680c8d-568a-4778-b117-05f85c8e1a74.md) · *ft*
+- [There will be a risk premium on UK assets as long as Truss holds power](b000ac35-2c42-435a-b418-c4f0d9be1ff6.md) · *ft*
 - [Directors’ Deals: Fever-Tree non-execs buy low](3d3428c2-9cc8-4a15-9c6f-eb496c3ab592.md) · *ft*
+- [Britain: Who’s the daddy?](bb9b17a4-179f-4f21-840b-ebf6e5cd62aa.md) · *alphaville*
+- [US banks: Main Street does heavy lifting amid IPO drought](bace23d0-f36d-4b6b-84cc-1ec5de40b22c.md) · *lex*
 - [In Praise of Caves reveals how architects have burrowed into the Earth](91dc50cb-5bfc-43bd-bc83-9b76e00df16d.md) · *ft*
+- [Policymakers urged to ‘stay the course’ on inflation](969c0159-acbc-40f5-884c-93c4610dbd11.md) · *ft*
+- [Pentagon in talks to fund Ukrainian troop access to Musk’s Starlink](7cc9f8be-6d7d-4c17-a33a-c9e24c977c71.md) · *technology*
 - [Kroger/Albertsons: US grocer bags rival to take on Amazon and Walmart](244460db-69ec-4f6f-b925-3e43374ec7eb.md) · *lex*
 - [Jeremy Hunt: moderate with the challenge of being Truss’s chancellor](810de14c-398a-4b26-b8ec-1854560313fe.md) · *ft*
+- [Atlanta Fed chief’s violation of trading rules reignites ethics scandal](626a07d0-ed57-40ef-8ef9-04109cc3eb20.md) · *ft*
 - [France battles to avoid winter of discontent after fuel strike chaos](7a25a627-6c04-44ce-bd59-2d1b561a9702.md) · *markets*
+- [UK debacle shows central bank ‘tough love’ is here to stay](946fe8d4-643b-4acf-b01b-265d6423d54d.md) · *ft*
+- [What next for UK politics?](40a768bf-c398-48f0-b367-b9d4ae9d2cec.md) · *ft*
+- [A new chancellor and another U-turn for Truss](23d2244c-6de9-460a-baa3-499dcf94cade.md) · *ft*
 - [Billionaire Tory donor Michael Hintze nominated for life peerage](49b58abd-7a2c-429a-a1f9-fdc666d5519b.md) · *ft*
 - [Letter: When playing yourself, it’s best done without a script](a28bd554-d3aa-48c7-b805-2ce4b8ab1650.md) · *ft*
 - [Letter: Lynn’s fans have no doubts about her signature song](63b9f101-d101-4c09-99cd-eb6b8c7d6be5.md) · *ft*
+- [Letter: Golf reveals a man’s cloven hoof like no other sport](4eb8730a-3a64-4a60-a0ab-ee22f6d3e240.md) · *ft*
 - [Letter: Yorkshire’s the place to hear colourful vernacular](2c1c780e-8ec3-4cc4-a33a-93faee1ad3bb.md) · *ft*
+- [Letter: Why diplomacy is unlikely to end the Ukraine conflict](858d764b-1750-4e90-a83d-574e3812b892.md) · *ft*
+- [Letter: One market where garlic has lost its cure-all crown](af871b74-e099-4f50-af0d-560e832cade8.md) · *ft*
+- [Letter: Amsterdam’s a vibrant city and has hardly any cars](88e78ae3-0bb4-4bf1-b3c0-1aaad35d5999.md) · *ft*
+- [Nikola founder Trevor Milton convicted of fraud](55236b13-548a-4fc2-bb21-a16834cb94b5.md) · *ft*
+- [Xi Jinping: China’s everlasting emperor awaits his third term](2f5ae8b7-b42c-49e4-8d49-225cd2b6107c.md) · *ft*
+- [The secret charm of the £650 pigeon](b75abbf5-fed5-451e-be49-246530778af9.md) · *ft*
+- [Most rapid grocery apps fail to deliver for investors](be07c7ae-765d-4d29-b8cd-26ad8b4ccaed.md) · *technology*
+- [Bain and JIP consortiums emerge as frontrunners to buy Toshiba](c27e27b9-d371-4a31-b448-1271f4783719.md) · *markets*
 - [The morning rituals of turbo-strivers are entertainment, not inspiration](1a4d33e1-43fc-4387-a816-dd081ee53175.md) · *ft*
+- [US prosecutors subpoenaed Celsius days after it blocked withdrawals](bbff319f-0ac6-4110-9f2c-ed528d36c680.md) · *markets*
 - [Xi Jinping warns off US as he piles political and military pressure on Taiwan](faa1664f-0961-4718-9b72-f0b763db6ae1.md) · *ft*
+- [Annual mortgage bills to rise by £5,100 for 5mn UK households, study shows](ac5e987b-1931-478d-8f1a-f4e0751c7760.md) · *ft*

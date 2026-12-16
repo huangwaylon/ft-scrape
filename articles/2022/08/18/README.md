@@ -1,12 +1,14 @@
 # 2022-08-18
 
-101 articles · [August 2022](../README.md)
+116 articles · [August 2022](../README.md)
 
 - [South Korea divided over response to fishermen’s murders](90e9e6c9-2b9e-414f-b5bd-67a6d37077d8.md) · *ft*
 - [US and Taiwan to hold trade talks amid China tensions](cfce8b9e-593a-4c42-b5b1-daf21c26ee02.md) · *ft*
 - [Hosepipe bans announced in UK](8151576d-1d93-4ddf-a6d6-bcfdaf669f1a.md) · *ft*
 - [Tory leadership race sets stage for ‘stand-off’ with Holyrood](d4a39b58-49dc-4858-8a87-b36199c1c9a4.md) · *ft*
+- [We should beware patronising the marginalised](09cb9b07-be21-4cfa-ab06-fccd93fc9af8.md) · *ft*
 - [Time ‘running out’ for new schemes to help British households with energy bills](f75d6ce9-411f-4794-bcc3-b3c89cbdcbc2.md) · *ft*
+- [Missteps at Missfresh](281c61f8-103a-44ca-b286-06e10136afb9.md) · *markets* (technology)
 - [How South Korea learned to love private equity](9ba55806-2899-4c1f-9244-9c5b8b29eb58.md) · *markets*
 - [Goldman Sachs: D-Sol’s remix sounds a lot like the original](4a636bf7-dac1-4f45-9fe6-efd21ca78862.md) · *ft*
 - [Quant funds support market rally by ramping up bets on US stocks](a1b68d5d-bba5-4552-ac8b-6d71152cf961.md) · *markets* (equities)
@@ -26,6 +28,7 @@
 - [Would China go to war over Taiwan?](1438e2c1-c928-4202-87cb-e1308d340650.md) · *ft*
 - [ESG labelling provides limited insights for investors, study says](e1759849-8138-4b71-8ad5-6e9f29e60404.md) · *markets*
 - [The Captain’s Apprentice — Ralph Vaughan Williams’ creative awakening](c015c610-0769-4bdf-834e-28f6c36ffb97.md) · *ft*
+- [FT Alphaville presents: the burst EV bubble](27fbe9b6-e61a-4835-b19b-a6e81d2c6877.md) · *alphaville*
 - [China’s largest property group Country Garden warns of 70% plunge in profit](0b52834d-c4fb-497d-9ad0-68cf646536a8.md) · *ft*
 - [Further reading](a8e120cc-b68a-4033-9b0b-32e422c9f0f5.md) · *alphaville*
 - [Has Bridgewater’s big European short been squeezed?](a4c0d5dd-43ce-4228-bd24-0d0d82f1f094.md) · *alphaville*
@@ -33,10 +36,12 @@
 - [Geely Auto earnings squeezed by Covid lockdowns and chip shortage](ecbbec6b-1dbd-4e6a-9cb8-8b8bac210cb9.md) · *ft*
 - [US stocks edge higher after burst of mixed economic data](9fb67ea7-f220-4871-9b0c-2ad22c7df32b.md) · *markets* (equities)
 - [Adyen shares slide as hiring spree and travel costs hit earnings](34b100c0-7058-4b15-82ee-8efbf70defdb.md) · *markets* (technology)
+- [A-level grades fall from record highs as exams return](798a1505-690c-4cc5-96b9-3f089c493ab0.md) · *ft*
 - [China boosts coal usage as extreme heat triggers power shortages](fc316e81-b584-485e-b349-e313098ac3a7.md) · *ft*
 - [Ghana raises interest rates to 22% in biggest move for 20 years](1ccade17-5704-4321-9987-b372b0b43396.md) · *ft*
 - [Britons expected to extend ‘pandemic trend’ of drinking more at home](d1f99a33-2a27-43c5-bb66-a267044d0384.md) · *ft*
 - [South Indian food that makes the world a better place](cdd3e851-7069-45db-9a1a-d11c79556b3d.md) · *ft*
+- [It’s time to turn the page on your TV snobbery](5b83a542-a304-4d89-86fe-1e0ff76010a8.md) · *ft*
 - [The new face of Europe’s radical right is on display in Italy](f2a52e4b-d320-4b9e-9d9d-7d6136d1f278.md) · *ft*
 - [Toronto’s booming craft beer scene — an insider guide](be80d47e-0495-46f4-b519-c99d1feb8b7e.md) · *ft*
 - [Gaming group Embracer expands despite market downturn](53c60069-932d-4042-89b3-33738e1c7ba0.md) · *technology*
@@ -47,15 +52,20 @@
 - [Broadway composer David Yazbek: ‘It’s about two disparate tribes connecting’](f23fde44-02e4-46ed-bdff-1e086597c8aa.md) · *ft*
 - [Electrical retailer AO World swings to loss as costs mount and demand weakens](8234ec00-3852-4efe-8e8f-354133287fd2.md) · *ft*
 - [Celebrity stylist Sam McKnight: ‘Boris Johnson’s hair is a disguise, a distraction’](b08703bf-e413-484d-b916-c8a43d0676dd.md) · *ft*
+- [Turkey surprises with interest rate cut as inflation soars](8530b61a-67eb-4b83-aaf6-a88df0dd79c6.md) · *markets*
+- [Europe must use all its financial firepower to fund the green transition](392613cf-1f29-460f-9630-75cb3b391741.md) · *ft*
 - [Erdoğan backs peace talks between Kyiv and Moscow](605b98c9-2031-4926-851c-12f8ef536150.md) · *ft*
+- [Six lessons for US foreign policy](627df4a8-779a-4556-856a-e081010d7e1a.md) · *ft*
 - [Norway steps up rate rises and warns of more to come](ae2a2115-951e-4228-90f8-f4e089e6add5.md) · *ft*
 - [TikTok’s extraordinary rise signals a more multipolar internet](828f755d-5ce6-4da6-a369-852cc1f3ad1d.md) · *technology*
 - [Emirates suspends Nigeria flights over failure to repatriate funds](d458efc3-0aba-4d33-aa9d-bea6970f02c6.md) · *ft*
+- [Truss’s idea for City regulation belongs in the past](0dd7e245-df02-424f-b02c-e5be17205fb2.md) · *markets*
 - [Germany to slash VAT on gas sales to cushion price shock](3e82445b-7f2a-40f8-97ec-c3c6be904ae5.md) · *ft*
 - [Made.com considers raising fresh equity after tough year](6a48e3cd-d7c7-43bf-af62-c8b8411064c5.md) · *ft*
 - [Trump Organization’s former chief financial officer pleads guilty in tax case](3f8ab340-fc72-4d48-abbb-6e839c0dfe5a.md) · *ft*
 - [Free Chol Soo Lee, review — how bad luck led to a death sentence](9f812ddf-2f8a-4740-8f81-ffb1ad8eee4e.md) · *ft*
 - [Girls Can’t Surf review — lively documentary about the struggle for recognition](cfd124f8-7c56-4267-97fd-8bf09f95173a.md) · *ft*
+- [My Old School — the strange tale of a 30-year-old posing as a teenage student](297c63f5-d3bf-4267-9c14-55523a54be6e.md) · *ft*
 - [UK energy groups call for ‘immediate’ increase in £400 bills rebate scheme](be7d4453-8beb-404e-b3a3-48f0243b848a.md) · *ft*
 - [Carlsberg/inflation: beer group’s defensive fizz prone to go flat](f7feaede-00d7-46c1-a750-e428474dbe12.md) · *lex*
 - [The energy bills emergency has barely begun](9dca1930-7d99-49c7-b2fb-3e35b3b35615.md) · *ft*
@@ -66,6 +76,7 @@
 - [US college sports league Big Ten inks $7.5bn media rights deal](942ea00c-ee9d-471d-a202-41fc9d34ad8c.md) · *ft*
 - [Estée Lauder/Tapestry: China exposure goes from gain to pain](ae289a8a-7a0b-406a-8bbb-fb13a20f33d6.md) · *lex*
 - [Scientists discover process to destroy harmful ‘forever chemicals’](89ca02cb-7918-4fc5-b98f-a2c8b605b65e.md) · *ft*
+- [RMT boss warns of ‘indefinite’ rail strikes without pay settlement](2aeb3d17-8d37-4ec6-bd0a-6f8394ae8d48.md) · *ft*
 - [P&O Ferries parent DP World reports record profits](b5e0ab85-b0d7-41fa-8dda-f982888983db.md) · *ft*
 - [Judge moves towards unsealing parts of Mar-a-Lago search affidavit](60c6fa5d-73bb-4e07-ae86-f467824a0783.md) · *ft*
 - [FirstFT: Trump Organization’s former CFO pleads guilty in tax fraud case](7116fea1-74b1-4a68-a4f0-af57747af21f.md) · *ft*
@@ -79,6 +90,7 @@
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](3a50a7b4-5ab0-44ca-91a8-2f31e45295a9.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](408ea5d6-5abb-43b7-af31-63b4fd8e03ba.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](425fe65b-a4ce-4b3e-af7e-dc95d2440b7f.md) · *ft*
+- [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](4d1b0905-dcad-4b24-af4e-457ad6f04bae.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](4f39c7ae-fa74-441e-aa5c-b3c21fc3775f.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](55bd4cea-8c12-4a50-ad49-2ff7b023e012.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](69fe3d55-24d1-4466-b0e7-ba10468b8201.md) · *ft*
@@ -86,8 +98,11 @@
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](8886b762-c1c5-4111-a5f5-11dd12af174c.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](8a0e6097-ca59-4364-b0fc-13b048714bc1.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](a0035797-7c40-4e12-88fe-28418f8488ed.md) · *ft*
+- [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](a34b4953-e3a6-4bb4-ba6f-3d8d32195275.md) · *ft*
+- [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](a6a35d9f-a722-4996-82fc-e61cefc3705f.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](b8ab0e5b-18e0-414b-924b-9a20aea87707.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](b9523cb2-e2cd-445e-8fb3-f874054e3d51.md) · *ft*
+- [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](b97b9738-acdf-48fb-a5a1-b8aaac92731c.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](c2a35880-384a-42a8-aa1e-49de6f24ba0b.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](d56e2860-da07-417c-84a9-31232dfd2048.md) · *ft*
 - [Live news updates from August 19: Gazprom to shut gas flows to Europe, Xi and Putin to attend G20](e320795b-a2b3-4d6c-91a2-47be18b92248.md) · *ft*

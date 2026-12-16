@@ -1,6 +1,6 @@
 # 2022-09-13
 
-110 articles · [September 2022](../README.md)
+136 articles · [September 2022](../README.md)
 
 - [Queen dies aged 96](cfc23ab6-5096-4c82-81bd-bc41c1d2c35d.md) · *ft*
 - [UK won’t frack its way to energy security](1e868418-8d29-48bc-8939-a16c23274874.md) · *ft*
@@ -9,9 +9,12 @@
 - [Is a post-dollar world coming?](c7d51f56-3697-4b1f-b8e4-efe32b168ef7.md) · *ft*
 - [A sceptic’s guide to crypto: the crypto Wild West](53ae14ad-8a38-4604-96e8-6066e4c192d5.md) · *technology*
 - [How Wall Street stormed the music business](e879f856-3ec3-4bd7-b564-ada5b590e3ef.md) · *ft*
+- [Italy’s rightwing ‘frenemies’ herald governmental volatility](57fac7fd-cbca-48ce-980d-da5d310c92d7.md) · *ft*
 - [Investors may face painful adjustment to era of ‘spend but don’t tax’](1ccc4df3-23d0-4fce-b4b6-685e680bb41c.md) · *markets*
 - [Can Disney and Dan Loeb live happily ever after?](aa1ca69e-b340-4f7a-84bc-e53cb34ab572.md) · *ft*
+- [How should I protect my assets for my granddaughter?](500092ba-5241-484e-8498-eee4949c7dcf.md) · *ft*
 - [Mitch McConnell-linked super Pac takes control of Republican ad spending](5431bcbb-2728-42a0-8282-9e5f0a491180.md) · *ft*
+- [Uranium rallies as energy crisis puts nuclear power in focus](ea4a7107-c443-4aa6-a2b8-94d6c55447a2.md) · *markets*
 - [Fresh fish and wild honey: a gastronomic exploration of Andros](001a3a42-e0d5-42d6-9202-04af29f5709b.md) · *ft*
 - [Samson Kambalu’s Fourth Plinth sculpture takes a subversive approach to colonial history](8050c887-b07b-445e-9c26-9149d12deb8b.md) · *ft*
 - [Bully Market — Jamie Fiore Higgins’s insider account of Goldman Sachs](217e2e30-6078-477f-8a7c-4ff20690fa21.md) · *ft*
@@ -19,44 +22,60 @@
 - [Whistleblower says Twitter put ‘profits over security’ in boost for Elon Musk](0ba17e7c-5770-4324-9c45-7383d5dc0ba2.md) · *technology*
 - [The term ‘quiet quitting’ is worse than nonsense](a09a2ade-4d14-47c2-9cca-599b3c25a33f.md) · *ft*
 - [Debt monsters in the downturn](e5a807a5-a65f-4885-ab5f-871d545e36a3.md) · *markets*
+- [Russian army hobbled by shortage of soldiers](534b68ce-66eb-4446-8997-c2430b5890ec.md) · *ft*
 - [Permitting reforms for US infrastructure lay bare energy tensions](c8028f4f-7d60-48f7-a269-1e718a7b721f.md) · *markets*
 - [EU delays cut in pesticide use over food output fears](380db86a-e435-41a0-bd9e-abbb4bd878f8.md) · *ft*
 - [Rising inflation sparks fears of hard landing for US economy](dd0ffcb8-ccf4-4a6d-8306-72854888090e.md) · *ft*
+- [My First Million: Gyr King, fine art entrepreneur](2d1b81c1-965e-4de3-9155-92540f4646fe.md) · *ft*
 - [Amazon’s compliance with new laws ‘a work in progress’, says top EU official](46c4f89c-466f-46ad-89a0-1049785a63dc.md) · *technology*
+- [How to keep your food bill down: supermarket hacks](6dc26bb8-55a1-4176-ba15-58cddf73bda0.md) · *ft*
 - [Bill Gates warns Ukraine war is sapping Europe’s foreign aid budgets](53199794-c1bd-41a3-b71f-641f0e6fa7b4.md) · *ft*
 - [Is a post-dollar world coming?](0f8ae211-a022-4421-8f56-2ba53fdff7a7.md) · *ft*
 - [Ukraine, energy crisis set to dominate State of the Union speech](7410041b-777a-4ac4-a9e6-61d3a7c3d808.md) · *ft*
 - [Queen Elizabeth’s death sparks nostalgia for ‘golden era’ in Hong Kong](e79a87c5-3764-4fe4-9618-1914954a38ed.md) · *ft*
 - [A sceptic’s guide to crypto: the crypto Wild West](a12a05bf-003a-464b-a1f6-ce463b30ad44.md) · *ft*
+- [Housing inflation is dead](8f157726-c030-4c16-94cb-5453d1a2c770.md) · *unhedged* (markets)
 - [UK unemployment falls to lowest rate since 1974](f96b0bf0-3145-478d-b16a-f671141581cd.md) · *ft*
+- [Global inflation pushes millions of Africans back into poverty](21566b53-37f2-448c-a172-afdd2b3bd7ab.md) · *ft*
 - [Ocado braced for first-ever fall in grocery sales](83bb7f2e-948d-4a2e-9c47-51da99da4020.md) · *ft*
 - [UBS plans to raise dividend and increase share buyback](808d6807-a63a-4d51-8a87-2df8188515b9.md) · *markets* (equities)
 - [Further reading](3b8e778d-5435-4f11-b4bb-ce04fc34be0c.md) · *alphaville*
+- [Evergrande vows to restart all stalled property projects](6841c730-822a-442c-bf6f-95d0ab005f49.md) · *ft*
 - [It’s what she would have wanted](c4156449-01e3-4394-ba9c-c23e897a7c97.md) · *alphaville*
 - [Wall St suffers worst sell-off since June 2020 after inflation data](96bb6e37-9116-47d9-98f3-5cee3e9c7c09.md) · *markets* (equities)
 - [US’s Taiwan security bill spurs debate on level of support for Taipei](a48ee082-a617-472f-bff2-83f8c6fb2dd9.md) · *ft*
 - [Truss Whitehall shake-up is an accident waiting to happen](1d33059f-95a0-4bd0-a827-b454a509036b.md) · *ft*
+- [How to save the Treasury market](7d07879f-ef30-42d0-b10c-6ce379fd527a.md) · *alphaville* (markets)
 - [Chess: Firouzja wins in St Louis while Niemann ‘cheating’ saga rumbles on](9a8b96aa-c9a2-4556-81ad-f8a2dbe3f9ad.md) · *ft*
+- [The Queen and the art of soft power dressing](33bddb11-d421-4bfd-b874-07ce08b6ffe5.md) · *ft*
 - [Fever-Tree profit falls 30% on rising costs](71b2c08c-699f-42c7-a586-9e13c2b20731.md) · *ft*
 - [Vedanta and Foxconn to build $19.5bn chip plant in India’s Gujarat](adbf31b2-0cd5-4c96-8623-89502181b1d2.md) · *technology*
 - [London’s Met Police suspends officer over shooting of unarmed black man](fb212733-5184-47a1-95ad-03fb4751362b.md) · *ft*
 - [Nouvelle Vague director Jean-Luc Godard dies aged 91](c4187f87-c0ef-43f1-8aa3-2a16f034f6cd.md) · *ft*
 - [Alert: Alphaville LLC issues new research report on Duchy of Cornwall](ceee8bf3-faa1-4559-bee5-ef3f34744cae.md) · *alphaville*
 - [Petra Diamonds to resume dividends as Russia sanctions help lift prices](60808e8c-233d-4630-a6eb-1041710b1bc8.md) · *markets*
+- [US soft power grows as the alternatives become clear](562365b5-31b0-47c7-866e-5cf4cb7124e5.md) · *ft*
 - [There’s divinity and devilry when video games tackle religion](274d808b-bad0-45f8-8fc6-6dcfd184401b.md) · *ft*
 - [UN presses Kyiv and Moscow to agree fertiliser deal in Black Sea](7df23ebd-7b24-4f8f-ab0e-2f554cecb901.md) · *ft*
 - [Ukraine steps up offensive with push east into Donbas](a062b40b-1ed9-4d28-80cf-e5a1c34173e6.md) · *ft*
 - [California: electricity crisis means profits for utilities](c47b647b-8397-4c1b-bd21-df1b0897e865.md) · *lex*
 - [Opec says oil sell-off driven by ‘erroneous signals’ in markets](8e1f1bd3-9f3e-457b-a144-c138f0f2d36e.md) · *markets*
 - [Jean-Luc Godard, film-maker, 1930-2022](7492741f-6f5b-4153-b796-0412cfa99b2d.md) · *ft*
+- [Ex-owner of Newport Wafer Fab plans to buy back UK semiconductor plant](5a90e76b-a7bf-441b-b98d-9555decff2c2.md) · *technology*
+- [Globalisation is not dying, it’s changing](f6fe91ab-39f9-44b0-bff6-505ff6c665a1.md) · *martin-wolf*
 - [Higher rents and utility bills pushing people into smaller homes, says Zoopla](2c7efd46-8a56-4ad3-90a4-74717dae8d19.md) · *ft*
 - [UBS: reversal on Wealthfront raises questions about chief](6a0d2cb9-6bc0-4e9d-b2aa-d6c77a29e14e.md) · *lex*
+- [Grindr names new top team as it prepares to go public in Spac deal](eae248d2-53e0-4e44-a177-e996eb9e8fc9.md) · *technology*
+- [Too Much of Life by Clarice Lispector — magical mystery tour](2a20b1e1-af5d-46f6-9dba-ec98dd951722.md) · *ft*
 - [AI tries its hand at economics](4d59a986-294f-4ef2-9b4a-33a52bec87af.md) · *technology*
+- [Thomas Adès plays it loud and brutal in Berliner Philharmoniker debut — review](166673f7-0e36-4d3d-b7b9-71a2e10bc64a.md) · *ft*
 - [Aldi overtakes Morrisons to become UK’s fourth-largest grocer](1de56c03-8046-4556-92db-aa89825a8f10.md) · *ft*
 - [Tin hat time](d3e50722-1fff-4f69-a80b-0f684e38effa.md) · *alphaville*
 - [Serbia calls on IMF and UAE for support as borrowing costs soar](55da2503-66b3-4e72-bf12-b5d9c4e86669.md) · *ft*
 - [Germany pledges €67bn to bolster struggling energy companies](8e039027-3f8b-4cbc-8e83-96c399e18f40.md) · *ft*
 - [Woodford/Link: harsh reality dawns for City’s fund paper shufflers](b0a783b5-9204-4c03-9303-ef41719e407b.md) · *markets* (lex)
+- [The MA-1 – a flyaway success story](53b8c35e-28d9-4b84-832f-5b6e216a81e9.md) · *ft*
+- [King Charles vows to ‘seek the welfare’ of all in Northern Ireland](56b9b6ac-6dfd-47fa-bb56-9715ba3d0d9c.md) · *ft*
 - [Inflation: some consumer stocks are more equal than others](05777db8-57cf-41a8-a808-2d2ea55c072e.md) · *lex*
 - [Contract bridge: Declarer exploits opponents’ revealing carding to land top result](f894af4e-c6f7-42db-aa47-4501cd260b60.md) · *ft*
 - [Who’s stuffing Turkey?](4addf2a1-7fdd-4cfd-9565-ac2ef0a7fca1.md) · *alphaville*
@@ -64,9 +83,14 @@
 - [UK campaigners criticise ‘punitive’ policing of anti-monarchy protests](7c1a834f-cb8c-47aa-ab20-16fa223ef1cd.md) · *ft*
 - [Wall St jobs: popping asset bubble triggers cull of the mild](80ec3ec1-60a7-430e-b6d2-f7effe8d028d.md) · *lex*
 - [Center Parcs drops plans to close for Queen’s funeral after backlash](15aa6c76-5d2f-451f-8385-3a7273c83338.md) · *ft*
+- [At least 17mn people in Europe have had long Covid, says WHO](31098229-d0b6-47e0-b433-0b968a152d21.md) · *ft*
+- [Nikola founder Trevor Milton accused of misleading investors at fraud trial](059954cf-297c-43c7-ba50-a8a7f1d26485.md) · *ft*
+- [UK university develops device to restore sense of touch to stroke patients](39db704e-c022-404c-a8f7-5f72ee2a39a0.md) · *technology*
 - [EU must stand together in the energy war against Russia](78de81d3-314d-43f6-95e0-68aee4d5f120.md) · *ft-view*
 - [Kwarteng will struggle to hit 2.5% growth target, warn experts](9ed0b23b-60a2-4f47-9cca-614c922c7a2d.md) · *ft*
 - [Chelsea owners look to buy more clubs to develop flow of football stars](646ca070-c7ee-44b1-b32a-292691337abc.md) · *ft*
+- [Russia’s energy weapon is losing steam](62f8f608-0ed9-4fc5-b386-5558b8e2eff9.md) · *markets*
+- [UK business warned of delay to state energy support](ac73f60f-53b2-498d-9fb9-1537554efe1d.md) · *ft*
 - [Howard Schultz vows Starbucks rebound after coffee chain ‘lost its way’](0d4b5e7c-dd91-4b74-a110-0f359bcbf942.md) · *ft*
 - [FirstFT: US businesses warn of ‘economic disaster’ over rail strike threat](762e25df-47c4-4cf8-a999-9cdb2efde94c.md) · *equities* (martin-wolf)
 - [A sceptic’s guide to ‘quiet quitting’](16cf69c3-3463-461d-b08e-55b76b049bee.md) · *ft*
@@ -80,6 +104,7 @@
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](3257a4f4-576e-4f55-9e66-ca35cb806fe0.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](33bcc948-6d77-40c6-a0ec-3b328fb15514.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](4c0cd3b2-5c82-4ccf-bc53-e35931f1ce44.md) · *ft*
+- [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](55bcfed9-0779-4805-9ae4-cd54e4539c2d.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](5935086d-3a65-410b-a6f5-c59693f1ec5a.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](6fb53028-3906-4acf-bfc2-13a2e26679e8.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](7409aca5-a04b-4d0b-9867-5ab1f4352ec5.md) · *ft*
@@ -90,6 +115,7 @@
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](8ef3d7da-d173-4361-afb2-bb3cd70c6ab0.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](98909821-e3db-460b-97ab-c50ecdc61651.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](a81f82c4-dd3f-407d-b642-30c6c1bb9a2f.md) · *ft*
+- [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](a9378872-a7ec-450c-a9d5-a6b2e7ebe6d1.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](a9f15bc5-7ed9-4450-804b-75183b88f256.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](b0ac5648-595d-44a0-8eb5-84fb15f2d4a6.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](b52601e2-6c74-4e84-939b-49a2815c2560.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-08-28
 
-37 articles · [August 2022](../README.md)
+38 articles · [August 2022](../README.md)
 
 - [Kishida turns Japan’s energy problems into nuclear opportunity](5ebd1a2f-ffa0-4d0c-bbbd-c0baae22fb49.md) · *ft*
 - [South Korean shipbuilder bets on methanol-powered vessels in decarbonisation push](7ae78b8d-58e2-40e0-8ec3-0d874febfece.md) · *ft*
@@ -15,6 +15,7 @@
 - [Bolsonaro and Lula fight it out in Brazil’s swing state](3f46a3b1-84dc-43ba-b4fa-062d752db772.md) · *ft*
 - [St James’s Place to enter smartphone era with first mobile app](0e03bbb0-d0ec-4e95-ad09-2505f38e54ba.md) · *markets* (technology)
 - [A sceptic’s guide to crypto: the ‘smart’ money](7d969c6e-8317-4ea6-a952-ab8e3522de0d.md) · *ft*
+- [Pakistan floods kill more than 1,000 and threaten economic recovery](0ce97a59-98b3-4529-a75e-d128ff6cc774.md) · *ft*
 - [Did US jobs growth wane in August?](0538810a-820a-4b40-99d7-f81b75e83725.md) · *markets*
 - [Europe clings to stability as Russia turns off gas tap for repairs](50492f1c-de43-49e1-8064-5460e8941604.md) · *ft*
 - [The perfumer who plays with the elements](2483b5d8-2f59-4480-9938-5921317de123.md) · *ft*

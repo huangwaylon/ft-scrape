@@ -1,6 +1,6 @@
 # 2022-08-10
 
-144 articles · [August 2022](../README.md)
+145 articles · [August 2022](../README.md)
 
 - [Letter: Steps Britain must take to be a science superpower](a381d403-4fff-483f-af94-04ed1df2f002.md) · *ft*
 - [Letter: Across Whitehall, it’s time to embed climate resilience](84bf5824-784f-4ef1-8abe-bccb8eef851e.md) · *ft*
@@ -77,6 +77,7 @@
 - [Auto-erotic passion and chip-shop romance at the Traverse Theatre — review round-up](2a836e6e-58a5-46ad-9460-0ce0928bc577.md) · *ft*
 - [Food & Drink mini-series: Jancis Robinson on wine trends](1b758e05-e3d1-45ae-b345-b15c1ec763a1.md) · *ft*
 - [Why the Fed is to blame for the boom in zombie companies](f12137fe-0411-4044-8940-61f9e56c179d.md) · *ft*
+- [Trump refuses to answer questions in New York state probe](31f5f872-55ac-47fc-8534-9bc962a34f46.md) · *ft*
 - [Eon/Nord Stream 1: writedown shows pipeline is no lifeline](4209d3c9-b0b4-490a-8b90-08b3a05fa87e.md) · *markets* (lex)
 - [Fox predicts record political ad spending in US midterm elections](c8c1f47e-5bd5-4fa3-8a3f-c83ef79dc8b5.md) · *ft*
 - [The poem: ‘Larch’ by Jo Clement](6792d1ab-7d4a-4dbf-b850-9b8a98e3a219.md) · *ft*

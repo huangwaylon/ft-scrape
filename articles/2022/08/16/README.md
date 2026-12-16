@@ -1,6 +1,6 @@
 # 2022-08-16
 
-115 articles · [August 2022](../README.md)
+116 articles · [August 2022](../README.md)
 
 - [How a banker fighting a Hong Kong ban broke a Wall Street record](2d93bc48-cb1f-4f0d-8e3f-8b6632a9d3de.md) · *markets* (equities)
 - [Third Point/Disney: Loeb needs to have more faith in the Magic Kingdom](18dd5a28-aa78-4f9a-bc90-c448d56e2cf7.md) · *lex* (technology)
@@ -110,6 +110,7 @@
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](ea7ddfcf-409b-4487-a4b4-b1d62ffc6d39.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](eda780d3-265d-4d80-a28e-e291051ed5ee.md) · *ft*
 - [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](f5b98507-0c08-4997-a53d-d6bf578b6493.md) · *ft*
+- [News updates from August 17: UK inflation rises to 10.1% in July, Fed officials signal restrictive rates may be needed ‘for some time’](f8af9b7a-3a67-4fc8-b7ff-0eb48451a627.md) · *ft*
 - [Letter: The City must do more to avail of Brexit freedoms](77b952e7-e9f6-4573-9507-5d0f0a89d531.md) · *ft*
 - [Letter: Drax will keep the lights on, whatever the weather](d32c02c4-ea7b-4b9b-9a10-a8f6a63952bd.md) · *ft*
 - [FT Crossword: Number 17,175](4e9f5d08-f347-4afb-a122-908ff42dd37b.md) · *ft*

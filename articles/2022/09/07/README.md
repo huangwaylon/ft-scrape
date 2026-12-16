@@ -1,6 +1,6 @@
 # 2022-09-07
 
-151 articles · [September 2022](../README.md)
+159 articles · [September 2022](../README.md)
 
 - [Letter: When a country aspires to greatness, a rebrand helps](73db32fa-eeb4-4da3-89af-3639b498b76f.md) · *ft*
 - [Boris Johnson makes farewell speech outside Downing Street](704e5b08-0c36-4c83-93f3-3e50dee91342.md) · *ft*
@@ -25,6 +25,7 @@
 - [Russia’s melancholy oligarchs](daee2387-6d96-4f2e-9a80-5cc70cd8cc67.md) · *ft*
 - [Fed must ‘put inflation to bed’ by keeping rates high, says top official](31d4ab69-c017-4d0f-967e-f0ef185c7b33.md) · *ft*
 - [Donald Trump-appointed judge’s order threatens to delay investigation](48e93f28-01b6-4aea-8524-bafe71ae9da7.md) · *ft*
+- [Norway open to discussing EU gas price cap, says PM](0ae2d346-5862-474e-9668-36ad3c9ed12e.md) · *markets*
 - [Can I really ask my future wife to sign a pre-nup?](ba25d834-0ed6-4914-bbdc-bd5ca4aff974.md) · *ft*
 - [Microsoft invests in Travis Kalanick’s CloudKitchens start-up](5a768a67-1d0c-4c8a-9f14-de5ba06432ee.md) · *technology*
 - [Jens Stoltenberg: Nato will pay a price but we must stay the course on Ukraine](d5bbd979-ae7e-4125-abcb-16368be3dcaf.md) · *ft*
@@ -33,6 +34,7 @@
 - [Blockchain seeks a role in fighting climate change](e2859c10-4694-4552-a69a-6f71203310ae.md) · *ft*
 - [Wealthy taxpayers urged not to meet HMRC before completing tax returns](c30349b3-3ebc-4128-a245-709b12c3e845.md) · *ft*
 - [How short term will global inflation be?](48daad6c-801f-4100-a36a-e7d5c083333a.md) · *markets*
+- [Inside the plant-based wardrobe](0413edbb-dc37-4fc4-955c-22c23fddfe82.md) · *ft*
 - [Ukraine launches $400bn drive for foreign investment](7b562f33-b1fd-459d-8b8e-49a05b0cec5a.md) · *ft*
 - [UK-focused funds exodus gathers pace](a331a546-199c-43f8-8ef0-126ec1925f03.md) · *markets* (equities)
 - [The languid cool of Daniella Kallmeyer](6c705bd2-d11f-49fe-a090-d10a331353ed.md) · *ft*
@@ -62,6 +64,7 @@
 - [The G7 price cap could make the energy crisis worse](dc591631-2213-42ae-8796-a0ab4fe033ef.md) · *markets*
 - [Pressure builds for emergency EU action to save metals industry](8de016e0-aba3-49d9-8ef1-9bb1642b395e.md) · *markets*
 - [Halfords boosted by servicing needs of UK’s ageing car fleet](4d7ff2aa-532d-4fd6-8491-a8daf89f6dd2.md) · *ft*
+- [The shifting nature of North Korea’s weather forecasts is telling](0e4a2aec-fed0-4793-8925-929158684f2d.md) · *ft*
 - [Hong Kong speech therapists convicted of sedition over children’s books](638291ac-c01b-45c5-812f-8f49061e918b.md) · *ft*
 - [The Lex Newsletter: EV batteries are too much of a good zing](ff90b8cf-78db-42b9-9978-66f59bd915f9.md) · *lex*
 - [Assassin’s Creed: Tencent determines fate favouring Ubisoft brotherhood](5bc1eb9d-7ee5-48ee-a8c2-d46aeca1fef1.md) · *lex* (technology)
@@ -78,6 +81,7 @@
 - [The wartime economic interventions that risk losing the peace](e1b66bdc-f843-44c0-9eaa-fac41f42bba9.md) · *ft*
 - [Germany turns to coal for a third of its electricity](9d3c8af8-ae00-4dc5-9e85-579681450c9c.md) · *markets*
 - [Tullow/Repsol: upstream groups are dual fuel losers in two wars](210d2b5c-88fa-41eb-9117-4d04d7aeda72.md) · *markets* (lex)
+- [Palantir, protests and shedding light on ‘spy tech’](1e10d7be-733a-4182-96b9-8eca5ab0c799.md) · *gillian-tett* (technology)
 - [Judge allows Elon Musk to include whistleblower claims in Twitter battle](9d238ff4-083f-4721-a58e-ff0b91844ba7.md) · *technology*
 - [Kim Kardashian launches private equity firm](ef3a875b-9fb4-4f76-9934-6c15a0068018.md) · *markets*
 - [This key part of parental leave gets overlooked](ecc79320-4fa2-4712-b700-5b4bc483621c.md) · *ft*
@@ -109,6 +113,7 @@
 - [FirstFT: Brainard calls for Fed to hold its nerve on inflation](05ec6ed4-3ba1-47e9-8ae4-628058511a87.md) · *ft*
 - [China pushes ahead with Indonesia’s largest hydro-plant project](1a8c599c-cd56-4b94-85fd-7d9d398312eb.md) · *ft*
 - [Jair Bolsonaro rallies supporters with show of military force](28fa1367-3071-490a-bb7f-dc6394e03976.md) · *ft*
+- [Oxford’s malaria jab spurs high, sustained protection in children](82b87b28-5dfe-4d7f-b9f7-102aee6588ea.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](03d1051d-2090-4b5b-bd93-f1bada7c40fa.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](09ab0be7-dfd8-48bb-8159-7d15466a9060.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](115b7cd3-d4e1-4110-b2ca-2b10188d26f7.md) · *ft*
@@ -122,7 +127,9 @@
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](4e984edf-46a0-4199-af73-8d9ee0dbe97f.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](51cd7163-712c-4f09-ab63-a0ad136b4ff4.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](5afdb17e-4561-4450-b359-1e4bce0f0d04.md) · *ft*
+- [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](6e308f77-c3c2-4817-90a0-a367b2dcf7b5.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](83f07c4d-8965-48eb-8aa4-1d3275787617.md) · *ft*
+- [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](87871910-192d-413a-b16b-03d429e15ad6.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](88749bce-961f-4c70-899e-3da96419ce23.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](91167ac8-1e4e-4ee1-b992-46966436abb2.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](9344eafe-72e9-45cc-94d7-dc5f1d275b03.md) · *ft*
@@ -151,5 +158,6 @@
 - [Letter: Pot calling the kettle black?](e94470f2-6c44-4b2a-8754-4bf224fdab98.md) · *ft*
 - [FT Crossword: Number 17,194](98bd9382-6f52-414c-9f15-d38bd5cff9ef.md) · *ft*
 - [Letter: Growth or distribution — Truss presents false choice](1d3f1bb1-38e7-4991-9f38-5325294e3eda.md) · *ft*
+- [Letter: Americans need to debunk their ‘Lost Cause’ myth](2887037c-93f4-4cf5-8100-013fbf728180.md) · *ft*
 - [Letter: The Downing Street cat is setting records of his own](51c75894-d378-479d-b8e7-8f08add9b405.md) · *ft*
 - [Letter: A low and stable expansion in the money supply is the key](ae07efc5-a0aa-4bc7-9bd5-0e3fd7ed0dbc.md) · *martin-wolf*

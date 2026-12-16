@@ -1,12 +1,13 @@
 # 2022-09-18
 
-37 articles · [September 2022](../README.md)
+47 articles · [September 2022](../README.md)
 
 - [The era of the weak yen should be boom time for robots](7d593e0c-3709-4792-902c-ff416e09b724.md) · *markets* (technology)
 - [Anthony Fauci warns Covid politics could harm childhood vaccination efforts](59be3908-56eb-4ffc-b612-eda330850b9f.md) · *ft*
 - [Fancy a Lamborghini tractor?](bcad47ff-0722-40a3-9104-d3533e403de4.md) · *ft*
 - [LME faces backlash from metal brokers for opening during Queen’s funeral](c32da492-79af-4b91-8728-1fbc3519e5b4.md) · *markets*
 - [Refugee Council’s Enver Solomon: ‘Leadership is something you’re constantly trying to improve’](8a684246-7310-4366-99be-4ba30cd6a482.md) · *ft*
+- [Education crisis grips poor countries hit hardest by pandemic](195a53f5-9942-42a1-a93d-5e32df2333a5.md) · *ft*
 - [The race to reinvent the space station](f50fba1d-5f03-4035-8302-535319f9338c.md) · *ft*
 - [The strange death of the company phone number](1ee2344e-b046-46cd-96b5-e73d80d64417.md) · *technology*
 - [Mattan: Injustice of a Hanged Man revisits a tragic tale — podcast review](092e0aa7-9fcc-48de-b7ee-99ea55ae9f38.md) · *ft*
@@ -14,26 +15,35 @@
 - [Life expectancy: drop in US longevity is rooted in poverty](b39480b4-00f3-4112-b24c-bfae825e4a2b.md) · *lex*
 - [Clothing retailers set for discount battle to clear inventory glut](604d6556-c56f-4081-a210-e7abcd6f415c.md) · *ft*
 - [Business class: Patagonia founder hands company to trust to tackle climate crisis](02e64a9c-9d38-474a-9982-65d0afe7314a.md) · *ft*
+- [Liz Truss’s chief of staff ‘engaged’ with FBI in bribery probe](6a643485-cd59-443b-a26b-4f03ac3ad096.md) · *ft*
+- [Economics class: The mini-Budget is taking great risks with the public finances](a72cce43-5dd3-40e1-b561-c99e47eda632.md) · *ft*
 - [Economics class video — Water: too precious to be just another commodity?](f1a68ae4-a3c3-4ae6-8e28-c6e75f8381f7.md) · *ft*
 - [McVitie’s owner warns of more price rises for biscuit lovers](0905321e-7ad6-4081-a95d-6b5b18aeb243.md) · *ft*
 - [The world bids farewell to Queen Elizabeth](676c7fbd-5c4c-4631-9dae-34d01f8ab4a0.md) · *ft-view*
 - [World leaders descend on London to pay tribute to Queen](4088093c-149d-41e7-b708-2f6be3c66d99.md) · *ft*
 - [How big will the Federal Reserve go in its next rate rise?](e49af67d-6b35-4cd6-acd6-dc64b5f6b191.md) · *ft*
 - [Britain’s energy package puts its economic credibility at risk](a6dd88bd-59eb-461d-a173-1d6c97957351.md) · *martin-wolf*
+- [UK helicopter contract tests ‘social’ impact of defence bids](2278109e-409a-42df-973d-c08dfea0e33a.md) · *ft*
 - [EU set to hold back €7.5bn from Hungary over rule of law violations](b510fcd7-396d-4909-a91f-2221f9c55a0b.md) · *ft*
 - [Central banks set to hit peak rates at faster pace](3d7bfcdd-512d-4d67-8daf-52308db94c37.md) · *ft*
 - [In the Queen’s queue, the journey matters as much as the destination](d8f66e33-2d96-4678-9ed2-82844f737b7d.md) · *ft*
 - [Xi and Modi ‘not standing with Putin’ over war in Ukraine, analysts say](48301890-c8b2-4ed9-b977-b28d52d51f02.md) · *ft*
 - [Four picture-perfect escapes in Portugal](4c2c67ff-18f6-450f-947b-3eb497de351b.md) · *ft*
 - [Philosophy class: Lying politicians are a product of society’s devaluing of truth](0f5daf00-64cb-4e7a-bdfe-a9d54b6e31b2.md) · *ft*
+- [Philosophy class: Philosopher William MacAskill — ‘The world is a darker place than it was just five years ago’ truth](0dcfe428-cc33-4ef5-b388-3ed53c7d301c.md) · *ft*
 - [Politics class: How will King Charles influence politics in the UK?](c4ef018c-a872-4e6e-83b2-716b6d90e60c.md) · *ft*
 - [IB TOK class: Would carbon food labels change the way you shop?](32b5f76c-1ada-40b5-bcfe-e3ba791da9f6.md) · *ft*
 - [The pilgrims who queued for hours for Queen and country](e15202cd-02a8-43b4-a9ba-5675cb212854.md) · *ft*
 - [A return to normal](43ba294a-d847-4e8a-842b-a2017da3b5a4.md) · *ft*
 - [Death and injuries reported after Typhoon Nanmadol hits Japan](ff31c9dd-1e39-4010-b35d-e18039a60a8e.md) · *ft*
 - [Geography class: Britain and the US are poor societies with some very rich people](b88f5cf8-03ba-446e-8ed2-edf59c3fcd4a.md) · *ft*
+- [Market downturn sparks longest US tech IPO drought in over 20 years](90cb4e56-b460-4654-b420-9c470218fd9b.md) · *markets* (equities, technology)
 - [South Korea complains of growing friction with US over high-tech trade](9074c4ce-61f6-45c1-823f-84efe2af4d3e.md) · *ft*
+- [FirstFT: Queen’s funeral attracts global audience](f3bc96db-edec-437a-83ce-406cfac4e02a.md) · *martin-wolf*
 - [World leaders and foreign royals gather in London for Queen’s funeral](74996967-a59f-40ae-9068-bae1b0f3294b.md) · *ft*
+- [Philippine call centres win battle to make remote work permanent](3e7d9780-d364-4a7c-b191-171102595674.md) · *technology*
+- [Brussels faces legal challenge over labelling gas and nuclear ‘green’](a5eef3ca-b2df-410c-ba9c-b1697eaffa33.md) · *ft*
+- [Volkswagen targets €70bn-€75bn valuation for Porsche in IPO](384669b3-e637-475f-96cf-fee6cfe3f4f5.md) · *markets* (equities)
 - [FT Crossword: Number 17,203](c72789bb-d85f-482c-9e89-0b990568e58f.md) · *ft*
 - [Letter: EU energy package must avoid litigation hazards](b8f2cc00-889c-44ff-b6c2-879e8b586f26.md) · *ft*
 - [Letter: Pakistan is no poster child for climate change loans](4f7eba52-f168-4ba3-a7ce-aa7fa74b00c6.md) · *ft*

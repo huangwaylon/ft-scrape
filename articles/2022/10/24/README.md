@@ -1,31 +1,61 @@
 # 2022-10-24
 
-27 articles · [October 2022](../README.md)
+57 articles · [October 2022](../README.md)
 
+- [China’s GDP growth below target as property and zero-Covid woes mount](2c14d583-d86b-4a08-b03a-f329c057c678.md) · *ft*
 - [Politics class: The US midterm elections](8d8ad9eb-f096-46d2-aab3-890ab7d369a9.md) · *ft*
+- [Letter: NHS spends a pittance on prevention and that must change](30f88695-4b1f-436e-a9ce-bb796cba249c.md) · *ft*
+- [Emerging market bond slump creates opportunities for investors](4b8f49ba-58d3-4e8e-a06b-a6eaa940d79b.md) · *markets*
+- [China fails to stem bond outflows as property woes persist](24e85628-259d-4ea3-8788-3615a13334a1.md) · *markets*
 - [Evidence builds of viruses’ role in Alzheimer’s disease](6d0185f6-21e8-4fe3-9776-a2170af99e82.md) · *ft*
+- [Polio returns to the US after decline in vaccine uptake](3852baaa-58bf-4061-9255-88ccc46a2fe1.md) · *ft*
 - [Global stocks face Japan-style bear market, warns hedge fund manager](760e66a2-1bf1-42fd-a790-91d045c18575.md) · *markets* (equities)
 - [Covid lessons for a reset of the world’s health systems](80a1ddb7-6e8e-4af8-b960-f3577afcbaa7.md) · *ft*
 - [Thematic fund resilience and inflows confound critics](c4631a20-6fd8-4d48-a6d7-2912cdd16c25.md) · *markets* (equities)
+- [Monkeypox recedes as doctors draw lessons for future outbreaks](804104fc-14d4-40c8-9007-bb84c4b0e44d.md) · *ft*
+- [Discover Manet & Eva Gonzalès at the National Gallery — a tense and tender teacher-pupil relationship](2e394586-a584-4f89-9510-fe563462ae3f.md) · *ft*
 - [Ecommerce will boost demand for air cargo, says chief of handler WFS](eb1d56f4-144e-41bc-a61c-a2e3a0861724.md) · *ft*
 - [Somewhere Boy review — Channel 4’s quietly moving series delivers eloquent performances](80ca248a-26bf-48d5-87e4-e297b0bfb584.md) · *ft*
+- [British Scandal podcast wittily tackles Boris Johnson’s rise and fall — review](6088400d-36b4-4ce6-a41c-fe07f22d45de.md) · *ft*
+- [China’s economy will not overtake the US until 2060, if ever](cff42bc4-f9e3-4f51-985a-86518934afbe.md) · *ft*
+- [US stocks: what has worked](5eb8cee4-7b03-400e-91e5-8cb6965cd170.md) · *unhedged* (markets, equities)
+- [Rishi Sunak on course to become Britain’s new prime minister](09d5d9a8-347d-4633-847a-1fcb3adc8838.md) · *ft*
 - [UK economy has fallen into recession, survey suggests](77a03e89-13c5-4d05-ad71-72a18bd05d7c.md) · *ft*
+- [Have you clicked with a 35mm camera?](25cf33ed-9de9-4df3-a29f-f3348e396a8e.md) · *ft*
 - [Wind power executives worry over US offshore ambitions](c8187263-7039-4cc9-805a-6e453c011a5d.md) · *ft*
+- [Judges join the fray in Brazil’s bitter election fight](542e5046-15f5-4ec0-b598-068cc03622da.md) · *ft*
 - [US stocks rise ahead of Big Tech earnings](a2ca650a-4307-4fc4-b2bc-4403e76b7757.md) · *markets* (equities, technology)
 - [Rishi Sunak can restore sanity, but stability will be a harder slog](69e89667-98fc-4ee4-bc85-0ac4b969001a.md) · *ft*
+- [Jay Powell wants his toys back](12386e92-3a32-42bc-b25c-2c1d19bc8f67.md) · *alphaville* (markets)
+- [Of computer chips and potato chips](70577a5f-b231-44ba-866d-8ffc36d3c8fc.md) · *ft*
+- [UK-India trade talks chug ahead despite political ructions](242d6072-b9fd-4738-94f2-ded8bdac15d2.md) · *ft*
+- [Credit Suisse fined €238mn in French money laundering deal](afe97397-16de-4e61-8278-07aae457f213.md) · *ft*
 - [Xi Jinping’s China and the rise of the ‘global west’](d885aecf-4202-41cd-ad3f-476ffb19631e.md) · *ft*
 - [Rishi Sunak to become UK prime minister](f88e3e2a-0f58-49f8-ba68-a176ddaf8add.md) · *ft*
 - [Rishi Sunak: ambitious pragmatist returns to take Tory leadership](ec59dd65-5903-43e6-9e86-27492519e07e.md) · *ft*
+- [EY denies negligence over audits of collapsed NMC Health](3d3a8b75-dc36-4d90-8af1-d373457b431c.md) · *ft*
+- [Natural gas: next winter will bring harsher test for Europe](29499d51-b08b-416b-a7c8-0dd44afdfa03.md) · *lex*
 - [Morgan Stanley: Mortgagepocalypse Soon](b755ce04-bbb6-48d5-afbd-fef35833e3bd.md) · *alphaville*
 - [Pavement at the Roundhouse show they’re an act for the ages — review](f49fa063-a4ee-4083-a0af-9cc3b0d1d453.md) · *ft*
 - [UK universities face national strike as pay and pensions dispute escalates](a8122425-26b8-4e7c-9240-51333fc64ffc.md) · *ft*
 - [West sees Russia’s ‘dirty bomb’ claims as pretext for possible Ukraine escalation](b5deaec3-91d8-4035-be2c-1a7c06ae8ba9.md) · *ft*
+- [Leftwing Democrats urge Joe Biden to hold direct talks with Vladimir Putin](43b56648-99f8-4aab-bcef-f80c6cb19afc.md) · *ft*
+- [US charges Chinese officers with trying to interfere in Huawei probe](1199b207-5b91-424a-abc8-4de408f26262.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](04f6d6af-cb6e-4e27-ae20-7beebce68088.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](1333f1b2-09e4-470b-b2ec-b285ed85e251.md) · *ft*
+- [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](26920402-cc6a-4d1c-9ced-83de4e53e153.md) · *ft*
+- [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](26fffd29-3b49-4af2-a397-e62b4190d66e.md) · *ft*
+- [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](4a9b96c5-2609-4282-8bf3-89c83d57f2a5.md) · *ft*
+- [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](4cda984c-be20-407e-963b-113eebf0aba4.md) · *ft*
+- [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](65d1313d-66c9-4d10-8de0-1fac1c633bb4.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](6d94c8a8-35cf-4a71-8d21-2aaca936dacf.md) · *ft*
+- [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](953f87f2-2d56-4368-8882-8e7b698ef10c.md) · *ft*
+- [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](ce8867a9-5a98-4e77-8774-dcb9789b7bc9.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](d94b638b-5269-47fa-9c2e-2be8873d96b3.md) · *ft*
+- [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](e4f52475-d4c2-452f-9f9a-f97c4c74cbfe.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](ebe60f35-bdba-4f65-b95e-ba3212cf0d03.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](ecc15310-1c24-4faa-8b35-fec3e495d5a3.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](eeccb20c-e149-460e-9ead-4b858086b2c4.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](f9d48961-efe9-4940-ab6a-c837c097cf3e.md) · *ft*
 - [Greenwashing faces fresh curbs in UK regulator’s crackdown](92aadaaf-96f0-4945-8ed4-272cfbe68464.md) · *markets*
+- [Letter: Biden must keep eye on big prize in China stand-off](d02df5b5-4aba-4f2b-839f-056def1017fc.md) · *ft*

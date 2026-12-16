@@ -1,24 +1,74 @@
 # 2022-10-16
 
-20 articles · [October 2022](../README.md)
+70 articles · [October 2022](../README.md)
 
 - [India’s homegrown ‘Twitter’ courts political parties to shed nationalist tag](bd296702-18ad-4303-8192-bbb1268e3b56.md) · *technology*
+- [Joe Biden says Liz Truss’s tax plan was a ‘mistake’](fef20233-27a3-44d0-9b38-1cd86223ed56.md) · *ft*
+- [The revolutionary ambitions of Iran’s Generation Z](9ef27dcc-38ed-472d-b198-d223bb7e888b.md) · *ft*
+- [Ukraine rushes to protect power network from Russian destruction](618e93b6-2ac4-4404-a40c-a7cca317dd23.md) · *ft*
 - [The world needs more ‘desk-bombers’](b3d06f1e-535c-4ba0-a741-6ecbfcd75b44.md) · *technology*
 - [Xi Jinping heralds ‘critical time’ in history as he prepares for third term in power](fbf1e847-01c8-4864-bd67-0258cb2e9dca.md) · *ft*
+- [Hargreaves Lansdown hit by lawsuit over Neil Woodford’s fund collapse](ee9b0fe1-602f-41c8-a4a8-d970bd18cc1f.md) · *markets*
+- [ITV explores options for production arm as demand for content booms](a5721ba7-837c-4b17-a265-eda3c2bfa7a1.md) · *ft*
 - [Is British wool the fibre of the future?](c782f08b-bf98-4c75-b429-6a97557f0683.md) · *ft*
+- [Joe Biden’s limited room for manoeuvre on Saudi Arabia](6bd53320-c960-428e-9927-58d33b686b14.md) · *ft*
+- [The NHS can help cure the UK’s economic malaise](6490bb1e-975d-4d24-86ac-3b5efadfeb26.md) · *ft*
 - [Liz Truss is still ‘in charge’, insists new chancellor Jeremy Hunt](e6fe986e-8c9e-40a1-8ab8-722e149e6d3b.md) · *ft*
 - [Global economic warning lights are flashing red](48d674a8-ae51-4f75-909c-0e5b6e38475c.md) · *markets* (ft-view)
+- [Six house museums to visit in the world’s great cities](d0160a03-f63e-4c3e-9602-bddc7189f541.md) · *ft*
 - [The European Political Community is built for challenging times](99676d2b-15dd-41b2-85e4-b8ce3ea00e28.md) · *ft*
+- [Ukraine crowdfunds bounty for Russian wanted over 2014 downing of flight MH17](7c425499-3673-4a22-84ee-f02e4bc62a23.md) · *ft*
 - [Hurricane Ian a wake-up call for insurers as losses forecast to hit $75bn](b3d57dad-1179-4c2b-b600-babd8e63eb52.md) · *ft*
+- [Restoring Britain’s credibility will be hard for Hunt](3a773b60-533e-43f7-ac44-8bb3aaf9163c.md) · *martin-wolf*
+- [Is fintech losing its lustre for career changers?](9b35bedf-592c-421b-9053-d54d80b8f2c2.md) · *markets* (technology)
+- [Executive MBA case study: multitasking masterclass](941a1ca8-6403-476b-adc8-70bc2820bb44.md) · *ft*
 - [Can business schools prove — and improve — their social impact?](4d7fc96c-0194-4935-8675-0a14efbd5959.md) · *ft*
+- [Expert lessons from executive MBA alumni](1483ca81-ec3a-447d-824b-2241531a9b45.md) · *ft*
+- [Executive MBA Ranking 2022: rising in east Asia](da2d5122-b550-4916-9607-71f260c55b61.md) · *ft*
+- [Can demand for executive MBAs ride out recession?](f43f7774-2c45-4d61-9d37-03f8cbbe819b.md) · *ft*
+- [A new era beckons for China](397e2ad7-fca0-4b58-97ad-41d7c2ebe40f.md) · *ft*
+- [Winner of Young Economist of the Year announced](43ae32f3-4432-4b7f-a20c-4e846e64f9c8.md) · *ft*
+- [Economics class: Biden should act now on the wrecking-ball dollar](c597710d-43ec-4692-be7b-54b9bbdbf5a7.md) · *ft*
+- [Economics class: UK unemployment falls to lowest level since 1974](1d4f5693-26f0-42e8-9cc8-ef912fcab456.md) · *ft*
 - [Business class video: The strategic moves that transformed AC Milan’s fortunes](9f7d9338-5546-4eba-ba5e-f73a8b5a3bb2.md) · *ft*
+- [FirstFT: New UK chancellor aims to calm markets](5be3f272-d689-4acc-97c2-9ebce41556b3.md) · *ft*
+- [Politics class: UK Supreme Court begins hearing on Scottish independence](18580732-5a07-4abe-be9e-10d870e8b8ef.md) · *ft*
+- [Liz Truss battles for survival as City figures and MPs call on her to quit](38b30b44-94c2-4775-8efb-2c95b3e8c447.md) · *ft*
+- [EU to propose ‘last-resort’ gas price ceiling to curb extreme prices](2e045710-9a77-4b23-8c2e-ed40d56f10e0.md) · *markets*
 - [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](03614d16-63e8-479a-b970-6a963e2ed51a.md) · *ft*
+- [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](096c99f6-30d0-4e88-87b0-90c60fcfbc62.md) · *ft*
+- [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](0fba97bb-ad53-4209-bac8-7e392dd15d7c.md) · *ft*
 - [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](121a7646-5456-45c6-973d-4d6a2c8fb531.md) · *ft*
+- [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](16218d41-12c5-4ec5-a5fc-f4da303230c2.md) · *ft*
 - [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](162a0ea3-f825-4865-ad2d-c5b1b511033b.md) · *ft*
 - [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](27f62d1b-849e-4034-b8bd-3f4dbe9e6f78.md) · *ft*
+- [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](2d203764-f86e-4955-a85f-b187e284a715.md) · *ft*
+- [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](31227c52-6039-4ba0-a7ee-19016b140103.md) · *ft*
 - [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](37d0c042-c48b-4c42-965b-c16040036426.md) · *ft*
+- [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](3aa8e60f-2bce-4a14-86c4-259fcf04ab72.md) · *ft*
+- [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](44e25826-9ad2-4d93-acae-5b57e2cdb861.md) · *ft*
+- [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](5b6e7b3e-996c-4598-b039-d6632a5f2cda.md) · *ft*
+- [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](6ae75a0e-4ce6-42bd-bf7e-2dfdf63f3a93.md) · *ft*
+- [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](6f1be672-39ee-4662-80a8-27e121f20834.md) · *ft*
+- [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](76c740b1-9026-4b7f-b02d-dd07922ee5eb.md) · *ft*
+- [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](7b8e4a5b-f8f9-48f0-9fcd-10faf8bcbba6.md) · *ft*
+- [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](7daea23e-6955-4297-ad26-9e05abd49b4d.md) · *ft*
+- [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](809ed8e9-a5d5-44e9-ade3-5f0c4abb70ca.md) · *ft*
+- [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](8e59d2f3-afc7-4197-914c-415d36bf40e4.md) · *ft*
+- [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](9785f471-3794-4c44-90a2-349b725752c7.md) · *ft*
+- [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](a184d473-d8f5-46b8-9b92-1d5fadccdddc.md) · *ft*
+- [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](a2123573-9301-4d04-ad5f-505f846e1ebc.md) · *ft*
 - [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](acdec3b6-90b2-4bcd-9c89-a0ef563c8b7f.md) · *ft*
+- [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](b0c4822a-db34-4b95-825a-776d0cc14ebb.md) · *ft*
+- [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](c6098741-63f8-43fc-a2b8-131d5ddafb76.md) · *ft*
 - [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](cb89bf0a-0acd-4671-a124-4b9c8833b4ab.md) · *ft*
 - [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](d15b2f90-817a-453a-b284-2d5f31344cdf.md) · *ft*
 - [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](d653d334-b38e-4263-9f89-66a7433577c5.md) · *ft*
+- [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](dda50b1d-924c-45bb-8be4-ee3a560e0cd4.md) · *ft*
+- [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](f2470e35-a0ee-4918-a62b-be282ad239f5.md) · *ft*
 - [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](f593bc5a-a746-47a4-96d4-aa5ae6da99b3.md) · *ft*
+- [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](fe74dce5-9b5e-47af-b9c8-1f9fd815c6b4.md) · *ft*
+- [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](fea89e10-0b97-4186-b121-e72944374e30.md) · *ft*
+- [Letter: No healthcare IT system I know puts patients first](c829f860-86a1-434a-ba23-4c87770e1320.md) · *ft*
+- [FT Crossword: Number 17,227](52a79a24-07c3-476b-a10f-f76f49f63829.md) · *ft*
+- [Union leader warns of biggest NHS strikes since 1980s](14d40961-807f-4e31-bebd-827b379df361.md) · *ft*

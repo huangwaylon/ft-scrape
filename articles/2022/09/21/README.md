@@ -1,6 +1,6 @@
 # 2022-09-21
 
-141 articles · [September 2022](../README.md)
+150 articles · [September 2022](../README.md)
 
 - [Letter: Giving JFK the last word on weaponisation](8e1a1c4f-7cf0-4ff8-988a-241675f2b875.md) · *ft*
 - [Rover discovers organic matter on Mars](958ba42a-c840-4258-938f-ee4229360d1c.md) · *ft*
@@ -8,6 +8,7 @@
 - [The Taiwanese chip billionaire squaring up to China](e72d62af-7f01-40d4-83dc-b15612cf9764.md) · *ft*
 - [Instacart: grocery delivery service IPO will arrive in unwilling market](e725ead7-3365-4067-ac48-73e019dc4cd5.md) · *lex*
 - [Bipartisan group urges US blacklist for ‘Beijing-directed’ chipmaker](173eb5b7-c211-4fa8-af8e-93382ed12836.md) · *technology*
+- [Letter: Why the euro will attract capital from dollar zone](009cb35c-c787-40e9-854b-00711bec2272.md) · *ft*
 - [Letter: Bring back the Kaiser!](370feb74-90ed-474c-b717-291bef250fa6.md) · *ft*
 - [Letter: Black boxes abound in human decision-making](4458bef3-314b-4f12-bd09-294b0f6698fe.md) · *ft*
 - [For graduates, is it worth relocating to London to climb the corporate ladder?](81e64473-7bed-4896-bc9a-f5d0eda08df7.md) · *ft*
@@ -20,14 +21,17 @@
 - [The ‘Spac king’ abdicates the throne](3b49ef2d-9f2a-462e-a7f2-7808732ad555.md) · *ft*
 - [Travis Kalanick’s excellent (and secret) venture](7870723c-a625-43a6-b1d5-ed255750bf3f.md) · *ft*
 - [The next hurdle for unions in the US](4218e710-71f8-4418-8517-8c57672352fa.md) · *ft*
+- [A new start for the grande dame of Shelter Island](b7b34663-8cdd-4d0e-8b59-cc5cb20183ba.md) · *ft*
 - [My small kitchen conversion](12c015c3-5d6a-49f5-8d8c-4e29820b2ed3.md) · *ft*
 - [China approves six niche tech ETFs just days after application](eff2eb2e-fd47-4064-a692-585c67da54e2.md) · *markets* (technology)
 - [Jay Powell refuses to rule out US recession after third 0.75 percentage point rate rise](af12dcb4-bab2-4aa7-8462-2941ca58cd1d.md) · *ft*
 - [Sterling/dollar: weak currency flatters earnings](529f8c12-edca-4705-b93a-bf1a073d04c5.md) · *markets* (lex)
 - [Where are all the women in asset management?](309c7a63-bf95-455a-ab3e-0182a3523611.md) · *markets*
+- [Better work-life balance for bankers could be another ‘mommy track’](ac481349-b94c-405e-9b43-6e0f0a6937d0.md) · *ft*
 - [The UK faces an awkward choice over its golden share in OneWeb](d13d65af-69d3-4468-881d-5082f926c7b5.md) · *technology*
 - [Italy at risk of turning back on Brussels in favour of east Europe, tycoon warns](83826426-a786-4639-8214-02f7de4320b5.md) · *ft*
 - [Wolfgang Tillmans, MoMA review — has time caught up with the photographer?](f665dac1-79d4-4f8f-9402-52e209a9afd2.md) · *ft*
+- [Stocks and bonds are still not cheap](113159a3-d923-403f-a52e-8ff772c17046.md) · *markets* (equities)
 - [The best Japanese restaurants in Frankfurt: a correspondent’s guide](c6160c6f-27c5-4d52-b39f-077892b994e5.md) · *ft*
 - [US clean energy CEOs call for red tape clear out to meet climate aims](5b9ee24a-43a1-4d13-afbf-c8ea74c5d61a.md) · *ft*
 - [US banks threaten to leave Mark Carney’s green alliance over legal risks](0affebaa-c62a-49d1-9b44-b9d27f0b5600.md) · *ft*
@@ -44,6 +48,7 @@
 - [US stocks tumble after Fed raises rates again](8d5764e7-3524-4898-b775-ed315c5e302e.md) · *markets* (equities)
 - [JD Sports to pay former chair Peter Cowgill more than £6mn](625b7846-5b97-4f9e-b03b-4ae834e99fb2.md) · *ft*
 - [Trussonomics gamble does not have long to prove itself](63eef384-c43a-48ef-b14b-3ac7cff0db40.md) · *martin-wolf*
+- [UK to cut business energy prices by more than half](241216e4-54ea-4920-b808-55a3eaa5ecd6.md) · *ft*
 - [Losses balloon at Martin Sorrell’s S4 Capital but results ‘settle nerves’](4be175e3-f6d6-4fe9-80e1-4c40b8eb43f4.md) · *ft*
 - [Tiny Tiwi Islands derail $3.6bn Australian gas project](d29ef8f0-2ed9-402b-8fe4-6d2923994a6c.md) · *markets*
 - [EY revenues hit record $45bn as firm plans break-up](cc9fe338-b0b5-4e0b-9d67-f1d92008826c.md) · *ft*
@@ -65,6 +70,7 @@
 - [New York climate week: Carney concedes banks shrinking from green guidelines](e4de7a58-1128-42c3-9989-d302d913f2c8.md) · *ft*
 - [Asia beauty stocks: China’s attack on Korean style starts with ‘flower boys’](7a282314-45c8-4197-8346-da674b2555b9.md) · *lex*
 - [Volvo plans to install laser sensors on all new cars to increase safety](585ce908-d2ba-418e-97af-f4a93e900ec8.md) · *technology*
+- [‘Trussonomics’ may be shaky but the politics could still work](a3d27838-22df-4372-a8b2-371926a9054b.md) · *ft*
 - [Behind the cost of business crisis hitting UK plc](cd33084c-0b3e-46c4-87a7-f427fcd7a1af.md) · *ft*
 - [UK business energy: support plans put power prices in a Tardis](abeefb11-c99b-4240-af47-dc63d0bc99a6.md) · *lex*
 - [Joyce Carol Oates on Blonde and Marilyn Monroe: ‘I think she died from extreme despair’](84d6f461-4eab-4977-9f01-d0cf7a7ffe98.md) · *ft*
@@ -100,6 +106,7 @@
 - [New targets for GP appointments in plan to boost NHS performance](75a6f0f5-71ff-416c-98c1-0bc58253760f.md) · *ft*
 - [FirstFT: Fed spooks global markets](de58bf17-c250-4743-81d0-fde02426e616.md) · *ft*
 - [Apple to use TSMC’s next 3-nm chip tech in iPhones and Macs next year](b443a119-f337-42d7-951d-2ce9d0dc5c6e.md) · *technology*
+- [Lebanon’s banks to close ‘indefinitely’ after heists by angry depositors](bdcfb31d-1fe9-4c94-88a6-0c5e5aeb68b7.md) · *ft*
 - [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](049eb5e1-a5ab-49b8-a54e-e63d51588c64.md) · *ft*
 - [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](18292b79-2ba4-4003-aec5-92cb0753df33.md) · *ft*
 - [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](27d60884-fe1c-4db0-98d4-b16a34afa37a.md) · *ft*
@@ -111,6 +118,7 @@
 - [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](6693804c-21fd-436a-a3ef-8c111b5db0df.md) · *ft*
 - [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](67434d13-6ca1-4d60-988c-898ed73bf4da.md) · *ft*
 - [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](77a76b2d-6ac4-4329-98c9-faf861c4aee1.md) · *ft*
+- [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](77a81492-47ef-44a5-9f8c-25c64c1412e0.md) · *ft*
 - [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](785e781a-04ff-4e4c-8fb1-2d15fe5ff49d.md) · *ft*
 - [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](7c8b0481-780c-4df1-93d1-5f2ec5da37ba.md) · *ft*
 - [Live news updates from September 22: BoE raises rates 50bps, Nato slams ‘sham’ referendums](8900dffd-891f-4879-b9f1-2d5287351124.md) · *ft*
@@ -142,4 +150,5 @@
 - [Letter: What Wilson might make of the Truss plan](4af80f61-5c41-47d2-b98c-717d5f1d7fd2.md) · *ft*
 - [Letter: Developing countries must have the data to fight climate crisis](bf692163-1b43-4b5d-8f7d-e620f92d00c7.md) · *ft*
 - [Majority of Britons support tax rises and more spending, survey finds](bc07381f-fa73-4552-860e-576d640cb90e.md) · *ft*
+- [Volodymyr Zelenskyy says Russia ‘wants war’ in rebuke of troop mobilisation](1b171f45-f87f-4eac-9ba0-ad47f58c95a7.md) · *ft*
 - [Kwasi Kwarteng to announce moves to push benefit claimants into work](6802f6f6-9ea9-44ad-9300-f83004811078.md) · *ft*

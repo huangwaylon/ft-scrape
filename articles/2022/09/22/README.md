@@ -1,6 +1,6 @@
 # 2022-09-22
 
-113 articles · [September 2022](../README.md)
+132 articles · [September 2022](../README.md)
 
 - [Putin mobilises troops in Ukraine](4c1499b4-83c2-4ae6-ae0e-8e655fa709c4.md) · *ft*
 - [Britain’s ‘Big Four’ supermarkets have an Aldi problem](c2bb1e80-8eba-44f4-83a8-e6adae5ded87.md) · *ft*
@@ -43,11 +43,14 @@
 - [Why Al Gore is feeling upbeat as COP27 approaches](25a0f06a-b939-4a39-badb-103bf9a38361.md) · *markets*
 - [Ways to fix the lender of last resort](6890bf1a-b172-4d78-98f6-6562b4a376d9.md) · *alphaville*
 - [Chinese tech executives pay fines after SEC insider trading charges](95dee8d8-8219-460d-ad7e-f1a36b05ff1b.md) · *technology*
+- [After a pandemic-era buying spree, Boston’s boom times are over](80cc7ebb-8c62-4b75-bfd5-37e9644d1156.md) · *ft*
 - [Cisco urges shareholders to reject tax transparency proposal](93e030e7-f70a-46f7-9853-1972f791a1da.md) · *technology*
+- [MK Čiurlionis at Dulwich Picture Gallery: a spotlight on a Lithuanian artist-hero](740602fc-5531-4124-9381-67926901a93d.md) · *ft*
 - [Washington’s latest energy drama: ‘Permitting reform’](26ac689e-a6d7-4d02-aaea-3a1d2fb95e76.md) · *markets*
 - [Catholics outnumber Protestants in Northern Ireland for first time](fc1d47f6-cb14-44aa-bd6c-923d2d8e21cf.md) · *ft*
 - [Polymetal scraps dividend as sanctions bite](6ba0e513-b8b3-4066-acdc-762128f1fff0.md) · *ft*
 - [BoE: the dove has landed](b038f0cc-73c4-4725-8997-fb672c116155.md) · *alphaville*
+- [Swiss National Bank raises rates by 0.75 percentage points](8013e5c1-e7aa-4222-9209-eeaa131fb23e.md) · *markets*
 - [Paris Opera Ballet’s Cri de cœur — a three-hour collage of nervous breakdowns](ff42a55e-5b29-4678-935b-c3c5041edebc.md) · *ft*
 - [Marilyn Monroe is portrayed as a victim and nothing more in Blonde](db28e3b4-5054-45f2-9194-9fb1dc5f261d.md) · *ft*
 - [Liz Truss’s growth ambitions have little credibility on trade](a04878f3-b0e9-4364-8a73-2a6cebaffe08.md) · *ft*
@@ -55,6 +58,7 @@
 - [FTX was in talks with FCA about crypto licence before watchdog’s warning](0dc080de-dc3a-4fad-8eed-c164da7759e3.md) · *markets*
 - [Less Is Lost by Andrew Sean Greer — on the rocky road again](ec2a3adb-4548-441a-8e10-e96472a72551.md) · *ft*
 - [Secret Cinema sold in deal set to hand windfall to British taxpayer](86e1afc7-f701-4b23-b78c-97ef5ecd6722.md) · *ft*
+- [Business book of the year 2022 — the shortlist](945f4f57-90b0-4af0-a42a-86d55bbcbb75.md) · *technology*
 - [Naked Wines: drink sales exposed to downturn notes](663bbd74-41af-4186-be9f-37bbb2ff755a.md) · *lex*
 - [China copper: bullish bets unravel as global growth slows](655bc7a8-1150-4670-84ed-e456f9259ad8.md) · *markets* (lex)
 - [Ukrainians celebrate prisoner swap as Russian nationalists fume](1f4a2628-6466-44bf-b251-b8434515edb8.md) · *ft*
@@ -101,13 +105,28 @@
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](3d340af8-32df-47d5-ad84-66cfec3f7c77.md) · *ft*
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](41897ea0-cf17-4f80-8f0c-a96cd4e3c054.md) · *ft*
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](49e91b0b-f798-46e2-9594-d3405a1de03c.md) · *ft*
+- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](6c192bfa-bf47-42c2-a3bc-0ec4e1cad030.md) · *ft*
+- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](6dd2d55c-4847-47da-8401-d9dbc4b03516.md) · *ft*
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](7983af2c-1191-494b-9dc4-889e8e481422.md) · *ft*
+- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](85b59031-ffe8-4508-b36f-caaef6f926ba.md) · *ft*
+- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](8e54a218-2956-4ca0-9856-14d73f30985e.md) · *ft*
+- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](99c6e409-1693-4e0d-8ff2-5fe3624fa45a.md) · *ft*
+- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](a3589105-1f2a-4a3a-b4ed-3fd02c88ce2a.md) · *ft*
+- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](ae5eff09-9ca2-44b8-864a-3190b4fe737b.md) · *ft*
+- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](af76d491-348d-4a13-b6f1-5b2bfa71f151.md) · *ft*
+- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](b9aae9b8-8978-4c42-9a20-ea2b98432ce4.md) · *ft*
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](c274cff9-c8dc-4e80-95fe-f49e5fef5e18.md) · *ft*
+- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](c6ab59b5-b95f-4c9a-b68e-0dcc89176d9e.md) · *ft*
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](c6c9de91-eacf-41c1-9708-d686ec730184.md) · *ft*
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](c8f401a8-a516-4725-9ca7-693573e2bafb.md) · *ft*
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](d8713a59-8cbf-456d-a4b2-bf2127ba28ed.md) · *ft*
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](db328bb3-a1d6-4a48-ab78-1a30aa1305a9.md) · *ft*
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](dd1e32c9-6d7f-4627-886e-187c120c1ac9.md) · *ft*
+- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](df0ca750-6eab-4aa0-9da5-cd95931bad11.md) · *ft*
+- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](e2c43442-fe71-401a-919e-b4d67ddf8c47.md) · *ft*
+- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](e58688c2-d0af-44a2-badd-2b1928416560.md) · *ft*
+- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](f5e78231-8278-48c1-a61f-11daab421298.md) · *ft*
+- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](f681ecb5-1e4b-4513-b689-afbd94a7fdd6.md) · *ft*
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](fd5fafd3-3119-4d1d-afeb-68a1d2b27d79.md) · *ft*
 - [FT Crossword: Number 17,207](d9dbec81-632f-478a-adf7-3e5fcf301993.md) · *ft*
 - [Letter: Why cold homes pose a risk for asthmatic children](c3204a96-f68e-4d5b-8e8d-194fd21d9d3d.md) · *ft*

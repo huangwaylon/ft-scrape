@@ -1,6 +1,6 @@
 # 2022-08-22
 
-142 articles · [August 2022](../README.md)
+143 articles · [August 2022](../README.md)
 
 - [Letter: Is the real issue that male athletes are too well paid?](fae899c2-427f-4cbf-afb3-27ac4fbf10c3.md) · *ft*
 - [Letter: Truss channels Thatcher and Gilbert and Sullivan](84d6cd54-8991-4287-ad38-0b88620e65c4.md) · *ft*
@@ -127,6 +127,7 @@
 - [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](8116afb3-1db1-405e-9f54-727586673245.md) · *ft*
 - [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](90ce59da-2c26-4869-9c19-52c25d4eb5b3.md) · *ft*
 - [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](959db122-4755-4c1e-9973-c54e0b113b69.md) · *ft*
+- [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](a6ad50b0-b5c6-4d59-ae8c-110b2da792b4.md) · *ft*
 - [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](a7d7d186-9236-423e-a540-40156a605e5a.md) · *ft*
 - [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](b074dbbd-7e56-4d75-bdae-5b21f9e0f461.md) · *ft*
 - [Live news updates from August 23: Euro hits 20-year low, Macy’s and Nordstrom trim guidance](b51403c6-2caf-45df-9f27-7cfe22faf829.md) · *ft*
