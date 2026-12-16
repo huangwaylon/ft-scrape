@@ -21,8 +21,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { args: 'parallel 8 48', header: extra, bail: '1000', off: '300', noext: '0' }
-          - { args: 'parallel 16 96', header: extra, bail: '1000', off: '400', noext: '0' }
+          - { args: 'search', header: extra, bail: '1000', off: '0', noext: '1' }
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:

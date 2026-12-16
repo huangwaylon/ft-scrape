@@ -163,5 +163,45 @@ if (what === 'streams') {
   if (concepts.equities) qs.push(`search?concept=${concepts.equities}&dateFrom=2021-12-01&dateTo=2021-12-31&sort=date`);
   for (const q of qs) console.log(`SEARCH /${q} ${JSON.stringify(await evalPage('https://www.ft.com/' + q, SEARCH_JS))}`);
 }
+if (what === 'search') {
+  // anonymous search depth + concept-filter syntax. Logs counts/dates/url only.
+  const M = 'c91b1fad-1097-468b-be82-9a8ff717d54c', E = 'b7ea3c33-ea8c-432e-bb7e-e3bbc8fdc2bb';
+  const JS = `(() => { if (!document.title || /security verification|just a moment/i.test(document.title)) return null;
+    const items = [...document.querySelectorAll('.search-results__list-item, li.search-results__list-item, .o-teaser')];
+    const dates = items.map((li) => li.querySelector('time')?.getAttribute('datetime')).filter(Boolean).sort();
+    return { url: location.href.replace('https://www.ft.com', ''), title: document.title.slice(0, 60), n: items.length, oldest: dates[0], newest: dates.at(-1),
+      pager: (document.querySelector('.search-pagination, [class*=pagination], .search-results__heading-title')?.innerText ?? '').replace(/\\s+/g, ' ').trim().slice(0, 80),
+      filters: [...document.querySelectorAll('a[href*="concept="]')].slice(0, 4).map((a) => a.getAttribute('href').slice(0, 140)),
+      body: items.length ? undefined : document.body.innerText.replace(/\\s+/g, ' ').slice(0, 160) }; })()`;
+  async function grab(path) {
+    const ctx = await newContext(cdp);
+    try {
+      for (let attempt = 1; attempt <= 4; attempt++) {
+        const { targetId } = await cdp.send('Target.createTarget', { url: 'about:blank', browserContextId: ctx });
+        const { sessionId: s } = await cdp.send('Target.attachToTarget', { targetId, flatten: true });
+        await cdp.send('Page.enable', {}, s); await cdp.send('Page.navigate', { url: 'https://www.ft.com' + path }, s);
+        let out = null; const t0 = Date.now();
+        while (Date.now() - t0 < 15000) {
+          await sleep(1000);
+          out = (await cdp.send('Runtime.evaluate', { expression: JS, returnByValue: true }, s)).result.value;
+          if (out?.n) break;
+          if (!out && Date.now() - t0 >= 1000) break; // challenge/blank: bail, retry in this jar
+        }
+        await cdp.send('Target.closeTarget', { targetId }).catch(() => {});
+        if (out) return out;
+        await sleep(300);
+      }
+    } finally { await disposeContext(cdp, ctx); }
+    return null;
+  }
+  const D = '&dateFrom=2022-01-01&dateTo=2022-01-31&sort=date';
+  for (const path of [
+    `/search?q=markets${D}&page=2`, `/search?q=markets${D}&page=10`, `/search?q=markets${D}&page=20`, `/search?q=markets${D}&page=30`, `/search?q=markets${D}&page=39`,
+    `/search?q=${D}`, `/search?q=*${D}`,
+    `/search?q=&concept=${M}${D}`, `/search?concept=${M}&q=${D}&expandRefinements=true`, `/search?q=markets&concept=${M}${D}`,
+    `/search?q=markets${D}&expandRefinements=true`,
+    `/stream/${M}`, `/stream/${M}?page=201`, `/search?q=equities&concept=${E}&dateFrom=2021-12-01&dateTo=2021-12-31&sort=date`,
+  ]) console.log(`SEARCH ${path} ${JSON.stringify(await grab(path))}`);
+}
 cdp.close();
 process.exit(0);
