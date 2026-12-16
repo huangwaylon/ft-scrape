@@ -1467,5 +1467,37 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "23ab4256-96d2-4321-b0ef-de661412e14e": {
+    "firstSeen": "2026-12-16T17:34:30.221Z",
+    "feed": "home",
+    "title": "Top Fed official warns of threat to financial stability from AI boom",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "4cd7dc53-ae26-4334-bc1f-3c11f7c075c6": {
+    "firstSeen": "2026-12-16T17:34:30.221Z",
+    "feed": "home",
+    "title": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "04bf845b-448b-40c5-b052-00b04f9f0436": {
+    "firstSeen": "2026-12-16T17:34:30.221Z",
+    "feed": "world",
+    "title": "Nvidia executive takes on duties of employee Huang had affair with",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "9af56ac5-7d25-4b5b-a181-9e32fab24188": {
+    "firstSeen": "2026-12-16T17:34:30.221Z",
+    "feed": "world",
+    "title": "In Italy, football fans are cheering for Mussolini",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

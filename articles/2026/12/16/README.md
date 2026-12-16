@@ -1,6 +1,6 @@
 # 2026-12-16
 
-63 articles · [December 2026](../README.md)
+67 articles · [December 2026](../README.md)
 
 - [Asia’s capex supercycle lives on](a03a4ada-a26b-45c3-95d0-6897f04f2c84.md) · *world*
 - [Every UK household to pay £150 levy to fund the BBC](93285e9e-72e3-44ca-87a7-adbd441e958f.md) · *world*
@@ -65,3 +65,7 @@
 - [AI filmmaking risks turning us into passive consumers of culture](adfd5c18-2b99-441b-b0bb-89333424f5de.md) · *opinion*
 - [How Andy Burnham’s £150 levy could leave the BBC richer but more divisive](e4715f80-4342-45b8-a383-0fe4e5ed00e0.md) · *world*
 - [Imperial Brands gets fresh £28.5bn takeover offer](2e267d3d-3db7-41cc-80b6-24e12e50a836.md) · *world*
+- [Top Fed official warns of threat to financial stability from AI boom](23ab4256-96d2-4321-b0ef-de661412e14e.md) · *home*
+- [Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade](4cd7dc53-ae26-4334-bc1f-3c11f7c075c6.md) · *home*
+- [In Italy, football fans are cheering for Mussolini](9af56ac5-7d25-4b5b-a181-9e32fab24188.md) · *world*
+- [Nvidia executive takes on duties of employee Huang had affair with](04bf845b-448b-40c5-b052-00b04f9f0436.md) · *world*
