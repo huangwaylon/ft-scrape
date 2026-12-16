@@ -1,6 +1,6 @@
 # 2026-12-16
 
-39 articles · [December 2026](../README.md)
+41 articles · [December 2026](../README.md)
 
 - [Asia’s capex supercycle lives on](a03a4ada-a26b-45c3-95d0-6897f04f2c84.md) · *world*
 - [Every UK household to pay £150 levy to fund the BBC](93285e9e-72e3-44ca-87a7-adbd441e958f.md) · *world*
@@ -41,3 +41,5 @@
 - [China says Donald Trump and Xi Jinping agreed to ‘co-operate’ on chips](4dde5305-3c91-4275-b672-f2de32cfc536.md) · *world*
 - [November inflation data adds to case for a BoE December hold](4da0c881-6ed3-4acf-b3ff-7eb116f6f193.md) · *world*
 - [Crest Nicholson appoints new chair as housebuilder battles to stay afloat](d2d27758-3688-4c4c-9d67-0a57a54b78b0.md) · *companies*
+- [Turmoil at Japan’s Nidec deepens after PwC refuses to sign off accounts again](29b1a4a5-e0ce-4978-ac46-d9e2cce3b45c.md) · *world*
+- [The challenge for the political centre](cda8b251-f888-48fc-b445-189fae851d06.md) · *world*
