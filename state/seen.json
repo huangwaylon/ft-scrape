@@ -1259,5 +1259,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "4da0c881-6ed3-4acf-b3ff-7eb116f6f193": {
+    "firstSeen": "2026-12-16T08:34:06.553Z",
+    "feed": "world",
+    "title": "November inflation data adds to case for a BoE December hold",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "d2d27758-3688-4c4c-9d67-0a57a54b78b0": {
+    "firstSeen": "2026-12-16T08:34:06.553Z",
+    "feed": "companies",
+    "title": "Crest Nicholson appoints new chair as housebuilder battles to stay afloat",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
