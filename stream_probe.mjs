@@ -42,8 +42,9 @@ export const LIST_JS = `(() => {
 // freshContext: throwaway browser context (own cookie jar) for this one call.
 // browserContextId: open the tab in a caller-owned context instead (so retries
 // of a challenged page keep the clearance cookie).
-// Result: { title, n, items, next, bodyStart, loaded, challengeSeen }. loaded=false
+// Result: { title, n, items, next, bodyStart, loaded, challengeSeen, capped }. loaded=false
 // means the page never got past a blank/challenge title — NOT an empty stream.
+// capped: FT's "Client error" page, served past a stream's last page (p201+ on CI).
 // challengeBailMs: abandon a challenge page after this long (the caller retries in
 // the same jar, which passes on CI regardless — see ft_lib fetchArticle).
 export async function loadStream(cdp, url, { freshContext = false, browserContextId: ctxIn, challengeBailMs = null, pollMs = 2000 } = {}) {
@@ -65,7 +66,9 @@ export async function loadStream(cdp, url, { freshContext = false, browserContex
       const t = await cdp.send('Runtime.evaluate', { expression: 'document.title', returnByValue: true }, s);
       if (!t.result.value || /security verification|just a moment|attention required/i.test(t.result.value)) {
         if (t.result.value) challengeSeen = true;
-        if (challengeSeen && challengeBailMs !== null && Date.now() - t0 >= challengeBailMs) break;
+        // On CI a challenged stream page sits on an EMPTY title (articles show
+        // "Security verification"), so bail on a blank page too, not just a titled challenge.
+        if (challengeBailMs !== null && Date.now() - t0 >= challengeBailMs) break;
         continue;
       }
       loaded = true;
@@ -73,7 +76,8 @@ export async function loadStream(cdp, url, { freshContext = false, browserContex
       v = r.result.value;
       if (v?.items?.length) break;
     }
-    return { ...(v ?? { title: '', n: 0, items: [], next: null, bodyStart: '' }), loaded, challengeSeen };
+    const out = v ?? { title: '', n: 0, items: [], next: null, bodyStart: '' };
+    return { ...out, loaded, challengeSeen, capped: loaded && !out.items?.length && /client error/i.test(out.title ?? '') };
   } finally {
     if (targetId) await cdp.send('Target.closeTarget', { targetId }).catch(() => {});
     if (ownCtx) await cdp.send('Target.disposeBrowserContext', { browserContextId: ownCtx }).catch(() => {});

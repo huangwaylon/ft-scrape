@@ -5,6 +5,7 @@
 //
 // Usage: node index_crawl.mjs [--sections equities,unhedged,alphaville] [--since 2024-01-01]
 //                             [--delay 4000] [--max-pages 400] [--context-mode shared|fresh]
+//                             [--concurrency 4] [--challenge-bail-ms 1000]
 // Output: index/<section>.jsonl (one item per line, deduped by url), index/state.json (resume point)
 // Safe to re-run: resumes each section from its last completed page.
 import { readFileSync, writeFileSync, renameSync, appendFileSync, existsSync, mkdirSync } from 'node:fs';
@@ -16,13 +17,19 @@ const args = Object.fromEntries(process.argv.slice(2).reduce((acc, a, i, arr) =>
   a.startsWith('--') ? [...acc, [a.slice(2), arr[i + 1]]] : acc, []));
 const SECTIONS = (args.sections ?? 'equities,unhedged,alphaville').split(',');
 const SINCE = args.since ?? '2024-01-01';
-const DELAY = Number(args.delay ?? 4000);
+const DELAY = Number(args.delay ?? 1500); // pause between batches
 const MAX_PAGES = Number(args['max-pages'] ?? 400);
 const PORT = 9224;
 // shared: the browser's default cookie jar for every page. fresh: a throwaway
 // jar per page, reused across that page's retries (so a solved challenge's
 // clearance carries to the retry). A jar per *attempt* never passed on CI.
-const CONTEXT_MODE = args['context-mode'] ?? 'shared';
+const CONTEXT_MODE = args['context-mode'] ?? 'fresh';
+// Pages loaded at once (one browser, a jar each). Pages are independent, so a
+// section is walked in batches of CONCURRENCY; results are recorded in page order.
+const CONCURRENCY = Math.max(1, Number(args.concurrency ?? 4));
+// Abandon a challenge page after this long and retry in the same jar (as for
+// articles: the retry passes regardless). 0 = wait challenges out.
+const CHALLENGE_BAIL_MS = Number(args['challenge-bail-ms'] ?? 1000) || null;
 if (!['shared', 'fresh'].includes(CONTEXT_MODE)) { console.error(`bad --context-mode ${CONTEXT_MODE}`); process.exit(2); }
 
 const DIR = join(HERE, 'index');
@@ -45,10 +52,16 @@ let cdp = new CDP(await wsUrl());
 await cdp.open();
 // a hung CDP call (closed tab/socket) must not stall the crawl: time out and reconnect
 const withTimeout = (p, ms) => Promise.race([p, new Promise((_, rej) => setTimeout(() => rej(new Error(`timeout ${ms}ms`)), ms))]);
+// shared by concurrent page loads: one reconnect at a time, joined by the rest
+let reconnecting = null;
 async function reconnect() {
-  cdp.close();
-  cdp = new CDP(await wsUrl());
-  await cdp.open();
+  reconnecting ??= (async () => {
+    cdp.close();
+    const next = new CDP(await wsUrl());
+    await next.open();
+    cdp = next;
+  })().finally(() => { reconnecting = null; });
+  return reconnecting;
 }
 const log = (m) => console.log(`${new Date().toISOString()} ${m}`);
 
@@ -73,28 +86,41 @@ for (const section of SECTIONS) {
   if (st.since > SINCE) st.done = false; // extending further back
   st.since = SINCE;
 
-  let page = st.lastPage + 1, emptyStreak = 0;
-  while (page <= MAX_PAGES) {
-    const v = await loadPage(section, page);
-    if (!v) { log(`${section} p${page}: giving up for now (re-run to resume)`); break; }
-    const { items, added } = record(section, page, v, file, seen);
-    const dated = items.map((x) => x.datetime).filter(Boolean).sort();
-    log(`${section} p${page}: ${items.length} items, ${added} new, ${dated[0] ?? '?'} .. ${dated.at(-1) ?? '?'}`);
-    st.lastPage = page;
-    saveState();
+  let page = st.lastPage + 1, emptyStreak = 0, stop = false;
+  while (page <= MAX_PAGES && !stop) {
+    // load a batch of pages concurrently (staggered), then record them in order
+    const batch = Array.from({ length: Math.min(CONCURRENCY, MAX_PAGES - page + 1) }, (_, i) => page + i);
+    const loaded = await Promise.all(batch.map((p, i) => sleep(i * 700).then(() => loadPage(section, p))));
+    for (let i = 0; i < batch.length; i++) {
+      const p = batch[i], v = loaded[i];
+      // a page that never loaded: stop here so the next run resumes from it
+      // (later pages in this batch are re-fetched then; URL dedupe makes that free)
+      if (!v) { log(`${section} p${p}: giving up for now (re-run to resume)`); stop = true; break; }
+      if (v.capped) {
+        // FT serves "Client error" past the last stream page (200 on CI): the
+        // listing can't go further back. Older articles need another source.
+        st.done = true; st.cappedAt = p; saveState();
+        log(`${section}: pagination cap at p${p} (oldest ${oldest(file)}), stopping`); stop = true; break;
+      }
+      const { items, added } = record(section, p, v, file, seen);
+      const dated = items.map((x) => x.datetime).filter(Boolean).sort();
+      log(`${section} p${p}: ${items.length} items, ${added} new, ${dated[0] ?? '?'} .. ${dated.at(-1) ?? '?'}`);
+      st.lastPage = p;
+      saveState();
 
-    emptyStreak = items.length ? 0 : emptyStreak + 1;
-    if (emptyStreak >= 2) {
-      // Empty even after retries, twice running: the stream ends (or FT caps
-      // pagination) here. Mark done so self-chained runs terminate.
-      st.done = true; st.exhaustedAt = page; saveState();
-      log(`${section}: stream exhausted at p${page} (oldest ${oldest(file)}), stopping`); break;
+      emptyStreak = items.length ? 0 : emptyStreak + 1;
+      if (emptyStreak >= 2) {
+        // Rendered but empty twice running: the stream ends (or FT caps
+        // pagination) here. Mark done so self-chained runs terminate.
+        st.done = true; st.exhaustedAt = p; saveState();
+        log(`${section}: stream exhausted at p${p} (oldest ${oldest(file)}), stopping`); stop = true; break;
+      }
+      if (dated.length && dated[0] < SINCE) { st.done = true; saveState(); log(`${section}: reached ${SINCE}`); stop = true; break; }
     }
-    if (dated.length && dated[0] < SINCE) { st.done = true; saveState(); log(`${section}: reached ${SINCE}`); break; }
-    page++;
-    await sleep(DELAY);
+    page = batch.at(-1) + 1;
+    if (!stop) await sleep(DELAY);
   }
-  if (!st.done && page > MAX_PAGES) {
+  if (!st.done && !stop && page > MAX_PAGES) {
     // Hit the page cap without reaching SINCE or exhausting the stream: mark
     // done so self-chained runs terminate instead of no-oping forever.
     st.done = true; st.cappedAt = page; saveState();
@@ -115,11 +141,12 @@ async function loadPage(section, page) {
     for (let attempt = 1; attempt <= 5; attempt++) {
       try {
         if (CONTEXT_MODE === 'fresh' && !ctx) ctx = await newContext(cdp);
-        v = await withTimeout(loadStream(cdp, url, { browserContextId: ctx }), 120000);
-        if (v.items.length > 0) return v;
+        v = await withTimeout(loadStream(cdp, url, { browserContextId: ctx, challengeBailMs: CHALLENGE_BAIL_MS, pollMs: 1000 }), 120000);
+        if (v.items.length > 0 || v.capped) return v; // capped: past the stream's last page
         log(`${section} p${page} attempt ${attempt}: ${v.loaded ? 'empty' : 'never loaded'}${v.challengeSeen ? ' (after challenge)' : ''} ("${v.title}"), retrying`);
         // a rendered-but-empty page twice running is believable (end/cap of the stream)
         if (v.loaded && attempt >= 2) return v;
+        if (!v.loaded && CHALLENGE_BAIL_MS) { await sleep(300); continue; } // bailed: retry at once in this jar
       } catch (e) {
         log(`${section} p${page} attempt ${attempt} failed: ${e.message}`);
         v = null; ctx = undefined; // contexts die with the connection

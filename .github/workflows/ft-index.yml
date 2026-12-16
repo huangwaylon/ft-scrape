@@ -18,7 +18,10 @@ on:
         default: '600'
       context_mode:
         description: 'Cookie-jar strategy: shared | fresh (a jar per page, reused across its retries)'
-        default: 'shared'
+        default: 'fresh'
+      concurrency:
+        description: 'Stream pages loaded at once'
+        default: '4'
   schedule:
     # nightly top-up; a no-op once every section is done
     - cron: '47 3 * * *'
@@ -52,7 +55,8 @@ jobs:
             --sections '${{ inputs.sections || 'alphaville,unhedged,markets,equities' }}' \
             --since '${{ inputs.since || '2021-12-01' }}' \
             --max-pages '${{ inputs.max_pages || '600' }}' \
-            --context-mode '${{ inputs.context_mode || 'shared' }}'
+            --context-mode '${{ inputs.context_mode || 'fresh' }}' \
+            --concurrency '${{ inputs.concurrency || '4' }}'
       - name: Commit the index
         if: always() # partial progress resumes next run
         run: |
@@ -81,4 +85,5 @@ jobs:
             -f sections='${{ inputs.sections || 'alphaville,unhedged,markets,equities' }}' \
             -f since='${{ inputs.since || '2021-12-01' }}' \
             -f max_pages='${{ inputs.max_pages || '600' }}' \
-            -f context_mode='${{ inputs.context_mode || 'shared' }}'
+            -f context_mode='${{ inputs.context_mode || 'fresh' }}' \
+            -f concurrency='${{ inputs.concurrency || '4' }}'
