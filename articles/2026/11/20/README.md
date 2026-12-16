@@ -1,6 +1,6 @@
 # 2026-11-20
 
-25 articles · [November 2026](../README.md)
+28 articles · [November 2026](../README.md)
 
 - [Boisterous bosses, sprawling empires: Hong Kong got there first](4c87f714-93a1-47c9-87bf-7cfe36ee6ae7.md) · *lex*
 - [Lenders aim to bar SpaceX from launching $40bn of chips into orbit](33b5643c-2957-4d42-9116-5e34a3c54e29.md) · *markets*
@@ -8,6 +8,7 @@
 - [Anthropic shares slide as tech stocks tumble](c7ad2e0c-efd1-40c2-a5a8-819ced8acf5b.md) · *markets*
 - [China prepares to restart US private equity investments after pullback](73e7d386-c5d1-4422-8abb-adbfaf92aa0d.md) · *markets*
 - [Is Britain’s state wealth fund putting its billions in the right places?](4c501172-405a-4719-8010-b846383e3e3f.md) · *markets*
+- [Europe’s bid to make flying green could leave passengers seeing red](9b60a6d4-7dab-44f5-8848-d01fd3f1bb2d.md) · *lex*
 - [How Russian money launderers and Italian mobsters put Revolut in the regulatory crosshairs](221a6fc4-01ac-48fd-95e8-1efb094c3e8d.md) · *markets*
 - [Worldline bolstered cash flow through delayed payments and early receipts](81d9e216-c04f-43f2-a221-d1da2a53ee50.md) · *markets*
 - [The rift between the US and EU on banks is widening](cf6e81b6-e3aa-4475-8d5b-04eb8809d5ce.md) · *markets*
@@ -26,4 +27,6 @@
 - [Markets sell-off as it happened: Nasdaq 100 enters bear market, Anthropic shares drop 8.5% a day after blockbuster market debut](23fa83d8-e078-4853-959e-bd1f19d14ff5.md) · *markets*
 - [The AI fever in markets is breaking](b1b2e948-ff5e-48c4-bc3e-f8e75c9e4af1.md) · *markets*
 - [It’s tough out there](aa21ce02-f438-4aa2-820c-f4efbc46859f.md) · *alphaville*
+- [Donald Trump threatens ‘tremendous’ tax on data centres built outside US](ae564e09-eb0d-42c6-b61f-50a4e61d0240.md) · *technology*
+- [Grand Theft Auto VI smashes records with $3.8bn in sales](6648bce8-41fc-4542-8f24-ab37f8acd5d7.md) · *technology*
 - [US tech stocks plunge into bear market in worst week since Covid-19 crisis](9f3c6ed6-c08f-4710-9683-ee2f5eb25841.md) · *markets*

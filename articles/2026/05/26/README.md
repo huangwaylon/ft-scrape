@@ -1,6 +1,6 @@
 # 2026-05-26
 
-24 articles · [May 2026](../README.md)
+27 articles · [May 2026](../README.md)
 
 - [The UK’s best-performing bank is probably not the one you think](b1da64d9-5380-4803-84af-2246e9c00e2a.md) · *markets*
 - [Deregulation hands top US and UK banks $1.3tn](9db7a522-17a2-40c9-a0e5-ee250992be06.md) · *markets*
@@ -11,6 +11,7 @@
 - [AI and the brave new world of deals](1be506e5-8fdb-49d3-847c-7fa05ee9aa4f.md) · *technology*
 - [Stocks’ unshakeable optimism](4e18ba04-b4f5-4bdb-a953-a22a266e9909.md) · *unhedged*
 - [FTAV’s further reading](a676eae2-8a56-4511-bff2-2afa4211547a.md) · *alphaville*
+- [ByteDance offers AI team special stock to fend off poaching](557561df-4b72-48e8-89cb-239829de694a.md) · *technology*
 - [More takeaways from an S-1 for the ages](f471fed4-0aee-44b4-8828-d6887c4978f2.md) · *alphaville*
 - [Fewer households should be exempt from energy bills, says regulator](6133859e-c3da-4fa2-9db7-3669a8d8d103.md) · *markets*
 - [Ford’s convenient comp comp](d16d24f4-79aa-4715-a8f1-44c37eff771c.md) · *alphaville*
@@ -19,6 +20,8 @@
 - [Today’s windfall is a warning for state oil companies](0d0cf3ff-d02f-4981-812d-eef198b92b97.md) · *markets*
 - [AI tools lead to ‘clear racial disparities’ in job hiring](5c442b38-6989-461a-988e-653f7a275eee.md) · *technology*
 - [And the FTAV charts quiz winner is . . .](3cd5a54a-b599-4231-a20c-d0da9e252797.md) · *alphaville*
+- [UK law firm Pinsent Masons reprimanded by court over AI error](5ba4690b-8b98-43b3-ba0b-f2ec5591a572.md) · *technology*
+- [Iran starts to restore internet access after months-long blackout](a9a3a9e5-854a-4ccb-af03-d73f69ed0cd6.md) · *technology*
 - [BP is deeply dysfunctional, but it could be worse](1f53a603-34ee-453c-a3a6-f7eca164679a.md) · *markets*
 - [Chipmaker ETF rides AI excitement to quickest $10bn valuation on record](95415dfc-904e-4ce5-a457-f50041c07ec9.md) · *markets*
 - [SpaceX nears lift-off](a401b0c0-fcc0-4bae-9f57-e8d5c0957a70.md) · *markets*

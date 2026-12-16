@@ -1,28 +1,42 @@
 # 2026-05-28
 
-24 articles · [May 2026](../README.md)
+38 articles · [May 2026](../README.md)
 
 - [Nvidia chief Jensen Huang to join board at prestigious Beijing university](1c567fe9-6df9-4313-902c-c8c65782c19e.md) · *technology*
+- [America’s hegemonic glory is under threat](1f088eae-d116-4eca-93b8-283a4695ce71.md) · *markets*
 - [Ukraine is turning the tables](7beeff28-27b4-417a-b1ef-43298f736f00.md) · *technology*
+- [Superdrug IPO would put lipstick on a drab UK retail sector](cb4e00c1-3bfc-4f68-80a5-6b3256bcdf4a.md) · *markets*
+- [SpaceX and the Zuckerberg discount](e0485f5a-e50a-4dea-9e42-3dc38d82111b.md) · *technology*
 - [Rouble’s strength piles pressure on Russian war economy](e04025b9-f53e-4afa-9944-f787bb58125d.md) · *markets*
 - [How to close AI’s accountability loophole](d93569bf-ab40-46c7-8064-ba958b7bcf07.md) · *technology*
+- [Kirkland & Ellis to spend $500mn building its own AI technology](1825bb59-7b28-460d-b009-ee3cea5dbac3.md) · *technology*
 - [Chip stocks race towards biggest gains since dotcom era on AI demand](48cdf575-5509-4b50-a54d-1b767e41be47.md) · *equities*
+- [Exxon fracks its blue state exit](3c9d2424-bd71-4190-98d4-db32f6626ef4.md) · *markets*
 - [Senegal’s increasingly domestic debt crisis](d345d751-4207-48af-af7d-4e6842b17c3e.md) · *alphaville*
 - [Semiconductors: supercycle or superbubble?](6a46db1b-4012-48fe-8150-14fdf4dcc8af.md) · *unhedged*
 - [FTAV’s further reading](8c801fe9-1e5c-461f-a87a-9e3b40f8b1e9.md) · *alphaville*
+- [AI boom squeezes optical tech and Huawei makes a chip comeback](0d9fe3e2-904f-494c-b10d-6292aebc334c.md) · *technology*
 - [Ousted BP chair hits out at ‘lies’ over his conduct](5befcbca-876a-43bd-adde-a9da7732d218.md) · *markets*
 - [Payments group accused of being ‘Chinese backdoor’ moves staff out of China](b0b16d69-15f6-4c35-bbb4-65633fe863a5.md) · *markets*
 - [Iraq faces summer blackouts](f121e88a-46c7-42e2-a19e-82f5f3df53ac.md) · *markets*
+- [EU fines China’s Temu €200mn for failing to prevent sale of illegal goods](5beb72de-4c60-4f43-89c6-f36f5d7d5e05.md) · *technology*
 - [What made the DoJ go after this particular prediction market insider?](393182f4-26bf-437d-8e82-c9a4bd10ea65.md) · *alphaville*
 - [Ex-SJP partners allege wealth manager took clients without paying](c7f80db3-87f6-49e8-af4c-39998b873fee.md) · *markets*
+- [Who decides which jobs AI will take?](8ddc4bcb-b2d7-4e0a-b8d2-0f0dc7374f85.md) · *technology*
 - [Ousted BP chair Albert Manifold clashed with company secretary before removal](646c2cbb-dbe4-45a3-a650-2c372a8328f4.md) · *markets*
 - [Why you should enter the FT’s new stock picking game](f46e8fd5-aa43-4357-8331-95a698c4ea61.md) · *markets*
+- [The Pope disrupts Silicon Valley](e98d7451-19ee-472e-9b92-8938eab0e205.md) · *technology*
+- [BP should never have made Manifold chair](bb2e4ffd-c9b1-4f8b-b7cd-66058da2d259.md) · *markets*
 - [Germany shifts on EU oversight of financial services](c7507d54-768a-49ab-95e9-06ac13e94966.md) · *markets*
 - [EU wants crisis powers to seize control of chip supplies](9d7d6204-4fc7-4f1d-af05-473c3649efcd.md) · *technology*
 - [SpaceX IPO boldly steps into the unknown of AI economics](f757f67f-a7b4-45ec-a42e-026b986631e0.md) · *markets*
 - [And just like that, the software apocalypse was over](689ffcf5-e593-4cd1-ad99-dc0595696495.md) · *markets*
 - [Britain’s expanding ‘lost generation’](a39bf957-81e7-427c-bb50-b292ee3e086a.md) · *ft-view*
+- [Caesars’ billionaire buyer hopes luck and leverage go hand in hand](427c4fb6-1eb6-4216-8f6e-36abb9813656.md) · *lex*
 - [AkzoNobel should avoid painting itself into a corner](85f435ab-c32c-4af3-b2f5-49c8d6979516.md) · *lex*
+- [Anthropic finalises $65bn funding deal to surpass OpenAI’s valuation](fd0aec4a-50d1-4594-b489-7420bd0b4268.md) · *technology*
 - [Chevron CEO warns oil prices to jump over summer as supplies dwindle](7b3211f8-2bca-4429-9bb6-0fa32f410b4d.md) · *markets*
+- [Elon Musk’s tweet undermines SpaceX’s claims about Anthropic data centre deal](7df0906c-6d9b-4440-b94e-65af0a785f7b.md) · *technology*
 - [The chip and memory stock frenzy](e6e2228a-1f94-4afb-b165-ce3c2daaa084.md) · *markets*
 - [Amazon scraps AI leaderboard to stop workers chasing usage scores](b1a62a7f-6df5-4c90-94ce-64ce9c9961b6.md) · *technology*
+- [UK and European passports linked to restricted Chinese investors](d4b90b1e-e93a-4f19-9948-ebf92a58a255.md) · *technology*

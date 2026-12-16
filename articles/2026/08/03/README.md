@@ -1,11 +1,15 @@
 # 2026-08-03
 
-19 articles · [August 2026](../README.md)
+24 articles · [August 2026](../README.md)
 
 - [Japan vows further yen intervention with US if needed](5de204a4-4db6-458c-aa9a-324e6bd5e766.md) · *markets*
 - [Wall Street learns to love blockchain](7600731b-4f7f-4d38-a478-3196c565a880.md) · *markets*
+- [NHS England to revise Palantir platform data after staff concerns](bc589991-4e3a-4676-98bb-dcfd0e9e4b9d.md) · *technology*
+- [Whatever happened to prudence?](2d1226d3-48e3-47c8-9a0b-96cbb9ab8a4c.md) · *markets*
+- [A second act for high-yield bonds](39f08da6-22cb-4c96-a800-379d105bd46e.md) · *markets*
 - [Ofcom chair launches review of regulator to help rein in Big Tech](69d55b1b-fa3f-420c-905a-6699d28a7b89.md) · *technology*
 - [James Dacombe, 25, triples AI chip start-up’s valuation to $3.3bn](7a8c03c7-1c33-4ba7-a768-a75fa1db9f36.md) · *technology*
+- [A digital iron curtain is threatening the global economy](90550cee-2dd4-437f-8bda-b1ff41317d23.md) · *technology*
 - [Beefing with the Big Mac Index](942fa156-1316-47d0-ade1-7fe6efa11840.md) · *alphaville*
 - [Team America: Yen police](f6d563ee-9238-4f82-a848-79f2478326bd.md) · *unhedged*
 - [FTAV’s further reading](c816eecb-d6fd-4817-aa76-739a7ac198d5.md) · *alphaville*
@@ -21,3 +25,4 @@
 - [AstraZeneca and Bristol-Myers: when Big Pharma isn’t big enough](6282b88a-6f49-40cc-b1d8-5e147e7e37f1.md) · *lex*
 - [How big was the American JPY intervention?](e279135e-cd6e-46d4-b80b-2e6b0c0901a9.md) · *alphaville*
 - [Aston Martin creditors threaten legal action after branding rights sale plan](48cd3b97-dc85-4732-8428-58fd8bfe5958.md) · *markets*
+- [Palantir forecasts greater demand from US groups for its AI software](3240e7c4-ba29-4ff3-83e5-cf2b3a5ff0ca.md) · *technology*

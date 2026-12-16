@@ -1,6 +1,6 @@
 # 2026-03-03
 
-21 articles · [March 2026](../README.md)
+23 articles · [March 2026](../README.md)
 
 - [US LNG producers rush to seize on surging gas prices triggered by Iran conflict](fb837a9d-6334-43da-a58d-cb9830dc68fe.md) · *markets*
 - [Middle East war day 4 as it happened: Trump says US Navy prepared to escort oil tankers in Gulf, Iraq’s crude production on the cusp of collapse](459a0b0a-4f8c-44ff-bcd2-473701313353.md) · *markets*
@@ -21,5 +21,7 @@
 - [Why has oil not hit $100 a barrel?](1ca535f4-d4a6-480b-b2da-f5b05ad8dd5d.md) · *markets*
 - [Blue Owl slides below listing price as private credit worries mount](5e1404da-af6c-4f8a-a095-3e16827cadc9.md) · *markets*
 - [US petrol prices surge as Trump’s Iran war triggers inflation worries](43fe2f44-d3ea-45c9-a641-e6f0e68949af.md) · *markets*
+- [How AI fakes are turning satellite images into war misinformation](0badb6c5-bce2-4948-9d3b-164bdb55ecf4.md) · *technology*
 - [Loveholidays poised to delay £1bn London IPO after Gulf travel chaos](1325d4ff-34ae-4d34-8b34-b3a7ef7d5acc.md) · *markets*
+- [A dull UK fiscal statement comes with a fragile outlook](68ebef34-5c2d-4716-9a7c-c6300ac289e8.md) · *ft-view*
 - [Energy prices up, markets down](dc190791-7427-410c-a5a7-77882b798a90.md) · *markets*

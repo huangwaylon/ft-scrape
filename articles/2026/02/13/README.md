@@ -1,6 +1,6 @@
 # 2026-02-13
 
-16 articles · [February 2026](../README.md)
+19 articles · [February 2026](../README.md)
 
 - [Blair think-tank calls for end to ban on new UK North Sea licences](de8ab774-901f-491f-9863-00996f6b4730.md) · *markets*
 - [Broker Clear Street postpones IPO as AI fears roil US stocks](e0c71b94-b761-496c-a251-f106cbb9353a.md) · *markets*
@@ -16,5 +16,8 @@
 - [ECB economists question Ireland and Luxembourg’s grip on asset managers](61df68b5-9ba7-4485-8109-779918b5d4a2.md) · *markets*
 - [EU carbon pricing tussle has global implications](ba6478a3-b16c-490d-b0f6-fc498f922154.md) · *markets*
 - [Central bankers aren’t getting along](49bcd332-563e-4926-8cc0-cd2493205e63.md) · *alphaville*
+- [Ukraine’s no man’s land is the future of war](9c7542d4-1b2b-4062-b53d-bb02b5f12851.md) · *technology*
 - [Directors’ Deals: Experian chair buys shares as AI fears bite](e9e9efd3-e92c-4b13-8579-e94044ee6438.md) · *equities*
+- [The challenges of a weight-loss economy](2d73a61b-6328-41af-ad01-279a7195de42.md) · *ft-view*
+- [Why ads are coming to your AI chatbot](c9acd1f7-4864-4bd7-9ada-d2e13f05b906.md) · *technology*
 - [What the truck just happened to transport stocks?](d52b97ba-8199-4877-b210-e7575cbdcaf2.md) · *alphaville*

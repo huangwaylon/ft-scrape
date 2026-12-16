@@ -1,9 +1,11 @@
 # 2026-09-15
 
-32 articles · [September 2026](../README.md)
+34 articles · [September 2026](../README.md)
 
 - [China’s AI listings glut drags Hong Kong stocks lower](6d169ac7-0d3a-4f21-91ee-b8119fc63e65.md) · *markets*
+- [What an AI slowdown could mean for investors](3f1c49db-6406-4a2d-b562-9caa233bf8b3.md) · *technology*
 - [How the shipping industry could make itself greener](aea09f25-d71b-4e62-8fa1-b0ad3f6d28c9.md) · *markets*
+- [Zach Dell bets a battery fleet can solve America’s AI power crunch](d20c85a0-86b5-4fa5-8f18-d5d799bb9952.md) · *technology*
 - [Europe risks losing race for key high-tech metal, says FTSE 100 chair](697fa251-99a3-4043-9f87-ab64e3474d4f.md) · *markets*
 - [Drill, baby, drill: geothermal energy developers borrow techniques from oil and gas](720ff9ec-f292-468c-af88-d368fbc88c84.md) · *markets*
 - [Foreign investors prefer US stocks to Treasuries as debt worries grow](e565ce70-17ac-42ad-bc08-b9a69d75d5b1.md) · *markets*

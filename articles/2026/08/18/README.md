@@ -1,6 +1,6 @@
 # 2026-08-18
 
-22 articles · [August 2026](../README.md)
+23 articles · [August 2026](../README.md)
 
 - [BHP’s copper profits outstrip iron ore for first time](e432e2a8-70ff-4181-9b38-b7b180d6bb34.md) · *markets*
 - [‘Not worth the squeeze’: global private equity makes zero deals in China](55cb2786-c7ef-438e-8830-c3dc2c1452ce.md) · *markets*
@@ -21,6 +21,7 @@
 - [Here’s Apollo’s big First Brands short presentation](01165fdb-4957-45de-b612-85fac4836220.md) · *alphaville*
 - [Can Burnham save Britain’s high streets?](ca2a00fc-5af0-49c1-aae9-8a04c546a836.md) · *ft-view*
 - [BHP’s copper pivot is paying off](9f640f97-75bf-4ce6-8fcd-35ce1594a88d.md) · *markets*
+- [Does the market know anything about oil?](447561a2-1158-4b35-9a89-711b24bb7c80.md) · *markets*
 - [OpenAI says it will expand monitoring of model testing after hacking incident](556e36dd-24b0-4601-bbbb-1ee5ba86eb2c.md) · *technology*
 - [Mark Walter sought loan from Apollo backed by Lakers stake](59c06284-d1fd-4223-8e70-e68956b219da.md) · *markets*
 - [Donald Trump says deal reached with Canada and pauses tariffs](8a256a34-5e8d-459a-80a3-78ba6aa121af.md) · *markets*

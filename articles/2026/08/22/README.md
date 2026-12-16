@@ -1,7 +1,8 @@
 # 2026-08-22
 
-9 articles · [August 2026](../README.md)
+10 articles · [August 2026](../README.md)
 
+- [China’s robots rock, box and mix drinks. Can they outperform humans?](e16ded89-b618-4952-a0ab-96ef11d06582.md) · *technology*
 - [How Germany’s doctors, lawyers and dentists got burnt by private markets bets](00342102-98ee-47a7-b2cf-7878b9131afd.md) · *markets*
 - [EU slips further behind US in race for critical minerals](c6220205-ee40-4b71-95c0-d53399a17cd1.md) · *markets*
 - [Qatar cuts state spending at home and abroad as war shrinks economy](efe10069-cbe3-4071-a091-26afa74fb4b3.md) · *markets*

@@ -1,16 +1,22 @@
 # 2026-06-30
 
-35 articles · [June 2026](../README.md)
+45 articles · [June 2026](../README.md)
 
+- [Yen weakens to 40-year low](51a7198d-b00b-4e68-9c8b-1b5fbbdcf510.md) · *markets*
+- [EY employee charged with accessing Australian prime minister’s bank details](3522c311-4601-4349-95a0-e5893888e60a.md) · *technology*
 - [AI drives a boom in new games but big developers dominate](4a4b3f61-e646-421f-bbf5-f5626994e9b7.md) · *technology*
 - [Businesses face up to budget-busting AI bills](811247b5-c42d-4bf5-8bfd-c73d85f70293.md) · *technology*
 - [Why AI can transform pharma — but nature cannot be hurried](24b23156-382f-4b20-bdec-cbd072cafe2c.md) · *technology*
+- [Can AI help avoid an air traffic control crisis — and would we trust it?](3ccefa95-b35c-4720-878a-94f370d3cf69.md) · *technology*
+- [Use of artificial intelligence for mental health splits opinion](a4ee9f36-74a5-4eac-8292-be2da893ae48.md) · *technology*
 - [Holiday industry prepares for the agentic travel agent](befb7f34-9357-492b-a40b-2132d3256bcc.md) · *technology*
 - [How AI and an astronomer’s laptop can bring new galaxies within reach](7241ca4d-20bc-4cac-8e33-1a0ee6aeda8c.md) · *technology*
+- [AI speeds the march of China’s factory robots into new sectors](b4649cba-c74b-4cee-b342-0adf6c937705.md) · *technology*
 - [US Supreme Court blocks firing of Fed governor](bc7263bb-6aa2-4ecb-9e4f-e5dd856e3639.md) · *equities*
 - [Private equity fund investors turn to debt-like deals in downturn](4675b8bb-4047-458a-be01-90c2aff29219.md) · *markets*
 - [Heavy corporate AI spenders add staff faster than peers](8026eac6-16ad-467d-b8c3-c48c5af684e6.md) · *technology*
 - [Magnificent Seven stocks shed $2.2tn in Wall Street tech rotation](b90bdfcb-d773-42f7-bb5f-52dbd28b2174.md) · *equities*
+- [What would multilateral ‘AI arms control’ look like?](7aa4b53d-2e07-4971-9e30-8b0c63eb4ff2.md) · *technology*
 - [Is AI an exoskeleton for the mind?](b2eeb915-90db-4308-9a1e-f3c29553403c.md) · *technology*
 - [FT Alphaville’s AI Prediction World Cup: Post-group update: Predictions are predictably hard](0ef42910-1dd7-4cba-a361-9e34df58488c.md) · *alphaville*
 - [FTAV’s further reading](25c15e1b-0698-4c1b-b786-deaf2f5f7131.md) · *alphaville*
@@ -28,12 +34,16 @@
 - [AA shifts gears towards £5bn London listing](e04749b9-f35f-4b65-993f-1cc3809d25ee.md) · *markets*
 - [Anthropic launches Claude Science in push for pharma revenue](50c10721-bda6-439e-a6c3-755311e4b505.md) · *technology*
 - [‘Kill switches’ could be needed for AI-powered trading, BoE official says](61ccaf26-e0cf-41af-afc6-f5eb43e4e568.md) · *markets*
+- [Binance and founder sued by crypto investors in London lawsuit](acf42280-a154-4407-a08a-94190d8986ca.md) · *markets*
 - [Britain’s defence investment predicament](420d1f6e-101c-4763-9b63-ffb1d87425d1.md) · *ft-view*
+- [Vedanta pulls listing of copper unit day before IPO](a56d0895-3ce0-418c-b06c-328cb40e0cc9.md) · *markets*
 - [Egg producers settle US claims they manipulated benchmark prices](55911ca2-9728-48ac-a874-5a3b37d3fb3e.md) · *markets*
 - [Schroders close to selling its financial planning arm for more than £200mn](1e6a9518-8f4e-4c8d-ad89-8203ef34beb1.md) · *markets*
 - [Space entrepreneurs borrow some surprisingly terrestrial tactics](79da150f-5a84-44bb-8e97-b46b958c9699.md) · *lex*
 - [New UK prime minister, same bond market](b6692ec3-29d5-4784-88dc-c83872b9a5e0.md) · *markets*
 - [US stocks chalk up biggest quarterly gain in six years](4ba4305f-f9ea-48f9-a49f-687443bd2f4b.md) · *markets*
 - [Eni and Mercuria to form partnership to trade energy commodities](024da39b-0e43-486a-95ec-d1fac32359c1.md) · *markets*
+- [Satellite TV group Dish files for bankruptcy to cut $9bn debt load](89ba20c4-ac83-4cb2-887c-22e9018ce619.md) · *technology*
 - [Alcoa strikes $4.8bn deal for South32’s alumina and bauxite assets](2ea39c2c-7b8e-4ce5-8d98-1c8c1050105c.md) · *markets*
+- [Apple’s Tim Cook holds ‘constructive’ talks with EU tech chief over ‘Siri AI’](807d25c3-f4ac-4402-b815-3aa91018237d.md) · *technology*
 - [Donald Trump made more than $1bn last year in return to presidency](dab0dd71-2d95-4838-b0df-e942f9cc5dec.md) · *markets*

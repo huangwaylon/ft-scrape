@@ -1,10 +1,11 @@
 # 2026-08-16
 
-7 articles · [August 2026](../README.md)
+8 articles · [August 2026](../README.md)
 
 - [Malaysia profits from data centre boom](f063b38e-61c0-449b-aca3-968b903091a1.md) · *technology*
 - [BlackBerry: From phone dinosaur to tech champion](a026e094-7017-4ff8-8344-213573e973ed.md) · *technology*
 - [World’s largest carmakers seek to avert motor oil crisis](161ee092-d2b6-4375-a853-e7a6fbee60e2.md) · *markets*
+- [Harvey Nicks deal hints at department stores’ hidden potential](729477cd-3551-4345-8c7c-33603b293556.md) · *lex*
 - [Big Tech’s data centre boom poised to drive up carbon emissions](8158cb5a-4bbd-43fd-b329-15a54e8422c8.md) · *markets*
 - [Ukraine presses drone attacks on Moscow and Russian logistics](a71bcea9-b0eb-4ed2-8bc9-f4dace738e37.md) · *technology*
 - [Farage’s fruitless by-election gambit](757c4938-614c-4829-9d8f-7320917e6753.md) · *ft-view*

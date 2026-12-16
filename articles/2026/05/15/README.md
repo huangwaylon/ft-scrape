@@ -1,11 +1,13 @@
 # 2026-05-15
 
-39 articles · [May 2026](../README.md)
+42 articles · [May 2026](../README.md)
 
 - [Hong Kong listings boom sparks legal hiring spree](57213611-8331-41e6-bf66-7c5cf22c9e75.md) · *markets*
+- [The growth of ‘build-your-own’ legal AI tools](cd92f4f8-cc5e-40cb-8fef-f909f81b7355.md) · *technology*
 - [Japanese text opens new legal tech chapter](8357fdf3-7131-4be8-aeb5-be5a25eeddb7.md) · *technology*
 - [Fallout from China housing slowdown grinds on in offshore courts](38df2dfe-0204-43a0-a232-92775ad3097c.md) · *markets*
 - [Australian law firms are taking a lead on navigating best use of AI](63e1f03f-9b98-4c02-a268-08e6713bd561.md) · *technology*
+- [Business of law: case studies](5a6d10b2-edae-496e-842b-d536f0cc9b9e.md) · *technology*
 - [Is it time to worry about India’s foreign exchange reserves?](a665b727-4a08-4ee3-8c0f-a67055e52a1b.md) · *markets*
 - [Obscure Japanese stock measure widens on global hunt for AI winners](f9bffe4e-30ca-44a5-ab2f-0ed85fbf00a7.md) · *markets*
 - [Brands think smarter on luxury wearable tech](02446e31-e51c-4a19-816f-a46947d45bd1.md) · *technology*
@@ -16,6 +18,7 @@
 - [Britain’s debt cage](681c033e-de48-4edc-9214-339fde583c9a.md) · *markets*
 - [SpaceX IPO set to ensure Elon Musk cannot be fired](00382ab9-3dfe-468c-8966-853cd787dd43.md) · *markets*
 - [Why Warsh wants the Fed to keep quiet](216c5568-9900-4b69-b4ad-479d860ec225.md) · *gillian-tett*
+- [Nine in 10 financial influencer posts offer ‘low quality’ advice, study finds](9bf354d6-3d5f-4edf-9a5e-220f92bb009a.md) · *technology*
 - [Abu Dhabi backs $13bn US gas plant as Middle East supplies falter](febf8069-df7c-44b3-9313-ffda3c00812a.md) · *markets*
 - [Big Tech goes beyond Wall Street for huge AI borrowing](d137f1a1-4188-4784-b274-f53082d27aa8.md) · *markets*
 - [The soft-on-crime era on Wall Street](14512dcb-3c30-4d40-be7e-05527fb7551b.md) · *markets*

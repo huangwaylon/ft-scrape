@@ -1,7 +1,9 @@
 # 2026-09-11
 
-32 articles · [September 2026](../README.md)
+37 articles · [September 2026](../README.md)
 
+- [Will US debt burst the AI bubble? With Ruchir Sharma](ae62ee2d-386e-4a5f-9756-ff5333c4e92c.md) · *technology*
+- [Europe’s difficult choices on AI](f054f927-b512-452a-b494-ea53f5ac1079.md) · *technology*
 - [EU looks for new path to tap Russian assets for Ukraine](de71f35d-37b2-4d4b-ae4a-489d454b74bf.md) · *markets*
 - [Virgin Media O2 owners target £600mn in cost cuts](56a0085d-460d-45a1-a5a9-7dc862e826c0.md) · *markets*
 - [Scott Bessent fails to break ‘fever’ in US bond market](dd4cc4a0-844e-486a-b99c-b379d457019b.md) · *markets*
@@ -15,6 +17,7 @@
 - [US diesel hits record $6 a gallon on Iran supply shock](ebfa69a3-323b-450d-8bfd-0b12e01d2a5b.md) · *markets*
 - [Citadel hands international equities leadership to Elliott veteran Nabeel Bhanji](41fb2ff1-fb84-4ae4-8668-59d46842dcdb.md) · *markets*
 - [IEA warns of ‘lost period’ in global oil demand](ab6f6433-1f23-4153-a02b-7984d14734c6.md) · *markets*
+- [Houthis used Anthropic AI to try to build ballistic missiles](8310cf56-ce60-4e6e-8254-5bb470e9a880.md) · *technology*
 - [KPMG under investigation over audits for Prax’s State Oil arm](7aa19beb-db39-46dd-8979-0c32c51ed53b.md) · *markets*
 - [Desperately seeking UK data centre data](495e1b57-9b1a-483d-b776-3ac4aa05764c.md) · *alphaville*
 - [Anglo nickel deal tests EU resolve over Chinese control of resources](1dbb63ef-359b-410e-8e86-5cd2df59fc3d.md) · *markets*
@@ -26,11 +29,13 @@
 - [Houthis seize Red Sea islands in lightning offensive](976fa0d6-ed09-4a6f-be02-ff4317b45f40.md) · *markets*
 - [Kevin Warsh under mounting pressure to raise rates as US inflation persists](24646e74-9506-4718-b1be-789208db86d9.md) · *markets*
 - [Claude thinks I’m an investment dunce](970b007d-3ce9-452a-bba7-f0163be0522f.md) · *markets*
+- [What we still haven’t learnt from 9/11](686b06a7-a041-49dc-88b1-2607a3ba8e11.md) · *technology*
 - [Why the AI race has its creators fearing human extinction](b7fe0fe0-0463-4f55-9590-0a7d08d8fe66.md) · *technology*
 - [UK delays Jackdaw gasfield decision until after by-election in Starmer seat](b087d8e6-db04-4db6-8308-7275a40df5fb.md) · *markets*
 - [FTAV’s Friday charts quiz](3ad0a45f-ae93-4854-8b61-b933a93ee159.md) · *alphaville*
 - [Directors’ Deals: Shell’s upstream boss takes advantage of valuation uplift](cde3c168-5522-4d38-a6c3-454ef36aa0d4.md) · *markets*
 - [Is Scott Bessent winning the wrong battle in markets?](c3740cd0-3c4c-44d0-b3e8-4ccb1bac65b0.md) · *markets*
 - [JPMorgan cut off Situational Awareness lending after AI losses](916eea1b-d483-49e1-9a70-53b4df8f9870.md) · *markets*
+- [Saudi Arabia shuts East-West pipeline that bypasses Hormuz after attacks](3bafb3ae-ba94-44f0-984c-ec7c9f54a5e0.md) · *markets*
 - [Early SpaceX investor Atreides hires co-CIO of Lone Pine](282a7b82-49b1-48ce-b645-737da2ff093a.md) · *markets*
 - [Larry Ellison to sell up to $7.5bn worth of Oracle stock](25b1abb0-790f-4315-9b0c-530d959a086f.md) · *markets*

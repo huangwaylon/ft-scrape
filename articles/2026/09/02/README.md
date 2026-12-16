@@ -1,9 +1,13 @@
 # 2026-09-02
 
-19 articles · [September 2026](../README.md)
+26 articles · [September 2026](../README.md)
 
 - [Shein searches for growth after cut-price IPO](f0f92f44-e779-4d7d-8008-c5d35cac4502.md) · *markets*
 - [Russia secretly helping Iran develop supersonic missiles](8812dfb4-8bae-4459-8de5-016d919c43ff.md) · *markets*
+- [National data centre projects are consolidating America’s AI lead](732c05fe-ca63-4048-8784-aebe80b8b1f4.md) · *technology*
+- [Advisory firm Interpath looking for its own US deal](0a019cc6-3ce3-4034-b88f-302a56888095.md) · *markets*
+- [‘All it will take is one screw-up’: AI groups race to limit bioweapon risks](22bfa989-7477-434a-aa53-6fbfe6cd0335.md) · *technology*
+- [The wheels are coming off the US world order](c51dec0b-977e-463e-9590-daff0d91a8a6.md) · *martin-wolf*
 - [Back to school: meet PE’s new headmasters](2a2d9bab-7441-446b-8e2e-7463583738c2.md) · *markets*
 - [So how big *was* Bessent’s yentervention?](958aa5ab-78e0-40cb-9a18-25e9fd5de233.md) · *alphaville*
 - [FTAV’s further reading](8ffc1886-f06f-4ac6-bb19-b9993d657712.md) · *alphaville*
@@ -13,8 +17,11 @@
 - [Ukraine tells airlines to stop using Russian airspace](806ed56b-f5b2-4ae4-8164-231ccaebdd21.md) · *technology*
 - [The best, worst and strangest ways AI is really being used at work](9877ee0d-8c13-41b4-b102-9f2b280787ea.md) · *technology*
 - [Chevron to double Venezuela oil production with $7bn pledge](a76721db-36e1-4198-aad8-8c90137aace9.md) · *markets*
+- [Indonesia’s lessons for the global energy transition](3cd95c0c-4d62-4a74-8c66-34523bc2567d.md) · *markets*
+- [A vital tenet of US equity markets is under threat](38d5c39f-901f-4306-9412-f7e1d7553174.md) · *markets*
 - [Andy Burnham tries to calm bond markets as public spending fears mount](55ea0ee5-d067-4fc0-81cb-82293e9285de.md) · *markets*
 - [AI spots cyber gaps faster than financial firms can fix them](c4f84da3-bfc6-49a0-90bd-9a1611864ac4.md) · *markets*
+- [California opines on who profits from wildfires but not on who pays](5040d26d-520c-455f-a1e8-111d011acdb6.md) · *lex*
 - [The wrong way to revive Venezuela’s economy](1fef1e44-2a79-4057-89e5-33417e5a7763.md) · *markets*
 - [Dutch central bank moves gold bars out of New York over ‘geopolitical unrest’](1749e753-9c90-4ff5-91ec-8df764f3b26d.md) · *markets*
 - [Time is running out for the leap second](c5cae5a4-b164-4bda-8207-6d85098316bd.md) · *technology*

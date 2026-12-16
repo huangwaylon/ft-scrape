@@ -1,6 +1,6 @@
 # 2026-06-25
 
-39 articles · [June 2026](../README.md)
+40 articles · [June 2026](../README.md)
 
 - [Oil price back at prewar levels as Gulf flows pick up](7a05c821-491f-41a7-8d03-53183fbbb719.md) · *markets*
 - [The profits boom is a mixed blessing](7ff4ed69-015f-43a1-8fc8-9acf346104b5.md) · *markets*
@@ -41,3 +41,4 @@
 - [Law firms look for clear gains from AI](d910c356-d9d6-4579-9f08-92cb33ead55b.md) · *technology*
 - [In-house lawyers aim to shed the grind, not the people](58e48c38-9074-4aeb-864c-10acdf1eba03.md) · *technology*
 - [Legal sector can use psychology to beat fear of AI](c8cee8ed-bfaf-4630-b53a-4405f5daaf0b.md) · *technology*
+- [How AI is powering new law firm structures](6f8f7acd-8afe-42bb-a5c7-89fffe1af91f.md) · *technology*

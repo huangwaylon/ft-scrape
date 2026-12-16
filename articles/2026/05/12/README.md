@@ -1,6 +1,6 @@
 # 2026-05-12
 
-34 articles · [May 2026](../README.md)
+36 articles · [May 2026](../README.md)
 
 - [India’s workers quit city life over impact of Iran war on gas prices](06830b71-0142-4da0-adb6-454be8b7fa7c.md) · *markets*
 - [Amazon staff use AI tool for unnecessary tasks to inflate usage scores](8ee0d3ef-9548-422d-8ff1-ebd48ad4b2ca.md) · *technology*
@@ -10,6 +10,7 @@
 - [Oil majors return to Alaska as US state becomes ‘world’s hottest play’](269cf8eb-d303-4656-b1a1-fc276db55a3f.md) · *markets*
 - [The UK strategy for the City needs more ambition as market share slips](2933fa44-685e-4474-82ee-f08c1c851058.md) · *markets*
 - [US communications regulator targets Chinese tech for security risks](48f0cc68-dfae-48d7-8950-c8c72c2ebe93.md) · *technology*
+- [Why personalised pricing could be a good deal for shoppers](d1d80e80-08ed-43c1-86e9-4ca04f0edb3f.md) · *lex*
 - [The Gulf’s dealmaking machine sputters](038658d3-d97f-40fc-b1aa-39e2fc89fc87.md) · *markets*
 - [Will AI turn us all into hipsters and artisans?](622451f4-c854-4396-838a-c3b20cb98727.md) · *technology*
 - [Japan says Scott Bessent offered ‘understanding’ on yen policy](5c42387d-d5c2-40fc-a783-0be17b50af12.md) · *markets*
@@ -25,6 +26,7 @@
 - [Ebay rejects $56bn GameStop bid as ‘neither credible nor attractive’](554f76a6-218d-4f88-bcad-9c52623ef533.md) · *technology*
 - [Pimco vs Apollo: public aggro over private prices](0ddb7022-ddf2-40bc-8fd3-9a9f11010202.md) · *alphaville*
 - [Why Americans dread AI](637f5664-44eb-4527-8369-9eec320cfdf0.md) · *technology*
+- [Delivery Hero chief to step down amid activist pressure](7353c6f8-3569-40b2-9cc5-020a06b92788.md) · *technology*
 - [‘How long can the gilt market act as the UK’s political police?’](1c5dcde8-3e0b-4eec-8aec-86b7ebdb15e8.md) · *alphaville*
 - [Ukraine nears deal with Pentagon to test drones in US](461ec432-e647-405f-a027-6dbf4ca4fa3b.md) · *technology*
 - [Scottish Mortgage defends $1.25tn SpaceX valuation ahead of IPO](6892af95-3172-4312-a3ca-e49b57620918.md) · *markets*

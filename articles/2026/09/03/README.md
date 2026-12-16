@@ -1,7 +1,8 @@
 # 2026-09-03
 
-27 articles · [September 2026](../README.md)
+31 articles · [September 2026](../README.md)
 
+- [Law firms seek bespoke differences in legal AI](c0c8ae73-27fd-4828-aa48-72cdae6613ff.md) · *technology*
 - [VW, Amazon and others name blacklisted groups among potential suppliers](70fdf5c3-6b3a-494d-a141-85aba60d14d5.md) · *markets*
 - [For sweltering Britons, rising energy prices could spark a shutter boom](575b676e-6ece-480b-bf0e-901af9471015.md) · *lex*
 - [KPMG warned Guggenheim unit over deficiencies in internal controls](70e8e4e6-def9-4683-9aa3-4bf7351474e4.md) · *markets*
@@ -24,8 +25,11 @@
 - [Blackstone stands firm with cap on private credit outflows](41017d78-2d1c-4a41-9dee-c9237179d616.md) · *markets*
 - [Revolut wins provisional US banking licence](d6c24b34-1520-4dc4-8996-83eab8e81941.md) · *markets*
 - [Giorgia Meloni’s enviable stability — and missed opportunity](29f6cc60-3a46-4d64-af65-d0506cbe2f6b.md) · *ft-view*
+- [We need to keep an eye on surveillance pricing](e8f415d4-ba08-4247-98a9-91e0745c391b.md) · *technology*
 - [Hugging Face attack is a wake-up call about the risks of AI](1a1f6c54-8dbc-4446-a6dc-45a060b7cdc8.md) · *technology*
+- [Nvidia’s $13bn deal cements its $5.5tn advantage](89d4575d-c0ca-4ac9-ba2c-5e6016244055.md) · *lex*
 - [Star Citadel trader to step down amid tumult in energy markets](b4c17a07-f684-44c7-b334-8b7bcb1a21d6.md) · *markets*
 - [EU enters winter with lowest gas stocks on record](5e9db3c2-70c0-40da-8767-88dcbaf8cfc5.md) · *markets*
 - [OpenAI says it has overtaken Anthropic with its latest AI model](55ab40c0-59e2-4c0b-97c9-4f4f5a71a8bb.md) · *technology*
 - [Dear Brits, please save more](bd24a8d5-36a3-4a10-ab31-f7f37552fc90.md) · *markets*
+- [Microsoft challenges data centre costs after pledging to protect ratepayers](f86672dd-5ee5-46f6-8419-3c959814dd1c.md) · *technology*

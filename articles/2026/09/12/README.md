@@ -1,6 +1,6 @@
 # 2026-09-12
 
-12 articles · [September 2026](../README.md)
+14 articles · [September 2026](../README.md)
 
 - [Why Dante put bankers in hell and James Joyce didn't](a54c23ee-c144-4dc6-9cc9-0a52efe6c40d.md) · *gillian-tett*
 - [How can we fix the finances of Gen Z?](a6c5578b-08ae-4134-8e4b-832f28bcfcdb.md) · *markets*
@@ -11,6 +11,8 @@
 - [Chinese crypto investor was seller of £190mn London mansion](dcfe97fe-8935-497f-abfb-c51973614458.md) · *markets*
 - [European investment in LatAm stocks hits 15-year peak](6a5f7e88-d778-41d7-b53d-d9ac49f52f99.md) · *equities*
 - [Exorbitant tennis tickets are the price of the sport’s success](ac02d67e-4576-48d9-b50f-69b38294ae67.md) · *lex*
+- [South Korea arms itself to protect chip secrets from foreign spies](6fa49d3c-e7b9-4bcd-9eb1-b737ff0c552e.md) · *technology*
 - [Nick Train’s trust offers buyback in bid to boost weak share price](36dbe7cd-baa9-4474-9d31-14af67278a14.md) · *markets*
 - [Chart of the Week: the long shadow of quantitative easing](be8d08d3-e3c1-413c-ab6e-5a38b19ce4b6.md) · *unhedged*
 - [India’s central bank tells Tata Sons to take conglomerate public](6a173e7c-cfe8-4ab8-8c8f-b90871cc907e.md) · *markets*
+- [Larry Ellison cancels $7.5bn Oracle share sale](05e61eb8-9273-4b9a-a356-47f525b7d506.md) · *technology*

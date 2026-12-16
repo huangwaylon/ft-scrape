@@ -1,20 +1,25 @@
 # 2026-05-21
 
-35 articles · [May 2026](../README.md)
+41 articles · [May 2026](../README.md)
 
 - [Anthropic on track for first profitable quarter](a67248e7-f819-4dba-b0f7-3847df0a75f3.md) · *technology*
+- [Samsung reaches last-minute deal to avert strike over AI riches](84b4ba01-3273-4d84-b794-23affedee710.md) · *technology*
 - [Inside SpaceX’s audacious IPO plan](a59be3cf-eee2-4b10-9c86-b6e4dc0dbbdb.md) · *markets*
 - [The benefits of an investment bubble](179a30ef-2a5b-49cc-8c48-d3ed35b4d8b6.md) · *technology*
 - [Iran war opens ‘golden window’ for China’s renminbi](8d3f89fa-c39b-44c3-b22c-607e22b62e29.md) · *markets*
+- [Protein boom drives ‘gravity-defying’ rally in whey prices](897cc9c0-d236-4c60-b0cb-4930406e8173.md) · *markets*
 - [The new art of war is just as bloody as the old](7db73206-df57-4657-b846-5b6b6ab30b61.md) · *technology*
+- [Big Tech software era is over, says top investor James Anderson](9d2bd5b3-80c6-49b9-a04b-edc4162c9320.md) · *markets*
 - [Chris Hohn’s quest for eternal greatness](991722ac-5b15-4eda-bd15-b407a6a0ff60.md) · *markets*
 - [HMRC vs KFC: Buying the dip](65c97392-d449-4498-94f2-b70c3a79cef7.md) · *alphaville*
 - [FTAV’s further reading](c79521cf-7f7b-4e89-8b67-9b10b623fa62.md) · *alphaville*
 - [EMs don’t panic like they used to](9a175e16-6e47-451b-ac94-ee9c0402656c.md) · *unhedged*
+- [SpaceX’s China-less IPO and other astronomical figures](c4dc62eb-2dc0-47b3-bcd5-0c4495872783.md) · *technology*
 - [Back-door ERM is a really bad idea](272e5630-e868-4cec-a361-0aa28223d3ba.md) · *alphaville*
 - [Investec targets UK wealthy with private banking push](f8706bd9-3d31-4147-b374-7794ba15c55b.md) · *markets*
 - [SpaceX awards bragging rights to Goldman Sachs](4e5e7732-061c-4020-87c7-1c6c2f1a922d.md) · *alphaville*
 - [How not to manage a global oil crisis](f3034a00-2ea3-4aa0-aab3-ba0d48af4048.md) · *markets*
+- [Generating tax revenues in an automated world](ec5476ad-b162-4e73-a824-b76fc19f9ea0.md) · *technology*
 - [Starling’s profits eroded by interest rate cuts as bank fails to diversify](fe60bb93-e8aa-4e56-b0c5-82aa873d4dc1.md) · *markets*
 - [Berlin set to buy 40% stake in Franco-German tank maker KNDS](128e4f1f-f1e8-43e7-834e-64e576777088.md) · *markets*
 - [Is gas making a comeback on the US power grid?](4af85e88-10dd-42b0-891c-678dcfb610c3.md) · *markets*
@@ -27,6 +32,7 @@
 - [Post Office replaces Fujitsu after Horizon scandal](064ce1dc-b811-4c69-b217-0250405fc030.md) · *technology*
 - [Senators seek to curb US Treasury’s ability to fund foreign allies](f75fa2e5-a7b5-4fb0-a8f4-b9ad88af9f10.md) · *markets*
 - [Swiss giant battery developer taps UK tech to feed AI power boom](1984bd92-1457-4ff1-abf0-dde6ea9dde95.md) · *technology*
+- [Spotify targets high-spending superfans with AI-generated music](016f7ee9-b71d-439d-9f48-2a66de0dd623.md) · *technology*
 - [Kraken El Niño is coming for the crops](adb8ef0e-6b26-4015-8932-7e10e23d1355.md) · *alphaville*
 - [Crypto platforms rush to launch derivatives linked to SpaceX](4108d107-9c9e-4367-a737-a44539ab1879.md) · *markets*
 - [Morrisons blames UK government policy for shutting 100 lossmaking stores](39d9d323-b501-4033-bf1b-e60e7c5239cc.md) · *markets*

@@ -1,6 +1,6 @@
 # 2026-08-13
 
-31 articles · [August 2026](../README.md)
+32 articles · [August 2026](../README.md)
 
 - [Digital gold, copper and uranium: prospectors stake bets on metals-crypto fusion](de7ded5c-23d4-44ac-8b21-bf7f5cdfefda.md) · *markets*
 - [Rio Tinto gets $1.8bn bailout for Australia’s biggest aluminium smelter](92f69c81-f15f-409f-877d-0cc61f4ef697.md) · *markets*
@@ -17,6 +17,7 @@
 - [The hyperscalers’ exploding ‘purchase commitments’ reach $1.5tn](1fbe47a6-bbf1-4de1-973b-8ce5baea591d.md) · *alphaville*
 - [FTAV’s further reading](3fc16b44-8463-4235-87e8-057a350397a8.md) · *alphaville*
 - [‘The most difficult dilemma’](d8b52073-c847-48c9-b432-50e989c4b8f0.md) · *unhedged*
+- [TSMC and Sony team up, China’s AI stocks swing](13136ebc-21d9-43c1-bc8e-789ba7973188.md) · *technology*
 - [Back to school for South Korean ‘ant’ investors](1ad56cc8-747e-4e2c-8e4a-f0144450b4c4.md) · *markets*
 - [Sun, sea and bombs in Odesa](d0464e03-c3fd-4e8b-9ffa-573762e97e16.md) · *markets*
 - [Can Roxen’s ‘electric watercraft’ challenge the Jet Ski?](30498761-99cf-46d9-8f03-a27c9618fe51.md) · *technology*

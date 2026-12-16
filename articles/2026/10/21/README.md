@@ -1,15 +1,41 @@
 # 2026-10-21
 
-11 articles · [October 2026](../README.md)
+37 articles · [October 2026](../README.md)
 
+- [OpenAI ‘agents’ disabled company’s monitoring systems](45fbf130-f82c-465d-bc97-5b18c20fbe27.md) · *technology*
+- [Australian data centre group falls 44% on profit warning](023caf76-40df-485d-8a28-0ff62aa7ec6f.md) · *technology*
+- [The $15bn ‘viral’ AI start-up changing how American doctors treat patients](0ed17b79-47dd-4ad8-8dca-44eb35617edc.md) · *technology*
+- [Crypto exchanges race to offer prediction markets to US customers](a7e3153d-ac45-4756-9961-75b892f337da.md) · *markets*
 - [Britain cannot build its future by returning to the 1970s](8c0ea73d-dc44-455a-b319-148c09f68e0a.md) · *martin-wolf*
+- [Can protein craze bulk up retailer THG’s withered share price?](f01e57a2-8fad-4831-9c98-3e92b032789a.md) · *lex*
+- [EU examines pro-Kremlin disinformation around French riots](d95609cd-1bb9-4995-937b-875277de3a42.md) · *technology*
+- [To replace Starlink, Europe will have to reawaken its animal spirits](dcf3d157-de7d-4b3a-ab6a-115558d6a47b.md) · *lex*
 - [Climate plans found to lower companies’ borrowing costs](52e341e0-b29c-420a-9427-cf08e9982cc5.md) · *markets*
+- [Netflix’s $300bn problem: lack of hits piles pressure on streaming giant](600ae6ad-ea09-4deb-ad55-10513e78a44e.md) · *technology*
+- [UK’s top banking regulator to set targets with five-year strategy](f06bdefd-bbc6-4a33-9884-09daa15752a9.md) · *markets*
 - [FTAV’s further reading](bef7c51e-c07e-4a4a-867c-e792fa5f5186.md) · *alphaville*
 - [Small caps: not a great AI hedge](b7e5fa98-0cb5-4eba-b921-26e3a9393199.md) · *unhedged*
 - [Oh OK, we’ll write something about the new Truss book](6d347f2c-b5da-4966-b95d-fd09f2d0960a.md) · *alphaville*
+- [Nscale boss seeks to reassure staff amid AI market fears](9bc15db9-08b4-40f1-b814-24a52eed8ebc.md) · *technology*
+- [The Indian mega-refinery drawing Marco Rubio’s interest](e316142e-c315-47d4-89c9-971bad5a6380.md) · *markets*
 - [Are index providers overstepping the mark?](0a892b95-0216-40d9-89a4-e1654b9a3fa2.md) · *equities*
+- [Don’t underestimate Netflix’s power to flip the script](67a2f314-730b-477b-b52f-f7495394ceec.md) · *lex*
 - [France’s borrowing costs hit 5% for first time since 2002](76f076e4-9db2-4971-8ac9-73d9f39e4876.md) · *markets*
+- [UK’s biggest port operator valued at over £10bn in Australian fund purchase](21d3b4e1-941b-4ad8-8e41-f8fc1864e758.md) · *markets*
+- [EssilorLuxottica’s old-fashioned spectacles offset smart glasses slowdown](a50115a4-dd57-4bc0-8d58-012efb9d28cf.md) · *technology*
 - [Rockets, robots and risk: Elon Musk’s $3.6tn gamble to merge Tesla and SpaceX](e598bbc7-8211-436f-a57e-46c3ae21ac0f.md) · *technology*
+- [Iran war sparks heating crisis in US north-east as winter approaches](162c6dd8-5501-46f4-8f7c-b456a4e29539.md) · *markets*
 - [The rise of index vigilantes](b3544087-2673-4e90-9192-342c6b1a6a03.md) · *alphaville*
+- [Musk’s SpaceX ambitions may be ‘dangerous’ for Europe, warns EU lawmaker](f9e4ddf8-5fd4-43e6-bca2-62d1067c4c48.md) · *technology*
+- [Can Britain’s grid make the grade?](7713a613-7b31-4e31-9aeb-0fb2bd03391e.md) · *markets*
+- [Middle East oil exports climb back to prewar levels](509c0ecf-625e-4473-96cf-e249edb7c86e.md) · *markets*
+- [Dangote takes stake in Kenyan pipeline and pledges more ‘aggressive’ energy investment](e3282291-be9a-4c97-8fc8-d43f9297e167.md) · *markets*
+- [Fridge hackers exploited ‘basic security flaws’ at French retailers](89a3b7e8-beee-464b-b398-2709be815982.md) · *technology*
+- [Who’s paying for the AI build-out? Probably you](09f56730-4702-446d-9986-f7c93ffe6bf0.md) · *markets*
+- [What Elon Musk stands to gain from a Tesla-SpaceX merger](7f8e97b4-bd2e-4414-858a-bc746cb515f6.md) · *lex*
 - [Scott Bessent shrugs off ‘systemic’ AI risks at closed-door investor conference](5b7c2fdf-2300-4208-860e-6389ceb18886.md) · *equities*
+- [Meta agrees deal to keep Mark Zuckerberg in California despite wealth tax proposal](b34502b6-38dc-4a46-a8e7-d9131726cd31.md) · *technology*
+- [Elon Musk sets lower sales target for Tesla as it explores SpaceX merger](16bdf332-2a75-4e57-81ea-a37caf50ec0f.md) · *technology*
+- [GM aims to leapfrog rivals with new generation of autonomous cars](5eb997eb-6031-40c4-b2f3-e2a09f4d64f1.md) · *technology*
+- [Buyout firm EQT acquires German diagnostics group in €10.8bn deal](5833c24e-3a4b-4242-a8c2-8f9918c4670c.md) · *markets*
 - [China’s drugmakers move into the big league](d3ad59b9-b3fe-4948-8979-4236f2b38c90.md) · *lex*

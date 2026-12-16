@@ -1,6 +1,6 @@
 # 2026-05-20
 
-36 articles · [May 2026](../README.md)
+37 articles · [May 2026](../README.md)
 
 - [The deal that put the dollar at the centre of the world](99c8e60d-88da-433f-9034-6563265a771c.md) · *markets*
 - [Private equity’s new escape hatch keeps unsold companies in limbo](92a167c0-206b-4408-9a60-f56c6f68cf6a.md) · *markets*
@@ -31,6 +31,7 @@
 - [The oil shock is coming for America](77ee10cd-b885-4ca5-bdbd-b58c7dcff166.md) · *markets*
 - [Celebrate your looming obsolescence with our new ‘lower-value human capital’ merch](cce204a5-76fd-4f73-be1f-5dff1582eb77.md) · *alphaville*
 - [Blackstone’s $5bn data centre plan melds creativity and necessity](c7a38667-a59c-42ce-9c22-5222e06b1737.md) · *markets*
+- [AI’s adoption problem](d98ad84d-67b6-4d23-9714-5973158ede24.md) · *technology*
 - [OpenAI readies IPO filing to list as soon as September](028a169f-cd1c-438b-b50d-df4af6297318.md) · *markets*
 - [M&S has won over fashionistas but not yet investors](c580a6f0-05eb-40d9-a916-7bc4aba663c2.md) · *lex*
 - [Zuckerberg promises no more ‘company-wide’ lay-offs at Meta after slashing jobs](ef46bd8f-51ee-4c06-b5ab-1de23114f81a.md) · *technology*

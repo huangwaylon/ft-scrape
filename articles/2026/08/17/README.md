@@ -1,7 +1,8 @@
 # 2026-08-17
 
-24 articles · [August 2026](../README.md)
+26 articles · [August 2026](../README.md)
 
+- [The next China shock will come from open-source AI](2f705a5a-2c4e-4bca-b08a-ed9372ef3b2e.md) · *technology*
 - [Olympus boss tries to beat buyout firms at their own game](db29304b-6a28-4e12-8125-3f9658efb89e.md) · *markets*
 - [The art of the goodbye message](3ffa645f-9e28-40ee-a9d7-cea7148544d1.md) · *technology*
 - [Private credit’s woes continue](50d51030-980d-4bae-908a-3649c55ae197.md) · *markets*
@@ -19,6 +20,7 @@
 - [Andy Burnham exchanged texts with person posing as Trump’s chief of staff](a1079593-c334-444e-84a1-2ef65839f1a7.md) · *technology*
 - [People are worried about America’s solvency](e04f286c-f5ed-46d1-8e3f-0bbe4cce4d3e.md) · *alphaville*
 - [And the FTAV chart quiz winner is . . .](6529c240-13a6-4923-bb76-17d2baf2c733.md) · *alphaville*
+- [Meta and BlackRock’s $14bn data centre exposes lenders to insurance gap](adeca274-67a3-4ee8-94f1-f43e4f28be97.md) · *technology*
 - [How online fandom shaped our world](b07952da-9e06-4269-9b6c-c4dccbf5d087.md) · *technology*
 - [Nvidia pledges $100bn backing for OpenAI data centre in Ohio](82a4b183-7201-4789-95b7-e39e81c827bc.md) · *technology*
 - [The realignment of the Middle East](895ca028-33c7-4295-bf8c-13a3121b80ac.md) · *ft-view*

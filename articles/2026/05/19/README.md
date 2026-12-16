@@ -1,6 +1,6 @@
 # 2026-05-19
 
-25 articles · [May 2026](../README.md)
+26 articles · [May 2026](../README.md)
 
 - [Electric ships and trucks to buoy battery boom, says China lithium boss](e2fb0537-eb5c-4080-af58-42d6c009c455.md) · *markets*
 - [Google makes chip push with Blackstone-backed AI cloud group](5730b605-8fb2-4973-a188-b4a587ce3580.md) · *technology*
@@ -10,6 +10,7 @@
 - [Google DeepMind founder Demis Hassabis’s investment in AI arch-rival Anthropic revealed](8f2a529e-7a1b-4d8e-95be-338d0c4c98f5.md) · *technology*
 - [Astorg’s flagship fundraise struggles as private equity braces for shakeout](b2003079-4a4a-421a-a978-2ed5296df73e.md) · *markets*
 - [Worries on gilts point to wider bond market vulnerabilities](9e147d75-f15d-48a9-9455-47bc0c73f288.md) · *markets*
+- [Drone start-up Helsing set to mount joint bid for military satellite project](8e3c9477-82a2-4b97-aabb-8b5aacf5ea63.md) · *technology*
 - [A $420bn mega-merger for AI’s next-era dominion](dddbd30c-ac30-4a6e-a452-467d5b3b7b23.md) · *markets*
 - [FTAV’s further reading](2577f82f-ae0e-4056-89e5-0cb5b07be8d4.md) · *alphaville*
 - [Vibe shift, continued](84e8676a-9efb-4804-b3a6-1e88da14acc4.md) · *unhedged*

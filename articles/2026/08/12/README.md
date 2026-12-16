@@ -1,12 +1,13 @@
 # 2026-08-12
 
-28 articles · [August 2026](../README.md)
+30 articles · [August 2026](../README.md)
 
 - [US asks Ukraine to stop strikes on tankers using Russian port](7eaba120-111a-4beb-b3fa-e367199c9891.md) · *markets*
 - [How a stock market crash gave birth to modern antisemitism](8ca6984c-b55e-4acd-9a40-98074d6e7ecb.md) · *gillian-tett*
 - [Farmers move to night shift to beat the heat](618a3ed2-caab-4c58-9685-39cbba874e3b.md) · *markets*
 - [Why gamers can’t get enough of ‘friendslop’](5224b14f-465c-43a9-8f95-1ec9bb559264.md) · *technology*
 - [South Africa’s Eskom targets data centre ‘gold rush’ for its power surplus](107b354b-ba03-44f2-9939-517cbcc11cd0.md) · *technology*
+- [Is it too late to save liberal democracy?](ff77bb63-b1a3-4c9f-81ba-09eced8700e3.md) · *martin-wolf*
 - [Private equity can score top marks with education deals](add47783-31f8-486f-b073-d547aafe6de0.md) · *markets*
 - [JD Vance asked Ukraine to halt strikes on tankers using Russian port](725b4d15-bd8d-4083-a04e-db016338af2e.md) · *markets*
 - [Revolut cuts back WeWork access for premium customers after price rises](13ca1246-faa7-4a0e-8117-439aee14d3d7.md) · *technology*
@@ -15,6 +16,7 @@
 - [FTAV’s further reading](08ef25cc-c51d-457f-84c5-33303c6ed118.md) · *alphaville*
 - [Kevin Warsh’s monetary hall of mirrors](d3c55471-0e3d-4798-8355-2b661880d8b9.md) · *unhedged*
 - [Vestas shares soar as wind turbine orders bounce back](17de7308-9e97-405a-ab5e-9b0dddab36b4.md) · *equities*
+- [Colombian earthquake disrupts vital coffee export route](dfa69996-4427-4eef-8c60-a97a562debf5.md) · *markets*
 - [Who is Anthropic’s auditor — and why should we care?](b93d8030-203b-4445-b4a7-49e52d9b17a5.md) · *alphaville*
 - [How will El Niño hit the world economy?](4469e5f8-1839-45a5-9e1d-b63ea58b8763.md) · *markets*
 - [Switzerland pushes ahead with post-Credit Suisse crackdown](de0e971c-0223-4d52-9f52-b703ef5ac467.md) · *markets*

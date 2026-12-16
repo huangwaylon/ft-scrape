@@ -1,6 +1,6 @@
 # 2026-02-23
 
-25 articles · [February 2026](../README.md)
+27 articles · [February 2026](../README.md)
 
 - [Japan mines Pacific Ocean mud for rare earths to counter China’s chokehold](a811c4dc-bb93-42aa-983a-4c0363073e37.md) · *markets*
 - [Korean ‘ants’ pile into leveraged funds to profit from stock market boom](19c32691-beba-46cc-9d93-c63b7f68cc1f.md) · *markets*
@@ -21,8 +21,10 @@
 - [The new era-defining central bank ‘trilemma’](b3ebc5e1-30ba-479a-a0da-c618834b1677.md) · *alphaville*
 - [Chevron in talks for stake in giant Iraq oilfield after Lukoil sanctions](a8857a62-3f18-415d-b3b3-fd2e1813852d.md) · *markets*
 - [Blue Owl is spoiling private credit’s sales pitch](4205de3f-9bb2-4d8f-8fb0-265158de6ed2.md) · *markets*
+- [Scarcity value puts a rocket under China’s AI challengers](d83ca039-eba0-4449-8493-98fe744e79f7.md) · *lex*
 - [US software and private capital shares hit with fresh wave of selling](c43b31d7-0b57-4d65-88d9-b74fceadfb5c.md) · *markets*
 - [And the FTAV charts quiz winner is . . .](622c050d-0bc8-475c-a196-ce2d4b908ec2.md) · *alphaville*
+- [Moody’s alert cites gap in data centre accounting for Big Tech companies](3ff9a481-8be3-4dd4-9a00-ea809f3485fd.md) · *technology*
 - [What the leveraged loan market can tell us about the software sell-off](49bcdbd5-6c62-45a7-aca9-7ddb06078d6b.md) · *alphaville*
 - [Never have market narratives been more narrative](e32de2cd-bb6d-49dc-8bb6-f54c62f9dbd0.md) · *alphaville*
 - [World Liberty’s stablecoin attacked, Trump-backed crypto group says](6bf86ce0-2160-4796-b904-b73902ccd442.md) · *markets*

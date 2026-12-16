@@ -1,8 +1,9 @@
 # 2026-02-04
 
-26 articles · [February 2026](../README.md)
+29 articles · [February 2026](../README.md)
 
 - [India hails Donald Trump ‘deal’ but ducks discussing Russian oil ban](aaa9b02a-584a-43c4-8cba-f3b5409e1bf5.md) · *markets*
+- [Coming soon: Artificial intimacy](1902ce5a-0b47-46f3-84b2-29111a66f921.md) · *technology*
 - [Rare earths customers in rush to find alternatives to Chinese suppliers](cf4625ec-e679-4505-86e4-b20a132a574f.md) · *markets*
 - [Amundi says it will cut exposure to US over coming year](20d0d30f-c36d-4839-ba56-351327b7410f.md) · *markets*
 - [Banks seek out new buyers for Oracle data centre loans](90aa74a5-b39d-4131-a138-367726cb18fb.md) · *markets*
@@ -22,8 +23,10 @@
 - [Shell plans up to £4.6mn pay rise for chief executive Wael Sawan](67ae9436-0a5f-4601-adbf-a4ae532d8cf5.md) · *markets*
 - [Chinese trading firm Zhongcai nets $500mn from silver rout](4c612f53-e2ff-4325-838d-e0317cf29dd0.md) · *markets*
 - [Chile aims for growth surge as copper booms](3292d9e9-e9f1-4cdf-9666-c345612aae31.md) · *markets*
+- [Santander’s Ana Botín gets back to the family business: dealmaking](258fce5b-285b-49d3-b8b8-3aeac4520321.md) · *lex*
 - [How the Bank of England can improve its decision-making](2da25d99-54dc-440d-b416-d0d0aef5c799.md) · *markets*
 - [Extreme views on the next US jobs report](3b9b9cbb-61d3-4a56-8c7a-b802ea17455c.md) · *alphaville*
+- [Novo Nordisk is biggest loser in weight-loss duopoly](6d0d6699-d25b-49ca-ada0-e4af6645c403.md) · *lex*
 - [Glencore-Rio Tinto megamerger ‘hangs in the balance’ as deadline looms](b54a2f71-4923-4150-bcb7-7f3e583ec845.md) · *markets*
 - [White House seeks critical minerals trade zone to curb China’s dominance](27fc8a66-3bbb-409f-8f54-93bce8d67b85.md) · *markets*
 - [Google set to double AI spending to $185bn after strong earnings](22d97d8e-1101-4b1b-8a28-66054dfa363a.md) · *markets*

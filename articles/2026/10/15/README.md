@@ -1,11 +1,13 @@
 # 2026-10-15
 
-30 articles · [October 2026](../README.md)
+38 articles · [October 2026](../README.md)
 
 - [Treasuries rally as investors seek shelter from AI turbulence](cf5f1209-da29-4ce1-b425-0e83818bf9ec.md) · *markets*
 - [Zelenskyy doesn’t mince words about Trump](a8b8965d-0e90-4226-89ad-14ba5e6ec10a.md) · *technology*
 - [Neobanks beat other fintechs to profit thanks to SME lending gap](b7ddb6bf-c486-4e18-9c2b-b7a16029b3c5.md) · *markets*
 - [French debt worries spill into stocks, driving biggest underperformance since 2010](69bfdf93-cbba-477c-9fb0-5978d1d4f506.md) · *equities*
+- [Oil majors face $32bn dilemma over Iran war windfall](9d70cd3f-abd3-4e40-b644-156444cec446.md) · *markets*
+- [How AI mega-rounds make life harder for VC firms](26db5bb2-9d81-4c62-aeac-c0dfef4c79e6.md) · *lex*
 - [FCA plans to embrace AI to automate financial regulation](3a9364ec-6930-4877-a1a2-c053dd689760.md) · *markets*
 - [Investors predict new record price for gold within two years](7761de04-7fac-4f7b-bddb-8457e425b642.md) · *markets*
 - [London’s gold market enjoys the Trump effect](bbb1d399-e91c-4600-9882-ea93e1f96ac9.md) · *markets*
@@ -16,12 +18,16 @@
 - [Chipmaker TSMC profits surge amid relentless AI demand](bf6808c6-ce2d-444f-86c9-a9b557b36a47.md) · *technology*
 - [EQT to acquire US real estate group Stockbridge](179f6911-cf9b-4fea-98e4-f635e8e8c563.md) · *markets*
 - [CoreWeave’s bonds scream financial distress](8171ef4a-b291-4375-bc85-87bee0f8bf7b.md) · *alphaville*
+- [New ‘zero-click’ spyware hacked phones using targeted ads](b857f1ed-8af6-4d64-b059-912afee1c075.md) · *technology*
 - [Second activist pushes for sale of UK self-storage company Big Yellow](0d33f7c8-91e6-4a65-bf13-6447de9d2097.md) · *markets*
+- [Russia suspected of striking two tankers in Nato waters](f0975e34-5d18-4840-ae09-b998dd35d09e.md) · *technology*
+- [The AI Shift: Can AI help experts get their message across?](2a744ab5-e40c-49f3-a9dd-2feee4cff4d8.md) · *technology*
 - [Private equity interest endangers London float of former DS Smith business](1ca17b0c-24f3-4c54-94b9-0b0526941efe.md) · *markets*
 - [Investors dump data centre bonds as AI borrowers face ‘Darwin moment’](678bcd31-6c2a-447b-a68c-ce6dec220bbc.md) · *markets*
 - [Tokenomics: smart strategies to deal with the costs of AI and infrastructure](3effd703-591f-43c5-828e-dd11839653eb.md) · *technology*
 - [The future energy mix](d3a07d72-0f99-40b6-a1ad-97ecc91af81f.md) · *markets*
 - [Anglo American chief says tech giants show ‘deep interest’ in mining stakes](15d18ed4-543d-4004-ae38-f429a118daab.md) · *markets*
+- [Monte dei Paschi should try the ‘just say maybe’ bid defence](33aca8da-f22c-41e5-8255-289ae7d58ee7.md) · *lex*
 - [Mercuria adds first copper to US Project Vault stockpile](37d24217-acd8-4f84-a298-4f1ccc359a27.md) · *markets*
 - [In AI-dominated markets, LatAm debt is a diversifier](086b7a80-acdd-48d2-bd5c-a04bad812264.md) · *markets*
 - [What happens when AI can read our minds?](45ea3dd0-080d-49a2-86e9-df0148929bf4.md) · *technology*
@@ -29,6 +35,8 @@
 - [Risk of an AI crunch for stock markets is rising](5dd8b17e-b0a3-4b14-9d83-aba2627e635d.md) · *markets*
 - [Criminals stole $90mn of crypto by hiding password readers in USB-like devices](70f69253-6017-4259-95c9-48bf0e088b40.md) · *markets*
 - [Harvard’s endowment returns surge on back of AI and SpaceX investments](50c694da-c485-4176-853b-daf643eabb5c.md) · *markets*
+- [Anthropic grants non-profit METR ‘employee-like’ access to monitor AI risks](a3a389d2-7796-4f40-98d3-8986f26f6513.md) · *technology*
 - [The AI boom stumbles](dd74f024-4eeb-44e3-9f62-5338ba7a863c.md) · *markets*
 - [Meta and Apple team up on AI model tailored for Mac computers](3568dbda-ac85-45b3-815a-3a8ec853a78d.md) · *technology*
 - [Trump weighs easing restrictions on Russian and Iranian ‘shadow fleet’](6dfa9879-589a-4af3-9374-b546a945a219.md) · *markets*
+- [Netflix replaces chief content officer in effort to arrest declining share price](9187726d-0f4c-4f05-b421-b5fc656522b9.md) · *technology*

@@ -1,8 +1,9 @@
 # 2026-07-16
 
-32 articles · [July 2026](../README.md)
+37 articles · [July 2026](../README.md)
 
 - [Corporate India’s record outbound investments add pressure to rupee](6ae0d120-0027-4351-a381-c73bb3a10808.md) · *markets*
+- [Humans are making games for AI to play. Is it madness or kindness?](2a9be0f0-29ce-4709-b529-4f3d307de7c2.md) · *technology*
 - [IBM’s profit warning shows tech valuations are all in the timing](30187ca1-d21b-454b-8711-ce573cf8adad.md) · *lex*
 - [Energy IPOs surge as investors hunt for ways to play AI boom](af8f4659-df0c-4c83-9fcc-8239714d0928.md) · *markets*
 - [Renewed Hormuz tensions raise chances of a pricey winter](c5a78b59-8c1f-4ae4-90bd-a5063b7c2a7d.md) · *markets*
@@ -14,6 +15,8 @@
 - [ESG is dead](a30314b8-5ec1-4ce4-8d6f-f543d0514031.md) · *unhedged*
 - [Chipmaker TSMC to invest another $100bn in US production](491927e1-1532-486d-94ec-8d6ee2de7bcd.md) · *technology*
 - [PwC and partner fined more than £3mn over Babcock audit failings](da387737-38d0-4c68-913c-e0b541ec529a.md) · *markets*
+- [VPN use in UK doubles as people circumvent porn laws](f2f77b53-f141-43b0-9ce4-94cf49819fba.md) · *technology*
+- [Chinese AI start-up Moonshot launches model challenging Anthropic’s lead](c6ecd8ce-c441-4d7c-aea6-fae3e28fb6ff.md) · *technology*
 - [US lawmakers urge Trump administration to ban Chinese memory chips](9e7cdf3c-2e52-492f-afeb-b63d86a53ce6.md) · *technology*
 - [The digital euro gets ready for beta testing](0a0866c2-767e-4a7c-aed7-8955f77405eb.md) · *markets*
 - [Hormuz closure threatens renewed oil supply crunch](fb373886-413a-4fd5-84ff-b43acdc2ecbd.md) · *markets*
@@ -23,6 +26,7 @@
 - [Perps are distracting Wall Street, not disrupting it](3e1e7657-7493-4fc2-a898-5c1125140c4b.md) · *markets*
 - [MPs decline to endorse former Virgin Money chief’s appointment as regulator](ee3b9d37-a5dc-4a2d-8929-3ad88fbaa991.md) · *markets*
 - [FT readers respond: What is the real cost of AI?](def99267-bff3-4c7f-8c0e-7b7774fd96f7.md) · *technology*
+- [Paralysed man regains hand function through novel brain technology](65d60f8e-76fe-47c5-beca-cfd86629f929.md) · *technology*
 - [Hackers ‘central’ to Scattered Spider group jailed over TfL cyber attack](194a7f0d-92f5-41fd-abd2-72e2d20a1ad0.md) · *technology*
 - [Uber’s super app ‘synergies’ deserve some suspension of disbelief](aaa16c77-192f-412b-b123-1c4fcee5fb76.md) · *lex*
 - [Russian strikes threaten Ukraine’s Black Sea grain trade](5c64e7a5-fe26-4f14-8d77-1d0f1d8a30d3.md) · *markets*
@@ -32,5 +36,6 @@
 - [Crypto.com valuation hits $20bn after investment from Citadel Securities](21d76406-b5ae-409b-8120-be8a885c02fd.md) · *markets*
 - [Dassault Systèmes in talks to buy drug trial software group for about $2bn](72c335dd-11c9-4ba0-bd11-41414df06d97.md) · *markets*
 - [Should private credit be public?](bb109ebb-9f60-4771-a8c2-ebfdcb0b457b.md) · *markets*
+- [Netflix shares slide on disappointing growth forecasts](2c5151d9-738f-4808-bbd0-15aaf48d922e.md) · *technology*
 - [Trump Media to sell high-speed access to president’s social media posts](32db576f-4f53-47d2-b00c-2ad4e906952c.md) · *markets*
 - [Chip and memory stocks slide in fresh bout of Wall Street tumult](c92a5a36-55a0-4d04-b84c-d1705976987b.md) · *equities*

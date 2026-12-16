@@ -1,16 +1,21 @@
 # 2026-09-17
 
-34 articles · [September 2026](../README.md)
+40 articles · [September 2026](../README.md)
 
+- [Sailing technologies prove value beyond marine sector](8c8f0e0a-1177-4245-a1e1-d0e15cda4772.md) · *technology*
 - [‘I had a superpower’: investors pile into mind-reading brain implants](d7650673-23e9-4e41-81c9-d479c24705a0.md) · *technology*
 - [Google DeepMind offshoot nears $4bn valuation just a month after founding](0b83cb60-0d07-49a7-a46a-654077a75b39.md) · *technology*
+- [Who was right on job creation — Adam Smith or Schumpeter?](9edd3f8c-c28b-4532-b5c1-fa55ad71e432.md) · *technology*
 - [Nick Candy-linked company won mining rights days after he met dictator’s son](25c69be0-d2f5-4341-bc7f-f671c01ddb39.md) · *markets*
 - [St James’s Place looks smartly attired for the AI wealth party](73b7c439-8905-4509-bc09-1a8965146da2.md) · *lex*
 - [Japan has good reason to welcome arrival of driverless taxis](a5f012e4-7948-4a7a-b024-5a76ba10704c.md) · *lex*
+- [The Apple trust premium in the age of AI](f5325951-7049-4d3a-97e4-cbe34f9058d8.md) · *technology*
 - [Heatwave triggers potato shortage in Europe](8eda412f-caed-4b31-bdee-b76fc9f3ba82.md) · *markets*
 - [Mergermarket owner slashes jobs as pressure mounts on Andrea Pignataro’s empire](56148283-fea4-4055-a709-04f6ce211d87.md) · *technology*
+- [Al Gore downplays AI threats and touts its climate potential](ba945e37-7d9c-4846-b4f4-ce5ec47f06a0.md) · *technology*
 - [Vue explores London IPO as cinemas emerge from ‘six years of hell’](8767b80b-3fd8-4747-b538-98ed8a4afe11.md) · *markets*
 - [Moonshot capitalism](9f5ca8e1-b64d-4959-9d26-0ad94f127f28.md) · *technology*
+- [US rate rise jolts yen ahead of Bank of Japan meeting](5226dcb7-d89d-4b68-981f-b2736d7e4dca.md) · *markets*
 - [Either Meta Glasses are selling extremely well or this Citi survey might have some issues](2739954a-816a-465a-ae21-7d846bb70365.md) · *alphaville*
 - [FTAV’s further reading](094d8a79-e0d0-47b7-8b0d-d4e72e079dbe.md) · *alphaville*
 - [Getting to know Mr Warsh](be4a0acf-f4e8-41da-ba04-2ed6d44b7fc2.md) · *unhedged*
@@ -25,6 +30,7 @@
 - [What a maths fracas tells us about AI and innovation](c947c940-b703-4a91-9397-bdb2347d7922.md) · *technology*
 - [Revolut planning dual listing in New York and London, says Storonsky](ee1b5a66-24f2-49b8-b26f-895644ebe3f1.md) · *markets*
 - [Turkish authorities rush to stem fallout from stock market scandal](ef54585a-4d2f-4538-b185-9bff75ef2f5e.md) · *markets*
+- [Bolt to launch 25,000 robotaxis in Europe with Lucid](cf9b5143-0ab7-4c14-a5e4-baa8d78bb3cd.md) · *technology*
 - [King Charles raises alarm over AI advances ahead of Burnham’s first meeting with Trump](f2c2e267-1e2e-457c-b08b-8a6a933ec285.md) · *technology*
 - [Genomics addressed its ethical concerns, AI can do the same](66403f97-a2f4-44d9-8835-d68e916981b2.md) · *technology*
 - [Going faster will only slow AI down](b97ac029-271b-44d2-8641-bd8eb1dc7ab1.md) · *technology*

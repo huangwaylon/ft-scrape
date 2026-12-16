@@ -1,11 +1,13 @@
 # 2026-09-21
 
-37 articles · [September 2026](../README.md)
+39 articles · [September 2026](../README.md)
 
+- [Scott Bessent hails US-China AI dialogue ahead of Trump-Xi meeting](d29d769e-039c-4d11-9152-e63ccd397b32.md) · *technology*
 - [Nik Storonsky’s plan for Revolut: a global bank with ‘effectively zero risk’](df52a49a-ab6a-4997-a609-169e830a26fa.md) · *markets*
 - [Investors need to know you are ahead in the race to destroy humanity](780c0432-22ea-48a6-9346-4f3f3687ac1c.md) · *technology*
 - [Grant Thornton boss defends private equity ownership](3ce6132f-d2c0-4bdd-b995-628aa2da25d2.md) · *markets*
 - [Fed and BoE step up scrutiny of bank exposure to trading firms after Jane Street loss](f1d9d398-0666-44cf-96f4-390e6c3f5173.md) · *markets*
+- [Lex in depth: Anthropic at $2tn isn’t far-fetched](01a7b883-452c-4902-b40e-e3957de5d89e.md) · *technology*
 - [Why the world’s hottest stock market is a national liability](6f0ceb7d-597d-4c83-ac8b-0fe7c8bd74f9.md) · *markets*
 - [Fuel subsidies weigh on public finances as energy crisis deepens](2cf96368-8f17-4b5d-88e0-9c5e4058ffe4.md) · *markets*
 - [AI in finance must be policed differently](fdb3a153-4b10-4ac0-987a-c4e0b02a5b3a.md) · *markets*

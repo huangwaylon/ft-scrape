@@ -1,6 +1,6 @@
 # 2026-11-06
 
-37 articles · [November 2026](../README.md)
+39 articles · [November 2026](../README.md)
 
 - [China’s block on SoftBank deal fires the starting gun on the robot wars](77b31f52-0485-414b-be6a-198d71fabc1a.md) · *lex*
 - [Blackstone doubles lock-up periods for some Asian investors](97215edc-736f-45f3-84ee-c1ae0c89493a.md) · *markets*
@@ -11,6 +11,7 @@
 - [The AI gamble strains for more cash](4e0dbca4-5917-483f-b524-8b8a2b4c54b2.md) · *markets*
 - [Britain’s gas use set to surge due to data centres](eb1621c8-e50d-4974-b1e4-d175813ee8a7.md) · *technology*
 - [America turns on Donald Trump’s tech cheerleaders](bda53f77-f391-4750-ab5d-55e09cbbdb7c.md) · *technology*
+- [The post-midterms playbook for America Inc](9e62d62b-a464-42fb-b425-553b2364fa98.md) · *gillian-tett*
 - [Ark Invest wants to bring some ‘disruptive innovation’ to interval funds](dce2b9da-a4c6-4016-af78-7c41ac41a6b0.md) · *alphaville*
 - [FTAV’s further reading](95763dcc-eb50-4adc-b973-fd0ab789b796.md) · *alphaville*
 - [The sell-off gets deep](4ea585dd-6532-4839-a042-c9d1ad2e23f7.md) · *unhedged*
@@ -20,6 +21,7 @@
 - [Tesla to axe Cybertruck as Musk shifts focus to robotics and AI](8ec923a8-a581-4995-a92c-c08e16bf2e98.md) · *technology*
 - [DraftKings slashes earnings guidance as it bets on new prediction-market business](5640c74d-24e5-465b-8119-a2595dac7748.md) · *markets*
 - [Spanish farmers told to keep olive oil off the market after bumper harvest](7dbff765-cf48-4f78-87dc-09a56aee27fe.md) · *markets*
+- [Bomb threats target media and flights as email warns ‘this is only the beginning’](f7167042-33d7-423a-89dd-4f379a437c15.md) · *technology*
 - [Telecoms entrepreneur behind ‘breathtaking fraud’ hit with freezing orders](aa99a49b-d6fa-473e-9e8a-7d7906ab4f79.md) · *markets*
 - [Swinging oil prices highlight majors’ high-quality problem](0f3065ce-239e-4afb-a865-a45ef3e48c42.md) · *markets*
 - [Taking stock of the flight-to-quality](11ea58b9-008e-4e09-b384-44b3b7bf5d46.md) · *alphaville*

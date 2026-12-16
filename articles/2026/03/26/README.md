@@ -1,18 +1,24 @@
 # 2026-03-26
 
-31 articles · [March 2026](../README.md)
+42 articles · [March 2026](../README.md)
 
+- [The rise of China’s hottest new commodity: AI tokens](2567877b-9acc-4cf3-a9e5-5f46c1abd13e.md) · *technology*
 - [Hong Kong weighs ‘big bang’ tax cuts for asset managers](b018d802-a7d1-4853-9acd-d3007a61cf72.md) · *markets*
 - [Investors try to stay ahead of Trump’s Iran moves](c3b972a5-ccd2-4424-9727-7b146c09cf33.md) · *markets*
+- [IT and software groups dominate the FT1000 ranking](62520b83-f507-4896-b67e-211bdba50a6a.md) · *technology*
 - [Financial services helps London retain title of top hub](80dac606-8123-4e33-8600-c3f15385a86a.md) · *markets*
 - [How to survive an energy crunch](7cd2d15b-89d3-4baa-b56a-eb80f3546e6a.md) · *markets*
 - [Stagflation is back](fe6d2cd9-0e4d-4b84-a882-869a673fcd32.md) · *markets*
 - [Iraq’s economy teeters as oil sales collapse](5b1270c9-85ae-4d41-a28b-9f09ceb0af0d.md) · *markets*
 - [EY sets aside record £188mn for fines and legal claims](7188faf4-06d1-465e-90cc-ddd30b332dfc.md) · *markets*
+- [Banks face a new triple threat: Iran, AI and private credit](fd7d5991-6a8d-43c0-8bfe-5d619972fd08.md) · *lex*
 - [Iran war tests Donald Trump’s tolerance for ‘pain’ in oil market](bc6037d6-d6cf-4117-9eb0-311956ea9dd1.md) · *markets*
 - [FTAV’s further reading](110943ca-b24b-42aa-9e8b-bb8a4e680edb.md) · *alphaville*
 - [Now and forever, a stockpicker’s market](74d42b3b-81e7-4707-97ec-3a5b6d1ede04.md) · *alphaville*
 - [The peace trade](d7931f07-59b2-49e0-982d-5552240add2a.md) · *unhedged*
+- [Co-op chief to step down as cyber attack costs mount](f0a73e78-1c80-4ab0-b5f6-88e3222bd0ff.md) · *technology*
+- [Carlyle and KKR to build $2bn data centres for US Army](332c1134-18c4-4e80-a9c3-06aa0c20513e.md) · *technology*
+- [OpenAI puts erotic chatbot plans on hold ‘indefinitely’](de9bf0af-b241-424f-8229-5870b1c0d93d.md) · *technology*
 - [US inflation will surge to 4.2% on energy shock, warns OECD](e8bcac46-eba1-4985-be31-fc913186895f.md) · *markets*
 - [It turns out that legalising gambling is bad](a8fbf1ac-7fc7-4015-b2ad-929df645e79b.md) · *alphaville*
 - [Central bank governance reform for the lols](bae51752-cea1-4d23-b000-4b9b9e5580a2.md) · *alphaville*
@@ -20,13 +26,18 @@
 - [Private credit rating agency hits back at ‘incendiary allegation’ by SEC](496c4218-aa1d-4d9e-b83b-2ce6581395e8.md) · *markets*
 - [Could New York’s climate rethink spread to other blue states?](9fb06092-8733-4394-b32b-22b99ea77b88.md) · *markets*
 - [Barrick delays Pakistan mega mine as Iran conflict rattles region](3b175490-d91e-46c1-b7f8-56b23f176afb.md) · *markets*
+- [The AI Shift: Will software engineers survive agentic AI?](7325e967-5f4e-40b1-af3f-7d2351781843.md) · *technology*
 - [Investors seek ‘pain point’ that pushes Donald Trump into policy pivots on Iran war](5c62ffec-481a-48af-9aed-3dfaeaa83269.md) · *markets*
 - [Digital euro project clears key hurdle ahead of European parliament vote](71f8f941-4102-4504-a0be-8fd21176ee4a.md) · *markets*
 - [Should Sweden finally adopt the euro?](009cdd0f-1ed4-42f7-a661-813544e0a869.md) · *markets*
 - [Donald Trump’s policy swings are creating instability, energy chiefs say](2959129d-3823-4f08-8b28-f99b5b5bafc5.md) · *markets*
 - [UBS gates €400mn property fund for up to 3 years](67d6e6ab-724c-4e23-b806-51fed911b766.md) · *markets*
+- [The relentless march of the omniscalers](0eaa8134-fafe-4405-98a3-540abcad6a3d.md) · *technology*
 - [Odey fired executives for telling him to ‘sit in dungeons’ to protect women](aa02ff6d-9690-4947-9d88-cc85c6293129.md) · *markets*
+- [OpenAI makes a ‘Code Red’ turn in strategy](f2b478a5-d7e0-48f6-bdb4-f9df90f4c7e0.md) · *technology*
+- [The US needs a low-cost airline consolidator, but JetBlue isn’t it](f247a4f4-1fef-47f0-8c36-5dce57eacf35.md) · *lex*
 - [Corebridge and Equitable tie-up goes for endurance more than flair](0e6085b2-e852-4cc5-958f-0be0be759eb5.md) · *markets*
+- [Elon Musk’s lawsuit against X advertisers thrown out by US judge](731f921f-4be1-42c3-a9b8-462eca7e437c.md) · *technology*
 - [Private credit’s moment for a healthy reset](4030ad88-1f2c-437b-9a74-3879e71527c7.md) · *markets*
 - [The rout in UK and European bonds](bda4511f-94da-4052-8a20-bc0694796297.md) · *markets*
 - [US bond market shows signs of strain as Iran war sparks Treasury tumult](2e0185d1-3229-463c-8391-6dd09fe11886.md) · *markets*

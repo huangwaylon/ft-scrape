@@ -1,12 +1,13 @@
 # 2026-11-05
 
-37 articles · [November 2026](../README.md)
+43 articles · [November 2026](../README.md)
 
 - [China’s critical minerals dominance leaves UK ‘dangerously exposed’, MPs warn](9d1f6829-6385-491e-8561-2afd02489190.md) · *markets*
 - [Copper is booming but not everyone is striking gold](6c4d1285-535d-4e86-895b-afddd1d15491.md) · *markets*
 - [China blocks SoftBank’s $5.4bn takeover of ABB’s robotics division](f10c3e24-45e4-47ff-bde2-24a8de90aec4.md) · *technology*
 - [Asian tech stocks slide on post-midterm AI fears](21755495-c68a-45a9-90d8-64f698cd1952.md) · *equities*
 - [How will the Democrats’ sweep shape policy and markets?](d0f7a709-3c57-4cd4-8467-4516a58d9749.md) · *markets*
+- [Building a UK answer to Anthropic requires more than tax relief](23fa78e3-7be3-46e1-9ae2-8e0656e1f3d5.md) · *lex*
 - [Morning in America, twilight in the markets](d21e2a87-191b-447d-b81b-edcf7bc2f007.md) · *equities*
 - [A&O Shearman invests $1.1bn in AI](b832654a-79d1-4db0-9de8-d1a65251539d.md) · *technology*
 - [Russia deepened Iran support with missile launcher deal](19ec7782-9f22-4101-ba55-da88860310bc.md) · *technology*
@@ -19,15 +20,20 @@
 - [China’s ‘swarm’ strategy for the space race](9f5f8b20-8e6c-4332-a137-3193a2137d85.md) · *technology*
 - [Taiwan’s chipmakers shine brightest in living memory](55cfdc9f-e465-4969-b8a5-f0cc52f43550.md) · *technology*
 - [Sony profits supercharged by new Spider-Man movie](d72fad65-f3dd-4a32-a9fb-4792d9a99bb6.md) · *technology*
+- [Wall Street bets Democratic sweep will empower moderates in Washington](18739027-d5cc-4e18-825e-d43ac7d1ef9f.md) · *markets*
 - [Bank of England live: Bank of England raises interest rates to 4% in bid to tame inflation](290cf85b-6d95-4c79-af9b-e2a3d79072f6.md) · *markets*
 - [European stocks overtake Wall Street following Democratic sweep](1ca182d6-8d16-4ddb-98fb-cf933b4c3073.md) · *equities*
 - [Democratic landslide raises big questions for US energy policy](bdf4430c-5514-433a-ba04-67b0f9cf0de9.md) · *markets*
 - [German government close to buying half of tank maker KNDS](198d3d9d-b7d4-4c3a-884e-ad7b4e359dfa.md) · *markets*
+- [The AI Shift: What’s the real ROI for AI?](ed9ea00a-cc98-4b12-a300-794dcf1a11cb.md) · *technology*
+- [The onward march of cognitive capitalism](dd91306a-f3cf-43cc-baf2-9a9134fb92c4.md) · *technology*
 - [Battle-tested European drone maker takes step towards €7bn IPO](58106ce0-31ec-4814-b1b4-bba34778e9e7.md) · *markets*
 - [Consultancies show that graduates can actually benefit from the rise of AI](fce32d1c-cff0-4c32-95ed-bdca21e8cda5.md) · *lex*
+- [Crude awakening: how oil has fuelled 150 years of conflict](9c6a400c-2207-4b68-8fda-080f1cc30260.md) · *markets*
 - [French bank Crédit Mutuel Arkéa seeks to recover funds after €100mn hack](3f6ef089-f478-4d00-a080-21a88ffd721b.md) · *markets*
 - [US midterms 2026 Day 3 reaction as it happened: Global stocks tumble as Democratic sweep of Congress sparks AI rout](7c6ceb4f-d7b1-49ec-9047-0e2e4cd2615c.md) · *equities*
 - [‘This time feels different’](58e795a0-af3e-4d49-85b8-d075bde1e358.md) · *alphaville*
+- [AI backlash threatens trillion-dollar data centre boom, say tech leaders](32fd4450-5880-437d-9bd9-df13289ada24.md) · *technology*
 - [Top private equity dealmaker to quit UK for Greece](6f36556a-01e4-4767-b75d-806cee8e2a06.md) · *markets*
 - [So, about that Anthropic IPO . . .](2fbd60ee-060a-4957-b9c5-3b5a0ce88e1a.md) · *alphaville*
 - [Farewell to ‘SI’, an initialism gone before its time](a66657a8-c77a-4e67-b392-10d0904f31b6.md) · *lex*

@@ -1,6 +1,6 @@
 # 2026-11-12
 
-24 articles · [November 2026](../README.md)
+37 articles · [November 2026](../README.md)
 
 - [Can markets find the AI cash?](324ba152-0805-485b-94d5-d16bc904a98f.md) · *technology*
 - [Trump’s fossil fuel drive comes as war prompts energy security worries](9b79e9f6-4805-4299-bf76-1743ac258054.md) · *markets*
@@ -8,8 +8,10 @@
 - [Nvidia shares slide as Jensen Huang resigns as chief executive](a93307a7-e2cd-4abd-bd89-c38832d8c40e.md) · *equities*
 - [State dinners to scrutiny: Nvidia’s Huang falls out of favour in Trump’s Washington](9ca8ba83-5a3c-409e-96d9-abee1323b688.md) · *technology*
 - [Indian shares bounce back as investors seek AI shelter](99a27744-23bd-4cb9-92e4-7712dd658920.md) · *markets*
+- [Chinese carmakers offer lifeline to Europe’s struggling steel industry](5f4e00d0-1ffd-4b3e-a510-d684eab64ac4.md) · *markets*
 - [How Switzerland’s rescue of a Russian bank went spectacularly wrong](8d5aaf6c-e8b6-47ac-a111-a5827fce2175.md) · *equities*
 - [Why are gamers driven to destruction?](b39ab251-3a7e-4b7f-98e9-1ca7b13bf288.md) · *technology*
+- [Gene therapy seeks a cure for its brittle business model](b7676a0b-be46-4401-8143-7979a2d90078.md) · *lex*
 - [Growth investing or gambling?](92eb0eca-aee8-45af-b336-7a9a20da0a64.md) · *equities*
 - [The blue wave should target red tape](af63512c-56ce-4a8b-9a0a-70a6b9c2424e.md) · *markets*
 - [Can anything derail Anthropic’s IPO?](b9ad2b19-4f2a-4f26-89b6-940985a0b9d4.md) · *markets*
@@ -23,6 +25,17 @@
 - [Can green cement decarbonise the data centre building boom?](7f3822b6-b0a1-4fa3-9b9c-fae8ca862afa.md) · *technology*
 - [The AI Shift: How can we create ‘supercooperative AI’?](3c9e005f-aaec-4efc-9d75-5102accfaef8.md) · *technology*
 - [A chicken in every pot and three robotaxis in every garage](a65ba938-5f0c-46db-801b-1a8781930447.md) · *alphaville*
+- [Nvidia as it happened: Jensen Huang resigns as chief executive after affair allegations](b4a0f3d9-f075-47ea-9a85-77cdade9a06f.md) · *technology*
+- [Jensen Huang is gone. Will the AI industry pay the price?](dd9072bd-e8a3-4f8e-9985-550aa80a2fd4.md) · *technology*
+- [Singapore barred Alice Huang for giving police ‘inaccurate information’](fa23a8ad-29bf-4971-aa44-6b25b247c193.md) · *technology*
+- [Jensen jeopardy will disrupt the AI industry](42bfcbcb-7121-492b-8e1d-0aceacd093e2.md) · *technology*
+- [Meet the contenders to succeed Jensen Huang](6f21835f-97a1-4f7a-bbb8-f38609998909.md) · *technology*
+- [Quantum Systems drones grounded by German military after cyber attack](783504cd-aa28-453a-a223-7a34eee86ce8.md) · *technology*
 - [CEO exits from history](b90020cb-a66d-45b5-8456-7fbbc3912aa2.md) · *alphaville*
+- [Nvidia sends a painful message on how to value a CEO](610fc69e-51ae-4f7a-8e48-c2ce42860ff4.md) · *lex*
 - [Electrification is only part of the climate battle](3202f243-287b-466d-953a-664d0143e91a.md) · *markets*
+- [Bonds, inflation and the Fed. Plus, Nvidia in turmoil](4abc107b-a0ba-45eb-9506-69657290bab2.md) · *markets*
+- [Kalshi cuts ties to Donald Trump Jr after Democrats’ midterm sweep](1352ac24-bdd6-4093-9ebd-7b27b6fd29d3.md) · *markets*
+- [Huang’s fall is an indictment of founder mode at Big Tech](83051c3a-cab4-4c66-89fc-ae7149047a25.md) · *technology*
 - [AI boom will lift Nvidia even after Jensen Huang’s exit, investors say](ecb2b4ed-1b61-4c8a-a2e7-a6f9c85a59ff.md) · *equities*
+- [US lawmakers pile pressure on Howard Lutnick as Nvidia scandal widens](190e5eea-7461-4b26-8b69-17a3288e31d4.md) · *technology*

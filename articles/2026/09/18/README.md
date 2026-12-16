@@ -1,13 +1,15 @@
 # 2026-09-18
 
-32 articles · [September 2026](../README.md)
+44 articles · [September 2026](../README.md)
 
+- [Meta in Indian government’s crosshairs](83d10214-e315-4f87-81dd-99d86d5ba73c.md) · *technology*
 - [Yen sinks after Bank of Japan raises rates to highest level since 1995](97a0bed5-0580-4ccc-bd3c-fe9a714259e2.md) · *markets*
 - [OpenAI’s listing delay raises stakes for SoftBank’s $50bn data centre IPO](6c467774-9d91-425e-a901-26db055e37ad.md) · *markets*
 - [OpenAI breached by researchers using Anthropic models](c4aa118e-a258-48bc-b50e-28e453a95db8.md) · *technology*
 - [Reform UK mega-donors stir controversy](59e43f27-aca4-4dd8-a337-31ba502b7ad7.md) · *technology*
 - [Private equity turns to financial engineering to lure insurance billions](9c6fac10-9f3f-4503-9765-b9e29e18c68d.md) · *markets*
 - [Medical AI has a proof problem](34319b00-f874-4119-aa28-8376d81e7190.md) · *technology*
+- [The west must hurry to catch up with Ukraine on AI combat](5b08fae3-51b5-465b-acb5-e842c30ebd0c.md) · *gillian-tett*
 - [The real risk of private credit’s involvement in the pension business](b420f86e-4266-432a-b2a1-cf1cde516463.md) · *markets*
 - [Iran activates land routes to bypass US blockade](f69943f7-b173-444c-a79e-c9396a0380bd.md) · *markets*
 - [How Glencore became entangled in $2bn battle with iron ore trader Radiant](350df9ff-fa41-4984-a1ee-248d8335b213.md) · *markets*
@@ -15,6 +17,7 @@
 - [Europe can attract more stock trading with fewer, better markets](fa36c637-05fd-4669-8784-0ada6f671f39.md) · *markets*
 - [The new credit debacle gripping Wall Street](a117a105-545e-45a9-b4a1-7d03f7b4082b.md) · *markets*
 - [Venezuela nears deal to tap disputed $4bn gold reserve](8f1f3047-372d-425f-bcd6-cfe9d5d4890c.md) · *markets*
+- [NHS executive lobbied data watchdog to rewrite criticism before Palantir deal](63bfdeb2-efb1-4e3a-8c89-a884eb5bd618.md) · *technology*
 - [Joining the dots between big AI](8475dc9b-b2d4-4e10-a6b6-12796b11758a.md) · *alphaville*
 - [The QT endgame at the BoE](901d5aca-e0ab-4728-8a24-6b0e616c5139.md) · *unhedged*
 - [FTAV’s further reading](9937d230-9ce7-4847-814b-cc99fe8ded37.md) · *alphaville*
@@ -22,15 +25,24 @@
 - [FTAV’s Friday charts quiz](3d1234ea-081e-41b3-a2e5-bbd7a81cdb0d.md) · *alphaville*
 - [Why Al Gore welcomes China’s ‘unilateral leadership’ on climate](ff7ca130-d25c-4294-b654-0aa8a79268ab.md) · *markets*
 - [Britons say they’re taking less annual leave. The ONS doesn’t believe them](6584e52f-5a8c-4427-ba39-b401a808850d.md) · *alphaville*
+- [Raspberry Pi founder Eben Upton: ‘I’m an omni-geek’](07acddb2-9a2f-4646-b7dd-2cb4ebe0257d.md) · *technology*
 - [Turkey moves to liquidate funds at centre of ‘Ponzi-like scheme’](3943277e-eaf8-4faf-9f9c-1c05cb2ba992.md) · *equities*
+- [Xi’s edge over Trump on AI](a528adc7-3a8c-4a00-826f-1fdde748efb5.md) · *technology*
 - [Come on Latin America, you owe me one](0649f3dd-e473-4174-ad1d-b01a93923bd3.md) · *equities*
 - [Why Scott Bessent should pay attention to Turkey’s market scandal](d6adb7bb-72b4-47d1-b3bd-11e908d06b60.md) · *equities*
 - [Labour conference set to vote on new AI regulator as cabinet concerns grow](2660e844-6aaa-49a4-ab7a-aafdf6a3d805.md) · *technology*
+- [Former Wells Fargo asset manager Allspring explores $4bn sale](1270032d-25e9-4be0-aa2f-5205b9bedd08.md) · *markets*
 - [Hackers target ships’ satellite links](f73250e7-5759-438c-87b1-9fe1ef5623b1.md) · *technology*
 - [White House attacks Fed official after review of Silicon Valley Bank collapse](98c6db91-44c7-487e-a733-331a58766ba1.md) · *markets*
 - [The merits of friction-maxxing](993a41e7-8bc6-47dd-87c4-88b2ff5afcec.md) · *ft-view*
+- [Court shines a further light on who was at fault in SVB implosion](24dc8ce0-5331-4280-ad85-c2dddcef429d.md) · *markets*
 - [Anthropic and the golden rules of business](e2d2b86f-4f22-477f-9578-75c72683f1e9.md) · *technology*
 - [France calls G7 summit on releasing more oil reserves](31c53c3c-5cc1-4248-98dc-68fc8956e8cc.md) · *markets*
+- [Ex-Apollo executive admits to improperly using company documents](c57e73d1-547d-4f69-addb-6516845fbe6d.md) · *markets*
+- [Gavin Newsom advances AI ‘kill switch’ in response to safety fears](cd4e4514-944b-4919-a245-d8013734b8a0.md) · *technology*
+- [PizzaExpress cooks up sale at up to £500mn valuation](99b7000e-d977-457b-baf3-64f2931b044c.md) · *markets*
+- [British data centre group Nscale files for $35bn US listing](93ba41c5-d777-4733-8738-93a06e8fead1.md) · *markets*
 - [Oracle’s $18bn data centre debt under strain amid local pushback](bd441859-6c94-4874-894f-9362c1703127.md) · *technology*
 - [Startup Nscale’s CEO pay nearly matched the FTSE 100 record, because of course it did](713d23b5-1559-4623-9a29-d40b43ab3da0.md) · *alphaville*
 - [OpenAI expects to burn $280bn by 2030](6011d061-eee3-4193-b3b7-8ee4155f538c.md) · *technology*
+- [Anthropic brings in Accenture for AI safety testing](26e3749b-be69-4cd4-8db1-fa8597fb6fb3.md) · *technology*

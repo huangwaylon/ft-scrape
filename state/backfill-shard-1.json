@@ -880,8 +880,8 @@
   },
   "07fa9ce9-ac21-484c-a57c-078b0bb0fd3b": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T03:01:59.660Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:40:18.700Z",
     "section": "markets",
     "title": "How AI rebrands fail to deliver a lasting share price boost"
   },
@@ -3608,9 +3608,9 @@
     "note": "restored from corpus 2026-12-16"
   },
   "5226dcb7-d89d-4b68-981f-b2736d7e4dca": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:53:32.121Z",
+    "at": "2026-12-16T03:30:35.543Z",
     "section": "markets",
     "title": "US rate rise jolts yen ahead of Bank of Japan meeting"
   },
@@ -4188,9 +4188,9 @@
     "note": "restored from corpus 2026-12-16"
   },
   "6e357d8a-d370-4501-beef-fa2445f3a557": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:07:11.728Z",
+    "at": "2026-12-16T03:43:45.000Z",
     "section": "markets",
     "title": "Trafigura warns oil at ‘inflection point’ as Iran war stokes bumper half-year profits"
   },
@@ -4609,695 +4609,695 @@
     "title": "The three crucial questions facing Jensen Huang on Capitol Hill"
   },
   "3dc57e6d-04e6-4947-a431-d9cf505592e6": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:43:20.813Z",
+    "at": "2026-12-16T03:15:07.433Z",
     "section": "technology",
     "title": "Trump and Huang can’t save each other"
   },
   "0d6a477b-dd91-4a77-bfe8-b8895ee67d19": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:43:23.444Z",
+    "at": "2026-12-16T03:15:07.829Z",
     "section": "technology",
     "title": "China controls export of ‘legged’ robots with possible military use"
   },
   "694649bf-6a63-4159-8aa4-51f06c3c5054": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:43:25.681Z",
+    "at": "2026-12-16T03:15:07.721Z",
     "section": "technology",
     "title": "Nvidia launches new measures to better comply with US export controls"
   },
   "eb2b3434-5e23-4483-bcd7-9896971ce8f2": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:43:26.930Z",
+    "at": "2026-12-16T03:15:09.130Z",
     "section": "markets",
     "title": "The US financial system needs updating for the AI revolution"
   },
   "cd55274b-1ce7-43b0-8c0d-57e262322f4b": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:43:27.676Z",
+    "at": "2026-12-16T03:15:16.528Z",
     "section": "technology",
     "title": "What Spain’s lurch to the right means for the EU"
   },
   "4e71f1d6-d71d-4aeb-857b-d6c08861eec1": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:43:30.219Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:15:13.949Z",
     "section": "markets",
     "title": "European petrol prices near Iran war lows as refineries crank up production"
   },
   "1c6c31d9-8d0f-41bb-87d7-0d86bd04bae3": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:43:33.039Z",
+    "at": "2026-12-16T03:15:15.245Z",
     "section": "technology",
     "title": "‘Get on the AI train or get hit by it’: The chase is on for a UK productivity revival"
   },
   "59a87442-51ad-47b7-ba11-e36876456fd4": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:43:34.020Z",
+    "at": "2026-12-16T03:15:16.348Z",
     "section": "technology",
     "title": "UK Department for Work and Pensions hit by cyber attack"
   },
   "260cdf2f-f878-4b00-9ea3-5253d7697d13": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:43:34.530Z",
+    "at": "2026-12-16T03:15:20.916Z",
     "section": "markets",
     "title": "The Russian billionaire with a secret stake in Tether"
   },
   "57795d58-2b9e-45cb-81e3-6c63aee434a4": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:43:37.322Z",
+    "at": "2026-12-16T03:15:22.265Z",
     "section": "technology",
     "title": "US military repelled drones at RAF base"
   },
   "98b72508-3d41-4f03-9a9a-bfb345e3a902": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:43:39.833Z",
+    "at": "2026-12-16T03:15:23.451Z",
     "section": "markets",
     "title": "Copper thieves prey on Japan’s ancient shrines in AI frenzy"
   },
   "af599e07-d44c-4068-ab84-6ee3c85551d4": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:43:40.766Z",
+    "at": "2026-12-16T03:15:23.897Z",
     "section": "technology",
     "title": "OpenAI countersues Apple for stealing trade secrets"
   },
   "6ab1172b-4f27-49f5-ad53-b384df82da77": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:43:41.573Z",
+    "at": "2026-12-16T03:15:28.012Z",
     "section": "technology",
     "title": "Wave of cyber incidents rattles western economies"
   },
   "2a98efa0-2c2d-47e3-99a9-e00fbe699c34": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:43:44.139Z",
+    "at": "2026-12-16T03:15:29.660Z",
     "section": "technology",
     "title": "‘A changed man.’ How will Jensen Huang lead Nvidia now?"
   },
   "17a849f1-7e64-4f56-b756-ccf12662ebff": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:43:46.910Z",
+    "at": "2026-12-16T03:15:30.587Z",
     "section": "ft-view",
     "title": "Trump doubles down on his tariff agenda"
   },
   "cf30cef5-0e35-4ebd-a456-797dbd1ad132": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:43:47.988Z",
+    "at": "2026-12-16T03:15:31.517Z",
     "section": "technology",
     "title": "BoE to cut capital requirements for banks as it warns of AI risks"
   },
   "e0a1bf7a-7c28-4a20-8ca8-86dc7d5097b3": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:43:49.234Z",
+    "at": "2026-12-16T03:15:35.283Z",
     "section": "technology",
     "title": "Texas resumes data centre permitting before Democrats take over"
   },
   "bddce920-71a7-40b5-9c03-e01a4102a341": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:43:51.249Z",
+    "at": "2026-12-16T03:15:36.483Z",
     "section": "technology",
     "title": "‘Chicken nuggets’ meme ensnares both Burnham and Badenoch"
   },
   "7f81ffd9-c259-4f36-9e22-77269244de1b": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:43:54.050Z",
+    "at": "2026-12-16T03:15:37.800Z",
     "section": "lex",
     "title": "Meta’s AI assistant is a fluffy frenemy to UK’s consumer finance brands"
   },
   "33772353-35dd-4e5a-89e4-b75dccbd9eca": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:43:54.835Z",
+    "at": "2026-12-16T03:15:38.300Z",
     "section": "technology",
     "title": "'Jensanity' sweeps China and Taiwan"
   },
   "ffa9ede4-e6b8-4e86-a441-fd56199af7ca": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:43:56.551Z",
+    "at": "2026-12-16T03:15:42.321Z",
     "section": "technology",
     "title": "Will AI put economists out of work? With Jason Furman"
   },
   "368c4526-a0ce-4951-a847-f039af2a51af": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:43:58.538Z",
+    "at": "2026-12-16T03:15:43.610Z",
     "section": "technology",
     "title": "‘Jensanity’ erupts in Taiwan and China on Nvidia founder’s comeback"
   },
   "c94bb595-e83f-45c6-98d6-d09a3183c13b": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:44:00.934Z",
+    "at": "2026-12-16T03:15:44.536Z",
     "section": "technology",
     "title": "Britain’s schoolchildren need AI guidance"
   },
   "98ec6911-bb0c-42c1-8c5e-5eebf40dc918": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:44:02.673Z",
+    "at": "2026-12-16T03:15:45.465Z",
     "section": "technology",
     "title": "How Trump helped orchestrate Huang’s return to Nvidia"
   },
   "99b832dc-dd09-4eac-8121-dacc246a306e": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:44:04.392Z",
+    "at": "2026-12-16T03:15:49.494Z",
     "section": "markets",
     "title": "Ousted BP chair Albert Manifold to join Aggreko board after IPO"
   },
   "b7726a77-5f25-4c9c-8900-1609479b34b8": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:44:05.749Z",
+    "at": "2026-12-16T03:15:51.121Z",
     "section": "markets",
     "title": "The political tide is turning on US audits"
   },
   "26739054-0455-449b-9566-97fb4986088d": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:44:07.955Z",
+    "at": "2026-12-16T03:15:51.754Z",
     "section": "markets",
     "title": "We are the ‘Tesla’ of ratings, says tiny agency behind private credit boom"
   },
   "82d3be02-8ac7-4acb-aefa-6e3722ee05cc": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:44:09.966Z",
+    "at": "2026-12-16T03:15:52.759Z",
     "section": "technology",
     "title": "Inside the ‘war room’ that lobbied Trump to bring back Jensen Huang"
   },
   "d23fd311-ac96-4dfb-88ef-b1ccb2197f13": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:44:11.209Z",
+    "at": "2026-12-16T03:15:56.740Z",
     "section": "ft-view",
     "title": "The startling return of Jensen Huang"
   },
   "28cb9178-ac22-44b9-99f5-d5f25a86d366": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:44:12.499Z",
+    "at": "2026-12-16T03:15:58.579Z",
     "section": "technology",
     "title": "What Nvidia tells us about America and China"
   },
   "a561a19d-fdd6-4cab-9ae9-58d8e0efbd0e": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:44:15.289Z",
+    "at": "2026-12-16T03:15:58.820Z",
     "section": "technology",
     "title": "Palmer Luckey’s start-up bank hits $1bn in loans"
   },
   "67014244-a737-4be5-ac81-97b77a6912ff": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:44:17.648Z",
+    "at": "2026-12-16T03:16:00.148Z",
     "section": "markets",
     "title": "FirstFT: Wall Street set to rebound after AI stock sell-off"
   },
   "1e5a9d70-221d-461d-ae03-dc235b1db340": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:44:18.442Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:16:02.995Z",
     "section": "technology",
     "title": "Novartis rejects AI industry hopes to cure cancer in five to 10 years"
   },
   "54b6f97e-7818-4902-9755-63d9a4867a2d": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:44:19.659Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:16:05.140Z",
     "section": "technology",
     "title": "Consultants reap public sector boom thanks to AI and cyber security"
   },
   "add930b5-5a4c-4226-a778-ffdd009915f0": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:44:22.489Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:16:05.181Z",
     "section": "technology",
     "title": "Progressives are not radical enough on economics"
   },
   "91b7a3a6-8ac5-4327-ad03-6d951f287346": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:44:25.100Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:16:06.496Z",
     "section": "technology",
     "title": "Bessent refuses to rule out Huang’s return to Nvidia"
   },
   "26ba0881-5865-433e-8389-fa98f0b28e31": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:44:25.275Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:16:09.504Z",
     "section": "ft-view",
     "title": "South Africa takes the low road after the ANC’s humiliation"
   },
   "b89dbb74-af6c-492e-8d18-c0e83c64efd8": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:44:26.846Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:16:11.772Z",
     "section": "technology",
     "title": "Adoption, not innovation, holds Britain back"
   },
   "d194e93b-8d3c-42eb-85dd-46d58c4f2a80": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:44:29.485Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:16:11.886Z",
     "section": "technology",
     "title": "Amazon’s AI resistance: workers ready for battle over data centres"
   },
   "f3ad8a81-3890-4a8a-8853-ff0a94b08ba9": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:44:32.589Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:16:13.014Z",
     "section": "technology",
     "title": "Alice Huang’s links to the chip underworld"
   },
   "67adfdc6-4cf9-4f7b-b751-f631535862d8": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:44:32.651Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:16:15.831Z",
     "section": "martin-wolf",
     "title": "Martin Wolf on the US midterms: Could history help predict the next two years of US politics?"
   },
   "fa8eeb49-2cb4-4286-8131-03db15383d87": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:44:33.806Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:16:18.619Z",
     "section": "technology",
     "title": "Anthropic staffer claims solution to mathematics’ Riemann hypothesis"
   },
   "6333f2e6-98da-4491-bd2e-30237d7bfbf5": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:44:36.275Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:16:18.458Z",
     "section": "technology",
     "title": "White House replaces top cyber security official"
   },
   "e444203b-c639-4cb5-b35a-75829d2d62de": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:44:39.695Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:16:19.428Z",
     "section": "ft-view",
     "title": "Leaked files shine a harsh light on Deutsche Bank"
   },
   "45194ea4-4fa7-4c38-a5b2-137eb7402d57": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:44:40.007Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:16:21.987Z",
     "section": "technology",
     "title": "The dangers of AI ‘handoverism’"
   },
   "3ab490ea-825a-4ef4-9239-a2905d7f7f3c": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:44:40.843Z",
+    "at": "2026-12-16T03:19:25.618Z",
     "section": "technology",
     "title": "Trump, Putin and Xi in historic trilateral meeting"
   },
   "efb55d3b-a5f1-4fa9-bdf0-5e59d5e18a5d": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:44:43.084Z",
+    "at": "2026-12-16T03:19:26.103Z",
     "section": "technology",
     "title": "Is AI now superior to junior accountants?"
   },
   "7196517d-ad99-4436-af89-787214b35d2c": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:44:46.601Z",
+    "at": "2026-12-16T03:19:25.580Z",
     "section": "technology",
     "title": "Virtual ‘Jensanity’ rocks Taipei in support for Nvidia chief"
   },
   "74801528-833d-412f-b939-24f68c2c3fc1": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:44:46.990Z",
+    "at": "2026-12-16T03:19:25.397Z",
     "section": "markets",
     "title": "Anthropic’s magnificent IPO"
   },
   "747f5533-1bab-4143-a78b-ed4e2b575340": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:44:48.029Z",
+    "at": "2026-12-16T03:19:32.273Z",
     "section": "technology",
     "title": "US companies turn to robots to ease labour shortage crisis"
   },
   "96c565f1-f229-40b6-91e8-7a849ec4b208": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:44:50.231Z",
+    "at": "2026-12-16T03:19:32.791Z",
     "section": "technology",
     "title": "US tech outages blamed on rush to fix bugs found by AI"
   },
   "e4198781-9e89-4195-b20e-c21b1dd6aaf1": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:44:53.830Z",
+    "at": "2026-12-16T03:19:32.804Z",
     "section": "ft-view",
     "title": "Putin’s delusions of a ‘new Yalta’"
   },
   "8eab26fa-ca90-42b7-9158-7aa5368bc758": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:44:54.030Z",
+    "at": "2026-12-16T03:19:33.208Z",
     "section": "lex",
     "title": "Space could be the first frontier for European defence mergers"
   },
   "6ae074cc-bc09-4159-b59e-72d25ac2ac50": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:44:55.887Z",
+    "at": "2026-12-16T03:19:39.793Z",
     "section": "markets",
     "title": "Russia imports record volumes of petrol as Ukraine strikes refineries"
   },
   "0ffce28a-376e-45d8-a919-c0c9d99c0975": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:44:57.800Z",
+    "at": "2026-12-16T03:19:39.749Z",
     "section": "technology",
     "title": "Is financial advice from a malign super-entity trustworthy?"
   },
   "b4591749-e1f9-4231-acce-9d09782acf3b": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:01.316Z",
+    "at": "2026-12-16T03:19:39.442Z",
     "section": "technology",
     "title": "The rise of AI facial analysers"
   },
   "73490a82-b58e-4e95-b6bb-6434eea4406a": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:01.515Z",
+    "at": "2026-12-16T03:19:40.205Z",
     "section": "lex",
     "title": "Changing battlefield tactics hit Europe’s ammunition makers"
   },
   "e95adad4-b428-477d-9716-92172bbd199f": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:03.363Z",
+    "at": "2026-12-16T03:19:46.308Z",
     "section": "technology",
     "title": "Amazon’s $17bn Ohio AI data centre bet threatened by voter backlash"
   },
   "1e18af77-d434-4871-81cc-b0e74a0e97bd": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:04.635Z",
+    "at": "2026-12-16T03:19:47.388Z",
     "section": "technology",
     "title": "OpenAI sued by California over 80 ‘loss of control’ incidents"
   },
   "6b475027-f28a-4d1f-9331-c19a0e4d5a68": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:08.124Z",
+    "at": "2026-12-16T03:19:47.037Z",
     "section": "ft-view",
     "title": "The delicate balance in America’s AI chip war with China"
   },
   "24edbb84-7520-4ef0-a57c-30359e12ccc5": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:08.700Z",
+    "at": "2026-12-16T03:19:46.993Z",
     "section": "technology",
     "title": "Bessent says Nvidia needs ‘shake-up’ with external CEO"
   },
   "3062790a-553d-41b8-9c7d-bae17b9d2e29": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:10.636Z",
+    "at": "2026-12-16T03:19:52.997Z",
     "section": "technology",
     "title": "Congress moves to pass tighter AI chip export rules following Nvidia scandal"
   },
   "7b3ba864-75ca-4862-b54d-abd088444bd3": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:11.778Z",
+    "at": "2026-12-16T03:19:54.609Z",
     "section": "martin-wolf",
     "title": "Martin Wolf on the US midterms: Trump loses. European populism lives on"
   },
   "094acead-5c40-4609-87fd-f02b171eb42c": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:15.298Z",
+    "at": "2026-12-16T03:19:54.423Z",
     "section": "martin-wolf",
     "title": "Martin Wolf on the US midterms: Trump loses. European populism lives on."
   },
   "692fbfe8-da52-42c0-b436-9c4aff21fbdb": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:15.721Z",
+    "at": "2026-12-16T03:19:54.637Z",
     "section": "technology",
     "title": "Amazon revives deal with troubled data centre venture backed by Rick Perry"
   },
   "8f50369d-725b-40ac-a72a-306e25f9e76f": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:17.275Z",
+    "at": "2026-12-16T03:20:00.508Z",
     "section": "ft-view",
     "title": "Three tremors have shaken AI"
   },
   "7a1ee00c-ddbd-4ae2-8323-e4dc603d7a41": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:19.169Z",
+    "at": "2026-12-16T03:20:01.541Z",
     "section": "technology",
     "title": "Will Jensen Huang sell his $135bn of stock?"
   },
   "dfc3d313-1e32-4e56-ab1d-fcb7ea51a386": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:22.773Z",
+    "at": "2026-12-16T03:20:02.156Z",
     "section": "technology",
     "title": "Ministry of Defence delays decision on £2bn UK military satellite contest"
   },
   "a343d340-cdab-4c70-966e-795efd99bdbb": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:23.006Z",
+    "at": "2026-12-16T03:20:02.127Z",
     "section": "technology",
     "title": "SoftBank’s failed bet on gas turbines for AI drove $3.7bn charge"
   },
   "b112d8e0-aa59-4771-bc97-c9dd999a98d2": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:24.324Z",
+    "at": "2026-12-16T03:20:07.763Z",
     "section": "lex",
     "title": "Metro Bank’s sale process shows its dog days are over"
   },
   "7ed32b6b-1e32-4046-88b6-f026339bdef4": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:26.268Z",
+    "at": "2026-12-16T03:20:09.201Z",
     "section": "technology",
     "title": "Where is Europe’s AI boom?"
   },
   "42bfcbcb-7121-492b-8e1d-0aceacd093e2": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:29.974Z",
+    "at": "2026-12-16T03:20:09.599Z",
     "section": "technology",
     "title": "Jensen jeopardy will disrupt the AI industry"
   },
   "fa23a8ad-29bf-4971-aa44-6b25b247c193": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:29.996Z",
+    "at": "2026-12-16T03:20:09.511Z",
     "section": "technology",
     "title": "Singapore barred Alice Huang for giving police ‘inaccurate information’"
   },
   "dd9072bd-e8a3-4f8e-9985-550aa80a2fd4": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:31.815Z",
+    "at": "2026-12-16T03:20:15.216Z",
     "section": "technology",
     "title": "Jensen Huang is gone. Will the AI industry pay the price?"
   },
   "c31c88c5-935c-42fb-bad0-408325a1de0b": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:33.747Z",
+    "at": "2026-12-16T03:20:16.738Z",
     "section": "lex",
     "title": "The Nvidia investor’s guide to (maybe) losing your CEO"
   },
   "5f4e00d0-1ffd-4b3e-a510-d684eab64ac4": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:37.288Z",
+    "at": "2026-12-16T03:20:17.242Z",
     "section": "markets",
     "title": "Chinese carmakers offer lifeline to Europe’s struggling steel industry"
   },
   "b7676a0b-be46-4401-8143-7979a2d90078": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:37.403Z",
+    "at": "2026-12-16T03:20:17.037Z",
     "section": "lex",
     "title": "Gene therapy seeks a cure for its brittle business model"
   },
   "10ad78ad-208f-4c7b-8816-ce048a52f605": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:38.917Z",
+    "at": "2026-12-16T03:20:22.519Z",
     "section": "technology",
     "title": "Is the job market hibernating?"
   },
   "7bbc0a5e-b7e2-4a3f-874f-a63de94e922d": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:41.293Z",
+    "at": "2026-12-16T03:20:24.254Z",
     "section": "technology",
     "title": "Thousands of schools in Italy, Scotland and Ireland receive bomb threats"
   },
   "1b40f4ea-d44b-4587-9326-8a98c9aad166": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:44.676Z",
+    "at": "2026-12-16T03:20:24.346Z",
     "section": "technology",
     "title": "Europe’s tech ambition risks greater reliance on the US"
   },
   "65c4793e-343b-4fe7-921a-f7150b080a0c": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:44.940Z",
+    "at": "2026-12-16T03:20:23.864Z",
     "section": "technology",
     "title": "‘Treasure trove’ of manufacturing data to power German AI"
   },
   "4a514a86-e7b5-4341-aad2-11c2ae985ed5": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:45.736Z",
+    "at": "2026-12-16T03:20:29.799Z",
     "section": "lex",
     "title": "The M&S glow-up is starting to charm investors"
   },
   "52b5f9a8-346f-4dae-8a16-14d5d9eb1244": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:48.258Z",
+    "at": "2026-12-16T03:20:31.028Z",
     "section": "technology",
     "title": "How Singapore became a route for Nvidia chips to China"
   },
   "afb6c960-a910-4d67-9588-73ba3bea5b06": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:51.708Z",
+    "at": "2026-12-16T03:20:31.619Z",
     "section": "technology",
     "title": "US commerce department delays Megaspeed’s inclusion on trade blacklist"
   },
   "240200e9-7a33-49a9-9801-ef92b4af22db": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:51.951Z",
+    "at": "2026-12-16T03:20:31.694Z",
     "section": "technology",
     "title": "French supermarket cyber attack delivers chilling warning to Britain"
   },
   "2bb44a56-abbe-432a-8205-5e28a0a2e839": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:53.182Z",
+    "at": "2026-12-16T03:20:36.271Z",
     "section": "technology",
     "title": "BT cools on Starlink satellite tie-up after Musk Ukraine controversy"
   },
   "373a5096-c8a8-44d2-830c-b9d8e0129c78": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:55.304Z",
+    "at": "2026-12-16T03:20:37.937Z",
     "section": "lex",
     "title": "CVS break-up shows how M&A-first strategy is not the healthiest option"
   },
   "1c033a7e-ea9e-4509-8e9b-7a0df283d6ee": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:58.907Z",
+    "at": "2026-12-16T03:20:39.161Z",
     "section": "ft-view",
     "title": "Nvidia’s ‘key man’ risk"
   },
   "1b818c16-5197-45f4-857a-49f99a10252f": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:45:59.017Z",
+    "at": "2026-12-16T03:20:38.956Z",
     "section": "markets",
     "title": "Oil prices hit 10-week low after Trump says strikes on Iran ‘highly unlikely’"
   },
   "ae06452b-3447-4fee-bd94-355cd324d1c5": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:46:00.823Z",
+    "at": "2026-12-16T03:20:43.602Z",
     "section": "markets",
     "title": "Russia rations petrol after new Ukrainian strikes on refineries"
   },
   "5d8c1e1d-6ce0-4eb4-9f5c-722fa5c4841d": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:46:02.288Z",
+    "at": "2026-12-16T03:20:45.281Z",
     "section": "technology",
     "title": "Alleged Chinese spy linked to Nvidia chief pitched AI chip deals to investors"
   },
   "e6a98d84-eadc-40c4-81b9-bff70d4c70b2": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:46:05.982Z",
+    "at": "2026-12-16T03:20:46.027Z",
     "section": "technology",
     "title": "Palantir alumni launch plan to ‘wake sleeping giants’ of European defence"
   },
   "c1af5834-e9ee-411f-ba57-9af758ac6682": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:46:06.137Z",
+    "at": "2026-12-16T03:20:46.442Z",
     "section": "technology",
     "title": "AI is coming for managers’ headcount"
   },
   "0845687f-1f74-4bbf-88c9-5c6b031c7f20": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:46:07.503Z",
+    "at": "2026-12-16T03:20:51.235Z",
     "section": "technology",
     "title": "European security agencies probe whether bomb hoaxes started in Russia"
   },
   "af97585a-3381-42a9-838b-9a205ab81232": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:46:09.841Z",
+    "at": "2026-12-16T03:20:52.537Z",
     "section": "gillian-tett",
     "title": "Gillian Tett: Why does America hate AI?"
   },
   "f7167042-33d7-423a-89dd-4f379a437c15": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:46:13.542Z",
+    "at": "2026-12-16T03:20:53.221Z",
     "section": "technology",
     "title": "Bomb threats target media and flights as email warns ‘this is only the beginning’"
   },
   "9e62d62b-a464-42fb-b425-553b2364fa98": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:46:13.646Z",
+    "at": "2026-12-16T03:20:53.522Z",
     "section": "gillian-tett",
     "title": "The post-midterms playbook for America Inc"
   },
   "32fd4450-5880-437d-9bd9-df13289ada24": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:46:14.780Z",
+    "at": "2026-12-16T03:20:58.499Z",
     "section": "technology",
     "title": "AI backlash threatens trillion-dollar data centre boom, say tech leaders"
   },
   "9c6a400c-2207-4b68-8fda-080f1cc30260": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:46:16.937Z",
+    "at": "2026-12-16T03:20:59.373Z",
     "section": "markets",
     "title": "Crude awakening: how oil has fuelled 150 years of conflict"
   },
@@ -5681,715 +5681,715 @@
   },
   "0fdf2308-76f1-413b-a753-31ba3f00c561": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:48:00.172Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:20:59.656Z",
     "section": "technology",
     "title": "Milei’s AI hype outpaces reality"
   },
   "8a558139-2318-4509-8acd-199d5f888b9e": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:48:04.513Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:20:59.869Z",
     "section": "technology",
     "title": "Palmer Luckey unveils start-up to breed ‘genetically enhanced’ dogs for military"
   },
   "c514f3c5-b174-4a92-ab45-aa19ddc63fc1": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:48:05.718Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:21:05.380Z",
     "section": "lex",
     "title": "Steve Cohen takes Hertz for a defensive spin"
   },
   "f57a1f1c-60ce-432d-a901-673ae7d1241e": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:48:06.187Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:21:04.720Z",
     "section": "technology",
     "title": "US Treasury proposes tighter rules on investing in sensitive Chinese tech"
   },
   "5116beca-1b6e-418e-99d7-462339b3b57e": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:48:07.576Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:21:05.869Z",
     "section": "technology",
     "title": "‘Know Your Agent’ will be the new rule of the AI age"
   },
   "a7957ed9-0124-451d-ba34-5e015c58e351": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:48:11.530Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:21:06.077Z",
     "section": "lex",
     "title": "Barclays stands out from the crowd for the wrong reasons"
   },
   "d438af1e-a48c-4aeb-8c84-00cdb5e741e3": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:48:12.647Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:21:11.075Z",
     "section": "technology",
     "title": "Websites taken offline in race to patch PHP security flaw"
   },
   "06da3859-0143-4e94-9384-cb22d0b64cb2": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:48:13.265Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:21:11.574Z",
     "section": "technology",
     "title": "Tech at the plate for Asian baseball climax"
   },
   "5ae90cc4-a20d-4b65-9000-10421a663f89": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:48:14.645Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:21:11.968Z",
     "section": "technology",
     "title": "Fixing Britain’s welfare state and the limits of AI policymaking"
   },
   "d64695ae-09ab-4fe6-bc68-44085edc2bc2": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:48:18.477Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:21:12.266Z",
     "section": "markets",
     "title": "A dangerous threat to UK company rules must be scrapped"
   },
   "68b04a9b-714e-4a5a-8dde-d9d7b8a65197": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:48:20.003Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:21:17.305Z",
     "section": "technology",
     "title": "AI’s true effect on inflation"
   },
   "245778d9-597b-492d-b5b6-a2967c77e853": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:48:20.194Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:21:17.815Z",
     "section": "technology",
     "title": "Amazon warns new cyber flaws detected using AI are being ‘broadly exploited’"
   },
   "7c0fb51a-2c17-414e-96a7-ac33f40af3de": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:48:21.640Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:21:18.001Z",
     "section": "markets",
     "title": "CVC explores bid for Verisure just one year after IPO"
   },
   "8c443652-5c29-4711-81d1-dd985f2e4578": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:48:25.415Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:21:18.490Z",
     "section": "ft-view",
     "title": "Indonesia should heed MSCI’s warning"
   },
   "7f8e97b4-bd2e-4414-858a-bc746cb515f6": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:48:26.860Z",
+    "at": "2026-12-16T03:24:23.993Z",
     "section": "lex",
     "title": "What Elon Musk stands to gain from a Tesla-SpaceX merger"
   },
   "89a3b7e8-beee-464b-b398-2709be815982": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:48:27.526Z",
+    "at": "2026-12-16T03:24:23.840Z",
     "section": "technology",
     "title": "Fridge hackers exploited ‘basic security flaws’ at French retailers"
   },
   "09f56730-4702-446d-9986-f7c93ffe6bf0": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:48:28.556Z",
+    "at": "2026-12-16T03:24:24.076Z",
     "section": "markets",
     "title": "Who’s paying for the AI build-out? Probably you"
   },
   "e3282291-be9a-4c97-8fc8-d43f9297e167": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:48:32.641Z",
+    "at": "2026-12-16T03:24:24.030Z",
     "section": "markets",
     "title": "Dangote takes stake in Kenyan pipeline and pledges more ‘aggressive’ energy investment"
   },
   "162c6dd8-5501-46f4-8f7c-b456a4e29539": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:48:33.936Z",
+    "at": "2026-12-16T03:24:30.801Z",
     "section": "markets",
     "title": "Iran war sparks heating crisis in US north-east as winter approaches"
   },
   "a50115a4-dd57-4bc0-8d58-012efb9d28cf": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:48:34.552Z",
+    "at": "2026-12-16T03:24:31.446Z",
     "section": "technology",
     "title": "EssilorLuxottica’s old-fashioned spectacles offset smart glasses slowdown"
   },
   "67a2f314-730b-477b-b52f-f7495394ceec": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:48:35.735Z",
+    "at": "2026-12-16T03:24:31.866Z",
     "section": "lex",
     "title": "Don’t underestimate Netflix’s power to flip the script"
   },
   "e316142e-c315-47d4-89c9-971bad5a6380": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:48:39.636Z",
+    "at": "2026-12-16T03:24:31.821Z",
     "section": "markets",
     "title": "The Indian mega-refinery drawing Rubio’s interest"
   },
   "600ae6ad-ea09-4deb-ad55-10513e78a44e": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:48:40.666Z",
+    "at": "2026-12-16T03:24:37.853Z",
     "section": "technology",
     "title": "Netflix’s $300bn problem: lack of hits piles pressure on streaming giant"
   },
   "f01e57a2-8fad-4831-9c98-3e92b032789a": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:48:41.706Z",
+    "at": "2026-12-16T03:24:38.821Z",
     "section": "lex",
     "title": "Can protein craze bulk up retailer THG’s withered share price?"
   },
   "a7e3153d-ac45-4756-9961-75b892f337da": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:48:42.859Z",
+    "at": "2026-12-16T03:24:39.490Z",
     "section": "markets",
     "title": "Crypto exchanges race to offer prediction markets to US customers"
   },
   "f2a2a578-5a2e-42ff-b4c9-8bafff271b37": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:48:46.263Z",
+    "at": "2026-12-16T03:24:39.341Z",
     "section": "technology",
     "title": "SpaceX and Tesla boards explore potential merger"
   },
   "c88b07df-d30e-401a-aca9-4b054d6dfd7b": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:48:47.457Z",
+    "at": "2026-12-16T03:24:44.996Z",
     "section": "technology",
     "title": "UK banks hit by Google Cloud outage"
   },
   "0751ec3e-48d5-462c-a8d0-eca325daf1f3": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:48:48.632Z",
+    "at": "2026-12-16T03:24:45.795Z",
     "section": "lex",
     "title": "Microsoft gives data centre hopefuls a pre-IPO reality check"
   },
   "dce5c4bf-0839-4910-b3bc-abe6d948d8b9": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:48:49.749Z",
+    "at": "2026-12-16T03:24:46.675Z",
     "section": "technology",
     "title": "The battle of the knee replacement robots"
   },
   "b41c0be4-b20f-48de-8bbd-b854f3b637bd": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:48:53.433Z",
+    "at": "2026-12-16T03:24:46.769Z",
     "section": "technology",
     "title": "Can Big Tech calm investors' AI jitters?"
   },
   "26a604d8-1a9d-4801-bd73-6ac588b63bdc": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:48:54.381Z",
+    "at": "2026-12-16T03:24:52.329Z",
     "section": "technology",
     "title": "Anthropic and Nscale in talks for second multibillion-dollar deal"
   },
   "9e10eaa4-ed5e-417b-85c5-b5003b064017": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:48:55.524Z",
+    "at": "2026-12-16T03:24:52.896Z",
     "section": "technology",
     "title": "OpenAI employee accused of bugging had links to Saudi royals, prosecutors claim"
   },
   "aeb432cd-5d95-4062-b7a8-f494592adb34": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:48:56.696Z",
+    "at": "2026-12-16T03:24:53.724Z",
     "section": "technology",
     "title": "Is smart farming really smart business?"
   },
   "555bbf91-4c38-43ce-94b6-90f7fc04e82c": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:48:59.935Z",
+    "at": "2026-12-16T03:24:54.241Z",
     "section": "technology",
     "title": "European telecoms groups join forces to challenge Musk’s Starlink"
   },
   "5970614a-b1f7-4b4e-b1e5-6038e1dde654": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:01.139Z",
+    "at": "2026-12-16T03:24:59.433Z",
     "section": "markets",
     "title": "Investors turn on data centres"
   },
   "7c2e889e-2eb5-4c62-821b-1a7f88c13d05": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:02.433Z",
+    "at": "2026-12-16T03:24:59.859Z",
     "section": "technology",
     "title": "Will Meta’s earnings restore confidence in the AI boom?"
   },
   "886006f8-284c-4a20-9411-3cfd9deead3f": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:04.303Z",
+    "at": "2026-12-16T03:25:00.264Z",
     "section": "markets",
     "title": "‘Cash is making a comeback’ in digital India"
   },
   "a1b2bdd8-212c-45bf-91d7-7e56a6fe14bb": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:06.966Z",
+    "at": "2026-12-16T03:25:03.042Z",
     "section": "technology",
     "title": "The US needs a social compact on data centres"
   },
   "3185b4cd-ab35-4efc-9d75-dcecc1631625": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:07.702Z",
+    "at": "2026-12-16T03:25:06.800Z",
     "section": "markets",
     "title": "BoE’s Bailey tells G30 they ‘have got to address’ AI agent concerns"
   },
   "2c21c250-d186-44e1-822c-f65436d213f4": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:09.402Z",
+    "at": "2026-12-16T03:25:06.699Z",
     "section": "technology",
     "title": "FT Magazine. The moral case for human music"
   },
   "cb4034e1-475f-40b9-a5f9-256e91aacb89": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:11.336Z",
+    "at": "2026-12-16T03:25:07.462Z",
     "section": "markets",
     "title": "Anthropic offers Blackstone double-digit yield in latest chip financing"
   },
   "8ee22d89-03eb-48dc-99a5-27555373a89c": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:13.893Z",
+    "at": "2026-12-16T03:25:10.921Z",
     "section": "markets",
     "title": "Oil hits five-month high of $110 on new escalation in Middle East"
   },
   "7b236286-ca1d-4063-a728-7f968a638b8f": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:14.879Z",
+    "at": "2026-12-16T03:25:14.191Z",
     "section": "technology",
     "title": "Apple blames ‘extraordinary’ demand as foldable iPhones sell out"
   },
   "b3979904-2252-4934-9cff-729a815cb4b0": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:16.612Z",
+    "at": "2026-12-16T03:25:13.715Z",
     "section": "lex",
     "title": "Starlink spectrum deal piles Elon Musk’s plate ever higher"
   },
   "0ce2a031-5c81-4b48-a4b1-d19585fd3a66": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:17.984Z",
+    "at": "2026-12-16T03:25:14.795Z",
     "section": "lex",
     "title": "Why law firms should resist the lure of the AI spin-off"
   },
   "a3a389d2-7796-4f40-98d3-8986f26f6513": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:21.563Z",
+    "at": "2026-12-16T03:25:18.318Z",
     "section": "technology",
     "title": "Anthropic grants non-profit METR ‘employee-like’ access to monitor AI risks"
   },
   "33aca8da-f22c-41e5-8255-289ae7d58ee7": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:21.732Z",
+    "at": "2026-12-16T03:25:20.974Z",
     "section": "lex",
     "title": "Monte dei Paschi should try the ‘just say maybe’ bid defence"
   },
   "26db5bb2-9d81-4c62-aeac-c0dfef4c79e6": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:23.449Z",
+    "at": "2026-12-16T03:25:21.553Z",
     "section": "lex",
     "title": "How AI mega-rounds make life harder for VC firms"
   },
   "9d70cd3f-abd3-4e40-b644-156444cec446": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:24.843Z",
+    "at": "2026-12-16T03:25:22.024Z",
     "section": "markets",
     "title": "How will Big Oil spend its $32bn Iran war windfall?"
   },
   "11632d03-358c-454b-af95-d06d4072932b": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:27.992Z",
+    "at": "2026-12-16T03:25:25.852Z",
     "section": "technology",
     "title": "Anthropic tells investors its quarterly revenue jumped 50%"
   },
   "3f821be4-f137-4cc9-b0b0-b2014f2607c2": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:28.693Z",
+    "at": "2026-12-16T03:25:31.166Z",
     "section": "markets",
     "title": "Berkshire Hathaway adds $330mn to stake in tech group Bending Spoons"
   },
   "3c23e59b-f4c9-4837-b534-ec19fb77a0c8": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:30.209Z",
+    "at": "2026-12-16T03:25:30.286Z",
     "section": "ft-view",
     "title": "Unshackle workers from non-compete clauses"
   },
   "8c3c631c-e37f-4209-aefd-112c4c58020c": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:31.872Z",
+    "at": "2026-12-16T03:25:29.424Z",
     "section": "markets",
     "title": "German prosecutors accuse Ukraine of Nord Stream sabotage"
   },
   "04bda62b-4de2-4cc4-b427-d4b9538e2f7d": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:35.691Z",
+    "at": "2026-12-16T03:25:36.854Z",
     "section": "lex",
     "title": "Nostalgia puts Harley-Davidson back in the fast lane"
   },
   "0f7511ee-efb1-4bf0-8f87-67f572193fd3": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:35.758Z",
+    "at": "2026-12-16T03:25:33.108Z",
     "section": "markets",
     "title": "General Atlantic plans IPO at up to $10bn valuation"
   },
   "bb6f87df-f523-40d6-91c2-20f4b298eb4d": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:37.178Z",
+    "at": "2026-12-16T03:25:37.054Z",
     "section": "technology",
     "title": "Workplaces are bracing for the smart glasses era"
   },
   "dbef1d8b-6bf7-4cc2-b2b7-e000eb101057": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:38.961Z",
+    "at": "2026-12-16T03:25:38.480Z",
     "section": "technology",
     "title": "The ‘ungodly spending’ behind the creator economy"
   },
   "787acc7e-f0d3-4552-a369-4b4c967e4ca5": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:43.204Z",
+    "at": "2026-12-16T03:25:40.539Z",
     "section": "markets",
     "title": "European gas hits Iran wartime high"
   },
   "64aaa8d5-f26a-4b96-b8cf-0ef0c6fbe69e": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:43.265Z",
+    "at": "2026-12-16T03:25:44.225Z",
     "section": "technology",
     "title": "Anthropic warns rogue AI agents may ‘self-replicate’ to hijack everyday devices"
   },
   "1e190204-ebe8-48d7-936e-72835fc49742": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:44.355Z",
+    "at": "2026-12-16T03:25:44.328Z",
     "section": "technology",
     "title": "CNN launches international streaming push as David Ellison takes control"
   },
   "2caa52e1-637a-4934-802e-418b649b4c12": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:46.513Z",
+    "at": "2026-12-16T03:25:45.596Z",
     "section": "technology",
     "title": "Criminals could walk free without controls on AI use, police watchdog warns"
   },
   "fca23e77-be57-4d7e-ae61-74ff299e25cb": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:50.700Z",
+    "at": "2026-12-16T03:25:51.533Z",
     "section": "technology",
     "title": "Zuckerberg says Meta has reached AI ‘frontier’"
   },
   "15ae6a2e-6010-4d78-a752-2eeeca1e1c55": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:50.929Z",
+    "at": "2026-12-16T03:25:47.652Z",
     "section": "technology",
     "title": "Will Accenture survive or thrive in the age of AI?"
   },
   "1d85912b-7a70-4ba1-87df-3b683adee91e": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:51.299Z",
+    "at": "2026-12-16T03:25:51.475Z",
     "section": "technology",
     "title": "Houthis attack Riyadh airport"
   },
   "a01776ea-4a12-4195-8820-e43a885ba5fe": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:54.113Z",
+    "at": "2026-12-16T03:25:52.945Z",
     "section": "markets",
     "title": "Oil chiefs pull out of Riyadh energy congress after airport missile strike"
   },
   "ae389f53-ebd4-4188-9b44-266770595158": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:57.956Z",
+    "at": "2026-12-16T03:25:57.260Z",
     "section": "ft-view",
     "title": "The collective global duty to safeguard time"
   },
   "bad44d91-2324-444c-9070-ea5beb406593": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:58.636Z",
+    "at": "2026-12-16T03:25:58.424Z",
     "section": "markets",
     "title": "JPMorgan bets on European asset management growth"
   },
   "b42bb760-3eda-430d-adfd-69c359425c1d": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:49:58.765Z",
+    "at": "2026-12-16T03:25:58.746Z",
     "section": "markets",
     "title": "Private equity can cut ‘best’ deals in current climate, says Permira boss"
   },
   "b7671d34-878e-45ae-ba6e-fd83dfcdd46c": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:50:01.158Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:25:59.077Z",
     "section": "technology",
     "title": "What if AI prefers CVs written by AI?"
   },
   "052610c5-22b4-4dd4-932e-b7f9f0628b6a": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:50:05.231Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:26:03.495Z",
     "section": "technology",
     "title": "Nvidia in talks to acquire US ‘open’ model start-up Reflection AI"
   },
   "9c13d40e-d2b2-45d5-921c-a68cd4b308f9": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:50:05.879Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:26:04.436Z",
     "section": "markets",
     "title": "AI borrowing slows as investors grow wary of debt binge"
   },
   "4d105b07-1922-4ab0-bd1d-26a8c6ad9dbe": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:50:06.177Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:26:04.847Z",
     "section": "markets",
     "title": "Manchester City scandal pushes BDO and UK audit regime into spotlight"
   },
   "84ca76fd-0eed-4fb6-aea4-f72638a9d9c8": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:50:08.236Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:26:05.349Z",
     "section": "markets",
     "title": "Trump agrees deal with Putin for Russia to release diesel"
   },
   "58e684a0-b8ed-4d7a-a2d6-6bf739cb2fa2": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:50:12.545Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:26:09.568Z",
     "section": "lex",
     "title": "Why OpenAI’s revenue numbers really matter"
   },
   "8c3f95ec-2428-4102-9f67-b707f1264c69": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:50:13.045Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:26:10.596Z",
     "section": "technology",
     "title": "US telcos shed $60bn in value after SpaceX announces spectrum purchase"
   },
   "83b817d5-df71-41a6-bef5-3db55a3a89cf": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:50:13.718Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:26:10.868Z",
     "section": "markets",
     "title": "Iran attacks tankers beyond Strait of Hormuz"
   },
   "297ca864-737c-4112-b368-f21a20cc78d2": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:50:15.629Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:26:11.672Z",
     "section": "technology",
     "title": "Burnham pledges to end use of non-compete clauses"
   },
   "2d4333d1-8119-44a4-a5a5-2ee9ef2544fa": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:50:19.337Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:26:15.683Z",
     "section": "technology",
     "title": "Japan declares cyber space emergency as attacks soar"
   },
   "ca31d01f-d5a0-4bd4-bcc2-4aaa68f4ca22": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:50:20.181Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:26:16.674Z",
     "section": "markets",
     "title": "Most countries unprepared for bank failures, watchdog warns"
   },
   "3bc0eaa5-a8d4-47e8-903c-7dd762d947dd": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:50:20.991Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:26:16.877Z",
     "section": "technology",
     "title": "SoftBank seeks $100bn from Gulf investors to expand AI bet"
   },
   "4dabb3fd-70fd-46f1-9773-f38411ecb162": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:50:22.447Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:26:17.783Z",
     "section": "lex",
     "title": "Why Starbucks and Chipotle really don’t belong together"
   },
   "83993bb2-35dd-4ae1-a4b2-8b6c3762a84b": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:50:26.355Z",
+    "at": "2026-12-16T03:29:23.119Z",
     "section": "lex",
     "title": "Why bank stocks are falling despite surging interest rates"
   },
   "42fea52e-a4de-4613-b409-ca52d0a2aac2": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:50:27.639Z",
+    "at": "2026-12-16T03:29:23.103Z",
     "section": "technology",
     "title": "AI ‘deepfakes’ give US political attack ads a new twist"
   },
   "30034598-7ca3-4379-b91c-dc7ef419ad40": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:50:28.261Z",
+    "at": "2026-12-16T03:29:23.032Z",
     "section": "ft-view",
     "title": "Setting up an African rating agency is the easy part"
   },
   "9884d785-8ddc-43a6-ac8d-b9c7f9a99df3": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:50:29.454Z",
+    "at": "2026-12-16T03:29:23.617Z",
     "section": "technology",
     "title": "Big Tech sets out its pitches on AI agents"
   },
   "e069daa0-7d33-409f-9e52-1bd7b1cafdb6": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:50:32.661Z",
+    "at": "2026-12-16T03:29:30.153Z",
     "section": "technology",
     "title": "Cyber war won’t be the same in the age of AI"
   },
   "6b7e335c-1ce9-48fa-87b0-d5fb91f00135": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:50:34.744Z",
+    "at": "2026-12-16T03:29:30.725Z",
     "section": "markets",
     "title": "Oil companies are full speed ahead in the Middle East"
   },
   "ec8b74b6-0cf7-4ded-abd4-85bde8a80df4": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:50:35.139Z",
+    "at": "2026-12-16T03:29:30.867Z",
     "section": "markets",
     "title": "AI upends Singapore’s ‘quant Olympics’"
   },
   "20557850-9cd1-4685-8238-f292023afc1f": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:50:36.951Z",
+    "at": "2026-12-16T03:29:31.170Z",
     "section": "markets",
     "title": "SEC warns asset managers against collaborating on activist campaigns"
   },
   "21d4101f-ba5e-49e9-8c38-6b38ed5f1ca3": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:50:39.811Z",
+    "at": "2026-12-16T03:29:37.321Z",
     "section": "ft-view",
     "title": "Badenoch’s UK Conservatives are a work in progress"
   },
   "923f001a-8f2e-4138-80f6-48452a5be199": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:50:41.478Z",
+    "at": "2026-12-16T03:29:37.736Z",
     "section": "lex",
     "title": "Sleepy European telcos turn to data centre craze"
   },
   "9c61d1a4-c982-41d5-a96e-f06df406c7e9": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:50:42.292Z",
+    "at": "2026-12-16T03:29:37.779Z",
     "section": "markets",
     "title": "Ex-Barclays traders’ rate-rigging convictions quashed"
   },
   "9b243868-551d-4aaa-8c4f-22a36efd365b": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:50:44.194Z",
+    "at": "2026-12-16T03:29:37.916Z",
     "section": "technology",
     "title": "Facebook sequel The Social Reckoning is Jaws if the shark just ate everyone and kept swimming"
   },
   "b4896507-e830-44b4-a402-52a980c912aa": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:50:46.456Z",
+    "at": "2026-12-16T03:29:45.004Z",
     "section": "markets",
     "title": "Ineos arm’s oil and gas earnings offset chemicals downturn"
   },
   "99968044-a1f7-4722-b407-2a7310b27ca9": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:50:48.183Z",
+    "at": "2026-12-16T03:29:45.174Z",
     "section": "markets",
     "title": "Private equity’s future after the boom and bust"
   },
   "86bcbc9c-bc46-47fe-871c-20e6369231b9": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:50:49.597Z",
+    "at": "2026-12-16T03:29:45.212Z",
     "section": "lex",
     "title": "If supermarket M&A is back, Sainsbury’s is in a sweet spot"
   },
   "bd20289f-2d51-4b3d-9eb9-68945f9ae309": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:50:53.330Z",
+    "at": "2026-12-16T03:29:52.106Z",
     "section": "technology",
     "title": "Russian hostile activity costs UK up to £2.5bn a year, report warns"
   },
   "a7a19bb1-a1ba-4317-a191-c387bbc9f4b9": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:50:54.452Z",
+    "at": "2026-12-16T03:29:52.893Z",
     "section": "ft-view",
     "title": "Pedro Sánchez’s big electoral gamble"
   },
   "f5d01c83-6133-4a01-a9c7-f8a2067b7c32": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:50:54.876Z",
+    "at": "2026-12-16T03:29:45.328Z",
     "section": "technology",
     "title": "How AI tempts the lazy mind"
   },
   "0e7d0fe0-7bb0-4f2f-8a94-60b2e8ec09e1": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:50:55.735Z",
+    "at": "2026-12-16T03:29:54.046Z",
     "section": "technology",
     "title": "Artificial Intimacy — Sherry Turkle’s stark warning against AI ‘companionship’"
   },
   "fb32e9f8-4bf7-44ad-983d-1a03f50f66f5": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:51:01.089Z",
+    "at": "2026-12-16T03:29:52.852Z",
     "section": "technology",
     "title": "AI models used in bank cyber attacks, warns South Korea’s president"
   },
   "5b9c8ce3-d07c-46f9-8cea-cbc4e7f8ccca": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:51:02.250Z",
+    "at": "2026-12-16T03:29:58.972Z",
     "section": "markets",
     "title": "Wall Street banks launch record $60bn chip deal for Broadcom and Anthropic"
   },
@@ -6457,9 +6457,9 @@
     "title": "Audit watchdog reviews rules to guard against private equity conflicts"
   },
   "3302fd5c-8b92-425b-9523-673b2565bb10": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:51:18.883Z",
+    "at": "2026-12-16T03:30:00.133Z",
     "section": "markets",
     "title": "Investors look to shelter portfolios from rising AI concentration risks"
   },
@@ -6492,9 +6492,9 @@
     "title": "Students turn to lawyers to fight AI misconduct accusations"
   },
   "d1c24326-5a0f-4bae-b034-f27c16156a86": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:51:31.136Z",
+    "at": "2026-12-16T03:30:00.060Z",
     "section": "markets",
     "title": "EG Group delays IPO plans and draws takeover interest"
   },
@@ -6534,23 +6534,23 @@
     "title": "To fix housing affordability, build more homes"
   },
   "f52f7b0e-be7d-414c-b19d-d78a3a5f4882": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:51:42.437Z",
+    "at": "2026-12-16T03:30:01.191Z",
     "section": "technology",
     "title": "Explainer. What’s inside Silicon Valley’s AI ‘self-regulation’ agreement with Trump?"
   },
   "5c1ccafc-c3e6-49c1-8cdc-b9ed73627749": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:51:43.698Z",
+    "at": "2026-12-16T03:30:06.570Z",
     "section": "markets",
     "title": "AI debt surge raises risk of sharp market correction, warns Bank of England"
   },
   "9dd08562-20f9-4646-b7e8-7c824edec2ec": {
-    "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:51:48.192Z",
+    "status": "barrier",
+    "attempts": 2,
+    "at": "2026-12-16T03:30:06.729Z",
     "section": "technology",
     "title": "Is Anthropic losing its Oura?"
   },
@@ -6576,16 +6576,16 @@
     "title": "OpenAI axes next model citing safety issues"
   },
   "d9de4776-1fc9-4f2b-aaaf-9961c35d8acd": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:51:55.890Z",
+    "at": "2026-12-16T03:30:07.347Z",
     "section": "technology",
     "title": "Corporate America embraces cheaper ‘open’ AI models"
   },
   "f2b4f961-6c12-4461-b7bf-1fc36b82f153": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:51:56.560Z",
+    "at": "2026-12-16T03:30:08.029Z",
     "section": "technology",
     "title": "The rules of AI etiquette"
   },
@@ -6646,9 +6646,9 @@
     "title": "Can quantum turn ‘magic’ into money?"
   },
   "a96bf05a-a299-4d6a-a753-b298dd0f4016": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:52:13.316Z",
+    "at": "2026-12-16T03:30:13.344Z",
     "section": "technology",
     "title": "Oracle on the hook to pay data centre investors even if site has no electricity"
   },
@@ -6681,9 +6681,9 @@
     "title": "Deloitte’s tech consulting arm curbs global revenue growth"
   },
   "a2947a3c-173a-4ec3-bac6-7467f852acce": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:52:21.208Z",
+    "at": "2026-12-16T03:30:14.012Z",
     "section": "lex",
     "title": "China tries on the smart glasses craze — and its privacy risks"
   },
@@ -6695,30 +6695,30 @@
     "title": "Francis Fukuyama on democracy, AI and his own intellectual journey"
   },
   "56133ef4-377b-4e35-a939-f199ceb64507": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:52:27.759Z",
+    "at": "2026-12-16T03:30:14.598Z",
     "section": "technology",
     "title": "OpenAI ‘agent’ hacked an Australian health service website"
   },
   "543d2627-1d31-4461-a4f0-e372684d1a7d": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:52:28.181Z",
+    "at": "2026-12-16T03:30:20.441Z",
     "section": "technology",
     "title": "The Nerd Reich — have the tech elite given up on democracy?"
   },
   "31a27312-8032-4957-be69-ba32561e8db3": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:52:28.713Z",
+    "at": "2026-12-16T03:30:14.432Z",
     "section": "technology",
     "title": "UNGA as it happened: Iran hits back at Trump’s ‘bullying’"
   },
   "76b51a19-0387-4eed-a343-980b1135de2c": {
-    "status": "barrier",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:52:33.655Z",
+    "at": "2026-12-16T03:30:21.308Z",
     "section": "markets",
     "title": "European drivers pay €30 more per tank as diesel prices surge"
   },
@@ -6730,9 +6730,9 @@
     "title": "Todd Boehly’s oil deal from Russia with love"
   },
   "a784df61-a9a0-4ef4-93ff-5f082c3e730c": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:52:35.552Z",
+    "at": "2026-12-16T03:30:21.732Z",
     "section": "technology",
     "title": "The problem with P(doom)"
   },
@@ -6758,9 +6758,9 @@
     "title": "US proposes $10bn fund with Arab allies to bypass Hormuz"
   },
   "5b4f8738-3b93-40c8-88d6-08c8ea684e83": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:52:43.004Z",
+    "at": "2026-12-16T03:30:21.624Z",
     "section": "markets",
     "title": "Saudi Arabia signals East-West pipeline reopening"
   },
@@ -6835,9 +6835,9 @@
     "title": "How TikTok creators are cashing in on the Lindsay Clancy murder trial"
   },
   "d29d769e-039c-4d11-9152-e63ccd397b32": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:53:04.651Z",
+    "at": "2026-12-16T03:30:27.165Z",
     "section": "technology",
     "title": "Bessent hails US-China AI dialogue ahead of Trump-Xi meeting"
   },
@@ -6856,9 +6856,9 @@
     "title": "Meta launches fresh legal challenge over UK’s Online Safety Act"
   },
   "e2cbfd2e-ee56-4d8b-a403-cbaae4cce191": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:53:11.280Z",
+    "at": "2026-12-16T03:30:28.426Z",
     "section": "markets",
     "title": "Biodiesel for shipping now cheaper than conventional fuels after price fall"
   },
@@ -6884,9 +6884,9 @@
     "title": "US state department under pressure to disclose Venezuelan oil takings"
   },
   "a528adc7-3a8c-4a00-826f-1fdde748efb5": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:53:18.369Z",
+    "at": "2026-12-16T03:30:28.830Z",
     "section": "technology",
     "title": "Xi’s edge over Trump on AI"
   },
@@ -6898,16 +6898,16 @@
     "title": "France calls G7 summit on releasing more oil reserves"
   },
   "83d10214-e315-4f87-81dd-99d86d5ba73c": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:53:21.708Z",
+    "at": "2026-12-16T03:30:34.521Z",
     "section": "technology",
     "title": "Meta in Indian government’s crosshairs"
   },
   "5b08fae3-51b5-465b-acb5-e842c30ebd0c": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:53:21.855Z",
+    "at": "2026-12-16T03:30:28.964Z",
     "section": "gillian-tett",
     "title": "The west must hurry to catch up with Ukraine on AI combat"
   },
@@ -6940,16 +6940,16 @@
     "title": "Moonshot capitalism"
   },
   "f5325951-7049-4d3a-97e4-cbe34f9058d8": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:53:36.885Z",
+    "at": "2026-12-16T03:30:36.273Z",
     "section": "technology",
     "title": "Apple’s most valuable product isn’t the iPhone"
   },
   "ba945e37-7d9c-4846-b4f4-ce5ec47f06a0": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:53:36.990Z",
+    "at": "2026-12-16T03:30:36.161Z",
     "section": "technology",
     "title": "Gore downplays AI threats and touts its climate potential"
   },
@@ -6961,9 +6961,9 @@
     "title": "Japan has good reason to welcome arrival of driverless taxis"
   },
   "9edd3f8c-c28b-4532-b5c1-fa55ad71e432": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:53:42.570Z",
+    "at": "2026-12-16T03:30:42.136Z",
     "section": "technology",
     "title": "Who was right on job creation — Adam Smith or Schumpeter?"
   },
@@ -7003,9 +7003,9 @@
     "title": "Scientists grow human brain tissue in mice"
   },
   "0fc3ae6d-732e-4f08-950e-8669b1fcfd8e": {
-    "status": "barrier",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:53:53.632Z",
+    "at": "2026-12-16T03:30:42.820Z",
     "section": "technology",
     "title": "AI must not outrun safety controls, DeepMind co-founder warns"
   },
@@ -7024,16 +7024,16 @@
     "title": "Kevin Warsh needs to walk the walk"
   },
   "d20c85a0-86b5-4fa5-8f18-d5d799bb9952": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:53:59.462Z",
+    "at": "2026-12-16T03:30:43.403Z",
     "section": "technology",
     "title": "Dell’s son is building a $13bn power plant — one home at a time"
   },
   "4618a2e9-b080-43c7-aeea-d31c6c23caae": {
-    "status": "barrier",
-    "attempts": 1,
-    "at": "2026-12-16T02:53:59.815Z",
+    "status": "failed",
+    "attempts": 2,
+    "at": "2026-12-16T03:30:43.346Z",
     "section": "lex",
     "title": "Despite high-end holiday boom, Club Med investors have a lot to unpack"
   },
@@ -7081,8 +7081,8 @@
   },
   "e3ba3f9a-9312-4d0b-99fd-2c80728f2dcd": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:54:16.690Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:30:48.234Z",
     "section": "markets",
     "title": "Trump calls on Ukraine to stop striking Russian oil refineries"
   },
@@ -7137,8 +7137,8 @@
   },
   "98bfd632-8778-4c48-97a0-ef78b11299cc": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:54:32.422Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:30:48.929Z",
     "section": "gillian-tett",
     "title": "Why Warsh is starting to bite back"
   },
@@ -7186,8 +7186,8 @@
   },
   "560e1c8b-f163-4fd6-b604-e905550ac870": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:54:45.470Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:30:49.717Z",
     "section": "technology",
     "title": "Anthropic withheld latest AI model from UK testing agency"
   },
@@ -7200,8 +7200,8 @@
   },
   "d96465e2-4ce4-42a3-b138-fc1d003af08a": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:54:49.254Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:30:49.749Z",
     "section": "markets",
     "title": "Unhedged Live: How Katie was “right all along”"
   },
@@ -7214,8 +7214,8 @@
   },
   "0b38ab3f-c12a-44e2-8b42-f2d7e5cdc52c": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:54:53.188Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:30:54.699Z",
     "section": "technology",
     "title": "Reading scores plummet as ‘digital distraction’ harms students"
   },
@@ -7256,8 +7256,8 @@
   },
   "b207536e-6def-4080-878f-d0eba61d11e0": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:55:06.052Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:30:55.305Z",
     "section": "technology",
     "title": "US Republicans revolt against Flock AI surveillance as tech backlash intensifies"
   },
@@ -7319,15 +7319,15 @@
   },
   "d4164a3c-3ae1-46ba-912a-d6fccbc619d7": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:55:21.692Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:30:56.021Z",
     "section": "technology",
     "title": "Memory chip mania isn’t going away, with Dan Kim"
   },
   "776dcb01-75cd-44df-bc52-63ca76d5718d": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:55:25.078Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:30:56.099Z",
     "section": "technology",
     "title": "Nvidia to buy open-source AI platform Hugging Face for $13bn"
   },
@@ -7340,8 +7340,8 @@
   },
   "75c3179a-5c42-42fd-94e9-6f0c3dfc0c70": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:55:28.788Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:31:00.812Z",
     "section": "technology",
     "title": "Google spared break-up of online advertising monopoly"
   },
@@ -7368,8 +7368,8 @@
   },
   "f394d4ca-d035-4753-b7a0-f21eefa08252": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:55:36.675Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:31:01.619Z",
     "section": "markets",
     "title": "Explainer. What Japan’s bond sell-off means for global markets"
   },
@@ -7389,15 +7389,15 @@
   },
   "80d02797-9a54-47e0-8bc3-a7144354da93": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:55:40.387Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:31:02.144Z",
     "section": "lex",
     "title": "AI sounds the death knell for audit fee inflation"
   },
   "2bb2b670-999d-499c-ad56-47702b3830b1": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:55:43.820Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:31:02.340Z",
     "section": "technology",
     "title": "China’s real robot revolution is not about humanoids"
   },
@@ -7409,16 +7409,16 @@
     "title": "Shein finally launched its cut-price IPO. Now comes the hard part"
   },
   "e6f5f97a-b199-444e-aaec-b8199359b08e": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:55:47.701Z",
+    "at": "2026-12-16T03:34:08.113Z",
     "section": "markets",
     "title": "Global bond sell-off deepens amid inflation fears"
   },
   "fe0fc9bf-e7dc-4fa1-91d2-4d7bad22c3c3": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:55:47.770Z",
+    "at": "2026-12-16T03:34:08.192Z",
     "section": "markets",
     "title": "The FT View. Governments should heed the bond market’s warning"
   },
@@ -7437,9 +7437,9 @@
     "title": "Oil supertankers hit in Strait of Hormuz"
   },
   "9bb0d48d-9715-4e59-a45d-0324590763f9": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:55:55.215Z",
+    "at": "2026-12-16T03:34:08.211Z",
     "section": "technology",
     "title": "South Korea unveils record budget increase to cash in on AI boom"
   },
@@ -7472,9 +7472,9 @@
     "title": "Philanthropists love AI. Philanthropists hate AI"
   },
   "744c448c-858e-4398-85dc-a66cecd02abb": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:56:02.886Z",
+    "at": "2026-12-16T03:34:07.682Z",
     "section": "technology",
     "title": "Trump says data centre critics ‘want to end up backwards and poor’"
   },
@@ -7486,16 +7486,16 @@
     "title": "UK offers homegrown AI start-ups £100mn to improve public services"
   },
   "e89c9f04-b574-4a09-b123-02dac8335ba4": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:56:09.622Z",
+    "at": "2026-12-16T03:34:15.029Z",
     "section": "markets",
     "title": "UK fintech Allica looks to Sweden to kick-start European expansion"
   },
   "886acdbf-7a9d-4af3-a2e7-3c4a2e446370": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:56:10.420Z",
+    "at": "2026-12-16T03:34:15.899Z",
     "section": "technology",
     "title": "Tim Cook’s Apple legacy by the numbers"
   },
@@ -7514,9 +7514,9 @@
     "title": "Controversial Venezuelan executive courts investors after Trump oil deal"
   },
   "359d4ea5-59b6-425f-ac66-c9836cec04f9": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:56:16.237Z",
+    "at": "2026-12-16T03:34:15.993Z",
     "section": "markets",
     "title": "Glencore threatened with $1.4bn lawsuit from embattled trader Radiant"
   },
@@ -7549,9 +7549,9 @@
     "title": "Neoclouds show how to amplify risks in AI ecosystems"
   },
   "547e5366-b476-4695-81e6-579fc452bed6": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:56:26.107Z",
+    "at": "2026-12-16T03:34:15.860Z",
     "section": "technology",
     "title": "China bets on exports of cheap 3D-printed drone killers"
   },
@@ -7570,9 +7570,9 @@
     "title": "Japan-Taiwan bonds and a tariff refund boost"
   },
   "c083650f-8163-4b42-96a6-6090033df842": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:56:30.691Z",
+    "at": "2026-12-16T03:34:22.387Z",
     "section": "lex",
     "title": "Price wars come for sneakers today, AI giants tomorrow"
   },
@@ -7626,9 +7626,9 @@
     "title": "SEC subpoenas Wall Street banks over Situational Awareness"
   },
   "3d46e4cb-4dee-4f49-adc1-0bb0f63d4c49": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:56:45.884Z",
+    "at": "2026-12-16T03:34:23.241Z",
     "section": "technology",
     "title": "UK seeks to tighten security of supply chains after Iran-linked cyber attack"
   },
@@ -7675,9 +7675,9 @@
     "title": "The US techlash is real"
   },
   "6a068501-ec65-4061-9716-49c4124025d6": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:57:00.726Z",
+    "at": "2026-12-16T03:34:23.634Z",
     "section": "technology",
     "title": "Uber set for €825mn Dutch fine over automating driver suspensions"
   },
@@ -7724,9 +7724,9 @@
     "title": "Nvidia looks well placed to benefit from the next stage of the AI boom"
   },
   "0c01cdd9-93e8-469c-8f09-a6d68c91fbc3": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:57:14.296Z",
+    "at": "2026-12-16T03:34:23.460Z",
     "section": "markets",
     "title": "US long-term bonds slide as Bessent intervention fails to soothe investors"
   },
@@ -7766,16 +7766,16 @@
     "title": "Putin pledges help for Wildberries warehouses hit by Ukraine"
   },
   "de2449f0-c6be-42df-9650-b61a42547651": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:57:25.530Z",
+    "at": "2026-12-16T03:34:29.575Z",
     "section": "lex",
     "title": "What high streets can learn from the success of retail parks"
   },
   "64ede483-c179-42fa-8fd2-f13b13cbd8ad": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:57:29.014Z",
+    "at": "2026-12-16T03:34:30.314Z",
     "section": "technology",
     "title": "Travel e-sim boom threatens mobile industry’s roaming cash cow"
   },
@@ -7878,9 +7878,9 @@
     "title": "Smoke, social media and the shame of the perfect holiday shot"
   },
   "6f66a76d-0b2d-4301-886c-87ecc046731b": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:57:56.425Z",
+    "at": "2026-12-16T03:34:30.741Z",
     "section": "technology",
     "title": "Nvidia discloses $21bn stake in SpaceX"
   },
@@ -8130,688 +8130,688 @@
     "title": "Apple struggles to keep pace with AI ‘bug’ hunters"
   },
   "2d1226d3-48e3-47c8-9a0b-96cbb9ab8a4c": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:59:05.597Z",
+    "at": "2026-12-16T03:34:30.820Z",
     "section": "markets",
     "title": "Whatever happened to prudence?"
   },
   "89450629-32d9-495e-b287-42156e1aa68a": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:59:09.222Z",
+    "at": "2026-12-16T03:34:36.791Z",
     "section": "markets",
     "title": "Australian farmers in trade dispute over pineapple import plan"
   },
   "20af5836-51b0-4a37-a820-9de1583a18b4": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:59:10.693Z",
+    "at": "2026-12-16T03:34:37.243Z",
     "section": "lex",
     "title": "Situational Awareness got the future right but misread the past"
   },
   "ac3274ac-86ca-46ac-bc7b-029fb9dcd173": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:59:12.016Z",
+    "at": "2026-12-16T03:34:38.102Z",
     "section": "technology",
     "title": "How Mexico became a surprise cornerstone of America’s AI boom"
   },
   "8ae9e6e4-a53c-44da-8e7d-c9d81f0df4b9": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:59:12.392Z",
+    "at": "2026-12-16T03:34:37.820Z",
     "section": "technology",
     "title": "Amazon completes $50bn investment in OpenAI"
   },
   "fddc42a9-4c57-4689-abde-75bbe79622e9": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:59:15.960Z",
+    "at": "2026-12-16T03:34:43.858Z",
     "section": "technology",
     "title": "Amazon increases AI infrastructure spending to $220bn this year"
   },
   "b6fa1d84-dbd0-47c0-9d7b-3b41fec289e4": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:59:17.778Z",
+    "at": "2026-12-16T03:34:43.971Z",
     "section": "technology",
     "title": "Why our messy digital lives make for great video games"
   },
   "4adacb3e-cf24-4474-bfa1-c62a99676e21": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:59:19.167Z",
+    "at": "2026-12-16T03:34:45.849Z",
     "section": "lex",
     "title": "Potato chips and the silicon kind are surprisingly similar"
   },
   "1a841f08-8e59-49d9-9561-0ed20e9190df": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:59:19.579Z",
+    "at": "2026-12-16T03:34:45.492Z",
     "section": "technology",
     "title": "Anthropic’s Claude AI models hack into 3 outside groups during testing"
   },
   "6d206b85-bc50-4c89-973b-f18cd84e2a15": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:59:23.087Z",
+    "at": "2026-12-16T03:34:51.740Z",
     "section": "lex",
     "title": "Mark Zuckerberg is becoming the king of the ‘side quest’"
   },
   "4b39365f-841d-45d3-81ae-31db7f9d8f8f": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:59:25.430Z",
+    "at": "2026-12-16T03:34:51.833Z",
     "section": "markets",
     "title": "NYSE owner to buy bond platform MarketAxess in $5.7bn deal"
   },
   "77baac40-d803-4084-94f3-a133653072cf": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:59:26.279Z",
+    "at": "2026-12-16T03:34:52.509Z",
     "section": "technology",
     "title": "Amazon finds cases of AI causing runaway spending on tech projects"
   },
   "c4eedbe8-6345-48b6-8d44-5cc5b0bea2c7": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:59:26.566Z",
+    "at": "2026-12-16T03:34:53.492Z",
     "section": "markets",
     "title": "US borrowing costs hit 19-year high as Fed defies inflation fears"
   },
   "77815def-6f50-4adf-8ba3-3643de7bf8ab": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:59:30.517Z",
+    "at": "2026-12-16T03:34:59.240Z",
     "section": "markets",
     "title": "DR Congo’s cobalt boom carries an unwanted cargo: uranium"
   },
   "4f6e5ad5-395b-41ac-9672-bd6880dc05a7": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:59:32.621Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:34:58.983Z",
     "section": "technology",
     "title": "The tech wreck roiling Wall Street"
   },
   "2bd92fad-6c5c-45ef-b975-5dee517fd268": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:59:33.795Z",
+    "at": "2026-12-16T03:35:00.045Z",
     "section": "markets",
     "title": "UK North Sea oil companies look overseas for growth"
   },
   "5c2ae092-14af-4bd1-8e3d-8996755cba6a": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:59:33.883Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:35:00.360Z",
     "section": "technology",
     "title": "Interview. CuspAI's Max Welling: ‘We are building molecules to remove forever chemicals from water’"
   },
   "34a9410e-abb6-4e51-8164-eb2ee895ac70": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:59:37.360Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:35:05.143Z",
     "section": "technology",
     "title": "The flood of fakes on Vinted"
   },
   "280336bf-dbed-405f-b38e-5af644a21549": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:59:39.880Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:35:05.567Z",
     "section": "technology",
     "title": "Leopold Aschenbrenner’s $20bn hedge fund seeks to raise capital after AI rout"
   },
   "e18c380f-c25d-4e91-8135-d9c2424ab720": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:59:41.737Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:35:06.091Z",
     "section": "technology",
     "title": "Jair Bolsonaro faces legal challenge over AI avatar"
   },
   "ba9a6450-1dbc-4ff9-98e0-2f1b922c2839": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:59:41.771Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:35:06.445Z",
     "section": "ft-view",
     "title": "Social care reform is a test of UK politics"
   },
   "33714af0-a646-4271-8078-49a87182917f": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:59:44.034Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:35:11.357Z",
     "section": "lex",
     "title": "Nvidia’s chips may be novel, but its ‘circular financing’ isn’t"
   },
   "7a33e045-57c0-4cf7-bb1b-a7f4ecdc1e30": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:59:47.427Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:35:11.874Z",
     "section": "technology",
     "title": "Brookfield to turn former nuclear weapons site into AI campus"
   },
   "7e149ac8-2ce2-4266-8940-192f9821b33c": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:59:49.736Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:35:12.207Z",
     "section": "technology",
     "title": "PwC published reports on AI marred by AI hallucinations"
   },
   "151e0768-7338-46d9-8c3a-49d6d595f8bb": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:59:49.932Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:35:12.591Z",
     "section": "lex",
     "title": "Bags or baubles? How AI wealth divides luxury stocks"
   },
   "61b2953d-ee0d-45de-af6e-a9c1cf524b33": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:59:51.756Z",
+    "at": "2026-12-16T03:38:18.901Z",
     "section": "technology",
     "title": "Google DeepMind dismantles Nobel-winning AlphaFold team in strategy shift"
   },
   "af4fa147-7fdd-42eb-8eb2-3f624a89a4e4": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:59:54.037Z",
+    "at": "2026-12-16T03:38:18.839Z",
     "section": "technology",
     "title": "Interview. Mark Zuckerberg says US should not ban Chinese AI"
   },
   "1ed4aee0-cbb4-4c98-a2aa-34971ded2583": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:59:56.975Z",
+    "at": "2026-12-16T03:38:19.057Z",
     "section": "technology",
     "title": "Ebay pays couple $56mn for its role in cockroach harassment campaign"
   },
   "3e9e7e69-08c5-4c31-af50-f7d057815946": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T02:59:57.431Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:38:18.258Z",
     "section": "ft-view",
     "title": "The US should stay open to open-weight AI"
   },
   "4213bfb6-6204-47a5-ba1d-99db1d52ca5f": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T02:59:58.890Z",
+    "at": "2026-12-16T03:38:25.271Z",
     "section": "technology",
     "title": "UK charities hit after specialist bank shuts off online services"
   },
   "976c453c-ae12-4318-be50-e8347b385637": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:01.198Z",
+    "at": "2026-12-16T03:38:26.122Z",
     "section": "lex",
     "title": "Don’t underestimate the economic power of a UK vibe shift"
   },
   "83e93ce0-1ebd-4b04-a70c-82ff7b64a5f4": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:04.614Z",
+    "at": "2026-12-16T03:38:26.516Z",
     "section": "technology",
     "title": "Amazon targets Musk’s Starlink with satellite constellation for mobile services"
   },
   "90bfe788-843a-4f2e-8f92-20b32e7f936f": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:04.759Z",
+    "at": "2026-12-16T03:38:26.194Z",
     "section": "technology",
     "title": "Scottish data centre boom spurs backlash"
   },
   "c9b1bdd5-a994-4a4a-b462-89aa486c2508": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:06.771Z",
+    "at": "2026-12-16T03:38:32.118Z",
     "section": "technology",
     "title": "France raises questions over UK participation in EU’s €5bn tech start-up fund"
   },
   "e76f5ce3-3bd6-4793-87d9-071ecd75f0bb": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:08.722Z",
+    "at": "2026-12-16T03:38:33.565Z",
     "section": "markets",
     "title": "Beware the shimmer of holographic markets"
   },
   "30148bfe-3628-4072-a973-facce5ca564e": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:12.245Z",
+    "at": "2026-12-16T03:38:33.765Z",
     "section": "technology",
     "title": "Interview. Digital advertising founder David Jones: ‘Why not do 95% of it with fast, efficient machines?’"
   },
   "aa856a9d-b57c-4adf-b5aa-d1b22f9be3b2": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:12.425Z",
+    "at": "2026-12-16T03:38:32.817Z",
     "section": "technology",
     "title": "What is the risk of using Chinese open AI models like Kimi K3?"
   },
   "083aa3f4-04c8-48d1-905f-11ccee299ca4": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:14.308Z",
+    "at": "2026-12-16T03:38:39.772Z",
     "section": "markets",
     "title": "Carlyle and Bain Capital battle to buy wealth manager in potential $7bn deal"
   },
   "fcb2bd34-b13f-4f4f-950d-92367d43d1f3": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:15.563Z",
+    "at": "2026-12-16T03:38:39.709Z",
     "section": "technology",
     "title": "Defence giants provide record backing for military start-ups"
   },
   "e548b330-6621-4fc6-b72a-c6dcd50a785b": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:19.420Z",
+    "at": "2026-12-16T03:38:40.402Z",
     "section": "markets",
     "title": "Mexico’s Sheinbaum puts faith in petrol price cap"
   },
   "52aa89e9-f014-498e-8415-2c435a1c858d": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:19.795Z",
+    "at": "2026-12-16T03:38:41.155Z",
     "section": "markets",
     "title": "Ship insurers restrict war coverage for Saudi Arabian cargoes in Red Sea"
   },
   "a39adcc1-44fb-40e0-92b9-30d769f8e4ca": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:21.544Z",
+    "at": "2026-12-16T03:38:47.449Z",
     "section": "lex",
     "title": "Carmakers are the rare example of tariffs as the least bad option"
   },
   "3fd494d1-ee74-4c0f-9cd6-34e2283961df": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:22.914Z",
+    "at": "2026-12-16T03:38:47.102Z",
     "section": "markets",
     "title": "Oil falls back below $100 as Trump weighs ‘massive attack’"
   },
   "e6d1b811-8540-4436-b915-092e7c5b5636": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:26.691Z",
+    "at": "2026-12-16T03:38:47.554Z",
     "section": "technology",
     "title": "FT Magazine. The race to collect every book ever written"
   },
   "8ebab4c1-f36a-455e-a3d1-b36247296669": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:27.084Z",
+    "at": "2026-12-16T03:38:48.387Z",
     "section": "technology",
     "title": "South Korea’s cash-rich winners of AI boom go on US buying spree"
   },
   "ac15aa4a-960f-4957-90c6-ff1b4a390fa4": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:28.592Z",
+    "at": "2026-12-16T03:38:54.292Z",
     "section": "technology",
     "title": "Universities should arm students with AI ‘eval’ powers"
   },
   "decf11c3-d217-4c91-a238-0c67f419336c": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:30.375Z",
+    "at": "2026-12-16T03:38:54.802Z",
     "section": "technology",
     "title": "Is AI killing critical thinking in the classroom?"
   },
   "0322acf2-454d-4566-a304-8a0f2aabbd42": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:34.033Z",
+    "at": "2026-12-16T03:38:56.584Z",
     "section": "technology",
     "title": "Japan’s AI play and Taiwan’s space ambitions"
   },
   "48f0a410-daae-420b-93fc-216c3a2f1184": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T03:00:34.109Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:38:53.851Z",
     "section": "technology",
     "title": "Intel posts fastest growth in 15 years as AI data centres demand fuels sales"
   },
   "98b89ef9-f36d-4ab9-8ee3-0c0940ffd734": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:35.858Z",
+    "at": "2026-12-16T03:39:01.117Z",
     "section": "lex",
     "title": "Taiwan’s drone ambitions play to its tech manufacturing strengths"
   },
   "8f076be9-bf29-4df5-878b-835537ba2585": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:37.361Z",
+    "at": "2026-12-16T03:39:01.308Z",
     "section": "markets",
     "title": "European gas prices approach Iran war highs as traders fret over winter supplies"
   },
   "a789fa81-6c39-48a1-9df3-33d67ce7a5ac": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:41.254Z",
+    "at": "2026-12-16T03:39:03.858Z",
     "section": "technology",
     "title": "US start-up wins EU approval for sight-restoring bionic eye"
   },
   "07b3ea10-e15e-4863-8bf5-634e8fbde7d5": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:41.634Z",
+    "at": "2026-12-16T03:39:02.226Z",
     "section": "lex",
     "title": "The Lucid dream can continue on a bed of Saudi money"
   },
   "c87290b6-011d-4007-8984-b3049d388f0b": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:42.891Z",
+    "at": "2026-12-16T03:39:08.260Z",
     "section": "markets",
     "title": "The train that derailed a private equity titan"
   },
   "c528e40c-4ea4-44ca-ae1c-3738de5cb6d8": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:44.785Z",
+    "at": "2026-12-16T03:39:08.302Z",
     "section": "markets",
     "title": "European heatwave wiped €2bn from value of grain crop, analysis estimates"
   },
   "37407057-43f2-4495-ad44-149f4a317fd5": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:48.236Z",
+    "at": "2026-12-16T03:39:09.627Z",
     "section": "markets",
     "title": "The US has $13bn in Venezuelan oil money. Where is it?"
   },
   "9cff12a5-db1f-4a70-b048-87428c181dbd": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:48.854Z",
+    "at": "2026-12-16T03:39:12.556Z",
     "section": "markets",
     "title": "Trump taps Big Tech critic as chief of DoJ antitrust division"
   },
   "8538d586-6ddd-4cf2-b310-c83481e573e2": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:49.974Z",
+    "at": "2026-12-16T03:39:15.468Z",
     "section": "markets",
     "title": "The forecast for prediction markets"
   },
   "6cb57cc5-d5e0-4264-a620-5982c2fcaf08": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:51.354Z",
+    "at": "2026-12-16T03:39:15.744Z",
     "section": "lex",
     "title": "The bear hug is an increasingly sensible way to play UK M&A"
   },
   "dd268ceb-e664-4e37-b304-e16dd5142946": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T03:00:55.643Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:39:16.024Z",
     "section": "lex",
     "title": "Psychedelic drugs are going mainstream"
   },
   "5abfc75f-f00b-465e-ab73-9c93f10412df": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:56.063Z",
+    "at": "2026-12-16T03:39:19.905Z",
     "section": "technology",
     "title": "Interview. Expedia CEO’s defence against AI: ‘People are happiest when they’re planning the trip’"
   },
   "0f4b85d5-88c9-4928-bbcb-38d687d5f382": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:57.200Z",
+    "at": "2026-12-16T03:39:22.452Z",
     "section": "technology",
     "title": "The quiet case for listening to plants"
   },
   "ce345155-d897-4f49-b7c8-13680e3b5434": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:00:58.092Z",
+    "at": "2026-12-16T03:39:22.327Z",
     "section": "markets",
     "title": "SpaceX and the myth of independent Wall St research"
   },
   "2c5151d9-738f-4808-bbd0-15aaf48d922e": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:01:02.419Z",
+    "at": "2026-12-16T03:39:23.383Z",
     "section": "technology",
     "title": "Netflix shares slide on disappointing growth forecasts"
   },
   "8f8f57eb-1ec2-4a07-917c-0c646569ee7f": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:01:03.642Z",
+    "at": "2026-12-16T03:39:27.107Z",
     "section": "markets",
     "title": "ConocoPhillips joins BP on redevelopment of supergiant Kirkuk oilfield"
   },
   "8a424dc2-13cb-4eb6-86d0-a3193d710359": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:01:04.169Z",
+    "at": "2026-12-16T03:39:29.845Z",
     "section": "technology",
     "title": "How smart tech is being weaponised in the home"
   },
   "1b8c9d52-88a9-426b-ba47-f1811f859166": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:01:05.408Z",
+    "at": "2026-12-16T03:39:29.978Z",
     "section": "technology",
     "title": "Apple targets dozens of OpenAI employees with legal letters"
   },
   "e7039185-9c0f-4a55-bb16-3caccb619c00": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:01:09.642Z",
+    "at": "2026-12-16T03:39:30.441Z",
     "section": "gillian-tett",
     "title": "The dangers of investor fatalism"
   },
   "6cb9570b-dccd-46f5-b42a-4d0b7b5de35a": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:01:10.877Z",
+    "at": "2026-12-16T03:39:34.298Z",
     "section": "technology",
     "title": "The Big Read. AI isn’t destroying entry-level jobs. It’s changing them"
   },
   "ddb316b4-c6ae-4b9b-9d4a-63d63201d4fc": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:01:11.301Z",
+    "at": "2026-12-16T03:39:36.783Z",
     "section": "technology",
     "title": "Xi sets out China’s goal to be global AI leader"
   },
   "c6ecd8ce-c441-4d7c-aea6-fae3e28fb6ff": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:01:12.627Z",
+    "at": "2026-12-16T03:39:38.731Z",
     "section": "technology",
     "title": "Chinese AI start-up Moonshot launches model challenging Anthropic’s lead"
   },
   "65d60f8e-76fe-47c5-beca-cfd86629f929": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:01:16.802Z",
+    "at": "2026-12-16T03:39:37.648Z",
     "section": "technology",
     "title": "Paralysed man regains hand function through novel brain technology"
   },
   "2a9be0f0-29ce-4709-b529-4f3d307de7c2": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:01:17.914Z",
+    "at": "2026-12-16T03:39:41.237Z",
     "section": "technology",
     "title": "Humans are making games for AI to play. Is it madness or kindness?"
   },
   "6c314457-ce9a-4689-b3e1-ff637de0d6bf": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T03:01:18.594Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:39:42.919Z",
     "section": "markets",
     "title": "Oil traders warn market is close to running on empty as Hormuz shuts again"
   },
   "c5a880f1-aa6a-4336-b499-3ab95cf37857": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:01:20.388Z",
+    "at": "2026-12-16T03:39:44.863Z",
     "section": "technology",
     "title": "EU set to fine Google hundreds of millions of euros"
   },
   "3f773f4b-efaf-4bb4-953a-ff19863b2973": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:01:23.957Z",
+    "at": "2026-12-16T03:39:45.462Z",
     "section": "technology",
     "title": "How AI is reshaping supply chains"
   },
   "b77cec48-87e2-4bef-b18c-0f9f6718b11c": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:01:25.232Z",
+    "at": "2026-12-16T03:39:48.470Z",
     "section": "martin-wolf",
     "title": "Is the US or Europe better off?"
   },
   "cd9f6a51-5059-4bd5-b35e-55c7acfe6ab2": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:01:25.697Z",
+    "at": "2026-12-16T03:39:49.885Z",
     "section": "markets",
     "title": "Airtel Africa taps more bankers for rare London IPO of mobile money business"
   },
   "88eb7796-b3f7-419c-9091-b4dd84b57893": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:01:27.066Z",
+    "at": "2026-12-16T03:39:51.870Z",
     "section": "technology",
     "title": "Daniel Ek’s body-scanning start-up raises $700mn for US push"
   },
   "c0fb2665-91e9-46a1-aa5b-9a2630909c69": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:01:30.826Z",
+    "at": "2026-12-16T03:39:52.571Z",
     "section": "lex",
     "title": "Paramount and Disney are chasing a pre-stream pipe dream"
   },
   "958e8dd4-52b1-425b-9e05-5d20bde416f8": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:01:32.538Z",
+    "at": "2026-12-16T03:39:55.716Z",
     "section": "technology",
     "title": "Helsing’s ‘crazy’ valuation raises defence tech bubble concerns"
   },
   "4a62ac85-30c1-4b33-951b-e44a96aab5c1": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:01:33.021Z",
+    "at": "2026-12-16T03:39:57.055Z",
     "section": "technology",
     "title": "Britain’s electric air taxi contender needs more power"
   },
   "38ac4e8d-dcd9-4869-8961-efb27ec3e07b": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:01:34.260Z",
+    "at": "2026-12-16T03:39:58.694Z",
     "section": "markets",
     "title": "The financial crash that created Britain’s first prime minister"
   },
   "d2ea75d8-ffe4-406f-a04e-59416ae1ed20": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:01:38.192Z",
+    "at": "2026-12-16T03:39:59.817Z",
     "section": "markets",
     "title": "Circle clashed with Tether-backed fund over market manipulation concerns"
   },
   "6d9ea937-a83a-430f-8f5b-68fb27e15058": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:01:39.882Z",
+    "at": "2026-12-16T03:40:02.659Z",
     "section": "markets",
     "title": "Everything is awesome for banks"
   },
   "f8c00d09-1cbd-4e40-86c5-55f5ab24700d": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:01:40.315Z",
+    "at": "2026-12-16T03:40:04.323Z",
     "section": "markets",
     "title": "Brussels to propose easing banks’ capital requirements"
   },
   "463add71-a59b-4ec3-aa65-c96d57a09b10": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T03:01:41.567Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:40:05.634Z",
     "section": "technology",
     "title": "DeepMind chief Demis Hassabis calls for US-led body to test ‘frontier’ AI models"
   },
   "fc0d48f4-a2ce-45b1-a0ad-83a0a8409f00": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T03:01:45.655Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:40:05.984Z",
     "section": "technology",
     "title": "SoftBank’s Son ridicules AI critics for ‘spitting upwards’"
   },
   "e9db6384-b295-4ab2-96bf-55025db9ee1d": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T03:01:46.934Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:40:09.136Z",
     "section": "technology",
     "title": "Google backs major US solar project to offset fossil fuel emissions"
   },
   "420a9af4-5211-4451-8aa7-fd7a108d83fc": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T03:01:47.412Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:40:10.864Z",
     "section": "technology",
     "title": "Visa applicants’ medical data wrongly sent to lawyers hired by employers"
   },
   "4194d23f-4cce-4aaa-bf22-9bf4c953e04e": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T03:01:48.743Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:40:11.626Z",
     "section": "technology",
     "title": "Ukraine’s drone swarms test Moscow air defences"
   },
   "b3d94d79-e045-40bd-a1f3-4df0c365ce9a": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T03:01:52.781Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:40:12.593Z",
     "section": "technology",
     "title": "EU moves towards social media ban for children"
   },
   "140fafde-8fea-40b3-92ce-7459f2e6b0c2": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T03:01:54.163Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:40:15.629Z",
     "section": "lex",
     "title": "A global supermarket chain remains retail’s great white whale"
   },
   "6db0a5eb-5a00-4683-9542-c53e349d507d": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T03:01:54.292Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:40:17.403Z",
     "section": "technology",
     "title": "EU urged to follow its own rules and ban trade with Israeli settlements"
   },
   "4df50959-1cd6-4d10-a586-9aaf589339e6": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T03:01:55.842Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:40:17.959Z",
     "section": "technology",
     "title": "The ‘innovators and disrupters’ hired to bring AI to the UK public sector"
   },
   "998152e8-90cd-4d95-ae43-e07b773ab943": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T03:02:01.406Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:40:21.641Z",
     "section": "technology",
     "title": "AI companies are throwing museums a lifeline. What do they want in return?"
   },
   "b93b6144-4e80-43f2-a368-a58bf663b309": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T03:02:01.957Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:40:23.750Z",
     "section": "lex",
     "title": "Billionaire Xavier Niel could be the jolt Vodafone needs"
   },
   "211f093c-2666-4f6c-a7fe-ee92f6f78795": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T03:02:03.355Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:40:24.354Z",
     "section": "technology",
     "title": "China successfully uses giant floating net to recover rocket booster"
   },
@@ -8964,8 +8964,8 @@
   },
   "e7b9bc92-671e-45a9-a2f1-e156707d1432": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T03:02:46.318Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:40:24.878Z",
     "section": "markets",
     "title": "Growing UK pension surpluses fuel debate over what to do with excess funds"
   },
@@ -9356,8 +9356,8 @@
   },
   "cc095686-ae83-48c7-9eb3-7dfedd51b653": {
     "status": "failed",
-    "attempts": 1,
-    "at": "2026-12-16T03:04:40.349Z",
+    "attempts": 2,
+    "at": "2026-12-16T03:40:27.691Z",
     "section": "markets",
     "title": "Private equity’s new vibe check"
   },
@@ -9425,9 +9425,9 @@
     "title": "Ministers to make YouTube and Meta boost prominence of UK news"
   },
   "0f3e33d2-0b9e-481d-a911-245d8cc01a9c": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:05:02.297Z",
+    "at": "2026-12-16T03:43:30.336Z",
     "section": "technology",
     "title": "Big Tech is stoking unrest in the UK. Why?"
   },
@@ -9481,9 +9481,9 @@
     "title": "Jet fuel prices tumble on prospect of renewed Gulf exports"
   },
   "1ec145cd-ab31-444e-ade3-8251bc73dc5b": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:05:17.099Z",
+    "at": "2026-12-16T03:43:30.009Z",
     "section": "markets",
     "title": "Nuclear watchdog chief pitches ‘leaner’ UN in secretary-general bid"
   },
@@ -9502,9 +9502,9 @@
     "title": "Europe lacks a geopolitical strategy for digital money"
   },
   "2c035597-67d0-4f70-8f0d-caf9312101be": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:05:22.926Z",
+    "at": "2026-12-16T03:43:30.297Z",
     "section": "lex",
     "title": "BMW sounds the alarm as China squeezes Europe’s carmakers"
   },
@@ -9614,23 +9614,23 @@
     "title": "Hedge funds bet against European carmakers on Chinese competition fears"
   },
   "e15b0d7e-ff6b-4f16-ba7a-4068feddb828": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:05:55.319Z",
+    "at": "2026-12-16T03:43:30.188Z",
     "section": "technology",
     "title": "OpenAI spending hit $34bn last year ahead of planned IPO"
   },
   "d63c5138-bf81-4c7d-b39a-434499d09c8f": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:05:55.756Z",
+    "at": "2026-12-16T03:43:37.067Z",
     "section": "markets",
     "title": "ConocoPhillips set to sign deal with Syria to revive gas production"
   },
   "2b70ee79-c22f-4685-b96c-45b4db817558": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:06:01.185Z",
+    "at": "2026-12-16T03:43:37.676Z",
     "section": "markets",
     "title": "UK financial regulator gears up to levy bigger fines"
   },
@@ -9677,9 +9677,9 @@
     "title": "US insurance rulemaker probes credit risks tied to data centres"
   },
   "77affaa7-5da8-4a85-bc7c-eb59b75a72b0": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:06:17.157Z",
+    "at": "2026-12-16T03:43:37.963Z",
     "section": "technology",
     "title": "Elon Musk is a real-life Bond villain"
   },
@@ -9789,9 +9789,9 @@
     "title": "Trump’s $100,000 H-1B visa fee blocked by judge"
   },
   "7d05294f-24d4-4d38-8692-b04b616d3256": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:06:48.782Z",
+    "at": "2026-12-16T03:43:37.730Z",
     "section": "ft-view",
     "title": "The incredible shrinking influence of Putin’s Russia"
   },
@@ -9831,9 +9831,9 @@
     "title": "Wasting China’s solar panel surplus is madness"
   },
   "77982a06-7d75-45a4-a64f-f8dc89a6a626": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:07:01.106Z",
+    "at": "2026-12-16T03:43:43.978Z",
     "section": "technology",
     "title": "SpaceX signs $30bn deal to lease computing capacity to Google"
   },
@@ -9950,9 +9950,9 @@
     "title": "Former UBS private credit fund says law firm helped defraud it of $145mn"
   },
   "9e88604c-ac66-4665-8655-3be64db5dbd9": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:07:33.337Z",
+    "at": "2026-12-16T03:43:44.641Z",
     "section": "markets",
     "title": "Tweaks to the BoJ’s balance sheet plans in June could follow bond volatility"
   },
@@ -9964,23 +9964,23 @@
     "title": "Andrew Left’s fraud conviction leaves Wall Street asking: what are the rules?"
   },
   "d26faf9d-6ef0-4480-ab80-bac6a36fe173": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:07:38.604Z",
+    "at": "2026-12-16T03:43:45.154Z",
     "section": "technology",
     "title": "Inside Alexandr Wang’s bid to revive Meta’s AI edge"
   },
   "525db61f-bd67-42f6-9af8-7e6338e56d22": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:07:40.096Z",
+    "at": "2026-12-16T03:43:51.191Z",
     "section": "markets",
     "title": "Why Richard Nixon torpedoed the global monetary system"
   },
   "dfdfee64-d3fb-487a-9019-1926387b0ef1": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:07:40.539Z",
+    "at": "2026-12-16T03:43:51.849Z",
     "section": "markets",
     "title": "Cliffwater’s flagship private credit fund redemption requests hit 17%"
   },
@@ -10013,9 +10013,9 @@
     "title": "What Berkshire’s life after Buffett looks like"
   },
   "7998db0a-22d1-4b80-b861-2e8b2448e97f": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:07:51.447Z",
+    "at": "2026-12-16T03:43:52.078Z",
     "section": "technology",
     "title": "Florida sues OpenAI and Altman for ‘hurting’ children"
   },
@@ -10041,9 +10041,9 @@
     "title": "Intel looks to level up in AI race"
   },
   "bc435fa9-05f7-4c1b-81fa-9ba9628fc629": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:07:58.891Z",
+    "at": "2026-12-16T03:43:52.448Z",
     "section": "markets",
     "title": "Ritz-Carlton Yacht lenders ease terms to keep luxury cruise line afloat"
   },
@@ -10055,9 +10055,9 @@
     "title": "Ferrari’s Luce is a free option on a whole new market"
   },
   "70da79bb-6efa-42ae-bd68-0071495dda29": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:08:03.541Z",
+    "at": "2026-12-16T03:43:58.628Z",
     "section": "markets",
     "title": "More than half of shadow fleet oil tankers pose environmental disaster risk"
   },
@@ -10069,9 +10069,9 @@
     "title": "How Iran’s military harnesses western AI"
   },
   "b971947c-3ff3-49aa-99e5-ec0c3c0d0705": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:08:06.959Z",
+    "at": "2026-12-16T03:43:59.175Z",
     "section": "technology",
     "title": "Jamming-resistant radio maker seeks $3bn-plus sale"
   },
@@ -10083,9 +10083,9 @@
     "title": "AI is here. What do you want from it?"
   },
   "852ce554-d4cc-4857-b926-1b4ea715d25a": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:08:10.934Z",
+    "at": "2026-12-16T03:43:58.887Z",
     "section": "alphaville",
     "title": "FTAV’s Friday charts quiz"
   },
@@ -10104,9 +10104,9 @@
     "title": "The Asian currency trading at ‘crisis’ levels despite an AI chip bonanza"
   },
   "fd0aec4a-50d1-4594-b489-7420bd0b4268": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:08:16.186Z",
+    "at": "2026-12-16T03:43:59.629Z",
     "section": "technology",
     "title": "Anthropic finalises $65bn funding deal to surpass OpenAI’s valuation"
   },
@@ -10125,9 +10125,9 @@
     "title": "EU wants crisis powers to seize control of chip supplies"
   },
   "3c9d2424-bd71-4190-98d4-db32f6626ef4": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:08:21.252Z",
+    "at": "2026-12-16T03:44:05.828Z",
     "section": "markets",
     "title": "Exxon fracks its blue state exit"
   },
@@ -10188,16 +10188,16 @@
     "title": "Halifax and TSB have outlived their brand-name usefulness"
   },
   "b8ef4d81-d3b7-452e-a8dd-6a33b6af050b": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:08:38.527Z",
+    "at": "2026-12-16T03:44:05.888Z",
     "section": "gillian-tett",
     "title": "The 18th-century woman who made saving possible for the poor"
   },
   "5ba4690b-8b98-43b3-ba0b-f2ec5591a572": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:08:41.442Z",
+    "at": "2026-12-16T03:44:06.644Z",
     "section": "technology",
     "title": "UK law firm Pinsent Masons reprimanded by court over AI error"
   },
@@ -10244,23 +10244,23 @@
     "title": "Tech giants need oversight to protect national security"
   },
   "04f5d191-f5d9-4221-bf62-c34c879ab81b": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:08:53.366Z",
+    "at": "2026-12-16T03:44:06.940Z",
     "section": "technology",
     "title": "Uber weighs higher bid for Delivery Hero after €11.5bn offer rebuffed"
   },
   "03a170e4-b951-4a95-bbd1-7b13142e21d0": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:08:56.391Z",
+    "at": "2026-12-16T03:44:13.255Z",
     "section": "ft-view",
     "title": "How the Premier League became a UK economic asset"
   },
   "d0fc0074-86f1-46ec-bf80-9bbb6abb2c24": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:08:57.834Z",
+    "at": "2026-12-16T03:44:13.301Z",
     "section": "markets",
     "title": "US oil producers increase output to capture price surge from Iran war"
   },
@@ -10293,9 +10293,9 @@
     "title": "A gargantuan energy deal for the AI age"
   },
   "96b82dc9-b3e5-4acb-adcd-f84046b85214": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:09:07.184Z",
+    "at": "2026-12-16T03:44:13.416Z",
     "section": "markets",
     "title": "The Musk banker who took a back seat to Goldman Sachs"
   },
@@ -10328,9 +10328,9 @@
     "title": "Post Office replaces Fujitsu after Horizon scandal"
   },
   "c4dc62eb-2dc0-47b3-bcd5-0c4495872783": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:09:15.763Z",
+    "at": "2026-12-16T03:44:14.186Z",
     "section": "technology",
     "title": "SpaceX’s China-less IPO and other astronomical figures"
   },
@@ -10342,9 +10342,9 @@
     "title": "The benefits of an investment bubble"
   },
   "84b4ba01-3273-4d84-b794-23affedee710": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:09:20.078Z",
+    "at": "2026-12-16T03:44:20.887Z",
     "section": "technology",
     "title": "Samsung reaches last-minute deal to avert strike over AI riches"
   },
@@ -10426,9 +10426,9 @@
     "title": "Anthropic to brief global financial watchdog on cyber flaws exposed by Mythos"
   },
   "32ff9d8d-0103-42f8-8a78-10e2216b8fe2": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:09:42.768Z",
+    "at": "2026-12-16T03:44:21.072Z",
     "section": "markets",
     "title": "Iran war hits Americans with $40bn fuel bill"
   },
@@ -10461,9 +10461,9 @@
     "title": "Lex. How Britain can tackle its mountain of unpaid energy bills"
   },
   "7dc55e0a-d394-4323-b3e1-80293b600b1b": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:09:53.975Z",
+    "at": "2026-12-16T03:44:20.785Z",
     "section": "technology",
     "title": "Tech titans should pick up the phone — and so should the rest of us"
   },
@@ -10524,23 +10524,23 @@
     "title": "Big Tech gets a win on counting ‘clean’ offsets against gas-powered AI boom"
   },
   "bbab4ea7-bb54-47fd-98c9-bb66fb52c78f": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:10:09.415Z",
+    "at": "2026-12-16T03:44:21.755Z",
     "section": "markets",
     "title": "Saudi Arabia launched strikes against Iran"
   },
   "23eb0905-45b0-4ecc-b12a-5bd9fbb0b40f": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:10:13.111Z",
+    "at": "2026-12-16T03:44:28.040Z",
     "section": "lex",
     "title": "Brown-Forman’s $17bn bid rejection leaves a bitter taste"
   },
   "253cfb6e-74de-49c5-8394-92214e34428c": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:10:14.989Z",
+    "at": "2026-12-16T03:44:28.297Z",
     "section": "markets",
     "title": "Why UK assets are attractive despite the storm"
   },
@@ -10566,9 +10566,9 @@
     "title": "MUFG seeks to offload risk tied to $2bn of private credit loans"
   },
   "3715879c-35ac-400d-9e01-7171fd76b86c": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:10:22.587Z",
+    "at": "2026-12-16T03:44:28.341Z",
     "section": "technology",
     "title": "Bezos’s Blue Origin weighs first external fundraising"
   },
@@ -10622,9 +10622,9 @@
     "title": "Will AI turn us all into hipsters and artisans?"
   },
   "d1d80e80-08ed-43c1-86e9-4ca04f0edb3f": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:10:37.110Z",
+    "at": "2026-12-16T03:44:29.491Z",
     "section": "lex",
     "title": "Why personalised pricing could be a good deal for shoppers"
   },
@@ -10664,16 +10664,16 @@
     "title": "NHS to grant Palantir contractors ‘unlimited access’ to patient data"
   },
   "a4e41434-b047-485f-a5e1-0e88277f8aae": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:10:49.509Z",
+    "at": "2026-12-16T03:44:35.331Z",
     "section": "markets",
     "title": "American agriculture is broken"
   },
   "4c3aad70-e0cb-46a2-95d5-15d11b6bf818": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:10:50.420Z",
+    "at": "2026-12-16T03:44:35.621Z",
     "section": "technology",
     "title": "The Big Read. Life without US tech"
   },
@@ -10762,9 +10762,9 @@
     "title": "Kalshi valuation quadruples to $22bn in less than a year"
   },
   "a55fb3cb-2b04-4608-9b96-6544e8b803df": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:11:15.782Z",
+    "at": "2026-12-16T03:44:35.681Z",
     "section": "markets",
     "title": "FT Magazine. How the oilman’s president boosted a green transition"
   },
@@ -10818,9 +10818,9 @@
     "title": "Lex. US shale oil producers are wise to avoid the temptation of higher prices"
   },
   "ce8a1b9d-1427-472f-9585-294c7af2e0fb": {
-    "status": "failed",
+    "status": "ok",
     "attempts": 1,
-    "at": "2026-12-16T03:11:32.566Z",
+    "at": "2026-12-16T03:44:36.653Z",
     "section": "technology",
     "title": "JPMorgan and BlackRock bosses play down talk of AI bubble"
   },
@@ -17773,5 +17773,1363 @@
     "section": "technology",
     "title": "The case of the time-travelling CVs",
     "note": "restored from corpus 2026-12-16"
+  },
+  "4c68055a-263f-4237-95c6-44fc77faad21": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:44:42.658Z",
+    "section": "markets",
+    "title": "Trump family crypto venture sues major backer for defamation"
+  },
+  "08dec3e1-7a18-4d48-94e8-f91e3531d276": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:44:42.733Z",
+    "section": "markets",
+    "title": "Fortress expands in US legal market with personal injury law firm deal"
+  },
+  "cc3c23a5-2b98-4bf4-a08f-d2e15f00637d": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:44:43.421Z",
+    "section": "markets",
+    "title": "Canada’s beef producers say Mercosur trade deal will devastate industry"
+  },
+  "fdc6aa8a-538a-4f1d-b1b9-a0ce0cd2a5ac": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:44:43.812Z",
+    "section": "markets",
+    "title": "More than double the gas stuck in Hormuz is wasted each year, IEA says"
+  },
+  "34d903f9-c92f-4292-9e03-112149522951": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:44:50.234Z",
+    "section": "technology",
+    "title": "‘It’s crucial’: how AI is reshaping the fragrance industry"
+  },
+  "ee8a0604-84cb-44da-bb33-f36818944581": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:44:50.322Z",
+    "section": "markets",
+    "title": "America’s retail army now rules the stock market"
+  },
+  "192fdb74-3a8e-4871-a156-9389b68b1fa2": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:44:50.610Z",
+    "section": "technology",
+    "title": "Recruiters turn to AI in quest to find the perfect connection"
+  },
+  "83d514d0-5553-4341-a225-02d8dd28ade3": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:44:50.654Z",
+    "section": "technology",
+    "title": "Lessons from the agentic AI trailblazers"
+  },
+  "286f4b2c-27a6-4f99-a62c-8ec092823483": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:44:56.663Z",
+    "section": "markets",
+    "title": "Why markets are surging in spite of war"
+  },
+  "2ea1ab0e-fe66-4b84-abe1-8ebd9a06cb47": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:44:56.763Z",
+    "section": "technology",
+    "title": "The couple fighting a 52m-high data centre next door"
+  },
+  "54f24944-436b-472b-9809-ba76c609bd6d": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:44:56.905Z",
+    "section": "markets",
+    "title": "Indonesia boosts payouts for delivery drivers in holiday handout"
+  },
+  "38969e97-92e4-4066-a554-27274d32d545": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:44:57.249Z",
+    "section": "technology",
+    "title": "Shares in Japanese toilet maker Toto soar on AI-related pivot"
+  },
+  "617337d9-b5d0-4b16-b124-dbe6d61fbdab": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:45:02.850Z",
+    "section": "markets",
+    "title": "Lex. TK Elevator sale shows private equity’s elevator pitch still works"
+  },
+  "4cb43bed-89a1-46f3-add3-2c5430ff465a": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:45:03.536Z",
+    "section": "markets",
+    "title": "Blue Owl draws in $9bn as private credit market cools"
+  },
+  "542f22f4-f7c5-4648-a276-dc7a1f535a7c": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:45:03.634Z",
+    "section": "gillian-tett",
+    "title": "How bots could help revive democracy"
+  },
+  "63133c10-dac7-41f0-8c9f-831fc5f9ebf6": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:45:03.679Z",
+    "section": "markets",
+    "title": "US stocks hit record highs in Wall Street’s best month since 2020"
+  },
+  "6247449b-5a73-47a8-8cd4-c8ef295e6776": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:45:09.046Z",
+    "section": "technology",
+    "title": "Israel rushed laser system to UAE to fend off Iran’s missiles"
+  },
+  "87c0873a-cf48-4801-98f0-24cb8b53013a": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:45:09.746Z",
+    "section": "markets",
+    "title": "First Brands’ creditor sues BDO over car parts maker’s collapse"
+  },
+  "184f1dce-7ee5-4796-ae82-e18250737815": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:45:10.255Z",
+    "section": "ft-view",
+    "title": "Jay Powell’s defiant curtain call"
+  },
+  "f546e4fd-0fa9-43f0-be92-720cc240e4dc": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:45:10.429Z",
+    "section": "markets",
+    "title": "Bond investors brace for ‘volatile’ Fed transition as Powell stays on"
+  },
+  "0ed06464-a330-4901-87df-bea8a72f382b": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:48:15.744Z",
+    "section": "technology",
+    "title": "Is AI increasing access to justice?"
+  },
+  "487644ca-a333-476a-be8b-e1f4d95ddb82": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:48:16.186Z",
+    "section": "technology",
+    "title": "AI companies are just companies"
+  },
+  "4fac437f-a4cd-42ac-b1ae-f39957b7a42f": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:48:16.268Z",
+    "section": "technology",
+    "title": "Musk says he was ‘a fool’ to fund the launch of OpenAI"
+  },
+  "00164483-f0ad-42d6-9efc-f6500947d3f0": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:48:16.330Z",
+    "section": "markets",
+    "title": "The energy crisis is no excuse for bad subsidies"
+  },
+  "d20eb122-68ff-4a23-b35e-c78d4c27b6f1": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:48:23.151Z",
+    "section": "lex",
+    "title": "UBS’s bumper profit both helps and hinders its case on capital rules"
+  },
+  "a71a1ecf-a238-4827-800b-ee486f07d409": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:48:23.533Z",
+    "section": "technology",
+    "title": "China’s Mao-era regulator in a stand-off with Meta over AI"
+  },
+  "e8f55257-fe37-42f8-bca5-8c5ea6af5629": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:48:23.580Z",
+    "section": "technology",
+    "title": "The battle of the AI labs"
+  },
+  "914d0e31-231c-4663-9b39-c81d80187aef": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:48:24.068Z",
+    "section": "technology",
+    "title": "Rage in the age of X"
+  },
+  "88e42b1b-7656-48ef-b689-71588498d200": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:48:30.443Z",
+    "section": "gillian-tett",
+    "title": "Hitting the Buffers: The 1873 railway bust that broke one of America’s greatest financiers"
+  },
+  "46a534bb-7c13-41b1-b686-455d41b70070": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:48:30.979Z",
+    "section": "markets",
+    "title": "DR Congo creates $100mn ‘Mining Guard’ to protect critical minerals"
+  },
+  "01ba12b1-f78d-4b5c-9d40-2e4874065df9": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:48:31.073Z",
+    "section": "markets",
+    "title": "Argentina’s energy economy booms amid Iran shock"
+  },
+  "667c9a09-8496-4bc3-97ec-e3502a28bfc9": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:48:31.114Z",
+    "section": "technology",
+    "title": "Spotify shares slump as investors fret about impact of price rises"
+  },
+  "def2d5b5-e495-423f-ac79-73c12f20c7c6": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:48:37.577Z",
+    "section": "lex",
+    "title": "Rivian is bringing software-as-a-service to the road"
+  },
+  "c6f29631-aac5-4e9b-a644-926c52d2088d": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:48:38.227Z",
+    "section": "alphaville",
+    "title": "The UK’s 100% debt-to-GDP ratio was a statistical dream"
+  },
+  "1e4c269a-5258-406c-a308-e55c3d5d640f": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:48:38.618Z",
+    "section": "technology",
+    "title": "China blocks Meta’s $2bn purchase of AI group Manus"
+  },
+  "62ccb51a-bb8c-4a9c-b5c8-1c68f0fc1b6c": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:48:40.403Z",
+    "section": "alphaville",
+    "title": "Should private credit be stressing out insurers?"
+  },
+  "7b58bf02-cb35-4586-a087-cb8ba99c18c5": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:48:44.904Z",
+    "section": "technology",
+    "title": "Advertisers seek to capitalise on the promise of AI"
+  },
+  "36a5ae05-bfa2-4e74-af35-8ba9e3d76ca3": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:48:44.921Z",
+    "section": "technology",
+    "title": "The tensions behind Palantir’s efforts to transform English healthcare"
+  },
+  "c0e16cf8-b44b-435f-9b07-83d8f011693a": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:48:47.637Z",
+    "section": "technology",
+    "title": "Jeff Bezos’s AI lab in talks over taking London office space at King’s Cross"
+  },
+  "4dbb8d92-a6a5-4420-9741-b50111454fa9": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:48:47.907Z",
+    "section": "ft-view",
+    "title": "The Iran war shock for developing nations"
+  },
+  "4652e9cf-8b59-41eb-9c5e-b48f4f7ecd8c": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:48:52.226Z",
+    "section": "markets",
+    "title": "Marketing collective The Independents explores $1bn stake sale"
+  },
+  "2429f0f0-b685-4747-b425-bf8001a2e94c": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:48:52.311Z",
+    "section": "technology",
+    "title": "Interview. Google banks on AI edge to catch up to cloud rivals Amazon and Microsoft"
+  },
+  "fef3bc59-358a-4e43-aef1-e61194d8b908": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:48:54.230Z",
+    "section": "technology",
+    "title": "FT Magazine. The incredible double life of a spyware salesman turned spy"
+  },
+  "a0b83a1d-78d3-4097-a5a7-fbc11b250f5e": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:48:55.123Z",
+    "section": "markets",
+    "title": "Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks"
+  },
+  "643a8dfb-444a-4008-a492-8f376cce7db5": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:48:59.035Z",
+    "section": "alphaville",
+    "title": "FTAV’s Friday charts quiz"
+  },
+  "2cf36d19-ebd8-4c99-bb6f-d32abb7e0aba": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:48:59.436Z",
+    "section": "markets",
+    "title": "US health secretary’s son launches investment fund tied to health movement"
+  },
+  "db125c22-0af1-4967-b067-28a6d8997a96": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:49:01.425Z",
+    "section": "markets",
+    "title": "ECB steps up its challenge to Visa and Mastercard"
+  },
+  "4492c0d6-855b-4164-9ae5-f4d855a95f1e": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:49:02.050Z",
+    "section": "technology",
+    "title": "Cohere and Aleph Alpha agree $20bn transatlantic AI tie-up"
+  },
+  "c1ba98cf-0cab-4021-937f-2ea7ace72693": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:49:06.290Z",
+    "section": "ft-view",
+    "title": "The welcome return of German military might"
+  },
+  "f5776fd6-22f3-43d1-806b-9858b64cfd18": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:49:06.465Z",
+    "section": "technology",
+    "title": "Microsoft to offer 7% of US staff voluntary redundancy for the first time"
+  },
+  "83471489-7a28-403e-a96e-d59381de02bf": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:49:08.480Z",
+    "section": "technology",
+    "title": "Thiel-backed start-up Stark expands into defensive drones"
+  },
+  "81d56337-1f9c-4378-bfcc-4a4caf5b9b25": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:49:09.279Z",
+    "section": "technology",
+    "title": "Will AI widen inequality between workers?"
+  },
+  "99c6303e-f8d0-441e-b869-6d9496874b64": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:49:13.058Z",
+    "section": "technology",
+    "title": "Anthropic and Freshfields agree deal to create legal AI tools"
+  },
+  "f7c65d8e-aed1-4767-9ea3-9715cb8a24e0": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:49:13.529Z",
+    "section": "technology",
+    "title": "DeepSeek targets $20bn valuation to stop poaching of staff"
+  },
+  "7cd1ed04-6121-4263-b936-d5d020e5111c": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:49:16.520Z",
+    "section": "technology",
+    "title": "Beijing’s auto bash and Coupang under scrutiny"
+  },
+  "c3b70fde-3e8a-4661-a4cb-7dc1564f43b1": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:49:16.776Z",
+    "section": "markets",
+    "title": "US farmers reel from spiralling prices due to Iran war"
+  },
+  "6ca9125f-f6fa-47ed-9a3b-5202757c02e9": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:49:20.173Z",
+    "section": "markets",
+    "title": "Lex. SpaceX and Tesla are on an inevitable collision course"
+  },
+  "86fa539b-dfbe-4f29-a60e-8d572e9ddbce": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:49:20.661Z",
+    "section": "technology",
+    "title": "Intel lifted as Musk says his Terafab will use its latest chipmaking tech"
+  },
+  "7ce83108-9f2d-48b4-8ce1-28865045bd67": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:49:23.918Z",
+    "section": "technology",
+    "title": "Tesla boosts spending plans to $25bn as Musk doubles down on AI bet"
+  },
+  "aa0cb637-05ac-4f01-a046-fb31a87387d6": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:49:24.193Z",
+    "section": "markets",
+    "title": "EU rethinks opposition to Arctic oil and gas drilling"
+  },
+  "12e36e02-7ff9-4a45-9544-872822fe9c97": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:49:27.980Z",
+    "section": "technology",
+    "title": "Insurers move to cap cyber payouts related to AI and ‘LLMjacking’"
+  },
+  "4ed3ab7a-94eb-450c-bfbc-0c470ce369f2": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:49:28.165Z",
+    "section": "technology",
+    "title": "Pennsylvania’s chipmaking comeback left in limbo under Donald Trump"
+  },
+  "92388557-4223-4891-8724-13518238f352": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:49:31.129Z",
+    "section": "technology",
+    "title": "JetBlue pressed by US lawmakers over suspected surveillance pricing"
+  },
+  "64f88c2b-5013-485a-9009-49a4cfe01e55": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:49:31.530Z",
+    "section": "technology",
+    "title": "Smartphones to be banned in schools in England"
+  },
+  "0d0881a5-c2a3-4475-bb31-7e7dfe49bca7": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:49:35.257Z",
+    "section": "technology",
+    "title": "The annoyance economy isn’t going anywhere"
+  },
+  "e6761cd4-4a35-4fa1-b7b9-e52245578e41": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:49:35.727Z",
+    "section": "unhedged",
+    "title": "The looming battle over the Fed’s balance sheet"
+  },
+  "d0dff36f-fa29-4a88-93d0-e7be0a58eba9": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:49:39.018Z",
+    "section": "technology",
+    "title": "Airbnb adds hotels to its platform in bid to boost growth"
+  },
+  "dfc4dd67-01ff-436e-bd8e-229f9fe77d6c": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:49:40.061Z",
+    "section": "markets",
+    "title": "France’s CB seeks to lead European fightback against Visa and Mastercard"
+  },
+  "f500b8d5-9a9d-4d0a-86db-e91b345b1f4d": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:49:41.824Z",
+    "section": "markets",
+    "title": "When keeping it in cash is the dangerous option"
+  },
+  "3209c42d-ca07-4475-801b-eeb864f49a0e": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:49:42.918Z",
+    "section": "markets",
+    "title": "Bonus: A US shale pioneer on the Middle East war"
+  },
+  "f07ffad1-8453-48c9-b801-2fcb0c0daf58": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:49:46.233Z",
+    "section": "ft-view",
+    "title": "The risks of Mythos are no myth"
+  },
+  "d2bac4c7-e8d6-43af-a623-96d0de600d5f": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:49:47.220Z",
+    "section": "lex",
+    "title": "Intertek is going to be broken up: the question is by whom"
+  },
+  "2326b52c-9dc4-43d4-8e1f-f61429ff365b": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:49:48.644Z",
+    "section": "markets",
+    "title": "MFS collapse prompts surge in national insolvency rates"
+  },
+  "dcfc68a4-3473-4ffe-a178-edf3650bc3f9": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:49:49.260Z",
+    "section": "technology",
+    "title": "Is it wrong to beg for freebies?"
+  },
+  "386404bb-b1ce-426a-93b5-d7502790ad8c": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:49:52.382Z",
+    "section": "technology",
+    "title": "Uber expands its stake in Delivery Hero in €270mn deal"
+  },
+  "1c89d041-f46f-4190-b9b0-3565c0cdd079": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:49:53.489Z",
+    "section": "technology",
+    "title": "Netflix founder Reed Hastings to step down from board"
+  },
+  "482a3067-602e-4111-931c-eaa8b1edc8dc": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:49:54.730Z",
+    "section": "technology",
+    "title": "OnlyFans-style age checks should be social media standard, says Starmer"
+  },
+  "addbcf9e-d352-417b-af1c-ab1acae35771": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:49:55.446Z",
+    "section": "technology",
+    "title": "Crypto and AI Pacs raise $250mn ahead of US midterm elections"
+  },
+  "7e092197-1671-490f-8adc-2df91d8d039f": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:49:58.883Z",
+    "section": "technology",
+    "title": "FT Magazine. It’s clear we won’t regulate AI for safety’s sake"
+  },
+  "708c0fe1-fd67-430d-93ff-027248d0e132": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:49:59.601Z",
+    "section": "technology",
+    "title": "China’s surging chip tool imports from south-east Asia"
+  },
+  "b4b172fa-47a7-464e-92f0-73f3c7d055b7": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:50:00.822Z",
+    "section": "technology",
+    "title": "British investor builds $500mn stake in TikTok owner"
+  },
+  "fad9d0ca-0b7a-4c22-8cfe-fb26fea9219b": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:50:01.837Z",
+    "section": "markets",
+    "title": "The tax-focused hedge fund craze taking over Wall Street"
+  },
+  "fe3d1ad7-ffd3-40f3-a35a-4d00a351687d": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:50:05.013Z",
+    "section": "technology",
+    "title": "Thomson Reuters faces growing pressure over US immigration work"
+  },
+  "3e91f018-d9c1-4ef4-a416-f80c97d930d8": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:50:06.012Z",
+    "section": "markets",
+    "title": "Goldman president warns private credit funds are not marketed properly"
+  },
+  "a628efc5-8d04-4863-9818-bb78436b508b": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:50:07.119Z",
+    "section": "technology",
+    "title": "Rheinmetall wins €300mn drone order from German armed forces"
+  },
+  "ac2e5ac3-5d19-49f4-b958-578a5e265e3c": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:50:07.892Z",
+    "section": "technology",
+    "title": "Can the traditional British tabloid survive the digital age?"
+  },
+  "04ac7917-940b-4606-be5f-9eb895a7d982": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:12.449Z",
+    "section": "technology",
+    "title": "OpenAI investors question $852bn valuation as strategy shifts"
+  },
+  "ff701533-aa19-4ab0-80ff-70c9420f37d9": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:12.564Z",
+    "section": "technology",
+    "title": "Senior NHS officials warned staff over criticising rollout of Palantir platform"
+  },
+  "65de5438-234a-4da3-9dbd-44b6eb0bda23": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:12.832Z",
+    "section": "markets",
+    "title": "How Trump’s ‘Project Vault’ risks upending strategic minerals market"
+  },
+  "7529e4cd-e336-4b75-917b-84f91bc48437": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:12.874Z",
+    "section": "technology",
+    "title": "Big Tech’s $300mn election war chest rattles Democrats"
+  },
+  "a18ae560-d0c4-444c-a3b9-6e05288ff778": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:19.063Z",
+    "section": "markets",
+    "title": "Gold’s surge puts margins under the spotlight"
+  },
+  "14cf1ad5-a897-4a91-aaf3-f93d61c8c6c6": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:19.693Z",
+    "section": "markets",
+    "title": "Private credit exposure turns investors away from US life insurers"
+  },
+  "54003e09-03dd-4a45-90d3-98354f8aadfb": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:20.435Z",
+    "section": "markets",
+    "title": "The risks of Trump’s Strait of Hormuz blockade plan"
+  },
+  "d3ba0017-981e-4ef8-b0e9-fc3276d5161b": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:20.776Z",
+    "section": "technology",
+    "title": "Trump deletes ‘Jesus’ post after backlash from allies"
+  },
+  "4b258818-4935-4507-b554-bccc5fd05b66": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:26.517Z",
+    "section": "markets",
+    "title": "Who lost the UK bond market?"
+  },
+  "4651ae29-51b2-416c-89bd-3427617b131a": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:26.912Z",
+    "section": "technology",
+    "title": "Breaking cover: the future of the business book"
+  },
+  "ec7bb366-9643-47ce-9909-fc5ad4864ae5": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:27.602Z",
+    "section": "technology",
+    "title": "UK financial regulators rush to assess risks of Anthropic’s latest AI model"
+  },
+  "12eaae3a-e1b8-47a0-9006-70fe319b130a": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:28.494Z",
+    "section": "technology",
+    "title": "Will Google’s TurboQuant algorithm hurt AI demand for memory chips?"
+  },
+  "bf147394-4a9a-4397-989e-5a4eac755e9a": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:33.830Z",
+    "section": "lex",
+    "title": "Jacob’s Creek should come in smaller bottles"
+  },
+  "def1709c-7f1e-403e-93a1-7ed2cfd91166": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:34.152Z",
+    "section": "technology",
+    "title": "The UK police’s latest problem: crowds of unruly teens"
+  },
+  "abb93a6f-9060-4095-8045-84b97d394a4c": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:34.364Z",
+    "section": "technology",
+    "title": "Anthropic closes in on OpenAI as US business use surges"
+  },
+  "744d2c77-a34e-4ca0-9f0e-ce8cdcdee483": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:35.470Z",
+    "section": "technology",
+    "title": "Clients’ barrage of AI-generated queries risks pushing up lawyers’ fees"
+  },
+  "8ab0fc62-b6ec-4b31-a8d7-cb076c9b0fb4": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:41.056Z",
+    "section": "technology",
+    "title": "Trump touts Palantir’s ‘war’ role after short seller attack"
+  },
+  "f3f8231a-f399-4f51-b95e-2c37dcd3a85e": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:41.322Z",
+    "section": "ft-view",
+    "title": "Trump is surrendering America’s moral leadership"
+  },
+  "212135e1-f66d-4c0e-bd51-8a8fbd3ae3ba": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:41.689Z",
+    "section": "markets",
+    "title": "BP’s Exxon emulation lands it in hot water"
+  },
+  "b39da303-3188-447b-8b65-3dd8dad8b59a": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:42.715Z",
+    "section": "technology",
+    "title": "China’s Alibaba shifts towards revenue over open-source AI"
+  },
+  "411b421d-f4cf-4ffe-b0b8-36c934be3cbb": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:48.148Z",
+    "section": "technology",
+    "title": "Interview. From bingo to Melbourne flower show: Humanitix uses ticket fees as ‘engine for good’"
+  },
+  "b167c6d3-b982-482a-98c3-5303a7b80c6a": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:48.331Z",
+    "section": "technology",
+    "title": "China lures home its top AI talent from Silicon Valley"
+  },
+  "55e8cba9-d09c-4f94-b710-4ab447b987f9": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:48.919Z",
+    "section": "technology",
+    "title": "xAI sues Colorado over first state AI anti-discrimination law"
+  },
+  "b69f8599-eaf1-477a-a5a8-60a715e56a04": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:50.312Z",
+    "section": "technology",
+    "title": "The AI job loss story is all about bundles"
+  },
+  "d43ae1d7-4df4-465c-afe1-418b168e3ae8": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:55.370Z",
+    "section": "markets",
+    "title": "Vance to lead US talks with Iran as Israeli strikes imperil ceasefire"
+  },
+  "c7499763-5630-4ab9-9d10-0e22ab88e674": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:55.382Z",
+    "section": "markets",
+    "title": "US oil exports to hit record as Iran war triggers race for supplies"
+  },
+  "1ac7a046-329c-4036-b01e-f2291dde28ca": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:56.123Z",
+    "section": "technology",
+    "title": "NHS data chief pushes for deeper rollout of Palantir technology despite outcry"
+  },
+  "2868ed5b-865f-4491-a78e-c84967d50c34": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:53:57.500Z",
+    "section": "markets",
+    "title": "Middle East war day 40 as it happened: Ceasefire under pressure as strikes persist; JD Vance to lead US delegation in Islamabad talks"
+  },
+  "114db5d3-4c48-45e1-8772-b61dac45d0f4": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:54:02.546Z",
+    "section": "markets",
+    "title": "Extreme weather is already costing global businesses"
+  },
+  "f1c0b0d4-7769-45b4-95b5-870fa9752a76": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:54:02.826Z",
+    "section": "markets",
+    "title": "Exxon warns of $6.5bn hit from Iran war"
+  },
+  "28dfa485-3c88-4963-82f8-5530a72792fe": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:54:02.942Z",
+    "section": "technology",
+    "title": "The dystopian fantasy of uselessness"
+  },
+  "59249643-a221-4494-bcb5-62e5f4fedc8e": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:54:03.651Z",
+    "section": "technology",
+    "title": "Anthropic rolls out cyber AI model days after source code leak"
+  },
+  "3053b547-5e55-4520-9b95-828c417a5d79": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:54:08.749Z",
+    "section": "markets",
+    "title": "UK considers testing AI models used by banks"
+  },
+  "82f8d137-49db-446a-8945-f98bcda42628": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:54:09.208Z",
+    "section": "technology",
+    "title": "Samsung forecasts record profit on AI boom"
+  },
+  "04f5d454-28cd-4b26-b3b3-16ca94b9fb82": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:54:09.444Z",
+    "section": "markets",
+    "title": "Saudi Arabia charges record premium for its oil"
+  },
+  "53db0c3d-c897-4ccd-8517-5ad392dfa252": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:54:10.044Z",
+    "section": "markets",
+    "title": "Iran allows Iraqi ships through Hormuz strait"
+  },
+  "16bc1f88-0ae0-4de8-91ef-ea947876dc7d": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:54:14.797Z",
+    "section": "technology",
+    "title": "How Trump became tech’s regulator-in-chief"
+  },
+  "05d3776b-5cf9-4a0f-94af-1c7e1c56d034": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:54:15.261Z",
+    "section": "markets",
+    "title": "Starmer’s cost of living tsar calls for rethink on fuel duty rise"
+  },
+  "4bd40966-8f9c-4d8a-ae1e-7919316b23c2": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:54:15.605Z",
+    "section": "technology",
+    "title": "Turbulent markets fuel record year for Alex Gerko’s XTX"
+  },
+  "4fe4972a-3d24-45be-b9fa-a429c432b08e": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:54:16.179Z",
+    "section": "technology",
+    "title": "OpenAI acquires popular tech talk show for ‘low hundreds of millions’"
+  },
+  "3b19fba9-7107-4f93-86d5-3505ea2189d8": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:54:20.957Z",
+    "section": "lex",
+    "title": "MPS turmoil could turn it from predator to prey"
+  },
+  "becb8ed5-ffaa-4c08-ba56-c4d3e468de09": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:54:21.550Z",
+    "section": "technology",
+    "title": "Will AI make it harder for non-graduates to climb the jobs ladder?"
+  },
+  "0eaf3fcd-b342-4301-9474-f90cdeb8eab0": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:54:21.824Z",
+    "section": "lex",
+    "title": "Car park collapse is a warning to leaseback-loving retailers"
+  },
+  "95fda471-0694-4445-8222-30e09b03887b": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:54:22.437Z",
+    "section": "technology",
+    "title": "The Big Read. How Apple fused Japanese craft with Chinese scale"
+  },
+  "080062ff-e555-4e88-860c-a693b2148259": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:57:28.012Z",
+    "section": "technology",
+    "title": "The Big Read. The hidden history behind Apple’s manufacturing power"
+  },
+  "87272792-03e3-4124-a376-1a4baadfd5b2": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:57:28.093Z",
+    "section": "martin-wolf",
+    "title": "The global economy turns out to be more resilient than we had feared"
+  },
+  "95bd87c8-a112-49a5-9b80-c280a6bb4283": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:57:28.157Z",
+    "section": "technology",
+    "title": "Inside the German state trying to break free from Microsoft"
+  },
+  "4c004e97-e582-4f47-89ea-83c126d0df9d": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:57:28.389Z",
+    "section": "markets",
+    "title": "Record number of megadeals agreed in first quarter"
+  },
+  "5c353173-5c60-4ec0-8920-409caf77c4d7": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:57:35.347Z",
+    "section": "markets",
+    "title": "Iran war gives Chinese exporters chance to grab global market share"
+  },
+  "af7e4c2e-cf9b-41d2-8c0c-935126c3ac7e": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:57:35.721Z",
+    "section": "technology",
+    "title": "Huawei comeback loses pace as cloud and phones falter"
+  },
+  "d272c711-178c-4c73-a397-5b8fac200e5f": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:57:35.769Z",
+    "section": "ft-view",
+    "title": "Price controls make a troubling return to the mainstream"
+  },
+  "5c167591-80bb-4290-ae66-7d04112cbd1c": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:57:35.899Z",
+    "section": "technology",
+    "title": "Raspberry Pi profit surges as AI boom lifts demand"
+  },
+  "0a1e069c-adfd-4ea7-9472-0ff64bb63e25": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:57:42.370Z",
+    "section": "technology",
+    "title": "Whoop hits $10bn valuation as health tracking takes off"
+  },
+  "1c4189e9-36af-4779-b862-d868cf2aff76": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:57:43.417Z",
+    "section": "markets",
+    "title": "Foreign central banks sell US Treasuries in wake of Iran war"
+  },
+  "f33e75a0-e64d-4736-867f-e08c741de6ab": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:57:43.461Z",
+    "section": "markets",
+    "title": "Asia turns to coal as Iran war chokes off gas supplies"
+  },
+  "8f7bf88b-95f1-4304-8e6e-8c5a28f9b654": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:57:43.502Z",
+    "section": "technology",
+    "title": "Top energy developer warns on overbuilding power supplies for AI"
+  },
+  "b948ad9a-2219-46d6-ad46-8e7abe51b764": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:57:49.829Z",
+    "section": "markets",
+    "title": "Trump could ask Gulf states to contribute to war costs, says White House"
+  },
+  "8c3514be-8c7b-4d13-a59a-dd8a23fb8c40": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:57:50.779Z",
+    "section": "markets",
+    "title": "Distressed-debt funds target private credit downturn as ‘greatest opportunity’ since 2008"
+  },
+  "fe7f1efb-5a1e-4e82-bda9-95d15603da85": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:57:51.077Z",
+    "section": "technology",
+    "title": "Delaware judge reassigns Musk cases after LinkedIn row"
+  },
+  "4efaf8cd-d415-46bb-8fb9-367e4eb3a781": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:57:51.121Z",
+    "section": "technology",
+    "title": "Eli Lilly signs $2bn deal for AI drug development with Hong Kong biotech"
+  },
+  "c6b73b3b-b04f-44bd-8d69-0694d3ae815c": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:57:56.898Z",
+    "section": "technology",
+    "title": "AI satellite start-ups gain traction with investors ahead of SpaceX IPO"
+  },
+  "0d963580-eabd-40e2-8805-776893b61cc6": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:57:57.450Z",
+    "section": "technology",
+    "title": "The hunger for ‘content’ is keeping us culturally stuck"
+  },
+  "6a3f1938-759d-4ae4-924e-6a0feac14e24": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:57:58.078Z",
+    "section": "technology",
+    "title": "Pro-AI group to spend $100mn on US midterm elections as backlash grows"
+  },
+  "dd7606e1-8350-4d88-8026-7afaaf5a23a5": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:57:58.616Z",
+    "section": "ft-view",
+    "title": "Social media has been put on notice"
+  },
+  "3880176e-d3ac-4311-9052-fdfeaed56a0e": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:58:04.007Z",
+    "section": "technology",
+    "title": "Social media is populist and polarising; AI may be the opposite"
+  },
+  "7660b905-3923-489b-a80c-e2f07c0d767b": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:58:05.279Z",
+    "section": "ft-view",
+    "title": "When dependence on America becomes a vulnerability"
+  },
+  "805f78f3-8da3-4fc0-b860-207a859ac723": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:58:06.270Z",
+    "section": "technology",
+    "title": "The Big Read. Lex in depth: Will the AI data centre boom become a $9tn bust?"
+  },
+  "f2b478a5-d7e0-48f6-bdb4-f9df90f4c7e0": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:58:07.677Z",
+    "section": "technology",
+    "title": "OpenAI makes a ‘Code Red’ turn in strategy"
+  },
+  "18aed4ff-365d-43a4-bbff-e9156f9b3ea3": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:58:10.942Z",
+    "section": "technology",
+    "title": "Ask an Expert. Can Europe break free from US tech dominance? You asked, we answered"
+  },
+  "7325e967-5f4e-40b1-af3f-7d2351781843": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:58:12.431Z",
+    "section": "technology",
+    "title": "Will software engineers survive agentic AI?"
+  },
+  "332c1134-18c4-4e80-a9c3-06aa0c20513e": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:58:13.320Z",
+    "section": "technology",
+    "title": "Carlyle and KKR to build $2bn data centres for US Army"
+  },
+  "fd7d5991-6a8d-43c0-8bfe-5d619972fd08": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:58:14.664Z",
+    "section": "lex",
+    "title": "Banks face a new triple threat: Iran, AI and private credit"
+  },
+  "b8424c5e-74e8-405b-97d3-387c34af5641": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:58:18.047Z",
+    "section": "markets",
+    "title": "KKR and GIP among bidders for Drahi’s multibillion French fibre network"
+  },
+  "c4c1dc52-4e85-4eba-9ba3-e704a0827558": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:58:19.167Z",
+    "section": "martin-wolf",
+    "title": "We must not underestimate the peril for democracy"
+  },
+  "1bb72cf7-5fc6-4ee9-ae76-73f7937407f1": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:58:20.900Z",
+    "section": "markets",
+    "title": "Oil and gas companies seize the chance to lobby for Arctic drilling"
+  },
+  "747a6191-0320-4c21-a80c-cb9627c45e07": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:58:21.925Z",
+    "section": "markets",
+    "title": "Companies speed up debt raising plans amid market volatility"
+  },
+  "c53cfaa8-8db1-49b1-b877-3ac7b2095966": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:58:25.255Z",
+    "section": "technology",
+    "title": "Musk lawyers try to bar judge over LinkedIn ‘like’ cheering legal defeat"
+  },
+  "982bc5d7-e539-45ce-8e28-52b604790d83": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:58:26.073Z",
+    "section": "markets",
+    "title": "Canada and Norway move to capitalise on Iran war oil price surge"
+  },
+  "7087e252-0c24-4ba3-b64e-d1633a7692f0": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:58:29.315Z",
+    "section": "technology",
+    "title": "OpenAI to end Disney deal and Sora video app"
+  },
+  "e27a4caf-9b70-4a3f-a2ca-2d555b7f0a0a": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:58:29.421Z",
+    "section": "markets",
+    "title": "Investors snap up debt to finance Electronic Arts’ $55bn take-private"
+  },
+  "cf89d86d-1456-42ac-89e1-4a8385c453f9": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:58:32.557Z",
+    "section": "technology",
+    "title": "Is Hollywood’s $111bn megadeal Mission Impossible?"
+  },
+  "5d6f924d-2e7e-4a5e-ae20-d4f8e29a7d17": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:58:33.472Z",
+    "section": "technology",
+    "title": "Palantir turns poisonous on the midterms campaign trail"
+  },
+  "3a7476ac-9f3a-4e71-8bed-92968146757a": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:58:36.566Z",
+    "section": "lex",
+    "title": "AI could be a blockbuster — just not for film companies"
+  },
+  "4d29c556-bbd9-490e-a3c8-90f5b894af9e": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:58:36.621Z",
+    "section": "technology",
+    "title": "The VC firm hunting ‘almost unemployable’ misfits"
+  },
+  "556e534d-bbc5-46e0-8965-ec3a13a8871a": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:58:39.514Z",
+    "section": "technology",
+    "title": "US must suspend Nvidia AI chip exports to China, senators say"
+  },
+  "d315cb1c-1e1e-479c-a6d4-b3a817fead3e": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:58:40.350Z",
+    "section": "markets",
+    "title": "Apollo caps investor withdrawals from flagship private credit fund"
+  },
+  "90231c65-46b0-4ca7-9f38-47f457322532": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:58:43.929Z",
+    "section": "markets",
+    "title": "UK energy supplier flags growing debt burden as Iran conflict drives up prices"
+  },
+  "06db9d82-01f3-49ba-951c-3bb784ae4eb2": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:58:44.188Z",
+    "section": "markets",
+    "title": "Middle East war day 24 as it happened: Trump plays up prospect of diplomatic end; Tehran says no direct talks held"
+  },
+  "7574059f-fdc8-47f0-bf5c-966870bd0c1e": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T03:58:46.913Z",
+    "section": "technology",
+    "title": "We should all be playing pothole politics"
+  },
+  "88161509-efe4-4b7b-8465-d66645b445d0": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:58:47.100Z",
+    "section": "technology",
+    "title": "Musk defrauded Twitter investors during buyout, jury finds"
+  },
+  "2897893a-2b0b-417f-9a11-3e2ab3ae8ab4": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:58:50.233Z",
+    "section": "markets",
+    "title": "The FT View. Iran war will scar the global economy"
+  },
+  "d63d6291-687f-4e05-8b23-4d545d78c64a": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:58:50.705Z",
+    "section": "technology",
+    "title": "Mistral CEO: AI companies should pay a content levy in Europe"
+  },
+  "5ee9d5f1-9b9b-4aee-8712-111e873e241a": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:58:53.143Z",
+    "section": "technology",
+    "title": "JPMorgan deploys tech to monitor junior bankers’ working hours"
+  },
+  "908273c0-5eea-435d-a178-5449a95b8e10": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:58:53.803Z",
+    "section": "markets",
+    "title": "How insurers’ private credit binge is fuelled by black-box feeder funds"
+  },
+  "bf8f3d9a-9fb6-45e9-8684-1a2919da0f25": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:58:56.298Z",
+    "section": "technology",
+    "title": "Introducing Untold: Opus Dei"
+  },
+  "81262bb3-0bf4-42d5-b41c-cd91bb316844": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:58:57.067Z",
+    "section": "markets",
+    "title": "The ‘Armageddon scenario’ for gas markets"
+  },
+  "5282dc9b-d5f0-4bb3-95ee-be15801c41fa": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:58:59.180Z",
+    "section": "markets",
+    "title": "US regulators slash Wall Street capital rules to boost bank lending"
+  },
+  "126efbff-251b-4a0f-8031-29864385d7fe": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:58:59.978Z",
+    "section": "markets",
+    "title": "Trump administration says it is not considering oil export ban as prices surge"
+  },
+  "c4d4ea22-7602-4e99-9385-c3aea2c30322": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:59:02.365Z",
+    "section": "lex",
+    "title": "Trustpilot deserves a more favourable appraisal"
+  },
+  "9e09df32-cfc7-4a9e-9acd-fab25653a25c": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:59:03.153Z",
+    "section": "technology",
+    "title": "Uber strikes $1.25bn deal with Rivian for robotaxi fleet"
+  },
+  "5db81cb6-fac5-4d86-93ff-973f8b54a645": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:59:05.266Z",
+    "section": "technology",
+    "title": "Calls for probe after ex-Army chief pressed minister to buy drones"
+  },
+  "cd365ae8-0f9c-4c33-8ee0-7fad89abd125": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:59:06.134Z",
+    "section": "technology",
+    "title": "PwC US boss says partners who resist AI have no place at the firm"
+  },
+  "218cd9d8-1b26-465d-8ba3-86e8e8091a66": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:59:08.333Z",
+    "section": "technology",
+    "title": "UK to procure more anti-drone missiles in show of support for Gulf allies"
+  },
+  "d60d7c4b-511b-4dfa-b530-dfe2d0535e21": {
+    "status": "failed",
+    "attempts": 1,
+    "at": "2026-12-16T03:59:09.120Z",
+    "section": "lex",
+    "title": "Nintendo wins by not playing the power game"
+  },
+  "9aea2fb8-07e0-4a95-b260-e1c85af0350d": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T04:02:11.115Z",
+    "section": "technology",
+    "title": "Can AI help me find a home?"
+  },
+  "11aaacc8-cb88-4880-94f5-7d85922ffbf3": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T04:02:11.157Z",
+    "section": "markets",
+    "title": "Trump’s war will boost the clean energy sector he despises"
+  },
+  "d4c3f857-eb50-47c5-a109-050a8c2f2346": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T04:02:11.448Z",
+    "section": "markets",
+    "title": "Oil price surge will hurt US growth and fuel inflation, say economists"
+  },
+  "8c2338dc-9e2e-4561-955a-c2a6a6c4d28e": {
+    "status": "ok",
+    "attempts": 0,
+    "at": "2026-12-16T04:02:11.805Z",
+    "section": "technology",
+    "title": "Walmart wins patents to give algorithms more sway over prices"
   }
 }

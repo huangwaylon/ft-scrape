@@ -1,9 +1,23 @@
 # 2026-11-13
 
-19 articles · [November 2026](../README.md)
+42 articles · [November 2026](../README.md)
 
+- [Nvidia chief Jensen Huang toppled by revelations of extramarital affairs](83474218-387c-4f93-a27b-ffdfee624029.md) · *technology*
+- [‘How would you position this?’: The Silicon Valley veterans now steering Nvidia](74e95e42-3f1d-4128-98ef-9ce4c160b077.md) · *technology*
+- [Jensen Huang’s final days at Nvidia](ef8f85a6-e2d7-4d41-b70e-092b2567813a.md) · *technology*
 - [Watchmakers wrestle with influence of AI on buyers](dd653a19-492a-41d1-b459-3a2b7d2f0e86.md) · *technology*
 - [Nscale warns it needs more cash ahead of $35bn IPO](8d5a8642-d0a1-458d-aaa4-c1e7d344fe47.md) · *technology*
+- [Europe’s AI story. With Philip Lane](715c417d-b8e7-476e-bc66-95acc371987e.md) · *technology*
+- [The Alpine crypto ‘wonderland’ forging close ties with Tether](a1bcce14-c326-488f-b736-6e831b0fb6cf.md) · *markets*
+- [Business school teaching case study: How to power a data centre](903b4224-9d47-49ee-8534-1161b6c731db.md) · *technology*
+- [Where is Europe’s AI boom?](7ed32b6b-1e32-4046-88b6-f026339bdef4.md) · *technology*
+- [Don’t scoff at the dangers of tokenisation](91e8c6d1-54ab-48b6-a6ad-ea3b8dc3843f.md) · *markets*
+- [Burberry beats the luxury slump — by not really being luxury](8507be25-9188-478c-9ea3-6c4f378ba5f6.md) · *lex*
+- [Metro Bank’s sale process shows its dog days are over](b112d8e0-aa59-4771-bc97-c9dd999a98d2.md) · *lex*
+- [Surging British tech sector helps drive UK economy](76fec740-0825-4c6b-a106-1dcdcba36219.md) · *technology*
+- [Jensen Huang’s Icarus moment](8d885f43-5277-46e0-a67c-ce94aa820ef1.md) · *technology*
+- [Microsoft says services experiencing ‘broad recovery’ after global outage](025b2769-bca8-4a74-b9f5-5d7ad7da32c7.md) · *technology*
+- [SoftBank’s failed bet on gas turbines for AI drove $3.7bn charge](a343d340-cdab-4c70-966e-795efd99bdbb.md) · *technology*
 - [Value Nvidia, not Huang](1f76f0b0-96c6-41de-9725-9051545d32af.md) · *unhedged*
 - [AI agents shouldn’t have to pretend to be us](069cdc48-e17a-430b-818c-93894768706f.md) · *markets*
 - [FTAV’s further reading](b6b44918-2159-4303-bcc3-ec280afd74ea.md) · *alphaville*
@@ -12,12 +26,21 @@
 - [How fat are AI trading bots’ fingers?](b2286012-26ec-4440-834e-580288f20ad0.md) · *alphaville*
 - [US Treasuries record worst week since Trump’s ‘liberation day’](7bebace2-dc87-410a-ae29-ffd9f3176def.md) · *markets*
 - [OK who just made $200mn shorting Nvidia ahead of Jensxit?](13c485dc-2d51-4920-bd1f-13a11c79d96c.md) · *alphaville*
+- [Jensen Huang’s years-long effort to get close to China](3efa9733-fbb4-47c2-83ba-b01e548ef277.md) · *technology*
+- [Ministry of Defence delays decision on £2bn UK military satellite contest](dfc3d313-1e32-4e56-ab1d-fcb7ea51a386.md) · *technology*
+- [Will Jensen Huang sell his $135bn of stock?](7a1ee00c-ddbd-4ae2-8323-e4dc603d7a41.md) · *technology*
 - [Why market timing is a fool’s game (note to self)](603270db-040c-44fb-9b1b-981b0b72de21.md) · *equities*
 - [Bessent blames Lutnick’s commerce department for failure to blacklist Megaspeed](ce6d292e-eaaa-4c23-b909-34276e1a1e8d.md) · *technology*
 - [Norway loses landmark climate case over oilfields](8535fe3e-f48b-43ac-b14c-946cd5aa1d51.md) · *markets*
 - [Rolls-Royce puts new spin on razor-and-blade model](53908349-419a-42be-9efc-e38981c15499.md) · *lex*
+- [Arm boss Rene Haas approached in Nvidia CEO search](2a64f698-46dd-4178-a3f4-4c5f4c0a0926.md) · *technology*
 - [AI believers hold the line after Nvidia ructions](750e4304-7287-432a-8ac1-36db40d0d968.md) · *equities*
 - [FTAV’s Friday chart quiz](32d92d23-2f8a-42ed-9f2f-b5bb1a6b3d2b.md) · *alphaville*
+- [Three tremors have shaken AI](8f50369d-725b-40ac-a72a-306e25f9e76f.md) · *ft-view*
+- [Microsoft outage exposes global reliance on core tech providers](f385935b-2bb4-4e34-8127-16517e8ceecb.md) · *technology*
 - [US securities watchdog plans to loosen rules for executive pay disclosure](de634392-47bd-4a21-938a-77620aeb3d17.md) · *markets*
 - [Anthropic’s Dario Amodei ‘not super fussed’ about market turmoil ahead of IPO](4b7b83d7-7fea-4ce2-bfe3-4f2cf75b1d82.md) · *markets*
+- [Amazon revives deal with troubled data centre venture backed by Rick Perry](692fbfe8-da52-42c0-b436-9c4aff21fbdb.md) · *technology*
+- [US military responds to ‘suspicious drone activity’ at UK air base](cf902a58-b694-4357-b1b0-07cf8e36c94e.md) · *technology*
 - [Sam Bankman-Fried would have made nearly $40bn in Anthropic IPO](0ef40ac9-6d01-428f-98c8-a52bf5b9a787.md) · *markets*
+- [SpaceX catches returning Starship rocket in breakthrough for Elon Musk](ce7c8ab1-8337-4c32-8494-5142ec1697dd.md) · *technology*

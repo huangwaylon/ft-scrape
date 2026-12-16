@@ -1,13 +1,21 @@
 # 2026-03-24
 
-28 articles · [March 2026](../README.md)
+41 articles · [March 2026](../README.md)
 
+- [AI child abuse images surge as watchdog warns of criminal misuse](db51695c-5757-498b-b702-1de3786ca04b.md) · *technology*
+- [SoftBank tests its own borrowing limits with $30bn bet on OpenAI](021d360f-23eb-469e-8894-14ac93fb7718.md) · *technology*
 - [Indian markets face gloomy prospects even after Iran war ends](5fdd2b3a-9a7c-4559-88da-9b283fe6bb63.md) · *markets*
 - [After the endgame, a levelling down](532bab13-3617-4973-9153-28b2fd74b9af.md) · *alphaville*
+- [US must suspend Nvidia AI chip exports to China, senators say](556e534d-bbc5-46e0-8965-ec3a13a8871a.md) · *technology*
+- [The VC firm hunting ‘almost unemployable’ misfits](4d29c556-bbd9-490e-a3c8-90f5b894af9e.md) · *technology*
 - [Indonesia targets investment banks for ‘alleged capital market crimes’](39d7d787-a344-43bf-9432-b4de0f7fe9e6.md) · *markets*
+- [Siemens boss says Europe risks ‘disaster’ from prioritising AI independence](d66e857d-803b-45b8-b2f4-3c433b79bfc5.md) · *technology*
+- [AI could be a blockbuster — just not for film companies](3a7476ac-9f3a-4e71-8bed-92968146757a.md) · *lex*
 - [Carmakers rush to secure aluminium as Middle East war hits supply](167fdf4b-0afd-4a05-a6bd-e3d1518cd84d.md) · *markets*
+- [Palantir turns poisonous on the midterms campaign trail](5d6f924d-2e7e-4a5e-ae20-d4f8e29a7d17.md) · *technology*
 - [Banks and claims specialists set to challenge £11bn car finance redress](328bda7e-ae89-454f-a53b-c8e974a32a99.md) · *markets*
 - [Hormuz fertiliser block will upend world’s food production](c1398187-304d-44d3-857f-673b8da0f87a.md) · *markets*
+- [Is Hollywood’s $111bn megadeal Mission Impossible?](cf89d86d-1456-42ac-89e1-4a8385c453f9.md) · *technology*
 - [Apollo agrees biggest Japan deal in $3.7bn rescue of glassmaker NSG](14acd17e-33c6-4c7c-81be-a114bd965797.md) · *markets*
 - [FTAV’s further reading](e89347f3-f2a5-4c65-bcde-af9034d2bece.md) · *alphaville*
 - [Do markets believe the president?](16c122a3-d2f3-4ae5-8c98-af1770d99e0f.md) · *unhedged*
@@ -19,6 +27,8 @@
 - [ADB launches emergency support for countries hit by Iran war fallout](8a4e2b24-7bd0-433d-8474-17ad0b6b0e2a.md) · *markets*
 - [Ares limits withdrawals from $10.7bn private credit fund](9a1b60c5-7015-4314-9608-d02c00c3a574.md) · *markets*
 - [SEC raises questions over rating agency behind private credit boom](e2b8aaf4-adeb-4966-84a1-42d5bf65ea1c.md) · *markets*
+- [Amazon’s Zoox targets paid robotaxi service as US race heats up](4f58a788-4bfa-4954-a185-98eb96cb4ea0.md) · *technology*
+- [War in Iran risks triggering cyber insurgency](4e889baf-56b9-4ae7-9168-cfb77e74df15.md) · *technology*
 - [Crispin Odey admits grabbing former employee’s breasts without consent](24ffc4b5-4e88-49c8-8abb-80aa317cd45f.md) · *markets*
 - [Does Boaz Weinstein have Edinburgh Worldwide in a corner?](e18e9466-0c63-4991-9bb0-6e08ca081258.md) · *alphaville*
 - [Drain on Turkey’s reserves raises prospect of gold sales to prop up currency](073350ab-15a9-4fa2-8de8-425b9c861549.md) · *markets*
@@ -27,6 +37,9 @@
 - [Indian cricket team Royal Challengers Bengaluru sold for $1.8bn](3fd64da8-821b-4a52-82f0-9a5bb563c3c9.md) · *markets*
 - [Vets and their private equity owners get a light ride from British competition watchdog](afb543af-a06e-4781-93e4-1f4745519f00.md) · *markets*
 - [Anglican clergy pension fund to vote against directors at NatWest, Santander and HSBC](4e400d11-8654-4da3-bcfa-ec4ae6750bdb.md) · *markets*
+- [Wounded Meloni needs new ambitions for Italy](13871f34-0d0c-4135-9c33-f3ae60ef4260.md) · *ft-view*
 - [Jefferies’ M&A possibility brings forward moment of reckoning](db2df93b-85e4-4598-8a0b-84fbc30dd438.md) · *lex*
 - [Why are markets listening to Trump?](2612d909-b013-4fe3-b0c3-e698196b8666.md) · *markets*
 - [Charting the OpenAI ‘ecosystem’](c26d916c-ca1a-4fbe-9b17-6f94d14f222a.md) · *alphaville*
+- [OpenAI to end Disney deal and Sora video app](7087e252-0c24-4ba3-b64e-d1633a7692f0.md) · *technology*
+- [Investors snap up debt to finance Electronic Arts’ $55bn take-private](e27a4caf-9b70-4a3f-a2ca-2d555b7f0a0a.md) · *markets*

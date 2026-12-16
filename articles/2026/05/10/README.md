@@ -1,12 +1,13 @@
 # 2026-05-10
 
-15 articles · [May 2026](../README.md)
+16 articles · [May 2026](../README.md)
 
 - [Women at the sharp end as AI takes over administrative roles](946650d6-f61f-4b98-8bb5-c0020c8a205f.md) · *technology*
 - [Retail investors cool on private equity as jitters spread](5150683e-08f5-4e28-b203-d460d4382512.md) · *markets*
 - [Iran war boosts Panama Canal’s revenues by up to 15%](0dd9368e-33e5-488e-a0b3-c7ad1f7953d3.md) · *markets*
 - [Buckle up: plane tickets could still get much more expensive](b9785da0-3930-4ac3-aa5a-4368b9397e40.md) · *markets*
 - [Goldman-backed Lendable plots US expansion after outpacing banks on loans](82da8449-7672-4d9c-a0c3-bccfa90b5a2c.md) · *markets*
+- [Africa’s richest man eyes Kenya for new refinery](ecabee35-a16f-4f71-b05e-c8fb716f7fca.md) · *markets*
 - [Saudi Aramco profits rise as oil price surge and pipeline offset Iran war hit](19c03559-1ed6-49bd-b2c1-98961d768f83.md) · *markets*
 - [Tank maker KNDS pushes Berlin to decide on taking stake before IPO](81f58094-c0c1-4163-b43d-e802e79de793.md) · *markets*
 - [How top Wall Street law firms became a pipeline for insider trading](35d63fa0-7175-4204-9ba8-5a0c1f10ba5a.md) · *markets*

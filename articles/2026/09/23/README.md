@@ -1,16 +1,22 @@
 # 2026-09-23
 
-34 articles · [September 2026](../README.md)
+43 articles · [September 2026](../README.md)
 
 - [How China and the US can work together on AI security](6558cf93-7e09-41fd-9da9-558bb80064ff.md) · *ft-view*
+- [Butchers, fake deaths and falling from helicopters: History’s craziest frauds](9fa1dd33-7499-424b-ae20-c013d4bc6a2d.md) · *gillian-tett*
+- [Will Trump and Xi extend their trade truce?](a09b36bc-ae7a-4440-8d51-a9bc033bd08d.md) · *markets*
 - [Reasons to be bullish on equities](24886f4a-0567-4afc-8d52-62282b252302.md) · *equities*
 - [What AI should learn from the banks](58be9a1b-345c-4026-a738-989b72858c4f.md) · *markets*
 - [How private equity ended up in limbo](2b307c1e-cd98-4666-91d5-000b1dc7bbd1.md) · *markets*
+- [The problem with P(doom)](a784df61-a9a0-4ef4-93ff-5f082c3e730c.md) · *technology*
+- [China reviews dependence on Broadcom switches in data centres](b97dde39-7813-4a51-8176-3699e2a468b1.md) · *technology*
 - [Rivals Revolut and Nubank go head to head in bid to crack US banking market](7ec7e4e7-94ed-4627-9040-18867ccdaa53.md) · *markets*
 - [Nvidia-backed Nscale buried ByteDance deal in push to $35bn IPO](d1090476-7be6-4bba-ae2a-f417499e820a.md) · *technology*
 - [Todd Boehly’s oil deal from Russia with love](39845ea2-0738-4549-94f0-b0f6b212e6b2.md) · *markets*
 - [Oil tanker costs hit record $1.2mn a day as Iran war disrupts shipping](f95db340-8c8f-435f-957d-4623255ac29e.md) · *markets*
+- [Diesel surge costs European drivers €203mn per day](76b51a19-0387-4eed-a343-980b1135de2c.md) · *markets*
 - [The battle between the Fed and Trump](d2e5ed9c-a123-4275-afc7-14b75b9337a0.md) · *martin-wolf*
+- [Biotech is one area where the US can afford to let China flourish](0c7eac88-bc13-42be-aa18-f78ec1483ca6.md) · *lex*
 - [Private equity has a new kind of SaaS: swimming as a service](f6962aaf-417f-4722-8316-0a0049af55aa.md) · *markets*
 - [South Korea bets on Texas gas plant to satisfy Donald Trump](7a977d6f-fdbc-425a-8881-7c43716c77f5.md) · *markets*
 - [Oil price on track for longest losing streak in more than 12 months](0a5a5b70-adea-40af-9933-1f7679f9f359.md) · *markets*
@@ -22,8 +28,10 @@
 - [Enter slopfiling](7d0f525e-f99d-4175-b37c-78d4dd4adf2b.md) · *alphaville*
 - [Drone specialist Tekever’s valuation soars fivefold to $6.4bn](afe36763-f7de-4559-b1b5-902b4f0efe36.md) · *technology*
 - [L&G to cut a tenth of its workforce](2f652ff5-b707-4d96-abb4-31b90a77908c.md) · *markets*
+- [The Nerd Reich — have the tech elite given up on democracy?](543d2627-1d31-4461-a4f0-e372684d1a7d.md) · *technology*
 - [Just how much power will AI need?](3ace8ed8-15b7-46dd-8792-07023fef35b6.md) · *technology*
 - [UK must ‘electrify now’, says energy secretary](850dde98-834f-4cfe-9ffc-3e41980a4e9d.md) · *markets*
+- [UN General Assembly as it happened: Iran hits back at Donald Trump’s ‘bullying’, Anthropic’s Dario Amodei calls for ‘narrow’ AI safety agreements](31a27312-8032-4957-be69-ba32561e8db3.md) · *technology*
 - [The argument for Kalshi taking bets on its own legality](d13b1982-450f-45d2-b79b-431f30b048b2.md) · *alphaville*
 - [European diesel prices climb over prospect of US export ban](a8614065-b38b-426d-b176-192c6cd75f56.md) · *markets*
 - [US Treasury yields soar most since ‘liberation day’ tariffs shook markets](5b11b598-7c77-4bdf-82bf-a763adf71a72.md) · *markets*
@@ -35,4 +43,5 @@
 - [How besieged billionaires are turning the tables on litigious shareholders](05c5f945-c75a-4adb-a189-121a05b3686a.md) · *markets*
 - [Rosneft billions fed Kremlin-backed money laundering network](fb42c5dd-1550-402c-8881-49a3902710a0.md) · *markets*
 - [Apple’s ChatGPT tools ‘dramatically underperformed’, OpenAI claims](256c4b36-a6c8-49ee-aa15-81cb089b2ced.md) · *technology*
+- [OpenAI ‘agent’ hacked an Australian health service website](56133ef4-377b-4e35-a939-f199ceb64507.md) · *technology*
 - [US oil industry pushes back against proposed diesel export ban](c902e192-8bbb-4f32-813c-ee255d3aebd0.md) · *markets*

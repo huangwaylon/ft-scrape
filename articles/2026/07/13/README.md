@@ -1,6 +1,6 @@
 # 2026-07-13
 
-21 articles · [July 2026](../README.md)
+23 articles · [July 2026](../README.md)
 
 - [Traders braced for won volatility after blockbuster SK Hynix listing](b433644d-caba-4962-8d60-f46fcd9716f9.md) · *markets*
 - [EU buys record amount of gas from Russia’s flagship plant](de9bbc3a-c317-4e5f-a324-6ec0dde45722.md) · *markets*
@@ -20,6 +20,8 @@
 - [When the ducks are quacking, feed them](eb835b03-4528-4dd4-90fe-e8bf3e22891d.md) · *alphaville*
 - [Legal sector regulator in England and Wales has ‘lost its way’, review finds](f50a5d70-3160-4844-a6a2-179db3bb7d3c.md) · *markets*
 - [Intel to invest €5bn in Irish plant as AI chip demand surges](8bcc19e1-2101-444c-bd2e-3a4b113becec.md) · *technology*
+- [US quantum computing needs a national buyer](328b6708-a1dc-4438-a25a-2622c301d212.md) · *technology*
 - [Shell sells Indian wind and solar business for $1.8bn](e9a826a4-db60-458b-8886-a94a3a111cff.md) · *markets*
+- [Why Mastercard is playing the polite guest in the UK](51519ad0-8bf5-4a35-ad31-482b1d7a7957.md) · *lex*
 - [The deceptive promises of America’s democratic socialists](0772894f-efdf-4f03-862c-22f495e675d0.md) · *ft-view*
 - [US launches air strikes as Iran targets tankers with cruise missiles](34f93b7e-b1a7-40c3-8e6e-a5cac7dbaa9c.md) · *markets*

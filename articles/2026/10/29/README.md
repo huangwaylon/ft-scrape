@@ -1,23 +1,34 @@
 # 2026-10-29
 
-30 articles · [October 2026](../README.md)
+41 articles · [October 2026](../README.md)
 
 - [Samsung shares slide on lack of detail about investor returns](0d692019-82b6-4d1f-bd4b-8cc85482c976.md) · *technology*
 - [US tech stocks fall after earnings fuel AI spending concerns](1639620b-99e7-47ed-8484-49646816489e.md) · *markets*
+- [Will digital technology strike the right chord with musicians?](4836eaaa-dfd3-412e-a3c8-7c11b38f28e4.md) · *technology*
 - [Venezuela’s oil revival threatened by worker shortage](971f0314-d554-4dd5-8af9-ba042fe19662.md) · *markets*
+- [Traditional crops offer a taste of tomorrow](a7d82893-4f09-47af-ac30-417c73de8aab.md) · *markets*
 - [Theatres embrace immersive tech — are they going in too deep?](02449567-f12d-4cfb-99f4-81d0fb375251.md) · *technology*
 - [Why Ghana’s Ananse tales have a story for us all about AI and creativity](b6bd02fe-d72f-45e4-8289-2f0539caadf0.md) · *technology*
+- [Museums urged to boost sensory experiences for blind visitors](a8549f8c-7ac3-4504-b107-ca7a1498e1d9.md) · *technology*
+- [Copper’s AI-fuelled boom gets a reality check](6b5b96f5-0d2a-4161-911f-71dda46ccb9d.md) · *markets*
 - [Private equity grows up](b36c5561-b601-48f4-bdbc-9a2227a958fa.md) · *markets*
+- [What we learnt about European banking’s almost-fab five](f1dff89c-612b-4dac-ab1a-dbaed6c4edc9.md) · *lex*
 - [Healey’s autumn Budget kicks off the gas doom loop](255a6a6c-8181-46a3-be46-04732ac500c7.md) · *lex*
 - [What has caused the bad economic vibes, and does it actually matter?](a3d8efb2-6553-46d6-af48-7886b1a14fa3.md) · *alphaville*
+- [EU can compete with US AI giants, says Brussels’ frontier-model champion](5e343e5c-5e4a-41a7-87b0-4850c77d9aec.md) · *technology*
 - [FTAV’s further reading](580fd746-85a1-42a8-801c-5fd1993d228c.md) · *alphaville*
 - [The Fed plays for time (but doesn’t have much)](65d84258-7b04-4064-ab76-6610bd522d65.md) · *unhedged*
 - [European oil majors lift buybacks as Iran war drives bumper profits](5ded8d57-46f5-406c-a4ce-e58415b8d4ad.md) · *equities*
 - [Alphabet spells out more AI capex, China+1 doesn’t add up](f499d3e6-dca1-4595-9fdf-8479122ca412.md) · *technology*
 - [Any stock dips after the midterms are likely to be opportunities](e48bfc16-c7ab-4185-bb61-44491830a5cb.md) · *equities*
 - [Polymarket’s Swiss Tony returns](463865ad-6725-40a7-b394-5cd9ba60bb7d.md) · *alphaville*
+- [Rosebank is needed for UK energy security](c09fe386-ea9d-4ee6-8f57-b5b9b7744934.md) · *markets*
+- [How ‘workfluencers’ became the new buttoned-up breed of content creator](4303c519-5e3b-4eeb-9871-d6a2845ac564.md) · *technology*
+- [DoorDash to acquire Instacart for $17bn](d84d7db1-d18d-49ce-9f60-e42c07a3d67a.md) · *technology*
+- [Can Democrats flip Texas with ‘all of the above’ energy pivot?](1407fb94-ceee-4c7f-bd1d-268f4aa61b20.md) · *markets*
 - [Crypto exchange HTX agrees to exit UK after being sued by watchdog](54c236ef-af7a-40df-9f0f-abf3d6c825d2.md) · *markets*
 - [Security through obscurity is not a good cyber defence](eb2917b8-05e9-4a68-951c-4921c7648419.md) · *technology*
+- [The AI Shift: How is AI changing the way FT data reporters work?](1cc2516d-b718-4e2c-a3b2-1f8bd8acce01.md) · *technology*
 - [US economy beats forecasts to grow at 3.4% rate in third quarter](f2de9f3c-3290-4e87-bbc2-55430025f2ab.md) · *technology*
 - [Palantir shareholders want to know when they’ll get their money back](fbca8eb0-76ef-4e0e-bcc9-c45c8f7d1311.md) · *alphaville*
 - [Two fears will decide the fate of Anthropic’s giant IPO](9fd6faa4-0e06-4b2b-975a-3e6d3a7f3d7f.md) · *markets*

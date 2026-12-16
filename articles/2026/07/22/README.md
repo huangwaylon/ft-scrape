@@ -1,25 +1,44 @@
 # 2026-07-22
 
-21 articles · [July 2026](../README.md)
+40 articles · [July 2026](../README.md)
 
 - [OpenAI admits AI ‘agent’ caused major cyber breach by itself](9db74b25-45ad-4187-b4d7-0e4d414fe41c.md) · *technology*
 - [Investors fear Japanese bond bets risk becoming new ‘widow-maker trade’](7143bee9-07fc-45ab-99c9-00ae2559e724.md) · *markets*
+- [US will cut aluminium tariffs to boost defence supply chain](a9bd2bbb-2d6f-4222-98d3-361c3644cf2c.md) · *markets*
+- [The US has $13bn in Venezuelan oil money. Where is it?](37407057-43f2-4495-ad44-149f4a317fd5.md) · *markets*
 - [The trader who made $100mn from the 1929 crash — only to lose it all](45b6110d-cb53-47e8-82b2-011b4aa764a5.md) · *gillian-tett*
+- [Ethical fintech boss tried to set up arms deals with Wirecard’s Marsalek](a361c87c-a782-4eb4-a5d7-dbcf4af766cd.md) · *markets*
 - [The high price of insider information](155c520f-cecc-4de2-8816-0728e66e2054.md) · *markets*
 - [Insurers cut prices in hunt for new oil and gas business](e75154d2-7ab9-4c3e-bcb4-42efe1f2b89a.md) · *markets*
+- [The US has collected about $13bn of Venezuela’s oil money. Where is it?](0e562e03-106e-4729-83d7-675c27eb8c4d.md) · *markets*
+- [European heatwave wiped €2bn from value of grain crop, analysis estimates](c528e40c-4ea4-44ca-ae1c-3738de5cb6d8.md) · *markets*
+- [Samsung in talks to invest in Mistral at €20bn valuation](67a5d255-c6e9-4269-b8a0-3105db69c1ec.md) · *technology*
 - [How shifts in capital flows could change the dollar’s role](3380135e-ed58-4694-94b2-1361a4472c18.md) · *markets*
 - [Investors could do with their own ‘Number 10 North’](5ddb06cc-fb79-46ea-8ab1-3214d9905164.md) · *lex*
 - [Who will win the war of neo-mercantilists?](a5e9dfe7-6b4d-476d-93a0-193a753b885a.md) · *martin-wolf*
 - [Private capital misses out as IPO and deal boom lifts Wall Street banks](a1a12a62-1a86-44dc-9078-edfcc606e9a6.md) · *equities*
+- [New UK energy secretary previously called for net zero target to be accelerated](23e1a4f0-61d5-4b0c-b355-7e9e9e8d8c34.md) · *markets*
+- [The train that derailed a private equity titan](c87290b6-011d-4007-8984-b3049d388f0b.md) · *markets*
 - [Tokyo vows to take ‘bold’ action as yen keeps sliding](62d340a5-0806-40c4-ab30-a13823a00983.md) · *markets*
 - [Is AI productivity growth in the room with us right now?](3fcda833-80d2-4e13-86f4-29b479b79adf.md) · *alphaville*
 - [Why the EU faces a Russian oil vs LNG sanctions stand-off](05f08fff-f325-4310-91ac-d64ab12eca3d.md) · *markets*
 - [FTAV’s further reading](a571086a-04cc-4dc6-a595-13af67af2ea7.md) · *alphaville*
 - [Warsh’s balance sheet consultants](ee2a0a8e-3698-4fdf-9616-807dcdc8ae12.md) · *unhedged*
 - [Jesse Livermore’s life in the pink pages](4057ec0e-0cc1-4fd4-bf92-6c340185c162.md) · *alphaville*
+- [US start-up wins EU approval for sight-restoring bionic eye](a789fa81-6c39-48a1-9df3-33d67ce7a5ac.md) · *technology*
 - [NHS England adds caveat to pro-Palantir data after watchdog probe](5aa0363c-63ff-4afe-96c8-2f3fc5bd14bd.md) · *technology*
+- [European gas prices approach Iran war highs as traders fret over winter supplies](8f076be9-bf29-4df5-878b-835537ba2585.md) · *markets*
+- [AMD to invest up to $5bn in Anthropic in chip deal](9c74bb34-0705-4be1-b622-a334ce79db1d.md) · *technology*
+- [Nestlé nears deal to sell stake in €5bn Perrier unit](905dd8ab-2b51-4b22-9e11-8ec2e6e7784a.md) · *markets*
+- [Mercedes risks US sales ban under Senate China bill](b7e572e2-ac26-4842-82ee-1c355ac7c848.md) · *technology*
+- [Can ‘Brand Burnham’ survive the move to Number 10?](1fbc6768-8d86-44c5-b673-db11587ba5ed.md) · *technology*
+- [The Lucid dream can continue on a bed of Saudi money](07b3ea10-e15e-4863-8bf5-634e8fbde7d5.md) · *lex*
 - [Why ‘workforce orchestrator’ is the next hot job](d8d5490a-99dc-41fd-9e05-c8143721c539.md) · *technology*
+- [India should listen to its frustrated youth](f51afc65-1569-446c-a23e-5afa583a67c2.md) · *ft-view*
 - [Aston Martin strikes £550mn debt deal despite creditor objections](c087714d-7d46-449b-9684-eba1975d313a.md) · *markets*
+- [Tesla shares tumble 11% after discounts hit profits](dc5e629b-562c-41e3-8b89-350af6960adc.md) · *technology*
+- [Taiwan’s drone ambitions play to its tech manufacturing strengths](98b89ef9-f36d-4ab9-8ee3-0c0940ffd734.md) · *lex*
 - [Russian gas cargoes to stay exempt as EU agrees new sanctions deal](3a40d574-41fe-4e04-a958-1173bb07f064.md) · *markets*
+- [OpenAI hacking incident exposes mounting risks in AI arms race](7e558951-0c69-459b-8bc8-2c6021d4402d.md) · *technology*
 - [Uber founder Travis Kalanick raises $1.7bn for new start-up](149b3a6e-b004-4e27-a9de-52e41b47404e.md) · *technology*
 - [Why the US is losing Chinese AI stars](0c773366-61a2-4d33-894e-6b3ddfcfd9b3.md) · *technology*

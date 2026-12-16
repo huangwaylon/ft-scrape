@@ -1,7 +1,8 @@
 # 2026-07-01
 
-26 articles · [July 2026](../README.md)
+30 articles · [July 2026](../README.md)
 
+- [White House lifts ban on Anthropic models](137ddb71-852f-438c-ad76-25e2dc43486b.md) · *technology*
 - [Chinese carmakers’ hunger for chips boosts national self-reliance drive](dc7b4dfb-b279-4740-ae71-862a9e267aa9.md) · *technology*
 - [Shares in Uber-backed Lime climb after it raised $167mn in IPO](5d9eee57-f08c-4b28-a9d5-57578fbc1f8f.md) · *markets*
 - [World Cup tickets and crypto sales: five things we learnt from Donald Trump’s financial disclosure](b96ab721-90bf-47bf-90a1-941fd8faabc5.md) · *markets*
@@ -9,6 +10,7 @@
 - [Why Indonesians are souring on Prabowo](4fbeff8a-cbf4-4c50-9922-01cfaf02682e.md) · *markets*
 - [Rewiring sport: How technology is helping athletes break barriers](ee5eec71-d0b4-4509-8788-c26a93ca222d.md) · *technology*
 - [AI jitters give Indian IPOs a moment to shine](f532cf72-adba-452f-83a1-c64458041016.md) · *lex*
+- [What will murder the bull market?](19fa80bb-1c8e-44ac-bfba-ba8da321be6d.md) · *markets*
 - [KKR plots entry into UK and European pension buyouts](bcb1aacc-73d8-4cda-a94f-820b637fc4be.md) · *markets*
 - [Are we invulnerable or just plain lucky?](7d732c78-8d3d-4e10-a3a1-4e0c79e36d36.md) · *martin-wolf*
 - [US fossil fuel power spending to beat China for the first time in decades](acb5e57a-c438-4258-8070-d8b6a4a26f2c.md) · *markets*
@@ -23,6 +25,8 @@
 - [What Medallia’s faceplant tells us about private credit](7db5dff0-7b8a-4920-8676-8bd12e2649b4.md) · *alphaville*
 - [Google ordered to pay Klarna $2bn antitrust damages](1f30ea07-63f7-4c74-b5d2-acf313177778.md) · *markets*
 - [Self-drive start-up Wayve to be first big test of London’s Pisces market](10c0f880-7727-4f65-96c0-a4307e450fc9.md) · *technology*
+- [Scientists unveil synthetic cells to power low-carbon factories](7ccf2008-24b0-40ff-a910-ade5a239810c.md) · *technology*
+- [Saks’ retail rebirth depends more on Gucci than Wall Street](e175afe0-4220-4ba0-8cb9-ab2985a3dd88.md) · *lex*
 - [Supreme Court checks Trump, but empowers the presidency](5627d320-920b-4527-8b52-71f7d182d968.md) · *ft-view*
 - [AOL and Eventbrite owner Bending Spoons soars 40% on Nasdaq debut](aebe2dbb-6d8b-4b3d-82c8-e64aebd4ef70.md) · *markets*
 - [KNDS postpones IPO after investors balk at €12bn-plus valuation](5ed2a5a2-7c56-4961-83c9-fff48aa82194.md) · *markets*

@@ -1,6 +1,6 @@
 # 2026-07-02
 
-39 articles · [July 2026](../README.md)
+40 articles · [July 2026](../README.md)
 
 - [‘China’s Instagram’ targets male users as RedNote readies for IPO](bed4b1c8-6345-4a89-b356-4479783a9157.md) · *markets*
 - [Sony is first console giant to stop making physical games](c1a7b7de-2d82-469b-80d5-0f9ef0e95420.md) · *technology*
@@ -22,6 +22,7 @@
 - [Quantum Systems weighs merger with kamikaze drone start-up Stark](e295af40-1e3a-45df-8ae3-886bffe23df9.md) · *technology*
 - [AI’s big questions for humanity and Japan’s start-up mojo](47852145-0002-4b3e-9e11-19efe98a610e.md) · *technology*
 - [Google loses appeal against record €4.1bn EU fine over Android](b2eb8225-54fd-4e6f-889e-d48fcb84faf4.md) · *technology*
+- [Russian drone campaign mapped Nato air defence gaps, study finds](49ed0040-7f5d-402d-b42d-1d8eab27114c.md) · *technology*
 - [Forvis Mazars fined £600,000 for ‘pervasive’ audit failings](4601b4df-36e0-4d18-b04b-b69751ee5269.md) · *markets*
 - [Yet another ‘quant tremor’ strikes systematic investors](d569983b-c7dc-4783-b75d-d1e2d9f287ee.md) · *alphaville*
 - [How AI could make markets worse](348a2525-8401-44c3-ba65-46c5458127a9.md) · *technology*

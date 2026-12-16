@@ -1,25 +1,40 @@
 # 2026-10-28
 
-23 articles · [October 2026](../README.md)
+38 articles · [October 2026](../README.md)
 
+- [SK Hynix profits soar amid roaring AI chip demand](44c35ed7-aa46-4d45-91f5-2773f00ae6be.md) · *technology*
 - [China rushes to shore up markets as AI trade sours](2bb82c45-04b2-4ccc-9002-f54483fb044e.md) · *markets*
 - [Shares of Ambani’s Jio surge 27% in India’s biggest IPO](32f2864d-c122-4d83-b0c5-8d2f1fcc63bd.md) · *markets*
 - [FT Weekend Fest: Tech to save democracy](02e4a585-2101-4a2c-b16c-ba719567eb51.md) · *technology*
 - [Can economics help explain Europe’s deadly witch trials?](5c209497-658a-46a5-8185-8836bf160e1c.md) · *gillian-tett*
 - [What a local ceasefire means for the Russia-Ukraine war](77d0bba5-264d-4c2e-bdbc-d8493b1b4a25.md) · *markets*
+- [Anthropic’s seven founders tighten grip ahead of blockbuster IPO](24a35e41-2641-4cec-97f5-a974412f9952.md) · *technology*
 - [UK defence ministry spent £186mn more on Palantir than value of public contracts](5c237fb3-23ba-4c1a-9257-fd66b9d42d6c.md) · *technology*
+- [AI maths advances raise fears over security of global encryption](694dbd7b-7096-47fe-b134-5275a1fb7b87.md) · *technology*
 - [ETFs use ‘perps’ to offer bets on private companies such as Anthropic and OpenAI](b5407b4e-3f63-451b-95b9-d7162ed3d0bf.md) · *markets*
 - [‘I want this over so much’: weary US voters face deluge of election ads](40ba9df7-cb00-4717-814d-55f86983bc00.md) · *technology*
 - [Can an investor be too big to care about ethics?](b0e32e1b-20f2-46f1-a931-6b1acfeb242e.md) · *markets*
+- [Glencore boss flags bumper year on asset sales and trading boom](d300d22b-09ec-4ab4-9aa2-e9d18d683766.md) · *markets*
+- [We are living in the age of cartoon science](4eca07ed-c30e-46fe-b780-fe0ab1ffd893.md) · *technology*
 - [Flutter’s fall is a cautionary tale for US listing wannabes](24aabf53-6827-4214-aba4-3239f9828b19.md) · *lex*
+- [Britain needs a coherent economic strategy — can Healey deliver one?](95dabc01-47da-4f9f-ad0b-19cdc966fed6.md) · *martin-wolf*
+- [TPG pursues $5bn acquisition of UK data centre group Ark](e2aafede-771a-4fd0-b9fb-67c0bbb828ed.md) · *technology*
 - [The secretive quant titan](29ab9e0a-47a0-4789-b32e-86308a47eb53.md) · *markets*
 - [This is a very interesting time for trashy credit (and all those who love it)](856aa6be-5543-493c-8d2e-a78c6b772f61.md) · *alphaville*
 - [FTAV’s further reading](a5e6aaa1-2870-45a3-a33f-c3745a05551a.md) · *alphaville*
 - [The AI bubble already popped — in China](6abfda69-f4f7-45d5-922c-f4b65a72bcdc.md) · *unhedged*
+- [CATL’s next bet is bigger than electric cars](68dac805-791f-42cd-a865-8d66af90558d.md) · *lex*
+- [Iranians face energy squeeze from war as natural gas runs short](77e4e4a5-a041-4d59-9d8c-0a7af9ef6d25.md) · *markets*
 - [We read Liz Truss’s book so you don’t have to](7df6f936-b7c5-4ea3-9b9b-81c33706d945.md) · *alphaville*
+- [Serbia and the power of the ballot box](c3272845-85cd-40ea-b945-9204ce2d6d0c.md) · *ft-view*
+- [European gas prices jump above €100 on fears of Iran war escalation](afe6e244-8433-4371-a26f-7aacbc9b8dcd.md) · *markets*
 - [AI agents need middle managers too](b25a880c-cd64-49d1-ba5f-7d077eb1adac.md) · *technology*
+- [JetBlue tries to sweet-talk an unforgiving bond market](0713e1f0-770d-438e-b330-b5279f2f98af.md) · *markets*
+- [John Healey avoids bond market wobble with ‘uneventful’ first Budget](d7788234-ffaf-49a5-9528-cff0a1685fe9.md) · *markets*
 - [Mubadala Capital dealmaker to launch his own venture fund](e9827543-51c9-451b-b180-e7e2276aa957.md) · *markets*
 - [Bank of England able to take UK Budget in its stride despite slippage in deficit reduction](4fe7b495-a682-4f69-a385-a02c892db0d7.md) · *markets*
+- [Risky business? Why failure may be the new normal](0cd47fb7-6de2-476f-a557-6f9647c9de88.md) · *technology*
+- [Why small-fry Budget measures can still have a big impact](98d360d8-0f03-424b-a2e0-63629bea2974.md) · *lex*
 - [Britain’s Budget buys time but ducks the hard choices](089b0e61-32bc-4f43-90a4-ceeb693c2dea.md) · *ft-view*
 - [Healey fiddles while the UK stagnates](2d14dcd5-090b-4995-b4ab-d2123b145445.md) · *martin-wolf*
 - [Oracle rallies after telling investors its AI bet will pay off sooner than expected](fb08df06-da63-4e94-822d-a47b94616871.md) · *technology*

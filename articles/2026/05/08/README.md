@@ -1,13 +1,15 @@
 # 2026-05-08
 
-28 articles · [May 2026](../README.md)
+31 articles · [May 2026](../README.md)
 
 - [Tech boom brings emerging markets and their rich cousins closer together](4c4df3f4-3108-41f4-a6e0-d3aa6be20481.md) · *markets*
 - [Middle East crisis day 70 as it happened: US strikes 2 Iranian-flagged oil tankers as ceasefire comes under new strains](90225b9c-707c-4877-931d-5022d1ed583f.md) · *markets*
 - [Koreans flock to pay with their faces](f48b4605-1aa9-4549-9197-fc1c2a361b90.md) · *markets*
 - [Macquarie’s commodities boss paid more than CEO as profits soar](3785a37f-3409-4b3e-b2fb-6b4200c4375e.md) · *markets*
+- [Billionaire James Packer among backers of Architect’s OnlyFans deal](378da9d5-513c-4bb3-82b9-35484b95beed.md) · *markets*
 - [Why is Shoji Yamasaki pretending to be a discarded piece of paper?](00e38002-c79a-46c5-a768-ff68ae17ea7d.md) · *technology*
 - [Anthropic weighs deal for near $1tn valuation as revenue surges](a40cafcc-0fa4-4e70-9e24-90d826aea56d.md) · *technology*
+- [Big Tech’s $725bn AI spending spree sends free cash flow to a decade low](b3dfaba9-17a2-4fac-90fe-4ab3ca7c9494.md) · *technology*
 - [Investors dump Indian assets as energy shock sends rupee sliding](a448dcf4-a4eb-4752-8633-63d497a6a9a2.md) · *markets*
 - [Humans still matter more than AI in finance](c0aec3de-b553-4089-b5d3-074c5b83be57.md) · *gillian-tett*
 - [Big money, hot markets and ‘blissful ignorance’ at Milken](f7d2c1b7-7076-4945-ba36-47e81479d0ed.md) · *markets*
@@ -30,3 +32,4 @@
 - [Markets are banking on the ‘Bliss trade’](60f60089-9486-481c-859c-f29b8ccbbd90.md) · *equities*
 - [‘The risk of $5 gasoline can no longer be dismissed’](17ed835f-be7c-4961-afde-14d31baebfcc.md) · *alphaville*
 - [While AI pumps up portfolios, some companies sound the alarm](9fc6274f-8455-4728-bda7-d2ced906bdd6.md) · *equities*
+- [LNG carriers test Iran blockade in Strait of Hormuz](ee5b1b48-3e10-47ad-bde0-b7a8c384ba0d.md) · *markets*

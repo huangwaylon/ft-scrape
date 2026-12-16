@@ -1,10 +1,13 @@
 # 2026-09-16
 
-28 articles · [September 2026](../README.md)
+33 articles · [September 2026](../README.md)
 
+- [Why the US and China are at odds on AI threats](83023f2f-0c12-4239-bf27-99d8e378ec5d.md) · *technology*
 - [FT Weekend Fest: Is the AI boom a bubble?](1f32a85c-7866-4b09-b70e-051a94265e5e.md) · *technology*
+- [Can our children still prosper in the age of AI?](b59fa5e0-c0e7-4c3f-856d-9cfd11f878ed.md) · *technology*
 - [A hotter planet meets dearer money](9e7aa9ce-6c02-49fc-9224-62fb5767f1b1.md) · *markets*
 - [‘Buy British’ military procurement is a poor way to defend the realm](3a216d29-6ed0-46a2-9835-2d9b427b7e88.md) · *lex*
+- [AI can forecast the future. Should we let it?](4d69377c-a2b6-4c20-a485-3dbbafc6daa3.md) · *technology*
 - [Crispin Odey judgment is lesson for firms over ethical failings, warns FCA](90fd247a-69a0-4066-aa9d-f51a3e659434.md) · *markets*
 - [With AI, ‘I told you so’ will be too late](9dd894cd-dddd-4388-ac00-dbd14d40dc52.md) · *martin-wolf*
 - [Sullivan & Cromwell discovers private equity](69a2a7a0-ecd2-4d05-915c-55a6352889ff.md) · *markets*
@@ -17,8 +20,10 @@
 - [Scientists test new (and old) navigation systems to end GPS dependence](bad109a9-1a34-4663-9dd8-e757b3f38c62.md) · *technology*
 - [The Extended Farageverse is coming together](7727d99d-dce5-48e9-aebd-7d09ab3aa608.md) · *alphaville*
 - [Hormuz crisis threatens to undermine long-term LNG demand](31f41c2e-084b-4bdf-a548-bf3d1139dbbe.md) · *markets*
+- [AI bosses’ safety push sparks rift inside OpenAI and Anthropic](d085adc5-977b-4c7e-9641-9824d1d345d3.md) · *technology*
 - [Chinese oil prices hit record highs after attacks on Saudi pipeline](3a88d016-9575-4c11-bd34-14606964a867.md) · *markets*
 - [Anthropic’s mother of all risk factors](29f0dac0-0523-46c4-a573-cd681a69b445.md) · *alphaville*
+- [AI must not outrun safety controls, DeepMind co-founder warns](0fc3ae6d-732e-4f08-950e-8669b1fcfd8e.md) · *technology*
 - [Scientists grow human brain tissue in mice](b36ab062-dfe2-4d20-b584-f3d8739c44a6.md) · *technology*
 - [Oura will struggle to justify pulse-racing $16bn valuation](8abe8957-83c1-475a-b6d0-556d094f474d.md) · *markets*
 - [This is good for AI!!!! Aaargh!!!!](1b95b8c0-3563-4c3d-93f2-9d4d9fe3bc2e.md) · *alphaville*

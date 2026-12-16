@@ -1,6 +1,6 @@
 # 2026-06-04
 
-32 articles · [June 2026](../README.md)
+35 articles · [June 2026](../README.md)
 
 - [Falling Chinese oil imports ‘shield’ global market from higher prices](ef6f00c5-4f2d-4fd3-a6cc-f65081bb1248.md) · *markets*
 - [The thorny question of work-life balance in European start-ups](d8be5090-8b2f-46ce-a108-675d70b7ba8b.md) · *technology*
@@ -23,10 +23,13 @@
 - [Nvidia’s CPU move and China’s EV makers go solid](f357cb1e-f387-4087-80ec-51f37afb1bfb.md) · *technology*
 - [Partners Group prepares to cap withdrawals at US fund for wealthy individuals](33a78e0c-39ea-4a72-b188-b19f753247e7.md) · *markets*
 - [Americans lead AI data centre backlash, global poll finds](ed07dc6c-aabe-4e4d-a508-4d2b4f24a852.md) · *technology*
+- [Trafigura warns oil at ‘inflection point’ as Iran war stokes bumper half-year profits](6e357d8a-d370-4501-beef-fa2445f3a557.md) · *markets*
 - [The rise and rise of the IMF’s mysterious ‘other’ reserve currencies](2493d93d-b5a4-4d20-adaa-ee1d6bebef86.md) · *alphaville*
 - [Lithium start-up EnergyX plans ‘Battery Mecca’ in Texas](f8bcc95f-f6b1-4235-a294-ad458c9265c2.md) · *markets*
 - [How AI has de-skilled translation](75bc43ed-6a57-4f77-929c-83238f5cfe60.md) · *technology*
 - [Blackstone caps withdrawals from flagship private credit fund](4eca0255-27e7-47cc-8ebf-c9cc00c62e29.md) · *markets*
+- [The Gulf states and Ukraine need each other](4f6572ed-aa76-4370-bc0a-f686b8b323f7.md) · *technology*
+- [Europe is finally flexing its innovation muscles](326aa9fd-dcb3-4e3b-a775-61b28e7e12f6.md) · *technology*
 - [Goldman Sachs expects SpaceX’s AI revenue to increase 100-fold by 2030](516cd0e5-a402-4b6c-8035-d688dc5f0cf4.md) · *technology*
 - [The coming equity surge will test the US bull run](e8485830-d993-4257-affb-94e0467fa6d5.md) · *markets*
 - [SpaceX IPO shows Musk’s genius is in mythmaking](625ae455-3b7b-454e-82f3-b22414459cc0.md) · *markets*

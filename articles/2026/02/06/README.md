@@ -1,8 +1,9 @@
 # 2026-02-06
 
-19 articles · [February 2026](../README.md)
+21 articles · [February 2026](../README.md)
 
 - [What do Chinese gold traders want? Three more years of Donald Trump](936e6679-a773-4d06-a6cc-fbf99e7eecd1.md) · *markets*
+- [Trump and the normalisation of deviance](35adacb7-7881-4d99-a6b4-d6f2e81c901a.md) · *gillian-tett*
 - [‘Culture of silence’: Germany’s Heraeus accused of ignoring fraud whistleblowers](3b24896f-4f67-4bc5-8b69-ace0a20989a3.md) · *markets*
 - [Regulators should let me buy whatever I want](31131efd-4b46-4ccc-a867-a5107a9c690f.md) · *markets*
 - [So what does Bill Gurley make of Figma’s IPO now?](2a0ac4dd-6e71-4324-9746-5f74e0e8a6d2.md) · *alphaville*
@@ -20,4 +21,5 @@
 - [AI.com bought by Crypto.com founder for $70mn in biggest-ever website name deal](83488628-8dfd-4060-a7b0-71b1bb012785.md) · *markets*
 - [The disappointing randomness of currency hegemony](6b4ffb57-8e96-4efe-9c87-485dff0e72b0.md) · *markets*
 - [Prediction markets’ warp-speed growth is their biggest risk](58bd3c02-def3-4ff9-9ae4-c89a6413dd55.md) · *markets*
+- [Anthropic’s breakout moment: how Claude won business and shook markets](a75555a6-24c3-4468-aba9-7fe12b5def31.md) · *technology*
 - [US launches antitrust review of $83bn Netflix deal for Warner Bros](fc91a7db-f99f-4f26-81ca-3be78bfa4ce4.md) · *markets*

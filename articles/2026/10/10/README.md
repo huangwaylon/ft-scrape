@@ -1,9 +1,11 @@
 # 2026-10-10
 
-6 articles · [October 2026](../README.md)
+8 articles · [October 2026](../README.md)
 
+- [Chinese camera rivals battle for dominance after GoPro’s decline](b2730098-0767-401f-99b5-a53bd27bd659.md) · *technology*
 - [Inside the ‘robot gyms’ training machines for the real world](e5fd2655-f95f-4183-9dd9-b3c1ebe67a6b.md) · *technology*
 - [Slowing deals are another flashing red sign for equity markets](a7532546-d9b2-4889-b2a6-ff68658a1782.md) · *equities*
+- [Caribbean cruises are going cheap, and so are operators’ shares](3e0c76d3-885b-4945-b374-1477f141418c.md) · *lex*
 - [Russia targets Ukraine’s bridges as Vladimir Putin expands air war](4e4ea744-6603-499b-baf7-83c74e4dc53e.md) · *technology*
 - [The world of one trade — AI](3f54c442-c2b7-4876-a960-5229951c9a46.md) · *equities*
 - [Chart of the Week: The US productivity-pay gap](abaab361-8714-422f-b2eb-9eb447e4d8c3.md) · *unhedged*

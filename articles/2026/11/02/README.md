@@ -1,6 +1,6 @@
 # 2026-11-02
 
-22 articles · [November 2026](../README.md)
+23 articles · [November 2026](../README.md)
 
 - [Japanese groups stage $21bn deal spree to secure gas supplies](9652cb30-c8b1-4f36-993f-54f7827d2174.md) · *markets*
 - [Oil tumbles on hopes for US-Iran talks](d7fe99f8-d292-4cb5-a8fd-45be0f8cc2b3.md) · *markets*
@@ -22,5 +22,6 @@
 - [AI build-out forecasts are increasingly reliant on Elon Musk telling the truth](9cd0e738-2f1b-42cc-b1ca-d2c8675d7d34.md) · *alphaville*
 - [The inconvenient truths of Nixon’s legacy](8df5f8b2-b08e-4b1b-9842-a95e55b2f93a.md) · *markets*
 - [Poland’s struggle to restore the rule of law](551ece11-bd7c-4c9a-8914-1e6d4331af70.md) · *ft-view*
+- [For Alstom, one disruption begets the next](b17efe11-2963-45f1-a121-c8c0eec4131b.md) · *lex*
 - [Apple warns ‘unprecedented’ memory chip costs will hit margins](f6ad8c32-cacb-48ad-ad85-a9a7edac3f16.md) · *technology*
 - [OpenAI hires former US Army secretary as military seeks to expand AI use](e6b8fd40-ef92-46e8-aeaf-f98dade55a67.md) · *technology*

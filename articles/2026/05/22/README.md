@@ -1,6 +1,6 @@
 # 2026-05-22
 
-26 articles · [May 2026](../README.md)
+27 articles · [May 2026](../README.md)
 
 - [Global buyout funds to exit China’s data centres with final $1bn deal](c6ded5c6-6343-4e9b-a170-7232ab28f63e.md) · *markets*
 - [Blockbuster IPOs to take Wall Street by storm](41d65ac2-c2b7-440e-8abd-a336ad035e4c.md) · *markets*
@@ -13,6 +13,7 @@
 - [Investing in the era of scarcity](1a13b8b5-1fc0-49bf-94ed-cb78110b6fcb.md) · *markets*
 - [France says countries wary of tapping more oil reserves](dae2e100-e623-4765-9a05-06cae0d37837.md) · *markets*
 - [JPMorgan looks to offload exposure to $4bn in private equity-linked loans](dc63cb21-afdb-4f0e-8667-86fc89f45a03.md) · *markets*
+- [The Musk banker who took a back seat to Goldman Sachs](96b82dc9-b3e5-4acb-adcd-f84046b85214.md) · *markets*
 - [A bitcoin miner spent $860k armouring vehicles for its bosses, a fact for which we have very little context](71d7486d-89b5-48ac-8f94-857578c0a03b.md) · *alphaville*
 - [FTAV’s further reading](22414bcd-b97e-41c7-8ccb-0eb9fd6bd046.md) · *alphaville*
 - [Carson Block: ‘Maybe the dumb money is the smart money’](58919bd7-37f6-40fd-a63a-efde27d253ed.md) · *unhedged*

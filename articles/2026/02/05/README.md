@@ -1,9 +1,10 @@
 # 2026-02-05
 
-31 articles · [February 2026](../README.md)
+33 articles · [February 2026](../README.md)
 
 - [Inside the Russian Monopoly money network moving billions over borders](8ea9eb6d-736a-4ccf-aa6b-3f9a9fb81294.md) · *markets*
 - [Has USS’s investment strategy worked?](f0e9077c-096f-4986-8e65-921cac5ab91a.md) · *markets*
+- [China has seized Sony’s television halo](283ed0a2-48d1-4358-9021-decae9a61541.md) · *technology*
 - [KKR to buy sports investment group Arctos for $1.4bn](7aed77e5-9d48-4ea4-aa1c-0c101918f9c6.md) · *markets*
 - [Software sell-off threatens to delay London’s €19bn Visma float](17154e7d-234a-45e5-b272-e6d4d5cbbd97.md) · *markets*
 - [Kevin Warsh will struggle to shrink Fed’s balance sheet](f4b18f01-fb90-4ef7-a26b-2bdb16734a5d.md) · *markets*
@@ -33,3 +34,4 @@
 - [Prediction market Kalshi seeks US approval to offer margin trades](e036870a-8335-4ba5-9262-1dd4f31907b0.md) · *markets*
 - [The triangle of confusion](5d80c817-860c-463b-a6ce-286755241c0a.md) · *markets*
 - [Amazon shares sink as it prepares $200bn AI spending blitz](a1bd22ec-42cf-46dc-9ff7-ec8a2a89a534.md) · *markets*
+- [Puma’s new Chinese backer will give Nike a run for its money](4ba9d70e-2217-4ee0-adb4-0e9d3c6a6a0b.md) · *lex*

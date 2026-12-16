@@ -1,6 +1,6 @@
 # 2026-07-06
 
-31 articles · [July 2026](../README.md)
+32 articles · [July 2026](../README.md)
 
 - [Converting car plants to make military drones will fail, warns Japan defence titan](31de8d91-4dd4-4dc0-a802-80dabd6ef9a2.md) · *technology*
 - [High jewellery boosts desirability to outshine luxury sector](158c17f1-45df-4083-a4d3-706017cedad5.md) · *markets*
@@ -10,6 +10,7 @@
 - [US regulator’s change of tack comes with risk of obscuring audit flaws](e7b5ae12-dbe1-4f88-978d-b5a6aaf4a0a6.md) · *markets*
 - [Son remakes SoftBank in his own image](a29a698c-3fb6-4e6f-ab02-1b7843786066.md) · *technology*
 - [Cost, speed and scale: How drone warfare is rewiring west’s arms production](f67994f3-b3ef-4a94-a70e-29c5263a3cc3.md) · *technology*
+- [Big investors commit billions to private credit despite turmoil](ea275bbd-e411-4db5-a9d2-415666f2a923.md) · *markets*
 - [UK ministers changed stance on biofuels after officials’ US lobbying tour](d4b53746-0e71-4443-a9c7-83b1052a4058.md) · *markets*
 - [Baillie Gifford pursues ‘voluntary exits’ under new strategy](bdde0d3f-6d1a-4738-a5fa-61985b4b3c76.md) · *markets*
 - [Andy Burnham needs to start by understanding how little he knows](e21fde74-724f-4898-a382-88cbac975a12.md) · *martin-wolf*

@@ -1,23 +1,48 @@
 # 2026-04-24
 
-19 articles · [April 2026](../README.md)
+44 articles · [April 2026](../README.md)
 
+- [Middle East crisis day 56 as it happened: Steve Witkoff and Jared Kushner to travel to Islamabad as hopes rise for Iran peace talks](a0b83a1d-78d3-4097-a5a7-fbc11b250f5e.md) · *markets*
 - [Price of access to Trump’s memecoin VIP reception plunges](3430c2c1-e75e-43bc-8d86-293b4e377d24.md) · *markets*
 - [Singapore turns to Russian fuel oil as war restricts Middle Eastern supplies](b935bad0-2088-48b9-bfb3-a9ef0467e658.md) · *markets*
+- [China’s own Mythos is coming — America must prepare](ea8c8161-5b86-409b-93cf-5e778300d87e.md) · *technology*
+- [The danger of weaponising dollar swap lines](aa7b9fe2-662b-42a4-b9b4-1f6675a30519.md) · *gillian-tett*
 - [Mercuria to invest in smelters and mines as it expands metals push](263d0241-0190-4474-b86e-4117936ef2b9.md) · *markets*
 - [Goldman Sachs leads record renminbi borrowing by US banks](e83da9f6-f065-46ad-ad21-e677550b7b0c.md) · *markets*
 - [Morgan McSweeney held talks with Google DeepMind over AI project](c3a31801-be53-4b73-9a62-d71ac81110c9.md) · *technology*
 - [Consumers turn to AI for investment decisions](b4144509-b1f3-4b28-b6b0-5a463462c3dd.md) · *technology*
+- [The limits on Scott Bessent’s Treasury swap lines](c8490305-c430-4f30-bb1d-04178a5ed27a.md) · *markets*
 - [Strategy’s teetering financial tower](ea814e1f-b595-4a7c-a518-2d02e2b409e4.md) · *alphaville*
 - [FTAV’s further reading](7733807c-bed5-4473-86ba-fd9d03b48e5e.md) · *alphaville*
 - [The dollar swap puzzle](e1475a20-727a-42f7-8b3c-7500a5a05402.md) · *unhedged*
+- [Cohere and Aleph Alpha agree $20bn transatlantic AI tie-up](4492c0d6-855b-4164-9ae5-f4d855a95f1e.md) · *technology*
 - [Green fertiliser project challenges industry’s reliance on natural gas](caf98175-6cf3-4d17-b604-0b8faa33e600.md) · *markets*
+- [How The Americas’ Fastest-Growing Companies find a way to thrive](6f4b58f2-3901-43a0-94eb-4700e8f00aac.md) · *technology*
 - [Innovative tech shakes up wealth management in Canada](569a04c1-a6d7-4035-8b50-62c04640f140.md) · *markets*
+- [AI and defence companies dominate US growth investment](c65bae99-5ea7-49c4-81a7-e119ca745174.md) · *technology*
+- [The companies thriving in turbulent times for IT and software](44729a26-8615-4371-8830-7d135f7e1a86.md) · *technology*
+- [Therapy company mixes emotional and artificial intelligence to top ranking](aa2f2471-4616-4f1d-baa0-75fffec57362.md) · *technology*
+- [ECB steps up its challenge to Visa and Mastercard](db125c22-0af1-4967-b067-28a6d8997a96.md) · *markets*
+- [Collapsed Century Capital lacked approvals, administrators find](f3b4b0a3-88d1-4247-b7f4-2050d5ea4bc0.md) · *markets*
+- [BP’s ‘relentless simplification’ drive sparks transparency concerns](c313d036-2756-4bba-9ed1-dcc1df85df5e.md) · *markets*
 - [How quickly can Gulf oil start gushing again?](8f5ab7ed-ea8b-4568-acaa-100eec753959.md) · *alphaville*
 - [Why do I have so much in UK equities?](4d0d1363-ea1d-40d4-941c-93186b73989d.md) · *markets*
+- [Big Four’s shrinkage at the top presages weakness at the bottom line](33857eed-4e7b-4786-8412-f30a7557c411.md) · *lex*
+- [FTAV’s Friday charts quiz](643a8dfb-444a-4008-a492-8f376cce7db5.md) · *alphaville*
 - [Asian refineries slash output as Iran crisis chokes crude supplies](99ecb528-5c33-4504-aa34-4fd53e275c1b.md) · *markets*
+- [Should you be worried about private credit? You asked, we answered](639f6d70-85bd-43ba-8baf-c56f6986513f.md) · *markets*
+- [The golden age of arbitrage has begun](c4669693-0c5b-4733-99f7-173f18cfa843.md) · *markets*
+- [Investors push for higher yield on $14bn of Oracle-backed data centre debt](e9682adb-f29a-4169-8bf0-19e299e906e2.md) · *markets*
+- [Google to invest up to $40bn in Anthropic](366c73dd-4006-4ce6-9816-5004447d30b8.md) · *technology*
+- [UK Biobank says security checks not imposed because of ‘harms’ to research](99dcafff-f4e9-4361-8d59-e765ca9fc6f0.md) · *technology*
+- [US health secretary’s son launches investment fund tied to health movement](2cf36d19-ebd8-4c99-bb6f-d32abb7e0aba.md) · *markets*
+- [Stockpickers: Elixirr International, M&C Saatchi, Associated British Foods](3dcdd53d-5331-424a-a504-dbe987285bce.md) · *technology*
 - [The Apple juggernaut and the AI roadblock](2d1805b1-8750-4120-ad50-3fdbe8791836.md) · *technology*
+- [Private credit won’t spark the next financial crisis](5e8c7a7e-d9be-43ce-be0d-cc92c4304fb1.md) · *markets*
 - [Amazon-backed nuclear developer X-energy surges 27% in trading debut](905d06cf-9b28-494a-be26-4a64f8269b73.md) · *equities*
+- [Trading firm Jane Street doubles annual revenues to $40bn](c889e07e-db83-499a-93d2-c2a8c83766cb.md) · *markets*
 - [AI data centre emissions vastly underestimated, UK admits](0c8bc0a9-63e5-4739-a91e-f07189b45f20.md) · *technology*
+- [The narrow path to a US-Iran deal](e96dd18e-eca6-454c-8055-91b975e62154.md) · *ft-view*
+- [Boots hopes its upcoming IPO will be bigger, bolder, more beautiful](a5e348ae-c23f-43d2-9454-c3ef1d044420.md) · *markets*
 - [A non-comprehensive list of companies that made less money than Jane Street last year](544f9f1c-7aca-41cc-bfdc-0b66e47d2843.md) · *alphaville*
 - [US stocks race ahead of Europe as Wall Street shrugs off energy shock](199c4082-9c97-4f59-bdb0-8b1f53abb11a.md) · *equities*

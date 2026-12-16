@@ -1,6 +1,6 @@
 # 2026-08-14
 
-28 articles · [August 2026](../README.md)
+29 articles · [August 2026](../README.md)
 
 - [BP joins Big Oil return to post-Maduro Venezuela](7a9808c3-0d3f-4c85-a8d8-1156e4a6230e.md) · *markets*
 - [Donald Trump launches tariffs targeting Chinese drone technology](5ca83d6d-2c13-4d5e-b564-881f89189b3e.md) · *technology*
@@ -30,3 +30,4 @@
 - [Activists are giving British M&A targets a helpful shove](71f95452-4493-4795-bfe2-26d0c89b2a93.md) · *lex*
 - [Bezos-backed group strikes deal for stake in Liverpool FC](98cd55c6-8692-47f0-882a-f81de2351130.md) · *markets*
 - [US regulator grants banking licence to Trump family crypto venture](ace83fb4-a0cd-405a-a2c6-f6499a83e983.md) · *markets*
+- [Nvidia discloses $21bn stake in SpaceX](6f66a76d-0b2d-4301-886c-87ecc046731b.md) · *technology*

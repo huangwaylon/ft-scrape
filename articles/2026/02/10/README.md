@@ -1,6 +1,6 @@
 # 2026-02-10
 
-23 articles · [February 2026](../README.md)
+24 articles · [February 2026](../README.md)
 
 - [FTSE Russell adds to doubts over Indonesian stocks](1bcb07b7-945a-4214-8e88-84e369777d9a.md) · *markets*
 - [Chinese luxury group Icicle plots IPO as non-western labels shine](1a02fc74-b5b3-461d-a5d8-f72211a6ec17.md) · *markets*
@@ -22,6 +22,7 @@
 - [Wall Street’s anything-but-tech trade shakes up US stock market](577b97f6-2416-48b9-9bd3-717bb202ca71.md) · *markets*
 - [McKinsey hands over control of controversial in-house asset manager](8db9712d-7080-4673-8e05-1c6993b3ca69.md) · *markets*
 - [Vitol CFO to retire from commodity trading giant](47d8b516-e13e-401a-a2d3-c68d0b5866d8.md) · *markets*
+- [Daniel Ek and Peter Thiel-backed start-ups win German military drone contracts](eea27ca8-75e4-4d8a-90e7-bbf98d90ece1.md) · *technology*
 - [Emerging economies shine despite US volatility](067dc48b-f5a5-4604-a1c9-d1c728ba2a73.md) · *markets*
 - [US brokerage shares slide in latest sell-off driven by new AI tool](1c63983f-5ff0-4b70-ad55-7e4334f59422.md) · *markets*
 - [What Takaichi's win means for global markets](8ffc0378-4244-4117-adb8-00d7d3bbb3fd.md) · *markets*

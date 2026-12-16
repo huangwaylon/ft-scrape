@@ -1,6 +1,6 @@
 # 2026-07-08
 
-39 articles · [July 2026](../README.md)
+40 articles · [July 2026](../README.md)
 
 - [Apple interest thrusts China’s CXMT into memory chip spotlight](f4ac5c92-03be-4499-b16a-017a7e9ee228.md) · *technology*
 - [Japan’s borrowing costs soar to 30-year high on debt fears](851aa883-073f-4423-a43e-9b09fdbe7c86.md) · *markets*
@@ -39,5 +39,6 @@
 - [FCA says lenders want to let ‘foxes guard the henhouse’ on car finance](48e129fd-35f3-4543-bd22-be0b116cbb86.md) · *markets*
 - [Russia bans diesel exports in fuel crunch](c7fb56f4-33ed-4b4c-8661-ed73f2077b5d.md) · *markets*
 - [FCA charges lawyer with insider trading over Seraphine sale](68acdc68-c262-4606-930e-a8aa5bf612e7.md) · *markets*
+- [Le Pen, Farage and the people’s verdict](6a03b3dd-4d33-4c4b-8131-4accd6724838.md) · *ft-view*
 - [UniCredit’s bid for Commerzbank ends with a win and a puzzle](27760e26-bffb-455d-8386-d3e572bf11f4.md) · *lex*
 - [Warsh’s minute minutes](3bce2dd4-d0fc-4f3a-80a6-730d1065d4d9.md) · *alphaville*

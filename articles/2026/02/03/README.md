@@ -1,6 +1,6 @@
 # 2026-02-03
 
-23 articles · [February 2026](../README.md)
+24 articles · [February 2026](../README.md)
 
 - [Global investors need to go on Japan watch right now](d60f9558-63bb-4c41-bda4-745e678bf855.md) · *markets*
 - [Meet the fintech worth more than Revolut](d5e0cfd2-1b58-435d-bfcf-6d3915b05bb1.md) · *markets*
@@ -12,6 +12,7 @@
 - [The consumer sentiment puzzle deepens](f3edc83f-1fd0-4d65-b773-89bec9043987.md) · *unhedged*
 - [Indian rupee records biggest one-day gain in seven years after Trump trade deal](f012ab36-a333-4360-9d81-bad8a1675d9b.md) · *markets*
 - [There’s a new ‘breakout star’ in the battery storage market](c8317604-f31e-4e10-b52e-9b3b248af403.md) · *markets*
+- [Spain to ban social media access for under-16s](5fd194a1-7a6e-4a1f-a7a3-34de84075997.md) · *technology*
 - [PayPal replaces chief as board warns ‘pace of change’ not fast enough](81a4c10f-dc31-4faa-a2c6-a6b12a48b910.md) · *markets*
 - [You can see the computer age everywhere but in the construction industry](2ae2db14-0fae-4a9a-8cc3-6c611a069782.md) · *alphaville*
 - [Monetary Policy Radar preview: ECB’s February meeting](113de076-1ae3-40aa-9511-bb8cbf1be5b4.md) · *markets*

@@ -1,6 +1,6 @@
 # 2026-06-11
 
-36 articles · [June 2026](../README.md)
+38 articles · [June 2026](../README.md)
 
 - [‘South Korea’s Amazon’ hit with record fine over data breach](e7c503cd-4cc8-48c8-be91-99abf0bd2f9a.md) · *technology*
 - [After the final whistle: media groups battle for World Cup attention](35db147f-6062-419f-a31d-9c6b09969fe6.md) · *technology*
@@ -26,6 +26,7 @@
 - [Environmental reporting non-profit group CDP strikes private equity deal](fc4dcf9d-7ad2-4257-b4c1-792c64a75f94.md) · *markets*
 - [Gold sinks to 6-month low as speculative investors exit](0e9b3a3c-2481-4581-90e7-6158906ff7ae.md) · *markets*
 - [AI-generated film about Iran protests turns tragedy into slop](424f0172-aef7-49e6-8f97-c3305740e47e.md) · *technology*
+- [The AI Shift: Readers tell us how their jobs are changing](e9dfe09e-d0e2-4baf-bd33-37f02a8c1f4a.md) · *technology*
 - [Donald Trump vows to take ‘total control’ of Iran’s oil and gas markets](84ee31f2-0e12-4083-9572-143a928efb63.md) · *markets*
 - [Jeff Bezos says AI will bring ‘golden ages’ not mass job losses](45258f4a-5fb5-4f7a-bd29-5dea92502638.md) · *technology*
 - [Well actually, SpaceX is a UK growth stock](3fc35bdb-2616-4a2a-8cb2-c3378a02e891.md) · *alphaville*
@@ -33,6 +34,7 @@
 - [The ‘new joule order’ is here. The west is last to realise](2f13778e-5946-450b-9df3-84c907a032c0.md) · *markets*
 - [SpaceX IPO marks the end of the no-brainer benchmark index trade](93780ede-6c5f-4964-ba7a-37e25449036b.md) · *markets*
 - [The Iran war is testing the limits of India’s economic resilience](515fe127-519a-4c49-a6cc-f69df335d8e3.md) · *ft-view*
+- [‘Toxic’ social media overwhelms police response to Belfast violence](845a6ced-1b82-46e6-925c-a0863df6dfb6.md) · *technology*
 - [Donald Trump says US close to deal with Iran and calls off strikes](05472479-445d-4c16-ba85-6db47ba72373.md) · *markets*
 - [The AI public market floodgates are opening](da78ce3e-fd1a-472d-b486-ee199b7c427d.md) · *markets*
 - [Corporate climate plans arbiter draws critics on new ‘net zero’ rule book](d98a876a-1ea0-40ae-bf3e-b9acf1aca27f.md) · *technology*

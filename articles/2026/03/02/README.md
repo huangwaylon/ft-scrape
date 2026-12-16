@@ -1,6 +1,6 @@
 # 2026-03-02
 
-22 articles · [March 2026](../README.md)
+24 articles · [March 2026](../README.md)
 
 - [Africa should not pick sides in minerals race, says Zambia](c41f101a-fdfa-4cb4-ab58-a9d82e146a7b.md) · *markets*
 - [Blacklisting Russian paramilitaries will not work on its own](58f862ae-b4a9-4d92-ad9b-835d9e79424d.md) · *markets*
@@ -18,9 +18,11 @@
 - [How western navies can keep the Strait of Hormuz open](bd9e1a9d-ae4b-4733-87d3-022d6f2c61eb.md) · *markets*
 - [SpaceX lines up Starship launch next year as Elon Musk targets $1.5tn IPO](de219ce9-75d1-4559-b6d5-b37ae26175f0.md) · *markets*
 - [Iran war is upending gas markets](8a9f8e82-eb8c-420f-b27b-a428f0107641.md) · *markets*
+- [Nvidia-backed ‘open’ AI start-up courts investors at $20bn-plus valuation](07073c8f-7176-471c-ac69-ef1458845fb2.md) · *technology*
 - [Hormuz crisis is a wake-up call for complacent gas consumers](0bd22934-e4ee-4d8f-b874-582c884c9c30.md) · *markets*
 - [Ghana’s ageing cocoa farmers are caught in a price trap](883027ee-a9a3-4083-b1dd-a370a746e5ae.md) · *markets*
 - [AES’s private equity buyers pull off the self-leveraging buyout](4ca0fc2b-9af3-4fe7-a5fd-e79457e6d436.md) · *markets*
+- [France’s groundbreaking nuclear offer to Europe](732a786d-2e7e-40b9-aab4-7a38d43f492b.md) · *ft-view*
 - [Hedge funds rethink emerging market bets after US-Israel strikes on Iran](25d61973-30a0-4290-940d-8a51fd79b0be.md) · *markets*
 - [FirstFT: Stocks and bonds tumble as Middle East war spreads](7f6e92de-ead6-48c6-91c0-108c8da0b1ac.md) · *markets*
 - [Blackstone’s flagship private credit fund hit with wave of redemptions](7dadc5b5-d5d2-40d6-9ee0-abcb03e0a598.md) · *markets*

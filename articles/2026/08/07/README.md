@@ -1,7 +1,8 @@
 # 2026-08-07
 
-28 articles · [August 2026](../README.md)
+30 articles · [August 2026](../README.md)
 
+- [US euro sale to prop up yen blindsided ECB](d9922d0b-51a0-48be-811b-42e08f90985a.md) · *markets*
 - [Meta told to pay nearly $1bn penalty over social media harm to children](fa86a2be-bef5-413e-83de-a925330a0fb0.md) · *technology*
 - [El Niño threatens to disrupt the world’s most-traded commodities](7c35f5dd-7c40-4748-a103-f47ab44c858d.md) · *markets*
 - [Gulf’s ‘Little Sparta’ takes on the oil world](1cc700ca-730a-4138-a1a3-f69defa62945.md) · *markets*
@@ -17,6 +18,7 @@
 - [The curious case of the Japanese government bond yields](22a6bce7-ccec-4e7d-a31b-ca8d67b1bcb6.md) · *alphaville*
 - [After the great deleveraging](4c756bd3-a7b8-45ef-aaee-1bfd48fc1439.md) · *unhedged*
 - [Atlassian shakes off ‘SaaSpocalypse’ as chief vows to spend $250mn buying shares](78c3db17-89f1-4bd4-b7c6-86c0495ba3c2.md) · *technology*
+- [Can the Polestar 3 save you from hay fever?](5944d6be-3c84-440b-9a04-e1b549ae99bf.md) · *technology*
 - [DR Congo launches probe into uranium-contaminated cobalt exports](7c028aa0-cb64-4f71-9605-f63b83df7af4.md) · *markets*
 - [Can AI improve my parenting?](33502017-0f4f-4761-a8f3-5d23d10db233.md) · *technology*
 - [Rare earth access: still a thing](2e00d86e-27bf-4c16-9f5a-64acf8967763.md) · *alphaville*

@@ -1,6 +1,6 @@
 # 2026-08-06
 
-31 articles · [August 2026](../README.md)
+32 articles · [August 2026](../README.md)
 
 - [Glencore takes a smart shortcut to triple nationality](a0c3fad0-77ab-4893-b9ee-c22719d4631d.md) · *markets*
 - [How Ukrainian drone expertise is helping Colombian narcos](2edf52d3-6a00-4e6c-b3e7-c13858a7ff14.md) · *technology*
@@ -19,6 +19,7 @@
 - [Is the AI trade back?](b3a21bd2-e92f-428f-a81e-8299f5502dea.md) · *unhedged*
 - [OpenAI says Apple’s trade secrets lawsuit aims to stop employees leaving](d9e9cbbe-8443-4c10-821a-1834e4965236.md) · *technology*
 - [SpaceX makes a splash and China scores a memory win](d76f582a-4304-4e65-8877-cf069424e1f5.md) · *technology*
+- [FTAV’s further reading](4c849c74-887f-4393-80b4-b6a1118feeeb.md) · *alphaville*
 - [SoftBank’s $8bn gain on Intel stake helps Japanese group beat expectations](b214e9c8-615b-400e-8c53-97f16d0ddcec.md) · *technology*
 - [How not to do an M&A league table](4822d451-d850-48c2-b30d-35bf6667a005.md) · *alphaville*
 - [US public pension funds and business groups clash on SEC climate risk disclosure shift](9d38db74-98a5-46ee-b9ed-4e553ff41025.md) · *markets*

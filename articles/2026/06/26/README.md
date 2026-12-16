@@ -1,6 +1,6 @@
 # 2026-06-26
 
-25 articles · [June 2026](../README.md)
+28 articles · [June 2026](../README.md)
 
 - [Bending Spoons tries out an odd kind of financial magic trick](89354fd7-cbb7-4e98-87c5-68fbd7b46a46.md) · *markets*
 - [Elon Musk’s SpaceX plans Starlink mobile push into US consumer market](42af0f15-3aa9-49b7-b429-4a39540af03e.md) · *markets*
@@ -14,14 +14,17 @@
 - [Your summer holiday is a retirement killer](50d18d45-b103-4f01-aff7-02083d532aed.md) · *equities*
 - [Unilever explores bid for $4bn supplement maker Thorne](cf6eb185-4976-4484-80ff-793aaff2f439.md) · *markets*
 - [The stocks doing the earning are mostly not the stocks doing the rallying](eda52825-e7e5-47af-b16f-22ee1e6f4d99.md) · *alphaville*
+- [Germany urges EU to suspend methane rules after US pressure](c5c97c40-6afe-4a22-a9b8-aea456b85326.md) · *markets*
 - [FTAV’s Friday charts quiz](0e23b486-6107-499a-b640-bb1dd56174d3.md) · *alphaville*
 - [EU plans 15% tax on aluminium scrap exports](f4ea27fb-9efe-4fd3-bc66-e7824916fe7e.md) · *markets*
 - [UK tightens investment trust rules to close gaps exposed by Saba Capital](4adea70e-fa41-4659-828e-ce3fa8800f44.md) · *markets*
 - [Is university worth it? You asked, Isabel Berwick answered](f99266d1-f6fb-4183-bea1-9eecf9340fc5.md) · *technology*
+- [Volkswagen’s mass lay-offs are a call to action for a sleepy EU](ccea8285-11f9-45c0-b642-1efe9ef0c1da.md) · *lex*
 - [Walmart’s ad deal smartly puts its customers in the shopping basket](bc95ca91-0d97-4025-97cf-781f1964904e.md) · *lex*
 - [The downsides of making $13tn of profit](f37904c9-be75-479d-9fab-8c93b6480ec0.md) · *equities*
 - [Donald Trump warns of 100% tariff on countries implementing digital services tax](5d886d47-c509-44a4-9077-bcd25158b61e.md) · *technology*
 - [What Kevin Warsh can learn from Alan Greenspan](f9710696-18a3-48aa-8192-bec7cea3203d.md) · *ft-view*
+- [OpenAI releases GPT-5.6 to select users vetted by US government](33a306c2-5aaa-45b1-9386-1716fa6a128e.md) · *technology*
 - [Ill-timed deregulation is weakening bank resilience](1bcb64c4-4489-4dfc-964a-63c199735409.md) · *markets*
 - [SpaceX hangover spreads](6a13a108-ef3e-41b5-aaba-7f61eff61ae0.md) · *alphaville*
 - [SpaceX bonds sell off days after AI and rocket group’s $25bn debt deal](04f98e21-4ce7-43d2-8651-44557e12c31c.md) · *markets*

@@ -1,6 +1,6 @@
 # 2026-06-02
 
-38 articles · [June 2026](../README.md)
+45 articles · [June 2026](../README.md)
 
 - [Short seller Andrew Left found guilty of securities fraud](1293e4bc-847b-4f83-9934-bea69fb540ee.md) · *markets*
 - [Tencent moves closer to launching AI agent for China’s most-used app](0030504e-6f65-445c-9379-7b75924051c6.md) · *technology*
@@ -8,6 +8,8 @@
 - [What Berkshire’s life after Buffett looks like](bb1d4990-1910-4702-b67b-69a0fef616bf.md) · *technology*
 - [Top AI labs expand research into machine ‘consciousness’](53e14bcc-788c-4959-b260-7aee363594bc.md) · *technology*
 - [US convertible bonds set for record year as issuers harness AI boom](159fde75-7ad7-452f-a385-574655558da0.md) · *markets*
+- [Will the IT consulting share price rout ever end?](17bf8aa3-c5f7-4cd3-a67e-8de580509525.md) · *technology*
+- [US start-up plans to drill for lithium under VW and BMW battery factories](f3d28b04-8013-4fe4-8d86-731f5ad7630f.md) · *markets*
 - [America’s AI boom is carrying more than investors admit](d62da0d0-41ab-4d04-86d6-548d90629aaf.md) · *markets*
 - [Greek tanker operator Dynacom readies vessels for possible opening of Hormuz](71bccb03-860d-45b0-9ea5-77d2adb3d0b6.md) · *markets*
 - [Castlelake: the private credit lender taking a run at easyJet](93d4d0b7-d275-4c5d-8274-a70cb7e56830.md) · *markets*
@@ -23,6 +25,7 @@
 - [Google’s $80bn equity raise adds to that giant AI sucking sound](2fe1fff9-f619-4a25-9b30-05bdc3bdea70.md) · *lex*
 - [Oil industry faces ‘gruesome’ demand shock from Iran crisis](8c77c6c4-7822-418f-b44c-b8b41c093c56.md) · *markets*
 - [The Proxies 2026: A celebration of substantial corporate perks](a5866f09-e091-400b-aa89-e2c0c1415a99.md) · *alphaville*
+- [Martin Wolf honoured by European institutions for defending ‘open and united’ Europe](ce07b10c-cdb4-45b6-b495-83042b631eaa.md) · *martin-wolf*
 - [Events group Hyve sold to private equity firm Hellman & Friedman for $1.8bn](c6c9d713-b05d-4d86-a16a-ed1fd002adba.md) · *technology*
 - [Anthropic to expand Mythos access to more than 15 countries](19ea9ed4-3dd0-43aa-9877-729d44e620e8.md) · *technology*
 - [Adnoc plans new UAE pipeline to bypass Strait of Hormuz](d604f90a-3570-446b-bf05-ec2a713a9856.md) · *markets*
@@ -32,11 +35,15 @@
 - [Most activist investors are not really activist investors](7d2d497c-dc21-4fa4-8135-5f04a3d6e591.md) · *alphaville*
 - [Peter Kyle agreed to include ‘more positive language’ in AI speech after Mandelson’s advice](1b3e3117-b979-4187-b983-c785d230c09b.md) · *technology*
 - [Andy Burnham cancels hedge fund call about ‘bond market pressure’](0c2d9e3f-4207-4b39-b3e8-7425e93af5dc.md) · *markets*
+- [Donald Trump signs watered-down AI vetting order after Maga infighting](e2980d15-b593-4946-8f2f-fecf2b543e1a.md) · *technology*
 - [Cuba’s unavoidable reckoning](75225cf2-8822-41ee-a7cc-9bf8a05a340d.md) · *ft-view*
 - [BP held talks about selling £2bn of UK North Sea assets to Ithaca](4ecf7da6-c643-47c7-abc7-d4283c8e333c.md) · *markets*
 - [Goldman chief David Solomon sees ‘more greed than there is fear’ on Wall Street](09d94a90-a228-4c86-b01c-f9cb99d4e3a8.md) · *markets*
 - [Microsoft targets Anthropic with new model releases](e8b86648-61b3-4b48-8bd4-a50f03de92d8.md) · *technology*
 - [Seven states sue US for paying $1bn to make TotalEnergies exit wind power](d4f25b34-ce45-4321-a4ee-cb5879f7a57a.md) · *markets*
 - [Could we interest you in $675bn in tech stocks?](7567c267-366b-416d-9a5b-d06528297fa0.md) · *markets*
+- [Cliffwater’s flagship private credit fund redemption requests hit 17%](dfdfee64-d3fb-487a-9019-1926387b0ef1.md) · *markets*
 - [Chinese investors fear missing out on SpaceX IPO after crackdown](159a6df9-4f4f-4d69-8d3c-5fd893492a9d.md) · *equities*
+- [Why ultra-luxury cruises are at risk of running aground](aaf82257-865f-4a1c-8b22-6549271115bd.md) · *lex*
 - [Premier League clubs could face legal action over sponsorship deals with crypto firms](d0d7609c-8693-4c4b-adf5-631b58684a98.md) · *markets*
+- [Palantir should not have ‘significant role’ in UK public data systems, MPs say](dd351a10-5269-40d8-a8e1-9df34d13868e.md) · *technology*

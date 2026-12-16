@@ -1,8 +1,9 @@
 # 2026-09-22
 
-32 articles · [September 2026](../README.md)
+35 articles · [September 2026](../README.md)
 
 - [Philippines’ ube export ban threatens end of purple patch](d16ccf5f-2b17-45ca-a16a-2275c82d23dd.md) · *markets*
+- [OpenAI sued by Canadian province over role in mass shooting](30d2f29b-e750-4a90-9e8d-b1a7f14e4908.md) · *technology*
 - [AI energy demand accelerates China’s quest for nuclear fusion](e6f2c05a-ea91-458c-8842-25913d3e4cac.md) · *technology*
 - [US utility profits come under fire over data centre demand](a7aa2544-c328-40ef-87e2-488975a79f57.md) · *technology*
 - [Polymarket presses Europe to treat its bets as financial products](ec52d0ab-3f68-476f-b308-b8e682d9c75b.md) · *markets*
@@ -18,10 +19,12 @@
 - [FTAV’s further reading](9d97d6db-3706-4842-bcdc-3f7c58aa58c1.md) · *alphaville*
 - [Nasdaq 100 hits new high as ‘AI Fomo’ returns](2c60812b-77b4-4de5-a276-5e3eb2ceb5c3.md) · *equities*
 - [North Korea tests new hypersonic weapon as Kim Jong Un rebuffs talks](29ddb5e0-9313-4b18-8e67-536db187f146.md) · *technology*
+- [China spends record amount importing over 1,000 tonnes of gold this year](ed38995e-c7be-4703-9775-eb384a037ce3.md) · *markets*
 - [Banks and fintechs gear up for fight over funding of high street hubs](81390c71-f365-4903-b2ad-ee5b1a763e9c.md) · *markets*
 - [US satellite maker Planet Labs opens Berlin factory as military demand booms](dbbfd35f-8f1c-4de8-82a8-4ec19dcdf841.md) · *technology*
 - [Ineos idles three UK chemical plants as gas prices soar](7c176006-9ec9-4083-933f-3d5cf2752e6b.md) · *markets*
 - [European fusion start-up pushes for local supply chain as US dominates funding](31b63337-0531-47a6-a0ce-83f0dd7f395b.md) · *technology*
+- [Saudi Arabia signals reopening of East-West pipeline](5b4f8738-3b93-40c8-88d6-08c8ea684e83.md) · *markets*
 - [Pick a stock, just not any stock](193a14eb-5650-48a8-8ead-eb8184fc50f5.md) · *alphaville*
 - [Mercedes-Benz aims to close AI gap with China rivals through Wayve deal](4ed7bccb-7d02-485f-aed6-9e7b0244ac78.md) · *technology*
 - [Paramount wins over US states — but can it win over the bond market?](a2d22720-60bc-45aa-8fdc-98863df5261e.md) · *lex*

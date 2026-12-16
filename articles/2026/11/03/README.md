@@ -1,6 +1,6 @@
 # 2026-11-03
 
-29 articles · [November 2026](../README.md)
+31 articles · [November 2026](../README.md)
 
 - [Chinese and Russian AI cyber attacks will be routine by 2028, says GCHQ](131d9506-04b1-49b8-ba79-b0d783219c40.md) · *technology*
 - [Australia raises rates to highest level since 2008 financial crisis](60283bdf-e45d-4723-a68e-5a857a5b949e.md) · *markets*
@@ -10,6 +10,7 @@
 - [Nvidia orders data centre clients to reduce China exposure](1902df70-1380-4588-bad5-171352b575f2.md) · *technology*
 - [Todd Boehly insurer amasses billions in lending tied to his Beverly Hills project](e633f11e-ebc2-4482-94de-72c3a3b89841.md) · *markets*
 - [The risk of higher volatility in stocks is rising](9349b88e-e290-4c64-a7cd-85ac83962a0c.md) · *markets*
+- [The AI problem we feared is not the AI problem we got](cf6fd711-cfa5-49f9-9958-3aec32369286.md) · *technology*
 - [North Korean hackers expected to take months to launder stolen Binance billions](a6212e33-2175-4957-91d1-8f8f6bc3918b.md) · *markets*
 - [AI is making CDS great again](67da8e84-17b3-4371-a1f8-2fbe02997491.md) · *alphaville*
 - [China halts listings in bid to bolster struggling markets](fec5981d-0c31-4f21-9a37-a1dd1526f530.md) · *markets*
@@ -30,4 +31,5 @@
 - [Binance hackers used fake interviews and social media profiles in $6.3bn heist](1ed838c0-a525-49bb-b494-15e4d1296791.md) · *markets*
 - [The hidden power of electricity](1a40a3af-933b-4c12-aa9b-2cf89f2ed139.md) · *markets*
 - [A chill wind in the AI credit market](5f08f1fb-4948-4420-8fe4-3c8c8cc492ef.md) · *markets*
+- [Italy’s half-baked exit tax is the worst of both worlds](a7879ca3-f925-416b-826e-2a2a538e42f7.md) · *lex*
 - [What the historic heist of Binance means for crypto](567d7280-2bcb-4802-8caa-01853b3278dc.md) · *markets*

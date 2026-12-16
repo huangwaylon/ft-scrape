@@ -1,8 +1,9 @@
 # 2026-05-14
 
-30 articles · [May 2026](../README.md)
+32 articles · [May 2026](../README.md)
 
 - [Tech groups score win on clean energy rules for gas-powered data centres](2ed922bb-266f-45cc-8930-c4ab5422bf95.md) · *technology*
+- [China turns to US for help as Iran war upends plastics industry](93e173fd-6f6e-4bbc-bdce-eea3f2724f5e.md) · *markets*
 - [Will L&G be the City’s next domino to fall?](7edfdf49-e1c9-4904-8571-c5c3040634b3.md) · *markets*
 - [Ukraine arms maker launches satellites to cut reliance on US](06570a4f-b5c0-473a-b8fe-3275b9f7d543.md) · *technology*
 - [Self-report fraud and walk free, New York prosecutors tell Wall Street](6344b5be-e48c-48b8-8fea-d86e6c4c4aec.md) · *markets*
@@ -22,6 +23,7 @@
 - [Carmakers fear production hit after EU sanctions on Chinese chipmaker](7e24058a-1697-4c36-9939-eb426117850c.md) · *technology*
 - [Is an AI spending plateau on the horizon?](7b3f3142-c0f1-47a9-a011-15897dfe50d8.md) · *technology*
 - [Klarna breaks even for first time since blockbuster New York IPO](86b2c7fd-a377-454e-82db-65e2c7cd2537.md) · *markets*
+- [AI desperately needs more adult supervision](03006ba6-4309-4aab-bd0f-275ba608fe5f.md) · *technology*
 - [Turkey scraps inflation target as economic strains deepen](a3ce446a-0ae7-42ce-8bb7-c98e26c5e6cf.md) · *markets*
 - [US audit regulator weighs deep cuts in Trump administration overhaul](f5c56c66-2896-4ef1-9a6a-49c59e76f23e.md) · *markets*
 - [Burberry tried to be Louis Vuitton; it should aim lower](dc8b27fa-6d6e-45a8-b2ff-8edda94e2d68.md) · *lex*

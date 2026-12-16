@@ -1,6 +1,6 @@
 # 2026-07-23
 
-29 articles · [July 2026](../README.md)
+32 articles · [July 2026](../README.md)
 
 - [New Zealand’s ‘rocket man’ takes on Elon Musk and Jeff Bezos](d9d7ff54-a04c-4d5a-ad70-a249fcd761a4.md) · *technology*
 - [Oil jumps to $99 after Houthis attack two Saudi Arabian tankers](1ddfbe42-b8e8-487c-a156-505879469926.md) · *markets*
@@ -15,6 +15,7 @@
 - [A practical problem with Andy Burnham’s postcode power-up plan](0912c49b-13f1-4421-b52f-e82953cc94ae.md) · *alphaville*
 - [FTAV’s further reading](d5a8bc4b-d212-4d19-807d-43037587c5a9.md) · *alphaville*
 - [How to be a bull on the S&P 500](b3e67789-9470-47c1-b984-a3e9c8d731a1.md) · *unhedged*
+- [Japan’s AI play and Taiwan’s space ambitions](0322acf2-454d-4566-a304-8a0f2aabbd42.md) · *technology*
 - [Oil price surge drives global bond sell-off](66bf810f-c1c0-488d-bd02-f8eba3acd743.md) · *markets*
 - [Houthi attacks threaten Saudi Arabia’s oil lifeline](02bf3e4d-7719-4482-9f2b-ab14bd3fe9c3.md) · *markets*
 - [EU fines Google €890mn in test of Donald Trump’s threats to protect Big Tech](c836e73b-66bb-4aa1-b85b-dd5b6eb89af0.md) · *technology*
@@ -22,6 +23,7 @@
 - [Iran war reignites debate over US energy-permitting reform](c1c69ecc-4fe5-4488-9c0f-3611c4f3a1e6.md) · *markets*
 - [The AI Shift: What should trade unions do about AI?](6ca9c38c-dce0-42a2-8b69-4d385ac57e60.md) · *technology*
 - [STMicroelectronics hit by doubts over AI spending boom](00030928-f216-4744-bde6-6cebbc80d762.md) · *technology*
+- [Oil falls back below $100 as Trump weighs ‘massive attack’](3fd494d1-ee74-4c0f-9cd6-34e2283961df.md) · *markets*
 - [Trump administration’s dealing in companies is on shaky ground](fff19dd8-4c7e-4120-a282-0cdf77c56d71.md) · *markets*
 - [Hundreds settle with HMRC as crypto tax crackdown continues](bfc7b491-e553-4686-9531-a07b14a4d4b9.md) · *markets*
 - [Hedge funds grow at fastest rate in history as AI boom lifts markets](7b14576c-9ddc-4983-a6d8-78a0c621b3b2.md) · *markets*
@@ -31,3 +33,4 @@
 - [US Department of Justice to streamline company merger reviews](a5c66044-8999-48a5-b9cc-51341f177930.md) · *markets*
 - [Dangote secures record $2.5bn investment to expand Lagos refinery](35b73caa-b173-480c-a00c-bfd5f820ce2d.md) · *markets*
 - [China’s Xi pursues AI diplomacy to woo global south](fd3e703e-7ff7-4561-b039-54b280e4952d.md) · *technology*
+- [Chinese AI models will slash adoption costs, says Singapore’s GIC](a8fee922-0b86-4716-bf16-42e81a57bb0b.md) · *technology*

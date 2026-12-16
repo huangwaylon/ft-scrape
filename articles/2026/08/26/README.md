@@ -1,13 +1,17 @@
 # 2026-08-26
 
-24 articles · [August 2026](../README.md)
+31 articles · [August 2026](../README.md)
 
 - [China’s YMTC aims to overtake Samsung and SK Hynix in flash memory race](1b1c357f-6a1c-4ce3-bb47-980c3de4d3d2.md) · *markets*
 - [The risks of investing $7tn in AI data centres](0de90cbc-befa-4c0f-bef3-e60e538eb270.md) · *technology*
 - [The ‘Sheriff of Wall Street’ who exposed bankers’ lies](702361b2-14d6-4bf0-8498-fd330744fe53.md) · *gillian-tett*
+- [‘It seems crazy’: SpaceX’s orbital data centre bet tests physics and finance](41e60b41-5f13-4d72-8dfc-9bab83f57fb3.md) · *technology*
 - [Granola’s Chris Pedregal: people are starting to question what’s actually useful](e2d697ec-1f8e-450d-8492-cf396ad01ad2.md) · *technology*
 - [How chicken conquered the world](6cbabfff-c549-42ce-b4a8-4a6535bf165b.md) · *markets*
+- [Launch date for London robotaxis slips amid TfL uncertainty](a30e563e-0bbb-45ed-a7b3-55ff595d4e66.md) · *technology*
 - [Institutional investors back Blackstone and KKR funds for wealthy individuals](6b355049-3122-4167-8a8a-ce37da73463d.md) · *markets*
+- [The multiplying risks of financing data centres](9cb63980-cd43-419d-a7e5-42039b9fd01e.md) · *technology*
+- [Saga’s over-fifties holidays are finally turning silver into gold](128f65ff-f4ee-4adf-b045-1fe496ee6490.md) · *lex*
 - [Why today’s markets are not as contradictory as they seem](c96c25c1-b27c-4c08-a2ba-21821b39dd78.md) · *markets*
 - [Ignore Jane Austen, income investing has big drawbacks](624ae50c-3501-4f03-8ee8-a79d1c64a374.md) · *markets*
 - [Insurers pile into deals allowing banks to offload default risk](04bad7f3-1b5d-4982-9967-229886be0beb.md) · *markets*
@@ -26,3 +30,6 @@
 - [El Niño’s looming threat to the global food system](46bfb72c-6bb5-449b-ba81-87868d44526b.md) · *ft-view*
 - [Ministers tell Bank of England to boost innovation in digital currencies](7650d84f-4750-48c4-9a9e-ca899e608931.md) · *markets*
 - [OpenAI says it took a week to detect its AI models had hacked Hugging Face](3fc189d6-28e7-4a2b-b77e-5c94bf513955.md) · *technology*
+- [Nvidia forecasts 70% sales growth fuelled by relentless AI boom](72908915-5e4a-457c-8c3a-aee8917a664a.md) · *technology*
+- [Anthropic agrees $45bn AI data centre deal with UK start-up Nscale](0ec76ba3-5f7f-4085-88fb-acf21954bc85.md) · *technology*
+- [Nearly half of young Britons wrongly think AI financial advice is regulated](d29976d8-ee70-4217-bfbd-0847f0bf0dde.md) · *technology*

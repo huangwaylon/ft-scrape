@@ -1,18 +1,28 @@
 # 2026-04-29
 
-24 articles · [April 2026](../README.md)
+40 articles · [April 2026](../README.md)
 
+- [Hitting the Buffers: The 1873 railway bust that broke one of America’s greatest financiers](88e42b1b-7656-48ef-b689-71588498d200.md) · *gillian-tett*
+- [The battle of the AI labs](e8f55257-fe37-42f8-bca5-8c5ea6af5629.md) · *technology*
 - [How AI is powering the next generation of robotaxis](9c3da2e4-a938-45c4-8fb8-021aca5e66b8.md) · *technology*
 - [Apple’s next chief John Ternus confronts break from China playbook](aae8d62e-5720-4f6a-8f63-459e136551a1.md) · *technology*
+- [Rage in the age of X](914d0e31-231c-4663-9b39-c81d80187aef.md) · *technology*
 - [Emerging market stocks hit record high as Asian chipmakers surge](5a003a35-a48b-4e46-a2d3-b99ae41d0e46.md) · *markets*
+- [The stablecoin stumbling block](9293d17e-aabe-4724-b1b2-2b0143065467.md) · *markets*
+- [The great commodities disruption](88cec47c-ea6d-47db-97f8-0431aae7427d.md) · *markets*
+- [‘The beginning of the end of Opec’: can the oil cartel survive the UAE’s exit?](cf427766-a13e-4eb2-ab70-d9ee7ea5bed1.md) · *markets*
 - [Chinese green technology poses national security problem for Europe, report warns](c9cd5751-8d2d-4f24-b676-7c3ec349e404.md) · *technology*
+- [Iran war oil price windfall gives Shell a chance to edge ahead of BP](b25788d3-b8fa-43a0-9ade-83ea66f0d8c4.md) · *markets*
+- [UAE opens up an Opec fissure](1e39d1ce-87d3-4bd6-9716-b45d78fc27ba.md) · *markets*
 - [Ken Griffin suggests retail investors do not understand private credit](130a68e2-d8cc-449b-a32a-a0b8e2471e89.md) · *markets*
+- [China’s Mao-era regulator in a stand-off with Meta over AI](a71a1ecf-a238-4827-800b-ee486f07d409.md) · *technology*
 - [FTAV’s further reading](62ff753d-f0cb-4fc7-a3ce-84874e256def.md) · *alphaville*
 - [A quick taxonomy of fund finance](43514039-2280-4a00-a6b3-a025a959ac4f.md) · *alphaville*
 - [Opec without the UAE](09a255dc-b34f-4d42-a23a-696dc3a24448.md) · *unhedged*
 - [EU takes action against Meta over failure to protect children on social media](65e9c42b-d0ee-4511-96e7-2784a7d4e240.md) · *technology*
 - [Total profits jump 29% as war drives oil price surge and trading gains](86a02358-3050-4d3d-aaad-ebce1402cba2.md) · *markets*
 - [CVC pumps cash into Lipton as €4.5bn tea deal comes off the boil](923eb9c7-ec39-4ffc-afa1-30ee1d8cc136.md) · *markets*
+- [How OpenAI’s $500bn data centre venture Stargate has shifted shape](664a57e2-dffa-401e-81ad-55129ffb0e89.md) · *technology*
 - [Bank of England cracks down on UK insurers’ offshore pension transfers](e67e12e3-b2eb-40d4-a2e3-5a3534c8054b.md) · *markets*
 - [DCC rejects £5bn takeover bid from KKR and Energy Capital](98eaa63b-72a5-4451-93e1-d819f096aca4.md) · *markets*
 - [The Proxies 2025: Where are they now?](896c44b9-c44d-4d7e-8445-584cc0ee9081.md) · *alphaville*
@@ -21,8 +31,14 @@
 - [UAE’s Opec exit will drive down oil prices in future, warns Moscow](76d81f7d-8d41-492f-9e6d-c0fbb3318164.md) · *markets*
 - [France leads way in plans to shift away from fossil fuels at summit](eb4cdfff-6219-4733-bd97-9f99792c05c2.md) · *markets*
 - [Oil tops $120 as Donald Trump signals extended Hormuz stand-off](243b9344-bab3-4129-bbec-825e97d661f4.md) · *markets*
+- [UBS’s bumper profit both helps and hinders its case on capital rules](d20eb122-68ff-4a23-b35e-c78d4c27b6f1.md) · *lex*
 - [Uber adds hotel booking with Expedia in ‘super app’ push](c42365d4-2526-40ab-a148-a314f66d1a04.md) · *technology*
+- [GSK’s game of catch-up might just work](20f60691-839c-439b-818c-bedd391064ea.md) · *lex*
 - [The twilight of Opec](a7b57a52-e50b-43cf-940a-2bd34e61979f.md) · *markets*
+- [Build data centres in Scotland not London, says Britain’s energy grid boss](7f854820-f4b7-468a-9fac-1c45a2493084.md) · *technology*
+- [Elon Musk says he was ‘a fool’ to fund the launch of OpenAI](4fac437f-a4cd-42ac-b1ae-f39957b7a42f.md) · *technology*
 - [Tech results as it happened: Google, Meta and Microsoft boost AI spending forecasts](b934037d-7fc6-4f93-acdf-a3ec75f45acc.md) · *technology*
+- [Google told staff it is ‘proud’ of Pentagon AI contract after internal backlash](e2f5f0a7-fa24-430f-b7f8-27b78041ea8a.md) · *technology*
 - [Bill Ackman’s Pershing Square USA slides on Wall Street debut](ca9692a5-383c-4eb3-b553-3969f4c69cfc.md) · *markets*
+- [Big Tech’s earnings get ever bigger, and ever less useful](a4d5010e-3d69-4a68-a3d0-943aaa5af42a.md) · *lex*
 - [SoftBank plans to list new AI and robotics company in the US](55c7d99c-7e68-453c-b784-33d6b9838e16.md) · *markets*

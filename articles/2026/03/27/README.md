@@ -1,9 +1,10 @@
 # 2026-03-27
 
-33 articles · [March 2026](../README.md)
+36 articles · [March 2026](../README.md)
 
 - [Hong Kong woos asset managers with potential tax cuts](f46b1f0c-485d-499f-aa54-b41469056d6e.md) · *markets*
 - [Echoes of history: what the oil shock means for your money](37ab11f7-2ba0-4d76-a5b5-e3dec460628e.md) · *markets*
+- [Molecules are taking their revenge on services](6e282895-8b68-41c9-8bef-a74de83d374d.md) · *gillian-tett*
 - [Private markets are developing their own Magnificent Seven](cd6c8cce-7e3b-4a49-a8c1-e5d261170986.md) · *markets*
 - [UAE pushes for international force to reopen Hormuz](aeb1cf6c-edde-486e-b437-94bbd4437912.md) · *markets*
 - [Ships forgo cargo to carry fuel as Iran war sends prices soaring](44c0b1bf-f8aa-459f-bc2e-69b5a3a733e8.md) · *markets*
@@ -31,7 +32,9 @@
 - [What the Iran war teaches America’s adversaries](267f4f7f-eab9-42c4-ae5a-042247c400cf.md) · *markets*
 - [US appeals court overturns $16bn Argentina ruling in blow to Burford Capital](1fcd7bd6-5512-479e-8587-31766fbaa095.md) · *markets*
 - [A helium shortage could be the next Hormuz headache](8d715a36-ddb0-4dec-95c9-9a9b1214d873.md) · *alphaville*
+- [When dependence on America becomes a vulnerability](7660b905-3923-489b-a80c-e2f07c0d767b.md) · *ft-view*
 - [The Trump coin and lessons from the Ostrogoths](9f58019f-a83a-448f-89e2-26e54a8b451a.md) · *markets*
 - [UK diesel stockpiles at risk, warn traders](b20bd209-0f76-486a-8ad5-d2fb7f539b24.md) · *markets*
+- [Memory chip stocks shed $100bn as AI-driven shortage trade unwinds](e4e15692-187e-4466-832e-ec267e792292.md) · *technology*
 - [At what gold price does Tether’s USDT become balance-sheet insolvent?](a9c03d18-1c22-4102-a362-f0ec21791e75.md) · *alphaville*
 - [Global markets recoil as Marco Rubio warns war in Iran could stretch for weeks](4f095d4b-46cb-4ed6-90cf-aa560fba2bc1.md) · *markets*

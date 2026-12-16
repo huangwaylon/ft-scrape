@@ -1,6 +1,6 @@
 # 2026-06-29
 
-25 articles · [June 2026](../README.md)
+27 articles · [June 2026](../README.md)
 
 - [Japan IPOs fall to 15-year low with no rapid rebound in sight](5e016bbc-b09e-4423-a6fb-588abda72cf7.md) · *markets*
 - [AI wakes up the sleepy US power sector](6511c0de-6baf-4592-a3ab-b6fdfa7e7ff6.md) · *technology*
@@ -14,6 +14,8 @@
 - [How Citadel became an energy giant](0a2000cb-beb4-4535-bc30-5704d492fec9.md) · *markets*
 - [Artificial intelligence and Engels’ Pause](daab10e0-fde8-4de0-9d46-a597d59b503d.md) · *alphaville*
 - [AInflation is real but tiny](62a3e2df-ec52-4023-9142-95d13b19e69b.md) · *unhedged*
+- [Samsung and SK Hynix plan $600bn chipmaking expansion](86013b7e-41da-445a-981c-075a701dccf6.md) · *technology*
+- [China grounds light aircraft after Beijing tower crash](343d5926-cfc3-43af-8cbe-3d3b3d194cf1.md) · *technology*
 - [And the FTAV charts quiz winner is . . .](46b7e298-0567-4886-818b-2485fd0c7514.md) · *alphaville*
 - [‘The risk of a deleveraging event is rising’](45a7e7b1-1064-4efe-b5a2-01499f24a1eb.md) · *alphaville*
 - [Burnham’s devolution plan fits the corporate zeitgeist](2136eb2e-1518-467b-8af6-b523c433262e.md) · *lex*

@@ -1,9 +1,15 @@
 # 2026-03-05
 
-29 articles · [March 2026](../README.md)
+37 articles · [March 2026](../README.md)
 
 - [South Korea’s astounding market ride](7529506e-a47e-40a0-b158-355f9845da49.md) · *markets*
 - [Middle East war day 6 as it happened: Azerbaijan says it was struck by Iranian drone, US oil hits highest price since 2024](923c67e7-99d0-4044-9228-8ae381369822.md) · *markets*
+- [Sweden’s AI start-ups capture growing US interest](cb371b43-d5af-4666-a9f5-28ec3e00ea63.md) · *technology*
+- [Climate tech proves strategic value in Europe’s push for autonomy](a4d68671-29a8-4c3b-8ef4-61e1f6c62689.md) · *technology*
+- [Portugal welcomes start-ups seeking scale](5263ed8c-79dd-460a-b131-56a6fcefeb1e.md) · *technology*
+- [How Munich became an engine for defence start-ups](162076f9-3eed-4b11-9a36-d5717c8b357b.md) · *technology*
+- [Deep tech start-ups thrive in Europe’s push for digital independence](8878fc39-d139-4458-bf8e-40adc9441206.md) · *technology*
+- [Pentagon eyes Ukrainian interceptor drones to counter Iran](d077e9c6-1573-46dc-8658-3db3aaf7cdfb.md) · *technology*
 - [Europe confronts threat of another energy crisis](d48f6a08-0b7d-4a01-a84f-b0fbecf03915.md) · *markets*
 - [UK energy suppliers pull fixed-tariff deals as Iran crisis drives up prices](37765985-dc30-4de3-ab17-9a58dad2049e.md) · *markets*
 - [Iran attacks show the perils of following America’s economic lead](8dc24319-631e-4477-a002-668a410c40e9.md) · *markets*
@@ -30,4 +36,6 @@
 - [Germany secures US sanctions exemption for Rosneft refinery](07e5cbdc-cd90-4191-8651-63b97bb8e35a.md) · *markets*
 - [Bankers’ bumper year for IPOs isn’t quite going to plan](58d6aee6-3c9f-4488-9066-4339687f675b.md) · *markets*
 - [The case against stablecoins](f9c8b5bd-f41c-43f1-8685-8b8133b22eaf.md) · *markets*
+- [Industry doubts Trump plan to insure Gulf oil tankers as Iran war halts transit](6ddeb488-0d6f-4b6a-b419-2a2ba7437a25.md) · *markets*
+- [US considers tying Nvidia and AMD AI chip exports to foreign investment pledges](30d0b1df-ad8c-42eb-852b-dad53acaecfc.md) · *technology*
 - [Depleted oil reserve leaves US exposed as Iran war pushes up prices](d546fd5b-4a0c-4b90-8bee-9e85b75458ed.md) · *markets*

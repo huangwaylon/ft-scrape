@@ -1,26 +1,34 @@
 # 2026-06-03
 
-29 articles · [June 2026](../README.md)
+37 articles · [June 2026](../README.md)
 
+- [Why Richard Nixon torpedoed the global monetary system](525db61f-bd67-42f6-9af8-7e6338e56d22.md) · *markets*
+- [AI Labs: Zuckerberg’s $100bn gamble](cf4ef84e-811e-423b-a29b-037f9d361cdf.md) · *technology*
 - [Tim Hayward: I built the Jaguar E-Type of computer keyboards](6bfd6860-31e0-40d9-9cc0-15daea278f71.md) · *technology*
 - [‘Close to the Terminator narrative’: the dawn of self-improving AI](7cc7800f-18ed-47d8-9539-221ae3e16182.md) · *technology*
 - [Will the Middle East crisis save Jim Ratcliffe’s Ineos empire?](d9a037e8-cc1d-46a8-bd32-219af741edf8.md) · *markets*
 - [Index investing will evolve with mega IPOs](ca3a0302-da58-42cd-b070-c00629ed33e1.md) · *markets*
 - [The AI boom gives 1990s IT brands a second crack at youth](9f8b9962-7674-442f-82d2-dc457135e023.md) · *lex*
+- [A guide for the perplexed on AI](7cbc3986-be9f-4568-a3e5-fbd3b987f2e9.md) · *martin-wolf*
+- [Inside Alexandr Wang’s bid to revive Meta’s AI edge](d26faf9d-6ef0-4480-ab80-bac6a36fe173.md) · *technology*
 - [Swedish business bristles over EU interventions](a748a540-741b-40b4-a0a0-259a7f604948.md) · *equities*
 - [Andrew Left’s fraud conviction leaves Wall Street asking: what are the rules?](07bd20ef-d95d-431b-922b-6b03c4be2b31.md) · *markets*
+- [How can the UK catch up on stablecoins?](bf8d333f-50b0-46eb-902e-b512bcb5bd3a.md) · *markets*
 - [FTAV’s further reading](b4d3b6ac-92b3-40c5-8dc5-bbe5c1115334.md) · *alphaville*
 - [Your chance to buy alleged MFS fraudster Paresh Raja’s Ferrari](eb04d695-8965-434d-b78a-dc8634f84501.md) · *alphaville*
 - [Hyperscalers and the equity tap: more to come](c9d562d6-1448-4a40-8198-0cb1f0dc2032.md) · *unhedged*
 - [Partners Group limits withdrawals at private equity fund for wealthy individuals](c41346b0-05be-4d57-9d14-e90a018f5e25.md) · *markets*
 - [Mobile gaming companies lash out at Brussels](0c1d9ab8-d75e-41f8-a9aa-1913a849a665.md) · *technology*
 - [Sorry Marc, it’s just not that big](dcc7c956-858c-4fed-9820-f87f73f7bf8d.md) · *alphaville*
+- [Meta bets on AI agents to unlock WhatsApp revenues](1cc27b92-4ad0-4c62-9d8c-a58900f9a1d4.md) · *technology*
 - [Vanguard fund becomes first ETF to top $1tn in assets](8ef1cf70-c6bb-47ea-9f6b-94dd394e8795.md) · *equities*
 - [Google upsizes historic equity raising to $85bn to back AI spending spree](85299cdd-d9b3-4b40-8d10-73fc9ddb4573.md) · *equities*
+- [Tweaks to the BoJ’s balance sheet plans in June could follow bond volatility](9e88604c-ac66-4665-8655-3be64db5dbd9.md) · *markets*
 - [Former UBS private credit fund says law firm helped defraud it of $145mn](28bddaf2-75c1-46c1-bea3-3be61d545230.md) · *markets*
 - [MP sues Elon Musk’s xAI in UK test case over fake sexual images](2f5d890e-9987-43cd-86d2-52acb3738985.md) · *technology*
 - [Gulf states in talks for oil pipelines to bypass Hormuz](2842a164-bd15-4d76-be8b-b4f52321f57a.md) · *markets*
 - [Employers step in to fill the AI education gap](a6ee67b1-bff8-4140-ad2c-249f460779a6.md) · *technology*
+- [UK government adviser urges clarity on Palantir access to NHS patient data](ffd79730-3266-44df-a633-2615d9225704.md) · *technology*
 - [Barclays hopes to boost UK economy with enlightened self-interest](1de07bd9-d7c5-42ef-8c50-f1212edcc094.md) · *lex*
 - [UK government urges companies to share data about AI effects on workforce](837cd1be-548d-4a64-8d78-a42d65a9afe5.md) · *technology*
 - [Europe’s tightrope walk on tech sovereignty](fe3f7f31-a1e8-4645-bedc-ed45fc42e8fa.md) · *ft-view*
