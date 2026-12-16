@@ -1,6 +1,6 @@
 # 2022-05-09
 
-142 articles · [May 2022](../README.md)
+156 articles · [May 2022](../README.md)
 
 - [What it’s like to ride first and only public robotaxi in US](1480e48c-000f-4370-99f1-7ace22668b00.md) · *technology*
 - [Letter: War makes Russia a vassal state to China and India](a0c26869-422c-4f3e-9b20-0017482f66b2.md) · *ft*
@@ -17,6 +17,7 @@
 - [Five great health-boosting gadgets](3f2e4151-743d-48ac-b114-1dbcb7b3f696.md) · *ft*
 - [Letter: It’s the ordinary public who are tricked by Big Oil](ebda95ac-0e0d-4d1e-bdc7-32bbe69cc7c1.md) · *ft*
 - [Letter: Arrest of BVI premier puts UK regulation in the dock](ce41b426-3452-4a55-b910-2bbf88c4b1bd.md) · *ft*
+- [Letter: Don’t ignore the role that Turkey plays on Nato’s front line](61ae2fbf-0905-4c32-b236-7fc8834610a4.md) · *ft*
 - [The cost of China’s zero-Covid lockdown](e68762c1-bdcc-4783-804b-8d2c0ceecb30.md) · *ft*
 - [EU should seize Russian reserves to rebuild Ukraine, top diplomat says](82b0444f-889a-4f3d-8dbc-1d04162807f3.md) · *ft*
 - [Sweden’s Social Democrats agonise over Nato membership](a34f3caa-2e79-42fa-9f1b-e9f92087d273.md) · *ft*
@@ -27,13 +28,19 @@
 - [The climate champions hoping to play kingmaker in Australia’s election](da670329-cadf-4786-b176-b9c336801109.md) · *ft*
 - [Nightmarish Netflix special Our Father about the doctor who played god](a41ba8cc-dbd4-4c39-af41-44ab5628f5d6.md) · *ft*
 - [Thanks but no Faangs — the folly of investing in acronyms](75f3ed84-62ae-4cb4-947f-bd7e75591481.md) · *technology*
+- [My trans-European rail adventure](93cedf13-986e-48c5-b242-43f298fd916f.md) · *ft*
 - [Elon Musk can learn from the changing fortunes of Snapchat](88e84946-5d75-47eb-8f58-e678f8c326d9.md) · *technology*
 - [Patronage and threats favour Lebanon’s Hizbollah in key election](cfa7b2bd-1e3c-40bc-bffb-078c9e20e9b3.md) · *ft*
 - [Big asset owners turn to external money managers as outsourcing swells to $2.5tn](3479c8dc-30fc-4d8b-90cd-1ef4f758c30b.md) · *markets*
 - [Gideon Rachman selects some of the best new writing on politics](34d17cfa-24dc-4215-977e-d27e475d2008.md) · *ft*
 - [Artsy CMO Everette Taylor: ‘I want to help democratise the art world’](ad07b98a-ca82-4ba5-8ead-cb1919d4d3f9.md) · *ft*
+- [All aboard the 09:02 Country Garden Express from London](511b811b-60d3-4945-b29e-4e3936eb4742.md) · *ft*
+- [Should vulture investors be required to show ‘good faith’ with adversaries?](40c428db-171c-4899-891b-ff919018c724.md) · *markets*
 - [Faroe Islands heads into turbulent waters with first sanctions against Russia](ce338699-238f-4a65-bce6-ee18b3dca773.md) · *ft*
 - [Not Lost — a thoroughly unconventional podcast about travel](0ebd15e0-7ec9-4409-a26c-3ccb760edd17.md) · *ft*
+- [ETF investing plummets to lowest level since Covid crisis hit](57d6c725-5d74-4abb-8233-f2a032d14daa.md) · *markets* (equities)
+- [Defence companies face supply snags as demand for US weapons rises](230f39ed-9403-4de1-93c8-56c2162e217d.md) · *ft*
+- [Fergal Keane: Living with PTSD — the hard reality of reporting from the frontline](7a2a08bf-2ff0-49f4-80cf-dbc1b9c2aa69.md) · *ft*
 - [The cost of China’s zero-Covid lockdown](6bcf1054-1525-4e6f-bee6-92ed26ae1e33.md) · *ft*
 - [Markets gloom looms large over Milken](3b136afc-ed17-431f-bfcf-4b791a464d0a.md) · *markets*
 - [Ferdinand Marcos Jr on track to win Philippine presidential election](8e1d7359-9efa-4921-9d27-88ff9d2d0b3f.md) · *ft*
@@ -43,6 +50,8 @@
 - [China’s exporters battered by lockdowns and global inflation](f8554df8-a624-45d9-ab33-1b12f68b7386.md) · *ft*
 - [Rightmove boss to step down in February](aaceeda3-946c-45b7-b242-a5ac208edf89.md) · *ft*
 - [Gaming the consequences of Keir Starmer’s beer drinking probe](b31a39cd-2ee2-4d77-9b2b-ea31e2afbaf7.md) · *ft*
+- [Vladimir Putin claims Russian troops ‘fighting on their own land’ in Victory Day speech](5bc49171-d535-4234-840d-a70c4fcd3a37.md) · *ft*
+- [Morrisons wins battle for UK convenience group McColl’s](30118c73-1d2b-4cf9-a1a3-b94e813e1b97.md) · *ft*
 - [What the wealth therapist heard](26806bc4-ff1b-4c7c-b4b0-168486c64ab8.md) · *ft*
 - [The Fed has changed its message, but not the way you think](a56854c7-ffdb-4437-85fd-2ab1f96e0b23.md) · *alphaville* (markets)
 - [Toyota/India: emissions-cutting and sales goals have aligned](c7defb3b-e4d0-4583-b9cf-f37275a34e44.md) · *lex*
@@ -64,6 +73,7 @@
 - [BAE Systems and Rolls-Royce win £2bn UK nuclear deterrent contracts](5babc991-6c47-4e6a-afa9-2725c68cff4c.md) · *ft*
 - [Northern Ireland’s DUP rejects appeal to join power-sharing executive](27e4ce93-a0f2-4a22-a857-6b2bdd3dc324.md) · *ft*
 - [First Quantum to make biggest foreign investment in Zambia in a decade](6c732c76-ca95-4f4d-9941-4e5fc9c77dc9.md) · *markets*
+- [Ukraine war: EU oil ban will hit home](4a67c40e-85ff-4190-8ee3-cfc7bf8edff3.md) · *markets* (lex)
 - [Witty, absurdist, exasperating — Jonathan Burrows and Matteo Fargion at Sadler’s Wells](7ea33b58-e973-4aa4-8a0b-50eb49e897da.md) · *ft*
 - [Conflict over dismantling US abortion rights poses a political challenge](2b3cc0b1-b8f5-4979-b0ff-e6fa29366b71.md) · *ft*
 - [Contract bridge: Choice of lines offers defeat or success — visualise opponents’ led suit to aid decision](249512b0-ecca-4120-ba25-400a700a2302.md) · *ft*
@@ -86,6 +96,7 @@
 - [Former French PM Fillon loses appeal against embezzlement conviction](cd7cfb94-9836-4858-b032-294797df8036.md) · *ft*
 - [Up to 70,000 French jobs at risk from EU emissions rules, Renault boss warns](bd71d230-34dd-4e65-bf37-0a9192c22bab.md) · *ft*
 - [Tyson Foods: meat producer will struggle to keep its sizzle](18e613eb-c857-4421-9c19-8c082ede7ea7.md) · *lex*
+- [Macron calls for new European ‘community’ including Ukraine](44075d7c-888d-47c3-837e-862195906a1a.md) · *ft*
 - [Crypto crumbles as rates rise](50317b70-2229-450f-9e2a-c41050e59059.md) · *markets* (technology)
 - [Goldman Sachs pauses work on new Spacs after SEC takes tougher stance](34d28d11-118f-41a1-9bc0-3ab9412d9b9f.md) · *markets*
 - [Keir Starmer’s gamble could be the making of him — as long as it works](b6894f43-51ab-4387-956b-12d9f2f1233f.md) · *ft*
@@ -113,8 +124,11 @@
 - [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](55b68a52-21f1-447f-911d-85d0bc126402.md) · *ft*
 - [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](5663b76b-508f-47a2-aa4d-6a02d8c9bec5.md) · *ft*
 - [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](575fd967-72ec-4664-a8e3-142e12e9c8c6.md) · *ft*
+- [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](6029f630-d22d-49b4-ad02-835f69ae052a.md) · *ft*
 - [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](6202d003-1213-4af6-9df4-070af5c0dda9.md) · *ft*
+- [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](6817cce1-1439-4053-9e1f-8b1a64ddf78d.md) · *ft*
 - [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](6b5a37f7-3e1b-45e1-a1cd-5a13361ee1a4.md) · *ft*
+- [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](70aafe4f-2233-4dbc-ab41-aa7207b67a51.md) · *ft*
 - [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](74fef297-c7c9-48b9-b9c5-d1f85c06ef92.md) · *ft*
 - [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](750a7c31-10c7-4329-a472-ea97e8400eb8.md) · *ft*
 - [Live news updates from May 10: Musk says he would reverse Twitter’s ban of Trump, Putin preparing for ‘prolonged conflict’ in Ukraine, US warns](75d83dea-1373-4ad1-9db1-30897f34d41c.md) · *ft*

@@ -1,0 +1,49 @@
+# 2022-07-06
+
+45 articles · [July 2022](../README.md)
+
+- [Letter: Britain has real expertise in managing extreme risks](390afd3d-57fe-4cc0-8823-348fbb1355a1.md) · *ft*
+- [Letter: Taking away citizens’ rights happened in Covid too](246651b9-c1ec-4f88-adea-f7611573e05a.md) · *ft*
+- [Japan election offers Fumio Kishida ‘golden’ chance to reform pacifist constitution](8f8117a6-69fe-41dd-82e6-16630761d5e1.md) · *ft*
+- [Letter: US abortion debate deserves less strident media treatment](76c69ac5-8879-464c-b0f3-62dbb4ef549f.md) · *ft*
+- [How Spacs went splat](1c13119f-d08b-4024-9f90-da997add0582.md) · *markets* (equities)
+- [Machines Behaving Badly — why AI can never be moral](9f98bff4-8533-49f4-a614-228d71201242.md) · *technology*
+- [‘They don’t have good tools’: Biden hunts for elusive inflation fix](4d885106-1e9b-4bb7-8118-f2f890396639.md) · *ft*
+- [How Spacs went splat](1fecedf0-bf22-4e61-875a-5c185f441d12.md) · *ft*
+- [Congo’s president Félix Tshisekedi warns of risk of war with Rwanda](8611194b-cb8b-442d-a5bd-7de2c2aad26a.md) · *ft*
+- [Will the crypto crash derail the next web revolution?](454257b4-a64b-4d83-a419-fb0ea744df1a.md) · *markets* (technology)
+- [EU parliament to decide on green label for gas and nuclear](591c75f8-ad53-46f0-9ff0-5fa8a154dc89.md) · *ft*
+- [Ben & Jerry’s sues owner Unilever over sale of Israel licence](2e9da02c-90f8-490a-9122-0de765da814e.md) · *ft*
+- [Pool stocks: post-pandemic lull for companies trading water](31cca473-0c84-436e-85aa-ffadf5d365a9.md) · *lex*
+- [MBA recruitment trends, Fintech assessment](92155b87-9c70-484e-b165-a05a122156c9.md) · *ft*
+- [EU parliament votes to designate gas and nuclear as sustainable](0df04289-1014-406e-81c7-1e4a6b1ea5bc.md) · *markets*
+- [HSBC closes in on deal to sell Russian business to Expobank](5b040f55-25ee-4978-acb5-8d0a911312bb.md) · *ft*
+- [The big risks to America in bringing supply chains home](67f0b9dc-05a4-4f78-93b5-b2bb9cda75cf.md) · *ft*
+- [Bank of England’s chief economist signals willingness to step up rate rises](00e1a629-c792-4abd-99f0-5ea4c5655a3f.md) · *ft*
+- [Whither Britain’s crypto masterplan?](8effa89c-a070-44a8-a3f5-8ebce8be4634.md) · *alphaville* (markets)
+- [Why Eric Schmidt believes bioscience will change the world](96cb2dd3-b4cd-4b12-bc72-ff19e40a3b16.md) · *gillian-tett* (technology)
+- [US and UK intelligence chiefs call for vigilance on China’s industrial spies](3043cb82-395c-4ef0-930a-14ab7edcebb8.md) · *technology*
+- [DraftKings/online gambling: betting boom is no winning ticket](7f69d828-5442-4091-85c5-875730965131.md) · *lex*
+- [GSK investor support for spin-off vindicates rejection of Unilever bid, says chief](772fe420-6012-4419-a9ff-b868093ec313.md) · *ft*
+- [Boris Johnson’s era is at an end as Tories rush for the exit](00d570be-9905-478a-baa5-ac7b49d521a9.md) · *ft*
+- [Lying politicians are a product of society’s devaluing of truth](954ffa4a-f2f3-4422-9817-8a914123a38b.md) · *ft*
+- [FirstFT: Boris Johnson to resign](bf11aac0-dfde-4f93-8711-45fb17857728.md) · *ft*
+- [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](0cd140c1-ed5d-4303-a689-ebb9efa6d1a3.md) · *ft*
+- [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](151a5680-d764-4cb7-8b45-1f6a716835f6.md) · *ft*
+- [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](18ce368d-e252-41c9-b3f1-59696740a27b.md) · *ft*
+- [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](18ef4d10-b96c-4853-923a-14f2564fc3a0.md) · *ft*
+- [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](1b23d044-a777-4006-af04-9ce597b4813f.md) · *ft*
+- [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](41e7f819-549d-43d1-929d-fe7687fe134d.md) · *ft*
+- [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](480c0c8d-1760-49fe-a660-63c802e4b4a0.md) · *ft*
+- [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](4f8d94cf-33d2-4d6f-83ba-85496df38ccb.md) · *ft*
+- [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](5079934f-47a3-46b3-a404-005a35d5c4ab.md) · *ft*
+- [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](5712dd4b-a190-4cfa-a1fc-490efbf880df.md) · *ft*
+- [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](64b78944-74ed-4a1c-8643-031fc0ad9196.md) · *ft*
+- [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](7045423e-7c94-43c4-9105-c783cc34de93.md) · *ft*
+- [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](8a1e3dc5-ccc0-415e-a128-94b2b56fc307.md) · *ft*
+- [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](90a75989-b8cd-4eee-8395-4b2201746e85.md) · *ft*
+- [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](ac63c1a2-b089-4002-be10-414450446e5d.md) · *ft*
+- [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](c03b5739-10fd-4eb2-a92d-ee549469cdbc.md) · *ft*
+- [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](d52aff7a-c4cc-49f0-9807-7b693a4cea0d.md) · *ft*
+- [Live news updates from July 7: Boris Johnson resigns, makes appointments despite impending departure](f06ae7a1-ea81-44c6-a2ed-cab63c8fa2e8.md) · *ft*
+- [FT Crossword: Number 17,140](3f74319e-adce-4850-9f4e-891070a6fdd3.md) · *ft*

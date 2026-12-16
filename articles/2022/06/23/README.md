@@ -1,41 +1,119 @@
 # 2022-06-23
 
-37 articles · [June 2022](../README.md)
+115 articles · [June 2022](../README.md)
 
+- [Investors crank up bets on BoJ surrendering yield curve controls](01cc68ca-c22d-4b27-aaef-b3db7f95ef78.md) · *markets*
+- [She was loved for standing up to China. She may die in jail](439fb015-8fc7-4d2d-9c7f-8764863090ae.md) · *ft*
 - [Early election could help Malaysia’s Najib avoid jail over 1MDB, warns Anwar](39de40c7-e741-4afd-b764-0ec084517f4f.md) · *ft*
+- [Flu epidemic risks sweeping China left vulnerable by zero-Covid fixation](3f309286-7b96-4728-8bc5-75ec7e2b704a.md) · *ft*
+- [G7 leaders to debate ways to stabilise global energy markets](0a36865c-2965-471c-9c10-7b73bd3ad110.md) · *ft*
 - [London’s 10 best summer terraces](bdef7e06-6dfb-4a8d-9a81-bab29849e5eb.md) · *ft*
+- [Can all of Africa get access to electricity?](f77e3188-a9dc-4715-a87f-27169efd2a7a.md) · *markets* (equities)
+- [Can EU unity on Ukraine hold?](26280bfb-4196-4069-ae97-83be2ac06c8e.md) · *ft*
 - [Complacency led policymakers to misdiagnose inflation](f6cc9826-b31c-42d4-93da-8f71c9ddd32a.md) · *ft*
+- [US banks take a hit from discounted corporate bond sales](76bbecb8-17e8-4b50-be4a-afdb54a8dc1f.md) · *markets*
 - [Best summer books of 2022: History](0d73f9bd-5674-4e51-91b3-62b774f17b2b.md) · *ft*
+- [Quant hedge funds profit from cryptocurrency turmoil](da6183cb-357b-46d6-906b-379b76312e3b.md) · *markets*
+- [How ‘vice-signalling’ swallowed electoral politics](6d3090ae-bb3d-479c-8025-d7890dcb3947.md) · *ft*
+- [Rich People’s Problems: Leave the airport hordes behind, take a road trip to the sun](a70d34aa-c7e7-4422-93c9-a4aafa5832af.md) · *ft*
+- [How the revolution in electric vehicles is changing mining](9142a3bc-d839-444d-8a83-9a4cd6ae78af.md) · *markets*
 - [South Korea metaverse ETF performance slumps](9bc464fc-b3ba-41d3-b08d-3a65fcdc5ef9.md) · *markets* (technology)
 - [Be a guest on Money Clinic podcast](e911d9df-ad96-4f6b-9531-68c5729dfb11.md) · *ft*
+- [‘People are hungry’: food crisis starts to bite across Africa](c3336e46-b852-4f10-9716-e0f9645767c4.md) · *ft*
+- [Chilean artist Cecilia Vicuña asks urgent cosmic questions at the Guggenheim](278b4949-f414-4783-9219-5fe650a1f3c2.md) · *ft*
+- [Crypto’s John Pierpont Morgan](fc9029a7-6d43-4bf0-aad2-0f40820febe0.md) · *ft*
 - [Christie’s adds up its carbon footprint from NFTs](2c0cfcdb-4d98-4c25-82c2-ba690d5adb46.md) · *ft*
+- [Biden’s blues: is the US president out of political capital?](3ed8d073-531e-480b-8ce7-44c848c03cfa.md) · *ft*
+- [Can all of Africa get access to electricity?](33ec7dcd-34b2-45b8-8664-389322c6dad7.md) · *ft*
+- [EU leaders gather for ‘geopolitical summit’](6cac11fe-5c06-456e-999c-165b4c8d68e4.md) · *ft*
 - [Supply won’t save us](23ec6d20-3409-4591-a2bd-9be778742445.md) · *unhedged* (markets)
+- [UK consumer confidence falls to lowest level since records began](5c26babd-fa10-4ca7-a7fd-085b1f10a626.md) · *ft*
 - [Further reading](a0839b8e-0b45-4e89-8e2d-fd4a8536dc29.md) · *alphaville*
 - [SumUp struggles to €8bn valuation as tech sell-off hits UK fintech](fc9c7f79-5e84-475f-97b6-5f2a17dc824d.md) · *markets* (technology)
 - [Government bonds rally on fears of global economic slowdown](758096c2-0ace-4ec4-b7bb-00ae75bebcad.md) · *markets* (equities)
 - [Revlon is a meme stock (but almost certainly worthless)](f8a1793b-9586-43cd-9e35-006ede4859c3.md) · *alphaville*
+- [UK inflation rate hits 40-year high](4bbbf2f5-66a9-46f7-8746-947d6c1c0c6c.md) · *ft*
+- [UK schools are nearing crisis point](4c1795dc-1a5b-425c-90fe-dddf1a0d83b3.md) · *ft*
+- [Chinese memory chip king’s rapid growth, Musk’s China challenges](63dd9a81-e8e2-4b45-89d9-bb97fe24afc8.md) · *technology*
+- [Taiwanese compulsory military service should be improved, not extended](7bdfadf0-f3fb-4bb5-9b93-3ddc845c5e72.md) · *ft*
+- [Why New York gun violence victims may have their day in court](a0face42-4d32-43f8-86db-75e01a5ee94f.md) · *ft*
+- [Russia’s gas squeeze: a moment of truth for Europe](08a47350-e5b4-4aac-b5f2-d9af79aa0d1c.md) · *markets* (ft-view)
+- [My hot take on the future of heatwaves](48f20f75-92aa-40d5-8063-13a32fceac36.md) · *ft*
 - [Gong-worthy dining at a modernist masterpiece](256960d7-6220-496c-9363-7dc26eeff469.md) · *ft*
+- [Best summer books of 2022: Health and Wellbeing](379f9d0d-fdf7-49b3-bd7c-0b2cb3e2f96d.md) · *ft*
 - [Inflation eats into eurozone business activity](dff22ffa-1e53-4f84-810e-748e14cbc89f.md) · *ft*
+- [Nato must show Putin it is serious about defence](48ba1732-8d3c-49e4-9ac6-5259a760356d.md) · *ft*
+- [Ireland’s AIB fined record €96.7mn over tracker mortgage scandal](ed37e156-0843-46bf-9832-3e3c37854fa8.md) · *ft*
+- [Australia mines inquiry finds ‘prevalent’ sexual abuse of women](2630a929-2e0c-4d63-a6b1-cf9ffb7f0c4c.md) · *ft*
+- [Loot, Apple TV Plus review — Maya Rudolph shines in a comedy of adultery and absurd wealth](6342e8ea-af96-4dca-b51c-805df36c752b.md) · *ft*
 - [Top EU lawmaker calls for ‘hard look’ at budgeting cycle as crises test bloc](b00a9225-e4af-4585-88cd-cfc8fe6a5c69.md) · *ft*
+- [Former top UK civil servant joins defence contractor BAE Systems](e5e55900-c048-4c2d-947d-a71b015ae4f7.md) · *ft*
 - [UK prepares to include over-50s in autumn Covid booster campaign](69b3374c-2524-4bab-8b87-ef1fefb224f8.md) · *ft*
 - [Naked Wines shares tumble on sobering outlook](78e27326-2302-4968-8449-993bef4f9168.md) · *ft*
+- [Best summer books of 2022: Science fiction](a65f33b1-ae9e-47fb-b7d5-384bb7f40e65.md) · *ft*
+- [Britain’s tech sector still believes in opportunity in adversity](f491b586-bc3c-4d99-a1c4-1a97988b0826.md) · *technology*
+- [Broadcom’s $69bn VMware deal set for lengthy EU antitrust investigation](efc1e0b7-93a8-4189-a503-368193d3fb20.md) · *technology*
+- [UK auditors told to be more sceptical when assessing company accounts](0d3f747d-5904-4773-8600-1f446c051639.md) · *markets*
+- [Cristiano Ronaldo signs NFT deal with crypto exchange Binance](607dfcce-3cea-43af-b94a-a311345a6ea3.md) · *markets*
+- [What Russia’s fortress balance sheet can tell us about the dollar’s future](523e4fcc-71d1-4eaf-b7d2-30a876540389.md) · *alphaville* (markets)
 - [Monte dei Paschi: spot the snag with a turnround reliant on low bad loans](8afb6170-eb9f-4203-a2c5-f0caa5947dc3.md) · *lex*
 - [Support grows among Fed officials for further 0.75 percentage point rate rise](8e62d648-3c34-4bd4-a6c1-ac9e1a80e777.md) · *ft*
+- [Crypto enthusiasts are betting the house on creative destruction](ae5faf8d-502f-4b40-a332-72a8dc4b7198.md) · *markets* (gillian-tett)
+- [SumUp/FalconX: escalating uprounds will feel the downdraft of recession](65b50d7c-5ca6-4b22-b018-6b2f7013fe70.md) · *markets* (equities, lex, technology)
+- [Creating from home: how pandemic life has affected artists’ work](328d7a37-f656-496c-a77d-a135866178ea.md) · *ft*
+- [Faya Dayi — the highs and lows of using and dealing qat](3c3e8a2c-346e-4782-a5fe-e9eb6348d281.md) · *ft*
+- [Wings of Desire — the beauty of Wim Wenders’ classic grows deeper](90e50b6d-5930-46d5-b67f-5e2a69519361.md) · *ft*
+- [Best summer books of 2022: Visual arts](757655b7-acd6-43ff-9854-3dbf94999c1b.md) · *ft*
+- [Cha Cha Real Smooth — young drifter’s tale is acute, funny and only a little annoying](f6a68bb2-0846-453f-9e58-de22ac00d0c0.md) · *ft*
+- [Don’t blame market forces for female tennis stars being short-changed](e4dcb726-3f0c-4dbf-89c4-10dd7f7a725c.md) · *ft*
+- [If a nimble UK is to be better regulated than the EU it has to be just that — nimble](b4433415-3492-4779-b4f3-74a072df19ad.md) · *ft*
+- [EU aims to de-escalate tensions over Russian trade to Kaliningrad](dcbb1dbd-5e43-4822-a58f-4d301b6f5b0b.md) · *ft*
 - [FirstFT quiz: The week in news](300f7c52-54aa-4690-b63c-28aa2b8ed916.md) · *ft*
+- [US Supreme Court recognises right to carry firearms in public and strikes down NY law](3c88d923-d6f2-402a-a5af-f40fbba762d0.md) · *ft*
+- [UK explores 5% pay rises for public sector workers](ec0beaef-47ec-40b3-b85c-84608c1ffcc3.md) · *ft*
 - [Ken Griffin’s Citadel ditches Chicago for Miami following crime complaints](9a25dc71-d26f-43b0-87cb-9bff3b9746c9.md) · *ft*
 - [FDA bans Juul products from US market in blow to e-cigarette maker](819d8e67-b210-4eb6-b8d5-9f9e3177c666.md) · *ft*
 - [Eurozone central bank chiefs warn on soaring inflation expectations](f55d5cde-599a-442e-8a0a-a2228e101533.md) · *ft*
+- [Altria: teen-appeal of menthol vapes means Juul is no longer minted](003454d4-63cb-4ffd-b33f-8608866a5c18.md) · *lex*
+- [UK ‘minded to accept’ conditions on £2.6bn deal for defence specialist Ultra](0fc7a9f3-b125-4296-80e3-479d668696c8.md) · *ft*
+- [World’s biggest bacteria discovered in Caribbean mangrove swamp](d04d57c8-53ee-43c6-84ca-c23db808cb09.md) · *ft*
+- [UK oil and gas producers warn Sunak over windfall tax](a07e54ec-fa48-488b-81ef-566cf98e631a.md) · *markets*
 - [EU leaders grant Ukraine and Moldova candidate member status](8561c48b-040d-43f0-bdde-95260756bb31.md) · *ft*
+- [Ronaldo and hedgies know the crypto score](57a9a6b8-3a1e-4eb7-b555-dc951f128a36.md) · *gillian-tett* (technology)
 - [US banks pass latest round of Fed stress tests in sign of financial health](005348c9-f96d-4319-9103-064464fe7d55.md) · *ft*
+- [DoJ officials resisted Trump’s pressure to overturn election, January 6 committee hears](27fabdbd-6702-4ee3-8193-9f011c035d67.md) · *ft*
+- [Stellantis invests €50mn in lithium start-up to secure car battery metals](8f38881b-fb63-47ba-81cb-2fd4cb9c963f.md) · *ft*
+- [From China to India, Asia braces for EU plan to kill fast fashion](e8439ef1-c588-4ad2-9579-0eac0d5d07a0.md) · *ft*
+- [Correction: Sam Smith](3f9f25a4-86c9-4525-81c2-7a3c8d69b0ca.md) · *ft*
+- [Covid vaccines prevented 20mn deaths globally, study finds](105733ed-2912-45ef-a961-d37f45bd8723.md) · *ft*
+- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](00bf90f2-7c7d-49fd-9181-693a896f7b3d.md) · *ft*
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](07510408-8a80-489a-9eef-9c8a25e46371.md) · *ft*
+- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](1f35b1d9-b74e-4661-bcc6-eaa826b251b3.md) · *ft*
+- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](21177bc8-76fa-4c2c-ada1-8f642f180360.md) · *ft*
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](21886326-4ba7-4bf9-8444-272c955454e5.md) · *ft*
+- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](247da47d-990b-4dce-8eab-9a0b3afd5330.md) · *ft*
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](2520c5cb-2970-4611-aad2-f295ef45a6e9.md) · *ft*
+- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](294420b9-8902-47f3-a0f3-f50e5779e538.md) · *ft*
+- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](3136f151-bea0-4400-b1e4-dc9c24089363.md) · *ft*
+- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](41382f4a-adf0-4807-90fe-79a187bee637.md) · *ft*
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](42950769-61a3-46cd-b0e9-3359024e408d.md) · *ft*
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](5627321a-a7c2-40a7-a43f-9a92e74736b4.md) · *ft*
+- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](59ed8414-16db-47e7-8c89-df5b7dca3619.md) · *ft*
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](6fb7a71a-36df-41d3-9350-329854c7b3f4.md) · *ft*
+- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](710c40c1-f912-47aa-b83c-d78675dee5c3.md) · *ft*
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](85f9fbf5-9a4d-4ee7-8078-01e96b5db5e8.md) · *ft*
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](87b08182-94e4-4fef-a037-6f59aec66b13.md) · *ft*
+- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](96ebdc21-848a-4413-8ba9-da68f32737f1.md) · *ft*
+- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](a12d75d7-b58e-4442-81b8-1b984f310296.md) · *ft*
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](a79319d0-f3a7-4488-ac42-198b2e0a5fa6.md) · *ft*
+- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](b43e2f88-3519-48d3-b6dd-2e686b4fdf99.md) · *ft*
+- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](bb12c1cb-613c-40f4-b772-2849f786c0d4.md) · *ft*
+- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](c1fbc7ac-4ad9-429f-be7a-01ad4268f72c.md) · *ft*
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](dbdffb78-7ce2-4db4-83ce-cf60a2bea81e.md) · *ft*
+- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](df37da39-92af-4d86-b8ab-a3da4bb4c25b.md) · *ft*
 - [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](e61929cc-0bfe-49ba-9fce-a3a67b36c434.md) · *ft*
+- [Live news updates from June 24: US Supreme Court overturns Roe vs Wade, Ukrainian forces to retreat from Severodonetsk](f8f9412c-4e37-47be-901d-bc27e1689f0a.md) · *ft*
+- [Letter: Life without full health is still worth living](b729642e-a0aa-41d8-a841-eac6fb8b6a2e.md) · *ft*
+- [Letter: You don’t see Berlin trying to reclaim Kaliningrad](4397fa8d-1e89-4df5-84bb-bc8da98e1f8a.md) · *ft*
+- [Sharp rise in energy-related scams as household bills soar in Britain](1e9b355c-89fe-41d8-9375-75cf3fe2f44e.md) · *technology*
 - [UK construction groups accused of ‘bid rigging’ in £150mn contracts](12d42bd3-d136-47a6-bd21-e5517ca3edd9.md) · *ft*

@@ -1,41 +1,125 @@
 # 2022-06-20
 
-37 articles · [June 2022](../README.md)
+121 articles · [June 2022](../README.md)
 
 - [Letter: Statement sums up Hong Kong boss’s tragic tenure](0221472e-7459-49e7-8492-6974d5d4e77a.md) · *ft*
+- [Traditional asset managers race to expand private investment alternatives](b1d8ae4d-30c6-4172-ba4d-729e3bf08bac.md) · *markets* (equities)
+- [Technology providers push direct indexing into the mainstream](075c01d3-e3e0-4f24-a189-4ade131aff16.md) · *markets*
+- [ETF and active fund managers: what is stopping them from investing in crypto?](f2be7a22-2396-4731-8ab8-f552ec5ab59a.md) · *markets*
+- [Asset managers told to clean up greenwashing and net zero claims](f1367ab4-ac6f-486d-8bd2-e7659448055d.md) · *markets*
 - [Public versus private: Do asset management ownership structures matter?](ef817a40-7415-45c8-9692-51568b4f8025.md) · *markets*
+- [Long shadow of Russian money raises tricky questions for Swiss bankers](2c7128d0-b5fc-4d1b-bf95-49a886e28d17.md) · *ft*
 - [Six insights into how business can bridge the skills gap](3d7f546c-723c-4c95-baf7-6954c891dbce.md) · *ft*
+- [The new workplace: what young starters need to know](8cfbc3c7-6be3-4186-8cd7-744d0cca5582.md) · *technology*
 - [Dishy of the day – the rise of hospitality chic](b4cae4c9-3aa2-43cb-8786-a174a66c1d62.md) · *ft*
+- [Letter: Consumers have a right to know when they’re talking to a chatbot](22ab9d93-f5b8-4868-9375-6a40127e30a4.md) · *ft*
 - [Letter: BT would do well to recall its own advertising slogan](f21672eb-9366-4eaa-a46f-b1fe428b8097.md) · *ft*
 - [China IPO fundraising doubles US total to top global ranks](752f69f2-393e-4f32-ad15-798b9a6e8b0a.md) · *markets* (equities)
+- [Summer books of 2022: Audio books](b0feeb4a-d9b3-429f-8f64-d5fbd4c2418c.md) · *ft*
 - [The deafening silence over Brexit’s economic fallout](7a209a34-7d95-47aa-91b0-bf02d4214764.md) · *ft*
 - [Celebrity chef/restaurateur Jeremy Ford’s personal guide to Miami](2ef3f179-8013-4a38-8098-2309542ab64e.md) · *ft*
 - [Visible Women podcast takes aim at a world designed for men](865c3de6-175c-433d-86b2-6d193bb2e832.md) · *ft*
+- [Tim Sweeney on Epic’s metaverse](e74dbeaa-3ff6-4cf5-ade1-518c38291b61.md) · *ft*
+- [Y2K personal style makes a comeback in jewellery](3768c916-0370-4d79-9f91-f8980518b453.md) · *ft*
+- [ETF strategies for food insecurity offer divergent approaches](94bc944a-96a8-4f74-9954-2c43a0e559dc.md) · *markets*
 - [Europe does not face fresh sovereign debt crisis, says eurogroup chief](e1379996-223d-463a-9c96-b660776d9207.md) · *markets*
 - [‘Wearable’ bullion from the Royal Mint takes off](f3086a4f-480c-42b2-9d75-b5987b55c94f.md) · *ft*
+- [After the war ends, can Ethiopia’s economic ‘miracle’ get back on track?](a74b5486-d2fa-4cdd-98d0-20a7eaf4ede2.md) · *ft*
+- [The allure of Louis Vuitton’s new high jewellery collection](235010b9-57b4-4aa6-aac4-82aa8bff1ae1.md) · *ft*
+- [Revlon bankruptcy complicated by Citi’s $900mn error](97175f3e-29ae-4dce-9ea8-41cbdaccd947.md) · *ft*
 - [The jewels in the gown](6191a2d8-abb4-4db5-bb1d-203b568008f4.md) · *ft*
 - [UK risks being a ‘rule taker’ on tech regulation, warns CMA chief](bfc7a3bf-9b16-40c7-9f56-ae16af4a13b8.md) · *technology*
 - [Goldman-backed housebuilder to build Europe’s largest home factory in the UK](d2912b44-3589-4b46-9ead-772f1696f22e.md) · *ft*
+- [Jewellery preservation — handle with care](87ebc2f8-fb21-4d8d-8657-06efb032edaf.md) · *ft*
+- [Summer books of 2022: Science](63962e92-4d82-4514-8652-a09380506ac7.md) · *ft*
 - [Paramount looks for its own ‘Squid Game’ to boost streaming expansion](f0d6d820-7657-449f-8ec5-1c0268eaa7a9.md) · *technology*
+- [Meet one of live music’s most powerful people: Adele’s booker, Lucy Dickins](233b4a97-b9d8-47f6-9ce4-bc6a12ffcf60.md) · *ft*
+- [Wrist assured: bold bangles are back](08f6c45b-80d5-4fcb-bbc3-93539346d7d6.md) · *ft*
+- [Why China is not rising as a financial superpower](68b48e96-ed0d-4620-8f89-4f3f5bb0c937.md) · *markets*
+- [Central banks and markets share a secular awakening](77665e8d-e3bb-4fc7-8547-b368c8b90f47.md) · *markets*
+- [Glitter and gold of the red carpet](09103a79-e416-43c4-965a-e1de0c6f5fce.md) · *ft*
 - [Designers find beauty in all things](cb38b2bf-d0ad-4f9e-8275-16548ff94e8f.md) · *ft*
+- [Scotland’s whisky producers face supply chain and interest rate rise hits](d697ec2a-6b18-4efa-9597-16110f376c15.md) · *ft*
+- [Abbott Elementary, Disney Plus/Hulu review — witty mockumentary enters the classroom](5b130da1-b605-4a1f-aa32-f0b6bcec6af3.md) · *ft*
+- [The Art of Fashion: jewellery 2022](769cb590-87d1-4a0b-a3fc-3490f9ad8838.md) · *ft*
+- [Bear market to the rescue](f4a1bed4-129c-4481-a5e1-24acef5e1f24.md) · *unhedged* (markets)
 - [Africa needs $25bn a year of investment to boost energy provision, says IEA chief](6ee697a5-fe5c-473c-9b0c-9b68dd200288.md) · *markets*
 - [Celsius warns it will ‘take time’ to stabilise as bitcoin hovers near $20,000](e3ccc1ef-62c2-4d96-b463-06ab8f9f9574.md) · *markets*
+- [Further reading](b105ccd7-106d-42c0-8c97-69a4bc9b0a34.md) · *alphaville*
 - [EasyJet cuts back summer schedule in effort to avoid further disruption](965a14b2-6c64-4a98-bfc4-e3f21990f631.md) · *ft*
 - [EU companies say China units increasingly isolated from HQ by zero-Covid](b8ac1869-319d-4487-ba0b-b46f48d06730.md) · *ft*
+- [Private equity groups make £1.6bn takeover approach for Euromoney](da78c932-8d37-43f5-aa6d-c46a48224035.md) · *markets*
+- [Pfizer buys stake in French vaccine maker Valneva](38fa8314-2227-4166-a552-6ae6ae4e2a7e.md) · *ft*
+- [European shares rise after heavy weekly decline for global stocks](4b0c07b2-72ce-4921-a900-9e32ec089e36.md) · *markets* (equities)
 - [Rail strike to test transport unions and inflation strategy](838f65b1-be9f-4773-b0d0-df8924679cab.md) · *ft*
+- [NetEase shares fall after nationalist backlash in China over Winnie the Pooh post](5195a280-aa51-4cb4-a16c-7197b385e715.md) · *technology*
 - [Balmain’s golden boy Olivier Rousteing breaks new ground](7c94da57-5d3d-4457-9598-902dc0e8c514.md) · *ft*
+- [The wild woods of Tuscany](43191516-ac72-43ac-ae95-75c47767b355.md) · *ft*
+- [Roman Abramovich ally Bruce Buck stands down as Chelsea FC chair after two decades](ea1b4dbe-9582-4514-a0b5-d6187fbde39a.md) · *ft*
+- [Tariq Fancy on Stuart Kirk, the Republicans and what’s next for ESG](59f09347-405b-4222-a1e5-e4ec21fed378.md) · *markets* (gillian-tett)
+- [Farewell to Russia and to the Sinatra doctrine](65933229-460c-4bf6-8dc3-b45d0071d384.md) · *ft*
 - [Battling to define success after the WTO summit](54668569-99ef-4997-b84f-c9a7e313c09b.md) · *ft*
 - [China gaming/NetEase: Winnie the Pooh lapse is honey for the bears](bb5e8426-b6c2-4a82-8009-382c83decba0.md) · *lex* (technology)
+- [The British should stop being so relaxed about the weak pound](2650bfd0-4a87-4deb-bf23-33bc80ee8e51.md) · *markets*
 - [Harry Styles casually sends Wembley Stadium into a frenzy — live music review](dbe60c20-c2d8-4a73-bdf2-28711031a29d.md) · *ft*
+- [Business attacks ‘hugely short-sighted’ HS2 plans](f30806cd-edf6-44bd-828f-595fbd19e8e0.md) · *ft*
+- [ECB/EU bonds: big bazooka needed to stop spreads blowing up](3f4d21a9-b3cf-49c4-84bd-b364b4f96852.md) · *markets* (lex)
+- [Contract bridge: narrow opponents’ options to impel them to lead what you want](b23cc676-a3d4-41b6-834c-8e123846ed58.md) · *ft*
+- [Euromoney: data is the lure for acquirers, not derring-do](d6da0fe1-237b-4a4b-8931-df931eabb6a4.md) · *markets* (equities, lex)
+- [French left threatens vote of no confidence against Macron’s government](da289aa2-cce9-488e-a575-6623119306e6.md) · *ft*
+- [We are stuck with easyJet’s shambles](3067d69a-c766-4714-8ea0-52a85b1cade4.md) · *ft*
+- [Ex-rebel Gustavo Petro faces uphill task to meet Colombian voters’ expectations](c88490b1-8ec3-4b64-b6cc-0909ef3c6bb9.md) · *ft*
+- [Demise of Hong Kong’s Jumbo floating palace reflects city’s capsized dreams](679d6d0a-4f60-40ad-bcc1-a8f81a30e585.md) · *ft*
 - [Russia threatens retaliation against Lithuania following rail ‘blockade’](50631fd9-d5c6-4c97-890d-902ab36a57f1.md) · *ft*
+- [Bank of England official warns of higher inflation if UK rate rises lag US](d2e206d4-c345-4677-861f-d863b58ec800.md) · *markets*
 - [‘Why die rich?’ The world according to philanthropist Barrie Wells](f88123b2-c539-4b89-af72-3c3a97574e8e.md) · *ft*
+- [Björk’s Orchestral tour review — avant-garde electronica captivatingly reimagined](5f5197b0-5a45-4d4b-a1c5-db8a6e6a1bf8.md) · *ft*
+- [President Kenyatta: We need vaccines and investment to tip the scales against malaria](30588e58-81b7-4842-b9a3-5ab1338960cf.md) · *ft*
+- [Iron ore price surrenders gains for the year as Chinese demand cools](5b1b2b79-a40b-4a0e-bb88-e104bc14c272.md) · *markets*
+- [EU warns against fossil fuel ‘backsliding’ as coal replaces Russian gas](a8b179e2-b565-42b6-bb41-90aea44536e1.md) · *markets*
+- [The promising future of NFTs remains in a state of flux](a449b288-3f49-43d1-bb2a-5a5b30c20176.md) · *markets*
 - [Tidjane Thiam’s Spac in merger talks with life sciences group Human Longevity](450abd8f-2c95-4223-9744-097e807edd95.md) · *ft*
+- [UK to cut red tape around post-Brexit quality assurance mark](2821a8a6-4e4e-4824-a648-11b22d84a536.md) · *ft*
+- [Brexit effect comes into focus](b1936144-9c5f-4b1c-a8a3-f2372f92c4bb.md) · *equities*
+- [JAB tightens grip on US pet care market with insurance deal](3e3c37ea-5643-44f1-8912-2dc09a2dceb9.md) · *ft*
+- [EY break-up plan could pay partners up to $8mn each in shares](c4259ef1-285b-4ba6-9f0f-43e3f5a167c4.md) · *markets*
+- [Israel faces fifth election in three years](18ded427-84ba-461a-b4a5-fa1f81373405.md) · *ft*
 - [Christine Lagarde defends ECB plan to counter bond market panic](fdbbc613-3ae9-4fd6-b3d7-cc68ee52ae16.md) · *markets*
+- [Emmanuel Macron pays the price for taking voters for granted](ca4d71e6-1ecb-4529-ada1-66528fd556ac.md) · *ft-view*
+- [Is Britain headed for a summer of strikes?](e3218bab-9102-4945-ab0d-8899e3e2bca9.md) · *ft*
+- [‘Ungovernable’ French parliament to stymie Emmanuel Macron’s reform drive](7185872a-1ce5-4acf-a7a6-e1229f3fdae8.md) · *ft*
+- [Bitcoin close to wipeout territory](f8c88ead-edfe-4f8d-9874-a3afd0674b5b.md) · *technology*
+- [FirstFT: Banks undergo stress tests as recession looms](cafed9bc-e532-4afd-ab4d-ac5e326fa2b6.md) · *ft*
 - [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](035c1097-0be5-4f63-a197-eddbb9380933.md) · *ft*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](048f7480-37d9-4ccd-9f95-43e7feacc859.md) · *ft*
 - [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](07352260-da09-4596-9b0c-e6f5579ad60d.md) · *ft*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](0feafec4-761b-4955-99a7-cf9c14144c5f.md) · *ft*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](11487df7-49f7-4d26-90a2-98758b4df017.md) · *ft*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](17253fae-3b85-4f47-82ad-d8372a322838.md) · *ft*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](17b21391-0b03-4241-8ecb-81f82d61bc4e.md) · *ft*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](184a18bf-ca27-43a7-ac04-d523e8190951.md) · *ft*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](1b477aa1-68c1-4997-8b9d-66136ae8595a.md) · *ft*
 - [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](2c82286c-4b92-4be4-b5f9-508e694de57c.md) · *ft*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](41723923-b475-4957-ae85-b79586fa5004.md) · *ft*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](473556c7-3b9a-4a01-bbd6-8ffaf00d3242.md) · *ft*
 - [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](5771d89f-a9e7-48b0-8eea-39d526d41df5.md) · *ft*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](59d56350-04f0-47ce-b1a0-9241e7767cc8.md) · *ft*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](6d678b52-9c32-41f0-a9b0-70148dd06f08.md) · *ft*
 - [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](7860afa0-172d-4d81-9147-15f0a65b3791.md) · *ft*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](7949ac3d-431e-4d30-a589-e201c4ba7aab.md) · *ft*
 - [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](84e07a88-0e45-4e19-9501-8e6ad956abba.md) · *ft*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](94ca5e35-9271-4b4f-9889-806eebd407e1.md) · *ft*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](9c9ecb55-d0a9-4a98-ae82-0b9e36d85432.md) · *ft*
 - [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](aa3ed1e8-41d3-4141-aa3c-e48c86e7b968.md) · *ft*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](b682f57f-1294-4fda-a08b-9e288cbe70ea.md) · *ft*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](c358e798-ddc3-45ca-9d68-e41a6b96f800.md) · *ft*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](c7c93109-c965-41b2-8cc0-9316ccbb3440.md) · *ft*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](d3127a8c-4a53-44d3-8e75-11ec22168796.md) · *ft*
+- [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](df91d1bc-390c-4d55-8e31-63760c58a841.md) · *ft*
 - [Live news updates from June 21: Kellogg to split in three, Russia warns Lithuania of backlash over Kaliningrad rail blockade](fbcc9e8c-372d-4bec-bd71-2d0c7be3dd40.md) · *ft*
+- [Letter: Where are the Churchills and Roosevelts for today?](2ec8a608-81fc-4fbb-aefe-aa4ecdfb9c76.md) · *ft*
+- [Letter: Protecting the euro is as critical as fighting inflation](b7b6da87-87cb-4fd4-b961-9573a7f9211d.md) · *martin-wolf*
+- [Letter: Courts must manage data better to ensure justice](bdc2057c-c21c-4f1a-845c-0e311e1098cc.md) · *ft*
+- [FT Crossword: Number 17,126](57879724-7bb0-4b79-bca2-6dd581555e1e.md) · *ft*
+- [IPL rights auction sets up power play](98108abb-3a4b-4d26-a4dd-91428e2daf62.md) · *ft*
+- [Letter: Modernisation of aid is essential to meet crises the world faces](12ccccb6-7be6-41eb-bc45-745aa3bf3993.md) · *ft*

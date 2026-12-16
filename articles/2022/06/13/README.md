@@ -1,36 +1,104 @@
 # 2022-06-13
 
-32 articles · [June 2022](../README.md)
+100 articles · [June 2022](../README.md)
 
+- [Letter: An auditing change the UK can’t blame on Brussels](d12cdf6c-0e8c-4029-a2bf-3433344a6451.md) · *ft*
+- [Letter: Singapore stands by its record on migrant workers](3e91a1d1-80c2-4061-87d6-cfd7b932bf02.md) · *ft*
 - [Letter: Ireland makes mockery of Ryanair’s language test](9a5524d2-78c0-4342-ac6d-a161e739f0f3.md) · *ft*
+- [Nomura chief predicts weak yen will kick off foreign M&A wave](b5e72c7c-f2ca-4020-866c-25970b42a506.md) · *markets*
+- [UK poised to agree deal to keep coal-fired power station open over winter](8e7d8ee5-92c5-478f-ace1-05e35bdc1933.md) · *ft*
 - [UK supermarkets prepare to move unhealthy foods out of temptation’s way](f771dec3-c668-4eff-8d78-3cc5ea0aa56c.md) · *ft*
 - [Sky backs £100mn climate investment fund](7de3e2ba-84cf-494b-b00e-ce3aeaa1324b.md) · *technology*
+- [Further reading](4517278c-9c98-4e78-9866-872812ba7ddb.md) · *alphaville*
+- [Bank Australia sees climate action as key to customer growth](575a8a28-fb2f-4bd4-b99a-d801bac769e7.md) · *ft*
+- [South Korea’s consumers force business to rethink plastic use](77f5267b-e858-4ed8-8740-a0484919f8fe.md) · *ft*
 - [China ramps up coal power to boost post-lockdown growth](68bc7f20-e5f9-4532-bb0f-4820783de2c2.md) · *ft*
 - [The trouble with private jets...](0ef421b1-5d3a-475b-b1ca-ca47bbbdc992.md) · *ft*
 - [Letter: G7 needs China to help head off a debt crisis](68b3efbc-eaee-4b9c-af28-f489d027c042.md) · *ft*
+- [Argentine farmers frustrated as chance to fill global food gap slips away](a5d555e0-0c92-4b5d-a402-95a355406c87.md) · *markets*
+- [Investor LGIM airs doubts over £1.4bn tie-up of Capricorn Energy and Tullow Oil](900cce5a-1bd1-4e5f-956a-29aac8921d57.md) · *markets*
+- [Sherwood, BBC1 review — a homicidal archer is on the loose in James Graham’s new drama](b3f4b35b-c174-4388-86c4-dede6b018c06.md) · *ft*
 - [Elon Musk’s bankers have a dilemma: do they help him kill the Twitter deal?](00015fb3-03e4-492f-9f8b-448172ab4aee.md) · *technology*
+- [Workers’ windfall at KKR-owned company shows private equity shift](ffcf8e5f-99d2-4d61-a8c7-25b929ea4442.md) · *markets*
+- [Podcast review: Persona: The French Deception is the smartly scripted story of a con artist](2af966d5-d5be-4c30-a7f3-352d0ff0fb6a.md) · *ft*
+- [BlackRock investors take voting power amid scrutiny of asset managers](7fd8d6ff-0120-4095-9a0e-a2729e2014e1.md) · *markets*
+- [Royal Academy Architecture Prize goes to Renée Gailhoustet](798f4ef1-b6a0-4e2f-a896-7460d76c2b96.md) · *ft*
 - [An insider guide to a green weekend in London](9b781276-2f67-4744-b200-08828ace5f30.md) · *ft*
+- [RIP ESG?](3d9436f4-f341-4885-817a-b2dd340c9868.md) · *markets*
 - [Crunch time for Ukraine’s EU candidate status](fdc8aa44-7d6f-4b5e-9b36-91ae1acedcf6.md) · *ft*
 - [US stocks sink 3.9% to close in bear market as inflation fears mount](106bfda4-f286-4c00-ae64-b9bab407f0b7.md) · *markets* (equities)
 - [Looming election presses Tory MPs to swallow sore Brexit measures](51a40d41-2db8-4b35-ad30-9cd3ed651b2e.md) · *ft*
+- [China tells banks to limit executive pay under ‘common prosperity’ drive](1c218805-876b-494d-86da-1409f82bee9a.md) · *markets*
 - [Sanofi and GSK report ‘positive’ results from Covid booster](8da80d74-9ba3-4e96-950f-d6501af39dd9.md) · *ft*
 - [‘Ferocious’ Omicron outbreak in Beijing sparks closures and mass testing](62faee8d-f228-4deb-9590-69e1a669e43e.md) · *ft*
+- [Go-Ahead accepts £650mn bid from group led by Australian bus operator](9630a750-7661-4d0f-87b3-e15eec19c739.md) · *ft*
 - [Countryside up for sale after shareholder pressure](ef3000f6-e59e-4e0d-b47d-a730aa85df92.md) · *ft*
+- [Nato chief says he had ‘no reason to believe’ Turkey would block Nordic membership](80039389-1d2b-4eca-9cf6-476a2a6ca0ac.md) · *ft*
+- [SAS: Swedes deserve credit for rejecting bailout demands](049fc0f7-7997-4b3b-9f52-cf3e2383b29e.md) · *lex*
+- [Chinese edtech company sidesteps Beijing’s ban through livestream steak sales](e3539a26-8ebf-4314-8fbf-561813b518e2.md) · *technology*
+- [De Nora sticks to IPO plan as hydrogen rush trumps market chaos](1d748d8c-4d10-4a05-b0e3-93caeb551859.md) · *markets*
+- [Boris Johnson pushes ahead with UK law to rip up N Ireland protocol](02891815-4ee5-4dfb-9241-31c7b592aeef.md) · *ft*
+- [A bitterly divided board, Birkin bag bonuses and a fight for control](35221c0e-4c29-47a4-9b46-bc8504cc7674.md) · *ft*
 - [Killing coal: a new way to get investors involved](5510d453-5c33-4a87-9db5-5bd469c92e85.md) · *markets* (gillian-tett)
+- [Do no harm](45adfb3f-b852-425c-b78e-385b17b92c5d.md) · *technology*
+- [Investment banking: when in China, pay as the Chinese do](4552a7a7-6c46-462a-a8e6-19deccbb24f6.md) · *lex*
+- [Divisions in the west threaten Ukraine](611c29a9-2d98-4f01-ba5f-3e3020c709e3.md) · *ft*
+- [The charm and swagger of waistcoats](edca8c9f-dd5e-4ffa-bbe5-aa16ea70000f.md) · *ft*
 - [Scientists map Milky Way stars using European space telescope](99a4a56e-e3df-494f-984a-2061140e5a69.md) · *ft*
+- [Probe announced into Keir Starmer over declarations of outside earnings](2ac704a6-f7ee-4a93-b984-3db4cf987111.md) · *ft*
+- [Chess: Anand blunders in one while Carlsen wins four Stavangers in a row](269b9111-fe5b-41bd-900d-f976456d484e.md) · *ft*
+- [Retail fuel market faces probe by UK competition watchdog as prices soar](3070b3d8-6d1b-4421-9e95-f0950cc0fdaf.md) · *markets*
 - [Top Masters in Finance degrees of 2022](5454794c-3b7a-40c9-a419-835d650b945a.md) · *ft*
+- [Teen curfews fail to keep youngsters safe](0add466b-b691-4ca7-8981-69ea60bdcde9.md) · *ft*
+- [Recession/defensive investing: the trend of the world is nigh](215914b1-64e4-445c-bcba-f639395f213e.md) · *markets* (equities, lex)
 - [Good Pop, Bad Pop — Jarvis Cocker’s lofty legacy](11270410-6635-488b-8b16-2180d4f006af.md) · *ft*
+- [Google/AI: verdicts of life sentience point to risks and rewards of NLP](7c7c4398-afde-4376-9425-fbd608bbb8ba.md) · *lex* (technology)
 - [ECB/sovereign spreads: rate rises will test Europe’s periphery](35c243d7-c1ea-414e-b003-5d7539e4d300.md) · *markets* (lex)
+- [Hollywood talent agency UTA agrees to buy UK’s Curtis Brown](f7fa7b19-e4f8-4b79-acce-b61d4fe120d3.md) · *ft*
+- [Charles Schwab to pay $187mn settlement to robo-adviser clients](69185e31-6be4-437d-9ac3-51bd8542b5e9.md) · *markets*
+- [The Gisele Indicator strikes again](50d1aecb-f5b7-4695-bb7b-3b795ebbd6ed.md) · *alphaville* (markets)
 - [Big Tech makes concessions on EU’s new anti-disinformation code](dfd4dfaf-9b28-4fae-98e3-6d1bcce250c6.md) · *technology*
+- [We need a Bretton Woods for the digital age](db151983-533e-4926-b979-bd18a6bd4baf.md) · *markets*
+- [What does Northern Ireland protocol bill do and why is it contentious?](1da85edc-b223-47e0-a312-55ffbffe3f00.md) · *ft*
+- [‘People knew about the risks of fire’: Grenfell five years on](006930a5-3fb2-4f3f-8bc0-974830b16b16.md) · *ft*
+- [Echoes of 1970s for UK economy](da6ab35b-551d-44dc-9f96-2f8ef46418d0.md) · *ft*
 - [Why crypto lenders are central to the digital asset market](9c2a0b53-294a-4544-ba0f-320dd85eec38.md) · *markets*
+- [Celsius/cryptos: heat is on](98a250fa-bebb-4269-97fe-605be597b2e7.md) · *markets* (lex)
 - [Joe Biden’s U-turn on Saudi Arabia lays bare the west’s energy dilemma](7472de46-07fe-4b99-a363-a368bdce4155.md) · *markets* (ft-view)
+- [UK Court of Appeal refuses to block Rwanda flights](759b33af-47e0-412c-80d9-7cbd5ffdf843.md) · *ft*
 - [Heat is on Celsius from crypto](a0f823ac-c186-427f-a2c1-fd1027346f53.md) · *technology*
 - [James Gorman defends US economy as markets shudder on recession fears](1bd49ace-b741-455a-8499-a91828d7ad5c.md) · *ft*
 - [SpaceX clears environmental hurdle for US launch](929802e9-d669-4133-85e5-00b0c85d6cc2.md) · *ft*
+- [Wall Street braced for sharp Fed rate rise to fight soaring inflation](422cebd8-edda-4de3-abc2-185bc253dbd2.md) · *ft*
 - [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](0d7d1761-4bb0-435f-bc24-105f64aeaad0.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](1db7fe33-b445-4c52-9098-c4aeec7110d5.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](37a40cf9-a13c-4786-98fd-bcfe2a1de862.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](40b85aa3-deff-4412-9578-6a0044207b1a.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](4ae49946-7ad5-4921-910f-5e28502332da.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](59c0325d-8432-45eb-ac6f-5eba839d947c.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](6a7200e3-a7e0-4283-8db0-4e330b62d130.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](7ee41ba5-cdd7-4c98-9944-3a2e100fc7e7.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](8ab67533-e182-4da4-9782-b94aa4514132.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](a764872b-28a0-4478-a8ec-3e24512dea2c.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](ae77dfe6-e456-46d2-a7dd-5b816361b52f.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](b1327afb-89d6-405f-a9b4-a2a210396c34.md) · *ft*
 - [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](b274e8b9-a306-4ad3-a23a-809b10653b56.md) · *ft*
 - [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](b3bc6144-8770-4427-9e8b-1748a792745f.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](b6bc3373-4d36-4fe1-a4fe-cb9572cb50cc.md) · *ft*
 - [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](c34835c6-eb82-42a8-a7e5-db9189fbf6dc.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](c3d80326-0344-4a4f-9f77-1c9cf79f006b.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](cd1ca141-075d-407b-9617-42d37e0bb773.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](d89577c7-ca99-4c64-8bf3-360b058252b3.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](ddba95ac-cd47-45a3-83e4-bd252f7a106f.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](def7aed5-7a61-4ac0-9496-42afac6e39b4.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](e559b098-6196-4bda-b25e-8e317dc1b471.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](e9861745-c4ad-449a-b28f-5c15381f00f8.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](ebc0cf47-6af7-4c95-9d82-2f1cb8a4377f.md) · *ft*
 - [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](ebefac46-f3e5-42c9-9826-001892266885.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](f55e69f5-f64f-4ff3-913e-a42d1df7c394.md) · *ft*
+- [Live news updates from June 14: UK employment rate hits record high, European gas prices surge](fcb084df-b404-419a-9b54-1dedaf938281.md) · *ft*
 - [FT Crossword: Number 17,120](2e8067e4-2a4a-4919-aeec-b1a75e78065f.md) · *ft*
+- [Letter: Why Sunak’s management of the debt seems sensible](351eff73-e85e-4863-88e6-e2009a0d1155.md) · *ft*
+- [Letter: In pandemics, the public requires good information](3bf7e41d-d6a0-4ae5-9e18-c434fdaea374.md) · *ft*
 - [UK Covid loans went to businesses not facing distress, says report](47135f6c-00fc-4705-9491-019950c89a72.md) · *ft*
+- [Letter: US needs major reset of policy towards Latin America](592f901d-f7ed-4a77-affc-425e38b7f092.md) · *ft*

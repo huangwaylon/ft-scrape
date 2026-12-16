@@ -1,6 +1,6 @@
 # 2022-05-28
 
-36 articles · [May 2022](../README.md)
+37 articles · [May 2022](../README.md)
 
 - [Mercedes considers culling F1 engine client](34ca7e31-11d5-45c6-9ef8-74d7130c4cb5.md) · *ft*
 - [Olia Hercules’s fantasy dinner: a midsummer feast in my grandmother’s Ukraine garden](c14958df-5f76-4772-a66a-10e2715fd068.md) · *ft*
@@ -8,6 +8,7 @@
 - [Tesco’s best wines: Jancis Robinson’s recommendations](e0060684-5227-4e9f-b942-cc1c5c916cf8.md) · *ft*
 - [Skye Gyngell: ‘I got a job washing dishes – and fell in love with cooking’](bec95e91-8fbf-44d1-ae97-666b2821251a.md) · *ft*
 - [The Royal College of Art’s bold new Battersea campus is a triumph of brick](e51cd63a-9228-4e2f-bc63-3eb4aadc174f.md) · *ft*
+- [Why salad cream, a British oddity, is better than mayonnaise](bf9b3026-4367-43c7-8811-1a5b8e178d5e.md) · *ft*
 - [Margot Henderson’s feast fit for a queen](c5d4c845-01c4-46a4-b8ae-df74fb07eef7.md) · *ft*
 - [The easy glamour of printed trousers](39694d0e-c781-4194-a5c5-4ec571c8f5a5.md) · *ft*
 - [Dangerously delicious strawberry desserts: three recipes by Ravinder Bhogal](b8110bfe-b851-44cf-bcf4-8e5cd62f74fb.md) · *ft*

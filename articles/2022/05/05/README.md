@@ -1,6 +1,6 @@
 # 2022-05-05
 
-155 articles · [May 2022](../README.md)
+162 articles · [May 2022](../README.md)
 
 - [EU proposes ban on Russian oil](fafe4350-9676-4ea9-a7f8-2c67d2580224.md) · *ft*
 - [Singapore deal allows SocGen bankers to flee Hong Kong](e94fc9cf-f7ce-4222-b633-a5c189f27d10.md) · *ft*
@@ -23,6 +23,7 @@
 - [Letter: Every model of capitalism will need investment stewardship](19526971-6f4c-43b0-990d-697247d648d6.md) · *ft*
 - [Ukraine and the global south](00bd22f4-bdc0-4510-8d85-978ff8bdb3bb.md) · *ft*
 - [Why the global south won’t take sides on Ukraine](9a2e1947-6870-4d88-81dc-a38e126393ad.md) · *ft*
+- [Markets sing after Federal Reserve raises rates](368de05c-3b8c-4a42-9998-f68ee44a8dd5.md) · *ft*
 - [DIY retirement savers blocked from transferring final salary pensions](27439b34-c27b-4bc8-bc87-aca2d48e2521.md) · *markets*
 - [Airbus and Qatar battle signals balance of power shift](6fd2af00-1f87-4f03-a9ae-b9b3bfb48691.md) · *ft*
 - [Your investments and why it’s right to diversify](c8536e2c-4ff6-44e5-9c46-c9d573b4537b.md) · *markets* (equities)
@@ -49,9 +50,11 @@
 - [Russian forces usurp Ukrainian internet infrastructure in Donbas](969ac0a8-c0bf-4114-9029-7f75e7895845.md) · *technology*
 - [Inflation and the investment outlook](6b755c7b-f169-4dc2-8438-1d57d5471979.md) · *ft*
 - [EU nations lock horns over Russia sanctions](dba6b469-c38c-46b1-ba34-2bca94e2173c.md) · *ft*
+- [SocGen says Ukraine war to hit cost of risk](0fc23ef9-982a-457a-9756-21fbbdbd3758.md) · *ft*
 - [European businesses warn China over zero-Covid policy](71b7fa2f-1158-4e4c-b6cd-b0ab309593a6.md) · *ft*
 - [Etsy: ecommerce platform takes on the fee fighters](03d2b68a-5690-4669-8454-a6f7433f9af2.md) · *lex* (technology)
 - [Shell makes record profits as Ukraine war shakes energy markets](b2713bd1-afa5-4638-ab2d-be0c4e8a7ab7.md) · *markets*
+- [UniCredit books €1.3bn provision on Russia exposure](342ef099-cfb8-4f3f-aa84-0507e0aab6a4.md) · *ft*
 - [ArcelorMittal expects steel consumption to contract as outlook turns gloomier](2223ce01-e5df-4c96-a1a2-4efd492418ba.md) · *markets*
 - [‘Buzz is back’ in London’s office-leasing market, says top developer](cad39905-e4d5-4634-a59b-8c84075e3aef.md) · *ft*
 - [UK local elections: Winners, losers and pretenders](aa592a4e-ae0d-4181-8abb-51e4d998fb1b.md) · *ft*
@@ -119,12 +122,15 @@
 - [Israel says Putin has apologised over anti-Semitism row](69945152-4bda-4e2d-ab91-9a8126fc7003.md) · *ft*
 - [Boeing ditches Chicago headquarters for Washington area](8230637e-7bab-4b71-9e7b-3870fdc31885.md) · *ft*
 - [UK ministers retreat from giving new tech regulator statutory backing](76d56a42-e79e-4c17-80e7-04e1c8c09b05.md) · *markets* (technology)
+- [FirstFT: Wall Street braced for further stock market falls](16b69667-72e4-48b4-818c-5d3ff24b00c9.md) · *ft*
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](0095b528-e968-4f7c-91c3-122832f39c8f.md) · *ft*
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](1282fd10-3d87-497c-9284-4c1e0fc90c08.md) · *ft*
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](1aaafbae-50a4-4a47-8672-616d5c14935f.md) · *ft*
+- [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](265041ed-5669-4a96-9e9d-83220f08b2a1.md) · *ft*
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](28a80e24-9440-4a7a-8ace-3d4fd74422e2.md) · *ft*
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](316430eb-ae9f-4ccb-8c1f-db295cb3071a.md) · *ft*
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](345fe848-960a-4a9b-822d-03eb17da9517.md) · *ft*
+- [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](3679dca9-670a-4373-b201-9a8f63ca7640.md) · *ft*
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](3b97987f-5d22-41c4-80a1-862a931dc42e.md) · *ft*
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](3dd5dca6-e2fc-4c78-9b81-dad5c3315e37.md) · *ft*
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](3e1417c6-7cd8-40db-a75d-dd8935dd6290.md) · *ft*
@@ -149,6 +155,7 @@
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](a6357172-7163-4b42-ac23-46f3c409556b.md) · *ft*
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](a881d20a-ee7b-4118-b26f-c51a1ed6c447.md) · *ft*
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](accc0d01-91b5-41bc-a106-fd33786d003a.md) · *ft*
+- [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](bdef9a7d-f7fb-4745-a978-89b6d3bf7054.md) · *ft*
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](bf65c18d-5d47-421f-a995-a9d6b8f98c17.md) · *ft*
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](db3c0667-859e-44e3-9cd4-9183aafdad55.md) · *ft*
 - [Live news updates from May 6: Wall Street stocks suffer five-week losing streak, Sinn Féin on track for historic victory in Northern Ireland](ef5b30c0-09c2-4ffe-bdba-820644ce8cd9.md) · *ft*

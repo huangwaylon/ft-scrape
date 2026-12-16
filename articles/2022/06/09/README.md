@@ -1,37 +1,116 @@
 # 2022-06-09
 
-33 articles · [June 2022](../README.md)
+112 articles · [June 2022](../README.md)
 
+- [Runs on Chinese local banks spur fears over health of regional lenders](fc0ba3e7-605f-46c3-b388-6bc44968cdda.md) · *ft*
+- [South Korea launches investigations into company behind luna crypto crash](a8319c03-3d49-4923-a51a-fc403dcce58a.md) · *markets* (technology)
+- [European gas prices surge after fire at Texas LNG plant](d89b4b3d-1503-4d6f-b83a-9a17b0ec318f.md) · *markets*
+- [Cazoo car crash should spell an end to companies’ American dreams](9b3be670-f224-4072-a832-4b9ba5b3267f.md) · *markets* (equities)
+- [UK set for highest inflation among G7 until 2024, say economists](4f55f312-6478-4920-a911-ac023ae006aa.md) · *ft*
+- [How to flex it – your secret weapon for fussy eaters](1d096628-66d0-49aa-be6e-5fae6953873b.md) · *ft*
+- [SEC chair reviews ‘uneven’ US equities market](b7d6b8f6-d2bc-4da4-8f71-8e4aa570ca2d.md) · *markets*
+- [Palantir gears up to expand its reach into UK’s NHS](3f6f24f8-9e5c-42c3-8ae6-bfef5f953524.md) · *technology*
+- [Investors are anticipating too much tightening from the ECB, says BlackRock](1d1270ea-0a27-41f8-8383-c0351584034b.md) · *ft*
+- [Putin’s energy power play](d0171ed4-ce1c-49a9-81ac-244ac122093e.md) · *markets*
+- [To explore brave new worlds, astronauts need smart new suits](ea113708-87f5-47c8-a914-ec5446376c40.md) · *ft*
+- [We should pay less attention to Current Thing-ism](906dbeda-d669-42f0-86d2-80b9565e8f28.md) · *technology*
+- [Taxpayers face losses on loan to Lex Greensill’s neighbour](4d37fca1-2fed-443f-83ff-1bef446d3140.md) · *ft*
 - [Who will put Credit Suisse out of its misery?](02b54cb1-c593-455e-ba49-47ca28257d82.md) · *ft*
+- [Citi suffered tech glitch during height of Covid market stress](e535658a-3fd5-46d2-8685-fc63be1cdfbd.md) · *markets* (technology)
+- [Leftwinger Mélenchon threatens Macron’s hold on France’s parliament](41c7f279-72ea-4abe-bbf6-ee3e5e8a2b92.md) · *ft*
 - [Directors’ Deals: Superdry chief bets on ‘premium’ turnround](06176849-91d8-4a4f-83c7-b71cc474422c.md) · *markets* (equities)
+- [Canada’s oil sands: why some of the world’s dirtiest fuel is now in hot demand](276ecc11-15cd-45ef-8e10-5f64dcde77da.md) · *markets*
 - [Howard Brenton’s Cancelling Socrates, review — a smart, sparkily topical drama](163ea409-245c-4733-b7af-e9ab806a9ef1.md) · *ft*
 - [Putin’s energy power play](47603d6d-b65e-4aae-9747-e60a025963df.md) · *ft*
+- [Spac boom dies as wary investors retreat](2a560343-69eb-4e36-9833-cc579a7dc8ad.md) · *markets*
+- [Flows into government bond ETFs surge to record high in May](155065a5-9e7b-4fa3-9534-aa1e3a394119.md) · *markets* (equities)
+- [SEC chair reviews ‘uneven’ US equities market](65bdf7a2-714a-48bf-abe9-2c213022a11e.md) · *ft*
+- [Lina Khan vows ‘muscular’ US antitrust approach on private equity deals](ef9e4ce8-ab9a-45b3-ad91-7877f0e1c797.md) · *markets*
 - [Who would want to own a hotel now?](7369f018-07ef-46b7-bca7-5087f80158ed.md) · *ft*
+- [Three days — and 3,000 years of history — in Athens](07fc70ba-4145-49e4-9c98-ce995619c070.md) · *ft*
+- [Yen moves toward 24-year low against dollar](94e8da98-f698-4c6a-8401-5e239c007d11.md) · *markets*
 - [Further reading](c99e5393-2805-4eb8-9007-a03ca2c5ecd9.md) · *alphaville*
+- [Anatomy of a risk rebound](245afae6-c371-449a-b9b5-52e640f03f6f.md) · *unhedged* (markets, equities)
+- [US stocks and bonds fall ahead of release of latest inflation data](bf9820b2-f65b-4d22-b72d-e5a4f56f9c4e.md) · *markets* (equities)
+- [Ambani’s Reliance teams up with Apollo to make binding bid for Boots](d1b87c30-59a7-476f-8df4-8c2ffb064e76.md) · *ft*
 - [Collective leadership by Conservatives won’t work forever](b53e67f7-39ff-4a05-b2bf-eb85a77f8580.md) · *ft*
+- [Mediclinic rejects £3.4bn takeover proposal](385d1c78-c6b0-4005-aa83-71cf349c0754.md) · *ft*
+- [January 6 committee to allege Trump was at centre of US Capitol attack](4695b4bf-016b-4582-b75e-a9f27952f927.md) · *ft*
+- [Japan gets an international art fair](04d4d535-2cea-4233-b6fd-99f94d0e217d.md) · *ft*
+- [CMC Markets boss receives £22mn dividend as profits more than halve](e76e5332-ec7e-4165-8403-aa56866bb670.md) · *ft*
+- [Why ending energy imports from Russia remains essential](b5c73ea9-f0c7-4bd8-afb6-1570bdf0e9ae.md) · *markets*
+- [A Bloomsday odyssey to Ulysses Rare Books](be67f8ac-196a-41c3-baa1-e230bc74bac1.md) · *ft*
 - [DFS warns of falling sofa demand as cost of living crisis bites](8b00b74e-663d-47e8-9e8e-73b3ddab17b5.md) · *ft*
+- [You’ll love this little French bistro. Especially if you order the pouffe-sized croque](ebe8f45d-99bf-4ccc-a92a-31ff2fad072e.md) · *ft*
 - [Elite football is a meritocracy. Why can’t politics be?](4638ad2d-6609-4406-8fa3-f0c6055ef0ec.md) · *ft*
+- [Singapore’s wealthy pursue luxury cars even as inflation drives up prices](66f7e845-6e68-431c-b102-af4c0ab8faf7.md) · *ft*
+- [Milan’s Salone del Mobile returns with a focus on revivals and recycling](48372196-35ff-4de6-b285-8ecb44390a76.md) · *ft*
 - [Britain’s power networks were underprepared for Storm Arwen, regulator says](ca2fd99c-8234-44b9-99a3-f3a9ca97b3ae.md) · *ft*
+- [FirstGroup rejects £1.23bn offer from private equity bidder](97d1c39d-332e-4f14-a589-df3d405f72a1.md) · *markets*
+- [The reputation of US natural gas takes a hit](448188a3-45fc-4485-96b5-e426dd549491.md) · *markets*
+- [Legal smoking age in England should rise each year, says review](6622f446-7dbe-4398-bbbe-fc03212ef377.md) · *ft*
+- [Lula would scrap Brazil’s public spending cap, says draft manifesto](0b395d92-af03-4cc7-b29a-0b9c9a743217.md) · *ft*
+- [China’s reopening already faces challenges](466480f5-4644-4522-84e8-ace50cfe964e.md) · *alphaville*
+- [Supply chain stability and greener ride hailing](090e222e-0c2c-469b-9135-aec3271368ea.md) · *technology*
 - [DWS chief in line for millions of euros in severance pay](fc9ddd9b-34fd-45f2-8aa1-9353301e6929.md) · *ft*
+- [The March 2020 margin mishap victim revealed](2f5d9d7a-a3b4-48b4-a1df-97d9c96e799a.md) · *alphaville*
+- [ECB takes hawkish turn to counter record-high inflation](014d822a-0f59-4beb-a54f-ec94f3900188.md) · *ft*
+- [Eni presses ahead with Milan listing of retail and renewables arm](64230f24-5e9e-4f22-9842-1870898a6246.md) · *markets*
+- [State Street knocks down Credit Suisse takeover rumours](e51e08a3-30ee-4a91-85e5-c8844e3480a5.md) · *ft*
+- [Hong Kong/Rugby Sevens: closed border is damaging city’s economy](55e0e5ae-9a76-4582-b0aa-c1464348df53.md) · *lex*
+- [NatWest chief says mortgage demand remains strong](1cd1a3c1-b04f-4bd7-918f-ced867650a0d.md) · *ft*
+- [Ordinary Ukrainians wage war with digital tools and drones](58a5b1a6-bb92-4008-a919-ae6bf73a5419.md) · *technology*
 - [Gensler’s gambit](6aa54b22-b534-4e07-a750-607c8d29bce2.md) · *alphaville* (markets)
+- [Deloitte denies it failed to protect former female employee from bullying and harassment](211521e7-43ac-4cbf-9e1c-fa655f00671a.md) · *ft*
+- [Bulgarian prime minister loses majority as populists leave government](da33e79e-aa03-4d8f-8224-5b9c24e801b8.md) · *ft*
+- [Iran to remove 27 cameras from nuclear facilities](2a4112fb-e76a-480c-91c7-40974b6ec3f0.md) · *ft*
 - [Boots/Reliance: Ambani could reinvigorate UK chemist chain](2c88e73d-acee-4f75-8fb0-1580d7c4892b.md) · *lex*
+- [In praise of the ‘holiday read’](5ef77020-3cc9-4095-901d-7443ccb03527.md) · *ft*
+- [Helping Moldova is in Europe’s interest](adb8a976-5b33-4fce-afe4-438c17cbb6b8.md) · *ft*
+- [Spain vows to defend interests after Algeria suspends friendship treaty](66beeb9a-8fc6-4737-8073-ac3695699973.md) · *ft*
+- [Britain under Boris Johnson has abandoned ideals of political leadership](0a2401a9-3113-48d9-9655-4013c114665b.md) · *ft*
 - [Conductor Lorenzo Viotti’s guide to Lisbon](54866788-7776-4dc1-ab88-a5e6f9d10c90.md) · *ft*
 - [Last Looks — Mel Gibson pops up in a shaggy crime movie](1f1af126-fbd0-4d74-ac5c-643042b7ca53.md) · *ft*
+- [Il buco — a tantalising, spectacular caving drama](eb004f14-d783-41b2-8125-dd45220b737b.md) · *ft*
 - [Swan Song — Udo Kier spreads his wings as a madcap agent of camp](c00ce978-3082-46c0-9e16-ede821e8d8be.md) · *ft*
 - [The global race for supercomputing power](d6e387a8-17a3-45fd-b5f4-6e509fe02586.md) · *technology*
 - [City economist picked to be lord mayor of London in 2023](a0a8054b-7a71-4d9f-9cd3-40edd7e2edc1.md) · *ft*
+- [Palantir seeks blockbuster NHS deal](450ee015-2263-42e7-beca-48182cd09426.md) · *technology*
+- [Airlines have made promises they are unable to deliver](faf3109e-5397-4543-8a22-c3c3c06264e6.md) · *ft-view*
 - [Big Tech tiptoes to the metaverse](96b3b762-061c-4e41-a720-2bc88612d10c.md) · *technology*
+- [Pilot unions hit back at Wizz’s call for staff to go the ‘extra mile’ when tired](174b83cc-9df3-4f8d-9c08-450e228c6b3e.md) · *ft*
+- [Food stocks: price rises keep inflationary pressure at bay, for now](f90245be-74ea-492e-9550-58457af3e417.md) · *lex*
 - [Centrica applies to reopen Britain’s biggest gas storage site](950c866f-434e-4ecd-8cb3-b83f0ecba58c.md) · *markets*
+- [Boris Johnson proposes allowing housing benefits to pay for a mortgage](594630fe-fa63-4f9b-8899-ea72d3f066ff.md) · *ft*
+- [Disney sacks top TV executive as board rallies around Bob Chapek](3a0c0ba0-028b-4175-bed1-76e5f94ae571.md) · *ft*
 - [US energy envoy asks India to restrain Russian oil purchases](5285f212-5971-4711-867e-6a3693e7b2eb.md) · *markets*
 - [Unison warns of public-sector strikes unless pay deals match cost of living](7266de82-6510-4b10-a655-d57ab21335ec.md) · *ft*
 - [FirstFT: January 6 riot was part of ‘attempted coup’ by Donald Trump, committee alleges](bf0d27d5-0844-4aa2-8cdb-1f1bbba08bf9.md) · *gillian-tett*
 - [Correction: Multiverse](66b42135-c56f-4a68-8cf0-7c82649a28f4.md) · *ft*
+- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](0059261d-f9e0-4089-90bf-7fe1b58e8cd5.md) · *ft*
+- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](0105b4d0-e0f2-41d9-9ad6-9f54843f5c7e.md) · *ft*
+- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](0fec48ea-fb55-4bab-95ff-ba15059fc511.md) · *ft*
+- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](31922b31-d175-40f0-8ac9-8a5b31352e48.md) · *ft*
+- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](3c80abe0-bda6-4943-a04a-b2ef8b9e77d3.md) · *ft*
+- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](461e8a51-55f5-4d62-9998-7d35544f42b1.md) · *ft*
 - [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](4ee28c4a-5961-40b2-a176-ee7e520c5592.md) · *ft*
+- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](57a6cb6a-4749-439b-9752-289496c3a08a.md) · *ft*
 - [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](5b3646e3-75de-4933-b1ac-9879056f109f.md) · *ft*
+- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](5c9dcc3d-cb9a-40a0-8265-cff21cd3f745.md) · *ft*
+- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](7194adef-119f-44c4-b407-6e0722b0c056.md) · *ft*
+- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](86430c7c-db7b-4ea2-90da-62d2dba26a0d.md) · *ft*
+- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](867ac2bf-9d6a-43fe-8c6a-5506b686566f.md) · *ft*
+- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](98f7277c-34f6-478d-bd06-a031abf1d51e.md) · *ft*
 - [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](9922b865-e1d7-4086-aeac-edac3ba9c70a.md) · *ft*
+- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](9e3d3983-7125-4630-acd3-39cf2cc77507.md) · *ft*
 - [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](b256b324-e58a-443a-abfc-f34e20630625.md) · *ft*
 - [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](b5fe1111-7ec7-438d-96ae-7c5e46eaafac.md) · *ft*
 - [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](c68c826e-fb15-4267-91ca-d075989860cd.md) · *ft*
 - [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](cbf47d26-9f6e-487f-af91-6f6870a8d423.md) · *ft*
+- [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](d4285dea-c925-445c-8d60-04f69ec122ce.md) · *ft*
 - [News updates from the January 6 hearing: Senior DoJ leaders threatened mass resignation to prevent Trump overturning election, Cheney’s opening presentations stand out and Proud Boys and Oath Keepers play central role](efde34e8-1a70-4953-bdaa-287f30e607ab.md) · *ft*
 - [FT Crossword: Number 17,117](692dfc9d-d4ae-4a63-a22b-47aaea4a5aa8.md) · *ft*
+- [Letter: Imagine the fuss if London sought to exit the UK](57212555-acc4-4954-bdf9-a0bdb33fd6dc.md) · *ft*
+- [Letter: Blame senior management for why we work so hard](cb6fc25e-7410-4fd5-96c0-ca0418580f09.md) · *ft*
+- [Letter: Beijing is wrong to ignore Taiwanese aspirations](27242cb3-7235-4bad-a33e-2dec47336a4d.md) · *ft*
+- [Congressional hearings into January 6 insurrections commence](454430d1-d268-47d9-83d1-9af449b84cf7.md) · *ft*

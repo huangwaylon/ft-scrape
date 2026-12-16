@@ -1,6 +1,6 @@
 # 2022-04-23
 
-32 articles · [April 2022](../README.md)
+33 articles · [April 2022](../README.md)
 
 - [EU approves groundbreaking rules to police Big Tech platforms](031bba2b-87de-4adf-8cd7-a86a6e9b0b54.md) · *technology*
 - [China’s Covid strictures scupper hopes of property revival](af1c2dfb-5d37-4475-9c6d-1edcb7836ba8.md) · *ft*
@@ -16,6 +16,7 @@
 - [Climbing the masts of the Cutty Sark](3bd9f0ff-4ee8-4f10-bd24-8bb00ffd0a5f.md) · *ft*
 - [Ancient vines and stunning wines, but Portugal’s Douro valley has a problem](06cece2f-ecf7-4ab6-a2ad-e11dbb87cd00.md) · *ft*
 - [Emmanuel Macron, France’s risk-taker-in-chief](ebf7c86d-9bb9-470a-9fa6-9ee7cb2b9ecc.md) · *ft*
+- [Call my British agent! . . . please . . . if you don’t mind](edc73eb3-eff4-4560-bcb0-c3d7062e7e32.md) · *ft*
 - [UK degrees: a first-class ticket does not guarantee a lucrative destination](3d1c0196-c788-4531-a3a5-7dedf73f6bac.md) · *lex*
 - [What Wimbledon’s Russia ban means for tennis](10a18516-b8ab-48c0-8038-d4de55ed56bd.md) · *ft*
 - [HTSI editor’s letter: inside the writer’s room](567d51a8-34d4-4dbb-af17-977b518762a5.md) · *ft*

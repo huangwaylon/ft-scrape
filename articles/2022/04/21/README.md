@@ -1,6 +1,6 @@
 # 2022-04-21
 
-158 articles · [April 2022](../README.md)
+159 articles · [April 2022](../README.md)
 
 - [Foreign investors ditch Chinese debt at record pace as US yields soar](62776836-724d-4fea-b7ac-3b1745fa7098.md) · *markets*
 - [UN asks Sri Lanka to negotiate ‘debt-for-nature’ swaps to ease economic meltdown](3e071d7a-2b6d-40a9-8aaf-a4fb3992d592.md) · *markets*
@@ -117,6 +117,7 @@
 - [Florida governor signs bill to strip Disney’s special tax status](b50f2f2e-591a-49bb-a4f3-ae2709c62440.md) · *ft*
 - [UK prepares law to give ministers power to tear up N Ireland trade deal](58a94b1d-d1f5-4e97-9c51-a83b5bd2b050.md) · *ft*
 - [Boris Johnson to order further delay to UK border checks on EU imports](880e0687-62fc-4a55-9c0f-d0c5fb874dc9.md) · *ft*
+- [FirstFT: Florida passes bill to strip Disney of special tax status](919139b2-e849-4cd6-902b-c7b1d7e8a60f.md) · *ft*
 - [Boris Johnson insists he will not scrap ‘green levy’ on electricity bills](5fd74838-0052-4cec-ac13-e024de6bdd5d.md) · *ft*
 - [Boris Johnson set to offer Narendra Modi increased UK-India defence co-operation](7cd277bd-d17c-426e-9d63-addcb5405523.md) · *ft*
 - [WHO urges Pfizer to make Covid antiviral drug pricing more transparent](817e3224-da96-437a-8105-5dab45ee3d52.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-04-28
 
-176 articles · [April 2022](../README.md)
+177 articles · [April 2022](../README.md)
 
 - [Meta: Facebook pivots from metaverse to TikTok](22f75c34-71af-4ece-9951-7b863a17ccf5.md) · *lex* (technology)
 - [EU energy groups prepare to meet Vladimir Putin’s terms for Russian gas](5c4ecf3f-67c9-4ae6-b1a2-d70f2ef7ac05.md) · *markets*
@@ -107,6 +107,7 @@
 - [Moroccan teens take up mics and turntables in Casablanca Beats](98f633f0-8552-48e6-9461-8faf956e6a83.md) · *ft*
 - [Downton Abbey: A New Era — film sequel’s Riviera relocation masks thin storyline](76c4aed5-f2fa-4d68-8e47-77bff2953748.md) · *ft*
 - [Brussels decides to watch and wait as Britain squares up to Europe](49083d9e-d3b8-4fce-b5e9-79153edcb4fd.md) · *ft*
+- [Standard Chartered: an excellent result requires follow through](07f0f8f0-ac36-425c-aebe-d2ff9161e0e6.md) · *lex*
 - [Joe Biden asks Congress for $33bn more aid for Ukraine as conflict escalates](d1c1ac2c-7ecd-4cb4-a33b-58fd06de0b3d.md) · *ft*
 - [Atoms and Ashes — Serhii Plokhy on nuclear promise and perils](77e16888-4edc-4290-9315-b02814c1d4e3.md) · *ft*
 - [Tankers of Russian oil a prime target for western sanctions](a203383e-dbb2-4274-a45f-4815340e368b.md) · *markets* (gillian-tett)

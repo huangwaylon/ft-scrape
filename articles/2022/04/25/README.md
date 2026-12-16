@@ -1,6 +1,6 @@
 # 2022-04-25
 
-154 articles · [April 2022](../README.md)
+158 articles · [April 2022](../README.md)
 
 - [Letter: Time lost at the doctor’s is not same with teleworking](9f3af09e-9fee-4e2c-9e86-fce9f72a1c82.md) · *ft*
 - [Letter: In the clash of civilisations, all claim to have a theory](9c877003-b2e7-48aa-b3b4-d7662f331e06.md) · *ft*
@@ -139,11 +139,15 @@
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](a054b563-da16-4840-8001-04e1cf4aa703.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](a3e2cc82-c494-435c-a5ef-110c6df0b850.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](a4333eef-b491-453d-9432-d5432a060f27.md) · *ft*
+- [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](a6d7986f-dc27-4bf8-8a74-0d93f48d6678.md) · *ft*
+- [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](a730f4a4-052e-4d74-8f4d-4e3743af8e41.md) · *ft*
+- [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](a732e75d-4e1b-429e-bfc6-eeedc793fd9c.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](a8631805-af90-4faa-b869-845409b1031b.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](a9e4d334-4c6e-4e3b-9b72-0877a0c1f920.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](af32aff6-b846-413f-ae24-6e8ee5973a06.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](b39610f2-f3e7-4334-b570-68e20e912181.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](b3ecd52c-d844-477d-80e7-f5cd8c3671f6.md) · *ft*
+- [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](bc40729e-68d7-4225-95fa-d179b6209a53.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](bcdac5dd-d2ab-4b3a-90cc-d8d939a1cefa.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](be8c70dc-febc-458f-a1e0-783f45cde6ec.md) · *ft*
 - [Live news updates from April 26: Poland braced for halt to Russian gas supplies, Tech sell-off drags Nasdaq to lowest in more than year](cc50dbc1-dec5-463a-a242-db1c8448ea77.md) · *ft*

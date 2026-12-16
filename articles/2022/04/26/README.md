@@ -1,6 +1,6 @@
 # 2022-04-26
 
-167 articles · [April 2022](../README.md)
+173 articles · [April 2022](../README.md)
 
 - [SoftBank’s main lender Mizuho ‘unconcerned’ about tech group’s financial health](5c643d91-4e90-4c1a-927f-a60cfa03d15e.md) · *technology*
 - [Kim Jong Un could use nuclear arsenal to dominate Korean peninsula, warn experts](78e1f0fb-70c2-4b35-82e1-a5f4a6027c13.md) · *ft*
@@ -53,6 +53,7 @@
 - [Recovery in Europe boosts Santander](d8e46569-3ff0-4e3a-bcdf-46a9384b5b52.md) · *ft*
 - [UK government borrowing halves as economy rebounds from lockdowns](38eafe3c-0a9c-4be1-bdf0-aa1e66307d80.md) · *ft*
 - [Primark to lift prices as inflation dents owner profits](6da40685-be4a-48ac-9f9d-d7c43e4ec111.md) · *ft*
+- [Nasdaq closes at worst level in over a year on tech earning fears](bc9c442e-9073-41c5-ba7e-7c275e3b5c98.md) · *markets* (equities)
 - [Elon Musk’s Twitter era will wreak havoc for the UK’s Online Safety bill](bb379fad-4141-455a-9c61-dd1605a99fdd.md) · *ft*
 - [Maersk warns on trade volumes even as profits balloon](b03d2616-2997-450b-ab3f-bc0f55f10c3a.md) · *ft*
 - [Woodside finds rising demand in Asia for natural gas over war in Ukraine](179dd96c-37c3-49da-b6da-35809fcb69dc.md) · *markets*
@@ -66,11 +67,13 @@
 - [Yen’s tumble stirs debate in Tokyo over merits of weak currency](e82814b5-c771-4115-ae55-5f144d739596.md) · *markets*
 - [Young voters lose faith in Biden’s climate credentials](9455c6a6-67c1-4086-9d53-5ee57e7037ec.md) · *markets*
 - [Morgan poaches Lamborghini director for wood-framed car push](184f1031-bd7a-4f25-a87c-79d650c7ad33.md) · *ft*
+- [Heathrow says travel surge is a ‘bubble’ that will burst](bbf8f2b2-27a5-4669-b2c1-c2281eddef22.md) · *ft*
 - [Developer Nina Freeman on why she turned an abusive relationship into a game](5a374983-9a7f-4c08-aff3-0e3f4e57e0af.md) · *ft*
 - [Court allows Airbus right to cancel Qatar Airways’ jet order](91883252-2902-46ee-abc2-86644a4c46da.md) · *ft*
 - [The pandemic that American politics forgot](4b9c3a1f-4134-473c-b767-0177a13003d8.md) · *ft*
 - [Ukraine war offers Latin America opportunity to boost exports, says IMF](c8d99c75-0a6e-4613-99b8-64dc05f6f6ea.md) · *ft*
 - [EU warns Elon Musk over Twitter moderation plans](22f66209-f5b2-4476-8cdb-de4befffebe5.md) · *technology*
+- [Germany makes U-turn on sending heavy weaponry to Ukraine](b42f0dee-4ec2-4ba4-99f9-0ed760cd408e.md) · *ft*
 - [PepsiCo takes almost $500mn charge related to Russia-Ukraine war](38c91764-2d69-47a8-8334-0495bef4aa5c.md) · *ft*
 - [The dangers of lying to ourselves about the future](2f38049c-f35f-464e-bb0f-a1ba21f7ac07.md) · *ft*
 - [Twitter’s most besieged board member](679f03a9-2f8a-4e81-8cc6-2059872cf5c1.md) · *alphaville* (technology)
@@ -117,6 +120,7 @@
 - [Food box provider Gousto plans more automation to cut costs](31a82170-c926-448f-b504-088a5f10f7e9.md) · *ft*
 - [UK banks need pushing to recover Covid business loans, say MPs](1b423a22-fdac-45c5-a72f-95d5db87ddcb.md) · *ft*
 - [Government neglect of UK countryside stifles productivity, MPs warn](2a5acfd9-d755-454c-8b60-f37703f39c46.md) · *ft*
+- [Elon Musk could pay $1bn if Twitter deal falls through](a82e0d26-77ed-48fc-9521-dd2ca44ac803.md) · *technology*
 - [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](00f425aa-e408-42df-80c3-c9029fca3fda.md) · *ft*
 - [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](02077996-34c8-4c59-b53b-47d169e7b45f.md) · *ft*
 - [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](031c27fa-0f11-498c-8c3d-235f02e4cfec.md) · *ft*
@@ -160,6 +164,7 @@
 - [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](f04c0988-86b1-4fbb-95bb-fc4324d190b5.md) · *ft*
 - [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](f2060745-af26-4f63-817f-e65ba736368a.md) · *ft*
 - [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](f44f1426-3697-4b8a-a27d-ceaed0e990dc.md) · *ft*
+- [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](f575f2bd-66b2-431f-baae-e35e8bb0ea9c.md) · *ft*
 - [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](f6bbf32c-fa21-4a80-9ea2-8b40c396d195.md) · *ft*
 - [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](f7945d42-9cbc-401c-939b-c331f4f359a2.md) · *ft*
 - [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](f806820a-26c8-425f-8ec5-551cb83dd49c.md) · *ft*
@@ -169,3 +174,4 @@
 - [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](fd3230fb-ebca-4261-9de7-9bd9201bf6b5.md) · *ft*
 - [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](ff5551cc-45ad-411c-a782-9e858607fa85.md) · *ft*
 - [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](ffbbba62-d199-41c2-8761-a36602674540.md) · *ft*
+- [Live news updates from April 27: Poland and Bulgaria receive gas from EU neighbours, Archegos founder Hwang hit by US fraud charges](ffca6377-c1bf-40ca-b06d-56046ac3300b.md) · *ft*

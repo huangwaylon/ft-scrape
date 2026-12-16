@@ -1,6 +1,6 @@
 # 2022-05-23
 
-139 articles · [May 2022](../README.md)
+156 articles · [May 2022](../README.md)
 
 - [Letter: The reason Vienna is such a liveable city](97753df9-f5cf-48b1-9b7e-e76a90144d9f.md) · *ft*
 - [Letter: Taiwanese need to be prepared for China threat](4a85214d-b61a-405b-9499-20077ba7e5b0.md) · *ft*
@@ -27,6 +27,7 @@
 - [Capital Group’s European bank sell-off was driven by single fund manager](57d318ca-19bd-44f5-b7b3-ca25f9ec7270.md) · *markets* (equities)
 - [Ukraine war creates new tensions for ESG investors](b2869451-0899-4e02-8fc8-23d6d2ba9d17.md) · *markets*
 - [How The Flight Attendant was cleared for take-off](2672262f-42d0-495c-a144-54b7439acdda.md) · *ft*
+- [Private equity moves into the antitrust spotlight](f222e618-dc96-4204-8a27-00e0a9316236.md) · *markets*
 - [Russia threat deters bond investors from Baltics and Finland](9a9c9c25-819e-408c-a15f-51c3dc25fc05.md) · *markets*
 - [Can Boeing’s move towards the Pentagon solve its problems?](0f1bb40a-bb76-408e-b768-54483bd1630e.md) · *ft*
 - [Watchdogs tackle the murky world of greenwash](85ca91c0-036f-47a1-9a76-3da48caf6851.md) · *markets*
@@ -41,6 +42,9 @@
 - [What a bear market means](a9654ca8-1bbe-4192-8f6e-f270856785e9.md) · *unhedged* (markets, equities)
 - [Further reading](859c9156-1f2a-4084-83df-c03b1487f2a3.md) · *alphaville*
 - [Why seizing and selling Russian assets is dogged by legal issues](9ee7309b-6bc0-4401-8280-3b6103e14b53.md) · *ft*
+- [Joe Biden pledges to defend Taiwan militarily if China invades](f4435be6-61bf-4565-8f19-60b69ebc41de.md) · *ft*
+- [Joe Biden launches trade agreement with 12 Asian nations](e2634c2a-3709-4a31-a419-1e30af1fc607.md) · *ft*
+- [Banks turn to blockchain in search for high-quality trading assets](f23c990a-913d-4613-8014-f61d35b6e09d.md) · *markets* (technology)
 - [Taking inventory at Target and Peloton](f81e6a86-0809-4130-a12f-4e55c54450ab.md) · *alphaville*
 - [US stocks rise and dollar falls after seven weeks of equity losses](66c7c9f7-7f38-4a24-aff7-80592db322c4.md) · *markets* (equities)
 - [High Court approves Amigo Loans new business scheme](74713cf3-eb26-468a-908c-0ed7a8b1c3d3.md) · *markets* (equities)
@@ -57,6 +61,7 @@
 - [Didi investors vote to delist in US in bid to revive China business](0ea2b194-3575-4b7b-9a61-521abdbb1602.md) · *technology*
 - [Pfizer to seek US emergency approval of Covid vaccine for under 5s](48c88652-502c-4b33-9866-589eeafcf302.md) · *ft*
 - [Escape from Davos](197a68aa-1803-4217-8e27-af3c188d0d15.md) · *ft*
+- [7 things to watch at Davos](ce489ce7-d0ec-41d6-b26d-962c04a1b900.md) · *markets* (gillian-tett)
 - [Joe Lovano’s Trio Tapestry review — an exhilarating set at Ronnie Scott’s](425eb1c8-9819-4016-ac6a-dfadf75a5581.md) · *ft*
 - [Chess: first time English champion is aged 64](ea5beb4a-34bf-45ba-a5b7-855398a25f04.md) · *ft*
 - [Time trickles away for a success at the WTO](567b6a21-1ced-4a3c-b58c-91c671d83b35.md) · *ft*
@@ -70,12 +75,16 @@
 - [Fintech/Klarna: their stars wane amid rising credit costs](595f91a3-8052-4f74-b73b-2c3cc710e6ce.md) · *markets* (lex, technology)
 - [Europe must put more pressure on Russian oil exports](9099df64-a7ec-4f73-b4f5-7221148d6420.md) · *markets*
 - [Rape allegations against French minister overshadow Macron’s new government](684efc15-03dc-4322-b6fe-4e8088a10108.md) · *ft*
+- [Kingfisher/DIY: downturn would be tough for pandemic winner](e1c47d58-74d6-459c-8bf5-a8cdd28cc928.md) · *markets* (equities, lex)
 - [Gene editing enables tomatoes to make ‘sunshine vitamin’](e9c76f8a-d359-4316-a08b-4c5bb8555ac8.md) · *ft*
+- [Bodes well – the New York couple marrying menswear and design](f0107860-65b8-4f6a-b839-c1b8cd04a9e3.md) · *ft*
+- [SEC fines BNY Mellon over ESG in first case of its kind](ff0097c4-3f1c-49d8-8189-153fc56aeeb3.md) · *markets*
 - [Charli XCX, Crash tour — electro-tinged bangers with deliciously chaotic energy](2b2dc166-8cbc-46f1-bc47-a04489a02a8e.md) · *ft*
 - [Lessons for the Ukrainian refugee crisis from Syria](b29ab262-f48c-4ea7-9a6e-b5f20c128b79.md) · *ft*
 - [Five stars for Aftersun at Cannes — a subtle summer marvel](1bc0f407-ffbb-489c-bf6d-493077bbd6b0.md) · *ft*
 - [The Irish language is having a moment in the sun](5b2380e7-cc4b-4c91-8188-6634dd3e0655.md) · *ft*
 - [Siemens Energy/Gamesa: minority buyout promises a turn for the better](e206f19e-0390-47b7-9adb-fb97087b3465.md) · *lex*
+- [Swedish fintech Klarna to cut 10% of workforce](d49fcc62-43a3-4a84-8e4a-e57f28e8386c.md) · *markets*
 - [UK lawyers plan further protest over legal aid rates](b38ed146-b262-456e-945e-0ad4c268f269.md) · *ft*
 - [Deglobalisation tops the agenda for world leaders](7e528bba-e5b6-41f3-9626-69904618253a.md) · *ft*
 - [Broadcom/VMware: mature software stars are cash cows for the downturn](615ceeb9-d474-45be-84f8-b44aea7a5356.md) · *lex* (technology)
@@ -88,13 +97,16 @@
 - [Energy shock shows need to rethink green transition, Aramco chief says](f8cc1070-abbe-4489-9c4d-1569eb836195.md) · *markets*
 - [Bailey rejects criticism of Bank of England’s handling of inflation](78a593f2-4049-45d4-a41c-ac37b286471b.md) · *ft*
 - [Clifford Chance raises pay for newly qualified lawyers to £125,000 a year](de8c79d4-0d9a-4901-bf43-7251838007a5.md) · *ft*
+- [Partygate photos prompt renewed criticism of Boris Johnson](f2a05be6-8a3d-4f10-bcdc-7595fe4c4536.md) · *ft*
 - [Banks and funds stash record $2tn overnight at Fed facility](903e4b43-d6c3-4d00-9323-023b071dcdcb.md) · *markets*
 - [Former São Paulo governor withdraws from Brazil election race](1acded00-7555-4278-a142-53fee19ade20.md) · *ft*
 - [Chelsea Football Club sale set for UK approval after Abramovich meets ‘red lines’](b72d9946-de2a-450d-906c-9d9ad7d786d3.md) · *ft*
+- [Sunak orders plan for windfall tax on electricity generators](ddbde592-a4e0-465a-9dd2-d6566790403f.md) · *markets*
 - [FirstFT: SEC to crackdown on ‘greenwashing’ by funds](f6be4194-1f91-46b6-a192-515f4096970e.md) · *ft*
 - [Airbnb gives up on China as zero-Covid policy crushes tourism](f491744b-10a9-4f0a-b4b5-d9d8851aff24.md) · *technology*
 - [Erdoğan says he no longer recognises existence of Greece’s leader](b81b5904-2c3c-4b41-a63f-e9e8a5505df2.md) · *ft*
 - [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](0713cf11-0e95-4b1e-82e4-22b40e257eb1.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](0bf20d44-3c8d-4325-9e14-f65df2b75df0.md) · *ft*
 - [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](15f1699b-2d9b-4d81-9dce-699c01c6fe2a.md) · *ft*
 - [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](2aa0fe0f-2539-42fe-9b8a-6c36c6d54d66.md) · *ft*
 - [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](2bb3709a-1cfc-44af-941c-99860b083d27.md) · *ft*
@@ -133,11 +145,16 @@
 - [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](c4f64d07-f5bb-41e5-ad2c-c969f3921755.md) · *ft*
 - [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](c746eab7-d147-46c3-88d6-f0d0c7d96832.md) · *ft*
 - [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](d83cf199-df50-4736-b835-53f2d3c2c388.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](e2cb0580-56e2-489d-91ae-e98fec72a4c6.md) · *ft*
 - [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](e31430ca-13fc-4bea-99b4-6b057126088d.md) · *ft*
 - [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](ed185cbf-6394-4444-9f8b-121c1bca808a.md) · *ft*
 - [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](f5db1718-7d83-4149-a1b8-418024919934.md) · *ft*
 - [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](f6defb76-29d5-43f5-99f4-43cc1d4eaf00.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](fe77112d-1e9a-4356-b4a8-f34630eeaee9.md) · *ft*
+- [Live news updates from May 24: Glencore to plead guilty to bribery charges, UK regulator warns of 40% rise in energy price cap](ff5e80f8-2cd7-42e6-8917-5c719f7b7af9.md) · *ft*
 - [FT Crossword: Number 17,102](c086d63d-d46b-4ff7-8d4c-f4b0702d151d.md) · *ft*
 - [Global dividend outlook stabilises in spite of Ukraine war](58b44941-5518-4f1d-a862-e1f5df00b7cf.md) · *markets* (equities)
+- [Five of Singapore’s best places for brunch with a difference](c63455bd-9454-4235-9700-1080a9d2b3b7.md) · *ft*
+- [$40bn crypto collapse turns South Korea against the ‘Lunatic’ leader](c46f767c-c8e3-47cf-b0a3-46d3b84498c3.md) · *markets* (technology)
 - [UK withdrawal from Afghanistan was a ‘disaster’ and ‘betrayal’](a0b34ccc-845c-4f94-8093-caf40a710000.md) · *ft*
 - [Snap spooks investors with macroeconomic warning](b9164afa-0968-4527-a7f1-5cd616699fa6.md) · *technology*

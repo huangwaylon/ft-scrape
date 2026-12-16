@@ -1,6 +1,6 @@
 # 2022-05-14
 
-33 articles · [May 2022](../README.md)
+34 articles · [May 2022](../README.md)
 
 - [Why is Elon Musk really putting his Twitter deal ‘on hold’?](6b84ddc6-63c8-4c4a-b1ff-582ac6a9f83c.md) · *technology*
 - [Mike Cannon-Brookes: Australia’s first green corporate raider](94a9e66a-069a-47e6-b6b4-e779614e3516.md) · *ft*
@@ -35,3 +35,4 @@
 - [Finland’s president Niinistö tells Putin his country will apply to join Nato](83980b72-555b-41ce-aabf-617569941c83.md) · *ft*
 - [Dirty money contaminates the UK’s public sphere](e730ad1c-1913-451f-97b6-a6ad475a7459.md) · *ft*
 - [Tax windfall pushes California’s budget surplus to nearly $100bn](21249da0-273b-4db7-a1da-cf1d1bb68535.md) · *ft*
+- [Police say shooting that killed 10 in US grocery store was ‘hate crime’](3503421a-4c42-4cc7-b89a-d5543fedecba.md) · *ft*

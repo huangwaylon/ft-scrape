@@ -1,6 +1,6 @@
 # 2022-05-24
 
-126 articles · [May 2022](../README.md)
+146 articles · [May 2022](../README.md)
 
 - [Soaring steel prices hit South Korean shipbuilders’ turnround hopes](28641d68-5987-4be8-8c58-f25b7ac5969a.md) · *markets*
 - [Sue Gray report into partygate will show Boris Johnson partying](5436ece6-54fc-49a1-b6b9-6352644d8335.md) · *ft*
@@ -33,6 +33,7 @@
 - [JPMorgan warns overseas digital bank losses could top $1bn after UK push](e0814e78-edaf-474c-ba42-693a23056732.md) · *markets*
 - [Now is the time for stockpickers in markets](4f9575e8-3c12-4444-8514-ce6852572c95.md) · *markets* (equities)
 - [Why ‘the worker’s market’ is not delivering for Americans](5a13b24b-a16c-429c-9128-d48dd183be5c.md) · *ft*
+- [I tried remote working from this subtropical island. Don’t get too jealous](231c6d32-11bd-4035-84e1-14d93417941a.md) · *technology*
 - [Signs of change at ExxonMobil a year after hedge fund proxy fight](54863d07-ac24-436e-bfab-b9c077f56415.md) · *markets*
 - [The Ukraine war casts its shadow over Davos](4db632df-ff13-4c22-8808-f7ddb047aec9.md) · *ft*
 - [Monkeypox: what to know about the latest virus to alarm global health bodies](d951bd2b-0470-4d74-827d-0c06d9bf5056.md) · *ft*
@@ -48,6 +49,7 @@
 - [European business leaders fear rising protectionism](44f8babf-7afc-4138-8f2c-b84306364466.md) · *ft*
 - [The myth of the typical ‘Red Wall voter’](a2f47f40-8fc9-4cd6-b3de-16f004ced1d2.md) · *ft*
 - [Landmark OECD international tax deal pushed back a year](711d8f97-a2ce-48be-aa14-7f01e70f792f.md) · *ft*
+- [Business of Luxury lessons: the rise of the Middle East and hope for sustainability](0a77a689-a8f9-4247-85b8-e5b35fce7022.md) · *martin-wolf*
 - [Progressive challenger in Texas primary marks test of Democrats’ leftward shift](51899539-3a97-4367-837d-a48b51b24da6.md) · *ft*
 - [Landlord Shaftesbury warns of inflation threat to central London recovery](01708e7f-8b47-4505-a735-60fa6d50e8eb.md) · *ft*
 - [Cranswick calls on UK government to save pig farming industry](dd73ad4f-9737-45e5-9173-ace218a5157f.md) · *ft*
@@ -64,8 +66,11 @@
 - [Stranger Things, season 4 review — more panic and a whole lot of plot](c566ff6f-400d-4f1b-aedf-6141f92d247e.md) · *ft*
 - [Chinese and Russian nuclear bombers fly over Sea of Japan as Biden visits Tokyo](2b77473c-44d8-4b27-98f8-07c096f5302c.md) · *ft*
 - [Trump is losing his stranglehold on Republicans](4601b152-83e0-4fae-baa9-18965c48af73.md) · *ft*
+- [Viktor Orbán refuses to discuss Russia oil embargo at EU summit](0c90617c-e3a7-41be-94f4-0c5515ea7bb0.md) · *markets*
+- [Growth in UK business activity falls to 15-month low, fuelling recession risk](f321a78e-97e1-4f7b-aaed-c11f18c2e9b5.md) · *ft*
 - [Shares in UK power companies slide over fears of windfall tax](b6fc2c23-0bef-4116-a19b-1b8af201b77f.md) · *markets*
 - [Legal & General to Jeff Bezos: drop dead](5191d044-c36f-4385-989f-2cba3a5ba024.md) · *alphaville* (markets)
+- [The west is divided over how the war in Ukraine must end](273b6df2-e4ba-4a70-955e-9f212978dcbe.md) · *ft*
 - [Chanel sounds upbeat note despite China lockdowns](7f47fdd9-5f5b-4970-a05c-975d4f3485ef.md) · *ft*
 - [Breitling’s Cosmonaute blasts off again](0f2c2796-8026-4e5b-a768-acffc75cc08c.md) · *ft*
 - [UK banks face up to £225bn in climate-related credit losses, stress test finds](0d09f5c4-b88e-440f-9d2f-598ee71281c9.md) · *markets*
@@ -74,6 +79,7 @@
 - [Air France-KLM: rights are certificates of scareworthiness](eb5af16d-ef72-4250-8cdd-232d91dd8e9f.md) · *lex*
 - [Drawn to Mid Devon: the city dwellers turned village people](ecdcfd37-1bcb-47e3-9bc0-c9ad3d5690e7.md) · *ft*
 - [UK energy: tilting at windfalls puts investment at risk](ad921093-c3dc-4444-9439-390fd9fe72a7.md) · *markets* (lex)
+- [Glencore to plead guilty to bribery charges and pay $1.5bn penalty](1dcb279f-8cd1-4538-9e28-d5a0b74195e5.md) · *markets*
 - [The Fed must act now to ward off the threat of stagflation](734cb1ff-9dc1-4a67-a567-c2f681f18a77.md) · *martin-wolf*
 - [EU ‘finalising’ deal with Poland for €36bn Covid recovery plan](a21184db-1483-482e-9e3f-e184ec88bd08.md) · *ft*
 - [Composer Tom Coult goes in search of lost time](9c45a6b4-acc9-4f6f-a534-3d6f94c2db38.md) · *ft*
@@ -89,28 +95,41 @@
 - [Moldova’s former pro-Russia leader detained as part of treason probe](c98a86ac-d00a-44f1-8736-9a698cec834d.md) · *ft*
 - [Adpocalypse Now](53142a49-ca85-4cd0-b4bf-1290ef76260f.md) · *alphaville* (technology)
 - [What are Rishi Sunak’s options for tackling the UK energy price crisis?](2ce8ad92-d541-4cd3-a623-733668dc980b.md) · *ft*
+- [Qatar pledges to invest £10bn in UK over next five years](e374a095-d02e-4221-b437-8b8817ad7f89.md) · *ft*
 - [Shares in UK energy groups tumble as Treasury plans windfall tax](663662df-e249-4bd0-98fa-85b2f7cefcd4.md) · *markets*
 - [Donald Trump’s 2020 nemeses clinch big wins in Georgia Republican primaries](3bf1cdd4-4968-44eb-9d5f-6800dd6dc271.md) · *ft*
 - [Joe Biden pleads for gun control after 19 children killed in Texas shooting](87b64b71-ee56-4eb4-bc0c-b3555e20bcb6.md) · *ft*
 - [FirstFT: Hedge funds that bet on volatility make comeback](d31578f5-06d9-4cf9-afed-00415d02c807.md) · *martin-wolf*
+- [Cosco: China’s shipping giant expands its global influence](13e606df-9b43-4c9c-9e23-24883d0988f9.md) · *ft*
 - [Welcome to your office in the metaverse](db2ce30a-4123-47ec-b038-7b767729a4ab.md) · *technology*
 - [Shares in second-largest Spac target sink by half in trading debut](23108acb-96db-4d54-8560-b31373c7c56a.md) · *markets*
 - [UK rail workers vote in favour of nationwide strike](7e4caa97-1e5c-46c8-9a5c-af112389030b.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](033d9feb-d095-4ea6-b99b-95189787843e.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](046acbf8-3794-4e80-be23-3e482ab5f5f8.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](1e5a5813-f779-438b-89cb-9597c2c24745.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](213358b6-471a-4c11-8efa-6ff853f05fd8.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](309bbfde-21f0-44c6-a06d-7995d964ab2e.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](393f0744-33bc-4e98-8920-a94043df3660.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](40aaf5d0-c276-4b1f-938f-51e1f65ef1ba.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](486ff49d-3dd5-449e-b9c0-42031e6985e7.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](593ac415-7289-4ac2-9376-ae8e4134e4d2.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](5fa80f8c-ba10-4c3f-baea-b1669400833e.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](68ed9edb-7668-4d63-8721-4860e8e81194.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](7773447c-3d15-4fc4-abcf-9245f1279834.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](77ac9612-09ff-4118-a3af-6a5d98399666.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](7a1e07b7-05f9-4c4b-8e6e-fefe538f5d5a.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](7cb030a4-03c5-4105-aea0-a9df535eb402.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](7ece37cd-f6c5-416c-b565-c9495c30895e.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](7ee97d2e-b071-43bb-b528-f66978ada56f.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](7eeeaf1b-6b4b-45b0-b031-c151546c784d.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](851eff91-bc2d-413d-bed5-6149254f7c37.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](85404dca-31f4-4618-863f-585b3a835291.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](9fef1851-3b5a-44e7-9243-8c9604e98eba.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](aca72ad3-9133-4921-a37a-4d15a4bf0784.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](b191a198-4f75-4895-8ac7-626830031286.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](b7fa5a05-8979-41fc-92c3-10b2ebcb4767.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](bbf6cb37-5a9b-428b-b95b-55fb4f152551.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](bec3f218-eaf4-4052-9e43-e1c54cfffa42.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](ce30ff14-ee47-46dd-b6fb-c092c0127f4f.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](d066de47-077b-439a-844c-83f17048a534.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](d3c57375-826f-43aa-be32-1c4aa3325ed2.md) · *ft*
@@ -119,6 +138,7 @@
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](ddfda914-6bde-4449-b798-dbb02c2cdbdb.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](e12bbf4c-e76c-4eb4-9902-7953e1ce0c8c.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](e8023b5a-b008-4117-9323-6529117b7c5a.md) · *ft*
+- [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](ee58ee83-3bd8-448f-a722-609ac32d709b.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](f0ec7cf7-33f0-484d-a3d5-dc734da206e7.md) · *ft*
 - [Live news updates from May 25: Musk must find cash for Twitter deal, Fed officials discussed ‘restrictive’ policy to fight inflation](fd47eed5-6490-4941-8e33-401daaef933e.md) · *ft*
 - [Letter: Crypto is no worse than gaming in a Goan casino](a6ade47a-7c9d-4961-8a7e-14c4b1441e7e.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-05-26
 
-115 articles · [May 2022](../README.md)
+147 articles · [May 2022](../README.md)
 
 - [China turns a blind eye to labour violations to spur economy](95eef31a-eb04-40e2-8fad-5dc38a0d6cb7.md) · *ft*
 - [Letter: If FT Letters can do it, why can’t the BoE?](2de22ce0-34b5-4783-8dbd-51c287e979ea.md) · *ft*
@@ -10,6 +10,8 @@
 - [Covid accelerates drive to digitise African business](b6f9ba0c-2101-4d86-abba-675f51d5ca24.md) · *technology*
 - [Nigerian banks tap pent-up demand for retail services](1b72d1cf-23f3-4384-8afc-019c6b149258.md) · *markets*
 - [No one is ready for the rising tide of climate litigation](8b9f42c4-f916-403d-b3e5-0edc9460a56e.md) · *ft*
+- [Digital delivery transforms trade for Africa’s stallholders](77c8e2a2-1299-4c6a-9a3e-1d7e09b8d058.md) · *ft*
+- [Diagnostic tests a crucial tool in fight against antibiotic resistance](1c1de906-a568-4305-b710-cd4f2677b442.md) · *ft*
 - [Technology drives change through Africa’s food chain](f08cd09b-5b0e-42d8-8275-b9a013f3d986.md) · *markets* (technology)
 - [African growth promise tempts investors](caa39ba2-5da8-4cd4-8a2c-41e5c4bba850.md) · *markets* (technology)
 - [Vaccines hold potential to curb antibiotic resistance](1bbbdaf5-ea2a-44f4-8640-e24b32d5cfb1.md) · *ft*
@@ -18,7 +20,9 @@
 - [Sue Gray report exposes Downing Street alcohol culture](7b6a4bf6-5ebe-4234-872a-d1ed205461b2.md) · *ft*
 - [Why serpentine jewellery is still charming](738b5e3e-7a3b-41a5-9225-aceb9e5ba9aa.md) · *ft*
 - [Letter: Solution to Northern Irish protocol spat goes begging](c12d7ddd-a960-4181-ad3c-cb22b248cb4a.md) · *ft*
+- [Investing’s cults of personality](57a0be9b-a3a7-4023-ad02-a9c33078699a.md) · *markets*
 - [Ukraine and the global food emergency](db65e228-2f8e-42b5-b2ed-342fb377fbf3.md) · *ft*
+- [Fund managers call for disclaimers on ‘climate-friendly’ products](32fc4771-a4db-471f-a495-2de0ab11172a.md) · *markets*
 - [Investing’s cults of personality](ab1e311f-2469-4df5-81d8-96d738334ca4.md) · *ft*
 - [‘People are still upset’: why Joe Biden’s jobs boom failed to win over voters](75f9c1f5-da30-4c45-9fdf-15476715b96b.md) · *ft*
 - [Chelsea sale shows US investors’ desire to play in Premier League](73bd5718-cbf5-407c-88d9-46c45577be24.md) · *ft*
@@ -27,12 +31,14 @@
 - [‘It’s not flavourless. It’s delicate and really, really nice’: the UK’s lager revolution](e5a1417d-47f9-4245-a265-a66055ea81af.md) · *ft*
 - [Olivier Blanchard: ‘There’s a tendency for markets to focus on the present and extrapolate it forever’](e63dab63-bf41-4c43-b827-1b1736fc518d.md) · *martin-wolf*
 - [Tom Cruise is back in the cockpit for humdinger spectacle Top Gun: Maverick](d4838608-4e7a-4aee-97a9-5eac95611886.md) · *ft*
+- [Rich People’s Problems: Is the business lunch off the menu?](5825f712-d9fd-40a6-960f-95881f38746a.md) · *ft*
 - [Ukraine and the global food emergency](d9402949-12e5-4cdb-b219-8446ae71c44a.md) · *ft*
 - [Tim Sweeney: Epic will fight Apple and Google to keep the metaverse open](e13ce526-0e33-4ca2-9699-184d0138eada.md) · *technology*
 - [The Father and the Assassin, National Theatre review — exhilarating drama about Gandhi’s killer](f72d4c60-a966-4309-b53d-d347a2f0a93d.md) · *ft*
 - [Ombudsman under fire over pension charges probe](1145ea5a-1c9e-466e-bf07-18ff8f2c147e.md) · *ft*
 - [Military briefing: Ukraine’s battlefield agility pays off](9618df65-3551-4d52-ad79-494db908d53b.md) · *ft*
 - [Tackling the root cause of energy bills could help us all on inflation](8ce45a30-b7cb-485b-b595-5ac5c46ba58f.md) · *ft*
+- [Meet the whale of European banking](57410f34-a597-487b-9afb-78e8ac878292.md) · *ft*
 - [Klarna CEO says fintech will focus less on growth and more on ‘short-term profitability’](b5b7d26c-2407-4845-8276-ef5da20f778a.md) · *markets*
 - [On the waterfront: the political fight over organised crime at the Port of New York](f2d12689-411c-4bbd-a475-4c8254568ee4.md) · *ft*
 - [New York auction season ends with record $2.5bn total](f11e5bcd-a8ef-48e5-8f08-43ffde668475.md) · *ft*
@@ -47,9 +53,12 @@
 - [US house prices never go down](21322e5b-96ce-467a-a4fb-f42970b76fd8.md) · *unhedged* (markets)
 - [Apple’s Shanghai headache and a battle for batteries](8702dea9-97fe-4fee-b21f-00733429fec4.md) · *technology*
 - [UK government to probe Altice’s BT stake](955e3554-c843-4f06-a981-6869ea43d071.md) · *ft*
+- [Johnson Matthey sells bulk of battery material unit for £50mn](4c6d3915-4b1b-4e84-8c37-c72cdafc0aa3.md) · *ft*
+- [Immigration work helps Serco overcome end of UK Covid contracts](358a1b4b-3ef8-480f-b7d7-e45716e820d5.md) · *ft*
 - [US stocks rally as retailers post upbeat earnings](38674919-0264-4ff6-9edb-fdf1fd112418.md) · *markets* (equities)
 - [Sue Gray’s ‘reassurance’ may hold back real Downing Street culture change](dac3f0f7-c983-4543-9570-792107cbdcdc.md) · *ft*
 - [Russia slashes rates in effort to cool rouble’s rapid ascent](22bd612b-c5d9-4f8f-98b8-5f5b69a1da37.md) · *markets*
+- [FirstFT quiz: the week in news](7aa8895b-2717-40d2-b46e-308c8b7f0e75.md) · *ft*
 - [The death of globalisation has been greatly exaggerated](f36a58e2-9240-42c7-8e9a-45e970f7409c.md) · *ft*
 - [FirstGroup evaluates PE offer valuing shares at up to £1.23bn](5b6d8bf6-21ca-4860-8128-0308cceda36b.md) · *markets*
 - [19 style ideas fit for a queen](de25c8d4-e7bc-40c2-9ba3-0296c5c041d7.md) · *ft*
@@ -58,25 +67,38 @@
 - [Vagina Obscura and Bitch — body language](072ba321-c37d-4bbe-aa66-07f2ee50291b.md) · *ft*
 - [UK sets out plans to simplify listing rules to attract more start-ups](346a2c89-523a-4f1e-8175-61e27dabe5ae.md) · *markets* (equities, technology)
 - [Toshiba shakes up board by agreeing to appoint activist-backed directors](995bddb8-c310-466b-82e1-119c4414a392.md) · *markets*
+- [British businessman investigated over alleged Malawi corruption](31034a9b-c9f6-4387-a636-bd60d856bcad.md) · *ft*
 - [Race at work: how hard are companies really trying?](212d3b1c-a207-4740-b752-267218493c17.md) · *ft*
 - [Water shoes are now streetwear](e200824c-1940-46a0-ae4d-9ddba28d890b.md) · *ft*
+- [The American fossil fuel armada just got bigger](8c60829f-3572-4077-9866-1c2d19228a59.md) · *markets*
 - [Chipmaker Broadcom to buy software group VMware for $69bn](205bbaf6-b661-40fa-91e7-7d8881c67380.md) · *technology*
+- [Dervla Murphy, travel writer, 1931-2022](29b3c026-ba78-439d-b633-cb4d1dd0f087.md) · *ft*
+- [The threat of US data harvesting grows as abortion ban looms](5f45a4e0-d9c0-4dbf-a1c7-bd86cfd0f605.md) · *technology*
+- [North Sea oil and gas producers hit back at Sunak’s £5bn windfall tax](9a4b6272-86da-436f-a8c0-fb697d18c303.md) · *ft*
 - [Colombians unite in hunger for change: ‘The country can’t continue like this’](d8716500-a4bf-4811-906b-7ffea6183a5d.md) · *ft*
 - [HSBC: false Pru comparison does not support Ping An split plan](fc473032-3573-46b3-9048-1d1bf2221646.md) · *lex*
 - [Britain isn’t working. That should concern us all](a91ed719-a95a-45ee-aa5a-db8ecb550561.md) · *ft*
 - [Ignore the SNB’s huge stonking losses](889c82e4-c06a-4294-9bc3-a711eecb3ae3.md) · *alphaville* (markets)
 - [Alibaba warns of Covid hit even after beating sales expectations](63c33b8b-149d-4101-a23d-c4b2175b2361.md) · *technology*
+- [UK windfall tax: Sunak’s tinkering will discourage investment](58b49e45-112f-4ec8-9dd7-69e5bdfc8c21.md) · *lex*
 - [Sunak’s windfall tax comes with added complexity](132578d9-8e7e-4ab4-b1cf-2968e56bebdb.md) · *markets*
 - [Bankrupt former KPMG partner sues law firm over job loss](977d5856-c731-4882-8a99-9436e782161b.md) · *ft*
+- [BT/Altice: Drahi stakebuilding is worthy of M&A watchdog’s scrutiny](6fb407e8-4758-4dc9-a609-12e01b99ca31.md) · *lex*
 - [J Smith Esq, the Hackney hatmaker who can’t be topped](47d908b5-15e1-41ac-9740-54ab2d31fa32.md) · *ft*
+- [The Last Days of Roger Federer — Geoff Dyer on age and creative decline](15bae710-5932-447a-9365-daa32767e101.md) · *ft*
+- [Elizabeth: A Portrait in Parts paints the Queen as a faultless professional](13acfc3f-1bf8-45e9-8c7f-932c4ff1b4fe.md) · *ft*
 - [Juliette Binoche stars in social-realist drama Between Two Worlds](25382f3e-f869-497a-983c-1044f0d724e4.md) · *ft*
+- [The Bob’s Burgers Movie, review — silly-sweet animation charms](1c2a0c8a-9dfc-4294-b52a-e3fe9befcde1.md) · *ft*
 - [UK left out in the cold from flagship science programme](48880fcc-dea3-434b-942a-349be9d3653b.md) · *ft*
 - [3G Capital to distribute some of Kraft Heinz stake to investors](eb4bd7b8-4cda-432a-8f8b-4c33f4ef5680.md) · *ft*
+- [Carl Icahn loses proxy fight with McDonald’s over pig welfare](850c5d7c-3303-4a69-9944-077b8990394a.md) · *ft*
 - [EY plans global audit spin-off in drastic Big Four shake-up](975214e6-a330-418d-9daf-f5b41b1847f7.md) · *ft*
 - [Police defend integrity of probe into Downing Street lockdown breaches](4da25740-12ce-4a2f-ac35-4eb452fb006f.md) · *ft*
 - [China’s central bank faces a delicate balancing act](e66c51cd-0414-4d72-8cfa-1cbc94dcb1f5.md) · *ft*
 - [BBC to cut output and 1,000 jobs in response to licence fee squeeze](63ce435a-bfdb-49e1-abb6-3b0d90807a8b.md) · *ft*
 - [Central African Republic’s adoption of bitcoin is mostly about geopolitics](8b68b0cd-230c-4e9b-aa66-84bdbe98c9e0.md) · *markets*
+- [James Gorman says he has no plans to retire from Morgan Stanley soon](9a796f22-d592-4196-9b50-f591ee731c33.md) · *ft*
+- [Cost of living crisis: Sunak engages in ‘serious redistribution’ to help UK’s poorest](8a56a22e-bcbe-4d7f-82ca-ebf2c8350a6e.md) · *ft*
 - [US to retain focus on China as greatest threat to international order](976ef1f3-7fef-4738-926f-11f82b1b5422.md) · *ft*
 - [Orbán levies windfall taxes on business to shore up budget](6ebebe00-d7dc-42cb-a8b7-fb367ae1907c.md) · *ft*
 - [Broadcom broadens tech with VMware deal](4c16db7f-6598-41e3-bbfc-9dfd09e03524.md) · *technology*
@@ -94,26 +116,36 @@
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](08202d29-4515-4e0b-bf64-ec3f7cda7fb4.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](0864d35b-2d9b-481d-a24e-79c176c74598.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](0e28114e-04cf-4291-b694-fa77ace1fa76.md) · *ft*
+- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](11cb4b24-0e7b-4188-b0d2-45ce7a9f3752.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](19a995e1-b735-4d82-999a-233f4aefecb9.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](19b61c37-f89a-40bc-9888-92356567dd1f.md) · *ft*
+- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](2052ef00-5bc5-4af1-a812-bae43c0d5be3.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](27973564-a0b6-4fd6-b968-b88fb36b4d6e.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](2aeca893-e5f8-4d1c-86b4-fe2fe8fd7e11.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](306d0382-1606-4d68-93b5-f2ef4eee0e01.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](4ab27ab9-7c20-4c7a-bed5-0ac36c29637e.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](4c9a6fc7-9f11-45ce-8b05-93d4d061e88a.md) · *ft*
+- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](51cde008-b35a-493b-b419-d01a25ab3b25.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](5be21d99-b07d-429d-bd99-c8b8d78f84ac.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](62de8720-77eb-4983-91ef-497afeb2ed6d.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](66c00b51-d2a2-40c9-a97e-7fef37a7ee56.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](6b5c186e-cc33-4044-b9c4-9f3d7db6a607.md) · *ft*
+- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](7009d0b8-3cd5-47ad-b02e-8fc6b9e568cb.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](8c42acad-1067-4618-b828-27e9138426a2.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](9dc3a542-8c13-4ed2-b753-0f529eec0d1e.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](a34730b2-6afe-4d94-9fbb-b545a4f88c79.md) · *ft*
+- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](a8227dfa-69c6-48dd-b11a-a5896bea5a50.md) · *ft*
+- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](a9a3189b-a5da-4e2f-ab08-1e549e5ece64.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](b131654d-6a16-4069-bace-37b9668b9c44.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](b80d8420-8736-4eac-b93e-aad4fe0d054a.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](ba85aad3-ab55-4b7f-8fc8-42a96222b689.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](bf118781-6e27-4da9-ad2f-95a54c72b29a.md) · *ft*
+- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](cbff8102-43ad-4ede-a39a-aeb1c12fe550.md) · *ft*
+- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](cde8ca5e-c210-48b5-a64f-000558c9d35f.md) · *ft*
+- [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](d5201025-38a5-4a24-9cb9-9c3aa9fbe2d9.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](d69575c3-d3c1-4db1-9da9-d10b38b71b7d.md) · *ft*
 - [Live news updates from May 27: Texas police made ‘wrong decision’ in waiting to storm classroom, G7 urges Opec to raise output](db13db93-2fe9-4db7-8fbe-b21941202b77.md) · *ft*
+- [FT Crossword: Number 17,105](71e3b000-0809-461c-92f3-e62df7c7780d.md) · *ft*
 - [Letter: HSBC contrarian sticks to ‘markets know best’ mantra](8912276a-aeaf-474f-881d-c3d34c3f39a3.md) · *ft*
 - [Letter: BoE’s lack of curiosity just adds to fiscal policy strains](cfc4ca19-c207-4b46-88f9-cee6ee1c00e7.md) · *ft*
 - [Texas police defend handling of school shooting in face of mounting criticism](fb55303c-7548-4c18-ab03-eb4078601fd9.md) · *ft*

@@ -1,36 +1,139 @@
 # 2022-06-22
 
-32 articles · [June 2022](../README.md)
+135 articles · [June 2022](../README.md)
 
+- [Letter: Look elsewhere before targeting civil servants](85c0c0bd-feb4-4989-8877-e044f750a0c7.md) · *ft*
+- [Letter: Fed can navigate choppy waters on food supplies](a2fb924f-2cb0-4485-a1b9-e7dbc2393873.md) · *martin-wolf*
+- [Letter: UK childcare system in desperate need of TLC](a50f743d-e19c-4b1d-84fc-896a8067e836.md) · *ft*
 - [Supercar makers start to go electric](59f93e6a-56b0-461a-89fd-e20e3b81ff85.md) · *markets* (technology)
 - [The world’s most wonderful libraries: the readers’ picks](78a94e33-4c02-4731-a032-3abef6c3c9d4.md) · *ft*
+- [Letter: Airlines should focus on passenger comfort](0e6067ce-1725-432f-b30c-9444d615b049.md) · *ft*
 - [Jay Powell faces test of Fed’s ‘unconditional’ resolve to tame inflation](64295857-45a5-4885-a2a9-344e7f249761.md) · *ft*
+- [Biotechs face ‘funding Sahara’ as easy money runs dry](09c3a606-d195-4f41-b69b-83a59c9e4806.md) · *markets* (equities)
+- [Georgians turn against government after being put in EU accession slow lane](af56fc79-b477-4541-8543-c994f5e1c41a.md) · *ft*
+- [Ukraine war underscores need for permanent Nato eastern defences](07623115-cecb-4d21-a987-d5efe9512cb5.md) · *ft*
+- [Ocado investors willing to wait for long-promised returns](a86c42ec-1e87-4b1b-91f4-9bfc8715b8eb.md) · *ft*
 - [Former manager at crypto exchange Huobi accused of illicit trading](2f59b75a-8c48-41f9-9c16-59c1622de339.md) · *markets*
+- [Miracle technologies will not be the answer to aviation’s net zero emissions pledge](9cf90fe1-a0c6-4565-9503-300ccc6ed9e7.md) · *ft*
+- [Israel’s Benjamin Netanyahu prepares for comeback](0aa735db-9aad-459f-a01f-371717728b72.md) · *ft*
+- [The corporate feud over satellites that pitted the west against China](f1f342ab-d931-44ca-bf0d-f7762db76982.md) · *technology*
+- [Private equity’s sell-to-yourself bandwagon is a wild ride](646d00f4-af5d-4267-a436-54fb3bc1697b.md) · *markets* (equities)
 - [Schrödinger’s dead cat bounce](8f6b93ff-ee71-43fc-908a-0138348c2c3c.md) · *ft*
+- [The Fed’s big swing at inflation](2f856816-d278-4700-b110-97fd0da98a49.md) · *ft*
+- [The big risk to equities now is earnings, not valuations](757cb5e3-ad2f-41e2-9094-ccf0148f9e30.md) · *markets* (equities)
+- [UK officials weigh national security grounds to force London IPO for Arm](074940e5-b435-45b2-9144-d246354602f3.md) · *markets* (technology)
 - [Fund manager files lawsuit against Credit Suisse over Vatican property deal](b3916623-fd2a-4f36-8a55-e25b8814c583.md) · *markets*
+- [On Windrush Day, Thomas J Price’s new statue honours a generation of immigrants](786d962a-c0a2-42db-9b24-4b0c024f29da.md) · *ft*
+- [Best summer books of 2022: Fiction](cdacf395-1b00-4fa6-9661-e965884aeb21.md) · *ft*
+- [Frozen tax allowances and inflation chill investors](cf04b419-dc1c-4752-aa71-2dd2857d549b.md) · *ft*
+- [Jane Birkin: ‘I think you are always thinking about romantic love’](55c0b944-63d3-4958-a99f-c1829f1ec0d5.md) · *ft*
+- [Schrödinger’s dead cat bounce](bc68cb14-5135-4b6f-9024-7db66033c208.md) · *markets*
+- [The Fed’s big swing at inflation](10d47881-b1c3-4470-8c9c-9e646b1b6393.md) · *markets*
 - [The fees behind private equity’s ‘best discovery ever’](2a78f7fe-bde3-4887-a949-93ecfd619a1e.md) · *technology*
+- [IEA chief warns Europe to prepare for total shutdown of Russian gas exports](f7990162-395f-488e-9d23-13f3cce83e24.md) · *markets*
+- [Yen hits new 24-year low testing BoJ’s ultra-loose policy](35b38fb1-1f60-4d5e-9345-170608668c5b.md) · *markets*
+- [Energy crisis on leaders’ minds at EU summit](59c437ec-a26f-4bd7-a8c9-5a45ffa33745.md) · *ft*
+- [European debt: risk before reward](6be614b0-4c00-4d4b-a567-d3fb31efcb87.md) · *unhedged* (markets)
+- [UK inflation hits 40-year high of 9.1% as food prices jump](663ac703-b923-40d1-8b4b-39fac00c8142.md) · *ft*
+- [Further reading](c06726e4-383e-437e-b215-287db324a465.md) · *alphaville*
 - [Supply of new-build London housing could halve, says Berkeley chief](72839c2c-81af-43a5-beb1-047b25d80a66.md) · *ft*
+- [Early summer heatwave spreads across Europe](fa79e311-7762-4ef5-9ecb-406240a88a1a.md) · *ft*
 - [Frasers increases Hugo Boss stake to €900mn](4d7d478c-ecd6-4b0c-9b13-9c929fa8a398.md) · *ft*
+- [JD Sports announces corporate overhaul after exit of chair Peter Cowgill](4ca030aa-d006-49b8-8e2a-0603476738a7.md) · *ft*
+- [Curbing pay increases now may sting the government later](136499b4-67e4-4319-9375-39f5ccb098c4.md) · *ft*
 - [Joe Biden’s proposed ‘gas tax holiday’ runs into opposition](1f6510d7-3472-4683-826a-487f43faf907.md) · *markets*
+- [Democrats question Reckitt Benckiser’s plan to sell baby formula unit](69df9ca6-9ac0-4f8c-833b-01f6eaff3200.md) · *ft*
+- [Push to halt biodiversity loss with legally binding EU targets](5331e44d-4ff9-4e23-803a-261bcc5f031a.md) · *ft*
+- [Rail chief threatens to go over union’s head on UK strikes](732484ad-7657-4d77-bef4-78dead94cdc5.md) · *ft*
+- [Best summer books of 2022: Thrillers](16de69a2-50a1-4f74-9f40-6b94fd19bc92.md) · *ft*
+- [Blackened lamb rump with peas – a Honey & Co recipe](586b1dd9-5aab-4279-be80-c6e2806b7ce7.md) · *ft*
+- [Mars reveals bigger revenues than Coca-Cola as it appoints new chief executive](302b67a6-5979-49f6-aa55-f288d5baee60.md) · *ft*
 - [Latin America’s political tumult will last until its economies reform](fc1a17ba-959d-420f-9ab4-e86330a05ccc.md) · *ft-view*
+- [Cryptocurrency fallout delivers sharp kick to decentralised finance dreams](3d1a2409-4030-4a26-be27-dbcb25f6fd75.md) · *markets*
 - [Sturgeon is spoiling for a fight on independence for Scotland](ca2c446b-3f6f-46c9-b46a-70ea392d37d3.md) · *ft*
+- [Britain’s trade relationship with the EU is needlessly dysfunctional](795cc16a-e4a8-471c-9b8e-a4689075a96a.md) · *ft*
+- [A tale of two Facebook whistleblowers](b704a8d8-702c-4256-bd00-e93c6ee3b50d.md) · *technology*
+- [The ‘nightmare’ facing European regulators](0693803d-1d0c-4e04-83e7-d6fb53c0b95f.md) · *markets*
+- [Moderna calls for approval of two-strain Covid vaccine booster](b9109f23-896a-48eb-8de5-1694ac7b57ba.md) · *ft*
 - [Ford warns of ‘significant’ job cuts as it picks Valencia for electric car plant](ed198bf1-93fc-404a-a1e8-431605dd0256.md) · *ft*
+- [Rishi Sunak defends 10% state pension rise as UK teaching unions threaten strikes](edc85667-9471-4934-920d-f80a8dc83393.md) · *ft*
+- [Crédit Agricole to cut financing of oil and gas emissions](5e5cfa82-b630-4a9e-868e-5c02ac3afef5.md) · *ft*
 - [DoorDash teams up with grocer Loblaw as ultrafast delivery rivalry heats up](f74d5a25-4f90-4a06-9eab-fe1728f98fec.md) · *ft*
+- [Afghanistan earthquake kills more than 1,000 people](77977168-9eec-4319-bb8c-ae815b9734bd.md) · *ft*
 - [The time to put Trump on trial is drawing near](7f61bee8-89ce-4126-a71a-197725749f42.md) · *ft*
+- [China food inflation: pork is the make or break factor in controlling prices](c246cf54-80eb-46ba-bbc6-98404ef34860.md) · *markets* (lex)
+- [Best summer books of 2022: Technology](0988ac97-536f-4126-822c-0a841721b68e.md) · *ft*
+- [Shopify makes B2B push in attempt to regain momentum](3b6a3a85-8336-49ca-97fc-9ff01d8a5b22.md) · *technology*
+- [Bulgarian government ousted in blow to EU enlargement hopes](c8fe88a3-df24-4b44-b8bb-64df547f12fb.md) · *ft*
+- [Jay Powell warns US recession is ‘certainly a possibility’](3e3dedc4-5ece-4a35-84c7-e3e670c29c72.md) · *ft*
+- [Amundi: Europe’s heavyweight champ can make right connections](998460c1-534b-4dd0-8501-4fdcb3de4066.md) · *markets* (lex)
+- [The not-so-Great Gatsby. Why there’s no such thing as an accidental plagiarist](c3df1717-7c18-446f-a648-125d9908e57d.md) · *ft*
+- [Frasers/Mike Ashley: options deal may leave Hugo Boss feeling put out](f6a6c480-2f87-4367-9adb-8791cf563b7b.md) · *lex*
+- [FT innovation award picks three winners from 15 top collaborative legal initiatives](cf75a111-a7ab-4fd1-8176-febd79fa8c6b.md) · *technology*
+- [Best summer books of 2022: Travel](6480a558-c8f6-4f92-8f55-9fa19a930d49.md) · *martin-wolf*
+- [What does employee ‘engagement’ really mean?](9856fee7-4b26-46fc-89b6-043fdbd6eeca.md) · *ft*
+- [US gas exporters sign flurry of deals as Europe searches for supply](c1b8c308-b189-4a24-af67-6d18902e42c8.md) · *markets*
+- [The Offer, Paramount Plus review — entertaining but baggy drama about the making of The Godfather](23758d20-61cd-4167-8ec5-6127141b6028.md) · *ft*
+- [US reminds UAE of vigilance to combat Russian sanctions evasion](600a8df5-5e11-4842-8af4-07e1fbcec0cb.md) · *ft*
+- [Estonia’s PM says country would be ‘wiped from map’ under existing Nato plans](a430b191-39c8-4b03-b3fd-8e7e948a5284.md) · *ft*
 - [Britain’s summer of discontent looks set to become a lot hotter](8a0aa340-bfa0-47f2-a2c3-21e03e4c342f.md) · *martin-wolf*
+- [Mars: family businesses will weather downturn in better shape](2dcedd68-366a-40f6-9ac5-c52326e8c047.md) · *lex*
+- [The £2bn funding gap behind Britain’s rail strike](89827da3-150e-4c91-b9ff-368beac02514.md) · *ft*
+- [Olaf Scholz says partnership with Putin’s Russia is ‘inconceivable’](9c9af968-3baf-4a15-9738-ec4fc0093e13.md) · *ft*
+- [Corporate debt: leveraged loan holders pray for a soft landing](879929c2-ebbb-4da7-93ed-dcf544c86d9e.md) · *markets* (lex)
+- [Rees-Mogg asks public to say which retained EU laws they want to scrap](ba5b3944-178b-4084-87da-75614edb3fb7.md) · *ft*
+- [Investors flag concerns over weakening pay rules for non-execs](f57f9dbe-a3e2-40bc-bd46-3f4851d0f44b.md) · *markets*
+- [Poliovirus detected in London sewage samples](8eadd31e-d03b-4d33-ad86-8f82e9800eac.md) · *ft*
 - [Ecommerce’s low stocks, high ambitions](db0b7445-6924-4450-9368-54deda911f98.md) · *technology*
 - [‘Celsians’ offer an interesting new way to lose money](9c4aa2f8-7309-4647-919b-7534f25f41d3.md) · *alphaville* (markets, technology)
+- [UK Infrastructure Bank pledges to make direct equity investments](e97909e3-2794-4d11-bb3d-8996081dabc9.md) · *markets*
 - [PGA Tour chief accuses breakaway LIV of trying ‘to buy game of golf’](8c08f5a1-4237-4732-8e27-1781b7db97c0.md) · *ft*
+- [Jacob Zuma barred South Africa spy agency from investigating Guptas, inquiry concludes](e8e7c56e-a7ea-4570-abf0-062c4b79e629.md) · *ft*
 - [Boris Johnson prepares to defend plan to send asylum seekers to Rwanda](e84f939c-18f7-4817-81b1-9351b2d608bb.md) · *ft*
+- [Tory strategists braced for double defeats in by-elections](9d8b3793-7953-4f12-896e-9cb60069545a.md) · *ft*
 - [FirstFT: Powell warns recession ‘a possibility’](58fa4e78-1684-4226-ad39-f5f752327606.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](072982ec-8a51-425c-8a4e-d2142532bea1.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](088ce557-530e-4575-93d7-618aeb01a053.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](0892a430-4d2b-40ac-81e7-d6c75914d68f.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](0f9fb580-af83-45a7-9ee5-facc9c3a700d.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](25da6ce3-091d-4963-abd4-e8de6a4cbbb7.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](2a51d7be-3a9a-4dbc-9dec-ccb9f63d6354.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](2e3f4dfd-b321-4921-a6e5-121ab77cf0b9.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](303a6a5d-b8b5-48fc-89da-ae15b8cb151f.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](3557b72f-06c7-4878-a9a8-3659d64b6b30.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](3c932683-268a-4b8a-889b-d747408d16b2.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](3e16aef1-9c11-4c8d-98b5-d79a5a41836a.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](3f4aeb8e-9527-4dcd-9054-254e227baed3.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](42a1cfd3-49a1-44fc-aabb-782b59f5bee9.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](4b5a2d31-675c-46d2-950b-d250997a1d90.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](4f7ff07e-3446-4cf8-80b4-6d66eb8d64cc.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](525a763d-bc27-4d5e-b060-979d1ad2c3dd.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](68024f62-30b4-4acb-a99d-bb74d5fa87a1.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](71cb4fff-cda7-47a8-808d-1ec30809637b.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](7c9314da-cd9d-4e9a-806d-9bc2a7c3b7cf.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](879b755a-a34c-4a81-bc4d-8f36c5eb7498.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](8b99b74f-6f3d-4d99-9854-8775f566eba2.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](a690fdde-c5da-47b2-9241-b568968ffb37.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](a73c2fad-ca6b-4e8c-8b19-1bf7dda06e8b.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](a89a6027-a687-489d-8096-138ac3599387.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](b1a733a7-6762-4e09-97e1-4aedacd4bf93.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](bf563f9e-b1fa-4aec-9b60-33c326eb25f8.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](c3474eed-6b2d-40d8-9cd1-2c1e8fd37eb2.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](c71b019f-74b5-4595-bc9e-a52f1490b3d6.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](ca2d2456-d84b-4300-b116-84f703e5ca7e.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](cb5a100d-0ef5-46b0-9179-7e6597043b43.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](cc6e8fa9-5fae-41e6-95b6-807383d75903.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](cf573a69-08d4-4dc8-beba-8603e9947635.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](da522797-fa1c-40a9-a1dd-48f82c599677.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](dc72502e-3f0c-427f-9b46-af0788e7a7d4.md) · *ft*
 - [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](dedbef0d-30d4-4c51-bfa2-61b7c8752ef8.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](f800ae63-b768-4221-8c70-773534f141e9.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](f83ae23d-17ba-4c39-8301-f603927a1f09.md) · *ft*
+- [Live news updates from June 23: EU grants Ukraine and Moldova candidate status, US Supreme Court recognises right to carry firearms in public](fd5b58fa-766c-46b5-8071-3d9e06c6adef.md) · *ft*
 - [FT Crossword: Number 17,128](d94943b6-83de-42c3-8c79-ef5eb19abcb0.md) · *ft*
+- [Letter: There’s more to healthy ageing than place of birth](88ba694d-e186-4d7a-ace6-e4d8c014becd.md) · *ft*
+- [Letter: Business investment needs tax policy for long term](9fcf557d-77c7-4532-89eb-08eb671292db.md) · *ft*
+- [UK financial services co-operation with EU hit by Northern Ireland row](68726353-c3f3-4524-9c3b-c3208ff36975.md) · *ft*
+- [Letter: West hopes in vain for change of Kremlin leader](26660724-0e42-4ac5-bdb6-6909dd4e4f9d.md) · *ft*
+- [Most UK employers failing to act against ageism, survey shows](637f2d0b-4b0e-4d71-99f8-b2cb808ecc1b.md) · *ft*
+- [Letter: Sustainable investing needs more than a catchy acronym](2583ac85-090d-4616-a739-6b8e4d7bc133.md) · *ft*

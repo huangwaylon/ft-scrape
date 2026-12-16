@@ -1,7 +1,8 @@
 # 2022-05-20
 
-124 articles · [May 2022](../README.md)
+136 articles · [May 2022](../README.md)
 
+- [Letter: If a housewife can see rising prices, why can’t the BoE?](f682ba11-d7dc-4ff5-b2e0-f337c5ddcc51.md) · *ft*
 - [Letter: Online sales tax is a good way to raise revenue](7e5f5a58-b1b3-4d6f-a7ab-323f4b65d61b.md) · *ft*
 - [Unvaccinated and unprepared, North Korea faces Covid catastrophe](9b0ab399-b545-4433-81a7-bfd710598760.md) · *ft*
 - [Partygate investigation ends with 126 fines](89f26ec9-34aa-40fd-9be5-5bb964133f7d.md) · *ft*
@@ -26,10 +27,13 @@
 - [Meme-themed, social media-driven ETFs plummet in value](eb68386e-0d89-4055-9b77-6613f446b3e4.md) · *markets* (equities, technology)
 - [The man standing in private equity’s way](983b3467-30db-4bf4-a725-45e57176f056.md) · *ft*
 - [Sweden’s Nato ambitions run into Kurdish row](7defc9ce-d6d6-4485-94df-ca79eb37fa13.md) · *ft*
+- [How retail stocks went from ‘recessionary playbook’ to market casualty](f1982c30-f1e4-4e09-9ddc-b1725f0ab3da.md) · *markets* (equities)
 - [Freelance tax reforms leave traps for the unwary](adb1742a-2ad6-461d-bf9f-674b3be37cda.md) · *ft*
 - [Military briefing: Ukraine seeks way to break Russia’s Black Sea blockade](8151ba97-5c07-4cef-9ad9-234c532b2481.md) · *ft*
 - [US tensions with Latin America are a boon for China](706086a4-2aba-40ea-9d51-b3c9c86228c0.md) · *ft*
+- [China cuts mortgage lending rate by record as lockdowns hit economy](ddddbc5e-9db2-4d32-b5b9-e23fd365547e.md) · *ft*
 - [Behind the Money is back!](21a53635-d72e-44ed-8b94-f49ef574dcd6.md) · *ft*
+- [Singapore’s Grab cuts losses as region lifts pandemic restrictions](e407aa44-5874-4d63-9ba0-038dadf70635.md) · *technology*
 - [Joe Biden waters down Indo-Pacific Economic Framework to win more support](91207c37-c9bd-4737-abf5-afc71200f8a1.md) · *ft*
 - [UK retail sales jump despite surge in inflation](2194567a-31c1-4a34-827e-032dcd96ff1f.md) · *ft*
 - [M&C Saatchi agrees £310mn takeover by Next Fifteen](75dc227d-de36-49cf-92d2-7e48124e5c14.md) · *ft*
@@ -49,6 +53,7 @@
 - [Mexico City’s most singular design store](0b94090a-1736-48be-987e-675e859cba1d.md) · *ft*
 - [Are low-traffic neighbourhoods good for our cities?](2a1c7d1f-d012-4679-b413-f9a19a110471.md) · *ft*
 - [Why we should rethink our grass lawns](9e44f90a-157e-427a-801c-e0c98880e3dc.md) · *ft*
+- [The new faces of horticulture at the Chelsea Flower Show](f1044de2-9acc-434b-b3f1-243314326227.md) · *ft*
 - [Geography Is Destiny by Ian Morris — Brexit’s deep historical roots](b66bbddf-a6bd-42fe-9e4c-389b7fe45799.md) · *ft*
 - [What makes a stylish wardrobe? First tip: steer clear of sliding doors](2b952fef-3aba-4a0e-922f-a9edba5ea6a2.md) · *ft*
 - [Authenticity by Alice Sherwood — the fight against fakery](a3e879df-416f-43a3-a723-4778a13f8932.md) · *ft*
@@ -62,6 +67,8 @@
 - [‘Different from the US’: why Japan does not worry about inflation](40ff9173-e5ed-418e-aaf7-6e015b0819f9.md) · *ft*
 - [Here’s why S&P dropped Tesla from its flagship ESG index](37369322-bf34-46e0-a17f-1e535643f767.md) · *markets* (gillian-tett)
 - [Stagflation and our unlearned history lessons](f3b3dac4-afe5-4a2b-a59c-cef660e95d94.md) · *ft*
+- [Ruth & Pen by Emilie Pine — mid-life and teenage anxieties cross in Dublin](dd060814-2387-4f44-a46b-dc54f78487f1.md) · *ft*
+- [FT Weekend Quiz solutions](b50c97d5-9ac6-45fd-92b9-62058a3b5456.md) · *ft*
 - [UK hopes to conclude deal with Pacific trade bloc this year](e667e5cf-cea7-4a1a-a4b1-f009a93190f9.md) · *ft*
 - [FT Weekend Quiz: Jane Austen, ‘Chitty Chitty Bang Bang’ and David Bowie](763a7a7a-5699-4b71-9db0-ff92d04699a5.md) · *ft*
 - [FT Weekend Magazine Crossword Number 590](e45772c9-bbd9-45e2-9c58-8466c46c8ecc.md) · *ft*
@@ -84,9 +91,11 @@
 - [The switch back from goods to services that wasn’t](b8b0bc12-b93c-42cb-a87e-9ecdfb20314c.md) · *alphaville*
 - [North Sea EU countries step up plans to harness wind power](1a48ed46-04ea-4f3e-8558-f8a302206163.md) · *ft*
 - [Mercedes-Benz faces steep road to reach ‘luxury’ status](9ce79ba8-8a3c-48af-a451-8fda4dd4960f.md) · *ft*
+- [The NHS needs access to our shared medical data to save lives](dc01b30f-472d-4da6-b694-28486383aeff.md) · *technology*
 - [THG shares jump 25% but fail to hit price of rejected bid](23df56b8-a3bf-44f7-a403-42a3540c77e2.md) · *ft*
 - [G7 pledges $20bn to prop up Ukraine budget](0da38a78-2fb3-43d2-ad26-334838956ecc.md) · *ft*
 - [US tensions with Latin America are a boon for China](bcb3def7-34cb-49b8-880f-487be8a58db2.md) · *markets*
+- [Naspers to sell Russia’s biggest online classifieds business Avito](ce892012-6245-4a31-8f14-442ec0a79ed3.md) · *ft*
 - [Crypto lender Celsius Network stung by sell-off in digital asset market](61334d19-fb25-4492-83d0-78c3cfec4df8.md) · *markets*
 - [Freetrade raises £30mn but avoids new valuation in ‘choppy markets’](933897a3-1a7b-447e-8d4e-48759fdbd151.md) · *markets* (equities)
 - [A tale of a temple and the heaven-sent fragrance of honeysuckle](2e303157-57bd-4d83-b403-0b521f3a26c9.md) · *ft*
@@ -106,12 +115,14 @@
 - [UK rail groups prepare plans to restrict services ahead of strike vote](5e1488e2-af25-44a3-80ea-67dbb27da1b2.md) · *ft*
 - [No thanks for the meme-ories](9dec911b-1a5b-4e37-a362-faf3a0bd714d.md) · *markets* (gillian-tett, technology)
 - [Tennis governing bodies strip Wimbledon of ranking points over Russia ban](2601e35f-1fad-4f74-969b-c0d9cb48b8ba.md) · *ft*
+- [‘Back to where he never left’: founder of Brazil’s BTG Pactual returns to fold](c5e9e40e-39c1-494d-b95f-fcfbb1e18d58.md) · *ft*
 - [Slowdown ahead for UK housing market](bf71ff1b-ef3e-46dd-9f94-134775c296ce.md) · *ft*
 - [Feel the Air Force – Virgil Abloh’s Louis Vuitton x Nike collaboration lands in New York](ac6f8000-a7a1-4dfe-ad55-7fb526f10b4b.md) · *ft*
 - [Letter: Fiddling as housing problems remain](8743142b-7965-4904-b605-bd702d075adc.md) · *ft*
 - [Letter: Without the Sex Pistols there’d be no Duran Duran](07b7cbf0-d8e3-4a1e-9366-752fadc8d734.md) · *ft*
 - [Letter: A Shakespeare shake-out](9199524f-7914-452f-83a3-9272708b9b9e.md) · *ft*
 - [Letter: A case for giving it away](f5922d4d-4cff-4fef-914c-9cbaf7c765ca.md) · *ft*
+- [Letter: Target sanctions better](e324b355-5e70-4f82-8935-61ae25525d61.md) · *ft*
 - [Letter: Politicians always invoke hindsight as a defence](218b2196-132e-47e2-a612-8446ba18d32f.md) · *ft*
 - [Letter: Here’s the rationale for working from home](c781622c-6a11-48ed-8a08-059485477546.md) · *ft*
 - [Letter: Getting married isn’t all about forever fulfilment](a4229a6c-4a9b-46ce-8c96-474ebcc25508.md) · *ft*
@@ -121,6 +132,7 @@
 - [Correction: Russian emigration](de6a9c41-774c-49e2-b962-a90e7f7e6a00.md) · *ft*
 - [Decisions and the bigger picture](7ca96de2-d6d2-4610-bd30-bc9d57c0aec4.md) · *ft*
 - [Pessimism engulfs the Chinese economy as foreign investment fades](7aa91a31-d034-4b9d-9305-fa6b60935a73.md) · *ft*
+- [Sketches of my life in Kyiv: the roar of missiles and a painful farewell](3ab24f87-20c8-48b1-858e-e7d0619d0055.md) · *ft*
 - [No place left for nuance with Roe vs Wade](6b095576-0c33-4eff-8b79-4c5c10cd6acb.md) · *ft*
 - [China seeks more island security pacts to boost clout in Pacific](e2116b29-e58b-4fa0-8003-d28d18ddf06f.md) · *ft*
 - [FT Crossword: Polymath number 1179](80066650-9194-4243-aace-39b2e9cf640a.md) · *ft*

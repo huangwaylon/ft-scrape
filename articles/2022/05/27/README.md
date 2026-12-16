@@ -1,12 +1,17 @@
 # 2022-05-27
 
-106 articles · [May 2022](../README.md)
+127 articles · [May 2022](../README.md)
 
 - [Letter: Crypto crash bolsters the case for regulation](3d1092f3-298f-445f-8262-4ae5fb4d0713.md) · *gillian-tett*
 - [Letter: Why sex hormones are key to asthma and long Covid](2e78b1ed-e8d4-4c83-8571-94d00df3f2e4.md) · *ft*
 - [China will help us weather financial crisis, says Sri Lanka’s prime minister](74323427-0d12-4978-a57d-41a8b7339bd2.md) · *ft*
 - [China builds coalition to counter America’s ‘barbaric and bloody’ leadership](377cdb02-8a45-4ba2-b6ee-88620eb48f0b.md) · *ft*
+- [Fiji joins US-led Indo-Pacific economic initiative on eve of Chinese visit](b9c268f3-3012-4dee-9dbc-137707965c89.md) · *ft*
+- [Spending cap ushers in return to profitability for F1 teams](cb7d0967-6fa1-47d7-b348-414a7f460ecc.md) · *ft*
+- [Miami Grand Prix solidifies F1’s push into America](e623f1fa-fcee-42bd-91f0-100a4a33426f.md) · *ft*
+- [Lewis Hamilton inspires F1 to accelerate diversity initiatives](defad534-3c60-48d3-b937-82b5cc3bb815.md) · *ft*
 - [George Russell joins troubled Mercedes F1 team](1a765af5-4720-4d61-9d99-9d0fb0293507.md) · *ft*
+- [Hope of sustainable fuel leads F1’s efforts to tackle climate change](aecac667-7de5-4e9b-a071-22773ff83e52.md) · *ft*
 - [Ferrari’s Benedetto Vigna: ‘We are in a period of technology transition’](fd63abb6-7d65-44c7-9188-7a732c69081a.md) · *ft*
 - [Michael Andretti pushes to become F1’s 11th team](6a9d333f-d6a0-4dbf-b129-2cdc6c337cbe.md) · *ft*
 - [‘I’m married to Venice!’ Toto Bergamo Rossi talks taste](d3d138e7-13c2-4f72-b01e-2abde543a207.md) · *ft*
@@ -14,15 +19,20 @@
 - [Letter: Partygate report and what it says about civil servants](f43d31f5-e9ce-4e72-9cbf-8fbe4cc5ec40.md) · *ft*
 - [Letter: Increasing German defence spending is only half the battle](9a494cb4-3307-4fc5-b528-dc7c13916e78.md) · *ft*
 - [Guerilla. Economist. Colombia’s next president?](424935fc-2878-4543-a360-9a995e2a7e2c.md) · *ft*
+- [Hard lessons from the crypto crash](d37a5a77-1fad-4ddf-aa66-af5f1c1e6c87.md) · *markets* (technology)
 - [Putnam to expand suite with its first fully transparent active ETFs](c04f3994-2de4-48ef-a580-e1c90e6a525f.md) · *markets*
 - [Abba’s history of pop hits is always repeating itself](e82b46e8-6c8f-482f-aba9-c7fca79fe84d.md) · *ft*
 - [Three things you can do in your twenties to kickstart your finances](ef9bda7c-ac7c-474e-a4a8-54bc93c9e893.md) · *markets*
 - [Still Top Gun? What Tom Cruise’s new movie tells us about American power](26ebe826-08d7-4966-b104-1a3be1f8ca5c.md) · *ft*
 - [Why does it feel good to do good?](41326ce3-fa60-4336-b4ab-00dbd072dd1f.md) · *ft*
+- [Crypto and sports bet on winning combination to woo fans](d691820e-114d-4927-8bfa-d18acc83379d.md) · *markets*
+- [JPMorgan collects data on borrowers’ race in push against wealth gap](e8e0cec2-d4a1-48da-8390-99dc5eef2dc3.md) · *markets*
 - [Xiaomi battles law enforcement and competition in India](42aae5a4-4414-4961-9154-7a887fddc94b.md) · *technology*
+- [A generation locked in the UK’s savings crisis](10f88c07-c4cb-4dae-b586-4a04f5b84335.md) · *ft*
 - [Links between energy and food must be weakened](471d4513-176c-4837-a7d4-7ef2609b720a.md) · *markets*
 - [Let’s hope the Davos consensus is wrong again](80c0dacb-c911-4961-afc4-18c79a401221.md) · *ft*
 - [Congotronics International: Where’s the One? — magnificent chaos](f1e81ced-baf8-42ad-9fee-2056923df6ce.md) · *ft*
+- [Europe plans for risk that Russia cuts gas supply this year](6432719d-9a08-4ab2-b8cc-719589b79a23.md) · *markets*
 - [Guerrilla. Economist. Colombia’s next president?](b52b2827-7a2e-46ac-9130-be1f909b6eae.md) · *ft*
 - [Mortgage reform is key to unlocking UK home ownership](7615ae0c-b272-49c4-922c-74c59f5467f0.md) · *ft*
 - [European football now belongs to the highest bidder](f472793d-543b-4ebd-9da6-1af5cbc1d73a.md) · *ft*
@@ -40,12 +50,16 @@
 - [Boris Johnson and Rishi Sunak push back on suggestions household support will add to UK inflation](f1478970-a22a-460c-a0fa-d89504a7dafd.md) · *ft*
 - [Opus 5: Swing on This — exemplary musicianship](ff0d3648-823b-43bf-837a-0ae6d3426acc.md) · *ft*
 - [Wilco: Cruel Country review — Jeff Tweedy’s croon carries a pointed message](e8c4922c-0955-4814-9c84-eced90a2d32e.md) · *ft*
+- [Forget ESG. Bring on the BS Index](9a6dfa08-1efc-4e70-8e4c-056edd663078.md) · *markets*
+- [Why we’re all falling for sailor’s Valentines](a6a82521-38e9-40e9-89b3-e10c4fd0f0df.md) · *ft*
 - [The jubilee curse: a week of boorish republicanism](ff99660b-606c-4907-ad55-32879a11c052.md) · *ft*
+- [A paved front garden? Practical but not exactly romantic](d065a8f6-e16c-40aa-bf06-3097790ca161.md) · *ft*
 - [Saudi Arabia steps into the Davos limelight](c45d16b6-40da-4c6c-86ae-34cf991e9a3c.md) · *markets*
 - [My Chelsea Flower Show choices](56090476-62cf-4624-9f01-ff0358f1c1f9.md) · *ft*
 - [Chris Beardshaw wins Chelsea gold for his RNLI garden](d794c402-1af0-4e4f-8db2-bb0c43319020.md) · *ft*
 - [Chelsea Flower Show 2022](faf384d3-14b7-4024-bb5b-fe30e79ece8b.md) · *ft*
 - [Abba Voyage review — Swedish legends take a chance on technology and come up trumps](8ae199e9-421b-41ee-be32-e727ba8e7916.md) · *ft*
+- [Rebel investor quits Generali board after defeat in key vote](debc59d9-5e03-4299-9c09-ada02edf8a81.md) · *ft*
 - [UK electricity networks under fire for pushing advice costs on to customers](c7406769-833f-49e9-b251-fe95bf221c31.md) · *ft*
 - [Holland & Barrett lenders appoint advisers to oversee debt talks](fca700b7-faa5-4273-85ba-00e7972e7b24.md) · *ft*
 - [Northerners — the places, the people and the roots of Brexit](c6eec3b2-76ff-4c7e-9869-d208a2f4e48f.md) · *ft*
@@ -56,8 +70,10 @@
 - [FT Weekend Quiz: Canary Islands, Nobel Peace Prize and crane fly](962389c5-6f96-4aae-9e9e-a6d3c870d8dd.md) · *ft*
 - [FT Weekend Magazine Crossword Number 591](08bec1cf-ecdd-4354-bbf8-9304d988dbb6.md) · *ft*
 - [Vanessa Nakate: Africa needs climate grants, not loans](363cda02-cdcc-4d26-b625-9b2018b01461.md) · *markets*
+- [G7 urges Opec to boost output to cool oil market](4addbaca-f511-4d83-8a6b-1f768ff49f21.md) · *markets*
 - [China tech stocks: relief rally eases lockdown pain](444443c9-d2fb-4bd4-9fae-4f784e3d32e6.md) · *lex* (technology)
 - [Whirlwind talks led to Broadcom’s $69.1bn capture of VMware](97dc453c-5b22-45bc-92f6-e4d8e2bdfaf0.md) · *technology*
+- [The Lex Newsletter: we should all be (Groucho) Marxists in investment and politics](c83adb17-b3de-42b4-a85a-3054404e346a.md) · *lex*
 - [Grief turns to anger in Uvalde in aftermath of school shooting](7ffef54d-c9a9-4d35-b638-70a76d2dcd88.md) · *ft*
 - [Markets have become a minefield](fb8bebcd-6594-4060-b2bd-dd5e9ba5522f.md) · *markets* (equities)
 - [Aviva’s Amanda Blanc: ‘You prepare for everything. You do not prepare for comments like that’](89bcdf20-20fc-410f-9515-05f2dce2b594.md) · *ft*
@@ -71,10 +87,12 @@
 - [Roger Angell, baseball writer, 1920-2022](bb7a2ac4-dca8-4360-894e-824d32674a33.md) · *ft*
 - [Twitter refuses to remove Silver Lake’s Egon Durban from board](826ae4fc-fe74-4ca7-b5d5-819bafa4e08d.md) · *technology*
 - [CD Projekt: delays have switched shareholders off](a1f22c1c-903a-4524-944b-88b73bb61bb6.md) · *lex* (technology)
+- [EY: a management consultant’s PowerPoint guide to splitting up](b6b8ad9f-438e-47c2-9224-37e386fb1d59.md) · *lex*
 - [A good tale can tempt us to forget the truth about markets](d4b71f7e-8f16-459b-9bf5-b1a7c061d4d9.md) · *markets* (equities)
 - [Contract bridge: defenders battle to overcome declarer’s key ruff in dummy](33d44425-c25c-4176-b34f-f3ecb72919df.md) · *ft*
 - [EU pursues centralised purchase of monkeypox vaccine and antiviral drug](40cd18a6-90b4-454e-a240-61ddf6856cb2.md) · *ft*
 - [Bobby Sparks II review — the funk powers on at Ronnie Scott’s](f1cb9168-e381-4885-9840-96d6674637a7.md) · *ft*
+- [First Middle East Spac lists in Abu Dhabi](b1aa09bd-61b3-4a2d-9fa8-efb2a839100d.md) · *markets*
 - [Yet another crypto “world first”](748444c1-96ce-48d7-82d3-ec7fc6dbd41b.md) · *alphaville* (markets)
 - [‘Heartstopper’ is a cathartic celebration of young queer love](072be0f2-124b-42de-998d-7da978cb9597.md) · *ft*
 - [A day in Stockholm with Acne Studios founder Jonny Johansson](dfcc3079-0563-42fe-b349-34e3db259f02.md) · *ft*
@@ -83,6 +101,7 @@
 - [Texas police admit it was ‘wrong decision’ not to enter classroom sooner](56cf3bc5-495a-4308-89f6-586ef88b8348.md) · *ft*
 - [Directors’ Deals: Gas company director cashes in as value inflates](fef3ba1b-5efa-4db4-a076-6713f207121c.md) · *ft*
 - [There is no such thing as ‘data’](c93725c4-5e34-4b3b-aae8-dd4c241abebd.md) · *technology*
+- [Millions of people ‘marching towards starvation’ as global food crisis worsens](bc0fab32-4edb-4018-9de4-cf330c66f5d8.md) · *ft*
 - [A striking U-turn to alleviate the UK cost of living crisis](05e49e39-a569-4346-88b9-4543ec9efbe1.md) · *ft-view*
 - [Iran seizes two Greek oil tankers in Strait of Hormuz](0bdde91a-21d3-4d97-8879-a79b9bd2b0cf.md) · *markets*
 - [The war on ‘woke capitalism’](e4a818e5-4039-46d9-abe0-b703f33d0f9b.md) · *markets*
@@ -90,6 +109,7 @@
 - [Oxford college hits back at former dean over ‘untrue’ claims in bitter feud](341af67d-50bd-438f-ad2e-4e740be5d44f.md) · *ft*
 - [Rishi Sunak’s North Sea levy prompts call for energy tax overhaul](23aa5d7b-8d1c-498f-8cc8-ae192183b320.md) · *markets*
 - [Brexit tensions risk igniting Northern Ireland’s loyalist tempers](effe6649-f3d9-44bc-8577-f5a89653133f.md) · *ft*
+- [Boris Johnson accused of ‘watering down’ ministerial code](42cbc951-b6f4-4f61-b5ef-d5068bbaad02.md) · *ft*
 - [Letter: The Isle of Wight is more like the 70s than the 50s](f66739e2-b3b8-408b-a223-9c96920e7983.md) · *ft*
 - [Letter: Irritating husbands are further from the truth](70f31e15-1811-467a-a514-30de15cef8b6.md) · *ft*
 - [Identity redraws the landscape of art](7c3da181-b742-4b56-97ca-99e08d4f79d0.md) · *ft*
@@ -103,6 +123,7 @@
 - [Letter: Maybe keep the pork recipe for another edition](8153a6bc-a0e2-4b03-a0c6-2d7719917499.md) · *ft*
 - [Letter: Back to the USSR — in pursuit of a simpler life](11f2e831-131f-47a4-b91e-e8bc144798c4.md) · *ft*
 - [Letter: Health statistics will save lives through better informed care](478e43f2-6e55-4fda-8033-9d95eb0876ab.md) · *ft*
+- [Correction: Roe vs Wade](cb7496a2-e2d5-4da4-9d53-645e4196a3d6.md) · *ft*
 - [Boris Johnson’s conjuring tricks are losing their magic](f3868712-a5a2-4c60-a19c-e86a5a35fc35.md) · *ft*
 - [Eva Mireles, teacher and victim of the latest US classroom massacre](f113735b-02b8-41d2-89e7-fd6c4ad98d5f.md) · *ft*
 - [UN envoy ‘unable to assess’ scale of Xinjiang repression](6ca09f88-ed97-4dbf-b83a-f1ce650de482.md) · *ft*

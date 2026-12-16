@@ -1,6 +1,6 @@
 # 2022-07-04
 
-23 articles · [July 2022](../README.md)
+27 articles · [July 2022](../README.md)
 
 - [Letter: Pension schemes damaged by bond market valuations](ab694d8a-da43-4d2e-9ead-5ff1353cda3d.md) · *ft*
 - [Meet the founders with the boomerang factor](62d23954-cc4c-4f2e-ac84-fcec8b2a60f6.md) · *ft*
@@ -22,6 +22,10 @@
 - [Keir Starmer criticised for ruling out UK return to EU](f91a57d4-fc92-4054-97d8-f5d19e0b606a.md) · *ft*
 - [Vauld vault empties in crypto crisis](4f545a7e-bbc6-491e-af1a-eea7609212c4.md) · *markets* (technology)
 - [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](173ebdaa-591e-41db-b114-351c66976f42.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](1a5df735-9b91-4012-a9e7-3660badd42b9.md) · *ft*
 - [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](3674d938-dd3a-4df7-9c16-214b5f847273.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](59d4aaa7-9b61-4dde-ac74-d672ac51063a.md) · *ft*
+- [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](6a4dd218-7fbf-48a0-98a2-685a4467359a.md) · *ft*
 - [Live news updates from July 5: Johnson on the brink after two top ministers quit, Oil prices tumble on recession fears](84486581-3c29-4ada-a530-bb27f3a8ceea.md) · *ft*
 - [Universities in England to crack down on degrees grade inflation](334bbc66-3ccb-4f6c-986b-a8d46f3801b0.md) · *ft*
+- [Letter: Franz Joseph’s warning applies to Moscow today](c203bd7f-4604-4edc-84d4-bb6736f7a3fe.md) · *ft*

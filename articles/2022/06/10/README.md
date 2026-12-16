@@ -1,47 +1,155 @@
 # 2022-06-10
 
-43 articles · [June 2022](../README.md)
+151 articles · [June 2022](../README.md)
 
+- [Letter: Tech groups offer investors sanctuary in IPO tempest](55f840a6-eaad-4d1a-ba5c-6c4fc7802e8e.md) · *ft*
+- [Letter: Kitten committee for head of state, now that’s an idea](10c5b390-659c-41bc-8692-612ba785b47c.md) · *ft*
+- [January 6 riot was part of ‘attempted coup’ by Donald Trump, committee alleges](0b29440f-df8b-4828-a68c-f72181173399.md) · *ft*
+- [Japan’s edict on escorted tourists throws reopening into confusion](0307cf87-5500-4fd8-80c5-b94e75df6688.md) · *ft*
+- [About that SriLankan Airlines guaranteed bond . . .](024656d1-9f3b-4ba9-a38a-7d2f753cc84b.md) · *alphaville* (markets)
+- [Disney prepares for title defence in $5bn Indian cricket media rights battle](32196d83-db92-4e1e-a636-08ea1e8be8d3.md) · *ft*
+- [The UK’s credit gap will gape in this cost of living crisis](27483443-81d9-40df-ad48-e40204f12379.md) · *markets*
+- [‘Super deductor’ tax break fails to boost UK business investment](74eafecd-5f73-4e9e-a546-26b5c1032780.md) · *ft*
+- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](1da467e4-9f11-4df4-812e-042282656f1e.md) · *ft*
+- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](21014eaa-8ed0-4adf-ad78-040b611d83a1.md) · *ft*
+- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](2b13c177-c7c0-4a46-8fae-becff6e07e72.md) · *ft*
+- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](2c2e15bb-75f8-4662-b6fc-1e41e465a397.md) · *ft*
+- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](4751c9be-a177-46e3-b11d-4a140e8be3fd.md) · *ft*
+- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](48ce52a8-3a22-45b0-8f93-3c4be58b5196.md) · *ft*
+- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](636c905d-693a-49ae-97c0-971b2bd7f3dd.md) · *ft*
 - [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](67d880b5-d9ae-4509-8734-9480a9f329cb.md) · *ft*
 - [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](6c8b1e55-7249-415d-bc18-fa5b57dec0ea.md) · *ft*
+- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](7383e9be-2f86-4c4b-88a1-703a85448b03.md) · *ft*
 - [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](87be79b8-0fe2-4a80-859b-d756254ba4be.md) · *ft*
+- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](8cc2bf74-1c05-46a8-94d0-e28fcdd39aca.md) · *ft*
+- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](9a565c01-d07e-4ce0-8f4c-91c0a229ccae.md) · *ft*
 - [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](a8a3540b-963a-49e5-a18a-f688d3e31e1d.md) · *ft*
 - [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](ae0e230e-09f5-4119-ba09-f2ed8f5cae95.md) · *ft*
 - [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](d221d7a5-7012-4879-801e-598b204cd3b7.md) · *ft*
+- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](d2780528-4e11-41be-9971-da69547eda50.md) · *ft*
 - [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](db6d812f-2e84-4bfb-8bc8-cc57b061f447.md) · *ft*
+- [Live news updates from June 10: US stocks drop in worst week since January, UK watchdog targets Google app store](ed07de97-a9e5-446f-9334-9ddc4bec9d2e.md) · *ft*
 - [Japan to tap vast pension fund in drive to create more start-ups](c8d88d08-ff3c-43f2-af43-e7ea6642d865.md) · *technology*
+- [How to help girls stay in education](3e0c9628-a034-412b-8bfb-7d98f06dc195.md) · *ft*
+- [Martha Freud: ‘The best advice I ever received? ‘Go to bed!’](3ca0803c-cf9c-4bac-991e-f5d7925e6554.md) · *ft*
 - [Letter: Shelley’s dystopian fiction is recognisable today](5bedb49c-4302-459e-8709-e246956b9812.md) · *ft*
 - [Letter: A peace dividend, but not as McNamara envisaged](82656deb-ea09-4628-9f31-e0a9826a6a91.md) · *ft*
+- [ECB to raise interest rates for first time since 2011](1e156bb5-6a0f-43be-aa4b-89b016218610.md) · *ft*
+- [ETFs play leading role as investment platforms slash costs](d9eec772-cbf2-47a5-a303-39bedb551c7a.md) · *markets*
+- [Oil and gas back in vogue for retail investors](3488236e-ff3b-47ad-9482-296c2f64a1f1.md) · *markets*
+- [The billion-pound battle over prestigious Claridge’s of London](059ba2c1-d911-4995-acb4-1a758d78e715.md) · *ft*
+- [Learning how to think well involves hearts as well as minds](7570657a-a633-40eb-844a-f85b16cc9bbe.md) · *ft*
+- [Ukraine and allies must target Russian assets, says Zelenskyy adviser](b154cbc6-bc85-4274-9391-afa2cb23cc36.md) · *ft*
+- [The Fiat dynasty’s Ginevra Elkann on why her artworks are always in motion](490b6812-80dd-49e1-b1dc-3e5090c02dee.md) · *ft*
+- [ECB doves disheartened by plans to hasten pace of rate rises](db40b88e-950a-4b28-839a-2b7cf1bfacd4.md) · *markets*
+- [Artist Tatiana Trouvé makes monuments from memories](b815ebb0-21a7-4c76-8d97-f536407caf01.md) · *ft*
+- [Sleepless in Singapore: the challenges facing Hong Kong expats](4166e6ec-03ac-44f8-9937-ec7824e21c6e.md) · *ft*
 - [Bloom or bust: what James Joyce can teach us about economics](0cb3929c-e165-4bbf-8f23-b8b3cf68e0b5.md) · *ft*
+- [Erdoğan talks Türkiye in bid to end jokes over country’s name](741254f5-d805-4691-a6a2-4e709a4e7ee8.md) · *ft*
+- [Preventing another Covid-19: Ugandan lab leads hunt for zoonotic diseases](5a09992d-aa18-4092-b8de-bb1f3bbc3ccc.md) · *ft*
 - [ECB to raise interest rates for first time since 2011](258d1804-895c-4a3b-be3a-841240fb6eb1.md) · *ft*
+- [Regulate stablecoins. Please!](981c380f-bb1c-45bd-8d0d-a95b15d96a00.md) · *markets*
 - [Investors bet against pound over ‘dire’ threat of stagflation](0f4dc49f-070e-455b-b441-cbfd395fe4d7.md) · *markets*
+- [Art Basel welcomes newcomers as art-world power shifts](61b55e0d-d9fd-4bf6-9c4b-494a27bf0d86.md) · *ft*
+- [US gas heartland woos foreign buyers as Europe’s energy crisis deepens](08af2fc4-2fcc-4f0a-b817-b611ce4fffdd.md) · *markets*
+- [Former Nato chief calls for economic version of Article 5 defence pledge](1831d0f6-8ce0-47e2-9730-e73c0afe6e73.md) · *ft*
+- [Artist Leonardo Drew’s explosive sculptures draw order from chaos](d91767ea-9dff-48fe-a185-ed5ddef34b12.md) · *ft*
+- [A tangle of cables is the price for Apple’s innovation](f09b4848-b20e-4090-8fca-19f95e3ef9d5.md) · *technology*
 - [Liste art fair is driving towards the digital](7962f353-cf90-4a78-8a5c-c9874281b661.md) · *ft*
+- [‘Delectable Foods’: this 13th-century cookbook reveals a world of delicious recipes](4f902bf3-49c4-4227-bac4-d590c5a03516.md) · *ft*
+- [Hauser & Wirth puts education alongside exhibition](2adea157-2d91-4430-b669-a54574b3da8e.md) · *ft*
+- [Liz Cheney: a Republican profile in courage after the Capitol attack](978cc5d6-bf7f-4318-b175-6efc2fd5f23d.md) · *ft*
 - [How bad is Big Tech’s hiring freeze?](a4aade28-566f-4b29-bf9e-664d3dbb835f.md) · *technology*
 - [Shanghai reimposes lockdowns after detecting 11 Covid cases](ebdbc1cf-5cfd-42ac-a4fa-1e928eb702ff.md) · *ft*
+- [Why countries are at odds over Ukraine’s EU candidate status](ceb2fcda-207e-49be-963d-b2ac54ae155b.md) · *technology*
+- [The yen as finance and as politics](86ef76c4-136f-4cfb-8a04-3314975b67b1.md) · *unhedged* (markets)
+- [Cimarrón: La Recia — Colombian joropo music with a feminist twist](8a094fbc-07f8-4584-b90c-31cd1d5e908d.md) · *ft*
 - [Julius Rodriguez: Let Sound Tell All — a wide-ranging debut](ccf4125c-a16a-4f87-b05c-4a6928b5f221.md) · *ft*
+- [Moonchild Sanelly reaches for international stardom with Phases](6dca3ed9-fd7f-4311-85ed-79b3695527d0.md) · *ft*
+- [Steve Reich and Gerhard Richter’s decade-long project becomes an album](93a69be4-c953-414e-91a8-d3de974ad1d9.md) · *ft*
+- [Further reading](2aaf8d54-49f9-49c5-91a1-1844212454e6.md) · *alphaville*
+- [GlaxoSmithKline hopes for boost from respiratory virus jab](1c2ede66-dce3-4076-9ede-95d7c8f97f78.md) · *ft*
+- [Trafigura posts record half-year profit as commodities volatility intensifies](6a219385-3c0c-49be-a9b6-4eca4a7ab286.md) · *markets*
+- [Hyundai and Posco’s operations hit by intensifying South Korea trucker strike](dc737942-1136-452c-a5db-b941be1b437d.md) · *ft*
 - [Bank of England highlights UK bank shortcomings in plans to fail ‘safely’](90dac79a-0e65-4739-bac0-1d81e45ff352.md) · *ft*
+- [US stocks drop in worst week since January as inflation accelerates](5c6ffa3f-fc87-4fe5-b620-e6847affe782.md) · *markets* (equities)
+- [A summer in Newport, the last bastion of America’s gilded age](354cb1bc-829f-419c-91f4-318f6e030348.md) · *ft*
+- [Louise Giovanelli: the painter mixing the Old Masters with Mariah Carey](a0bfd459-e1f3-4940-8ec6-93546ccb7047.md) · *ft*
+- [A full-blown trade war with the EU is unlikely, but Britain already suffers bitter side-effects](1c6b6a2d-bb0c-4886-9061-a6a6e9aec8c8.md) · *ft*
 - [Which blonde will work for you?](b9f80205-ffb1-4a44-a76a-214b5e30fbc9.md) · *ft*
 - [The new absinthe drinkers...](2df4d3ff-962a-40a0-8a69-b025c47101c5.md) · *ft*
+- [Ukrainian novelist Andrey Kurkov: tales of Transcarpathia](73396ca4-7438-4df6-b18e-258ea7dd9279.md) · *ft*
 - [US inflation resumes rapid rise by accelerating in May](91b9c081-08dd-4426-90f6-f6fffb68dcec.md) · *ft*
 - [Military briefing: Russia’s barrage hits Ukrainian morale in the Donbas](506dad4d-6f8e-4952-aa11-32b139d326be.md) · *ft*
 - [15 velvet buys for smooth operators](c4c283a2-5611-4e84-91e9-a081041a3ec8.md) · *ft*
 - [Hot property: five homes for sale on Mexico’s Pacific coast](c75fe6c7-8428-4d8f-af93-e0caadb0f1fe.md) · *ft*
+- [‘I cannot wait to see bison roaming through Kent woodland’](a3c79baf-5c6d-4eac-8e47-68a3f9e05a5c.md) · *ft*
+- [The home in 50 objects from around the world #33: the gypsy table](14292b54-59b3-4074-b063-84a84ec42e49.md) · *ft*
+- [Standing Heavy by GauZ’ — observations of a black security guard](907c6c62-ff18-421e-8f2b-bfda95445193.md) · *ft*
 - [The last Prius to freedom, or why advance planning is my key to happiness](7c122403-4fd1-460d-8656-259df745c1c8.md) · *ft*
+- [All the Lovers in the Night — a piercing study of female loneliness](0fe73d6f-e433-4be3-89b8-6f79c3b37391.md) · *ft*
+- [Italian and Greek borrowing costs jump on eurozone rate fears](1a699b10-7ed4-40b4-b0f3-1eb716e1f8d2.md) · *markets*
+- [Turkey promises new bond plan as lira weakness deepens](0a5c6ec8-c3c1-47cf-8b9e-f20de787b408.md) · *markets*
+- [How TV sci-fi The Lazarus Project gives Armageddon an ‘undo’ option](9755e287-90a9-4b29-aaf2-1485d5fb872f.md) · *ft*
+- [The new ESG risks for sovereign bonds](9b9cc5ea-3a7d-4b32-8bda-084c6b6a40f4.md) · *markets*
 - [FT Weekend Quiz solutions](fe4b2838-2879-4846-b12e-29a06fa11c8a.md) · *ft*
+- [Joe Biden’s endless dog days](294edf56-c3b0-4916-b179-571b7942beec.md) · *technology*
+- [FT Weekend Quiz: National Association for Mental Health, Little Rissington and Bonnie Tyler](4b18f5ff-a60b-49f4-bef4-20868028192c.md) · *ft*
+- [FT Weekend Magazine Crossword Number 593](762fb352-3f43-461a-b586-f72ce70548e5.md) · *ft*
+- [Literature for a Changing Planet — can storytelling save our climate?](5a9429b2-1c33-4c57-9c84-20d4f36eea30.md) · *ft*
+- [Heidegger and Bart Simpson do crypto](63183740-07c3-4e63-af02-7316e99e13f4.md) · *alphaville* (markets)
+- [Japanese finance officials make rare statement on yen’s decline](74eb396d-8fe5-449c-957c-5991edaf2647.md) · *markets*
 - [The Lex Newsletter: chaotic drift at Credit Suisse — and in world affairs](7c99a34c-039d-46f9-8d59-306de3acdbd8.md) · *lex*
+- [Top investor calls for Gold Fields to scrap $5.3bn Yamana deal](d6b1a319-3de4-4773-92f0-58504c8e9871.md) · *markets*
 - [The Rolling Stones at Anfield, Liverpool: review — a punchy and highly entertaining show](666d8aca-75d2-4229-a192-85ccfdc6cdbe.md) · *ft*
+- [Apple and Google face UK probe over mobile browser dominance](c30c260e-e2ba-4a91-b969-7c42a7fedf00.md) · *technology*
+- [Boris Johnson’s plan to cut civil service risks ‘adverse impacts’, memo says](f01eac26-b9e0-42fd-b9f8-615302759b2e.md) · *ft*
+- [Public satisfaction with Bank of England falls to lowest on record](dde04841-1acf-4af8-877e-858469535ad1.md) · *ft*
 - [UK housing market: few will gain from benefits-to-bricks plan](e619d613-6d4a-4bfb-8d97-1e544362ec96.md) · *lex*
+- [New technologies need political help to become the Model Ts of tomorrow](64ab152b-f5a1-4b33-a6c3-bbd94e42d0ea.md) · *technology*
+- [European Space Agency offers UK alternative to EU’s Copernicus project](55f3b5d3-e0f4-438b-ba2b-37ddf558681d.md) · *ft*
 - [Tidjane Thiam’s Spac replaces Pimco with ‘better fit’ Edward Zeng](37a4249c-c512-42a7-bdcf-4417d455477d.md) · *markets*
+- [Jeremy Hunt, the Conservative party’s would-be head boy](4e4c9cfb-6088-4ae0-9e3c-6854140c68e7.md) · *ft*
+- [Eni/Plenitude: more gas than greenery in Italy’s eco-float](593cf77c-07fe-47f1-a86c-06568ea61c34.md) · *lex*
+- [US court orders Terraform Labs’ chief to comply with SEC subpoenas](2f3b79d6-4709-4eb2-8d68-4b6b0616426c.md) · *markets* (technology)
+- [Delays, shortages and strikes: can the aviation industry get airborne by summer?](8bdb785a-4770-416c-b453-dbfcb1c21d68.md) · *ft*
+- [Pakistan unveils budget aimed to woo IMF and fend off Imran Khan](ed40246f-f772-43a1-b44b-ce60ce0c35b3.md) · *ft*
 - [Choice of Chelsea: the best bedding bets for summer](f37fc1e8-258c-460f-9d00-a12dac920bcc.md) · *ft*
+- [US to end Covid testing requirement for international air travellers](19cb88cd-2f08-47a7-94fd-ff9e39498f91.md) · *ft*
+- [Climate graphic of the week: War and climate put 49mn people at risk of famine](fd64c53f-6a00-4df2-bb73-3a9a9be58661.md) · *markets*
+- [Octopus submits last-minute bid for electricity supplier Bulb](5737fc92-4772-451b-a555-7d227f9e9872.md) · *ft*
+- [‘Historically unprecedented’ January 6 hearing damning for Trump](e226c347-9d2e-4f67-b3a7-efef401ee7c7.md) · *ft*
+- [Policymakers struggle to contain surging inflation](c384795c-4403-427e-b5ee-b1a595dc5669.md) · *ft*
 - [Disney: something rotten in the House of Mouse](d223505d-efd9-4108-8d17-bc5f4a253bd6.md) · *lex*
+- [Don’t raise more hurdles to university entrance](9b189704-2b4e-43ed-a07c-4561cf13594c.md) · *ft*
+- [The human and economic cost of China’s zero-Covid strategy is mounting](564be705-2de0-4837-acc6-fe87c3e61aec.md) · *ft*
 - [US business should battle for soul of the Republican party](630378ff-5a48-4c2c-9f61-8f3fb7b2e418.md) · *ft-view*
 - [UK minister describes Birmingham and Blackpool as ‘godawful’](3cadfd59-06ad-4579-afc7-1cf6604c6b9e.md) · *ft*
+- [Space on the outer limits of finance](e0ade1b5-4c6f-4341-b658-6259fb6ff79e.md) · *technology*
+- [Ministers poised to reject key proposals from food strategy review](15a1648d-2c1c-490f-8357-56cb89185567.md) · *ft*
+- [LME boss may need all his mettle to survive as investors launch law suits](292273f5-416b-4413-af6a-dfe062924801.md) · *markets*
+- [Harrowing plight of Britain’s prepayment energy users left sitting in the dark](1cbab4d8-2b64-493f-afca-c688d9d7fc00.md) · *ft*
+- [Equity hedge funds suffer historic declines in first 5 months of 2022](a59c1e47-130c-4cf6-aea3-ff83cd80762d.md) · *markets* (equities)
 - [Letter: Reports of the death of privacy are exaggerated](27fbabb0-434f-41e9-a223-4f8e268df507.md) · *gillian-tett*
+- [Letter: Big data redefines what it means to be ‘built on sand’](3278aec8-2578-4887-a059-454817b6425c.md) · *ft*
 - [Letter: Spain’s aristocrats come fresh, frozen and canned](32a190d7-c447-4d53-89aa-8171c0969e31.md) · *ft*
+- [Letter: Front gardens fight back in battle over climate change](999cd2b3-9d1a-48bc-9945-7c8438e970ee.md) · *ft*
+- [Letter: Be a corporate citizen or get hit where it hurts](fb8f90f2-d1fb-4468-a656-430cc10657f2.md) · *gillian-tett*
+- [Letter: The relative merits of Monaco property tax](1f5dca8c-264b-4bd8-8fa8-d105fbb7a628.md) · *ft*
+- [Letter: Pilgrimage parallels in Norfolk and the Vendée](3576afdb-06fc-44ce-99b4-4beec0dd14b7.md) · *ft*
+- [Letter: The Sex Pistols were certainly no vegan picnic](a4fbe945-0c1c-430f-9d66-251f6c1d9e04.md) · *ft*
 - [Letter: Architects ought to think twice about using concrete](33c3e8d0-8090-4a31-91f1-adafbc419a38.md) · *ft*
+- [Correction: Stonehenge](c0a20245-1dad-4fe8-b67f-3c6c80fa7a76.md) · *ft*
+- [Letter: A trumpeter’s tip for a conceptual artist](2a115b70-77bd-4724-838d-e46a6b02353a.md) · *ft*
 - [Letter: Why constitutional monarchy is a construct of genius](3251a3fe-453c-43d9-952c-cba7cf77aa45.md) · *ft*
 - [The metrics for attaining adulthood are ever-shifting](128ef48d-d0b2-4771-aab0-7729db2d8b32.md) · *ft*
+- [Culture of ‘blatant’ racism in Mayfair casinos alleged by staff](7ce72602-c185-4a68-a182-81bc5bb35942.md) · *ft*
 - [Britain is ill-served by the politics of drift](bd52bf7c-da10-4439-ba15-07a4f12dd35d.md) · *ft*
+- [The one promise that Brexiters kept](d3472b3a-9d31-40ab-8cf4-0b957f071a8d.md) · *ft*
+- [The Maverick genius of Tom Cruise](e7d8c424-a998-4493-8412-c3fa5cea06b8.md) · *ft*
+- [Small acts that sustain us](2c4f6e26-bceb-4084-850c-737967a1d184.md) · *ft*
 - [AC Milan’s new owners bet they can top miracle season](15c9f437-8eb9-4d83-85ec-af36079243b8.md) · *ft*
 - [FT Crossword: Number 17,118](65971f6b-8e82-4085-8e14-fead5313224a.md) · *ft*
+- [FT Crossword: Polymath number 1182](a4f21c39-2965-4fa0-9eac-cfebc8d54fd6.md) · *ft*
+- [SEC investigating Goldman Sachs for ESG claims](5812ab1f-c2d4-4681-a6be-45f0befd92df.md) · *markets*
 - [Tesla proposes three-to-one stock split](8e9c8251-e0db-4499-ada8-c24b63c0599a.md) · *markets* (equities)

@@ -1,43 +1,74 @@
 # 2022-06-05
 
-39 articles · [June 2022](../README.md)
+70 articles · [June 2022](../README.md)
 
+- [China’s international school sector threatened by Covid and crackdown](2ae60e40-2c95-47ad-9c97-47ef643fad80.md) · *ft*
+- [Cassandra Ellis sets the tone](f6c9961c-9795-4c07-a2fd-7fb152d97a5e.md) · *ft*
+- [Crunch time for Boris Johnson: ‘He is really lucky to be in a job’](5441a751-6e27-4756-9a93-23d2615d9a99.md) · *ft*
+- [The perils of overlooking women of a certain age](7960931c-6661-44fd-a0f8-a6624cdce299.md) · *ft*
+- [Hedge funds scoop big returns from global interest-rate shake-up](7e87f983-2b96-4363-84b6-04cccfc97033.md) · *markets*
 - [Ukraine’s ‘lost’ oligarchs: from political power to wartime crowdfunders](1fd54343-ec7d-405e-a24f-78e4ba6446f6.md) · *ft*
 - [Apple looks to its first headset for next breakthrough product](c2363987-d78f-4bb7-9190-8b7f268058af.md) · *technology*
+- [Russian litigants left struggling to find lawyers for court actions](fd2707b4-f8bb-4b67-95ed-45872884a124.md) · *ft*
+- [Behind the Money: Tether’s path to the spotlight](980b4717-295f-45d0-9674-297e7024d034.md) · *ft*
+- [Australia accuses China of intercepting surveillance plane](d213b640-5f82-4d06-8f56-8597ac26560d.md) · *ft*
 - [US demographics: pandemic has left Americans bored with the seaboard](1cb1d40a-06ef-4676-962a-72422defd2ef.md) · *lex*
 - [Has US inflation peaked?](fa54afe5-5959-4b57-a40d-bd2102a8c106.md) · *markets*
 - [Tina Brown and Simon Schama on the royal family](7bfcca47-1a42-4545-b9e6-2e7c60037919.md) · *ft*
 - [The snacks putting the fun back in food](cf6e290b-a562-4179-a906-a239560cecdb.md) · *ft*
 - [Greece is the word for summer holidays](81be459f-baf1-45ca-8c5b-e3aa5078d4ad.md) · *ft*
 - [Rumours that Xi Jinping is losing his grip on power are greatly exaggerated](5e14bfb2-f0a9-4259-9d4c-a1b0ff607560.md) · *ft*
+- [‘The people are heroic’: Ukrainian fights for her homeland in Congress](a3ca9de9-c360-4e9e-89d2-83b116d90fcd.md) · *ft*
+- [US sparks bickering over guest list to Summit of Americas](afd67e97-485c-4ac3-881b-73e8fce07bf1.md) · *ft*
+- [Ukraine hits back at Macron’s warning against ‘humiliating’ Putin](ebc3717e-65cc-43da-87fa-f67f37baf3b7.md) · *ft*
 - [US Treasury takes aim at World Bank over climate change inaction](57963fee-ad5c-47af-a125-79db9cba06fd.md) · *ft*
 - [AstraZeneca-Daiichi drug sharply raises breast cancer survival rate, trial shows](9a9a3650-4e5b-4dcb-aeb7-1aa8533fd6d5.md) · *ft*
+- [Europe risks measles outbreak as children miss out on jabs, expert warns](90229906-bb04-495d-af06-497d6747d5a8.md) · *ft*
 - [Ryanair forces South African customers to prove ID with Afrikaans test](fe10ea74-f139-4e10-b02a-2fa0852dc122.md) · *ft*
 - [Gentrification unsettles a city of subcultures](68f5e5b1-402e-47fc-a7c5-f209cd6b2976.md) · *ft*
 - [Finland’s spy chief surprised at lack of Russian reprisals over Nato bid](a7a6a109-acec-47e5-ad20-0cee0d12c2c0.md) · *ft*
+- [Boris Johnson’s allies concede Tory rebels close to triggering no-confidence vote](c7480de9-323a-410b-889b-dd24bbee593d.md) · *ft*
 - [Russian asset seizures must follow the law](30d3a780-633e-4b06-b9bc-ed3fc608ff98.md) · *ft-view*
+- [Forgiveness is key to ending the ‘shame industrial complex’](6e4bc92e-63cb-435c-b96a-460dd10e5168.md) · *ft*
+- [Value of US and European IPOs tumbles 90% this year](bc96ce22-8065-4be7-b577-5ba9ba225568.md) · *markets* (equities)
 - [Demand ‘falls off cliff’ for CFA financial analyst qualification](63a90910-b5d1-42a6-b189-05e051b08adf.md) · *ft*
 - [The fast and the furious in a week of contrasting events](e7810cad-cb83-4a24-9ed8-7db760f3c1f6.md) · *martin-wolf*
 - [Ministers under fire for ‘last minute’ attempt to bolster Britain’s winter energy supplies](cb4988ee-3e67-498d-9fa8-1c6c1688bdce.md) · *markets*
 - [Windfall tax on UK electricity generators would curb investment, Labour warns](957c91d9-cda4-4268-8376-5912b185b50a.md) · *ft*
 - [FirstFT: Hedge fund Elliott sues London Metal Exchange](4d2c9815-2b82-4719-a432-deaa56194d9e.md) · *ft*
 - [From somebody to nobody: TSMC faces uphill battle in US talent war](a369987e-1113-45ed-98b1-3dbf01f457ec.md) · *technology*
+- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](07a3336d-2c3d-445e-adda-09dabd33b40e.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](0a592925-4ea5-4f66-8fa0-9bcf2fbffbd7.md) · *ft*
+- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](0bd38118-fe50-4ab1-b07e-2f29a0541f34.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](1348a6d7-3f17-494c-b27f-0209330d3074.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](2213d9ab-b202-431b-85c8-d194ad250278.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](32a48d9f-2f1b-4ed3-a4c5-dfcd2d861919.md) · *ft*
+- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](3ddeb282-374d-45c3-bcf6-acfa533fff6b.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](46dce040-2328-42a0-846c-65400897d83b.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](4d5256f9-0f27-4b0d-9623-2303439e2762.md) · *ft*
+- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](4f948d1f-2a51-4711-9f36-8aaea5e0d0d6.md) · *ft*
+- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](51cfc9e2-114d-4b2e-9565-ef4a53375eaf.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](526dbe9c-35e6-4079-8423-9a1128c9f705.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](6b1d5372-36bf-42c2-ac79-4d5d89bcdafc.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](6f1eb9dd-28b6-4093-a858-ae902c79e9e5.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](715340a8-fbe2-47fa-a282-7efd2033ba20.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](86a46eee-61b7-45d5-bd61-fd1a24d54bb7.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](94f71f9b-3ada-49f8-a953-548f5e98db22.md) · *ft*
+- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](ad941fa0-58fd-4ba0-80d8-5644b08524b3.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](afc856e9-ad9b-42eb-a35b-fb4be86d05fc.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](b2c04ac1-5dba-4638-beb3-c0055ca86ea3.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](b59be929-765c-4164-8fc1-bb44629e01d9.md) · *ft*
+- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](bcdb5c7b-11e3-449e-bc5c-31cd7162f6a2.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](c3857136-ae95-4419-9c60-b07a7d87c403.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](c59bf516-4d67-48c2-97f5-d6970c32be5a.md) · *ft*
 - [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](d17b50ac-68d8-4c43-8b46-af4a3499010c.md) · *ft*
+- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](d2e5cff9-05e2-4058-b76f-2a79d0975dd0.md) · *ft*
+- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](d386baf4-383e-4314-9813-cedbeb69fc08.md) · *ft*
+- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](dddcf8fd-50fc-40a0-a129-af64798d10aa.md) · *ft*
+- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](e5248d16-6301-49dc-ba5d-de4cb305f1c0.md) · *ft*
+- [Live news updates from June 6: Boris Johnson survives confidence vote, Zelensky meets troops in Donbas](f220ea24-28e8-429a-b187-a5032c7283b2.md) · *ft*
+- [FT Crossword: Number 17,113](cbed5414-500c-4da5-9fff-509e1349ca7d.md) · *ft*
 - [UK companies trial four-day working week with same pay](c514b446-7316-449f-9f2b-317721b10141.md) · *ft*
+- [Letter: Cape Verde is biodiversity template for West Africa](f3f77f22-e373-451f-b5c2-7008114bd05b.md) · *ft*
+- [Letter: ‘Nudge, don’t nag’ should be the new office mantra](cc428e3c-7a4d-44f2-b4d2-d421e91d4030.md) · *ft*
+- [Letter: Plans for green energy that preserve our heritage](0a15e0ed-8d13-40ce-97a5-7b3b267fac24.md) · *ft*

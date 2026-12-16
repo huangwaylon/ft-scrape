@@ -1,24 +1,109 @@
 # 2022-06-14
 
-20 articles · [June 2022](../README.md)
+105 articles · [June 2022](../README.md)
 
+- [Australia’s quest to become a republic](60624963-d2dd-4555-91ca-fcad77bed8ea.md) · *ft*
+- [Hardline pro-Brexit Tory MPs return to vanguard of party politics](f04ea90f-7357-4dd7-ba26-b91ca82f3006.md) · *ft*
+- [Business hopes for UK government action are at rock bottom](b8152068-c902-4132-a3e2-03fe970d5eae.md) · *ft*
+- [US government debt falls on expectations of sharper rate rises](a60fc244-9868-473c-b1e9-4c6319a5da82.md) · *markets* (equities)
 - [Starling snaps up £500mn mortgage book in shift from Covid loans](076f95e7-d1d5-417b-a315-674cd8426a61.md) · *markets*
+- [Christopher Pissarides: ‘Debt and inflation could see us lose control’](86aba26c-f4ed-4e8b-90cc-8b6b9030955b.md) · *technology*
+- [Farewell to the servant economy](8fcb5279-5494-4006-ba2c-287de27c1fab.md) · *ft*
+- [The failed takeover that blew up a missile company](e07211ca-b280-401e-9d00-2cbc7b009ba0.md) · *ft*
+- [Investors overcharged in securities lending deals, says EU watchdog](5628fa7e-986d-4174-b131-9b751fc974ba.md) · *markets*
+- [Should I be my brother’s executor?](991eac39-a8ec-418d-9e6f-89dadacf318b.md) · *ft*
+- [A dazzling London performance from guitarist Pat Metheny’s trio](89fd4660-119e-48a2-ab78-a77da6aba853.md) · *ft*
+- [Bad news bears (market)](e735c5df-c3d6-4f11-8ca0-a5e29ae7c777.md) · *ft*
+- [BioNTech’s second act: can it transform the fight against cancer?](12ef99d4-063a-4a45-ae4d-e8115a9c3bb1.md) · *ft*
+- [German beer drinkers face higher prices at the bottom of the glass](60cf8b46-66f2-46c6-8a38-43546f850016.md) · *ft*
+- [Military briefing: which weapons has Ukraine received and how many more does it need?](3fab0893-cd5e-46b6-9bfe-6b0aff4fcb48.md) · *technology*
+- [The return of the workers’ economy](bcf3d56c-16b3-4c36-acd8-b08cd0337202.md) · *markets* (equities)
+- [Dad, mum or the internet: who taught you the most about money?](2875c5c5-e20d-4fa6-a28b-29768c46979f.md) · *ft*
+- [The peculiar economics of autonomous cabs](e07076a6-77cb-4d5e-a0e2-6cab63e1df1b.md) · *alphaville* (technology)
+- [EU seeks to convince Poland to unblock corporate taxation deal](b5e6f3fc-2d52-44af-b3b6-bb056389037e.md) · *ft*
+- [Recession, inflation or both?](922112fb-d802-448d-a017-1ad2e59c1217.md) · *unhedged* (markets)
+- [Hong Kong fund managers plead with officials to reopen border](590b2793-340f-43fc-81a7-f0b8a10b59c2.md) · *ft*
+- [Pentagon bankrolls rare earths plant as US plays catch-up to China](5a974ea5-c863-406f-bab1-3cc6fe8d6ad2.md) · *markets*
+- [UK labour market remains hot despite stalling economy](812f3177-2d4d-47df-9c8a-919681f56946.md) · *ft*
+- [UK demand for new homes outstrips supply despite economic outlook](6f083c6b-9d4c-4804-bd89-85b1f2648bb7.md) · *ft*
 - [Contract bridge: lazy defence permits un-makeable game to succeed](bcdbc2ee-8fc8-4b63-8660-279f36758143.md) · *ft*
+- [Money Clinic podcast: What did your dad teach you about money?](96f337fa-2db6-45f3-9f79-3a94cba1f91f.md) · *ft*
+- [Are quantitative tightening fears overblown?](c3bad291-1d8c-4cba-a71e-8850fe4f6c2b.md) · *alphaville*
+- [A view from the driving seat in the Rallye des Princesses](ad4a4e83-dc0d-475b-81c5-6e8dddbc85a7.md) · *ft*
+- [Europe’s illegal drug market rebounds after Covid disruptions](dadbb8b3-c09e-4f12-bcf1-122444332daf.md) · *ft*
+- [Credit Suisse banker removed from role for unauthorised messages to clients](0caa0690-1020-40b8-83bf-1db27afe9ed6.md) · *markets*
 - [This War of Mine — the game that asks you not to kill but to care](e2793d34-6c08-4d93-b3c9-61393787cecc.md) · *ft*
+- [Net zero gets ever more distant](af497b13-d961-4cbd-bdcf-5fd1f71084f3.md) · *ft*
+- [Idemitsu/Eneos: hydrogen reinvention requires leap of faith](730bedf2-0bae-4a97-8bbc-dd588f5c9958.md) · *markets* (lex)
+- [Ashtead benefits as supply constraints boost rental market](f2f748c7-bd8d-46a6-ba75-bdc37f99371c.md) · *ft*
+- [‘She can’t be stopped!’ — 40 years of Madonna](5fdc8177-db34-4283-9e9c-257fff7c955c.md) · *ft*
+- [Transcript: Interview with ESA astronaut Samantha Cristoforetti from space](a4326e3d-2353-49fb-91e7-523ed3df51cf.md) · *ft*
+- [Joe Biden to visit Saudi Arabia and Israel during Middle East trip](53fd02c5-4392-4347-9c9c-97596dfc8d4d.md) · *ft*
+- [Elegy for Electric Last Mile](da062af5-f705-4de9-bb4c-0c0062f268fc.md) · *alphaville*
+- [JPMorgan Chase defeats Nigeria in $1.7bn High Court case](bacec1b0-3bb9-43ba-8e1e-ef5f4ad14e28.md) · *markets*
+- [Joe Biden is right to go to Saudi Arabia](3542e4ce-47e9-4080-8543-40b435009392.md) · *ft*
+- [Liz Truss calls on DUP to ‘get on with it’ and resolve Northern Ireland political impasse](c5c27d4e-538e-469c-a802-e502d8d045c3.md) · *ft*
+- [Agent Twister — John Stonehouse and Britain’s forgotten spy scandal](91dd1e71-63ec-4a2d-9129-480aac211669.md) · *ft*
+- [UK plan to deport asylum seekers to Rwanda grounded by legal challenges](dcb49b4f-1e9e-4b43-9560-022b2566f923.md) · *ft*
+- [ITV goes back to nature to tap into demand from streamers](3bcbc1bd-a025-4d66-a56f-82229be6e9ae.md) · *ft*
+- [Germany plans to base extra Nato troops at home rather than Lithuania](769ff234-ea57-4596-826c-5e66693effe2.md) · *ft*
+- [JGBs/BlueBay: inflation may help short sellers slay the widow maker](f9b1de35-3ccd-4d8b-91a7-8c73445fec5c.md) · *markets* (lex)
+- [Neil Woodford: law firms push to join forces in compensation case](a2165b92-fc91-4981-b937-f24fc0fb2c6f.md) · *markets*
+- [What were your favourite books of 2022 so far?](3c0cb684-532d-40f5-94b6-a257e9a50069.md) · *ft*
+- [Atos: from roll-up to blow-up as IT group gropes for reboot switch](312e6261-5dd6-4032-a872-2745de390fc8.md) · *lex*
+- [Nicola Sturgeon fires starting gun on new Scottish independence push](e87a6d82-22c0-4ee7-a94c-79ad1936ba44.md) · *ft*
+- [Barbados PM: Climate change requires a new financial architecture for us all](36fa2acc-9178-4f81-81a5-a1cc0a726989.md) · *ft*
+- [Policy errors of the 1970s echo in our times](d5d68068-d3d7-4948-a13d-b36e8c2b8339.md) · *martin-wolf*
+- [What were all those 6,200 Coinbasers doing anyway?](ff3f8427-246b-4d47-a68c-c1234dc31d0e.md) · *alphaville* (markets, technology)
+- [Ashtead/construction: procyclical groups must build up protections](b7ea0b67-8be1-45c1-a76c-3b1fde0d2ecc.md) · *lex*
+- [Boris Johnson’s Northern Ireland plan: dubious and counter-productive](5d14ca6b-f6e1-4d2c-9418-99bea99894f9.md) · *ft-view*
+- [EU looks to Israel as it battles Russian energy ‘blackmail’](225cd02e-0764-4295-a1ed-f209c6c3fc09.md) · *markets*
+- [UK orders airlines to make sure all summer flights go ahead as advertised](8b6e21a0-458e-46ae-b9d2-688d43cf24c4.md) · *ft*
+- [Moscow issues sanctions against UK journalists and defence officials](d0bd034b-ab3c-415f-8d22-6ceb315581cd.md) · *ft*
+- [Double blow to Europe’s gas supplies sparks price surge](8e0c4aa6-07a9-4217-961f-a1ff644d59d6.md) · *markets*
+- [Big Tech to toe Europe’s line on fake news](55bd223c-bf2a-4e4f-b670-cb2ed6bb3f5b.md) · *technology*
+- [Prologis/Duke: warehouse deal flies against recession fears](9f285e27-02b0-43cd-aca2-359e969f6b8d.md) · *lex*
+- [Boris Johnson hires former Just Eat executive who in January urged PM to quit](99107e9c-cffd-4800-8b60-6443db71e913.md) · *ft*
+- [Apple scores deal for Major League Soccer streaming rights worth $2.5bn](808efcd4-6ef3-4dde-84dd-c4a365d3614f.md) · *technology*
+- [FirstFT: Crypto exchanges slash jobs amid market turmoil](e9faee58-0ce8-4503-8924-664d732db293.md) · *martin-wolf*
+- [How the pandemic has changed what we wear to work](be989096-6fb0-45c2-b873-f4d2d77a13f7.md) · *ft*
+- [US defence group L3Harris in talks to buy NSO Group’s Pegasus spyware](371b4adf-39f4-4c72-bee7-bf440f252b5a.md) · *technology*
+- [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](08a0a9c6-f3d4-4878-889f-7741a96d68a1.md) · *ft*
 - [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](0d383124-ed2a-4168-b2fb-abac0d80e81d.md) · *ft*
+- [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](0dd9a66d-8fd0-4a37-9bfd-4df838476fec.md) · *ft*
 - [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](1b32f96e-7f51-4123-991c-14a42977e11b.md) · *ft*
+- [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](2099817f-829b-4d43-80a4-8bd3c3bb76e6.md) · *ft*
+- [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](2adf93c8-c763-4a1e-8d44-ed1b0bfb23fa.md) · *ft*
+- [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](347a14c2-1726-4e68-aa6b-6c19f8b02210.md) · *ft*
 - [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](37098860-1b56-4d2a-8237-7d8452bc588e.md) · *ft*
+- [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](3c2721d0-133e-4dad-9aaf-6b525d1bf906.md) · *ft*
+- [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](3dc4958c-ab51-4c77-af83-a182bf9c7bbb.md) · *ft*
 - [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](4526b14d-b67c-4fd9-a196-274fc91112fa.md) · *ft*
 - [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](4c1949fc-5ea1-480e-8565-2a4152f54155.md) · *ft*
 - [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](4c68e444-c4d8-4096-a2a1-4c02b719fe8e.md) · *ft*
+- [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](59497164-1109-415b-9d2e-ba694ad14b4b.md) · *ft*
 - [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](5db29e2e-e939-4d5c-94f7-61a8a33da5c1.md) · *ft*
 - [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](638676cd-436b-4fd4-bdf0-4a8cfb2ba00f.md) · *ft*
 - [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](67ab8836-5555-4c34-94ff-a3951515cdd6.md) · *ft*
 - [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](8cfa209e-37b8-4188-aa7a-18ebc59b8d52.md) · *ft*
 - [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](8d56e06b-08a4-430f-a684-985bdbd11f84.md) · *ft*
 - [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](92464758-eb52-4594-ba5d-13e1c0d837a6.md) · *ft*
+- [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](952a1f59-33c1-4017-869c-1c425c18277e.md) · *ft*
 - [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](a363a199-cca6-45a5-be56-696cc95f5b4f.md) · *ft*
+- [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](af18b056-ab3b-4a53-8a1c-a79db153f78b.md) · *ft*
 - [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](b53df289-f2f2-48d5-82bd-7997697c4b75.md) · *ft*
 - [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](be7d1737-cc36-4f90-80da-8ac0063ba8ae.md) · *ft*
+- [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](c283d3f6-d8a1-4d33-b02f-fbcab54dea7c.md) · *ft*
+- [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](c4a7c809-8586-4cb2-8edf-1d05425ee003.md) · *ft*
+- [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](ce902c35-e16c-404a-a819-ec088f4ac065.md) · *ft*
+- [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](d47ee480-f470-4804-8085-aa6076776619.md) · *ft*
+- [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](dcc6776e-e754-4551-9edd-9b5a316713dc.md) · *ft*
+- [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](ea0cb630-dda1-452b-b23a-3a6a3cdc0c65.md) · *ft*
 - [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](f165adf8-94db-43a5-b443-d87fc6a4be41.md) · *ft*
+- [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](f335fe22-3c4e-468a-9ed4-e68a4b3d18ec.md) · *ft*
+- [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](f619e996-9291-4052-9539-45f1bbdfa7a8.md) · *ft*
+- [Live news updates from June 15: Fed raises benchmark rate by 0.75 percentage points, US offers further $1bn in Ukraine aid](f7e06528-86ae-4482-bdb0-3a2b65e980d2.md) · *ft*
 - [Letter: West must not marginalise Ukraine in search of a deal](05306d92-2a31-4acc-8c24-05286d38fb1d.md) · *ft*
+- [Five of the best bean-to-bar chocolate makers in Tokyo](fd32228b-c28a-42cd-a2a1-a5d736afe82b.md) · *ft*
+- [BP takes 40% stake in vast $30bn Australian renewables project](78361493-4ed9-4f63-8f36-1334e44a90dc.md) · *markets*
+- [New Zealand’s housing price boom cools as rate rises bite](096ea2fe-ecde-41bb-aab7-0fb954be3ca3.md) · *ft*

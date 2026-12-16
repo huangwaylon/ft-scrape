@@ -1,6 +1,6 @@
 # 2022-05-12
 
-147 articles · [May 2022](../README.md)
+162 articles · [May 2022](../README.md)
 
 - [Bumble: dating app is no Match for Tinder](e38c0396-455c-4db1-ba96-fc8bebb33772.md) · *lex* (technology)
 - [Taliban force women to wear burka](d25ccd49-e8fe-4ff6-b2be-75d541d32089.md) · *ft*
@@ -14,15 +14,19 @@
 - [Letter: Delaying the employment bill is not great messaging](3f59851a-328c-49ef-b80c-97cab5a1782a.md) · *ft*
 - [Letter: My favourite rabbi’s to-do list observation](0aafa001-439f-4bbb-84b2-98dff27c70a7.md) · *ft*
 - [Letter: Slowing global warming also requires action on super-pollutants](1f775245-4436-4aee-ac65-8efd19da872b.md) · *ft*
+- [Why do some countries remain poor?](96aff406-09f0-44d2-aaef-cf0799cc4aae.md) · *ft*
 - [Ping An calls for HSBC break-up](a2b9ea02-0a5d-4a07-a43e-ae00c6255af6.md) · *ft*
 - [Oklahoma! is stunningly reimagined at the Young Vic — plus more London theatre reviews](a3198a7c-549a-4d42-925b-df567eceea1f.md) · *ft*
+- [The Essex Serpent review — Claire Danes falls for Tom Hiddleston in a gripping gothic drama](63c17118-c786-43ec-b3cc-d9be0c81c235.md) · *ft*
 - [Russia accused of industrial-scale farm plunder in Ukraine](d28cc77d-9de3-4988-bdba-cfab77268ea3.md) · *ft*
+- [Can Xi Jinping vanquish Covid without crushing China’s economy?](69ac0449-c6f9-4b30-a346-bd6716e735e5.md) · *ft*
 - [Retail traders no longer ‘buyer of first resort’ as US stocks slide](39685f90-9921-4520-96cd-483e71bab0b4.md) · *markets* (equities)
 - [Brexit reality bites as stagflation looms](34eea151-ffae-4ae9-a5e9-85bac48d8a4c.md) · *ft*
 - [Ping An calls for HSBC break-up](6b46154f-b178-4226-8262-f3392f4ba726.md) · *ft*
 - [Monte dei Paschi battle rumbles on after verdicts quashed](439c8fc7-c8be-4953-87ea-b44448e4c1ae.md) · *ft*
 - [Turkey dials up the pressure on banks as lira slides](32999c60-d0ab-44cc-a0d0-2b2496b06ed3.md) · *markets*
 - [Warhol’s $195mn Marilyn kicks off epic New York auction season](f1995900-6259-4f90-8080-a4fc0e1e6369.md) · *ft*
+- [European corporate bonds hit by steepest sell-off in at least 20 years](4e35220e-7f18-47d1-9269-48f8920a5d2d.md) · *markets*
 - [Why do some countries remain poor?](b9365cab-195b-40f8-ab92-5dfd3ee00817.md) · *ft*
 - [Elliott to close Tokyo office and shift Asia investing to London](f30e0c01-1f32-4c86-bbf1-3c20f1798426.md) · *markets*
 - [Further reading](3cb302e3-cf08-4e60-9d11-59c6c961c470.md) · *alphaville*
@@ -30,12 +34,14 @@
 - [The mystery of the mogul, the casino and the heist that rocked Mayfair](a3e2f875-5080-408b-ba56-0a7428bab2b1.md) · *ft*
 - [The little-known billionaires behind the Chelsea deal](e7666330-731f-4915-aa4f-d887d19b4f4b.md) · *ft*
 - [Food stocks defy the downtrend](d3367949-e9a0-4432-92e9-eecc6aa28851.md) · *unhedged* (markets)
+- [Black women face brunt of harm if Roe vs Wade abortion rights are repealed, warn experts](8c4380e6-0cd9-410e-9871-3653a830150d.md) · *ft*
 - [SoftBank suffers historic loss with $27bn blow to Vision Fund](507e3c7f-c7da-43a5-857f-64a1fc9f1591.md) · *markets* (technology)
 - [Europe’s green energy plans face uphill struggle](b6e9dfa5-90ac-4a85-bbac-827f07895790.md) · *ft*
 - [First crypto ETFs to launch in Australia underwhelm on debut](536c4e3f-bb25-4137-884e-5a7273b02865.md) · *markets*
 - [Hong Kong intervenes to strengthen currency for first time since 2019](4ae3c536-ddc7-47a4-8f62-3815aaa295d7.md) · *markets*
 - [Stagflation looms in UK as economic growth grinds to a halt](9880c4cd-033f-40c9-85c8-580d4c344439.md) · *ft*
 - [BT signs sports deal with Warner Bros Discovery](0d7f4598-4f7d-4a08-a7ed-e76b494dbdd7.md) · *ft*
+- [There are 99 problems and Tether ain’t $1](7ced3098-84a3-4c22-85ec-ac323d6d70e0.md) · *alphaville* (markets)
 - [Hargreaves Lansdown hit by fall in new customers and inflows](da845446-03ac-417d-a25f-72a38ecfa35c.md) · *markets*
 - [Finland’s president and prime minister back Nato membership](4783d924-9a22-4e6c-a59b-b10496b8d755.md) · *ft*
 - [Chinese property developer Sunac defaults as lockdowns hit house sales](a12ad63f-4f39-4d68-9dee-d3a45ed03dac.md) · *ft*
@@ -54,7 +60,9 @@
 - [Foxconn outshines rivals hit hard by China’s Covid-19 lockdowns](79d9f86f-1794-4e40-8f3c-251e76b6f94b.md) · *technology*
 - [UK warns Brussels it has ‘no choice but to act’ on Northern Ireland](30312aea-f1cc-4f62-8ea1-87ac51aee091.md) · *ft*
 - [Everything Everywhere All At Once review — wildly ambitious, furiously original](df24772e-0c4a-4d1e-9df7-b50f38c01038.md) · *ft*
+- [Radiohead spin-off The Smile release majestic debut A Light for Attracting Attention](6071bfe4-fd6f-4242-a722-b673121f13b4.md) · *ft*
 - [The big skies of North Norfolk have big house prices to match](8a79aff1-79e6-45fc-8ea9-cc32b1fbf659.md) · *ft*
+- [Urgent: The energy sector must fix its gas flaring problem](f66bacc0-9d13-4684-86cc-949a07a261da.md) · *markets*
 - [Wakefield shows that ‘levelling up’ must be more than a buzzword](cc5838f4-196c-4edf-90aa-b8e670df2adf.md) · *ft*
 - [What happens in crypto may not stay in crypto this time around](6dcd0263-f974-4833-97a9-93b05be74f6e.md) · *markets*
 - [SoftBank: more buybacks and less investing the answer for Son](98c6e033-bfb5-49d0-b052-110e71df0038.md) · *lex* (technology)
@@ -70,10 +78,12 @@
 - [Twitter announces hiring freeze and departure of two senior leaders](c3a01dd5-0d85-4bae-a472-083d52e5f712.md) · *technology*
 - [European gas prices soar after Moscow imposes sanctions on EU energy companies](d5e42eae-2387-4893-ab4e-7b58478f23e0.md) · *markets*
 - [Astronomers release first image of supermassive black hole at centre of Milky Way](ff1d0535-96d4-48b4-9996-5a76230c7c51.md) · *ft*
+- [The tech sector teardown is more catharsis than crisis](6a137523-26d5-4285-8b98-c273f1fb6d1a.md) · *technology*
 - [European banks: rate rises are going to be a tightrope walk](a668f271-1a66-46b3-97d1-4a5954aef3ab.md) · *lex*
 - [FirstFT quiz: the week in news](5b7f5f81-d370-4041-bc38-f44204cd72d9.md) · *ft*
 - [Diplomats face one last chance to revive Iran’s troubled nuclear deal](c878b763-f0ae-4bc0-bb38-0e0a95fb4d3d.md) · *ft*
 - [Vodafone/Three: consolidation is needed to dial up improvements](987a81f6-b90c-4ee8-a88f-b416bdbc476f.md) · *lex*
+- [WeWork narrows quarterly losses as workers make slow return](486dad5c-d0b7-45fe-8ed2-77e7f8db2a85.md) · *ft*
 - [Privilege by Guinevere Glasfurd — the fight for freedom of expression](11220880-f98c-4519-9760-a599fe8567b6.md) · *ft*
 - [China says it will ‘strictly limit’ citizens from going abroad](b91c64e9-d67c-46e7-8923-69de55f5c38b.md) · *ft*
 - [Our little slice of America in the Cotswolds](5783d166-0f21-4328-a430-1500a9e92d4d.md) · *ft*
@@ -81,9 +91,12 @@
 - [Father Stu review — Mark Wahlberg hangs up his gloves for God](053482b1-7aba-4051-a07d-74bdd57ac632.md) · *ft*
 - [The Drover’s Wife review — an Australian period drama of widescreen confidence](8bb9b03a-2a3b-4b9b-9fa6-fec31be08645.md) · *ft*
 - [Four things that have changed since the last Brexit cliff edge](52c484eb-b982-47e7-8f1a-f7389e61954e.md) · *ft*
+- [Rolls-Royce chief strikes upbeat tone about prospects](73acea3a-7a20-4539-82f6-96719a80faa3.md) · *ft*
 - [How stablecoins are destabilising crypto](0a70d30b-9dec-4b33-aebc-75f7a0f11900.md) · *alphaville* (markets)
 - [What is a stablecoin and why is tether central to the global crypto market?](6a5d9bfe-721a-4b08-8e16-8bcc1e6336dc.md) · *markets*
+- [Trading under the UK flag brings obligations as well as gains](864ec9ef-fc08-4a0a-b500-f7e1f8d08a74.md) · *ft-view*
 - [Jay Powell warns that taming US inflation will cause ‘some pain’](ad46e534-166b-4a2f-8841-5e17e109122b.md) · *ft*
+- [UK regulator threatens clampdown over degree grade inflation](845ddcdb-00d6-45d7-8b76-d19867f14f3c.md) · *ft*
 - [Britain is now a high-immigration country and most are fine with that](f2d72f42-af5f-4922-8fcb-f50a32f37afc.md) · *ft*
 - [Ministers resist Labour calls to release Lebedev security advice](e891ed9c-d426-429f-8eab-4db48c636ba2.md) · *ft*
 - [Tether: stablecoin sees stable foundation shaken](e2bcab47-da70-42ea-b009-831727da3614.md) · *markets* (lex)
@@ -100,6 +113,7 @@
 - [Law firms challenged to take political stance on clients](197f0e8e-9861-4085-b4c6-7828b3b5cbbe.md) · *ft*
 - [Asia-Pacific Innovative Lawyers Awards 2022: the winners](b841d95c-6ea6-4196-8692-2d193aff3ff3.md) · *technology*
 - [Australia’s bank probe spurs digital mission](f1f1f649-5a18-4e98-aba1-a0d6afe81e52.md) · *ft*
+- [Why foreign private equity is eyeing deals in Japan](856b7891-1bfe-44c2-b85c-ffb4e8d48af6.md) · *markets* (technology)
 - [Can blockchain smooth global supply chains?](0064e0a2-2210-45de-b366-b0439cb575a2.md) · *markets*
 - [Legal practitioners’ ideas boost business in the Asia-Pacific region](c5de7004-70bb-4ec0-80f6-73db7ae47a7f.md) · *ft*
 - [Tech-savvy legal professionals transform working habits](f8fdd5f3-dbbe-45f3-b93b-2cad23dc5931.md) · *technology*
@@ -146,6 +160,7 @@
 - [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](e5bb4e22-1457-4c5d-8d90-d79b9a03be27.md) · *ft*
 - [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](e63aa59f-1643-4fca-8e5d-2acb7cb6984f.md) · *ft*
 - [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](e967c0d0-192a-4d57-add7-b040d0585fb5.md) · *ft*
+- [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](f7cc1e89-dba2-4358-84cf-434473d86587.md) · *ft*
 - [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](fbb05115-ee41-400e-a105-33c9f6141a89.md) · *ft*
 - [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](fe90fca1-c3e6-4c8a-8e5e-dd75768b8909.md) · *ft*
 - [Live news updates from May 13: Global stocks record longest weekly losing streak since 2008, Musk puts $44bn Twitter deal ‘on hold’](feb8b624-b7d5-4948-9cd1-a7d50af0d1ca.md) · *ft*

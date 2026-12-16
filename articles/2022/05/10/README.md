@@ -1,6 +1,6 @@
 # 2022-05-10
 
-133 articles · [May 2022](../README.md)
+144 articles · [May 2022](../README.md)
 
 - [Putin takes the salute at Moscow’s Victory Day parade](7e6ca48f-2494-471b-b5a2-8ec110378f14.md) · *ft*
 - [Palantir: built for bad times (but maybe not these bad times)](e28a626b-303c-46ae-a0a1-b077b5ed6521.md) · *lex* (technology)
@@ -15,9 +15,12 @@
 - [Letter: Shipping is happy to back a levy on carbon emissions](779a7f32-800c-41e4-96ed-7259c152232d.md) · *ft*
 - [Letter: Will Putin now kowtow to Xi, as Mao did to Stalin?](06a3c0ef-3b0f-4586-b08d-d012a5d28b69.md) · *ft*
 - [Letter: Nato enlargement would ensure safety of Finns and Swedes](604c9509-e4dd-48c7-ac80-72afd635a1a7.md) · *ft*
+- [How would the repeal of Roe vs Wade shape abortion access in the US?](c3600bb3-bc89-49a2-a935-2ec842a3e999.md) · *ft*
 - [Bored Ape creator’s next windfall: selling land in an ‘open’ metaverse](494b7749-5491-459a-8da2-02e480d139e0.md) · *markets* (technology)
+- [The Palace Papers by Tina Brown — monarchy and misbehaviour](71257016-cfc3-41ec-8093-984df5be182b.md) · *ft*
 - [What is a ‘softish’ landing?](88a1facd-bb37-4bbe-b8d6-f06a418186c3.md) · *unhedged* (markets)
 - [You are what your real fed funds rate says you are](dc8c38f9-d1f2-4340-bee4-81141244a283.md) · *markets* (equities)
+- [Ukraine has upgraded its war aims as confidence grows, says foreign minister](8db0d387-fb41-4142-b78f-6619d36d8be0.md) · *ft*
 - [Tiger Global hit by $17bn losses in tech rout](caa49a44-18a3-4e51-9dfb-aad61767fe25.md) · *markets* (technology)
 - [New Zealand’s jobs law will cause ripples beyond its shores](eb94b023-8fb7-4228-97d9-876ad063e86e.md) · *ft*
 - [Sinn Féin’s historic victory](71a1cd6e-00ff-4ced-abd7-13d737b9d2e5.md) · *ft*
@@ -25,9 +28,12 @@
 - [We need to talk about money](74f0875c-c13b-4b16-aef8-cb3409a92f56.md) · *ft*
 - [The enduring fascination of the ‘power spouse’](a04df35e-e539-4688-95a0-2fb98cccd489.md) · *ft*
 - [Emerging markets hit by ‘toxic’ mix of rising rates and slower growth](086b5f4a-59f9-42d0-85c1-44d4f60cf9b0.md) · *markets* (equities)
+- [Everything Everywhere All At Once star Michelle Yeoh: ‘Good storytelling transcends race’](b6480303-5848-4025-8156-1e6640318f8c.md) · *ft*
 - [Flash floods in ‘gateway’ port Durban add to South Africa’s economic woes](4d2de447-3c75-45e0-8b1f-b1c43ae1b8ce.md) · *ft*
+- [Food protectionism fuels global inflation and hunger](b1753a4b-de9d-47c3-80b9-bd7fe20cc25a.md) · *markets*
 - [Capital Group ETFs to be included in new SEI model portfolios](fb66ad23-83aa-49f7-9f8e-dd06846c9959.md) · *ft*
 - [Do I have to use my estate agent’s chosen mortgage broker?](1b12cf7c-00f5-4942-99b2-c7f48340b781.md) · *ft*
+- [Ares secures crown jewel of Novalpina buyout fund](70154d72-6c55-42d1-9454-02cfd8c99b7b.md) · *markets*
 - [How can I scale up my side hustle?](722f16aa-b53e-4f5a-ac0f-1d6e1df2d23d.md) · *ft*
 - [Sinn Féin’s historic victory](46f7f013-6658-463d-9556-ce5ca3356cdf.md) · *ft*
 - [Fear and gloating in Milken’s shadow](aa6b8657-87b3-4e26-93a4-e4ae595f5b37.md) · *markets*
@@ -67,11 +73,15 @@
 - [UK financial regulator warns of intervention in tower block insurance market](12754cd3-53c5-4a0a-a777-4c9a6ac82db7.md) · *ft*
 - [Runtime error: stablecoin not found](83df00c8-c95f-497b-bf17-2c3f6816b019.md) · *alphaville* (markets)
 - [Warhol/art: Shot Sage Blue Marilyn loses edge as inflation hedge](63033af1-c0ed-4775-a9a6-59b8ce34fb33.md) · *lex*
+- [WHO chief warns that China’s zero-Covid strategy is not sustainable](9b81b9f0-e13d-4b0a-8bdf-91c97c7d61e7.md) · *ft*
 - [Philip Morris/Swedish Match: nicotine alternatives in vogue for a smokeless future](634ca6cb-b651-45e7-a3c9-f29e6c6592e5.md) · *lex*
+- [Microstrategy’s looming margin call](90e15d91-ec1b-473e-933b-88abc456b15a.md) · *alphaville* (markets)
 - [Regulator to force UK banks to offer scam victims compensation](aabeea7a-324c-4850-a91d-fc41aa6d8802.md) · *markets*
+- [Vladimir Putin preparing for ‘prolonged conflict’ in Ukraine, warns US](6d95a2a5-3e6f-412b-9a90-02cae25f1b54.md) · *ft*
 - [Conversations with Friends review — earnest Sally Rooney adaptation is no Normal People](7622e022-0561-4483-b5f2-5dfc6da90459.md) · *ft*
 - [Bundesbank boss calls for July rate rise to tackle ‘disturbing’ inflation](fcd3f16e-e723-4da7-92cf-7a26d8f95d38.md) · *ft*
 - [TV production group Banijay to go public via Spac](b39e27eb-1f18-4d93-abcd-98f261d1307c.md) · *markets* (technology)
+- [Wizz explores launching flights to Saudi Arabia](e63c4ce5-a3d9-4238-9f13-bacd6b082dac.md) · *ft*
 - [Roe vs Wade reversal would be ‘very damaging’ for economy, warns Yellen](a39475c6-5196-4c0f-b738-2bd8e8a84507.md) · *ft*
 - [A soft landing in the US is possible but unlikely](1b71d690-86a9-4315-ae67-57876acc6161.md) · *martin-wolf*
 - [Unite fails to win recognition at FCA days after calling first strike](31bdd112-02f6-4a8a-90d0-7565162510d5.md) · *ft*
@@ -81,6 +91,7 @@
 - [A legislative agenda that favours ‘red meat’ over real reform](55da81bc-079f-4668-9613-b06eb6e1e6c2.md) · *ft-view*
 - [Electronic Arts and Fifa end video games partnership after 30 years](343153a1-87fe-4221-afaf-151b9d271590.md) · *technology*
 - [Spain’s intelligence chief sacked over Pegasus spyware crisis](3222f298-e1da-4538-a7a3-32ad394e8227.md) · *ft*
+- [Clues but few answers in the childhood hepatitis mystery](58a97f95-074c-4528-8816-0a0bf2907a1b.md) · *ft*
 - [Sanjeev Gupta fights to prop up GFG Alliance in twin legal battles](1403ecc4-059c-4d8b-8c0f-d48708030780.md) · *ft*
 - [Mortgages drive increase in US household debt to nearly $16tn](ea799634-9b24-4385-a7d7-0a99f8cf68a2.md) · *ft*
 - [Elon Musk says he would reverse Donald Trump’s ‘morally wrong’ Twitter ban](2bf4e8db-e35c-40fd-9fdc-bfff6745e90f.md) · *technology*

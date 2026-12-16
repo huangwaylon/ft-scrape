@@ -1,36 +1,124 @@
 # 2022-06-17
 
-32 articles · [June 2022](../README.md)
+120 articles · [June 2022](../README.md)
 
+- [Letter: Germans drink beer in a Maß or Krug, never a stein](c765ce5e-cc9f-4f23-9ba0-dc8050c6f9cb.md) · *ft*
+- [UK government threatens to pull out of ECHR in wake of Rwanda refugee fiasco](33241bef-f8ae-4596-93c2-2bca1f9ca6a1.md) · *ft*
+- [Stocks suffer steepest weekly fall since onset of pandemic](80d79903-415b-4c8e-8715-2eeb86e09300.md) · *markets* (equities)
+- [Surfwear for dudes (and dudettes) with a social conscience](b6313524-ed9f-4f9d-8bb1-0b25fd9472ef.md) · *ft*
 - [These divers’ watches get a tan out of tan](02559875-2664-4825-98a9-68028b2b1efb.md) · *ft*
 - [Letter: Ukraine needs goal of EU accession to bolster morale](5de9a516-8bc8-4645-a48c-8a889e12829b.md) · *ft*
+- [Letter: Don’t be misled by the climate change claims of ESG funds](89b2307d-ecdc-4b76-86eb-afedab6020c8.md) · *ft*
 - [Switzerland’s historic rate rise rattles markets](83140bee-9267-446a-9a56-b924d9da2211.md) · *ft*
+- [In charts: e-transport momentum slows in tandem with Covid](4478d7d1-1d54-49c1-b391-01e13a1412fb.md) · *ft*
+- [Old Masters dealer Fabrizio Moretti: ‘I was supposed to have been born a hundred years ago’](bc50f12f-4de4-47f6-a387-1b32a3f9537d.md) · *ft*
+- [Boom time for female Old Masters](4c85d500-9a53-43fc-9ce3-b6e67f9ca2e1.md) · *ft*
+- [How to spot strong company management](8b322f97-dfc1-4492-91b6-b77eb0bf3698.md) · *markets* (equities)
 - [The joy of good cheap clothes](b6f4377b-9df7-4d4e-9435-90001c52bccb.md) · *ft*
+- [Carmakers navigate a rocky road towards zero emissions](173176ac-112a-4491-8a0c-b16e096176b5.md) · *ft*
+- [Tefaf Maastricht 2022](3d68624f-1c13-47a9-9d22-6108bffccf4e.md) · *ft*
+- [Influencers abandon TikTok Shop in latest blow to UK ecommerce venture](4d6972fd-058e-4bfa-b135-22f7de829e88.md) · *technology*
+- [Transcript: What does the future of the car look like?](f74cab6f-4d06-4f64-bb07-6fd061f9fd06.md) · *technology*
+- [Stagflation: one-fifth of European stocks would enter danger zone](3c24619b-f84c-493f-9ffa-280329f25825.md) · *markets* (equities, lex)
+- [Father’s Day advice for new investors](83aa143b-1f84-48e9-a6f7-6c21deef278d.md) · *markets* (technology)
+- [Novels still cast a spell in the age of BookTok](3c8ec449-44f8-4fd4-9f10-380fefc3008b.md) · *technology*
+- [Air Force One: how Boeing’s prestige project became its albatross](04d6b288-4c12-499b-9fdd-2e07c73eaa78.md) · *ft*
+- [Cruise’s San Francisco robotaxis seize initiative in race for autonomy](2bde3e7f-b91d-49d7-bbaf-898f39db6263.md) · *technology*
+- [UK start-up paid taxpayer cash to investor who helped it raise the money](ac44423e-4c15-4d70-bd7d-25c1862398ce.md) · *technology*
+- [The high price society pays for social media](a81ad7f0-37be-49f1-a7ac-f0e4c57c4342.md) · *technology*
+- [Inside the Fuggerei, the world’s oldest social housing complex](d175fe2c-1bcd-45e5-952e-6007889049a9.md) · *ft*
+- [Can the Conservatives keep the ‘blue wall’ from crumbling?](b51ae7bd-2bb5-4514-81d9-bf58f8eea36e.md) · *ft*
+- [Lifeline to spruce up fragile objects](c0dc23bf-0b79-4d69-a977-0a04de0f68e1.md) · *ft*
+- [Overweight England struggles to break the ‘junk food cycle’](c188bcea-2ef3-49d2-8fec-41aaf9e85da0.md) · *ft*
 - [How to split a Big Four firm — and keep 13,000 partners happy](d715734c-701c-4c97-b0b3-44050f48f6b1.md) · *ft*
+- [Covid hospital admissions rise in Europe as sub-variants fuel new wave](8c871596-d3c0-438c-b54c-f47b26aa4b7a.md) · *ft*
+- [Tefaf works find the calm within the storm](16ec290b-e919-4343-982b-26fbf8bbc6b5.md) · *ft*
+- [Should investors step back into emerging markets?](b491dde4-ccc7-4e27-bf92-aa4569433faa.md) · *markets* (equities)
+- [Stocks still have not reached capitulation point](4c6b1794-6450-4a4e-ba43-20202624b7c3.md) · *markets* (equities)
+- [Laura Kugel: ‘We have been saving up objects, unseen discoveries’](f66c4b35-6eee-40d7-94a6-8d105e50e470.md) · *ft*
 - [SuperPumped at private equity’s SuperReturn](758b4ca5-ecea-4c69-84ff-64107b01b42c.md) · *markets*
+- [China turns Winter Olympic villages into Covid quarantine camps](55fc566a-beb0-4dd8-8117-b212d4effc5e.md) · *ft*
 - [Yen sinks after Bank of Japan sticks to ultra-loose monetary policy](004990e9-d756-4cfe-9be2-be2ec6fc8dcd.md) · *markets*
 - [Switzerland’s historic rate rise rattles markets](4395910b-ffc3-4b17-8e56-12fcd8ace4a0.md) · *ft*
+- [How should we police the trader bots?](370c3c63-0c94-41f0-bf7a-71072eeefebd.md) · *alphaville* (markets)
+- [WTO agrees partial patent waiver for Covid-19 vaccines](9cfa15b6-dab8-4cc6-9ab4-c192c6ad0e0b.md) · *ft*
+- [Joan Shelley: The Spur — songs of isolation and retreat](dcf06596-fd99-4601-b9f4-16226f20167e.md) · *ft*
 - [Binker Golding: Dream Like a Dogwood Wild Boy — warm-toned and expansive](ed7804ce-f865-49bd-83b0-020ecf2894e6.md) · *ft*
 - [John Williams’ Violin Concerto No. 2 receives an energetic debut recording](271643dd-e3ad-4826-9dd1-9f6a608a80bf.md) · *ft*
+- [Santander names Héctor Grisi as new chief executive](83a4e0d9-1fcf-4cb1-b7f5-ebc23dbc4cbb.md) · *ft*
+- [Australia invokes emergency powers to block coal exports in energy crisis](3c374905-8e38-4728-a7aa-edbbbad90da8.md) · *markets*
+- [Further reading](5f799f0c-331d-4c46-87ec-8a5a04422b0f.md) · *alphaville*
+- [The smaller the campervan...](1ebe4200-2cb8-4299-9909-0c181031f63f.md) · *ft*
+- [Feel the pull of rope furniture](ca039bcb-3758-484a-95f9-1e8f1d6a6475.md) · *ft*
 - [Childcare in the UK is a policy mess](a6bb39a7-9491-4a0a-b8fc-9601ab537965.md) · *ft*
+- [The world in our PocketShip](50a23928-e432-4995-b48f-8a162357801f.md) · *ft*
 - [Haeckels founder Dom Bridges: ‘Margate changed my life’](4feada23-3129-41eb-84e6-d6fafe3fd958.md) · *ft*
 - [Ad group M&C Saatchi reverses decision to support takeover by Next Fifteen](8b917482-fb85-4f7a-ad14-82a486fc6f63.md) · *ft*
+- [The Bank of Japan will not be bullied](cc054493-8339-4c53-a60c-a413b05404f9.md) · *alphaville* (markets)
+- [China launches new aircraft carrier in bid to catch up with US capability](69cf9d53-b519-454b-8e8f-d40902dad252.md) · *ft*
+- [Tesco shoppers switch to cheaper goods as they suffer surge in cost of living](f231ecc3-c536-4667-8b10-cd2e8d95b73f.md) · *ft*
 - [How to host a garden party](bf46d2a1-c338-4f84-b48a-424f3b9b18ca.md) · *ft*
 - [Stitches across time: 150 years of the Royal School of Needlework](29080068-06e7-48fa-a9d6-6cfefa53c144.md) · *ft*
 - [Populist’s push for Colombia presidency backed by fervent hometown support](715a644b-a10f-4868-9b9c-ae030152860a.md) · *ft*
 - [Bathing beauties: bathroom kit to create a sanctuary of wellbeing](f846f3ab-0afb-4dc1-adaa-ec098e28ec25.md) · *ft*
+- [England’s Test win shows the importance of a good leader](f9e55e0f-9fe5-44cb-b1c1-2ab49bee5f74.md) · *ft*
+- [Deutsche Bank installs app on bankers’ phones to track private messages](79475094-11da-43ca-ab1e-6951b241594a.md) · *technology*
 - [FT Weekend Quiz solutions](f85db91e-6f8d-4a45-8da7-9fb38b0c8268.md) · *ft*
+- [Can we ever rouse people about global warming?](5d949ee6-1328-49ca-ba14-bb05a4a472f7.md) · *ft*
+- [FT Weekend Quiz: Honey, I Shrunk the Kids, Queen Victoria and knitting](65a6e922-14a2-4ab6-958a-22d75c756e24.md) · *ft*
+- [How ESG strategies hurt emerging markets](24968d6e-4344-4185-aea4-c351460e3605.md) · *markets*
 - [FT Weekend Magazine Crossword Number 594](c88d6b59-c58a-43df-9b78-a0e8d6777c0b.md) · *ft*
+- [UN climate talks end in acrimony and accusations of betrayal](9340eb3d-cd9e-4817-b7d3-40899cdce392.md) · *ft*
+- [Libya oil output holds up despite port shutdowns and protests](3621e9b7-72eb-4333-a681-7832947decbd.md) · *markets*
+- [Brussels calls for Ukraine to become official candidate for EU membership](7e7b334a-ef7d-4e28-bc42-b7f58a1abc99.md) · *ft*
+- [Volkswagen faces union and shareholder calls to examine China human rights allegations](c8edbdbf-220a-447a-b182-a54bcb4aaff5.md) · *ft*
+- [Glencore on track to smash profit record](5bd8905f-6503-4ea5-9162-605de7845e77.md) · *markets*
+- [The WTO’s marathon exercise in staying alive](ae5599ef-2710-43f3-bf08-9d2799f1b884.md) · *ft*
+- [Landlords fear courts logjam after ban on ‘no-fault’ evictions](acc3f791-108b-4fdc-9612-42c93c87a350.md) · *ft*
+- [China defence: strengthening its navy to navigate turbulent seas](50624a94-b9cb-43a0-8e39-74452074bb60.md) · *lex*
+- [The Lex Newsletter: a week of peak reverse ferret](473ca1de-2ae2-4d75-985b-b6ef0dddfcca.md) · *lex*
+- [Looming wave of UK industrial action unnerves government](d5afcda3-c8b4-4326-8e1e-f6b93c673c33.md) · *ft*
+- [BNP Paribas approached Dutch government about ABN Amro acquisition](6a1b4500-bc09-4dcb-a7ac-a5fbb58242b9.md) · *ft*
+- [Fed dissenter says jumbo rate rise risked adding to ‘policy uncertainty’](9e9c9e4c-90b1-4c47-9fb1-0a8aa97ec00e.md) · *ft*
+- [UK being lined up to host 2023 Eurovision Song Contest](dca88187-d341-47a6-b110-4f3f9006a94f.md) · *ft*
 - [Glencore: riding high on the coal and commodity trading boom](61ab148d-1004-4777-a0af-85d5e041807e.md) · *lex*
+- [The Crypt, updated](fa315849-8012-49b5-a830-6a2b5ef3306e.md) · *alphaville* (markets)
 - [The global economy is not going to be calmer any time soon](c2049009-e386-4b39-9a1d-3bd3d4770b47.md) · *ft-view*
+- [UK Treasury allowed to recruit top graduates despite civil service freeze](a9f7063b-765e-4911-b4f8-45f9924b43df.md) · *ft*
 - [Extreme weather wave heats northern hemisphere and freezes the south](094daf12-8f67-4a4e-99ff-e1f1cf053a6f.md) · *ft*
+- [Investors’ Chronicle: Oxford Instruments, Bloomsbury Publishing, Iomart](41314a04-8401-4355-bc64-3926d67881af.md) · *technology*
 - [Directors’ Deals: Travis Perkins manager works on home improvement](e92d5b4f-0349-46ae-bbb7-50a50d090da0.md) · *markets* (equities)
+- [The week central banks spooked the markets](2b234a23-c115-4a0e-8a44-d803e1d496b4.md) · *ft*
+- [US stocks: analysts spin a line to lure bottom fishers](65c4d1d4-735d-47b3-8165-238af5d46bf1.md) · *markets* (equities, lex)
 - [Time for strong medicine: How central banks got tough on inflation](6532b026-e007-441b-b9dd-ffd5619504d7.md) · *markets*
+- [UK lenders raise mortgage rates ahead of further anticipated BoE hikes](6935a785-8be5-4b14-bba6-7334e6c93e49.md) · *ft*
+- [Boris Johnson makes surprise Kyiv visit for talks with Volodymyr Zelenskyy](d823e343-ec4d-467d-94dd-d02c3e5b7ac1.md) · *ft*
 - [Geidt says he quit over ‘deliberate breaches’ of international law](16f27adf-09b1-4246-90cc-e32256ecae31.md) · *ft*
 - [Roman Ratushnyi, Ukrainian activist, 1997—2022](fe988de0-c2a0-4731-811d-7ec822434f21.md) · *ft*
+- [UK treads fine line with GDPR changes](98a68b9b-cf3f-4800-a372-6fbff558a0f6.md) · *technology*
 - [Putin claims Russia has weathered sanctions better than Europe](fb79c2bd-fb88-4055-8183-508d4df865e5.md) · *ft*
+- [Paul Kagame, a man ready to make himself useful to the west](b9bb6cd1-11d5-43e1-b5b2-4150d5012713.md) · *ft*
+- [EU fears of being held to ransom by Russia over gas become a reality](2da439ba-87d8-4a48-80ca-b6452d48669a.md) · *markets*
+- [EU and India to restart trade talks after decade-long gap](de0b0439-8fea-42b4-93fb-9f39e3bcf6bd.md) · *ft*
+- [Letter: Moorish cookbook is not such a lost world after all](c8bb0ae6-77ff-40a8-b1ed-589db67f8401.md) · *ft*
+- [Letter: Anglican hot tips for leading a virtuous life](fdf24399-cd85-452c-88bf-bf3b55d40eaa.md) · *ft*
+- [Letter: Stick to the coast to avoid Med property sweatbox](7c96d65a-24da-4a6e-ba1b-5c2c09b13479.md) · *ft*
+- [Letter: Jung’s archaeology of the mind sustained Rego too](b50553cb-ed10-4cdc-ab19-25c3adf35641.md) · *ft*
+- [Letter: Cruise film offers Calvinist path to an earthly salvation](b64188af-7b11-4b19-9477-3eaa16352102.md) · *ft*
+- [Letter: Lloyd George knew all about accent shaming](a3453daf-cb2a-43ff-b9a0-a2eda2c1ef51.md) · *ft*
+- [Letter: Language schools are just another Brexit casualty](4cbeac93-e632-4c71-851f-5fe8afc9b1e9.md) · *ft*
+- [The refugees caught up in the UK’s Rwanda deportation plans](2cca92d7-f771-4501-9a17-f91cdfae2bdc.md) · *ft*
+- [Letter: Greek philosophers can do moneymaking — if pressed](bff59852-6d8e-4df6-82b1-e4a9a17855ff.md) · *ft*
+- [Letter: Why mercurial politicians prosper in uncertain times](b77f2be5-2865-44bf-ad4f-6ca30f2766ae.md) · *ft*
+- [Correction: Joseph Schumpeter](6577d69c-6d8c-4fe1-81c9-aa14a5d47c82.md) · *ft*
 - [Euan Blair’s big test: will his $1.7bn start-up widen access for jobseekers?](af94c555-e7ab-45fa-ba95-2897a0297f9a.md) · *technology*
 - [How British pub group Greene King is managing acute inflation](30e8ea94-c662-4516-a4cf-392abc4e3423.md) · *ft*
 - [China’s locked-down urbanites heed call of the wild, driving boom for outdoor goods](76a855b2-72b7-44cc-b5e1-379f3a8588c3.md) · *ft*
 - [Sports investment boom faces greatest test as downturn looms](bc7c1362-4123-4b48-94b3-e6fe8359e73d.md) · *ft*
+- [Strike showdown reveals unions’ enduring hold over Labour’s fortunes](c5b28f69-4c22-4f5b-842f-f7bcdd561c5d.md) · *ft*
+- [Hillary Clinton: ‘We are standing on the precipice of losing our democracy’](2e667c3f-954d-49fa-8024-2c869789e32f.md) · *ft*
 - [Let’s not talk about sex](c77f8798-417d-4882-96fc-41e11d5d8fa0.md) · *ft*
+- [Yes, GDP is (almost) everything](d1f11d31-5157-4196-b420-5c0a8e83150f.md) · *ft*
+- [The consequences of Boris Johnson and Brexit are coming home to roost](d95a0712-6ad0-4a18-858b-dffd8fce7dea.md) · *ft*
+- [The art of letter-writing and words that make worlds](4f2d732b-348f-4463-9587-add5fa38b189.md) · *ft*
+- [Klarna tries to raise cash at less than half its peak $46bn valuation](2b6ff18d-e990-4578-886b-a22cb1878a5e.md) · *markets*

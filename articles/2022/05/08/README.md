@@ -1,12 +1,13 @@
 # 2022-05-08
 
-71 articles · [May 2022](../README.md)
+81 articles · [May 2022](../README.md)
 
 - [Shanghai lockdown tests Xi Jinping’s loyalties in China’s Communist party](143b3b48-e5b0-46e7-aeed-ee0a403c8487.md) · *ft*
 - [Lex in depth: why the luxury market needs to hedge against China](314bb4c9-cb47-4678-971a-5ae6fcf00d9b.md) · *ft*
 - [Mario Draghi and Olaf Scholz show how Europe’s power balance is shifting](e915e513-64bc-4fd7-9884-cc5033542d57.md) · *ft*
 - [How a City of London sheriff uses soft power to promote the capital](38d8d717-9f6e-4d53-b0bd-931a10ae64d3.md) · *ft*
 - [Virtue at work is never its own reward: celebrate with a treat](d3040cb4-2fbe-4fff-af63-71437caf796a.md) · *ft*
+- [Eurozone’s long-stagnating wages start to rise as cost of living soars](2c555bc7-4285-44bb-88cb-c2489e1f8304.md) · *ft*
 - [US-China Tech Race: The great decoupling](4d487375-341a-48a5-ab6a-8654abea3690.md) · *ft*
 - [Beijing-backed hardliner John Lee chosen as Hong Kong’s next leader](a6466afa-0981-4a82-9787-8c630651d44f.md) · *ft*
 - [Finance sector pay: M&A boom boosts bankers’ bonuses](8f04d653-ac71-4a49-a9ad-9588d0da4933.md) · *lex*
@@ -34,10 +35,12 @@
 - [Morrisons and EG make last-ditch bids for McColl’s](e1508918-1f04-4cae-b220-ce1b0a54f042.md) · *ft*
 - [Investors take stock of tech](8cbf295c-9c05-47e5-87a6-8a194f8beff6.md) · *technology*
 - [Ministers reject claims of impending UK break-up after Northern Ireland polls](cbc5b704-ce4d-4346-895d-4611f8ac0522.md) · *ft*
+- [FirstFT: Putin defends Ukraine invasion](61946999-e204-40e5-ae75-3ed3ea872e04.md) · *ft*
 - [Boris Johnson tries to regain initiative with new legislative programme](4adacfd8-0ec8-43c4-abea-27d8a7dbe47d.md) · *ft*
 - [Economics class: Bank of England faces its biggest inflation challenge since independence](bcefb279-b2bd-44e8-bc86-468979d98bc7.md) · *ft*
 - [Politics class: US Supreme Court set to upend abortion rights, leaked document suggests](fd5c1e02-c65c-4c34-8990-7eb4f18b7a67.md) · *ft*
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](0a9a880c-4ab8-4e87-9a43-7ab28eee0322.md) · *ft*
+- [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](0be3d6bb-4f32-4a6f-b08e-0b37c10420c9.md) · *ft*
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](128cf080-8c6e-4b5e-a2c3-0ba2cee411bd.md) · *ft*
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](2537b148-4f51-4b53-b17d-cd0f530c7ce4.md) · *ft*
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](2af3aa79-a524-46d1-9ab7-56f434b5ae80.md) · *ft*
@@ -45,12 +48,19 @@
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](3198b43d-6075-4917-a489-4d8ac1a1109f.md) · *ft*
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](33a9190e-ff93-4046-a5e4-5eb3f418f54b.md) · *ft*
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](3d194aed-7678-430f-b0f7-c4a54accbe5a.md) · *ft*
+- [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](3eea06d6-d04b-4aa0-a1b6-eacc2c661aa9.md) · *ft*
+- [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](44b77d52-a665-406e-a738-52d13b4c217b.md) · *ft*
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](475797da-2936-44d1-bea0-440e651d5e44.md) · *ft*
+- [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](47625556-a5d8-4979-98e0-1f653ca5d130.md) · *ft*
+- [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](4b4ad184-1d88-4d51-92da-8e698ab3ec3c.md) · *ft*
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](505dfafb-11ff-4976-96b8-e5086db53311.md) · *ft*
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](587e766f-decb-4269-99ac-1d57a0834c0f.md) · *ft*
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](5c127e94-a765-41f7-a6c8-8631f0dcedfc.md) · *ft*
+- [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](5d90c116-4aa5-48c2-9401-856138f3ec7e.md) · *ft*
+- [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](7b35e078-0f1d-4929-bcd0-33647b3e0c21.md) · *ft*
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](85ef930c-e013-4fcd-909c-9f6571779167.md) · *ft*
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](89a7e5dd-4ea0-4d0a-8e0b-bd1770756971.md) · *ft*
+- [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](8e155a53-345f-41d6-94bb-e70aa173f4c1.md) · *ft*
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](a053ecc5-f602-4d29-a121-e7f970aed357.md) · *ft*
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](a0814d2f-bbca-4332-9a91-13fd687d4260.md) · *ft*
 - [Live news updates from May 9: Global stocks suffer worst day since June 2020, EU drops Russian oil shipping ban](a6f4fadb-9f27-4e9d-a382-2d29dfeed8f2.md) · *ft*

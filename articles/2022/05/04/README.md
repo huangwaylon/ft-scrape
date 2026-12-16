@@ -1,6 +1,6 @@
 # 2022-05-04
 
-165 articles · [May 2022](../README.md)
+167 articles · [May 2022](../README.md)
 
 - [BP posts highest profits in decades](7c644da5-8176-4866-954f-e7951d5a674b.md) · *ft*
 - [Letter: Both sides in Ukraine war should be suing for peace](c4de4ebb-6156-48e8-86f5-1022b1e4ea90.md) · *ft*
@@ -32,6 +32,7 @@
 - [Providence seeks to exit music market with $600mn song sale](88654a3a-d7c5-4ba0-81a4-0f5bd7108dfc.md) · *markets*
 - [Germany’s Olaf Scholz struggles to get his message across on Ukraine](1dbf9a05-09b2-4706-b44c-717ec934d6c5.md) · *ft*
 - [Bond bull market ‘has come to an end’, Guggenheim’s Minerd says](44558dfa-8ca0-4c1c-9f76-645565187eb9.md) · *markets*
+- [Turkey’s farmers battle with soaring costs and mounting debt](f86c314d-cd73-4a4b-aceb-425c87fc76c6.md) · *ft*
 - [Rapper Fivio Foreign: ‘We made drill different. We made it mainstream’](4b42b942-3115-4635-b456-010b82b5ca64.md) · *ft*
 - [Why Chinese insurer Ping An is calling for a break-up of HSBC](d38fbe3d-d093-4ffa-a340-fb4b90cd342f.md) · *ft*
 - [Nato’s eastern front: will the military build-up make Europe safer?](a1a242c3-9000-454d-bec7-c49077b2cc6c.md) · *ft*
@@ -103,6 +104,7 @@
 - [China demand worries dull oil price impact of EU’s Russian embargo plan](54688492-7d83-4061-a2be-75c6a4e1c71a.md) · *markets*
 - [Mortgage rate rises point to slowdown in UK housing market](72a0df82-a0c9-4451-ba74-940d68d7a104.md) · *ft*
 - [Twitter isn’t the town square, it’s the theatre](93c17a9e-8f65-48e1-8273-c7772d6f1819.md) · *technology*
+- [British accountants and PR firms told to cut Russia ties](f79e55e7-dd07-4fab-b7b8-fa2991a4c4d0.md) · *ft*
 - [Airbus pushes ahead with aggressive plans to increase production](4fe8fee2-7193-4f1f-9fb3-b5c8e08fcdf0.md) · *ft*
 - [Standard Chartered shareholders lodge protest vote against executive pay](2909c797-984f-45a3-8c98-53fdad76331d.md) · *ft*
 - [UK ports want recompense for ‘white elephant’ post-Brexit borders](91afb034-a198-4c78-86a1-5bd6e36ea03c.md) · *ft*

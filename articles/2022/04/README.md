@@ -1,19 +1,19 @@
 # April 2022
 
-3572 articles · [2022](../README.md) · [manifest.jsonl](manifest.jsonl)
+3589 articles · [2022](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
 | [2022-04-30](30/) | 27 |
 | [2022-04-29](29/) | 133 |
-| [2022-04-28](28/) | 176 |
-| [2022-04-27](27/) | 162 |
-| [2022-04-26](26/) | 167 |
-| [2022-04-25](25/) | 154 |
+| [2022-04-28](28/) | 177 |
+| [2022-04-27](27/) | 166 |
+| [2022-04-26](26/) | 173 |
+| [2022-04-25](25/) | 158 |
 | [2022-04-24](24/) | 79 |
-| [2022-04-23](23/) | 32 |
+| [2022-04-23](23/) | 33 |
 | [2022-04-22](22/) | 127 |
-| [2022-04-21](21/) | 158 |
+| [2022-04-21](21/) | 159 |
 | [2022-04-20](20/) | 157 |
 | [2022-04-19](19/) | 145 |
 | [2022-04-18](18/) | 130 |
@@ -35,6 +35,6 @@
 | [2022-04-02](02/) | 35 |
 | [2022-04-01](01/) | 168 |
 
-**By section** (an article can be in several): (none) 2699 · markets 481 · technology 253 · lex 115 · alphaville 71 · equities 67 · ft-view 42 · gillian-tett 26 · martin-wolf 21 · unhedged 20
+**By section** (an article can be in several): (none) 2711 · markets 483 · technology 256 · lex 117 · alphaville 72 · equities 69 · ft-view 42 · gillian-tett 26 · martin-wolf 21 · unhedged 20
 
-**By source**: sweep 3572
+**By source**: sweep 3589

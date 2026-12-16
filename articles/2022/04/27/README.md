@@ -1,6 +1,6 @@
 # 2022-04-27
 
-162 articles · [April 2022](../README.md)
+166 articles · [April 2022](../README.md)
 
 - [Letter: Only Labour can change Geneva convention stance](719164b1-e7b8-42ef-a15e-291c45b06aa0.md) · *ft*
 - [Letter: Perhaps taxing billionaires can end the housing crisis?](f987c71b-dd68-4e08-8340-f0d2555743ab.md) · *gillian-tett*
@@ -24,6 +24,7 @@
 - [China’s moves in the South Pacific](cb404a45-185d-4616-a1df-dd67f3ece55d.md) · *ft*
 - [Buffett’s Berkshire Hathaway needs to be broken up](89ca1c10-85ac-4d88-8361-ee6b6be1384f.md) · *ft*
 - [Sydney Biennale showcases artists, oceans, forests and the night sky](928ccfe6-0cf9-4cab-b49f-7c3b82584838.md) · *ft*
+- [EU debates tapping sanctions-hit Russian assets to pay for rebuilding Ukraine](91ffdd88-fa02-4ae2-931d-f47f042e9ed4.md) · *ft*
 - [The dollar ascendant](bb682085-3b0c-4649-9937-6693bd3fa0c6.md) · *unhedged*
 - [Amazon’s tax tussle raises broader questions for investors](5d82b83f-b903-44e6-af92-4311f9775965.md) · *ft*
 - [Leon Black gave £2mn to Russian model for British visa](25552058-8629-4655-818a-a8eb677ceec8.md) · *ft*
@@ -69,6 +70,7 @@
 - [Denmark to send foreign criminals to Kosovo](42e396a5-82df-4e44-a883-18883fb880c3.md) · *ft*
 - [Self-serving leaders block Northern Ireland’s path to a new politics](364e7e50-e1a5-4d88-bce4-2604536a2f7b.md) · *ft*
 - [Russian gas/Poland: energy war slips toward mutually-assured debilitation](b5112167-fdd4-49fa-acd1-bf9bba95b68d.md) · *markets* (lex)
+- [Spec tech continues to get rekt](6eced1dd-85cf-457e-86c2-e3fcd0c41269.md) · *alphaville* (markets, equities, technology)
 - [UK government’s Covid care home policies were unlawful, High Court rules](4b0d9459-e9b8-47e8-96cc-0840a3051e25.md) · *ft*
 - [Spotify chief distances music streaming group from Netflix](9b5aac6f-c37f-4748-854a-83410cab24fa.md) · *technology*
 - [The populist strongmen who are strangely keen on globalisation](c27439d3-53ba-4854-b0d8-8c56c6fde079.md) · *ft*
@@ -87,6 +89,7 @@
 - [How to liberate yourself from repetitive emails](c1a36c26-066e-4a5e-82b7-35ac543d1264.md) · *ft*
 - [Preventable — how we can stop the next world-changing pandemic](eeaae875-8804-49a5-86e7-1a97c8d1563d.md) · *ft*
 - [Ten Percent has nothing to offer Call My Agent! fans](66bcd394-8f02-44c0-b74f-5282d17c52e6.md) · *ft*
+- [Aveva: yet another victim of Ukraine strain](1ee4673f-9bfd-4bff-a192-4f51674e6f63.md) · *lex* (technology)
 - [LME chief to stay put after ditching move to crypto start-up](d6fd3356-6a58-4547-9685-54b67f6278e9.md) · *markets*
 - [Go-Ahead hastens renewal of audit contract after Deloitte probe announced](af61b177-1a1f-4023-8e22-42e5ed99e3de.md) · *ft*
 - [Why I’m still not taking crypto seriously](f220f44f-3627-4797-b6fe-9253563db49d.md) · *markets*
@@ -162,5 +165,6 @@
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](ec324ba0-db54-4d30-9ff2-c39bf0aafb56.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](f1211f2e-7483-4ede-8e1f-40f53559f164.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](f2988f79-00e8-40fa-9260-293000534856.md) · *ft*
+- [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](f324d555-7f53-4ffd-8289-3761632bca79.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](f47adc17-4647-4f46-8e3f-59a1b4dfeaa6.md) · *ft*
 - [Live news updates from April 28: US economy contracts for first time since mid-2020, Service division stars as Apple revenues jump](fdeee971-513c-4239-98bb-64e98f1f8711.md) · *ft*
