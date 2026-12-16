@@ -21,7 +21,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { args: 'parallel 6 24', header: extra, bail: '1000', off: '200' }
+          - { args: 'streams', header: extra, bail: '1000', off: '0', noext: '1' }
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
@@ -34,28 +34,10 @@ jobs:
           HEADER_MODE: ${{ matrix.header }}
           CHALLENGE_BAIL_MS: ${{ matrix.bail }}
           SLUG_OFFSET: ${{ matrix.off }}
+          FT_NO_EXTENSION: ${{ matrix.noext || '0' }}
           FT_BROWSER_BIN: /usr/bin/google-chrome
           FT_PROFILE_DIR: /tmp/ft-test-profile
           ARGS: ${{ matrix.args }}
           BLOCK: ${{ inputs.block }}
         run: set -f; xvfb-run -a node test/ci_speed_test.mjs ${ARGS/BLOCK/$BLOCK}
 
-  shard-smoke:
-    # the real backfill_shard.mjs, 4 workers, 2-minute budget, staging only (no commit)
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    steps:
-      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
-        with:
-          persist-credentials: false
-      - uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
-        with:
-          node-version: 22
-      - name: backfill_shard smoke (concurrency 4)
-        env:
-          FT_BROWSER_BIN: /usr/bin/google-chrome
-          FT_PROFILE_DIR: /tmp/ft-test-profile
-        run: |
-          xvfb-run -a node scripts/backfill_shard.mjs --shard 7 --of 16 --budget-minutes 2 --concurrency 4 --staging /tmp/smoke
-          cat /tmp/smoke/summary.json
-          find /tmp/smoke/articles -name '*.md' | wc -l

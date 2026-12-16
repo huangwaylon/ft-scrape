@@ -9,6 +9,7 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { articleStatus, CDP, ensureBrave, fetchArticle, fetchArticleWithRetry, HERE, newContext, disposeContext, sleep } from '../ft_lib.mjs';
+import { loadStream } from '../stream_probe.mjs';
 
 const [what, a1, a2] = process.argv.slice(2);
 const headerMode = process.env.HEADER_MODE ?? 'extra';
@@ -88,6 +89,79 @@ if (what === 'parallel') {
   }));
   const wall = (Date.now() - t0) / 1000, ok = results.filter((x) => x === 'ok').length;
   console.log(`SUMMARY parallel K=${K} ok=${ok}/${results.length} wall=${Math.round(wall)}s effective=${(wall / Math.max(ok, 1)).toFixed(1)}s/ok-article`);
+}
+if (what === 'streams') {
+  // stream pages: fresh jar per page, bail on challenge after 1s, retry in the same jar
+  async function page(url, tag = '') {
+    const ctx = await newContext(cdp); const t0 = Date.now();
+    try {
+      for (let attempt = 1; attempt <= 4; attempt++) {
+        const v = await loadStream(cdp, url, { browserContextId: ctx, challengeBailMs: challengeBailMs ?? 1000, pollMs: 1000 });
+        const dated = v.items.map((x) => x.datetime).filter(Boolean).sort();
+        if (v.items.length || attempt === 4) {
+          console.log(`PAGE${tag} ${url.replace('https://www.ft.com', '')} attempt=${attempt} ${((Date.now() - t0) / 1000).toFixed(1)}s loaded=${v.loaded} items=${v.items.length} ${dated[0] ?? '?'}..${dated.at(-1) ?? '?'} title="${v.title}" next=${v.next ? 'y' : 'n'}${v.items.length ? '' : ' body="' + (v.bodyStart ?? '').replace(/\s+/g, ' ').slice(0, 120) + '"'}`);
+          return v;
+        }
+        await sleep(300);
+      }
+    } finally { await disposeContext(cdp, ctx); }
+  }
+  for (const p of [1, 2, 150, 199, 200, 201, 220]) await page(`https://www.ft.com/markets${p > 1 ? `?page=${p}` : ''}`);
+  // 4 pages at once
+  const t0 = Date.now();
+  await Promise.all([3, 4, 5, 6].map((p, i) => sleep(i * 500).then(() => page(`https://www.ft.com/equities?page=${p}`, ' [par]'))));
+  console.log(`PAR4 wall=${((Date.now() - t0) / 1000).toFixed(1)}s`);
+  // concept ids + search
+  const { targetId } = await cdp.send('Target.createTarget', { url: 'about:blank' });
+  await cdp.send('Target.closeTarget', { targetId }).catch(() => {});
+  async function evalPage(url, expr) {
+    const ctx = await newContext(cdp);
+    try {
+      for (let attempt = 1; attempt <= 4; attempt++) {
+        const { targetId } = await cdp.send('Target.createTarget', { url: 'about:blank', browserContextId: ctx });
+        const { sessionId: s } = await cdp.send('Target.attachToTarget', { targetId, flatten: true });
+        await cdp.send('Page.enable', {}, s); await cdp.send('Page.navigate', { url }, s);
+        let out = null; const t0 = Date.now();
+        while (Date.now() - t0 < 25000) {
+          await sleep(1000);
+          const t = (await cdp.send('Runtime.evaluate', { expression: 'document.title', returnByValue: true }, s)).result.value;
+          if (!t || /security verification|just a moment/i.test(t)) { if (t && Date.now() - t0 > 1000) break; continue; }
+          out = (await cdp.send('Runtime.evaluate', { expression: expr, returnByValue: true }, s)).result.value;
+          if (out?.ok) break;
+        }
+        await cdp.send('Target.closeTarget', { targetId }).catch(() => {});
+        if (out?.ok) return out;
+        await sleep(300);
+      }
+    } finally { await disposeContext(cdp, ctx); }
+    return null;
+  }
+  const CONCEPT_JS = `(() => { const h = document.documentElement.outerHTML; if (!/teaser/.test(h)) return null;
+    const near = []; for (const m of h.matchAll(/.{0,60}([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}).{0,30}/g)) { if (/concept|stream|myft|follow/i.test(m[0])) near.push(m[0].replace(/\\s+/g,' ')); }
+    const dc = [...document.querySelectorAll('[data-concept-id]')].map((x) => x.dataset.conceptId);
+    return { ok: true, dataConcept: [...new Set(dc)].slice(0, 4), near: [...new Set(near)].slice(0, 4) }; })()`;
+  const concepts = {};
+  for (const sec of ['markets', 'equities', 'alphaville', 'unhedged']) {
+    const c = await evalPage(`https://www.ft.com/${sec}`, CONCEPT_JS);
+    concepts[sec] = c?.dataConcept?.[0];
+    console.log(`CONCEPT ${sec} ${JSON.stringify(c)}`);
+  }
+  const SEARCH_JS = `(() => { if (!document.querySelector('.search-results, .search-results__list, main')) return null;
+    const items = [...document.querySelectorAll('.search-results__list-item, li.search-results__list-item')];
+    const dates = items.map((li) => li.querySelector('time')?.getAttribute('datetime')).filter(Boolean).sort();
+    const tags = items.map((li) => li.querySelector('.o-teaser__tag')?.innerText.trim()).filter(Boolean);
+    return { ok: items.length > 0 || /no results/i.test(document.body.innerText), n: items.length, oldest: dates[0], newest: dates.at(-1),
+      heading: (document.querySelector('.search-results__heading-title, .search-results__heading, h1')?.innerText ?? '').trim().slice(0, 100),
+      pager: (document.querySelector('.search-pagination, [class*=pagination]')?.innerText ?? '').replace(/\\s+/g, ' ').trim().slice(0, 100),
+      tags: [...new Set(tags)].slice(0, 6), body: items.length ? undefined : document.body.innerText.replace(/\\s+/g, ' ').slice(0, 200) }; })()`;
+  const qs = [
+    'search?q=markets&dateFrom=2022-01-01&dateTo=2022-01-31&sort=date',
+    'search?q=markets&dateFrom=2022-01-01&dateTo=2022-01-31&sort=date&page=40',
+    'search?q=markets&dateFrom=2022-01-01&dateTo=2022-01-31&sort=date&page=41',
+  ];
+  if (concepts.markets) qs.push(`search?concept=${concepts.markets}&dateFrom=2022-01-01&dateTo=2022-01-31&sort=date`, `search?q=&concept=${concepts.markets}&dateFrom=2022-01-01&dateTo=2022-01-07&sort=date&page=2`);
+  if (concepts.equities) qs.push(`search?concept=${concepts.equities}&dateFrom=2021-12-01&dateTo=2021-12-31&sort=date`);
+  for (const q of qs) console.log(`SEARCH /${q} ${JSON.stringify(await evalPage('https://www.ft.com/' + q, SEARCH_JS))}`);
 }
 cdp.close();
 process.exit(0);

@@ -44,7 +44,9 @@ export const LIST_JS = `(() => {
 // of a challenged page keep the clearance cookie).
 // Result: { title, n, items, next, bodyStart, loaded, challengeSeen }. loaded=false
 // means the page never got past a blank/challenge title — NOT an empty stream.
-export async function loadStream(cdp, url, { freshContext = false, browserContextId: ctxIn } = {}) {
+// challengeBailMs: abandon a challenge page after this long (the caller retries in
+// the same jar, which passes on CI regardless — see ft_lib fetchArticle).
+export async function loadStream(cdp, url, { freshContext = false, browserContextId: ctxIn, challengeBailMs = null, pollMs = 2000 } = {}) {
   const ownCtx = !ctxIn && freshContext
     ? (await cdp.send('Target.createBrowserContext', { disposeOnDetach: true })).browserContextId
     : undefined;
@@ -57,11 +59,13 @@ export async function loadStream(cdp, url, { freshContext = false, browserContex
     await cdp.send('Page.navigate', { url }, s);
     // Wait out the CF challenge, then poll until teasers render (up to ~90s).
     let v = null;
-    for (let i = 0; i < 45; i++) {
-      await sleep(2000);
+    const t0 = Date.now();
+    while (Date.now() - t0 < 90000) {
+      await sleep(pollMs);
       const t = await cdp.send('Runtime.evaluate', { expression: 'document.title', returnByValue: true }, s);
       if (!t.result.value || /security verification|just a moment|attention required/i.test(t.result.value)) {
         if (t.result.value) challengeSeen = true;
+        if (challengeSeen && challengeBailMs !== null && Date.now() - t0 >= challengeBailMs) break;
         continue;
       }
       loaded = true;
