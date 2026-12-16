@@ -1,0 +1,135 @@
+# backfill: fetch the archive in parallel shards (listing items, then the sitemap sweep).
+# Each shard fetches its deterministic slice from the committed index and uploads markdown +
+# state lines; one merge job folds them in and makes one commit. Short rounds (50 min) give
+# hourly commits and fresh runner IPs; the merge re-dispatches while work remains.
+# Shards stay few: the account's runner pool is shared with other repos.
+# Kill switch: SCRAPE_CHAIN=off. Logs counts and titles only (public repo).
+name: backfill
+
+on:
+  schedule:
+    - cron: '11 */6 * * *' # backstop
+  workflow_dispatch:
+    inputs:
+      sections:
+        description: "Comma-separated sections (must be indexed), or 'all'"
+        default: 'all'
+      since:
+        description: 'Fetch listing items published since this ISO date (empty = profile default)'
+        default: ''
+      shards:
+        description: 'Parallel shards (runners)'
+        default: '4'
+      budget_minutes:
+        description: "A shard's fetch budget per round (job limit 350)"
+        default: '50'
+      concurrency:
+        description: 'Articles in flight per runner (4 = the per-IP ceiling)'
+        default: '4'
+      sweep:
+        description: 'After listing items, sweep sitemap candidates (1/0)'
+        default: '1'
+
+permissions:
+  contents: write # merge commit
+  actions: write  # self-dispatch
+
+concurrency:
+  group: backfill
+  cancel-in-progress: false
+
+env:
+  SITE: ${{ vars.SITE || 'ft' }}
+  SHARDS: ${{ inputs.shards || '4' }}
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      shards: ${{ steps.s.outputs.shards }}
+    steps:
+      - id: s
+        run: echo "shards=$(seq -s, 0 $((SHARDS - 1)) | sed 's/^/[/; s/$/]/')" >> "$GITHUB_OUTPUT"
+
+  fetch:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          ref: main # latest state, never the commit this run was queued at
+          # the corpus isn't needed to fetch, only its manifests (the done set)
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/articles/*
+            /articles/*/*/manifest.jsonl
+      - uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
+        with:
+          node-version: 22
+      - name: Fetch shard ${{ matrix.shard }}
+        env:
+          SECTIONS: ${{ inputs.sections || 'all' }}
+          SINCE: ${{ inputs.since }}
+          BUDGET: ${{ inputs.budget_minutes || '50' }}
+          CONCURRENCY: ${{ inputs.concurrency || '4' }}
+          SWEEP: ${{ inputs.sweep || '1' }}
+        run: >-
+          xvfb-run -a node scripts/backfill_shard.mjs --shard ${{ matrix.shard }} --of "$SHARDS"
+          --sections "$SECTIONS" ${SINCE:+--since "$SINCE"} --budget-minutes "$BUDGET"
+          --concurrency "$CONCURRENCY" --sweep "$SWEEP"
+      - name: Upload shard result
+        if: always() # the state lines matter even when the fetch was killed
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: shard-${{ matrix.shard }}
+          path: backfill-out/shard-${{ matrix.shard }}/
+          retention-days: 1
+          if-no-files-found: ignore
+
+  merge:
+    needs: fetch
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          ref: main # merge into the latest state
+      - uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: shard-*
+          path: /tmp/shards
+      - name: Merge shards
+        run: |
+          for d in /tmp/shards/shard-*/; do
+            [ -d "$d" ] || continue
+            cp -r "$d"articles/. articles/ 2>/dev/null || true
+            node scripts/merge_shard_state.mjs "$d"  # append-only, never overwrite
+            cat "$d/summary.json" 2>/dev/null; echo
+          done
+      - name: Commit the corpus
+        id: commit
+        run: |
+          .github/scripts/commit-corpus.sh "backfill: $(date -u +'%Y-%m-%d %H:%MZ')" articles state
+      - name: Next round while work remains
+        if: ${{ !cancelled() && needs.fetch.result != 'cancelled' && steps.commit.outcome == 'success' && vars.SCRAPE_CHAIN != 'off' && github.ref == 'refs/heads/main' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUTS: ${{ toJSON(inputs) }}
+        run: |
+          read -r remaining attempted < <(jq -rs '[(map(.remaining) | add // 0), (map(.attempted) | add // 0)] | @tsv' /tmp/shards/shard-*/summary.json 2>/dev/null || echo '0 0')
+          echo "remaining $remaining, attempted this round $attempted"
+          if [ "${remaining:-0}" -gt 0 ] && [ "${attempted:-0}" -gt 0 ]; then
+            echo "$INPUTS" | gh workflow run backfill.yml --ref main --json
+          else
+            echo 'nothing left or no progress this round, stopping chain'
+          fi

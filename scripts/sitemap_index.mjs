@@ -1,26 +1,20 @@
 #!/usr/bin/env node
-// sitemap_index.mjs — candidate list for the sitemap sweep: every /content/<uuid> in FT's
-// monthly archive sitemaps (https://www.ft.com/sitemaps/archive-YYYY-M.xml) from --since on.
-// Plain HTTP, no browser (sitemaps aren't behind the Cloudflare challenge).
+// sitemap_index.mjs — the sweep's candidate list: every article in the site's monthly archive
+// sitemaps from --since on (plain HTTP, no browser). Archives are keyed by LAST-MODIFIED month
+// with no section info, so months >= since are a superset of articles published >= since.
 //
-// Archives are keyed by LAST-MODIFIED month and carry no section, so the union of months
-// >= since is a superset of articles published >= since; the sweep fetches each candidate
-// and decides membership from the page (backfill_shard.mjs --sweep).
+//   node scripts/sitemap_index.mjs [--since <profile since>] [--refresh-recent 2]
 //
-// Usage: node scripts/sitemap_index.mjs [--since 2021-12] [--refresh-recent 2]
-// Writes index/sitemap/YYYY-MM.txt: one "<slug> <lastmod YYYY-MM-DD>" per line, sorted.
-// Months already on disk are skipped except the most recent --refresh-recent ones.
-import { existsSync, mkdirSync, readdirSync, writeFileSync, renameSync } from 'node:fs';
-import { join, dirname } from 'node:path';
-import { fileURLToPath } from 'node:url';
+// Writes index/sitemap/YYYY-MM.txt: "<id> <lastmod YYYY-MM-DD>" per line, sorted. Months
+// already on disk are skipped except the most recent --refresh-recent.
+import { existsSync, mkdirSync, readdirSync } from 'node:fs';
+import { join } from 'node:path';
+import { dataDir, site, slugOf } from '../lib/site.mjs';
+import { cli, sleep, UA, writeAtomic } from '../lib/util.mjs';
 
-const HERE = join(dirname(fileURLToPath(import.meta.url)), '..');
-const args = Object.fromEntries(process.argv.slice(2).reduce((acc, a, i, arr) =>
-  a.startsWith('--') ? [...acc, [a.slice(2), arr[i + 1]]] : acc, []));
-const SINCE = args.since ?? '2021-12';
-const REFRESH = Number(args['refresh-recent'] ?? 2);
-const DIR = join(HERE, 'index', 'sitemap');
-const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
+const args = cli({ since: site.since, 'refresh-recent': 2 });
+const SINCE = args.since.slice(0, 7); // YYYY-MM (a full date would drop its own month)
+const DIR = dataDir('index', 'sitemap');
 mkdirSync(DIR, { recursive: true });
 
 async function get(url) {
@@ -30,32 +24,28 @@ async function get(url) {
       if (res.ok) return await res.text();
       console.log(`${url} -> HTTP ${res.status} (attempt ${attempt})`);
     } catch (e) { console.log(`${url} -> ${e.message} (attempt ${attempt})`); }
-    await new Promise((r) => setTimeout(r, 2000 * attempt));
+    await sleep(2000 * attempt);
   }
   throw new Error(`giving up on ${url}`);
 }
 
-const index = await get('https://www.ft.com/sitemaps/index.xml');
-const months = [...new Set([...index.matchAll(/archive-(\d{4})-(\d{1,2})\.xml/g)]
-  .map(([, y, m]) => `${y}-${m.padStart(2, '0')}`))]
+const index = await get(site.sitemap.index);
+const months = [...new Set([...index.matchAll(site.sitemap.archiveRe)].map(([, y, m]) => `${y}-${m.padStart(2, '0')}`))]
   .filter((ym) => ym >= SINCE).sort();
-const recent = new Set(months.slice(-REFRESH));
+const recent = new Set(months.slice(-Number(args['refresh-recent'])));
 let fetched = 0, total = 0;
 for (const ym of months) {
   const out = join(DIR, `${ym}.txt`);
   if (existsSync(out) && !recent.has(ym)) continue;
-  const [y, m] = ym.split('-');
-  const xml = await get(`https://www.ft.com/sitemaps/archive-${y}-${Number(m)}.xml`);
+  const xml = await get(site.sitemap.archiveUrl(...ym.split('-')));
   const rows = new Map();
   for (const [, url, lastmod] of xml.matchAll(/<url>\s*<loc>([^<]+)<\/loc>\s*(?:<lastmod>([^<]+)<\/lastmod>)?/g)) {
-    const slug = url.match(/\/content\/([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})$/)?.[1];
+    const slug = slugOf(url);
     if (slug) rows.set(slug, (lastmod ?? '').slice(0, 10));
   }
-  const body = [...rows].sort((a, b) => (a[0] < b[0] ? -1 : 1)).map(([s, d]) => `${s} ${d}`).join('\n') + '\n';
-  writeFileSync(out + '.tmp', body); renameSync(out + '.tmp', out);
+  writeAtomic(out, [...rows].sort((a, b) => (a[0] < b[0] ? -1 : 1)).map(([s, d]) => `${s} ${d}`).join('\n') + '\n');
   fetched++; total += rows.size;
   console.log(`${ym}: ${rows.size} articles`);
-  await new Promise((r) => setTimeout(r, 500)); // be gentle
+  await sleep(500);
 }
-const files = readdirSync(DIR).filter((f) => /^\d{4}-\d{2}\.txt$/.test(f)).length;
-console.log(`sitemap index: ${fetched} months fetched (${total} rows), ${files} months on disk`);
+console.log(`sitemap index: ${fetched} months fetched (${total} rows), ${readdirSync(DIR).filter((f) => f.endsWith('.txt')).length} on disk`);

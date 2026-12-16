@@ -1,3 +1,7 @@
+> **Historical (2026-12-15).** Superseded: the pipeline now runs from `scripts/` + `lib/` with a site
+> profile (`sites/ft/site.mjs`), 4 shards × 4 in flight, 50-minute rounds, the sitemap sweep and the
+> `articles/YYYY/MM/DD/` layout. See README.md. Kept for the measurements and decisions.
+
 # 5-year archive backfill — design, status, rate, ETA (2026-12-15)
 
 Goal: all `alphaville` / `unhedged` / `markets` / `equities` articles published

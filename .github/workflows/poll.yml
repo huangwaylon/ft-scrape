@@ -1,0 +1,49 @@
+# poll: hourly RSS poll -> fetch new articles -> commit the corpus. Each run re-dispatches
+# itself ~60 min after it started (GitHub drops many cron runs; the cron is a backstop).
+# Kill switch: repo variable SCRAPE_CHAIN=off. Site: repo variable SITE (default ft).
+# Logs counts and titles only (public repo).
+name: poll
+
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write # corpus commit
+  actions: write  # self-dispatch
+
+concurrency:
+  group: poll
+  cancel-in-progress: false
+
+env:
+  SITE: ${{ vars.SITE || 'ft' }}
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100 # poll (<= 40 min budget) + the sleep until the next dispatch
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          ref: main
+      - uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
+        with:
+          node-version: 22
+      - name: Poll feeds and fetch new articles
+        run: xvfb-run -a node scripts/poll.mjs --max 50 --budget-minutes 40
+      - name: Commit the corpus
+        if: ${{ !cancelled() }} # partial progress still lands
+        run: |
+          .github/scripts/commit-corpus.sh "corpus: $(date -u +'%Y-%m-%d %H:%MZ')" articles state/seen.json
+      - name: Schedule the next poll (~60 min after this one started)
+        if: ${{ !cancelled() && vars.SCRAPE_CHAIN != 'off' && github.ref == 'refs/heads/main' }}
+        timeout-minutes: 70
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          start=$(date -d "$(gh run view ${{ github.run_id }} --json startedAt --jq .startedAt)" +%s)
+          wait=$(( start + 3600 - $(date +%s) ))
+          if [ "$wait" -gt 0 ]; then echo "sleeping ${wait}s"; sleep "$wait"; fi
+          gh workflow run poll.yml --ref main

@@ -1,72 +1,57 @@
 #!/usr/bin/env bash
-# commit-corpus.sh "<message>" <path>... — commit and push corpus changes from
-# any workflow, safe against concurrent pushers (poll / backfill / index).
-# Article files have unique names, so the only contended files are generated
-# (README.md pages and YYYY/MM/manifest.jsonl under articles/), single-writer state files, or
-# append-only logs (index/*.jsonl, articles/latest.log): plain rebase, and on
-# conflict union-merge the append-only files (concatenate both sides, sort -u)
-# so no upstream lines are dropped, take this run's side for everything else,
-# then regenerate the index from the merged tree so it is always complete.
+# commit-corpus.sh "<message>" <path>... — commit and push pipeline output from any workflow,
+# safe against concurrent pushers (poll / backfill / index each run in their own concurrency
+# group, so every hand-written file has a single writer). On a rebase conflict:
+#   - generated files (README.md pages, manifest.jsonl under articles/): either side, the
+#     regen below rewrites them from the merged tree
+#   - append-only files (*.jsonl, *.tsv, latest.log): union of both sides
+#   - anything else: fail loudly (a conflict there means two writers — a bug)
+# After rebasing, if this commit touches articles/, the corpus indexes are regenerated.
 set -euo pipefail
 msg="$1"; shift
-git config user.name 'ft-scrape-bot'
-git config user.email 'ft-scrape-bot@users.noreply.github.com'
+git config user.name 'scrape-bot'
+git config user.email 'scrape-bot@users.noreply.github.com'
 git add -- "$@"
 if git diff --cached --quiet; then echo 'nothing to commit'; exit 0; fi
 git commit -q -m "$msg"
+touches_articles=$(git diff --name-only HEAD~1 HEAD -- articles | head -1)
+
+resolve_conflicts() {
+  local f
+  while IFS= read -r f; do
+    [ -n "$f" ] || continue
+    case "$f" in
+      articles/*README.md|articles/*/manifest.jsonl)
+        if git checkout --theirs -- "$f" 2>/dev/null; then git add -- "$f"; else git rm -q -- "$f"; fi ;;
+      *.jsonl|*.tsv|*/latest.log)
+        # :2: upstream, :3: this run; either may be absent; awk 1 restores a missing newline
+        { git show ":2:$f" 2>/dev/null | awk 1 || true; git show ":3:$f" 2>/dev/null | awk 1 || true; } \
+          | LC_ALL=C sort -u > "$f.tmp"
+        mv "$f.tmp" "$f"; git add -- "$f" ;;
+      *) echo "unexpected conflict in $f (two writers?)"; git rebase --abort || true; exit 1 ;;
+    esac
+  done <<< "$(git diff --name-only --diff-filter=U)"
+}
+
 for i in 1 2 3 4 5; do
   git fetch -q origin main
-  if ! git rebase -q origin/main; then
-    # conflict: union-merge append-only files, take this run's side (--theirs
-    # during a rebase) for everything else; the index regen below rebuilds the
-    # generated files anyway
-    while true; do
-      unmerged=$(git diff --name-only --diff-filter=U)
-      if [ -n "$unmerged" ]; then
-        while IFS= read -r f; do
-          [ -n "$f" ] || continue
-          case "$f" in
-            articles/*/manifest.jsonl)
-              # generated: take either side, the regen below rewrites it from the tree
-              if git checkout --theirs -- "$f" 2>/dev/null; then git add -- "$f"; else git rm -q -- "$f"; fi
-              ;;
-            *.jsonl|*/latest.log)
-              # union of both sides from the index stages (:2: upstream, :3:
-              # this run); either may be absent (modify/delete), awk 1 restores
-              # a missing trailing newline so lines never fuse
-              { git show ":2:$f" 2>/dev/null | awk 1 || true; git show ":3:$f" 2>/dev/null | awk 1 || true; } \
-                | LC_ALL=C sort -u > "$f.tmp"
-              mv "$f.tmp" "$f"
-              git add -- "$f"
-              ;;
-            *)
-              # this run's side; if this run deleted it, keep it deleted
-              if git checkout --theirs -- "$f" 2>/dev/null; then git add -- "$f"; else git rm -q -- "$f"; fi
-              ;;
-          esac
-        done <<< "$unmerged"
-      fi
-      if GIT_EDITOR=true git rebase --continue; then
-        break
-      fi
-      # stopped again: loop for more conflicts, unless it is a real failure
+  if ! git rebase -q --autostash --empty=drop origin/main; then
+    until [ -z "$(git diff --name-only --diff-filter=U)" ] && GIT_EDITOR=true git rebase --continue 2>/dev/null; do
       if [ -z "$(git diff --name-only --diff-filter=U)" ]; then
-        git rebase --abort || true
-        echo "rebase failed (attempt $i)"; sleep $((i * 10)); continue 2
+        git rebase --abort || true; echo "rebase failed (attempt $i)"; sleep $((i * 10)); continue 2
       fi
+      resolve_conflicts
     done
   fi
-  # regenerate indexes from the merged tree; this also moves any legacy
-  # articles/YYYY-MM-DD/ files (from older code) into articles/YYYY/MM/DD/
-  node --input-type=module -e "import { rebuildIndex } from './md.mjs'; rebuildIndex('articles')"
-  [ -d articles ] && git add -A -- articles
-  if ! git diff --cached --quiet; then
-    if [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ]; then
-      # HEAD == origin/main: amending would rewrite someone else's commit
-      git commit -q -m "index: regenerate from corpus"
-    else
-      # --allow-empty: the regen can revert this run's only change
-      git commit -q --amend --no-edit --allow-empty
+  if [ -n "$touches_articles" ]; then
+    node scripts/rebuild_index.mjs
+    git add -A -- articles
+    if ! git diff --cached --quiet; then
+      if [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ]; then
+        git commit -q -m "regen: corpus index"   # never amend someone else's commit
+      else
+        git commit -q --amend --no-edit --allow-empty
+      fi
     fi
   fi
   if git diff --quiet origin/main HEAD; then echo 'nothing to push (already upstream)'; exit 0; fi

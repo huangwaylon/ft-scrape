@@ -1,0 +1,44 @@
+{
+  "url": "https://www.ft.com/content/3e9d5554-0c97-4af5-99f5-a051fc6078ff",
+  "barrier": null,
+  "title": "Hyperscaler valuations are not OK",
+  "description": "The depreciation illusion that suppresses big-tech’s PE ratios",
+  "published": "2026-12-14T06:00:10.383Z",
+  "modified": "2026-12-14T06:00:10.383Z",
+  "site": null,
+  "pageTitle": "Hyperscaler valuations are not OK",
+  "paywallMarker": false,
+  "jsonld": {
+    "type": "NewsArticle",
+    "headline": "Hyperscaler valuations are not OK",
+    "datePublished": "2026-12-14T06:00:10.383Z",
+    "author": [],
+    "wordCount": 1083,
+    "hasArticleBody": true
+  },
+  "paragraphCount": 27,
+  "body": "Ryan Cummings\n\nRyan Cummings is an economist at Stanford Institute for Economic Policy Research (SIEPR), and a former staff economist at the White House CEA.\n\nSpending by the leading AI firms appears to be far outstripping any reasonable expectation of near-term profits. Markets are currently in a classic financial bubble due to excessive enthusiasm about the AI build-out, as I (along with my colleague Jared Bernstein) and many others have previously estimated.\n\nIn addition to requiring extraordinary growth to pay off, these investments have another effect: they make the valuations for the companies doing it look much more reasonable than what they might actually be.\n\nMore specifically, when the companies most heavily invested in AI — frequently referred to as hyperscalers — buy chips, servers or a data centre, this gets recorded in their books as a capital expenditure, or capex for short. But when the company calculates its earnings, it doesn’t subtract the total expenses associated with the AI build-out all at once. Instead, it spreads out the cost over the useful life of the asset, ie, it depreciates the expense.1\n\nFor example, imagine that a hypothetical hyperscaler — let’s call it Titanic Megalith UltraCorp, or T-MUC for short — buys $1bn of chips in 2027, whose expected useful life is five years. T-MUC wouldn’t subtract the full $1bn from its earnings in 2027. Instead, it would subtract $200mn in 2027, and every year after that until 2031, at which point the chips are beyond their useful life and thus are no longer depreciated.\n\nWhen there’s not an investment boom happening, capex is typically about 1.3x depreciation, as economic growth causes new capital to be added in addition to replacing old capital. That is, capex equal to depreciation would mean that a firm is simply replacing capital that is past its useful life with new capital.\n\nCapex being greater than depreciation, though, means the firm is not only replacing old capital but actively building new capital stock. The larger the capex/depreciation ratio is, the earlier in the investment cycle a firm typically is.\n\nThe table below shows this stylised example:\n\nThree years into the AI boom, capex is not only outstripping depreciation, but doing so in historic proportions. The figure below takes data on capex and depreciation from different industry sectors in the S&P 500 dating back to 1951 and compares each industry’s capex/depreciation ratio against its share of the total. The five hyperscalers in the S&P 500 — Oracle, Google, Amazon, Meta, and Microsoft — account for more than 40 per cent of all capex in the market, while capex is outstripping depreciation by 4.5x.\n\nNo other industry, in any year on record, comes close to having this much outsized capex relative to depreciation while also accounting for so much of the market’s overall investment:\n\n[Big]\n\nImportantly for valuations, when capex is so high relative to depreciation, the expenses associated with investment reflect earlier years which did not have such extravagant sums being spent. As a result, earnings are mechanically inflated, which drives down PE ratios.\n\nTo illustrate how much PE ratios might be attenuated by high capex/depreciation ratios, I adjust consensus 12-month forward earnings by setting depreciation equal to 76 per cent of capex, which is the median share for S&P 500 constituents since 1990. 2\n\nWhen depreciation is normalised to its historical average, the earnings benefit disappears, as the chart below shows. The collective S&P 500 hyperscaler PE ratio jumps to 92x, five times the current unadjusted PE ratio.\n\nIncluding SpaceX (which is not in the S&P 500) increases the collective hyperscaler PE ratio to 231x. Both ratios are substantially higher than the richly valued telecom carriers during the dotcom boom:\n\n[Big]\n\nOf course, looking at a single valuation ratio doesn’t tell the whole story. Another metric commonly used by analysts is price to free cash flow, which measures how much investors are willing to pay for $1 of actual cash generation rather than $1 of accounting profit. Here, the story looks much worse.\n\nHyperscalers are essentially spending all of their cash flow on the AI build-out, so the results are literally off the charts. The current Price/FCF of the five S&P 500 hyperscalers is 345, more than 3.5x the communications sector at the peak of the dotcom bubble: 3\n\n[Big]\n\nHere, though, it’s important to remember that hyperscalers have cash-cow businesses, so it would be a mistake to interpret the above graph as showing that investors are willing to pay $345 for every $1 of cash generation. The hyperscalers, after all, could reduce their AI investments and return to harvesting cash from advertising and server rental.\n\nTo get a sense of what their Price/FCF would look like without a build-out, I run an exercise where capex is reduced to depreciation; thus, cash leaving the company is going towards things like interest on debt that they took out to pay for existing AI capex, and for lease commitments that have already started. When this adjustment is made, the hyperscalers’ P/FCF ratio declines dramatically, but is still near an all-time high. With that being said, it remains substantially lower than the IT sector’s peak at the dotcom boom.\n\n[Big]\n\nWhile the hyperscalers in the S&P 500 are only five companies, they’re collectively nearly 20 per cent of the entire index by weight. SpaceX has a market value of around $1.9tn and is widely held in investor portfolios. If the buildout slows because of market jitters, then that will help fix some of these valuation issues, but it won’t be for reasons hyperscalers like.\n\n[1] Keeping in line with hyperscaler accounting practices, this is assuming straight-line depreciation with no residual value.\n\n[2] Using a window of 2012-2022 (10 years before the AI boom began) and 2000-2022 gives depreciation as a share of capex of 77 and 79 per cent, respectively.\n\n[3] This does not account for the impact on free cash flows of the accelerated depreciation benefits from the One Big Beautiful Bill Act (OBBA), which allows firms to substantially lower their cash tax bills in a single year by deducting the full cost of much of their capex in the year they spend it (instead of over the useful life of the asset). Without the OBBA-accelerated depreciation, FCF for the six hyperscalers would be negative.",
+  "media": [
+    {
+      "src": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff51191b8-0faf-41a5-9e1b-bbb801ddeb69.png?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1",
+      "alt": "",
+      "caption": ""
+    },
+    {
+      "src": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fad8275b5-e153-4bcd-b1cd-85c6fccce8be.png?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1",
+      "alt": "",
+      "caption": ""
+    },
+    {
+      "src": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ffee2a256-f379-49e3-9888-c8129c1af0ef.png?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1",
+      "alt": "",
+      "caption": ""
+    },
+    {
+      "src": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F107066f3-9eb4-455c-a69f-8a035f86d469.png?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1",
+      "alt": "",
+      "caption": ""
+    }
+  ],
+  "fetchedAt": "2026-12-15T03:30:04.938Z"
+}

@@ -1,84 +1,58 @@
-# ft-scrape
+# scrape
 
-Programmatic FT.com article fetching for periodic polling + content analysis.
+Archive a news site's articles as markdown, fetched through a real browser over the Chrome
+DevTools Protocol (Node >= 22, no npm dependencies) and run entirely on GitHub Actions.
+Everything site-specific lives in one profile, `sites/<name>/site.mjs`, selected with
+`SITE=<name>` (default `ft`, the Financial Times). Findings for the FT profile are in
+[`docs/`](docs/) — start with [`docs/2026-12-14-findings.md`](docs/2026-12-14-findings.md).
 
-Findings and research notes live in [`docs/`](docs/) — start with
-[`docs/2026-12-14-findings.md`](docs/2026-12-14-findings.md) for what was
-learned about FT's access-control layers and the working unlock.
+## Layout
+
+| Path | What |
+|---|---|
+| `sites/<name>/site.mjs` | site profile: URLs, id pattern, RSS feeds, sitemaps, listing selectors, unlock headers, extraction rules, lean hosts, sections |
+| `lib/browser.mjs` | browser launch, minimal CDP client, shared connection, tabs, lean request interception |
+| `lib/page.mjs` | article fetch + extraction (with retry), listing page loader |
+| `lib/corpus.mjs` | markdown rendering, `articles/YYYY/MM/DD/<id>.md` layout, generated READMEs + manifests |
+| `lib/state.mjs` | backfill shard slicing and state (append-only TSV) |
+| `lib/site.mjs`, `lib/util.mjs` | profile loader; CLI flags, atomic writes, retry lives |
+| `scripts/poll.mjs` | RSS poll → new articles |
+| `scripts/index_crawl.mjs` | crawl section listings → `index/<section>.jsonl` |
+| `scripts/sitemap_index.mjs` | archive sitemaps → `index/sitemap/YYYY-MM.txt` (sweep candidates) |
+| `scripts/backfill_shard.mjs` | fetch one shard: listing items, then the sitemap sweep |
+| `scripts/merge_shard_state.mjs`, `scripts/rebuild_index.mjs` | merge-job helpers |
+| `scripts/fetch_urls.mjs` | dev tool: fetch given URLs |
+| `articles/` | the corpus; see `articles/README.md` for the schema and filtering |
+| `index/`, `state/` | listing index + sitemap candidates; poll (`seen.json`) and backfill (`shard-<k>.tsv`) state |
 
 ## How it works
 
-FT bot-walls plain HTTP clients ("Security verification" JS/TLS challenge), so
-article HTML is fetched through a real **Brave** instance driven over the
-**Chrome DevTools Protocol (CDP)** — no Puppeteer/Playwright, just Node >= 22's
-built-in `fetch` + `WebSocket`.
-
-The Brave instance runs with a dedicated profile (`brave-profile/`) and an
-extension variant in `extension-ft-login/` (derived from
-[free-ft](https://github.com/arkadiyt/free-ft), `~/Documents/other/ft/`).
-Discovery is via FT's public RSS feeds (`https://www.ft.com/rss/<section>`),
-which plain curl can fetch.
-
-## Files
-
-- `ft_lib.mjs` — shared lib: Brave launcher, minimal CDP client, article extractor
-- `cdp_ft.mjs` — CLI: fetch one or more article URLs to JSON
-- `poll.mjs` — RSS poller: diff feeds against `state/seen.json`, fetch new articles
-- `test_strategy.mjs` — experiment with header strategies (googlebot/facebook/…) on a URL
-- `debug_page.mjs` — dump page structure for a URL (selector diagnostics)
-- `articles/YYYY/MM/DD/<uuid>.md` — the corpus, filed by publication date (UTC); `README.md` at every level and `articles/YYYY/MM/manifest.jsonl` (one line per article) are generated — see `articles/README.md` for the schema and filtering
-- `articles/latest.log` — one summary line per poll run
-- `state/seen.json` — dedupe store (uuid → first-seen metadata)
-
-## Tests
-
-```sh
-node --test test/*.test.mjs   # pure helpers + commit-corpus.sh against temp git repos
-```
+- **Fetching**: each article loads in a throwaway browser context (its own cookie jar) with the
+  profile's unlock headers. If the CDN bot challenge appears, the load is abandoned after 1 s and
+  retried in the same jar, which passes. Tabs are "lean": only the profile's hosts load, no
+  images/fonts/media. Up to 4 articles in flight per runner (the per-IP ceiling on CI).
+- **Discovery**: RSS (new articles), section listings (paginated, capped by the site), and the
+  monthly archive sitemaps (every article; the sweep keeps all of them — filter later via the
+  `sections` / `tags` / `source` frontmatter or the per-month `manifest.jsonl`).
+- **Workflows** (`.github/workflows/`): `poll` (hourly), `index` (listings + sitemaps, nightly),
+  `backfill` (4 shards, 50-minute rounds, self-chaining), `test` (on code pushes), `smoke`
+  (manual end-to-end check). Repo variables: `SITE` (default `ft`), `SCRAPE_CHAIN=off` stops
+  the self-chaining. Logs carry counts and titles only (the repo is public).
 
 ## Usage
 
 ```sh
-# fetch specific articles
-node cdp_ft.mjs "https://www.ft.com/content/<uuid>" --out out
-
-# poll all default feeds (home,world,companies,technology,markets,opinion,lex)
-node poll.mjs
-
-# poll a subset, cap fetches, dry run
-node poll.mjs --feeds home,technology --max 5 --dry-run
+node --test test/*.test.mjs                           # tests
+node scripts/fetch_urls.mjs <url> [url...] --out out  # fetch specific articles
+node scripts/poll.mjs --dry-run                       # what the poll would fetch
+SITE=ft node scripts/index_crawl.mjs --sections lex --max-pages 2
 ```
 
-`poll.mjs` is safe to run repeatedly: only unseen article UUIDs are fetched.
-A launchd/cron entry every 30–60 min covers a news cycle.
+Env: `SCRAPE_BROWSER` (browser binary; default: CI Chrome, else local Brave/Chrome),
+`SCRAPE_PROFILE_DIR` (default: a per-port profile under `.profiles/`, a temp dir on CI).
 
-## Extracted fields
+## Adding a site
 
-`url, title, description, published, modified, jsonld{type,headline,datePublished,wordCount},
-paragraphCount, body, barrier, fetchedAt, rss{feed,title,pubDate}`
-
-## Unlock strategy (tested 2026-12-14, see test/ua-matrix.jsonl)
-
-The `extension-ft-login/` variant rewrites every `main_frame` request to
-`*.ft.com` with:
-
-- `User-Agent: Twitterbot/1.0`
-- `Referer: https://twitter.com`
-- `Cookie: ...; FTCookieConsentGDPR=true` (appended)
-
-This unlocks **100% of tested articles** (12/12 from the daily RSS batch),
-including the ~35% behind the registration wall that the original
-LinkedIn-referer extension could not lift. FT serves full article bodies to
-what looks like Twitter's link-preview crawler arriving from twitter.com.
-No account needed. Ablation: UA + referer are both required; the
-`FTAllocation` null cookie and the consent cookie are not (consent cookie kept
-to skip the GDPR interstitial).
-
-Not working (verified): Googlebot/Bingbot/ia_archiver UAs (Cloudflare managed
-challenge never clears), all other social-crawler UAs alone, referer-only
-tricks, `?syn-` tokens, r.jina.ai, Wayback (archives the paywalled version).
-
-Architecture note: FT.com is Cloudflare-fronted. The "Security verification"
-page is a CF managed challenge solved in-page via JS (the real article is then
-swapped into the same document). So a JS-less HTTP client gets the challenge
-page, never the article — the browser is load-bearing regardless of headers.
+Copy `sites/ft/site.mjs` to `sites/<name>/site.mjs`, fill in its fields (set `dataRoot`, e.g.
+`data/<name>`, so its corpus and state live apart), and set the `SITE` repo variable (or run
+with `SITE=<name>`).

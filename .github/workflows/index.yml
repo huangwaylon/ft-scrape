@@ -1,0 +1,77 @@
+# index crawl: refresh the sitemap candidate list (plain HTTP) and crawl section listings into
+# index/<section>.jsonl (metadata only). Resumable via index/state.json; re-dispatches itself
+# while any section is incomplete and the run made progress. Kill switch: SCRAPE_CHAIN=off.
+name: index crawl
+
+on:
+  schedule:
+    - cron: '47 3 * * *' # nightly head refresh
+  workflow_dispatch:
+    inputs:
+      sections:
+        description: "Comma-separated sections, or 'all' (the site profile's sections)"
+        default: 'all'
+      since:
+        description: 'Crawl back to this ISO date (empty = the site profile default)'
+        default: ''
+      max_pages:
+        description: 'Page cap per section'
+        default: '600'
+      concurrency:
+        description: 'Listing pages loaded at once'
+        default: '4'
+
+permissions:
+  contents: write # index commit
+  actions: write  # self-dispatch
+
+concurrency:
+  group: index
+  cancel-in-progress: false
+
+env:
+  SITE: ${{ vars.SITE || 'ft' }}
+  SECTIONS: ${{ inputs.sections || 'all' }}
+  SINCE: ${{ inputs.since }}
+  MAX_PAGES: ${{ inputs.max_pages || '600' }}
+  CONCURRENCY: ${{ inputs.concurrency || '4' }}
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          ref: main
+          sparse-checkout-cone-mode: false # everything but the corpus
+          sparse-checkout: |
+            /*
+            !/articles/*
+      - uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
+        with:
+          node-version: 22
+      - name: Refresh sitemap candidates (new months + the 2 most recent)
+        continue-on-error: true # the crawl doesn't depend on it
+        run: node scripts/sitemap_index.mjs ${SINCE:+--since "$SINCE"}
+      - name: Crawl listings
+        id: crawl
+        run: |
+          cp index/state.json /tmp/state-before.json 2>/dev/null || echo '{}' > /tmp/state-before.json
+          xvfb-run -a node scripts/index_crawl.mjs --sections "$SECTIONS" ${SINCE:+--since "$SINCE"} --max-pages "$MAX_PAGES" --concurrency "$CONCURRENCY"
+      - name: Commit the index
+        id: commit
+        if: ${{ !cancelled() }} # partial progress resumes next run
+        run: |
+          .github/scripts/commit-corpus.sh "index: $(date -u +'%Y-%m-%d %H:%MZ')" index
+      - name: Continue while any section is incomplete
+        if: ${{ !cancelled() && steps.crawl.outcome == 'success' && steps.commit.outcome == 'success' && vars.SCRAPE_CHAIN != 'off' && github.ref == 'refs/heads/main' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUTS: ${{ toJSON(inputs) }}
+        run: |
+          left=$(node scripts/index_crawl.mjs --print-incomplete --sections "$SECTIONS" ${SINCE:+--since "$SINCE"})
+          if [ -z "$left" ]; then echo 'all sections complete'; exit 0; fi
+          if cmp -s index/state.json /tmp/state-before.json; then echo "no progress (incomplete: $left), stopping"; exit 0; fi
+          echo "incomplete: $left — dispatching the next crawl"
+          echo "$INPUTS" | gh workflow run index.yml --ref main --json

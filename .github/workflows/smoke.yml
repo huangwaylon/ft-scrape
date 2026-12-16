@@ -1,0 +1,43 @@
+# smoke: exercise the real fetch paths on a runner without committing anything — a short
+# backfill shard (listing + sweep), a listing head-refresh, an RSS dry run, one article fetch.
+name: smoke
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  SITE: ${{ vars.SITE || 'ft' }}
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/articles/*
+            /articles/*/*/manifest.jsonl
+      - uses: actions/setup-node@2028fbc5c25fe9cf00d9f06a71cc4710d4507903 # v6.0.0
+        with:
+          node-version: 22
+      - name: Backfill shard (2-minute budget, staging only)
+        run: |
+          xvfb-run -a node scripts/backfill_shard.mjs --shard 3 --of 16 --budget-minutes 2 --staging /tmp/smoke
+          cat /tmp/smoke/summary.json; echo
+          echo "STATUS $(cut -f2 /tmp/smoke/state.tsv | sort | uniq -c | tr '\n' ' ')"
+          find /tmp/smoke/articles -name '*.md' | head -3 | xargs -I{} sh -c 'grep -E "^(title|feed|published|word_count|paragraphs|sections|source):" {}; echo'
+      - name: Listing head refresh (one section)
+        run: xvfb-run -a node scripts/index_crawl.mjs --sections unhedged --concurrency 2
+      - name: RSS dry run
+        run: node scripts/poll.mjs --dry-run --max 3
+      - name: Fetch one article
+        run: |
+          url=$(node scripts/poll.mjs --dry-run --max 1 | grep -o '"url":"[^"]*"' | head -1 | cut -d'"' -f4)
+          [ -n "$url" ] && xvfb-run -a node scripts/fetch_urls.mjs "$url" --out /tmp/fetch | cut -c1-300 || echo 'no new RSS item to fetch'

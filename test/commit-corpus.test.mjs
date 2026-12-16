@@ -3,10 +3,10 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { appendFileSync, copyFileSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { appendFileSync, copyFileSync, cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { HERE } from '../ft_lib.mjs';
+import { HERE } from '../lib/util.mjs';
 
 const SCRIPT = join(HERE, '.github', 'scripts', 'commit-corpus.sh');
 const git = (cwd, ...a) => execFileSync('git', a, { cwd, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
@@ -15,20 +15,22 @@ const commitCorpus = (cwd, msg, ...paths) =>
 const article = (title) => `---\ntitle: "${title}"\nfeed: "markets"\n---\n\n# ${title}\n\nBody.\n`;
 
 function setup() {
-  const root = mkdtempSync(join(tmpdir(), 'ft-commit-'));
+  const root = mkdtempSync(join(tmpdir(), 'scrape-commit-'));
   const origin = join(root, 'origin.git');
   git(root, 'init', '-q', '--bare', '-b', 'main', origin);
   const seed = join(root, 'seed');
   git(root, 'clone', '-q', origin, seed);
   git(seed, 'config', 'user.name', 't'); git(seed, 'config', 'user.email', 't@t');
-  copyFileSync(join(HERE, 'md.mjs'), join(seed, 'md.mjs'));
+  for (const d of ['lib', 'sites']) cpSync(join(HERE, d), join(seed, d), { recursive: true });
+  mkdirSync(join(seed, 'scripts'));
+  copyFileSync(join(HERE, 'scripts', 'rebuild_index.mjs'), join(seed, 'scripts', 'rebuild_index.mjs'));
   mkdirSync(join(seed, 'articles', '2024', '01', '01'), { recursive: true });
   mkdirSync(join(seed, 'index'));
   writeFileSync(join(seed, 'articles', '2024', '01', '01', 'a.md'), article('A'));
   writeFileSync(join(seed, 'articles', 'latest.log'), '{"ranAt":"1"}\n');
   writeFileSync(join(seed, 'index', 'markets.jsonl'), '{"url":"u1"}\n');
   writeFileSync(join(seed, 'index', 'state.json'), '{"v":0}\n');
-  execFileSync('node', ['--input-type=module', '-e', "import { rebuildIndex } from './md.mjs'; rebuildIndex('articles')"], { cwd: seed });
+  execFileSync('node', ['scripts/rebuild_index.mjs'], { cwd: seed });
   git(seed, 'add', '-A'); git(seed, 'commit', '-q', '-m', 'seed'); git(seed, 'push', '-q', 'origin', 'main');
   const clone = (name) => { const d = join(root, name); git(root, 'clone', '-q', origin, d); return d; };
   return { root, origin, a: clone('a'), b: clone('b'), cleanup: () => rmSync(root, { recursive: true, force: true }) };
@@ -72,7 +74,7 @@ test('modify/delete conflict on a generated file does not abort the script', () 
     writeFileSync(join(a, 'articles', '2024', '01', '01', 'b.md'), article('B'));
     commitCorpus(a, 'a', 'articles');
     git(b, 'rm', '-q', 'articles/2024/01/01/a.md');
-    execFileSync('node', ['--input-type=module', '-e', "import { rebuildIndex } from './md.mjs'; rebuildIndex('articles')"], { cwd: b });
+    execFileSync('node', ['scripts/rebuild_index.mjs'], { cwd: b });
     const out = commitCorpus(b, 'b', 'articles');
     assert.match(out, /pushed: b/);
     const check = join(root, 'check');
@@ -106,17 +108,3 @@ test('nothing staged: exits cleanly without committing', () => {
   } finally { cleanup(); }
 });
 
-test('legacy flat articles/YYYY-MM-DD/ files from older code are moved into YYYY/MM/DD on commit', () => {
-  const { a, origin, root, cleanup } = setup();
-  try {
-    mkdirSync(join(a, 'articles', '2024-01-04'), { recursive: true });
-    writeFileSync(join(a, 'articles', '2024-01-04', 'd.md'), article('D'));
-    commitCorpus(a, 'legacy', 'articles');
-    const check = join(root, 'check2');
-    git(root, 'clone', '-q', origin, check);
-    assert.ok(existsSync(join(check, 'articles', '2024', '01', '04', 'd.md')));
-    assert.ok(!existsSync(join(check, 'articles', '2024-01-04')));
-    assert.match(readFileSync(join(check, 'articles', '2024', '01', 'manifest.jsonl'), 'utf8'), /"id":"d"/);
-    assert.match(readFileSync(join(check, 'articles', 'README.md'), 'utf8'), /2 articles/);
-  } finally { cleanup(); }
-});

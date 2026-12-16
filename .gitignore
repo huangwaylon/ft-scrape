@@ -1,17 +1,15 @@
 .DS_Store
 node_modules/
-out/
-backfill-out/
-# browser profiles (accumulate cookies)
+# local browser profiles (cookies)
+.profiles/
 brave-profile/
-ua-test-profile/
 index-profile/
-# cloudflare oauth/config backup dir
-.wrangler-home/
-# local raw JSON fetches stay local (the repo corpus is markdown)
-articles/**/*.json
-# browser profile state (cookies)
+ua-test-profile/
+# local outputs
+out/
+test/out/
+backfill-out/
+*.tmp
 .env
-
-# wrangler local cache
 .wrangler/
+.wrangler-home/
