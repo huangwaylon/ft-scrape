@@ -1,6 +1,6 @@
 # 2026-12-16
 
-30 articles · [December 2026](../README.md)
+31 articles · [December 2026](../README.md)
 
 - [Asia’s capex supercycle lives on](a03a4ada-a26b-45c3-95d0-6897f04f2c84.md) · *world*
 - [Every UK household to pay £150 levy to fund the BBC](93285e9e-72e3-44ca-87a7-adbd441e958f.md) · *world*
@@ -32,3 +32,4 @@
 - [How should Europe deal with a mercantilist China?](03583f89-f8b2-4b82-8fc3-ee14fea4a323.md) · *home*
 - [Andy Burnham’s Manchester City problem](902d295e-8e87-409a-83e9-9bb81bd44e23.md) · *world*
 - [Banks are booming, fears are mounting](d9ca4b76-1cea-4f1c-abda-89548599f792.md) · *world*
+- [Allies must provide long-term funding for Ukraine, urges Nato’s former chief](908e3802-6835-48dd-b1d9-5bdcd4a0db0e.md) · *world*
