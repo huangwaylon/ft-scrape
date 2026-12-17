@@ -1,0 +1,87 @@
+# 2023-05-04
+
+83 articles · [May 2023](../README.md)
+
+- [Rishi Sunak and Keir Starmer go head to head in battle for local council seats](2b79aea6-afcc-46b6-8f3e-0f21cc7f0564.md) · *ft*
+- [Looking at London through the eyes of three contemporary photographers](ab5fe576-2a93-4419-acac-0e5bef1b841f.md) · *ft*
+- [Swear to King Charles? So help me God](18d584f4-6c19-49c1-b55c-a3af9c4a1140.md) · *ft*
+- [Sri Lanka’s farmers learn lessons from organic debacle](3c9094eb-12bb-4058-acea-35b0240fa665.md) · *ft*
+- [13 lessons from a climate change diplomat with months left to live](5d307386-8896-4fcc-a9fe-b10678775e10.md) · *ft*
+- [Paris shaking off ‘backwater’ tag as international banks expand](0b987c8b-014e-4e1b-982c-c9b808efa04d.md) · *ft*
+- [Traders grow wary of ‘unloved’ bitcoin rally](672e8853-4d4f-4dc1-a8b4-f676f03d8279.md) · *markets*
+- [Hungary makes changes to judiciary to comply with EU demands](37ab72eb-b187-4589-97c7-37875ebac123.md) · *ft*
+- [Fish exports are a drop in the ocean next to overseas student fees](6cb2a75d-e5e8-4005-b268-45baf5f138b1.md) · *ft*
+- [Energy costs create headwinds for vertical farms](bfb334fe-d53e-405c-956a-304d5abcd9ee.md) · *ft*
+- [Fed hints it might pause rate hikes](d887cc7a-2e78-407a-b434-12b53a0c93bc.md) · *ft*
+- [Chinese tourist spending rebounds to pre-pandemic levels in boost to economy](70c6fcf5-a433-4e16-a52a-96f4e27fdbaa.md) · *ft*
+- [Win’s world](ed2897b5-a925-4274-a19b-98e7bc6afec1.md) · *alphaville*
+- [Feel the farce with your very own R-Star Wars memorabilia](4fddeca8-6744-4f13-940a-3133423f4a56.md) · *alphaville*
+- [Maersk warns of ‘radically changed’ world as profits tumble](c9808a10-a9d9-45ee-ac80-3da93172f290.md) · *ft*
+- [ChatGPT ‘portfolio’ outperforms leading UK funds](c8de53ac-6978-4b88-b7ed-7cdbcbfebbbf.md) · *markets* (technology)
+- [How ‘local’ are the local elections?](1cf1b54c-8e58-41b8-a0c0-f95fe8600b93.md) · *ft*
+- [US rejects Kremlin claims it was behind drone attack](34fe3efd-9951-48c2-8051-e4af7705c1c2.md) · *technology*
+- [We have gone back to bailing out the banks](65d1576b-5931-4a79-958f-1fffc1156b66.md) · *ft*
+- [Cities are back. Here’s how to make them work better](940244d7-a45a-4a02-8075-fd6c6536d83f.md) · *ft*
+- [The Guest — a transgressive woman in a transactional relationship](3c348119-0802-4426-8a87-9d647b596225.md) · *ft*
+- [Nessa, London: ‘It feels a bit like the future’ — restaurant review](71ce69d7-69ec-4e04-827f-a3a5ddadaa0b.md) · *ft*
+- [Can we reclaim stamp duty on our new home?](2fe27d2a-d8c4-4ebe-a540-d60e799b96b0.md) · *ft*
+- [Oliver Stone’s plan to revive nuclear power](222cf0e2-2a43-4181-adcd-656c2398d605.md) · *ft*
+- [Canada’s TD Bank calls time on acquisition of US lender First Horizon](2b133412-3f62-4220-9b47-a369d8c859b8.md) · *ft*
+- [How technology reinvented chess as a global social network](5758fb6f-65c9-4423-b969-7ea2a207081b.md) · *technology*
+- [Film producers Working Title: ‘Every movie still comes down to: cover your nuts and jump’](3cf9a683-6d98-49ba-80c6-c301c6c64810.md) · *ft*
+- [Lithium’s shale oil moment](0639cdc0-9863-4736-a9f2-1b6c433f9369.md) · *alphaville* (markets)
+- [Chinese group Putailai to build Europe’s largest anode factory in Sweden](80d34254-3e12-4fa7-8f02-fdceb1c2fa2e.md) · *ft*
+- [ECB raises rates as Christine Lagarde warns of ‘more ground to cover’](bd3c28cc-3407-45a9-9c72-9c89c9aa9740.md) · *ft*
+- [The House of Doors — adultery and intrigue in 1920s colonial Malaya](a225e9b6-f324-44b1-bf27-f547b7c33ebc.md) · *ft*
+- [PDD: Chinese ecommerce group seeks shelter in Ireland](7a330fd4-f989-447b-9743-ed6a232467be.md) · *lex*
+- [Adani Group exits Myanmar with sale of port business](9e62df75-4b01-43f7-8001-cda6c2875ff0.md) · *ft*
+- [Bank of England looks to cut City wrongdoing penalties to incentivise co-operation](e73543fe-4766-41a0-863a-718006ec523e.md) · *markets*
+- [For Hongkongers in Britain, democracy is something to be worked at](4094e566-9c54-42ef-95ac-068e2f625985.md) · *ft*
+- [US authorities probe Goldman Sachs’ role in SVB collapse](4b4eb2ae-6858-4ea9-9151-b68d336b72e0.md) · *markets*
+- [UN experts condemn ‘imminent’ execution of Saudi protesters](0d393a6c-8227-45b8-b193-b14ac6a79c9c.md) · *ft*
+- [Russell Maliphant embraces abstract expressionism in Vortex at Sadler’s Wells](9a846081-8c5c-47a2-9f14-ddd3ef42aa5c.md) · *ft*
+- [Western Alliance shares recover after it denies report of potential sale](bf2bd5af-1e55-4be3-b29d-f5cae9533b29.md) · *ft*
+- [Chinese companies told to step up data checks on auditors](01463f53-73ce-4fbd-bc90-a439ddae638e.md) · *markets* (technology)
+- [UK mortgage approvals beat forecasts to hit five-month high](c5e2fbdb-50f5-4ba7-a978-b9fa2cef85fe.md) · *ft*
+- [Former German chancellor Gerhard Schröder has no right to Bundestag office, says court](4dd957dc-a91b-4a93-bc03-c0225408b250.md) · *ft*
+- [Britain needs more than a streamlined coronation](c23bb75f-1f9b-4c3f-a8a4-5ceb5a670067.md) · *ft*
+- [Tatjana von Stein’s theatre of interiors](1c8b0040-efde-44d6-9177-98324fd0d391.md) · *ft*
+- [UK and EU finding more and more areas of mutual interest](1d99aa38-30da-4c1c-b3ab-284b95367ce8.md) · *ft*
+- [Guardians of the Galaxy Vol 3 film review — Marvel’s space misfits misfire](2f8e6cdf-854e-4d5c-8698-bdfac35443f6.md) · *ft*
+- [Pamfir film review — Ukrainian drama portrays a pre-invasion tinderbox](7c1ea2d5-4c42-4e32-b3b5-3a32057a0bef.md) · *ft*
+- [Virgin Money: conservative loan provisioning highlights risks](c6d445e5-de22-47af-92fa-04f5b0c86f5c.md) · *lex*
+- [What could usefully happen in the UK’s ‘big tent’ conversation on pay](f9cd01bd-89d1-4d54-9e73-cb575d22b5b0.md) · *markets*
+- [The rate raising cycle is moving into its final stages](e1577b0f-6d91-49bb-8aaf-3df375703c25.md) · *ft-view*
+- [Banking crisis/private equity: bargain prices create huge opportunities](615701db-3d05-4b26-aad9-f03c7bf99430.md) · *markets* (lex)
+- [UK plans to widen list of valid voter photo ID amid concerns over turnout](b997b945-dd23-4e83-9ac5-e599c1850ffe.md) · *ft*
+- [RMT votes to extend strike action in dispute with UK train operators](0562a312-5cc7-4603-a4f4-26099d4d6aa3.md) · *ft*
+- [Gove to speed up housing reforms to help tenants and leaseholders](e70070fd-f6bb-4739-b6c7-f429899f4fec.md) · *ft*
+- [Oaktree Capital’s Howard Marks to undergo cancer treatment](6891fe1e-3feb-40f3-ba45-6f83326b5864.md) · *ft*
+- [FirstFT: All eyes on US jobs data](b0e90687-4e43-46cd-a871-4d0d5c601bc2.md) · *gillian-tett*
+- [Correction: Randy Fine](fc7a63cd-5699-4b86-86fd-c5b45bfadedf.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](030fd015-4cc9-4267-83a3-8d969a8ddf7c.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](066d37c4-26b2-4fbd-9d9e-06cf2bee9af2.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](1a13c65c-8bd7-4592-a34e-cb6b9ff9e356.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](1bd11649-c21f-4b6e-8355-33c670908615.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](2212a14c-ef73-4756-b910-e3cf0ea39b03.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](311f9334-cd20-48fe-b499-9a60049c1137.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](3ad6bf3f-a114-479c-bd5c-47bfb2b541a3.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](3e792460-c2de-4b28-80d3-5759e8b1dc6a.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](447149d8-c795-430a-8e4a-e055fa96eb77.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](4cbc5326-8a27-42f9-8544-db82d6794691.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](5a03f56b-88eb-4153-9deb-3ed08e8d1eb6.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](67a3d1fb-1081-4484-9039-c0812703f495.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](7b88fa56-7978-4dfd-91a6-fd6a6c33acaa.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](a0fb6a57-f258-4430-b418-9e77d4d64039.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](af7a786b-94d5-471a-ba3a-9949b70024d8.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](afd9bb8c-e04f-4ea2-8738-9dcf3cb1e3d9.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](c2a7492f-f6a9-48dc-bf0d-0ce57acce2ff.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](c5cc396a-9f0a-487d-b016-6a953216f607.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](c905c94b-4953-431b-9a84-e3658c454ff7.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](d06f3650-43ce-4e56-b303-e606920b281e.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](e1709f50-38e4-472b-9be8-583b5d4f3031.md) · *ft*
+- [FT Crossword: Number 17,406](1b5abbff-4e10-4ad4-9e49-0d7920347fc3.md) · *ft*
+- [Letter: Churchill’s weighing scales are not the best analogy](f14458dc-0ef2-4232-80a3-c6d9f9a7255e.md) · *ft*
+- [Letter: Home is where Britons should learn arithmetic](e10dba4c-a5a8-42e2-930b-f95d6bad8997.md) · *ft*
+- [Charles Windsor to finally get his crown](5101aeba-2f17-4400-8329-73f06e5675e2.md) · *ft*
+- [Apple: ‘hey Siri, can you raise the dividend?’](9bae7830-ef26-4eee-9e51-43a74a4558d1.md) · *lex* (technology)

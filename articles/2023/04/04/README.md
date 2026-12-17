@@ -1,6 +1,6 @@
 # 2023-04-04
 
-121 articles · [April 2023](../README.md)
+131 articles · [April 2023](../README.md)
 
 - [Trump to be indicted in relation to porn star pay-offs](f1906aa4-8ccb-4ede-b540-afa8af2c6143.md) · *ft*
 - [Allwyn planning to bid for majority stake in Irish lottery](0ca3be04-c413-4c82-8760-3fe9e3590506.md) · *ft*
@@ -13,8 +13,11 @@
 - [India’s Axis Bank chief warns over risks of slowing growth](e00e6cd1-bf53-4248-93c4-43fc717d9a19.md) · *ft*
 - [Bring on l’eau de l’algorithm](2aa974a9-de21-4b40-872a-29d08bc25500.md) · *technology*
 - [Investment masterclass: ‘Money is basically a fiction’](31579f7b-745f-42ac-84a0-c3d5634ce4d4.md) · *ft*
+- [The quantum revolution: Brain waves](c02331c9-c651-4a37-9c94-bf61dcfe4d0a.md) · *technology*
 - [Brussels calls on China to use influence with Russia to rein in war](d9b3fa90-ed86-431a-8942-896257f60c2e.md) · *ft*
+- [Gender equality ETFs delivered best performance yet in 2022](957c8255-f2a9-4a9c-8c40-7c0fe42af26e.md) · *markets*
 - [Shorter life expectancy gives UK pensions an unexpected windfall](8af4e821-1e14-4c6a-a98c-1b670851b38c.md) · *ft*
+- [French police deploy rough tactics at anti-government protests](951e49de-69b4-4420-bcae-73a110a57171.md) · *ft*
 - [UK scales back probe into Mikhail Fridman four months after raid in London](132851c0-5a5c-4205-a621-518974a98838.md) · *ft*
 - [How Spain has taken on the problem of precarious work](293aa201-c63b-4144-86b9-84e7bd892d69.md) · *ft*
 - [Fatal fire at migrant centre follows mounting tension at US-Mexico border](86644fdf-a32a-4fb3-a12c-78b7ec57e767.md) · *ft*
@@ -22,6 +25,7 @@
 - [Free reader event: What they don’t teach you about money](09775fd0-c03c-4261-bf4b-2d10803d705f.md) · *ft*
 - [WWE’s McMahon rises from the ashes, again](69e183ff-f445-4255-8190-4ad6da0176fe.md) · *ft*
 - [Illumina battle with regulators threatens cancer breakthrough, warn Grail alumni](88695820-f343-4eea-825e-f6d36db7cbc7.md) · *ft*
+- [Tunisia’s ‘hostile environment’ pushes migrants across Mediterranean](c5304e43-785a-4fee-b9fa-115f8491c92f.md) · *ft*
 - [London office market lags behind pre-Covid levels despite more deals](37771551-5277-423b-896e-4720db3e4b13.md) · *ft*
 - [Texas leaders threaten wind and solar boom with legislative push](f0f38eec-6cec-49bc-9390-ed4ac4402525.md) · *markets*
 - [Gilbert & George Centre — deceptively magnificent within a slice of the old East End](ce577b11-38b7-4f07-9a91-72e01a85c1cd.md) · *ft*
@@ -31,6 +35,7 @@
 - [EU pressures China to help end war in Ukraine](230ffd83-9afc-4cef-99ce-bd05b8b3839f.md) · *ft*
 - [The quantum revolution: brain waves](3bce4d6c-c505-44a3-9acf-0783d9468a5c.md) · *ft*
 - [Art Basel/UBS report finds slowing growth despite big-ticket successes](60666266-4d5f-4a8b-9f02-ea4650fed1a6.md) · *ft*
+- [FTAV’s further reading](c827d01d-bb9c-4841-8e79-2200ea710cb1.md) · *alphaville*
 - [Opec isn’t scaring anyone](535de452-e27d-4b8b-84bf-58ab4e910e86.md) · *unhedged* (markets)
 - [Investment masterclass: ‘Money is basically a fiction’](9c5211ab-fa90-4f1b-a8f7-590cfbabcbdb.md) · *ft*
 - [Virgin Orbit files for bankruptcy protection in US](d27cc6ab-43af-4694-8678-2f18415537e8.md) · *ft*
@@ -43,6 +48,7 @@
 - [Sacred Foundations: how the medieval church made modern Europe](32fd06c2-d5d5-49b3-a62a-dc4c3018dd60.md) · *ft*
 - [Sterling hits 10-month high as recession fears ease](343c515c-04f0-4f21-b56e-ccbd24ca0043.md) · *markets*
 - [Five stars for Die Frau ohne Schatten, Baden-Baden — wrenching, unmissable take on Strauss’s opera](0560ad72-13c0-4769-a493-b53f8fc93cd2.md) · *ft*
+- [Virgin Media glitch left thousands of UK customers without broadband](d1aea25a-bcd6-4691-9bb9-380dc4e068c4.md) · *ft*
 - [Jamie Dimon says regulations stoked banking turmoil](3dd7a8bd-2c57-4dc9-b674-7cf00c80289e.md) · *ft*
 - [Florentines view American visitors with ambivalence — as one student found to her cost](cad83429-11dd-4599-a59f-cc922bbadaa4.md) · *ft*
 - [Erdoğan’s authoritarian bargain collapses in Turkey](fd31eff7-b5e2-4424-82ed-215a93837c27.md) · *ft*
@@ -54,13 +60,16 @@
 - [SMFG/Wall Street: hiring plan is well-timed — retention is a longer game](af073f9d-4cf3-4066-ac66-cfeeee20aa58.md) · *lex*
 - [EU housing market boom ends with first quarterly price fall since 2015](c6a5e76e-522d-4219-8604-8ca732d0d537.md) · *ft*
 - [TikTok censured for misusing children’s data](36ac09ac-1066-4695-925d-d15525ea6d9b.md) · *technology*
+- [The FT Alphaville Pub Quiz returns](921a7a09-2fb4-407a-8d86-efec0c5b797e.md) · *alphaville*
 - [Greater powers needed for high-performing NHS leaders, report finds](a156a53f-405e-47e5-9ac2-0fac5c3fb997.md) · *ft*
 - [Paris/e-scooters: a bump in the boulevard to profitability](9d3101c7-71d8-4b4a-9e4d-5470fc51ca62.md) · *lex*
 - [Saudi Arabia’s PIF discloses investments in dozens of buyout firms](ae208881-721e-4755-b10e-2a9fa54ecc37.md) · *markets*
 - [Mining tycoon Beny Steinmetz blames George Soros after losing bribery appeal](a436b0b3-7c9e-4185-903b-b2cb6bd0598f.md) · *ft*
+- [Fugitive businessman wanted in the US emerges in Russia](a19ece23-cdd2-4081-952c-3de6411c52b3.md) · *ft*
 - [L’Oréal/Aesop: deal tags premium beauty as absolutely fabulous](a4cb783c-ceda-48cd-8bf7-9896955fe5fe.md) · *lex*
 - [Sanjeev Gupta’s Wyelands Bank censured by Bank of England for regulatory failings](1517addf-738b-4663-928b-0c84153e1a16.md) · *markets*
 - [Two people killed in Israeli air strikes on Damascus suburb](f95369b0-76be-45ea-906a-6f0633c02add.md) · *ft*
+- [Glencore’s bid for Teck Resources revives animal spirits in race for copper](b2f6ec18-3d0f-4d27-bb76-c78d027e205f.md) · *markets*
 - [Frank founder charged with defrauding JPMorgan in $175mn sale](78dedc7f-be14-4938-8d15-5e51b4b7d61f.md) · *ft*
 - [The madness of the £25 Martini](e9831f74-3bb1-4bdc-ae35-21d5c14f13de.md) · *ft*
 - [US job openings fall to lowest level in almost two years](b7340b0f-7919-40d6-9f93-604f005e6551.md) · *ft*
@@ -97,6 +106,7 @@
 - [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](5d02ce50-7b5c-4b2d-b2f8-e313668cc545.md) · *ft*
 - [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](622d748e-b975-443b-8386-0be419ce77bb.md) · *ft*
 - [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](65aa771c-38ac-433c-bdf2-14ad4aed2844.md) · *ft*
+- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](69b7e044-7e8b-4f2b-985c-f847249abc12.md) · *ft*
 - [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](92721ecb-b1a9-4356-a306-7654a559cb8c.md) · *ft*
 - [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](97510eaf-85b2-4943-807b-025e35205162.md) · *ft*
 - [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](98034ced-6071-491f-90bc-70167c7dece5.md) · *ft*

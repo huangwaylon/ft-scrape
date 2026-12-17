@@ -1,88 +1,141 @@
 # 2023-04-21
 
-94 articles · [April 2023](../README.md)
+151 articles · [April 2023](../README.md)
 
 - [Chinese publishers ditch US books as geopolitical tensions mount](8194d0ce-2410-40bc-8a98-89cfe7dbcf72.md) · *ft*
+- [Letter: The satirical headline that greeted Obama’s election](d784c0e0-9a28-46d5-8787-bd093f20e86a.md) · *ft*
 - [Letter: If headhunters can do it, why can’t the Pentagon?](867032d5-b45d-431c-bf26-170a074ed6e9.md) · *ft*
 - [Letter: Britain has role in ending Brazil’s ‘blood gold’ trade](776982f6-e14f-4e38-ac45-2b8b4aad86a8.md) · *ft*
+- [Letter: UK export performance will puzzle Brexiters and Remainers](f328b9c8-f29b-49a7-8ff2-7d2c39a6534d.md) · *ft*
+- [What the UK should learn from Australia on pensions](3982889c-ebfc-4576-97c8-b0888f8b6f5c.md) · *markets*
+- [Britain’s middle classes feel the pinch in cost of living crisis](a9ec90f5-ade0-4d15-8160-1418000e3d49.md) · *ft*
+- [Credit Suisse bondholders sue](ff0d3865-9f7c-4dca-a1ed-c8531343d30e.md) · *ft*
 - [Playwright Suzan-Lori Parks on making art about Covid](8c2825ef-095f-4d8a-bfcf-22ebe7be9a5b.md) · *ft*
 - [Why fast fashion is still not available in green](8fed1e01-f685-4752-adc5-422b06493eee.md) · *markets*
 - [Emerge Canada’s debt to suspended ETFs described as ‘unusual’](f9b4e71a-3083-4014-93bd-aef6ef707b0b.md) · *markets* (equities)
 - [The never-ending brilliance of board games](2fe3bf14-4be0-4b19-b739-3943f837a879.md) · *technology*
+- [Charity warns of UK maths gender gap](473d04d4-666b-40cf-a08b-c4d0b83e9f9f.md) · *ft*
+- [The hidden heart of Cornwall](1b95d206-715e-4af4-8260-ca4c6579e580.md) · *ft*
+- [How Nashville became ‘ground zero’ for America’s culture wars](c7f2edaf-4f6e-42b6-9225-6c3bf67b41a4.md) · *ft*
 - [Credit Suisse investors sue Swiss regulator over bond wipeout](c2006389-58e9-4c50-ac18-85abced34991.md) · *ft*
+- [ETFs offer a route to much-needed bond market liquidity](54e937ee-9937-4a66-8c13-0f4064aad958.md) · *markets*
 - [How to find the perfect vintage wedding dress](a53067d0-4734-4f9d-a2a7-b775d6da2007.md) · *ft*
 - [US boutique adviser Centerview names first co-presidents](c930321b-2ede-4d45-bb60-bebc95ee1cd1.md) · *ft*
+- [Retrofit roadblocks: the struggle to make England’s older homes energy efficient](4eed17fa-0eec-4b5b-b35d-7da017c2bef2.md) · *ft*
 - [Ursula von der Leyen forged a bolder, stronger EU. Can she keep it?](d0bd82d1-8e7d-4379-9f59-630886c04293.md) · *ft*
 - [Chips with everything — but UK manufacturers are scarce](65a1eb8b-910a-4cd7-90cc-46f067bd0333.md) · *markets* (equities, technology)
 - [Heineken: price rises are not encouraging temperance](1f38ee07-988e-4789-89bc-e1c78e37a605.md) · *ft*
 - [What’s Bloomberg without Bloomberg?](bf14e2bd-b600-4caa-9b84-e45689d121c7.md) · *ft*
 - [How a small private equity firm took on ‘behemoth’ Fox — and won](5d4bfeb1-7ae5-4da1-9efe-0501373be4c6.md) · *markets*
+- [An open door for open banking](2b227007-3468-4b15-8117-68a30e0023a0.md) · *markets* (technology)
 - [Cecily Brown at the Metropolitan Museum review — guts, gore and the passage of time](dbeb5256-f11a-4f04-82eb-a9324be5599e.md) · *ft*
 - [What makes a whistleblower?](105b7789-98e4-45e0-9098-1d11415a2e79.md) · *ft*
 - [Ontario Teachers fund steers clear of crypto after $95mn FTX loss](29c67711-377c-4435-9c90-280852374e93.md) · *markets*
 - [European ‘honey laundering’ fightback targets Chinese sugar syrup](c05891ef-d7be-4b2b-92ec-e6c87a1d726c.md) · *ft*
+- [Beyond Amazon — curated marketplaces get sophisticated](c89ad5e5-096f-4030-9362-d8207f0abc94.md) · *technology*
 - [China is back, bringing profit and perplexity for western business](1b0bc6b3-b8aa-475f-9fe5-25b8584c26f3.md) · *ft*
 - [London’s parasitical housing market is driving away young families](d6bc22ed-d6d8-464b-b706-b4d478c6baf1.md) · *ft*
+- [Credit Suisse bondholders sue](a378699f-36c7-4129-8e40-bef487ed1f41.md) · *ft*
+- [Introducing Behind the Money: Night School](27682b7f-e5d5-4758-864b-ceb6604a4b53.md) · *technology*
 - [Playwright Suzan-Lori Parks on making art about Covid](deda557b-67bb-431d-87ab-80f7505d3a47.md) · *ft*
 - [Why an EU arms deal for Ukraine has been hijacked by Brussels bickering](ede0969c-8915-425d-b093-58bdbb3b7fce.md) · *ft*
 - [Rakuten Bank shares surge in Japan’s biggest IPO since 2018](e4dd859d-f56d-40dc-9a69-a4bd3d8a5e6d.md) · *markets*
 - [The half-life of high profits](b37fb250-0c1c-47e7-8a62-30956e20b625.md) · *unhedged* (markets)
 - [China’s foreign minister warns against interference in Taiwan](bd32232b-c975-4929-a9a9-2c9ca237abf6.md) · *ft*
+- [Los Angeles Philharmonic gives a knockout performance of Adès’s Dante — review](59848919-2e86-4878-8c9b-e44b0f1cb51d.md) · *ft*
 - [Les Abranis: Amazigh Freedom Rock 1973-1983 album review — anthemic Berber rock](32db6676-e3e9-48d6-940a-f5145e821b33.md) · *ft*
+- [UK retail sales fall 0.9% in March to miss forecasts](3a584ea0-ecd6-446b-8652-4e69512831bc.md) · *ft*
 - [Derren Brown TV review — trickery meets touching storytelling](5c91583e-2239-4be3-85bd-013af50236f0.md) · *ft*
+- [Companies desert CBI after second rape allegation](3ea3c17e-9cae-4438-8594-116aca0dce4e.md) · *ft*
 - [MEP pension fund set to run out of money by 2025](a1a83f2f-9661-4201-bf3e-1fb07f5c49d7.md) · *ft*
+- [Foreign carmakers confront ‘moment of truth’ in China](42b0b526-c094-4ed1-9f25-19075e06305b.md) · *ft*
 - [US stocks subdued as investors digest mixed corporate earnings](7f7d5200-48cc-4cb7-8a6d-5adf4c48d439.md) · *markets* (equities)
+- [The HTSI wedding special 2023](5a60a9e2-52d3-4080-ba4e-767c61040a5e.md) · *ft*
 - [The Pantone playground home of Olivia von Halle](b1619dce-2fc6-429e-958d-783f8b13df2b.md) · *ft*
 - [Wonky, weird and wonderful – wedding cakes with a difference](b681f6e4-53aa-4e55-9372-85d720898e2e.md) · *ft*
+- [Why Sunak wavered over fate of close ally](4ffd932e-be3f-491b-b89b-545edfc253a7.md) · *ft*
+- [White House party planner Jung Lee talks taste](98119ba8-cd0b-405d-9f41-3116c4761455.md) · *ft*
+- [Four dreamy destinations for romantic getaways](b42863d0-0540-4565-b0de-39e122a99abe.md) · *ft*
 - [Dominic Raab resigns as UK deputy prime minister over bullying claims](f0bec2c3-ab85-40c9-a375-e831b52f2308.md) · *ft*
 - [Jimi Hendrix Live in Lviv — Andrey Kurkov’s surreal stories of post-Soviet Ukraine](36c91b87-3bd1-446b-9495-c4a2bcbae2de.md) · *ft*
 - [Tesla increases prices of expensive models as fears rise over profits](deb0858b-7fa6-44b2-b337-4aa1c62d8ef5.md) · *ft*
+- [CBOE tells Goldman climate ETF it must find more investors](111774c6-d7ff-4404-8338-c23b27c7040d.md) · *markets*
 - [Everything but the Girl: Fuse album review — surprise return aims at a leap into the unknown](bba70aa3-a16b-44c0-aa66-d4c6fe470e26.md) · *ft*
+- [A liberal metropolitan elite apparently runs everything — if only](2c823694-7edd-4d6d-83a9-423e1e4afe56.md) · *ft*
 - [House museums #13: Elvis Presley’s Graceland](fe27d469-fbf1-43fb-b3e5-9aadcc322021.md) · *ft*
+- [Everyone ought to have an ottoman](53733f24-4c0e-497a-b251-7da926c56e17.md) · *ft*
+- [Jessie Ware shifts to funk and soul in That! Feels Good! — album review](7b1c02c8-70a0-426e-b8f3-364ede3460c4.md) · *ft*
 - [Dust Child — the stigmatised offspring of the Vietnam war](88da9909-2f72-425a-a696-634ab2846e52.md) · *ft*
 - [Chile’s president moves to bring lithium under state control](ebd48bbc-1390-4679-99fe-682975bbdba8.md) · *markets*
 - [Squaring fossil fuel holdings with climate pledges](643689cf-a8e4-4b80-8215-aa61568cfddc.md) · *markets*
+- [Why I got it wrong about offices, according to readers](8b6e0596-6b05-499e-8e9b-e86941bf91e2.md) · *ft*
 - [Debanking Schwab](89200af2-774b-4ff1-ac7e-543c54554b58.md) · *alphaville*
 - [Strong eurozone business activity raises prospect of rate rise in May](93dadbf6-3680-4bf0-868f-72918a154778.md) · *ft*
 - [Louvre director Laurence des Cars: ‘We have to face all the dark spots of our history’](f684d608-da22-4e22-9181-aa98e9f0d5ae.md) · *ft*
 - [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](03ef4680-b478-4059-ba57-de89df3b942e.md) · *ft*
 - [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](1b7eac13-4025-48b4-a7d1-e86c7ed9f5b1.md) · *ft*
 - [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](24d647a6-9dae-4cbc-9e61-dc241a456c02.md) · *ft*
+- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](2e7eeba0-ddf5-4046-95dd-8f41c83698b2.md) · *ft*
+- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](41f5588f-e3c5-451a-b9a4-b146b1ab8121.md) · *ft*
+- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](4420fb1f-447b-477a-8ddd-e31c3a2f28c7.md) · *ft*
 - [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](4952bcbc-6f4a-457e-82f1-c6b8e1407b28.md) · *ft*
 - [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](69bd33da-a3d6-44d9-8336-d9cb9877ae05.md) · *ft*
 - [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](6a5b26f5-59e1-4d9a-87f6-ec70fd675513.md) · *ft*
 - [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](70795ff3-55fd-467e-b4eb-d0b0374679aa.md) · *ft*
 - [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](7c170f60-7186-4a59-8d96-eb371a5d8e4b.md) · *ft*
+- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](894cbc1c-17bc-437c-9bc1-fbd4c4d2bc18.md) · *ft*
+- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](8d10ea96-2b47-4c8c-b1f1-cce942bf43d7.md) · *ft*
 - [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](a505ea60-62dc-49df-97f0-390cdcc4a589.md) · *ft*
 - [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](a5c6df6a-60dd-41db-b995-c16fb42bca37.md) · *ft*
 - [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](aa3c0751-f9ab-4063-bf65-c2fd9f3ca343.md) · *ft*
+- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](b17cd2f2-c508-4dc6-a8e1-3dec24aa7e71.md) · *ft*
+- [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](c4f481c6-950e-46bf-91c1-5720e0f0e7ba.md) · *ft*
 - [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](cbbc06e4-66d6-44ad-9027-5f5645fc0bfe.md) · *ft*
 - [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](d91e302e-0a36-4081-8a93-e8d2ec88ee76.md) · *ft*
 - [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](e9625d81-bf94-4722-b00b-2a4aaf156054.md) · *ft*
 - [UK business and politics: NatWest, EY and BMW quit CBI; Dowden named deputy prime minister](ece4921c-2d28-4bbf-9608-8e016853da92.md) · *ft*
 - [Procter & Gamble counters ‘greedflation’ claims after margins rise](caec37ea-bab5-44ac-a106-dcb8045457c2.md) · *ft*
 - [Britain’s economy is not back in the 1970s — yet](9d0ab216-e83f-404d-9a45-b2df5ef7be34.md) · *ft*
+- [Rakuten Bank: parent’s woes detract from Japan’s largest listing in five years](0268bd87-f4c1-4960-9672-467466316599.md) · *lex*
 - [FT Weekend Quiz solutions](c7a7c95c-5a01-4e35-964c-19911eeb33c2.md) · *ft*
+- [Norman Keevil: Super shareholder blocking Glencore’s bid to create mining giant](05a79f72-ba51-43cc-af6b-87f3bf928d4e.md) · *ft*
 - [UK economic activity picks up at swiftest rate in a year](fa9651d2-1289-4c42-9c06-7ba405901b8d.md) · *ft*
+- [FT Weekend Magazine Crossword Number 636](3ec38219-e29a-4d8c-8f56-1ac1ebdc3e98.md) · *ft*
 - [Autonomy founder Mike Lynch loses bid to appeal against extradition to US](f576a552-8b85-4bea-a7e3-f7fe09036a18.md) · *technology*
 - [Royal Mail strikes pay deal with union](189aea0d-82b7-4914-a594-69f2628955f6.md) · *ft*
 - [Rupert Murdoch pays a high price for his Fox News buccaneers](5131ac9a-068b-4fe1-8763-e19a2c1ae823.md) · *ft*
 - [The rise and fall of Ron DeSantis](85997025-fe09-4a98-abee-587db5292e90.md) · *ft*
+- [The Diplomat, Netflix review — an embarrassment to the embassy](59538a2f-6298-44b7-b007-10cd54b6dc61.md) · *ft*
 - [Closure of BuzzFeed News marks end of an era for digital media](25c0a27a-8b0b-4e60-af15-6e81b7b886e2.md) · *technology*
+- [Deloitte to cut 1,200 jobs in the US](b0580bfc-c053-49ad-ac89-5fc8ab379d26.md) · *ft*
 - [Is a Labour win over the Conservatives inevitable in 2024?](e2328391-f147-476a-9a8d-416cf4b42620.md) · *ft*
+- [Woodford compensation payout still ‘uncertain’](b61acc4e-495b-4af7-857e-df882d4cf8ad.md) · *markets*
+- [Ferragamo: size is an issue for luxury brands](73bc6fd1-ee32-4eac-95a5-fdb8ec50097d.md) · *lex*
 - [Nederlands Dans Theater, Sadler’s Wells review — superb technique, questionable choreography](6b580527-081c-4461-a234-25feac46b05b.md) · *ft*
+- [Blue, London Coliseum review — grief, race and police brutality](c5dd4a2b-ff25-4b3a-9075-e7b0a0cbd81f.md) · *ft*
 - [US warns European allies about Russian efforts to evade sanctions](07da95be-909f-4fc5-89fb-7262b41a519e.md) · *ft*
 - [Having a ‘threshold’ for bullying is out of date](6522f0d4-735e-420f-a19b-25508d1213bf.md) · *ft*
 - [Direct action has a long and noble history](c4455f9f-112c-43e2-bba4-5bc170f034ff.md) · *ft*
 - [Plant some climbers for wall-to-wall happiness](250f4ed2-4d8b-425e-b462-f46e46f83857.md) · *ft*
 - [The Lex Newsletter: earnings will bring tech stock rocket back down to earth](6daba3c5-13ca-4352-8e51-3f169f2a53fe.md) · *lex*
+- [Pierre Lacotte, ballet archaeologist, 1932-2023](126d4a4d-9e90-4a2f-89ef-f60b92132c4f.md) · *ft*
+- [Investors’ Chronicle: M&C Saatchi, THG, 888](a7f52f08-08f8-4bea-a15f-b96c06f4546c.md) · *ft*
 - [Directors’ Deals: Oxford Nanopore chair boosts holding](eccd6dd2-6e26-4417-aefc-a6e34a6eb528.md) · *markets* (equities)
+- [Private equity takes a renewed interest in UK plc](d60d6866-920d-4617-a693-0f73b3f24eea.md) · *markets*
 - [Fox News and the marketing of lies](78826749-892b-42b6-9053-ef613016ae93.md) · *ft-view* (technology)
 - [The cost of living crisis hits the middle classes](0c621973-4371-4649-a1c3-9ab85b7d6f2e.md) · *ft*
 - [‘No good options’ as countries race to evacuate diplomatic staff from Sudan](af22b8ae-aa4a-4c86-b17f-820ba71d86ae.md) · *ft*
 - [Chile/lithium: Boric needs to avoid killing the golden goose](60cd21f6-bbdf-447b-9f09-54f91a17e34a.md) · *markets* (lex)
 - [Bully or demanding boss? Raab exit raises questions for ministers](6448e060-1b21-447d-a7a5-4c58b2afdfd0.md) · *ft*
+- [Will Apple take a big bite out of the banks?](fda76c42-0540-48a1-b1d9-259e1c2d6c3a.md) · *technology*
+- [The Lex Newsletter: Investment experts map out global trends and risks](7b7a77a8-b871-46a8-8bb4-b56aeabad1e1.md) · *ft*
 - [House and Home Unlocked: a weekly digest of the FT Weekend’s property section](0baa6223-2586-4975-9d39-7928720b21ca.md) · *ft*
+- [Weaponising population growth is a dangerous and regressive road](c00e5748-7bd5-4ade-afa7-2991c0cb618e.md) · *ft*
+- [Mismatch grows between investor nerves and market moves](481ccb01-eed8-4f39-b625-ec9ae4ad8029.md) · *markets* (equities)
+- [The dash for cash savings is a new experience for many UK customers](573aeba3-1500-432d-b8bb-b10eac588c90.md) · *markets*
+- [Letter: Chesterton’s stout defence of faith comes to mind](5ea8edbe-c28f-42a5-9577-2300dea26211.md) · *ft*
+- [Letter: What plastic sports watch trend shares with EVs](4b471b40-cb2d-4c7c-94a2-037352b00f8f.md) · *ft*
+- [Letter: Irritation was the cue for Bose’s audio epiphany](8f80a25f-5337-4851-8323-79af28197eb4.md) · *ft*
 - [Letter: Dungeons & Dragons dice advice from an old hand](b214241d-bb34-493e-a799-23ab745eb79a.md) · *ft*
 - [Mathias Döpfner becomes the story: the return of scandal at Axel Springer](72dbd392-14b8-4ec4-bce2-1c8dee0b250b.md) · *ft*
 - [Climate penalties to be built in to more debt issuances](d53e4de1-bf87-4424-a3cd-8ad03680bbdb.md) · *markets*
@@ -90,9 +143,13 @@
 - [CBI sent into tailspin by sexual misconduct allegations](86071d2c-f6f9-468f-a034-30b441b765eb.md) · *ft*
 - [Letter: AI’s God-like power is a Big Tech narrative that needs calling out](fd99e7d2-9c5f-4ccf-b203-936d1528c6cc.md) · *ft*
 - [Former Peru president Alejandro Toledo to be extradited from US](ed3bef2a-5c61-4c3b-b8da-f0c298d47058.md) · *ft*
+- [UK government to take legal action over NHS nurses’ strikes](40afe046-b568-4787-a3ce-ba59bf97dc36.md) · *ft*
 - [What the birds have to tell us](6bf8df2c-89cf-43af-b529-1abb4e50e260.md) · *ft*
+- [What’s so great about the wardrobe of Succession?](92e42542-6de3-40f6-ac9f-503686e05c7a.md) · *ft*
 - [YouTube, the jewel of the internet](c57e3503-6fc0-44dc-9d50-35f8f9da25d2.md) · *ft*
+- [Naftogaz held talks with big US oil groups about Ukraine energy projects](c1f06f80-7165-4f07-9fbb-04e225d7d7d9.md) · *markets*
 - [JPMorgan executives had contact with Jeffrey Epstein after it dropped him as a client](27afaf93-809c-4766-99c4-cfb70766744a.md) · *ft*
+- [FT Crossword: Polymath number 1227](30cfb3fb-fdf0-4c6a-b898-901ee7720f0a.md) · *ft*
 - [FT Crossword: Number 17,394](a9228559-7154-4f30-b02b-97997f698496.md) · *ft*
 - [S&P upgrades outlook on Greece credit rating but keeps Italy on hold](2308dbe4-9b06-41ce-87fe-607443ff8537.md) · *ft*
 - [US Supreme Court pauses restrictions on abortion pill](7107f50c-45de-4770-a90a-d223a233f7d0.md) · *ft*

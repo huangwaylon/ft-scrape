@@ -1,6 +1,6 @@
 # 2023-04-25
 
-50 articles · [April 2023](../README.md)
+116 articles · [April 2023](../README.md)
 
 - [Cottage industry of Chinese scammers target TikTok](a6111b62-6589-44b7-ae6c-7a5f8daed82c.md) · *technology*
 - [Tesla: the problem is Musk’s multitasking, not his stake](94668154-35f9-459c-a054-34bded08f5dd.md) · *lex* (technology)
@@ -8,47 +8,113 @@
 - [Why Europe’s stock markets are failing to challenge the US](790a5990-1d25-45c4-9267-466a92c52e02.md) · *markets* (equities)
 - [Sun Street Hotel: a cosy upscale getaway in London, EC2](bf7d6627-e17e-4a46-ade7-1cdd7eb97cce.md) · *ft*
 - [Asset management chiefs — changing of the guard](a597e4b7-94cc-4660-8be2-254df238951d.md) · *markets* (equities)
+- [UBS’s Credit Suisse challenge](cdc1cf20-136b-4dd4-9232-d9bc89f49420.md) · *ft*
 - [The crisis in European equities](70b55ee4-0fe9-431e-95d3-bcacf323470a.md) · *markets*
 - [Let’s enforce existing labour market laws before we write new ones](863105be-17d4-4de7-b997-87fb35461921.md) · *ft*
+- [Gibraltar court freezes crypto assets in hunt for missing $43mn](971bfabe-1c28-4bf0-92df-9c4e64ce1867.md) · *markets*
 - [Europe’s banks temper ambitions to challenge big US payments groups](9154b4a7-b784-45f6-8643-543fef1d4763.md) · *markets*
+- [Fallen hedge fund star seeks to reinvent himself as thought leader after jail term](6071add9-596b-486f-90e1-819d4edaba55.md) · *markets*
 - [We need to strengthen EU fiscal rules, not dilute them](8ec1d936-aabb-4f8a-b8db-ed45430888ab.md) · *ft*
+- [Politicians without a ‘people’ don’t know who they’re talking to](5f08e2d2-8aa4-43f8-9bf0-879ef9688ca0.md) · *ft*
 - [Why young shoppers are cool with counterfeits](9609381f-8ad5-4f95-b2b2-2b8b050107d4.md) · *technology*
 - [Trial begins in civil lawsuit against Donald Trump over alleged rape](9a62a0e0-4b10-48db-9307-266ec05cf484.md) · *ft*
+- [‘Playing with fire’: the countdown to mining the deep seas for critical minerals](95ec1105-3f5e-4055-bde8-a0c194f02d35.md) · *markets*
+- [Keir Starmer and Rachel Reeves meet private equity bosses as Labour confirms industry tax plan](e3680abf-6e8f-44e2-95d6-1799050ddd5a.md) · *markets*
 - [Whither the wallet?](e4421397-16a7-47ff-b67b-ae0db8d493df.md) · *ft*
 - [Joe Biden prepares to take his case for a second term to US voters](b8a85f1f-d9f0-4884-95b9-28e9165fff6c.md) · *ft*
+- [UBS’s Credit Suisse challenge](e689abe1-451a-41b9-bfcf-61cf0f282e19.md) · *ft*
+- [Crack-Up Capitalism — is democracy in danger from free-market dogma?](d66f01fa-8d6a-4a69-b2a2-04798df4009b.md) · *ft*
+- [FT Globetrotter: the City of London’s hottest hotel openings](12820674-101c-4e46-b4e8-5e12e424c6e1.md) · *ft*
+- [When to get a financial adviser, and how to choose the right one](508025f9-c49b-4983-b4bc-74f116184fee.md) · *ft*
 - [UBS set for biggest banking profit once Credit Suisse deal closes](f8655d16-a4cd-4f36-8063-e8791d703896.md) · *ft*
+- [FTAV’s further reading](b4f1d995-8508-4ac4-86f7-86575606b3e4.md) · *alphaville*
+- [Why goods spending isn’t falling](47002aa9-18b3-4db4-ba34-3bac45d82268.md) · *unhedged*
+- [UK government borrows less than expected, raising prospect of tax cuts](69dff6a4-73bd-43f8-9479-b161cfcea303.md) · *ft*
 - [First flight to evacuate trapped British nationals leaves Sudan](f6cbec5f-4112-47b5-befd-ae61b43a5879.md) · *ft*
+- [First Republic: high-cost funding leaves bank in a tight spot](d56b6a95-3a8c-4d40-9d61-037d236ef094.md) · *lex*
 - [South Korea’s entertainment wave grows with $2.5bn Netflix investment](e8a29f0c-f35f-459d-b2ac-51dcd04bc315.md) · *technology*
 - [US stocks retreat as First Republic reignites bank worries](a4e329c5-3173-4923-bcec-e90ce4cf0540.md) · *markets* (equities)
 - [Dominic Raab’s most consequential move in cabinet may have been quitting it](c9acf277-c4c3-4eb9-abc3-59b432a75979.md) · *ft*
+- [South Korea’s president to seek assurances on chips and nuclear threat at Biden meeting](49156a41-5dfc-4430-a0ad-4709f6911dbc.md) · *ft*
 - [Premier Inn owner says inflation and labour shortages offer ‘growth opportunities’](e4c6f668-cfeb-466a-8db9-3e68d49612f5.md) · *ft*
 - [Joe Biden announces 2024 re-election bid](902ef6c4-436c-4d50-a9bc-e4fa03a1e553.md) · *ft*
+- [Revolutionary Spring — how 1848 shaped the modern world](cffa549c-bab3-4342-8311-5d4721d9c4a4.md) · *ft*
 - [Big Oil and Big Green make strange bedfellows](8e95c6e5-aac0-41d0-a8e8-d5b58f89e86d.md) · *ft*
+- [Tucker Carlson has learnt that no star is bigger than Fox News](585ebeaa-8501-4a2f-b1b0-83708c77c8d0.md) · *ft*
+- [UAE investment group increases Vodafone stake amid scrutiny of board structure](0a1cec8f-d648-44d6-b94e-a8454a663eaa.md) · *ft*
+- [This awfully fragile narrow no-good rally](b760c871-6812-4409-ba76-1e4a67f8b7e7.md) · *alphaville* (markets, equities)
+- [Novartis chief criticises EU move to control pharma licensing in emergencies](12ed4489-7bf9-456b-93f2-6808befe130d.md) · *ft*
 - [NatWest chair Howard Davies to step down next year](f4cb9537-9c1f-4458-b2f0-bd183b8565a9.md) · *ft*
+- [Murdoch group settled Prince William phone-hacking claim for ‘very large’ sum, UK court told](3b81c8b0-3a3d-4047-9449-224fd0cb979e.md) · *ft*
+- [No cakewalk for Biden against Trump](655d4800-d324-4802-bdf8-6e330eb1870e.md) · *ft*
 - [World Bank calls on countries to improve their pitch to foreign workers](863e1e66-e87a-4504-9d59-346df5d19718.md) · *ft*
 - [Premier Inn/Primark: discerning Germans set test for incomers](6fbf0938-5db4-4704-baaf-63c8b5603f49.md) · *lex*
 - [Andris Nelsons’ micromanagement makes Rachmaninov less than lyrical](d731be8b-a987-4767-94cc-056b3b6719fb.md) · *ft*
 - [ECB quizzes lenders over risk of Silicon Valley Bank-style losses](e70e13df-2395-4044-bb37-8cff079cad01.md) · *markets*
 - [‘We’re all worse off,’ says Bank of England chief economist](9cc206cb-d846-4c84-b607-6a5703273e9a.md) · *ft*
+- [US-China relations have entered a frightening new era](00d033a8-2a8d-4858-8eae-bf5e5966d1c4.md) · *martin-wolf*
 - [EU launches joint gas purchases for 80 companies](5e2e8e47-67a9-4f80-a140-3a8f5c11f7df.md) · *ft*
+- [Coinbase trading volumes fall as regulatory uncertainty weighs](e904f8bd-0d4f-4d38-8d71-a199e7e9c131.md) · *markets*
+- [Druckenmiller takes aim at dollar in sole conviction trade](b74b0563-ee34-4cc6-b31e-c95f1598eecc.md) · *markets*
+- [Brussels set to rebuff German calls for tougher debt-reduction targets](286a3ec3-b647-4ff2-b665-211ddb155d4b.md) · *ft*
 - [GM teams with Samsung on $3bn EV battery plant in the US](c4dd239d-36fa-401a-a50e-d1e8ff30884a.md) · *ft*
+- [US earnings: strong profits will reignite ‘greedflation’ debate](ee80a1ae-cc90-45dd-91c9-fa924a26b559.md) · *lex*
+- [BAT pays $635mn penalty over North Korea sanctions breaches](96ac47d9-3891-43b8-bca7-b8eaf0907dd3.md) · *ft*
+- [Switzerland indicts ex-PetroSaudi executives over 1MDB fraud](23f4cde5-00be-460e-ad7f-2a061a41e03b.md) · *ft*
+- [Consumer goods groups upbeat after raising prices](57c600cd-fa8a-4237-8809-ccf312a870af.md) · *ft*
+- [UN refugee convention needs ‘refreshing’, says UK minister](29417920-85aa-4aa4-8361-13eb0e057931.md) · *ft*
+- [Poland under fire for banning Ukrainian grain imports](1cb2a296-8103-4e65-aed9-14697af1ecd4.md) · *ft*
+- [Venezuela opposition leader Juan Guaidó arrives in US after fleeing](d3f7e968-80a0-4982-af4f-e2d125258fdd.md) · *ft*
+- [Microsoft and Alphabet earnings show signs of resilience](a5a5aa43-76e2-46ab-9ccc-13db99933349.md) · *technology*
 - [Google advertising bounces back with return to revenue growth](88d1e2c1-ea44-4867-8cd6-c4b4387c58e6.md) · *technology*
+- [FirstFT: Microsoft and Alphabet results show signs of resilience](05f149b1-9df7-4379-970a-cdc8e47f8214.md) · *martin-wolf*
+- [Best of: So, your boss is a narcissist...](1ca1afb4-e0d2-4d73-9982-ecb0fab9a445.md) · *ft*
 - [China’s wealth management sector reels from ‘crisis of confidence’](d8a68c18-4e36-4545-b7d5-0693106db35c.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](0421b2c7-f311-4070-9a0e-9b6be9f91491.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](11e73c31-e9d8-4567-8cb8-ef5576e60281.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](13f4d52c-9842-4275-b783-28b8b5dee00c.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](14132c17-586b-42d3-b2fd-9b0b31e25393.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](1641c2dc-c4a8-4395-97af-df068f7fa562.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](1f734397-3005-40e7-b340-64bd423fefc7.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](1fa37350-6006-4123-8153-ee4d960eae3a.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](2875c78c-e6f6-4fc4-bf0e-b2103502c031.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](453d2b57-42b4-47c9-9701-39968262d171.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](4ae3d101-3343-448b-8107-5396cdff45b5.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](563aa2ec-5c23-4821-b8b3-adc9494c8044.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](567fe2a4-44f0-4dd5-99f3-75caaede445c.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](59fc585f-b9ef-46f3-8685-e66087ee1c8f.md) · *ft*
 - [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](7105e7d9-11d8-4aa3-b6e9-036dcbb254b4.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](7439a25b-6590-43c7-8e48-584cfd065632.md) · *ft*
 - [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](74d135ed-33f5-403b-8623-96781863cf78.md) · *ft*
 - [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](7e2091ed-05d3-4446-a756-2254b8b1c676.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](897b5c59-9ff5-4e7c-9f48-6e2c6be0b2e8.md) · *ft*
 - [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](90b9b954-c740-4218-8363-fdc624d631b0.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](90e00e65-b447-4037-9185-e6259e5cd4de.md) · *ft*
 - [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](9f8c50e5-aa40-4c23-9776-9fa1925d94c7.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](a0a3995e-ea8b-40ff-8df6-702d1ffff079.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](a4e4bfd0-6d3e-40ae-a7ae-7e817824a291.md) · *ft*
 - [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](a71ac5b9-7fa9-43ff-a784-4dddac8173c9.md) · *ft*
 - [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](bac3d7ca-3e4f-4fa7-bf34-fb2d2b47f570.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](c1e1c11c-ad58-4d03-88be-cbdf49120cfa.md) · *ft*
 - [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](c35ce87e-c05d-4ebe-ab59-f8a80b1bb412.md) · *ft*
 - [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](ca953aaf-4f67-4b8c-b719-af24d79ae9f6.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](cf38f20a-570f-4387-92e4-ba47ed05c298.md) · *ft*
 - [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](d58f0068-e171-4f58-90a6-6614ba098c9d.md) · *ft*
 - [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](d8080d51-1126-4509-809e-a6e206c2f432.md) · *ft*
 - [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](d9034782-6613-4295-b5a5-25ce90124595.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](dba4189e-b55d-4ecc-8c64-b10a9b9ca4bd.md) · *ft*
 - [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](dbc77880-1939-4ccb-9523-4c0c3edcda73.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](df093d44-faff-43b1-97d8-9347414c5515.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](df202055-9e8c-4455-adaa-3df69575431f.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](df87235d-0ecd-405c-ace5-36d4b648ebd0.md) · *ft*
 - [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](e9e81aae-c0e2-4e5f-9685-6778683c6c23.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](ff1b6135-a652-4ef2-97e6-005debb1cb49.md) · *ft*
 - [Letter: Sunak risks UK’s standing with illegal migration bill](68db8b65-2b17-4cf8-bd40-30aef73b43ab.md) · *ft*
 - [Letter: How T-Mobile came close to being bought by AT&T](8b233ad0-e9df-40c9-8c11-8b9db120512f.md) · *ft*
+- [Letter: What links Raab, Google and British Special Forces?](bc467dd3-5c90-40a2-972f-8e0a8347a557.md) · *ft*
+- [FT Crossword: Number 17,397](688e9859-0994-4258-b813-fa9e2b920524.md) · *ft*
 - [Letter: Let’s stick with the FRS17 ‘weighing machine’](d3e679cb-7656-482e-b824-46c227eeccb4.md) · *ft*
 - [Pret A Manger to increase cost of its coffee subscription by 20%](77d06ba3-9912-4b70-9b0a-6383f03dbbd7.md) · *ft*
+- [US-China rift looms over Japanese companies](af710e23-3c9e-446d-95ec-7449f539016f.md) · *ft*
+- [MPs slam UK business department over Covid loans fraud](f8a1e59b-7631-4974-9267-ea1daa987951.md) · *ft*
+- [The US consumer . . . wins again?](5edee36a-b861-4e63-b8f3-44245a731149.md) · *alphaville*

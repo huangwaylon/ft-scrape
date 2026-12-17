@@ -1,9 +1,10 @@
 # 2023-03-30
 
-146 articles · [March 2023](../README.md)
+159 articles · [March 2023](../README.md)
 
 - [More French protests against Macron’s pension reforms](abccb196-6097-4b64-a89c-4d17aed31d67.md) · *ft*
 - [Ken Griffin’s Citadel to reopen Tokyo office this year](b14f0c44-24a3-4cad-a545-c42af6ed97d2.md) · *markets* (equities)
+- [Indonesia business presses US over green subsidies for EV minerals](814b453c-0001-4d81-a22a-41287e7147f3.md) · *ft*
 - [Alibaba may cede control of new businesses if they list after break-up](af9c65c1-03ea-4129-9a4a-be6dbb677ff0.md) · *technology*
 - [The rise and fall of Yevgeny Prigozhin](c23ef7a7-ab07-4a1b-9713-a118a556515e.md) · *ft*
 - [Ireland extends lead over Luxembourg in ETF industry](34f5bb08-3860-4705-9903-01619a49982d.md) · *markets*
@@ -12,6 +13,7 @@
 - [‘Total distrust’: rise of the Russian informers](b1657ee3-eb9d-41c7-851e-5900c74bd934.md) · *ft*
 - [Meta bosses look at political ads ban in Europe](1a133b5c-35f9-4776-99fc-7c02095ff2aa.md) · *technology*
 - [Battle to curb Israel’s court unites Netanyahu’s coalition](1376071a-af5d-4f4c-ac96-402897ef2799.md) · *ft*
+- [Fox News’ populist mask has slipped](65b56216-a4a3-49b1-8298-44f0a2ebc9c3.md) · *ft*
 - [Boutique adviser Centerview beats Wall Street banks in deal rankings](798b7ec0-4254-4404-b8d7-394f4093f10a.md) · *ft*
 - [Curtis Sittenfeld’s Romantic Comedy — love life under the spotlight](ea8c8ace-c7e0-4c02-a623-1ab5e045d4df.md) · *ft*
 - [How rising interest rates are exposing bank weaknesses](fb4fd417-01db-4c99-bf45-c341d1d14f36.md) · *markets*
@@ -37,6 +39,7 @@
 - [British music brand Marshall sells to Zound Industries](1d945c7c-7780-415d-9bdb-a90259dc31da.md) · *ft*
 - [Wall Street stocks notch back-to-back gains boosted by tech](220d02d5-0389-4fbe-8e4c-30ba31d41619.md) · *markets* (equities, technology)
 - [Yardsticks to watch at local elections as Labour eyes Swindon](692e7f2c-5988-4c6a-9410-84e7c301d43f.md) · *ft*
+- [UK carmakers offered EV sales target loopholes](69ca2924-85f7-42ae-9b5b-5b9907cf12b7.md) · *ft*
 - [Credit Suisse fallout and Alibaba’s busy week](216717ec-5ff5-47fa-9804-ea219b153ccb.md) · *technology*
 - [EU strikes back against China’s ‘divide and conquer’ tactics](f814ff18-4c05-4589-9879-b0800ac3a4ed.md) · *technology*
 - [Ecuador’s president faces impeachment trial over corruption charge](4f8cbb9d-d561-4218-9df5-300b422dd4db.md) · *ft*
@@ -44,6 +47,7 @@
 - [Raiffeisen in talks over sale of Russian banking arm](22acf30f-4ff5-4997-8f26-be582662194a.md) · *ft*
 - [Waystone exits jeopardise plans to sell Neil Woodford’s administrator LFS](a6cd9ccd-1d0a-4f06-a46c-ed5b2f93ce34.md) · *markets*
 - [Lessons from a big bet on poverty statistics](4353640b-4469-46ab-a3a0-7d3cb0d8f07b.md) · *ft*
+- [Socca, Mayfair: a French-Med bistro of overwhelming excellence](7227c7ae-6290-4882-828f-f0361c5a6b8c.md) · *ft*
 - [It’s morally repugnant, but isolationism on Ukraine makes some sense](66d14284-17b7-43c6-a4ae-90192862a328.md) · *ft*
 - [Chickens are ‘coming home to roost’ in the shale patch](984c4cdc-3790-4f05-97fa-767cc17524bd.md) · *markets*
 - [The big new trends from Watches and Wonders 2023](f4d8be73-8bf3-4a2f-a63d-27aed3fb1052.md) · *ft*
@@ -61,16 +65,19 @@
 - [Wirecard suit against Indian group can proceed, High Court rules](475e8cc1-8cd5-4877-980e-7a86847e3bc6.md) · *ft*
 - [The €2.6tn cost of maybe but probably not fixing bank runs](45ea60f8-52fa-4006-956c-3daefe4b4b22.md) · *alphaville*
 - [Wall Street bonuses tumbled 26% last year amid dealmaking slump](59827e3a-ca68-4c75-a6c6-b71d58df907a.md) · *ft*
+- [UK retailers urged to compensate Nepalese and Indonesian ex-farm workers](5fae6209-c22a-4cee-afc8-dbc574508002.md) · *ft*
 - [A Stranger in Your Own City — the post-invasion agony of the Iraqi people](8bf19627-c1bc-4907-bd82-c928e54a4e7a.md) · *ft*
 - [Vitol profits soar to record $15bn on back of energy crisis](efdabd7f-949e-4016-a099-c13c99960ed0.md) · *markets*
 - [FirstFT quiz: the week in news](30cd4e35-fc67-4b6d-bfac-5c04e559d93c.md) · *ft*
 - [UK government bonds: short end offers investors a gilty pleasure](744b37bf-fd5c-47d4-804b-69a39a6cc445.md) · *markets* (lex)
 - [Illumina chief’s pay nearly doubles ahead of clash with Carl Icahn](c9e9e905-0037-45f8-860e-ff8dd0d5469a.md) · *ft*
 - [UK confirms delay in lifting of state pension age to 68](7c6f1917-b31f-41b4-8cb5-3c2f693ef3f3.md) · *ft*
+- [King Charles calls for renewal of ‘special bond’ between UK and Germany](68410334-930a-4f02-b8d9-1d349ec37e75.md) · *ft*
 - [Foreign companies must tackle China’s three-headed Cerberus](9c2fe60e-8e04-4430-a74d-3d9dff496a2c.md) · *ft*
 - [Drax: fears over crucial carbon capture project upset market](e0ce0e26-1b21-4eb5-befe-97b91c068f70.md) · *lex*
 - [Lawyers for Leon Black accuser seek to quit sexual assault case](3b2f23c0-4129-434f-a44d-b7df285f9b87.md) · *markets*
 - [Dungeons & Dragons: Honour Among Thieves film review — CGI wizardry played for laughs](cb408a71-7c2b-433a-a8da-84ff21d9a1d9.md) · *ft*
+- [Paul Mescal shows off his range in brooding film God’s Creatures](3496e7a7-eb82-42eb-9121-4505e79fe569.md) · *ft*
 - [Tetris film review — the puzzle with an unexpectedly Le Carré-ish back-story](9a8c25d0-af5b-47c8-b4de-746a07027ef8.md) · *ft*
 - [Breaking film review — John Boyega holds up a bank in nerve-shredding thriller](8b2b1d54-1a15-485a-bd56-9c970d31049b.md) · *ft*
 - [Gwyneth Paltrow, ‘stealth wealth’ star of the courtroom catwalk](917194d5-77fc-4fa5-9bed-3678724366a9.md) · *ft*
@@ -102,6 +109,7 @@
 - [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](17f689d2-c068-4752-81d0-a518249e18ce.md) · *ft*
 - [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](2167acb5-8799-435c-b11a-ce0e2b40a200.md) · *ft*
 - [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](2aad8df8-1d97-4e08-8dc7-029dd95e7162.md) · *ft*
+- [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](39dcf982-3db3-4f83-b081-73e110c132e4.md) · *ft*
 - [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](3ba5872b-4b1a-4c03-91ea-c3c26bd8d3ca.md) · *ft*
 - [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](44b92176-4ebe-4ee7-a9d9-ee62da23686e.md) · *ft*
 - [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](4afade1d-13e5-461e-a9d7-b5eced6937ca.md) · *ft*
@@ -118,8 +126,12 @@
 - [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](71d9adff-dfee-402b-b990-19c77aa749c2.md) · *ft*
 - [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](776d23ba-e526-4b64-9744-04b764defb0a.md) · *ft*
 - [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](79bf9073-9018-456c-a182-87f5da8197ca.md) · *ft*
+- [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](865b6519-7140-4a1a-9815-bd901f3ac0da.md) · *ft*
 - [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](86e401ed-3866-402b-a1bc-2fe294c0edba.md) · *ft*
 - [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](88d58662-2b66-4696-b277-81213fdc3ff6.md) · *ft*
+- [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](898746fb-aecc-447b-9d3b-28666b1b24b2.md) · *ft*
+- [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](8c09fceb-ea4b-413b-9f2d-af617225fa91.md) · *ft*
+- [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](8ec0e9cf-dd66-4779-a86b-29cbbe0b8fb4.md) · *ft*
 - [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](954280ff-4182-456c-bd0c-832196ac2f3b.md) · *ft*
 - [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](991f3cbf-2653-4eb1-b42c-80a063825534.md) · *ft*
 - [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](9ac95e1d-b2c7-4251-8c4f-5a246b06eb6f.md) · *ft*
@@ -135,6 +147,7 @@
 - [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](d5e4adb1-30de-4834-9dfd-440663c2bf1e.md) · *ft*
 - [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](da52bfa0-2307-43b6-bfe9-9912d6ee9c64.md) · *ft*
 - [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](dad80223-97b5-4dce-9b17-31a616b5338d.md) · *ft*
+- [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](f0af599b-b5e0-4313-b32e-299a11877259.md) · *ft*
 - [Letter: Independent directors — some principles to follow](e8f934ed-df5c-4796-a21b-d5bdaf53f543.md) · *ft*
 - [FT Crossword: Number 17,373](da3bdbb9-7a4d-42fd-a244-47115070cf4a.md) · *ft*
 - [Letter: How SVB rescue shows the hypocrisy of tech economy](3ee14f86-65f8-4b1c-92df-277155053367.md) · *ft*

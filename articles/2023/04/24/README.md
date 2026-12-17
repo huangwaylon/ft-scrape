@@ -1,66 +1,135 @@
 # 2023-04-24
 
-63 articles · [April 2023](../README.md)
+132 articles · [April 2023](../README.md)
 
 - [Correction: Blackstone](1d7e7eb6-220f-491d-890d-53e83cef5294.md) · *ft*
+- [Letter: The most persuasive case for upgrading our railways](b4bc817b-d4b1-499b-a758-f4a1f5d4faa9.md) · *ft*
 - [Toyota pledges to boost local supply chains for electric vehicles in China](5d984d47-1922-4457-ab0a-c8324f257c4b.md) · *ft*
+- [Letter: Listing HSBC Asia reduces risk if there’s a Taiwan war](a7580ab2-5f3b-4540-8255-50eed070ec82.md) · *ft*
+- [Adidas goes local as it fights to overcome crisis in China](ae53b8af-4741-43ba-bd31-a1b539728f9f.md) · *ft*
 - [Economics class: Elon Musk signals willingness to sacrifice Tesla margins for market share](401ec14d-3bab-43ef-947c-1ccb1a5b68a1.md) · *ft*
+- [Geography class: ‘Population anxiety’ fuelling harmful fertility policies, says UN](8f5fdbcc-3a1c-4faf-94db-4e9a700fff5c.md) · *ft*
+- [Politics class: Britain’s tiny Tea Party casts a big shadow](99b00b59-daee-4fb3-8306-a57bfe2cba89.md) · *ft*
 - [Psychological tests can help firms hire better — but accuracy is not guaranteed](d8094b4e-5535-45a5-b3e2-5677637b6d28.md) · *ft*
 - [Italian Design Brands bets on demand for €50,000 sofas](cb2a7564-e836-4bed-9cda-e7517fdcb6ff.md) · *ft*
 - [Letter: Britain’s pensions still live with the Maxwell legacy](43aa8c8c-ce04-44b9-95c9-837424e64546.md) · *ft*
 - [Letter: Here’s the democratic key to the encryption backdoor](a76633a5-7200-40dc-9619-b8e443857a68.md) · *ft*
+- [Business class: Jaguar Land Rover pledges £15bn investment in electric vehicles](078e748a-2450-4090-aa4c-c3524df39539.md) · *ft*
 - [Swedish ‘green steel’ start-up plans €1.5bn fundraising](e9f2fc05-87ed-4ece-bce4-ca79e0e4b21c.md) · *markets*
+- [Tyler Mitchell on Richard Avedon, his photography hero](62a017eb-0ab6-449f-9d06-646c0bd42bc4.md) · *ft*
 - [Europe’s digital investment platforms raise ETF demand](173e8d80-f304-42c5-b950-d70ae63a93b1.md) · *markets*
+- [‘You shut up shop or you die’: Colombia stumbles on path to ‘total peace’](9be11107-ee3e-4070-b674-4b4af0528631.md) · *ft*
 - [Silicon Valley Bank: the multiple warnings that were missed](1795b4a7-65b0-4053-a328-3c46c525ad71.md) · *markets*
+- [Critics warn US Inflation Reduction Act could keep prices high](3f8cdb59-587b-4809-80a9-1f950d0f5bce.md) · *ft*
 - [Regulators get tough on crypto funds after FTX collapse](0bb9180c-309d-445c-a054-62f15c9bd7d4.md) · *markets*
 - [Scottish port set for wind power revival in £300mn private equity deal](8b39c484-4c0b-4413-8c7d-bb0d44e34a5b.md) · *markets*
+- [Actor Jim Broadbent: ‘I like being a little provocative with the work’](9934e44e-475b-48d0-861b-049c2f83a8fd.md) · *ft*
+- [Volatile markets increase appeal of ETFs with a buffer](a7d5d4de-632b-449e-a14c-380b208c89f3.md) · *markets* (equities)
+- [CME plays down rival to LME nickel market](b28f3ff4-7cf2-4cc0-95e1-009204129970.md) · *markets*
 - [Investors warned of ‘greenwashing’ risk as ESG-labelled funds double](79772342-d260-4dd5-b943-5e75bc27878c.md) · *markets*
+- [AI and ETFs: the machines are coming (but not always winning)](98b1aea6-b0f0-4786-9899-2f674cb1ebf8.md) · *markets* (technology)
 - [Santander moves to hire some of Credit Suisse’s top dealmakers](d6498147-c7bc-4833-a6af-1cc450fd3bdd.md) · *ft*
 - [America’s dollar stores get a makeover](3b3e5451-4494-40c5-abde-8285401f0a01.md) · *ft*
+- [Can Apple really help fix banking?](6bd82fc0-6a65-4a42-a467-509b20f71ad0.md) · *technology*
 - [Investors weigh up best ETFs to profit from China’s reopening](97382edb-95ae-4be5-a80f-aa8ac042b233.md) · *markets* (equities)
+- [America's dollar stores get a makeover](3bbdf5ef-3b7b-4a3d-b1a4-516da83ecacf.md) · *ft*
 - [Introducing Behind the Money: Night School](73a7e5c8-a4b7-4c52-9470-0d0fcdbf1020.md) · *ft*
 - [Whatever happened to Beyond Meat?](b56aabae-57f0-472f-8d2d-cbdb66566700.md) · *alphaville*
+- [Beyond Bed and Bath](b45d7225-76e8-4dc5-a780-2f02869b49bd.md) · *unhedged* (markets)
+- [FTAV’s further reading](a9a70cc8-7fc7-46b2-af2c-d0b708e757ec.md) · *alphaville*
+- [US war games touch nerve in Philippines as tensions flare with China](08820f14-22d8-4e1a-8e91-139a47285624.md) · *ft*
 - [Too much Fed liquidity has led to a whack-a-mole world of problems](af8c4d77-cb58-4893-9257-d7bf0f365cbb.md) · *ft*
+- [Australia overhauls defence strategy to respond to China’s build-up](cf8d6271-3008-46e6-ba55-66fb2deae115.md) · *ft*
 - [Philips expects $600mn in litigation costs over faulty medical devices](3b42213e-ba82-4718-bb4e-f4fbe5f6206d.md) · *technology*
 - [Wall Street wavers ahead of Big Tech earnings](5eaca68e-db7d-4af6-9445-42abc4191f00.md) · *markets* (equities)
 - [Zero hedged banks](d23e71e0-b998-412a-986c-d92c795197a2.md) · *alphaville*
 - [The majestic dress sense of Charles III](ad49ffaa-a716-43c6-8783-76e7b356e89f.md) · *ft*
 - [Breakthrough at Tiffany’s – a Landmark store for a new order of business](dcf099a7-e753-4b79-aef2-4de7a921c44e.md) · *ft*
 - [The silent retreat where the fashion world finds inner peace](3cd1e44a-e29f-432a-aead-dad0ebe0e59a.md) · *ft*
+- [Czech billionaire Daniel Křetínský proposes €1.1bn investment in Casino](d44c75a3-6d0c-485a-9682-d4c78675c1d4.md) · *ft*
+- [GAM delays results a second time as it hunts for buyer](8df74e07-0db4-4fa0-b90f-8a73da66d6c2.md) · *markets*
 - [Adani Ports announces first bond buyback since short seller attack](4920f2ed-3d6d-44c9-9373-01d96eddb516.md) · *markets*
+- [US airlines plot a course away from another costly summer of chaos](50e6ab1d-dbde-4f7d-9b90-a5fdaee40cd1.md) · *ft*
+- [A striking €2bn bet on hydrogen](65281cd7-d564-411b-b503-b917e54ba686.md) · *markets*
+- [WHO dismisses senior official after sexual misconduct accusations](5ac2a8a8-4139-40d9-9045-924608eb1e86.md) · *ft*
 - [China disowns envoy’s remarks on sovereignty of post-Soviet states](cfc8d303-10a8-45b0-9901-da553d161ca1.md) · *ft*
+- [Europeans shouldn’t laugh about that $29 NYC sandwich](6672cab3-6337-4bb2-929e-f2c3af9fdfe4.md) · *alphaville*
 - [The coming disputes over trade in electric vehicles](424802bc-4708-4d32-b938-13f1d3966c4c.md) · *ft*
 - [How to stop a war between America and China](44fb5a00-e7b8-48bf-be20-5f72b2d4a048.md) · *ft*
 - [Jeremy Hunt admits UK business taxes too high as government pressed on strategy](b4b3982e-3b51-4836-9333-53e6fd8d15a2.md) · *ft*
 - [The New South](297d6a55-b78b-45cc-82b3-8617e1d122e0.md) · *ft*
+- [Need for greed: equity drift](cd1d9ad7-7105-4228-8db7-2b759d238816.md) · *alphaville*
 - [FCA demands tougher tests for pension funds after gilts chaos](89b23d91-7239-407a-81d5-4fa651e4eeda.md) · *markets*
 - [Why politics is a dysfunctional workplace](d91f8f1d-5a08-48bf-bd48-9c328f4f29fe.md) · *ft*
 - [And Europe’s best-capitalised bank is . . . .](82ee0e24-0b95-44ba-bdd5-852f25d3613d.md) · *alphaville*
 - [Italian chain Prezzo to close third of sites putting more than 800 jobs at risk](0d4410e6-b580-4441-8384-1ca1f2b48a40.md) · *ft*
+- [Italy resists the taste for edible insects](a8171beb-b49c-402d-a230-b9cc98ff484e.md) · *ft*
+- [IAG’s Air Europa bid expected to face lengthy EU probe](d5c482e2-556d-4ac4-a17d-e6a2bac39241.md) · *ft*
+- [Chess: Ding levels world title match after error-strewn twelfth game](53348d96-5ffa-45a0-add7-6bda5082fd0c.md) · *ft*
+- [Tucker Carlson exits Fox News days after media group’s settlement with Dominion](cb7f65b2-804c-4fbe-9476-b1fed09a4904.md) · *ft*
 - [India passed China as world’s most populous country in April, UN says](930ea9c3-1593-48d4-9a84-1624205158cb.md) · *ft*
+- [The amore of amaro](caf97603-51ba-4b5e-8cb2-2cae95d89787.md) · *ft*
+- [Oil exploration: modest revival leaves majors ahead by a whisker](8df0a19c-b75c-431b-ae72-50feffd2cd64.md) · *markets* (lex)
 - [Mandatory ID risks curbing right to vote in England’s local elections, MPs warn](5cb4d832-bcaa-474a-923e-08bf3f704fc5.md) · *ft*
 - [Software AG/Silver Lake: German buyout could yield fat return](255a6c27-140c-483f-91a0-c32ff0884335.md) · *lex* (technology)
+- [EU outlines plan to take control of medicine production in health crises](b777f019-ff02-41c3-8645-3d06e865f7fd.md) · *ft*
 - [Tech’s obsession with founder-CEOs is not over yet](5d9ec8df-868f-4b98-85d5-b785a81bffa8.md) · *technology*
 - [Microsoft agrees to stop bundling Teams with Office](be838956-7038-4179-8a1c-851b83048d5d.md) · *technology*
 - [Getty bid? Get a grip (updated)](9da5c0e8-9485-4be8-9dbe-9bd3c926c85f.md) · *alphaville*
+- [Chip war adds to growing tensions between China and the west](f9461053-7577-406a-90fc-e7eadbb5eded.md) · *ft*
+- [ThyssenKrupp CEO in surprise resignation](ea4be7de-fd8d-49c2-9096-9227469e2794.md) · *ft*
+- [FTX/comebacks: former crypto darling needs better reboot plan](a6995937-2640-46ed-9432-9874de989df4.md) · *markets* (lex, technology)
+- [Axel Springer files criminal complaint against former top editor](9d52647d-e360-4cf2-942f-0c0777b78583.md) · *ft*
 - [High-stress workplaces breed toxicity](59211933-5494-4b35-b3e5-a0a791b1fd18.md) · *ft*
+- [FC Barcelona reaches deal to finance €1.5bn Camp Nou revamp](b47e5dbf-a08f-4c15-a63e-5c34842a7ca4.md) · *ft*
 - [Getty/M&A: Trillium must shed more light on snap bid](be6406dc-1b1c-4b7f-a4b7-617b11876c74.md) · *lex*
+- [Night School, Class 2: Why high inflation persists](b414fa23-e92f-4846-8cae-fd21bb0a8a6d.md) · *ft*
+- [UK foreign secretary calls for constructive ties with China](97c0d211-9ae0-44c6-89c2-e6f6954157af.md) · *ft*
 - [FirstFT: First Republic deposit withdrawals hit $100bn](f60bcfd1-4512-4978-af2d-aa11a20a1f20.md) · *ft*
+- [First Republic shares plunge as it reveals $100bn deposit flight](6e84dd52-cbf3-46e7-b397-99592aa6e990.md) · *ft*
+- [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](1717ef00-6098-44d1-a822-67d10a13f575.md) · *ft*
+- [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](30a41e7b-7482-4b43-872e-72613afbe9c2.md) · *ft*
+- [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](30a946a8-4da9-44d4-ba6d-0dac4e74c178.md) · *ft*
 - [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](31cdb121-47b9-43c9-b6f9-ae62f5d4e6ab.md) · *ft*
+- [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](410ece02-c97d-4548-978d-eee6b5bf1c07.md) · *ft*
+- [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](421fa67c-db00-4a44-93a1-dc9e74369090.md) · *ft*
+- [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](435f77dc-d78b-49e4-aa70-4b606e1b7a76.md) · *ft*
+- [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](49f2cc8e-1129-49dd-93e9-3e1c41927e6d.md) · *ft*
+- [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](52be3b82-f225-4a50-81c3-79e9f6951868.md) · *ft*
+- [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](5b06ee83-0c2c-4bc8-900f-ad876a2e90d7.md) · *ft*
 - [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](6455adfb-bd8f-43ed-b4ed-54fbef20369a.md) · *ft*
 - [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](68e1109d-5fde-4297-b9cf-316f6bde6233.md) · *ft*
 - [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](703f831f-fb66-4ff8-9170-0261178a2d4a.md) · *ft*
+- [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](711f6c2e-756d-4b46-9035-9c2510845480.md) · *ft*
 - [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](716ea603-2b84-41ea-bfa1-6a5815016413.md) · *ft*
+- [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](726f3a9f-a4dc-4a24-badb-5859c02d598a.md) · *ft*
 - [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](81b343f9-5f53-46ed-865d-fa2f0b4cd261.md) · *ft*
+- [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](828da5d3-2dc8-4b6b-bd5e-d0e49c0fbff4.md) · *ft*
 - [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](91f4a66a-c78c-4ecc-bf7e-cfb3b2866972.md) · *ft*
 - [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](936afbd1-8e11-4085-84ed-0e0d2991ba05.md) · *ft*
 - [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](983d6662-5e82-42b9-82cc-0e9d4476ab33.md) · *ft*
+- [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](9ea6403f-e674-41ac-9357-084a3641e477.md) · *ft*
 - [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](a694d962-3b4b-4289-b115-cc0475ce02c3.md) · *ft*
+- [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](b7ffb281-114d-4a25-bc52-c349aaa5325d.md) · *ft*
+- [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](c0cfb0a6-c5f6-4831-a4e3-6f7572f9961a.md) · *ft*
 - [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](c65632c7-b704-48a6-97dc-8e3993048348.md) · *ft*
+- [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](d240f5e2-891c-4ce5-bd99-edf33eda3c83.md) · *ft*
 - [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](d26fcbd3-2210-4a4c-91e2-d16e8b31fb46.md) · *ft*
+- [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](dc1c6a91-cf69-43f7-9abd-46b531e63434.md) · *ft*
+- [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](e23b9bf2-970f-4e66-8a9e-aefaad1e69b5.md) · *ft*
 - [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](e2b5848c-aa17-45e5-b100-12f3e4346450.md) · *ft*
 - [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](e5764aca-59f6-4a2b-b5e6-144e7c7d1dda.md) · *ft*
+- [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](ea83472c-a04a-41b3-bee6-3356fa9c2654.md) · *ft*
+- [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](f11f3ba0-5165-4d72-ac8a-98d847185091.md) · *ft*
+- [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](f3c0ea58-d72e-401d-b73e-3bc31fe5fc33.md) · *ft*
+- [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](f4e80493-254f-422f-af60-fe46d02da070.md) · *ft*
+- [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](f4fbb02a-e797-4085-a72b-0476762cb40f.md) · *ft*
+- [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](f713c888-dce4-45c5-a879-79a867fb6311.md) · *ft*
+- [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](f9b1ad79-e0f0-4407-b124-31dc331a210a.md) · *ft*
+- [Live news updates from April 25: Biden launches re-election bid, First Republic sell-off causes alarm in DC](fd3ccf74-2e34-4d03-9ff3-1768c441c946.md) · *ft*
 - [FT Crossword: Number 17,396](05a9da57-bf84-4a98-a2c2-3898cb419308.md) · *ft*
+- [Letter: Time to ditch Gladstone for a French-style cabinet](a505eb1a-42cb-46f0-9330-981f6907e4ef.md) · *ft*
+- [Letter: Surely Sunak meant arithmetic, not maths?](5412bf88-7106-415e-8e08-906dca32c3e7.md) · *ft*
 - [UK urged to toughen enforcement of workers’ rights](6f5abf5a-8326-4bda-932e-520aec672998.md) · *ft*
 - [Letter: Another reason the global south doesn’t back Ukraine](16a0bc8b-20fd-4a4f-ab7d-301743644f63.md) · *ft*
 - [Letter: SVB collapse was apparent if you read the footnotes](002b2aac-b7d1-425a-9b64-ffb01135418e.md) · *ft*

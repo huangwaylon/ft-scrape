@@ -1,6 +1,6 @@
 # 2023-03-19
 
-98 articles · [March 2023](../README.md)
+99 articles · [March 2023](../README.md)
 
 - [Longtime China investor Anatole to open ‘outpost’ in Singapore](1c9fe4ee-64a5-47af-916d-c61ea289d421.md) · *markets*
 - [India’s Narendra Modi has a problem: high economic growth but few jobs](6886014f-e4cd-493c-986b-1da2cfc8cdf2.md) · *ft*
@@ -75,6 +75,7 @@
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](6d1a16ea-5bda-4707-8c83-9d4f9e994e58.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](758df51d-1b2e-4266-b60a-a8f6123c29cc.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](7e9093c0-5472-443d-b3bd-ae923e5d8f85.md) · *ft*
+- [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](8a406b55-47d4-4b25-9845-dbbba9fa0d35.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](8fe2c1ae-839a-4d65-bb6e-182ef2da95fa.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](9523aee3-03ca-4c65-9184-f7ab98f54f48.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](9c245442-4c69-44a8-857d-f037b9dc984c.md) · *ft*

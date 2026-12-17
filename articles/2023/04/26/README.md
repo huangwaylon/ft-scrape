@@ -1,40 +1,129 @@
 # 2023-04-26
 
-36 articles · [April 2023](../README.md)
+125 articles · [April 2023](../README.md)
 
 - [China’s ‘wolf warrior’ envoy threatens Xi Jinping’s plan to woo EU](bd4263fb-7fad-487c-9fd8-9c7807ada509.md) · *ft*
+- [Tucker Carlson fired from Fox News](5e84ddb3-436f-4d6b-9ff4-6b065182dad4.md) · *ft*
+- [Letter: When a bit of ageism might have helped the Pentagon](006b14fd-f985-42d0-a52b-22742e7094cb.md) · *ft*
+- [‘Tyranny of the majority’: creditor infighting comes to $1.4tn leveraged loan market](3370ae57-7f26-463e-9233-761322ccdd0f.md) · *markets*
+- [Sudanese refugees pour into Chad](fa73b428-7d71-4ed8-aaeb-2e0e858004b4.md) · *ft*
+- [Black-Scholes at 50: how a pricing model for options changed finance](2ba58381-0de6-4625-bb23-2153c8705f4b.md) · *markets*
+- [Reader event: The Future of Private Investing 2023](75dfe3b0-f39a-449a-a905-18212f1d63b6.md) · *ft*
 - [Horses, art and private jets: the charmed life of Russian warlord’s family](03137d7f-6ea0-45eb-9284-d8957a650ba4.md) · *ft*
 - [Drax faces probe over sustainable biomass claims](551b8e3e-1fd7-4cea-aafe-e26630395e55.md) · *ft*
+- [South Korean battery groups’ domination of EV market in US faces China challenge](bc5ce0d8-b6b0-47a9-bbe1-9fda7f25c9fb.md) · *ft*
+- [‘Like a ghost town’: Slovyansk locals live in fear of Russia’s return](1e02da4f-6b82-4391-bd1b-eda604a5980c.md) · *ft*
+- [Scientific rivalries can benefit us all](8597ccf5-6124-4d79-aadc-9e570bc14d62.md) · *ft*
+- [Sharan Pasricha – hospitality’s unstoppable operator](b006ed4d-08f1-4f3a-826a-87de0be39098.md) · *ft*
+- [Nina Katchadourian, Morgan Library review — a dizzying path of charms and wonders](0a5e93d1-4703-4ab1-885f-20188dc81349.md) · *ft*
 - [India and China play down the big demographic news](9998ef32-2745-459e-a392-4845c81afd05.md) · *ft*
+- [Zimbabwe opposition leader wants election to stop ‘dictatorship’](a78d9be8-3fec-48c9-92d7-cf4368e39c4d.md) · *ft*
 - [Passive ETFs are cheap, but stockpickers cannot be ignored](9690cfb9-df9d-4bd3-a569-e09c78797936.md) · *markets* (equities)
+- [Social distancing — an Amy Hwang cartoon](3dbe213a-0fa5-4442-bb2d-1cd23306fa68.md) · *ft*
 - [Joe Biden sticks with Kamala Harris despite rocky tenure as vice-president](5f099e16-c6a4-4a0a-8418-fae2dde78499.md) · *ft*
+- [How far should the Arab world go in normalising Assad?](3f493a87-a554-4a56-beca-c7416afa12c1.md) · *ft*
 - [Sudanese refugees pour into Chad](49502548-2642-4858-bbfe-0e6a9eafc2c4.md) · *ft*
+- [Keep your friends close and private equity tycoons closer](0595a8ab-656c-49b5-be96-788897fb7337.md) · *markets*
 - [Japanese bid to make first commercial Moon landing ends in failure](905bd922-5a18-41f2-b94f-bef034c8a62b.md) · *ft*
 - [Tencent accelerates investment in overseas gaming studios](6921a1cc-9874-4258-8fe8-3d01f5648a1e.md) · *technology*
 - [FTAV’s further reading](a4bed7c1-0fed-4cac-b9eb-dedc279f6c71.md) · *alphaville* (technology)
+- [One in five cars sold in 2023 will be electric, says International Energy Agency](3b2e3cef-cd9c-4044-b73f-5edef037f0fc.md) · *ft*
+- [First Republic’s dilemma](9c455a00-94d0-4335-8cc6-6bc6a18392f5.md) · *unhedged*
 - [Standard Chartered earnings improve as rising rates and China reopening boost lender](8651e654-8976-49eb-a9d5-7771619d7000.md) · *ft*
+- [Reckitt Benckiser picks Kris Licht as new chief executive](2b8519b4-2915-41f4-bd0a-ed69e89da913.md) · *ft*
+- [US and Philippine forces sink warship in South China Sea exercises in signal to Beijing](1ab61ed3-d2ea-4c63-b78c-9c16245e343d.md) · *ft*
+- [Years of sewage spills add to sense of UK tattiness](b531682c-f6e4-4c76-a87a-7a6ae2e19716.md) · *ft*
 - [US tech stocks a bright spot on Wall Street as bank concerns linger](c12d9d24-61b5-4d51-832d-cc69ca07c951.md) · *markets* (equities)
+- [Heathrow posts £60mn loss in first quarter](07f27f9a-c35c-4b02-a0ef-5e1e47f92423.md) · *ft*
+- [EU agrees rules to boost use of sustainable fuels in aviation](d04d49ce-a311-4542-9b8c-92b81e53292a.md) · *ft*
 - [Germany to review sale of Viessmann heat pump unit to US rival Carrier](c6cedb4a-b455-4d31-b1ee-f8371fd5feae.md) · *ft*
+- [Crab and miso tortilla with trout roe — a Ravinder Bhogal recipe](74eaa820-c718-464a-a9bf-e8a317c0b74b.md) · *ft*
+- [Joe Biden steps up commitment to South Korean nuclear defence](043eacb8-b036-4f05-9a13-329f7eff32cb.md) · *ft*
+- [Western price caps cut into Russian oil revenue](b5c979d5-0728-4351-8ded-c8be55c41ff8.md) · *markets*
+- [Ghosts, Abbey Theatre review — intense performances animate Ibsen’s haunted family](4903607a-48d0-4411-a161-76f7bdbde9ab.md) · *ft*
+- [Rishi Sunak’s big idea is a nation that is more like him](94807927-34b5-4f73-8661-e9af8f4e0abe.md) · *ft*
+- [UK forces prepare to take over Sudan evacuation](930875bd-cdd2-4153-9979-75592d068c28.md) · *ft*
+- [Human rights rules could give bankers a run for their money](0ae70ca8-a7b1-4a8f-ad90-f2aa001bd010.md) · *markets*
+- [Manet/Degas, Musée d’Orsay review — a friendship and rivalry which drove art onwards](0ffc4886-555e-4b3c-963e-21a798462770.md) · *ft*
+- [EU aims to create ‘single market for medicines’ with overhaul of pharma rules](ace93ce5-7baa-41c5-9f6b-2a01e64914e4.md) · *ft*
+- [The Lex Newsletter: higher rates put squeeze on fintech lenders too](2885d6a0-41e7-4969-be21-9fabca4ec90f.md) · *markets* (lex)
+- [Bridge: Information from opponent’s lead proves key to maximum trick-taking](e9e06809-1120-4d8a-87d7-e6077eba26d9.md) · *ft*
+- [The rapid rise of generative AI threatens to upend US patent system](dc556ab8-9661-4d93-8211-65a44204f358.md) · *technology*
+- [How to spot corporate rot](1c0c92a7-d076-44e1-aab2-747a8af69fc9.md) · *ft*
 - [There’s something a bit phishy about this sell-side note…](03db136f-55ae-4168-9eb2-04e8ba94cf19.md) · *alphaville*
+- [New CBI director-general apologises for scandal and pledges to ‘rebuild’](1151cde7-c6df-418d-8cc6-b417f34952fc.md) · *ft*
 - [StanChart: undervaluation is standard operating procedure](b26e8b55-bb62-4bbc-8bc1-25a091fd6d11.md) · *lex*
+- [AIG investors urged to oppose chief’s $50mn pay award](cafb41ac-04b1-48be-afd5-3bdc364d3ada.md) · *ft*
+- [British government needs to remember that prevention is better than cure](80bc8379-67e8-43b4-856e-704826040a18.md) · *ft*
+- [Alexei Navalny fears life in prison after Russia brings fresh charges](e65c6f69-f470-48a7-bfb9-1444ca2d3580.md) · *ft*
+- [Credit trading finally exits the Dark Ages](8d30cdd3-cd5d-44c4-8ef2-b83ba62df295.md) · *alphaville* (markets)
+- [The Lock-Up — John Banville at his best](48097971-4a95-47e4-aff1-3a5bb3b60007.md) · *ft*
 - [Job cuts loom at CBI unless UK lobby group restores members’ confidence](8c9b942e-6a2f-4bbe-bca9-99bb7a2eceec.md) · *ft*
+- [Threats to undersea cables should worry business as well as government](1addaf05-49d9-4172-8eff-eabb2ac01a16.md) · *technology*
 - [Viessmann/Carrier: €12bn heat pump deal marks time of transition](6b739880-e6ff-4728-8c68-122006bb2311.md) · *lex*
+- [Teck Resources scraps restructuring vote as it faces pressure from Glencore bid](c5dc2f75-a2e8-4c45-b4ac-aa8ffd24f0a3.md) · *ft*
+- [Chinese police question employees at Bain’s Shanghai office](454ef0c7-cd2c-4cbc-a581-aed2bf8b186f.md) · *ft*
+- [More than 20,000 police officers recruited in England and Wales](91ece1ac-060d-40a2-8d5d-64e3239cde18.md) · *ft*
+- [KPMG fined £1mn over ‘rudimentary’ failures in TheWorks audit](375cbfdf-5c76-4ef6-b474-a487694e5ccb.md) · *markets*
+- [UK lost record number of working days to sickness in 2022, says ONS](679e2d90-0db6-4840-82b0-98f8d1179093.md) · *ft*
+- [Kering: Pinault has lacked horse sense in guiding Gucci](6fa3b930-e3ec-4cf8-855e-3e8adb6b331d.md) · *lex*
+- [First Republic shares continue slide with no deal in sight](877288e0-8f4e-4284-a04b-bfe36ee1de7b.md) · *ft*
 - [Big Oil should play its part in the energy transition](ab9df2e5-4869-4e7e-8ce0-4bd9d9f27a62.md) · *markets* (ft-view)
+- [Walt Disney sues Ron DeSantis over ‘retaliation’ for ‘Don’t Say Gay’ stance](1635adf1-fdcf-45f0-a28a-7caf31437a6d.md) · *ft*
+- [Andrew Bridgen expelled from Conservative party over Covid jab remarks](1384cac7-cea7-4a5c-9a7c-d8ffeeac8f97.md) · *ft*
+- [China charges ahead in electric car battle](8ebecb1e-a129-4253-a39b-4162b847b475.md) · *martin-wolf*
+- [London’s late-night ice-cream parlours represent the city at its best](1d4f1e2f-c847-4dd3-b8e4-b0baf2975c9a.md) · *ft*
 - [Russia seizes subsidiaries of Finland’s Fortum and Germany’s Uniper](aa7ffb41-bcb9-4983-a312-1473fa0513b8.md) · *ft*
 - [Microsoft/Activision: tough talk aside, both buyer and seller can thrive solo](8262ce00-2f3f-47f3-a005-a496c79763a7.md) · *lex* (technology)
 - [UK needs change in mindset to reverse London’s IPO decline, MPs told](89064ce8-8f67-47a9-b227-785857a3fa69.md) · *markets*
+- [Brazil launches parliamentary probe into January 8 riot](44bcde46-f963-409d-b7b4-27fc7dbc6365.md) · *ft*
+- [How British American Tobacco sold cigarettes to North Korea despite sanctions](a8fc99a2-c515-4a58-a47f-285f807d7d63.md) · *markets*
+- [Rishi Sunak wins vote on controversial illegal migration bill](185e01e4-752d-4a73-80b6-95ff5650159f.md) · *ft*
+- [Pioneer boss Scott Sheffield to retire from US shale group at end of 2023](86ed4ed5-30b3-4707-9eb5-4726248a7bae.md) · *markets*
 - [Meta’s revenue growth boosts shares as it touts AI progress](3cccff6e-7589-4db0-9cfc-637fc3dd682c.md) · *technology*
+- [US regulators approve first human pill derived from faecal matter](862587ed-ae87-4eaf-8419-093366b36717.md) · *ft*
+- [Meta: investment in AI, not metaverse, gets thumbs up](ee220e63-cf9d-4220-bf96-0be582acd23c.md) · *lex* (technology)
+- [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](0a3e6938-7079-451c-8c0c-872087eff92a.md) · *ft*
+- [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](0b5d4b51-01df-4ef3-8a2b-b4a1197e53f0.md) · *ft*
+- [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](100ff455-7756-49a9-bfd6-796fa39757ae.md) · *ft*
+- [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](1610d732-40d8-4e86-bba1-1508b98e0fd6.md) · *ft*
+- [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](2427219a-d011-494b-9964-ead31fcc340e.md) · *ft*
 - [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](2c4c079a-66b3-4ed3-8a2d-ef2e2e349860.md) · *ft*
+- [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](2e7558da-57ae-43ce-b590-175be4c1d9eb.md) · *ft*
 - [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](3019effd-779f-4427-adae-bc548fadb7ad.md) · *ft*
+- [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](3d82c333-9af2-4e4d-8bba-174d9e1502c5.md) · *ft*
 - [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](3de587c9-233a-4b70-b6d8-f304411a37bd.md) · *ft*
+- [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](4ef5645b-9b5c-4a35-b4ca-d9647dbacb61.md) · *ft*
 - [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](5b658c77-ec67-4054-a10a-ad156cbb5a8f.md) · *ft*
 - [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](5f3693c0-53cd-4a7c-8778-23273298ce3b.md) · *ft*
+- [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](5fcbee85-7c0a-43c3-9f67-10e50b355188.md) · *ft*
+- [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](68a33a76-b29c-40ee-a62b-6599c99cfd36.md) · *ft*
 - [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](7144549e-0bf7-4ef3-90fa-aac3049fe462.md) · *ft*
+- [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](779da3e6-735c-4037-b1aa-c4fb669b3461.md) · *ft*
 - [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](796945b2-6896-4829-83c6-91be53115ef9.md) · *ft*
+- [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](79ce8bfd-e3db-401f-8ce0-042c5e2e5721.md) · *ft*
 - [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](83ffa6eb-da3a-4f87-a328-34cf6a74c260.md) · *ft*
 - [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](8ebdef4d-f199-4204-b85a-212d3b6f9174.md) · *ft*
+- [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](9b7e9ce3-93f6-4438-bdb1-2d9ff21025e0.md) · *ft*
 - [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](9be4ad33-9126-4389-8e5a-48578eca0737.md) · *ft*
+- [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](9ca84557-4fea-4660-b2a4-82b8d5770949.md) · *ft*
 - [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](9f57a435-7361-4b56-890b-83bafb54f9cd.md) · *ft*
 - [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](a6010cab-08d3-4379-912e-841ad248fe06.md) · *ft*
+- [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](a7a0b776-9d15-4c7e-b215-b000ef2faaf8.md) · *ft*
+- [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](aac328fa-1ab3-4866-b168-d11612644ec8.md) · *ft*
+- [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](ac95f8a3-d03e-4a30-9694-213ca2c95ee2.md) · *ft*
+- [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](afa5e8b5-ef1c-4204-b3e2-f1a3712fa6e8.md) · *ft*
+- [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](b26d321e-37db-441f-8835-d04bc48295cc.md) · *ft*
 - [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](cc4706cc-48ee-4b4d-91dc-6628773ee19a.md) · *ft*
+- [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](d9b151b4-c5aa-4166-ab67-d6c1339fae03.md) · *ft*
+- [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](e907ef54-bc88-47ca-b4ec-4833874a209a.md) · *ft*
+- [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](ed399898-0e62-4428-8351-2aff219d8c44.md) · *ft*
+- [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](edae19cf-26bb-42a8-a909-5f863999d4c5.md) · *ft*
+- [Live news updates from April 27: US GDP slows sharply, Chinese industrial profits decline 21%](fd1a730b-1207-43bf-850a-296dd40c1f45.md) · *ft*
+- [US House Republicans pass debt ceiling bill in victory for Speaker Kevin McCarthy](3e228eca-1c2e-450f-91f8-ecc8f4d553f1.md) · *ft*
+- [FT Crossword: Number 17,398](ef095f8a-88c8-4c72-874a-aceb8dbc2c95.md) · *ft*
+- [Letter: Fintech start-ups enjoy UK capital’s unique attractions](44579222-2b52-4b7f-b26a-bc6b50411fe2.md) · *ft*
 - [Coal demand dropped in Europe over winter despite energy crisis](8d950a81-22bb-4ac6-8878-98636c26de07.md) · *ft*
+- [Almost 40% of UK 35 to 44-year-olds borrow to make ends meet](63cef019-015b-4609-8225-3aa191ce1b2c.md) · *ft*
+- [Letter: Groupthink was wrong on Vietnam and may be again](c024d158-077d-47ae-bf1e-66db46d55799.md) · *ft*
+- [Ping An to tighten screws on HSBC in push for structural reform](0d1e17b8-8765-4978-b0b2-fded44730a77.md) · *ft*

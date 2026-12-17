@@ -1,0 +1,41 @@
+# 2023-05-11
+
+37 articles · [May 2023](../README.md)
+
+- [War in Ukraine: economy and trade](70b2f434-9f4f-4ee2-b2cb-b4a2f3d1dee9.md) · *ft*
+- [War in Ukraine: military strategies](7a67ae5c-774a-4e2f-9be0-38924f5557c2.md) · *ft*
+- [Trump calls for US debt default in absence of ‘massive’ spending cuts](b1104a3f-852f-4416-aa01-6e41f5acdc70.md) · *ft*
+- [Europe’s energy majors have a black box problem](6e45306d-17cd-4f60-b62d-b6f147df9612.md) · *markets*
+- [How can I prove my husband is downplaying his investments?](9dbbf264-ca8d-487d-8e29-dfab3d536b64.md) · *markets*
+- [Life inside the South African gangs risking everything for copper](19973223-cda7-43c0-8ba5-ddd329fc9ff9.md) · *markets*
+- [Gautam Adani retreats after short-seller attack](938b1eae-fc95-4534-b042-ea2851a6c2da.md) · *ft*
+- [FTAV’s further reading](326405ff-b35b-45cb-aa63-8ef70a716bd4.md) · *alphaville*
+- [ITV warns of further drop in advertising revenues](295cd38b-1e0b-4f0b-a7df-393ef6a6a880.md) · *ft*
+- [Plaid Cymru leader resigns after review into party’s toxic culture](1ea7e262-961e-4e92-a22d-3358d0a82056.md) · *ft*
+- [Ukraine’s animal spirits vs missile attacks, 1-0](1f7b228e-7f64-4e46-8168-bd8f8ffa2d90.md) · *ft*
+- [Sharp writedown blasts hole in Foxconn profits](e24d42da-1fa8-4c60-98ec-ed9fc3d42ad9.md) · *technology*
+- [MPs extend campaign over low savings rates](eab98f6c-e8b4-4bf1-afea-f4c4ef630475.md) · *ft*
+- [Men’s rings — is it time to up the bling?](6a6a58e8-639c-47e5-a77b-8aaa707e796a.md) · *ft*
+- [SoftBank: $39bn loss is a monument to Masayoshi Son’s risk management flaws](94b9bd7d-1189-4843-8f7e-60c6cb22d090.md) · *lex* (technology)
+- [Revolut hit by departures of CFO and UK banking chief](f27f6b80-d32d-4913-991d-c512f6e909c7.md) · *markets* (technology)
+- [The likely winners of the generative AI gold rush](0cbe91ec-0971-4ba6-bdf1-87855aedd34c.md) · *technology*
+- [BBC review finds outgoing chair Richard Sharp breached code of practice](f8d2e932-62a4-4f49-9af6-b37717998d46.md) · *ft*
+- [US urges ‘co-ordinated action’ by G7 against China’s use of economic coercion](e7f5e8a1-f84e-4697-a80c-e6bd13b615b4.md) · *ft*
+- [US and China hold talks on global security in effort to defuse tensions](f544c19a-bf89-4e09-8a42-f385a77dbc8e.md) · *ft*
+- [Still: A Michael J Fox Movie flows with fluid ease through the actor’s life](19beee61-93ae-44d7-a12a-255f3cccaca5.md) · *ft*
+- [UK’s move to row back on madcap retained EU law bill is welcome](da34386e-b007-43e0-851c-f0c452b9ad0b.md) · *ft*
+- [EU will miss its ‘green’ hydrogen targets, executives say](2c700128-9980-476e-904c-d0b78dd6b56a.md) · *ft*
+- [Italy’s authorities refrain from capping the price of pasta](871247c6-23cb-4583-b1fc-21a588a59486.md) · *markets*
+- [FirstFT: PwC flies top executives to Australia to contain spiralling leak scandal](f2edf4f4-ec24-4023-bae4-3a2ee647db27.md) · *ft*
+- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](09180e5a-58a5-4ea8-b4c0-7912cf3b2dc5.md) · *ft*
+- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](0d9c4e04-9ad0-4903-a87d-a4fa3138d6d6.md) · *ft*
+- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](299d470d-ef4a-4cf4-b341-5bd65fb6f2b4.md) · *ft*
+- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](2a89cc67-a4ab-4d35-8a33-8903c5b0ad32.md) · *ft*
+- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](5b1aaa76-4c31-4a70-940c-e6c28db88e7e.md) · *ft*
+- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](64512981-66d5-4fef-8830-37228aec7a75.md) · *ft*
+- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](69b41ee8-898c-444c-9d42-13f0f5b375c5.md) · *ft*
+- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](9cef38c9-9b21-4a13-8535-3f1bd3e9dd16.md) · *ft*
+- [Live news updates from May 12: US consumer sentiment tumbles, Musk names Linda Yaccarino Twitter CEO](df5212fb-aec8-4a3d-9a55-d43833425e2d.md) · *ft*
+- [Letter: Default will happen, only if Biden and Yellen let it](ae19248e-e63d-4845-9522-23c40a1c37fc.md) · *ft*
+- [Letter: Even American teeth make Britons insecure!](d3a77972-e60a-4793-a4e7-5289adc6f569.md) · *ft*
+- [TV shows: record number threatens to overwhelm viewers](db23f0a2-a148-4628-819e-541b48ab5993.md) · *lex* (technology)

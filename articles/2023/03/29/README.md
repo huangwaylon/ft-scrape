@@ -1,10 +1,11 @@
 # 2023-03-29
 
-143 articles · [March 2023](../README.md)
+160 articles · [March 2023](../README.md)
 
 - [Letter: Wearing two hats, as cash depositor and a taxpayer](5a030105-f4e6-4b4f-9aba-0f5fdc0bc16b.md) · *martin-wolf*
 - [Letter: Reducing risk for all parts of the creditor hierarchy](9dd6bc4e-e23d-4c70-9c67-b4b3c66daf74.md) · *ft*
 - [Letter: Non-US lenders face a capital markets challenge](0e8039a8-1182-49a1-9632-13dd05c4b9d4.md) · *ft*
+- [Letter: Thiam’s piece leaves out some important facts](b815a99b-663d-4620-8746-662d0391ed58.md) · *ft*
 - [Scientists creating meat from extinct animals’ DNA](6068c42d-1ea9-4c8f-8b9b-2951f73c71a7.md) · *ft*
 - [Letter: Dietrich, Kipling and near identical proverbs](4eac9fa9-c2fe-4dde-87da-ef10a5dfc694.md) · *ft*
 - [Letter: Government procurement can prove such a lottery](0c93a05d-77c3-4665-a1ec-67988e92cbd0.md) · *ft*
@@ -18,6 +19,7 @@
 - [Would you run a background check on your child’s new partner?](47ae6edd-caed-45c9-95d2-93f13153528b.md) · *ft*
 - [Credit Suisse sale ‘forever impairs’ ability of banks to issue AT1s, investors warn](152c586e-1983-4096-a40b-7c003f53f166.md) · *markets*
 - [Ukraine grain glut hits agribusiness in neighbouring countries](df135020-1cb3-43a7-be6b-5986bca5ea94.md) · *ft*
+- [‘If today’s FT Edit improves your health then I’ve chosen well’](91041159-b17b-4faf-99fa-1ee755729540.md) · *ft*
 - [Banks face a tough choice over crypto](c14b679b-742b-4272-9bbc-5432906d3b55.md) · *markets*
 - [The Zara woman: an exclusive interview with Marta Ortega Pérez](f5e10605-3c9d-4517-86f5-2e7570bf16f0.md) · *ft*
 - [The study trap — an Amy Hwang cartoon](83fef026-ad21-45b1-87ef-c53e63595ffd.md) · *ft*
@@ -29,6 +31,7 @@
 - [A difficult pivot looms for venture capital](f8f6144a-1901-4391-9abf-072224d132c7.md) · *technology*
 - [Brazil braced for Jair Bolsonaro’s return to energise the far right](de78d985-982a-439c-a455-af7b4f124e39.md) · *ft*
 - [UK’s top asset manager warns of ‘bumpy ride’ through green transition](d62bebbd-6099-4879-8e69-214a76d7a913.md) · *markets*
+- [The case against SBF grows thicker](69971bb9-a084-4229-9cf4-9451d0768679.md) · *markets*
 - [Beijing’s big bailouts](d475cc82-d2cd-41cf-84b8-939a6e01521b.md) · *ft*
 - [Tesla’s price war in China backfires as BYD sales surge](01680a54-c7ff-45b1-89bc-08932d6533cc.md) · *ft*
 - [Inside UBS’s takeover of Credit Suisse](84406867-0aa9-4d65-9419-2bfa6e7c4001.md) · *ft*
@@ -49,8 +52,10 @@
 - [VW plans 25% pay increase for executive board members](3947cf37-a86b-4b9b-980b-8774a5026c96.md) · *ft*
 - [The stellarator: A clean energy idea whose time has finally come?](d7a92be8-a422-496b-bd59-bd66906e846c.md) · *ft*
 - [Time is money and it’s being wasted in the north](f384f74d-2ed2-483a-8d5d-fb428ecbae1a.md) · *ft*
+- [Biden’s awkward democracy summit](8e1b7774-da4d-448d-aa3f-94d269e64c35.md) · *ft*
 - [The Lex Newsletter: Scotland’s oil and gas paradox](f34b8847-73bb-402c-aae9-5f8d8093a1fc.md) · *markets* (lex)
 - [Bridge: discovery play reveals strange, but now winning, position](2a548670-81fb-47b8-8473-f7bc320d0e58.md) · *ft*
+- [China yet to decide on Ukraine peacemaker role, says Kyiv](3c6cbe06-817c-4c1f-8438-ed1d751fa5f9.md) · *ft*
 - [Crowdcube launches fund as client company reports setback](909ad3eb-7560-4944-8b42-ee39d33c97e2.md) · *markets*
 - [Bank of England urges pension funds to be ready for bigger gilt market shocks](2abae066-9f1d-461d-abaa-4bd162eb3ec4.md) · *markets*
 - [Into the Groove — why vinyl is still music to our ears](954a9e8c-b963-46b1-87f3-b5adcec385a6.md) · *ft*
@@ -59,6 +64,7 @@
 - [Britain’s new stability is built on soft foundations](28a12fa6-8a21-4541-8710-a4a734c10112.md) · *ft*
 - [Airbus drops deal with Atos digital unit after pressure from Chris Hohn](f47229bc-9985-45c3-acc6-6b7f6240341a.md) · *technology*
 - [Farewell to Dubravka Ugrešić, a fearless prophet](da483d58-d7f2-4443-977e-6b95fa37caa4.md) · *ft*
+- [What NFT mania can tell us about market bubbles](855453ac-7011-448a-90b1-b0d7fedd43ac.md) · *alphaville* (markets)
 - [Britain set to join transpacific trade group](d168e486-7db6-47b3-a0bc-bbd661e8b768.md) · *ft*
 - [Bagholderstack](089ea1dd-0cf1-4523-b503-318c08d64e2f.md) · *alphaville*
 - [Jeremy Hunt offers new funds for UK public sector pay deals](fb46d351-0842-4f01-b61b-53ba5c9b689c.md) · *ft*
@@ -69,10 +75,14 @@
 - [Top UN court to assess countries’ climate obligations after resolution passes](16bda3ea-a09c-4b31-b42d-0bf8d946841f.md) · *ft*
 - [What the fight over TikTok really means](ebcddda6-013d-4f3e-99de-e26f4a494498.md) · *gillian-tett*
 - [Germany to ‘follow the money’ with new financial crime agency](587b6c52-c93e-4b2c-949a-53f6a166719d.md) · *ft*
+- [Next: retailer’s attempt to size up is stymied by rising costs](5da5c310-f7fd-4765-b97e-6bbdae5a948a.md) · *lex*
+- [UBS/Sergio Ermotti: old guard gives new deal better chance of success](55657c8d-e25d-4c6d-ae5b-b885c139bc94.md) · *lex*
 - [Sale of the mid-century: high prices in LA’s Modernist enclave](3839b4f0-4a57-4b88-b350-89eacc8c7ecd.md) · *ft*
 - [The rise of adult diagnoses of neurodiversity](e1ec787f-9089-4afb-9e53-8e69e3d45405.md) · *ft*
+- [Fibre infrastructure is not a ‘natural monopoly’](9f08ea66-0c83-400c-95ef-83d93f1bb6a1.md) · *ft*
 - [European flights disruption to continue, say airlines](f40568c3-761b-4118-8982-a90ba9315c28.md) · *ft*
 - [Why UBS brought Sergio Ermotti back as chief executive](35f1fe50-dc9b-4918-b2e6-b78e811a6b6f.md) · *ft*
+- [Saudi Arabia moves closer to joining Chinese security club](419c552d-141e-4128-b0e5-59d6cb55c681.md) · *ft*
 - [Asda profits slide as supermarket chain cuts prices](b0af19c3-eb77-4907-bc4e-e0647c94e218.md) · *ft*
 - [Make it easier for people to invest directly in US Treasuries](be5f3ab3-3bd0-42da-8c72-de13a7cad40d.md) · *ft*
 - [Walt Disney ousts Marvel chair Isaac Perlmutter after he clashed with CEO Bob Iger](b265141a-98c9-42df-8ce2-1b3d6cac4118.md) · *ft*
@@ -104,12 +114,15 @@
 - [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](2a180d55-564c-40a4-b068-616a77b012f6.md) · *ft*
 - [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](2bbe944c-e6f2-4006-8889-14f5646318f7.md) · *ft*
 - [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](3046dd67-aa24-4a3e-b577-5be2922b7136.md) · *ft*
+- [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](3775ef4a-10e5-4f9c-aa5a-af48dd3e5ab0.md) · *ft*
+- [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](38ed85c7-bd27-4a17-9ebc-35e4500db920.md) · *ft*
 - [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](3b49fa82-839c-4655-ab94-52b3646f7854.md) · *ft*
 - [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](3d13b399-27eb-4ed1-b293-e583c9d7f10c.md) · *ft*
 - [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](44617e31-eae2-4131-a643-47471b7d3ac2.md) · *ft*
 - [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](55b9d6f7-0a8c-4522-a2b3-436ff1fa0e54.md) · *ft*
 - [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](58ed21fb-e2a8-4d67-bd6d-cd6d35ea2e31.md) · *ft*
 - [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](5ef9c9f7-cde5-4d66-86c4-044afb3c5c8c.md) · *ft*
+- [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](70ad3afc-d780-465a-acde-e78b102bb33a.md) · *ft*
 - [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](76292ab7-5479-4817-a3db-3079fc0e3249.md) · *ft*
 - [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](886458fd-86b3-4902-b9dd-643e73c2aaa4.md) · *ft*
 - [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](88df14fd-ca45-4c8b-bf9e-ce749af02686.md) · *ft*
@@ -119,6 +132,7 @@
 - [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](9669478f-51d4-4a04-80ba-da81c12a2850.md) · *ft*
 - [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](98884f62-0904-4a69-8511-ef7de438ffc9.md) · *ft*
 - [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](a010cc5e-925d-43b0-9582-d040f2499529.md) · *ft*
+- [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](a0415104-1cef-47a8-bd13-5bac8586c9a7.md) · *ft*
 - [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](aa02d202-03a4-4803-8946-f1917e027823.md) · *ft*
 - [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](b1e58669-8ad9-4f4f-8541-cfa0b49b969c.md) · *ft*
 - [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](b30c9ef4-4d71-4e65-9c70-cf7774f85bb3.md) · *ft*
@@ -130,12 +144,14 @@
 - [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](e3a9873e-60b0-40b8-be64-4a70cac0c22f.md) · *ft*
 - [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](e58ebd6d-0ca9-45a0-bb06-e8112927f479.md) · *ft*
 - [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](e7f1f20b-4d9b-4728-965d-05eda42372cb.md) · *ft*
+- [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](e9296dc0-4761-45ae-a8e3-dedf8318d700.md) · *ft*
 - [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](ea5d2d5c-3094-4fb9-98f5-d08ccabd5220.md) · *ft*
 - [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](ef4dc079-1e74-4fd7-90c3-584487e917c5.md) · *ft*
 - [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](f09a1512-35fd-470a-8aba-145c9d8f6c9f.md) · *ft*
 - [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](f7c98f8a-f13f-4afb-ae1b-9dec8ebbc093.md) · *ft*
 - [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](fd34a2da-5c16-4f4d-958b-183c86e69ba5.md) · *ft*
 - [Live news updates from March 30: Donald Trump indicted, Finland cleared to join Nato](fd4272c0-b6a2-486f-9818-5315236e4df7.md) · *ft*
+- [FT Crossword: Number 17,372](b0d517f8-6bfd-4843-8533-fb44f00f64f9.md) · *ft*
 - [Head of carbon credit task force says market must ‘step up’](70f33e33-e161-466c-a85c-7f0c862307e5.md) · *ft*
 - [Letter: Imprudent pension ploys?](7b3fb437-0c45-42d6-ad37-0537a336599e.md) · *ft*
 - [Grant Shapps vows to press ahead with UK ban on sale of new petrol and diesel cars](fc30e68a-afb1-49f8-8560-65b6435214fd.md) · *ft*
@@ -145,3 +161,4 @@
 - [The risks of China’s regulatory shake-up](e7964639-67c0-472c-8f50-fb1e82f1ecd0.md) · *markets*
 - [Letter: Optimism around AI productivity is premature](073771a6-d4f7-4cf2-886f-d98fd707a2cc.md) · *ft*
 - [Letter: Defence spending is not the priority for Europeans](3ae65b22-6125-44f5-8dbd-9c333d42e8f3.md) · *ft*
+- [Correction: Watches and Jewellery Special Report](8a220cc1-976b-4e65-a52a-26f28d71a9d2.md) · *ft*

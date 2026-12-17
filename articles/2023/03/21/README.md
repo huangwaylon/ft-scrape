@@ -1,6 +1,6 @@
 # 2023-03-21
 
-154 articles · [March 2023](../README.md)
+163 articles · [March 2023](../README.md)
 
 - [FT Crossword: Number 17,363](5ee953ca-6971-415f-95d4-13a352962d05.md) · *ft*
 - [Letter: By letting SVB fail you avoid future moral hazard](8daf614b-9299-4065-9ca7-22e70f450eea.md) · *ft*
@@ -11,6 +11,7 @@
 - [London police force should be overhauled or broken up, says review](a9467416-a7ea-4611-9554-b69d50aafd4d.md) · *ft*
 - [Letter: Japan has little appetite to pursue a Friedmanite economy](1fee2973-23f9-4b6b-bf34-f791ec7c6975.md) · *ft*
 - [Venezuela oil minister resigns as Nicolás Maduro cracks down on corruption](4b8e609f-a62e-4933-b5d1-12fe248bf1dd.md) · *markets*
+- [China gives chipmakers new powers to guide industry recovery](d97ca301-f766-48c0-a542-e1d522c7724e.md) · *technology*
 - [US equities gain as banking fears take back seat to Fed](cb89507a-7cd7-463a-a34b-b1f7b9e14793.md) · *markets* (equities)
 - [Italy weans builders off Superbonus ‘drug’ after boom](fd215816-7aab-4801-8937-9200280b2f75.md) · *ft*
 - [End of ‘easy money’ shifts start-up focus to profit](903bc367-fe31-4450-8663-cb40b8405ca4.md) · *markets* (technology)
@@ -25,6 +26,8 @@
 - [Ennismore founder accused of ‘sabotage’ in rival hotel deal](4b013a94-7d39-4bd0-a40f-734864729b11.md) · *ft*
 - [Xi Jinping-Vladimir Putin talks highlight Russia’s role as ‘junior partner’ to China](73d50de6-53c8-4bf6-adf9-8cf108f82ca1.md) · *ft*
 - [‘Do you understand what I say?’ Markus Braun’s stonewall testimony tests Wirecard judge’s patience](5a56a732-304b-4405-8510-86b1d77ae219.md) · *markets*
+- [Postcard from Switzerland: the small town where Sherlock Holmes lives on](efb205e7-582d-4546-86b3-b4850ee504ae.md) · *ft*
+- [Pit, Paris Opera Ballet review — cocktail-party dance goes Gaga](f1ca2d5c-c372-4c5d-836d-c67272200b0a.md) · *ft*
 - [Colombia’s energy transition should be gradual, warns Ecopetrol chief](2e1f2da9-ea5e-4a69-b063-ecab877afe87.md) · *markets*
 - [EU vows to respect bondholders’ rights after Credit Suisse turmoil](0443875a-fcac-476b-82ac-3ee37d0ccaf7.md) · *markets*
 - [Short seller warned US regulator about Signature Bank in January](8dfade4a-3e16-454c-9529-1c46263a20be.md) · *markets*
@@ -46,9 +49,11 @@
 - [Interest rates, bank crises and your money](ac7f1eda-c958-4119-ae5f-93ecbb31f48d.md) · *ft*
 - [The quantum revolution: ‘Spooky action’](5e085586-ac7f-4a87-9f2b-4d4f926604e5.md) · *technology*
 - [Interest rates, bank crises and your money](7487af00-0139-423c-979e-d459ef33eddd.md) · *ft*
+- [The quantum revolution: ‘Spooky action’](d75df4ab-2544-4929-b440-a85aa4fda0db.md) · *ft*
 - [Why your financial conditions index sucks](bf7fb461-5467-4ae2-a2aa-74d7624c063b.md) · *alphaville* (markets)
 - [Carmakers and corporates urge EU to stick to combustion engine ban](b1834668-2b4f-4375-aa20-a59de4920762.md) · *ft*
 - [IPCC warns of ‘last chance’ to reach net zero](31d90488-b344-4bcd-a8c6-469e47a0aab2.md) · *ft*
+- [Against bank stocks](a1a27dc0-42d0-4e7f-a320-1b77be40356b.md) · *unhedged* (markets)
 - [UK public borrowing rises on energy support schemes](71acd692-bd3a-45eb-a0b2-abafbd4fa571.md) · *ft*
 - [Scottish Mortgage chair to step down in shake-up](078000a6-74d4-492c-8df7-fa77c6079f62.md) · *ft*
 - [FTAV’s further reading](ee771d91-3917-4d43-ada5-325ab4d71198.md) · *alphaville*
@@ -79,6 +84,7 @@
 - [Credit Suisse takeover risks limiting choice for Swiss start-ups, warns On Running](8b0e452a-00c1-4afa-8fd3-4d14319a9615.md) · *ft*
 - [Trafigura chief says LME nickel contract is ‘not fit for purpose’](f2d969d0-ac4d-48b1-97c4-b27723fdd675.md) · *markets*
 - [Credit crisis surges to top of investors’ list of worries](2488b5e8-52ef-4496-be5d-c11f92c20956.md) · *markets*
+- [Wry humour, grief and Bear Grylls all on show at Credit Suisse conference](d13f80c9-76cd-41cb-a0b3-336c87e4c9c1.md) · *ft*
 - [UK government lifts ban on official contracts for Bain](1c109927-7d43-4a0a-9838-b2f73fc67eaa.md) · *ft*
 - [Oxford Nanopore open to possibility of overseas listing](a094de9d-fd8c-473a-9201-8ae6d6262fb6.md) · *ft*
 - [Just Eat Takeaway lays off 1,700 couriers in employment U-turn](34caa990-6ec1-4ef2-b872-842b9af9f112.md) · *technology*
@@ -95,6 +101,7 @@
 - [A last chance for the Metropolitan Police](7b74ac42-84e7-47e1-a8b3-5f18576194dd.md) · *ft-view*
 - [First Republic: pricey Fed support sets bank an earnings challenge](b7388fef-e9b6-4f2c-91d0-e1d40050ff33.md) · *lex*
 - [JPMorgan Asset Management chief warns on commercial real estate risks](65524cf7-954d-44a1-beb5-b24d29c30945.md) · *markets*
+- [Jeremy Hunt insists Bank of England should keep focus on curbing inflation](dbe5e037-6ce8-4ebf-a897-4f89d458a4f5.md) · *ft*
 - [Brussels makes e-fuels offer to resolve spat with Germany](d9563b36-fac6-4547-a052-65962d21e15f.md) · *ft*
 - [UBS to enter talks with Michael Klein to terminate First Boston deal](4dae9cab-eb9f-43b8-85f8-eb8d86573805.md) · *ft*
 - [Janet Yellen pushes for first steps in World Bank reform by April](1d19932a-9f03-490a-bb9b-7e29e729f27d.md) · *ft*
@@ -106,6 +113,8 @@
 - [The unintended consequences of mass lay-offs](80c39bc7-d76e-472b-8e89-f5c38f4c3035.md) · *ft*
 - [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](01a843eb-d947-4bbf-a33b-dd503d955600.md) · *ft*
 - [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](0bdbf2a7-ee5b-4629-a723-5caf123e35d6.md) · *ft*
+- [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](135a9b96-2715-4b1c-bb2b-e976afd557ad.md) · *ft*
+- [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](18b8cb91-3d3c-48b8-a964-7d6e8640951a.md) · *ft*
 - [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](1cf3df44-3138-4f6f-a83c-fb80ded02119.md) · *ft*
 - [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](1e3aadb5-e9d4-48bd-b0ca-114c6dea1840.md) · *ft*
 - [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](3713b8d9-f1d4-4c71-a8d1-1e3dc6bf3cc1.md) · *ft*

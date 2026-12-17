@@ -1,6 +1,6 @@
 # 2023-04-19
 
-107 articles · [April 2023](../README.md)
+124 articles · [April 2023](../README.md)
 
 - [Letter: Five QE questions for the Bank of England sceptics](0c663793-fb6f-4619-a72d-07696653bfa9.md) · *ft*
 - [Just Stop Oil protester disrupts snooker at Crucible Theatre](0729962b-8dc2-49b3-ad7d-0aedd1ada147.md) · *ft*
@@ -44,6 +44,7 @@
 - [SNP revelations also expose those who sat idly by](3c711d43-e7ec-40b1-9186-0c8b44151de4.md) · *ft*
 - [India to overtake China as world’s most populous country this year](82bf9d2a-95da-4ff7-abfc-8316073a274f.md) · *ft*
 - [The remaster of plaster](9072a7b3-1a40-471d-b458-c068300f0a73.md) · *ft*
+- [Invisible apple and poppy seed cakes — a Honey & Co recipe](fa696688-9f4b-4717-9683-0f7dc9824624.md) · *ft*
 - [Shares in China metals miner CMOC surge as Congo impasse clears](3d33eed1-4358-40ed-a399-58480bbb7601.md) · *markets*
 - [The taxman cometh](ff6a4e58-2d13-4452-8c09-72dd1e50d269.md) · *markets*
 - [Dollar :-(](72c27c26-f1d6-4a4b-be50-d6bf70c3546f.md) · *alphaville* (markets)
@@ -52,6 +53,7 @@
 - [Germany to bolster army with upgrade of 143 Puma infantry fighting vehicles](4486c9f4-e801-4c61-82e4-ff959dd56f79.md) · *technology*
 - [The Lex Newsletter: Beijing’s dreams of a global investment bank get a wake-up call](c65084aa-fc48-40d3-a3d6-ead1cfbdc35d.md) · *markets* (lex)
 - [Morgan Stanley chief warns investment banking may not recover until next year](a78b6851-7ce8-4cd8-8431-7a04882ddca4.md) · *ft*
+- [Lidl wins battle with Tesco over Clubcard logo](8e71eee3-677f-4e4f-870d-fefa589ff185.md) · *ft*
 - [Mega-banks in small states spell danger](76dd2968-9e03-4151-bad9-62624e9fc779.md) · *ft*
 - [Jaguar Land Rover pledges £15bn investment in electric vehicles](0b6d287d-8266-46fa-b82b-b63ea61da5b1.md) · *ft*
 - [Heineken: despite price rises, European consumers belly up to the bar](7509261c-fc5b-4a38-ba4f-e663cf9aead8.md) · *lex*
@@ -59,6 +61,7 @@
 - [What happens when quants go ‘Mad Men’](fae90751-ee81-4262-b8e9-7a9ee20e9fae.md) · *gillian-tett*
 - [Fisking Moulding’s fulmination](a8e26f86-c877-43f9-8dc1-02c9448af909.md) · *alphaville*
 - [All quiet on the Western Alliance front?](e64048bb-3f59-46fe-b82a-fe9cdb626f42.md) · *alphaville*
+- [Heathrow airport and airlines launch rival appeals over landing fee ruling](d19c578f-ccd7-484f-98c6-68e47b5d4819.md) · *ft*
 - [Pension schemes to target BP’s Lund over backtrack on climate pledges](02fa7231-78c3-47d7-973c-8e9b936b91ee.md) · *markets*
 - [UniCredit/BPM: a tempting morsel for another day](d0ad5283-b68c-471a-8ab9-5f4ccee590d3.md) · *lex*
 - [Germany to ban new gas and oil heating from next year](fbb800a9-5c6e-4781-943b-a6235f4149c9.md) · *ft*
@@ -80,12 +83,17 @@
 - [Kevin McCarthy sets out Republican demands for averting debt ceiling crisis](5a60eab9-de78-47c4-a736-8ea52e391170.md) · *ft*
 - [FirstFT: Pressure on US regional banks eases](2101d5b6-d4dc-404a-93c5-d2b1af8df0e5.md) · *technology*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](08e0e128-c2b2-470f-abdd-14fc962105b5.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](10d1cb58-f5f7-47ac-9823-5d4fc5e1e9f3.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](2252c248-b5e9-4f48-a226-5843a7b6820c.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](24a6bf3e-0ba9-476b-812d-82ec5cae6bb9.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](28e2305d-0f69-4316-9c16-1b3826fade1d.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](2d5806e3-d464-47f9-8c2c-efa8b60ef978.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](32197283-9657-4768-bffc-95918f0a43e0.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](3350362f-cc93-4aa7-84b9-d9709457d976.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](3b45d2b1-7916-4ebd-8a79-92ba7d7d281f.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](3baaeb40-a049-4262-9b3b-0054fb0d7adc.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](4124d037-1b4f-478e-a514-2dd12f1afa21.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](555d2479-72c2-45ba-b952-1ef9bd9c3326.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](5837d618-5888-41fa-a8fc-bfcca116724d.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](5c62fc46-b07e-4bcd-99a3-1f9d7236da54.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](5c786158-2276-4874-b41f-47ca38408869.md) · *ft*
@@ -93,13 +101,22 @@
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](5f4a5ba7-8557-4535-864e-6fd5a362c9a8.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](6131d921-3ad3-40ef-93a4-377fc7690062.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](73bab126-4bf3-4cd6-8015-a29979b63d7f.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](74ef93f4-8e34-4212-9acb-af6ac4d2911e.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](751cf284-80b3-4fe8-a2a0-4669a5b4555c.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](76b70e34-4153-4912-a0a2-bd6ab51934e0.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](7f2c2ee6-e066-410b-b2bf-4e2fafc10111.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](905e6a16-19af-46e9-8a5e-a757d1df9975.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](90640022-ba6a-4796-9625-97907e469906.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](92898260-f011-4c17-8448-12aefaf47a37.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](92c47243-db4f-4a36-9c55-1fb1c206e3f1.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](9bf07597-a719-4de4-b169-7b1ece0b8221.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](9f600d64-ff85-4f17-be90-ee7b76d6b05f.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](a2868c1a-c335-43aa-b3f5-e325b00f7ede.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](a6fc7e85-94ef-4572-95b9-de99192614eb.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](a792cb8a-761b-499f-a912-91c8dc8f64b4.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](a96a034b-6eb3-4993-9cc8-571bbe57797e.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](cdaba229-81f7-4a6f-b9cc-19b40492e6ff.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](ce020fb6-9c99-47f6-9023-1e94d5453be1.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](e7430323-2342-4b8d-a5ea-b91b24e4b0bd.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](f525aeff-af71-420e-9698-f8b1bae60eda.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](fc961d99-b4f8-4065-b4e7-1d5517c95b7b.md) · *ft*

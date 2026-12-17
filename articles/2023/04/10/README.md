@@ -1,6 +1,6 @@
 # 2023-04-10
 
-97 articles · [April 2023](../README.md)
+121 articles · [April 2023](../README.md)
 
 - [Letter: Government action is key to closing gender pay gap](5b70032d-bfac-4f18-b352-6522f57c2d86.md) · *ft*
 - [Letter: Credit Suisse exposure, an investor’s worst nightmare](59b0bf7d-cc93-4395-9ad1-6d0089c798ba.md) · *ft*
@@ -8,44 +8,62 @@
 - [Letter: Keep Golems on a leash to avoid a digital Gulag](976f264f-fe55-44fb-ab25-00d151bd84e9.md) · *ft*
 - [Letter: Israeli democracy, the judiciary and Netanyahu](527903ca-3cfd-4316-855c-90c8bd75f321.md) · *ft*
 - [UK first-time buyers opt for smaller homes as higher mortgage rates bite](7f8f9b68-e795-4ae2-81f9-37a2c45d4fa6.md) · *ft*
+- [Pay for FTSE 100 chiefs rises by 12% despite cost of living crisis](454a5645-ccc8-4b20-a5b4-7de65effefef.md) · *ft*
 - [Letter: Meters must be part of the water solution](8aaf8df8-f70f-488b-b221-d74731318dfc.md) · *ft*
 - [Letter: Antitrust has role in policing the AI landscape](953817f5-5bc4-49e1-b583-977cc4780eca.md) · *ft*
 - [How on trend is your house?](df8cd00b-52f7-47a1-b569-baa1bc0d0205.md) · *ft*
+- [The rising influence of Mrs Assad](82de5cb0-749b-4cd3-a100-91633589c4c6.md) · *ft*
 - [Brazil workers’ movement steps up land invasions under Lula government](2852dec2-ed95-4c53-b68b-0085913ddf04.md) · *ft*
+- [Fossil fuel groups hit extra hard by divestment pledges that go viral](a446f9a7-2fcb-4d48-bdd8-2ff1dcbe1bb3.md) · *markets*
+- [Sweden’s Jacob Wallenberg hits out at ISS over dual-class share attack](5239d92d-564b-4450-9880-58f5f16b965c.md) · *equities*
 - [European commercial real estate: the cracks are starting to show](733a24d7-056d-4f02-8b20-8ba9f566e9f7.md) · *ft*
+- [Banking tremors leave a legacy of credit contraction](9722fd18-129e-488e-b422-077f26c0ba2e.md) · *ft*
 - [Waning support for Ukraine in Ohio points to US election flashpoint](5e657943-4961-4289-b79b-f81e682445aa.md) · *ft*
 - [Genre round-up: the best new audio books](b6c5cb22-fd14-4fce-badf-75dbcbb5f352.md) · *ft*
 - [The rising influence of Mrs Assad](05f5a716-c156-4c71-bdf7-d2f13d7ff0ff.md) · *ft*
 - [Democracies can’t take too much drama](a2928838-a310-42b4-b2bc-9686fc2bec9e.md) · *ft*
 - [The hunt for Andy Warhol’s rare fabric designs](1f6839b8-e45d-4e0a-a617-28bbea2dddc1.md) · *ft*
 - [Why America’s big companies keep getting bigger](176fb38d-c821-46c2-b6f8-2f66fc465ec3.md) · *markets* (equities, technology)
+- [Smaller accounting firms ask Big Four to share their expertise](4605795a-e5c2-4033-be0d-e4caa3405a8c.md) · *ft*
 - [Nuns urge Citigroup to rethink financing of fossil fuel projects](ed0ce147-6308-4141-85c4-ab2fde65c428.md) · *markets*
+- [Croatia’s central bank boss defends euro as consumers complain of price gouging](6e3b5bee-a953-45ed-a91a-75c0c1dfaada.md) · *markets*
 - [Eli Lilly warns EU will miss out on key drugs under planned change to patent rules](48c6221e-c219-4a27-8848-ba75a1f61c42.md) · *ft*
 - [Companies pressed to reveal more about the taxes they pay](7a3e5a4b-2025-4f42-834b-22dfa8bc281e.md) · *markets*
 - [Blue Lights, BBC1 review — a rare police drama offering credible characters](a00d7711-b5e2-4ff9-ad7f-8e262d4edaca.md) · *ft*
 - [Wall St struggles to meet Mifid rules as waiver comes to an end](2400b520-afa3-45ec-9767-a35805b4f98a.md) · *markets*
+- [Ghana’s bilateral creditors set to clear way for $3bn IMF bailout](5e965f1d-3cbb-4fe2-a5f1-a24ba2b18b6a.md) · *ft*
 - [Podcast review — Stiffed looks back at a groundbreaking erotic magazine for women](27e01a36-29fe-4a9b-a99a-eabbeecba10d.md) · *ft*
 - [Sergei Lebedev: ‘If Russia is to have any future, it will have to become another country’](4b2e6285-fdd9-43a1-bd9e-014970470ded.md) · *ft*
 - [Delaware decision shows how private equity preys on vulnerable CEOs](9c6602ac-d5d9-4242-8fba-e89f9bf335ba.md) · *markets* (technology)
 - [FT readers: where to eat and drink in Copenhagen](da65d425-58d7-4363-b372-5b88b135c6ce.md) · *ft*
+- [Beijing chooses targets carefully as it goes on offensive in US chip wars](7f3f3636-9639-4d45-8366-c12a982513c6.md) · *technology*
 - [First batch of IPOs under new China listings rules surge on debut](7dcf4908-68e9-4e6e-8e42-ff7ad5e28589.md) · *markets* (equities)
 - [Keeping watch on the Russian oil price cap](d8abea1b-f70b-4023-a551-cfc0946e2c8b.md) · *markets* (ft-view)
 - [European banks: net interest income momentum will fade this year](8dafefe5-3cb8-462c-9c7f-363f0b95e099.md) · *lex*
 - [The new mania for historic tulips](a2a9830c-8a48-4176-be34-6d15a02635e8.md) · *ft*
 - [Teck Resources chief declares Glencore bid a ‘non-starter’](567095a3-3d6f-4d04-98c3-c18143f007be.md) · *markets*
 - [China escalates military drills near Taiwan and Japan](d506eb6b-750a-47bc-bc42-81b1c2e35cba.md) · *ft*
+- [London Sinfonietta stays optimistic while Mitsuko Uchida bedazzles with Beethoven](59a1dc39-1dd4-40f5-a63d-7489dcf7e744.md) · *ft*
 - [Why Taiwan matters to the world](11b82a88-57ae-44b1-8368-864f42ffac7f.md) · *ft*
 - [Boom time for boardroom raiders as activism hits record highs](f8f6415e-2916-438f-a221-702eef4bb1fe.md) · *markets*
 - [The UK government has sparked an encryption row over powers it might never use](96964279-8011-4d46-9b90-69e016d39e7f.md) · *technology*
 - [What to expect at this week’s IMF and World Bank meetings](036f311b-3b5e-456a-899d-e07be9c01f70.md) · *markets* (gillian-tett)
 - [India boosts investment along disputed border with China](c83f531d-fa06-48ae-ad23-2b8edc9d2009.md) · *ft*
+- [Joe Biden set to arrive in Belfast as UK urges DUP to return to Stormont](f2f9b3b7-09d0-4762-940d-bf78685dc340.md) · *ft*
+- [China IPOs: fizzy pops will fade as reforms bed in](7fc01309-256f-4ef2-b192-82e52cbf1668.md) · *markets* (equities, lex)
+- [Why I support the Children’s Liberation Army of South Korea](f9ee435e-8ed7-420c-a7eb-0219f7228cdb.md) · *ft*
 - [What is US trade policy?](77e382a7-6a2a-4e42-af19-c34275ce3137.md) · *gillian-tett*
 - [Anti-social behaviour in Britain’s towns will take years to fix, experts warn](6d765d94-5c5a-4313-a473-525d7814721e.md) · *ft*
 - [Emmanuel Macron’s Taiwan remarks spark international backlash](57c82d61-b2df-4712-b996-46a3c5df3fa3.md) · *ft*
+- [Pentagon ‘working around the clock’ to find source of intelligence leak](5e33216c-267c-4d61-8635-af8050cdd3e1.md) · *ft*
 - [Yen slides as new Bank of Japan governor sticks to ultra-loose policy](b2f5a9d0-1602-4a3d-8640-1bb8d55d9166.md) · *markets*
+- [Fed rate rise fears weigh on US stocks](88f1d96f-6172-4996-b268-c04f729caf76.md) · *markets* (equities)
 - [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](27464ff4-8b01-4366-8e44-e35d4dffdb24.md) · *ft*
+- [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](34549769-8e7f-44f8-9049-402e65b34b3b.md) · *ft*
+- [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](7e98d03d-1b2a-4d62-af59-b0978d8f1b1e.md) · *ft*
 - [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](89ddae69-46d7-474e-ae48-8f7cff26746c.md) · *ft*
 - [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](95a81bd3-bb10-4ac6-a4c1-80b538795cd6.md) · *ft*
+- [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](a9b2b005-a7bb-44d8-a479-154fc3030854.md) · *ft*
 - [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](bb6936d7-cd62-43f6-a78e-7f575e5aa2cc.md) · *ft*
 - [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](e193af36-3af4-4355-a89f-b6966fefc715.md) · *ft*
 - [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](e3f06c5a-508c-4b80-b55a-05e74ae32f90.md) · *ft*
@@ -54,6 +72,7 @@
 - [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](f01eb22a-e56c-463a-8aa9-9d5b39805d7b.md) · *ft*
 - [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](fd3e6583-e354-4fec-891d-56ca94b70594.md) · *ft*
 - [OneWeb/Eutelsat: sky-high terminal cost brings valuation down to earth](4e399abe-f6f3-4bbe-8fa0-e09d35a72477.md) · *lex* (technology)
+- [US companies face biggest decline in profits since Covid shutdowns](a7dbefd3-7621-4cb0-98b1-efb74a51cf72.md) · *markets* (equities)
 - [BBC complains to Twitter over ‘government-funded media’ tag](5be884fe-c20f-4227-98f9-a4a5cd978e84.md) · *technology*
 - [The best wine cabinets](2bfc9f6b-e1bc-4b5d-93a2-cb61f6c5e0e6.md) · *ft*
 - [Tupperware: recency bias leaves investors boxed into heritage brand](10f79a09-bc07-4109-9948-e201f77a7d3c.md) · *lex*
@@ -71,22 +90,27 @@
 - [Letter: Politicians’ rival itineraries capture Taiwan’s divisions](0a8ca94f-1edd-4762-a4a0-c8330eceb75d.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](0533173e-3ed3-4059-b4a2-21df0cca2e94.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](0ccc84ef-d633-4a56-9ee0-59dfbc38ba43.md) · *ft*
+- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](13b8b06a-a27f-44c9-8c38-c11e4c27d6a2.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](15fb2e00-a9b4-4d70-ac4a-57a7f817fc9f.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](19eb2d2a-a928-4cd4-a162-e9abc2a12d46.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](1bcb58bf-f385-4ac3-9766-26d8d3cd86d5.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](271bdbfe-f03e-4bfa-9599-bdc02033ed4d.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](2816371e-8390-4144-8776-5f8a73bf7daa.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](31ba9383-e9bd-4a6a-b804-d2ef8c997d5e.md) · *ft*
+- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](493a4c0d-c1ab-4c9d-bbc4-9242967d8553.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](5e6cede6-b2ac-423e-a00f-5414d2fc01d0.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](638f7a5d-6273-4e06-8c2c-4746074d5a0c.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](65bc00c0-dc1a-4646-9a83-64d2b555953c.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](6624754a-6adf-45aa-ad1c-a4f12135708f.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](712093db-4ff8-4a7d-9d1d-9dbfe31a391a.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](7f91bbf6-b46a-43b0-8071-3fc8c2bfac00.md) · *ft*
+- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](82f6be78-f4b0-4b4a-9f4f-ddb87781b79c.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](8b40b2f0-8c36-48d5-b22a-5e33557fc18f.md) · *ft*
+- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](8fdcfc74-a8b3-495b-bde0-1e749d7f3663.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](95fc7e14-401b-47ee-b07a-9fd166d8caf4.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](993e1246-cde6-4871-b4cb-9104d3f56366.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](a473a12e-88fe-492b-8fe5-5741c7af9e9a.md) · *ft*
+- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](b14530ea-105e-4385-a0d6-317ae1ce08df.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](b1c2f4a4-6cd2-46a0-b4e9-57ae9f9d97fc.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](ce12f6e1-645b-44a7-8b12-e16508314d45.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](d27fc84a-eee5-43fb-9d2f-eecd3914784f.md) · *ft*

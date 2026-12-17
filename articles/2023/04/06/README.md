@@ -1,6 +1,6 @@
 # 2023-04-06
 
-84 articles · [April 2023](../README.md)
+85 articles · [April 2023](../README.md)
 
 - [Is this a tipping point for Japan’s start-ups?](38bf03c0-c27d-479c-8a58-fb2cf021e821.md) · *technology*
 - [Chinese diversification helps fuel Singapore start-ups](49134abc-60d0-4a39-9903-361f720c9081.md) · *technology*
@@ -78,6 +78,7 @@
 - [Tunisia stokes fears of economic collapse after rejecting IMF ‘diktats’](b10ba70e-5644-4290-a2e8-63754d5d2cad.md) · *ft*
 - [How will the Rathbones-Investec tie-up affect me?](ea4bcfd6-b203-45f6-9965-64d9b262a7b1.md) · *markets*
 - [David Pecker: publisher who made a Trump fanzine of the National Enquirer](2056d7c1-5695-4a7c-a398-d0568209b7d6.md) · *ft*
+- [How should we regulate ESG research?](e1cd27c0-aec0-4c44-8d9f-64bef387a576.md) · *alphaville* (markets)
 - [The long party in tech stocks is not over yet](53c4230b-7614-4d96-99da-dca91a98db64.md) · *markets* (equities, technology)
 - [Bank of America cuts short conference after outrage at comments on Ukraine war](119a620c-bf47-4b2f-90a7-5473828c8b16.md) · *ft*
 - [Is ‘Fortress UK‘ a vote-winner?](c14b0fe3-d1fd-4afb-b0c4-c955f280ffa2.md) · *ft*

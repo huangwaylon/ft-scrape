@@ -1,21 +1,87 @@
 # 2023-04-27
 
-17 articles · [April 2023](../README.md)
+83 articles · [April 2023](../README.md)
 
+- [Japanese ispace lander crashes on Moon](7ac77938-e06a-4272-82b7-268fc4169a15.md) · *ft*
+- [Why the Tories worry about Labour’s charm offensive with business](1a832679-26d0-4c09-9a06-198a05bfb50a.md) · *ft*
 - [Is Turkey about to see the end of the Erdoğan era?](3cca0514-12e9-464f-81a6-ed42a289765b.md) · *ft*
+- [The Magic Kingdom goes to war](03cd97f8-7755-47b2-8b53-3c6c312b22fc.md) · *ft*
+- [Investors defy Goldman, Wells Fargo and BofA in vote for climate plans](8318f146-a41c-49f8-94df-811799b0c60f.md) · *markets*
 - [US growth slowed sharply in first quarter as Fed pushed rates higher](3f222f39-f40d-4a6f-92c8-a74a022e11e3.md) · *ft*
+- [Will the extraordinary boom in luxury goods ever end?](72208629-1213-4ece-b405-1e2c21c08868.md) · *ft*
+- [Regional US banks claimed easier capital rules would turbocharge loans](c409f7d0-c1ec-4553-8d49-7eb1b54a106d.md) · *markets*
+- [Whitney Museum artwork sale proves polarising](a7939385-7fa1-428b-af7f-f26aa0686342.md) · *ft*
+- [The Magic Kingdom goes to war](de3fe7cf-ce4b-4ccb-81fc-50808d38caf0.md) · *ft*
 - [Using crypto for crime is not a bug — it’s an industry feature](83b5932f-df6f-47a6-bf39-aa0c3172a098.md) · *markets*
+- [The 20 best bakeries in the UK](73538f88-ed3c-440f-80dd-cf3b789daeb3.md) · *ft*
+- [Taiwan must ‘compensate Paraguay’ to keep it from China’s embrace](d583975b-1a2b-43ea-905b-0509adba4631.md) · *ft*
+- [Ramaphosa’s ICC gaffe underscores S African quandary over Putin invite](f5bc2e65-30f2-4e57-96b7-1ee14d14492c.md) · *ft*
+- [Investors should be wary of US small-cap stocks](28b47031-44bb-44e1-acb6-67142c4fb3e9.md) · *markets* (equities)
+- [Premium chocolate venture brings benefits to DRC’s cacao farmers](a239d1af-f4a4-46ca-b1ea-08491457b8cb.md) · *markets*
+- [Dancing at Lughnasa — a beautiful new staging of Brian Friel’s play at the National Theatre](c32be340-83fa-4361-b0c9-3715603b8792.md) · *ft*
+- [Is Turkey about to see the end of the Erdoğan era?](eaf92a78-fffa-48fb-8ac8-2af2b8c73da2.md) · *ft*
+- [Andy Bell proposes radical Isa reform](dafb8ee9-24dd-4e2c-af52-772fa4628fc3.md) · *ft*
+- [Inside the elite British college for the world’s best nannies](4b989ba8-52e2-402b-9410-9f719e4d077b.md) · *ft*
+- [The Story of the Forest by Linda Grant — fate and fortune](5559ed74-7888-4892-90e7-139c98a46c9f.md) · *ft*
 - [Why Microsoft’s Activision Blizzard deal could be on its last life](32dbd9da-d0bc-4f54-a719-3f1e7f624ac1.md) · *technology*
+- [The (significant) holes in the EU’s defence investment plans](d0e2d2fd-38c4-45e0-8128-4e9d7f1bc4e9.md) · *martin-wolf*
+- [Horn of Africa drought made 100 times more likely by climate change, scientists report](b5a90d16-c053-4e24-b831-49e8cd59b2dd.md) · *ft*
 - [FTAV’s further reading](d64985dc-b7cd-478a-b1f6-d78659f2437a.md) · *alphaville*
+- [Japanese brewer Kirin strikes $1.3bn deal to buy Australian vitamin maker](7db31838-d54c-421b-aa4e-6361ceee63fe.md) · *ft*
+- [Deutsche Bank says it was hit by a ‘speculative attack’ during turmoil](c01ae94c-8d4c-4028-88b4-bb354ca64bdb.md) · *ft*
+- [Barclays’ profits jump 27% in first quarter](fc500fc9-87e6-4573-a9bb-368a8e1ddfdb.md) · *ft*
+- [Microsoft trims hardware output, India seeks new investors](9f37cf2b-b901-4aff-b0ff-5a7f23621ca3.md) · *technology*
+- [Investors including Xavier Niel buy stake in GAM](a2120b15-54cf-495b-81f5-7fa3e45ef16e.md) · *markets*
+- [Tucker Carlson launches tirade against US media after Fox exit](52651552-c4a2-43da-86d0-d2dfb75fe663.md) · *ft*
+- [Sunak’s small-state aims cannot keep up with the march of society](8f573029-c1fb-4a53-a0a8-0c1dc4d9992e.md) · *martin-wolf*
+- [AstraZeneca hunts for more China deals after signing partnerships](bbd528e9-610d-432e-9fd6-3157ca850992.md) · *ft*
+- [Big Tech gains fuel best day for US stocks since January](e56ec148-c69b-47d9-b4c6-1ce9c2ef9c24.md) · *markets* (equities)
+- [Unilever chief says group is not ‘profiteering’ from inflation](e3b2e724-6624-4a6f-8b80-9d5f6a0bb070.md) · *ft*
 - [Japan’s SMBC plans to triple stake in Jefferies in Wall Street push](49654c8b-6182-47e0-963d-18671113b0ff.md) · *ft*
 - [UK will ‘endeavour’ to continue Sudan evacuations, says foreign secretary](465d1ae1-e8f5-406f-b342-5a6db8789a3b.md) · *ft*
+- [Lympstone Manor: outrageous views and bijou food — restaurant review](9081de1d-c4de-43f9-83ec-5b8283dda5f9.md) · *ft*
+- [Why are so many soldiers drawn to the far right?](c22ce7a0-ce27-4efb-b105-c588f0c52b8d.md) · *ft*
+- [Finland’s new normal: former military generals elected to parliament](09f0f903-51a9-461e-9cec-89cbcc773968.md) · *ft*
+- [An Honourable Exit — a scathing exposé of colonial abuses in French Indochina](bd93c5fa-7f9b-43a6-bfe0-3e62e18480e4.md) · *ft*
+- [UK nurses’ walkout curtailed after court ruling but new rail action called](00d9fc80-a543-4df7-9716-e48e6c784336.md) · *ft*
+- [Corporate raiding returns dissected](4f42021a-0fb5-48ba-a4f7-6117c35db846.md) · *alphaville*
 - [Dispatch from Kyiv: spring returns to Ukraine’s economy](7c919e06-c801-4aa7-99cb-10a9391ad77a.md) · *ft*
 - [South Korea ponders the high cost of being America’s friend](d5a05da6-860e-44d9-a42a-99f57ad190e2.md) · *technology*
+- [Goldman Sachs loses taste for China’s cheese lollipops](fa9558ff-0828-45c4-b546-12035e3b6eea.md) · *ft*
+- [Chinese liquor: ZJLD is no match for Kweichow Moutai](c990133d-0ba9-45ab-bcc2-42cae0ae007b.md) · *markets* (lex)
 - [Why do we like to be beside the seaside?](3972046a-e37a-4141-bfd6-bc9875a65f64.md) · *ft*
+- [The UK’s online safety bill will not keep us safe](8164fc7d-1865-4c35-b318-da68b7152104.md) · *technology*
+- [FirstFT quiz: the week in news](b50a6906-3da2-4406-ae73-f80704a13047.md) · *ft*
+- [The tour operators offering holidays to Afghanistan](b9fc823b-3587-4396-bffb-851aec3937d4.md) · *ft*
+- [Sudan’s generals and the challenge of democracy](ce72371c-8d92-4a77-b8c7-95a2df770339.md) · *ft*
 - [The Druck hates to lose money](d6ec7674-6b3c-4a07-a8d0-20642adef9f8.md) · *alphaville* (markets)
+- [Opec accuses IEA of stoking ‘volatility’ in energy markets](9200afe2-da2d-466d-bc29-63d91296f8ac.md) · *markets*
+- [Citadel — the second most expensive series ever made arrives on Amazon](49070ddf-2c61-4de3-824e-0367f571c88f.md) · *ft*
+- [Berlin scuppers Erdoğan’s efforts to boost Turkish diaspora votes](12e566ed-18bd-48e5-84f1-b8c57d6bde41.md) · *ft*
+- [China seeks ‘damage control’ on Ukraine with call to Volodymyr Zelenskyy](c2799a3b-6339-4e68-b06f-7c0e9edf2a2c.md) · *ft*
+- [AI wants to know what dove is](4a6d60bd-62a2-4c98-a0c9-5d58814ce0bf.md) · *alphaville*
+- [Vodafone appoints finance head Margherita Della Valle as permanent chief executive](f9dfa769-dfa6-45ad-918e-6ad6b94de22f.md) · *ft*
+- [Nice but not so easy as sales slow on the Côte d’Azur](541bdc1b-1cf7-4dfe-bd66-6fe1989dfe58.md) · *ft*
 - [India’s biggest condom maker lifts dreary IPO market](4cbf7635-2c51-4be4-811f-283fc1d436b2.md) · *markets* (equities)
+- [Polite Society — British-Pakistani life gets a madcap kung-fu mash-up](7c762f95-ad99-4e3f-a7fa-42d72c15751c.md) · *ft*
 - [Artist Erwin Wurm’s guide to Vienna](c8316b9c-c8ac-44de-bb48-322917baec15.md) · *ft*
+- [The Unlikely Pilgrimage of Harold Fry — Jim Broadbent goes on a very English odyssey](a216ee4c-f5a2-4e3f-8fef-baf332e2467c.md) · *ft*
+- [Little Richard: I Am Everything film review — the wildcat rock’n’roller who made history](58cf45bc-ec29-4f7d-a8ea-99df9ffab3e5.md) · *ft*
 - [The dangers of letting AI loose on finance](9bc5e530-ac72-4b4c-9eb1-f5e5c48f34c9.md) · *gillian-tett* (technology)
+- [UK gambling white paper: a game of patience not chance](b5e330cf-11de-4a21-be11-7e6c0838f014.md) · *lex*
+- [Moving beyond the blame game of Brexit](b78201e4-9389-47cc-995f-486d809ec0b6.md) · *ft*
 - [Mukesh Ambani and James Murdoch win rights to show ‘Succession’ in India](34cd3e97-90b3-49eb-9a82-0ba12301cbad.md) · *technology*
+- [Win Bischoff, banker, 1941-2023](90ff7f42-feb8-49c7-8fec-2eaa0eb1d6ec.md) · *ft*
+- [Bank of England warns insurers over corporate pension deals](c9533569-1035-4134-8455-069de2fe6f8c.md) · *markets*
 - [Iran seizes US-bound oil tanker in Gulf of Oman](42877f18-a3f5-4696-ab66-6849165ac29f.md) · *markets*
+- [Caterpillar: share price slide offers opportunity to dig in](d4f694b5-e6ef-4434-ad65-fe1b2f6cab0b.md) · *lex*
+- [BP defends climate strategy at AGM clash](2dd5f69a-0795-4588-ac0f-50190a7e1e68.md) · *markets*
+- [UK government set to U-turn on plan to scrap or revise all EU law](ce458b68-b0ea-453f-8730-a174256e7c4e.md) · *ft*
+- [Lloyds tells office staff to be back in the building two days a week](74ecf77e-df73-4d43-9bfe-153ec3a3f025.md) · *ft*
+- [First Republic works on plan to prevent government seizure](818c44cb-0612-47c7-8b6f-3f5e1c38f009.md) · *markets*
+- [Letter: Jospin talks left, acts right, — Blair does the opposite](d15c9579-000f-4f02-abb8-895ff8dcd82b.md) · *ft*
+- [Letter: The American president’s Irish identity is real to him](4306c0f4-2407-4c1b-8d27-4733ec13fa6a.md) · *ft*
+- [Letter: This ratio explains why EU banks are undervalued](d1a5d5f2-d390-4611-bcc5-18f3cf8b23bf.md) · *ft*
 - [FT Crossword: Number 17,399](3ee9a3d1-2946-4637-a68d-2a135d9a4b45.md) · *ft*
+- [Barclays Bank unveils stronger-than-expected profits](9c2c205b-b019-4068-b184-8a567d1bb000.md) · *ft*
+- [Concerns among BBC board add to pressure on Richard Sharp to resign as chair](da783118-13a9-4625-94b5-1ab5355bb386.md) · *ft*

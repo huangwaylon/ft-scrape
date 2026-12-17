@@ -1,6 +1,6 @@
 # 2023-04-05
 
-159 articles · [April 2023](../README.md)
+160 articles · [April 2023](../README.md)
 
 - [Letter: Looking at wrong culprit for financial market woes](d7e51b36-956f-4a80-9f43-cf017418aade.md) · *ft*
 - [Letter: China memory-chip maker’s property play](f031c592-bc05-43f2-9d76-cd70801389d7.md) · *ft*
@@ -62,6 +62,7 @@
 - [Japanese group to buy Franco Manca owner in £100mn cash deal](4335e5d9-297e-488e-ba68-596615799c4a.md) · *ft*
 - [Israeli police clash with worshippers at Jerusalem’s al-Aqsa mosque](f753e609-b115-45dd-971e-2317db7fe415.md) · *ft*
 - [UBS shareholders line up to question Credit Suisse deal at AGM](74313a98-6a71-4410-b6b9-69622d25b314.md) · *ft*
+- [Nicola Sturgeon’s husband arrested in probe into SNP finances](634023dd-c499-4e68-9d77-5b17b6326b5e.md) · *ft*
 - [Rack of lamb with new garlic and new potatoes — a Honey & Co recipe](1e2d406f-d8de-412a-848b-80900efb0566.md) · *ft*
 - [The number of non-active young people is a global problem](23f486e8-fa19-483b-8305-b4c4c6014354.md) · *ft*
 - [The Wealth of Greedflations](e1c6b39d-00ca-4976-bf10-0034727f9272.md) · *alphaville*

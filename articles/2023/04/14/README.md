@@ -1,7 +1,8 @@
 # 2023-04-14
 
-110 articles · [April 2023](../README.md)
+122 articles · [April 2023](../README.md)
 
+- [Singapore asks banks to keep quiet on wealth inflows during China boom](ea198ae9-7157-4e3c-9832-2db4cf93d1c2.md) · *ft*
 - [Letter: Beijing’s belligerence is unlikely to sway Taiwanese](9a3ba62c-2697-43fc-bbc4-d22d9cccd2e0.md) · *ft*
 - [Letter: US policy on Indonesian nickel is not a surprise](416cf4d6-4063-49f0-a8b6-3c02298c3689.md) · *ft*
 - [Letter: Why Lincoln’s civil war stance has China relevance](99b048dd-3690-4931-82ef-b7a62956329f.md) · *ft*
@@ -13,6 +14,7 @@
 - [‘It’s skyrocketing’: surge in human-wildlife conflict threatens Kenya’s elephants](339921c7-e0be-43f4-852b-50060184a201.md) · *ft*
 - [The problematic rise of the ‘ultra-marathon’ mortgage](263f5e71-54c1-4562-b246-e0fc024baf58.md) · *ft*
 - [Republicans risk voter backlash as they advance attacks on abortion](f022abca-f0fa-40f0-8bf9-b24b7af7870f.md) · *ft*
+- [Tell-tale signs that UK slowdown is here to stay](f9499de7-f79b-4bb9-9100-242e472ca12a.md) · *ft*
 - [Why is the field of economics still so elitist?](9d0f6e40-2f7a-4a65-89f5-8468bd5ab0eb.md) · *ft*
 - [OpenAI’s red team: the experts hired to ‘break’ ChatGPT](0876687a-f8b7-4b39-b513-5fee942831e8.md) · *technology*
 - [Ghana default puts domestic debt ‘can of worms’ in the spotlight](7e008f0d-1ae9-4b8a-8caf-4e014fdf2f41.md) · *markets*
@@ -37,6 +39,8 @@
 - [Turnage, Newland & Grime: Bracing Change 2 album review — emotive string quartets](638bf22d-97a8-4163-b368-788dabbbaa89.md) · *ft*
 - [Metallica: 72 Seasons album review — thrash-metallers bare their souls](4992931c-b940-43b3-8554-53edd703158b.md) · *ft*
 - [Feist: Multitudes album review — songs of strangeness and ecstasy](6030667a-2269-43c5-8038-b660425f8578.md) · *ft*
+- [German foreign minister warns China on Taiwan](ee68c647-0cb7-4924-99f9-d2b5f25a8870.md) · *ft*
+- [Dechra Pharmaceuticals shares soar as PE firm targets petcare boom](ef7de40e-e1fc-47a7-8a95-78f8606225c6.md) · *markets*
 - [Lyra, Channel 4 review — an elegiac reflection on journalist Lyra McKee](bcfa1c6b-9cd4-45fd-96ae-a769b6ba3371.md) · *ft*
 - [Suella Braverman’s route to power is blocked by an uncomfortable truth](7975c904-1fcf-49fc-a19a-85761f57ba17.md) · *ft*
 - [Design star Harry Nuriev on his ‘inappropriate’ style](b7d7553f-1f90-4f21-be4e-22ccf9056476.md) · *ft*
@@ -62,6 +66,7 @@
 - [Clearing, crypto and wooing big investors](4e068159-13a4-4166-a606-420ec83ea483.md) · *markets*
 - [FT Weekend Quiz solutions](376d40b9-e801-4762-9299-1102d6841fd0.md) · *ft*
 - [FT Weekend Quiz: Jack Aubrey and Stephen Maturin, tuning pegs and penguins](06353b4a-255d-421c-9348-6493305145c5.md) · *ft*
+- [Debt and decisions: what lies ahead for John Lewis](fc9c7e66-c86c-4c49-bdef-1fa0151eb2d0.md) · *ft*
 - [FT Weekend Magazine Crossword Number 635](a0ad711b-f997-4594-8bc5-3614eff3e496.md) · *ft*
 - [Julian Siegel Quartet, Vortex Jazz Club review — free-flowing sounds from a skin-tight band](ada92589-32fd-414c-8f8b-36e1766abb11.md) · *ft*
 - [North Korea claims successful solid fuel missile test](5ae410f0-fd27-4090-a8f5-a36a70de6759.md) · *ft*
@@ -74,10 +79,12 @@
 - [BlackRock is ‘in the game’](cb7099b7-d2e7-4651-83ef-6320c444ed1e.md) · *alphaville* (markets)
 - [Pentagon leak fallout will be felt far beyond the battlefield](2c750e0f-9c53-43b9-b77a-cb85e23cf423.md) · *technology*
 - [Freddie Scappaticci, suspected IRA informer, circa 1946-2023](3a1300b4-9306-4704-ba17-862866369e34.md) · *ft*
+- [Foreign ministers undecided on readmitting Syria to Arab League](833b4e54-571f-4950-94f0-d94b5fe9582a.md) · *ft*
 - [Britain’s most lovely private gardens — 3,500 of them — open to the public](4c3c876b-ac90-4c9b-b9c2-cd939c401627.md) · *ft*
 - [The Lex Newsletter: a Spac clapback](f0da59be-cf24-463a-a45e-d8c7810f83d8.md) · *lex*
 - [G7 rebukes Switzerland over Russian sanctions loopholes](6fa258e8-f928-4738-808b-df03cb55b16e.md) · *ft*
 - [Julie Boland: the EY leader in the middle of a ‘civil war’](6a62a97f-d7a1-4d1e-a779-e258cdc71a24.md) · *ft*
+- [UK banks: increasing deposit insurance would promote competition](1b3a5e2e-d8cf-4a80-b74a-8d96cce172d1.md) · *markets* (lex)
 - [The CBI must urgently ponder its future](9069bfd1-1cdf-4e40-bc31-a19c933d1f49.md) · *ft*
 - [Investors’ Chronicle: Argentex, LBG Media, JTC](404e2caf-cdf0-404c-a24d-2e47e31e49f2.md) · *markets*
 - [Directors’ deals: new chair shows faith in Trustpilot](e7f407ee-d042-464f-a72e-3d9ca5069f61.md) · *ft*
@@ -92,18 +99,23 @@
 - [The week Macron’s grand diplomatic project floundered](a54ce654-e3f7-403c-8603-cce9efa5c03f.md) · *ft*
 - [The Climate Graphic Explained: the most topical climate data of the week](8efa6637-dd00-498b-8cbf-52cd65c0ab95.md) · *ft*
 - [Jack Teixeira, the airman accused of spilling US intelligence secrets](9cf962c0-0ca6-4703-bf9e-4e32a9104064.md) · *ft*
+- [Police seizure of motor home symbolises bumpy start for Scotland’s first minister](1d089207-994d-482f-9daa-f213bf6241c7.md) · *ft*
 - [UK’s re-entry into EU’s Copernicus space programme is in doubt](86e803ee-ba6c-4de5-8ad7-6b85139aff7c.md) · *ft*
 - [Banks crisis looks short but lessons must be more enduring](f9dba956-b8c7-4a88-bdfa-bc091361dbbe.md) · *markets*
+- [Lula vows partnership with China to ‘balance world geopolitics’](766ed3aa-3f51-4035-8573-43254c9756d5.md) · *ft*
 - [Letter: Lehrer’s rapper riposte was the acme of courtesy](3f03f687-5640-4f5e-8fc2-dfe5005c2ce5.md) · *ft*
+- [US charges sons of ‘El Chapo’ in sweeping fentanyl cartel case](4fc6635b-1a4e-4059-a8b7-370f1aff9c03.md) · *ft*
 - [Letter: For Böll, the paternoster lift was a satirical device](7cbc808c-9ff8-4ef4-98f7-e2cbea60a280.md) · *ft*
 - [Letter: Elephants go solar perhaps](74451484-ea77-4433-bc1c-367dda26d65d.md) · *ft*
 - [Letter: Portuguese guns — an early example of ‘aid-and-trade’?](22daa2ee-6775-474b-9667-dbaa8b7ec7ff.md) · *ft*
 - [Letter: One aspect of the Christian faith that was not covered](ab5d9600-4692-4087-9d87-9278343ae99f.md) · *ft*
 - [Letter: Silicon Valley and the banks — ideas of risk differ](6b7fc06f-34ea-4bba-9a0f-4e1788053985.md) · *gillian-tett*
+- [Sales and scandals: two years on from the European Super League](16722890-03e3-4217-9e10-8928f5e0dbbc.md) · *ft*
 - [CBI president apologises for scandal and pledges to reboot](e3c14c5c-5595-425a-bea2-07a8565bc8ec.md) · *ft*
 - [Can Britain’s business lobby rediscover its mission after misconduct scandal?](9e3f3678-57cd-4389-b9ff-64ec37de5738.md) · *ft*
 - [Letter: Forgiveness flourishes in rock-n-roller’s hometown](62e9c74b-b2a3-43ec-9779-d6ef1efc9c38.md) · *ft*
 - [Letter: Remember animal rights in race for a winning edge](fc114695-3a4c-4034-bb66-ecac632e0c63.md) · *ft*
+- [Letter: Why N Ireland conflict had an international solution](210245e4-31a4-42f2-8226-049e8419ac85.md) · *ft*
 - [Letter: It’s no wonder men feel threatened in today’s battle of the sexes](5b8f7253-4362-448d-ab77-d161b831b422.md) · *ft*
 - [How nerds (almost) took over the world](bc02491f-a879-4981-913c-b4a6ee1ca877.md) · *ft*
 - [After the Tupperware party](f343978c-c2ce-4dcc-9fe0-53cb02abdc52.md) · *ft*

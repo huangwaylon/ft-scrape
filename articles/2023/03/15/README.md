@@ -1,6 +1,6 @@
 # 2023-03-15
 
-258 articles · [March 2023](../README.md)
+263 articles · [March 2023](../README.md)
 
 - [Letter: Potency of Thatcher’s revolution lives on](d9f8ae20-ffd1-4a60-9f61-c915e891c8ba.md) · *ft*
 - [FT Crossword: Number 17,358](f42d545a-aa5d-4315-bd9b-5a1fcb5344c9.md) · *ft*
@@ -209,12 +209,16 @@
 - [FirstFT: Credit Suisse shares rebound after Swiss central bank steps in](c3be8f2b-a5d8-4d5f-92aa-68a2c76ba019.md) · *martin-wolf*
 - [Correction: innovation accelerators](b26f91ed-59ab-4a4a-aa46-22d0a49c35ad.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](009537c2-b1bf-474e-aae6-0e0f8ccdeefb.md) · *ft*
+- [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](06e6b762-ed3e-4e4d-9fcf-6f4dd2ea4a56.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](0e646512-fc09-4e87-9db6-178cd510ae28.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](106a2da3-24a5-4046-9a4b-d9402b883ebe.md) · *ft*
+- [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](12914963-a603-436c-99a2-0f447a44d361.md) · *ft*
+- [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](17f99d58-59af-4692-a5b3-6c6999fdeedd.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](1e84aadf-0b26-41d2-9aa2-67e78c40b86e.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](20c034b0-02ab-4cab-ae85-6f94ce3d751b.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](232bedb7-973e-4500-85b4-3ffec0cd3076.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](29b0eb4b-e640-40e9-9333-7de5393164ae.md) · *ft*
+- [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](2fac7a51-1947-4514-af90-b5a70d909efa.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](3e9929c8-a59d-410a-aacc-7228b925417c.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](4dfad11a-6294-4210-8e28-19a09c13941d.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](51e44f4b-2299-4377-88c2-6f4a44fc4d4d.md) · *ft*
@@ -259,4 +263,5 @@
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](f23f3881-c922-482f-ab09-95a286f38e58.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](f374efdd-b52d-411a-ac9f-910be920d0ce.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](fc5558c9-4576-4033-853d-7ea4183aff71.md) · *ft*
+- [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](fcc42380-723e-4418-89ac-e5eae78fc656.md) · *ft*
 - [Israel’s president proposes judicial compromise to avoid ‘abyss’](e6501781-abaa-4b7f-a926-5fd6dc044ecc.md) · *ft*

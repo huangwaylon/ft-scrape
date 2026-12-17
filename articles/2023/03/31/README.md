@@ -1,6 +1,6 @@
 # 2023-03-31
 
-132 articles · [March 2023](../README.md)
+141 articles · [March 2023](../README.md)
 
 - [China’s YMTC set for chip comeback despite US export controls](9ad41255-dfa9-419f-9e30-0ab537ab54fd.md) · *technology*
 - [Tech leaders warn of profound risks of AI](c3bfd1d5-7923-45a7-947a-ad558e654d9d.md) · *ft*
@@ -10,6 +10,7 @@
 - [Donald Trump indictment thrusts a divided nation into new chapter of chaos](e16eddb7-afe0-46e6-b860-3e09ed20c114.md) · *ft*
 - [Essay: Is being a perfectionist really a bad thing?](02c3a53f-9b7f-4cea-909c-54db98ec00c4.md) · *ft*
 - [After 100 years of myth-making, what next for Warner Bros?](c01db93a-9a78-40c7-8903-5f6383eb85d4.md) · *ft*
+- [Book review: ‘Launchpad Republic’ by Howard Wolk and John Landry](fc23747f-5a25-48d7-8193-47f853ca1807.md) · *ft*
 - [Review of UK divorce law imminent](9e0f65e4-d024-42ba-8ed8-8b3972fd9113.md) · *ft*
 - [Suella Braverman, Rwanda and when medieval-style ‘ordeals’ become government policy](3ffdfb37-0e64-4f69-b23a-f893621eca4e.md) · *ft*
 - [Quarter of emerging countries lose effective access to debt markets](814def52-0be6-48a1-91bc-2e99cdd5c420.md) · *markets*
@@ -35,6 +36,7 @@
 - [Oleksandr Gryban: Investing in Ukraine’s future](0686c132-3af4-49c7-8749-57a504ec9f72.md) · *ft*
 - [Best of: How Shakespeare gave actor Michael Patrick Thornton his life back](6f40b22c-45e9-4d48-89bb-bb7a8f888e2d.md) · *ft*
 - [Oleksandr Gryban: Investing in Ukraine’s future](9ea15bec-d174-4ed7-a954-22d0dab5467c.md) · *ft*
+- [Dealmaking in the doldrums](d8a1de2d-87c6-4fb0-82ab-6d83116b2610.md) · *ft*
 - [Japan to restrict semiconductor equipment exports as China chip war intensifies](768966d0-1082-4db4-b1bc-cca0c1982f9e.md) · *technology*
 - [Best of: How Shakespeare gave actor Michael Patrick Thornton his life back](abfdd9e8-5765-4d6d-a213-48a550a636cb.md) · *ft*
 - [Why Beijing thinks the EU’s China rhetoric is written in Washington](9e22e2af-ee96-47d2-ba11-8074c9c1115d.md) · *ft*
@@ -58,6 +60,7 @@
 - [Holidaymakers warned of disruption as Heathrow airport staff begin 10-day UK strike](9d4a6e58-f23d-48ac-9c5c-98293d2653e6.md) · *ft*
 - [A lamentation of investment bankers](2013d665-91ec-4e05-aa40-a21b909ae132.md) · *alphaville* (markets)
 - [Boris Johnson has become the equivalent of a dated ITV3 rerun](0c08f94d-548e-4eda-83d9-e55008762d50.md) · *ft*
+- [Squirrel squabble: could a new player tip the odds between reds and greys?](e31beca8-d5db-4752-ac5a-1d9d5f309ef7.md) · *ft*
 - [Collected Works — the Swedish bestseller has its English debut](41952ee2-ba3d-49d6-9795-988893b80eb3.md) · *ft*
 - [Man-Eating Typewriter — the seediness of sixties Soho](273a4acb-3a57-4a1d-b956-51f9c59852d8.md) · *ft*
 - [Am I rich enough for the Rolls-Royce of sofas?](c3c5a993-daac-4d18-852f-ffe7c07d4b0b.md) · *ft*
@@ -66,6 +69,8 @@
 - [House museums #10: Andrew Carnegie](689c9814-d84f-4246-8981-46934ec39772.md) · *ft*
 - [Billy Valentine relaunches a label and his career with social-commentary covers — review](158f3291-1e50-47c3-806c-931dbfaca934.md) · *ft*
 - [UK government threatened with legal action over Australia trade deal](b3d55007-f5fe-4095-99f3-686376be7e42.md) · *ft*
+- [Missy Mazzoli: Dark with Excessive Bright album review — weightless and expressive](d5e67f87-c6a1-4fa5-ad58-2ad184b7c40a.md) · *ft*
+- [Artist Roni Horn: ‘I love ambiguity, I love paradox — it’s a total turn-on’](d9d6ae0c-f7ca-4a0c-b2d3-876f8e74c040.md) · *ft*
 - [The GDP forecast bug in public sector pensions](2bf81053-3ebc-4e20-ab00-1f84f3686700.md) · *alphaville*
 - [Time for a new UK green investment bank?](b68d7507-91f5-40ee-90b7-61a156568650.md) · *markets*
 - [UAE cites ‘sanctions risks’ as it cancels licence for Russia’s MTS Bank](29f6200c-f7f7-420e-b57f-081f03595877.md) · *ft*
@@ -80,6 +85,7 @@
 - [UK economy marginally expanded in final quarter of 2022, says ONS](1a889c5b-53a1-4d2e-bc10-644ffe9dae14.md) · *ft*
 - [Biden offers olive branch to allies in electric vehicle subsidy dispute](6b7fdca1-d2ab-41b4-aad1-73b87e2d4bbd.md) · *ft*
 - [Honey, I’ve misplaced our AK-47](cf8305bc-6500-447d-ad28-d6522997141a.md) · *ft*
+- [Russian tennis players allowed back to compete at Wimbledon](89e4361a-1517-4992-b539-85e78d1e26f7.md) · *ft*
 - [Cineworld lenders prepare to oust CEO in management shake-up](b2507c4b-fc61-426a-8f55-d68750fed2cf.md) · *ft*
 - [Humza Yousaf: New first minister vows to deliver independence for Scotland](d82d8846-0887-451a-8676-048fcf287e5b.md) · *ft*
 - [Sharing patient data is something to be celebrated, not feared](2af660ee-4a28-4e9d-b1c5-007951301846.md) · *technology*
@@ -110,6 +116,8 @@
 - [Letter: How papally-ordained tax year took hold in Britain](6c0a48ee-f214-4312-9343-962c36a8d43e.md) · *ft*
 - [Letter: Conflating cuisine and diet](99dfc140-f25b-44f1-81ab-2fa80f5c1854.md) · *ft*
 - [Letter: What a refreshing read on gardening’s healing powers](6021bf1e-020c-4456-8f3e-0e5fe6f0199e.md) · *ft*
+- [Bond markets are still skittish — but they have reason to be](f35ad729-0d0b-4f15-ac5d-c1e5fccfd044.md) · *markets*
+- [‘They fuel anxiety’: Paris to vote on ubiquitous e-scooters](d5d5f74b-c0dc-4b90-8811-75a3882ab11e.md) · *ft*
 - [We need a much more sophisticated debate about AI](87108d74-b4fe-4271-bdfb-7828ba2ea351.md) · *technology*
 - [Ron DeSantis falls in line with Republicans in closing ranks behind Donald Trump](775c7076-bb38-4b06-ae01-58536faeb362.md) · *ft*
 - [Letter: It’s the finest feature of the German finance ministry](16e1ca47-e9db-47ff-8e03-43b0bc24a808.md) · *ft*
@@ -124,6 +132,7 @@
 - [Britishvolt deal at risk of collapse over power supply contract](e848d2ef-bbf3-46b4-bc29-c46c8e620990.md) · *ft*
 - [EY bosses present united front after dispute over stalled break-up plan](caff833b-d9bb-4d04-bcf8-13684f4aaffa.md) · *ft*
 - [ThyssenKrupp revives sale of submarine and marine systems unit](d3b96ace-37ad-4b18-b3b4-be7b3b2f0dc6.md) · *ft*
+- [Mis-steps that brought Virgin Orbit crashing back to earth](efb91a58-f0f8-4efe-9dc4-082561a0dad5.md) · *ft*
 - [How far would you go in pursuit of happiness?](03383197-5725-4fc4-8609-c3028fed92f4.md) · *technology*
 - [Where did all the reactionaries go?](5ed324cd-8581-4fc0-900b-3d058d689148.md) · *ft*
 - [Pro-Trump protesters fail to show up in New York](90497df1-aa18-4c33-9266-70dcaa1244fd.md) · *ft*

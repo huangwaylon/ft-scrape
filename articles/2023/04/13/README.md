@@ -1,6 +1,6 @@
 # 2023-04-13
 
-122 articles · [April 2023](../README.md)
+125 articles · [April 2023](../README.md)
 
 - [Hydrogen and heat pump info wars risk reinforcing status quo](b9706a0c-46cb-41b0-8b6b-cb4361b74a9d.md) · *markets*
 - [St James’s Place poaches LGIM fund head as chief investment officer](f098c212-cc1c-4636-bcf7-6f564457ad98.md) · *markets*
@@ -92,6 +92,7 @@
 - [Indonesia’s GoTo far from profitability one year after listing](98315d97-7981-4d99-aba7-bf758db0b470.md) · *ft*
 - [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](023c62a9-e7fa-423c-b3c5-b1c405d805cb.md) · *ft*
 - [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](1801a1cb-1705-400d-b400-21b5cd73eb5a.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](27c52b35-8b8a-480c-827e-b4058d1fdee5.md) · *ft*
 - [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](2c07ad3d-486c-422a-8b4a-637550c49a00.md) · *ft*
 - [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](2d307bfb-2b74-467b-aff9-4d5c08b4c289.md) · *ft*
 - [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](5546bba2-9d3c-4227-8cc1-7d45ab25c114.md) · *ft*
@@ -117,7 +118,9 @@
 - [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](d7ae7ed9-1ded-43ab-929f-6120d8c0bbe9.md) · *ft*
 - [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](e7dc46f3-8f88-4bbb-833a-f357e7650b01.md) · *ft*
 - [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](eb6de78b-16e8-46dc-beae-ed29e542857a.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](ec55e567-e049-4b02-a817-001497bc8cbe.md) · *ft*
 - [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](ef8d89cb-a2ec-46e3-8e8c-304dc87ede5e.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](fc3e79c9-5bde-4bfd-9384-c7ef5ed33363.md) · *ft*
 - [FT Crossword: Number 17,387](1ce56b4b-7bbe-4854-8dcd-2a2ffb5ec7a8.md) · *ft*
 - [Letter: Peculiarity of the diesel price slump explained](54101999-6cf9-4152-810f-991eb51354ba.md) · *ft*
 - [Letter: When it’s hard to see the wood for the trees](5429e0a9-90fc-4b10-baac-bd2aa4bb3367.md) · *ft*

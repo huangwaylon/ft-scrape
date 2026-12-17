@@ -1,6 +1,6 @@
 # 2023-04-09
 
-37 articles · [April 2023](../README.md)
+38 articles · [April 2023](../README.md)
 
 - [Pakistan’s economic crisis puts healthcare costs out of reach](d1fa8bb9-ff22-446e-af24-83a0b6a306e7.md) · *ft*
 - [ByteDance posts record profit despite TikTok losses](b990b325-5af1-4713-b8d0-580b823cad3c.md) · *technology*
@@ -38,4 +38,5 @@
 - [Conservative party dismisses Scottish Tory leader’s tactical vote call](7876608c-7502-4471-9643-a1e7cc0dd081.md) · *ft*
 - [Biden administration vows to fight Texas judge’s ruling on abortion pill](bdbd6594-90c2-43ec-b73f-fbcd8502ab14.md) · *ft*
 - [Global economy fends off geopolitical and banking threats](9e61dfe9-cf18-4ad1-8837-864925069fa6.md) · *ft*
+- [FirstFT: China responds to Taiwan’s US visit with military manoeuvres](3641177a-d0bc-40ce-845c-0eea4d608f41.md) · *ft*
 - [FT Crossword: Number 17,383](63ee0800-b723-4762-8b1b-ad15607c4aa0.md) · *ft*

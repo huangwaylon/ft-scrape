@@ -1,26 +1,149 @@
 # 2023-04-28
 
-22 articles · [April 2023](../README.md)
+145 articles · [April 2023](../README.md)
 
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](08bb4de0-e01a-433e-860c-9992271f2c27.md) · *ft*
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](0e7bcf1f-5565-427f-8854-6d20ddc1b22b.md) · *ft*
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](108ebff1-0b23-4ad7-bda0-814345f847d5.md) · *ft*
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](30375fa9-fd50-4e35-89a9-882974fea198.md) · *ft*
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](3d900d54-070c-4d49-be03-564d0f639f6f.md) · *ft*
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](462de600-9990-47ab-9c02-c4720d674e4c.md) · *ft*
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](4970db0a-c5fc-4bff-b4da-07c21773e36d.md) · *ft*
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](68354fd3-e6b3-4213-ab95-018f4a875cf3.md) · *ft*
 - [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](7af9b0e5-6a20-442d-9990-98117377d7b7.md) · *ft*
 - [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](7f78accb-cb10-418a-800c-4a92ce120894.md) · *ft*
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](88e43de9-39d2-480d-b7fc-1633e5531528.md) · *ft*
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](8a4face7-5883-4a0e-bf55-848197353742.md) · *ft*
 - [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](91ebb439-e24c-425b-b27f-0deaf7e0f8a6.md) · *ft*
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](95c6479a-f67a-4224-8104-43ccb7a7c9b6.md) · *ft*
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](97edccc7-809f-49bc-bb47-71913f21f95c.md) · *ft*
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](a89c58ea-10e1-49cb-ae3e-3f73e92f60e6.md) · *ft*
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](ab771e7b-e09d-4558-ab70-0214cf9c8595.md) · *ft*
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](af9dba7d-0e59-4a4c-9a02-67cf4c2f18e6.md) · *ft*
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](ba403d7f-9e2f-4ff5-9c7c-6e6d7496847a.md) · *ft*
 - [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](bd25723d-0b08-43d7-b9c5-f65549826d27.md) · *ft*
 - [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](bebac2a3-64fc-4818-b9a5-73ea2d41d57c.md) · *ft*
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](c76bae12-7bf4-459c-9cf9-fcadfc56dfa5.md) · *ft*
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](ca526077-7a8d-479d-8e7e-bcf9e598353c.md) · *ft*
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](d9d17c03-0b7c-4aa0-8d66-716ecf44dca7.md) · *ft*
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](dec30316-bbbf-48e3-b180-1963ed1a10c9.md) · *ft*
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](e4a1f48f-cb81-41c5-8d64-ae874f56d768.md) · *ft*
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](e4eee178-a543-4b10-807d-f92bad29ba90.md) · *ft*
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](f38c4404-6b92-4f9d-b1e5-328607b0fb3b.md) · *ft*
 - [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](f62c4175-3f82-417d-bf24-80a8f8a2552c.md) · *ft*
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](fd02e585-ef68-43b0-9371-d08816f31219.md) · *ft*
+- [Amazon: cashing in on AI investments will take time](03613bf3-acb4-40ec-8d19-41756b88c4d1.md) · *lex* (technology)
+- [Letter: How the term Short money was coined](ce5c7624-f8aa-478d-bd2b-05ba50927ecb.md) · *ft*
+- [Letter: Of his times and caste — cad, bounder and bully](b7f386e7-e398-44da-8b9b-11b7076e7039.md) · *ft*
+- [Letter: Biden’s Black and Tans comment needs glossing](a3b90cb8-31a8-401c-93a1-30e1bd4e409b.md) · *ft*
+- [Letter: Toxic workplace culture is not something unique to the CBI](62b86f16-866f-4925-a006-d7cd8196aeca.md) · *ft*
+- [Royal College of Nursing alienates other unions in NHS pay dispute](dde441dd-b7b0-4480-beb5-0e123f6417db.md) · *ft*
+- [Toronto capitalises on tech success](f9b97a19-631c-46f5-bb4b-0ca28c6cc16e.md) · *technology*
+- [Nimble companies capitalise on ‘last-mover advantage’](4813c4ba-9185-45e0-a071-dee0fa8dc98a.md) · *technology*
+- [Singer Jessie Ware: ‘I’ve earned my place at the table’](13594dbe-1d1f-4901-86e3-c3e0be0f5b77.md) · *ft*
+- [The mortgage dilemma: to fix or not to fix](adfccf63-239e-4118-968c-e6b0430300a2.md) · *ft*
+- [Alison Roman: ‘I get a lot of inspiration from eating food that does not satisfy me’](2a7491eb-28d1-4233-bd4c-450cd466d936.md) · *ft*
+- [The whistleblowing lessons from the CBI scandal](d8661ac8-1ec3-4cbd-b9b3-3e6b4e6d1358.md) · *ft*
+- [Policymakers and business need to adapt better to structural uncertainty](38a58dfe-8309-447c-a18b-b0528186a8f0.md) · *ft*
 - [Pay rises alone will not stem the flow of Britain’s medics](f0fe5dcc-3797-4796-a19e-a2ee6c1b7be9.md) · *ft*
+- [‘Pitched battle to the death’: who has the edge in Sudan’s bloody conflict?](0ff56833-eac2-44eb-b4bc-3381e8ce9528.md) · *ft*
+- [Seif Kousmate’s unsettling pictures of disappearing oases](5f196e20-58ae-47c2-8612-e2eaafdc8a0f.md) · *ft*
+- [Cannabis companies proliferate on list of fastest-growing American businesses](1b2e8e3e-27c8-404b-b90d-cb89352b8b9f.md) · *ft*
+- [The very good reason not to hold referendums](99065a16-c92e-4be5-807e-29d6cc1ce3aa.md) · *ft*
+- [HSBC’s Vanguard-style ETFs open door to potential wave of imitators](5aba05f7-0cd4-4e34-a777-f6163327299d.md) · *markets*
+- [Ron DeSantis visits London to burnish foreign policy credentials](27226e47-ae63-4f26-bc44-7739e224cb38.md) · *ft*
+- [Tiendas 3B sells hard discount retail to brand-loving Mexicans](bb9e5319-82db-48db-abf9-b8ca1dc08496.md) · *markets*
+- [Rich People’s Problems: Why has my car insurance gone up so much?](11c2f875-6b1b-45d4-b260-e890fbfe96ce.md) · *ft*
 - [The investment dangers lurking beneath](b1e2f9af-8789-4d18-8a2a-291f382988a2.md) · *markets* (equities)
+- [Russia’s trapped domestic investors push stock market to 12-month high](1b591f2e-57de-4d0d-b115-89f3369c48f3.md) · *markets* (equities)
+- [‘I’m 22 and I earn more than my parents’](71a280e9-807e-4b10-b1e3-28cdfc9ec406.md) · *ft*
+- [Google’s DeepMind-Brain merger: tech giant regroups for AI battle](f4f73815-6fc2-4016-bd97-4bace459e95e.md) · *technology*
+- [The National Trust must transcend the culture wars](816fa4d7-05de-44ca-b772-64889c172c57.md) · *ft*
+- [Surge in UK current account switching](d15021f5-aa70-4ced-82b3-e650c42acbec.md) · *ft*
+- [Joe Biden urges Wall Street donors to fill $1bn-plus campaign war chest](33decf89-aeaf-4a7d-802a-715d057d1e81.md) · *ft*
+- [Chanel boss seeks to put IPO rumours ‘to rest’](9509b519-9ceb-435f-bf87-8956fb81a318.md) · *ft*
+- [Moderna tries to show it’s not a ‘one trick pony’](5fc71e17-541c-4fe8-a2cb-ae7d17917366.md) · *ft*
+- [Succession's Arian Moayed on how to play a good bad guy](4aa05119-11f4-498b-b345-575f3e3926d0.md) · *ft*
 - [Big Tech props up US stocks](e71ddf02-73fe-4614-9f0d-69e990290063.md) · *ft*
+- [EU to extend market access for Ukraine foods despite pushback](54390e1f-f755-48d1-b87d-e27c77b46245.md) · *ft*
 - [Spitzer’s research settlement at 20](b77b1fc1-7cbe-4e9f-9ef7-ccf3d2f637bf.md) · *alphaville* (markets)
+- [Techs good, transports bad](b0bebbb8-4b49-4776-9558-4a6ac0caa40a.md) · *unhedged* (technology)
+- [Eurozone returns to weak growth in first quarter](dcfa4163-2e36-43a8-a0a0-70a35818f98a.md) · *ft*
 - [Bank of Japan drops part of forward guidance on rates and starts policy review](d69fd756-6dac-479e-8b1a-8b706b973709.md) · *ft*
+- [NatWest shares slide on disappointing deposit figures despite profit surge](57ef02a7-e122-432f-a118-75b49f766ac1.md) · *ft*
+- [Rome’s waste crisis turns into golden opportunity for Dutch](70720089-7980-4946-a752-5b180772e5ed.md) · *ft*
+- [Russian missile attacks kill at least 24 in Ukraine](243348f4-cdbc-4b06-9ac9-1b4a73eb2d21.md) · *ft*
+- [Brexit U-turn tells us a lot about Rishi Sunak — and his potential successor](f44ab7ea-078a-4ec5-83c1-847ad0536ff7.md) · *ft*
+- [Meet the supercar spotters](22b38695-e35e-4349-891f-f28f32ef2b57.md) · *ft*
+- [Amanda Feilding – the first lady of LSD](413af6e6-0344-4567-94ee-1cba0a21e462.md) · *ft*
+- [S&P 500 extends rally after week of strong US tech earnings](d796d5ee-6088-47e2-a34c-52f83dae2328.md) · *markets* (equities)
+- [BBC chair Richard Sharp quits over Boris Johnson loan row](a6ba9b97-af81-42a5-acf6-550fa2fc02e7.md) · *ft*
+- [Evergrande extends deadline for debtholders to agree to restructuring plan](7e8c3329-14c2-4a75-ab1e-e74cbc749a7c.md) · *markets* (equities)
 - [Hunting trophies do not furnish a room](77c1ed62-c191-45ed-8c72-e6000565d0f2.md) · *ft*
+- [Ceiling decoration that goes above and beyond](782f6251-310a-406a-848b-90403524ce22.md) · *ft*
+- [Dancing in the streets: outdoor party gear](ac0592f4-6cdd-4fb1-88eb-31615da71fe6.md) · *ft*
+- [Nines: Crop Circle 2 album review — hard-boiled road rap with a complex sound](ad649cb3-f5e9-4cbc-9c06-77944310683e.md) · *ft*
+- [LVMH aims high for Tiffany after lavish revamp of New York store](61b2e4e9-adfb-4a36-8ac1-009c5ff3ca84.md) · *ft*
+- [Mina: Ti amo come un pazzo — passionate new album from an Italian icon](e81d8c11-27b7-4163-a179-d88bd1e4867e.md) · *ft*
+- [Humanity has built AI in its own image, heaven help us](b82f9235-6a8c-44ae-83c0-f53622accf47.md) · *technology*
+- [Exxon and Chevron profits slide from record highs](160b8b09-7615-476b-b090-a3096d3335d9.md) · *markets*
+- [Philippines and Taiwan disclose China maritime and drone incursions](e7ce4d29-4163-4351-b49d-58b9e2f32dfb.md) · *ft*
+- [The fight over fossil fuel phaseout vs disclosure](461fad31-f3e4-483f-a625-f7beee42347f.md) · *markets*
 - [Deborah Levy: ‘Art isn’t there to explain away complexities’](dbbb9301-b92a-47d7-a763-d5d8d84c3672.md) · *ft*
+- [Right-wing Israelis urge PM Benjamin Netanyahu to push on with judicial overhaul](f9680b9a-5491-4009-9991-04b5e133805c.md) · *ft*
+- [FT Weekend Quiz solutions](268b8162-efe1-494f-bc8c-98cbeccca28c.md) · *ft*
+- [FT Weekend Quiz: Sean O’Casey, ‘Halloween’ and orca](b7f68e34-586f-420f-94b0-d0966dad04dd.md) · *ft*
+- [FT Weekend Magazine Crossword Number 637](c07c1e6f-f76c-4260-9da3-01a07e495845.md) · *ft*
 - [Retail investors flock to join Credit Suisse bondholder lawsuit](b5031e2d-c151-4f45-8cf6-2468fce63f67.md) · *markets*
 - [Brussels eyes export curbs to close Russian sanctions loophole](ca35ecf4-a5bd-4ff2-906e-10988a87a1ee.md) · *ft*
 - [UK tech scene raises alarm over block to Microsoft-Activision deal](b4aa87d0-9a56-4f4a-a823-b0e168c1d83b.md) · *technology*
+- [Just how bad is office CRE, anyway?](43cc14cf-72dd-4137-8b31-f1ca0731432e.md) · *alphaville*
+- [AB InBev should defy the Bud Light culture war](3a84b28c-912a-4805-b942-13e597766a93.md) · *ft*
+- [Katja Hoyer: we need to hear ‘the whole story’ about East Germany](3f26324f-081c-47de-a168-4fdf03a1e4ed.md) · *ft*
+- [Rise in US labour costs and inflation strengthen case for Fed rate rise](7e21e7bc-f27b-48b7-ab9a-6c800c8c6387.md) · *ft*
+- [Big Tech earnings resilient as sector gears up for AI boom](36e01840-ee8f-46da-a47f-f340c4829781.md) · *technology*
+- [Hopes of resolution in NHS dispute in England as GMB accepts pay offer](ac34b64d-432e-455f-877f-476040f9cb69.md) · *ft*
+- [AI could learn a thing or two from Barry Humphries and Credit Suisse](09099e8a-2805-4385-bc20-7e887c39666b.md) · *technology*
+- [Jim Herbert, founder of First Republic](a4426630-11ed-445a-af94-d60debd77270.md) · *ft*
+- [Federal Reserve review pins blame for SVB failure on Donald Trump-era rule changes](cd7d2d8b-32b9-4f89-8bd0-b23efeb33be2.md) · *markets*
+- [Banks tighten limits on cash deposits made at post offices](39593a98-4daf-4983-aa79-e2667458db58.md) · *markets*
+- [Companies may now be more resilient to inflation shocks](7e074614-0bc3-437a-82e3-ad7e201cac42.md) · *markets* (equities)
+- [Bank of England forecasts £100bn payment from Treasury by 2033 over QE losses](e61664cd-1cb6-4e0e-a8e5-2c5fb57ae935.md) · *markets*
+- [English National Opera’s Symphony of Sorrowful Songs — the effect is enthralling](21e7464f-9930-46d7-ac0a-f96d50fb860f.md) · *ft*
+- [Here’s the full Fed report on SVB](0cb10693-64f8-4366-9c50-52ff63dc4347.md) · *alphaville* (markets)
+- [The Lex Newsletter: AI’s so hot right now](c37dd3ea-82f2-47fd-a2f9-ff01e2d4f37b.md) · *lex*
+- [Anatomy of a bank panic](95265161-a90d-40ef-b7b6-761d048e6d9b.md) · *alphaville*
+- [First Republic shares plunge again as survival plan fails to materialise](5f7b8cd0-ab9b-4816-b06e-cf0b58c436b7.md) · *ft*
 - [Tom Ford bows out from eponymous brand after multibillion takeover deal](a03e36a2-cec7-4fd0-8888-4d099a66cea3.md) · *ft*
+- [The sweet-tasting allure of the vape](bd2837e3-e277-49ff-a712-ad06c706ca39.md) · *ft-view*
 - [Fashion Matters: Making sense of the $2.5tn industry](c5e0299d-ed45-4386-ab85-4c7d03c86981.md) · *ft*
+- [Directors’ Deals: Rentokil share sales pay Ransom](36ecda62-df5e-49bc-a4d5-b70b15926803.md) · *markets* (equities)
 - [Investors’ Chronicle: Whitbread, Sanderson Design Group, Associated British Foods](e87201b7-b1f4-4e81-8cdd-e39759c2be4f.md) · *ft*
+- [Fresh data complicates Fed and ECB rate decisions](f4f1a55a-654e-48b0-886d-9ed196eb6df7.md) · *ft*
+- [Wooing business: will it work?](d7555ef6-7beb-4c1b-b837-9d53190b9f15.md) · *ft*
 - [Exxon/Chevron: time to talk about that cash pile](9bd1ca57-ab9e-49db-a3b0-b168c0a4a644.md) · *markets* (lex)
+- [Biden vs Trump: the seniors rematch](aa38748a-4dfe-4ef0-b3de-4050f9c633c4.md) · *ft*
+- [Lazard to cut 10% of staff to contain costs amid dealmaking chill](1cfa5549-7d27-4ba9-a349-a2e45547a816.md) · *markets*
+- [UK defends handling of evacuation of British citizens from Sudan](f0b3e98b-ff96-45f4-8897-2c40f4393aff.md) · *ft*
+- [Egypt struggles to lure Gulf buyers in state asset sell-off](4875b0b6-3a75-47fc-879e-36c0046fe952.md) · *ft*
+- [Turkey’s opposition leader vows to reverse slide to autocracy](88bd4fb5-7229-4e1b-a848-54257b42d5a5.md) · *ft*
+- [Letter: And what if Hitler had not declared war on America?](6fd80390-9b9a-4dc8-9c61-e0c9cf559549.md) · *ft*
+- [Letter: Less ‘climacteric salads and orgiastic calçotadas’ please](e0550e31-af91-44b6-9a0a-732bc18dc14b.md) · *ft*
+- [Correction: Die Zeit newspaper](bdf1e605-0e00-4d55-a2f3-9940235bd3fc.md) · *ft*
+- [Letter: A restitution debate the Louvre is artfully dodging](d720ff1a-8a16-4f0d-9751-b5ae4897c451.md) · *ft*
+- [Letter: Some advice best kept within these four walls](3faae9fb-993a-484d-937d-adcd9f3ad313.md) · *ft*
+- [Letter: Mad Men’s small steps can yield a giant leap for GDP](d120320e-b140-431c-810c-cc14fcf07018.md) · *gillian-tett*
 - [Letters to Evan Gershkovich, my friend in a Moscow jail](846952ad-63c4-488f-b088-37900eef1078.md) · *ft*
+- [Hedge funds lose $18bn betting against tech stock rally](150bf973-39dc-4559-ba64-3682d124500b.md) · *markets* (equities, technology)
+- [Letter: NHS patient data sharing needs one coding system](3c66236e-2cd6-48ee-9944-459569cd325c.md) · *ft*
+- [Letter: Sunak is ‘absolutely right to endorse maths for all’](a7931ddd-2f68-4bfa-bd12-e7aa5ea3f07e.md) · *ft*
+- [Letter: Reality of life at sharp end for coastal communities](4d3fc968-a92a-412d-9959-eed19938f3ae.md) · *ft*
+- [Deal reached over Ukraine grain imports into EU](3531dc26-d534-4449-a7cd-3bc66935df3f.md) · *markets*
+- [Letter: Here’s sticking it to XR](04565d66-0334-48e4-a58d-554fc8cfc99c.md) · *ft*
+- [Letter: How to free housing from the planning system mire](e6097a4f-d15e-48ea-9c16-5559602bcfdf.md) · *ft*
+- [Dame Edna was my nanny](fd87476f-e878-4ffa-ad8c-23677f19d540.md) · *ft*
+- [Wooing business: will it work?](209d6798-e5cc-4050-a2eb-85c977cc975a.md) · *ft*
 - [Business school instant case: EY’s failed break-up plan](ebf0d83e-9f86-452a-9945-457b2470a302.md) · *ft*
+- [FT Crossword: Polymath number 1228](d1aedb3b-45db-4194-810a-1db59ae4c4a5.md) · *ft*
+- [FT Crossword: Number 17,400](05caf014-0930-4804-a16b-cf4c1e17def8.md) · *ft*
+- [FT Crossword: Number 17,401](86cf49f7-e6aa-4853-a2fb-b40c35e8c0fc.md) · *ft*

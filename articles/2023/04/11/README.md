@@ -1,6 +1,6 @@
 # 2023-04-11
 
-96 articles · [April 2023](../README.md)
+135 articles · [April 2023](../README.md)
 
 - [Junior doctors strike for more pay](e8f1eee6-1957-4dc1-8034-be6a954da0c2.md) · *ft*
 - [Is HS2 still worth building after all the UK government cuts and delays?](1fbe8818-5fb2-426d-89d8-3fc4b0ea55fe.md) · *ft*
@@ -8,8 +8,10 @@
 - [US pharma executives condemn Texas abortion pill ruling](e4db40bc-7d2f-480d-ab8c-4095b9b2e2a1.md) · *ft*
 - [The stories behind the world’s great train stations](5aab97ee-b982-42c4-8961-c693df3f880b.md) · *ft*
 - [Rise of the Russian informer](c15286a4-60d6-47fa-9005-3a80c0ef6d64.md) · *ft*
+- [Investment masterclass: how to keep it simple](4a91a343-64bc-4151-a245-8624a1bf3706.md) · *ft*
 - [Visions of Hell terrify and tease in two New York exhibitions](b8b5b3e7-ba28-47f9-87aa-2240d7692f64.md) · *ft*
 - [Europe should prepare to support business as outlook darkens, says veteran banker](bb118b33-e188-40fc-a2c1-595c45e6bd69.md) · *ft*
+- [Rise of the Russian informer](5e4aef5c-46fc-4978-9e38-33e78039152a.md) · *ft*
 - [Wealth manager Azura hires ex-Credit Suisse banker for US push](1bbf22fc-1db0-4d36-9aef-8fc1f2c1c934.md) · *ft*
 - [American journalist Evan Gershkovich faces complex path to release from Russian jail](e3ec3209-4638-41b2-b534-3a2f99f62f25.md) · *ft*
 - [‘The hand of China reaches here’: how Beijing pushes Uyghurs to spy on each other overseas](1a193bc6-ee47-49ae-a965-92c0a9353544.md) · *ft*
@@ -17,13 +19,18 @@
 - [The algorithms of justice involve unpalatable trade-offs](dc1d68f4-1b2c-4a78-8cf8-172525121ef6.md) · *technology*
 - [Get ready for the great unwinding](0fb2e067-6c71-4914-beb8-aed44c037fb4.md) · *markets*
 - [Crises have left us stuck in a ‘doom loop’ of insuring risky behaviour](027e83a3-1505-40c1-83c1-7f2a8fe0a3a5.md) · *ft*
+- [Big US banks expected to report deposit flight in upcoming earnings](4b8ed13a-e4c5-40a5-b15e-afa73e74dd10.md) · *ft*
+- [Poorest countries find finances under pressure from higher rates](049aef43-4f03-45a1-bf65-749cd44921cc.md) · *markets*
 - [Vine dining: the gastronomic glories of the Mornington Peninsula](0c0bc51a-f493-4ba9-a2a8-b07e90ee7a9f.md) · *ft*
 - [Dutch minister warns of waning public support for climate policies](9777e52a-e290-4d87-ab7f-b5a073921222.md) · *ft*
 - [HPS assets near $100bn as credit funds move deeper into banks’ territory](bf453cab-dc9b-4c65-9f80-05dcbfa6efad.md) · *markets*
 - [We Need to Talk About Inflation — the warning signs are still there](b07e62b7-fa0a-450a-bd76-55ba9a1094f5.md) · *ft*
 - [The quantum revolution: The way the world is](4c794b2c-ba50-41f0-a67b-c9d9d4281b56.md) · *technology*
+- [The fintech founder who won over Jamie Dimon](c4af6daa-9041-4802-a270-c76a027f90c9.md) · *ft*
+- [Investment masterclass: how to keep it simple](26546388-1cae-4218-b165-58e25423474f.md) · *ft*
 - [The quantum revolution: The way the world is](b1f77666-53ab-4cfe-95ae-7945c2c8d13e.md) · *ft*
 - [Why Macron’s Taiwan shrug has irked the rest of Europe](42fa19de-2b37-4d0a-a425-de0576f9ec59.md) · *ft*
+- [Beware Wikipedia-surfing Kissinger wannabes](435d874f-b80b-42f8-9105-868ec350bf6a.md) · *alphaville*
 - [Further reading](74216ca5-65be-457f-b5d2-3bd5e68d59a6.md) · *alphaville*
 - [US and Philippines launch largest joint military exercise in decades](893aac2b-dcc0-41b5-83b3-f192f3fd5146.md) · *ft*
 - [Sweden’s top pension fund fires chief Magnus Billing after US bank losses](ccc5454a-7e07-4913-ab94-eda1a342948c.md) · *markets*
@@ -31,6 +38,7 @@
 - [How to slash sovereign debt burdens](e1738ace-b6fe-4d34-8a96-eb21e33f8d37.md) · *alphaville*
 - [China slaps security reviews on AI products as Alibaba unveils ChatGPT challenger](755cc5dd-e6ce-4139-9110-0877f2b90072.md) · *technology*
 - [Gold miner Newmont raises takeover bid for rival Newcrest to $19.5bn](11d0a48c-a62e-4508-99fb-f8de697036e3.md) · *markets*
+- [Influencers help drive Taiwan ETF assets to record highs](2c69b29f-99ef-45a9-92b1-6e621d6374b5.md) · *markets*
 - [BP buys stake in UK carbon capture project](c71bfe7a-c7c8-4c6f-90c7-15ccdf2e2da8.md) · *markets*
 - [US stocks mixed as investors await inflation data and earnings](f2351c31-b16f-48c2-b450-6159872d77b8.md) · *markets* (equities)
 - [Labour’s attack advert has paid off. But the party’s big weakness remains](a7e2908c-f058-4f64-a741-cd289afef08d.md) · *ft*
@@ -42,21 +50,30 @@
 - [Americans are not rushing to buy EVs](2ac68f76-a681-4aaf-be6f-acdc79bbd514.md) · *markets*
 - [EU diesel: refiners’ crack of boom forestalled by slower growth](a8617eb8-e5a9-433a-a461-e3e14fbd6ccc.md) · *markets* (lex)
 - [GCHQ gets first woman to lead UK spy agency](e6ca5d30-a7af-4ebd-af10-857450e1f1a9.md) · *technology*
+- [Japan stocks: say Meiji not to Buffett’s trading house party](381bdfac-01fb-43ec-b960-11d1823f4c22.md) · *lex*
+- [Starmer’s war on the left is unfinished](3e7a2cab-d893-444c-8e65-ad542c58627f.md) · *ft*
 - [Champion — Terence Blanchard’s story of a notorious boxer premieres at the Met](6c462816-36d8-44f6-acf1-a946ec2a01b7.md) · *ft*
+- [IMF warns of ‘hard landing’ for global economy if inflation persists](29f19a32-9440-4685-8fef-e3f3fdfc2969.md) · *ft*
+- [UK economy set to shrink by 0.3% in 2023, says IMF](530f07a4-992d-462c-9b0a-87267685f36c.md) · *ft*
 - [Glencore offers $8.2bn cash sweetener in takeover bid for Teck](7ddf00b9-7d46-4c92-b354-486ac01f51d6.md) · *ft*
 - [China’s Ding starts badly in world championship match](36741018-0b90-4324-baa7-44e79e78ceb2.md) · *ft*
 - [China leads rise in export restrictions on critical minerals, OECD says](198b6824-21d6-4633-9a97-00164d23c13f.md) · *markets*
 - [Leaders should update our financial system for women — and the world](e503e3b8-0fb0-4480-bd03-1888129ac256.md) · *ft*
 - [Why the US is rushing to contain the fallout from latest Pentagon leak](a9dc3b57-ae5f-41b7-97bd-ad6b472a05c2.md) · *ft*
+- [SoftBank’s Masayoshi Son set to sign off on Nasdaq listing for Arm](4fbd08cc-6208-4c3c-8dd4-6636e64ff416.md) · *markets* (technology)
 - [Your weekly guide to the global economic policy debate](c664ecf9-e4bf-486b-b18a-03362fa8c9f5.md) · *ft*
 - [Top IMF official warns of ‘acute’ risks in global financial system](0e03c7aa-a6ac-4f50-83df-5f44d09040f1.md) · *ft*
 - [Forget greenwashing, it’s all about green-botching now](7d8f67b8-d5fc-4e5c-ae44-dcb0b8bf0561.md) · *ft*
+- [The inside story of Credit Suisse’s collapse, by Credit Suisse](857567b8-775c-496a-8578-c7b6419c9c96.md) · *alphaville*
 - [Abortion pill: judicial activism poses threat to US pharma industry](5c6d2f16-1b40-4e5d-a047-5d42b1b3ba8e.md) · *lex*
+- [Newmont/Newcrest: buffed-up offer may lead to golden handshake](b5733c37-a5ee-41e7-99a0-7596d1f4b26d.md) · *lex*
 - [NHS leaders urge junior doctors and ministers to settle pay strike](bf0d24b1-ace3-44b5-8367-d255c1fe21ea.md) · *ft*
 - [Hello, trolley! For the love of food on four wheels](ddef0705-8757-4f8b-ab01-239b5dd5c302.md) · *ft*
 - [KKR takes 29% stake in public relations group FGS Global](a7c93bcb-6ced-4369-a39d-893666a00ef2.md) · *markets*
+- [Russia and Ukraine tighten conscription rules ahead of spring hostilities](35d34148-32a9-4b95-99da-db2470817329.md) · *ft*
 - [Japan, Germany and the challenge of excess savings](4caca374-9907-43f4-9ea0-edaaee932776.md) · *martin-wolf*
 - [Rebuild the CBI, do not bury it](a30f2909-f5fd-4620-82ef-247cf3c77d36.md) · *ft*
+- [The fragile global economy](5898c54b-1772-44b2-a73a-031487040e23.md) · *ft-view*
 - [Megan Greene to join Bank of England rate-setting committee](5c32e52e-adc8-4add-bf79-6ffca66ee6c1.md) · *ft*
 - [EY scraps break-up plan after months of internal dissent](e38afa0c-0ab3-452a-820c-9db88e24785d.md) · *ft*
 - [Arrival/Spac: desperate companies need desperate financial engineering](c1c176cc-e8dc-44dd-bb9b-f7bf942df3ed.md) · *lex*
@@ -64,8 +81,11 @@
 - [Mixed reception for new CBI head as lobby group battles misconduct claims](0df09bb9-b09c-419a-ba5e-f483d4c64e6e.md) · *ft*
 - [Macron allies defend his comments on Taiwan](7fea36c3-805e-48c0-8077-a7beffb9c5de.md) · *ft*
 - [Scottish National party auditors quit six months ago, new leader reveals](47e969e8-ce3e-4854-ad35-0310de769798.md) · *ft*
+- [Rishi Sunak appoints former top Morgan Stanley executive as business adviser](4674b4de-fd1c-4e11-9bb0-2198a5700f34.md) · *ft*
+- [Manhattan prosecutor sues to block Republican subpoena over Donald Trump case](b3964a1a-8a65-44f6-b0a3-43f7ab7c93f7.md) · *ft*
 - [FirstFT: EY US to begin cost-cutting](6e1bc94f-5f6a-47ac-9e7a-84c3dff9382e.md) · *martin-wolf*
 - [What’s stopping women from reaching the top?](a5294aa0-29d8-4480-8162-e8853f9cbddc.md) · *ft*
+- [Correction: Zoopla](2ef1cc40-3abc-4b4a-843b-3af1a11400cd.md) · *ft*
 - [Correction: Clifford Chance](efd2e3e0-5c79-4bc6-82ed-279e31edb914.md) · *ft*
 - [Correction: gender pay gap](68d7d06d-0484-43f9-9118-77cfc1b00cc6.md) · *ft*
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](019b1d2e-de1d-4fce-bf20-463455906732.md) · *ft*
@@ -74,10 +94,12 @@
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](261670a0-6bf7-44af-8f9e-f23e459fc3be.md) · *ft*
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](2990c6cf-747e-4f0b-81c5-740f55708f05.md) · *ft*
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](32bcfe63-fab0-4c6a-89f8-12c8d0968996.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](3abb82d8-2194-4419-ab7c-04bbfaf9bf5b.md) · *ft*
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](430ac0ae-660a-4671-bccd-88dac3e684de.md) · *ft*
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](4f2bc3be-0661-4cbe-8534-074b9fc1e650.md) · *ft*
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](4fb6c38e-6a40-4a4e-b686-e827dc0c4dc7.md) · *ft*
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](588da195-43b3-4060-bbba-ced0d8ad890f.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](5ec08a35-5eb2-4fc1-b717-bc5743f1076d.md) · *ft*
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](61771667-0845-4283-9aaf-ac54d2195949.md) · *ft*
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](6634ac79-dd04-49cb-9c12-0c9fe27c6f96.md) · *ft*
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](6919a2ec-b1a9-4445-9db2-aa83c4ac8264.md) · *ft*
@@ -85,16 +107,33 @@
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](6d427dda-311f-4bff-8f6e-c3daa4d4ec45.md) · *ft*
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](727501df-a4bd-4094-b773-8b41a4baaaf5.md) · *ft*
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](766f5ba7-a38f-4f4d-bf22-b134bad1294c.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](7af0d5b2-6159-4a1d-96d3-63fb576859e6.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](863652c9-a951-4221-bfc2-c5667709a63c.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](89ce5d90-b125-4628-992a-40f62e934a45.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](8c2d0550-6348-48af-b8cc-d48977510e81.md) · *ft*
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](90e4ca26-2227-4776-8a14-07aa8016c62b.md) · *ft*
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](92fbf4c7-be6a-4fb3-8dbf-4acfa7f6b071.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](93d6639e-285d-4f40-805b-17805b1c9971.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](9646e712-a384-4f89-bf7e-56610b0781c3.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](96c7305b-97b3-4815-be3f-1471e4c9efc7.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](96d52994-e462-4be2-a676-80df8bd2a423.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](972989f8-d515-48ca-aeb5-82cb5e1d649d.md) · *ft*
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](9918bc2e-55a7-4ca4-bfc3-d1b46d97daaf.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](9d173db1-c3d3-4afb-a5b7-e2d92ee3f2b4.md) · *ft*
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](a16fd800-fd93-4d88-a7d9-a42ad35167eb.md) · *ft*
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](a4c9f94c-2e5a-4cf4-af74-3c18558ec5c9.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](a7c1ebfc-8e80-45e6-9c4e-0aa4da418786.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](b5437a63-0ff6-47e8-bbdb-2f9b6626f807.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](bbba164c-0cba-4e19-84a2-211246c12f97.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](c718bb30-ab36-489d-8db3-dc53023301c1.md) · *ft*
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](dba9baf4-e95d-46af-959c-5aa48b9ab88e.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](e57b1475-0317-46ac-a6c5-a1769cc526a8.md) · *ft*
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](e7621bbf-82c4-4735-8110-efbf8a8ca07b.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](f97e5c04-e015-4028-835b-c0c4cda2cf55.md) · *ft*
 - [IMF report puts UK's economic growth at bottom of G20](44141f92-00e1-447d-9942-d5303bad3d06.md) · *ft*
 - [Letter: Society’s relations with innovation need a rethink](e49c0df3-3ad6-4ee7-81ba-55d7c423c658.md) · *ft*
 - [Letter: Hugo’s three principles of poetry apply to politics too](9f431cd6-fa59-450c-a2a8-00aa7e14ca7e.md) · *ft*
 - [Letter: This fence-sitter is unimpressed by Labour](eaca8056-35cc-45b8-9688-4178e9030596.md) · *ft*
+- [Letter: Inflation targeting is not a central bank’s only lever](b8765aa9-7c4c-4aee-96eb-ffac4cd3e148.md) · *ft*
 - [FT Crossword: Number 17,385](f83f8b6b-3dcb-4a3e-b1db-4b4b3eae5a55.md) · *ft*
 - [What’s stopping women from reaching the top?](dddb864c-031b-4658-86e8-95605dadb010.md) · *ft*

@@ -1,0 +1,84 @@
+# 2023-05-05
+
+80 articles · [May 2023](../README.md)
+
+- [Letter: The King’s chance to reach left-behind communities](adaa1438-a170-4fe9-8690-7e26fcf8fe50.md) · *ft*
+- [Letter: Was writing on the wall when Russia declined to sign Minsk II?](de736044-a203-4485-b207-b046cc375918.md) · *ft*
+- [Another rough day for US regional banks](8357b368-e585-4a38-8bfd-786efd2bde42.md) · *ft*
+- [Professionals widening range of law firm skills](548814a9-e642-45f3-bc29-dcf4180d8b7f.md) · *technology*
+- [Chinese law firm leaders ambitious for growth](c722be91-a7c5-4bae-aca8-f6fb77153ba4.md) · *ft*
+- [Why legal innovators want to chat about AI](1aad099d-3683-4992-9ab1-3cf331611468.md) · *technology*
+- [Turkey’s election rivals vie for swing city in Erdoğan’s toughest race](db5199e9-97b9-48d5-90c3-8bbd5a9c3fac.md) · *ft*
+- [Lawyers lead ‘war game’ drills to prepare clients for cyber attacks](e7a6bb5b-30f4-48ca-bf07-0e2286f51cfd.md) · *technology*
+- [Flexible teams are key for in-house lawyers to share expertise](c61c958a-6d5f-4fa3-8fe7-224f4842814e.md) · *ft*
+- [TikTok spied on me. Why?](0c0f9670-2e3a-4af8-bcd5-85e314f6ac5e.md) · *technology*
+- [Hong Kong counsels seek better crypto protections](5cc289f6-3c83-4fe9-96ba-de73528fe500.md) · *markets*
+- [Military briefing: the drone attack on the Kremlin](fca39a1d-d642-4799-bdee-12423149cc61.md) · *technology*
+- [An artist – and parent’s – guide to Rotterdam](a6721ebe-0165-434a-a24d-b228796b61c9.md) · *ft*
+- [Challenge of Asia-Pacific complexity is the spur to its creativity](adc58d11-e7bd-4e0d-b924-dd97fa86a402.md) · *ft*
+- [Law firm leaders look to the future](2f22802d-30ab-41f7-a94a-d880147bb91b.md) · *ft*
+- [Corporate culture ETFs aim to gain from happier employees](2d765a9c-fe55-49f2-a641-eee39bde50e8.md) · *markets*
+- [Asia-Pacific Innovative Lawyers Awards 2023: the winners](7d906a70-673f-48a6-9f3d-c0b395d90b21.md) · *technology*
+- [Ionian rhapsody: the islands where homebuyers seek an alternative Greece](3f25cfed-e180-49aa-8954-a93749876a22.md) · *ft*
+- [Sports cars, speedboats and £400 martinis on the first official James Bond holiday](39ed3666-7773-4264-8b86-95edd0fa3d34.md) · *ft*
+- [Martin Parr on six living photographers whose work he loves](b7368200-18f7-4039-8167-0005ca20e61a.md) · *ft*
+- [Boldness pays off for top legal practitioners](4d55215d-668b-4a50-8073-cf7b1ba08408.md) · *ft*
+- [The granny tax: coming to a family near you](c25e5f79-b7da-4c6a-b222-b8ff7a136f3a.md) · *ft*
+- [US economy adds 253,000 jobs in sign of labour market strength](de73044a-aac3-4383-95df-e0521e29d7c1.md) · *ft*
+- [Housebuilders’ shares rally as fears of drop in UK homes prices fade](a1e29b61-c5de-4854-8aa2-fc65fc29eac4.md) · *ft*
+- [In-house legal work: best practice case studies](dbe80a00-3fd2-4f3d-a1e2-f7c395d220a9.md) · *ft*
+- [Nelson Peltz’s plan to halt the banking crisis](40114308-c372-4a71-9445-55236817061b.md) · *ft*
+- [Why Italy and France have fallen out over migration, again](6963f606-85b1-47c9-98af-d64aeb662126.md) · *ft*
+- [Wellcome Trust to triple size of Cambridge genome campus](b2d3f6a8-7e1f-48f3-a298-6588c56d91bc.md) · *ft*
+- [The slow-burn bank panic](616bd907-0292-4a52-a4e4-0267cb7def59.md) · *unhedged*
+- [Kayhan Kalhor and Toumani Diabaté: The Sky Is the Same Colour Everywhere — two virtuosos collaborate](4f0fc84a-db1d-441e-9bff-afa24cbe993f.md) · *ft*
+- [The trouble with making Tesla’s economics work at any cost](50f021a3-0491-45d0-9a31-6f22f34092bf.md) · *alphaville*
+- [Macquarie commodities head’s $39mn payout beats CEO’s after record group profit](b7d0bfc3-0172-4958-a4da-0289a41adc6c.md) · *markets*
+- [British Airways owner IAG and Air France-KLM predict summer boom](22f57a82-2bbf-4581-8998-fa441e19e16e.md) · *ft*
+- [Local elections uncertainty as early results show heavy Conservative losses](540ec4a5-5cc3-492c-acc4-1f5b994c398c.md) · *ft*
+- [The illusionary wonders of Castello di Cigognola](70cf45af-b1b3-4926-950c-7a40c5f454cd.md) · *ft*
+- [Spanish windfall tax takes heavy toll as oil group Cepsa reports loss](3a694ba1-0e5f-4dbb-998f-aee1ef5544c0.md) · *ft*
+- [Regional bank shares rally sharply after week of tumult](4ca9a7bf-edbb-4c3f-b1ad-7d3d2c244549.md) · *markets* (equities)
+- [The soundtrack of your garden](8f9722ab-6e20-46e3-93e4-a3c0d69a2c7d.md) · *ft*
+- [Billy Woods and Kenny Segal: Maps — jazzy, boombap feel of an old-school rap reverie](84aa0c3f-a00a-429f-852e-f5a41ecb31a9.md) · *ft*
+- [While We Were Dreaming — boys behaving badly in the ex-GDR](c28a28d4-87db-4331-b980-1d0ffcb4d40e.md) · *ft*
+- [A new birding guide for central bankers](4dd13082-6b7b-422b-8905-193c12352c47.md) · *alphaville*
+- [FT Money’s guide to tackling fraud epidemic](42f616dd-8883-498b-8cdd-1b915acc82b6.md) · *technology*
+- [Warren Buffett’s baffling blind spot](38909239-ff91-45e0-b6e5-7baba8dc1e80.md) · *markets*
+- [Writers vs AI bots is more than a Hollywood drama](576e1f4c-0c39-4fd6-8952-dece96248fe6.md) · *technology*
+- [Andrew Steer: We must de-risk the energy transition for developing nations](8efb6be3-1ab9-4ff4-a687-647b201864a0.md) · *ft*
+- [FT Weekend Quiz: nutmeg, ‘Strictly Come Dancing’ and John D Rockefeller](a0909817-d9f1-4e31-a95a-7a618b7cd44f.md) · *ft*
+- [FT Weekend Magazine Crossword Number 638](6f87215e-c4c4-457f-a09e-5421188b47b1.md) · *ft*
+- [UK retailers and pubs hope for boost from coronation of King Charles](4a2ca584-bd37-4eed-9bc6-9bb5249f193f.md) · *ft*
+- [Germany plans to subsidise power-hungry industries](b4f6d51d-e023-4af0-bafc-b96650a0586d.md) · *ft*
+- [Adidas: declining market share in China reflects growing strength of local brands](20045dbe-13a9-443f-a283-45db87058e20.md) · *lex*
+- [India will never be America’s ally](d842b152-86d4-4dde-ad14-17bfb2993859.md) · *ft*
+- [Banque Havilland faces £10mn fine from UK watchdog over Qatar scheme](36805f6a-fd1a-48ea-9a33-5dee7ddb03d3.md) · *markets*
+- [It is now battered Ukraine’s turn for an offensive](09ab1370-c2a7-4008-9b5b-f5605c436f30.md) · *ft*
+- [UK construction activity gathers pace in April](902a4645-3287-44db-9f74-36628845ed91.md) · *ft*
+- [Why AI’s ‘godfather’ Geoffrey Hinton quit Google to speak out on risks](c2b0c6c5-fe8a-41f2-a4df-fddba9e4cd88.md) · *technology*
+- [UK equity fund outflows slow](3a64eb96-2c1d-4886-b5f0-80df18a8a821.md) · *markets*
+- [Alpine plants in the ascendant](1d647dcf-828e-44a3-83f7-26f6b8245581.md) · *ft*
+- [Bad vibes alone don’t make a bank run](45cee9b6-ff59-4732-adc7-716fc45c03df.md) · *alphaville*
+- [Burkina Faso calls Russia an ally amid fight against Sahel insurgents](96765db5-69b3-46ee-8601-15f41cf25211.md) · *ft*
+- [An ancient ceremony crowns a modernising King](e95bf339-ca25-4733-b05b-33bda6a8ecc6.md) · *ft-view*
+- [Washington isn’t listening to business on China any more](5e38eec5-8caa-41d1-b4fd-b0ac5e8ca58a.md) · *ft*
+- [Coty: CoverGirl owner looks for French glow-up](09b98cc9-adec-4771-b9ed-dd713a330697.md) · *markets* (equities, lex)
+- [So, farewell then, Numis, a small and not very significant investment bank](f92bbb92-a5c1-4e2f-9cc9-cffc4b106c78.md) · *alphaville*
+- [Minister rejects calls for intervention over soaring UK food costs](32917cc2-2363-4821-9042-dbbc52194ad4.md) · *ft*
+- [Labour makes big inroads into Tory territory but more hard work awaits](0362ef30-57ae-4052-aefd-831e3cc20098.md) · *ft*
+- [UK presses Beijing over Hong Kong, Taiwan and Xinjiang](bee4909e-b16b-48e7-bc26-b3e428bf8cd1.md) · *ft*
+- [What if the relative decline of US stocks isn’t temporary?](cea03ae6-2ce3-4059-8b84-902e67b54fb5.md) · *markets* (equities)
+- [Labour plans new water regulator for England and Wales](602a009b-6a41-4528-9804-22f7a5080cc3.md) · *ft*
+- [Letter: A journalistic scoop?](10108fec-c197-48a3-875e-c3a3a3fdd1c0.md) · *ft*
+- [Letter: Giving large language models pause for thought](493d08a5-1f0f-41e2-a165-8eae9892d305.md) · *gillian-tett*
+- [Letter: Pungent postmodernist observation recalled](b75e484a-047a-44d7-951d-488c838a795b.md) · *ft*
+- [Letter: Invest in eco-tourism and end pay-to-slay hunting](7ee24d89-8853-4024-b587-54303d652449.md) · *ft*
+- [Letter: How to check honey for purity — with a match](e327ad1e-cf8c-4676-a1ee-0ee715b82d13.md) · *ft*
+- [Letter: Populist media has good record on recent stories](3a3febe5-a9a0-4bd2-bb7d-c34541caa77d.md) · *ft*
+- [Letter: Health is one thing, but vapes are waste hazard too](129907fc-6b97-426b-9f8b-142c980daed8.md) · *ft*
+- [Letter: Remember, counterfeiting is not a victimless crime](a32e063d-a117-477e-903c-be637d7a74b7.md) · *ft*
+- [Correction: Leo Seigal](4e23a238-a0dc-49c3-9881-2a4aba4f87a4.md) · *ft*
+- [The redemption of the ‘other woman’](5dd38664-5cfc-467d-8cca-85e353e127a9.md) · *ft*
+- [Local elections: How bad was it for the Conservatives?](8d32f091-8bc5-40e2-8c98-229bd2dc67b5.md) · *ft*
+- [FT Crossword: Polymath number 1229](88a25cbd-b88a-41d6-8366-5aa07c2fc115.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-03-24
 
-146 articles · [March 2023](../README.md)
+150 articles · [March 2023](../README.md)
 
 - [Letter: A word of caution around one of your banking ‘fixes’](59a4d261-f80c-4f1e-bc7f-364426847f92.md) · *martin-wolf*
 - [Letter: Limited liability is crux of the moral hazard problem](35e3e053-372e-4f97-b96c-982a6b51e559.md) · *martin-wolf*
@@ -33,6 +33,7 @@
 - [‘Stuck in this Nazi building’: Germany’s bickering coalition halts finance ministry move](6091028e-24fa-4ca2-abf0-4bb7e65498d5.md) · *ft*
 - [Carl Icahn says Illumina directors demanded extra insurance for Grail deal](a9506c54-cef5-4f30-b363-dca2739c48dc.md) · *ft*
 - [Copper price to surge to record high this year, Trafigura forecasts](c3da84fd-efe2-4487-accb-511a8104ee3e.md) · *markets*
+- [Executive pay at Silicon Valley Bank soared after big bet on riskier assets](02ff2860-2d5b-4e21-96af-cef596bff58e.md) · *ft*
 - [Yikes! What should I do with my mortgage?](a5d8f83f-8304-48b6-9888-24145c4d3a66.md) · *ft*
 - [Passport rift between UK and Spain leaves Gibraltar in limbo](358e382d-ba54-46d0-8b34-22910dbe7cec.md) · *ft*
 - [What Mystic Meg can teach us about economic forecasting](cb9a6bfc-ff59-4879-9ac8-602c205d4f9b.md) · *ft*
@@ -98,6 +99,7 @@
 - [China is tightening its embrace with Russia as it builds bulwarks against the west](bbaa4006-318e-4dbe-b7d4-3c21aa5e8887.md) · *ft*
 - [FirstFT: The latest news and analysis from the Financial Times](ff560838-3156-4c33-9328-e0c6c573cdaa.md) · *ft*
 - [First Republic hit by succession crisis before Fed began raising rates](4dfd050b-d1f2-4d21-b083-d80d0c957c7c.md) · *ft*
+- [Fed officials double down on rate rise decision citing high inflation](021fbc5d-cc77-4235-b88a-d60f2b90baed.md) · *ft*
 - [Germany’s Olaf Scholz dismisses fears over Deutsche Bank](963d8fde-1bd0-4285-98f4-715248119f2a.md) · *markets* (equities)
 - [Deutsche Bank: sell banks on Friday and go away](fa9e2e4b-5024-4e0e-bf20-230590a19d3a.md) · *lex*
 - [Oil and gas: the transatlantic divide opens up](0d0a1f5b-ad5e-4927-97ce-ddf99a71a3d7.md) · *markets* (lex)
@@ -118,6 +120,7 @@
 - [The fallout from the banking turmoil](faa07b51-67b4-4212-ba19-f767f5ff9dce.md) · *ft-view*
 - [EU leaders remain deadlocked on classification of nuclear energy](0fe8cf12-9664-49e1-91b4-3e9edbbc5fdb.md) · *ft*
 - [Investors’ Chronicle: YouGov, Kingfisher, Trustpilot](224ed371-e546-4106-b35a-ff92c6259214.md) · *ft*
+- [Alvin Bragg, the district attorney behind the case against Trump](db6d9c4c-bb3a-4ef6-8ff9-4ab7b736cd3c.md) · *ft*
 - [There are glimmers of hope for reform after the exposure of rotten Met culture](b43674c1-e58e-4f0d-a501-d905d86a0437.md) · *ft*
 - [Directors’ Deals: Revolution chief takes a shot](96d62e27-754b-452f-a8aa-d09dfb6e1fd2.md) · *ft*
 - [Nicola Sturgeon leaves behind ‘mixed’ legacy for Scotland and SNP](14b1c6e7-2711-42d5-9642-5fcf783fffea.md) · *ft*
@@ -131,6 +134,7 @@
 - [Letter: Breathtaking blend of music and skating](6c74c8e9-59ea-4c65-8bb7-cef5241b0f01.md) · *ft*
 - [Letter: Forget climate change, squirrels are bigger threat](c43c0452-0a95-46ff-a7ea-338fb1c34e99.md) · *ft*
 - [EY global chair says partners have ‘right to vote’ on spin-off plan](a3480d55-9cfb-4b1d-9f3f-a153c260742f.md) · *ft*
+- [Letter: A distinction good to get right in age of fake news](0270c906-16ea-4613-8057-f5b36b2c9995.md) · *ft*
 - [Letter: A beautiful phrase that stays with me to this day](35c2acec-18f4-4e3d-86fd-8ef976b240c1.md) · *ft*
 - [UK government expected to offer energy companies windfall tax relief](913db0ed-ccb6-4cde-8d39-f1f78b1240f5.md) · *markets*
 - [US stock market shrugs off bank woes as investors flock to Big Tech](d1c4841a-956b-4a13-a394-d8b160ff2944.md) · *markets* (equities)

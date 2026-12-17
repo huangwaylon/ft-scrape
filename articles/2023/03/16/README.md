@@ -1,6 +1,6 @@
 # 2023-03-16
 
-164 articles · [March 2023](../README.md)
+171 articles · [March 2023](../README.md)
 
 - [Letter: UK start-ups feel let down that SVB was able to fail](6d037d3d-c699-4c74-af7b-d97b15f925e1.md) · *ft*
 - [Letter: Wine bottles, cylindrical or square, the great debate](f12219c4-9db8-405f-9b3a-e197003ab416.md) · *ft*
@@ -37,6 +37,7 @@
 - [Emmanuel Macron to force pension reform without vote as protests sweep France](0629e392-5b28-4114-9f52-2a00ed804e47.md) · *ft*
 - [Ireland’s housing crisis leaves refugees and homeless in desperate plight](ff153ed9-c4f5-482f-ae80-2640cb33a32d.md) · *ft*
 - [European regulators criticise US ‘incompetence’ over Silicon Valley Bank collapse](5e4a8dde-c053-4510-8cd9-8aecb9082a6e.md) · *markets*
+- [Technology sector set to lose more titans in reclassification](21f9fccc-e3e9-4a61-8520-c17e7bde8f1e.md) · *markets* (equities, technology)
 - [Why ‘mattering’ in the workplace doesn’t really matter](27f522bb-fc78-4942-91f9-f54e7d9c036a.md) · *ft*
 - [Demolitions of Palestinian homes gather pace under new Israeli government](6fb60166-3f72-4592-aa35-2557e0ce89bc.md) · *ft*
 - [Is 1.5C still realistic? The crumbling consensus over key climate target](450a59bb-7c83-4d04-851f-0bbc120c09f7.md) · *ft*
@@ -46,6 +47,7 @@
 - [Why France’s art sales are in fighting form](6a17087c-707d-40a3-86fd-4852a4aa9049.md) · *ft*
 - [Israeli democracy at a crossroads](c16f9d93-86aa-41e8-8446-199c6991409e.md) · *ft*
 - [Credit Suisse under siege](80cb064a-6786-4df7-886f-4a6fb1d5be91.md) · *unhedged* (markets, equities)
+- [ECB urged to reconsider rate hike plans amid financial market chaos](377b3b5e-92c2-41b8-b7b2-fabd0c8fdc9b.md) · *ft*
 - [Beijing’s grip on tech and TikTok’s woes](1722d0b9-d49d-4e46-89c9-2df7f727537b.md) · *technology*
 - [FTAV’s further reading](dd06807b-52ea-4f76-9dca-142140b409cf.md) · *alphaville*
 - [China bond trades hit by suspension of pricing data](77b920f5-1b33-4a59-8d91-eabf434b9687.md) · *markets*
@@ -54,6 +56,7 @@
 - [It is unlikely pre-election giveaways will come in time to reverse Tory fortunes](8b1d8439-acaa-4529-b590-bab063b8f962.md) · *martin-wolf*
 - [John Lewis scraps staff bonus and warns of job cuts after annual loss](95226173-721b-49b3-8e4e-37d204312f6b.md) · *ft*
 - [Ukraine war has ‘ushered in a new era’ for German defence contractor](ed4246ad-e8a6-4bee-9164-ec38b2d409d6.md) · *ft*
+- [Japan and South Korea resolve trade dispute as leaders hail ‘new era’](8d4d3757-2119-4839-a5df-4b3ae46203fe.md) · *ft*
 - [Novo Nordisk suspended from UK industry group after rule violation](0b29e3f5-e456-44c2-a33a-57f5b0261d7e.md) · *markets*
 - [From ‘no landing’ to crash landing?](397fb877-a1ec-48b5-841d-d646d2891b47.md) · *alphaville*
 - [The Silicon Valley Bank fallout makes the case for digital currencies](c66e6980-2d64-407a-ad79-2d85c3e32e69.md) · *markets*
@@ -61,6 +64,7 @@
 - [Maresco, Soho: a brilliant concept, poorly executed — restaurant review](82ae7ae5-1f7f-4091-850d-bcda92f56709.md) · *ft*
 - [Hyperinflation Argentina is ready to bloom](154bcd8c-a2ee-461f-83e4-dce1c8269171.md) · *ft*
 - [Why the higher paid should work longer than the rest](b51fb31e-add8-4492-9792-50873d59f8df.md) · *ft*
+- [Oil markets hit a year-low following banking rout](d3920862-eb66-4c60-8b52-2a3b16921b3a.md) · *markets*
 - [Seven ways in which Credit Suisse isn’t SVB](5a99e2c3-6e40-4c58-896a-2c573048099e.md) · *alphaville*
 - [Dina Srinivasan: exposing the monopoly power of Facebook and Google](d9a9af52-4cb5-4bfb-92ed-55e301343ff5.md) · *technology*
 - [The V&A’s joyous celebration of the British mosque](41ce985f-a127-42d5-9482-5c9fdcfc712d.md) · *ft*
@@ -72,6 +76,7 @@
 - [Richard Branson’s Virgin Orbit in talks about potential buyout](f2c980f1-2311-49da-ad01-dada2b56fc90.md) · *ft*
 - [What the World Bank needs to do now](7f1046cc-10fe-4a29-a92b-f0955761477b.md) · *ft*
 - [Credit Suisse: chaos means slow rate rises and simpler rejig are needed](57a889f6-273b-41f1-ba49-a9a86b81a1e7.md) · *lex*
+- [ECB raises rates with signal that market unrest will direct next steps](1ef66275-6556-442a-ab5d-7bc23ada1681.md) · *ft*
 - [Poland arrests nine suspected of spying for Russia](4b188579-47f8-4203-83d4-be5e8e171b63.md) · *ft*
 - [Poland to send MiG-29 fighter jets to Ukraine ‘in coming days’](48cc62a8-d431-4f53-8f72-c2bd44b4da37.md) · *ft*
 - [Robinhood backs down over Signature Bank bets](0d883afb-1d00-4df3-800e-aa4d1d420526.md) · *markets*
@@ -88,6 +93,7 @@
 - [Big Tech races to adapt to AI](40a18997-e3b6-4e9d-bb2a-118d5ce34126.md) · *technology*
 - [FT subscriber panel on the collapse of Silicon Valley Bank](8e3bc307-0803-49a0-b58a-fd2144c4a9e6.md) · *technology*
 - [Credit Suisse bonds sink further into distress](56108086-cdbf-4874-b827-4adec7f2cd4c.md) · *markets*
+- [BAT: US listing not a batty idea given valuation gap with rivals](12cc00cf-8e9e-4101-8031-6a98759aca6a.md) · *lex*
 - [Hunt’s workforce plan to cost £70,000 per person entering UK employment](ce2c232b-e340-4075-9899-8fad0d624f7e.md) · *ft*
 - [Hot property: five homes for sale in Kent](b0c6e713-39ce-4771-a010-7dfab45ede05.md) · *ft*
 - [US mortgage market suffers fallout from bank failures](78ea4d8b-9d30-41bf-aec3-8bfeab3969f2.md) · *markets*
@@ -111,6 +117,7 @@
 - [Microsoft to add AI co-pilot to its Office software suite](c74c7e48-d439-40d1-a42a-2cd9f1560edb.md) · *technology*
 - [Farmer protest party triumphs in provincial Dutch elections](dd148d90-a361-4d45-bd7c-c17f2f217ce7.md) · *ft*
 - [Can payments eat the world?](47773cdd-98f0-4508-afac-777fcf62d703.md) · *alphaville* (markets, technology)
+- [Lebanon’s central bank chief in court to face money-laundering allegations](23abadef-40d6-462b-b754-bbad379b4004.md) · *ft*
 - [Leveraged buyouts: big funds flaunt their equity muscle](8176c73e-223c-41eb-befa-2f20eb34cc70.md) · *markets* (lex)
 - [Credit Suisse falls prey to a crisis of confidence](18278291-772e-4caa-8910-1d7b8563ed42.md) · *markets* (ft-view)
 - [Missing uranium ore in Libya raises nuclear security fears](9a3f913c-2d01-4eca-a4eb-58e4b346baac.md) · *ft*

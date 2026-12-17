@@ -1,6 +1,6 @@
 # 2023-04-03
 
-142 articles · [April 2023](../README.md)
+144 articles · [April 2023](../README.md)
 
 - [Politics class: Scotland’s incoming first minister has a daunting in-tray](283230ca-9f02-444a-80e9-ea879af4b2ad.md) · *ft*
 - [Taiwan clings to its rare diplomatic friends as China looms large](9954b9dc-5a30-41ea-9225-b733cae3d0df.md) · *ft*
@@ -21,6 +21,7 @@
 - [How default swaps become instruments of mass deception](c233fd81-c80a-4a26-be7c-8d1c9665ac86.md) · *markets*
 - [Owners of Frankfurt’s Trianon skyscraper seek to restructure debt](154aa4ed-42d1-4bfe-8553-808f6e0c4243.md) · *ft*
 - [Julius Baer chief warns Switzerland not to jeopardise status as banker to super-rich](272858bf-b2c0-4d93-917b-9c541df09417.md) · *ft*
+- [M&G to oppose private equity bid for UK exhibition group Hyve](11e239d1-a69c-461f-9467-2a11a28c640e.md) · *markets*
 - [Black comedy Beef brings LA road rage to Netflix — review](1e40c7b8-7c1c-46e8-a443-3f251525cf8e.md) · *ft*
 - [ESG regulatory scrutiny expected to slow ETF development](7799c7df-be1b-46c1-b660-c2e999a0df89.md) · *markets*
 - [A Brilliant Commodity — shining a light on the Jewish diamond connection](4ded945e-a45f-4567-a5f7-7586b2e6397c.md) · *ft*
@@ -122,6 +123,7 @@
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](9b0582c6-ab7b-44d2-a32f-3b3848539f82.md) · *ft*
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](a9ae52af-5555-48ee-a46b-0c5b58dc16fb.md) · *ft*
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](ab7502ac-4934-417b-9cdd-08fe9c1d529c.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](acaf4715-6bd1-4991-997b-4b5710f8772a.md) · *ft*
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](ba47ee47-4bcd-4268-b4a5-5f32bcde44d7.md) · *ft*
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](bc1af21c-6c7d-4ba5-98f7-f2218b741297.md) · *ft*
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](bca7490e-28ee-4311-a789-745075fa40e8.md) · *ft*
