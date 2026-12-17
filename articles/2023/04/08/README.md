@@ -1,9 +1,10 @@
 # 2023-04-08
 
-26 articles · [April 2023](../README.md)
+27 articles · [April 2023](../README.md)
 
 - [US judge suspends regulatory approval of abortion drug](48a3c967-dfc7-4c27-bd11-9f765182aa9d.md) · *ft*
 - [India’s renewables industry under pressure to fulfil government’s target](699cb5a7-9a65-4c1a-9ab7-919d652ae9d1.md) · *ft*
+- [Ryuichi Sakamoto, musician and composer, 1952-2023](d1778cb5-1c64-4167-bb69-90d633f2f250.md) · *ft*
 - [US investors increase investments in foreign equities](34e7e87b-f18e-43fa-9bcb-8a88b620d9d9.md) · *markets* (equities)
 - [China holds second day of military drills after Taiwan president Tsai Ing-wen’s US trip](e25807de-16ed-4548-a457-00664d49c366.md) · *ft*
 - [Why the Bogliones are getting rid of their glassware](4b1adab5-4b52-45b0-ab36-cc4995ca4e7e.md) · *ft*

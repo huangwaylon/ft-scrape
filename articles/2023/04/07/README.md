@@ -1,11 +1,14 @@
 # 2023-04-07
 
-60 articles · [April 2023](../README.md)
+92 articles · [April 2023](../README.md)
 
+- [South Korean biotech companies seek to diversify from China as US tensions rise](49870c62-4be2-453b-a93d-fe8cb59bdd35.md) · *ft*
+- [China’s fertility treatment rules push single women to Hong Kong](b47c1d78-defa-48c1-9db6-ab6a6f765b04.md) · *ft*
 - [Samsung to cut memory chip output to tackle global glut as profits tumble](ae11dbb5-dffc-47c8-8a1b-0c79aec7d891.md) · *technology*
 - [Northern Ireland celebrates its imperfect peace accord](f0b1bdb8-a8db-40f1-806e-70ad2108cc25.md) · *ft*
 - [An architect’s guide to Toronto](3f04f698-639e-468b-b76c-15e4a02e5a2f.md) · *ft*
 - [We love tequila. It’s causing problems](47708131-64e5-4b61-8d2c-e393b9412666.md) · *ft*
+- [JPMorgan’s dealmaking flurry under scrutiny from US regulator](790d3039-81b2-4efc-b8f1-187196efc482.md) · *markets*
 - [Investors’ Chronicle: Tracsis, Epwin, Saga](a68eff61-f52a-4196-a2a3-78e37990502c.md) · *ft*
 - [Chocolatiers: seeking a sweet spot to balance demand and prices](f17a96a9-bb3b-428b-b952-050bf0e99a84.md) · *ft*
 - [BlackRock ends block on £3.5bn UK property fund withdrawals](7438cbad-2ee6-4d02-9521-ff7b42f2debe.md) · *markets*
@@ -16,43 +19,68 @@
 - [From ramen noodles to war: the chef feeding Ukraine’s special forces](910abb35-2436-4f0e-a82b-c1e401cd29fb.md) · *ft*
 - [Wanted: people who can learn to make €22,000 handbags](fc6da6cd-9395-4ead-8ef5-03cdb18425a9.md) · *ft*
 - [How Georgians came together to fight a Russian-inspired law](37d222de-a569-4a92-81f9-d34e783bee9f.md) · *ft*
+- [Why I won’t be pondering sterling’s rally down the pub](3ab14fda-fe9e-4f0f-933f-24ba51aede3b.md) · *markets*
 - [How ‘fabulous Fab’ and 2008 still haunt markets](ac338261-978b-4884-91b0-0c57f71813be.md) · *markets*
 - [The battle for UK businesses to hold down customer price rises](cdd1ddaf-4e10-440d-b234-2782a942531c.md) · *ft*
 - [Another country: how are homebuyers who left London adjusting to rural life?](9a8e39cb-90e2-4f72-b3c3-d9b6ed399b43.md) · *ft*
 - [Does winning the lottery actually ruin your life?](1002d145-3cf2-4bc8-8477-8ccf233af12d.md) · *ft*
+- [‘Politics is a game’: Donald Trump’s legal fight rallies Republicans to his side](7e9748f2-684d-4f81-a079-d8b63e470baf.md) · *ft*
+- [Welcome to the age of DIY spirituality](167d4816-7c0a-4639-a674-ef8eebe6264c.md) · *ft*
+- [Regulators eye JPMorgan’s dealmaking spree](28f83031-037b-46ec-8244-b4ee81d5543b.md) · *markets*
+- [‘Everything is being stripped and stolen’: South Africa’s run-down city of gold](7e267ded-2320-4e6c-aa26-1c4be9df192c.md) · *ft*
 - [How Taiwan and the US managed risks in Tsai Ing-wen’s meeting with Kevin McCarthy](e6864531-8755-4278-bd1e-81260903fdbd.md) · *ft*
+- [We love tequila. It’s causing problems](40bda403-d647-4a27-bd77-9e516d75e65e.md) · *ft*
+- [FTAV’s further reading](4453eb07-5bac-4f91-a95b-6ae0505cf497.md) · *alphaville*
 - [John Nelson conducts a convincing Roméo et Juliette — album review](9e5790aa-91af-48c8-94be-8182e12eaea7.md) · *ft*
 - [Being is Baaba Maal’s most compelling album in years — review](1216b86e-2f4a-4205-a7ac-8b93fad474c1.md) · *ft*
+- [UN denounces Taliban prohibition on Afghan women aid workers](740f7120-8759-44ba-9463-c87995691cea.md) · *ft*
 - [Royal Mail/unions: threat of administration is far-fetched](bbe2826d-42e6-44b7-b2dd-373b5c5fa9ca.md) · *lex*
+- [US jobs growth slowed in March as Fed put brakes on economy](2e38f02f-feff-47b4-8d3e-40d7595242ef.md) · *ft*
 - [The UK business that shipped $1.2bn of electronics to Russia](bdd8c518-bf10-4c9c-b53b-bfbe512e2e92.md) · *technology*
 - [Lego/IPO: more welcoming to day- trippers than investors](f8dfc8a9-ce33-465d-b16f-25ce0d1a3e19.md) · *lex*
 - [Elon Musk has given me a great idea](c17f57b9-5248-4b2c-a85b-d24958a97bbf.md) · *ft*
 - [From the surreal to the achingly cool at Milan Design Week](397504c8-8460-4030-a6b3-8b57fa3706ab.md) · *ft*
 - [Ladies’ Lunch and Other Stories — Manhattan chat and darker tales](d177c86a-fb2c-4a8e-aa6c-06b4d50f2886.md) · *ft*
 - [EU green policy must bring the population with it](e1ebd088-1051-4283-a4d3-a32ead897d39.md) · *ft*
+- [Jpegmafia and Danny Brown: Scaring the Hoes review — freewheeling album from rap’s fringes](2d796d4d-cc3a-49e5-875a-0390a2784c8b.md) · *ft*
 - [How to choose a rug to unify your space](66e8e972-27c8-46e7-972e-0b73f733d18e.md) · *ft*
+- [Shy by Max Porter — a paean to misunderstood youth](7bfe5440-87ac-45be-8175-94395fcb5636.md) · *ft*
 - [James Holden, Imagine This Is a High Dimensional Space of all Possibilities review — utopian electronic music](f9ae6da3-8aa8-4a72-ae0d-d393d714cda2.md) · *ft*
 - [Israel strikes Hamas targets in Gaza and Lebanon](9a350170-5085-4539-82e8-8c2377270968.md) · *ft*
 - [Boom! Boom! The World vs Boris Becker TV review — from Centre Court to Crown Court](c87c2c47-3dd6-429c-b63c-548c7a61275b.md) · *ft*
+- [Singapore overtakes Tokyo in green finance race](28a73c75-0b6a-48eb-a073-dfae0975af5a.md) · *markets*
+- [Tiny Beautiful Things review — Cheryl Strayed inspires heartfelt series about an advice columnist](2d007110-1011-4c77-b5dd-d27db706f3ff.md) · *ft*
+- [Yotam Ottolenghi: ‘There’s a religion of food which I try not to be part of’](0bec3e18-95dd-4047-8c80-0ac0516e5691.md) · *ft*
 - [Police warn of terror attack risk as Northern Ireland marks peace deal](8d6445d8-423e-4263-8252-9dcc30b12d89.md) · *ft*
+- [FT Weekend Quiz solutions](12ccce65-0c94-4eec-afee-79fb98cd7c90.md) · *ft*
 - [FT Weekend Quiz: the first Danish king of England, Kylo Ren and Radiohead](47a823d4-4eea-46a0-ba05-561498d2e7cb.md) · *ft*
 - [FT Weekend Magazine Crossword Number 634](48c3788a-0936-422d-a9fe-ccd2fd6035f5.md) · *ft*
 - [Italian births drop to lowest level since country’s unification](cf234ec0-ce06-4ce4-bd3c-e33f28680005.md) · *ft*
+- [European school groups describe ‘Kafkaesque’ visa process for UK visits](65905653-5c2f-4247-81e3-73140dceae8a.md) · *ft*
 - [The balance between idleness and burnout proves elusive](6064ed8e-1553-4efa-8b50-5f914cdceaf9.md) · *ft*
 - [Hydrogen: pipe dream of domestic supply would be blender extender](bdc460c8-0a34-4e75-bbda-29a117943faf.md) · *lex*
 - [Putin and Ukraine’s spring offensive](bdb75528-fc56-41d0-8448-89a875191529.md) · *gillian-tett*
 - [Death of business travel has been greatly exaggerated](fe86402f-c23d-47c1-be14-0922d91a9577.md) · *ft*
+- [MPs criticise Labour over ‘gutter politics’ advert attacking Sunak](b8c82c7d-125f-49a6-9926-a204510b88da.md) · *ft*
+- [Russia’s foreign minister threatens to scrap Ukraine grain deal](08881613-80d3-4e82-bff3-d4811b85ad27.md) · *ft*
 - [Leaked US war files contain ‘fictitious information’, says Ukraine](03fa9789-3d1b-4d06-9064-371bb4eb11eb.md) · *ft*
+- [UK doctors’ union urges government to avert strike with ‘credible’ pay offer](87c54b56-9b36-4e55-81d7-5267e84f8450.md) · *ft*
 - [Tea with Xi: Macron gets personal touch as China visit highlights EU differences](2ed66f61-f511-4d05-8f3a-57cd01d04067.md) · *ft*
+- [Europe is feeling its way towards a new relationship with China](0597ec17-db85-403b-b75e-a60c2f04007f.md) · *ft*
 - [UAE refuses to extradite two Gupta brothers to South Africa](7015565f-891f-4d01-a0e7-cf7c5507cecf.md) · *ft*
 - [How to hide your widescreen TV](5391ef19-dcc1-4b3c-b1a7-59510a253b6d.md) · *ft*
 - [Easter seeds and weeds: the plants to grow and those to deter](a588b7ec-b96f-4bf9-be94-784f2212a2cb.md) · *ft*
 - [Scottish National party’s auditors quit amid police probe](229162bd-cf48-4faa-8f46-1b2539c69513.md) · *ft*
+- [Behind Trump’s legal theatre lurk threats to the republic](0826c51f-0156-4516-95d4-047c418e8122.md) · *ft*
 - [Biden’s visit a timely reminder of the US role in ending the Troubles](ba0f1bd5-2c92-421b-aca7-a8c91c2c4d8c.md) · *ft*
 - [Opec’s gamble: can the global economy cope with higher oil prices?](9e1e089e-163d-43a7-9b75-15e2e2cbcfd6.md) · *markets*
+- [Letter: Less frantic flying, more whimsical unicycling](cdb0e7a4-45a3-4136-bdbd-b3a46bb2abdc.md) · *ft*
+- [US Supreme Court judge says he did not need to disclose lavish gifts](a57ab42d-2381-484a-a526-041d84bc143e.md) · *ft*
 - [Letter: A Marxist dispelling myths is not to everyone’s taste](90c808d2-a535-41e2-9ac3-0f70e60940a6.md) · *ft*
 - [Letter: SUVs are one thing, but regular city cars kill too](25bf2e47-2723-4254-85ba-774e422121ed.md) · *ft*
+- [Traditional investors are learning it’s tricky to be picky](c8452007-c217-468d-9ed2-24ae64b5f3dc.md) · *markets* (equities)
 - [Letter: Swiss neutrality was ignoble then and is again](056e2395-bf7a-42fe-a75d-924a6301a19f.md) · *ft*
+- [Letter: What we expect of the professionals we rely on](27450896-4a36-4f71-9f51-e34a6ca508ab.md) · *ft*
 - [Letter: Memories of Little Britaly](a92554c8-072a-4e5c-8eb2-93c17d435e46.md) · *ft*
 - [Letter: William Tell could not have put it better](b0b6a359-a9b3-4f10-86d7-0194e3599a1f.md) · *ft*
 - [Letter: It’s time to step off the hamster wheel of perfectionism](0b7f9e1f-200d-4d04-b3d4-9245e6d2306b.md) · *ft*
@@ -62,3 +90,7 @@
 - [Do we really need a Fleabag Bond?](72d912e9-7bee-4e02-895a-401c4d6235fa.md) · *ft*
 - [How art forgot the arriviste](ee59f2a1-7e3e-44bf-b052-bcf1a6592d9e.md) · *ft*
 - [Should we ever relinquish our dreams?](3bbfb571-bde1-461f-8c5e-95beb638657f.md) · *ft*
+- [FT Crossword: Polymath number 1225](8a58c697-b619-43de-a9b1-fd095925c9e2.md) · *ft*
+- [Easter Jumbo Crossword (Number 17,381)](a73fdc34-6107-4c0c-a2db-00f4cc9fe634.md) · *ft*
+- [FT Crossword: Number 17,382](198aa16f-fad3-40bd-b68c-5985b94671c2.md) · *ft*
+- [Three killed in Israel as tensions rise in the wake of al-Aqsa raid](994d6328-0438-48ca-bd4e-c3512efdb8e2.md) · *ft*

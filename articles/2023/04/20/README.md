@@ -1,25 +1,105 @@
 # 2023-04-20
 
-21 articles · [April 2023](../README.md)
+101 articles · [April 2023](../README.md)
 
+- [Foreign investors take fresh look at Japanese stocks but doubts persist](a91c5e79-2e57-4e9f-9fdd-789609159e46.md) · *markets* (equities)
+- [Deribit sets up crypto exchange battle with push into free trading](4a1e8167-890f-4117-954f-b1fff4055299.md) · *markets*
+- [Singapore bondholders prepare to sue Switzerland over Credit Suisse](438fa6de-92f8-4d41-a169-c7e9ecada1bd.md) · *markets*
 - [Ukraine pleads for air defence missiles](a0b6ab8e-0474-407b-a841-1c331a7829de.md) · *ft*
 - [Is there such a thing as a rules-based international order?](d3ac4c6b-e676-49f7-979f-e5d0ee42f49d.md) · *ft*
+- [Democrats torn over absence of 89-year-old senator Dianne Feinstein](45ea05c6-3074-45e1-8f88-33ad4444f81a.md) · *ft*
+- [Dominion ‘irreparably damaged’ by Fox despite huge payout, says owner](62442522-8d71-4445-9e20-a9c8d8c3a12d.md) · *markets* (technology)
+- [Google to deploy generative AI to create sophisticated ad campaigns](36d09d32-8735-466a-97a6-868dfa34bdd5.md) · *technology*
+- [Joe Biden’s Irish identity is no less real than anyone else’s](ace62e22-2e0d-46e1-96d2-c64b3826d061.md) · *ft*
+- [Flock of buyers expected for $30mn Rousseau flamingos](bf9f7a5d-3ac3-4fc7-a5c0-da74b6f1ca58.md) · *ft*
+- [The private equity deal behind Murdoch’s $787.5mn loss](8118111a-f7f2-499e-a04a-4932806ac41f.md) · *ft*
+- [Is there such a thing as a rules-based international order?](664d7fa5-d575-45da-8129-095647c8abe7.md) · *ft*
+- [Sudan’s warring generals: rival strongmen signal fight to the end](34940151-ca4e-4eb4-9a5b-0188beff6e9d.md) · *ft*
+- [‘We need every man’: Ukraine’s troops prepare for counter-offensive against Russia](2f966366-5a5d-4851-bc68-bd735ac871ff.md) · *ft*
+- [Investors swell money market funds](ff9d6d50-28e7-4a8a-af55-ba3b99caf972.md) · *markets*
+- [Biography of X by Catherine Lacey — a matter of facts](30909dc5-88dc-44cc-8b14-a0f95ef48ec8.md) · *ft*
+- [Bloomberg is contemplating life without its founder](b998300e-d5d9-4104-a0de-dbdf0686eb14.md) · *ft*
+- [The west has too little to offer leaders like Lula](0a668661-8938-4d11-8a38-d963b16a5f1b.md) · *ft*
 - [How Germany’s top fintech is struggling to grow up](595cd98d-5364-4e4c-b5eb-cdeec755c816.md) · *markets*
 - [Now is the time to buy bank shares](56afc5a7-3406-42f6-99e7-dabc616f87a8.md) · *ft*
+- [Green Brady Bonds FTW](2ad7340a-5f76-435d-bcfa-313c3505bc83.md) · *alphaville* (markets)
+- [Ukrainian grain curbs give reality check to Kyiv’s EU membership bid](74bb02a0-a8da-4cd2-8a34-e0a05acbe60f.md) · *ft*
+- [Australia to overhaul central bank after stumble on inflation and pandemic](43026b5f-459c-4088-a9e8-1261911638ed.md) · *ft*
+- [The opacity of CRE](560d61c2-0d69-4b16-a3b4-b0ba1fde145a.md) · *unhedged*
+- [UK regulator offers £235mn compensation to Woodford investors](50902138-3952-4d8a-866b-c528f45af2f1.md) · *markets*
 - [Watchdog probes EY audit of Made.com](9b6df4b0-9b05-4407-96b3-2badc499e522.md) · *markets*
 - [Renault criticises Tesla for cutting electric-vehicle prices](a7111601-3869-480e-bcfd-2ec81e164762.md) · *ft*
+- [US stocks retreat and bonds rise as investors sour on economic outlook](12f4159f-db42-4085-b1c5-a03f7fc4441e.md) · *markets* (equities)
 - [Janet Yellen warns US decoupling from China would be ‘disastrous’](b38478a6-7a30-47f0-a8f7-6c89dd77d324.md) · *ft*
+- [Jens Stoltenberg vows Nato will stand with Ukraine for ‘as long as it takes’](2c89bc02-17e9-4311-8df7-b472ca79cbdb.md) · *ft*
+- [How Brexiters live their truth (badly)](e55a3025-6ff2-43d6-8ce2-52f29bc34457.md) · *ft*
+- [Restaurante Victor Montes, Bilbao: ‘No one understands steak like the Basques’ — restaurant review](ec262404-f0ce-40f4-b24a-6ca9386bdcc0.md) · *ft*
+- [The latest from the guardians of economic policy orthodoxy](4c39323e-d65b-4d3e-b7b8-82afcbb19d57.md) · *gillian-tett*
+- [A Flat Place by Noreen Masud — how trauma imbues a landscape](c23ca714-18b4-4665-a235-6f0388bbfb4e.md) · *ft*
+- [Asia’s data centre race and clouds over TSMC](137bfccf-4ea5-42d3-9d9c-12d392304cb9.md) · *technology*
+- [Ikea makes biggest investment in single country with €2bn US push](def4c8a9-c83a-4471-bcac-b745b98ad7f2.md) · *ft*
+- [Composer Alex Paxton: ‘I want to make the music that makes me feel most alive to write’](1833c5f6-721e-40bc-9fcc-f822bc856fd6.md) · *ft*
 - [The new energy crisis in the pipeline](e2cf53af-6878-4e3e-a18b-86a83cbd786c.md) · *markets*
+- [Drones: China’s growing dominance of the market is a worry](da3f0820-e61a-4e0e-a451-685f760524ea.md) · *lex* (technology)
+- [Stampede in Yemeni capital Sana’a kills at least 78](636902ef-d120-4057-a2db-c26e5628d803.md) · *ft*
+- [UK’s financial watchdog launches probe into WANdisco](4e3ecf2b-bd6a-4802-84e7-79f353e51d37.md) · *markets* (technology)
+- [GKN automotive business falls 20% on first day of London trading](b285078e-22e9-4a3f-a938-a4f6e5487326.md) · *markets* (equities)
 - [China snubbed Wagner arms request, says US intelligence leak](755b7302-6f69-4790-a143-d75dd2ad8aef.md) · *ft*
+- [CBI gives information to police ‘relating to report of serious criminal offence’](3ab83a8c-0e33-4b96-9e6e-adb20f5dfea3.md) · *ft*
 - [BMW apologises for Shanghai motor show ice cream meltdown](f9aa4a25-0963-42db-a5c7-fbfe4f7c7465.md) · *ft*
+- [Investors bolster bets on higher UK interest rates](49301939-e652-4a3e-a51a-fa49ea775d9b.md) · *ft*
+- [Keeping ultra-intelligent machines docile is the challenge of our age](544a8953-b66c-487a-9971-2a13b972c64a.md) · *technology*
+- [‘Persistent’ inflation trumped bank turmoil fears in ECB rate rise move](9543d0c8-814b-420f-bca8-317356fd77b3.md) · *ft*
+- [Goldman on European ‘greedflation’](540ad520-b2a8-4577-869d-6267f60cddb1.md) · *alphaville*
+- [Activist investor ramps up pressure on incoming Bayer boss](164c83e2-270c-4433-b30b-fcbd1b1d2057.md) · *ft*
+- [SpaceX rocket explodes before reaching orbit](d9eefcd3-1591-4666-806b-4a0bba9f0a6b.md) · *ft*
 - [Free and Equal — why John Rawls’s philosophy matters today](daa07bbc-16e4-48ee-b92b-6932f18fbf99.md) · *ft*
+- [Melrose/Dowlais: spin-off engineers shareholder gains](6687040a-e8d4-4650-ae96-0d4e3b313cb4.md) · *lex*
 - [Publicis: French ad group’s tech acquisitions finally pay off](dac2b7cd-7933-442c-b9f7-a0dc592132f5.md) · *lex* (technology)
+- [Hot property: five homes for sale in Spain’s Balearic Islands](4ab2d65c-8a6d-45ad-8a80-1d9e5be640cc.md) · *ft*
 - [Evil Dead Rise film review — slapstick theatre of cruelty runs out of steam](8eabb3c1-ee27-4d17-bdbb-8b4a9a3fa7b0.md) · *ft*
+- [Sick of Myself film review — satire turns mania for attention into disfiguring drug](1951e3c7-ee40-4ad4-9396-f12063fcf09f.md) · *ft*
+- [Pacifiction film review — a flâneur’s-eye view of French Polynesia](fa38a1e2-e0dd-4335-b66c-a352c8e69746.md) · *ft*
 - [Italy blames court for embarrassing escape of Russian fugitive wanted by US](ef954419-f2a3-41da-aaa6-da6771d0c95a.md) · *ft*
+- [Rishi Sunak on collision course with Lords over migration bill amendment](44e453d6-0812-4ed6-afda-25b967a43547.md) · *ft*
+- [Credit Suisse accused of dishonest conduct by Jersey investor](5fcc261f-dda8-4096-911d-29462f50e252.md) · *ft*
 - [BuzzFeed closes news division and cuts jobs to weather digital media downturn](bc0ef1ac-d664-4dcc-a5f4-12f24e0e08ea.md) · *ft*
+- [India’s democratic backsliding](6c98e1aa-85da-4738-b889-fc4d76d1d0bc.md) · *ft-view*
+- [Biden pledges $1bn to UN climate fund and implores world leaders to act](e8f13c79-80d3-4206-8456-490fe99f571d.md) · *ft*
+- [Meta plans to cut 10% of UK workforce in retreat from London](43feb6da-3840-465a-adba-6b8e9fc966bc.md) · *technology*
+- [Big Tech is racing to claim its share of the generative AI market](42e3e384-e79c-41c2-ab36-82c35456e7c6.md) · *technology*
+- [A Nato bank is the best way to fund defence in a more dangerous world](18e62451-d066-497e-93dd-f42decd59410.md) · *ft*
 - [Michael Gove urges investors to pressure cladding companies over housing repair costs](dec5722f-d688-447c-8288-0678d68bc659.md) · *markets*
+- [US regional banks’ stability comes at a price after SVB’s collapse](debb3365-c8f8-48d3-b759-59c06960b475.md) · *ft*
 - [Alphabet merges DeepMind and Google Brain AI research units](db162a4e-4ff2-45b7-ad36-5db05ac57de4.md) · *technology*
+- [FirstFT quiz: the week in news](00311a3a-0a71-4c99-b039-a42b5e81ca80.md) · *ft*
+- [FirstFT: Janet Yellen’s olive branch to China](bd0b2983-ac98-41b6-8bea-34efbe21a644.md) · *ft*
+- [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](04a4eb71-f932-404f-bf6e-bd3a2fa4a989.md) · *ft*
 - [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](0d1cedf4-3cfb-4980-9800-370d59f562aa.md) · *ft*
+- [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](10d3a1d5-f4fb-403a-8d48-dac265e54294.md) · *ft*
+- [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](25f339a1-97b5-4195-858a-c4b002c9f78e.md) · *ft*
 - [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](262679c2-b93e-40ff-9c16-c1f1b8d00a29.md) · *ft*
+- [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](266e4fd1-c5f1-4699-b46d-bd5a4a8abcba.md) · *ft*
 - [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](2703489a-5e0f-4de5-bada-5610f6826343.md) · *ft*
+- [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](3c421ca4-3c02-4c63-a49f-6db155f90e49.md) · *ft*
+- [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](4c392477-c7e5-4a6e-809c-5fbc1d18c05b.md) · *ft*
+- [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](4ff68ed9-d4ce-4635-890e-5446833593af.md) · *ft*
+- [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](6e44cb59-d2f7-4b22-9c70-be542f387755.md) · *ft*
+- [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](6f69f335-ab3d-4874-96e4-184194a860f0.md) · *ft*
+- [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](72eec2a0-e24a-4285-b2ab-a38a9ebc9042.md) · *ft*
+- [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](74bf0683-85dd-497d-9b77-3b91b942599b.md) · *ft*
+- [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](7ca3bef8-da06-4008-a79e-5158e0090529.md) · *ft*
+- [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](80f9ab0c-7df2-4571-bf10-c617cce4feb7.md) · *ft*
+- [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](98e87e37-33e3-4f6f-9993-62166afdca27.md) · *ft*
+- [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](c385a94f-1438-4117-a03e-5e95378c0fc2.md) · *ft*
+- [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](cbe2b82d-bbbe-4981-b875-d20fee79032e.md) · *ft*
+- [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](d071f481-f7f1-40a3-af94-cbced553e8ac.md) · *ft*
+- [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](d9ffc101-2fc6-4108-b671-1ed832d44692.md) · *ft*
+- [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](e4fadf89-5934-4deb-9ee1-1e902c9274cc.md) · *ft*
+- [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](ef0bfb4c-716e-473f-aa27-fd7c4adb6ad1.md) · *ft*
+- [Letter: Why France’s president may yet be proved right](1cb2b164-2794-4251-9de2-7d1fe0cc3481.md) · *ft*
 - [Letter: If we could only recreate the Open University spirit](5d1bf735-88b4-4e44-ab11-68c1c47b7ee8.md) · *ft*
+- [FT Crossword: Number 17,393](e94908dc-9e30-41a6-bfce-bebf4cf51b71.md) · *ft*
+- [Letter: US is textbook case of how anchoring inflation works](5fcb66cc-0f3b-4927-a07d-01bd4e6f9a73.md) · *martin-wolf*
+- [UK consumer confidence rises to highest level since Ukraine invasion](02ae64d4-6065-4884-b1aa-bdcb1006234d.md) · *ft*
+- [FCA to clamp down on high insurance costs for leasehold flats](00d135fb-4d70-4110-97b8-fef096b9b0e7.md) · *markets*

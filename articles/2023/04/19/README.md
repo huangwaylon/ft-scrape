@@ -1,30 +1,111 @@
 # 2023-04-19
 
-26 articles · [April 2023](../README.md)
+107 articles · [April 2023](../README.md)
 
+- [Letter: Five QE questions for the Bank of England sceptics](0c663793-fb6f-4619-a72d-07696653bfa9.md) · *ft*
+- [Just Stop Oil protester disrupts snooker at Crucible Theatre](0729962b-8dc2-49b3-ad7d-0aedd1ada147.md) · *ft*
+- [Letter: Macron’s China trip was to deepen, not de-risk ties](5f65db9c-fccd-45a1-b596-de6f9d2b7b96.md) · *ft*
 - [Letter: Oxbridge’s glittering prizes and the PPE conundrum](afa648db-7820-4104-9d8a-82acc6469828.md) · *ft*
 - [Letter: Leave tree planting to farmers, not far-off boardrooms](b66e64a0-d1df-4661-ad21-eba8506bda35.md) · *ft*
+- [I want to move out of my tech job but how do I sell my transferable skills?](90fa31e4-b33c-477e-8d60-42792b0aa14d.md) · *ft*
 - [Allianz puts N26 stake up for sale at steep discount](642eb029-abe9-420a-b3f3-4d43d5a72c8c.md) · *markets*
+- [Mallorca’s most romantic destination, reborn](978b8292-af45-4341-83af-20be82c41b9f.md) · *ft*
+- [Why Apple can’t leave China](254a0baf-dcd7-42b6-b577-8af96fcfc166.md) · *technology*
+- [The TikTok divide](f8c27645-1e1a-4453-a867-ba4e8c2f6a69.md) · *ft*
+- [Dissenting politicians join young activists to oppose TikTok bans](211a8577-a0b2-442b-b149-867f16cb528b.md) · *technology*
+- [Podcaster Jon Ronson on his adventures in extremism and the absurd](c90e5058-3dab-4ffa-a26a-ab6b9c37f905.md) · *ft*
+- [The Pentagon leak: how a low-ranked 21-year-old accessed top US secrets](fc72d277-7fa8-4b29-9231-4feb34f43b0c.md) · *ft*
+- [Asia asset managers lag behind on ESG risks, says WWF](cf7411e8-3e5c-468e-9b49-847f60933d3a.md) · *markets*
 - [Alternative realities: caring for people with dementia](3adfe40c-a804-4c52-847a-52c0e6f17260.md) · *ft*
+- [The new chroniclers of street style](e8fd1585-b133-43b9-b319-7e271c062ce5.md) · *ft*
+- [Why I am not investing in a buyout for a long time to come](7a6bc5f8-be62-4360-8e5c-edfbed2187d5.md) · *markets*
+- [Travel boom helps European airlines defy economic gloom](c9a0fdc2-55e9-4a9b-a488-3ab10dcfe76f.md) · *ft*
+- [Military briefing: Ukraine pleads for missiles as air defence stocks run low](9e68f9d6-0c0e-4d71-adc0-9a95fc57ad4d.md) · *ft*
+- [Italy hopes for EU concession on biofuels](99458dad-2ed6-4bc8-9458-f160da59f471.md) · *markets*
 - [America’s dollar stores get a makeover for the age of inflation](32c7a2b9-0e0b-46e5-9777-891e6d82df4c.md) · *ft*
+- [Beijing’s rise leaves Paris Club of creditors struggling to find forum](6681e843-d0bb-4031-9ee6-43c2af4d2204.md) · *markets*
 - [Automated stress detection might not be the office panacea it appears to be](ca4359c8-0ce2-417a-8d9c-52360cf5397f.md) · *technology*
 - [Politics round-up — strongmen and a delicate democracy](ef37da35-ee70-4751-908c-70c05d4e31df.md) · *ft*
+- [Risk of regional powers picking sides raises stakes in battle for Sudan](228f929d-a73f-4bb3-83b0-70707ee48348.md) · *ft*
+- [Britain’s ‘capitalism without capital’: the pension funds that shun risk](03280cd7-8013-4212-a98e-e0c35194d009.md) · *markets*
 - [Introducing Behind the Money: Night School](9ef4b117-a4e5-44da-a734-bac40bfc006c.md) · *ft*
+- [‘Population anxiety’ fuelling harmful fertility policies, says UN](5fa982c0-7524-4d1d-9e7c-0e9778a42b77.md) · *ft*
+- [Why Apple can’t leave China](c48a06e5-6a34-4f55-9316-2122f12a97fc.md) · *ft*
+- [The TikTok divide](b4618318-2b3d-42cd-bb71-3686d4b044af.md) · *ft*
+- [Peering through the window into US offices](3de2bba1-c39e-44f1-af94-b9d259798b4c.md) · *alphaville*
 - [Belgium PM De Croo proposes nitrogen flexibility for farmers](7df8512c-c1cc-4d5c-822b-4a86933ff9eb.md) · *technology*
+- [The market is up — narrowly](c74e113e-9cdc-416a-aec5-c507f05a8a96.md) · *unhedged* (markets, equities)
+- [Ukraine and baseball put Japan’s Fumio Kishida back in the game](489750cc-85c6-4499-b7b3-72610c45112f.md) · *ft*
 - [Double-digit UK inflation offers little hope for end to cost of living crisis](e1978f6e-3051-443b-8681-f6d84e4362b6.md) · *ft*
+- [FTAV’s further reading](fbc75f45-fc0f-40a6-bffe-e9ad1649bda8.md) · *alphaville*
+- [Wall Street stocks finish flat as investors assess US earnings](89da1e8f-6054-424e-a729-8abd3822b01f.md) · *markets* (equities)
+- [North Korea claims success in building first spy satellite](e1330221-35e4-4773-9345-247f744b0981.md) · *technology*
+- [Japan’s SMFG resumes AT1 bond sales in first big issuance since Credit Suisse wipeout](2e7b7482-6734-46c8-a024-8ea60d424e0f.md) · *markets*
 - [SNP revelations also expose those who sat idly by](3c711d43-e7ec-40b1-9186-0c8b44151de4.md) · *ft*
 - [India to overtake China as world’s most populous country this year](82bf9d2a-95da-4ff7-abfc-8316073a274f.md) · *ft*
+- [The remaster of plaster](9072a7b3-1a40-471d-b458-c068300f0a73.md) · *ft*
 - [Shares in China metals miner CMOC surge as Congo impasse clears](3d33eed1-4358-40ed-a399-58480bbb7601.md) · *markets*
+- [The taxman cometh](ff6a4e58-2d13-4452-8c09-72dd1e50d269.md) · *markets*
+- [Dollar :-(](72c27c26-f1d6-4a4b-be50-d6bf70c3546f.md) · *alphaville* (markets)
+- [CBI and ousted director-general in war of words over his dismissal](aecd2fb1-86f7-4d25-ac15-92c42dfa4096.md) · *ft*
+- [Britain’s tiny Tea Party casts a big shadow](2a8a0254-7bb4-4245-9ab1-77e0a082bdd3.md) · *ft*
+- [Germany to bolster army with upgrade of 143 Puma infantry fighting vehicles](4486c9f4-e801-4c61-82e4-ff959dd56f79.md) · *technology*
+- [The Lex Newsletter: Beijing’s dreams of a global investment bank get a wake-up call](c65084aa-fc48-40d3-a3d6-ead1cfbdc35d.md) · *markets* (lex)
+- [Morgan Stanley chief warns investment banking may not recover until next year](a78b6851-7ce8-4cd8-8431-7a04882ddca4.md) · *ft*
 - [Mega-banks in small states spell danger](76dd2968-9e03-4151-bad9-62624e9fc779.md) · *ft*
+- [Jaguar Land Rover pledges £15bn investment in electric vehicles](0b6d287d-8266-46fa-b82b-b63ea61da5b1.md) · *ft*
+- [Heineken: despite price rises, European consumers belly up to the bar](7509261c-fc5b-4a38-ba4f-e663cf9aead8.md) · *lex*
+- [Private Lives highlights the pain behind Noël Coward’s quips — review](0b43d276-36fe-480f-bfcc-401e60636f71.md) · *ft*
 - [What happens when quants go ‘Mad Men’](fae90751-ee81-4262-b8e9-7a9ee20e9fae.md) · *gillian-tett*
+- [Fisking Moulding’s fulmination](a8e26f86-c877-43f9-8dc1-02c9448af909.md) · *alphaville*
+- [All quiet on the Western Alliance front?](e64048bb-3f59-46fe-b82a-fe9cdb626f42.md) · *alphaville*
+- [Pension schemes to target BP’s Lund over backtrack on climate pledges](02fa7231-78c3-47d7-973c-8e9b936b91ee.md) · *markets*
+- [UniCredit/BPM: a tempting morsel for another day](d0ad5283-b68c-471a-8ab9-5f4ccee590d3.md) · *lex*
 - [Germany to ban new gas and oil heating from next year](fbb800a9-5c6e-4781-943b-a6235f4149c9.md) · *ft*
 - [Why GCHQ’s first female director matters](f0c310dd-c565-4c03-b8c6-02535875b581.md) · *ft*
+- [Threats to the dollar’s dominance are overblown](0ab31d6c-7b08-4af7-acee-c27d8496e909.md) · *markets* (ft-view)
+- [India to overtake China in the population race](15e01d29-c3a3-4eb3-b509-1845646da452.md) · *ft*
+- [EU gas usage falls 18% after price shock caused by Russian supply cuts](a4d4e1ce-5444-42c7-bda6-6fda77cc2fe7.md) · *markets*
+- [Fox/Dominion: wise bet on live programming suddenly looks less so](1140ff75-0356-4d96-be79-f8f649f76150.md) · *lex*
+- [Stubborn UK inflation rate is forecast to lose energy in months ahead](ea066246-98de-41c6-b1aa-0259744a6120.md) · *ft*
+- [Morgan Stanley: time to rethink that wealth manager premium](b063e3cc-51a8-4029-b182-ba041764ef11.md) · *lex*
 - [Deposit rebound at Western Alliance brightens US regional bank outlook](de93e78d-3d7e-44d9-8886-3bb0473945d4.md) · *ft*
+- [UK pension funds urge Hunt not to force them to invest in riskier assets](2b1a4e9f-f639-416f-92e8-4d69921813d1.md) · *markets*
+- [SNP treasurer ‘stepping back’ amid probe into party finances](be176f71-aa52-461d-a2a0-90b79352f605.md) · *ft*
+- [UK must cut chip imports from risky parts of world, review finds](fdad86bf-61aa-4567-b9a0-40fbe4f6baa3.md) · *technology*
 - [Rishi Sunak to decide whether to fire UK deputy prime minister Dominic Raab](ec89937f-334f-4c40-99df-db947196b4ab.md) · *ft*
+- [US Supreme Court leaves abortion pill ruling on hold](d20d1c88-c15d-44ab-af25-f32b8d094dc5.md) · *ft*
+- [EU prepares emergency curbs on grain imports from Ukraine](bfd41b2b-ac1b-45d7-b6b4-19da0c615f9d.md) · *ft*
+- [Sunak did not register details of some of wife’s company holdings](a93dcb4c-9f77-4406-bbf4-28b2daedd073.md) · *ft*
+- [Kevin McCarthy sets out Republican demands for averting debt ceiling crisis](5a60eab9-de78-47c4-a736-8ea52e391170.md) · *ft*
+- [FirstFT: Pressure on US regional banks eases](2101d5b6-d4dc-404a-93c5-d2b1af8df0e5.md) · *technology*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](08e0e128-c2b2-470f-abdd-14fc962105b5.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](24a6bf3e-0ba9-476b-812d-82ec5cae6bb9.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](28e2305d-0f69-4316-9c16-1b3826fade1d.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](32197283-9657-4768-bffc-95918f0a43e0.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](3350362f-cc93-4aa7-84b9-d9709457d976.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](3b45d2b1-7916-4ebd-8a79-92ba7d7d281f.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](4124d037-1b4f-478e-a514-2dd12f1afa21.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](5837d618-5888-41fa-a8fc-bfcca116724d.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](5c62fc46-b07e-4bcd-99a3-1f9d7236da54.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](5c786158-2276-4874-b41f-47ca38408869.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](5ee96287-dc85-4efe-8bb9-eaf2c45cdca9.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](5f4a5ba7-8557-4535-864e-6fd5a362c9a8.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](6131d921-3ad3-40ef-93a4-377fc7690062.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](73bab126-4bf3-4cd6-8015-a29979b63d7f.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](76b70e34-4153-4912-a0a2-bd6ab51934e0.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](7f2c2ee6-e066-410b-b2bf-4e2fafc10111.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](905e6a16-19af-46e9-8a5e-a757d1df9975.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](a2868c1a-c335-43aa-b3f5-e325b00f7ede.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](a6fc7e85-94ef-4572-95b9-de99192614eb.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](a792cb8a-761b-499f-a912-91c8dc8f64b4.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](a96a034b-6eb3-4993-9cc8-571bbe57797e.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](e7430323-2342-4b8d-a5ea-b91b24e4b0bd.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](f525aeff-af71-420e-9698-f8b1bae60eda.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](fc961d99-b4f8-4065-b4e7-1d5517c95b7b.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](fcb60f19-6f02-4311-8bba-b30851f193d3.md) · *ft*
 - [Letter: I never have a clue anyway](39649b8a-503a-4dad-a031-8b546a1f34d5.md) · *ft*
+- [Rishi Sunak belatedly declares interest in his wife's child care investments](4f058b4c-be50-4a18-a148-3e10901f889e.md) · *ft*
 - [An overdue reckoning for Macau’s casinos](36bf62a6-523d-492c-b734-e4b15145b140.md) · *ft*
+- [Letter: Germany’s ‘progressive’ approach to drug policy](7040d3da-1808-457c-b334-554846a1b36d.md) · *ft*
+- [Letter: For Syrians, Ukraine war is worst kind of déjà vu](17ddba7c-3db8-413a-9c01-f3c1cb0f2b00.md) · *ft*

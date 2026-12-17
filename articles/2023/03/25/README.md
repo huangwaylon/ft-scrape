@@ -1,6 +1,6 @@
 # 2023-03-25
 
-43 articles · [March 2023](../README.md)
+45 articles · [March 2023](../README.md)
 
 - [FT Crossword: Number 17,367](1fcf76ce-7c09-48cc-a531-cc78f704ee70.md) · *ft*
 - [FT Crossword: Polymath number 1223](092d7045-6eda-4350-8c30-52bb4ce9d526.md) · *ft*
@@ -45,3 +45,5 @@
 - [Outgoing UK National Lottery tech supplier in stand-off with new operator](9cfd7564-d4c2-4cac-898c-72ea72e9c338.md) · *technology*
 - [Rules for winding up big banks do not work, Swiss finance minister warns](2cfaaf47-101c-4695-92e5-b66b6abe777e.md) · *markets*
 - [Vladimir Putin plans to deploy tactical nuclear weapons in Belarus](32cdce4a-7f89-4c3a-a9b3-fa113d87bef3.md) · *ft*
+- [Iraq wins landmark case against Turkey over Kurdish oil exports](b4837b44-a646-4d91-8f86-45a51612dad3.md) · *markets*
+- [Israel’s defence minister calls for halt to judicial reforms](84bbac68-3f33-4e60-8bd5-cd0702b5b7ef.md) · *ft*

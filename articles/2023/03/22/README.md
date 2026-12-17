@@ -1,6 +1,6 @@
 # 2023-03-22
 
-139 articles · [March 2023](../README.md)
+146 articles · [March 2023](../README.md)
 
 - [Letter: France’s failure to reform pensions policy has a price](31f15278-1d69-49a9-94ba-3151586d8998.md) · *ft*
 - [Letter: Perhaps we must consider plans for second best world](be63bc1b-7d36-41b3-97ef-c926da63614f.md) · *ft*
@@ -106,11 +106,18 @@
 - [SEC goes after Justin Sun, Lindsay Lohan and Soulja Boy](fd4696b6-53d9-4156-a874-4ddb9b172d57.md) · *alphaville*
 - [FirstFT: TikTok takes to the Hill](94abab81-304a-497c-ab9b-fe0609b7c82f.md) · *ft*
 - [Infineon upbeat on next-gen power chips as broader market struggles](8f8f33ce-301f-4f53-b460-28e3e4cfb313.md) · *technology*
+- [Coinbase shares fall after SEC warning on potential legal action](46452032-4b4d-4639-ad5b-b0f761e5fc61.md) · *markets*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](03feab8b-37ee-427f-b893-1dbd8d8df762.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](05a67463-f585-4cdc-8791-f244c5f1cab1.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](0c8aba83-e4b8-46a4-a921-2e7a48ad833c.md) · *ft*
+- [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](1889b853-3282-4c9e-b9fe-073b40c25203.md) · *ft*
+- [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](18c951f8-3a97-42d0-a673-ecb335ab469b.md) · *ft*
+- [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](1cf1a7f3-3ed0-430a-a4c5-4e1b6d5409f4.md) · *ft*
+- [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](28ff8a56-76f5-4d4a-ac85-2c82fd877875.md) · *ft*
+- [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](2a2a58f2-bd25-4357-8e41-8c13421b671a.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](2d0dcc45-7dd4-4361-b995-a2c82add1e45.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](389c4607-100d-4567-835e-89ffb117d70d.md) · *ft*
+- [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](39ead71b-fb34-4ae7-b3ca-66939117b6c2.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](54d95e93-be35-48bc-a5a2-d0e835211cf2.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](5ed49f95-bdcb-41f1-a86a-756de0c256a6.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](608739d0-1990-4bd7-99f6-fd63e270036b.md) · *ft*

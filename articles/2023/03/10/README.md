@@ -1,6 +1,6 @@
 # 2023-03-10
 
-141 articles · [March 2023](../README.md)
+149 articles · [March 2023](../README.md)
 
 - [Letter: Road to eliminating car emissions is mapped out](4694234a-a4f6-475c-b01a-cff784768de3.md) · *ft*
 - [Letter: Kant would be at a loss to grasp postmodern Europe](6592c6de-c1b7-4876-90fb-83d47539cee3.md) · *martin-wolf*
@@ -8,6 +8,7 @@
 - [Greener getaways: a trip to Melbourne’s Dandenong Ranges](71423df6-67e9-4d6a-8aef-257b590d6ab8.md) · *ft*
 - [Letter: Rushing financial reform is a drag, not an accelerant](13a8f488-beac-4b6d-b85f-0a3d6b6eb652.md) · *ft*
 - [Letter: Musk’s delight and Tesla’s demand may be shortlived](99e15568-72af-4d80-a9c1-008b9fbb1dbe.md) · *ft*
+- [Letter: Don’t overlook role of retail investors in UK equities](cfcdf4a4-90f1-4683-8d6d-b7eebbad6f98.md) · *ft*
 - [MGM China leads casino operator recovery in Macau](c7e343bc-1778-46fd-b996-d79436f378c6.md) · *ft*
 - [Is this time different for Japanese government bonds?](5cf73a2b-57e9-4c21-a8e7-3804fb3e7485.md) · *markets*
 - [Londoners more likely to struggle with mortgages than rest of UK, says regulator](8a678073-0983-434f-844b-c0c4c4fdf1a8.md) · *ft*
@@ -28,8 +29,10 @@
 - [Ferguson has ‘no regrets’ over moving listing to New York](92948514-8f38-4480-aada-fd0627358d1f.md) · *markets* (equities)
 - [Can a pre-fab home be fabulous?](cefe4c22-fc5d-4ec8-8dbd-eca71fe041cf.md) · *ft*
 - [Diagnosing London’s listing miasma](6ce6575f-95c8-46da-91f0-9d265adae7b0.md) · *alphaville* (markets, equities)
+- [EU plans joint navy patrols to combat Russian spy ships](b7106ccb-f9dc-4366-a10e-a783ed5af430.md) · *markets*
 - [Boy or man, I’m into inflation-protected bonds](4674ada4-0781-48d0-8c87-56a80c4a53bf.md) · *markets*
 - [Investors nervously watch for impact of ECB shrinking its bond holdings](54b83f83-d7da-4f16-ac5b-5b6ed6db0779.md) · *markets*
+- [Inside the Deal — how Brexit got done](b63f25ae-c9e1-462b-ba19-944b6d6ce230.md) · *ft*
 - [Silicon Valley Bank rattles Wall Street](517030ab-f61c-467a-89d3-85d59e654fd5.md) · *ft*
 - [‘Cut stamp duty to boost UK stocks’, brokers urge](4f2bd267-db36-4c89-9fbf-5f13b2d7d3a0.md) · *markets* (equities)
 - [Rafael del Pino: the billionaire road builder taking his toll in Spain](be8269f4-4d6f-4fcb-ba7e-b48d15fcba2b.md) · *ft*
@@ -51,6 +54,7 @@
 - [Treasuries soar as investors trim bets on half-point Federal Reserve rate rise](82b70f3e-092f-449f-b32d-38b3dc66edaa.md) · *markets* (equities)
 - [Xi Jinping confirmed for unprecedented third term as China’s president](01663ba6-87a9-4fa6-a252-ee25308ba670.md) · *ft*
 - [Haruhiko Kuroda sticks to his guns in last Bank of Japan meeting after ‘bazooka’ decade](72fd0545-180a-4566-9adf-0aeec49aa57d.md) · *markets*
+- [Von der Leyen and Biden to talk green incentives and China’s threat](cd7879c9-1660-4aaa-9b00-b086fafb9402.md) · *ft*
 - [FTAV’s further reading](df50fc10-9000-48ed-8033-e576bcc9e6bb.md) · *alphaville*
 - [SVB is not a canary in the banking coal mine](7cf4eb45-78b7-4e6e-b134-1f0b082ba203.md) · *unhedged* (markets)
 - [Antonio Pappano conducts Puccini’s Turandot with blazing colour — album review](e4d56e57-77a7-43fc-b6bf-2b3c0d5d34d5.md) · *ft*
@@ -60,6 +64,7 @@
 - [FirstGroup raises full-year profit expectations as travel recovers](66fafdab-4e3a-4a94-8ee0-348574c43ee7.md) · *ft*
 - [Trieste – the comeback kid of Europe](e57bd4cd-5096-4206-90db-39ab12cc2973.md) · *ft*
 - [‘Not your older brother’s systemic risk repricing’](ba43bdb7-34e4-4dbd-a66d-24a8129fa4d4.md) · *alphaville*
+- [Expect to see more Alistair Darling-style measures in Jeremy Hunt’s Budget](b8bb600b-66b8-498a-8713-0becd8d6e29d.md) · *ft*
 - [Elif Batuman rethinks Russian literature](40858c37-9e07-422c-a38b-480a664dbfe2.md) · *gillian-tett*
 - [US and EU launch new talks on critical minerals trade in green tech race](257f7d0d-cf9d-472b-9c49-e9aafa7977de.md) · *ft*
 - [The Anniversary — coercion and power in a marriage hit by storm](ed0981ca-15d2-4e74-8461-b545b5c53925.md) · *ft*
@@ -93,6 +98,7 @@
 - [Vladimir Putin is much more broke than we think](419f05ec-2273-4b37-9232-f4f7dfdc890c.md) · *markets*
 - [UK loses £600mn a year by under-taxing private equity executives, says lawyer](c34170cf-60ab-40cd-bdbf-2247e8b018b1.md) · *markets*
 - [Saudi Arabia and Iran to restore diplomatic ties after seven-year rift](62bdd6d6-4fd0-4df6-9fcc-2be528ab7206.md) · *ft*
+- [Britain and the EU are making a deadly hash of tackling irregular migration](cbe88195-b06e-4768-b767-99ad3858a961.md) · *ft*
 - [TikTok and Meta moderators join forces in push for better working conditions](904f9bec-a3a0-4c45-a8d4-3b5d149ffd4c.md) · *technology*
 - [Why Europe is struggling to compete with the US on green subsidies](2bc8f6a2-99a1-437e-a382-72908448205d.md) · *ft*
 - [Silicon Valley Bank shut down by US banking regulators](6943e05b-6b0d-4f67-9a35-9664fb456504.md) · *markets* (equities)
@@ -108,6 +114,7 @@
 - [A new Chinese era: security and control](9dca05fb-cfe5-4f48-86f7-fb08b321e719.md) · *ft-view*
 - [UK clampdown on small boat crossings fails to deter Dunkirk’s refugees](59c8cffb-bb0d-45c8-bc6a-e6674eeafe2c.md) · *ft*
 - [Investors’ Chronicle: Greggs, Johnson Service Group, Hammerson](3fd3e7be-9131-4d94-bb1b-dd77bf68caa8.md) · *ft*
+- [Directors’ Deals: Lloyds chief sells £1.5mn tranche of shares](bd4684bc-e326-4e73-b0b5-e570719b872a.md) · *ft*
 - [US banks: funding pressure, yes. Liquidity crunch, no.](6fcbf33d-85b8-470d-b391-c06d59c190f1.md) · *lex*
 - [US jobs data clouds outlook for Federal Reserve](977cc52f-05c2-4280-b6a4-24344d93a40a.md) · *ft*
 - [UK supermarkets to fund audits on farms to prevent worker exploitation](4d5de1d2-1c0d-4c70-a3ca-3f9298bd77a9.md) · *ft*
@@ -143,3 +150,4 @@
 - [Help for R&D among chancellor’s Budget pledges](35aa0186-b0a7-49c5-b8c5-1e9669544b37.md) · *ft*
 - [‘Frustration and chaos’: EY fights to save Project Everest after US rebellion](5a084b56-6d1e-4982-b5f7-ab98161fad01.md) · *ft*
 - [Bank of England moves to put UK arm of Silicon Valley Bank into resolution](e74dfe88-b372-4b57-9d7d-1a26004983bd.md) · *ft*
+- [Top Fed official signals openness to reverting to half-point rate rise](c89c34fc-28d1-4993-a5a6-21d56af43dc8.md) · *ft*

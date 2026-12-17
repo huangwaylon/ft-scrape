@@ -1,6 +1,6 @@
 # 2023-03-31
 
-119 articles · [March 2023](../README.md)
+132 articles · [March 2023](../README.md)
 
 - [China’s YMTC set for chip comeback despite US export controls](9ad41255-dfa9-419f-9e30-0ab537ab54fd.md) · *technology*
 - [Tech leaders warn of profound risks of AI](c3bfd1d5-7923-45a7-947a-ad558e654d9d.md) · *ft*
@@ -19,6 +19,7 @@
 - [Why are Americans dying so young?](653bbb26-8a22-4db3-b43d-c34a0b774303.md) · *ft*
 - [FT Money’s guide to off-payroll tax rules](75d22339-6b03-4c41-9aa2-1e0b79de9480.md) · *ft*
 - [Bank capital: buffers suffer credibility deficit amid liquidity panics](d8158964-0abb-4b6f-b8ca-58ed4dd7a8b2.md) · *ft*
+- [India hunts for spyware that rivals controversial Pegasus system](7674d7b7-8b9b-4c15-9047-a6a495c6b9c9.md) · *technology*
 - [Lesley Manville anchors cosy whodunnit Magpie Murders on BBC1](2b7a18d8-5c66-435f-bde9-952242e1fe86.md) · *ft*
 - [Finland’s PM Sanna Marin faces reckoning at home](90e0fd67-a31d-4dbc-b3df-3e6528219d1b.md) · *ft*
 - [Flood of cash into US money market funds could add to banking strains](c16a62e3-5a6e-4b09-9bd1-72a7e4c787cb.md) · *markets*
@@ -28,6 +29,7 @@
 - [ETFs benefit as US advisers dump mutual funds](17ba2be2-f387-4274-ab36-7048b7733aee.md) · *markets*
 - [‘Dare to fight’: Xi Jinping unveils China’s new world order](0f0b558b-3ca8-4156-82c8-e1825539ee20.md) · *ft*
 - [Dealmaking at 10-year low in first quarter as bank crisis hits confidence](25f9e0b5-c31c-4db4-bf58-e95bb9a7d3c1.md) · *markets*
+- [David Craig: Our economic system is completely dependent on nature](66fa93fa-2766-4eff-8bba-d528fdcc410b.md) · *gillian-tett*
 - [Colm Kelleher: Irish financial crisis veteran orchestrating Credit Suisse takeover](5a7ea776-5981-4582-ba54-ed91f94661b0.md) · *ft*
 - [Indian tycoon Ambani takes on Disney in world’s richest cricket league](c3f5ec05-b313-46d8-af5a-5775182c65f9.md) · *ft*
 - [Oleksandr Gryban: Investing in Ukraine’s future](0686c132-3af4-49c7-8749-57a504ec9f72.md) · *ft*
@@ -40,6 +42,7 @@
 - [Banks fail, stocks shrug](aa7579d8-48ab-46e7-ba21-e1aaabf67a8d.md) · *unhedged* (markets, equities)
 - [UK house prices post steepest fall since 2009](2f290c38-cc46-4ced-931c-e3b5feb4efda.md) · *ft*
 - [My pick of the free DIY financial planning tools](dbf4abea-35b8-429c-9baa-d792ec133f74.md) · *ft*
+- [Chlöe: In Pieces album review — a magnificently sung but uneven debut](8b177683-a4c8-4149-a583-3d94899d689f.md) · *ft*
 - [Alternative supergroup Boygenius’s debut album The Record is a hazy affair](84ef54dd-04e9-4ee4-af82-c2333f6ee797.md) · *ft*
 - [China’s services activity expands at fastest rate in 12 years](6cc2d9ad-82d1-45d1-9e62-20c7312e8b2f.md) · *ft*
 - [H.4.1 & H.8 FTW](ed058143-952d-42c3-85c3-4b2a41a5fb7c.md) · *alphaville*
@@ -54,6 +57,7 @@
 - [Eurozone inflation falls sharply to 6.9% as energy costs recede](32d283b9-3d05-430b-b00f-3fec9fe00dc9.md) · *ft*
 - [Holidaymakers warned of disruption as Heathrow airport staff begin 10-day UK strike](9d4a6e58-f23d-48ac-9c5c-98293d2653e6.md) · *ft*
 - [A lamentation of investment bankers](2013d665-91ec-4e05-aa40-a21b909ae132.md) · *alphaville* (markets)
+- [Boris Johnson has become the equivalent of a dated ITV3 rerun](0c08f94d-548e-4eda-83d9-e55008762d50.md) · *ft*
 - [Collected Works — the Swedish bestseller has its English debut](41952ee2-ba3d-49d6-9795-988893b80eb3.md) · *ft*
 - [Man-Eating Typewriter — the seediness of sixties Soho](273a4acb-3a57-4a1d-b956-51f9c59852d8.md) · *ft*
 - [Am I rich enough for the Rolls-Royce of sofas?](c3c5a993-daac-4d18-852f-ffe7c07d4b0b.md) · *ft*
@@ -71,13 +75,16 @@
 - [Serhiy Prytula: ‘The defence minister said: “Try to buy a satellite.” I thought he was joking’](58ad6be1-b10b-44d2-884d-0f3f294b73fc.md) · *ft*
 - [GIC/Works Human: Japan’s reliance on floppy disks creates a need for cloud cover](ff590d30-9994-48c6-a75c-1839f29151af.md) · *markets* (lex, technology)
 - [Washington trains its sights on Binance](fff2460a-39dc-43cb-93ac-62d09e1e0e97.md) · *markets*
+- [FT Weekend Quiz solutions](1207e8c4-59cf-42f6-83bf-7bb1bbc9913d.md) · *ft*
 - [FT Weekend Quiz: arrector pili muscles, Tim Burton and ‘The Simpsons’](f884d32d-f71c-4555-bdc9-72fa7f1a52ea.md) · *ft*
 - [UK economy marginally expanded in final quarter of 2022, says ONS](1a889c5b-53a1-4d2e-bc10-644ffe9dae14.md) · *ft*
 - [Biden offers olive branch to allies in electric vehicle subsidy dispute](6b7fdca1-d2ab-41b4-aad1-73b87e2d4bbd.md) · *ft*
 - [Honey, I’ve misplaced our AK-47](cf8305bc-6500-447d-ad28-d6522997141a.md) · *ft*
+- [Cineworld lenders prepare to oust CEO in management shake-up](b2507c4b-fc61-426a-8f55-d68750fed2cf.md) · *ft*
 - [Humza Yousaf: New first minister vows to deliver independence for Scotland](d82d8846-0887-451a-8676-048fcf287e5b.md) · *ft*
 - [Sharing patient data is something to be celebrated, not feared](2af660ee-4a28-4e9d-b1c5-007951301846.md) · *technology*
 - [Italy temporarily bans ChatGPT over privacy concerns](3ce7ed9d-df95-4f5f-a3c7-ec8398ce9c50.md) · *technology*
+- [Capita hit by IT failure that left staff unable to access services](00f9591f-e07a-4339-ba3e-413818602515.md) · *ft*
 - [Mortgaged landlords face falling profits and refinancing hurdles](d7b15309-7b27-4649-9838-895c43be1bc8.md) · *ft*
 - [Investors charge into passives this Isa season](beb0ce22-0d44-4dbf-ab91-0f5d0e0b9c81.md) · *markets*
 - [We are living through a trillion-dollar rebalancing](4d519cc7-5959-4749-a892-dc8bd5cf1014.md) · *ft*
@@ -90,6 +97,7 @@
 - [How to recoup your gardening losses after a severe winter](4c4a7114-2d1c-4c4a-ba00-fb14e99bea13.md) · *ft*
 - [The Lex Newsletter: the banking crisis phase II](cdc991e2-79b2-422e-939e-f43cfa5882cc.md) · *lex*
 - [UniCredit shareholders back CEO Orcel’s pay package](6db56bbb-4dd6-4ffc-a201-e804a89bcaf2.md) · *ft*
+- [New John Lewis boss tells employees business must change ‘at pace’](0136dede-e950-4e52-b307-86a7a534f6c8.md) · *ft*
 - [Have the UK’s green plans hit a red light?](f1fac6eb-c509-4095-90fd-e0064f807559.md) · *ft*
 - [The wheels of justice turn for a former US president](a392b9b5-3542-4f87-be39-4093a9e797b2.md) · *ft-view*
 - [Investors’ Chronicle: AG Barr, JD Wetherspoon, Bellway](89877922-95f1-4bba-9875-d2a81e005b77.md) · *ft*
@@ -107,12 +115,16 @@
 - [Letter: It’s the finest feature of the German finance ministry](16e1ca47-e9db-47ff-8e03-43b0bc24a808.md) · *ft*
 - [Letter: Toblerone is just getting the Boddingtons treatment](b62a74ff-ae38-422b-b49b-05b56dd76710.md) · *ft*
 - [Letter: Bankers would do well to end the Peloton workout](8f341310-6229-446d-9743-fb4608425649.md) · *ft*
+- [Letter: Americans draw the wrong lesson from China’s success](6525d358-1ba0-4267-a7b1-681f5448a936.md) · *ft*
 - [Letter: Recalling Mendès France’s role in Fourth Republic](381bcbb2-76e1-4d61-b23a-60106d7029de.md) · *ft*
+- [Letter: Finland has good claim to be the paragon nation](e576d53f-e71d-4490-b8be-c24ff2b6834c.md) · *ft*
 - [Letter: Schools inspectorate’s job is to shape tomorrow’s economy](082b771b-8444-4d5c-9465-6fe2b910ab3b.md) · *ft*
 - [Graphcore says £900mn UK supercomputer should use its chips](9a82d54d-3b21-46b1-8bd0-7d767db33d96.md) · *technology*
 - [US regulator plays for high stakes with Binance lawsuit](8022f952-e1f6-47d8-a68b-3577c5420af3.md) · *markets*
 - [Britishvolt deal at risk of collapse over power supply contract](e848d2ef-bbf3-46b4-bc29-c46c8e620990.md) · *ft*
 - [EY bosses present united front after dispute over stalled break-up plan](caff833b-d9bb-4d04-bcf8-13684f4aaffa.md) · *ft*
+- [ThyssenKrupp revives sale of submarine and marine systems unit](d3b96ace-37ad-4b18-b3b4-be7b3b2f0dc6.md) · *ft*
+- [How far would you go in pursuit of happiness?](03383197-5725-4fc4-8609-c3028fed92f4.md) · *technology*
 - [Where did all the reactionaries go?](5ed324cd-8581-4fc0-900b-3d058d689148.md) · *ft*
 - [Pro-Trump protesters fail to show up in New York](90497df1-aa18-4c33-9266-70dcaa1244fd.md) · *ft*
 - [Everton FC says viability would be at risk from relegation](39ece5a5-ca2a-4395-9dbe-189d0b8bce5a.md) · *ft*
@@ -121,3 +133,4 @@
 - [UK businesses face ‘week of woe’ as corporation tax rise hits](2b7a81bc-0238-4c57-b2dd-b7c18780252c.md) · *ft*
 - [FT Crossword: Number 17,375](4d458869-cc9a-4c5e-bfec-bb209f0babc8.md) · *ft*
 - [FT Crossword: Number 17,374](3ea94839-e552-4eb0-b5c0-6a666211da70.md) · *ft*
+- [FT Crossword: Polymath number 1224](6b01c187-06b0-46e4-8416-cd00eb6f9c74.md) · *ft*

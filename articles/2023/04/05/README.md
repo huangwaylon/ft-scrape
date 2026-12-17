@@ -1,6 +1,6 @@
 # 2023-04-05
 
-112 articles · [April 2023](../README.md)
+159 articles · [April 2023](../README.md)
 
 - [Letter: Looking at wrong culprit for financial market woes](d7e51b36-956f-4a80-9f43-cf017418aade.md) · *ft*
 - [Letter: China memory-chip maker’s property play](f031c592-bc05-43f2-9d76-cd70801389d7.md) · *ft*
@@ -11,65 +11,102 @@
 - [Letter: How to take a long view on compound interest](129e9691-ada3-479a-99bd-d957ec65ae13.md) · *martin-wolf*
 - [Letter: Why Europe has an army of start-ups on the cusp of scalability](9e57f7e9-c733-4401-b65c-b9b48d6a4253.md) · *ft*
 - [Nearly 80% of UK employers pay men more than women](062e80a3-af13-4aef-9e11-942abc40f8dc.md) · *ft*
+- [I have a flexible role but the one I want isn’t — what next?](24934c47-2ee7-4362-be2d-25005d8abf09.md) · *ft*
+- [Wisconsin’s highest court shifts to the left in closely watched election](86be621f-4ecf-42ca-ba70-6fcf24be624f.md) · *ft*
 - [Japan braced for rise in ransomware attacks after data breach](4b2b17ff-cab9-4277-a885-712bb99e9213.md) · *technology*
+- [Can Alvin Bragg make his unprecedented case against Donald Trump stick ?](a8cbab14-da4d-4d5e-8b6f-947c94e1c8ab.md) · *ft*
 - [How to buy a dinosaur](fa09f465-878b-4630-b171-6c27062173c9.md) · *ft*
+- [Climate crisis: Who should pay to rebuild Pakistan?](7904140e-06b2-475c-b1af-ccfabd86742a.md) · *ft*
 - [Trump pleads not guilty](203d6a3c-fa23-4f63-85cd-25fa13cb0956.md) · *ft*
+- [Soutine Kossoff, Hastings Contemporary review — thrilling paintings burst into light](d72cda55-9e2b-426d-a6ee-3fbca6dcd8da.md) · *ft*
 - [Are venture capital funds about to lift off?](11ce4193-f489-42fe-aa45-d4b7cbbbad58.md) · *markets*
+- [Menswear makes a switch in silhouette and a return to smartness](b71a9df3-8c6c-4374-9e7c-54a4920292fb.md) · *ft*
 - [Feben is designing clothes for ‘weirdos’](2d60afcb-5b1e-4893-a64e-78c2b5d32df4.md) · *ft*
 - [Trump pleads not guilty](3bf89a6c-690f-4517-85d8-688f239634a8.md) · *ft*
 - [Norway’s long-term energy dilemma](73365144-e6bb-4bf7-90a7-d08d4ef64488.md) · *markets*
 - [Maison Elle: the fashion magazine opens a Paris hotel](a1d5296d-e948-4991-a06b-89e2424992a1.md) · *ft*
+- [The Art of Fashion: Fantastic Shapes](bb82544e-b8f2-4a25-935d-dd7d31ef4c2c.md) · *ft*
+- [Somali president says ‘defeat’ of al-Shabaab militants within sight](8dc5db3f-9f52-486a-b29f-741919e06875.md) · *ft*
 - [The long shadow of apartheid](57e2b4a9-0357-4281-834b-fb6e8dbda5b4.md) · *ft*
 - [Tsai Ing-wen’s US trip: the deepening political divide in Taiwan](b625d080-5d48-4374-b1d7-9d668530eb3a.md) · *ft*
+- [Heads roll at Credit Suisse’s final shareholder meeting](633431a2-9b40-4e4a-a772-f614016303b3.md) · *ft*
 - [We should learn from rival attempts to write pandemic history](18a643df-a1d8-41bb-acd0-46d2c768bd40.md) · *ft*
+- [Behind the seams at the museum](96297e0f-fcc2-48cd-889d-f2b4059795a3.md) · *ft*
 - [Countries wrangle over definition of ‘pandemic’ in race to agree treaty](cbfe34be-2b76-4bf5-82cd-396e8695569d.md) · *ft*
 - [EU stock trading plans risk hurting small investors, warns Euronext CEO](22c420c9-4104-4781-b4fc-acde52df799b.md) · *markets*
 - [Tim Wu: ‘The White House was exhilarating, exhausting and frustrating, all at the same time’](4314d750-d12e-445b-9743-c0d315796016.md) · *ft*
 - [Best seat in the house — an Amy Hwang cartoon](cc13a5ee-5835-45cd-93ab-cb9db6d0d038.md) · *ft*
+- [EU trade deal with South America delayed by row over environmental rules](94d2410b-c3c1-4e0b-ad50-6144b310c75f.md) · *ft*
+- [How can I recover stolen crypto assets?](a098f029-6c5a-48ce-b98a-50642f3c31ca.md) · *ft*
 - [The return of Haider Ackermann](40a97721-ae39-417f-870e-16264626043e.md) · *ft*
 - [Slice of life: where to find the best smørrebrød in Copenhagen](e1857681-6fce-4d88-bc64-f2d887bb813b.md) · *ft*
+- [‘Nothing off limits!’ — Paris show combs through the ages of hairstyles and grooming](6e64ab29-3468-4f75-9f04-f88fda0171b0.md) · *ft*
 - [Season preview](d4d61d43-5018-41d5-9119-f8202d0d3bb0.md) · *ft*
+- [Pension shift will change the UK financial landscape](b68e6341-ebdf-41a8-9c16-22c614389383.md) · *markets*
 - [Heart and soles: the rising stars of shoemaking](a9126d33-9e3e-4d7b-968d-565c3c2d8508.md) · *ft*
 - [Monster Chetwynd: ‘I enjoy the mischief’](5faf349a-9b3e-4d74-9173-ec6ebbca8011.md) · *ft*
+- [Debt, graft and mismanagement: Greek train crash was ‘waiting to happen’](ec90bce4-59a5-4b32-86b7-55c63a32a357.md) · *ft*
+- [Ari Emanuel: the tenacious super agent disrupting Hollywood](32f6a6cc-57b3-4183-9a8c-9ec6912388c6.md) · *ft*
 - [Climate crisis: Who should pay to rebuild Pakistan?](e823b34e-1e2b-4ff9-84a3-239d79d88a0f.md) · *ft*
 - [From Florida to New York and back: a surreal two days in Trump world](650b1625-8b2e-451d-90c1-0e22a5ccce8a.md) · *ft*
 - [Vanguard plans exit from China joint venture](5d7af5c7-f7f6-40f3-b024-d41c56a7436d.md) · *markets*
+- [Why a fight among EU states is undermining Europe’s cyber defences](99cfaf01-acaa-426f-8c74-bc88fc8a4cac.md) · *technology*
 - [A slowly slowing economy](aa5cbc59-9bc2-44da-961f-8807464ed1a5.md) · *unhedged* (markets, equities)
+- [FTAV’s further reading](f0464045-d7d2-496f-8169-9e1a8bd82afe.md) · *alphaville*
 - [European AI start-ups race to improve chatbots’ language skills](563256d4-67b2-465e-b219-52d0f91684ef.md) · *technology*
+- [Xi Jinping to face European pressure over support for Russia in Ukraine war](7e1d2926-7047-4033-a4d3-3ca0469fb53f.md) · *ft*
 - [Microsoft and Amazon face UK probe on cloud computing](7bfba838-fbbd-4be7-bd95-67ea1440bb4f.md) · *technology*
 - [First European defence ETF launches in the face of controversy](03ec7a90-f462-470b-a460-2efdce7c0e4e.md) · *markets* (equities)
 - [US Treasury yields sink to seven-month low on weak data](4fa278bb-35e1-4bb5-aa8d-a10c2677a2ea.md) · *markets* (equities)
+- [Local elections: How will Liberal Democrats and independents make their mark?](9cc43c98-d71f-4c4a-9b3d-3e08585b6026.md) · *ft*
 - [Japanese group to buy Franco Manca owner in £100mn cash deal](4335e5d9-297e-488e-ba68-596615799c4a.md) · *ft*
 - [Israeli police clash with worshippers at Jerusalem’s al-Aqsa mosque](f753e609-b115-45dd-971e-2317db7fe415.md) · *ft*
+- [UBS shareholders line up to question Credit Suisse deal at AGM](74313a98-6a71-4410-b6b9-69622d25b314.md) · *ft*
 - [Rack of lamb with new garlic and new potatoes — a Honey & Co recipe](1e2d406f-d8de-412a-848b-80900efb0566.md) · *ft*
 - [The number of non-active young people is a global problem](23f486e8-fa19-483b-8305-b4c4c6014354.md) · *ft*
+- [The Wealth of Greedflations](e1c6b39d-00ca-4976-bf10-0034727f9272.md) · *alphaville*
 - [It’s time to end Dickens’s dominance of the small screen](eb88e63d-8f51-4d18-a871-b5227e2419ff.md) · *ft*
 - [Deutschland 83 creator Anna Winger on why refugee stories matter](43aeb01f-bb38-4ae0-9d7e-fbb47f381c36.md) · *ft*
 - [Inside the fossil fuel stand-off that’s ensnared global banks](0444b0b4-4648-4b88-bcbc-f02820f89f8f.md) · *markets*
+- [Titanic NFTs are the latest token of Belfast’s difficult history](9cd19e1f-967b-4f5a-822c-5e29debc40e7.md) · *markets*
 - [Dutch court blocks flight cutback at Schiphol airport](8b488f14-1a8a-47ff-9ebf-608ed997e7d9.md) · *ft*
 - [Mexico hails ‘new nationalisation’ as Iberdrola sells $6bn of power assets and pivots to US](c239c211-a327-4eb7-bedf-95ce81c2bd96.md) · *ft*
 - [China banks: state purges of bankers signal weaker profits ahead](d12c3952-77e8-4c17-a9e2-f5f8d3ca61b2.md) · *lex*
+- [The Lex Newsletter: storage is bright spot for dire commercial property](980ec075-38b4-4ca6-aecd-170ff3321cf9.md) · *lex*
 - [The US media are still Trump’s unwitting allies](47125814-436d-474e-bdc7-37cf419ddcb9.md) · *ft*
 - [Elton John’s long goodbye reaches London’s O2 Arena — all killer, no filler](28138b3a-22f5-4ee5-ae34-ac7b01bc089f.md) · *ft*
+- [US regulator’s $91bn bond book casts shadow over mortgage market](74391e57-fe53-40d4-b8cc-5bbe6012b2d6.md) · *markets*
 - [Keir Starmer’s values are still a work in progress](76d40691-87ae-4a00-8849-3277234b8e55.md) · *ft*
 - [WTO warns surge in borrowing costs set to hit exports](f77e298d-f009-42c0-8086-3a4d92fbf366.md) · *ft*
 - [New Bayer chief says all options on table after investors push for break-up](47b62eec-c87f-47de-9243-de7470a98358.md) · *ft*
+- [DWS Xtrackers stages largest ETF launch in history](7a89872f-554c-44fb-8fd1-83756c1b726b.md) · *markets* (equities)
 - [Chubb’s Evan Greenberg urges US to ‘tone down’ Taiwan rhetoric](a31dae29-67a0-401b-8682-8174e29ea212.md) · *ft*
 - [Venture capital funding in start-ups halves as tech downturn bites](47747e24-01a4-431f-8ab6-da5fae62e480.md) · *markets* (technology)
 - [South Africa backtracks on Eskom state of disaster](57b519cd-46ce-4cb7-90b7-d2b4093ae7b2.md) · *ft*
+- [‘Friendshoring’ is a risk to growth and financial stability, warns IMF](b2f66486-80e5-425e-86e7-fe432da8aeec.md) · *ft*
+- [TotalEnergies strikes deal with Iraq to revive $27bn energy projects](67e14e79-973c-42ac-af2d-b0b4698f60ea.md) · *markets*
 - [Chamath Palihapitiya questions ‘purpose of leverage’ after stock collapse](859214f3-58a1-4a0e-b1d7-e14a1f4b0144.md) · *technology*
+- [Ofgem needs wider powers to deliver net zero target, UK adviser warns](85c5f736-02ed-49b4-b567-f4efb6c600cc.md) · *ft*
+- [European Central Bank official warns of ‘gaps’ in forthcoming crypto rules](78ebd5f9-dbb1-4dc6-84a8-1f8347bec535.md) · *markets*
 - [CBI shunned by UK government as it probes sexual misconduct claims](678df5b9-291d-4679-be86-665f5748acee.md) · *ft*
 - [How To Fight A War — power plays and military might](07257ef0-4924-4565-9929-fbb181ed2e41.md) · *ft*
+- [The dovish case for the BoJ to abolish yield curve control](6f9f03d8-9c16-4465-b87b-8ff38d646154.md) · *ft*
 - [Sodexo: Bellon’s spin-off brings discipline to French catering caper](116d328b-a4af-4595-959e-55e9262e47ce.md) · *lex*
 - [Co-op warns profits likely to fall this year](2d4b873a-f2ce-48cc-9f55-b3fd7374fb31.md) · *ft*
 - [Why moderate Republicans still won’t confront the Trump bandwagon](bb59d522-f4da-4b2e-bafd-7c45ce346f51.md) · *gillian-tett*
+- [Hot property: five homes for sale in the Dordogne, France](4399d92c-8b87-4741-8f2b-7f133da4a6e1.md) · *ft*
+- [Dover sets out emergency steps to avoid more post-Brexit travel chaos](de2f35b5-991d-4f94-97cb-5796766887e2.md) · *ft*
 - [Pirelli/Sinochem: pressure tactics could blow up on Meloni](2a6094f3-b9a8-4fd1-8d0a-bae088b5b282.md) · *lex*
 - [Oleg Deripaska sees off legal challenge over share dispute](51e03b74-e446-4662-bc71-3e7554a4247a.md) · *ft*
+- [Why fair pay matters more than high pay](a9e90987-fb3b-4d57-9f42-de6f9c5a630c.md) · *ft*
 - [Quid’s in](bac99024-566e-4025-a818-5076c72de0e7.md) · *alphaville* (markets)
+- [Families in UK contaminated blood scandal should be compensated, says judge](cec8cd5e-0af6-43ac-9fa2-6c89d4e4f509.md) · *ft*
+- [‘No doubt’ WSJ reporter is wrongfully detained by Russia, US says](cb883b23-2c14-4f32-bdbf-78bac294c22d.md) · *ft*
 - [Zara owner Inditex obtains approval to sell Russia business](11b7edb5-8d3e-4d82-9249-cd15a80b56bc.md) · *ft*
 - [Poland pledges more fighter jets to Ukraine](daa8b938-0844-4b3f-b4ef-955c3c73d869.md) · *technology*
 - [Taiwan’s president Tsai Ing-wen warns democracy is ‘under threat’ after US talks](f44648a9-fa7e-4fe0-b56f-245fdf5a23fe.md) · *ft*
 - [Swiss government cuts bonuses for 1,000 senior Credit Suisse bankers](40eeb469-53b3-474d-b89f-432f725faf8b.md) · *ft*
+- [Geopolitical tensions threaten outlook for global economy](cb7e919a-f035-4e41-ad4a-6f066a497135.md) · *martin-wolf*
 - [The pain and SOFRing are almost over](5372ea07-5fb8-4ec3-b3bd-28f6139d3b3a.md) · *alphaville* (markets)
 - [Kirkland & Ellis defies dealmaking slump as revenues reach $6.5bn](f8c977b7-42b1-45d5-8682-26afd735947c.md) · *ft*
 - [FedEx: beware the blunt instrument of cost cuts](9f3501c4-d0e7-4c3e-ae1e-f1b26d079eb6.md) · *lex*
@@ -80,6 +117,7 @@
 - [UK government publishes plans for post-Brexit border checks](c31642e9-3b75-48f9-be47-3a930928e9f2.md) · *ft*
 - [Savvy Games buys Scopely for $4.9bn](1f468aa0-41a9-4955-bd9d-906c10022fad.md) · *technology*
 - [FirstFT: Hedge funds cash in on banking chaos](6b77bdb3-49dd-4a35-83f1-689647e52aca.md) · *martin-wolf* (gillian-tett)
+- [Uniqlo owner joins clothiers exiting Myanmar](c4c10380-87c6-4bcc-b6ca-87640be3912f.md) · *ft*
 - [BlackRock to manage $114bn of asset disposals after US bank failures](0db00ba2-6603-4d09-b736-60a0307bc75b.md) · *markets*
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](01931f0e-4871-4158-8ce8-fa4684f09517.md) · *ft*
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](0dce7fee-e0de-495a-8b5b-8d47c23a31c7.md) · *ft*
@@ -96,16 +134,23 @@
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](3acb2a0c-cd0d-453f-98aa-3935c46f3686.md) · *ft*
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](4d3b79f8-5b61-461a-8d1b-b521dbddad32.md) · *ft*
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](548fa561-6ea6-43ac-b688-ff0e96154a0d.md) · *ft*
+- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](7029011d-b26e-4a2c-8f99-70d6f784647b.md) · *ft*
+- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](89710fb4-afe4-47b3-b6db-54d043234f86.md) · *ft*
+- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](a2691c81-4096-49b6-b250-904d7eb0f411.md) · *ft*
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](a531cf56-9259-419d-a2be-86f0247009e7.md) · *ft*
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](a89f2d08-f213-4498-a232-eb396f238fd0.md) · *ft*
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](b2766fad-6f0e-44e7-a8b2-3c7d17c0400d.md) · *ft*
+- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](b55279d8-3cb1-487a-9aa6-c6fb4f69da96.md) · *ft*
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](c61b0805-add6-48f6-aaf8-2e461baf7fb6.md) · *ft*
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](c97888f2-1f02-4483-8461-b9f96eaa6781.md) · *ft*
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](d1202908-45bf-4c28-beba-454fe4badeb4.md) · *ft*
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](d21f8f74-3fb6-4dd8-b0e0-d0f865569b04.md) · *ft*
+- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](d35a9406-3fd1-4e4c-a66d-babd34810fe6.md) · *ft*
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](d74ff206-d58f-471c-a4cc-c09a8683ee2e.md) · *ft*
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](e8cf0a61-66b8-4a86-b0cb-03d31e77e207.md) · *ft*
+- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](e915b3ee-6278-46bf-8454-a70497ce5e0f.md) · *ft*
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](fce5a2fd-21bb-480c-9051-1a0166a04668.md) · *ft*
+- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](fd8dffb2-df20-45fc-b685-c49ef583a27c.md) · *ft*
 - [Letter: African urban planning could avoid west’s mistakes](25696049-fd91-4526-8a24-5234f1cef39b.md) · *ft*
 - [FT Crossword: Number 17,379](919497ab-99dd-4de3-af42-20fc5d71f1a4.md) · *ft*
 - [James Norton in A Little Life: harrowing performance in a troubling drama — review](f066305f-73d9-4bd2-8828-58ef800e4624.md) · *ft*
@@ -113,4 +158,6 @@
 - [UK to launch mobile phone-based national emergency alert network](3f456b4e-8c31-494a-b1ae-c58ebced5778.md) · *technology*
 - [UK passport delays hit ‘unacceptable level’ in 2022, says report](d65ee653-a75b-4946-8779-d6bca0d36ea9.md) · *ft*
 - [UK health chiefs warn 4-day junior doctors’ strike risks patient safety](2825a0bb-3915-4167-a673-2b53dcb152de.md) · *ft*
+- [Letter: Trophy hunting — the conservationist’s defence](79e4ce4a-3da2-4934-b059-8a734bae0a3d.md) · *ft*
+- [Scott Benton loses Tory whip after video of lobbying meeting published](7c3e54e4-0b3f-42c8-967f-3eb3f72e1acb.md) · *ft*
 - [Saudi Arabia cuts oil production](6ca60be7-7271-42e9-9c32-8adbab47abe9.md) · *ft*

@@ -1,22 +1,116 @@
 # 2023-04-17
 
-18 articles · [April 2023](../README.md)
+112 articles · [April 2023](../README.md)
 
+- [China starts ‘surgical’ retaliation against foreign companies after US-led tech blockade](fc2038d2-3e25-4a3f-b8ca-0ceb5532a1f3.md) · *ft*
+- [Letter: Memo to IMF: you need to get out more](8bf612ac-dd7a-47b0-9ba4-3d992e2d5ebe.md) · *gillian-tett*
+- [Letter: CBI probably has one last chance to put things right](1837baa5-c973-4b6d-b91f-1e90fdfbbdc9.md) · *ft*
 - [Tech skills shortfall frustrates start-ups looking to hire](20d7183b-b7d9-466d-b95d-aea6258fa143.md) · *technology*
+- [How to say sorry like you don’t mean it](d98a3f91-f1b2-44c9-9ae4-6b6fe5c9ca66.md) · *ft*
+- [Letter: Oxbridge won’t prepare you for North-South divide](20364b67-fa18-47b5-b4e2-bb36e5ce2cb6.md) · *ft*
+- [Letter: Italy’s demographic crisis is even worse than statistics suggest](a3ac394b-56c3-4be2-9517-fdfb5a942374.md) · *ft*
+- [Politics class: New election laws will be a defining test of Rishi Sunak’s integrity](b674a108-f169-4ca8-b1ea-fd55da88ae1e.md) · *ft*
+- [Analysts pore over Ueda’s words for clues on Japanese bond policy](460134f0-ac66-4fa2-9e86-32e6edf5fd7f.md) · *markets*
+- [Deposit insurance is key to the confidence trick of banking](d02957dc-1d78-4da1-8a9b-acec91ab2de5.md) · *markets*
 - [The dangers of asset managers when it comes to long-term infrastructure](0cbd8878-1de1-4f73-8e87-73e1dafad1f2.md) · *markets*
+- [Global regulators consider wider net to catch smaller US banks](eda3dc55-b350-483d-a52f-e509b4256b6f.md) · *markets*
+- [‘All-to-all’ trading offers fix for illiquid Treasuries market](7d478dc0-a0f4-4f77-8f5a-8a8b3853306a.md) · *markets*
+- [Ikea cuts ties with security services supplier over labour policy breach](24fccf4d-6ae6-4cd0-bc0a-19221489f836.md) · *ft*
 - [Sticking with the US market pays off for Deutsche Telekom](1257dea7-d440-4411-9326-716c416ec23a.md) · *ft*
+- [Motorbikes so good even Aquaman wants to ride them](e546641c-0123-4490-8868-75ee94777b0b.md) · *ft*
+- [‘Transformational change’: Biden’s industrial policy begins to bear fruit](b6cd46de-52d6-4641-860b-5f2c1b0c5622.md) · *technology*
+- [‘Anxious and frustrated’ Lula takes swerve to the left in Brazil](0677988f-a583-46d7-9aef-d09ca4d49a33.md) · *ft*
+- [New standards keep the greenwash off green bonds](e8d0976e-e67e-46bb-89d3-9ae7efe99ec8.md) · *markets*
+- [Turkey’s voters lose faith in Erdoğan](b8d49d5a-75b9-4267-86f1-4c8702333f51.md) · *ft*
+- [The UK’s financial watchdogs: 10 years on the political tightrope](6cf198d9-c9a9-4ad6-b92b-a01626eadd6f.md) · *markets*
 - [Turkey’s voters lose faith in Erdogan](1861711e-f354-4850-bd9d-eb579833cf96.md) · *technology*
+- [European parliament set to sign off on new migration package this week](ff650fce-bad3-4ca4-9ed7-382fa2d7aa5a.md) · *ft*
+- [RIP midweek golf o’clock](a8f68f0e-d95c-40da-a1ce-b22997379fc8.md) · *alphaville*
+- [Asset Management: Cracks in European commercial real estate](3872cbb7-8687-482e-a3ea-efbbd1899a4e.md) · *markets*
+- [Margins will fall, but to where?](9cf3d8d5-6ae9-4909-8896-36997e146023.md) · *unhedged* (markets)
+- [Elon Musk’s SpaceX calls off first attempt at Starship launch](3275d26f-0c9d-4c25-b398-f9fb8a358665.md) · *ft*
+- [Chinese property prices rise ahead of first-quarter GDP release](1af5c360-223b-409e-ac70-af287cfc389c.md) · *ft*
+- [House museums # 12: architect Victor Horta](4f42711d-5116-4627-ae00-9271cbb91409.md) · *ft*
+- [Judge delays Fox defamation case by a day](3f339513-e56d-4f7a-aa5c-8051380cabaf.md) · *ft*
+- [The new climate threat from interest rates](06d1b6d1-8330-46ea-9aa5-f86f4292733b.md) · *markets* (gillian-tett)
+- [Rumours of China’s economic demise may be greatly exaggerated](c015c496-e734-465f-8335-f77895da3282.md) · *alphaville*
+- [THG receives takeover bid from Apollo](95a44c6b-a2a9-4b34-a404-ba92280f21d3.md) · *markets*
 - [Chess: Nepo leads 4-3 in world title series as Ding freezes in time pressure](493d30d8-aa14-45bc-abfb-4f34fe153c32.md) · *ft*
+- [Swiss-owned company’s Russian gold trades expose gap in western sanctions](6d51fd1e-07b4-4aa6-95b0-e1634816bf3d.md) · *markets*
+- [Putin critic jailed for 25 years by Russia court for ‘treason’](0a190259-193c-4ddd-9423-a4180000860d.md) · *ft*
+- [Depositors pull nearly $60bn from three US banks as Apple raises pressure](7bebe3d8-0b6f-417a-b531-6690c0f834b3.md) · *ft*
+- [The Dean of Shandong — a westerner’s defence of China’s political system](a2a8c734-49b4-4f23-b6bd-6b7f73fae250.md) · *ft*
 - [The shadow banking crisis of 1772](fdbdb9c1-3b0c-4f56-add7-bc4a7dc043fc.md) · *alphaville*
+- [Education leaders accuse Rishi Sunak of failure to deliver on maths pledge](23d3c51a-2035-4812-b2b8-16e6d2ff60ee.md) · *ft*
+- [Five stars for La Scala’s Lucia di Lammermoor — star cast leaves audience delirious](c1215141-9012-460e-8f88-c2570728c258.md) · *ft*
+- [A Streetcar Named Desire, Scottish Ballet review — grace and menace in the Deep South](34baf4bd-6aa2-4609-9913-09b28f3ecbe1.md) · *ft*
+- [Is Wiltons’ new coronation menu fit for a king?](8b069114-d626-4f04-890b-85ad633dc06f.md) · *ft*
+- [Lithium: spot market prices reflect China’s slowing electric vehicle sales](1543c18f-6ec7-496f-b647-46f932f5adae.md) · *markets* (lex)
+- [Changes to UK financial regulation will not weaken it, but make it more effective](1a0057a8-88e5-41a3-8dfd-af2d06721fc9.md) · *markets*
+- [We cannot ‘unsee’ race, but we can look at it in context](626d65c1-26e7-444b-917e-4b2e34be2296.md) · *ft*
+- [How geckos can help us save the planet](86c5a63f-63fc-440e-a1aa-3c305fd20af9.md) · *ft*
+- [Wood Group: weary shareholders should reap their reward](a5547bc7-606c-4578-aea2-320b08e5c236.md) · *lex*
+- [Great bits of tech for the WFH set](56886ba7-8acf-471b-b392-afd9f61ba0f6.md) · *technology*
+- [Competition authorities need to move fast and break up AI](638b5be7-fab7-4fe6-a0cf-7dabefcdd722.md) · *technology*
+- [Apple and Goldman Sachs offer US savings account with 4.15% annual interest](bf566eee-9795-4bbb-9494-d55e529316b4.md) · *technology*
+- [BIS chief urges officials to stop chasing quick fixes for growth](5ab30a06-d611-4e83-bbae-fb2bdf31375c.md) · *ft*
+- [A short history of THG bid approaches](636e9ef2-0545-4ff2-b0a3-bb6596f824eb.md) · *alphaville*
+- [Kevin McCarthy seeks upper hand on debt ceiling talks with NYSE speech](208fbd7e-b601-42fe-9386-4f6618c22e58.md) · *ft*
+- [THG/Apollo: online retailer’s value in the eye of the beholder](9a851727-bc35-4a16-af61-c18ce0af7529.md) · *markets* (lex)
+- [Insurance brokers’ association quits CBI over misconduct allegations](15cc4b7c-a702-4449-a616-d0c6db8c779a.md) · *ft*
+- [Mood turns dark with new bank figures](8d58ef9a-d361-4cf5-94fe-a0097c510108.md) · *martin-wolf*
+- [EY to cut 3,000 jobs in US to eliminate ‘overcapacity’](adb490f1-4d69-4914-a358-d5b2ff21e393.md) · *ft*
+- [Merck/Prometheus: Big Pharma must swallow bigger premiums](c83abf92-c06f-46c4-90cb-03a2ea3434a4.md) · *lex*
+- [Business School Insider: analysing the trends in management teaching](4238d2e6-90ef-4d8e-8464-feb474eb619b.md) · *ft*
+- [City Bulletin: a headstart to the working day](8e7293a1-2bee-4358-a377-d47b1ae7408b.md) · *ft*
+- [Charles Schwab: counting the cost of riding out a deposit flight](1ad5c01f-0a61-42cb-b2ca-94ea6a1c18fd.md) · *lex*
+- [ISS urges Barclays shareholders to question board over Staley support](9a5c8b38-3cd8-4381-94f8-c8b6ace9a79f.md) · *ft*
+- [Key players in Northern Ireland peace deal urge DUP to end Stormont boycott](9a12e3ef-8901-42d8-a0b8-ba7f422c2212.md) · *ft*
+- [Slovakia ignores EU warning and bans grain imports from Ukraine](1d96f734-bcda-4d7d-a232-181b3ecd2ab7.md) · *ft*
+- [Christine Lagarde says US-China rift to push inflation higher](c8a06555-d18d-4416-b729-177e392b9a23.md) · *markets*
+- [Sunak pins hopes on union splits to secure NHS pay deal](029eaef0-ab73-4cb8-92cd-4aea10f40171.md) · *ft*
+- [Emmanuel Macron tries to switch focus from pension reform with primetime speech](22174323-58a5-4356-8fa2-66cb60fba0a8.md) · *ft*
+- [Night School, Class 1: Green energy’s big year](6c94175d-2c28-4489-b258-246663f76a9e.md) · *ft*
+- [FirstFT: China’s economy beats forecasts to grow 4.5% in first quarter](6ac33f6e-e88d-4b4e-a505-bbe425f4f78e.md) · *ft*
 - [India’s ‘unknown’ biggest airline pushes for global expansion](20b2cf95-acc7-468b-a8ad-0fdc59a24290.md) · *ft*
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](058943c2-c16e-4ddd-9473-bc700fd8d7c8.md) · *ft*
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](0ae5af48-2188-41d6-bec0-d0240393695e.md) · *ft*
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](145a8ef9-8f75-48f5-b5f6-cf341ff47b1d.md) · *ft*
+- [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](1a1b58f1-57ea-4081-95c3-fb2c5849ac00.md) · *ft*
+- [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](258fb12e-ec9a-48c9-bb5f-16a2ecdc5e5c.md) · *ft*
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](267ebd97-3da7-48cc-aa33-a6dd35864954.md) · *ft*
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](29689c54-61e2-4dde-bc9c-6473f2a01ab7.md) · *ft*
+- [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](2bd143c7-f7b5-4852-9aef-b278fcbab613.md) · *ft*
+- [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](2eb17891-ffe5-40f2-a0df-145cbeba567d.md) · *ft*
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](400c0765-da2e-4efc-9a0e-9162b072a9f9.md) · *ft*
+- [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](41c749dd-a8e6-4954-aa6b-a3f87da96cd2.md) · *ft*
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](42d117b9-43e4-43d2-a570-ee7c6d3dc109.md) · *ft*
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](546d545f-6a70-4d39-982f-8d9965e4cfe0.md) · *ft*
+- [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](67f57deb-3823-4573-8e75-001539fcf93d.md) · *ft*
+- [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](6911b5af-2d66-4d49-886f-4e99f387232e.md) · *ft*
+- [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](6b1b6da2-c1dc-470a-84ef-2a80cb13f5bc.md) · *ft*
+- [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](6b76b9ee-acd9-4e44-9142-315983f706cd.md) · *ft*
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](6f618e8e-1de3-4828-a994-41893d7708c7.md) · *ft*
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](7417aa7b-5716-4702-b120-62fbec20c794.md) · *ft*
+- [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](7616865f-2adc-4253-af31-2129fd944979.md) · *ft*
+- [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](83736bf8-64d8-48f4-b134-fd8a78eb81ba.md) · *ft*
+- [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](8e0d5d55-2fd3-4ad3-9289-78998a821e64.md) · *ft*
+- [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](9e45fa8d-bcf0-4c68-9e7f-dc0b23b14a91.md) · *ft*
+- [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](b4d11e2a-5253-4005-b47b-27837bbab9aa.md) · *ft*
+- [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](c044dd29-467c-44df-8154-e890cdec808e.md) · *ft*
+- [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](c2df1aea-c027-4b67-bf4d-8b0e7a7b352d.md) · *ft*
+- [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](c6ee2a77-00cb-45ef-9f18-871d921c5c24.md) · *ft*
+- [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](c8361314-5e1f-44e6-a7aa-6ebf814d306b.md) · *ft*
+- [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](e7ece635-13cd-46b1-8990-a660bfa04602.md) · *ft*
+- [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](f3e34c8b-0ce0-420e-8d89-37cbda27e742.md) · *ft*
+- [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](fa11a6a3-a2e0-4bd1-9f43-efdfb84526f0.md) · *ft*
 - [Correction: Treaty of Rome](06acad1a-f88a-4a0c-98f5-3348f67f5ae6.md) · *ft*
+- [Letter: Democracies struggle to confront today’s polycrisis](0f69f6aa-6cb5-4b7d-88f6-aa2316425772.md) · *ft*
+- [FT Crossword: Number 17,390](202b971a-0aad-4e13-b588-e8e492914b9d.md) · *ft*
+- [Ministers urged to lay out plan to decarbonise UK road haulage sector](4ccdd928-3b0f-4831-957b-eda79ee13985.md) · *ft*
+- [Letter: Why executives are often in denial about succession](28452013-9e47-408b-94bf-ee873e888872.md) · *ft*
+- [UK workers exposed to risks of AI revolution, warns TUC](bf0cfddd-d633-4428-87d5-4cb861d56690.md) · *technology*
+- [Letter: Starmer should remember leftists win elections too](b714db7e-d839-480f-acac-426876117533.md) · *ft*
+- [Letter: Revanchist China fuels Indo-Pacific rearming](47c3cf42-430d-4246-b413-53d9d48975ac.md) · *ft*
+- [Discord: subscription revenue sets group chat app apart](3593216b-d783-4d61-bf49-529a6e0f6fd1.md) · *lex* (technology)
+- [Sunak announces review of maths teaching](04ab04b0-54f9-4c6b-bfd7-c73d51aa05d6.md) · *ft*

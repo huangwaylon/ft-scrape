@@ -1,29 +1,126 @@
 # 2023-04-13
 
-25 articles · [April 2023](../README.md)
+122 articles · [April 2023](../README.md)
 
+- [Hydrogen and heat pump info wars risk reinforcing status quo](b9706a0c-46cb-41b0-8b6b-cb4361b74a9d.md) · *markets*
+- [St James’s Place poaches LGIM fund head as chief investment officer](f098c212-cc1c-4636-bcf7-6f564457ad98.md) · *markets*
+- [From cycle-powered lights to recycled sets: how theatre is going green](092d930e-2fd3-4041-984a-f103c78902e3.md) · *ft*
+- [How antitrust fears clouded the largest buyout of 2023](812ff3fe-2410-41f9-a434-686bd13c4289.md) · *ft*
+- [Germany torn over energy policy as nuclear plants shut down](24247417-2a69-47ab-bab3-b81befad8335.md) · *ft*
+- [Early Yayoi Kusama works come out of Dutch collection](480d0f6d-70a2-44e6-8c8a-822d57fc3277.md) · *ft*
+- [EY UK warned to expect staff exits and cost cuts after failure of split](c1fec530-36a8-4ad3-831a-798349f85c33.md) · *ft*
 - [The Pelican Hotel: Diesel’s eccentric Miami Beach landmark gets a revamp](0a8b864d-a6f4-4510-b758-3ff13e27a916.md) · *ft*
 - [In defence of Oxbridge](d7275a72-ecb0-45a1-b1f3-e3b458087910.md) · *ft*
+- [We must slow down the race to God-like AI](03895dc4-a3b7-481e-95cc-336a524f2ac2.md) · *technology*
+- [Flows into ETFs treble in March as investors seek safety](405d13f2-b2f9-44ee-b4b8-d3f26f5d46bb.md) · *markets* (equities)
+- [High-stakes Fox defamation trial begins with search for unbiased jury](3dcf18d3-8d2c-4482-9277-3f1a687a0964.md) · *ft*
+- [SEC’s reforms to mutual funds will hurt investors](8e8f1fe2-ea29-4e8e-91b2-f58bd563ebd5.md) · *markets*
 - [CEOs are underplaying chances of attack on Taiwan, warns US lawmaker](bef03703-4419-464f-92d4-032641e91732.md) · *ft*
+- [How China changed the game for countries in default](19add278-aa83-45f8-a84f-12750f32258f.md) · *markets*
 - [Commercial real estate is bruised but not broken](c8b75241-6e46-40fd-967d-557f3cbeb62a.md) · *ft*
+- [‘As a young woman from County Durham, I was underestimated’](845908b8-52d3-4cdb-84de-1b3805495baa.md) · *ft*
+- [Investors shun riskier US corporate debt as recession fears loom](abf6b2ff-6abe-416e-8479-d89216cc5f09.md) · *markets*
+- [Emerging markets debt crunch](39ad1793-8454-476a-b9c2-9dcf339f4f52.md) · *ft*
 - [Macron’s flawed diplomacy in China](e419801c-9fce-46b1-ae21-1787b44596c2.md) · *ft*
 - [Emerging markets debt crunch](a05e60e1-be0f-475e-958a-e2ecd5acb3f3.md) · *ft*
+- [The men trading their Rolexes for plastic sports watches](afc566af-4592-4dd8-9685-413635926805.md) · *ft*
+- [Royal Bank of Canada becomes top financier for fossil fuel industry](63ebd477-5327-422d-8121-9acc477b138c.md) · *markets*
+- [Last major ‘Qatargate’ suspect MEP to be released from jail](aeba77b3-9c15-471a-a666-f853aa7ab4cd.md) · *ft*
+- [Treasury troubles revisited](188c3b35-41a6-44eb-a33e-00e0e4b3f91c.md) · *alphaville* (markets)
 - [The rent is still too damn high . . .](d9625c18-c1a3-4bd0-ae38-696dd903ef2c.md) · *unhedged* (markets, gillian-tett)
+- [Chinese exports roar back to life in sign of economic recovery](0a8cd93b-473c-42f5-af36-c5379d2f1231.md) · *ft*
+- [Imran Khan says Pakistan’s economic crisis requires ‘surgery’](481b1d9c-dd54-4748-8d3d-ecb2addbf081.md) · *ft*
+- [Tesco forecasts flat profits after inflation hits supply chain](97aea230-b976-4743-9e1b-85c205fb1372.md) · *ft*
+- [FTAV’s further reading](4758e00e-0138-42d9-8122-66a25262de67.md) · *alphaville*
+- [FirstFT quiz: the week in news](36a9df90-4b1a-43ab-b90e-9d0c92405fc7.md) · *ft*
+- [SoftBank unit’s sale to founder’s brother raises governance concerns](5835a757-c46a-4449-8dcf-df0274381aba.md) · *technology*
+- [Truss blames ‘woke culture’ for failings. Is anyone listening?](c1c0a3c8-f811-4ad9-bce1-97f422436a1a.md) · *ft*
+- [Russia ordered by court to pay Ukraine $5bn for Crimea energy assets](0d6e414e-470d-4ee3-ba2c-c409ffa5ea09.md) · *markets*
+- [The EU must be more ambitious in its response to climate change](59389c67-23ba-4083-85a3-696a1b5731f3.md) · *gillian-tett*
+- [Avant-garde style – that’s unnervingly seductive](c47216f7-990c-4947-8a87-608cf33df502.md) · *ft*
+- [What the mainstream media gets right](74d5682a-5203-48df-8535-880d27bf7284.md) · *ft*
+- [Zapote, London: a modern Mexican muddle — restaurant review](0f64fa4b-e587-4633-b3c4-5579e3d4aef0.md) · *ft*
+- [North Korean missile launch triggers evacuation alarm in Japan](84b2d937-0216-4d7f-909c-a20b39d9437b.md) · *ft*
+- [WisdomTree faces revolt by largest shareholder](21f80b52-64f9-4238-b7e3-16d324cb6fe6.md) · *markets*
+- [Germany pushes Intel to spend more on €17bn chip plant](ba5aa0c8-76a3-4241-88cc-b88b1d8dc0de.md) · *technology*
+- [Herzog & De Meuron’s M+ museum offers a new take on Asian art](8921f853-c5b9-436b-b6d0-c1bc8e5d7f85.md) · *ft*
+- [Hamnet, Swan Theatre review — tender take on Maggie O’Farrell’s novel](2fe8e74d-eb0f-47f8-a1c3-03445076fca3.md) · *ft*
+- [Biden hasn’t changed on fossil fuels, says ConocoPhillips boss](999dd570-e02f-4388-9405-98ff060e508a.md) · *markets*
+- [Biden administration asks US Supreme Court to block abortion pill ruling](a936c4ae-f8f1-4d08-ba93-08ddc4ff6533.md) · *ft*
 - [Adopt ‘pop-up’ model to boost clinical trials, UK review argues](9fa459d2-8962-4363-9095-315c00edb151.md) · *ft*
+- [It’s the currency, stupid (part 2): is the lowest hanging fruit forbidden?](59b57504-921c-498c-a1e2-611c524d3bab.md) · *alphaville*
+- [Brazil’s Lula calls for end to dollar trade dominance](669260a5-82a5-4e7a-9bbf-4f41c54a6143.md) · *markets*
+- [Crocs: ugly shoe trend is a thing of beauty for investors](6cfa70b5-b05f-457a-ad2d-237eba154e99.md) · *lex*
+- [The dire outlook for global growth — and for forecasters](5b00cf4f-9bfc-45fa-b8da-4d8e6b2b66e0.md) · *ft*
 - [Oxford malaria vaccine wins first regulatory approval from Ghana](1ced080e-abcd-473d-9a75-55467a878b8e.md) · *ft*
+- [LSE Group joins battle between exchanges for crypto derivatives](86328cbe-54b5-4833-891e-588e3a0c3462.md) · *markets*
+- [Detection tool developed to fight flood of fake academic papers](1e49f64b-e8ab-48c0-8890-b33be56e5c31.md) · *technology*
 - [Wirecard boss threatened ‘legal steps’ against KPMG over special audit](8cc465f1-87e8-4e3a-a857-b04173bdce21.md) · *ft*
+- [Ferrovial shareholders back plan to move to the Netherlands](ccbda0c4-7dd2-4885-8733-525045005dca.md) · *markets*
 - [BP commits to Gulf of Mexico as $9bn platform comes online](1f785360-d5a4-41c6-87a0-78fb3fdb7c1a.md) · *markets*
+- [One in 10 patients wait for more than 12 hours in A&E across England](11cc8852-5586-42bf-b8ab-3e7caea16ad7.md) · *ft*
+- [Tesco: operations resilient amid battle of many fronts](5133595d-7d24-432d-81e5-bd2ffff85f7d.md) · *lex*
+- [Premier League to phase out shirt-front gambling sponsorships](a49515f4-d60a-45b5-8990-3f92cf4885c9.md) · *ft*
 - [One Fine Morning film review — Løve letter to Paris, French film and Léa Seydoux](06ce0619-7b49-45e1-b115-2a530d56ab81.md) · *ft*
 - [Cairo Conspiracy film review — jittery thriller set in a seat of Islamic learning](c662eded-be1b-4881-8f03-ad6766abd2fb.md) · *ft*
 - [Renfield film review — Nicolas Cage’s Dracula steals the steroidal show](8e095fe2-30f8-4935-b9ea-28ea43e1aae9.md) · *ft*
+- [Scorsese double: Raging Bull revived and punk profile Personality Crisis — film review](bfc387f2-e3fa-425c-a464-41d294ad81b4.md) · *ft*
+- [A sea change — or tree change — in Melbourne’s housing market](47f6f296-2b53-46f4-864f-5c999aa42138.md) · *ft*
+- [WTA returns to China despite concerns for tennis star Peng Shuai](48311999-98c2-43ef-9d0f-970cb2a844f0.md) · *ft*
+- [Would your life look better by candlelight?](85fce782-f856-484d-87af-22937ce48600.md) · *ft*
+- [New checks promise more UK-EU trade friction](79449c0d-3f80-4aaf-b7db-32dbeda4bbb6.md) · *ft*
+- [Teck calls for Glencore to spin out coal unit as it rejects $23bn revised bid](608c8539-9b4c-4a10-8d4e-4ef8bc71e4c4.md) · *ft*
+- [Clean energy is moving faster than you think](5b337285-9b67-4b61-81ce-36d2d968c82c.md) · *markets*
 - [UBS/Credit Suisse: Swiss bank would be a valuable asset to lose](c818c7d5-613e-4e21-bc2d-04f7a5c52aa2.md) · *lex*
 - [Euro surges to 12-month high as investors bet on more ECB rate rises](1eeea86f-5895-451f-ba7d-f76a5a346667.md) · *markets*
+- [Hungary quits Russian-controlled investment bank in Orbán U-turn](21d2da37-ec3d-42dc-a398-84772820e27c.md) · *ft*
 - [Exxon chief’s pay jumps 52% after oil boom](b24b59ec-2150-4509-a4ff-b6e84965d107.md) · *markets*
+- [America must expand its friendship group in the interests of trade](2780131e-da81-4dc5-8105-f7b1f06850e9.md) · *gillian-tett*
+- [Turkish general election 2023](0540cef5-108b-4042-9a6a-5350a3d1b1d0.md) · *ft*
+- [Taming the shadow banks](cf05babb-b184-4dfd-b5fd-81705b66edbd.md) · *markets* (ft-view)
+- [Marex IPO: footloose broker resists commoditisation](7f5b6cb7-1da8-4786-8305-1b5963514dd1.md) · *lex*
 - [India investigates BBC over alleged financial irregularities](029e7778-0fce-4521-810d-f08b62a688fe.md) · *ft*
 - [FBI arrests 21-year-old Air Guardsman over document leaks](17f8611b-51f4-467d-8ac5-df978778e401.md) · *ft*
+- [Financial engineering by tech dinosaurs pays off](6cf5312f-17e4-4ec2-83ab-46478a5d9731.md) · *technology*
+- [Curbs on second-home rentals in England risk hurting local economies, experts warn](27dd14b4-4f2b-4758-bfef-770108c26f30.md) · *ft*
+- [Slovakia’s central bank boss rejects call to resign after bribery ruling](3446fed0-9ec8-4cfe-8bc5-9c8d8acf64a6.md) · *ft*
+- [UK chancellor to ‘look at’ raising deposit guarantees in wake of SVB](23ae9892-9486-4ab7-8167-d63e1bb3ece6.md) · *markets*
+- [Josh Harris nears record $6bn bid for NFL’s Washington Commanders](8726d33c-1d01-445e-84e6-edfc9619645f.md) · *ft*
+- [Debt ceiling jitters drive up cost of insuring against US default](0ffc5460-09b8-4d0f-9f52-66337916cac4.md) · *markets*
+- [Slowing UK jobs market lifts hopes that inflationary pressures are easing](7885faeb-0707-4b7d-accd-b1753e30a66e.md) · *ft*
 - [FirstFT: US debt ceiling impasse pushes price of insuring against default to 11-year high](1138cda7-d825-47af-87a5-16109127ca56.md) · *markets* (gillian-tett)
+- [Indonesia’s GoTo far from profitability one year after listing](98315d97-7981-4d99-aba7-bf758db0b470.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](023c62a9-e7fa-423c-b3c5-b1c405d805cb.md) · *ft*
 - [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](1801a1cb-1705-400d-b400-21b5cd73eb5a.md) · *ft*
 - [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](2c07ad3d-486c-422a-8b4a-637550c49a00.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](2d307bfb-2b74-467b-aff9-4d5c08b4c289.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](5546bba2-9d3c-4227-8cc1-7d45ab25c114.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](562dc47f-aa1e-4c8d-b92c-396c12f043d8.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](5bf489e5-947a-42b6-9c36-46b14d6bff5f.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](5c27aa7d-6d15-494d-8a37-d1644043a294.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](72745e60-93b4-4bad-9474-f7fc3dc059ca.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](76269a56-b64e-4597-b2d9-57a292f5999a.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](7825ec58-c7ff-4fb3-a692-032da2c7ab25.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](7b95c01e-d2f2-40d5-abf3-1d25d2008dde.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](9664d426-3932-4d47-a7ed-09d1cd4e84bf.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](9843ab88-1e28-47dd-8302-2891777d3df1.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](9be8898a-370f-45be-803b-23a981397f63.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](9e1b470c-94f1-4d9f-8fd8-d3efdfbfa3f9.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](a2fa784f-c840-45f6-a6bc-7a86fb1a250a.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](b30b6270-520b-42cb-b26c-f7cae132f234.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](bef2586c-000d-4dc0-8403-afe237a21593.md) · *ft*
 - [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](c0d051c0-ba8d-453c-b3cb-7ef73d3aff0d.md) · *ft*
 - [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](c8a6eeec-8e19-43bc-ab03-f6642e9faa14.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](cd96cd21-d3cf-4f98-bd9f-8f49923d60ac.md) · *ft*
 - [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](d236fe00-1b0a-4894-9286-ce70e1afa168.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](d4ac6147-b1e8-41af-8f94-44e6b0c201e2.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](d7ae7ed9-1ded-43ab-929f-6120d8c0bbe9.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](e7dc46f3-8f88-4bbb-833a-f357e7650b01.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](eb6de78b-16e8-46dc-beae-ed29e542857a.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](ef8d89cb-a2ec-46e3-8e8c-304dc87ede5e.md) · *ft*
+- [FT Crossword: Number 17,387](1ce56b4b-7bbe-4854-8dcd-2a2ffb5ec7a8.md) · *ft*
+- [Letter: Peculiarity of the diesel price slump explained](54101999-6cf9-4152-810f-991eb51354ba.md) · *ft*
+- [Letter: When it’s hard to see the wood for the trees](5429e0a9-90fc-4b10-baac-bd2aa4bb3367.md) · *ft*
+- [Letter: For accountants, AI is like spreadsheets in the 1980s](66e4a186-2ea1-4d28-a954-dcb749f6b262.md) · *ft*
+- [Correction: Grail](7e5608c2-559b-4424-9a1c-62d7973c89ab.md) · *ft*
+- [Correction: HSBC](ec0df148-e29c-4684-921d-795cc0438e91.md) · *ft*

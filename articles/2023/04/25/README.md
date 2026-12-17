@@ -1,0 +1,54 @@
+# 2023-04-25
+
+50 articles · [April 2023](../README.md)
+
+- [Cottage industry of Chinese scammers target TikTok](a6111b62-6589-44b7-ae6c-7a5f8daed82c.md) · *technology*
+- [Tesla: the problem is Musk’s multitasking, not his stake](94668154-35f9-459c-a054-34bded08f5dd.md) · *lex* (technology)
+- [When to get a financial adviser, and how to choose the right one](d8c22664-ee3b-426a-89a6-83f53d3f9251.md) · *ft*
+- [Why Europe’s stock markets are failing to challenge the US](790a5990-1d25-45c4-9267-466a92c52e02.md) · *markets* (equities)
+- [Sun Street Hotel: a cosy upscale getaway in London, EC2](bf7d6627-e17e-4a46-ade7-1cdd7eb97cce.md) · *ft*
+- [Asset management chiefs — changing of the guard](a597e4b7-94cc-4660-8be2-254df238951d.md) · *markets* (equities)
+- [The crisis in European equities](70b55ee4-0fe9-431e-95d3-bcacf323470a.md) · *markets*
+- [Let’s enforce existing labour market laws before we write new ones](863105be-17d4-4de7-b997-87fb35461921.md) · *ft*
+- [Europe’s banks temper ambitions to challenge big US payments groups](9154b4a7-b784-45f6-8643-543fef1d4763.md) · *markets*
+- [We need to strengthen EU fiscal rules, not dilute them](8ec1d936-aabb-4f8a-b8db-ed45430888ab.md) · *ft*
+- [Why young shoppers are cool with counterfeits](9609381f-8ad5-4f95-b2b2-2b8b050107d4.md) · *technology*
+- [Trial begins in civil lawsuit against Donald Trump over alleged rape](9a62a0e0-4b10-48db-9307-266ec05cf484.md) · *ft*
+- [Whither the wallet?](e4421397-16a7-47ff-b67b-ae0db8d493df.md) · *ft*
+- [Joe Biden prepares to take his case for a second term to US voters](b8a85f1f-d9f0-4884-95b9-28e9165fff6c.md) · *ft*
+- [UBS set for biggest banking profit once Credit Suisse deal closes](f8655d16-a4cd-4f36-8063-e8791d703896.md) · *ft*
+- [First flight to evacuate trapped British nationals leaves Sudan](f6cbec5f-4112-47b5-befd-ae61b43a5879.md) · *ft*
+- [South Korea’s entertainment wave grows with $2.5bn Netflix investment](e8a29f0c-f35f-459d-b2ac-51dcd04bc315.md) · *technology*
+- [US stocks retreat as First Republic reignites bank worries](a4e329c5-3173-4923-bcec-e90ce4cf0540.md) · *markets* (equities)
+- [Dominic Raab’s most consequential move in cabinet may have been quitting it](c9acf277-c4c3-4eb9-abc3-59b432a75979.md) · *ft*
+- [Premier Inn owner says inflation and labour shortages offer ‘growth opportunities’](e4c6f668-cfeb-466a-8db9-3e68d49612f5.md) · *ft*
+- [Joe Biden announces 2024 re-election bid](902ef6c4-436c-4d50-a9bc-e4fa03a1e553.md) · *ft*
+- [Big Oil and Big Green make strange bedfellows](8e95c6e5-aac0-41d0-a8e8-d5b58f89e86d.md) · *ft*
+- [NatWest chair Howard Davies to step down next year](f4cb9537-9c1f-4458-b2f0-bd183b8565a9.md) · *ft*
+- [World Bank calls on countries to improve their pitch to foreign workers](863e1e66-e87a-4504-9d59-346df5d19718.md) · *ft*
+- [Premier Inn/Primark: discerning Germans set test for incomers](6fbf0938-5db4-4704-baaf-63c8b5603f49.md) · *lex*
+- [Andris Nelsons’ micromanagement makes Rachmaninov less than lyrical](d731be8b-a987-4767-94cc-056b3b6719fb.md) · *ft*
+- [ECB quizzes lenders over risk of Silicon Valley Bank-style losses](e70e13df-2395-4044-bb37-8cff079cad01.md) · *markets*
+- [‘We’re all worse off,’ says Bank of England chief economist](9cc206cb-d846-4c84-b607-6a5703273e9a.md) · *ft*
+- [EU launches joint gas purchases for 80 companies](5e2e8e47-67a9-4f80-a140-3a8f5c11f7df.md) · *ft*
+- [GM teams with Samsung on $3bn EV battery plant in the US](c4dd239d-36fa-401a-a50e-d1e8ff30884a.md) · *ft*
+- [Google advertising bounces back with return to revenue growth](88d1e2c1-ea44-4867-8cd6-c4b4387c58e6.md) · *technology*
+- [China’s wealth management sector reels from ‘crisis of confidence’](d8a68c18-4e36-4545-b7d5-0693106db35c.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](7105e7d9-11d8-4aa3-b6e9-036dcbb254b4.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](74d135ed-33f5-403b-8623-96781863cf78.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](7e2091ed-05d3-4446-a756-2254b8b1c676.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](90b9b954-c740-4218-8363-fdc624d631b0.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](9f8c50e5-aa40-4c23-9776-9fa1925d94c7.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](a71ac5b9-7fa9-43ff-a784-4dddac8173c9.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](bac3d7ca-3e4f-4fa7-bf34-fb2d2b47f570.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](c35ce87e-c05d-4ebe-ab59-f8a80b1bb412.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](ca953aaf-4f67-4b8c-b719-af24d79ae9f6.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](d58f0068-e171-4f58-90a6-6614ba098c9d.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](d8080d51-1126-4509-809e-a6e206c2f432.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](d9034782-6613-4295-b5a5-25ce90124595.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](dbc77880-1939-4ccb-9523-4c0c3edcda73.md) · *ft*
+- [Live news updates from April 26: UK blocks Microsoft-Activision deal, Zelenskyy speaks to Xi](e9e81aae-c0e2-4e5f-9685-6778683c6c23.md) · *ft*
+- [Letter: Sunak risks UK’s standing with illegal migration bill](68db8b65-2b17-4cf8-bd40-30aef73b43ab.md) · *ft*
+- [Letter: How T-Mobile came close to being bought by AT&T](8b233ad0-e9df-40c9-8c11-8b9db120512f.md) · *ft*
+- [Letter: Let’s stick with the FRS17 ‘weighing machine’](d3e679cb-7656-482e-b824-46c227eeccb4.md) · *ft*
+- [Pret A Manger to increase cost of its coffee subscription by 20%](77d06ba3-9912-4b70-9b0a-6383f03dbbd7.md) · *ft*

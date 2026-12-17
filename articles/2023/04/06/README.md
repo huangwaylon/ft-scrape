@@ -1,6 +1,6 @@
 # 2023-04-06
 
-74 articles · [April 2023](../README.md)
+84 articles · [April 2023](../README.md)
 
 - [Is this a tipping point for Japan’s start-ups?](38bf03c0-c27d-479c-8a58-fb2cf021e821.md) · *technology*
 - [Chinese diversification helps fuel Singapore start-ups](49134abc-60d0-4a39-9903-361f720c9081.md) · *technology*
@@ -15,6 +15,7 @@
 - [Millennials are not as badly off as they think — but success is bittersweet](6f7d7522-42e9-43cb-bd73-36eee6681f3e.md) · *ft*
 - [Investors to press TotalEnergies over climate goals](ecf26f26-9cc1-4dce-b580-076fac3e15d8.md) · *markets*
 - [KKR set to buy stake in communications group FGS Global](7a31e5a6-d15d-44fb-9012-40d7d9a1c04e.md) · *markets*
+- [The Marriage Question — the fascinating doubleness of George Eliot](fabe58f8-aaaa-4127-9fac-05fd304003d3.md) · *ft*
 - [‘Kurds will be decisive’: Erdoğan opponent piles on Turkey election pressure from prison](409ca510-7349-4844-b504-a35de9cb5f56.md) · *ft*
 - [Heat and ice: where to sauna and swim in Copenhagen](13889787-578d-4e0c-a161-35832888c1b9.md) · *ft*
 - [Ukraine’s other battleground: the economy](44179346-fd15-4047-af56-73c8e213030c.md) · *ft*
@@ -27,6 +28,7 @@
 - [Walnuts and conspiracies: Credit Suisse and UBS shareholders vent about takeover](e2c33477-96ee-4774-b3ad-f45744105515.md) · *ft*
 - [What I learnt from three banking crises](b0865633-82f2-4a49-ae0e-3bc0d1087a31.md) · *gillian-tett*
 - [What does it mean to be a boy online in 2023?](c9b6516a-ea26-42e4-9760-68f87e0cbf6b.md) · *technology*
+- [Ukraine’s plans for Crimea](f49fd460-0ff7-4118-bc6f-3b6b57011dc2.md) · *ft*
 - [Ukraine's other battleground: the economy](3b2827c3-e4e1-4fd7-8ca6-1074f2edb5a1.md) · *ft*
 - [Chamath Palihapitiya learns there’s no such thing as free money](0a1fd34a-14ea-49df-bbed-32df11fd64d8.md) · *technology*
 - [Why defrosting the EU-China investment deal will be difficult](42bf47db-fee1-43df-90de-df6bcba88794.md) · *ft*
@@ -38,12 +40,15 @@
 - [Germany seeks to limit Brussels’ scope on national debt reduction plans](02c5ac35-a54b-4111-9187-0c3ce02441b4.md) · *ft*
 - [Quo Vadis, London: ‘Beyond my most fevered anticipations’ — restaurant review](21eca209-952f-41b5-a5b2-4d96a78252b3.md) · *ft*
 - [After 25 years working alone, I tried WeWork](ebf46c04-cb7c-4af7-bd3d-cf3543c00952.md) · *ft*
+- [A post-Putin Russia may look like Serbia after Milošević](bb2aa15a-b467-4418-9d43-5d06e608a699.md) · *ft*
 - [UK house prices rose unexpectedly in March, says Halifax](3935d124-f886-46dc-925b-2172f6c62b7a.md) · *ft*
 - [Heart Sutra by Yan Lianke — gods and monsters](705c6b6f-7723-41f8-928a-f4fd27fcd492.md) · *ft*
 - [When do banking failures matter for the economy?](5b5a1e87-5631-4059-a117-2a06d1720ebb.md) · *ft*
+- [The Masquerade — Noël Coward, the man and the mask](eec85bad-e1cb-4fa8-8a74-b44c43879d06.md) · *ft*
 - [Google cracks down on predatory loan apps](91a97e3b-363a-4b99-a86d-fdd525bf9865.md) · *markets* (technology)
 - [Israel hits targets in Lebanon and Gaza as tensions mount](1272b11f-0dcf-4e4c-ac1d-829fca5b5e2f.md) · *ft*
 - [Northern Ireland: from the Troubles to a tourism hotspot](eaa5ba20-6e03-4379-9d2e-bcd0cd6536ee.md) · *ft*
+- [A handle on the noughties: ‘It’ bags grab younger generation](fc75639e-6bf0-4438-94a2-dd293b553d00.md) · *ft*
 - [Joe Biden’s chips choices undermine bipartisan industrial initiatives](fba7dc45-619e-4d1f-89d4-5f8ac467b5d5.md) · *ft*
 - [The Soviet Century — the path to Putin’s Russia](25dc9e07-8254-4809-bb8b-bcecead8fc76.md) · *ft*
 - [Opec puts the power of the Russian price cap to the test](cab2ee36-a037-4b8e-82d4-cf7e5de60199.md) · *markets*
@@ -58,11 +63,15 @@
 - [Employment: recruiter share prices and labour stats do not stack up](2c9f4980-2242-4811-8756-c23fd6c6166a.md) · *lex*
 - [FGS/KKR: Rudd letter day is a money-spinner for City PRs](61d10c42-f692-4cbf-a3a3-038b00a31d91.md) · *markets* (lex)
 - [Making the Good Friday Agreement last another 25 years](c28a560a-2da7-4909-85f4-2ee3e9425da5.md) · *ft-view*
+- [Affinities by Brian Dillon — misdirection, accident and connection](ee6901c9-c940-4db7-a53e-0c19b637dbab.md) · *ft*
+- [Junior doctors in England offer to axe strikes if ministers make ‘credible’ pay offer](90901940-9373-45d2-8071-07c0b7f05b27.md) · *ft*
 - [US opposes offering Ukraine a road map to Nato membership](c37ed22d-e0e4-4b03-972e-c56af8a36d2e.md) · *ft*
 - [Former Scottish minister queries Sturgeon’s knowledge of police probe](ca3ec401-6c95-495e-a028-abc48e50cb3c.md) · *ft*
 - [EDF deal to buy GE’s nuclear turbine maker probed by UK watchdog](ac2ee7b0-92e7-44d3-bee8-7de6d1d5a565.md) · *ft*
+- [France hit by more protests against pension reform](918433ca-f567-4530-b533-20f7f50ed38e.md) · *ft*
 - [Former Italian leader Silvio Berlusconi has leukaemia, says his doctor](4fdb6267-e96c-470e-92a0-a99cde989228.md) · *ft*
 - [The Outwaters — avant-garde odyssey with a cosmic hint of Kubrick](88d88318-d148-41ca-9a55-d79dd221d888.md) · *ft*
+- [The Super Mario Bros Movie — a beloved game made squarely into a film for actual children](ecda7228-07a5-4003-838a-57288b150ad2.md) · *ft*
 - [UK sets out £14.6bn science scheme as back-up to EU’s Horizon](09530441-b1e0-43f7-9676-db0db5301e48.md) · *ft*
 - [Godland film review — immersed in the pitiless landscape of Iceland](b533ffdd-fed5-432b-8dfa-2b548f7cfdb5.md) · *ft*
 - [Is ‘Fortress UK‘ a vote-winner?](5a895e4e-f3b8-4051-aadf-c3d8381f3b03.md) · *ft*
@@ -71,6 +80,7 @@
 - [David Pecker: publisher who made a Trump fanzine of the National Enquirer](2056d7c1-5695-4a7c-a398-d0568209b7d6.md) · *ft*
 - [The long party in tech stocks is not over yet](53c4230b-7614-4d96-99da-dca91a98db64.md) · *markets* (equities, technology)
 - [Bank of America cuts short conference after outrage at comments on Ukraine war](119a620c-bf47-4b2f-90a7-5473828c8b16.md) · *ft*
+- [Is ‘Fortress UK‘ a vote-winner?](c14b0fe3-d1fd-4afb-b0c4-c955f280ffa2.md) · *ft*
 - [White House says Donald Trump ‘severely constrained’ options on Afghanistan pullout](c52a3873-e01e-4ff3-9d37-9769c2b34764.md) · *ft*
 - [FirstFT quiz: the week in news](87219381-caa0-4ceb-a5fc-497601455cc0.md) · *ft*
 - [FirstFT: US jobs market shows signs of cooling](c0cf2e17-cc3c-4ff3-9f07-f8a66db2c0c2.md) · *ft*

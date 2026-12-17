@@ -1,11 +1,12 @@
 # 2023-03-20
 
-119 articles · [March 2023](../README.md)
+145 articles · [March 2023](../README.md)
 
 - [Gallerist Henrietta Tsui-Leung’s insider guide to Hong Kong](a0f39b9f-19d2-4d50-8d74-fd7b91783bed.md) · *ft*
 - [FT Crossword: Number 17,362](5add23d2-2c36-4717-af87-22df8d3c9e0a.md) · *ft*
 - [Cambridge university’s economic impact worth £30bn a year, analysis shows](fc1106e3-733b-4903-9d17-e6d3868beba1.md) · *ft*
 - [Letter: Wuhan and the case for zoonotic spillover research](18c51841-90d4-445a-a7c2-2b339a9fab64.md) · *ft*
+- [Letter: Quantum leap will render current encryption useless](8a91d3f0-493c-4b9b-905e-dab79ea3b1fe.md) · *ft*
 - [Letter: Retrospective taxation is invidious, but this is as bad](7373ef42-4513-4ead-8641-8efbe2ad19b8.md) · *ft*
 - [Letter: DeSantis has neophyte’s grasp of geopolitics](e2519885-63c3-4b83-ba1d-331442ac7c97.md) · *ft*
 - [Letter: An irony the Slovenian Marxist would enjoy](7e74fef7-e9c0-44f1-8d55-82d433634a0e.md) · *martin-wolf*
@@ -14,12 +15,15 @@
 - [US bank stocks rise as investors assess efforts to calm turmoil](d1d3acd2-af70-4348-b617-406ce11ca259.md) · *markets* (equities)
 - [Letter: Blowing the froth off Hunt’s beer duty claims](38351db1-c25a-401d-b4b7-9e0034af7b4d.md) · *ft*
 - [Letter: This column — and more like it — is AI clarion call](a5ba9fbd-0f0a-4a72-ab41-f4e9e38845b9.md) · *ft*
+- [Letter: Only a free market utopian could criticise the SVB rescue](7e6b8a09-9018-48eb-9bf3-ba2ed412b960.md) · *ft*
 - [Affairs and takeovers but absolutely no secret agendas](6766bb37-881e-458f-8d30-c5346eb36c40.md) · *ft*
 - [LatAm retail group Femsa aims to crack Mexico’s unbanked ‘puzzle’](f01af955-38bd-46dd-937e-0ce9e7307202.md) · *ft*
 - [England’s funding system for local government should ‘cut out’ Treasury](cad419a6-aeba-49ac-91f3-2284a32d605f.md) · *ft*
 - [Markets price in even chance of further Bank of England interest rate increase](4fa21587-b5ae-4ed2-9675-35c6a5683bbb.md) · *ft*
 - [Meet the watch influencers](098d8a2a-670a-401b-a04f-be9696459831.md) · *technology*
 - [Yellowjackets Season 2 review — crash survivors go from bad to worse](a5419b35-4061-47be-9d73-4043ae6d316a.md) · *ft*
+- [Two companies, one trade: the switch that keeps Putin’s oil flowing](c99e8c04-ec5a-4e84-bae3-19fda48c661f.md) · *markets*
+- [900 Degrees — podcast revisits devastating Bradford City stadium fire](83a3a7c1-2d98-4988-b826-55fc8829bd2f.md) · *ft*
 - [One-time Milken associate now at centre of novel insider trading case](0a74de62-2758-4590-9c1f-6d18aef8f6d4.md) · *markets*
 - [Pop fandom turns toxic in the darkly compelling Swarm — TV review](ddfeb48f-8471-4e3d-b51a-d8ddbaa27ffb.md) · *ft*
 - [Singapore and Hong Kong vie to be the Caymans of Asia](88e20280-bb6e-4209-ae76-d7183c60ff62.md) · *markets*
@@ -30,15 +34,19 @@
 - [Microsoft plans mobile games app store to rival Apple and Google](7707705e-b288-4531-b30d-7fa993325018.md) · *technology*
 - [Breaking down the historic rescue of Credit Suisse by UBS](d1fc661d-38cd-462d-ab15-088e0a944a73.md) · *ft*
 - [Sustainable ETFs in Europe are often cheaper than mainstream peers](728d43de-c0a3-4e5f-af51-bdbb9097031e.md) · *markets*
+- [Gatwick chief says airport is prepared for peak summer travel rush](8c4cefa7-6f3d-4c98-ad5a-de60d3635c0e.md) · *ft*
 - [Big Pharma lobbies for ‘Chips Act’ style tax breaks](e93ab47b-e357-409d-8a47-f881954e5ff9.md) · *ft*
 - [US scopes projects for carbon credit scheme under heavyweight committee](cf0d4925-106f-4e30-a9cb-f67e7ffbf99d.md) · *ft*
+- [Surviving winter: how three factories battled through Europe’s energy crisis](c9ac988c-42e7-4d99-8918-ca6efc67c244.md) · *ft*
 - [UBS agrees to buy Credit Suisse](302c2768-e30d-4add-838d-7a6456a3aca9.md) · *ft*
 - [Banking turmoil intensifies the need for better Federal Reserve policymaking](7150ac69-248d-4920-aa7b-a24136ab7a28.md) · *ft*
 - [UBS agrees to buy Credit Suisse](0cf8cf79-ec7a-48c3-b46f-1963087fe71d.md) · *ft*
 - [EU ministers to agree on ammunition plan for Ukraine](a14aa514-56ec-47f5-93ab-a315874f7ed4.md) · *ft*
+- [“You f****d up. You trusted us”](84728014-c900-48cd-be87-8defbf557dae.md) · *alphaville*
 - [Asset Management: BlackRock’s risk control warnings to SVB](bdba5202-b285-45e8-a9ea-db175cf086ec.md) · *markets*
 - [First Republic could use a deal, too](4be8f08e-e113-4e14-8c26-f39bb688280f.md) · *unhedged* (markets)
 - [Good news: ChatGPT would probably fail a CFA exam](16342e5a-550e-46ae-a3d6-5244c140cb9b.md) · *alphaville*
+- [FTAV’s further reading](b9d13d1e-9acd-45a8-a5ce-3a67e5431c0f.md) · *alphaville*
 - [Evergrande releases restructuring timeline](bdc53fc4-31fe-47bf-bb30-c664c22c25de.md) · *ft*
 - [UBS shares fall after Credit Suisse rescue deal](973dfc95-90c2-4187-b55c-368a20570175.md) · *ft*
 - [Retreat of SNP’s old guard throws leadership race into uncertainty](2dc1b4a3-437f-4201-97a9-eaa458c08831.md) · *ft*
@@ -46,23 +54,33 @@
 - [The green goose that ‘laid a golden egg’](c67ea3a2-0560-4df7-a3c8-f5d5a08e855c.md) · *markets*
 - [Strike fears hit Hollywood as writers start pay talks with studios](1f40bea3-97d8-453a-bc3d-9930112f405a.md) · *ft*
 - [Turmoil shines light on lifeline provided by small US banks](7bfc94c6-798e-4d9c-ac27-2a4eddd5c07f.md) · *ft*
+- [Mercuria launches nature business as demand grows for voluntary carbon offsets](7ce4e5f0-a23b-4a33-b2a6-4a91386b3bd3.md) · *markets*
 - [Credit Suisse bondholders in uproar over $17bn debt wipeout](07888bca-2ddf-466f-9508-044ac68bb03d.md) · *markets* (equities)
 - [UK rail operator Avanti West Coast granted 6-month contract extension](b1f27c97-5d10-4673-8451-568527ca6526.md) · *ft*
 - [We didn’t expect the leopards to eat OUR faces, say AT1 bondholders](51316b54-c866-41a8-afc1-ca097c003d01.md) · *alphaville*
+- [Notable new books on climate and the environment](bd234218-9a61-41d3-b337-76e1235a1f83.md) · *ft*
 - [Credit Suisse AT1s: investors go loco after Coco no-no](11b98480-d4fc-45c2-8dca-cdc9386cdebe.md) · *markets* (equities, lex)
 - [The banking crisis and the indispensable dollar](4b25e105-7d00-445a-ae2a-e48eecc8e8d0.md) · *markets*
 - [Small banks, big reach](945f754b-6323-4ad1-8b8c-76ef8d2e0a6a.md) · *alphaville*
+- [The regulators eating humble pie](d2617fcb-6a3a-4f2d-b20d-4f1672ab1095.md) · *markets*
 - [Resident Evil 4 Remake review — lavish improvement on the action-horror classic](5668db4b-1a3f-448e-9ab1-edfe81cb263a.md) · *ft*
+- [Global warming set to reach 1.5C in the near-term, UN reports](a9901b6a-e8eb-414b-99c5-455618cc968b.md) · *ft*
 - [Credit Suisse promises to pay bonuses to staff despite UBS rescue](f3ca6572-1e7a-42c2-8af6-2cb6e61af1a7.md) · *ft*
+- [DUP to vote against key part of Rishi Sunak’s Brexit deal](b5405ad1-5df9-47a9-a7f1-82a2e3e8b761.md) · *ft*
 - [RMT union members vote to accept Network Rail pay offer](4e02320f-2113-443f-999f-baaa3bf2dabf.md) · *ft*
+- [EY told to give NMC Health administrators notice of break-up votes](e6947b6e-7911-49df-a583-039627c2c625.md) · *ft*
+- [Wall Street chief executives seek new plan for First Republic](b67d2ab3-03bc-49fd-ac60-887373a64137.md) · *ft*
+- [Additional tier 1 bonds: the wiped-out debt at centre of Credit Suisse takeover](47168c08-f09e-4ddb-905f-3c368c4f2b05.md) · *markets*
 - [Emmanuel Macron’s government survives no-confidence votes over pensions reform](1a13f396-5255-43f3-896c-426e37aa604e.md) · *ft*
 - [Deliveroo accused of hitting earning power of riders](c8cbef3d-5e34-4367-96b1-0ae1ba5f005e.md) · *technology*
 - [Bid deadline for failed Silicon Valley Bank is extended as buyers hold back](2cbd90b6-dbca-4589-a8db-7195940fba8e.md) · *markets*
 - [Israeli minister inflames tensions in speech denying existence of Palestinian people](9ece13ff-ded5-4420-8694-bfa49b630b63.md) · *ft*
+- [London orchestras show their sense of adventure with new narrative works — review](8bd240db-36ee-4334-a450-908d13ffeb3e.md) · *ft*
 - [How ‘competitive’ would you like your bank regulation now?](ee75dc94-2919-42c6-b40d-0e2ee556af83.md) · *markets*
 - [Uruguay’s difficult history is still being largely ignored](4f1e7c15-408c-43ab-ba59-9c57ca163a8b.md) · *ft*
 - [EU agrees to supply Ukraine with 1mn artillery rounds within a year](790453d9-d1bb-4a81-a6ca-e4434ed5f691.md) · *ft*
 - [Business school instant case: Silicon Valley Bank](35c032fa-0561-423a-9185-cfc7e4b562e3.md) · *ft*
+- [Checking in on SoftBank](951f7a93-92e1-4d74-bdf0-9c461b98e4a2.md) · *alphaville*
 - [Politicians forget to ask what good childcare actually looks like](d0e4e3ab-be39-444c-8839-6aa7c2462c7e.md) · *ft*
 - [John Lewis: mutual would not be knowingly overvalued](fdb7d76d-1696-43df-af03-d44cf9f53f6f.md) · *lex*
 - [Amazon cuts 9,000 more workers in efficiency drive](48f7efab-b46b-4108-b88b-21818551c10e.md) · *technology*
@@ -71,19 +89,25 @@
 - [Rupert Murdoch engaged to be married for fifth time](2b0fd33d-6a0a-447d-a4f7-3457e327a5ca.md) · *ft*
 - [Dan on the farm: what does it take to launch a hyper-seasonal, self-sufficient restaurant?](f1499203-6540-4d1e-987c-6f939d14632a.md) · *ft*
 - [Xi Jinping praises Vladimir Putin’s ‘strong leadership’ in Kremlin talks](c82f1a91-8b60-40b6-81d9-494cf7ec2325.md) · *ft*
+- [VW’s plans to pull out of Russia at risk after assets in country are frozen](7ecb9822-d6d0-4186-9dad-4943fbde31a4.md) · *ft*
+- [JPMorgan and Deutsche Bank must face Jeffrey Epstein claims, judge rules](81305306-5ff8-45aa-b980-44e9cdf65255.md) · *ft*
+- [Why I never invest in bank shares](831cee08-7250-44e4-b992-8b8d1ec1c516.md) · *markets*
 - [‘Credit Suisse is part of our history’: shocked nation digests bank’s collapse](8be852c0-f735-4634-89bc-45238d753659.md) · *ft*
 - [Swiss under fire for shotgun marriage of Credit Suisse and UBS](9058bfec-85a5-4983-8f8c-2ded77e101d7.md) · *ft*
 - [Shotgun wedding ends Credit Suisse turmoil](08163fdf-912c-4344-828e-35e59943b00e.md) · *ft*
 - [Signature Bank/NYCB: discounted bank assets lure opportunists](ff6e2b17-56be-490d-8118-9af742ccfd05.md) · *lex*
 - [A very Swiss bank rescue](29b0e374-075f-48b9-b4a8-519ad7dfeaa2.md) · *ft-view*
+- [Sturgeon admits SNP leadership election has been ‘difficult’](9658b054-6483-499f-94b9-94eb2f992660.md) · *ft*
 - [Commodity markets likely to escape banking crisis fallout, traders say](0d689632-4125-4104-957a-309d825a643c.md) · *markets*
 - [Bank turmoil risks swaying ECB’s next rate decision, says Lagarde](0d045a75-5888-4ace-b6c1-a00660f07aab.md) · *ft*
 - [Female banker wins £300,000 payout from Commerzbank](75b27edf-7494-4c26-ac8a-004885180cb7.md) · *ft*
+- [Senior Tory MP questions impact of planned revamp of capital rules on UK SMEs](476aaea7-c3ee-46c3-ba93-c3415c149e89.md) · *markets*
 - [IMF approves $3bn bailout for Sri Lanka](96b9bee1-401c-418e-b92a-3e7cfb6d59a6.md) · *ft*
 - [UK resumes payments for army’s troubled Ajax programme](cf98e693-2fc0-4050-a634-96f639305777.md) · *ft*
 - [Can smaller reactors help meet the UK’s nuclear power targets?](b2cf6c9b-7a3e-4e95-b1bf-428ad8b1d7c3.md) · *ft*
 - [How the Swiss ‘trinity’ forced UBS to save Credit Suisse](3080d368-d5aa-4125-a210-714e37087017.md) · *ft*
 - [FirstFT: Rush to rescue First Republic](b46912e9-55f8-4072-898c-ba4acdb09566.md) · *martin-wolf*
+- [Labour calls for review of impact of financial sector uncertainty on UK](6a48d3d2-20a8-4059-98fd-1965196051fd.md) · *markets*
 - [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](053fd990-669e-4795-9983-9f14d6705960.md) · *ft*
 - [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](1b1aa045-9728-410c-8eb8-6a8c26f550ee.md) · *ft*
 - [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](226dfc95-80a3-42d0-891f-841c36e181db.md) · *ft*
@@ -92,7 +116,9 @@
 - [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](2ddb5976-88f0-475c-a7a7-9df53850e816.md) · *ft*
 - [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](3d4f789e-ed68-43ba-b93a-25b66c872f03.md) · *ft*
 - [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](45007ce1-3320-4495-94dd-3f101d7cea6f.md) · *ft*
+- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](52530d45-a989-41ee-8b44-8329df0693b2.md) · *ft*
 - [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](552a2dc5-1726-4486-bdde-a3a6b293ddf1.md) · *ft*
+- [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](55447964-9998-41f5-83fb-46ee4c15c541.md) · *ft*
 - [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](58312002-97af-476f-8b3c-b2ec052a478e.md) · *ft*
 - [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](624af5e7-1cf2-4c47-b0b5-1f159c31aa27.md) · *ft*
 - [Live news updates from March 21: Putin praises China’s peace plan, Credit Suisse bonuses held back](69314f2d-5eae-4804-83d0-78d3e52e04be.md) · *ft*

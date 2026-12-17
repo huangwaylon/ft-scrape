@@ -1,6 +1,6 @@
 # 2023-03-01
 
-158 articles · [March 2023](../README.md)
+160 articles · [March 2023](../README.md)
 
 - [Elon Musk lays off 10% of staff in mass sackings](5f63bac8-55f7-46c5-ad88-9bf2f2f3cc8b.md) · *ft*
 - [Letter: One-China principle red line ‘shall not be crossed’](4953088e-1121-4079-b569-a857c487883b.md) · *ft*
@@ -84,6 +84,7 @@
 - [Brussels clamps down on ‘greenwashing’ in bond market](560f0634-63fd-4f87-a66b-8d74d518f5b6.md) · *markets*
 - [Turkey to press ahead with May 14 elections](dba2813a-5cd7-456c-a8f1-2b8889f0a231.md) · *ft*
 - [Creed III film review — Rocky spin-off series makes improbable comeback to glory](cda7a7d8-4ccb-4e31-896e-18f64b1dc5f8.md) · *ft*
+- [Cyber security: increase in cloud attacks is gain for stocks](347ab6db-32c2-4552-967f-5083bd6d6de8.md) · *lex* (technology)
 - [Persimmon: UK housebuilder is trading close to trough valuations](4cf9886a-95a5-42f8-be5e-b86d669de2ef.md) · *lex*
 - [Accountability holds the key to improved UK financial regulation](2affbe4b-dc6e-4e0d-ab92-13244ac8616a.md) · *markets*
 - [Eli Lilly to cut price of insulin drugs by 70%](85d88425-69d7-4f39-97b2-84a195cb07b1.md) · *ft*
@@ -125,6 +126,7 @@
 - [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](0bd696ba-be73-4656-8da9-57cf3be70394.md) · *ft*
 - [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](13c3ac0f-00ba-47cf-9210-b1410ba6efae.md) · *ft*
 - [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](141ac065-2c8b-4ca2-9f8d-c0b44c77504f.md) · *ft*
+- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](175f67b2-201f-4669-89e7-9414ab8007bb.md) · *ft*
 - [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](1b47137a-ef60-4357-b578-e0bc902107b0.md) · *ft*
 - [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](2bbd76d6-5e21-4677-8ce7-61d7558e2512.md) · *ft*
 - [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](2fe1d7d5-9920-4478-9a63-c77790598051.md) · *ft*

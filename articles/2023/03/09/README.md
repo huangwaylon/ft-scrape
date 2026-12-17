@@ -1,6 +1,6 @@
 # 2023-03-09
 
-169 articles · [March 2023](../README.md)
+174 articles · [March 2023](../README.md)
 
 - [Letter: A drawn-out conflict in Ukraine may suit the west](eb36030c-8f5b-4c75-936b-167b646f5f6b.md) · *martin-wolf*
 - [FT Crossword: Number 17,353](cc1eb543-4c97-4613-b976-f6b7301cbab2.md) · *ft*
@@ -32,6 +32,7 @@
 - [Big trouble for two West Coast banks](8a7b76e2-f05d-45b9-acd0-cee9602211a4.md) · *markets* (technology)
 - [China’s local governments boost revenue by selling land to their own entities](f68a301a-cdd5-4d9b-aca2-492c6561ebbf.md) · *ft*
 - [How Cal Newport rewrote the productivity gospel](176c104a-32c0-4267-b122-add10e5405f9.md) · *ft*
+- [You don’t restore trust in the media by abandoning objectivity](9d1756e8-85d4-4a28-9183-e911cdf361a1.md) · *ft*
 - [Fed hurtles towards tough call on size of next interest rate rise](07f6217b-36db-421d-a7b8-f0b347216946.md) · *ft*
 - [Investors warn Japan’s foreign bond buying spree is at risk](7adb8061-e15a-481f-a593-3bae69c0d28d.md) · *markets*
 - [The African designers turning western waste into fashion statements](194da2f9-540f-4dbe-b53e-925fc24565b8.md) · *ft*
@@ -42,6 +43,7 @@
 - [Romania’s Danube dispute with Ukraine sparks Russian propaganda claims](c981b929-3955-443c-8ca2-4ac473c3933d.md) · *ft*
 - [Military briefing: Ukraine’s battle of diminishing returns for Bakhmut](4ad0fddd-eba6-4b8a-86d2-df847919969a.md) · *ft*
 - [Is Mexico slipping into autocracy?](6f3a4383-9eda-4d4f-99ec-96081edd5861.md) · *ft*
+- [Britain’s stuck economy](bfcb084b-792e-44b8-bb72-2ac80e8817a2.md) · *ft*
 - [Private company valuations defy fall in listed stocks, adviser says](7acbc7c6-55c1-4b3a-89c7-129944ac2990.md) · *markets* (equities)
 - [Data rises up the EU antitrust agenda](be2ad18d-7b2b-4237-ae7f-7fac60af5731.md) · *technology*
 - [Why a deadly shipwreck won’t bring a breakthrough in EU migration talks](6131f330-9a47-4044-98fe-456d71c3cccc.md) · *ft*
@@ -106,6 +108,7 @@
 - [Lunana: A Yak in the Classroom film review — Bhutanese slacker story plays it cool](47af1b3e-20a5-4c6c-a061-a9514371385a.md) · *ft*
 - [Brexit revived Scotland’s independence debate, but its next steps are unclear](a8bbd0d2-fc2e-4317-8353-3651ab3b6021.md) · *ft*
 - [Champions film review — Woody Harrelson leads salty-caramel sports comedy](80024e25-93c7-40da-9eca-33804eb18862.md) · *ft*
+- [Luther: The Fallen Sun film review — Idris Elba’s detective decamps from BBC to Netflix](c590974f-3be7-4257-8804-0c3613ae8cb8.md) · *ft*
 - [Scream VI film review — genially smartarse sequel stays one step ahead](bf05917b-1691-483c-a058-cd36451ed220.md) · *ft*
 - [The financial markets go down the rabbit hole](481bbc43-550a-4b98-afee-0a87eb3c7513.md) · *markets* (gillian-tett)
 - [Joe Biden proposes big tax rises in budget to shave $3tn off US deficit](a81fa26e-3890-4727-ace7-dc9d16d13a76.md) · *ft*
@@ -160,8 +163,10 @@
 - [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](930d3f70-c411-4261-8c5e-927205360029.md) · *ft*
 - [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](9aaa6f22-304f-407f-bae5-6c7a9659595c.md) · *ft*
 - [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](b4331063-312c-456d-a35d-88d3a487aff6.md) · *ft*
+- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](b47733b9-d286-4fb4-92f4-c067b4c7b034.md) · *ft*
 - [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](c6bd8536-bb20-4e8f-96f6-f3eb61b0d389.md) · *ft*
 - [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](ced07026-5d99-42c5-9a31-5b301b5ab744.md) · *ft*
+- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](d0f60a72-3ec4-465b-9e32-bda5883ebcd7.md) · *ft*
 - [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](d730b863-9c45-41ac-b495-665140ec68ad.md) · *ft*
 - [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](e54f49fd-742a-4644-b399-e03bfbfc080f.md) · *ft*
 - [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](ebfb3b5a-f00f-4a4a-b611-9d6aa4ecd710.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-03-07
 
-152 articles · [March 2023](../README.md)
+156 articles · [March 2023](../README.md)
 
 - [Magic brews: a guide to Melbourne’s ever-changing coffee scene](cc12d67e-7cf3-453a-a75e-52e38da88b39.md) · *ft*
 - [Letter: London listings vote with their feet on Sox regulation](4d95b2cd-01e9-42fa-9905-0f2a0922e77e.md) · *ft*
@@ -10,6 +10,7 @@
 - [China’s lowest growth target in decades signals era of caution](c51c202e-aff8-4019-a34e-a6f94baca024.md) · *ft*
 - [Letter: Good Friday deal did not cause Stormont stalemate](ab61cf99-a7a5-48c1-85f2-3cbb9fda1a7d.md) · *ft*
 - [Don’t just blame the regulator for London’s failed American dreams](b5fbc43e-3af9-4641-8b2e-f85575a1132b.md) · *markets*
+- [Failure to sustain defence spending would imperil Nato pledge, MPs warn](4ad9bc63-12aa-4bf9-b4f5-b0ad63f87a0b.md) · *ft*
 - [Grants for short courses in England will exclude over-60s, ministers say](1d99cad6-abf1-4e13-8127-67f784a6ed45.md) · *ft*
 - [Letter: Reviving equity markets should have been a Brexit priority](02d5e6e4-4784-49e2-b377-1bca1e67660d.md) · *ft*
 - [Former Health Secretary Matt Hancock’s WhatsApp messages leaked](67452117-1f5f-4927-b727-bbaa9a165d75.md) · *ft*
@@ -71,6 +72,7 @@
 - [Mexico’s peso hits five-year high on interest rates and US benefits](45185d78-3f90-4404-a721-55945c4a6841.md) · *markets*
 - [N26’s top executives warned co-founders over ‘dysfunctional’ leadership](167d0b27-ab10-44f0-b82e-52670bbe59a9.md) · *markets*
 - [Spain seeks right to stop Ferrovial from moving to the Netherlands](e61a1fc2-eb8e-4c11-9b18-bc13405ab5d7.md) · *ft*
+- [Hedge fund lawsuits pile up against LME a year on from nickel chaos](0eb16bf4-868c-46c9-b164-95cc82e2804e.md) · *markets*
 - [The Real Work by Adam Gopnik — the mystery of mastery](70f86efe-0299-4ce5-a5ca-e6aa8901435c.md) · *ft*
 - [English Touring Opera’s Il viaggio a Reims is an inspired choice — review](70c19d04-079e-4ddf-91f4-1a0925fc3ba2.md) · *ft*
 - [Orwell’s Animal Farm recast as a shrieking, in-your-face opera — review](1320cba0-2fc9-4043-8509-3915483e007d.md) · *ft*
@@ -117,8 +119,10 @@
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](2026db44-0f21-4133-9232-ff5e7c4d3094.md) · *ft*
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](22a4f99a-95b0-4352-9ec8-1784600451ea.md) · *ft*
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](2d09e671-227c-4f30-8b9e-97835e801182.md) · *ft*
+- [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](2d882f37-59d4-4557-880c-451f51b0ad5e.md) · *ft*
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](347177af-b433-4d61-9e67-ecf6c099ec2e.md) · *ft*
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](3f7091b5-799c-475b-a470-5aa6c4f4ef4a.md) · *ft*
+- [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](4896182f-49ad-4e71-bcd7-bd469aeece7e.md) · *ft*
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](4bfdf036-2cfd-4b63-b949-e5c14ea1eae8.md) · *ft*
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](6465191d-f9eb-45a8-8bd4-6393884ccfb9.md) · *ft*
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](69a09235-54db-42df-a58c-fadc3ea4d2af.md) · *ft*

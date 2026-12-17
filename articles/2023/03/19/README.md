@@ -1,6 +1,6 @@
 # 2023-03-19
 
-90 articles · [March 2023](../README.md)
+98 articles · [March 2023](../README.md)
 
 - [Longtime China investor Anatole to open ‘outpost’ in Singapore](1c9fe4ee-64a5-47af-916d-c61ea289d421.md) · *markets*
 - [India’s Narendra Modi has a problem: high economic growth but few jobs](6886014f-e4cd-493c-986b-1da2cfc8cdf2.md) · *ft*
@@ -61,27 +61,35 @@
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](3851021e-b9e9-4a9e-9d40-47324edeb1e1.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](3d13ac4e-a463-465a-9d85-84a69e948f5a.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](3ed6bae9-f584-49be-b691-161bba271877.md) · *ft*
+- [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](3f020c65-c76f-4344-8660-9582a8d404c2.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](424b4cb3-7880-4121-93ce-ed8c947e9327.md) · *ft*
+- [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](4a530844-4243-402c-a295-4036c2798060.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](4fd9dacd-e6dd-48ca-86e1-caeea1824b9f.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](5085aa2e-711a-4441-8083-a14db35334aa.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](510507c2-070c-48fe-9b10-c835bffa39dc.md) · *ft*
+- [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](550702fe-ea6c-46ea-b97e-4cdfbaeebaed.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](56676715-7e4f-43bd-b5ef-f610daeda9ca.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](569813ca-c009-46f1-86cb-0500c61a92a1.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](5a9da44c-e6a8-4539-a45e-04cd1e7dc7a8.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](6228f598-c8b7-43a3-bc8c-4b7cd1a22976.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](6d1a16ea-5bda-4707-8c83-9d4f9e994e58.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](758df51d-1b2e-4266-b60a-a8f6123c29cc.md) · *ft*
+- [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](7e9093c0-5472-443d-b3bd-ae923e5d8f85.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](8fe2c1ae-839a-4d65-bb6e-182ef2da95fa.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](9523aee3-03ca-4c65-9184-f7ab98f54f48.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](9c245442-4c69-44a8-857d-f037b9dc984c.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](9f2caac8-18de-4ad3-b6ea-f8b36f3a9b03.md) · *ft*
+- [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](a0cc4fe3-42a1-45f8-9b8e-1c71bc84bf88.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](a1d626ec-0841-4970-b537-aa43940c80db.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](b6ef8600-58e9-48bb-8db4-ae43297b843a.md) · *ft*
+- [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](bbe83ac1-b42c-422b-a307-b365bbe12d41.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](bd2286f4-c361-43c9-973d-fe0b58938bfc.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](be6cfdf3-7d35-48e8-b687-78ce7e857354.md) · *ft*
+- [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](be70112d-a3d6-433f-9ed8-4d4b602f1f23.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](c2d13563-eca1-424e-bc7b-37dfb4faba79.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](c4d4ef1e-fefb-4550-a075-62edda4175e1.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](c7475de4-f9c8-49c2-858b-b832eee8c539.md) · *ft*
+- [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](cb22c9a7-e956-4898-a728-5d46a5544ace.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](cc146022-5f7c-4e4c-94da-c2ee9f27fd77.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](d4ba9831-0f1f-4fa5-b627-31df382b651e.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](e3831894-d3e7-4ee1-b3fb-3bde8eaefe4b.md) · *ft*

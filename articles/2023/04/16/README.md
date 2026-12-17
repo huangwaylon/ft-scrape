@@ -1,19 +1,56 @@
 # 2023-04-16
 
-15 articles · [April 2023](../README.md)
+52 articles · [April 2023](../README.md)
 
 - [The passion and politics of my mother, Charlotte Perriand](a8880b50-c9ce-44e8-af3f-cdc817183dd7.md) · *ft*
+- [Military briefing: Ukraine’s ‘high-risk’ bid to breach Russia’s fortified frontline](01a819c0-82f5-4eb3-b012-9dc97d93cde6.md) · *technology*
 - [Telenor says bruising Myanmar exit helped prompt rejig of Asia business](438ba48c-d606-41f7-be5e-3e2631001e33.md) · *ft*
+- [IMF calls on African nations’ creditors to step up debt relief efforts](421e8fce-b408-46ca-acd8-a3aa3524e3b9.md) · *markets*
+- [Behind the scenes: who are the FT’s crossword compilers?](d1a69036-ce24-493f-97b3-2f752d7dd0d0.md) · *ft*
+- [Mohammed Alardhi: the fighter pilot on taking the controls at Investcorp](1d0a66ae-1196-45a4-8713-e6d996b5890e.md) · *ft*
+- [Swedish pension fund chair faces dilemma after $2bn US bank losses](7a4de3c4-72bc-4dd1-bc6f-d0884b933918.md) · *markets*
+- [Four unmissable art exhibits in Rome](80477815-66cc-4211-a2d8-d9af9806b670.md) · *ft*
+- [Brazil urges international action against illegal gold trade](1aab554d-0e33-420a-bf12-2a7edc40c5d0.md) · *markets*
 - [Tipping point for global power generation heralds decline of fossil fuels](a4e2be19-7b4d-49ef-aa66-ded5f6d2ed61.md) · *ft*
 - [BT holds China-Taiwan war game to stress test supply chains](bb1f4951-eef5-4b3d-990a-f29d6fa28d54.md) · *technology*
 - [Somalia rebuilds: ‘the glass is now half-full’](0b968db2-2b34-482b-8ab0-946c2d2cceb4.md) · *ft*
+- [NHS data specialists oppose Palantir’s bid for £480mn contract](2574c49d-2aa4-47e8-9923-35c7aeeb2d3f.md) · *technology*
+- [G7 ministers agree to accelerate phase-out of fossil fuels](92cf7345-6da0-4903-9993-7ef291af921c.md) · *markets*
 - [Hot property: five homes for sale in South Florida](46e8b81f-19de-4e9c-a96b-d0e21ad3f219.md) · *ft*
+- [Rate rises test Charles Schwab’s tactics in US brokerage price wars](974569b1-ab75-4030-b49c-03c9eb007821.md) · *ft*
+- [What will Chinese GDP data reveal about the economic rebound?](6b99fd5e-c5e0-4130-a5d7-162c24a72fcf.md) · *markets*
 - [Community Windpower calls on government to scrap windfall tax for new projects](25c8ac98-1c0a-4944-86c2-e0e93ce43ee1.md) · *ft*
 - [Nurses in England ready to strike all year if needed, union head warns](9df25167-b059-4e70-a761-4696efbc1c6f.md) · *ft*
+- [Money market funds caught up in US debt ceiling stand-off](a974647d-cba0-433b-ac82-4cd08a0345aa.md) · *markets*
 - [The UK’s future depends on improving economic performance](55f6af78-4b0c-4944-a626-dbba109474ef.md) · *martin-wolf*
 - [Pentagon leak is a new blow to American security](1cfe7199-09ad-4460-ba9e-e5e45f9419c0.md) · *ft-view*
 - [Poland and Hungary defy Brussels to halt Ukraine grain imports](7bbd9ba2-81e4-463c-a6e2-67362a4d10a8.md) · *markets*
+- [Russia’s myth-making in Syria was a template for the horrors in Ukraine](02106f28-0b7d-4684-8579-9973c33ea3ca.md) · *ft*
+- [Merck buys Prometheus Biosciences for almost $11bn](c92946ef-a240-4a79-a9a5-0028bd252051.md) · *ft*
 - [Why jewellers have a case of the blues](09114a1d-b741-4ca6-b25d-e48b838375a6.md) · *ft*
+- [Check-up on China’s economy](4f8f8202-7a4c-4e1d-aa88-d6a8ee46b7f3.md) · *ft*
+- [Sudan conflict pitches military leaders into struggle for control](b75628bb-e042-4116-8ba8-f6593d8432b3.md) · *ft*
 - [UK looks to mine potential rich seam of critical clean-tech minerals](de0129f2-a9ab-4e65-8a92-bb5e72be4cb1.md) · *markets*
+- [China hit by surge in Belt and Road bad loans](da01c562-ad29-4c34-ae5e-a0aafddd377c.md) · *markets*
+- [FirstFT: Global regulators set sights on stricter banking rules](c293c4a3-6187-403d-b180-3a6acbc1b001.md) · *ft*
 - [UK aviation group says cutting emissions will raise ticket prices](997e9913-8486-4981-b4d8-2836728e98e1.md) · *ft*
+- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](0608ed27-6df4-4863-b295-b8167a3f1358.md) · *ft*
+- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](0990c3df-664b-424a-a951-26e02e520dd7.md) · *ft*
+- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](0dab6bb8-a5a0-4863-bf1b-c23f5be26c02.md) · *ft*
+- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](0ddc3fd6-d497-420d-88fd-b4f9be70c32d.md) · *ft*
+- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](11dd2ac8-afcd-4060-92ae-b3e79780c2de.md) · *ft*
+- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](136dff1f-4b86-47b8-b16f-0b180ffc2aea.md) · *ft*
+- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](19de0583-1cca-4b55-8e22-41883809e714.md) · *ft*
+- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](1bb67475-36a7-40da-a9b4-bdfb7562f1d6.md) · *ft*
+- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](285cae72-426d-4f98-bbbe-e0b18489e745.md) · *ft*
+- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](3e759e5e-a53e-47a6-9646-8ddb65edbe57.md) · *ft*
+- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](53cbfbe8-42c6-4e1f-b90f-67a2bfa62581.md) · *ft*
 - [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](82cfb361-035b-4ee8-a62a-77f5aba5c754.md) · *ft*
+- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](8b7bdfca-b8a2-4c9d-80ea-d9feeee6dc49.md) · *ft*
+- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](8f75b2eb-b010-4295-9f6d-60fe0f0e9b99.md) · *ft*
+- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](bfc8cfc4-7055-49e6-868c-1ba0508b0d2a.md) · *ft*
+- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](c2af07c9-cb73-4392-b3ea-fe0b3b0f0df3.md) · *ft*
+- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](cdff6a19-2071-4820-b616-82dd8ea67e22.md) · *ft*
+- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](d33cd370-fe87-43a7-841e-c0dfd10e8d5f.md) · *ft*
+- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](fa8ed377-2899-44de-8d73-6e71408336d6.md) · *ft*
+- [Live news updates from April 17: Corporate defaults surge, Treasury bills sell at 22-year yield high](fd7117cb-cefb-4f61-b4c9-3d5972b57908.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-04-09
 
-36 articles · [April 2023](../README.md)
+37 articles · [April 2023](../README.md)
 
 - [Pakistan’s economic crisis puts healthcare costs out of reach](d1fa8bb9-ff22-446e-af24-83a0b6a306e7.md) · *ft*
 - [ByteDance posts record profit despite TikTok losses](b990b325-5af1-4713-b8d0-580b823cad3c.md) · *technology*
@@ -10,6 +10,7 @@
 - [The City workers who swapped the office for the great outdoors](a3a1a5bc-c7cc-471a-8303-3011590384e7.md) · *ft*
 - [Ambition is needed to rebuild trust in multilateralism](8af4ed19-4cf5-40d6-9e94-6e0abb591556.md) · *ft*
 - [Therapists sound alarm on BetterHelp’s rapid UK expansion](b49d875d-76f8-4451-8ca2-1ad2fba0ebb5.md) · *technology*
+- [Russians search for bootleg solutions to overcome payments sanctions](faf49f59-d059-48b9-98c3-6b1d675cfba9.md) · *ft*
 - [Civil unrest overtakes terrorism in insurance claims](729cb7fa-657c-4624-8dcd-8b7c60275091.md) · *ft*
 - [Can Warner Bros Discovery win back Hollywood?](db177b75-0d53-4dde-a9e4-c0f36b9bf913.md) · *ft*
 - [UK commercial rent collection dips for first time in two years](3fd9f86f-44b6-445f-83d8-7eaaf8ddc187.md) · *ft*

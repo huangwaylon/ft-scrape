@@ -1,27 +1,109 @@
 # 2023-04-18
 
-23 articles · [April 2023](../README.md)
+105 articles · [April 2023](../README.md)
 
+- [Japanese carmakers’ China sales hit by sluggish EV rollout](767b5d54-7781-400b-bcf3-16959ee7ec20.md) · *ft*
+- [EU bonds have not lived up to high expectations](dc82d584-4961-4af3-ab32-eb504bb3e375.md) · *markets*
 - [We need to do something about bunged-up Britain](4b9da52b-7c25-4d5c-89fc-521bacbb9144.md) · *ft*
 - [Money and relationships: a crash course](1291b3b0-02d5-43f7-9502-f375ce598ab5.md) · *ft*
+- [Investors bet US dollar has further to fall](c11dca60-fbaa-41f8-bae8-ee287bae9540.md) · *markets*
+- [EU ban on forever chemicals would hit bloc’s green transition, warns top industry boss](197ca0c8-0a4d-4794-bc46-796139821f3d.md) · *technology*
 - [Why countries are jostling to attract migrant workers](71d0c975-6748-4fa0-b0e9-b7d79e6d6435.md) · *ft*
+- [Pension fund Calstrs braced for writedowns in $50bn property portfolio](94c2ef28-4acb-4d7e-ad53-073d3a90938e.md) · *markets*
+- [How English football became hooked on gambling](9c3713ab-4317-4205-96ce-1075ecc5f865.md) · *ft*
 - [Teck Resources bullish on top investor’s backing as it battles $23bn Glencore bid](311a6e55-6991-4d90-b7e6-38d588e86f86.md) · *ft*
+- [Private equity: how to buy a £6.8bn company for £200mn](cc6b67c3-c2d0-4768-b3d5-0ae03a847578.md) · *markets*
+- [Chinese genetics company targets US despite political tensions](cc905012-f264-4e87-8171-8e7e243c5d51.md) · *technology*
+- [Michael Dell says customers are demanding less reliance on China](d6dc3fe2-f56c-4346-9a55-f1055967b1a5.md) · *technology*
+- [Abrdn cuts jobs as cost pressures grow](27dec559-37c2-45d9-ab09-f554ba39abaa.md) · *markets*
+- [EU faces last-ditch challenge from exchanges over trading reforms](745ac93f-b25e-4c4c-b09c-1db932c2b144.md) · *markets* (equities)
+- [The farmers challenging the EU’s green agenda](c3d5212c-b289-4b00-8e41-fd0bc5827922.md) · *markets*
+- [Spain and Portugal tackle property crisis by embracing public housing](abd093f1-0a36-4989-bd38-e7cc3ea6bfca.md) · *ft*
+- [Grace & Savour — an epicurean escape in the West Midlands](eee4c2e4-38e1-4e6d-9943-8babceb2781f.md) · *ft*
 - [Former NFL player to acquire $7bn ETF shop](24f78941-7c4e-48cf-965c-daf2b47e1e56.md) · *markets*
+- [How can I cut the risks of an English divorce?](545f90ac-d0b9-4cc0-8022-170ee47d61aa.md) · *ft*
+- [Ecuador’s president vows to dissolve congress if it tries to impeach him](e19489a1-a63f-4d70-abaf-379dc63c18e2.md) · *ft*
+- [Republicans bring tough-on-crime show to Manhattan DA’s doorstep](b1e8f5eb-e161-48b8-bb28-8df65aa0df11.md) · *ft*
+- [A power struggle in Sudan](e5ae8bdf-6301-46f6-8ec8-439bc79de176.md) · *ft*
+- [Night School, Class 1: Green energy’s big year](61ebac3d-c154-41a5-bfa5-15f904f720da.md) · *ft*
+- [Wall Street stocks subdued after mixed earnings reports](fe58c6c4-d172-4211-83d0-e0ae8b69689e.md) · *markets* (equities)
+- [Why Nato trains hackers to fight Russia in cyber space](c7f445de-8111-448e-98f1-d5f15a258b33.md) · *technology*
+- [Ofgem tightens UK guidelines for forced prepayment meters](2814b1a0-cd57-409b-b186-4b061c84d20c.md) · *ft*
+- [Strong wage growth hands Bank of England tough decision on interest rates](df88856d-d3c6-4f08-9d9a-e061c4497f6a.md) · *ft*
+- [GSK bets on cough drug with $2bn deal for Canadian biotech](9ddcf018-dbdd-4567-b317-63166c95c5be.md) · *ft*
+- [FTAV’s further reading](6aa7b779-bdb7-44b1-bdbd-915cf46927c7.md) · *alphaville*
+- [Apple signals iPhone push in India as Tim Cook opens first store](0a45ff35-f0ef-45eb-8fa4-42d39aafab0d.md) · *technology*
+- [Sunak’s maths policy is at odds with his tax-cutting ambitions](d2d10790-7c6b-41c3-9545-e8c0712bc060.md) · *ft*
+- [Five takeaways from China’s first-quarter GDP data](a8f4e015-2b00-4f30-81ca-1dd087f6ab55.md) · *ft*
+- [THG boss says company will ‘double down’ on profits focus after annual loss widens](37dcb065-cf15-4bd8-8faf-fb77e047f37c.md) · *ft*
 - [EasyJet boosts profit forecast as demand soars](785af73c-7ef3-4d97-9d2e-d0698d039adc.md) · *ft*
+- [ChatGPT vs the markets](c76cd6c0-e965-4c76-beec-e0b2deafd1ec.md) · *alphaville* (markets, technology)
+- [SNP treasurer Colin Beattie arrested as part of party finances probe](99eb86fa-af9f-4cd2-88fb-5d5407fbf416.md) · *ft*
+- [G7 backs Taiwan after Emmanuel Macron’s comments sparked backlash](bee2c04a-9e4b-4248-9246-4b892a0e2a34.md) · *ft*
+- [Greener getaways](c0990e3e-99f6-4ff8-b73b-2cc99630c719.md) · *ft*
 - [Vladimir Putin visits Russian troops in occupied regions of Ukraine](11bf5517-e2d2-4c08-b65e-e74526b0f9e9.md) · *ft*
+- [Are you worried about remortgaging?](f68b357d-c75e-4847-9062-03b1e433ce54.md) · *ft*
 - [BlackRock avoids 60/40 portfolio despite stock and bond rebound](00f7d77d-292f-48c7-892a-fcb8cc6683a5.md) · *markets*
 - [Public Enemy’s Chuck D on sketching, satire and 1980s graffiti: ‘Most of it was trash’](74aa5373-33f5-448b-ba22-83e86aefc83e.md) · *ft*
+- [Savile Row is back in style — so why is the street so empty?](70ac37b8-d49d-402c-8fa6-240578773e4c.md) · *ft*
+- [Inside the flood of clean tech investment in America](b46b6780-af0d-4d64-8782-7aeb608e569f.md) · *ft*
+- [Why Europe and America will always think differently on China](e007e9c4-81de-49ff-8bee-2776a06eaec8.md) · *ft*
+- [UK food and drink sector hit by surge in corporate insolvencies](9f8fb564-d790-4c0a-85f3-485241f4272e.md) · *ft*
+- [UK insolvencies rise 16% in March as higher costs hit businesses hard](7148059d-1c29-4d29-a11e-913a3401e5e8.md) · *ft*
+- [Tunisian opposition leader detained as authoritarian crackdown accelerates](61a0a096-7fb0-4e8c-b308-fe835c52b691.md) · *ft*
+- [Bank of America plans 4,000 job cuts despite strong results](e5c392ba-7357-42c0-9a6b-6720769be32e.md) · *ft*
+- [Goldman Sachs hit by trading slowdown as it accelerates retail pullback](e97f5fc9-fc6f-4b55-9dc9-95808744a18e.md) · *ft*
+- [Two police forces in England rebuked for unlawful recording of calls](f59f521c-a2ab-44bd-b07c-e4fc59d93be3.md) · *technology*
+- [Saudi foreign minister meets Assad in Damascus on first visit since 2011](a0c93014-1d82-48ef-a54c-5ccb5c199416.md) · *ft*
+- [Evan Gershkovich loses appeal against pre-trial detention](f78eba2c-4068-4b86-a372-e928ff357469.md) · *ft*
+- [Entain: waiting for the US pay-off](cf281a48-fe9a-4c82-b2ec-cde22efcf262.md) · *lex*
+- [Liontrust in talks to buy Swiss rival GAM](daf890ae-6f68-449e-afac-be79d523294b.md) · *markets*
+- [Shipping group CMA CGM in talks to buy Bolloré Logistics](7ded4161-9531-4d7e-a073-e326a5fcd5c8.md) · *ft*
+- [Breaking Stormont impasse requires action by London, DUP warns](dc95a7a4-4b78-4f1e-8fa0-4113c0f8d3dc.md) · *ft*
+- [Kaija Saariaho’s Innocence is clever but cold — review](49618cde-3829-42ad-b0d3-798f22808c62.md) · *ft*
+- [Pernod Ricard to stop Absolut vodka exports to Russia after Swedish outcry](a70d4a3f-d967-4a2a-bf8b-684df12e9dbb.md) · *ft*
+- [VW to launch €1bn Chinese innovation centre 100%TechCo](85a0166c-0810-42fa-a543-522829a5f5d0.md) · *ft*
 - [‘Bold, subversive’ novels make shortlist for the International Booker](29e4ea7e-a63c-43ea-9b8d-99183d461ac2.md) · *ft*
+- [The wild beauty of foraged flowers](95e4c559-ba5e-4e34-9ff5-f45377e9942b.md) · *ft*
 - [‘All round us prices have climbed up’: Brooklyn’s record-breaking luxury rentals](1825f452-e624-4ff2-b700-4ff06bbbbd69.md) · *ft*
 - [Johnson & Johnson reports loss after taking $6.9bn charge over talc claims](32c11fb7-bb10-4b3d-96cb-e8e09367d439.md) · *ft*
+- [The future of interest rates is a riddle](c3491bc1-1251-4274-acfd-c7a24a236b5e.md) · *martin-wolf*
+- [Lockheed Martin: investors are still waiting for the Ukraine sales bump](80840949-8237-4ee1-bdcb-e525b4b8308b.md) · *lex*
+- [The implosion of the Scottish National party](eab50548-a809-45ec-9e4c-7ee5a761afae.md) · *ft-view*
+- [Goldman Sachs: top adviser learns that most M&As do not pay off for buyers](5c6b6356-e6ad-4093-8b5c-9ede11def3e2.md) · *lex*
+- [Brazil criticised by west over stance on Ukraine](a07d2c48-83a2-4655-ae0f-f455c97e5343.md) · *ft*
 - [FirstFT: Fox settles defamation case with $787.5mn payment](c42712f6-ac6d-441c-b9ea-3fb091d32c0c.md) · *martin-wolf*
+- [BBC chair’s position in balance over ‘grim’ conclusions of draft report](d2ee7d01-0fe4-48f9-b134-993395a1c5d2.md) · *ft*
+- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](07cfd290-7639-4d8a-b640-01ee967e4d6c.md) · *ft*
+- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](0c742471-c6b9-4d0a-85f8-4e19642d810e.md) · *ft*
+- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](2a391c72-2c68-4de3-a8c4-57633169832a.md) · *ft*
+- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](46db2fbd-faee-4ea7-b9ab-84b87155a6aa.md) · *ft*
+- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](4bc18633-1b6a-4785-a630-5a55deee1300.md) · *ft*
+- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](5e9c114c-f395-4d88-b02c-eb5c6916adee.md) · *ft*
+- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](5f55f873-bd3a-44c3-b27d-0620d3771c5f.md) · *ft*
 - [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](6bd7f7e8-f6d9-4d05-9897-6f1bc6825968.md) · *ft*
 - [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](727a06e6-2a7e-4df4-83a0-8808269c0e79.md) · *ft*
+- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](730e5d76-1da1-40b4-9a29-37e6dfec43cf.md) · *ft*
 - [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](74c6d6cc-05cc-451b-990d-cc68434197e2.md) · *ft*
 - [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](7932d0ae-531d-4083-b973-5bfff06ea39a.md) · *ft*
+- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](896f80f0-b01c-4044-875c-b3d004180b6f.md) · *ft*
+- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](8c617199-3396-4ec3-90be-ca0a0773c63b.md) · *ft*
+- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](95ca10c7-87c0-4c1d-8527-56d0d635f03b.md) · *ft*
+- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](98486b96-77b8-4cc6-aea8-85ddccaeced3.md) · *ft*
+- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](ab17efd8-5796-4730-8099-c673eacdb7b6.md) · *ft*
+- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](b37c5be4-9539-4cc6-874f-a3c38c0302ec.md) · *ft*
 - [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](b67f3a6c-6a0d-4639-903e-f146bdd2d083.md) · *ft*
 - [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](bb7d42a8-326e-4b89-a48f-de824b01f77b.md) · *ft*
+- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](cd6fdbef-d2ab-450c-9d1a-0b73561f564c.md) · *ft*
+- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](e8e2de61-95c8-4b89-a578-30d42e372f54.md) · *ft*
+- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](f3836120-b95f-44e6-b6dc-1103589b740d.md) · *ft*
 - [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](fb11a831-3393-47b3-89be-e02d91f9b902.md) · *ft*
 - [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](fe8bd4e9-b35c-4a96-a4ac-8633e41ef1bc.md) · *ft*
+- [Mexico’s leader criticises move to block military control of National Guard](cedc1b80-0991-4eea-9c73-b8203bddd62a.md) · *ft*
 - [Letter: Declining birth rate is not a cause for alarm](108f657a-0f1a-4c79-88bf-757207ba5649.md) · *ft*
+- [Letter: Article on second homes ignored the climate impact](b412217b-6d5a-4311-b4e9-0bc7b84f0cf1.md) · *ft*
+- [UK warns of attacks from new ‘Wagner-like’ Russian cyber hackers](18872afa-8758-48e2-a135-6103f9541d41.md) · *technology*
+- [Central London house prices suffer biggest annual fall since 2019](ab120f92-fa1b-4094-aff1-38f136bb104f.md) · *ft*
 - [UK needs higher standards for low-paid workers, says think-tank](4a9f95c4-7693-43e7-87a5-d96a590feb14.md) · *ft*
+- [Correction: tech skills](912d78ea-a592-40e3-8339-8977593af02d.md) · *ft*
+- [Correction: General Sir John Wilsey](2a980085-79d3-40e3-b971-2d87e148d357.md) · *ft*

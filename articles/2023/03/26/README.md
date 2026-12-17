@@ -1,17 +1,20 @@
 # 2023-03-26
 
-98 articles · [March 2023](../README.md)
+103 articles · [March 2023](../README.md)
 
 - [FT Crossword: Number 17,368](212730e2-c485-477d-a357-825ae9c1c81a.md) · *ft*
+- [Japan remains free from the tyranny of tipping](0438bf8a-e933-4ec1-8ee6-c06ed9640949.md) · *ft*
 - [Japan’s Daikin targets India as air-con and heat-pump manufacturing hub](a677c087-ef43-4100-9705-27e131846625.md) · *ft*
 - [China’s richest county suffers export slump as US tension hits factories](0b92d490-75b4-46bc-a5dd-819ad4409b78.md) · *ft*
 - [Japanese banks take post-SVB hit over bond fears](1d9d93ef-4551-42fd-a89d-4afbb67e162d.md) · *markets*
 - [Perfectly peaceful Puglian retreats](27766f2f-f704-4652-a2c1-6f885f179744.md) · *ft*
 - [Properties that make a splash](bf538d5d-884e-4b3f-ba7d-daacfbe9e916.md) · *ft*
+- [Russia embraces China’s renminbi in face of western sanctions](65681143-c6af-4b64-827d-a7ca6171937a.md) · *markets*
 - [SoftBank’s LatAm fund co-head commits to further investments despite losses](1c20ce62-f38d-4a69-a061-42e10b187978.md) · *ft*
 - [City braces for tighter regulation after banking turmoil](7263cf7a-24f7-4ba8-a624-cccacc4d68a8.md) · *markets*
 - [‘A devastating impact’: SVB’s collapse leaves start-ups with a funding hole](9f8c506f-f01a-448e-ab4b-6c7fcd060422.md) · *technology*
 - [The teen mental health crisis: a reckoning for Big Tech](77d06d3e-2b9f-4d46-814f-da2646fea60c.md) · *technology*
+- [Can private tech groups reduce cost pressures on Britain’s NHS?](080a109f-d61c-4793-ac9b-5c13306f73a5.md) · *technology*
 - [Panama warns of surge in US-bound migration through deadly jungle](0d112f4b-c818-4360-8362-2b14cf0d4ff8.md) · *ft*
 - [German defence minister shoots to fame as country pivots on security](62ba607e-97c5-4927-bff7-52ea52be1ac2.md) · *ft*
 - [Why five days in the office don’t add up](f9762bb3-644d-4f89-9209-bf1d56724f5c.md) · *ft*
@@ -69,6 +72,7 @@
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](75564d3c-c4a2-45f7-b1d5-0a76aa1d80f4.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](783ed5ab-14e0-4ecb-8056-44369d6a5350.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](7ae8f907-2bb7-4de5-9963-98491247e102.md) · *ft*
+- [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](7b5ef075-85c9-4305-810a-1f3cdd3c742d.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](80a7cf13-1e5e-4469-8161-afefef593f81.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](88f11966-c5ae-40a1-9935-3328c79e1a65.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](8b2c32bf-f195-45eb-b5dc-be37a7576463.md) · *ft*
@@ -82,6 +86,7 @@
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](b428368d-2cab-4982-b424-60d1b2ec58a4.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](b9bbba19-90b5-4b0c-a860-3a491d54bed1.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](c56c1ebd-1ca4-415d-804d-834fdaa37a79.md) · *ft*
+- [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](c87c149c-4b95-44e7-a772-e04863d880f6.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](cadf39cc-5786-4063-84db-65ab5435b897.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](d22c1dab-2073-46c1-8ba1-642316cc4b2f.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](d31da168-227e-452e-aee0-5b3ff1364580.md) · *ft*

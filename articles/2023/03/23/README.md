@@ -1,6 +1,6 @@
 # 2023-03-23
 
-139 articles · [March 2023](../README.md)
+149 articles · [March 2023](../README.md)
 
 - [Letter: Credit Suisse, ‘cocos’ and administering the last rites](986f78ce-c16e-455e-8f15-38752ae8d7db.md) · *ft*
 - [Letter: England’s high-speed rail project has water solution](dc4d31d7-11c9-4455-8f72-106df4e49b85.md) · *ft*
@@ -11,15 +11,18 @@
 - [Letter: Return of what terrified investors in 2007 — but now it’s bonds](03ee70fe-e7e4-42ee-9829-5a02e01718db.md) · *gillian-tett*
 - [US businesses shy about attendance at China’s Davos](a4478d7f-3486-4ff0-b6aa-fb8d2e79ed07.md) · *ft*
 - [Boris Johnson tells Commons Privileges Committee he did not lie](52500fa6-4c44-4787-a174-d02ed9d4e5ae.md) · *ft*
+- [US stocks finish higher after choppy day of trading](26a0c2f7-77e1-46dc-8374-b68d046133a8.md) · *markets* (equities)
 - [Ditching Mifid research rules will help London market but is no panacea](a3c424f0-aea7-42e1-bd9c-2032ace7b44c.md) · *markets*
 - [Samuel Ross – master of the multidisciplinary space](0ebd762f-16be-40d6-877e-40b8d3699d78.md) · *ft*
 - [UK to review security at Indian High Commission in London after breach](98753df6-6b8b-4ebb-93f3-3a7767d9adbc.md) · *ft*
 - [Ryanair restarts talks with Boeing over new aircraft order](95ded6d4-2d0c-469b-b7a1-e33aebf87619.md) · *ft*
 - [‘Close to thin ice’: looming credit crunch puts pressure on Fed](92c46ac5-6e67-4620-8798-b95a5a2fba72.md) · *ft*
+- [To Battersea Park — a return to lockdown London](17d157b6-7614-4fe6-8cde-16a8158b404a.md) · *ft*
 - [Beware the ‘sensible’ crypto crowd — they’re worse than the fanatics](29605ca8-494a-4762-bedc-43e3671226ab.md) · *markets*
 - [Broken Chord, Sadler’s Wells review — sublime music for the tale of a South African choir](3eaed309-ea86-42be-a955-e34ea57a36a0.md) · *ft*
 - [Art Basel Hong Kong shows there’s life in the city’s art market yet](f5bbbfdd-4755-4d14-b4c8-53f9ed9f1b8b.md) · *ft*
 - [Further than the Furthest Thing, Young Vic review — a volcanic contemporary classic](ce8bbfcc-f5e4-4d95-9f18-779f36e5e41a.md) · *ft*
+- [Arm seeks to raise prices ahead of hotly anticipated IPO](25ea2570-264d-472d-8ef8-3a02003e87ab.md) · *markets* (technology)
 - [Solar power: Europe attempts to get out of China’s shadow](009d8434-9c12-48fd-8c93-d06d0b86779e.md) · *ft*
 - [‘Master of clocks’: can Macron wait out a crisis of his own making?](edbcdfa3-dae0-4732-8fa1-0bbd8e175475.md) · *ft*
 - [Risk of ‘industrial capture’ looms over AI revolution](e9ebfb8d-428d-4802-8b27-a69314c421ce.md) · *technology*
@@ -39,6 +42,7 @@
 - [Powell splits the difference](939e819e-8381-4fee-8639-439847a196b3.md) · *unhedged* (markets)
 - [Talking chips and courting crypto](1449473c-e159-4e49-88c0-dfdbd04c2dde.md) · *technology*
 - [Swiss regulator defends $17bn wipeout of AT1 bonds in Credit Suisse deal](4f0c9cc8-192c-4b2b-bd78-4943d23b17a3.md) · *markets*
+- [UK brokers Cenkos and FinnCap agree £43mn tie-up](0bb10a5c-72d9-40d9-aee8-33750f0e4d8f.md) · *ft*
 - [Toshiba approves $15bn buyout offer from Japanese private equity fund](13d531e2-12c1-4db9-9b35-a3cb96eeb1c1.md) · *markets*
 - [TikTok chief faces hostile Congress in bid to fight off US ban](6f0b931f-10c3-4f85-9f30-5d9977aab459.md) · *technology*
 - [Rishi Sunak rides high amid Tory fatigue from Boris Johnson’s rolling circus](7b6243dd-95c2-4d72-9069-ee20283a606e.md) · *ft*
@@ -95,10 +99,14 @@
 - [Pro-Kurdish party switches to new banner to contest Turkish elections](920a3c40-3a0e-4147-8c33-f427e6ab6fb9.md) · *ft*
 - [Les Echos journalists protest over removal of editor by billionaire owner Bernard Arnault](958cb9d8-b9ff-430a-8074-c3e5a5e33b85.md) · *ft*
 - [Cenkos/FinnCap: merger of City brokers underscores their plight](d3c6697f-387b-464c-93c7-08814c322889.md) · *lex*
+- [DUP secretly warned against Northern Ireland trade deal demand, letter reveals](3acc0a30-253b-4f66-8034-96d8ac8313f7.md) · *ft*
+- [Fintech: scrutiny at Coinbase and Block comes amid bank wobble](2015a460-57fe-4d03-802c-0b252351f322.md) · *markets* (lex)
 - [French protest against Macron’s ‘provocation’ on pensions](01affae3-be38-4e62-a542-fd05f2e6feca.md) · *ft*
 - [Oleg Deripaska broke promises in Moscow land dispute, court told](902a6ce1-1d2c-480d-b76f-a18b5f505392.md) · *ft*
 - [February inflation surprise sealed Bank of England rate rise](62dee402-9743-4f11-aafc-edcd39b2b13e.md) · *ft*
 - [Divided Iran makes peace with its neighbours](68a830e1-f569-4cae-907b-b5546915a7a2.md) · *ft*
+- [World Athletics upholds ban on Russian athletes ahead of Paris Olympics](5ba2e913-7fec-41f8-8376-ce0ba0e7d66a.md) · *ft*
+- [Benjamin Netanyahu vows to press on despite coalition splits over Israeli judicial reform](2b224755-1274-4deb-bb99-ecbcf8501144.md) · *ft*
 - [FirstFT: US chief executives return to China](4fdd6e3b-afe4-4ded-86f9-000218038b04.md) · *ft*
 - [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](06822cc2-be15-46f8-93d1-7b2a195ae61c.md) · *ft*
 - [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](0d77271c-df50-4bed-bc4f-1a3574fdc559.md) · *ft*
@@ -122,7 +130,9 @@
 - [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](691a7b51-ba1d-464e-b8dc-6a049e0b95ce.md) · *ft*
 - [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](7ed638d5-338d-4069-9cc1-ee74f1dd66b3.md) · *ft*
 - [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](89b0eb80-a726-47dc-bb85-758ca2008745.md) · *ft*
+- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](8bd3d353-a9a8-47fe-84ac-88ed7171e9f2.md) · *ft*
 - [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](95e5ae88-d889-4d5f-8aec-a36efebc3868.md) · *ft*
+- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](9a0e272f-c569-42ba-9754-27a713044d8e.md) · *ft*
 - [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](9acf3ed9-97aa-4255-95ba-122596f8254c.md) · *ft*
 - [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](9c4975f2-8e0e-4b50-8d79-d0e95f07e309.md) · *ft*
 - [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](b14efb92-b30f-4fc6-bf20-0cfaaecaca5c.md) · *ft*

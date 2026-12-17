@@ -1,6 +1,6 @@
 # 2023-03-15
 
-253 articles · [March 2023](../README.md)
+258 articles · [March 2023](../README.md)
 
 - [Letter: Potency of Thatcher’s revolution lives on](d9f8ae20-ffd1-4a60-9f61-c915e891c8ba.md) · *ft*
 - [FT Crossword: Number 17,358](f42d545a-aa5d-4315-bd9b-5a1fcb5344c9.md) · *ft*
@@ -127,6 +127,7 @@
 - [Wangechi Mutu thrills with furiously exuberant work at the New Museum](e15f1269-7ebd-4001-8cf9-423ffa601e32.md) · *ft*
 - [Five stars for a high-energy, finger-snapping Guys & Dolls](9ad701ba-b4e2-4a77-9d88-105bc0cb044d.md) · *ft*
 - [Bloomsbury raises profit forecasts as readers escape ‘too much reality’](90c5ff2b-00d2-4019-a5fa-7de2fb0aa3ca.md) · *ft*
+- [Bolivians queue for dollars as crisis of confidence spreads](b77939bb-6fdd-44ae-845d-b807136c902e.md) · *markets*
 - [The Lex Newsletter: SVB was a bank run for the social media age](1f35d32b-fbbe-421f-8500-5b6e1663a6a5.md) · *lex* (technology)
 - [Indonesia/nickel: volting ambition of IPOs outruns potential](496e2df0-0523-4db5-b325-2aa9fe10bb8a.md) · *markets* (lex)
 - [Bonfire of the CTAs](babd74eb-725e-4cdb-b4d9-bb0f926af5ae.md) · *alphaville*
@@ -147,6 +148,7 @@
 - [Credit Suisse: Swiss National Bank must step in to halt three-way doom loop](bfb6310a-8188-4522-9b62-8e96ff6a0fdc.md) · *lex*
 - [EU to speed up work on rules for failing banks in response to US crisis](d6babb46-a25d-4378-9ed6-f861d378fb1b.md) · *markets*
 - [English metro mayors given new powers and financial freedom](677971ee-3361-479b-96ce-7a133ce02d2c.md) · *ft*
+- [Ukraine’s $3bn bond dispute with Russia set to be heard in High Court](e2ebf0a9-21d4-4236-89ec-cee5e7ca7594.md) · *markets*
 - [High sucralose doses suppress immune system, research on mice shows](c4ccd2a3-da66-487d-9dc3-f0be9c7c91c9.md) · *ft*
 - [The curse of virality, from house parties to Silicon Valley Bank](5e7f3277-be7c-4c17-85d1-8c8f33272a02.md) · *gillian-tett* (technology)
 - [UK fuel duty discount extended in £5bn Budget giveaway to motorists](bcb1baeb-84f6-479f-b430-fe671c62f996.md) · *ft*
@@ -196,6 +198,7 @@
 - [Jeremy Hunt’s R&D shake-up divides UK small businesses](ff254600-1f51-469b-be4b-b46e868eaf9b.md) · *technology*
 - [A step in the right direction on UK growth](c17d7034-40a2-4a9a-8a6d-c494ad2c20a2.md) · *ft-view*
 - [UK small businesses hit out at lack of help in Budget](f5b465b0-1c00-42ec-ba42-4fda190bc4b0.md) · *ft*
+- [UK’s jobs and benefits overhaul aims to reduce economic inactivity](ee57ba4b-97b7-43ff-9abb-10862699ce7e.md) · *ft*
 - [Jeremy Hunt’s giveaways will have a marginal impact on UK growth, says watchdog](1e46b2b8-aa58-4bbb-aca1-eb98c818302b.md) · *ft*
 - [US defence secretary Lloyd Austin speaks with Russian counterpart over drone incident](68ec45a1-d792-4df0-a513-6089ba0d6ec4.md) · *technology*
 - [Regulators say Credit Suisse is fine so please chill](6a5604a7-881b-455f-83c2-a2e3189c5ea7.md) · *alphaville* (markets)
@@ -233,6 +236,7 @@
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](9229cccf-921f-4bb6-95dd-6a4de4f59ec5.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](93d1cf0a-a0b6-42c3-b0fc-6e2a95cbfb17.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](9762c139-69bb-4c5c-93e5-b9360df5b90e.md) · *ft*
+- [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](a49bf3ed-bc72-4384-8096-5bdb9ed63528.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](a6fe912c-97c4-4f4d-ac24-8bc71562a49a.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](aa843b7c-eed6-41b8-81a6-66581ac323f1.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](af710fb9-30a8-47fa-8b85-e3773e725435.md) · *ft*
@@ -255,3 +259,4 @@
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](f23f3881-c922-482f-ab09-95a286f38e58.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](f374efdd-b52d-411a-ac9f-910be920d0ce.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](fc5558c9-4576-4033-853d-7ea4183aff71.md) · *ft*
+- [Israel’s president proposes judicial compromise to avoid ‘abyss’](e6501781-abaa-4b7f-a926-5fd6dc044ecc.md) · *ft*

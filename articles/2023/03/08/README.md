@@ -1,6 +1,6 @@
 # 2023-03-08
 
-168 articles · [March 2023](../README.md)
+171 articles · [March 2023](../README.md)
 
 - [FT Crossword: Number 17,352](fc39a6d0-5f66-47a4-aeb5-0acb47f7c15e.md) · *ft*
 - [Letter: Modi is right to be wary of China as a trade partner](e623ab12-124a-46b0-a2a3-61175cd41711.md) · *ft*
@@ -45,11 +45,13 @@
 - [Fed now on right track to price stability](8c4f27fb-f49a-40de-a9dd-353186ac41a5.md) · *ft*
 - [VW puts European battery plant on hold as it seeks €10bn from US](6ac390f5-df35-4e39-a572-2c01a12f666a.md) · *ft*
 - [ASML chief warns of IP theft risks amid chip sanctions](dfef74a7-bcc0-441b-95a5-380e212d9854.md) · *technology*
+- [Hedge funds build macro firepower to capitalise on volatile markets](0de08ef7-4d59-4578-b0da-c35f44aec196.md) · *markets*
 - [Growth and value ETFs’ performance diverge after S&P rebalance](0fe77cc8-9ac2-49d3-993b-9bf3537f2861.md) · *markets* (equities)
 - [How Hindenburg shorted Adani](21f5ae87-0020-405d-8801-78f718534714.md) · *ft*
 - [Senate Democrats cross aisle to strike down Washington DC crime bill](73f6fa3d-c983-465d-961e-fb7a97f958a0.md) · *ft*
 - [Should I change my divorce lawyer?](fdc3cd8e-3be0-49fc-99d8-0023b30f50a0.md) · *ft*
 - [Alan Manning: ‘Achieving growth by just having more people is not what we should aim for’](08244dc0-a4fd-4b1e-819a-5c597933ff7a.md) · *technology*
+- [Swiss banks say rich Chinese clients worried about sanction prospects](409d9fc1-7259-4b11-8916-376fa25a00a4.md) · *ft*
 - [Recycling at work — an Amy Hwang cartoon](0d172183-ff74-4959-a214-cb07ea1ca028.md) · *ft*
 - [Women struggle to close corporate America’s gender gap](d36b850d-e8b2-42d2-b1f6-438e1bf46f85.md) · *ft*
 - [Oil executives warn of higher prices now that Opec is back ‘in charge’](f1674a6e-39ae-4abb-ae2a-40fefb58d6b9.md) · *markets*
@@ -78,6 +80,7 @@
 - [Hedge fund discovers its carbon ‘playground’](71819e46-c009-4b5a-af00-995cbf17e840.md) · *markets*
 - [Violent clashes erupt in Georgia over Russia-modelled media law](a9f1e05f-168c-4623-a94e-990f71891f6e.md) · *ft*
 - [L&G boss laments ‘drift’ away from London’s equity market](f750f88e-866d-4104-9f73-c7f8fe6498c4.md) · *markets* (equities)
+- [The Lex Newsletter: hedgies David Tepper and Steven Cohen play defence on the field](30c390c8-a511-4bc4-8ba5-a8a8439d7a92.md) · *lex*
 - [EU countries urged to phase out huge energy subsidies](0da204b3-8d39-44d7-aa4f-673c956ef699.md) · *ft*
 - [China is right about US containment](bc6685c1-6f17-4e9e-aaaa-922083c06e70.md) · *ft*
 - [At long last, Dhingra](4f1ef8ca-c5c4-49ea-94b0-33f9810d2fbb.md) · *alphaville*
