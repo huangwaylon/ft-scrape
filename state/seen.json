@@ -2187,5 +2187,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "61c2b439-5694-4df3-bb3c-a8453cad800e": {
+    "firstSeen": "2026-12-17T18:14:33.827Z",
+    "feed": "world",
+    "title": "Why Trump’s Board of Peace will fail in Gaza",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "9b07b531-9202-48b0-b3e6-2184a697a353": {
+    "firstSeen": "2026-12-17T18:14:33.827Z",
+    "feed": "world",
+    "title": "Don’t expect the Lords to go quietly",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

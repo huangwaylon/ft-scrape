@@ -1,6 +1,6 @@
 # 2026-12-17
 
-66 articles · [December 2026](../README.md)
+68 articles · [December 2026](../README.md)
 
 - [Blair fumed after being told bombing Taliban would not be legal, papers show](afd50009-4667-4838-a794-ed05ac4176c0.md) · *world*
 - [Anthropic data centre partner pays steep borrowing cost on $5bn debt sale](6fbf3c08-04f2-4a45-9553-7e4ffdb92c02.md) · *home*
@@ -68,3 +68,5 @@
 - [UK rail fare reform risks ‘serious overcrowding’ on trains, warn experts](a60a1c7e-c2a6-42b6-a387-1f593c899748.md) · *world*
 - [Burnham’s plea for time and tax rises](32254b5b-fd87-4578-a5ed-f9bc2f54007a.md) · *world*
 - [AI’s next frontier is the factory floor](f52c7fca-9a64-40e5-a237-71c60d5e36ba.md) · *companies*
+- [Don’t expect the Lords to go quietly](9b07b531-9202-48b0-b3e6-2184a697a353.md) · *world*
+- [Why Trump’s Board of Peace will fail in Gaza](61c2b439-5694-4df3-bb3c-a8453cad800e.md) · *world*
