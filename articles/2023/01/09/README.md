@@ -1,0 +1,53 @@
+# 2023-01-09
+
+49 articles · [January 2023](../README.md)
+
+- [Letter: Taiwan ‘has never been a part of communist China’](ecc8162c-7cbf-451d-b5be-e9667ad9b6c2.md) · *ft*
+- [Letter: Title sums up quandary faced by Murdoch heirs](03e8623e-9554-4600-8b04-5643916fc46a.md) · *ft*
+- [Goldman Sachs prepares to cut 3,200 jobs to rein in costs](ed6d5723-c2d4-4337-9453-42fea9d91261.md) · *ft*
+- [There are only five reasons to go to Davos](f200b446-6792-436f-8ad6-03ab212569c4.md) · *ft*
+- [Investec’s Fani Titi: ‘I tell my story because I think it can make a difference’](09f6ddae-4447-4696-8c66-036425a73752.md) · *ft*
+- [The UK’s attempt to make hypersonic flight a reality](032a44ed-356c-441f-8e63-a17204b2908f.md) · *ft*
+- [Bolsonaro supporters storm Brazil’s capital](a1d45b45-db50-4d9f-bc75-a00c5491b2a3.md) · *ft*
+- [Seven must-bid-for winter auctions](55cdf532-2669-4449-bea6-ba18d1eb6d12.md) · *ft*
+- [Why gold is the bright stuff for would-be sanctions busters](c0903d85-f56d-4233-9650-c501ce2bab1a.md) · *markets*
+- [Rishi Sunak revives talks with SoftBank on London listing for Arm](e2f9a6f1-10bb-41ea-9b95-ea028ee10e9c.md) · *markets*
+- [ETF industry storms through 2022’s headwinds](81c4105e-1c3d-4728-8223-204e4ecd5721.md) · *markets* (equities)
+- [‘We must work longer’: Macron prepares for fight over French pensions reform](852db83e-fea6-40cc-ba3e-d89a90c29564.md) · *ft*
+- [Wage inflation ain’t dead yet](afb30261-397a-47e5-afab-b656a3064a3f.md) · *unhedged* (markets)
+- [The Cult of Musk is creaking](16fedce0-7cdb-4be0-9d60-5ba1a83b9d89.md) · *alphaville* (technology)
+- [Ministers examine new pay plan for NHS staff in England](6a25b07d-29bc-4a0b-813b-e180e2c0d9ab.md) · *ft*
+- [Why winter cabbage is the dish of kings](c187caa9-7d8d-4c90-aff5-ee52db761e0e.md) · *ft*
+- [Activist investor Jeff Ubben urges Bayer to look for external CEO](607d8b12-2447-42e2-a6dd-e9123016e81b.md) · *ft*
+- [Investing in battery metals: ‘It’s a re-education’](2d008f66-6024-4882-8183-33eacd72b302.md) · *markets*
+- [Yuja Wang is ravishing in Magnus Lindberg’s new piano concerto — review](e740941e-ad55-4b73-aa56-c6889759973e.md) · *ft*
+- [Strong economic data point to shallow eurozone recession](c508fbaf-3469-440c-97bf-49b1a6111670.md) · *ft*
+- [Insurrection in Brazil raises questions over loyalty of security forces](fdfc63e5-4eb8-4e49-b16a-919e33c269e1.md) · *ft*
+- [Covid vaccine makers CureVac and Novavax appoint new chiefs](d32ab001-4408-438b-a969-313711365977.md) · *ft*
+- [Brazilian police dismantle anti-government protest camps](c72e506b-70a2-44b0-b219-5b937da73ad4.md) · *ft*
+- [Noma to close in Copenhagen after years as top-ranked restaurant](ad082963-fb65-404b-adc7-6a0dcbf1500d.md) · *ft*
+- [SEC charges former McDonald’s chief with misleading investors](22fe7259-82ad-467f-a7f9-5e91e6c99631.md) · *ft*
+- [UK faces elevated risk of persistently high inflation, says BoE official](b3b9b87e-f1d0-4b59-9efc-8201c5a191ee.md) · *ft*
+- [AstraZeneca/CinCor: deal may herald start of biotech buying spree](dac6a209-ebf6-4676-8493-3f4b563b5514.md) · *lex*
+- [Morgan Stanley CEO contender Jonathan Pruzan to depart Wall Street bank](aaeab589-798c-4141-8fef-52aee87e3386.md) · *ft*
+- [World awaits return of Chinese tourists](abc6cdeb-5603-4301-ae8b-34837b9ef424.md) · *ft*
+- [Cyril Ramaphosa pledges to move control of Eskom to South Africa’s energy ministry](951f0c90-bf88-4063-9297-e3c61e022024.md) · *ft*
+- [Brazil’s dangerous insurrection](d1d1d91a-7fdc-47ef-9b81-a260432baa51.md) · *ft-view*
+- [Brazil: riots point to Lula’s challenge in governing a divided country](c930f75e-c6eb-4726-abff-70e6c64e30f3.md) · *lex*
+- [FirstFT: Calls grow for Bolsonaro to be expelled](63b27809-bc87-43a2-9f90-400313fdcc12.md) · *martin-wolf*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](1051c33a-befa-4f0c-8925-c5864b075073.md) · *ft*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](124937ec-71ca-401f-b6a0-ce85ae0ee57b.md) · *ft*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](147cfc67-ac80-4b11-ad4c-54dfd8c22a5f.md) · *ft*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](184a3180-b4bd-4a2d-b3c2-4297d0b5c5fb.md) · *ft*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](2fd0d771-9954-4d47-809e-b76382078b7b.md) · *ft*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](303cb2e4-ff33-49cb-9eb3-cc9623e74958.md) · *ft*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](53966ebe-6647-4640-b63a-1f930533574b.md) · *ft*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](76f45336-8c95-404b-ac71-48a61941af0a.md) · *ft*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](84ab18cc-effd-42e9-813b-ce68fa275801.md) · *ft*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](d6579c8d-c0ad-4e70-a6c0-26af86263376.md) · *ft*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](d71fa528-68bf-453b-be16-d7669402b1d7.md) · *ft*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](d98abbf1-25b7-405f-ab5c-1eb1665d40c6.md) · *ft*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](e30ed69a-c43d-4abc-83bf-e37a4cf5ef4c.md) · *ft*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](f4d817bf-2df9-46af-a06d-91bf88e5d23d.md) · *ft*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](f703a8c4-36e5-4d7d-834d-73ae5864cdb3.md) · *ft*
+- [Teneo buys UK financial PR firm Tulchan for more than £65mn](41454711-fe68-453b-9dce-0e8507e45018.md) · *ft*

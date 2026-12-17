@@ -1,13 +1,15 @@
 # 2022-11-14
 
-146 articles · [November 2022](../README.md)
+163 articles · [November 2022](../README.md)
 
 - [FT Crossword: Number 17,251](a5d52355-2a0c-4dea-b302-f46c7561b76e.md) · *ft*
 - [Letter: Don’t forget rights in rush to find ‘transition’ minerals](7d43d25f-b79c-4c87-94cb-8d974965d829.md) · *ft*
+- [Letter: Singapore rejects ‘dirigiste’ and ‘authoritarian’ tags](c05217f3-b3a2-4aa6-9991-6ea27e8edd02.md) · *ft*
 - [Asean should rise up on the agenda of investors](183c7e0d-50b9-489f-9719-400f5f38b49c.md) · *ft*
 - [Fossil fuel producers flex their muscle at UN climate summit](a29c1204-70cf-46c1-b266-780788bfa048.md) · *markets*
 - [CBI calls for reforms to promote growth in Autumn Statement](472d0d6c-cc16-4ed2-b112-3ddaa427602c.md) · *ft*
 - [Correction: Norwegian seafood exports to China](fa3ae711-1e74-420e-bd30-e5ae76ab8fab.md) · *ft*
+- [Emboldened Xi Jinping steps back on to world stage with G20 summit](89e7c3e5-2a8f-4849-a090-1e1517abf9a6.md) · *ft*
 - [Letter: Any AI push must crack schools coding conundrum](4959fba2-b04b-4c6c-821a-f791412fee86.md) · *ft*
 - [Letter: Focus on eliminating risk is investment cul-de-sac](a6395151-2da4-4756-b183-eb13be39acd4.md) · *ft*
 - [Letter: Will talk of a ‘fiscal hole’ be pretext for more austerity?](7e578d60-2ed7-4e64-9bb8-97c96f2082da.md) · *ft*
@@ -25,9 +27,11 @@
 - [Apple’s bargain with Beijing](d18f3bcc-4418-4d1f-8399-76375a40d41a.md) · *ft*
 - [1899 review — Netflix’s disorientating horror series set on fin-de-siècle steamship](5b26ddb6-774b-4ffa-b849-cd7db47f0dd3.md) · *ft*
 - [Dealmaking gets tougher as era of free money closes](f22d5bf3-eefb-40dc-98c3-7a325a45b523.md) · *markets*
+- [Why the iPad is the pilot’s new best friend](9a23bcb5-b96b-4d64-8fac-8b53e474dba5.md) · *ft*
 - [Resist the tech wizards’ spell](70be8079-a480-4d52-8adc-a07ab5e1eb92.md) · *technology*
 - [Where to find the best seafood in Madrid](0b38d5fd-6490-480e-9b8b-511120f526b6.md) · *ft*
 - [Collector Edouard Carmignac: ‘I don’t want a work that needs to be explained to me’](81f7741b-72e0-455a-93e6-2dcc471150e7.md) · *ft*
+- [Northern Trust told by UK regulators to improve following pension turmoil](b06c490b-c645-46b8-b466-6edf610427d7.md) · *markets*
 - [BP shakes up offshore wind unit with hiring spree](2281422c-cf74-49e6-8729-5fd917c8da2d.md) · *markets*
 - [China’s chip equipment makers struggle to profit at home from US export controls](01bd6d72-1be7-4406-8867-17dff6cf7146.md) · *technology*
 - [Democrats will have to balance rhetoric and reality post-midterms](ee5db7ad-07c6-4a34-9188-0d00743129c4.md) · *ft*
@@ -44,8 +48,11 @@
 - [UK group plans first large-scale liquid air energy storage plant](c217830f-0fe2-4192-91fd-f5b83976d62b.md) · *ft*
 - [Vladimir Putin to dominate G20 Bali summit from afar](b0be2143-48df-4501-9bfe-60d73be4a5b6.md) · *ft*
 - [I’m done with jeans](a02a178a-c6e6-4f28-a252-aa714f417f5d.md) · *ft*
+- [Oil and gas group Energean calls for east Mediterranean investment boom](92f245e2-e499-45a4-9e78-794390aff7cc.md) · *markets*
+- [Apple’s bargain with Beijing](688a3745-994b-4168-b6d3-cc735120d8b8.md) · *ft*
 - [FT Tech Champions 2022: Creativity in a crisis](62f0844d-6af7-4574-97df-2601c17072ee.md) · *technology*
 - [How North Korea became a mastermind of crypto cyber crime](dec696d4-fd51-4cce-bbd9-1dee911eb4cd.md) · *markets* (technology)
+- [Binance chief says no one can be protected from ‘bad players’](00105bdd-ab13-4416-b504-ce22bfe7b589.md) · *markets*
 - [Asset Management: How Sam Bankman-Fried seduced blue-chip investors](8d4dd0b1-f811-4af9-a2d6-6f5fae962936.md) · *ft*
 - [Franco-Italian migration spat expands at EU level](3a7bf337-35f4-4350-96cd-c460734cc015.md) · *ft*
 - [Capextravaganza](99ce6404-990a-4e65-a271-1ce06bc68773.md) · *alphaville*
@@ -59,12 +66,15 @@
 - [Turkey blames Kurdish militants for Istanbul bomb attack](5398e79e-4a49-4a85-9cc3-dcf43b73661b.md) · *ft*
 - [Legal fight over Elon Musk’s $56bn Tesla pay deal begins](14e3c290-b406-40b6-afd5-d2ec390419ef.md) · *ft*
 - [Joe Biden and Xi Jinping signal desire to improve ties despite Taiwan tensions](c94ff50c-b3cf-4f94-a76a-c521d7c9063c.md) · *ft*
+- [Chinese property stocks soar on hopes of turning point for sector](82b7db3b-cf38-4db8-8582-22c622e879fe.md) · *ft*
 - [Are you ready to go full moustache?](16d9f0b6-64ca-4fe5-ad87-4f26cdbd520d.md) · *ft*
 - [Regulator demands more details of inflation impact on US companies](403c5cec-c55c-4062-b4b5-d16434225b70.md) · *markets*
 - [Sorrell says ‘not all doom and gloom’ for digital advertising](12f6409f-1861-408e-a37d-9492c2299056.md) · *technology*
 - [China property: sucker’s rally is belied by savings cash piles](6b3170ae-b050-4202-a044-884e30636c51.md) · *markets* (equities, lex)
+- [These voices are still going unheard at COP27](c7416d3a-d049-4b92-8a48-bff415baa301.md) · *markets*
 - [The meaning of Florida](2e538121-93ba-4c95-86f4-84e7bc24f5a2.md) · *ft*
 - [Rishi Sunak rejects claims that Dominic Raab bullied UK civil servants](fb4f1bef-b32d-4f99-a210-52f82524ce0f.md) · *ft*
+- [Bank of Ireland appoints Myles O’Grady as chief](c0991f11-c2e9-46ba-95ca-47035dcf8413.md) · *ft*
 - [Business (and trade frictions with partners) as usual in Washington](e6eaed4c-08a7-4720-9e87-c57babb3bce3.md) · *ft*
 - [Rishi Sunak must pursue Johnsonism without Johnson](6c9ff475-a221-4e12-847f-237cc73638e8.md) · *ft*
 - [Volodymyr Zelenskyy visits liberated Ukrainian city of Kherson](ee42e6c9-72e9-441a-8a02-b67e618921e9.md) · *ft*
@@ -73,19 +83,23 @@
 - [Chess: Shreyas Royal, 13, breaks UK record for youngest ever grandmaster result](1d5f8a59-a082-43ae-b2c0-6fc7c38f244d.md) · *ft*
 - [KPMG reaches £5mn settlement over Watchstone audit negligence claim](d677b67f-e2f0-49f4-a753-786fe05d4c7c.md) · *ft*
 - [CIA director warns Russia against use of nuclear weapons](7bcee5c1-99be-45fa-bea0-8ef10648b31c.md) · *ft*
+- [Oil and gas group Pantheon falls on reports of Muddy Waters bet](adbcacc7-c07e-4eba-9ef0-d61affbf06ca.md) · *markets*
 - [Lil Nas X live review — extravagant London show signals arena star in the making](422eaa98-e6de-45c3-9116-4c3e2d035f88.md) · *ft*
 - [Jeff Bezos pledges to give away most of his fortune](6a1b87d8-696c-4259-b30a-e140e49bbfd4.md) · *ft*
 - [Jeremy Hunt set to overhaul Britain’s R&D tax credits scheme for SMEs](d8471b33-21cf-470b-8302-e44323ee22df.md) · *ft*
 - [FTX/bitcoin: contagion risk is not fully reflected in prices](de565d4f-f2d7-4e13-be79-381bfcdb5f95.md) · *markets* (lex)
 - [Germany’s gas problem maybe isn’t such a big problem any more](2d9da86d-30a4-4595-814d-2dba434f3adb.md) · *alphaville* (markets)
 - [EU defence: German rearmament triggers Rheinmetall ammo bid](7a357cfe-e9ad-4d1f-866b-e54fe5c69efe.md) · *lex*
+- [Magic: The Slathering](aca546ce-ea23-4a77-a3c6-608b658e4a0c.md) · *alphaville*
 - [US schools still have a racial segregation problem](4f13d5df-9974-45c0-99b9-29e9dae98ee5.md) · *ft*
 - [When it comes to climate, we need to start thinking about Plan C](45268087-06cd-4af3-8fc6-fb02a162a218.md) · *markets*
+- [Jack Ma’s Ant pushes on with reduced fundraising effort](9f02d097-0544-49b5-8f9f-88dd1faef3d1.md) · *markets* (technology)
 - [Five tiny gadgets with super-powers](1f2d216d-c2c6-45a0-a7c6-9ebb33e31f32.md) · *technology*
 - [Tyson Foods launches board review over new CFO’s arrest](12a3baaa-b035-4000-ac97-ccf990ff8523.md) · *markets*
 - [UK’s planned post-Brexit quality assurance mark delayed again](aa5ad4fc-342f-475a-90fa-bba46d4c6197.md) · *ft*
 - [Oatly shares tumble as plant-milk maker plans job cuts](815f66fa-b35c-4d0c-876d-d12b461fedea.md) · *ft*
 - [Donald Trump dealt another blow as election denier Kari Lake loses in Arizona](78492903-c8db-4e1c-a268-2035f0ba3d55.md) · *ft*
+- [FTX debacle casts an unforgiving light on effective altruism](91c88d7c-b856-402a-ba0a-519b0e8825ff.md) · *ft*
 - [Post-pandemic fiscal spending bears much of the blame for US inflation](48d41445-544d-41e9-891f-3b50a2f1a3eb.md) · *ft*
 - [Tensions over Taiwan on display ahead of G20](dbb0018e-9529-46be-ae7e-51ed9c94cfa1.md) · *martin-wolf*
 - [COP 27: US-China climate restart provides relief to downbeat UN summit](57aad7fd-de16-4f76-bac0-7db5b4863698.md) · *ft*
@@ -98,6 +112,8 @@
 - [The China-US relationship needs to be managed](11bd8dc2-c733-4bce-8dbb-2e11d6cfeff3.md) · *ft-view*
 - [Primark’s site crashes after it launches click-and-collect service](b8d202e6-8512-48fd-a973-10ccf02563e0.md) · *ft*
 - [Why is Jeremy Hunt planning big tax rises and spending cuts?](df59e66a-1659-428e-b96a-b0419ed584b1.md) · *ft*
+- [Google to pay $391mn in its biggest privacy settlement](c1c57ff8-85c5-4d42-921c-d371f13f6e94.md) · *technology*
+- [Former Tory minister lays into post-Brexit Australia trade deal](a9ce4564-930f-439a-ac42-d9b055712ee6.md) · *ft*
 - [Top European chip companies seek stability amid US-China dispute](02f1bc33-b862-49b5-a467-211750afb6b7.md) · *technology*
 - [Hunt draws up new windfall tax on UK electricity generators](c58db3bd-86a9-4454-8d4f-457913660172.md) · *ft*
 - [Sunak quiet on defence budget as he signs off on £4.2bn frigate contract](7594a6c1-c8e5-4739-a1d1-ab4fc9b06229.md) · *ft*
@@ -135,6 +151,7 @@
 - [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](8aef836c-b0ec-4764-8b2f-220a4794c4ca.md) · *ft*
 - [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](8df17554-dcda-4d2f-9b43-1f51feb0e5bf.md) · *ft*
 - [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](905fb9b4-674a-420d-baf1-370ce1fea17d.md) · *ft*
+- [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](a7bdc83a-0fd6-4c59-8fca-b0f520c648e8.md) · *ft*
 - [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](a83b7bea-4dd4-41c9-a4fa-4b14e4d69828.md) · *ft*
 - [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](a8a49a37-b3c2-4ad9-bf8f-97dae811df54.md) · *ft*
 - [Live news updates from November 15: Two killed in Poland near Ukrainian border, zero-Covid curbs Chinese retail sales](ab723d77-aec4-4bba-acb1-0893eeffe1c2.md) · *ft*

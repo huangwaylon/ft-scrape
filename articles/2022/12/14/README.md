@@ -1,60 +1,128 @@
 # 2022-12-14
 
-56 articles · [December 2022](../README.md)
+124 articles · [December 2022](../README.md)
 
+- [FT Crossword: Number 17,277](1185de40-29f4-4318-aa5d-7751aed85b0d.md) · *ft*
+- [Correction: Silvergate Exchange Network launch](313a6811-caac-4bda-8a4f-9e1bc5fcabc1.md) · *ft*
+- [Correction: Immunocore candidate for cancer treatment](aa4ef52d-5c13-4f92-9bca-0628dee0b8df.md) · *ft*
+- [Letter: Persian salt ditty speaks to KPMG exam conundrum](0db2561d-2981-4edd-b818-e14ec1ba43b8.md) · *ft*
 - [Letter: That reminds me, why hasn’t my parcel arrived?](4ccead73-46e4-4dcb-bc83-636f0d563d83.md) · *ft*
+- [Letter: Industrial relations are a Tory political football](38722529-a7f0-4e88-9130-9e4cc35ce4a6.md) · *ft*
 - [Letter: Seeds of Putin’s resentment lie in shock therapy of the IMF](e2771f30-ca9f-4e96-b473-cf580e0ee948.md) · *martin-wolf*
 - [UK freezes in grip of Arctic weather](7970b383-15d7-4f1a-a6ff-da935629d5cb.md) · *ft*
 - [China’s zero-Covid retreat sparks wealth management product sell-off](28cd9759-a97c-4b21-b903-667bcc44714c.md) · *markets*
 - [‘Fraud in shorts and T-shirts’: the case against the FTX founder](3f2ae696-0cba-403d-bc0f-17433b547e27.md) · *markets*
+- [US to add Chinese chipmaker to trade blacklist](7aabf066-1cc7-4eee-a963-f863bdbbb08c.md) · *technology*
+- [Crowdsourcing app aims to make cities safer for young people](e8affe3f-c09e-43f5-b661-7de643729409.md) · *technology*
+- [Are reinsurers finally facing a reckoning?](0ef99b39-5b0a-472c-8b43-66bba605d31b.md) · *ft*
 - [The Renaissance, reborn](d6a23025-5d30-428e-b9cb-3862ae132ca4.md) · *ft*
 - [France struggles to keep older workers in the labour market](b24126e3-173d-4dac-be5a-ffc5a4957219.md) · *ft*
 - [Fed raises rates by a half point as central banks enter new phase](b2e1baae-60b3-4719-98ba-e932acb5a285.md) · *ft*
 - [Seawater electrolysis ignites new hope for affordable green hydrogen](aeab5699-8532-47be-a395-656c01b3ca48.md) · *ft*
 - [Erdoğan targets Turkey’s Kurdish ‘kingmakers’](f6ea76ac-3407-457f-80fe-a2bc9429adf3.md) · *ft*
+- [Theaster Gates transforms the New Museum into an elegiac ‘wunderkammer’ — review](baf6f784-e7a7-49a0-96ac-d5a3daf83130.md) · *ft*
+- [Throwing more money at EU industry is not the answer to US green deal](197bbf2d-7d41-40dd-871c-f31ca4ff21d7.md) · *ft*
+- [Russia’s wartime economy: learning to live without imports](6c01e84b-5333-4024-aaf1-521cf1207eb4.md) · *ft*
+- [Martin Wolf on the economy in 2023](9a6c8d4a-373b-424f-b7ba-f5c5267371b8.md) · *martin-wolf*
+- [ECB retreat to put €300bn burden on eurozone debt market](acbd0a17-762e-4551-b87c-24d101c80195.md) · *markets*
+- [End of ‘fantasy’ stock market brings relief and pressure for short sellers](a8e93c07-d084-4396-9aa9-76515686e3be.md) · *markets* (equities)
 - [Reinvention of Antoine Griezmann transforms France’s World Cup challenge](4836ae85-f25e-41d8-a1d4-c98fdd19fd8a.md) · *ft*
+- [Lula looks to reduce role of armed forces in Brazilian politics](c71fa332-1ce7-4820-9aa3-aa91b47a5e14.md) · *ft*
+- [Carlyle to miss deadline for $22bn fund as investors cool on private equity](c0293844-548b-442f-aa66-711673b3230f.md) · *markets*
+- [Martin Wolf on the economy in 2023](019fcc1b-83a1-4426-83d2-ef26e9ca5c9d.md) · *markets* (martin-wolf)
+- [Former FTX chief charged with fraud](166df490-97ca-444b-ab76-8832531aa152.md) · *ft*
+- [Former FTX chief charged with fraud](a19bcc2d-ce66-4bfc-82fc-a52d4cf9f497.md) · *ft*
+- [Now comes the hard part](9f83d400-be65-4812-badf-6022a17fe22d.md) · *alphaville*
 - [EU leaders gather for pageantry and unresolved issues](d312505a-d04a-45f3-a4c6-f9e07cb4c4ac.md) · *ft*
 - [Happy news on inflation](c98f137a-e9dc-475d-948a-9d13b01dadce.md) · *unhedged* (markets)
+- [UK inflation slows to 10.7% in November](dceaa7a3-159c-4445-8895-26dd0104708c.md) · *ft*
+- [Traders warn LME nickel benchmark disconnected from global market](4eba3a0d-d36f-4416-b27e-febe476ad121.md) · *markets*
+- [China stops counting asymptomatic cases as Covid crisis deepens](1e0f2260-fac5-4bd2-b570-b56f249a5711.md) · *ft*
+- [Inditex insists China remains ‘core’ market despite Covid disruption](5c4c71d2-e89c-4890-bcf2-1b7a01aa138f.md) · *ft*
+- [ChatGPT vs The Sellside](968ae6cd-2485-4ab0-b0d1-eb206f59884a.md) · *alphaville* (markets, technology)
 - [Rishi Sunak makes a promise he can keep on immigration](f5332ed8-3d0a-425c-939d-220b68fc8683.md) · *ft*
+- [US stocks turn lower after Fed raises rates by half a percentage point](93d3a484-9567-4a47-b78a-194c42ba79f5.md) · *markets* (equities)
+- [Four confirmed dead after migrant boat incident in the Channel](83630128-0ebc-4703-accd-64d3ff87e170.md) · *ft*
+- [BT’s Openreach reveals plan to cut broadband rates for providers](237b1fcc-ae84-4bd2-8c3a-ac21484347ff.md) · *ft*
+- [Tui to repay €730mn state aid as ‘existential crisis’ behind it](9ef71e62-70b6-4659-bc72-5cc8cb1f7482.md) · *ft*
 - [Five stars for Amahl and the Night Visitors — an almost unbearably moving opera](3bcaa0e3-a9e5-4673-9b40-d4ae3ef33609.md) · *ft*
 - [14 gifts that give back](5f062adc-0517-46ba-8e7b-75bf3d542de6.md) · *ft*
+- [Orvieto chicken, with fennel, garlic and lemon — a Rowley Leigh recipe](1ba0d3cf-f1f1-40e4-901a-24ec89a3990f.md) · *ft*
+- [Bohemian therapy: water cures and peat baths in central Europe’s spa capital](69df1c69-2f02-4035-a96e-31d1a60bc6f4.md) · *ft*
 - [Brussels targets looser state aid rules at ‘beginning of 2023’](899749a4-8683-45f5-a640-b25115f829db.md) · *ft*
 - [How to pay executives in the age of stakeholder capitalism](d4aedc19-93c4-4fee-ae51-acac48ed13b7.md) · *markets*
 - [House prices fall in London but rise everywhere else in UK](0ba8cfab-940c-41c7-a74f-779f8f1ebe97.md) · *ft*
 - [UK tech start-ups call for rethink to R&D cuts that ‘punish’ innovation](e5fa8d66-8fc1-488f-a82c-3c39bdc52a2c.md) · *technology*
 - [Tories are selling their future for short-term salvation](94db3856-3877-4ead-b2ea-3f2786d6446e.md) · *ft*
+- [K-pop fans rally behind climate advocacy](86c849e4-63e3-4abf-8738-3254782611bc.md) · *markets* (technology)
 - [The Lex Newsletter: Fusion will be the next energy transition](5b12a7c2-c9de-4de7-82ea-8a117fdcc95f.md) · *lex*
 - [How much does my life cost? A tale of US cancer care](8cca5f8f-89dd-47c0-9c2a-81bce26d48fd.md) · *ft*
+- [Israel vote allowing ministers to have criminal record paves way for new government](e32e2b72-739a-46cd-acbf-bcafa7d88c93.md) · *ft*
 - [The American left’s chronic Nimby problem](a3a2a44d-53ba-4eb9-9a56-c6c6e2a3e2e2.md) · *ft*
+- [China stocks: party and funeral shares make a dissonant rally](1d083c88-6950-4125-9ce8-603e460eddd2.md) · *markets* (equities, lex)
 - [US banks: Fed rate rise adds pressure to reward deposits better](5a1f2dc0-9870-42b7-af8e-f68ae79ca8c8.md) · *lex*
 - [Nurses in England and Wales to stage historic strike over pay](7aa8736b-e95e-484f-a8b7-5d166a4c69e9.md) · *ft*
 - [The Artist’s Studio — of shivering nudes and cultural pilgrimage](61dd995d-06fe-4c0a-8b1a-0ffc5c1ddb43.md) · *ft*
 - [Istanbul mayor sentenced to jail and barred from politics over ‘idiots’ insult](d71c96c0-2519-4e0e-af32-3fc03dbe7583.md) · *ft*
 - [American banks need to repair their capital buffers](769b69c1-7f89-453f-9f0c-f8b4c63a31b8.md) · *ft*
 - [Binance chief attempts to allay customer concerns after outflows](9e0e4070-7050-48d7-a2cc-60c620e656be.md) · *markets*
+- [The great disruption has only just begun](b8f75aed-123c-4c5b-8bd2-82442d96418b.md) · *gillian-tett*
 - [UK watchdog probes sharp rise in cost of Strep A antibiotics](9ee0bf8e-4064-4a6b-a453-d4329723bf81.md) · *ft*
+- [Paperboy walkout makes for a striking musical in Newsies — theatre review](918ab95f-9968-4bd4-9a99-3adfeb6f1d31.md) · *ft*
+- [BP, Repsol and Cepsa raided by Spanish investigators in petrol pricing probe](db4c168d-d856-45f1-a075-9c3f0a92371b.md) · *markets*
+- [Will AI replace human workers?](24f07261-f95d-4bb3-8aa4-3799f1f75e52.md) · *technology*
+- [UK’s Pensions Regulator taken to task on preparation for gilts crisis](c8b2d31a-b05b-4f6e-80e0-84847f60ef1a.md) · *markets*
 - [Goldman Sachs weighs bonus cut of at least 40% at investment bank](5580a9c7-c7bd-40ba-9212-ea83d4c7aa0b.md) · *ft*
 - [The cautionary tale of FTX](8ff08246-bce6-4bc9-aa97-495a90e170bd.md) · *markets* (ft-view)
+- [EY nominates heads of consulting and audit ahead of break-up vote](484388ef-45b8-46ba-91c6-f7d02f825647.md) · *ft*
+- [Volkswagen aims to meet EU emissions rules without Chinese help](e7a2d899-0824-4e41-ad1e-77383330ae35.md) · *ft*
 - [Chinese diplomats withdrawn over Manchester consulate assault](c5f0d377-f9b7-4043-99b5-e87cb742ad12.md) · *ft*
 - [Wealthy nations offer Vietnam $15bn-plus deal to shift from coal](3cd95e2d-4458-4d5c-aa09-1e82c06773b5.md) · *ft*
+- [Private equity/Carlyle: deadline may mark red line where plateau begins](2527152a-4d12-48c4-a42f-b99df1c3a87b.md) · *markets* (lex)
 - [Dominic Raab faces 5 new complaints over his behaviour](65534920-b127-49da-8e62-921c7f9e2590.md) · *ft*
+- [European Commission attacks Italy’s support for cash transactions](1f786203-599b-443f-b10d-0d029f9cc645.md) · *technology*
+- [Incoming FCA chair says crypto firms facilitate money laundering](7bf0a760-5fb5-4146-b757-1acc5fc1dee5.md) · *markets*
 - [Russia is losing in Ukraine, says head of UK armed forces](2d6ac519-075d-4eef-8b73-2a0e9b4e315d.md) · *ft*
 - [Vanguard spared ESG grilling in Texas after ditching green alliance](e3553097-bb28-44d0-83fa-2ad25b5668c1.md) · *markets*
 - [Hunt looks at prolonging energy aid for all companies](d10c69c3-deba-4658-8001-ee24b7ca899e.md) · *ft*
 - [France reach World Cup final again after beating Morocco](a213e819-f837-469c-8031-e3e01a7d77e5.md) · *ft*
+- [FirstFT: Deep cuts coming to Goldman’s bonuses](b4b6fef7-8ecb-4308-b225-b07716b2b12d.md) · *martin-wolf*
+- [Gibraltar talks with UK cannot be ‘eternal’, says Spain](90d4dae4-5356-4923-94d5-0a9acd2dd0ec.md) · *ft*
+- [Bahamian authorities were tipped off by top Bankman-Fried associate](921d0727-4c6e-48fd-a93b-5234940fe620.md) · *markets*
+- [Binance: crypto exchange could land with a FUD](e188a435-97a8-4ce1-9200-4136c3c0b171.md) · *markets* (lex)
 - [Correction: Bahrain’s Covid vaccine rollout](c7d65b9c-aa16-4f14-8fac-9cf46564f4a4.md) · *ft*
+- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](012574fd-8dbb-41e4-9c33-a0959a2666fc.md) · *ft*
 - [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](06a762ef-6521-48da-8287-254ac27d04dc.md) · *ft*
 - [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](121f2245-3b98-4e2b-94ee-e7648aa194bf.md) · *ft*
+- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](23c16fab-f278-4db6-9494-0a30e1ce1588.md) · *ft*
+- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](28b48090-5fba-4786-bb7b-4d3dc7d7c052.md) · *ft*
+- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](355b79c8-0acc-46d7-9048-24f166a9482c.md) · *ft*
+- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](3a9cda43-9a39-4628-8be1-3834761660ce.md) · *ft*
 - [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](49e323be-2aa3-4958-9b9d-af960797a7ad.md) · *ft*
+- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](4dce73d6-6bd8-4fd6-854f-a78b767997fe.md) · *ft*
+- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](63ac2681-2022-420d-bac4-bb1e225929b7.md) · *ft*
 - [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](6479572b-eff8-44c8-8b3b-771d0b9f0a3e.md) · *ft*
+- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](659bd6a5-8f5d-427f-9c87-aed518f216cf.md) · *ft*
 - [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](6cfa3613-9def-4587-a479-18aa237080e0.md) · *ft*
 - [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](6d3af153-b3bb-4554-acdd-205a05829d33.md) · *ft*
+- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](6f1d129a-6b40-442b-bb0f-15a51bc771f0.md) · *ft*
+- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](880511fc-b4e4-4d9d-9a92-6ea2908a09aa.md) · *ft*
+- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](96b85f0a-f58f-4ce1-9a4a-d38539834b7c.md) · *ft*
 - [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](9d02ef8c-fdef-4471-91a8-b77e7afc4c35.md) · *ft*
+- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](9df43670-b702-426a-ac8f-9b2b04662e26.md) · *ft*
 - [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](9f2222cd-2d67-4414-b65e-97b95f432cea.md) · *ft*
+- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](9fbb57bd-6c81-4cd0-93aa-e663136df9dd.md) · *ft*
+- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](a03d0ba1-a08e-4f81-8094-7fb488834c6d.md) · *ft*
+- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](a29e2624-1147-4c81-9a73-2e92ccf5ce90.md) · *ft*
 - [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](a43c72c0-838c-4b29-8b3c-6690b8d34c02.md) · *ft*
 - [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](aed16815-44f0-4b2a-bdf0-f136254686f3.md) · *ft*
 - [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](bfbd9119-1417-4d33-993a-537f81965720.md) · *ft*
+- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](ccfa2244-ac6d-4b1b-9c6d-4f57d152fc9b.md) · *ft*
 - [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](d12ac64e-4e4b-4b11-8070-4cc26f9b7300.md) · *ft*
 - [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](d3f390e2-2103-4f78-aeae-785a365e1ed9.md) · *ft*
+- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](d5f3805f-05af-43b4-9410-5cfd44397461.md) · *ft*
 - [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](e324bef3-723c-4bdf-889a-e8174c5ca50f.md) · *ft*
+- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](ef3b3a8f-9cf7-4b74-9359-7877108708bc.md) · *ft*
 - [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](f0520bbe-ff06-47d5-8544-b177bb627cd7.md) · *ft*
+- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](f761240d-1ce3-46e8-9ec9-0c77fc651476.md) · *ft*
+- [Live news updates from December 15: BoE and ECB raise rates 0.5%, Musk sells $3.6bn of Tesla stock](fe01ca60-64c7-440b-9d99-139d8efdea08.md) · *ft*

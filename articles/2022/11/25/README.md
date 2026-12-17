@@ -1,6 +1,6 @@
 # 2022-11-25
 
-138 articles · [November 2022](../README.md)
+145 articles · [November 2022](../README.md)
 
 - [FT Crossword: Number 17,261](de96263b-992f-4b8d-becc-0be782a3d496.md) · *ft*
 - [Letter: Hype obscures blockchain technology’s lack of success](378314ca-6190-4841-96d1-f81ca4754a89.md) · *ft*
@@ -29,6 +29,7 @@
 - [Best books of 2022: Politics](76ec6181-1678-4ce3-9e59-508b126145cc.md) · *ft*
 - [Theatre director Michael Grandage: ‘I think we are just catching up with Virginia Woolf’](324d13b1-8369-45dd-b381-e634bf9f6c6e.md) · *ft*
 - [Stock investors needn’t lose sleep over rates](c4e4d918-6f0c-4d63-b4d1-e980097b289a.md) · *markets* (equities, technology)
+- [Short cuts: Douglas Tompkins’ Patagonia home to open to guests — plus a new hot spring in Iceland](25e1dee9-c27c-4c9c-bec8-a89818d77710.md) · *ft*
 - [Seize the Isa advantage while you can](956536f6-e36a-4f70-b0f5-8dec7971a6b5.md) · *markets*
 - [Letter: UK’s energy policy is blighted by short-termism](eb49abe5-d4a5-4570-91bf-f95283841853.md) · *martin-wolf*
 - [World Cup briefing: Unemployed Cristiano Ronaldo makes history](d28f8f4d-492e-4566-9ed2-55a13dad3cfe.md) · *ft*
@@ -45,6 +46,7 @@
 - [Further reading](097be793-7558-4a2e-b24c-4591b153810c.md) · *alphaville*
 - [European businesses urge China to open up as Covid cases rocket](8d2a11f6-4508-4678-a48e-2c452ffab0d6.md) · *ft*
 - [Mongolia puts its faith in China railway to boost Covid-battered economy](cadb13f1-bb02-48c4-9fd2-d503799d2d75.md) · *ft*
+- [SSE sells £1.5bn stake in electricity transmission network](335a7f69-c51b-4dfd-8b3d-abde88a3b9a4.md) · *ft*
 - [US stocks post weekly gain on hopes ‘central bank storm’ will pass](fe31213b-1471-4b3a-a050-70187208981c.md) · *markets* (equities)
 - [What does crypto look like after FTX?](6874a389-0b9f-4b32-aba6-622f7137bbe4.md) · *alphaville* (markets)
 - [The Boxers: ‘My interest in food is partly greed but also emotional hunger’](7df51cc5-8d6c-4190-8e8d-6f7bbc62045a.md) · *ft*
@@ -89,7 +91,9 @@
 - [Regulators can’t keep turning a blind eye to crypto craziness](9e25a3e9-d48d-4e6a-b1c0-5b1f103aca5e.md) · *markets*
 - [Turkish delay over Nato bids threatens Baltics’ security, warns Lithuania](74d9a022-e76d-4a0b-901d-6f59ede204fa.md) · *ft*
 - [Cryptofinance: Barry Silbert, crypto boss on the defensive](7ed6f5f0-4d65-4cf2-a74f-958fd52a287b.md) · *markets*
+- [Domhnall Gleeson and Steve Carell star in disquieting drama The Patient — TV review](3499fe28-a729-4dba-a9b7-a401acc507d5.md) · *ft*
 - [Atom Bank to tap private equity for final £50mn funding round next year](bc16e3f0-f71b-4419-8793-f273b11ad63d.md) · *markets*
+- [Best books of 2022: Food and drink](105c2ebb-55f4-465d-8559-093294b1eb53.md) · *ft*
 - [Best books of 2022: Fiction in translation](629f69d6-3bac-4cbe-a22f-f3912913e64b.md) · *ft*
 - [Best books of 2022: Visual arts](5830f034-8775-4a79-8614-bb4b38e7488b.md) · *martin-wolf*
 - [Best books of 2022: Classical music](71681c8b-b4d6-4de9-8163-288b51cc74c5.md) · *ft*
@@ -111,11 +115,13 @@
 - [20 ways to look soigné at the best soirées this winter](ac0a15e2-366b-4a8b-9449-609dc5cad057.md) · *ft*
 - [My return to Kherson: the courage of my hometown](edebcc74-ea99-4227-9917-3c055548ae5a.md) · *ft*
 - [Is your pension provider giving you the run around?](4fdb0fac-15a6-452e-96a0-9360f128fb90.md) · *ft*
+- [Directors’ Deals: Bosses sell Frontier shares](4f6c32aa-4188-4b88-a9ef-eff96b1e25f7.md) · *ft*
 - [Could Manchester United really be worth £7bn?](cabce4d0-2782-422a-8af7-fe6fb2ab86b5.md) · *ft*
 - [Doing more with less: how one hospital has adapted to NHS crisis](3a0fa22b-b316-49d7-98a0-9023c4acd20f.md) · *ft*
 - [Cracks in Libor’s reckoning: Were traders criminals or scapegoats?](3f645e02-3dc6-4728-a428-fd0bf48c677b.md) · *markets*
 - [Ofsted could do better when it comes to marking schools harshly](ad6a9b4c-b73c-434a-b477-2f25c752d178.md) · *ft*
 - [Investors’ Chronicle: Liontrust, Cranswick, Virgin Money](1e4c1b5c-cce7-44b8-94dc-385f905f5472.md) · *ft*
+- [Black Friday kicks off crucial shopping period for retailers](42e39262-f063-48c4-b690-d84a2e7cee6f.md) · *ft*
 - [How to make Britain a bigger force in tech](5920282d-99e5-4fdd-b6bc-25c8a6722ec5.md) · *ft-view* (technology)
 - [The Great Unretirement is coming](bfda7b34-2b3f-49d4-a1a4-f88603034833.md) · *ft*
 - [UK university leaders defend benefits of overseas students](29c19c5c-db18-4929-a440-a247e7003faf.md) · *ft*
@@ -128,6 +134,7 @@
 - [Letter: Perpetuals story omitted one redeeming feature](b96c02dd-9a30-488e-a194-26d5a5add05f.md) · *ft*
 - [Letter: Gentileschi’s revealing piece could be female first](9f3eba59-49c0-4835-924c-5aede35557af.md) · *ft*
 - [Letter: Even children in Italy know ‘lo spread’ matters](99f3e34e-bc78-45a0-8f5d-c851b03abb6b.md) · *ft*
+- [Letter: Arts Council England should rethink its strategy](125ddd03-0505-4ecc-a0ad-d9a31e97303b.md) · *ft*
 - [Letter: A fashionable argument that is not entirely true](42de0462-ef99-49a4-ab04-18f50b7c1f63.md) · *ft*
 - [Letter: Xi’s brusque rebuke for the Canadian premier](a1bda346-8900-455d-a500-23dcd68fed13.md) · *ft*
 - [Letter: The T. Rex frontman wore women’s shoes](e2ae7fc4-b7c5-4119-946d-fd25c6fc0793.md) · *ft*

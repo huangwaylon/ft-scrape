@@ -1,6 +1,6 @@
 # 2022-11-23
 
-127 articles · [November 2022](../README.md)
+132 articles · [November 2022](../README.md)
 
 - [Letter: And pheasant is more Christmassy than turkey](92263daf-0ee1-4656-a957-52f1eaf0643c.md) · *ft*
 - [FT Crossword: Number 17,259](4fc4eae6-d416-464d-8676-bddc0a830de0.md) · *ft*
@@ -34,6 +34,7 @@
 - [‘Immunity debt’ is a misguided and dangerous concept](0640004d-cc15-481e-90ce-572328305798.md) · *ft*
 - [Openreach cutbacks hit expansion of UK ultrafast fibre network](9da0a07c-e1ad-4c96-9fd2-dc926bc505fd.md) · *ft*
 - [Qatar’s $200bn bet on the World Cup](61621741-86fb-4ede-8e83-4aa4c7ba59a2.md) · *ft*
+- [Has relying on tech made us more stupid?](f9e3e5c8-e634-4c63-aaf3-6d16987278e7.md) · *technology*
 - [The state might be encroaching too far on European banks](627f409a-bf61-4290-9573-fd6bcebc6fc6.md) · *markets*
 - [Qatar’s bet on the World Cup](58ca3213-1255-4279-a24f-7044365b6e40.md) · *ft*
 - [Qatar’s $200bn bet on the World Cup](cc0c5e15-8606-4b1f-85da-245bdced1bd5.md) · *ft*
@@ -44,6 +45,7 @@
 - [Is Disney cheap?](5424b364-eb89-4693-a032-f89ab21003b1.md) · *unhedged* (markets, technology)
 - [Credit Suisse forecasts $1.6bn loss as wealthy clients withdraw funds](b55174ee-540a-4c60-8474-40c560b123fa.md) · *ft*
 - [New Zealand institutes record rate increase to tame inflation](d066db96-e0f5-4f7a-9d56-bdbf1ac6b6a8.md) · *ft*
+- [Apple iPhone factory workers clash with police in China](e917d76a-62af-4cfc-95d1-aec67cde4e84.md) · *technology*
 - [Currency maker De La Rue warns on profits after restructuring charges](43ffbe17-7882-40a3-b8a3-d523c87bbd14.md) · *ft*
 - [European business confidence hits rock bottom](0ee7f45a-91af-4d1b-b87c-22ed54adda08.md) · *ft*
 - [Wall Street stocks gain as investors take heart from Fed minutes](865f2592-2fc2-4be7-aef7-210c5e010f68.md) · *markets* (equities)
@@ -97,10 +99,13 @@
 - [Sunak backs down in battle with Bank of England over financial regulation](694797d1-dee8-4e8d-a788-b3ada405a550.md) · *markets*
 - [Most Federal Reserve officials back slower rate rises ‘soon’](422c0466-94e4-4d89-85e3-b1006a0d3feb.md) · *ft*
 - [Tory rebels seek to reverse onshore windfarms ban in England](1601b8b5-a435-4d63-bd0e-8bae26dccace.md) · *ft*
+- [David Beckham ‘open to talks’ about Manchester United sale](f13c52f6-57c1-4bf8-9dd9-289beec901b1.md) · *ft*
+- [European countries begin taking down public company registers after ruling](e4b31a4e-a79d-40f7-8a19-c1e451a95c4b.md) · *markets*
 - [How to disagree with your boss](972045ab-1717-4592-adb4-df0bd2045fc7.md) · *ft*
 - [Kering to replace creative director Alessandro Michele at Gucci](bdc6ad9b-242a-471a-b023-221dedaf716d.md) · *ft*
 - [UK business and unions demand scrapping of planned bonfire of EU rules](b894b195-6adc-48eb-80c3-efe7f818d452.md) · *markets*
 - [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](0ccde31d-16f5-4abf-b887-3837eae36501.md) · *ft*
+- [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](30869d8e-18eb-414a-8536-db7e87a6b055.md) · *ft*
 - [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](380ecef2-11cb-4292-a668-e19fbd20b0b4.md) · *ft*
 - [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](3915139e-e0d4-4cab-a90b-f9d32d3cff18.md) · *ft*
 - [Live news updates from November 24: Hopes rise for UK rail settlement, Net migration to UK hits record 504,000](3fabdc8a-9464-4010-a887-a460ce6cea20.md) · *ft*

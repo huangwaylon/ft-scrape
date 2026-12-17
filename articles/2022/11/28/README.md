@@ -1,6 +1,6 @@
 # 2022-11-28
 
-164 articles · [November 2022](../README.md)
+168 articles · [November 2022](../README.md)
 
 - [Letter: Southern Water ‘among the best in the industry’](a9b01e43-9620-41cf-8ef0-5385a0f97e4a.md) · *ft*
 - [Letter: Mundane reason agents are hard to track down](cfdfad4c-f3a8-4d8e-a68e-e9b6c3152811.md) · *ft*
@@ -143,6 +143,8 @@
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](4d01c298-f37e-4874-b43b-ddff85ea27f6.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](58c60023-9846-45da-8de8-13f24875b4ed.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](5aa97c34-2118-4e1d-a22a-f7733fb7e12c.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](602a6b34-246c-4036-b08d-ed5b6b8bff6a.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](6550b353-8dd8-4d95-a667-70c05a784234.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](7052be18-9a3f-4e1a-9afb-a963a3124d5c.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](722c94bc-dada-4953-a884-681508499952.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](796fdfa1-b1ed-464b-b3ce-cf237d37348e.md) · *ft*
@@ -151,6 +153,7 @@
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](90581978-4cc7-4866-a0c6-8ca51739b5fe.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](9b66d17b-f6de-4e2c-a50c-8361948efef4.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](9bbccbea-797d-4204-9671-dd081dfaadf3.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](9f3efa0c-a0e7-481a-b2f0-0aa54961377e.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](a3030d09-7c1b-424c-8a02-6580c5a1a000.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](aa3a7ae2-91e9-4e2b-9b0e-e64f47d2e362.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](aad14285-ee86-431d-a653-73fdd7b9acd2.md) · *ft*
@@ -160,6 +163,7 @@
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](c2d1d802-0ff7-47bb-8138-2574ae925fc9.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](c5914f71-0d11-4e72-8200-e63238d85677.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](c5afed6a-87ea-48cc-9915-f12390441f00.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](dd7bb85c-4a0d-4b70-935f-a0b99377b49f.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](e1fee518-a241-463e-a960-3a5b87f808b6.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](f2213580-052f-46c7-825d-65ee7e49537e.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](f39ed428-99b0-4dcb-910b-6e13004e313c.md) · *ft*

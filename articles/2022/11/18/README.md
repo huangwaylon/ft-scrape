@@ -1,6 +1,6 @@
 # 2022-11-18
 
-133 articles · [November 2022](../README.md)
+148 articles · [November 2022](../README.md)
 
 - [FT Crossword: Number 17,255](517052a3-b34d-49a5-94a7-322baebe6940.md) · *ft*
 - [Letter: Art vandalism is odd way to defend a common future](9a08b6c2-50dd-45a3-a68c-4721d45f3886.md) · *ft*
@@ -9,14 +9,18 @@
 - [‘We’re not ready’: threat of Covid exit wave stymies China’s reopening](392a603d-5f6f-4270-bec2-41e5da69cc67.md) · *ft*
 - [‘A remarkable job’: how Russia and China buckled in the face of a united G20](44647086-b594-4553-9fd4-0476e877a04a.md) · *ft*
 - [Chancellor Hunt unveils austerity plans with tax rises and public spending cuts](aeee9497-d01b-4656-9e58-e49febbbc8fc.md) · *ft*
+- [Letter: Negotiations at COP27 ignore conflict sensitivity](afb599e8-2304-4929-901d-169b61ebf864.md) · *ft*
 - [Letter: Paper preference can mark you out in the digital world](689652c5-9b32-44c6-8a1d-30ea1f006c6a.md) · *gillian-tett*
 - [More Twitter employees exit after Elon Musk’s ‘hardcore’ deadline](e0bcd69c-e010-4dfa-8599-e17469c69c5f.md) · *technology*
 - [Letter: Cost of San Francisco’s sea walls is measure of the task](f24018a8-7156-4e08-b32b-d9a8ede90253.md) · *ft*
 - [Letter: Remember the real facts in Macron’s Elysée return](e02db474-2575-49ab-bd40-2120158fb63a.md) · *ft*
 - [Letter: Don’t let undue fear of competition rules hinder climate efforts](3c127d40-96eb-4d73-9eec-0d9ce4fd4749.md) · *ft*
+- [Foreigners join speculative China stocks frenzy](b57a05d0-7248-4dfe-b66c-630f8107b19f.md) · *markets* (equities)
 - [COP27 communications group lambasted over work for fossil-fuel industry](2604ecbe-9321-4b0f-814d-106139381e2c.md) · *markets*
 - [QatarEnergy: the company behind World Cup host’s wealth](3c3810b0-98ed-4329-85ec-4f6e7b1dc556.md) · *markets*
 - [Gulf F1 investment fuels debate over states’ growing influence](5eaeec9c-94e5-4a74-8b3b-793c621f0326.md) · *ft*
+- [F1 starting grid remains distant goal for women drivers](8f2e340e-1781-4d66-8fb9-7325807bd586.md) · *ft*
+- [F1 bets big on Las Vegas to accelerate US expansion](8f6bde54-8eee-4362-9b69-a7d0aa8581ea.md) · *ft*
 - [McLaren pins its F1 hopes on Oscar Piastri](64608eac-7ef8-4bf5-af7c-7ac5a081b5f0.md) · *ft*
 - [Revenue rolls in as F1 ups its hospitality game](0e19465b-33fd-4e60-8426-e5c412f8426e.md) · *ft*
 - [New England ‘importing European prices’ in looming gas supply crunch](f9374ff4-3bfd-4b5e-8542-58c3db81514b.md) · *markets*
@@ -61,9 +65,11 @@
 - [FT Weekend: Why your brain craves Despacito](0e0fdad2-d96c-4588-bb5d-09bca895b105.md) · *ft*
 - [Legal & General estimates £10mn hit from UK pension fund liquidity crisis](b18ed7bd-8830-40dc-870d-837477cec668.md) · *markets*
 - [US oil prices fall 10% in the week as demand worries rise](47f56f96-dbca-426f-9866-0124f88d5c7e.md) · *markets* (equities)
+- [Suzy Murphy’s beautiful mythology](e629ba26-16d8-42e0-9303-089a4813ffcf.md) · *ft*
 - [A freewheeler’s guide to the Chilterns](553d8442-cafc-4ebc-ba39-85523e4d3346.md) · *ft*
 - [Entrepreneur Mandy Madden Kelley talks personal taste](041ac785-8252-4800-8365-ac48ec83b8b4.md) · *ft*
 - [Jeremy Hunt’s budget is more Alistair Darling than George Osborne](5396925b-d36d-466c-9681-c498480b4fce.md) · *ft*
+- [The revelations of Cate Blanchett](918a51c7-6e5d-474e-b582-2227531eefd8.md) · *ft*
 - [The turf war over FTX’s bankruptcy](c73b9be2-e537-4a10-89c7-c94b26c88234.md) · *alphaville*
 - [Folk musician Richard Dawson designs a strange, unique world in The Ruby Cord — album review](002840e3-9a04-4168-9bc3-ec6579c93c4a.md) · *ft*
 - [US watchdogs play blame game over FTX demise](b1d7ee93-8f4d-4050-98f3-84958267864a.md) · *markets*
@@ -76,6 +82,8 @@
 - [How to build a net-zero chalet](684ffcdf-39f5-4299-ad2d-fb8ffbc1cdf3.md) · *ft*
 - [Why ski chalet decor needs a cliché or two](32cee1f4-4887-43a8-a334-7f1ec31eb772.md) · *ft*
 - [British Victoriana meets Italian palazzo: the rise of fabric wall coverings](488103c7-3e0a-4258-8fa1-b9e54722f13b.md) · *ft*
+- [These days the Irish are telling English jokes](b4ff8f3b-1a5e-42ef-b762-139a024f78d0.md) · *ft*
+- [American Wildflowers by Susan Barba — in full bloom](888b8041-b90c-4fcf-b788-75946f39bf1e.md) · *ft*
 - [Molly & the Captain — a story of art and overlooked female talent](06fb32ff-acea-487c-b96b-0dc6b448c5e3.md) · *ft*
 - [Middle Powers are reshaping geopolitics](0129492d-ac7f-4807-8050-2760a09e9ccc.md) · *ft*
 - [FT Weekend Quiz solutions](547f3ade-6132-499c-bee8-4da2f8ffc9d5.md) · *ft*
@@ -92,6 +100,7 @@
 - [Cryptofinance: On the trail of Sam Bankman-Fried in The Bahamas](3115a76b-033b-4060-bf5d-0e62002819ff.md) · *markets*
 - [Sonic the Hedgehog co-creator accused of insider trading](cb5f1620-e414-4b27-8e56-263d123fad80.md) · *technology*
 - [The Alameda-FTX death spiral](7a55d057-357d-4bf6-92c4-4fc4ef7f72db.md) · *alphaville* (markets)
+- [The FTX investors’ tombstoNFT](d9446499-64c9-4c24-b237-82651f0b149a.md) · *alphaville* (markets)
 - [BHP/copper: better offer for OZ shows increasing conviction in red metal’s potential](363ccdfd-9853-43f0-b20d-cf67b463a765.md) · *markets* (lex)
 - [Attacks on the wealthy authors of ‘Austerity 2.0’ could backfire](a7bd1a68-998c-4d26-8a32-c3847b34bc88.md) · *ft*
 - [Economic competence trumps Tory ideology — for now](dd8e1381-57ba-4b75-8e57-99fdc3de48a5.md) · *ft*
@@ -110,9 +119,15 @@
 - [House & Home Ski Property Special](5c22f1a9-eb45-44ec-89af-b07b69bd4eb2.md) · *ft*
 - [Qatar faces the harsh glare of World Cup publicity](6e551dbf-ed22-41ed-9f3a-31d78d301367.md) · *ft-view*
 - [Elon Musk’s chaotic reign boosts Twitter — and its smaller rivals](50ed746a-e095-4280-abba-b34aa31634eb.md) · *technology*
+- [Verdicts roll in on Autumn Statement: no jam today and no jam tomorrow](8d8e38d1-1824-40a4-9d3c-ab54fdd1d7ce.md) · *martin-wolf*
 - [Gap: still threadbare, despite surprise profit](e6784b5f-ea5e-4c6e-9626-84f1bd8715b4.md) · *lex*
+- [UK high street retailers are big winners under new rates revaluation](e6a67f33-1609-45f9-92d2-8883a78134ea.md) · *ft*
+- [UK tech founders and science chiefs attack chancellor’s R&D tax raid](8d7afd9c-0d8a-48a4-b94a-75567e5524da.md) · *technology*
+- [Nickel dogged by liquidity concerns and price volatility](e691a6fd-b4a8-4002-ae04-d58c46ae9a40.md) · *markets*
+- [Hunt acknowledges Brexit effect on UK trade but says barriers can be lifted](9c288c28-835c-4bcc-96c7-b9b120205927.md) · *ft*
 - [Tory MPs hit out at Hunt’s tax rises](efeba04f-2f9f-43ca-b2ec-fc25a63217b1.md) · *ft*
 - [FTX: inside the crypto exchange that ‘accidentally’ lost $8bn](913ff750-d1f4-486a-9801-e05be20041c1.md) · *markets* (technology)
+- [Gay dating app Grindr soars on stock market debut](9221eb2b-83d6-4a9e-bde6-5581ed2b21d1.md) · *markets* (equities, technology)
 - [UK government under fire over ‘inexplicable’ Bulb decision](c26cad7f-92b8-4335-a4eb-7dd4ec65af23.md) · *ft*
 - [European fighter jet project moves into next phase](f6a2028f-2001-440f-91db-9e13dcdb8127.md) · *ft*
 - [How to succeed with a family business succession](38379d99-1ae9-4cf2-9863-312549dd9e83.md) · *ft*

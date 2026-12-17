@@ -1,17 +1,20 @@
 # 2022-12-04
 
-55 articles · [December 2022](../README.md)
+71 articles · [December 2022](../README.md)
 
 - [Is Fomo the new greed when it comes to investing?](39e7b887-54d2-4007-9180-24366c83561d.md) · *markets* (technology)
 - [Posco chief warns strong dollar is dragging down profits](b4573496-baaf-4592-b9b5-de194a629f84.md) · *markets*
 - [New destinations for ski nirvana](c4013137-f5ab-4e4a-bcf9-e023fc88845a.md) · *ft*
 - [UK companies prepare for battle with investors over executive pay](a9e06f16-53a6-4d90-9e88-bc8119e0308d.md) · *markets*
 - [Europe can withstand risk to winter energy supplies, says French grid chief](bc0d0011-4c9f-4379-99b0-c80751d3f984.md) · *ft*
+- [Eurozone bank lending predicted to fall for first time since 2014](d046c6d9-777b-4674-a0fe-eed317e5493b.md) · *ft*
 - [The 4-day week: does it actually work?](3ff0cc71-6cb1-42bf-8271-bcc32dcfa63b.md) · *ft*
 - [Investors bet on interest rate cuts in 2023 despite Fed signals](aafa4892-b2cc-433d-a3a3-f09b1aba297a.md) · *ft*
 - [The unexpected perils of sabbatical leave](02f62c5c-86ce-44ed-ab64-2cc170d587cc.md) · *ft*
 - [PwC targets rival EY in bid to expand partnership](3ba90e83-dc59-4bdc-919c-ae5293653aab.md) · *ft*
 - [Yen stages comeback against the dollar](bb4f6ad2-0973-4c9d-9cc8-688290c6644e.md) · *markets*
+- [Chinese cities ease Covid restrictions following nationwide protests](bfbc7afb-3994-4e4c-b649-ca791675b296.md) · *ft*
+- [US college football: big money game is now beyond a jock](accfe50d-da93-4185-bb1b-ce1c2fa61d8f.md) · *lex*
 - [UK Brexit opportunities fund rebadged existing schemes](807d45c5-1bcd-412c-895b-707353cfae6a.md) · *ft*
 - [Disney battles to preserve the powers of its kingdom in Florida](80eb174d-e5f1-42fa-b92e-ba44465b4ab6.md) · *ft*
 - [The easy money era is over but world leaders have not got the memo](5c251c78-a4b0-4afd-ba6e-1f36c412e279.md) · *ft*
@@ -22,6 +25,7 @@
 - [Kyiv and Baltics hit out at Emmanuel Macron’s stance on Russia](d170a8f9-2392-49f8-a59c-14a7dba18c68.md) · *ft*
 - [Keir Starmer must plot a bold route back to Europe for Britain](29f5dd76-28fd-40e6-9934-ea5f70483a9c.md) · *ft*
 - [Iran signals end to morality police responsible for upholding Islamic dress code](166eaabc-e2a4-4c57-95d9-514442a4dc09.md) · *ft*
+- [English councils struggle to maintain Ukraine refugee scheme as war drags on](6259c13c-24f8-4df7-a0ac-2ffca9c0aa35.md) · *ft*
 - [Graduate’s MBA journey from pharmacy to VC](3ce1f706-cc91-4c5b-b147-8202f2e4d6c9.md) · *ft*
 - [European Business Schools ranking: profiles](c46aae24-7a5f-419e-b8f9-84543223a7f0.md) · *ft*
 - [How business schools can help tackle the biggest problems](540b0821-a9a8-4f04-ae7e-5a2ac71d7dd4.md) · *ft*
@@ -36,11 +40,21 @@
 - [Sky News head steps down as traditional TV contends with decline](3f2b2967-afac-43b3-a6fa-4946cc5d7e2f.md) · *ft*
 - [Labour to set out plans for devolving UK economic powers](b3351cb1-85f5-4f5c-9e5a-e946507dbad1.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](18e17478-819b-4719-99ea-99f9391b925d.md) · *ft*
+- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](26df28bd-9424-4bd2-bbd5-7c6ac649eeb4.md) · *ft*
+- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](31ec037d-314a-45f8-b24d-1004f327f6c9.md) · *ft*
+- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](404cd7b9-ffbf-457c-a806-2f6db8e5aa77.md) · *ft*
+- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](48659c89-6c68-4bdb-a6af-e28b9e8736d3.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](5a613853-4fec-40c6-8b9f-0671e32b335a.md) · *ft*
+- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](62f2566c-d125-4b8d-8592-f4c67d44b3ed.md) · *ft*
+- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](642c7dd2-8124-42d6-b404-ec83b85e0a08.md) · *ft*
+- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](695d67f1-865e-47a8-ac08-dfb365be44ea.md) · *ft*
+- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](6d42f4fa-59e5-42f4-bddf-ad1ab83f95a7.md) · *ft*
+- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](714d41df-5403-48d2-89ca-12555f590d78.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](7b662069-a8cd-4637-b9fd-15694d31e463.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](8520312f-6503-4777-bb5d-6c3b7433154f.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](8561b161-5152-41e0-b551-2405b10375bb.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](90709e2f-af31-461f-8b14-c048f60d5492.md) · *ft*
+- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](9249a4c7-0cfc-4f99-941a-75557337c29e.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](97bef71f-4fad-427c-b784-f1da086273ee.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](9954d8b8-2c45-43bb-b753-ca8913bcddb8.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](a14a0687-62b5-4140-b973-8e33aa2701f4.md) · *ft*
@@ -48,6 +62,7 @@
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](aa0843b6-de55-450a-83cb-dfaef0b6c2c1.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](aaecc270-cae1-4e9e-a331-2b01b5e62914.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](b39bfeb1-8dc2-4c2c-a61b-cbd5df12a2f7.md) · *ft*
+- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](c0f03157-0b68-4ff0-add9-03b0cae33bf6.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](c9c42275-4eeb-406f-a20a-d7e697a1c240.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](caee8beb-c168-4861-b202-698f49e08cb2.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](cd084d77-3c24-446e-a963-f3077eeffd9b.md) · *ft*
@@ -57,3 +72,4 @@
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](d5be47aa-29c2-4334-81e7-b3fb226886be.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](f0c68b52-1551-425b-858b-2ee216b0c4d2.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](f7f69afb-5597-4d51-95f6-487aa41a76d3.md) · *ft*
+- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](fbfd9547-3882-46d0-befe-e2e6f46bcc0a.md) · *ft*

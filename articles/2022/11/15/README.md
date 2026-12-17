@@ -1,6 +1,6 @@
 # 2022-11-15
 
-154 articles · [November 2022](../README.md)
+157 articles · [November 2022](../README.md)
 
 - [FT Crossword: Number 17,252](6beed501-20e8-448f-8512-035087f7ebde.md) · *ft*
 - [Letter: Hybrid working changes the role of cities forever](f97ab2af-0983-442d-a342-6e4375920193.md) · *ft*
@@ -146,6 +146,7 @@
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](70413d73-d9a2-43c8-ab5c-c27983059d72.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](765bde07-e964-42c2-90d7-2cfb850123f9.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](775625f6-b37a-4f29-b6e8-6a14f81859c6.md) · *ft*
+- [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](79cf3465-f4cd-4638-a097-4c5e1a050192.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](8d0f7ab9-3baf-4869-9eda-c15a62d1e871.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](8ec96597-7af4-416d-ba3b-92f19ebb1812.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](8f0963eb-c9c3-4bc9-a7b6-a38df6b7ff17.md) · *ft*
@@ -154,5 +155,7 @@
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](947bc92d-67a1-4df8-93c4-bccf8fd361a9.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](97fe25c4-acb7-4624-924a-30ebb47a149b.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](9d925fe9-16d3-456e-ba9e-d598c2e10388.md) · *ft*
+- [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](c1ce84f9-9a71-4832-981c-fdfcbca11636.md) · *ft*
+- [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](cf0643f3-c300-4d65-afe7-4e5181d6b024.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](e1324ca2-475f-429e-ba36-29ba13e3963e.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](ff8bf7df-7e70-40af-9b42-c147e3652e8c.md) · *ft*

@@ -1,7 +1,8 @@
 # 2022-12-02
 
-114 articles · [December 2022](../README.md)
+135 articles · [December 2022](../README.md)
 
+- [Buckingham Palace aide resigns following racist incident](cdcf76de-a86f-40d6-aa90-43dbde6faa70.md) · *ft*
 - [FT Crossword: Number 17,267](e2e537ac-8f25-4f34-9587-5376872ff64b.md) · *ft*
 - [India’s cut-throat aviation sector prepares for consolidation](8d611d4a-5989-480b-90cc-1223710a26d3.md) · *ft*
 - [Indonesian NGOs launch legal action as dispute over orang-utan numbers escalates](ff166660-a946-4502-884e-d6e0896557c2.md) · *ft*
@@ -9,10 +10,13 @@
 - [Inside the Covid revolt at the Zhengzhou ‘iPhone City’ plant](083e038c-9b10-45d1-85e2-3eb339313a38.md) · *technology*
 - [Bahrain’s Investcorp buys US private credit manager for $200mn](3f2c54c8-5fdf-48df-9561-bb7394c71f08.md) · *markets*
 - [Letter: Swedish healthcare isn’t ‘free at the point of use’](c949d1ef-3ab7-44ce-b733-f0fcd9f4a769.md) · *ft*
+- [Letter: New hospitals are part of productivity virtuous circle](4565ad7a-02a3-4d65-a8f5-a838ad211e71.md) · *ft*
+- [Letter: Fate of Russia’s T-bills are not a factor — apparently](3f80f282-a671-4e0c-92d2-080234f22ec8.md) · *ft*
 - [Letter: Proof ‘magic money tree’ economics is alive and well](f4ce5058-be36-435e-9281-b7fe9a5044bd.md) · *ft*
 - [Crypto exchange AAX’s freeze on withdrawals sparks desperate search for funds](7f115a0e-65dd-4644-a002-15720232935f.md) · *markets*
 - [The false promises of a bank ringfencing boom](88c848fc-a865-4bdd-bbac-a536dd41241b.md) · *markets*
 - [Gold still adds a little lustre to a very well-diversified portfolio](3e3ebe8f-9593-44e7-bca9-cdac0f6284ba.md) · *markets*
+- [UK business schools come to terms with Brexit](4ef88577-bef8-4688-a622-d2d2a734a637.md) · *ft*
 - [Master pâtissier Cédric Grolet talks taste](577a587c-c575-427e-b82f-b3dbe0d54c60.md) · *ft*
 - [Letter: A QE explainer that is no mere accounting nicety](c0442ac9-1f1d-47aa-899b-3fa8252c800c.md) · *ft*
 - [Letter: Has Labour calculated cost of private schools reform?](d87a6dd7-166e-406c-a185-3c89a20c2acb.md) · *ft*
@@ -21,18 +25,22 @@
 - [On the breadline: inflation overwhelms Europe’s food banks](bb098ccd-c74b-4c7e-8baa-e90546030fa5.md) · *ft*
 - [Postcard from Madrid: a night at the opera](2fc9bab5-aa14-407d-b6a9-fd9b4f37f78c.md) · *ft*
 - [The dark side of retail therapy](c06d6362-f9a5-4c3f-8de5-e449fd22cd1e.md) · *ft*
+- [John le Carré: the lover and the letters](1ba2a6f2-b3a7-4702-822a-40b2597e8f61.md) · *ft*
 - [Mauna Loa eruption provides unique research opportunity for volcanologists](977d5531-5a8a-43fe-8cd1-88481505add8.md) · *ft*
 - [Florida prepares U-turn on Disney’s ‘Don’t Say Gay’ punishment](64162abf-e0bd-4a6f-968a-cb4872e5c4f5.md) · *ft*
 - [How street furniture has shaped our cities](e487a5a1-a4c4-48bf-82d2-7f28e622b54e.md) · *ft*
 - [Shirley Hazzard by Brigita Olubas — a writer who felt the weight of history](282550a1-0b1f-46c9-845f-294cbb7c93b5.md) · *ft*
+- [The charm of second-hand gifts](015608d6-9b0d-44ad-8b41-5a5c42d60239.md) · *ft*
 - [Simon Schama: art versus the tyrants](c945542f-87e5-412a-b9f0-535b8190a5bf.md) · *ft*
 - [World Cup briefing: Germany beat a hasty exit](6dd57aec-3e2a-4461-ad7c-36bef36ba51a.md) · *ft*
 - [Time for a reset of the crypto opportunity](5568bd6b-99df-4c8b-91bc-e0b49011da80.md) · *markets*
+- [A bombproof courtroom and a CEO in the dock: what to expect from the Wirecard trial](07545799-0b9d-4f5d-90ec-e4877619f75a.md) · *ft*
 - [Military briefing: Ukraine war exposes ‘hard reality’ of west’s weapons capacity](a781fb71-49bb-4052-ab05-a87386bf3d5e.md) · *ft*
 - [Home truths about betting shares will fall](c7a76ce9-f12a-4087-858a-501eb8ce7105.md) · *ft*
 - [Letter: The west must take some of the blame for oil market turbulence](54bfe88c-fe92-49c8-ab6c-cc59220cc587.md) · *ft*
 - [US economy adds more jobs than expected in November](85a619b7-105a-44a6-88cf-ac6f89f8d47e.md) · *ft*
 - [‘It’s absolutely fantastic’: visiting World Cup fans shrug off Qatar negativity](a2b1e4bf-da06-42dc-8f81-764d1a0233c5.md) · *ft*
+- [Incendiary claims about the UK census do not reflect reality](c466d158-0e40-44cd-9dff-c15d466f06f6.md) · *ft*
 - [FT Money’s guide to changes in investment advice rules](1ff44ac1-0d94-4fcf-a212-a07acb106152.md) · *markets*
 - [Palmer Luckey’s defence start-up Anduril raises almost $1.5bn](56d7d1ed-6b84-476a-9342-a47f94ce8f2a.md) · *technology*
 - [Blackstone’s Breit investors want their money back](93f50b9d-51f7-481d-8412-c15a8dc7e2d7.md) · *markets*
@@ -43,7 +51,10 @@
 - [Breit’s blues](5e462252-d9e4-4c9f-bfc1-2f37f5e62d67.md) · *unhedged* (markets)
 - [Gaye Su Akyol returns as the ‘Anatolian Dragon’ in Anadolu Ejderi — album review](6e751c9e-d258-4fe2-83d7-2be15ed10e85.md) · *ft*
 - [Sinfonia of London give a dynamic performance in Rachmaninoff: Symphony No 3 — album review](d3ff39aa-31f8-4a4b-8d24-e2f3dd12195b.md) · *ft*
+- [Finnish leader warns democratic countries against being ‘naive’ on China](ceed7667-fe4a-4f14-b6da-eeb26d609eee.md) · *ft*
+- [IMF head warns of ‘exceptional’ uncertainty as zero-Covid hits China’s economy](ae4ffda6-6ec6-48b7-9a6e-ab09857de768.md) · *ft*
 - [Further reading](535f26ff-9b56-4807-8042-2f56f081268c.md) · *alphaville*
+- [UK retailer John Lewis links up with Abrdn to build homes for rent](de90ceea-b301-4031-9fe4-cd593301f27d.md) · *ft*
 - [Cyril Ramaphosa’s presidency hangs in the balance ahead of ANC meeting](fec07934-f6a2-4cd7-8a4f-d4a9d3186cf1.md) · *ft*
 - [BREITing bad](23a22e93-89a3-45d7-9cd2-3a67b77267fc.md) · *alphaville* (markets)
 - [Wall St stocks gain for second straight week on hopes of Fed slowing rate rises](fd118019-1cd4-442d-b3e4-f9cc8164d0d0.md) · *markets* (equities)
@@ -51,22 +62,27 @@
 - [Icing lessons at the Ministry of Biscuits](946d8a14-4030-4492-a313-6ea68d6825a3.md) · *ft*
 - [How skiwear slalomed into our wardrobes](06ec34d6-68df-468e-82b5-a78dfe614a67.md) · *ft*
 - [The Easy Life by Marguerite Duras — an emotional rollercoaster](087ee5ff-5b8c-4046-aed3-e152dca62e99.md) · *ft*
+- [Sophie Jamieson: Choosing album review — woozy, intense songs of self-destruction](41098e90-1fa1-4a96-b6cc-13921b9c00d5.md) · *ft*
 - [UK financial regulator warns insurers over unfair payouts](e925cbbd-5b81-45ca-8c67-313728223ea9.md) · *markets*
 - [‘We can’t be complacent’: Barack Obama rallies Democrats as they seek victory in Georgia](1ce86e59-2d32-4f3d-a486-97b252310cbc.md) · *ft*
 - [16 ways to wear lace this season](e180ce65-d48a-4db3-9bff-f9e67c924d4d.md) · *ft*
 - [Brexit: Has business found its voice?](abe0f6ce-4240-40db-95bd-335943539681.md) · *ft*
+- [Combat Christmas excess with recycled and organic decorations](0573db04-7c97-4a00-a579-18efdfdfea66.md) · *ft*
 - [London’s festive shoppers tighten their belts](cae42fd0-9893-4eee-adfb-4cee240be233.md) · *ft*
 - [Why robins don’t deserve their thuggish reputation](83257216-af5a-4f11-b5c9-2c7cef875f2d.md) · *ft*
 - [Wodehouse lightens the woes](02c71b3d-8569-4045-9364-6bd01ad9f232.md) · *ft*
 - [The remarkable life of Sir Terence Conran reflected in 392 auction lots](320a14b2-1ccc-40ac-98d9-b4b0a5f6e5b2.md) · *ft*
 - [Animal Life — a search for light in a long, dark Icelandic winter](5e4a1062-dac6-4248-8717-ff1d1a1b330a.md) · *ft*
+- [Investors launch new initiative to target the ‘S’ in ESG](c2a24202-d4ff-4ada-8bec-42a9c413453f.md) · *markets*
 - [International Film Festival of India ranges from noisy bravado to quiet delights](3f9aaad1-f0bf-4f93-ab96-20f9c1364175.md) · *ft*
+- [How to restore a house to imperfection](b5246ffb-28a6-467b-98aa-a0812fc38ff5.md) · *ft*
 - [FT Weekend Quiz solutions](21f99a8f-f919-46d1-92be-052abae3536d.md) · *ft*
 - [The world according to Nato](72445197-ea9b-43df-bc3a-e0b06832695a.md) · *ft*
 - [FT Weekend Quiz: European Monetary Institute, the Conservative party and Alhambra Palace](bbe91cf2-f3cd-405a-ad2c-dee432489931.md) · *ft*
 - [FT Weekend Magazine Crossword Number 617](b992c44a-6f8c-44d7-95e3-5961e7fe307d.md) · *ft*
 - [Sam Bankman-Fried’s hedge fund took big hit to prop up FTX exchange](5e9dc424-aef4-4981-a4d7-e3c40e1e6085.md) · *markets*
 - [Afghan activist Zarifa Ghafari: ‘They sold Afghanistan to the Taliban’](fc79d2ab-1a97-466b-be5d-16c8c09a960a.md) · *ft*
+- [Watchdog warns firms over CFD mis-selling risks](2dd3902c-256d-4280-9df0-f3f8b8683447.md) · *markets*
 - [Intel staff in Ireland offered three months unpaid leave](e58714b0-709f-424b-878d-4b32f6f1996f.md) · *technology*
 - [Cryptofinance: Bitcoin meets mainstream rejection](ee67fb66-9003-4684-a32f-a17c26e388bc.md) · *markets*
 - [Venture capital trusts: overpriced or time to buy?](d118dd10-6588-4b20-9e35-1307d70df288.md) · *markets*
@@ -79,9 +95,12 @@
 - [Private schools are an easy target for Labour, but not a risk-free one](dde8364b-0e09-422b-b48f-a3c4a73b9025.md) · *ft*
 - [John Lewis/Abrdn: transporting tenants to the Aisles of the Blessed](d7c44602-91a7-4582-b098-b7f46de76845.md) · *lex*
 - [EU reaches deal to impose $60 cap on Russian oil exports](5b942b07-01cc-4e12-b803-7eb1507f6eec.md) · *markets*
+- [InfoWars founder Alex Jones files for bankruptcy](e180feb6-4806-47ed-8ddb-23ede4263943.md) · *ft*
+- [Ocado puts brakes on expansion as online grocery demand eases](bf79741d-7530-4865-b4e1-51a6fa098a38.md) · *ft*
 - [The Lex Newsletter: Big money does not make football a business](509b6845-8894-4626-b8fe-cbd155aa3fdd.md) · *lex*
 - [Compost ‘grows such sweet things out of such corruptions’](76bf3c0c-d77a-4822-9321-87a0d8f85bae.md) · *ft*
 - [Enough longtermism — we need to think about now](6fdd7867-3574-4b31-9673-4b2b1842973a.md) · *ft*
+- [Biden signs bill to avoid US rail strike](0edb228e-e047-4895-8ed3-13cc068c7036.md) · *ft*
 - [The FT Alphaville swag shop](85b8e8b2-8b30-4b50-ad62-d744fd449f75.md) · *alphaville*
 - [Wall Street braces for big cuts to bonuses after dismal year](f774f6d5-3dfd-4879-ac19-8522e0078902.md) · *ft*
 - [Marshall Wace partners to share £720mn profits](790f5302-a30d-41fd-bac4-2aef1fe6b04a.md) · *markets* (equities)
@@ -92,6 +111,7 @@
 - [‘Competitiveness’ mantra must not let risky banking rise again](9b2dfce8-0013-4b38-afbf-c453b71bea8b.md) · *markets* (martin-wolf)
 - [US says Chinese solar companies have been evading tariffs](50a27ed1-e7b6-4af3-a40a-99a61cb19098.md) · *ft*
 - [The humbling of Xi Jinping](71bf8a5d-3816-450b-bbfb-ec320b0dba0d.md) · *ft*
+- [Nurses strikes could hit A&E services in England, Wales and Northern Ireland](d5e5fb65-ebd4-4532-b0ac-8e88a6b38d2c.md) · *ft*
 - [Relief rally faces big tests](ce8f89c9-d4fa-478a-9811-245a2e8ed37f.md) · *markets* (equities)
 - [Jack Ma becomes latest leader to drown his past in watercolour](c6081612-4f95-4d83-9b61-2672c803d4ea.md) · *ft*
 - [Letter: A sausage roll never tasted better](abc93974-7637-4555-af7a-d58e6fb3926a.md) · *ft*
@@ -106,6 +126,7 @@
 - [Letter: Here’s a solution for those pupils struggling with Mandarin](7e46d4cc-f672-4070-a878-3da77ad9172d.md) · *ft*
 - [Recession watch: manufacturing edition](f3a83840-67cb-437c-9c05-f9d049bf5b3a.md) · *alphaville*
 - [Correction: Number of people claiming means-tested, out of work benefits](f10409f9-7456-4278-8c7b-522621ce1e8c.md) · *ft*
+- [Russia assembles ‘shadow fleet’ of tankers to help blunt oil sanctions](cdef936b-852e-43d8-ae55-33bcbbb82eb6.md) · *markets*
 - [Slapp-happy law firms come under pressure from regulator](8feaf639-dcf6-4666-96be-1f60b6eac911.md) · *ft*
 - [UniCredit seeks pay increase for Andrea Orcel to keep CEO happy](0cee600a-2c98-4a9c-afc1-cd6384f7303b.md) · *ft*
 - [French hail ‘breakthrough’ in EU dispute with US over climate law](f6736720-6248-4be9-a98d-61b5e961a2b0.md) · *ft*

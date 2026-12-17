@@ -1,6 +1,6 @@
 # 2022-11-09
 
-171 articles · [November 2022](../README.md)
+172 articles · [November 2022](../README.md)
 
 - [FT Crossword: Number 17,247](bcb45f17-cedf-4115-a25a-40a9a5f9ff6d.md) · *ft*
 - [Letter: In Thatcher’s day Britain embraced US budget ideas](9393b784-5e75-4493-b38e-bb90152ebc8a.md) · *ft*
@@ -78,6 +78,7 @@
 - [At home with the Santa Claus of time](ab91dd86-9d4f-4740-99b2-a07926fe82f0.md) · *ft*
 - [Freeze in UK income tax thresholds predicted to raise £30bn a year](a3698777-99a1-4165-9d9d-be11b421c073.md) · *ft*
 - [Bavarian Nordic boosted by monkeypox vaccine](4b63d5ae-ab71-4db4-85ea-fb67ac633600.md) · *ft*
+- [Why middle-aged Messi and Modrić are still the world’s best](5c799acf-e832-4db5-b308-1bbc8b461dcd.md) · *ft*
 - [Vodafone sells masts unit stake to Saudi-backed PE consortium](6113eadb-ecb7-4744-988a-f0015c6672b0.md) · *markets*
 - [Memo to Dems: sanctimony won’t save the republic](29ae3571-2f09-4bd8-a104-9227a00e9670.md) · *martin-wolf*
 - [‘The sham must end’: UN ups the ante on corporate climate action](38e91795-8568-46f7-8ac8-79d6c257651a.md) · *markets* (martin-wolf)

@@ -1,31 +1,91 @@
 # 2022-12-30
 
-27 articles · [December 2022](../README.md)
+87 articles · [December 2022](../README.md)
 
 - [FT Crossword: Number 17,292](ff3431a5-df2a-46b1-94ff-f75214ca8c42.md) · *ft*
+- [Blair intervened in US-China spy plane dispute](b189e247-e72f-49fb-9804-044cc0c7db4a.md) · *ft*
+- [Blair argued Putin deserved a seat at the ‘top table’](9d0937c4-7e75-417e-8128-604ca2d7d3bc.md) · *ft*
+- [Covid and crackdowns muffle China’s live music scene](1a819bd2-bc85-4c50-aa93-1d2e25cd0879.md) · *ft*
+- [India’s start-up dream sours for fired tech workers](3e038587-fc59-4447-b949-cea979769297.md) · *technology*
+- [US accuses Chinese fighter jet of ‘unsafe manoeuvre’ that risked collision](f4ba2112-4fd3-4d00-abea-1198e41f6409.md) · *ft*
 - [UK commercial property values set for new year decline](ae4afdf7-e60f-4855-b977-78842534f159.md) · *ft*
 - [Veteran telecoms executive criticises bureaucracy and poor customer service](76735b19-8706-40e1-abae-29f9c2204c60.md) · *ft*
 - [GSK on hunt for attractive biotechs ‘hiding in plain sight’](16017258-368d-49eb-8555-4603a63b6726.md) · *ft*
+- [Where to eat to cure a hangover](bf301e6c-2280-4714-9729-3e7e2907bc42.md) · *ft*
+- [How to Stand Up to a Dictator — Maria Ressa on the dark arts of disinformation](dcad8510-ef1c-4106-8647-ee7cbcf4aa01.md) · *technology*
+- [A new year’s resolution for politicians: learn to love uncertainty](ca175940-f5fa-4300-bcf4-6396420e61d4.md) · *ft*
 - [Year in a word: Decoupling](886ed405-37b3-404c-83c7-31d59abb8fec.md) · *ft*
+- [Best jazz albums of 2022](fdca47d2-fce4-440f-b30a-849f4fc2ec2d.md) · *ft*
 - [US central bankers hope lower profit margins will aid inflation fight](5c7dfb31-6a7f-48f4-b210-ee3a3bf5ef43.md) · *ft*
+- [Climate risks gain corporate acknowledgment after SEC prodding](41e3b01e-34cd-42ba-a120-e036837e3a7c.md) · *markets*
+- [Joe Biden’s green subsidies may backfire, warns EU commissioner](07ce707d-1cf5-4e9e-ba43-4555ea13b290.md) · *ft*
+- [Wall Street wants capital rules eased to unblock $22tn Treasury market](e40412fc-590c-4a6d-bed9-a61d6c03feba.md) · *markets*
 - [Millennials are shattering the oldest rule in politics](c361e372-769e-45cd-a063-f5c0a7767cf4.md) · *ft*
 - [Chocolate, orange and coffee bundt cakes — a Honey & Co recipe](30deae66-a461-4cce-883f-de5be743eb5c.md) · *ft*
+- [Irish cartel boss Daniel Kinahan runs out of options as legal noose tightens](7b1f2fc1-0637-4c91-80ba-bc32a94a2d5a.md) · *ft*
+- [Musk breaks the spell he had woven around Tesla](cf81ea51-d1bb-4145-8157-e514025c63ef.md) · *technology*
+- [Andor and the return of appointment TV](4d193e0b-394d-48eb-81f5-20e8dcd5c2d6.md) · *ft*
+- [‘We will rebuild everything’: war, loss and faith in Ukraine](96d58df9-62b5-4a19-9a2c-dccf01d9bbcb.md) · *ft*
 - [Case for blockchain in financial services dented by failures](cb606604-a89c-4746-9524-e1833cd4973e.md) · *markets*
+- [Republicans set to take House majority amid acrimony and scandal](17bcabce-aaa4-4245-b645-f39472fa61cd.md) · *ft*
+- [Wealth managers grapple with one of their worst years in a century](b9464ea6-6506-49a6-8ea9-42a36708554e.md) · *markets*
+- [China steps up Covid variant monitoring as countries impose entry curbs](e9d2c4ee-5f41-458f-9980-77a27f3bd093.md) · *ft*
+- [Pentangle’s changing line-up captured on Through the Ages: 1984-1995 — album review](3ec44a9c-4504-424a-8bbc-9c0afbf8d560.md) · *ft*
+- [Myanmar sentences Aung San Suu Kyi to 7 years in final corruption convictions](6fc7f2e1-7882-474e-8768-b80162c0d3df.md) · *ft*
+- [Bank of Japan makes unscheduled bond purchases for third straight day](e6013acc-e17c-468f-a5b7-012f22525b24.md) · *markets*
+- [Heard the one about the new year indulgence?](9632ea8a-31c6-486a-8a3f-5f9a2d924ef6.md) · *ft*
+- [HTSI’s 12 top picks from a year in travel](2500af2d-7240-4644-b30f-0c3eb7e4bab1.md) · *ft*
+- [Lou Reed: Words & Music, May 1965 album review — an intriguing time capsule](93305e21-4436-4808-a39a-8f70986657dd.md) · *ft*
+- [UK house prices fall for longest period since financial crisis](44210928-8b62-486b-975d-1831e01b30d4.md) · *ft*
 - [Huawei declares it is ‘business as usual’ despite US curbs](f449eeed-b415-45bc-ac83-2c1aa3868ce8.md) · *technology*
 - [Stock and bond markets shed more than $30tn in ‘brutal’ 2022](87ed8ea6-4913-4452-9135-498040ad338f.md) · *markets* (equities)
+- [A new era: the end of cheap money](6d312b6c-9f74-4816-ad7e-7e797c5e0f6b.md) · *markets* (ft-view)
 - [Lessons from Vienna: a housing success story 100 years in the making](05719602-89c6-4bbc-9bbe-5842fd0c3693.md) · *ft*
+- [CEO resolutions: ways for GSK’s Walmsley to warm up investors](0b806af5-3fd9-456b-8f68-a8385bd5b662.md) · *lex*
+- [Year in a word: Dobbs](39de7fd9-3aee-43e6-9a13-e28da6f679b8.md) · *ft*
+- [Sage accused of ‘strong arm’ tactics over move to software subscriptions](3e553fd6-a9d7-4ddd-ad92-6fc9ce5a6694.md) · *technology*
+- [How Akira Kurosawa conquered the west — and gave back](29b63a0f-3c30-4de9-9456-fa48118978ff.md) · *ft*
+- [Spanish inflation slows more than expected to 5.8%](15b5c8ba-bbd9-4b96-862a-cc73c41b92aa.md) · *ft*
+- [Anand Giridharadas: ‘The fascists are better at politics’](89c2f5ef-573b-43f2-a975-95b57095672e.md) · *gillian-tett*
 - [Owner of historic Belfast shipyard slashes full-year revenue guidance](dca9ef0d-0038-44bd-bd1a-dadb6cd2ba35.md) · *ft*
+- [UK, France and Spain rush in new Covid controls for arrivals from China](f1b85b92-bfae-451a-a045-7a61fee1f63e.md) · *ft*
+- [Five stars for Happy Valley — dark detective drama returns for swansong](e5b4d7ab-b689-4568-a629-b7483880869e.md) · *ft*
+- [CEO resolutions: getting Credit Suisse’s Körner out of a corner](b5ff2223-6ae4-4eee-a634-65525ad679d8.md) · *lex*
+- [Adrian Sherwood Presents: Dub No Frontiers brings female voices to dub music — album review](cd823054-0166-4c2c-93d1-c52219d61edb.md) · *ft*
 - [Rail strikes caused £1.5bn hit to hospitality sector in December, says trade body](dc3bf266-3f55-4728-8d82-b32e1c1fe2c5.md) · *ft*
+- [Ambitious parents are instrumental in childhood’s modern malaise](2a5fdd49-95e3-4b61-8337-ef620261600f.md) · *ft*
 - [CEO resolutions: Chief Twit must regain his wits](377c5fb0-8d20-4a3f-92fd-28de6723287d.md) · *lex* (technology)
+- [Has the tide turned for Europe’s banks?](ae0335a9-4b22-42e9-9ca8-d3099eaae58c.md) · *ft*
+- [Donald Trump’s tax returns released to public in blow to re-election bid](37ff17eb-3c03-4eed-b0d1-2e16074788a6.md) · *ft*
 - [Vivienne Westwood, fashion designer, 1941-2022](81a97fa9-d20f-4216-8ada-4542ef5cf0e8.md) · *ft*
+- [Vladimir Putin and Xi Jinping vow to deepen bilateral ties](62295273-adb0-4e8f-b5cf-16d31a5b7a0f.md) · *ft*
 - [Vitol sells stake in Russian Arctic development](ca914f69-1937-4291-8716-5ea178c7bb84.md) · *markets*
+- [CEO resolutions: TSMC’s Wei cannot afford to relax after record year](70c4b379-6562-4c77-b89c-69c6de5f4ddc.md) · *lex* (technology)
 - [Europe’s energy sacrifices: the winter test of resolve](6e08003e-5de0-4707-93c3-43b64480443e.md) · *ft*
+- [Brazilians unite in grief following death of football icon Pelé](4e6bffa7-5da4-4ba8-94ed-6984f006379e.md) · *ft*
+- [UK to embark on groundbreaking new genomics projects](f4a68aaf-86d8-449f-ab2b-c24a5368b665.md) · *ft*
 - [Letter: Delicious Swiss wine, but you won’t find it in Migros](e520b17e-13c7-41f1-a9a1-2caf9143018a.md) · *ft*
+- [Letter: Far from wrong, your tally of ‘Sunflowers’ is spot on](63a09f48-2f5d-4188-8583-3aa3c925509e.md) · *ft*
+- [Letter: Talk of a ‘masculinity crisis’ is unhelpful](a7d87511-7c2d-4fc9-ad23-9ea7d1fac1b4.md) · *ft*
 - [Letter: Paean to FT Weekend’s triumvirate of illustrators](344b5a58-8ccd-43ed-917d-a2c6abfe8edb.md) · *ft*
 - [Letter: My supermarket schlocked off mincemeat at 4p a jar!](110c41ce-55e9-48ac-81d3-5d2756174c40.md) · *ft*
+- [Letter: How estate agent inspired The Hitchhiker’s Guide](8ffdde23-f95c-4e3d-ab63-1a1c2e1ee324.md) · *ft*
+- [Letter: The NHS is ruing the Wanless warnings](9ce3fb68-5e5a-4301-bd0f-7e6f3a0a2020.md) · *ft*
+- [Letter: Climate activists are going to need ‘a bigger boat’](63697118-d89d-412f-805c-035202d8d89b.md) · *ft*
 - [Uncertainty over Bank of Japan casts a shadow over markets](28907c05-5f37-4422-bf0c-a9ee9ac66c00.md) · *markets*
+- [Asset managers, please spare us your polyexcuses](a6cbe8f6-6dbb-4737-933a-c45f3148443d.md) · *markets* (equities)
+- [Heritage rules block energy efficiency and renewables for historic UK homes](bc191b18-010c-46a3-8cc6-add58de01f40.md) · *ft*
+- [Russian bombardment fails to destroy holiday spirit in Kyiv](121c8a5b-c632-4d2b-9955-ed11082271c8.md) · *ft*
 - [Letter: Muddled musings on Tate Modern’s Cézanne show](97b09450-c30c-4eb4-859f-6e2540b8d7da.md) · *ft*
 - [Letter: Argentina cynicism shoots down its football euphoria](615687ca-b2d3-4afa-9182-1c432cdfbb13.md) · *ft*
 - [Letter: Licensing overseas museums to buy British art is misguided](e0c221ae-a7f1-4558-be75-84dbe6d8bbe9.md) · *ft*
+- [FT writers’ predictions for the world in 2023](9784cc74-1193-4e1b-bf61-8ecaf19f569e.md) · *markets* (martin-wolf)
+- [Turkish stocks soar as local investors seek refuge from blistering inflation](df4e49b1-572a-4b37-951b-41bf0c6ff05b.md) · *markets* (equities)
+- [Elizabethan ship found in ‘remarkable condition’ in Kent quarry](7073ee16-2de9-40ca-8564-7ba948ba2e3f.md) · *ft*
+- [Lula picks political ally as next Petrobras chief](c336df4a-d810-44f4-b5a6-eab88ae76b87.md) · *markets*
+- [The zero per cent party](65a964f5-fc9e-40c3-b576-d0fade44ba1e.md) · *ft*
+- [What to look for in a restaurant](2abcc482-c61f-44a7-81eb-95f9c7ad3fab.md) · *ft*
+- [Ousted Treasury chief Tom Scholar named in New Year honours](bcb37264-ca59-4f0a-9480-0a00da4c01ac.md) · *ft*
 - [UK government set to miss 2022 target on global trade deals](d81f6e4c-7716-44c2-a745-2b7a74089ede.md) · *ft*
 - [The haunting divide between refugee and economic migrant](28ad8fae-7101-45e0-a26b-4f868002b3d2.md) · *ft*
+- [A stock market bounce in 2023 is not a sure bet](cdc3edd8-8255-417f-895b-689b9edf33ce.md) · *markets* (equities)

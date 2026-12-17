@@ -1,31 +1,66 @@
 # 2022-12-18
 
-27 articles · [December 2022](../README.md)
+62 articles · [December 2022](../README.md)
 
+- [Covid outbreak throws Chinese factories and supply chains into chaos](598c81b7-bbc7-40f2-ba04-eed0dddfb989.md) · *ft*
 - [Biggest US shale operator says more drilling would harm industry](2767ea41-a830-41b8-92a3-dce1ee809e02.md) · *markets*
 - [Qatar’s $200bn infrastructure and on-pitch action confound doubters](a9ed37f8-1ac3-4b11-931e-300caf5adb41.md) · *ft*
+- [The tech ‘nepo babies’ are coming](45497315-ea1c-438a-803d-5a30ed8dd1e5.md) · *technology*
 - [France urges UK to overhaul asylum system to curb Channel tragedies](9732dbb7-29b7-4460-9a33-55223a6d8ed3.md) · *ft*
+- [Strikes and bookings surge threaten Christmas getaway at Heathrow](1b5a8ad6-08e5-4601-8855-1138571d604f.md) · *ft*
+- [AI breakthrough ChatGPT raises alarm over student cheating](2e97b7ce-8223-431e-a61d-1e462b6893c3.md) · *technology*
 - [Ho, ho, ho, it’s off to work we don’t go](77712597-2b71-46ac-9d06-a6566d6b16fc.md) · *ft*
+- [Private equity groups spot profit in UK’s nurseries](96bc7e0d-39e5-4a01-9c97-173dbe2b0e89.md) · *markets*
 - [How will Israel’s most rightwing government yet wield its power?](6713e1bd-7def-4c45-ab1d-54c6ea5db383.md) · *ft*
+- [Pay transparency: how salary secrecy is being challenged](907e041b-975b-4c74-b734-2373d36e09bd.md) · *ft*
 - [Treasury names experts who will steer high growth strategy](de864b93-ec1f-4c47-9019-2730398f852f.md) · *technology*
+- [Chinese cities grapple with rapid spread of Covid](61aa61f1-9145-4308-97c5-52624c2d079c.md) · *ft*
+- [Europe’s long-term security will rest on the reconstruction of Ukraine](39cf6ae7-1e21-4494-bb4e-afb11b3cdd01.md) · *ft*
 - [BlackRock weathers political storms to pull in more funds than its rivals](056582c2-6de4-4635-b9fd-624eb2def1b5.md) · *markets*
+- [US faces lab monkey shortage amid Cambodia smuggling scandal](5ac33938-85c0-4143-b89a-f0a5552c5fcd.md) · *ft*
 - [FTSE 100 on course to outstrip FTSE 250 by record margin](a88b0ba3-b57f-49cf-a7f7-52160fee1224.md) · *markets* (equities)
 - [If the Marshall Islands can support green shipping, so should everyone](a88d8043-799b-46fc-a10b-3bb4fa92c7ce.md) · *ft*
 - [Brussels agrees details of world-first carbon border tax](4a0db207-cf24-42e4-bf82-9952b93980e8.md) · *ft*
 - [UK braced for widespread strikes as government digs in](013c8814-5642-44b3-9801-e987c5f48b11.md) · *ft*
 - [The Conservatives re-embrace the City of London](097d77f4-1997-41e7-8a83-d6745eafcb6f.md) · *markets* (ft-view)
+- [What will UK growth data reveal about consumer spending power?](04354035-1df7-4dff-abfe-1660c0e65e0e.md) · *ft*
+- [Central banks should beware mistaking wage rises for an inflation problem](b323e627-2de9-4d16-8adb-a08715bf3151.md) · *ft*
+- [City of London executives back Hunt’s ‘Edinburgh reforms’](c446fae9-e36c-44e2-8c43-b3077dc3caa2.md) · *markets*
 - [Five beach houses for summer dreamers](d9c92b9a-bb66-426a-aee6-90b77902764a.md) · *ft*
 - [Recession is no excuse for going backwards on diversity](50dd6bfd-e524-4e80-bd5d-1c38876460cf.md) · *ft*
 - [Tunisian election turnout sinks after Kais Saied’s power grab](992f98d3-f6da-4d8b-817a-6ad3438fbe6a.md) · *ft*
+- [Truphone founder seeks to beat £1 offer with rival $250mn Spac bid](73a4527e-1359-47d8-a07e-2524fa058771.md) · *ft*
 - [The seven days before Christmas](ccc56bdc-b64f-488f-be94-07e0151c652c.md) · *ft*
+- [Argentina win epic World Cup final against France on penalties](148123e2-675b-459d-8aeb-a13c41dfc8c4.md) · *ft*
 - [EU corruption scandal could hit ties with Doha, Qatar diplomat warns](28fa5d28-228e-4ef9-9d50-d5771c794e8a.md) · *ft*
+- [France condemns Israel over lawyer’s deportation](81e63834-e783-41b4-9b5d-4f9c4ebf666a.md) · *ft*
+- [Mounting global price pressures threaten to trigger more rate rises](7354b85e-64b5-4cc5-bcf3-ee74fe6d4915.md) · *ft*
+- [Fifa World Cup: Messi finds fitting ending to cap Argentina’s long quest for glory](9efc7fd3-5e82-412d-98fe-9006bfb7f00f.md) · *ft*
+- [Asia’s female financial firepower surges to record highs](34c65128-e302-4f6b-8e69-72c1df8bd4f2.md) · *ft*
+- [Correction: Elon Musk](4013323b-ce33-4385-9a38-bf2b8347fc65.md) · *ft*
 - [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](0255d8c6-2774-4d40-947a-d7f5dbef497d.md) · *ft*
 - [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](0457a800-e574-4455-ab20-e136dc9c66e2.md) · *ft*
+- [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](17f24843-85e8-4ed8-ba44-7a0fdeee1aa2.md) · *ft*
 - [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](2a87b1fd-7248-4094-8b79-777cc7e01dc4.md) · *ft*
 - [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](2e694c9d-3579-4983-a0e3-61329ec586e6.md) · *ft*
+- [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](37760101-b23d-41c8-a103-97bb4eb53d2e.md) · *ft*
 - [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](5e3b6767-92b8-47c3-9c4b-f0b961da8118.md) · *ft*
 - [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](7d4f85d4-efb2-499e-87cd-a699fa14ad51.md) · *ft*
 - [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](8a4a71a8-adca-4740-9f21-a877370df390.md) · *ft*
+- [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](8d85f040-028f-435d-9516-74ade0b86fe6.md) · *ft*
+- [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](ad632aa8-eba0-4bb8-b966-ba84fd794de0.md) · *ft*
+- [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](b5cd081f-07dc-40ee-95db-b2ee95a2e25a.md) · *ft*
+- [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](b5e27094-f3ba-4955-96f8-03c0aaa33547.md) · *ft*
+- [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](bda44c54-c368-45d8-91bf-f0744c796b6b.md) · *ft*
+- [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](be099146-b141-411c-b538-20a5ea62c878.md) · *ft*
+- [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](cb168946-5e58-4b58-856b-63ad83b144f0.md) · *ft*
+- [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](cc334a40-165a-4940-8d95-442f99598be0.md) · *ft*
+- [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](cc59bcc9-fea9-4efe-8247-fb79d379e6e9.md) · *ft*
 - [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](ccbeea35-a501-4f2e-920e-b2727ff059ea.md) · *ft*
+- [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](d0eab8a5-ea7e-41e0-930b-0d0c9d4a2168.md) · *ft*
 - [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](d7e1d328-d24a-4cb4-97a1-68b78f3feb8c.md) · *ft*
+- [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](da92c21c-3a4f-4ba5-948d-84f0072f7aaa.md) · *ft*
+- [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](daf87aa4-3896-40f7-a241-aa6d7f6e2c3a.md) · *ft*
+- [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](e84dcfac-3db2-4667-9043-54ef64d2fad6.md) · *ft*
 - [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](ec1eed3c-35c4-4b85-8410-b81a0db70114.md) · *ft*
+- [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](f5862939-faec-4792-b988-9a259fd2a1a5.md) · *ft*

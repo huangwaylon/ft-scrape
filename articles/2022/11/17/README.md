@@ -1,6 +1,6 @@
 # 2022-11-17
 
-172 articles · [November 2022](../README.md)
+176 articles · [November 2022](../README.md)
 
 - [Letter: Nothing for the weekend?](2d4fc212-3456-4fa5-a673-44a530b5aa6b.md) · *ft*
 - [FT Crossword: Number 17,254](db0c2f47-8200-4a61-a3db-b949e48f2fbc.md) · *ft*
@@ -158,17 +158,21 @@
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](6be32f00-e3d2-4da6-b2bd-c4568bea1fa7.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](79110fa1-7f01-429e-bb8a-748d1ba5c5a6.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](8178db2c-2777-40c1-942e-8200035d8d1f.md) · *ft*
+- [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](886e957f-2ae8-4f37-814a-45f8bc3e9e73.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](89a24629-3879-470f-9ff4-be9f20080000.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](8f83c897-3298-434d-8489-e5bbe0b90ec9.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](9771ca79-c221-4cee-91de-481aa9b3fc86.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](980e79b3-4489-494f-a991-ce763f5eab1f.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](adbe7cbe-1480-4535-b7ce-39e522f9e1b2.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](b0c61dc9-c080-4c20-af28-82ff690c405b.md) · *ft*
+- [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](b5efc827-9ccc-468a-8c7a-3e88d1c95804.md) · *ft*
+- [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](c7b0b305-e285-4cb1-85c0-f548867c69e0.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](c8f6c145-644b-4115-b91b-c88c2ace8377.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](c964a0ef-c0d1-49a3-8383-047dc9a92772.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](d837457d-97e8-4ce9-9b4e-234466c8a0d5.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](d86f50e0-f443-48b6-a128-10013b794d1a.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](d959d8cd-1287-4211-b4cc-f382874980fa.md) · *ft*
+- [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](d9a23e05-163b-46f0-ad38-5960536eae7b.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](e1371594-87b3-4f3d-898f-ce8f4e76e5d8.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](ebe8a819-e1cb-4029-8918-4b309dc63cdf.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](f03e905f-9093-4dda-92a3-4871ef00b523.md) · *ft*

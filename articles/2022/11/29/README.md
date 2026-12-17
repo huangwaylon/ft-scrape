@@ -1,23 +1,28 @@
 # 2022-11-29
 
-110 articles · [November 2022](../README.md)
+136 articles · [November 2022](../README.md)
 
 - [Letter: Britons deserve more than bland Brexit optimism](34b68018-f02a-4071-ba2e-fecdcd1b41d9.md) · *ft*
+- [FT Crossword: Number 17,264](6652471f-9941-4d25-b023-ee658d1fb997.md) · *ft*
 - [Bob Dylan regrets using machine-printed ‘signatures’ for book signing](22b1c687-504f-4881-806d-eb9b6330a136.md) · *ft*
 - [Letter: Sewage in UK rivers was a scandal in the 1800s, too](7f44e078-857d-4d85-889b-29a44f893580.md) · *ft*
+- [China protests add to uncertainty for investors](904910b5-07f6-49c7-a8d8-4d7def82f43c.md) · *markets*
 - [Letter: Plaudits for Malaysia PM’s pledge on healing division](e4f3aebf-72f8-42aa-af8c-47b3028767dd.md) · *ft*
 - [The ‘mullahs’ team’? Iran’s World Cup journey divides society](fa6bc50b-a24d-498f-bb40-e4dc84205f1e.md) · *ft*
 - [Letter: Customers are ill-served by Ofgem’s decision on ringfencing](54d10b11-782c-45f8-9a80-aa9940b58ab3.md) · *ft*
 - [Bracken Bower Prize 2022: excerpts from the finalists’ proposals](bfd9ab75-f94c-4fdc-bb6f-14305c8a5c62.md) · *technology*
+- [Missing: bright ideas for fixing Britain’s broken energy system](d84a658d-de95-46e6-8942-7a82ef3048ff.md) · *ft*
 - [Compliance checks come with the territory](fc294d4b-b166-4703-abad-e379aa2fb233.md) · *markets*
 - [Bracken Bower Prize 2022: the finalists](d2cbad07-f9ad-4b9d-8bb2-6f091fb95288.md) · *ft*
 - [Business schools explore teaching in the metaverse](260e92f8-980d-4930-8b5f-f8e32d407d0b.md) · *technology*
+- [How to change your genetic fate](c7934be4-be5c-4bba-ba15-0af7cb42beab.md) · *ft*
 - [‘The dopamine is so high’: the psychology of shopping addiction](5b4d2fd6-5510-4b0c-aeba-402211d97510.md) · *ft*
 - [Why are China’s nationwide protests happening now?](e16b7566-896a-46f4-9f3a-801b34febd0b.md) · *ft*
 - [Britain is two countries when it comes to energy](318b9dbf-15a8-4232-9931-9ee540bb2c21.md) · *ft*
 - [Dutch chip toolmaker ASMI warns of escalating trade tensions](0c4e752d-cf22-425f-a3cb-876b68e1b787.md) · *technology*
 - [UK civil servants warn over lack of digital resources and skills](5af68ef5-6a83-4105-a035-1ce941a7ae42.md) · *technology*
 - [US steps up pressure on European allies to harden China stance](1ac334c2-4ef5-480e-9863-5d9f00daa16b.md) · *ft*
+- [FT readers: your favourite places to eat and drink in Toronto](87ca49eb-c9ef-4b68-8e2f-1c7195bcc507.md) · *ft*
 - [‘They grabbed whoever they could’: Putin’s draft puts more strain on Russian businesses](893b76bd-b58e-4ae4-a5d5-12d45d825cec.md) · *ft*
 - [The electric vehicle boom in a quiet Hungarian town](fafda4ff-0385-4007-9a27-869c1fdad69f.md) · *ft*
 - [How big a threat is Zantac really?](94e1bc8f-2534-4a8d-be90-d8bfdc04b764.md) · *alphaville*
@@ -25,7 +30,9 @@
 - [The Darkness Manifesto by Johan Eklöf — how light pollution bugs wildlife](96627a98-40f6-4bb2-a7be-44bab6ee8108.md) · *ft*
 - [H2O: the FT investigation’s big finale](25418d3b-3462-47d5-9a8b-aa12cb411f20.md) · *ft*
 - [Collector Pamela Kramlich: ‘I wanted to do something that no one else was doing’](f46e01a9-a7bb-44d0-b10e-11244063b7c8.md) · *ft*
+- [Why are China’s nationwide protests happening now?](cf173410-656b-4fa3-9e7d-c8a08fdb394f.md) · *ft*
 - [Hong Kong challenges own court with appeal to Beijing to block UK lawyer](afa5a253-bdc8-495c-a2f4-a1859be47461.md) · *ft*
+- [‘The dopamine is so high’: the psychology of shopping addiction](56232a20-acbc-4ab3-a056-970099b4451e.md) · *ft*
 - [Nato ministers to paper over Ukraine differences](23d40f5e-6dcb-462e-bc6c-9d27879f77e7.md) · *ft*
 - [More on the cyclicals rally](606a6926-d1ba-457e-bf06-371743c097c4.md) · *unhedged* (markets, equities)
 - [Shaftesbury property valuation hit by higher interest rates](d1bba05f-58db-4f5a-81b3-8af555397c71.md) · *ft*
@@ -42,14 +49,17 @@
 - [Pentiment video game review — a thrilling medieval murder mystery](c8b03fdd-9f85-42aa-8dea-e8567b61d3a4.md) · *ft*
 - [How to dress festively without looking like a holiday decoration](e2d4c828-58bc-4e2b-a76b-bbf2b3741fdc.md) · *ft*
 - [Alibaba founder Jack Ma living in Tokyo since China’s tech crackdown](2f7c7a10-2df3-4f1b-8d2a-eea0e0548713.md) · *technology*
+- [Apple’s growth streak under threat as China’s zero-Covid backlash bites](b0fc29dd-b21b-4e7a-b205-72857106fe0a.md) · *technology*
 - [Contract bridge: Avoid finesse into hand with power to defeat you](70e92625-0da9-4d4e-8f1c-e27eee76ca31.md) · *ft*
 - [HSBC agrees to sell Canadian unit to RBC for $10bn](1a0ac251-23bc-4274-beba-c33ed831f440.md) · *ft*
 - [Investors bet protests will prompt Beijing to loosen Covid-19 curbs](78a9ce92-286d-4b1c-852e-750d68e7768e.md) · *markets* (equities)
 - [Centrica chief warns of more UK energy supplier failures this winter](b3a6f5b8-4df3-43b0-8366-b153d58d7f92.md) · *markets*
 - [UK political uncertainty and regulatory costs put off investors, warns Lloyds chief](84152703-d305-4b54-8f0b-87b82dc0622f.md) · *markets*
+- [Qatar to supply Germany with LNG as EU seeks secure energy options](43f60031-c0cf-41f7-8a93-cf931006507a.md) · *markets*
 - [Nestlé acknowledges acquisition missteps](5408a77b-31fc-494c-9b9e-f6736338dfa1.md) · *ft*
 - [FUD and the Ghana 2030 Bond](fa3fddbf-72a7-475d-81f3-22bb68caaea6.md) · *alphaville* (markets)
 - [A Machiavellian machine raises ethical questions about AI](4be7654e-e455-4ce1-8ce6-13736295ef23.md) · *technology*
+- [Former Credit Suisse chief Tidjane Thiam defends his record](97b5d4c8-e000-4bdd-aaf4-b289397dc753.md) · *ft*
 - [Restless Beijingers rise up against Covid controls](0d53a578-e9ed-4d67-b07b-3ea9623966c9.md) · *ft*
 - [English cities move towards ‘hotel tax’ to plug hole in state funding](0e0385e6-29ec-4302-9903-6fbf63d8854a.md) · *ft*
 - [Local government demands clarity over post-Brexit development funds](92e58bbc-09ad-4903-93b3-8ef5784a138d.md) · *ft*
@@ -70,12 +80,15 @@
 - [Centrica says Bulb sale risks ‘future stability’ of UK energy market](fa4bf1e8-f173-4d1e-ada0-712a14648dcf.md) · *ft*
 - [Norway postpones new oil and gas exploration licences until 2025](08e7daac-9f2a-4d80-afcc-93c785f7b244.md) · *markets*
 - [China’s dire Covid predicament](ab2b2959-d0fa-46de-b89b-554c83ccfbef.md) · *ft-view*
+- [UK government to pay Chinese group £100mn to exit Sizewell C](a9a34ea3-649f-4a47-a4c8-ee269e07eccc.md) · *ft*
 - [Turkeys dying too fast for farmers to get compensation, MPs told](416a75d7-f3b2-4894-a479-90dbb6d7b851.md) · *ft*
+- [RBC/HSBC Canada: costly $10bn deal will attract regulatory scrutiny](ab4c6c30-ead2-4c85-a8fa-d6abb291251f.md) · *lex*
 - [UK Covid lab errors may have led to more than 20 deaths](fe1f078b-9f8e-4638-8df8-b348d4065c44.md) · *ft*
 - [Qatari World Cup chief says 400 workers killed during construction](97b4504b-749b-4c11-97d6-1f7226b94058.md) · *ft*
 - [Congressional leaders pledge action to prevent US rail strike](b0cd05ca-ffd5-4228-879d-5da2aa2e0da8.md) · *ft*
 - [BoE not briefed on ‘mini-Budget’ ahead of announcement, says Bailey](5d40b0f1-c2b5-412e-8e0d-d8c8dc4632df.md) · *ft*
 - [Why Rishi Sunak is struggling to impose his authority](e2cb19c9-9719-4433-b448-ca21bd49b380.md) · *ft*
+- [UK ready to relax ringfencing rules on some banks](3eec485a-e42a-4ded-af11-f67e0563b8b7.md) · *markets*
 - [Ambulance workers vote to strike in England](20faad6d-3349-4c99-bddc-b1a12310b32d.md) · *ft*
 - [US steps up support for Ukrainian infrastructure amid Russian attacks](4ebc239f-5d71-49a4-a43f-df94a4bcfab8.md) · *ft*
 - [Correction: Greentown China](d340d01d-244f-40a7-a566-9937d42df63e.md) · *ft*
@@ -96,12 +109,25 @@
 - [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](52b7ddae-f0c8-4199-af64-0e587544ba86.md) · *ft*
 - [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](544c53b3-7272-4ee8-80f5-ecb76198c6b9.md) · *ft*
 - [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](67bacc89-ee52-428e-ac87-e6d48c500a61.md) · *ft*
+- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](687bb034-e3c1-4a7f-8099-35ce875c18fb.md) · *ft*
 - [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](6f1a48fc-dbe8-4071-9dc7-d48f0ce06235.md) · *ft*
 - [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](759ff45a-3e5f-4bb2-8382-b795ecd8f1fd.md) · *ft*
+- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](7c4a8698-bc6b-4958-8593-9214d9e98869.md) · *ft*
+- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](8059d0b8-c61e-451e-8b3a-93963512b1e5.md) · *ft*
+- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](842ca952-a241-4ec8-8a37-858991c96489.md) · *ft*
+- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](8cbab91f-8522-4a09-a606-b93eabf6d35f.md) · *ft*
 - [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](915ca2a8-d0e1-4772-b916-4abf5bd30d42.md) · *ft*
+- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](a687b0bb-2390-4ec1-b8f7-bf709cae4f0e.md) · *ft*
+- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](aa2c9a1e-f68b-4713-89d2-95ba77d4962d.md) · *ft*
+- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](ad716555-e820-43cd-a440-2bd86e8beb15.md) · *ft*
+- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](ae89626e-92a2-453a-b694-9db7e6be0b28.md) · *ft*
 - [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](b97767fb-cf49-4460-91f0-8c6984cbdcab.md) · *ft*
+- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](be27dc8c-606e-45aa-b185-a676d628282d.md) · *ft*
+- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](bfc8cb6e-2ccc-4467-8898-cf95a0e584ac.md) · *ft*
+- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](c418faab-c4f9-4504-87c7-e24518f75668.md) · *ft*
 - [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](c611ff01-160e-4b89-83f4-1932e01e02ff.md) · *ft*
 - [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](cbf85ac6-3725-48dc-9b40-31c0c31655a7.md) · *ft*
+- [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](cc482957-a5a6-427f-b531-11d1d7107464.md) · *ft*
 - [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](ceeb3fc4-413d-4b28-a4d8-099eb31a2382.md) · *ft*
 - [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](d382d559-f45f-4a84-b805-027b8d407fd3.md) · *ft*
 - [Live news updates from November 30: Bankman-Fried admits mistakes, US stocks record 2 months of gains](d3eb7eda-f72e-4069-a5e7-3ab67f639feb.md) · *ft*

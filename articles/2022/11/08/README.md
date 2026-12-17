@@ -1,6 +1,6 @@
 # 2022-11-08
 
-216 articles · [November 2022](../README.md)
+217 articles · [November 2022](../README.md)
 
 - [Letter: Biden camp overstates the existential threat](cac28c3b-5aaf-4c62-bfb8-91ad001a0f5c.md) · *ft*
 - [FT Crossword: Number 17,246](bbd865fc-9543-4cc4-94f9-368628c0a6c6.md) · *ft*
@@ -161,6 +161,7 @@
 - [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](5efd4df7-9198-441f-aa4f-7cba68d74c95.md) · *ft*
 - [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](5f999d77-ee22-427b-9770-afb6fe22856d.md) · *ft*
 - [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](6008dc22-cf0d-466e-91ce-1b45a2c60d0d.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](608d3a0c-22cc-4605-9cd1-647a4fdbeb29.md) · *ft*
 - [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](618643d3-6441-4f77-ad70-56693252265d.md) · *ft*
 - [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](62a52dd2-1ecc-4c2f-a5f1-917537710666.md) · *ft*
 - [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](63e611c5-3c91-4145-96ca-c1ff3b4ea0d8.md) · *ft*

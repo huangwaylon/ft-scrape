@@ -1,6 +1,6 @@
 # 2022-12-11
 
-60 articles · [December 2022](../README.md)
+75 articles · [December 2022](../README.md)
 
 - [The punctured global bike boom could yet receive a boost](3925e1d0-a1cc-43a2-8022-5015b67d0b3e.md) · *ft*
 - [France through to World Cup semi-final after missed England penalty](98ed3d6e-dbc0-44f9-9b06-ba494d6a5272.md) · *ft*
@@ -9,24 +9,37 @@
 - [‘Don’t take the lift’: French alarm rises over risk of winter power cuts](c5e461f1-fee7-4112-984b-d5e4bf42dc44.md) · *ft*
 - [Biden adviser calls Wall Street opposition to shale drilling ‘un-American’](27462ffb-0cd0-4822-ba29-c2c258c63bfe.md) · *markets*
 - [Strike action to shut most of UK rail network next week](1aa78016-199c-484b-bb5e-332bc299e76f.md) · *ft*
+- [Europe must boost grid to cope with renewable power surge, warns Eon chief](a95e24b5-2983-4e45-9d8a-983a39d59ad3.md) · *ft*
 - [Migration fatigue: Europe braces for new influx of Ukrainians](cf00788c-2799-4d4e-9158-666d1a31ca26.md) · *ft*
 - [If you thought business jargon was bad . . .](6600f813-4685-4b72-8d46-9717b7f43718.md) · *technology*
+- [Carbon counter: lofty motives empower home energy vigilantes](8b2f112c-6f1a-48b6-9320-1fcdc00eda72.md) · *lex*
 - [Beijing eases zero-Covid restrictions on transport to revive economy](990fff39-7f76-4cf5-b6aa-dc5c4517c8b1.md) · *ft*
 - [Monsoon to open more stores as it defies retail gloom](fbc58188-69b9-4981-b0de-97c42508f921.md) · *ft*
+- [European parliament shaken by Qatar corruption scandal](1023d8aa-1fa4-4e6f-abbb-68ef101ccb72.md) · *ft*
 - [Europe’s next generation of weather satellites set for launch](d7fc7971-f2a7-403b-8978-3de19d5736f2.md) · *ft*
+- [Dominican Republic calls for rapid international action to halt Haiti gang violence](1247e1f4-5a20-48c0-a641-4044baecfe2a.md) · *ft*
 - [The UK government’s policy on public sector pay is foolish](ca81509b-e929-487f-8975-49d75dc4f78d.md) · *martin-wolf*
+- [Investors withdraw record levels of coins from crypto exchanges](168f2074-716c-48ef-8564-cdf740d23e4b.md) · *markets* (technology)
 - [Tech companies must start sharing intelligence to avert global conflicts](d8626619-6fcd-4c50-866f-0fd4cc6d69d3.md) · *technology*
 - [Peru’s democracy cannot survive constant turmoil](7792536b-3f95-4c32-9a91-3773c86faa1a.md) · *ft-view*
 - [Electric car costs draw level with petrol and diesel](24ae34f9-2d61-45cb-9bbc-158c2e5e26b3.md) · *ft*
+- [What will the Fed’s ‘dot plot’ reveal about longer-term rates?](d6ff1343-c33c-4839-bfcd-0ed1d2f0df76.md) · *ft*
 - [Extend phone lifetimes to cut environmental threat](87c118a5-8e5d-4d47-a4fa-6a9b72788139.md) · *ft*
+- [Eurozone central bank losses risk bailouts and more political pressure](24882347-4397-4890-8bd6-bbb8d5dae8cb.md) · *ft*
 - [UK pharmacies say they are being forced to dispense Strep A antibiotics at a loss](3131c4e9-3de3-41ab-a5c0-90757bdcb14d.md) · *ft*
+- [Take a trip that makes a difference...](e467099b-c3bb-4cc7-b9c3-9a984d77925d.md) · *ft*
+- [High street clothing retailer M&Co enters administration](1c3ea357-79d6-4e1c-88e6-a31bc437ebe3.md) · *ft*
 - [Fusion energy breakthrough by US scientists boosts clean power hopes](4b6f0fab-66ef-4e33-adec-cfc345589dc7.md) · *ft*
 - [Could this be industrial disease?](f358d795-3ca4-4d0b-87dc-c50c16373236.md) · *ft*
+- [US takes custody of man charged with making Lockerbie bomb](50b9a011-e23d-4b07-ae1f-8c98daef8cfd.md) · *ft*
+- [France’s Les Républicains select hardline new leader](dc12dadc-24db-420d-86c8-d08852407fcc.md) · *ft*
+- [Amgen close to deal to buy Horizon Therapeutics for $20bn](3cace2fc-406d-496b-9060-0f68e8b93080.md) · *ft*
 - [Politics class: Democrats expand Senate majority after winning Georgia run-off](4b9a4b8a-c995-46d1-be29-83ed940dbece.md) · *ft*
 - [Economics class: Why the price of oil has dropped despite new constraints on Russian supply](fb796920-c3bd-4196-b572-4ddc10a28ed7.md) · *ft*
 - [Economics class: Carmakers warn on EU tariffs threat to electric vehicle prices](6fa142f5-e1ff-4b37-b44a-16f5ce06aea7.md) · *ft*
 - [Geography class: Big cities drive half of global economic growth](e5392057-da89-4747-8e95-063bf6f544dc.md) · *ft*
 - [FirstFT: Opposition to shale drilling is ‘un-American’](d8db5430-0765-447a-9566-ff92e137515b.md) · *markets*
+- [Philosophy class: Is it ethical to make — and play — war games?](69b4fa9a-fa1e-4fd4-9950-6c0615aee023.md) · *ft*
 - [Ministers prepare to send in army as Christmas strike misery looms in UK](731229b7-5b45-47c6-bb9d-d97e7988944e.md) · *ft*
 - [James Cleverly launches UK ‘patient diplomacy’ as counter to Russia and China](f6cdeaf9-f9b7-49ed-b971-35100c58d1af.md) · *ft*
 - [Live news updates from December 12: Von der Leyen to push for EU ethics body, Microsoft to take 4% LSE stake](052dc84d-a990-4395-842b-fc85132c1baf.md) · *ft*
@@ -36,6 +49,8 @@
 - [Live news updates from December 12: Von der Leyen to push for EU ethics body, Microsoft to take 4% LSE stake](29b3031e-5d7e-45b9-8566-20affb7c10f4.md) · *ft*
 - [Live news updates from December 12: Von der Leyen to push for EU ethics body, Microsoft to take 4% LSE stake](29f9f775-da9d-45ef-a9cd-f6e1c8b72894.md) · *ft*
 - [Live news updates from December 12: Von der Leyen to push for EU ethics body, Microsoft to take 4% LSE stake](34ec68c0-582b-4efd-83c4-03069b0cf86f.md) · *ft*
+- [Live news updates from December 12: Von der Leyen to push for EU ethics body, Microsoft to take 4% LSE stake](39f01f22-b1f6-4a74-8907-898ecefa4dd3.md) · *ft*
+- [Live news updates from December 12: Von der Leyen to push for EU ethics body, Microsoft to take 4% LSE stake](3d0fedf2-6d5c-4d3c-a5d2-0c01e8710d40.md) · *ft*
 - [Live news updates from December 12: Von der Leyen to push for EU ethics body, Microsoft to take 4% LSE stake](3d3b05ef-7f3a-4868-9440-0907209ad3ad.md) · *ft*
 - [Live news updates from December 12: Von der Leyen to push for EU ethics body, Microsoft to take 4% LSE stake](426d5432-fdda-40f0-96f2-1d2206e32319.md) · *ft*
 - [Live news updates from December 12: Von der Leyen to push for EU ethics body, Microsoft to take 4% LSE stake](4377a00b-70b9-45a9-8ef3-b24c62193fa8.md) · *ft*

@@ -1,22 +1,81 @@
 # 2022-12-22
 
-18 articles · [December 2022](../README.md)
+77 articles · [December 2022](../README.md)
 
 - [Letter: Federal powers exist to thwart America’s Nimbies](ad7687a6-b603-4684-a320-de1add5dac8a.md) · *ft*
+- [FT Crossword: Number 17,284](0784af6f-5626-48e2-80ae-50f1c1bb39b9.md) · *ft*
+- [House prices in central London fell by a quarter over five years](4b657525-4ee6-4e5a-b8dd-b46c686fc60f.md) · *ft*
 - [Letter: Unpaid carers are Britain’s hidden workforce](1a6821fe-2579-48cf-9f25-8c6c2be1c151.md) · *ft*
+- [China tells factories to prioritise government Covid orders](da57afc5-2346-45f0-91da-1284963f3579.md) · *ft*
+- [FTX founder Sam Bankman-Fried’s top associates plead guilty to US charges](15669bd0-7b9f-4ca2-af19-038230b718ab.md) · *markets*
+- [Brazil lawmakers approve $28bn increase in spending cap for Lula plans](10ce1041-a9bd-4f03-b98c-4fa19227198b.md) · *ft*
 - [UK business needs to brace itself for much higher taxes](092f8a2e-7b30-4d6e-aa50-81f13bc196f1.md) · *ft*
+- [UK childcare in crisis](6b3bc539-6d44-4c6b-9052-0ab8b4e20e5e.md) · *ft*
+- [The Megève outfitter that helped define modern skiing](98b35e73-b118-4eb7-a226-78d30906ea16.md) · *ft*
+- [Syria racked by fuel crisis ‘in worst year yet’](99cd1377-b6df-48ac-8efa-7f53bbb5c252.md) · *markets*
+- [What this year in crypto has taught us](bd850edf-9c4c-49b0-9449-e0da314f5729.md) · *markets*
 - [How England and Wales lost their religion](c7bf3abe-e88c-4f9a-b6ee-076fa399bc5b.md) · *ft*
 - [Insurance industry pushes back on US climate risk data demand](94c0e3d1-9e2d-4843-aafa-4fadcec1bc81.md) · *markets*
+- [UK companies brace themselves for escalating battles with auditors](bc122572-75eb-4cdc-8178-bc761b5c0cc5.md) · *ft*
 - [Royal Mail staff warned company in ‘fight for its life’ as more strikes loom](3eec7749-9899-48c0-abd0-1b502355ed1a.md) · *ft*
+- [UK childcare in crisis](161a1a37-5635-4e6e-a0a9-21bfbd03acaa.md) · *ft*
+- [From the archives: Three falls in the Alps](21926438-5c29-49f5-b10d-f0d1fecb7ade.md) · *ft*
 - [The mysteries of Christmas shine in the National Gallery’s paintings](f7419ccb-f946-42a9-a507-b69ee22f8bfb.md) · *ft*
+- [Ricardo Reis: ‘Central banks must balance bringing inflation down without breaking things’](2d8cdfab-d99a-4a67-9bc9-64425f532f2f.md) · *ft*
+- [2022 Year In Review](f0351121-dfdb-4af5-a429-bd7b774549fe.md) · *ft*
 - [Help wanted: Carlyle CEO. Team players preferred.](3ff06d17-8596-49bb-bc77-89c02afa3d5c.md) · *markets*
+- [Volodymyr Zelenskyy makes emotional pitch to Washington in whirlwind visit](ca2f7c0d-a3fa-4bc0-99b0-d5dca7def9b5.md) · *ft*
+- [Paramedics on strike](1b8bc582-1626-4cdc-9eed-8bf81b3df154.md) · *ft*
+- [Indian opposition presses Narendra Modi on China border clashes](ec9f9ec0-5b3f-4b94-9b4d-1930a30874af.md) · *ft*
+- [Deloitte fined by UK watchdog over SIG audit work](09bd5bb0-500b-48bd-b901-ee1fdc42edf8.md) · *ft*
+- [US stocks slide as weak earnings and strong data weigh](a81c97d8-f687-42f6-a158-9ed0fa891b38.md) · *markets* (equities)
+- [Best of Further Reading 2022](9075d462-e8fa-4c5d-9665-045afc7766b9.md) · *alphaville*
+- [Stoltenberg: Putin is getting the opposite of what he wanted — more Nato, not less](ccae3362-6e06-4a63-baf9-4922e03d9e43.md) · *ft*
 - [Tim Hayward’s kitchen nightmare before Christmas](cb094563-fb11-4a38-8ced-0bf2dafd70b8.md) · *ft*
+- [How professors’ children are shaping the world](3ed630a9-00e2-490a-a411-eb0a5bb42ad4.md) · *ft*
+- [A coup or not? Peru crisis highlights Latin American polarisation](e1f7bf2c-872b-424a-8182-e654c9581d97.md) · *ft*
+- [Who would be a central banker in 2023?](a5c855ba-8194-41c3-9dc1-dcf7d48d99af.md) · *ft*
 - [Judge rejects MEP’s plea to be released in Qatar corruption scandal](591389f6-1fe4-41e3-91d0-f6551ee94428.md) · *ft*
+- [Hong Kong property: developers mourn demise of ‘coffin homes’ boom](fadf2b05-d8a5-4c92-ac04-8752ae5e6cea.md) · *lex*
+- [Revenge of reality: how technology was discounted in 2022](375d6bf1-70c5-4091-810e-4b75bfdc7024.md) · *technology*
+- [Danger and extremism in Israel’s new government](2a1555bd-6831-4c41-9d74-0a3dec994d9c.md) · *ft-view*
+- [Erdoğan raises Turkey’s minimum wage by 55%](77b615a9-fa88-4194-8949-dc2bba82fb79.md) · *ft*
+- [FirstFT quiz: the week in news](d3f255ea-c050-4eb1-b9f2-a86c1b6ad236.md) · *ft*
+- [Let’s fix the dodgy plumbing of our shareholder democracy](24dd9cf3-2dd4-4d58-831b-f65c9f9b6b81.md) · *ft*
+- [Packed houses for two Christmas concerts in London](0b56279b-043b-4e30-b970-e6508484cb7e.md) · *ft*
 - [Peter von Kant film review — Ozon salutes Fassbinder with gender-swap update](9a92c1a2-20c3-4fb5-b04f-b30bdd19532f.md) · *ft*
+- [Corsage film review — Vicky Krieps crackles as an empress on the edge](8226a51a-d21d-49bf-aed3-9c04697d4666.md) · *ft*
+- [I Wanna Dance With Somebody film review — glittery Whitney Houston biopic plays the hits](8a3bd3d7-2eab-4d5e-a8c4-9d5ebffec6ee.md) · *ft*
+- [America should be wary of singling out TikTok](42e94919-3d78-4ff9-8c7e-64d3c6f85a4d.md) · *gillian-tett* (technology)
 - [Scotland passes bill to make it easier to legally change gender](f4d3f80f-4556-4a25-9e32-4c58df09c596.md) · *ft*
+- [‘People are really feeling the pinch’: UK unions remain defiant as strike costs bite](6f8f2877-d857-4a1b-99b8-06df662b7e1b.md) · *ft*
+- [What Elon Musk could be looking for in a Twitter CEO](ba01be3e-08d0-4ad2-b03a-11cce85bc134.md) · *technology*
+- [CarMax: used car boom comes to screeching halt](77cde652-17a6-4b43-80ab-d0de1e321b57.md) · *lex*
+- [Cinema chain AMC tumbles on plan to rework shares](29d69f94-e7a0-43ff-8f33-8e5d288ec0ca.md) · *markets* (equities)
+- [FTX founder Sam Bankman-Fried to be released on $250mn bond](6993c3fa-6147-4cd3-9214-886d4da20d2f.md) · *markets*
+- [FTX/Ellison/Wang: SEC seizes chance for a crypto land grab](680f07f7-010c-4b89-b54b-11ececd2680e.md) · *lex*
 - [Rishi Sunak appoints adviser on ministerial ethics](74f21323-2732-421c-b4b6-b5f7acd2adb5.md) · *ft*
 - [TikTok admits tracking FT journalist in leaks investigation](e873b98a-9623-45b3-b97c-444a2fde5874.md) · *technology*
+- [FirstFT: Trump ‘central cause’ of Capitol riot](407706be-07a5-4313-85cc-fc5fb6fa51fa.md) · *gillian-tett*
+- [Correction: Covid deaths in Hong Kong](7125602f-7582-445d-b211-b0f8525d9c69.md) · *ft*
+- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](01e86f39-e09c-41f9-863b-04751f31b5d3.md) · *ft*
+- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](02ace74f-8ebd-4c73-9d19-1b8b7b075ea0.md) · *ft*
+- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](12e21576-ced7-47ec-9ffa-2473253cc902.md) · *ft*
+- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](3856ac07-2f3d-43c3-8659-4cc204451d32.md) · *ft*
+- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](3ca358a6-7d2c-4d2c-85ec-e092d93b09a1.md) · *ft*
+- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](521b7640-c030-4d64-9f7b-6986f93749d7.md) · *ft*
+- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](6a505d16-984f-4d8c-bbf3-ad546f65588b.md) · *ft*
+- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](6a51776a-6a62-4cf6-93ec-6f9c6d28a132.md) · *ft*
+- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](6fd61f4f-b16f-44a4-b8eb-1ed07f1ca49b.md) · *ft*
 - [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](90dfe9ad-8b27-4dc6-96af-26e551155b90.md) · *ft*
+- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](9aef90fe-43d5-469c-8f83-484a3e229ab0.md) · *ft*
+- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](a6cc9e05-c4a6-4b36-bf6c-f5d1ca2a1b24.md) · *ft*
+- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](b68b402b-1971-4daf-a7e8-602ccfdf3538.md) · *ft*
 - [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](c06b1465-d29d-4c56-bb8c-d05244b6d32c.md) · *ft*
+- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](c93cb1a5-4ee6-47d3-a359-fa29f69a535c.md) · *ft*
+- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](cd8610e8-ae89-429d-ac16-6a45c328ec5d.md) · *ft*
+- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](ebbe85e4-0a7a-4c3e-b7cf-f593fd25d18d.md) · *ft*
 - [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](ec2f3481-b726-4309-86f0-9dc1cefb81fc.md) · *ft*
 - [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](ef42e604-8fce-47fb-bf94-df494a171346.md) · *ft*
+- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](f0051e55-1e08-4817-82a9-24d331448e23.md) · *ft*
+- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](f9117619-5eb1-466c-95c3-1caf3cd9c602.md) · *ft*

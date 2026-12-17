@@ -1,10 +1,11 @@
 # 2022-12-01
 
-135 articles · [December 2022](../README.md)
+153 articles · [December 2022](../README.md)
 
 - [FT Crossword: Number 17,266](d10a94c9-c783-47e2-b2b5-aa8b94928a6c.md) · *ft*
 - [Letter: Don’t deny us the pleasure of pointing out your errors](03b2467b-0475-4d8e-a02a-0f441b8c3b89.md) · *ft*
 - [Letter: Keeping lights on depends on more interconnectors](16d0e5a5-0705-474b-b4b6-f227e93c70c2.md) · *ft*
+- [Letter: Why Ivy League schools ditch legal rankings system](54cfe7b7-30bc-449e-91fe-24eb14c7e3ca.md) · *ft*
 - [Letter: Finding solutions to N Ireland protocol need not be intractable](4bca9da4-9500-4bf4-a171-141cd71d5500.md) · *ft*
 - [Silicon Valley law firm Cooley axes more than 100 employees](5b4b8f94-7720-4142-9792-29a53298bdb8.md) · *technology*
 - [Sam Bankman-Fried says he ‘never tried to commit fraud’ at FTX](2abfb546-cd8f-4945-89f8-218607ac2768.md) · *markets*
@@ -32,9 +33,11 @@
 - [Big traders flock to US equity options with fleeting lifespans](a09bd3b3-1188-47d1-a2ae-645c04ab3d11.md) · *markets* (equities)
 - [Sandrine Zhang Ferron: ‘It’s the thought, not the money, that counts’](d05878dc-7482-4a38-90ab-fbc1be1da4be.md) · *ft*
 - [Five stars for Best of Enemies, a scintillating, perfectly-timed play](efd3414b-c8ca-4f74-bf6d-e4b2220e8436.md) · *ft*
+- [J.Crew’s Brendon Babenzien likes to give surfboards, skateboards and snowboards](d050fa1f-af39-4384-81f8-2c238a675788.md) · *ft*
 - [Fidelity plans first conversions to ETFs](ec982665-b481-4c26-877d-9a9abf48fdc5.md) · *markets*
 - [Fondation Beyeler celebrates 25 years with greatest hits show, from Picasso to Rachel Whiteread](2806e05a-d75d-4674-be3c-cebf534e8c8a.md) · *ft*
 - [Surge in nickel prices threatened to blow $2.6bn hole in key LME entity](7ec79ce2-3968-47e2-97a6-f9bd961cc73d.md) · *markets*
+- [Financial advice: Is it worth paying for?](477d1479-a471-4775-a33b-36f522ef80c0.md) · *markets*
 - [Sarah Raven’s guide to a festive home](4c3eefbd-f843-4a8c-b806-0f7515f00741.md) · *ft*
 - [Eased US sanctions on Venezuelan oil provide weak supply boost](96b64621-3588-4901-84f5-938712b1c879.md) · *markets*
 - [Yoon Ahn: ‘I tend to be very practical — my success rate is pretty high’](1af81077-af4d-48d7-abb7-10f815c8caeb.md) · *ft*
@@ -51,8 +54,10 @@
 - [SBF explains FTX’s missing money](17c5f22d-0682-490b-b1db-40152c8ce0a6.md) · *markets*
 - [Fed hints at less aggressive rate increase](9cda5ac7-fe46-4803-a5fa-1871bf1cdfa9.md) · *ft*
 - [Charles Michel irks Europe’s capitals with solo trip to Beijing](ad9cd9f7-ecc4-4baf-9db7-5722d5d0f85e.md) · *ft*
+- [Jay Powell is no dove](de3d4e93-1fb0-432b-8428-4f61cfacb5c9.md) · *unhedged* (markets)
 - [Sony’s Apple strategy and Jack Ma in Tokyo](9eae6dfd-012f-4793-99b6-01fd926c7178.md) · *technology*
 - [China’s Covid tsar says fight against virus entering ‘new stage’](322595d5-65f7-46de-aa06-f4111d05862c.md) · *ft*
+- [Further reading](bdc2184e-3538-4e06-ba50-68f047a667c9.md) · *alphaville*
 - [Posting through it, crypto-Lehman edition](e059d84e-8ec4-40ad-9b36-726f64323ebd.md) · *alphaville* (markets)
 - [UK house prices fall at fastest pace since June 2020](b0d94ebf-b93f-4044-8487-12c621f93ba5.md) · *ft*
 - [Dollar sinks as investors increase bets on slower Fed rate rises](c483014a-9d09-46c1-9912-0573420f2c32.md) · *markets* (equities)
@@ -63,12 +68,16 @@
 - [What energy crisis? European industry is showing its adaptability](e0525ee1-4053-4b4e-b579-e2fded8822b7.md) · *ft*
 - [The Great Wall (Of Indifference)](a3831ca5-1ae8-4751-b995-8f1fbf1224cc.md) · *alphaville* (markets, equities)
 - [Dutch minister defends trade links with China](d10a2164-b447-4bcf-9e01-e297a5fb423c.md) · *ft*
+- [Ghana faces rude awakening as the tide of cheap money recedes](bbaec458-e0b5-4499-ae62-83334d5bebaf.md) · *ft*
+- [HSBC chief denies Beijing is behind Ping An push to split bank](d2176d7e-5013-4da0-9b85-3629c6c3206c.md) · *ft*
 - [How much should you pay for cashmere?](02186d4d-088b-4851-a6ce-33c457fbead0.md) · *ft*
 - [Price cap on Russian crude poses a conundrum for Opec+](91a79a5a-e4a5-4ac4-9a98-b14985212031.md) · *markets*
 - [AJ Bell chief says regulator has ‘wrong solution’ to Britons hoarding cash](581adae6-a8d4-4bb7-b78e-386eae9aec6e.md) · *markets*
 - [Poisoning, adultery, incest, murder and mayhem: a family history of humanity](1f8b8647-bb45-49a1-a136-53ff1a3a6074.md) · *ft*
+- [EU gas cap: plan creates more problems than benefits](57018a7d-c95d-4920-ad0f-58aa08518386.md) · *markets* (lex)
 - [Credit Suisse chair says outflows have reversed since ‘social media storm’](1840027b-f26a-4d07-9727-8b9b18a92535.md) · *ft*
 - [Football’s VAR is a lesson in flawed technology](fc1d2b13-6438-4091-ad63-51d49471650c.md) · *technology*
+- [The UK-Australia trade deal: ‘too much for far too little’](bb70437e-b565-4415-a008-0c2424c0b0de.md) · *ft*
 - [Brexit: the next phase](af1c47b9-44d0-4b54-a7fb-6609f5e305f3.md) · *ft*
 - [Eurozone labour market defies gloom with biggest jobless fall for a year](b8ec02af-6337-48cb-aad1-42b57b13d879.md) · *ft*
 - [All those 2023 economics and markets outlooks, distilled](2f469f27-1daa-410b-8e83-7eb8ddb3abc6.md) · *alphaville*
@@ -82,6 +91,7 @@
 - [Blackstone limits withdrawals at $125bn property fund as investors rush to exit](e1ddc6f0-eb0a-4d52-8971-b1d9c2cb5c02.md) · *markets*
 - [UK inflation expectations have eased, business survey finds](70afbaf9-a665-45bc-a3fa-25c9ddaaf852.md) · *ft*
 - [To woo voters, Rishi Sunak must fix the UK’s ‘palpable economy’](09dc03f4-e280-4089-a3ad-7b5d55f9b850.md) · *ft*
+- [The slippery ascent of the olive-oil Martini](c3895bd6-1431-4c28-886c-a196dca43412.md) · *ft*
 - [Threading the political needle on Northern Ireland](2a5823e8-4014-4c23-a752-d94223c9b974.md) · *ft*
 - [Surrender: 40 Songs, One Story — Bono’s heartfelt but wordy memoir](7b2139ad-5032-40c2-8c1d-1492336497b4.md) · *ft*
 - [EU looks to exclude banks and funds from sustainability rules](c196ce1a-59b8-4423-b48e-36943b8f0502.md) · *markets*
@@ -94,11 +104,13 @@
 - [FirstFT quiz: the week in news](b26fc911-8fdf-4369-9c14-fcb79e91c9d9.md) · *ft*
 - [Cancer drug company accuses US market makers of stock spoofing](c2b4c0eb-fc30-4d30-afe0-175db1590926.md) · *markets* (equities)
 - [US warns Beijing it cannot control Covid-19 without western jabs](5ce85cb8-219a-452e-a4ea-6ca9b6ffe6af.md) · *ft*
+- [Third of English patients waiting over 30 minutes in ambulances](c72d95d3-4cb4-493f-9b72-82c7a8a57fbf.md) · *ft*
 - [Law firm job cuts: Wall Street slump now comes for legal profession](37443cd8-62cb-46b2-bbbd-39a8e8093110.md) · *lex*
 - [Dollar General: supply chain woe is not a red flag](a788255c-3fad-4f40-be94-7852a5bdef53.md) · *lex*
 - [The ECJ’s gift to oligarchs under sanctions](6f62b79c-11c4-4a51-af8d-60360c200bc9.md) · *markets* (ft-view)
 - [Shale pioneer Harold Hamm attacks US-Venezuela oil deal as ‘desperation’](335b05bf-fdce-4a3d-a411-672aaffcc438.md) · *markets*
 - [Monzo chief says UK digital bank will turn a profit in 2023](ec37b0b9-58da-4bd6-9b15-4ad176dfbb97.md) · *markets*
+- [Failure to meet teacher training targets set to hit English schools](e69d05ee-a4de-4445-8dfc-662a7c10843b.md) · *ft*
 - [City minister insists Brexit will benefit financial services](159532e7-d4a8-47b3-aeb3-415762081c23.md) · *markets*
 - [Scottish National party leader at Westminster to step down](bc663462-0b68-4646-9a96-57486b347538.md) · *ft*
 - [Joe Biden says he is prepared to speak to Putin about ending Ukraine war](d2be8f42-7247-4d07-9939-1c24a1d05ee3.md) · *ft*
@@ -109,6 +121,7 @@
 - [FirstFT: Blackstone’s gated community](19e78fa3-c887-4502-90a9-5a27c7ccd766.md) · *ft*
 - [Kanye West won’t buy Parler after all following ‘mutual’ agreement](6bc831fe-fd9a-4906-943e-2c3243c71284.md) · *technology*
 - [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](14575aca-05c5-4156-8a4b-40773301f05b.md) · *ft*
+- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](1c180a89-f9da-43e1-a8b6-1330c6972012.md) · *ft*
 - [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](1e3767e6-3e3b-4a6b-b5de-56578ec4acb3.md) · *ft*
 - [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](29c26b93-3515-44ff-ae43-5fd9c36654e7.md) · *ft*
 - [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](3461449a-a255-43af-98ea-0ce9091813ac.md) · *ft*
@@ -130,9 +143,14 @@
 - [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](958ab1b4-affb-4d1c-9957-850ca1b179a0.md) · *ft*
 - [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](9eb66d9d-e5eb-4d90-ba72-6d63c06946d1.md) · *ft*
 - [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](b40757ad-46d9-4bc0-beb7-6c4b87775b87.md) · *ft*
+- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](ba504f84-5f91-49e3-b5a8-288414429dbc.md) · *ft*
+- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](c62b0658-e531-4078-92d1-04236530dc46.md) · *ft*
+- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](ca7cac74-7c49-4b48-ae39-1ece5da5c6da.md) · *ft*
 - [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](cc2c458d-2dd1-4404-a194-d422e9510bc5.md) · *ft*
+- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](d2a7fe75-8819-4b83-9326-7a43bdde993f.md) · *ft*
 - [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](e696b8f5-f094-47e0-b692-a1f460a1c1ef.md) · *ft*
 - [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](e85e6c1c-e055-42c1-a292-084b20a14467.md) · *ft*
+- [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](f3717616-7da6-4a55-be44-9cda46df21c9.md) · *ft*
 - [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](f5ec8c20-f755-482c-b03a-8dac3cd3d3ec.md) · *ft*
 - [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](f668d8de-7446-4704-9815-a3379a3ae6ea.md) · *ft*
 - [Live news updates from December 2: EU reaches price cap deal on Russian oil, US adds more jobs than expected](f69ec706-9c23-4c88-b94b-c00d0a97b457.md) · *ft*

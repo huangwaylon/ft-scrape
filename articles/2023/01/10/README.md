@@ -1,0 +1,51 @@
+# 2023-01-10
+
+47 articles · [January 2023](../README.md)
+
+- [Letter: Don’t overlook benefits of innovation and reform](8a20df54-dfd4-41be-992a-2a4cde7a282e.md) · *ft*
+- [Christmas spending fails to keep pace with UK inflation](17d097ff-528c-4015-89a0-6e05e9232aa1.md) · *ft*
+- [Letter: A rounded financial education involves more than just maths](7e394c02-0166-45a4-b534-6bed3f652514.md) · *ft*
+- [Bootcamp, but make it Positano](26f3a65a-d616-407e-82b3-d5c32992fdf5.md) · *ft*
+- [The Quiet Girl: the Irish-language film making noise at the Oscars](4d7a2f11-f2d3-4072-a325-b6a82de22943.md) · *ft*
+- [Bob Diamond says digital currencies to have ‘very important place’ in finance](16089458-3aa9-4f20-82ec-4de47b4b2dd4.md) · *markets*
+- [The Creative Act by Rick Rubin — a self-help manual to unleash the musical artist within](252b2c02-f6a8-4ade-a563-eefb30826ca5.md) · *ft*
+- [Private jet business booms despite commercial airline revival](efd7a9d4-0ce4-413a-8f8b-b7f64cd37bef.md) · *ft*
+- [Solving UK strikes is not about winning the argument](64b62139-a994-418f-a803-402b0686e85d.md) · *ft*
+- [Shareholders bring US abortion battle to the boardroom](28350e88-119b-488c-8aa4-97489926ec21.md) · *ft*
+- [Wellcome vows to boost spending even if endowment has to be tapped](6a5d5e3d-681b-4dc3-8081-f4248cc7e47a.md) · *ft*
+- [Electricals retailer AO boosts profit guidance](3404cc6d-3756-4443-aecb-af64141cd37c.md) · *ft*
+- [Britishvolt rescue deal set to cut battery maker’s valuation by 90%](09588f24-f03d-4ebb-b198-8ee8466e92e2.md) · *ft*
+- [Russian forces may have scored rare success in battle near Bakhmut](fe6212f5-bb66-4bf5-a64d-f4001f3ab927.md) · *ft*
+- [US banks set for bumper lending profits but face end of rate rise cycle](878921da-cf06-4d63-82fe-891f83a87ed4.md) · *ft*
+- [First Quantum threatens to shut vast copper mine over Panama tax dispute](824f7c46-8c16-48de-955e-3bd916c097a7.md) · *markets*
+- [ProShares draws record inflows as investors bet on volatility](38255fae-55c2-477d-b695-00d440cc27ba.md) · *markets* (equities)
+- [Bank of England criticises UK banks’ risk management systems](4758200d-4356-47f8-a8c3-8eee21b79ba8.md) · *markets*
+- [2022 was fifth-warmest year on record, finds climate report](53e2b7e0-7de7-4c23-9c41-2084c37b7179.md) · *ft*
+- [$100 a barrel oil looms again, analysts say](55e3c21f-9421-4e91-b8b6-c0ed8ed3a876.md) · *markets*
+- [Coinbase to slash a fifth of workforce as crypto crisis deepens](03f0aada-961b-46af-86e2-ebace64728e8.md) · *markets*
+- [Britain’s energy plan: the power and the gory](33e42179-ebf6-483d-b3c4-a7060b98539f.md) · *alphaville*
+- [Fed will not become a ‘climate policymaker’, says Jay Powell](6abb5562-59a0-49a7-8cc0-8fb48e5d6fe9.md) · *ft*
+- [BioNTech buys UK AI start-up InstaDeep in £562mn deal](6670acad-8a5b-4c4a-b6a8-48dc307b6d4d.md) · *technology*
+- [World Bank warns global economy on ‘razor’s edge’ of recession](0012b878-cdcd-446e-8c0c-c008709a11c1.md) · *ft*
+- [Chief of Digital Currency Group defends record amid call for sacking](4d211526-c395-4378-bd5a-dbe653b64fc1.md) · *markets*
+- [At least 17 killed in Peru as anti-government protests intensify](4e1b33ee-5460-4bb4-b60d-bd80d804ac2f.md) · *ft*
+- [Robert Walters: earnings cycle suggests hard work is still to come](64bedbca-164d-4fa8-b735-7f7711fb25f6.md) · *lex*
+- [Church of England sets aside £100mn to address ‘shameful past’ of slave trade](6cd0dd01-dfbc-4758-8efb-267d2978edf5.md) · *ft*
+- [Thousands of small UK companies ‘at risk’ due to cut in energy subsidies](5e0ea994-377e-4551-979d-951419e315de.md) · *ft*
+- [War in Ukraine costs Moscow more than its record energy revenues](207b0e30-da76-422b-a079-82253fb6f723.md) · *ft*
+- [Egypt vows to cut military’s outsized role in economy under IMF bailout](0ab59ecb-da0b-42d9-a5da-35674c001e28.md) · *markets*
+- [Goldman Sachs embarks on biggest cost-cutting drive since financial crisis](55084b5c-4d68-4012-97c8-d1da4c13074f.md) · *ft*
+- [Risk-free rates: easing credit conditions clash with safe returns](12fe045d-fb3f-434e-b553-6665e4c4d64f.md) · *markets* (lex)
+- [Scottish government lays out ‘fastest possible’ move away from oil and gas](deea1514-d0bb-4ba0-8945-53e1c61f44eb.md) · *markets*
+- [Former Donald Trump executive Allen Weisselberg sentenced to 5 months in jail](4c22479f-7a7d-4af7-8d08-5c2be067924d.md) · *ft*
+- [FirstFT: Goldman employees await their fate](0eba8e9d-f8fa-4bea-ac34-2e0553ba926d.md) · *martin-wolf*
+- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](291d6ee7-dce5-42b8-b13e-b02a1bde074e.md) · *ft*
+- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](29e0d83e-2641-4216-90e1-3f5d21267ff0.md) · *ft*
+- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](2b6e7f90-7e43-4daa-8778-027afbabe0bf.md) · *ft*
+- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](2f5f8c3f-7504-477d-acea-939d9cffb0df.md) · *ft*
+- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](3b971ff0-dcdc-4bb1-80c7-6bb45da1f68b.md) · *ft*
+- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](44460b29-e3f9-4950-a15b-3908a1a5c486.md) · *ft*
+- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](44a43b4e-995c-4c74-a600-4131914c3939.md) · *ft*
+- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](e5be3462-6c2e-4d9b-bb79-dc6b6ac2b64f.md) · *ft*
+- [Professional failures? Rejections? We’ve all had a few …](5cb7e55c-e5a5-4979-aca6-298207d8d1d3.md) · *ft*
+- [Professional failures? Rejections? We’ve all had a few . . .](fe2a89a8-2252-4243-ae62-b2ea2c5b4837.md) · *ft*

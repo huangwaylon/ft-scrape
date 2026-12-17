@@ -1,8 +1,12 @@
 # 2022-12-07
 
-93 articles · [December 2022](../README.md)
+118 articles · [December 2022](../README.md)
 
+- [FT Crossword: Number 17,271](995b56b3-ab1d-457d-b188-744b98f83353.md) · *ft*
+- [Scotland ‘lacks clear plan’ to deliver climate goals, says advisory body](684a2e9b-866b-4170-b2a9-961a869c1c62.md) · *ft*
+- [Lessons from one woman’s ascent to a CEO job in Japan](8ae7716f-8005-478e-93c5-293265ea9dcc.md) · *ft*
 - [COP15: UN warns of the cost of ‘humanity treating nature like a toilet’](b1414d8f-bdf6-4b8d-8571-2ae009fa33cf.md) · *ft*
+- [US and UK pledge to maintain high levels of LNG trade](fad8a77e-6df5-45b3-91f2-5b98e09d8b0c.md) · *markets*
 - [India’s Gautam Adani targets sovereign funds in capital raising spree](0793dfce-7885-48ed-baea-6a94abe3db3f.md) · *ft*
 - [Correction: Disney’s Reedy Creek Improvement District’s Fitch rating](7b5ac18f-e750-4a90-9b79-5ec90cef46e8.md) · *ft*
 - [US to ‘deepen’ defence ties with Australia in face of China threat](4e9b58e6-11aa-4c85-b38c-e7be07f39a25.md) · *ft*
@@ -10,21 +14,27 @@
 - [Australia and New Zealand central banks chart divergent courses on interest rates](0cb0c2ed-f94d-45da-b149-1a4e6b6af356.md) · *ft*
 - [Letter: How Brussels can inject vigour into pharma sector](b0f6d4d5-5ee3-4e75-aaad-85f43a4edc91.md) · *ft*
 - [China risks 1mn Covid deaths in ‘winter wave’, modelling shows](4e1f0062-279c-4390-86f8-4d331418a8f5.md) · *ft*
+- [Letter: Bank lending, net zero and the ‘capital at risk’ mantra](7f6cddf3-4f4d-460d-a658-aebb35744d77.md) · *ft*
 - [Melinda French Gates’s $15bn vision](a8fe8268-0660-43ab-bda4-0759b9ea7057.md) · *ft*
 - [How a Russian oil tanker tried to conceal its location](90dcc9b7-3371-411e-9d80-a2be0b4c10ca.md) · *markets*
+- [Letter: Humanities funding is a matter of life and death](742451a5-3437-4f20-94af-265456419ddc.md) · *ft*
 - [US unemployment rate set to surpass 5.5%, economists predict](c2d4d4b5-cbc8-4b5c-9ea3-44e9742d5b3a.md) · *ft*
 - [Artist Cerith Wyn Evans: ‘There are moments when you think, this is mad’](6bef98b2-2220-42c7-9d72-9fcf0de837c4.md) · *ft*
 - [The women turning to sex work to make ends meet](a5839336-fe3a-470a-b20d-a4a4c7b65ef8.md) · *ft*
 - [EU regulators shrug off legal setbacks on corporate tax schemes](c8f0888b-ea91-4087-b877-5767baa22471.md) · *ft*
+- [Christmas gifting — tax pitfalls and benefits](8b9c882f-1771-45a8-9d22-f1ee248b4f46.md) · *ft*
 - [Military briefing: Ukraine drone strikes show Russia it has ‘no safe zones’](092a9022-21ef-4e6c-8d57-895564c01883.md) · *technology*
 - [Workers need more than platitudes about ‘green jobs’](8f2212ac-5142-499b-a324-ad18f32065b5.md) · *ft*
 - [Credit Suisse’s last chance](5e6dd951-0bcc-4a13-981d-44257022e4db.md) · *ft*
+- [Self-storage: investors’ lock up and leave?](a2c0ad20-e93b-4f2f-990f-0ce3a1a81d1f.md) · *ft*
 - [Lebanon water crisis fuels cholera outbreak: ‘Things are coming to a head’](f1cd794b-2205-42a9-bffa-8e6468eaea2b.md) · *ft*
 - [China’s next stage of the pandemic](ed420d8d-2982-46b7-b525-a1affc88b834.md) · *markets* (equities)
 - [Letter: The City should not receive special favours](33f73a5a-9c11-4f59-a7f9-ddd1e56cffbd.md) · *martin-wolf*
 - [‘Don’t worry’: NSO banks on Bibi](40cf544b-a418-4ee7-82b2-378267b259c6.md) · *technology*
 - [Expansion of free movement area hangs in balance](f0942963-d542-4f8e-ba16-d8a854eeea75.md) · *ft*
+- [Beijing allows US export-control checks on Chinese tech companies](f153c631-6270-4883-a632-2ccd7ef46469.md) · *technology*
 - [China retreats from sweeping zero-Covid policies as economic toll mounts](b0c2f6fa-7164-4cf5-80ad-db029a5b66de.md) · *ft*
+- [UK house prices fall at fastest rate in 14 years, says Halifax](872ae7f3-b010-46e8-8dfc-991bfb7fd174.md) · *ft*
 - [Sunak has lost his boldness since entering No 10](460b6be5-8a2f-46b8-a908-b1a8cc68677b.md) · *ft*
 - [German police uncover alleged rightwing plot to overthrow government](5fd41052-ad81-46fb-b33b-a277236c24e9.md) · *ft*
 - [Nato chief says conditions for peace in Ukraine ‘not there now’](a3a35c7e-258e-455a-9197-09360b6e129d.md) · *ft*
@@ -36,10 +46,15 @@
 - [Biodiversity offsets: Carbon credits’ contentious cousins](bb067c8b-b45e-4a9d-ba8b-38bbc9a4b997.md) · *markets*
 - [Member states press EU to amend sanctions to unblock Russian food shipments](1cbca193-e56f-415a-8b3b-e4208ef1def3.md) · *ft*
 - [The Lex Newsletter: the cratering creator economy](acbcbd62-eff1-4f6b-87a7-f377d6fb6e06.md) · *lex* (technology)
+- [EU challenges China at WTO over Lithuania trade embargo and tech patents](6e428de4-fd68-485c-93ed-5eb963a37275.md) · *ft*
 - [The Conservatives risk being consumed by Faragism](1154f159-a604-405d-ac0d-d8da10f47f9b.md) · *ft*
+- [America’s shipwrecked working class](803741eb-ce9c-4f20-8cba-a26bdb417406.md) · *ft*
+- [Climate Exchange](19677515-e808-4e70-8c3f-974a47e570d6.md) · *ft*
 - [DWS to lift dividend as asset manager battles greenwashing scandal](ac3af778-025f-47a4-af7f-9b3a82e01ea4.md) · *ft*
+- [The great chip war — and the challenge for global diplomacy](7de40326-58a9-457b-a828-edf86031883e.md) · *technology*
 - [Moonpig cuts annual sales forecast as Royal Mail strikes derail deliveries](bc8ec896-8307-499e-a988-b1edaead6187.md) · *ft*
 - [Do I have to split my wealth 50/50 with my husband?](cfd7dbfc-3a77-47d1-a4d5-d61573af027f.md) · *markets*
+- [Come Back in September — a literary education in New York](fc297c7c-1290-457c-95b5-f3e632b37e7f.md) · *ft*
 - [DWS: Hoops courts market with EPS jump and payout slam-dunk](2323d807-79da-417b-a0eb-3218663297ae.md) · *markets* (lex)
 - [British tennis body fined $1mn over ban on Russian players](717bc61f-2aca-4b10-a2f4-2118d3846d1c.md) · *ft*
 - [Rishi Sunak pledges ‘new tough laws’ as UK border staff announce strike](7e79b4e2-330e-4157-895f-64669a8c0b21.md) · *ft*
@@ -47,15 +62,18 @@
 - [The allure of Courmayeur: ski-home buyers find lower costs in Italy](a1057fe3-e352-43bc-bb62-74e48d9cce5c.md) · *ft*
 - [Vanguard quits climate alliance in blow to net zero project](48c1793c-3e31-4ab4-ab02-fd5e94b64f6b.md) · *markets*
 - [World’s oldest DNA reveals thriving Arctic ecosystem 2mn years ago](f9c9083b-b7e9-4942-b014-d94b4f6c7195.md) · *ft*
+- [US housing: iBuying business model looks increasingly unsustainable](690b19a7-1f03-4046-823c-112e3747bdbc.md) · *lex*
 - [Foiled plot highlights Germany’s far-right problem](921c0605-83ae-4f6c-8235-f2ed65b6724f.md) · *ft*
 - [Ivanka Trump is reading the room](97fdc361-0c00-4efe-9637-3c7c6812d444.md) · *gillian-tett*
 - [Xi Jinping arrives in Saudi Arabia](80702208-23ab-4038-bba9-57253ceccd39.md) · *ft*
+- [How to solve the housing crisis](e75fa5da-c092-46f4-b9f3-3e470f9e2ca0.md) · *ft*
 - [ECB staff in pay dispute to hold talks about potential strike](0fab7af9-e950-43f1-b1aa-f2deeb21b34d.md) · *ft*
 - [Put an end to unproductive meetings in 2023](757c2282-cefe-47cc-85fd-b37b89634e18.md) · *ft*
 - [GSK/Zantac: heartburn treatment avoids legal remedies](f3b7ffea-938a-460e-bd8d-523094deedf4.md) · *lex*
 - [The fiscal elephant in the room](63347d7c-c1c8-43a6-82b4-b802d1e6cc2b.md) · *alphaville*
 - [UK government must boost funding to sustain World Service, says BBC chief](01233bf1-ebe1-4198-9065-8662ed634577.md) · *ft*
 - [World Cup: rivals aim to find out if Brazil have exploitable weaknesses](d0066dc5-7ea3-425c-8729-86e9eef4a580.md) · *ft*
+- [LDI pension managers dismiss claim that leverage strategies caused gilts turmoil](69577856-f5bf-4969-9e1b-f03976fe6c9a.md) · *markets*
 - [Vladimir Putin does ‘not see need for second military draft’ for Ukraine](51c18c2a-b4e1-4d64-82fe-4241aa0756b7.md) · *ft*
 - [Norwegian oil fund to vote against companies without net zero targets](d681cabf-3189-442c-a9ed-2fd51b2f68fd.md) · *markets*
 - [Ron DeSantis’s war on woke puts BlackRock on the frontline](ce5bb64d-83dc-4aaa-bcf8-6506732b9b4e.md) · *markets* (ft-view)
@@ -65,12 +83,14 @@
 - [Peru plunges into political crisis as president ousted](f9f1336a-9d79-4cb6-9e85-f9ef7e2eb439.md) · *ft*
 - [China risks ‘wave of infections’ after relaxing zero-Covid policy, warns Fauci](c7461671-4858-44a2-8858-86dd9adb6d2f.md) · *ft*
 - [Marston’s: inn-debted business sustains recessionary brews](895a7fd1-e197-4fca-b751-2d3a93ebee2e.md) · *lex*
+- [Why is personal finance not being taught more in schools?](a385c715-3541-4eb7-8f41-19b9c21a41a1.md) · *ft*
 - [Jeremy Hunt to overhaul UK ‘senior managers’ regime’](85037ce2-43f7-4381-85b4-2a3447cb993d.md) · *markets*
 - [UK mortgage lenders promise more support for the vulnerable](199db019-22c4-4512-a5e2-61ea29fe4480.md) · *ft*
 - [Blackstone chief dismisses concerns over $69bn real estate fund](195d6a3a-a320-46ec-b879-c7753d1bf205.md) · *markets*
 - [Veronica Ryan wins 2022 Turner Prize](2eb9f51f-1a0e-43fc-8465-a53ecac1087b.md) · *ft*
 - [First UK coal mine in 30 years receives government go-ahead](5aab3be5-c175-4324-b501-9571dc1ec733.md) · *ft*
 - [FirstFT: Bond market points to Fed standing firm against inflation](39f8350b-47b6-4e5f-a0ae-d29d8a19b1fd.md) · *markets*
+- [Labour to unveil new plan for supporting UK small business](74fe256b-3e1c-4f55-9d7e-416a66200040.md) · *technology*
 - [Former Theranos executive Sunny Balwani sentenced to nearly 13 years for fraud](c456dfb5-34d2-4b65-a580-92b23181a358.md) · *ft*
 - [TikTok faces growing Republican backlash over security concerns](402e5e24-5ed3-44d9-95bc-893c48f582a4.md) · *technology*
 - [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](01048517-4d6d-466c-8b74-b848aa3b9df2.md) · *ft*
@@ -90,8 +110,13 @@
 - [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](9022e828-7ee0-4fdf-b342-02fb07b26bf7.md) · *ft*
 - [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](91d8a138-041a-43d1-81f9-be9a9a4d6484.md) · *ft*
 - [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](977ddbde-3b20-4711-a67b-41bf340fbc2b.md) · *ft*
+- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](a7d4e211-0bb9-495b-b862-0fceb324739d.md) · *ft*
+- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](ab499ceb-a5bb-47cc-850e-7f5199382a4e.md) · *ft*
+- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](b2b1ba8f-2781-4837-bdad-e3ffc3a923ac.md) · *ft*
+- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](b4394a0b-48fc-40ff-b6b2-8b21f8d8db6f.md) · *ft*
 - [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](bb4aeb0f-5718-4987-b394-600ee2fe9d66.md) · *ft*
 - [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](cd6d0a7f-cf82-4eb7-9ef1-b6b89f13576f.md) · *ft*
 - [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](e0bb1bac-c74b-4cf2-9242-d5a4784c51d6.md) · *ft*
+- [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](f7f3c5d1-0de2-47ce-ad43-ea749c13abd4.md) · *ft*
 - [Live news updates from December 8: FTC sues over Microsoft-Activision deal, Griner released from prison](f8850bf3-4e2b-4479-8efe-05b034d726ac.md) · *ft*
 - [Pentagon splits $9bn cloud computing contract among tech giants](55e5675c-6803-48c0-85d9-2097af69c16e.md) · *technology*

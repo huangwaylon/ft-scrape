@@ -1,19 +1,55 @@
 # 2022-12-29
 
-15 articles · [December 2022](../README.md)
+51 articles · [December 2022](../README.md)
 
 - [FT Crossword: Number 17,291](20f1df74-f482-44b5-a66f-6389c24ff33a.md) · *ft*
+- [Letter: Brexit sulking does not explain underperformance](f910e5f7-59d2-44d4-8bed-f0bd2f68e3e8.md) · *ft*
+- [Letter: UK shows flaws of using numerical targets to protect fisheries](0054df58-8d28-4ba4-be2b-76ae8557690e.md) · *ft*
+- [Farewell to 2022](c5d2a18c-08ec-4749-870f-9bc7ef3e3c68.md) · *ft*
+- [Goldman Sachs’s David Solomon says job cuts to come in January](71f2a1e4-b241-45b4-835f-6de04513374a.md) · *ft*
 - [I am facing redundancy, should I take a similar job or try something different?](cba7aca6-9564-4009-be28-1231fb553da3.md) · *ft*
+- [Liz Truss regime’s ‘moron premium’ still looms over UK economy](7bad4783-e6d1-4776-8fa7-4188bbb9d86f.md) · *ft*
+- [In the buff – the new shades of gold](623b2553-82f1-4388-9dfd-357ea866adf4.md) · *ft*
 - [Financial trends: more whacks for Spacs in 2023](4823750e-49d2-4d59-9601-87e1ba2070c9.md) · *lex*
+- [Subscription box companies struggle to adjust to life after lockdowns](7e5f865c-722a-4b3d-b276-fe7ec948c059.md) · *ft*
+- [The restaurant biz faces a bloodbath. But there are ways to survive](b3f13fd3-3788-45d8-9740-ab0c4da284b0.md) · *ft*
+- [In praise of amateurism — a pianist’s story](bfc3b286-76ea-46da-990d-d8676284882e.md) · *ft*
 - [Benjamin Netanyahu sworn in for sixth term as Israel’s prime minister](6ed1b03e-413f-429b-a4ac-b36f5a476f5a.md) · *ft*
+- [Gold buyers binge on biggest volumes for 55 years](e0983ebb-bbe0-4d33-8517-e19fa06e1a77.md) · *markets*
 - [Luxury brands brace for a 2023 slowdown](67ce5784-57fa-4f19-8c36-9b9b976c1fae.md) · *ft*
+- [US economy can still pull off ‘soft landing’, says White House adviser](a05016c1-3365-4e08-91ea-314d278e830e.md) · *ft*
 - [Year in a word: ‘Special operation’](3677c63a-107f-41cd-96e0-7b131b4bd150.md) · *ft*
+- [War, inflation and tumbling markets: the year in 11 charts](9c075e41-1eda-4e53-8d0e-d4ed048c529d.md) · *ft*
+- [Silicon Valley staff rush to offload start-up shares as valuations plummet](7178364f-1f0d-46e4-9692-b648ea258d06.md) · *markets* (equities, technology)
 - [How an insurer in Iowa became the most coveted asset on Wall Street](b4261b75-f0cd-4d23-9253-8c392a5e0ba9.md) · *ft*
 - [UK will have to rely more on the kindness of strangers](ace130b4-91fb-480f-b438-00d830491548.md) · *markets*
+- [Private collections power a year to remember in the art market](b0c43c49-4a36-447c-9a85-de3223656446.md) · *ft*
+- [Oil and gas stocks shine in miserable year for US equities](17fee937-4847-4fc7-b587-de21494c356b.md) · *markets* (equities)
+- [Best classical albums of 2022](e02a277e-a55e-4f34-9297-b2ea6927ceb7.md) · *ft*
+- [The secrets of the French 75, the world’s most elusive cocktail](7d4dd6a1-619e-43f5-a4b1-83af097a9b49.md) · *ft*
+- [Tencent shares extend three-month rally after China approves new games](740bb7cc-1074-4cb1-8c52-240fbd4bcb07.md) · *technology*
+- [Blue sky thinking: Dart defender hits the meteoric mark](fff0b0de-d566-4452-b710-b8a7e1310284.md) · *lex*
 - [US stocks rise as investors weigh China Covid surge](691cc52c-b3f9-434a-91e4-511855d1a0aa.md) · *markets* (equities, technology)
+- [Blue sky thinking: quantum batteries would be big leap forward for EVs](157f45ee-bb03-439f-bc1b-ccdd74628732.md) · *lex*
+- [Contract bridge: Eschewing affordable over-ruff simplifies complex timing issues](b303332a-36b2-4683-b758-2a72edaaab7e.md) · *ft*
+- [The big Boston rebrand](04b78c79-55d2-4700-9f84-f64bfb8f1a68.md) · *ft*
 - [Kick the Latch — minimalist masterclass from Kathryn Scanlan](56536bf7-3536-4fff-be9d-0a880f1886b9.md) · *ft*
+- [South Korean chip production slumps as inflation hits electronics demand](fd9dd8a4-eef2-44a1-9748-c66e50b2ca6c.md) · *technology*
+- [OpenSea chief seeks to distance NFTs from crypto crisis](f3e40b9b-8b29-4483-a3cd-91cef39c4d49.md) · *markets* (technology)
+- [Keir Starmer’s caution fits Europe’s political reality](ca70ae9c-9bd1-40d8-9442-471653b7f31e.md) · *ft*
 - [Magic flutes: drinks accessories for a stylish party](eb0fb4a3-ee15-4f2e-9a71-a64045711418.md) · *ft*
 - [Blue sky thinking: bacteria have an appetite for recycling](f54237b3-0222-4a49-b99b-8cd62f0a5645.md) · *lex*
+- [Invasion — Luke Harding’s compelling account of Russia’s war on Ukraine](64547a2f-134b-4fea-9578-54253ba84de5.md) · *ft*
 - [Blue sky thinking: exoskeletons build framework for productivity](f19409ef-6906-457b-a8b2-07f554cc875c.md) · *lex* (technology)
+- [Hong Kong’s dollar peg is on increasingly thin ice](a045f068-7639-4d75-ba71-63a1f62d6767.md) · *markets*
 - [Deloitte cuts temperatures in UK offices by 2C to save energy](dcfe43b1-7da1-4844-8714-674bd033f29e.md) · *ft*
+- [Is Nicola Sturgeon losing her grip on the SNP?](e459030d-d5c7-4c48-bf5e-533a1f7f0d7f.md) · *ft*
+- [FirstFT quiz: the year in news](a6682cf9-6441-438e-ac80-a4def73400a0.md) · *ft*
 - [World must be vigilant amid China’s Covid reopening](7ae52dde-1074-48e4-9380-9a50211edb9c.md) · *ft-view*
+- [Small UK companies struggle to secure affordable bank loans](f7940fc4-9950-4f5e-998b-f5fb329d6934.md) · *ft*
+- [AmerisourceBergen slapped with federal lawsuit over opioids crisis](e48135e2-7d09-4cbd-b433-46f3835c4a62.md) · *ft*
+- [Pelé dead at 82 after stellar football career for Brazil](37b17abe-42f3-4454-843f-0fabda968ae9.md) · *ft*
+- [Congress faults US regulator’s approval of Biogen Alzheimer’s drug](5389750b-71b0-4fe6-9793-feb6f64712e1.md) · *ft*
+- [FirstFT: China steps up Covid variant monitoring](a445e4c5-f7b4-4d02-af8e-eb07297cbb48.md) · *ft*
+- [Sharp fall in global dealmaking brings pandemic-era frenzy to a halt](fe4f0017-8e41-44ae-85db-55b09157b379.md) · *markets*
+- [Rishi Sunak urged to stick by plan to rapidly overhaul EU laws](a150d286-d154-4916-bfea-8d366e8c7aed.md) · *ft*
