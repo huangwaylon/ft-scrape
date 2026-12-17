@@ -1,6 +1,6 @@
 # 2022-09-07
 
-159 articles · [September 2022](../README.md)
+165 articles · [September 2022](../README.md)
 
 - [Letter: When a country aspires to greatness, a rebrand helps](73db32fa-eeb4-4da3-89af-3639b498b76f.md) · *ft*
 - [Boris Johnson makes farewell speech outside Downing Street](704e5b08-0c36-4c83-93f3-3e50dee91342.md) · *ft*
@@ -36,6 +36,7 @@
 - [How short term will global inflation be?](48daad6c-801f-4100-a36a-e7d5c083333a.md) · *markets*
 - [Inside the plant-based wardrobe](0413edbb-dc37-4fc4-955c-22c23fddfe82.md) · *ft*
 - [Ukraine launches $400bn drive for foreign investment](7b562f33-b1fd-459d-8b8e-49a05b0cec5a.md) · *ft*
+- [Brazil elections: low valuations and volatility point to real deals](07e67b30-ee78-4afc-8688-8bc9da038014.md) · *lex*
 - [UK-focused funds exodus gathers pace](a331a546-199c-43f8-8ef0-126ec1925f03.md) · *markets* (equities)
 - [The languid cool of Daniella Kallmeyer](6c705bd2-d11f-49fe-a090-d10a331353ed.md) · *ft*
 - [Investors exit European equity ETFs at fastest pace since Brexit](588d5929-5117-4c4a-8f00-31ceaad72af6.md) · *markets* (equities)
@@ -94,6 +95,7 @@
 - [Contract bridge: Poor lead provides opportunity for declarer to prevail](6a43d83a-b5d7-42fd-b4ab-a04550f5a636.md) · *ft*
 - [Farmers warn of winter food shortages in Europe](8016d3a2-a8b4-4f43-820f-678d5f2aea22.md) · *markets*
 - [BlackRock denies Republican claims of climate ‘activism’](a4af6919-b1cc-4c15-b17c-46186fddbd4c.md) · *markets*
+- [AIG/Corebridge: cut-price IPO will brave a difficult US market](04b9867f-9578-4576-b1ea-95c260b12b1a.md) · *markets* (equities, lex)
 - [Liz Truss scraps proposed British bill of rights](9b0a32fc-980b-4f00-9cf5-6c3f29756800.md) · *ft*
 - [Asian currencies in turmoil](beadb80d-fb1c-495c-8dc8-e297206a0718.md) · *ft*
 - [Pakistan’s perfect storm is an urgent call to action](762f4c68-abd8-4c7d-891b-73cc9dd7b48e.md) · *ft-view*
@@ -120,13 +122,17 @@
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](11eebf13-069d-4532-89ee-8faaa7cd3fbe.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](15d5687c-94cf-460d-aad3-c48b085f422d.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](17ca5e3c-5911-4292-b5f8-b59c6c646303.md) · *ft*
+- [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](223680a0-5357-4e04-847f-b5327aa5291b.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](2d8c0364-ce7d-42e7-a419-742114f007c1.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](301cdb04-8b1e-4220-af02-3bb80f4d6247.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](3e2e8f00-a5da-407f-b8a1-14f4565564af.md) · *ft*
+- [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](45ff5435-bb85-4604-bb14-24d1e336ffe9.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](490ed158-a20b-421c-9b05-12c60bc2e1c4.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](4e984edf-46a0-4199-af73-8d9ee0dbe97f.md) · *ft*
+- [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](4edc417a-8596-48c9-94cd-7e289463dcdf.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](51cd7163-712c-4f09-ab63-a0ad136b4ff4.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](5afdb17e-4561-4450-b359-1e4bce0f0d04.md) · *ft*
+- [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](63329f44-875e-4191-b75a-04092f28e679.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](6e308f77-c3c2-4817-90a0-a367b2dcf7b5.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](83f07c4d-8965-48eb-8aa4-1d3275787617.md) · *ft*
 - [Live news updates from September 8: Queen Elizabeth II dies, ECB raises rates by 75bp](87871910-192d-413a-b16b-03d429e15ad6.md) · *ft*

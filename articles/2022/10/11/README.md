@@ -1,9 +1,13 @@
 # 2022-10-11
 
-108 articles · [October 2022](../README.md)
+150 articles · [October 2022](../README.md)
 
 - [China property crisis spoils Communist party’s moment of triumph](0fc83f7a-49f7-4392-bcf5-ea77789ad4f5.md) · *ft*
+- [Cepsa plans ‘green hydrogen corridor’ between Spain and Rotterdam](a49331cb-92b7-4322-8972-186cc4167926.md) · *markets*
+- [How to make a mess of an energy windfall tax](89fd7fa9-ac2a-48b1-89c3-0db6237bb4b6.md) · *ft*
 - [Fumio Kishida backs Bank of Japan’s ultra-loose policy despite yen plunge](e1525dc4-39f4-48f0-b8bb-fc462fe06676.md) · *ft*
+- [Widening the business school talent pool](9f7f3be2-0d3f-4153-b22b-3e943d177948.md) · *ft*
+- [The five hottest beauty tweakments on the market](d290589a-9edb-4ae5-b818-cd8d697e3f71.md) · *ft*
 - [Mind the gap! What women need to know about investing](6d5f0dd9-a6d4-4df7-977a-3d97b6d3264a.md) · *ft*
 - [Berkshire and Tesla resist making political spending disclosures](4613bad1-27a0-4a23-87f6-a364350258c7.md) · *ft*
 - [Is there really such a thing as crypto addiction?](f8670d81-2632-498f-8b18-4d2ba14101f7.md) · *markets* (technology)
@@ -11,14 +15,19 @@
 - [Amazon tries to revive ecommerce business with additional Prime Day](7126e536-3a44-4230-b014-adfc1a39469d.md) · *technology*
 - [Who owns London’s most expensive home?](33e0a234-18ff-4431-8df2-1b802ce1e5cd.md) · *ft*
 - [Political setbacks curb development of next-generation Covid vaccines](263fce9d-c09b-4aa0-b497-4869cbe4ed98.md) · *ft*
+- [Staatsoper Berlin’s Der Ring des Nibelungen will go down in history](a5f68968-67cf-4f04-8259-b8fd3996b87f.md) · *ft*
 - [Why I am starting to get excited about bonds for first time in years](0ec09021-55e8-4829-b3e2-651483303499.md) · *markets*
 - [Do my daughters qualify for ‘home fees’ at UK universities?](e60e52c3-c29d-4d80-871b-58ab7725d058.md) · *ft*
+- [Military briefing: Attacks expose weaknesses of Ukraine’s air defence](bfd4d7f6-8545-441c-b535-35403bed30b2.md) · *technology*
 - [Dancer Dickson Mbi: ‘There are people I look up to but not from my demographic’](29978f2d-a133-4987-9802-db8bb8efae43.md) · *ft*
 - [Why we’re all seeing green](3934334a-0b81-4abf-b53a-c365c44622df.md) · *ft*
 - [UK’s ‘magic circle’ law firms struggle to grow in US amid sinking pound](fab70e6e-52fb-4f70-ba82-5f4880545426.md) · *markets*
+- [Most people don’t know what GDP growth is](c67c0727-f8f4-4f9e-9035-c223c62c8b9e.md) · *ft*
+- [US property sector braced for job cuts as rate rises crush home sales](f60c20bd-1cd4-48d9-aed5-682beb7475fd.md) · *ft*
 - [The pound vs the dollar: a history](46efe36d-347b-427a-8d6f-908dccbc9431.md) · *markets*
 - [US property industry braces for downturn](11807781-42d8-4eb6-9bdb-2d34f7a1ac1a.md) · *ft*
 - [Ben & Jerry’s vs Unilever: how a star acquisition became a legal nightmare](30efd993-8c23-4f1b-9385-132bbba3d863.md) · *ft*
+- [Poland takes steps towards unlocking EU recovery funds](e328bb5e-da4b-4037-b9c1-615de92af34b.md) · *ft*
 - [Lyft wants a free ride from California’s richest](336a396e-8bb7-4464-b9f6-9bf950bbfa82.md) · *technology*
 - [The real reasons why Western companies chase Chinese sales](df0e8278-56ca-4e44-badb-299642249ad3.md) · *alphaville*
 - [EU presses Turkey to align on Russia sanctions](eb64609f-862c-4fc9-ac90-8cf93e209229.md) · *ft*
@@ -38,8 +47,14 @@
 - [European wind industry ‘struggling’ with rising costs](0e747284-64da-4690-b416-3acabaaf4943.md) · *ft*
 - [‘Bullish forces are building’ in oil markets](22569072-71bc-454a-a84b-79da36888fef.md) · *markets*
 - [Marston’s boss warns ‘mini’ Budget fallout risks damaging consumer spending](3f030ce9-db77-4f15-ad6e-aea296532f59.md) · *ft*
+- [Why Tories and Republicans can’t do populism properly](b5b7648d-424b-4786-be08-3d341dc660fb.md) · *ft*
+- [Hong Kong stocks: Russian influx would be a problem, not a solution](5ee73dcd-c31e-4a79-a2ed-3752b9ab5d42.md) · *lex*
+- [Trombone Champ and the joy of butchering the classics](cc02ba73-fce2-4628-bf31-edc047fd8806.md) · *ft*
 - [Bitcoin > gilts](b3a83be1-a79f-4887-a622-cb1c7717e93f.md) · *alphaville* (markets)
+- [Existential nightmare on Threadneedle Street](75d0e0d9-6bdf-4509-910f-60adc4a3ccf4.md) · *alphaville*
+- [French government intervenes in energy workers’ strike](ccfd6bd7-2b43-42a6-acb0-2ea0371acd0c.md) · *ft*
 - [IMF forecasts ‘very painful’ outlook for global economy](30369662-554b-44b7-9f25-b87d5e13548d.md) · *ft*
+- [IMF warns high inflation will persist longer in UK than similar economies](cd8c0d49-22ad-4d5f-bc8e-58e3ba53a6a0.md) · *ft*
 - [Gilt market distress: will the real Mr Cliff Edge please come forward?](d79f40f1-500a-480d-9954-33c177681438.md) · *markets* (lex)
 - [Viktor Orbán says only Donald Trump can end Ukraine war](417fa6e3-9f77-4662-b96f-bdd6e08e2462.md) · *ft*
 - [Israel says it has reached deal with Lebanon over maritime border](5d6c4025-1c3d-4b89-8dd2-1481056f9f12.md) · *ft*
@@ -51,25 +66,38 @@
 - [UK grocery inflation climbs to record high of 13.9% in September](5a91a3c9-edc9-4241-aa07-cf55712057c7.md) · *ft*
 - [Chelsea FC owner to take Flexjet public in Spac deal](2c362d6e-5c6e-41a2-9969-f7041e09a699.md) · *ft*
 - [Former Yukos investors urge UK High Court to restart legal action](11531d8d-434d-4357-b061-a59df03b730e.md) · *markets*
+- [The roar power of leopard print](b29513de-1b73-4aed-a0a2-47254eeb14fa.md) · *ft*
 - [German fintech N26 says no new funding needed before it breaks even](73b008d0-e0bf-48c4-a938-858b656c09f0.md) · *ft*
+- [What quantum physics tells us about reality](72c22177-5525-451f-a84f-713da94176a2.md) · *technology*
+- [UK market turmoil is a harbinger of global events to come](a01b1f79-710c-4b3a-8be4-c040c683225c.md) · *markets*
 - [EDF: Macron needs unlikely ally in Meloni for Edison disposal](3bba452f-8489-4e99-8060-e988e8594d6b.md) · *lex*
 - [Vladimir Putin taps ‘General Armageddon’ to reverse Ukraine battlefield failures](efb8b08d-56c6-4b3d-8ade-1365a512cbe6.md) · *ft*
+- [Gloves come off in Brazil as Bolsonaro and Lula fight for votes](9024b087-8f18-4544-9f16-e8eb8aaac1ee.md) · *ft*
 - [Why the Bank of England’s bond-buying facility is little used](83d74436-8651-4059-910a-a0d15b44a7c4.md) · *markets*
 - [Frontier markets: tightening financial conditions are bad news for smaller economies](329e066f-c971-45a3-8ca7-b7d47f2c13d3.md) · *markets* (lex)
+- [King Charles to have scaled-back coronation on May 6](d268c39f-89c6-4d25-95cb-028138afd86d.md) · *ft*
 - [Saudi Arabia tests US ties with Opec+ output cut](18c2395e-1599-404d-86f6-210a35686a68.md) · *markets*
 - [LVMH shrugs off global economic worries amid solid luxury demand](d8877633-a834-47c9-953a-2ecb28c28f46.md) · *ft*
 - [Energy price support package for British businesses expanded](2853ee29-9d17-429b-89f0-404ed96c009b.md) · *ft*
 - [Uber and Lyft slide after US proposes new gig work rule](9af840e4-7494-4d8d-ab25-a3d1de8ecf20.md) · *ft*
 - [Iran’s youthful protests rattle an ageing regime](f29fe7a3-8ca1-4062-930b-cf1bcd00b91b.md) · *ft-view*
+- [EU looks to enforce mandatory co-operation on gas purchases](b61e281e-3cdc-418a-b9e6-d724f6b8d66e.md) · *ft*
 - [UK Supreme Court begins hearing on Scottish independence](f3907d77-1bda-4f08-ae96-06d57e991503.md) · *ft*
+- [Kwarteng seeks savings from UK aid budget to help offset cost of tax cuts](5f78d6c5-4261-4bb9-ae49-a40fb8738742.md) · *ft*
 - [UK businessman charged with helping Russian oligarch Deripaska evade sanctions](ddcf3ebf-8606-4a30-bd80-0b4d55462d6e.md) · *ft*
+- [Crypto exchange Bittrex pays $29mn to settle US enforcement cases](fe53817f-40a8-4df4-84b3-6ac3bcdcd2bf.md) · *markets*
+- [Rio Tinto warns of excess globalisation in supply chains for critical metals](6da95eb8-6def-43a9-9eb0-8a026781c31c.md) · *markets*
 - [Bailey bombs](01df0375-4a40-4a32-a8ff-a45f5b2f3da2.md) · *alphaville*
 - [Westinghouse to be sold for $7.9bn in sign of nuclear power revival](46df2aa9-0963-47a6-881c-f715a18a8527.md) · *ft*
 - [Jim Ratcliffe bemoans UK government’s lack of Budget ‘rigour’](ec3e1e14-359d-4645-bf9e-e0a7dfe44f1d.md) · *ft*
+- [Nasa says probe deflected asteroid’s path more than expected](c366d5e2-ad05-4cdd-937f-2f0bdafafac6.md) · *ft*
 - [British low-carbon generators face de facto windfall tax](f0e1496b-a535-4227-b39c-a2c6befffa87.md) · *ft*
 - [FirstFT: Biden warns of ‘consequences’ for Saudi Arabia after oil cuts](eb2405d1-47a1-433d-af11-7500957f360e.md) · *martin-wolf*
+- [The Future of Work: Trends and predictions](f7c6d5eb-7aad-42d6-afd3-f62fea607bae.md) · *ft*
+- [The future of work: trends and predictions](9f3c99f7-6191-423b-9c37-9072f27cc617.md) · *ft*
 - [Correction: spending on public services](153a337e-b4cf-45d6-95e8-80da76798032.md) · *ft*
 - [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](009307cb-13eb-47ea-92a3-08d80f3ba855.md) · *ft*
+- [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](0738ee10-f9e8-4ca4-b1ef-d639373a8824.md) · *ft*
 - [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](0745e9ab-3744-4b61-accd-e6c47579276d.md) · *ft*
 - [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](0bbc91b6-4854-44a9-a6cd-192194d1732e.md) · *ft*
 - [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](11b51f14-995d-4547-8744-7be6a3359fe4.md) · *ft*
@@ -77,6 +105,8 @@
 - [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](20b45559-b5f4-44d4-a30a-98b87354d057.md) · *ft*
 - [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](3d1684f8-02a7-432f-896a-5c445b65ea47.md) · *ft*
 - [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](420b6a50-adc2-4d06-9804-1f3a3e69b7c0.md) · *ft*
+- [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](4a4fbea0-cb41-4435-b1be-0e81d6fe96d1.md) · *ft*
+- [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](4c804541-aeb9-4701-8cae-d1255b434c4b.md) · *ft*
 - [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](4da1701b-159e-4321-94c7-75a4c5776463.md) · *ft*
 - [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](50ffdbc9-6d6b-4f25-85df-cedb800d4c8c.md) · *ft*
 - [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](5d7ce9b9-9e53-4bc3-99f0-8b66bddf08e6.md) · *ft*
@@ -91,22 +121,34 @@
 - [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](86760350-b2ec-45e7-9ee1-791d0e1e48fa.md) · *ft*
 - [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](8ce8a9f2-e557-447a-afde-8b11d3a1db42.md) · *ft*
 - [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](8d2f5c6c-a02e-4063-b6f7-e3dc30a09a3b.md) · *ft*
+- [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](96adf42c-13bc-464a-b900-682fcf0d027d.md) · *ft*
 - [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](971a6c68-8cb0-42e5-9d50-81b671879f57.md) · *ft*
 - [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](9734a6dd-982a-4ee4-923d-4b1df32ceabe.md) · *ft*
 - [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](9ffe5f71-64e2-4ebd-85eb-532acdff63f6.md) · *ft*
 - [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](a210e322-f291-41bc-8ebe-753e1ea8566d.md) · *ft*
 - [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](a9db9475-3a0c-400c-8733-8e242a13f593.md) · *ft*
+- [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](acdecc1e-97e7-4d7a-862a-3cbb65282442.md) · *ft*
 - [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](ad772ce0-9d6e-4349-822f-b081a44c1c1a.md) · *ft*
+- [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](bb3f765b-baeb-43da-b412-d0a8b994a63f.md) · *ft*
 - [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](bb5ffe49-9037-4f86-8675-033f620aff1d.md) · *ft*
+- [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](bc7b894c-52fa-4a36-aff0-a436791cd5e6.md) · *ft*
+- [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](c16c01ce-64a4-4d0b-92fd-a751adfb38f0.md) · *ft*
+- [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](c737ad37-e5a4-43ae-bd7c-df95ea18654a.md) · *ft*
+- [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](ce193d38-8433-4d45-8819-3bef6042db4f.md) · *ft*
 - [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](d723e10c-6974-40f0-a442-c6d57c641553.md) · *ft*
+- [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](e1d9cbbf-44b7-4a58-963c-9522232afc63.md) · *ft*
 - [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](e7082beb-fd45-45b8-9c56-8576fcff1967.md) · *ft*
 - [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](efc3dcb7-91e0-4369-8a1f-02ff3d196829.md) · *ft*
 - [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](f904be06-f16a-4e3d-9148-d6957050dd69.md) · *ft*
+- [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](f971c443-decc-47a3-8392-d182df6de441.md) · *ft*
 - [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](fc051952-48d9-48f7-9549-61438f664cf1.md) · *ft*
 - [Live news updates from October 12: IMF to work on programme to deliver budgetary support to Ukraine, Putin defends Opec+ cut](ff8b9acb-7a74-42d3-9c9a-cd676459101e.md) · *ft*
 - [Letter: Rent-seeking is big risk for Truss’s investment zones](75f0d536-2414-48f2-a7c3-331b65efd4b1.md) · *ft*
+- [Letter: The UK should be doing more to spur innovation](f76ba54c-0aed-43a4-bcf4-56446f957eff.md) · *ft*
 - [Letter: Just one snag using eBay’s American callback facility](4693e8ad-ca2f-437d-be13-b05445d7e486.md) · *ft*
 - [FT Crossword: Number 17,223](216dd403-a940-4ab3-a1e4-294f07b6573a.md) · *ft*
 - [India looks to move up tech value chain with iPhone plant deal](d655fde6-6213-49c8-b38b-a2be3ecbb7fe.md) · *ft*
+- [Fumio Kishida to prepare Japan’s defences for ‘any possible scenario’](a9b30d36-9cda-4551-84d8-fa50ab529286.md) · *ft*
+- [UK to miss net zero target without lifestyle changes, say peers](fdc016d5-5f85-4881-880b-d3eee0153bc9.md) · *ft*
 - [Big UK regulators are struggling to adapt to post-Brexit roles, say MPs](8ef94ac8-b074-4071-9bd7-96c526020930.md) · *ft*
 - [Meta: virtual reality gets down to work](34e20f7c-b1b0-449c-b77c-73b850e84cc9.md) · *lex* (technology)

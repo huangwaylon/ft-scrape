@@ -1,6 +1,6 @@
 # 2022-10-03
 
-131 articles · [October 2022](../README.md)
+143 articles · [October 2022](../README.md)
 
 - [Letter: Winners and losers from the BoE intervention](ce496732-ed9f-411a-b6da-057cef8cf093.md) · *ft*
 - [China’s demographic crisis looms over Xi Jinping’s third term](199c92ca-4f1e-4898-9152-d021936f6ab4.md) · *ft*
@@ -14,6 +14,7 @@
 - [A non-random walk down Lombard Street](713158dc-16c2-472c-b3b9-af6e26d6d3fc.md) · *alphaville* (markets)
 - [Europe’s biggest media group holds its breath for M&A approval](f422551f-774e-48ca-be35-7ed764d2484b.md) · *ft*
 - [What are Liz Truss’s options as revolt builds among Tory MPs over ‘mini’ Budget?](3f23c3f6-7425-452e-a1ad-65b000c995ee.md) · *ft*
+- [Lucian Freud’s final etching](eb940ae5-4dea-4502-a4bd-ae35426a8a05.md) · *ft*
 - [The race to reinvent the space station](7b01d52a-3143-4b18-aaad-f392f9f6e8ba.md) · *ft*
 - [Thematic funds pause for breath after market setbacks](87a369e3-86fa-4cf4-be0f-41afd73df9ce.md) · *markets*
 - [Can ‘K-pop’ deliver a global ETF hit?](f15927e5-ddbf-4a4e-acc9-c5e722f741ce.md) · *markets*
@@ -35,12 +36,14 @@
 - [Investors warn of lasting damage to UK bonds after fiscal shock](beed72ad-413b-49ed-9508-b3e71e216ad0.md) · *markets*
 - [The Bear, Disney Plus review — high-pressure kitchen comedy is one of the year’s best](2cb55d07-9abf-4dee-a984-1761a95fbc1c.md) · *ft*
 - [Alexa Chung: how I found my personal style](665ba35c-bc8b-41fc-a7df-065c9b918ef8.md) · *ft*
+- [China’s Communist party congress](9946ebdc-8b42-47d9-b3ef-6fb3762fbf2c.md) · *ft*
 - [Asset Management: The pensions investment strategy fuelling the UK crisis](dc06cb9f-67e1-4726-83f4-bb0c4dfa5687.md) · *markets*
 - [Europe’s fiscal discussions heat up ahead of cold winter](574a5f9d-b406-409b-9dce-5c24912464f5.md) · *ft*
 - [China property shares rally on policy support](0ffa4fb4-906f-4faa-8906-8a7e07852c92.md) · *markets* (equities)
 - [Kwasi Kwarteng to bring forward debt-cutting plan after tax U-turn](29ebdd94-8c13-48fa-8718-4c86cce902a8.md) · *ft*
 - [UK water companies ordered to cut £150mn from customers’ bills](dc98239f-dc23-4d78-8a07-ba2a5b6e3388.md) · *ft*
 - [Truss must step carefully now](fe0d0f2f-1a8e-4d73-9b87-fd3476ab72c2.md) · *ft*
+- [Help! What should I do about my mortgage?](a669770d-1d13-4433-ab33-474612e750f0.md) · *ft*
 - [Alan Partridge returns to save the podcast in From the Oasthouse — review](2071af40-d438-4f0b-989e-d605f9a8577b.md) · *ft*
 - [Turkish inflation tops 83% as Erdoğan promises more rate cuts](d6b86397-5b1a-4f54-a21d-786da4b0abc9.md) · *markets*
 - [Stop trying to make food that looks like the pictures](ee877c18-0701-4c5e-9625-e458170204f6.md) · *ft*
@@ -55,6 +58,8 @@
 - [The UK’s global excuses for its homegrown problems](1276835d-be1a-40f4-803d-75388a0c8435.md) · *ft*
 - [Failure to learn lessons of 2008 caused LDI pension blow-up](6ca2ff89-e59b-4529-8448-4c09b27af480.md) · *markets*
 - [When conspiracy theorists run countries](dc79e50c-45dc-4bb4-a688-ac59d3fb1073.md) · *ft*
+- [Dubai hands out $2mn fine for KPMG’s Abraaj audits](06825678-8fc6-4853-9152-3e0e3f3852b6.md) · *markets*
+- [Kim Kardashian to pay $1.3mn to settle crypto charges](9a2d66be-4598-401a-b5c5-750640bb1b82.md) · *markets*
 - [Prosus scraps $4.7bn deal for Indian payments group BillDesk](a5061e40-5052-40a5-bc88-844ce0268282.md) · *markets* (technology)
 - [SEC collars Kim Kardashian, crypto-shill](4c42b331-1199-4f01-bcfa-c8afc15129a3.md) · *alphaville* (markets)
 - [English National Opera’s Tosca has scale and passion — review](cf156d8f-a9ec-40d6-aa00-19cc692b8041.md) · *ft*
@@ -72,6 +77,7 @@
 - [BlackRock reshapes top team to boost firepower against critics](4a62b085-438a-46fd-820d-8da901017ba0.md) · *markets*
 - [FT Responsible Business Education Awards 2023: Call for entries](fc47725b-fc74-40df-9af3-6a32bca76bfe.md) · *ft*
 - [John Hanke: A real-world metaverse will be more magical than VR](40d81fa4-67e6-40ea-b077-ba09484ba151.md) · *technology*
+- [Viktor Orbán lashes out at German ‘bombshell’ energy package](ed5ca191-c2c2-4472-9e5e-466bfd60f5d1.md) · *ft*
 - [Brazil braced for tense presidential runoff between Lula and Bolsonaro](30171bac-dfb4-45c7-9ba6-0c8dba1bb658.md) · *ft*
 - [Bank of England buys just £22mn of bonds in latest purchasing operation](ce3becd7-4098-45cc-afd5-ba145eda856a.md) · *markets*
 - [Credit Suisse: terrifying investors with its message of reassurance](4cf1d50c-982c-4dfe-86c4-c686c871a555.md) · *markets* (lex)
@@ -81,6 +87,7 @@
 - [Poland launches its €1.3tn claim for wartime reparations from Germany](df148516-fe34-4fa2-bf02-d029ecb8aaff.md) · *ft*
 - [Liz Truss tries to restore fiscal credibility with tax cut U-turn](92267d2b-e4d2-456b-8b30-7fa1c442f269.md) · *martin-wolf*
 - [Kim Kardashian: SEC says it can keep up with crypto enforcement](d3fb286f-e894-4889-bd02-252a8bf2b9ec.md) · *markets* (lex)
+- [RWE/ConEd: US renewables get a fillip — thanks to Biden](8cf20fa3-097e-4c89-a656-0eea13c40885.md) · *lex*
 - [Zelle customers cry foul, but banks see no ‘fraud’](6f75fa45-9def-460c-8d63-9d58734bf129.md) · *markets*
 - [UK lenders return to market with mortgage rates near 6%](20e649d8-4dd1-4e64-9075-cd0eef9f8fe4.md) · *ft*
 - [Former Credit Suisse boss launches new fund to invest in Human Longevity](b800878d-fe48-4743-995a-c8a49a3abd22.md) · *ft*
@@ -88,13 +95,16 @@
 - [The government must remember that debt matters](28730d1d-3f6d-4375-a851-72e07c749016.md) · *ft*
 - [Liz Truss vows to reverse big cuts to key rail scheme in northern England](21596196-79c8-447a-9cc5-a5a37bd22c48.md) · *ft*
 - [UK property funds limit withdrawals as pension funds shift assets](34f679be-714e-4201-a8b3-cc0e96acc1a1.md) · *markets*
+- [FirstFT: White House urges Congress to speed up crypto rules](34c5556d-ea68-4a4f-9f80-c78d10719b8a.md) · *ft*
 - [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](014317d0-2e22-45a5-9de7-9b4e050192aa.md) · *ft*
 - [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](0162573c-7a8d-49fc-8250-c65d44e31bd5.md) · *ft*
 - [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](1195ce90-3676-4390-9dee-6c4b446bcf6c.md) · *ft*
+- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](19f27fc5-b035-427a-a2ac-13772655d1d7.md) · *ft*
 - [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](2c134481-a1a7-4942-8dde-43ffd38cb3fd.md) · *ft*
 - [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](2d0cf1d5-4084-4fc3-b6bf-a92ed1f36240.md) · *ft*
 - [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](4a0c55cd-3c79-411a-878b-4421874addcf.md) · *ft*
 - [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](4a7c2c87-8dab-4e2f-b221-1f04898d01c4.md) · *ft*
+- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](4b7b9824-5840-4e9b-963e-89ee41667456.md) · *ft*
 - [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](51db0afd-6e22-44df-9a8b-49dc9caed069.md) · *ft*
 - [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](52f476f0-94e9-4127-a18d-bdbb598198a9.md) · *ft*
 - [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](66f085c5-a588-4f5b-a110-2e502539c44c.md) · *ft*
@@ -121,8 +131,10 @@
 - [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](c68cbd4a-1da4-4f6c-9e71-6f81c8dc3b11.md) · *ft*
 - [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](cf71e7ec-4883-4b0b-a86a-55a6fbf1a44e.md) · *ft*
 - [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](d04f3a14-d94d-4538-98d5-bd569b55f836.md) · *ft*
+- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](d0fb10fb-2224-4bbc-9118-ca2db519cf5e.md) · *ft*
 - [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](d3b71021-a894-4008-9f61-91759b302f42.md) · *ft*
 - [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](d3d50a15-037d-4ee6-8375-78798d3dd0b7.md) · *ft*
+- [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](e05504d5-6799-4c2c-a834-0ce9ec633945.md) · *ft*
 - [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](e3aebd4c-7582-421c-961f-0147d4fc5ec9.md) · *ft*
 - [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](f82e06f1-0b19-46c1-a5d9-5f15ded9f0ee.md) · *ft*
 - [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](f921bcfd-3080-40f5-9a2d-88308f672a26.md) · *ft*

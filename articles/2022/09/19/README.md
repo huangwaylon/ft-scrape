@@ -1,6 +1,6 @@
 # 2022-09-19
 
-141 articles · [September 2022](../README.md)
+142 articles · [September 2022](../README.md)
 
 - [Letter: Young professionals do not fit ‘slacker’ stereotype](f7a6740f-f289-44c0-b517-402c9bd74003.md) · *ft*
 - [Letter: Retrenchment is a better option if growth is elusive](2d811e12-eb55-454d-bd51-663d1b32d354.md) · *ft*
@@ -113,6 +113,7 @@
 - [Queen Elizabeth’s state funeral marks culmination of national mourning](80760bc4-d3da-4231-9249-7c83662eb684.md) · *ft*
 - [Indians mark the Queen’s passing with respectful indifference](4aef8df4-32d0-4fe6-8220-867417459a2f.md) · *ft*
 - [Mourning the Queen, Britain has shown it still has a yearning for unity](5ace0ba0-367f-4cfb-86d7-b9f5c02440c6.md) · *ft*
+- [Bank of Cyprus/Lone Star: takeover needs more than just a higher price](8ca6067c-390d-45d6-b357-d25ac0978b9c.md) · *markets* (lex)
 - [Russian missile narrowly misses Ukraine nuclear plant, says Kyiv](f3ee59b4-bece-4a8a-bb77-8cd0b14255b7.md) · *ft*
 - [The many faces of Italy’s likely new prime minister](2a695c89-3d48-4a7b-a50c-8480db745845.md) · *ft-view*
 - [Dufry/Autogrill: shareholders have long waited for take-off](631d999d-d3ad-439e-a863-a0320516dd1a.md) · *lex*

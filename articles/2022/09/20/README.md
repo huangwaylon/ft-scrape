@@ -1,6 +1,6 @@
 # 2022-09-20
 
-186 articles · [September 2022](../README.md)
+192 articles · [September 2022](../README.md)
 
 - [Banks struggle to offload Citrix debt glut in sign of weak credit market](dd3a5dea-ec0d-4657-b536-8af68687bdab.md) · *markets*
 - [Hurricane Fiona leaves more than 1mn without electricity in Puerto Rico](15d37511-4aea-4129-8927-4abaef55d4dc.md) · *ft*
@@ -8,6 +8,7 @@
 - [Fund targets transition for big industrial polluters](af261761-cd44-471f-9be8-4f0b29b4f572.md) · *markets*
 - [European companies forced to take a closer look at supply chains](9eb90a4f-2a97-4db4-b010-17b48c391ff6.md) · *ft*
 - [Biodiversity quickly rises up the ESG investing agenda](abbcec95-0154-40cd-83b9-d988bd3271b9.md) · *markets*
+- [Carbon credits face scrutiny as a corporate path to ‘net zero’](fd14defe-91c4-41a1-ac2e-5857af93d49d.md) · *ft*
 - [‘Green’ funds warned of hazardous grey areas](716a039b-4267-4946-aa9e-389600c47937.md) · *markets*
 - [UK clothing retailer Boden sets sights on boosting US sales](20e90780-1de0-4507-bdeb-25dccfbb2e55.md) · *ft*
 - [Pressure builds on Bank of England for hefty interest rate rise](4e710960-d3a9-4e36-bd04-e49f05efd8b7.md) · *ft*
@@ -35,6 +36,7 @@
 - [End of sub-zero: Europe ditches negative rates as inflation surges](004a237a-adb3-4c01-be8f-2e04f2cfe295.md) · *ft*
 - [EU asylum agency accused of covering up ‘irregularities’](3cea0214-0260-44e0-ada2-ae942cbb4782.md) · *ft*
 - [India-owned UK refinery aims at carbon capture and storage future](b656b5bc-1f02-4d65-882b-d26101d17c14.md) · *markets*
+- [Bolsonaro still has backers in Brazilian business](fa275269-701f-43ef-b4dc-c69155ea9b6f.md) · *ft*
 - [Five London hotels with eco ambitions](b7a44262-c693-4257-92c8-01cc7135d829.md) · *ft*
 - [Emergency rush into gas prompts question of stranded energy assets](5221d57b-72e0-4769-b186-447e2e2b8972.md) · *markets*
 - [UK retailers and pub owners look to mini-Budget for help](65c1f614-4f30-42c3-8df5-40a0c914dcb4.md) · *ft*
@@ -42,6 +44,7 @@
 - [Volkswagen’s works council raises prospect of more Porsche share sales](a38d147e-775f-41c2-be93-e6469a37c805.md) · *markets*
 - [Swamp Notes: US Democrats on the offensive](517b6a3b-559a-49e9-8bab-6a23ceff6b08.md) · *ft*
 - [Tom Barrack: Trump-era diplomacy goes on trial](68a5d0b7-5c16-4710-bb74-72fe281661b7.md) · *ft*
+- [Indonesia’s unexpected success story](f179df5b-1dc7-46f4-88dc-97ddfe1d2fe4.md) · *ft*
 - [Why free traders are on the defensive in the European Commission](7547558d-0503-4ce7-95d7-ae991bcaac92.md) · *martin-wolf*
 - [Liz Truss admits UK trade deal with US is not on the agenda](1b0e6267-d46e-4eb8-9071-d12532a9abb9.md) · *ft*
 - [China EV maker seeks $1bn in Hong Kong’s biggest IPO of 2022](ab14fdae-0c1b-4da0-9325-6da8f4243b5a.md) · *markets* (equities)
@@ -109,6 +112,7 @@
 - [Contract bridge: Initial plan updated by information inferred from bidding and early play](ffb9e6be-ed2c-4387-ae08-91d945f12416.md) · *ft*
 - [New York climate week: John Kerry calls for reform of global financial bodies over climate change](931fe889-2b9f-4132-8803-c1b3222ff48c.md) · *ft*
 - [A look inside the FT’s nonexistent anti-entrepreneurial war room](5ac5846f-e434-4f85-89b3-68fecef8637d.md) · *alphaville*
+- [Hedge fund trader can be extradited from UK to Denmark to face ‘cum-ex’ charges](eff1901d-2dbe-412a-a344-f15a4dca24e2.md) · *ft*
 - [Cunk on Earth, BBC2 review — Diane Morgan’s airhead narrates the history of the world](e6e7e2db-33ee-4430-af7f-ada66786e1ff.md) · *ft*
 - [UK asset managers: hedge funds profit from the misfortunes of peers](bf57be83-a818-483d-a552-60d84f477820.md) · *markets* (lex)
 - [‘Magic numbers’ are clouding the climate debate](7e047a60-c2eb-47ed-b6bf-fff4260079c9.md) · *ft*
@@ -140,6 +144,7 @@
 - [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](034221eb-6a67-45c9-8a80-1462051d8e30.md) · *ft*
 - [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](0bdfb364-9ff7-4919-a35f-ac0fab22a867.md) · *ft*
 - [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](0d962b56-04f9-4dd1-9751-71cfdcb82ce5.md) · *ft*
+- [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](0db0a772-72ad-44af-a0dc-cc57fd7b29bc.md) · *ft*
 - [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](0e0a9c17-979b-4174-9402-b8ef9c759ca8.md) · *ft*
 - [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](12646d01-4480-469b-b9aa-958ebff24195.md) · *ft*
 - [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](12984bea-368e-4515-bb9e-26120e05763e.md) · *ft*
@@ -171,6 +176,7 @@
 - [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](aecd6a79-8c0d-4119-b2e0-c27bfcf3d3a0.md) · *ft*
 - [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](b6930bf4-3eee-40bc-ba5f-8aeb24bb4d53.md) · *ft*
 - [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](b76322fd-f9f2-4373-997f-4dcad5fd821f.md) · *ft*
+- [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](c2f7ae8c-b5ef-4f42-9118-2efb4309cc16.md) · *ft*
 - [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](c3906a15-6023-4168-bc6b-e270747594ee.md) · *ft*
 - [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](c4097dbc-c53a-45ae-bdbb-4465fcfefe05.md) · *ft*
 - [Live news updates from September 21: Fed raises rates by 75 bps, Nato and Turkey criticise Russian tactics](c99b3969-f522-4fa2-a361-1691ba2fb0d6.md) · *ft*

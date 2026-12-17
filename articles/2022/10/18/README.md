@@ -1,29 +1,40 @@
 # 2022-10-18
 
-92 articles · [October 2022](../README.md)
+131 articles · [October 2022](../README.md)
 
 - [Investment Masterclass: the cheapest way to invest](4df5a6c8-9c4e-45bf-a2da-77ed1fb46123.md) · *ft*
 - [British public supports reset in relations with Brussels, poll finds](c583fe90-395c-42fe-8d82-1bcd0bebd57a.md) · *ft*
 - [Book review: Still Broke by Rick Wartzman](e46f6a2c-68b0-4554-aaa8-b7525e6f8f3d.md) · *ft*
 - [The best mascaras for luscious lashes](6df1a176-6905-42e6-9248-cbb957cf6698.md) · *ft*
+- [Latin America’s inflation lessons for the G7](47d7fa8a-47d9-4a4d-ade2-9472dca146b9.md) · *ft*
 - [Toyota was a hybrid pioneer with the Prius but struggles to leap to electric](23707b53-0737-4271-bce2-65471005f34c.md) · *ft*
 - [Christian Rynning-Tønnesen: End of electricity sharing is big risk](fbad6d78-041c-4382-bf01-30fe3102630a.md) · *ft*
 - [Should you share pictures of your kids on social media?](fdc8d763-7931-404a-b7bb-765e8e12f299.md) · *technology*
+- [Illuminations by Alan Moore — strange tales, wonderfully told](5015b8ff-9770-44e9-a18e-cd5cafb9bbff.md) · *ft*
 - [My London, by Clarendon Fine Art founder/CEO Helen Swaby](0b6dbb2b-2f0c-44cb-bafc-1f96d0278215.md) · *ft*
+- [In the wilds of northern Iceland, Jim Ratcliffe is on a mission to save the Atlantic salmon](14721a5b-f45c-4493-ab3f-8ff269cb318f.md) · *ft*
+- [Hunt still has a fiscal hole to fill, but Britain’s fabric is fraying](4899e19a-bc11-4382-a9e9-94ba51e51104.md) · *ft*
 - [Heathrow taps senior executive in bid to repair relations with airlines](5a9bae29-aae5-4305-8c03-7a876c06dcdf.md) · *ft*
 - [Private equity circles fallen stars of pandemic IPO boom](3f3642f4-598d-4f9a-92a7-4980891c766e.md) · *markets* (equities)
 - [Dutch minimum wage rise brings limited respite for low earners](bfe90f5c-956d-48cc-b6a2-acb491ca552d.md) · *ft*
 - [European telecoms groups await M&A green light](604d1051-7428-4bcf-aed5-48de0174ac1e.md) · *ft*
 - [Arm’s legal dispute with Qualcomm highlights firms’ interdependence](5535ce39-ab22-497a-a8d6-52a690d1b446.md) · *technology*
 - [Disney vs France](cd36da6d-b9dc-480c-9f12-fa0fc751ffe2.md) · *ft*
+- [European fund flows demonstrate strong shift to ETFs](1851bd31-ba62-416b-a4ff-16f314801406.md) · *markets*
+- [The plight of expat workers at KPMG Saudi Arabia](45f2eda8-9219-4aa5-9434-277d74ea175b.md) · *ft*
 - [Goldman Sachs, the remix](93b44c0b-7a88-4b2d-825a-a8e8cdc9c385.md) · *ft*
 - [Disney vs France](6589a341-cdfe-42e1-b56c-3396f0b35eb5.md) · *ft*
 - [Investment Masterclass: the cheapest way to invest](1065d515-c1dc-4740-aba9-2fd91f412a2b.md) · *ft*
+- [EU seeks to redeploy €40bn for help with energy bills](296f9b02-925d-4a36-ae1b-ec44bf3e701d.md) · *ft*
+- [Gilts vs Treasuries](585ebb8b-9747-44d5-b640-7f66faeef7e4.md) · *unhedged* (markets)
 - [Rio Tinto warns of slowing iron ore shipments as Chinese construction falters](b5745956-7aec-4f01-9721-6cba0743b868.md) · *markets*
+- [Foxconn aims to supply nearly half of world’s EVs](0a530586-2bfd-4f1b-ac0e-a2a2b90b7ffc.md) · *technology*
 - [Patek Philippe’s new Nautilus watch finally surfaces](d6268e9f-b5b0-45e3-acd1-2cae40144799.md) · *ft*
 - [KPMG’s UK partnership shrinks to smallest in two decades](c64c327f-911a-4d3c-bb16-8b0649c800ef.md) · *ft*
 - [Further reading](e8cdaa9c-fb79-41b0-beb6-1fc24f121c87.md) · *alphaville*
+- [Ithaca Energy confirms London IPO plans](1fb38360-7a7a-420d-8f24-f8bd940d6539.md) · *markets*
 - [US stocks rise after bank earnings](b99328c4-788c-49c6-8ba1-e52fbb8a266c.md) · *markets* (equities)
+- [Swiss Re forecasts $1.3bn in claims from Hurricane Ian](15cffe34-a19a-4be9-af67-01a444d907ff.md) · *ft*
 - [‘Green hushing’ on the rise as companies keep climate plans from scrutiny](5fd513c3-e23f-4daa-817e-aa32cf6d18d4.md) · *markets*
 - [Roche’s sales of Covid drugs fall by $1bn](e08bdee7-c54f-41b0-8171-0e8bb902e687.md) · *ft*
 - [Jeremy Hunt draws battle lines for next election](622ff00a-1852-47de-9093-d9e4c0d3b97d.md) · *ft*
@@ -37,6 +48,7 @@
 - [Labour’s progressive dream has died along with the Tories’ libertarian one](063fce40-3f45-46ab-bfbf-6158d082ed0c.md) · *ft*
 - [Iranian climber blames ‘mistake’ for competing without hijab](4ea72f99-1eb4-4864-b7c2-4cc53b60c7c4.md) · *ft*
 - [Rolls-Royce’s first fully electric car to go on sale next year](0485187a-cf50-45f8-baf6-a4448f22c2dc.md) · *ft*
+- [Making research funding a lottery could help tackle ‘status bias’](421705ea-2ada-4ed8-a4e8-2b84f4d61763.md) · *ft*
 - [Have passive funds strangled US oil production?](798ffcd0-17a2-49bc-b877-2797df62188b.md) · *alphaville* (markets)
 - [Foxconn: electric car supply chain highlight risks to core Apple business](3b50916b-bad4-42a3-a127-483e0aad50f5.md) · *lex* (technology)
 - [‘We’re in the eye of a political storm,’ says head of housebuilder Bellway](8bab4049-8637-4eea-9060-63423aaa14b0.md) · *ft*
@@ -45,13 +57,20 @@
 - [Austrian corruption probe linked to former chancellor Sebastian Kurz expands](ff1042c1-a12e-4397-8143-9a9e7ea738b2.md) · *ft*
 - [Contract bridge: Tenacious ambition to make more tricks than everyone else is rewarded](0bac4524-c937-4b24-9790-612f98fca474.md) · *ft*
 - [Jeremy Hunt lines up raid on bank profits to help fill £40bn UK fiscal hole](147e9952-33db-4ce8-9a12-96065641860e.md) · *ft*
+- [Russia may prefer sabotage of critical infrastructure over nuclear weapons](49426258-a533-4213-aaa1-4b948b1b4911.md) · *ft*
 - [The Watcher, Netflix review — true-crime thriller is all sensation and excess](8eb33cea-9e44-4115-9ff6-8b1c831ae200.md) · *ft*
 - [DR Congo leader rules out deploying Russian mercenaries to quell rebels](8e720aa2-1cb3-474c-b4eb-805c03504f8f.md) · *ft*
 - [The Long Shot — Kate Bingham on Britain’s Covid vaccine rollout](9897e26e-1427-496f-8f21-a4ef4e5989a3.md) · *ft*
+- [Activist Starboard urges Salesforce to lift margins after taking stake](0bae75af-deb1-4f03-b79e-e1aa95b3e044.md) · *technology*
 - [Reasons to be cheerful from BofA](890ec7e8-574f-46dd-b782-eff12d9a9097.md) · *alphaville*
 - [Here’s to the co-ferment revolution](ebaf911c-efe4-4dba-b09b-ad4a0e94e645.md) · *ft*
+- [KKR to push further into Japan as yen hovers at 32-year low](086956b2-0260-4117-bdb2-c43e824e860f.md) · *markets*
+- [UK property: debt maturities point to a looming financing gap](0addfc3c-84a8-4815-a44b-d68c02c8d461.md) · *lex*
+- [Cement maker Lafarge agrees $780mn US penalty over payments to Isis](4979a42b-327e-4263-ba79-893f010ebe75.md) · *ft*
 - [Germany’s cyber security chief sacked over alleged Russia links](109c5d51-136d-446d-8d44-3f14c1a40f9b.md) · *technology*
+- [The eurozone economies have no choice but to tackle the supply shock together](3a59561a-56da-421b-bf00-a511a04edb49.md) · *martin-wolf*
 - [UK to criminalise undeclared foreign influence in politics](80d9dcbd-766f-4fce-9617-478868738575.md) · *ft*
+- [Enel: heavy debts cause dividend concerns](470b277e-203d-4dfa-baee-a4d418f4ce6f.md) · *lex*
 - [Amazon union suffers huge defeat in New York warehouse campaign](d9a49c2a-e550-4163-b369-0d425c630f6c.md) · *ft*
 - [BoE says LDI funds ‘better prepared’ to manage shocks](cc9f87f3-1ef6-46dd-b15f-efb19483639e.md) · *markets*
 - [Goldman Sachs: we need to talk about Marcus](17ec5444-c551-4b27-afe2-122a11b30828.md) · *lex*
@@ -65,32 +84,52 @@
 - [Mortgage rates at a peak in wake of ‘mini’ Budget, say brokers](7aeb2dd6-a291-4947-865d-3a4441520210.md) · *ft*
 - [Liz Truss to face Commons in renewed leadership test](3e1769b6-a071-4517-880d-058cc7a561ba.md) · *ft*
 - [BlackRock and Vanguard tell UK inquiry they will not quit fossil fuel investments](d586a16e-4f5e-4fff-8610-ade4dd2badda.md) · *markets*
+- [Five ways to fix the £40bn hole in the UK’s public finances](0967e7ef-ab4b-4b64-bd4b-c9a8d7de1fe4.md) · *ft*
 - [Netflix shares jump after gaining 2.4mn subscribers](3b1e8a70-73e0-40a9-bd7d-7dcd6e015c42.md) · *technology*
 - [Netflix: advertising subscription could mean lower Arpu](83a06ce5-9a15-48ac-9e5b-d179708b55c6.md) · *lex* (technology)
+- [FirstFT: Biden orders more emergency oil sales](5d919835-83cf-4a3d-855b-50ad4a45c62f.md) · *martin-wolf*
 - [Why we love to hate the middle manager](4f7d7676-eabb-48bf-8014-4a742e3b5c7a.md) · *ft*
 - [Why we love to hate the middle manager](cd294a10-15b5-45d2-abbc-92e115104dba.md) · *ft*
 - [TSMC gets 1-year US licence for China chip expansion](2e38805c-d446-45ec-94eb-40b229d4cc97.md) · *technology*
+- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](20fa4975-0f03-429a-b035-4b8e9c389735.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](2cf8969d-764e-4e38-89db-9a6c5ed6c837.md) · *ft*
+- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](334df16e-7d6b-436c-8241-b7106ea34400.md) · *ft*
+- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](3cf8e3ce-a7ce-4794-944e-82f6e4a27ee2.md) · *ft*
+- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](49e2bca8-23cc-4575-8075-353904bac3ce.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](5578e973-7049-47f3-85bc-659db6bba296.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](587ac7de-c8a2-48d4-8a82-b63d34b72486.md) · *ft*
+- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](5ae02f3b-df09-4ec0-ab65-7000ca27fad7.md) · *ft*
+- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](5b24bf63-efc9-43bb-ada0-4c519cdc2b0d.md) · *ft*
+- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](5ddafa4c-dc48-436b-9d36-eff11ed43d4f.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](5e693f80-0506-4125-b24c-cd4478b4bd22.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](638265bd-dc6d-4617-b673-c22e52ed3f44.md) · *ft*
+- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](6438aa43-37fb-4460-bdaf-1c98563ee3f4.md) · *ft*
+- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](64ec22b9-a3c3-42c0-9231-c764850caf76.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](6c3d0cae-d6ea-4fbe-8f8c-7329659a9def.md) · *ft*
+- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](6d4ca4a1-cf08-4087-86de-9a84bc79764d.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](7933aefc-e152-4b3f-a057-3f7179e2f6bf.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](86c36f27-b459-45eb-8684-3c484dfeaf9b.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](8ab2b0bd-dae9-45d1-8588-7bd6ca3eeb9d.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](8f7a71e7-e452-4793-95f1-5284ac9cb45d.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](8f837f03-6db3-42a8-b808-042a5f2de94a.md) · *ft*
+- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](93372b79-6b3b-4d4d-a146-ddb2fe0cc548.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](96508132-8ee0-4484-b43b-0c0643c55ee0.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](9b1fed3d-2dc0-4e9b-84b9-e7ac5a028e9e.md) · *ft*
+- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](a0e668d4-4bc9-46c7-9e2a-9a4b61b9aa4d.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](a4f0b59c-9ddf-47f1-910a-a393291c98e1.md) · *ft*
+- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](a526296e-fed4-4466-b6f1-68fe50eafef7.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](a96161ae-8038-42fb-a4ac-77622500c2ce.md) · *ft*
+- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](aa059068-33a6-4405-a8ca-ac5f8ccc9469.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](aac90895-98f2-4cc2-a0cf-c60dba09807c.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](b5801a6e-3038-4f4d-b76a-bcdde2f50a0a.md) · *ft*
+- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](d1a7cadc-14d6-4363-9774-185f5a04b66e.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](db73e000-de10-455b-9c70-f0c1876fa5f5.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](ed4fe73c-4fd8-4887-ae61-c7de4e962c1e.md) · *ft*
 - [Joe Biden orders officials to prepare for more emergency oil releases](0600d0d8-4f66-4f88-bda5-af21b1966b0d.md) · *markets*
+- [Letter: Truss is a Marxist — a Groucho Marxist](377b3ce7-d731-4998-b097-6706bc2741c2.md) · *ft*
+- [FT Crossword: Number 17,229](20a6146c-fd52-49db-98ea-b8c5f0097d9d.md) · *ft*
 - [UK small business confidence falls to lowest level since pandemic](906b9030-7608-46e7-8e9d-81678eecb78e.md) · *ft*
 - [HSBC ads banned for misleading consumers about green credentials](197dbd75-e0a6-4c1a-aef8-3b6dc60b4baf.md) · *markets*
 - [Letter: Let’s call out oil bosses who play down climate change](646102ff-ad30-4ba2-964b-75030b9931d2.md) · *ft*
+- [Letter: What investors fear most is being wrongfooted](f6ebfbd4-b37f-465b-bd51-dd12f2777085.md) · *ft*
 - [Silvio Berlusconi says he exchanged gifts and ‘sweet letters’ with Vladimir Putin](b245c109-7ea5-4daa-897d-c4cd891e36e7.md) · *ft*

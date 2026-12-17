@@ -1,32 +1,67 @@
 # 2022-11-02
 
-28 articles · [November 2022](../README.md)
+63 articles · [November 2022](../README.md)
 
+- [Coca-Cola increased plastic use ahead of COP27 summit it is sponsoring](662d4a0d-e8f5-4cd4-b03f-05b97e13e771.md) · *ft*
 - [Crypto exchange Huobi plans to move headquarters to the Caribbean](314de28a-5fc9-4865-ae2a-8ba52023c7b6.md) · *markets*
+- [Letter: Accounting firm sums on pay might not add up](28bfb5d8-ff64-4ac1-beed-ae03cfb551d8.md) · *ft*
+- [Letter: Dual use and decoupling](653bccbc-3fdc-4efa-abdc-c761eb6b8fdd.md) · *ft*
+- [Letter: How to fill the UK’s strategic planning void](18590b73-fd0a-4a3a-95a7-e751faeedcc1.md) · *ft*
 - [Letter: Sunak must show passion for the environment](1e1a81b4-926e-4bbc-bb9b-84a7f96003eb.md) · *ft*
 - [Letter: A playbook for both policymakers and central bankers](fd82a5ff-dd2b-4986-a3da-94f909eeebdb.md) · *ft*
+- [A colleague was promoted above me due to nepotism. Is there anything I can do?](8d59d38e-97e0-4789-b309-cb95b212763c.md) · *ft*
 - [Jeremy Hunt’s options for saving £50bn](acbddf57-17d3-4aed-bfcd-34162da18d95.md) · *ft*
 - [Housebuilders need tough love — and fresh thinking](8c4b28dc-bdbb-413a-9195-b53dea359e32.md) · *ft*
 - [Panning for equities gold amid UK market gloom](a316cb32-41e4-4849-b1bf-258391d9fa9b.md) · *markets* (equities)
+- [Francesca Amfitheatrof’s 21st-century cave](03b79634-bd3e-43b1-8fa5-a4ca9f1e422e.md) · *ft*
+- [US ETFs draw almost $500bn of inflows despite grim year for Wall St](72f48817-1202-4702-a4b8-fa560fe0ce2f.md) · *markets* (equities)
+- [The megadeals that hint at a US M&A comeback](01990c5e-49fe-450e-a182-2881a353cac5.md) · *ft*
+- [Extreme market events put regulators to the test](78b76dfe-896d-4bbc-bd1b-9a337a692ac1.md) · *markets*
 - [Hollywood seeks a cut as Netflix debuts ad-supported streaming](f21e934d-acbe-4c4b-ac15-a3a6460abdd2.md) · *technology*
 - [Top US trade official urges EU to join forces on subsidies amid green deal tensions](0e52d609-5cfe-453c-9baf-b33b66e941e9.md) · *ft*
+- [Fast inflation and interest rates deter share buying](083e9c0a-56fe-4f06-91dc-195d1b331981.md) · *ft*
+- [Ukraine hopes for Russia’s swift return to Black Sea grain deal](566c6cd5-60eb-4f8e-82f5-342e45f5eff4.md) · *ft*
+- [Germany signals openness to long-term Ukraine funding](37c7341d-a21d-4f0b-baae-b34aca0676ad.md) · *ft*
 - [GSK lifts guidance after shingles vaccine boost](b4de306e-8d1f-4ea2-a7a1-b46ecb383848.md) · *ft*
+- [Stocks sink after Fed chair points to higher rates to come](5b1649a4-3bcd-4686-ad62-800b99cf7a00.md) · *markets* (equities)
+- [Telecoms group Veon to sell Russian business Beeline](7a10e601-6823-4b87-a36e-0ad41afad41c.md) · *ft*
 - [London leaves: a snapshot of autumn 2022](d8ff6e30-7dd0-4d8f-b840-b26ca7bdcc5a.md) · *ft*
+- [Maersk warns global trade indicators at ‘dark red’ on looming recession](08767ba5-ec3e-49f3-a710-64a5ff753b90.md) · *ft*
 - [Rishi Sunak to attend COP27 in climate summit U-turn](f53f83a2-7a8f-458d-80d2-4c5bcf3e7012.md) · *ft*
+- [Energy cost curbs are impeding Europe’s renewables rollout, Vestas warns](feb1a8f4-ab00-43e2-9a5f-5d7e08d47132.md) · *ft*
 - [Wizz Air losses widen but operations starting to ‘normalise’](f3399557-5f70-4d96-9390-834909f6aa44.md) · *ft*
+- [ECB warns banks of capital hit if they fail to tackle climate risk](7a1543c1-57f0-492f-b0e7-fae81f8e57ea.md) · *markets*
 - [This will be the mother of all American midterm elections](b6bd1a2b-88fb-441a-b088-9fffca9450d7.md) · *ft*
 - [‘Alibi Conservatism’ will not hide crime and immigration failures](02ca9d5b-f7d5-4b1c-a092-cf607171a426.md) · *ft*
 - [The Philosophy of Modern Song — Bob Dylan’s world of sound](8ca2bdd5-993a-4a2f-989f-f8078f237540.md) · *ft*
+- [Apollo was a major buyer in UK pension fund fire sale](87cb4ae6-df3b-46ca-b57f-06855cffa9f0.md) · *markets*
+- [Joe Biden warns of ‘unprecedented’ threat to democracy ahead of midterms](d2bd9823-e6fb-40ef-aef9-ebbbeebc5e9e.md) · *ft*
 - [GSK: Zantac liabilities overshadow turnround efforts](d44bcbdb-8e2f-4e51-b90b-2dde0501655a.md) · *lex*
 - [Petrobras: fears of price fixing look overdone](134e9200-a838-485c-b6c4-8fd4866618ec.md) · *markets* (lex)
 - [Far-right leader Itamar Ben-Gvir emerges as Israel’s kingmaker](ac7ea287-ed8f-4bc4-bc33-c7df5e495764.md) · *ft*
 - [Rishi Sunak reverses Liz Truss’s promise to build northern rail scheme in full](fcc47f6a-337d-4788-ad5f-a5c54599a12c.md) · *ft*
 - [Why are Britain’s over-50s really leaving the labour market?](125df3f1-b0c0-4a5b-bf96-9bca0fc06404.md) · *ft*
+- [FirstFT: Markets struggle to interpret Powell’s message](73eff90a-df27-4f76-9aff-c1ad132d73ea.md) · *martin-wolf*
 - [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](02b2673c-62bb-4eeb-856d-9e3e3f34b299.md) · *ft*
+- [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](12b41e69-fb77-4015-87dc-ab6ca101576f.md) · *ft*
 - [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](14ad4854-1a46-4603-a45b-7fb35072087a.md) · *ft*
+- [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](1c5feb49-d04c-4021-ba91-300ed4f2c1c8.md) · *ft*
 - [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](3de98260-aebb-414f-9bb2-4d34aed801b3.md) · *ft*
 - [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](407d1cda-e71f-4638-9c94-3e2d63abe824.md) · *ft*
 - [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](43237d7b-b5eb-45b6-8fad-d6e9c4ed4f4f.md) · *ft*
+- [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](4a51e482-7260-4bbb-9e93-5ff79511c72d.md) · *ft*
+- [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](4a8035fc-6531-4285-90c3-29920145b6f8.md) · *ft*
 - [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](54a6a72f-0b5c-43eb-9899-b5491ec7f2e2.md) · *ft*
+- [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](613d1e40-9351-4bf6-8445-17b4af4e0c0c.md) · *ft*
+- [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](62f6aa8b-b8fe-4e5a-b5ae-0ddb30615e62.md) · *ft*
+- [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](64773ed1-17d5-4f26-bd8e-4e51842cbc32.md) · *ft*
+- [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](68f20c12-2809-464f-b8eb-252aa9e5374c.md) · *ft*
 - [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](729db72b-e68d-43c2-a230-cd57bb708e16.md) · *ft*
+- [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](7c97d8a8-b66f-48cc-b4d8-af69d513b925.md) · *ft*
+- [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](923771e5-9ecd-4271-91c1-1d9b99e7e3af.md) · *ft*
+- [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](a4367ae2-64cf-498b-ba9d-dd36e6a77d6a.md) · *ft*
+- [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](c38c4cf2-a1a0-4dae-aade-42e1843ecfb6.md) · *ft*
+- [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](d7c6ba11-1dd4-4136-809f-42f129051e0f.md) · *ft*
+- [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](db9f1b25-f23b-4c3b-8cb7-929cbdba0252.md) · *ft*
+- [Japan’s cross-border ecommerce booms on cheaper yen](51fd6ef6-f558-4bdb-9119-94cb828f4e36.md) · *markets*
 - [TotalEnergies challenged on carbon emissions reporting](8abd9680-b837-408a-a566-d2a2fe13378e.md) · *markets*

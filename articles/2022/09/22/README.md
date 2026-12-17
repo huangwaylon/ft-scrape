@@ -1,9 +1,10 @@
 # 2022-09-22
 
-132 articles · [September 2022](../README.md)
+147 articles · [September 2022](../README.md)
 
 - [Putin mobilises troops in Ukraine](4c1499b4-83c2-4ae6-ae0e-8e655fa709c4.md) · *ft*
 - [Britain’s ‘Big Four’ supermarkets have an Aldi problem](c2bb1e80-8eba-44f4-83a8-e6adae5ded87.md) · *ft*
+- [Keir Starmer under pressure from within Labour party to back UK electoral reform](538f9b25-0a2b-4e0f-a462-58949b19c1ab.md) · *ft*
 - [Stocks and bond prices slip as more central banks raise rates](925100e0-e9e0-45f3-8ad8-1648541c59bf.md) · *markets* (equities)
 - [Arch Hades, the $525,000 poem and the new meta verse](89412834-e421-4cf7-bcce-741d51247bc0.md) · *ft*
 - [What next for Global Britain?](341744ac-7db3-4bb5-a261-8400db3151b1.md) · *ft*
@@ -17,6 +18,7 @@
 - [What an Italy led by the far-right might mean for Europe](649d7326-8013-412d-84f3-97fc3a5069e3.md) · *ft*
 - [What next for Global Britain?](ac068761-624d-4508-a1b8-739516111dfe.md) · *ft*
 - [Handbagged — comedy about the Queen and Thatcher has new layer of poignancy](c89a661e-de25-4cb8-9ea4-59f9d72dc2f0.md) · *ft*
+- [Fed signals more economic pain to come](0cd4cb0c-94cd-4638-85a9-9d99142adcc8.md) · *ft*
 - [‘There’s not much hope’: Irish youth look overseas as cost of living bites](150d6e2b-658d-4cf7-8dbe-7d9726855db0.md) · *ft*
 - [Investors demand overhaul of ‘outdated’ US accounting rules](dc3af8f6-de8b-46aa-b86e-a3205d26e0cb.md) · *markets*
 - [Jay Powell warns of interest rates pain as US recession risks rise](58ba1378-bbab-456a-a8bc-62e319bc91ea.md) · *markets*
@@ -25,8 +27,10 @@
 - [Don’t believe the ‘maximalists’: bitcoin can’t be separated from crypto](8143dd85-ed05-4219-916e-922b802fe936.md) · *markets*
 - [Cathie Wood hands over portfolio manager role on two ETFs at Ark](95d2e64c-88c1-4d0f-abea-1a8eff5dd122.md) · *markets*
 - [‘Private equity is a megatrend. I don’t know if you know that’](0fc6c8bd-3832-4244-81c9-92dd2ba699b3.md) · *markets*
+- [SoftBank to meet Samsung to explore Arm ‘strategic alliance’](3b8b11b1-80f3-4c4e-9bb2-19e7d308de2c.md) · *markets* (technology)
 - [Singapore’s GIC to take majority stake in luxury Sani/Ikos resorts](4445690b-a215-4fcd-a69e-c5ae05884db6.md) · *ft*
 - [Why Italy needs a safe pair of hands at the finance ministry](21d91356-ac44-48e5-a3f9-a1e0baf50f75.md) · *martin-wolf*
+- [Japan intervenes to prop up yen for first time since 1998](3e039392-a302-440d-9ad6-47ddecd44567.md) · *markets*
 - [From Fed pivot to Fed pause](9e1e0b51-3a23-4225-bf85-09240632322e.md) · *unhedged* (markets)
 - [Further reading](daa1ba73-095f-4fff-84d0-412a1911f259.md) · *alphaville*
 - [Big tech groups face probe by UK regulator over cloud services](1b1ffe92-17f6-4a95-8fca-8f3547f7361e.md) · *technology*
@@ -35,6 +39,7 @@
 - [Billionaires prepare for new battle over French broadcaster M6](2faae647-bee7-42d6-856b-4a414f0b06df.md) · *ft*
 - [Pol Pot’s prime minister loses appeal against genocide conviction](7ff8b557-9d11-4e16-b4fb-b42b614ef350.md) · *ft*
 - [Huawei’s next move and China’s chip worker conundrum](ba544523-0a45-459c-8171-61ca6158d1ed.md) · *technology*
+- [Christie’s gets Gauguin and Joan Mitchell in $50mn collection](6e6d7c5e-3fce-413b-95bb-b64616177319.md) · *ft*
 - [How I learnt to stop worrying about public debt and inflation](b4b1860e-ac02-4b9e-8770-ed9111208cfd.md) · *martin-wolf*
 - [Bone up! How the corset became a symbol of emancipation](7c5bbc7e-f411-4eaf-8dcb-95b22cc6aadc.md) · *ft*
 - [An Intimate History of Evolution — the Huxleys on humans](a0d25d78-4c57-44b4-8fc1-478af721a076.md) · *ft*
@@ -54,6 +59,7 @@
 - [Paris Opera Ballet’s Cri de cœur — a three-hour collage of nervous breakdowns](ff42a55e-5b29-4678-935b-c3c5041edebc.md) · *ft*
 - [Marilyn Monroe is portrayed as a victim and nothing more in Blonde](db28e3b4-5054-45f2-9194-9fb1dc5f261d.md) · *ft*
 - [Liz Truss’s growth ambitions have little credibility on trade](a04878f3-b0e9-4364-8a73-2a6cebaffe08.md) · *ft*
+- [The five things the tech bubble got right](4df65b03-818d-40ed-ae6b-9f0ec1ed2fac.md) · *markets* (technology)
 - [Trickle-down economics is no substitute for a growth plan](ba2d3517-495c-492c-84a6-adf890a208e6.md) · *ft*
 - [FTX was in talks with FCA about crypto licence before watchdog’s warning](0dc080de-dc3a-4fad-8eed-c164da7759e3.md) · *markets*
 - [Less Is Lost by Andrew Sean Greer — on the rocky road again](ec2a3adb-4548-441a-8e10-e96472a72551.md) · *ft*
@@ -61,12 +67,15 @@
 - [Business book of the year 2022 — the shortlist](945f4f57-90b0-4af0-a42a-86d55bbcbb75.md) · *technology*
 - [Naked Wines: drink sales exposed to downturn notes](663bbd74-41af-4186-be9f-37bbb2ff755a.md) · *lex*
 - [China copper: bullish bets unravel as global growth slows](655bc7a8-1150-4670-84ed-e456f9259ad8.md) · *markets* (lex)
+- [Turkey’s central bank cuts rates despite rampant inflation](21546448-9081-44b5-a5fd-e158bd58af5e.md) · *markets*
 - [Ukrainians celebrate prisoner swap as Russian nationalists fume](1f4a2628-6466-44bf-b251-b8434515edb8.md) · *ft*
 - [Twelve die as Iran cracks down on protests triggered by woman’s death](448dbe98-0002-488f-9480-612ac3e2edc0.md) · *ft*
+- [Pinterest admits site was not safe before death of British teen Molly Russell](42ea96fe-0d0f-40ab-8c46-6cf1007b7ad4.md) · *technology*
 - [London’s transport chief quits after just two years](9bf146d7-4f8a-4fc2-a072-11efd2572a75.md) · *ft*
 - [Sidney — documentary about Poitier is a gleaming salute to a game-changer](db374245-b9cb-44a7-870a-6dc9a1db3651.md) · *ft*
 - [After Yang film review — minor-key sci-fi brings AI and race relations down to human scale](04815eef-174b-49a6-b2d2-d5f17a7a544d.md) · *ft*
 - [How to deal with the problem of ‘submerging markets’](a9825d3c-2d91-46b3-b9b3-49132eaa1dcd.md) · *ft*
+- [FirstFT quiz: the week in news](65b50e81-b33d-4bc6-8103-1c3469e1f73d.md) · *ft*
 - [Europe’s dark, expensive winter](b528e56c-d6ee-4152-a42e-442e68334e8d.md) · *alphaville*
 - [Where to get the best interval drinks](2352d33d-3364-466c-b6e5-e798129e19f8.md) · *ft*
 - [The Story of Art Without Men — a plea for overlooked female artists](de645352-6000-441d-aefc-e86c18670c16.md) · *ft*
@@ -84,9 +93,12 @@
 - [Jupiter in talks to sell stake in digital bank Starling](a77eeefe-1147-411d-bf89-c563c54afb77.md) · *markets*
 - [Fed tightening: debt investors bet on high yields and a soft landing](d96625ae-9e04-4026-a06f-a8abd8064502.md) · *markets* (lex)
 - [Japan intervenes to shore up yen as ‘reverse currency wars’ deepen](83083604-fcbb-4457-b58d-6bac7796fb09.md) · *markets*
+- [Fears raised over UK plans to review ‘retained’ EU law](2d59739d-9e17-4c92-98ee-85eab12c00a4.md) · *ft*
+- [Adobe’s big bet on the future with Figma acquisition](1c655bf0-916e-4c05-a58c-f8ba19fa9892.md) · *technology*
 - [EU casts doubt on ability to intervene in energy derivatives markets](49f590c8-99cd-4e7e-a28f-960db66e31c2.md) · *markets*
 - [Bank of England prepares for tug of war with Treasury](5ab5ce30-94ef-493f-a606-0834d96394f4.md) · *ft*
 - [Made.com to shed more than a third of its workforce](938742b7-52e0-4c5b-a243-2f54b69712cd.md) · *markets*
+- [Italy’s right puts on united front in final days of election campaign](3754336b-1a95-4c05-af88-588f25406f36.md) · *ft*
 - [Energy crunch threatens to shatter European unity, warns IEA boss](751bb231-2dd1-4c33-85ec-9465f3ce85fe.md) · *markets*
 - [Kwasi Kwarteng to unveil his plan to kick-start UK economic growth](ff7ec897-0eb2-43d3-aafd-bebab0f2a612.md) · *ft*
 - [FirstFT: US senators increase pressure on Apple](1c2d75ec-65a0-464c-9cd5-b34926e8f6e5.md) · *ft*
@@ -104,12 +116,15 @@
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](3b0e6fd8-a723-419e-bf1f-96eb13e2eaa4.md) · *ft*
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](3d340af8-32df-47d5-ad84-66cfec3f7c77.md) · *ft*
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](41897ea0-cf17-4f80-8f0c-a96cd4e3c054.md) · *ft*
+- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](44e89834-f316-45e0-a7fd-368f2afa9440.md) · *ft*
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](49e91b0b-f798-46e2-9594-d3405a1de03c.md) · *ft*
+- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](5cd01b3e-80c9-4f94-8b24-67fe00c19936.md) · *ft*
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](6c192bfa-bf47-42c2-a3bc-0ec4e1cad030.md) · *ft*
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](6dd2d55c-4847-47da-8401-d9dbc4b03516.md) · *ft*
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](7983af2c-1191-494b-9dc4-889e8e481422.md) · *ft*
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](85b59031-ffe8-4508-b36f-caaef6f926ba.md) · *ft*
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](8e54a218-2956-4ca0-9856-14d73f30985e.md) · *ft*
+- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](95e86292-ea99-416b-a4f6-7b1875978672.md) · *ft*
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](99c6e409-1693-4e0d-8ff2-5fe3624fa45a.md) · *ft*
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](a3589105-1f2a-4a3a-b4ed-3fd02c88ce2a.md) · *ft*
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](ae5eff09-9ca2-44b8-864a-3190b4fe737b.md) · *ft*

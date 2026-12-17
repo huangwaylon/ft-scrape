@@ -1,22 +1,95 @@
 # 2022-10-31
 
-25 articles · [October 2022](../README.md)
+108 articles · [October 2022](../README.md)
 
+- [Letter: Turkey trumpets case for Ukraine diplomacy](a09544e8-8daa-4fa4-82e8-0f62e754033c.md) · *ft*
+- [Letter: Investment funds should do what it says on the tin](3488aa53-5c17-4ec0-a63b-7834a58c50ec.md) · *ft*
+- [India’s ban on Chinese video games proves to be a double-edged sword](0de5258a-c54e-4e75-97cb-013f5fa22bdd.md) · *technology*
+- [Indonesia considers Opec-style cartel for battery metals](0990f663-19ae-4744-828f-1bd659697468.md) · *markets*
+- [Letter: Productivity gap is harder to spot among laptop class](48f185c8-37c6-42df-a3c5-10ce8033f8f6.md) · *ft*
 - [Letter: Why higher tax on rich red wines goes down well](265b5b2e-240b-4b8c-a738-7c37d2478b53.md) · *ft*
+- [Drug prices rise in Afghanistan after Taliban outlaws trade](607df153-3a36-4abf-9932-9fee72f8f567.md) · *ft*
+- [Letter: The new ‘UK’ car sticker and Britain’s global role](b0e97145-5eed-4143-b3f7-732e8c7fb78e.md) · *ft*
+- [Brazil’s deep divisions and strained finances pose immense challenges for Lula](571b7861-c0a9-446f-a5da-651c79090ffe.md) · *ft*
 - [Letter: It’s the other uses for the Aga that are overlooked](4263cecc-38ea-43b4-8d5c-e0e9ac7f39c8.md) · *ft*
+- [Letter: The west must heed DRC calls for financial support](cac041e9-b1a0-4265-945f-39482ad953b1.md) · *ft*
+- [Letter: Europe’s equilibrium is upset by Brexit too](edcfb1eb-aa25-4cd7-87ca-2168925959d0.md) · *ft*
+- [UK rail companies and unions to hold talks to prevent more strikes](458283d7-0961-4e26-99eb-20a9dd0026eb.md) · *ft*
+- [Investors urge US Treasury to boost bond market liquidity with buyback scheme](3218c8b4-76bc-4690-9a17-1cfa52eeb0ac.md) · *markets*
+- [Meta shareholders vent anger at Zuckerberg’s spending binge](0f4c676c-56a6-4b5e-850f-ddb78f9feb40.md) · *technology*
+- [It’s time to plan for the metaverse. No, we don’t know what that means either](41c59dc9-6185-4142-95b6-8aba8d2d84b3.md) · *technology*
 - [Four things to watch at the Bank of England’s rate-setting meeting](73290a78-cf71-4ce6-aafc-64853d2dd7d6.md) · *ft*
+- [Biotech begins human trials with drug discovered using AI](0006ae3f-7064-4aa6-98cd-8912f544acc5.md) · *technology*
+- [Tesla held discussions over taking stake in Glencore](9b5b29a3-f2c9-4386-a01a-797aecce9631.md) · *markets*
 - [Pressure builds for the return of cultural jewellery](db62e07e-3c42-42dd-9e86-e65d26d16178.md) · *ft*
 - [Lula makes a comeback, Russia ends Ukraine grain deal](0f3f1d74-30a6-490a-81a8-b5ae9356951b.md) · *technology*
+- [London’s most exciting chef’s table restaurants](93981c86-e8da-4d87-906a-bfe0df416439.md) · *ft*
 - [Lula makes a comeback, Russia ends Ukraine grain deal](37e82d30-3d20-4dd9-aeef-fa3330d48bc6.md) · *ft*
+- [Heinrich Schliemann: adventurer, thief — hero?](9e9ad65d-644f-4234-920f-8bdd11040ec5.md) · *ft*
+- [The rise of the social wellness club](3803a309-765f-4b66-8469-0bb95ff18ca4.md) · *ft*
+- [The White Lotus returns for a second season of luxury hotel-based lust and mystery](19a2744d-cf16-4619-bdf2-6462459161c0.md) · *ft*
+- [UK has fallen behind in hydrogen power race, says Johnson Matthey chief](7d7420bc-079e-4730-b849-5a18ccd7258f.md) · *ft*
+- [Asset managers pay vastly unequal fees for using indices](7e6cf39f-d428-4894-b89a-67bda13966c8.md) · *markets*
+- [My war on drafts](9132be5a-8723-4d3b-92e8-aabf685ee5eb.md) · *ft*
+- [We must prepare for the reality of the Chip Wars](ef90d296-627d-4ff9-9983-ff537bdb078b.md) · *technology*
+- [Military briefing: Russia and Ukraine prepare for rigours of winter war](14ea4d75-b273-4a89-8a3f-c7708881673b.md) · *ft*
+- [The Horror Show! at Somerset House holds a haunted mirror up to British life](2866eaa0-8c2a-4958-8d66-a659dce68915.md) · *ft*
+- [Bank of Japan’s inevitable pivot looms as a risk for markets](7dc54c2c-898e-4c96-b312-dad57e250a61.md) · *markets*
+- [Slick lawyers test the limits in distressed debt machinations](c793931d-7780-412b-9619-1bab24f87e7b.md) · *ft*
+- [FT readers — what is your favourite book of 2022?](debabb9f-8eae-48cb-b27c-82f5b63c316b.md) · *ft*
+- [Fresh chills — the best new horror fiction](6076b87e-23a5-4a81-80c7-a43cdd59ff18.md) · *ft*
+- [How to be bullish](5d4be270-7bb4-44b5-beb2-2cca7cf1f4c3.md) · *unhedged* (markets, equities)
+- [Lessons in market panics from Xi Lizping](1ea9722a-9706-4c95-b445-e2b3e471c0dc.md) · *alphaville*
+- [US to deploy B-52 bombers to Australia as tensions with China mount](7bac7178-e89d-41b6-81d9-237a84952536.md) · *ft*
+- [More than 130 dead after bridge collapses in Narendra Modi’s home state](8abc2fde-2491-4eb4-8aa0-a912d9df9eb9.md) · *ft*
+- [Hong Kong to explore legalising retail crypto trades](86ac5369-f78e-4fe6-8757-650fb4350fd2.md) · *markets*
+- [Further reading](630121a0-f0f3-4030-b1a4-6df68790a311.md) · *alphaville* (gillian-tett)
+- [Republicans fire up base with tough stance on immigration](cc81ef8b-98ce-4fb3-8bac-ce2dfaf4c309.md) · *ft*
+- [US stocks end month with gains as traders await Fed meeting](af7de03e-8c68-41f5-ad79-1b82f4808482.md) · *markets* (equities)
+- [Sunak’s COP27 wavering tells us a lot about his instincts](369dfc4a-ca7b-4bf8-b4e4-d546e1372a33.md) · *ft*
+- [iPhone assembler Foxconn shifts production from China Covid-hit plant](26dbb37d-ad33-4691-a437-caeba7b2a5c9.md) · *technology*
+- [Britishvolt on brink after government rejects rescue plea](adf3ee60-4734-4e0c-b27b-55842136d3f7.md) · *ft*
+- [Where do you go for the perfect cheese toastie?](6f373934-6fe9-4f55-9aa1-7a67cd4db451.md) · *ft*
+- [Can Elon Musk muzzle tech ESG?](5ba1c7fa-f24c-4db3-aee4-362e76a1847d.md) · *markets* (gillian-tett, technology)
+- [China’s economic game of dominoes](84836908-8614-49f8-8293-f5e342efb8be.md) · *markets*
+- [Task to build new EU gas benchmark will be ‘demanding’, admits regulator](bad64ee2-cd03-416f-b01d-f35dc39e67ae.md) · *markets*
 - [UK mortgage approvals and consumer lending fall as rising prices bite](573e07c5-8fce-4788-a956-2f489e2877be.md) · *ft*
+- [Musk orders Twitter staff to work day and night on ‘blue tick’ charge](ad4efd13-3e9e-4e76-968e-6d27b2c9346a.md) · *technology*
+- [Suella Braverman fights for her political life](f35f74c9-f020-4b7c-8641-9c62e27de82a.md) · *ft*
 - [Japan spent $43bn in October to defend the yen](e989cd3b-ebda-49dc-ad59-30f1532af531.md) · *markets*
+- [UK calls off probe into Czech billionaire’s plan to raise stake in Royal Mail](8e3d8b88-274b-4fe8-97d5-a6e93e94c292.md) · *ft*
+- [There’s one inflation gauge that bucks the trend](87cecb4b-bd7d-4aa5-b8ea-f509eb2a7031.md) · *ft*
 - [Pakistan’s deeply funky bonds](50869675-4e5a-4633-8b9a-512fffbf489b.md) · *alphaville* (markets)
 - [Lebanese president steps down with no replacement in sight](44807e34-eb66-4a11-a794-56f4a7d177d6.md) · *ft*
+- [Orchestre symphonique de Montréal shows renewed purpose at the Royal Festival Hall](9b5db168-be0c-4769-980e-8d5c022c4822.md) · *ft*
+- [Family dance diversions include Alice’s adventures and a flatulent horse](75f93292-47f6-4827-a150-365a7d5c4dd0.md) · *ft*
+- [Tesla/Glencore/Indonesia: scramble for battery metals will intensify](b2df1bf0-9a72-454f-9d76-9069d53d57cb.md) · *markets* (lex)
+- [The real horror in ‘The Watcher’? The overheated property market](269f61c4-a46c-4017-b561-96742f803177.md) · *ft*
+- [Is the Bank of England heading for a bananas split?](bd41445c-d04b-4320-b7cb-44a21b1912af.md) · *alphaville*
+- [UK Covid inquiry to scrutinise Boris Johnson’s WhatsApp messages](96c5edee-d566-4f9e-858e-0d0ad5f133cc.md) · *ft*
+- [Wheat prices: Black Sea export threat is just one constraint among many](ca11b629-96de-4f41-9d73-63ddc67ee61a.md) · *markets* (lex)
+- [Why we’ll always love a Preppy](d6838ac9-0626-41e3-bddc-dde6a6f00b1c.md) · *ft*
+- [Brazil: foreign investors find Lula easier to love than locals](6daad790-165a-498a-8287-8a41a1a265fd.md) · *lex*
+- [Trump Organization accused of ‘greed and cheating’ at start of tax trial](f4ff9338-52a5-4ea7-9a69-b2c682dbf4de.md) · *ft*
+- [Swiss veto of weapons re-exports to Ukraine angers Germany](56ce4bea-df7a-4c92-8728-f4f7faa275ac.md) · *ft*
+- [Apple/China: intricate supply chain makes hanging up hard to do](0e8e2356-c54f-4e60-99e6-83d33db8484d.md) · *lex* (technology)
+- [‘Ray of hope’ shatters as Ukraine grain deal collapses](5037a123-5895-4cee-83e0-731caf2de204.md) · *ft*
+- [Brazilian truckers protest Lula’s victory as Bolsonaro remains silent](deec1d37-38ce-40b8-820b-11a4a072ddb1.md) · *ft*
+- [Lula should use his victory to revive Brazil’s economy](6f00b16a-78db-45ac-8e18-ae711b1009f8.md) · *ft-view*
+- [Monte dei Paschi cash call 93% covered but shareholders shy away](924b8892-cd95-46f0-97c0-8468ee6e9660.md) · *markets* (equities)
+- [Rishi Sunak signs off on across-the-board tax rises to plug £50bn hole](525afdfa-b549-4009-84b8-d40528d21754.md) · *ft*
+- [The four routes to easing Northern Ireland’s political impasse](8abfe3f2-d07c-41d2-9077-dbc4c951f210.md) · *ft*
 - [Prosecutors charge accused assailant of Nancy Pelosi’s husband](5db63be0-3bdc-46c5-86df-dfbaa854d103.md) · *ft*
 - [Former Deutsche Bank trader seeks to overturn ‘spoofing’ conviction](e4b44c3c-2f7e-4f1c-bef0-07f75e908b99.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](02c1cf92-2456-47db-a870-7d4ae0d0d80c.md) · *ft*
+- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](103f16bf-8da3-4cd3-90dc-1ebc2588642f.md) · *ft*
+- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](239d5fa3-c83a-4f05-b6dd-0d70d491731b.md) · *ft*
+- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](30d8581c-82a9-4f7a-9bc8-da038e19de14.md) · *ft*
+- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](3d1bbc96-1354-439c-b636-0aa7b676c694.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](43e942db-4f9b-4465-a997-ad65153c4241.md) · *ft*
+- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](4829a4c8-51df-400a-94f5-928ac677c647.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](4dd732c4-73a6-42e5-8466-e58a56b8bb59.md) · *ft*
+- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](5048f94e-f248-4ff2-a80e-06eeaf20219e.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](5738c14c-4f9a-4b4b-b680-03df79abe47f.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](7576e7f3-b3cb-45bb-a35f-7c45b452c319.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](7da5c4aa-0e59-4678-9894-15383f16f70d.md) · *ft*
@@ -24,6 +97,16 @@
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](9a1ea8ee-2759-480e-9898-a453ad754f0e.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](a3a7fa89-154a-499a-a1ce-f444c281935c.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](a400be96-d2b3-4e52-b344-f018d28ada46.md) · *ft*
+- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](a53cea9b-4820-4534-824f-374ccc85dfc9.md) · *ft*
+- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](ade31025-c16c-4fb6-a0e6-76ba9d902a8d.md) · *ft*
+- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](b292a386-0bd9-4d5e-be2b-2a91bd241060.md) · *ft*
+- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](d2014b0b-9bad-48c9-8620-ccd2ec0c3fea.md) · *ft*
+- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](d73a119a-d3e8-4d87-85af-625de00ef16e.md) · *ft*
+- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](db5fd9f9-b2d6-4945-adfe-e40796669286.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](e245f156-941a-4e03-8b68-8e148b2e7ffc.md) · *ft*
+- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](e340711a-1323-406b-9e1a-b998ef4e8071.md) · *ft*
+- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](e8235fdb-9190-4a19-a5b7-3676108cf836.md) · *ft*
+- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](f6adac88-dbba-482d-b67c-ca05bc677b83.md) · *ft*
 - [Xi’s clean sweep: China marks new era with loyalist line-up](758019bb-418d-4c89-95f6-0c4dfea70281.md) · *ft*
 - [Jack Dorsey rolls his stake into Elon Musk-owned Twitter](f65414c4-f3e4-4bff-9af0-4960f922ce1d.md) · *technology*
+- [UK lags behind comparable countries in cancer survival rates, study finds](e5999ea6-fa60-4b0c-993b-4e88033ba6ea.md) · *ft*

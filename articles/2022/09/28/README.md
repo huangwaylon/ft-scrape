@@ -1,6 +1,6 @@
 # 2022-09-28
 
-126 articles · [September 2022](../README.md)
+148 articles · [September 2022](../README.md)
 
 - [Letter: Galbraith’s trickle-down economics is not so polite](6bf7552f-849a-4837-9a67-e63293418e82.md) · *ft*
 - [Letter: The rejoin rejoinder](d585231f-7c5f-4b0c-8dc8-86b95e9a1dae.md) · *ft*
@@ -10,6 +10,7 @@
 - [Letter: Kwarteng’s mini-Budget echoes ‘1066 and All That’](938fdc38-f3f6-446b-bad1-deb45f883e06.md) · *ft*
 - [Letter: Budgetary aid is what Ukraine needs, not an IMF programme](604238bc-fcf7-4fd6-85d0-dee50d1829f3.md) · *gillian-tett*
 - [‘It cannot be the madness that it is today’: what’s next for Petrobras?](d379f8be-e61e-4e39-986c-f8d3bdbf8e75.md) · *markets*
+- [Where this UK mortgage meltdown will really bite](1795e739-6e11-43cd-bf92-d7d2ad0324b2.md) · *markets*
 - [Wanted: fast-growth companies seek willingness to handle legal risk](f03d9989-5528-45f2-848a-fdc057ef0c15.md) · *markets*
 - [How general counsel became the corporate ‘voice of conscience’](f510f38e-80b8-4f32-8c4f-a4c78c88e17d.md) · *markets*
 - [‘It’s a Pruesplosion’ – inside the Bake Off star’s technicolour home](3186ea7a-b187-4198-a851-b6b7eb8f2b2a.md) · *ft*
@@ -22,6 +23,7 @@
 - [Slovakia energy crisis could ‘kill our economy’, premier warns](9a94385a-e007-47dd-a238-7add9f7331c7.md) · *ft*
 - [Cracks in the US labour market are starting to appear](133b7e8b-3c43-48b6-9bb1-ef8a6a3cd44a.md) · *markets*
 - [Iran’s morality police disappear from streets after dozens killed in protests](26fc5c57-dc8f-4af5-b465-f14ae46ea65b.md) · *ft*
+- [US presses EU to speed up financial aid to Ukraine](1aa35421-35c3-4183-93ea-95c3007a4f3d.md) · *ft*
 - [UN elections set to influence how nations shape the internet](f06d4dbe-a739-4dee-bccd-3b091788f112.md) · *technology*
 - [Who will pay for the next Covid vaccines?](98283b03-bf37-4ca3-8111-747cd0998c2b.md) · *ft*
 - [Why the value of my second-hand Toyota has risen tenfold in Japan](7e72e1cf-6679-44b3-824d-98d3faddc5fd.md) · *technology*
@@ -29,9 +31,11 @@
 - [From Richard Nixon to Kurt Cobain, operas about real people are thriving](9baed7b2-7df5-41fc-86ba-0480fd5ff7e1.md) · *ft*
 - [This England, Sky Atlantic review — Boris Johnson pandemic drama is both premature and dated](8a432a17-6ced-403a-8fa1-aac30de132cb.md) · *ft*
 - [Central banks have prepared a recipe for monetary overkill and liquidity crises](5af5a3fb-dcaa-411d-bcdd-75af0a99fe99.md) · *ft*
+- [UK online safety bill threatens security, WhatsApp chief warns](e9473a4a-c18e-4e70-bf8e-677a1ffe7363.md) · *technology*
 - [Why crafting an EU gas price cap is taking so long](9b03f21a-00e2-490d-8a44-c315e5cf7972.md) · *martin-wolf* (technology)
 - [JPMorgan’s digital bank Chase UK hits 1mn customers](6d200c90-6027-454e-b240-c4f09951105f.md) · *markets*
 - [Are we nearly there yet, Jerome?](d42dbbf1-db92-4eb3-8ca5-f3f0351a6539.md) · *unhedged* (markets)
+- [Further reading](ec3aa595-a66b-4250-9153-d4c00940a5db.md) · *alphaville*
 - [Dun dun . . . dun dun . . . dun dun dun dunnnnnnnnnnnnn!](65713f3f-394c-4b31-bafe-043dec3dc04d.md) · *alphaville* (markets)
 - [Boohoo warns sales and profits to fall short of forecast](88d4869e-c158-4c7e-9e6b-a67120564264.md) · *ft*
 - [Young flee Russia as Putin orders conscription](e0bcdde9-0866-4084-81d0-592390385b56.md) · *ft*
@@ -39,6 +43,7 @@
 - [Lego expects to take market share in economic slowdown](eb479a61-9ed4-483a-a8e5-84ea01500b32.md) · *ft*
 - [Relief rally in UK, US markets after Bank of England ‘reassurance’](54503ef5-ec49-4bdb-b362-96ad07ea38a2.md) · *markets* (equities)
 - [UK active funds that are holding their own against passives](268f5099-8c08-4595-8ddc-a92b36689d00.md) · *markets* (equities)
+- [Renminbi falls to lowest level since 2008 as dollar strengthens](4e16a0f4-a76a-4bcf-b74c-5a0eb7ba8ff5.md) · *markets*
 - [India bans leading Muslim group over terrorism accusations](89741d9d-5fb2-4138-a941-599d820b6788.md) · *ft*
 - [Shrinking the state works in theory, but not in practice](084ef3ee-e5f7-4647-93f4-dc751fe114fd.md) · *ft*
 - [Shell acquires Nigerian renewables group in first African power deal](c692ce6e-c09a-49e7-96ea-603f5e31ae20.md) · *markets*
@@ -46,6 +51,7 @@
 - [Sabotage of gas pipelines a wake-up call for Europe, officials warn](ad885fea-035f-4b93-98e7-c75da2c308f8.md) · *markets*
 - [An amphibious boat worthy of 007](0e838331-6ad0-47cb-adf2-1915bf354690.md) · *ft*
 - [IPO chart fest](8f9f7343-b271-45ac-97c7-c8975a328ce5.md) · *alphaville* (markets, equities)
+- [Wall Street texts: Culture of compliance remains work in progress](d0f523da-abf6-4847-90a0-4cf6cb92a1d4.md) · *markets* (lex)
 - [Bank of England to buy bonds again (temporarily, natch)](06aafcc6-9fed-42c4-ab33-f308d385167d.md) · *alphaville* (markets)
 - [Turkish state banks halt use of Russian payment system](1d93ef8a-31eb-499d-b671-237f664a3a3d.md) · *ft*
 - [Bank of England launches £65bn move to calm markets](756e81d1-b2a6-4580-9054-206386353c4e.md) · *markets*
@@ -63,17 +69,23 @@
 - [ECB officials back another big rate increase to tame inflation](480fd251-32c0-42c6-aa14-314a94d2cc16.md) · *ft*
 - [China refiners: should fear surging electric car sales](c384fa3e-6230-4d29-b1bc-130a2409f80e.md) · *markets* (lex)
 - [Western liberalism is still skating on thin ice](48f68ed5-317a-4c65-8927-b31e9918f0cd.md) · *ft*
+- [Brexit ideology lies behind the UK’s market rout](e6884fa0-5897-44e7-a990-354ac743571a.md) · *ft*
+- [UK damage just starting if market disorder is allowed to persist](0f286249-299d-4ec4-8a2a-15b1ae0ba97f.md) · *markets*
 - [Tory MPs question Kwasi Kwarteng’s future as market turmoil continues](a46e53bb-e23d-4450-a70e-05f71d2e57ef.md) · *ft*
 - [The Italian populists won’t be mindlessly destructive on trade](c3994cad-b78f-40e6-bad0-a8f76b91dbc7.md) · *ft*
+- [Floating LNG: quicker imports, less stranded assets](ee66eafa-6310-4ceb-b4d9-61f49cb8ed42.md) · *lex*
 - [The west must help Ukraine win the information war as well](46da1944-4ba3-48cf-83c0-ecdee557076e.md) · *ft*
 - [Fed official backs fourth straight 0.75-point rate rise in November](442c71f5-522a-4f8d-b8ce-4ca76f79245d.md) · *ft*
 - [Mobilisation explodes the myth of Putin’s united Russia](1c435e41-5f54-40f3-9dda-d24164def2cf.md) · *gillian-tett*
 - [I Walk Between the Raindrops by TC Boyle — stories that turn like a tornado](548c9989-817e-4724-9aa8-b3eb92a4f00d.md) · *ft*
+- [Once Upon a Tome by Oliver Darkshire — in search of literary gold dust](4a7eeb80-946f-44a4-9793-2e0490e419bf.md) · *ft*
+- [UK pensions: liability-driven investment is backfiring](1d7f1cbb-de52-4d83-8f07-8623baf75d7d.md) · *markets* (lex)
 - [Not now, renminbi!](f1d1d18c-4da7-4a6d-887a-2afa75a04136.md) · *alphaville* (markets)
 - [Morrisons third-quarter profits fall by half as inflation hits](228627fa-d701-422d-9ec4-b0d79c5209a4.md) · *ft*
 - [Met’s Medea inspired by the spirit of Callas — review](c29b7c78-ad3e-4e15-be61-0b9c25db1a19.md) · *ft*
 - [EU to put price cap on Russian oil in new sanctions package](c4930d44-9db2-40ef-9800-e52a0112aceb.md) · *markets*
 - [Why Gee’s Bend quilters are headed to Marfa](c43dd4c8-f65e-4116-8465-a39f09e12809.md) · *ft*
+- [Saudi Arabia opens wealth fund’s books ahead of debut bond](16bab8f8-0311-4409-bed1-21ea46e0650b.md) · *markets*
 - [Pay transparency is shaking up hiring practices](3465bdb3-35d0-4e7c-a6e2-31832faf8dda.md) · *ft*
 - [Contract bridge: Imaginative lead sets up correct defence](937a03ea-79da-4860-a81b-93021d29c67e.md) · *ft*
 - [How Kwasi Kwarteng’s mini-Budget broke the UK bond market](4e6b89a3-a63e-49df-8a04-0488b69e84f5.md) · *markets*
@@ -89,15 +101,23 @@
 - [Lebanon in move to re-peg its currency for first time in 25 years](75d21ae6-f508-4af3-91a9-c6a783b83c02.md) · *markets*
 - [UK government ‘must do more’ to reassure markets, says CBI boss](0f787b52-861e-41c2-8e87-b816d5a00482.md) · *ft*
 - [‘Just a question of when’: Citadel’s Ken Griffin predicts US recession](276c1364-c312-4ad8-8b76-31f4d25dfa5f.md) · *ft*
+- [FirstFT: Citadel’s Ken Griffin predicts US recession](9e9bdc0e-a7fc-4ce4-96a6-240ee52ed6ae.md) · *ft*
 - [Apple: production deconstruction is less worrying than strong dollar](a37b46cd-d369-4318-9c49-0406dbf8da74.md) · *lex* (technology)
+- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](09b4c403-719c-45b8-8436-a62dc721ce4e.md) · *ft*
 - [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](16999b2f-4fd2-4a05-8662-2a3fc54633bc.md) · *ft*
 - [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](1c7c51c2-4157-4323-a9c0-7e7e56ecd69d.md) · *ft*
+- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](223470c0-ab68-448f-9370-a56d3c91045c.md) · *ft*
 - [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](332fd369-7ad0-4767-abb3-6a0ced4f7e0b.md) · *ft*
 - [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](33459ff5-8222-4eb6-aa3a-655460556b55.md) · *ft*
+- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](3a7b55a3-ddef-42e0-a30d-b123e30141dd.md) · *ft*
+- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](50b67b86-4e9a-44e9-a2bb-1606403b3015.md) · *ft*
 - [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](539cbbbc-3d6f-4190-9d2f-0a9c0425d966.md) · *ft*
 - [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](60c34f31-aff5-41c8-a5e2-32fe773cb084.md) · *ft*
 - [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](6258ccd4-5fdf-42e4-ab2d-f94d9f616740.md) · *ft*
+- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](63801a53-d019-49a4-8b6e-1127307d24c1.md) · *ft*
 - [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](6d13dd96-2c76-459c-b972-b7afb12129d1.md) · *ft*
+- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](6e80d4f7-995f-4e66-9523-d6a1f69206ef.md) · *ft*
+- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](7001d0a8-453b-403e-9548-af00d1c0476f.md) · *ft*
 - [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](734d1099-c25e-493b-8460-a192a84720e1.md) · *ft*
 - [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](7381658b-d8ff-4faa-9503-16963c1e7660.md) · *ft*
 - [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](7699ef38-6e36-4afd-b63a-c490f81636c8.md) · *ft*
@@ -121,7 +141,9 @@
 - [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](df970a77-4a42-4546-9a08-22ccee9cd68e.md) · *ft*
 - [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](e2dae622-4176-457f-bced-1a99b83143e2.md) · *ft*
 - [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](e72dea53-025e-4719-9b4d-87414379e5e4.md) · *ft*
+- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](ff6b31a8-d364-4b01-b3d5-1283aafa230e.md) · *ft*
 - [Letter: If Japan wants a stronger yen, it must change course](ae05144d-40a0-4878-b798-402a5ee4e022.md) · *ft*
+- [Letter: Stick with ‘strongman’ tag even for female politicians](e2da2807-8aa3-410d-a3c6-549f5a662a45.md) · *ft*
 - [Letter: This is an FT column Truss may have missed](27ac800c-8d3c-45ba-8da4-fcb903906c59.md) · *ft*
 - [FT Crossword: Number 17,212](6a7c6e44-df3a-4949-9b40-f4cdcc24b9c9.md) · *ft*
 - [Letter: History, as told, by vertically challenged men](4d4ae2ac-b84a-4808-979f-73cf09faa8cf.md) · *ft*

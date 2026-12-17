@@ -1,32 +1,52 @@
 # 2022-10-19
 
-72 articles · [October 2022](../README.md)
+131 articles · [October 2022](../README.md)
 
+- [Pakistan seeks billions in loans for ‘mega undertakings’ after floods](f6235051-c569-4039-aa0a-35b26ca8b673.md) · *ft*
 - [Latest chancellor, Jeremy Hunt, warns of eye-watering public spending cuts](f1d610e6-7c2c-4d9f-afb5-598b55060b99.md) · *ft*
 - [Jeremy Hunt reinforces return to ‘orthodoxy’ with Economic Advisory Council](b4814dac-3333-4b3f-9fb2-13c29bc9578f.md) · *ft*
+- [This is a terrible time to overhaul debt advice services](0a37e0d1-aace-4202-8274-0e140fefe722.md) · *markets*
+- [Asian art and luxury buying boom](987f5b86-3430-41ce-9dbc-da6c15b28c42.md) · *ft*
 - [The global guide to great vegan food](103e5818-366d-4643-8427-1ff47feae63f.md) · *ft*
 - [Private equity giant CVC bets on going public](ba657018-81d4-4927-af0a-8f24ce5370e1.md) · *markets*
 - [Synthetic ESG funds found to hold polluting collateral](9ee636de-3398-4dcf-ba0e-8ccf4bcb4077.md) · *markets*
+- [Letter: Why biodiversity best practice is not enough](8400937e-10e7-45d5-b436-dd045aadb6b5.md) · *ft*
+- [Food tech: satisfying investors’ appetite for growth?](7a9e64ca-7658-4aca-8f76-10f4bc4cd806.md) · *ft*
+- [FT business books: what to read this month](c8da8cda-bdb9-495c-9f6d-adb4ce39ed00.md) · *ft*
 - [Will the energy crisis crush European industry?](75ed449d-e9fd-41de-96bd-c92d316651da.md) · *markets*
+- [Did China miss its chance to fix its economy?](468190cc-841f-4988-80f5-4c73b8cc6e95.md) · *ft*
 - [Goldman Sachs retreats from mass market in long quest for higher valuation](6700dba5-a5af-4da7-b816-b971cd950e5e.md) · *ft*
+- [Banks are discovering that holding cash can be lucrative again](7783b6e2-be48-4f63-af7f-248427b41395.md) · *ft*
+- [Film-maker Park Chan-wook on subverting the detective genre: ‘The world has enough clichés already’](9d4e14a0-31d4-4fb4-a31d-9c2257df139f.md) · *ft*
 - [Private equity giant CVC bets on going public](38ba7219-362d-49a4-a976-180f10ff1770.md) · *ft*
+- [Surging airfares test the tolerance of travellers](52039b57-542c-4936-b736-57b309058bb9.md) · *ft*
 - [The ‘Merge’ did not fix Ethereum](3c64101b-c4a1-49b3-a187-30229b1e5b9d.md) · *markets*
 - [Giorgia Meloni faces economic storm as she prepares to take helm in Italy](cd1b24c8-b309-48ac-b527-d0eaa416672c.md) · *ft*
 - [Dutch central bank urges pension funds to guard against UK-style crisis](b4f5a2a9-ead5-4605-b364-eded869cb1a1.md) · *markets*
 - [Erdoğan gears up for huge pre-election spending spree in Turkey](b8ed297d-c054-4454-878b-e07656e764aa.md) · *ft*
 - [‘It’s the wild west’: KPMG Saudi Arabia](cfee4d27-a038-4680-8e7f-2809568e2eaa.md) · *ft*
 - [Hedge fund VR Capital resists Ukraine’s Naftogaz restructuring](d7eaa7f7-5549-4904-a431-19b0e7518c2c.md) · *ft*
+- [Why should we care about TS Eliot’s The Waste Land?](210d7f37-115e-4197-b392-ffb094ed2699.md) · *ft*
 - [Did China miss its chance to fix its economy?](16a15ed7-fbb1-4087-bd85-94357bd9d7af.md) · *ft*
+- [Letter: ‘Nanny state’ jibe puts politics on naughty chair](aae4c7f8-7bcd-4392-8b55-1f6e1bde5623.md) · *ft*
 - [Amazon launches UK portal for buying insurance](c68373ad-4deb-46f8-afaf-90a79de84862.md) · *technology*
+- [Can John Lewis’s first fashion director deliver style as well as sales?](35ba5210-0dba-4409-94f8-67e6f856be92.md) · *ft*
 - [A silver lining to Russia’s sanctions-busting clause?](36119b6d-770d-4466-8fe5-06728db7fe07.md) · *alphaville* (markets)
+- [Rising borrowing costs put strain on EU budget](2511230a-9174-4b08-a5b6-2f59025aca4e.md) · *ft*
 - [UK inflation hits 40-year high of 10.1%](dec290b0-dc52-4486-81c7-2173188e281b.md) · *ft*
 - [Asos launches shake-up after ecommerce boom deflates](e638698d-99e7-4e09-8970-88bb632dd299.md) · *ft*
 - [Nestlé and P&G feel squeeze as global consumers tighten belts](e6a1a3cd-f018-4184-b94e-d035413ddbc8.md) · *ft*
+- [Bill Gross: Bond-fund taxonomist](08fc7c13-3a73-481b-a049-95fae622afe3.md) · *alphaville* (markets)
 - [Stocks turn lower as inflation concerns temper earnings](af9d41c0-b188-47dd-9660-b148bbd111fe.md) · *markets* (equities)
+- [Further reading](80a96b98-a64e-46ac-be30-cd5695d7c1f3.md) · *alphaville*
+- [Truss will go, but not so soon](48d802dc-388f-4889-b5e8-08cc16f0db87.md) · *ft*
 - [Hong Kong launches $3.8bn fund to lure back international business](f48ce8b2-1baf-4ade-9857-138e93c8a17d.md) · *ft*
 - [Standing ovations at Sadler’s Wells for the Aakash Odedra Company and Dickson Mbi](4f24fe20-ee1c-4999-9086-5aac16b97664.md) · *ft*
+- [Netherlands joins Spain and Poland in move to quit energy treaty](528f10d4-8cfb-42b8-967d-0da0c9a041da.md) · *ft*
 - [Australia probes reports ex-pilots approached to train China’s military](91ec25af-6dcd-47da-995d-2a07510eac01.md) · *ft*
 - [Press freedoms erode under Central America’s strongmen](b986fc4a-a035-470d-b3b3-35e87503a347.md) · *ft*
+- [Kakao’s co-chief resigns over messenger app service outage](672887f0-6ab3-435c-9350-9b0d1b881c7b.md) · *technology*
+- [US export curbs will have ‘limited’ impact, chip tool supplier ASML says](4e5687df-737a-4d62-bb53-b3f316f52e2c.md) · *technology*
 - [Pig cheek and fennel ragu — a Ravinder Bhogal recipe](c403bce9-0022-4f26-935e-59478a06e486.md) · *ft*
 - [‘We look to empower black businesses to make a positive difference’](f0a4043c-e8f9-4eae-a102-b0455e6bbd5f.md) · *ft*
 - [Swiss Re: a bulwark against natural disasters](c9ca86b1-8718-433e-a120-142bfb7980ed.md) · *lex*
@@ -34,23 +54,39 @@
 - [Business silence on Kanye West’s anti-Semitism is not an option](6b30de48-75a6-4f73-9454-a6d40b08dd91.md) · *ft*
 - [Nairobi’s library restoration grapples with a chaotic past](aea84ac6-b150-46ff-b3f7-9d0f4bbe8844.md) · *ft*
 - [The Lex Newsletter: Brazil’s election splits the country in two](8ce361b7-536b-4b13-ab7c-72545328a051.md) · *lex*
+- [Angel Olsen brings full-blooded energy to her songs at Brixton Academy, London — review](788b88a5-54e0-4829-a3f7-9410317d263f.md) · *ft*
 - [‘There is such high need’: Teachers step in as UK cost of living crisis bites](0aea0e73-77e7-4737-a2b8-f81721ae7e23.md) · *ft*
 - [There is no path back for low-tax liberal Conservatism](9793a592-dfec-4c37-97dc-7e986b80106c.md) · *ft*
+- [Vladimir Putin declares martial law in occupied regions of Ukraine](8cdb1346-0950-41aa-b3e2-fbc28542f506.md) · *ft*
 - [Crystal Pite’s Light of Passage review — deeply moving dance tackles human rights](ecc0a732-35af-4a17-93d1-ce692c1679bb.md) · *ft*
+- [Jean-Michel Basquiat and jazz made the perfect combination](ac413005-bf94-4af4-b9f8-5eafbf44ea15.md) · *ft*
+- [Liz Truss forced to keep state pension ‘triple lock’ as inflation rises](9aa25817-0a1e-441a-9403-ada4ff4080b2.md) · *ft*
+- [My Neighbour Totoro theatre review — five-star staging of a much-loved film at the Barbican](a49309dc-bda1-4f26-93cf-274237764e15.md) · *ft*
 - [The stubborn persistence of paper in a digital world](16ad85e4-ba2d-487c-bc91-6f90e934974f.md) · *gillian-tett* (technology)
 - [Quantifying Britain’s moron risk premium](08908266-cc47-4cda-b8d4-97a8ac433a6d.md) · *alphaville* (markets)
 - [ASML: strong market position does not fully protect this equipment maker](106fa09f-9652-43c3-abaf-8e37c89a4657.md) · *lex* (technology)
+- [What would a UK housing crash look like today?](be11c70b-cc3d-418f-999f-74ac218051ee.md) · *ft*
 - [Ireland relaxes crisis-era mortgage rules](e310907a-a6b0-445a-b67b-bd60ecea1d4b.md) · *ft*
 - [Government veto on City rules would be ‘serious concern’, says Bank of England deputy](a5d0b8da-3460-4fa9-ad38-4fc990d4e5f3.md) · *markets*
 - [Give traditional packaging the sack](26f5efb7-592b-460c-8f95-83ceda0b6bc3.md) · *ft*
 - [UK companies linked to sanctioned oligarch given go-ahead to fight freezing order](883cb710-2654-4acd-b37f-d17e419d5330.md) · *ft*
+- [Liz Truss government in disarray as home secretary Suella Braverman quits](30c14c6a-cd7d-434f-9ce3-eb6df254cf48.md) · *markets*
 - [UK bank tax: restrained approach echoes market’s reservation on earnings](eafbb902-eb2a-4e50-be78-df1e501e20b2.md) · *lex*
 - [Authenticity at work doesn’t look the same for everyone](df73fc26-5740-437a-9c5d-2e6bab63d590.md) · *ft*
 - [Police raid Austrian HQ of Selfridges owner Signa](c025beb7-ee2c-4d7d-9980-d5ac5ce8ff6c.md) · *ft*
 - [EU calls for ‘energy union’ as industry faces bleak winter](0d23fc6f-9ea0-4373-a3c4-fbe1508c93b9.md) · *martin-wolf*
 - [Delay to Nato expansion harms security, says Finland minister](ffbe6677-f80f-414c-9dce-0e36d63ce6e8.md) · *ft*
+- [P&G/Nestlé: pet food gives Swiss group an edge](b7fcade7-4149-48cf-b15a-b2e7ffa2bbef.md) · *lex*
+- [US antitrust warnings lead to corporate board resignations](879ac962-0a30-488e-a964-a83a9162ead4.md) · *markets*
 - [Brussels is right to press Poland on rule of law reforms](ff210b4e-e28d-4ab2-afec-d34c89f5c606.md) · *ft-view*
+- [‘It’s hard to see a way back’: Liz Truss reels from deepening chaos](52f0d575-e17d-4957-9f75-f363d4f3e30c.md) · *ft*
+- [Italy will never be ‘weak link’ in western alliance, says Giorgia Meloni](b06a298f-8e3f-4600-b35b-a157b00ab707.md) · *ft*
 - [SFO head apologises for role in Unaoil case fiasco](ca255558-f787-43a2-8285-c561b523df5e.md) · *ft*
+- [Tesla chief Elon Musk tries to brush off Wall Street worries about demand](d29ac44f-346f-43e5-a2fe-fab27a82fdd3.md) · *ft*
+- [FirstFT: Ukraine shock at Republican line on aid](f7f21272-0649-461e-9815-b648eea842e1.md) · *ft*
+- [Chinese carmakers take another crack at the German market](791720d0-df91-4973-99cc-e847a8caab39.md) · *ft*
+- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](235323a0-028f-46eb-b4d4-c5630137071d.md) · *ft*
+- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](24e79f0d-f059-43bd-983c-f4f214ca28ea.md) · *ft*
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](29c24e8c-d88b-47d0-a2a1-040060d94dff.md) · *ft*
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](3991183b-622c-4da9-ba70-c54e6f0e83dc.md) · *ft*
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](3c070244-6580-41be-906d-59857444a858.md) · *ft*
@@ -59,18 +95,41 @@
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](5d2f425b-9694-4cb4-b582-e1b30a23f414.md) · *ft*
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](64bdf748-d10b-4e00-8e45-b149783b6ace.md) · *ft*
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](6876d2a4-2860-4608-a592-a54f81298ae5.md) · *ft*
+- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](717cbff2-7942-43f7-a8ad-8a86b92279f3.md) · *ft*
+- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](7c795215-e6ae-4763-bd82-572455c2406d.md) · *ft*
+- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](7e45479e-3480-4726-9da5-eefdd95f54fb.md) · *ft*
+- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](82b2b976-a3c1-4025-89be-c021769080bb.md) · *ft*
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](8e19db74-6924-4ace-a563-9436485e9732.md) · *ft*
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](95d4ff47-ec42-49d8-a765-8af641bce1e5.md) · *ft*
+- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](99bfcb0f-118a-4c1d-9bfd-2f2f94c412d0.md) · *ft*
+- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](9cd1fdac-cb8f-457e-9465-cd024f0f30ea.md) · *ft*
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](9d90ba37-a543-4e6c-a3ef-167cfcf7a1a1.md) · *ft*
+- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](a26669fe-c651-4743-a636-6637c509c525.md) · *ft*
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](b115f85c-a1ff-47ab-90cc-3425ab377406.md) · *ft*
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](b32157be-59ba-4558-9a47-51ad3fe3f04f.md) · *ft*
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](b4eb1bae-5543-42e2-8729-108dd29999a0.md) · *ft*
+- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](b60b7077-a8a1-487b-8224-f0ac127657f8.md) · *ft*
+- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](b8f5a9a9-5dd9-4397-9aef-f6eb0adfaac7.md) · *ft*
+- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](b9cce3b8-b1bb-46d1-aac0-a1551dbeeab4.md) · *ft*
+- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](baad5e89-1670-4c0a-8db1-ce272770eb35.md) · *ft*
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](c3eb35e3-30a8-45fd-8b32-7dc7257519e2.md) · *ft*
+- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](cbaaa949-5665-4954-8e8f-83bdfd8f07d5.md) · *ft*
+- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](d2295fb1-3da6-4d18-bc8a-860dd2abe258.md) · *ft*
+- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](d9782b6f-f959-470a-ab67-310419d28503.md) · *ft*
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](da6818a8-8b9a-4e36-9ad6-43869283d4c3.md) · *ft*
+- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](f0404c06-9387-4729-9c60-b614e9cb9998.md) · *ft*
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](f5a6b8ec-84a7-402c-ab1e-27acdae4d797.md) · *ft*
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](f716e4ba-2e1a-4efd-8b04-3154ddad0833.md) · *ft*
+- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](f8db18d9-7e13-4e71-bf37-fff4b941ce9b.md) · *ft*
+- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](fa12b3ed-36b0-4da3-86fa-d66446cd7ea0.md) · *ft*
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](fcab95da-2884-4de4-b0e7-bcbc0ce78dea.md) · *ft*
+- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](fe9e947a-4d3b-4c9a-831e-8b7a8824ce86.md) · *ft*
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](ff8b2ba5-77d3-4492-b0f8-96b00c9135eb.md) · *ft*
+- [Letter: Questions for actuaries in the LDI pensions debacle](6c226693-2128-4dc8-8df3-8ee4452de4c4.md) · *ft*
+- [FT Crossword: Number 17,230](f012c6c3-e467-4bfd-b815-397bb58ced7a.md) · *ft*
+- [Corporate China shut out of Xi Jinping’s party congress](c6ea87de-8b25-43b3-bf9a-f59c1bd1e040.md) · *ft*
+- [A guide to Arashiyama, Kyoto: land of poets — and photo opportunities](10e477ac-766c-4a06-a312-ff462997bd75.md) · *ft*
 - [Letter: Education: elephant in the room of UK public policy](4900ce7f-35b7-4c50-8a36-47537a47919d.md) · *martin-wolf*
 - [UK unions’ ability to strike on transport network faces curbs](bb75d46f-9531-4b5b-9d81-d189a88c32da.md) · *ft*
+- [Letter: Hacks fuel mistrust and slow crypto adoption](d7e2f3d1-ae3f-4009-b3ec-6c3b16096923.md) · *ft*
 - [Letter: Fed tightening risks a global financial crisis](74d374aa-9dd5-41a7-ad90-438c04c9da34.md) · *ft*

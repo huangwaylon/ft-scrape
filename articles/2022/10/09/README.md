@@ -1,31 +1,44 @@
 # 2022-10-09
 
-73 articles · [October 2022](../README.md)
+88 articles · [October 2022](../README.md)
 
+- [Cathay Pacific expects reduced flying for at least two more years](f5d7fb8b-7112-4d75-bb1f-2ebecd5f2658.md) · *ft*
 - [Indonesia plans to list unit of flagship oil group Pertamina this year](2fc71ec8-0502-428d-9aa3-63c75df043e1.md) · *markets*
 - [‘North Korea has already won’: US urged to abandon denuclearisation ‘farce’](bf3fd056-8d74-4626-ba80-08bad80ca7dd.md) · *ft*
 - [China’s chip industry set for deep pain from US export controls](e950f58c-0d8f-4121-b4f2-ece71d2cb267.md) · *technology*
+- [HBO’s ‘Industry’, and Esther Perel](cb4b3d1b-3e37-4909-a514-b98740afc2a9.md) · *ft*
 - [Christian Jankowoski, at home in Berlin](1e670dd7-3180-4abf-994b-1e0f0414f7b8.md) · *ft*
 - [It’s great to see a third female Tory PM . . .](e6f93649-7155-46ce-a3c9-1eafe564b2a3.md) · *ft*
+- [Mexico’s missing students: ‘Eight years of not knowing’](ca10c89f-0876-4544-b6f2-f7e5ece4a720.md) · *ft*
+- [Fintechs say UK credit cards restrict access to consumers’ own data](48de4fe2-dd32-4b7e-a124-d71e0ac1ebf6.md) · *markets*
 - [VanMoof says cost of living crisis ‘very good’ for ebike sales](156ed90d-b609-4a71-9a38-79805f23556a.md) · *ft*
+- [Why skills are more important than ever](7af07212-3d66-4ac7-b9f3-2e5ef3341369.md) · *ft*
 - [Takeovers and weak pound put spotlight on UK aerospace and defence](da3d0aff-d41f-4696-9482-3c4dac7318c3.md) · *markets*
 - [The future of farming: how global crises are reshaping agriculture](06626f2e-f32a-4021-a94b-6cd2cecd9747.md) · *markets*
 - [Security forces struggle to cope with upsurge in Sahel jihadi violence](f4dccdbc-1760-4b52-a290-ad62e99ea42b.md) · *ft*
 - [Opec oil production cuts bad for global economy, says Janet Yellen](04229ecd-bc58-402b-97f2-a2ecc1a384c5.md) · *markets*
 - [China on high alert as Covid cases rise ahead of Communist party congress](d9c2b333-0ce1-4444-9f21-54bb48193191.md) · *ft*
 - [Japan sets out its stall but visitors may not buy](6f50f398-14d6-44e5-ba3a-0ee40b98b631.md) · *ft*
+- [Chile’s leftist government surprises with spending squeeze](47703528-80e8-47ce-9f99-6f92ced0167c.md) · *ft*
 - [Is the ‘crypto winter’ melting into spring?](ceee127d-26f2-4a15-b7f7-904e1c33d1c9.md) · *ft*
+- [London’s Battersea Power Station finally reopens after £9bn renovation](702dcfdc-0a35-4166-b0de-f116d69d1ab6.md) · *ft*
 - [Algae start-ups: from pond slime to dinner time](5205ef80-7140-4431-a5fe-41bf9ed20016.md) · *lex*
+- [A new model for Chinese growth](ae8c8bf3-070b-46dd-94e4-22497638db3f.md) · *ft-view*
 - [Central banks are risking the best jobs market in a generation](3d1092d1-5dec-47ce-81bc-be5cb99392cc.md) · *ft*
 - [Vladimir Putin blames Ukrainian ‘terrorism’ for Crimea bridge explosion](3b9e8b6e-f299-4303-bf22-1bd8ec97c10d.md) · *ft*
+- [EU urges US to rethink tax breaks in landmark green legislation](56cc482b-1847-4234-8781-b52ccf9ee1fa.md) · *ft*
 - [UK’s older workers help fill the hospitality labour gap](6bc27022-6f38-426b-b26c-ab0e7015f0f4.md) · *ft*
 - [The new rules for business in a post-neoliberal world](e04bc664-04b2-4ef6-90f9-64e9c4c126aa.md) · *ft*
 - [London faces consumer growth slowdown, warn West End retailers](49b49aae-b8d3-48f6-b833-66f9fab945d0.md) · *ft*
 - [Economics class podcast: Truss vs the ‘anti-growth’ coalition](668d5daa-90a7-4962-a786-8779d8b51561.md) · *ft*
 - [Ireland’s reunification talk grows louder](c215d0d3-bce7-444c-8b92-94570a6e0338.md) · *ft*
+- [Economics class video: NZ housing — a canary in the coal mine?](996574e5-c6af-4e9f-ba61-9a96f1dc5f8f.md) · *ft*
 - [Politics class: Truss finally admits defeat on tax benefit for the wealth](e6ac7148-a83b-445e-9fb1-645616a9d5a7.md) · *ft*
 - [The coronation ceremony for Xi Jinping begins](2f40338a-7dcd-4a55-bbaf-3d62b7e0d8a1.md) · *martin-wolf*
+- [Alexander Van der Bellen set to remain Austria’s president](f1e4a4db-e5cb-454c-9c72-f37ca7826942.md) · *ft*
+- [Social Democrats win Lower Saxony election](823cf853-421c-4ba7-ab21-ef786c091de4.md) · *ft*
 - [What caused the blast on the bridge to Crimea?](6e807a1a-f5b7-4e04-8770-6dec3835f13c.md) · *ft*
+- [Five treehouse holiday highs](7b22c9a1-c8bd-496f-951b-1e1bc2e76edf.md) · *ft*
 - [Martin Gilbert exits Abrdn funds’ board over potential conflicts of interest](40d18991-8f83-44db-bdca-25de8b67b863.md) · *markets*
 - [Investors pile out of UK property funds after bond market shock](1335cdfa-9220-4841-8152-332270090d1c.md) · *markets*
 - [US Republicans pull $1bn from BlackRock over ESG investing concerns](41de28af-a487-473e-bc17-5e8cb71f4ced.md) · *markets*
@@ -52,6 +65,7 @@
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](708df8c2-ae3c-40c7-a8c9-7a1be6ea48a8.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](79df2686-9b38-472c-bda3-6f7a34f0db3d.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](7ac0977d-84fc-42bb-9a0e-be9393d0cc4f.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](7b2d0583-5856-4c5a-8abe-2f67a8de37b4.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](813a26a5-42cb-4d3c-ab44-4a513fc5c049.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](8840c67f-9a7d-4bd8-bc30-ff1331a633df.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](8aac3046-e39f-40e2-abab-e932b9384d26.md) · *ft*
@@ -71,6 +85,7 @@
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](fd1ed37e-e3d1-48ed-ae16-02dd4f991ca9.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](fdcf91db-463f-4822-9661-ecce422677d6.md) · *ft*
 - [Letter: A Europe ‘forged in crisis’ — as Monnet predicted](1bf561d9-9786-4cbb-89c8-49bbfeaf91af.md) · *ft*
+- [Letter: Church architecture fan makes dazzling discovery](d6811674-a03d-41b7-9c0d-e5e4d1c897e6.md) · *ft*
 - [Letter: Bartenders and farmers are what US politics needs](7ab53dcb-7713-4bac-8c7d-5dde665876ae.md) · *ft*
 - [FT Crossword: Number 17,221](f0f3402a-62b3-420a-9157-62468d107417.md) · *ft*
 - [Nicola Sturgeon says Scottish independence will secure partnership of UK’s nations](a4c1d264-2712-4779-b0eb-3a02b6c7b729.md) · *ft*

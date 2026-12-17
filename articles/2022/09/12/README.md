@@ -1,6 +1,6 @@
 # 2022-09-12
 
-165 articles · [September 2022](../README.md)
+168 articles · [September 2022](../README.md)
 
 - [Letter: UK lockdown decisions deserve to be scrutinised](dadad2d5-2712-4a94-904d-cec0c78e9789.md) · *ft*
 - [Letter: Rees-Mogg promotion is relief for civil servants](5655363f-6119-48bd-b6b8-97710479c430.md) · *ft*
@@ -151,11 +151,14 @@
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](a558653d-0026-4b0a-a1f1-4650c7c3fbbb.md) · *ft*
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](ad6351d7-61d1-45d5-b245-20852915c9e0.md) · *ft*
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](b0c111a6-209b-444c-8c18-4b562a05d94a.md) · *ft*
+- [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](b502947e-bc28-4321-9206-3d0ba3f4b683.md) · *ft*
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](d407259e-1ef7-40fd-932c-23e51c9fd080.md) · *ft*
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](d552dd15-2bd1-4389-83e8-3fc76ee69ee0.md) · *ft*
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](e5e09198-f391-49b1-aae6-e98874aec1e2.md) · *ft*
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](eae11284-f6ed-44d4-a4c1-a45ab4f4649d.md) · *ft*
 - [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](ef73a77e-4fd6-4328-9739-473a799436b4.md) · *ft*
+- [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](f884e8c6-bac7-433a-8a17-b5de39f2b11d.md) · *ft*
+- [Live news updates from September 13: US inflation hotter than expected, Ukraine’s forces push into Donbas](fbfbff46-d71c-41bb-8def-8f62a2a046d4.md) · *ft*
 - [FT Crossword: Number 17,198](c47776ad-bdca-4501-a3ba-49adeb514d1b.md) · *ft*
 - [Letter: Person half her age would have balked at the request](4f0a7cec-702b-4f2b-8766-4d12904fe053.md) · *ft*
 - [Letter: A Commonwealth official applauds her contribution](e78c703b-213a-4a72-ab82-a387096edbe3.md) · *ft*

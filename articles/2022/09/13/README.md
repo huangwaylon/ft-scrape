@@ -1,10 +1,11 @@
 # 2022-09-13
 
-136 articles · [September 2022](../README.md)
+141 articles · [September 2022](../README.md)
 
 - [Queen dies aged 96](cfc23ab6-5096-4c82-81bd-bc41c1d2c35d.md) · *ft*
 - [UK won’t frack its way to energy security](1e868418-8d29-48bc-8939-a16c23274874.md) · *ft*
 - [London braced for influx of royal mourners](08734402-e4b0-4099-b9a7-fb4c848098b7.md) · *ft*
+- [A dollar borrowed is a dollar earned](baa4eda7-e5e3-4d92-8155-d46f784c77da.md) · *alphaville* (markets)
 - [Is this wellness’s golden gun?](984edf40-793b-48db-844c-345249052ed2.md) · *ft*
 - [Is a post-dollar world coming?](c7d51f56-3697-4b1f-b8e4-efe32b168ef7.md) · *ft*
 - [A sceptic’s guide to crypto: the crypto Wild West](53ae14ad-8a38-4604-96e8-6066e4c192d5.md) · *technology*
@@ -47,6 +48,7 @@
 - [Truss Whitehall shake-up is an accident waiting to happen](1d33059f-95a0-4bd0-a827-b454a509036b.md) · *ft*
 - [How to save the Treasury market](7d07879f-ef30-42d0-b10c-6ce379fd527a.md) · *alphaville* (markets)
 - [Chess: Firouzja wins in St Louis while Niemann ‘cheating’ saga rumbles on](9a8b96aa-c9a2-4556-81ad-f8a2dbe3f9ad.md) · *ft*
+- [‘The only thing as American as apple pie is the oppression of black people’](ff55f5e6-2ede-4e90-ad27-6980d7903568.md) · *ft*
 - [The Queen and the art of soft power dressing](33bddb11-d421-4bfd-b874-07ce08b6ffe5.md) · *ft*
 - [Fever-Tree profit falls 30% on rising costs](71b2c08c-699f-42c7-a586-9e13c2b20731.md) · *ft*
 - [Vedanta and Foxconn to build $19.5bn chip plant in India’s Gujarat](adbf31b2-0cd5-4c96-8623-89502181b1d2.md) · *technology*
@@ -67,6 +69,7 @@
 - [UBS: reversal on Wealthfront raises questions about chief](6a0d2cb9-6bc0-4e9d-b2aa-d6c77a29e14e.md) · *lex*
 - [Grindr names new top team as it prepares to go public in Spac deal](eae248d2-53e0-4e44-a177-e996eb9e8fc9.md) · *technology*
 - [Too Much of Life by Clarice Lispector — magical mystery tour](2a20b1e1-af5d-46f6-9dba-ec98dd951722.md) · *ft*
+- [The hard right’s election breakthrough has upset the Swedish apple cart](c3a62a59-2ef7-4e9d-8ef5-885df53c2e92.md) · *ft*
 - [AI tries its hand at economics](4d59a986-294f-4ef2-9b4a-33a52bec87af.md) · *technology*
 - [Thomas Adès plays it loud and brutal in Berliner Philharmoniker debut — review](166673f7-0e36-4d3d-b7b9-71a2e10bc64a.md) · *ft*
 - [Aldi overtakes Morrisons to become UK’s fourth-largest grocer](1de56c03-8046-4556-92db-aa89825a8f10.md) · *ft*
@@ -93,7 +96,9 @@
 - [UK business warned of delay to state energy support](ac73f60f-53b2-498d-9fb9-1537554efe1d.md) · *ft*
 - [Howard Schultz vows Starbucks rebound after coffee chain ‘lost its way’](0d4b5e7c-dd91-4b74-a110-0f359bcbf942.md) · *ft*
 - [FirstFT: US businesses warn of ‘economic disaster’ over rail strike threat](762e25df-47c4-4cf8-a999-9cdb2efde94c.md) · *equities* (martin-wolf)
+- [A sceptic’s guide to ‘quiet quitting’](bfcfc59c-e2d9-4c2f-990b-be5d518ed821.md) · *ft*
 - [A sceptic’s guide to ‘quiet quitting’](16cf69c3-3463-461d-b08e-55b76b049bee.md) · *ft*
+- [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](073121d2-e9eb-4c1b-90ac-0fd082a2719a.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](0babf078-bbba-4a9a-9948-d787732a6100.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](0dd81c52-7cb4-4392-a1c4-2a0bdba189d2.md) · *ft*
 - [Live news updates from September 14: Zelenskyy vows to retake Crimea, Sweden’s Social Democrats concede defeat](0df606c4-c307-4d5c-8a5e-a41399979eaa.md) · *ft*

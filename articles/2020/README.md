@@ -1,9 +1,10 @@
 # 2020
 
-9 articles · [all years](../README.md)
+10 articles · [all years](../README.md)
 
 | Month | Articles |
 |---|---|
+| [November](11/) | 1 |
 | [July](07/) | 5 |
 | [June](06/) | 3 |
 | [May](05/) | 1 |

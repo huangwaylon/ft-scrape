@@ -1,8 +1,9 @@
 # 2022-09-14
 
-157 articles · [September 2022](../README.md)
+160 articles · [September 2022](../README.md)
 
 - [Letter: Cosset kids with creativity, learning and friendships](78d37ed0-575a-4c6c-952a-b7954e1e9f6d.md) · *ft*
+- [‘Under tremendous pressure’: the battle behind the UN report on China’s Xinjiang abuses](0d69e178-8f56-4153-84b2-7ca2d4fa80a4.md) · *ft*
 - [Letter: Even my uncle drew a line at one cube in his claret](b808f4d8-d125-41aa-a7e9-e2f58ff6600f.md) · *ft*
 - [Letter: Additional questions on subject of ‘quiet quitting’](e44dbf46-c4a2-4f57-bdd1-8e45a4043968.md) · *ft*
 - [Nation mourns death of Queen Elizabeth](c7e44cd6-8429-4564-8880-c247cc45bc15.md) · *ft*
@@ -83,6 +84,7 @@
 - [Liz Truss launches review of England’s anti-obesity strategy](5fcedf1f-1b86-4896-8ed2-5c51de415f17.md) · *ft*
 - [Germany makes €760mn profit from Lufthansa rescue](b5cc2607-6120-4e7d-9810-889d03835ad9.md) · *ft*
 - [Defiance and resilience in the rabbit warren of Kyiv’s presidential palace](18bffe4e-0f10-4c7e-8ca5-53449138e942.md) · *gillian-tett*
+- [Toronto film festival bounces back with Spielberg, Knives Out sequel and more](07d1672a-c165-4194-9dc4-4f9286863840.md) · *ft*
 - [The duo putting the dramatic into aromatics](b9d36c15-0811-438c-b4c1-2c6269dcb31c.md) · *ft*
 - [Terry Smith/EM: macro attack beats veteran stock picker](10703243-dca8-4c93-b20e-3e1cf9460514.md) · *markets* (lex)
 - [The real purpose of corporate jargon](69e0a7a6-8657-4814-a62a-b0c20463ec50.md) · *ft*
@@ -123,6 +125,7 @@
 - [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](4adfa510-30b5-4269-ad8f-46ae80f5de63.md) · *ft*
 - [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](5086a4b3-9f71-49d3-99b6-7873e045806b.md) · *ft*
 - [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](5859ea0b-f0e0-4c4f-bae6-127b81b4a202.md) · *ft*
+- [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](5a5dcf6f-1361-4b00-a312-29b4c0178c9f.md) · *ft*
 - [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](5d8cc0a4-43d1-4484-a6cc-16d1183dfca4.md) · *ft*
 - [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](6201f725-0304-4417-b328-6c264e5ab40b.md) · *ft*
 - [Live news updates from September 15: Russia acknowledges China’s Ukraine war concerns, US averts rail strike](630915ff-3a66-4842-b071-c341971736b8.md) · *ft*

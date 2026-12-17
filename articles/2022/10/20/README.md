@@ -1,8 +1,10 @@
 # 2022-10-20
 
-88 articles · [October 2022](../README.md)
+148 articles · [October 2022](../README.md)
 
+- [Tencent steps up buybacks as share price sinks](6af6724b-0fb2-4798-9f94-90bf23914269.md) · *markets* (equities, technology)
 - [Iranian climber faces ire of morality police as she competes in Seoul without hijab](54a9a6cf-b951-4e40-bef6-b46681306431.md) · *ft*
+- [Tesla: shareholders (including Elon Musk) are right to worry about demand](59de84eb-812b-4852-814a-67f988722af5.md) · *lex* (technology)
 - [Why UK shares will stay cheap](fb6d8fb3-d7b1-4428-b1ad-ced95b750e80.md) · *markets* (equities)
 - [Making funding flows fair: Must ESG be bad news for emerging markets?](15008f52-0fcd-4b8e-a70e-b64316030588.md) · *markets*
 - [Gabriela Hearst’s B-Corp values](e9032473-801c-4e04-81ba-e3941499bbf2.md) · *ft*
@@ -10,29 +12,53 @@
 - [Climate pressures force businesses to count true cost of water](fd81c189-4111-4f0d-b4fb-126e43b30889.md) · *ft*
 - [Climate change and rising costs prompt focus on seasonality](f8dd6591-3d96-4276-9116-f171ec81d62c.md) · *ft*
 - [Don’t listen to the ‘smug sleepers’](64a9dad6-368f-4da2-b0e7-db076d23e020.md) · *ft*
+- [‘Put up or shut up’: can Big Oil prove the case for carbon capture?](b8d6848d-1e8a-4c57-b65b-52105b48b178.md) · *markets*
 - [Ex-New York prosecutor entangled in dispute over lawsuit against Leon Black](16161ddf-be39-46c8-9bb5-227c7f99baf2.md) · *ft*
+- [Can the world feed itself sustainably? A primer in seven charts](99204d14-a585-4743-ba95-c5fca64cb4a4.md) · *ft*
 - [KPMG flunks US overseas audit inspections twice as often as rivals](13562fe7-aa23-43a0-b162-ddfb537295c3.md) · *markets*
+- [Rupert Murdoch’s final act?](34817cfc-3e8f-4764-960a-68c168864002.md) · *ft*
+- [Nestlé pays to eliminate child labour from chocolate supply chain](43934be9-8e30-4555-ab89-d6fdf0faace2.md) · *ft*
 - [India’s rice farmers find themselves on front line of water crisis](92408b4c-f46d-4daf-bc5f-0308bb9ea61b.md) · *ft*
+- [US health officials probe Boston University’s Covid virus research](f2e88a9c-104a-4515-8de1-65d72a5903d0.md) · *ft*
+- [Amundi steps up efforts to compete with BlackRock’s ETF empire](836354a1-6079-4f00-9622-8b16eda60d53.md) · *markets*
+- [Biden goes it alone in his trade assault on China](a24a84be-3428-42f7-8124-cecfac434f9e.md) · *ft*
+- [UK banks warn that debt rules jeopardise £62bn of lending](c2795377-b5fa-48a3-8abb-98a5c604afb4.md) · *ft*
+- [US midterms countdown: Republicans bank on inflation](aba92ef6-520c-4cb2-9d34-31bcf11c35e5.md) · *ft*
+- [Investors push food companies to go greener](cc3f4c51-6c60-45dc-9c53-6f6e71c03da3.md) · *markets*
 - [ECB and Spain set for potential clash over bank windfall tax](c6a99821-0b74-465f-86fc-6655b833b9da.md) · *ft*
+- [EU urged to help pension funds on margin calls stress](1c47de9c-0d6e-4eb4-841c-1b8e8ea96aac.md) · *markets*
 - [US-Saudi ties at an all-time low](1a77c7db-8a50-4148-a1c2-3098244cebf6.md) · *ft*
+- [Scientists test new biological alternatives to toxic pesticides](53563979-64ed-4132-911f-ae55c10bda32.md) · *ft*
 - [A different perspective on LDI](095132a6-73d5-4a3b-b969-5f2ffcdd19e3.md) · *markets*
 - [Retail investors take shelter in cash after stock market rout](d62cb3f3-853a-4000-a46d-2f6e966954e8.md) · *markets*
 - [Ron DeSantis is Donald Trump with brains and without the drama](3aa3b7a6-8f72-4c37-82dd-d98946198aa7.md) · *ft*
 - [Eddie Redmayne and Jessica Chastain on their hospital serial killer film ‘The Good Nurse’](b324c8c8-dee0-4ccd-80fa-51048556bd21.md) · *ft*
+- [US-Saudi ties at an all-time low](93dba77a-3020-418e-86e6-075bfcd4f850.md) · *ft*
 - [Hemingway’s Paris still pulls at the heartstrings](918b404f-9f71-4e55-a032-b82ee6233f02.md) · *ft*
+- [US Navy chief warns China could invade Taiwan before 2024](1740a320-5dcb-4424-bfea-c1f22ecb87f7.md) · *ft*
 - [EU leaders expected to clash over gas price caps](f15badc6-dbf9-4ed7-b947-30aaec1fa3d8.md) · *ft*
 - [Fosun divestments near $5bn as debt pressure mounts](1d8dfd40-5302-4f14-a673-3aad425ee49a.md) · *ft*
 - [Woodside posts record revenue as gas prices soar](7a70cee3-2891-4012-a22d-36363fadd33a.md) · *markets*
+- [A Japan bull arrives](871b934d-a074-4a8e-a9ab-a633ceade267.md) · *unhedged* (markets)
+- [Misadventures in bondland](b923e767-be17-48de-b4eb-ef3309c47624.md) · *alphaville* (markets)
+- [Hong Kong stocks hit 13-year low as Chinese growth slows](a4054823-75d3-4eaf-a584-bc38c9bbc8da.md) · *markets* (equities)
 - [Philip Morris raises Swedish Match offer to $15.7bn](5056409a-5746-41a8-ad21-ecdf2fb67643.md) · *ft*
+- [Further reading](99743cdc-1168-49a9-9de8-27cc4d72cda0.md) · *alphaville*
 - [US stocks close lower as traders prepare for more Fed tightening](46abbf91-ca64-4b46-b41b-55e1a6569186.md) · *markets* (equities)
+- [Liz Truss grasps for strength from Tory party left as infighting persists](928edf07-e468-40d4-b1b7-bc2266b25ac1.md) · *ft*
 - [Yen slips past ¥150 against the dollar to lowest level since 1990](8d2a3580-f4b8-4e58-a7f5-a7fe9dce4f3e.md) · *markets*
 - [Schroders’ division housing LDI lost £20bn in assets after mini-Budget](a5304861-c8fe-48b7-8c93-81017b9693ca.md) · *markets*
 - [Tory MPs round on Liz Truss](639adc81-7805-4e2b-9eff-338c7cc71222.md) · *ft*
 - [US chip curbs start to bite and India explores an e-rupee](6d4d135b-5579-4f63-89cd-ce234d99bd70.md) · *technology*
+- [LME’s Russian metal dilemma threatens market turmoil](e38371fc-8163-433c-8da4-260b0e9a5937.md) · *markets*
+- [Wealth advisers urged to offer support, not technical tips](6d551150-8522-4082-8176-df0205f44091.md) · *ft*
+- [Ericsson and Nokia results disappoint as trading outlook worsens](d2e26c07-d455-4d31-828f-f6d158262cfe.md) · *technology*
 - [Why Twitter still rules (seriously)](1c42649e-09b9-45d0-b182-4477166716f2.md) · *technology*
 - [How (not) to intervene in energy prices](36f59fd7-cec0-4e59-9e10-09c5c7d9de6e.md) · *ft*
 - [Yen down](58f35894-8fa3-4494-9591-5900a3f814db.md) · *alphaville* (markets)
+- [America must be serious about cross-border challenges](7b27f073-c780-4015-97f6-0833c241dcac.md) · *ft*
 - [Free Market — the boundary between state and the economy](0fc1e32d-3dc1-4869-a9d0-fad83095af8a.md) · *ft*
+- [How Biden could reshape the oil market](6e910134-e92a-4cec-b3ad-75ae6090432f.md) · *markets*
 - [Dealers delighted with debut of Paris+ par Art Basel](a76cc378-0166-41ed-a3d2-f3b08245affd.md) · *ft*
 - [Bob Dylan, London Palladium — the grizzled trickster keeps surprising audiences](f84b33ee-cab6-46a2-8039-90c82aef6ebd.md) · *ft*
 - [Germany concedes move to cap gas prices as EU wrestles with energy crisis](80aea0bf-2d05-4292-8542-e07929fc663b.md) · *ft*
@@ -41,25 +67,45 @@
 - [Keir Starmer calls Tory upheaval ‘new chaotic low’ and pushes for UK election](00e75324-330f-4c0c-8dae-e273e05eff99.md) · *ft*
 - [Booker winner Shehan Karunatilaka receives a politically charged reception](fa8c6ebb-7c93-4b54-8337-b6f568234d78.md) · *ft*
 - [EU lawyer deals blow to telecoms dealmaking hopes in Europe](c60b7e40-9cbe-4fe6-91c0-df6c109fe834.md) · *ft*
+- [Succession battle begins after Liz Truss quits as UK prime minister](ae9dc267-06ba-4388-b8ff-0061be227c3c.md) · *ft*
 - [Russian jet ‘released’ missile near UK spy plane over Black Sea](0d707a99-af54-475e-b725-71547a4d0f2d.md) · *ft*
 - [Akzo suspends profit guidance on uncertainty over demand](104f99b7-36f6-420e-adf3-af70f7e77b42.md) · *ft*
+- [Turkey cuts benchmark interest rate despite rampant inflation](963af7e5-b6fd-47d7-9f42-304f4f4606ab.md) · *markets*
 - [FirstFT quiz: the week in news](1f179d03-5984-4f43-a8f2-4bc61ff9017d.md) · *ft*
 - [Britaly? You wish](e999efb8-a5e1-4c1c-94cf-ad6a8526e8fa.md) · *alphaville*
 - [A Tory ‘government of all the talents’ is the only way to avoid wipeout](4d6f8960-5c7b-44b8-91c9-93ce07c2405e.md) · *ft*
+- [Michael Dell-backed investment group merges with Warren Buffett’s favoured advisory firm](b12cffa6-c657-41f7-b8a6-b780d9757ae5.md) · *markets* (technology)
+- [The Tories have a long, long way to come back](f90e3b61-1fa7-4e6b-a0b1-5066c21e6ae6.md) · *ft*
 - [Raising Raffi — reflections on the challenges of fatherhood](f3b829b8-3b11-4b02-b85e-7d8faf441d1e.md) · *ft*
 - [UK fund managers: market drops push scale-up into reverse](9feed5b4-c9d2-4c64-8e9d-4bc70a8c1501.md) · *markets* (lex)
+- [Liz Truss: Britain’s shortest-serving prime minister](09f7fe5b-194b-40a7-bfb4-ad326008559c.md) · *ft*
+- [Truss has made history for all the wrong reasons](4091dcc0-ba9f-48cd-8568-d4bd791608af.md) · *ft*
+- [Hot property: five homes for sale in Amsterdam](e5d69097-73ec-49ae-a58d-291fa7178ab6.md) · *ft*
+- [European gas: low prices do not spell the end of the crisis](a784ceb6-b919-49f6-8d7c-e389e184eec4.md) · *lex*
 - [UK business now needs better than Liz Truss](f0d14c7e-217d-46c6-ae26-e4f6b1ff851a.md) · *ft*
 - [Ukraine bonds: make Russia share the liabilities from its illegal war](141746a7-6565-4005-abd2-6040d726bb68.md) · *markets* (lex)
+- [Rolling blackouts start in Kyiv as Ukrainians urged to save power](57fdfbb0-647d-4a22-995f-b33c67d830fd.md) · *ft*
 - [23 stylish buys that support the circular economy](f177a0a5-2b72-4385-8bd0-93ffb75b4b78.md) · *ft*
+- [Harry Styles stars as the object of desire in My Policeman](aa788fe2-42a7-4248-b9ed-8c7d6a10e11f.md) · *ft*
 - [Black Adam film review — noise trumps nuance in DC’s Dwayne Johnson vehicle](027c42bb-320c-439e-9967-f98329e2a9e7.md) · *ft*
 - [The Banshees of Inisherin — Brendan Gleeson calls time on friendship with Colin Farrell](0895243f-2bb9-4fda-b851-444a4296dd47.md) · *ft*
+- [Investors now expect Fed to raise rates to 5% next year](963bc01e-c81a-462c-ac2b-ef838cb8bc39.md) · *ft*
 - [The market in Treasuries is storing up trouble](bc7271f9-a0aa-4643-bed3-40d2d5ec80d1.md) · *markets* (gillian-tett)
+- [Blackstone: Private capital remains patient even as public investors fret](cb853ecb-85ad-40e9-bf53-f3658f5b7459.md) · *markets* (lex)
 - [What now for Brexit?](06870363-0268-4ce4-b776-7c5b6e1d2b90.md) · *martin-wolf*
+- [Tories face a tough road in regaining market trust](46081b60-0f9f-4e76-ba4b-e42d36217831.md) · *markets*
+- [EV start-up Arrival to cut UK jobs in production shift to US](5278ba4a-49c0-4e99-bed1-68adfa658c62.md) · *ft*
+- [German coalition divided over sale of port terminal stake to China’s Cosco](82d49db2-d4e3-4c2a-90a5-f1ab4699dc84.md) · *ft*
 - [Brazil presidential vote sparks rush to clear more Amazon rainforest](ef25c015-bf13-40c3-9013-261c5f7bb103.md) · *ft*
+- [Ad infinitum: companies to unleash a deluge of digital marketing](accf6e75-65b4-4be3-93df-7b3dfb3ef06f.md) · *technology*
+- [UK businesses plead for political stability as economic conditions worsen](212a0a7f-f94b-4695-9a2d-4c1203482a90.md) · *ft*
 - [The shattering of the UK’s credibility](60fdceb7-bed0-4947-a436-ccc62cab498b.md) · *ft-view*
 - [Jeremy Hunt presses ahead with finalising UK fiscal plan](e7044753-00f5-4e1e-8551-f9427f6fa26e.md) · *ft*
+- [Spain and France ditch contentious gas pipeline for undersea project](ac2c878a-0e57-40a8-ae07-09a9e8fc6a14.md) · *markets*
 - [Trafigura warns the world is running low on copper](80fdd315-2db4-46fa-a76e-6d3d4eff83e5.md) · *markets*
 - [Germany steps up on climate finance and seeks overhaul of World Bank](c7ea1893-75a4-4fa2-b524-aa5df625ee91.md) · *ft*
+- [Tory leadership contest: who are the early contenders?](ed30c5f6-c0cf-4e0e-abbc-6f5ffaba545b.md) · *ft*
+- [Ovo Energy launches eleventh-hour approach for collapsed rival Bulb](93405d8a-2def-4353-8eec-a424ca472222.md) · *ft*
 - [Turmoil surrounds final hours of Liz Truss’s premiership](1fe66e54-b89f-4d07-ae5d-cae1d031ad3c.md) · *ft*
 - [Venezuela opposition parties consider ditching ‘interim government’](2f6f2e4f-8a2e-4b7d-9203-3debbec52e54.md) · *ft*
 - [Snap shares plunge on widening losses and advertising woes](d5b7519f-1845-4f80-970f-8ebb7d679583.md) · *technology*
@@ -67,13 +113,17 @@
 - [FirstFT: Succession battle begins after Truss quits as UK prime minister](cb67adc2-6f66-434f-86da-ef56ff4795df.md) · *ft*
 - [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](12599a99-dfb5-4126-afd0-e1558ec5300c.md) · *ft*
 - [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](37e96925-2f3c-4111-874b-0c647c41e887.md) · *ft*
+- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](3c039154-c82c-4229-aec5-96d009aa77dd.md) · *ft*
+- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](3f0146a4-641f-47ea-b9b9-a544e9877e08.md) · *ft*
 - [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](42e43318-6860-4a93-8efe-fd0e36a1ca65.md) · *ft*
 - [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](4512bd11-8489-4bec-8ad0-2d48e893260a.md) · *ft*
 - [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](4519dcfb-0a6b-4efe-8635-4c28a92b7a59.md) · *ft*
+- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](4e374d32-0d6f-4eca-b717-727cd743c2dd.md) · *ft*
 - [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](4f5af669-a380-4f7f-bd9c-93aab4313adb.md) · *ft*
 - [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](543e3152-6d8b-49d4-ad5e-a6fba4eabdb1.md) · *ft*
 - [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](5cf7f1c0-3dc3-4856-a42b-cf2fa88f58ab.md) · *ft*
 - [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](5e85be8b-bac4-4f50-9653-e3bc01731100.md) · *ft*
+- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](66906560-870c-4536-982d-1206c57b5310.md) · *ft*
 - [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](6f7d1339-863a-4393-9456-045126cb06b6.md) · *ft*
 - [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](78024718-79cb-4446-bd6f-5d4427e950b6.md) · *ft*
 - [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](78ef907f-e98b-41ad-a205-d46200c194f3.md) · *ft*
@@ -83,10 +133,20 @@
 - [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](98ab367a-c391-456f-9670-b2a4fd929b07.md) · *ft*
 - [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](a0b11850-b140-476f-b0e9-f3e1ca62170c.md) · *ft*
 - [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](aba3e03a-c3c5-4987-a68b-9042ddf4a748.md) · *ft*
+- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](b072b21e-ebd0-4e1d-b4ea-09a067efa967.md) · *ft*
 - [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](c6179006-af71-4dc2-9b86-90e4a279d710.md) · *ft*
+- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](d997b73b-4721-4680-ba06-9a5616877d2c.md) · *ft*
+- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](da0f9b97-54cd-4831-915a-2d5990178475.md) · *ft*
 - [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](e9f31dcf-762b-4069-8e81-3b8a95b4228e.md) · *ft*
 - [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](ebaaf4d8-56ce-48ac-839a-28789e504de4.md) · *ft*
+- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](f30ba36b-430e-4d83-861c-67c08bcfbafc.md) · *ft*
 - [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](f6f0d207-9597-4f11-86eb-fc1b0a74cd90.md) · *ft*
 - [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](fa7b8988-be65-4c5f-890a-b874f5a703ae.md) · *ft*
+- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](fae8738a-f3c7-484e-990a-4a98de2b25b9.md) · *ft*
+- [Live news updates from October 21: Rishi Sunak reaches nomination threshold, Yen falls to 32-year low](fe97c8f8-ba3f-46fb-b456-5f528f60ed0c.md) · *ft*
+- [Letter: Children are the variable ignored in your sleep piece](be6babf0-c5b6-4c14-981c-214b6075be1b.md) · *ft*
+- [Letter: Investors should take their ‘Mary Poppins’ medicine](9e4e679a-853b-470b-84e9-45b0088115c0.md) · *ft*
 - [Letter: Xi also has a claim to Vladivostok, by this logic](0824fb6e-4041-4905-8c75-ac15c7d8830e.md) · *ft*
 - [FT Crossword: Number 17,231](07d1a4be-c718-44e9-b09d-7ebbca5671d4.md) · *ft*
+- [Letter: Not wishing to frighten the horses, but . . .](70e5e717-30e8-425f-95bf-0ac72b3ebf46.md) · *ft*
+- [UK consumer confidence remains near 50-year-low](d8c36dad-51b3-45b8-bcdc-3a34c6df6943.md) · *ft*

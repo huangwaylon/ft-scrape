@@ -1,6 +1,6 @@
 # 2022-09-16
 
-135 articles · [September 2022](../README.md)
+144 articles · [September 2022](../README.md)
 
 - [Letter: ‘There is no greater joy at the start of the day’](ea3041aa-3e0c-4b32-9619-2c35bc52ded0.md) · *ft*
 - [Letter: Quiet quitting; the French were at it 20 years ago](8d512a57-b339-4558-8cb3-195523f3d163.md) · *ft*
@@ -34,6 +34,7 @@
 - [Mortgage rates: act fast as increases loom](c86a9a14-86bc-4673-80f9-76a000feb299.md) · *ft*
 - [Italy’s disenchanted southern voters turn against Five Star](252cc6f7-5957-46b4-9922-9c40375619b1.md) · *ft*
 - [Wael Sawan, the Shell lifer taking helm to navigate energy transition](1ca96420-6f5c-4972-9c81-34fbec9a3576.md) · *ft*
+- [Inflation, the Hamptons and an $800 grocery cart](cabef682-8125-4742-872e-92ad9fbe31e6.md) · *ft*
 - [Inflation, the Hamptons and an $800 grocery cart](449f30ef-3849-4371-b259-1550867598fd.md) · *ft*
 - [EU energy plans face headwinds from governments as well as industry](f3aa9647-da9c-49c7-a2f7-ee8ad10fab3e.md) · *ft*
 - [Corporate bonds > equities?](03eb3942-82df-43ac-96f7-99ef3253267f.md) · *markets* (equities)
@@ -80,11 +81,13 @@
 - [Coinbase turns up the heat on Washington](fe18ab57-dec9-4b55-84d5-82f4afb15d8e.md) · *markets*
 - [Scottish business warns recycling scheme will split UK drinks market](c4b72c85-ed8d-4c2d-9e07-fced133a0ad2.md) · *ft*
 - [Gold dips to 2-year low on US rate rise fears](9657e5e1-63fe-490d-8b07-69b89e6dc6d4.md) · *markets*
+- [Baker McKenzie seeks ‘swift’ split from UAE partner after homophobic tweets](a8f8c82b-48eb-4df6-ab8c-1a1ae677d7c3.md) · *ft*
 - [Tech giants’ dive follows a new Cult of Performance](5438f237-cdfe-45f7-9356-6b32684313b6.md) · *markets* (equities, technology)
 - [German drinks makers suffer as energy crisis hits carbon dioxide supplies](e1009754-3721-4769-a008-c4934284fb25.md) · *ft*
 - [Who escapes the great mortgage reset?](863d3425-306b-46fc-805d-b234db8f294a.md) · *ft*
 - [How to restructure sovereign debt](1f46e9ac-a930-4ec0-b399-0c042c9d147c.md) · *alphaville* (markets)
 - [LME faces new legal action over decision to cancel nickel trades](a84b3263-8cc2-41a3-bd0e-8ebe78319b3c.md) · *markets*
+- [EU countries and businesses criticise Brussels’ €140bn energy proposals](c455305c-76dd-4aa9-8c38-e00d41104206.md) · *ft*
 - [Climate graphic of the week: Record ice sheet melt in September as emissions rise](7c75ff11-da59-49ed-9006-a6c33c45e216.md) · *ft*
 - [Arm/SoftBank: float will not decide whether the City sinks or swims](227c26a9-9ef2-4fbb-99a7-f4c483828bcd.md) · *lex* (technology)
 - [Ukraine’s counter-offensive has left Putin encircled at home](1ca316d3-9997-4a1e-aa53-1c7b1fdd62db.md) · *ft*
@@ -94,7 +97,11 @@
 - [Britain has an opportunity to rebuild a global reputation](58e884a1-d642-40e0-af72-4073b11673bf.md) · *ft*
 - [The Lex Newsletter: banking is a reliable unreliable employer](a5de37d4-9acd-4631-ac8c-907f3c750aaa.md) · *lex*
 - [Copycat bank heists multiply as Lebanese depositors grow desperate](daa0b9ef-59f0-447c-8d9f-dbefad5ede41.md) · *ft*
+- [Narendra Modi chides Vladimir Putin over Ukraine war](d0ac0361-c101-4605-ba22-ee20f9f92233.md) · *ft*
+- [Break new ground with bulbs you’ve never planted before](c2fba6eb-ff48-4660-a018-090636ee6871.md) · *ft*
 - [The City and the Treasury have a difficult balancing act](d9054d42-3ab9-45d9-a679-60ea0dab750a.md) · *markets*
+- [UK train drivers set to strike in October as industrial action spreads](c1adf0ba-5502-43a6-a509-fbffa5dd8398.md) · *ft*
+- [Britain’s state funerals and the art of improvisation](c035dd5d-ebc7-4a03-8b8a-2f4a934f5937.md) · *ft*
 - [Commons Speaker bars Chinese delegation from Queen’s lying-in-state](e293ef14-12ee-42cf-927e-70b38da47968.md) · *ft*
 - [Investors’ Chronicle: Renishaw, Fevertree, Petra Diamonds](14580773-0861-41a9-9849-d7950ca84124.md) · *markets*
 - [Directors’ Deals: Vistry directors buy in](482ab2df-5012-4caf-9846-0e98c8455224.md) · *ft*
@@ -124,6 +131,7 @@
 - [Selfridges’ owners consider expanding to more regional cities](549a7b27-dd24-41a2-9fcf-acd5e38da369.md) · *ft*
 - [Formula One teams fear losing top staff as labour costs rise](07450f1d-933d-42eb-a732-a607b4e2ad6d.md) · *ft*
 - [Letter: Nightingale championed ventilation 150 years ago](9acbc848-4293-4cd1-86c6-3b0d0cafb065.md) · *ft*
+- [Letter: Build Now, Flowsheet Later — a BNFL motto?](ba00c7e1-db07-4736-97b9-0ea0f50394ad.md) · *ft*
 - [Letter: Some megaprojects need breakthrough innovation](4843660b-4351-4df0-b8e1-0531b36e268f.md) · *ft*
 - [Letter: How the young princess stamped her mark](0fb9838f-dcff-4951-84cb-b44141436c56.md) · *ft*
 - [Letter: Lloyd George was not as fiendish as first thought](32eb9a0d-f265-4b66-a1ef-be31c1dd2e9d.md) · *ft*
@@ -131,6 +139,7 @@
 - [Letter: How the ‘Freight Train’ folkie acquired her freezer](387dea01-3652-4198-a147-ccb809bddd1a.md) · *ft*
 - [Letter: Trump embodies the Rotten vision of anarchy](5d70834a-c60a-4442-849f-9123a67ad435.md) · *ft*
 - [Letter: British Sikh believes discrimination is a thing of the past](7b00552b-d381-4a6b-a640-5e4985b9c4aa.md) · *ft*
+- [Diary from Tbilisi: ‘Most of us feel this is Georgia’s war too’](d891dd47-b20d-449e-ae1a-6bf613d528ad.md) · *ft*
 - [The public and private faces of grief](cf416524-9b59-45e7-869b-187c1c7b9622.md) · *ft*
 - [The myth of western decadence](4b69f57e-2f1a-4a7a-b175-680e1cafa38e.md) · *ft*
 - [Company brands should keep calm and carry on](6142e2a0-4c65-45d1-aca4-b3893065ebdb.md) · *technology*

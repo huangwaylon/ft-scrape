@@ -1,11 +1,12 @@
 # 2022-09-30
 
-129 articles · [September 2022](../README.md)
+144 articles · [September 2022](../README.md)
 
 - [Liz Truss doubles down on chaotic mini-Budget](a4d6a4f5-1f71-4037-8d1e-80c8bad6fa90.md) · *ft*
 - [The idyllic beach resort run by Sri Lanka’s bloated military](0d1a9913-6242-4f55-84d7-cae1b8346507.md) · *ft*
 - [Texts show roll-call of tech figures tried to help Elon Musk in Twitter deal](83e72ea4-b288-48b7-b67c-802b9f77cc21.md) · *technology*
 - [Letter: The mini-Budget amounts to a new Tory manifesto](d76b5240-6f39-4167-abe9-5479bf211ae1.md) · *ft*
+- [Letter: Let’s hear it for the supply side!](5d6e7df8-68ef-4e97-bec8-0cdc87339069.md) · *ft*
 - [Letter: Recalling the Wilson blueprint for growth](1aec5d5d-cb7f-4dc6-86ed-536ae3bcd64c.md) · *ft*
 - [China loosens FX restrictions in response to Fed rate rise](5177e8cb-2035-40a9-ac52-215047a257df.md) · *markets*
 - [The bond vigilantes vs Liz Truss](ab6bfdfd-7cff-464f-8792-64d39b11bbce.md) · *alphaville* (markets)
@@ -27,11 +28,13 @@
 - [Letter: Remember the UK was accused of fiscal timidity in 2008](88761410-35f0-4112-9599-36a01c4899f0.md) · *ft*
 - [The week that wrecked our personal finances](b4a25b1e-6b5c-4b4a-b6ce-ff2bec96386b.md) · *markets*
 - [Gallery Fumi pushes its designers to expand their horizons](2b6b4a98-8224-445f-8133-5f98f8461f1d.md) · *ft*
+- [Victoria Beckham: ‘My customer wants to be sexy’](24b773f7-a636-4588-9b65-735a838211df.md) · *ft*
 - [Cheating accusation tips chess world into turmoil](455e051d-e927-4913-b7c2-0a4b2a5470c4.md) · *technology*
 - [Collector Gene Sherman: ‘Wealthy people can be very difficult’](191927c3-93df-4727-b57f-8ba461ed97b0.md) · *ft*
 - [Barry Jenkins talks to Amy Sherald](5a6b3fe0-7602-45f7-b979-172f288477a7.md) · *ft*
 - [The Tories have become unmoored from the British people](d5f1d564-8c08-4711-b11d-9c6c7759f2b8.md) · *ft*
 - [Lula takes dominant lead as Brazil election enters final stretch](c307c10a-03b2-4c92-bc7e-4d98a8b5a593.md) · *ft*
+- [The Design Museum’s Tim Marlow: ‘You can escape art. But you can never escape design’](80f1d94f-3a24-4e3f-a057-28c8412599a1.md) · *ft*
 - [How I won a starring role — OK, bit part — in HBO’s ‘Industry’](16377a0f-9038-4407-8c60-f8382ef533d2.md) · *ft*
 - [Vieux Farka Touré and Khruangbin confront a musical legacy in Ali —album review](24a0266d-d3e4-4a88-9158-6be53f357d3a.md) · *ft*
 - [Fiscal fisticuffs: the week the IMF attacked Britain’s tax cuts](7ebc437d-a377-40dd-9ad1-c20be0950305.md) · *ft*
@@ -44,6 +47,8 @@
 - [Five lessons from Britain’s bad week](8b34f3fc-ec08-4d6f-864b-a482217a841a.md) · *unhedged* (markets)
 - [UK house price growth stalls as rate rises bite](76587d75-14fe-4725-8c60-e50d34910111.md) · *ft*
 - [Further reading](86896c56-13e8-4f93-a800-17cae3b781b9.md) · *alphaville*
+- [Kwarteng faces test persuading UK watchdog of fiscal plans](3071cae8-a27c-4ab4-a0d4-7bb00df1d477.md) · *ft*
+- [Cineworld expects sales recovery to take two more years](3b344c61-30a9-4bfe-aeb5-76ed781e958e.md) · *ft*
 - [Japan grants Micron $320mn in deepening US chip alliance](7c7cff55-5eb1-4a2d-8527-61d8788cea17.md) · *technology*
 - [Chinese carmaker Geely takes 8% stake in Aston Martin](06ca5209-d9a2-4edc-b0cc-edd21850632e.md) · *ft*
 - [Flock Hill, the chicest sheep station in the world](2fbfe27c-ee43-46d5-a74d-a118c7eacba8.md) · *ft*
@@ -52,6 +57,7 @@
 - [Conservatives were already out of options on spending cuts](fd4e987d-b756-4f11-bc85-7bacfa460c1a.md) · *ft*
 - [Blue Note releases a second volume of uplifting covers — album review](75330395-d5b9-4749-bdb3-83f4679eebd5.md) · *ft*
 - [Bomb blast at Kabul academy exposes growing danger for minorities](549aeccd-de56-47ae-a7ec-6f958c38fc0f.md) · *ft*
+- [Lambchop: The Bible, album review — improvisatory setting and a gospel choir](f16f7f48-75fe-4458-abed-850ee6a2a872.md) · *ft*
 - [Military briefing: Ukraine forces close to encircling Russian troops in key town](5e7946da-8f98-4e10-acb6-693e9b962f06.md) · *ft*
 - [UK remains only G7 economy to languish below pre-pandemic levels](4edae69b-c82d-49fb-ae5a-03d14ca8caa6.md) · *ft*
 - [US stocks record longest run of quarterly declines since 2008 crisis](fb111f0b-95ad-4e48-a907-5aa6ad55ad43.md) · *markets* (equities)
@@ -68,17 +74,22 @@
 - [He likes understated, she likes overstuffed: is there a compromise sofa?](e1b33634-f05d-476a-a9da-b8eff8a50a08.md) · *ft*
 - [A funeral for magical thinking](c03821c6-dc47-405c-a29d-48aea1a6c49a.md) · *ft*
 - [The Old Man, Disney Plus review — Jeff Bridges and John Lithgow are stellar leads in new thriller](9f3bee36-c676-491e-920a-d31a87b7462b.md) · *ft*
+- [FT Weekend Quiz solutions](d0fce871-bac8-4f1f-a608-b0f26b00fe9b.md) · *ft*
 - [European Court of Justice must rule on green cartels, says top regulator](b21e9104-9f03-4a63-b915-9647c84b8e24.md) · *markets*
 - [FT Weekend Quiz: the Ten Commandments, MIT and Siam](c8455ff9-e53a-451e-87e5-75cc9621f0a7.md) · *ft*
+- [FT Weekend Magazine Crossword Number 609](b2b65575-f794-4307-b1ed-4f535098874a.md) · *ft*
 - [US citizen killed in Iranian attack in northern Iraq](4907861b-ac98-4836-98eb-d18fa19dae91.md) · *ft*
 - [Katherine Rundell: ‘Larger than the world’s chaos are its miracles’](7bd12f71-24b3-482d-9add-240c966875a8.md) · *ft*
 - [McKinsey charged over role in South Africa’s ‘state capture’ scandal](63385e68-e1ce-4c10-9a62-cb1be1ca30e5.md) · *ft*
 - [FT Cryptofinance: The hunt for Do Kwon goes global](5c06a9d3-913c-4074-b40e-2d3fbc72e8f8.md) · *markets*
+- [Funeral provider Dignity’s profits slump as ‘cost of dying’ rises](b7b0603f-b40f-4ee8-9c8e-e5405813d2d0.md) · *ft*
 - [Social media content ‘likely’ to have contributed to Molly Russell’s death](3f9e7abc-9fbd-4339-ab11-dac16aac91e3.md) · *technology*
 - [Outlier Britain needs a credible economic plan in a hurry](5f4386ea-b384-46d9-9767-14a2da77d1e5.md) · *markets*
 - [Japan spent almost $20bn in effort to defend tumbling yen](43bc3b84-14fe-406f-9b4f-ec73e995f382.md) · *markets*
 - [UK pension funds sell assets and tap employers in rush for cash](9d2005ba-8f5a-4e60-a980-92dd7c64689a.md) · *markets*
 - [China stocks: valuations hit record lows](18c1823d-2ae5-4de7-b6b6-44b0d1c1adef.md) · *markets* (equities, lex)
+- [Vladimir Putin annexes four Ukrainian regions](38a1ea78-5530-4eba-85e5-70c2e38024a9.md) · *ft*
+- [BofA: Treasuries could also get buried like gilts](5daae0f3-3eae-4d8d-a99f-0b99b262f56a.md) · *alphaville*
 - [Lael Brainard signals Fed concern over emerging market vulnerabilities](cb3816bb-bb62-4828-a575-aab3c54bed87.md) · *ft*
 - [This is Keir Starmer’s moment — but victory is not yet assured](52b1fdca-3e4e-4a63-b71b-40d302119dc7.md) · *ft*
 - [German €200bn energy support plan sparks ‘animosity’ within EU](f52b06b9-3932-44ca-b831-777cf68c3dc8.md) · *markets*
@@ -120,8 +131,12 @@
 - [Letter: Focus on tax cut overlooks how the mini-Budget hit the rich too](c49b05ef-7598-4d1b-b384-945a8c995621.md) · *ft*
 - [Inside the breakdown of the UK’s mortgage machine](086f8be1-5a98-4267-bfcd-7d752649c433.md) · *ft*
 - [Pharoah Sanders, jazz musician, 1940-2022](dbc8194f-9034-4f51-b7c1-8b8960545bca.md) · *ft*
+- [Liz Truss: the normie playing the rebel](bb6cc1ac-e543-4b68-9c60-d8844a90af8c.md) · *ft*
 - [Britain’s railways face paralysis as unions resume strikes](02838352-126a-4b62-8023-51fc0150e52e.md) · *ft*
+- [New Manchester arts venue shines light on city’s resurgence](2e6aa77b-b16f-4b81-b371-8ccda608c2cb.md) · *ft*
+- [Kwasi Kwarteng, the chancellor who blew up the markets](dbc6e196-27a0-4b85-8041-3bb6957cf58d.md) · *ft*
 - [The housing crisis sits at the centre of Britain’s ills](8b044c57-dbf1-4d17-a3a7-8da89f3d0243.md) · *ft*
+- [University is daunting — for a newly liberated parent](5e44584d-7cc7-4e8a-bfa7-fd2799bf806f.md) · *ft*
 - [Liz Truss lands at Tory conference with honeymoon already over](d2338eb4-4faf-4153-949d-797e78de512d.md) · *ft*
 - [German football reopens its door to private equity](1a31cd50-1abe-4e3b-b5b7-a576d0639edc.md) · *markets*
 - [UK home buyers count the cost of Kwarteng’s mini-Budget](5d76bf6a-380f-4938-92c1-7a06c891543d.md) · *ft*

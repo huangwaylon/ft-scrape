@@ -1,6 +1,6 @@
 # 2022-10-06
 
-114 articles · [October 2022](../README.md)
+133 articles · [October 2022](../README.md)
 
 - [Liz Truss makes key speech at Tory party conference](ab52ea52-be78-4059-93c4-00d05cec53d8.md) · *ft*
 - [Huawei to relaunch 5G phone despite US sanctions](0fd818a8-0858-46d4-8e77-81394935ab55.md) · *technology*
@@ -17,6 +17,7 @@
 - [Travis Kalanick-linked lobby group to fight food delivery apps](064ca2e9-67b6-4eaf-849d-302250d09331.md) · *technology*
 - [Why Big Tech shreds millions of storage devices it could reuse](31185370-87f3-4ecb-b64d-341bbc4e5c22.md) · *technology*
 - [Hollywood says farewell to Chinese investment bonanza](6958a7c0-01b5-47f2-a7c3-df613b998ff7.md) · *ft*
+- [Why Germany’s energy package is undermining EU unity](6f80d4d2-cde7-4771-895f-f92d130cd98f.md) · *ft*
 - [Vladimir Putin’s botched mobilisation triggers blame game in Russia](d6cf2d9e-e417-4768-ad5a-32083ae61b60.md) · *ft*
 - [The serial killer beside me](ec9616ca-05d1-4331-8a96-d7ee6f08cc84.md) · *ft*
 - [Larry Summers: ‘The destabilisation wrought by British errors will not be confined to Britain’](20117143-2084-4ac1-98a5-5c48fae7fc23.md) · *martin-wolf*
@@ -29,15 +30,20 @@
 - [Why Japan remains the biggest investor in the US](7d82485f-0668-4823-b9d3-ca59d6ad4913.md) · *ft*
 - [Rustbelt renaissance: Pittsburgh becomes an FDI standout](2da8f284-59f6-42a6-a154-aa58caf7e4b6.md) · *technology*
 - [Central banks face recessionary dangers](4d37f6f0-d57e-41da-aa28-d63788908ca1.md) · *markets* (equities, technology)
+- [US states’ LGBT+ and abortion policies prompt concern among overseas workers](45f7faaf-6f92-4581-a881-cfb11ac3057b.md) · *ft*
 - [Protests show Iran’s social contract is broken](e1e7c82f-bcba-49dc-832e-12498cba9051.md) · *ft*
 - [How Elon Musk became Wall Street’s juiciest trade](f362ca2f-4264-4ddc-84cc-3e476c1f956a.md) · *technology*
 - [US lashes out at Opec+’s oil cuts](7c9bb8d5-421a-4ff8-8dbb-aaceb1f8607b.md) · *ft*
 - [Why some leaders are happier than others to go to Prague](25a8b7dc-e398-4a2c-9482-3f3f25fe132a.md) · *ft*
+- [Mortgage bonds at the epicentre](5f401b97-9334-4f32-a245-2b6d87ab307e.md) · *unhedged* (markets)
 - [Eight ways Elon Musk could still get out of buying Twitter](3ca480f5-3077-4d7b-83d3-21d4d68bfd7c.md) · *alphaville*
 - [Zambia’s chance to set the global financial architecture](e8e95a2d-97bd-46ab-b55d-6542a9e92ad3.md) · *alphaville*
 - [Former Rusal chief launches London’s first mining Spac](69dd7232-adf6-4e5e-abe0-3505ddbac413.md) · *markets*
 - [Do Kwon denies prosecutors froze $67mn of his cryptocurrency assets](23244b9f-ba86-4941-94c6-6ab0025fa550.md) · *markets*
+- [Shell signals end to record profits run as refining margins drop](31dad9c5-1799-42c0-bc7e-b08f441559e1.md) · *markets*
 - [The Vision Fund shrinks, and AirPods head to India](18f8a5fc-65c6-4cf7-9404-bdc754c79830.md) · *technology*
+- [Wall Street stocks close lower as investors scrutinise economic data](445d8e20-1e8b-44e9-9b6a-defe48005cd9.md) · *markets* (equities)
+- [Tories are the most powerful part of the anti-growth coalition](5ee51b8c-ee78-472c-90c1-9870f4910d78.md) · *ft*
 - [US to boost gas exports to Germany under deal with EnBW](064437a4-2c60-4962-b722-d669d71e914a.md) · *markets*
 - [Take a shopping trip](d05bad1b-70c7-4336-b4a2-76adc514eef3.md) · *ft*
 - [The cracks in the Cult of the Dead Leader](94e6f397-4a5d-4a8a-b6dd-9eb4cdc48228.md) · *ft*
@@ -48,6 +54,7 @@
 - [Opec+ and US escalate oil fight](17c4d291-cda6-444b-b85f-057723795596.md) · *markets*
 - [BT staff step up strike action as Virgin Media O2 offers pay rise](9938f4b4-008c-44b4-bf61-e1766f868b56.md) · *ft*
 - [Suede’s new songs outshine old favourites in return to Camden](ea5a58b1-9479-4c11-9af2-c83c42c123ca.md) · *ft*
+- [Elon Musk’s Twitter takeover saga: a timeline of tweets](b0b49bc2-9d6e-4e0d-8962-a0f60185947c.md) · *technology*
 - [LME seeks members’ views on banning Russian metals](dd2e97c0-9376-45b6-8ec8-a2783bee233f.md) · *markets*
 - [French author Annie Ernaux wins Nobel literature prize](8e5ed890-b28d-4d8f-9613-b2a9b4f6d938.md) · *ft*
 - [Britain needs a growth strategy for the second machine age](cd71b0ec-69c4-40ba-9efd-cb4455a709ad.md) · *technology*
@@ -56,6 +63,7 @@
 - [UK households urged to reduce energy use to avoid winter power cuts](f0da82e8-4caa-40a5-88ef-591df08bb190.md) · *markets*
 - [IMF chief issues gloomy assessment of global economy](c7ef582f-15e9-440c-be0d-8d021096904d.md) · *ft*
 - [Viasat’s Inmarsat deal risks making in-flight WiFi more expensive, says CMA](4e1e8104-9478-41c9-a859-ce8b60db3ec8.md) · *technology*
+- [Israel-Lebanon deal on maritime border dispute falters](4aa56f5d-288c-4d79-81ee-f33b22947293.md) · *ft*
 - [Kuehne + Nagel: downturn is dragging anchor for logistics group](c4e12eaf-7ef9-414b-8be6-9b765458bff9.md) · *lex*
 - [Five stars for the Royal Ballet’s Mayerling — review](d01c7eb3-9045-40e2-acc1-24c737f00c12.md) · *ft*
 - [UK businesses predict record price rises will offset higher wage bills](adde5df7-aff1-4049-95d2-ee308981311c.md) · *ft*
@@ -63,7 +71,9 @@
 - [ECB warns of potential for ‘self-reinforcing’ inflation](bcade33b-969e-4fb3-bd0a-192425112b4a.md) · *ft*
 - [Porsche overtakes VW as Europe’s most valuable carmaker](10096d96-2ef1-4ece-946f-8e819676cbd2.md) · *markets*
 - [As Liz Truss flounders, new Tory tribes are emerging](f59f6b32-f7de-415e-92c2-032285eb3f9b.md) · *ft*
+- [Cruise line debt: pandemic leverage is hurting buoyancy](459674d2-771a-442f-854c-9e579c226bb9.md) · *lex*
 - [London homebuyers home in on Herne Hill](07bdf94b-701e-4dc5-8cd0-434506392eef.md) · *ft*
+- [FirstFT quiz: the week in news](80979d33-f570-4754-94d1-cc0af004c411.md) · *ft*
 - [Know your placemat](15fadd6e-1cd6-4e68-8acf-318148a56321.md) · *ft*
 - [When McKinsey Comes to Town — inside the global consulting giant](fec621b4-1b4b-493b-8339-7b77612536fe.md) · *ft*
 - [Nothing Compares film review — Sinéad O’Connor’s defiant life in pop and protest](d2de68a8-c040-468a-aceb-254bad6fdb62.md) · *ft*
@@ -71,15 +81,19 @@
 - [Headaches in the boardroom](f44b97a1-cedb-4c8e-a0f0-e3cb04b03102.md) · *martin-wolf*
 - [BoE/gilts: global investors should shun this distorted market](f8dfa1f6-1e5a-4016-857f-240b0166ba70.md) · *markets* (lex)
 - [Munich Re cuts coverage for oil and gas projects](50e8691a-7ce4-413f-b1ea-22d37885b28b.md) · *markets*
+- [Strikes by energy workers hit French fuel supplies](121fecdf-5a0d-4587-afb6-b770f88f8809.md) · *markets*
 - [Four flashpoints that could threaten financial stability](5fb85f38-dcdc-4550-a164-2a3fdd7ae612.md) · *markets* (gillian-tett)
 - [UN human rights council blocks debate on China’s abuses in Xinjiang](e00c7c4f-f28a-4d6e-b9a4-eb89df8d6d81.md) · *ft*
 - [The battle for control of the global oil market](96265599-5f0c-4cbe-b508-c4900c380224.md) · *markets* (ft-view)
 - [Are we really free from gilts?](9d4ebca8-4a01-4e09-8b9b-f3ec8eddb154.md) · *alphaville*
 - [US says ‘nothing off table’ in response to Opec+ oil cuts](b9389843-85d4-4ca7-9540-903503a1fffb.md) · *markets*
+- [HSBC/Canada: Vancouver manoeuvre would give respite from Ping An](88d94c04-7282-4ae9-9457-0c78192dfbf0.md) · *lex*
 - [Prince Harry among those in joint legal action against Daily Mail publisher](ad5ac5e2-177c-4dbd-b88d-068a3e8415da.md) · *ft*
 - [AI’s sudden big leap forward into usefulness](60548299-fcf4-4f28-90fa-1e2151bd87c5.md) · *technology*
 - [Avanti granted stop-gap extension to UK’s west coast rail franchise](9045ebbd-3b2a-4d34-ad5f-a4157b9cccc1.md) · *ft*
+- [Truss backtracks on cuts to 91,000 civil service jobs](2ec7e01c-948b-4a71-ba08-2fdd6f1c6ee9.md) · *ft*
 - [UK to sign deal with EU energy partnership amid thawing relations](e7faef6b-f2a3-4622-a51b-896b7d25e45d.md) · *ft*
+- [FirstFT: Mass US pardon for ‘simple possession’ of marijuana](0fe24904-b566-4059-970e-27b59ed11703.md) · *ft*
 - [Tiger Global slows pace of investment with scaled-down fund](cb46c2fa-d5c8-4543-bb35-bbf37fc369cc.md) · *markets* (technology)
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](042a7e47-d330-461e-b4fb-fdb9da6237b2.md) · *ft*
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](0f48c6f6-c296-4e0c-82a8-a0a94af5c949.md) · *ft*
@@ -87,11 +101,13 @@
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](589c884c-f356-4d9a-90af-240cf4e6668d.md) · *ft*
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](5c6c1622-0e10-47d8-b4e2-e473437c1ae7.md) · *ft*
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](5f72163c-f39b-4df7-92fb-fc115cb876ad.md) · *ft*
+- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](6030e709-a12c-4d61-aa16-a7b0dafeba02.md) · *ft*
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](6b843eb9-9655-4ba2-bb49-2248b7e083b1.md) · *ft*
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](6ffddd8e-0475-45a1-832d-1fea32fb3b69.md) · *ft*
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](741f92bb-28ee-44bc-946c-e570de496456.md) · *ft*
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](74793b73-902b-4f73-addb-da05dcc37184.md) · *ft*
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](7d4d3844-a990-4fe8-95b2-45acb68bfc01.md) · *ft*
+- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](87950b99-dd53-43cd-a70f-5177df4f22a2.md) · *ft*
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](881251cf-9d93-46b0-b5d5-90bf42b638ca.md) · *ft*
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](8aab9582-a9a0-4ee5-8e77-9a68b01e0b45.md) · *ft*
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](8bf467c3-f00a-42e7-99e5-39d34fc2ac79.md) · *ft*
@@ -106,10 +122,13 @@
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](d2e90bc2-c88e-4e64-a436-7bf24fa51463.md) · *ft*
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](d5fcb9b6-480c-42d0-983f-8cdb6e27bd6e.md) · *ft*
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](d6593bb6-881f-406d-8a7a-2c3979b63d1f.md) · *ft*
+- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](d856dcd4-3a6b-4c13-bb8c-2e8c011eeccb.md) · *ft*
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](df6ede63-e2d2-48eb-bba6-f2ff093c9656.md) · *ft*
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](e9ca4d10-e399-47e7-b4be-48fbe471ada4.md) · *ft*
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](ea22835f-b620-4233-bc25-c61783ef8f43.md) · *ft*
+- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](f03512a0-130a-40e5-8ad8-812d792661c3.md) · *ft*
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](fb5b1220-d943-4af3-b24d-613be423b661.md) · *ft*
+- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](fddb587b-f483-4088-99ae-e453d096d5a1.md) · *ft*
 - [Letter: Some reasons why growth may prove elusive](cee61ef0-0b2e-4851-a68a-8c9c8f40be45.md) · *ft*
 - [Letter: Here’s the charge sheet for liability-driven investing](f9d24d0c-2c00-46aa-bc1d-0f91671267bb.md) · *ft*
 - [Letter: If Truss taxes land, she won’t need spending cuts](eee368ac-19f6-488c-bdd3-deb29473a426.md) · *martin-wolf*

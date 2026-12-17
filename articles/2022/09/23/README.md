@@ -1,6 +1,6 @@
 # 2022-09-23
 
-147 articles · [September 2022](../README.md)
+154 articles · [September 2022](../README.md)
 
 - [Letter: Questions are the same, it’s the answers that change](ccb2803b-fff1-4c6b-b2ed-ff3207dadf9d.md) · *ft*
 - [Letter: A compelling piece of writing on student anxiety](8e8d4a8b-1e38-4cfc-87a8-7d06ea4292ba.md) · *ft*
@@ -9,6 +9,7 @@
 - [Flood-hit Pakistan should suspend debt repayments, says UN policy paper](31061741-16a1-49fe-a495-6d7dbd3c886a.md) · *ft*
 - [Protests after Putin calls up 300,000 reservists](4e3dd2fb-d3f4-4865-b0e9-0be4310e4f6a.md) · *ft*
 - [CloudKitchens: Travis Kalanick start-up cannot stay in the shadows for long](20e61fba-e1c5-48b2-a805-a7dcd71819fb.md) · *lex* (technology)
+- [Letter: Thankfully, the Queen ignored this royal advice](7f5e9ca7-3623-4e78-a600-12d992723f00.md) · *ft*
 - [Letter: The King’s commitment to saving the planet is clear](01ed60d4-871a-41f9-9252-89290b226745.md) · *ft*
 - [Letter: UK must adopt an export-led growth strategy](2903b48d-faae-4288-8193-9a1ed3228595.md) · *ft*
 - [The age of the retail kingpin is not over](7aa6e10e-d782-4e9e-acc2-806539823abc.md) · *ft*
@@ -32,6 +33,7 @@
 - [Only 25% of thematic funds are successful, research shows](3f3fd3ae-9e39-4020-8075-4989ba68bb0c.md) · *markets*
 - [Alzheimer’s drug trial brings pivotal test of maligned brain plaque theory](ebc556fe-c8f8-46bd-b0a0-1671284c075a.md) · *ft*
 - [Energy crisis leaves Germany’s toilet paper makers struggling to clean up](3fa477c0-73a1-4054-b791-7c9a281697e2.md) · *markets*
+- [Germany joins Poland and Baltics in push for harsher Russia sanctions](73b75973-f6eb-4838-80fe-771556881b9f.md) · *ft*
 - [Economics may take us to net zero all on its own](967e1d77-8d3c-4256-9339-6ea7025cd5d3.md) · *ft*
 - [Experts answer your mortgage questions](18f2fe52-9b58-4de5-9a5b-1a38a7af796c.md) · *ft*
 - [Italian expats report irregularities with mail-in ballots](0064a522-e31f-47e6-aaae-3250f5e8fe40.md) · *ft*
@@ -92,8 +94,11 @@
 - [Andrew Edmunds, restaurateur, 1943-2022](44a0c11e-8355-4287-bfd0-fd0b282a68fb.md) · *ft*
 - [UK union leaders react angrily to proposed new curbs on strike action](ed0fff2f-4e15-43f4-a7fd-202068caa729.md) · *ft*
 - [UK stamp duty cut unlikely to help first-time homebuyers, say experts](f18c540b-1cac-404d-b517-ea1704904964.md) · *ft*
+- [Kwasi Kwarteng’s fiscal plan gives City of London ‘a big smile’](6ebf6b85-0a14-4266-8b4a-87cda0b7ac4f.md) · *ft*
 - [UK paves way for large expansion of onshore wind](e10ac4ec-ab4e-452f-ad30-72a4af2d5f2f.md) · *ft*
+- [The City contemplates its love-bomb Budget](661fb5d1-c597-4ae3-b1c1-1e91b1d857b7.md) · *markets*
 - [A ‘mini-Budget’ for those on maxi incomes](cdbf7a95-8ddf-48df-a9fc-8e40100caac7.md) · *ft*
+- [The FT’s quick guide to the UK fiscal statement](98595e6c-77ea-4247-8dc9-6c685a8cd99f.md) · *ft*
 - [Kwarteng and Truss hit the pound running](05a3c185-2e93-484f-bc56-380186230a1f.md) · *ft*
 - [Private equity parties on French Riviera and targets retail investors](d0046c45-8e7e-448b-abac-6523186023a6.md) · *markets*
 - [Kwasi Kwarteng promises to speed up UK infrastructure projects](8dac9188-367a-48b6-8630-be3218a3c99f.md) · *ft*
@@ -122,6 +127,8 @@
 - [Climate graphic of the week: Rare ‘triple dip’ La Niña threatens more floods and drought](cdd6ac15-d400-4aaf-8c8b-2961744e6219.md) · *ft*
 - [Market alarm tests Kwarteng’s will](819ed6b4-6aef-4be1-bfa7-501f5ee8d637.md) · *markets*
 - [Finland to close borders to Russian tourists after mobilisation order](b12e20c0-cb57-4f2a-9f7d-4b72adaf4afb.md) · *ft*
+- [The big British economic gamble](70d8d42d-d6ad-4fa1-bb59-a8106c7c309b.md) · *ft-view*
+- [Kew’s kitchen garden is fit for an eco-King](477d98e4-956d-4099-89ae-54e1bb55c604.md) · *ft*
 - [Kwarteng rolls the dice to try to kick-start UK economic growth](ba515daa-0a14-4455-af9e-bd206b7787d8.md) · *ft*
 - [Letter: Predictive text really gets its knickers in a twist](bd1e596e-86ca-4783-b994-44284e5ab554.md) · *ft*
 - [Letter: What are you giving Dad for Christmas, Harry?](e67ed1e0-8515-43df-8d57-20800a69650e.md) · *ft*

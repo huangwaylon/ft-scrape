@@ -1,6 +1,6 @@
 # 2022-09-09
 
-146 articles · [September 2022](../README.md)
+147 articles · [September 2022](../README.md)
 
 - [Letter: Wartime windfall tax and grandfather’s bus company](0b3ff6ee-7de7-49bf-869d-62ab87295462.md) · *ft*
 - [Letter: Sticks and stones](a030b0ec-3e04-4c69-a9b7-4566dcefbafe.md) · *ft*
@@ -17,6 +17,7 @@
 - [Businesses must focus on ability, not disability](5f46cb63-087e-46e0-b82f-f5b22724a8d1.md) · *ft*
 - [Foodtech start-ups push bean-free coffee and chocolate](26f33012-5e50-448a-bc45-35b7811e1096.md) · *ft*
 - [From a boat near Orkney, glimpses of wanton destruction under the sea](5ea1fed5-b7e2-44b9-8863-80d62bbde497.md) · *ft*
+- [Personal inflation calculator: what is your inflation rate?](95745636-2d21-46aa-b0f1-6bda1c0fdd0b.md) · *ft*
 - [Anti-ESG ETF gets off to a roaring start](a8ce3918-59c3-4bca-8832-2a475a2c1124.md) · *markets* (equities)
 - [What is your personal inflation rate?](d1dc8d79-b0aa-4e44-b09e-083fe3e4fbf1.md) · *ft*
 - [Populist Sweden Democrats seek ‘seismic’ election breakthrough](2239a8c1-4fbc-4c29-b9fc-47d4898bfb1e.md) · *ft*

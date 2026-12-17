@@ -1,6 +1,6 @@
 # 2022-09-15
 
-129 articles · [September 2022](../README.md)
+142 articles · [September 2022](../README.md)
 
 - [Guo Guangchang’s empire under scrutiny as Fosun shares fall](eb25137a-13eb-43e1-b765-1b700be1d6c4.md) · *ft*
 - [Patreon: fight for talent makes creator economy more costly](31e13c3f-9d29-44a2-ba38-4b44b9269eaa.md) · *lex* (technology)
@@ -11,6 +11,7 @@
 - [A worsening migration crisis in the Americas](eba8e21e-9c7c-4b88-b8e4-73d29e381101.md) · *ft*
 - [Minx, TV review — when a porn publisher and a feminist collaborate](6dd2952e-dcf8-4ba4-877a-503a7bcbb2cc.md) · *ft*
 - [Behind Lars Windhorst’s scramble to repay H2O](b58fe864-c484-41b9-9aa3-388a207ddbba.md) · *markets*
+- [The left needs to rediscover its fervour for free speech](5d672df5-5f66-43ce-8f77-bf9a29b99745.md) · *ft*
 - [Olaf Scholz pressed to send German tanks to Ukraine](cd12e3c7-f016-41ea-84aa-6d592adc6fe9.md) · *ft*
 - [Fortress China: Xi Jinping’s plan for economic independence](0496b125-7760-41ba-8895-8358a7f24685.md) · *technology*
 - [Citi insists its new Málaga office isn’t a gimmick](f77ecc75-e8f5-40d1-ab93-da1a7a4b268f.md) · *ft*
@@ -25,6 +26,7 @@
 - [US and EU step up pressure on Turkey over Russia sanctions](95243a73-22c8-447e-bbae-a10a206d7e9e.md) · *ft*
 - [Workers’ push to link wage rises to inflation unsettles central bankers](3af9cfb0-df3d-4e64-9411-7747515577df.md) · *ft*
 - [Bridgewater unit ramped up bets on China Gold ETFs in Q2](83fe4012-860f-46f9-b4bc-5a0fbc441b54.md) · *markets*
+- [A worsening migration crisis in the Americas](181bfa20-1e4b-41ef-9222-0e09072e33f8.md) · *ft*
 - [Russia faces defeat in Ukraine](966573a6-c7d3-4949-9672-524cf59ffb9d.md) · *ft*
 - [Artist Lorenzo Quinn scores with World Cup commission](7a97cac3-f6cd-4c6b-8b16-5a0b11a92654.md) · *ft*
 - [Putin and Xi: still partners with ‘no limits’?](78f43811-48d7-463d-aa34-e9f9a6713ab6.md) · *ft*
@@ -40,6 +42,7 @@
 - [Wall Street stocks slide as investors look ahead to Fed rate rise](90b3b775-8b13-457b-8a4f-f903c47c234a.md) · *markets* (equities)
 - [Bankers’ bonuses: optics are less important than outcomes for Truss](d4561116-3432-4a79-8797-9a1550d6bbf2.md) · *ft*
 - [South Korea looks at ‘contingency plans’ to stabilise the won](6db5206d-28e7-48ce-84a5-e93b25c23296.md) · *markets*
+- [Berlin’s Humboldt Forum museum opens amid controversy over power and plunder](5520725c-0064-4f3d-9d1d-a425ecbec358.md) · *ft*
 - [Skandal: Bringing Down Wirecard film review — FT plays lead role in bizarre but true story](812d2446-0e85-4626-a106-ec6f031b54eb.md) · *ft*
 - [EDF warns hit to profit from nuclear outages will reach €29bn](a9966ad5-e1a2-4bed-b702-ca662f0b44c0.md) · *ft*
 - [Economics lessons from the Ukraine war: expectations matter](59197e25-a7e4-47b4-9866-a833bbe8843f.md) · *gillian-tett*
@@ -47,6 +50,8 @@
 - [The Pem, London: some of the best food in town](d04d78c4-1995-4389-828e-e23ce6af8ab0.md) · *ft*
 - [How to reboot men for the age of gender equality](a24b6b5e-57d6-42ee-b343-dcaf8195cea4.md) · *ft*
 - [Hot property: five homes for sale on Italy’s Amalfi coast](ee34da92-d012-44ee-a32c-ab1064ac90bd.md) · *ft*
+- [Patagonia founder hands company to trust to tackle climate crisis](18b65e37-945a-4237-ae48-31ab1906ec58.md) · *ft*
+- [Joe Biden secures deal to avert US rail strike](17fd7721-a99a-47a6-ac95-918f8e563c5f.md) · *ft*
 - [Sensation: 25 years on from the show that made stars of Damien Hirst and Tracey Emin](aaf6bd37-9aa4-49bc-9ca0-57a077a2a3aa.md) · *ft*
 - [Why US shale won’t come to Europe’s rescue](56420a90-3347-444f-b310-5fefe8be0ff4.md) · *markets*
 - [The rollercoaster ahead for the economy and investors](4eb4cf2d-be59-4fb9-bef9-5e0dd9e8b031.md) · *markets*
@@ -57,6 +62,7 @@
 - [Public confidence in Bank of England’s inflation stance at record low](8a54d5b7-485a-4050-a8d5-ac3ed98a166b.md) · *ft*
 - [The mini-Budget is taking great risks with the public finances](5ac3d48b-f23b-43c7-8271-c1ea8e35aba2.md) · *ft*
 - [Fosun: sell the trophy assets first](69c6b380-77e1-4142-a56f-74caf62b7cbd.md) · *lex*
+- [White House sounds alert on inbound Chinese investment](2a19f0be-ec24-4123-b035-cb48273f2542.md) · *technology*
 - [UK brewers hit by soaring price of carbon dioxide](1899f5c0-498b-4606-8627-22df949aec96.md) · *ft*
 - [The FT Alphaville genesis story](addeb444-8d6c-4450-9c1e-b6c8a8f60c93.md) · *alphaville*
 - [Adobe to buy design company Figma for $20bn](01c8cd15-f5b8-457a-8301-fb89413ee407.md) · *technology*
@@ -75,6 +81,7 @@
 - [The active comeback!*](51781bbc-52b0-4137-9fe6-7cd4f4d9e7ae.md) · *alphaville* (markets, equities)
 - [Public queue miles to see Queen Elizabeth lying in state](b4e6c018-a553-4f7d-b8e2-89d64bfa17b4.md) · *ft*
 - [Schiphol airport chief resigns over flight disruption](af6128b7-d593-4169-9af5-9f6664d30a79.md) · *ft*
+- [15 stylish ways to work the embroidery trend](57304f20-7360-4970-a170-71c653591ce6.md) · *ft*
 - [Animal House by James Brown — the pie-eyed piper of Loaded](79a6d25b-b00d-445e-a811-5b5cbb492ac2.md) · *ft*
 - [Truss’s ‘cakeist’ approach to Northern Ireland](723edb6f-32f8-4c8c-8f07-1571695211a1.md) · *ft*
 - [The government will need to do better than Big Bung 2.0](c9eef931-1a8e-41ae-9b89-e7e359520ca5.md) · *markets*
@@ -83,17 +90,21 @@
 - [Funny Pages film review — scabrous and sad comedy of comic-book obsession](7c00908d-68f2-44c9-808a-f1853333f7be.md) · *ft*
 - [Julia Roberts and George Clooney rekindle old romance in Ticket to Paradise — film review](bd66a2ff-0ae7-4d70-80f2-dc91bf8aaca2.md) · *ft*
 - [World Bank warns higher rates risk causing global recession](d95de774-e4e4-4864-a5fd-a0f696ee6728.md) · *ft*
+- [US home mortgage rates top 6% for first time since 2008](3a37400a-de2b-4a59-9a2d-bc834453d074.md) · *ft*
 - [The IMF must step up to help Ukraine](04741149-dc74-42a6-ab4b-a847e2b7dbe6.md) · *gillian-tett*
 - [European gas traders dare to dream prices have peaked](c112f80e-fef5-4bbc-bfaf-cc357bdbf991.md) · *markets*
+- [Adobe/Figma: big premium makes deal not so picture perfect](4ed2cd31-5c54-46ea-afcc-57706c1fb180.md) · *lex* (technology)
 - [Russia steps up missile strikes to slow Ukraine’s counteroffensive](8d532bbe-5291-4685-8fb4-82816b0e66a6.md) · *ft*
 - [The Truss government sends a signal to the City](bbce8bda-2949-4ce6-abd3-3fac1bd499de.md) · *markets* (ft-view)
 - [AIG’s Corebridge slips after market debut in ominous sign for IPOs](ef965d28-130a-408d-a66f-76d36b052b5a.md) · *markets* (equities)
 - [At New York Fashion Week, the party’s not over yet](9d6cbc34-3c12-4bee-840a-652e0d2e4c7a.md) · *ft*
+- [Joe Biden’s Covid-19 tsar warns millions risk losing access to treatment](43852557-ac11-4e88-a7b6-f83b01956e54.md) · *ft*
 - [Dissecting Adobe’s dumb deal](6a082b1d-3ac6-48e7-b680-eb13e0057b32.md) · *alphaville* (technology)
 - [Queen to be buried in private service at Windsor after state funeral](78e30db8-5812-4202-8165-5c1c84f46809.md) · *ft*
 - [Liz Truss plans last-ditch bid to persuade SoftBank to list Arm in London](0472054e-669c-4a46-aa6e-424bb810b227.md) · *markets* (technology)
 - [Climate change intensified Pakistan rains up to 50%, report indicates](f64c5592-70da-40aa-aabd-35c5ad86af9e.md) · *ft*
 - [FirstFT: US mortgage rates top 6%](717e4f04-23f4-4e3f-b196-4bbd53a98c01.md) · *ft*
+- [US companies to be rewarded for clawing back pay from staff who break law](2583b36a-0e01-4964-9cb6-bb527536e570.md) · *markets*
 - [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](05a21821-7b1c-41e0-b44d-841de41f4c12.md) · *ft*
 - [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](05b09a6a-01ca-426e-8cca-c2bd890c0ff7.md) · *ft*
 - [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](0a1fe379-fb5e-400c-9337-e95c6806ca4a.md) · *ft*
@@ -120,12 +131,14 @@
 - [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](ce284a8f-d126-4f7d-8867-a1b43c32399e.md) · *ft*
 - [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](d0d0b5ab-c55b-488a-a83d-355d48daa926.md) · *ft*
 - [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](d45c7038-5e5c-4575-8b00-9b3731d0366f.md) · *ft*
+- [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](d70f6ea8-2289-4850-8881-8856f47fb35c.md) · *ft*
 - [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](dc9217d8-4ba4-4a5a-a3b6-860eff03ccea.md) · *ft*
 - [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](e010e064-a4fb-45f4-b351-3e5b0cca898e.md) · *ft*
 - [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](e6a29023-15a0-441d-819c-034b0c4092a2.md) · *ft*
 - [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](f5bf73b4-6978-4065-b9ad-850ed6515418.md) · *ft*
 - [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](f87e928c-8c28-4a47-bab9-14742676daa7.md) · *ft*
 - [Live news updates from September 16: India’s Modi chides Putin over Ukraine war, Sterling hits 37-year low](fffc48de-d2b9-4ab2-add2-38c730ccf691.md) · *ft*
+- [FedEx shares plunge after profit warning linked to gloomy economy](bf0076e4-6030-41a9-b36a-64d62f5e695a.md) · *ft*
 - [FT Crossword: Number 17,201](be01d1b7-df68-4443-9f99-4af6741841c4.md) · *ft*
 - [Letter: Judge Japan not on its EV sales but its hybrid success](a951262c-1c17-467e-b500-f130a63c6eb4.md) · *ft*
 - [Letter: Here’s the choice — grey survival or going green](d7c2c3bc-391e-44cb-b8b1-fc500eb74fa9.md) · *ft*

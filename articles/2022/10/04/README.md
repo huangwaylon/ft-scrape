@@ -1,10 +1,14 @@
 # 2022-10-04
 
-112 articles · [October 2022](../README.md)
+142 articles · [October 2022](../README.md)
 
+- [Bolsonaro and Lula face run-off in Brazilian election](5f692e2f-1146-43f9-b313-329d9344d248.md) · *ft*
 - [India will overtake US as Unilever’s ‘largest business’, says Hindustan chief](91f84f4d-62ff-40c7-a2a3-a397dab2c323.md) · *ft*
+- [China demands foreign diplomats provide floor plans of Hong Kong missions](c837e937-a14f-4f1f-bf6b-a65628b78422.md) · *ft*
+- [Tesla/Mobileye: driverless car chase is speeding up](178c2da4-22e4-46ed-bd9e-b0cd6df11c39.md) · *lex* (technology)
 - [Japan moves to fill Asia’s $40tn energy funding gap in China’s stead](f1544826-06f3-4587-a06f-03207a5be2c3.md) · *ft*
 - [Forget about a new Plaza Accord](2d2e1826-28a8-4642-b645-19769e7a0464.md) · *alphaville* (markets)
+- [What are the best at-home beauty gadgets?](73821c01-5164-4313-b3e2-3b4dfbd8b42a.md) · *ft*
 - [Letter: IMF is just doing its job, calling out the UK’s stance](0aa1fdcc-93a0-4bc0-89c3-2209f625d895.md) · *ft*
 - [Letter: Ukraine war shows good sense of Attlee’s deterrent](2c511360-c0e3-45d4-8423-9706838ee6b8.md) · *ft*
 - [North Korea fires ballistic missile over Japan](48bd0e68-5f2f-4906-aec4-569ea544689e.md) · *ft*
@@ -14,19 +18,26 @@
 - [‘We’re minor losses’: Russia’s mobilisation targets ethnic minorities](ae06c532-e1ff-488a-b77c-cb93422d3dd7.md) · *ft*
 - [Ukraine demands more stable financial support from EU](cb65e395-cebd-4330-bcfb-0956f5cea432.md) · *ft*
 - [US considers first over-the-counter birth control pill](19599dda-7f4d-41d3-8b27-5eb16aadb458.md) · *ft*
+- [The spectacular solitude of the ‘Desert of Wales’](40f5024b-c3ab-4fdf-b5e5-56d6bd2ed2c4.md) · *ft*
 - [Making the poor poorer is a false economy](3fb982c2-792e-496f-8488-237f43fc2db7.md) · *ft*
 - [Russian oil price cap would save emerging markets billions, US says](5f102e4e-e92b-482c-adb9-86d66c919673.md) · *markets*
 - [Credit Suisse faces the meme army](b2b078a1-9b5a-4c51-bbe2-e07cebe05230.md) · *ft*
+- [Germany faces prospect of slashing energy exports, grid operator warns](3871c752-3ae8-42b6-a4ca-2b0b44e9d1bc.md) · *ft*
 - [Plumbing group Ferguson bets on windfall from new US chip factories](012c7797-fc36-4ba5-8072-2cdbdc20ee48.md) · *technology*
 - [H&M ‘cautiously positive’ about China after consumer boycott](877068c6-d9de-412d-bf13-97df030ae100.md) · *ft*
+- [The ever-expanding job of preserving the internet’s backpages](d5dbec16-3c10-4f9e-abf2-4145dd757cdc.md) · *technology*
 - [Arm loses 40% of UK staff gained in SoftBank years](932c6422-f7c8-4f61-a1ad-51cea238e2fb.md) · *markets* (technology)
 - [European tech must learn to embrace failure](d3424e80-163a-4689-8737-d3bb8ebf4c15.md) · *technology*
+- [China’s property crash: ‘a slow-motion financial crisis’](e9e8c879-5536-4fbc-8ec2-f2a274b823b4.md) · *ft*
 - [Military briefing: Which nuclear weapons could Putin use against Ukraine?](f6cb177d-7ba1-48fe-8d79-963d4b32f853.md) · *technology*
 - [Polymetal seeks new home as sanctions hamper operations](c5d2e779-5d9f-4c06-8d94-af354011ca60.md) · *markets*
 - [The volatility virus strikes again](d40e9ae1-84a3-45bd-90fd-642366f82a28.md) · *markets* (equities)
 - [Letter: Forecasting can help decision makers manage uncertainty](af54883f-16a6-4872-a183-f776d0a3b2ca.md) · *ft*
 - [How big is the capital hole at Credit Suisse?](8e6e7255-ca94-4a82-8ca8-20fc25ef3785.md) · *markets* (equities)
 - [The UK tax cut and pound U-turn](7ddbaffa-86c4-419f-9b6c-9119c171a0c3.md) · *ft*
+- [Hybrid warriors and the war in Ukraine](e03a73ae-ea5b-4be1-81a6-13a19df1b830.md) · *ft*
+- [Nascent pan-European grouping to hold second meeting in Moldova](f627ec5b-90c7-443c-bd7f-19af9cf494b5.md) · *ft*
+- [You will not see the next crisis coming](ba805479-50aa-451a-9e64-5edcde603f63.md) · *unhedged* (markets)
 - [Legal & General moves to reassure investors over pension fund turmoil](a56e8df6-ab95-4bef-9322-49d79e0ffc63.md) · *markets*
 - [Naver shares slump after acquiring second-hand clothes platform Poshmark](07c3f68d-b5a3-45c0-a8ad-c213b0acf335.md) · *technology*
 - [Further reading](726d8ded-f265-4e5b-aeb3-49d4edf0fc74.md) · *alphaville*
@@ -34,8 +45,11 @@
 - [Saudi Arabia’s oh so green bond offering](dc463877-9c07-45f2-9c0a-0bdd998b2e15.md) · *alphaville*
 - [Tory discord over government spending is bigger than Truss](84015efc-4d01-41a6-abd2-2cd183061a0e.md) · *ft*
 - [Rebel Tory MPs accused of staging ‘coup’ against Liz Truss over tax plan](bf4582ad-b278-4591-b9d7-677fcb0893b2.md) · *ft*
+- [The bubble car reborn](e9ca11a8-566d-4020-9937-1554afc9b799.md) · *ft*
+- [The tragedy of Truss is that she has a point](d8d09faa-19d7-48e7-907e-b788d574cf32.md) · *ft*
 - [HSBC explores $9bn sale of Canadian business](2abb11f0-d921-4fce-b8f0-e9ce22d90d9e.md) · *ft*
 - [The Saudi-US oil alliance nears the brink](9532f887-7cb2-4b38-abe3-6440581818dd.md) · *markets*
+- [War games exhibition explores uneasy union of conflict, tech and entertainment](9328d339-0d7a-4494-9485-07e6e2df32f0.md) · *technology*
 - [Saudi Aramco chief sounds alarm over global oil capacity](109f0789-aac5-4fd8-9247-15856f5316c2.md) · *markets*
 - [UK regulator criticises insurers on handling of Covid-related claims](e0577fb9-528f-44dd-a87c-6479a9de3982.md) · *markets*
 - [Listen to analysts, not management](f83e8f96-6d70-4265-83ac-7cf17c2a7463.md) · *alphaville*
@@ -44,24 +58,34 @@
 - [IMF warns funds with illiquid assets pose risk to financial stability](a0556d64-985d-4b2f-ad83-8196afc89a51.md) · *markets*
 - [Harold Wilson’s victories — a lesson about winning](ca3e5071-accb-4dab-b665-8a12945b1984.md) · *ft*
 - [Greggs defies gloom with 15% sales growth despite price rises](10198de7-7553-4444-b57f-8d0cbc6e269b.md) · *ft*
+- [Contract bridge: Call in help for seemingly unsolvable problem](c8982c54-815d-483f-ae41-a65d4c2728fc.md) · *ft*
 - [Three physicists win Nobel prize for quantum technology discoveries](143e58ff-6bd7-4b05-b0a4-12fce434eb83.md) · *markets* (technology)
+- [Former Bosnia leader Bakir Izetbegović loses bid for presidency](25f0215e-cea1-441a-9643-466291add733.md) · *ft*
 - [Barclays reshuffles leadership to boost investment bank](41cdc7e9-e0eb-4aa7-8e18-4681f4fa2a23.md) · *ft*
+- [JPMorgan declines to add India to widely followed bond index](fe962737-971d-4f75-8d43-0e35d026d0af.md) · *markets*
+- [UK power companies threatened with legislation to limit revenues](9711653b-2e90-489a-ad43-9f4976079865.md) · *ft*
 - [Vodafone: Three UK deal would impede necessary restructuring](6b5916dd-530c-4d49-9813-eb34de2d0085.md) · *lex*
+- [The interior life of Diane Keaton](0f62028e-d5ba-4d7b-80c8-cd6e2e50a1c2.md) · *ft*
 - [Amsterdam film review — history goes haywire in a starry screwball lark](75b7a5ee-6ccb-4906-a9dd-09176a153fa8.md) · *ft*
 - [Xi Jinping’s third term is a tragic error](fa1510a3-0ea9-4eab-a67c-392c7704fdb1.md) · *martin-wolf*
 - [Indian bond index: mighty dollar must sometimes play by local rules](4fccabfc-fed7-41ea-9365-bf1e48a831af.md) · *markets* (lex)
 - [Ray Dalio hands over reins at Bridgewater](a76f7683-6364-4d75-b657-dcb359e733f1.md) · *ft*
 - [UK Covid inquiry launches with vow to be ‘listening exercise’](70174388-e83c-4c2c-a2d3-1228ed24eda5.md) · *ft*
+- [Scrutiny is critical if Kwarteng is to win back public trust](1317a220-7514-459f-8167-424054dddacc.md) · *ft*
 - [Elon Musk proposes buying Twitter for originally agreed $44bn](62c7f674-19ef-45b5-a324-027f443fbde3.md) · *technology*
 - [Scottish state bank vows to pick up speed after slow start](a4bbb4fc-b0d9-4b97-9bcb-6035006fb316.md) · *ft*
 - [US job vacancies plunge by more than 1mn in sign of cooling economy](ba0993b9-215f-4f8a-80ed-09de4ed89641.md) · *ft*
 - [The Tories have led on climate — until now](2c0e474d-5a7f-4874-a16f-377ac6955242.md) · *ft*
 - [How much would YOU pay to avoid deposition?](232bb679-24d4-4770-93c0-4b627fdde4dd.md) · *alphaville* (technology)
+- [Germany’s divisive ‘double ka-boom’ on energy](d1569e6d-6599-417b-95aa-5f3348393354.md) · *ft-view*
 - [RBC: The UK’s double indemnity danger](a2f0badd-f151-4e28-8c43-adcaf2de981e.md) · *alphaville* (markets)
+- [Twitter/Musk: bid at agreed price would boost trust in fair dealing](be17c16a-69ad-41a1-b011-2d008a5d86aa.md) · *lex* (technology)
 - [UK lenders to face pressure to cut mortgage rates if markets stabilise](e6255d4b-e68c-4f0d-96d9-28daaf69af56.md) · *ft*
 - [Saudi Arabia and Russia plan deep oil cuts in defiance of US](476d8174-1ad5-4dbe-8092-37853b2a7673.md) · *markets*
 - [Herschel Walker’s US Senate campaign in Georgia rocked by abortion scandal](e619daeb-6a3d-4df7-9de3-ef745c640d33.md) · *ft*
+- [Liz Truss opens way for more short-term overseas workers in UK](8994a22d-38a9-4e07-881d-978ca0c5db4a.md) · *ft*
 - [UK warned it faces ‘security premium’ for long-term gas supplies](d601dd5a-07c1-4795-9d27-f80c58d5e1e4.md) · *markets*
+- [US set to impose sweeping export controls to rein in Chinese chipmakers](9fd8b86f-4ff2-4a1f-98b9-739360cea98c.md) · *technology*
 - [High Court to decide on share-out of cash from failed UK energy suppliers](ce7901ca-d01f-45d7-ab41-604fd6a81c7f.md) · *ft*
 - [Five ways Kwasi Kwarteng can reduce UK debt](a848eee2-71de-477c-acdb-38e0e2fc790a.md) · *ft*
 - [Liz Truss tries to rally MPs amid renewed Tory infighting](8ec89667-a8b8-4099-98d1-2df57f5cf6bd.md) · *ft*
@@ -70,6 +94,7 @@
 - [How to deal with toxic colleagues](9021defb-8f1d-4b55-b023-9e4dbfdb3180.md) · *ft*
 - [How to deal with toxic colleagues](24320d2e-d145-4311-96a3-a9ae882b1044.md) · *ft*
 - [Correction: Improbable](b4099faf-62c2-467b-9dce-1b1087f7bde0.md) · *ft*
+- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](07203718-b63d-453f-b59b-3e90ea7dd90e.md) · *ft*
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](07be08cf-4e39-484b-a4a2-7a4f0797ac76.md) · *ft*
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](0ae6b0f7-df8d-4fc0-be51-3e50b0527187.md) · *ft*
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](0d19199c-ca1e-456d-a780-4e58cf5275fb.md) · *ft*
@@ -84,8 +109,10 @@
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](39bd0fa2-14d4-4b11-8cc3-bea4cef762d3.md) · *ft*
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](44bd53ff-e6df-4e02-88e9-6a29822d5c52.md) · *ft*
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](50488b4f-47dd-4526-af8e-cc5cf81d53d7.md) · *ft*
+- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](53659673-a925-4f32-b2f0-c61c7fc80ff9.md) · *ft*
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](562df67a-4e23-49a1-a007-6f585c23caa5.md) · *ft*
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](624774e3-abf2-4ed9-8668-c43e24b25c09.md) · *ft*
+- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](62615a2a-7b36-46f6-b450-10d419c4b939.md) · *ft*
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](6acef5ac-73a4-4ba7-a11f-88622d702bde.md) · *ft*
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](6fb500aa-3720-4f0f-af44-87f3601b1e03.md) · *ft*
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](735e8666-6d50-41b8-85e9-2d22c4b79b80.md) · *ft*
@@ -99,6 +126,7 @@
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](ba887cc0-b3a3-4647-bb79-74a6666bbc92.md) · *ft*
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](bbe6df9a-b6ed-48a9-b84a-704bd69f7a5b.md) · *ft*
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](c6322322-3358-4de0-a829-663878c50ef7.md) · *ft*
+- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](cb7d00bd-9aed-4af1-a6c7-46fa36717762.md) · *ft*
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](d2b1c1ce-5ed3-4956-8add-0079836abbee.md) · *ft*
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](d5446911-0c6e-4830-ae22-2bd7ac26c120.md) · *ft*
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](d8cca0b3-af03-42c0-b450-3f841651c280.md) · *ft*
@@ -106,8 +134,10 @@
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](e4ad1ad3-9069-4070-9ce2-722b365c971b.md) · *ft*
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](eca430d0-90ee-4461-acc6-3eca1c49d3ec.md) · *ft*
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](ed4fcced-b288-47f4-9532-f23db9e617b2.md) · *ft*
+- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](f5277f21-6464-4f94-aa9e-79dbecbf0cf3.md) · *ft*
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](fbc32118-b2ac-481b-8cc6-e48d82325cfb.md) · *ft*
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](fcbb38ee-c17c-49e4-bd25-d77bcbf15307.md) · *ft*
+- [Correction: post-Brexit trade deal](4cf54ca8-cc62-4ab4-ab24-dcb610d0e645.md) · *ft*
 - [Letter: Renewables are just one piece of a complex puzzle](1ac5fa4a-6edf-46ae-83b7-7b0c598fc1fb.md) · *ft*
 - [Letter: Why Putin had reason to sabotage the gas pipelines](e9ef517d-daff-4b28-984a-714f171e26fc.md) · *ft*
 - [Letter: King’s pen pique is both trivial and meaningful](7479c9ff-5130-41b9-af17-fe5dde7e1ac1.md) · *ft*

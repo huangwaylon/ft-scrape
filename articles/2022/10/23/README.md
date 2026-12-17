@@ -1,15 +1,17 @@
 # 2022-10-23
 
-44 articles · [October 2022](../README.md)
+81 articles · [October 2022](../README.md)
 
 - [Red Bull co-founder and F1 team owner Dietrich Mateschitz dies at 78](e2688798-6a16-4930-a989-e9b47220fa3a.md) · *ft*
 - [FCA asks private equity about knock-on effects of market turmoil](ace6a853-3938-404d-8b03-ff872b095447.md) · *markets*
+- [Five incredible walks around the world](0a124da1-d686-4002-bbb5-2ec62d2188ad.md) · *ft*
 - [Rugby union’s existential crisis](0d5a8346-876d-42f1-9276-97d0c794fe9d.md) · *ft*
 - [Goldman executives clashed over consumer bank before retail retreat](0057fd3b-fde8-4bed-86d8-0b20be7ed86f.md) · *ft*
 - [Lack of Northern Ireland executive exacerbates budget deficit](20e14a2e-74a3-48ce-9e23-8f8fe9908a55.md) · *ft*
 - [‘People will burn anything’: energy poverty and pollution hit eastern Europe](62f81c6c-2c4e-4946-b731-4e6eef83945e.md) · *ft*
 - [Media careers: why skills still count](50ebdaa8-7e78-4689-b1e6-516f4922432f.md) · *ft*
 - [Rebranding is hard but there is no excuse for disemvowelling](11fd0550-ba65-4972-9898-92890fe597a1.md) · *ft*
+- [US wields crude stockpile as weapon in global oil price battle](a321eb46-261c-44cc-a9c6-e99f67a1dbe7.md) · *markets*
 - [Iran seeks to exploit widening gulf between Russia and the west](eb73818d-fa0b-45e1-8767-7260e7e90ee3.md) · *ft*
 - [Second-hand Rolexes: watch out for stupid prices and superfakes](78e15fdf-2d68-4346-8527-a2633ed90352.md) · *lex*
 - [Xi Jinping consolidates power with leadership shake-up at party congress](fa7b9d68-7c73-4287-8ca7-78c8ddc8dc72.md) · *ft*
@@ -18,31 +20,66 @@
 - [Boris Johnson seeks MPs’ backing in bid to return to No 10](78059014-8b62-4b56-8061-5e9ae4f9026b.md) · *ft*
 - [The knitwear brands making sustainability sexy](c74db5db-bf5a-437d-a116-611416ebe140.md) · *ft*
 - [US health agency warns of worsening sexual health crisis](c86ab285-408b-454d-8a95-f970c3fd3288.md) · *ft*
+- [Japan made intervention of at least $30bn to prop up yen](109d4945-9750-44c2-a74b-b44c14ddd265.md) · *markets*
+- [De facto UK windfall tax on green energy is ‘catastrophic’, sector warns](0dcd6005-5cdb-42ab-83fa-d3da3b86ed8b.md) · *markets*
 - [‘Big Brother’ managers should turn the lens on themselves](92ebeaa8-ccec-4ad3-bab2-a6690013113a.md) · *technology*
 - [The driverless car revolution is stuck in the slow lane](cf443342-fb39-4877-bedd-3385f33be062.md) · *technology*
 - [A political backlash against monetary policy is looming](6f70bbcd-72b7-4518-be6b-401adba7cc34.md) · *ft*
 - [The US midterm elections carry high stakes](59cd8703-7b1c-4c3c-8072-3efe5f128c35.md) · *ft-view*
 - [Price of rich red wine to soar as UK abandons duty freeze](c91e5b3a-de4f-450c-ad7b-9702b1c0e7b2.md) · *ft*
 - [US strong enough to avoid recession, says Biden economic adviser](ddcd309f-2aa3-4a60-98bb-95ff0f495439.md) · *ft*
+- [Exit of former Chinese president overshadows Xi Jinping’s triumph](61d24ed3-c54f-4d09-abc7-fc0ecc519b83.md) · *ft*
+- [Bring on the doggie bag!](61fbfb23-ad6a-41f9-b7ff-ab5daf3c0cb8.md) · *ft*
+- [Meloni’s premiership set to test Italy’s relations with Brussels](b5faa66b-1195-4af4-b1ac-049446f6a725.md) · *ft*
 - [Hungary’s unorthodox rate rise: doing its bit for bondholders](65129483-2e61-43b1-af55-df896f98d4e2.md) · *markets* (lex)
 - [Crumbling commercial property valuations and sales signal looming slump](19b115b0-893b-4962-847d-6b33daf99e74.md) · *ft*
 - [Big Tech earnings forecast to slow in Q3 as ad sales fall further](21ef3d61-a814-4c25-a554-381f98227922.md) · *technology*
+- [Something old and something new for UK politics](59613979-43c6-4f8f-8e6b-247db6724766.md) · *ft*
 - [Boris Johnson’s comeback campaign falls short](80a44533-ac22-4224-b4fb-83d9b434d184.md) · *ft*
 - [Boris Johnson pulls out of Conservative leadership contest](4e3802c9-2486-4872-b577-305a2b5b9fb9.md) · *ft*
+- [FirstFT: Xi Jinping begins historic third term](a0cdccd8-3aa8-4632-b190-102816efdd88.md) · *ft*
+- [Ramaphosa sets up South African anti-graft agency](f2389925-a9e1-4402-9056-e4ef137ebae7.md) · *ft*
+- [Salman Rushdie ‘loses sight in one eye and use of hand’](c4442d49-a499-4f51-8512-1e311c683359.md) · *ft*
 - [Letter: Tory sniping and gallows humour won’t be forgiven](5fa45f40-219d-4506-9610-bcf127b1fadc.md) · *ft*
 - [Letter: This is the kind of boring banking I had in mind](eca6312c-6ab0-4a61-9687-5b7bfad874b3.md) · *ft*
 - [Letter: If there is to be an LDI inquiry, here’s a suggestion](9b3ffaf7-7357-4e2c-a52f-6dd0983c8522.md) · *ft*
+- [Letter: Industrial policy is a lens on superpower rivalry](62deed22-f9aa-49b8-b0ab-11a52723ec00.md) · *ft*
+- [Profit warnings soar as UK companies struggle with costs](b0d68d9a-5d2b-4cfb-91fb-1f365ce5e370.md) · *ft*
 - [‘Austerity shopping’ of 1980s returns as households squeezed](0938ca39-4ded-40d9-9f5e-ce03f729eaa1.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](050d38ba-9335-42df-a146-934802083cca.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](0b192f60-8856-44e0-ab5a-d00e0757fb6d.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](0ea0b578-405e-470f-9b24-ac13f8c9cae2.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](15347dd6-cd37-495b-a5e3-dfc76c103af2.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](156af6ae-a6af-4344-83c5-7f803b27acfd.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](1d190bc6-e7df-4a04-8a3c-2fecb784a8c5.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](1d53469b-b00f-411c-80e0-56d7aecd0633.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](3ae06257-f465-4d61-9ad7-9611f054b36c.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](4028a2a0-5791-4b9e-a908-e6bb875b537b.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](422c144a-60db-4f10-9fcc-1b3c608aa2fd.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](50c494df-1025-4feb-a498-8c87ce759d1e.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](5325271c-27a4-4c3f-8908-06742d1d2186.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](6051587d-8f7b-4c8b-8ef9-4461960fd8c5.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](74c5a40d-7ff8-4d79-a858-70bb6e2d734a.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](74e4daef-53b4-417b-8589-7b5a8fa432cb.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](792fc80c-e3a5-4ce3-8144-db2ff29132b7.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](830f3766-c0a7-4f04-9327-a96bd314efb4.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](8732f08b-ec84-4c58-a5c6-7ca7e72ee391.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](990f8f3d-d28a-4944-87e6-beff47c4c5e5.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](9b000753-31db-4ccc-862a-97725be35fb3.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](9d243f08-62f8-4013-9deb-c9ac94297117.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](a34c53ab-4613-4847-a603-f0ef5d1c48f7.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](ad8acd0e-b6b9-49eb-bc7d-6a4db809082a.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](b1206648-ed42-4606-aaff-132e0ed7c9ec.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](b243659d-7553-4481-becc-28a6a9dd6a9c.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](b4e311b5-332f-4234-93a6-f53bd87449d5.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](b7f95528-96c0-421f-88bf-1553934eada3.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](bf1d2512-eafa-4911-8124-d37b7ba5e27f.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](c0c2f043-1647-4602-9970-3c1ce82a36ef.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](c1c9d313-0865-4881-bfe4-6b328e23b56e.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](cdb497a2-b39c-475d-8a2b-16a787c2051f.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](d5d67beb-af08-4865-a620-6f47178fc2cf.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](d5f78fe0-08ed-43f8-a089-0002febb58d1.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](d6824c05-740a-44a4-8f7a-97dbe4aa70f8.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](da93c530-d050-41ad-b2d6-df557a5f6b55.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](e73610ee-bc11-4d44-8e78-6b34de6da099.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](eb81fe2d-2974-499d-9075-3b546a572da3.md) · *ft*

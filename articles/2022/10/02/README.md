@@ -1,8 +1,9 @@
 # 2022-10-02
 
-71 articles · [October 2022](../README.md)
+86 articles · [October 2022](../README.md)
 
 - [Indonesia on the hunt for investors to back its new capital](619239e9-c9c7-43a9-84ea-8ea2c3847f52.md) · *ft*
+- [Japan’s ‘nuclear lost decade’ to add chill to European winter](bce753b9-2b82-4895-a651-01ce91df7627.md) · *ft*
 - [Suntory looks for tequila to sate US taste for premium spirits](f1125571-d07d-48c3-84da-ce85f7432527.md) · *ft*
 - [The new era of stronger hurricanes: bigger storms, better forecasts](938e7b54-0174-4984-8e94-34dbd1bb012a.md) · *ft*
 - [Outflows from emerging market bond funds reach $70bn in 2022](fe34de37-9389-4672-81a3-738cc044d4a6.md) · *markets*
@@ -14,24 +15,30 @@
 - [Indoor farming: earning green from leafy greens](aab1a254-0872-4130-b556-f72fbb453dd5.md) · *lex*
 - [Jamaica Kincaid and Enuma Okoro on writing](89a1e7fd-b3e7-4d2f-85b0-66ca52d060d1.md) · *ft*
 - [Riot and stampede at Indonesian football match kills 125](cfef951c-6367-4788-9bbc-02129131f1df.md) · *ft*
+- [Kwasi Kwarteng prepares to defend tax cuts as Tory rebellion mounts](692d9c5a-352e-4008-9961-4fcec0f5584f.md) · *ft*
 - [Retail investors warned on piling into risky alternative products](564acfa4-2fa2-4f75-be11-b875d5a843d2.md) · *markets*
 - [Kwasi Kwarteng’s market meltdown](f8239848-aca7-4699-bc5f-cc38d6a5813d.md) · *ft*
+- [Lula frontrunner as Brazil votes in bitter presidential election](c2e19ea0-f8e1-4c1b-a047-8811d1163f10.md) · *ft*
 - [Burkina Faso coup leader says ‘situation is under control’](d35cd5e7-9e62-4d39-9407-b4e34dcb6da7.md) · *ft*
 - [Ukrainians vow to push past Lyman as pressure grows on Putin](c3c4d6e4-2b91-4065-97a6-70c5daaf2516.md) · *ft*
 - [Qatar funds RWE’s $6.8bn green energy deal in US](c21f178d-cc2f-4ac7-a3e2-6e03382e43c5.md) · *ft*
 - [Climate graphic of the week: How to read a hurricane map](ce4f722b-9c90-4509-8bb4-c22bbb37845b.md) · *ft*
 - [West must remind Xi of the economic consequences of threatening Taiwan](55e354f1-0a0a-4781-896a-d3091584aea4.md) · *ft*
+- [Liz Truss should heed economic orthodoxy, not ignore it](9c60062c-60da-441a-9766-4373cb4e6829.md) · *ft-view*
 - [Truss’s growth plan is nothing but a magic potion](510948e9-3c33-42c5-929e-b97c953dc767.md) · *martin-wolf*
 - [Farmers and activists call for ‘level playing field’ in UK trade deals](e2322341-5637-49cc-8713-6997f0f39a87.md) · *ft*
 - [Credit Suisse and the CDS Streisand effect](6104a699-fa7f-4a81-9c35-a9a2f8ff92d2.md) · *alphaville*
 - [MPs to inquire into pensions strategy behind UK market sell-off](cf9ef111-0415-4408-9229-b7b302fb3eb3.md) · *markets*
 - [Opec+ plans substantial oil production cut to prop up prices](bee3f1c7-4b7b-432b-ad35-6f506d173516.md) · *markets*
 - [Economics class podcast: Kwasi Kwarteng’s market meltdown](76ee1665-3161-4fd0-b168-d9e0e6b29b2c.md) · *ft*
+- [Kwasi Kwarteng lines up outside candidate as top Treasury civil servant](09388d56-f42d-41e0-89e5-b1dd9d74a4d8.md) · *ft*
 - [Economics class video: Food and fuel compete for farmland](4d2dc625-b2e7-432d-b974-135ab740c2fb.md) · *ft*
 - [Politics class: Labour stands for ‘sound money’, Starmer to tell party conference](15149b41-c7b0-4565-a230-a7acd24743b3.md) · *ft*
 - [Israel and Lebanon near deal on maritime border dispute](68e1ace3-ce90-4138-8453-7089189c48f6.md) · *markets*
+- [Five bougie hotel reboots](7ba1ff14-f645-474c-9c85-c2bdc1a35d2f.md) · *ft*
 - [Texas anti-ESG law endangers financial stability, says Sarah Bloom Raskin](68bf29db-2d32-403d-bad2-d38b7a7e6ea3.md) · *markets*
 - [Geography class: The new era of stronger hurricanes](0a89891c-5f92-491d-aaf2-5009f0298ae2.md) · *ft*
+- [Nato’s Jens Stoltenberg warns Russia of ‘severe consequences’ if it uses nuclear weapons](36ca9f0b-d287-47ac-8944-36171dbd9a10.md) · *ft*
 - [Under-fire Truss and Kwarteng prepare to face Tory faithful](25eeb5bc-0fbd-40d7-a9d0-3fc696eb46c6.md) · *ft*
 - [Kwasi Kwarteng under pressure over champagne reception at home of hedge fund boss](7f5fc97a-0446-480d-ac9a-2a5f503c7622.md) · *ft*
 - [Celsius Network founder withdrew $10mn ahead of bankruptcy](5f7c9eab-ca5f-4425-91be-5781313c9723.md) · *markets*
@@ -54,10 +61,14 @@
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](66a16198-318b-40ea-8675-16bd1ab083a1.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](67aa354c-d701-4600-ad04-5976d6f5cba4.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](6dda74c5-a112-4042-9b5b-82f1f4a19f97.md) · *ft*
+- [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](92b5f776-6865-47a5-910a-adf8a36f1de9.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](976209a3-ea84-4788-8950-8776582624a1.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](9b701ec3-211c-45e1-a579-e84fc50c652e.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](a95c88be-62ac-4b70-8753-1fb8739f3055.md) · *ft*
+- [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](aeebf375-89a7-45c5-876c-2d24d998a5f8.md) · *ft*
+- [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](b1e20837-9f19-443f-9c22-a1ff6cacf22d.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](b46890f9-5f66-4a55-90b0-e5560297ed0c.md) · *ft*
+- [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](b6ac7ecf-902b-4996-8a21-aae706b515ee.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](b99556eb-d2c9-454b-8dd0-5704d4c732db.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](bc434f34-657e-4d24-ba06-cfc3a116cd26.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](c2264049-059e-4071-b8b4-1c7754705ab8.md) · *ft*
@@ -67,9 +78,13 @@
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](e2cee948-3eb4-4fbc-9fc5-668c05563921.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](e4e20991-743a-4fc5-860f-b9ae7089fd7e.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](e7f2f284-33c2-43d1-b772-22326073847c.md) · *ft*
+- [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](ec5a7fb4-f334-4beb-b8e8-1bf42443a28d.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](fc00e249-41be-43df-ab82-1f1750b03414.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](fc66f338-b1d4-4d13-a6b5-106c8532db83.md) · *ft*
 - [FT Crossword: Number 17,215](ae56a6a1-b976-45be-9154-7df6b2810053.md) · *ft*
+- [Letter: Why King Charles needs a sovereign wealth fund](39d48f14-4d20-4a31-990c-29f03b0b47db.md) · *ft*
 - [Letter: Wasn’t empiricism once a British state of mind?](25c18822-74a4-44d2-b5c0-7043b11bcba1.md) · *ft*
+- [Letter: Use of WhatsApp is now ingrained on Wall Street](2044e887-71e5-4902-8538-64066d7930fb.md) · *ft*
+- [Karaoke in Tokyo with your boss: a strategic guide](c2a47fc3-4f77-4e16-addd-b4b464f555e8.md) · *ft*
 - [China property woes trigger decline in global cement output](9e645c53-d3c2-4c73-951f-d2373de0e5ec.md) · *ft*
 - [Business class video: Breaking into the livestream shopping market](71064178-0fcd-4cc2-a857-945945d82529.md) · *ft*

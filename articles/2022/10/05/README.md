@@ -1,10 +1,11 @@
 # 2022-10-05
 
-116 articles · [October 2022](../README.md)
+137 articles · [October 2022](../README.md)
 
 - [Letter: Bearing all the hallmarks](4f0a400c-5931-4fbe-94ee-77cf5047afe9.md) · *ft*
 - [Letter: Cool-headed commentary on why this is not a crisis](db25bb41-3565-49d6-8820-8555f4cc8f7f.md) · *ft*
 - [Letter: Try Schumpeter’s view of pessimism to lift the gloom](0d985765-53e4-41f9-91ee-a2377c619b35.md) · *ft*
+- [Tories in chaos](00cc7656-005a-4638-b077-121a8d136249.md) · *ft*
 - [Letter: Angola has opportunity to reshape its politics](9dd0d1e9-fed2-4292-9ef5-10a496944a30.md) · *ft*
 - [Letter: A tide in the affairs of British emissions policy](74598eeb-bbf8-43f2-98f4-a3c9248a2c41.md) · *ft*
 - [Letter: Apathy of educated class allows conspiracy theorists to thrive](6db1d606-5dca-451a-91e6-4662423040ce.md) · *ft*
@@ -26,6 +27,7 @@
 - [Elon Musk’s Twitter climbdown: ‘a big pill to swallow’](bd0e9940-2120-4e1a-b08c-44db623babab.md) · *technology*
 - [Morris Hirshfield review — intense visions of an outsider](4610d8b2-a33c-4b5a-84c6-c0b6e19d4022.md) · *ft*
 - [U-turn on IR35 freelancer tax rules](53c114c1-b7da-44fe-aed5-a9161285aec6.md) · *ft*
+- [New boss at EDF faces firefights on all fronts](559ce578-fa0d-4bbe-9860-9d512b1510e1.md) · *ft*
 - [‘Radical changes are not going to fly’: Brazil’s divided Congress reassures investors](47ee1860-4d50-49ec-b8ac-9a4f914acaf1.md) · *ft*
 - [Xi Jinping’s last chance to revive the Chinese economy](92cbe94d-05a0-4ece-bca9-68cb82244b17.md) · *ft*
 - [‘Someone will get hurt’: Investors and analysts warn on rising market stress](3627d8b4-93cc-4dec-9fae-0e654fb941af.md) · *markets* (equities)
@@ -34,6 +36,7 @@
 - [Ukraine faces critical battle in the south before winter, US says](8c1bcb80-e5ff-47be-bf93-9533e5a66da2.md) · *ft*
 - [Elon Musk surrenders to Twitter](2322c2d1-7a1a-41de-9fe1-12035b7eb13c.md) · *technology*
 - [How Wall Street became infatuated with the music industry](9bd21638-721f-4d27-9c72-3cb175b73869.md) · *ft*
+- [Elon Musk offers to follow through on Twitter deal](0ab7a306-77fe-45db-aaf7-2beaf569e085.md) · *ft*
 - [A brief history of LDI](a86f410e-6a5d-467d-a1b2-cd6ab30ded0e.md) · *alphaville* (markets)
 - [EU funding disputes over energy spell trouble ahead](5bb58466-0f31-48df-9d3d-3757b890c07d.md) · *ft*
 - [The Jolts jolt](f50574d4-e4cc-4dd2-aa62-bab7e34910a8.md) · *unhedged*
@@ -57,21 +60,32 @@
 - [Liz Truss seeks to reassure markets as she attacks ‘anti-growth’ coalition](1a227d0c-a6cd-433b-9253-61376578d56c.md) · *ft*
 - [A return to my father’s Vietnamese refugee camp](7192478a-c2c8-44e1-a69a-552745c68bda.md) · *ft*
 - [Chaos and Kanye West at Paris Fashion Week](079edb28-17bc-4ab6-b107-6a54c696ac62.md) · *ft*
+- [Vertu forecasts car shortages will cushion dealers from economic slowdown](9ce44170-5786-4587-81d8-d69cf8f64b1a.md) · *ft*
 - [Three scientists share Nobel Prize for advances in ‘click chemistry’](32e061ed-5e00-452f-87c9-affd36ed0bb3.md) · *ft*
+- [Sanctions: nuclear strike would exclude Russia from world economy](8c7305e2-801a-4cfa-b463-7fff8913d844.md) · *lex*
 - [Electricity calculator: how much will your bills cost this winter?](2b7109f8-04e2-4137-b7ff-b1caf44cb4bc.md) · *ft*
+- [Clouds Over Paris — notes before Hartlaub’s wartime disappearance](a053aa5a-1efd-46cf-a4c6-509ccd8a172c.md) · *ft*
+- [Deregulation is no short-cut to creating world-class industries](06655493-0113-4494-8dc1-c0826d7faf42.md) · *ft*
 - [The west must return Africa’s stolen assets, as well as its artefacts](0e44894f-18ec-4c48-b4f4-d234beb76204.md) · *ft*
 - [Spain and Belgium warn of threat to single market after German stimulus](8e881b88-ee1e-4c7c-a21f-8923d3a675ef.md) · *ft*
 - [STMicroelectronics to build chip plant in boost for EU supply chain](1e4de13f-d11d-4db3-bb3e-e1719882baac.md) · *technology*
 - [Elon Musk’s ‘everything app’ plan for Twitter rekindles dotcom dream](a149046c-5409-4390-9cf0-bd4c2b17c251.md) · *technology*
+- [The world-changing power of making your bed](a28fa3b7-9101-4b28-9417-27470eb883ca.md) · *gillian-tett*
 - [Endless Flight — a long overdue biography of Joseph Roth in English](fee9056b-277e-41b4-9572-9fbac39f957b.md) · *ft*
 - [Sports teams: valuations tested as prestige purchases lose their shine](561b77b7-03ee-416e-aa69-2816d16313f4.md) · *lex*
+- [Liz Truss’s EU talks lift hopes of end to Northern Ireland deadlock](ed4ae861-5e84-4799-9819-687cb0979278.md) · *ft*
+- [Hot property: five homes for sale in the Pyrenees](075573ae-67b0-4e75-b5f0-f2e064907415.md) · *ft*
 - [Kwasi Kwarteng to meet UK bank chiefs over mortgage market turmoil](aba34366-d2d0-4172-940c-e1bf621b1c97.md) · *ft*
 - [Climate failure costs will surpass economic hit of change, says IMF](445db695-21a2-4424-9067-b8215c5feb7e.md) · *ft*
 - [James IV: Queen of the Fight review — history play says a great deal about modern Scotland](ce9dc8e7-d003-4abf-a300-af583d120b54.md) · *ft*
+- [Let cocktail hour commence](19279f4e-b36c-47b7-844d-1f739ef2e2a2.md) · *ft*
 - [Trust is hard to come by in the workplace](86cd5567-3c05-4848-9c5c-d09b95015102.md) · *ft*
 - [Jamie Dimon’s UK retail banking play is having A Bad One](f4a4a4f6-52f7-43ec-b4b3-d77423e33d23.md) · *alphaville*
 - [Sterling and long-term gilts fall as Truss fails to dispel fiscal worries](8dc682f7-de53-495f-828d-3bdc97b39537.md) · *markets*
+- [Tesco/UK retail: promises on price are protecting market share](14ccbc1e-8a53-4db9-a1b2-93a2d02f10de.md) · *lex*
 - [Dollar strength: Plaza Accord II is a scenario investors should plan for](a3b114eb-ea4c-4d7b-b0a0-0f26d8dad3b1.md) · *markets* (lex)
+- [‘Seeking hope’: MPs reflect on Liz Truss’s calamitous Tory conference](68425612-3dbd-4f76-81a4-52bef42f9eec.md) · *ft*
+- [Oil tensions threaten unity over war in Ukraine](d7fb8e21-4d21-4e77-a8cf-58420b61a655.md) · *markets* (martin-wolf)
 - [Windhorst to cut ties with Berlin football club after spy scandal](19df8cda-9017-4dcd-861d-59efeb380885.md) · *ft*
 - [Ex-Jones Day partner told to pay £635k over instruction to ‘burn’ app](3d2f9ecf-5033-4814-b930-c319e2b084e0.md) · *ft*
 - [UK pension funds’ crunch should be a cautionary tale](212d9251-aad4-49bb-8c15-fda4c6d3c35e.md) · *markets* (ft-view)
@@ -86,13 +100,18 @@
 - [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](1a43680b-fd41-4ba6-ac40-99f335058d4f.md) · *ft*
 - [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](1c784f65-eea6-40ea-ba6f-e3e645636a95.md) · *ft*
 - [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](2abcbaae-0a83-45a2-a494-963fa80193f9.md) · *ft*
+- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](2d07d8b5-5e1a-4462-8a70-6902dcb9514e.md) · *ft*
+- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](3c8a458e-5f36-49cb-9b99-98d499423f02.md) · *ft*
 - [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](44b979c5-ffd2-41a1-8372-16a972f15d07.md) · *ft*
 - [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](4dcec2ec-817f-48d7-8fa3-4c9c2f7fa1a4.md) · *ft*
 - [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](577da455-1676-41ac-a365-d5cabd8ffb6e.md) · *ft*
 - [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](6be420b8-a0bd-4ae7-b106-702fb75d0032.md) · *ft*
+- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](73e59643-9aa5-4add-b94c-ac9efb240c07.md) · *ft*
 - [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](7cc9da22-4ab0-4577-98fb-83af99ef7799.md) · *ft*
 - [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](7d093b2d-b0b4-44c0-8565-1a708785d5e3.md) · *ft*
 - [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](81277ba0-dc7f-4bd3-a214-b29e21e99266.md) · *ft*
+- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](85a4891e-d0b9-4523-99fe-505bcf48d6b9.md) · *ft*
+- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](8e16a8f1-34da-4ce7-8d99-096a451400c7.md) · *ft*
 - [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](91416d03-82ea-475a-97b7-ae4bf58d95fc.md) · *ft*
 - [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](9f01a1ea-a424-4c14-823d-def85aeb082a.md) · *ft*
 - [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](a3ee487d-53dd-490b-bb16-32693d669557.md) · *ft*
@@ -106,6 +125,7 @@
 - [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](de418aee-cd2b-4869-8455-7d0c96c549d8.md) · *ft*
 - [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](e9addf1b-aed3-4ce1-a555-793c69648cf4.md) · *ft*
 - [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](ef226c58-13c6-4c04-9692-77bb0004cfc4.md) · *ft*
+- [Live news updates from October 6: Lukashenko bans price rises, Biden pardons pot convictions](f24b422a-affb-43f2-a805-02abd8a5fb4d.md) · *ft*
 - [Second rating agency cuts UK outlook in wake of mini-Budget](88e5d6a1-82b3-460c-872d-d839e0a7bed3.md) · *ft*
 - [Twitter/X.com: lessons from WeChat suggest Musk will struggle to create a super app](71be98b4-b835-4dd0-8872-c745733ef650.md) · *lex* (technology)
 - [FT Crossword: Number 17,218](27986549-7db2-46e1-8696-3f95324c4151.md) · *ft*
@@ -116,5 +136,6 @@
 - [Auditors fall down on climate risk as corporate polluters fail basic tests, study shows](9e9a035f-9009-4b48-b3e1-b88595a7cb71.md) · *markets*
 - [Letter: AI tools can have role in identifying recidivists](180f4d2d-b3e3-451e-a2bb-21393106afcf.md) · *ft*
 - [Letter: Tax cuts and growth — the American experience](9195fbb9-8cd4-4d37-9c88-4c869d9d8b64.md) · *ft*
+- [UK households to lose more than they gain from Kwarteng tax cuts](b2dcf5ab-3039-4a6b-9683-51e047b6bcd6.md) · *ft*
 - [Letter: Brazil’s indigenous peoples have much at stake in the vote too](6cfedc4f-98f9-408c-9af3-72b28ccdabb5.md) · *ft*
 - [Former Uber security chief convicted of covering up data breach](051af6a1-41d1-4a6c-9e5a-d23d46b2a9c9.md) · *technology*

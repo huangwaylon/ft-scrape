@@ -1,7 +1,8 @@
 # 2022-10-13
 
-135 articles · [October 2022](../README.md)
+156 articles · [October 2022](../README.md)
 
+- [Crisis-hit Sri Lanka snaps up cheap Russian oil](59e4ff01-f8eb-4ba1-95e9-bcaa76bcbb10.md) · *markets*
 - [Bank of England announces end of emergency bond buying](70e72bdd-3156-409a-99d3-dc845dd3c81c.md) · *ft*
 - [NFTs: regulators go ape amid market downturn](5e2e20b5-4fa4-4e24-ab5f-4d0bf2c60df1.md) · *markets* (lex)
 - [Are we doubling down on systemic risk in pensions?](9d460812-374b-4985-8204-626ce8bc2fbc.md) · *ft*
@@ -12,8 +13,10 @@
 - [Deloitte vice-chair to leave Big Four firm after drunken tirade at Royal Ascot](dfdc10c2-70cb-4537-bd90-dadf5c55870c.md) · *ft*
 - [Goldman Sachs sounds alarm on UK commercial property](f4f96cf7-29a2-4416-a1cd-83ea362cfcaa.md) · *ft*
 - [Hedge funds bet on further gains for the dollar](bffe3d9a-998d-43d8-ad5e-6b69a1e0dfc5.md) · *markets*
+- [Top takeaways from Due Diligence Live](14b9334a-aaec-40ef-965f-5b3362a44003.md) · *ft*
 - [How not to spoil your rich kids](fac6b474-d93b-4b38-9c36-7bcdca17545b.md) · *ft*
 - [Dublin Theatre Festival dives into the Irish literary canon](fab37caa-322a-47b0-9c5d-a577b56e56d1.md) · *ft*
+- [Is the VW structure too complex for the good of Germany?](4d8d9254-6777-4f8f-b395-7d4bb2c8704a.md) · *ft*
 - [David Tennant grips in 1930s-set ethical drama Good — theatre review](1958a819-83e9-4472-9780-10340f8c2ea1.md) · *ft*
 - [Silver lining in cloudy asset management sector?](822a654e-1297-427b-8e41-d91e06712605.md) · *markets* (equities)
 - [Lazard sets up geopolitical risk unit to capitalise on global volatility](2c63da7d-d271-4f7c-b595-3582a0b62fa2.md) · *ft*
@@ -23,6 +26,7 @@
 - [Risk of financial accidents is on the rise](e236ba73-daa5-487f-b89c-7ba72827532d.md) · *markets*
 - [Gilts crisis undermines drive to use pension funds for economic growth](0b421a74-334a-4d0a-9b35-d744eff92aac.md) · *markets*
 - [Sorry but no, procrastinating will not boost your creativity](0ba296ad-d20f-48ce-b788-03a0fc1c8851.md) · *ft*
+- [Russia’s nuclear threat](11b882ba-c756-4e4d-810a-b5d276a88faa.md) · *ft*
 - [How Walmart convinced critics it can sell more stuff and save the world](0975d1e3-d95f-4b77-8d58-5d95a751f31a.md) · *ft*
 - [Military briefing: Ukraine frets about a new Belarus front](4b85b384-a9aa-4f16-be25-7d7ee4d6bb32.md) · *ft*
 - [Twitter employees ‘battle-weary’ as Elon Musk deal drags on](1603d00d-ab09-4a69-812b-93ebff6f0ab0.md) · *technology*
@@ -30,28 +34,35 @@
 - [Chevron chief blames western governments for energy crunch](83d93bdd-659a-47b3-96bf-40884ef46a09.md) · *markets*
 - [US midterms countdown: abortion on the ballot](f6d7ac94-3e83-4f82-8b5b-af7d7fed20fc.md) · *ft*
 - [US venture capital market proves resilient this year](d2cf409a-8e39-4845-9d9c-43a77bfe90de.md) · *markets* (technology)
+- [Franklin Templeton portfolio-shielding ETF to become transparent](8f993bef-fc0e-475e-aabe-b92edcb02036.md) · *markets*
 - [Adam Curtis on his new Russia documentary: ‘It’s about the weird stew that created Putin’](9dce9754-e3d6-491e-ac3a-1b4488abd5f8.md) · *ft*
 - [US midterms countdown: abortion on the ballot](d004b864-719d-45fe-be03-43d8fc28fc1b.md) · *ft*
+- [The upside of a gilt market crisis](3859dc18-f151-4210-b49e-3ae9a13c3976.md) · *alphaville* (markets)
 - [Qantas shares rally on strong demand for flights](ee54f6cc-5f03-48e2-83d9-68b9193688c6.md) · *ft*
 - [Will markets forgive the UK?](ba49fb6b-b1db-469f-bbc2-501e6c544068.md) · *unhedged* (markets)
 - [GSK hails respiratory virus jab after positive trial results](b7d40a54-3417-47b0-ba0f-22d329d1d09d.md) · *ft*
 - [Further reading](f6a63f55-7599-43e8-9575-320d02006aca.md) · *alphaville*
+- [IAG and easyJet offer hope as travel demand remains solid](2310558d-fc95-47b4-8fb1-75431ae51bd5.md) · *ft*
 - [Shanghai reimposes strict Covid measures as cases rise](b8f0c047-fff3-4860-b8d7-ccd7dcba8da8.md) · *ft*
 - [Yorkshire Water to pay down almost £1bn in debt to settle regulatory case](7b90ec2e-d579-4d53-bb77-14437f8659ff.md) · *ft*
 - [US stocks shrug off early declines following hot inflation report](830e1327-716c-4973-9669-d4b65d6bdbf9.md) · *markets* (equities)
 - [How long can Liz Truss last?](34653a01-46ca-4bb7-87e0-902dff983a97.md) · *ft*
 - [US curbs hit China’s ‘sea turtles’ and iPhone parts get pricier](27249a41-89c1-4739-9f0c-b7351e22e73f.md) · *technology*
 - [Monte dei Paschi di Siena set for €2.5bn rights issue](8059c2d6-65bb-4809-9c5f-14e14e210c0a.md) · *markets* (equities)
+- [Ralph Fiennes brings TS Eliot’s Four Quartets to the screen — review](cd9ebb83-5fed-4b8e-9168-a888e2580053.md) · *ft*
 - [Fresh starts — a round-up of the best debut fiction](34f1d237-2272-497c-ae13-ad75857f2e0b.md) · *ft*
+- [Kwasi Kwarteng leaves IMF meetings early as UK prepares to rip up tax cut plans](203ac3df-0b8e-4208-8824-4af57ea5f978.md) · *ft*
 - [British food TV has grown stale and dull. Try ‘A Nation of Broth’ instead](b03f1732-803f-4ded-99d7-62ec0ec60e3c.md) · *ft*
 - [Global cities are fragile by nature. Here are some on their way down](a655a776-07bf-4d0d-b63b-5df6faeabdfe.md) · *ft*
 - [22 ways to look good at your leisure](d87bc392-64a9-4beb-b712-82c8386ea26d.md) · *ft*
 - [The post-pandemic recovery has been officially cancelled](a09e7d8b-0b20-4d2c-954b-62ba9a8579bc.md) · *ft*
+- [World’s top chip equipment suppliers halt business with China](51f9ec46-ec9e-43a1-ba64-45e0e6e6da71.md) · *technology*
 - [Japan banks: cost of shifting to the US is high](1c7f917a-2fc8-4341-9c68-5bbc7ea4408c.md) · *lex*
 - [Sterling and gilts rally as pressure mounts on Liz Truss to ditch tax cuts](102a51cd-b391-4937-b808-0b13846a92a5.md) · *markets*
 - [Chevron’s chief is not impressed with global energy debate](d499967f-15b5-4ed4-9c36-5003e0db0be4.md) · *markets*
 - [Ikea cuts prices as material and shipping costs ease](10c7eac3-c774-4932-b4be-4b6f4e64b6b6.md) · *ft*
 - [Preparing for the FTAV London pub quiz](902fff7d-a5fe-48fc-a9fa-b99bc9a46579.md) · *alphaville*
+- [Kazakhstan ‘chips away’ at its reliance on Russia](3af8f2a5-b527-4fd1-8efe-fe2f259cbfb5.md) · *ft*
 - [The metaverse revolution may yet devour Meta](d39db54e-e1a6-4938-9b5c-b0bd41a41907.md) · *technology*
 - [Oil valuations: gushing cash flows are not being reinvested](73f08b60-974e-4034-8ae4-d74fd920c0fc.md) · *markets* (equities, lex)
 - [UK’s Royal Mint lifted by market turmoil as demand for gold surges](1591cafa-6ff1-4a53-99ae-778af37b6f43.md) · *markets*
@@ -62,6 +73,7 @@
 - [VW unveils €2.4bn venture with Chinese AI chip specialist](edc1fbce-b7af-44a8-aea4-27cd22a6578f.md) · *technology*
 - [Custom luggage to match your Rolls? There’s a designer for that](7dee879c-a8d8-4b58-82d8-7af83325e791.md) · *ft*
 - [BlackRock hit by falling markets and lower fees](cc887a18-a307-40eb-8c17-1c6a42bd17b5.md) · *markets*
+- [Introducing a eurozone perpetual anxiety index](d5ab4249-b57e-4970-ae87-7c21f846781f.md) · *alphaville* (markets)
 - [The Playlist on Netflix dramatises the implausible rise of Spotify — review](93ad258e-a3d4-481a-8141-f25e50425e6f.md) · *technology*
 - [Miles Davis: That’s What Happened 1982-85 album review — tight beats and melodic hooks](28f4634f-67d0-44dc-81ad-e82a858b6885.md) · *ft*
 - [Slowing Chinese growth is a recipe for global instability](e438ce2a-4b7e-433d-a3db-dcadfc85f57d.md) · *ft*
@@ -70,12 +82,14 @@
 - [What is a north London town house, anyway?](68afa9fa-c922-4651-b116-612aa3933777.md) · *ft*
 - [Hot property: five homes for sale in Porto, Portugal](36b72c6a-1eac-4863-a4aa-1f1f78e822b1.md) · *ft*
 - [Kremlin-appointed Kherson leader seeks Russia’s help to evacuate civilians](79ee35bf-08ca-4b58-aa29-fa02825e6585.md) · *ft*
+- [Emily film review — Brontë biopic is a smart and steamy affair](19ee3908-c03d-499f-8229-b6a90019c571.md) · *ft*
 - [Why I’m sticking to the house wine](b4f92ba7-23f9-4b05-b4b2-efdee9fa8dd2.md) · *ft*
 - [All That Breathes film review — rapturous documentary about rescuing raptors](3994083b-fd95-4fc1-828a-710807ca5a10.md) · *ft*
 - [All Quiet on the Western Front film review — an antiwar classic brilliantly revisited](c53014c8-45fc-47d8-948a-af189ec9a2c7.md) · *ft*
 - [Lyle, Lyle, Crocodile film review — singing reptile story lacks X factor](bfa3b6f8-09d7-4125-89ae-08ad7fdbc99d.md) · *ft*
 - [City wants better regulation not deregulation](2e63921b-7240-4d00-a283-28d4a50d668d.md) · *markets*
 - [US dismisses Saudi defence of Opec+ oil output cuts as ‘spin’](c269b29c-6c92-48c5-89eb-029271faaf35.md) · *markets*
+- [Big Tech shows off its AI](42c95389-6fe0-4a69-bab7-6fc96c6896be.md) · *technology*
 - [Apple teams up with Goldman Sachs on high-yield savings accounts](f956de93-e505-4c84-a1ab-2bd23c041004.md) · *markets* (technology)
 - [Liz Truss under pressure to drop ‘reckless’ UK Israel embassy move](5d4f9455-cad2-43d8-bcd3-de5b038cb67b.md) · *ft*
 - [Housing shortage risks breaking the American dream](1f34164b-b242-4d06-9dd3-5ede6e3c7c3d.md) · *ft-view*
@@ -87,22 +101,27 @@
 - [Emmanuel Macron criticised for breaking with ‘strategic ambiguity’ on nuclear weapons](f08c920d-84db-4c91-89f7-e23a1329edef.md) · *ft*
 - [Netflix to launch ad-supported streaming option in November](71994db7-6a37-4a3d-b6a8-b68a151bc81a.md) · *technology*
 - [Emerging markets face risk of ‘flight to safety’, warns IMF official](2e6fc69d-bec0-4eab-9173-7ba8a37e7d3e.md) · *ft*
+- [Harvard predicts looming markdowns to private fund holdings](e00fd280-3863-4a12-8dc5-017058590ebe.md) · *markets*
+- [Market turbulence pushes Liz Truss to the brink](062bb647-14fa-4e8d-bb2f-397edada5dc2.md) · *ft*
 - [Iraq names new leaders and breaks year-long political deadlock](0cfb49fb-0e14-455a-88aa-7e98a513adcc.md) · *ft*
 - [FirstFT quiz: the week in news](d823536b-4c32-488d-9685-1d337922c999.md) · *ft*
 - [Top Gun producer Skydance valued at $4bn after KKR-led investment](3d5e51ed-0b88-4ea4-a565-7ad71620cf98.md) · *markets* (technology)
 - [FirstFT: US consumer prices rise despite Fed rate increases](cc774578-f012-4d4b-bab3-989fd0ddb5fd.md) · *ft*
 - [Turkey passes ‘disinformation bill’ ahead of elections](ebcf7986-3446-4988-8de1-a8fe6a5782c4.md) · *technology*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](043db8eb-8827-4a36-94b7-6da73261d853.md) · *ft*
+- [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](08dc681e-d392-4f53-a20e-4867af2cbfd1.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](0c643828-4b5c-4b70-b4c8-ad8e7ac1e667.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](14ccd68c-0f12-4503-bf21-b270b4b9dbf0.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](24327835-d029-44c8-be10-18b8dd1085ad.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](29cc4419-132d-4333-a72f-3ba1c478b861.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](2e45613b-a7cf-490a-97cb-ec61e85f4395.md) · *ft*
+- [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](2fa465bd-66d4-4e5f-aa37-69afe3a55bfa.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](33d5b473-f711-42af-9dff-21f6a9d53a9d.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](3b983959-7783-4f52-8942-bdee32f3d5b0.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](46428a4d-7f6c-43f1-b734-5e3623e6ac39.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](4d5ac54a-a829-4363-89f0-61b9c307c07c.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](4de86f2f-2759-4a2e-b05a-9d2b1e003a3b.md) · *ft*
+- [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](51e859b3-b053-4262-8472-71c5f5b5edb5.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](5f6f2e5e-c27f-4b86-8351-b33ab2c161cb.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](68620a28-1d04-4bfa-ae47-984a428b51dd.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](75886956-6f27-44b6-b8a8-f5d1ca1fcb2d.md) · *ft*
@@ -125,8 +144,10 @@
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](cc924f38-9304-4d22-9d97-06d8f2ed6cbe.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](d1871a6d-65c8-4ba4-b6a3-e966d42d9dca.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](dc971f88-911a-4ea1-a7d9-61861de2b119.md) · *ft*
+- [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](e565c9a8-a71e-4f95-81e5-39e269fd0e29.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](eb1e3199-8685-4dc9-a360-f8f01a21d1ad.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](ed0d8e5f-2ac5-45de-904b-414cc25011f2.md) · *ft*
+- [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](f2f3d97d-0289-4bb4-9c38-a25968b2429a.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](f4411ed4-7f73-45fd-adbb-8630156e60b7.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](f69e9682-c68a-4e77-bd5e-a6d815a56124.md) · *ft*
 - [Twitter says Elon Musk being investigated by US authorities](138584ea-ed30-488d-ba54-c468382d22da.md) · *technology*

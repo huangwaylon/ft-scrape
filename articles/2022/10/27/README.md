@@ -1,31 +1,128 @@
 # 2022-10-27
 
-27 articles · [October 2022](../README.md)
+124 articles · [October 2022](../README.md)
 
+- [German exporters rethink €100bn ‘love affair’ with China](cfea4a58-eec5-410a-92c8-47bc8a7dace3.md) · *ft*
 - [Suella Braverman reappointed as Home Secretary following past breach of ministerial code](dc4fb182-50b5-4c97-974c-c73521aa3f79.md) · *ft*
+- [Drugmakers eye government money to combat antibiotic resistance](d6e12236-19d5-473e-8f16-4364ca2e611e.md) · *ft*
 - [Pandemic rewrites the future for commercial contracts](7bd74a72-d270-4a81-b24b-65a0dd911da5.md) · *technology*
 - [Venezuela scare tactics fail to win votes for Latin America’s populist right](edd37ebf-fad6-43aa-ad28-7a66f1accba8.md) · *ft*
+- [Chinese electric carmakers take on Europe](25b4bb0c-f149-4858-a74d-2531698fd35e.md) · *ft*
+- [EU risks undermining climate goals with focus on energy prices](b5bdec5b-86ab-4512-95f4-70302824d462.md) · *ft*
+- [‘It’s an exceptional time’: UK telecoms groups urged to offer cheaper tariffs](d86b9955-669f-43b0-93bd-ed5a46df79ca.md) · *ft*
+- [The Supreme Court’s business agenda: 7 cases that companies are watching](7323ef8b-dfb9-4b95-8c83-de92faca8c6a.md) · *ft*
+- [Emergency State — when lockdowns encroach on liberty](6bf9234f-5186-4f17-b2f6-6094330d2982.md) · *ft*
+- [The golden age of AI-generated art is here. It’s going to get weird](073ea888-20d7-437c-8226-a2dd9f276de4.md) · *technology*
 - [Time for a currency hedge for sterling investors?](8c775e6a-2b66-454b-b55b-9851693fa232.md) · *markets*
+- [Goldman Sachs’s Marc Nachmann emerges as big winner in reshuffle](c9d2fd1b-0d7d-4da9-a170-937c0d5f7112.md) · *markets*
+- [Marvellous, @sohoplace review — risk pays off as new West End theatre opens](349129fa-abdd-49d2-a717-858484218773.md) · *ft*
+- [A Blackstone copycat emerges at General Atlantic](456b3576-a43f-4390-a89e-5fcbeacdfda5.md) · *ft*
+- [UK’s Rishi Sunak eases off on taking Brexit axe to EU laws](ec7142e5-6798-4a2b-901a-b3d583fea2b2.md) · *ft*
+- [Apéro now: five top spots to raise a glass of natural wine in Paris](338c7eec-bf60-43d1-8443-27e040b1a428.md) · *ft*
+- [US economy rebounds in third quarter](c57e1bf3-b453-430c-ba0d-738fb8b1888e.md) · *ft*
+- [Louis Armstrong: Black & Blues, TV review — how the virtuoso musician changed popular music](bb48a31e-f8b0-40df-b5df-b96c42256209.md) · *ft*
+- [Investor urges ECB to block €2.5bn rights issue at Italian bank](a3d8d289-9ea9-40c0-a798-6ed843f1d0c1.md) · *ft*
 - [TikTok to launch standalone gaming channel](61d45084-b171-4894-ad3b-ac44ef5d0bf6.md) · *technology*
+- [US midterms countdown: the GOP courts Hispanic voters](34ba8803-ac51-414b-a375-1005fa550041.md) · *ft*
+- [Is Taylor Swift the last pop superstar?](9cd1cd39-d4f5-45cd-8b72-24a1882b010b.md) · *ft*
+- [Xi consolidates his rule as economic problems mount](4a565233-991b-43de-aab2-7757f5410657.md) · *ft*
 - [US midterms countdown: the GOP courts Hispanic voters](a7a3e797-1df1-4648-9fee-d40cc9ffbf55.md) · *ft*
 - [EU seeks to blunt impact of US green support scheme](b543785e-dba7-4c3b-95b1-dc090564af6f.md) · *ft*
+- [Credit Suisse launches $4bn Saudi-backed fundraising](e2ba41c5-586c-44ec-a01f-73f522a5850f.md) · *ft*
+- [Further reading](ec0caf94-fbb9-4e7b-8f7c-2603ab8415fc.md) · *alphaville*
+- [Shell ready to ‘embrace’ higher taxes as third-quarter profits double](e04e4bbc-7205-4999-80a4-1fd7e0b34d8f.md) · *markets* (equities)
+- [Xi’s shockwaves and TSMC’s delicate position](46ed10c9-11c2-41f6-a5f4-d9bbd10ca419.md) · *technology*
+- [Unilever reports record 12.5% quarterly price increase](c8ecf64d-bd2b-4539-9875-64c0f788e00e.md) · *ft*
+- [US to withdraw permanent F-15 fighter force from Okinawa](271c0c93-eae0-4835-a9f9-882a1d0eb3b5.md) · *ft*
+- [$35mn Rubens headlines winter Old Masters sales](f9cdf65b-c922-4e4c-899c-47fcdfa9508d.md) · *ft*
 - [Foxconn iPhone factory in China reels from Covid outbreak](8dde8b4c-bfe1-46c6-a0d1-45fb7045b570.md) · *ft*
+- [Spending restraint is coming — Sunak needs to talk about it](3de38114-c54a-4a95-8761-ae1b662f8305.md) · *ft*
+- [US stocks and bond yields drop after GDP rebounds](b1bbc2d5-a8e5-4e7b-b1c2-bb175208c496.md) · *markets* (equities, technology)
+- [Multi-strategy hedge funds are the new, superior fund-of-funds](948727d3-598c-4821-b5a3-8b412201de2f.md) · *alphaville* (markets)
+- [Volvo blames China lockdowns for car volumes downgrade](f1bd9ecc-5c62-4546-aa24-efcc8d847da0.md) · *ft*
 - [Jimmy Carr Destroys Art, Channel 4 review — grim and unedifying](d282060b-723c-4904-a23e-ea2ac7b62e87.md) · *ft*
 - [How to make the UK’s budget maths add up](cc0e8b29-aa05-4c0d-8f43-30f62554f69c.md) · *ft*
+- [UK green hydrogen set back after ITM suffers further production hit](3049b974-0d38-430c-9e71-cc8cf95d20fd.md) · *markets* (equities)
+- [Is Mother Dead — a lacerating story of memory and estrangement](85417274-755c-4b20-a508-6b55bebe37f7.md) · *ft*
+- [Cull of the corporate zombies](73ca93a2-2f91-4236-9dec-400ab125d43d.md) · *alphaville* (markets)
+- [Danske Bank braced for money-laundering fines of $2bn](8535bf21-fb42-4177-a7a6-d1f053d398e9.md) · *ft*
+- [Climate graphic of the week: World on track for up to 2.6C temperature rise by 2100, reports UN](b1796010-3c8f-4d79-8993-c32255736240.md) · *ft*
+- [What to watch for in this quarter’s Big Oil earnings](82b3326f-f06e-4663-b895-6d59f8568606.md) · *markets*
+- [US firm Nuveen buying one of Europe’s largest private lenders for over $1bn](64dde48d-233e-4cdb-a578-2472c6d19379.md) · *markets*
+- [Rina Sawayama, Brixton Academy review — genre-fluid pop star brings showstoppers and high camp](5ec07fc0-d501-473c-9344-f4af1dde8f10.md) · *ft*
+- [US universities and their role in a country at war with itself](258d7f36-9284-4540-86bf-a25abec503e7.md) · *ft*
+- [Tammy Faye, Almeida Theatre review — Elton John’s delirious glitz-bomb of a musical](693ddba3-29cc-4fcb-be8a-942accc8f1c4.md) · *ft*
+- [Triangle of Sadness film review — behold the ugly rich in new satire](ad1869df-7f80-4335-843d-037c4703c4ed.md) · *ft*
+- [Jessica Chastain and Eddie Redmayne star in grim true-crime drama The Good Nurse — film review](ac54c490-6d4a-4e8a-9254-704759e6bd4f.md) · *ft*
+- [Bros film review — a Hollywood gay romcom that subverts expectations](d9680eb3-d167-4414-8a72-f020c41ab7c0.md) · *ft*
 - [ECB raises rates by 75 basis points as markets detect ‘dovish pivot’](c46e2f8d-c1c2-4ae1-9d1c-4b5dbf6f7f89.md) · *ft*
+- [Adpocalypse Everywhere](33e3e604-d5b5-4df0-81f0-60964fe3a59b.md) · *alphaville* (technology)
 - [Credit Suisse: a simplification plan that increases complexity](88fec77d-06fb-4f4d-84a6-6ed0e8695f72.md) · *lex*
+- [The end of Europe’s energy crisis is in sight](8c4f9b6f-7770-490e-83e8-3fdd12f7a99f.md) · *ft*
+- [London’s hold on global currency market weakens, BIS survey shows](ac06dea5-ceae-40ac-ab13-e454ebcad63b.md) · *markets*
 - [China can use its leverage with Russia to prevent a nuclear war](f05fef3f-a8be-4007-a161-34764419847f.md) · *ft*
 - [Hot property: five homes for sale in Los Angeles](61d3490b-6405-44b0-8c26-0f2a144a7027.md) · *ft*
+- [The unbearable stability of bitcoin](858fb2d9-8dac-44b3-a18c-6c14aa5090b7.md) · *alphaville* (markets)
 - [French market regulator resigns in protest at new chair](907f3701-70ca-4d9b-b284-c68f999c3b03.md) · *markets*
 - [Mussolini remembered: benign perceptions of the fascist leader have helped Italy’s far right](dd6e8326-6f93-40e6-8180-e12b0d7519bb.md) · *ft*
+- [Twitter ‘cannot become a free-for-all hellscape’, says Elon Musk](93cc2ea6-d2bc-406c-8c2d-d786ec5b1490.md) · *technology*
+- [Forget the humanoids — it’s industrial robots that will transform the world](5c88722c-5863-442e-b719-8a1239e39e39.md) · *technology*
 - [Shopify shares rise sharply after earnings beat analysts’ estimates](fd4e438f-b0c1-4d92-be9f-3f8a70b4c148.md) · *markets* (equities)
 - [Cases of drug-resistant tuberculosis rise for first time in almost 20 years](ddde76cf-6b83-4f79-be3e-247d5a987d95.md) · *ft*
+- [Steeping beauty: my love affair with Chinese tea](4a6bc3bc-dfb9-4a56-8489-ede6234d5a79.md) · *ft*
+- [The price of victory](72a9f2f9-1f69-4c8f-9a94-866d9bf100c1.md) · *ft*
 - [Musk promises Twitter won’t ‘become’ free-for-all hellscape](5bef730b-4897-4fba-a104-4762dde685fd.md) · *alphaville* (technology)
+- [The flood of green finance must be diverted from the west](95c28b9e-7844-4ab7-8401-42d1cca133a8.md) · *markets* (gillian-tett)
+- [Russia’s intimidating ‘dirty bomb’ claims](c125acd6-5516-46c3-b12c-e6bdacceacd0.md) · *ft-view*
 - [Parts shortages dog US defence contractors as war depletes arsenals](913a13b8-8e4c-487f-80af-4c4abc7aa7c2.md) · *ft*
+- [Northern Ireland heading for an ‘unnecessary’ election, says Dublin](7be7cbf2-c648-48a5-9042-5a10fc6cd4c3.md) · *ft*
+- [Santander to pay $900,000 to settle pregnancy discrimination lawsuit](7e35a848-e6b7-448b-839d-72a961fe636b.md) · *ft*
+- [Vladimir Putin rejects claims Russia intends to use nuclear weapons in Ukraine](865ee2f9-de87-4e47-86c0-117bedf84f4a.md) · *ft*
+- [China-based AIIB ramps up global development lending](ee75c6e5-ec53-4784-a6af-e6b81c31aecc.md) · *ft*
+- [FirstFT quiz: the week in news](ded39782-0b1a-4127-a66a-2ae4bc98f47d.md) · *ft*
+- [Sunak keeps City minister as questions over Braverman persist](ef6f6b37-e755-44c4-80cd-0b8383c64c22.md) · *ft*
+- [Mars meteorite smashes reveal insights into red planet](63cef9fb-c037-4dcd-a20e-4166e7850e94.md) · *ft*
 - [North of England mayors urge ministers to fix intercity rail service](d3c683f7-84d6-4804-8db9-42f3bf0dbbac.md) · *ft*
+- [Regulators warn Sunak off jeopardising independence](ea03fd72-576b-4a40-9ca2-f9c26f430a4c.md) · *markets*
+- [Sunak will miss COP27 summit in Egypt to focus on ‘domestic commitments’](57b982a8-2a1d-48de-9d7d-f0f4009fe475.md) · *ft*
+- [‘Radical surgery’: Will Credit Suisse’s gamble pay off?](4f6e0084-0db0-46d6-b20f-7c0840a3d061.md) · *ft*
+- [Amazon shares fall 10% after weak holiday sales forecast](21549840-3641-4a36-95c0-efb79b7f0391.md) · *technology*
+- [Apple says it is facing ‘significant’ headwinds from strong US dollar](fa6bec83-058f-4991-bb4f-0b294178f649.md) · *technology*
+- [NatWest ditches EY in blow to auditor ahead of planned break-up](57f30332-ca71-4aa3-8287-87f4bb43afc1.md) · *ft*
+- [FirstFT: A new era for Twitter](8ce1ae66-8c0e-4f43-beda-e9ca9ebd3104.md) · *gillian-tett*
 - [Letter: I am still in Hong Kong, your letter writer is not](e348bb7a-13df-4c59-9cf8-af82a63a159d.md) · *ft*
+- [Letter: Insurer-managed pension funds come with a caveat](7e96d08d-d7e9-444d-8c41-6428a98b4ba0.md) · *ft*
+- [British business and universities demand R&D be spared cuts](8038eac5-69a5-474f-a972-a23da089d1c3.md) · *ft*
 - [Gojek superapp founder uses tech-style reforms to ‘disrupt’ Indonesia’s schools](d3e5b05a-f714-4465-821d-2970a0aea3e1.md) · *ft*
+- [The great decoupling with China will reshape markets](766e5c91-be46-4ac3-8089-96d5b760bd4d.md) · *markets*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](015409fa-f52c-484f-80bd-846800c7f061.md) · *ft*
 - [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](248f37d7-31d0-499a-92d1-269fb134aa56.md) · *ft*
 - [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](2594eace-7320-4629-b7b0-4ac5c42162ed.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](31334343-a029-467d-b1ce-c98203200e41.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](33d405c2-b602-4118-a0ac-79d03ebe7e8a.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](34ded15c-7b7f-4185-a4ef-17fdbb299f42.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](3d63f6dd-ed0e-4e4f-b469-55296ef56f06.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](3eb959b1-be04-47d0-ba7d-ed2a581316b6.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](40a59ace-54ca-4d1b-859e-f095abf67605.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](44314128-4e0c-451e-99d9-93fe6554e051.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](55f64afc-34d7-4df2-b769-f00fcf1df4f2.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](5dd5f4f7-ff75-4b18-8921-ac6214ff35ed.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](6ed25807-34d5-4dd1-b423-b8447a3582c0.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](715b2271-2ca1-4b40-a361-835e2504f1f4.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](87558429-32de-4a36-8276-0a27c208ed45.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](9f99355d-762a-4ed7-a1b9-061e4be7524f.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](a4ab1321-9774-4c58-9a7d-286ded6cc408.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](a649e1db-bef5-4144-8a93-d55508fc036a.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](afe868ec-5d30-4067-a28a-7fa4a990c108.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](b213711a-af57-4c36-9cca-77992a2e2955.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](b4120822-d0c8-497f-a1d6-ed3bbae63552.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](bb8b4d60-6a71-4c0f-a9f4-4ee312c39166.md) · *ft*
 - [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](de3d3df0-1931-4bad-9beb-340a028f0b53.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](de57e5ca-3f50-421c-abd6-c843c7de1f88.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](ea963a08-bfba-4488-b9a1-d92ee3ec5a31.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](eb5c6c15-58a8-431e-a006-b6fb2cf58f04.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](ef29b2ef-0d16-4a4b-af60-e59e697e3548.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](f05ec2f8-9472-477a-9478-f4fb7d417894.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](f0c999ce-ac67-4f30-aa4c-07ebd06a30c3.md) · *ft*
 - [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](f7a72604-029a-4ec5-97f9-97d79ce0b3b0.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](ff497770-8722-4c41-a1ec-f08a64be186e.md) · *ft*

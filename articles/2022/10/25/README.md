@@ -1,59 +1,122 @@
 # 2022-10-25
 
-55 articles · [October 2022](../README.md)
+118 articles · [October 2022](../README.md)
 
 - [China’s wealthy activate escape plans as Xi Jinping extends rule](3e2376bf-24ef-407f-b0b0-c60bed4ec97b.md) · *ft*
+- [India’s IT outsourcers crack down on moonlighting employees](a9b154ab-835a-42f4-8125-6825b49dc772.md) · *technology*
 - [‘Diaspora philanthropists’ aim to help revival of UK regions](2af54d19-e17b-48c6-bbce-c1199c768eb4.md) · *ft*
 - [Should I be worried about my pension?](40963960-96ec-4629-9684-71603e68c968.md) · *ft*
 - [The surprisingly chilled bear market](027bb646-2ac1-4ed0-956e-0f67eaf88452.md) · *alphaville* (markets, equities)
+- [When it comes to style, Bob Dylan still gets it right](2fa77364-1613-40e3-9e32-64238ec92d3b.md) · *ft*
+- [‘Texas two-step’: the US legal move letting corporations off the hook](82ee5808-716e-47ae-acfb-2aba4b3d1502.md) · *ft*
 - [Why active management makes sense in bonds for institutions](e86136f5-cd4f-4579-96b8-59c1c0e5c6a2.md) · *markets*
 - [Rishi Sunak takes the reins](3ab0b007-22eb-4892-94c4-4face15ef780.md) · *ft*
+- [The Posthumous Papers of the Manuscripts Club — knowledge and power](e5b41d5b-d48c-4f7c-bd5d-0411657b7e55.md) · *ft*
 - [Turkish finance minister defends economic links with Russia](d1b33e56-2835-4d04-8387-ba1d8dc55646.md) · *ft*
+- [Pension lawyers rewrite contracts to prevent another sell-off of gilts](5b99578b-bbc2-4b33-8b8a-b8575be52175.md) · *markets*
+- [Should I be worried about my pension?](c674ff57-8ae5-450e-bacc-74a1759fcb8a.md) · *ft*
+- [EY Israel rejects break-up plan pushed by global bosses](a19654d2-5633-4d37-b552-f432779509a3.md) · *ft*
+- [‘Inflation is an acid’: Bidenomics proves tough sell on campaign trail](0e2b2571-c9ef-4850-8828-9b053aacbc7e.md) · *ft*
 - [UOB Asset Management launches Singapore-China feeder ETF](292799f3-bb7c-46c2-afa8-7f93064c8101.md) · *markets* (equities)
 - [Inside the turf war for JPMorgan’s MVP client](0fa437a9-62a9-47c6-ab8c-cfcfabbc85ea.md) · *ft*
+- [Royal Bank of Canada plans UK commercial banking push](620fd6e6-2031-450c-83b0-13683018503d.md) · *ft*
 - [China bulls hammered by stock rout as Xi Jinping consolidates power](dfd2b06e-b437-419e-91c4-37fba0ee2d26.md) · *markets* (equities)
 - [Trump provides last-minute cash injection for Republican Senate hopefuls](0cbd44eb-16a9-4bdd-8bbd-b0153e9052f9.md) · *ft*
 - [Silicon Valley rethinks the corporate conference for the post-pandemic age](7a2ef954-6ce5-4995-ab04-72b91029ff59.md) · *technology*
+- [Can we use my late mother’s ‘homemade’ will?](1fe13a5a-b917-43ef-8fd0-7fc59358fc33.md) · *ft*
 - [Scholz and Macron seek to calm rising Franco-German tensions](b589c6ba-aded-42da-8adb-5a6d50b7aec1.md) · *ft*
 - [Rishi Sunak takes the reins](b5b7d4f2-3b89-400a-b7d4-256f416a9a9d.md) · *ft*
+- [EU struggles to avoid COP-out on climate goals](a6db9c1f-c914-423e-9c22-fe5550379b07.md) · *ft*
 - [Xi speaks, and investors listen, finally](5514db89-0a5b-4725-99ec-8d53b42cea81.md) · *unhedged* (markets)
+- [Renminbi hits 2007 low after Xi unveils harder line leadership](beb82d8b-e0f4-49f6-8848-02f65b71a1b4.md) · *markets*
+- [Further reading](c2e36261-a97f-407e-b2c3-987810039e51.md) · *alphaville*
+- [China’s growth stutters as exports fail to rescue economy](a53c4f92-0999-4cd1-beb7-c901c0f6cb19.md) · *ft*
+- [India welcomes Rishi Sunak as UK’s first Hindu prime minister](bd823a06-990a-4b7a-b749-36c5a715256f.md) · *ft*
 - [Should we all get to trade Treasuries?](58184e30-b641-470e-8ce4-65997ec3def9.md) · *alphaville* (markets)
 - [Rishi Sunak warns UK facing ‘profound economic crisis’](465f2031-84ba-4faa-9f46-c3265166d973.md) · *ft*
 - [John Fetterman struggles in pivotal Pennsylvania debate with Mehmet Oz](2a250092-b35c-4682-9ec3-7beb95cb95e6.md) · *ft*
+- [Amundi warns on hidden leverage in the financial system](4dfd546b-bff6-4dfa-a858-06b855001faa.md) · *markets*
 - [America’s English football takeover](6f7c3b92-42d1-46d8-9dc3-0276c1ef703f.md) · *alphaville*
 - [Colombia’s tax chief defends reform plan targeting oil and coal](526ea02a-7d51-472b-ae9e-c223b433d11f.md) · *markets*
+- [How Zimmermann put Australian fashion on the map](0bdd62b9-775e-403c-b564-c748d4859ee7.md) · *ft*
 - [Japan’s yield curve control is “broken”](2269c835-1a82-45ff-85f4-7ae7fbfa7e4a.md) · *alphaville* (markets)
 - [Dax set to lose most valuable company as Linde plans Frankfurt delisting](1c57d9b8-0414-4b71-aef8-5bc9eabf615a.md) · *markets* (equities)
 - [Are Europe’s falling gas prices here to stay?](df463a15-dec5-4415-b01f-6ebe32690822.md) · *markets*
 - [Return to Monkey Island recaptures the original’s swashbuckling magic](ea57b52d-f3d0-4a7f-900d-d22d037f36ac.md) · *ft*
+- [Gilt yields return to levels seen before mini-Budget](a5758ce9-f8f3-4013-aa97-81ff3db3eaf2.md) · *markets*
 - [Giorgia Meloni vows to work with EU in first address to Italian parliament](a66585d2-7c35-4835-b7ba-9cf12000b3f3.md) · *ft*
+- [Adidas ends tie-up with Kanye West after anti-Semitic remarks](a0377b06-ac8e-4f61-9741-0c759df4d98e.md) · *ft*
 - [Lithium miner to create US-listed company as shortages hit electric cars](d3a5b234-01c1-494c-8045-074c039bec64.md) · *markets*
+- [Australia unveils mini-Budget of ‘hard decisions for hard times’](e1b08f4e-964d-4699-919c-1e72b0024c80.md) · *ft*
+- [A wary Europe greets Sunak’s premiership with relief](9042112d-138a-4337-b032-c13b904ada7f.md) · *ft*
+- [US shares close higher ahead of further batch of corporate earnings](a83f9a1e-38c3-4155-baab-691694daa578.md) · *markets* (equities)
+- [Who’s who in Team Sunak — new PM’s core aides](86e1df5c-10b0-480b-869a-21c4f7a14b7f.md) · *ft*
+- [Contract bridge: Bidding problems lead to poor contract — can declarer prevail?](86e89572-4cd3-47a5-bf8d-c6c26cb6730a.md) · *ft*
+- [Price of bowl of tomato pasta rises 58% in UK as living standards suffer squeeze](139e54d7-d9c3-42ef-90de-24caeca2f9b0.md) · *ft*
 - [We are dangerously reliant on GPS to tell the time](3d7815b8-af62-4055-86ab-e6af9251469f.md) · *technology*
 - [Rémy Cointreau: top-end cachet will fortify spirits of investors](e0db8938-1b59-4182-afaf-46a95d945fdd.md) · *lex*
 - [Juul: how it can avoid running out of puff](a86ba7c3-014c-4625-b956-a16552d1efd0.md) · *lex* (technology)
+- [Cocktails in Catalonia](4a8e05f2-e7ab-4cb2-b973-f71621975eee.md) · *ft*
+- [Niemann sues Carlsen and others for $100mn — what happens next?](78fad3e4-1e04-4164-970f-f903e3122a27.md) · *ft*
+- [Saudi Arabia willing to pump more oil if global energy crisis worsens](8598d326-2989-4468-9bcd-a9a905ca4f67.md) · *markets*
 - [Made.com faces collapse a year after £775mn IPO valuation](e622f8fa-b71e-47e3-bcec-c19aa2c35e3c.md) · *markets* (equities)
+- [Norway arrests researcher suspected of being Russian spy](760ba2fc-5550-49f0-a1f1-44b2f0a05a79.md) · *ft*
+- [Warner Bros Discovery: M&A disaster movie seeks Hollywood ending](be28c1c7-2fa5-4311-ac8f-cffd4a9b928e.md) · *lex*
 - [Uyghur activists sue UK government over Xinjiang cotton imports](3c29e3b0-63f2-46be-9445-07d98f4f7024.md) · *ft*
 - [GM: making good speed on an ever-rougher road](a8b07cd8-a4c2-47db-9d67-5f903bb21bff.md) · *lex*
 - [Progressive Democrats withdraw letter urging Biden to talk with Putin](b08634e3-b0f2-44d4-9cc3-4b7edc8a1329.md) · *ft*
+- [Russia’s nuclear rhetoric ‘requires full attention’, Estonia’s spy chief says](b30070d3-ebde-4fcd-acb2-97d7d40e6057.md) · *ft*
 - [Rishi Sunak faces steep learning curve on world stage](ffbe93ee-7672-4c5b-9dc6-208b10976b3c.md) · *ft*
 - [Rishi Sunak’s cabinet ‘of all the talents’](3f1aac20-0453-472c-b110-dacadb418508.md) · *ft*
 - [Musk signals $44bn Twitter deal on track to close this week](26c48b8c-cc21-4e9a-af66-713dc15007c3.md) · *technology*
+- [Microsoft warns of cloud computing slowdown](88950005-05b1-4708-b6cf-1848376c0a68.md) · *technology*
 - [Alphabet leads Big Tech sell-off after reporting slowdown in ads growth](2696ea3f-86a8-4652-9301-121ed1c747d8.md) · *technology*
+- [FirstFT: Tech tremor](bb8d5806-a3dc-4648-b5cc-b9e604fbb2e9.md) · *ft*
+- [So, your boss is a narcissist . . .](6d570993-b3c2-4235-afe0-ebe5ba03bd98.md) · *ft*
 - [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](00e9d273-eca2-42b5-ab7b-bb7bf2eac642.md) · *ft*
+- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](03f226d1-b2d2-4781-8790-e868d38ae977.md) · *ft*
+- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](0ae61527-7768-479d-8f4f-1ad8ac5b21a5.md) · *ft*
+- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](0d84d3fc-edfe-426e-9633-ea5cdd6e703b.md) · *ft*
 - [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](14c1f4c7-8c9f-4d1f-b9ba-bbfc38c6cfbf.md) · *ft*
+- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](2347b2d3-6339-4461-9926-e6d856a3eb67.md) · *ft*
 - [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](2636896f-ac12-4432-9934-6b805392d444.md) · *ft*
+- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](2cff7868-3ef1-40bd-9312-58e9ec75251c.md) · *ft*
+- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](2ff0df10-73b9-4f6e-8520-a71eed8d3f3b.md) · *ft*
 - [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](3198cd95-06eb-424f-9b50-785e76eb5ae3.md) · *ft*
+- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](3ae9b6d9-7b90-4bd4-8266-a4112e47e068.md) · *ft*
 - [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](44d8ac77-f2c7-414f-9f49-995d960eaef2.md) · *ft*
+- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](4a18b6e5-283b-4d15-9e09-36a62f6ec3df.md) · *ft*
 - [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](4adabbd1-c30f-4f76-836b-fe35d720049d.md) · *ft*
 - [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](4c7b573d-21c7-48fd-bf01-d6bb4e8751f1.md) · *ft*
 - [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](5d4f676d-ac5e-4551-8e8b-79d9626e0387.md) · *ft*
+- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](6110c9fa-7aae-425b-a230-b2739f25c396.md) · *ft*
+- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](67b91a19-553e-4a30-b3f7-083b321d2a2e.md) · *ft*
+- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](69140d7f-d265-430a-b907-a92e329cd9e2.md) · *ft*
 - [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](6b91c8fd-2054-4c7c-875e-b317e93142f5.md) · *ft*
+- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](6fed6154-418a-4d82-b788-9efe17b6b36a.md) · *ft*
+- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](7b7b38fa-984e-4a81-9533-1ecb486c8a1c.md) · *ft*
+- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](84419220-afe5-4184-9592-4a89823cd5a7.md) · *ft*
+- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](84f9394d-a1a8-4f27-b5c4-ae4f507b51a7.md) · *ft*
+- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](8984a35a-e65a-4d43-aeaa-47ef79fb9ed8.md) · *ft*
 - [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](89a0942f-16f0-4f1e-898d-811d4d616a98.md) · *ft*
+- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](8cd43ca7-ba04-46d8-b278-6c35661b592b.md) · *ft*
 - [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](98a085f1-27e4-4798-b4ec-2d2d49def532.md) · *ft*
 - [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](a171797f-7a4b-4028-9a3c-4f919d76b6dc.md) · *ft*
+- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](a42f15f0-40cc-4efb-8cc7-b3227b71434b.md) · *ft*
+- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](a460d1eb-4ef3-4714-8272-765d767c2647.md) · *ft*
 - [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](a4f6d16c-4a8e-41ad-bf9d-76628347eb5c.md) · *ft*
+- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](b9d13e95-b47c-488f-ad80-ee69267e6de8.md) · *ft*
+- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](bc0e8bfb-10bc-419f-b591-b89e412a8e67.md) · *ft*
+- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](bdd48869-abd4-48a6-82f3-8ddb7e4655c4.md) · *ft*
 - [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](c078f737-2ecc-4f38-b478-e893af3d2dab.md) · *ft*
+- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](cf42e49b-a8bb-468b-9f4a-e93c47e7482b.md) · *ft*
+- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](e83af554-00aa-4be2-b1e8-97b2e4c1ac7c.md) · *ft*
+- [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](ff618502-ed53-4e60-b7c0-e2e9a56129db.md) · *ft*
+- [FT Crossword: Number 17,235](386cdc4a-9148-42c8-8088-05bb259ddce5.md) · *ft*
 - [Why the yen will rally from its current pain point](ed63bdfc-0c23-4b70-890c-21650e398e55.md) · *markets*
 - [Weak pound adds £6bn to UK company dividends](3487593d-4640-4c05-9a7b-026fbd1bdcfd.md) · *markets*
 - [Letter: A sceptical take on the ‘planetary perspective’](aa0fd3ae-e02f-4293-b2e8-cc54ed2ae429.md) · *ft*
 - [Letter: England’s investment zone plan is a zero-sum game](d878232d-f1a5-4d04-9667-88338643affc.md) · *ft*
+- [Letter: PM should heed this wry observation about markets](4d7a4512-7635-4b54-891b-50645fbdabb8.md) · *ft*
+- [Letter: Peace and progress go hand in hand, in that order](7b13689e-672b-4795-8b7a-5e9b4d424e9e.md) · *ft*
+- [Shares in Intel’s self-driving unit Mobileye jump in trading debut](a67ff6f3-18aa-4cf7-ad6f-264d2b6ba094.md) · *markets* (technology)

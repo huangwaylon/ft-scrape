@@ -1,6 +1,6 @@
 # 2022-09-26
 
-149 articles · [September 2022](../README.md)
+158 articles · [September 2022](../README.md)
 
 - [Letter: There’s gratitude for you, from across the pond](14f399aa-98bf-4311-824d-c96061c1bb0c.md) · *ft*
 - [Letter: Catchy descriptor does no justice to Japan](12aa2eea-b53b-4ede-893e-acaf1f3f8948.md) · *ft*
@@ -18,6 +18,7 @@
 - [Brioni makes a break into womenswear](34d9c9fc-a392-4db5-9b16-11578f9e21df.md) · *ft*
 - [UK tax plan hurts investor confidence](e25cf91a-ecca-45b7-903d-c1971b1f783b.md) · *ft*
 - [Denmark warns on danger of spills from tankers carrying Russian oil](b295ec7c-3d6b-4f31-bf21-b420a9271832.md) · *markets*
+- [The seven economic wonders of a worried world](0c84da4b-ccab-489f-aa7e-6039dd3ff6f9.md) · *ft*
 - [How abortion rights are upending the US midterm elections](32f69f8b-ff6f-4475-8a03-14295bbfecd5.md) · *ft*
 - [China’s business schools embrace the state agenda](3e5ee60a-00c9-4cc5-84ca-1480c5524cbd.md) · *ft*
 - [Kwasi Kwarteng has shaken investor confidence in the UK](e4c27153-455c-4ae4-aa1e-98ac34ad37f0.md) · *markets*
@@ -31,6 +32,7 @@
 - [In charts: the business education landscape in Asia-Pacific](27959ef9-5785-4494-a028-5f8278443e93.md) · *ft*
 - [Military briefing: How will Russia’s mobilisation affect the war in Ukraine?](87e3ed67-0f31-49e2-a49d-5b49a12c39ec.md) · *ft*
 - [ETFs with largest inflows underperform rivals, studies show](c2cb1044-46f4-4ac9-a443-d75b97e99837.md) · *markets* (equities)
+- [How to reboot a fashion house](2d3be216-f775-415c-834e-ee0b9dcbde7e.md) · *ft*
 - [Private equity’s biggest problem](5608ec19-1011-49ba-ba0d-ea19d389e73b.md) · *markets*
 - [Kwasi Kwarteng’s fiscal shift prompts split among Tory MPs](2a79c947-1f93-43a4-bd83-fdfc801d81aa.md) · *ft*
 - [Business school management degrees in Asia-Pacific 2022: data for future students](9016240e-04ce-4d8b-adea-c5ab024fec19.md) · *ft*
@@ -48,6 +50,7 @@
 - [Unilever chief Alan Jope to retire next year](e1b361e5-efd8-414a-ba69-e09ddc86c78b.md) · *ft*
 - [Pendragon receives £400mn takeover offer](51daa2f7-614f-4076-bd2c-221134f8d1b7.md) · *ft*
 - [Pounded](fdbed5d8-cef9-4817-a120-3b16a2184e59.md) · *alphaville* (markets)
+- [Wall Street’s S&P 500 closes at lowest level since December 2020](2e2ed1d0-debc-461c-8fcc-c0916d77d5a6.md) · *markets* (equities)
 - [Public services needs may snag Truss and Kwarteng’s growth plans](400274e6-99d9-4c48-8ba9-ad7868668449.md) · *ft*
 - [Serial podcast returns to the murder of Hae Min Lee after Adnan Syed released](c48b30de-a719-494b-99b3-e901484ca8b0.md) · *ft*
 - [Liz Truss’s climate adviser urges investors to ditch shale gas](481b67e8-6f48-46f1-a6e7-b556e9d2ed90.md) · *ft*
@@ -61,6 +64,7 @@
 - [Apple expands iPhone production in India in shift away from China](d5fc0566-9916-449d-953f-85b4d325bcc0.md) · *technology*
 - [UK business from airlines to brewers braced for higher costs as sterling falls](7ded25f4-8348-433e-ba50-cf27f9c3d9ab.md) · *markets*
 - [Aldi vows to do ‘whatever it takes’ to keep UK price advantage](ae04e816-917a-4723-8fee-6f70ebfaefc3.md) · *ft*
+- [Putin’s nuclear threats cannot be ignored](25862f8d-d6de-48c7-a892-091e5f909734.md) · *ft*
 - [The dollar that Washington doesn’t yet want to weaken](e4ac19ae-08a6-497f-b90b-fdfeeac6aded.md) · *markets*
 - [Economic consensus is crumbling, but the Bank of England has not got the memo](53920add-da7e-46d5-a396-ef6bd018d523.md) · *ft*
 - [Russia says ‘no decision taken’ on border closures amid mobilisation anger](504f283d-a4c4-4e33-bec8-06cc3b7e3d73.md) · *ft*
@@ -106,8 +110,10 @@
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](2c9f1cb4-85d6-4128-a71d-206ebd76a599.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](2fc8ab3a-8bf6-4c07-914e-a1378565266a.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](34ae1e01-f882-4cb1-a0de-d12f6b4b3d75.md) · *ft*
+- [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](3d052861-6461-4fe1-84fb-6cdc690d33eb.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](4094fe00-3ac1-45f2-9a07-adfcb91bb85c.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](4516d997-a3be-4fd9-b4ca-85ffe53dcf5a.md) · *ft*
+- [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](4863b0ce-98bb-4e42-b47b-31ce52d2bf12.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](49642dc6-b758-4c78-93cf-797ea61a4780.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](4ccb93d1-f694-4a02-a4e6-b9f33382047e.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](58fc9c94-43ba-4fdb-8b45-2e3c189dc1dd.md) · *ft*
@@ -121,13 +127,16 @@
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](71a8a708-6e0f-4075-ba03-6f8c079322c2.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](7222ed8b-b4e9-4377-b90e-6fa64e1f83ff.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](735425dd-b54c-4cc7-86e1-3e855dc4fc04.md) · *ft*
+- [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](7438b336-b61f-4392-a773-2899d1a29644.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](748418f3-e73f-4be5-8369-b79c388da03f.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](74a3110b-f831-4236-b436-33608e5af0a8.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](75f6e1eb-ea5e-4919-8f07-e909932a8f42.md) · *ft*
+- [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](7a18c483-109e-4f7a-81ba-791a703afd3f.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](800059ac-1ae6-459b-bccd-de04f1a7bb71.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](81a2b102-82a2-40a7-80b2-c23ab36b5928.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](9e973795-d5d4-4df6-b7a5-d94c13753bb6.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](a4b721a7-8aed-437e-bdb2-59c7d8ef0c1d.md) · *ft*
+- [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](a6fd8025-cd89-4585-86e0-5cd8116b7dac.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](c64ba3d4-23cb-48ea-a252-04790e4d781d.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](cc54e0a1-d350-49a3-ae89-d4577270bc3a.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](ce61a27e-bfb3-4319-993b-a834f4115e5b.md) · *ft*

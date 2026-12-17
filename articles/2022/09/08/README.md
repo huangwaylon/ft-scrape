@@ -1,6 +1,6 @@
 # 2022-09-08
 
-173 articles · [September 2022](../README.md)
+184 articles · [September 2022](../README.md)
 
 - [New Prime Minister Liz Truss appoints her first cabinet](58db24c5-ac78-4a5f-bf8e-a95119a0e256.md) · *ft*
 - [Europe beats US on Chinese listings for first time](f9c5ff9a-635f-4929-b9bc-0a2b2b160098.md) · *markets*
@@ -8,14 +8,18 @@
 - [India and China undercut Russia’s oil sanctions pain](b38d3ab5-ea57-400e-87e9-f48eaf3e0510.md) · *markets*
 - [Melrose to spin off auto business in GKN break-up](53884518-0781-4a4e-b5b7-425182e2b64c.md) · *ft*
 - [What John Lewis gets right about British shoppers](62fc7688-9e40-4a7a-b1a8-e7ebf91f7d77.md) · *ft*
+- [Zugzwang central banking (ECB edition)](2d79d153-fffa-4441-b79f-0a808a51108f.md) · *alphaville*
 - [The degrees teaching leaders to translate technology](6773d89f-33f3-4118-8ffa-c9d1cf5baa3f.md) · *technology*
 - [North Korea seizes on Russian isolation to deepen ties with Putin](398f60aa-7ef8-413b-b666-18d509c065bb.md) · *ft*
 - [How Italy is facing a crucial election](30c87d16-e144-43c6-93d2-3ba43a55aa46.md) · *ft*
 - [Introducing Tech Tonic, Season 4: A sceptic’s guide to crypto](1c487f46-879f-45b1-9f42-e6eb2ce292d5.md) · *ft*
 - [Trump’s Truth Social is the saddest site on the internet](a3513a3e-b74c-4285-9cde-d41c5d0db5d7.md) · *technology*
 - [The Great Reversal into a higher inflation environment](c7c3675e-d6c9-42c1-bec3-19cbab162b91.md) · *markets*
+- [Artist and musician Issy Wood: ‘You can tell how happy someone is from their teeth’](1c7e92e2-a10a-40d0-8dd2-d8901fd0847d.md) · *ft*
 - [US’s gas rescue plan for Europe threatens domestic backlash](2f9f544b-4c77-4735-b7c6-7eadf51d9c17.md) · *markets*
 - [Hard landing threat hangs over booming container shipping industry](f4c3a643-bc32-4b50-a311-059a9268a20b.md) · *ft*
+- [Poland warns against plans for EU windfall levy on power producers](6123bda2-12d7-48ae-a139-efd89f4a1034.md) · *ft*
+- [Lessons by Ian McEwan — roads not taken](49c071b4-be06-4af6-8d49-e8220038bcf2.md) · *ft*
 - [Theatre review: Silence at the Donmar Warehouse is a powerful play about partition](db9c7852-109c-4405-ba71-2a7f81471d8e.md) · *ft*
 - [Macron convenes French ‘national council’ in bid to reboot second term](a83e57d6-fdcd-4ad5-aaa3-ca29a01f7205.md) · *ft*
 - [Gas tycoon Charif Souki sees US boon from Europe’s energy crisis](016fe7bc-6d8b-4dda-8422-c67172f8cf8b.md) · *markets*
@@ -33,6 +37,7 @@
 - [The ECB goes from dove to hawk](6eb685fb-ebdb-4ad3-96e9-1e0621ad0f7e.md) · *ft*
 - [Scientists seek $100mn to research long Covid](5d25e42e-b59d-41a4-a69c-214d5872efe6.md) · *ft*
 - [The ECB goes from dove to hawk](b7ff7355-68bf-4043-89b8-85262cf74b6a.md) · *ft*
+- [Will the ECB step up its inflation-fighting efforts?](5ac0a028-6f81-48f0-9c9d-88a4d210400d.md) · *ft*
 - [Quality vs value, America vs Europe](43c5c2e4-fc74-45d0-8ba9-af85325f7771.md) · *unhedged* (markets, equities)
 - [Who’ll buy Bailey’s bonds?](d1a49d0d-408f-4a6e-94de-3e697341071e.md) · *alphaville*
 - [Lloyd’s of London expects £1.25bn hit from Ukraine war](cbd2dc9e-ed98-4c4c-ad02-a7be0cb30652.md) · *ft*
@@ -41,6 +46,7 @@
 - [Primark owner ABF warns on profits as strong dollar bites](1eb70b87-7a33-4e16-91c2-8f1a90dc8654.md) · *ft*
 - [Further reading](82c0c268-4e56-4368-af2f-d205502f236a.md) · *alphaville*
 - [Ford unveils electric version of best-selling delivery van](792c0558-2fcc-4e47-ba03-f56e451b8ba7.md) · *ft*
+- [Melrose/GKN: demerger reflects weakness of auto sector](323d7d62-c488-438f-a4d3-ac26910fbe42.md) · *markets* (lex)
 - [Slimmer Downing Street smoothes the way for Truss’s aims](ff35ac13-15ae-4b89-9691-42f9f94b5207.md) · *ft*
 - [US stocks close higher despite Powell’s hawkish messaging](754f4253-35ba-46a9-9b7a-bc74027d0426.md) · *markets* (equities)
 - [Nidec’s hunt for a successor starts over and Tencent turns seller](802b40e5-4ee6-4cc8-8780-08419eb054f0.md) · *technology*
@@ -104,6 +110,7 @@
 - [News updates following the death of Queen Elizabeth II on September 8](17400c29-e565-490f-bcc1-7555c142849f.md) · *ft*
 - [News updates following the death of Queen Elizabeth II on September 8](252faf99-50d0-4ba5-8f6c-3796bd6e6e91.md) · *ft*
 - [News updates following the death of Queen Elizabeth II on September 8](2cc54ef1-c414-4cad-a5db-3343bf989aa5.md) · *ft*
+- [News updates following the death of Queen Elizabeth II on September 8](339f7540-30ca-4e1e-9201-5a795e98e937.md) · *ft*
 - [News updates following the death of Queen Elizabeth II on September 8](33c5e292-8582-4eed-9114-a2c4fbd4d643.md) · *ft*
 - [News updates following the death of Queen Elizabeth II on September 8](377a3087-07b2-47a9-a208-41fe6ffe2fca.md) · *ft*
 - [News updates following the death of Queen Elizabeth II on September 8](3a6d9a95-bbca-43d5-987b-9fc9eb4dbb36.md) · *ft*
@@ -135,11 +142,14 @@
 - [King Charles III takes the throne](c2782c51-ad2b-4256-bf79-1ef6eae0f00b.md) · *ft*
 - [Queen Elizabeth II: a life in pictures](58f04f7c-3b5a-4136-ae3d-2c224242628a.md) · *ft*
 - [Citigroup wins appeal over $500mn it sent by mistake](94479e58-8fce-4c38-bba6-2cba60a2f793.md) · *ft*
+- [Justice department appeals against decision to grant Donald Trump ‘special master’](5dcef7c9-060f-42a5-af76-d3233800372c.md) · *ft*
 - [FirstFT: King Charles III to address a nation in mourning](8ecdb525-1ecf-4d5c-8587-50743c80fbe0.md) · *ft*
 - [News updates following the death of Queen Elizabeth II on September 9](0391828a-2fca-4978-9ca3-da64ccfb5abc.md) · *ft*
 - [News updates following the death of Queen Elizabeth II on September 9](0dfb220f-9933-4e10-b321-c83fa5ae2353.md) · *ft*
 - [News updates following the death of Queen Elizabeth II on September 9](15577641-262e-4e0c-97c6-28d46e35141a.md) · *ft*
 - [News updates following the death of Queen Elizabeth II on September 9](1ed3b5ea-c87c-435e-947f-5614c54ab5dc.md) · *ft*
+- [News updates following the death of Queen Elizabeth II on September 9](229ef414-3ab7-4bf6-acc9-e766c0f7dbff.md) · *ft*
+- [News updates following the death of Queen Elizabeth II on September 9](24929fff-4aad-446d-ac26-64af89e86478.md) · *ft*
 - [News updates following the death of Queen Elizabeth II on September 9](26c88eba-8e0c-45a3-b1a0-3111879e0b09.md) · *ft*
 - [News updates following the death of Queen Elizabeth II on September 9](39b82d30-f64a-4c8b-8a24-39d414d20da0.md) · *ft*
 - [News updates following the death of Queen Elizabeth II on September 9](3c2f843e-dbb2-4161-8637-63c32ea4ffe9.md) · *ft*
@@ -174,4 +184,5 @@
 - [News updates following the death of Queen Elizabeth II on September 9](d741a2ce-0e73-46d7-a2d4-fc4bb0f3021c.md) · *ft*
 - [News updates following the death of Queen Elizabeth II on September 9](f6c333f7-7a9b-49d3-9fb4-ed1e41e1e78f.md) · *ft*
 - [News updates following the death of Queen Elizabeth II on September 9](fe24ad2b-bb0b-4465-858a-c0f73d3f08dd.md) · *ft*
+- [FT Crossword: Number 17,195](4b4811c5-c1f8-4e63-8269-e8c88cd74e60.md) · *ft*
 - [Donald Trump’s plan to take his media business public in jeopardy](524cd4d3-50a8-41b9-b8ea-5a63e87356e1.md) · *technology*

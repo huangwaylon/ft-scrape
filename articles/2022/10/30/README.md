@@ -1,19 +1,61 @@
 # 2022-10-30
 
-15 articles · [October 2022](../README.md)
+57 articles · [October 2022](../README.md)
 
 - [US-China decoupling ‘expensive’, warns Japan chipmaker executive](423a9a81-193f-4b3b-9a0a-bfea3da641d7.md) · *technology*
 - [More than 150 dead in crush at Seoul Halloween celebration](a9a7cfc0-fa9a-444a-a1f9-0d096943b066.md) · *ft*
+- [Benjamin Netanyahu plots return to power as Israel heads for polls](db4cdf6a-8f6c-4de8-8263-32eff42fae8f.md) · *ft*
 - [Germany rejects push for fresh EU borrowing to battle energy crisis](86b27da5-bc6c-49d0-af72-62f79c5c39b3.md) · *ft*
+- [In praise of swearing and its many glorious benefits](35154272-f02e-463c-9668-c9c358191257.md) · *gillian-tett*
 - [Investing is ‘a tough sell’ for young people since pandemic, says new AJ Bell chief](230f2c64-dee3-4f72-b9ba-f9af9790cb4f.md) · *ft*
+- [Icelandair bid to become first flag carrier to fly domestic routes emissions free](a07703c5-bcf0-41b7-904a-10599b1933a1.md) · *ft*
+- [German fintech Solaris aims to triple revenue despite sector pressure](c6aa2b17-f678-49f0-b4a0-33a7276ac8d4.md) · *markets*
+- [How Russia secretly takes grain from occupied Ukraine](89b06fc0-91ad-456f-aa58-71673f43067b.md) · *ft*
+- [Demographics: women warriors help armies battle hostile trends](d3ed65d7-a1e6-40c2-8375-59c805df84c3.md) · *lex*
+- [‘The Woman King’, with producer Cathy Schulman](07cfaff0-a1c8-47ff-b10e-11a3316ffa10.md) · *ft*
 - [Calls for inquiry after reports Truss’s phone was hacked](a6c67aa0-1813-473d-87d4-92371abb5f2c.md) · *ft*
+- [What will the Fed signal about future rate rises?](c517977f-caed-4033-a44f-7902187b1f16.md) · *ft*
+- [US accounting standards boss hits back at critics over pace of rulemaking](11bb06e2-5694-48f8-a7e6-c456e7496297.md) · *markets*
 - [Workers flee China’s Covid restrictions at Foxconn’s largest iPhone factory](7df7443c-226b-455a-8424-cc6c4a15787a.md) · *ft*
+- [The tricky balancing act for central banks](96f68fc3-de13-4c22-965c-e92a53b6205c.md) · *ft-view*
+- [‘The big problem is unknown risk’: the insurance worry of self-driving cars](1e2c3ef4-b9d5-4b3f-9ba6-55b5e166d660.md) · *ft*
 - [Russian exit from Ukraine grain deal ‘catastrophic’ for poor nations](d772af70-7812-41a6-8a2e-c214c79ca373.md) · *ft*
+- [Scholz must send a clear message on his visit to Beijing](2d1450fe-696e-49c4-92ae-df2369e552b4.md) · *ft*
 - [German industrial workers fire warning shot with strikes over pay](7f05466b-209c-4f30-8b47-12a0955923f1.md) · *ft*
 - [Denmark’s Social Democrats urge voters to keep faith despite Covid mink cull scandal](63a9bb46-f7e3-42cc-a8f3-fabf0eb109aa.md) · *ft*
+- [Economics class - Podcast: Prime Minister Rishi Sunak](32e7c8ef-5cf9-4222-a653-773b19eca334.md) · *ft*
+- [UK farmers say exports will be hit by post-Brexit regulation](088a6a01-0049-4af3-a0a9-e1c4d1216276.md) · *ft*
+- [Trade rift between EU and US grows over green industry and jobs](48178f1e-5572-496e-8fbe-bb4c0e3ec8ea.md) · *ft*
+- [Elon Musk has taken on two seriously difficult problems with Twitter](78c3db8c-2ec7-4995-9b4b-fe1120a7f8d1.md) · *technology*
 - [UK housebuilders warn new rules and taxes will add £4.5bn to costs](35c26a46-63ba-465b-9d28-cbd90b105943.md) · *ft*
+- [Geography class: World on track for up to 2.6C temperature rise by 2100, reports UN](1ffbfee4-5595-45fc-bc1a-f8471c7330d7.md) · *ft*
+- [Capital spending and investment zones face cuts in UK fiscal plan](5d6a0962-3592-4f55-b5bf-afb08fd7b70c.md) · *ft*
+- [Northern Ireland’s power-sharing system is ‘not fit for purpose’, says Irish PM](e73205b7-669b-4076-a6ab-9e482b8e6f23.md) · *ft*
 - [Correction: Credit Suisse](a426e1e7-7b6e-491d-bbbb-542de81ae74e.md) · *ft*
+- [Lula wins Brazil presidential election in historic comeback](979d9f22-eb96-46a8-a8c8-31e1cb452091.md) · *ft*
+- [Elon Musk moves quickly to shake up Twitter with plans for job cuts](e80b0213-d9d4-427d-94d5-4d9aedf17bc8.md) · *technology*
 - [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](0dcad745-00fe-44ba-aebf-bd4058fcc92b.md) · *ft*
+- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](0f9a2453-468f-458a-ad6a-1fb5ac93d95e.md) · *ft*
 - [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](1587837d-23d1-4a99-a6bc-4543d7385de2.md) · *ft*
+- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](3421dd80-5c05-4ee0-8e3f-74f64cb284d2.md) · *ft*
+- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](3507b5f8-5f85-41b4-ba2d-4c3a859f037b.md) · *ft*
+- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](3973d634-c565-481f-924a-bdeca200158d.md) · *ft*
+- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](49eb0990-f9f3-4bf6-8305-4213d6db0e2d.md) · *ft*
+- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](60481139-727c-47e1-84d9-40d8acd2a1ab.md) · *ft*
+- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](614e4d7c-11c1-4b59-a01a-20f38a4b8112.md) · *ft*
+- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](6a73bac2-6db5-4e09-85f4-1afc689e53f2.md) · *ft*
+- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](831af7f1-85f6-40fa-85d3-e38fa6c3341d.md) · *ft*
+- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](89ba06bc-42e0-44bd-a732-3ae00f48c36f.md) · *ft*
+- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](8bd064f7-571d-4668-a639-8c65b45ee5d1.md) · *ft*
+- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](8d64c7cc-edc9-469b-ac3f-f64237005ef7.md) · *ft*
+- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](92d536b6-1c79-4c24-9e5e-ea8163e04c56.md) · *ft*
+- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](94796ae0-8136-4adf-852e-fb63d775c133.md) · *ft*
+- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](968553c4-e2ec-4c17-9348-864ca747b7ba.md) · *ft*
+- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](9b0de978-be84-4e77-afa7-1edadc81969e.md) · *ft*
+- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](9fa9b56c-b7fb-4ccf-91e4-1f135d5b3673.md) · *ft*
 - [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](a8f9f4fa-58e7-4d0e-8218-9fc17665edaa.md) · *ft*
+- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](c6b5c778-a70a-48a2-8b47-93f98e54d75b.md) · *ft*
+- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](c790821e-43eb-4855-aeea-022a43dc080e.md) · *ft*
+- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](d308dde2-df20-45a1-82b9-8097f06d1978.md) · *ft*
+- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](eb46a157-42fa-41d1-902e-748d8083f0a5.md) · *ft*
 - [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](fb01deaa-9652-428d-8d7d-e15f50f84599.md) · *ft*
