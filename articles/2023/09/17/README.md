@@ -1,11 +1,15 @@
 # 2023-09-17
 
-34 articles · [September 2023](../README.md)
+48 articles · [September 2023](../README.md)
 
+- [‘A shot across the bow’: how geopolitics threatens Apple’s dependence on China](558a1196-15ba-4869-9d69-6f5405e0a758.md) · *technology*
 - [Philosophy class: How tolerance makes nations vulnerable](35de8f0c-a118-4c96-98b0-599322b900e5.md) · *ft*
+- [US High School Economics class: Could a tax curb meat’s health and environmental problems?](3e5c02ed-1659-40a4-952e-ab448ed2ba83.md) · *ft*
 - [US High School Economics class: (Mis)remembering Chile’s military coup](84e9b5af-fc21-4085-ae8f-dd472793dcd0.md) · *ft*
 - [Smaller boats help Rhine shipowners overcome mounting problem of drought](427d2099-a598-4bd5-b569-38bef69b1f2b.md) · *ft*
 - [Can European football clubs ever be profitable?](b9bfbc9e-d81b-4566-b933-56e74e310142.md) · *ft*
+- [Turkey floats alternative to G20’s India-Middle East trade corridor plan](0673f928-dec9-48fb-83b3-8b868a9dcbbe.md) · *ft*
+- [Chinese shadow bank exposed to troubled property developers](5948fd27-8195-4974-879e-125546112be3.md) · *ft*
 - [Balkans’ frustration mounts over Ukraine’s fast-track to EU membership](b654fe14-25b0-44f3-bea6-96a8596d6cde.md) · *ft*
 - [Offshore wind auction’s lack of bids must be ‘wake-up call’ for UK, says RWE chief](f47ebfe5-e776-49a3-8e56-80a65e410127.md) · *ft*
 - [Companies ease off on share buybacks as rising interest rates push up costs](f6f59092-7ff5-4095-ba25-084bcc298c24.md) · *markets* (equities)
@@ -21,6 +25,7 @@
 - [Ukraine intensifies efforts to break Russia’s Black Sea blockade](f2c8312f-feac-4d1d-983f-f1798258de9f.md) · *markets*
 - [Giorgia Meloni calls for EU help to deal with surge in migrant arrivals](6d47250b-0cd0-4b24-aa90-81b721391a1a.md) · *ft*
 - [Labour casts fresh doubts over HS2 route north of Birmingham](aadf80e2-66a6-4edc-9202-d30eef5417f6.md) · *ft*
+- [California accuses Big Oil of covering up climate change risks in lawsuit](3b655443-5721-4524-9e8f-ffbf314b06a7.md) · *markets*
 - [US and China officials meet in Malta ahead of possible Biden-Xi summit](716bad5d-3ecc-4987-a1a9-7fd75173268f.md) · *ft*
 - [Economists expect Fed to defy investors with more interest rate rises](43f904eb-fb6a-4567-b8ee-a69cc16c7538.md) · *ft*
 - [New York climate march sets tone for week of UN talks](e0a1c2f6-ec60-47bb-b051-49adb4d1fe6a.md) · *ft*
@@ -35,4 +40,13 @@
 - [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](53a08869-5137-41ce-abfb-ae73e8488d87.md) · *ft*
 - [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](6fde506b-1cca-4e5a-ba73-674b7b7ba21a.md) · *ft*
 - [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](7fd8a058-136b-48aa-87c8-feb058b98a02.md) · *ft*
+- [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](805f83e7-fd75-4cb6-ac22-c7e810129f89.md) · *ft*
+- [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](8c927221-6e1d-40c4-b9d5-688c3611abbb.md) · *ft*
+- [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](9111e688-faf4-4f2a-82aa-2318f63a8a79.md) · *ft*
+- [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](bff6a56e-3f3b-4790-94d9-03601b533d9e.md) · *ft*
+- [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](c1875481-1dde-4b7d-bed8-ae8ce770e725.md) · *ft*
+- [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](cf68fde1-a888-40ec-9253-f700e2df15c8.md) · *ft*
 - [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](d67be3e0-efde-4424-b56a-68b8530503b5.md) · *ft*
+- [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](e6783a85-c0e3-42c7-950b-a166a3b88ff6.md) · *ft*
+- [News updates from September 18: Saudi minister defends production cuts, Truss and Carney trade blows](e83529e3-e7be-4cc6-ad69-d28148f43e08.md) · *ft*
+- [NHS braced for unprecedented strikes as doctors in England walk out](6e942e35-4907-4538-a353-f70033bdedd9.md) · *ft*

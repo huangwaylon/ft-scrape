@@ -1,6 +1,6 @@
 # 2023-07-29
 
-28 articles · [July 2023](../README.md)
+29 articles · [July 2023](../README.md)
 
 - [Chinese feminists flock to see ‘Barbie’](f3eaa24f-cd66-476f-815f-6d0536b34d62.md) · *ft*
 - [‘Preoccupied by survival’: funding crisis threatens future of Edinburgh Festival](d4374ed7-0e57-4f77-b3ee-f6912cc11e20.md) · *ft*
@@ -30,3 +30,4 @@
 - [SK Hynix and Samsung’s early bet on AI memory chips pays off](8f65a241-414b-4661-8923-78f6b9941b65.md) · *technology*
 - [Confidence grows that Federal Reserve can deliver a soft landing for US economy](078cc92a-015d-4cc3-9c5a-46849f359000.md) · *ft*
 - [Colombian president’s son arrested on money laundering charges](c900824b-a74a-43c4-b7f4-92ddb9989927.md) · *ft*
+- [Saudi seeks to woo developing nations for Ukraine peace talks](5d69508a-e8c3-46b7-82cf-8c033499b445.md) · *ft*

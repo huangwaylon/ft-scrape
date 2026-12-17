@@ -1,6 +1,6 @@
 # 2023-07-28
 
-113 articles · [July 2023](../README.md)
+118 articles · [July 2023](../README.md)
 
 - [Saudi Arabia makes mining bet with stake in Vale’s base metals division](54a60c6c-869e-454e-a6e2-7b6da11e6b20.md) · *ft*
 - [Japan ‘gravely concerned’ by China and Russia’s military co-operation](26988e7a-7c51-4c01-b200-62ade4775a0a.md) · *ft*
@@ -29,6 +29,7 @@
 - [Elon Musk and Barbie show just how intangible a brand can be](0af228f1-93e5-49a3-86d5-c69e3a4119ec.md) · *technology*
 - [ESG put to the test in a high-inflation world](7a98cba4-2977-40d6-bf99-dea74d479607.md) · *markets* (equities)
 - [New indices rapidly lose ability to outperform, study shows](93b6d7c7-1dc0-4c21-b532-4fa310aeafc8.md) · *markets* (equities)
+- [The unexpected return of the business of corporate events](d9a23046-4cca-46c8-a899-07b0cf6691f0.md) · *ft*
 - [Hunter Biden’s troubles cast shadow over his father’s re-election bid](2ee9175a-5df2-4ecc-b1c4-de25935088ab.md) · *ft*
 - [Stricter rules for US banks](83317bde-d7f6-4ca2-b1b9-161f10ebcb85.md) · *ft*
 - [Booming markets neutralise impact of rate rises on US corporate fundraising](869227f9-711e-4409-94fe-bda426938d27.md) · *markets*
@@ -43,6 +44,7 @@
 - [Hot growth for a soft landing](ab068856-10f3-43b5-a62e-bdc9884104dd.md) · *unhedged* (markets)
 - [FTAV’s further reading](a49b2a52-9cca-4552-887e-afaf291a815c.md) · *alphaville*
 - [AstraZeneca beats estimates with strong cancer and diabetes drug sales](430604de-be9a-4296-a8d9-aaa5702ed1b3.md) · *ft*
+- [NatWest chair to stay as lawyers appointed to probe Nigel Farage row](971b5a17-5c45-48b8-91da-06e140b5530d.md) · *ft*
 - [Turkey shakes up central bank as part of shift to mainstream approach](7b680736-8e4a-4111-b677-81d389fd1a79.md) · *ft*
 - [Falling German and French inflation feeds hopes of halt to ECB interest rate rises](5dfccc86-f490-4841-9397-7ef399edef57.md) · *ft*
 - [Broadcaster Gemma Cairney’s guide to Edinburgh](c4c45a18-a29c-412c-bb2b-d2717bc791ad.md) · *ft*
@@ -87,11 +89,14 @@
 - [Garden lessons from a warm climate](6ab77f8b-f66b-4df8-adc1-3f3be4f50b8f.md) · *ft*
 - [EU’s top regulator says region’s banks are ‘robust’](c6dbb3bf-2c41-4f4a-a178-1068ff704f28.md) · *ft*
 - [Intel/CPUs: slower decline equals stronger earnings](e797d5c9-3ea6-45fc-812c-9c827f61e67e.md) · *lex* (technology)
+- [Argentina reaches last-minute deal with IMF to avoid default](42c509a8-d75e-4350-b448-b6b8db13942a.md) · *markets*
 - [Investors’ Chronicle: Lloyds Banking Group, Reach, GSK](39fc87dd-698d-4c88-b752-e77de79918a1.md) · *ft*
 - [Directors’ Deals: Dr Martens chief fills his boots](03fc971e-ff0f-46cb-bf13-597bbc70f4e3.md) · *markets* (equities)
+- [‘Last domino to fall’: Niger upheaval extends ‘coup belt’ across Sahel](e1b533e4-e79d-4f3d-b4f0-3dd50d81235a.md) · *ft*
 - [Bank of Japan bond yields surge to 9-year high after monetary policy change](0b97a6ea-893c-41ee-bcd8-52832041975e.md) · *ft*
 - [UK wine and spirit producers braced for new post-Brexit alcohol duty](657abb9c-7ded-4da2-9e05-a4c5c53ee53d.md) · *ft*
 - [Russia targets Ukraine residential block hours after Taganrog explosion](bbf9e6d7-10ca-41d4-b136-ecb379023428.md) · *ft*
+- [Nigel Farage, NatWest and the fight over ‘woke’ capitalism](f7c5300a-b92d-44dd-bc03-22cf4d840902.md) · *ft*
 - [Wang Yi, the return of China’s tough foreign minister](61b8d445-7559-4648-9017-2d70226157f6.md) · *ft*
 - [It’s Barbie time — the golden age of doing nothing](40535316-fc22-478a-963b-7208a4e5e86c.md) · *markets*
 - [Ukraine fires North Korean rockets to blast Russian positions](96e1f526-ae3d-4cff-bc37-8f9dd7d5975f.md) · *technology*

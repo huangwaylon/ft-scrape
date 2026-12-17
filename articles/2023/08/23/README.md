@@ -1,6 +1,6 @@
 # 2023-08-23
 
-128 articles · [August 2023](../README.md)
+138 articles · [August 2023](../README.md)
 
 - [Donald Trump ducks out of televised Republican Party presidential debate](31e1fd4b-ee7d-46df-a809-25f36f4494da.md) · *ft*
 - [Brazil’s congress approves looser spending rules in boost for Lula](2927921f-92bc-4975-bdbf-afda3f778966.md) · *ft*
@@ -16,6 +16,7 @@
 - [What can my wife do about NHS workplace bullying?](ddc67a2a-2c86-4ca3-a4da-bdeaf7d5ca1c.md) · *ft*
 - [European crypto ETP inflows rise after BlackRock bitcoin filing](3ca11cd4-4de4-4354-b735-73db743a803c.md) · *markets*
 - [Mnangagwa’s presidency of Zimbabwe falls short of low bar set by Mugabe](6db84250-391b-48e4-a7f3-8a1ee3e42985.md) · *ft*
+- [Venture capital funds prop up young companies as inflation bites](d1858293-f147-4e8b-861c-8b990d345d0a.md) · *markets*
 - [Arm searches for growth beyond smartphones](0139781c-1db5-4104-bf4f-fdc087971020.md) · *markets* (technology)
 - [What the great EU patent fight means for global competition](ebd533a7-b8d1-4d51-bd2e-8288c60490d1.md) · *technology*
 - [Europe poised for arrival of ‘zero-day’ options](03aff5ea-b6ff-4494-83e4-b3862887f399.md) · *markets* (equities)
@@ -65,12 +66,15 @@
 - [Brain implants give a voice to people who cannot speak](ac5da810-5079-4f10-861b-273acbf09bb3.md) · *technology*
 - [Apollo sued over $570mn tax payout to top executives](715cb48a-a688-469b-9201-06f4f77ad297.md) · *markets*
 - [Bridge: One suit offers salvation; declarer exploits it perfectly](4fbe9ea3-eff0-473f-92ef-a41547ddd31e.md) · *ft*
+- [John Lewis faces local opposition over rental homes plan](11aaf229-5816-405a-a863-4f8041625781.md) · *ft*
 - [Workplace flattery gets you everywhere](402501f8-c48d-4052-a6c1-fd59ae7ce9cb.md) · *ft*
 - [Hot property: five homes for sale in Campania, Italy](004e5560-48ed-432c-9497-c99b27b9a398.md) · *ft*
 - [Alison Rose eligible for £2.4mn from NatWest despite resignation](6f341619-2fd0-464a-a3fa-99b29cadb371.md) · *ft*
+- [EU’s new Green Deal chief to reach out to industry and voters](565be477-c1e0-47de-b21d-a3e7e4b7eec9.md) · *ft*
 - [Yevgeny Prigozhin in fatal plane crash, Russian officials say](812c9da3-80f2-4fe1-8fad-0b4441d1977a.md) · *ft*
 - [Kemi Badenoch seeks cash for UK ‘advanced manufacturing plan’](6bb38fa6-42e4-48a4-912d-3a65ed160eab.md) · *ft*
 - [Business survey highlights challenges facing central banks](00477e2d-4940-4551-994d-361e2f65f18d.md) · *ft*
+- [Labour MPs fear being outflanked from the left by SNP in by-election](1d19dd0c-f03b-448e-8d16-fb7ee6769b76.md) · *ft*
 - [Principles for good industrial policy](8e4278a8-9f8c-42a6-8168-6d0b234a2d16.md) · *ft-view*
 - [Better: over hyped Spac deal has shaky foundations](9fd216b9-45d1-40f1-b026-4a62af6096fc.md) · *lex*
 - [Foot Locker cuts outlook with warning on consumer spending and theft](316005a1-1796-43f2-9573-16a2cf478689.md) · *ft*
@@ -80,6 +84,7 @@
 - [Wilko administrators warn of ‘likely’ job losses and store closures](43eddf02-613d-418e-ac8f-a07c87ef9ba4.md) · *ft*
 - [Rudy Giuliani surrenders to Georgia authorities in 2020 election case](73fcd7c6-2914-4c45-9f5d-4bc0d255f9b7.md) · *ft*
 - [Former BBC and New York Times boss Mark Thompson in talks to run CNN](f4883744-c530-420c-a0c0-99b0d690e5ae.md) · *ft*
+- [FT’s top stories on Wagner](8d8e11fb-5127-42a4-a581-54db475c52cd.md) · *ft*
 - [Nvidia shares touch all-time high on back of AI boom](4197702a-9749-4eca-912b-07cc4880c336.md) · *technology*
 - [FirstFT: Wagner warlord Prigozhin in fatal plane crash, Russia says](71557c5c-6911-46cb-8b9a-c5479071bc9a.md) · *ft*
 - [Yevgeny Prigozhin, Wagner warlord, 1961 — 2023](34995fb5-07a9-4491-b94b-69b42ecda523.md) · *ft*
@@ -102,10 +107,14 @@
 - [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](34e52241-0f71-4b13-b254-ceb71465aff8.md) · *ft*
 - [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](374107a3-193c-4083-a234-fd2ab83b22eb.md) · *ft*
 - [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](430ad782-96f8-4834-a7fa-b335f9f6e37c.md) · *ft*
+- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](4d1e1d56-b4be-4c36-8034-5043653f6c82.md) · *ft*
+- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](5dcd426c-c50d-4f7e-9514-af78217797dc.md) · *ft*
 - [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](6964f4ef-217c-4e23-ae71-94af8b77d3ef.md) · *ft*
 - [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](6facc3a3-d1f9-4f12-8998-bc40b0df8b7e.md) · *ft*
+- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](7272fc6c-a48f-4713-b4c9-aa7073c2892a.md) · *ft*
 - [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](737ad211-257d-4e55-8114-9ab0e15856df.md) · *ft*
 - [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](7f3ec7fc-5931-42a8-a515-490fd1ed05da.md) · *ft*
+- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](8f26d807-acd3-44d2-a7f2-a69851bf5c15.md) · *ft*
 - [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](9599933a-7d6c-4109-bfa8-9ee2af3448fe.md) · *ft*
 - [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](a6bbf8f6-ad60-41b0-8c1b-a32fbeea5863.md) · *ft*
 - [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](ad44a415-d4d7-4e50-8f23-3742703043c9.md) · *ft*
@@ -115,6 +124,7 @@
 - [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](c935ab4e-efeb-4015-ae69-ae933903846b.md) · *ft*
 - [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](cff045ad-6c46-4869-9d9f-3ad2700bdcbf.md) · *ft*
 - [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](d249c05f-e3ea-4341-9f16-2c4ffbc6a9d0.md) · *ft*
+- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](db3b5399-5f44-4895-93a2-0d184176e754.md) · *ft*
 - [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](e515d979-7e51-44af-bc0d-4525f9775960.md) · *ft*
 - [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](e8e72564-add5-423f-b03a-80f9d8f55d51.md) · *ft*
 - [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](ea7baa4d-0c76-44df-9b81-0bc876d522b6.md) · *ft*

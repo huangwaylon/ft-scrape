@@ -1,10 +1,11 @@
 # 2023-08-21
 
-102 articles · [August 2023](../README.md)
+115 articles · [August 2023](../README.md)
 
 - [Letter: Why Europe’s democratic deficit myth lives on in UK](285195bb-08bf-4878-9b41-16132b225dc1.md) · *ft*
 - [Investor Boaz Weinstein leading rival bid for hedge fund Sculptor](4b5f24b4-8485-4022-bb61-65d3589780b6.md) · *ft*
 - [Relevent Sports, the billionaire’s media group selling football to America](18f1a34b-22e4-4ee1-b522-403eeec073a7.md) · *ft*
+- [Ukraine war thrusts fertiliser minerals to centre of food security debate](638d6913-fec9-490f-90b0-5e6d3269d093.md) · *markets*
 - [Advance of the AI adviser: machine learning’s role in managing fortunes](6766a3bd-1cec-4e88-9f51-5ed93b39528c.md) · *markets* (technology)
 - [Drought causes headaches for Panama Canal](0a5a5af1-4f2d-441b-bebb-9449e191e580.md) · *markets*
 - [Introducing: The Russian Banker](97dc9c1b-7fff-47c1-86b7-b1c1eb27230c.md) · *ft*
@@ -37,12 +38,16 @@
 - [China’s confidence deficit](5100279b-d063-4f31-aa9d-f36e5de99c47.md) · *unhedged*
 - [Beware, a 2023 Spac oddity](0ee1ae81-b457-4127-ab43-fecc245672d5.md) · *alphaville* (markets, equities)
 - [Australian prime minister Anthony Albanese arranged PwC internship for his son](ee94feb7-b8e9-46be-9841-9abf7a22bd68.md) · *ft*
+- [Football fandom doesn’t come naturally to politicians](848c065f-2421-4bf5-9d7d-863ab98535ad.md) · *ft*
 - [US Treasury yields hit 16-year high on fears over interest rate outlook](1ed06fa6-8e4a-4dc8-876b-9e0c4b12cc48.md) · *markets* (equities)
 - [Xi Jinping to pay state visit to South Africa ahead of Brics gathering](0f7350a2-e17f-430f-8ee1-e6304024cb24.md) · *ft*
 - [Australia’s IAG reports $4.5bn of Greensill legal claims](52fdd08d-54f9-403e-850f-27bfea022e77.md) · *ft*
 - [European gas prices rise on growing prospect of Australian LNG strike](3422e61b-2869-44b2-8cc4-f26cf45dbe46.md) · *markets*
 - [How my AI friend ‘Pearl’ helps me manage my diabetes](2dee3eb0-5e7e-465e-b8c0-595647125d7f.md) · *technology*
+- [High spirits: Toronto’s best rooftop bars](ba66759e-6414-416a-96e3-22b506678246.md) · *ft*
+- [China hits the east Asian demographic wall](8206671b-acae-47a3-94df-dfacc94b9c6c.md) · *ft*
 - [The unlikely eco-warriors of US courtrooms](2ddab604-b47d-41db-bbd2-9d364787c25d.md) · *ft*
+- [Why China remains hungry for AI chips despite US restrictions](47f7aefc-3ec0-4f66-80a1-24dcc551a845.md) · *technology*
 - [Old people are the worst](0b0b4348-403e-45b6-a244-802b0bf7df42.md) · *alphaville*
 - [Goldman Sachs explores investment adviser sale in retreat from mass market](5286af4a-3d89-4814-b45c-ebb67eb4b5b2.md) · *ft*
 - [German producer prices fall at fastest pace since 2009](53536e55-3a2e-4877-a7dc-e4dc189a2020.md) · *ft*
@@ -62,15 +67,18 @@
 - [University is more than just a springboard to a job](daf145c6-99fa-4c53-bc76-3fd3f77c076a.md) · *ft*
 - [When small is beautifully organised](0863ba88-af17-4b27-8ddd-2752fb71a99e.md) · *ft*
 - [Thungela: rail fails transport miner from ignition to ignominy](9bee6673-0bae-46c1-957d-24bf1dfedec4.md) · *lex*
+- [Field Day festival review — electronic music stars shine despite corporate creep](57a618d5-d8d7-432d-a075-26a44e39d634.md) · *ft*
 - [Bloomberg overhauls management team with Mark Carney to lead new board](4e298ff7-8d34-4498-8908-dc945e2bc93e.md) · *ft*
 - [Bloomberg LP has a new CEO](a91ba752-bdea-41ff-8199-1c49539e346f.md) · *alphaville*
 - [The great opportunity of women’s football](b2bbb64c-bb9f-4ec3-8b60-a76464bd0b8b.md) · *ft-view*
 - [Citi: Fraser the Razor needs sharper edge in her battle with The Blob](da36296d-3c0c-4911-bd1a-f90fc3a89ab4.md) · *lex*
 - [China’s growth response falls short](b435c5a2-ac26-4065-b979-6e18a4014d1d.md) · *ft*
+- [British media and creative industries quizzed over AI risks to copyright](76680815-b313-44a7-b12b-a57ebfcb34bd.md) · *technology*
 - [Finastra/buyouts: sunk costs come to the fore as deals hit rocks](ac338d8a-76d5-4386-9ab0-05916489ee66.md) · *markets* (lex)
 - [Permian Resources to acquire Earthstone Energy in $4.5bn deal](b9fe8c94-dcc1-4aa3-9847-5e22dc40dbff.md) · *markets*
 - [FTSE 100 bosses given average 16% pay rises](3a55f34e-466b-4649-8f75-95188fe7ce80.md) · *ft*
 - [Police halt probe into cash-for-honours claims against King’s charity](e220e11e-23c0-41b1-aad8-e723c068c396.md) · *ft*
+- [SoftBank’s Arm unveils plans for biggest US IPO in nearly 2 years](36bc706f-66a1-48e3-8c20-ab4966cb0fce.md) · *markets* (technology)
 - [Rishi Sunak’s policies will add to UK asylum backlog, think-tank warns](c1a8f665-d224-4635-9778-c95059100970.md) · *ft*
 - [FirstFT: UK chip designer Arm unveils US IPO plans](7c464758-4beb-400c-8b43-eb110db921be.md) · *ft*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](163c875e-10b6-44b6-be82-163d4221b5a7.md) · *ft*
@@ -80,6 +88,7 @@
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](4d63b4fd-69e6-42da-8618-48779e790cc9.md) · *ft*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](4e3ba252-4221-4686-91e8-bec497595482.md) · *equities*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](55e6f1b4-73ca-4b70-884d-45d82fcb4663.md) · *ft*
+- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](59619283-2a74-41e0-81b0-a3e5f5336237.md) · *ft*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](5ac21f28-b8fd-475a-9999-7e872a5cf6a1.md) · *ft*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](5bccb38e-3760-43bf-9347-32c9366de998.md) · *ft*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](5e1d3573-8b9e-4310-981d-dd3b583f8fd2.md) · *ft*
@@ -89,13 +98,17 @@
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](7f4077da-6fdc-4751-8378-7cde69eb061c.md) · *ft*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](8e54ef49-14f7-4545-b468-2ca3cbe61242.md) · *ft*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](937faa71-a232-47f6-876c-9cade37e41a5.md) · *ft*
+- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](a1c5c3dc-6767-4be5-85dd-66e4610a2549.md) · *ft*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](a1f41169-f26d-4bca-b6a5-30342eaf2e6d.md) · *ft*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](a4b1711e-5dc1-4afb-83ed-b0f60f871a6b.md) · *ft*
+- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](a730fd82-9ee7-4bf5-8af6-c89532dbb5a8.md) · *ft*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](a827d076-93e3-42de-a0f5-21917dbcf41b.md) · *ft*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](a83d8157-7506-41ea-8028-aa5080185d56.md) · *ft*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](bbcedf32-34b5-4420-966c-415fff331efc.md) · *ft*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](d10e580f-3573-4e48-ae1e-3de492508a43.md) · *ft*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](d5fa3ef5-9ecd-44d8-9576-84a47e927c43.md) · *ft*
+- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](d7262fcf-dfb3-4416-a1ac-33d9f20ef702.md) · *ft*
+- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](ddffb44c-e490-4e29-b379-c4baf9fbe3b0.md) · *ft*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](e3a035d2-f33a-461f-b657-6df631815666.md) · *ft*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](e4b6ea57-ad5b-45c2-abf6-9e9c7f990a01.md) · *ft*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](eac99f44-add1-4a08-94e9-d496d4821d6c.md) · *ft*

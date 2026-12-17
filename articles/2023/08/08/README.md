@@ -1,12 +1,14 @@
 # 2023-08-08
 
-121 articles · [August 2023](../README.md)
+132 articles · [August 2023](../README.md)
 
 - [India’s ‘shadow banks’ resurgent as consumer demand for credit rises](4c02cd9f-4122-45b4-b08c-7ed76e056526.md) · *ft*
 - [Cross-border debt boom aids China’s efforts to widen renminbi use](5063dc0b-f08f-4260-b86e-88b96ac30e9a.md) · *markets*
+- [EU struggles to ‘de-risk’ trade with China](47d121d0-00d5-4308-b68f-da29b99616a2.md) · *ft*
 - [Telecoms face mounting pressure to consolidate](70dd585b-0e05-41ae-a96f-09a1220ac6e4.md) · *ft*
 - [Four brilliant braid styles for Afro-textured hair](52da0073-da62-4ed3-a11f-6b7361019e25.md) · *ft*
 - [Administrator for Greensill Bank sues insurer Zurich for $250mn](544f0ed3-cdcf-4a7b-914e-2c30a7da012a.md) · *ft*
+- [Poland digs in to defy EU over lignite mine](0850c177-4dce-4fa7-a00f-2020124aec98.md) · *ft*
 - [Narrow markets should humble macro forecasters](c5d7ee71-92a2-4840-9344-2f62e9642e61.md) · *markets* (equities)
 - [Varadkar says UK reluctant to co-operate on Northern Ireland political crisis](73c414d2-ba4f-45aa-9823-afe6fa97e940.md) · *ft*
 - [CBDCs invite risk of global financial fragmentation](688e48d6-0c8f-413f-be53-b343baa16648.md) · *markets*
@@ -25,6 +27,8 @@
 - [Morrisons owner CD&R eclipses $20bn target for flagship fund](014e960d-a701-42b5-8b84-fcf207f7e944.md) · *markets*
 - [The high cost of being a wedding guest](013bd5aa-3178-4fad-9681-837b1fe303bf.md) · *ft*
 - [Why admitting Ukraine into the EU is tricky](f508456f-617e-46ae-afe7-b282306555a5.md) · *ft*
+- [The high cost of being a wedding guest](2d86cf5e-941a-4280-8654-fe1db223a1e4.md) · *ft*
+- [Law firm Dentons hives off China business as Beijing tightens regulation](db1fc113-6aad-40a8-b358-81be77e5ff25.md) · *ft*
 - [Chinese exports suffer worst fall since start of pandemic](6318c973-1ff7-44b6-9f4b-177e0706f1e2.md) · *ft*
 - [Pakistan election delay raises fears for democracy](31614845-403f-4e54-a6ef-a45a6c0a3fdd.md) · *ft*
 - [FTAV’s further reading](9fc60d6c-24d4-47b6-ab17-0f271dda23d8.md) · *alphaville*
@@ -32,6 +36,7 @@
 - [Glencore profits halve as commodity prices retreat](69aa01fe-98ef-4cd7-a77d-0ac38f4d89d0.md) · *markets*
 - [Italy hits banks with surprise windfall tax](2cd7ca9c-eb98-444a-9bec-7341492f79fd.md) · *ft*
 - [Abrdn hit by larger than expected outflows in ‘challenging’ environment](879f9be7-d365-4da8-9e46-09f692dc3dea.md) · *ft*
+- [The notorious wall of maturities revisited](cd70b07e-78b7-43c7-b7f0-1170df9d0ded.md) · *alphaville* (markets)
 - [SoftBank reports third straight loss despite recovery in flagship fund unit](7b53039c-c5ba-4b0f-81f2-da1a3c3bc2f1.md) · *technology*
 - [US bank stocks fall after Moody’s cuts ratings on several midsized lenders](db294c43-a7a4-47b5-9b5d-341166702b20.md) · *markets* (equities)
 - [Can UK honours system arise from the swamp?](2a5ed98d-3981-4134-8ee3-970009e1c0d9.md) · *ft*
@@ -42,6 +47,7 @@
 - [China’s Country Garden misses bond payments as turmoil grips property sector](93601476-0c7a-452a-af33-6cc0153acac7.md) · *ft*
 - [July enters history books as hottest month on record](a9c7b8fa-9dd5-4a32-9994-ef6fb894bcaa.md) · *ft*
 - [Pump prices complicate road to the White House](fb6ec39f-6e42-4b4d-a377-49c5de99c889.md) · *markets*
+- [Britain’s Chinese student diaspora should not live in fear](d47a1d4b-25ce-47fd-bfd0-ca4abc0362ab.md) · *ft*
 - [The oneness of Ron DeSantis and Rishi Sunak](7016945a-2950-418a-9325-c87734c7a6c3.md) · *ft*
 - [Hopes of turning Cambridge into ‘science capital of Europe’ collide with reality](f7599464-c564-47f2-b700-c796dfd38ff3.md) · *ft*
 - [Suzanne Valadon at Pompidou-Metz — the realist in an art-historical context](5168a783-0d0b-422c-92ea-a74817008b67.md) · *ft*
@@ -59,11 +65,13 @@
 - [Belarus military exercises raise tensions in Poland and Lithuania](9591a2a9-0823-4334-8b71-616107ad5f70.md) · *ft*
 - [UK electoral register hacked by ‘hostile actors’, watchdog reveals](b8c02080-a290-4af7-9702-03230aa9c922.md) · *technology*
 - [Bridge: Simple, but pragmatic, thinking brings home game contract](a1283c6f-e883-4037-b680-870690162e99.md) · *ft*
+- [Chess: Rishi Sunak to announce £500,000 government funding boost for English chess](094c6b7e-f3f0-4a2b-9bb7-77ed70dc0507.md) · *ft*
 - [Investment trusts pin hopes on recovering dividends](4baeba23-18ae-4bc8-8227-0934781e2742.md) · *markets* (equities)
 - [Altice: pressure mounts for Drahi to sell BT investment](353900d3-58c0-483a-be6d-bf226164c5a6.md) · *lex*
 - [Wall Street groups fined $555mn by regulators over messaging violations](e5941fd0-4be1-4459-a9f5-116bc784cca8.md) · *markets*
 - [Shrek the Musical at Manchester Opera House — fairytale sinks into the swamp](e2c9b384-ee09-44ae-89fe-04894552d1a2.md) · *ft*
 - [Ukraine arrests woman accused of plotting Zelenskyy’s assassination](4d81f7b5-33d3-4718-b2ce-5336df109e47.md) · *ft*
+- [IWG/WFH: scary home companions challenge employers’ flexible friend](72f2d2f8-de37-4998-8bf2-84643e7892d7.md) · *lex*
 - [EU increases gas storage in Ukraine to ease winter shortage](84d7fef3-318e-41bb-84a6-f9dfe157675e.md) · *ft*
 - [Staying out of Horizon would harm British science](1de09a30-d96f-48f0-a1c7-f2bed8ba4904.md) · *ft-view*
 - [Eli Lilly/Novo: come for the weight loss, stay for other health benefits](b6a91043-9c36-4b6f-b12c-fb3e5838fa7e.md) · *lex*
@@ -88,6 +96,7 @@
 - [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](0d4799e4-0d10-4d76-ad9c-d934378b1981.md) · *ft*
 - [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](12244e55-4e5b-44c4-9712-95cc9cf30f1b.md) · *ft*
 - [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](17d89a81-e8bc-4ccf-bc09-ba9c382dca9a.md) · *ft*
+- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](1d8a0470-80bd-4c62-ad2f-1d2f65e82e7e.md) · *ft*
 - [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](2d980ff2-f1e9-4734-b934-a9a2081e4982.md) · *ft*
 - [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](30f746b2-f6be-4de1-a9cc-7610108f0445.md) · *ft*
 - [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](3369f0c1-1316-405f-9b3c-6245885c9ed3.md) · *ft*
@@ -104,6 +113,7 @@
 - [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](85b1c509-bbfa-4d7d-8f87-f3b1e43f28fb.md) · *ft*
 - [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](8afee456-8a24-4822-96ac-79a1cffd5a83.md) · *ft*
 - [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](90e7a0f3-babd-4d4f-a558-1a2557be563a.md) · *ft*
+- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](9882709a-c7e1-4981-ae20-2108753fa7a2.md) · *ft*
 - [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](b013c84d-16af-478c-bb4f-a7be46034997.md) · *ft*
 - [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](b811bbe6-14e1-4df9-9714-1323dfe877dc.md) · *ft*
 - [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](bd8850e2-1970-45d1-8402-5083a6c96152.md) · *ft*
@@ -118,6 +128,7 @@
 - [Letter: How rural bank closures affect local communities](9551046c-c01a-47e5-89e1-c97eef3f0430.md) · *ft*
 - [Letter: Water reckoning awaits mining’s energy transition](e16fc7cf-6f9b-481e-b024-79c835ea2797.md) · *ft*
 - [FT Crossword: Number 17,490](e5fc2081-841c-4c7c-aad0-21bd25996d7f.md) · *ft*
+- [Letter: Remembering an FT journalist’s diamond scoop](57086c4e-7567-4fdc-84b6-4189841070e8.md) · *ft*
 - [Letter: Use TTIP as blueprint for better transatlantic ties](af343c7c-ee3f-4047-93a2-8317fecd2ce8.md) · *ft*
 - [Letter: Britain is prey to muddled thinking on nuclear power](371c18f3-5620-42ed-9745-aeb907b09692.md) · *ft*
 - [Letter: Retiring executives should take up not-for-profit roles](d8d8309b-5a4a-4a2c-9a85-9f80fb46b37e.md) · *ft*

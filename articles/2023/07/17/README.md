@@ -1,6 +1,6 @@
 # 2023-07-17
 
-148 articles · [July 2023](../README.md)
+149 articles · [July 2023](../README.md)
 
 - [Correction: Elon Musk’s China trip](a834a15e-bd5b-49da-ae19-6f7ff0710d6d.md) · *ft*
 - [Letter: An AI in play can keep the doctor’s mistakes away](29e10b2f-dfab-4f27-8a34-f7a9c7920ae0.md) · *ft*
@@ -130,6 +130,7 @@
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](b3b12c39-8c20-486b-897c-1b322b1d5ed7.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](c4e59317-5077-4f7a-8b3b-442adc4f15aa.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](c92e00a7-449d-4d81-9c16-4b1e4ab3831a.md) · *ft*
+- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](c93de15d-7370-4ebf-9237-6649a713ec5d.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](cbc23209-af56-485b-a100-153665a1481b.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](cd5f9ba0-0762-453a-92ff-8677a7133b3f.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](d18f248a-2700-4af6-8b1d-781c950c97be.md) · *ft*

@@ -1,9 +1,12 @@
 # 2023-08-06
 
-61 articles · [August 2023](../README.md)
+67 articles · [August 2023](../README.md)
 
 - [South Korean politician urges US to abandon China chip strategy](26770ab3-f71c-4f39-8569-273a12ffb7b0.md) · *technology*
 - [Chinese economists told not to be negative as rebound falters](b2e0ad77-3521-4da9-8120-1f0c1fdd98f8.md) · *ft*
+- [Biggest Chinese mutual funds near limits on offshore investment](e9bf79d1-96e2-4124-8af5-c0608c254e87.md) · *markets*
+- [Rising petrol prices spark new concern in Washington](bcdf4bee-d457-445a-ae4d-ff1fa1856493.md) · *markets*
+- [Sun, surf — and the politics of taking a holiday](d52a46ad-3fd7-4737-bf09-84da246b9486.md) · *ft*
 - [Four fantasy escapes in the UK](92a263bd-38b8-416f-81a8-b5e03ba91c4e.md) · *ft*
 - [Asian energy groups flock to London to set up LNG trading desks](f6019746-e7df-40da-ad88-53eff8d531c4.md) · *markets*
 - [Dubai property developer Damac to buy London office space for first time](cd7de228-3370-468f-8159-1e3f5348dd9a.md) · *ft*
@@ -19,13 +22,16 @@
 - [Did US inflation accelerate last month?](f746fa6b-3a61-4776-bc09-2655e8c8cc9f.md) · *ft*
 - [Only a cheaper rupee can spur Indian growth](c3a28628-5b92-4db7-a8c2-0f41bea05969.md) · *markets*
 - [Gas mogul who redrew energy map clings to Aspen ranch after loans come due](973a1436-1ab3-4adf-91c9-446abcaa9324.md) · *markets*
+- [Chic buys with fringe benefits](c9b014bc-920a-4feb-b0bb-ff07ed7c0b6d.md) · *ft*
 - [UK businesses urge Rishi Sunak to reverse rise in visa fee for skilled workers](6705995a-e067-4117-92f1-0e6f802ea70b.md) · *ft*
 - [UK government split over listing Iran’s Revolutionary Guards as terrorists](82664a7c-d269-499d-8308-a4d541442180.md) · *ft*
 - [Ukraine allies buoyed by ‘constructive’ China signals at Jeddah talks](b82b533d-ae06-404b-8b6c-73e0ecd9e067.md) · *ft*
+- [Donald Trump’s alleged efforts to overturn 2020 election ‘aspirational’, lawyer says](b7603d07-61b1-4e64-8eb8-ff9a69a10a60.md) · *ft*
 - [Welcome to a world where AI can value your home](568acac7-9a5a-4238-a605-1994fd0df785.md) · *technology*
 - [US and China inflation data and UK GDP figures due](65124458-b1fa-4a89-bdb3-a9d86a1cf864.md) · *ft*
 - [Florida triggers school confusion over limits on teaching sexuality](54a38115-1307-47f3-a692-cba3da9c6f93.md) · *ft*
 - [European companies suffer €100bn hit from Russia operations](c4ea72b4-4b02-4ee9-b34c-0fac4a4033f5.md) · *markets*
+- [UK employers and landlords face big jump in ‘illegal migrant’ fines](fd22fdbf-b996-4b67-8646-3fb4695c3cd6.md) · *ft*
 - [FirstFT: Private equity groups offer sweeteners to secure investor backing](3c5ca648-b838-4d67-8612-aaa10c801629.md) · *markets*
 - [Live news updates from August 7: Saudi Aramco’s earnings fall 38%, KKR agrees $1.6bn Simon & Schuster deal](0cef0016-9f9f-4100-bdd3-bbb0f0189755.md) · *ft*
 - [Live news updates from August 7: Saudi Aramco’s earnings fall 38%, KKR agrees $1.6bn Simon & Schuster deal](280eb79f-39a3-4eec-a017-e2fce33f629c.md) · *ft*

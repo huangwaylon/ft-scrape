@@ -1,22 +1,31 @@
 # 2023-09-12
 
-72 articles · [September 2023](../README.md)
+108 articles · [September 2023](../README.md)
 
 - [Vaccines rolled out for new Covid variant](debe2ef4-0571-4154-b8a8-4707229e2eb8.md) · *ft*
+- [US moves ahead with Iran prisoner swap and release of $6bn of frozen oil revenues](ec46ce21-99c6-4547-b4aa-2fc4bd3a3f11.md) · *markets*
 - [China set to overtake Japan as world’s biggest car exporter](cdcb0d7e-3ec2-42bc-bfcc-9489290aa9ae.md) · *ft*
 - [Why the euro is on a losing streak](aadc25ac-8601-470e-a9ad-f6cbb5781cd5.md) · *markets*
 - [US companies opt for short-term debt in bet that yields have peaked](3846fc4a-c2b3-405c-80ae-d7ef1e5f4bf4.md) · *markets*
 - [The ‘eye-watering’ cost of ending the peace dividend](93207193-c40d-495c-8b73-0a96a05768e7.md) · *ft*
+- [Ukraine open to minority rights concessions in quest to join EU](d7eec05d-c2a8-4e75-965d-74db16dfe6b3.md) · *ft*
+- [Looking at LSE Group’s blockchain plans and trying not lose our minds](f57f7071-ad7a-4a15-8210-f8bc79a8971b.md) · *alphaville* (markets, technology)
+- [Experiments are key for more grown-up industrial relations](dc4f7946-d3bb-4fc1-865e-37ff0c1c83b1.md) · *ft*
 - [China attracts record ETF flows even as US and Europeans pull out](2cf7671a-a4e9-4bd8-8028-a6f6a11bd545.md) · *markets* (equities)
 - [Kizomba culture is a life-enhancing expression of Angola’s diaspora](4e818eab-ad81-490a-80f8-3c3dfac30638.md) · *ft*
 - [London is fighting for its future as a fashion capital](38f3a692-5353-4b8e-87e9-5d0584ea602f.md) · *ft*
+- [Market see-saws always have two ends](dc53f907-3bc1-4d8f-9e3f-b344591fe0be.md) · *markets* (equities)
 - [Norway’s $1.4tn oil fund becomes top UBS shareholder](5105fd2b-9312-4647-9ada-2bbdb87e50b9.md) · *markets* (equities)
 - [The Barclay family, the banks and the billion-pound debt](322e4bea-40b3-4749-92f4-d5fa78762a14.md) · *ft*
+- [World at ‘beginning of end’ of fossil fuel era, says global energy agency](9df6003b-3760-4eee-b189-92c0247fa1a5.md) · *markets*
+- [Peak fossil fuel demand will happen this decade](f6155d7b-2ef7-4f62-a08a-b640b7e87fca.md) · *markets*
 - [Extreme cycling: four days across a frozen lake in Mongolia](9763d3bf-f2c6-4a53-a7a0-9d1575fca5d3.md) · *ft*
 - [Low-cost health measures could drive big fall in maternal mortality, says report](2d26c1ba-8f51-43d8-a3a5-b96b5b387df8.md) · *ft*
 - [Paul Weiss’s raid on Kirkland continues](2a599c22-c9b9-41b1-9633-3c4710518dc2.md) · *ft*
+- [Why the euro is on a losing streak](ac99e963-f76e-4414-9f5a-7f29c7bf87ff.md) · *ft*
 - [Coming soon: Can AI help us speak to animals?](05f97e74-2af8-4e80-8a15-5ce587ca21c1.md) · *ft*
 - [Xi Jinping’s G20 snub sparks concern of retreat from international diplomacy](6c7b7337-529e-42ec-beea-68966c6bb4ad.md) · *ft*
+- [Instacart is hard to value](a7409bb8-f6f5-4bbc-bd22-bdc761d6991c.md) · *unhedged* (markets)
 - [UK wages grow at 7.8% despite slowing jobs market](765711d1-b00d-407a-b76b-32590b67eae7.md) · *ft*
 - [Money Clinic live: How to get a pay rise](6ac0b2f5-9040-497c-88c1-f3ca857a154a.md) · *ft*
 - [FTX update, Alameda P&L edition](2a4c6f2f-efdd-4487-b334-18532d908aff.md) · *alphaville*
@@ -25,6 +34,7 @@
 - [US stocks fall as oil price hits highest level this year](583a5854-d07d-4fe5-b6af-db49faea20ef.md) · *markets* (equities)
 - [Campari chief to stand down after 16 years at the helm](4b5fe583-5507-41a5-8a24-1f5393771fff.md) · *ft*
 - [Big Law follows private sector into space race](61bb351e-eee2-42b3-9f92-a7856e93f716.md) · *technology*
+- [US says Google pays more than $10bn a year to maintain search dominance](e7b033dc-8bad-4aa9-a1a2-cf9d2dfa1fa3.md) · *technology*
 - [Ecuador’s mining and oil drilling bans to cost it billions in lost export revenue](3b8b1fd0-9c79-4a23-81ef-32ab13f666d8.md) · *markets*
 - [Ørsted faces reckoning over big bet on US offshore wind industry](248b7028-f237-4574-af53-3cbdd4f57066.md) · *ft*
 - [Primark owner warns of rise in shoplifting and abuse against staff](5acd1448-4e87-4718-8aba-cfd579091500.md) · *ft*
@@ -34,18 +44,26 @@
 - [How to fund fusion energy](13a41189-cbc5-41a8-abac-8fdbfda11f44.md) · *ft*
 - [TotalEnergies extends cap on fuel price at French pumps](12af3c7c-f63f-4e9f-a33b-5e559adc01c3.md) · *markets*
 - [Biden did too much with too small a mandate](1cf982bd-e40c-46bf-8c51-ea348edf1557.md) · *ft*
+- [Israel’s top court hears challenge to pillar of judicial overhaul](efce5453-208f-42af-b5a0-ab2205a66192.md) · *ft*
+- [UK mortgages in arrears jump to seven-year high](b004667a-ac14-4365-9661-77ad178124e4.md) · *ft*
 - [10,000 missing as floods hit Libya after Storm Daniel](11ffc460-ea1f-48be-bd5a-ed215491fee2.md) · *ft*
 - [How a quiet regional poll turned into a debate about Germany’s past and future](689a35bf-38aa-4933-bf89-0e018dca7d34.md) · *ft*
+- [England’s green watchdog finds ‘possible failures’ in applying sewage laws](fe739e79-ca9b-41ab-9895-314122da7ddc.md) · *ft*
 - [Another friendly Sri Lankan intervention](be2e1206-155b-4bc5-83e9-882802d25baf.md) · *alphaville*
 - [Renk plans Frankfurt listing to fund overseas growth](5ad857df-77f0-4f45-9dca-3545c739d4fe.md) · *markets* (equities)
 - [Smurfit chief defends switching main listing to New York after WestRock deal](42eed189-fe93-4718-990a-ecb29e05e9ca.md) · *ft*
+- [Ari Emanuel’s martial arts group TKO eyes $1bn earnings as it lists in New York](cbfd0d8f-7750-4e66-948e-c403b5ef6170.md) · *markets* (equities)
+- [Slug and Lettuce owner draws backlash over ‘dynamic’ beer pricing](f0934513-40e0-4028-909d-3f1683028d32.md) · *ft*
+- [Berlin considers stake in Thyssenkrupp marine unit to accelerate spin-off](ef2a46c8-f53b-4c91-b21d-96baa8633071.md) · *ft*
 - [RTX/MTU/Melrose: engine recall means risk now defines partnership](cfc237c1-d947-4142-994a-caae2ca99b81.md) · *lex*
 - [WTO warns about fragmentation of global trade into allied blocs](02bbdde1-2a9d-416d-953e-68d205be3e19.md) · *ft*
 - [Angela Rayner pledges higher sick pay under a Labour government](962a7ebb-5ce6-4a61-aca8-a702417f1251.md) · *ft*
 - [IEA: backlashes mean oil and gas demand may not peak so soon](2a6e9de3-57d9-4fbf-99e0-18192aa51275.md) · *markets* (lex)
 - [UK government weighs change to ‘triple lock’ to limit pension increase](b21b9f3a-6692-4a74-9e81-b0cb9d44c421.md) · *ft*
+- [What tennis can teach investors about risk and return](ecbc40ea-2f2d-4d41-b59d-ef0203baf003.md) · *markets*
 - [FBI investigates after MGM’s casinos and hotels hit by ‘cyber incident’](9dab4bf2-30cf-47c1-b95c-d57454ed9ef1.md) · *technology*
 - [Casey Benjamin, Ronnie Scott’s review — charismatic saxophonist blends jazz and hip-hop](286d72ea-8f58-45d7-91f8-4e7296192895.md) · *ft*
+- [Allied Gold bypasses London for North American listings](92950b78-1044-4be5-8c90-853cbedf5d31.md) · *markets* (equities)
 - [EU legislators vote to sharply increase bloc’s renewable energy target](80a03108-c9f0-4362-b46e-5d9067bd624c.md) · *ft*
 - [We need the G20 — but what is it for?](53256c79-5d17-48f0-b604-80c28a2c1a48.md) · *martin-wolf*
 - [Republican House Speaker launches Biden impeachment inquiry](4060098c-f8f5-499d-bf75-9cc3d841b7a9.md) · *ft*
@@ -53,24 +71,42 @@
 - [The ECB’s rate rise dilemma](ffee6c02-3701-4aaa-a857-674a95afed96.md) · *ft-view*
 - [UK mortgage lenders push through further rate cuts](89a9bd4e-d28b-48b6-acad-d47643e0b2ed.md) · *ft*
 - [Rishi Sunak launched China reset despite alleged spy arrest](4014e560-3bc5-4e45-b78d-42646f484615.md) · *ft*
+- [Apple unveils iPhone 15 as it tries to lure consumers into upgrading](01d19702-9394-40c6-9451-388e3b34fc8b.md) · *technology*
 - [A Tale of Two Housing Markets](2bdd39c3-d98d-42e1-aff8-44776a557267.md) · *ft*
 - [A Tale of Two Housing Markets](51dd1cea-aeb3-4f9f-a0fb-3a0c2325b2ee.md) · *ft*
 - [Business class: When will the UK reach peak Aldi and Lidl?](8bdc0153-42ad-4c53-8f82-7b7bd10f2a73.md) · *ft*
+- [Birkenstock unveils IPO plans in latest sign of listings revival](9feb5677-ccff-4d2b-99b4-424b51e68648.md) · *markets*
+- [Working It live: How to make a mid-life career change](d45e9e82-56e3-4a6d-b768-4f44e93449bd.md) · *ft*
+- [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](053c70e1-552a-4363-88de-53a4a9d067ce.md) · *ft*
 - [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](0b09d176-9d46-4f76-b067-494b03a192dd.md) · *ft*
+- [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](143bb653-51ad-4d78-a35e-58afaa12376a.md) · *ft*
+- [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](1bd0cce2-815c-41c1-b39c-10f9aabd3ecf.md) · *ft*
+- [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](31a0bdf4-46ef-4b88-9fe4-677723019bb0.md) · *ft*
+- [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](36466a21-ddfd-4665-9044-edc420a8bfe3.md) · *ft*
+- [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](3681ffc5-4efc-419d-91e1-36094a20457a.md) · *ft*
 - [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](3ff83e60-7256-4c55-9f19-a76771d3af32.md) · *ft*
 - [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](47378117-041a-4ab7-83b6-12e4c957ac7b.md) · *ft*
 - [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](4c2d6012-5210-48d4-b40a-01a041ba4116.md) · *ft*
 - [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](7972470d-b1ea-45e0-afe1-0c1dcadbc055.md) · *ft*
+- [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](87ce851c-1b22-47e8-8f34-68748920035d.md) · *ft*
 - [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](8d0c8c31-3bb3-4bc0-bae7-76bd2a0130fe.md) · *ft*
+- [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](956272a6-98da-4d9b-923c-0ef25bfd280b.md) · *ft*
 - [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](a3e165a3-e519-49df-81cd-1e55e33104c2.md) · *ft*
 - [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](a75e1a55-2694-4eb5-8af8-fb4659528977.md) · *ft*
 - [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](aaa188f4-3a30-4bf3-9db9-2e3626000f59.md) · *ft*
 - [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](bba873b3-389d-486b-a933-980c44b1c0a1.md) · *ft*
+- [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](c0ca7833-8515-4be7-a7b8-e8737455a47f.md) · *ft*
 - [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](cdcf8af7-b7c6-41d5-a6a1-8632039cd600.md) · *ft*
 - [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](cf896c26-754a-4adf-b94d-48d0c4474481.md) · *ft*
 - [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](e4c0fbf3-b7ae-4617-ba85-869acbf21836.md) · *ft*
+- [News updates from September 13: Kim Jong Un meets Putin, US inflation higher than expected](f6603dbc-44f4-4ae3-a3fe-8c81d01313fa.md) · *ft*
 - [Letter: How triple lock presents a ‘prisoner’s dilemma’](814be0a6-4f33-4252-b800-19517353d248.md) · *ft*
+- [Letter: What can happen if you let your mouse wander](ff6d5c32-c09d-4af1-bc2c-b32442246dc7.md) · *ft*
 - [FT Crossword: Number 17,521](2a111288-a981-4877-8fd2-71bd84518b1d.md) · *ft*
 - [Chinese developer Country Garden’s Malaysian project in focus amid contagion worries](10774db3-6103-41d3-84f1-e3c549c1be1b.md) · *ft*
+- [Letter: Compensation might offset big project Nimbyism](8c154d8b-ce7c-4109-850b-71ef996e1ef8.md) · *ft*
 - [Letter: Onus is also on Nato to monitor its aid to Ukraine](56550bbb-201b-47b3-a21b-8941a70e505e.md) · *ft*
+- [Letter: In climate crisis, discretion is better part of valour](d6a20af9-b0a5-4593-9012-661b60b7c2c7.md) · *ft*
+- [EY to create more than 1,000 jobs in Northern Ireland](95055e36-efe8-4428-8b4f-08f99d486552.md) · *ft*
 - [Letter: Russians resident in the UK face fund manager discrimination](8dbf8529-70df-4458-b052-c11b9963d2b6.md) · *ft*
+- [SEC accuses Virtu of failing to protect client trade information](c9bb0089-7652-41f0-ba28-d93f12a89917.md) · *markets*

@@ -1,7 +1,8 @@
 # 2023-08-11
 
-124 articles · [August 2023](../README.md)
+132 articles · [August 2023](../README.md)
 
+- [UK government considering leaving European Convention on Human Rights](2f927893-b7d5-4953-af74-2c2f27961d35.md) · *ft*
 - [China pushes to dominate trading in clean energy metals](dcec0b54-d198-42d5-877e-466e751d4287.md) · *markets*
 - [Storm clouds gather over Xi Jinping’s political beach retreat](521482b8-f0b5-471c-8d88-cd097153b89a.md) · *ft*
 - [How high street stalwart Wilko came unstuck](9f0308fd-027e-4005-8e32-a7042fa33f4b.md) · *ft*
@@ -13,6 +14,7 @@
 - [Flight delays have become the norm in post-pandemic Britain](71f08447-cb4b-4340-ae63-29092b3e7ddf.md) · *ft*
 - [The UK is going about reclaiming city streets the wrong way](21583d7f-358a-4eb4-b77f-6835fdd3b99f.md) · *ft*
 - [French statistics office sinks myth of a cruise ship’s economic rescue](38af0d28-3fac-4820-8271-1ebc9de70f71.md) · *ft*
+- [How to help children pay for university](51548b4e-4046-495a-8d1c-369537fb7385.md) · *ft*
 - [Shadows at Noon — Joya Chatterji exposes the beating heart of south Asia](a1567043-0b7a-4d01-8de7-751f9ec865ba.md) · *ft*
 - [Send us your pension questions](1dbc9cb6-91a3-43d0-88f4-0cef7e6aea10.md) · *ft*
 - [Camp! — a snappy guide to an all-conquering aesthetic](d33fa331-fdf2-4609-8267-2c16b0ecc5c2.md) · *ft*
@@ -53,6 +55,7 @@
 - [Jungle: Volcano album review — a solid summer soundtrack](97ac8fe8-8aee-481c-8644-142f676dcbad.md) · *ft*
 - [Poland’s ruling party attacks Donald Tusk as German ‘embed’](302984e9-a762-453c-8a97-8c0ad661810d.md) · *ft*
 - [Pimco flickers back to life](fd4e1eed-ddd1-4287-8717-d8766d29484b.md) · *alphaville* (markets)
+- [Russia provides an updated lesson in distorting history](15629ab0-b4f8-4c44-88a0-f6d09a9eebc3.md) · *ft*
 - [Sofie Hagen’s fantasy dinner: Lewis Capaldi, Roxane Gay and that guy from ‘Killing Eve’](9fa9e229-c6c4-4f1e-8bf9-0de016ba45c8.md) · *ft*
 - [My life on the canal, WiFi-free](1525f275-418d-4fbb-8546-caead7be8c27.md) · *technology*
 - [Fayne by Ann-Marie MacDonald — wonderfully Gothic](3929c922-4180-4c9b-bca3-d93d59be9933.md) · *ft*
@@ -61,6 +64,7 @@
 - [Soft commodities: orange juice squeezed by extreme weather](ee5ecb03-452f-4aa8-b756-36532d690250.md) · *markets*
 - [You can’t blow a bubble with bullshit](3e98295b-7263-48b7-9314-7c49fee1f700.md) · *alphaville*
 - [Billions, Season 7 — leaps of financial fantasy saved by a superb cast](a92fb957-360c-4703-a999-64ee1454fcfb.md) · *ft*
+- [Opec cartel’s lesson for biodiversity](ce0e69f2-da34-473e-8fe4-a4f4886122e0.md) · *ft*
 - [Country Garden: $7.6bn loss at ‘safe haven’ reflects spreading contagion](89e9de34-ebae-416e-a117-808640dead38.md) · *lex*
 - [Chelsea owners hope summer reset has put club back on track](4ff2735e-a860-4829-8055-1ce38c1ddf22.md) · *ft*
 - [Bellingcat’s Christo Grozev: ‘Prigozhin will either be dead or there will be a second coup’](03f220e1-6a7e-4850-bf4e-4b0f521d8f8c.md) · *ft*
@@ -77,6 +81,7 @@
 - [The price of saying ‘I don’t’ to a friend’s wedding](cd5f1321-3748-49b1-aea7-e8ffee6dfb2c.md) · *ft*
 - [Are ‘working capitalists’ the answer to the politics of pay?](63819fbd-18b3-44b9-9e7d-9369163e5629.md) · *gillian-tett*
 - [Ecuador holds Colombians over presidential candidate’s assassination](9e3780e0-edc5-4a89-96d3-63c98b8a2d18.md) · *ft*
+- [The Tories’ battle over asylum seekers](a46c1ad9-89fe-469e-8537-cbe5daf2ad9a.md) · *ft*
 - [Australians embrace ‘phenomenal’ World Cup as co-hosts eye semi-final](b33b68bd-58f0-4cab-8738-8866192801eb.md) · *ft*
 - [Painkiller is a surprisingly watchable drama about the opioid crisis](0241d2c2-8f88-4b9d-99d5-79c5e336ee43.md) · *ft*
 - [Asylum seekers evacuated from UK barge over legionnaires’ disease fears](dd8469d3-2119-4b11-94f8-431287d286fa.md) · *ft*
@@ -116,11 +121,14 @@
 - [Letter: A seriously misleading account of Israel’s founding](483ee693-5d42-4f40-8415-8a36809617d0.md) · *ft*
 - [Letter: Recalling Thatcherism’s links to a Croydon hotel](4d2d43cf-5d85-475f-aef0-f28ef4d6784a.md) · *ft*
 - [Letter: What’s happening to UK small-caps is a tragedy](70e20fda-35d3-4770-8cd7-2327c3d79a6d.md) · *ft*
+- [Letter: An ESG tirade little better than a straw man fallacy](ce07a25c-d92f-4278-8c81-f96ef9ac7a8d.md) · *ft*
 - [Letter: Mary Queen of Scots’ code had been cracked before](b3704abb-7297-4fe9-8f75-d5a9d9b311ba.md) · *ft*
 - [Letter: So much more than an essay on Burgundy](84cf2f62-abab-4e89-850e-b9e34201cc25.md) · *ft*
 - [Letter: Learning the lessons of Versailles is the key to Europe’s security](e829a61a-1b28-4e02-b4ff-db5920ac449c.md) · *ft*
+- [Correction: entry points into Gaza](be2dfa64-5eb2-4033-a2e2-fb28262b75c8.md) · *ft*
 - [Offshore wind boom gives King Charles a 45% pay rise](feace548-0bb7-48d0-889e-33871c09024c.md) · *ft*
 - [FTX founder Sam Bankman-Fried jailed after US judge revokes bail](41daa2d8-9b9d-4214-a2ee-243ca004b74f.md) · *markets*
+- [Get shirty: the fanaticism and faddism of football fashion](b081add8-5030-40b3-a826-20e164342d75.md) · *ft*
 - [BDO partners in line for windfall after $1.3bn debt deal with Apollo Global Management](78f60830-57a2-4671-b3dd-d3c3fed8c24f.md) · *markets*
 - [Top Fox lawyer and Lachlan Murdoch confidant Viet Dinh to resign](54329ae5-ca6f-4c4a-a5f4-74ea6cc044fe.md) · *ft*
 - [FT Crossword: Number 17,493](431d89fe-a3b2-44d7-b1b1-915bebb509a2.md) · *ft*

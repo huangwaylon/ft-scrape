@@ -1,6 +1,6 @@
 # 2023-08-01
 
-133 articles · [August 2023](../README.md)
+140 articles · [August 2023](../README.md)
 
 - [The factories on the front line of China’s economic slowdown](e9f5cdd9-7fb2-4425-bd32-30739e5819cb.md) · *ft*
 - [Booming markets neutralise impact of Fed's interest rate rises](a0b09091-5551-48d3-afce-de2287775e56.md) · *ft*
@@ -39,6 +39,7 @@
 - [Rich Turkish buyers help prop up gold price as bank buying slows](f8f25e7c-152f-423c-b809-04d9411b449a.md) · *markets*
 - [Toyota profits surge as carmaker holds its own in China](f0b174b6-7b2a-4baf-b545-95a090b31022.md) · *ft*
 - [US stocks fall as job openings decline and factory activity contracts](ce40c5da-8b33-4f81-9636-30db6a533928.md) · *markets* (equities)
+- [Signs of a brightening outlook](7f6cb4c5-5d30-4352-b5af-9e65467ff724.md) · *ft*
 - [Drone hits Moscow tower block housing Russian government offices](3792e204-4bbc-491e-9775-74a5eb9567b9.md) · *technology*
 - [Diageo’s annual sales jump as drinkers swallow higher prices](d9966f42-b168-45e5-ab0f-f26c1f93d14f.md) · *ft*
 - [Mexican president’s populism looms over scientist protégé](4a09a167-1722-4dd3-965f-07f38315b343.md) · *ft*
@@ -73,6 +74,7 @@
 - [House committee quizzes BlackRock and MSCI on China investments](571db526-d184-4e60-b8a5-30a77d9e3eea.md) · *markets*
 - [Scotland’s crackdown on short-term rentals leaves landlords fearing for their future](ea207185-dffd-4633-948d-9de554d1ce2a.md) · *ft*
 - [Labour faces test of by-election appeal in Scotland after ex-SNP MP ousted](1c3dd673-608f-43c9-8713-6c361ad78023.md) · *ft*
+- [UK plan to house asylum seekers on barge delayed by fire safety concerns](1e72bffe-4789-4683-8a4f-b9f6961e9972.md) · *ft*
 - [French newspaper faces mass departures over appointment of rightwing editor](24e4d6f1-429f-49a7-be39-cb8e0442e99e.md) · *ft*
 - [Breaking: news](89f43b65-68c6-4add-8d99-f002d3b19cd3.md) · *alphaville* (technology)
 - [Blue Owl: Rees’s pieces must mesh to keep egos and investors sweet](260ebd59-c669-4c5c-b127-d382b94fc22f.md) · *markets* (lex)
@@ -80,6 +82,7 @@
 - [Sarah Breeden appointed deputy Bank of England governor](ca49c4d3-e79a-43e8-b4fb-0114b6bdc20a.md) · *ft*
 - [Top Republican donors plough money into effort to stop Donald Trump](4a4a92c8-43b7-40a9-b765-a11e2625e79e.md) · *ft*
 - [Molson Coors capitalises on Bud Light backlash with record sales](d044f8ed-19dc-4422-9d73-d380044f6b19.md) · *ft*
+- [Uniper’s chief vows to deliver a ‘good return’ for Berlin after state rescue](716e556b-9b77-45ff-acbf-b2d36f6caa1c.md) · *markets*
 - [The case for a soft landing](d9177d21-665a-4ff6-b8d4-727674f2ba83.md) · *ft*
 - [Cheshire investment group heads for $1.6bn NY listing with Michael Klein](267caa3a-a921-487c-a0a5-f7ae819865e6.md) · *markets*
 - [Donald Trump indicted for ‘unprecedented’ attempt to overturn US election](f53a9be4-adf4-4774-b5c1-0c81791e4c96.md) · *ft*
@@ -105,6 +108,7 @@
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](6170a464-718d-4364-a7ae-c6b5bbe5d0a3.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](62eb4e8e-0454-47b4-b6ec-563f57eb2599.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](6f66de51-0d9a-4893-8144-d5fd6fa9c049.md) · *ft*
+- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](714e054e-c86a-43f5-af35-2d2c851b28bb.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](7bfb7119-5d59-4623-b4c5-e02574a68c21.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](7d198e87-5c00-458c-ab2c-f240ef54d78a.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](829b4458-e2a0-4cfd-a501-16295827814b.md) · *ft*
@@ -119,12 +123,15 @@
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](9b3bfc2d-45cb-4cf4-9e8f-a6a94e90dd3c.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](a4c039c9-cdfa-4280-9df8-76a7000fff3d.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](a99ca62d-658a-4a06-ba81-f1d0a062de33.md) · *ft*
+- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](b0e815ed-28d3-45cb-89e9-3460d9b91ce1.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](b2b4fda6-02d2-4432-906e-fb9c68d1982b.md) · *ft*
+- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](bb20bdc8-569b-4547-b63d-ce750a278f74.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](d4ee9f5f-ad64-4b1d-ae08-a80abec57a61.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](db03def5-b6d8-483b-9603-2e1cdae2c508.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](dc10a1e2-7f12-4a30-bf4e-1fb72ca74f09.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](e9cc0468-235e-4e95-bca2-79f29fd91647.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](ea98691e-2740-4632-a3f3-36f09a27c215.md) · *ft*
+- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](f54b7f05-5ee7-4484-b916-8fdc5c681b7c.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](f8817ca0-b0c8-4ff3-a91a-27c6c19ef76f.md) · *ft*
 - [Letter: Poland’s economic miracle may lead to a Polexit](348c6724-9b73-4019-b76b-a9b57fa14eba.md) · *ft*
 - [Letter: AI speak is chilling](2f9a6a49-9269-4769-b812-2881c00d4227.md) · *ft*

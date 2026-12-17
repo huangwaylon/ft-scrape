@@ -1,17 +1,21 @@
 # 2023-09-02
 
-34 articles · [September 2023](../README.md)
+39 articles · [September 2023](../README.md)
 
 - [SoftBank-backed Arm targets $50bn-$55bn valuation range as it pitches IPO](67cdf429-708d-4dc0-9996-1728816cd807.md) · *markets* (technology)
 - [John Banville on his turn to crime writing](49540cd4-2a15-4e69-80da-55e675216b46.md) · *ft*
 - [Interior designer Rodolphe Parente talks taste](3dc11776-af74-4d56-b371-a16d5da6a77a.md) · *ft*
 - [Arrive early . . . and don’t forget to say hello to us](0db03c3e-d340-4cdc-8034-d28de23cd410.md) · *martin-wolf*
+- [Short cuts: Colorado’s first Michelin stars, Bhutan slashes tourist tax, and Eurostar’s new ski train](15fb72e5-2d1b-4b88-ab8e-9b4a94710f99.md) · *ft*
 - [Can Chinese wine compete with the world?](db05dcf3-922c-4e92-9ac0-bf5d2a5f92fc.md) · *ft*
 - [FT Weekend Festival programme and map](99255390-125c-442f-82d0-f70f218bfb02.md) · *ft*
 - [The real Rino: Trump vs conservatism](3b9a4ec5-8b5c-4f62-9da9-121d12743c7b.md) · *ft*
 - [The truth about proposed bank capital rules](cbfc316b-7049-4658-941f-6d25559d754d.md) · *markets*
 - [Cantonese food is not what you think it is](569c7fbb-67d5-4980-8856-a6db383bf8da.md) · *ft*
 - [Author Ayelet Gundar-Goshen: ‘I nurture my grudges the way some people nurture their gardens’](2844805a-6381-4bdb-b91a-6c0a4aadf6d2.md) · *ft*
+- [Air traffic control chaos raises questions about UK passenger rights](caf2f5eb-5ae2-4763-913b-39ae8e507787.md) · *ft*
+- [Starmer needs to sing a more confident song](683a3a02-6643-4028-adc4-2fdad57af0ca.md) · *ft*
+- [The history of rock’n’roll, as told in the songs of Elvis Presley, Little Richard and others](2b2c66be-6015-4963-8c95-2c0714d11669.md) · *ft*
 - [Not all coups in Africa are the same](64c933c4-a6b1-42d7-b6af-5fa48f7f4309.md) · *ft*
 - [Art from across the world meets Moorish architecture at Mallorca’s Jakober Foundation](2f8f3fd4-b547-46f4-8d65-a15bc98aab2d.md) · *ft*
 - [A letter from the FT Weekend editor](7ed3b084-ab41-410d-89f0-b7d395cacf27.md) · *gillian-tett*
@@ -23,6 +27,7 @@
 - [Reviving the German economy](1b9fb86b-ce45-4149-85d1-9a9aab31bce9.md) · *ft*
 - [HTSI editor’s letter: go back to school with Sofia Coppola and Thom Yorke](849fb79c-0af1-494c-9a46-df7663be8343.md) · *ft*
 - [Hollywood strikes take $5bn bite out of California economy](447ec409-a50d-4af7-92f2-11bb773389e8.md) · *ft*
+- [SoFi to underwrite first big IPO after securing Instacart listing](d6e893fa-2e35-4481-a8ce-7b481bcfc99f.md) · *markets*
 - [‘The Citadel migration’ shaking up Miami’s luxury property market](db74ffd6-fc20-4dc8-8816-6b7b65fdfb2f.md) · *ft*
 - [Cooling US economy gives Fed breathing room on interest rates](e8cceac7-8848-4624-be75-27d02fa5d8a4.md) · *ft*
 - [Magic Leap seeks turnaround as Big Tech invests in augmented reality](041ead6f-ecb9-4d6b-8056-5015e6b8be4d.md) · *technology*

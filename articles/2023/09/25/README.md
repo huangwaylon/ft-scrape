@@ -1,7 +1,54 @@
 # 2023-09-25
 
-3 articles · [September 2023](../README.md)
+50 articles · [September 2023](../README.md)
 
+- [China and EU agree export controls ‘mechanism’ to ease trade tensions](c336f9e7-3867-469b-8cc8-5cd32faee722.md) · *ft*
+- [Poland’s complicated relationship with Ukraine](7358c754-aad4-4dfb-9485-ad711ec77d3e.md) · *markets*
+- [Success is more complicated than one exceptional individual](c831fac2-3b75-4555-b9a3-5972a25d00c2.md) · *ft*
+- [VanEck commodities ETF highlights complexities of investing](474eb434-c6fc-4869-8b65-15bfbc8e965b.md) · *markets*
+- [How to wear a (men’s) cardigan now](0a837852-b893-49d2-8615-99119336f761.md) · *ft*
+- [Labour vows to push through UK audit and corporate governance reforms](3e9f075f-884d-4276-8a8c-9b0a02e7a3e8.md) · *markets*
+- [Models can mislead us on the impact of global trade](a39c1726-c468-4a0d-b06f-ea311b96cf73.md) · *ft*
+- [Germany’s ProSieben deepens ties with Berlusconi media empire](9b16b2d6-a41a-4ae7-814d-bd3bc60a6f7c.md) · *ft*
+- [Ukraine’s democracy is facing a wartime election test](86b2c1bc-fed9-483b-b737-33e6dd850acd.md) · *ft*
+- [‘We’re obsessed with the FT’s coverage’](e34d753c-207e-4fe7-a1ad-6e60651b50c6.md) · *ft*
+- [Western companies take slow steps towards China ‘de-risking’](6e903c40-a024-4299-9025-f358882813bb.md) · *ft*
+- [Solar supply chains must diversify away from China, warns EDP](6ecee5d2-e86b-49d3-9b7f-da937bf8b993.md) · *ft*
+- [Poland’s complicated relationship with Ukraine](08a927ee-7977-4a8a-aa29-6cf97cd67b87.md) · *ft*
+- [Rogue traders, lower profits and investor-day flops](56221eeb-e2ac-4afc-8bdc-7d6b7eb257b3.md) · *equities*
+- [Axel Weber joins advisory board of Raisin as deposits soar to €50bn](8f2d5ed4-c8d9-46c6-88c1-07c0398200a2.md) · *markets*
+- [Hollywood writers reach tentative deal with studios to end strike](f165fbad-56ee-40c3-b8c7-3edc372066a9.md) · *ft*
+- [Ark lands in Europe](9645d4f7-6d47-4909-a74d-dbbd3cc98b7a.md) · *markets*
+- [FTAV’s further reading](8a597038-8f13-4d18-a61d-60f38fe65a47.md) · *alphaville*
 - [US Treasuries sell off as investors fret over long period of high rates](4f6cd8b6-5325-461e-b926-fd4da3839aa0.md) · *equities*
+- [Why the Liberal Democrats are worth watching](2ed75f69-88a7-4ce3-8529-bb6cbf67fb95.md) · *ft*
 - [How Sri Lanka can uncover its mysterious legal adversary](5881a99b-2610-4ca4-afaa-48f5ac07012a.md) · *alphaville*
+- [Why has Leeds, birthplace of the tram, ground to a halt?](b2313433-e02b-4937-8501-b33f5b399c3f.md) · *ft*
+- [Liberal Democrats receive £1mn donation in boost to UK election war chest](56cd26df-d61e-42c1-a54c-b7dd07d51ce9.md) · *ft*
 - [How the US is crushing Europe’s domestic exchanges](217771e8-72b1-452e-b953-bd68febc0f0b.md) · *equities*
+- [UK shoppers still struggling with food bills despite inflation waning, says Aldi](4065460b-5d5b-47bc-9969-066b9c4352e1.md) · *ft*
+- [English National Opera relishes its new lease of life with Peter Grimes — review](c9922cdc-ab07-487d-b042-4f18113c80dc.md) · *ft*
+- [US Republicans could finally win the argument on immigration](de7fcbee-1c4e-4124-9787-3d23f1965efb.md) · *ft*
+- [English cricket to gain own regulator in push to combat racism and sexism](717f0efe-8fbf-4ef2-bcc5-8adad4647803.md) · *ft*
+- [Covid antiviral drug linked to ‘transmissible’ mutations, research finds](9aaec956-acfe-4abe-afb2-6b94c623515c.md) · *ft*
+- [The problem with power parents](6487b84f-4f8f-4d82-82e5-ce7174088c25.md) · *ft*
+- [UK banks/Basel 3.1: locals rule on international regulation](92635e40-917d-4e63-8c82-5bf715bea2bc.md) · *markets* (lex)
+- [Sharing trade secrets is key to the pandemic agreements](c76d6f5a-0d82-493c-8d8a-5cdf8cf4a1d4.md) · *ft*
+- [Jonas Kaufmann and Helmut Deutsch cast a spell in Doppelganger at New York’s Park Avenue Armory — review](e732e1c0-18eb-4645-af92-6f6a6af8720a.md) · *ft*
+- [Amazon/AI: tech arms race continues with Anthropic investment](b86fe792-c6f1-4301-88e4-aee952765b8b.md) · *lex* (technology)
+- [Emmanuel Macron walks tightrope with green policy ‘à la française’](a59c2cd9-3607-420f-a978-8feb503698ab.md) · *ft*
+- [Russia has proved resilient to western sanctions, says Oleg Deripaska](3652bbb5-a0f9-4d54-adc6-03b645a44306.md) · *ft*
+- [Scrapping HS2 will damage trust in Britain, warn US buyers of Birmingham City](c4d68338-fa60-43c8-b9db-de4edc9cb520.md) · *ft*
+- [Houthis blamed for Bahraini soldiers’ deaths on Yemen border](f5ca12f2-647f-4e6d-bfa0-701c48af0a14.md) · *ft*
+- [Ken Griffin joins Paul Marshall’s bid for Telegraph Group](3b7d0433-766c-4d39-9898-498b989ebe60.md) · *ft*
+- [Jeff Bezos’s space company Blue Origin picks Amazon device chief as CEO](cf1fcacf-453d-4598-ba35-893491481855.md) · *technology*
+- [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](8e215f62-de4b-4d1d-b5bb-f0960b198271.md) · *ft*
+- [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](90acdf48-a488-4959-8b02-81897e44ede1.md) · *ft*
+- [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](b8340863-98b8-4a1e-83bb-8ee453637340.md) · *ft*
+- [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](d8533f2a-0732-408c-a775-93fd9114a39f.md) · *ft*
+- [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](e73e09fb-7b4a-4a02-a874-c5977003aa07.md) · *ft*
+- [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](e79ff7c0-cb91-4699-a513-35d9f734697e.md) · *ft*
+- [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](f2d8566a-37fc-4600-83ae-d087614f0f47.md) · *ft*
+- [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](fb766286-eaab-43e6-85f9-3306948c6358.md) · *ft*
+- [Correction: US government spending](8b45a824-2f16-468e-bd90-5465a8f546ee.md) · *ft*
+- [FT Crossword: Number 17,532](641ea686-20aa-4bdd-bad0-e0d17919bf9f.md) · *ft*

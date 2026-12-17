@@ -1,37 +1,112 @@
 # 2023-09-20
 
-33 articles · [September 2023](../README.md)
+108 articles · [September 2023](../README.md)
 
+- [Indian growth attracts global investment banks despite low fees](d4fe93db-8a6c-402e-bf30-382d0ca9fb4b.md) · *ft*
 - [HS2 costs set to jump as inflation undermines rail project’s future](9caa662c-40b1-47f1-ba4a-1a500df119ab.md) · *ft*
 - [Emmanuel Macron rolls out red carpet for King Charles’ visit](98a3951a-7282-4a28-b817-37d073f6a91a.md) · *ft*
+- [Emerging AI risks require vigilance from in-house legal counsel](84ad5b40-3137-4177-82ac-6fa73affda51.md) · *technology*
+- [AI could consign educational traumas to history](2738d880-cd82-4bb4-806f-f3365712bea3.md) · *technology*
+- [How can I stop my son investing his inheritance in crypto?](a02dc87c-3120-40d5-9d77-4207fa4253b8.md) · *ft*
 - [UK robotic surgery group raises $165mn](455283ef-f8a2-4ea1-aec1-0a583365fb26.md) · *technology*
 - [Ron DeSantis leads charge to pry Texas oil donors from Trump](10233c54-e405-4775-852f-b6606884f948.md) · *markets*
 - [Huawei makes processor breakthrough in flagship smartphone](11f1c1a3-4ac4-4b2a-99cd-e347928dc51f.md) · *technology*
+- [Productivity hack — an Amy Hwang cartoon](dbce0825-b69b-45b1-8d6f-692ff50eb737.md) · *ft*
+- [UAW’s surgical strike pinpoints weak spots in carmaker supply chains](8d1a78e7-a9c4-4aaa-aa29-042280c12ad9.md) · *ft*
+- [Running in Milan: five great routes](7bc020a2-6276-48e9-8a50-368fcefd8c80.md) · *ft*
+- [Political crisis shakes Senegal’s image of stability in a volatile region](995bbc6e-ef0b-421f-8730-e07c55b710bd.md) · *ft*
+- [Dithering and indecision: the British infrastructure curse](66cc9a84-6d03-41c6-ad28-af3a1494f0cb.md) · *ft*
 - [Oil prices are not a barrel of fun](33211527-33aa-4c1f-be1a-56133d9994d8.md) · *markets*
+- [Diamond industry slams looming sanctions on Russian gems](b6f7265c-894e-4130-a7b1-c7080b6230be.md) · *ft*
+- [Rentals won’t save the housing market](afccff6d-2b0b-4299-8d12-75ea8b6c12e3.md) · *unhedged* (markets)
 - [WhatsApp launches in-chat payments service for businesses in India](64104575-50ed-49ef-b9c9-4354294d96d2.md) · *markets* (technology)
 - [Investors slash bets on UK rate rise after inflation falls to 6.7%](687fca49-efb5-4203-8c27-605d473cbfb6.md) · *markets*
 - [Interest-rate hawks in control](e67a4b39-6b9d-4333-ad2d-9ce132abac9d.md) · *alphaville*
+- [Pearson chief Andy Bird to step down after 3 years at helm](4e433596-49f2-4435-8f50-04fc8d5a7627.md) · *ft*
+- [Rishi Sunak announces series of U-turns on net zero pledges](02ecb92e-1e67-4db1-ad73-6c0e76bdc6ca.md) · *ft*
 - [Ed Ruscha, MoMA review — from explosive breakthrough to fizzling despair](9bc66d7b-ef73-4574-a669-d848dc129974.md) · *ft*
+- [How to dress for work when you are pregnant](078ed993-c41c-4f87-abb8-43af7be0b786.md) · *ft*
+- [How regulators have relinquished their work to corporate executives](0aa1eb56-f5e4-47d0-9e33-5e5310a3eb1f.md) · *markets* (gillian-tett)
+- [Goldman Sachs raises $15bn to buy stakes in private equity funds](d90c4edc-0385-4601-9ae5-b7f251462aea.md) · *markets*
+- [Fiscal union would boost EU defence spending, says ECB’s Fabio Panetta](e17664eb-b712-4d22-a4ff-e415ca4069e8.md) · *ft*
+- [Oxford BioMedica shares soar as vaccine maker raises earnings guidance](c4fb01d6-47c1-405f-88e8-5dca41bf71d0.md) · *ft*
+- [The Royal Opera’s La forza del destino goes at full throttle — review](f84ab314-8ae3-44d4-99bf-51d20bd3fa04.md) · *ft*
 - [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](498fe270-4c27-4357-8e1d-5a8af61a8530.md) · *ft*
+- [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](5e5ff4bf-4298-4e26-a62b-d459a28f725a.md) · *ft*
 - [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](727b7871-e354-4833-95ce-09be759a315f.md) · *ft*
+- [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](72a86d54-9774-4637-92e0-8d4ff9bc6116.md) · *ft*
+- [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](7e15912f-4707-4c60-8fe2-bf78fb5de6e8.md) · *ft*
 - [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](80a2a3e9-7562-49ec-adba-32e6d735347f.md) · *ft*
+- [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](86fadcbd-5a33-4103-bffd-2331ede9e5b6.md) · *ft*
+- [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](8de8ba65-2344-48c5-b483-b7c06a50c13f.md) · *ft*
 - [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](93602dbd-d556-442a-9307-f069097a2249.md) · *ft*
+- [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](989c3956-734f-4fc1-a088-2b5f52213a1c.md) · *ft*
+- [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](9d9662e4-ab1c-4093-aaa7-971752d2c8d0.md) · *ft*
+- [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](9f3c4bfc-164b-48db-a9d4-cf8720822aa5.md) · *ft*
+- [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](a05fdc9f-d966-4860-b4e4-c5e2a8a7ef38.md) · *ft*
 - [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](a94a6086-f07d-4ace-94fc-caa269e8cecd.md) · *ft*
+- [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](b8321e3c-fe91-4e5b-9942-f2b11525f80d.md) · *ft*
+- [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](b9453e66-595c-494c-bba4-7d5cd331dabf.md) · *ft*
+- [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](bc50c50f-55e5-41fb-9572-8dfe7f39776b.md) · *ft*
+- [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](cf61310a-d2a3-41f6-9b10-f52cddc0f728.md) · *ft*
+- [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](fa8537b2-fd53-48b6-9a49-defee55a88b5.md) · *ft*
+- [Chelsea FC raises $500mn from Ares](2ad36a20-5036-4018-aa0f-91c7ecdd286c.md) · *ft*
+- [Great expectations](263b15ac-0538-48df-8d7b-efdbbe706075.md) · *alphaville*
 - [EU to ban ‘climate neutral’ claims by 2026](53f84f03-1f1c-4240-977f-9de0e4893377.md) · *markets*
 - [India’s foreign spy agency drawn out of the shadows by Canadian allegations](764a8989-ceac-4fff-85db-bc130f913f82.md) · *ft*
+- [Car industry reels from Sunak’s retreat on net zero plans](21be9c28-685a-473e-9274-b24bb4a6c8c9.md) · *ft*
 - [Germany’s chaotic year: 1923 and the lessons for today](67aeb1f8-060e-47f5-b341-50373327972f.md) · *ft*
+- [Everyone loves a bit of corporate ‘malfeasatainment’](de6dc563-90ab-4854-ab44-2a8bccdc9041.md) · *ft*
+- [UN chief denounces ‘foot-dragging’ and ‘naked greed’ for lack of climate action](6199e651-5559-4320-abd8-865892407809.md) · *ft*
+- [Romania probes causes of Black Sea ship explosion](a2bad0c0-ee9e-4b3a-a25b-c214e231ff04.md) · *ft*
+- [India warns citizens to ‘exercise utmost caution’ when travelling to Canada](9b37b858-5387-493d-998a-e2e9f7095bbd.md) · *ft*
 - [Bridge: Every bid, including passes, can contribute key information](42fa6113-2e4f-42cf-9220-97de7680a489.md) · *ft*
+- [Why I haven’t given up on idealism yet](6abde0dc-7c5d-4ca4-90a9-e03b981ca401.md) · *gillian-tett*
+- [An oral history of the fear index](5c840fbe-9949-43ab-9058-633023031582.md) · *alphaville* (markets)
+- [How teams can work magic 🧖‍♀️](86344dc3-35ac-4b53-a412-69d71fd74199.md) · *ft*
+- [16 buys with a distinctly human edge](999e33a6-125b-41b5-a20c-d77df82dacdc.md) · *ft*
 - [Repression regains a foothold at the Writer’s House in Tbilisi](3c9162de-9a22-40de-982e-4a1ac52ce34e.md) · *ft*
 - [Hot property: five homes for sale with views of New York City](0ae5f2ca-96af-4708-a0e5-9058215fbad4.md) · *ft*
 - [Kanye West did not mean antisemitic remarks, Adidas CEO claims](aacaebff-d947-4ef8-9c22-644c0abe118f.md) · *ft*
 - [M&G: slow progress for innovator turned follower](fd19bd4a-1f2c-45df-9c72-dfe89b640116.md) · *lex*
+- [SEC cracks down on misleading fund names over industry objections](c626c311-7699-43b1-a98d-9740e06efc85.md) · *markets*
+- [Total signs first big deal with Adani since short seller attack](84b09eb2-caca-49a3-802c-0dd760310c91.md) · *ft*
+- [Goth by Lol Tolhurst — doom and musical gloom](d85b11b7-f4eb-4078-8ee3-15f5a997ef38.md) · *ft*
+- [UK net zero: tinkering with targets will deter clean energy investors](d8b2156e-6e26-4802-9dae-67457d9c3602.md) · *lex*
 - [Mozambique to seek $1.5bn in damages over ‘tuna bond’ scandal](894a16aa-fabd-468a-a4fe-e23481dfb573.md) · *markets*
 - [Meet the top FT 20 in-house legal leaders](4487451a-3934-4386-887c-5a5fa1e8c899.md) · *ft*
+- [Instacart and Arm shares lose steam after IPO pops](665137ac-0c93-4b08-8ca0-7197d835e9cd.md) · *markets* (equities, technology)
 - [Republicans accuse Merrick Garland of bias in Hunter Biden case](3d4cc7d2-7cb6-433e-85db-874e67206feb.md) · *ft*
+- [Rishi Sunak’s unwise retreat on climate policies](0b8eb292-e464-4b19-9b94-aea1f8134f6d.md) · *ft-view*
+- [Joe Biden and Benjamin Netanyahu vow to work together to normalise Israel-Saudi relations](cb1a09b8-2408-450f-8044-e8038c332ca0.md) · *ft*
+- [Cynicism about Sunak’s net zero U-turns is understandable](94f0cd4f-a54f-456a-a562-f6043c5d9fe5.md) · *ft*
+- [Suppressing negative thoughts good for mental health, UK researchers find](5495b3ee-6c08-4d89-a614-c0acb83aa9a6.md) · *ft*
+- [UK government seeks to block evidence of Afghanistan whistleblower](11ac7dc3-e203-42e7-b1ca-eafb8cb373ed.md) · *ft*
 - [Fed officials predict soft landing with hard policy](4b656feb-db5c-4317-bb7d-41cb58c48326.md) · *alphaville* (markets)
+- [What Sunak’s net zero pivot means for UK climate goals and the next election](d44e70d1-19b7-4181-9267-5e38030d3d58.md) · *ft*
 - [Amazon puts generative AI at centre of latest Alexa upgrades](425e3112-0183-4b40-9803-8e0078ce05cd.md) · *technology*
+- [FirstFT: Hedge funds bet on oil hitting $100 a barrel](71e2493a-3ecb-427e-83a8-cd16e92519ea.md) · *markets* (martin-wolf)
+- [FT Crossword: Number 17,528](d18ba668-5b3e-4b04-b716-b2fe7b420144.md) · *ft*
+- [Letter: Let’s remember why the triple lock was introduced](d144e13c-41d9-4503-ba7e-f650757ec626.md) · *ft*
+- [Letter: Clever headlines](c16dd8c6-c00e-4718-9560-f40c985b279b.md) · *ft*
+- [Letter: For politicians, being right is no guarantee of success](7e2c08f3-5d3c-4e87-a9e4-1cfac1e57d57.md) · *ft*
 - [Letter: An idea for funding the UK’s Serious Fraud Office](33af2e4d-51fc-4f07-83f5-a58b65cf4a40.md) · *ft*
+- [Letter: Shipping navigates its way to a just transition](65c41f11-b488-462a-b0e4-1951607b9b09.md) · *ft*
+- [UK data watchdog fines illegal nuisance callers record £590,000](c263d1cb-4b36-4d7d-83cb-6da3894b0838.md) · *ft*
 - [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](1f7a74d3-62a9-40f5-8f66-39543c6b4178.md) · *ft*
 - [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](3e764de3-5de1-4c4b-8261-9cdb3b2b0de5.md) · *ft*
+- [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](405b9222-440d-4ab6-8c2b-1fe5df808658.md) · *ft*
+- [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](42abf44c-d2dc-479e-8edb-33c908c58085.md) · *ft*
 - [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](556b16bb-2677-4149-be79-f397e214bbb8.md) · *ft*
+- [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](598728a3-431b-4462-af70-95e7c1f7cec3.md) · *ft*
+- [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](6c8f4800-2e8f-4370-9234-8d9b35ea1677.md) · *ft*
+- [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](71eaf69e-18db-4d19-a93b-7877f7f23489.md) · *ft*
+- [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](83114d59-6a12-4184-9709-b1f3399233d6.md) · *ft*
+- [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](83155475-6a3a-429e-a1a1-42277da562af.md) · *ft*
+- [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](84008b12-bd9e-4598-83e5-0b3288ea7565.md) · *ft*
 - [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](9642a14d-29d3-4af7-9bf5-f2c52fca4316.md) · *ft*
+- [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](a6051f94-b7e9-451c-b097-fa1c407903ca.md) · *ft*
+- [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](e3244586-fad4-4565-8039-40d25126ef90.md) · *ft*
+- [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](ed5f0d70-e9c8-42e8-b683-44c4f5af9c32.md) · *ft*
+- [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](f2513e8a-c314-4acc-b0c1-c63c26683108.md) · *ft*
+- [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](f7ee17bd-a267-4f2a-a692-ca9f4a1504ca.md) · *ft*

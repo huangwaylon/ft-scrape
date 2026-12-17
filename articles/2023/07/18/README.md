@@ -1,6 +1,6 @@
 # 2023-07-18
 
-163 articles · [July 2023](../README.md)
+166 articles · [July 2023](../README.md)
 
 - [The old approach to US-China relations no longer works](92728c53-839f-4d7e-870e-5758a5283a83.md) · *ft*
 - [Big LNG buyers and producers to tighten methane monitoring](2cbb9457-61b7-4d6a-8d26-28c79f48777e.md) · *markets*
@@ -104,6 +104,7 @@
 - [EU and Latin America fail to agree stance on Ukraine war](8312ab1d-78cc-4215-a2ed-808b81023b3f.md) · *ft*
 - [Kering tries to fix Gucci with management overhaul](34b0fa44-4964-49bd-b386-3b72b9c61484.md) · *ft*
 - [Russia threatened to ‘declare war’ over enforcing Putin arrest warrant](1c8a6b2d-a190-46ec-90ad-fa3410998ae1.md) · *ft*
+- [Panama convicts former president of money laundering](0bd9e543-2a16-419e-bfe5-d066bb55f737.md) · *ft*
 - [Getting inflation wrong](cb428ab0-0c05-442d-9cbb-2e95e229d3c7.md) · *markets*
 - [Technology remains core battle with Beijing](68f78a57-c2f4-4382-bbdd-39131630b236.md) · *technology*
 - [Getting inflation wrong](9f5cbae5-d770-4d06-83c1-ced8876c33a9.md) · *ft*
@@ -128,6 +129,7 @@
 - [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](6de4c537-94a7-44a6-a3c2-65158b8870dd.md) · *ft*
 - [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](6def48a7-02a1-4508-aff1-645e4654d2b6.md) · *ft*
 - [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](71f647e7-91ae-417c-8181-3afee8edf35a.md) · *ft*
+- [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](75dd504c-16f1-46c4-a2a6-2362b3dab48e.md) · *ft*
 - [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](81260cca-df58-438b-b884-731f57de3b6e.md) · *ft*
 - [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](82907b3c-8dbc-4a34-8682-5884588e8803.md) · *ft*
 - [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](8a64e07a-ed37-42d0-9485-229c48aa5502.md) · *ft*
@@ -136,6 +138,7 @@
 - [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](95f011c9-fd6d-4bdd-b260-c8ce1b13d9f1.md) · *ft*
 - [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](9e66385a-7397-417a-9151-832c433e98b2.md) · *ft*
 - [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](9e8b1db3-9dc7-4ed9-befe-aec1d55b7963.md) · *ft*
+- [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](9eab8a23-9a41-4890-a33a-5225f197672d.md) · *ft*
 - [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](9f56f2d8-f4de-4667-a7ae-b1e939f78d8b.md) · *ft*
 - [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](a0fd29c0-52e4-4433-bc35-05325b06e334.md) · *ft*
 - [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](a43029da-8f0e-4dbf-8b64-3ed32d548d5f.md) · *ft*

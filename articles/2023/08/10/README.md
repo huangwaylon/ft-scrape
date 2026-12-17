@@ -1,6 +1,6 @@
 # 2023-08-10
 
-128 articles · [August 2023](../README.md)
+142 articles · [August 2023](../README.md)
 
 - [Global law firm Dentons’ retreat exposes China risks](9d120769-02ac-47d5-bb56-92c643fbed4b.md) · *ft*
 - [Singapore’s scandalous summer stokes unease over succession planning](f203596b-6d03-4f1f-a18b-b8570148c07d.md) · *ft*
@@ -28,12 +28,15 @@
 - [Nigerian threats to Niger junta undone by fierce domestic opposition](45737ce5-1adb-4c57-bba1-e63713265e6a.md) · *ft*
 - [ETFs evolve in the active investing space](fd10342a-e2b3-41d8-a38d-f5b2e58d283a.md) · *markets*
 - [US inflation edges up to 3.2% in July](6402c2dd-a806-4592-8ed9-307ed9345f60.md) · *ft*
+- [FTAV’s further reading](910feff4-0c87-44bb-87ac-1351b9bf76fe.md) · *alphaville*
 - [Hook-ups, heterogeneity and the post-romantic life of online dating](4588b046-0190-4bbc-8ab6-c4e24cbd1d41.md) · *alphaville*
 - [Chinese deflation is hard to export](5fe9de7b-32fd-4480-ba6d-17085f9efc54.md) · *unhedged* (markets)
 - [Australian LNG producers in talks to avert strike as energy prices climb](fb98acd3-bced-4b22-ac0d-8f296bc8d9e9.md) · *markets*
+- [BlackRock launches suite of Ucits iBonds in Europe](e3c50764-bf6d-4178-a2f0-a2ee4b99bd7e.md) · *markets*
 - [Japanese and South Korean shares surge on return of Chinese tour groups](ae0b5b13-c1df-48ce-bb70-b07dbd3d70e2.md) · *markets* (equities)
 - [Northern Ireland police data breaches raise questions of incompetence](2e83f319-67af-403d-85ab-628e489b24c8.md) · *ft*
 - [Obesity drug maker Novo Nordisk lifts sales forecast](710c1048-7717-4553-a831-9e13ff27fb6c.md) · *ft*
+- [Treasury yields rise as investors assess Fed’s interest rate path](f78db7cd-9484-4c5b-9fb9-ed53d2481966.md) · *markets* (equities)
 - [India passes landmark data protection bill](0497011e-991a-4a2e-b496-67ae67a4f650.md) · *technology*
 - [Toshiba buyout and shopping on TikTok](814b9036-727f-4487-9853-0a8aef83d75f.md) · *technology*
 - [Ladbrokes owner Entain puts aside £585mn to settle bribery probe](c2e9db6c-b88a-4a5d-a0a6-0544de2e0a21.md) · *ft*
@@ -52,8 +55,10 @@
 - [All the world’s a stage — or at least unused London office space can be](a56cede9-dd9a-472c-a7a7-99a8876f94b4.md) · *ft*
 - [China/Geely: high-end electric cars pose challenge to European rivals](025133e1-68ee-405c-9871-cc67520a0b65.md) · *lex*
 - [Siemens warns slump in Chinese demand may continue for ‘several quarters’](3c0428d4-ece8-4deb-a0c9-770d91665638.md) · *ft*
+- [Yandex co-founder condemns ‘barbaric’ war in Ukraine](e1469eb7-9f14-4105-9ffb-0dd2fbaaf05d.md) · *technology*
 - [EU treads cautious line over US investment bans on Chinese tech](671ba0d0-4d96-41e8-b9e5-c7992a507602.md) · *technology*
 - [Coach owner Tapestry agrees $8.5bn deal for Versace parent Capri](da7c89fb-e3dd-4b2b-a66c-68bcebd0a62a.md) · *ft*
+- [West African leaders put military forces on ‘standby’ over Niger coup](ae919485-c9dd-4e58-a273-ed6920950727.md) · *ft*
 - [You won’t find theatre like this anywhere else — highlights from the Edinburgh Fringe](b89cf7ee-ace0-4f14-b763-5a4c4e56cfb8.md) · *ft*
 - [Learned by Heart by Emma Donoghue — the school girls’ secret liaison](1bdb99e8-d766-47a1-b54c-d654ae26cc05.md) · *ft*
 - [Amazon tracks and targets US staff over failure to work 3 days in office](7f058b6f-3a2b-4aeb-b77b-dc68102ebd77.md) · *technology*
@@ -69,9 +74,11 @@
 - [FirstFT quiz: the week in news](9bf42eed-1311-4d70-98cc-ab957d698699.md) · *ft*
 - [Hot property: five Scottish estates for sale](5fe7ee13-6b52-4f43-ab9b-494a33021e0b.md) · *ft*
 - [India approves Sony-Zee merger to form nation’s biggest media company](058000b2-f3d2-4d9c-a4bd-0a616630f1f4.md) · *technology*
+- [Deliveroo: appetite for cash back is bigger than required](4a52c2b2-4a22-45f3-ae48-801e2bb05b04.md) · *lex* (technology)
 - [Deliveroo to return extra £250mn to shareholders](03e40c22-a447-4b25-af70-09c549a1d508.md) · *technology*
 - [Gran Turismo film review — an impressive sensory experience](d6d706ea-41b5-421d-9223-e88fa6dd02d8.md) · *ft*
 - [Jeffrey Donaldson faces his ‘Trimble moment’ in Northern Ireland](dcea4564-ebf8-4b61-bfa3-e2552927ef73.md) · *ft*
+- [L’immensità film review — Penélope Cruz stars as the mother of a transitioning teen](5dd2a112-a9da-4a4e-a6b2-68fa98a770e7.md) · *ft*
 - [Haunted Mansion film review — Disney revisits its spooky property](e617af72-9964-479c-a76a-bb70561fcc12.md) · *ft*
 - [Red, White & Royal Blue film review — an out-there spin on fairytale romance](edc9a1ec-a837-4be2-8c63-4ff5428576f0.md) · *ft*
 - [Countries must unite to stave off the threat of a deep-sea resource grab](6dd2fb47-e626-46e0-a34b-a5f019f1b78c.md) · *ft*
@@ -83,6 +90,7 @@
 - [China’s troubling drop into deflation](0df8feff-b8dd-4853-a898-9b857a0b0d4a.md) · *ft-view*
 - [Iran transfers five imprisoned Americans to house arrest](cdc8ca8c-d816-4726-acf8-cea1dc295226.md) · *ft*
 - [Early humans wiped out in Europe by ‘glacial cooling’, study suggests](7b6e1548-dd86-40be-b2d7-123ec03702a8.md) · *ft*
+- [Arm’s IPO problems show just how much is at stake for SoftBank](f24243bd-c54c-45b2-b1af-5ae3b2d518f8.md) · *markets* (technology)
 - [N Ireland police faces fines and compensation claims after data blunder](87b55444-1f9b-452d-b4e3-ee926dd4a607.md) · *technology*
 - [Icahn has problems?](c75e0164-8306-4071-82d5-fd1cdc64f148.md) · *ft*
 - [US Supreme Court halts $6bn Purdue opioid settlement in blow to Sacklers](5af08faf-1b87-47fa-b78d-4ff29eeebe4f.md) · *ft*
@@ -98,11 +106,13 @@
 - [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](2eec2640-22a3-4d87-84fe-dc0456ac191d.md) · *ft*
 - [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](2f68fc29-5090-46c5-ba56-0bb5b75c222b.md) · *ft*
 - [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](314706cf-a487-4d54-97a9-c4b7ea8c1ef7.md) · *ft*
+- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](3a0197eb-ca42-4731-8c4a-b4e6c66029ef.md) · *ft*
 - [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](40d8b36d-3585-44cb-bc52-afa0e1fb2450.md) · *ft*
 - [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](56757f05-2acb-4b02-865a-d6d6ab901aee.md) · *ft*
 - [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](57355231-919b-4bee-8532-61e33b6c98e7.md) · *ft*
 - [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](58d91a88-d055-4dd3-b3e0-a3f30c7792b5.md) · *ft*
 - [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](5d346b2f-a91d-4682-89a5-564e9f43afc0.md) · *ft*
+- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](5de358a2-a710-47d1-8409-ee3220e71e0c.md) · *ft*
 - [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](688e241d-a9d6-485f-9841-865c248c9dbb.md) · *ft*
 - [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](6e9a414a-53f3-4f0a-b696-2a2056a8a8e6.md) · *ft*
 - [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](749b57ec-eeca-4843-8cd7-835e8501568d.md) · *ft*
@@ -115,9 +125,11 @@
 - [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](ce0b1c77-6d28-4ec6-b6a8-f09fc3b20ece.md) · *ft*
 - [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](cf937838-d5e3-4505-a05a-0da218f67bac.md) · *ft*
 - [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](d2e9b1e6-aed9-44f7-ac34-8205bb36bcec.md) · *ft*
+- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](d5e45566-1c53-4661-bb99-1dfb4e7cae28.md) · *ft*
 - [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](d7f49e48-83de-4ebd-9067-04f0098b161f.md) · *ft*
 - [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](da1028f5-2ce0-4d17-ad63-a364e4210720.md) · *ft*
 - [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](e5336fcf-76f9-4115-8359-8b254c3a76d1.md) · *ft*
+- [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](ec61b55f-5d0b-462c-9e19-70cf9f9af759.md) · *ft*
 - [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](eeba1f37-ad94-44f0-bf9a-e3257822a1f2.md) · *ft*
 - [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](f13f07bb-582a-470d-a6f7-6250b7975d97.md) · *ft*
 - [Live news updates from August 11: Global oil demand hits record, China’s bank lending plummets](f1e39935-4fa9-43b9-8c91-9fe50c97d6c2.md) · *ft*
@@ -129,4 +141,6 @@
 - [Letter: CGT is now a wealth tax on those of modest means](27728a02-8871-41d5-a1aa-51f07a5842a9.md) · *ft*
 - [FT Crossword: Number 17,492](2eebd05f-29ff-4864-90bc-b49aea86d8bd.md) · *ft*
 - [Letter: From the Great Exhibition to the birth of MIT](28965732-6356-4d33-8d4b-b43191c92a41.md) · *ft*
+- [Letter: Chile offers lessons in the fight to curb inflation](763b631a-c555-4bf8-93f2-c01b2dd3c09e.md) · *ft*
 - [Letter: How Indonesia’s commodities boom avoids the Dutch disease](2278eaee-af94-415f-877d-d2ff4cc70c12.md) · *ft*
+- [Correction: hedge funds in Dubai](b6464721-23fa-46a9-abbf-9d53bb25fdd6.md) · *ft*

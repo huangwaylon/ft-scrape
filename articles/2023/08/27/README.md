@@ -1,11 +1,13 @@
 # 2023-08-27
 
-56 articles · [August 2023](../README.md)
+60 articles · [August 2023](../README.md)
 
 - [Ireland seeks to lure life science investment despite corporate tax rise](706578ed-6d66-4b16-9112-5026b77cdb95.md) · *ft*
 - [UK challenger banks bemoan regulator foot-dragging on model approval](ba7f0d70-eea7-4e7f-9687-05bf192bb085.md) · *markets*
+- [‘Profession of the century’: why so many people are retraining as therapists](c0a4958c-3e8b-4274-9ad9-228d7772ab1c.md) · *ft*
 - [Vietnam seeks to kick-start property recovery after confidence shaken by crackdowns](fdc6370a-d191-4592-9dab-9ae4dfadbada.md) · *markets*
 - [Europe’s water crisis: how supplies turned to ‘gold dust’](80122ded-4158-45f9-915c-a52b5fb2d088.md) · *ft*
+- [Chinese robot waiters fuel Korean anxiety over labour shortages](7bf99979-3b60-44ed-9a63-077bfd6adea7.md) · *technology*
 - [Logistics groups seek Asian bases to help clients offshore from China](c8203f99-f3f5-4b2c-811e-808208617a9c.md) · *ft*
 - [Love plus work — it’s an emotional minefield](9021185b-cbec-49ab-9987-d6c6593ece93.md) · *ft*
 - [What the Yandex co-founder’s travails tell us about sanctions](fb328d76-7d4e-4d3f-9a58-c89bdd458988.md) · *gillian-tett*
@@ -16,6 +18,7 @@
 - [Could Namibia be the next oil frontier?](6e34f11a-63a5-472a-9a17-ebb70e76f6e7.md) · *markets*
 - [Safaricom’s mobile money rollout in Ethiopia marks moment for ‘last frontier’](09229ea0-aa7b-4121-b5c5-9cff60cae11f.md) · *markets*
 - [BBC caps chair’s pay at £160,000 after Richard Sharp appointment row](2e76f690-eae2-48a2-9cb2-e6ace7810712.md) · *ft*
+- [Russian billionaire pleads for EU sanctions relief after decrying war](24c47ec1-dc7f-48a9-960e-7ad89cda8e1a.md) · *ft*
 - [‘No playbook’: policymakers face up to changing global economy at Jackson Hole](9c60014d-2934-459f-af56-f71412ae8d7b.md) · *ft*
 - [‘Super aggressive’ Riyadh Air to focus expansion on Saudi market](56d42866-e99c-4034-8597-0015fc6b4928.md) · *ft*
 - [Second homes: Brexit exodus draws buyers to Devon cream](ca8280d6-1c94-439e-baaf-065c99ad1892.md) · *lex*
@@ -27,6 +30,7 @@
 - [Politics, as well as economics, matter when making climate policy](5a8a34b0-d973-4f35-9937-18e1a3f97c12.md) · *ft*
 - [Investors warn ‘fluffy’ ESG metrics are being gamed to boost bonuses](25aed60d-1deb-4a41-8f39-00c92702b663.md) · *markets*
 - [Influencers beware: Converting YouTube fame to an IPO is not easy](07f1f23b-0deb-4834-8d77-bc7d24480cd9.md) · *technology*
+- [Will US jobs data bolster hopes of a soft landing?](72cff761-5320-47c3-8a1a-0eaf9cd201e7.md) · *ft*
 - [DNA results confirm Yevgeny Prigozhin’s death, Moscow says](aa120ad9-f1e0-4130-bb98-9cd7ad177c00.md) · *ft*
 - [George Osborne hopeful Elgin Marbles deal will go ahead despite museum thefts](1048ff74-43a9-453f-8484-438279436836.md) · *ft*
 - [Germany’s ruling party plans to curb rent increases](8dd658d3-eb29-4129-ad2a-ffee7391db69.md) · *ft*

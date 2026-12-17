@@ -1,6 +1,6 @@
 # 2023-07-30
 
-77 articles · [July 2023](../README.md)
+80 articles · [July 2023](../README.md)
 
 - [India’s food price inflation raises risks for Narendra Modi’s government](1b7db70e-7bcf-4a71-8d90-b4d38a3c2780.md) · *markets*
 - [China closes research publication gap with the US](5e56b8d5-baae-40eb-a1e1-53e44f0249f5.md) · *ft*
@@ -53,10 +53,13 @@
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](605ff533-9029-45f8-bf7e-88488a7d7cc7.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](6923079c-bc64-4384-985d-de9803c41dfa.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](6a4fb3b5-f903-4d0a-bf4f-84658ca8ee55.md) · *ft*
+- [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](6d079815-1876-42a1-83df-5a02bb4daa5c.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](724e00ec-46a8-4e34-90ab-b31e36e8c6e4.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](72c28ca0-c28e-4e87-9940-a5c8f7db7c85.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](76e5743a-dcc2-4617-a9b8-77aa779d45c3.md) · *ft*
+- [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](7c89180a-967c-4ccb-87cc-af07dc7a05cc.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](849005bf-6154-459a-ac24-a6863943cd6d.md) · *ft*
+- [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](85d10fd5-8120-473e-8e63-36ac60e8e4d5.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](8b0f1c14-4635-4d1e-b479-c4afd77e2168.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](8c010059-68c5-40f3-a729-83423466c8a8.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](95c758f9-1570-4692-9394-c263aec78321.md) · *ft*

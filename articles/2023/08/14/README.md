@@ -1,12 +1,14 @@
 # 2023-08-14
 
-121 articles · [August 2023](../README.md)
+134 articles · [August 2023](../README.md)
 
 - [Letter: If only my new washer performed like my old car](f6a99947-b5ed-4be5-a679-ede631b64566.md) · *ft*
 - [Letter: Ministers must look again at offshore wind regime](2632fcfb-f4d8-406d-8c0e-19cda4d64357.md) · *ft*
 - [Letter: Come on techies, your government needs you](0e103268-f641-4be4-ba5c-91dcf134ac01.md) · *ft*
 - [China expands farmland in bid to cut foreign food reliance](6702e861-24c1-4383-be1c-bb0ba3b09c8a.md) · *ft*
 - [Letter: Article on Putin’s war aims should be essential reading](d55957b5-fc6f-4329-891b-608672e73ce7.md) · *ft*
+- [Letter: Let’s use existing security frameworks, not new ones](50dcfe6a-1f91-4e38-8f93-299661e8636e.md) · *ft*
+- [iPhone maker Foxconn’s cautious pivot to India shows limits of ‘China plus one’](796c6462-70ac-49ba-964e-7778dc55ab82.md) · *technology*
 - [Regional leaders welcome UK ‘investment zones’ but warn success rests on wider growth](99474f09-ffec-42c0-8090-d80b86c45a50.md) · *ft*
 - [UK uses inflated carbon price to shape energy policy, analysts say](f51586b5-93cd-4629-b8da-cbb9ae0597c5.md) · *ft*
 - [Business Book of the Year 2023 — the longlist](f095af0c-9259-44c6-ad91-bafb411522ba.md) · *ft*
@@ -14,10 +16,12 @@
 - [Letter: Italy’s bank tax recalls Brecht’s sardonic quip](cdf3769f-92a7-452f-9e97-6b11444c016b.md) · *ft*
 - [Finnish border ‘pretty empty’ of Russian troops, says Helsinki](f7587dc3-3518-4084-b68a-1dd00ab83e2e.md) · *ft*
 - [The new commodity superpowers](78e1f626-c605-496c-821d-c5e70b495bc9.md) · *ft*
+- [‘An underrated gem’: Alouette](58ad0b4e-db62-4d34-8e6f-eb86834ad8f3.md) · *ft*
 - [Strange Planet, Apple TV+ — what would aliens make of us?](e8ba282f-6334-43d2-a941-7b7e2ffd37dd.md) · *ft*
 - [Huge inflows to China ETFs prompt speculation about state buying](194295b9-9c4c-4ddd-b60e-426f4211ec0c.md) · *markets*
 - [A gift that keeps on giving: the ‘consistently delicious’ Kadeau](2be72ad8-9a06-4a32-9aa6-43c70fb0380f.md) · *ft*
 - [Debut fiction: how the Booker nominees stack up](bb2fe566-bbe4-470b-8030-ac0eca69401c.md) · *ft*
+- [‘Quiet luxury’ trend gets a fresh spin in China](604ee132-5bd4-4772-94c0-d638abee2037.md) · *ft*
 - [Europe’s largest political party veers right ahead of 2024 election](ef22522b-95fe-4834-bb02-162a279a7214.md) · *ft*
 - [Rival battery technologies race to dominate electric car market](67abc929-db1a-43c3-b03a-259a4316fd76.md) · *ft*
 - [Why Sunak was wrong to back Farage over NatWest](8cdf173e-4628-4e7a-9289-5d9cc7bf74b4.md) · *ft*
@@ -29,6 +33,7 @@
 - [Northern Ireland police confirm leaked data in hands of dissidents](7b29e72c-bcba-44a5-abb0-c9a57d35cb9c.md) · *technology*
 - [Newer Nordic: the next wave of Copenhagen’s fine-dining revolution](11d3ca3d-6e4b-40c5-8dcc-5bff59564595.md) · *ft*
 - [Airlines rush to avoid cancellations after engine recall](293fa80a-61a8-499b-bddd-c8c27accdf5d.md) · *ft*
+- [African Development Bank’s $55mn anti-corruption fund unused for seven years](404fb16d-2ca6-449e-80ea-c190bd594b70.md) · *ft*
 - [Architect Peter Cook goes back to the future](58135d6a-287e-4f3e-b75f-23ad45f5271a.md) · *ft*
 - [The new commodity superpowers](68e3de71-a238-40cb-905d-368fc613d1a7.md) · *markets*
 - [FT Globetrotter’s guide to fine-dining in Copenhagen](f6135a78-ef7e-4f5a-bcc7-6532a24110e4.md) · *ft*
@@ -48,6 +53,7 @@
 - [Ministers warned against ‘fiddling around’ with NHS cancer targets](ea82d97d-4044-4543-853a-31410742d93c.md) · *ft*
 - [Donald Trump braced for potential fourth criminal indictment](032a5219-09df-4599-8563-9ce638dc0921.md) · *ft*
 - [Prisoner’s dilemma: banks struggle to hit ‘peak oil’ just right](bf8a4a86-0082-4b10-a9a8-cd786b5fa672.md) · *markets*
+- [Paul Weiss raids rival Kirkland for top lawyers in London and US](44ae74d1-53c5-4674-b7db-433e1d0a0279.md) · *markets*
 - [Time runs short for EU and US to strike green steel deal](d087ecb5-313e-4498-9917-79f7a72ae639.md) · *ft*
 - [Electric vehicles: Tesla gives China rivals a taste of price-driven competition](ec165115-ffd9-4acf-bdba-397e1f32ca07.md) · *lex*
 - [Russia sets Odesa ablaze in overnight air strikes on Ukraine](ab21560b-f5bf-480f-bf99-46cd23c15df2.md) · *markets*
@@ -64,6 +70,7 @@
 - [The US banking safety net has proved its value](70ff36ee-d131-4a4d-a6f7-ea3e4fd04473.md) · *markets*
 - [YouGov: balance of opinion points to pollster staying put](a88166f3-cee2-4fcc-b033-a3d539355742.md) · *lex*
 - [Neymar joins Saudi’s Al-Hilal from PSG, says state-owned media](66af044b-95d5-44a1-b174-8d2c287f3f7b.md) · *ft*
+- [The first cut is the hardest](1ef7a7ea-a925-439f-8d5e-a9a6ae06bd75.md) · *alphaville*
 - [Meet the perfumers decolonising how we smell](21bab58a-7317-411b-912e-e4abdf50e4ee.md) · *ft*
 - [Edinburgh International Festival review — Trojan Women is visually and musically spectacular](ddba1b4e-10e1-4955-b8c2-ca7735d09dff.md) · *ft*
 - [Drugs tax risks inflating NHS medicines’ bill, warns industry body](a09cb02b-4ed1-4d46-b973-34b47779fa60.md) · *ft*
@@ -80,6 +87,7 @@
 - [Leon Black sues law firm behind abuse accusers’ cases](7136ca12-487b-419e-b621-594a93fa2720.md) · *ft*
 - [Saudi Arabia and UAE race to buy Nvidia chips to power AI ambitions](c93d2a76-16f3-4585-af61-86667c5090ba.md) · *technology*
 - [US regulators try to consign emergency bank fire sales to history](6695bbce-bac8-41b6-828a-b28c678d447f.md) · *markets*
+- [Esmark becomes second US Steel suitor with $10bn offer](632cf01c-3b64-4eb4-a3bd-323d30d8e48c.md) · *markets*
 - [FirstFT: Donald Trump charged over election interference in Georgia](c1733616-0f66-4346-9b33-db3df9c40504.md) · *ft*
 - [UK ministers miss small business procurement spending target](2cb5afa5-6ed2-4141-a028-4c327704fc7e.md) · *ft*
 - [Youth activists win landmark US climate legal victory in Montana case](801d100a-6854-421d-a570-4d1b4c4b29bc.md) · *ft*
@@ -101,11 +109,13 @@
 - [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](7897d80c-996c-4ed3-80c4-ea80b53c266f.md) · *ft*
 - [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](7d53b21c-05ce-435d-b3e0-03738f58453a.md) · *ft*
 - [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](8311788d-03bb-48a8-b66d-f9be60c42ed8.md) · *ft*
+- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](84847201-a0c0-4ced-bd60-4dc525246e70.md) · *ft*
 - [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](894d59bb-c739-4f1e-a19d-1135496f8d44.md) · *ft*
 - [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](8a4aa769-3fdc-41de-be39-5e3894f0a0f5.md) · *ft*
 - [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](8f8771b8-ed4f-43eb-a24c-333f014cc7c5.md) · *ft*
 - [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](9382df90-3e6f-44af-a6e2-5e1d8ff89a60.md) · *ft*
 - [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](a3c7254a-489f-4e4e-9a6f-0f030f8d8794.md) · *ft*
+- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](a886d81a-58cc-4953-911c-999c252dcf0d.md) · *ft*
 - [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](b2a914ea-3fb3-4a1c-8bdf-859f2631dbdc.md) · *ft*
 - [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](bbc55052-3c38-4572-b230-3abca46581a4.md) · *ft*
 - [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](c37ef563-ed89-4789-8813-6494546d68d9.md) · *ft*
@@ -118,7 +128,10 @@
 - [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](e9120603-b6bc-4e7f-864c-ae26c591a191.md) · *ft*
 - [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](f51e54a6-6aa3-4549-b916-59eaf502fae9.md) · *ft*
 - [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](fa4d0915-b66a-4a1f-8206-6591b0186a61.md) · *ft*
+- [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](fb2144ff-0181-41b0-b013-8e152e649e8e.md) · *ft*
 - [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](ff457459-7b68-47a5-9515-0caad03d4841.md) · *ft*
+- [Letter: Imagine an FT column with phoney product ads](4ed8d582-bfdd-4e4c-88ed-8246ebb2429f.md) · *ft*
+- [FT Crossword: Number 17,495](4b073745-b3af-4222-bd83-c2c6c9fdc3b6.md) · *ft*
 - [Letter: Trump’s legal travails don’t deserve front page photos](4ddd5d78-2120-4664-87ce-69145ce28b8a.md) · *ft*
 - [Letter: What Thatcher said on EU in 1975 is worth recalling](b713a39d-0c68-4025-9249-6de2e383d095.md) · *ft*
 - [Letter: Put government failings on national risk register too](b6bc65ad-2bad-48e1-8cfb-a90bdfa79d2d.md) · *ft*

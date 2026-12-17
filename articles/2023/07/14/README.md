@@ -1,8 +1,9 @@
 # 2023-07-14
 
-147 articles · [July 2023](../README.md)
+151 articles · [July 2023](../README.md)
 
 - [Letter: Pleas for pay restraint don’t add up for bosses](ce897fab-de0e-4946-80e9-01a909064bfd.md) · *ft*
+- [Letter: Meat alternatives not only sector starved of funding](2d916fc0-12bc-49b0-a5f7-8610e976191e.md) · *ft*
 - [Letter: EU’s claim energy treaty favours fossil fuels needs a reality check](2ebd6173-ee85-464a-af12-cd6fe610fefa.md) · *ft*
 - [Wealthy collectors seem undeterred by global turmoil](e1d9edc6-2774-47f4-9c8d-432ad0fea3d0.md) · *ft*
 - [AI hits the music industry](bee12905-77de-4026-bcf5-abcd2393d1d9.md) · *technology*
@@ -42,6 +43,7 @@
 - [ChatGPT generates US investigation](b895b62a-81c4-4ab3-917f-b9c337172176.md) · *ft*
 - [Australia picks new central bank chief after backlash over rate rises](d45ff464-fdf3-48e0-8ef0-4af8723c88f2.md) · *ft*
 - [Can Cornwall get a slice of the lithium revolution?](547eec99-f4f4-4907-ace2-3a8385a87b95.md) · *markets*
+- [EU and Tunisia in ‘difficult’ negotiations over migration deal](2338de0c-a44e-41c7-85ff-d44ce503b3ac.md) · *ft*
 - [AI hits the music industry](0b5ee5ad-c7a9-4cd8-be6c-c292a0430338.md) · *ft*
 - [Are ‘excess savings’ real?](6445ca93-83c7-4cd7-82ee-a5be8e8d9e65.md) · *unhedged* (markets)
 - [Lebanon’s buried treasure](348d4e5b-6ad7-476b-bbdf-958a93d570d0.md) · *alphaville* (markets)
@@ -81,6 +83,7 @@
 - [JPMorgan reaps profit boost from higher interest rates](a0597653-d129-4287-ae42-442767eecb6e.md) · *markets*
 - [Gatwick airport to be hit with strikes in peak summer travel season](cee9b1d9-9f93-4893-82b9-2e026bd19f45.md) · *ft*
 - [Cathay Pacific: a chance to regain altitude as turbulence subsides](af6e6049-ffa0-4ef6-af8f-aa0e14e1dd63.md) · *lex*
+- [Delia Smith: ‘Life is not a bowl of cherries’](2376d039-c191-4e60-95d5-8d1a9f492346.md) · *ft*
 - [Nick Drake and Black Sabbath’s Geezer Butler — twinned under a musical dark star](979530e4-025b-4d57-9c93-9425ac191dde.md) · *ft*
 - [More on uninsured bank deposits](efdd518d-e0fd-47c1-8b68-f10b282ce3aa.md) · *alphaville*
 - [France attacks choice of prominent US economist for EU job](02cdaa71-9d41-4d9c-a5d8-8e8e1bbedd05.md) · *technology*
@@ -111,6 +114,7 @@
 - [Measles resurgence in London could infect thousands, warns health body](fc73cd65-7a11-4877-aeac-966c0321d5a3.md) · *ft*
 - [Wagner fighters start training soldiers in Belarus](e95ed024-75c5-4982-b6c3-09b670792580.md) · *ft*
 - [Fight garden inflation with your own cuttings](67c23bfd-9667-4666-844f-ada9475cd7c2.md) · *ft*
+- [Joe Biden’s $72mn fundraising haul eclipses Trump and DeSantis efforts](2490229d-4d9c-4341-93a1-dff91e7fb865.md) · *ft*
 - [State Street shares sink 12% after it says it must pay more to depositors](95c41cd1-ce63-4d96-a70e-1f79cbdbe65e.md) · *ft*
 - [Large US banks reap bumper profits on Federal Reserve rate rises](4159e5db-f2d3-4ddd-ba8e-bc23a617dfd2.md) · *ft*
 - [Goldman agrees to take edtech Kahoot private](4aa958b2-6d00-4e9d-a25a-f4c278bd35bf.md) · *markets* (equities, technology)

@@ -1,10 +1,11 @@
 # 2023-08-03
 
-139 articles · [August 2023](../README.md)
+146 articles · [August 2023](../README.md)
 
 - [Donald Trump indicted for attempting to overthrow 2020 election](a9bd0aec-df39-4a0f-b1ce-e28e3c661c86.md) · *ft*
 - [Indian opposition corners Narendra Modi on Manipur violence as fears of wider unrest grow](64018b44-677a-4e7b-a5c3-3eee6af483ec.md) · *ft*
 - [Bank of England raises interest rates by 0.25 percentage points](a9e551a6-20d5-45f9-9c68-e98dc44436c0.md) · *ft*
+- [A hard landing for Europe?](c7560c59-843c-4c32-b8d1-36fa8bc51d9d.md) · *ft*
 - [Will Donald Trump end up in prison or the White House?](21f0d15b-1ee5-4fcd-b71d-95f9060662ad.md) · *ft*
 - [TCW agrees deal to buy Engine No. 1’s ETF business](73ca905c-42bc-4057-84aa-f8bb00a3f487.md) · *markets*
 - [Ousmane Sembène: ‘the father of African cinema’](c983d8dd-465d-4627-8900-333058e95160.md) · *ft*
@@ -28,6 +29,7 @@
 - [HMRC under fire from small businesses over cuts to phone services](b8cd5712-0d8e-4331-83ad-86f7954c4d67.md) · *ft*
 - [Israeli tech sector sounds the alarm over Benjamin Netanyahu’s judicial changes](f893c5ca-8f53-4f18-a368-57c1a10b0217.md) · *ft*
 - [National champions now dominate in banking](d1cac5f8-933f-42e3-9fe1-4c7ac562fc1a.md) · *markets* (equities)
+- [The science of forecasting ever more extreme weather](b4fd60f2-ea5c-4dd0-8116-2d5e0d01e0ef.md) · *technology*
 - [Investors turn gloomy over Europe’s economic outlook](86e81a5b-b946-4e1f-b7a0-aa23efb6323c.md) · *markets* (equities)
 - [Inside EY’s brewing succession battle](91991872-a1eb-48c5-93e8-159fe103b796.md) · *markets*
 - [Crypto got Rakoff’d](5e5a3c4a-7508-4db8-ab23-1ff17c87c880.md) · *alphaville* (markets)
@@ -48,6 +50,7 @@
 - [Courting Middle Eastern autocrats won’t solve Europe’s refugee crisis](49a52369-62ee-4eb5-9efb-ad1f066a5734.md) · *ft*
 - [Israel and the US are battling identity crises](9a8a9bc0-0a81-43e6-b215-bde2611ba6cc.md) · *ft*
 - [Are Scotland’s rent controls working?](2152bba5-9da4-446f-b780-2fa4fe5e3c7d.md) · *ft*
+- [The global* inflation slowdown](0df6a05b-ec75-4f2b-893f-cd049fc77d5a.md) · *alphaville*
 - [Zelda and Super Mario Bros Movie push Nintendo to blowout results](bbf23093-d388-4c4d-ba4e-170273991f59.md) · *technology*
 - [Turkey’s inflation rate jumps to almost 50%](2128b96c-2696-4df6-8d7f-0c625a7b2497.md) · *markets*
 - [Open Up — Thomas Morris’s surreal short stories of men on the edge](f7520dfd-d69a-4f05-bfbe-e6dbb5055753.md) · *ft*
@@ -56,8 +59,11 @@
 - [You don’t become a science superpower without taking care of the basics](248f24e3-e29f-4a9d-a738-8d43184b517a.md) · *technology*
 - [Lufthansa posts record profits as ticket prices soar](479f6335-58a0-4cfd-beb9-333b6672f28e.md) · *ft*
 - [Rolls-Royce profits surge on global travel rebound](4ee987b0-8c07-4eaa-9da3-7d076cbe197c.md) · *ft*
+- [ECB dove says inflation battle can be won without more interest rate rises](f361bc7c-35ee-497c-b59b-f0f5329a9132.md) · *ft*
+- [Nintendo: Mario movie means Switch keeps on giving](b44f7c52-5a6f-4a5d-ab51-9025577de111.md) · *lex* (technology)
 - [Infineon spends extra €5bn on Malaysia plant in bet on electric vehicles](e987dd0f-6076-4c0e-9650-a59bf2d9a254.md) · *technology*
 - [Worldcoin/Altman: lowballing for eyeballs will not brake AI juggernaut](52ba2a7e-1212-4b08-9ff2-d44175f46a59.md) · *markets* (lex, technology)
+- [UK ordered to apologise to academic over alleged torture in UAE](d5df16a8-374d-4661-89d1-a9e2e29b4b44.md) · *ft*
 - [The Winding Stair — Jesse Norman holds up a mirror to political chicanery](31e3ce42-d74c-4275-9a63-4d423b75675c.md) · *ft*
 - [Citi investment bank head Paco Ybarra to leave after 36 years at lender](9a14feb8-a611-42b7-bbaf-31aaa09d202f.md) · *ft*
 - [The Indian Queen at the Salzburg Festival review — too much control](ffad2046-d92f-42f1-8b93-b2c5b4381bfb.md) · *ft*
@@ -125,6 +131,7 @@
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](86e75982-9cec-4626-8c7d-49d8f8c237c7.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](89dfdaa6-eea4-49bb-ae1d-fcfda2dd5cbd.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](8d1a0dfb-4402-423e-8e92-67a91682fdad.md) · *ft*
+- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](8d52bcc3-a671-4e7c-beb5-a18bf753f2f2.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](90bb433d-b743-43bf-acc6-d1d5e8075eee.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](95afc3aa-78ee-4991-bbb2-471a145741c0.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](96a09972-0688-4ca7-93c4-459eb42d1f72.md) · *ft*

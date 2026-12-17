@@ -1,6 +1,6 @@
 # 2023-07-23
 
-76 articles · [July 2023](../README.md)
+79 articles · [July 2023](../README.md)
 
 - [Modi crackdown leaves top Indian think-tank struggling](ee2b8b03-315b-4074-acac-173b8c2e7124.md) · *ft*
 - [Central banks must not be blind to the threats posed by CBDCs](53b48346-1802-4164-bbdc-ccdc034fa9ec.md) · *markets*
@@ -47,12 +47,15 @@
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](033a8a54-49c2-4ec3-be9d-841ed4a22c2a.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](0fee54c4-c045-483f-93d1-6c7e740a3ace.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](138ddeed-cc74-495d-80a0-f26fdefa9a03.md) · *ft*
+- [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](1e9addfe-3f52-40d9-b1c0-84ab7300fc32.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](2d69e42d-3017-4aec-8adc-fbdc61256d4a.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](47830499-3975-4de4-986b-586781fd3772.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](4e9679e9-2c3a-4e7c-b9b9-c274c21bb319.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](55d02087-2f68-4848-a8b5-4d71087b499e.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](5e29b322-877b-42c8-bc54-ed3d0f93925c.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](65bfd549-95d1-475c-aa3e-11a2ebf7231c.md) · *ft*
+- [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](6933b28b-1a7a-4e84-b644-6a18ba0dd40d.md) · *ft*
+- [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](719f0663-728b-422a-8f46-7f1e26ffbd8d.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](75c20f19-3edf-495d-9f82-9f6bead43ccb.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](7897044c-97d8-4837-a96b-8dce0e7daeae.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](7c37e7ca-3338-4ad3-ab2d-cdb209790bf6.md) · *ft*

@@ -1,5 +1,56 @@
 # 2023-09-29
 
-1 articles · [September 2023](../README.md)
+52 articles · [September 2023](../README.md)
 
+- [FTAV’s Friday chart quiz](a4a7c15d-fc92-408f-b507-7ac8f493890e.md) · *alphaville* (markets)
+- [Author Andrew Lipstein on ‘The Vegan’ and morality](abf8282a-124a-46d2-a579-38c11505b4f3.md) · *ft*
+- [PAD celebrates 15 years of opening London’s eyes to design](ee17a335-d73b-454a-8cf3-9bf4922b2463.md) · *ft*
+- [The Long Shadow review — ITV drama revisits the treatment of Peter Sutcliffe’s victims](4c95ac9f-13e2-457a-8810-91df90806501.md) · *ft*
+- [The most lustworthy autumn coats](7397006d-7370-44f9-8210-3de2dcc92073.md) · *ft*
+- [Should I invest in UK student property?](4b9ee387-9c6b-4a91-96ec-eac95568199b.md) · *ft*
+- [Tech IPOs lose their shimmer](907ffbc3-de6b-41c4-9380-66ee142d90d7.md) · *ft*
+- [Sometimes, a random solution is best](61f67834-c228-44bb-b1e9-9a60d6b57d27.md) · *ft*
+- [Jorja Smith finds a way forward with Falling or Flying — album review](ee6ddbfe-b227-468b-94dd-6d460e8fd489.md) · *ft*
+- [What happened to the savings squirrelled away during the pandemic?](d635d247-bdd4-4036-a2eb-f9907b764adb.md) · *ft*
+- [A new museum in Finland marries green design and gilt-framed paintings](21dbe62b-9d60-436a-a085-cfda3b645e20.md) · *ft*
+- [EY sets up six-way race to lead firm after break-up failure](1b637c5b-dfec-484b-8e36-a6e1130a6d54.md) · *ft*
+- [UK pushes for greater access to AI’s inner workings to assess risks](4427689c-b98e-483e-bde3-2d82808a266f.md) · *technology*
+- [Kenneth Grange: ‘The government once had ideas about how to use design’](2afa4913-7dfc-47ba-87d8-b035ec351b8f.md) · *ft*
+- [Extremely Online — attention-deficit disorder](9b6ea377-64db-4c45-a062-5c9198288728.md) · *ft*
+- [My dad, the demigod](ebb595d4-20c3-448f-b937-2351b72ae459.md) · *ft*
+- [Liberal outsider to challenge anti-Ukraine politician in Slovak elections](69f67650-684e-4122-a32c-b4f915aeffe4.md) · *ft*
+- [How to control garden pests without using chemicals](283460c0-1d06-42ce-869a-49618efad2ae.md) · *ft*
+- [Why GIC ditched Vista](a3202b14-522b-4d03-9861-d380ddcc3dfb.md) · *markets*
+- [Top financial regulator seeks global clampdown on hedge fund borrowing](dbbfd328-3ec7-4941-9b6c-6e7298f265f6.md) · *markets*
+- [UK water company Severn Trent to raise £1bn to tackle pollution](2287562b-7154-42db-a014-7f1eeb737305.md) · *ft*
+- [UK economy makes stronger recovery from pandemic than previously estimated](9de96bf8-1ca2-4937-9ef7-44a44d44e0b9.md) · *ft*
+- [The robo chef is back – and this time it’s cooking](fa707da3-8861-4480-afcc-83500c4f9dbf.md) · *technology*
+- [Advisers urged to improve client communications](fc48089a-c916-4842-84d5-426623153736.md) · *ft*
+- [House museums #36: Alice Austen](8df743ce-98f6-45e2-8a60-eedb7a0eccf6.md) · *ft*
+- [Bismarck, Truss and why timing is everything in politics](210ad29d-5071-4132-a0ec-5af93647dc0f.md) · *ft*
+- [Peering at Eton’s £100mn bet](02dd949f-aa7a-46ac-847c-80654ea81269.md) · *alphaville*
+- [HSBC executive to leave after criticising UK’s stance on China](b4e24962-88f3-4f4f-8ba4-13c60e5d4af9.md) · *ft*
+- [Pendragon: what should investors make of the three-way M&A pile-up?](f78aed4d-8698-463d-a863-bfa96cef444b.md) · *ft*
+- [Tech entrepreneur Niklas Zennström: ‘Let’s break the Silicon Valley monopoly’](104bc361-050a-43be-bc67-e8cf72d79734.md) · *technology*
+- [The increasing absurdity of staying in Russia](7ec7731d-194a-4615-994a-b1dde6060122.md) · *ft*
+- [FT Weekend Magazine Crossword Number 659](8e72b4a4-6bea-490d-8592-e7f0e5ad30b5.md) · *ft*
+- [The price of shoplifting is getting dangerously high](63125c46-15e0-4d5c-bc51-50de8bbf1bf5.md) · *ft*
+- [US senator Dianne Feinstein dies, aged 90](9d1e6a21-d7eb-4959-b3c1-c15aed431713.md) · *ft*
+- [Five stars for PJ Harvey, tackling the big themes at London’s Roundhouse — review](517414a3-ce0a-43ae-88aa-3fc84374fd08.md) · *ft*
+- [Bank of England warns lenders over loan loss estimates](e2176d74-dd00-4eaa-900e-2b14a6966340.md) · *ft*
+- [Suicide bombers kill more than 50 people in Pakistan attacks](d16e58b1-6322-4da3-9a14-33715041331b.md) · *ft*
+- [McLaren held talks with carmakers including BMW and Hyundai over widening model range](9768fb78-8b75-4a58-a736-d179587c3f36.md) · *ft*
 - [The Lex Newsletter: other people’s capital is the best kind](cc0df60f-10ae-4f9b-b709-139251c44c7c.md) · *lex*
+- [US Supreme Court to hear cases over free speech and social media](deb7d676-3f32-40ed-8f45-73a6b4972e9c.md) · *technology*
+- [What do Sunak’s Conservatives stand for now?](3dd924e5-4832-40d9-87b8-6b00203ba20e.md) · *ft*
+- [Investors welcome more signs of inflation easing in US and eurozone](3499aa6a-573e-4d26-85e6-d66e56b48033.md) · *ft*
+- [What Lina Khan’s antitrust case could mean for Amazon](70985afa-65e0-45fa-9c7c-ab898eeac55e.md) · *technology*
+- [Jane Fraser: the woman trying to turn Citi around](c0e8e8b3-0b06-4351-85c6-1a46fcd404a0.md) · *ft*
+- [US picket lines put shareholders in the spotlight over pay](178ce9a3-33df-44cf-8edb-8ed1772285d5.md) · *markets* (equities)
+- [Correction: Number of homes sold in Oxford](ee8f7cdd-fa4a-4657-bbfe-8ca3d92e0ba6.md) · *ft*
+- [Letter: Fossil fuel obsolescence must be properly planned](b2e2ee90-a1c6-4cc2-95ba-4fdef8f0a93a.md) · *ft*
+- [Letter: How economic history shapes today’s infrastructure decisions](1cf46d59-7f78-4f11-ba93-5badeead5bbd.md) · *ft*
+- [Looney accused of promoting BP women with whom he had undisclosed relationships](be8fbc03-2c13-4435-8f48-7695af0f1ed3.md) · *ft*
+- [Regulators turn up heat on shadow banks after market blow-ups](bcaaa173-9538-4e26-a657-223ee0bf1c0e.md) · *markets*
+- [UK health secretary accuses striking medics of withholding cancer treatment](e0f3f647-ed31-41f4-90f9-760540f6f954.md) · *ft*
+- [China hopes Golden Week holiday will deliver economic boost](9216eb99-1dce-4397-9564-0bfccfe950ef.md) · *ft*

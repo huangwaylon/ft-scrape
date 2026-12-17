@@ -1,6 +1,6 @@
 # 2023-08-18
 
-113 articles · [August 2023](../README.md)
+120 articles · [August 2023](../README.md)
 
 - [England to face Spain in Women's World Cup final](f4734d8c-b35b-4c64-b12e-a8344435d99a.md) · *ft*
 - [Bitcoin shaken out of lull by SpaceX sale worries](062aab9a-c31d-4e87-b032-a0cdde0810d6.md) · *markets*
@@ -25,9 +25,11 @@
 - [Tourism at inflationary hotspots tests ECB](e64a1946-fc3a-4065-b01c-d57db32a7535.md) · *ft*
 - [Is a degree worth it?](490b8aa2-99c2-497f-ab75-1f8c74215803.md) · *ft*
 - [China’s quest for self-reliance risks choking innovation](db006725-421a-464d-870e-3e8e48b8814f.md) · *ft*
+- [FT Globetrotter’s guide to the FTWeekend Festival](e7d6e576-17e5-4e43-9909-0c5a86becfd4.md) · *ft*
 - [ETF investors set to pay for helping reduce meme stock risk](85d87a52-585a-4935-a6e0-4aff7dabe0c9.md) · *markets*
 - [Grab your popcorn: the Sculptor hedge fund saga continues](cdf78405-f73f-4c79-8d3e-efc423d0358d.md) · *ft*
 - [Bid for US Steel promises national security through consolidation](19ef2f73-8898-4999-a1f9-8c761f5ecaba.md) · *markets*
+- [Five new ways to support Ukraine](cfab0b7f-f891-4e19-ba95-c3876ece6c70.md) · *ft*
 - [Introducing: The Russian Banker](9c487809-2ab4-49fd-907f-f2277965a412.md) · *technology*
 - [Japan’s core inflation slows as energy prices fall](29b9fd69-87c7-4797-9170-614603f55faa.md) · *ft*
 - [How pasta became political in Italy](e668042e-1e58-45cc-8793-8f273a037390.md) · *ft*
@@ -52,6 +54,7 @@
 - [Ukraine seeks to restore Black Sea shipping despite Russian threats](7e80efa9-a35d-456f-a0bb-0614ae018014.md) · *markets*
 - [A laboratory of solar energy gives Lyon its moment in the sun](ed48f2e0-6d75-4bf7-977a-3a75ac719453.md) · *ft*
 - [Spiralling rents add to Barcelona’s housing struggle](d82f2c93-ab1b-46c7-b25f-ba768b813267.md) · *ft*
+- [The heritage heroes trying to save traditional crafts](093d89c0-874f-4b78-b909-8e85542bd52e.md) · *ft*
 - [Belgium’s drug trafficking ‘even bigger’ problem than terrorism](542cba73-1d84-4da6-a61a-0863b01f533f.md) · *ft*
 - [Indian academics threaten walkout in free speech row](96a0cf38-bb91-4ce3-80cc-8f5ff20f9acc.md) · *ft*
 - [A private credit primer](6efabac5-5007-402b-9eee-82b897e471d2.md) · *alphaville* (markets)
@@ -80,6 +83,7 @@
 - [Ukrainian tax official allegedly targeted in attempted violent attack](79371778-3f84-4296-991d-0e6627fdd11b.md) · *ft*
 - [WeWork announces 1-for-40 reverse stock split to retain New York listing](43d6f81b-05f5-41c1-b21e-d25d88a4110f.md) · *ft*
 - [Geography class: The sudden warming of the oceans](ada4da5d-6d0d-46a2-a333-4171d3e4f80f.md) · *ft*
+- [Geography class: Severe drought in Panama hits global shipping industry](ba002f6b-283c-456a-ba13-1947800f152f.md) · *ft*
 - [UK banks: politicised lenders will shoulder duty to limit cash dashes](d5178803-afd6-4013-9d73-651885542e85.md) · *lex*
 - [Camp David pact eases Japan-South Korea tensions](1e1652d5-452c-48fc-b726-1251b707c8e6.md) · *ft*
 - [Here come the driverless taxis](84ef1d6c-f731-4c78-a056-5bf368beac2b.md) · *technology*
@@ -90,11 +94,14 @@
 - [Javier Milei, Argentina’s presidential hopeful biting at the establishment’s heels](4774b4f9-afb4-46c8-9878-1c8dde70ee74.md) · *ft*
 - [When the arts world goes green](ef5dcba8-1d26-4269-91fe-79973a597cc4.md) · *ft-view*
 - [Trump’s indictments and the perils of ‘dual sovereignty’](83b54eb6-1b30-4ede-adf8-e59f32f6e2d0.md) · *ft*
+- [Rising rates and “capital deprivation”](fa5fece5-7d9c-4f1d-8f01-51982f34c692.md) · *alphaville* (markets)
+- [Directors’ Deals: On the Beach founder buys in](bf33ef68-8a0f-4816-92af-70c76ec6d6d9.md) · *markets* (equities)
 - [One year on from Biden’s Inflation Reduction Act](edc8f101-b16a-455b-a67f-4fa593d0ec39.md) · *ft*
 - [Angela Rayner defends Labour party’s stance on workers’ rights](1b4d4493-d62c-4556-aa4f-f2b295aec979.md) · *ft*
 - [What can the UK do about its inflation problem?](23d87d51-0a9a-485b-bce2-d0ba3b77210c.md) · *ft*
 - [Hoteliers take to high seas and railroads in hunt for ultra-luxury travellers](41531c9e-9e7d-44ae-8be1-d131dc74f17b.md) · *ft*
 - [Inquiry launched into murder of seven babies at English hospital](c0033fb5-b1f4-44aa-aca5-28096fce9eb6.md) · *ft*
+- [China moves to shore up investor confidence in the economy](064f6f15-c015-46c1-ba1e-f9eb10b3d096.md) · *markets* (equities)
 - [Gianni Infantino sparks World Cup backlash with comments on football equality](cee08c89-4cba-4763-a869-e9823fc118f0.md) · *ft*
 - [The AI wave will only benefit smart stockpickers](7283d1b0-80b1-4fe7-b077-df28c5ca035e.md) · *markets* (equities, technology)
 - [Political violence in Ecuador damages socialists’ chances of regaining power](4761f282-92bb-4ea0-a114-689a57e19296.md) · *ft*

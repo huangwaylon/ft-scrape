@@ -1,14 +1,18 @@
 # 2023-09-19
 
-58 articles · [September 2023](../README.md)
+102 articles · [September 2023](../README.md)
 
 - [Bonus Interview: Robyn Grew, Man Group CEO](7520ed09-ebd6-46b2-8bc1-1ffda237b2f2.md) · *ft*
+- [Can Keir Starmer reset Britain’s Brexit deal?](e7c1699d-f060-470a-9944-ed6f736bcf11.md) · *ft*
 - [FT Weekend Festival live: What next for UK property prices?](f2144905-03db-4146-b028-8859848eab9d.md) · *ft*
 - [Alone on the high seas — two books on the allure of solitary sailing](769f779c-0bef-4535-9ad1-64eaf7cbdd11.md) · *ft*
 - [Jodie Ounsley, Gladiator: ‘When I say I’m deaf, people panic…’](617d47b5-606a-427e-94fd-d518eaf94e0c.md) · *ft*
 - [UK homelessness on the rise as rents soar](61fe370e-06ed-4b65-a87a-c9d6ee098db5.md) · *ft*
+- [The newfound influence of the UK’s competition watchdog](e1b8ae61-0efe-42ea-89ee-368f224a6b55.md) · *ft*
 - [My ideal day in Milan: Gildo Zegna](a1b5875a-bd9b-4a02-b647-85dc9924e3e8.md) · *ft*
 - [Iran nuclear crisis lingers for White House despite prisoner swap](b469749f-b0b3-47a8-b0ca-d0658aa76732.md) · *ft*
+- [What Bradley Cooper’s fake nose can teach us](feef4985-ebcf-459f-872e-2f98bacde3ac.md) · *ft*
+- [German carmakers in the line of fire of possible EU-China trade war](ff23ec8f-56b1-47a5-a004-8c8d8c2dfaa7.md) · *ft*
 - [Private equity’s new financial engineering play](a147013b-458f-4e96-bf2d-79813ecc3b4f.md) · *markets*
 - [Why don’t people leave bad jobs?](1b72e3e8-68b7-4d24-acd2-01d384342475.md) · *ft*
 - [US Federal Reserve set to hold interest rates but leave tightening in play](31f4f13c-a31f-4e09-9e7b-cf1a20b16c6a.md) · *ft*
@@ -17,46 +21,86 @@
 - [Fund industry braced for SEC crackdown on deceptive product labels](0fe99f50-5a76-46e6-be59-e6d9ee0e3ce2.md) · *markets*
 - [Can AI help us speak to animals? Part two](3545c2e4-2645-48f7-b221-68c95ebaba2a.md) · *technology*
 - [AI: the answer to everyday finances?](59b1a3cf-aee0-42b0-85fb-1a00a9162696.md) · *markets* (technology)
+- [Can Singapore remain Asia’s ‘safe haven’?](f12e3930-b2d4-414e-ab4f-054a4e5f0b87.md) · *ft*
+- [How France and Germany think the EU can adapt to new members](09ebc286-51f2-48de-9b01-80a7f9f46848.md) · *ft*
+- [FT Weekend Festival live: What next for UK property prices?](d39bec6f-4f8a-45c2-b6a9-28fac110d022.md) · *ft*
 - [A deep-ish dive into Pokémonomics](740778a8-6147-495c-9549-028ee2646646.md) · *alphaville*
 - [The arc of history, and markets](7a8b980d-eb01-401e-bb0b-2d3464b4084a.md) · *unhedged*
 - [B&Q owner Kingfisher cuts profit forecast](bb7b2033-d44b-42c4-ac45-b2ec9c670b10.md) · *ft*
 - [Treasury yields hit 16-year high ahead of Fed meeting](97e71294-7db0-4681-925b-e3d54a27db30.md) · *markets* (equities)
 - [ZIRP: good, actually!](77b98af7-4089-4d1e-9eb1-e42053813aa2.md) · *alphaville*
+- [EU-China fight further muddies Brussels ‘Green Deal’ agenda](7f3658a7-30c2-4857-a0c7-00c3d641978c.md) · *ft*
+- [BP appoints Kate Thomson as interim CFO](71104898-4c41-44ac-bd52-51af28f424e5.md) · *markets*
+- [Western policy towards Iran lacks both goals and goalposts](6a0d8dad-e8a4-4124-bca2-69060195f8d7.md) · *ft*
 - [Art for the Millions at Metropolitan Museum review — 1930s America through the eyes of its artists](da77d2f5-77fd-4ede-aeaf-80d775355bf9.md) · *ft*
 - [FCA chief: Many questions remain around ‘debanking’](89610303-d115-42d5-b0d2-64dd98e5c4d7.md) · *ft*
 - [Mitt Romney, Rory Stewart and the tragedy of politics](511ea709-a921-4ec2-9a36-34fa1b0216e9.md) · *ft*
 - [Canada’s claims over killing rile India and put Sikh separatism in spotlight](9e8fd604-88fb-42ca-80cc-7e3b3aadd560.md) · *ft*
 - [Russell Brand blocked from making money on YouTube following sexual allegations](921c9f3f-e966-499e-8041-51ca67519d3c.md) · *ft*
+- [The EU has a rogue state problem](0319bf9e-0feb-44a4-8724-1471b80f91ae.md) · *ft*
 - [Laura Kuenssberg: State of Chaos review — seven years of Conservative rule under the spotlight](91a26bc9-13de-49cb-bf66-bf239a0272df.md) · *ft*
 - [Hargreaves Lansdown profits surge as investors cash in on rising rates](e6a9745e-d920-4f30-9895-632718257bec.md) · *ft*
 - [Ukrainian grain ship leaves Odesa despite Russian blockade](e32cc04e-85a7-42a8-aae0-ab7451bdea35.md) · *markets*
 - [NY climate week: Yellen warns of ‘significant economic costs’ of climate change](91bf10ce-3aa1-4965-b31c-68fc022530d7.md) · *ft*
 - [We shouldn’t call ‘peak China’ just yet](8a7fb1d5-bb3a-48b7-aa72-1c522fd21063.md) · *martin-wolf*
+- [Oil price exceeds $95 a barrel on fears of supply shortfall](c2482121-6b89-462f-9b2e-3cdbb0498d32.md) · *markets*
 - [Italy turns to Kyrgyz shepherds to revive Sardinian farming](5acaf36f-f62f-40ca-ad80-e7520ed32751.md) · *ft*
 - [Copper producer Aurubis sets out €185mn hit from suspected fraud](cf2ea8a1-a126-42ba-90d2-6205c5e07112.md) · *markets*
+- [FTX sues Sam Bankman-Fried’s parents over ‘misappropriated funds’](aaddc921-f2d4-43c7-8f1f-9330ea0da89b.md) · *markets*
 - [British Land: surprising resilience of retail parks offers bright spot](a0da042c-29cf-4952-b101-dd9c13b1add2.md) · *lex*
 - [Teenagers to benefit from workplace pension age changes](8f55e0e6-3649-4f43-8560-931ef64eae7b.md) · *ft*
+- [EU companies warn China on EV overcapacity](4e1b2cdb-3a67-4567-be9b-062e6af69ee9.md) · *ft*
+- [Azerbaijan launches ‘anti-terrorist’ operation in Nagorno-Karabakh](62d7923b-e68d-41ff-9ad6-428562389510.md) · *ft*
 - [UK public inquiry calls for maximum 28 days for immigration detention](a0ce588f-9dff-47f7-aefe-729acefa16e3.md) · *ft*
+- [Joe Biden urges world leaders to stop Ukraine from being ‘carved up’](8716f444-a7e9-4394-9c5c-b15fda5dcfd1.md) · *ft*
 - [AI is a turbo-charger for the $1.4tn side hustle economy, apparently](2c332446-d366-4405-89a2-f79fea0c2b03.md) · *alphaville* (technology)
+- [US says Ukraine needs urgent air defence support](de0bca25-194a-4fd1-a8d1-398a40230777.md) · *ft*
 - [EU snubs Spain on adding more official languages](584a99e8-13d5-4665-9480-3565b4c400b7.md) · *ft*
+- [Instacart shares close up 12% after public market debut](88d2839a-b4cb-47cd-80ab-5746f96f670a.md) · *markets* (technology)
 - [Trafigura trims senior team in biggest reshuffle since 2015](5cd84723-df71-461b-9444-b33e0873e10a.md) · *markets*
 - [Libya’s flood disaster was partly man-made](5fd5abd3-161a-4947-8ade-c1ede7143be8.md) · *ft-view*
+- [Employers call for changes to UK pension lifeboat levy](52b50b84-ff76-4dd2-965f-6fb820b9258c.md) · *ft*
+- [CBI delays annual meeting as it races to secure £3mn funding](fdda2c7b-03ca-459e-99ba-a08db74782e1.md) · *ft*
+- [Starmer seeks stronger Anglo-French relations in talks with Macron](74885c6b-c575-4c04-8ca4-f60236311303.md) · *ft*
 - [Italy’s push to reform its capital markets hits a hitch](ee88ade7-e9d5-4a28-adeb-5b0271c294a3.md) · *ft*
+- [Rishi Sunak prepares to water down UK green measures](a566298b-c78b-4751-9c6b-68780fcd4d0b.md) · *ft*
+- [Basis trade freakout (low key)](ad4af6c2-73ab-4969-be35-0517e46d09df.md) · *markets*
+- [Meloni government retreats on plan to cap some internal air fares](bc40331c-e8d8-49b3-96f6-6a4bd48570ef.md) · *ft*
 - [Le Pen’s RN party pays back €6mn Russian loan](572af411-abd9-49ab-8cf9-f9fba4d54380.md) · *ft*
+- [FirstFT: Republican candidates in race for Texas oil money](a4a6b6f9-4e4f-4224-a696-2149361e5653.md) · *martin-wolf*
 - [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](05f52ee4-312d-49dd-94d1-e603788ff93b.md) · *ft*
+- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](278732a7-13bd-4a85-a30b-270d26978db7.md) · *ft*
 - [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](4542b463-5daa-47f7-9203-2f819ab7c171.md) · *ft*
 - [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](4fa40d2b-987c-491d-a093-9a711afec59d.md) · *ft*
 - [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](5a09fd4e-be1f-4c86-b9b5-232d809a107a.md) · *ft*
 - [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](5a9a0663-08b5-40a5-a8b2-a0b8f7fc4ce1.md) · *ft*
+- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](70c0712a-5fac-4f75-bfab-a76184847f98.md) · *ft*
+- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](78b8e1fc-36f8-469e-9f21-02a9bec3eb32.md) · *ft*
 - [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](793b204b-0eb3-4264-8386-3b29014dd585.md) · *ft*
+- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](7bcfcdfb-6e09-4022-af8b-20ba5f0b830c.md) · *ft*
+- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](7ffb7589-eeb1-4c9a-aca6-c74fb48eaa28.md) · *ft*
+- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](9d2b8610-f731-49d1-9b8c-9b5895a95b2d.md) · *ft*
 - [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](a8a2513e-588d-4a43-9d03-e76544641d17.md) · *ft*
+- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](ac54ab11-af9a-4412-9602-7c6dc297dec6.md) · *ft*
 - [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](b4e12e24-2b4d-4657-bc34-4dfc83063872.md) · *ft*
+- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](ba9e3628-ff84-4fc7-aec9-793b2d81d785.md) · *ft*
+- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](c087d591-1016-4ddd-9643-fd37134ae0f1.md) · *ft*
+- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](d49631e0-85c9-44bc-aab8-e5b4b8dd9c97.md) · *ft*
+- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](d4b0c9a1-3d75-4279-8d7b-3cd8418d3a4f.md) · *ft*
+- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](d626c257-731d-4c65-a271-800e7e68176a.md) · *ft*
+- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](db36f9a8-06a4-408c-a516-7767143b04ae.md) · *ft*
+- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](ecb482cb-46d1-4e78-a36d-a4ab568c14e4.md) · *ft*
 - [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](f1a97e5d-cc47-4275-89b3-4919f360f2d1.md) · *ft*
 - [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](f47b9265-f64c-4f2c-9fd3-b0066ef35361.md) · *ft*
+- [News updates from September 20: Fed holds rates at 22-year high, UK inflation falls to 6.7%](f575bbd5-ca7d-41ff-9f73-4fcb34db87a9.md) · *ft*
 - [Clearer communication is a workplace superpower](752d9aea-33ca-4f56-9f5c-d933d7ad955d.md) · *ft*
+- [Clearer communication is a workplace superpower](a05d3480-5b10-4c95-ab6b-5bf569c80d3d.md) · *ft*
 - [Letter: New settlement rules leave FX desks with few options](4b86b8d1-d1f9-4956-a2ff-bd5976879cdc.md) · *ft*
 - [Letter: The Garrick’s women woes](fe57cb3d-a437-471f-9c73-e972ed23a897.md) · *ft*
+- [Letter: UK gives bulk of N Irish reconciliation cash, not EU](ce0ae208-bc58-458f-8744-bcaafc233789.md) · *ft*
 - [Is China exporting deflation to the rest of the world?](ce9e817e-8bf6-431a-ad06-2b8d6f870db7.md) · *ft*
 - [Correction: uranium exports](947159c5-7370-44ff-a400-12d0b2a1df96.md) · *ft*
+- [Justin Trudeau denies trying to provoke India with claims over Sikh leader’s death](63194638-c422-490a-9fce-9d3a69148b52.md) · *ft*
 - [Letter: Don’t overlook role of volunteers in global health](ac4b466a-f338-4d6c-93fc-e78300933fe0.md) · *ft*
 - [Letter: A simple device that could reform the Lords overnight](61a2d01d-8526-4ded-9c57-d87d42338afe.md) · *ft*
+- [Letter: Banning disposable vapes is just a quick fix](f2f89c06-360a-458d-ad6d-6d6a50e09c70.md) · *ft*

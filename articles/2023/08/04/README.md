@@ -1,10 +1,11 @@
 # 2023-08-04
 
-104 articles · [August 2023](../README.md)
+107 articles · [August 2023](../README.md)
 
 - [China crams for World Bank business survey](741542f0-080c-454d-a8a9-9af594acde28.md) · *ft*
 - [Letter: Graphene holds key to better carbon capture](6f6e808d-fe51-4038-8963-cd0497ca7f57.md) · *ft*
 - [Letter: Solar sites can support climate goals while protecting nature](18ca607c-2d8e-4f9e-b0a3-796c70a1ef56.md) · *ft*
+- [Russia requested munitions from North Korea, says US](0485f792-048b-441b-8d1e-6911cbc628f2.md) · *ft*
 - [Bank of England continues interest rate rise campaign](0ae5d05a-dcc6-4efc-b414-1200482e2779.md) · *ft*
 - [Saudi-hosted conference seeks to build support for Ukrainian peace plan](a25dba2a-35b2-4985-b521-386cb5fd1f83.md) · *ft*
 - [Global X files for ETF that combines bitcoin futures and T-bills](e2ab0609-dc28-49d9-9ac1-40de8add036c.md) · *markets*
@@ -100,8 +101,10 @@
 - [Letter: O’Connor’s death reminds us of clerical abuse issue](b8bc705e-23cf-4ee1-a49d-4f3234467599.md) · *ft*
 - [Letter: Even Barbie needs an effective brand strategy](f535ff5b-1512-4310-9f2c-22bebb5e1c0b.md) · *ft*
 - [Letter: New-builds can compete with retrofit homes in carbon stakes](3819070f-26f7-4381-9814-af97acc89ac6.md) · *ft*
+- [Correction: James Aitken](02d88b06-5789-4d1c-9bb5-cc04ce252c79.md) · *ft*
 - [Chelsea owners hold talks with Ares over raising funds](769dcf89-8702-4e1c-8c76-8b2668ff85d5.md) · *ft*
 - [How Burgundy explains life](bcc9aeb9-edba-4c99-acbc-aafa8b04115f.md) · *ft*
+- [Confessions of a Vinted addict](0187892c-646e-4080-9cb5-f0e549910888.md) · *ft*
 - [We’re all part of life’s great orchestra](67f3be04-89f1-4188-ab66-ba661fe616fb.md) · *ft*
 - [FT Crossword: Polymath number 1,242](29c4745f-df6d-4a3c-bd06-018feb7b75a5.md) · *ft*
 - [FT Crossword: Number 17,487](524c567d-2e31-4e3d-b5e2-ca94b027f151.md) · *ft*

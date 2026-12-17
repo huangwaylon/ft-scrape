@@ -1,6 +1,6 @@
 # 2023-08-02
 
-136 articles · [August 2023](../README.md)
+150 articles · [August 2023](../README.md)
 
 - [Elon Musk renames Twitter 'X'](e4fae240-7da3-4508-aff6-62791cbc9d14.md) · *ft*
 - [Donald Trump bets indictments will keep propelling his White House bid](72c93926-e72f-4e06-a19d-035cc7294191.md) · *ft*
@@ -14,6 +14,7 @@
 - [Trump indicted over attempt to overturn 2020 election](ff8206eb-ca7c-4f29-a3e5-5fcc1dacb292.md) · *ft*
 - [FT Edit presents: Disney struggles to revive the magic](450f51ab-d385-4bf1-b677-a5ecd73b4af4.md) · *ft*
 - [Postcard from Paris: the cinematic afterlife of a Métro ‘ghost station’](fc15d6df-37ad-46bf-b8ab-2a897b76f59e.md) · *ft*
+- [US-listed China ETF investors ignore pledge to boost the economy](9a5495bf-b841-4768-a55a-3f15ebf4c7dd.md) · *markets* (equities)
 - [Runaway inflation fuels blistering rally in Turkey’s stock market](0e5520e2-27ac-44d0-9414-0076b1b5e2d9.md) · *markets* (equities)
 - [Mostly Mozart festival review — a satisfying new fusion and a phenomenal young bassist](30619948-2823-4fe0-a4ef-4d19e660ceac.md) · *ft*
 - [Inside the race to lead EY after bungled break-up plan](f5466e1a-b82d-4e21-a8c6-dbefa3ad6c14.md) · *ft*
@@ -25,6 +26,7 @@
 - [Harsh reality — an Amy Hwang cartoon](6c9d3698-64f7-401c-90c1-c7b67eec5138.md) · *ft*
 - [Will the seller leave all the fixtures and fittings in my new house?](af3d8e85-4cbe-4661-a26c-14d958375818.md) · *ft*
 - [Iranian businesses under pressure to enforce hijab rules](32b0f075-a39b-4f9c-a05a-84b4b5d19f84.md) · *ft*
+- [Michael Klein: I just want you Spac for good](d4296a7f-a3bd-48a5-a70f-a9482901a180.md) · *ft*
 - [Air traffic controllers shortage dents airlines’ post-lockdown recovery](0147aa8d-dc5a-4df6-9f32-e4bef1277c69.md) · *ft*
 - [Ukraine war and green transition keep EU state aid near record level](f93122d3-b9ea-4328-bb8e-745e52e0bfac.md) · *ft*
 - [The Lost Future by Jan Zielonka — a world without borders](6783a41e-5e46-42ae-8ab5-6b28b3398459.md) · *ft*
@@ -37,7 +39,9 @@
 - [A fund shakeout may be UK PLC’s next problem](7c454c06-8078-4a92-85e2-3cbecf782bf8.md) · *alphaville* (markets, equities)
 - [Trump and American democracy’s time of trial](2cd01552-7ff0-43a8-bfdc-199847e3068c.md) · *ft*
 - [FTAV’s further reading](a28958ba-303e-4547-9694-ac33a99b7868.md) · *alphaville*
+- [S&P 500 marks sharpest daily decline since April](d8a02284-fedb-4146-af87-176650982358.md) · *markets* (equities)
 - [Russia launches drone strike on Odesa port and grain silos](25c8cf50-209d-4db4-af0a-b4b9f8f7d750.md) · *ft*
+- [Rishi Sunak’s suits don’t fit, but that’s precisely their point](9630e8d4-e8a9-42aa-937b-4bda7d3f75b9.md) · *ft*
 - [Taylor Wimpey signals tripling of buyers for mortgages longer than 36 years](e92e1c70-f1bf-4ba9-a570-263a84f93f15.md) · *ft*
 - [Latin America’s central banks declare victory in war on inflation](29371345-70a9-4885-8db4-2a9b2f097beb.md) · *ft*
 - [Panadol maker Haleon boosted by higher prices as it raises forecasts](3f11a9d5-3422-4d14-9c66-5df2e9338cf8.md) · *ft*
@@ -51,12 +55,14 @@
 - [Movie music in focus at the BBC Proms — review](f5ae7c91-25fa-45a3-80d2-ce04799100f7.md) · *ft*
 - [What a billionaire’s protest means for Sunak’s government](11c97a40-e8c9-456f-bbe3-1ea7a4ed6e42.md) · *markets* (gillian-tett)
 - [Superior play foils false-carding, canny opponent](1df08098-e775-4bc9-9229-a6623a12c928.md) · *ft*
+- [Airbus forms joint venture in bid to replace International Space Station](a663537b-57bf-4ee5-9aaa-2a38e57b9d54.md) · *ft*
 - [Arm/SoftBank: chip sector multiple would mean $32bn IPO valuation](0004a4ff-685b-481d-afa2-65efff65f3a2.md) · *lex* (technology)
 - [Two sides of George Orwell](2bac2002-b9bd-4185-8283-2545e36d78d1.md) · *ft*
 - [European IPOs fall to lowest level since 2009](abaa645e-04c0-44fb-b963-ad24ab46f70d.md) · *markets* (equities)
 - [Ferrari lifts profit outlook as buyers pay out to personalise their supercars](206f6801-b6bd-48d3-89df-8e23b3394572.md) · *ft*
 - [Singapore’s PM defends governance after scandals](bffa9e39-6c78-4e1a-87e6-c606fd62a21a.md) · *ft*
 - [Al Murray stars in The Crown Jewels, a comedy that lacks sparkle — review](2c65608a-447c-426a-af3f-97f422f0a7e9.md) · *ft*
+- [Donald Trump’s legal team calls push for speedy trial ‘absurd’](adb42587-21f9-4040-a6e7-6505a5552ec9.md) · *ft*
 - [Taylor Wimpey: rising rates have not cancelled out home-buyer demand](946cc73a-7dc5-42cb-aba2-8ccca32f91fc.md) · *lex*
 - [Hopin: crash landing for Europe’s highest-flying Covid unicorn](3b4481b4-d5ca-4abc-a1a6-878c133f52a5.md) · *alphaville* (technology)
 - [Brits keep washing machines in the kitchen. Americans don’t. Who’s right?](7eaf3c33-a7d4-44ce-b459-084b170c800a.md) · *gillian-tett*
@@ -68,11 +74,13 @@
 - [About that Treasury ‘tsunami’ . . .](7117feb2-879a-4997-9c4b-f0bcd93bfea9.md) · *alphaville* (markets)
 - [GAM makes last-ditch effort to win support for Liontrust rescue deal](24aba564-97a5-4541-9614-7543379e3d1f.md) · *markets*
 - [BAE Systems: forecasts rise alongside geopolitical tensions](31f7ef89-0d9c-4590-a306-fd8cdf92f78f.md) · *lex*
+- [US downgrade greeted with Washington outrage and bond investor calm](a1ef8c31-a1fb-4bb0-bf69-272db162a296.md) · *markets*
 - [Britain’s armed forces must adapt radically to meet future threats](6660b59e-bc2e-47c7-9d92-9aa603877366.md) · *technology*
 - [Russia hands out weapons to civilian defence forces near Ukraine border](e9dad8a5-5f43-4cd4-adce-e6e43cf70435.md) · *ft*
 - [Let the legal process play out against Donald Trump](02e8a8cf-7cc6-46bc-93f7-2052cd66e8a5.md) · *ft-view*
 - [Michael Klein: Spac sponsor backs English compounder](75e790dc-941e-4c62-8cc7-d021d84442a1.md) · *lex*
 - [Russian attacks increase pressure on global food prices](40a9ec17-68bb-43e0-99e2-811ec422cd65.md) · *ft*
+- [UK to establish resolution regime for insurance companies](e128f83e-0707-476b-a8f0-255f2a9bd881.md) · *markets*
 - [UK government to give private companies bigger role in health diagnostics](8a149387-cf94-4720-85d6-9d1cb69418ec.md) · *ft*
 - [Wizz Air investors approve chief executive’s bonus package extension plan](c29911e9-87a6-4dec-8bba-89ff75ac9a1f.md) · *ft*
 - [UK tax authorities pursue Uber in widening VAT dispute](f7aa6bcf-14b1-4427-b12a-6baf40f7c97f.md) · *technology*
@@ -124,17 +132,23 @@
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](a84f5635-b5cf-43a7-82e1-738f39cc227a.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](ac45b977-2105-4cc4-9829-b4cd5ebd466b.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](b3181e47-805c-49c4-8c97-ed347f85afb1.md) · *ft*
+- [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](b42558e0-7ff1-4754-a653-2d02c0700e7e.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](bd2c43be-d8bf-4f5b-bfb7-28e037c1e5b0.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](c8c3fc79-9f6b-4797-abab-dfac68d58172.md) · *ft*
+- [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](c8f8dc5e-6be5-4dfb-a807-0c46ba434a5d.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](d07bd2cd-a8a0-40a0-89cc-56a1de7454b9.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](d5679776-566e-4da6-96ce-4d4a3154a309.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](dbfefdd9-a6fc-4441-943f-380eb6b994d2.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](e63dc89d-1b3f-4984-924b-ecab00240c27.md) · *ft*
 - [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](eb3bbc05-8ff0-465f-a642-41c42597d1ec.md) · *ft*
+- [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](f465f376-53f8-4d47-9766-65910b76c1c0.md) · *ft*
+- [Live news updates from August 3: Apple services arm surpasses 1bn users, BoE raises interest rates by 25 bps](f8f3c4c4-163e-45b8-b6e5-9c834ec302bb.md) · *ft*
 - [FT Crossword: Number 17,485](85015cb2-f0b5-41f1-87a5-0bdce8935b57.md) · *ft*
 - [Letter: Pension fund fees must be reasonable and clear](2ab4b78f-87be-4227-a107-2a222fe03391.md) · *ft*
 - [Drone attacks, AI and Russian threat to energy among main risks to UK](0a3c2abe-78fa-4d47-a0a8-963aa68f9e68.md) · *technology*
 - [Smart-toilet market will be a measure of China’s economic resilience](deaca939-deb4-4498-83c2-26c5507cf574.md) · *ft*
+- [British viewers shun broadcast TV for digital services, Ofcom finds](a078ecc5-f095-4a58-8764-3801f5976751.md) · *technology*
 - [Letter: Bank account closures hurt in a cashless world](950983bc-30da-4cf9-bd6d-2b97767c1e37.md) · *ft*
 - [Letter: China may exploit gap for affordable electric cars](b554ed72-66be-4e74-9089-aa31be3506f4.md) · *ft*
+- [Letter: Climate policies should not target those least able to cope](f9955ef8-720a-41e2-9a37-742065516268.md) · *ft*
 - [US orders partial evacuation of embassy in Niger after coup](2ca516b0-027f-4feb-96da-ec3a9b8493eb.md) · *ft*

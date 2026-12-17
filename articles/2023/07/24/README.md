@@ -1,6 +1,6 @@
 # 2023-07-24
 
-146 articles · [July 2023](../README.md)
+154 articles · [July 2023](../README.md)
 
 - [How Deutsche Bank’s 13-year attempt to kill off an IT system finally worked](bb246f41-4e67-41c5-ae05-7bf1fae45f67.md) · *ft*
 - [Letter: Race to zero must be fair for other countries too](7a4dc8f3-c0ff-4bd7-a51a-1b3c19ce352c.md) · *martin-wolf*
@@ -25,14 +25,17 @@
 - [Mediobanca makes bet on London with start-up venture](2c3f1f1e-6525-4ac5-bdcd-8b023acc2f27.md) · *technology*
 - [A missed shot for women’s football](918e8a92-b4c5-457f-8e8d-08811cbd2b2f.md) · *ft*
 - [The UK and EU are discovering a post-divorce harmony on regulation](8ef7c2c6-7eaa-4e30-bf27-49995ec48829.md) · *ft*
+- [Generation Rent is at the sharp end of rate rises](69168e93-e3e1-40d5-b5d4-bfcaaac6d88c.md) · *ft*
 - [Thaddaeus Ropac interview — from baffled boy to global gallerist](442b3e9a-bc79-4a7e-838d-7e5b04a2e757.md) · *ft*
 - [US junk loan market hit with flurry of credit rating downgrades](53070419-cbfb-4f83-91b3-07f7460b5417.md) · *markets*
 - [The cost of living crisis is no reason to buy now, regulate later](fbd79070-9ce3-495b-b426-bc5a2be64d3e.md) · *markets*
 - [The Federal Reserve needs to stay put on rates](de63c1b2-a65f-479c-a916-2fee4c40fcd1.md) · *ft*
 - [How China’s military is slowly squeezing Taiwan](f7922fdb-01bf-4ffd-9c5c-79f15468aa71.md) · *ft*
+- [Designer Barbies, lost noses and Viking vessels: Copenhagen’s weird and wonderful museums](559ae1e8-5433-44fa-80a6-a90033d96222.md) · *ft*
 - [UK regulator drops market abuse probe into former NMC Health boss](e541481f-2604-4b28-8c34-e75cdf7b91b6.md) · *ft*
 - [NetEase’s ‘Eggy Party’ success leaves gaming rival Tencent scrambling for hits](335192d2-5d62-4cb4-aae7-fd31950393a1.md) · *technology*
 - [The rise of AI forces us to reinterpret our human intelligence](dbe9be14-b94e-484e-accb-c135f7527fa4.md) · *technology*
+- [Don’t forget to pack these gadgets...](28b18320-7599-4e4c-9f0d-e12c3ecd4e07.md) · *technology*
 - [Best new thrillers — a female serial killer and menace in mid-air](90ce7c26-2f70-4243-98f3-796d6e8d66e6.md) · *ft*
 - [Adidas scores a hit with first batch of unsold Yeezy shoes](e904ca26-441a-490e-aa3a-905579a7534b.md) · *ft*
 - [Regional CDU leader calls for Germany to restrict right to asylum](af6def2d-c876-45fa-938d-c4fbf9603263.md) · *ft*
@@ -57,6 +60,7 @@
 - [Eurozone economic downturn deepened in July, business survey indicates](69c32792-8759-409b-9ad7-f094b5a508ab.md) · *ft*
 - [Atelier Vime’s Provençal shop returns for a sublime seasonal outing](f1689036-132c-42fd-b658-0527c87e16ef.md) · *ft*
 - [Spain goes into political limbo](8956f780-1a47-4a09-9127-bbf6fa9203db.md) · *ft-view*
+- [Posco/EVs: leap in Korean battery stocks will end with metal fatigue](764f9321-f434-4476-8142-09bce6a34ae1.md) · *lex*
 - [The women who make the watch industry tick](ab17285c-a03b-4fd2-afba-b696c60c864d.md) · *ft*
 - [The green treasure chest buried in Ukraine](ad32d42e-d75e-4344-9e51-623616b2b0e3.md) · *markets* (gillian-tett)
 - [Vodafone revenues boosted by price rises as turnaround continues](66ab0212-409f-41ba-9350-1cb09e2cd158.md) · *ft*
@@ -76,6 +80,7 @@
 - [Memo to Sadiq Khan: here’s how to redesign Ulez](c476db8d-ab81-4936-855c-89033d60abc2.md) · *ft*
 - [Julius Baer/Credit Suisse: wealth manager is unclear fallout shelter](d12c8261-8184-49b3-8183-0de3e1cf4999.md) · *lex*
 - [Antony Blinken & Gina Raimondo: To shape the future of AI, we must act quickly](eea999db-3441-45e1-a567-19dfa958dc8f.md) · *technology*
+- [Semele at Glyndebourne — Handel’s showpiece arias land with style](694e9c55-b055-446a-aaaf-b24b72096edb.md) · *ft*
 - [SoftwareOne/Bain: board hostility remains bane of bidder’s life](476354ed-cf98-47db-bd8f-45d273338af5.md) · *lex* (technology)
 - [Paris l’Été festival — dance keeps the French capital alive](ea50120a-f35d-4468-9ba7-c041cda4e5a2.md) · *ft*
 - [Hedge fund Sculptor agrees $639mn takeover by Rithm Capital](3ba552e6-541a-4f18-9898-5062578f9736.md) · *ft*
@@ -109,9 +114,12 @@
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](5334820c-e7f2-41c4-8228-3580d0fac83f.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](5ef61c78-5948-4ed4-9740-2ef0b809d8ac.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](607015e9-e0b2-46bc-9511-770f950e7b69.md) · *ft*
+- [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](61d40f9a-565d-4635-b6d4-58cf8e6fd1e7.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](66d4b1d4-3b4e-4986-a8c9-50fbf3d983ee.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](69320d5c-1e06-4ab2-9bf6-5dc3d0341045.md) · *ft*
+- [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](6a71407e-05bb-4652-a00e-eb852180a40f.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](6ab3e39a-44f8-4e13-a3c9-80748001c094.md) · *ft*
+- [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](72e912b9-0196-4d77-8342-0035ed9e85ab.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](76e9c420-4f91-44fa-a419-155c1a9092d5.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](7d6bc7fd-107d-4de2-9338-781a1cc868c6.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](8bac8173-cdbf-400d-9e11-3da61f1ee6a3.md) · *ft*

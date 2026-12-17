@@ -1,6 +1,6 @@
 # 2023-08-09
 
-128 articles · [August 2023](../README.md)
+136 articles · [August 2023](../README.md)
 
 - [Tories blame ‘lefty lawyers’ for immigration policy failure](942d1d5d-bc6a-4065-8266-29f326d1c39b.md) · *ft*
 - [TED talks cross free speech ‘red line’ in Xi Jinping’s China](054e6f1e-1399-4a9b-a3a7-8bb36f614b97.md) · *ft*
@@ -10,6 +10,7 @@
 - [Letter: Harvesting capital gains tax isn’t always a win-win for HMRC](bf813502-a1e7-4ef6-a120-22899f43a60d.md) · *ft*
 - [I want to leave medicine but still use my knowledge — where do I start?](9da3d2f8-9e67-4143-9cb1-6d47bd4d825a.md) · *ft*
 - [UK government resists moves for tighter corporate transparency](83d3739c-cb56-406a-be42-3ecf1cb9e1f5.md) · *ft*
+- [FT Edit presents: Global sperm counts are falling. This scientist believes she knows why](31b6a619-5ae6-4baf-8b7e-eb4f130b18f7.md) · *ft*
 - [The weight-loss drug craze](78bca8f8-8922-49c3-8359-48fc9a91a437.md) · *ft*
 - [Lure of sovereign wealth fuels hedge fund rush to Dubai](80d1538c-3ac9-48c7-bf2c-b54635d32c5c.md) · *markets*
 - [Orange juice futures hit record high after storms ravage Florida crop](ab06eadb-1de6-45e8-89c7-50531614d9a8.md) · *markets*
@@ -61,7 +62,9 @@
 - [Giorgia Meloni’s first brush with markets undermines Italy’s credibility](42cde78c-3f0d-42a7-9940-57d339f7f6ea.md) · *ft*
 - [Forty-one migrants die in shipwreck off Italian coast](586f0b56-21d6-4b74-8e84-8342bc61fe9a.md) · *ft*
 - [Sony: PlayStation console can defend group from dismal year](66171faa-39ad-408e-91d8-f96d178af46e.md) · *lex* (technology)
+- [Vestas warns over lack of approvals for new wind farms](37027dc5-75e6-4293-ad71-0a207c372093.md) · *ft*
 - [German energy subsidy savings spark battle over how to use cash](9432e1e9-8b19-465f-ab53-cbbe08b2b19a.md) · *ft*
+- [Amazon nations fail to agree deforestation target](3aa1b948-528a-4a32-b459-208ff88a3d52.md) · *ft*
 - [Germany should stop lecturing France on nuclear power, says Eon boss](58c6b1de-c2d4-4fa3-a8dd-ac837e5cb771.md) · *ft*
 - [Macbeth at Shakespeare’s Globe, review — steeped in grief and violence](6698d680-f672-423f-8429-af059005b5b7.md) · *ft*
 - [Boaz Weinstein’s $1.3bn flagship fund stung by stock rally](12fd4386-8f91-4ac2-b578-a5acad591382.md) · *markets* (equities)
@@ -77,6 +80,7 @@
 - [Tui: blistering hot travel demand may soon shift to cooler climes](ed4438f5-bf60-4b57-8110-7ac9c5df3a50.md) · *lex*
 - [Disappointing Chinese data fuels talk of economic stimulus](4f00615d-986b-4bf1-a9cc-a389637a5016.md) · *ft*
 - [Lyft: fare cuts bring little cheer for Uber peer](7d338ce5-f6dc-47ec-aaed-355d379a8e05.md) · *lex* (technology)
+- [Employee share ownership is a perk worth expanding](0b4a2794-e902-477f-b502-bfa69b700c6a.md) · *markets* (equities, ft-view)
 - [ITV staff tell MPs of ‘toxic working cultures’ at broadcaster](ce867f5e-1016-473f-987b-16ae0b6cc234.md) · *ft*
 - [Elon Musk’s X fined after fighting US warrant for release of Donald Trump’s Twitter records](9823dd8c-0eae-41d9-83ab-f145817104cd.md) · *technology*
 - [UN chief wants greater role in setting global tax agenda](5aae5e12-f3c1-474a-a525-ad070b209252.md) · *ft*
@@ -113,10 +117,14 @@
 - [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](a2585297-5a67-48b4-b02d-3f8e23a3a679.md) · *ft*
 - [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](b2f3e8ed-2b81-458a-9586-f9eb510057a6.md) · *ft*
 - [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](b634f16b-bb7d-4989-84db-fb62af13f537.md) · *ft*
+- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](bf3f5c12-d426-4771-8538-94e534af4a59.md) · *ft*
+- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](cc44469b-8bf5-4658-ae66-cc7216c1efbe.md) · *ft*
 - [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](d1cd77e4-6a5a-42ca-84ea-8e67556a9b9a.md) · *ft*
 - [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](d2991927-77dc-4346-b22d-1cbcd3441f37.md) · *ft*
 - [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](d86bde29-847f-4ea8-affd-b8c51a2c0283.md) · *ft*
+- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](e729884a-8ecb-4a48-9234-ba0e107532b0.md) · *ft*
 - [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](e7812489-e8c5-4169-aa89-03de1cb443e1.md) · *ft*
+- [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](ede68b1b-c242-4054-b65d-770c7a8a3e9b.md) · *ft*
 - [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](eec612b6-dfbc-4eb8-a27c-5fedb3facd6c.md) · *ft*
 - [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](ef7df7ea-3198-48b3-85be-c02834ccbaae.md) · *ft*
 - [Live news updates from August 10: Kate Spade and Jimmy Choo parents merge, US inflation edges up](eff38a38-e2f8-4314-84b4-7dd767ad6714.md) · *ft*

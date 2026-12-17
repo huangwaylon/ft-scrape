@@ -1,5 +1,50 @@
 # 2023-10-02
 
-1 articles · [October 2023](../README.md)
+46 articles · [October 2023](../README.md)
 
+- [Letter: Tucker Carlson didn’t ‘leave Fox’ — he was fired](70c9d470-4e36-448c-a65b-e71af7cf8772.md) · *ft*
+- [Construction industry bears brunt of cooling UK labour market](8dbcd251-8c6e-46ea-843b-460e6683ec8a.md) · *ft*
+- [Ukraine infections show rising threat from antibiotic resistance](40e2ee1d-e227-4ab3-936f-ce8b6ab55ac7.md) · *ft*
+- [Ask a Stylist: what’s a smart-casual look for walking the dog?](b56501ce-766f-4f17-973e-1e739775239f.md) · *ft*
+- [FTAV’s further reading](772c4595-d77c-4611-a685-4324ce0455ea.md) · *alphaville*
+- [China’s CSI 2000 ETFs fail to make expected splash with investors](33b85f33-7723-4fcb-8e7a-b9d343aee083.md) · *markets* (equities)
+- [Dear London, my negativity is not the problem](52218784-0fbe-4255-b184-d033b05361cd.md) · *markets* (equities)
+- [How will Ireland put its newfound wealth to work?](0af7eb4b-9c87-463c-ad02-02ec6d708c9e.md) · *ft*
+- [Squash champs and spooks — the pick of new audio books](79488907-c47d-4a34-818f-08a8c1b3b8c0.md) · *ft*
+- [Partygate, Channel 4 review — Covid-era docudrama pulls no punches](8169ccb3-6212-4d1a-a9d7-3fc4fe8f0ea8.md) · *ft*
+- [Labour conference will be so full of execs it will look like Davos, only in Liverpool](5e8da13a-b320-4141-ac64-b08e26971a90.md) · *ft*
+- [European telecom groups ask Brussels to make Big Tech pay more for networks](0ba810a2-d871-4e57-ace9-0faa745f59c6.md) · *technology*
+- [McCarthy avoids US government shutdown](8e0aa015-c3db-468d-a770-0fe5d2b7d52a.md) · *ft*
+- [Jeremy Hunt’s risky ‘carrot and stick’ policies could help revive Tory fortunes](4f7f5965-6a12-48c0-84c9-b536ed7c55d6.md) · *ft*
+- [Hallucinating machines](685cc31b-b6ae-4ea3-a77e-f7b31b98d833.md) · *alphaville* (markets, technology)
+- [Renewable energy stocks hit hard by higher interest rates](07443afb-b935-492d-8711-8c47e4353c59.md) · *markets* (equities)
+- [Jon Kung, the self-taught chef who went viral](7df478ad-cc88-45b2-9f10-2c641d2b9752.md) · *ft*
+- [Hip hops: an introduction to Vancouver’s groundbreaking craft beer scene](6193b4ae-52cf-4737-b284-5e35b73243e5.md) · *ft*
+- [Deutsche Bank gets regulatory monitor after surge in Postbank complaints](20e45f21-d769-4587-b53c-8321f1e2b92c.md) · *markets*
+- [Scientists whose work led to Covid mRNA vaccines win Nobel Prize](b24ec5f1-096f-420f-8a3b-c1bf64291e77.md) · *ft*
+- [Chess: England seniors win world gold and double silver](09760a5c-5470-4718-bffd-091e0ff64ecd.md) · *ft*
+- [Why the west cannot turn a blind eye to a murder in Canada](b42ce1d7-ed04-4e91-8465-fc618d01c557.md) · *ft*
+- [US has the trade tools needed for China’s EVs — but it must use them](aab661aa-d795-4033-8b57-82bc02512e28.md) · *ft*
 - [And the winner is . . .](7bf433d4-17ba-430d-aadd-d088a2f2a6ca.md) · *alphaville*
+- [California governor selects former Harris aide for Feinstein’s Senate seat](8410e4f9-bf7d-4073-a22d-d7c8b41b7522.md) · *ft*
+- [Birkenstock targets over $9bn IPO valuation](87965965-e3c3-4548-9a3a-5e127cbc1dc9.md) · *markets*
+- [Louis Dreyfus profits slide as boost from Ukraine war fades](8a142684-5f99-4d29-8c31-613c2390e084.md) · *markets*
+- [Tesla’s EV deliveries fall short of lowered expectations](333b4586-4def-4c13-9f18-05a1f5a8631c.md) · *ft*
+- [Stock markets: handbagging for Paris does not lift threat to London](2f235130-e7f6-4a04-9417-cc11097f2bfc.md) · *markets* (equities, lex)
+- [Itzhak Perlman brings ‘In the Fiddler’s House’ to Bethesda, Maryland — review](5bbca17b-7dfa-42c9-8e33-15e19daa5696.md) · *ft*
+- [WHO approves second malaria jab for children](4a54139e-7da7-48d2-bba9-487bf88ed811.md) · *ft*
+- [Detroit is sprucing itself up](5bbaf0ec-b8a5-4e99-858e-45afa639a8c5.md) · *ft*
+- [When it comes to AI and democracy, we cannot be careful enough](39b89be7-398a-4167-9eeb-58af97b764f3.md) · *technology*
+- [Sampo/Mandatum: demerger gives Nordic insurer new lease of life](68c19644-55d5-4702-817d-3aaea80952d8.md) · *lex*
+- [Excess savings are back, maybe](02924916-ec4b-4ef1-8f7d-0af6d1c67907.md) · *alphaville*
+- [Whether dinner for 10 or toast for one, a tablecloth makes it special](1ba77ffd-fe52-4d3a-8f86-dc71c0bc54be.md) · *ft*
+- [At Paris Fashion Week, designers play to their strengths](b02c000d-41bc-4535-9fc3-8e5c391a1715.md) · *ft*
+- [Sergio Massa pledges Argentina unity government in effort to defeat Javier Milei](491afb6d-5599-4f74-a7f3-75acabc8a844.md) · *ft*
+- [Senior NHS doctors offer to suspend strikes for pay negotiations](05fb33ff-841b-49fc-9595-1b86adef190f.md) · *ft*
+- [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](1c2cbe63-cf6c-43f4-9fdd-bdf391db7e1f.md) · *ft*
+- [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](6595ccd2-3073-45ba-9561-ca56764955d1.md) · *ft*
+- [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](99f87db7-decf-450e-94bd-851617398071.md) · *ft*
+- [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](dcc4c87a-89d2-473d-be08-c6dc4aecaabe.md) · *ft*
+- [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](f16b3ae6-d358-4848-ac61-9e9192bc64ca.md) · *ft*
+- [Letter: Why debt reduc­tion will entail many leaps of faith](3a47b053-6140-4920-a651-64443f3b4338.md) · *ft*
+- [UK retail inflation falls to lowest level in a year, industry data shows](5c7bf572-c135-4793-8690-5ed7834a85a8.md) · *ft*

@@ -1,9 +1,12 @@
 # 2023-08-31
 
-121 articles · [August 2023](../README.md)
+140 articles · [August 2023](../README.md)
 
 - [Chaos in the air as UK air traffic control breaks down](04a86eab-e105-404f-bfb6-2f24cb86b8dd.md) · *ft*
 - [Will a rare strike threaten the ‘buy Japan’ moment?](abd4bdfd-79ce-495f-b7f1-04c67b61f433.md) · *ft*
+- [Hillhouse targets new renminbi fund as dollar interest in China dries up](8cb4a6ad-9719-40dc-8e8e-d9d31fc8a99b.md) · *ft*
+- [Little evidence that a spot bitcoin ETF would expand the market](298aed3a-d855-4e01-8e6c-7bae5dd87bc5.md) · *markets*
+- [UK publishers urge Rishi Sunak to safeguard intellectual property from AI](0e16ec8d-1b72-403e-b5e5-b8da36651002.md) · *technology*
 - [UK government set to omit audit reform from legislative plans](57d2dfd5-92d1-4cb4-ac1e-9e0cd3c2aff4.md) · *markets*
 - [Stagflation in the UK: what does the latest data mean for the economy?](c2f2fba5-28d1-4649-b0ea-f82f5b9237e5.md) · *ft*
 - [Biden’s plan for a US-Saudi-Israeli peace deal](c89d21ab-b422-4886-9b52-3379af35d73b.md) · *ft*
@@ -18,10 +21,14 @@
 - [Big watches are shrinking](cb5cd810-172d-44ed-a7a0-52408d9678ee.md) · *ft*
 - [Simon Schama: ‘We’re in that magical place between holiday drowsiness and ambiguous early autumn’](2db2856c-2192-479e-b6ff-253e718752ef.md) · *ft*
 - [‘Déjà coup’ in Gabon as another African government falls to military rule](531d097e-6a5d-4b2a-938e-e3ed68d09d7c.md) · *ft*
+- [Fight over Sculptor hedge fund sale entwined in Daniel Och’s tax affairs](22403409-9725-4839-9a9d-faeaf95aa496.md) · *ft*
 - [One year in a struggling British state school](96a37654-f8ea-46e3-a5ab-ca1d69dc5ea0.md) · *ft*
+- [Big investors seek damages from Glencore over ‘untrue statements’ in prospectuses](6e1e447a-fe5c-49c7-a393-e7e57a1c6ccb.md) · *ft*
 - [Another coup in Africa](e209c7cd-73fb-414b-9da9-3470daf02d97.md) · *ft*
+- [US borrowers seek to ease pain of higher yields with secured debt](1aadf569-5c0a-4174-b7db-ebf9d4e8a4e2.md) · *markets*
 - [Everton suitor 777 hails new era of football ‘hyper commercialisation’](8fc36dbe-23c1-4aae-a288-dc2c2f1d7c5f.md) · *ft*
 - [On the frontline of wildlife tourism in South Sudan](a72ed447-75e1-427e-b941-fb3b2da94efd.md) · *ft*
+- [JPMorgan AM to switch smart beta ETF to an active strategy](80780600-00a5-461f-b11b-bea5549617d8.md) · *markets*
 - [Meet Europe’s most powerful banker](53e98438-ade4-46e6-895d-981b6349c5af.md) · *ft*
 - [Fed warned Goldman Sachs over risk and compliance oversight at fintech unit](d17609f2-e693-4d41-95ea-602878abeccf.md) · *markets*
 - [Biden’s plan for a US-Saudi-Israeli peace deal](cf8a4175-73d0-4634-af94-3cb0865b3f40.md) · *ft*
@@ -34,6 +41,7 @@
 - [Chinese airlines extend losses despite end of pandemic curbs](0d27a68c-7ca0-4069-a401-a5522755d9d1.md) · *ft*
 - [In the woke wars, there are no winners](e1e0ba64-903e-4443-bae6-50890dd411af.md) · *alphaville* (markets)
 - [Mexico’s opposition backs indigenous businesswoman for president](80863b84-7769-4924-b0c4-7b6e2ca01f3f.md) · *ft*
+- [BYD makes its move and China suppliers go easy on hiring](4269ffa4-0fba-40fb-aa5c-70d3631cc204.md) · *technology*
 - [UBS breaks record with $29bn profit after Credit Suisse deal](802fa723-dc25-4d76-93a4-7ca3e1130149.md) · *ft*
 - [Klarna ready for IPO when conditions improve, says chief](61740c94-5099-438e-9224-24bd143d83aa.md) · *markets*
 - [‘Safe pair of hands’ Grant Shapps appointed UK defence secretary](f86918ee-5e5c-4134-ba02-1df1be510c81.md) · *ft*
@@ -43,6 +51,7 @@
 - [Microsoft to unbundle Teams to appease EU competition worries](00ecd59c-d1a8-416d-8a81-05199ed9c471.md) · *technology*
 - [The dangers of leveraged ETFs](ce896be0-6e33-4636-a648-7af4bf250790.md) · *alphaville* (markets, equities)
 - [Would an annuity work for you?](92bf17b6-eefe-4e9f-8996-58f7c6619035.md) · *ft*
+- [Jarosław Kaczyński should go to jail, says Poland’s ex-president Lech Wałęsa](28370c29-359b-4058-9116-be1e82695411.md) · *ft*
 - [Inside Antoinette Poisson’s 17th-century Breton townhouse](9ebb9fb7-eb40-4808-bf86-9138feb44a1a.md) · *ft*
 - [The biggest risk to US democracy? You’ve probably never heard of them](9bc6c059-78c1-4fb3-afc8-9bec66f53160.md) · *ft*
 - [Mark Thompson faces ‘peak disruption’ as he takes CNN helm](dca75225-8c59-417d-ab56-e948d5ebdf7b.md) · *ft*
@@ -52,10 +61,12 @@
 - [UK interest rates may not rise further, says Bank of England’s top economist](ad7e3f6b-79c9-41b6-bda3-041fe3e51315.md) · *ft*
 - [The paperwork problem with the Russian oil price cap](5d6f1d25-392d-4231-b54d-1105798c65ae.md) · *markets*
 - [At least 73 die as fire sweeps through Johannesburg apartment block](d5720880-2b91-4112-b954-4cfdd8447eb6.md) · *ft*
+- [Xi Jinping to skip G20 summit in India, western officials say](7b558be4-39ac-486e-abed-fc1274f80856.md) · *ft*
 - [The thrill of boring clothes](bd95e48d-7360-4e17-9dcc-3811c40b84eb.md) · *ft*
 - [Foreign investors sell China shares at record pace in August](8a6d78e1-fa95-4e7c-aade-47b33f658468.md) · *markets* (equities)
 - [Wildfires expected to spread beyond traditional danger zones, scientists warn](9947a60a-3a89-4824-b285-87060d3ad973.md) · *ft*
 - [What happens when AI passes through the ‘uncanny valley’?](61f22acc-d359-441e-8c3d-875fcc4f95b2.md) · *technology*
+- [Turkish spending boom fuels strong expansion of economy](00ecff8f-7f90-4de8-ba3e-7909a50eee2f.md) · *ft*
 - [Lex Greensill and the coconut ‘army’](773c1453-da4f-4264-ab1a-336d1890c527.md) · *alphaville*
 - [StanChart appoints former BofA executive as chief financial officer](2b871a23-374f-42ec-a57e-ed9aaaaa4a83.md) · *ft*
 - [Smartphones: shipments slip amid design drought](5abe9025-fced-4095-9140-c967041cc3c9.md) · *lex* (technology)
@@ -68,11 +79,14 @@
 - [FirstFT quiz: the week in news](faa04bb7-9719-408c-af4c-40c12e748186.md) · *ft*
 - [Nadhim Zahawi working with Barclay family on Telegraph bid](2531a44c-ae53-4727-a3e2-0ecefe031485.md) · *ft*
 - [Nuclear power’s future is being disrupted](0faade4f-d239-47ed-a041-f7a503fef500.md) · *gillian-tett*
+- [Adani shares slide and politicians demand action after reports on hidden investors](33686cb6-d774-4868-a43b-4bc8975aff7f.md) · *ft*
+- [Passages film review — a multilingual love triangle starring Ben Whishaw](6b72f167-d8f9-4f7b-adf1-c38b80dbacca.md) · *ft*
 - [Sound of Freedom — the film Trump showed at a golf club screening gets general release](518d3da7-57d2-4d6f-baab-5291b4d836ae.md) · *ft*
 - [Klokkenluider — a darkly comic debut from Neil Maskell](a1ae0d56-f3ec-4d56-8354-f74819afaf40.md) · *ft*
 - [Bobi Wine: The People’s President — portrait of Uganda’s young hopeful](c8a56d13-ced7-4ac0-9b10-bb83d7b578b9.md) · *ft*
 - [Past Lives director Celine Song on romance, reflection and reconnection](60ff65cb-0609-40a6-9a6e-4989ec1c66fc.md) · *ft*
 - [The Fed gets ratioed, bank capital edition](98589f4c-0e38-4785-b7b6-a80f1aefaaa9.md) · *alphaville*
+- [Africa’s contagious coups](09e107c5-ea2d-461c-ad21-609aca0729bd.md) · *ft-view*
 - [M&S takes UK to High Court over blocked rebuild of London flagship](60918c5f-c5b1-421e-823d-ab099c122fd5.md) · *ft*
 - [What the housebuilding row tells us about Brexit](832a5207-039e-4c5f-a3e8-d18ddd397ed7.md) · *ft*
 - [Over 100 schools in England ordered to close buildings over safety concerns](32141bc7-c952-46e0-ba28-9870fdedb7d9.md) · *ft*
@@ -88,6 +102,7 @@
 - [UK households to be paid to cut electricity use for second winter](0e4b9b5c-da2d-4e46-a41f-33441b3118a6.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](0dade33f-2242-47d3-b7ee-b1f5a2eeef3b.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](12310a9e-e3d9-4fcc-b817-53ab642570b3.md) · *ft*
+- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](17cb5293-1f82-489d-91a9-1ee95f9b7fba.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](24dc5914-faa2-4dca-9fe0-ad1d53d7be6c.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](3314160a-c71f-4dde-b212-f921aa172e28.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](50198451-61b0-4d24-a2e2-8c8d9957da89.md) · *ft*
@@ -96,6 +111,8 @@
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](65aa2932-4856-4482-952b-58cff8e35132.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](660e5281-460e-429b-8888-62e7a01aae06.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](6acd2a4e-0516-4233-b52f-b899703647d3.md) · *ft*
+- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](70b321e2-4ca8-486f-bf89-cb998cb41cf0.md) · *ft*
+- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](7208ad57-20ee-4ccf-bf67-d03c5558e1d5.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](761869cf-6233-4378-9037-e5ad669f0465.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](77123b4b-9ace-4421-8725-13f726278e87.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](7d262f75-a387-436f-ae8b-d9e673e7d239.md) · *ft*
@@ -119,7 +136,9 @@
 - [Letter: Singapore will have one of the strictest crypto regimes](8c89348f-76f6-47bc-a207-6313602a0808.md) · *ft*
 - [Letter: How is it possible to have liabilities off-balance sheet?](48729651-f3ab-4a00-a780-bde7e432e270.md) · *ft*
 - [Frieze Seoul 2023: what you need to know](cd0bd82f-a73c-4a9f-b033-48d4b6fe6a07.md) · *ft*
+- [Artist Zadie Xa: ‘I’m drawn to wayward creatures’](7681e477-8541-4e5a-8ab8-f48f9c6eaee4.md) · *ft*
 - [Frieze Seoul goes multidisciplinary with film and music programmes](66d1070a-3f27-4ac5-8ae3-cb76918302e3.md) · *ft*
 - [Frieze Seoul director Patrick Lee on why the fair is a ‘platform for Asia’](ee016280-0543-407c-829e-57c7a1dfdcd2.md) · *ft*
+- [Letter: Volunteering is not part of ICRC’s make-up](0042ec35-8ed3-4c65-b200-2afd012ab137.md) · *ft*
 - [Letter: Neglect money, and it’s no surprise forecasts go awry](d80645f2-cad4-4767-b873-0e700eb2d17a.md) · *martin-wolf*
 - [Letter: Brussels patent revamp imperils Europe’s mobile industry](a4fa0967-1268-4b71-8a0e-bf1db05429a1.md) · *ft*

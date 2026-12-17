@@ -1,6 +1,6 @@
 # 2023-08-28
 
-115 articles · [August 2023](../README.md)
+117 articles · [August 2023](../README.md)
 
 - [Letter: Ah, the halcyon days when a coffee cost just 28 kopeck](0519c6ee-e7b0-4d46-9ba1-032da77f050a.md) · *ft*
 - [Letter: Let’s give government a taste of its own medicine](283788ab-2521-435c-9f39-3daba4e57b59.md) · *ft*
@@ -95,6 +95,7 @@
 - [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](88f9125b-de45-4f5f-ac5d-cf4ff968f2a6.md) · *ft*
 - [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](8a5f0fb8-4f02-47c3-ad32-d947ce7d247b.md) · *ft*
 - [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](8d20ea34-ea53-49b3-ab15-d45efffdd901.md) · *ft*
+- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](93f28efb-9567-464b-9e64-a7858e3c9785.md) · *ft*
 - [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](974c407c-aab4-4f38-a421-4b4ff4117095.md) · *ft*
 - [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](9d84f448-2b15-49c1-b973-a3a7d86cb940.md) · *ft*
 - [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](a62cda43-69fd-4116-b4ae-cdae305b4eab.md) · *ft*
@@ -107,6 +108,7 @@
 - [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](cece7d1f-1795-49a7-bd0a-36b1905df30a.md) · *ft*
 - [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](d5e63dc3-486d-4a51-9d43-768ef00ed609.md) · *ft*
 - [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](df01dd41-3a20-4a2e-b6dc-5949d40e33dd.md) · *ft*
+- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](e2050731-f3f5-4833-8ef7-76440d33c581.md) · *ft*
 - [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](ecc57a01-c243-48c6-a518-2b4b7a448b59.md) · *ft*
 - [Letter: Lift the retail rain clouds and beat the porch pirates](8da5dab6-2f22-464f-a6f0-8e20504ec4aa.md) · *ft*
 - [FT Crossword: Number 17,508](5941e532-e6c3-4e83-985f-0274d1ec7539.md) · *ft*

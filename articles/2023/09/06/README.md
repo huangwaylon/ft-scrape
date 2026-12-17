@@ -1,10 +1,11 @@
 # 2023-09-06
 
-82 articles · [September 2023](../README.md)
+133 articles · [September 2023](../README.md)
 
 - [Miners’ hunt for copper takes Barrick to Pakistan’s western frontier](7a1db3cf-a61b-4ef5-b90d-ea98fe530295.md) · *markets*
 - [Inflation worries fuel Japanese rush to buy gold](f7a5f1fb-7882-4c43-975d-05b06518334c.md) · *markets*
 - [Disney throws a lifeline to US Open tennis players amid cable blackout](9ab5a5f0-3d6e-4178-8804-7db73e825edf.md) · *ft*
+- [Interest rate rises heap pressure on hedge funds to perform](3e500ade-fd6d-4657-b734-90a0ac445a6f.md) · *markets*
 - [Business students prepare for hard-hit hospitality sector](ec033c99-c5a0-423f-9da2-360c542cc8fb.md) · *ft*
 - [Chanel’s British muse](f2fff3ce-2e69-4110-972d-03842bee14ea.md) · *ft*
 - [Universal Music strikes deal to reshape streaming economics](b28b97ca-a6aa-4e90-8b89-d48ccc940756.md) · *technology*
@@ -12,75 +13,125 @@
 - [FTAV’s Further Reading](5ea7e10e-7131-404b-96f3-2a6f594c0548.md) · *alphaville*
 - [Is a gap year after university a good idea?](90cd0ade-4c3d-4a71-aaef-b7b04468e05e.md) · *ft*
 - [Can we sell my husband’s flat without paying capital gains tax?](3d8f38e6-29bb-4b53-9f2e-0d326beb2bd2.md) · *ft*
+- [A winter of discontent looms on petrol station forecourts](ee2bb7c5-6679-45d6-9ca1-4bb260644173.md) · *markets*
 - [Governments join race for commercial fusion power](77320fbd-5f87-4d1f-b29b-a661672fd222.md) · *ft*
 - [New EU climate chief to explore controversial carbon capture strategy](abcac450-54bc-4f39-b028-80d0ce903f54.md) · *ft*
+- [New revelations about humans’ near extinction spark scepticism](af73c088-7ba9-4def-b2ef-bda93ae8e360.md) · *ft*
+- [Violinist Johnny Gandelsman: from Bartók to banjo](e6bab4d6-ff0c-4f3e-9a0b-aa9fc2a4da75.md) · *ft*
 - [Financial ingredients for the ‘sandwich generation’](83d80f67-7e24-432a-bab9-6341dd60aff3.md) · *ft*
 - [Can Sequoia get its spark back?](fa48da0c-7898-46c4-887a-0e9d62e870aa.md) · *markets*
 - [How digital cash got caught up in the culture wars](ab8fbe73-34bf-4624-b394-97f995551f7a.md) · *markets*
 - [Wednesday’s Child by Yiyun Li — brittle fractures of the heart](6e6a8c83-164a-4003-8611-0c5d485eb693.md) · *ft*
 - [Local government audit is a serious mess](6052c8a2-673d-48a2-8efd-c884956c8d43.md) · *ft*
 - [Ukraine doubles down on counteroffensive](b400d67f-32e6-4247-a351-b97c4d3f362a.md) · *ft*
+- [The Russian Banker, Part 2: The Whistleblower](8364609e-64f5-4f41-915b-80e6111c0585.md) · *ft*
 - [Ukraine doubles down on counteroffensive](1fd86093-3216-4648-b9aa-4472a64cda7c.md) · *ft*
 - [North Korea leans on Russia to bolster weapons trade](75b53954-f78e-4aba-bedc-453b7886ac52.md) · *ft*
 - [The Russian Banker, Part 2: The Whistleblower](5b56276c-217f-4053-9be9-7d3ec67d4c05.md) · *ft*
 - [Jeremy Hunt’s pension plunder plan is bad business](e91a8490-a4e9-46ab-9b55-cedb89c0996b.md) · *alphaville* (markets)
 - [The Goldilocks equilibrium](b2f0d5be-c8d1-474d-9d34-3d1e2f2fee36.md) · *unhedged*
+- [Virgin Media O2 buys Russian-backed broadband provider](e9c46724-680b-49c1-b225-112b9775c28f.md) · *ft*
 - [KKR to list chip equipment maker as Tokyo experiences IPO revival](63bfb03f-6bf2-4287-abdd-545c4ae16857.md) · *markets* (technology)
+- [European carmakers bet on a future with e-fuel vehicles](a0eda6b9-10a5-40fc-9b81-dfb47030ce61.md) · *ft*
 - [FSB warns of risks posed by hedge funds’ ‘hidden leverage’](3ac828d2-1cef-48ec-b3f3-07601aa226c3.md) · *markets*
 - [‘A higher likelihood of a crisis’](ee6819b3-6f1c-4519-b974-6e1ca57b7d00.md) · *alphaville* (markets, equities)
+- [US Treasuries and stocks fall after robust services sector data](d0d0b8a2-8a82-4d9e-9a8b-c2df68d791c9.md) · *markets* (equities)
+- [Not all English councils will survive government’s long funding squeeze](cddb85fc-2268-4038-ae34-18735fe0d4cd.md) · *ft*
+- [Wagamama owner TRG defies casual-dining sector gloom](613f96b1-d8f4-43e8-829e-1dd91d04ec55.md) · *ft*
+- [US to check on chips used in Huawei’s ‘Made in China’ smartphone](44f833a0-dc74-47be-833c-cb94a9d9e856.md) · *technology*
+- [What you need to know today](64ec50aa-023e-4d5f-8b1d-b849e311fc8d.md) · *ft*
+- [US and Palestinian officials in Riyadh for talks on Saudi-Israel deal](f0bcdc2e-cc09-4b6a-9590-7f591fab78d0.md) · *ft*
 - [Early onset cancer cases rise 80% in past three decades, BMJ survey finds](b3140954-3cd0-4a3e-b554-92efa7ed7538.md) · *ft*
 - [Sunak’s problem is that Britain has stopped listening to the Tories](44297c49-b3fe-4305-ad47-ab8b6e7b9da3.md) · *ft*
 - [Eurozone housebuilding declines at fastest pace since start of pandemic](96ff4804-354e-4260-a19d-943fb5fb5306.md) · *ft*
 - [Conductor Antonio Pappano on his new Ring Cycle: ‘These are theatre pieces and are to be sold as theatre’](898d96f6-476a-4e79-a2fc-2e8f21af0f12.md) · *ft*
+- [Inside the inaugural Africa Climate Summit](e06a7224-bf3c-4d67-b0c0-5ed6586da0b8.md) · *ft*
 - [Swiss bank regulator steps down citing toll from ‘permanent stress’](d9b59c8f-cc7f-4836-b4a6-b6fb24b7b250.md) · *ft*
 - [Bridge: Anticipation of likely course of defence opens mind to alternatives](1f126135-caee-4ef6-84a3-411b4ce04518.md) · *ft*
 - [The puzzling underperformance of performance fees](80ab8dab-d38a-4f76-b782-22ca973152e4.md) · *alphaville* (markets)
 - [BAE Systems’ pension scheme awards £23bn mandate to Goldman Sachs](f808b7fc-5802-4ac1-bc0f-85a9397fc5f2.md) · *markets*
 - [The Lex Newsletter: using pensions to lift markets has repressive ring](30b50453-542e-49d7-b80d-ffedf12dd013.md) · *markets* (equities, lex, martin-wolf)
 - [UK pulls back from clash with Big Tech over private messaging](770e58b1-a299-4b7b-a129-bded8649a43b.md) · *technology*
+- [World heat records ‘smashed’ in northern hemisphere summer, scientists say](d8feb379-4427-4b52-94f8-af21b01d7221.md) · *ft*
 - [Organised crime groups are hurting Latin America’s economy, says IMF](30adbc39-75dc-4e99-b531-e10f499ad942.md) · *ft*
+- [NatWest appoints ex-Mastercard boss Rick Haythornthwaite as chair](4e13e219-4d27-434d-96ba-fe8f91315577.md) · *markets*
 - [Barratt warns it will be at least 2 years before recovery for new homes](143b8af4-2904-415d-bae4-3cf5002b7460.md) · *ft*
+- [The RSC’s Macbeth is flawed but grippingly atmospheric](75328bef-49d9-4cf9-8a3c-3c2532692830.md) · *ft*
+- [Anansi’s Gold by Yepoka Yeebo — the greatest scam of all time?](1c2c358f-f179-4933-bd19-325c78952209.md) · *ft*
+- [Recep Tayyip Erdoğan abandons cheap money to counter Turkey’s soaring inflation](63a9de8b-de5c-4044-a250-40d691c4ceed.md) · *ft*
+- [Olaf Scholz vows to cut bureaucracy as German economic woes mount](ed2af733-6d3c-426f-ab18-83df068d785a.md) · *ft*
 - [BoE’s Andrew Bailey casts doubt on need for further interest rate rises](efaec730-d5bc-4065-ae98-ef668f8613a0.md) · *ft*
 - [The Killer and Hit Man go head to head at Venice Film Festival](c280f43f-acc1-4336-8429-679c59914226.md) · *ft*
+- [Row over India comes at a volatile G20 moment](ac6d4108-6f9c-45fc-bdea-4495f06f136f.md) · *ft*
 - [Local government holds the key to rebuilding Ukraine](2a70f61f-903b-483b-8512-7a954f9fe769.md) · *ft*
 - [The surprising potency of texting in a crisis](be815277-42f1-4aa0-9c85-1a7b76363285.md) · *gillian-tett*
 - [Latest vaccines help tackle highly mutated new Covid variant](336459ce-4c73-42f5-b913-50225f5ceb20.md) · *ft*
 - [Russian rocket attack on market in eastern Ukraine kills 17](6a9e210b-d3d4-4020-b9a4-a73cf1abc0c5.md) · *ft*
+- [The promise of anti-obesity drugs](a6e0ccbd-66b4-4e5d-9a9a-002b95b0d19f.md) · *ft-view*
 - [Universal Music: Deezer deal is symbolic but not yet a game-changer](fef123ce-0d4b-411e-b1d5-50494c957b26.md) · *lex* (technology)
 - [UK to rejoin EU Horizon research programme](87093b77-5a94-41b1-b943-9a89ac71118b.md) · *ft*
+- [Hot property: five homes for sale on Ireland’s coast](af553199-ea5c-41ce-baba-904347cb0008.md) · *ft*
+- [We can’t wait 30 more years for another breakthrough in the Middle East](e9b2167f-79b0-49bb-834c-112327c2ab31.md) · *ft*
 - [An insider’s guide to Rio de Janeiro](acf3d24b-71ac-40d3-ac35-d523367fdc48.md) · *ft*
 - [Northern Ireland amnesty bill clears final hurdle](e0349cdd-a1cc-48c3-818d-1f88ae9712c9.md) · *ft*
 - [Schott Pharma/IPO: skinny jabs boost drug packagers’ margins](4a29c6e7-5f23-486f-90c0-3ae299d7f024.md) · *lex*
+- [It’s a matter of trust (as Billy Joel said)](8298994e-4a7d-4358-a962-c669cf342e60.md) · *ft*
 - [Telefónica/STC: Spanish deal spreads risks and builds soft power](225dbfca-f858-464e-be73-c19c32cb2ac0.md) · *lex*
+- [Directors’ starring role in Venice leads to triumph and travesty](f1740876-08c3-43d4-999d-fed729075524.md) · *ft*
+- [Five times Keir Starmer has changed tack on policy](49f3b0a8-8f5a-493c-82d9-db940d4ac0c0.md) · *ft*
+- [Indonesia threatens to curb TikTok’s shopping platform](6a285e18-9e56-4ff8-99f5-6ff54a4512ed.md) · *technology*
 - [WeWork tells landlords it will renegotiate most office leases](e72cdafd-6bcf-4dfc-9fa6-d7599c315226.md) · *ft*
 - [ECJ rules sanctions on Russian tech boss should be lifted](7ee99900-198a-41b0-8b94-1d6b39e7b43d.md) · *ft*
 - [UK and eurozone housebuilding hit by ‘perfect storm’](b65f55cf-8b0a-40dd-a842-b2e3f2d06c4f.md) · *ft*
 - [Overlapping crises could fracture the global financial system](71bd6ac7-43c9-45e2-ab85-020dded0d8b3.md) · *ft*
+- [Waitrose pushes shop workers to accept more flexible hours](77fbbc82-420a-49cc-8208-3faa2444311b.md) · *ft*
+- [Poland’s central bank cuts interest rates heavily ahead of election](facd922a-2bb9-448b-9380-91e7d9e8e6d0.md) · *ft*
+- [Large UK private sector landlord orders checks for dangerous concrete](be243194-e9b9-4f85-ac2f-c0eb8eb7ba83.md) · *ft*
 - [US law firm removes diversity criteria for fellowship after challenge](b0c492fc-ed6e-448d-b633-8ef3d94e5b4e.md) · *ft*
+- [Google will require election ads to ‘prominently disclose’ AI content](d1e5a0a9-9438-4fb4-905c-3dd737246600.md) · *technology*
 - [Lawsuit seeks to declare Donald Trump’s presidential bid unconstitutional](273943cb-8baf-4c89-832e-ee32cce7f2f5.md) · *ft*
 - [FirstFT: Lawsuit launched to declare Donald Trump’s 2024 presidential bid unconstitutional](e87ed2fb-92e1-4991-b888-29721796f693.md) · *ft*
 - [Joe Biden administration to restrict Alaska oil and gas drilling](857d2d39-5f9a-4282-abc0-d8a2ea0ecdae.md) · *markets*
+- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](005732bc-ade5-4ce9-a2bb-83cdfc507ceb.md) · *ft*
+- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](010fc159-b393-411e-8a81-b93feff7fd39.md) · *ft*
 - [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](0fb24e49-4eb4-43cc-99e9-d967ac3f9d7f.md) · *ft*
 - [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](11fe389c-afad-429e-b901-8a4ca311f354.md) · *ft*
+- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](17048316-d20f-4735-88a6-fff30e728c86.md) · *ft*
 - [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](351b2779-7c77-4f10-8fee-98f6f5af11a5.md) · *ft*
 - [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](351b3ddb-80da-4721-adc2-03a757d77a1f.md) · *ft*
 - [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](41ae8bd0-5102-4328-8f43-35547a2e9625.md) · *ft*
 - [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](5e676806-f420-40f0-b81d-d92919085a12.md) · *ft*
 - [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](62c0053e-05b6-4ade-8e41-f86e6e49fa32.md) · *ft*
+- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](63f06d50-77a9-4973-aa1e-2e69a0a22d68.md) · *ft*
+- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](6794a779-dfa2-4bea-8804-f5bbd3eae027.md) · *ft*
 - [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](7b442ca0-875c-4a0f-8b97-7bb81a0955ce.md) · *ft*
 - [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](7c03e46d-de43-4038-a535-81c826bd354a.md) · *ft*
 - [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](7f625549-54ea-4761-ad93-b8d3f6647d88.md) · *ft*
 - [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](81a865d7-6ece-4f98-93b6-3fdb9b440dc5.md) · *ft*
 - [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](885f80f7-e9c4-4741-9667-f1f860d36d16.md) · *ft*
+- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](91e2e44a-bd80-453a-a908-c7c83dbf013a.md) · *ft*
+- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](9459ff96-e347-4be4-8843-4e55b0a9644f.md) · *ft*
+- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](957b448f-02c5-4635-ba3c-550d9940d94c.md) · *ft*
+- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](98262571-6844-4447-b0f7-5f9df121b352.md) · *ft*
+- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](a2155be4-e67c-4fb0-a866-e29cbd5a8465.md) · *ft*
+- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](b1e0f3df-d847-4d50-93ec-7891f156dbda.md) · *ft*
+- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](b2a10c0a-7d1e-49bc-be6d-e9c2d72d4c1a.md) · *ft*
 - [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](b3a73c48-edc0-42be-9591-39b309366a12.md) · *ft*
+- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](baafe200-0949-412f-9fe6-1ccd330034cb.md) · *ft*
+- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](cc550e6e-6af7-46a2-bbf0-349a86b04ae2.md) · *ft*
 - [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](cc65a409-deaf-4939-b3e5-e4a832c2c46e.md) · *ft*
+- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](d16218fe-d6d6-4b43-bf3d-a93a4efbdbf3.md) · *ft*
+- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](d6d2b1ff-fe0d-409c-9ad0-30bf9327cd6e.md) · *ft*
+- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](d7d1d7d5-3aaf-4fcf-8d6b-ab1b2a03b915.md) · *ft*
 - [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](de9484f2-bef2-4d5d-8592-a4b5a84a069c.md) · *ft*
 - [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](eac90840-4a69-4885-bafa-87c59fe6c1a9.md) · *ft*
 - [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](eee66de6-52f1-449d-84b7-02f096b48cb0.md) · *ft*
 - [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](efdadeef-986d-4f59-9559-a24be635b429.md) · *ft*
 - [FT Crossword: Number 17,516](117d74aa-da27-4940-a6b0-aff367e4ff4f.md) · *ft*
 - [Letter: Tax income, dividends and capital gains as one item](fc8b0071-8691-404e-abb6-287bbe5f13fe.md) · *ft*
+- [UK tech tsar warns of AI cyber threat to NHS](bf6b81cb-9d36-4ddf-b16e-d74f2b1cd446.md) · *technology*
 - [Unions boss calls for wealth tax to tackle UK’s ‘rampant’ inequality](71b8e440-3747-4787-a089-3e36f299289f.md) · *ft*
 - [Latin America’s land ‘defenders’ attacked most, rights group says](8a80661d-2adc-4a36-80c4-06f18b5e3708.md) · *ft*
 - [Letter: West turned blind eye to decades of Gabon misrule](7b910cd0-eff3-4f65-a537-a08bcb85e34a.md) · *ft*
+- [Letter: Hype it may be, but generative AI cuts through](ced60c76-db02-4b74-a739-f7d0b1e855f3.md) · *ft*
 - [Brazil’s Lula seals pact with opposition parties in hopes of political boost](64494bfa-56af-49c1-9e9a-e3ada0e8eaf6.md) · *ft*

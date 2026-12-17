@@ -1,6 +1,6 @@
 # 2023-07-26
 
-165 articles · [July 2023](../README.md)
+169 articles · [July 2023](../README.md)
 
 - [Investment banks warn investors of potential BoJ surprise](5fe6f3a2-4bc5-4ecc-aea3-1ebc3d081c78.md) · *markets*
 - [NatWest chief executive Alison Rose steps down after Nigel Farage row](24982b65-3403-47c2-b062-7a596a737a49.md) · *ft*
@@ -24,10 +24,12 @@
 - [You’re never alone with a book](310e6994-bb99-4299-99a7-b598d9324d60.md) · *ft*
 - [A glimmer of hope for the global economy](6e1a6def-c914-4453-9e8d-91b27dc2465f.md) · *ft*
 - [M&S has a point: blocking redevelopment on Oxford Street is anti-business](ec29fff6-a1a8-4096-a7d8-9dddf24e1f98.md) · *ft*
+- [Has the golden age of private equity come to an end?](8900a606-bb47-45ec-9f40-072cb35e8f51.md) · *markets*
 - [Investors shun US consumer stocks over recession fears](a2eeae68-66d5-4e47-8403-7bfa75b3d799.md) · *markets* (equities)
 - [Working harder, hardly working — an Amy Hwang cartoon](1aabbcc9-d533-4ef1-8cc1-193259b93fa1.md) · *ft*
 - [Six of the best carbon road bikes](b5a52c0d-0ede-401e-a890-dc7ab8565867.md) · *ft*
 - [Annual reports are fast becoming political treatises](b69dbcff-50f7-4ded-87ef-869ff8ed66f5.md) · *ft*
+- [Nexans/subsea cables: live wire aspires as need for sockets rockets](9e503b19-89f7-4ad4-ac1c-2165cd85ed19.md) · *lex*
 - [Adam Selipsky: There will not be one generative AI model to rule them all](5ffa06fa-28f8-47b2-b0c5-f46c1b14d5cd.md) · *technology*
 - [Green retrofitting can be cheaper and less disruptive than replacement](b0190e90-a94e-41f8-a45f-fcfd997be821.md) · *ft*
 - [British dithering over Horizon puts its science community in peril](c15c9e52-7c14-4478-b231-96113beb77b3.md) · *ft*
@@ -142,6 +144,8 @@
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](76980a8e-9e3b-4ca3-b207-66737a2676cd.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](7c8fcabf-4669-4510-b12e-2bd0bd7398ba.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](8dccd2a3-c262-4f68-bb4f-def2cb46e01b.md) · *ft*
+- [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](9081564b-1763-4379-bf87-43c8ba0d3bee.md) · *ft*
+- [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](90a8fd90-c2a2-47bf-b457-28662209dd74.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](9b2e322f-1ccc-4390-a705-d2b0bdc4da13.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](af561819-8708-4613-8833-6d23161ee710.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](b1a60eac-4a24-4645-9f55-f98389479f1d.md) · *ft*

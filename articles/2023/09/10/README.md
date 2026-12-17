@@ -1,6 +1,6 @@
 # 2023-09-10
 
-58 articles · [September 2023](../README.md)
+66 articles · [September 2023](../README.md)
 
 - [Four new hotel spas to splash out on](9b5cc56f-9091-40ce-9389-51485d9cca3e.md) · *ft*
 - [Deadly Johannesburg fire exposes post-apartheid South Africa’s systemic failures](b2a6ebca-5f54-4e16-8e92-e4d621504ac3.md) · *ft*
@@ -49,13 +49,21 @@
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](1e12cec9-47cc-4bc5-ab78-51173b3f027a.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](1f748274-e29b-4429-bcd7-175a73fc4c81.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](22f4b38f-781f-4e7e-a3e5-50fbeb890371.md) · *ft*
+- [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](3c065d1b-5104-49e3-9ca6-0df35be5ac3d.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](3c5a8d24-e395-4233-afda-5a0f02f4eeaa.md) · *ft*
+- [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](620236c0-f38c-4130-bf2a-42a826cf5211.md) · *ft*
+- [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](6f7bd0ab-fb46-4b9a-a064-907e407155fe.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](761820e9-0af7-4912-8408-95fcb903651e.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](897e2c66-540d-4612-96fd-9cba58eb8c7a.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](89c83a20-639c-4305-85d3-092b2e151cba.md) · *ft*
+- [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](95e478e3-42d3-4da2-93d1-4878542c17f5.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](9b58a75a-4a04-4eb7-93ed-80bacbb38fd4.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](9f0382f4-001e-4ede-adb0-0326d6c9f026.md) · *ft*
+- [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](a2c65e88-7bc7-45dc-8eff-3f69b3adc96d.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](b6d22697-40dd-46e7-bc07-e6c9caafb21e.md) · *ft*
+- [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](df5dff8d-4bbd-49e6-8c16-dba55f21828a.md) · *ft*
+- [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](e0749728-bbe9-4794-be2c-23da89dd3c30.md) · *ft*
+- [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](e3216e26-26ea-45ba-b5f7-1bcfa383016b.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](f1168acf-bc02-479f-8bdf-2aaa4945b18d.md) · *ft*
 - [EU and UK to unveil €1bn in N Ireland funding to boost reconciliation](d09a1a94-dfbe-4237-88b3-103219cf2f4b.md) · *ft*
 - [Islamic scholars rule on how to make lab-grown meat halal](2f58f99e-5494-458a-9d71-8e6518012e56.md) · *ft*

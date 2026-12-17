@@ -1,6 +1,6 @@
 # 2023-08-07
 
-136 articles · [August 2023](../README.md)
+148 articles · [August 2023](../README.md)
 
 - [Letter: Ground zero for fossil fuels](282ffa4f-2b4b-4c9a-bfba-ba1b55172bb0.md) · *ft*
 - [Letter: The BoE needs its ‘seigniorage’ earnings](4095676b-7d6b-4058-8bf9-1eb132f5ccac.md) · *ft*
@@ -10,6 +10,7 @@
 - [Letter: New oil licences and Paris pledge are not compatible](e27086cb-167f-4cdc-96bc-087b50f1cc24.md) · *ft*
 - [Are you a woke capitalist?](bd169894-c1cb-4993-83dd-c8ba391a1ab3.md) · *ft*
 - [Letter: AI-generated creative content requires a label](4ca7fc15-d16f-4332-b4cf-45a6d0107c90.md) · *ft*
+- [Letter: Existing storage sites can be used to curb emissions](143b7717-5b1e-48f9-a201-d6771333e679.md) · *ft*
 - [Letter: Dollar’s global hegemony holds the key to rising US debt](15927589-c00a-465d-b53c-52eb241fcd68.md) · *ft*
 - [How I learnt to love shirts](4403827c-6c76-4a8b-8346-fdd62949e4d9.md) · *ft*
 - [FTAV’s Further Reading](3b2325b7-9ac0-43a7-91b6-b9607c338bdb.md) · *alphaville*
@@ -20,6 +21,7 @@
 - [New generation of funds signals evolution of ESG](5ba1b81f-8ece-4085-b028-38e3001eb007.md) · *markets*
 - [NRG stands up to Elliott Management’s attack on ‘single worst deal’ in power sector](163f00cb-402a-4670-a2b0-f859c701c386.md) · *ft*
 - [Missing ice and bleached coral: the sudden warming of the oceans](98d5ed6e-de66-41e0-8771-1af34bc4334a.md) · *ft*
+- [Inconvenient truths about the green transition](ca7283a3-53e6-4066-a9f9-91adb3cf8d2b.md) · *ft*
 - [Only Murders in the Building season 3 — detective trio return with an A-list cast](c51a6b71-0ba6-410f-8a0f-1bdcac73a185.md) · *ft*
 - [NHS troubles present ‘business opportunities’, says Axa chief](d0d7e7d2-fe90-40b9-ab54-5821d5921a2b.md) · *ft*
 - [US lawyers keep up pressure on Bayer over Roundup](36f28381-1cc2-4ce7-9053-7c172605d08c.md) · *ft*
@@ -78,6 +80,7 @@
 - [‘Of course he lost’: Ron DeSantis dismisses Trump’s 2020 election claims](ef5ab36e-c126-411c-b83f-f7fcc7aadb98.md) · *ft*
 - [Torment of Alexei Navalny is the tip of an iceberg](12c280f1-a238-43c1-84cb-3fcb59641d26.md) · *ft-view*
 - [Icahn seen clearly now the gains have gone](3b83748b-45e5-4b56-bab2-c707bbd47a9e.md) · *alphaville*
+- [Matthew Bourne’s Romeo and Juliet at Sadler’s Wells — a tragedy reimagined](a2454497-7b46-407e-b0c3-6e85140d28e8.md) · *ft*
 - [Stumbles on the path to carbon-free energy](15c6448c-b5ad-405a-b067-307e71e92c97.md) · *ft*
 - [Yellow: strike threat alone cannot explain haulier’s bizarre bankruptcy](09f0ba1f-9134-44ea-9a34-954489f31367.md) · *lex*
 - [US trucker Yellow files for bankruptcy and aims to repay federal loan](e6cd04d3-9984-401f-9592-104fe40a634d.md) · *ft*
@@ -86,6 +89,8 @@
 - [UK charity lender raises fresh debt after steep paper losses on bonds](b0cf979c-4d12-43d2-95f6-6f9eaed04c34.md) · *ft*
 - [Italy to issue more taxi licences after anger over summer shortages](6f7da3f6-9bad-46ef-a5e8-8bfb93c1a90f.md) · *ft*
 - [Food inflation unlikely to fall soon, Bank of England chief economist warns](b4fe87b9-4f33-4568-bd61-a59f0d1076e4.md) · *ft*
+- [Central African Republic leader wins vote to rule for third term](63aa513f-f812-46ec-8cb8-dd65df53e5c3.md) · *ft*
+- [Moscow court freezes Goldman holdings in several Russian companies](b4886463-c9cd-4568-8f34-411979cd3dca.md) · *ft*
 - [Meta disbands protein-folding team in shift towards commercial AI](919c05d2-b894-4812-aa1a-dd2ab6de794a.md) · *technology*
 - [Zoom calls employees back to office after riding work from home wave](004ca123-e47d-4a22-8e16-d07792c785df.md) · *technology*
 - [UK ministers accused of inaction over ‘buy now, pay later’ lenders](a02caf8f-d167-4343-a42a-cc23a58c5037.md) · *markets*
@@ -98,8 +103,11 @@
 - [Live news updates from August 8: Chinese exports tumble, July sets heat record](0affb084-b25b-4a12-8207-1ac85da4b68e.md) · *ft*
 - [Live news updates from August 8: Chinese exports tumble, July sets heat record](106e767b-3705-4986-8457-0645d9bc1532.md) · *ft*
 - [Live news updates from August 8: Chinese exports tumble, July sets heat record](1458f679-342e-4f5d-8272-be272e71d69d.md) · *ft*
+- [Live news updates from August 8: Chinese exports tumble, July sets heat record](1b57f323-c92a-43ed-b148-33f900a393a8.md) · *ft*
 - [Live news updates from August 8: Chinese exports tumble, July sets heat record](1fafbedb-d409-4e61-add3-6d2d7bfa9b46.md) · *ft*
 - [Live news updates from August 8: Chinese exports tumble, July sets heat record](1fea237c-e457-4e27-a8a0-35bdd3d9b794.md) · *ft*
+- [Live news updates from August 8: Chinese exports tumble, July sets heat record](24f0c214-8aca-49ad-b37a-0529b55e4701.md) · *ft*
+- [Live news updates from August 8: Chinese exports tumble, July sets heat record](3270f027-1ba7-4da8-a019-c4e31b70f2c5.md) · *ft*
 - [Live news updates from August 8: Chinese exports tumble, July sets heat record](34722119-7e8f-4faa-b8d6-308560b1306e.md) · *ft*
 - [Live news updates from August 8: Chinese exports tumble, July sets heat record](36f33fdc-1f53-4289-8103-df2702554fe9.md) · *ft*
 - [Live news updates from August 8: Chinese exports tumble, July sets heat record](3baa15a1-dfdd-4948-9710-36a756928506.md) · *ft*
@@ -117,8 +125,10 @@
 - [Live news updates from August 8: Chinese exports tumble, July sets heat record](ab1a6be8-ffaa-4484-83d9-10ff02620925.md) · *ft*
 - [Live news updates from August 8: Chinese exports tumble, July sets heat record](ab4a7187-d842-4f82-8327-d6ebc034d91d.md) · *ft*
 - [Live news updates from August 8: Chinese exports tumble, July sets heat record](af5c0b09-ab1c-4538-a200-57052a5ac103.md) · *ft*
+- [Live news updates from August 8: Chinese exports tumble, July sets heat record](b212a401-f390-490c-8f8e-db508e1ae141.md) · *ft*
 - [Live news updates from August 8: Chinese exports tumble, July sets heat record](b905ec0a-8bfb-4202-a8a8-780b4ddd4fcd.md) · *ft*
 - [Live news updates from August 8: Chinese exports tumble, July sets heat record](bee0308f-a108-47e0-9cef-2867ea61898d.md) · *ft*
+- [Live news updates from August 8: Chinese exports tumble, July sets heat record](c02c95fa-5a49-44cc-9a33-a604cba05d7b.md) · *ft*
 - [Live news updates from August 8: Chinese exports tumble, July sets heat record](c2177239-65a9-4a7e-a455-e4769ccb509d.md) · *ft*
 - [Live news updates from August 8: Chinese exports tumble, July sets heat record](c73ad57a-1519-4416-b1c6-ce570cabba82.md) · *ft*
 - [Live news updates from August 8: Chinese exports tumble, July sets heat record](caf706d7-7d29-432b-8833-1a4f966d3e67.md) · *ft*
@@ -129,6 +139,7 @@
 - [Live news updates from August 8: Chinese exports tumble, July sets heat record](e1d00bcd-e43e-4b8d-a44a-12b5120bfb94.md) · *ft*
 - [Live news updates from August 8: Chinese exports tumble, July sets heat record](e28b5f6a-8617-40cd-aae0-e5e145a6e2e0.md) · *ft*
 - [Live news updates from August 8: Chinese exports tumble, July sets heat record](e9e0b27d-a544-4c97-ac7f-bc85657b8fce.md) · *ft*
+- [Live news updates from August 8: Chinese exports tumble, July sets heat record](e9eda23f-3232-4d2b-ac06-3d8eb3f8c314.md) · *ft*
 - [Live news updates from August 8: Chinese exports tumble, July sets heat record](ea91abeb-de17-438d-ad49-0f26c5429553.md) · *ft*
 - [Live news updates from August 8: Chinese exports tumble, July sets heat record](fba023c4-175c-45c6-87d5-922bbd52b1d6.md) · *ft*
 - [Letter: A plea to the chancellor to reinstate aid budget in full](1e4af55d-f306-46be-97f6-111628ad5644.md) · *ft*
@@ -136,5 +147,6 @@
 - [Blinken backs West African efforts to restore Niger’s constitutional order](0a8fee1b-4848-4bc1-b64b-28cac6592798.md) · *ft*
 - [Wet weather damps UK consumer spending](d9acb2dc-32e0-4535-bdeb-c50177190023.md) · *ft*
 - [Letter: How Somalis bear brunt of UK’s inconsistent policies](daf4e8e7-ef32-4bd1-9e61-6ce8b4456494.md) · *ft*
+- [Letter: Sunak fails the test when it comes to net zero claims](f7660dc0-8027-4cb6-8311-e2531ea77468.md) · *ft*
 - [Letter: The unreliable boyfriend of central bank policy](98a520dc-555b-454c-adf9-a04a8bca3d59.md) · *ft*
 - [Barbie movie earns $1bn at box office](b30f9ae6-b353-418a-91df-366b62668c09.md) · *ft*

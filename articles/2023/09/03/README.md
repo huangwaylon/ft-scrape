@@ -1,6 +1,6 @@
 # 2023-09-03
 
-49 articles · [September 2023](../README.md)
+64 articles · [September 2023](../README.md)
 
 - [Australia revamps hydrogen push to reshape economy](02c31621-c524-46c5-809e-ed43ef4e223e.md) · *ft*
 - [Sony takes on Disney and Mukesh Ambani in India with Zee merger](483e40ac-b9b8-4e7a-a31d-7e64737e1297.md) · *technology*
@@ -10,33 +10,48 @@
 - [Great late-summer getaways in the US](ece740c0-d77b-443f-ad97-24ef8b24aeaf.md) · *ft*
 - [English councils seek devolution of apprenticeships as uptake sinks](47b78873-cff7-4ae7-ad96-3d4d33e3f07e.md) · *ft*
 - [St James’s Place business model under scrutiny after fee cut](cba1f8bd-1ac0-4203-99e5-3be0e5ae9b42.md) · *markets*
+- [How the next generation is breaking into company boardrooms](99733ad3-d015-44bd-9227-57c65791aa76.md) · *ft*
 - [Shorts risks cannibalising core YouTube business, say senior staff](c51ce73a-8ae7-4f5e-aa3c-5e24e471cc7b.md) · *technology*
+- [The looming succession battle over the Dalai Lama](df4f5a06-c7df-49e1-b197-646ed194e88f.md) · *ft*
 - [Iran cracks down on dissent as protest movement anniversary looms](b8aee6d3-9c2b-4024-91a4-e0558a6fb12e.md) · *ft*
 - [Africa the next ‘growth engine’ for Prudential, says new chief](31e842e3-76f7-4794-a142-1bb5ad50f882.md) · *ft*
+- [How not to network — lessons from my summer in the city](a354c001-894a-4cc6-8543-c4f979522757.md) · *ft*
 - [Nordic glassware comes in from the cold](b0cfee94-2c9c-4f87-84fa-c888e488b8d5.md) · *ft*
+- [Military briefing: Kyiv ignores calls for reset of its ‘sneak and peek’ tactics](0560e2fc-d9a9-417c-b5e3-bc279dfb2bb6.md) · *ft*
 - [‘Milei knows how to fix Argentina’: far-right outsider woos frustrated voters](87b6cd50-6442-4c5d-99ed-5340b5968355.md) · *ft*
+- [Aldi heads down new aisle with US supermarket shopping spree](a5882d13-ae01-4758-9bad-7f942b9b870f.md) · *ft*
 - [Goldman Sachs faces £1mn lawsuit over ‘dysfunctional’ workplace claims](1d6ff1ae-061d-40af-bcd8-e447a8205864.md) · *ft*
 - [German business urges help for crisis-hit building industry](b82a428e-2031-49b6-8a45-f975252f26f5.md) · *ft*
 - [House museums #32: Jane Austen](b0deee16-bb71-4563-a380-482b92b9e2a5.md) · *ft*
 - [Student housing: dorm storm means young ones are the stung ones](43fcc4e1-347e-4844-9f37-64c144f185e0.md) · *lex*
 - [Russia launches drone strikes on Odesa region a day before grain talks](fcbe02fa-11fb-40cd-a5db-ae883fa86f76.md) · *ft*
+- [Time is up for the House of Lords](f0615bbd-6f61-4e4c-926c-bab39bb42efe.md) · *ft-view*
+- [Why are we wasting our limited supply of green hydrogen?](6ace5bb0-fbe4-4725-95d2-f7076fbc23b1.md) · *markets*
 - [Vivek Ramaswamy’s FDA ‘corruption’ claims disavowed by Roivant](e456d3dd-051c-4ce5-a4b7-d866c2294a46.md) · *ft*
 - [Law firms become latest battleground in US diversity fight](a4dd5adf-d6e8-452d-8ec6-5e7fdacc7a4a.md) · *ft*
 - [China’s battery plant rush raises fears of global squeeze](b6038e51-7b5b-4f97-a5da-9202e71562fc.md) · *ft*
+- [Will US mortgage rates remain above 7%?](9505ca0f-2cab-4b93-a4d8-49b43f2a7fea.md) · *markets*
 - [Syrian protesters call for Assad’s removal as economic crisis spirals](99674f10-4d90-447d-9eeb-e85e910f1cbf.md) · *ft*
 - [Trump’s status as an anti-hero is making him unstoppable](a1d5af1e-8de9-4798-bbd4-1a69e4382741.md) · *ft*
 - [Jeremy Hunt pledges to spend ‘what it takes’ to fix UK’s crumbling schools](0604b330-b0ee-4c44-9198-c3ba655dc040.md) · *ft*
 - [Why isn’t Canada an economic giant?](67e97cc4-6ab0-4e78-b4a8-7c97b8e52ada.md) · *ft*
 - [Africa’s coup belt: business carries on as unusual](b1d9d568-c1ec-4918-989f-a734d05d9a25.md) · *markets* (lex)
+- [P&O Ferries’ market share eroded by competition from low-cost operators](9d4d359d-39f6-42a4-8696-b957a51123b4.md) · *ft*
 - [Thousands of Burning Man festival-goers stranded in Nevada mud](5586b84b-a7cd-4472-a1c3-bfc3193898d6.md) · *ft*
 - [G20 and Asean summits set to go ahead without Xi](a997b862-a835-4096-8db9-eb8a9dccf757.md) · *ft*
+- [Nikki Haley calls on ageing US leaders to ‘step away’ from power](b9c1313d-ebd6-4f7c-b73e-0da06257d2cd.md) · *ft*
 - [Inquiry rejects US claims that South Africa supplied arms to Russia](cead3800-cba3-4116-8c5e-b4d0b1d36619.md) · *ft*
 - [Ireland seeks legal advice on court action against UK’s ‘Troubles’ legacy bill](32acbfb9-75a8-4969-8315-a3e57e10221b.md) · *ft*
 - [Chinese lenders extend billions of dollars to Russian banks after western sanctions](96349a26-d868-4bd1-948f-b17f87cc5c72.md) · *ft*
 - [Volodymyr Zelenskyy to replace Ukraine’s defence minister in wartime shake-up](95208e6f-eb9a-47c9-b3fb-e6dd214fa664.md) · *ft*
 - [FirstFT: Volodymyr Zelenskyy dismisses his defence minister](c18a7c66-8827-4734-b418-215aaf869ea8.md) · *ft*
+- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](0e00fd50-83f6-4902-a5d9-485f6f8164bd.md) · *ft*
 - [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](153256d3-6aab-4714-804c-c1fa6dda5387.md) · *ft*
 - [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](16400a7e-df7a-4039-9480-4b69b4757207.md) · *ft*
+- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](166aa8e4-f727-42c8-b86e-70ebb64d3570.md) · *ft*
+- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](208c86a5-87b9-467d-a4ce-34cb27be127d.md) · *ft*
+- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](22e05772-df5f-405d-bc25-fb00a2b68143.md) · *ft*
+- [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](44f9f809-3476-4d0c-a9bf-1d8728d62ed8.md) · *ft*
 - [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](4800f310-2e53-4c35-a375-7156f810e204.md) · *ft*
 - [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](5068e091-5450-4c32-8ed4-8c68154e883d.md) · *ft*
 - [News updates from September 4: Black Sea grain deal in balance after Putin-Erdoğan talks; Starmer’s front bench reshuffle elevates MPs on Labour’s right](8f0390cf-1643-4b7d-b41c-3a427c010ea0.md) · *ft*
