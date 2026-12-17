@@ -1,86 +1,171 @@
 # 2022-11-08
 
-82 articles · [November 2022](../README.md)
+167 articles · [November 2022](../README.md)
 
 - [Letter: Biden camp overstates the existential threat](cac28c3b-5aaf-4c62-bfb8-91ad001a0f5c.md) · *ft*
+- [FT Crossword: Number 17,246](bbd865fc-9543-4cc4-94f9-368628c0a6c6.md) · *ft*
+- [Letter: Follow the ad money to know Republican choices](39c17b43-afa9-40d7-bdce-5e0bb046039d.md) · *ft*
+- [Letter: I know which view on Beijing I subscribe to](5bf2ad28-e2e8-4d1b-9d8c-17e763af106f.md) · *ft*
 - [Hong Kong takes on Singapore for Asia’s crypto crown](e90add6d-326e-4898-b8c1-78f98f2d6929.md) · *markets*
+- [India’s coming decade of outperformance](489cc92c-c950-47de-ad5f-586b9da33b70.md) · *markets*
+- [Letter: Pension fund liquidity issue has not gone away](5fd2b575-2eae-4485-ab5d-a1d3495deea1.md) · *ft*
 - [One in 5 Britons have felt workplace discrimination, survey finds](e8799f48-77cf-4a83-a427-b5f92cbdd54a.md) · *ft*
 - [UN chief warns of ‘tipping point’ as world leaders meet for COP27](e43ebc6f-d5a4-482a-9bdb-0a3946479c7e.md) · *ft*
+- [Twitter says user growth has picked up since Elon Musk took over](b8dfedb7-dcb8-4ca3-be74-3ac59376d59b.md) · *technology*
 - [‘Loss and damage’ stalemate is at breaking point as COP27 begins](e74f8b16-c2d4-40d7-97e4-aef733676cf3.md) · *ft*
 - [Debt burden traps global south in a vicious circle](f4b04f39-8b9d-463d-8e95-ebb0d1514e21.md) · *ft*
 - [Cairo sets agenda for ‘the African COP’ at Red Sea resort](8846c5ec-4dda-4624-967e-b7ff6ae0dcb7.md) · *ft*
 - [Watchdogs call for funds to come clean on green finance claims](ee670773-64ad-4452-a7d5-a40d55a13d8d.md) · *markets*
 - [UK’s green hydrogen ambitions fail to deliver](a19edf16-dbc9-48dd-8340-bc6c7cfb60c8.md) · *ft*
+- [UN high seas treaty remains tantalisingly out of reach](adcec96b-dc0b-4724-8a45-ef22e81d88c6.md) · *ft*
 - [Australia takes steps to catch up on climate action](8ea76e33-595b-49af-b037-aa9ad720eafe.md) · *ft*
 - [South Africa’s green deal on coal power cut fails to ignite](212bfb0c-dc50-4988-b62e-2bcd8202d92d.md) · *ft*
+- [US and EU argue over claims of gas crisis profiteering](31b825f5-37d7-41d3-9d02-661720fdd450.md) · *markets*
+- [Amazon destruction woes overshadow Brazil’s farming advances](29899f4b-147d-4524-8ac4-b72073ec721a.md) · *markets*
+- [India plots tricky path to growth and net zero](12f12c5e-c46f-4df9-9c2d-2c4e65f3b681.md) · *ft*
 - [Nuclear fusion power edges from fantasy to reality](193638e4-8d43-4623-8fcf-3e1d0bbda317.md) · *ft*
 - [Ocean fertilisation revived as climate change alarm grows](bff05e39-da22-4d2e-9be0-383fb46e94c9.md) · *ft*
 - [British boards need to get over themselves](53557e3e-315e-4379-9669-123ad37281ac.md) · *markets*
+- [Freetown mayor battles flooding threat to urban slums](8b2a608c-34ea-4fee-bc5a-9d24436506c1.md) · *ft*
 - [Why act now on climate change? Look at the disasters around you](d0758186-f7c0-4e11-a38f-970f8e6f32f9.md) · *ft*
 - [War and climate put 45mn people at risk of famine](2f518a3e-6dce-4ee3-81ec-ebb2bf2580c5.md) · *ft*
 - [Pressure remains on Xi Jinping to kick China’s coal habit](6cf54ab7-2172-4157-96b6-41a097e86925.md) · *ft*
 - [Media have big responsibility in the age of global warming](1e020edc-7ccf-4b91-aade-7b05212f8350.md) · *ft*
 - [Fish migration highlights need for ocean monitoring](32357213-adb4-4e35-abd6-9d7b9fe281cb.md) · *ft*
+- [European crisis risks climate action reputation](405a9517-11a3-40fe-9a75-87a4d2976d4d.md) · *markets*
 - [Power Failure by William D Cohan — a gripping chronicle of General Electric](0df26d6b-4c3f-4c49-aaf8-20c40acbebf0.md) · *ft*
 - [Middle management job cuts raise fears of US ‘white-collar recession’](b06bfbda-619c-4f16-ae9b-26a66d609db2.md) · *ft*
 - [Alex Katz at the Guggenheim, New York — consoling yet scintillating](ba53f8bb-7a1e-407b-bba2-11d33a70b418.md) · *ft*
 - [Trump predicts ‘great night’ for Republicans as US voters go to polls](9ed8d31b-396d-4174-a697-05ce692de37b.md) · *ft*
+- [Midterm elections 2022: what Republicans may do with a House majority](8bff8d07-ab26-416b-93ad-cc64f0fccaab.md) · *ft*
+- [ETF investors turn bullish in October](3d9787ca-63c7-4d11-9d62-e4e957f2a2cb.md) · *markets* (equities)
+- [‘One long day in hell’: Ukrainian PoWs recall desperate fight for Mariupol](bca9a078-b016-4dd3-9cfd-36329243f998.md) · *ft*
 - [Apple’s bargain with Beijing: access to China’s factories — and consumers](31ab6e36-e683-490a-bf94-b83e031f3169.md) · *technology*
 - [What is an ethnic minority anyway?](62ff7211-312d-4cf0-b919-aaf9fe20fde9.md) · *ft*
 - [South Africa’s tricky shift from coal](a88a1f6d-d502-4e3b-a803-050c55f90de3.md) · *ft*
 - [Spain rejects criticism over slow spending of EU recovery funds](5e6cb73e-7172-40ac-85c3-f2f1251251a3.md) · *ft*
+- [My First Million: Josh Gill, founder of Everflow](7f30ff9c-04d1-41e7-acd8-c68fab32fb71.md) · *ft*
+- [Israel’s right threatens to tame ‘rule of lawyers’](d93a09ec-353f-4546-aa31-18dd2b9ee801.md) · *ft*
+- [Accountants in Cyprus break from PwC to retain Russia-linked clients](4a646c94-8ea0-4bc8-83b0-0d6ab8ccefea.md) · *ft*
 - [Slide and groom – the best beauty oils](363e88b4-6128-43bf-9799-310d74c674af.md) · *ft*
+- [Patent wars: Moderna’s battle for the spoils of Covid vaccines](5769f077-641e-4d37-adc6-7634c59b6d5d.md) · *ft*
 - [Pension funds after the gilts crisis: the big asset allocation rethink](1854d64f-491d-432e-9899-2fd565e7ff06.md) · *markets*
 - [Why Liverpool FC’s owner is selling](553964f5-f1b3-4a7c-8f33-2f6d8a9b7c9d.md) · *ft*
 - [COP27: South Africa’s tricky shift from coal](2acae3e8-77c8-4a97-892e-588c71cd3c17.md) · *ft*
 - [Climate tech to save the planet: Hype and hydrogen](3451bcd7-4044-4422-a594-d88daec54fb2.md) · *technology*
+- [Childcare in the UK: ‘Dysfunctional, unaffordable, inaccessible’](efd2300d-aa67-48cf-9c80-29b286458d83.md) · *ft*
 - [Climate tech to save the planet: hype and hydrogen](a7b3313d-d9ef-4f3a-b2c5-2cebb5808cf5.md) · *ft*
+- [EU gas price cap ‘agreement’ starts unravelling](cd39c384-c0ce-435c-820c-b7d0ec711d56.md) · *ft*
 - [Tech’s odd couple](cd6d3dc3-f2b1-41d9-9cc5-d42abf6fb39b.md) · *unhedged* (markets, technology)
 - [Shares of Indonesia’s Blibli climb in $509mn IPO](e5d055b5-1ecf-4a66-bfe6-7a1670fa76ca.md) · *markets* (technology)
 - [Primark struggles to restore sales growth in Europe](3c5ad38a-d502-4acf-8100-c8ad7a4277a9.md) · *ft*
+- [Dispatches from Cold War in cryptoland](a7952d93-591e-4f8b-ba03-53990583951b.md) · *alphaville* (markets)
 - [Musk’s Bride of Reverse Frankentwitter](5ad79fea-a453-4700-9fc8-ceb326ce0fb8.md) · *alphaville* (technology)
 - [US stocks rise ahead of midterm election results](38e0e5fe-3b87-4b76-8a59-5edc0b665504.md) · *markets* (equities)
 - [Further reading](9454507b-4234-487d-bdaa-cd3fc9251685.md) · *alphaville*
 - [Persimmon cuts dividend as housing sales tumble](936bd078-9ffd-43c3-b162-947a8f1f4d15.md) · *ft*
+- [Deutsche Post DHL signals record year as parcel shipments rise](6e6ab7e2-5455-4483-80b7-d557aa9ba176.md) · *ft*
+- [EU to revive digital levy plan if global tax deal fails, warns minister](7eabcd39-ef14-43f3-addb-4fd07bde8af7.md) · *ft*
 - [Turkey raises $1.5bn in dollar bonds as emerging market sell-off cools](a2204a35-75bb-4cd3-bd53-62d188171f86.md) · *markets*
 - [Hammerson boosted as consumers return to shops](fe882eb3-e016-484b-baaa-afabf6e7423d.md) · *ft*
+- [Shipping rates: lines set to pull capacity and regain whip hand](58629b1b-a70f-490e-b1b8-dd8ec8a9b3bc.md) · *lex*
 - [‘The lungs of Doha’: hotels are where life in Qatar really happens](bdd457ee-7362-4522-b2be-66ec2ac6b80e.md) · *ft*
 - [Carlyle blames market volatility as fundraising slows to $6bn](3db42688-2714-4519-a17a-45e5fe6a88af.md) · *markets*
+- [Schaeffler to cut 1,300 jobs as switch to electric hits engine makers](4ed55106-6008-4f2a-9d84-fa2b78e2442a.md) · *ft*
+- [UBS chief risk officer quits to become professional photographer](6ddfe78b-909c-4ef4-ad6f-b23cf67e2284.md) · *ft*
 - [COP27 day two: African leaders have run out of patience](bb226b9a-4079-481a-99a3-34a87a687ed7.md) · *markets*
 - [Why is the Democratic economic message such a hard sell?](07d5c256-0d3a-400b-84f2-0fcc449e1e0d.md) · *ft*
+- [TikTok overhauls US business following advertising slump](e70316fa-bae2-4b3a-989f-d761e078b7a0.md) · *technology*
 - [The energy crisis crashes the climate conference](3ef4fd07-2f61-49b3-a143-8469d501c8e6.md) · *markets*
+- [Imran Khan supporters step up protests with road blockades in Pakistan](464ee450-5a2c-4ddc-bd08-16bf9ef0de35.md) · *ft*
 - [Brussels to tighten sanctions on member states in budget rules overhaul](9f25005a-bc49-4dcb-8a26-957082133288.md) · *ft*
 - [Bjørn Gulden confirmed as Adidas chief executive](066855d6-3ab8-4510-bf71-48a6dd61182a.md) · *ft*
+- [Fiat wins legal battle over €30mn Luxembourg tax break](ff45bd63-82c1-4f26-9134-8c46b8ca84d7.md) · *ft*
 - [Kendrick Lamar at the O2 Arena, review — a beguiling blend of analysis and entertainment](017d4e8d-68c1-49b2-8b26-a4ab3bcf7733.md) · *ft*
+- [Coinbase censured over business structure by German watchdog BaFin](13868a52-3df1-46b6-ab78-7c111402b935.md) · *markets*
 - [Primark/Germany: Europe’s biggest market proves hard to crack](853394d6-9a22-4b2c-8483-aa8d9b171915.md) · *lex*
 - [AIB/Irish Banks: robust capital permits stake selldowns](d4e16567-6e2e-435b-9fde-d87cddd04ac9.md) · *lex*
 - [German police raid UBS over Usmanov money laundering probe](b2d52bfb-ed64-4fd8-b9cd-03fcc06a3319.md) · *ft*
+- [Sembcorp coal deal raises concerns about distortions in green bonds](78565764-5ada-419e-a55f-c617319a9105.md) · *markets*
 - [Farewell SBFweet prince](f5cf03d7-4227-4721-8878-79c4cabef80c.md) · *alphaville* (markets)
 - [FTX on brink of collapse after ‘liquidity crunch’ at crypto exchange](8db7e24b-5a15-4856-b81e-a2027157aaad.md) · *markets*
+- [Russia becomes India’s top oil supplier as sanctions deflate price](f01161be-189f-4f69-918f-fd2a1f0fa1e3.md) · *markets*
+- [Gavin Williamson quits over bullying allegations](384f389b-fef4-41e3-8d0c-74cf7bd83e55.md) · *ft*
+- [Arrival shares plummet by a third after warning it could run out of cash](6849091a-1e0a-4307-87b7-47b7895ba0b7.md) · *technology*
 - [Delay only makes climate action more urgent](5198e3ba-997f-4db5-8310-3a68ae91d9f2.md) · *martin-wolf*
+- [Review: Maserati’s new MC20 Cielo](6941ab4c-ff96-4ece-bb5a-20f55284ac54.md) · *ft*
+- [Contract bridge: Disappearing loser leads to top result for optimistic declarer](a4869224-0120-4a2c-94ab-7a056476f26d.md) · *ft*
+- [UK food price rises reach 14-year high in October](59599b3c-c5e4-4da6-8988-4de089109bcc.md) · *ft*
 - [Europe should not be complacent on energy security](b2316953-be18-487d-ae28-050e599d958c.md) · *ft-view*
+- [Erdoğan demands Sweden do more to get Turkey’s approval to join Nato](e54ae496-9438-4bd5-8501-4d194eba3b26.md) · *ft*
+- [Carlyle: common denominator stymies rare opportunity for gains](7d405513-0f5f-4d3f-b66d-931b0cf3484d.md) · *markets* (lex)
 - [UK university staff to stage ‘biggest ever’ strike in November](3ae47c30-2a1c-4457-a154-dae7a3ea010f.md) · *ft*
+- [UK struggles to secure long-term gas import deals](d5bf658d-0a6a-4cfd-a46b-3589e64ae5b6.md) · *markets*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](0e30ef92-02d4-47b0-b155-4c96351dfacd.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](159ff9a6-04b3-4285-b322-8f028206135b.md) · *ft*
 - [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](15f4d0d5-9d1f-417d-ab4e-52813c534f27.md) · *ft*
 - [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](17cc50af-91aa-4ed3-8fad-0eea554e8fd5.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](248a60f1-5bc5-40b2-a100-ed7848882681.md) · *ft*
 - [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](2d769772-cd64-497c-879b-68afbc5ca939.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](2ff0f978-52de-4471-921f-615c718106e0.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](31123640-3740-4eaf-a0d6-25cd64c69d08.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](33f07ad8-0b67-4a7e-9dda-9b04effc3043.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](43cdb258-763d-4c17-9b9f-9cf22f95db56.md) · *ft*
 - [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](4517312a-207d-4b10-96b2-17f3e90cdfe6.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](45533cf9-d8ca-4d2b-a53e-22793d29a623.md) · *ft*
 - [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](4d79768b-a0f0-44b1-9ac8-d3d144b3ee04.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](57d9ffbe-ca0a-4172-b9f7-490649912f3a.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](58c8b355-4832-4fc5-b183-c5b032284fa3.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](5bfa5401-017e-4f54-842b-5138bee95d03.md) · *ft*
 - [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](5efd4df7-9198-441f-aa4f-7cba68d74c95.md) · *ft*
 - [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](6008dc22-cf0d-466e-91ce-1b45a2c60d0d.md) · *ft*
 - [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](618643d3-6441-4f77-ad70-56693252265d.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](62a52dd2-1ecc-4c2f-a5f1-917537710666.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](63e611c5-3c91-4145-96ca-c1ff3b4ea0d8.md) · *ft*
 - [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](64eeae12-7941-459d-8164-7d8ed388ceef.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](705c152a-ad4f-4b19-9178-960ccd3a44eb.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](728df5af-e417-4b16-b36c-a97266e91907.md) · *ft*
 - [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](773fdc1d-c63b-48b5-82f9-319f5afa9897.md) · *ft*
 - [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](78c78ffd-6f46-4595-9d5b-4e3a0e2fcf34.md) · *ft*
 - [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](83c3f4c0-d5d8-4c5e-932e-1d1a0b4e7652.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](8804e566-c9f9-4b51-86d4-7d70c503e95f.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](89b0e34e-7497-4518-9470-c1ef4209be22.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](91b64c06-a57d-41f1-b472-d07370f6f6a2.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](93f08c22-3247-4c7b-8a5a-50dea3d4d0ed.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](952c54f7-bfba-4bd2-a0af-345fc6efb997.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](95ec7eaa-88a3-452f-9319-5581f1aaa568.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](9e3b0e01-3203-4585-93f2-28d7d8a2bf48.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](a01126fc-1c03-47f7-9d90-345ddc9947b4.md) · *ft*
 - [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](a103c573-1b3c-4f7f-9f38-3f8441d0f2a0.md) · *ft*
 - [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](a15c2613-ddea-49e7-99bc-17e0a9d96e4e.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](a8289b7b-96f6-45f2-b889-a50ff3d64d0d.md) · *ft*
 - [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](ac4ddc37-d35c-4581-968d-47155873d265.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](af7c898a-5c53-47e6-9706-749691df2fed.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](b509e080-616b-4f20-b79c-8e8a83860657.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](b5c413bb-27fa-4490-b81b-680273615350.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](b7d497a8-f05f-4aee-987b-5076dfd71b3b.md) · *ft*
 - [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](bab3819e-0228-4f2c-a4a5-5b20d99b8f73.md) · *ft*
 - [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](bd847b37-68ea-4913-b2a0-7395ccfb107a.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](c349e548-9c7b-4c48-8383-b24f90c4668c.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](c9bb3d52-444f-446b-85c8-ef8835306c75.md) · *ft*
 - [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](cd263c7e-d77a-4821-9cae-2b754ac24836.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](d0e71fac-047d-4fac-9a8a-1181a2cd9789.md) · *ft*
 - [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](d699152f-8a8e-45fc-82cf-9eda6f026e05.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](d85f464d-7f8b-4c7b-b0ac-e6e0985f1b0d.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](d897ca8e-bf8b-46ec-9114-5d7ff08448f5.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](e48c5d2d-f35f-4763-ab1a-1d4cf2d854cc.md) · *ft*
 - [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](e96e5710-3f51-401d-bcd5-f57bc81c4f7f.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](ea49fa7b-44ea-4dcf-bd0f-af4c5e81aa20.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](f20aa4b4-b945-4bb6-b0f2-1ae1c65d2215.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](f3b58565-36a6-4a97-92bf-99fce3bcc624.md) · *ft*
 - [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](f465361b-4683-4bb5-a89f-629ef3742abf.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](f87a7d63-6af8-4d95-be91-c2ca44513f70.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](fa0007d4-0d03-4470-b2fd-59d839559f40.md) · *ft*
+- [US midterm elections 2022: Control of Senate hinges on close races, Republican ‘wave’ fails to materialise - as it happened](fae4738c-c70b-4bf0-ae04-dc4ed708e5a8.md) · *ft*
+- [Jeremy Hunt set to scrap Truss plan for investment zones](3e2b4842-1295-4b9e-9704-82456f069c95.md) · *ft*
+- [FirstFT: Red wave fails to materialise](4cdcfe5e-ac7c-46bd-8ce7-6f796837b967.md) · *martin-wolf*
 - [Brookfield quits insurer’s board in dispute over Josh Harris’s venture](a8304cc6-7a29-41b7-9584-30cd8c1f0049.md) · *markets*
 - [Disney’s streaming spending weighs on profits](7c82e33b-6b33-45ea-8bfd-9387dedb8736.md) · *technology*
+- [Hedge fund firm Millennium to shake up investment operations](b3b26365-fc4a-4824-962b-7a306b280dd6.md) · *markets*
 - [The loneliness of the long Covid employee](dfb725ec-4c87-4f9d-b3ee-889186aab5e8.md) · *ft*
+- [The loneliness of the long Covid employee](00c84a47-57ab-42dc-aa35-f6edc675a49b.md) · *ft*

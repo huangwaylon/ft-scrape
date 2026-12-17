@@ -1,18 +1,25 @@
 # 2022-10-06
 
-133 articles · [October 2022](../README.md)
+153 articles · [October 2022](../README.md)
 
 - [Liz Truss makes key speech at Tory party conference](ab52ea52-be78-4059-93c4-00d05cec53d8.md) · *ft*
+- [Indian Premier League cricket team defends global expansion](d4b6fc24-f148-4d44-987f-77ee3e4b9e06.md) · *ft*
 - [Huawei to relaunch 5G phone despite US sanctions](0fd818a8-0858-46d4-8e77-81394935ab55.md) · *technology*
 - [China’s zero-Covid grip upends ‘golden week’ for tourism industry](20edf4cb-a484-4145-959a-f4b8dd225a9d.md) · *ft*
+- [Xi Jinping cracks down on disloyalty ahead of Communist party congress](ad65cbdb-5c51-43f5-b936-1a50e7433546.md) · *ft*
+- [Opec+ unleashes shockwaves with big cut to oil production](9ff534c5-3b99-40d0-84f2-19b88743190e.md) · *markets*
 - [Elon Musk’s deposition delayed as he wrangles with Twitter over deal](2d7a5359-5de7-42ad-b5ba-955d35d127cd.md) · *technology*
 - [The quiet resurgence of master weaver Peter Collingwood](d2acbf8b-2302-4ee6-91c4-3dfaa84559fc.md) · *ft*
 - [US cities fight to attract foreign investors’ money](2a9743c3-f641-4218-963b-c3899959890f.md) · *ft*
 - [National security reform increases costs for investors from US allies](ead0e072-d5f5-412b-9373-f27ddcee22d9.md) · *ft*
+- [How we compiled the FT-Nikkei Investing in America ranking](2d128d81-7b23-4907-a78c-3d4cc3a6efd6.md) · *ft*
+- [Georgia wins top EV contracts thanks to long South Korea courtship](c8363f2e-4bda-438f-afe6-f4ccee53abab.md) · *ft*
+- [Asia’s crypto craze spurs swath of fund launches](bed8eb61-a173-48c9-b7ce-0c02ca930652.md) · *markets* (equities)
 - [Foxconn in Wisconsin: tech mega-deal faces reality check](7b9b10f0-7b55-4c53-a6fe-5d76833851ba.md) · *ft*
 - [TSMC in Phoenix: $12bn fab eases US microchip supply fears](d0fe3dda-7ea4-4d37-9564-71a129b9002f.md) · *technology*
 - [Mariana Enriquez: ‘Reality is starting to resemble horror more and more’](f2af834f-81dd-454d-ad31-1e7cb6e8dd73.md) · *ft*
 - [San Francisco’s high taxes and living costs threaten Silicon Valley’s dominance](99c337bd-9e8d-49e4-ad13-78416c3b9349.md) · *technology*
+- [Miami prevails in FT-Nikkei ranking by expanding appeal beyond Latin America](8f3589fb-a246-4777-a735-9e8d57f0bae0.md) · *ft*
 - [Spare a thought for Kim Kardashian](fc5e0efe-fe35-47b0-9957-9223a5e87e2c.md) · *markets*
 - [Travis Kalanick-linked lobby group to fight food delivery apps](064ca2e9-67b6-4eaf-849d-302250d09331.md) · *technology*
 - [Why Big Tech shreds millions of storage devices it could reuse](31185370-87f3-4ecb-b64d-341bbc4e5c22.md) · *technology*
@@ -27,29 +34,36 @@
 - [A Friend of the Family, TV review — the true story of a surreal abduction](fc64b8f8-e00f-495d-b4a5-267b9d554df0.md) · *ft*
 - [Protests show Iran’s social contract is broken](be60aa36-f569-41c6-9c8f-46a5bf22faaa.md) · *ft*
 - [Why foreign banks find the US a tough market to crack](cfe476c8-ca3e-42b1-afc9-873acfabcf0e.md) · *ft*
+- [EU energy pact vital to avert industrial decline and unrest, says Belgian PM](11e5f521-9811-459f-84e2-bf8d335a151d.md) · *ft*
 - [Why Japan remains the biggest investor in the US](7d82485f-0668-4823-b9d3-ca59d6ad4913.md) · *ft*
 - [Rustbelt renaissance: Pittsburgh becomes an FDI standout](2da8f284-59f6-42a6-a154-aa58caf7e4b6.md) · *technology*
 - [Central banks face recessionary dangers](4d37f6f0-d57e-41da-aa28-d63788908ca1.md) · *markets* (equities, technology)
 - [US states’ LGBT+ and abortion policies prompt concern among overseas workers](45f7faaf-6f92-4581-a881-cfb11ac3057b.md) · *ft*
 - [Protests show Iran’s social contract is broken](e1e7c82f-bcba-49dc-832e-12498cba9051.md) · *ft*
+- [US lashes out at OPEC+’s oil cuts](36a2f4b9-ba3e-435d-872e-0228ca0dcd86.md) · *ft*
 - [How Elon Musk became Wall Street’s juiciest trade](f362ca2f-4264-4ddc-84cc-3e476c1f956a.md) · *technology*
 - [US lashes out at Opec+’s oil cuts](7c9bb8d5-421a-4ff8-8dbb-aaceb1f8607b.md) · *ft*
 - [Why some leaders are happier than others to go to Prague](25a8b7dc-e398-4a2c-9482-3f3f25fe132a.md) · *ft*
 - [Mortgage bonds at the epicentre](5f401b97-9334-4f32-a245-2b6d87ab307e.md) · *unhedged* (markets)
 - [Eight ways Elon Musk could still get out of buying Twitter](3ca480f5-3077-4d7b-83d3-21d4d68bfd7c.md) · *alphaville*
+- [UK’s largest pension scheme was warned against debt strategy before crisis](20c2e871-a5dc-4551-924f-367d4efbea94.md) · *markets*
 - [Zambia’s chance to set the global financial architecture](e8e95a2d-97bd-46ab-b55d-6542a9e92ad3.md) · *alphaville*
 - [Former Rusal chief launches London’s first mining Spac](69dd7232-adf6-4e5e-abe0-3505ddbac413.md) · *markets*
 - [Do Kwon denies prosecutors froze $67mn of his cryptocurrency assets](23244b9f-ba86-4941-94c6-6ab0025fa550.md) · *markets*
 - [Shell signals end to record profits run as refining margins drop](31dad9c5-1799-42c0-bc7e-b08f441559e1.md) · *markets*
 - [The Vision Fund shrinks, and AirPods head to India](18f8a5fc-65c6-4cf7-9404-bdc754c79830.md) · *technology*
 - [Wall Street stocks close lower as investors scrutinise economic data](445d8e20-1e8b-44e9-9b6a-defe48005cd9.md) · *markets* (equities)
+- [Chinese battery group spun off from missile maker falls on trading debut](d97105e3-70c7-4d31-bbd7-1a0c7ed262c6.md) · *markets* (equities, technology)
 - [Tories are the most powerful part of the anti-growth coalition](5ee51b8c-ee78-472c-90c1-9870f4910d78.md) · *ft*
 - [US to boost gas exports to Germany under deal with EnBW](064437a4-2c60-4962-b722-d669d71e914a.md) · *markets*
+- [The economic policy paradigm shift continues apace](2ddad7a2-17ba-4191-80ee-4da042408dc0.md) · *ft*
 - [Take a shopping trip](d05bad1b-70c7-4336-b4a2-76adc514eef3.md) · *ft*
 - [The cracks in the Cult of the Dead Leader](94e6f397-4a5d-4a8a-b6dd-9eb4cdc48228.md) · *ft*
 - [Gimmick-free magic with the wizard of The Walnut Tree](eaad9e79-fe99-4078-8ee4-61887afdee50.md) · *ft*
+- [Lucy by the Sea by Elizabeth Strout — courage through stormy waters](ec1c660c-8c51-4c1a-995d-4c7b740ecc5c.md) · *ft*
 - [Dandelions by Thea Lenarduzzi — family roots](251ec05c-c623-4bed-b86e-e658a0ad9280.md) · *ft*
 - [Imperial launches £1bn buyback programme](a6fbe32f-1d63-4466-8bce-f56e7bb1cb91.md) · *markets* (equities)
+- [The Inverse Cramer ETF might soon be a thing](1ce4242f-c096-43e2-bbc8-92c47e098952.md) · *alphaville* (markets)
 - [Bank of England says £65bn gilt intervention staved off UK financial ‘spiral’](09c43669-18a9-4476-9a95-044a2448d400.md) · *markets*
 - [Opec+ and US escalate oil fight](17c4d291-cda6-444b-b85f-057723795596.md) · *markets*
 - [BT staff step up strike action as Virgin Media O2 offers pay rise](9938f4b4-008c-44b4-bf61-e1766f868b56.md) · *ft*
@@ -66,6 +80,7 @@
 - [Israel-Lebanon deal on maritime border dispute falters](4aa56f5d-288c-4d79-81ee-f33b22947293.md) · *ft*
 - [Kuehne + Nagel: downturn is dragging anchor for logistics group](c4e12eaf-7ef9-414b-8be6-9b765458bff9.md) · *lex*
 - [Five stars for the Royal Ballet’s Mayerling — review](d01c7eb3-9045-40e2-acc1-24c737f00c12.md) · *ft*
+- [Ukraine’s ex-central bank chief served with ‘notice of suspicion’](d73805cb-421d-41ef-ba6f-93f91dfded32.md) · *ft*
 - [UK businesses predict record price rises will offset higher wage bills](adde5df7-aff1-4049-95d2-ee308981311c.md) · *ft*
 - [Treasury weighs extending UK mortgage scheme to help first-time buyers](f26f82a1-ea93-44d4-9336-5b7be62353ce.md) · *ft*
 - [ECB warns of potential for ‘self-reinforcing’ inflation](bcade33b-969e-4fb3-bd0a-192425112b4a.md) · *ft*
@@ -77,6 +92,7 @@
 - [Know your placemat](15fadd6e-1cd6-4e68-8acf-318148a56321.md) · *ft*
 - [When McKinsey Comes to Town — inside the global consulting giant](fec621b4-1b4b-493b-8339-7b77612536fe.md) · *ft*
 - [Nothing Compares film review — Sinéad O’Connor’s defiant life in pop and protest](d2de68a8-c040-468a-aceb-254bad6fdb62.md) · *ft*
+- [The Woman King film review — Viola Davis leads women warriors in a landmark crowd-pleaser](b7c3db0a-5d6f-486d-8073-e709c87b86ad.md) · *ft*
 - [The Lost King film review — Sally Hawkins goes in search of Richard III](c651c6a7-b89f-4f8c-9a3f-91b4af473c4f.md) · *ft*
 - [Headaches in the boardroom](f44b97a1-cedb-4c8e-a0f0-e3cb04b03102.md) · *martin-wolf*
 - [BoE/gilts: global investors should shun this distorted market](f8dfa1f6-1e5a-4016-857f-240b0166ba70.md) · *markets* (lex)
@@ -92,7 +108,9 @@
 - [AI’s sudden big leap forward into usefulness](60548299-fcf4-4f28-90fa-1e2151bd87c5.md) · *technology*
 - [Avanti granted stop-gap extension to UK’s west coast rail franchise](9045ebbd-3b2a-4d34-ad5f-a4157b9cccc1.md) · *ft*
 - [Truss backtracks on cuts to 91,000 civil service jobs](2ec7e01c-948b-4a71-ba08-2fdd6f1c6ee9.md) · *ft*
+- [Judge puts Elon Musk’s legal fight with Twitter on hold until October 28](1ce8a07a-524b-4c9a-9e7b-f91261929a71.md) · *technology*
 - [UK to sign deal with EU energy partnership amid thawing relations](e7faef6b-f2a3-4622-a51b-896b7d25e45d.md) · *ft*
+- [Merck Covid antiviral pill did not cut hospitalisation risk, study finds](c3fe4791-72fb-4d01-ac59-707b39baa0b6.md) · *ft*
 - [FirstFT: Mass US pardon for ‘simple possession’ of marijuana](0fe24904-b566-4059-970e-27b59ed11703.md) · *ft*
 - [Tiger Global slows pace of investment with scaled-down fund](cb46c2fa-d5c8-4543-bb35-bbf37fc369cc.md) · *markets* (technology)
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](042a7e47-d330-461e-b4fb-fdb9da6237b2.md) · *ft*
@@ -116,6 +134,7 @@
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](a75e586c-f99d-48c8-939b-9d4b1e3081b2.md) · *ft*
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](a91ec327-0732-4563-a7c2-4cd3ef960da8.md) · *ft*
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](abc4a792-c343-45d5-a1c6-9aa5de8bb9f1.md) · *ft*
+- [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](b3244cde-20c9-482e-bec8-1c932462a0dd.md) · *ft*
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](c2adf2b2-61c1-455a-9ae3-b8ebfdd285cd.md) · *ft*
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](c31e09d3-44c3-4b86-98d7-1034fe2061b9.md) · *ft*
 - [Live news updates from October 7: Putin ‘not joking’ about nuclear threat, US hits China’s tech exports](ccf77243-41df-48b1-81a8-39d54339e736.md) · *ft*
@@ -133,5 +152,6 @@
 - [Letter: Here’s the charge sheet for liability-driven investing](f9d24d0c-2c00-46aa-bc1d-0f91671267bb.md) · *ft*
 - [Letter: If Truss taxes land, she won’t need spending cuts](eee368ac-19f6-488c-bdd3-deb29473a426.md) · *martin-wolf*
 - [FT Crossword: Number 17,219](d53f5687-0b48-4230-a57a-36408c3d6f17.md) · *ft*
+- [Five of the best sento bathhouse experiences in Tokyo](942ea8b9-08f3-482a-bd4a-acec5f1d0633.md) · *ft*
 - [UK starts new round of licences for North Sea oil and gas](81c32435-983c-4b33-b8b6-fa50f24ba4d3.md) · *markets*
 - [Joe Biden to pardon thousands for ‘simple possession’ of marijuana](f08d1bc2-467f-44e2-bf29-16c2c2ee72c0.md) · *ft*

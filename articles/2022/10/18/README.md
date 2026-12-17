@@ -1,6 +1,6 @@
 # 2022-10-18
 
-131 articles · [October 2022](../README.md)
+139 articles · [October 2022](../README.md)
 
 - [Investment Masterclass: the cheapest way to invest](4df5a6c8-9c4e-45bf-a2da-77ed1fb46123.md) · *ft*
 - [British public supports reset in relations with Brussels, poll finds](c583fe90-395c-42fe-8d82-1bcd0bebd57a.md) · *ft*
@@ -77,7 +77,9 @@
 - [EU aims to limit gas price surges with latest emergency package](1dde83af-97b9-4dc2-9031-8a9ba33ac06b.md) · *markets*
 - [Deutsche Bank raided for second time over multibillion tax fraud](0632ce97-3702-432f-b024-e26fa7e45aa8.md) · *ft*
 - [Liz Truss’s ‘investment zones’ face hit over government plans to cut tax breaks](03fea057-8354-48b7-b930-d5a34585c625.md) · *ft*
+- [Xi Jinping’s control of fortress China is a watershed moment](e13391a9-234e-4c6d-819c-68513534ff6e.md) · *ft-view*
 - [Australia angers Israel with U-turn on recognition of West Jerusalem as capital](5d14ac64-e7dc-48f4-83e5-fc1431844b7a.md) · *ft*
+- [Bank of England to begin asset sales in November](619d8e2e-a6a3-4573-9bee-385a972be66d.md) · *markets*
 - [BT pension scheme takes £11bn hit following ‘mini’ Budget](fcfa8f71-a217-4d55-b326-c875267983d2.md) · *markets*
 - [Carnival borrows $2bn as investors clamour for cruise ship-backed bond](bb89b17f-aac9-45cb-865c-5995a7594d9c.md) · *markets*
 - [Headteachers in strike ballot as UK industrial unrest spreads](d3f52d00-cbf6-4849-b33a-6f140d84054f.md) · *ft*
@@ -91,6 +93,7 @@
 - [Why we love to hate the middle manager](4f7d7676-eabb-48bf-8014-4a742e3b5c7a.md) · *ft*
 - [Why we love to hate the middle manager](cd294a10-15b5-45d2-abbc-92e115104dba.md) · *ft*
 - [TSMC gets 1-year US licence for China chip expansion](2e38805c-d446-45ec-94eb-40b229d4cc97.md) · *technology*
+- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](01ee5f16-6fe2-4570-b0b8-577bf3663a91.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](20fa4975-0f03-429a-b035-4b8e9c389735.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](2cf8969d-764e-4e38-89db-9a6c5ed6c837.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](334df16e-7d6b-436c-8241-b7106ea34400.md) · *ft*
@@ -105,6 +108,7 @@
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](638265bd-dc6d-4617-b673-c22e52ed3f44.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](6438aa43-37fb-4460-bdaf-1c98563ee3f4.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](64ec22b9-a3c3-42c0-9231-c764850caf76.md) · *ft*
+- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](66a34a3d-6b64-4371-8fdd-51c6c15d77fa.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](6c3d0cae-d6ea-4fbe-8f8c-7329659a9def.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](6d4ca4a1-cf08-4087-86de-9a84bc79764d.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](7933aefc-e152-4b3f-a057-3f7179e2f6bf.md) · *ft*
@@ -123,8 +127,12 @@
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](aac90895-98f2-4cc2-a0cf-c60dba09807c.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](b5801a6e-3038-4f4d-b76a-bcdde2f50a0a.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](d1a7cadc-14d6-4363-9774-185f5a04b66e.md) · *ft*
+- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](d9ccfb23-0a5d-4484-b18f-9588c51db8c2.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](db73e000-de10-455b-9c70-f0c1876fa5f5.md) · *ft*
+- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](e5e3f15a-8099-45cc-a5d6-a7fa685917c3.md) · *ft*
+- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](e7038af2-a292-40a4-ac67-c9961468b418.md) · *ft*
 - [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](ed4fe73c-4fd8-4887-ae61-c7de4e962c1e.md) · *ft*
+- [Live news updates from October 19: Suella Braverman departs, Putin declares martial law in occupied regions](f7d81c33-f510-45d6-ae4b-88a33991f9e5.md) · *ft*
 - [Joe Biden orders officials to prepare for more emergency oil releases](0600d0d8-4f66-4f88-bda5-af21b1966b0d.md) · *markets*
 - [Letter: Truss is a Marxist — a Groucho Marxist](377b3ce7-d731-4998-b097-6706bc2741c2.md) · *ft*
 - [FT Crossword: Number 17,229](20a6146c-fd52-49db-98ea-b8c5f0097d9d.md) · *ft*

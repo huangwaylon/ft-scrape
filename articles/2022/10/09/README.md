@@ -1,6 +1,6 @@
 # 2022-10-09
 
-88 articles · [October 2022](../README.md)
+91 articles · [October 2022](../README.md)
 
 - [Cathay Pacific expects reduced flying for at least two more years](f5d7fb8b-7112-4d75-bb1f-2ebecd5f2658.md) · *ft*
 - [Indonesia plans to list unit of flagship oil group Pertamina this year](2fc71ec8-0502-428d-9aa3-63c75df043e1.md) · *markets*
@@ -72,13 +72,16 @@
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](923d3ab9-202f-47c1-92fd-61996015541d.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](97cfab82-06c6-41cc-bc25-fe84b41ef76b.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](a1da7cc7-ef1d-4dc2-9b2e-c28a0cd6100b.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](a92a2641-f776-444f-a031-4df29c8060fe.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](ac118930-e94f-4635-bfaa-52f23f05a883.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](b7243165-5679-4357-9906-6a325960d35f.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](ba5d2cf0-4463-4041-a46e-f4e54548d0ab.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](bca559bf-0fee-4b1e-bdf8-a829b2e5383a.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](c03ba13e-b2df-4688-9022-4bdbdb8bd9ce.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](c566848a-ac6d-40d2-afb3-68268703c25c.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](c80b10b1-62c8-453d-9551-687ae8a1bae2.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](cf557971-4a33-4a57-8df3-a25691b6bbc9.md) · *ft*
+- [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](e3d0b9f6-c228-4780-b199-a313e4173cc0.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](f670c539-d0ef-4c43-9c25-398320f54b7a.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](f886ec18-e7eb-4f15-94bf-9a37327a0395.md) · *ft*
 - [Live news updates from October 10: Russian air strikes hit Kyiv, Musk’s Taiwan plan draws Beijing support](fb8df22a-3adb-40e7-9f8b-0004b6ba2d9b.md) · *ft*

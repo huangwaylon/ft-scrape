@@ -1,12 +1,13 @@
 # 2022
 
-38045 articles · [all years](../README.md)
+39855 articles · [all years](../README.md)
 
 | Month | Articles |
 |---|---|
-| [November](11/) | 811 |
-| [October](10/) | 3449 |
-| [September](09/) | 3771 |
+| [December](12/) | 105 |
+| [November](11/) | 2105 |
+| [October](10/) | 3818 |
+| [September](09/) | 3813 |
 | [August](08/) | 3365 |
 | [July](07/) | 3762 |
 | [June](06/) | 3755 |

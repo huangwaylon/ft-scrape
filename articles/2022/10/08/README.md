@@ -1,6 +1,6 @@
 # 2022-10-08
 
-37 articles · [October 2022](../README.md)
+38 articles · [October 2022](../README.md)
 
 - [How bond market mayhem set off a pension ‘time bomb’](93e3cd70-ee96-44d1-861d-a01e066b34a5.md) · *markets*
 - [Ashmore battles client defections as emerging markets face bumpy ride](427b8854-7b1b-4724-998b-57c08d29be41.md) · *markets*
@@ -21,6 +21,7 @@
 - [Carbon counter: fog of war is clouding environmental damage](d5bfe9da-e406-4860-8a9a-bf1915429f2a.md) · *markets* (lex)
 - [Transylvanian tales: a homewares range inspired by folk art](93a5de0e-d0ee-40d5-a08f-9b330f5dc0b5.md) · *ft*
 - [The home in 50 objects from around the world #49: the tartan blanket](f048cc84-b228-4176-8969-f2eec652f5bc.md) · *ft*
+- [US warns Hong Kong over oligarch’s superyacht docked in its waters](2e872ca1-54dc-48b0-8477-a8976cb9d7aa.md) · *markets* (equities)
 - [Russia’s bridge to Crimea severely damaged by explosion](d3db052a-2471-4c45-849d-21c58e58ffd9.md) · *ft*
 - [Climate graphic of the week: EU payments for Russian fuel since war reach beyond €100bn](3c44c7b6-c439-4b28-bf3c-4f420cdfa404.md) · *markets*
 - [European Super League holdouts gear up for a reboot](8ff8c709-904b-411c-b0bc-5a235c5f871b.md) · *ft*

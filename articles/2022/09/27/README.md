@@ -1,6 +1,6 @@
 # 2022-09-27
 
-155 articles · [September 2022](../README.md)
+157 articles · [September 2022](../README.md)
 
 - [‘Sense of crisis’ has gripped South Korean chip industry, warns minister](8cb19bee-eb96-44b8-9474-bf25be979281.md) · *technology*
 - [Nasa successfully smashes satellite into asteroid in first deflection mission](941ca564-4ca9-47d2-af48-d52aee874005.md) · *ft*
@@ -142,8 +142,10 @@
 - [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](e7e0f8b3-4e44-4325-8efa-b7290e3ab56e.md) · *ft*
 - [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](ec82b5c7-6711-4291-a176-b49cb42efa58.md) · *ft*
 - [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](efcc1347-92e4-42f6-87b2-dc75da246984.md) · *ft*
+- [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](f035006c-6ecc-4015-9100-fba792b51ca5.md) · *ft*
 - [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](f2c33338-550a-4b98-8cb7-eced3cf43f41.md) · *ft*
 - [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](f4c5b99f-a10b-486d-a60f-bca8c812dce4.md) · *ft*
+- [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](f4dc4161-a4ee-4605-955e-fc5c46250c40.md) · *ft*
 - [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](f776131a-10d5-425c-9969-2d0213d0d880.md) · *ft*
 - [Live news updates from September 28: Hurricane Ian hits Florida, US offers Ukraine $1.1bn in lethal aid](ff969c54-ad82-4931-b002-a3f17056fbd2.md) · *ft*
 - [FT Crossword: Number 17,211](fd0b2260-1b5f-440e-80ba-8d22d03c7ebd.md) · *ft*

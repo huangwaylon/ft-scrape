@@ -1,13 +1,15 @@
 # 2022-09-29
 
-144 articles · [September 2022](../README.md)
+159 articles · [September 2022](../README.md)
 
 - [Pound plummets despite Bank of England moves](51a6aa92-3c69-4242-87c0-66a6ded4d44e.md) · *ft*
+- [Paraguay calls for Taiwan to invest $1bn to remain allies](9d752c51-2c3d-4f93-85c1-49b4d663f075.md) · *ft*
 - [Adani plans to boost free float after shares surge 3,338% in three years](cdc60a6f-9cd7-4fc5-872c-9b0e67bd657f.md) · *markets* (equities)
 - [China’s Communist party at the forefront as Xi Jinping’s coronation looms](3b9d85e4-ef3a-4d3e-9555-3fd9ebccd27f.md) · *ft*
 - [Mars’ outgoing CEO on succession, family businesses and eating his own dog food](1bca0b45-4c86-4be2-b61a-b506a33a0e58.md) · *ft*
 - [The IMF’s arrears lending policy: Just Use It](8b9340a5-b4ca-4e1f-b4b7-cb5003fdb27e.md) · *alphaville*
 - [The jeopardy for banks in Kwarteng’s City chaos](e5b31d34-0541-43ec-856a-57046c781335.md) · *ft*
+- [M&A flurry and IPO drought spark fears for UK stock market](1fe43411-03ad-41d4-8c58-082fcb54ec13.md) · *markets* (equities)
 - [Legal businesses branch out to meet demand](d622a0af-8447-4173-985e-8112dc288f33.md) · *ft*
 - [‘In Tel Aviv people live life at 100 per cent’](a44dbcba-5c30-47ac-9140-498f990a513a.md) · *ft*
 - [The remaking of Europe](e4dc80c0-ab3a-47dd-a9ee-265d715bdc13.md) · *ft*
@@ -35,18 +37,21 @@
 - [Learning to love the long end, part 2](e2b5263a-ef6e-48c4-a502-a147952191f2.md) · *unhedged* (markets)
 - [Wall Street chiefs stage return to Hong Kong after city scraps quarantine](de5b7536-39c9-4331-ba35-e31b3b0fbbfa.md) · *ft*
 - [LDI: the better mousetrap that almost broke the UK](f4a728a5-0179-48bd-b292-f48e30f8603c.md) · *alphaville* (markets)
+- [Retailer Next trims forecasts and warns on sterling weakness](976f2fc6-ee71-4e79-b8fb-66a6060fe3fe.md) · *ft*
 - [Further reading](60c29cbb-8da2-46ec-bd46-9aaacea5a690.md) · *alphaville*
 - [Emmanuel Macron buckles on raising France’s retirement age in budget bill](cf3eff53-2dfb-4530-a756-1e1361990d7d.md) · *ft*
 - [Porsche shares climb after €75bn listing to defy grim market](11d7258d-9344-4aa3-94a0-e729a10d6c79.md) · *markets* (equities)
 - [Global stocks and bonds fall as boost from BoE intervention wanes](c47e4d26-4bd5-45e5-9303-b0e0bdd3c2f6.md) · *markets* (equities)
 - [China’s military companies seek new backers and the metaverse gets bigger](1bff538e-4b0f-4c2a-a063-76ee4b45734e.md) · *technology*
 - [M&G’s new chief will not pursue a break-up of the group](b6091752-2ff3-40f1-a6ef-cc4b47cdfe27.md) · *markets*
+- [German inflation hits 70-year high as economists warn of deep recession risk](877ecb30-b884-42d0-afc4-17b7d404a5a1.md) · *ft*
 - [Real terms benefits cuts would save very little, but cost dearly](43c8d081-4836-41a8-ba93-4c56768baaa7.md) · *ft*
 - [Liz Truss faces growing Tory pressure as Labour opens 33-point poll lead](55f01f1d-b16d-417e-9738-5155ee81aa10.md) · *markets*
 - [What will the end of IR35 reforms mean for contractors?](885b51a2-1d75-40ff-8f36-787ee232b0d0.md) · *ft*
 - [Pub group Mitchells & Butlers warns of hit from energy costs](65a45d93-471f-45da-9b02-f7e58efe584f.md) · *ft*
 - [BlackRock executive defends pensions strategy that fuelled UK crisis](e2dfb060-a578-45a1-865f-e2e05d86990a.md) · *markets*
 - [Haiti crisis deepens amid fuel protests and gang warfare](d78f364e-1f89-4edf-8d76-aa9a553a9e48.md) · *ft*
+- [How the EU got its mojo back](061fe980-6383-44bb-aebe-bd366e3ad3e6.md) · *ft*
 - [Sotheby’s gets $100mn collection of postwar art](bad32bd2-c918-4c1b-a42d-481665f915b8.md) · *ft*
 - [Why fashionable restaurants are becoming more alike](c05d7eb9-81d0-4c34-a835-b003a3d9c935.md) · *ft*
 - [What we can learn from the past week’s market ructions](0db09cf1-e7e5-4361-bbfb-a3ba56444d43.md) · *markets*
@@ -57,23 +62,30 @@
 - [Catalan government narrowly avoids collapse](cabc27b8-47f2-4be6-8f47-b7674618ec51.md) · *ft*
 - [Director Stephen Frears: ‘Hollywood was like making films in a circus. But I got back alive’](6a915e52-be1a-475d-ac55-67f7875cf1fe.md) · *ft*
 - [US oil industry braces for recession](9ef3817e-c7c0-4f93-bd06-5e6bd8736cde.md) · *markets*
+- [LDI: where’s the exposure?](a5106b84-ca28-4e81-99f8-0106322afc11.md) · *alphaville* (markets)
 - [Capricorn scraps Tullow merger to pursue deal with Israel’s NewMed](41f6420c-d60e-47a3-bbf5-629d9733d9c2.md) · *ft*
 - [Lessons for Truss when economic orthodoxy bites back](f1f27816-b0ca-4b66-a8fe-cce74c3b0af2.md) · *ft*
 - [Adani Enterprises: risks of following world’s third-richest man](efb82dc0-b1f4-4fbe-a9f7-4dd4168faee3.md) · *lex*
 - [Active fund strategies bear brunt of outflows in Europe](259d68a0-a535-45ed-93b2-5874fbb2c4ec.md) · *markets*
+- [BP faces growing scrutiny over latest fatal accident in US](a64c0568-a76d-47b5-9d49-7dc2780d5adc.md) · *markets*
 - [Nord Stream gas leaks examined by scientists for climate damage](3684bf05-df3e-4c45-b325-a72d00b8c99f.md) · *markets*
 - [The Story of Russia by Orlando Figes — the past that shapes Putin’s rule](0b86b26b-7f95-4813-beb9-cb2e19db3c06.md) · *ft*
+- [Bank of Ireland fined €100.5mn over tracker mortgage scandal](a0628bc4-23e3-4ca0-9ebc-0af13f323b80.md) · *ft*
+- [Mexico/remittances: flow of cash hints at heat in US economy](0ff18d12-2fea-4bdd-8918-f652cdb25917.md) · *lex*
 - [Next chief Simon Wolfson says he flagged LDI concerns to Bank of England](5802c53b-3130-462c-8fb3-e3e6203f10a7.md) · *markets*
+- [US pledges $210mn to Pacific Islands to counter China’s influence](b1d202b2-7efe-49e7-a8a2-7e6c2316cf44.md) · *ft*
 - [Everything must go — Pharrell Williams is selling off his legacy](642245ef-046b-47d9-a0b7-37f61c5f5d2f.md) · *ft*
 - [Lessons from the UK pension fund shock](f8fa8ea8-6205-4698-be3a-99112148d617.md) · *markets*
 - [Is US industrial policy undergoing Japanification?](5c2f8bd2-e586-435c-9a0c-2ec16552138d.md) · *ft*
 - [The ‘chip choke’ on China may breathe air into semiconductor industry](a8d0389a-4f88-4470-8cb1-79c083e65249.md) · *technology*
 - [Brazil’s imperfect presidential election](8d083fa7-e7cb-4483-ba79-3bb2f1d1bd27.md) · *ft-view*
+- [“The pound has blown up,” says Erdoğan](3bd57623-a01e-4fb9-a73d-4ea1dc1fa95e.md) · *alphaville* (markets)
 - [The Romantic by William Boyd — a wild ride across the 19th century](6d4a364a-b6ea-4a63-a878-951002056afe.md) · *ft*
 - [Germany deploys ‘economic clout’ with €200bn energy aid package](a14c4ae4-c513-46c1-b427-23a5e046703b.md) · *ft*
 - [Sultan’s heirs expand efforts to seize Petronas assets](2cc66085-c449-48a7-b79a-0feeaae45064.md) · *ft*
 - [Blackrock froze pension hedges at height of UK market tumult](0f32fdf3-8823-4a9c-ba70-d087860cfe6c.md) · *markets*
 - [Marcus Mumford confronts a painful past in solo debut Self-Titled — album review](e02e57f8-1c2f-44a7-9e65-aa1912d9cd3a.md) · *ft*
+- [Russia’s cyber war that wasn’t](1315165d-3986-4671-972f-c1ce04104560.md) · *alphaville* (technology)
 - [Stop making excuses — the UK’s troubles are self-inflicted](bf63fc24-07e2-408e-b0bb-e89cf634c47c.md) · *ft*
 - [Leicester’s communal violence reverberates across continents](e2705c0e-ab02-4ed7-b8d9-e3576039b619.md) · *ft*
 - [French state picks new boss for embattled EDF](43a1dbd8-fbf0-420e-919e-e9b67bf8305d.md) · *ft*
@@ -83,6 +95,7 @@
 - [UK mortgages: rate rises are hitting home](94b7350f-30d2-42be-b7a6-7835c4ef30e1.md) · *lex*
 - [18 buys for now and zen](d1d645e7-8707-4558-872d-e80fa8f464b6.md) · *ft*
 - [Everton owner Farhad Moshiri in talks to sell club to US businessman](53c17410-a42e-4549-874b-fdc71db6c67d.md) · *ft*
+- [Mrs Harris Goes to Paris film review — Lesley Manville wears 1950s fashion role with panache](a594a462-5a87-4dc8-a4c7-fd5f9f0c0276.md) · *ft*
 - [The Greatest Beer Run Ever film review — a fizzy, yeasty brew](0f45ee6a-19c3-481f-9e94-f3f7b2252ea0.md) · *ft*
 - [Athena film review — Paris banlieue warfare made grandly cinematic](1d6287d2-6b51-4ad8-bbc5-6734070732fe.md) · *ft*
 - [Midwives film review — complex portrait of a Buddhist and Rohingya odd couple](8b572a27-ef77-4ea1-b675-69daa30151c0.md) · *ft*
@@ -94,12 +107,14 @@
 - [Criminal barristers to vote on new legal aid pay deal to end strike](baa8bdda-2043-4a41-95ea-aa1aec111a9e.md) · *ft*
 - [BBC World Service to cut 400 jobs in funding squeeze](12be030f-b4da-401b-adb4-2c5588a8bcb2.md) · *ft*
 - [Kwarteng must publish UK economic forecasts by end of October, senior Tory urges](d16a37b5-b3e8-4ff7-9e13-23c900157340.md) · *ft*
+- [SoftBank sheds 30% of Vision Fund staff as it seeks to cut costs](204c5d76-f55c-405c-b17a-be61f1a083f8.md) · *technology*
 - [Bed, Bath, and Beyond: retailer fights against reckoning](89baae7d-f393-42af-8607-c9862ca012df.md) · *lex*
 - [Who was watching the time-bomb in the pensions industry?](8eef221f-7caa-432c-a4c1-d36b2174f919.md) · *markets*
 - [BoE under pressure over pensions ‘time-bomb’](dba401a8-609c-46b9-b270-78ec2556bd45.md) · *markets*
 - [FCA contacts banks following huge withdrawal of mortgage deals](d9a62b84-4a51-40d6-9002-a1310ce3c8dc.md) · *ft*
 - [Spectre of return to austerity raises alarm in Whitehall](b2b69e74-311a-46ff-a1c4-81b1880fd6f8.md) · *ft*
 - [Russian oligarch Oleg Deripaska charged with violating US sanctions](92f0690e-97f9-4925-9652-653d4e025e8d.md) · *ft*
+- [Liz Truss to attend inaugural meeting of new European political group](98fb0e93-5af2-49b6-b5d4-310ff1f28042.md) · *ft*
 - [Google to shut Stadia cloud games streaming service](4f613b90-4646-49dd-83a3-ff796d12f3a9.md) · *technology*
 - [Meta announces hiring freeze amid advertising slump](c2b625ce-ce6a-4fbf-ade5-697e9f5a7062.md) · *technology*
 - [FirstFT: Meta to freeze hiring as advertising slumps](a92dfa83-1f7e-4a08-ac38-fe9a2ea5c3b1.md) · *ft*

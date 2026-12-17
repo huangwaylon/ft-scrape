@@ -1,7 +1,8 @@
 # 2022-10-12
 
-152 articles · [October 2022](../README.md)
+163 articles · [October 2022](../README.md)
 
+- [Letter: On this measure, the Fed is already in negative equity](e961376f-1c36-4ef2-aa34-90997dbf0ad6.md) · *ft*
 - [Letter: Kwarteng’s Budget would have hit gilts without LDI](44714b6e-19ec-4d9a-9568-2620b5b6209c.md) · *gillian-tett*
 - [Bank of England acts to calm markets](dc4c2463-1053-4b97-ac65-d51f70e978c5.md) · *ft*
 - [India stocks outperform as local retail demand surges](99103806-ea00-4d46-b776-149c2c01a480.md) · *markets* (equities)
@@ -16,6 +17,7 @@
 - [Young women push for greater representation in the climate debate](1d646687-f529-4c5e-9d11-aa53c64e3a89.md) · *ft*
 - [Corporate abortion policies further complicate choices for female staff](b6e3a666-3107-4c7a-90f7-6685d72b2e08.md) · *ft*
 - [Women are on the front lines of climate change — so let them steer the response](43bfa469-d927-4f85-8785-dff340182839.md) · *ft*
+- [Is Holland the next LDI shoe to drop?](e142dee5-d645-4014-ab25-7c22bd5062bc.md) · *alphaville* (markets)
 - [First jobs: how did your early work experience shape your career?](3ee64190-680f-4684-a08f-1bc4f6a15d2f.md) · *ft*
 - [UK insurers set to take on more company pension schemes](89c534b1-ff2c-4ee1-861c-11e664860132.md) · *markets*
 - [Expert witnesses: where are all the women?](baff530f-1088-4aac-86bd-e9ebb80e8c89.md) · *ft*
@@ -43,6 +45,7 @@
 - [Four steps that the Bank of England could take to repair the gilt market](d6c5ac81-f31c-4c8f-bbb2-3e8e45528947.md) · *markets*
 - [Megathreats by Nouriel Roubini — an avalanche of coming disasters](3be78531-a7f9-4045-9ac8-88ca64210f59.md) · *ft*
 - [EU may need budget top-up for Ukraine, energy crisis](25a58109-a6ee-4880-8534-6ff1a53105c2.md) · *ft*
+- [Bailey’s gambit](d3033997-4fa6-42e4-948b-e6a48f479ddb.md) · *unhedged* (markets)
 - [UK economy shrank in August as cost of living crisis bites](0220ef6e-8849-4e0e-97e5-af94384644d3.md) · *ft*
 - [New Zealand farmers angered by ‘fart tax’ plan](7942faf0-2026-49b6-9ffa-12dd2697456e.md) · *ft*
 - [Further reading](5c4c1fc7-a0ba-4e80-9c2a-33bc38921a9f.md) · *alphaville*
@@ -69,6 +72,7 @@
 - [The world is starting to hate the Fed](2f5af583-2250-4908-9dc7-7edf458c8996.md) · *ft*
 - [IMF urges governments to rein in spending or risk investors’ mistrust](a530b366-a432-4413-ac3b-ea62b61a80cd.md) · *ft*
 - [As Hong Kong scrapped its Covid curbs, I boarded the bus to lock-up](2d294be0-106f-4b8c-9aa1-7bb8a3b73424.md) · *ft*
+- [TripActions: fundraising shows complexity of private market downturn](f11a84f2-4022-4d32-a747-452a29d8f34f.md) · *lex* (technology)
 - [Binance made ‘grossly inaccurate’ UK filings, joint venture partners allege](3fb2f6cf-e132-43f4-9d6a-34fd13eb8991.md) · *markets*
 - [UK wildlife groups condemn Liz Truss’s ‘attack on nature’](270e45af-e76c-4518-a5b1-a4b3521487d0.md) · *ft*
 - [‘A self-inflicted lockdown’: the cost of living crisis puts lives on hold](d7a284d7-f117-4628-bd5a-92569e03e505.md) · *ft*
@@ -79,8 +83,10 @@
 - [Human-to-rat brain tissue implant boosts psychiatric disease research](665f5696-22a0-4f7b-b24c-e6384ece81c7.md) · *technology*
 - [The defiance of Ukraine’s railways and how they #KeepRunning](93cc9d24-4131-4bdd-8b21-14faca36b211.md) · *gillian-tett*
 - [Liz Truss under pressure from Tory MPs to rewrite ‘mini’ Budget](23eb24d3-5668-4fb0-adcd-c493e737d2e9.md) · *ft*
+- [Germany blames Putin for pushing economy towards recession](f3b9362d-4183-4478-a838-12c44ee5a025.md) · *ft*
 - [Investors call for urgent clarity on level of UK energy windfall tax](9abc256c-37b7-49d5-92b8-1142c8783571.md) · *ft*
 - [Fintechs have made people’s lives unnecessarily complicated](85b24b15-8002-42af-8ae8-aadd7b5a06f3.md) · *markets*
+- [Command by Lawrence Freedman — the politics of the battlefield](db7e8609-0bcb-4914-a993-3122363f6cd6.md) · *ft*
 - [Vladimir Putin suggests Nord Stream gas exports to Europe could be restored](228ca694-3edf-49c1-9a41-17175683ddff.md) · *markets*
 - [Beware of ‘ghost job’ listings](b66d20c3-7f9a-4649-925c-3b4bb56fed93.md) · *ft*
 - [Cartier makes waves with its golden ‘Pebble’](e2f5ccf1-6297-4f87-8e20-d41d7e53e7a9.md) · *ft*
@@ -119,13 +125,16 @@
 - [Live news updates from October 13: US inflation comes in at 8.2%, Twitter claims Musk being investigated by US authorities](5aece451-6c06-4eb9-b377-2d4b3825964d.md) · *ft*
 - [Live news updates from October 13: US inflation comes in at 8.2%, Twitter claims Musk being investigated by US authorities](5bbd6c96-d2a3-4c00-bd78-dda38f931bed.md) · *ft*
 - [Live news updates from October 13: US inflation comes in at 8.2%, Twitter claims Musk being investigated by US authorities](5c5a5822-b189-40ea-a74c-c7ca02e37fa5.md) · *ft*
+- [Live news updates from October 13: US inflation comes in at 8.2%, Twitter claims Musk being investigated by US authorities](5cec3660-a53b-4203-8e7c-43869557dcab.md) · *ft*
 - [Live news updates from October 13: US inflation comes in at 8.2%, Twitter claims Musk being investigated by US authorities](5e5f65a7-7d53-449a-9573-c5534a58e6d8.md) · *ft*
 - [Live news updates from October 13: US inflation comes in at 8.2%, Twitter claims Musk being investigated by US authorities](5f5256ec-6835-4862-bf1d-0b4325c114b8.md) · *ft*
 - [Live news updates from October 13: US inflation comes in at 8.2%, Twitter claims Musk being investigated by US authorities](63c26570-aa78-444b-a757-d18f6674e596.md) · *ft*
 - [Live news updates from October 13: US inflation comes in at 8.2%, Twitter claims Musk being investigated by US authorities](645a90b2-88a5-48f8-a8f2-146ec6bd8860.md) · *ft*
 - [Live news updates from October 13: US inflation comes in at 8.2%, Twitter claims Musk being investigated by US authorities](672d493f-ac67-462a-a0b0-da0e9a561062.md) · *ft*
 - [Live news updates from October 13: US inflation comes in at 8.2%, Twitter claims Musk being investigated by US authorities](72156ed1-b2f4-4c26-85f1-a34a78cf823b.md) · *ft*
+- [Live news updates from October 13: US inflation comes in at 8.2%, Twitter claims Musk being investigated by US authorities](750e1543-5134-4934-aef4-5e14dad34005.md) · *ft*
 - [Live news updates from October 13: US inflation comes in at 8.2%, Twitter claims Musk being investigated by US authorities](763ccfc2-33be-4756-9c6b-8dad848121cb.md) · *ft*
+- [Live news updates from October 13: US inflation comes in at 8.2%, Twitter claims Musk being investigated by US authorities](770af62a-574a-447a-8d9a-5c2015608d88.md) · *ft*
 - [Live news updates from October 13: US inflation comes in at 8.2%, Twitter claims Musk being investigated by US authorities](8498dcee-6c02-4d4a-a5c4-b6c3bb64c29b.md) · *ft*
 - [Live news updates from October 13: US inflation comes in at 8.2%, Twitter claims Musk being investigated by US authorities](85dd260d-68e0-43d3-b429-29cbd7ad4c00.md) · *ft*
 - [Live news updates from October 13: US inflation comes in at 8.2%, Twitter claims Musk being investigated by US authorities](8f3bef82-365e-4f7f-8a6a-936f27e268a9.md) · *ft*
@@ -141,8 +150,10 @@
 - [Live news updates from October 13: US inflation comes in at 8.2%, Twitter claims Musk being investigated by US authorities](c99dfe71-753c-4472-8380-4226f75e6ede.md) · *ft*
 - [Live news updates from October 13: US inflation comes in at 8.2%, Twitter claims Musk being investigated by US authorities](d063d998-1671-4afe-9e43-7dea2bb8c4ff.md) · *ft*
 - [Live news updates from October 13: US inflation comes in at 8.2%, Twitter claims Musk being investigated by US authorities](de34f036-dfc2-462d-84b3-189e4be8f05a.md) · *ft*
+- [Live news updates from October 13: US inflation comes in at 8.2%, Twitter claims Musk being investigated by US authorities](e34be253-11c7-4127-8f54-293a3c75b756.md) · *ft*
 - [Live news updates from October 13: US inflation comes in at 8.2%, Twitter claims Musk being investigated by US authorities](e5ef057a-716e-4189-8667-d4330723cbfa.md) · *ft*
 - [Live news updates from October 13: US inflation comes in at 8.2%, Twitter claims Musk being investigated by US authorities](f2f9cc48-6cd3-46b9-b74e-1d66e2aca655.md) · *ft*
+- [Live news updates from October 13: US inflation comes in at 8.2%, Twitter claims Musk being investigated by US authorities](f90c1a97-6ab9-4fa8-b14d-8310ee95e3ba.md) · *ft*
 - [Live news updates from October 13: US inflation comes in at 8.2%, Twitter claims Musk being investigated by US authorities](ffb2f6b6-86c4-4053-a5ae-f33947365fd5.md) · *ft*
 - [Letter: Schiller’s stability quote](9d67a82a-d670-4dc4-b680-980734d7d344.md) · *ft*
 - [Letter: Health tech industry wants action on post-Brexit regulations](9b1d641f-0264-4b1a-969a-d8d1789854c6.md) · *ft*

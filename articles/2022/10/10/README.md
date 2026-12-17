@@ -1,6 +1,6 @@
 # 2022-10-10
 
-146 articles · [October 2022](../README.md)
+156 articles · [October 2022](../README.md)
 
 - [Letter: Stop fretting over LDI, that horse has bolted](b291c3a5-ce3e-464e-aad5-11bc18c01f4a.md) · *ft*
 - [Letter: Some apprenticeships woo more pupils than Oxbridge](cbfa49c6-f8bf-404a-a2a6-7b073f4d7286.md) · *ft*
@@ -19,6 +19,7 @@
 - [Saudi Arabia wealth fund commits $2.3bn to football sponsorships](ce556bac-30cc-49c6-b883-5cab67ce5379.md) · *ft*
 - [Campaign to make Big Tech pay for telecoms networks gathers pace](cb8d8dfa-5e8c-4dd7-b9c7-7535a52be5a0.md) · *technology*
 - [Renewables companies warn UK revenue cap could deter investment](ffb515dc-ac33-4b9e-adde-184a6dcdeeca.md) · *ft*
+- [Tragedy in paradise tells a story of human incompetence and greed](eb66b930-be1b-40c9-9fe4-8974444ad903.md) · *ft*
 - [Egypt’s climate activists fear consequences of COP27 protest](78c54f80-9c39-4c93-bb05-6571b597d534.md) · *ft*
 - [Pearson now a ‘growth stock’ as it bids to be digital-first education group](14434080-3d18-4383-8646-d35722bccd48.md) · *ft*
 - [Jason Furman: ‘Everyone should wake up every morning figuring out how to get paid more’](ece81955-451d-48b2-84ef-8ca739ab72e9.md) · *ft*
@@ -28,6 +29,9 @@
 - [China chip stocks lose $8.6bn in wipeout due to US export controls](63a408cf-b4cc-4825-a6aa-ad829142e335.md) · *markets* (equities, technology)
 - [The Walk-In, ITV review — alarming tale of a former far-right extremist](8f617c0f-14da-4ad6-9741-9461257c6f34.md) · *ft*
 - [The deal that showed Musk how hard it would be to exit Twitter bid](0b697b29-2727-4749-8837-bfc3ae78cc15.md) · *technology*
+- [Russia 1985-1999 TraumaZone — Adam Curtis’s exceptional collage of conflict and collapse](9f1ba82f-33fe-4a24-820e-01ecb209c5d2.md) · *ft*
+- [Ask a stylist: how do I find a jacket that suits my shape?](933bc532-e245-46b8-9f80-1cd9690a54c2.md) · *ft*
+- [Iranian celebrities fan flames of anti-regime protests](eedfd315-b14e-46ea-9bf3-ff08833c9ff1.md) · *technology*
 - [US and Germany lead calls for climate action at World Bank meetings](8c417e31-66b4-44a4-bf9c-c382541fc8f2.md) · *ft*
 - [A design lover’s guide to Toronto](522bce40-e4dd-4f0a-89c4-098c134894e7.md) · *ft*
 - [The joy of birds](ed161207-9646-40f8-839d-70b7e831108b.md) · *ft*
@@ -45,6 +49,7 @@
 - [Are central banks going bankrupt?](ddc5d867-59fe-4c9b-a588-4066304318b6.md) · *alphaville*
 - [EU accelerates talks on lower gas prices from alternative suppliers](ae0a6891-32ec-4f94-9ef8-9f736a6509ea.md) · *ft*
 - [Asset Management: How bond market mayhem set off a pension ‘time bomb’](47466c70-d094-44ac-9477-5a1433935042.md) · *markets*
+- [Picking risks](e7121aff-9dce-4724-b4d5-e669d1517b48.md) · *unhedged* (markets)
 - [Ailing lender Monte dei Paschi explores options as €2.5bn cash call falters](70ce7802-0d56-43ed-a7f6-7a00895df97c.md) · *ft*
 - [Vladimir Putin says Russia launched strikes on Ukraine over Crimea bridge explosion](24da8f9c-e27b-4522-a520-d2d29f8f2469.md) · *ft*
 - [Tesla hits China sales record as Beijing praises Musk’s Taiwan proposal](5be43694-0f72-4e6a-9264-6856e458fe6b.md) · *ft*
@@ -54,7 +59,9 @@
 - [US banks to set aside $4bn for potential losses from bad loans](dded71a6-2637-45ec-b8b5-da0154455c8b.md) · *ft*
 - [Wall Street stocks drop ahead of fresh round of corporate earnings](f660095b-b507-4ebc-b46f-65168d1ef520.md) · *markets* (equities)
 - [Truss vs the ‘anti-growth’ coalition](747a56db-2d09-49ff-8604-ce863693cd31.md) · *ft*
+- [Bank of England steps once more unto the breach](9ac0063a-40cd-4478-bea3-509fde700d80.md) · *alphaville* (markets)
 - [Inside Politics: Speculation swirls around Truss and her leadership](64b4bb59-1500-40c9-9b83-d7f70052939f.md) · *ft*
+- [Barristers end strike after accepting improved legal aid deal in England](fd6d404b-3e7f-425a-a48e-9404ca0f0691.md) · *ft*
 - [Veteran picked as top Treasury mandarin in Truss U-turn](15a5c17c-1f94-4064-b09a-338e420b2baf.md) · *ft*
 - [Greggs: searching for the recipe for resilience](07fb51a5-0d0a-4e8d-8d62-ec668177ce1c.md) · *lex*
 - [Hydrogen fund Hy24 raises €2bn as investors seek to tap clean energy shift](b47465da-6167-4da1-bafc-334a398f907a.md) · *ft*
@@ -62,6 +69,7 @@
 - [Chip embargo: US curbs will arrest development of Chinese tech](fdfbf5d2-0d24-46c7-b319-f524a72cff4d.md) · *lex* (technology)
 - [Alexander Whitley’s Anti-Body — digital dance project is weirdly retro](acd3befb-2838-4a3c-937b-6acd1b650f87.md) · *ft*
 - [Why I’d rather have Liz Truss than Xi Jinping as a leader](a04cd693-d833-4890-96d5-1bc8f55e4fc0.md) · *ft*
+- [Ex-Federal Reserve chair Ben Bernanke wins Nobel economics prize for work on banks](b1926fc0-f4c6-49fe-a2d3-1745203b32e4.md) · *ft*
 - [UK companies face bigger cash calls from pension funds after LDI crunch](a58adfee-ed0b-40fd-8f6b-01cec1a8b8cb.md) · *markets*
 - [The policy that shall not be named](93c0a055-c31f-467d-8755-7e383a2a27b5.md) · *ft*
 - [David Malpass: a marked man?](0c239839-9800-49c2-afc5-ca832ff18227.md) · *markets* (gillian-tett)
@@ -108,8 +116,10 @@
 - [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](15ed24a1-fd09-4c84-9c01-7359b752e103.md) · *ft*
 - [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](1aaf7e98-cc20-417a-9fd5-18f81989f754.md) · *ft*
 - [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](20417fd0-0841-45b2-990f-3d53b8103e9d.md) · *ft*
+- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](2771c1ff-571c-4c01-9cb3-a2ebf7eab7fd.md) · *ft*
 - [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](2b0adcdd-3da2-41e1-a993-8805b0f71061.md) · *ft*
 - [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](3ee4a249-f755-4c50-bda1-4b854a2dac32.md) · *ft*
+- [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](3f5249e8-62b3-49c6-a3cb-a21a39439111.md) · *ft*
 - [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](4277c4f3-e301-467c-9872-7d7fb330fe17.md) · *ft*
 - [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](44db2cab-2145-4110-a0c0-4eed5d30c7dc.md) · *ft*
 - [Live news updates from October 11: Nato to hold nuclear exercise, UK unemployment hits 48-year low](4503b4e6-e5c3-43e9-bdb4-b5e90bdc4bf0.md) · *ft*

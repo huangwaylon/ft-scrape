@@ -1,9 +1,10 @@
 # 2022-10-19
 
-131 articles · [October 2022](../README.md)
+143 articles · [October 2022](../README.md)
 
 - [Pakistan seeks billions in loans for ‘mega undertakings’ after floods](f6235051-c569-4039-aa0a-35b26ca8b673.md) · *ft*
 - [Latest chancellor, Jeremy Hunt, warns of eye-watering public spending cuts](f1d610e6-7c2c-4d9f-afb5-598b55060b99.md) · *ft*
+- [Letter: Now is the right time to lift the Iran sanctions](ede80935-299f-4dc1-b846-27f06f4dfa3e.md) · *ft*
 - [Jeremy Hunt reinforces return to ‘orthodoxy’ with Economic Advisory Council](b4814dac-3333-4b3f-9fb2-13c29bc9578f.md) · *ft*
 - [This is a terrible time to overhaul debt advice services](0a37e0d1-aace-4202-8274-0e140fefe722.md) · *markets*
 - [Asian art and luxury buying boom](987f5b86-3430-41ce-9dbc-da6c15b28c42.md) · *ft*
@@ -26,10 +27,12 @@
 - [Erdoğan gears up for huge pre-election spending spree in Turkey](b8ed297d-c054-4454-878b-e07656e764aa.md) · *ft*
 - [‘It’s the wild west’: KPMG Saudi Arabia](cfee4d27-a038-4680-8e7f-2809568e2eaa.md) · *ft*
 - [Hedge fund VR Capital resists Ukraine’s Naftogaz restructuring](d7eaa7f7-5549-4904-a431-19b0e7518c2c.md) · *ft*
+- [Rupert Murdoch faces sceptical investors in bid to reunite empire](e0c40b17-a0ab-4dbe-aa6c-2c4f860b2899.md) · *ft*
 - [Why should we care about TS Eliot’s The Waste Land?](210d7f37-115e-4197-b392-ffb094ed2699.md) · *ft*
 - [Did China miss its chance to fix its economy?](16a15ed7-fbb1-4087-bd85-94357bd9d7af.md) · *ft*
 - [Letter: ‘Nanny state’ jibe puts politics on naughty chair](aae4c7f8-7bcd-4392-8b55-1f6e1bde5623.md) · *ft*
 - [Amazon launches UK portal for buying insurance](c68373ad-4deb-46f8-afaf-90a79de84862.md) · *technology*
+- [Letter: Give Ukraine the arms it needs to defeat Putin’s invasion](1f5a67d6-8372-44ec-aea2-75f0fd641f33.md) · *ft*
 - [Can John Lewis’s first fashion director deliver style as well as sales?](35ba5210-0dba-4409-94f8-67e6f856be92.md) · *ft*
 - [A silver lining to Russia’s sanctions-busting clause?](36119b6d-770d-4466-8fe5-06728db7fe07.md) · *alphaville* (markets)
 - [Rising borrowing costs put strain on EU budget](2511230a-9174-4b08-a5b6-2f59025aca4e.md) · *ft*
@@ -51,16 +54,19 @@
 - [‘We look to empower black businesses to make a positive difference’](f0a4043c-e8f9-4eae-a102-b0455e6bbd5f.md) · *ft*
 - [Swiss Re: a bulwark against natural disasters](c9ca86b1-8718-433e-a120-142bfb7980ed.md) · *lex*
 - [Putin’s war drives corporate litigation risks](e6a44f3e-3c43-4d93-9876-7508c2837604.md) · *markets*
+- [My search for the perfect suit](2a7735e7-8a1d-49f7-b59e-3717475aab99.md) · *ft*
 - [Business silence on Kanye West’s anti-Semitism is not an option](6b30de48-75a6-4f73-9454-a6d40b08dd91.md) · *ft*
 - [Nairobi’s library restoration grapples with a chaotic past](aea84ac6-b150-46ff-b3f7-9d0f4bbe8844.md) · *ft*
 - [The Lex Newsletter: Brazil’s election splits the country in two](8ce361b7-536b-4b13-ab7c-72545328a051.md) · *lex*
 - [Angel Olsen brings full-blooded energy to her songs at Brixton Academy, London — review](788b88a5-54e0-4829-a3f7-9410317d263f.md) · *ft*
 - [‘There is such high need’: Teachers step in as UK cost of living crisis bites](0aea0e73-77e7-4737-a2b8-f81721ae7e23.md) · *ft*
+- [Uber rolls out ad business to reach more riders](20dded9d-98f7-4b47-9528-8eb72ef62d31.md) · *technology*
 - [There is no path back for low-tax liberal Conservatism](9793a592-dfec-4c37-97dc-7e986b80106c.md) · *ft*
 - [Vladimir Putin declares martial law in occupied regions of Ukraine](8cdb1346-0950-41aa-b3e2-fbc28542f506.md) · *ft*
 - [Crystal Pite’s Light of Passage review — deeply moving dance tackles human rights](ecc0a732-35af-4a17-93d1-ce692c1679bb.md) · *ft*
 - [Jean-Michel Basquiat and jazz made the perfect combination](ac413005-bf94-4af4-b9f8-5eafbf44ea15.md) · *ft*
 - [Liz Truss forced to keep state pension ‘triple lock’ as inflation rises](9aa25817-0a1e-441a-9403-ada4ff4080b2.md) · *ft*
+- [Norway cracks down on drone flights after arrest of seven Russians](46812e35-7ea7-4a2e-b30c-f16654f33e8e.md) · *technology*
 - [My Neighbour Totoro theatre review — five-star staging of a much-loved film at the Barbican](a49309dc-bda1-4f26-93cf-274237764e15.md) · *ft*
 - [The stubborn persistence of paper in a digital world](16ad85e4-ba2d-487c-bc91-6f90e934974f.md) · *gillian-tett* (technology)
 - [Quantifying Britain’s moron risk premium](08908266-cc47-4cda-b8d4-97a8ac433a6d.md) · *alphaville* (markets)
@@ -79,18 +85,23 @@
 - [P&G/Nestlé: pet food gives Swiss group an edge](b7fcade7-4149-48cf-b15a-b2e7ffa2bbef.md) · *lex*
 - [US antitrust warnings lead to corporate board resignations](879ac962-0a30-488e-a964-a83a9162ead4.md) · *markets*
 - [Brussels is right to press Poland on rule of law reforms](ff210b4e-e28d-4ab2-afec-d34c89f5c606.md) · *ft-view*
+- [VW faces legal action over climate change lobbying activities](39c4c1d4-537c-44c6-9c55-fdfe7b810294.md) · *ft*
 - [‘It’s hard to see a way back’: Liz Truss reels from deepening chaos](52f0d575-e17d-4957-9f75-f363d4f3e30c.md) · *ft*
+- [Zambia questions ex-minister over alleged Glencore political payment](d4d8d2aa-4ba0-40a0-8a0e-f8fdfee840c2.md) · *markets*
 - [Italy will never be ‘weak link’ in western alliance, says Giorgia Meloni](b06a298f-8e3f-4600-b35b-a157b00ab707.md) · *ft*
 - [SFO head apologises for role in Unaoil case fiasco](ca255558-f787-43a2-8285-c561b523df5e.md) · *ft*
 - [Tesla chief Elon Musk tries to brush off Wall Street worries about demand](d29ac44f-346f-43e5-a2fe-fab27a82fdd3.md) · *ft*
 - [FirstFT: Ukraine shock at Republican line on aid](f7f21272-0649-461e-9815-b648eea842e1.md) · *ft*
 - [Chinese carmakers take another crack at the German market](791720d0-df91-4973-99cc-e847a8caab39.md) · *ft*
+- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](1643e21f-d3fe-461b-8e16-94149f1cf64d.md) · *ft*
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](235323a0-028f-46eb-b4d4-c5630137071d.md) · *ft*
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](24e79f0d-f059-43bd-983c-f4f214ca28ea.md) · *ft*
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](29c24e8c-d88b-47d0-a2a1-040060d94dff.md) · *ft*
+- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](319fd6d4-06a1-4c9f-8f5f-a0baed6859ac.md) · *ft*
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](3991183b-622c-4da9-ba70-c54e6f0e83dc.md) · *ft*
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](3c070244-6580-41be-906d-59857444a858.md) · *ft*
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](3c163f53-bcae-4351-8dc5-26954bb15108.md) · *ft*
+- [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](3c4eadfd-74ec-421f-9272-2101a21b36c3.md) · *ft*
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](45242b9b-9d41-4995-b974-84c3d5598c50.md) · *ft*
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](5d2f425b-9694-4cb4-b582-e1b30a23f414.md) · *ft*
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](64bdf748-d10b-4e00-8e45-b149783b6ace.md) · *ft*
@@ -127,6 +138,7 @@
 - [UK Live news updates from October 20: Liz Truss resigns, Sunak emerges as favourite](ff8b2ba5-77d3-4492-b0f8-96b00c9135eb.md) · *ft*
 - [Letter: Questions for actuaries in the LDI pensions debacle](6c226693-2128-4dc8-8df3-8ee4452de4c4.md) · *ft*
 - [FT Crossword: Number 17,230](f012c6c3-e467-4bfd-b815-397bb58ced7a.md) · *ft*
+- [Letter: Forget the notion politics has no relevance to rates](fa4af752-1217-4097-8615-71ec3f824afd.md) · *ft*
 - [Corporate China shut out of Xi Jinping’s party congress](c6ea87de-8b25-43b3-bf9a-f59c1bd1e040.md) · *ft*
 - [A guide to Arashiyama, Kyoto: land of poets — and photo opportunities](10e477ac-766c-4a06-a312-ff462997bd75.md) · *ft*
 - [Letter: Education: elephant in the room of UK public policy](4900ce7f-35b7-4c50-8a36-47537a47919d.md) · *martin-wolf*

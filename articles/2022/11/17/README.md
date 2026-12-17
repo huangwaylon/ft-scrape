@@ -1,29 +1,71 @@
 # 2022-11-17
 
-25 articles · [November 2022](../README.md)
+67 articles · [November 2022](../README.md)
 
+- [Letter: Nothing for the weekend?](2d4fc212-3456-4fa5-a673-44a530b5aa6b.md) · *ft*
+- [Rishi Sunak and Jeremy Hunt double act takes centre stage](b24b5f5d-408a-476e-8ec5-1cb959a9f3d8.md) · *ft*
+- [FT business books: what to read this month](7641c4e2-6a6b-4a8f-ad6f-bb79fb4fa5bf.md) · *ft*
+- [Chemicals: core to a net zero future](b7da66dd-83df-421f-9f50-aa580cc6ae76.md) · *ft*
+- [Britain has a difficult decision to make on space](d43be0d2-e76d-423a-a559-065028363eba.md) · *ft*
 - [Rewind and come again: 30 years of jungle music](084bab07-c5cf-4b25-ba7d-769af6b425d8.md) · *ft*
 - [Tech job cuts a wake-up call to Ireland’s economy](eec87770-44ef-45f6-b862-a8898068c50b.md) · *technology*
+- [Paolo Canevari’s Umbrian retreat](46e0881c-6a83-4e9b-9e85-efcffc733e26.md) · *ft*
+- [US diesel and heating oil stocks scrape lows before winter](01e8347a-d2f4-4e30-9774-38b5aaa407fc.md) · *markets*
+- [France challenges UK for title of Europe’s biggest equities market](db5d516a-4b35-4e85-8b02-4ddd73b48e0b.md) · *markets* (equities)
 - [Iraq reels from $2.5bn tax ‘heist of the century’](2f3067f1-fb59-4e29-a462-b8b9c12d86d5.md) · *ft*
 - [World Cup: Gareth Southgate puts faith in England’s tried and trusted players](0b40a693-da76-4d4f-a787-e1204fbfffc7.md) · *ft*
+- [Crypto broker Genesis halts withdrawals](0e66595c-4f9c-4cd8-b4fe-4b8ca7b049d6.md) · *markets*
+- [Show Me the Bodies — Peter Apps’ chronicle of the Grenfell deaths](e3be042f-f025-44be-9e6a-686a08409a9e.md) · *ft*
 - [Australian stock exchange apologises for dropping botched blockchain upgrade](029dd01f-eaf5-493c-b195-299408b62469.md) · *markets*
+- [Sunak and Hunt’s tax increases raise chance of yet more Tory infighting](71950b05-6a85-4572-bbf3-c444d8bbf439.md) · *ft*
+- [Siemens upbeat outlook contrasts with gloomy picture at ThyssenKrupp](7729453d-21a3-4bf8-a7de-5bbab75733cf.md) · *ft*
+- [Ukraine Black Sea grain export deal extended](ed3abed9-5ae9-4014-8616-c0faf3800f65.md) · *markets*
+- [One-man states and companies are ruining the world](56cc6071-79fc-41e0-a30e-079a7afaf028.md) · *ft*
 - [Andrew Forrest makes a bet on green reconstruction in Ukraine](0a3de155-dcf5-4c57-b17c-e48c00eabb88.md) · *ft*
+- [Investors’ incrementalism lays them open to ambush](f75aa3c4-3611-4d9f-8033-b660c1c4c401.md) · *markets*
+- [OnlyFans to offer shopping features as it competes for influencers](ca3786a4-8c88-44ec-8f18-76b19aceaa80.md) · *technology*
 - [New FTX chief says crypto group’s lack of control worse than Enron](7e81ed85-8849-4070-a4e4-450195df08d7.md) · *markets*
+- [Online calculator: how much is your pay rise really worth?](c0f03ded-f821-4e4d-a0b4-830be041fcac.md) · *ft*
+- [Siemens: tech tactics are not priced into the valuation](b3da8860-852b-4a2a-aed7-efe4727ccf9e.md) · *lex*
+- [UK households face largest fall in living standards in six decades](5f081f77-ed30-4a06-864e-7e4cc3204017.md) · *ft*
+- [Data-led election prediction has never been more important](4018dc22-dfe0-4169-a6e0-4d38cda41a21.md) · *ft*
+- [Labour attacks Jeremy Hunt’s plan to fix crisis resulting from ‘Tory failure’](debd6a34-e148-4634-adaa-1a1342f875b2.md) · *ft*
 - [Jeremy Hunt’s stamp duty tweak threatens weak housing market, warn experts](349e19ba-6c2b-457c-a5fc-51766c0f20ef.md) · *ft*
+- [Treasury sides with insurers to free up billions in capital](3f569ce7-e4eb-4bc6-a7f6-cbf6fde9be35.md) · *markets*
+- [Stealth taxes, not wealth taxes](382e4091-1fd7-4acf-80cb-82f17b17838a.md) · *ft*
 - [The Menu film review — Ralph Fiennes savours the role of sadistic chef](3eaeec14-2b03-4856-81b2-ba338887ec9a.md) · *ft*
+- [Bardo: False Chronicle of a Handful of Truths film review — Iñárritu puts himself in the picture](df3f0ba0-257e-4d89-b378-ce105399936f.md) · *ft*
+- [Jeremy Hunt returns to ‘fiscal orthodoxy’ in face of grim public finances](5608695a-ae0a-49bd-834e-78b473f754fd.md) · *ft*
+- [UK economy: Hunt prescribes shock treatment for patient capital](57c91d49-44f0-44db-b91a-e7aa70dee4cd.md) · *lex*
+- [Autumn Statement: Millions of Britons face higher tax bands](5e20b1f0-950a-462d-8da7-5dd40abc2e67.md) · *ft*
+- [Doctor Hunt tends to an economy in intensive care](b03b8a3c-bb66-4b71-a540-62efce3ed658.md) · *ft*
 - [Why we’re all falling for marriage cupboards](4e5a7879-2f67-41c2-aadf-9c64ba89abce.md) · *ft*
 - [Local government warns council tax rise will fail to plug financial hole](46cab9d9-47a1-40dd-86d5-625f07a3cb5f.md) · *ft*
+- [Jeremy Hunt’s measures provide difficult backdrop to next round of UK-EU talks](cd29cc92-e7fd-4feb-a428-563f6afab80b.md) · *ft*
 - [New military tech is the surprise twist in Ukraine’s gutsy defence](721250e3-fcbc-41ae-b609-33c5feb62130.md) · *gillian-tett* (technology)
+- [Il Pomo d’Oro are joined by a first-rate cast in Handel: Theodora — album review](ce5f243e-f621-4eff-91ba-13e8ba89e8e8.md) · *ft*
 - [Nancy Pelosi to step down as top House of Representatives Democrat](7d2696d4-900a-472d-ae8e-c0b8d4ac1b77.md) · *ft*
+- [Fumio Kishida and Xi Jinping agree to improve strained ties](3d0cbfd1-cc30-4013-b534-179c8bc8e31e.md) · *ft*
+- [A comfortable retirement is being sacrificed for many](27028cad-318c-4e7a-b922-ef09f36e548f.md) · *ft*
+- [UK to extend household energy support but curb help for business](103cff69-d867-4ba4-91b5-4979697bd050.md) · *ft*
 - [A dismal outlook for the UK economy](2be47c6d-ebe6-46c2-90b6-6cb0dfe89faa.md) · *ft-view*
 - [Small businesses left disappointed by Jeremy Hunt’s Autumn Statement](ecda4dd1-2a9a-47e2-ab63-0bc2f363e9dd.md) · *ft*
+- [General Motors predicts profits from EV business in 2025](72c6145d-ebe2-4dc9-bd3f-c3b84f3a4cb9.md) · *ft*
+- [UK government departments face brutal spending squeeze after Autumn Satement](6a073e96-07a8-4c4a-b1ce-6737fc6e08ae.md) · *ft*
+- [Masayoshi Son owes $4.7bn to SoftBank following tech rout](4e709f78-48fc-4713-8904-cf1d8588116c.md) · *technology*
 - [Nancy Pelosi’s tenure as House Speaker is unlikely to be surpassed](5b68fd80-0a68-43bf-98e2-c436feca4c8a.md) · *ft*
 - [Trump Organization’s ex-CFO says he acted out of ‘personal greed’](a5fc8aae-e9d1-4add-be70-0c2ce3db6b3e.md) · *ft*
 - [Taylor Swift ticket sales cancelled after Ticketmaster overwhelmed](22551968-a546-4454-8a05-c3e256a78b43.md) · *ft*
+- [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](1c742c2f-200d-44a7-9099-8196d199ee63.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](2f7cfe42-0ac2-4a06-8e2e-93dc5cf1063a.md) · *ft*
+- [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](3d55eb74-a6eb-447c-a135-6dfe519a8380.md) · *ft*
+- [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](4bab72c4-9137-4df6-afc5-665c8e0cec7d.md) · *ft*
+- [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](53845d23-0250-4bfa-b852-6adeb0e44e6d.md) · *ft*
+- [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](5b37e7cc-4ada-4b25-a310-5f69b0a6d333.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](66aadcac-9b00-41bf-99fe-51a28885e371.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](89a24629-3879-470f-9ff4-be9f20080000.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](9771ca79-c221-4cee-91de-481aa9b3fc86.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](b0c61dc9-c080-4c20-af28-82ff690c405b.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](d959d8cd-1287-4211-b4cc-f382874980fa.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](ebe8a819-e1cb-4029-8918-4b309dc63cdf.md) · *ft*
+- [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](ff81e5b3-2018-4bbe-b3ad-5eb2f1aab305.md) · *ft*

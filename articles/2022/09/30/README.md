@@ -1,6 +1,6 @@
 # 2022-09-30
 
-144 articles · [September 2022](../README.md)
+145 articles · [September 2022](../README.md)
 
 - [Liz Truss doubles down on chaotic mini-Budget](a4d6a4f5-1f71-4037-8d1e-80c8bad6fa90.md) · *ft*
 - [The idyllic beach resort run by Sri Lanka’s bloated military](0d1a9913-6242-4f55-84d7-cae1b8346507.md) · *ft*
@@ -58,6 +58,7 @@
 - [Blue Note releases a second volume of uplifting covers — album review](75330395-d5b9-4749-bdb3-83f4679eebd5.md) · *ft*
 - [Bomb blast at Kabul academy exposes growing danger for minorities](549aeccd-de56-47ae-a7ec-6f958c38fc0f.md) · *ft*
 - [Lambchop: The Bible, album review — improvisatory setting and a gospel choir](f16f7f48-75fe-4458-abed-850ee6a2a872.md) · *ft*
+- [Björk: Fossora, album review — avant-garde influences and a sentimental streak](3d099730-ada4-40ab-b8ff-b6849339943a.md) · *ft*
 - [Military briefing: Ukraine forces close to encircling Russian troops in key town](5e7946da-8f98-4e10-acb6-693e9b962f06.md) · *ft*
 - [UK remains only G7 economy to languish below pre-pandemic levels](4edae69b-c82d-49fb-ae5a-03d14ca8caa6.md) · *ft*
 - [US stocks record longest run of quarterly declines since 2008 crisis](fb111f0b-95ad-4e48-a907-5aa6ad55ad43.md) · *markets* (equities)

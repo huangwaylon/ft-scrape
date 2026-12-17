@@ -1,39 +1,61 @@
 # 2022-11-18
 
-35 articles · [November 2022](../README.md)
+57 articles · [November 2022](../README.md)
 
 - [FT Crossword: Number 17,255](517052a3-b34d-49a5-94a7-322baebe6940.md) · *ft*
 - [Letter: Housebuilders have role in fostering energy efficiency](4fb34ba0-095c-4f40-a686-b5b4b893f74f.md) · *ft*
 - [‘We’re not ready’: threat of Covid exit wave stymies China’s reopening](392a603d-5f6f-4270-bec2-41e5da69cc67.md) · *ft*
+- [Letter: Paper preference can mark you out in the digital world](689652c5-9b32-44c6-8a1d-30ea1f006c6a.md) · *gillian-tett*
+- [Letter: Don’t let undue fear of competition rules hinder climate efforts](3c127d40-96eb-4d73-9eec-0d9ce4fd4749.md) · *ft*
+- [QatarEnergy: the company behind World Cup host’s wealth](3c3810b0-98ed-4329-85ec-4f6e7b1dc556.md) · *markets*
 - [Revenue rolls in as F1 ups its hospitality game](0e19465b-33fd-4e60-8426-e5c412f8426e.md) · *ft*
+- [New England ‘importing European prices’ in looming gas supply crunch](f9374ff4-3bfd-4b5e-8542-58c3db81514b.md) · *markets*
 - [‘We hit them with slingshots’: Ukraine’s ‘iron general’ shows his mettle](3801b2ff-1b27-4dc5-a490-6447522d5afd.md) · *ft*
+- [Revolut’s growing pains: is the fintech ready to become a bank?](4c02367e-7549-4502-9455-fcb9dc31dfe0.md) · *markets*
 - [BHP raises bid for OZ Minerals as miners target green technologies](3877edfe-e876-4639-9f25-dda2de5ddaf1.md) · *ft*
 - [19 buys to put you in a spin](3b3c332b-18db-45d8-8268-653f1da99449.md) · *ft*
+- [Business champion sets Irish diversity standard](e222d1d4-806b-44b8-ac5e-c3cd47d7a856.md) · *ft*
+- [Masayoshi Son’s $4.7bn ‘IOU’ to SoftBank](e145d40b-2740-4b4e-8300-e11313e6ff37.md) · *ft*
 - [Struck by the power of the simple invention](3b38f61f-f924-4527-bec4-898a54ce98b2.md) · *ft*
+- [Tipping Brazil or Argentina for World Cup ignores Europe’s long supremacy](e5d08cfa-68f0-45b2-8e79-9cc7b1e04eaa.md) · *ft*
 - [‘She was Trump’s biggest problem’: Nancy Pelosi’s exit marks end of an era](bfa77d05-2e38-485b-94aa-fef6f971bc47.md) · *ft*
 - [The best diversity leaders know how to be vulnerable](2fee0f85-e63d-4d15-8909-1f1fc38cb22f.md) · *ft*
+- [Stutz review — Jonah Hill turns the tables on his shrink in Netflix documentary](79f7c4fa-a658-4f74-87ab-80d5ea21a92a.md) · *ft*
 - [Checking in: the Ned comes to New York](12dda979-7dc3-4ed5-99b5-f2767358d2a4.md) · *ft*
+- [EU sceptical about a climate agreement in Egypt](13aabb68-7c47-42af-9f6c-584fde4b3d51.md) · *ft*
+- [Exonerated trader sues Deutsche Bank over Libor rigging allegations](3952a20b-dee2-44a9-8756-a6f393707bda.md) · *markets*
 - [Q&A session on how to solve the FT crossword](8aa67373-faf2-49be-b821-6a109fed2767.md) · *ft*
 - [British retail sales rise in October but stay below pre-Covid levels](167b7305-8a6f-49e4-9019-9b5a4fccfd8d.md) · *ft*
 - [Macron says China’s ability to pressure Russia is ‘extremely useful’](bf5ec544-02c1-4108-bce7-0b1def6292a2.md) · *ft*
+- [US oil prices fall 10% in the week as demand worries rise](47f56f96-dbca-426f-9866-0124f88d5c7e.md) · *markets* (equities)
 - [The turf war over FTX’s bankruptcy](c73b9be2-e537-4a10-89c7-c94b26c88234.md) · *alphaville*
 - [Folk musician Richard Dawson designs a strange, unique world in The Ruby Cord — album review](002840e3-9a04-4168-9bc3-ec6579c93c4a.md) · *ft*
 - [Jeremy Hunt rejects claims fiscal squeeze targets middle earners](5cc6dbba-4852-4b36-8544-c8ce7f99b7b2.md) · *ft*
 - [BAE Systems: defence contractor prospers in new age of anxiety](408808a5-093a-4e73-b13d-f63473df9008.md) · *lex*
+- [Exuberant fashion and homewares in Zürich’s old town](3139cc5f-052c-4cf8-b4b4-bb2fe6c6ec34.md) · *ft*
 - [Saha by Cho Nam-Joo — a sinkhole for misfortune](4e405abb-46fa-481b-917a-93604b222700.md) · *ft*
 - [Why ski chalet decor needs a cliché or two](32cee1f4-4887-43a8-a334-7f1ec31eb772.md) · *ft*
+- [Molly & the Captain — a story of art and overlooked female talent](06fb32ff-acea-487c-b96b-0dc6b448c5e3.md) · *ft*
 - [Middle Powers are reshaping geopolitics](0129492d-ac7f-4807-8050-2760a09e9ccc.md) · *ft*
 - [FT Weekend Quiz solutions](547f3ade-6132-499c-bee8-4da2f8ffc9d5.md) · *ft*
 - [Covid’s uncounted geopolitical toll](31bee682-f219-47a7-82a8-b75884cc49a2.md) · *gillian-tett*
 - [FT Weekend Magazine Crossword Number 615](00798eb3-c9af-4f77-adb0-a373c661b98c.md) · *ft*
 - [KPMG blocked from Abu Dhabi audits as it elects new regional boss](28705507-d30b-4e12-baa5-57da21c67400.md) · *ft*
+- [Coinbase’s Brian Armstrong: ‘I’m just as bullish on crypto as ever’](d6e0e384-5fc8-4219-9e78-cfb1234b236a.md) · *markets*
 - [Sonic the Hedgehog co-creator accused of insider trading](cb5f1620-e414-4b27-8e56-263d123fad80.md) · *technology*
 - [Attacks on the wealthy authors of ‘Austerity 2.0’ could backfire](a7bd1a68-998c-4d26-8a32-c3847b34bc88.md) · *ft*
+- [Economic competence trumps Tory ideology — for now](dd8e1381-57ba-4b75-8e57-99fdc3de48a5.md) · *ft*
 - [Royal Mail: financial crisis deepens as posties invoke the Santa clause](b77868b5-4d10-4834-a3e0-6f89c48441be.md) · *lex*
 - [Stealth taxes could prompt UK entrepreneurs to sell, business warns](89728e07-c02f-42e1-a094-95e291844ab3.md) · *ft*
 - [Climate summit at risk of ending without a deal](66b5c3e9-2df8-4ab3-8d23-c4b1ce2e0e51.md) · *ft*
 - [Latin Americans fight it out to lead scandal-hit development bank](2bd60fd3-169c-476d-8d43-e429e6c99f1a.md) · *ft*
+- [The Lex Newsletter: Ukraine boosts fortunes of war for arms makers](41784db2-7953-4a8f-b1b7-3f63c4ac0f8e.md) · *lex*
+- [Qatar faces the harsh glare of World Cup publicity](6e551dbf-ed22-41ed-9f3a-31d78d301367.md) · *ft-view*
 - [Gap: still threadbare, despite surprise profit](e6784b5f-ea5e-4c6e-9626-84f1bd8715b4.md) · *lex*
+- [European fighter jet project moves into next phase](f6a2028f-2001-440f-91db-9e13dcdb8127.md) · *ft*
+- [Letter: If Sunak’s rise to the top is inspiring, his suits aren’t](1f954adf-46f9-405e-9ca6-4bac10be1727.md) · *ft*
 - [Letter: Betjeman’s disdain for ‘first modern house in England’](7a67c961-42e9-4b67-8598-64a694e9daf4.md) · *ft*
+- [Letter: Indian who left her mark on women and the poor](df8e8ade-0a80-40fc-8f32-bbcc6ac23628.md) · *ft*
 - [Letter: ENO boasts two decades of opera in the vernacular](32c96ba0-cbfb-494a-bc7d-c497d0daf489.md) · *ft*
 - [How the humanities lost their prestige](9e28bef9-39a2-4f44-9494-8610d7dd6a7c.md) · *ft*
+- [In the Bunker: Boris Johnson’s last stand](e6d6c253-45a1-4c53-9621-405e2e1507e6.md) · *ft*

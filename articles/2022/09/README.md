@@ -1,18 +1,18 @@
 # September 2022
 
-3771 articles · [2022](../README.md) · [manifest.jsonl](manifest.jsonl)
+3813 articles · [2022](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
-| [2022-09-30](30/) | 144 |
-| [2022-09-29](29/) | 144 |
-| [2022-09-28](28/) | 148 |
-| [2022-09-27](27/) | 155 |
-| [2022-09-26](26/) | 158 |
-| [2022-09-25](25/) | 84 |
+| [2022-09-30](30/) | 145 |
+| [2022-09-29](29/) | 159 |
+| [2022-09-28](28/) | 154 |
+| [2022-09-27](27/) | 157 |
+| [2022-09-26](26/) | 159 |
+| [2022-09-25](25/) | 93 |
 | [2022-09-24](24/) | 34 |
-| [2022-09-23](23/) | 154 |
-| [2022-09-22](22/) | 147 |
+| [2022-09-23](23/) | 158 |
+| [2022-09-22](22/) | 151 |
 | [2022-09-21](21/) | 166 |
 | [2022-09-20](20/) | 192 |
 | [2022-09-19](19/) | 142 |
@@ -35,6 +35,6 @@
 | [2022-09-02](02/) | 146 |
 | [2022-09-01](01/) | 146 |
 
-**By section** (an article can be in several): (none) 2865 · markets 554 · technology 191 · lex 118 · alphaville 102 · equities 84 · martin-wolf 34 · ft-view 27 · gillian-tett 21 · unhedged 17
+**By section** (an article can be in several): (none) 2895 · markets 560 · technology 194 · lex 120 · alphaville 105 · equities 85 · martin-wolf 36 · ft-view 27 · gillian-tett 21 · unhedged 17
 
-**By source**: sweep 3771
+**By source**: sweep 3813

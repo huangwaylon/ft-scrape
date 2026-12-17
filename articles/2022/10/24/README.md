@@ -1,23 +1,32 @@
 # 2022-10-24
 
-137 articles · [October 2022](../README.md)
+165 articles · [October 2022](../README.md)
 
+- [European offshore wind companies push into Asia to beat Chinese rivals](78939100-8c47-45f7-b9c6-e65c593c733d.md) · *ft*
 - [China’s GDP growth below target as property and zero-Covid woes mount](2c14d583-d86b-4a08-b03a-f329c057c678.md) · *ft*
+- [Letter: UK Tel Aviv embassy plan fits a Trumpian world view](8098d6a3-333a-4233-a914-301c8a68a233.md) · *ft*
 - [Politics class: The US midterm elections](8d8ad9eb-f096-46d2-aab3-890ab7d369a9.md) · *ft*
 - [Letter: NHS spends a pittance on prevention and that must change](30f88695-4b1f-436e-a9ce-bb796cba249c.md) · *ft*
 - [UK banks withdraw first-time buyer mortgages in wake of ‘mini’ Budget](def5fd85-9cea-48b8-a397-8d4bd04d4eb7.md) · *ft*
 - [Brussels urged to step up region-wide bond issuance](3d488c6f-cd53-4722-8ff8-1165fb8d4c46.md) · *markets*
+- [Traders brace for further volatility as bond markets turn bearish](7b41319c-22c4-4564-a1da-f3aae67993ca.md) · *markets*
+- [Drug companies warn UK over ‘penalising rebate’](3f23e875-d0bc-47c7-b434-a2ce5a64a245.md) · *ft*
+- [Wealthy hunt for value in turbulent markets](0bdda150-0376-4f78-a7b1-5d8a9b53f413.md) · *ft*
+- [Steven Pinker: ‘Putin’s invasion won’t lead to a return to the age of warring civilisation’](4a6ac655-66a9-4d1c-8646-9ab32c36fbe2.md) · *ft*
 - [Emerging market bond slump creates opportunities for investors](4b8f49ba-58d3-4e8e-a06b-a6eaa940d79b.md) · *markets*
 - [Danger of defaults looms larger for private credit funds](934a6f36-4496-42d2-9132-66f688e71048.md) · *markets*
 - [China fails to stem bond outflows as property woes persist](24e85628-259d-4ea3-8788-3615a13334a1.md) · *markets*
 - [Social impact bonds satisfy philanthropists’ aims](b5204cda-f45b-459b-9fc5-55d1e431621b.md) · *markets*
+- [IB TOK class: ‘Magic numbers’ are clouding the climate debate](79abad16-34d6-4489-8a3c-f2a9eefcce2f.md) · *ft*
 - [The Panerai watch that comes with an ass-kicking](ff7f8b09-3670-485b-9681-b9e552b5021f.md) · *ft*
+- [Bear market rhymes point to earnings slump](6c33d07a-abd1-4e08-a044-b3d3c13345be.md) · *markets* (equities)
 - [Evidence builds of viruses’ role in Alzheimer’s disease](6d0185f6-21e8-4fe3-9776-a2170af99e82.md) · *ft*
 - [Polio returns to the US after decline in vaccine uptake](3852baaa-58bf-4061-9255-88ccc46a2fe1.md) · *ft*
 - [Vaccine market failures will hinder us in next pandemic](eb2f7444-6101-4b54-8100-c10592ace185.md) · *ft*
 - [A case for the slogan tee](78a4297d-a0f5-41e9-8151-593b58224574.md) · *ft*
 - [Global stocks face Japan-style bear market, warns hedge fund manager](760e66a2-1bf1-42fd-a790-91d045c18575.md) · *markets* (equities)
 - [Covid lessons for a reset of the world’s health systems](80a1ddb7-6e8e-4af8-b960-f3577afcbaa7.md) · *ft*
+- [Austerity dilutes effort to combat pandemics](73dde068-a5ae-4bf2-9439-32cd4d3bb13d.md) · *ft*
 - [Boris Johnson drops out](168a3296-0832-482f-9dbe-8a42d227894e.md) · *ft*
 - [US bankers head to ‘Davos in the desert’ despite Saudi tensions](92ae04c5-3024-4fc1-8862-0a0463f34dab.md) · *markets*
 - [Thematic fund resilience and inflows confound critics](c4631a20-6fd8-4d48-a6d7-2912cdd16c25.md) · *markets* (equities)
@@ -28,13 +37,16 @@
 - [Discover Manet & Eva Gonzalès at the National Gallery — a tense and tender teacher-pupil relationship](2e394586-a584-4f89-9510-fe563462ae3f.md) · *ft*
 - [Ecommerce will boost demand for air cargo, says chief of handler WFS](eb1d56f4-144e-41bc-a61c-a2e3a0861724.md) · *ft*
 - [TSMC: the Taiwanese chipmaker caught up in the tech cold war](bae9756a-3bce-4595-b6c9-8082fd735aa0.md) · *technology*
+- [Saudi Aramco exec spent week in Indian jail for having satellite phone](48624e9f-1ba0-4b31-aa9e-7e116552bf56.md) · *ft*
 - [Somewhere Boy review — Channel 4’s quietly moving series delivers eloquent performances](80ca248a-26bf-48d5-87e4-e297b0bfb584.md) · *ft*
 - [The LDI crisis is spurring a seismic shift in the gilt market](8d05c9d9-53d5-46e5-80c1-cbd83c549586.md) · *markets*
+- [Outperformance at risk in $4tn US muni bond market](334e3656-5f88-46cc-a58e-34e083f82d1f.md) · *markets*
 - [British Scandal podcast wittily tackles Boris Johnson’s rise and fall — review](6088400d-36b4-4ce6-a41c-fe07f22d45de.md) · *ft*
 - [China’s economy will not overtake the US until 2060, if ever](cff42bc4-f9e3-4f51-985a-86518934afbe.md) · *ft*
 - [From China to cyber space — the best new politics books](a3d95671-aa86-49c6-a7aa-a405b4498c4c.md) · *ft*
 - [Boris Johnson drops out](699ee706-537b-4646-87e0-6b2318158497.md) · *ft*
 - [EU’s long road to capping energy prices](2f4695a3-f233-4c6c-9e3f-5d80304d14b5.md) · *ft*
+- [Asset Management: JPMorgan’s infighting over prized wealth clients](7f7f1f3d-2350-4578-8938-cc4019def14a.md) · *ft*
 - [US stocks: what has worked](5eb8cee4-7b03-400e-91e5-8cb6965cd170.md) · *unhedged* (markets, equities)
 - [Yen swings as traders speculate about third intervention](ad304281-eb9f-4fca-97a1-a1beef46bed4.md) · *markets*
 - [Further reading](04ac0391-d3f7-420c-a412-2b6e3991d817.md) · *alphaville*
@@ -42,6 +54,7 @@
 - [Rishi Sunak on course to become Britain’s new prime minister](09d5d9a8-347d-4633-847a-1fcb3adc8838.md) · *ft*
 - [Gilts rally as Rishi Sunak poised to become prime minister](b4efc70a-c5b7-48f4-86a2-188f8f380ea7.md) · *markets* (equities)
 - [Rishi Sunak’s ‘unity’ bid is stronger this time around](9fa602b7-8ffc-4d04-aae1-9b35baa1e56e.md) · *ft*
+- [How the stopwatch had begun on Truss’ time in Downing Street](3f74582c-8c89-47c4-a71c-2fc2c431fed4.md) · *ft*
 - [UK economy has fallen into recession, survey suggests](77a03e89-13c5-4d05-ad71-72a18bd05d7c.md) · *ft*
 - [Philips to cut 4,000 jobs worldwide after hit from legal action](807d7fc1-81ba-42c6-b87a-5ba6c46a72a5.md) · *technology*
 - [Have you clicked with a 35mm camera?](25cf33ed-9de9-4df3-a29f-f3348e396a8e.md) · *ft*
@@ -51,6 +64,8 @@
 - [Rishi Sunak can restore sanity, but stability will be a harder slog](69e89667-98fc-4ee4-bc85-0ac4b969001a.md) · *ft*
 - [Jay Powell wants his toys back](12386e92-3a32-42bc-b25c-2c1d19bc8f67.md) · *alphaville* (markets)
 - [Russia says it is preparing for contamination after ‘dirty bomb’ claims](e0b17f23-ea77-4c95-96ae-8ebb2ba0cf19.md) · *ft*
+- [Where to find good socks](62504033-b947-492a-b831-d60d12d69fc9.md) · *ft*
+- [The World Bank’s new green gamble](571f7017-a81e-405a-b193-531969923411.md) · *markets* (gillian-tett)
 - [Of computer chips and potato chips](70577a5f-b231-44ba-866d-8ffc36d3c8fc.md) · *ft*
 - [Decisions which hurt disabled people have become a commonplace cruelty](ad629085-958f-4ff7-b257-69f8429cc094.md) · *ft*
 - [UK-India trade talks chug ahead despite political ructions](242d6072-b9fd-4738-94f2-ded8bdac15d2.md) · *ft*
@@ -73,9 +88,11 @@
 - [Sunak and the City: business hopes for a twist-free sequel](f5696211-f9e1-46bc-9c45-95732bd40a40.md) · *ft*
 - [Pavement at the Roundhouse show they’re an act for the ages — review](f49fa063-a4ee-4083-a0af-9cc3b0d1d453.md) · *ft*
 - [UK universities face national strike as pay and pensions dispute escalates](a8122425-26b8-4e7c-9240-51333fc64ffc.md) · *ft*
+- [Rishi Sunak’s uphill struggle to restore British stability](2aa1abda-94c3-4e9f-9dda-b4dfbf9ad770.md) · *ft-view*
 - [Xi Jinping strengthens grip on China as growth falters](518d469a-6074-4c56-ab82-a8d164ad1b1a.md) · *ft*
 - [US regional banks: heavier regulation would impede competition](ebed4935-4a9d-4d60-8b5a-c9f93e487008.md) · *markets* (lex)
 - [JPMorgan takes its business to the metaverse](fe079657-0a3f-4b12-a209-a091c74d33aa.md) · *markets*
+- [Xi Jinping’s men: Why China’s new politburo has spooked markets](6c55b72e-25e1-4e8a-8b2c-4318ddd2cf89.md) · *ft*
 - [Civil liberties group threatens Tesco over data collection](13b4b8be-9d47-4bcb-9667-93e2a6c4ef58.md) · *ft*
 - [West sees Russia’s ‘dirty bomb’ claims as pretext for possible Ukraine escalation](b5deaec3-91d8-4035-be2c-1a7c06ae8ba9.md) · *ft*
 - [Xi Jinping consolidates hold on China’s levers of power](87e8c145-292d-4acd-81ca-937517956040.md) · *ft-view*
@@ -113,12 +130,20 @@
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](74bd3470-2f31-4fa0-b14e-de7406e2da32.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](7affab79-c338-450b-a569-676b8f345fa2.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](80a1f335-b23d-40fd-a0c9-8e43d9d2d92d.md) · *ft*
+- [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](8177db1b-81be-434d-ad05-a80525c9f16b.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](82187b39-9fce-437c-9069-602aead22690.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](822712fa-2e7b-4bba-bafd-161273d588fa.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](84c6c267-7a36-474a-9e81-a0a369215342.md) · *ft*
+- [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](87b79541-8b9d-4557-bddc-84f9dc68ff32.md) · *ft*
+- [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](89199042-16e1-4e27-85eb-90a533fdc06d.md) · *ft*
+- [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](8c5fd296-614e-4f2f-bc5f-dae19868e958.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](8eef914e-9eb3-42f7-b625-e7179327a7db.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](953f87f2-2d56-4368-8882-8e7b698ef10c.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](9976c8c5-aa04-4514-827b-5203673e1a8e.md) · *ft*
+- [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](a2a43ef5-a6eb-4a15-990c-54dcc614d1de.md) · *ft*
+- [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](a62a2433-08cb-420b-aa1c-f370edf16a7e.md) · *ft*
+- [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](bf8b3c0c-598e-4bc7-ab2c-cc6aaa2ee8a3.md) · *ft*
+- [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](c0be1a53-dad3-4cb3-9877-3d2559c7c26e.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](c8801013-d9c7-4b85-8eff-3f4b2bbaaea8.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](ce8867a9-5a98-4e77-8774-dcb9789b7bc9.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](d91e9c42-3382-4c9e-8a1a-24f0dc626538.md) · *ft*
@@ -132,7 +157,10 @@
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](f545195d-1924-4e77-83cf-c365b7dc103f.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](f9d48961-efe9-4940-ab6a-c837c097cf3e.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](fb02f937-8f0f-4753-b1af-ec91a880343c.md) · *ft*
+- [Letter: Truss at least outlasted the 1746 ‘shortlived ministry’](3d61dc38-dadd-4f85-9b3d-64b867f8990b.md) · *ft*
+- [FT Crossword: Number 17,234](4baf2370-0497-4130-a315-096ab80ae567.md) · *ft*
 - [Letter: Power chief sets example with blackouts warning](1060e517-2858-44d8-985e-b5a512fd51b8.md) · *ft*
+- [Why Sony wants to win over Tesla despite Honda tie-up](36933732-ce1a-4f5c-9345-0a96e4aa2715.md) · *technology*
 - [Greenwashing faces fresh curbs in UK regulator’s crackdown](92aadaaf-96f0-4945-8ed4-272cfbe68464.md) · *markets*
 - [Letter: Biden must keep eye on big prize in China stand-off](d02df5b5-4aba-4f2b-839f-056def1017fc.md) · *ft*
 - [UK energy suppliers force vulnerable on to prepayment meters](b2be6681-42a7-42d5-a6e5-ab5b8cf1e682.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-10-16
 
-103 articles · [October 2022](../README.md)
+104 articles · [October 2022](../README.md)
 
 - [India’s homegrown ‘Twitter’ courts political parties to shed nationalist tag](bd296702-18ad-4303-8192-bbb1268e3b56.md) · *technology*
 - [Joe Biden says Liz Truss’s tax plan was a ‘mistake’](fef20233-27a3-44d0-9b38-1cd86223ed56.md) · *ft*
@@ -92,6 +92,7 @@
 - [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](cb89bf0a-0acd-4671-a124-4b9c8833b4ab.md) · *ft*
 - [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](d15b2f90-817a-453a-b284-2d5f31344cdf.md) · *ft*
 - [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](d653d334-b38e-4263-9f89-66a7433577c5.md) · *ft*
+- [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](da3d6008-71ef-4485-b7df-cbc9aa8a3e26.md) · *ft*
 - [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](dda50b1d-924c-45bb-8be4-ee3a560e0cd4.md) · *ft*
 - [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](e04f9e20-8d49-4c24-af0b-777ebf75bd12.md) · *ft*
 - [Live news updates from October 17: UK chancellor axes most of mini-budget tax cuts, Goldman Sachs plans reorganisation](f2470e35-a0ee-4918-a62b-be282ad239f5.md) · *ft*

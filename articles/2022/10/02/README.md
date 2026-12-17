@@ -1,6 +1,6 @@
 # 2022-10-02
 
-86 articles · [October 2022](../README.md)
+93 articles · [October 2022](../README.md)
 
 - [Indonesia on the hunt for investors to back its new capital](619239e9-c9c7-43a9-84ea-8ea2c3847f52.md) · *ft*
 - [Japan’s ‘nuclear lost decade’ to add chill to European winter](bce753b9-2b82-4895-a651-01ce91df7627.md) · *ft*
@@ -47,7 +47,9 @@
 - [Apple already building latest iPhone 14 in India](1da1caa6-cd98-4335-902a-1bec453fc61e.md) · *technology*
 - [Correction: Charley Cooper](27709d92-fd79-4329-9939-ba5ebc0ccb01.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](072fa693-6a5e-4e56-b2f6-5491188a17ad.md) · *ft*
+- [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](08c5e4a9-e511-48fc-9e0e-005043be9759.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](1202fa27-f31e-489a-94e0-d1c5f16d20b5.md) · *ft*
+- [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](124aeb17-0fdc-4721-b441-18115cb8f2a7.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](1f1f0a29-a2da-4ec7-ab46-81ce644c6c5c.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](262aa2fa-d283-4c69-95fa-1329ceb1ff39.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](34d16953-9493-4f73-b68a-f9c1641a5547.md) · *ft*
@@ -58,9 +60,14 @@
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](3f816f03-42d1-4842-a132-7869677d3fd0.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](4e59f5bb-eb62-4f3d-b965-8129bb834f77.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](55fdb85b-b2d0-4083-9530-efd8c83f2346.md) · *ft*
+- [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](62936e8b-46ff-48a0-8918-52b501ba0452.md) · *ft*
+- [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](651ef0ae-6c58-4900-855a-ace8f9db6322.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](66a16198-318b-40ea-8675-16bd1ab083a1.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](67aa354c-d701-4600-ad04-5976d6f5cba4.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](6dda74c5-a112-4042-9b5b-82f1f4a19f97.md) · *ft*
+- [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](75f926f9-2e9f-4038-960b-9d98decf0731.md) · *ft*
+- [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](76d801a7-98eb-4790-a747-ca01a7a30b41.md) · *ft*
+- [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](7b64a9c8-8c47-41cd-93a3-688f83672e44.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](92b5f776-6865-47a5-910a-adf8a36f1de9.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](976209a3-ea84-4788-8950-8776582624a1.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](9b701ec3-211c-45e1-a579-e84fc50c652e.md) · *ft*

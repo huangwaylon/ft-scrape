@@ -1,6 +1,6 @@
 # 2022-10-04
 
-142 articles · [October 2022](../README.md)
+143 articles · [October 2022](../README.md)
 
 - [Bolsonaro and Lula face run-off in Brazilian election](5f692e2f-1146-43f9-b313-329d9344d248.md) · *ft*
 - [India will overtake US as Unilever’s ‘largest business’, says Hindustan chief](91f84f4d-62ff-40c7-a2a3-a397dab2c323.md) · *ft*
@@ -135,6 +135,7 @@
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](eca430d0-90ee-4461-acc6-3eca1c49d3ec.md) · *ft*
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](ed4fcced-b288-47f4-9532-f23db9e617b2.md) · *ft*
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](f5277f21-6464-4f94-aa9e-79dbecbf0cf3.md) · *ft*
+- [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](fa3b7d6a-14bc-488e-82be-5ea9ad3ce423.md) · *ft*
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](fbc32118-b2ac-481b-8cc6-e48d82325cfb.md) · *ft*
 - [Live news updates from October 5: Opec+ recommends 2mn barrel cut, Fitch cuts UK outlook](fcbb38ee-c17c-49e4-bd25-d77bcbf15307.md) · *ft*
 - [Correction: post-Brexit trade deal](4cf54ca8-cc62-4ab4-ab24-dcb610d0e645.md) · *ft*

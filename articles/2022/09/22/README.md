@@ -1,10 +1,11 @@
 # 2022-09-22
 
-147 articles · [September 2022](../README.md)
+151 articles · [September 2022](../README.md)
 
 - [Putin mobilises troops in Ukraine](4c1499b4-83c2-4ae6-ae0e-8e655fa709c4.md) · *ft*
 - [Britain’s ‘Big Four’ supermarkets have an Aldi problem](c2bb1e80-8eba-44f4-83a8-e6adae5ded87.md) · *ft*
 - [Keir Starmer under pressure from within Labour party to back UK electoral reform](538f9b25-0a2b-4e0f-a462-58949b19c1ab.md) · *ft*
+- [DoJ allowed to resume examination of documents seized from Donald Trump](2e32e6a0-ea13-443a-86ac-e88d1046e461.md) · *ft*
 - [Stocks and bond prices slip as more central banks raise rates](925100e0-e9e0-45f3-8ad8-1648541c59bf.md) · *markets* (equities)
 - [Arch Hades, the $525,000 poem and the new meta verse](89412834-e421-4cf7-bcce-741d51247bc0.md) · *ft*
 - [What next for Global Britain?](341744ac-7db3-4bb5-a261-8400db3151b1.md) · *ft*
@@ -36,6 +37,7 @@
 - [Big tech groups face probe by UK regulator over cloud services](1b1ffe92-17f6-4a95-8fca-8f3547f7361e.md) · *technology*
 - [Lord Rothermere to become chief executive of Daily Mail publisher](09873ed8-554c-4bff-98e7-c396af32a028.md) · *ft*
 - [Will Kwarteng’s welfare move pay off for the Tories?](92818d3e-119b-4086-bcac-3361deb6a576.md) · *ft*
+- [JD Sports defends £6mn payment to former chair Peter Cowgill](25f99f45-c950-4f04-8f80-43fcf2c5a64b.md) · *ft*
 - [Billionaires prepare for new battle over French broadcaster M6](2faae647-bee7-42d6-856b-4a414f0b06df.md) · *ft*
 - [Pol Pot’s prime minister loses appeal against genocide conviction](7ff8b557-9d11-4e16-b4fb-b42b614ef350.md) · *ft*
 - [Huawei’s next move and China’s chip worker conundrum](ba544523-0a45-459c-8171-61ca6158d1ed.md) · *technology*
@@ -52,6 +54,7 @@
 - [Cisco urges shareholders to reject tax transparency proposal](93e030e7-f70a-46f7-9853-1972f791a1da.md) · *technology*
 - [MK Čiurlionis at Dulwich Picture Gallery: a spotlight on a Lithuanian artist-hero](740602fc-5531-4124-9381-67926901a93d.md) · *ft*
 - [Washington’s latest energy drama: ‘Permitting reform’](26ac689e-a6d7-4d02-aaea-3a1d2fb95e76.md) · *markets*
+- [Bank of England lifts interest rates by 0.5 percentage points](3bc2e0a9-46f8-4f9b-bba3-1d4ff12fce8d.md) · *ft*
 - [Catholics outnumber Protestants in Northern Ireland for first time](fc1d47f6-cb14-44aa-bd6c-923d2d8e21cf.md) · *ft*
 - [Polymetal scraps dividend as sanctions bite](6ba0e513-b8b3-4066-acdc-762128f1fff0.md) · *ft*
 - [BoE: the dove has landed](b038f0cc-73c4-4725-8997-fb672c116155.md) · *alphaville*
@@ -118,6 +121,7 @@
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](41897ea0-cf17-4f80-8f0c-a96cd4e3c054.md) · *ft*
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](44e89834-f316-45e0-a7fd-368f2afa9440.md) · *ft*
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](49e91b0b-f798-46e2-9594-d3405a1de03c.md) · *ft*
+- [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](5a408d93-b099-4777-8c47-393ef914365c.md) · *ft*
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](5cd01b3e-80c9-4f94-8b24-67fe00c19936.md) · *ft*
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](6c192bfa-bf47-42c2-a3bc-0ec4e1cad030.md) · *ft*
 - [Live news updates from September 23: Oil hits 8-month low, pound tumbles after UK mini budget](6dd2d55c-4847-47da-8401-d9dbc4b03516.md) · *ft*

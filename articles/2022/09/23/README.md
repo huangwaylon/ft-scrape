@@ -1,6 +1,6 @@
 # 2022-09-23
 
-154 articles · [September 2022](../README.md)
+158 articles · [September 2022](../README.md)
 
 - [Letter: Questions are the same, it’s the answers that change](ccb2803b-fff1-4c6b-b2ed-ff3207dadf9d.md) · *ft*
 - [Letter: A compelling piece of writing on student anxiety](8e8d4a8b-1e38-4cfc-87a8-7d06ea4292ba.md) · *ft*
@@ -124,7 +124,9 @@
 - [England’s mayors cautiously welcome Kwarteng’s low-tax investment zones](aef8cb60-4652-4e34-a67c-ae2a60efdc2c.md) · *ft*
 - [Kwarteng’s mini-Budget sets out biggest tax cuts in half a century](6b798de6-30a8-472e-9420-6016b87c2c44.md) · *martin-wolf*
 - [Inflation comes to the catwalk](047b6f4b-7519-4676-b39d-44be3b12b610.md) · *ft*
+- [Kwarteng is risking serious economic instability](52abf1de-10c2-4c15-a0d7-6f3f8f297fbd.md) · *martin-wolf*
 - [Climate graphic of the week: Rare ‘triple dip’ La Niña threatens more floods and drought](cdd6ac15-d400-4aaf-8c8b-2961744e6219.md) · *ft*
+- [The inflation fight: are central banks going too far, too fast?](5d98ff22-ce24-4749-9534-2ad0c6ac5cc0.md) · *ft*
 - [Market alarm tests Kwarteng’s will](819ed6b4-6aef-4be1-bfa7-501f5ee8d637.md) · *markets*
 - [Finland to close borders to Russian tourists after mobilisation order](b12e20c0-cb57-4f2a-9f7d-4b72adaf4afb.md) · *ft*
 - [The big British economic gamble](70d8d42d-d6ad-4fa1-bb59-a8106c7c309b.md) · *ft-view*
@@ -140,6 +142,7 @@
 - [Letter: Observations on Britain jarred with this visitor](5c1e3522-76e3-4c3e-bb46-60cbc81f9098.md) · *ft*
 - [How Aldi burst into supermarket big league](02f8cb45-6b71-4cdd-b6ef-ce7e9a4a0b38.md) · *ft*
 - [Apple set to break average iPhone price record twice in coming months](876aa874-2a3c-4ad3-8a33-6d3fa92b5269.md) · *technology*
+- [Letter: UK jobs ‘miracle’ fails to account for unpaid carers](57f22fb8-e30a-4bfc-a8b0-8b8c1879d591.md) · *ft*
 - [Letter: More Prince please, fewer princes](0e71dd25-872f-48db-a2c5-0391704bfd17.md) · *ft*
 - [Letter: It’s not just the left that wants a republic](2ceb5ce9-ec08-4f79-9a1f-48923d9805d7.md) · *ft*
 - [Letter: Remembering an era when British fashion dressed to thrill](d0bdd914-1e53-4f2f-b809-14fffcfda847.md) · *ft*
@@ -152,6 +155,7 @@
 - [Don’t sweat the decline of marriage](33a327b6-ff4f-492e-a7ec-5e8e6cc05547.md) · *ft*
 - [Chancellor’s tax-cutting plans fail to find a ready market in Bury](290e9085-780e-4ed3-b9f8-4374ff8b7c24.md) · *ft*
 - [Hilary Mantel, writer, 1952-2022](e3a19917-e5c3-4c14-adb9-caf43fc19939.md) · *ft*
+- [Inflation ruins Broadway’s romance with the Phantom](656482c3-339e-4655-8a90-c1518d89cad8.md) · *ft*
 - [FT Crossword: Polymath number 1197](c0ff4acf-e00f-4688-9bdf-20dc036ae637.md) · *ft*
 - [FT Crossword: Number 17,208](c7bd6e73-b970-40e0-9986-e93bf6a3270b.md) · *ft*
 - [The male beauty rebellion in China](4d212013-c9bf-4f37-ba35-a9d59f0d9e8c.md) · *ft*

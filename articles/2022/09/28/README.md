@@ -1,6 +1,6 @@
 # 2022-09-28
 
-148 articles · [September 2022](../README.md)
+154 articles · [September 2022](../README.md)
 
 - [Letter: Galbraith’s trickle-down economics is not so polite](6bf7552f-849a-4837-9a67-e63293418e82.md) · *ft*
 - [Letter: The rejoin rejoinder](d585231f-7c5f-4b0c-8dc8-86b95e9a1dae.md) · *ft*
@@ -32,6 +32,7 @@
 - [This England, Sky Atlantic review — Boris Johnson pandemic drama is both premature and dated](8a432a17-6ced-403a-8fa1-aac30de132cb.md) · *ft*
 - [Central banks have prepared a recipe for monetary overkill and liquidity crises](5af5a3fb-dcaa-411d-bcdd-75af0a99fe99.md) · *ft*
 - [UK online safety bill threatens security, WhatsApp chief warns](e9473a4a-c18e-4e70-bf8e-677a1ffe7363.md) · *technology*
+- [Crispin Odey takes a pound of flesh](ef47f8aa-9fcf-4f7a-9c7f-d2ab9327235c.md) · *ft*
 - [Why crafting an EU gas price cap is taking so long](9b03f21a-00e2-490d-8a44-c315e5cf7972.md) · *martin-wolf* (technology)
 - [JPMorgan’s digital bank Chase UK hits 1mn customers](6d200c90-6027-454e-b240-c4f09951105f.md) · *markets*
 - [Are we nearly there yet, Jerome?](d42dbbf1-db92-4eb3-8ca5-f3f0351a6539.md) · *unhedged* (markets)
@@ -56,6 +57,7 @@
 - [Turkish state banks halt use of Russian payment system](1d93ef8a-31eb-499d-b671-237f664a3a3d.md) · *ft*
 - [Bank of England launches £65bn move to calm markets](756e81d1-b2a6-4580-9054-206386353c4e.md) · *markets*
 - [Seared onglet with onion salsa — a Honey & Co recipe](6bf975c5-884f-4d01-bf0f-b0e81723c9e5.md) · *ft*
+- [What we know about the damage to Baltic Sea gas pipelines](294e441d-7b24-4144-a51f-75bdf70d723c.md) · *markets*
 - [Can Vivek Ramaswamy take down ESG?](17c929b6-ed49-46f1-9c04-e3de50b4bda0.md) · *markets*
 - [A&E needs emergency care itself](dfd199b8-a801-4b35-8b6c-34982785ad69.md) · *ft*
 - [Mortgage lenders buoyed by Bank of England intervention](d7765d5f-9ceb-43f3-962f-0b9dd3e0dc36.md) · *ft*
@@ -105,6 +107,7 @@
 - [Apple: production deconstruction is less worrying than strong dollar](a37b46cd-d369-4318-9c49-0406dbf8da74.md) · *lex* (technology)
 - [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](09b4c403-719c-45b8-8436-a62dc721ce4e.md) · *ft*
 - [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](16999b2f-4fd2-4a05-8662-2a3fc54633bc.md) · *ft*
+- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](182e0b0e-1eff-456f-9bf9-a907e0bf0a09.md) · *ft*
 - [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](1c7c51c2-4157-4323-a9c0-7e7e56ecd69d.md) · *ft*
 - [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](223470c0-ab68-448f-9370-a56d3c91045c.md) · *ft*
 - [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](332fd369-7ad0-4767-abb3-6a0ced4f7e0b.md) · *ft*
@@ -123,7 +126,9 @@
 - [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](7699ef38-6e36-4afd-b63a-c490f81636c8.md) · *ft*
 - [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](77131434-29f7-40b8-b982-39c89322182c.md) · *ft*
 - [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](800f772f-1032-490e-9c46-a4e2d6774db5.md) · *ft*
+- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](829ed76b-1631-4a59-b8fe-2af0b58aad79.md) · *ft*
 - [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](833057b4-7e38-4fd8-b5a2-d998cc302dbd.md) · *ft*
+- [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](87c67095-68ef-4bb2-9c70-8158c0e05f37.md) · *ft*
 - [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](87d16cce-aa0e-470d-9370-f952b36e5bc6.md) · *ft*
 - [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](8a696fc1-61c7-4ead-81e4-0cabd9d26b80.md) · *ft*
 - [UK economy updates from September 29: Kwarteng stands by tax cuts, Truss blames ‘global’ factors](8b680a27-a5d5-4899-8ee8-54d1d0fc005f.md) · *ft*
@@ -147,6 +152,7 @@
 - [Letter: This is an FT column Truss may have missed](27ac800c-8d3c-45ba-8da4-fcb903906c59.md) · *ft*
 - [FT Crossword: Number 17,212](6a7c6e44-df3a-4949-9b40-f4cdcc24b9c9.md) · *ft*
 - [Letter: History, as told, by vertically challenged men](4d4ae2ac-b84a-4808-979f-73cf09faa8cf.md) · *ft*
+- [Letter: Putin over-reach threatens the Russian Federation](f943805b-6878-41b1-ba44-a84efd4e0943.md) · *ft*
 - [UK motor groups call for more energy help as rising costs hit investment](1f364365-2136-44d4-adbc-70f1ca9f946b.md) · *ft*
 - [China’s Big Fund corruption probe casts shadow over chip sector](8358e81b-f4e7-4bad-bc08-19a77035e1b4.md) · *technology*
 - [Letter: Three’s not so much a crowd as a monopoly in the cloud](d6024e14-8e26-46f1-b3b6-52333c8c4b11.md) · *ft*

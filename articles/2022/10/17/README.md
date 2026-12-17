@@ -1,6 +1,6 @@
 # 2022-10-17
 
-147 articles · [October 2022](../README.md)
+154 articles · [October 2022](../README.md)
 
 - [Japan hopes surge in foreign tourist spending will offer upside to weak yen](7ca839e6-0a6b-43cd-b354-ab003724d1f4.md) · *ft*
 - [Japan’s biggest refiner Eneos on acquisition trail despite yen fall](5889ef8f-025c-4142-b25b-abfe199df706.md) · *markets*
@@ -17,10 +17,12 @@
 - [Is it time to start sucking up to Labour?](11e49677-05bf-40b0-9ef6-b6ae1e14b278.md) · *ft*
 - [Letter: Complicated to explain, harder still to understand](63a8a31f-4b82-4ee7-b2cc-6e5a2d909e56.md) · *ft*
 - [Letter: LDI managers are like ill-prepared harriers](64ab4f0c-4998-4e78-a3df-a62dafe875e3.md) · *ft*
+- [From Elizabeth Strout to Robert Galbraith: the best new audio books](db28946d-e9a4-41f8-bd5d-626f9fdedb81.md) · *ft*
 - [America’s green revolution comes to coal country](70920b90-57ee-4bf1-834f-d584a9b360cf.md) · *ft*
 - [A collective will to tackle global challenges needs more tools](94c007db-727a-4624-8f41-e7277f6352ea.md) · *markets*
 - [Xi Jinping opens China’s Communist party congress](bfe83402-d2b5-47b2-a119-05a402f40e99.md) · *ft*
 - [Letter: Big Oil presents straw man arguments for the energy crunch](8e2c6c74-a2ab-42d6-a268-340d9ec947c4.md) · *ft*
+- [UK banks face a sensitive problem: fatter profits from rising rates](df9859f0-9b59-4675-8122-4761f0e12f40.md) · *ft*
 - [EU ministers advised to take tougher line on China](b83615cb-6db0-4e67-85a3-7aab131abeb5.md) · *ft*
 - [This man can find your dream watch](0e7fb207-06b8-44a0-ba35-55e4d0a1d279.md) · *ft*
 - [Free trade has not made us free](c8d550f9-c7c1-4eef-a6cc-3db3af298f1b.md) · *ft*
@@ -31,6 +33,7 @@
 - [Israeli work permits offer slight relief to ‘exhausted’ Gaza economy](b246af87-1ab9-4e1c-8935-31f2a277626b.md) · *ft*
 - [Greensill creditors turn focus to crucial insurance test case](390f22cb-390f-487e-8c55-8444ee358852.md) · *ft*
 - [Xi Jinping opens China’s Communist party congress](e74a35df-d819-48b8-9c19-e81131c2dc84.md) · *ft*
+- [IMF calls on policymakers to re-examine ETF risks](dc84cc06-f20c-49c2-9047-d5b7177d1a4b.md) · *markets*
 - [What our closets say about our bad fashion habits](cbedf6e0-f04b-435c-9349-9dd9b6b085e8.md) · *ft*
 - [Asset Management: Investors sound alarm on UK commercial property](9ef8c5d5-6d55-4796-b833-ea679df5d6c0.md) · *ft*
 - [EU seeks temporary power to set maximum gas price](99343eef-2386-42e9-95a9-ec210bf49392.md) · *ft*
@@ -65,6 +68,7 @@
 - [Rummaging through the UK bargain bin](d20f8801-1bbf-4216-b87a-2709b2662b1f.md) · *alphaville* (markets, equities)
 - [Hans Niemann recovers well in St Louis, while 13-year-old becomes England’s youngest master](52ca2242-dab8-44f7-a8da-f42f8bbbff6c.md) · *ft*
 - [Governments are facing a stormy world economy alone](97786517-4f6c-4a2b-ac72-414162b74016.md) · *ft*
+- [Goldman Sachs plans major reorganisation](dbc28137-e8fe-4c9e-a69c-123a0bd2c5ce.md) · *ft*
 - [Kanye West to buy extreme ‘free speech’ app Parler](82129228-c827-4ad8-b935-2d3478bf8c02.md) · *technology*
 - [Five stars for Tamara Rojo’s farewell in Akram Khan’s Giselle — review](03cf1d0b-1a20-46d3-9dc6-7a3ec352d3c1.md) · *ft*
 - [Gilts: Hunt sources his policies from the bond market crowd](42d6536d-c019-4e07-a741-5546f7f5bd98.md) · *markets* (lex)
@@ -96,6 +100,7 @@
 - [Harold Hamm: buyout of Continental Resources relies on debt capacity](74565771-cae3-464b-a060-1454f74326fa.md) · *markets* (lex)
 - [UK police open probe into assault of protester inside Chinese consulate](b551537c-2cc1-4412-a4d6-45907128bc04.md) · *ft*
 - [The incumbents strike back](119f239b-d887-4863-bd6c-33cb61fb3ed0.md) · *markets* (technology)
+- [Sturgeon sets out aims for new Scottish currency after independence](d6c257d2-f42f-4ba8-80bd-bf2eb212bdc6.md) · *markets*
 - [Good riddance to ‘Trussonomics’](c2865a87-4080-4da6-8929-c9222d9430b8.md) · *ft-view*
 - [Trussonomics abandoned as UK re-embraces financial orthodoxy](34ab7ff5-a891-4725-9a7b-fdf3b27d2f6c.md) · *ft*
 - [Time running out for Liz Truss, say Tory MPs](5c4827ab-9882-4cbb-a2ba-049dc5f363bb.md) · *ft*
@@ -137,8 +142,10 @@
 - [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](efb17905-6846-404e-b4d9-cca93bcb8f09.md) · *ft*
 - [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](f0ab6cb6-ca6d-443a-981c-ce7affe1ee05.md) · *ft*
 - [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](f408365a-ee69-474d-a7e7-6c9b74a1f5e8.md) · *ft*
+- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](fb68a372-9095-498b-b52d-4fb704aa7f62.md) · *ft*
 - [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](fc9f3427-3720-47a8-8e3d-37dffa1e8950.md) · *ft*
 - [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](fefb0ddf-e03c-4d8b-8f5d-e5a38597d24d.md) · *ft*
+- [Live news updates from October 18: Russian missiles hit Kyiv for second day, Goldman Sachs announces overhaul](ffa47ed0-1e55-4728-bc99-6516c2612f01.md) · *ft*
 - [FT Crossword: Number 17,228](6a3e06c0-356c-435a-b56f-32ae90ee92b9.md) · *ft*
 - [Letter: NHS ‘sacred cow’status prevents balanced debate](0e5f9bb2-be16-4463-b822-52ee327917df.md) · *ft*
 - [Letter: Truss plight recalls Rome’s ‘year of the four emperors’](fb57dc95-473c-40bc-a631-0d0628baa85c.md) · *ft*

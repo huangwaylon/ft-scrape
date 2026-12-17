@@ -1,6 +1,6 @@
 # 2022-10-07
 
-154 articles · [October 2022](../README.md)
+163 articles · [October 2022](../README.md)
 
 - [Liz Truss blames everyone but herself for UK’s troubles](9f2ceee1-6731-4191-a647-c6fe6c315494.md) · *ft*
 - [A century of surrealism on show in London exhibition](c93f954b-21b3-4447-9a96-401d187c761f.md) · *ft*
@@ -12,6 +12,7 @@
 - [Boodles puts Liverpool’s jewellery history on display with exhibition](ce8128c9-65a0-4da9-9d03-61f057c4b854.md) · *ft*
 - [Collectors warm up to obscure presentation watches](63c6da8c-d6bd-40a0-99c4-3e3ff7d45fc2.md) · *ft*
 - [Patcharavipa augments vintage watch and jewellery pieces with Thai gold](65c3384a-cb4c-4d14-9c97-ff34d81b21d7.md) · *markets*
+- [Contemporary designers reimagine Indian jewellery heritage](fcfa7a04-5655-4630-9554-5fce36617725.md) · *ft*
 - [Hajime Asaoka: Japanese watchmaker takes on resellers](38e264bf-4ed2-40fc-ba0e-62df98c009de.md) · *ft*
 - [Patrick Pruniaux: ‘We will never make mainstream watches’](26ae94cb-46f9-4275-8088-ba247e68bab2.md) · *ft*
 - [K-pop stars help boost heritage jewellery brand sales](28b982cd-2d20-469c-8e5f-3413e6c5a0ef.md) · *ft*
@@ -34,6 +35,7 @@
 - [Artist Abbas Zahedi: ‘I hijack galleries as spaces to grieve’](3edb8c0e-eba2-4089-ad6e-69fe8b7d266e.md) · *ft*
 - [London’s most expensive home ‘owned by Evergrande founder’](e38f49e3-b8e2-4690-8e60-2b032d41dafa.md) · *ft*
 - [Georgians bristle as country becomes reluctant refuge for fleeing Russians](e0379931-2511-4b9c-9858-ca2b5642b7f7.md) · *ft*
+- [How ‘monster’ Hurricane Ian devastated Florida’s once booming south-west](e38e80e9-931b-4e95-a99e-86276719663a.md) · *ft*
 - [Saudi-backed LIV Golf searches for US broadcaster](7d8533c4-7dcb-43c9-9ff7-0a47cbadde9d.md) · *ft*
 - [Founders of Gotham and Portsea join forces in new short selling fund](38bf866b-380b-4917-98f4-ce32a1b8c4fb.md) · *markets* (equities)
 - [US opens new cobalt mine as EV battery needs grow](561232f9-adf2-4ec3-a28e-e449dfb6dcce.md) · *markets*
@@ -41,6 +43,7 @@
 - [China keeps peeling off Taiwan’s allies](6d7298d3-e732-48cd-83e1-c474865b472f.md) · *ft*
 - [Too much football risks burnout for fans and broadcasters](cc8d4e22-3075-4d25-b9a1-c339d3c36890.md) · *ft*
 - [TikTok staff push ahead with work councils](9de5e881-5d58-4160-ac8b-6011139d4c2e.md) · *ft*
+- [The 1-54 art fair is making African artists internationally visible](da56a64b-a6e0-42d1-bb8e-4e7a77ddec6c.md) · *ft*
 - [Changing tastes drive sales shifts at Frieze Masters](51e78693-3951-4fbe-8c83-9c83e3e574ea.md) · *ft*
 - [A subtle reason Elon Musk hasn’t recut his Twitter deal](ebab971d-a595-4c2d-abc3-a7b91dda8a0a.md) · *markets* (technology)
 - [The risks from derivatives have morphed](917f8395-8fdd-4e8b-b3ae-b6e1c7872f60.md) · *markets*
@@ -74,6 +77,7 @@
 - [Corin Mellor on why ‘the best designs come naturally’](1181be9d-75af-401a-bfcb-af40cfce5aad.md) · *ft*
 - [The marvel of marbling](de9bb833-59b8-454e-83f9-998dfe0dd4ad.md) · *ft*
 - [Energy crisis drives Liz Truss’s stance on EU relations](204742d6-cd98-432f-b98d-6a1660959578.md) · *ft*
+- [Spellbinding new-season high jewellery](f23104ea-7fb1-41a9-8f65-a443c7aa7682.md) · *ft*
 - [What the MatchesFashion men did next](d38a7f81-46c3-4ca8-bb17-8edad98161bd.md) · *ft*
 - [The mystery and magnetism of Geoffrey Bawa](f8bd6d9f-1428-42b4-a233-412e14442cd3.md) · *ft*
 - [Inside the royal renovation of Belvoir Castle](09d1c03f-3b3a-4b6a-b7fd-288f30317c5c.md) · *ft*
@@ -113,6 +117,7 @@
 - [US moves to implement new EU data-sharing agreement](1e6a6235-6255-41cb-ab25-1e28d2ea64eb.md) · *technology*
 - [Investment manager Janus Henderson set to cut 100 jobs](bfd05c8b-184f-458b-8c12-6ebf8d43c59a.md) · *markets*
 - [Oil shocks versus banking crises](78c856b0-5bf1-43b6-ba05-e06898ebf2f4.md) · *alphaville*
+- [Britannia Unhinged](f265c9af-62b7-4b1c-ade8-61634ea92e02.md) · *alphaville*
 - [US hits China with sweeping tech export controls](6825bee4-52a7-4c86-b1aa-31c100708c3e.md) · *technology*
 - [The Truss revolution is eating itself](8dd2b237-c47e-489d-aeae-639aafeeb6c8.md) · *ft*
 - [Ukrainian forces report Starlink outages during push against Russia](9a7b922b-2435-4ac7-acdb-0ec9a6dc8397.md) · *ft*
@@ -124,6 +129,7 @@
 - [Covid infections rise in England and double in Northern Ireland](f6bd8389-d493-410f-85ab-acd91e629429.md) · *ft*
 - [Liz Truss vetoed campaign urging UK public to cut energy usage](7e551f8f-6cae-4e17-ab15-959cf9d71c5a.md) · *ft*
 - [Liz Truss versus the ‘anti-growth coalition’](7f516028-caae-4813-93d6-7df013a6c984.md) · *ft-view*
+- [Investors’ Chronicle: Vertu Motors, Dignity, James Halstead](f3830fd8-0c39-4f52-9890-0428b283db37.md) · *ft*
 - [Directors’ Deals: Knight adds to Keystone stake](683ea76a-91ed-4f4d-ad8e-07dc48638728.md) · *ft*
 - [US jobs data point to continued tightening from Fed](dfe3dd8f-6cc2-41c3-b445-6c20c07e7fb6.md) · *gillian-tett*
 - [Tory trade minister sacked over ‘serious misconduct’ allegations](4f270ea0-c78a-4c32-aa91-7892aac04bd3.md) · *ft*
@@ -139,6 +145,7 @@
 - [Letter: Hartford’s tap-dancing left impression on this reader](9817652f-c618-43d4-8032-6bb8816a7962.md) · *ft*
 - [Letter: Questions to put to Pamuk](d2e18c26-e10b-45fe-9cc1-c423f1d9f422.md) · *ft*
 - [Letter: It’s gratifying to be in the know — as a 91-year-old](bceb3ba5-1982-406b-b159-f773f17e0802.md) · *ft*
+- [Letter: UK street culture helps brands keep it real](dd6190ed-9c68-4bfd-85d5-ac62f8a14db0.md) · *ft*
 - [Letter: Remember, the print FT nourishes the brain more](a928cf9b-b0ff-492c-8842-1b2495e9313a.md) · *ft*
 - [Letter: Different strokes for different folks](0a462f5e-70b1-4955-badb-95f1d1771dd3.md) · *ft*
 - [Letter: Mis-steps on road to the pension fund implosion](07039b7d-a293-4f27-a240-7757f3fff639.md) · *ft*
@@ -151,8 +158,10 @@
 - [How Liz Truss is out of sync with the British public](a49f209d-be2c-4813-9fac-d41649ade328.md) · *ft*
 - [Michael Gove: ‘This is not a time for gambling’](908604ca-1b94-4ce3-9d01-253b50d81be8.md) · *ft*
 - [Why I, a non-driver, wish the car well](a29915a7-f9a0-482c-a7f0-387ef8e003bb.md) · *ft*
+- [The value of rest in a worn-out world](f1f95516-b3b1-46bb-9441-3141dbe8de1d.md) · *ft*
 - [Parag Agrawal: the Twitter CEO sparring with Elon Musk](0430ed16-5ed0-4cbb-8349-e1c47dd709d9.md) · *technology*
 - [Dixit Joshi: the new Credit Suisse CFO facing a daunting challenge](e875b347-a24e-4ccb-bae8-ebc9430d7344.md) · *ft*
 - [The reinvention of farming has come too far to be threatened now](8de65b74-b270-46e7-bf39-514eb187755c.md) · *ft*
+- [Nuclear diplomacy with Russia could avert the threat of Armageddon](e3b6df70-7735-414f-bf2c-816638455ff4.md) · *ft*
 - [FT Crossword: Number 17,220](adb6f9c0-9de8-4713-b048-d520d1c74a1a.md) · *ft*
 - [FT Crossword: Polymath number 1,199](2a51e8a5-0333-446e-950a-880b35d0d278.md) · *ft*

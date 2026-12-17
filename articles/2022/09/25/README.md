@@ -1,6 +1,6 @@
 # 2022-09-25
 
-84 articles · [September 2022](../README.md)
+93 articles · [September 2022](../README.md)
 
 - [Battery recycling companies in South Korea plot overseas expansion](a042ded4-f197-4723-8570-aa00b513736a.md) · *markets*
 - [Kishida's popularity hit by decision to hold state funeral for Abe](de7b6866-63a4-494f-9498-78bdaac2c8c9.md) · *ft*
@@ -8,6 +8,8 @@
 - [France struggles to overcome its resistance to wind farms](4661b634-9a31-4b7b-a7a2-26b6e9aa6a4a.md) · *ft*
 - [As the energy crisis bites, remember the humble microwave](46fe9a5f-5504-403a-8874-ecf242a46127.md) · *ft*
 - [Unite union chief urges Labour party to set out clear vision for governing](efdb7f96-4de4-4703-8550-04cecf20d8dd.md) · *ft*
+- [New tool aims to hook illegal fishing by raising alarm for insurers](863a9719-ca02-4f8c-a9a9-53b0f0139291.md) · *ft*
+- [Two pension funds quit Mark Carney’s green alliance](df321358-c6d1-4dfc-8ab7-4526fab1305b.md) · *ft*
 - [EY UK boss defends split, saying it would boost audit quality](74fb6190-7819-4fa6-99be-994fee09edb8.md) · *ft*
 - [Some Saudis fear being left behind despite oil price boom](5970b3fb-6b57-489a-90ba-8348783e2d5c.md) · *ft*
 - [Men who get their legs broken to gain height are not entirely mad](ad8c753b-916c-4feb-ae6e-312b87a4aa6c.md) · *ft*
@@ -16,11 +18,13 @@
 - [How NFTs shook up the art world](fe6380ea-1a45-4279-a28d-e5f6ae952dea.md) · *ft*
 - [CEO narcissism: big signatures signal inflated egos and poor performance](1cebaf40-7362-487c-bd33-d52e2265a5a8.md) · *lex*
 - [Italians go to the polls in closely watched election](22627c2f-5bf6-454d-9e8a-97b7ac1ece64.md) · *ft*
+- [Has eurozone inflation shot even higher?](e56dc6f5-676a-43fd-a5d8-1f7200669501.md) · *ft*
 - [Liz Truss to review visa schemes in bid to ease UK labour shortages](de5e54e2-c4e5-43eb-8821-860f52d5d1e3.md) · *ft*
 - [Death toll from Iranian protests climbs to 41](c2e002bf-296f-48fe-b928-64b866fbb4b1.md) · *ft*
 - [Step into these technicolour worlds](bf16976c-dd9d-46a9-9a16-e16f553fd372.md) · *ft*
 - [Inside Maison Colbert: at home with the modern surrealists](db81562b-1297-451a-9f2e-61f68b91d5f5.md) · *ft*
 - [US gas export pioneer’s venture flounders amid ravenous demand](689c3e6e-a529-49a1-a0f0-820f4f7d6830.md) · *markets*
+- [The financial system is still dealing with the fallout from 2008](cbf8214d-0fb7-46bb-94dd-b70b1210c040.md) · *markets*
 - [Labour unveils £8bn plan for green investments with private sector](331a0465-4125-49d7-bf79-d4eaf90ce60c.md) · *ft*
 - [Russian forces step up pounding of Ukrainian cities](ab4d0ced-2f32-419d-a015-a748a8c681f3.md) · *ft*
 - [IMF bailouts hit record high as global economic outlook worsens](eddedee3-669d-42cc-9597-33609a8bff99.md) · *ft*
@@ -30,6 +34,8 @@
 - [Kyiv’s western allies boost nuclear deterrence after Putin’s threats](e7212f93-6635-40eb-a356-c8e1bb14cea3.md) · *ft*
 - [Japan’s yen intervention is ineffectual but inoffensive](7fcbb839-1c52-46a2-9f96-8e6afb67f785.md) · *markets* (ft-view)
 - [The Ronan empire](496acf8a-efbe-4646-baec-416871460afc.md) · *ft*
+- [Energy group Ovo warned of financial peril before UK government help](6af13d4d-392a-49e3-8b91-dff30c7b5104.md) · *ft*
+- [Kahoot: faltering edtech investment sends SoftBank to back of the class](b849118f-c055-455e-94fe-92edb70ae2db.md) · *lex* (technology)
 - [Liz Truss’s chief of staff is being paid via private lobbying firm](9f85f44c-a7ee-4eae-9202-0a38b06fc236.md) · *ft*
 - [Kwarteng invokes Thatcher but UK faces very different times](c41a1bf0-af55-476f-bb44-acf81cf454ac.md) · *ft*
 - [Anti-mobilisation protests spread in Russia](6b694942-3501-479e-9b6a-0eabd856b45c.md) · *ft*
@@ -84,5 +90,8 @@
 - [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](ece66b4e-0ce3-432b-96e6-1c50a562c8af.md) · *ft*
 - [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](f66bf81d-4739-4f55-8930-cfc812026b3d.md) · *ft*
 - [Live news updates from September 26: Sterling falls to record low, S&P 500 closes at 21-month low](fbebc2bc-12a6-40ff-aa82-3ed33bbb9082.md) · *ft*
+- [Letter: A wealthy businessman’s critique of privatisation](9df26778-3cd5-45e2-a633-96000ff8f07e.md) · *ft*
 - [Letter: Job of pension trustees is to stop such investments](312241c3-4e18-4b92-b0e6-5bfc84ba84a5.md) · *martin-wolf*
 - [FT Crossword: Number 17,209](2307b26b-5a4e-459e-888e-6870ef120d25.md) · *ft*
+- [Letter: What happens when borrowers go to the wall?](af4629ed-e095-403a-a17b-13bdf95ade7d.md) · *martin-wolf*
+- [Letter: One unfairness I see when women take career breaks](be0ef962-e13f-493d-99d5-183d92427c80.md) · *ft*

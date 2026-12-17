@@ -1,6 +1,6 @@
 # 2022-10-03
 
-143 articles · [October 2022](../README.md)
+157 articles · [October 2022](../README.md)
 
 - [Letter: Winners and losers from the BoE intervention](ce496732-ed9f-411a-b6da-057cef8cf093.md) · *ft*
 - [China’s demographic crisis looms over Xi Jinping’s third term](199c92ca-4f1e-4898-9152-d021936f6ab4.md) · *ft*
@@ -23,6 +23,7 @@
 - [Crypto inflows defy crash in fund values](35d04cf1-6e8b-49d3-9e6b-9c130b11e9a4.md) · *markets*
 - [Tech stock shocks test concentration risk for ETF investors](4d07d44a-f7db-434e-94c5-c8320b5d9be3.md) · *markets* (equities)
 - [How a teaching app feted by Silicon Valley was left chasing the Indian dream](8d998d44-3937-4931-8ee1-f963f6a8b253.md) · *ft*
+- [Genre round-up — the best new crime thrillers](1b60c899-54ae-407f-ae40-1ba1a7c7147a.md) · *ft*
 - [North Sea gasfield permits to be fast-tracked to boost UK production](8146804f-770e-42ee-8435-72469f92b4fd.md) · *markets*
 - [EU to give capitals more say over debt-reduction plans](2530efd7-f0a9-4b07-9584-f5131aa006b8.md) · *ft*
 - [Liability-driven pension investing is still sound, says man who brought it to UK](3d0fcfda-11ef-4b0c-870b-d79f0c138aa4.md) · *markets*
@@ -39,8 +40,12 @@
 - [China’s Communist party congress](9946ebdc-8b42-47d9-b3ef-6fb3762fbf2c.md) · *ft*
 - [Asset Management: The pensions investment strategy fuelling the UK crisis](dc06cb9f-67e1-4726-83f4-bb0c4dfa5687.md) · *markets*
 - [Europe’s fiscal discussions heat up ahead of cold winter](574a5f9d-b406-409b-9dce-5c24912464f5.md) · *ft*
+- [Japan’s unique position](6073ee6a-ff96-41bf-82a5-b14dc81a3823.md) · *unhedged* (markets, equities)
 - [China property shares rally on policy support](0ffa4fb4-906f-4faa-8906-8a7e07852c92.md) · *markets* (equities)
 - [Kwasi Kwarteng to bring forward debt-cutting plan after tax U-turn](29ebdd94-8c13-48fa-8718-4c86cce902a8.md) · *ft*
+- [Further reading](5533e9aa-8605-4def-90f8-0b6c1716a539.md) · *alphaville*
+- [US stocks jump to start new quarter while bond yields slide](fbba37a8-3da6-4030-a4a6-7dd101028a1a.md) · *markets* (equities)
+- [Jair Bolsonaro’s ‘beef, bible and bullets’ coalition is here to stay](52f22b43-2f88-4274-b11f-544156a51433.md) · *ft*
 - [UK water companies ordered to cut £150mn from customers’ bills](dc98239f-dc23-4d78-8a07-ba2a5b6e3388.md) · *ft*
 - [Truss must step carefully now](fe0d0f2f-1a8e-4d73-9b87-fd3476ab72c2.md) · *ft*
 - [Help! What should I do about my mortgage?](a669770d-1d13-4433-ab33-474612e750f0.md) · *ft*
@@ -49,6 +54,7 @@
 - [Stop trying to make food that looks like the pictures](ee877c18-0701-4c5e-9625-e458170204f6.md) · *ft*
 - [Pound and gilts gain after Truss changes course on 45p tax rate cut](847afd2d-58d0-436c-9fe1-1bfaf1f39fba.md) · *markets*
 - [Markets and MPs will need more than a tax U-turn from Truss](f83cdcfc-d895-4921-9e12-bdba2c807f52.md) · *ft*
+- [Credit Suisse CDS hit record high as shares tumble](51480b88-9e08-477d-8a31-f973e4b337a1.md) · *markets* (equities)
 - [TikTok’s turnover in Europe surged almost six-fold in 2021](d8dea314-7984-4ee0-8dda-3fdb4dbbd3ee.md) · *technology*
 - [The underwear index](b6506546-b383-46a4-ba8f-7c162709d5c8.md) · *ft*
 - [The global companies sucked into Russia’s draft](760400ed-ace4-4244-844d-15c355928214.md) · *markets* (gillian-tett)
@@ -59,6 +65,7 @@
 - [Failure to learn lessons of 2008 caused LDI pension blow-up](6ca2ff89-e59b-4529-8448-4c09b27af480.md) · *markets*
 - [When conspiracy theorists run countries](dc79e50c-45dc-4bb4-a688-ac59d3fb1073.md) · *ft*
 - [Dubai hands out $2mn fine for KPMG’s Abraaj audits](06825678-8fc6-4853-9152-3e0e3f3852b6.md) · *markets*
+- [Retail investors rush into bonds as sell-off sends yields soaring](495df758-f586-42ad-b189-319b4d17eb36.md) · *markets*
 - [Kim Kardashian to pay $1.3mn to settle crypto charges](9a2d66be-4598-401a-b5c5-750640bb1b82.md) · *markets*
 - [Prosus scraps $4.7bn deal for Indian payments group BillDesk](a5061e40-5052-40a5-bc88-844ce0268282.md) · *markets* (technology)
 - [SEC collars Kim Kardashian, crypto-shill](4c42b331-1199-4f01-bcfa-c8afc15129a3.md) · *alphaville* (markets)
@@ -73,6 +80,7 @@
 - [The American way of death goes green](f315da3a-c877-4f7f-b369-2f967c43b21c.md) · *ft*
 - [Ukrainian forces break through Kherson frontline](f7e3420b-4443-4784-99a3-fa8658932de9.md) · *ft*
 - [The Bank of England’s pause for fraught](4fa3f880-1516-47e2-ac37-00475d5aa363.md) · *alphaville*
+- [Dorset farmers battle England’s new river pollution curbs](39d6226c-a0a7-42a6-969c-61418f8fb774.md) · *ft*
 - [Meet the carpenters behind London’s new art Mecca](f2cfdda3-d6f1-419a-9dba-62d75bcb9099.md) · *ft*
 - [BlackRock reshapes top team to boost firepower against critics](4a62b085-438a-46fd-820d-8da901017ba0.md) · *markets*
 - [FT Responsible Business Education Awards 2023: Call for entries](fc47725b-fc74-40df-9af3-6a32bca76bfe.md) · *ft*
@@ -85,6 +93,7 @@
 - [This pensions crisis adds to the City’s existential angst](f6fab179-b0db-474e-bf6a-64fb3ee7ed1f.md) · *markets*
 - [Tyshawn Sorey’s luminous new work is premiered in New York — review](0ff6a2ce-713e-4df3-a043-8c8a4cbfdc82.md) · *ft*
 - [Poland launches its €1.3tn claim for wartime reparations from Germany](df148516-fe34-4fa2-bf02-d029ecb8aaff.md) · *ft*
+- [Economists downgrade UK growth forecasts in wake of ‘mini’ Budget](8c5c07ae-2cb6-4650-afa9-496c1077ae6c.md) · *ft*
 - [Liz Truss tries to restore fiscal credibility with tax cut U-turn](92267d2b-e4d2-456b-8b30-7fa1c442f269.md) · *martin-wolf*
 - [Kim Kardashian: SEC says it can keep up with crypto enforcement](d3fb286f-e894-4889-bd02-252a8bf2b9ec.md) · *markets* (lex)
 - [RWE/ConEd: US renewables get a fillip — thanks to Biden](8cf20fa3-097e-4c89-a656-0eea13c40885.md) · *lex*
@@ -93,8 +102,12 @@
 - [Former Credit Suisse boss launches new fund to invest in Human Longevity](b800878d-fe48-4743-995a-c8a49a3abd22.md) · *ft*
 - [Truss and Kwarteng’s embarrassing U-turn](c8715aa6-03d7-4ddb-85ea-28df149dfbe8.md) · *ft-view*
 - [The government must remember that debt matters](28730d1d-3f6d-4375-a851-72e07c749016.md) · *ft*
+- [Asset managers cut debt in pension scheme investing strategies](0ca94705-93d1-41a6-a07f-f63d1a3c4852.md) · *markets*
+- [Truss finally admits defeat on tax benefit for the wealthy](5897a5d6-4bcb-4a33-a5a4-fe614721313b.md) · *ft*
 - [Liz Truss vows to reverse big cuts to key rail scheme in northern England](21596196-79c8-447a-9cc5-a5a37bd22c48.md) · *ft*
 - [UK property funds limit withdrawals as pension funds shift assets](34f679be-714e-4201-a8b3-cc0e96acc1a1.md) · *markets*
+- [Joe Biden’s administration urges Congress to speed up crypto rules](9fbed8c2-086f-4fee-923c-990953a2a184.md) · *markets*
+- [Liz Truss quashes Jacob Rees-Mogg’s ‘half-baked’ labour market reforms](799ed62c-86bc-469d-a442-d1553c6e47ec.md) · *ft*
 - [FirstFT: White House urges Congress to speed up crypto rules](34c5556d-ea68-4a4f-9f80-c78d10719b8a.md) · *ft*
 - [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](014317d0-2e22-45a5-9de7-9b4e050192aa.md) · *ft*
 - [Live news updates from October 4: Musk re-proposes initial Twitter deal, Opec+ plans deep oil cuts](0162573c-7a8d-49fc-8250-c65d44e31bd5.md) · *ft*
@@ -141,6 +154,7 @@
 - [Letter: Less ‘mini’, more ‘quasi’](667accb9-f4ff-4bb6-9bb2-adcb2c5d7be0.md) · *ft*
 - [FT Crossword: Number 17,216](5618523f-119b-4517-9554-4d53f7afe1fc.md) · *ft*
 - [Correction: Indonesia football match](56c00011-2797-4593-8368-d6bf0dc4a0b4.md) · *ft*
+- [Letter: Required reading on Putin for all the nuclear powers](15ececf7-e0bf-44c6-b04b-5c76a05c0311.md) · *ft*
 - [The quiet ascent of Chinese high-tech start-ups](54f26781-bb54-4f2a-8277-99d7eb4c864c.md) · *technology*
 - [Where to feast on Japan’s regional flavours — without leaving Tokyo](ec38fc83-0c97-4498-888a-2ec7c4466957.md) · *ft*
 - [PwC sees opportunity to poach staff during EY split](0ffcadc3-146d-4649-833d-faffca6f4d22.md) · *ft*

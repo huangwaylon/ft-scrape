@@ -1,6 +1,6 @@
 # 2022-09-26
 
-158 articles · [September 2022](../README.md)
+159 articles · [September 2022](../README.md)
 
 - [Letter: There’s gratitude for you, from across the pond](14f399aa-98bf-4311-824d-c96061c1bb0c.md) · *ft*
 - [Letter: Catchy descriptor does no justice to Japan](12aa2eea-b53b-4ede-893e-acaf1f3f8948.md) · *ft*
@@ -119,6 +119,7 @@
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](58fc9c94-43ba-4fdb-8b45-2e3c189dc1dd.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](5ad273da-7998-486b-aa89-3bf49e30b467.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](60b62195-2faa-4d6e-bf56-ac6a97b75e6f.md) · *ft*
+- [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](62d6d7ce-fbea-490d-80f5-bf54be40bfcb.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](6883da0c-c44e-4d61-9614-af05b56c0a32.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](6abea216-b464-44f5-920f-db054b812154.md) · *ft*
 - [Live news updates from September 27: Russia threatens gas supplies, gilt yields hit 15-year high](6ea44608-e2ff-4ddf-961a-02ef08fb3c25.md) · *ft*

@@ -1,43 +1,104 @@
 # 2022-11-07
 
-39 articles · [November 2022](../README.md)
+100 articles · [November 2022](../README.md)
 
+- [FT Crossword: Number 17,245](62cd3099-91d7-4217-9144-1ea36d0ca9cb.md) · *ft*
+- [Letter: Britain should deal with empty homes before building more](fb028ebe-fdca-485e-a4c1-bdc87d93b221.md) · *ft*
+- [Letter: Lower interest rates are too early to call](4c2bb904-89cd-4db4-9ebe-250a364a4640.md) · *ft*
+- [Chinese chip designers slow down processors to dodge US sanctions](7df13a5e-84e8-44af-b0d3-3e3efa6a8671.md) · *technology*
+- [COP27: US works on plan for companies to fund emerging nations’ fossil fuel switch](cf064250-e4ce-48c2-a4dd-dc96bc7660e2.md) · *ft*
 - [FTSE chairs warn of declining relations with institutional investors](ad1a85be-11a4-40c2-ba1a-ad7b01a08556.md) · *markets* (equities)
+- [Letter: Apprenticeships require funding in English regions](d1d3dff5-2f68-4c9f-b3f2-738880008284.md) · *ft*
 - [Cruise ships desert China as Beijing reaffirms zero-Covid commitment](0b699c06-08f4-4922-9b50-73c20c196738.md) · *ft*
+- [Letter: US midterms will show democracy in action](03d58de8-e7c6-4e10-8905-d675a70f130f.md) · *ft*
+- [Apple warns of iPhone shipment delays in wake of China Covid lockdowns](2e9cd061-99c3-4638-8c19-c365099507dd.md) · *technology*
 - [Letter: Don’t give up on planting trees to help the climate](4d6c58ef-04e3-4167-834d-49c0cc36aab9.md) · *ft*
+- [Letter: COP27 must be made aware of plastic solutions](67110af6-0a43-4e7b-ac5c-daa6a22cfa7b.md) · *ft*
 - [UK aluminium sector at threat of wipeout by post-Brexit anti-dumping duties](d64fceb0-4475-4ade-8712-2a42135a860c.md) · *markets*
+- [Russia’s aviation industry defies sanctions to remain airborne](0adc01f3-f87e-4ab2-9dc6-96a472f09435.md) · *ft*
+- [Servants of the Damned — the lawyers who enabled Trump](08d6273e-9dd6-47dd-8b8f-40210b03726c.md) · *ft*
+- [TSMC's chip challenge](b366f6f9-9009-42b4-aa76-3a2151f61be8.md) · *technology*
+- [JPMorgan and Goldman Sachs in battle for British customer deposits](7b3a7c25-499c-4666-9ff5-4eb24ed49d24.md) · *ft*
 - [Bible John: Creation of a Serial Killer — a true-crime podcast that breaks the mould](9b42d6c5-ddc9-426c-8d34-b63c4711b50c.md) · *ft*
 - [Economists see recession coming, so maybe it’s not](c728b7f0-b4dc-46d7-8089-36734a266e03.md) · *ft*
+- [US midterms: Republicans double down on Trumpist candidates](0a5a40ae-ab95-4c95-8523-712d61061639.md) · *ft*
+- [Lack of female executives in UK boardrooms ‘appalling’, survey finds](e05bcfc8-bd8a-4bf5-bd5a-81b3e13fdfa0.md) · *ft*
+- [The insider’s guide to buying a classic car](663c9e53-85c7-4612-8aac-326c1e15c554.md) · *ft*
 - [An Indian restaurant crawl along London’s Elizabeth Line](8b9eaeb4-8716-41a0-a93d-aaddac7308dc.md) · *ft*
+- [Will international investors like Lula more than Bolsonaro?](96eac94a-908b-4d87-b09a-c7adc0f002d6.md) · *markets*
+- [HSBC strains reach breaking point](80fd0450-9100-4c40-a579-1bdd4d2f1340.md) · *ft*
+- [US stock hedging strategies backfire during market rout](5edea513-7c94-4fce-9528-1e39ff64931a.md) · *markets* (equities)
+- [US funds press France to increase €10bn EDF buyout price](31430d37-1e5d-4146-9511-f696e3661b4d.md) · *ft*
+- [When regs bite back](54225579-5aa3-43dd-a2eb-3f39a5b2b635.md) · *alphaville* (markets)
 - [Lithium groups choose Teesside in boost for UK battery industry](e30b1df7-5b74-441f-ba64-9fef1b2ea078.md) · *markets*
 - [Italy blocks rescued migrants from landing and orders ship to leave port](a59acc21-08ad-42b1-ba1d-fd4c21b9066a.md) · *ft*
+- [France’s far-right seeks to move from political fringe to mainstream](65bcec61-7837-4c70-b00f-792ed5ab9f73.md) · *ft*
+- [Creditor Oaktree sells Evergrande’s ‘Versailles mansion’ plot in Hong Kong](d3d52f90-9a13-4c1d-a7aa-c0ba3ba192c7.md) · *ft*
+- [Asset Management: Elliott warns of more pain to come](2a14f494-d71d-4e13-adea-bd282e41208f.md) · *ft*
 - [Ireland seeks to maintain its grip on eurogroup crown](93ee96d8-fb07-47fc-810a-51a15c98cd00.md) · *ft*
 - [Chinese exports fall for first time since 2020](3a29822d-2e57-451d-8666-29c2217dcaf3.md) · *ft*
+- [Further reading](c0735431-b21f-4637-af0f-45fd94121ae7.md) · *alphaville*
+- [Gold Fields refuses to increase bid for rival miner Yamana](d9ff1c34-1d03-46f7-9f42-9e2caa5dd416.md) · *markets*
 - [US stocks rise as midterm elections loom](bd9560a8-af53-42d7-8c0e-0ed6745818de.md) · *markets* (equities)
+- [Sunak excuses ministers’ faults at expense of integrity](634d60be-91fa-4dc8-981a-f35e24204d39.md) · *ft*
+- [US Supreme Court considers restraining regulators’ power](6eec281c-0201-4576-b1a1-919bd8100e58.md) · *markets*
 - [Jeremy Hunt plans stealth raid on UK inheritance tax in Autumn Statement](5cb99420-13a4-4ecd-b06d-16d812377a57.md) · *ft*
+- [Ryanair swings to first-half profit and raises passenger forecast](722d2b5c-17d6-4fd7-80b0-f1b8ea55f7e1.md) · *ft*
+- [Haiti’s chaos deepens as its neighbours weigh intervention](60a676ab-84e2-4723-ab2b-f4275661595c.md) · *ft*
+- [Corporate America gears up for a new wave of investigations by Congress](aa5237ab-0646-4e26-bd15-74bbe10e9783.md) · *markets*
+- [Elon Musk’s coming out election party](bd05618c-442b-4d35-8673-591393da5b3a.md) · *ft*
+- [Mary Jane shoes are ripe for rediscovery](dbf1dc49-7bcf-413b-a8a5-045384757021.md) · *ft*
+- [‘Loss and damage’ is the hot debate at COP27](7afaf911-5a10-4ea2-82c4-7827cefd75d6.md) · *markets*
+- [US accounting industry split on taking private equity cash](221830e1-68d6-4d83-9c9b-4327305a022f.md) · *markets*
 - [Oh, what a lovely subsidy war](6489d932-c700-471f-aedf-b132e02aa6de.md) · *ft*
 - [The first global summit of the second cold war](55428d56-fa9c-4c78-8f0e-59b34e094931.md) · *ft*
+- [Profits drop at BioNTech as Covid vaccine demand wanes](60bd9384-e530-4bca-8730-6d5e76371d8d.md) · *ft*
 - [Global law firms scale back hiring as slowdown begins](e1d05ba3-dd42-4190-9c08-42a87f0b335c.md) · *ft*
 - [China becomes top exporter to Russia as sanctions hit Moscow’s trade with EU](c6d20177-f734-4db9-81e1-76e5cd70ec72.md) · *ft*
+- [COP27: UK cannot afford to pay climate change ‘reparations’, warns Boris Johnson](532e3c47-e4cc-4e37-bc4a-4810b76d4a4b.md) · *ft*
+- [Oil companies hit out at UK’s ‘fiscally unstable and complex’ regime](8e8e895f-881c-49ec-8ab0-dea3a46401b7.md) · *markets*
+- [Indonesia’s president has ‘strong impression’ Putin will miss G20 summit in Bali](9c6acfb0-2a25-4b46-8fa4-a93794e2b7b1.md) · *ft*
+- [US-UK security co-operation is unparalleled — and must remain so](1154d544-0b86-4c59-b919-00946c45cd72.md) · *ft*
 - [Liverpool FC sale explored by US owners Fenway Sports Group](a131793d-028d-4aa8-9da3-acb50967ddfa.md) · *ft*
 - [The Bank of England’s LDI autopsy](e3c4ae5c-3d89-41f2-92c2-09462aa869fd.md) · *alphaville* (markets)
 - [Ukraine receives air defence systems as Russia continues air strikes](4a7ca718-87f5-4de7-afc8-e7d781c09f21.md) · *ft*
+- [MoviePass/DoJ: bear market makes life tougher for puffers](276581c9-1eb4-4b2b-bb6c-65a698ec7a86.md) · *lex*
+- [Ngozi Okonjo-Iweala: Decoupling is not the answer to climate crisis](22744417-de2b-446e-9631-0dabc864bfba.md) · *ft*
+- [COP27: Kerry’s worthwhile plan has voluntary redundancy built in](62536829-a6a9-4f45-8ad7-f640e9263d34.md) · *lex*
 - [Ithaca: oil and gas explorer is making big promises from little Britain](8171b324-3fd1-4ba9-a47c-8be338ec6582.md) · *markets* (lex)
+- [It’s swing time for accessories](5919c07c-6b2f-4bee-a301-9dadc345a750.md) · *ft*
+- [US secures conviction in historic crypto dark web fraud case](fb95f044-a340-4901-9553-a7eaa58014e2.md) · *markets*
 - [The Black Sea grain initiative must address the suffering of seafarers](8ebef6a9-f0f6-4956-8cf9-9f5c526c3075.md) · *ft*
+- [Walgreens: US healthcare land-grab intensifies with $9bn deal](ecdfb2f0-ed1c-496d-a059-200fce4c5ef6.md) · *lex*
+- [Finance sector calls for government action on fraud](7b1c07d0-10d4-44bc-84c0-9628ed27bf01.md) · *markets*
+- [UK rail industry set for ‘intensive’ talks as gap between sides narrows](14939a2d-d59f-4798-aaa7-f350243bfbc8.md) · *ft*
 - [Ukraine seizes control of five ‘strategic’ companies from oligarchs](c1eb81af-70d4-48f9-bba0-b96d654e19b6.md) · *ft*
 - [COP27: UN chief calls for rich countries to agree ‘climate solidarity pact’](b1f8cc36-e2b5-4506-9899-87379e79827d.md) · *ft*
 - [BoE urges lenders to prevent repeat of pensions market turmoil](87ce5834-94db-4646-8c75-cd1d37e1da3d.md) · *markets*
+- [Tiger Global losses mount after whipsawing tech valuations](9d63cd68-7a6e-4cb5-ab41-4b92562b79b4.md) · *ft*
 - [FirstFT: Trump sets date for ‘very big announcement’](ba7db650-a3bf-4897-9d74-85a1326a50a5.md) · *ft*
 - [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](01f7121d-2705-4fb9-b11b-6a86b29ab34e.md) · *ft*
+- [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](0a4d389a-299a-4d0a-b6c5-2a1a98e6c9fe.md) · *ft*
 - [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](112a7259-6738-43e5-bde0-30efa9ee169f.md) · *ft*
+- [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](15d98959-b764-4c6f-993a-620b6e27e76f.md) · *ft*
 - [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](16fe16c3-01c5-4643-b8db-8621350fc151.md) · *ft*
 - [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](223f348a-b5d6-4634-a9c3-f66bc9ce02f1.md) · *ft*
 - [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](249472b0-c3c0-4be7-bfa2-4659754af7f8.md) · *ft*
+- [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](308dc2bd-5ee5-4302-a3e4-c4356154e824.md) · *ft*
+- [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](39095357-fd0d-4c9e-acd6-7cdf6f2b742c.md) · *ft*
+- [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](3f7a2d96-f4f5-4dbc-a297-29a8ecc97aa1.md) · *ft*
+- [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](47d9de4e-4ef1-41ea-a58a-f216bc634296.md) · *ft*
+- [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](5175c929-fd41-427a-b200-8941240c6577.md) · *ft*
+- [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](6e8cf82f-a99e-44ad-b98d-3c3a4d1747d6.md) · *ft*
 - [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](6f7b3820-960f-4715-a418-799da04eb00f.md) · *ft*
 - [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](9998d650-aebf-4250-95e6-2950e385574a.md) · *ft*
+- [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](9af2cbab-a54d-4586-b276-c98cb4aa5151.md) · *ft*
 - [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](9dad8135-80ef-411c-a0ae-fdd1e6258db5.md) · *ft*
 - [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](9ef02475-a09d-4c40-8445-f0ed708de840.md) · *ft*
+- [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](a85dcd8d-6a9d-43aa-a77a-ff2797937a82.md) · *ft*
 - [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](befbdb06-d1ae-413a-a49a-8344b506e524.md) · *ft*
+- [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](da41975f-e5e6-4fa9-a80a-aa960571e51f.md) · *ft*
 - [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](e83683df-b513-4c26-b1e5-268843d093c7.md) · *ft*
+- [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](ebd841ed-63f0-432b-8030-01d7921fdc7a.md) · *ft*
 - [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](f07a815c-ef97-49f2-afff-3ec740b17bfd.md) · *ft*
 - [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](fd779ab9-367e-4f26-be73-88a6e9590547.md) · *ft*

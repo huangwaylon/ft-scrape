@@ -1,14 +1,18 @@
 # 2022-10-21
 
-119 articles · [October 2022](../README.md)
+137 articles · [October 2022](../README.md)
 
+- [Letter: An economist, outside the tent, looking in](a62d9e3f-edd8-4b50-ba74-250567d03669.md) · *ft*
 - [Letter: Let’s have more Keynes and less Laffer and Hayek](500c5bcf-3ccb-4f4c-b6d3-122c848889b8.md) · *ft*
+- [Beijing’s pivot from market reforms sparks viral debate on economic agenda](98e11fc4-5305-410b-8bd2-de2656a3b494.md) · *ft*
+- [Devon sent – a celebration of English style](d4f8b7f2-2373-49a6-b255-e38a51053762.md) · *ft*
 - [Football tiptoes around social issues as Qatar World Cup draws near](d6e1f062-309f-4649-b557-ab6cf2edc499.md) · *ft*
 - [ScottishPower calls for private sector-backed fund to subsidise energy bills](a3387bdc-5231-44e3-b756-e26c3edeefcf.md) · *markets*
 - [Wizz draws up ambitious plans for flights from UK to Middle East and Asia](c5510ef0-974c-41b8-bff8-af699199d524.md) · *ft*
 - [Uncertainty delays investment. If only the UK government grasped this](af217483-5eb2-4830-94fd-b43cb538a4e2.md) · *ft*
 - [Sketches of the war in Ukraine: close calls and eerie quietude](9577e493-a41d-43fb-a97f-a66fa184f860.md) · *ft*
 - [Why Africa is central to the climate change conundrum](2274262e-a08a-4c3e-9a45-151d89a9b7e2.md) · *ft*
+- [EU braced for more refugees as Russia targets Ukraine power grid](786d0c7f-7639-44d2-8fbb-c92193b7c9be.md) · *ft*
 - [Single-stock ETFs struggle to get past distributors](a608919d-7c53-422e-83be-bb1e563d75ff.md) · *markets*
 - [Letter: Case for cancelling HS2 is even more compelling](b8d53ea0-a191-4a71-9e53-0dad92c87379.md) · *ft*
 - [Investing to beat the inflation monster](02358f98-234b-402b-89db-12b02a67f75b.md) · *markets* (equities)
@@ -27,6 +31,7 @@
 - [Goldman alums team up to cater to the super-rich](729eaccb-a0e4-443f-a421-faa0ac8f7d62.md) · *ft*
 - [Letter: European shared values must be more than a soundbite](353610d6-1175-41a6-85d5-b78669df2c68.md) · *ft*
 - [How EU’s muddled gas price cap compromise came about](27254167-3113-488e-9124-5d0c80edffbc.md) · *ft*
+- [Is Goldman cheap?](6d40e164-7a4d-4e5a-ada4-6455d569be8c.md) · *unhedged* (markets)
 - [Wesli looks back at Haiti’s musical history in Tradisyon — album review](fa8605dc-69d4-4981-99a5-f4f45d822078.md) · *ft*
 - [Insieme: Jonas Kaufmann and Ludovic Tézier album review — outstanding musicianship](733c7ed9-e7ec-421d-843f-4ef267ceb791.md) · *ft*
 - [Further reading](68f1fc06-d554-4715-aa2d-c41106606dff.md) · *alphaville*
@@ -39,6 +44,7 @@
 - [Will Boris Johnson come back?](178a016c-260f-4615-b405-3d7913159984.md) · *ft*
 - [Mysterious $11bn Swiss swapsies](f89dbadf-e1cd-4011-9481-f17796ecedc0.md) · *alphaville* (markets)
 - [Could I make my listed London home energy-efficient and solar-powered?](3c596d19-1d79-4584-900d-1ec6945c9cf1.md) · *ft*
+- [UK property site Rightmove targets expansion in appointing new chief](937fb5ed-7ff0-451e-9402-476b5bbe112b.md) · *ft*
 - [Investors and MPs take fright at prospect of Boris Johnson’s return](e8d941eb-c435-4897-b957-dbc87ece56ac.md) · *ft*
 - [An engrossing, free-flowing set from jazz trio Thumbscrew](faad07a1-2273-41af-a81f-0999bd5dc15e.md) · *ft*
 - [Barclays challenges £50mn fine over Qatari fundraising during 2008 crisis](eb81265f-72fe-4dc1-8f6f-eace06729b36.md) · *markets*
@@ -47,6 +53,7 @@
 - [Game of fury at The Crown’s depiction of the royal family](afddb505-c1ef-4110-9381-59f8224f516e.md) · *ft*
 - [The Golden Mole by Katherine Rundell — wondrous encounters with rare creatures](66ba3948-2f94-4702-ace6-4164fe9409cb.md) · *ft*
 - [Japan and Australia set to strengthen military intelligence ties](37d6ddc7-589b-4e92-9851-3b4b139f02e4.md) · *ft*
+- [1 Mayfair, Robert AM Stern’s stylistic extravaganza](bcb7871e-4ac0-4092-b3b2-401c29523b9a.md) · *ft*
 - [The masters of Hida: 1,300 years of woodcraft](4ae7fb3c-1c56-4e87-8105-e75ee7d829c2.md) · *ft*
 - [Beyond the boulevards: homebuyers target a less sought-after Paris](d3c4d80b-7587-468f-9f95-bcc22cce3733.md) · *ft*
 - [Apples not the only fruit in an RHS orchard overhaul](9480e5dc-5ab4-459a-9f06-491375b957bb.md) · *ft*
@@ -65,6 +72,7 @@
 - [Christendom — how a true believers sect conquered a continent](964c5d74-03a0-425e-804a-9e2bfdc42d22.md) · *ft*
 - [Olympus names first foreign chief since 2011 ousting of Michael Woodford](fc50b012-da83-4512-ac33-5a3d42209e8b.md) · *ft*
 - [Rio Tinto seeks deals for growth](a5b67796-2023-43fb-b4c9-d57545f3a418.md) · *ft*
+- [William Kentridge: ‘The history of the 20th century shows us the danger of all claims to certainty’](5589fd2b-6fb1-4d77-a90d-ac44a1d2fd52.md) · *ft*
 - [Airlines hit by jet shortages in new challenge for aviation](b1bb444b-7e0d-4ff5-83b5-c2f6f4e52ab0.md) · *ft*
 - [Giorgia Meloni to be sworn in as Italy’s first woman prime minister](16a56504-15c0-4ea4-9915-8f7b66b4297e.md) · *ft*
 - [The financial infrastructure industry needs a new playbook](27d230a0-65ac-4d2d-957e-df87e818e919.md) · *alphaville* (markets)
@@ -73,9 +81,12 @@
 - [Imran Khan disqualified from holding office in Pakistan](be9172bc-fae2-4903-be3d-3275ff81a409.md) · *ft*
 - [Jupiter slashes fund range as it tries to reverse outflows](b06f0abe-1b99-462e-b59d-38c1eb72d269.md) · *ft*
 - [Inside Blackstone’s ‘beloved’ $126bn crown jewel](82d36e41-ddfe-4db4-997a-3f8d928d6b46.md) · *alphaville*
+- [Xi’s congress report lays bare an aggressive and statist worldview](8576916d-2cf5-483f-bfe4-2238080a5c70.md) · *ft*
+- [The energy crisis is distracting us from the real emergency](53e305a5-353d-4d46-9aa7-7938558a4b3f.md) · *markets* (technology)
 - [A rare victory in the war on corporate eco-guff](a587402d-3292-4525-a8fa-7856c9a7eceb.md) · *ft*
 - [Note to gilt traders: betting markets are not opinion polls](72c0dc42-9d5a-40d1-a3d8-5168364f8486.md) · *alphaville* (markets)
 - [Conservatives must focus on the national interest — not Boris Johnson’s](ab54d43f-3f68-4ff5-aec4-7ce9dc2b9e99.md) · *ft*
+- [Trussonomics/Brexit: the cost to business](6e7a26ee-f027-49f2-9a1b-f2f059632358.md) · *lex*
 - [Former Trump adviser Steve Bannon sentenced to 4 months in jail](417e39b4-2390-4160-867c-1d359977fc2d.md) · *ft*
 - [Tory leadership election tracker](0cf99f77-c41c-4fab-a15f-4fef98323704.md) · *ft*
 - [The London upcycler turning waste into homeware](c7f15be0-87c9-489e-ac17-d62bfccee47a.md) · *ft*
@@ -86,9 +97,12 @@
 - [Directors’ Deals: GlobalData head sells £7.8mn stake](1a11c9c1-26ec-47ad-9417-599c75651d25.md) · *ft*
 - [The Conservatives have come back from oblivion before](91571531-931e-45c6-83fa-d85193fe6f27.md) · *ft*
 - [Elnaz Rekabi: champion climber whose defiance speaks for Iranian women](077a8ef0-b51c-4be9-8310-0e86cedf5fe6.md) · *ft*
+- [Investors’ Chronicle: FD Technologies, International Distributions Services, Asos](5ce291c0-722a-4fef-8e32-2162c46a38dd.md) · *ft*
 - [Takeaway orders drop as food prices skyrocket](7c51f641-75f1-419b-8a7b-6241736bdbd5.md) · *ft*
 - [Challenges pile up for UK’s next prime minister](fd1c6426-8bee-415d-8f9c-e8b81b14d05a.md) · *ft*
 - [Biden warns Republicans will ‘explode the deficit’ if they retake Congress](1cadde08-f216-4325-8172-fcbe11f1c5ee.md) · *ft*
+- [American Express: investors should not take fright at provisions](a9452209-622c-40aa-be31-4f0818d4f5b1.md) · *lex*
+- [Europe’s expensive energy support](81350b60-6b8d-4380-a41c-c898acdaf4ae.md) · *markets* (ft-view)
 - [American Express sets aside more money to cover potential loan losses](0418f8cc-c04d-44b2-89d3-d608336669fa.md) · *ft*
 - [France withdraws from Energy Charter Treaty](4d33e509-176a-4f44-9846-74073d7056ab.md) · *ft*
 - [How the stopwatch began on Truss’ time in Downing Street](0f552c66-353b-4cd5-9110-f2cdb31765e2.md) · *ft*
@@ -101,9 +115,11 @@
 - [Investors should brace: shocks are on the way](f133704b-e608-4afb-8715-98715f6b5360.md) · *markets*
 - [Boris Johnson: ready to attempt a rapid political comeback](cbf97e3f-9e6c-4c92-84a8-be8e26023d78.md) · *ft*
 - [UK retail and hospitality groups warn of Christmas staffing shortages](0363d691-86b1-40a6-8f58-8ab429ed4c6b.md) · *ft*
+- [Correction: 4chan](ce156916-f1a5-4412-9c98-ce1f8fd7f423.md) · *ft*
 - [Correction: Walmart](3697cf94-7aa5-4662-b042-5c6f112e1c7c.md) · *ft*
 - [Correction: Loretta Lynn](603382a6-34e1-466b-b0bd-beaf8f169d9e.md) · *ft*
 - [Ebay pins hopes on second-hand luxuries and collectibles](e13b81af-f8cb-406d-af14-c3df4d3a35a7.md) · *technology*
+- [Letter: Give last word to Feynman](9be7bafd-f9ca-4a19-b84a-edf99d2b0d9d.md) · *ft*
 - [Letter: I can’t remember, Mark, did they bring the oysters?](3961e1e3-7bbe-48f2-b76a-41868e4a6057.md) · *ft*
 - [Letter: Kombucha on draught, now there’s an idea](11bebc96-c858-4548-a331-b7abd11614a8.md) · *ft*
 - [Letter: Consumers no longer see brands as status symbols](27b95f8f-2c2b-4de3-80f1-40a29af5f1e9.md) · *ft*
@@ -113,10 +129,12 @@
 - [Letter: Let’s hope Papa’s bon mot applies to Tories, not UK](2768aa08-b0f6-47c4-87c4-e481c6eac347.md) · *ft*
 - [Letter: Why national service is a pernicious notion in US](6f9eb535-80a3-4faf-94ad-0b0d4df13765.md) · *gillian-tett*
 - [Letter: Central banks should focus more on getting the basics right](28b05f54-3747-4450-804f-a2a1b3edb9db.md) · *ft*
+- [Mbappé beats Prince at controlling his own image](914cff40-76b2-49bb-b421-937d3b45e0b7.md) · *ft*
 - [Hunt to propose ‘stealth’ income tax rise in bid to fill £40bn fiscal hole](95ee3598-6682-4596-bdf4-8a10dce80e90.md) · *ft*
 - [Tories must learn to love the country as it is, not as they would like it to be](17e7b7af-6348-40e0-ae58-f36d8b933658.md) · *ft*
 - [When all is lost, what’s left?](f4793028-537d-4fd7-8169-bc815fada8e8.md) · *ft*
 - [Knowing what you want is the ultimate life skill](cf15349d-6285-4df2-a9aa-aa97ecc4c24b.md) · *ft*
+- [René Benko: Austrian property billionaire thrust into the limelight](7731e859-e3f4-4bb9-828d-d15c45366475.md) · *ft*
 - [How the markets broke ‘Trussonomics’](156682c1-1fb9-42d1-aac3-de531e266d68.md) · *markets* (martin-wolf)
 - [FT Crossword: Number 17,232](49a2c9f2-6702-46d3-9aba-f3bdccfe9303.md) · *ft*
 - [FT Crossword: Polymath number 1201](d9e1e63f-f3aa-4fad-a293-92237221d7b1.md) · *ft*

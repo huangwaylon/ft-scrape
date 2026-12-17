@@ -1,50 +1,142 @@
 # 2022-11-09
 
-46 articles · [November 2022](../README.md)
+138 articles · [November 2022](../README.md)
 
+- [FT Crossword: Number 17,247](bcb45f17-cedf-4115-a25a-40a9a5f9ff6d.md) · *ft*
+- [Letter: In Thatcher’s day Britain embraced US budget ideas](9393b784-5e75-4493-b38e-bb90152ebc8a.md) · *ft*
+- [Letter: One critical factor omitted in this inflation analysis](4dc54fe2-904a-4c46-b9b8-d0826d93c842.md) · *ft*
 - [Letter: Victorian economy’s debt to Slave Compensation Act](0b0e4d28-314d-440c-9132-a3c39325b7f5.md) · *ft*
+- [Letter: With Covid, did China get exactly what it wished for?](c66375b9-b449-44f0-8562-7a32ef860237.md) · *ft*
+- [Letter: Why Moritz’s stance on California tax is a bit rich](842c242a-141c-4b9f-8f71-d7426f4bc9e4.md) · *ft*
+- [Letter: Here’s how regulators and the regulated can stress test scenarios](a10b5398-8e4b-4bab-ad94-4177572491e1.md) · *ft*
 - [UK ministers accused of failing to tackle ‘unacceptable’ benefits fraud](e4cbc5db-4f50-4b7e-8f3f-be19bc84e56f.md) · *ft*
+- [‘There was no hope’: Chinese factories struggle to survive](acb7e15f-6243-4ba7-9d49-5ac2b1afe1f9.md) · *ft*
 - [Taiwan rallies drone makers to prepare military for China threat](ec221278-127e-40d4-859e-9f2408bf3f7e.md) · *technology*
 - [Elon Musk sells almost $4bn of Tesla shares after Twitter deal closes](21b1259e-4e6b-4e52-bdd5-cebb89f111c0.md) · *technology*
 - [Meta cuts 11,000 staff in largest cull in company’s history](348068b1-24d9-434b-9ae7-6599027bf84f.md) · *technology*
+- [Homeowners are not the only ones hurt by the mortgage mess](b4fe0e17-6919-49fd-9b02-53311642321a.md) · *ft*
+- [Rising cost of cyber attacks sends insurance policy charges soaring](753e76db-e9cc-4c90-985a-f354dbc5c9a4.md) · *technology*
+- [What Ukraine’s cyber defence tactics can teach other nations](9635c4a0-1f42-44f1-bc9a-503b192f809f.md) · *technology*
 - [Cloud computing dependence imperils banks](bd0c82b0-994c-40d0-87a8-090028964594.md) · *markets* (technology)
+- [Machine-on-machine cyber defence edges closer](a978b8a6-ebc5-4929-ac63-6be7acb7d738.md) · *technology*
 - [Ransomware attacks: is there a case for paying up?](14de7a07-cc4f-483c-915f-d0b5cfc00a32.md) · *technology*
 - [Foreign investors shun China stock rally](fd007f1c-35f4-4abf-8b89-ba79dd77b891.md) · *markets* (equities)
+- [A panettone to feed 100 – and other charitable treats](db7fe692-9747-493e-9b6f-c0433cff5664.md) · *ft*
+- [Antony Gormley: ‘Architecture is our second body’](329618f9-5a6e-4789-8663-bc7c38ac6ac6.md) · *ft*
+- [Mining isn’t living up to its own hype](140fb908-ba2e-4fcf-8a02-74e80991b5cf.md) · *markets*
+- [How Russia loots grain from Ukraine](236f6913-5abf-41ce-a65d-2807d9c47b33.md) · *ft*
+- [Immanuel Wilkins Quartet at Ronnie Scott’s — compressed energy of a band on the road](747baef4-8287-41de-b773-30b391c41931.md) · *ft*
 - [Putin’s nuclear threats may hint at an electromagnetic pulse strike](d6ecbf62-f26d-401f-936b-e5bd85f25c06.md) · *technology*
 - [Investment trusts can be bargains — but look past the discounts](df80b993-3222-49ef-9ff7-d78b9c850cfc.md) · *markets*
 - [Opposition shadows Cerberus windfall from Albertsons supermarket deal](0cf2b825-cde2-408f-b13f-38f1de2760aa.md) · *markets*
 - [Inside FTX’s $32bn collapse](f06c4ce7-45d9-4e10-874e-3c63b5c8b148.md) · *markets*
+- [COP27: Mark Carney clings to his dream of a greener finance industry](8d0c1064-881e-42b4-9075-18e646f3e1ad.md) · *markets*
+- [Taxpayer late payment plans rise by over a fifth](f8bd5fcb-1502-4836-9791-5c810e770023.md) · *markets*
+- [Market volatility hits pension prospects of millions](70e3f0d1-99f2-4fbd-b5cf-baff0df5ee8b.md) · *ft*
+- [TikTok slashes global revenue targets by at least $2bn](c4ce8f13-bec0-4cde-a885-7857f0bbb733.md) · *technology*
 - [Can dividend heroes maintain payout records?](9b31e07e-4abf-4166-b78f-3ccd20e38e5d.md) · *markets* (equities)
+- [The lost villages of Oman’s Hajar Mountains](5f826901-3197-4459-a9f9-7277d265b77a.md) · *ft*
+- [‘Lightning fast’: Liquidity crisis hits Sam Bankman-Fried’s crypto empire](dcea81b9-70c3-486d-9622-b9cdd84da3fc.md) · *markets*
+- [Uzbekistan lobbies EU to lift sanctions on Alisher Usmanov](6a42b111-a166-4a96-9ce6-d3d5b6a67d0c.md) · *ft*
+- [Dangerous expectations](f3725b71-0172-475f-beab-a6d57d33ef3e.md) · *alphaville*
+- [Letter: Even Caravaggio drew line under creative destruction](4df8fb23-cbe4-4633-90e2-00fd0502c746.md) · *ft*
 - [Broad ESG funds lose out to ‘greener’ vehicles in Europe](772dc006-ad3f-47ca-80e6-7e0c2a8de464.md) · *markets*
 - [US Senate in balance in close midterms election battle](dcb79319-dfb9-4f1b-b321-dd9cc8f79a68.md) · *ft*
 - [Binance set to buy FTX](0ea4287d-53b7-4f6f-8a1d-16dff1c6ef11.md) · *markets*
 - [How Russia loots grain from Ukraine](ba426b12-f63f-4897-bb3d-f44dc88e4d8b.md) · *markets*
+- [Action-packed spy tales — from Russian defectors to a Nazi Britain](89de0d00-80cc-4c37-bfd7-c073c2e4d8d9.md) · *ft*
+- [China factory gate prices contract for first time since 2020](76515ca2-39e2-49b9-ae31-0de9402d60f7.md) · *ft*
 - [Binance set to buy FTX](34bc7726-9d0e-4398-b2a2-9f2652f876c1.md) · *ft*
+- [Bournville by Jonathan Coe — from Birmingham to Brexit](e2a3efbc-c7de-4b44-a0ff-2d95ce2a7a16.md) · *ft*
+- [Americans head to polls in 2022 midterm elections](d95335d0-9f66-4749-a582-790fcb62fbb7.md) · *ft*
+- [Why reforming EU’s fiscal rules is fraught with difficulties](55c4169a-3690-4d6c-b75b-715f61d90353.md) · *martin-wolf*
+- [Ambitious legal innovators help companies work faster and smarter](5c623a79-0bb1-48cb-adb2-b11f6506b456.md) · *technology*
+- [How much would your MP need to be paid to eat a kangaroo penis on national television?](92c18add-025c-4826-bd6f-786236b4fb7e.md) · *alphaville*
+- [Donald Trump’s comeback hopes dealt setback as Ron DeSantis steals limelight](a75677ee-1e24-4bb8-8905-d1d5ddcbad9a.md) · *ft*
+- [FTX/Binance: crypto’s leading man gets his comeuppance](b521f297-17ce-4ff0-8e6c-52047cabc3ed.md) · *markets* (lex)
+- [Joe Biden defies low expectations as red ‘tsunami’ collapses](5e1f3a6a-e261-47f6-ba63-d1f023649a66.md) · *ft*
+- [Travel mini-series: Jessica Nabongo visits every country](9c3ad3cf-9d43-4ed8-b5d0-ed15b110eb22.md) · *ft*
+- [ITV reports 14% drop in third-quarter advertising revenue](f33335f5-cc44-4c57-a413-fbfb467f63d3.md) · *ft*
+- [Republican blame game begins: ‘We want a genuine conservative’](e7c6eb05-1f92-436a-8c03-83285a9e9b14.md) · *ft*
 - [M&S predicts waning customer demand next year](56fd9ddb-32d2-4d84-b58e-59a6a00af518.md) · *ft*
+- [US beats EU as magnet for green investment, says Iberdrola](7797bd70-645d-4ef9-a7ee-0c90aa1a09c6.md) · *ft*
+- [Further reading](93eeb7be-7862-4441-928f-38a243b325b1.md) · *alphaville*
 - [Democrats’ strategy of portraying Republicans as too radical to govern bears fruit](ddbe0532-0f85-4821-bfea-13e419035bff.md) · *ft*
+- [Taylor Wimpey says demand for new homes is falling rapidly](d258f4d6-6332-4184-b54d-01795e8a7e77.md) · *ft*
+- [Gavin Williamson had too many enemies](b88eadb3-8e71-4d23-88ee-d0d3435b0e91.md) · *ft*
+- [Aviva says motor claims cost inflation starting to ease](91902a33-16c2-478a-aea2-a76b2a8a4371.md) · *ft*
 - [Brussels must do more to tackle EU energy crisis, says Czech minister](0ad30268-c063-400e-bd89-87f8b4b01598.md) · *ft*
+- [At home with the Santa Claus of time](ab91dd86-9d4f-4740-99b2-a07926fe82f0.md) · *ft*
+- [Freeze in UK income tax thresholds predicted to raise £30bn a year](a3698777-99a1-4165-9d9d-be11b421c073.md) · *ft*
+- [Memo to Dems: sanctimony won’t save the republic](29ae3571-2f09-4bd8-a104-9227a00e9670.md) · *martin-wolf*
+- [Goertek/Apple: single-client risk amplifies AirPod contract doubts](894c4364-1b99-42c1-8f2f-7b2df083a855.md) · *lex*
 - [Chess: England over-50s win European gold](4acf6bf1-eeb0-4ea7-993a-13e84e8b46d6.md) · *ft*
+- [Rescue ship heads to France after Italy refuses refuge for migrants](4d146a7a-4817-4205-8061-c3ba296de233.md) · *ft*
+- [The strange dreams of Cormac McCarthy](f3edb5d8-968e-4d0d-8bcf-ca920e1ea5df.md) · *ft*
+- [The Lex Newsletter: COP27 — Europe must take pragmatic approach to unlock US LNG](f1e7da06-a60e-42bd-a18f-bb58e721afe6.md) · *lex*
+- [Bitcoin sinks as FTX crisis spurs crypto contagion fears](3dadaed2-f959-482e-8897-1a40803de5ae.md) · *markets*
 - [The era of ‘mortgage dominance’](227b3452-5da9-4624-aacc-db69118ddd9f.md) · *alphaville*
 - [Lisette Oropesa brings star power to Alcina at the Royal Opera House — review](a0b360e1-3250-47b6-a7c7-8c59e832a766.md) · *ft*
+- [Rishi Sunak says he regrets Gavin Williamson appointment](3c64214d-05cb-4bba-ba70-b4da57c489bb.md) · *ft*
 - [Black Panther: Wakanda Forever film review — Letitia Wright rises to the sombre occasion](70a4b40a-5088-4cd7-a14e-9d8161c2cebc.md) · *ft*
+- [Germany should raise taxes on rich to fund €200bn energy plan, advisers say](8e83f728-0721-415d-8849-5f65f707945a.md) · *ft*
+- [Labour hopes hang on the battle of Starmer vs Starmer](fc3d46dd-4806-4a37-9803-df36fd12f898.md) · *ft*
+- [Binance chief says near collapse of FTX ‘severely’ eroded confidence in crypto industry](4982c7e9-5dd7-4e99-9430-eface0db4a8c.md) · *markets*
 - [Collectors charmed by bejewelled bags](93632c5c-6221-493d-8e53-99421d1957b7.md) · *ft*
+- [Gambling giants the losers after California rejects sports betting](fd80f233-5d0a-47d6-bcbd-514b57bdc01e.md) · *ft*
+- [Newcastle United owners invest £70mn to compete with rivals](81d9b4e9-376a-425d-8878-f6bd15bdc4c8.md) · *ft*
 - [Germany blocks another Chinese acquisition of a chip company](5af0d9ea-771a-4de0-a1b0-957bdc9fd672.md) · *technology*
+- [London delays Northern Ireland election in hope of resolving EU trade row](3028b5df-e698-4cf4-a459-9c23f857d1ad.md) · *ft*
+- [Schroders chief criticises pension consultants’ ‘conflicts of interest’](9bb738e0-0c96-424b-9159-55806429ec2e.md) · *markets*
+- [Crypto’s latest implosion shows the virtues of UK approach](a4d19f7e-1dde-44fb-bbd3-b1c708d83677.md) · *markets*
 - [How did Donald Trump’s picks perform in the 2022 midterm elections?](15837a32-a1b5-4d80-8c1a-7dd39ccf790b.md) · *ft*
 - [Sir Evelyn de Rothschild, financier, 1931-2022](e787e064-0321-46b1-8216-edd7bfc8e9f1.md) · *ft*
 - [UK nurses vote to strike over pay](62263ae7-e2dd-4583-b28c-10f0f1656a17.md) · *ft*
+- [Vodafone/Vantage: partial disposal contains curated content](bf43675d-9804-44e1-8380-11b3181a3458.md) · *lex*
+- [A Book of Days — windows on to Patti Smith’s world](2e672d41-48b3-4827-b413-94e4c8300aca.md) · *ft*
 - [Why Italy’s first woman premier wants to be called ‘Il Presidente’](835463b6-ef01-4cbc-9f40-211ef7f4f3d9.md) · *ft*
+- [US coal phaseout plan meets divided response at COP27](8a48a45e-3d49-4d23-a677-5b05786e2892.md) · *ft*
+- [Energy transition: biggest capital project ever requires syndication](9fad858d-f8e3-4e39-b2ad-0a62a3e67393.md) · *lex*
+- [How Hot Wheels became ‘the largest auto manufacturer out there’](02470634-bae6-4a60-96ae-1180644c3fb3.md) · *ft*
 - [Boost your career with a personal board of directors](1b092713-dede-48bd-b181-2df4953e36aa.md) · *gillian-tett*
+- [Coping with gilts](88947de5-bf64-4e83-8c47-15baa4aebbdc.md) · *alphaville* (markets)
+- [The Metropolitan Opera’s Don Carlo returns, trimmed and improved — review](4b57af98-950f-4556-9ba8-7c9caac45d7d.md) · *ft*
+- [Russia orders retreat from Kherson](350159c1-c88b-402e-8770-44e70c422dc1.md) · *ft*
 - [Backlash after UK police arrest journalists covering climate protests](3d634d0e-3692-4997-9bc8-a83f51d74012.md) · *ft*
+- [Joe Biden is still Donald Trump’s worst nightmare](5588c6ff-8d7a-4380-bfa7-9aa14cb6af23.md) · *ft*
 - [Mutual crypto-destruction assured](54e76900-c5fb-485b-93b5-ea1436239e94.md) · *alphaville*
+- [Meta job cuts highlight pressure on social media giants](6ff762c2-f9a2-41b6-9a53-0ef99e35789d.md) · *martin-wolf*
 - [Tech jobs: mass lay-offs herald Great Redistribution of talent](5e839489-1c94-45f8-af61-1140dc4471d0.md) · *lex* (technology)
 - [Midterms offer a glimmer of hope for US democracy](d8d13b30-3102-4374-9dd7-102b94ce3884.md) · *ft-view*
+- [SFO director Lisa Osofsky to depart role next summer](848b3181-4d88-4fcc-9e9a-e7acb4bb1f63.md) · *ft*
 - [Joe Biden intends to run in 2024 with announcement ‘early next year’](cd060035-5003-44d8-9b5c-33370f69f7f4.md) · *ft*
+- [Goldman Sachs promotes 80 new partners in most diverse class ever](da92dc10-c69f-42d5-930f-639b87e3bffb.md) · *ft*
+- [Elon Musk outlines ambitious payments vision for Twitter](3e11dcf7-3879-4a51-b921-fc30722d6adb.md) · *technology*
+- [Tech investor Baillie Gifford warns of 2023 reckoning for private companies](d8628545-ce35-43fa-9458-04c6d8080821.md) · *technology*
+- [Binance ditches deal to rescue rival crypto exchange FTX](ad440b22-00e2-44e9-b95d-449bb89fd504.md) · *markets*
+- [Amazon defies global tech slowdown in Vietnam](dc258b5b-c04d-4676-a87b-74974afcb601.md) · *ft*
+- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](002bc464-a859-4959-a364-cf5f72f9be07.md) · *ft*
+- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](068487ec-a43d-4ba8-b97f-987e6f3a99fb.md) · *ft*
+- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](0b5b3425-7fd9-4406-8f5b-2862f4110597.md) · *ft*
 - [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](0b616a2c-9b78-4ed0-93b7-051915a9a2f3.md) · *ft*
+- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](1c451339-713d-471d-9341-72e6380388a6.md) · *ft*
+- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](20433951-61e1-4b77-9247-f544faaf0ea9.md) · *ft*
 - [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](27c949db-b450-4ac4-8ee6-87041d001b9a.md) · *ft*
+- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](3f063152-5108-4a0e-8853-b0b8742ad5c1.md) · *ft*
 - [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](4cbcf0c9-fb51-48ba-8cee-39f767c1cb69.md) · *ft*
 - [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](5d6d11a0-0786-47db-b07d-5ea1cc6d31a6.md) · *ft*
+- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](68a1413b-4b5b-4ae5-bd08-a2b4004f5d62.md) · *ft*
+- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](69e6a9ba-ce15-4245-a12c-35aa1dfd9198.md) · *ft*
 - [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](7cb0f910-4340-47a4-a763-ea9fef7e5c06.md) · *ft*
+- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](8562358a-eb2e-42e3-9d01-307d95c533bc.md) · *ft*
 - [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](86eb9d4b-02c7-418d-96d2-f805297ffd23.md) · *ft*
+- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](8728a392-6f05-4c7a-b3b3-b29f608768f0.md) · *ft*
+- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](891e5471-0dca-42ae-a3fa-235d1f4a83a3.md) · *ft*
+- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](98f020e5-5c52-48d1-87f8-4e68fe6056a1.md) · *ft*
 - [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](9e9b08b1-1e6b-40d4-83cc-e683d64684af.md) · *ft*
 - [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](ae6c9c04-06b6-459d-b179-4998be9249af.md) · *ft*
 - [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](b2fe2934-9e90-4adf-936a-6504a65f2973.md) · *ft*
+- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](d040311a-dfdf-4d9d-897b-48c0f6a48db3.md) · *ft*
+- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](d5841ecf-1683-4220-a7ce-82e92aebcada.md) · *ft*
+- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](d9764d62-8248-446d-8b2e-acd511a83b91.md) · *ft*
+- [News updates from November 10: US stocks soar on cooler inflation data, Sam Bankman-Fried apologises for FTX crisis](f7c7d47f-3211-4c1b-99c2-a449db3d4f35.md) · *ft*
