@@ -2203,5 +2203,29 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "76c7daff-165c-48a3-9091-5a840f5c0579": {
+    "firstSeen": "2026-12-17T19:14:33.545Z",
+    "feed": "home",
+    "title": "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "d79b867f-7b10-4684-8163-ba284c293fc7": {
+    "firstSeen": "2026-12-17T19:14:33.545Z",
+    "feed": "world",
+    "title": "Peers lash out at Burnham’s plans to abolish House of Lords",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "f135bd81-fec0-419c-9016-01ff09da88ea": {
+    "firstSeen": "2026-12-17T19:14:33.545Z",
+    "feed": "world",
+    "title": "Burnham’s ambitions for UK state face test of fiscal reality",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
