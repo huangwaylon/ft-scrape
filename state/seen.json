@@ -1659,5 +1659,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "6fbf3c08-04f2-4a45-9553-7e4ffdb92c02": {
+    "firstSeen": "2026-12-17T00:34:54.160Z",
+    "feed": "home",
+    "title": "Anthropic data centre partner pays steep borrowing cost on $5bn debt sale",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
