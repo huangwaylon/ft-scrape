@@ -1,53 +1,107 @@
 # 2023-03-28
 
-49 articles · [March 2023](../README.md)
+103 articles · [March 2023](../README.md)
 
 - [Activist investors smoke out South Korea’s undervalued companies](9c58c90d-9a9d-46d5-8e57-5d2fffd8acf0.md) · *ft*
 - [At LVMH, the legendary Gérald Genta brand is born again](a6f65acc-6294-417b-8fe6-4d95798a270c.md) · *ft*
 - [Help! What should I do with my mortgage?](7e3e4f29-00b6-4a58-ad0d-959b1cebb6f3.md) · *ft*
 - [Dredge game review — it’s quietly satisfying, until the fog rolls in](8326cf27-2ab7-422f-8314-08dc26c36347.md) · *ft*
+- [UK universities pension plan warns against shake-up of funding rules](86a049aa-ecc7-4baa-956e-cb17def3b024.md) · *ft*
 - [Ravenous by Henry Dimbleby — hungry for change](7f84526a-5b7f-4b72-8cf8-37480737cb0d.md) · *ft*
+- [Middle East on ‘radar’ of global investors as it enjoys IPO boom](a156c6d4-6597-4395-b581-65daa8976381.md) · *markets*
+- [Isar defies space tech downturn to raise $165mn in countdown to launch](a6873b10-df30-49b2-821b-21c4decb011f.md) · *ft*
 - [The jilted ally behind Macron’s pensions crisis](dd967518-1db7-4797-969b-8ffbd812b99f.md) · *ft*
+- [Military briefing: why Ukraine wants to neutralise Russia’s bases in Crimea](eac92d1c-aef5-451e-9ddd-22e1e266444b.md) · *ft*
+- [Shale oil drillers left exposed after pulling back price hedges](c3baf69f-41fc-42ea-b13a-5ef6f546e143.md) · *markets*
 - [How family-controlled First Citizens became a top-20 US bank](b883e5f6-811e-4fbe-a522-98f7ed098270.md) · *ft*
 - [China’s fake science industry: how ‘paper mills’ threaten progress](32440f74-7804-4637-a662-6cdc8f3fba86.md) · *ft*
+- [Tax loss harvesting: an investment tactic that has gone too far](a7bf2d21-618b-448f-8a6b-53ad4b9a3f54.md) · *markets* (equities)
 - [A Southern banking dynasty takes on Silicon Valley](91cac69b-3ecc-4741-86a6-d610f3ce846e.md) · *ft*
 - [We are all secretaries now](e30e51b5-2d57-430e-a829-5965313c6c6b.md) · *technology*
 - [Can I get my house back from my daughter?](0e73c650-f578-498e-8d9e-39728633f1d2.md) · *ft*
 - [Cheap FTX crypto tokens were offered to Genesis executives](563a289c-f8f6-427e-9b6d-f4dcfaa1d1ea.md) · *markets*
+- [Investors pull nearly $4bn from iShares ESG ETF in one day](cb57eb93-d8ef-41e9-b238-fd802aa13f1e.md) · *markets*
+- [FT ranking: The Americas’ Fastest-Growing Companies 2023](e57eead7-126e-4583-b3be-e99b5d19a054.md) · *ft*
+- [Israel’s PM Netanyahu agrees to postpone judicial reforms](5a893f2b-1b78-4df4-8652-8b067cddcf1a.md) · *ft*
 - [SVB, resolved](8e9351ea-d4a3-46d5-82ab-c201173b1f4b.md) · *unhedged*
 - [Help! What should I do with my mortgage?](33bf5179-a341-4cd4-91b5-0a16d9b496a3.md) · *ft*
 - [The quantum revolution: First port of call](586b0fe1-90fd-4299-bdc0-925b628703cf.md) · *ft*
 - [That big Chinese bailout loan paper in full](a27aa16a-abbe-4fb0-8fcd-1101973b9165.md) · *alphaville*
+- [Israel’s president calls on leaders to start talks to solve political crisis](891510a8-822b-4fd4-8fe0-81f19a44d8bb.md) · *ft*
 - [North Korea to restart diplomatic activity after three years of Covid isolation](11884489-3b16-4464-bd4c-b03a3fdb670c.md) · *ft*
+- [Yousaf’s election and Sturgeon’s exit increase Labour’s chances in Scotland](072c8680-cc0f-4656-bc45-8db0c268d3c8.md) · *ft*
+- [Tech stock retreat leads Wall Street indices lower](ab834c9e-8327-482e-8915-0a85b7aad185.md) · *markets* (equities)
 - [William Hill hit with record £19.2mn fine](c80ca492-eac9-434c-9d00-b641059c2cff.md) · *ft*
+- [Top Republican accuses regulators of being ‘asleep at the wheel’ over SVB](6eb89388-39f6-46ac-81de-82da5d9ec336.md) · *markets*
 - [BP teams up with Abu Dhabi oil group in bid for Israel’s NewMed](268eb8ac-f24f-4ef7-8947-cc9a1a6ad758.md) · *markets*
 - [UK food prices rise at record rate, Kantar data shows](9efcc6b4-688b-4004-bb87-440e0438da79.md) · *ft*
+- [Pakistan’s weird bond premium](a301b759-226a-4eeb-a674-dd0939cf2e4e.md) · *alphaville* (markets)
 - [A Land Rover, a rooftop tent and the remote beauty of Northumberland](4269da99-c4df-4194-95ab-be5e175bbf16.md) · *ft*
 - [Against the World — a panoramic history of anti-globalisation](d13242a6-503d-432f-96ed-d4d9ce712a15.md) · *ft*
+- [Swiss regulators voiced concerns in 2019 about ability to save Credit Suisse and UBS](125bcf87-c7ee-4ff5-9c90-523571ab94ef.md) · *markets*
+- [EU agrees trade defence tool against China](6f77236e-3cd7-4d95-a5fd-f86b7769ae6e.md) · *ft*
+- [Is the oil price bounce on?](d99320cc-65eb-4af3-9880-b0027bf0e54e.md) · *markets*
 - [Chess: Poisoned pawn traps So’s queen](43dcb982-a739-4f32-985b-30ca40a2101c.md) · *ft*
 - [Alibaba plans to split into six in radical overhaul](41defa45-5ca5-479d-aef7-9edfbb21b73c.md) · *technology*
+- [Western voters won’t give up the peace dividend](88b78ab0-2017-4b6f-87f0-a9cf0f491414.md) · *ft*
+- [UK Treasury to provide extra funding for NHS pay deal](b138603f-b29d-4009-bf42-82c7abb37bf8.md) · *ft*
+- [Top ECB official claims CDS market ‘contaminates’ bank stocks and deposit flows](03bbdf9c-35a6-4851-aa8d-caa4d0fe88c9.md) · *markets*
+- [Lyft: Risher cannot reverse ride hailer out of market dead end](d4d2ed1f-254b-4d5e-9d51-6121ae95b069.md) · *lex* (technology)
+- [US charges Sam Bankman-Fried with bribing Chinese officials](738b22ff-1680-40de-8a36-f6ddc2966883.md) · *markets*
 - [Head of Irn-Bru dynasty stands down from board after 58 years](9dd63c38-ff48-4e08-af58-ef17669db094.md) · *ft*
 - [Diageo: tougher trading mixes a whisky sour for new bar captain](b1b48f60-3648-4ce5-a6d8-c3b099db01db.md) · *lex*
 - [Greece calls parliamentary elections for May 21](9f04e068-1bd6-4e4e-8fa3-5acc753a3bdf.md) · *ft*
+- [BoE governor Andrew Bailey dismisses chances of financial crisis](752fb4ba-60ac-455c-98b1-5ac0599342d9.md) · *markets*
+- [Gary Lineker wins £4.9mn tax appeal against UK government](e1b0288d-0838-451c-b30f-b3fdbaa19b64.md) · *ft*
+- [United Utilities: Great Stink II may land water groups with £56bn bill](c79e13f6-a7fb-4893-bd38-12cc1b1a1bc1.md) · *lex*
 - [UK supermarkets: bargain-hunting will put pressure on margins](4efabe16-ac0b-42c8-af42-c6f00dc1a8a4.md) · *lex*
 - [Forcing Afghan refugees from hotels risks homelessness, councils warn](7126595c-a2b4-4414-9b8c-f54bf74f7a34.md) · *ft*
 - [Depositor panic over?](b51b2acd-7021-4e24-8023-13d938ef3299.md) · *alphaville*
+- [Five stars for Royal Ballet’s spruced-up Cinderella — review](148398cb-a8d7-49b7-853a-debf095c7ff0.md) · *ft*
+- [French prosecutors raid banks in tax fraud probe](7f66ef0a-8e38-42df-88ca-fb75de02f46c.md) · *ft*
 - [At least 40 people dead in fire at Mexico migration detention centre](789f7966-f6bd-4d84-aa62-71c1aae4f8b4.md) · *ft*
+- [Monetary policy is not solely to blame for this banking crisis](179b9acf-e375-4471-990e-39c9772ada3b.md) · *martin-wolf*
 - [Italy at odds with Brussels over using EU money for football stadium](7640e7bc-6006-47d9-bf66-ae3033338618.md) · *ft*
+- [Gisaid data move boosts hopes of establishing Covid-19 origins](f0733683-cb6d-4578-915a-aa60d7ba4c1d.md) · *technology*
 - [Liontrust directors quit over chair’s 12-year tenure](30d55ae8-782d-4744-9909-e4bfc108e559.md) · *markets*
 - [Junk bond market: securities market may replace bank lending, uneasily](d42564c0-6ead-4e2b-9e6b-dc26068c35be.md) · *markets* (lex)
 - [ECB approves UniCredit’s share buyback plan ahead of AGM](36857e76-8d06-4bc3-a67d-455791a54ca0.md) · *ft*
+- [Assad cousins hit with sanctions over amphetamine trade that funds regime](de522480-4738-49fb-985e-c0e1538846ff.md) · *ft*
 - [Official UK report to call for green aviation fuel subsidies](6c7bf312-be0a-4109-ad74-2e8aff72e0e6.md) · *ft*
 - [A battle for the soul of Israel](9e33f942-6125-428c-8a7a-a2dcf85a300e.md) · *ft-view*
+- [Northern Ireland stuck in political paralysis despite Brexit deal](ebd0b824-3f28-4d73-8d14-2471961a34e2.md) · *ft*
+- [Kate Forbes to quit Scottish government after leadership defeat](0342e1e5-b87d-4f62-a2e9-1fc20e69c961.md) · *ft*
 - [Big debt investors dealt blow in mattress maker bankruptcy ruling](3364f0ab-0073-41a0-ad5b-f13cd02ff524.md) · *markets*
+- [JPMorgan chief Jamie Dimon to be interviewed under oath in Jeffrey Epstein lawsuits](f5e7d581-6369-4b0b-92f4-b5fe9a55b2f2.md) · *ft*
 - [Mike Pence must testify before grand jury in Donald Trump probe, judge rules](830c067f-0a88-4c6a-9e2e-09d5c0e55aa5.md) · *ft*
+- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](033e7887-d02f-40cd-b9f0-d8b1bdaf64e5.md) · *ft*
+- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](0c78f512-cc14-42c3-bf37-7d939ccd5a8c.md) · *ft*
+- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](1127f96e-7b76-47d8-9f60-52c3b13d33c6.md) · *ft*
+- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](1e2a125d-501e-4939-924a-9be2952e415b.md) · *ft*
+- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](1f80910e-62b9-4c51-9ccb-8f12eae0b854.md) · *ft*
+- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](206d8835-21e7-4fa5-a1bb-f05a3ceaf0b6.md) · *ft*
+- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](292dbde7-3ae2-46f8-a943-b758ef477209.md) · *ft*
 - [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](4b9bd524-2ffd-4f2f-8a36-4d830f67f983.md) · *ft*
 - [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](5ecac9cc-ff04-4070-b8e2-b7c3100d5603.md) · *ft*
+- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](6222c314-23ab-4b34-8e51-697fbf822f64.md) · *ft*
+- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](6f3995d9-69cd-4deb-88e5-840306825943.md) · *ft*
+- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](8fe79846-559d-4fa9-92a6-a823ea4bbfab.md) · *ft*
+- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](a0f38e88-0af7-4f85-975f-eccc49667505.md) · *ft*
 - [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](a6f71d03-db3b-4a9b-8b9c-cffe82db6309.md) · *ft*
+- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](b9003a87-f6e2-4e7c-ae57-7579d0063a40.md) · *ft*
+- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](cd9bc5d7-198c-4b64-b651-d7fd99349f3d.md) · *ft*
+- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](d1f06f46-4a2e-4104-b7c5-12b401b2ed88.md) · *ft*
 - [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](d39c59a1-b340-4cf7-b8da-6e2d0653f95f.md) · *ft*
+- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](d46ddaef-1ee2-4b5c-a692-9f83affd3755.md) · *ft*
+- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](d7c5939c-d975-4b93-8065-4ae0ba0eac2b.md) · *ft*
+- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](e20a19b7-ab80-432d-af4d-fd59cf441f39.md) · *ft*
 - [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](e8f4c42b-0dbc-41dd-a088-467ccaba51ec.md) · *ft*
+- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](ea130bc2-be6d-4976-96c9-b403eff2354e.md) · *ft*
 - [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](ee2736fe-18f9-426d-8449-cc312927ba9f.md) · *ft*
+- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](f4a2cc95-e48e-4537-91b3-cd42473ab336.md) · *ft*
+- [FT Crossword: Number 17,371](eee3352e-e423-40b5-8bb3-7758636d349a.md) · *ft*
 - [Letter: French female union leaders, who was the first?](364b64dc-e32c-47ff-b374-98c58e1b1e66.md) · *ft*
+- [UK government ‘strikingly unprepared’ for global warming](fff530b6-1ab2-41fa-b981-4fe851eb5dc8.md) · *ft*
 - [Public satisfaction with NHS plummets to 40-year low, says survey](35ac0276-1c6a-4d4c-9c97-3e9a26d8f7b8.md) · *ft*
 - [Fox’s Rupert Murdoch on Dominion witness list for defamation trial](289721b1-d605-426d-9b52-c31a99e78538.md) · *ft*
 - [Neurodiversity at work: ‘I had to kick doors down to be heard’](5a170849-09f5-4a27-9d3f-9209237eac16.md) · *ft*

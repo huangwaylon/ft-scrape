@@ -1,47 +1,102 @@
 # 2023-03-26
 
-43 articles · [March 2023](../README.md)
+98 articles · [March 2023](../README.md)
 
+- [FT Crossword: Number 17,368](212730e2-c485-477d-a357-825ae9c1c81a.md) · *ft*
+- [Japan’s Daikin targets India as air-con and heat-pump manufacturing hub](a677c087-ef43-4100-9705-27e131846625.md) · *ft*
+- [China’s richest county suffers export slump as US tension hits factories](0b92d490-75b4-46bc-a5dd-819ad4409b78.md) · *ft*
 - [Japanese banks take post-SVB hit over bond fears](1d9d93ef-4551-42fd-a89d-4afbb67e162d.md) · *markets*
+- [Perfectly peaceful Puglian retreats](27766f2f-f704-4652-a2c1-6f885f179744.md) · *ft*
+- [Properties that make a splash](bf538d5d-884e-4b3f-ba7d-daacfbe9e916.md) · *ft*
+- [SoftBank’s LatAm fund co-head commits to further investments despite losses](1c20ce62-f38d-4a69-a061-42e10b187978.md) · *ft*
+- [City braces for tighter regulation after banking turmoil](7263cf7a-24f7-4ba8-a624-cccacc4d68a8.md) · *markets*
+- [‘A devastating impact’: SVB’s collapse leaves start-ups with a funding hole](9f8c506f-f01a-448e-ab4b-6c7fcd060422.md) · *technology*
+- [The teen mental health crisis: a reckoning for Big Tech](77d06d3e-2b9f-4d46-814f-da2646fea60c.md) · *technology*
 - [Panama warns of surge in US-bound migration through deadly jungle](0d112f4b-c818-4360-8362-2b14cf0d4ff8.md) · *ft*
 - [German defence minister shoots to fame as country pivots on security](62ba607e-97c5-4927-bff7-52ea52be1ac2.md) · *ft*
+- [Why five days in the office don’t add up](f9762bb3-644d-4f89-9209-bf1d56724f5c.md) · *ft*
 - [Libyan state oil chief stresses support across divided country](6882752b-826f-4de7-bd1c-238b3c82df03.md) · *markets*
 - [Northvolt in talks to secure $5bn to become Europe’s biggest battery maker](6fbb28f8-5044-4ef0-b6c6-35dfe262d987.md) · *ft*
+- [European private equity funds scout for defence deals](d70982dc-ffec-4055-847b-49ab0b2dd843.md) · *markets*
 - [No more ‘dangerous’ money printing to fund war, vows Ukraine central bank chief](02743321-f7be-44f6-87f2-dce7280482b6.md) · *ft*
+- [Bank failures: lessons of past crises echo today](dcc95c92-8afa-4e6e-9825-43a3ebc69699.md) · *markets* (lex)
+- [IMF chief warns of increased risks to financial stability](a74f05d7-3894-4ca6-88ae-cdedfa8172df.md) · *ft*
+- [The perils for Conservatives if they rely on Sunak to save them](9bab4f4c-aea1-4f25-999f-062a625a5c1d.md) · *ft*
 - [Jean-Claude Biver: ‘Luxury is decorating everything’](3f41ac8b-4611-4185-a1fe-29141d68bbd4.md) · *ft*
+- [How fast is eurozone inflation falling?](5d742b93-145c-4aaf-93a4-5c34266ea8ac.md) · *ft*
+- [Jay Powell and Janet Yellen struggle to calm nerves in banking crisis](a4ed406e-d0ba-4027-8029-700e94393ac8.md) · *markets*
+- [Altria makes fresh bet on vaping as it tries to move beyond Juul loss](1fe9b8d3-f5cf-4c67-b187-253d16ceed18.md) · *ft*
+- [The trilemma that EU leaders must tackle](8a6a8bb8-7d98-4a9c-9d4f-afcef6805f3a.md) · *ft*
+- [The unstoppable rise of government rescues](0853917d-538f-4e86-a6a1-56f559ff4264.md) · *ft*
+- [The end of the peace dividend](66a400a8-99fb-4b27-89dd-e70d01b445af.md) · *ft-view*
+- [Air India boss hails biggest turnround effort in airline’s history](f6aa97a4-a6e1-45fd-8c1c-d41c4ee02740.md) · *ft*
 - [Climate graphic of the week: How climate change affects the generations](9885472b-b58c-4c2c-958d-05b7c1d40bda.md) · *ft*
+- [Poland’s prime minister confident US Republicans will not backtrack on Ukraine](10b1e4c6-4337-4ec3-923f-e4548ad8a26e.md) · *ft*
 - [Italy seizes Banksy-funded rescue ship as migrant crossings surge](8fb8be22-297b-4311-94e8-8d67420a5878.md) · *ft*
+- [The News Puzzle: test your knowledge of this month’s events](01320e82-8702-47ae-ba42-2ff82b4dc80b.md) · *ft*
+- [France braced for fresh protests testing Macron’s handling of crisis](9e504500-0ae2-4214-8892-e4ae19e58abe.md) · *ft*
+- [Battle over Liberty Steel customer Aartee Bright Bar intensifies after court ruling](0c55c60d-0832-4f29-98bb-853abad5d607.md) · *ft*
+- [Money market funds swell by more than $286bn amid deposit flight](032523bc-3b92-4b94-b6b8-ebbe1d606b2c.md) · *markets*
+- [Wine growers fear funding will wither after fall of Silicon Valley Bank](0cb9d528-3493-40c9-bf2d-1e618eff299a.md) · *ft*
 - [BDDW, a visionary design shop in London](95170322-9d16-4de5-a831-d9a3a2444eb5.md) · *ft*
 - [A series of significant votes](36f66c9b-62c1-4cf7-abb4-2b30a381eeca.md) · *ft*
+- [SNP leadership candidates make final pitches as contest draws to a close](ebf3a24a-56a7-438b-83ee-e33ad5665202.md) · *ft*
+- [UK ministers set to toughen migration bill to head off rightwing rebellion](fcab8f0f-c445-4385-bce3-cbf81e166166.md) · *ft*
 - [Israel protests intensify after Netanyahu sacks defence minister](66be07fa-2633-4a4c-8820-9c1a76fd2850.md) · *ft*
+- [European ammunition maker says plant expansion hit by energy-guzzling TikTok site](f85aa254-d453-4542-a50e-fa1171971ab0.md) · *ft*
+- [Rishi Sunak to vow ‘immediate justice’ as UK parties battle over antisocial crime](53adda92-e3b6-4feb-ac35-f116be7907de.md) · *ft*
 - [FirstFT: First Citizens agrees to buy Silicon Valley Bank](9d481c9f-7775-4208-9003-b61cf0e67bf5.md) · *ft*
+- [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](0789fb13-2dfb-4f22-8fac-31dbd0155d04.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](08f03a2b-4292-4e1b-9553-8475397eb319.md) · *ft*
+- [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](0a8c9846-097d-4547-bbc8-aa3893c550d3.md) · *ft*
+- [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](202da7a9-d35b-469e-9379-8abcddae068c.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](20c32b5f-26fb-41f7-9693-734e7167dce3.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](2d488806-12cd-45ad-b07f-cf3181956a71.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](2f0dce03-08f3-41ed-9bdd-cbb6215ebe46.md) · *ft*
+- [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](3af5456e-412b-4882-8173-abe4b7b2b3a0.md) · *ft*
+- [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](3effebf9-0643-48d3-93dd-83a54051253b.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](469c8a19-29cd-419e-ab5b-7297a74cb063.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](4850c08c-ece9-4366-9d0c-055769d1d676.md) · *ft*
+- [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](49213249-539b-4cff-8dd8-0576361d4f53.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](4c41d1d0-2deb-49de-a93c-4c694a9d2605.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](5088a744-e404-4907-81d7-a45e6457fe83.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](57bd3489-7f38-4edc-a0c6-64d7ebf98c50.md) · *ft*
+- [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](5d3b49de-b953-4a87-8239-ca38d05e20e3.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](600499e2-7ab0-4782-be70-4b8420c7f2e7.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](69357623-b8d8-4216-bb54-37090cc6a785.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](6cde2071-b51d-48ec-8400-787b270403dc.md) · *ft*
+- [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](7111853b-cd2b-43bb-930f-e876f25c592e.md) · *ft*
+- [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](75564d3c-c4a2-45f7-b1d5-0a76aa1d80f4.md) · *ft*
+- [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](783ed5ab-14e0-4ecb-8056-44369d6a5350.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](7ae8f907-2bb7-4de5-9963-98491247e102.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](80a7cf13-1e5e-4469-8161-afefef593f81.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](88f11966-c5ae-40a1-9935-3328c79e1a65.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](8b2c32bf-f195-45eb-b5dc-be37a7576463.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](8be1d603-45b5-4fe4-b4e6-8652b601b6df.md) · *ft*
+- [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](94925836-0917-4e37-bcf6-2d421bc3add8.md) · *ft*
+- [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](97ccd6a9-1c89-4faa-9292-62d8aee9f39c.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](a290895a-7b10-4f20-a16f-573e46505b63.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](aaef07c2-bf7b-42e0-aefd-9e46d91a704d.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](ac01c5b8-f43c-484d-aff3-1a995991aa57.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](aea65fcf-ef9d-42b5-a4a9-bd5c256b2315.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](b428368d-2cab-4982-b424-60d1b2ec58a4.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](b9bbba19-90b5-4b0c-a860-3a491d54bed1.md) · *ft*
+- [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](c56c1ebd-1ca4-415d-804d-834fdaa37a79.md) · *ft*
+- [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](cadf39cc-5786-4063-84db-65ab5435b897.md) · *ft*
+- [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](d22c1dab-2073-46c1-8ba1-642316cc4b2f.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](d31da168-227e-452e-aee0-5b3ff1364580.md) · *ft*
+- [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](d42583e4-ba9c-4654-bbf3-46e2d080f74c.md) · *ft*
+- [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](d8ec6919-24cc-4000-94b2-71cc5e046fc3.md) · *ft*
+- [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](e66c7cd6-3c99-4839-86f8-f3c87232a235.md) · *ft*
+- [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](e96c4a81-ee25-4519-847e-33d7a11632ad.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](f37bf4a3-8fc5-4c33-ae54-569412247409.md) · *ft*
 - [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](f45d0c43-c000-483c-a34c-6630bba9689f.md) · *ft*
+- [Live news updates from March 27: Netanyahu delays judicial overhaul, First Citizens buys much of SVB](fe1ce10f-d36e-4382-8bfa-ce8736aaacb9.md) · *ft*
+- [Student politics competition: How to tackle the UK’s challenges?](8b8b9fcf-a0a1-45e5-af99-0d231ec6cd6c.md) · *ft*
 - [L&G chief says UK levelling up policy is ‘failing’](f32187ee-bf9e-45ee-9d5b-22c3bc2be396.md) · *ft*
+- [HS2 delay will increase costs, warns UK spending watchdog](a65297fb-d2aa-40c2-9579-1e70b23f444e.md) · *ft*
 - [UK higher education applicants to rise to 1mn a year by 2030, warns UCAS](68e573c3-11f6-4243-85f1-d89428187372.md) · *ft*
+- [FT Crossword: Number 17,369](71e52d49-09e6-4904-b549-267771a2214b.md) · *ft*
 - [Politics class: A hefty shock awaits those who see little difference between Starmer and Sunak](e92e8300-dd09-4d66-bb33-aafbf2dded97.md) · *ft*
 - [Economics class: Yikes! What should I do with my mortgage?](0250b703-5a79-46e5-ba4c-e78ca36fb333.md) · *ft*
+- [IB TOK class: Ways of seeing, ways of knowing](7d82cc44-9220-4afd-afc4-83ed03433bc1.md) · *ft*

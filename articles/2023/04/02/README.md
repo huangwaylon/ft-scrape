@@ -1,19 +1,69 @@
 # 2023-04-02
 
-15 articles · [April 2023](../README.md)
+65 articles · [April 2023](../README.md)
 
+- [UAE climate event organisers warn speakers not to ‘criticise corporations’](9ddd07b6-5d85-4b32-a0f8-d3cff4a5faca.md) · *ft*
 - [‘No 3am moments’: MHRA chief June Raine on race for Covid vaccine](3907db25-5cca-4191-8158-56fd4e335e3f.md) · *ft*
+- [US Democrats’ sympathies shift towards Palestinian cause](c166d08b-6097-4b3a-96bb-622997d3c45c.md) · *ft*
+- [Five marvellous micro-hotels](2cfb8816-0a26-4ae9-81f6-e43f870199fb.md) · *ft*
+- [Recent bank rescues a ‘game changer’ for financial regulators, City bosses say](6866a66c-82a7-4522-ba18-1736a881bbdc.md) · *markets*
+- [UK commercial property dealmaking picks up in first quarter after record low](2a7bd19a-258e-4221-b60f-9c648acec94b.md) · *ft*
+- [Lithium shortages threaten Europe’s electric car transition](154c53aa-5a9a-4004-abf9-2e6e5396dca4.md) · *markets*
 - [World’s biggest private security group puts multibillion-dollar IPO on hold](464b1562-c33d-4257-9d5e-c12e4972841f.md) · *markets*
+- [Trump’s diehard supporters see indictment as rallying cry](c36a28f6-bd7d-4bd3-8e89-fad935f8239f.md) · *ft*
+- [Syria’s state capture: the rising influence of Mrs Assad](a51c6227-0c93-4fe1-aca7-25783a43708f.md) · *ft*
+- [Russian sanctions heighten threat of oil spill disaster, shipping insurer warns](9514309a-a123-4069-a1eb-e90106d61162.md) · *markets*
 - [Modi will struggle to cage the Gandhi dynasty](17e580a4-6e5e-450a-9844-72ae3fd5ca3c.md) · *ft*
+- [Lab-grown meat: Italy’s disapproval hard to swallow](17ebc931-2d12-4693-87ea-8aefd2e39115.md) · *lex*
 - [Four ways to make it easier to wind up failing banks](3ebe50b5-6310-4213-b799-aeec71dba476.md) · *markets* (ft-view)
+- [Trend-following hedge funds suffer sharp downturn in bank chaos](36372790-f676-4e84-8401-bd275bc2841c.md) · *markets* (equities)
+- [Donald Trump indictment sets up battle of heavyweight lawyers](03bf796a-4944-42c0-9715-7ec04ba0630f.md) · *ft*
 - [Will the pace of US hiring slow?](50c99e54-0526-421a-be39-97b47f714843.md) · *ft*
 - [Pro-Russia party shakes up Bulgarian politics](88603542-7f82-4dfd-a4bf-bfd023f96451.md) · *ft*
+- [UK travellers face third day of holiday disruption at Dover](a8acb595-8203-4a2e-83c2-454a00d374c3.md) · *ft*
+- [Kosovo’s war crimes trial shows the need for preparation in Ukraine](3f3b1cea-446f-42d8-9b9b-aa0533857e6b.md) · *ft*
+- [Canada warns US against waging ‘carbon subsidy war’](4b102da2-5f3e-4046-8d12-ab9e3ca89332.md) · *ft*
+- [Wisconsin’s fish-fryers play down the impact of Trump’s indictment](769b9da3-b591-46fe-8d9a-78098b345508.md) · *ft*
+- [UK financial system ‘locking out’ growing numbers of people](93a70057-77fe-49d5-a71b-2719c486b3d1.md) · *ft*
+- [German plan to expand armed forces ‘not achievable’, says top official](a00579a1-2738-44bb-8bdf-af53c53f7224.md) · *ft*
+- [Donald Trump’s lawyers will move to dismiss charges against him](35688e5d-c653-4cb6-9eee-fea0c9987dac.md) · *ft*
+- [Iraqi authorities reach preliminary deal to resume oil exports to Turkey](b6f01166-919c-4372-9bca-88f0e67f44c3.md) · *markets*
+- [Israel approves far-right minister’s plan for national guard](c5f2323c-71d8-47b3-8a04-93c923254b72.md) · *ft*
+- [Oil price surges after Opec+ nations make surprise output cut](3cc7ced1-70db-4854-bd61-d9c92a9c7710.md) · *markets*
+- [Peace on Earth postponed](44420b37-8fbb-410d-bc4f-081537b2ee38.md) · *ft*
+- [Tesla rolls out record number of new cars in first quarter](6f798027-7a78-4582-bfda-d26b0b52bb13.md) · *ft*
+- [Local polls set to disrupt narrative of Tory recovery under Rishi Sunak](317d9cd3-19c8-40ee-a729-29026193f7e1.md) · *ft*
+- [The indictment of Donald Trump](c15b9672-cf4a-494d-a0c4-314512c427d7.md) · *ft*
 - [Revised UK vetting rules to exempt tens of thousands of finance staff](48371f9f-9de9-4557-b45c-adec17b8d79a.md) · *markets*
+- [Finland’s Sanna Marin concedes election defeat](756b91e7-2b60-4a59-a364-c3dcacd36b7e.md) · *ft*
+- [Letter: It should be more difficult to withdraw large deposits](063d4f8b-94aa-40d6-98d5-d3297ff92f96.md) · *martin-wolf*
+- [Letter: The Labour goose and the Conservative gander](32b0eb3f-91c7-41c8-b1be-6c2fb43a6dc8.md) · *ft*
+- [FT Crossword: Number 17,376](0834a9b9-099c-47f1-a630-b2ba77025832.md) · *ft*
+- [Midlands universities create £250mn tech investment vehicle](f3ec734a-616c-4c11-a411-019375296367.md) · *technology*
+- [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](0239479c-84d9-4d60-8354-bd0d21ac6dfe.md) · *ft*
+- [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](0fc377e2-d4a4-4e71-91ce-8f38280761cb.md) · *ft*
+- [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](10445092-8b7e-4f9a-919f-0809e9a47c25.md) · *ft*
 - [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](2c02af01-0fb5-412f-892b-2cf511ffa1bd.md) · *ft*
+- [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](3ee594d3-de8b-4c92-8a47-79b6221d2bc9.md) · *ft*
+- [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](4702af04-7c5b-407a-be69-59da863e21cb.md) · *ft*
+- [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](4960008d-0ad6-49fc-9926-fc433447b271.md) · *ft*
+- [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](4e6c8680-93a3-4456-9c03-60b0d0ac61cd.md) · *ft*
 - [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](54877eea-f274-434c-bd2d-88b59e6cc547.md) · *ft*
+- [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](65a31bbe-6333-450f-aa6c-89a1f5d415cb.md) · *ft*
+- [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](7994a2eb-a066-4caf-9aa0-db851e678213.md) · *ft*
+- [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](7cf070f3-cba0-46ed-93a5-409ef37f0c74.md) · *ft*
 - [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](92d06538-d289-4a28-b8c6-b52a7c214bc6.md) · *ft*
+- [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](9451879a-b324-44cb-9c88-cf01abc4966f.md) · *ft*
 - [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](a3ab6813-eab0-416a-a0a9-8ce44f593016.md) · *ft*
+- [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](ac09d4d1-97aa-4fcb-ba6c-e8e491452cdf.md) · *ft*
+- [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](b59b6a69-b5d6-491c-800c-24b483053e5a.md) · *ft*
 - [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](b82e8df8-1d9f-4a14-bc4b-69a596b65601.md) · *ft*
 - [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](c128bc32-c355-41c7-ac69-4abad0d2407e.md) · *ft*
+- [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](c5232595-452b-41ce-b22d-10c3273e174a.md) · *ft*
 - [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](dc3cf025-4a1c-4480-ae23-f0b242674931.md) · *ft*
 - [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](e1f11035-8077-41a9-ba76-39cfdc661411.md) · *ft*
+- [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](e528543e-616d-4c82-b036-b7f7f7482bc1.md) · *ft*
+- [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](ebabecf1-3c79-4aaf-9d47-bc2d2e4d9bfa.md) · *ft*
+- [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](ed03739c-d137-4b8f-9be8-db15d91464ec.md) · *ft*
+- [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](ef384220-3aa1-4a0e-b63b-3231dbcb799b.md) · *ft*
+- [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](f1ac0855-8071-478d-97a9-952fefaf1160.md) · *ft*

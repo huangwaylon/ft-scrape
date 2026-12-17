@@ -1,0 +1,47 @@
+# 2023-04-12
+
+43 articles · [April 2023](../README.md)
+
+- [Deutsche Bank to close down its remaining IT operations in Russia](647069d9-6f89-4e5d-8781-bef4bfaeccda.md) · *ft*
+- [Best Of: How Russia loots grain from Ukraine](235e2f00-c79d-4039-a40f-f6b003d218f8.md) · *markets*
+- [Women’s health — doctor doesn’t always know best](e08ae8bd-69e0-4f99-ae28-537f9e178585.md) · *ft*
+- [Russia’s war transforms sleepy Polish city into aid hub for Ukraine](0adf3a46-0251-4877-a758-ea141d6d6467.md) · *ft*
+- [Indonesia’s BASAbali online forums empower youth activists](57327d79-99b6-4cb3-9861-b9f5aca58f6e.md) · *technology*
+- [‘They’ve screwed the economy’: Turkey’s heartland voters tire of Erdoğan](c6ba09c4-f7c0-4ef7-82b4-2b1b93e811d2.md) · *ft*
+- [InterContinental Hotels chief warns London stock market ‘not a very attractive place’](f02dbb09-4d96-4bba-8cf4-4861639c0b99.md) · *markets* (equities)
+- [EY: ‘Project Everest’ proves too high a summit](35117dc5-26cb-4016-bb9a-b5a968c1f139.md) · *ft*
+- [Best Of: How Russia loots grain from Ukraine](1381d142-6f7c-4366-a016-ebd3ea7b6272.md) · *ft*
+- [Biden’s ‘homecoming’ Ireland visit mired in post-Brexit politics](cdbb3fab-1303-4ad2-8141-5517cac1e3de.md) · *ft*
+- [Volvo Group shares rally on record Q1 operating profits](4f814d77-b3d7-4bde-b6ba-722d0a131d40.md) · *ft*
+- [Matisse, Musée de l’Orangerie review — pictures from a pivotal decade](4a5b1c3c-9e8c-4973-8fed-5bc9b0ec055a.md) · *ft*
+- [Washington and London crack down on financial fixers for Russian oligarchs](5f783731-b414-4ac1-a5eb-85bb2137a0dd.md) · *ft*
+- [UK levelling up plans risk freezing out growth hubs, business leaders warn](d426d2e1-e066-4e3a-8f7f-0b3fa48dd32f.md) · *ft*
+- [Meet the bedding boss who really, really doesn’t want to live near HQ](3800d7b7-28af-4c3d-9748-9b23bf49df12.md) · *alphaville*
+- [Scottish government to challenge London’s veto of gender legislation](9d4c0407-3841-441e-88ce-7bd236807d88.md) · *ft*
+- [Germany set to legalise personal use of cannabis](baf0bfd2-93df-4dd4-bc34-37adcabc75a4.md) · *ft*
+- [Goldman/Japan: transaction banking expansion is a safe bet](b974c8b7-875d-44fd-a155-d72f4e55efa0.md) · *lex*
+- [Tensions flare between Azerbaijan and Armenia as 7 killed in latest clash](736bb71e-5dac-4e29-94fd-27ec52730cf0.md) · *ft*
+- [Rising temperatures in Iran heat up arguments over women’s dress](7dcc1741-15d8-4e4e-8b89-5b7f2b280928.md) · *ft*
+- [A new tool could make Russia pay for environmental damage in Ukraine](00fa493f-35f7-4579-a9e5-7fbc4d0e9697.md) · *markets*
+- [Milan show revives the reputation of architect Angelo Mangiarotti](1db06799-f3f1-439c-ae19-4f9bf50eeabc.md) · *ft*
+- [Brookfield/Triton: infrastructure funds find goodies within containers](8bbd92b7-3ac3-4036-9c2b-4cdd0f05049d.md) · *markets* (lex)
+- [EY risks paralysis and a power vacuum after break-up failure](004f9618-bacc-4e14-b06e-729ed5cc8a80.md) · *ft*
+- [Modest easing of US inflation lifts hopes as IMF warns of turbulence ahead](8e0f589e-4968-4114-ad51-70a23aba0560.md) · *ft*
+- [Andrew Bailey raises prospect of increased UK bank deposit protection](d86303a7-d1fe-4625-b478-6f28ce0734a9.md) · *markets*
+- [Hancock ‘shocked and surprised’ by standards commissioner inquiry](ef5976ed-96fc-4e4c-bd52-f2cf9bc3aff1.md) · *ft*
+- [Junior doctors in England call for arbitration to end dispute](4610930f-8940-4301-bc21-3a663f6e06bb.md) · *ft*
+- [The US is not “over-banked”](d10c82ec-1ef4-4b93-a9b6-70a0a8839201.md) · *alphaville*
+- [Vietnam pledges to solve ‘pain points’ for tech start-ups and VCs](cd007935-fc62-475e-930b-d3771f557718.md) · *technology*
+- [JPMorgan knew about Epstein accusations by 2006, lawsuit claims](3954b408-00e0-444e-aa23-16c298e3935d.md) · *ft*
+- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](2d327533-9606-4773-90e1-9d50d21c709e.md) · *ft*
+- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](382a0a39-4976-4cb4-9b5a-808cffead882.md) · *ft*
+- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](a5960abf-0272-49f6-b468-78064c33e6c4.md) · *ft*
+- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](ac2bff9c-4dcc-4508-b183-da1234e9302e.md) · *ft*
+- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](babefd07-15a7-434e-8943-964e0014b479.md) · *ft*
+- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](c371ed87-668a-4eb3-86cd-78f1adbca867.md) · *ft*
+- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](cacb5a54-b9d3-4ed9-b0b3-11e1c1d412bb.md) · *ft*
+- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](fb57811b-108d-4baf-b45f-d0bfa76ba356.md) · *ft*
+- [G7 climate ministers challenge Japan’s energy strategy](9288310b-0767-48b6-9bb5-9235b1d03aa4.md) · *ft*
+- [Letter: Questioning London’s ultra low emission zone data](16841211-32f8-479c-b30f-57e9c6fd0081.md) · *ft*
+- [Marex open to US listing in latest blow to London stock market](456103a9-234e-4222-9915-af56b0b22776.md) · *markets*
+- [Letter: How Covid leaves companies more vulnerable to cyber attack](503024b4-e5cb-4d38-9a43-dc3c7c1e0205.md) · *ft*

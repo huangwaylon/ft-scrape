@@ -1,15 +1,78 @@
 # 2023-04-06
 
-11 articles · [April 2023](../README.md)
+74 articles · [April 2023](../README.md)
 
+- [Is this a tipping point for Japan’s start-ups?](38bf03c0-c27d-479c-8a58-fb2cf021e821.md) · *technology*
+- [Chinese diversification helps fuel Singapore start-ups](49134abc-60d0-4a39-9903-361f720c9081.md) · *technology*
+- [Asian fintech rises above global investment dip](72dbc66f-cc17-4562-8a41-0d1c06690690.md) · *markets* (technology)
+- [Logistics turns to tech to meet new demand](37a0110a-4b5e-4d7d-8a1c-652f57dde258.md) · *technology*
+- [India aims to capitalise on China-west tensions](6654482d-35ef-401f-b7af-562e40422037.md) · *ft*
+- [Asia’s growth companies buck a slowing trend](3c0c8996-f602-4b6c-bb19-f70c7893e529.md) · *technology*
 - [Britain’s energy retail sector remains in crisis territory](5bd01c26-7f73-4e1a-92ca-355309293b9b.md) · *ft*
+- [FT business books: what to read this month](5bcbafe0-0e02-4508-9513-574e4afcf880.md) · *ft*
+- [The Lebanese jewellers finding inspiration amid crisis](a55760d4-a5bd-47ef-a88c-b12e401c44db.md) · *ft*
 - [Celebrity concierge service sues Goldman Sachs in row over $7bn deal](0cd8577f-0ed1-46fa-b296-dfd07da28275.md) · *ft*
 - [Millennials are not as badly off as they think — but success is bittersweet](6f7d7522-42e9-43cb-bd73-36eee6681f3e.md) · *ft*
+- [Investors to press TotalEnergies over climate goals](ecf26f26-9cc1-4dce-b580-076fac3e15d8.md) · *markets*
+- [KKR set to buy stake in communications group FGS Global](7a31e5a6-d15d-44fb-9012-40d7d9a1c04e.md) · *markets*
+- [‘Kurds will be decisive’: Erdoğan opponent piles on Turkey election pressure from prison](409ca510-7349-4844-b504-a35de9cb5f56.md) · *ft*
+- [Heat and ice: where to sauna and swim in Copenhagen](13889787-578d-4e0c-a161-35832888c1b9.md) · *ft*
+- [Ukraine’s other battleground: the economy](44179346-fd15-4047-af56-73c8e213030c.md) · *ft*
+- [Artist Lindsey Mendick: ‘Life is rich and I feel everything. That doesn’t feel awful to me’](a5ac3b98-f623-440e-b9ca-4eed101e6a92.md) · *ft*
+- [Ukraine’s plans for Crimea](e09bf8dd-57fa-4576-a674-b998fb70c9b9.md) · *ft*
 - [How L’Oréal’s chief swooped on luxury soap maker Aesop](432251c7-5b1c-4cc0-96de-af518ca0e41c.md) · *ft*
+- [Fintechs face reckoning over customer service](da82bae4-5846-499d-9a9e-f6a429fa9528.md) · *markets* (technology)
+- [Link pledges to protect UK’s free ATM network](fe9d0bdc-1dd2-4a18-9485-285b8e4af278.md) · *ft*
+- [Brands increase TikTok spending despite threat of US ban](b91aceb7-3416-4f52-b9de-66988c6c8b0c.md) · *technology*
+- [Walnuts and conspiracies: Credit Suisse and UBS shareholders vent about takeover](e2c33477-96ee-4774-b3ad-f45744105515.md) · *ft*
+- [What I learnt from three banking crises](b0865633-82f2-4a49-ae0e-3bc0d1087a31.md) · *gillian-tett*
+- [What does it mean to be a boy online in 2023?](c9b6516a-ea26-42e4-9760-68f87e0cbf6b.md) · *technology*
 - [Ukraine's other battleground: the economy](3b2827c3-e4e1-4fd7-8ca6-1074f2edb5a1.md) · *ft*
+- [Chamath Palihapitiya learns there’s no such thing as free money](0a1fd34a-14ea-49df-bbed-32df11fd64d8.md) · *technology*
+- [Why defrosting the EU-China investment deal will be difficult](42bf47db-fee1-43df-90de-df6bcba88794.md) · *ft*
+- [AI’s other winners and the new battery battle](f1b9dcaf-5c43-41bf-87f8-7cc0cdf1e1e1.md) · *technology*
+- [US stocks rise as investors await crucial jobs report](cd3ade63-ddfc-4de4-bd16-1561c5037e17.md) · *markets* (equities)
+- [Patrick Caulfield prints reveal unseen images](5a57995d-becc-44d6-aef2-70fb7acfe993.md) · *ft*
+- [Humza Yousaf will struggle to banish SNP mood of decline](8804e004-413b-4f9f-9ce0-119b4bcd671e.md) · *ft*
+- [India’s central bank holds interest rates amid global banking turbulence](005e7dce-9520-4548-a0d9-303943f4a820.md) · *ft*
+- [Germany seeks to limit Brussels’ scope on national debt reduction plans](02c5ac35-a54b-4111-9187-0c3ce02441b4.md) · *ft*
 - [Quo Vadis, London: ‘Beyond my most fevered anticipations’ — restaurant review](21eca209-952f-41b5-a5b2-4d96a78252b3.md) · *ft*
+- [After 25 years working alone, I tried WeWork](ebf46c04-cb7c-4af7-bd3d-cf3543c00952.md) · *ft*
+- [UK house prices rose unexpectedly in March, says Halifax](3935d124-f886-46dc-925b-2172f6c62b7a.md) · *ft*
 - [Heart Sutra by Yan Lianke — gods and monsters](705c6b6f-7723-41f8-928a-f4fd27fcd492.md) · *ft*
+- [When do banking failures matter for the economy?](5b5a1e87-5631-4059-a117-2a06d1720ebb.md) · *ft*
+- [Google cracks down on predatory loan apps](91a97e3b-363a-4b99-a86d-fdd525bf9865.md) · *markets* (technology)
+- [Israel hits targets in Lebanon and Gaza as tensions mount](1272b11f-0dcf-4e4c-ac1d-829fca5b5e2f.md) · *ft*
+- [Northern Ireland: from the Troubles to a tourism hotspot](eaa5ba20-6e03-4379-9d2e-bcd0cd6536ee.md) · *ft*
+- [Joe Biden’s chips choices undermine bipartisan industrial initiatives](fba7dc45-619e-4d1f-89d4-5f8ac467b5d5.md) · *ft*
+- [The Soviet Century — the path to Putin’s Russia](25dc9e07-8254-4809-bb8b-bcecead8fc76.md) · *ft*
+- [Opec puts the power of the Russian price cap to the test](cab2ee36-a037-4b8e-82d4-cf7e5de60199.md) · *markets*
+- [UK issues veiled warning over direct rule for Northern Ireland](a245b44c-0868-4fb4-9ba4-42de08047faf.md) · *ft*
+- [China futures: Morgan Stanley hopes to enter land of opportunity](53509f0a-ced7-4054-bca9-7fb68c4b1f2f.md) · *lex*
+- [Xi Jinping warns against escalating Ukraine crisis as he meets Emmanuel Macron](b9b130c4-e6ec-4e91-910c-791635a6a81c.md) · *ft*
+- [WealthTek shut down by UK regulator after ‘serious issues’ uncovered](56db15e5-0775-4dc7-9171-99d413ec79dd.md) · *markets*
+- [Global economy set for years of weak growth, IMF chief Kristalina Georgieva warns](309d5a00-879d-4cd8-a0d7-41563f1cb16b.md) · *ft*
+- [El Salvador hasn’t defaulted. Don’t thank Bitcoin](5e06e27b-a45d-435c-897b-3c8e0e1d2b6d.md) · *alphaville* (markets)
+- [Glass Lewis urges Barclays investors to veto executive pay proposals](995f8997-b732-454b-8c63-8be095c6e06c.md) · *ft*
+- [In power but not in agreement: Latin America’s quarrelling left](23b2a5cf-b12b-4124-b94f-90c5b03e3961.md) · *ft*
+- [Employment: recruiter share prices and labour stats do not stack up](2c9f4980-2242-4811-8756-c23fd6c6166a.md) · *lex*
+- [FGS/KKR: Rudd letter day is a money-spinner for City PRs](61d10c42-f692-4cbf-a3a3-038b00a31d91.md) · *markets* (lex)
+- [Making the Good Friday Agreement last another 25 years](c28a560a-2da7-4909-85f4-2ee3e9425da5.md) · *ft-view*
+- [US opposes offering Ukraine a road map to Nato membership](c37ed22d-e0e4-4b03-972e-c56af8a36d2e.md) · *ft*
+- [Former Scottish minister queries Sturgeon’s knowledge of police probe](ca3ec401-6c95-495e-a028-abc48e50cb3c.md) · *ft*
+- [EDF deal to buy GE’s nuclear turbine maker probed by UK watchdog](ac2ee7b0-92e7-44d3-bee8-7de6d1d5a565.md) · *ft*
+- [Former Italian leader Silvio Berlusconi has leukaemia, says his doctor](4fdb6267-e96c-470e-92a0-a99cde989228.md) · *ft*
+- [The Outwaters — avant-garde odyssey with a cosmic hint of Kubrick](88d88318-d148-41ca-9a55-d79dd221d888.md) · *ft*
 - [UK sets out £14.6bn science scheme as back-up to EU’s Horizon](09530441-b1e0-43f7-9676-db0db5301e48.md) · *ft*
+- [Godland film review — immersed in the pitiless landscape of Iceland](b533ffdd-fed5-432b-8dfa-2b548f7cfdb5.md) · *ft*
+- [Is ‘Fortress UK‘ a vote-winner?](5a895e4e-f3b8-4051-aadf-c3d8381f3b03.md) · *ft*
+- [Tunisia stokes fears of economic collapse after rejecting IMF ‘diktats’](b10ba70e-5644-4290-a2e8-63754d5d2cad.md) · *ft*
+- [How will the Rathbones-Investec tie-up affect me?](ea4bcfd6-b203-45f6-9965-64d9b262a7b1.md) · *markets*
 - [David Pecker: publisher who made a Trump fanzine of the National Enquirer](2056d7c1-5695-4a7c-a398-d0568209b7d6.md) · *ft*
 - [The long party in tech stocks is not over yet](53c4230b-7614-4d96-99da-dca91a98db64.md) · *markets* (equities, technology)
 - [Bank of America cuts short conference after outrage at comments on Ukraine war](119a620c-bf47-4b2f-90a7-5473828c8b16.md) · *ft*
+- [White House says Donald Trump ‘severely constrained’ options on Afghanistan pullout](c52a3873-e01e-4ff3-9d37-9769c2b34764.md) · *ft*
+- [FirstFT quiz: the week in news](87219381-caa0-4ceb-a5fc-497601455cc0.md) · *ft*
+- [FirstFT: US jobs market shows signs of cooling](c0cf2e17-cc3c-4ff3-9f07-f8a66db2c0c2.md) · *ft*
+- [Jes Staley fights back against ‘slanderous’ Epstein claims](f5db9001-6e2c-4d1e-9055-eafdbbfca757.md) · *ft*
+- [FT Crossword: Number 17,380](04c1771e-d7e2-4b87-afeb-df9686f402b7.md) · *ft*

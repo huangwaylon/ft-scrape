@@ -1,6 +1,6 @@
 # 2023-03-19
 
-74 articles · [March 2023](../README.md)
+90 articles · [March 2023](../README.md)
 
 - [Longtime China investor Anatole to open ‘outpost’ in Singapore](1c9fe4ee-64a5-47af-916d-c61ea289d421.md) · *markets*
 - [India’s Narendra Modi has a problem: high economic growth but few jobs](6886014f-e4cd-493c-986b-1da2cfc8cdf2.md) · *ft*
@@ -13,37 +13,48 @@
 - [Economists think Fed will keep raising rates despite bank turmoil](ad5484b6-69a0-48bf-b24c-b1cbe7b285fb.md) · *ft*
 - [From SVB to the BBC: why did no one see the crisis coming?](4d589d5c-f2cb-4568-93dd-acda6fab931f.md) · *ft*
 - [The envy at work that dare not speak its name](4e41049d-aa8f-499d-8be0-8554f9e1a0e7.md) · *ft*
+- [Start-ups learn the hard way how to manage cash after SVB’s collapse](af25210b-ea2b-4d1a-baf1-4dc581075802.md) · *technology*
 - [Tech workforces: how low can they go?](958b0390-e5ba-4725-ac1b-fe08531c02ae.md) · *lex* (technology)
 - [Putin pays surprise visit to Mariupol in occupied Ukraine](77bb83a2-910f-444d-95cc-0f1f7131a2eb.md) · *ft*
 - [Japan’s biggest defence fair raises questions about military expansion](c41cd8e2-4bef-4291-a911-99a3a421e13f.md) · *ft*
+- [Casino boss spins wheel yet again in race to save supermarket empire](5271a36f-af7f-4727-be6e-bc475f1f98b2.md) · *ft*
+- [UBS agrees to buy Credit Suisse for more than $2bn](ec4be743-052a-4381-a923-c2fbd7ea9cfd.md) · *ft*
 - [US money market funds: cash is king amid banking turmoil](fb689136-1f95-4936-9b9a-8dfc96bd9274.md) · *markets* (lex)
 - [How will the recent bank drama affect Federal Reserve policy?](d326add8-bb8f-4e29-ad04-d1285ba94960.md) · *ft*
 - [We need to create guardrails for AI](3e27cfd6-e287-4b6f-a588-29b5b962a534.md) · *technology*
 - [Charities will repay more policy attention, not just better funding](a4ba4b10-2b5f-42ea-af0c-c6ca6ad4a7bf.md) · *ft*
 - [UK’s top airports aim to fly 150mn more passengers a year](52cdd536-103b-4db0-91c5-f1337be47baa.md) · *ft*
 - [Boris Johnson finalises his defence ahead of ‘partygate’ inquiry showdown](3a36eb4b-2462-4954-a81e-6d8dcb4f0fcb.md) · *ft*
+- [Medicines regulator seeks to shake off UK ‘isolationist’ label with new alliance](e987bbcd-0f6d-4a83-8264-b2cd3dd02fd2.md) · *ft*
 - [Macron’s pension reform muddle](5001bab7-ad2f-44c9-9e17-df087c15ac0f.md) · *ft-view*
 - [UBS + CS = ?](5edb942e-9a8b-4081-ade9-a24e68241d6f.md) · *alphaville*
+- [SNP’s president admits Scotland’s ruling party in ‘tremendous mess’](ff2b3f4a-2ad0-46a7-9e35-fedd53577320.md) · *ft*
 - [Protests mount as Macron faces no-confidence vote on pensions reform](997b1ad3-dec0-4926-8fc1-c788a60c9e8f.md) · *ft*
 - [UBS/Credit Suisse: shotgun wedding aims to forestall contagion](b8488faf-1dcc-4868-ae21-80ff194cdff1.md) · *lex*
 - [Global banking is now inside Schrödinger’s box](23f56227-ec57-4de8-9127-2f94b53d7864.md) · *ft*
 - [A sensible strategy for the UK needs radical changes on pensions](9bcdd1b4-6c07-4edd-a3c4-1ae4ec2ab971.md) · *martin-wolf*
+- [US regional banks: deposit insurance move would soften lending crunch](f721053b-e47a-448d-ae98-8c12834580df.md) · *lex*
 - [John Lewis considers historic change to staff ownership structure](c3b5157c-e598-40f1-b605-46691c78c7d9.md) · *ft*
 - [White House pressed to expand deposit guarantee to steady banks](8c132c3e-be8d-452d-bf2c-1273798620fe.md) · *markets*
 - [Kosovo and Serbia agree to EU plan to normalise relations](f6744bf6-a2b5-4149-8c86-3256270bf09d.md) · *ft*
 - [Former Taiwan president to pay historic visit to China](9072a12e-b9d5-4385-a76f-e7f14f2e05e4.md) · *ft*
+- [Xi Jinping to test limits of friendship with Vladimir Putin on Russia state visit](019e6c49-2db8-4cc9-80ea-4fd91b57bbd8.md) · *ft*
+- [Humbled ‘crypto bros’ don blazers for Boca Raton](9ec16ff0-b3db-4816-bd6f-281444d9aeec.md) · *markets*
 - [A diary full of meetings](b4b9e179-43d2-4180-ad4d-f0071d28f809.md) · *ft*
 - [Fall of Credit Suisse shows more work is needed on bank risk](c50e9cdf-c444-4b23-92ad-5e2779d35adf.md) · *ft*
 - [UBS agrees $3.25bn rescue deal for rival Credit Suisse](9fe40e6a-f01f-4205-b885-7771d305721e.md) · *ft*
+- [Bank of England plan to revamp capital rules puts £44bn in SME lending at risk, study warns](df202198-30b0-476c-b032-43588671ea35.md) · *markets*
 - [Central banks announce dollar liquidity measures to ease banking crisis](12cde8bc-ddac-48ef-8563-ff4007fa7e9f.md) · *markets*
 - [Credit Suisse AT1s vaporised](b5cd8ff0-4c0e-418c-8e4b-dda1d00fa5a7.md) · *alphaville* (markets)
 - [FirstFT: Global equities fall](7aab560a-ae33-431e-b110-382799db945b.md) · *ft*
 - [Holders of $17bn of Credit Suisse bonds wiped out under UBS takeover](d1ae9a54-c4a7-4742-8b2d-afff549f4f95.md) · *markets*
 - [AP CompGov class: FT readings](9331439f-ea55-4e2f-81ca-eec5f659399a.md) · *ft*
+- [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](015c460c-71df-49a2-ad03-421531b05898.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](03b0922f-f556-4c57-84da-498e0f3e1dd8.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](06670f99-2ccb-4d8f-8148-43b3c8ba7645.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](17d49569-8094-4350-a4e2-2873341a8dbb.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](1b032911-c849-4b04-81fd-043f5f5d024d.md) · *ft*
+- [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](21a63067-4f29-465e-a2d2-68f9f6019a41.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](2d95cf91-6910-4999-b221-848ab0eddf76.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](2e695041-ba7e-400e-9ae2-46e959b84405.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](34c870e7-79c2-4280-a9d5-460502fc9ee0.md) · *ft*
@@ -53,7 +64,11 @@
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](424b4cb3-7880-4121-93ce-ed8c947e9327.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](4fd9dacd-e6dd-48ca-86e1-caeea1824b9f.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](5085aa2e-711a-4441-8083-a14db35334aa.md) · *ft*
+- [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](510507c2-070c-48fe-9b10-c835bffa39dc.md) · *ft*
+- [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](56676715-7e4f-43bd-b5ef-f610daeda9ca.md) · *ft*
+- [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](569813ca-c009-46f1-86cb-0500c61a92a1.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](5a9da44c-e6a8-4539-a45e-04cd1e7dc7a8.md) · *ft*
+- [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](6228f598-c8b7-43a3-bc8c-4b7cd1a22976.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](6d1a16ea-5bda-4707-8c83-9d4f9e994e58.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](758df51d-1b2e-4266-b60a-a8f6123c29cc.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](8fe2c1ae-839a-4d65-bb6e-182ef2da95fa.md) · *ft*
@@ -69,6 +84,7 @@
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](c7475de4-f9c8-49c2-858b-b832eee8c539.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](cc146022-5f7c-4e4c-94da-c2ee9f27fd77.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](d4ba9831-0f1f-4fa5-b627-31df382b651e.md) · *ft*
+- [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](e3831894-d3e7-4ee1-b3fb-3bde8eaefe4b.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](ef28558c-de8b-4066-b48a-8f6881a5a7e7.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](f5f80eee-10ce-4b2e-acaa-61475b69f7a6.md) · *ft*
 - [Banks and markets updates from March 20: S&P cuts UBS’s outlook, Credit Suisse warns of possible job cuts](f829bf1a-b431-4e5e-89b0-f66632a50ea6.md) · *ft*

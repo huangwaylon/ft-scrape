@@ -1,7 +1,8 @@
 # 2023-02-16
 
-153 articles · [February 2023](../README.md)
+158 articles · [February 2023](../README.md)
 
+- [Letter: Applauding the launch of ‘clean government’ ETFs](d31b1fbc-9d2e-45d5-9882-de62e33e732d.md) · *ft*
 - [FT Crossword: Number 17,334](49551cd0-cf1f-4c35-b1be-3e23fc124678.md) · *ft*
 - [Letter: Why Weinstock was wary](3185d2a5-9b3f-4805-8806-d75fc57fb10f.md) · *ft*
 - [Letter: West has ignored a host of warnings about Ukraine](48ea2b2e-c46a-457d-8e83-a84e6ba572ed.md) · *ft*
@@ -11,6 +12,7 @@
 - [Letter: Are tax advisers the real beneficiaries of a land value levy?](3f65ee09-1659-4e91-b2c9-2c2fba4dea2e.md) · *martin-wolf*
 - [Bank of Japan gets ‘ideas man’ to chart tricky path from negative rates](aafbf535-7f4b-43e8-bcab-cd6241c96637.md) · *ft*
 - [Jes Staley’s emails with Jeffrey Epstein revealed in New York](b1cd93a6-05ad-44c7-b2e3-445e7d63d00a.md) · *ft*
+- [UK business needs to get the next wave of outsourcing right](fb7dab04-99cd-4b09-80f4-142e2c9cf86e.md) · *ft*
 - [Ukraine series: how long will the war last?](c2c7f122-0238-430c-a82b-6eca2b4561ed.md) · *ft*
 - [The SEC’s crypto crackdown](f6583edd-0ad0-4846-a54e-794c486918fe.md) · *markets*
 - [A cool temple of design in Berlin](63b23a1b-bd89-4866-a775-1cdf5c623d27.md) · *ft*
@@ -60,12 +62,15 @@
 - [PwC probed over its auditing of collapsed property group Intu](9a1e258d-019f-492e-8684-d29c3859a26d.md) · *ft*
 - [‘Management of misery’: Madrid leader faces backlash over healthcare spending](59ea0ce5-9835-412e-8df4-d1801468822f.md) · *ft*
 - [Slouching towards Britcoin, part 1: Threadneedy Street](05921af7-6dbb-42ea-959e-9ddac4cadb1c.md) · *alphaville* (markets)
+- [SNP to elect successor to Nicola Sturgeon by March 27](e89d9e4b-df87-493e-9798-f9f96de8d11d.md) · *ft*
+- [Renault chief warns Tesla price cuts damage confidence in electric cars](f801f7bd-7b57-4571-bb05-bbc594b8fe70.md) · *ft*
 - [Inside America’s energy revolution](0cf881b6-40dc-4e00-a90e-0891af406adb.md) · *ft*
 - [Tech start-ups face dilemma over expiring staff share awards](9b6981cf-7444-4057-9791-b40ef1cdb5a0.md) · *markets* (technology)
 - [AI warfare can empower the bad guys as well as the good](decb73d5-0c19-4c7a-b5ea-cff1b397535e.md) · *technology*
 - [From Fawlty Towers to Frasier — the difficult world of the reboot](2fb9d0bc-2a22-4920-83e4-ea35e1b3941e.md) · *ft*
 - [Adani halts $847mn acquisition of coal-fired power plant in India](694736a5-5e1a-4281-b80e-d4ae7abb7c4c.md) · *ft*
 - [Standard Chartered: Middle East is fillip to east-west credentials](a8c5657b-2dce-4710-93dd-0dc8325dddce.md) · *lex*
+- [Airbus slows increase in production of best-selling jets](ca7aab63-d807-49c2-8bbc-34ff81132952.md) · *ft*
 - [Saudi Arabia-backed group to invest $265mn in Chinese esports company VSPO](c7728605-3861-45de-aa76-37e8599e1e7c.md) · *technology*
 - [US jury weighs fate of former Mexican official on trial for taking cartel bribes](b58a6f19-6cb8-4f04-98bf-97a3dd9f4dfb.md) · *ft*
 - [About that Home Reit bid approach . . .](4f8d442c-055b-40a5-a763-7d2f945f5892.md) · *alphaville*

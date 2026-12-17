@@ -1,12 +1,14 @@
 # 2023-03-22
 
-108 articles · [March 2023](../README.md)
+139 articles · [March 2023](../README.md)
 
 - [Letter: France’s failure to reform pensions policy has a price](31f15278-1d69-49a9-94ba-3151586d8998.md) · *ft*
 - [Letter: Perhaps we must consider plans for second best world](be63bc1b-7d36-41b3-97ef-c926da63614f.md) · *ft*
 - [Letter: Buckminster Fuller preferred ‘peace’ games](a3203f09-2023-47a3-99b5-0195b138eed4.md) · *ft*
 - [Casey report finds Metropolitan Police to be ‘sexist, homophobic and racist’](a3b07870-bc67-4725-8540-df497641aff0.md) · *ft*
 - [FT Crossword: Number 17,364](80cccf8a-43b0-4261-bfa5-099abf4e3f15.md) · *ft*
+- [UK water industry needs tougher policing, says Lords report](25be1fcf-84c9-439f-9aaa-991c81322edb.md) · *ft*
+- [UK urged to approve hydrogen blending in domestic gas network](d9554964-7328-4ccb-86fc-7bf1b0a58193.md) · *markets*
 - [SVB Financial clashes with FDIC over fate of $2bn in bankruptcy hearing](c635f7f4-d024-4c42-aca9-d1bc84bdffc5.md) · *ft*
 - [Letter: Will aviation be grounded by manpower shortage?](6cdaa7f0-abed-4a08-9153-40ce00023915.md) · *ft*
 - [Letter: Putting the phone away helped my productivity](e14a6802-0c0e-486f-9a2b-ee5fb9ed24fc.md) · *ft*
@@ -15,9 +17,13 @@
 - [Letter: Medieval assurances beat any of today’s stress tests](baf77a3c-6521-43ad-84b8-d2160ed08177.md) · *ft*
 - [Letter: Remember what Jobs said about iPad dangers](5bfba444-4896-411d-b041-d79a38d075f1.md) · *ft*
 - [Treasury bonds rally after Fed’s latest rate rise](d4a84812-5aa5-48f5-a9e2-f8669859c74c.md) · *markets* (equities)
+- [Novartis scraps drug trial in blow to UK life sciences ambitions](d7685eaa-5635-4e64-a390-b48908874bfe.md) · *ft*
 - [I am stuck on a consultancy project I don’t like. How do I accelerate a move?](ba22d503-77af-48c2-86c0-cae296fc7cea.md) · *ft*
+- [How to spark up a Green Day revolution with no cash](f5a35bf7-f245-4d3d-bf30-ed079e82d0b8.md) · *markets*
+- [The delectable daring of Herzog & de Meuron](cd438cda-e2a4-4d64-9426-e713227aa205.md) · *ft*
 - [Martin Wolf on why banks fail and what to do about it](4da46f75-e33f-4ba7-b5f9-5fffcf2239c6.md) · *ft*
 - [Banking crisis complicates interest rate decisions](691483aa-31b5-4d8a-8cc6-6afdeb23d402.md) · *ft*
+- [Pack away the Peloton — Daylesford owner launches luxury health club](bb1751b8-21c9-4831-b21c-37f0feeb753c.md) · *ft*
 - [In drought-stricken Kenya, dead livestock tell of livelihoods lost](03e1cbb9-ddf3-420f-b557-b292953c0da0.md) · *ft*
 - [Playing hooky — an Amy Hwang cartoon](3c4e465c-1870-4ef5-b437-b2d382333bc1.md) · *ft*
 - [Financial turmoil complicates central banks’ focus on inflation](882942be-c5e5-410e-89c5-255dc48aee08.md) · *ft*
@@ -26,18 +32,24 @@
 - [Saving Ukraine’s economy: the grain giant fighting for survival](e0d9607e-f313-4fa6-91d5-ec32039fe632.md) · *ft*
 - [Sustainable investors don’t need ‘green bleaching’](2da5ac8e-7c64-43af-b77f-8d3b87f022ee.md) · *markets*
 - [Of Mythic Worlds, Drawing Center review — shapes in search of the eternal](84f49210-0c30-445b-8e58-5640e33743c6.md) · *ft*
+- [Indian data reveals Adani empire’s reliance on offshore funding](a01c8930-005d-48e1-8a52-cbd0850cbbff.md) · *ft*
 - [Masters of reinvention — where next for the Conservative party?](591f1d76-6909-43b4-bd18-bd9c09b19567.md) · *ft*
 - [UK regulator takes aim at index providers over greenwashing](0ea165df-6e5f-4c2a-b780-17ef5aa123f7.md) · *markets*
 - [EY, KPMG and the fallout of two accounting scandals](0a586a4b-cd3c-4662-acdc-625b8da2b85d.md) · *ft*
 - [UK needs more electric vehicle chargers, says Ford boss](3b55868d-bf27-4b5c-bb8b-5b6754aeff5c.md) · *ft*
 - [Bundesbank chief says rate-setters must be ‘more stubborn’ in inflation fight](a66907e7-017e-4783-91eb-23c248f5b011.md) · *ft*
+- [US regulator vows ‘aggressive’ crackdown on oil and gas methane leaks](dadb47f8-aa6d-4a55-b944-9ecc67b6f80c.md) · *markets*
 - [Russia alters oil taxes to capture bigger share of trades above price cap](1679afca-0aa5-4498-b1a5-1eb65c6f5d91.md) · *markets*
 - [What the takeover of Credit Suisse means for UBS](52729d2c-8204-4bff-90e4-0e7a2a3af4d8.md) · *ft*
+- [Banker accountability is easier to demand than deliver](df8ab4c0-cdb9-479e-a233-3ed2a80d708b.md) · *markets*
+- [Martin Wolf on why banks fail and what to do about it](a296857b-fa82-4078-9c73-399132772415.md) · *martin-wolf*
+- [Banking crisis complicates interest rate decisions](c86b6903-3277-4082-8640-1266b93268b7.md) · *ft*
 - [Why did BlackRock explore a Credit Suisse offer?](620242f8-a751-46a3-81d3-d5fa7a9e5e0c.md) · *ft*
 - [TikTok caught in US-China battle over its powerful algorithm](b9f3b5a8-19ae-407f-be4b-e2536617b0f8.md) · *technology*
 - [The challenge of getting all Nato allies to spend more on defence](4d8ce7e4-eeb1-4750-abde-85cc45c178d6.md) · *ft*
 - [What the Fed should do](7fa2e34a-8f4b-4465-854c-fe9de5594216.md) · *unhedged* (markets)
 - [Deposit demolition derby](4f9f59dd-81a6-4c37-93e3-e5ce2507ef3d.md) · *alphaville*
+- [Succession Season 4 puts the Roys on the brink of battle royal — review](7e546f81-dedf-4f02-a9cd-b7c29ef2c678.md) · *ft*
 - [UK inflation jumps unexpectedly to 10.4% in February](c3a1726b-1724-41d8-bde4-94a11d5f5996.md) · *ft*
 - [Pendragon looks to renew frayed links with carmakers](758208c2-2feb-4c50-8243-37a5600ace39.md) · *ft*
 - [Wear Credit Suisse’s bondholder wipeout with pride](7b7319e6-a1b8-499b-b2a0-01e3dd86f46e.md) · *alphaville*
@@ -49,6 +61,7 @@
 - [‘Just be robust and they’ll get bored’](1410af34-28d7-4728-8846-7aa12fb9a81d.md) · *alphaville*
 - [Banking crisis threatens Biden climate bill](5cd9822e-6695-4a07-b261-bad90d8e0bde.md) · *markets*
 - [Honey and Co’s Jewish-Italian feast: caponata, focaccia and Sarde in Saor](2e9092c4-d2f3-40dc-b648-c635c15c2f61.md) · *ft*
+- [Ukraine hit by drone attacks as Russia accuses Kyiv of targeting Crimea](ce1bba2f-75f6-4400-8d8b-5b8a7fe9e8d7.md) · *technology*
 - [It’s unwise to get Trump on a technicality](2677f0d6-d60d-4ee2-bfca-e294469ca780.md) · *ft*
 - [TikTok: time running out for Chinese apps seeking US online growth](6c051e46-0e18-4372-8ca1-88aa0a139cb3.md) · *lex* (technology)
 - [National security is teaching the US to love tech controls](bb2734ed-7a86-4cb1-8c0d-7cbcd62835c0.md) · *technology*
@@ -62,31 +75,42 @@
 - [ECB president warns of danger of ‘tit-for-tat’ inflation](caa56752-6035-436e-ac65-3410152c47ab.md) · *ft*
 - [Supporters’ loyalty tested by crisis engulfing Scottish National party](c78affa6-544d-4ae1-a6f7-cc7df8e95ff7.md) · *ft*
 - [Pro-Kurdish party signals support for Turkey’s main opposition candidate](681bbff7-f923-46de-99ed-15f1d462c92d.md) · *ft*
+- [Weakened EU greenwashing rules under attack](dbab5a78-7665-4034-bd1f-8eead585f580.md) · *ft*
 - [UK regulator warns on Broadcom’s $69bn VMware deal](fe3e884a-4edb-4661-befe-b178f0d5c9ff.md) · *technology*
 - [Is this the world’s most pizza-addicted man?](a8cc5d19-d739-4e18-8c1d-c627661f5d6f.md) · *alphaville*
 - [ChatGPT: chatbots should bring synth pop to tech earnings](e9271889-205d-4b19-844e-e51138a3d85e.md) · *lex* (technology)
 - [PacWest secures $1.4bn of cash from Atlas after deposits fall 20%](5da23163-82ad-4775-aca2-28268b1c7006.md) · *markets* (equities)
 - [UK inquiry into SAS ‘death squad’ killings in Afghanistan begins](704f56ba-ed47-4b81-8cbd-4da11c86fc0f.md) · *ft*
 - [Zurich to legalise consumption and sale of cannabis in trial scheme](a29a7956-27c7-4c63-8c79-69c312430ff1.md) · *ft*
+- [Centrica chief received fivefold pay rise despite prepayment meter controversy](f4f3308f-6d5c-4457-aa80-669e2b0d15c1.md) · *ft*
 - [Rishi Sunak defeats Tory rebels to win vote on post-Brexit Northern Ireland deal](8b68d67d-7af8-458c-8da4-af35ef2b2e7b.md) · *ft*
+- [Syngenta IPO: soy long to China’s import dependence](d9b30285-0ced-40df-adef-7610c9f4d5e6.md) · *markets* (lex)
 - [Emmanuel Macron holds firm on pensions reform amid protests](034128b7-780f-465c-9531-83454551942d.md) · *ft*
+- [UK commercial property: bank panic and rate rises complicate the plot](d2fb4ac7-cefc-4666-8f86-f803d40a76a1.md) · *lex*
 - [Boris Johnson denies he lied to UK parliament over ‘partygate’](6e1b0ea9-117b-4583-8ca5-035023426c66.md) · *ft*
 - [Bring on the near-misses to avoid the financial meltdowns](cc77a71a-9f88-4a63-ab39-b0d246364229.md) · *gillian-tett*
 - [Don’t trade the immediate Fed trend](9a7df5ba-e428-4bb0-87db-e4f1b78d8c85.md) · *alphaville*
 - [Trump media Spac dismisses CEO and confronts delisting threat](6ba8ecde-67e2-48ec-9fce-f47649fb65c9.md) · *technology*
+- [Becky Fatemi: ‘If I don’t love it, I can’t sell it’](c4cbc0eb-3d4b-4ea3-98d3-da9352955626.md) · *ft*
 - [How video calls kill creativity](0ea5c356-8069-4a54-b011-2bd787260d11.md) · *ft*
 - [British billionaire Jim Ratcliffe plans to offer more than £5bn for Manchester United](2fa75bba-d9b7-492a-8db3-cfdfc27f3ad0.md) · *ft*
 - [A dangerous friendship](840f7c9f-972b-468d-a62b-9426cf481450.md) · *ft-view*
+- [Rishi Sunak paid more than £400,000 in tax last year](ae674691-296a-43cf-8ad5-7cf4e6ceb3ae.md) · *ft*
+- [Leap in UK inflation fuels expectation of more rate rises](becb792e-0941-4090-860b-25c7ce39bbce.md) · *ft*
 - [Credit Suisse AT1s: legal battle may bake in a Swiss discount](9ac70b0d-7174-4ede-a6aa-ebfd99a43957.md) · *markets* (lex)
+- [US bondholders prepare to sue Swiss government over $17bn Credit Suisse wipeout](e02925dc-26af-4142-88f2-fa8af23d8f08.md) · *markets*
+- [UK inflation jump and banking tumult complicate Bank of England rate decision](587e36fe-40da-48f5-af31-57f320727d5b.md) · *ft*
 - [Bank of England says it warned US regulators over SVB risks before its collapse](19d76cf1-4836-4dde-b228-26faee5c8126.md) · *markets*
 - [John Lewis partnership model will ‘survive for decades to come’](47838af7-39f9-488d-ad36-8d381ab15f73.md) · *ft*
 - [RMT suspends 2 days of strikes at train operators next week](4921e41f-f9d1-4c62-b334-0ce32dfdf74d.md) · *ft*
 - [SEC goes after Justin Sun, Lindsay Lohan and Soulja Boy](fd4696b6-53d9-4156-a874-4ddb9b172d57.md) · *alphaville*
 - [FirstFT: TikTok takes to the Hill](94abab81-304a-497c-ab9b-fe0609b7c82f.md) · *ft*
 - [Infineon upbeat on next-gen power chips as broader market struggles](8f8f33ce-301f-4f53-b460-28e3e4cfb313.md) · *technology*
+- [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](03feab8b-37ee-427f-b893-1dbd8d8df762.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](05a67463-f585-4cdc-8791-f244c5f1cab1.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](0c8aba83-e4b8-46a4-a921-2e7a48ad833c.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](2d0dcc45-7dd4-4361-b995-a2c82add1e45.md) · *ft*
+- [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](389c4607-100d-4567-835e-89ffb117d70d.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](54d95e93-be35-48bc-a5a2-d0e835211cf2.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](5ed49f95-bdcb-41f1-a86a-756de0c256a6.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](608739d0-1990-4bd7-99f6-fd63e270036b.md) · *ft*
@@ -96,17 +120,24 @@
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](7de40de5-8a67-44b7-9b27-5035e65ce434.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](807c5723-ccd7-450a-b221-1b56858ae528.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](824ee5da-1ade-4c3e-85c5-d71610d09934.md) · *ft*
+- [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](893d6bf9-6c2f-4d39-b200-75de43711063.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](89931c10-2269-4446-9394-2db1ad504282.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](903ebc69-98ee-41c0-a4a6-eabb2e2ee5ab.md) · *ft*
+- [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](92fac79f-ead4-4066-9769-d0b6235cc9e0.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](98392280-a0a5-4f09-ae86-8424fa878946.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](9b9b825a-9419-4e57-a03d-d0b47767b1e7.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](9c8e7bf6-083d-4897-8b9a-9b784ddf8de2.md) · *ft*
+- [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](a0afe9cf-33e9-4245-8eee-2b7f7f1c39eb.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](a0e378e7-9b38-4dd0-8a93-aa8b10b54db5.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](b5529604-469a-4def-a5c4-83221fbab92a.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](b9edbff4-87af-4769-a118-9f0988520693.md) · *ft*
+- [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](bcee0e4f-f7e6-451c-ba76-d7ac6bc06b36.md) · *ft*
+- [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](bd2b2733-a6f2-44c2-9abf-7b68ea0c4e24.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](c05df477-65fe-4c48-81e6-8758241fa66b.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](ceebcbbd-1520-4aae-b4a7-0c9eb249f0b6.md) · *ft*
+- [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](e396027f-0a3c-492b-b7ba-4d8869e57f84.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](e7b1e300-9ab0-4c6d-940f-a8d73e218e57.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](e92f7b22-6166-4936-bdf6-81ee3ca217c6.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](efd65267-47f6-47bf-89a2-f0584e503ca9.md) · *ft*
+- [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](f6f89277-7bb4-4980-b8de-8593c58ecb05.md) · *ft*
 - [News updates from March 23: Hindenburg launches attack on Jack Dorsey’s payments group Block, BoE raises rates](fd14901e-b5ee-44a9-ba08-2014203bc3ce.md) · *ft*

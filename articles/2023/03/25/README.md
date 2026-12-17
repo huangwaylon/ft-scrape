@@ -1,6 +1,6 @@
 # 2023-03-25
 
-38 articles · [March 2023](../README.md)
+43 articles · [March 2023](../README.md)
 
 - [FT Crossword: Number 17,367](1fcf76ce-7c09-48cc-a531-cc78f704ee70.md) · *ft*
 - [FT Crossword: Polymath number 1223](092d7045-6eda-4350-8c30-52bb4ce9d526.md) · *ft*
@@ -20,6 +20,7 @@
 - [After Impressionism, National Gallery review — an engrossing exploration of the roots of Modernism](a8c68875-b5a5-4371-b27f-99529e9dd07a.md) · *ft*
 - [Nick Grimshaw’s fantasy dinner: Stanley Tucci, Rihanna, Kathy Burke and a karaoke machine](b2a646fe-e962-491d-93f1-3cf48cd43188.md) · *ft*
 - [Rowing Blazers expands its preppy portfolio with Chipp](10b80029-95f3-4c5f-abfc-4f6220083244.md) · *ft*
+- [Rishi Sunak and the rout of Tory Eurosceptics](47018bbe-55aa-4714-82bb-6ff19c528d0c.md) · *ft*
 - [A year in the life of FT Edit 🎂](dccc1ac9-a324-4345-8432-76948be26cfa.md) · *ft*
 - [Wall Street’s big shift raises case for a new regulatory stance](622e8133-066e-4279-8f83-1380501fb7cc.md) · *markets*
 - [Jiang Yanyong, surgeon and Sars whistleblower, 1931-2023](a038590e-03c0-479c-b3cd-64a678dfaba8.md) · *ft*
@@ -27,14 +28,18 @@
 - [Pension ages: reforms focus attention on longevity gaps](523ffb15-c3b3-4d35-a8bf-6666a9631d4b.md) · *lex*
 - [The quantum revolution: ‘Spooky action’](11402ce1-0caa-4518-9aea-5aab1161f059.md) · *ft*
 - [FT Magazine’s Italy food and drink special](0cd71d28-3637-4be3-a1c7-c3d3e958dec9.md) · *ft*
+- [How to dress for your first job](30f6c141-6127-4b35-98f5-55e39204d209.md) · *ft*
 - [Luxury brands to capitalise on coronation jubilation](3e698117-3997-4b94-98eb-5be3c3c3bbfc.md) · *ft*
 - [Spring awakening: floral home accessories](001ff273-80e0-463d-a127-ee1734de6b4c.md) · *ft*
+- [Intel co-founder and key Silicon Valley figure Gordon Moore dies](fd02fefd-5312-432a-b1df-9668b438443d.md) · *technology*
 - [The Glazers keep their options open](f222c126-7a0c-4eeb-bcf1-da5c121ae0c1.md) · *ft*
 - [House museums #9: Little Holland House](99585e44-f8c5-4bab-9542-120cf853ca89.md) · *ft*
 - [HTSI editor’s letter: cleaner living with Courteney Cox](a3580ee0-2c55-4464-9cff-f6a23903e377.md) · *ft*
 - [HTSI editor’s letter: from fat-loss diaries to the queen of high-street fashion](ca006ad2-741c-445f-9747-7fc92fa5c3c7.md) · *ft*
 - [Macron confronts a mistrustful France](f4232fa7-7125-4ebc-af89-9be168a7a4e5.md) · *ft*
+- [Tim Cook praises Apple’s ‘symbiotic’ relationship with China](e5bc3ec2-b522-48c8-880f-7e981c14c9aa.md) · *technology*
 - [Traders pile into bets on gold price rally](f2fb5fe0-9c59-40ca-80d9-f536660e8f7f.md) · *markets*
+- [Food producers take up record volumes of UK warehouse space](ec923a55-dece-423f-9a3b-6c6742b4cf8a.md) · *ft*
 - [Police draft new guidance to reduce criminalisation of sex workers](07362e21-5ccc-4693-9e33-aeba71be50b0.md) · *ft*
 - [Brussels agrees deal with Germany in spat over combustion engines ban](64e9acf7-985e-4c80-8a7d-5c195398637b.md) · *ft*
 - [Outgoing UK National Lottery tech supplier in stand-off with new operator](9cfd7564-d4c2-4cac-898c-72ea72e9c338.md) · *technology*

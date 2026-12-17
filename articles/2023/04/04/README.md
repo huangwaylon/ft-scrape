@@ -1,23 +1,104 @@
 # 2023-04-04
 
-19 articles · [April 2023](../README.md)
+100 articles · [April 2023](../README.md)
 
+- [Allwyn planning to bid for majority stake in Irish lottery](0ca3be04-c413-4c82-8760-3fe9e3590506.md) · *ft*
+- [Manhunt for fugitive Sikh separatist puts India’s Punjab on edge](1e11a2f2-78c3-41be-ae34-1de5f226a60d.md) · *ft*
 - [China’s ‘battery king’ faces scrutiny over EV market dominance](9f411244-eb72-493f-86d2-e7bf77de757e.md) · *ft*
+- [L’Oréal buys Australian luxury cosmetics group Aesop in $2.5bn deal](5405d709-8ec0-4da6-8640-a9107e322eaf.md) · *ft*
+- [Letter: Subsidising electric public transport is road to travel](39e0182c-35d2-4d59-9d53-5676ff01f0c6.md) · *ft*
 - [Letter: Trump, witches and his curious Covid cure](85a74fdf-b8c9-41fb-8b0e-1922c2df2b77.md) · *ft*
 - [Letter: Smaller businesses are big beneficiaries of M&A flight to quality](bd573382-afe8-491b-b780-d958138db395.md) · *ft*
+- [India’s Axis Bank chief warns over risks of slowing growth](e00e6cd1-bf53-4248-93c4-43fc717d9a19.md) · *ft*
+- [Bring on l’eau de l’algorithm](2aa974a9-de21-4b40-872a-29d08bc25500.md) · *technology*
+- [Investment masterclass: ‘Money is basically a fiction’](31579f7b-745f-42ac-84a0-c3d5634ce4d4.md) · *ft*
 - [Brussels calls on China to use influence with Russia to rein in war](d9b3fa90-ed86-431a-8942-896257f60c2e.md) · *ft*
+- [Shorter life expectancy gives UK pensions an unexpected windfall](8af4e821-1e14-4c6a-a98c-1b670851b38c.md) · *ft*
+- [UK scales back probe into Mikhail Fridman four months after raid in London](132851c0-5a5c-4205-a621-518974a98838.md) · *ft*
+- [How Spain has taken on the problem of precarious work](293aa201-c63b-4144-86b9-84e7bd892d69.md) · *ft*
 - [Fatal fire at migrant centre follows mounting tension at US-Mexico border](86644fdf-a32a-4fb3-a12c-78b7ec57e767.md) · *ft*
+- [Hedge funds caught off guard again in turmoil](367a8b37-767b-4c26-a326-1e07204bfa38.md) · *markets* (equities)
+- [Free reader event: What they don’t teach you about money](09775fd0-c03c-4261-bf4b-2d10803d705f.md) · *ft*
+- [WWE’s McMahon rises from the ashes, again](69e183ff-f445-4255-8190-4ad6da0176fe.md) · *ft*
 - [Illumina battle with regulators threatens cancer breakthrough, warn Grail alumni](88695820-f343-4eea-825e-f6d36db7cbc7.md) · *ft*
+- [London office market lags behind pre-Covid levels despite more deals](37771551-5277-423b-896e-4720db3e4b13.md) · *ft*
 - [Gilbert & George Centre — deceptively magnificent within a slice of the old East End](ce577b11-38b7-4f07-9a91-72e01a85c1cd.md) · *ft*
+- [Northern Ireland: the paramilitaries that ‘never go away’](7e83e463-0c45-46a6-a6a0-12668cb65dc9.md) · *ft*
+- [EU pressures China to help end war in Ukraine](14b82368-7f43-4bbf-bde1-ae38b7457356.md) · *ft*
+- [EU pressures China to help end war in Ukraine](230ffd83-9afc-4cef-99ce-bd05b8b3839f.md) · *ft*
+- [The quantum revolution: brain waves](3bce4d6c-c505-44a3-9acf-0783d9468a5c.md) · *ft*
+- [Art Basel/UBS report finds slowing growth despite big-ticket successes](60666266-4d5f-4a8b-9f02-ea4650fed1a6.md) · *ft*
+- [Opec isn’t scaring anyone](535de452-e27d-4b8b-84bf-58ab4e910e86.md) · *unhedged* (markets)
 - [Investment masterclass: ‘Money is basically a fiction’](9c5211ab-fa90-4f1b-a8f7-590cfbabcbdb.md) · *ft*
+- [Virgin Orbit files for bankruptcy protection in US](d27cc6ab-43af-4694-8678-2f18415537e8.md) · *ft*
+- [Rathbones agrees wealth deal with Investec to create £100bn business](2bb02772-4f84-4fb9-8d68-f38b8c8b21b1.md) · *ft*
+- [That Opec+ cut you ignored? It’s a bigger deal than the bank runs](1c409707-4bf6-44e5-a84c-56df95512618.md) · *alphaville* (markets)
+- [Credit Suisse chair re-elected after apology to investors at bank’s final AGM](1aed8dc4-8a42-4b72-a488-b3052e8d3de8.md) · *ft*
 - [Donald Trump pleads not guilty to criminal charges in New York](b34b3b9a-948b-42f8-8124-94adb4423216.md) · *ft*
+- [Is UBS the new Swiss government (bond)?](eb49d5db-c7c8-497c-9a6a-a38844b42c66.md) · *alphaville* (markets)
+- [Sacred Foundations: how the medieval church made modern Europe](32fd06c2-d5d5-49b3-a62a-dc4c3018dd60.md) · *ft*
+- [Sterling hits 10-month high as recession fears ease](343c515c-04f0-4f21-b56e-ccbd24ca0043.md) · *markets*
+- [Five stars for Die Frau ohne Schatten, Baden-Baden — wrenching, unmissable take on Strauss’s opera](0560ad72-13c0-4769-a493-b53f8fc93cd2.md) · *ft*
+- [Jamie Dimon says regulations stoked banking turmoil](3dd7a8bd-2c57-4dc9-b674-7cf00c80289e.md) · *ft*
+- [Sixth Street commits $125mn to buy new US women’s football club](4c07e452-9884-4ddc-9c29-1cfbfafaf634.md) · *markets*
+- [Opec takes the reins](f052610c-b1c2-423a-8f7f-ac6f58cee74d.md) · *markets*
+- [Patricia Highsmith — too good for the movies?](e38c943a-3d3d-474d-b098-b759a75810e9.md) · *ft*
+- [Russia warns Finland’s Nato membership risks escalating conflict](fe22b154-0135-4661-90bd-e1f75985115c.md) · *ft*
 - [Chess world title match starts this weekend](cdcff8e8-5c69-45c1-8962-ed97d2f0eab9.md) · *ft*
+- [SMFG/Wall Street: hiring plan is well-timed — retention is a longer game](af073f9d-4cf3-4066-ac66-cfeeee20aa58.md) · *lex*
 - [EU housing market boom ends with first quarterly price fall since 2015](c6a5e76e-522d-4219-8604-8ca732d0d537.md) · *ft*
+- [TikTok censured for misusing children’s data](36ac09ac-1066-4695-925d-d15525ea6d9b.md) · *technology*
+- [Paris/e-scooters: a bump in the boulevard to profitability](9d3101c7-71d8-4b4a-9e4d-5470fc51ca62.md) · *lex*
+- [Saudi Arabia’s PIF discloses investments in dozens of buyout firms](ae208881-721e-4755-b10e-2a9fa54ecc37.md) · *markets*
+- [Mining tycoon Beny Steinmetz blames George Soros after losing bribery appeal](a436b0b3-7c9e-4185-903b-b2cb6bd0598f.md) · *ft*
+- [L’Oréal/Aesop: deal tags premium beauty as absolutely fabulous](a4cb783c-ceda-48cd-8bf7-9896955fe5fe.md) · *lex*
+- [Sanjeev Gupta’s Wyelands Bank censured by Bank of England for regulatory failings](1517addf-738b-4663-928b-0c84153e1a16.md) · *markets*
+- [Frank founder charged with defrauding JPMorgan in $175mn sale](78dedc7f-be14-4938-8d15-5e51b4b7d61f.md) · *ft*
 - [Russia’s cowardly act](a9ceaeb8-f7b5-4f57-984c-1b8f3e013014.md) · *ft-view*
+- [Bank of England’s chief economist hints at May interest rate rise](6890be22-9280-460a-bd2a-3c45f2cf531f.md) · *ft*
+- [Dimon/US banks: guardians of the galaxy beat masters of the universe](697482f6-8067-4088-b575-63b4632586cd.md) · *lex*
+- [CBI cancels events as pressure mounts over workplace misconduct](6dd63d9b-69b9-45e9-b292-0f7dd8aae396.md) · *ft*
+- [ExxonMobil says low-carbon business could one day eclipse oil and gas](8cb77179-cad4-437c-a20f-c8d273131284.md) · *markets*
 - [Kirkland & Ellis cuts associates across US offices](d3f16c23-9ec6-44c6-9289-3b1d40eb977b.md) · *ft*
+- [Mexico’s president seeks help from China’s Xi Jinping on deadly fentanyl imports](5006b59c-0b5a-4fda-8e29-ac1626d45d20.md) · *ft*
+- [How to plan for the next crisis](2a729a0d-f347-405e-bd3d-ba62ffc052dc.md) · *ft*
+- [How to plan for the next crisis](5f9c1d07-4d43-408b-9198-d12624486a72.md) · *markets*
+- [Johnson & Johnson proposes $8.9bn talc settlement](600ba176-050c-45bd-9af5-f1d4fb92cb84.md) · *ft*
+- [Wall Street suffers $1.5bn loss on Citrix buyout loans](0d860479-1028-4d4e-ab87-8dd7cdbf172e.md) · *markets*
+- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](0711a94d-1380-42d2-a168-803dafb87456.md) · *ft*
+- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](075ea29d-bbc0-4add-8511-ab4aba93e2d9.md) · *ft*
+- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](0cda61cd-da1d-48ad-8cfb-2210b593cadc.md) · *ft*
+- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](0fefe6f5-78f6-4540-b8f3-c98bed4174ec.md) · *ft*
+- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](161c0a7d-8a87-44e6-a4fb-fdfe2dcc0e73.md) · *ft*
+- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](174f0dfd-eb35-4cbc-9667-b6fbf5ce2197.md) · *ft*
+- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](37530a56-db58-491c-a61b-63d6dce14805.md) · *ft*
+- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](3a6103bc-0516-402d-adf4-8c7baf4adb01.md) · *ft*
+- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](3aa2390b-41d5-4c66-b25a-6237b9d60f8a.md) · *ft*
+- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](4356bf1e-b123-441c-96ce-d18e81b8d5d4.md) · *ft*
+- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](465191eb-635f-4e3c-9961-808cf57019b5.md) · *ft*
+- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](5487fdb7-32cd-4ef0-8629-55d11690e108.md) · *ft*
+- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](552caa08-0270-4330-a679-31b8ab23f9bf.md) · *ft*
+- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](564321fa-f127-481b-a163-cb5d1157519d.md) · *ft*
+- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](58f23460-0b17-4cb9-9dca-99020e746604.md) · *ft*
+- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](59e422a7-d18d-414a-b821-fa959501ccce.md) · *ft*
+- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](5d02ce50-7b5c-4b2d-b2f8-e313668cc545.md) · *ft*
+- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](65aa771c-38ac-433c-bdf2-14ad4aed2844.md) · *ft*
+- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](99566f0c-eddc-45f6-8f60-c4481f264584.md) · *ft*
+- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](bd354e58-3e6f-43c7-8a45-cd758111ec7c.md) · *ft*
+- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](ccb5ad5e-81cf-42aa-a5ef-2c4b65acc495.md) · *ft*
+- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](d8e14b3f-e38c-49c9-943f-555506723bff.md) · *ft*
 - [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](da95c6f6-6538-4a18-897f-a00d5bd8a452.md) · *ft*
+- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](dd92ba44-075f-4469-b713-4c539a9c95fd.md) · *ft*
+- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](e08a4d17-0ab4-403a-8517-e3fb30b91c8f.md) · *ft*
 - [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](e46a675f-2f09-4bbb-86c7-a22d7dcbf813.md) · *ft*
 - [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](eabe1760-6757-4918-969f-f7ed46589d00.md) · *ft*
 - [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](eb421f0f-c379-44e6-b7b2-630e67debf0f.md) · *ft*
+- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](f79d5eb9-979b-4022-8eb7-15d22f879326.md) · *ft*
+- [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](f9133f29-6e30-4215-b3bc-68fe28f5bec8.md) · *ft*
+- [Letter: Diverging trends in voter turnout in India and UK](c30788f0-de75-4be3-a32c-f64fd6281ba1.md) · *ft*
+- [FT Crossword: Number 17,378](068dbc78-99c6-49ca-8191-f10333abd073.md) · *ft*
+- [Letter: If Biden were to rejoin Iran deal, it aids Israel’s security](09f6a87d-dab0-49d2-8992-0dd0ef2a461e.md) · *ft*
+- [More homes come on to the UK market as pressures ease](08c6e893-b659-4c03-9c64-3e7a2a845646.md) · *ft*
 - [Call for curbs on foreign funding of all-party parliamentary groups](e5cf1e9e-ea89-4cfc-b657-fa3f79bf50a0.md) · *ft*
+- [Police in England and Wales failing to curb online child sex abuse, says watchdog](4dd167de-5e80-4815-b27c-eeb8a20e2b83.md) · *ft*
 - [Big Tech expected to ‘circumvent’ UK digital services tax, MPs warn](e79d91c4-a32d-4d22-83e8-cf11f0342c1d.md) · *technology*

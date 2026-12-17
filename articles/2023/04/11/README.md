@@ -1,0 +1,61 @@
+# 2023-04-11
+
+57 articles · [April 2023](../README.md)
+
+- [Is HS2 still worth building after all the UK government cuts and delays?](1fbe8818-5fb2-426d-89d8-3fc4b0ea55fe.md) · *ft*
+- [How to be a better leader in the new workplace](0e0179e2-637a-4361-9bcc-e016f0824cde.md) · *ft*
+- [The stories behind the world’s great train stations](5aab97ee-b982-42c4-8961-c693df3f880b.md) · *ft*
+- [Rise of the Russian informer](c15286a4-60d6-47fa-9005-3a80c0ef6d64.md) · *ft*
+- [Visions of Hell terrify and tease in two New York exhibitions](b8b5b3e7-ba28-47f9-87aa-2240d7692f64.md) · *ft*
+- [Europe should prepare to support business as outlook darkens, says veteran banker](bb118b33-e188-40fc-a2c1-595c45e6bd69.md) · *ft*
+- [Wealth manager Azura hires ex-Credit Suisse banker for US push](1bbf22fc-1db0-4d36-9aef-8fc1f2c1c934.md) · *ft*
+- [American journalist Evan Gershkovich faces complex path to release from Russian jail](e3ec3209-4638-41b2-b534-3a2f99f62f25.md) · *ft*
+- [China’s banking regulators are caught between Beijing and its regions](0840b7cd-bef2-4ad4-8019-35f996a8fd1a.md) · *markets*
+- [Crises have left us stuck in a ‘doom loop’ of insuring risky behaviour](027e83a3-1505-40c1-83c1-7f2a8fe0a3a5.md) · *ft*
+- [Dutch minister warns of waning public support for climate policies](9777e52a-e290-4d87-ab7f-b5a073921222.md) · *ft*
+- [HPS assets near $100bn as credit funds move deeper into banks’ territory](bf453cab-dc9b-4c65-9f80-05dcbfa6efad.md) · *markets*
+- [We Need to Talk About Inflation — the warning signs are still there](b07e62b7-fa0a-450a-bd76-55ba9a1094f5.md) · *ft*
+- [The quantum revolution: The way the world is](4c794b2c-ba50-41f0-a67b-c9d9d4281b56.md) · *technology*
+- [Why Macron’s Taiwan shrug has irked the rest of Europe](42fa19de-2b37-4d0a-a425-de0576f9ec59.md) · *ft*
+- [US and Philippines launch largest joint military exercise in decades](893aac2b-dcc0-41b5-83b3-f192f3fd5146.md) · *ft*
+- [China to review Australian barley tariffs after trade tensions ease](ab707af2-494f-4032-a257-61723316c8c3.md) · *markets*
+- [China slaps security reviews on AI products as Alibaba unveils ChatGPT challenger](755cc5dd-e6ce-4139-9110-0877f2b90072.md) · *technology*
+- [BP buys stake in UK carbon capture project](c71bfe7a-c7c8-4c6f-90c7-15ccdf2e2da8.md) · *markets*
+- [US stocks mixed as investors await inflation data and earnings](f2351c31-b16f-48c2-b450-6159872d77b8.md) · *markets* (equities)
+- [Labour’s attack advert has paid off. But the party’s big weakness remains](a7e2908c-f058-4f64-a741-cd289afef08d.md) · *ft*
+- [CBI head Tony Danker sacked after misconduct claims](e93fe5b5-7439-4a76-bf10-d33b9dbe6151.md) · *ft*
+- [Joe Biden vows to use Northern Ireland trip to ‘keep the peace’](504532bd-c653-4334-8c1e-e7123c270367.md) · *ft*
+- [GCHQ gets first woman to lead UK spy agency](e6ca5d30-a7af-4ebd-af10-857450e1f1a9.md) · *technology*
+- [Champion — Terence Blanchard’s story of a notorious boxer premieres at the Met](6c462816-36d8-44f6-acf1-a946ec2a01b7.md) · *ft*
+- [Glencore offers $8.2bn cash sweetener in takeover bid for Teck](7ddf00b9-7d46-4c92-b354-486ac01f51d6.md) · *ft*
+- [China’s Ding starts badly in world championship match](36741018-0b90-4324-baa7-44e79e78ceb2.md) · *ft*
+- [China leads rise in export restrictions on critical minerals, OECD says](198b6824-21d6-4633-9a97-00164d23c13f.md) · *markets*
+- [Your weekly guide to the global economic policy debate](c664ecf9-e4bf-486b-b18a-03362fa8c9f5.md) · *ft*
+- [Top IMF official warns of ‘acute’ risks in global financial system](0e03c7aa-a6ac-4f50-83df-5f44d09040f1.md) · *ft*
+- [Forget greenwashing, it’s all about green-botching now](7d8f67b8-d5fc-4e5c-ae44-dcb0b8bf0561.md) · *ft*
+- [Abortion pill: judicial activism poses threat to US pharma industry](5c6d2f16-1b40-4e5d-a047-5d42b1b3ba8e.md) · *lex*
+- [NHS leaders urge junior doctors and ministers to settle pay strike](bf0d24b1-ace3-44b5-8367-d255c1fe21ea.md) · *ft*
+- [KKR takes 29% stake in public relations group FGS Global](a7c93bcb-6ced-4369-a39d-893666a00ef2.md) · *markets*
+- [Japan, Germany and the challenge of excess savings](4caca374-9907-43f4-9ea0-edaaee932776.md) · *martin-wolf*
+- [Rebuild the CBI, do not bury it](a30f2909-f5fd-4620-82ef-247cf3c77d36.md) · *ft*
+- [Megan Greene to join Bank of England rate-setting committee](5c32e52e-adc8-4add-bf79-6ffca66ee6c1.md) · *ft*
+- [Top Fed officials debate need for further rate rise amid bank stress](c6eae0a1-8ead-461c-a52b-dd785ece567d.md) · *ft*
+- [Mixed reception for new CBI head as lobby group battles misconduct claims](0df09bb9-b09c-419a-ba5e-f483d4c64e6e.md) · *ft*
+- [Scottish National party auditors quit six months ago, new leader reveals](47e969e8-ce3e-4854-ad35-0310de769798.md) · *ft*
+- [FirstFT: EY US to begin cost-cutting](6e1bc94f-5f6a-47ac-9e7a-84c3dff9382e.md) · *martin-wolf*
+- [What’s stopping women from reaching the top?](a5294aa0-29d8-4480-8162-e8853f9cbddc.md) · *ft*
+- [Correction: gender pay gap](68d7d06d-0484-43f9-9118-77cfc1b00cc6.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](4f2bc3be-0661-4cbe-8534-074b9fc1e650.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](4fb6c38e-6a40-4a4e-b686-e827dc0c4dc7.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](588da195-43b3-4060-bbba-ced0d8ad890f.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](61771667-0845-4283-9aaf-ac54d2195949.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](766f5ba7-a38f-4f4d-bf22-b134bad1294c.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](90e4ca26-2227-4776-8a14-07aa8016c62b.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](92fbf4c7-be6a-4fb3-8dbf-4acfa7f6b071.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](a16fd800-fd93-4d88-a7d9-a42ad35167eb.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](a4c9f94c-2e5a-4cf4-af74-3c18558ec5c9.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](dba9baf4-e95d-46af-959c-5aa48b9ab88e.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](e7621bbf-82c4-4735-8110-efbf8a8ca07b.md) · *ft*
+- [IMF report puts UK's economic growth at bottom of G20](44141f92-00e1-447d-9942-d5303bad3d06.md) · *ft*
+- [Letter: Hugo’s three principles of poetry apply to politics too](9f431cd6-fa59-450c-a2a8-00aa7e14ca7e.md) · *ft*
+- [FT Crossword: Number 17,385](f83f8b6b-3dcb-4a3e-b1db-4b4b3eae5a55.md) · *ft*

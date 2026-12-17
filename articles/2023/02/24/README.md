@@ -1,6 +1,6 @@
 # 2023-02-24
 
-198 articles · [February 2023](../README.md)
+200 articles · [February 2023](../README.md)
 
 - [Letter: Let’s recognise business isn’t always the enemy](7119a0e3-dea9-4ac1-81de-e5960645a6e3.md) · *ft*
 - [Letter: All the news that’s fit to be digitally generated](b2b914d8-b68e-41f2-a12d-fe31a3c0e373.md) · *ft*
@@ -80,6 +80,7 @@
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](f0a2873c-0e4c-4120-99f2-13c592bbab7e.md) · *ft*
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](f1a8bf45-44a9-4f9e-b626-9d5b790a1f70.md) · *ft*
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](f6092446-5921-4adb-872b-b7513a721a27.md) · *ft*
+- [Ukraine war one year on: Updates from the first anniversary of the conflict](fa5f9602-ad9c-4a81-945f-954395537ab6.md) · *ft*
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](fca3963c-2857-4e74-bde4-2ff7e9bea0b5.md) · *ft*
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](fd571f14-502b-40c4-949b-7020cba5a60e.md) · *ft*
 - [Ukraine one year on, with filmmaker Nadia Parfan](0da023d0-a941-4fbb-ac6d-bf6e401e6d00.md) · *ft*
@@ -173,6 +174,7 @@
 - [Three contenders vie to succeed Nicola Sturgeon as Scotland’s first minister](64838a43-ca26-4af1-b423-107124848a22.md) · *ft*
 - [Directors’ Deals: Peltz cuts Unilever stake](9d5531b2-2c58-4f88-8e37-7a9ab39d0dfe.md) · *ft*
 - [Investors’ Chronicle: Antofagasta, Hays, Smith & Nephew](b08d9c5d-3677-4e7e-a4ff-2839cc3da162.md) · *ft*
+- [One year on: Ukraine and the world economy](69a35338-d82f-488a-a099-17e13450bace.md) · *ft*
 - [Beyond Meat: fake steak maker benefits from cost controls and trimmed ambitions](17f173e2-278f-4139-8b27-7f5146b4af72.md) · *lex*
 - [Mobile gallery brings art to England’s culturally starved communities](01c83f00-b805-42cd-a2b8-f4f45f6d5eae.md) · *ft*
 - [NHS strike action escalates as junior doctors set March strike dates](6a805463-48da-44fd-85cf-4d41b3c9e1eb.md) · *ft*

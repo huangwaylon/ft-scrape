@@ -1,6 +1,6 @@
 # 2023-02-20
 
-140 articles · [February 2023](../README.md)
+144 articles · [February 2023](../README.md)
 
 - [FT Crossword: Number 17,337](f779ffaa-52b1-4e14-802a-dce952c1a28c.md) · *ft*
 - [BrewDog to expand in China after Budweiser tie-up](00805f38-e020-40fd-b252-18bf79f55654.md) · *ft*
@@ -56,6 +56,7 @@
 - [Six emerging messages around COP28](ccf81550-97cf-4585-bb38-0e52697e40ee.md) · *markets* (gillian-tett)
 - [Woodford fund supervisor in advanced talks with UK regulator](07b54e99-c1e2-4acf-97b0-7304ef105575.md) · *markets*
 - [There is no quick path to peace in Ukraine](3ff52359-fab7-430f-9e61-b62436fe653f.md) · *ft*
+- [Scotland leadership candidate Kate Forbes calls for ‘reset’ of SNP referendum strategy](4d8fadf1-c04d-4648-991a-782e6c63451d.md) · *ft*
 - [English National Opera bounces back with a gripping Rhinegold](d7fa1849-8583-43ca-a3f7-e93ec9163c72.md) · *ft*
 - [EV charger plan sparks new US-EU green subsidy row](52ab3e20-4c46-4db4-9d17-391504d61aad.md) · *ft*
 - [Burkina Faso announces French military task force has left the country](c899cd24-696e-4df7-9b97-ee0d38c2426f.md) · *ft*
@@ -66,6 +67,7 @@
 - [Temu/Pinduoduo: shopping like a billionaire comes with strings attached](4bf7b669-b241-4f1f-967c-a2106913cc53.md) · *lex* (technology)
 - [Netherlands warns of Russian attempts to sabotage its energy infrastructure](ec436b8f-d00f-4525-b6e0-174cc9abaea4.md) · *markets*
 - [The next World Bank president has a huge task on their hands](db119cf3-4673-4748-ae0b-8921dc4daef5.md) · *ft*
+- [Israeli MPs vote through judicial reforms despite protests](ffd856f8-b986-4b42-9d4c-0b79f32486c6.md) · *ft*
 - [How banks may catch signs of dementia before the doctors do](3270ab0d-4675-4f7e-b4de-81dea0409bfc.md) · *ft*
 - [Jeffrey Epstein’s long shadow falls on JPMorgan and Barclays once more](e9120ad2-ac95-419b-9945-96c442ad7c66.md) · *ft*
 - [The stock market’s $150bn trade in energy-to-waste](d4baa456-2ff4-478b-9720-4b4a16891e2f.md) · *alphaville* (markets, equities)
@@ -110,6 +112,7 @@
 - [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](3895dc6b-fc11-4747-aaf1-0ac8b560f4a9.md) · *ft*
 - [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](3d2e241f-e28f-4908-8896-06a819e8d9f9.md) · *ft*
 - [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](477bdafe-7dfe-4164-9254-236d3e4ad3d3.md) · *ft*
+- [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](50c0ac5e-e4d6-48a0-b4b0-311e9c67e5e1.md) · *ft*
 - [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](52627ef6-23bd-4a2f-bdbf-6aea26154049.md) · *ft*
 - [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](558c92d3-5130-4433-a20b-7a25f22f79ed.md) · *ft*
 - [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](58846f5c-ad08-4a22-8eb0-921ff5d8a256.md) · *ft*
@@ -141,4 +144,5 @@
 - [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](e0a6a074-de0e-4eff-998f-e044bf1827fe.md) · *ft*
 - [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](e0e9f032-f477-4f75-8c40-417c8436de61.md) · *ft*
 - [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](f58d9e67-8ff2-4bd0-aa31-5fff79a1cfd8.md) · *ft*
+- [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](f80e86f6-6ee5-4ecf-8b21-ac1f0ca3be92.md) · *ft*
 - [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](fa4be0e8-3924-4776-8dfb-129a683b75a0.md) · *ft*

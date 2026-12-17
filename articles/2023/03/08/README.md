@@ -1,6 +1,6 @@
 # 2023-03-08
 
-156 articles · [March 2023](../README.md)
+168 articles · [March 2023](../README.md)
 
 - [FT Crossword: Number 17,352](fc39a6d0-5f66-47a4-aeb5-0acb47f7c15e.md) · *ft*
 - [Letter: Modi is right to be wary of China as a trade partner](e623ab12-124a-46b0-a2a3-61175cd41711.md) · *ft*
@@ -13,6 +13,7 @@
 - [Vedanta chief Agarwal makes ‘zero debt’ pledge after investor sell-off](a7aa1149-c9dc-4255-ad1a-5865ce130963.md) · *ft*
 - [Would sneakers and T-shirts lure workers back to the office?](99ef2bfe-5f83-4ab6-a8a5-4c7ddca260ca.md) · *ft*
 - [Rupert Murdoch predicted ‘riots like never before’ if 2020 US election was overturned](d7c429df-8aff-46cb-b65b-d5341373159a.md) · *ft*
+- [Letter: And finally, a piece of Beach Boys etymology](32c46ecb-7bc9-4b32-8dd4-c087fc0c0cbb.md) · *ft*
 - [Letter: Prigozhin gas bill story misreads laundering laws](4095d1f1-71e2-4e70-b38d-b3800b4afd28.md) · *ft*
 - [Letter: Electric car revolution is great news for engineers and designers](f5a613ef-6b4a-4a3a-b0a9-a568d0b45b47.md) · *ft*
 - [Ginni Rometty: leadership, legacy and a new mission](beae436b-ce83-43ab-9254-70f9f3b6b1b3.md) · *technology*
@@ -59,6 +60,7 @@
 - [EU haggles over more ammunition for Ukraine — and itself](cac1f49b-1f24-4d80-a6b0-1bec84d2647e.md) · *ft*
 - [Jay Powell makes an important change](0208c817-a840-46f7-846b-ef835c41c7ee.md) · *unhedged* (markets, equities, technology)
 - [FTAV’s further reading](cc32c1a8-f8e7-42ca-8492-4f82bd2d21a7.md) · *alphaville*
+- [Heathrow forced to cut landing fees after airline lobbying](44432f0b-de36-433d-a495-3c09314dc6d7.md) · *ft*
 - [PwC fined by UK watchdog for failings in Babcock audits](8a6a5d4f-dd5f-487e-9e22-6d7f8d62f9a4.md) · *markets*
 - [Adidas to pay ex-chief €15.9mn as it slashes dividend after Kanye West saga](e0fb8912-e80b-4dcc-8989-7d2c1d5fd701.md) · *ft*
 - [Admiral profits hit by claims inflation](2dadf115-36cd-4610-b525-58da8dcccba1.md) · *ft*
@@ -91,6 +93,7 @@
 - [TikTok introduces European data measures amid security concerns](5a5657ed-9638-4a75-9092-6508083f82ae.md) · *technology*
 - [US defence secretary cuts short trip to Israel ahead of mass protests](601801fe-c25b-4060-803d-dc8536dba9e3.md) · *ft*
 - [The time to negotiate rules for AI in nuclear weapons is now](7deb2790-de23-4318-b040-e24907bd9344.md) · *technology*
+- [Wagamama owner to close 35 sites as pressure by activist investors grows](22feee83-755e-4722-b1ea-885a7bb96ae7.md) · *ft*
 - [Five stars for Bavarian State Opera’s stunning War and Peace](2a02a1a5-baee-4282-bbed-c605879d9aaf.md) · *ft*
 - [Lloyd’s of London chief wants traders in building to ‘get Monday back’](058b823a-21ea-4a32-aff1-c4f81ba07de8.md) · *ft*
 - [The Cornish village getting its heat from beneath the street](daa580f1-eed9-456e-8843-e55f8e34385a.md) · *ft*
@@ -117,6 +120,7 @@
 - [University research ‘spinouts’ to be reviewed by UK government](ddbda3b5-efd9-4ed7-82ec-1f7e1e7b1777.md) · *technology*
 - [Britain plans looser foreign worker rules to plug labour gap](964bd36f-1069-4c34-8059-e6973414ad9a.md) · *ft*
 - [Netherlands to restrict chip exports after US pressure over China threat](e911774c-a048-4ed1-9f90-e4bb684a3156.md) · *technology*
+- [FirstFT: JPMorgan sues Jes Staley](a17043a3-7417-44bd-b235-90277dc235ef.md) · *ft*
 - [Silvergate to the pearly gates](ac99e3e4-e29a-4620-9cf8-74bc97756d52.md) · *alphaville* (markets)
 - [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](07428f7a-ee56-4d31-9d48-3dfe40e68bb5.md) · *ft*
 - [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](1957d236-5a0e-4592-81e1-da26fbbcb4cc.md) · *ft*
@@ -126,11 +130,15 @@
 - [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](32bfd5dc-1c19-4478-88a7-ace4a0e7b99e.md) · *ft*
 - [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](4b6ebcd8-98ff-4130-9efd-d02e8cacb414.md) · *ft*
 - [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](4e529d08-03ad-4b10-a930-5b3fcdd070a5.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](4fa5e81f-877a-4b68-be41-e5c4f7a5f5dd.md) · *ft*
 - [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](51f73efc-975a-448d-ad04-f9a7d3687e42.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](59e3ecc7-f3e0-49c0-aa3f-f88350281e3d.md) · *ft*
 - [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](67fdc5d4-b279-4916-b7f5-512a408d4fc7.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](681e07d0-df85-4040-8352-12fdcb81662a.md) · *ft*
 - [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](6b745326-b249-4596-8271-616c338e4c86.md) · *ft*
 - [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](6ced4b95-ca07-4e3b-98b5-ede2c26b31a3.md) · *ft*
 - [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](71349650-59f4-42f8-9c63-dd6e9f77a92e.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](72a08145-521c-4fee-9f3f-e9ce01c80684.md) · *ft*
 - [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](7b2fa601-5ea1-4b29-821f-5d2e57c361c8.md) · *ft*
 - [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](7db567b6-7763-49ac-bf8f-64485df417ab.md) · *ft*
 - [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](8867cab2-4d03-4862-84ef-892090191a74.md) · *ft*
@@ -139,6 +147,10 @@
 - [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](983c2174-a6e4-4c4d-83a9-f3ba2ce69a98.md) · *ft*
 - [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](9aa18e28-9f60-4280-9c80-ae99927afd9b.md) · *ft*
 - [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](a0689c55-e8f1-4caf-befd-97ee0e209c55.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](a3fba96a-4766-466d-a915-3f1f579b09b0.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](b5580e01-3a1f-4d27-beb4-6d664967d7f7.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](b65a30c2-dc6c-44c8-86a4-93cae0578ab1.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](b765a6ea-27e7-4c16-b29f-99c8c57f0810.md) · *ft*
 - [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](bf4bc392-8fa8-4e4e-a2a4-2adf4655bcf8.md) · *ft*
 - [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](cb0813f6-7ad9-4837-9eb3-2f392bfda842.md) · *ft*
 - [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](ccbce64c-6382-4501-801c-8bfa88c56b69.md) · *ft*

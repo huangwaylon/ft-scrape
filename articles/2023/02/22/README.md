@@ -1,6 +1,6 @@
 # 2023-02-22
 
-137 articles · [February 2023](../README.md)
+145 articles · [February 2023](../README.md)
 
 - [Letter: B Corp scores must include supply chain mapping data](8e0f1bb6-f515-4d6c-a2bd-6a9ac2bd339b.md) · *ft*
 - [Letter: Here’s my manifesto for a true democratic capitalism](a4241fa2-b313-439f-bfef-75951982d4e1.md) · *martin-wolf*
@@ -24,6 +24,7 @@
 - [US stocks fluctuate as investors assess rate rise talk in Fed minutes](a03cc685-63be-4c62-8dd6-0c63321d31db.md) · *markets* (equities)
 - [I want to move from HR to another business area. How do I equip myself to move on?](e75bbac3-7987-4765-8544-f7352aa953fd.md) · *ft*
 - [The costs of Russia’s invasion of Ukraine](115e7b11-94af-4aa0-bdf2-690600e8aff8.md) · *ft*
+- [The economics of Russia’s war in Ukraine](4ef6d29a-eecd-45ad-a52a-e54202be5a16.md) · *ft*
 - [Bengaluru’s new Museum of Art and Photography opens with an exhilarating show](c4aa991e-ab29-4770-a673-534f6b8ee2f8.md) · *ft*
 - [Moldova urges EU to impose sanctions on oligarch behind alleged Kremlin plot](fc7f0faa-28b7-4702-9ce0-47c45896d7db.md) · *ft*
 - [Paint the town in spring’s most arresting outfits](c097a370-c592-44f0-917b-8b0fcb331d71.md) · *ft*
@@ -31,16 +32,20 @@
 - [QE has become ‘Hotel California’ for central banks](585d63b8-629a-433a-bb24-0c89f5822676.md) · *ft*
 - [Iran’s supreme leader takes centre stage in response to protest movement](a1eb6d07-f105-4232-b171-e4efbc1d5774.md) · *ft*
 - [Quality time — an Amy Hwang cartoon](04e565fc-3bfa-47a7-bfbc-489e67bd863d.md) · *ft*
+- [Silicon Valley Bank profit squeeze in tech downturn attracts short sellers](0387e331-61b4-4848-9e50-04775b4c3fa7.md) · *technology*
 - [Bigger & Closer: plunge into the hypnotic world of Hockney](ec6a7860-fe7e-4cca-a0cf-3a6622c9e1d1.md) · *ft*
 - [The economics of Russia’s war in Ukraine](75d5c6dd-afa8-449e-9876-81b25196f0c6.md) · *ft*
 - [French tycoon rolls the dice once more at Casino](f49023a9-cc25-4fa8-8174-06a3ed87a4ba.md) · *ft*
 - [Inside Club Med’s vast new ‘ski factory’ in Tignes](426aa60d-5110-4953-ba05-b2eae459fa51.md) · *ft*
+- [Is fine wine exempt from capital gains tax?](46cbaa47-6eee-416d-8d8e-f7f653c86411.md) · *ft*
 - [Nigerian elections: How Peter Obi disrupted a two-horse race](0d8f6bb7-c9f4-4c6c-832f-51dd58d6497d.md) · *ft*
 - [Hybrid working expected to push US office vacancies to record by 2030](ad2bfd65-0dd8-42d5-925b-0a53a6d80cb6.md) · *ft*
+- [White-label provider HANetf wades into model portfolio space](6d34092d-ceca-4c6d-aa05-3b225b16fd68.md) · *markets*
 - [The elite Chinese dealmaker who disappeared](2b7fa962-3fa3-493b-98cf-95c35a2e2a8e.md) · *ft*
 - [China has its eye on overseas listings](cba55a82-1809-4266-af54-9c7d621bd21e.md) · *alphaville* (markets)
 - [Why Meloni went to Kyiv to reassure Zelenskyy (and convince Italians)](8c6ca796-0fce-4561-a89d-c6628efd7ceb.md) · *ft*
 - [Bao Fan: rainmaker’s disappearance bodes badly for whole sector](9e362330-0375-4372-ad68-eddd7dcc3a28.md) · *lex*
+- [Further reading](08983579-1f9a-4539-9785-ede7130347e0.md) · *alphaville*
 - [The other source of US strength](e389d08f-c7b5-416f-81b4-ada82d163d09.md) · *unhedged* (markets)
 - [Plans for UK foreign influence register face review after outcry](5e39ec48-5095-43dc-a976-813e80e2e431.md) · *ft*
 - [The costs of Russia’s invasion of Ukraine](fd6daa3a-88c5-45b7-a0df-e436395a7ca2.md) · *ft*
@@ -49,6 +54,7 @@
 - [Danone expects to continue raising prices this year](35bd053c-0ea5-4f54-8886-35316ba8996b.md) · *ft*
 - [Small banks, big problems](b44033c6-821b-4ee4-8205-7898f84b2e4f.md) · *alphaville*
 - [Personal values of leaders matter especially for an SNP in flux](d23752b0-b04d-4994-8fbd-3ebf1d49204d.md) · *ft*
+- [For many outside the west, Russia is not important enough to hate](01b69c54-d679-4c86-8dc8-1fff649bf424.md) · *ft*
 - [Stellantis chief forecasts car prices to fall this year as discounting returns](1a2af688-9aec-471d-aba8-77874be6e29c.md) · *ft*
 - [Reddit: chatbots may be answer to post-float growth question](e747b514-d104-44c3-9574-53cb4abde6f4.md) · *markets* (lex, technology)
 - [Foolproof — how misinformation works, and how to counter it](b88282de-f4fa-4479-8e82-908be1629c5f.md) · *ft*
@@ -65,6 +71,7 @@
 - [Conservatives and the sorry state of public patronage](ca5ef37f-2104-4c7a-b7d5-04d2a597a8e9.md) · *ft*
 - [Jimmy Carter has been wronged by history](0bf70e43-45a9-47b2-bdc6-5b2b2392796b.md) · *ft*
 - [Tobacco group Philip Morris admits it may never sell its Russian business](656714b0-2e93-467b-92d6-a2d834bc0e2b.md) · *ft*
+- [How the crypto crash brought bad karma to a New York yoga studio](00907f84-5dde-432a-8437-0457757ca896.md) · *markets*
 - [Energy-intensive UK companies set to receive state support](5f3c9212-d5b7-4cdb-9056-f9027f3518d1.md) · *ft*
 - [South Africa expands public borrowing to relieve Eskom debt](68c3c6d6-001f-4788-ad53-aceafb27bf20.md) · *ft*
 - [Russia and China vow to strengthen ties despite international ‘pressure’](d1ebe09f-ca3a-45a0-942d-878ba4c9e774.md) · *ft*
@@ -74,6 +81,7 @@
 - [Kate Forbes suffers fresh blow to bid to become Scotland’s first minister](5a8167a8-1b3f-49c6-8899-bfb897b27d48.md) · *ft*
 - [UK minister booed by farmers as fruit and vegetable shortages widen](c7d104a0-1d44-4a42-9080-06ac0d9b69ba.md) · *ft*
 - [Royal Opera’s new Rusalka is all about the music — review](e22f57d3-3038-495d-8b3c-ef9eb895c6a7.md) · *ft*
+- [Stellantis: two years post-merger, carmaker remains a space oddity](043ac2c3-55ee-4433-b14e-a0e8456838ba.md) · *lex*
 - [Google claims breakthrough in quantum computer error correction](9e04ff7d-f56a-4d5f-a4fa-849336abf659.md) · *technology*
 - [It’s time for a serious tax on guns in America](2dc031f2-eee3-436d-bf64-f241d0b7fef9.md) · *gillian-tett*
 - [Palestinians say 10 dead and 100 injured after Israeli raid in West Bank](f9d64b6f-d33c-43cd-af29-663196d070ca.md) · *ft*

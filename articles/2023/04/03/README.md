@@ -1,31 +1,106 @@
 # 2023-04-03
 
-27 articles · [April 2023](../README.md)
+102 articles · [April 2023](../README.md)
 
+- [Politics class: Scotland’s incoming first minister has a daunting in-tray](283230ca-9f02-444a-80e9-ea879af4b2ad.md) · *ft*
+- [O’Neill calls for US investment ahead of Biden trip to Northern Ireland](db2f550d-f005-40dd-811e-297328160085.md) · *ft*
+- [This may not seem the ideal moment to call for more banking freedoms, but then again. . .](006b8281-70f0-45d3-af3d-adee979cf3c5.md) · *markets*
+- [The financial turmoil is not over](8951f7fe-43af-49d9-8641-a0d79bbd5bda.md) · *markets*
+- [Spain’s deputy PM seeks to unify leftwingers with run for prime minister](0501ea9c-6154-4f04-8d90-ce946293bd68.md) · *ft*
 - [China’s ports dominance undermines western aims to loosen trade ties](a7c2b2f6-e106-436d-a599-cfcc69d18b05.md) · *ft*
+- [The Peugeot 205 GTI – a classic in the making](fabe1789-060d-42d5-b46c-d852c5edce33.md) · *ft*
+- [Thriller round-up — from the Gulag to Glasgow grit](9d50f9df-8570-472f-894e-51ee3651089e.md) · *ft*
+- [Investors join opposition to SEC stock market reforms](0331ce82-0411-408e-a81b-a1963ccc44a6.md) · *markets* (equities)
+- [Owners of Frankfurt’s Trianon skyscraper seek to restructure debt](154aa4ed-42d1-4bfe-8553-808f6e0c4243.md) · *ft*
 - [Black comedy Beef brings LA road rage to Netflix — review](1e40c7b8-7c1c-46e8-a443-3f251525cf8e.md) · *ft*
+- [ESG regulatory scrutiny expected to slow ETF development](7799c7df-be1b-46c1-b660-c2e999a0df89.md) · *markets*
 - [US regional banks reduced cash buffers ahead of run on deposits](89994a64-42af-4549-b915-faa417009f9f.md) · *ft*
+- [How Nike changed business — and transformed workwear](71bc2f8a-8818-4b3d-9a5d-d5b052e6a4ca.md) · *ft*
+- [Rajiv Jain, the investor betting Adani will bounce back from crisis](7ae6f76f-b24c-45aa-ba4b-5d2138cfe711.md) · *ft*
+- [Russia confiscates passports of senior officials to stop defections](c41be6b0-f625-46f2-91e4-d03eb4b6372b.md) · *ft*
 - [Shadow banks could yet cause trouble](c6406773-087e-4fde-81af-28d41dcfe660.md) · *markets*
 - [The cases against Trump](debd3a09-8aaf-46fc-b7d9-e28c80d4cb4f.md) · *ft*
 - [Crude indicators for dollar’s dominance](de2a1d15-97f2-4daa-920a-770047d606c3.md) · *alphaville* (markets)
 - [Asset Management: Rajiv Jain’s wager on Adani](e56a7842-f91e-4181-bc96-96c4e855bc90.md) · *markets*
+- [There is no US deposit flight](66d6a319-3418-4827-9aa7-c1f66a70a9b2.md) · *unhedged*
+- [Blackstone swoops on listed UK commercial property company](4608cab7-4453-4e6b-bb27-225e635c358f.md) · *markets*
+- [Power dining: five tables where deals are sealed in Copenhagen](6f1ed16f-f87d-460f-bf5a-556d04ab6ed7.md) · *ft*
+- [EY banned by German audit watchdog over Wirecard work](3d4f3c1d-ec75-4b5a-bdc7-1b0f731bdf04.md) · *ft*
+- [Russia detains woman suspected of killing pro-war blogger in café explosion](031817e2-e3a9-4bb1-8c95-505b76087f13.md) · *ft*
+- [World Bank head David Malpass’s big appeal](c2acae29-d5f6-43ed-8901-d21fe797a347.md) · *markets* (gillian-tett)
 - [Juan de Pareja, Met Museum review — from Velázquez’s slave to painter of sumptuous scenes](caaef27c-87d8-4d50-b693-73cf48864708.md) · *ft*
 - [The breaking and making of Ukraine](4a598475-2d34-4646-973d-ed4797179390.md) · *ft*
+- [CITIC/Nanjing I&S: Beijing forges tighter bonds to steel supply chain](f63c2e11-002b-4f42-9468-96d83890846f.md) · *markets* (lex)
+- [Coal fires up Glencore’s £95bn tilt at Teck](ecebf9e7-a696-4d5f-bed3-a6a844c1355d.md) · *alphaville*
+- [What Americans want](e5fcc88a-8f00-4210-aa53-1607b57ae3b3.md) · *ft*
+- [Canada’s Teck Resources rejects hostile approach by Glencore](1d2543b6-43bd-4a48-9270-307d4004181e.md) · *markets*
+- [Prominent Algerian journalist sentenced to 5 years in prison](ebd59bd2-c2d1-4cb6-b1cc-8b8120f863d6.md) · *ft*
+- [Donald Trump lands in New York to face criminal charges](024b70d5-c885-4d86-b597-59707b17f643.md) · *ft*
 - [European Central Bank calls for clampdown on commercial property funds](dc0216b3-3812-439a-ae8b-aeef5c1b8f55.md) · *markets*
 - [Oil price: new unimproved Opec+ helps US shale drillers](2aa7d77c-d1ff-41d5-9a7a-04b6e2bc552e.md) · *markets* (lex)
+- [Donald Trump’s indictment is a reminder of a sorry history](b60679b6-bc5d-4313-a57a-b3f16caf75ca.md) · *ft*
+- [Ferry operators explore capping coach numbers at Dover after travel chaos](d7e448aa-e516-4277-9b2a-372f54c24866.md) · *ft*
+- [Universities express doubt over tool to detect AI-powered plagiarism](d872d65d-dfd0-40b3-8db9-a17fea20c60c.md) · *technology*
+- [High inflation boosts public finances, IMF says](07a1b2ce-fab5-4362-9e1d-d60d0a16d1d4.md) · *markets*
 - [New York Philharmonic delivers fun and excitement at David Geffen Hall — review](e698786a-e62a-4092-84cf-3ab036cbd89a.md) · *ft*
+- [The hunting trophy ban should make us think a bit more about our dining habits](9858497d-5891-4fd9-9774-c93dba424b84.md) · *ft*
+- [CBI faces fresh claims of sexual misconduct](e58eef41-94c0-47db-9e6f-ba9f1a476b57.md) · *ft*
+- [America faces a giant TikTok challenge](f01e77a8-6814-4dad-bf2b-b7aebd22379b.md) · *ft-view* (technology)
+- [US antitrust regulator orders Illumina to unwind $8bn Grail deal](3848cf02-8d00-4286-ab96-f3d72bde3c8e.md) · *technology*
+- [NatWest: UK still struggling to cheque out](617baf1e-9327-43d5-bc67-70df5c0f1b0b.md) · *lex*
+- [HSBC forced to defend SVB UK deal to fractious Hong Kong shareholders](d9328ce2-5290-448c-b071-10b7470bcc96.md) · *ft*
 - [Israel political crisis could cut 2.8% a year from GDP, central bank warns](9c438696-2cf5-426c-b1da-f797cfc5019a.md) · *ft*
+- [Taiwan defends Tsai meeting with US House Speaker Kevin McCarthy](5666c194-e1f4-4e37-bd4a-969ed5e7f5fe.md) · *ft*
 - [Evergrande wins creditor support for debt restructuring plan](75e01802-8b64-42bc-b7a8-56b5eda54f62.md) · *ft*
 - [Eskom given financial statements exemption over credit rating fears](2581ade9-d560-48f8-9952-b0f137ff67f7.md) · *ft*
+- [UFC/WWE: fighters are roped in but valuation is unconstrained](659429f2-e998-4d96-919a-6192958833cf.md) · *lex*
 - [UK watchdog orders publication of ‘synthetic’ dollar Libor rate](c773cf0e-60cd-4dc6-a7e1-75567c286db1.md) · *markets*
 - [Glencore/Teck: mining giant needs to go higher to win family backing](c2154918-72c0-42b4-b8d1-bdb0d39a1237.md) · *lex*
+- [Ministers accused of ‘creating blind spots’ in tackling child sex abuse cases](19312e21-df9a-45cd-80d7-b2c027b6f27b.md) · *ft*
+- [Revlon to leave bankruptcy without longtime owner Ron Perelman](2b54fb24-d6ba-4114-94ec-db40e485a037.md) · *ft*
+- [Bob Iger calls Ron DeSantis ‘anti-business’ in fight over Disney district](ef6788db-4063-4eca-8a95-724bf7ef5b5c.md) · *ft*
+- [Blackstone fund hit by $4.5bn of withdrawal requests despite property pitch](896cf17a-1f86-4ce7-9482-3414177e348d.md) · *ft*
 - [Nigel Lawson, chancellor and journalist, 1932-2023](b4f4cd59-97b1-4bca-8ea4-b11f0256db65.md) · *ft*
+- [One in six people worldwide experiences infertility, says WHO](f0795f48-24ea-4ab6-b29c-9bc0225f9038.md) · *ft*
+- [JPMorgan executives joked about Jeffrey Epstein’s behaviour, US Virgin Islands alleges](ea1a1fd0-b4e8-4564-854d-038dfd4a13e1.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](092e03c0-ea69-4dec-b07d-619901a25e59.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](0aea7ecb-c387-4c98-a608-6aac7c44f80e.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](0b556536-c8cb-405f-97e3-df02f0e31980.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](0ea993bd-0c7a-4b0d-b9f6-b8ce37cf52ed.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](1063c4ca-ffd3-4a15-946c-c653ef899dd9.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](1cecb5d5-fc19-4814-99bb-56293aad7654.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](225fbd49-a642-485c-9975-3f8e419c8a1f.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](2277707c-188f-4017-849c-03de35acd0e3.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](23f49ece-37a5-4133-89b5-88960ffffde8.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](23fe0bc7-b806-466a-aeee-fbe2288bc006.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](2620cc72-7470-4196-86d6-414d553604b1.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](2ec7170e-45b6-4e83-8765-670dad3cfc3e.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](34510013-7fb1-493f-88a0-2cc38dc44ead.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](4bf0b4ac-48e2-4f11-af62-b6429767ddc4.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](5a3f6ab9-f71f-4db3-a004-9d4a8eb7533d.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](5e32c999-c29b-40ca-88c6-fa0ffeb2a49e.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](602dcb6b-f960-4965-9438-7c5d9d563cb5.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](6732d8bd-f9ba-4d18-ae5e-f43826fb6c3d.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](80cb0873-1222-4201-8ef4-ae55e25eef60.md) · *ft*
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](83005e9a-305b-4fcd-b45a-636f5b37e82e.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](88506814-0772-4b2a-8bd3-4a068d15c3be.md) · *ft*
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](9496876f-a3f8-4098-a0ef-06ad81216b21.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](a9ae52af-5555-48ee-a46b-0c5b58dc16fb.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](ba47ee47-4bcd-4268-b4a5-5f32bcde44d7.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](bca7490e-28ee-4311-a789-745075fa40e8.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](c6be88c6-c60d-49d1-af94-d3f34f4e57a7.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](ce270468-0dff-422f-9cab-4d9c5653c587.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](d43afb5a-89b8-40c6-800e-e47e1ca85485.md) · *ft*
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](d6feabd6-f16c-4e69-9f39-b06adf5fd3db.md) · *ft*
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](d721c7b8-cc95-49e2-8d12-014002c04289.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](d9435013-c1d1-48f8-9407-16362d6a5dc8.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](e47bb5a9-9ad5-4a24-814b-66cedc7879c4.md) · *ft*
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](f3529a22-31b9-401e-8218-7d9fd8cb37f3.md) · *ft*
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](f3ef2997-539e-4deb-806e-818387b28543.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](f889e4bb-f6dd-4231-ad04-46068975fcd2.md) · *ft*
+- [FT Crossword: Number 17,377](f6b4baee-861d-400b-abbe-5cba1e1f2a73.md) · *ft*
 - [Letter: Political economy — not so much a recipe as a menu](226791ab-129d-41e5-8d10-7d4e188cb396.md) · *ft*
+- [Letter: A legal blasphemy, or the way to end Ukraine war?](b69b4fcb-bfa9-4105-9ad0-85771f7679b8.md) · *ft*
 - [Letter: The Transpennine railway — a non-running joke](441a954b-ebe0-470a-ab6e-c0686f979bd0.md) · *ft*
+- [UK government ‘failing citizens’ in handling of state hostage taking, says inquiry](e24d6f4a-fa17-42af-b1d0-07f88fd0526f.md) · *ft*
 - [UK’s cyber spy agency offers rare insights into its activities](7a97b49c-a91c-47f7-9a8d-eb05a61aeb57.md) · *technology*

@@ -1,6 +1,6 @@
 # 2023-03-14
 
-128 articles · [March 2023](../README.md)
+140 articles · [March 2023](../README.md)
 
 - [FT Crossword: Number 17,357](8d3534bd-246d-479d-bd73-4ccb3654a9f9.md) · *ft*
 - [The best Indian restaurants in Hong Kong](b60a650f-e31d-4573-8c6c-9fccc06a45f1.md) · *ft*
@@ -81,6 +81,8 @@
 - [Buyout titans weigh purchases from Silicon Valley Bank loan book](43f8e0ca-f0fb-4ecb-b568-a242398643bc.md) · *markets*
 - [Nina Simone’s life story vividly told in Ballet Black’s Nina: By Whatever Means — review](a85429cd-ef9d-4b1c-85c2-776772e678fa.md) · *ft*
 - [Banks are designed to fail — and they do](09bfbb8d-22f5-4c70-9d85-2df7ed5c516e.md) · *martin-wolf*
+- [Celadon becomes first UK medical cannabis group to win right to sell in Britain](e0954eb4-af0a-45ed-8d43-267de7da7337.md) · *ft*
+- [What not to miss at the FTW Oxford Literary Festival](f4ce9e21-b46a-455f-afcd-dc5dfceb7ccc.md) · *martin-wolf*
 - [US justice department probes Silicon Valley Bank’s collapse](298b558d-b599-4eb6-9c85-3c6b124f47ef.md) · *ft*
 - [US regional banks: lax regulation brings heartache to the heartlands](f9ffeb7c-30fe-4915-9847-f85d92f511fe.md) · *lex*
 - [Charles Schwab feels heat after SVB collapse](9623dde7-281b-4df7-9227-76c6d95a8685.md) · *markets*
@@ -93,6 +95,7 @@
 - [England’s regional mayors face greater oversight in exchange for more powers](d22f8bc2-57d1-4a44-ac53-f00235a6f975.md) · *ft*
 - [MPs demand details of Treasury ban on Michael Gove’s Whitehall department spending](8d461a9f-13a7-4db4-88a8-16f0363423da.md) · *ft*
 - [ChatGPT maker OpenAI unveils new model GPT-4](8bed5cd7-9d1e-4653-8673-f28bb8176385.md) · *technology*
+- [Jeremy Hunt to expand free spaces in England’s nurseries](e351ccfd-641f-4203-b778-19d656b8543b.md) · *ft*
 - [Argentina’s inflation rate tops 100% for the first time in three decades](acca94f3-6bad-4832-94fc-563865d4e241.md) · *ft*
 - [KPMG stands by audits of Silicon Valley Bank and Signature Bank](1f21169f-da29-4e74-af79-0f9230eb873e.md) · *gillian-tett*
 - [FirstFT: Fed prepares to tighten rules for midsized banks after SVB collapse](75582c30-acce-4747-8102-04b99d9be983.md) · *martin-wolf*
@@ -101,15 +104,21 @@
 - [You’re fired: is there a better way to make lay-offs?](12220c1e-a3f4-4c5d-a71c-eb8bf5564718.md) · *ft*
 - [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](0803ca9a-45ae-403e-8cdc-19a77ba0688c.md) · *ft*
 - [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](1c04640a-5ba5-47fd-949f-bb91aa9bcf8d.md) · *ft*
+- [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](1c0bb2a4-5f22-45b1-945a-a1999277f0d9.md) · *ft*
+- [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](21514133-c8a0-446f-9b7a-a067db9340ed.md) · *ft*
 - [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](24a72fd8-af2a-4e47-9493-fdbc4a7fe201.md) · *ft*
 - [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](29694229-d35b-44d9-983b-b298df65f480.md) · *ft*
 - [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](2fb5a8d0-4d50-4f5e-bb22-228a9b4aa420.md) · *ft*
 - [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](462037fc-7610-47fd-9f9d-d396bb87c452.md) · *ft*
 - [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](4f393e16-9487-443b-a0e8-43113b8ced74.md) · *ft*
+- [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](4ff5e8c2-2d78-4a34-a064-32319b4a9014.md) · *ft*
+- [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](551371fa-df63-4580-ac34-d132b90ea3cc.md) · *ft*
 - [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](572ac87c-78ad-4c85-b4f8-930c7d47cf2e.md) · *ft*
+- [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](57c3bfcf-2833-4761-a1da-6c5f76d41c9d.md) · *ft*
 - [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](65e6ade1-0e03-465d-9b1a-992efa77cd49.md) · *ft*
 - [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](6a44985d-2a8d-4b24-843a-ef88ee2b6a65.md) · *ft*
 - [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](6c276d8c-eafd-4079-9d37-48a1910a36a2.md) · *ft*
+- [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](6f20a2df-1ecb-4f20-add2-a53550db7775.md) · *ft*
 - [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](6fa2ec30-87b0-425c-9e6f-2f7c2b9769e7.md) · *ft*
 - [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](704746c4-6c92-46e2-8c3e-d5dba8b6b5fd.md) · *ft*
 - [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](7370306d-eebf-4c88-9a09-dc25cfd7b8cb.md) · *ft*
@@ -127,6 +136,9 @@
 - [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](b851241b-501f-454a-811e-32b212ee41ce.md) · *ft*
 - [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](b97d006d-0d3d-4702-ba95-a53fc206c325.md) · *ft*
 - [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](bfdfffb4-3c7d-4ae4-b72d-879c02570806.md) · *ft*
+- [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](c0883ca9-7c41-4578-9026-b480f7fa0c97.md) · *ft*
+- [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](cb091eaa-8f6b-4038-b30e-c35e75209914.md) · *ft*
+- [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](d9e496a0-6bc3-4100-8dc3-965ae6030230.md) · *ft*
 - [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](e120c5e2-030f-4d48-830b-a42679f11218.md) · *ft*
 - [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](ea1fe6df-eb68-4bed-8a58-c5fe567ee235.md) · *ft*
 - [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](f6e81c2f-16f4-407d-b989-03b349c988ff.md) · *ft*

@@ -1,9 +1,10 @@
 # 2023-03-06
 
-129 articles · [March 2023](../README.md)
+135 articles · [March 2023](../README.md)
 
 - [FT Crossword: Number 17,350](17d29334-8e82-4752-8bb2-9149513f269b.md) · *ft*
 - [UK businesses urge energy watchdog to act on suppliers’ bad behaviour](3b87d360-7bc5-4462-98e9-8ccd157b73d6.md) · *ft*
+- [Huawei fights for role as Malaysia reviews 5G tender](fb50c363-4a6d-4e32-a144-1fea48c34226.md) · *technology*
 - [Australia regulator explores rule change over pensions fraud risk](1a0db73e-f809-4f08-9dda-85317e69ff1e.md) · *technology*
 - [Melbourne’s top restaurants for power dining](4b62278c-89d5-4d99-a5ff-741847034ab9.md) · *ft*
 - [Hong Kong political elite pressed to give up western passports](be0ac1d9-4cd4-4d0e-ad9e-04e5a19b5a88.md) · *ft*
@@ -58,6 +59,7 @@
 - [Boeing and Airbus join forces in bid for £1bn UK helicopter contract](1dce2785-86e5-45e4-bebf-efec568f1d13.md) · *ft*
 - [New York to investors: drop dead](569d6b91-9d23-41df-a125-532409370986.md) · *alphaville* (markets)
 - [Can Balenciaga change the narrative?](225ceee1-565c-4431-8ddc-9a06650ef43a.md) · *ft*
+- [Starbucks to open 100 outlets in UK after abandoning sell-off plan](cbf1e60d-5d30-43bd-8482-eee31033a936.md) · *ft*
 - [How to think about Biden’s first two years](3eb247a4-2ca1-4a67-80d2-e473307ee211.md) · *ft*
 - [Greek prime minister under mounting pressure over handling of train crash](790af6e9-036b-48ef-9638-ceeb0ad02965.md) · *ft*
 - [Bakhmut retreat would be no ‘setback’ for Ukraine, says US](b972701d-4165-48bc-8d7f-e737a3831ac0.md) · *ft*
@@ -78,6 +80,7 @@
 - [DUP panel to review Northern Ireland Brexit deal by end of March](25d4f9f0-dd10-4354-85e9-7efbcb3d5705.md) · *ft*
 - [Tesla cuts prices of some electric vehicles for a second time](7802b9fe-40c7-4365-84a2-7b62e12a0102.md) · *ft*
 - [Activist investor threatens to push for removal of The Restaurant Group boss](3472725b-098f-411a-976f-a559222d381f.md) · *ft*
+- [Telecom Italia: shareholders deserve a competitive auction](764b82a9-be74-4bb3-8ef8-ce810a858725.md) · *lex*
 - [SAP/Qualtrics: valuation is a victim of market history in the making](a50f7927-4d70-48d2-9637-86c60e427782.md) · *markets* (lex, technology)
 - [It is time for a UK-wide growth strategy](c237d9fa-ffa2-47d2-b6ea-c627bf80ddfd.md) · *ft-view*
 - [Rishi Sunak to reveal plan to remove migrants arriving in small boats](41e25fcc-256e-4a6a-a813-91037f581174.md) · *ft*
@@ -93,11 +96,13 @@
 - [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](0022fc78-fa8d-412a-b0b3-7abb153c65e7.md) · *ft*
 - [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](0727c9c8-637f-4c26-85fe-06cc36a011e4.md) · *ft*
 - [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](0f49b9f4-9751-4d6f-8816-a44cab4c8e48.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](141a6d1e-f12f-408b-8029-0818ad86e92b.md) · *ft*
 - [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](182b7406-1b72-4ab0-abc4-98b9edb6318b.md) · *ft*
 - [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](1aa1cddd-8468-433f-97e3-2d335e768af9.md) · *ft*
 - [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](23e1079c-0ee9-45f2-be2b-3e88d9dbe9f6.md) · *ft*
 - [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](2af230de-ae80-4efa-8b2a-8ad909509083.md) · *ft*
 - [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](2e5cf3bc-385e-4e8c-a6c6-021798fd29ce.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](35298ec8-e4e9-4aa1-930d-e49fa26f3099.md) · *ft*
 - [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](3532535d-75f3-418e-8678-79420b8ed411.md) · *ft*
 - [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](3605c07b-3d99-4442-a9cf-6d066f780ac8.md) · *ft*
 - [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](469acf63-f984-4278-b6f6-f53bd85adae5.md) · *ft*
@@ -120,6 +125,7 @@
 - [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](b2b9c6b5-f657-4e1b-ac13-d3b342d88e2f.md) · *ft*
 - [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](c6495281-0a05-4741-8d4e-80221a61334a.md) · *ft*
 - [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](c740333c-977b-4a4a-bb74-46ea69894b40.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](c92922cb-76f6-492c-a78f-fb3ed365d3b4.md) · *ft*
 - [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](cad1670f-c267-427c-b2e0-31aa39931e35.md) · *ft*
 - [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](d75b567e-509c-450c-87b7-a8210388296f.md) · *ft*
 - [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](dacbea24-e6c0-4e51-852a-1d937f070507.md) · *ft*

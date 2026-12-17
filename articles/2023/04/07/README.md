@@ -1,0 +1,64 @@
+# 2023-04-07
+
+60 articles · [April 2023](../README.md)
+
+- [Samsung to cut memory chip output to tackle global glut as profits tumble](ae11dbb5-dffc-47c8-8a1b-0c79aec7d891.md) · *technology*
+- [Northern Ireland celebrates its imperfect peace accord](f0b1bdb8-a8db-40f1-806e-70ad2108cc25.md) · *ft*
+- [An architect’s guide to Toronto](3f04f698-639e-468b-b76c-15e4a02e5a2f.md) · *ft*
+- [We love tequila. It’s causing problems](47708131-64e5-4b61-8d2c-e393b9412666.md) · *ft*
+- [Investors’ Chronicle: Tracsis, Epwin, Saga](a68eff61-f52a-4196-a2a3-78e37990502c.md) · *ft*
+- [Chocolatiers: seeking a sweet spot to balance demand and prices](f17a96a9-bb3b-428b-b952-050bf0e99a84.md) · *ft*
+- [BlackRock ends block on £3.5bn UK property fund withdrawals](7438cbad-2ee6-4d02-9521-ff7b42f2debe.md) · *markets*
+- [Danish fashion designer Stine Goya’s insider guide to Copenhagen](41abc389-f20a-4092-b9bd-a25926c48dad.md) · *ft*
+- [Directors’ Deals: Pawnbroking chief puts cash to work](4f36cc8c-c044-478c-bfc1-654343809f94.md) · *markets*
+- [UK watchdog chief shows little sympathy for auditors who ‘can buy a Ferrari’](85659b4c-0415-42b0-ac00-5eaf020095c7.md) · *ft*
+- [LetterOne challenges UK national security sale of broadband provider Upp](d7c5bb09-4a9a-44b1-ba3a-2dee828fc436.md) · *ft*
+- [From ramen noodles to war: the chef feeding Ukraine’s special forces](910abb35-2436-4f0e-a82b-c1e401cd29fb.md) · *ft*
+- [Wanted: people who can learn to make €22,000 handbags](fc6da6cd-9395-4ead-8ef5-03cdb18425a9.md) · *ft*
+- [How Georgians came together to fight a Russian-inspired law](37d222de-a569-4a92-81f9-d34e783bee9f.md) · *ft*
+- [How ‘fabulous Fab’ and 2008 still haunt markets](ac338261-978b-4884-91b0-0c57f71813be.md) · *markets*
+- [The battle for UK businesses to hold down customer price rises](cdd1ddaf-4e10-440d-b234-2782a942531c.md) · *ft*
+- [Another country: how are homebuyers who left London adjusting to rural life?](9a8e39cb-90e2-4f72-b3c3-d9b6ed399b43.md) · *ft*
+- [Does winning the lottery actually ruin your life?](1002d145-3cf2-4bc8-8477-8ccf233af12d.md) · *ft*
+- [How Taiwan and the US managed risks in Tsai Ing-wen’s meeting with Kevin McCarthy](e6864531-8755-4278-bd1e-81260903fdbd.md) · *ft*
+- [John Nelson conducts a convincing Roméo et Juliette — album review](9e5790aa-91af-48c8-94be-8182e12eaea7.md) · *ft*
+- [Being is Baaba Maal’s most compelling album in years — review](1216b86e-2f4a-4205-a7ac-8b93fad474c1.md) · *ft*
+- [Royal Mail/unions: threat of administration is far-fetched](bbe2826d-42e6-44b7-b2dd-373b5c5fa9ca.md) · *lex*
+- [The UK business that shipped $1.2bn of electronics to Russia](bdd8c518-bf10-4c9c-b53b-bfbe512e2e92.md) · *technology*
+- [Lego/IPO: more welcoming to day- trippers than investors](f8dfc8a9-ce33-465d-b16f-25ce0d1a3e19.md) · *lex*
+- [Elon Musk has given me a great idea](c17f57b9-5248-4b2c-a85b-d24958a97bbf.md) · *ft*
+- [From the surreal to the achingly cool at Milan Design Week](397504c8-8460-4030-a6b3-8b57fa3706ab.md) · *ft*
+- [Ladies’ Lunch and Other Stories — Manhattan chat and darker tales](d177c86a-fb2c-4a8e-aa6c-06b4d50f2886.md) · *ft*
+- [EU green policy must bring the population with it](e1ebd088-1051-4283-a4d3-a32ead897d39.md) · *ft*
+- [How to choose a rug to unify your space](66e8e972-27c8-46e7-972e-0b73f733d18e.md) · *ft*
+- [James Holden, Imagine This Is a High Dimensional Space of all Possibilities review — utopian electronic music](f9ae6da3-8aa8-4a72-ae0d-d393d714cda2.md) · *ft*
+- [Israel strikes Hamas targets in Gaza and Lebanon](9a350170-5085-4539-82e8-8c2377270968.md) · *ft*
+- [Boom! Boom! The World vs Boris Becker TV review — from Centre Court to Crown Court](c87c2c47-3dd6-429c-b63c-548c7a61275b.md) · *ft*
+- [Police warn of terror attack risk as Northern Ireland marks peace deal](8d6445d8-423e-4263-8252-9dcc30b12d89.md) · *ft*
+- [FT Weekend Quiz: the first Danish king of England, Kylo Ren and Radiohead](47a823d4-4eea-46a0-ba05-561498d2e7cb.md) · *ft*
+- [FT Weekend Magazine Crossword Number 634](48c3788a-0936-422d-a9fe-ccd2fd6035f5.md) · *ft*
+- [Italian births drop to lowest level since country’s unification](cf234ec0-ce06-4ce4-bd3c-e33f28680005.md) · *ft*
+- [The balance between idleness and burnout proves elusive](6064ed8e-1553-4efa-8b50-5f914cdceaf9.md) · *ft*
+- [Hydrogen: pipe dream of domestic supply would be blender extender](bdc460c8-0a34-4e75-bbda-29a117943faf.md) · *lex*
+- [Putin and Ukraine’s spring offensive](bdb75528-fc56-41d0-8448-89a875191529.md) · *gillian-tett*
+- [Death of business travel has been greatly exaggerated](fe86402f-c23d-47c1-be14-0922d91a9577.md) · *ft*
+- [Leaked US war files contain ‘fictitious information’, says Ukraine](03fa9789-3d1b-4d06-9064-371bb4eb11eb.md) · *ft*
+- [Tea with Xi: Macron gets personal touch as China visit highlights EU differences](2ed66f61-f511-4d05-8f3a-57cd01d04067.md) · *ft*
+- [UAE refuses to extradite two Gupta brothers to South Africa](7015565f-891f-4d01-a0e7-cf7c5507cecf.md) · *ft*
+- [How to hide your widescreen TV](5391ef19-dcc1-4b3c-b1a7-59510a253b6d.md) · *ft*
+- [Easter seeds and weeds: the plants to grow and those to deter](a588b7ec-b96f-4bf9-be94-784f2212a2cb.md) · *ft*
+- [Scottish National party’s auditors quit amid police probe](229162bd-cf48-4faa-8f46-1b2539c69513.md) · *ft*
+- [Biden’s visit a timely reminder of the US role in ending the Troubles](ba0f1bd5-2c92-421b-aca7-a8c91c2c4d8c.md) · *ft*
+- [Opec’s gamble: can the global economy cope with higher oil prices?](9e1e089e-163d-43a7-9b75-15e2e2cbcfd6.md) · *markets*
+- [Letter: A Marxist dispelling myths is not to everyone’s taste](90c808d2-a535-41e2-9ac3-0f70e60940a6.md) · *ft*
+- [Letter: SUVs are one thing, but regular city cars kill too](25bf2e47-2723-4254-85ba-774e422121ed.md) · *ft*
+- [Letter: Swiss neutrality was ignoble then and is again](056e2395-bf7a-42fe-a75d-924a6301a19f.md) · *ft*
+- [Letter: Memories of Little Britaly](a92554c8-072a-4e5c-8eb2-93c17d435e46.md) · *ft*
+- [Letter: William Tell could not have put it better](b0b6a359-a9b3-4f10-86d7-0194e3599a1f.md) · *ft*
+- [Letter: It’s time to step off the hamster wheel of perfectionism](0b7f9e1f-200d-4d04-b3d4-9245e6d2306b.md) · *ft*
+- [US data raises hopes Fed’s efforts to curb inflation are working](1e234fa5-83b2-43ec-92db-79b82eca67f4.md) · *ft*
+- [Russia formally charges detained WSJ reporter with espionage](6b2ba631-3747-4b3e-8b28-e163b196bd9f.md) · *ft*
+- [Chip shops battered by cost of cod put fried shark back on menu](566c0d35-d148-4556-98ba-46fe063d6556.md) · *ft*
+- [Do we really need a Fleabag Bond?](72d912e9-7bee-4e02-895a-401c4d6235fa.md) · *ft*
+- [How art forgot the arriviste](ee59f2a1-7e3e-44bf-b052-bcf1a6592d9e.md) · *ft*
+- [Should we ever relinquish our dreams?](3bbfb571-bde1-461f-8c5e-95beb638657f.md) · *ft*

@@ -1,0 +1,53 @@
+# 2023-04-10
+
+49 articles · [April 2023](../README.md)
+
+- [Letter: Government action is key to closing gender pay gap](5b70032d-bfac-4f18-b352-6522f57c2d86.md) · *ft*
+- [Letter: Credit Suisse exposure, an investor’s worst nightmare](59b0bf7d-cc93-4395-9ad1-6d0089c798ba.md) · *ft*
+- [Letter: Justice for sub-postmasters was decade-long campaign](f9c1991c-4c8a-4400-85a7-af75ac7b26bf.md) · *ft*
+- [Letter: Israeli democracy, the judiciary and Netanyahu](527903ca-3cfd-4316-855c-90c8bd75f321.md) · *ft*
+- [Letter: Meters must be part of the water solution](8aaf8df8-f70f-488b-b221-d74731318dfc.md) · *ft*
+- [How on trend is your house?](df8cd00b-52f7-47a1-b569-baa1bc0d0205.md) · *ft*
+- [Genre round-up: the best new audio books](b6c5cb22-fd14-4fce-badf-75dbcbb5f352.md) · *ft*
+- [Democracies can’t take too much drama](a2928838-a310-42b4-b2bc-9686fc2bec9e.md) · *ft*
+- [Nuns urge Citigroup to rethink financing of fossil fuel projects](ed0ce147-6308-4141-85c4-ab2fde65c428.md) · *markets*
+- [Eli Lilly warns EU will miss out on key drugs under planned change to patent rules](48c6221e-c219-4a27-8848-ba75a1f61c42.md) · *ft*
+- [Blue Lights, BBC1 review — a rare police drama offering credible characters](a00d7711-b5e2-4ff9-ad7f-8e262d4edaca.md) · *ft*
+- [Podcast review — Stiffed looks back at a groundbreaking erotic magazine for women](27e01a36-29fe-4a9b-a99a-eabbeecba10d.md) · *ft*
+- [Sergei Lebedev: ‘If Russia is to have any future, it will have to become another country’](4b2e6285-fdd9-43a1-bd9e-014970470ded.md) · *ft*
+- [Keeping watch on the Russian oil price cap](d8abea1b-f70b-4023-a551-cfc0946e2c8b.md) · *markets* (ft-view)
+- [European banks: net interest income momentum will fade this year](8dafefe5-3cb8-462c-9c7f-363f0b95e099.md) · *lex*
+- [Teck Resources chief declares Glencore bid a ‘non-starter’](567095a3-3d6f-4d04-98c3-c18143f007be.md) · *markets*
+- [The UK government has sparked an encryption row over powers it might never use](96964279-8011-4d46-9b90-69e016d39e7f.md) · *technology*
+- [What to expect at this week’s IMF and World Bank meetings](036f311b-3b5e-456a-899d-e07be9c01f70.md) · *markets* (gillian-tett)
+- [Emmanuel Macron’s Taiwan remarks spark international backlash](57c82d61-b2df-4712-b996-46a3c5df3fa3.md) · *ft*
+- [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](27464ff4-8b01-4366-8e44-e35d4dffdb24.md) · *ft*
+- [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](89ddae69-46d7-474e-ae48-8f7cff26746c.md) · *ft*
+- [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](95a81bd3-bb10-4ac6-a4c1-80b538795cd6.md) · *ft*
+- [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](e3f06c5a-508c-4b80-b55a-05e74ae32f90.md) · *ft*
+- [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](f01eb22a-e56c-463a-8aa9-9d5b39805d7b.md) · *ft*
+- [Live news updates from April 10: Staley loses bid to sever Epstein case, Twitter’s former CEO sues company](fd3e6583-e354-4fec-891d-56ca94b70594.md) · *ft*
+- [OneWeb/Eutelsat: sky-high terminal cost brings valuation down to earth](4e399abe-f6f3-4bbe-8fa0-e09d35a72477.md) · *lex* (technology)
+- [The best wine cabinets](2bfc9f6b-e1bc-4b5d-93a2-cb61f6c5e0e6.md) · *ft*
+- [Jes Staley must face Jeffrey Epstein claims alongside JPMorgan, judge rules](b5722a0c-ad7e-4160-b153-7db123e41843.md) · *ft*
+- [Benjamin Netanyahu reverses decision to fire Israeli defence minister](c38df90f-7797-43f6-8aa1-06eae18e94c1.md) · *ft*
+- [Twitter’s former chief sues over unpaid legal bills](76161010-1060-44eb-8619-47f0f8326d32.md) · *technology*
+- [FirstFT: Judge rules Jes Staley to stand trial alongside JPMorgan](bed2f864-2c0a-4c6c-8f76-94e573d37d22.md) · *ft*
+- [FT Crossword: Number 17,384](8cc65365-77e6-4030-abe0-d0f44f8aa558.md) · *ft*
+- [UK consumer spending rises but still lags behind inflation](49036336-05ec-4e39-b7b8-de84dbbf9edc.md) · *ft*
+- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](0533173e-3ed3-4059-b4a2-21df0cca2e94.md) · *ft*
+- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](0ccc84ef-d633-4a56-9ee0-59dfbc38ba43.md) · *ft*
+- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](1bcb58bf-f385-4ac3-9766-26d8d3cd86d5.md) · *ft*
+- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](271bdbfe-f03e-4bfa-9599-bdc02033ed4d.md) · *ft*
+- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](2816371e-8390-4144-8776-5f8a73bf7daa.md) · *ft*
+- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](5e6cede6-b2ac-423e-a00f-5414d2fc01d0.md) · *ft*
+- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](6624754a-6adf-45aa-ad1c-a4f12135708f.md) · *ft*
+- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](712093db-4ff8-4a7d-9d1d-9dbfe31a391a.md) · *ft*
+- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](7f91bbf6-b46a-43b0-8071-3fc8c2bfac00.md) · *ft*
+- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](8b40b2f0-8c36-48d5-b22a-5e33557fc18f.md) · *ft*
+- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](95fc7e14-401b-47ee-b07a-9fd166d8caf4.md) · *ft*
+- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](993e1246-cde6-4871-b4cb-9104d3f56366.md) · *ft*
+- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](a473a12e-88fe-492b-8fe5-5741c7af9e9a.md) · *ft*
+- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](d619e88d-436e-47ec-8e46-5bd7edd84c24.md) · *ft*
+- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](daa7aa33-05aa-4dbb-9205-c103a3edc2fd.md) · *ft*
+- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](f6c1f83f-f267-4f39-9d77-3abd83f9fdea.md) · *ft*

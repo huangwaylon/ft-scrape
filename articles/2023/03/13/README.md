@@ -1,6 +1,6 @@
 # 2023-03-13
 
-127 articles · [March 2023](../README.md)
+129 articles · [March 2023](../README.md)
 
 - [FT Crossword: Number 17,356](31f6dc5a-9032-4b49-ac21-149d460360e4.md) · *ft*
 - [Letter: Preventive medicine and the Peckham Experiment](17d3af5c-fec1-4a72-931b-e09e64e1da19.md) · *ft*
@@ -49,6 +49,7 @@
 - [Provide a legal route for asylum seekers](df80d262-d9e9-4220-b037-b225b2c24533.md) · *ft*
 - [US banks: battered by hard reality of bond maths](1335eaef-0060-49c9-a55b-4ed44368f0b6.md) · *markets* (lex)
 - [Silicon Valley Bank collapse forces rethink on interest rates and hits bank stocks](5e444ba2-0afc-49e8-bfec-5fc17ef7ee39.md) · *markets* (equities)
+- [UK adds e-bikes and security cameras to inflation basket](019941b6-0c87-42d9-82a2-db54891dfe26.md) · *ft*
 - [Now keep an eye on US mortgage REITs](a8262584-3ad9-4d8b-9919-bb7ba4e8ac45.md) · *alphaville* (markets)
 - [Great Gatsby ballet puts flapper frocks and jazzy score to the fore — review](c2300066-abf9-4b2b-995c-ad13b7f654e0.md) · *ft*
 - [BBC strikes deal with Gary Lineker to put him back on air](860cb2ef-b121-4c30-b124-f54833a3994d.md) · *ft*
@@ -70,6 +71,7 @@
 - [A quick run through Silicon Valley Bank’s risk management snafus](63dc908c-d5cd-4b04-b51a-9a9ba3e38b31.md) · *alphaville* (markets)
 - [Five stars for the pyrotechnic Tiler Peck and Friends at Sadler’s Wells](a5cb35a4-8254-4c4e-9792-976bf847b308.md) · *ft*
 - [A wry staging of Tartuffe in Dublin — review](56c10460-9b02-440b-a634-cc7a083b55d7.md) · *ft*
+- [How the Federal Reserve’s rescue package for US banks differs from 2008 bailouts](03bd1f20-0577-43bd-a68a-24cd51367f9d.md) · *markets*
 - [Switzerland’s president digs heels in on arms for Ukraine](c6401565-f3d3-489a-b373-e7d5fee11488.md) · *ft*
 - [Porsche/Ferrari: sports car brand cannot outpace the market cycle](6bd0f2b6-4e91-4eda-a2e8-23a4d00b497a.md) · *lex*
 - [Pfizer/Seagen: post-Covid growth does not come cheaply](34ac188c-b91a-4e4c-97ac-924947ae6c71.md) · *lex*

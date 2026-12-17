@@ -1,10 +1,13 @@
 # 2023-03-21
 
-116 articles · [March 2023](../README.md)
+145 articles · [March 2023](../README.md)
 
 - [Letter: By letting SVB fail you avoid future moral hazard](8daf614b-9299-4065-9ca7-22e70f450eea.md) · *ft*
+- [Letter: Dating data disparities](a9698325-ca29-48ad-bfae-1238b1053241.md) · *ft*
 - [Brookfield buys out KKR’s stake in Spanish solar company](77f058a7-4953-40fd-a6c4-54fc5eb37755.md) · *markets*
+- [Letter: Don’t mistake Fink’s letter as signalling an ESG retreat](99c7a516-12ae-43ff-960f-e1e104241594.md) · *ft*
 - [Letter: Pricing carbon resembles replacing the chamber pot](3bce2698-5e0a-4f2a-a4ff-57dfaa865719.md) · *ft*
+- [London police force should be overhauled or broken up, says review](a9467416-a7ea-4611-9554-b69d50aafd4d.md) · *ft*
 - [Letter: Japan has little appetite to pursue a Friedmanite economy](1fee2973-23f9-4b6b-bf34-f791ec7c6975.md) · *ft*
 - [Venezuela oil minister resigns as Nicolás Maduro cracks down on corruption](4b8e609f-a62e-4933-b5d1-12fe248bf1dd.md) · *markets*
 - [US equities gain as banking fears take back seat to Fed](cb89507a-7cd7-463a-a34b-b1f7b9e14793.md) · *markets* (equities)
@@ -23,20 +26,28 @@
 - [Colombia’s energy transition should be gradual, warns Ecopetrol chief](2e1f2da9-ea5e-4a69-b063-ecab877afe87.md) · *markets*
 - [EU vows to respect bondholders’ rights after Credit Suisse turmoil](0443875a-fcac-476b-82ac-3ee37d0ccaf7.md) · *markets*
 - [Short seller warned US regulator about Signature Bank in January](8dfade4a-3e16-454c-9529-1c46263a20be.md) · *markets*
+- [Can I get money back from scammers?](b737384c-9609-4bb6-b784-dce26cdc8090.md) · *ft*
 - [Magisteria — science, religion and their tangled relationship](88959d76-d3c6-4877-ac08-6f4544bae56c.md) · *ft*
 - [Will a $3bn bailout be enough for Sri Lanka?](5b5808f9-0a96-401d-81f6-1d3d63ee513e.md) · *ft*
 - [Saudi leads push to elevate carbon removal in UN climate science report](4a8610a7-d929-4989-a2da-9014412e23c2.md) · *markets*
 - [Now is not the moment to push people into just any job](dd4e0455-e3eb-469b-b2b5-9bdb0082f2ab.md) · *ft*
+- [‘Perhaps she will not spoil the atmosphere after all’: women mark 50 years trading at the LSE](aff6433f-5231-465a-a96c-a2219c2d1dc1.md) · *markets*
 - [Tens of thousands of jobs at risk after UBS takeover of Credit Suisse](c22e5235-6947-4781-8fce-d510914cb7c2.md) · *ft*
 - [Four ways to fix the bank problem](70ce4b8a-1310-4e3c-a891-3c34cd313841.md) · *markets* (martin-wolf)
+- [Why $17bn in Credit Suisse debt was wiped out](7eb6a208-df19-4cc1-93e7-89895e4d284b.md) · *ft*
 - [SVB lessons in the forgotten history of the Bank of the United States](640af8c3-6210-43de-86f7-0e3174cacda9.md) · *markets*
 - [Global glories: the tastes of Toronto’s food markets](623ee1ec-9493-4e24-a6b4-d50848a1dccf.md) · *ft*
+- [DRC says Rwandan mineral smuggling costs it almost $1bn a year](ecf89818-949b-4de7-9e8a-89f119c23a69.md) · *markets*
 - [Donald Trump rallies Republicans to his defence with arrest warning](27728fdc-ae36-4543-8854-39c4b649730b.md) · *ft*
 - [‘Firefighter and policeman’: Fed faces rate rise dilemma amid banks turmoil](43cf798f-6a5b-4d8a-b09f-95949d00079a.md) · *ft*
+- [Interest rates, bank crises and your money](ac7f1eda-c958-4119-ae5f-93ecbb31f48d.md) · *ft*
 - [The quantum revolution: ‘Spooky action’](5e085586-ac7f-4a87-9f2b-4d4f926604e5.md) · *technology*
+- [Why your financial conditions index sucks](bf7fb461-5467-4ae2-a2aa-74d7624c063b.md) · *alphaville* (markets)
+- [Carmakers and corporates urge EU to stick to combustion engine ban](b1834668-2b4f-4375-aa20-a59de4920762.md) · *ft*
 - [IPCC warns of ‘last chance’ to reach net zero](31d90488-b344-4bcd-a8c6-469e47a0aab2.md) · *ft*
 - [UK public borrowing rises on energy support schemes](71acd692-bd3a-45eb-a0b2-abafbd4fa571.md) · *ft*
 - [Scottish Mortgage chair to step down in shake-up](078000a6-74d4-492c-8df7-fa77c6079f62.md) · *ft*
+- [FTAV’s further reading](ee771d91-3917-4d43-ada5-325ab4d71198.md) · *alphaville*
 - [Fink’s on the prowl again](36c031ce-a447-4fdf-ab85-d1474412a99a.md) · *alphaville* (markets)
 - [Metropolitan Police: it’s now or never](e6b0db0c-2af9-4202-87d4-82f00ceb020c.md) · *ft*
 - [RWE says US ban on imports from Xinjiang threatens solar ambitions](46a16017-9f91-4b2c-98e8-64e8d5280bf2.md) · *ft*
@@ -44,10 +55,13 @@
 - [The rise and rise of the branded residence](7483ebff-8b1c-4269-a222-a25f30ac2d07.md) · *ft*
 - [The kingdom of Sir Michael Kadoorie](18253ef4-4120-4856-988b-bd6b47e3f33f.md) · *ft*
 - [Xi Jinping backs Vladimir Putin on Ukraine but holds out on Russian gas pipeline](ae0bb3f6-4cc3-49ca-a0e6-93a8e7cc62cc.md) · *ft*
+- [California anti-bias law criticised for hurting minority students](876fdfb6-a74c-4bdc-9b6c-d934e3cc663b.md) · *ft*
 - [US LNG’s $13bn boost](79362a8c-01b1-4645-afd9-b7cae4b22fe2.md) · *markets*
 - [First Republic rallies as Yellen says US prepared to give more support](fcfaea32-7288-49f8-acb0-84c846b157d9.md) · *markets*
 - [UK renewables: still cheap, but prices no longer powering lower](5bda6d89-b6cf-4494-a4b2-5cdf3612ce3d.md) · *lex*
+- [Nestlé says less than half of its mainstream food and drinks are considered ‘healthy’](8d42f7e8-72a6-4d85-9990-ad2a2cd0da21.md) · *ft*
 - [Israel repeals law that ordered dismantling of four West Bank settlements](3bec7d59-d4b0-402c-a470-853ad5cae16c.md) · *ft*
+- [Johnson set to avoid by-election over ‘partygate’ scandal](908d7434-40c3-4535-a93b-7564f6e5f5bb.md) · *ft*
 - [Don’t assume that DeSantis is a safe alternative to Trump](212a4758-aaa1-4495-a673-c083209c0f06.md) · *ft*
 - [A reckoning on Germany’s Russia policy is long overdue](afd6428c-9391-4f93-be85-bc9da9dab23b.md) · *ft*
 - [B&Q owner Kingfisher reports 20% drop in profits](16fc2bb2-89d0-44e5-9a92-a4bf5c86c318.md) · *ft*
@@ -57,10 +71,13 @@
 - [Bafta Games Awards show ingenuity of smaller developers](7312ae61-5504-4388-addf-925a0e9f1c78.md) · *technology*
 - [Google launches Bard chatbot to rival OpenAI’s ChatGPT](c9e97913-bc88-4845-a5b4-fe8f6b813274.md) · *technology*
 - [Credit Suisse takeover risks limiting choice for Swiss start-ups, warns On Running](8b0e452a-00c1-4afa-8fd3-4d14319a9615.md) · *ft*
+- [Trafigura chief says LME nickel contract is ‘not fit for purpose’](f2d969d0-ac4d-48b1-97c4-b27723fdd675.md) · *markets*
 - [Credit crisis surges to top of investors’ list of worries](2488b5e8-52ef-4496-be5d-c11f92c20956.md) · *markets*
 - [UK government lifts ban on official contracts for Bain](1c109927-7d43-4a0a-9838-b2f73fc67eaa.md) · *ft*
+- [Oxford Nanopore open to possibility of overseas listing](a094de9d-fd8c-473a-9201-8ae6d6262fb6.md) · *ft*
 - [Maserati/IPO: business model needs tuning for listings race](3c63c6dd-9699-4f12-9919-bf7bc2ebf734.md) · *markets* (lex)
 - [Kingfisher: sinking profits leave Garnier to brazen it out](7930630f-74d3-44b9-9054-73d573ac1eea.md) · *lex*
+- [Global commodity traders open to increasing Russian oil volumes](f1344e47-17d7-4f89-9be9-9ab5d378cbd2.md) · *markets*
 - [UBS/wealth management: Hamers must minimise client flight](4bee7abf-cbfa-4b07-a2b7-4c7d074537f2.md) · *lex*
 - [Switzerland bans deferred bonuses for Credit Suisse staff](cb213446-332d-4689-8911-e0371c2eb287.md) · *ft*
 - [Russia arrests leading member of Nobel Prize-winning rights group](5ce629ef-b512-4fe7-b4a0-14804fcc750a.md) · *ft*
@@ -68,6 +85,7 @@
 - [Met chief says London should see ‘month by month’ progress on policing](62c4a36d-0b2c-4c3f-a28d-d6b8621def53.md) · *ft*
 - [Years of climate scepticism have done untold damage](bcc3e9db-96a8-4ae1-a536-5496d88720f4.md) · *ft*
 - [A last chance for the Metropolitan Police](7b74ac42-84e7-47e1-a8b3-5f18576194dd.md) · *ft-view*
+- [First Republic: pricey Fed support sets bank an earnings challenge](b7388fef-e9b6-4f2c-91d0-e1d40050ff33.md) · *lex*
 - [JPMorgan Asset Management chief warns on commercial real estate risks](65524cf7-954d-44a1-beb5-b24d29c30945.md) · *markets*
 - [Brussels makes e-fuels offer to resolve spat with Germany](d9563b36-fac6-4547-a052-65962d21e15f.md) · *ft*
 - [Janet Yellen pushes for first steps in World Bank reform by April](1d19932a-9f03-490a-bb9b-7e29e729f27d.md) · *ft*
@@ -110,11 +128,22 @@
 - [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](a8667aad-9d42-480c-8b35-88afa3701cd8.md) · *ft*
 - [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](b10577ed-53d7-4260-b3fc-612ce83087e4.md) · *ft*
 - [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](b6e6ebfc-77ed-401d-9a29-aab5756b3342.md) · *ft*
+- [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](bcdbc6fb-7caa-4b8b-adc8-c06e5fb09e49.md) · *ft*
+- [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](c1fca4a6-69af-48a1-88e8-3945bdae22cf.md) · *ft*
+- [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](c21810c8-6d1f-4a5e-8208-c69e55b8652c.md) · *ft*
+- [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](c3eb43b7-d981-43d2-a2e6-362ac58689a4.md) · *ft*
+- [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](c934a63c-daa2-48ef-a6bd-7de19fdb0532.md) · *ft*
+- [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](ccf8af1b-3531-4dde-a629-32929cf39155.md) · *ft*
 - [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](d2280438-95bc-479e-adf4-8a14acc73cf5.md) · *ft*
+- [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](d2b29e16-04dc-4cd6-b0ad-35041febe08d.md) · *ft*
 - [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](d623af10-9421-47e0-b6a9-9c15d0d02302.md) · *ft*
+- [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](d8e2f94b-798c-4608-9631-4e26269a76a6.md) · *ft*
+- [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](dd0a9a88-a076-468e-91b5-6c7aaa3761bb.md) · *ft*
 - [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](e0a0a0ec-3e6b-47d4-9295-a9eabae326a3.md) · *ft*
 - [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](e525d202-0209-4540-9c74-8f0d5c25c59a.md) · *ft*
 - [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](e5d2ed89-5c48-42c6-b6b3-6ffd5f3abbf6.md) · *ft*
 - [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](e83819b2-7487-4550-8161-306800f9dfe9.md) · *ft*
+- [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](f3f2aafc-b4a8-4e8e-8372-8cdbe413f489.md) · *ft*
 - [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](f96c5e93-feb3-4f8d-a42e-b323817f65c6.md) · *ft*
 - [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](fa57c596-0796-4913-96ec-cc3aa170a8d1.md) · *ft*
+- [Live news updates from March 22: Fed raises rates 25 bps, UK inflation hits 10.4%](fabef708-3a71-4402-bc7d-ea000e14ae6b.md) · *ft*

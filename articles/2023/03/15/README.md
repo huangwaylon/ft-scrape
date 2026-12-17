@@ -1,7 +1,8 @@
 # 2023-03-15
 
-200 articles · [March 2023](../README.md)
+253 articles · [March 2023](../README.md)
 
+- [Letter: Potency of Thatcher’s revolution lives on](d9f8ae20-ffd1-4a60-9f61-c915e891c8ba.md) · *ft*
 - [FT Crossword: Number 17,358](f42d545a-aa5d-4315-bd9b-5a1fcb5344c9.md) · *ft*
 - [Letter: Fusion breakthrough alters the nuclear power calculus](250cf885-d19d-4f22-ad76-79900bc4b578.md) · *ft*
 - [Letter: Britain and its ridiculous policy contradictions](867ae117-0e89-4d79-b85e-1572efb10527.md) · *ft*
@@ -12,32 +13,42 @@
 - [Letter: You’d almost think Lineker was only story out there](b228f96c-ac09-40f3-838e-49b15cafdbff.md) · *ft*
 - [Letter: Minister’s ‘heartening’ hacking claim correction](94278836-c38c-4677-a749-e4a41fac1114.md) · *ft*
 - [Letter: Alarming statistics about children with rare diseases](0554c12d-208d-414d-b0ce-c8689da381b8.md) · *ft*
+- [You’re fired: is there a better way to make lay-offs?](d5b0efa5-36b6-4d5c-ba70-7bdad0b9a6bf.md) · *ft*
+- [Letter: SVB is reminder how risk migrated to shadow banks](fc4d0905-5772-4e5a-96cf-f5a4f2982f28.md) · *gillian-tett*
 - [Letter: Dominion suit, Murdoch and US defamation law](df3fa0e9-946f-408f-acf3-d8d652887d89.md) · *ft*
+- [Letter: A liberated Ukraine must join Nato to prevent another war](4533bd7e-e023-475f-aa32-cc23a7b7d141.md) · *ft*
 - [US stocks close lower amid renewed sell-off in bank shares](9f9d48e9-c326-4745-b21c-8d024226e40e.md) · *markets* (equities)
 - [Why crummy bank IT is a looming regulatory risk](aae589e9-74f5-45fd-aa3c-5d4a7d548c40.md) · *markets* (technology)
+- [Labour warns UK care providers to ‘raise their game’](d93954c4-f0d6-4470-850a-93709212a8ca.md) · *ft*
 - [Federal Reserve’s dilemma over interest rate rises further complicated by strong inflation data](415e6ef3-85d6-4cb8-a012-c2ad3cfe6782.md) · *ft*
 - [Private equity leans into the SVB wreckage](a55ea0f8-4691-4028-a878-cff073eab0ef.md) · *markets* (martin-wolf)
 - [Taiwan loses diplomatic ally as Honduras confirms link to China](6bdb7947-1457-42c0-9504-b6650b6b76cd.md) · *ft*
 - [The Fed’s SVB balancing act](8e598be0-84fc-48ab-908b-112802044cfd.md) · *ft*
 - [Why SVB’s collapse is not a 2008 repeat](c6fb49cb-20fc-4b8d-b693-9eff09f41580.md) · *ft*
+- [Drugs, spies and cameras: Albania struggles to curb criminal gangs](4c42fa77-fca4-452d-bac3-e54e359fac36.md) · *ft*
 - [Tech start-ups assess damage caused by Silicon Valley Bank collapse](039cbdad-03e1-4a87-9634-a598d53abf47.md) · *markets* (technology)
 - [Brussels warns Germany against electricity subsidy for industry](2435acf5-afd4-4e13-aa91-32b303959f40.md) · *ft*
+- [US active ETF sales soar while passive counterparts bleed cash](55228e4b-f79d-42b0-b73c-e262da9afbff.md) · *markets*
 - [Nalini Malani at the National Gallery, review — acts of creative desecration](3f869b10-bc2c-409c-a26a-0e1dd269ebf8.md) · *ft*
 - [Don’t be taken in by the chief executive myth](0b014764-cd2c-4a16-9dd2-697a7394bd85.md) · *ft*
 - [Housing in London: damp, mould and high charges at Peabody properties](aafd30ce-b933-4d5f-898e-403c8ecf3671.md) · *ft*
 - [Guitars so good, Mark Knopfler wrote a song about them](b6b89961-5d19-490e-b0b1-8153d882934c.md) · *ft*
+- [‘Wembymania’ has gripped France](b25471d8-03ef-4417-a7c1-85e12fe57e19.md) · *ft*
 - [A glimpse of the Golden Age: Amsterdam’s new lakeside hideaway, De Durgerdam](53de24ca-fd13-4cfb-9c1e-a28f43aeffbb.md) · *ft*
+- [Tackling a neglected mass killer: road deaths](536332c8-6ad4-4dc2-9781-f93912f73840.md) · *ft*
 - [A dose of reality is needed in the race to connect smartphones to space](1560e306-7673-4f43-81c8-91e75ade895c.md) · *technology*
 - [‘Iger is stuck’: Disney chief debates future of Hulu and ESPN](962ded50-5ffa-4e02-8eaf-1d77e44b4d31.md) · *technology*
 - [World-leading? Britain’s science sector has some way to go](470e9848-b2dd-4ad5-94cb-65e95c226545.md) · *technology*
 - [Screenbreak — an Amy Hwang cartoon](80795864-bd07-47d2-9c99-3fdf7177a37d.md) · *ft*
 - [The Fed’s SVB balancing act](c1ce6d93-4d41-4ace-b07c-df71c138385a.md) · *ft*
+- [PwC experiments with chatbots to speed up its lawyers](463f8cc1-9feb-46ac-a14e-7826c87e2bf4.md) · *markets* (technology)
 - [What is a mother’s role?](9bb76273-a984-4e30-b9d2-e0c0a92587c6.md) · *ft*
 - [Why SVB’s collapse is not a 2008 repeat](935ee7eb-e11d-4458-94f6-25e1d0ccd9a2.md) · *ft*
 - [China’s consumer spending rebounds after end of Covid curbs](a67c7717-c117-4778-b2f3-324d1c9fdd11.md) · *ft*
 - [The bailout blues](10583bc2-c772-4ea5-8945-221a1d0dec83.md) · *unhedged* (markets, martin-wolf)
 - [Imran Khan supporters protest in Pakistan over fears of his arrest](b3e47da1-c780-41b6-8fd4-fa080e8be3fe.md) · *ft*
 - [Western officials to probe missing weapons promised to Ukraine](3cd0eb22-dab0-4316-9e9d-607c58da5704.md) · *ft*
+- [More DSA transparency, please](2d5f3af5-c34d-406c-b9f0-056efc83cc51.md) · *alphaville*
 - [The 2023 Budget: as it happened](053878f7-08a2-41f5-8506-4a15684c7973.md) · *ft*
 - [The 2023 Budget: as it happened](0dda84d0-e90d-4c6c-b2cb-cc954d69c105.md) · *ft*
 - [The 2023 Budget: as it happened](0e3845c5-7aff-4316-95cd-05b479b29fdb.md) · *ft*
@@ -46,16 +57,21 @@
 - [The 2023 Budget: as it happened](1199f891-87cc-4431-bd1c-bbe4a36e5cf9.md) · *ft*
 - [The 2023 Budget: as it happened](11f43d80-3802-426c-a64c-29c967142b9a.md) · *ft*
 - [The 2023 Budget: as it happened](1666041b-69fc-425d-819f-8f8ad40ba2d0.md) · *ft*
+- [The 2023 Budget: as it happened](1dc44ebd-ba22-497a-a020-866cb909e138.md) · *ft*
 - [The 2023 Budget: as it happened](1e12157f-0635-484b-8995-021d6ade657f.md) · *ft*
 - [The 2023 Budget: as it happened](29874ef0-3f70-4b89-aa24-de28938791fd.md) · *ft*
 - [The 2023 Budget: as it happened](373ed8dd-80f0-4fd9-889c-78bac942b2f0.md) · *ft*
 - [The 2023 Budget: as it happened](3783137b-35de-4369-81d8-68cdb512f44c.md) · *ft*
+- [The 2023 Budget: as it happened](392801bb-8fe7-4756-a6d1-d83519468abd.md) · *ft*
 - [The 2023 Budget: as it happened](39b1cdfc-d082-4187-a5a3-60b6a1e24ad0.md) · *ft*
+- [The 2023 Budget: as it happened](403f1a33-767a-429b-9bb2-b885f16b300c.md) · *ft*
 - [The 2023 Budget: as it happened](42e69d94-d943-48e4-aee6-8260359e839d.md) · *ft*
+- [The 2023 Budget: as it happened](452a0a26-7fd7-4095-b36b-7fc290bdb5be.md) · *ft*
 - [The 2023 Budget: as it happened](4b4173ee-e7c8-4f10-b832-a70360b67b56.md) · *ft*
 - [The 2023 Budget: as it happened](562c0a02-ebd9-4cbb-8f11-0daaf37494be.md) · *ft*
 - [The 2023 Budget: as it happened](60b6c754-5f9a-4f65-9d15-e5f6430ba308.md) · *ft*
 - [The 2023 Budget: as it happened](64d968d8-f32d-44c3-9ba3-5bbb6dc2a624.md) · *ft*
+- [The 2023 Budget: as it happened](67bd5ba2-7bc9-4570-a242-a298237c93b0.md) · *ft*
 - [The 2023 Budget: as it happened](73796a5c-863f-4351-9184-432158168025.md) · *ft*
 - [The 2023 Budget: as it happened](7561a6f2-3565-4794-88d0-c24ed8803655.md) · *ft*
 - [The 2023 Budget: as it happened](78311d4f-868d-4ddd-ac95-26e621d8fc7c.md) · *ft*
@@ -74,10 +90,20 @@
 - [The 2023 Budget: as it happened](a998ac04-03f2-4f85-88aa-f768ffdc760c.md) · *ft*
 - [The 2023 Budget: as it happened](aadf41a8-3f1f-4a29-a90c-b413b155cb02.md) · *ft*
 - [The 2023 Budget: as it happened](abb26289-82df-455e-b50a-9bce20d48a3c.md) · *ft*
+- [The 2023 Budget: as it happened](ad2ac225-0543-49e7-9ed5-af9907e83697.md) · *ft*
 - [The 2023 Budget: as it happened](b58fbe54-9285-4e70-b582-d6008a315001.md) · *ft*
+- [The 2023 Budget: as it happened](bd19e540-b4e6-4cac-b0af-1252bedbf4ae.md) · *ft*
+- [The 2023 Budget: as it happened](bebd7479-17bd-495c-8e61-6ad89b9af630.md) · *ft*
+- [The 2023 Budget: as it happened](c05e83ae-c041-4dcd-bdf4-f61ec4cd73d5.md) · *ft*
+- [The 2023 Budget: as it happened](c3c29ffb-fc69-4fbf-b120-cb4fd5f8fce9.md) · *ft*
 - [The 2023 Budget: as it happened](c45c2f41-fd95-46d5-b9e8-df87429d93fe.md) · *ft*
+- [The 2023 Budget: as it happened](cc9dfab7-0e30-4b35-9288-df291fd39871.md) · *ft*
+- [The 2023 Budget: as it happened](d610a791-841a-4369-97ab-d914108fbe33.md) · *ft*
+- [The 2023 Budget: as it happened](d8ac6672-e41b-4bca-b87a-51c7e136898b.md) · *ft*
 - [The 2023 Budget: as it happened](da82e8f7-ea81-4a49-87c0-4963d0746246.md) · *ft*
+- [The 2023 Budget: as it happened](dadfdb32-6ad3-44e2-94c7-1b25876b24ca.md) · *ft*
 - [The 2023 Budget: as it happened](ddf9c1fd-a480-4077-bdce-7f4f4e1c4c0b.md) · *ft*
+- [The 2023 Budget: as it happened](e09e8ebe-8ce1-48b7-932b-0a8b4d84bf55.md) · *ft*
 - [The 2023 Budget: as it happened](e0ab6109-9630-4e68-b7b0-513947fca62d.md) · *ft*
 - [The 2023 Budget: as it happened](e6677287-2c4a-4a21-a5bc-5aca92917c1d.md) · *ft*
 - [The 2023 Budget: as it happened](ece962c3-b7e5-48c6-a0b1-06f9823a4853.md) · *ft*
@@ -87,9 +113,14 @@
 - [Who’s to blame for sticky prices?](ef2edddd-70c2-4119-9a5d-8faf7bfda22b.md) · *alphaville*
 - [UK energy bill support scheme extended to June](ee5abf4a-b8a9-4c59-b687-bc9141218f9d.md) · *ft*
 - [Germany’s Eon warns of another ‘crisis’ year for energy sector](29dd9ae7-8f5a-442e-b9f7-4314db60f55a.md) · *ft*
+- [FTAV’s further reading](2be19787-9f78-4eeb-95b8-1ef50ddd8d08.md) · *alphaville*
 - [Local oversight must not come at the expense of parliamentary scrutiny](66427c92-2306-42f9-a18b-22a047e99d1b.md) · *ft*
+- [Old Goldman’s back, baby](332c7cf5-2119-4746-9e18-5e3bb81096d6.md) · *alphaville*
 - [Swiss central bank offers Credit Suisse liquidity backstop](0324c5a6-cecd-4fb3-85b3-7cdc99a33e4e.md) · *markets* (equities)
 - [Why HSBC swooped on SVB UK](1675cb2d-7e53-4bd2-9e2d-2fa33056b28c.md) · *ft*
+- [Now even its cornerstone investor is kicking Credit Suisse](e4602e40-463d-4408-8d1d-e682b86d1859.md) · *alphaville*
+- [How SVB trapped green tech](4db235c6-3be7-4173-9b68-d9c7d0dcb8bc.md) · *markets* (gillian-tett, technology)
+- [Barberry chicken with rice and almonds — a Ravinder Bhogal recipe](e13e57a7-9267-460e-83f7-3acf958ce0fd.md) · *ft*
 - [Larry Fink raises spectre of ‘slow rolling crisis’ after SVB failure](cbabba40-f449-48fc-bab9-609583171406.md) · *markets*
 - [A looming game of chicken on US debt](8b52584b-aecb-4f4e-a8fb-7b2b7d4c1e02.md) · *ft-view*
 - [Putin holds a trump card in the 2024 US election](f44e81e6-3401-4e06-94e6-a24a952d6a40.md) · *ft*
@@ -97,19 +128,23 @@
 - [Five stars for a high-energy, finger-snapping Guys & Dolls](9ad701ba-b4e2-4a77-9d88-105bc0cb044d.md) · *ft*
 - [Bloomsbury raises profit forecasts as readers escape ‘too much reality’](90c5ff2b-00d2-4019-a5fa-7de2fb0aa3ca.md) · *ft*
 - [The Lex Newsletter: SVB was a bank run for the social media age](1f35d32b-fbbe-421f-8500-5b6e1663a6a5.md) · *lex* (technology)
+- [Indonesia/nickel: volting ambition of IPOs outruns potential](496e2df0-0523-4db5-b325-2aa9fe10bb8a.md) · *markets* (lex)
 - [Bonfire of the CTAs](babd74eb-725e-4cdb-b4d9-bb0f926af5ae.md) · *alphaville*
 - [BMW to stop raising car prices after years of increases](51b174c6-bf04-4cb7-870f-c4058210b7de.md) · *ft*
 - [A Suisse twist](983f7f7d-5429-4f54-a93a-1f079794e409.md) · *alphaville*
 - [Budget 2023: what it means for your money](811a5572-67c2-477f-bc17-8e17e6bda7e5.md) · *ft*
 - [The FT’s SVB collapse webinar extravaganza](79d4a138-6a75-44fe-a2ff-e567f67ce613.md) · *alphaville*
 - [Zara owner Inditex keeps door open to Russia return](3a98c55a-4c36-488d-bd20-19eaf8a610c2.md) · *ft*
+- [Lack of scrutiny of small boats bill risks unintended consequences](56bbdf7a-b93d-414f-9fc0-a4d2dbe8c47b.md) · *ft*
 - [UK Budget 2023: the chancellor’s speech in full](7f0b0e04-0432-4499-aed6-193bd0770ea9.md) · *ft*
 - [Iran’s top security official to visit UAE as regional relations thaw](924ed8b0-8bce-4b06-b8d2-1a06746b1778.md) · *ft*
 - [Jeremy Hunt’s Budget offers £9bn business tax break and surprise pension boost](b0923b72-288a-4b64-a016-7945eccdcd6b.md) · *ft*
+- [BHP damages case grows to 700,000 claimants seeking up to £36bn](d2972e64-f632-45ab-9a6b-d5b90f0acd6e.md) · *ft*
 - [Ukraine’s bond breakthrough](5df46387-f3f5-4b36-9097-e9e14b526924.md) · *alphaville* (markets)
 - [Budget 2023: Jeremy Hunt makes childcare the new battleground in politics](724ae33a-792a-4fe3-8eec-2321a481b507.md) · *ft*
 - [Meta: virtual reality ambitions meet real-world problems](ac902303-00c5-4e66-89ab-b6e560a61151.md) · *lex* (technology)
 - [Credit Suisse, the world’s checks notes 155th biggest bank](9f6149bc-75ff-4e26-b8dc-fbd2b82900b7.md) · *alphaville*
+- [Credit Suisse: Swiss National Bank must step in to halt three-way doom loop](bfb6310a-8188-4522-9b62-8e96ff6a0fdc.md) · *lex*
 - [EU to speed up work on rules for failing banks in response to US crisis](d6babb46-a25d-4378-9ed6-f861d378fb1b.md) · *markets*
 - [English metro mayors given new powers and financial freedom](677971ee-3361-479b-96ce-7a133ce02d2c.md) · *ft*
 - [High sucralose doses suppress immune system, research on mice shows](c4ccd2a3-da66-487d-9dc3-f0be9c7c91c9.md) · *ft*
@@ -118,11 +153,17 @@
 - [Jeremy Hunt uses improved public finances to serve up giveaways](eb9c55fe-b957-4a9b-b505-82ad6662b3ae.md) · *ft*
 - [First Republic has a junk rating now](e2b11300-a291-4568-af64-ca70b43514a3.md) · *alphaville*
 - [Delivery drone operator Zipline launches short-range service](f2fc993a-7705-42b6-a2d3-40da654b8f27.md) · *technology*
+- [UK businesses to receive £27bn in investment tax breaks](2d5950ce-3331-4c39-af33-e32bd7c55454.md) · *ft*
 - [Turbulence strains interest rate markets as traders bet on Federal Reserve cuts](1b003656-79fd-4e6a-bc48-9928728ec451.md) · *markets*
+- [UK defence ministry to receive extra £6bn over next five years](b2fe3bab-4f86-434e-ba50-63727c292389.md) · *ft*
 - [SVB collapse shows need for stronger financial ‘guardrails’, says SEC chair](1a49f360-75ca-4cf1-a44c-af7bfac1da39.md) · *markets*
 - [Axe to lifetime pension allowance boosts UK’s highest earners](de54d499-c3fd-4eec-9dfa-5f1bf2fce5ab.md) · *ft*
+- [Saudi rapprochement with Iran is an exercise in buying time](d48de469-f930-438a-b1c7-6471dd332aed.md) · *ft*
 - [Exiled Chinese businessman Guo Wengui arrested on US fraud charges](c96bfcc3-1abe-4848-9cda-f09db5ec4cf7.md) · *markets*
+- [The FT’s quick guide to the 2023 Budget](6fceb06d-ef4e-467d-a26d-28a1eae7ccaa.md) · *ft*
 - [Working It: Free therapy as a new staff perk](94ce6be2-934f-4939-90db-22bba4e11081.md) · *ft*
+- [John Lewis appoints first chief executive in bid to stop financial slide](c8780173-1b3f-44d9-b37a-f6e067aed272.md) · *ft*
+- [UK budget: companies get taxing two-step from Treasury’s bossa nova](dd80bcb2-bcac-4235-be46-c949cafaf5fd.md) · *lex*
 - [Boom in ‘zero day’ options draws regulatory attention](a80f8b2c-a68a-4dfb-8054-116c30edfae9.md) · *markets* (equities)
 - [Computing and life sciences to benefit from UK financial and regulatory measures](675a0997-f39c-444e-8ef9-4bb472be5c7e.md) · *technology*
 - [Jeremy Hunt scales back UK ‘investment zones’ plan](9fbca9e7-10da-4893-81d6-3c1e5cdbf456.md) · *ft*
@@ -145,9 +186,12 @@
 - [Hunt extends tax reliefs for cultural organisations](9d831aac-eb10-4ab7-9d84-7851a3e8e052.md) · *ft*
 - [Jeremy Hunt hails ‘Brexit pubs guarantee’ with extra tax relief on draught beer](39061650-1cfa-464a-a4b5-25c95b735b4b.md) · *ft*
 - [Hunt offers Tories hope in a world of low expectations](14d1b16c-002a-44dc-be2f-165e7d3ca2ff.md) · *ft*
+- [UK unions attack Hunt over lack of support for public sector staff](cf390518-a3c4-420a-8131-281d347eb6bc.md) · *ft*
 - [Budget crackdown on tax evaders](515338e1-c425-41f6-bfe0-7a1438b9c1ce.md) · *ft*
 - [No respite for millions facing tax rises](db6868a7-f743-4005-8307-f437fea2fdff.md) · *markets* (equities)
 - [Boost for savers as NS&I targets cash deposits](4db56a1f-dd1d-4f97-9f5c-21c36bbc4954.md) · *ft*
+- [Wealth managers prepare for pension client rush](d7262645-6ab3-4402-976a-a8cdcf99d0cf.md) · *markets*
+- [UK Budget help welcome but not enough, says struggling coastal town](d91db068-9b82-4a9d-94e2-f162b25ab924.md) · *ft*
 - [Luck has given Jeremy Hunt some room for manoeuvre](12222ba4-a82e-451f-8292-ca3015758049.md) · *martin-wolf*
 - [Jeremy Hunt’s R&D shake-up divides UK small businesses](ff254600-1f51-469b-be4b-b46e868eaf9b.md) · *technology*
 - [A step in the right direction on UK growth](c17d7034-40a2-4a9a-8a6d-c494ad2c20a2.md) · *ft-view*
@@ -156,6 +200,8 @@
 - [US defence secretary Lloyd Austin speaks with Russian counterpart over drone incident](68ec45a1-d792-4df0-a513-6089ba0d6ec4.md) · *technology*
 - [Regulators say Credit Suisse is fine so please chill](6a5604a7-881b-455f-83c2-a2e3189c5ea7.md) · *alphaville* (markets)
 - [Oil caught up in banking fears as US crude drops below $70 a barrel](bbff428e-ffb4-4004-9ea1-303d0dc7147f.md) · *markets*
+- [Market tremors test European banks once more](23bcd337-6ff0-4b76-b281-1208027d37e9.md) · *markets*
+- [Stripe raises more than $6.5bn at $50bn valuation in fall from 2021 peak](f397cb94-6e34-4451-85e3-d4c916e845e6.md) · *markets* (technology)
 - [Brussels to curb imports of Chinese green tech](4ba01b96-a117-4811-98c0-61d1439e3559.md) · *ft*
 - [FirstFT: Credit Suisse shares rebound after Swiss central bank steps in](c3be8f2b-a5d8-4d5f-92aa-68a2c76ba019.md) · *martin-wolf*
 - [Correction: innovation accelerators](b26f91ed-59ab-4a4a-aa46-22d0a49c35ad.md) · *ft*
@@ -173,14 +219,21 @@
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](526dc886-4959-41c5-9fbf-fdf35ea85434.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](53f47423-d8b4-444a-9418-e9d349c6e41e.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](559992ac-1a65-405f-9054-61736086df9e.md) · *ft*
+- [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](5b2cd6b3-fe1f-442c-a219-d673740482b9.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](5d1fac96-2f22-4ae9-bde2-fcad3aa88d53.md) · *ft*
+- [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](62b1b822-11cc-4faf-8344-12f8c811661e.md) · *ft*
+- [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](659397b1-dd23-4360-a080-51dc2efc9b82.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](68f31e89-f091-47b3-b743-e4431b14a4cd.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](69eb39e0-c416-47bb-a56f-84ef28a0571c.md) · *ft*
+- [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](6a656b4e-17f6-4bc8-8e4b-daf66d98cf90.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](725b0d66-63c8-4d09-86d0-bbe22f794ac0.md) · *ft*
+- [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](79b24a27-c161-444c-ad89-eaa895917384.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](89bcd0ac-12e3-463c-b0dc-8b8dc69e5273.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](8ccd07bb-792d-4d15-a815-ea920977095b.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](9229cccf-921f-4bb6-95dd-6a4de4f59ec5.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](93d1cf0a-a0b6-42c3-b0fc-6e2a95cbfb17.md) · *ft*
+- [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](9762c139-69bb-4c5c-93e5-b9360df5b90e.md) · *ft*
+- [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](a6fe912c-97c4-4f4d-ac24-8bc71562a49a.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](aa843b7c-eed6-41b8-81a6-66581ac323f1.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](af710fb9-30a8-47fa-8b85-e3773e725435.md) · *ft*
 - [Live news updates from March 16: Big banks bolster First Republic, ECB increases rates by 50bps](b3063378-174d-48cf-971f-edc296d2da14.md) · *ft*

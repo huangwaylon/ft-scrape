@@ -1,9 +1,11 @@
 # 2023-03-27
 
-80 articles · [March 2023](../README.md)
+143 articles · [March 2023](../README.md)
 
+- [Crypto groups expand in Hong Kong in bid to tap mainland China demand](84454295-0273-45fe-8199-bb520bfc81c4.md) · *markets*
 - [Letter: The headline says it all](9f484616-b29c-4a4d-bc91-4deafef211a3.md) · *ft*
 - [Letter: Defence procurement is facing threats of its own](05049c8e-3081-4336-b003-eb4925ff3450.md) · *ft*
+- [Letter: Persuasive, not fear-based, climate messaging is key](bb243683-4d39-4a78-b61d-ac0ffd29aeb8.md) · *ft*
 - [Letter: Deposit-taking banks are like nuclear power plants](c02d7d43-01a1-4697-8d6a-b8c3a50f143b.md) · *ft*
 - [Letter: Marx envisaged a special kind of monetary crisis](a9043df7-2ce9-46e1-94f7-535045e094df.md) · *ft*
 - [Twitter takes legal action over source code leak](49c06996-f5be-4580-b723-7ff7c012902b.md) · *technology*
@@ -11,74 +13,135 @@
 - [Munich jewellery exhibition comes into its own](5098c3a6-6951-4cf6-a0e3-e4e405eaab16.md) · *ft*
 - [Watchmakers court cultural connections](9a4e5b40-6d2b-4591-a0a1-a45c61a0d2d3.md) · *ft*
 - [Megan Young: ‘People ask why watch servicing is so expensive’](414f7646-5e6e-45ef-bf50-1f6bf10ee1b5.md) · *ft*
+- [Rising gold prices bring 14 carats to the fore](e32aa32f-ee4b-4638-b387-83ff7e48ffc5.md) · *markets*
 - [Deconstructed watch: Louis Vuitton Tambour Opera Automata](5c29237d-8628-4d4b-9794-0840a3a01e08.md) · *ft*
+- [Sewing Bee’s Esme Young on a lifetime of statement necklaces](5eface0b-c353-47a1-b90f-0558401f4400.md) · *ft*
+- [EU and UK ramp up talks on defence co-operation](31199fe0-c2ac-4db3-b24c-e6004c2f22f1.md) · *ft*
 - [Matthew Desmond: ‘America does so much more to subsidise affluence than alleviate poverty’](6218aa73-ae25-46fc-9503-f2f45b8db47f.md) · *ft*
 - [Martha Lane Fox warns UK policymakers of fragile business confidence](835d1fd6-721b-4a7e-97ae-89095da4d4f3.md) · *ft*
 - [Succession is painful but it doesn’t need to be](7c22c3d9-227e-4853-a86a-84e2313a7f93.md) · *ft*
 - [Strong dollar helps US buyers boost UK jewellery sales](701fbb02-c64e-4768-b850-1304fd8a607d.md) · *markets*
 - [Letter: Heseltine’s Tarzan morphs into Tolkien’s Treebeard](0744b7f1-589f-4c6e-92d5-52d9296d3944.md) · *ft*
+- [Letter: UK cannot rest on its laurels if it is to remain Europe’s tech hub](8da86d04-a860-4a68-896a-217aa3f921bf.md) · *ft*
 - [My life with Ozempic – a weight-loss diary](bffb2b15-b2a9-41ba-8cb6-7f1c94d0ec56.md) · *ft*
 - [Money market madness](570c942d-d510-4acc-8d78-51b91cbf86ea.md) · *markets*
+- [European battery makers welcome EU response to US subsidies](c0f6150f-e91f-431a-b13d-f6f6e9fb9fd4.md) · *ft*
 - [Credit Suisse’s demise: a new twist on the ‘Swiss finish’](6b9909f1-0a1f-4c4e-b11a-cc4a13991b9d.md) · *ft*
+- [A new technology boom is at hand](cb7391b2-5d17-4806-b05c-c6125129264c.md) · *technology*
+- [Rising interest rates bring German luxury property to a standstill](2db83dd2-7547-48b9-a9b6-42c08a72d410.md) · *ft*
 - [Italy’s shift away from Russian gas clashes with its climate targets](762e9d17-d5ab-41ca-9394-d668b30fb072.md) · *markets*
 - [Hedge funds scale back bets against Scottish Mortgage](7155f6ba-db10-4e0d-bcb3-9060aabdf395.md) · *markets* (equities)
 - [The Big Door Prize review — Apple TV Plus’s quirky take on destiny](581cc32c-0c53-4458-89d4-9c49b348182c.md) · *ft*
+- [Nepal was heaven for independent trekkers — so why is it banning them?](da72dfce-2e50-4ffb-bc8f-8b65435c0d61.md) · *ft*
 - [With slouchy men’s trousers, a little leg goes a long way](4e0ce64b-ea0c-4eba-9e7e-b0fbece67746.md) · *ft*
+- [Can artificial intelligence write fiction with real tension?](e898bc41-56e1-40d7-ab94-f1755082dd02.md) · *technology*
 - [Chef-patron Gregory Marchand’s guide to Paris’s secret eats](724d0493-5318-4ef7-99a1-a78f6f2e5933.md) · *ft*
+- [Wind sector faces supply chain crunch this decade, industry body warns](f324be0d-191e-4943-97fd-51a8d46e286c.md) · *ft*
 - [Orbán blocks EU treaty with developing countries over gender issues](75743db6-ec1d-4a7f-b05b-a18cedc2f6b6.md) · *ft*
+- [Silicon Valley Bank getting ratioed](009d7433-c2d7-4bae-a868-d37c3feb93d3.md) · *alphaville*
+- [Asset Management: Inside Scottish Mortgage’s boardroom bust-up](32218c7a-d0a8-4d8b-9c71-d185d3ff1ff4.md) · *markets*
 - [Pay transparency laws in US stir worker discontent](3357edab-fa67-4108-a751-424a83069878.md) · *ft*
+- [The Fed and the market are both right](2b8e2705-2361-4442-92ef-6f158283ec2d.md) · *unhedged* (markets)
 - [First Citizens shares surge after Silicon Valley Bank deal](70968033-1dbf-4e31-86a9-6271106be1fc.md) · *ft*
 - [Zero francs given](367fb252-1c73-4cea-a778-038dde043a28.md) · *alphaville* (markets)
 - [Benjamin Netanyahu delays judicial reforms after day of turmoil](4a1f74f9-c85c-45ad-bb62-d3ead2c825ad.md) · *ft*
 - [Watches and Wonders: Zenith clears fresh Pilot iterations for take-off](abf9acd9-3097-4c36-bbfc-f8f9c6c69fa7.md) · *ft*
+- [Watches and Wonders: Brands mark significant birthdays of sports models](e96ee30d-46b8-4e25-868f-37ad7e5b4415.md) · *ft*
 - [Jack Ma returns to China as Beijing seeks to lift confidence in tech sector](854b1b63-74a9-4ce4-ad60-6d1970e35a13.md) · *technology*
+- [Watches and Wonders: IWC revives the Genta-designed Ingenieur watch](072704e7-7f3e-4e6d-a4a5-f815b5e54653.md) · *ft*
 - [Saudi National Bank chair resigns following Credit Suisse comments](6b715de9-840c-40dc-bd15-beaa6e673044.md) · *ft*
 - [Deloitte told to ‘learn lesson’ as China vows tougher scrutiny of auditors](56681faf-50ec-4711-9057-c1724105cf13.md) · *ft*
 - [SNP decision day](b1e36e4d-ad35-4fb4-811d-f0026efb2b9b.md) · *ft*
 - [US bank stocks advance on mixed day for broad indices](3f0366a1-54eb-42a6-aeb3-7617c3f14969.md) · *markets* (equities)
+- [Beware of Greek lessons for AT1 bondholders](cd76f8d4-1b10-48a3-a8ee-06925f32c0ce.md) · *alphaville* (markets)
 - [So long Alkhudairy and thanks for all the quotes](3ab4fb5a-3586-4dc1-8010-0cec5489aba9.md) · *alphaville*
+- [Workers’ strikes lead to German transport system chaos](273bf6de-613a-4a5f-8bd3-b0b250d9043a.md) · *ft*
+- [The best black watches](5e561abe-e8cb-4c8d-ae01-93045fde592d.md) · *ft*
+- [BioNTech forecasts slump in sales as demand for Covid jab wanes](bdb3a125-7077-402d-9e0b-86acadcf1a26.md) · *ft*
 - [Is a green squeeze coming for ESG?](b3ebf27d-dacd-4c38-a562-a489e00c6e5b.md) · *markets*
 - [Burkina Faso suspends France 24 news channel over terror leader interview](209dbde9-b97f-4f0f-962b-9060484e7f86.md) · *ft*
+- [How China may keep subverting sovereign debt workouts](4d6efe60-e0a4-4ed0-84e5-e408428ffa05.md) · *ft*
 - [China, Japan and the Ukraine war](9aa4df57-b457-4f2d-a660-1e646f96c8cb.md) · *ft*
 - [Investors slash expectations of global interest rate rises after banking turmoil](ac91a6a5-5705-4d9f-bae8-c2b431942889.md) · *ft*
 - [Elliott scraps plans to nominate directors to Salesforce board](927a77a6-1841-45bb-9cf6-72bdb53297cf.md) · *technology*
+- [Building The Post-Neoliberal World](de1ae4d1-d9ac-42d7-8e70-f9630bb6b843.md) · *technology*
 - [Humza Yousaf wins SNP leadership election](943b627c-f0e4-401b-8125-6a86e411ff34.md) · *ft*
 - [English National Opera’s The Dead City review — lush, lavish music](36848764-1377-43c0-ba59-460485430e70.md) · *ft*
 - [Surrender your desk job to the AI productivity miracle, says Goldman Sachs](50b15701-855a-4788-9a4b-5a0a9ee10561.md) · *alphaville* (technology)
+- [St Matthew Passion, Lincoln Center review — a performance of profound purity](d00e7c61-16d9-4262-9286-d01275e5aee9.md) · *ft*
 - [Harita Nickel raises $660mn in Indonesia’s biggest IPO this year](52e4518a-6108-43fd-aa24-6e7013887f23.md) · *markets*
 - [The Met could learn from Northern Ireland’s police reforms](81fd4e8f-ccc0-40c0-aca5-70c4de43d816.md) · *ft*
 - [Fifa to increase payments to clubs for World Cup players](9a546531-a6d9-46ee-b559-a848c4138ea4.md) · *ft*
+- [Daily Mail publisher asks High Court to strike out Prince Harry hacking lawsuit](d4f7bab6-a9b4-48b9-afd8-e53678c87b7d.md) · *ft*
 - [Saudi Aramco strengthens China ties with two refinery deals](9e091abb-9463-4f7c-a78f-1b95d0e1130b.md) · *markets*
 - [Northvolt: battery maker’s volting ambition needs heavy backing](8cd6b711-f915-43fd-aff7-4939b3cc9f9a.md) · *lex*
+- [Twitter: at $20bn, the social media company is overvalued](dcccbed4-1a9a-4e7b-8f2a-dce92aa6efeb.md) · *lex* (technology)
+- [Bank deposits great and small](c34e195a-2877-4a4c-bf4e-71fbf7704ee4.md) · *alphaville*
 - [L&G: economic shortfalls provide investment opportunities](30ef4787-c5d1-427a-835b-a6ed55680a5d.md) · *lex*
+- [Humza Yousaf should beware the SNP’s new infighting habit](edde894f-854e-4fc0-84df-2a095cb7e936.md) · *ft*
+- [Final salary pensions have been uniquely horrible for UK plc](23936304-4c6c-4273-8a56-faf3a948f05f.md) · *ft*
+- [World Bank warns global economy at risk of lost decade of growth](d845249b-9191-4655-8843-dc403c1487f2.md) · *ft*
+- [Gupta’s Liberty Steel thwarted as rival snaps up Aartee Bright Bar](eb99c63b-00bd-4659-b015-0fdda0feb53d.md) · *ft*
+- [Crypto exchange Binance accused by CFTC of illegally serving US clients](bb72a4c1-259d-4d3e-a048-d02e790e38a4.md) · *markets*
+- [Generative AI set to affect 300mn jobs across major economies](7dec4483-ad34-4007-bb3a-7ac925643999.md) · *technology*
 - [German regions debate cost of a liberal refugee policy](3ce5f711-d7bb-4702-a207-ade5c52134ca.md) · *ft*
+- [Top Fed official blasts SVB collapse as ‘textbook case of mismanagement’](d60bd40a-ee57-4675-afd0-0d55e59f6bab.md) · *markets* (technology)
 - [Money pulled from eurozone banks at record rate in February](5b8386cc-7abb-40ef-8306-249b2cead789.md) · *ft*
 - [Banking turmoil eases but threat of wide and lasting impact remains](43ca7008-e1a7-4bf5-9139-e4e8cdf43d73.md) · *ft*
+- [Walt Disney’s Bob Iger sets out timeline for 7,000 job cuts](f61e8ae8-bf7a-43be-9a1e-4d99492c2dcc.md) · *technology*
+- [SVB/FDIC: favours for saviours ensure rescues ensue](354fc8e7-48ac-4265-82f5-7ca61b3c66da.md) · *lex*
 - [Scotland’s new first minister should govern for all Scots](70b67b78-42f0-4b19-91ff-43d139fe556b.md) · *ft-view*
 - [Humza Yousaf SNP win seen as ‘great opportunity’ for UK Labour party](6a2dbf0f-6c5f-41ff-bb04-10c77028f230.md) · *ft*
 - [‘Full investigation’ promised into UK wildlife haven oil spill](afcc5dcd-ced9-4334-8a17-2676d32d265e.md) · *markets*
+- [Hungary approves Finland’s Nato membership in westward pivot](56b0f697-f2b5-43dc-859e-515638aee2ea.md) · *ft*
+- [Scotland’s incoming first minister has a daunting in-tray](00950ca3-74d7-4270-8bbc-7b44f4c8841e.md) · *ft*
+- [Teaching union urges members to reject UK government’s new pay offer](c1fcd2c5-2325-4471-a20e-f5fec7b4579c.md) · *ft*
 - [First German Leopard 2 tanks delivered to Ukraine](2f3f301d-8de7-426a-94fa-8bb398ffe232.md) · *ft*
+- [Gopuff turns to rival Uber for rapid delivery help](c942be99-28fb-4fe7-9e14-6d5e12226363.md) · *technology*
+- [Western groups leaving Russia face obligatory donation to Moscow](77368014-1397-4a08-901d-1f996e66d627.md) · *ft*
 - [FirstFT: Netanyahu retreats on judicial overhaul after Israel protests](f4e7d544-e6c7-419e-82cf-5cb07d4c28b4.md) · *ft*
+- [‘Injured and hurting’: Israel roiled as Netanyahu is forced to retreat](e4524be8-c9b9-4879-8593-5d0e5543d708.md) · *ft*
 - [China to slash foreign researchers’ access to academic database](93051bff-5af8-4841-8e1f-8c9ab0cbd3fe.md) · *technology*
+- [Correction: US-China trade chart](5b964141-e816-4d37-82ad-ae39ac17f76f.md) · *ft*
 - [China grants billions in bailouts as Belt and Road Initiative falters](9b2cb53f-e6f0-479e-bb94-a2e0c8680e88.md) · *ft*
+- [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](08936ef9-7ef6-4334-ad40-2fe95dbf5c88.md) · *ft*
+- [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](1b82564a-d6c3-450f-8ba2-15a285568ba6.md) · *ft*
 - [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](2b140db7-f74b-4127-b5a8-766ac618123e.md) · *ft*
 - [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](2cc1dd0f-c634-437e-83ff-03d01dc61f1d.md) · *ft*
 - [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](37e8ed53-bcb7-4e4e-b6dc-8fe5d192b245.md) · *ft*
+- [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](388c052c-5b7d-4daa-a82f-2808a9dcfb55.md) · *ft*
 - [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](441a8370-3379-45bc-bb20-181119a9700c.md) · *ft*
 - [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](5026d247-3b75-4543-8c1e-3277489fdefc.md) · *ft*
 - [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](51566b03-a097-4fd8-8774-f37702f19724.md) · *ft*
 - [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](5dcded9f-7381-48e3-ad5e-79d0c9538a0f.md) · *ft*
+- [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](60863ad4-6015-47c0-8ff6-9f7bbd899ba8.md) · *ft*
+- [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](66ded8d6-3fe7-4efc-b9cb-75d701b8737e.md) · *ft*
 - [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](7203e466-ee6d-4d5c-aba4-9408667335e1.md) · *ft*
+- [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](74ca2496-24b3-4b62-90d0-d302123bfb2f.md) · *ft*
 - [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](7c105337-2f5b-42bf-8e6a-77c2b34722e6.md) · *ft*
+- [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](8abd8598-cf55-4c43-96bc-803f36e480c0.md) · *ft*
+- [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](8d7de23b-2535-47d6-b71c-b3a531878329.md) · *ft*
 - [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](93e734da-e167-4cf5-9591-0b285f1a4568.md) · *ft*
+- [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](a83b28f1-abd0-40fa-9af2-09fb72040284.md) · *ft*
+- [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](a9193523-0859-42f0-abb6-4b91500f0fc5.md) · *ft*
+- [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](ae66bb24-a509-46d5-a543-0cbba071788d.md) · *ft*
 - [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](b5a2d2f6-70db-4617-b6db-65ffd7c9e810.md) · *ft*
 - [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](bbb1286d-d681-4582-a7e9-c49b7f196279.md) · *ft*
 - [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](c1642425-ba77-4793-9557-4b21830be30d.md) · *ft*
 - [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](c1db6f89-65a1-410a-a26f-6bd13a269e09.md) · *ft*
+- [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](cd3cd3b2-78aa-48b8-bc30-ccf18da04f29.md) · *ft*
+- [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](cd5ff1aa-c6a8-43f0-a738-fdd3cafc3fe7.md) · *ft*
+- [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](d0c3b7f9-922e-464f-94ad-35610ed83376.md) · *ft*
+- [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](df315c8a-96ac-4b02-ae95-c1561cbbfc07.md) · *ft*
+- [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](e4ed0378-c62d-42f8-991b-aa69096462cd.md) · *ft*
+- [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](e608528d-f1d3-48ad-a059-65c5e4aac974.md) · *ft*
+- [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](f3cf38ed-37ce-4867-be94-8619662aa68b.md) · *ft*
 - [Live news updates from March 28: Dimon to be deposed in Epstein lawsuits, Alibaba to split into six](f441c181-ee4f-4e54-b211-2dd11698d48a.md) · *ft*
 - [Letter: Toxic leasehold tenures is why English don’t buy flats](7a003914-9d5f-43a6-8e44-7d894497ccc4.md) · *ft*
 - [Correction: Elisa­beth Reyn­olds](7e724883-5cf2-4599-a4be-ed3025857cf0.md) · *ft*
 - [Letter: Recalling Bierce’s satirical definition of a corporation](a5983a64-91c9-4fa5-bdf8-b7ba5edd094f.md) · *ft*
 - [Letter: On Ukraine and Arctic trade, Xi plays long game](2129af99-1211-49da-b0d1-0d3babc3ba32.md) · *ft*
 - [There are signs wages in Japan are finally on the rise](bc4e738f-4ac6-49dd-b50a-b4e7ef9e2382.md) · *ft*
+- [Fruit and vegetable shortages push UK food inflation to record high](0442f782-a3d3-41c9-9c09-46f96967a7d5.md) · *ft*
+- [Where to experience indigenous culture and cuisine in Melbourne](ada20e28-daac-42f4-bfa6-1090670297ae.md) · *ft*
 - [Letter: A short squeeze is not price manipulation](35456238-4b49-4b66-ae81-b85cd2162e56.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-03-05
 
-73 articles · [March 2023](../README.md)
+76 articles · [March 2023](../README.md)
 
 - [Chinese regulators probe large Covid-related writedowns](b0b5a8cb-c769-44ba-807c-52c5c8cb8393.md) · *markets*
 - [The politics of deglobalisation favours the robots](cc7ecf4d-4661-4756-bbee-376f58c2179d.md) · *technology*
@@ -20,6 +20,7 @@
 - [European industrialists question focus of energy subsidies](5f147e0e-9613-4eaf-a741-a5fc758df32d.md) · *ft*
 - [Global commodity trading earnings reach record $115bn](f2edc559-2c2c-4bef-9b36-67c4cd19aa67.md) · *markets*
 - [US-listed tech companies face cash crunch after burning through billions from IPOs](eb9b68a4-5a98-425f-8f10-157258eaac7b.md) · *markets* (equities, technology)
+- [Iran agrees to reinstall IAEA cameras at nuclear facilities](dd30117b-1fb8-43d1-b6ee-3ad180d44edc.md) · *ft*
 - [The US Chips Act becomes a Christmas tree](15f23ffd-e83a-4c24-b770-91719308957c.md) · *ft-view* (technology)
 - [The UK economy has two regional problems, not one](5b1c5cc4-6961-4bbc-9132-ac6472796395.md) · *martin-wolf*
 - [Is the US jobs market still booming?](d7e8e12b-a5d7-4247-be25-977477da7c22.md) · *markets*
@@ -72,6 +73,8 @@
 - [Live news updates from March 6: Taiwan’s president to visit US, Tesla enacts second price cut of 2023](c26034bb-3d1d-43d2-bf82-1252f45b6c05.md) · *ft*
 - [Live news updates from March 6: Taiwan’s president to visit US, Tesla enacts second price cut of 2023](c675e7ca-e905-4d4f-9f54-18383a331a72.md) · *ft*
 - [Live news updates from March 6: Taiwan’s president to visit US, Tesla enacts second price cut of 2023](c734f727-e5e4-4440-8a2c-55e079aa9bdd.md) · *ft*
+- [Live news updates from March 6: Taiwan’s president to visit US, Tesla enacts second price cut of 2023](d9e3ed98-f083-4742-ac99-34747e6f2d05.md) · *ft*
 - [Live news updates from March 6: Taiwan’s president to visit US, Tesla enacts second price cut of 2023](e218390b-f70d-4280-8eab-f2ea60b5e769.md) · *ft*
 - [Live news updates from March 6: Taiwan’s president to visit US, Tesla enacts second price cut of 2023](ee1e99c5-faec-471b-938a-561713bcc769.md) · *ft*
 - [Live news updates from March 6: Taiwan’s president to visit US, Tesla enacts second price cut of 2023](f770cb57-1305-4fe0-9e25-afdeb6bf07d4.md) · *ft*
+- [Live news updates from March 6: Taiwan’s president to visit US, Tesla enacts second price cut of 2023](fb2cdd81-e96b-4813-bdc1-47f911c37ce3.md) · *ft*
