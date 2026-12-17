@@ -1971,5 +1971,85 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "50a3e220-fad2-4be0-b352-70d637bb9e20": {
+    "firstSeen": "2026-12-17T13:15:56.947Z",
+    "feed": "world",
+    "title": "RBC aims to elbow in to Wall Street’s lucrative hedge fund servicing business",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "dcc14dd8-9463-4a51-ac23-97449b39a261": {
+    "firstSeen": "2026-12-17T13:15:56.947Z",
+    "feed": "world",
+    "title": "EU prosecutors raid headquarters of Spain’s far-right Vox in fraud probe",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "e6a04833-d4a2-4c36-946a-9e1c6dc51b18": {
+    "firstSeen": "2026-12-17T13:15:56.947Z",
+    "feed": "world",
+    "title": "Wall Street builds an assembly line for injury lawsuits",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "8350bdbc-fb23-4391-a493-c7a3f94c9f21": {
+    "firstSeen": "2026-12-17T13:15:56.947Z",
+    "feed": "world",
+    "title": "Bank of England holds rates at 4%",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "40303be3-8633-4a75-a386-139af4f9093d": {
+    "firstSeen": "2026-12-17T13:15:56.947Z",
+    "feed": "world",
+    "title": "Burnham’s 10-year plan: the key points",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "ecc1e7e5-8c94-4aa6-9e02-9f90ba34d6b9": {
+    "firstSeen": "2026-12-17T13:15:56.947Z",
+    "feed": "world",
+    "title": "Ikea to open up to 300 smaller stores across Europe",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "467c1566-d883-44da-8f99-6ee99033cba4": {
+    "firstSeen": "2026-12-17T13:15:56.947Z",
+    "feed": "world",
+    "title": "Burnham vows to replace House of Lords",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "48f9404c-eab0-4511-9383-52dafcc90fb6": {
+    "firstSeen": "2026-12-17T13:15:56.947Z",
+    "feed": "companies",
+    "title": "Moderna shares jump on promising bladder cancer results",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "9e4dd02c-427a-4efd-b92a-b1d263303ad2": {
+    "firstSeen": "2026-12-17T13:15:56.947Z",
+    "feed": "companies",
+    "title": "Is the market too bearish on oil?",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "56f0dd0d-1fc4-4522-8d7d-39e2e2191bbb": {
+    "firstSeen": "2026-12-17T13:15:56.947Z",
+    "feed": "technology",
+    "title": "Five gadgets that make great stocking fillers",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

@@ -1,6 +1,6 @@
 # 2026-12-17
 
-39 articles · [December 2026](../README.md)
+49 articles · [December 2026](../README.md)
 
 - [Blair fumed after being told bombing Taliban would not be legal, papers show](afd50009-4667-4838-a794-ed05ac4176c0.md) · *world*
 - [Anthropic data centre partner pays steep borrowing cost on $5bn debt sale](6fbf3c08-04f2-4a45-9553-7e4ffdb92c02.md) · *home*
@@ -30,6 +30,7 @@
 - [Donald Trump vetoes bill to release more Epstein files](ff204306-3043-48f3-b521-2dbd0bdcd169.md) · *home*
 - [Reliance and Repsol join forces to drill Venezuelan oil](efbbbf96-8920-428d-8816-324e23da71a5.md) · *world*
 - [Europe’s monetary plumbing](d7d65b4f-bce8-44ab-89ef-91538baa852c.md) · *world*
+- [Andy Burnham vows to replace House of Lords](467c1566-d883-44da-8f99-6ee99033cba4.md) · *world*
 - [Imperial Brands rejects £28.8bn bid from rivals](37b6cf99-d475-418b-acdf-57400f3a30b0.md) · *home*
 - [Poundland bought out of administration in rescue deal](288408b6-8bec-4e3c-8063-f727bb3b0fdf.md) · *companies*
 - [Tech’s AI rollercoaster set to ride into 2027](fabfd11a-fb87-42d1-b28f-1fe9158394fa.md) · *companies*
@@ -40,4 +41,13 @@
 - [EU fines TikTok almost €2bn for being too addictive](cdc92a44-2db5-48e3-963c-b3421eb0bb69.md) · *home*
 - [‘It was an apocalypse’: how a Serbian arms factory exploded](34e6a049-fb49-4da2-8106-f8fcebd855e6.md) · *world*
 - [Chinese non-exceptionalism](ee0138ed-5246-4cab-9e71-d727df3e227b.md) · *world*
+- [Five gadgets that make great stocking fillers](56f0dd0d-1fc4-4522-8d7d-39e2e2191bbb.md) · *technology*
+- [Is the market too bearish on oil?](9e4dd02c-427a-4efd-b92a-b1d263303ad2.md) · *companies*
 - [Bank of England holds rates steady at 4%](dfed6b96-75fa-4269-a9f5-87b4fc890cfb.md) · *world*
+- [Ikea to open up to 300 smaller stores across Europe](ecc1e7e5-8c94-4aa6-9e02-9f90ba34d6b9.md) · *world*
+- [Burnham’s 10-year plan: the key points](40303be3-8633-4a75-a386-139af4f9093d.md) · *world*
+- [Bank of England holds rates at 4%](8350bdbc-fb23-4391-a493-c7a3f94c9f21.md) · *world*
+- [Wall Street builds an assembly line for injury lawsuits](e6a04833-d4a2-4c36-946a-9e1c6dc51b18.md) · *world*
+- [Moderna shares jump on promising bladder cancer results](48f9404c-eab0-4511-9383-52dafcc90fb6.md) · *companies*
+- [EU prosecutors raid headquarters of Spain’s far-right Vox in fraud probe](dcc14dd8-9463-4a51-ac23-97449b39a261.md) · *world*
+- [RBC aims to elbow in to Wall Street’s lucrative hedge fund servicing business](50a3e220-fad2-4be0-b352-70d637bb9e20.md) · *world*
