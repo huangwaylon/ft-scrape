@@ -1,7 +1,8 @@
 # 2023-02-01
 
-132 articles · [February 2023](../README.md)
+159 articles · [February 2023](../README.md)
 
+- [Letter: UK research may take years to restore EU collaboration](748b44d7-4efe-44db-8e9c-004417f544ec.md) · *ft*
 - [Letter: Showing bots the error of their ways is the easy bit](82a3a5f2-59df-4f44-a1cd-ae14407885d0.md) · *ft*
 - [Letter: Surreal by name . . .](3bdc17e9-d7d7-4b72-9aa7-6145b79542d5.md) · *ft*
 - [Letter: Questions raised by the Wagner vs Bellingcat case](f5a611ec-04f4-44f8-9687-9570b7f7393b.md) · *ft*
@@ -14,6 +15,7 @@
 - [‘Extreme leverage’? Adani’s debt-driven expansion under scrutiny](ba4f4249-c445-4369-a8fb-e7b0b0c13055.md) · *ft*
 - [UK in economic decline on third anniversary of Brexit](e429bf35-2818-4605-81c6-f2d9e27431d5.md) · *ft*
 - [Letter: Russia’s east Slav identity will shape Putin’s successor](6f544ccb-78d4-43cd-a8b9-575efbe66d7c.md) · *ft*
+- [Letter: North Korea is probably more than a match for the South](0e60c818-95c8-4fc8-86c6-7085e8c8b321.md) · *ft*
 - [Letter: Argentina and Brazil should heed fate of the Bolivarian ‘sucre’](245d9fb5-76cc-48c8-a3ed-39a42a77309a.md) · *ft*
 - [The secrets of the Mercedes-Benz Holy Halls](984b03c7-01be-4983-84df-383de701b106.md) · *ft*
 - [Statistical sidelines — an Amy Hwang cartoon](8a1912e2-1e07-42c5-98ab-0af6cfd39d0f.md) · *ft*
@@ -22,7 +24,9 @@
 - [McDonald’s court ruling turns up heat on corporate executives](d4528dfd-dc8e-4e83-ae0b-04c56d9e28f9.md) · *ft*
 - [Why it’s finally time to take a look at Japan](95e94687-9ab9-476b-aeb9-19505b2416a9.md) · *markets* (equities)
 - [Joe Biden and Kevin McCarthy express willingness to continue talks over US debt ceiling](d866a5c1-858f-41a5-b7c0-6ea621343bef.md) · *ft*
+- [Federal Reserve shifts to quarter-point rate rise but warns of more to come](03b5354d-ad3c-4bfd-b1cc-c64d46dfdf28.md) · *ft*
 - [YouTube Shorts takes on TikTok in battle for younger users](300cb0dc-35d4-428a-aac4-45b1f140fc11.md) · *technology*
+- [Jupiter at odds with rivals over involvement in Adani share sale](1c34e051-6d7a-4a05-9b17-fac57870268b.md) · *ft*
 - [Blame the billionaires? French left protests against Emmanuel Macron’s pension reform](ea220596-5e99-46f9-b194-43718b04b830.md) · *ft*
 - [Saudi Arabia seeks place on tourist map with ambitious foreign visitor push](710ee501-e8b4-450e-ba19-298dae122ea4.md) · *ft*
 - [Liquidity loses top slot as investors’ biggest concern after six years](c5e118e9-8125-48e5-8e90-879939837d3a.md) · *markets*
@@ -42,6 +46,7 @@
 - [Etc Venues bought by US rival to tap into remote working shift](de738ae3-1e77-4328-844a-33dd3638da5b.md) · *ft*
 - [Adani sell-off tops $90bn as share sale fails to ease crisis](c1d6c606-966a-47a1-8cd2-f72492abc81a.md) · *ft*
 - [Vodafone ‘can do better’, admits chief](3376da27-56e3-49a3-97a5-8a10a553abda.md) · *ft*
+- [GSK bullish on 2023 as earnings surpass expectations](658adf88-0448-4a51-aff7-adf7952a3aca.md) · *ft*
 - [Chain of problems cramps Tories’ bid to win back younger voters](723446fe-8dc8-4a56-91cf-da1dff3a5537.md) · *ft*
 - [US stocks jump after Fed announces smaller rate rise](b79cee7c-7b4d-4931-9637-e6d729410cbb.md) · *markets* (equities)
 - [This is a really trashy rally](f5a3a39f-d079-4b54-a3b8-b874c628f386.md) · *alphaville* (markets, equities)
@@ -51,8 +56,10 @@
 - [UK rail industry makes fresh push to end protracted strikes](3edd6ebd-14f8-4043-8c55-63c8a7969485.md) · *ft*
 - [Czech president-elect says west must accept China is ‘not friendly’](df41b4a8-97f0-4e20-9ef4-4a53c0ab8f30.md) · *ft*
 - [Alexa Chung on the unpolished appeal of Indie Sleaze](a82ae431-f7cf-4bee-9e43-ff58ed77fe96.md) · *ft*
+- [Pecan, cashew and hazelnut tart with a crumbly oat crust — a Honey & Co recipe](53d5a541-b36b-418e-b867-7ea76e0d93e0.md) · *ft*
 - [The corporate world is losing its grip on cyber risk](78bfdf29-1e20-4c12-a348-06e98d5ae906.md) · *technology*
 - [Darktrace announces £75mn share buyback after short seller attack](e82bdd58-1c70-4844-97e8-b4978d94ab7e.md) · *markets* (equities, technology)
+- [Norway’s KLP walks away from Adani Green Energy](0d18140e-2ed4-490c-b586-0e84e208b33b.md) · *markets*
 - [Chelsea FC’s transfers splurge pushes Premier League to new spending record](33fa64d2-8dfb-48a1-8176-efe1e9724112.md) · *ft*
 - [Scandal-hit care home group Orpea reaches deal to restructure debt pile](73fad252-b6f4-40ea-b821-1debafe57eea.md) · *ft*
 - [Pope uses Africa tour to call for peace and end to ‘economic colonialism’](d84da405-4110-460d-a598-016de4e9ab13.md) · *ft*
@@ -60,18 +67,22 @@
 - [Bank of England to set out ‘steady state’ measures for LDI market](2479d5ee-1136-479d-9300-38417bd62b2b.md) · *markets*
 - [The Lex Newsletter: European banking is having a time to shine](28784adf-73a6-4904-972d-65c2384093a3.md) · *lex*
 - [Russia denies US allegations it is violating New Start nuclear treaty](8063d76b-ed19-4fc0-b162-cc27a225ebec.md) · *ft*
+- [Conservatives are forced to face the economic case for net zero](6ac36f4d-6049-4de0-8e45-d32852b84557.md) · *ft*
 - [Octopus signals plunge in UK taxpayer bill for Bulb rescue](c229be4b-ae31-47bd-ab28-05b5d22d7f36.md) · *ft*
 - [UK unveils wide-ranging plans to regulate crypto industry](6f5539f7-19ff-419b-8a64-5ed528de5abf.md) · *markets*
 - [That shrinking feeling: TV’s uneasy relationship with therapy](ee0c25a3-0942-474a-b54c-b050e2a4498c.md) · *ft*
 - [Lebanon devalues official exchange rate by 90%](f37617e1-098b-459f-9502-50ffb50c6c0c.md) · *markets*
 - [Power pricing: dual-market model would serve customers better](f8ef332f-fe80-4dd0-a3fb-cffad518fe65.md) · *lex*
 - [India stocks/Adani: recurring scandals weaken recurring returns](b9d6e0ae-5bab-416e-b9f0-933ed192e940.md) · *markets* (equities, lex)
+- [Labour accuses Rishi Sunak of being ‘too weak’ to sack Dominic Raab over bullying claims](25edb833-be5d-466d-88ba-7aba93e5563d.md) · *ft*
 - [Bill Gates loves trash](77e57e96-4eb6-4ab4-ba97-69d3a40269dc.md) · *alphaville*
 - [Cyber attack at financial data group Ion affects derivatives trading](35b357f6-bbb9-46b1-9b46-34bc2d60eb75.md) · *markets* (technology)
 - [NatWest boss refuses to attend parliamentary hearing](a1d389a2-e7c4-469d-a169-1f4c0e6f99e1.md) · *ft*
+- [Hot property: five homes for sale in Bath](6881d16b-e4c4-4b2d-a798-cc647037f260.md) · *ft*
 - [What a perilous flight from North Korea tells us about digital connections](2e9702c1-7b97-48f6-b0e0-99a2c23e7764.md) · *gillian-tett*
 - [Vodafone/Elliott: activist seeks an opportunistic gain from tower sale](670193f3-0a42-4164-ace0-98c11eb0b504.md) · *lex*
 - [Eurostat: Das Numberwang!](66b1cc59-b87c-4498-8c15-97dadd0ff2af.md) · *alphaville*
+- [Orpea: shareholder wipeout proves folly of leveraged care homes](ea59e516-b65c-439b-986e-a210460f7164.md) · *lex*
 - [The perils of oversharing your job online](005cceac-b80a-4942-977e-fbffeb0179b9.md) · *technology*
 - [BREIT only met a quarter of January’s redemption requests](5208a661-24b4-409f-a225-0ed78876cfc5.md) · *alphaville*
 - [Adani Enterprises calls off $2.4bn share sale](8bcfa5f9-32bd-40b6-b49b-55e861cab6d6.md) · *markets* (equities)
@@ -86,15 +97,22 @@
 - [The return of the ‘British disease’](d0ddd1b9-731f-42db-b206-af5c5162d7ab.md) · *ft-view*
 - [Inflation adds to the picture of an improving eurozone economy](2800abf1-6979-47c0-9f18-cf2382a8d07f.md) · *martin-wolf*
 - [Peloton: cycle turns as hardware business looks to software](c8ac7d9f-50dc-42f8-a8e6-9950270391d3.md) · *lex*
+- [Airbus and Qatar settle bitter A350 paint dispute](16d85cc9-09bb-465e-9443-d89b641a2104.md) · *ft*
 - [The world lacks an effective global system to deal with debt](d767580d-2db3-43f2-a509-2b29eb81003a.md) · *ft*
 - [Fears grow over fate of 800 jobs at British Steel](0f0ee71b-7d7a-46ad-aaf4-86a5f63234c2.md) · *ft*
 - [Leaks pose danger to UK-EU deal on Northern Ireland trading regime, says Brussels](5d2cd181-48fe-40b4-a309-8523943d25af.md) · *ft*
 - [Amazing grace (periods)](3483ef2f-5d5f-4f2d-9c6b-56ae04a5e5ac.md) · *alphaville* (markets)
 - [Goldman to fund meagre payouts to banks hammered by Archegos collapse](ce55c5a1-0156-49eb-9cd0-cd6d29bebb2d.md) · *ft*
+- [Register of UK property held offshore lists 40 owners under sanctions](226ebb6f-2285-474b-94c4-9053a8d54da9.md) · *markets*
+- [FirstFT: More dovish Fed chair raises investor hopes](9dcbb432-3ba5-4814-a354-75a86073ba5d.md) · *ft*
 - [KKR offers to buy stake in Telecom Italia’s fixed-line business](ea7e8a8d-7fa9-4654-8312-0e372eea0619.md) · *markets*
+- [White House draws fire from climate groups over Alaska oil project](0ae8c7ac-fcd7-4dad-a96e-dbf46a8a9520.md) · *markets*
 - [China Belt and Road dreams fade in Germany’s industrial heartland](bcd705ca-e46c-44f4-a1d6-ea8a9d8e2795.md) · *ft*
 - [Student writing competition: education and your future](c730d065-46f8-44e2-a985-40ca0cd3c9f9.md) · *ft*
+- [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](00e60528-bf1f-403d-a530-5d96bb8466f1.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](03af40ab-7195-42de-aaf5-e6147641ff86.md) · *ft*
+- [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](0b4377bb-1ab2-419c-b051-179b5b2276b6.md) · *ft*
+- [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](0c2988d1-b2a0-4a5f-b11d-c347993eb63a.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](14759a0c-3b89-4c31-a2c2-12446016b7ca.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](1d85fbfc-9786-4911-aaeb-442f5150c230.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](2347f2e2-5c8f-46ac-9d66-5ec0f8761bed.md) · *ft*
@@ -106,6 +124,7 @@
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](65831879-341e-42c5-967d-71d7850c0663.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](66485d6c-44de-450f-a548-0707aa5d8438.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](66fc9380-4e03-4cb2-bc81-b17275f55a34.md) · *ft*
+- [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](672a98f9-3b41-497e-aa78-4dac3ec36dfa.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](69bfcd3d-4f54-4606-bbef-83c9f80df6cf.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](74ea996c-894f-4644-a303-d1d7e5ac7357.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](76010a62-3604-49f5-8ebb-b19197b19aa2.md) · *ft*
@@ -120,16 +139,24 @@
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](92ac519c-fb59-4089-8432-6b9e7517da0c.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](94ff915e-82dd-4a5f-8bbe-7b5d79738965.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](9a293e88-31ff-457c-9cf3-43ba3d8bc77d.md) · *ft*
+- [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](9c9c9492-a14c-49d2-8e5f-57e0ed94abe8.md) · *ft*
+- [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](a610932f-3712-4358-8630-ec9430e551e4.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](a73dbc01-ce7a-4a44-b9c3-e286b0bd2d27.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](acbcd1bd-0c01-4600-a72b-82566eaecef7.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](adc98a05-d66d-4c3a-91b6-c27424ea80de.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](b0921025-ee51-4935-bef9-2b1182bb5ca0.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](b48e9f23-3508-4c15-a673-6ec9e0e78d0d.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](b642f542-c437-43ea-b827-e845eaa8e59f.md) · *ft*
+- [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](bef22df7-0b8b-42e5-a315-dae52691d112.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](bf91c212-731b-4ae4-959c-50b53801f8a3.md) · *ft*
+- [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](c1e004ba-effd-474c-ad8b-9d0ee9238d6b.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](c23981b2-e965-4c86-824a-1b39cb56bdd9.md) · *ft*
+- [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](c2c76a1e-509d-4f4b-86aa-b6858281db2a.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](c3405d5a-d6ef-46b5-ad18-61cf2bb698d6.md) · *ft*
+- [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](c374dc68-a01c-4f9d-9883-6945af6f1d09.md) · *ft*
+- [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](d75b46fa-088c-4cf3-9dd8-66f484346a68.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](dbbfb411-efb7-4d6f-9eac-60cfc7a15aab.md) · *ft*
+- [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](dcf1d8e6-6ae8-422b-b5b2-ac8567bc259d.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](e5350916-7e80-4e78-b125-4f4829aec9b5.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](e57f9298-f42c-4c38-a50b-da96618b6fe7.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](f7c6d35f-9c18-48c9-9c2e-49dcbb82249d.md) · *ft*

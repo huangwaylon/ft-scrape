@@ -1,10 +1,11 @@
 # 2023-01-25
 
-133 articles · [January 2023](../README.md)
+140 articles · [January 2023](../README.md)
 
 - [Letter: Worries over loss of dollar dominance are overdone](e7024f2b-1e25-4bf2-9467-f842a772de0c.md) · *ft*
 - [Letter: Why it is right to be cautious on arming Kyiv](3d5a4179-11ec-4eb4-abea-1a75b393365d.md) · *ft*
 - [Letter: Chancellor’s stance leaves this reader baffled](24388950-1efc-465c-a563-0cd189cc47c0.md) · *ft*
+- [FT Crossword: Number 17,314](42269298-0ae8-4b09-8c67-d08c498175f1.md) · *ft*
 - [Ukraine seeks Leopard 2 tanks in face of German resistance](66edc833-b44e-4cbf-a450-1f6fa893a77c.md) · *ft*
 - [Kepco debt crisis exposes South Korean vulnerabilities](3533347c-cd50-4e42-bd15-e48173b003d7.md) · *ft*
 - [UK infrastructure bank criticised for misdirecting project funding](6b9f1e8f-0feb-4c45-b625-d42fa85c2953.md) · *ft*
@@ -44,6 +45,7 @@
 - [China’s reset](1795d723-d821-4a36-9bde-db8ebd644cd0.md) · *ft*
 - [Rich People’s Problems: Should I sell my alpine ski apartment?](eadcbae5-6223-48ea-ab9a-f83b0266380a.md) · *ft*
 - [Microsoft cloud business holds up](ada7b67c-9c58-4373-8478-05a1a73160c1.md) · *ft*
+- [Microsoft cloud business holds up](a519cb01-4467-4820-ada6-680d2300acb0.md) · *ft*
 - [Why migration is back as Europe’s most intractable crisis](a216a53f-8f18-4398-a544-037ca92f8d04.md) · *ft*
 - [Further reading](316b4933-f068-4a63-9dfc-a4d78d29df66.md) · *alphaville*
 - [Risk on, economy off](9a1f95a0-7b19-4af6-8691-f32be544f460.md) · *unhedged* (markets, technology)
@@ -85,6 +87,7 @@
 - [Bank of Canada signals likely pause in tightening after latest interest rate rise](952fef21-3212-4f40-8390-94dde12c0652.md) · *ft*
 - [What I learnt from talking to Google about chatbots](480ba8a0-8e04-404d-9dce-419e961aa9c1.md) · *gillian-tett* (technology)
 - [Schools should teach curiosity, not careerism](1c3c5f21-6826-46c8-997a-7c9a586fc6a2.md) · *ft*
+- [JD Wetherspoon’s efforts to sell pubs hampered by tough property market](6832d99d-05a4-4995-9a7a-9d77546038d0.md) · *ft*
 - [UK to probe how Wagner founder hired lawyers despite sanctions](eb546ced-57ab-4d11-b6db-1416637b89e7.md) · *ft*
 - [Washington’s perilous debt ceiling impasse](764f4b31-a59c-4f91-ac76-145e6c70ea3f.md) · *ft-view*
 - [News Corp: value-hunting minorities outFox the Murdochs](92bbec5a-69ee-4ff7-a598-c62e5fcbafe7.md) · *lex*
@@ -95,6 +98,7 @@
 - [Lockheed Martin ready with F-16s as Ukraine’s allies revive debate over fighter jets](88d19145-5235-45e4-80e6-ade3530060d2.md) · *ft*
 - [UK to make ‘failure to prevent fraud’ a criminal offence](b8dff949-b18b-4172-9370-362ff7ea687f.md) · *ft*
 - [Tesla shares jump after Elon Musk signals ‘potential’ for 2mn car sales this year](391d5450-fbd6-4a12-951e-61a376113014.md) · *ft*
+- [FirstFT: Trump Facebook ban lifted](f543a1ce-73ad-4e57-8ae7-812e31250ded.md) · *technology*
 - [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](0685788d-54b0-4f74-a195-4cd865cc4021.md) · *ft*
 - [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](13b93b13-a9fd-4fe7-a960-047106ccc21d.md) · *ft*
 - [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](14230a9b-e603-4c8c-ba92-11acb03f4232.md) · *ft*
@@ -126,12 +130,15 @@
 - [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](c11587dd-d8fc-424e-8b52-534665daf4de.md) · *ft*
 - [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](cacefed4-48d9-4d4c-88f0-3b5ce6a01cbe.md) · *ft*
 - [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](cc931e68-ee1d-4bf0-90ff-95cab6a33c28.md) · *ft*
+- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](d1f21132-7426-4217-94e0-a7556166697c.md) · *ft*
 - [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](d43534a6-5676-40d5-a4ca-27ff06f8a1e8.md) · *ft*
 - [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](dc2ac95d-fb6b-45a4-8485-12f35c11841d.md) · *ft*
 - [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](dd0e0d27-df66-46fe-9305-8ad45f9877f5.md) · *ft*
 - [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](dd446647-4c05-4f10-b3f9-fce6a1d540b0.md) · *ft*
+- [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](e16a35b3-227f-46ec-9815-9fd0935c3e31.md) · *ft*
 - [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](e68d659e-42e8-4402-875b-5b4fd36bd597.md) · *ft*
 - [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](f8284773-56cb-476e-88cd-55dec99abfdf.md) · *ft*
 - [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](f9e4c5a8-709f-4171-8a2f-b513d69862a7.md) · *ft*
 - [Live news updates from January 26: LVMH posts record profits, US GDP growth slows](fa9d4c0d-a720-48ce-8096-8b7850609dd4.md) · *ft*
+- [Meta to reinstate Donald Trump’s accounts on Facebook and Instagram](418244e7-9bef-422e-b083-f7f4529f4a93.md) · *technology*
 - [Correction: Nikki Yeoh](9c3acb35-20c3-4b95-8653-289eac4f6a14.md) · *ft*

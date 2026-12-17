@@ -1,7 +1,8 @@
 # 2023-01-12
 
-146 articles · [January 2023](../README.md)
+155 articles · [January 2023](../README.md)
 
+- [Letter: Critique of Ireland’s bid to woo immigrant investors](8031c15c-cb17-4648-8da0-3460ed0a74f7.md) · *ft*
 - [FT Crossword: Number 17,303](cc158777-c7b6-4cce-9b6f-8b66055958b5.md) · *ft*
 - [Letter: US voters have had enough of Republican histrionics](396f146c-762f-4620-ac11-9181fd4c0e73.md) · *ft*
 - [Letter: Developing countries need a new economic model for global aid](6eb3a187-a7ff-46b8-8508-c9f0a9398b97.md) · *ft*
@@ -13,6 +14,7 @@
 - [UK doctors call for simplification of visa rules to stem GP shortage](20bd809d-e9cb-44af-a9db-14969f918c4a.md) · *ft*
 - [Special counsel to investigate files found at Joe Biden’s home and office](b1d3f01a-91dd-417b-9700-ee514f725c05.md) · *ft*
 - [Floods devastate swaths of California](c7ea2ee8-dbba-4f33-b00e-cc04e10c4cda.md) · *ft*
+- [Moscow’s military reshuffle](fd4699d2-8494-4f48-834f-2b4cd773d564.md) · *ft*
 - [Assassination attempt underscores criminal hold over South Africa’s Eskom](f9b9b804-176f-48e5-9be9-7856a4209605.md) · *ft*
 - [Riots add to investors’ fears over Brazilian politics](ebfa2685-48df-45df-af52-cffb872cb00b.md) · *markets* (equities)
 - [Further reading](a534ff9f-4f5e-4ed6-abf3-35cbae2232d0.md) · *alphaville*
@@ -36,6 +38,7 @@
 - [Four art exhibitions to fire up winter](62adf915-a68c-4ca0-bfbf-7619b621d14a.md) · *ft*
 - [Saudi Aramco bets on being the last oil major standing](513b770b-836b-472b-a058-3e4a95437c69.md) · *markets*
 - [Robert Habeck was Germany’s most popular politician. Then he took office](2f481fec-c694-4d9c-a6a8-989e9f3c50c7.md) · *ft*
+- [America’s hard right](84055834-56e8-4cb7-9462-b3f96bc51615.md) · *ft*
 - [How Sweden’s liberals were left holding the EU state aid bonanza baby](95a071e3-4b8b-402f-be07-1511340b2724.md) · *ft*
 - [The uneasy US housing stalemate](ec6d673f-2c49-4ec6-ae72-6ab2e5e1f865.md) · *alphaville*
 - [Japan, inflated](d1c0f553-3988-4cca-bc2f-bff2248683a8.md) · *unhedged*
@@ -44,6 +47,7 @@
 - [Centrica forecasts near eightfold rise in earnings after energy prices soar](2a1c0de7-d2e0-44aa-8265-bc3bafb1e354.md) · *markets*
 - [TSMC gives cautious outlook despite strong earnings](077f9665-4fd1-4c3e-aae6-b3fe4071e503.md) · *technology*
 - [UK inflation may not have peaked, warns Tesco chief](fcf765a1-133b-44f9-8adc-ad0c9a2fd17f.md) · *ft*
+- [US stocks rise after inflation report](72bd0df3-4815-40ae-90f9-724a7dcd2285.md) · *markets* (equities)
 - [Sunak and Starmer are scarred from their defeats by populists](9c849696-95b8-4427-bbd6-893fd0467880.md) · *ft*
 - [Nigeria’s $53bn wayward means](39a7f29c-3c5b-449d-8eb7-b26cf842748d.md) · *alphaville*
 - [Ubisoft shares plunge after forecast cut](626c9535-bf43-4d91-9626-baf2f0a6c0fd.md) · *technology*
@@ -52,6 +56,7 @@
 - [My Father’s House by Joseph O’Connor — rebel with a cause](b34f89e2-5365-4cb8-a1b2-07cce4d9b1c6.md) · *ft*
 - [Restaurant review: St John, Marylebone — ‘breathtaking’](1cfd67e0-0cfb-4de8-999f-f7aaad8a9fbb.md) · *ft*
 - [How the right tore themselves apart](0ddd5fda-f20c-446e-a7b0-649a90431941.md) · *ft*
+- [Shipbuilders enjoy record orders for LNG tankers](6dc5768b-7660-4cf9-99b8-3bb3605a8966.md) · *ft*
 - [Halfords warns on profits after staff shortages take toll](57a5d341-11e1-41a1-be2f-f7dce47416f1.md) · *ft*
 - [BYD aims to become India’s second-largest electric-car maker](07af69d2-a685-4ec0-b8e1-7f5b362627bb.md) · *ft*
 - [The oil lobby’s 2023 priorities](d42d4f7b-1179-4a27-bf96-68469adba6f2.md) · *markets*
@@ -89,6 +94,7 @@
 - [UK retail: barring humbug, Christmas sales have gloomier tale to tell](f1aaacce-c32a-47bd-a01c-856c291863c2.md) · *lex*
 - [Madrid region steps up Spanish tax war with new investor incentives](13658cb7-6575-4d50-ad25-b83961e3ff49.md) · *ft*
 - [Crypto lender Nexo under investigation in Bulgaria](751e208f-31a7-424e-ab39-a98d55cd7015.md) · *markets*
+- [FT readers’ own AI-generated art](810ae6e1-5724-4985-9287-36e378c2b748.md) · *ft*
 - [New policy idea: give older workers money. Because why not?](d3a4be80-6261-46f2-8820-b3114242de91.md) · *alphaville*
 - [Wales first minister defends raising council tax for second homeowners](c7a795c3-fc46-443d-92d6-f6ee5ea78ec8.md) · *ft*
 - [Sunak faces potential rebellion over online harms bill](8d774627-59f2-47b7-8658-fb10e942f810.md) · *technology*
@@ -102,6 +108,7 @@
 - [Former LGBT+ adviser warns Sunak against blocking Scottish gender bill](d94c8848-148e-4e74-a18d-627d6787bb3f.md) · *ft*
 - [Walt Disney/Trian: Nelson Peltz’s proxy fight will be affinity war against Bob Iger](2a635d82-d841-4cb8-a60c-a8c9aa77ccdd.md) · *lex*
 - [Net-zero tsar urges ‘step change’ in UK approach to meeting climate targets](3e708179-f8a8-481a-857d-421589c59bcc.md) · *ft*
+- [Warner Bros Discovery weighs sale of music library to pare debt](74fc28b8-0499-406e-95d1-a7b99f5e52e9.md) · *ft*
 - [The classified documents and the Corvette: how much trouble is Biden in?](99904fdc-6885-4736-8abe-1b522d67cfcc.md) · *ft*
 - [Carlyle sounds out Wall Street bankers over chief executive role](d6ee7fa8-763d-4b6c-b5e2-7d320870352a.md) · *markets*
 - [FirstFT: Biden faces probe over handling of files](2e4dd528-491f-4269-981e-1478cec465a1.md) · *ft*
@@ -134,6 +141,7 @@
 - [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](a0100f65-340c-4063-9263-83d55d985121.md) · *ft*
 - [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](ae6c2a34-d259-409a-bdea-2d963553d5d5.md) · *ft*
 - [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](afe3d912-4e65-4d93-990d-430b13881324.md) · *ft*
+- [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](b1e4d7c6-e340-4d6b-b16d-70bcce6209b1.md) · *ft*
 - [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](b8854f0c-e381-4275-946b-f392ee359972.md) · *ft*
 - [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](bc045f6e-35d3-4d67-8da6-0c4851c77529.md) · *ft*
 - [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](c6eac550-6cec-4ed6-b1b5-cd22188be18c.md) · *ft*
@@ -148,3 +156,4 @@
 - [Live news updates from January 13: US banks post mixed earnings, Chinese exports suffer sharp fall](ed25b2ce-2db2-4047-88b4-bbe9d23d57b0.md) · *ft*
 - [Brazil seeks to tackle deficit with ambitious economic programme](1b297b16-5b19-4cb5-b0fd-de77f6f1f1a5.md) · *ft*
 - [Correction: Ahmedabad](4db60982-2aa1-438d-a4c8-6a61b64e918f.md) · *ft*
+- [Correction: Virgin Orbit’s cash balance](78d6ae85-0a80-4055-a7f6-f49cce6b4eb7.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-02-06
 
-112 articles · [February 2023](../README.md)
+134 articles · [February 2023](../README.md)
 
 - [Letter: Oxford-Cambridge cluster report was incomplete](6ac7839f-3ee9-49d2-ad5e-5cd7369aefca.md) · *ft*
 - [FT Crossword: Number 17,325](ccb5080f-7836-429c-b16d-4cc9b58c6329.md) · *ft*
@@ -29,11 +29,13 @@
 - [The paradox of financial conditions](7eb30653-2cfa-4c9e-b968-34749c3116e3.md) · *ft*
 - [Talc ruling a blow to J&J and the ‘Texas two-step’ bankruptcy jig](e8eb2715-54cd-4dd0-8ca7-cc342ef49973.md) · *ft*
 - [Memories from the Dancefloor podcast is a deep dive into queer history — review](e31d76a7-1b79-4289-9694-919c5a902fce.md) · *ft*
+- [My west London, by artist and designer Yinka Ilori](91b468ac-f6ff-47a9-a0e6-f059980ed46f.md) · *ft*
 - [Australian films project a different image](2df8b1b8-11f8-4227-b684-d47008ae55f5.md) · *ft*
 - [Re-opening of Beirut blast probe reignites feud inside Lebanon’s judiciary](6002c06c-dedb-4732-afa7-71af48695f4c.md) · *ft*
 - [Can the NHS be fixed?](ea48ee77-e22f-4c27-bf76-453e44308656.md) · *ft*
 - [How the $3.9bn Americanas scandal has shaken corporate Brazil](e7178ec4-1530-4c51-a5b1-cfacabe6c832.md) · *ft*
 - [How Elliott became the McDonald’s of activism](704e2ac3-74ad-41ef-88c1-ddebebe92cbf.md) · *ft*
+- [Funny Woman review — Gemma Arterton stars in uneven comedy](82726467-b020-4840-a87a-7b07bab797d6.md) · *ft*
 - [Moldova’s PM calls for more EU help to curb Ukraine war smuggling](1ca19554-2b04-49f5-a862-c62c4c82840b.md) · *ft*
 - [Letting the public decide is key to Big Tech regulation](0b453a6b-e8de-4a87-b973-108e635a7dfe.md) · *technology*
 - [Happy Valley’s classy finale — and the legacy it leaves](50bde33a-adb1-492f-8ef0-cc63a037b485.md) · *ft*
@@ -43,7 +45,10 @@
 - [In praise of uniform](ee1d8452-3555-4755-ba19-9ba6fd7b4af4.md) · *ft*
 - [Enel chief defends strategy in crosshairs of Meloni government](c9778450-bb14-419b-9d7b-e67ca82b4b44.md) · *ft*
 - [Unhedged’s Rob Armstrong on a puzzling US economy](8a1ae785-458e-469d-baf5-b0d76840f577.md) · *ft*
+- [Devastating earthquakes in Turkey and Syria leave thousands dead](295b1da7-7508-4103-80c5-aef3c3e0d6de.md) · *ft*
 - [World’s biggest gold miner Newmont offers $17bn for rival Newcrest](8ca4f858-0807-4400-87e7-c5902d16225b.md) · *markets*
+- [Asset management: Fallout from the Adani Group](bad960da-94d2-4c6d-a2fc-d48ebd3335d9.md) · *markets*
+- [Ukraine braces for an expected Russian onslaught](bf5292c8-62b3-4ec2-9cb0-a1d4c9dbbedf.md) · *ft*
 - [The day after the drop-dead debt ceiling date](f5da8b73-9375-4006-9557-f31a1dbc8a01.md) · *alphaville* (markets)
 - [The enigmatic US economy](b88a3908-da37-4e39-b697-81cde7fbc222.md) · *unhedged*
 - [Renault and Nissan foresee greater ‘freedom’ in alliance reset](e3a1664b-adb5-48a4-85bf-7bc6d9cee560.md) · *ft*
@@ -55,6 +60,7 @@
 - [Truss has a ready and willing audience in Tory party](d39355ee-12b1-45f5-848d-498c08e6a23b.md) · *ft*
 - [Rothschild family plans to take investment bank private](62d9a1cc-d822-4093-80d2-d8b184d62880.md) · *ft*
 - [Spanish court upholds Andrea Orcel’s Santander claim but cuts payout by €8mn](c8a62be9-48b4-47b2-a9ec-78b97e8bb66d.md) · *ft*
+- [EU plans to host Volodymyr Zelenskyy at Brussels summit](cd565f29-afa5-4b49-997e-4754e4d6de1b.md) · *ft*
 - [The menopause makeover — what to make of a ‘gold rush’ of new products](c28f583c-3274-4898-ad02-9c193ff880a2.md) · *ft*
 - [The hidden cost of back to work](dd0749e3-1465-4ab8-ac53-f73bf43489d1.md) · *markets* (gillian-tett)
 - [Chess: Fide raises profile of women’s game with Grand Prix](07814d7a-1872-45b2-807b-49daf553d754.md) · *ft*
@@ -65,12 +71,15 @@
 - [Anglo American chief sounds alarm on South African infrastructure](9711a26b-228e-4dc6-9963-10a5bce78cae.md) · *ft*
 - [Search wars reignited by artificial intelligence breakthroughs](b236b70d-82dc-40f8-84be-dc4daff151e4.md) · *technology*
 - [America’s library wars are heating up](dea4318c-6ecc-4dbd-8952-1ee025061a47.md) · *ft*
+- [The US jobs mystery](291c38fb-21a1-4617-8d12-9e3509fc5494.md) · *alphaville*
 - [Rothschild & Co: bid for weak stock pulls a reverse Goldman Sachs](f6b77f62-03c5-4f97-a1d7-ab2702c10ffa.md) · *lex*
 - [What Biden should say in his State of the Union address](b49797ad-16e7-43d7-b083-9fa114ab3925.md) · *ft*
 - [Ant Law, 606 Club review — A-list band support the sideman turned headliner](202fdd5c-f4f6-4098-b976-b5528e1d26c9.md) · *ft*
 - [Adani to repay $1.1bn share-backed loan early in push to stem crisis](690fed8f-c286-4ff2-a899-de9d398ec761.md) · *ft*
 - [Ford has bigger problems than an EV price war](752c7ce2-bb2d-4681-811e-3a1a29e0d31a.md) · *alphaville*
 - [Eurazeo ousts chief Virginie Morgon after shareholder power struggle](088154c3-4ebd-4443-bcac-de5d872bd5ae.md) · *markets*
+- [Rebel with a cause – the collectable legacy of Vivienne Westwood](5a8d4b83-d84f-4882-a2e6-f0ed708cb535.md) · *ft*
+- [Life-long learning at risk in England as enrolment drops due to debt fears](25f803fd-f5cb-4577-8d86-f120ca03f6e3.md) · *ft*
 - [Newmont/Newcrest: US miner will have to lift offer price to win target](6f85ec99-fa00-49c9-870b-19921c3c0be0.md) · *markets* (lex)
 - [Rolls-Royce boss turns to former BP executive to lead overhaul](2c3152b4-e43c-4098-bd0b-32cedabfcde4.md) · *ft*
 - [Information hoarding won’t benefit governments in the long run](defd4e31-6df1-4f08-b949-eabb11dd542e.md) · *technology*
@@ -86,16 +95,27 @@
 - [Google reveals plans for Bard chatbot as AI tech race heats up](66fad3e0-f530-48c1-984c-82578274ce7a.md) · *technology*
 - [US says it does not plan to return spy balloon debris to China](bdf29ea5-bfdf-43f6-a845-38788544fdab.md) · *ft*
 - [Ministers and unions deadlocked in dispute over NHS pay in England](a68d401a-b414-416f-a1e9-9ce3117fad5f.md) · *ft*
+- [FirstFT: Biden to revive billionaire tax plan](eecb9a03-364c-4bde-aaa6-8df79c5a6e41.md) · *ft*
 - [Tackling local crime key to ‘levelling up’, says think-tank](75269641-e615-4aee-908a-c8ad889a0226.md) · *ft*
 - [UK to design ‘digital pound’ that could fend off future private tech rival](5730d761-2a7e-470f-8bee-953b64f7775d.md) · *markets*
 - [Rishi Sunak poised for mini-reshuffle after Nadhim Zahawi’s downfall](f34dc686-205a-41a2-abad-f7431737842a.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](03f6b760-d1bc-4333-b3a7-42f2d0745d27.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](053fe54c-1c94-4269-ade8-f976cdef7c72.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](0b5807e4-dffa-4336-b62a-06e0b38b3d33.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](1abb4170-fd12-4aba-a3e7-0ecec5fc3b95.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](1d6798c2-bb47-4e2f-a327-26c34270c4cc.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](1e09314f-6eb5-41ed-9403-4f244a05cfc5.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](225a2f3a-25a7-44d5-a0de-a426ee55cec9.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](225e77be-6178-4aec-ac70-67db2543e107.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](2647edc9-8011-4fa7-9f88-30aace5e1872.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](2c864ba1-47a8-40e0-a4db-6a1b2072f457.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](2ea1a63b-edf8-405a-ae12-87f38240d1ee.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](2f241465-8e76-4458-85ac-344cc161eadb.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](31fec701-4646-4cf5-8f1b-3560f402c125.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](381e66f7-b050-46de-8b65-c914c7513a1c.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](38597095-afef-4e9b-ab39-34d61ead0c1f.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](43de9e6f-1529-4cb3-b6cd-a97bf9f22b4a.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](5d98154c-74c0-41d1-9dfe-9837d65ff116.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](6c3a768c-62b4-41e8-83ce-b8382aaab594.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](76d66f2e-c2d0-4f20-bc11-1b0b040e7d53.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](7927f8ff-8e45-453c-8e00-9134f9db7886.md) · *ft*
@@ -106,8 +126,10 @@
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](a694fe36-093a-4208-9ba4-89bd4380269b.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](ab3575d1-1d71-4eb5-9717-ac94c680efa5.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](b732bbbd-7e41-45c2-bce7-f61826b6292b.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](b7de3448-18f6-4124-920b-064d69fc98df.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](cbb8b8e8-f399-4a9a-99aa-21a4676ce5d4.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](d08431fa-b7fb-4135-bf4f-fdf45fc12554.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](d93f72ad-6090-49d9-b36f-47d6c9933a88.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](de026415-3a43-4cc4-90e0-9942e8463535.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](e0a3e45b-9973-49b8-9352-6fb69deea75d.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](f5ed27c0-0d6a-424e-be84-eb33fd88f101.md) · *ft*

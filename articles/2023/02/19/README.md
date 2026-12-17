@@ -1,13 +1,19 @@
 # 2023-02-19
 
-35 articles · [February 2023](../README.md)
+55 articles · [February 2023](../README.md)
 
 - [The curious case of Japan’s crime rate](9b722df9-0abf-4bc4-8102-e5726813914e.md) · *ft*
+- [Dollar funding for Chinese start-ups dries up](f9682546-76fb-4b65-9dce-73656aa55491.md) · *markets* (technology)
 - [British companies face energy bill cliff edge, experts warn](65056eda-75e1-4f60-bf61-6b125c9d403f.md) · *ft*
 - [A boss’s foibles can be a delight](fcc749d1-2084-4e52-8102-a1ffeacdaf15.md) · *ft*
+- [European business groups attack US over latest green investment move](d5ac83d8-297f-4e2b-b5eb-a7a375829e41.md) · *ft*
 - [The struggle for the soul of the B Corp movement](0b632709-afda-4bdc-a6f3-bb0b02eb5a62.md) · *markets*
+- [Jupiter chief banks on growth to revive fund manager’s fortunes](05b8f163-c18d-4aa1-be4e-4be5f2991320.md) · *markets*
 - [UK’s resilient economy points to a mild recession](5cd368a8-0df1-49e4-a5a8-cfe8cc20b1b2.md) · *ft*
+- [Macron versus McDonald’s: how France ditched disposable food packaging](baa23798-7c6b-45be-b6a1-00b446976331.md) · *ft*
 - [Daily Mirror publisher explores using ChatGPT to help write local news](4fae2380-d7a7-410c-9eed-91fd1411f977.md) · *technology*
+- [Former Inditex boss Pablo Isla: ‘Whatever I do, I think about doing it indefinitely’](722ca9ee-acb1-4d49-88c6-b72270c67180.md) · *ft*
+- [Five reasons to retreat to Morocco](839dd272-7593-4031-8b64-2dd093355493.md) · *ft*
 - [Orchestras need maestros to make music profitable](bd58ec70-26f2-40cb-a524-13d28f35128c.md) · *ft*
 - [Investors pour record sums into high-grade corporate bonds](e3d5ee33-5cc6-4be5-bf68-fcd92a75b950.md) · *markets*
 - [Datawatch: killings of journalists at four-year high as Ukraine war takes toll](25cfdaf4-fba5-48ce-9939-215e1f1fb76f.md) · *technology*
@@ -16,8 +22,13 @@
 - [Brazil rules out amnesty for rioters who stormed centres of power](1da581ff-4013-44c5-ad44-4cea8cf6fa28.md) · *ft*
 - [Sweden warns against decoupling its Nato bid from Finland’s](5cf233db-2daf-4d14-8ac5-8ddc40dde793.md) · *ft*
 - [What is the level of dissent within the Federal Reserve?](31bf39a5-9a11-489a-92d0-c83d77fcb2cd.md) · *markets*
+- [First candidates announced in contest to replace Nicola Sturgeon](a15ae789-623f-49fd-b9c6-4f62bbc5d144.md) · *ft*
+- [Britain can learn from Singapore on savings](0f16f087-ef99-4d8d-90b1-d594afc2c85e.md) · *martin-wolf*
+- [Rishi Sunak hopes to seal Northern Ireland trade deal early this week](1b5f0644-a22f-48d3-9fca-11ccb3eb0bc6.md) · *ft*
 - [Deutsche Bank criticised by regulators over forex mis-selling probe](ca60f858-4b50-4f9d-a871-274457e79a04.md) · *markets*
+- [The UK must prepare for the biosecurity threats to come](b89d51c4-d148-4565-b9f1-48b1073504f1.md) · *ft*
 - [India’s creeping clampdown on free expression](a17191ec-26fc-4880-9f39-11b9b5f6654f.md) · *ft-view*
+- [The old arguments for debt cancellation in Africa no longer apply](3d486150-238e-4909-8b19-4cec9a68f5a2.md) · *markets*
 - [Early bidders pitch competing visions for Manchester United](78e8c6f0-7351-4bb4-9e0a-cb7ea5a1204d.md) · *ft*
 - [Western pleas over Ukraine fail to sway African and South American leaders](f41949bb-0812-4b43-8ced-e10ca24d2e91.md) · *ft*
 - [Meta to launch subscription service for Facebook and Instagram](9ffe32be-c739-47c3-a196-31dc410482df.md) · *technology*
@@ -25,14 +36,23 @@
 - [Poland calls for Nato security guarantees to postwar Ukraine](860aa934-209b-4c17-a47d-178f285dc1e7.md) · *ft*
 - [FirstFT: Biden makes surprise visit to Kyiv](c5c6fa96-3bfa-462b-ba6f-38d1cd93aa22.md) · *martin-wolf*
 - [Politics class: Nicola Sturgeon had run out of ideas on Scottish independence](16bfe5f4-c90f-48bb-b1e5-70f5460102d2.md) · *ft*
+- [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](0549006e-590e-4b61-bb5c-9bc0caffc965.md) · *ft*
 - [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](159994a5-f848-4fc6-9c23-4b7b7a0e02f7.md) · *ft*
 - [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](25c8505b-ef7a-402d-818f-e3d836141760.md) · *ft*
 - [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](29b35cef-eb45-4e26-b17b-59ad3ca58fbb.md) · *ft*
 - [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](2ba56917-fd60-45c4-90ef-887775e5fbb2.md) · *ft*
+- [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](2cd8164a-0d5e-48dc-9ba1-5d86d453195a.md) · *ft*
+- [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](416b236b-d6ac-4887-919a-ca3843a80716.md) · *ft*
+- [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](552b47c6-18b6-43ef-818a-8f078b7c5ae1.md) · *ft*
+- [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](57fc97c8-7b03-444b-b528-a1c2c46fcb9e.md) · *ft*
 - [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](797beca3-a67f-4770-894b-447d9a5e512b.md) · *ft*
 - [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](7c8acb06-aef8-4ed5-8d03-01807247d96b.md) · *ft*
+- [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](8252bc0a-661b-4422-bebf-ffd234dd9881.md) · *ft*
 - [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](85112443-ab77-4fcf-b20f-8be418e92775.md) · *ft*
+- [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](95e854b0-1800-433c-98cf-cdd5a54fce5d.md) · *ft*
 - [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](9618cdb8-be8e-4143-b6c9-ad37734921eb.md) · *ft*
+- [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](a3159840-84d0-4313-9ac9-f14f2a8d72c3.md) · *ft*
+- [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](af755108-10b7-4d5b-a353-ec6f17c7bff3.md) · *ft*
 - [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](c7f70ff0-d996-455f-a8ea-5028c42233be.md) · *ft*
 - [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](da6a59b1-b344-4294-ad51-fa544912083a.md) · *ft*
 - [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](e8f1eab9-4fda-4bb3-9fe1-8317a92aea40.md) · *ft*

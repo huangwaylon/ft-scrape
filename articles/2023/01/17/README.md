@@ -1,6 +1,6 @@
 # 2023-01-17
 
-153 articles · [January 2023](../README.md)
+155 articles · [January 2023](../README.md)
 
 - [Letter: Another reason insurance has proved technology-shy](c4c9dbac-67cd-4ef2-b6e1-769416bb6245.md) · *ft*
 - [FT Crossword: Number 17,307](1932de25-22a6-4cf0-8f1c-ce19a7962109.md) · *ft*
@@ -15,6 +15,7 @@
 - [China’s population falls in historic shift](00b48183-0854-4513-a388-f5ef1cb86cb6.md) · *ft*
 - [TSX slams Canada over Chinese lithium divestment order](979f1bdc-4524-4111-be45-87d484156eb0.md) · *markets*
 - [Activists criticise insurance industry’s first attempt to measure carbon emissions](628beeaf-1ede-4bd1-8e92-dd70d7636246.md) · *ft*
+- [Is this the high street’s last stand?](946e60d0-b75b-410c-9d0f-f52f0ab35c89.md) · *ft*
 - [Burrowed time: rabbit watches for the Chinese new year](90fa298e-fa25-490a-8a02-032cc49f3b6c.md) · *ft*
 - [Berlin beats back Big Tech](e21691d6-b8ef-418b-9b9c-4e9afa0f7c41.md) · *ft*
 - [In labour markets, the devil is often in the detail](d136bbcb-70c4-4976-9368-6cd39d865a89.md) · *ft*
@@ -87,6 +88,7 @@
 - [Disney attacks Peltz’s media expertise in proxy fight](8ada2f2a-2a05-4271-b551-41383fa84c8e.md) · *ft*
 - [Main suspect in EU corruption scandal strikes plea bargain](3bfbf542-3e94-4d03-b637-d3b8600d0e28.md) · *ft*
 - [Jim Ratcliffe enters race to buy Manchester United](1ffbdd69-455d-4181-b4fc-86baccb360f9.md) · *ft*
+- [Nurses in England walk out as industrial disruption hits 30-year high](84019b8e-87bc-4c82-8a09-a4a171c8a5fc.md) · *ft*
 - [Morgan Stanley retains edge over Goldman Sachs due to booming wealth unit](bea23439-f30c-4d57-9704-0e36118a7268.md) · *ft*
 - [IMF signals upgrade to forecasts as optimism spreads at Davos](e8177fda-7d4e-42d6-83ab-65d2766a32e4.md) · *ft*
 - [Goldman Sachs: market leader’s cyclicality makes it market laggard](21a57049-40af-4c58-88f1-a6ce4aebf4d6.md) · *lex*

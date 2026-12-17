@@ -1,6 +1,6 @@
 # 2023-01-14
 
-33 articles · [January 2023](../README.md)
+34 articles · [January 2023](../README.md)
 
 - [FT Crossword: Polymath number 1213](395eb3a8-5acf-4022-9460-460d45b3f103.md) · *ft*
 - [FT Crossword: Number 17,305](7eb55b17-2473-416e-9fc2-066b00cfc345.md) · *ft*
@@ -19,6 +19,7 @@
 - [Blackstone dealt a lesson in politics](27bd9070-49f6-4fd4-bbe3-5b9159f90647.md) · *ft*
 - [Adolfo Kaminsky, forger and photographer, 1925-2023](3adef2df-b52f-4387-929d-f4ee8a91bd1d.md) · *ft*
 - [Sectors make sense for investors, not themes](19a0a68f-c3fd-4267-96a7-f2698b38b19e.md) · *markets*
+- [Book sales: Harry Windsor vs Harry Potter](36ddbbf4-4ac5-4b1d-84b8-b6df924c7b4c.md) · *lex*
 - [Tennis pins its hopes on a Netflix renaissance](2b85eafd-109c-408c-8890-94fc3ffb2326.md) · *ft*
 - [Qatar targets the Premier League after World Cup success](fb585677-f259-4aa7-a823-5d788f3cda67.md) · *ft*
 - [UK recalls ambassador from Tehran after Iran executes Iranian-British man](a70b40a9-7f0b-4f5f-b2df-ba353b1aad2e.md) · *ft*

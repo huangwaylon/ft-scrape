@@ -1,6 +1,6 @@
 # 2023-01-20
 
-133 articles · [January 2023](../README.md)
+148 articles · [January 2023](../README.md)
 
 - [Letter: Family businesses are widely misunderstood](49739506-b5dc-4029-b4c4-d155eac58b6c.md) · *ft*
 - [Letter: How the UK’s main parties can prove green credentials](24488c3a-095b-44b8-ad72-f81738338aa1.md) · *ft*
@@ -10,6 +10,7 @@
 - [Relatives angry as Covid kept off Chinese death certificates: ‘What are you trying to hide?’](50117091-cdac-4f61-8338-bf20d964fe4c.md) · *ft*
 - [Letter: Why stuffing boxes of cereal is a quantum leap](7258091a-bf6a-426b-a2e9-3a420d3dbfe8.md) · *ft*
 - [Letter: Charities are left out in the cold by the energy squeeze](f49a07d7-687d-4f0e-8ee2-e78a56a357ca.md) · *ft*
+- [Government plans to scrap all EU laws on UK statute books](4322cecd-4a77-4cf8-abc6-947f02785c44.md) · *ft*
 - [Letter: Give EV owners real-time data on charging points](cbe9102f-f5e1-4481-b9af-cc5a55b578d8.md) · *ft*
 - [Letter: Microsoft’s move into generative AI looks costly](c2711841-44db-4f0f-ba1c-9f25647b2b73.md) · *ft*
 - [Letter: Climate crisis needs business schools to woo natural scientists](b82c4186-42b0-4f31-b7f2-f94b1c85e6f5.md) · *ft*
@@ -36,6 +37,7 @@
 - [UBS to raid boutique banks for M&A dealmakers](828acaa5-c0f9-4bca-aa5c-6205b2b844a2.md) · *ft*
 - [FT Money’s guide to the January 31 tax deadline](7e73b65a-3a8a-4747-9207-4d360f3a6ac1.md) · *ft*
 - [Is life in the UK really as bad as the numbers suggest? Yes, it is](ef830f78-75ee-4b91-a48e-04defa0f96d4.md) · *ft*
+- [Smart beta rewards discerning devotees in 2022](d1d866f3-2d65-43d5-801e-a6b303d01b38.md) · *markets* (equities)
 - [The outlandish double life of an American conman in Scotland](f3f1f551-c53e-4102-9e1c-445915422639.md) · *ft*
 - [Davos delegates praise Biden’s ‘huge’ green package, as Europe voices complaints](ee3362b3-a7eb-48fa-992b-d2cb1054761e.md) · *ft*
 - [Investor Jeff Ubben questions ESG funds in second act as activist](33bf3388-2e3d-49f6-bc61-a7a063ec9f0e.md) · *markets*
@@ -55,7 +57,9 @@
 - [Keeping the powder dry](6b64d81c-92ba-4d93-8241-154b1bb3b354.md) · *alphaville* (markets, technology)
 - [Crypto broker Genesis puts lending unit into Chapter 11 bankruptcy](c040bc6c-08be-48dd-8af9-3b11b8b67c99.md) · *markets*
 - [Australian coal producers post bumper profits despite China ban](eb7725d7-beed-4b8f-8f9f-175990abdd06.md) · *markets*
+- [Boies Schiller improves bonuses to build back City base](a150b8a2-5901-401e-a5ce-fb8f89540f49.md) · *ft*
 - [British retail sales drop unexpectedly in December](10171297-7ad8-4908-9d95-ee487848ef87.md) · *ft*
+- [Energy group SSE lifts profit forecast after prices surge](a6456d04-3581-422b-9971-4b9d288beb4e.md) · *ft*
 - [German producer price inflation eases to lowest since November 2021](c0c11cd6-62d3-4d44-881a-e4884abecf41.md) · *ft*
 - [Thousands of hospital appointments in England hit by strikes, data show](0890fb36-44ff-40b8-b85b-39e6f54eef9a.md) · *ft*
 - [Ryuichi Sakamoto: 12 album review — the sound of ongoing life](e764cd3f-460f-4048-9738-03081b15084e.md) · *ft*
@@ -67,6 +71,7 @@
 - [Cult Shop: a temple to ultra-minimalist accessories in Copenhagen](44c47207-1682-430a-856f-02a27675e20c.md) · *ft*
 - [Ericsson warns profit margins at core equipment business set to worsen](dd5cb329-f5bd-4b78-bde1-ca7510daaa7a.md) · *technology*
 - [Måneskin: Rush! album review — strutting songs of sex ’n’ drugs from Eurovision winners](2f9c0030-81c9-41a2-8428-cdce61382fb0.md) · *ft*
+- [PwC sees off Deloitte to retain HSBC audit worth up to $1bn](ae763d6f-7017-4780-ab66-ddee2664c2e7.md) · *ft*
 - [Kenny Barron: The Source album review — shape-shifting modernism](0f2a1033-3c0e-4d24-9629-c8b30cafa28c.md) · *ft*
 - [What Shakira gets wrong about men and their cars](a07bedac-ec71-40eb-94f2-c7f3002cb1b6.md) · *ft*
 - [Toy Fights: A Boyhood — Don Paterson’s memoir](0634f380-eeda-4752-b26b-270acc48e0c9.md) · *ft*
@@ -85,6 +90,7 @@
 - [FT Weekend Magazine Crossword Number 623](1baf88fa-7711-4207-855c-93d4dea27190.md) · *ft*
 - [Germany defies allies’ pressure to send tanks to Ukraine](e17e1724-3847-4093-bf2a-ac471ed209e7.md) · *ft*
 - [Sailor Isabelle Autissier: ‘The ocean is the axis around which my life has turned’](e8dc6b20-665c-4316-81fd-9713dfd07103.md) · *ft*
+- [Emmanuel Macron to boost French defence spending in response to Ukraine war](36985cf0-715e-46f7-92cb-cce87d7cc8a6.md) · *ft*
 - [Insurers in talks on adding state-backed cyber to UK reinsurance scheme](84221be3-2beb-4710-9970-5bccac2a98ed.md) · *technology*
 - [Crypto shrugs at US crackdown on illicit activity](5f608ff2-8178-428c-b8d8-ddeb4c5a60da.md) · *markets*
 - [Employers confronted over missing pension contributions](108adfeb-27a5-48ec-bf53-c792a6afd6bb.md) · *ft*
@@ -94,6 +100,7 @@
 - [Morgan Stanley pulls the Pepsi trick on Goldman](66297467-cfad-47f2-90cd-c2b0f3f6ade1.md) · *ft*
 - [Close Brothers: hefty provisions for legal lending hit City bank](685bce3b-135b-42ce-9acf-54aa72851d12.md) · *lex*
 - [Orsted: shareholders suffer from erratic cost control](f14ed923-fd36-4893-8862-18219f236def.md) · *lex*
+- [Fight the Power: How Hip Hop Changed the World TV review — from Bronx streets to Oval Office](3dfed082-ba18-484b-8ca3-02b26845996a.md) · *ft*
 - [ChatGPT will force school exams out of the dark ages](41243091-d8d7-4b74-9ad1-5341c16c869f.md) · *ft*
 - [Why are Ukraine’s allies arguing about tanks?](f8ba6d3d-0688-4b0e-b3e9-99d83953999e.md) · *ft*
 - [UK High Court judge finds ‘striking consensus’ of abuses in Xinjiang](522649e4-7a2b-467a-b915-829e47713728.md) · *ft*
@@ -108,19 +115,25 @@
 - [Mel C aims to spice up Julie Cunningham’s how did we get here?](0f9a79ba-41a5-473d-a2c2-c75640599f5c.md) · *ft*
 - [FTX lawyers accuse Sam Bankman-Fried of ‘assault by Twitter’](5bc8e50c-3ca6-4915-8f5d-f539166a78e3.md) · *markets*
 - [SLB: oil services group flexes pricing power](4a243a58-82ca-4f9b-862c-6335e2cf93bb.md) · *markets* (lex)
+- [‘Don’t get carried away’, say global policymakers](acdef4cc-dc2c-45e7-bab9-4659a1421b4c.md) · *martin-wolf* (gillian-tett)
 - [Fed governor backs quarter-point interest rate rise at next policy meeting](6eb37708-73dd-4438-98b6-6115dd1b77bb.md) · *ft*
 - [Plastic recycling scheme delayed to October 2025 for most of UK](7a7af781-dfb5-4b48-853f-51d538e2bada.md) · *ft*
+- [David Crosby, musician, 1941-2023](41772326-3ea0-48a8-b089-21575d7ff340.md) · *ft*
 - [Scholz not ready to lead from front on deploying tanks to Ukraine](14939aed-8c70-4cc5-9118-cea6006dbd6a.md) · *ft*
 - [The Met has a culture of misogyny — to fix this, police must first admit it](45860c2b-c16b-4c4b-9dc1-ae1889096284.md) · *ft*
 - [UK police face calls for better oversight after Met serial rapist case](2051730a-1270-4064-bd98-d6c0055e59c3.md) · *ft*
 - [Things are looking up for the global economy](95064f87-edae-431d-8aea-f6486ad5ce23.md) · *ft*
 - [Labour calls for Nadhim Zahawi to be sacked over tax settlement payment](6c5ce1c9-528a-4f32-bca0-e4b1e21ce21d.md) · *ft*
+- [Steven Cohen’s Point72 finally gains UK regulatory approval](aa5eae53-7c23-4022-98fe-b72dc4f53f01.md) · *markets*
 - [Rishi Sunak agrees to pay fine over not wearing seatbelt](a9d83016-818c-4e60-b4e6-b357d3600782.md) · *ft*
+- [The $1tn coin: a silly idea to resolve the US debt ceiling wrangles](a81d1e3d-3067-4487-99d7-f85a81e37999.md) · *markets*
 - [Letter: Size of the garden has something to do with it](55f8c603-46a7-46a7-9269-b4838132f634.md) · *ft*
 - [Letter: A good illustration is the reason to read the article](f1a52890-30bb-4204-b855-81b6ab885609.md) · *ft*
 - [Letter: A poem in the C-suite — now that is mindfulness!](81eb4f04-24c9-4e4c-bf8a-05847b22211c.md) · *ft*
 - [Letter: Harry’s book fuels debate on palace’s existential crisis](9c56b883-4587-42f1-baa3-2d36aaaaecdd.md) · *ft*
 - [Letter: The debt that Gershwin owes to a synagogue chant](954f945e-7555-4926-a613-f765bd01d0a9.md) · *ft*
+- [Letter: Students can teach us so much about ourselves](ad9a2e2c-8649-4f02-8c85-9cf1dbefe54b.md) · *ft*
+- [Letter: Why so many NHS consultants retire early](a61bdc04-e9b5-4ac5-b76d-1e05a724c25a.md) · *ft*
 - [Letter: Oppositions should not fear being ‘drawn in’](6481afdd-48d1-4673-b69a-22c97b5747f5.md) · *ft*
 - [Letter: Cornwall may regret its big game fishing bet](a6e5bf8a-d44f-45c1-b716-6ff5bb4db771.md) · *ft*
 - [Letter: You got me thinking . . .](10f9985e-5888-414c-bc4c-3935b1614fab.md) · *ft*
@@ -134,4 +147,6 @@
 - [Cold comfort and climate change: a very British freeze](45885c69-8603-43da-94ec-2b4268da4113.md) · *ft*
 - [Ghosts of former delegates haunt Davos cocktail parties](4be7d932-d886-4735-8381-1559d99970b1.md) · *ft*
 - [Smartphones? They’re so very 2022](11551822-1ad4-4518-8b08-cc3e46f5c38e.md) · *technology*
+- [Morgan Stanley cuts CEO James Gorman’s pay to $31.5mn after profits drop](9d6e42c5-e66e-443e-b53f-edd8c3d78529.md) · *ft*
+- [China’s women make a strong case with a birth strike](b576db8d-d912-4a59-ba9f-33c5104f329d.md) · *ft*
 - [Elon Musk plays down influence of his tweets on Tesla’s share price](8b3ef8f4-5062-4dea-8103-81a7165c3b9b.md) · *markets* (technology)

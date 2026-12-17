@@ -1,6 +1,6 @@
 # 2023-01-24
 
-126 articles · [January 2023](../README.md)
+130 articles · [January 2023](../README.md)
 
 - [UK ministers should end ‘fiction’ of inflation-linked fuel duty rises, say MPs](7ff6da3a-0ae2-4678-97a2-9a83bb0559fb.md) · *ft*
 - [FT Crossword: Number 17,313](cf7a5858-6a25-4e5c-a9ac-34182d9976d5.md) · *ft*
@@ -71,6 +71,7 @@
 - [Capricorn Energy directors quit en masse in victory for activist](aeeef369-4d6a-47d3-8bc6-641fc9d37862.md) · *markets*
 - [Ronaldo’s debut makes for a delicate balancing act in Riyadh](68be3007-a6c9-4cc5-994d-688dea50c3c1.md) · *ft*
 - [Telecoms company backed by Roman Abramovich sold for £1](5f198560-defa-441e-9b53-305542333bbe.md) · *ft*
+- [Carlsen fights back from two straight defeats at Wijk](e1d10463-b159-4378-b215-ee9ff96bca09.md) · *ft*
 - [Capricorn/Palliser: cash worth more to market than oil explorers are](16993091-8869-408d-8c44-cd7c3e87e63b.md) · *lex*
 - [Rogers, Parker, Sanders & Yeoh, Vortex Jazz Club review — exceptional improvising](95b55ca3-9bd6-4c7e-8a55-652996e1ca4d.md) · *ft*
 - [The Games We Play review — Gandini Juggling show could do with more balls and fewer concepts](5f53d64d-72ba-4a5a-9b8d-44d25b35df62.md) · *ft*
@@ -110,11 +111,14 @@
 - [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](1744fd00-2d38-42d3-991e-f41243cfbd01.md) · *ft*
 - [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](1ca455b1-18c4-4afc-b6a9-5dd4496ac82a.md) · *ft*
 - [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](1f1b1634-9000-4ce6-bbac-b3778368414d.md) · *ft*
+- [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](2cbc78fb-8172-4b32-bd6a-9eeac2bb2a9e.md) · *ft*
+- [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](31dcf7d5-6eb5-4621-816a-bd6641a6c543.md) · *ft*
 - [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](322e6554-f152-4b6b-b95a-6380e52efcfb.md) · *ft*
 - [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](3d67144b-b2e9-4a3a-a641-96ee01656c20.md) · *ft*
 - [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](44aee39b-df14-40c0-8815-2af5d01b3ebc.md) · *ft*
 - [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](44e055d7-2d13-47ab-abda-3d0a0b800f02.md) · *ft*
 - [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](577a5365-9425-4458-9ef4-9bb550b51f56.md) · *ft*
+- [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](6489b5fc-685d-459e-b6c1-46ca0dfc2b65.md) · *ft*
 - [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](6ffce409-5963-4e07-9eda-c45c33529cd5.md) · *ft*
 - [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](762724fd-985c-4adc-9b3d-9c814699f093.md) · *ft*
 - [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](794c6202-91fb-491a-b6a5-93d1e191c4d1.md) · *ft*

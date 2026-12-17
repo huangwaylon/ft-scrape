@@ -1,6 +1,6 @@
 # 2023-01-11
 
-157 articles · [January 2023](../README.md)
+168 articles · [January 2023](../README.md)
 
 - [Letter: For Google and Facebook, capital efficiency was key](a5404b7e-0ab2-4417-bc7e-95e4cb3c1837.md) · *ft*
 - [FT Crossword: Number 17,302](2ced32ec-1672-4022-b145-f2801441b082.md) · *ft*
@@ -15,6 +15,7 @@
 - [Letter: Using cash is a civil liberty that is under-appreciated](cb180ea5-d1c6-4ea6-9599-2bf921967d38.md) · *ft*
 - [Letter: Jerusalem holy site favours Wednesday meetings](a3bc0a5e-5c12-402b-b7fe-10266b3dd20e.md) · *ft*
 - [Letter: Don’t let UK breakthrough technologies gather dust](9e6be8ac-413f-4edd-80aa-6e3be1764f43.md) · *ft*
+- [Letter: China’s pursuit of growth threatens an ecological disaster](190a9ac0-eb73-4045-a88e-346bc976dbbd.md) · *ft*
 - [North American leaders set aside tensions to focus on chips and migration](5246edf2-bea7-42f7-b2d7-4420f04cf856.md) · *technology*
 - [Microsoft: AI will not turn Bing into a Google-killer](55a0498a-66e4-4a43-b733-fd832ec09d9b.md) · *lex* (technology)
 - [How do I pursue a law career that aligns with my values?](aebc4ca3-feb3-42e9-9d2f-b7a51033628c.md) · *ft*
@@ -27,6 +28,7 @@
 - [Indonesia’s secret to economic success](9e3c6e30-66df-47d7-b297-30475336cf6b.md) · *markets*
 - [Five names to know for your holistic overhaul](048169ef-70f0-4caf-9a17-6bdb5bb774c8.md) · *ft*
 - [How Germany became Europe’s leading Big Tech trust buster](06e2f3ea-a752-48ca-beb1-ca1a948afcd7.md) · *technology*
+- [The CGT regime needs root and branch reform](66a2cc14-18c8-4f90-a9d1-65ed1dfcf572.md) · *ft*
 - [Bitcoin futures ETFs retain allure despite crypto winter](a0c3918c-c1b3-4aa1-a4d7-50e982faa308.md) · *markets*
 - [Spies, cash and luxury hotels: EU corruption probe explores Morocco links](203bbd3e-174a-456e-a187-8b4746010129.md) · *ft*
 - [Gambling mogul and museum-founder David Walsh: ‘Art is all about sex and death’](d8c527f5-5673-49bc-9008-9800afb9eb7f.md) · *ft*
@@ -34,6 +36,7 @@
 - [Welcome to Samburuland](cf22acf3-e751-4945-991a-32fa7368b70e.md) · *ft*
 - [When it comes to Prince Harry’s beard, I’m team hairy](ef39714c-0c5f-4a7a-93eb-709f0cf3761a.md) · *ft*
 - [New Alzheimer’s drug straddles uneasy gulf between help and harm](34031d7e-909f-49c1-9550-cfcf36194fa2.md) · *ft*
+- [What if 2023 is not the reset that investors are pining for?](60954444-ad4d-498c-a60c-e6bfbd43fd58.md) · *ft*
 - [Battered 60-40 portfolios face another challenging year](26de745d-9b98-4ca3-98c6-cb54db2bc095.md) · *markets*
 - [Shareholder participation on the rise in the UK](8d5bacbd-2f70-4a13-bce7-971fa7c82e34.md) · *markets*
 - [Twitter hit with legal challenge from former UK staff](44cda247-7f53-4296-abf0-9b7446f5d04f.md) · *technology*
@@ -53,11 +56,13 @@
 - [The China reopening trade](9c644197-7772-4b07-8d01-9d34521e0d79.md) · *unhedged* (markets, equities)
 - [Sainsbury predicts full-year profits will be at upper end of forecasts](216e639d-d755-4ab2-9a81-96e03589401c.md) · *ft*
 - [Direct Line scraps dividend as cold snap pushes up claims](d116a044-3ebb-442c-ae77-fe75f8162e05.md) · *ft*
+- [Daily Mirror publisher warns on profit and plans £30mn cost cuts](0c6099e5-3e35-4622-aaf1-b66bada40cc2.md) · *ft*
 - [Further reading](78bfaeef-6f86-45a3-aa00-ddf8988ef34f.md) · *alphaville*
 - [Trade unions vow to boycott NHS pay review body](956f196b-f9c0-4abb-a514-684a64462d9b.md) · *ft*
 - [Setting NHS minimum service rules poses a risk for Tories](26a244bc-f1a1-423b-99fe-96b6c27264a2.md) · *ft*
 - [Global stocks rise ahead of US inflation report](e07084e9-43f2-4b58-9c4e-2b7b7a92449e.md) · *markets* (equities)
 - [Bernard Arnault promotes daughter Delphine in LVMH reshuffle](d19be844-3967-4661-baaa-10d209df1e89.md) · *ft*
+- [Australian solar project collapses after clash between its two billionaire backers](29303764-454b-44d4-b3e0-100c8ca84c60.md) · *ft*
 - [GMO loves deep f***ing value](8c8c18bc-b7c6-4137-8ff4-5fee11f7c695.md) · *alphaville* (markets, equities)
 - [Meet the beauty brands upcycling food waste...](c5356359-77f7-400d-bf54-2f69a9666c6f.md) · *ft*
 - [India’s new railways project picks up speed](77b1db06-4f8c-4866-8f4a-4f489dce44cd.md) · *ft*
@@ -88,6 +93,7 @@
 - [Turkish court convicts medical expert on terror charges](305a44ae-ff77-4f6c-80a1-bd03248f45b9.md) · *ft*
 - [Direct Line: dividend cut underscores motor insurer’s navigation error](53e4a20d-1ca4-48d7-8528-698c0593a47c.md) · *lex*
 - [Europe’s space ambitions are hobbled by funding structures](4b9fccac-31a5-4ce3-8dd1-cb1c67e1ffee.md) · *ft*
+- [More than 750,000 UK households at risk of mortgage default, says regulator](398fe5be-cf44-459c-83d1-5105adef7337.md) · *ft*
 - [Sharing economic pain is about equality not envy](14290613-0b86-46dd-b936-5d9a5dbbe64b.md) · *gillian-tett*
 - [High and dry in Manhattan: buyers and sellers in housing market stand-off](861780b3-09c5-429d-bbaf-2b54d1177d65.md) · *ft*
 - [Saudi Arabia launches mining fund in effort to reduce oil dependency](46bf21a4-e626-4581-ad85-8b74bbd82e4e.md) · *markets*
@@ -102,6 +108,7 @@
 - [Wirecard CEO ‘demanded retrospective changes to data’](1aa06e23-9767-42cc-aa33-17212b287d58.md) · *markets*
 - [Tesla’s Cybertruck may spell the end of Big Tech minimalism — if it ever gets here](82935e16-bf84-4a74-873e-932264954b37.md) · *technology*
 - [Britishvolt shareholders pitch rival bid to thwart Indonesian takeover](3127ab8a-aaa3-4d0e-91b6-326c556e1da2.md) · *ft*
+- [Guardian says cyber attack exposed identity and financial details of staff](31b71b9f-8efd-4a86-8dc8-03ac0096931a.md) · *technology*
 - [Green with envy: debate heats up over US subsidies](a3205c36-2fd9-4950-adbc-20d0c1b32d91.md) · *martin-wolf*
 - [Wells Fargo: mortgage retreat long overdue](e12d106b-91b7-481b-b485-e8fd00609c59.md) · *lex*
 - [Non-competes: Khan move would raise costs for shareholders](b54b0ede-18c8-4f20-ac39-b692e087f0af.md) · *lex*
@@ -111,6 +118,8 @@
 - [US and Japan agree to expand security alliance into space](27a8e51c-be10-4ed9-8a00-64e7c61cf5fd.md) · *ft*
 - [BlackRock plans to cut 500 jobs worldwide following 2022 sell-off](7d8a0c47-b70c-43f0-bb84-6b1eb4d61c3a.md) · *markets*
 - [Sunak and Macron to attend first UK-France summit for five years](69dcbe1a-8678-4be0-9449-661a73a54297.md) · *ft*
+- [‘Genuine differences’ remain over NI protocol, says UK foreign secretary](5fdf0aa6-8448-4eb6-8c25-fb3be965245e.md) · *ft*
+- [TV and film studios threatened with big UK property tax rises](4e79fce8-cb72-4c57-aeeb-18ab151d2783.md) · *ft*
 - [FTX identifies $5bn in liquid assets as it is cleared to explore some sales](f40df0b3-daef-47b9-93b3-0a1f775a4b92.md) · *markets*
 - [FirstFT: Disney under siege](0ec03a83-0227-4c5d-8261-40d151906b1f.md) · *ft*
 - [Apple promises to disclose more details about app removals](678ee20b-8e11-443b-8bfe-a37162ab727f.md) · *technology*
@@ -134,6 +143,7 @@
 - [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](58d07b73-46a2-43bf-b780-7ed3479b7426.md) · *ft*
 - [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](5cbe1a23-eaa2-4b01-8e15-15b7a567d39f.md) · *ft*
 - [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](5e012e39-d7ac-4d10-a6f8-81944f78dde0.md) · *ft*
+- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](646fc124-7cc6-42fe-a1cf-8248c3a0eafe.md) · *ft*
 - [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](67f97b56-6104-45d8-a19c-1b8b86f5ef18.md) · *ft*
 - [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](6bf71c01-f756-461c-9b6e-e2f8670099cc.md) · *ft*
 - [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](78acdaf7-f6d1-47b1-9308-4409cd344771.md) · *ft*
@@ -158,4 +168,5 @@
 - [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](f0a5e3d0-2e0b-4fbd-9e24-13d6db6ed340.md) · *ft*
 - [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](f1e6b3fa-5744-4315-b8a8-a60f2487f551.md) · *ft*
 - [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](fcbad3c4-e8f9-4fcf-af11-197ece8adc56.md) · *ft*
+- [Dell looks to phase out ‘made in China’ chips by 2024](68acc2a1-071a-46c2-90d7-e4c9af7d1dfc.md) · *technology*
 - [Vietnam’s Trong consolidates power with dismissal of deputy prime ministers](16a765ef-cdc7-4439-acaf-8d4beb17fd28.md) · *ft*

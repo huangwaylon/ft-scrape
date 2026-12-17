@@ -1,7 +1,8 @@
 # 2023-02-04
 
-26 articles · [February 2023](../README.md)
+29 articles · [February 2023](../README.md)
 
+- [FT Crossword: Polymath number 1216](a9b4f457-1ec2-4346-9491-1c627376ef3a.md) · *ft*
 - [FT Crossword: Number 17,324](3bde79c0-df7a-4ca5-b7b9-0ec0ed2c6d03.md) · *ft*
 - [A woman’s place is in the home? Why Ireland will vote on outdated law](36a47d24-7808-448f-ba8f-3f435ef353ef.md) · *ft*
 - [Where to prop up the bar in Panama City](9b918fcd-c389-453b-8f77-a667c58afc19.md) · *ft*
@@ -25,6 +26,8 @@
 - [HTSI editor’s letter: Popemobiles, exotic plants and pared-down wardrobes](18d6d189-5846-4ce6-ac7b-63c7f93e3bee.md) · *ft*
 - [Corruption in Europe: a continent divided](f0abe62e-6656-4de3-a283-4ea91522ef1f.md) · *ft*
 - [Barclays chief: the life lessons I have discovered during cancer treatment](425a3c92-31e6-4fcc-a080-7cc3fc71b5fc.md) · *ft*
+- [Indian authorities seek to calm investors after Adani sell-off](46852e25-a733-4568-be9d-3f25c81fad42.md) · *markets*
 - [No signs of US slowdown in surprisingly robust jobs market](cb2d25a3-456e-4cd7-bb27-484fe9776340.md) · *ft*
 - [Corporate America is divided on odds of US recession](dd782b24-4e6f-4288-bcea-c58ede09aedf.md) · *ft*
+- [Hedge funds rush to unwind bets on falling markets as stocks surge](4766bedc-3eb3-4272-8806-383045983537.md) · *markets* (equities)
 - [China sharply rebukes US over decision to shoot down ‘spy’ balloon](397befd1-1bd4-4749-baa1-da30043a3ac6.md) · *ft*

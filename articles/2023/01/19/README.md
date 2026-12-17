@@ -1,6 +1,6 @@
 # 2023-01-19
 
-137 articles · [January 2023](../README.md)
+151 articles · [January 2023](../README.md)
 
 - [FT Crossword: Number 17,309](f1036d11-1c8e-488b-8643-253d2fc3b447.md) · *ft*
 - [Letter: Why the term Big Tech usually makes me cringe](f40b98fa-b67d-4c3a-a7eb-6f9ba37c7b87.md) · *ft*
@@ -28,6 +28,7 @@
 - [Unrest and unsettled leaders bode ill for the Middle East in 2023](71447fef-7d65-4a00-86bd-046505c657fb.md) · *ft*
 - [Ron DeSantis backers plan $3.3mn spending blitz on White House bid](7dd8c661-1da8-4640-ac93-f975d950f6d9.md) · *ft*
 - [Time to buy UK small-caps?](91046d16-7a8e-4dcb-8790-23c7e34757c3.md) · *markets* (equities)
+- [Paul Mescal is brilliantly brutal in A Streetcar Named Desire at the Almeida Theatre — review](ef904f89-05b2-4409-9a51-524c48cf55ac.md) · *ft*
 - [The clowns of cryptoland haven’t given up](52f03314-fa01-4619-b42a-07c3426cf2d7.md) · *markets*
 - [After years of false dawns, can Britain realise its nuclear ambitions?](c4c481d3-99e0-4c2f-8d4e-96b4c9a3bd59.md) · *ft*
 - [The US hit the debt ceiling. What happens next?](86cf26ec-757b-4d47-8a7c-4a557d6cf549.md) · *ft*
@@ -35,15 +36,21 @@
 - [Military briefing: Western allies at ‘inflection point’ on tank deliveries to Ukraine](7fecd5fc-a9a2-4cf4-acb0-fdb9e091ae97.md) · *ft*
 - [An investment in self-denial this Veganuary](97eea811-55a1-4fab-9ce4-216a6c513f5c.md) · *ft*
 - [US expected to hit debt ceiling](371700f8-53b2-49e8-96e0-501c7de9135b.md) · *ft*
+- [South African businesses turn to diesel and solar panels as Eskom crisis deepens](77f1e4fa-5c1d-4c4c-8ade-c1168250a60b.md) · *ft*
 - [The global battle against impunity](ac437d63-7ee8-4952-a14c-91ef24b57a06.md) · *ft*
 - [US expected to hit debt ceiling](23e7293e-1dbf-45f9-a44e-2aa018a8fd6d.md) · *technology*
+- [Mind the Gap, Goldman](e6666403-7f8a-4a29-b6d6-0fa34abcea99.md) · *ft*
 - [BHP says China to ‘stabilise’ commodity demand in 2023](ad1ccc86-31d6-4c02-a936-2611bd63019b.md) · *ft*
 - [A farewell to Arm](5b129a9e-aa94-4d23-ad49-b0c934ce0dcb.md) · *alphaville* (markets, equities)
 - [Scholz refuses to budge on Ukraine tanks despite Davos demands](f5af6f1a-6041-4a1d-919e-20c41413fd07.md) · *ft*
+- [American stocks, global laggards](e92939b4-e340-4c50-9dc9-d38e9a481a7e.md) · *unhedged* (markets, equities)
 - [Market pressures add to US active mutual fund woes](e52a9fa6-bc94-4284-81e9-4bb01da2eb9d.md) · *markets*
+- [South Korea eases market rules to court foreign investors](7aeed811-64e6-4b7b-921b-9326377a3408.md) · *markets*
 - [Beijing keeps the tech sector guessing](57e03515-1138-409b-97c6-919989a72aa5.md) · *technology*
 - [Dr Martens’ shares plunge after US bottleneck hits profits](bbb11527-9725-43bc-aaa6-ebb1516a9bb9.md) · *ft*
+- [Boohoo sales fall at Christmas as shoppers return to the high street](5b0a8275-526f-4f7f-943a-d643ede25451.md) · *ft*
 - [Further reading](fc6f276f-1f08-4fd1-802b-c93cf18c7da2.md) · *alphaville*
+- [French transport and schools hit by strikes against pension reform](71b09437-af27-44fe-8307-caf20ade7a7b.md) · *ft*
 - [Hays: Europe-focused recruiter needs to diversify](fae3e13e-754f-4d79-b1b3-34d78f09a201.md) · *lex*
 - [US stocks fall as investors assess rate rise outlook](3b3b96a1-ca05-4287-bce1-481eedc51530.md) · *markets* (equities)
 - [Sunak dare not be seen at Davos](83db4668-e9ef-4a94-a976-1eb1dbcdbb68.md) · *ft*
@@ -94,6 +101,7 @@
 - [Space funding plunges 58% from record year as investors shun risk](b8b6c8c4-79cd-4f4b-81ef-f1574b54cb44.md) · *ft*
 - [UK train companies offer RMT union higher pay in drive to end strikes](7f034984-f707-4c40-95ef-bb5f690c1430.md) · *ft*
 - [Anglo-US group completes test flight of propeller aircraft powered by hydrogen](397fa8e8-a23c-41c5-92f4-50af3b230615.md) · *ft*
+- [London holds off calling Northern Irish poll amid talks to end post-Brexit trade row](5adfc9de-2fa9-40e3-b37e-1991b109a529.md) · *ft*
 - [Truist/US banks: deposits at super regionals prove sticky](e850cac6-5d41-4b73-b8c9-904c87cbac33.md) · *lex*
 - [The battle over European drug pricing](fe8e3e11-5f08-46be-8061-7d76674e0a60.md) · *ft-view*
 - [Bolsonaro in Florida: KFC, a McMansion and trips to the supermarket](f08a517b-1e8d-4bc1-9bb1-6944f698d602.md) · *ft*
@@ -104,6 +112,7 @@
 - [Netflix co-founder Reed Hastings to step down as chief executive](166a7cac-ca72-4a6e-ab0a-48bcb8cef355.md) · *technology*
 - [Social media job cuts risk surge of online terrorist content, warns report](138f4b31-f735-4b7e-820e-84e96ca7aafd.md) · *technology*
 - [FirstFT quiz: the week in news](10582ce5-7f71-46e0-bd76-6752320682f1.md) · *ft*
+- [FirstFT: A new era for Netflix](367c529e-b46c-4346-b332-c74bfcb2ab1d.md) · *martin-wolf* (gillian-tett)
 - [JPMorgan rules out more special pay awards for CEO Jamie Dimon](d790a405-5fbe-43ab-95ce-1fba8e261604.md) · *ft*
 - [Correction: EU par­lia­ment cor­rup­tion scan­dal](f9987ec6-aa62-4d22-89f5-093ebc4d4376.md) · *ft*
 - [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](11d45ae3-672e-47fc-a9a7-a56be52b8a16.md) · *ft*
@@ -111,9 +120,11 @@
 - [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](23d69adc-f6a1-4d16-8d8e-d4c31431fc55.md) · *ft*
 - [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](25fd151f-78da-462f-bfca-9486308d327b.md) · *ft*
 - [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](291c5292-d7c9-4ca9-b027-eba24060a1ae.md) · *ft*
+- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](2b3cab84-0675-4f49-b6b8-584daf8a4f24.md) · *ft*
 - [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](30f4db63-4914-4c12-92a3-0044955ced02.md) · *ft*
 - [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](32d98611-707e-400f-b92e-688fb63eedde.md) · *ft*
 - [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](37cdc3e1-f72c-4cdb-9b80-ea9b378eb4f8.md) · *ft*
+- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](38d55e87-17ce-4720-b033-bf005156766a.md) · *ft*
 - [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](39dfdfcb-6099-47ee-9289-7da0c67af13d.md) · *ft*
 - [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](3a975aad-1921-4be0-b1b8-016b711dd4f6.md) · *ft*
 - [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](3cc560c3-41bb-489b-ad40-6ca806dc334e.md) · *ft*
@@ -126,10 +137,13 @@
 - [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](97276754-aa6c-4c0d-b314-966716083216.md) · *ft*
 - [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](9765fde9-e88d-47f9-8859-95dadd7953e5.md) · *ft*
 - [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](99bf8ad6-1121-4e23-a2b2-47ee2d800b3a.md) · *ft*
+- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](9fa3f421-81a3-4e70-9380-6671771b6df4.md) · *ft*
 - [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](a0163f0e-ac22-497b-9768-bde8497ab93a.md) · *ft*
 - [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](b1c94783-4faf-40c1-ac41-55890007b148.md) · *ft*
 - [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](bf07a9fc-87be-4123-a06a-b6a8422919ab.md) · *ft*
 - [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](c2995130-0a29-4945-bd78-b617c63b7324.md) · *ft*
+- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](c3a76b1f-4d85-487b-bcc9-7dae4b2368b4.md) · *ft*
+- [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](c67f3692-8c30-44c7-a5f7-d25e6e2311a0.md) · *ft*
 - [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](ca690958-dbc0-4f63-bafe-c20407c0e887.md) · *ft*
 - [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](cefb7034-c830-4892-9662-1601abc7ce95.md) · *ft*
 - [Live news updates from January 20: Alphabet to cut 12,000 jobs, Japan inflation hits 41-year high](d815496b-565e-4fcd-8b03-da6d912c9f5e.md) · *ft*

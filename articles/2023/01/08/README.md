@@ -1,6 +1,6 @@
 # 2023-01-08
 
-71 articles · [January 2023](../README.md)
+72 articles · [January 2023](../README.md)
 
 - [Casino mecca Macau gambles on becoming a global tourist attraction](c997ce4b-f818-40ed-a0c5-752f32799a9c.md) · *ft*
 - [Japan’s reckoning with religious threats, real and imagined](adbb7357-bd37-480c-8dbd-fa75db0b6ba3.md) · *ft*
@@ -65,6 +65,7 @@
 - [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](a9b5589c-3a90-486b-b87a-59f06a29eae4.md) · *ft*
 - [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](b065dfea-01a2-4d5b-86ba-4b3bdd6c3ab9.md) · *ft*
 - [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](b0ae9228-da21-4061-a93a-c1c9fd3a8a03.md) · *ft*
+- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](d7a2227e-ad9d-4f35-9537-d6a2e3dcea2d.md) · *ft*
 - [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](e0fb58a1-4f24-46b5-8710-43f5ebd9765c.md) · *ft*
 - [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](e919d350-ef5e-4e35-85fb-e842f5660bcb.md) · *ft*
 - [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](f067bb95-6027-4409-bee3-1afa5370fca9.md) · *ft*

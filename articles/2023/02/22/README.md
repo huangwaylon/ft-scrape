@@ -1,38 +1,102 @@
 # 2023-02-22
 
-34 articles · [February 2023](../README.md)
+98 articles · [February 2023](../README.md)
 
 - [Letter: B Corp scores must include supply chain mapping data](8e0f1bb6-f515-4d6c-a2bd-6a9ac2bd339b.md) · *ft*
 - [Letter: The metaverse is like every new technology](6c7773d0-8bb6-4746-860e-bfa4097dc068.md) · *ft*
 - [FT Crossword: Number 17,339](43ffcfaf-61f7-4745-af1c-87cc30d985c8.md) · *ft*
 - [UK women created record number of new companies in 2022](b4dd3ddd-b175-439d-9e27-445323be91b2.md) · *ft*
+- [Britain’s schools fail legal requirement to teach money matters](320c43fa-2e12-43d0-baaf-4a37ca93917b.md) · *ft*
+- [Bentley phases out 12-cylinder engine as electric switch gathers pace](b55e791b-40ff-4c59-ab75-3afac4ded1f7.md) · *ft*
+- [Missing Chinese banker was working to set up Singapore family office](d5f8a388-dcd8-4650-858a-b9f74a057d40.md) · *ft*
+- [Australia’s treasurer says $2.3tn pensions pool should fund ‘nation-building’](847c1cd7-be72-420d-a03d-b05d234f42f3.md) · *ft*
+- [Imran Khan supporters detained as Pakistan races to secure IMF deal](7bc9017e-47e4-424f-9ec1-c8faba5a30b4.md) · *ft*
 - [Citigroup bucks Wall Street trend to give CEO Jane Fraser a pay rise](84cc065c-17a5-4734-9ecd-ec79e65345dc.md) · *ft*
 - [Letter: How not to treat San Francisco’s drug problem](276dff65-316f-47f2-ab2a-921c0665ede6.md) · *ft*
+- [Letter: The FT’s data ruling makes sense to me](b2c3b68f-144e-4687-849d-f2d8dce5fc4b.md) · *ft*
+- [Chinese lithium prices fall 30% as demand for electric vehicles weakens](ab5d74d9-a229-4d7a-8542-74124b782306.md) · *markets*
+- [Letter: Consultants and twitchers, the comparison is obvious](e71d50fc-45fe-4e90-a0bf-4d6b3a747c47.md) · *ft*
 - [Letter: ‘Over-hiking’ today is insurance against a nightmare tomorrow](cfdf61f4-06e8-42c3-8c08-5b5e050e6255.md) · *ft*
+- [US stocks fluctuate as investors assess rate rise talk in Fed minutes](a03cc685-63be-4c62-8dd6-0c63321d31db.md) · *markets* (equities)
+- [I want to move from HR to another business area. How do I equip myself to move on?](e75bbac3-7987-4765-8544-f7352aa953fd.md) · *ft*
+- [The costs of Russia’s invasion of Ukraine](115e7b11-94af-4aa0-bdf2-690600e8aff8.md) · *ft*
 - [Bengaluru’s new Museum of Art and Photography opens with an exhilarating show](c4aa991e-ab29-4770-a673-534f6b8ee2f8.md) · *ft*
 - [Moldova urges EU to impose sanctions on oligarch behind alleged Kremlin plot](fc7f0faa-28b7-4702-9ce0-47c45896d7db.md) · *ft*
+- [Paint the town in spring’s most arresting outfits](c097a370-c592-44f0-917b-8b0fcb331d71.md) · *ft*
+- [Investors increase bets on ECB lifting rates to all-time high](fba2101e-aa62-4f73-ad8a-958e442234a9.md) · *markets*
+- [QE has become ‘Hotel California’ for central banks](585d63b8-629a-433a-bb24-0c89f5822676.md) · *ft*
+- [Bigger & Closer: plunge into the hypnotic world of Hockney](ec6a7860-fe7e-4cca-a0cf-3a6622c9e1d1.md) · *ft*
 - [French tycoon rolls the dice once more at Casino](f49023a9-cc25-4fa8-8174-06a3ed87a4ba.md) · *ft*
+- [Inside Club Med’s vast new ‘ski factory’ in Tignes](426aa60d-5110-4953-ba05-b2eae459fa51.md) · *ft*
+- [Nigerian elections: How Peter Obi disrupted a two-horse race](0d8f6bb7-c9f4-4c6c-832f-51dd58d6497d.md) · *ft*
 - [Hybrid working expected to push US office vacancies to record by 2030](ad2bfd65-0dd8-42d5-925b-0a53a6d80cb6.md) · *ft*
+- [The elite Chinese dealmaker who disappeared](2b7fa962-3fa3-493b-98cf-95c35a2e2a8e.md) · *ft*
 - [China has its eye on overseas listings](cba55a82-1809-4266-af54-9c7d621bd21e.md) · *alphaville* (markets)
+- [Why Meloni went to Kyiv to reassure Zelenskyy (and convince Italians)](8c6ca796-0fce-4561-a89d-c6628efd7ceb.md) · *ft*
 - [The other source of US strength](e389d08f-c7b5-416f-81b4-ada82d163d09.md) · *unhedged* (markets)
 - [Lloyds profits almost double but it warns boost from rate rises has peaked](747414bd-f502-43f5-9fdb-8663c905836b.md) · *ft*
+- [Rio Tinto halves dividend after commodity prices retreat](f2405c25-ac17-485c-b219-55102b5178b4.md) · *ft*
+- [Danone expects to continue raising prices this year](35bd053c-0ea5-4f54-8886-35316ba8996b.md) · *ft*
 - [Small banks, big problems](b44033c6-821b-4ee4-8205-7898f84b2e4f.md) · *alphaville*
+- [Stellantis chief forecasts car prices to fall this year as discounting returns](1a2af688-9aec-471d-aba8-77874be6e29c.md) · *ft*
+- [Reddit: chatbots may be answer to post-float growth question](e747b514-d104-44c3-9574-53cb4abde6f4.md) · *markets* (lex, technology)
 - [Foolproof — how misinformation works, and how to counter it](b88282de-f4fa-4479-8e82-908be1629c5f.md) · *ft*
+- [White chocolate and saffron pedha — a Ravinder Bhogal recipe](7822bb79-f121-4d51-b2ec-3edd7031e412.md) · *ft*
+- [Love Me Tender by Constance Debré — can a mother cease to love her son?](5cce3c94-443f-41b0-ba1b-7605b3b0db7c.md) · *ft*
 - [Future hires US digital entrepreneur Jon Steinberg as new chief executive](853cfb52-2876-471d-bf63-5c46265cbf1e.md) · *technology*
 - [Jane Fonda brings star power to ocean treaty debate](e7fa721d-6192-4aff-b7dc-480c604fb1a6.md) · *markets*
 - [The Lex Newsletter: China turns to foreign investors to revive property sector](73e39bd9-10a7-4bf2-a6e1-30badfc55395.md) · *markets* (lex)
 - [Conservatives and the sorry state of public patronage](ca5ef37f-2104-4c7a-b7d5-04d2a597a8e9.md) · *ft*
+- [Jimmy Carter has been wronged by history](0bf70e43-45a9-47b2-bdc6-5b2b2392796b.md) · *ft*
 - [Tobacco group Philip Morris admits it may never sell its Russian business](656714b0-2e93-467b-92d6-a2d834bc0e2b.md) · *ft*
+- [Energy-intensive UK companies set to receive state support](5f3c9212-d5b7-4cdb-9056-f9027f3518d1.md) · *ft*
+- [Russia and China vow to strengthen ties despite international ‘pressure’](d1ebe09f-ca3a-45a0-942d-878ba4c9e774.md) · *ft*
+- [Iberdrola to fight Spanish windfall tax in courts](eec1a8c1-1d27-4354-95c1-156b32e1c8d3.md) · *ft*
+- [Turkey offers support to quake-hit businesses in southern region](a5918fb9-eb69-4f9e-bf1a-fcd9257947d4.md) · *ft*
+- [Affordable housing at risk from new levy, say Church of England and charities](dd7a8294-77e2-462a-8bdd-e698f2dfc902.md) · *ft*
+- [Kate Forbes suffers fresh blow to bid to become Scotland’s first minister](5a8167a8-1b3f-49c6-8899-bfb897b27d48.md) · *ft*
+- [UK minister booed by farmers as fruit and vegetable shortages widen](c7d104a0-1d44-4a42-9080-06ac0d9b69ba.md) · *ft*
+- [Royal Opera’s new Rusalka is all about the music — review](e22f57d3-3038-495d-8b3c-ef9eb895c6a7.md) · *ft*
 - [Google claims breakthrough in quantum computer error correction](9e04ff7d-f56a-4d5f-a4fa-849336abf659.md) · *technology*
+- [It’s time for a serious tax on guns in America](2dc031f2-eee3-436d-bf64-f241d0b7fef9.md) · *gillian-tett*
+- [Coinbase: crypto winter bites into forecasts](1c16c766-175a-4b7f-9416-5688de293947.md) · *markets* (lex)
+- [Intel slashes dividend as revenues plunge](b8a6c6e2-79c6-498b-a633-7012b733c236.md) · *technology*
 - [How to find your ‘professional critic’](d69d74c6-8deb-4667-8204-025db303810e.md) · *ft*
+- [A vital moment for World Bank reform](4e974d8f-80c8-4ab6-a6d8-597e979787ba.md) · *ft-view*
 - [At London Fashion Week, designers refocus on good clothes](d10a266d-a258-4487-a4d6-66044d753d58.md) · *ft*
+- [Wall Street’s top cops entice companies to report own misdeeds](31a24718-549f-4de3-9a62-b63052045836.md) · *markets*
+- [Wood Group rejects three offers from Apollo](88d42130-fcb7-4b5e-8c91-48fcad295461.md) · *markets*
 - [Majority of Federal Reserve officials backed quarter-point rate rise in February](b6ef76c6-b738-4006-8bcf-b2ff794d26d6.md) · *ft*
+- [Some UK asylum claims to be fast-tracked to help clear backlog](7f173ba9-c0e6-4306-8f22-b908a444593b.md) · *ft*
+- [FirstFT: Janet Yellen sets out US ambitions to reform World Bank](6ab73f81-40a0-4678-97d7-a7d143d315c0.md) · *martin-wolf*
 - [New football watchdog lined up to tackle problems of English game](981f4408-eeda-4b1c-bd22-3093a0347161.md) · *ft*
+- [Japan readies ‘last hope’ measures to stop falling births](166ce9b9-de1f-4883-8081-8ec8e4b55dfb.md) · *ft*
+- [Eskom chief ousted after TV broadside against South Africa politics](c833dcda-02ae-4eb5-966b-8ae1b416c2a4.md) · *ft*
 - [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](00edfcba-1d04-4aaa-9f42-dda5643b349a.md) · *ft*
 - [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](09719dc3-2ee3-4a6b-83a4-4fccb88ffdfc.md) · *ft*
+- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](17c19baa-e209-4429-8c87-8169ca21e295.md) · *ft*
+- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](1de40cbe-c854-4dc0-a6bc-95889f186bcd.md) · *ft*
 - [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](23e9e905-2454-4fcd-b16c-8d1124ce1e9d.md) · *ft*
+- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](29a31640-be4f-444c-9e96-18f87edd1a82.md) · *ft*
+- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](4361eb13-fb10-442c-9dcd-1b67568924fe.md) · *ft*
 - [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](44aa65ee-05bc-4fc6-87d2-fc62af1f6bc6.md) · *ft*
+- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](453a8a9a-b3fc-43c7-bcdd-7d1ede4fb938.md) · *ft*
+- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](46ed6688-18bb-426c-85da-3c5b556f3fec.md) · *ft*
+- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](5e11f675-e2ca-4687-9bf5-aa68fbd96859.md) · *ft*
+- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](5e36e386-b6d2-459b-87ce-5e5d902f3805.md) · *ft*
+- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](6d13cd97-4d00-4d24-b992-6cbb6c9ab150.md) · *ft*
 - [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](6ed3cd70-35c5-4a6f-aff6-7dfbce18e77c.md) · *ft*
 - [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](89c883dd-341f-4cc0-bd13-da6ec1b15814.md) · *ft*
+- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](8be262a0-f10d-4ea3-91f1-77b295a997d9.md) · *ft*
 - [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](9417417d-78ff-41bc-83fa-1e79818cf804.md) · *ft*
+- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](9527f4f5-5418-45f9-90dc-b1573184cedc.md) · *ft*
+- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](9786878d-0c9d-4b49-872d-2e0369aafaa0.md) · *ft*
+- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](9825db1b-68ef-4048-91dd-23ca7c9492c4.md) · *ft*
 - [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](ada110d6-fab1-40f3-8b2e-6fa4a1fc2424.md) · *ft*
+- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](c31a07d6-c0cf-4723-88e1-787825be806e.md) · *ft*
+- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](c49a8d5a-dfe0-4924-b2ce-a05eaf8d933d.md) · *ft*
+- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](d1f55ccb-66c8-4ba8-b16a-a14cd86f37c9.md) · *ft*
+- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](d6320f84-db77-4684-8c00-3d3b3686dc03.md) · *ft*
+- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](fedb9252-2dda-48d2-9876-cfa73be36189.md) · *ft*
+- [Live news updates from February 23: US taps Ajay Banga to lead World Bank, Netflix cuts prices](ffb1a65f-11a7-4c7f-b2cd-53bf30675759.md) · *ft*
+- [Three men arrested after off-duty police officer shot in Northern Ireland](a97fef17-d9ff-49bd-9688-a10a6e785cd6.md) · *ft*

@@ -1,31 +1,53 @@
 # 2023-02-14
 
-70 articles · [February 2023](../README.md)
+124 articles · [February 2023](../README.md)
 
 - [FT Crossword: Number 17,332](ee935f7d-ffc3-434e-a7c6-c50a589af9a9.md) · *ft*
 - [Letter: Reimbursing victims may result in more bank scams](c0e75ffd-ddbe-482b-a37f-cc1955453809.md) · *ft*
+- [Letter: Institutions protect rights of all, not just the elite few](64783e2a-feca-45df-aa28-3ba705dab9d3.md) · *martin-wolf*
+- [Israel’s first crude oil exports to start from Energean project](48fd85f5-9730-4339-b532-b91057ce533d.md) · *markets*
+- [Letter: Businesses will be burnt in bonfire of EU laws](e85d90b1-8b66-478d-942e-91db1e330356.md) · *ft*
+- [Unidentified aerial objects over North America shot down](c4a52d3d-d1cf-4644-8bf3-6319c2e127b4.md) · *ft*
+- [Adani founder signals governance changes to placate investors](cd8f69ff-6e8d-4bb1-a07b-e2af0dbbe857.md) · *ft*
 - [Can construction cut carbon and keep its love affair with concrete?](b10d20b8-3b02-496d-8238-4d6cdab40e11.md) · *ft*
 - [The start-ups betting on ‘peecycling’](b84b03f9-06a9-4c6f-bb94-589cd1f11d5a.md) · *ft*
+- [The art and the science of sensible succession planning](86949fd4-bfa8-427c-9d01-41e40c2470db.md) · *ft*
 - [Campaigners press for urgent action on depleted soil](19df6db1-fd13-49a5-a0c6-ba089aa7ed74.md) · *ft*
 - [Droughts trigger water-saving debates in rainy regions](e295ede2-6e37-4cf6-b474-7d17236704f1.md) · *ft*
 - [Wanted: designers who aim to rethink product design](a03cc249-97a2-4870-81af-b9cd3d66fe03.md) · *ft*
+- [Why ‘circularity’ is missing from the US climate incentives bill](8f4ffd3d-c6f6-44ca-a01b-96a6cd5f4ba2.md) · *gillian-tett*
 - [Packaging industry prepares for tougher recycling rules](8693f2a3-3211-4068-8486-716857cae357.md) · *ft*
+- [Is it wise to keep your stuff — or just storing up trouble?](f982fb3d-8e29-421a-a60d-30dbb1b5d411.md) · *ft*
+- [Electric carmakers seek greener batteries](9b006ad9-70cf-48a6-8c6d-7c3c11df6f9c.md) · *ft*
+- [Joe Biden names Fed’s Lael Brainard as top economic adviser](c58cd8d3-ae53-4b86-9b30-f382cbbc87cf.md) · *ft*
+- [Couple up – the art of romance](cf55f3f2-2008-4688-8386-6624d411d77e.md) · *ft*
 - [US regulators go after non-competes](5da5c4ce-3162-4aa7-884a-d685dff9773d.md) · *ft*
 - [Money Clinic meets: A bank CEO’s view of the cost of living crisis](0b9dfb0a-b261-4bcb-9294-1373462f4c4d.md) · *ft*
 - [Russia’s growing trade in arms, oil and African politics](cb0f2fe7-5555-497d-806c-5c4c2be15e7f.md) · *ft*
+- [Sustainability bond market stumbles as investors get picky](309a703a-3a5f-420e-afea-38a142a2f21a.md) · *markets*
 - [Why ice swimming is so hot right now](14b13e72-aa9e-4089-a579-f10b69e6524a.md) · *ft*
+- [Hotelier Valentina De Santis’s personal Rome](a709a0cf-e394-40d8-ad09-28ebaf0779e8.md) · *ft*
 - [40% of converted ETFs have suffered net outflows](f80f3ab6-983c-471b-b298-ade03bc82795.md) · *markets*
+- [Hedge fund Element to slim down after $1bn hit in rally](66236032-0d61-4fa2-95fa-334edfff8496.md) · *markets*
 - [It is possible to hate your job but love your work](10361d3f-be7c-4a6f-91c8-52a07fb9ceca.md) · *ft*
+- [EU drives through truck emissions targets with new 2040 goal](471da90c-801d-4d84-9def-ae3e35f822c6.md) · *ft*
+- [Container shipping costs plunge as consumer spending declines](d739cd47-e434-43c3-9b4e-472bcef4abaf.md) · *ft*
 - [‘First out of the foxhole’: Nikki Haley is first Republican challenger to Trump in 2024](e2e9b5b9-ecf9-4ac8-9d39-4e167c1fcc13.md) · *ft*
 - [Sonia Boyce, Turner Contemporary review — exhilarating improvisation makes new listeners of us all](e05124ba-9e26-46c6-8f29-720086d76a5c.md) · *ft*
 - [LDI broke the UK stock market](d0ac7dc2-d059-4271-934c-81cfaaa95ff7.md) · *markets* (equities)
+- [Coal’s comeback pays off for hedge funds](e77d9d41-ec1c-4ce4-9c1c-d5e05025a482.md) · *markets*
+- [Erdoğan under fire as shoddy Turkish building standards exposed by earthquake](6113a9d2-25d4-4329-bb6a-0a50b1cff30c.md) · *ft*
 - [Can I claim financial support from my partner if we split up?](3e824c32-e39f-4ba4-9123-f2e30689dbf0.md) · *ft*
 - [US regulators go after non-competes](00870bbb-5bde-4b90-a06f-df73e6e14c33.md) · *ft*
 - [Brussels sees urgent need for deal to reform EU budget rules](849b3c6e-55f8-4a8b-b70e-491e4b3e448a.md) · *ft*
 - [How much did Truss’s 49 days in office actually cost UK pension funds?](24982c88-9ca5-4e7f-98f2-58a680400188.md) · *alphaville* (markets)
+- [Labour presses ministers on local projects delayed by spending ban](3bd56241-2637-474c-bdf4-2ad04a57542a.md) · *ft*
 - [Soft landing doubts creep in](f5920d03-4988-4978-8733-6afd50b164e3.md) · *unhedged*
+- [‘Shadow trading’ ETFs](776e477b-e70e-4342-9c50-a9f4906b9324.md) · *alphaville* (markets)
 - [UK wages grow faster than expected but lag behind inflation](cad6f5e8-7f50-4078-8825-48e253e59167.md) · *ft*
+- [Balloons, aliens, Chinese espionage: US struggles to explain aerial encounters](cce1bf10-81c8-434f-8344-657a418a72ca.md) · *ft*
 - [UK betting group Flutter looks at US listing](1ece2ef3-5118-401f-86df-21f33992d959.md) · *markets*
+- [Further reading](cfaa2461-bc26-40d2-b18f-b1f798d97b3d.md) · *alphaville*
 - [Ford to axe 3,800 European jobs in electric-car overhaul](d8d97dfb-c912-4b31-8a7c-20a5b541015b.md) · *ft*
 - [The Tories may be heading for an epochal battering](361e1174-a3ee-4d9e-8a18-8b5d14fc55cf.md) · *ft*
 - [US stocks stabilise after inflation data raises interest rate fears](e7948eb0-adde-4800-bc3d-3d3a2cc65c3f.md) · *markets* (equities)
@@ -34,22 +56,49 @@
 - [Emface – the non-invasive treatment giving facelifts the twitch](17f07beb-85a0-44e7-afe4-2344bf19a0cf.md) · *ft*
 - [Nato suggests Finland and Sweden could join alliance separately](ebe83be4-3692-4592-9c4c-9bdc15fcab21.md) · *ft*
 - [Turkey leans on pension funds to prop up stock market](e40e05c6-1a3a-4a2f-82cb-347218b16b38.md) · *markets* (equities)
+- [Why a deals boom is brewing in the US oil patch](71c0e708-df09-4b4d-91e9-5d35a7f63ad8.md) · *markets*
 - [Time to Think — what went wrong at the Tavistock gender clinic](a45a9a0b-5d2f-4c4a-b2ef-6a8796ea5d10.md) · *ft*
+- [How the temperature of US politics came down](3577cdd2-159e-4981-8ca3-49de7f0c228a.md) · *ft*
+- [Gautam Adani dismisses share-price rout as ‘temporary’ volatility](f6e608e3-9b37-4c74-b8d6-257e28cfc204.md) · *markets* (equities)
+- [How one Gupta accused of fraud knows another Gupta suspected of fraud](ab817970-499a-473d-ae63-d1f3ba619d3e.md) · *alphaville*
 - [Nikki Haley announces run for US president in 2024](0ecd66e2-b948-4d42-b525-9c1cf85010b8.md) · *ft*
+- [Amigo avoids £73mn fine due to ‘serious financial hardship’](f7676e06-37c5-456c-ace5-9bb6b532ca79.md) · *markets*
+- [Air India to buy 470 jets in one of world’s biggest aviation orders](e229a3c4-111d-4b5b-942c-b30521724841.md) · *ft*
 - [Calling strong retired chess players — your chance to represent England](c1147065-ef6f-4ad1-9230-cb435d5955e1.md) · *ft*
+- [Germany chides allies for delays in delivering tanks to Ukraine](49233164-d28b-4d7d-868c-88e642e28e0b.md) · *ft*
 - [Summer holiday bookings surge at tour operator Tui](67feecfe-ed4c-4662-9599-64ed1ae745a1.md) · *ft*
+- [Fintech regulation: crackdown on buy now, pay later is about time](a52d075a-8108-4ad2-ba00-1640c65b4a15.md) · *markets* (lex)
+- [Flutter: US listing plan shows City is failing the Brailsford test](95ff9731-3887-46e4-8344-a1f478e5c0db.md) · *markets* (lex)
 - [FT Europe Innovative Lawyers 2023 open for submissions](618033c8-20ca-4189-bfd5-93e6a246afdd.md) · *ft*
+- [Thyssenkrupp: a break-up will be a long and arduous task](cc828ed0-269f-40ca-b01d-9bdf20138d00.md) · *lex*
+- [Rishi Sunak to meet EU leaders to try to finalise Brexit deal](d9a7aa45-5e5e-4e9e-b878-3d1a3c1aa8ad.md) · *ft*
+- [Northern Ireland’s Stormont assembly fails to elect speaker for sixth time](2c6797f5-3584-405b-901b-7b12a75b44ea.md) · *ft*
+- [Top US bank executives more upbeat about ‘soft landing’ for economy](7829af7f-9748-4df0-bf84-76534d409b3b.md) · *ft*
 - [Tunisia launches crackdown on opposition with wave of arrests](15ff4e6a-eb1d-42fa-aee4-4f425bdb6f73.md) · *ft*
+- [UK solicitors warned about ‘abusive litigation’ to intimidate critics](0813462e-6ab5-40ce-8546-a8601ad69a0c.md) · *markets*
 - [China reopening bets now a ‘crowded trade’, fund managers warn](d649ef88-d6ca-499a-8918-c3c2d4e1965b.md) · *markets* (equities)
+- [UK media grandees call on Richard Sharp to quit as BBC chair](cd9d4a20-bb51-4588-b335-9bf83e87fc2e.md) · *ft*
 - [The Syrian earthquake is not a free pass for Assad](b1966250-538b-4cc0-b4d3-b61638d3da58.md) · *ft*
+- [Burger King: Kobza can flip chain sunny side up](830abd1f-8379-4da2-aad4-b51ea28262b2.md) · *lex*
+- [Uefa urged to act after damning report into Champions League final chaos](7a8ea9eb-aded-4978-a830-df1571e2be4e.md) · *ft*
+- [UK debt charities welcome crackdown on ‘buy now, pay later’ lenders](93d6fb5b-efe7-41db-bc14-280b6a7e2f96.md) · *markets*
+- [Pharrell Williams to run menswear design at Louis Vuitton](d916fa8b-822f-4059-8bcc-28cfe7fec389.md) · *ft*
+- [Xi Jinping vows to boost Iran trade and help revive nuclear deal](568edcd3-f189-4c62-8b2a-c5878c524ada.md) · *ft*
 - [Now you too can invest in the VC arm of the hedge fund that passed on Amazon](96e6344f-4434-4b49-863b-c2407a2becd1.md) · *alphaville*
 - [Royal Mail hackers demanded £65mn ransom](1ffe23b3-e0a3-4545-80d7-0c4ed28a0895.md) · *technology*
+- [Wales slams brakes on most road expansion to avoid creating new traffic](f9007fdb-858a-4f87-b1e3-503af7636573.md) · *ft*
 - [Rishi Sunak explores public sector pay deal that backdates wage offer](df1ad00d-0ebc-4345-85a2-956c9e8e5457.md) · *ft*
+- [FirstFT: New phase of the Ukraine war looms](f341b141-7962-4991-b407-6609e46e6c60.md) · *martin-wolf*
 - [Airbnb earnings surge as foreign travel rebounds](dde65da6-7da2-45fb-935c-c13b339ce45e.md) · *technology*
+- [Correction: earthquake-damaged buildings in Turkey](a4c8d972-d61c-41ae-9dab-52bd28845885.md) · *ft*
+- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](08a56bc3-1e8a-4957-9e88-fe41a6d468f5.md) · *ft*
 - [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](0a0803dd-825e-4519-8538-ec9e84d5fecc.md) · *ft*
 - [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](0dcee863-c924-4379-a200-38cb64d97474.md) · *ft*
 - [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](10d43356-f2f5-4533-b8ff-b7af73a8544c.md) · *ft*
 - [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](1781f766-bf2a-427d-a75a-00210da35756.md) · *ft*
+- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](1bda3883-de20-49dc-bc3d-e051f88c7628.md) · *ft*
+- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](258ffbcd-8b50-4bf2-9726-e57ba8873d09.md) · *ft*
+- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](36b3a111-51d6-43e7-85f7-98da77d0e7e5.md) · *ft*
 - [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](37628bc9-97ac-4b63-8efe-5c81e933a562.md) · *ft*
 - [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](3f8ca39b-3902-4873-a67c-07bfe7cc3728.md) · *ft*
 - [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](58afaf46-9ee1-458f-9976-98b0dda47f9a.md) · *ft*
@@ -64,11 +113,16 @@
 - [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](84cf323b-a6f4-4edd-b1eb-eb8ce9699550.md) · *ft*
 - [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](9b363ae0-f819-4b34-bed9-49e8322fee34.md) · *ft*
 - [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](a1a89183-aa13-4cb5-8c50-1acd96e45943.md) · *ft*
+- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](a62f5aa9-e99d-47a0-a343-4d8b204de66a.md) · *ft*
 - [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](aedb58f8-11cf-42e0-b5aa-0f7e4d12612d.md) · *ft*
 - [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](b9fcecda-d515-404d-9a93-50ab7b4049ea.md) · *ft*
 - [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](bc5a9929-9c8c-4d1d-b6ce-87283be7286c.md) · *ft*
+- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](c2cbe2b8-e268-4aa4-b36a-0835f919dd50.md) · *ft*
+- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](c4fc69e1-7223-43ec-b449-e5a55424b943.md) · *ft*
+- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](c5f17ceb-804e-4031-8322-53bd8febb580.md) · *ft*
 - [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](c5f9cfb8-6426-4004-ad67-80a4a72b1cf5.md) · *ft*
 - [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](c81f5efa-a692-4628-81b1-468d5cd41432.md) · *ft*
 - [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](cc29f3e8-9422-452b-999d-4f3f6a65efbd.md) · *ft*
+- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](e7f88502-e2a7-4eb9-8f2b-1115ad158162.md) · *ft*
 - [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](eb7af85b-8937-4437-9c34-1ba79c7d5660.md) · *ft*
 - [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](f0050e16-ae13-4574-a57d-6dc02e6940e9.md) · *ft*

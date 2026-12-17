@@ -1,55 +1,138 @@
 # 2023-02-27
 
-51 articles · [February 2023](../README.md)
+134 articles · [February 2023](../README.md)
 
+- [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](0b0dcdde-4ff6-4bfe-8541-1f13acddc77d.md) · *ft*
+- [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](1624da29-c014-48e1-bf2f-e9653a220024.md) · *ft*
+- [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](181aa13e-45c1-4479-9dc1-bacd9592f048.md) · *ft*
+- [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](1bf00c72-71ed-4032-a088-0fae7f2b5f40.md) · *ft*
+- [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](2abe48cc-e7c4-4825-9686-cffb857b2d2d.md) · *ft*
+- [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](2c671d45-284a-4d70-9e5a-b432d9f6fcb6.md) · *ft*
+- [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](32d6d7ec-f3eb-4332-8026-da05cd71a587.md) · *ft*
+- [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](35990eec-bf76-4020-8fcf-205fbd42e178.md) · *ft*
+- [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](37ae0ed1-9f7e-46fe-af03-62aa5a129306.md) · *ft*
+- [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](38c8d6a2-0610-40d6-86c6-eac47d528664.md) · *ft*
 - [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](45e9fc4a-87c4-492b-a3cb-9b507696d15e.md) · *ft*
+- [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](48d9c512-8008-41dc-89ae-65b8a8136b84.md) · *ft*
+- [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](5280c741-d622-4cde-aa0e-eab68fcc16d5.md) · *ft*
+- [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](57a88406-eb8c-4eb3-a69f-ce77ff25b1b1.md) · *ft*
+- [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](665b7c50-fc52-41f9-a0db-74064c8b15d2.md) · *ft*
+- [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](707309ac-e53d-4c00-a90c-c18778ab3aa2.md) · *ft*
+- [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](72e253d0-ff34-4513-bf63-ebe6fa4dc4e7.md) · *ft*
 - [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](8272625d-5b3c-4724-96a3-cc70fe4f66af.md) · *ft*
 - [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](83f7815d-236d-4219-ae42-2cec447450d0.md) · *ft*
 - [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](87f553d7-8b26-48bf-bb55-574168634143.md) · *ft*
 - [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](891deb46-f385-48b7-8774-d6055f96d4fe.md) · *ft*
+- [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](9c018181-5561-471c-a1a4-f95542461557.md) · *ft*
+- [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](abe0524b-9c56-438a-8fbb-d18b005e7867.md) · *ft*
+- [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](bb43461e-87b6-4cc6-a04a-b0f12429c851.md) · *ft*
 - [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](c2f9b95f-2d6c-4089-bda9-d79048fda798.md) · *ft*
+- [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](d6821806-9369-4b4d-b2c2-b3328662855d.md) · *ft*
 - [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](dfa19efc-226d-477b-ada2-e3cf84d321be.md) · *ft*
 - [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](e0fa7e6e-3faa-4cf0-aeb0-ff63f26d9cc9.md) · *ft*
+- [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](ed5751a1-f2d5-4c1a-b056-1fecc9c5f71b.md) · *ft*
 - [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](f63799ac-e29b-48a6-b0c8-aeae4a042df7.md) · *ft*
+- [FT Crossword: Number 17,344](03b9daf8-5823-45ff-b272-b647cd93d6e7.md) · *ft*
+- [Letter: Our boardroom biscuits are served up on a plate](b486105e-4452-4142-ba89-a4eac141fc78.md) · *ft*
+- [Letter: Just another elitist gated complex — but in Africa](5235eae6-1b5a-4c47-9949-c1feee4ce6a7.md) · *ft*
 - [Letter: Journalists must accept a role in sowing division](77b60b81-9671-49c4-93eb-0492a3c85633.md) · *ft*
 - [Drugmakers demand big cut in Britain’s medicines levy](f2fbb059-5a5e-4e31-824b-e7e64288927d.md) · *ft*
+- [Economists forecast smaller fall in UK output in 2023](a6ef7707-1c18-4789-bb66-aed8703d4beb.md) · *ft*
 - [Hitachi plans US hiring spree as Big Tech slashes jobs](af42429d-466a-46e4-bcf3-0de2531a02a8.md) · *technology*
 - [How Singapore stacks up against Hong Kong in battle of Asia hubs](d74f0b64-7396-4fc4-a417-104775dc99c1.md) · *ft*
+- [Letter: Why Scotland is looking like Britain’s Quebec](2bd1bd09-3e09-4a63-98b8-d1708e4cadc8.md) · *ft*
+- [Letter: Carter shares part of credit for fall of the ‘Evil Empire’](70b117a0-edf0-4333-81b1-1e8fe2f53a3c.md) · *ft*
 - [Union Pacific to replace chief after hedge fund urges change](1b16d53b-739c-4977-abd0-8c6277e29b20.md) · *ft*
+- [Citigroup loses top London-based dealmaker](483800b6-22ae-41e4-b00f-05351f942e72.md) · *ft*
+- [Letter: The generative AI genie is well and truly out of the bottle](00fe0425-40c8-44bb-8727-54bdaf1a8c14.md) · *ft*
 - [Economics class: Northern Ireland — Rishi Sunak’s big test](7f9007db-9c2b-4db0-83c5-a672d02ef78e.md) · *ft*
+- [Politics class: Biden vowed to stand by Ukraine for ‘as long as it takes’. But will America?](9603453a-b67d-4279-91a9-77c1f83195d7.md) · *ft*
+- [Business class: BrewDog to expand in China after Budweiser tie-up](574a7a38-762f-4249-9a24-46e1734a9ad4.md) · *ft*
+- [Don’t be deluded by the exaggerated claims made for AI](dc7d6217-a7ba-451a-a18f-d55356c7fae3.md) · *technology*
 - [City of London minister attacks flagship regulatory reform](68473f3f-b57c-4e86-aa5f-6a1f7161cf45.md) · *markets*
 - [Tim Peake: ‘I do not see us having a problem getting to Mars’](d2ac4c11-ed89-484f-9e08-115fd95013d3.md) · *ft*
+- [Woodside says Europe and China hold keys for energy market this year](2b18dfaa-0c3f-4234-b45e-d8c0b7c121bb.md) · *markets*
+- [Solar set to overtake other energy sources by 2027](beaed1d3-1478-49c1-ae9c-4fe5ade62b5d.md) · *ft*
+- [How the UK’s electoral system holds back green groups](5cfd7f86-9670-4e91-bcb4-8bbbc28359a3.md) · *ft*
+- [FTSE 250 bosses braced for overseas predators](9e960772-4660-4d22-8387-412e6b73ad1d.md) · *markets* (equities)
+- [Milan Fashion Week closes on a high note](0833c359-cfa8-4556-ae0b-a79fbcbe6ccd.md) · *ft*
+- [Mark Carney’s green alliance rides out stormy waters](f5ca94f5-2fab-451c-981c-e6e0e54fc3ba.md) · *ft*
+- [Emmanuel Macron embarks on African tour as France seeks to redefine its role](d4db9aa0-1a4b-4e17-9db1-097eab8f475e.md) · *ft*
 - [Calls for clearer communication to cultivate greener consumers](3d1a4498-e386-4da8-a7ac-21c4dee53110.md) · *ft*
 - [Arming Ukraine: how war forced the EU to rewrite defence policy](1b762ff1-2c7f-40a1-aee9-d218c6ef6e37.md) · *ft*
+- [Django TV review — convention-challenging Western will divide viewers](067616c6-feb8-4c47-a67d-8ddf3131d73e.md) · *ft*
+- [BlackRock ramps up price war in Australia as it slashes fees](3506a681-332e-4f5b-99e0-5b6cbc4d5de2.md) · *markets*
+- [Green subsidies lift wind industry’s longer term prospects](2c70f5f8-71f9-4793-a460-eb2130a61358.md) · *ft*
+- [From triathlons to the Oscars — Lesley Paterson’s gruelling journey](ea8f48ab-6ed5-4a59-bbe1-1f921ae6ccf8.md) · *ft*
+- [Róisín Pierce is moving the needle](d78737e2-ea45-4b0f-8aca-27043baa82cc.md) · *ft*
 - [US-Europe trade tensions heat up over green subsidies](0f8bf631-f24c-48da-905f-e37f8dc5d5f8.md) · *ft*
 - [The markets are alive with the sound of echo bubbles](0c35d878-56c4-4fc2-bb66-979f1247c7ec.md) · *markets* (equities, technology)
+- [Debt overhang from Citrix leveraged buyout lures investors despite market sell-off](3a156d68-2b9d-4484-8746-b858bba3f141.md) · *markets* (technology)
+- [Oxy and Anadarko: how the ‘dumbest deal in history’ paid off for Vicki Hollub](67c58425-776c-4ff4-97eb-36a9acd68378.md) · *markets*
 - [Private equity-backed insurers under US scrutiny over risky loans](d4693b91-242a-430b-afed-5034cda5ca48.md) · *markets*
 - [UK oil and gas sector warns windfall taxes are deterring investment](8a631e65-b68d-41b9-9b70-982b1e5a34fe.md) · *markets*
+- [The future of the World Bank](4426977a-62f6-4819-aae4-84f0e2fe9c00.md) · *ft*
 - [EY China staff encouraged to wear Communist party badges](cfa55e7d-1294-4c4f-85cc-03c6ec63550a.md) · *ft*
 - [The implications of China’s mid-income trap](a998c1bc-7632-47c1-baba-6ccd6aaef96e.md) · *alphaville*
+- [Asset Management: Warren Buffett defends buybacks](54634cae-00b1-4121-af9c-33754755cb97.md) · *markets*
+- [Investcorp opens Tokyo office to target Japan deals](3ff83a30-43f3-4cf2-8c6e-8bc25ba2ebbe.md) · *markets*
 - [Further reading](0a7dd4d6-1190-48b6-ab52-2bacb4a95ef7.md) · *alphaville*
+- [US equities rebound as selling pressure eases](706a1baf-4182-421d-9b6a-634913591772.md) · *markets* (equities)
+- [Elon Musk axes more senior Twitter staff in weekend cull](07fb3d47-92cf-482c-a82f-00edec9c19f5.md) · *technology*
+- [Rishi Sunak bolsters image by staying secretive on Northern Ireland deal](520ca993-7a33-4c3d-a763-47094a749f8c.md) · *ft*
 - [UK energy regulator lowers household price cap](8441aa2d-4a5c-463b-ad3b-3af2c65458f0.md) · *ft*
+- [Don’t let crypto burn?](e7d05db3-19e6-4f45-aa04-10ee5ee2ae2c.md) · *alphaville* (markets)
+- [EU and UK strike Brexit deal on Northern Ireland](2017842b-eedd-4acd-91a9-22271bf8ddfa.md) · *ft*
 - [Inside the world of pantry porn](fec68b80-a2a4-4ef4-a018-ef368cec4eff.md) · *ft*
 - [China lithium: eco probe enables CATL to milk the situation](be93ecf8-8544-423b-8393-c8dd35757912.md) · *markets* (lex)
 - [Primark owner expects higher profits as consumer spending holds up](f2776d81-6c7e-4560-96da-4b86d89b8d86.md) · *ft*
 - [Bernard Ingham, No 10 press secretary](b3236a82-eaa9-49f8-95d2-a2566a8d8ec7.md) · *ft*
+- [The tricky task of turning the World Bank green](56ecfc45-a6ac-45cc-afaf-8b546c29240f.md) · *ft*
+- [Nigeria’s vote count marred by delays as electoral body faces criticism](0042ba7e-be34-4156-8d78-91fb461aaf6f.md) · *ft*
+- [Goldman Sachs has lost its way](dab41149-5d8b-4115-ae9c-8c9579fba8ba.md) · *markets* (ft-view)
+- [Greta Thunberg accuses Norway of ‘green colonialism’ over wind farm](3e3813c9-e568-49f9-a64c-7d7da03f4d36.md) · *ft*
+- [Chess: Oxford v Cambridge reaches 150 years not out](0860df04-4d21-46fd-8fa2-486737bdd9bc.md) · *ft*
 - [JPMorgan slashes China weighting in proposed new Asia bond index](728e0dac-5c00-4ac5-9745-b260991ce0ca.md) · *markets*
 - [Who needs college?](d3f53844-884e-4308-b968-67d8ee32a641.md) · *ft*
+- [Amlo’s strongman act is weakening Mexico](36038821-aa4e-45db-a173-f97928f4f4c7.md) · *ft*
 - [What private equity means for football](8ee61c1e-ae8b-4aa6-97e3-9c72fb09bfcb.md) · *markets*
+- [Five stars for Lohengrin — outstanding singing and indelible images in new Met production](51cf7619-5bb6-4cd7-9ca3-4fbdd9fdd89a.md) · *ft*
 - [Tinkoff/rouble: sanctions squeeze booming forex trading](a1e75b1f-6431-423e-be8f-b7d0d38b4c66.md) · *lex*
+- [Dada Masilo’s The Sacrifice gives Stravinsky a South African twist](e4ff2f55-74bb-4e11-8f24-068246fe034b.md) · *ft*
+- [Supermarkets should consider their role in the great British salad crunch](443b7038-7862-457b-a381-1de9933f237e.md) · *ft*
+- [Trafigura: the 10-day unravelling of an alleged $500mn fraud](57396c6f-a14b-4547-a29c-998695ecbb54.md) · *markets*
+- [DUP gives guarded response to Sunak’s Northern Ireland deal](18c0a953-f545-4e1a-93af-6b4b86bf13f5.md) · *ft*
+- [Settler rampage inflames fears of greater violence in the West Bank](6eb9ad7b-c5eb-47e4-b27a-3d536fefe99a.md) · *ft*
 - [Tech that’ll help you go viral](b8a02c5d-1462-41c2-9909-c4dd9615a634.md) · *technology*
 - [The IMF’s best kept secret is SPR, its magnificent, maleficent politburo](52a0dafb-9655-4f2f-baf4-e5ad40a887e2.md) · *alphaville*
 - [Northern Ireland deal gives Rishi Sunak a much needed change of mood music](19bb0a45-88a5-4dc5-b8db-e51928b11456.md) · *ft*
+- [Interest rates set to stay higher for longer](67fcf65f-ad0f-408d-a044-b67e16bf0b7b.md) · *ft*
+- [Sports valuation bubble: pending US bankruptcy is warning to moguls](dc1d8af7-0711-496d-8a4d-8b55efa27243.md) · *lex*
 - [‘No taboos’ over mergers in EU telecoms shake-up, says Breton](127959ad-71d7-4b91-a438-46bca2d4baa2.md) · *technology*
 - [UK scientists hail prospect of Horizon re-entry after Brexit deal](b5b5fca2-6488-4bcf-bf1e-a1cfdaea2cce.md) · *ft*
+- [A breakthrough for Northern Ireland and the UK](077c012f-c12f-41e0-813a-160b3418cd0d.md) · *ft-view*
 - [UK cities set to host fintech hubs to help drive innovation](7574724f-8cf7-4e61-8ea7-f0331c34b519.md) · *markets* (technology)
 - [Correction: Manchester United](135d2c77-1f80-447e-8a8c-0b5c792f24f0.md) · *ft*
+- [Altria nears deal to buy e-cigarette maker Njoy for at least $2.75bn](9fffca19-a6e4-4351-8f43-992bcdc99941.md) · *ft*
+- [Live news updates from February 28: Tesla to build Mexico factory, Goldman explores sale of fintech business](0186d2e2-1b05-4643-a534-6b30c734f850.md) · *ft*
 - [Live news updates from February 28: Tesla to build Mexico factory, Goldman explores sale of fintech business](03cc9b00-9486-42e7-a75d-d5326ac4450b.md) · *ft*
+- [Live news updates from February 28: Tesla to build Mexico factory, Goldman explores sale of fintech business](16417bb8-2b6a-4a43-9f71-301b3b176f76.md) · *ft*
+- [Live news updates from February 28: Tesla to build Mexico factory, Goldman explores sale of fintech business](1f952214-c300-407a-9788-b0025c1a97ef.md) · *ft*
 - [Live news updates from February 28: Tesla to build Mexico factory, Goldman explores sale of fintech business](299d46a1-b48e-42fc-9232-333de64f3ab9.md) · *ft*
 - [Live news updates from February 28: Tesla to build Mexico factory, Goldman explores sale of fintech business](2a61fefc-f507-4dc4-84dd-5e41384e4172.md) · *ft*
 - [Live news updates from February 28: Tesla to build Mexico factory, Goldman explores sale of fintech business](2e70784d-cd4a-428d-9a28-2ea04658af0f.md) · *ft*
 - [Live news updates from February 28: Tesla to build Mexico factory, Goldman explores sale of fintech business](4831ea39-0fd6-4105-b951-1dcae1a5c333.md) · *ft*
+- [Live news updates from February 28: Tesla to build Mexico factory, Goldman explores sale of fintech business](4da75a86-3f74-41b3-81e5-9d720d8feb38.md) · *ft*
 - [Live news updates from February 28: Tesla to build Mexico factory, Goldman explores sale of fintech business](5bd87c8a-007e-4dc2-b208-b9999ff85ab9.md) · *ft*
 - [Live news updates from February 28: Tesla to build Mexico factory, Goldman explores sale of fintech business](5c8d3a10-2f67-4bc6-aa38-da3badddcbaf.md) · *ft*
+- [Live news updates from February 28: Tesla to build Mexico factory, Goldman explores sale of fintech business](62498e8e-4ed0-4ccb-ba0e-88b1d9c8c95e.md) · *ft*
+- [Live news updates from February 28: Tesla to build Mexico factory, Goldman explores sale of fintech business](67a01e6c-8b19-46af-91d5-6adc5dbabd93.md) · *ft*
+- [Live news updates from February 28: Tesla to build Mexico factory, Goldman explores sale of fintech business](6ecaab7e-7287-402f-be48-e85924a347f4.md) · *ft*
+- [Live news updates from February 28: Tesla to build Mexico factory, Goldman explores sale of fintech business](7370f0c9-5a00-4da4-b61a-8eeecc4b0549.md) · *ft*
 - [Live news updates from February 28: Tesla to build Mexico factory, Goldman explores sale of fintech business](7f7265c8-76ea-4a17-a12a-d8aed735bb92.md) · *ft*
 - [Live news updates from February 28: Tesla to build Mexico factory, Goldman explores sale of fintech business](85d96943-752e-468d-9de1-c09b357f8dbf.md) · *ft*
+- [Live news updates from February 28: Tesla to build Mexico factory, Goldman explores sale of fintech business](88a4eb74-6985-466f-8eec-26cda2a4bdbf.md) · *ft*
+- [Live news updates from February 28: Tesla to build Mexico factory, Goldman explores sale of fintech business](8b8372fc-5078-4acf-a453-4fdc17b886a5.md) · *ft*
+- [Live news updates from February 28: Tesla to build Mexico factory, Goldman explores sale of fintech business](925f7acd-2645-455b-9c2c-1b4ffb666377.md) · *ft*
+- [Live news updates from February 28: Tesla to build Mexico factory, Goldman explores sale of fintech business](97ab0b46-e7d2-418d-bcab-ea38f532d9ea.md) · *ft*
+- [Live news updates from February 28: Tesla to build Mexico factory, Goldman explores sale of fintech business](fb33f4c5-4cf5-4225-885f-5e569f0acd9b.md) · *ft*

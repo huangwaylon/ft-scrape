@@ -1,6 +1,6 @@
 # 2023-01-10
 
-144 articles · [January 2023](../README.md)
+148 articles · [January 2023](../README.md)
 
 - [Letter: Don’t overlook benefits of innovation and reform](8a20df54-dfd4-41be-992a-2a4cde7a282e.md) · *ft*
 - [FT Crossword: Number 17,301](9ea57da7-6fb7-46af-a599-1cc718728d8b.md) · *ft*
@@ -114,11 +114,15 @@
 - [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](297d94e6-22f5-477c-913b-1d32bc6f0fa2.md) · *ft*
 - [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](29e0d83e-2641-4216-90e1-3f5d21267ff0.md) · *ft*
 - [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](2b6e7f90-7e43-4daa-8778-027afbabe0bf.md) · *ft*
+- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](2de46219-d507-42b2-b04b-64efee809bcb.md) · *ft*
 - [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](2f5f8c3f-7504-477d-acea-939d9cffb0df.md) · *ft*
 - [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](3729e8f8-c50e-4f4b-81e0-b57a91de0a36.md) · *ft*
 - [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](3b971ff0-dcdc-4bb1-80c7-6bb45da1f68b.md) · *ft*
+- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](3ff4d616-34c7-4f03-8804-dbfa4bbb1ebe.md) · *ft*
 - [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](44460b29-e3f9-4950-a15b-3908a1a5c486.md) · *ft*
 - [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](44a43b4e-995c-4c74-a600-4131914c3939.md) · *ft*
+- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](45e63a94-bb89-4a7f-931a-7f97484400fa.md) · *ft*
+- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](67df97cf-30fc-49bd-8382-cccebf22d00f.md) · *ft*
 - [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](7174a2cb-ece4-4cff-bda8-b5a09f941d0f.md) · *ft*
 - [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](737990af-1476-4505-ad77-445e5b0f89c0.md) · *ft*
 - [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](75194d80-6b70-49e5-9e78-8b9451964664.md) · *ft*

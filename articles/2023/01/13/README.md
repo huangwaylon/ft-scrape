@@ -1,6 +1,6 @@
 # 2023-01-13
 
-133 articles · [January 2023](../README.md)
+145 articles · [January 2023](../README.md)
 
 - [Letter: As executor of a friend’s will, here’s my list of gripes](f0910308-dc9c-40b9-afca-8a46ade6fa08.md) · *ft*
 - [FT Crossword: Number 17,304](dcfe2c17-1fed-4f3a-971f-3c3305aaca3d.md) · *ft*
@@ -9,7 +9,9 @@
 - [Growing struggle for owners of flats trading up](a9b2d07b-62b1-4c0b-9b1c-09466b660fb5.md) · *ft*
 - [UK mortgage costs rise to highest proportion of income since financial crisis](59894eb5-cef3-4e77-a683-3803c9358e4e.md) · *ft*
 - [UK paramedics strike over pay and state of health service](95db5155-932b-4efc-8d4c-190cf71a005a.md) · *ft*
+- [Letter: Feeling let down by FT coverage of Harry’s book](12376a84-9e2b-4940-93ce-ad8d0d6468e2.md) · *ft*
 - [Letter: Europe’s single market: UK and Swiss perspectives](5dc09349-6949-413e-944a-1c41c11c763b.md) · *ft*
+- [‘It’s a boys’ club’: South Korea’s woeful record on women in work](86a36a1e-47dd-4b6d-93bf-91dad5ca19f9.md) · *ft*
 - [Letter: Comparing Sub-Saharan Africa and G7 debt ratios](db9215c1-ff8f-4735-8116-59e66293ce98.md) · *martin-wolf*
 - [Apple CEO Tim Cook to take 40% pay cut this year](6c09435a-669c-49b0-af03-b5852d752b8e.md) · *technology*
 - [China moves to take ‘golden shares’ in Alibaba and Tencent units](65e60815-c5a0-4c4a-bcec-4af0f76462de.md) · *technology*
@@ -19,6 +21,7 @@
 - [Vodafone plans hundreds of job cuts in bid to rein in costs](ae366c72-a7e6-4ccb-942d-8e5323b4ea5e.md) · *ft*
 - [Can we talk more about my pension this year?](e561454d-e089-4e94-b028-843c23460640.md) · *ft*
 - [Academic alliances aim to put purpose and planet at core of curricula](23988b13-e159-415d-8319-0da5d14fbff4.md) · *markets*
+- [Lucara Diamond chief backs calls for EU to revive plans on Russian gems ban](8b8e289a-ffc7-44b3-b145-8cb24e3eef7e.md) · *ft*
 - [A trillion-dollar blind spot for asset managers](92e9ab44-a852-4c96-86e6-3b10f796e858.md) · *markets*
 - [ESG accounts for 65% of all flows into European ETFs in 2022](a3e9d87f-fa6f-4e5e-be6e-e95b42af2fec.md) · *markets*
 - [Can Netflix’s Break Point revitalise tennis?](573f7826-688b-4373-a7f2-a80e28b126ba.md) · *ft*
@@ -38,6 +41,7 @@
 - [How the law finally caught up with notorious human trafficker Kidane](0ceccd61-20e4-495d-b31c-1b054d109242.md) · *ft*
 - [Period romance: why do the British love old properties?](10129cdb-10f1-47f2-98d3-609d9becca05.md) · *ft*
 - [What economists get wrong about personal finance](2e91652e-58fa-4744-8ff7-384074fcacba.md) · *ft*
+- [European stocks shine on lower energy prices and China boost](b0ff0e1d-f7ce-4fff-8c46-99477daff996.md) · *markets* (equities)
 - [Easing inflation paves way for Fed to opt for quarter-point rate rise](7f0a7101-5128-468b-ae12-5ee6c4c8a0d7.md) · *ft*
 - [Be honest, do you think of your property as your pension?](04613c8c-b65f-4901-8e09-a5bd2826fa6a.md) · *ft*
 - [Disney vs Peltz: coming to a theatre near you](4c8fcf6f-e276-4d42-8b3b-8f7ecfd0908d.md) · *ft*
@@ -59,10 +63,12 @@
 - [The rag rug’s new heyday](6f21bc24-0e27-43ab-9bc5-dde9bf0f5aee.md) · *ft*
 - [US stocks notch largest weekly gains in two months](01a1b419-9523-459c-85b0-b856af81f23d.md) · *markets* (equities)
 - [Margo Price: Strays album review — off-piste country music with sharp lyricism](79e76496-53ed-44f9-b71c-3174c33e2987.md) · *ft*
+- [Billy Nomates: Cacti album review — spiky, inventive and introspective](099cf697-ada0-43db-bdb4-d3cb7b16d51e.md) · *ft*
 - [Why Olaf Scholz is reluctant to send battle tanks to Ukraine](9e0e5ed8-a924-469d-bea7-dc0de81f2c82.md) · *technology*
 - [EY probed after breaching term limit on Scottish water company audit](252478b8-10f2-400b-800b-f03e05339f8e.md) · *ft*
 - [888 finance chief to quit as betting group’s revenues fall](1536d8d8-6a2d-4213-a223-18a1f9c67cf7.md) · *ft*
 - [A Mountain to the North by László Krasznahorkai — gardeners’ world](06de3006-6c03-435a-9fba-feb4a746ee61.md) · *ft*
+- [The Rise of Corporate Feminism — Allison Elias on the injustice of the ‘office wife’](69e2de49-ffa0-4164-a217-ac77d96efbf0.md) · *ft*
 - [The misery of the always-switched-on parent](43becfbb-8e18-4fe7-a459-fac715e8a578.md) · *technology*
 - [Homebuyers want a piece of the Acton](c1c50a4b-ace0-4541-87b6-b8f138fa385d.md) · *ft*
 - [How to create the dressing room of your dreams](9cc11b41-b145-4dc7-9a77-1f5174e536a7.md) · *ft*
@@ -79,14 +85,18 @@
 - [The ‘olive’ finance debate is back](5089744a-152e-4fd3-a216-9358872e5491.md) · *markets*
 - [FT Weekend Quiz: Christmas song, U2 album and Ian Fleming](1bab4402-572e-406c-bd4a-e51ceed8523e.md) · *ft*
 - [FT Weekend Magazine Crossword Number 622](9ebdb458-8460-4b4a-a78b-d950aba86772.md) · *ft*
+- [Goldman Sachs says new fintech unit incurred $3bn in losses since 2020](0bf89c7f-3dd7-4bd2-904c-728e3d8655c6.md) · *ft*
+- [BlackRock’s Larry Fink warns of ‘substantial’ impact from markets on earnings](5de1e07f-5dfa-4313-904c-039985477724.md) · *markets*
 - [Nazanin Boniadi: ‘My first protest was in the womb’](ae621601-1713-4e54-aa5e-fe2477886c7f.md) · *ft*
 - [Revolution Beauty accounts probe flags multiple concerns](f7aaa472-24ed-470c-a13f-d1f40f33c8dc.md) · *ft*
 - [ECB urges lenders to fix risks in trades with hedge funds and family firms](6000e74a-5d2f-4393-b48b-6c5567e60995.md) · *markets*
 - [The 1975 give a house party with a very special guest](e9eb1683-740e-42c6-8d17-f4ac6a2cc032.md) · *ft*
 - [The west has changed its thinking on how to outsmart Putin](f320559c-2e59-426d-86af-31c24d790e0e.md) · *ft*
 - [Coinbase and Binance diverge in outlook for 2023](6817fceb-01c9-4531-9965-2a43b42216be.md) · *markets*
+- [JPMorgan says it may have to pay more for deposits in ‘warning shot’ for industry](df30d836-80ce-444d-a15c-4863756e4144.md) · *ft*
 - [‘Baroque’ approach to fine dining ends as chefs rein in excessive creations](dcd47c9a-c8d8-4c3d-9b55-0f3b12ac6fc7.md) · *ft*
 - [Covert communication in meetings — an Amy Hwang cartoon](5cafb2dd-b38c-4b62-adc6-2feba5ca865a.md) · *ft*
+- [UK housebuilders in retreat amid property downturn](bc6e1a8a-fb7b-4128-8455-fae5ce799ea4.md) · *ft*
 - [Musk, FTX and the politicisation of everything](383f74ef-86cd-419a-9fce-e79919086bcd.md) · *ft*
 - [EU seeks to ease state aid rules to counter US green subsidy threat](1669eee7-b542-40f4-83e1-134079d87c41.md) · *ft*
 - [Sri Lanka to slash size of its military by a third by 2024](65e999a0-b776-4f05-875a-a28536b726cc.md) · *ft*
@@ -103,6 +113,7 @@
 - [LSE chief says London markets must be ‘young and scrappy’ to compete](bfe7f1c2-246a-4191-bf05-fd78178e0044.md) · *ft*
 - [Inflation hits London barber shops with the £10-plus haircut](08542d1a-1228-4e7d-b516-000b92290c85.md) · *alphaville*
 - [The dawning of the quantum age](3282f918-59b7-4c3a-8a78-9346d7915159.md) · *ft-view* (technology)
+- [UK on course for £10bn of UAE investment after relationship reset](04dd14bf-66c3-434c-b21e-505d222a5d68.md) · *ft*
 - [The retirement revolution is only just beginning](f7cd0458-57a3-486d-86dd-2b515ba95124.md) · *ft*
 - [Investors’ Chronicle: Tesco, J Sainsbury, Marks and Spencer](7afb4393-60b3-49da-8616-5fb26c324a68.md) · *ft*
 - [Directors’ Deals: HeiQ shares face long road back](282bfbdd-49ed-4bf2-b063-4748718ab92e.md) · *ft*
@@ -111,6 +122,7 @@
 - [US banks: shrinking deposits will add to pressure on funding](ee22caa1-cd94-4482-ac4b-8300de9b5165.md) · *lex*
 - [Disney activist Nelson Peltz faces questions over Trian’s record](2fe0f5b3-28e8-4163-a5f7-f0f2af3ed0e4.md) · *ft*
 - [Anti-strikes legislation is ‘unworkable’, say trade unions](6a5b5c02-3be3-4202-a67e-2ae0b107abc7.md) · *ft*
+- [UK government admits R&D-heavy small companies need more tax help](df98f541-23e1-4a35-8737-ba627b122785.md) · *ft*
 - [Rishi Sunak prepares big push to tackle economic inactivity in the UK](730bbd85-3e15-4e06-8602-c516d4b3e52a.md) · *ft*
 - [Britons turn to private healthcare as NHS crisis worsens](a62f6a1e-d742-4bc0-93b3-dde86dd56e03.md) · *ft*
 - [Can Lula put Brazilian democracy back together again?](a6143da4-50ae-4a69-ba29-190a8bfa37c1.md) · *ft*

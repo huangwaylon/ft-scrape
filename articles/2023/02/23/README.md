@@ -1,42 +1,101 @@
 # 2023-02-23
 
-38 articles · [February 2023](../README.md)
+97 articles · [February 2023](../README.md)
 
+- [PM Sunak in attempt to renegotiate Northern Ireland Protocol](7bcac003-aca6-433e-b58e-fe7d7fa73047.md) · *ft*
+- [Letter: Boardroom bickies: pink wafers or Jammie Dodgers?](0c8ac7bf-32d5-4587-a408-fd76ec78e82f.md) · *ft*
 - [FT Crossword: Number 17,340](88dae972-8346-4b72-b9d0-9c4d886864e6.md) · *ft*
+- [Letter: Some facts on immigration and small boat crossings](00d1b875-abe2-412e-97d4-56371345e7e9.md) · *ft*
+- [Letter: Spending more on defence should be win-win for UK](4170438e-0feb-4759-8052-e6d9b833e14f.md) · *ft*
 - [UK public services need more cash to arrest further decline, says damning report](c3aa192f-4b48-4d0f-b231-c7211128d038.md) · *ft*
 - [David Bowie’s vast archive donated to V&A Museum](a9a638b4-183b-4d05-aac3-414c5db1d3e5.md) · *ft*
 - [Letter: Nuremberg is wrong model for Putin’s crimes](ccdb7b1b-6f4f-4060-b972-6fe08fec136f.md) · *ft*
+- [Hong Kong woos family offices in bid to boost post-Covid growth](0bff01a4-d20b-4f56-933d-334f1ee01c48.md) · *ft*
 - [Nvidia extends its AI ambitions to the cloud](e0ed74c3-c156-4b8c-b904-242298edb3a6.md) · *technology*
+- [Wall Street set to lose out as China secures grip on IPO pipeline](6cbfccb3-4241-4a04-9b04-dd48b4f3662e.md) · *markets* (equities)
+- [Gautam Adani’s ties with India’s Narendra Modi spur scrutiny of overseas deals](38ff5ff6-aebe-46ae-bb97-c8071818b55d.md) · *ft*
+- [Mexico law targets elections watchdog](30a3093b-1273-4bcd-a254-13ec6f2c1b7c.md) · *ft*
 - [Regulating investment consultants would not have prevented the LDI crisis](1b29ce99-83e8-4418-852d-2683b4e8b694.md) · *markets*
+- [When it comes to celebrity beauty brands, ‘authenticity’ sells](7abd3918-2c34-4773-be3f-c3ed14d1f5b0.md) · *ft*
+- [Lin-Manuel Miranda’s Heights society](f2975de1-b5d8-48e4-a9ec-d66d37a7f226.md) · *ft*
 - [The Fed alone cannot bring inflation down](c4a030b0-45a2-4bb1-93ff-830e78f2bc6c.md) · *ft*
 - [Old Babes in the Wood by Margaret Atwood — gripping and imaginative short stories](94cc5aa1-0e4e-4b77-b21e-dfcd53b51e58.md) · *ft*
 - [World Bank development candidates garner support from Mottley](959889d4-b840-4615-9b0f-46b2af6b1aa3.md) · *ft*
 - [Sue Williamson in Plymouth — stories of pain and resistance](c38bcdb5-6273-44f7-8e6f-cb1764f5e081.md) · *ft*
+- [How Putin blundered into Ukraine — then doubled down](80002564-33e8-48fb-b734-44810afb7a49.md) · *ft*
+- [Russian warlord passed UK money laundering checks with mother’s utility bill](3e1b5bc5-090c-434d-84e4-ca2b120cf089.md) · *ft*
 - [Frieze LA secures city’s status as an art market destination](9b81b4ca-3561-4b9d-b205-1e151462e1c3.md) · *ft*
+- [Disha Ravi: India is trying to criminalise climate activism](e69ad1bc-f0e9-4cc4-bc3d-eb46dcee91f3.md) · *ft*
+- [Europe’s energy war with Russia is not over, warns IEA chief](a3649a57-122b-4418-a44e-f306c194ad74.md) · *markets*
+- [West probes potential sanction dodging as exports to Russia’s neighbours surge](4961a96c-16ac-496b-8aba-16d6025e4dfe.md) · *ft*
+- [Joshua Reynolds’ ‘Portrait of Omai’ is a national treasure. Why is Britain struggling to keep it?](bfa30b2c-b1bc-446a-89ad-03b558f37ba5.md) · *ft*
+- [Biden vowed to stand by Ukraine for ‘as long as it takes’. But will America?](129ba43f-aa4b-4dc3-9273-ff9e64bb923f.md) · *ft*
+- [iShares co-creator Morgan Stanley finally enters ETF race](ef68c2e7-e34e-44ea-8ca8-7632689f8807.md) · *markets*
 - [Rich People’s Problems: I just haven’t got enough money](98771a87-ff63-498f-8b50-8e1027ca9485.md) · *ft*
+- [Defence industry shares soar on western backing for Ukraine](3723977b-c256-432b-a2bb-b4ff901858f7.md) · *markets* (equities)
+- [Is a frozen market worse than a house price crash?](07e005bb-d115-4a26-842f-74c1f9133a2d.md) · *ft*
+- [The banker to Silicon Valley faces a reckoning](23e3b830-7699-4c81-831b-5b76bd95043e.md) · *ft*
+- [Is the Bank of Japan really easing policy?](1a45ba10-0712-48a6-a0b5-297b03bcfca9.md) · *alphaville* (markets)
 - [Local variations in NHS performance are damaging the whole service](addf02b6-dcad-4a88-ac84-a75fccf6fbf8.md) · *ft*
 - [Ukraine series: the battle for Bakhmut](b31d5bcd-b05f-4408-b71f-bc700b3d532e.md) · *ft*
 - [Why a UN vote on Ukraine may show global shift against Russia’s war](5ed94a49-68aa-411b-ab29-b68a30be5147.md) · *ft*
 - [Further reading](6c976949-c455-4921-a9f7-d6cc4ff827dc.md) · *alphaville*
 - [Apple’s AR push and the tech industry’s auto hopes](40cae917-6a31-477f-b255-e5c229580137.md) · *technology*
 - [Anglo American takes $1.7bn writedown on Yorkshire fertiliser mine](718bea2d-d199-4a42-9386-20ff6e6fe61f.md) · *ft*
+- [Rolls-Royce launches sweeping review in turnround bid](bdbf3f75-d7f9-46bc-b84d-096d0c4535b7.md) · *ft*
+- [BAE forecasts higher earnings after winning record £37bn in new orders](27d91f1e-e5e2-4650-b43c-130cc6043588.md) · *ft*
+- [US stocks edge up despite rate rise worries](3648b947-e782-43d9-bd64-70c52959000a.md) · *markets* (equities)
 - [Keir Starmer pledges to make UK the fastest-growing G7 economy](a12a1eca-35b9-4050-b32b-7e91e94b935e.md) · *ft*
+- [Could Rishi Sunak’s Brexit deal be one heresy too many for Tory critics?](0ff4f9df-f3f9-4189-ae47-f80bd9a7189c.md) · *ft*
 - [WPP joins global rivals in defying fears of ad slowdown](027803bb-b126-4868-a345-df0062cc9ef6.md) · *ft*
 - [The Earth Transformed — an epic survey of our interaction with the environment](d0ac4b37-f13a-455d-993a-ebc5f0c67028.md) · *ft*
+- [The Russian state TV journalist who dared challenge the war](ebaf59d2-db96-4f95-b9c4-0e910f7aedb4.md) · *ft*
 - [What would Isamu Noguchi want?](3b51bdfd-c12a-4c72-a641-97fedc3392ac.md) · *ft*
 - [Mount Street Restaurant, London — historic fare with a modern twist in a sumptuous, Bond villain-ish setting](d647f54f-629f-4f7d-848e-dceb0dc73a6c.md) · *ft*
+- [If you want peace in Ukraine, double down on (economic) war](6d2e0afe-5b83-4b9d-b03b-25e197d98217.md) · *ft*
+- [Eni becomes latest energy major to report record profits](d884ec49-b1b8-49ca-843c-19bfcfd3137b.md) · *markets*
+- [China rolls back unconditional support for Russia](7bccd4dd-44a3-4719-8b3d-16a6cd1ea928.md) · *ft*
+- [Deutsche Telekom and Telefónica buoyed by American markets](5e5386d6-b1af-4dfd-bb81-8dbdc8e0dc14.md) · *ft*
 - [Are awards shows on TV about to get even duller?](9764b2cf-7ec2-440b-b2f5-742f0d7a6f5c.md) · *ft*
+- [Alice Neel, Barbican review — sharp portraits get under the skin](521c9b48-a95e-48ee-8360-16e353d4e533.md) · *ft*
+- [China tries to play peacemaker in Ukraine war to woo Europe](5dc0a47c-78d0-4381-9da0-577adc8520ae.md) · *ft*
+- [Turkey cuts interest rates in effort to boost economy following earthquake](d692e481-b56e-48f6-80f5-9031425de980.md) · *ft*
+- [Apple/Luxshare: AR deal shows growing trust in Chinese suppliers](1c903173-eda3-459c-99c1-0634eec367a4.md) · *lex* (technology)
+- [ECB scraps dividend after rising interest rates wipe out profits](151af61d-7635-4a63-b1ee-238b01dfc8f8.md) · *ft*
+- [ANC launches withering attack on Eskom chief who criticised party](ff18849a-2fc7-4312-bb3b-e729e9ad6f2e.md) · *ft*
+- [Energy group Wintershall seeks to sue Kremlin over seized Russian assets](59930e0f-b4fe-4b15-950f-696f1bfd1e14.md) · *markets*
+- [Saudi property developer to list in London](66299cdf-754a-481e-84af-3dd8dbbc8927.md) · *markets*
+- [Ukraine: a year at war](2126f28b-64dd-402a-b75e-b752e5bfcfd3.md) · *ft*
+- [Frontrunner Humza Yousaf channels continuity in race to be Scotland’s first minister](7472bd17-429a-4457-a8c5-340c81a910f9.md) · *ft*
+- [The case against rewriting Roald Dahl](a5f1f6af-8aaf-4f8b-8bfe-01c4e3d68c87.md) · *ft*
 - [Keyboard wizard Rick Wakeman weaves a magic spell at the London Palladium — review](88c45790-ccf4-4d26-beb2-f57a4da940ff.md) · *ft*
+- [Oman joins Saudi Arabia in allowing Israeli carriers to use its airspace](547bd5a7-1baa-41a9-b16a-f831b2e7a797.md) · *ft*
 - [AI can help us build imagination machines](dbaa3335-7d9c-4c0a-8092-0751c3fab6e4.md) · *technology*
 - [Chinese bank executive in line to take the helm at PBoC](fcb9ac8a-8b20-485b-aac9-2d6b13d1eae1.md) · *ft*
+- [Alibaba ekes out sales growth despite Covid-hit quarter](55b410bf-5726-41eb-a882-2d3f140f36f7.md) · *technology*
 - [Wood Group/Apollo: oil services group cannot ignore bidders forever](c4a5ae37-fae1-4d6e-a3a0-077450668e31.md) · *lex*
+- [FTX founder hit with further criminal charges](e15f3bdb-341a-4a55-9516-458c27d3ac56.md) · *markets*
+- [FirstFT quiz: the week in news](6c82a107-daf7-47bd-ba98-b2ad1a119ad7.md) · *ft*
 - [Broker film review — baby-trafficking tale finds room for the kind-hearted](db8a060c-f0f7-4789-a087-e97818a72b3c.md) · *ft*
+- [What’s Love Got to Do with It? film review — cross-cultural romcom breaks no boundaries](1597b982-1f8c-45c4-8c85-8819e120256b.md) · *ft*
+- [Joyland film review — trans love story from Pakistan is an act of graceful defiance](eeace288-eb64-48d7-8e5c-8a11146dd628.md) · *ft*
 - [DUP demands threaten to sink Sunak’s protocol deal](e583486b-6406-4e59-bdc4-8b19b068e886.md) · *ft*
+- [Mann’s world](0b354cff-9706-4825-b128-1ec493879e9e.md) · *alphaville*
 - [US investors need to keep a much closer eye on everywhere else](39b88d2a-485f-4a68-a4f1-d71c01247f56.md) · *markets* (gillian-tett)
+- [Rolls-Royce: tail winds support new chief executive](82677783-6e03-4330-82dc-014e990bb951.md) · *lex*
+- [We must keep fighting Russia with banks as well as tanks](bc54545f-cf69-4cd6-aaca-4e3042b910c4.md) · *ft*
+- [UK salad imports ‘down by half’, English growers warn](434b13b1-528f-463d-8d01-6bbe8a728870.md) · *ft*
 - [Domino’s Pizza: fast food fatigue sets in](0023606a-02d1-48e0-b941-c9d7ad9788e1.md) · *lex*
+- [Germany to crack down on companies evading Russia sanctions](6489d5a4-9c66-40be-bd3b-55b31e94542f.md) · *ft*
+- [Moldova urges calm after Russian threat over breakaway region](1a73b07d-b5cb-45af-a056-00c5aa07c406.md) · *ft*
 - [Israel’s alarming plans to erode judicial powers](d17b872f-1330-4143-b6e3-35bff95bb1f1.md) · *ft-view*
 - [Ozy Media founder Carlos Watson arrested on fraud charges](0669ff08-05d8-4a99-bdec-30f89d59acd6.md) · *technology*
 - [US gas exporter Cheniere bets on lasting demand with expansion plan](e5e0d287-029f-4c20-a41a-d668e18fe85e.md) · *markets*
+- [New SBF indictment docs just dropped](92e042df-1af1-41d2-9796-25fe7eb84ab7.md) · *alphaville*
+- [UK council workers’ pay offer adds to pressure on ministers](aed0b8a0-26ef-4640-b7fc-dfa8cc646261.md) · *ft*
+- [Football’s new watchdog will blow whistle on ‘careless’ club owners](de9d68c0-10c7-4c0a-a55f-f5c96e3f40b3.md) · *ft*
 - [PPE Medpro fights back against UK government claim of contract breach](fbe4eb9d-4d2a-496d-935f-e92b2bf1f3e9.md) · *ft*
 - [Cocaine Bear film review — a transcendent power chord of dumbness](db3e4bd0-f174-43ed-b293-04e4a689aaca.md) · *ft*
 - [FirstFT: Pressure grows on JPMorgan over Epstein links](35b9302f-e54c-4915-9c3c-2776da09565f.md) · *ft*
+- [Documents from JPMorgan’s Jamie Dimon sought in Jeffrey Epstein lawsuits](5c2fa070-7c8b-4d48-a6a7-b0fed052f80d.md) · *ft*
+- [Beyond Meat shares rally after hours on improved cash outlook](6c7404f6-c650-4b68-93be-390ebb3f4c5c.md) · *ft*

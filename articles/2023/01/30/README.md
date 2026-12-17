@@ -1,6 +1,6 @@
 # 2023-01-30
 
-120 articles · [January 2023](../README.md)
+152 articles · [January 2023](../README.md)
 
 - [FT Crossword: Number 17,319](a2564dd9-8f20-46b0-bd3b-b350e791f5c8.md) · *ft*
 - [UK company profit warnings up 50% last year](f4a28bd1-ead2-4b68-9270-0586a9925059.md) · *ft*
@@ -10,11 +10,13 @@
 - [Letter: Weighing the relative merits of T-bills and CDs](209d8700-d211-4bcc-bbc3-5393bd5a080e.md) · *ft*
 - [Letter: Investors should look at Salesforce’s stock issuance](cfb9716d-cf64-4643-ae8a-355ac76d0c97.md) · *ft*
 - [Letter: Emerging technologies usually create new roles](095e2219-0978-473a-9a8d-220081c19dee.md) · *ft*
+- [UK sets out plans to raise disclosure standards for pensions industry](e5bcfc87-6874-430e-8456-3225c8be8853.md) · *ft*
 - [Mongolia reels from impact of Russian sanctions](21a51801-6bc6-4fda-a38d-0653605c0d88.md) · *ft*
 - [What China’s reopening means for markets](89e8e569-7f5f-40a4-bf2a-4fd651663895.md) · *markets* (equities)
 - [Letter: Taiwan’s next election: why the US might be worried](b8cc8726-6dc9-4de3-b308-78aad00b232e.md) · *ft*
 - [Letter: Feedback loops and mother’s milk](cd69e2e3-57a1-4d9e-ace1-3d50afebb7cc.md) · *martin-wolf*
 - [Letter: Britain’s steel plan risks producing a stranded asset](21beb92d-448a-4c0d-b35a-1eafb4f91b3e.md) · *ft*
+- [Letter: And finally, a Brexit benefit](c1411082-6040-45c4-8ed0-6a0a93288425.md) · *ft*
 - [Letter: Failures of free trade have a lot to answer for](f6e8c6b9-3e50-4ad2-b063-4cb99fba3c0e.md) · *ft*
 - [Letter: Danone has thrown down a methane challenge](fbf90623-a5df-480b-8b48-c1ce06b216c3.md) · *ft*
 - [If you invite someone to a meeting, there has to be a purpose](0721ef75-831a-4c6d-a68d-6ebb4224782f.md) · *ft*
@@ -23,7 +25,10 @@
 - [Nelson Peltz versus Disney](32eb68f3-cf28-4edc-8550-a7410dcc0ed4.md) · *ft*
 - [Barclays, Venkat and the ghost of Edward Bramson](089106fe-5f32-4f17-a866-ee58385f43f9.md) · *ft*
 - [Thriller round-up — Midlands Noir to international double crosses](75885131-50f0-43cf-a475-d999b239d5f7.md) · *ft*
+- [Global fixer of corrupt energy deals sentenced to year in US prison](6911fab3-ec10-4bcf-a2c7-a772f5f8ad37.md) · *ft*
 - [UK braced for biggest day of strikes this winter](5308851a-fff5-436f-8f0a-8c84d74fcc7b.md) · *ft*
+- [Deep snow and dumplings: heli-skiing in Georgia](e2241256-996f-4d74-b52b-3d5f6415787b.md) · *ft*
+- [Spain’s biggest banks prepare to challenge windfall tax](64c3fccb-ff6d-4501-a4cf-a8c4147ea52d.md) · *ft*
 - [Putin vs the West TV review — world leaders face up to failures to stop Russian aggression](1403c53e-18a1-4745-bc4f-444e1070c27a.md) · *ft*
 - [Running in London with the world’s oldest cross-country club](52400e96-4608-4b78-bfa0-a42c9abdfe0e.md) · *ft*
 - [EY came close to uncovering Wirecard fraud in 2016](22df12ef-eec0-43c2-9cb6-3931e6a29285.md) · *ft*
@@ -31,14 +36,19 @@
 - [Shoshana Zuboff: ‘Privacy has been extinguished. It is now a zombie’](0cca6054-6fc9-4a94-b2e2-890c50d956d5.md) · *technology*
 - [Blackstone steps up tenant evictions in US with eye on boosting returns](5ac750a5-c454-485d-8974-17627c47ea20.md) · *ft*
 - [The real cost of shadow work](c2913c55-b9f5-44fa-b6dc-7cd7a2659925.md) · *technology*
+- [UK dividends forecast to shrink in 2023](f983434c-dbec-425b-8f20-e20ec5fa74b6.md) · *markets* (equities)
 - [What’s behind the strange phenomenon of Havana syndrome? — podcast review](080e93b4-013b-47f2-95c9-9ac3473a271b.md) · *ft*
 - [Meloni is making it harder for NGOs to rescue migrants lost at sea](3fef71fc-01ef-4925-be85-bc8ea52cd31d.md) · *ft*
+- [Abu Dhabi’s IHC to invest $400mn in Adani share sale](ccf85bcd-7cdd-4255-b51c-eb798c156f45.md) · *ft*
+- [Asset Management: Stockpickers hope to profit after a decade of pain](a4b5d62e-5520-4147-bb82-ec6fe4594d86.md) · *markets*
 - [Further reading](dbce8406-8a60-448e-b17d-94c4a38d65cd.md) · *alphaville*
 - [How the EU fought back against Moscow in the food crisis blame game](50e62622-4df6-49a1-ba38-d0154b368b69.md) · *markets*
+- [Industrial policy is so hot right now](98ee1141-46e9-4212-83b8-24c8bc4151e2.md) · *alphaville*
 - [Slimming down Big Tech](5f96a9f3-e410-4213-9f51-f5f7aba4fd8a.md) · *unhedged* (technology)
 - [Nato chief calls on South Korea to provide military aid to Ukraine](68417c45-3f3c-4162-8cd4-5111de03884a.md) · *ft*
 - [Unilever appoints Dutch dairy co-operative head as chief executive](d6fe2f07-641b-43c9-b44f-33877256bff5.md) · *ft*
 - [Ryanair on track for ‘strong’ summer after reporting record profit](169d857b-708f-4f71-9a16-75793c492828.md) · *ft*
+- [Legal & General chief executive Nigel Wilson to retire](c13f1f5c-9c97-40b6-90b6-cd5c632ee94a.md) · *ft*
 - [Renault and Nissan hammer out historic deal to salvage alliance](4c87905b-d9a0-4aae-b276-3f1358c75dce.md) · *ft*
 - [888 chief exits as online betting group launches VIP accounts probe](a460b288-c5c3-41b4-bd5f-6e8bdc2a2b4a.md) · *ft*
 - [US stocks lose ground ahead of interest rate decisions](8b5a864b-8d12-4803-8ad7-640fc62c6058.md) · *markets* (equities)
@@ -49,19 +59,27 @@
 - [Federal Reserve set to signal plans to keep raising rates even as inflation eases](7fffc75f-3130-49a1-8067-91d362d85eb2.md) · *ft*
 - [Passive owners, active lobbyists?](25505201-ec56-4756-92b1-b5027b066d6d.md) · *alphaville* (markets)
 - [Alice Diop on her film Saint Omer: ‘It questions the complexity of the maternal bond’](9b50bb07-24c2-4b86-8685-ff9ba787a2d5.md) · *ft*
+- [‘Under the radar’ clean tech that could strike gold](e1a09064-2038-4653-959a-828098cff6aa.md) · *markets*
 - [Premier League backs Sorare’s NFT fantasy football game despite crypto crash](98229ed8-2867-40a5-a22d-b079fb563479.md) · *markets* (technology)
+- [Iran’s dissidents offer a new template for martyrdom](d2a81b79-5839-4e22-8719-5e6c0ed2ecbb.md) · *ft*
 - [How the war in Ukraine met the culture wars](8e8d0f8e-dd29-41c4-80a6-90bd3676208b.md) · *ft*
+- [Sovereign default problems that haven’t found a fix](9d9b0754-2e54-42c4-b370-2de7d153bd77.md) · *ft*
 - [EU plans to relax curbs on tax credits in response to ‘toxic’ US subsidies](53eb769b-6ce1-4f50-9703-f2463c465001.md) · *ft*
+- [Shell launches shake-up under new chief Wael Sawan](ce8f1b0d-a129-46c1-8d75-b73d011f68b9.md) · *markets*
 - [Amazon: ‘Alexa, can you tell me where the money went?’](3ec63798-0962-437b-aca8-90adf03238e8.md) · *lex* (technology)
 - [JD Sports warns data of 10mn customers put at risk in cyber attack](afe00f2f-afcd-478f-9e4d-1cf9c943fa79.md) · *technology*
 - [Doctors warn NHS must tackle staff shortages to fix emergency care crisis](7ad5472d-6f2e-4d95-a244-a44b2d51c669.md) · *ft*
 - [Teachers’ strike exposes deficiencies in Britain’s education system](7d42647e-48f4-46db-a261-13182c99cfc9.md) · *ft*
 - [Boos ring out for I vespri siciliani at La Scala — review](1ee66c49-ce04-47e3-8e8a-56b92adb220d.md) · *ft*
+- [Three ways to read the ‘deglobalisation’ debate](b3f41263-88d9-4012-aafc-145f0327678f.md) · *ft*
 - [How quantitative tightening *really* works](c9ccd19c-14dc-4b15-8a21-126a36fdc1d6.md) · *alphaville*
+- [Electric-van start-up Arrival to cut half its remaining staff](cb2f8b55-ac2a-4e0e-be4b-195c96d78a77.md) · *technology*
 - [What Republicans need](8aa02188-ed83-4dd2-bc3a-f0c675938eab.md) · *martin-wolf*
 - [Up to £2bn of England’s apprenticeship levy used on management training](691face9-9758-4487-ba04-a5ba40f531dc.md) · *ft*
 - [The “broken” Vix](90224106-f6a2-4ca9-b053-77f51a493677.md) · *alphaville* (markets)
 - [Spanish PM Pedro Sánchez under fire over release of sex offenders](dd84903c-3565-4239-8d16-a22f0bc57412.md) · *ft*
+- [Nicola Sturgeon criticised for ‘botched’ policy on Scottish transgender prisoners](9ca38e1b-c9b0-46da-9d3c-59709fa5ef5f.md) · *ft*
+- [Top tech for the perfect bedroom ambience](bf11cb4f-b144-41e2-99d5-5d8bb412139d.md) · *technology*
 - [Elon Musk pushes forward with Twitter payments vision](9d84d534-b2dd-4cff-85d1-aee137b26a45.md) · *markets* (technology)
 - [Johnson & Johnson blocked from using bankruptcy to resolve talcum powder lawsuits](aa0c99fc-8730-49e0-9460-e41f5f37cd5f.md) · *ft*
 - [Renault/Nissan: equal footing is the first step back to relevance](11dfc8be-96ce-4340-8fe8-72efce87bd15.md) · *lex*
@@ -70,26 +88,33 @@
 - [Yuja Wang’s Rachmaninov marathon reminds us what it means to be human — review](802a10a8-37ef-4411-a251-6b05afc3a0a6.md) · *ft*
 - [It would pay for us all to be more honest about family advantage](c6010018-3d8b-4d27-94c0-01215e76737b.md) · *ft*
 - [Ford cuts price of Mustang Mach-E as EV industry competition heats up](a6ced945-40ef-4428-b8ba-80240bcb1b0d.md) · *ft*
+- [Jair Bolsonaro seeks six-month US tourist visa to extend Florida stay](914b9d07-49a6-4133-84ac-f22e2eff803d.md) · *ft*
+- [Goldman Sachs transferred privately held Russian assets to former employees](69b7afc8-f212-40f0-8dda-05d70b71e899.md) · *ft*
 - [Countries must help children catch up on education lost during pandemic, report urges](e4420427-d3ad-45f9-9d4e-14db1eaba233.md) · *ft*
 - [China’s return to work raises hopes for global growth](2dc5c693-d348-48db-9705-484a98868590.md) · *ft*
 - [Push into illiquid assets exposes UK pension savers to higher fees](6cb12c6c-0c5a-485a-b185-b91341875c47.md) · *markets*
 - [Adani affair is a test for India Inc](8157b75d-67a9-4307-ba21-6b6409dbab1d.md) · *ft-view*
 - [Intel: Cash generation suffers as chipmaker’s shift muddles along](7c6596f0-0116-4f7c-b9a7-65fa5e9f6b51.md) · *lex* (technology)
 - [Franklin Resources: active manager needs to prove its worth](ec665f21-3135-4c16-85c1-a0edb7929251.md) · *markets* (lex)
+- [UK firefighters union votes for industrial action over pay](29f9ca86-006f-4c28-b0ae-512b072882e5.md) · *ft*
 - [Tribunal finds ‘serious failings’ by UK security agency over privacy safeguards](e3533128-90f4-4746-a419-a025ee2728be.md) · *technology*
 - [Twitter makes first $300mn interest payment after Musk buyout](32568ca1-464b-4fcf-8694-44be6be3d686.md) · *markets* (technology)
 - [SEC official says FTX failure shows need for private placement reform](e66519f8-8a40-4cf4-a979-f491296d50a2.md) · *markets* (equities)
 - [Rishi Sunak insists he can restore integrity to politics after Nadhim Zahawi affair](3f6dcb69-8614-4823-9d0f-3b841f2f150a.md) · *ft*
+- [Washington halts licences for US companies to export to Huawei](23433f43-8d81-4a24-9373-fc0ac18f948a.md) · *technology*
 - [FirstFT: Washington halts US companies exporting to Huawei](70877867-ed97-40bc-ae7f-7356ee6cfc6a.md) · *martin-wolf*
 - [UK review of EU laws expanded after 1,000 pieces of legislation added](060b957b-97e8-4580-ad48-a538fcc423fd.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](05b5ca4b-541d-4904-b735-9446c9afe0c9.md) · *ft*
+- [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](0ef1f459-f014-4575-9b29-f46765058f05.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](0f8ee226-81b2-4a95-8799-370fec0eb2b0.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](14facf50-f856-4f0f-8cb3-c317c00a8e0c.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](16c00371-1e89-4e3e-9eb4-50870ebbb3ea.md) · *ft*
+- [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](2ba0b541-a146-4b2f-b520-8ca27e17c4ff.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](3d38f28c-c8d2-412d-8c59-ab1309e6eabe.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](543a35cf-b5ed-448a-b206-67124fb3fffc.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](569425bc-335c-45d7-98a8-8f0b64806ce1.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](57212e16-8172-43ee-b3af-c1049004b658.md) · *ft*
+- [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](5b3ebea0-d8c9-481a-a0ab-f7d2ce3d06b7.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](5c55d9fd-5b96-4186-a561-983bc0f6705a.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](5d7c9865-593b-4fca-9508-f68d193bfcd9.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](69fc5195-d7c3-4198-a0b0-23c3ee8c777c.md) · *ft*
@@ -101,20 +126,25 @@
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](7fd7fd44-cf84-4b66-a0cf-7f850bcb4427.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](8899b944-c337-4e2c-ac1e-71270314cf46.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](8a8d785c-506f-479c-ae84-936d11756db1.md) · *ft*
+- [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](8d2f26a9-fc52-4c12-979a-536474f01bb2.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](8d3affa6-0ab7-45f4-b2ad-7231cee4a5fb.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](95a638b5-7440-4eef-8b6a-c65853967067.md) · *ft*
+- [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](96df537d-dd76-4b73-b653-edaa5ada79c6.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](9a4dce59-1513-4fe1-8a1d-45e0d2f04a3f.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](9b7d30ac-86fe-4f4f-854d-f31a1c6cc4e5.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](a836c9ef-a2a8-4a1b-954a-ba52ce1a9107.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](af1c1ff0-d982-47e4-a55a-c389ca9c9a2c.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](b15a6092-4989-433c-b991-8d9e88208308.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](b320307e-af62-435b-b17a-20959ed199d4.md) · *ft*
+- [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](b5f1156d-95bc-4ae6-816d-bf2f2221fd28.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](b6fb619c-44c1-4de9-835e-03e7a9f16575.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](b89eeb05-a31b-46f5-af67-a22cc1b49129.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](c0cbc6bc-b4be-4b24-8ef2-cca6b392efe8.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](c39a7733-c7a1-48a9-8aea-09f454af2f6f.md) · *ft*
+- [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](c5f6f0f7-ba8f-454b-a004-734e05cc3ced.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](cf576586-eca7-4026-a0eb-36d4d2129267.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](cfd1deea-a5e9-44d1-9c6c-280e8d3d2d68.md) · *ft*
+- [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](d86a8870-b9db-4997-a465-bc27679fed66.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](dac427de-dd96-4e8b-a3f4-60ad781f37a3.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](e1960fe5-359b-4bbf-99bd-7d1268506c82.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](e561214f-3cf7-4aa8-8ccf-a79bc3fffd83.md) · *ft*
@@ -122,3 +152,5 @@
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](eea35293-b0e2-48b8-914b-f3f2e44673fd.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](f27933ea-605b-4fd8-8b17-f1a5f7a1330e.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](f7a19e61-0ec4-42ee-9226-ce6837b575b0.md) · *ft*
+- [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](fec4e103-3570-4cd5-8f78-c7e6915584b5.md) · *ft*
+- [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](fecc7fb7-3144-4233-aefb-ef87229f64cf.md) · *ft*

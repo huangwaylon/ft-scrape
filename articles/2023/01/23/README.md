@@ -1,6 +1,6 @@
 # 2023-01-23
 
-136 articles · [January 2023](../README.md)
+137 articles · [January 2023](../README.md)
 
 - [FT Crossword: Number 17,312](b08366b5-6e76-44c5-9cfa-3e08b0c4b7e3.md) · *ft*
 - [Letter: Shuttling ‘Omai’ between NPG and the Getty is mad](53821057-8c4c-47f4-80f7-a001160badbb.md) · *ft*
@@ -132,6 +132,7 @@
 - [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](d1fc6f93-05ea-459d-a51b-acdb622231e5.md) · *ft*
 - [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](d4f98717-b62e-4dda-a9f8-42c3d69dd290.md) · *ft*
 - [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](d74c111d-3f4b-4bc1-a470-4a0f25c260d1.md) · *ft*
+- [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](db98aadb-079a-49d9-8f2d-36df871d8bb7.md) · *ft*
 - [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](e0d8764c-0477-4d86-8c25-88e994550ffb.md) · *ft*
 - [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](e6505164-2ee5-4a39-ae8e-3fe18e478510.md) · *ft*
 - [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](e70e39e5-4bf7-4611-b524-250ba1d34620.md) · *ft*

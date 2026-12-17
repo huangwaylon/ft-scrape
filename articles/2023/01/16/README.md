@@ -1,6 +1,6 @@
 # 2023-01-16
 
-141 articles · [January 2023](../README.md)
+151 articles · [January 2023](../README.md)
 
 - [FT Crossword: Number 17,306](c196aef3-9da7-4488-acfd-d25766e142ae.md) · *ft*
 - [Taiwan presidential contender sparks US concerns over China tensions](073c1abc-b230-48df-986e-42002b817e6a.md) · *ft*
@@ -31,6 +31,7 @@
 - [Bayer shifts pharma focus away from ‘innovation unfriendly’ Europe](f2f7ee6f-0d81-419a-b8e8-da2d3919cf47.md) · *ft*
 - [Shamima Begum tells her story in new podcast I’m Not a Monster](b50f1eb8-778e-4518-9c1a-335c66ac6b52.md) · *ft*
 - [CEOs beware: cost-cutting isn’t the same as growth](4524bfc3-7ec8-4f33-aec4-6f27a5dd6688.md) · *markets*
+- [Crime round-up — masterclasses in sleuthing](8f50aafb-acdb-4a29-9faf-98f3b046a8eb.md) · *ft*
 - [Russia’s energy weapon fails to fire as required](ea48a356-9e8d-4dfe-b3f1-10ee5b7fd9a4.md) · *markets*
 - [The Man In The Gray Flannel Suit lives on](6e0254c3-84e4-4914-ba09-94c41fcf2f49.md) · *ft*
 - [Aviva pushes into insuring offshore wind and ‘hybrid’ buildings](9db8d185-e0df-4fbf-9b91-b781a0e5182a.md) · *ft*
@@ -59,8 +60,10 @@
 - [Giorgio Morandi, Estorick Collection review — still lifes unfold unreal universes](1253ee11-0537-4f8b-a556-797e738fb438.md) · *ft*
 - [Olaf Scholz under pressure to find successor to Lambrecht as defence minister](99d6938d-9996-470f-8564-521aaba7fa08.md) · *ft*
 - [Italy’s most-wanted mafia boss Matteo Messina Denaro arrested in Sicily](54b8d9d2-cade-4f63-8e3e-c064112501f3.md) · *ft*
+- [Microsoft’s $10bn bet on ChatGPT developer marks new era of AI](a6d71785-b994-48d8-8af2-a07d24f661c5.md) · *technology*
 - [Janet Yellen to visit African countries as US steps up overtures to continent](23d66a41-e9ed-44d0-967f-279fee36dba7.md) · *ft*
 - [Across the Andes on Explora’s new off-road adventure](9822c153-60da-468b-ba50-2651d3486940.md) · *ft*
+- [Hop till you drop](62c9708e-5bec-43ff-9ffa-0ecfa6296353.md) · *ft*
 - [US drugmakers withdraw from NHS pricing agreement as costs soar](a27742f3-56ca-4a93-a1b3-f8cab59ea0d1.md) · *ft*
 - [Trust hangs in the balance as Davos 2023 kicks off](1efdd75b-27a1-4b5a-8b40-00c9384ac0df.md) · *markets* (gillian-tett)
 - [English National Ballet’s Swan Lake is danced with soulful precision — review](3418172d-b1e8-45d6-8c06-6285ea27dfb1.md) · *ft*
@@ -69,16 +72,19 @@
 - [Tiger Global’s hot potato trade](36edfc1e-be4f-43ed-a2e5-0b86e69f5985.md) · *alphaville*
 - [ForFarmers/Boparan: birds of a feather scare rivals together](7de42181-f68d-4bd2-9f84-11a67c4ca51b.md) · *markets* (lex)
 - [Lina Khan’s new line in the sand](73ebe2d3-cfc1-4196-81d8-6a06c98ce1c6.md) · *ft*
+- [Lessons in preparing for war on the Korean peninsula](9671d23e-ba70-4c90-a7a6-ec888e1f7a16.md) · *ft*
 - [Those tokens are up to something](50e19e04-2de5-473d-8681-8d867c1f431d.md) · *alphaville* (markets)
 - [Are you a champion stockpicker?](2022579a-1d48-4689-a02e-56e14c3c2df5.md) · *ft*
 - [BBVA/Spanish banks: Mexico subsidiary is a class act](d3917d21-5b0b-4adb-8358-cced6e01f604.md) · *lex*
 - [Hyperactive abroad, Emmanuel Macron is struggling at home](47d060bd-7782-48b6-86ef-47bc9da9520f.md) · *ft*
 - [London police officer admits series of rapes and other sex crimes](ef69ee72-131a-4e0a-8ab7-34c022b1ae51.md) · *ft*
 - [Boards behaving badly should watch out](18fc93dc-93ad-44c7-b503-8ecc562905c5.md) · *markets*
+- [Wagner fighter seeks asylum after dramatic escape to Norway](a544df03-1f0e-4877-8a33-f6ef981b67fc.md) · *ft*
 - [Scientists unveil laser beam to deflect lightning strikes](ca60f7b4-82d0-4ffb-ba7f-c6780758b56c.md) · *ft*
 - [Big Four accountants in Spain probed over long hours](01004a13-6f7e-44da-9823-3851af6d76fe.md) · *ft*
 - [Bank of England says shake-up of insurance rules increases risks](46025e36-5584-434c-9ec8-83e68977592c.md) · *markets*
 - [Global air travel forecast to bounce back by mid-2023 as China reopens](272f855d-c92e-44cf-bd6e-8f67b0487696.md) · *ft*
+- [European stocks: there’s life in the old cat yet](ab57ff63-19ea-4ff9-b18e-fabb32670fa0.md) · *markets* (equities, lex)
 - [In praise of book clubs — and how to do them well](919a7e33-f646-437a-9b8c-16a021c3a1bb.md) · *ft*
 - [Fortnum & Mason back in profit as customers return to stores](1214d8fe-0105-464a-abae-f1c48f3185ef.md) · *ft*
 - [There is no path to lasting Russian victory](42367891-bde7-4770-95f4-460d0762215b.md) · *ft*
@@ -86,6 +92,8 @@
 - [Janet Yellen to meet Chinese economic tsar in Switzerland this week](e4116fdd-b63d-468d-a0dc-e018793ab5d8.md) · *ft*
 - [English devolution back on the political agenda](c91025d0-f6ce-4621-91bc-b0f5030eef73.md) · *ft*
 - [European investigators arrive in Beirut for corruption probe](ec15f700-f984-4d75-b52d-ede571f2330f.md) · *ft*
+- [Teachers in England and Wales vote to strike over pay](75b0b0ef-d339-4c40-84b9-09e3a1812b36.md) · *ft*
+- [Businesses must ‘reinvent’ themselves or fail, say corporate chiefs](61b5cb33-bd8c-4671-a82a-e32e57d60a98.md) · *ft*
 - [Temenos: CEO exit highlights the perils of software-as-a-service shift](2371cae3-ad75-4072-ad55-4b231316eb1a.md) · *lex* (technology)
 - [Central banks have varying roles in climate change](30da304d-5a82-439c-b767-3ed6dec6f8c0.md) · *markets* (ft-view)
 - [UK retailers buoyant despite cost of living crisis](480d37ed-5d9b-41c0-a1fc-875ac1be4944.md) · *ft*
@@ -96,6 +104,7 @@
 - [Euronext to switch derivatives clearing to Italy in 2024](5cf637f6-52a4-4adf-bafe-fcaa9f0f20a6.md) · *markets*
 - [Sunak in constitutional clash with Sturgeon over gender reform bill](f698006e-4718-4b18-8773-341b0b1eaa3b.md) · *ft*
 - [UK government’s anti-strike bill trashes civil liberties, says Labour](b4440533-9a0b-4693-bf86-8ec960cf4bf4.md) · *ft*
+- [UK tax billions go uncollected as staff tackle Covid fraud and Brexit](63ce3722-56bd-46d2-9aad-0ae666e69b3c.md) · *ft*
 - [FirstFT: China’s population drops in historic shift](3f1e1278-b9a7-4193-aeae-b7acb75e2099.md) · *martin-wolf*
 - [UK worker shortfall due to Brexit curbs estimated at 330,000](11414939-5fb6-48bd-8b84-baa0819fe821.md) · *ft*
 - [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](0583b21e-32f3-4891-ab9d-fbfbcc89c3f5.md) · *ft*
@@ -120,6 +129,7 @@
 - [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](739b59b0-077d-4d15-a9aa-75591802d510.md) · *ft*
 - [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](7447ca98-2468-4127-89ed-9b69405595e6.md) · *ft*
 - [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](794f45db-51f0-4362-bf0d-4b0289ee58ea.md) · *ft*
+- [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](8a9260f7-4767-4dc2-a51c-99d12b6e3b8b.md) · *ft*
 - [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](90cc0393-c191-4b81-b0af-94e39a540b26.md) · *ft*
 - [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](91068017-722a-40bb-8be5-fb4fa81f999e.md) · *ft*
 - [Live news updates from January 17: China’s population falls, Goldman and Morgan Stanley shed profits](93499eb6-7d4e-404b-9384-acc00cff9137.md) · *ft*
