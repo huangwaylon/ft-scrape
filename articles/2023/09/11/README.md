@@ -1,13 +1,19 @@
 # 2023-09-11
 
-106 articles · [September 2023](../README.md)
+140 articles · [September 2023](../README.md)
 
 - [Correction: Inceptive](f7be6578-6b70-4964-8267-d8f3416e0491.md) · *ft*
 - [Letter: Personalised mental health treatment is the way to go](1de9c7f2-ce25-4e7c-b447-7415c9fb1e8a.md) · *ft*
 - [Letter: Beijing ‘cares deeply about overseas Chinese students’](ca4f6145-37da-4ca9-ae52-146c9ce15779.md) · *ft*
 - [Letter: For Wadhwani’s idea to work it needs a risk model](ff146431-6170-4b1e-8c4d-925c836c448e.md) · *ft*
+- [Letter: Inflation tax: inappropriate impractical and ineffective](c235c06a-8bc0-4eef-9fd5-62556bc9871e.md) · *ft*
+- [Iron ore billionaire clashes with executives over Fortescue’s green future](b6760758-009d-4ccf-98a9-8406e1fc03e7.md) · *ft*
 - [The last Covid reopening? North Korea eases its pandemic self-isolation](86e77ad7-6a3d-48f3-b9ef-21125d2ac82d.md) · *ft*
+- [Does Rory Stewart know how to fix politics?](959589b8-9e25-4fd0-a39e-e30145d06f83.md) · *ft*
 - [The secret to good management? Paying attention](2089bb46-a48b-4edb-9554-a1f468203f87.md) · *ft*
+- [Bank of England braced for bump in the road in fight against UK inflation](e3801211-c55c-49b5-8b12-e0c2b09bc03d.md) · *ft*
+- [Letter: Party conferences keep politics on an even keel](e83d03a9-9f24-42e1-afe0-8589af977a46.md) · *ft*
+- [Letter: Tibet was always part of China in ‘mandala’ system](d7d323b2-a35f-45a7-be37-4d4761140b0b.md) · *ft*
 - [Letter: Construction is an area for energy saving Europe is overlooking](cdc8f99c-9552-490d-b1a0-52f68e26a772.md) · *ft*
 - [Bonus: Arm’s race to IPO](db55d0f0-9062-4ddd-a513-c7c9711cc344.md) · *markets* (technology)
 - [India shines at G20 summit](38ba03e2-03bc-46f4-b2cc-dd837ea3f276.md) · *ft*
@@ -15,14 +21,25 @@
 - [Accelerators switch on to cleantech opportunities](241f68b8-91d7-4486-87a7-571b40ef56e1.md) · *technology*
 - [Sharing Plate podcast review — when food is a portal to the past](8511fb8c-f4c2-448a-9b17-11c300e560f6.md) · *ft*
 - [The Dictionary People — a homage to the eclectic lexicographers of the OED](11f9f30c-577e-40bc-b5a9-5c85bd318aea.md) · *ft*
+- [European Central Bank grapples with knife-edge decision on interest rates](6c48a776-8801-49ac-a1c4-8f7f2cd77ce3.md) · *ft*
 - [Finance hits back against US regulator’s rulemaking spree](3d12a3c7-32af-4164-ae6a-6526000c7336.md) · *markets*
+- [The supermarkets’ next big product is your data](26959b97-90ad-4bc1-b9df-1b7461ba71f9.md) · *ft*
+- [Ask a Stylist: how do I update my denim for autumn?](3d77c72c-59a9-4ed4-9e7f-c0f82761ee2d.md) · *ft*
+- [Battery storage takes central role in powering net zero](1f343ea1-b15d-46de-9028-a2f9e709865c.md) · *ft*
 - [Venezuelan bonds rally as investors bet on detente with Washington](6e5077bc-b069-4fdb-bdb8-75509c8a5348.md) · *markets*
 - [How Byredo’s Ben Gorham joined forces with skincare guru Susanne Kaufmann](20b19297-4e0c-40e9-a33c-c361425f3553.md) · *ft*
+- [Can Singapore hold on to its reputation as Asia’s ‘safe haven’?](b66e2f92-1b92-47af-8f4b-f2a1abcedfbd.md) · *ft*
 - [‘Culture war’ threatens to undermine green energy transition](008104e8-6112-46e9-aac9-8745af02bb49.md) · *markets*
 - [Google prepares for biggest US antitrust showdown since Microsoft](1c6cb5e8-11b1-4d9e-b22f-39d5e18dd229.md) · *technology*
+- [Schadenfreude, Burning Man and the unifying power of mockery](30a997a9-485a-4921-b543-842feaf4cfa6.md) · *ft*
+- [Nato to launch biggest military exercise since cold war](6c7a6941-2e0c-46d0-baf5-f53b681d2936.md) · *ft*
+- [EU considers dropping stricter animal welfare measures](710bd8e9-19a8-47aa-8c88-cde67308fb49.md) · *ft*
 - [Artist Julianknxx: ‘There’s a release and relief when people sing together’](b8c4bd8c-46d4-4454-9d16-23654239348a.md) · *ft*
 - [European managers relocate staff to meet impending T+1 rules](1c9b94dd-c3f6-4109-8058-b7e883727c7d.md) · *markets*
 - [US law firm Paul Weiss mounts further raid on rival Kirkland](09a8a911-e406-441f-85af-25d1539cdc1b.md) · *ft*
+- [Australian pension fund buys into European data centres to tap AI boom](f785578d-06df-4e58-b47e-4609d8a4b104.md) · *markets* (technology)
+- [Arm’s Spinal Tap IPO coverage](fac7b291-f573-49c8-9dd1-ebf89179f3d5.md) · *alphaville* (markets)
+- [No more exceptionalism for US banks in China](b06439d0-14d9-4936-912d-280f72b4cef8.md) · *ft*
 - [Markets watch: the magic of Zürich’s food, flower, flea and antique stalls](41dab6cb-9ed9-4c25-b14a-229d7adc5aec.md) · *ft*
 - [India shines at G20 summit](c742224a-a110-415a-b5c9-bf5f6e397e47.md) · *ft*
 - [Former Alibaba chief Daniel Zhang steps down from cloud unit](fcce1d3e-993e-464e-81ac-06fc484fad62.md) · *technology*
@@ -30,18 +47,26 @@
 - [Bumper profits for credit hedge funds](c4259f67-9b8d-4fa1-872f-872cd6c6f25d.md) · *markets*
 - [Housing will keep the Fed honest](1343cebf-dd98-41bd-826c-cfef4b04889e.md) · *unhedged*
 - [FTAV’s further reading](a43070ea-c53a-4234-9ea0-cb09ba02af52.md) · *alphaville*
+- [Oxford Mini plant saved with £600mn UK electric car investment](698af41a-b53d-4f0a-b62b-0a664b186416.md) · *ft*
 - [Big tech stocks lead Wall Street stocks higher](4e9f630d-df7c-448f-ba2a-eaddc0e3b611.md) · *markets* (equities)
 - [A church rises in the shadow of 9/11](4b5255ed-424a-4190-aa70-93fc4bee1222.md) · *ft*
+- [Sunak’s foreign policy reset overshadowed by espionage](c1e845a6-c71f-4e33-90cd-990c6c6b9f16.md) · *ft*
 - [UK housebuilder Vistry to return £1bn to investors and shift focus](50f1fe3f-335f-4216-9fa2-addfca81f2d7.md) · *ft*
 - [China issues strong warning against bets on renminbi depreciation](badf9bd8-c6ac-47c9-a2be-1dd9084e6ba0.md) · *markets*
 - [Last Night of the Proms review — Marin Alsop and superhero music cap successful season](fa524997-29b0-4643-8aef-ee6d682b8cd4.md) · *ft*
 - [Former Bank of Ireland chief leaves Credit Suisse](064740bb-4a17-4117-ac27-ec9fe21b64a1.md) · *ft*
 - [EU downgrades growth forecast and raises inflation expectations](83007349-1d2b-479d-b18e-a1f6999b5a0a.md) · *ft*
+- [Société Générale teams up with Brookfield in private credit push](1d3cdb11-97e9-41fb-866b-97a3d8c1b8b3.md) · *markets*
 - [What you need to know today](27a0d846-2f29-419c-b196-a059fce1e66c.md) · *ft*
 - [Adam Jonas explains why Tesla will be better at being Nvidia than Nvidia](d7f139d3-aebb-4932-8c0e-034c92bce963.md) · *alphaville* (technology)
 - [UK researchers start using AI for air traffic control](783a9d91-cce3-4177-bfe0-5438aa3b892a.md) · *technology*
+- [Enter the ring – the quest for the perfect bagel](5508f2ae-14f5-4523-9fea-6b8dd1936ca1.md) · *ft*
 - [‘Completely destroyed’: Morocco’s mountain villages count human cost of earthquake](c5faa685-d17c-4831-bbaa-ef7269a73f03.md) · *ft*
+- [Poor Things richly rewarded with Golden Lion at Venice Film Festival](9c18ce62-3f7d-4eea-888d-5b2c009ed37f.md) · *ft*
+- [US and Vietnam unveil billions in semiconductor and AI deals](a162bc92-806f-48f0-adae-367daaf7f982.md) · *ft*
+- [Investors pressure Nike on wages allegedly owed to factory workers](9ab3e4c4-6c96-4911-997b-88a0b099c2ef.md) · *markets*
 - [Experts say Mexico cash injection is not enough to fix Pemex](70c73d90-60b6-4597-aa0b-a3b8937a8244.md) · *markets*
+- [Senior UK minister says ‘strong case’ for new action against China](80a432bd-e534-4680-bcbb-8c3a6744d72a.md) · *ft*
 - [‘He is driven by demons’: biographer Walter Isaacson on Elon Musk](f02d235e-3094-4e7f-9ad2-0f06d842c172.md) · *gillian-tett*
 - [G20 becomes shallower even as it expands](892f29cb-a63d-4af0-a4c8-4ee45164c5a0.md) · *ft*
 - [Trump’s trials will inspire a global epidemic of whataboutism](8738529d-b891-4793-bf6a-5f580b754ac3.md) · *ft*
@@ -50,6 +75,7 @@
 - [Is China in decline, and what does that mean for the US?](587bb165-324c-490e-b5d0-8fbab9485a09.md) · *ft*
 - [Sweden to boost defence spending next year by almost 30%](d1afa268-a59b-4299-9b27-b8d716819417.md) · *ft*
 - [Sberbank: bank’s strong numbers point to weakness of sanctions](381e259c-8574-4cd8-a04a-0fdec6aaad28.md) · *lex*
+- [Vistry: switch into social housing augurs well for housebuilder](5a935cf4-b2d0-4452-8573-a8351844c52e.md) · *lex*
 - [Ransomware thrives as cyber security remains lax, says UK report](0d1d3b49-4eb9-42b4-89b3-e4c828014ccd.md) · *technology*
 - [Fortescue: brown companies suffer from green fatigue](187f5a50-ddcf-46b9-a1b5-7f80ab70cc64.md) · *lex*
 - [Strong demand pushes Arm to close IPO order book early](3bc383db-a0c2-4e30-81c4-d09a185605c2.md) · *markets* (technology)
@@ -64,17 +90,21 @@
 - [And the winner is . . .](28f7ab50-55bd-4e36-8091-cef4048f5a96.md) · *alphaville*
 - [Morocco gives no response to French offer to join quake rescue efforts](2b9f1545-82b9-4b78-867a-279365843072.md) · *ft*
 - [JM Smucker: Hostess not the mostest despite Twinkies brand nostalgia](c051d632-aae7-4765-b551-a16ac390c948.md) · *lex*
+- [West scrambles to respond to Chinese electric vehicle dominance](689bccec-0880-4884-8271-2de9244cfaa5.md) · *ft*
 - [Britain’s failed offshore wind auction](be6c1348-1df0-438d-ae88-da19783bf3b5.md) · *ft-view*
 - [UK trade unions vote for ‘non-compliance’ with anti-strike laws](6539c4f8-4e48-4a43-aa45-91f834b47c26.md) · *ft*
 - [US autos: golden age of profits threatened by strikes and EV switch](e8278463-f1d6-487c-8b5a-60837c8fb159.md) · *lex*
+- [Labour sets out overhaul to regulation of NHS managers](68b9275f-b5d6-4b83-965b-981d7e94722f.md) · *ft*
 - [Walt Disney and Charter settle dispute that blacked out TV programming](c27299d6-b6b6-463c-9f85-80bbe66b4a84.md) · *technology*
 - [UK to welcome 200 companies to Northern Ireland](c850ceaa-cb78-416b-aeb5-91e4ecd0c097.md) · *ft*
 - [RTX hit with $3bn charge from Pratt & Whitney aero engine recall](ef9a8702-b84e-4484-9808-4b319c86d3a0.md) · *ft*
 - [Arrest of alleged spy raises questions around UK’s China policy](cec7e1fa-4d79-4cb6-8a64-19af7f6d7a38.md) · *ft*
+- [FDA approves new Covid-19 boosters from Pfizer and Moderna](7d395b36-74c7-471f-a244-1ba896871b3c.md) · *ft*
 - [FirstFT: ‘The beginning of the end’ of fossil fuels](c4a7f3bd-2d0c-4233-b895-60a10600d4fa.md) · *markets*
 - [Jamie Dimon warns investors over bank stocks if US capital rules enacted](ccd0f68c-2543-4e02-bbbc-0101d04609e1.md) · *markets*
 - [Libya flooding leaves hundreds feared dead](a05f7b93-7a67-4c76-adac-288f7874c4a1.md) · *ft*
 - [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](06652813-a7e7-4152-8759-62f9fb465648.md) · *ft*
+- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](1f2aa5d3-c3b4-4e89-833c-1f87fea6adfd.md) · *ft*
 - [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](27838938-8c90-4322-9468-506de0f600e1.md) · *ft*
 - [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](28111a86-9a30-4167-a934-e8e1659e2de0.md) · *ft*
 - [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](3ddd6570-7e45-424a-b501-ee4367653a50.md) · *ft*
@@ -84,6 +114,8 @@
 - [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](50e6cadb-7709-493d-9103-58092ff120bf.md) · *ft*
 - [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](55d8fd03-3321-4b95-9df2-656bce1f75f8.md) · *ft*
 - [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](6222df0a-c9de-4542-9f69-19e965bef32d.md) · *ft*
+- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](68950933-26fc-4afc-8b26-75e0f6177ac3.md) · *ft*
+- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](6dfd24e8-9a19-4eef-b826-b3b35c1256d0.md) · *ft*
 - [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](79c24e61-2b01-4acf-962f-47e5fae18a47.md) · *ft*
 - [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](a1e40ab1-4d98-40ea-b363-1bedb109a096.md) · *ft*
 - [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](a54bbae2-909c-4b1b-8d69-30cede42aa12.md) · *ft*
@@ -95,6 +127,7 @@
 - [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](d70dd4ec-f9bf-4f94-a3c7-e17e8b7bc494.md) · *ft*
 - [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](d8cd2af1-2c9e-40f4-a7e2-fe28b56e008e.md) · *ft*
 - [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](dcf21e55-8a93-4957-b5d5-8fcadf29d428.md) · *ft*
+- [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](e013bb87-c9e3-4583-851a-2c3a773c534e.md) · *ft*
 - [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](e7504053-2108-40d8-a898-3cda891140ac.md) · *ft*
 - [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](f1a3cf1f-cc29-483f-828e-882ad173b9be.md) · *ft*
 - [News updates from September 12: BP CEO Looney to resign, Birkenstock files for Wall Street IPO](f1bd7f7d-5e4c-4bbc-8bdc-b41998788db1.md) · *ft*
@@ -103,6 +136,7 @@
 - [FT Crossword: Number 17,520](2053e663-5cdb-4fa5-b585-f91c00c368fa.md) · *ft*
 - [Letter: This water option merits Singapore-on-Thames tag](8a27c08f-5a84-46da-9b1c-d0410b072e17.md) · *ft*
 - [China’s business confidence problem](fb73774a-a130-4769-80a5-6115555b22a1.md) · *ft*
+- [UK ministers drop insolvency watchdog plans in sector shake-up](494a4801-ee1a-4e7a-a2a3-2819101461cf.md) · *ft*
 - [UK youth face being worse off than parents, says social mobility chief](202abd76-2378-4032-b905-864de3aa26e4.md) · *ft*
 - [Letter: Pillow talk](feff5f6b-d7c9-43a5-8ce0-8b5bd2c916bf.md) · *ft*
 - [Letter: Missing piece in Swiss whistleblower jigsaw](8cb0b205-fa89-45b9-92b0-ecec5fe66f93.md) · *ft*

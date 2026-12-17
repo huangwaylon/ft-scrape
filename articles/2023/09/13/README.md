@@ -1,22 +1,32 @@
 # 2023-09-13
 
-81 articles · [September 2023](../README.md)
+134 articles · [September 2023](../README.md)
 
+- [Parliamentary researcher denies spying charges for China](2a99cae2-a957-4e66-8407-295d150fa6e7.md) · *ft*
 - [China’s newest aircraft carrier prepares to take to the seas](8df104a2-61ea-4942-92cb-44f134624adc.md) · *ft*
 - [How Zegna ‘killed’ the tie – and saved the suit](ec3dd3d7-4339-4cb0-a7da-ed9524a3ecad.md) · *ft*
+- [IPO within Arm’s reach](2e1e5938-b313-42bb-a0e4-727b5f215d30.md) · *ft*
 - [Accra provides lessons on how to run an AI start-up](e3f65ca8-010a-415c-8431-6eaf8aadfdea.md) · *technology*
+- [Brazil begins trials of ‘coup’ rioters who stormed centres of power](d737dc2e-0eb4-4094-a6cd-f8b4c026c07e.md) · *ft*
 - [Office advantage — an Amy Hwang cartoon](f25e87d2-15bd-4a85-adc8-59ccbf033eee.md) · *ft*
 - [‘It could backfire’: Kevin McCarthy’s Biden impeachment gamble](02410598-2c9d-4c64-a14b-6e4edf1e23d0.md) · *ft*
 - [European governments go direct to citizens to fund borrowing](2e587080-4560-444f-9c9b-0be50c95553f.md) · *markets*
 - [Deutsche Bank continued to push risky derivatives years after probe found mis-selling](3f7c1f66-2ec2-4a5e-b4d5-b6f7a984e0a9.md) · *ft*
 - [Ukraine’s crucial Danube ports battle rising costs](ebade165-4678-4a15-a77c-68ebdc028e84.md) · *markets*
 - [Youth can help reshape poor urban environments](68a8ac3d-8ec3-4e46-8f22-f7da0db444ad.md) · *technology*
+- [The rush to outpace Covid variants](0589e1b9-ab6d-42b2-ba1d-e52f84923afd.md) · *ft*
 - [The EV car crash is a warning for Europe’s industrial transition](384fe8ff-cdb0-4cfe-a0b9-c4e9919d62a0.md) · *ft*
+- [Alexandr Wang: US technologists should help preserve US military and economic leadership](98b0a060-0e2e-4001-a4b6-8c388c106988.md) · *technology*
 - [Banks brace for California law mandating emissions disclosure](88a9f9c8-46ea-4bbd-a678-3769ede55e36.md) · *ft*
+- [The Broadway producer orchestrating SoftBank’s Arm IPO](2f725376-eaaa-441e-94da-7ee9c90de208.md) · *markets* (technology)
+- [Elon Musk by Walter Isaacson — clashes of the titan](66da9617-990e-43b3-8f11-e40248532d54.md) · *ft*
 - [Taiwan to crack down on payout mechanism for high-dividend ETFs](f59cb304-9def-418a-b80e-19b397f289fb.md) · *equities*
+- [The global race to set the rules for AI](59b9ef36-771f-4f91-89d1-ef89f4a2ec4e.md) · *technology*
 - [Toronto International Film Festival opens with Hayao Miyazaki’s first film in 10 years](9607598c-0da4-472a-a856-f5dafccb27cb.md) · *ft*
+- [BP CEO ousted over relationships at work](fbbbc869-52fe-44c9-8926-dc57e58b42a8.md) · *ft*
 - [Austrian spymaster warns of Russian ties as far right claws back support](c1fa3a17-34f7-4972-b89d-06ecef9895d4.md) · *ft*
 - [Sheer madness — dipping your toe in the ‘naked’ shoe](e8d9f6a1-bc23-4b9d-8f39-cec76a9d61fb.md) · *ft*
+- [Am I the victim of an AI-generated voice scam?](5cfc4307-ac2e-4d99-bcba-b1ee37fb820b.md) · *ft*
 - [Central banks debate: can ‘high for longer’ substitute for rate rises?](d811ad59-fbea-4ff9-ad1e-f3f96b5bc045.md) · *ft*
 - [The Russian Banker, Part 3: Asylum](f0d17ac3-80f2-47d5-92f0-2b2257dd0792.md) · *ft*
 - [IPO within Arm’s reach](63f0f5ee-ae4c-4c3b-b5e5-16c3a8a4f17f.md) · *ft*
@@ -24,33 +34,51 @@
 - [Pension consolidation for the nation](b21a8817-04c7-41ae-adf0-4ca0bbfc8b4a.md) · *alphaville* (markets)
 - [FTAV’s further reading](ae3c059d-0154-4046-9aa2-0ec88e76d28b.md) · *alphaville*
 - [UK economy contracts as wet weather and strikes hit activity](278db2eb-2643-4eb3-8633-6d2710cd0c07.md) · *ft*
+- [St James’s Place appoints Mark FitzPatrick as chief](215c572d-452e-49d4-aed6-b364eda6f701.md) · *ft*
 - [Cruise ship Ocean Explorer may be stranded in Arctic for days after running aground](547b9b90-41fe-4d0d-8d2d-c1d68ae44573.md) · *ft*
 - [Japan’s prime minister Fumio Kishida appoints more women to cabinet posts](a068a528-0e07-45dc-8e5a-73165e213b7f.md) · *ft*
 - [Kim Jong Un pledges support for Russia’s ‘sacred fight’ in Ukraine](6b8935e8-c6ad-44ce-922a-673e48d9935f.md) · *ft*
 - [Ukrainian missiles strike Russian navy yard in occupied Crimea](8b52cb0f-a9cd-47a7-95e0-3a0b1963e15c.md) · *ft*
 - [Treasury yields edge lower despite US inflation higher than expected](c47fb8e0-6d3e-44e2-a77f-a88b412edc0d.md) · *markets* (equities)
 - [US inflation rises in August as petrol prices jump](f86b0071-17f6-467e-80fe-615608ff94d6.md) · *ft*
+- [Deadbeats, the word is on the street that your Fibonacci chart is out](48c542ed-7451-4522-8bc5-7b1b42166291.md) · *alphaville* (markets)
 - [Asset managers BlackRock and Amundi warn of rising US recession risk](2e3fc097-4fbb-49b1-8466-6ba04c39ddd7.md) · *markets*
 - [Why do we collect clothes?](ee6ced73-b3dd-4e81-a33a-462d415f7fcb.md) · *ft*
 - [Absolutely & Forever by Rose Tremain — thwarted love and beyond](d8b70ea5-43e6-410d-8c70-4f2f8f4af73f.md) · *ft*
 - [One dough, three recipes — a Honey & Co challah special](80a4e7c3-5ac6-405c-a35f-1d86a2447290.md) · *ft*
 - [Outgoing UK trade chief warns on dangers of global protectionism](44f61d63-9521-4a6d-97e8-e070a2932380.md) · *ft*
 - [Bruno Le Maire and Christian Lindner: We must close the EU capital markets gap](88067cb1-4a3e-4824-9973-bc37864ecb52.md) · *markets*
+- [Britain’s university crisis is reaching a tipping point](2f4600b9-9c96-4cc5-85b3-1dbc4b421f0a.md) · *ft*
 - [Moderna’s mRNA flu vaccine shows promising results](9d808b1f-a4bf-4d51-9706-55277e65f48a.md) · *ft*
 - [Apple/iPhone: Pro model will add bite to sales in China](144c8758-2e63-4437-95fc-551b3a047059.md) · *lex* (technology)
+- [The plot to smash the Conservative party](9107f327-b609-48ff-a33b-55924dcce2ac.md) · *ft*
+- [Cancelled due to technical problems: our FT subscriber webinar on China’s economic slowdown](c5307da2-1286-4e54-ab2c-7d19898b0715.md) · *ft*
+- [How California’s landmark emissions bill could change global standards](450f78ec-4e00-41d9-8518-6809f5170df6.md) · *markets*
 - [ChatGPT should do your earnings calls](8eebc172-1f7b-44fe-a12e-e890d123f7e9.md) · *alphaville* (markets, technology)
+- [The Lex Newsletter: bankers get creative to overcome M&A fee drought](f4ab2c9a-c923-46cc-8e66-f1bc61b6f8e1.md) · *lex*
 - [Meloni sticks by Italian bank windfall tax despite ECB criticism](964a2fad-d716-43c0-84ca-12702aba50b3.md) · *markets*
+- [Ursula von der Leyen lays out pro-business pitch ahead of EU elections](8828eabf-c6cf-49aa-be3c-0e286df528a8.md) · *ft*
+- [Bridge: Recognise suits which offer maximum tricks only if led by opponents](c12dfafb-f570-4908-a0c8-2fe61af9dd03.md) · *ft*
+- [Zara owner bets on big stores to keep sales space growing](5364bea4-4f97-49ba-88fb-845d3b648b96.md) · *ft*
 - [Libya’s divisions exposed in city laid waste by floods](5efd352d-258a-49a2-a1c5-351b1f5b2e4e.md) · *ft*
+- [Jane Fraser to gain more control of Citigroup in biggest shake-up in almost two decades](53d3ade4-a6fb-4967-9808-333376cd6198.md) · *ft*
+- [Bernard Looney’s exit throws BP’s strategy into doubt](e4f1ef39-42aa-428e-a358-a0f1431213e2.md) · *markets*
+- [Claudia Buch nominated for role of eurozone’s chief banking supervisor](768841be-048b-4d4f-860b-97c1464f7502.md) · *markets*
 - [Keir Starmer would seek EU deal on migrants to thwart smugglers](af628073-93e7-4b58-82a4-67b0307eb02f.md) · *ft*
+- [Hong Kong’s domestic workers, worn down by Covid, call time on poor pay](2a74feb6-6c97-4ea8-beaf-7fbb98acd513.md) · *ft*
 - [Can we all be Japan?](bf65ddf7-c7bf-4188-b591-f4600c00f3af.md) · *alphaville* (markets)
+- [EU lifts sanctions on three Russian tycoons targeted after Ukraine invasion](4e72fb10-0126-4d01-b4f7-1426a00f29ed.md) · *ft*
 - [Software groups dismiss price premium for generative AI](37271643-d0a8-40ea-9629-99974c39c430.md) · *technology*
 - [US bank reform is going backwards](eb0c389e-3b25-457f-ae3f-994827fb32f6.md) · *alphaville* (markets)
+- [Birkenstock: $8bn IPO valuation could lead to blisters](43f5755b-804c-4d89-b65f-8352e5d265bf.md) · *markets* (lex)
 - [The Architect — a powerful immersive drama marks the murder of teenager Stephen Lawrence](f87afe9f-a0e3-487b-b71c-dfa870b8a1ad.md) · *ft*
 - [Blackstone combines internal units as it sets sights on ‘next $1tn’](4b96b310-07f9-43c8-910f-aa7f431e05a8.md) · *markets*
 - [SocGen battles Clifford Chance over fallout from unpaid gold bill](bed7066b-702e-4793-bc02-9bcf4919c048.md) · *ft*
 - [The race to save Ukraine’s abducted children](888ca4dd-7cda-4873-ab49-6df7ca1b1ad9.md) · *gillian-tett*
 - [Bonfire of the NFTs](caf40a55-8673-40d4-a10e-46778e207677.md) · *alphaville* (markets)
 - [American Airlines: bumpy economic landing set to jostle carrier shareholders](04fba0f0-7b76-434d-93d4-55bb583fe4c2.md) · *lex*
+- [EU moves against China’s electric-car makers in bid to shield own industry](155b3114-b3a6-47a0-a1ca-fd42a1f4b722.md) · *ft*
+- [Creditors claim Byju’s sent $500mn to fund registered at pancake house](076850e8-7254-4400-bd9a-c25afa43ca25.md) · *technology*
 - [Private equity plunges into US college sports with Learfield deal](00933f78-c838-4a2d-ba84-e34f55a4e8c4.md) · *markets*
 - [Moderna: searching for a second act after Covid](46d61078-edbe-4e2a-922f-41bfdd132470.md) · *lex*
 - [UK unions fear tough pay battles ahead of next general election](c969a0b1-a66f-4c6e-8ed5-95bf87f6cec4.md) · *ft*
@@ -58,28 +86,53 @@
 - [Putin and Kim’s ominous marriage of convenience](d0ed727a-61e9-49e6-8930-c5d17c1a6b5d.md) · *ft-view*
 - [UK regulator Ofgem clamps down on forcible installation of energy pre-payment meters](60c250fb-47ea-4599-b227-7899a35b757c.md) · *ft*
 - [UK government poised to back Tata Steel with £500mn subsidy](7d18a94d-7c1d-4ae2-9c74-7491de33efbe.md) · *markets*
+- [Dozens of UK local councils face equal pay claims, says union](c390054d-9618-4695-b210-53d9000a8242.md) · *ft*
 - [Deloitte warns UK staff of about 800 job cuts](e7c9dc85-4a98-4c2d-b50a-bf1888890ac7.md) · *ft*
 - [BP’s board started fresh probe into Bernard Looney’s conduct last week](d3d74f0f-f437-4ebc-9d00-c5a0824db1dc.md) · *ft*
 - [Rishi Sunak urged to conduct ‘full audit’ of UK-China relations](96899b49-fc23-436e-9dc5-a3a3f865b4a4.md) · *ft*
+- [Rishi Sunak defeated in House of Lords over rules on river pollution](5558364c-e40c-42e9-bbf4-837b1f57a4d1.md) · *ft*
 - [SoftBank-backed Arm prices shares at $51 apiece ahead of IPO](43d15cb1-fb60-41c8-92f7-85a20c35ed41.md) · *markets* (equities, technology)
 - [Retiring Romney urges Trump and Biden to ‘step aside’ for younger leaders](cb5f8934-de99-4d9e-8d20-de5132e27d67.md) · *ft*
 - [Hybrid working boosts number of UK women in full-time jobs, study finds](f12d6e18-bf36-4095-b627-63a38fa351b6.md) · *ft*
 - [FirstFT: Beijing attacks EU’s anti-subsidies investigation into electric cars](c8d66539-0850-43d5-84a1-2f8e30c19a46.md) · *ft*
+- [Goldman fires transaction banking chief over communication policy breaches](493d7d34-1cc4-4b38-aad4-5c83926b36ff.md) · *ft*
+- [Earth outside ‘safe operating zone’ for humans in crucial areas, scientists find](f7d26594-a80c-4431-97bb-b90ad2b0eb92.md) · *ft*
 - [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](006d1e89-4ea6-4a83-bfa1-002728bf7c9e.md) · *ft*
+- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](06309330-4cad-479b-82ae-6c0334aabff6.md) · *ft*
+- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](0f32d1d3-efa1-4500-bbbd-6ab765985717.md) · *ft*
 - [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](108313de-536e-44be-bc53-f60db494ba7e.md) · *ft*
 - [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](14c69b10-04b0-42e1-bf1c-30493fe4cb70.md) · *ft*
 - [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](199bb9c0-00f5-4cf9-95f6-e1e87d77056b.md) · *ft*
 - [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](55fe4099-6251-42a2-b4b7-2dc66944f731.md) · *ft*
 - [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](5a59bafc-82b6-4957-bc93-fd8774c7f78a.md) · *ft*
+- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](631cae7e-39e6-4053-bb40-0efcf7d7503c.md) · *ft*
 - [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](63214beb-43b2-4a23-83d2-763ebd6e80c4.md) · *ft*
 - [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](72426824-e893-4431-bf7c-47f923b4b555.md) · *ft*
 - [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](73787a8b-c856-4c3d-86a3-dc528dda7856.md) · *ft*
+- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](751aa1fc-db29-4070-9a03-6505a2d8d3e4.md) · *ft*
+- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](76f4f54e-5d88-4380-b02c-324558de2434.md) · *ft*
+- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](79ce03e7-913d-4439-9e08-996a7bc4507b.md) · *ft*
+- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](89f84bf8-8055-4317-95b6-610d4919363e.md) · *ft*
+- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](8fec5627-c01c-4383-8b0b-e884e924521f.md) · *ft*
 - [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](973efe74-c904-4ef5-8b3e-2fb637b70c3b.md) · *ft*
+- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](a0e9029f-29be-4258-8eb5-1e385481aec4.md) · *ft*
 - [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](a44fa3cd-c863-4d5c-9324-d0c7749cdf09.md) · *ft*
+- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](a98ec2ad-b266-4e9a-ab79-d16204bc1810.md) · *ft*
+- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](ac5e37a8-bc8b-4add-82bd-40dd27dacbba.md) · *ft*
 - [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](b8dd9a09-c768-443b-aa65-28adce3261e9.md) · *ft*
 - [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](bb82a3e4-16a6-4ff8-b01f-9b38c34876c1.md) · *ft*
 - [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](d5c0a1a1-79d9-493a-ae5c-56af4879a617.md) · *ft*
+- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](f36055af-1c3a-462f-9409-36cda49af77c.md) · *ft*
+- [Letter: Women who spurn big jobs deserve respect too](6672772f-ff39-4048-a40e-ff992a173546.md) · *ft*
+- [Letter: Why ‘fugitive’ is wrong word for Catalan leader](3f99d437-ddab-46e1-bc58-0aac17167765.md) · *ft*
 - [FT Crossword: Number 17,522](4edeff43-3eb2-4e07-a512-585dd85ccdce.md) · *ft*
 - [Chick-fil-A to make second attempt at UK launch after previous gay rights backlash](295033d3-7b4e-408c-b831-0d456b152bef.md) · *ft*
+- [Mars pledges $1bn to cut emissions after limited progress on targets](eb914765-cd46-4952-ad8a-ebc5a2a296bc.md) · *ft*
+- [UK car insurance complaints accelerate](05754758-1110-4aa0-a00b-4785c5309008.md) · *ft*
 - [UK cash use grows for first time in a decade](6f60def7-9458-40d4-b3a6-50575ba1e080.md) · *markets*
+- [NHS leaders warn on pressures despite £200mn extra winter funding](b909db36-4ec8-4be6-b37e-9adfbd966849.md) · *ft*
+- [UK estate agents gloomiest in 14 years as house prices and sales fall](4ca0eac8-826b-493a-a31c-011bbee41b30.md) · *ft*
 - [Letter: Compelling defendants to hear sentencing is risky](0fbdc8f3-150b-41c9-96df-867c87384451.md) · *ft*
+- [Letter: How Biden’s pick tempers Wall Street’s appetite](35cf8e10-b9a7-4323-bdda-d97be0b2fa73.md) · *ft*
+- [Letter: Societies should see virtue in unaltered history](42208ffa-95d4-4e0e-beac-23da1de7c05c.md) · *ft*
+- [Levelling up agenda has ‘stalled’ under Sunak, says think-tank](4a82f546-1031-4448-9db2-4d339c32d8c1.md) · *ft*

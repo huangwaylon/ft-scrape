@@ -1,6 +1,6 @@
 # 2023-08-18
 
-120 articles · [August 2023](../README.md)
+124 articles · [August 2023](../README.md)
 
 - [England to face Spain in Women's World Cup final](f4734d8c-b35b-4c64-b12e-a8344435d99a.md) · *ft*
 - [Bitcoin shaken out of lull by SpaceX sale worries](062aab9a-c31d-4e87-b032-a0cdde0810d6.md) · *markets*
@@ -37,6 +37,7 @@
 - [India’s Narendra Modi ‘playing God’ with return of cheetahs](b5f2547d-9f7a-4e05-8590-ae8f3f19733f.md) · *ft*
 - [Chinese developer Evergrande files for US bankruptcy protection](0ca833a8-df28-4e28-b313-611c5bb2e500.md) · *ft*
 - [Bond yields gone wild](77fe5d80-8537-47a2-9748-7f452f393b69.md) · *unhedged*
+- [China’s central bank steps up defence of renminbi](abf48498-a9a0-4687-9d1b-62bbf8a7776e.md) · *markets*
 - [The Complete Sonny Clark Blue Note Sessions captures a standout legacy — album review](72b5311c-6064-42ce-b066-8b27c8b863ef.md) · *ft*
 - [British retail sales fall as wet weather depresses spending](833b4ed8-89c8-4388-8f7c-0a24df56e9ba.md) · *ft*
 - [Shadow money without a central bank](8df9d3df-a218-4df4-8dc1-88b5c37f2b3c.md) · *alphaville*
@@ -47,6 +48,7 @@
 - [Jon Batiste: World Music Radio album review — the Grammy winner loses his place](2cbd929c-c0df-4a5e-8747-5dd874dac1c6.md) · *ft*
 - [Train drivers’ union sets new strike dates in England](88f2d024-0b26-46d3-8c30-11d0bd5b1d7b.md) · *ft*
 - [Global shares endure worst week since March on interest rate worries](69531060-c072-4981-bdf2-0d5222bc1994.md) · *equities*
+- [The breathtaking world of kelp diving](0dec6561-d4af-4a3a-b066-28012141dc34.md) · *ft*
 - [Diluting worker pledges leaves Labour open to fire from all sides](84b0dc38-2384-4d55-9cbd-71ea9a0bb99d.md) · *ft*
 - [Four idyllic hideaways to book now](7569069c-6ce1-4c86-9f71-0886d0cdac8c.md) · *ft*
 - [Adyen co-head admits payments group must rebuild investors’ trust](dab207fc-5100-4b63-b793-1b5cd6242cfc.md) · *technology*
@@ -109,7 +111,9 @@
 - [Letter: ‘Unprecedented’ lost its edge — through overuse!](b635ebed-5085-4878-a7a8-7fd0c2a8601a.md) · *ft*
 - [Letter: Did Russia’s priests have a part in Putin’s palimpsest?](d09a8e95-35a6-46da-a7a8-e8b92cd764e1.md) · *ft*
 - [Letter: Here’s a bit more to chew over in the obesity debate](4c993cc3-f2af-45ea-aff0-583ec3360981.md) · *ft*
+- [Letter: In a world of such dizzying change, nothing is certain](810384ff-c759-4ac3-ac7b-bc6b1d3c9048.md) · *ft*
 - [Letter: This schooling trend has all the pitfalls of gentrification](877dd52f-ac93-42cd-9dac-cf2872e16b4c.md) · *ft*
+- [Letter: When holidays are hell for parenting grandparents](3751ad51-4a18-4b5c-a898-10c5644e173c.md) · *ft*
 - [Letter: Investors should pack a copy of the Old Testament](182484c9-48ae-4939-8f15-0d6b9789f9e4.md) · *ft*
 - [Spanish request for new EU languages adds to translation woes](5de62c76-6db1-4f47-a53f-37c03d696b73.md) · *ft*
 - [Strong US economy forces investor rethink on interest rates](d026279b-83c7-4ed1-b54f-40220e16cab4.md) · *markets*

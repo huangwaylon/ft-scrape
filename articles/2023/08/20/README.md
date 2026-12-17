@@ -1,6 +1,6 @@
 # 2023-08-20
 
-66 articles · [August 2023](../README.md)
+70 articles · [August 2023](../README.md)
 
 - [Japan’s high standards of service face ‘shrinkflation’](2eb9182d-088c-4f00-ab47-192ae996602b.md) · *ft*
 - [India to expand digital payments with AI-powered voice transactions](a9a11275-a0f5-4f40-99e2-4c532afd77d4.md) · *markets* (technology)
@@ -8,6 +8,7 @@
 - [‘We’re in the lap of the gods’: UK farmers contend with extreme weather](d68521e7-5800-4145-85b2-864d2ec6d496.md) · *ft*
 - [Ethiopia seeks help to find $20bn for post-conflict reconstruction](cdd73748-58f3-41d4-add1-cd563372c6de.md) · *ft*
 - [The hell of other people in the office](25bf3855-3d28-47bf-af73-120dd3a58829.md) · *ft*
+- [National Trust under pressure to ditch Barclays over fossil fuel funding](5a7eefa7-5272-4588-a015-11bdac3f5502.md) · *ft*
 - [Can Germany fix its economy?](28d22761-d81f-4402-bd56-7329fd6d18b0.md) · *ft*
 - [Gold miner Polymetal lines up buyers for its Russian assets](5a8ed4a7-2bad-4948-a56b-355c61a93a8b.md) · *ft*
 - [Booking.com’s Glenn Fogel: ‘Every day we have to fight for customers’](48c23844-9595-4132-a7cb-a5fa891f7f44.md) · *ft*
@@ -22,11 +23,13 @@
 - [US regulators raise pressure on board members at competing companies](33f0d653-c53b-4844-a044-3f72507a518b.md) · *markets*
 - [Democracies will languish without structural economic reforms](c9134922-81ab-4d16-abc0-6a5b145e4cc5.md) · *ft*
 - [What will Jay Powell say about the Federal Reserve’s next moves?](2f749c8a-702b-47e5-985b-23b969e956ca.md) · *markets*
+- [Lessons from the ‘tanker war’ for Ukraine](61a0ef82-cca7-4791-8fa2-efa95a8e530e.md) · *markets*
 - [Spain beat England 1-0 to become Women’s World Cup champions](1a42acf8-3572-49f5-851f-391c1376f928.md) · *ft*
 - [Russia’s first post-Soviet Moon mission ends in space crash](754b5894-e8f3-4f20-b29f-99e85e2c6d7c.md) · *ft*
 - [German minister proposes tougher rules on Chinese foreign direct investment](1f37a5f2-0aac-4940-8071-963e967496e4.md) · *ft*
 - [Russia files lawsuit against billionaire oligarch Andrey Melnichenko](185032e0-10aa-47ac-a95d-ba71d0e11331.md) · *ft*
 - [Pursuit of a modern-day US steel industry leader will test Biden’s trustbusters](c67c8045-9377-44b5-bf23-82e888c311f9.md) · *ft*
+- [Aviva chief calls for extension of cap on fire-safety costs to England’s low-rises](63fdd283-449d-4096-a376-cfbdfc940664.md) · *ft*
 - [Netherlands and Denmark confirm plans to provide Kyiv with first F-16s](7c8c3949-4013-4268-acfd-812c2b4e98e3.md) · *ft*
 - [China urges Brics to become geopolitical rival to G7](40f7cd4d-66f2-4e4d-876d-a0c7aa7097e1.md) · *ft*
 - [FirstFT: Trump announces he’ll skip primary debates](599e4c0d-2c11-4976-92ef-d3bc8f676bcb.md) · *ft*
@@ -55,6 +58,7 @@
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](b6314194-0ca7-45ed-bddc-b908ca5385b0.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](bc4b324a-9e68-4008-b915-fd3f2ea1ce50.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](c4e7d1a0-10ae-4a64-94ad-0d38218d34ff.md) · *ft*
+- [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](d383e693-b3c4-4fcd-9a7b-ab2963c489fd.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](ded136d1-90ca-4467-bfd1-103ec17ea7ab.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](e8de726c-1293-4972-88d4-e7fc4ebfdbc7.md) · *ft*
 - [News updates from August 21: 10-year Treasury yield hits 16-year high, Arm files for IPO](e9c0fc74-0530-495b-86db-3c192b1628fc.md) · *ft*

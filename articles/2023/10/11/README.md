@@ -1,9 +1,75 @@
 # 2023-10-11
 
-5 articles · [October 2023](../README.md)
+71 articles · [October 2023](../README.md)
 
+- [Czech minister warns over attacks by newspaper co-owned by Daniel Křetínský](b677fe0e-fc2a-44e0-ae0b-98ab9aebae14.md) · *markets*
+- [The Fed tool that is having a powerful impact](2aec0f75-2658-4db3-86af-a755df9545c7.md) · *ft*
 - [HMRC clashes with young investors over Isa rules](69f5f445-98b7-4911-8e36-d26bd2545344.md) · *equities*
+- [Israel’s hostage dilemma](0a82aac0-2e8f-42ae-94ce-744d577292a0.md) · *ft*
+- [Scandal bares the problems of the Amazon carbon credit market](4cb93468-d9bd-4dbc-84bc-77e2b3739a7a.md) · *ft*
+- [Cambridge aims to double its number of ‘unicorns’ by 2035](1b3cf1fd-4822-415c-8dae-6ae06eb814f3.md) · *technology*
+- [US auto salvage industry braced for impending bounty of junk EVs](3af4f440-ad92-4b00-b4d9-bc90090e8c4a.md) · *markets*
+- [Private equity’s borrowing binge faces scrutiny](428db4a7-b7fe-4e2f-9144-392ee53bb484.md) · *markets*
+- [FTC versus Amazon](0885dc11-a35f-4f47-8008-024885a43dab.md) · *ft*
+- [Israel’s new unity government pledges to change ‘strategic reality’ in Gaza](8035a4b4-1d0d-4cb6-b855-fd3260a06f68.md) · *ft*
 - [FTAV’s further reading](08c2dd5c-51de-4390-aac7-b8f878283498.md) · *alphaville*
+- [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](028646a2-bb18-4f7c-ad04-67f8046fde57.md) · *ft*
+- [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](07d574db-7e89-4516-9904-2afb5f77342b.md) · *ft*
+- [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](09b85cba-9adf-407f-9e4e-0ace398a660d.md) · *ft*
+- [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](152e37ca-42e0-4254-8236-b89e5abc915b.md) · *ft*
+- [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](2146bf63-c328-4343-baa9-9f0939be52fe.md) · *ft*
+- [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](220da186-c68f-4859-a8f5-131443c063a7.md) · *ft*
+- [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](23a7395e-8740-41a5-b85f-68f92927c14a.md) · *ft*
+- [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](2b5ea455-d6ce-40e2-bccc-833dfaaf0713.md) · *ft*
+- [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](2f3717df-30f2-4372-a033-9a807b7f18ed.md) · *ft*
+- [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](5e98091e-d880-4e17-804d-c894b7bf70c9.md) · *ft*
+- [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](605fc2a6-477e-44ee-bbd5-65f436d88abb.md) · *ft*
+- [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](611725f3-8d6e-4805-998a-dd78809bd3d2.md) · *ft*
+- [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](796e7cad-6576-46e4-8944-9cde7832172d.md) · *ft*
+- [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](842cfa6c-2065-4fd7-97e4-bba23aff5fd5.md) · *ft*
+- [Day five of Israel conflict as it happened: US discussing ‘safe passage’ for Gaza’s civilians](a741e71c-4667-4ee1-ab2d-3525b3a61551.md) · *ft*
+- [Travis Perkins shares drop as profit guidance slashed](31b917e9-ed8a-4c1b-9ad2-9b63d8452a7d.md) · *ft*
+- [GSK settles 4 Zantac cases to head off trial threat](daa5018d-4b0e-4cf1-9577-fd56e6c78ffe.md) · *ft*
+- [UK’s Luton airport reopens after car park blaze](40546a32-b8e6-46c8-8209-894e6f6b3f8e.md) · *ft*
+- [Australian journalist Cheng Lei released from Chinese detention](8e030af9-5408-449d-9c1b-1b55638518ca.md) · *ft*
+- [Volodymyr Zelenskyy seeks to shore up Ukraine support amid Israel-Hamas war](152e66c7-6738-444d-af60-cfbfa39cfa17.md) · *ft*
 - [SOMA’s new supremo says QT is going swell](da1baeb1-6f63-408a-aef9-0c174b358972.md) · *alphaville*
+- [OECD agrees global treaty targeting tax from digital giants](2219e65d-19a6-4da3-a5d0-192300775e64.md) · *technology*
+- [Inside Other Spaces, Haus der Kunst review — female pioneers of installation art finally get their due](18c61632-6328-456e-8bd2-9fb1e51f42c9.md) · *ft*
+- [Gates Foundation chief: US is a ‘stumbling block’ in development finance](02892c70-cd88-46ba-8622-ce073d3b6ca6.md) · *ft*
+- [The Lex Newsletter: US banks brace for more paper bond losses](0a4790c3-4264-4ff5-8489-9087aebe6ba9.md) · *markets* (lex)
+- [Samsung: small AI market cannot lead chip cycle revival](605fa82a-5ef0-4c69-a7c9-dcea9ad8d650.md) · *lex* (technology)
+- [Can private equity meet public responsibilities?](3d78e733-3c2c-4c60-b63c-c961d7a89c0f.md) · *markets*
+- [Moldova calls Russia a ‘security threat’ for first time](502ccca5-fcfd-4997-b03b-61b9e7552612.md) · *ft*
+- [Labour cuts back £28bn green investment pledge again](ff8229de-4b40-41c8-96d3-b0bc38ef8aca.md) · *ft*
+- [France’s Total signs 27-year LNG deal with Qatar](f322e8d4-17f0-475b-a942-d670c33f5df3.md) · *markets*
+- [UK investment trusts: Boaz may constrict value gaps](07be91c6-4f71-43c3-ae85-e860f7410533.md) · *markets* (equities, lex)
+- [Border clashes prompt fears of Hizbollah joining Israel-Hamas war](213ce971-b93e-4756-8dd0-6ff163b21577.md) · *ft*
+- [New York City Ballet at 75 — a company renewing itself](05976585-c99e-45b5-bd16-14c653562dcb.md) · *ft*
+- [In Search of Berlin by John Kampfner — the good, the bad and the ugly](dfd724b4-5dd5-4fcb-8ac4-f1ad1f0d8540.md) · *ft*
+- [Israel and Gaza at war](924aa94b-a27f-4706-b837-be8cb3dfe5a8.md) · *ft*
+- [Walgreens: new CEO may decide Boots was made for hawking](86f4599d-7ff5-43ee-bebc-ccbf585495a8.md) · *lex*
+- [Global regulators scramble to address threat of fake news](f95c78a3-2089-4fb4-aac5-dd00c0289128.md) · *martin-wolf* (technology)
+- [European companies halt IPO plans on concerns over market conditions](8ddfd5a1-4c7c-4427-9666-24d2befedfc2.md) · *markets* (equities)
+- [Russian émigrés to Israel don’t look back despite war with Hamas](0dd5fe49-3f71-4a70-8b7c-a66f7f01ee68.md) · *ft*
+- [Caroline Ellison says she felt ‘relief’ after FTX fraud was exposed](7e081a58-7982-4509-80f1-4d790760150d.md) · *markets*
 - [US housing: recharged](80f7f3f7-f9ab-4b09-9095-2c1c02e79615.md) · *alphaville*
+- [UK universities called on to act swiftly over expressions of support for Hamas](64ae4652-6f67-4184-bf35-f5e3d47cd636.md) · *ft*
+- [The human toll of a Hamas assault reveals itself in Kibbutz Be’eri](12d1aaa0-08e3-4ac1-a090-d89746f5da68.md) · *ft*
+- [Letter: Praise for a champion of sustainable agriculture](9d23944b-d2ca-4497-a46c-e636cd679a9e.md) · *ft*
+- [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](0314030b-38a6-455f-9b85-dc6e7fd75277.md) · *ft*
+- [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](113c1405-990f-4e54-b6ea-5879605da6f9.md) · *ft*
+- [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](1f9e9d4d-6e3d-4d34-9cfd-cb59e28cecc5.md) · *ft*
+- [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](44789046-1ca7-4759-9171-2a039768bcd9.md) · *ft*
 - [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](4fe15e1b-2173-4100-bc96-5fc5e9f25c5f.md) · *equities*
+- [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](65a45528-a0a5-4152-86e9-4b232b616010.md) · *ft*
+- [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](67110a0a-d762-4a30-9e66-58e2faafecf7.md) · *ft*
+- [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](78eea953-3936-4fd9-8ee9-06502a8072ee.md) · *ft*
+- [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](9aebf31b-aec2-47a7-af56-d4bade23a846.md) · *ft*
+- [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](9b3d3790-c138-4fcc-8cb7-087dcb9c4e9b.md) · *ft*
+- [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](a10a74c2-333c-434d-afc2-91aba9572bd0.md) · *ft*
+- [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](a5e24a2a-211d-4c28-b87a-b063b7228225.md) · *ft*
+- [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](a819e740-1d04-497f-b83a-6cb62866716d.md) · *ft*
+- [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](ac409976-b415-4e00-8ad7-074ceaaba5e1.md) · *ft*
+- [News updates from October 12: US inflation hotter than expected in September, FCA bans Staley](acf1f991-4ce7-428e-9296-86962b290882.md) · *ft*
+- [Joe Biden intensifies diplomatic effort to contain Gaza conflict](927aefae-8797-4dc5-b5e1-a7b57aa3bb5a.md) · *ft*

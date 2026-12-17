@@ -1,49 +1,89 @@
 # 2023-10-02
 
-46 articles · [October 2023](../README.md)
+86 articles · [October 2023](../README.md)
 
 - [Letter: Tucker Carlson didn’t ‘leave Fox’ — he was fired](70c9d470-4e36-448c-a65b-e71af7cf8772.md) · *ft*
+- [Letter: Recalling a courageous appeal for paternity leave](9342d2f2-f814-4d2e-a5f1-2e41451200a6.md) · *ft*
+- [German manufacturers resist trade tensions in China’s Mittelstand enclave](fceb2528-64de-4c7f-9d48-b0305abb9abb.md) · *ft*
 - [Construction industry bears brunt of cooling UK labour market](8dbcd251-8c6e-46ea-843b-460e6683ec8a.md) · *ft*
+- [Letter: Mining veteran reflects on the state of the industry](324ed181-ef89-4355-8cbc-06759cca097c.md) · *ft*
+- [Letter: Reduce inheritance tax and more high earners will stay in UK](7e924ec4-e283-4c0e-b7de-044449e37a53.md) · *ft*
 - [Ukraine infections show rising threat from antibiotic resistance](40e2ee1d-e227-4ab3-936f-ce8b6ab55ac7.md) · *ft*
 - [Ask a Stylist: what’s a smart-casual look for walking the dog?](b56501ce-766f-4f17-973e-1e739775239f.md) · *ft*
+- [‘Last mile’ of disinflation the hardest, warns ECB deputy head](45337614-b92f-4e0b-b77a-ebe20123543d.md) · *ft*
+- [Chile’s leftist president curbs radical transformation plans](c1971032-fa0f-484c-9d95-b6164f48b476.md) · *ft*
 - [FTAV’s further reading](772c4595-d77c-4611-a685-4324ce0455ea.md) · *alphaville*
 - [China’s CSI 2000 ETFs fail to make expected splash with investors](33b85f33-7723-4fcb-8e7a-b9d343aee083.md) · *markets* (equities)
+- [FTX founder Sam Bankman-Fried prepares for the fight of his life in US trial](a42c7421-fc9e-40ae-a76a-f81334ed4749.md) · *markets*
 - [Dear London, my negativity is not the problem](52218784-0fbe-4255-b184-d033b05361cd.md) · *markets* (equities)
 - [How will Ireland put its newfound wealth to work?](0af7eb4b-9c87-463c-ad02-02ec6d708c9e.md) · *ft*
+- [Rishi Sunak’s premiership under scrutiny at fractious Tory conference](996234d3-4a72-4d5e-9cbf-9c7952a5400c.md) · *ft*
 - [Squash champs and spooks — the pick of new audio books](79488907-c47d-4a34-818f-08a8c1b3b8c0.md) · *ft*
 - [Partygate, Channel 4 review — Covid-era docudrama pulls no punches](8169ccb3-6212-4d1a-a9d7-3fc4fe8f0ea8.md) · *ft*
 - [Labour conference will be so full of execs it will look like Davos, only in Liverpool](5e8da13a-b320-4141-ac64-b08e26971a90.md) · *ft*
 - [European telecom groups ask Brussels to make Big Tech pay more for networks](0ba810a2-d871-4e57-ace9-0faa745f59c6.md) · *technology*
+- [McCarthy avoids US government shutdown](9c3c7228-7739-4add-b87c-ba4002c08f1a.md) · *ft*
 - [McCarthy avoids US government shutdown](8e0aa015-c3db-468d-a770-0fe5d2b7d52a.md) · *ft*
+- [Hystar to expand electrolyser factory as it seeks to boost hydrogen production](756c223c-0199-43e7-811c-3816bc3052e0.md) · *ft*
+- [The September rate spike](7fd8b1d0-6b64-4289-8e18-9b77604796e7.md) · *unhedged* (markets)
 - [Jeremy Hunt’s risky ‘carrot and stick’ policies could help revive Tory fortunes](4f7f5965-6a12-48c0-84c9-b536ed7c55d6.md) · *ft*
 - [Hallucinating machines](685cc31b-b6ae-4ea3-a77e-f7b31b98d833.md) · *alphaville* (markets, technology)
+- [New GAM board promotes Elmar Zumbuehl to chief executive](bba9eecb-f1f4-4e1b-a4e9-11d984404dda.md) · *markets*
 - [Renewable energy stocks hit hard by higher interest rates](07443afb-b935-492d-8711-8c47e4353c59.md) · *markets* (equities)
 - [Jon Kung, the self-taught chef who went viral](7df478ad-cc88-45b2-9f10-2c641d2b9752.md) · *ft*
 - [Hip hops: an introduction to Vancouver’s groundbreaking craft beer scene](6193b4ae-52cf-4737-b284-5e35b73243e5.md) · *ft*
 - [Deutsche Bank gets regulatory monitor after surge in Postbank complaints](20e45f21-d769-4587-b53c-8321f1e2b92c.md) · *markets*
+- [Is carbon insetting the next big thing?](a43dceb8-7d46-437b-8e6c-a0ca09e5a033.md) · *ft*
 - [Scientists whose work led to Covid mRNA vaccines win Nobel Prize](b24ec5f1-096f-420f-8a3b-c1bf64291e77.md) · *ft*
+- [A subsidy club to restrain rich-world handouts to China](40b399c5-6ce7-429b-8744-9d0346a120f6.md) · *ft*
 - [Chess: England seniors win world gold and double silver](09760a5c-5470-4718-bffd-091e0ff64ecd.md) · *ft*
 - [Why the west cannot turn a blind eye to a murder in Canada](b42ce1d7-ed04-4e91-8465-fc618d01c557.md) · *ft*
 - [US has the trade tools needed for China’s EVs — but it must use them](aab661aa-d795-4033-8b57-82bc02512e28.md) · *ft*
+- [Netanyahu walks political tightrope in quest to normalise Israel-Saudi Arabia ties](a6e2c8e9-1287-4f09-9f94-e3eba3f4ae84.md) · *ft*
 - [And the winner is . . .](7bf433d4-17ba-430d-aadd-d088a2f2a6ca.md) · *alphaville*
 - [California governor selects former Harris aide for Feinstein’s Senate seat](8410e4f9-bf7d-4073-a22d-d7c8b41b7522.md) · *ft*
 - [Birkenstock targets over $9bn IPO valuation](87965965-e3c3-4548-9a3a-5e127cbc1dc9.md) · *markets*
+- [Rishi Sunak under fire over plan to slash HS2 rail line](b5a99c58-c94c-44e3-8e85-280f81db9635.md) · *ft*
 - [Louis Dreyfus profits slide as boost from Ukraine war fades](8a142684-5f99-4d29-8c31-613c2390e084.md) · *markets*
 - [Tesla’s EV deliveries fall short of lowered expectations](333b4586-4def-4c13-9f18-05a1f5a8631c.md) · *ft*
 - [Stock markets: handbagging for Paris does not lift threat to London](2f235130-e7f6-4a04-9417-cc11097f2bfc.md) · *markets* (equities, lex)
 - [Itzhak Perlman brings ‘In the Fiddler’s House’ to Bethesda, Maryland — review](5bbca17b-7dfa-42c9-8e33-15e19daa5696.md) · *ft*
+- [New York Philharmonic opens season with a premiere and a crowdpleaser — review](3be73e77-f964-44e7-89f2-69c946ce40e3.md) · *ft*
 - [WHO approves second malaria jab for children](4a54139e-7da7-48d2-bba9-487bf88ed811.md) · *ft*
+- [Rinehart/Liontown: heavy metal billionaire seeks something lighter](305baa69-8de8-440e-bb13-eaa143c1772b.md) · *lex*
 - [Detroit is sprucing itself up](5bbaf0ec-b8a5-4e99-858e-45afa639a8c5.md) · *ft*
 - [When it comes to AI and democracy, we cannot be careful enough](39b89be7-398a-4167-9eeb-58af97b764f3.md) · *technology*
 - [Sampo/Mandatum: demerger gives Nordic insurer new lease of life](68c19644-55d5-4702-817d-3aaea80952d8.md) · *lex*
+- [UK carbon prices: slump quantifies Sunak’s green credibility gap](e007cdbd-1680-45bf-94d0-47f9da178ae2.md) · *lex*
 - [Excess savings are back, maybe](02924916-ec4b-4ef1-8f7d-0af6d1c67907.md) · *alphaville*
+- [An insider’s guide to Monaco](8b3c9260-6d92-4e68-8679-989110f28931.md) · *ft*
 - [Whether dinner for 10 or toast for one, a tablecloth makes it special](1ba77ffd-fe52-4d3a-8f86-dc71c0bc54be.md) · *ft*
 - [At Paris Fashion Week, designers play to their strengths](b02c000d-41bc-4535-9fc3-8e5c391a1715.md) · *ft*
+- [US Treasury yields hit 16-year high as bond rout resumes](637eb94f-b7a9-409d-8230-8b3ff512e5b0.md) · *markets*
 - [Sergio Massa pledges Argentina unity government in effort to defeat Javier Milei](491afb6d-5599-4f74-a7f3-75acabc8a844.md) · *ft*
+- [Donald Trump confronts New York fraud claims on first day of trial](4a88c2f1-de3c-4b1e-8290-1857a8a41d90.md) · *ft*
 - [Senior NHS doctors offer to suspend strikes for pay negotiations](05fb33ff-841b-49fc-9595-1b86adef190f.md) · *ft*
+- [Truss rally highlights rift between Sunak and the Tory right](ffc0736c-8ca8-4fcf-9199-dc01f5c77a27.md) · *ft*
+- [IMF head backs reforms that could give China more voting power](e9bef232-a1fc-4052-be79-7c68883fdb84.md) · *ft*
+- [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](0ab57aa0-6802-4e48-b325-1f8e8ad0b906.md) · *ft*
+- [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](1235d6b9-d8ab-463b-b837-9d6cbc54856c.md) · *ft*
+- [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](1c0e2a58-d554-4d6e-95d2-2eec7ee6b84a.md) · *ft*
 - [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](1c2cbe63-cf6c-43f4-9fdd-bdf391db7e1f.md) · *ft*
+- [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](28e3a20c-f1b9-4989-8d5e-752bdb0bc04b.md) · *ft*
+- [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](29341208-8fb8-4164-a993-433e6ba3b7d9.md) · *ft*
+- [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](29724669-90b8-43da-a911-0140479a03d6.md) · *ft*
+- [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](2c516211-fd17-4621-b986-0fd2c8cc4c30.md) · *ft*
+- [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](3a7ab88f-1c7c-4670-942d-97c7eb296c70.md) · *ft*
+- [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](50e80c64-c392-4b3c-ba4b-dafd0b44cfb6.md) · *ft*
+- [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](64db014f-c773-4791-8fc7-0e14519a2697.md) · *ft*
 - [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](6595ccd2-3073-45ba-9561-ca56764955d1.md) · *ft*
+- [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](67443608-3dfe-4eda-bec8-2297356c240a.md) · *ft*
+- [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](77ce70ea-9620-4240-b1ca-84456c03dfa1.md) · *ft*
+- [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](8d8aa5c1-4723-4a0e-97e5-c40b83f718d5.md) · *ft*
 - [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](99f87db7-decf-450e-94bd-851617398071.md) · *ft*
+- [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](a206757d-5c9b-408a-887b-76f005b988df.md) · *ft*
+- [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](db0d43d3-d838-461a-ba14-69e0ea7b8170.md) · *ft*
+- [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](dbc118ae-4d1b-494e-8bdf-4e375a694f4d.md) · *ft*
 - [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](dcc4c87a-89d2-473d-be08-c6dc4aecaabe.md) · *ft*
 - [News updates from October 3: McCarthy ousted as House speaker, Japanese yen falls through 150 level](f16b3ae6-d358-4848-ac61-9e9192bc64ca.md) · *ft*
 - [Letter: Why debt reduc­tion will entail many leaps of faith](3a47b053-6140-4920-a651-64443f3b4338.md) · *ft*

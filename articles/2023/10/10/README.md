@@ -1,6 +1,61 @@
 # 2023-10-10
 
-2 articles · [October 2023](../README.md)
+57 articles · [October 2023](../README.md)
 
+- [Saudi-China collaboration raises concerns about access to AI chips](2a636cee-b0d2-45c2-a815-11ca32371763.md) · *technology*
+- [Top US general warns Iran to stay out of Israel’s conflict with Hamas](91790e91-3a5d-4369-a475-4a2f417f2a66.md) · *ft*
+- [Investors flee hedge fund Pelham Capital after losses](125d01f8-52cd-4b2f-80a3-a56d65a1f257.md) · *markets*
+- [Estonia ready to lose funding if Ukraine joins EU, prime minister says](20f4b4ac-0f20-4d58-8950-816b5e20b9e3.md) · *ft*
+- [Higher rates for longer are a good thing](163db4c6-303d-4a52-9275-66359e4515e2.md) · *ft*
+- [EU plans anti-subsidy probe into Chinese steelmakers](3fb3c754-11db-461d-b117-33d9926b14e0.md) · *markets*
+- [Meet Metro Bank’s new billionaire owner](04c194e2-517d-4070-8c73-5381101e0761.md) · *ft*
+- [Warburg Pincus surpasses target to close $17bn private equity fund](167e0491-adb5-4f7b-8028-257cba723495.md) · *markets*
+- [UK private equity groups sell assets to themselves as exit routes dwindle](042b1aa9-5f8f-4adb-9d93-83ddd2e83165.md) · *markets*
+- [The best books to understand the Israeli-Palestinian conflict](0bdab111-19a5-47d4-b64d-226dd7699ad0.md) · *ft*
+- [Argentina vs Austria, the smackdown of the century (bonds)](1893d2e9-9548-4e47-92e7-ea3ceb873f9c.md) · *alphaville* (markets)
+- [Why Mohamed El-Erian favours cash over equities for now](2c060be2-4871-4704-97cf-86806007bb97.md) · *ft*
+- [Day four of Israel conflict as it happened: Israeli army fires back following ‘launches’ from Syria](0d2536ba-4b9c-4e29-b04f-38459e27ce8b.md) · *ft*
+- [Day four of Israel conflict as it happened: Israeli army fires back following ‘launches’ from Syria](345dd1f5-b9bd-4d8b-8a34-03d9b5a7a896.md) · *ft*
+- [Day four of Israel conflict as it happened: Israeli army fires back following ‘launches’ from Syria](3b9c33bd-b399-412c-8159-1628830f58f5.md) · *ft*
+- [Day four of Israel conflict as it happened: Israeli army fires back following ‘launches’ from Syria](3f2e6456-f5e4-4668-a42f-e404fdf834aa.md) · *ft*
+- [Day four of Israel conflict as it happened: Israeli army fires back following ‘launches’ from Syria](5e8a030e-854a-4553-8c37-e763a8361332.md) · *ft*
+- [Day four of Israel conflict as it happened: Israeli army fires back following ‘launches’ from Syria](7fc74a74-781d-45e3-91a8-87c3cfc3aa5a.md) · *ft*
+- [Day four of Israel conflict as it happened: Israeli army fires back following ‘launches’ from Syria](9255f018-3587-473f-a252-eb740d01cb9c.md) · *ft*
+- [Labour’s big coup: Mark Carney gives Rachel Reeves seal of approval](43cd1d9a-0773-4a5d-907f-f35b8252e9f0.md) · *ft*
+- [Australia’s richest person raises stake in lithium producer, threatening $4.3bn takeover](2c61a6c1-dc58-4727-943e-d2544d892d3e.md) · *markets*
+- [Search for haven assets feeds rally in US Treasuries](e7096046-9e4a-4ab8-9742-e604b329a94f.md) · *markets* (equities)
+- [YouGov seeks to capitalise on upcoming US and UK elections](905536fd-f6d1-4994-af94-946d88a0aec3.md) · *ft*
+- [Disney: Iger must make asset sales or suffer a full Nelson](6a4e1a62-0c47-4026-8b7c-fcddb1223e2b.md) · *lex* (technology)
+- [Somewhere Out There You, Dublin review — girl meets himbo in zany metatheatrical comedy](fbaf904c-6122-40e7-9dd8-2aa1888924af.md) · *ft*
+- [China property: Country Garden default would blight market outlook](26bb4189-3e95-4a90-81a1-67a1ede37a17.md) · *lex*
+- [Facebook video of Biden prompts probe into Meta content policy](42a8d5db-434a-49ac-9fbd-964d07db285d.md) · *technology*
+- [Nordic inflation undershoots forecasts](81358f0c-908f-4049-8022-62a09e514a38.md) · *ft*
+- [Ex-Patisserie Valerie finance chief and three others appear in court on fraud charges](26d253ce-2236-401f-9329-1242b732299c.md) · *ft*
+- [Fifteen Wild Decembers — Emily Brontë, vividly reimagined](4286e65c-c9b5-4cd4-a138-e885e1705349.md) · *ft*
+- [Gaza crisis threatens to spill over borders into Egypt](1c22b3f9-d446-433e-aabd-ebc1969b09eb.md) · *ft*
+- [Further UK rate rise possible due to ‘persistent’ inflation, IMF predicts](4b2bfc78-4ecc-4b35-b3fa-68680d8d0fd0.md) · *ft*
 - [Korean degens have gone nuts for leveraged ETFs](0814412a-8d2a-4c70-89e8-c6b178bc573b.md) · *alphaville*
+- [Bayer: cell therapy is a promising prescription](466716f3-8085-4fd0-8dd4-03a05cf4fab8.md) · *lex*
+- [Keir Starmer promises radical reforms to spur new era of housebuilding](349874fc-e920-4aa8-b351-9cf5631698a7.md) · *ft*
+- [Is this the finest wine glass ever made?](2ece6ef2-e716-4c0c-bad5-6b987fe60ebe.md) · *ft*
+- [All involved in the Israel-Hamas conflict should heed the warnings of 1982](20dd2d27-71c7-4b7b-b558-d01c65172c09.md) · *ft*
+- [We are in a period of climate stuckness](880b76c0-1b6a-4914-8aa7-77eb1212314e.md) · *ft*
+- [Benjamin Netanyahu’s coalition gives green light to Israel unity government talks](405c569d-82f4-42d1-a355-dfbb76888b12.md) · *ft*
+- [Ireland become latest EU country to raise bank levy](23eb843f-8319-4d5d-a1de-ba2c117d9368.md) · *ft*
 - [Keir Starmer’s Labour is asking the right questions](a55ab26f-02f1-4d21-99a9-d290c3e128d8.md) · *ft-view*
+- [Pepsi/obesity drugs: snack pack will withstand economies of scales](faaca067-a4eb-4ffa-bb37-31ff89a5cf37.md) · *lex*
+- [Former Trump executive Weisselberg gives up little in latest testimony](5efa1fc2-3f4b-4456-bf84-788e6de336af.md) · *ft*
+- [Birkenstock valued at $8.6bn after pricing IPO in middle of range](9243b631-7d6b-4dba-829f-baccf559fb5e.md) · *markets*
+- [Canadian diplomats remain in India as withdrawal deadline passes](146b4e53-07aa-4cc0-9ed7-064532fbb39c.md) · *ft*
+- [Letter: Discrimination is afflicted by zero-sum thinking too](ad7db12d-e3d2-4cb9-a379-95b06338dd36.md) · *ft*
+- [FT Crossword: Number 17,545](7f0f317a-857b-4baa-b673-1da858b1a160.md) · *ft*
+- [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](05ef2d8c-f6c3-41b0-ada3-7791b24d8447.md) · *ft*
+- [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](1a6dd274-09a3-4dd9-a62e-f2de72b54ac0.md) · *ft*
+- [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](3f50baa0-de1c-4e93-bbaa-e8fdb2378c15.md) · *ft*
+- [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](46c4ed97-c1cf-4e7d-a2ee-cd1fdcd446a4.md) · *ft*
+- [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](4abd2797-2be0-4321-87a7-d0571a98f145.md) · *ft*
+- [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](50a3791f-0804-4b5b-952a-b29b81744f71.md) · *ft*
+- [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](52f06cee-055c-45ef-8e5a-a59ba01ef6a9.md) · *ft*
+- [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](8e6a0feb-0a69-463e-a986-0d1323169436.md) · *ft*
+- [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](a063e3a8-f625-44af-b89a-b048cbe0c465.md) · *ft*
+- [News updates from October 11: Fed minutes show ‘two-sided’ risks, ExxonMobil agrees to $60bn deal Pioneer deal](a1dd80ac-c009-4446-aa9a-12257b7962dd.md) · *ft*

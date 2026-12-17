@@ -1,13 +1,19 @@
 # 2023-10-01
 
-34 articles · [October 2023](../README.md)
+56 articles · [October 2023](../README.md)
 
+- [Artificial sweeteners: the health controversy that will not go away](7d40bdcc-34b5-44c3-bf46-612ab47979e3.md) · *ft*
 - [Women’s golf tour explores capital-raising in bid to boost sport’s profile](a51a9016-325a-4380-ab08-ea6515758407.md) · *ft*
+- [Germany is failing to protect power groups from cyber attacks, warns Eon boss](86c67471-52ae-40ff-b99b-b0c13b52c524.md) · *technology*
+- [UK exporters face hefty EU carbon tax bill after Sunak weakens climate policies](53e91aab-3290-4eb8-944d-19b9ee915baa.md) · *ft*
+- [Georgia’s reluctance to move against Russian agent tests its allegiance to west](8d7656ec-bf28-48a4-9508-6739b5bf1bb5.md) · *ft*
 - [‘Talk to everyone you can’: Plaid’s Zach Perret on navigating a failed sale and Covid upheaval](dd0907bf-aa33-44cb-9a69-03a23b374234.md) · *markets* (technology)
+- [Four unmissable meals – with hotels attached](6bb81159-f114-4acb-a44c-1ed6f57dc446.md) · *ft*
 - [Recycling: plastics are a bottle neck in the war on waste](d09f7369-e1d8-45e8-8e2a-8d9e166fc987.md) · *lex*
 - [Turkey detains 20 people linked to Kurdish militants over Ankara bombing](7304daf0-047c-482d-8916-18cba5541802.md) · *ft*
 - [Rishi Sunak will not commit to tax cuts as fractious Tory conference starts](a9e94896-c504-4f73-bf4e-e539d95ba870.md) · *ft*
 - [Russia and North Korea are baring their teeth](8b14a460-4224-4922-a52f-7400edc2739a.md) · *ft*
+- [UBS settles with Mozambique in Credit Suisse ‘tuna bond’ case](69290c72-08bf-43e8-be44-e14041acb603.md) · *ft*
 - [Is the US jobs market slowing?](44365acc-6199-4d2d-aedb-cc6f41aad834.md) · *ft*
 - [Some Republican donors worry legal troubles will win nomination for Donald Trump](03f885a1-412c-41af-afa8-8eafa7a2e86f.md) · *ft*
 - [Saudi Arabia predicts budget deficit as it funnels money into gigaprojects](0d29cb87-2685-49fa-a38a-979aea2c59d8.md) · *ft*
@@ -16,6 +22,7 @@
 - [Poland opposition takes to streets as hard-fought election looms](a823f9e2-ee20-4c1f-8e7e-40076ab09131.md) · *ft*
 - [Joe Biden seeks to reassure Ukraine as war aid becomes US political battleground](9f6a2eff-fe6c-49c5-bf40-eba30b36c64c.md) · *ft*
 - [Jeremy Hunt says no short-cuts on UK tax cuts](27ffa0ab-fc49-4f0a-aa36-91cce42ef9aa.md) · *ft*
+- [FirstFT: America ‘will not walk away’ from Ukraine](4a6b77dd-f342-47bb-9e0c-8d603efd7069.md) · *ft*
 - [Economics class: Rishi Sunak considers move to ban smoking for next generation](7577f7a2-aaba-4645-988d-64e672b0f9d8.md) · *ft*
 - [Politics class: English devolution ‘comes of age’ as Manchester takes on the buses](fb8f8ac7-df3f-4835-9ab9-38cbe4d5ebe1.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](0fb03e4d-ed44-4c02-8f86-b1a26017937d.md) · *ft*
@@ -24,14 +31,29 @@
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](1ae9cafd-4352-44c3-a532-98e750f3d694.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](264559e7-9275-4c03-a2da-1a73c6fe628f.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](373591f5-923c-4524-a90a-a5d7dd71027d.md) · *ft*
+- [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](4404c471-1cd4-4f3b-ac55-f112c5bbb54c.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](4a8868c8-b5d0-48cf-bcf2-05d9e8cca7cf.md) · *ft*
+- [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](4eec1dab-70ea-421c-a797-28eedfb1a865.md) · *ft*
+- [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](6b9c1294-efb0-4a15-be3d-da2620554b63.md) · *ft*
+- [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](6ef4b170-24ca-4503-a856-ed4c1a8b45d4.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](74f25852-92e5-49fe-9196-ba71ebe482ca.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](776026f6-a002-464c-9473-c2dfcb40bbc3.md) · *ft*
+- [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](796f1e94-71d2-4ac7-9c6b-005af81ef970.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](7adc9bc7-8c62-4911-ae06-a8bace0b4385.md) · *ft*
+- [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](818b0585-4f42-40b9-ac8d-12198a867e3d.md) · *ft*
+- [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](83e7911a-0931-4fbe-9549-80f5d76c3b7c.md) · *ft*
+- [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](85d819f3-8a88-4cdf-aaff-f4a7b3668658.md) · *ft*
+- [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](8ffde652-5c0c-47d6-b7c9-c3f6b8d9858c.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](9230fc89-5b63-4c01-89e5-1571bd7910d5.md) · *ft*
+- [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](987fa9d9-fc1d-4fc3-8ae4-65d3d98fa353.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](9a6e650a-d47c-49a5-897a-eed9be2bf198.md) · *ft*
+- [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](9f6a35d2-5bf0-4f67-b7a2-280ba5c68d58.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](9f6beb1e-ef74-443b-ac3b-4a66287ff80c.md) · *ft*
+- [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](a2708aae-18a0-46f8-984b-0de679fdeb03.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](a593991d-9189-432f-a5b1-c43378ecb21a.md) · *ft*
+- [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](bf75f4c0-b7de-40f0-b92b-bf3e270fc99e.md) · *ft*
+- [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](de7a4e8a-e09d-4fc8-8bde-ad3bdbd75f9a.md) · *ft*
+- [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](ed3b949d-5216-49f4-a368-8c4d52f9c68b.md) · *ft*
 - [Yen tumbles and shares soar as Japan inflation begins to bite](20babfca-7bf7-44b1-9b6e-2fd69dcfe85f.md) · *markets*
 - [Sun rises on resurgent Japanese art market](868832ce-dd06-4f87-8d02-d9f431273351.md) · *ft*
 - [Japan government sweeteners aim to attract investors](8dfb9f1a-2509-48c9-9c83-fe09488579ea.md) · *markets*

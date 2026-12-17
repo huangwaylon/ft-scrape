@@ -1,6 +1,6 @@
 # 2023-08-05
 
-32 articles · [August 2023](../README.md)
+34 articles · [August 2023](../README.md)
 
 - [Cheap deals and weak lira boost Turkey’s tourist appeal](aec6d240-c2b6-4836-988c-607659d70a79.md) · *ft*
 - [Rishi Sunak’s Brexit climbdowns rile Eurosceptic Tory MPs](22b6adac-478e-41ae-812b-a6aab64eeb07.md) · *ft*
@@ -16,6 +16,7 @@
 - [Rebranding ESG won’t save it from its internal contradictions](86e91a73-62fb-45f6-852e-2da659505d86.md) · *markets*
 - [Marcus Brigstocke’s Fantasy Dinner: Jim Henson, Victoria Wood and Gandhi](2376cbcb-8672-4fa0-80bd-d97203468619.md) · *ft*
 - [The untold history of today’s Russian-speaking hackers](9ac188be-8bcf-4b5a-8051-10563683b979.md) · *technology*
+- [A chronicle of heavy rock in 13 songs, from AC/DC to Led Zeppelin](da81b41b-208b-4ef1-952f-29bb8c9c54f9.md) · *ft*
 - [Peak social media: Building better platforms](27cd72a5-1609-4067-9550-23d59b5c04b4.md) · *ft*
 - [Agaves/tequila: end of spike fortifies high plains snifter](6f7187ce-ff4d-4fa7-9ebf-eb4621d6a5cf.md) · *lex*
 - [Military briefing: the Ukrainian drone strikes designed to wear Russia down](a946028d-c3bd-484b-929f-7ff7b7cc5bb9.md) · *technology*
@@ -26,6 +27,7 @@
 - [Pakistan court sentences Imran Khan to 3 years in jail](f996b877-f5fd-4e0e-83f6-4f0ff4ad9a45.md) · *ft*
 - [HTSI editor’s letter: finding summer’s pockets of tranquillity](d83031e2-7d2f-4791-9b33-772fcf09d505.md) · *ft*
 - [How effective is Russian propaganda?](4a94ab62-b961-4c0b-8838-bd0df05c6429.md) · *ft*
+- [Star Duke professor is latest academic to face questions about research](e8e0ccc0-1e65-4ebd-811c-fd2dc4ef3d1e.md) · *ft*
 - [Bertelsmann Investments to plough $700mn into Chinese start-ups](3cc57802-a606-4175-9f96-3677ab5a4b7e.md) · *ft*
 - [Hollywood and hotel workers unite in LA’s long hot summer of discontent](11fa7eb4-919a-4086-ab46-236aa390598e.md) · *ft*
 - [Investors warm to riskiest US corporate debt](d86fb004-df5c-4f80-8dfc-04efac03bd92.md) · *markets*

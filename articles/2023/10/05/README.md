@@ -1,11 +1,78 @@
 # 2023-10-05
 
-7 articles · [October 2023](../README.md)
+74 articles · [October 2023](../README.md)
 
+- [Letter: Retired dip­lo­mat’s take on loss of Armenian enclave](89b6689f-fca3-4db7-af9c-307a6afcd3af.md) · *ft*
+- [Letter: Well­ness shows how cap­it­al­ism can co-opt the con­sumer](b7d92013-14f8-4e50-add5-fb922ffbd938.md) · *ft*
+- [Climate monitor records hottest ever September by ‘extraordinary’ 0.5C margin](5dc63f73-94f6-4fbe-8aa7-512ab8552093.md) · *ft*
+- [The problem with Bidenomics](36301329-cc96-4e04-b339-ced133db93f3.md) · *ft*
+- [Sunak’s boost for EV procrastinators has made sales targets harder to hit](762dcd00-e1f3-4416-85e9-cc02d2f73890.md) · *ft*
+- [Where are European mortgage holders most exposed to higher rates?](de0dd61c-8f8a-4a41-b2fb-9623b6030245.md) · *ft*
+- [My night at the ‘world’s most remote disco’](4b4cd1b5-db37-4db7-901b-157c0df2720f.md) · *ft*
+- [Why Russian and Chinese spy scandals are a threat to us all](a370e423-8bd8-4d26-9a95-3abad4a3013f.md) · *technology*
+- [Shell LNG push puts clean energy strategy in spotlight](b4112b7d-24b6-476c-89f2-03dd67c742d8.md) · *markets*
+- [Alibaba accused of ‘possible espionage’ at European hub](256ee824-9710-49d2-a8bc-f173e3f74286.md) · *technology*
+- [Triple opportunity could transform Latin America’s fortunes, bank head says](f6b93d69-4cbc-42f7-8f2e-4b3cb10c1c36.md) · *ft*
+- [FTAV’s further reading](5fb8a32d-92e5-427a-8f86-535c984b4d46.md) · *alphaville*
+- [Sarah de Lagarde fell on to the Tube tracks. Nobody helped. Why?](ef9af5a3-c3de-4e47-9e5c-d5ec795ebf99.md) · *ft*
+- [How Slovak voters turned against Ukraine ‘threat’](aea63b5f-6169-4db3-935d-deb09214dabc.md) · *ft*
+- [How the tyres fell off a Blackstone private credit deal](f4eb9368-21f2-45d1-b155-694214a26e65.md) · *markets*
+- [Bankman-Fried’s fraud trial begins](6adda23b-961d-4c8f-809e-18fb64a96467.md) · *ft*
+- [Bankman-Fried’s fraud trial begins](c0e8c88f-6a6e-420f-a308-d2d471a3d1e7.md) · *ft*
+- [Disney streams Cricket World Cup free in India to challenge Mukesh Ambani’s JioCinema](1a2b477d-4ea1-4411-8319-95e7e460fb01.md) · *ft*
+- [European leaders’ summit marred by conflicts and absences](b715118d-1eae-4392-8483-285d8bc28e72.md) · *ft*
+- [Millennials and boomers are competing for homes. Guess who’s winning?](78a4eb35-b719-4fd8-bd0a-f0fdd27452ba.md) · *alphaville*
+- [Casino seals cash injection from group led by Daniel Křetínský](bc2ec285-f90d-49b2-933c-134a63d385ab.md) · *ft*
+- [MS Swaminathan, architect of India’s green revolution, 1925-2023](ce60b923-46f0-4a2a-9f09-b524e30aab36.md) · *ft*
+- [Full of beans: a guide to Vancouver’s stellar coffee scene](a601d05c-d5b0-4b9f-9708-f45297a35678.md) · *ft*
+- [GM launches all electric line-up in Europe](3ad7547a-d946-4bae-a6e0-122777db31f7.md) · *ft*
+- [Chinese developer Sunac makes debt restructuring breakthrough](a68356f2-534f-4ea4-816b-d8ccabf3b975.md) · *ft*
+- [UK construction activity plunges, industry survey shows](da75fc14-27c4-4f69-b029-b7aef897be2a.md) · *ft*
+- [Volodymyr Zelenskyy confident about US support despite ‘strange’ Congress voices](a6c78775-958e-4db4-b273-45feb31a6090.md) · *ft*
+- [Life sciences group Abcam rejects founder’s accusations over $5.7bn deal with Danaher](4cd94b38-9e73-4e5f-85e2-2177cc0c77f0.md) · *ft*
+- [Norwegian Jon Fosse awarded Nobel Prize in Literature](9d06a794-0234-480f-95a1-617b82008a36.md) · *ft*
+- [Teenage girl’s coma raises suspicions in Iran after Mahsa Amini case](21e43ff0-d995-4485-b4a4-e539db4e3f60.md) · *ft*
+- [Crypto firm Copper met UK officials after Philip Hammond phone call](53ea6108-a9dc-4437-ac0e-8f215d78867b.md) · *ft*
+- [UK retailers urge ministers to align with EU on new ‘deforestation-free’ rules](dc6a3d54-5235-44b6-9f14-fc321a5d0754.md) · *ft*
+- [Scottish referendum astutely remembered in Group Portrait in a Summer Landscape — review](99c67dd2-4ca4-4ff2-8c89-5ca1cf8814a3.md) · *ft*
 - [UK tobacco: falter tips point to slow extinguishing of sector’s spark](0da0858f-1072-4095-aaf4-56fccf3fdf49.md) · *lex*
 - [FirstFT quiz: the week in news](024fc5ea-33fd-4325-b8d4-19039b157864.md) · *ft*
+- [Golda film review — heavily made-up Helen Mirren leads skin-deep biopic](60cfecb2-283d-4af4-9e0a-b22b6b84967f.md) · *ft*
+- [The Great Escaper film review — Glenda Jackson outshines lacklustre caper in last role](5d4cc3ef-91c6-45c7-bec2-d3d5e9b531c1.md) · *ft*
+- [The looming data centre crunch](e597a8b5-f71a-4099-9add-d0e3c1613348.md) · *technology*
+- [Egypt candidates claim intimidation is being used to stifle opposition vote](9f91731b-c9f8-4148-aecf-e904adb24c6f.md) · *ft*
 - [The brutal lesson of Kevin McCarthy’s ousting](ac6e8753-0186-4653-80bb-931054257015.md) · *ft-view*
+- [World economy on course for ‘soft landing’ despite headwinds, IMF chief says](a043b0aa-4eba-4fca-b0e3-e3cc74c1d812.md) · *ft*
+- [Starmer refuses to pledge undoing HS2 cuts](a7219de4-72b7-49b8-b694-8fc6ee467555.md) · *ft*
+- [UN climate fund fails to secure funding pledge from US](fc97cbb0-e4e3-427b-a5a6-f30d50444e11.md) · *ft*
+- [Sierra Leone political paralysis threatens millions of dollars in aid](815e890d-9ef7-481f-a2fd-04bc73381da3.md) · *ft*
+- [Sam Bankman-Fried knew FTX wasn’t ‘bulletproof’ months before collapse, witness says](34537b0c-5afb-4c96-9184-1ce7533078c7.md) · *markets*
+- [Teck says sale of steelmaking coal arm proceeding as planned](59833dc4-aa26-4718-b1c5-c644b4c5a324.md) · *ft*
+- [Thames Water says pollution fine limits needed to win over investors](9d95bdfe-ad1b-4b7c-9685-56b82ee9932c.md) · *ft*
+- [Treasury rout bolsters view that Fed will call time on rate rises](e99c7177-dca1-49a1-9353-2071e6dd2c9a.md) · *markets*
 - [The Biden scorecard](16635af5-d409-4489-8d6a-1a84a82eafb2.md) · *ft*
+- [Labour legal fees reach £1.4mn as party pursues former employees over leaked report](9c759f2f-f83e-4119-aab8-62e5847bf8e4.md) · *ft*
+- [Dozens killed and hundreds injured in drone attack on Syria military cadets](8824e892-e41c-4f9d-a06f-9b63966809d9.md) · *ft*
+- [SEC seeks to force Elon Musk to testify in probe of Twitter stock purchases](b20cbe77-51b1-40e2-926e-e8502cacc289.md) · *markets* (technology)
+- [FirstFT: Exxon targets biggest deal since Mobil tie-up in 1999](c58823c1-19c8-471a-870d-a4e04108b80a.md) · *gillian-tett*
+- [UK and Italy call for tougher action across Europe on irregular migration](2b22a867-d831-4907-b5a9-e3018612abd5.md) · *ft*
+- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](2667ddeb-8623-42d0-ab48-bd18e86d4452.md) · *ft*
+- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](307915e7-3529-47ff-a125-28e310b70f56.md) · *ft*
+- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](5d0a8f71-ff99-413e-b031-8ade76318b46.md) · *ft*
+- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](6940b9f7-6de5-4a56-83d5-358c472d5f77.md) · *ft*
+- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](70e07cc3-3d77-4129-bc4e-4560c4e65840.md) · *ft*
+- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](72892647-dfcb-4c17-9bf7-b277b5845ab9.md) · *ft*
+- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](7d08bba2-6a04-48b4-8af4-57f86e632a29.md) · *ft*
+- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](7d3027be-8b50-476a-9a7b-160cb10c4c68.md) · *ft*
+- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](95773c6e-076f-4b8a-91aa-23ac51ba9965.md) · *ft*
+- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](9bb2de18-d346-45b3-ba4d-70a452a38adf.md) · *ft*
+- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](9ce705c2-ccfe-480f-9f5b-b088e0b48d3d.md) · *ft*
+- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](ab51ae39-c34c-4c80-b6b9-4fe5b7b38cef.md) · *ft*
+- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](ac2592c1-043d-4310-bf41-d9e534e09c52.md) · *ft*
+- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](d45183bc-f14a-4a1f-abf3-48f08173aea8.md) · *ft*
+- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](dd369434-52ed-41b7-b767-cd1d3bfb154b.md) · *ft*
+- [News updates from October 6: US jobs growth surges, Pioneer shares soar on ExxonMobil deal reports](ee9cb27e-26f5-48da-8c51-1e619061b2e9.md) · *ft*
+- [FT Crossword: Number 17,541](57de5a4e-4052-435b-91a9-21630310b93e.md) · *ft*
 - [Correction: Airbnb](1b24ab4e-8072-4fb3-9a1d-ef82c20f7eeb.md) · *ft*
 - [Letter: Why wor­ries on money mar­ket funds are over­done](04225a75-6544-4cda-b5c2-ff1df2fbcc0e.md) · *ft*
 - [Rishi Sunak seeks to reset Tory party party on path of change](22fd054c-932c-46f9-bdcc-b3a6d47a8fef.md) · *ft*

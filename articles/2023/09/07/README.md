@@ -1,6 +1,6 @@
 # 2023-09-07
 
-130 articles · [September 2023](../README.md)
+141 articles · [September 2023](../README.md)
 
 - [Former Proud Boys leader sentenced to longest prison term for US Capitol riot](2dff95f7-f3f9-4a7b-b463-fc1ca132639f.md) · *ft*
 - [Japan and South Korea’s rapprochement is shakier than it looks](73b274f9-3244-4cda-9228-326e04d14a1a.md) · *ft*
@@ -15,6 +15,7 @@
 - [Former Google AI expert raises $100mn for biotech start-up](dd557790-a39b-4fd1-8f18-c73532a61b3e.md) · *technology*
 - [Al Gore-backed Swedish green steel start-up examining overseas moves after fundraising](95369ff2-52f1-492f-8a61-ce3e6a5f8062.md) · *markets*
 - [Why does Britain have a crumbling concrete problem?](ebc33f14-6af9-4c76-acba-46dde8e2b73d.md) · *ft*
+- [The era of cheap offshore wind is over in the UK](31a61da0-1a8c-4a1f-9658-21f24d260743.md) · *ft*
 - [Norway’s oil fund is sending a message to companies on AI](52df2867-c955-4389-84c6-33c091e9c1dd.md) · *technology*
 - [Investors ponder the ‘Japanification’ of China](96cd50df-d604-4d9c-8bd2-0b5fc2747b7a.md) · *ft*
 - [The $100tn path to net zero](7d343c46-a087-4b9c-9b7d-3459ffd55254.md) · *ft*
@@ -47,7 +48,9 @@
 - [Understatement is getting Rishi Sunak nowhere](5320d378-0a0b-4ac5-944b-14a9d29e0d97.md) · *ft*
 - [Weather disasters in Europe to push up insurance prices, warns Lloyd’s of London chief](c6f2b354-8d55-4f06-86b2-93e5db2be920.md) · *ft*
 - [Direct Line agrees £520mn sale of brokered commercial insurance unit](641bddf2-9613-4bcc-b381-0c7635d490ba.md) · *ft*
+- [BAT sells Russian business to local management](03989cf4-8310-42b6-a4d3-d435f7753047.md) · *ft*
 - [No phone, no food — the wild rise of the survival holiday](e1b43290-8425-4266-83b8-dc1b870e9049.md) · *ft*
+- [Mexico gears up for female-led presidential race](09487e7d-6cd6-404f-8d34-2dcc0d5c20bc.md) · *ft*
 - [Freddie Mercury sale at Sotheby’s beats estimates as buyers want it all](e6689cd3-32cb-4b8d-b4f1-c33e28a3cc49.md) · *ft*
 - [Autumn fashion – with feeling](90697798-5083-4582-8936-c8d61f9275c2.md) · *ft*
 - [Tencent declares AI ‘war’ on Chinese rivals](a8915f13-dd30-43ef-8fbe-155148f49674.md) · *technology*
@@ -64,6 +67,7 @@
 - [UK businesses’ inflation and wage expectations ease in August](80e46fbf-a83d-4e0e-b3fd-882743dc1d06.md) · *ft*
 - [Melrose rules out more deals as founders step aside](3ac7fa07-0be4-4120-8303-34efa15f35b1.md) · *ft*
 - [Tech stocks: pegged on some metrics, prices have yet to peak](308541a8-5f14-42c8-9b7d-e314059dadb4.md) · *equities*
+- [Climate regulation is driving support for populism, says EU parliament chief](16f30328-8031-4486-b0bf-2a934e6e8b1b.md) · *ft*
 - [‘Edtech’ offers no escape from reality](e8136a05-c040-41ef-93cc-78fae1afee7a.md) · *ft*
 - [Daily Mail in talks over Qatari funding for Telegraph bid](71807a85-9ac1-47d8-ba9b-8e6c1fc9603e.md) · *ft*
 - [Carlyle explores £1bn sale of UK video games maker Jagex](fbd6537c-ece4-493a-9d23-33e428282e05.md) · *markets* (technology)
@@ -78,6 +82,7 @@
 - [Microsoft pledges legal protection for AI-generated copyright breaches](cd7f5391-bba5-4af1-8309-346eb2eafa02.md) · *technology*
 - [Negotiations between Russia and Ukraine would be a moral defeat](7d8ec0c7-a7ef-4310-88fa-be418e533f29.md) · *ft*
 - [FirstFT quiz: the week in news](22c1dc96-6245-4ab7-ac20-473a8d4fd35b.md) · *ft*
+- [Past Lives film review — a wry, moving debut from director Celine Song](1fcd77be-19ab-406b-a50a-8dea55d6fba3.md) · *ft*
 - [Britain remains in a Brexit cul-de-sac](4455784d-37aa-465e-b72b-10a54c548616.md) · *ft*
 - [Man on the Run film review — documentary delves into the murky story of Jho Low](71aa7045-9de1-4e8f-8405-30d9a58eb239.md) · *ft*
 - [Once Upon a Time in Uganda film review — messy portrait of the ‘African Tarantino’](9af2c590-d438-4330-9d3b-b7ba9fbe11d8.md) · *ft*
@@ -113,18 +118,24 @@
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](7011060c-d8c2-4d21-abb6-bfde46f0e32e.md) · *ft*
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](70503939-9ce9-4c2f-bdb5-5b3171a15510.md) · *ft*
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](7329f6d3-7f5d-4061-9971-277c0a390ea4.md) · *ft*
+- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](7685e64a-a32c-48cb-b46f-2f5427f4495a.md) · *ft*
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](7ea59da5-8d1f-494d-a32d-62d97fde2f09.md) · *ft*
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](883fbffa-0699-49da-80e3-187b7c9db522.md) · *ft*
+- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](8fd2594e-c4dd-43b2-a5f2-cdbf5b7da941.md) · *ft*
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](910d1288-631e-4003-8154-c0101554e4c0.md) · *ft*
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](9158edc0-a208-4eff-83d1-3b707309ceec.md) · *ft*
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](97d411e8-9385-4c1c-8b1a-befa4b708021.md) · *ft*
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](99f3c822-cec7-4122-8062-57b39fd2cfe1.md) · *ft*
+- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](9afd5792-bc4b-4aad-ae43-a4a6309f8d17.md) · *ft*
+- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](9b6535d5-a075-437a-bd33-119ba07d0b7d.md) · *ft*
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](bee4e9e8-7f42-468a-881d-90201b0d5ab0.md) · *ft*
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](c0aff944-4b0a-4778-a915-bdb3d257279a.md) · *ft*
+- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](c8f0fb68-cae1-404e-a5d1-cdd1db075fe7.md) · *ft*
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](ca29ed60-cac6-4617-9d29-ffd70dca2a79.md) · *ft*
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](d0710051-9614-4a89-ab2c-0af6f2f46c22.md) · *ft*
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](d4227c64-7182-4d15-ae53-975f09b1c309.md) · *ft*
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](d8344dc0-3a7b-4f26-a9b2-828a8b2f4ecd.md) · *ft*
+- [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](ddb70bf5-105b-48ab-852c-6e123e120ea1.md) · *ft*
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](e4cb3336-7cb5-4a52-9060-872f47a5d775.md) · *ft*
 - [News updates from September 8: Yellen dismisses China concerns, Greek debt returns to investment grade](f360d87a-3628-416b-bf96-c8bab66f0575.md) · *ft*
 - [Letter: Conference is party time!](8da54ba5-43b8-4d2f-a999-7a527c52052c.md) · *ft*

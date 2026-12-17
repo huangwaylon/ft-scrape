@@ -1,9 +1,10 @@
 # 2023-09-10
 
-66 articles · [September 2023](../README.md)
+79 articles · [September 2023](../README.md)
 
 - [Four new hotel spas to splash out on](9b5cc56f-9091-40ce-9389-51485d9cca3e.md) · *ft*
 - [Deadly Johannesburg fire exposes post-apartheid South Africa’s systemic failures](b2a6ebca-5f54-4e16-8e92-e4d621504ac3.md) · *ft*
+- [Shipping industry legal action surges as Ukraine war drives ‘emotive’ disputes](44ce5d55-ecbe-430f-9bc1-f1a1ed0c2df5.md) · *ft*
 - [Look out when the B-team is left in charge](268505e4-4751-4683-af7b-b0662b3c6a7e.md) · *ft*
 - [Deep divide over Pinochet coup pushes Chile’s polarisation to extremes](757c6d01-7dfd-41c0-8804-feb2415c3fe4.md) · *ft*
 - [Mizuho seeks to break curse over foreign forays on Wall Street](03875c28-b3f5-4ca8-aa4d-9551b98e6554.md) · *ft*
@@ -28,6 +29,8 @@
 - [A northern English town looks to BAE Systems to help it ‘level up’](d0b1bbaf-528b-4ab8-9125-d3752745b4ce.md) · *ft*
 - [Rescuers dig for survivors after Morocco earthquake](697a4949-da3b-4f0e-b191-8cee9c8d762d.md) · *ft*
 - [TRG in ‘advanced’ talks about Frankie & Benny’s sale](f0bc6705-7dff-4ae9-938e-fb7ac0de3146.md) · *ft*
+- [Dubai to hear long delayed $600mn Abraaj case against KPMG Lower Gulf](0b4b1a29-3c4d-44bf-88c0-fe4b45f8eaf0.md) · *ft*
+- [Meloni calls for ‘mutually beneficial’ China trade as Belt & Road decision looms](15249b54-2459-4126-8fbf-780599cf30ad.md) · *ft*
 - [Driving diversity amid adversity](f6c5c959-56f0-49db-846b-5abf03fe4fa2.md) · *ft*
 - [The Cems and Qtem masters in management](4aad2653-f14b-4f05-b01c-2dd9e740a611.md) · *ft*
 - [Career goals: a professional footballer trains for after the game](ece5af3b-84ed-462e-aa67-8c02a5934da9.md) · *ft*
@@ -38,32 +41,42 @@
 - [FT Masters in Management Ranking 2023](8de53dac-6f55-40b0-8285-ed99d6032c6c.md) · *ft*
 - [A testing week for Apple and ECB rate-setters](a8513593-bf0a-4fbe-82e7-cba9e3ea19e5.md) · *ft*
 - [Janet Yellen denies G20 weakened statement on Ukraine at New Delhi summit](7fe3cc8c-6e58-4c6c-a3d5-ed3593d07d3f.md) · *ft*
+- [Instacart’s cut-price IPO to test Wall Street appetite for new tech listings](c7a2a0e6-5f37-401a-8b21-033c5d460950.md) · *markets* (technology)
 - [PwC to curtail consulting work for US audit clients to reduce conflict risk](a17644d8-bbef-4cca-bcb4-06ed14e59180.md) · *ft*
 - [US High School Economics class: How the UK’s radical data revisions shattered its economic narrative](235a9287-ae83-4c9b-a1ee-0c661d341147.md) · *ft*
 - [Israel delegation visits Saudi Arabia as Unesco meeting observers](602883f4-70f7-4e9c-8d2a-4a00bb91d99d.md) · *ft*
 - [Sunak refuses pensions ‘triple lock’ commitment for Tory manifesto](68ae10df-4dcc-4b47-ae7f-e3eb19007b6c.md) · *ft*
 - [Economics class: UK wages: which sectors are driving up pay?](ebe16070-a8ed-4963-a84e-4eaac175193b.md) · *ft*
+- [FirstFT: PwC plans to cut its US consulting work](3e914307-f48b-4c1a-893a-8123e690ed2d.md) · *ft*
 - [Politics class: Keir Starmer hands Blairite MPs key roles in Labour reshuffle](6a96bc5c-263f-4857-bbc1-562181db8f75.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](0a040169-6e58-4886-9453-9cdd27de41a2.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](12d58db9-9d0f-4487-ac7a-23a1c18088fb.md) · *ft*
+- [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](1980f761-75be-4c20-8b81-e898e98bfed9.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](1e12cec9-47cc-4bc5-ab78-51173b3f027a.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](1f748274-e29b-4429-bcd7-175a73fc4c81.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](22f4b38f-781f-4e7e-a3e5-50fbeb890371.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](3c065d1b-5104-49e3-9ca6-0df35be5ac3d.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](3c5a8d24-e395-4233-afda-5a0f02f4eeaa.md) · *ft*
+- [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](5a7e94b0-21bc-42e7-9d21-834481321881.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](620236c0-f38c-4130-bf2a-42a826cf5211.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](6f7bd0ab-fb46-4b9a-a064-907e407155fe.md) · *ft*
+- [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](71279a8e-d9ba-4253-9598-01c03467b807.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](761820e9-0af7-4912-8408-95fcb903651e.md) · *ft*
+- [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](7fd37a41-e582-4b7e-b3da-643dcce903b5.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](897e2c66-540d-4612-96fd-9cba58eb8c7a.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](89c83a20-639c-4305-85d3-092b2e151cba.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](95e478e3-42d3-4da2-93d1-4878542c17f5.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](9b58a75a-4a04-4eb7-93ed-80bacbb38fd4.md) · *ft*
+- [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](9d712c45-6c09-4a26-ab7f-c2664189eac4.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](9f0382f4-001e-4ede-adb0-0326d6c9f026.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](a2c65e88-7bc7-45dc-8eff-3f69b3adc96d.md) · *ft*
+- [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](af2cf468-763c-4b9b-bcf5-ff13a7603f93.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](b6d22697-40dd-46e7-bc07-e6c9caafb21e.md) · *ft*
+- [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](d0df6ebf-d0f6-434b-9aa9-707330173c1d.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](df5dff8d-4bbd-49e6-8c16-dba55f21828a.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](e0749728-bbe9-4794-be2c-23da89dd3c30.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](e3216e26-26ea-45ba-b5f7-1bcfa383016b.md) · *ft*
+- [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](e4a10f10-2e12-4a2f-abab-c7fb6784bbdc.md) · *ft*
 - [News updates from September 11: Instacart aims for $9.3bn IPO valuation, EU downgrades growth forecast](f1168acf-bc02-479f-8bdf-2aaa4945b18d.md) · *ft*
 - [EU and UK to unveil €1bn in N Ireland funding to boost reconciliation](d09a1a94-dfbe-4237-88b3-103219cf2f4b.md) · *ft*
 - [Islamic scholars rule on how to make lab-grown meat halal](2f58f99e-5494-458a-9d71-8e6518012e56.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-07-26
 
-169 articles · [July 2023](../README.md)
+173 articles · [July 2023](../README.md)
 
 - [Investment banks warn investors of potential BoJ surprise](5fe6f3a2-4bc5-4ecc-aea3-1ebc3d081c78.md) · *markets*
 - [NatWest chief executive Alison Rose steps down after Nigel Farage row](24982b65-3403-47c2-b062-7a596a737a49.md) · *ft*
@@ -149,15 +149,19 @@
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](9b2e322f-1ccc-4390-a705-d2b0bdc4da13.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](af561819-8708-4613-8833-6d23161ee710.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](b1a60eac-4a24-4645-9f55-f98389479f1d.md) · *ft*
+- [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](b6244b39-7182-4064-9079-d82cca813641.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](b76c7ed6-5614-4452-bbc0-20160fb0c1de.md) · *ft*
+- [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](baa97329-4fba-4f17-a35b-01d44a4848ef.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](c024393c-a52e-4346-97d0-c673d7c3b86b.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](c094dadb-e0d9-4bb7-a8b1-0b0036a2fa4b.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](cd339a84-3fe0-4627-bfa2-21d6f7bdfe28.md) · *ft*
+- [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](d1b4551e-d462-4353-b653-519d39acc313.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](d1d127d9-d226-41c0-91f2-6511bcff7702.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](d96fd8f1-7087-4936-9e48-1b56045ef8b3.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](dd6835b6-ef4a-4347-8407-f811bc1b33f1.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](e13e4d3c-0016-495b-ba83-d06fe9f60f43.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](e3f8dca2-b9ca-40ea-8b22-2d8cba1990e1.md) · *ft*
+- [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](e6654283-1bc6-40f7-9f69-60782d769af3.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](e6f12bf7-0158-4f0c-8a28-5a075773c1c5.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](e8097e9f-ed27-44a4-9e8e-bcf18e4a767a.md) · *ft*
 - [Live news updates from July 27: DoJ hits Trump with fresh charges, ECB raises interest rates](f255e014-070c-4690-8361-9e45b21235ea.md) · *ft*

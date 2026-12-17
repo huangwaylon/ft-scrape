@@ -1,7 +1,8 @@
 # 2023-08-27
 
-60 articles · [August 2023](../README.md)
+64 articles · [August 2023](../README.md)
 
+- [Power-starved North Korea turns to solar energy to keep the lights on](cff0639f-e095-465c-a6e9-3e418a7e30cf.md) · *ft*
 - [Ireland seeks to lure life science investment despite corporate tax rise](706578ed-6d66-4b16-9112-5026b77cdb95.md) · *ft*
 - [UK challenger banks bemoan regulator foot-dragging on model approval](ba7f0d70-eea7-4e7f-9687-05bf192bb085.md) · *markets*
 - [‘Profession of the century’: why so many people are retraining as therapists](c0a4958c-3e8b-4274-9ad9-228d7772ab1c.md) · *ft*
@@ -42,6 +43,8 @@
 - [Western companies warn of hit from China’s sluggish rebound](5c74fcb4-7481-4709-8ac5-7438e1ef6ae1.md) · *ft*
 - [FirstFT: ‘No room to compromise’ with China on national security, says US commerce secretary](8bc70c26-8670-44a9-b797-b3a23feaf1e8.md) · *gillian-tett*
 - [Correction: darobactin](77ee47aa-9707-4214-8f2d-9f0fb6271b44.md) · *ft*
+- [News updates from August 28: Goldman to sell wealth advisory unit, Eurozone money supply shrinks](02f11f3b-b498-4c12-b476-775b975ac6ec.md) · *ft*
+- [News updates from August 28: Goldman to sell wealth advisory unit, Eurozone money supply shrinks](06a3535e-d246-455d-81d4-cbb33f479fbc.md) · *ft*
 - [News updates from August 28: Goldman to sell wealth advisory unit, Eurozone money supply shrinks](2fd6cb57-af3c-49d6-bd65-85d5b972db25.md) · *ft*
 - [News updates from August 28: Goldman to sell wealth advisory unit, Eurozone money supply shrinks](340d7ebd-fb64-4951-b502-f1e0b1a4da62.md) · *ft*
 - [News updates from August 28: Goldman to sell wealth advisory unit, Eurozone money supply shrinks](3627b6a7-36b2-4ef1-ba9d-19f9a8131104.md) · *ft*
@@ -62,3 +65,4 @@
 - [Markets are not signalling doom and gloom for China’s economy](1ac68c09-3b06-4dad-bdcc-febaa9a3961d.md) · *equities*
 - [Letter: Demographic challenge is less pressing than appears](ea81106e-1974-4d1d-91ce-317fc3c4fc15.md) · *ft*
 - [Letter: Trust is key to Iran deal — Biden understands that](7e26b982-5f81-416b-9a45-a3806e20c44b.md) · *ft*
+- [Letter: Generative AI still relies on a human’s sense-check calculation](a4bcaeae-ac6c-44a3-8217-195f5dbbf22f.md) · *ft*

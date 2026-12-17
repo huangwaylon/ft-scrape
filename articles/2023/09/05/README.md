@@ -1,6 +1,6 @@
 # 2023-09-05
 
-130 articles · [September 2023](../README.md)
+150 articles · [September 2023](../README.md)
 
 - [Milei’s running mate riles Argentina activists with event justifying 1970s dictatorship](29526782-e267-4054-9d06-48e15b9b323e.md) · *ft*
 - [Burning Man flooded in freak rains](78338103-0124-4bed-ba36-d7529b4c4384.md) · *ft*
@@ -14,13 +14,16 @@
 - [Secretive active ETFs lose out to their fully transparent rivals](d97920eb-5bd2-4270-a591-fe93baa79ec3.md) · *markets* (equities)
 - [Fotografiska Berlin: where photography and focaccia are on the menu](673da2d4-424f-433c-b069-cb78b89a6ea2.md) · *ft*
 - [Volodymyr Zelenskyy turns to trusted ally Rustem Umerov for Ukraine defence clean-up](8e56d246-d79b-4f30-b6c2-28cd1a333329.md) · *ft*
+- [Solving America’s shortage of accountants](b1c3db59-cde2-4fe7-8662-9a196fd54e94.md) · *ft*
 - [Gerko’s XTX sues Aviva and L&G over alleged Russian discrimination](5a6156e6-ae2e-478b-9ec2-62178b637bae.md) · *markets*
 - [Travis Kalanick’s start-up CloudKitchens fires staff and shuts sites](53f444c1-d03b-4fb6-8040-2b6d2c01ace8.md) · *ft*
+- [Europe’s tourist surge defies cost of living crisis](e0cc1581-961f-4da5-ab04-dfbf461586dd.md) · *ft*
 - [Poland prepares pre-election rate cut despite double digit inflation](01a0158a-037b-4bdd-9445-e2f704dec72c.md) · *ft*
 - [The right way to tackle the UK pensions and markets crisis](63950edb-a558-4b3e-a6b6-b978e2b5c712.md) · *markets* (equities)
 - [Extreme renting: London’s bidding war escalates as rising rates hit buy-to-let](4a533f2a-0303-417c-a868-593ddcdf76cf.md) · *ft*
 - [The new scramble for space requires a fresh set of rules](2ee91ab7-3704-4e1a-bf50-88e6921b489e.md) · *ft*
 - [Best of FT Money 2023: My dividends strategy continues to deliver](3a80d337-cd09-4d16-94f7-ec7e08720669.md) · *markets* (equities)
+- [Renault chief moots €10bn valuation for EV unit to be floated next year](b1df64a5-9f67-488d-a5a9-561382e03e2e.md) · *markets*
 - [Investors raise questions after Sequoia Capital’s turbulent year](b890274d-590b-409f-a01f-35a667b53912.md) · *ft*
 - [The dark side of the US sports-betting boom](4426823b-28b8-464b-9e52-ec25040fe60e.md) · *ft*
 - [Venture capitalists take a bath at Burning Man](31c53097-5130-4c4c-8d80-d7c795e02182.md) · *technology*
@@ -28,6 +31,7 @@
 - [FTAV’s Further Reading](6a2171dd-a321-4622-8813-fb83ceb153df.md) · *alphaville*
 - [Smile, dammit](409d4dc9-39c4-4e92-81b5-726abf8cab85.md) · *unhedged* (markets, equities)
 - [Qantas chief Alan Joyce steps down early as airline’s reputation slides](2fecdf70-a150-4734-bda9-83b9b9ea5753.md) · *ft*
+- [The $44bn bank bailout bonanza](fe55c9d0-31de-44b8-840d-f972fcdef0b9.md) · *alphaville*
 - [Chinese developer Country Garden avoids default on dollar bonds](2497e2bd-f64e-40e9-96b2-09172ac4bb52.md) · *ft*
 - [Global financial watchdog warns of ‘further challenges and shocks’ ahead](8f16ea1e-f926-4e23-b627-f22e58d0abbb.md) · *markets*
 - [Is the IMF setting Sri Lanka up for a second car crash?](34f53d81-3cd9-4105-97e5-4fc40133162f.md) · *alphaville* (markets)
@@ -47,6 +51,7 @@
 - [Across the Yorkshire Dales in the footsteps of JB Priestley](24e6e679-ffe8-4fe5-bfae-a5419c55f2cb.md) · *ft*
 - [Arm targets valuation of up to $52bn in IPO](844ef2a7-ec54-4f2d-abaa-8288b66413eb.md) · *markets* (technology)
 - [Lift the curtain on better bathroom accessories](58e7aec5-99f9-486b-a3c5-f96c39ee1352.md) · *ft*
+- [The UK is becoming a pragmatic country again](f8293796-aea7-4157-878e-fc535a6f4a22.md) · *ft*
 - [EU condemns Iran’s ‘illegal’ detention of European diplomat](92251c6a-4aff-4f7a-8143-f2d574909ebe.md) · *ft*
 - [Birmingham city council declares itself in effect bankrupt](4ed99112-02ab-4460-9397-dadf97fc6329.md) · *ft*
 - [Catalan fugitive Carles Puigdemont demands amnesty to support Spanish leader](5d3ada9c-a330-4be3-a4fe-ae5920a93e76.md) · *ft*
@@ -54,17 +59,22 @@
 - [Under the Waves review — descent into the murky depths](96d7e5b5-1532-4eee-a0f9-b75d8ae21579.md) · *ft*
 - [Political Fix special: Live at the FT Weekend Festival](548dd4bc-9aaa-4309-a9aa-0b384799bc2b.md) · *ft*
 - [Top Fed official signals interest rates to stay on hold at September meeting](76f0f905-e466-4e32-8de4-fa755fbabfdc.md) · *ft*
+- [Illumina appoints new CEO after battle with investors](ff8159fc-da45-425d-9f48-bc72ce763b49.md) · *ft*
 - [CVC/DIF Capital: infrastructure deal builds assets under management ahead of IPO](f57cd54c-7859-4369-83fa-4d9cf0f0126e.md) · *markets* (lex)
 - [Sponsor the next FT Alphaville Pub Quiz!](b196e7bc-e3a5-4c47-8203-614fff75d104.md) · *alphaville*
 - [Fred Again.. at Alexandra Palace review — seeking emotion in the social media age](713dba83-ab52-418c-93cb-041c05eedd93.md) · *ft*
+- [Caledonia/7IM: wealth manager stake sale highlights trust’s yawning discount](b840b098-5eee-4a05-a8f9-78470ff2a2ff.md) · *markets* (lex)
 - [Oil hits $90 for first time in 2023 as Saudi Arabia and Russia extend cuts](4d95aaaf-0186-4541-8926-525ec5ed5cdb.md) · *markets*
 - [PZ Cussons/Nigeria: delisting local unit suggests little faith in recovery](6aff8d7f-2095-4198-89f5-d4c1228ba6b4.md) · *lex*
 - [Fico looks set to defy the odds in Slovakia](a4451fa5-82d9-4b4a-bf16-21f3a1ce262f.md) · *ft*
 - [Time for the UK to tax inflation](8ef51b11-ecbc-43c3-9f6c-b70ae1470bc3.md) · *ft*
+- [Meta axes support for news in Europe](f97420a9-5f32-440d-b8d4-b1c1ce60a1ff.md) · *technology*
 - [Didier Reynders takes over as EU competition chief](5b359e33-1785-4884-94ad-c1f7d5c8753f.md) · *ft*
+- [Italy risks wasting its cash windfall](f86f72cb-b9ca-4d6f-9ab4-94b145053177.md) · *ft-view*
 - [UK government looks to roll back sickness benefits](3bc090d7-c75e-46d8-88ec-59b0c3751d22.md) · *ft*
 - [Spanish women’s football team manager sacked in forced kiss fallout](e979bd97-c1ee-4260-94e7-5b8b64ccca99.md) · *ft*
 - [Vedanta to take back ownership of Zambian copper mine](c2706667-0887-421b-8203-ebf7e09889fc.md) · *markets*
+- [Arm: IPO valuation climb down does not go far enough](be3ec15b-0777-455b-bbea-9c0c4575c41e.md) · *markets* (lex, technology)
 - [Warner Music takes majority stake in label run by son of top rival](3567a14f-22a6-4dc3-b25e-d3a2f628660a.md) · *ft*
 - [NHS bosses order hospitals to check for dangerous concrete](0b03eb60-d229-4310-8bfe-b5c12dce40a5.md) · *ft*
 - [Cuba claims to have dismantled Russian fighter-recruitment network](598b045f-b153-49aa-8839-b7346b93314f.md) · *ft*
@@ -76,6 +86,7 @@
 - [Profits soar to £644mn at Vitol’s UK power company](8c127d88-24ef-47bd-b819-f35d15bc6a73.md) · *markets*
 - [Good job numbers and a bad attitude](901a5057-40ea-4078-8f91-4b2fa8e35343.md) · *ft*
 - [Big Tech faces fresh legal obligations as Brussels lists services bound by new rules](3e190279-32ab-4445-8c68-d32bc45fbbf6.md) · *technology*
+- [Why do Brits make such bad managers?](e090abbb-f95d-4db8-b4f0-72732a71d723.md) · *ft*
 - [Why do Brits make such bad managers?](88ca316b-a34f-403e-8942-a9d100ce1d5a.md) · *ft*
 - [Former Proud Boys leader sentenced to 22 years in January 6 case](86eb31ef-300d-4b52-bb12-a95c28b63381.md) · *ft*
 - [Enbridge in $14bn deal for Dominion gas utilities as US energy mix shifts](b1f3cedd-6467-4f1d-8154-6a23cbd3fed9.md) · *markets*
@@ -83,7 +94,10 @@
 - [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](01569324-f3bd-46d9-aa32-4cef33632471.md) · *ft*
 - [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](0369fc7d-54f7-467e-9c2f-79c7ae325c5b.md) · *ft*
 - [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](0a55ed00-f916-4987-a107-fcac57b22838.md) · *ft*
+- [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](0eb6b4e5-2a32-4e7a-99ee-167b9b5cedfe.md) · *ft*
+- [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](1a3876e6-6c7b-48a2-be82-1cba8ecd82a8.md) · *ft*
 - [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](1bc614dd-3d6b-4015-bbaa-65b5d45ab82f.md) · *ft*
+- [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](1fda7968-70f4-4b0c-83a1-da4918f06a8d.md) · *ft*
 - [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](213da7bd-9a1d-4a74-ade5-8dc8eae12a57.md) · *ft*
 - [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](24ec7808-d888-420d-a9d9-33f68c1a2593.md) · *ft*
 - [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](3347ae5d-b933-4e59-82bc-ac21bd4c7e78.md) · *ft*
@@ -94,6 +108,7 @@
 - [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](5071bba7-37fa-4aa6-8462-c3e9bce1f227.md) · *ft*
 - [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](53a21aa5-7cdc-4b80-907d-b580725fa541.md) · *ft*
 - [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](5b1e9325-86be-4faf-8f2f-3f142a8f472a.md) · *equities*
+- [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](622957aa-9584-45ec-b10e-4231b14f75c7.md) · *ft*
 - [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](62e7c972-164c-439d-ab6f-72944a809b3a.md) · *ft*
 - [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](6ad0b5c0-7c52-448d-b787-b4da78ae7a05.md) · *ft*
 - [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](6c1b5fbb-87ef-418b-8b93-3293a50780af.md) · *ft*
@@ -105,9 +120,11 @@
 - [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](8a10bc77-80ea-4f9d-ae12-9cffeb8bc909.md) · *ft*
 - [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](91ccb7ba-5abe-4c2a-9d6b-a9b1beebd5f4.md) · *ft*
 - [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](927360b5-28a1-4786-b955-cd364874ed96.md) · *ft*
+- [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](92b5ef60-627a-452c-be21-00c3049163e5.md) · *ft*
 - [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](9303312a-06f0-47e0-9478-0f0928734d05.md) · *ft*
 - [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](9a219486-fd32-4f0e-afb4-9cebde8349ec.md) · *ft*
 - [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](a51836a0-0057-4303-8eaa-5ad550861d37.md) · *ft*
+- [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](b3bb25f1-2e90-4b7e-8804-244bd99d3c1f.md) · *ft*
 - [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](b484bfd7-d105-4b44-8053-cefe968fde8c.md) · *ft*
 - [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](b4f70dfd-bdcc-4a7a-ae1c-35bace7a2441.md) · *ft*
 - [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](b7926908-3b54-4983-89cc-84b148f9fa2d.md) · *ft*
@@ -119,11 +136,14 @@
 - [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](cce802dc-afd2-4897-a7a3-834c39ff3b8d.md) · *ft*
 - [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](da429464-6418-4b70-bae1-1df06076ee35.md) · *ft*
 - [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](de2c64fa-33f1-4aa5-81db-6102bb2b0fb0.md) · *ft*
+- [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](e9f74c23-abfd-42c5-aa33-bbb51c62a455.md) · *ft*
+- [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](ecdbf461-5ca2-4453-bcd6-30ecbd12798c.md) · *ft*
 - [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](f11452bf-e86a-4a9d-be78-5a2133c5f307.md) · *ft*
 - [News updates from September 6: Latest Eurozone data clouds economic outlook, WeWork to renegotiate most of its leases](fa5c91c3-326b-475a-953b-61f6cf658811.md) · *ft*
 - [Japan seeks revival as a semiconductor powerhouse](ded1e679-451b-4425-9348-0a4aefcd588f.md) · *technology*
 - [UK government ‘slow to take action’ on Covid-19 grant losses, say MPs](04948037-d573-4b23-a4b2-2a475025bda8.md) · *ft*
 - [FT Crossword: Number 17,515](5229bbbe-f365-4002-84d5-cc7d2f2584fb.md) · *ft*
+- [Letter: ‘It came to me during my early morning run’](f783350c-3d46-4470-8f42-c01f31f5930e.md) · *ft*
 - [Letter: Examine geoengineering, but don’t write it off](8a96a581-9180-4a91-9ed3-bbb54ca7b9d8.md) · *ft*
 - [Letter: What power will run the heat pumps is the big issue](acbf1d17-0a5f-41fd-999e-c25a6610628c.md) · *ft*
 - [Letter: Weather forecasting model won’t work for an economy](866b2694-2b85-4c20-9f55-a5e526a90995.md) · *ft*

@@ -1,9 +1,71 @@
 # 2023-10-12
 
-5 articles · [October 2023](../README.md)
+67 articles · [October 2023](../README.md)
 
+- [Neil Shen plots global expansion for Sequoia’s China spin-off](6e3b6905-0b0f-4215-80a4-4082cb899966.md) · *technology*
+- [China bars brokers from opening offshore trading accounts](5df833ab-0a84-4e6c-b2bb-497bf15407fc.md) · *markets* (equities)
+- [The UK’s bunged-up planning system won’t be easy to unblock](59dc9714-9915-4eac-8e9c-0b48a218751b.md) · *ft*
+- [Hamas is not Israel’s only concern](b014e7cf-6cb4-4a84-ab9b-47d746715389.md) · *ft*
+- [EU becomes ‘real player’ in debt markets but faces investor scepticism](85ed3082-483a-4637-b755-41844ed0c95f.md) · *markets*
+- [Where are the women designers?](5bb8a756-54e9-4968-a80b-67d93323fc0e.md) · *ft*
+- [‘Bottom of barrel’: Ukraine’s counteroffensive at risk from US aid delays](793e53c6-dd44-4b78-8f22-009a17c724e9.md) · *ft*
 - [SEC poised to shine light on short selling with stock loan disclosure](3a4d0dfb-5091-4846-81ae-23d3de9a8ceb.md) · *equities*
+- [The mystery of the Adani coal imports that quietly doubled in value](7aadb3d7-4a03-44ba-a01e-8ddd8bce29ed.md) · *ft*
 - [The regulatory nightmare of TLAC](cdb336b6-07ff-4775-b21e-45998cb539a4.md) · *alphaville*
+- [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](0735357d-bb6a-46d1-9679-8d6d48eb6eb3.md) · *ft*
+- [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](3848e705-cb44-4729-a1c2-f646de514812.md) · *ft*
+- [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](3cc965dc-22a5-497d-ac9c-6a93d466f252.md) · *ft*
+- [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](4693860e-8bda-49f9-a2db-bf4a9f5fb4de.md) · *ft*
+- [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](4c486165-2ce9-4ec2-a8a8-7b50447773cc.md) · *ft*
+- [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](4d7405cc-5ffa-4b82-a1d0-67e57560d45a.md) · *ft*
+- [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](5378a51f-24d9-4b54-b1f9-8a39453d3a37.md) · *ft*
+- [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](71c73e22-39ba-42dc-966f-a0518bac5699.md) · *ft*
+- [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](7f71d8a8-2bb3-4fee-8506-af7e42b7044b.md) · *ft*
+- [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](7ffdbacd-18be-4be3-aad2-458d16c03c88.md) · *ft*
+- [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](8a13a004-c833-4303-9dbd-b469ea099e56.md) · *ft*
+- [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](ab4f3fa4-d1c2-4987-9e65-156675189f60.md) · *ft*
 - [Google: searching scrutiny poses $20bn threat to Apple payouts](1e42df01-e117-4910-a9b6-3fc3ce818e58.md) · *lex*
+- [China banks: intervention hints at dark times ahead](54544fe1-02d3-424e-943f-ec99a771a443.md) · *lex*
+- [Competition watchdog launches probe into TV groups including BBC and ITV](8bf151e6-96fc-4fde-bda5-d5d81ed5ff92.md) · *ft*
+- [US inflation higher than expected in September](177d2346-8b74-4e98-9bd3-fd61585cc78a.md) · *ft*
+- [Hamas war stirs Arab world’s antipathy to Israel](aad9fb2d-3fc5-48de-b79b-8d4971e36c10.md) · *ft*
 - [Want to join the FTAV Pub Quiz but don’t have a team? Read this](abc0ba90-7431-46e9-ac17-eb7a421692e8.md) · *alphaville*
+- [Germany promises military aid to Israel to avoid ‘apocalyptic’ conflict](9b1d9eb9-568d-410b-aeae-eed876e34c98.md) · *ft*
+- [David Grossman: Israel is in a nightmare. Who will we be when we rise from the ashes?](50f33279-d637-426c-bb8b-3ce3965c14f3.md) · *ft*
+- [Jon Fosse’s A Shining — light in the darkness](1311327b-256c-4aa8-8f27-cae17fa8e822.md) · *ft*
+- [Prisons are reaching bursting point in England and Wales, ministers concede](17b0c073-d726-437b-ba9e-7f2475b75741.md) · *ft*
 - [It’s not just London: the struggle to reanimate Europe’s IPO market](4276389d-27d2-4413-8603-9279569a990f.md) · *alphaville*
+- [Employment soars to record high across advanced economies](7ab8657e-970f-4cee-ab1b-ea2ee4194b20.md) · *ft*
+- [Humza Yousaf’s problems mount as SNP MP defects to Conservatives](f6ba0e79-91ed-4d06-8d77-87bd3bd31052.md) · *ft*
+- [Ofgem explores raising energy bills as debt to British suppliers hits £2.6bn](7022505e-fbab-494b-af14-674c28bb3e4d.md) · *ft*
+- [Relations between Warsaw and Berlin deteriorate as Polish elections near](a06fb5a8-f8cc-4d3c-8a0a-3b033b2911cd.md) · *ft*
+- [Happy LDImageddon anniversary](8e1c193d-69b3-401f-9f9e-ced2e86ee331.md) · *alphaville* (markets)
+- [Antiparos, an upscale antidote to overcrowded Greek islands](4d73d27f-2266-439e-a9e3-4bdebf2bf1bd.md) · *ft*
+- [US sanctions two oil tanker owners for violating Russian price cap](9d350e2e-e974-4ce9-8a84-9e70f9fc791b.md) · *markets*
+- [Frieze fairs open in style with big-hit art sales](6ea1bbf3-78b6-4e04-83bf-a8649679993a.md) · *ft*
+- [Smoke Sauna Sisterhood film review — magnificent visual poetry from Estonia](aadd2483-6d39-445c-8c9e-15c794006099.md) · *ft*
+- [Ericsson/Vonage: counting the cost of a poor call](420b28ad-6ca0-48c4-a420-373c15711293.md) · *lex* (technology)
+- [The lessons from Metro Bank’s struggles](18f173e8-2d10-4a7d-bb47-b4c01f29dced.md) · *markets* (ft-view)
+- [US senator Robert Menendez accused of conspiring to act as an agent of Egypt](afb59997-f4be-499a-a0c1-5b747126cd89.md) · *ft*
+- [FDA issues ban on RJ Reynolds menthol-flavoured vapes in US](c8d0b39c-0edd-4400-8640-35078a601516.md) · *ft*
+- [Western allies back efforts to tap profits from frozen Russian assets](78692f48-bca5-49fb-bca0-fa103e5df58a.md) · *markets*
+- [UK to deploy naval task group to eastern Mediterranean](a91f5f32-6f1e-4684-952f-91032c8c1ae4.md) · *ft*
+- [Public problems for private equity](5d61d270-c17f-43e5-befe-9743a98b703f.md) · *markets*
+- [PGA Tour to weigh outside investors as talks over Saudi tie-up continue](97ac05c0-296a-43a7-a526-eab1adf7d43e.md) · *ft*
+- [Deutsche Bahn nears sale of red London bus operator Arriva](59763935-8865-4677-9af3-34d98af62a3d.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](200089ba-f136-40cf-a0ed-4beefcc32dc2.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](21497308-1b98-463f-af28-dfedcff916dc.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](2a01ee5b-304d-478d-9a63-328b1dae405a.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](393293f5-66ee-4bab-9dee-f47372a72db7.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](5dc691f8-b8e9-409d-aca3-3e34df035038.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](61016201-4ab8-4fac-bf97-3e4bb26adea2.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](67338055-addc-4326-bb96-8f6c5f061a28.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](6c8797a0-53ed-44ae-a054-aed420623399.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](6cc00c87-6e20-44c4-b599-7dfc9dee7bb4.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](80931140-51c0-4dd5-81b1-084af051d1a1.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](a22be231-b5e7-4b40-8e93-a0c91137631c.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](d5e6448b-d082-4596-9256-ce8bdbe3fbc0.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](e0c03e82-60a4-48a7-96d7-e699125bf77c.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](e127c0ec-64f5-4cab-9584-0ed51d534160.md) · *ft*
+- [Steve Scalise withdraws from US House Speaker race](b3bca5a5-789e-4afb-ad75-684b7cba8a79.md) · *ft*
+- [Correction: Austan Goolsbee](69b1a0e2-ef94-4f4d-8be4-bc456c28cbe4.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-05-26
 
-130 articles · [May 2023](../README.md)
+131 articles · [May 2023](../README.md)
 
 - [Correction: German exports to China](76d72696-6d2b-4391-b652-0c05e3f77434.md) · *ft*
 - [Letter: Digitising patient records would help ailing NHS](98a2afc8-0571-4163-9f09-1b7f688d1801.md) · *ft*
@@ -80,6 +80,7 @@
 - [FT Weekend Quiz: California/Nevada border, the Republic of Congo and ‘Matilda’](466a799e-b7e4-4463-8b1f-a9a8002e6bb0.md) · *ft*
 - [FT Weekend Magazine Crossword Number 641](ccf15977-5c10-43c3-bbb4-fab7f3ed56fc.md) · *ft*
 - [Kissinger was right about this](e745e6ed-b85c-4400-aff9-8679d3e77a1b.md) · *martin-wolf*
+- [One Must-Read: remarkable journalism you won’t want to miss](e91d0798-9fa7-4bdd-9a93-a05f17a05d55.md) · *ft*
 - [Unruly politicians and unchecked spending risk US debt catastrophe](24df5c61-5f85-460d-8c60-b8b3fcb4eec9.md) · *ft*
 - [Belgian aid worker and Iranian diplomat freed in prisoner swap deal](5ce61115-b8b3-44f9-b5e6-9697eb178a44.md) · *ft*
 - [EY US reshuffles leadership following failure of spin-off plan](f2cb79e0-72ad-4c93-b6d2-96b9d9266728.md) · *ft*

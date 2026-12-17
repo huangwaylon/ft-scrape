@@ -1,6 +1,6 @@
 # 2023-09-01
 
-122 articles · [September 2023](../README.md)
+134 articles · [September 2023](../README.md)
 
 - [Hurricane Idalia leaves Florida flooded](2ad38e5a-a231-481c-9e18-c46ca72d28a6.md) · *ft*
 - [iPhone billionaire shakes up Taiwan’s presidential election](5200aacf-45f0-4628-85c5-4c80036b728b.md) · *ft*
@@ -13,9 +13,12 @@
 - [World’s wealth managers look to Asia in response to shift in global affluence](417bed50-361c-4ef4-8aeb-31a11eef8228.md) · *ft*
 - [How luxury brands became the face of cultural conservation](6db05228-983b-47fb-8de9-d0d4481402c1.md) · *ft*
 - [Deconstructed watch: Roger Dubuis Excalibur Spider Flyback Chronograph](b87bd153-595a-413e-8304-1c64bdd4a014.md) · *ft*
+- [UK watchdog proposes not classifying key battery material as toxic](19772fa8-2063-4901-b4e1-0c8cf13cb7fd.md) · *markets*
 - [The fair that launched a Mexican wave of special editions](dbb8fe68-ef11-4728-9570-ac8a684de63b.md) · *ft*
 - [Oris casts wide net to cut carbon footprint](dd71dd97-2a16-4c5a-920b-7638fe425808.md) · *ft*
 - [Ministers look to force local councils in England to publish overdue accounts](58f10f16-3edf-4f0d-be89-52667ba3decf.md) · *ft*
+- [Industry weighs potential of AI-designed watches](1891d9ae-3ef5-4907-a66b-9174f35a1584.md) · *markets* (technology)
+- [Cartoon time: watch collectors dial into a century of Disney](4f3e59b1-63fa-480d-94db-a26c30df1a89.md) · *ft*
 - [How western eaters get Chinese food wrong, with Fuchsia Dunlop](a2820bdb-d8ac-48fb-a3b9-018abc47ca8a.md) · *ft*
 - [The best makeup with skincare benefits](c922cf1e-a929-45d6-9183-b7c133d3abed.md) · *ft*
 - [Gillian Tett: The 8 stories that have caught my attention](ed2fea0e-5ddf-4a1f-b7e3-bf23e5f95867.md) · *martin-wolf* (gillian-tett)
@@ -35,6 +38,7 @@
 - [Behind the fraud drama rocking academia](58c5228e-4afb-427d-b03d-68a23f5e0731.md) · *ft*
 - [Climate engineering: a quick fix or a risky distraction?](da1c7642-3d88-40f5-a4c2-682455194b21.md) · *technology*
 - [‘Cornerstone’ investors prop up US IPOs in shaky market](29138009-8c4b-45af-965e-ade4129f7b9b.md) · *markets* (equities)
+- [Cash buyers wield a new level of power in the property market](345ecf9d-c540-4fad-8ca4-a7d62095e63f.md) · *ft*
 - [Options: don’t be a hero — steer clear of zeroes](dc255612-f9f0-4708-b3df-39ec8e8b48d2.md) · *markets* (equities)
 - [Argentina should beware the dollarisation fairy](ce580dc9-7b89-4c59-a0de-917ad8dc892e.md) · *markets*
 - [Puma Blue: Holy Waters album review — bedroom pop takes a big step forward](7ec88911-4813-4131-b0d8-5a736e5025df.md) · *ft*
@@ -68,6 +72,7 @@
 - [Water company CEO pay falls 27% amid leakage scandals](85089931-3753-4345-9393-87af5676c571.md) · *ft*
 - [Why the ESG agenda is sputtering in Japan](c518cca9-1789-4274-a2a0-63bf703659ac.md) · *markets* (gillian-tett)
 - [Ranjani Shettar’s nature-inspired sculpture at the Barbican, London](ee6d6411-cfdd-466a-b84a-cceb07d5078d.md) · *ft*
+- [Ultra-processed food furore leaves a woolly taste in the mouth](3fefb452-457e-4e4e-a495-8bb0942ef9ee.md) · *ft*
 - [Bitcoin price slides after SEC pushes back ETF approvals](8c8444b8-0020-4064-87e7-385915944cc2.md) · *markets*
 - [EU set to block Booking’s €1.63bn purchase of Etraveli](1ea2972c-6528-4880-9365-e3b6ccc0bfe3.md) · *ft*
 - [Andrey Melnichenko: ‘It’s pointless to talk about good and evil’](2938964e-7dd1-4bad-be76-b78bf1cae34a.md) · *ft*
@@ -90,6 +95,7 @@
 - [The Lex Newsletter: weighing up bosses good, bad and far-sighted](0425b271-63d3-4466-b15a-777b3bd0735d.md) · *lex*
 - [Hollywood strikes cast shadow over Venice film festival](3d04a772-fe53-4e11-8e33-6c66faadd892.md) · *ft*
 - [Aurubis: green aims blackened in recycling scandal](53740b4a-3e6c-4e10-a923-796d7c85dc77.md) · *markets*
+- [Liz Truss mini-Budget fallout like swimming with crocodiles, says BoE’s top economist](19332312-40de-4cb0-be37-cd838cde5688.md) · *ft*
 - [Novo Nordisk briefly eclipses LVMH as Europe’s most valuable company](97e89e94-38cb-4a22-9a17-c110e39958bc.md) · *ft*
 - [Xi Jinping’s absence challenges G20 status as global leadership forum](0d5b7b33-3fe3-41d8-b910-cec19a127313.md) · *ft*
 - [How to be an octogenarian icon](f1618ba6-a004-4d86-8a2b-a99dafbe465f.md) · *ft*
@@ -97,11 +103,15 @@
 - [Octopus Energy to buy Shell’s UK household supply division](d4e50fd6-4261-4987-ba72-cc55c43fbc34.md) · *markets*
 - [A new blow for Generation Rent](6db8d89b-23a4-47ef-bde1-9db283c7b856.md) · *ft-view*
 - [Luis Rubiales, Spain’s unrepentant football boss](eeb72f9d-4845-4a0c-8a2b-5e8d21d58fcf.md) · *ft*
+- [Directors’ Deals: Telecom Plus rings up value](0795a6c9-22a5-41bc-86c2-2ed068212ccd.md) · *ft*
 - [Sickness and work is a disaster that must be fixed](032309d1-0354-413f-90c4-299c77f4754b.md) · *ft*
 - [Investors’ Chronicle: Bunzl, Prudential, PureTech](7956eceb-2a6f-4687-9d79-07eb58dbd288.md) · *ft*
+- [Brazil’s second-quarter growth beats estimates in boost for Lula](33683f73-4a23-4ce3-8edb-f2a1ec1639d6.md) · *ft*
 - [US unemployment rate rose to 3.8% in August](bff568ec-bf65-4061-9514-b911d169ddff.md) · *ft*
 - [Poland closes biggest refugee centre for Ukrainians](713f7254-83a8-4ae5-acb0-2480971314af.md) · *ft*
 - [The crisis at the British Museum](b33054a1-c291-49fb-9ab5-e7050197ec5e.md) · *ft*
+- [Private funds sue to stop ‘unlawful’ SEC disclosure rules](31d8f9e2-7524-403a-ba74-b13b06ac964c.md) · *markets*
+- [Lululemon: growth story is not such a stretch](0f7be673-628a-42ef-b172-cfa12fc9fda6.md) · *lex*
 - [PM rewards loyalists in mini-shuffle](486e06d7-534e-48ff-b08a-3f8ae47778b9.md) · *ft*
 - [Gabon coup brings abrupt end to Bongos’ improbable 56-year dynasty](15c7000f-d2de-4ccb-97e7-a2af1e48eebb.md) · *ft*
 - [Sunak shakes up backroom staff after mini UK cabinet reshuffle](b1528d95-7e2f-422a-9472-96461946b251.md) · *ft*
@@ -109,10 +119,12 @@
 - [VinFast’s wild ride points to need for stock health warnings](5b8750d2-da8d-49c4-bde0-c3b89cf1d9a4.md) · *markets* (equities)
 - [The world will need to stop piggybacking on US pharma](0c20c518-60a8-4dd0-87be-f03adc8ec0e1.md) · *ft*
 - [Letter: Go Jancis](50f50bec-a67b-4b43-b7c8-c3fe3134cbbb.md) · *ft*
+- [Letter: Injudicious juxtaposition](4316461c-3a32-4826-a7dc-e1e1d99c5c89.md) · *ft*
 - [Letter: Why Britain remains stuck in the slow lane](7fcfbdc6-3eda-40b9-b389-214eede8f9b9.md) · *ft*
 - [Letter: When rite is wrong](66c6be6d-65c9-4742-a928-7571e75b181e.md) · *ft*
 - [Letter: Counterfactual pricks Putin’s anti-Nazi balloon](ac97ebcd-603b-4880-8fa2-13f8a9f4422a.md) · *ft*
 - [Letter: Subjective impressions of a tired and tatty England](94ff8103-2a64-4f29-b02d-8c7fa9d45352.md) · *ft*
+- [Letter: There’s more to cows than the methane story](32eae11e-0ca9-4e77-bb9f-d873af897f36.md) · *ft*
 - [Letter: Russians have two words for truth, both problematic](d68ee17c-27fb-4ff0-b0cf-93c3b1db82f2.md) · *ft*
 - [Letter: Why lunar exploration has less need for human rock collectors](66d407f8-a9f0-4fdd-aae5-9ab48ab3c5b5.md) · *ft*
 - [UK rural households set for help with converting oil boilers](aae28861-c2b7-4fbc-bd98-aee616125d0c.md) · *markets*

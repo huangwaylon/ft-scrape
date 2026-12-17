@@ -1,6 +1,6 @@
 # 2023-09-04
 
-152 articles · [September 2023](../README.md)
+163 articles · [September 2023](../README.md)
 
 - [Geography class: The Nimby tax on Britain and America](4e0aec12-68f4-4e43-8803-c070513fc32f.md) · *ft*
 - [Economics class podcast: Rishi Sunak’s dash for oil and gas](0945c234-4e5e-4bfe-b699-642caba474c1.md) · *ft*
@@ -18,6 +18,7 @@
 - [Letter: The renminbi’s international ambitions grow apace](826ec688-7915-4f7d-abd3-8e94292a1aed.md) · *ft*
 - [Economics class: Vietnam](024d86c1-c5ce-41c5-b0cf-223544344029.md) · *ft*
 - [UK’s Long Covid research under threat from regulator backlog, warn scientists](49287f26-7aa6-4606-8c81-a2ebbe72247d.md) · *ft*
+- [The bosses helping staff through long-term illness](e545dea7-4fd4-4df4-903b-3af616c2a4ac.md) · *ft*
 - [Dawn starts and donkey milk. How I shine like a Dimon in the mornings](52d4fef3-b84c-4b8e-ad61-c2ef0554524d.md) · *ft*
 - [The Masters in Management in charts](d6c58879-1d35-44b7-900a-40aa1c6f64df.md) · *ft*
 - [Secret paper trail reveals hidden Adani investors](359db2d5-f0a3-4280-9760-c1ad23a7b8e9.md) · *ft*
@@ -27,6 +28,7 @@
 - [UK wages: which sectors are driving up pay?](86e2a867-6000-4118-ac49-a76ac0719eb9.md) · *ft*
 - [Why companies need to raise their game on skills training](bb2b2383-4cd3-4a05-81fa-571e7ece2ac1.md) · *technology*
 - [John Oliver and Jimmy Fallon try their hands at a podcast with Strike Force Five — review](98543050-92c0-4b6f-b346-f22b9eb9ffa6.md) · *ft*
+- [Europe grapples with higher inflation than the US](db281424-1fd6-440d-8368-dc88f8a8332b.md) · *ft*
 - [Gabon coup deals setback to France’s strategy in Africa](ff95df35-0526-472f-ae48-c8c028064237.md) · *ft*
 - [Wanted: skilled workers to combat the rise in cyber crime](1e56ff58-9840-4a7e-817b-00ea104b5e90.md) · *technology*
 - [Companies now need to be more careful in denials of wrongdoing](64f78ebe-bc09-42f7-8ece-8d1a77c38485.md) · *ft*
@@ -66,6 +68,7 @@
 - [Five stars for a white-hot Les Troyens at the BBC Proms](0359a302-8361-48cd-8792-b82ab72615c0.md) · *ft*
 - [Lies, damned lies and Chinese statistics?](ffed0c23-d8b8-4298-9457-0e26ec180506.md) · *alphaville*
 - [Nestlé sells peanut allergy business after insufficient demand](436756c9-80c5-499a-bddf-e7f56defe844.md) · *ft*
+- [China’s spy agency blasts US for ‘engagement and containment’ approach](d566f0f9-1f95-403d-8626-15786c49d653.md) · *ft*
 - [Software LBOs: recurring revenue loans will be a recurrent problem](b76d2047-ffdc-4b4e-8c6e-c0524fb24c05.md) · *markets* (lex)
 - [Taming the Street — the SEC and the battle to clean up America’s financial markets](f0791943-44bb-4d73-ba51-d2e5225e91b1.md) · *markets*
 - [Bavarian leader under fire over handling of antisemitism scandal](93a02f95-ad7c-4df7-962b-224cff67ef8f.md) · *ft*
@@ -82,6 +85,7 @@
 - [Our diagnosis for the ills of modern art…](e8a8f8a7-287a-4682-b767-b63c659d4f1f.md) · *ft*
 - [We need an urgent inquiry into Britain’s economic data revisions](21b609e0-8626-4ddf-a6a9-e85cfa2c691d.md) · *ft*
 - [What is the point of party conferences?](bdc9cd8c-dc26-4ba7-9ef0-9ad18ea386f4.md) · *ft*
+- [Venice Film Festival 2023 reviews](40c62c8f-38b3-4e35-a805-62b339f00269.md) · *ft*
 - [As the G20 summit nears, India is tearing itself apart](dfda7308-475c-45a3-8abb-ef34087a8f57.md) · *ft*
 - [Northern Ireland’s police chief steps down after string of scandals](3014dfa7-8c69-42f4-8b23-1c79415fc804.md) · *ft*
 - [ECB must accept forecasting limitations to restore trust, says Christine Lagarde](afe704e3-291c-4a06-8106-b235955970e2.md) · *ft*
@@ -143,14 +147,21 @@
 - [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](aadb43b2-3a66-4c72-afcc-7f3e9c95a390.md) · *ft*
 - [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](baedda03-400a-4402-9015-a7e2e0a11f4d.md) · *ft*
 - [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](bb896f39-9415-464c-a10e-4a21413bdbe4.md) · *ft*
+- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](c05bc63d-c0e6-44fb-963a-51d38f897a46.md) · *ft*
 - [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](c484e440-202d-4608-bf42-1c492f6f274c.md) · *ft*
 - [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](ca304415-bcae-42d3-ae2f-30b0c1b6976c.md) · *ft*
 - [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](cff4cf97-a140-48df-9ad7-d3e08b70c711.md) · *ft*
+- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](d33b29a9-f355-4c30-9607-4a563cc23b81.md) · *ft*
+- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](d69a0b3e-d88b-46cc-bf4c-ba5d01521a11.md) · *ft*
+- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](d6eb9a21-0ae1-4731-8a38-f2e8e34ca369.md) · *ft*
+- [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](e0d50d7d-9ec1-4780-a2d2-febde24c1a47.md) · *ft*
 - [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](e17ecb4c-d10e-49be-b421-35dc2b0b8853.md) · *ft*
 - [News updates from September 5: Oil rises above $90 a barrel, Spanish women’s football manager sacked](e2b3de4b-0464-4e85-b9b6-14065d08d686.md) · *ft*
+- [Letter: Fragmented approach to EU water will not wash](b5cb6b77-fbba-4462-87de-b9614214a9d1.md) · *ft*
 - [Letter: The UK has no excuse to further delay audit reform](c63f5964-54b4-409c-b176-cc815b52bcb6.md) · *ft*
 - [FT Crossword: Number 17,514](16fda8ae-5f0e-4e1f-baac-2883496443ad.md) · *ft*
 - [UK consumer spending ‘rebounds’ in August](695bf6d0-bfe5-4d85-a1ac-275c518dc0cb.md) · *ft*
 - [UK investment trusts urged to improve diversity and governance](367b1053-c527-419b-bea3-69c56030916d.md) · *markets* (equities)
 - [Letter: Solution for Ukraine that sounds much like Munich](480e20fb-ba6c-455c-b7fb-7833a17d0cf8.md) · *ft*
 - [Letter: Critique of Airbnb cannot ignore hotel price gouging](3c39b949-edb9-492d-92c2-f4bd1909189b.md) · *ft*
+- [Letter: Autumn Statement must include bold action on business rates](c581ba35-c058-4dc3-acbb-31dd06678257.md) · *ft*

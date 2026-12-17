@@ -1,6 +1,6 @@
 # 2023-08-08
 
-132 articles · [August 2023](../README.md)
+133 articles · [August 2023](../README.md)
 
 - [India’s ‘shadow banks’ resurgent as consumer demand for credit rises](4c02cd9f-4122-45b4-b08c-7ed76e056526.md) · *ft*
 - [Cross-border debt boom aids China’s efforts to widen renminbi use](5063dc0b-f08f-4260-b86e-88b96ac30e9a.md) · *markets*
@@ -125,6 +125,7 @@
 - [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](d8ba89fd-7393-424f-9a47-bc5743c4054b.md) · *ft*
 - [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](e95ff5bd-aad5-49a4-9b0e-cedf0bb89ae6.md) · *ft*
 - [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](f0d9592c-2fe8-473e-8584-06d7b4225427.md) · *ft*
+- [Live news updates from August 9: Disney misses revenue forecasts, European gas prices rise 30%](f786153c-4104-40a9-94e5-4b69a953c695.md) · *ft*
 - [Letter: How rural bank closures affect local communities](9551046c-c01a-47e5-89e1-c97eef3f0430.md) · *ft*
 - [Letter: Water reckoning awaits mining’s energy transition](e16fc7cf-6f9b-481e-b024-79c835ea2797.md) · *ft*
 - [FT Crossword: Number 17,490](e5fc2081-841c-4c7c-aad0-21bd25996d7f.md) · *ft*

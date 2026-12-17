@@ -1,6 +1,6 @@
 # 2023-08-02
 
-150 articles · [August 2023](../README.md)
+151 articles · [August 2023](../README.md)
 
 - [Elon Musk renames Twitter 'X'](e4fae240-7da3-4508-aff6-62791cbc9d14.md) · *ft*
 - [Donald Trump bets indictments will keep propelling his White House bid](72c93926-e72f-4e06-a19d-035cc7294191.md) · *ft*
@@ -37,6 +37,7 @@
 - [The CoCo Pops lawsuit revisited](7f85c102-a6d9-4f4f-970a-7ecb9c52465a.md) · *alphaville*
 - [Earnings and the soft landing](4807ffa3-bef1-46d5-bedb-470b349def36.md) · *unhedged* (markets)
 - [A fund shakeout may be UK PLC’s next problem](7c454c06-8078-4a92-85e2-3cbecf782bf8.md) · *alphaville* (markets, equities)
+- [UK defence group BAE Systems lifts profit forecast as military spending soars](9053e11d-99d6-4642-a0dc-ac7f761abb98.md) · *ft*
 - [Trump and American democracy’s time of trial](2cd01552-7ff0-43a8-bfdc-199847e3068c.md) · *ft*
 - [FTAV’s further reading](a28958ba-303e-4547-9694-ac33a99b7868.md) · *alphaville*
 - [S&P 500 marks sharpest daily decline since April](d8a02284-fedb-4146-af87-176650982358.md) · *markets* (equities)

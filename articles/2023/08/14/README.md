@@ -1,6 +1,6 @@
 # 2023-08-14
 
-134 articles · [August 2023](../README.md)
+146 articles · [August 2023](../README.md)
 
 - [Letter: If only my new washer performed like my old car](f6a99947-b5ed-4be5-a679-ede631b64566.md) · *ft*
 - [Letter: Ministers must look again at offshore wind regime](2632fcfb-f4d8-406d-8c0e-19cda4d64357.md) · *ft*
@@ -12,14 +12,19 @@
 - [Regional leaders welcome UK ‘investment zones’ but warn success rests on wider growth](99474f09-ffec-42c0-8090-d80b86c45a50.md) · *ft*
 - [UK uses inflated carbon price to shape energy policy, analysts say](f51586b5-93cd-4629-b8da-cbb9ae0597c5.md) · *ft*
 - [Business Book of the Year 2023 — the longlist](f095af0c-9259-44c6-ad91-bafb411522ba.md) · *ft*
+- [Why bosses must take time to learn from failure](e6a1c9ab-45c6-4715-a465-9d1ee265ff49.md) · *ft*
 - [Letter: Nagasaki bomb may have had an additional rationale](3720f404-4443-4625-9132-870725441f6e.md) · *ft*
 - [Letter: Italy’s bank tax recalls Brecht’s sardonic quip](cdf3769f-92a7-452f-9e97-6b11444c016b.md) · *ft*
+- [Letter: Data protection is a principle worth striving for](d89ebb7f-5efd-41ea-9f0d-aa2db77664db.md) · *ft*
+- [China stocks hit after developer Country Garden suspends some bond trading](e5ed000a-9856-4e6e-bcbb-85292c4c8839.md) · *ft*
 - [Finnish border ‘pretty empty’ of Russian troops, says Helsinki](f7587dc3-3518-4084-b68a-1dd00ab83e2e.md) · *ft*
 - [The new commodity superpowers](78e1f626-c605-496c-821d-c5e70b495bc9.md) · *ft*
+- [The Rest Is Football: does Gary Lineker’s new podcast hit the target?](d9234187-cc8f-4f0b-a7de-d180b5b4601c.md) · *ft*
 - [‘An underrated gem’: Alouette](58ad0b4e-db62-4d34-8e6f-eb86834ad8f3.md) · *ft*
 - [Strange Planet, Apple TV+ — what would aliens make of us?](e8ba282f-6334-43d2-a941-7b7e2ffd37dd.md) · *ft*
 - [Huge inflows to China ETFs prompt speculation about state buying](194295b9-9c4c-4ddd-b60e-426f4211ec0c.md) · *markets*
 - [A gift that keeps on giving: the ‘consistently delicious’ Kadeau](2be72ad8-9a06-4a32-9aa6-43c70fb0380f.md) · *ft*
+- [The US-China decoupling story is not over](f07921e7-c334-427f-bc50-bda9e0530eb4.md) · *technology*
 - [Debut fiction: how the Booker nominees stack up](bb2fe566-bbe4-470b-8030-ac0eca69401c.md) · *ft*
 - [‘Quiet luxury’ trend gets a fresh spin in China](604ee132-5bd4-4772-94c0-d638abee2037.md) · *ft*
 - [Europe’s largest political party veers right ahead of 2024 election](ef22522b-95fe-4834-bb02-162a279a7214.md) · *ft*
@@ -38,6 +43,7 @@
 - [The new commodity superpowers](68e3de71-a238-40cb-905d-368fc613d1a7.md) · *markets*
 - [FT Globetrotter’s guide to fine-dining in Copenhagen](f6135a78-ef7e-4f5a-bcc7-6532a24110e4.md) · *ft*
 - [Argentina radical rightwinger shakes up presidential race with primary win](612a09a1-af5b-4173-8897-0bd516a148e5.md) · *ft*
+- [Nvidia circa 2023, Cisco circa 2000](bdf843ed-6a6d-4f23-ae76-ebb618b495bd.md) · *unhedged* (markets)
 - [Billionaire Agnelli family takes 15% stake in Philips](1ea784d6-3f9b-4461-a30d-6b56e43ef49b.md) · *technology*
 - [FTAV’s further reading](b49e21f9-e92c-490a-ae14-7d40577f90cf.md) · *alphaville*
 - [Themed weeks like ‘NHS week’ just trumpet Tory failures](f491b1a0-a277-4dbb-8289-c4ccddab573b.md) · *ft*
@@ -54,6 +60,7 @@
 - [Donald Trump braced for potential fourth criminal indictment](032a5219-09df-4599-8563-9ce638dc0921.md) · *ft*
 - [Prisoner’s dilemma: banks struggle to hit ‘peak oil’ just right](bf8a4a86-0082-4b10-a9a8-cd786b5fa672.md) · *markets*
 - [Paul Weiss raids rival Kirkland for top lawyers in London and US](44ae74d1-53c5-4674-b7db-433e1d0a0279.md) · *markets*
+- [US M&A: Goncalves wants to make Cleveland America’s steel hub](f4e8aa66-f4b4-4fef-aa4b-a3a97a952287.md) · *lex*
 - [Time runs short for EU and US to strike green steel deal](d087ecb5-313e-4498-9917-79f7a72ae639.md) · *ft*
 - [Electric vehicles: Tesla gives China rivals a taste of price-driven competition](ec165115-ffd9-4acf-bdba-397e1f32ca07.md) · *lex*
 - [Russia sets Odesa ablaze in overnight air strikes on Ukraine](ab21560b-f5bf-480f-bf99-46cd23c15df2.md) · *markets*
@@ -61,6 +68,7 @@
 - [Russian central bank to hold emergency rate meeting as rouble flounders](a43d2121-91af-4bc1-bb2e-bff131aae875.md) · *markets*
 - [Country Garden is not a repeat of Evergrande, but it’s in the same hole](f295df85-d954-42b9-bc4b-3adf678032e5.md) · *alphaville* (markets)
 - [Five stars for a glorious La Cage aux Folles at the Open Air Theatre, Regent’s Park — review](69348e4f-0f6a-4e4b-9c50-5d5d84871b5c.md) · *ft*
+- [What minorities really think about progressive politics](c0ce78e2-1e5f-4728-a385-d7f4c318d80a.md) · *ft*
 - [German foreign minister Annalena Baerbock stranded in Gulf after aircraft malfunction](791937e4-ac6a-4a26-a3be-9480afd199a0.md) · *ft*
 - [Allstate is a BBB credit now](17248ad1-d5f7-4322-8b60-5ce898cf7bdf.md) · *alphaville*
 - [Ancestral Voices in Irish Politics — the architects of nationalism](26beff53-da3e-4a24-a6bf-88a8a4b3a2fb.md) · *ft*
@@ -71,6 +79,7 @@
 - [YouGov: balance of opinion points to pollster staying put](a88166f3-cee2-4fcc-b033-a3d539355742.md) · *lex*
 - [Neymar joins Saudi’s Al-Hilal from PSG, says state-owned media](66af044b-95d5-44a1-b174-8d2c287f3f7b.md) · *ft*
 - [The first cut is the hardest](1ef7a7ea-a925-439f-8d5e-a9a6ae06bd75.md) · *alphaville*
+- [Agnellis/Philips: Exor scans horizon, shuns opportunity close to home](fee02f8c-1cff-4d01-8c4f-e158dd272141.md) · *lex*
 - [Meet the perfumers decolonising how we smell](21bab58a-7317-411b-912e-e4abdf50e4ee.md) · *ft*
 - [Edinburgh International Festival review — Trojan Women is visually and musically spectacular](ddba1b4e-10e1-4955-b8c2-ca7735d09dff.md) · *ft*
 - [Drugs tax risks inflating NHS medicines’ bill, warns industry body](a09cb02b-4ed1-4d46-b973-34b47779fa60.md) · *ft*
@@ -79,8 +88,10 @@
 - [Northern Ireland business activity falls as political impasse takes toll](28ac86c2-d098-43c9-89ec-f7c0cbadb346.md) · *ft*
 - [US industry is getting its way on China](a3246ea3-45c4-42d4-8055-298626da64c6.md) · *technology*
 - [Pressure grows on Russia’s economy](bcc17eab-99d4-4ff6-9947-0bdbd97f8641.md) · *ft*
+- [Hawaii wildfire death toll expected to continue rising](86da08d8-3131-4b26-b03c-10055b2c2806.md) · *ft*
 - [India’s economic rise is not guaranteed](4a7fdc6e-c91b-44ef-b966-854f847de562.md) · *ft-view*
 - [UK auditing firm charged by SEC over Nasdaq listing failures](7550cccf-ca68-4e01-97b6-a24acb137b55.md) · *markets*
+- [House purchases delayed by BoE IT payment system crash](914fe835-c622-4314-b505-973da199b4bb.md) · *ft*
 - [Argentina’s markets recoil after shock primary election results](df45cf2a-5b51-4d13-bc93-500c07c7d73f.md) · *markets*
 - [FCA begins probe into banks and ‘politically exposed persons’ rules](d848bd71-e31d-4d94-8257-999f19cede2f.md) · *markets*
 - [UBS pays $1.4bn to settle US mortgage bond mis-selling case](07c0d9e4-4748-4616-a933-715001a173a1.md) · *ft*
@@ -91,6 +102,7 @@
 - [FirstFT: Donald Trump charged over election interference in Georgia](c1733616-0f66-4346-9b33-db3df9c40504.md) · *ft*
 - [UK ministers miss small business procurement spending target](2cb5afa5-6ed2-4141-a028-4c327704fc7e.md) · *ft*
 - [Youth activists win landmark US climate legal victory in Montana case](801d100a-6854-421d-a570-4d1b4c4b29bc.md) · *ft*
+- [Warren Buffett’s Berkshire builds $814mn stake in housebuilders](ad109048-15d2-4f5d-b2b5-8d4335ffb809.md) · *markets* (equities)
 - [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](0e284d1f-975d-4339-8448-75d740951c47.md) · *ft*
 - [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](10546c1e-3123-464b-96dd-1fe3083d84df.md) · *ft*
 - [Live news updates from August 15: China cuts key lending rate, US retail sales exceed forecasts](11f41c1e-00c1-4dc6-89a7-85ccc8871289.md) · *ft*

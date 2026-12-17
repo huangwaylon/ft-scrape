@@ -1,37 +1,89 @@
 # 2023-10-03
 
-33 articles · [October 2023](../README.md)
+85 articles · [October 2023](../README.md)
 
+- [Letter: Don’t pen­al­ise poorer states for cli­mate crisis they didn’t cause](108bedc8-ea15-4130-9e28-f36d8a468a8c.md) · *ft*
 - [Rating the ESG raters](f33c4b43-e270-45a5-b178-24d76b41b361.md) · *markets*
+- [Secretive billionaire Harald McPike sues over collapse of Spac deal](9c4c39a4-bea3-45cf-aaf3-b8e13d05e481.md) · *ft*
+- [US raises concern with Peru over Chinese control of infrastructure](2c77be69-60d7-4d5c-a0c6-c7978bde3888.md) · *ft*
 - [ESG ratings: whose interests do they serve?](fbe10867-fea1-4887-b404-9f9e301e102e.md) · *markets*
+- [Siemens’ US chief urges strong message to voters on Biden subsidies](797eb586-ad86-4ecd-a9a7-fadc418342f2.md) · *ft*
+- [To tackle Putin’s dark oil fleet, enforcement needs to be stepped up](5900b737-4d92-4809-82de-9924a90ff21e.md) · *markets*
+- [Nagorno-Karabakh shows that Russia has lost control of its near-abroad](38a592b7-05e5-4264-b22d-87e5366d96f3.md) · *ft*
+- [Rishi Sunak is right: multiculturalism works](18cdad9c-5d4b-4f2c-b84d-cd948cac94e2.md) · *ft*
+- [Who’s who at FTX founder Sam Bankman-Fried’s fraud trial](68716b84-327b-4255-a2f9-246d5db6ede5.md) · *markets*
+- [Rating the ESG raters](c4684844-6837-4465-a9b5-4faa3227fd43.md) · *ft*
 - [Will my annual bonus count in my divorce financial settlement?](5a9319b9-723f-4c44-a8c3-221931bf41ab.md) · *ft*
+- [What Michael Lewis got wrong about FTX](761843f8-c1e2-4980-b086-274214d62380.md) · *ft*
 - [Washington infighting puts US support for Ukraine in doubt](55a4642e-6238-48ad-a042-790e0b2497a0.md) · *ft*
+- [FTAV’s further reading](0972e4d8-9dae-4048-bbc2-be88005e0035.md) · *alphaville*
 - [Time for Isa investors to hold fractional shares](d0e221f7-a204-4e6f-84ec-955094137856.md) · *equities*
+- [Brussels to unfreeze Hungary funds as it seeks help for Ukraine](d4452485-8132-427f-abb4-475b634f6883.md) · *ft*
+- [Reader poll: which of these charts belong in the Axes of Evil series?](dc7b72ea-47be-4edf-bae8-ad66a752abe2.md) · *alphaville*
+- [Why the EU frets over the prospect of fading support for Ukraine](6b57330d-10a1-4ebc-9993-efde125fa07e.md) · *ft*
+- [Indian ports operator JSW Infrastructure shares jump 30% in debut](f597ea8d-924f-45b7-b963-c826efb641f3.md) · *markets*
+- [Boohoo slashes profits forecast as consumers cut back](55fda0fe-c6b7-46b7-a7b9-0d7f28702e7f.md) · *ft*
+- [Singapore considers money-laundering checks for luxury cars and handbags](c8dd1325-cecd-412b-a143-1db034761308.md) · *ft*
 - [Rishi Sunak defends plan to axe northern leg of UK’s HS2 rail line](edab1b6a-86dd-4a3a-8834-1102317c4d8c.md) · *ft*
+- [Meta to charge users in EU for ad-free Instagram and Facebook](70f5468d-a10d-48fa-9b86-f874ed391cc8.md) · *technology*
 - [UK migration advisers call for tighter foreign worker rules](a6798860-5d85-419e-98fe-2ccf85dd06f0.md) · *ft*
+- [FTX founder Sam Bankman-Fried in court for jury selection](a85fbae4-e5d5-4040-812b-e9a008b69204.md) · *markets*
+- [AstraZeneca settles heartburn drug lawsuits for $425mn](b430c9ca-9c48-46ff-afd7-f63e8b501f0c.md) · *ft*
 - [Vancouver’s most mouthwatering classic Cantonese restaurants](f4a9f39a-976a-468a-9035-cd190945105b.md) · *ft*
 - [EU weighs delay to chemical reforms after industry backlash](e6569817-108d-4f2d-9350-6e967ad98038.md) · *markets*
 - [Apple/China: catch app session raises doubts over market access](f82c7d26-d7c2-4dab-8b4c-0b9769ee7ed0.md) · *lex*
 - [Britain is Europe’s haven from the hard right](e8f64d85-5936-4666-94a8-a2b3b135f3ec.md) · *ft*
+- [Trio awarded Nobel physics prize for advances in electron dynamics](1e9094a4-0e2e-4d61-b5e4-6f8d2bda037f.md) · *ft*
+- [European house prices log first annual fall since 2014](cca5ae89-272d-4fe0-8df5-2f94227790a3.md) · *ft*
 - [European venture capital firm Atomico raises $1.1bn to defy tech slowdown](c03919e6-bfde-4342-a702-1cdfb366b6ff.md) · *markets* (technology)
 - [Portugal to scrap ‘fiscal injustice’ of tax breaks for foreign residents](5ea5c082-b32c-403d-8462-cd471a997c21.md) · *ft*
 - [Third of funds in Rishi Sunak’s maths scheme unspent in England in first year](97a2dce0-6891-4010-a9a9-68843c08ee63.md) · *ft*
 - [Cboe and S&P launch ‘credit Vix’ indices as higher rates squeeze corporates](5f68b52e-c0ab-4c42-a29a-a74b95ec1397.md) · *equities*
+- [Nato needs to re-establish control of northern Kosovo, says Albanian PM](5be943f0-a23e-44c1-9ab1-7edad5f8009c.md) · *ft*
+- [Russian rouble falls past 100 to dollar after boost from higher interest rates fades](2f742173-602d-446d-a73a-529e3c5b2184.md) · *markets*
+- [Notes on “the face of fiscal dysentery”](29146cb7-b9e3-4b3c-84a7-f98d887a55f2.md) · *alphaville* (markets)
 - [Bond sell-off intensifies as long-term US yields hit 16-year high](55fcce4b-0c1f-4e53-ab71-e4654c9b8cf9.md) · *equities*
 - [JSW Infrastructure: conglomerate linkage is the quay takeaway](c4e05197-67f5-4224-a696-270558fe47c7.md) · *lex*
+- [EU to assess export controls on sensitive tech to China](2b7a97ab-f563-434e-8d01-70ff9fa9efa6.md) · *technology*
+- [Can China overcome its demographic deficit?](ce4d61cf-43de-4342-8745-70474df1a2a2.md) · *martin-wolf*
 - [UK HS2: northern exposure should not give Sunak cold feet](6095baa2-00ca-43ff-a916-ac0a1da178d0.md) · *lex*
+- [Saddling up for the unicorn massacre](3a6af52a-7eec-434b-bb14-f590b9fef5a7.md) · *alphaville* (technology)
+- [Nigeria’s economic reforms need to regain momentum](a8485413-215f-488f-ac25-46fba58fa2ae.md) · *markets* (ft-view)
+- [Armenia signs up to Hague court amid fraught relations with Moscow](451a0357-e814-4ab2-9a88-7a562fc2556a.md) · *ft*
 - [Eli Lilly: Point acquisition gives battered biotech sector a boost](c9f56bff-6ddd-4034-924e-bf5077f6334b.md) · *lex*
+- [Scandinavian airline SAS wipes out shareholders as part of rescue deal](35337b8b-347c-4ac1-b863-6b3af6683a4d.md) · *ft*
 - [US takes aim at fentanyl with sanctions on China-based network](ad27b505-314b-4ca4-8c63-3933d5390c23.md) · *ft*
 - [Niger junta rejects transition plan as 29 soldiers are killed in insurgent attack](be061b43-6ef8-4b5d-a072-c283e14b17b6.md) · *ft*
+- [Revolut strikes share deal with SoftBank to remove barrier to UK licence](118d1f84-6c0d-4e30-bb32-8c14b3082a36.md) · *markets*
+- [Rishi Sunak runs the gauntlet with plan to axe northern leg of HS2](af1d4673-0c13-44fb-b86b-3fca0757f1e9.md) · *ft*
+- [FirstFT: ‘Now what?’](c8d8d737-2ad6-4cc9-93c1-de58f47e0ba3.md) · *martin-wolf*
+- [Letter: The Ten Com­mand­ments — updated for the age of AI](74a63d72-066e-4c8b-81e5-6037f3e4c7b3.md) · *ft*
 - [FT Crossword: Number 17,539](6a7315cb-84ee-4d8e-93bd-a6102f3796e2.md) · *ft*
+- [Letter: Big infra­struc­ture projects don’t have to be dis­asters](64f5a6a5-595b-438a-b31e-941cee35a4f0.md) · *ft*
 - [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](045c7447-c03e-43ba-a1ad-b59b35555a4a.md) · *ft*
+- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](1bd00bb9-b22d-4114-baa1-7e33040fa6c9.md) · *ft*
+- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](1fec814c-aaa0-4a1e-a7f4-4ac8274f6ed3.md) · *ft*
 - [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](21d618eb-1888-4b01-996f-ecde86709af4.md) · *ft*
 - [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](2c134b1c-0d4a-4843-9d0a-3e7373ad3d9a.md) · *ft*
+- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](3cd43a13-10a4-45bc-982f-69e9fb549d4d.md) · *ft*
+- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](3d5b5957-241e-49be-8344-84c95f56335f.md) · *ft*
+- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](4806998e-cf05-4720-a102-807d222f884c.md) · *ft*
+- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](554803e1-9e5a-4fcd-9193-8342d2ddf627.md) · *ft*
+- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](5fb39a79-0f26-4bdf-882a-2af8b79a6bd5.md) · *ft*
+- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](61372e73-1969-40c6-95b2-fe3e163c565b.md) · *ft*
+- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](69e12a53-53bd-472b-8aa0-3fb2a615aecf.md) · *ft*
+- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](82f7abf9-626c-4a3c-86dc-36e0a91ad475.md) · *ft*
+- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](8e73e417-95e0-4fca-946d-bdab26880a3c.md) · *ft*
+- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](a0c1e4d3-356b-4019-aa77-1c3bd696d6ba.md) · *ft*
+- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](a2b58071-23a2-4241-b3cc-f2c237124073.md) · *ft*
 - [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](a37ca02c-9cc5-4850-b46e-ac4fcc6a8873.md) · *ft*
 - [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](ad1abbd1-1eb1-422c-8538-93a880ec874e.md) · *ft*
 - [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](b1086452-05b9-4c49-bad2-851fa80cc2f7.md) · *ft*
+- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](b11a002b-8a3c-4134-84e6-3e143671e653.md) · *ft*
 - [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](baddae55-fb93-4004-87b5-16a6bedb1251.md) · *ft*
 - [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](bb61623f-42ad-47e8-a643-a99b7c64dfcd.md) · *ft*
 - [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](c3dbe367-47c7-4844-85df-4a57bce5061e.md) · *ft*
+- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](d221241f-54c2-46e2-b868-ff2cb7ec2e9a.md) · *ft*
+- [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](d8883da0-c74b-4b47-925e-d1ea43d9524d.md) · *ft*
 - [News updates from October 4: Oil sinks more than 5%, Sunak axes northern leg of HS2](de2f298e-beed-4502-8b56-3142abd3f460.md) · *ft*
 - [China’s electric vehicles threaten to leave Europe in the dust](5f385b83-18d6-44da-891d-4c09c1360fff.md) · *ft*

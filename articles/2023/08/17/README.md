@@ -1,6 +1,6 @@
 # 2023-08-17
 
-118 articles · [August 2023](../README.md)
+122 articles · [August 2023](../README.md)
 
 - [Bibby Stockholm barge evacuated due to health risks](777173f1-2b64-462e-ba14-83c947e01dad.md) · *ft*
 - [Global investors dump Chinese securities as state support hopes fade](5b4e0042-49c0-463c-b679-e97de96de12d.md) · *markets* (equities)
@@ -26,6 +26,7 @@
 - [An afternoon on the Hollywood picket line](0538af2d-54db-41f8-8368-8eb7e67619ba.md) · *ft*
 - [New pain for China’s property sector](6221d223-577c-448d-aa5b-0a9eeb34d158.md) · *ft*
 - [Military briefing: Russia hunts Ukraine’s western missile stocks](e6406478-5b30-4178-b118-4790797d8446.md) · *technology*
+- [UK investors put £50bn into global equity at expense of regional funds](6b6f3600-a248-4ea6-b4f5-bb27980046ed.md) · *markets*
 - [Inside TPG’s failed pitch to break up EY](b02f793e-eef7-4489-b252-50a394379f79.md) · *markets*
 - [Sanctions, global terror and the drugs trade](43161a45-1fcf-48cb-a549-4f52e937e947.md) · *ft*
 - [Introducing: The Russian Banker](0f20c855-15ed-4660-91a6-e3df61bbc4a6.md) · *ft*
@@ -78,6 +79,7 @@
 - [The nuclear industry needs to show it can deliver](2b5e0a50-dcf7-4932-a293-6fa82cebc027.md) · *ft-view*
 - [Hawaiian Electric/wildfires: old business models are no longer viable](dce5c8b1-0429-4b80-a7aa-ba2c7e0418f2.md) · *lex*
 - [UK taxes: give us your views](d266dd69-c680-40e8-a96e-b1a875522dbd.md) · *ft*
+- [Google vs the DoJ is a test case for reining in Big Tech](00b654fd-a65b-4d1d-8244-3caad89fdeb6.md) · *technology*
 - [Jonathan Van-Tam takes role at vaccine maker Moderna](a3d3e076-7d83-4e6f-ab88-52b3b4043e7c.md) · *ft*
 - [What does the CDS market have in common with a toddler?](3c5fd59b-cfa6-47b6-b819-f77d6742b93f.md) · *alphaville* (markets)
 - [Disney’s Tragic Kingdom](0eba88f9-ca4f-4edc-82b1-c7a152966f4d.md) · *ft*
@@ -98,6 +100,7 @@
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](7360e791-6f4c-448f-8b05-ccd4a88f299e.md) · *ft*
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](7431e164-33fa-49e4-a551-920a160d5ebd.md) · *ft*
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](78b1fdc2-4ac0-44cd-bae5-b9198c419c51.md) · *ft*
+- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](7be42e44-b1c3-4d95-be82-d8fc3f31a226.md) · *ft*
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](885e8975-3088-477f-97a6-b11e7acafcda.md) · *ft*
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](88edfd44-3c05-40a6-9f1c-4e91cdfa4ea8.md) · *ft*
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](89b5ec48-054f-42bd-a1df-9f83c21902b5.md) · *ft*
@@ -106,6 +109,7 @@
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](9ce7b9be-0a52-4c37-968c-ecfedf921774.md) · *ft*
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](a6196453-7d6d-4107-9ff7-fe2ff9d6026c.md) · *ft*
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](b8ed09a5-758e-4394-837b-1d7f9c859975.md) · *ft*
+- [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](ba1ead84-151c-4d18-b7dd-914975bdeb7f.md) · *ft*
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](c2beb2a1-093c-4c33-83df-8ff67be01733.md) · *ft*
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](c91c1cf5-7ca7-4a04-ba39-1d3a50b91875.md) · *ft*
 - [Live news updates from August 18: Big Tech shares fall, SoftBank buys full control of Arm](d2468584-f12a-470b-9ad7-f0f4f54b2eec.md) · *ft*

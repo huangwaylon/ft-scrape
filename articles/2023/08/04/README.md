@@ -1,9 +1,10 @@
 # 2023-08-04
 
-107 articles · [August 2023](../README.md)
+110 articles · [August 2023](../README.md)
 
 - [China crams for World Bank business survey](741542f0-080c-454d-a8a9-9af594acde28.md) · *ft*
 - [Letter: Graphene holds key to better carbon capture](6f6e808d-fe51-4038-8963-cd0497ca7f57.md) · *ft*
+- [Letter: Japanese market will not tolerate yield curve control](0fecb390-c4e2-4f18-bb1d-8a5ad0a68b14.md) · *ft*
 - [Letter: Solar sites can support climate goals while protecting nature](18ca607c-2d8e-4f9e-b0a3-796c70a1ef56.md) · *ft*
 - [Russia requested munitions from North Korea, says US](0485f792-048b-441b-8d1e-6911cbc628f2.md) · *ft*
 - [Bank of England continues interest rate rise campaign](0ae5d05a-dcc6-4efc-b414-1200482e2779.md) · *ft*
@@ -55,6 +56,7 @@
 - [Hong Kong: cheaper homes show city is Central no more](aa1efccd-56f5-491f-afc1-28e5190aed04.md) · *lex*
 - [Big Plastic’s pivot to offsets](5a78ce66-6fa6-4e1b-8d41-031fd8785f82.md) · *gillian-tett*
 - [Two ITV shows ask the same question: what happened to Melissa Caddick?](d81f3711-e85f-41cc-ac88-d38ccc664b39.md) · *ft*
+- [WPP’s ad spend warning is probably not worth worrying about](24432594-431c-41a0-aeeb-2ebd823145b8.md) · *alphaville*
 - [Writer Joyce Carol Oates: ‘So much of life is accidental’](f8854bba-6c82-405f-8d7f-8d22dd9c20f9.md) · *ft*
 - [Housebuilders: rate rises hit profits like a ton of bricks](57da3d83-7b12-4587-a6f0-efad8b41ce00.md) · *ft*
 - [In praise of the boring chief executive](03519587-fddb-43f7-855a-122c34435f5b.md) · *technology*
@@ -63,6 +65,7 @@
 - [Stakes are high as Ukraine’s offensive starts to secure a military advantage](8e831ab5-c99f-4b59-9b9b-125697f86cf4.md) · *technology*
 - [Apple: follow the R&D money to where devices giant is headed](d1684049-b90c-4c8a-a222-5ff40a0bea20.md) · *lex* (technology)
 - [UK housebuilding activity falls sharply in July](3cda12bf-2123-43fb-8860-31516d355a4c.md) · *ft*
+- [Best of FT Money 2023: Cash buyers hold trump cards in prime UK property market](3a7533fb-977d-4a67-b355-df56dfc23071.md) · *ft*
 - [Icahn Enterprises halves dividend after short seller attack](10ea4a4b-a635-4351-9ee3-ff2bc6acb515.md) · *ft*
 - [Should Biden pardon Trump?](bf164b1e-3d75-4b92-a010-b49924c7464d.md) · *ft*
 - [How to manage the green backlash](043c65bc-3462-4991-a72e-21337fa4dbec.md) · *ft-view*

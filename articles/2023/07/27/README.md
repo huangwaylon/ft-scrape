@@ -1,6 +1,6 @@
 # 2023-07-27
 
-151 articles · [July 2023](../README.md)
+157 articles · [July 2023](../README.md)
 
 - [HP to move production of millions of computers to Thailand and Mexico](1a68ef89-92f2-4e35-856a-122d4e461571.md) · *technology*
 - [UK lobbying watchdog criticises government for rejecting reforms](44ed5a4f-e845-48dc-9498-7cf2fa3f5048.md) · *ft*
@@ -16,9 +16,11 @@
 - [Will Mongolia’s crackdown on graft unlock its mineral riches?](5e3a1ae5-e490-404b-8339-3aede148cbc7.md) · *ft*
 - [The Visionaries — the women who fought totalitarianism with their minds](01b986ec-f8b5-4ff3-bec0-113285457bb6.md) · *ft*
 - [Centerview bankers face off in court over ‘oral partnership agreement’](243f1cfe-25bc-4b11-a11e-928104ef6ec9.md) · *ft*
+- [Siemens Energy turbine travails deal latest setback to wind sector](d0b80085-280a-4ad9-94e4-f73282f1f7d7.md) · *ft*
 - [Why it is better to be moderate than centrist](ab7efc0a-06df-40e9-8681-8f2e9443e5c0.md) · *ft*
 - [Diss from a Rose sealed NatWest CEO’s fate](421dca8b-c024-4a05-ba32-42164f153400.md) · *ft*
 - [Brazil to launch ‘most ambitious’ green transition package](373079cb-63fe-45ad-a0cd-40ee8c4ca948.md) · *ft*
+- [Freelancers face big rise in penalties for late tax instalments](d7091a3c-f892-4c02-adca-d7775d57cd90.md) · *ft*
 - [Sudan power struggle risks turning into civil war](51e38b9e-cd87-430e-b569-6fc6f4350ce8.md) · *ft*
 - [‘Last hike of the cycle’: economists predict Federal Reserve is done with interest rate rises](ab27ead5-96b4-4bfa-90e8-8135600c541b.md) · *ft*
 - [Reduce the cost of the energy transition to ease climate fatigue](f033bf0b-5fea-45c1-9077-b407b7887d4a.md) · *ft*
@@ -28,6 +30,7 @@
 - [Italy’s relationship with China leads agenda in Meloni-Biden talks](f7070fc7-8c89-4773-9ca4-19be6bd34b92.md) · *ft*
 - [BNP Paribas faces US fine over messaging violations](02561627-e015-4397-8270-dd1f88d83927.md) · *ft*
 - [FTAV’s further reading](9d558112-d327-411f-8ae9-35d00278627f.md) · *alphaville*
+- [Is that it, Jay?](e9b949f6-60a0-438a-9178-2a37939294f6.md) · *unhedged* (markets)
 - [Military briefing: Ukraine switches to artillery power for eastern push](e26ea4c9-90ed-48e5-a599-b2f306682e18.md) · *technology*
 - [Shell and Total profits shrink as oil and gas prices fall](452a55c6-1f4e-48f2-8e8a-142ebe0e70dd.md) · *markets*
 - [British Gas first-half profits jump almost 10-fold](07175b12-b376-4019-8107-a219428847dc.md) · *ft*
@@ -70,6 +73,7 @@
 - [Europe should not be too relaxed this summer as big challenges await](5d4d3bbe-e319-47e2-8e79-736231e95eb7.md) · *ft*
 - [Regulators announce ‘Basel III endgame’ rules for large US banks](d4d15a2a-1568-47db-bd29-937a478dc768.md) · *markets*
 - [Three of the UK’s largest lenders cut mortgage rates](10ecb1d4-bac0-4e28-b8b9-1cbd6c09a87e.md) · *ft*
+- [Mining companies warn of weak commodity price outlook](c4637b80-bb80-4143-b205-8dfed01ced01.md) · *markets*
 - [Hot property: five homes for sale in Hampshire’s New Forest](1487a3cb-e47b-45e8-8ddf-9b33ff0dd8c3.md) · *ft*
 - [FirstFT quiz: the week in news](2d2e7835-ef3d-4fa6-bff7-92644134b3f4.md) · *ft*
 - [Private debt capital: sharp-elbowed players are happy to clip coupons](2313db86-653a-44ce-b16f-c0172254c463.md) · *markets* (lex)
@@ -145,6 +149,8 @@
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](ed78ced4-98f2-4953-80db-e73624d93274.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](efb14d0e-ede0-49d9-9249-f140fcf23e71.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](f0314557-cf41-4042-b95b-c33e4c9b4404.md) · *ft*
+- [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](f22d19aa-31ed-4211-b5f1-07906053ae79.md) · *ft*
+- [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](f697f69b-e3c3-4e9f-ad5c-21bbf43d593f.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](fe12588d-bb27-4d22-b43a-68d2112cd573.md) · *ft*
 - [Letter: Technology can play key role in motivating workers](390155c4-4864-49d8-b676-6b330d3d97c3.md) · *ft*
 - [Letter: Diversity initiatives will unlock start-ups’ potential](8d5c89c8-dcb0-4bb3-8f9c-61e42117256a.md) · *ft*

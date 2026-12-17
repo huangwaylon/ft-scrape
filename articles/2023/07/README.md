@@ -1,16 +1,16 @@
 # July 2023
 
-3777 articles · [2023](../README.md) · [manifest.jsonl](manifest.jsonl)
+3793 articles · [2023](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
 | [2023-07-31](31/) | 156 |
 | [2023-07-30](30/) | 80 |
-| [2023-07-29](29/) | 29 |
-| [2023-07-28](28/) | 118 |
-| [2023-07-27](27/) | 151 |
-| [2023-07-26](26/) | 169 |
-| [2023-07-25](25/) | 167 |
+| [2023-07-29](29/) | 31 |
+| [2023-07-28](28/) | 121 |
+| [2023-07-27](27/) | 157 |
+| [2023-07-26](26/) | 173 |
+| [2023-07-25](25/) | 168 |
 | [2023-07-24](24/) | 154 |
 | [2023-07-23](23/) | 79 |
 | [2023-07-22](22/) | 35 |
@@ -36,6 +36,6 @@
 | [2023-07-02](02/) | 71 |
 | [2023-07-01](01/) | 34 |
 
-**By section** (an article can be in several): (none) 2916 · markets 454 · technology 264 · lex 109 · alphaville 91 · equities 90 · martin-wolf 27 · ft-view 26 · gillian-tett 21 · unhedged 17
+**By section** (an article can be in several): (none) 2927 · markets 458 · technology 264 · lex 111 · alphaville 91 · equities 90 · martin-wolf 27 · ft-view 26 · gillian-tett 21 · unhedged 18
 
-**By source**: sweep 3777
+**By source**: sweep 3793

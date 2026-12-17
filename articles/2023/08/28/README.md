@@ -1,9 +1,10 @@
 # 2023-08-28
 
-117 articles · [August 2023](../README.md)
+127 articles · [August 2023](../README.md)
 
 - [Letter: Ah, the halcyon days when a coffee cost just 28 kopeck](0519c6ee-e7b0-4d46-9ba1-032da77f050a.md) · *ft*
 - [Letter: Let’s give government a taste of its own medicine](283788ab-2521-435c-9f39-3daba4e57b59.md) · *ft*
+- [Letter: Should your food critic not go out for lunch more?](ee9f717f-e716-4b86-b517-57c9ca6875be.md) · *ft*
 - [Letter: Transparency in trading markets is a ‘must have’](1573dccd-224b-4a6f-acb9-e482b01dd4a4.md) · *ft*
 - [Chinese companies’ earnings to lay bare impact of economic slowdown](26821ae4-debc-4088-8117-7d8ec25e0943.md) · *equities*
 - [FT business books — what to read this month](9bd3a39f-78ed-46ac-8828-a41e7c04ca57.md) · *ft*
@@ -12,9 +13,11 @@
 - [Chinese stock rally fades after Beijing cuts trading levy](29166593-aece-423d-a62b-584079d7d21b.md) · *markets* (equities)
 - [In search of a new economic playbook](0292d420-b7e7-46cb-a0aa-6f431767f914.md) · *ft*
 - [India’s digital finance moonshot](6c42055f-5d7c-4af2-bc5c-c6e559f26986.md) · *markets*
+- [Outlaws: The Good Thief brings levity to the true-crime podcast — review](9c9c4228-c5c9-48bc-93e4-784a490f70f3.md) · *ft*
 - [Shipowners and traders clash over cost of climate regulations](9af3609a-e6ac-46b9-b2c4-cc97971a1441.md) · *ft*
 - [US oil pipeline boss ties future to natural gas in pursuit of Oneok merger](72a9070c-7855-47b1-81d9-05c6dfab430c.md) · *markets*
 - [UK fighter jet alliance on course for 2035 despite Saudi overture](c2075958-9219-4b25-99f8-6735a80b4cef.md) · *ft*
+- [Vintner’s Daughter and the triumph of slow beauty](f0e220fb-db50-4545-904f-8c7d1e8cd6a8.md) · *ft*
 - [Starstruck season 3 review — Rose Matafeo’s megawatt charm illuminates heart-warming romcom](71035031-bf22-4342-8305-443eb6c78fef.md) · *ft*
 - [In search of a new economic playbook](30b7ad97-195c-421c-8a59-adeb351096ea.md) · *ft*
 - [The best new sci-fi: supervillains and AI phenomena take pride of place](5a0abe42-a40e-48e8-b3de-1c62ec372837.md) · *ft*
@@ -25,6 +28,7 @@
 - [Richard Buxton says UK equity market in a ‘very sorry state’](c53c526a-87e1-460a-a169-9792371d6c24.md) · *markets* (equities)
 - [Premier League vows stronger crackdown on illegal streaming](0672c232-b1ea-42c8-8100-e5c9f701dea2.md) · *technology*
 - [Exor’s €2.6bn Philips stake furthers Agnelli family healthcare push, says scion](5fcf30b2-499e-447c-857c-faf6382add9e.md) · *ft*
+- [Cultural entrepreneur Suhair Khan on why tech and the arts need to work together](55657e84-dcfb-4914-b146-6bbdfd96f68c.md) · *technology*
 - [Lost in translation: Germany’s challenges training Ukrainian soldiers](5bcb359e-f0ae-475d-9773-b89c0ebe0a1b.md) · *technology*
 - [‘God wants us away from our enemies’: bitter legacy of war splits Ethiopian church](e57c58c7-9ebb-4683-822b-4c35543ad11f.md) · *ft*
 - [Can anyone challenge China’s EV battery dominance?](1f95d204-ea6a-4cf3-b66a-952362e8092a.md) · *ft*
@@ -38,6 +42,7 @@
 - [The private capital overhaul arrives](fc2ec899-3a98-4b46-b239-b29f70f1330d.md) · *unhedged* (markets)
 - [Raimondo maintains red lines on national security in Beijing visit](86a43671-211e-4599-99b2-40507aef4e68.md) · *ft*
 - [Corporate governance: shareholder votes stop directors from going over-board](f05263de-08e1-4003-b1e1-0c1ce686a718.md) · *lex*
+- [Foxconn founder Terry Gou launches bid for Taiwan presidency](0409487f-09e4-4d69-b514-ffd0dce42a9d.md) · *ft*
 - [Evergrande shares fall nearly 90% as creditor talks postponed](cff3f131-52af-4eaf-bacf-4ac49b5512ed.md) · *ft*
 - [John Kerry urges oil and gas chiefs to bring climate change plans to UN summit](42e67fee-5102-46cd-b11a-e343c40862e2.md) · *markets*
 - [Chinese ride-hailing group Didi to sell smart vehicle unit to Xpeng](95c21dd5-f652-4b72-88ab-986b61c9515f.md) · *ft*
@@ -60,10 +65,12 @@
 - [Didi/Xpeng: EV deal will help both companies speed up profit goals](f04f35f5-fea7-4b6e-97c9-504f9f04b3d6.md) · *lex* (technology)
 - [The Strokes stick to their insistently louche sound at All Points East, London](2533e596-9a3c-476a-ae3c-eaaa24267fe0.md) · *ft*
 - [Rattle leaves London wanting more with radiant farewell at BBC Proms](ff81d2cc-fb77-4cc5-8b23-2e5a8acd29e8.md) · *ft*
+- [Mother of Spanish football chief on hunger strike over World Cup kiss](51d5a6ee-f4b1-47f6-a567-aa7e85a9f791.md) · *ft*
 - [Libya government in crisis after Israel says the countries held ‘historic’ talks](87c18a10-0216-4d4c-bd56-8d7923c7a01e.md) · *ft*
 - [UK air traffic control fault fixed but hundreds of flights still affected](5889174d-8693-4fb2-9945-5bb09c82ff89.md) · *technology*
 - [Blended finance can help Britain catch up on climate](5fb9bef9-a9e6-46c7-82cf-daf6e330de61.md) · *ft*
 - [A modest proposal to change presidential debates](253a8914-f1af-4ea7-89df-1c0fd1483bbe.md) · *ft*
+- [And the winner is . . .](9b4996e1-adf9-4476-ab11-39ce6bbc9f19.md) · *alphaville*
 - [Mukesh Ambani’s three children appointed to Reliance board](f7707ad6-7782-4a57-b36e-e9d015dd438d.md) · *ft*
 - [German chancellor Olaf Scholz calls for probe into Bavarian antisemitism scandal](fda8a924-2479-48cd-bc0f-bc364addf76c.md) · *ft*
 - [BYD’s first-half profits surge despite price war in Chinese car market](7f6c8592-ff91-4e2a-8cfe-dcbfd7084d21.md) · *ft*
@@ -73,6 +80,7 @@
 - [Danaher/Abcam: UK biotech went in search of US investors and found a US buyer](b829f4ea-3fad-4882-a8ac-81952c40f746.md) · *lex*
 - [Instacart: IPO may not deliver the goods](7c99fbae-c145-4069-ad02-c8e200257d24.md) · *markets* (lex)
 - [PureHealth buys UK hospital operator Circle in $1.2bn deal](c1f80e47-2cf6-4601-ad17-f9001ad4ad94.md) · *ft*
+- [Standard Chartered exits aviation leasing and financing sector](05d475e3-35db-46df-bf2f-e8507fab6439.md) · *ft*
 - [Vanguard’s backing for green and social proposals falls to 2%](4313afe4-1fee-447d-b05b-0c8c38cfbff1.md) · *markets*
 - [UK to scrap rules protecting waterways to boost housebuilding](4569fa08-670a-4807-b5e2-9a5aeb007cb0.md) · *ft*
 - [Brazil’s Natura considers Body Shop sale](3594b1f5-dcae-4f32-9d40-b8f38044f17d.md) · *ft*
@@ -83,6 +91,7 @@
 - [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](23845107-882a-4e4f-8484-02eb215c374a.md) · *ft*
 - [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](246d7e51-ae5b-4b8b-8122-5202d922d343.md) · *ft*
 - [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](24bcabd9-fa83-4252-9e4d-50bf7640ccdc.md) · *ft*
+- [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](2efe1a72-4d2e-4fc0-8cd8-17ed86806f4d.md) · *ft*
 - [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](37a743f4-09c1-420d-87e5-e136581a65c1.md) · *ft*
 - [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](46db1dd6-ff4a-46d7-a405-826cd38a9f2d.md) · *ft*
 - [News updates from August 29: 3M settles earplug lawsuit, Bitcoin soars on Grayscale ETF court ruling](51264122-1f83-4ce4-8a1b-954d6279133f.md) · *ft*
@@ -117,5 +126,6 @@
 - [Nvidia’s critical weak point: Taiwan](bec85749-9354-4470-ac88-9323541c7bce.md) · *technology*
 - [Letter: UK’s lack of grid capacity requires wartime response](5f08d57c-afd6-411c-b350-d24a60865963.md) · *ft*
 - [Letter: Why empty reservoirs are what water groups need](00b479d1-8eb1-4d14-9f64-a3c62bc05e08.md) · *ft*
+- [Letter: Where universities have a role in fighting disinformation](31fd0b46-2009-4224-9ced-9ab7935055ed.md) · *ft*
 - [UK shop price inflation falls to lowest level in almost a year, data shows](c723028c-80c3-46f9-83f5-97db524a0266.md) · *ft*
 - [Spain’s regional football bosses call for Luis Rubiales to quit over World Cup kiss](5a14cfaa-7df5-4838-a983-20f4514dc015.md) · *ft*

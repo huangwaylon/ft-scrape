@@ -1,6 +1,6 @@
 # 2023-07-28
 
-118 articles · [July 2023](../README.md)
+121 articles · [July 2023](../README.md)
 
 - [Saudi Arabia makes mining bet with stake in Vale’s base metals division](54a60c6c-869e-454e-a6e2-7b6da11e6b20.md) · *ft*
 - [Japan ‘gravely concerned’ by China and Russia’s military co-operation](26988e7a-7c51-4c01-b200-62ade4775a0a.md) · *ft*
@@ -10,6 +10,7 @@
 - [Letter: UK’s leading role in aviation emissions policy hit by Brexit](d22f2fa3-6067-4abd-8393-b121fe093078.md) · *ft*
 - [MPs call for subsidy of UK’s green aviation fuel producers](59267506-6599-4878-ae41-2705f9adf713.md) · *ft*
 - [Stricter rules for US banks](89b662e1-8867-4495-8570-67587e34f607.md) · *markets* (technology)
+- [Sphinx Virtuosi: Songs for Our Times album review — joyous and uplifting](f7716ed2-9a43-473a-a2e3-8ad7384ed334.md) · *ft*
 - [How to Give It — with Tina Fey, Tracey Emin and a Tuscan adventure](0cc95a84-e5ea-46f4-a515-5c8e2914fd5e.md) · *ft*
 - [Mannerheim, Marshal of Finland — nation-builder and Nazi partner](791aee7f-8d4f-4e9b-981a-54fbd7342479.md) · *ft*
 - [Everyone loses if net zero becomes the new partisan divide](98959cce-4ed8-424b-838f-c868d7c89314.md) · *ft*
@@ -62,6 +63,7 @@
 - [Make yourself at home: the interiors of the diaspora](a894e692-47b2-44c9-b2b5-491684f623c4.md) · *ft*
 - [ExxonMobil profits slide as oil prices return to ‘normal’](87cd5b7d-07ff-4cdd-af33-350ae5bfb188.md) · *markets*
 - [Booking offers concessions to EU in bid to clinch €1.6bn Etraveli deal](8f26c1ab-e61d-4ea6-9a4f-8232cbb71629.md) · *technology*
+- [Turkey: risk takers dip their toes into the equity market](fe3e37d9-501c-4a68-aecb-61651b9cd278.md) · *markets* (lex)
 - [The lawyer who spoke out of turn](bde85517-9d92-477e-8d1c-5e022b716b9d.md) · *markets*
 - [How Taylor Swift rules the live music economy](8dea5021-f2db-4afd-9a9f-5423368cafba.md) · *ft*
 - [National Express owner plans to launch Eurostar rival](aafcf10b-a4b1-42a4-95b7-df2e76775d76.md) · *ft*
@@ -79,6 +81,7 @@
 - [Top Goldman Sachs executive to leave in blow to asset management ambitions](0b46d513-82c1-4165-ba5e-c07dce1951b7.md) · *ft*
 - [The ticking clock for America’s legacy admissions](14dfa56e-0946-4517-ad96-1907f6bcfd48.md) · *martin-wolf* (gillian-tett)
 - [Ben Bernanke to lead Bank of England review into forecasting](ccdfef02-015b-4080-8b5a-3b92ae5dd17d.md) · *ft*
+- [Are bad vibes holding back the British economy?](feade084-ff51-40c3-93f8-c698d1a5791b.md) · *ft*
 - [UK pledges £600mn to boost social care services ahead of winter](01ba0579-2a00-4bc4-a2da-fc526e547343.md) · *ft*
 - [Niger coup leader declares himself country’s new president](f3cfd0d7-84fc-4773-b681-67bdac7d997f.md) · *ft*
 - [Falling mortgage rates usher borrowers towards shorter-term deals](4ef23eb8-faee-45d3-8ad9-4b8b26dcbe10.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-07-29
 
-29 articles · [July 2023](../README.md)
+31 articles · [July 2023](../README.md)
 
 - [Chinese feminists flock to see ‘Barbie’](f3eaa24f-cd66-476f-815f-6d0536b34d62.md) · *ft*
 - [‘Preoccupied by survival’: funding crisis threatens future of Edinburgh Festival](d4374ed7-0e57-4f77-b3ee-f6912cc11e20.md) · *ft*
@@ -18,9 +18,11 @@
 - [Food, the Edinburgh show cooking up thought-provoking comedy](84c6ebd6-958a-49eb-8492-2bf1db655d4e.md) · *ft*
 - [A summer garden special](d6deeb8f-5823-4803-8ee9-80ae42c686e7.md) · *ft*
 - [Peak social media: The power of influencers](7f467a0a-bd19-4a36-b50d-b356ba68237a.md) · *ft*
+- [Climate change: the chilling reality of baking cities](01dc0460-73ac-4201-b442-fff00ce19950.md) · *lex*
 - [House museums #27: La Maison Jean Cocteau, Milly-la-Forêt](e7685b42-10f1-44d2-96e6-54657921354c.md) · *ft*
 - [How Joe Lewis transformed Tottenham Hotspur](7a383e5f-3544-4faf-9795-e4cc9e72df29.md) · *ft*
 - [Heavy credit-card users are key in the Fed’s inflation battle](bd4cf409-d4c2-4455-933c-e9d1c50ee5b6.md) · *ft*
+- [US and Australia insist political tussle will not damage submarine deal](12e72a7b-5feb-4a32-b0f6-54c7137d41c6.md) · *ft*
 - [A victory for common sense in Spain](29e42d8b-be6a-4790-8fc5-ee1a69e07719.md) · *ft*
 - [Hizbollah’s new tactics spook Israel on Blue Line border with Lebanon](49caf073-ce92-4240-b11e-b8d5d22d0a70.md) · *ft*
 - [Why Rajiv Jain is betting on an Indian yoga televangelist](3cc4827b-3c05-4205-b073-0d91e1cb7b38.md) · *ft*

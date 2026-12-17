@@ -1,6 +1,6 @@
 # 2023-08-21
 
-115 articles · [August 2023](../README.md)
+118 articles · [August 2023](../README.md)
 
 - [Letter: Why Europe’s democratic deficit myth lives on in UK](285195bb-08bf-4878-9b41-16132b225dc1.md) · *ft*
 - [Investor Boaz Weinstein leading rival bid for hedge fund Sculptor](4b5f24b4-8485-4022-bb61-65d3589780b6.md) · *ft*
@@ -32,6 +32,7 @@
 - [China growth hopes fade after modest rate cut](6d2927c0-bf6f-4b56-87ba-9d8a26fff921.md) · *ft*
 - [Saudi forces accused of killing hundreds of Ethiopian migrants](c7cddce9-8a6c-47a3-a012-f86a632b393a.md) · *ft*
 - [Anti-corruption candidate wins Guatemala presidency in landslide](272df916-7eeb-413e-a67b-762365d14b91.md) · *ft*
+- [Rafael Correa protégé and centrist to contest Ecuador election run-off](f1c569d3-44d6-4ad7-8f7a-80b69aa74c6b.md) · *ft*
 - [Cargill boss calls for ship owners to invest in wind power](e1bce5dd-2060-4bb2-acbe-f856e3c66e1a.md) · *ft*
 - [Ignore the angry bleating of aggrieved creditors](43166af6-9e43-4129-b47b-10cd36460054.md) · *alphaville*
 - [FTAV’s further reading](3d204be1-0985-494f-998a-c8503132d4cc.md) · *alphaville*
@@ -70,6 +71,7 @@
 - [Field Day festival review — electronic music stars shine despite corporate creep](57a618d5-d8d7-432d-a075-26a44e39d634.md) · *ft*
 - [Bloomberg overhauls management team with Mark Carney to lead new board](4e298ff7-8d34-4498-8908-dc945e2bc93e.md) · *ft*
 - [Bloomberg LP has a new CEO](a91ba752-bdea-41ff-8199-1c49539e346f.md) · *alphaville*
+- [The Green Climate Fund needs urgent replenishment](f6b64af3-c057-4242-b06e-74e857dcef9c.md) · *ft*
 - [The great opportunity of women’s football](b2bbb64c-bb9f-4ec3-8b60-a76464bd0b8b.md) · *ft-view*
 - [Citi: Fraser the Razor needs sharper edge in her battle with The Blob](da36296d-3c0c-4911-bd1a-f90fc3a89ab4.md) · *lex*
 - [China’s growth response falls short](b435c5a2-ac26-4065-b979-6e18a4014d1d.md) · *ft*
@@ -82,6 +84,7 @@
 - [Rishi Sunak’s policies will add to UK asylum backlog, think-tank warns](c1a8f665-d224-4635-9778-c95059100970.md) · *ft*
 - [FirstFT: UK chip designer Arm unveils US IPO plans](7c464758-4beb-400c-8b43-eb110db921be.md) · *ft*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](163c875e-10b6-44b6-be82-163d4221b5a7.md) · *ft*
+- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](215a981c-bbd4-4b2d-9577-fc1809673d85.md) · *ft*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](256e68f3-9e40-4675-bc6b-d3a088472e72.md) · *ft*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](34b68db8-6ef4-41f2-a9cb-162974137a10.md) · *ft*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](48915f1f-0040-44b2-98bc-0fe49322b2d2.md) · *ft*

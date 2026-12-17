@@ -1,6 +1,6 @@
 # 2023-08-01
 
-140 articles · [August 2023](../README.md)
+141 articles · [August 2023](../README.md)
 
 - [The factories on the front line of China’s economic slowdown](e9f5cdd9-7fb2-4425-bd32-30739e5819cb.md) · *ft*
 - [Booming markets neutralise impact of Fed's interest rate rises](a0b09091-5551-48d3-afce-de2287775e56.md) · *ft*
@@ -113,6 +113,7 @@
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](7d198e87-5c00-458c-ab2c-f240ef54d78a.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](829b4458-e2a0-4cfd-a501-16295827814b.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](8316b668-2a94-4ebc-b0e3-3ac9aa0b5974.md) · *ft*
+- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](8600873e-4d4d-422a-84b1-30ecb2725821.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](87ed2763-a930-4866-8eec-987a3b8fbc99.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](8d0b4fa7-4635-41f6-8d37-bfc6260e0f65.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](8d6c2df4-9379-458e-8708-fcc19a92a255.md) · *ft*

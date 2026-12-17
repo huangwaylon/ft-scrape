@@ -1,6 +1,6 @@
 # 2023-09-22
 
-110 articles · [September 2023](../README.md)
+117 articles · [September 2023](../README.md)
 
 - [Letter: It’s not enough for Starmer to dia­gnose Brexit prob­lem](1a3f5125-e066-44c2-9844-c0695ed18010.md) · *ft*
 - [Letter: Why plebis­cites in Don­bas and Crimea won’t work](e5a05617-87c1-4823-bdd1-a5680d6a3ef0.md) · *ft*
@@ -25,10 +25,12 @@
 - [Legal practitioners’ full breadth of expertise](e00191db-6883-45ab-a7d1-734e604af372.md) · *ft*
 - [PowerPoint is widely reviled. How did it triumph?](728cb9a0-aa62-4cdd-a16a-cf3c7cb78b17.md) · *technology*
 - [Generative AI: a legal revolution is coming — eventually](0f36eb4e-b90f-4ffe-befc-daf01829c182.md) · *ft*
+- [Standout examples of in-house lawyers’ work](5a3e4e8e-27ed-46e9-b9c3-acc4409007a3.md) · *ft*
 - [Asynchrone: Plastic Bamboo album review — jazzy reworkings of Ryuichi Sakamoto’s music](aa405d7f-ddc8-493f-a362-42e046a8ee44.md) · *ft*
 - [Will oil price rally mean even higher air fares?](5d272c2a-da0e-41d6-a395-165aed7a154f.md) · *markets*
 - [Rupert Murdoch steps down](dd55d0dd-c499-489b-a56a-c25673837d96.md) · *ft*
 - [Lawyers face conflicting strategies for adopting AI](8dfad6b4-11e4-4724-bc6f-0a49e4b91ae9.md) · *technology*
+- [How Xi Jinping is taking control of China’s stock market](f9c864c1-6cd4-405e-aa4b-d0b5e2ec6535.md) · *markets* (equities)
 - [Practice of law: best examples in legal work](e3806267-281d-47b0-9b6f-dbd20a1437c1.md) · *ft*
 - [Europe Innovative Lawyers Awards 2023: the winners](ef960d49-f08b-404c-8682-95a86d060094.md) · *ft*
 - [Still Up, Apple TV+ review — insomniac sitcom unlikely to keep viewers awake](3520a0fc-3706-4015-98c3-4f4b7c24d220.md) · *ft*
@@ -47,6 +49,7 @@
 - [Yen tumbles after Bank of Japan maintains ultra-low interest rates](def7e6ce-5808-435e-b826-e67237a1b8cd.md) · *markets*
 - [Fact-checking some dull bits of Elon Musk’s biography](096d1fca-3ee4-4750-8069-9bded7540fab.md) · *alphaville* (technology)
 - [Bad correlation is back](afc90e17-253d-49a7-bc39-dc5fbe31e648.md) · *unhedged* (markets)
+- [British retail sales rebound as shoppers return to high streets](fb8e363b-b68e-4205-ae5d-296e7e037961.md) · *ft*
 - [EU trade commissioner to seek relief from export barriers during China visit](20e60f3a-53eb-46aa-bd92-f1dff61ebd7b.md) · *ft*
 - [US stocks steady after worries over Fed interest rates spur sell-off](49494066-2bf8-460a-bad2-7ddee673bd90.md) · *markets* (equities)
 - [How fashion got stuck in the Waugh zone](a5400bc8-8d8e-4c88-80e9-fcac83063dc5.md) · *ft*
@@ -75,13 +78,16 @@
 - [‘Sustainable’ debt pioneer ditches controversial ‘blue bond’ label](68bcb820-c4af-42b7-84b7-ca2682af60ad.md) · *markets*
 - [Amazon to join peers with ads on streaming services](d9ade42c-939d-4e9c-a55a-60c0fac7dc04.md) · *technology*
 - [US and China to launch economy and finance working groups to stabilise ties](e2ae5f3f-ac6b-4427-be87-8b815dd180ed.md) · *ft*
+- [Smartphones/China: homegrown rivals eye Apple’s market share](faf1e353-74be-4eb6-b4fc-43fa09f2a497.md) · *lex* (technology)
 - [HMRC boosts scrutiny of overseas accounts](69b297ae-7e64-4a6a-ac32-25afd699f158.md) · *ft*
 - [The slow, lingering death of the UN?](85fc76b2-ceb9-4417-90bb-95f3a61055eb.md) · *gillian-tett*
 - [Adevinta/Permira: low valuations in European classifieds catch private equity’s eye](8a4d8234-6173-46de-85fd-4d729ceb7e83.md) · *markets* (lex)
 - [US senator Robert Menendez indicted on federal bribery charges](0788201c-ec72-4ba2-810c-e77c34315295.md) · *ft*
 - [Is Rishi Sunak’s net zero U-turn a vote-winner?](f1f509f7-99a3-42d7-98a4-418f14c99b39.md) · *ft*
 - [The Lex Newsletter: IPOs pop and drop](f29db698-1c69-4a03-b27f-f6c8d0a0bddd.md) · *lex*
+- [Microsoft/Activision: messy process yields a better outcome for consumers](00542059-09fc-4c83-8592-143e58592f40.md) · *lex* (technology)
 - [BuT wHO wILL bUy aLL ThE treASUrieS?!](8001a166-b02e-4d33-88a8-54a0553edf02.md) · *alphaville* (markets)
+- [Council of Europe urges UK to repeal parts of Troubles legacy law](f6cf77d0-b77a-46ca-afdd-9acc3aafaf2e.md) · *ft*
 - [A Flemish festival of flowers](9a4da0a0-c987-4b50-8d80-eeedf307c200.md) · *ft*
 - [The rise of the listening bar](7986510a-6300-419f-a090-bc0aa0459797.md) · *ft*
 - [Prada keeps up with the times and ahead of rivals at Milan Fashion Week](d5fca984-6c6b-4fee-84a2-d394e9c40b5f.md) · *ft*
@@ -90,6 +96,7 @@
 - [Russian state TV promotes new Tucker Carlson show](5e204059-9455-4b77-a5f7-b5d7fd81e48f.md) · *ft*
 - [Starmer needs to untangle Labour’s intentions on Europe](8235babe-a620-4541-b33a-9b124ca2d9c3.md) · *ft*
 - [Central banks come close to calling time on tightening](5e06fc03-1ad8-43a2-bab4-3db2c0cdc847.md) · *ft*
+- [US dollar hits six-month high as markets accept new interest rate regime](fa4b83f9-9c41-49c7-b718-2de55802686d.md) · *markets*
 - [‘Armed groups, coca crops and death’: how prices crashed for cocaine’s raw material](42a86685-2790-4242-8ef7-c501c6871134.md) · *ft*
 - [The west’s Modi problem](aa431779-15d8-45d2-9b90-dfd326895339.md) · *ft*
 - [Is Rishi Sunak’s net zero U-turn a vote-winner?](2bfb9443-4527-473a-9109-15a4a0bd46ac.md) · *ft*

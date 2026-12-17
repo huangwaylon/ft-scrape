@@ -1,0 +1,26 @@
+# 2023-10-07
+
+22 articles · [October 2023](../README.md)
+
+- [John Lewis seeks to woo Middle England after Sharon White quits](5c8eaecc-6ebe-47da-a264-d88d3e7706a3.md) · *ft*
+- [Rachel Reeves to pledge new lock on Labour green fund investment](a61262c6-a342-4a1c-96cd-414e447f6924.md) · *ft*
+- [Solar/perovskites: British start-up powers up](5b71b04d-90ae-4dc2-ad68-00a57632434d.md) · *lex*
+- [America needs to support its small banks](afd71d4d-1931-4b07-a5e1-b0fca0e11dc8.md) · *markets*
+- [Global warming is a problem for South African wine. Cape Agulhas may be the answer](b3e3407e-75c0-40d5-920c-973086f0cc76.md) · *ft*
+- [‘T-bill and chill’ strategy challenges stock investors](79076db7-b4f6-4b2e-9988-d84157e283a4.md) · *markets* (equities, technology)
+- [Furniture restorer Jay Blades: ‘My mentor is me’](cde83161-a76a-4d37-b450-c98954db8e4a.md) · *ft*
+- [Bedbug horror: coming to a cinema near you](7e6c8466-42ca-4da7-8918-759ee94676fc.md) · *ft*
+- [Artist Kerry James Marshall: ‘Pictures don’t do anything. People do things’](4206d89e-6213-4471-80e9-5fb0dd724834.md) · *ft*
+- [Overheard in the newsroom: trouble on the right](fc065337-fe94-4e55-9600-861068dab7cb.md) · *ft*
+- [Netanyahu says Israel is at war after hundreds die in Hamas attacks](312a0db6-c7bb-46bc-9ac5-fd09ebb3fd29.md) · *ft*
+- [Path clear for Saudi World Cup](11c5b6b4-6c62-420a-b558-b36a7628149e.md) · *ft*
+- [Mixed messages behind the headlines of a blowout US jobs report](be2d0743-7621-4c0b-9417-f3883f9a5634.md) · *markets* (equities)
+- [New energy drinks – without all the nasties](d6f1d56d-ca86-43df-b14c-de076c76cc91.md) · *ft*
+- [HTSI editor’s letter: horses for courses](b1b373b9-3ac8-4945-8e47-fafcec9faca0.md) · *ft*
+- [Investors’ use of Fed overnight facility halves from peak](224d09a5-26c2-4b39-b11f-4a8b6c53048f.md) · *markets*
+- [How much is The Telegraph worth?](0da98427-b455-40b3-a989-0d42c0631397.md) · *ft*
+- [US law firms ask staff to spend more time in the office](beece3e8-a2a5-4719-af00-5b5399abff2f.md) · *ft*
+- [Metro Bank board to meet bondholders over refinancing package](a2e459d2-3b63-49b4-b835-be7f6d492253.md) · *markets*
+- [Audacious Hamas attack is a pivotal moment for Israel](6d57fdd4-935c-45d3-aa7c-1492f6fb65f7.md) · *ft*
+- [Timeline: The Arab Israeli conflict](87d922b1-08ab-4f81-9768-cc7878a17ac4.md) · *ft*
+- [Six suspects in murder of Ecuador presidential candidate killed in prison](f37c7de1-2014-469d-9f9a-8cab861a12a5.md) · *ft*

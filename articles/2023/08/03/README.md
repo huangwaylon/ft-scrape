@@ -1,6 +1,6 @@
 # 2023-08-03
 
-146 articles · [August 2023](../README.md)
+149 articles · [August 2023](../README.md)
 
 - [Donald Trump indicted for attempting to overthrow 2020 election](a9bd0aec-df39-4a0f-b1ce-e28e3c661c86.md) · *ft*
 - [Indian opposition corners Narendra Modi on Manipur violence as fears of wider unrest grow](64018b44-677a-4e7b-a5c3-3eee6af483ec.md) · *ft*
@@ -115,11 +115,14 @@
 - [Pay UK households to accept new power lines, report urges](8eee1ecd-59ef-474a-8d7f-909da735063a.md) · *ft*
 - [New diagnostic centres to boost NHS testing capacity in England](1f050548-feed-41dd-8775-0ad902a4bf96.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](016d8637-a4ae-4d34-9d95-d83cdfc9c6ef.md) · *ft*
+- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](06c17f15-214a-4f96-96d2-576398003e28.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](09945a6a-7b1b-47e8-8b15-a052e7736cf4.md) · *ft*
+- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](0c9c52a0-ccff-4829-b911-8ce3721b4ff5.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](1d38bd38-cf57-468d-aa5a-6539abf9bfa8.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](21213728-ae01-45c4-8d8f-77468f9fe83b.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](21a3e4b4-8800-47bd-9369-f55dd5d6938a.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](27651810-1d78-45b8-a271-4b5296f8242e.md) · *ft*
+- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](2b073e10-ba08-4267-9c2f-b398789ac117.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](311d131d-27e1-4a38-90d5-a6a217fbeb8f.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](337a22a3-55fe-422c-86bb-0ad6cc353dca.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](3ba9e036-65d4-4e5b-9580-40252d8e310a.md) · *ft*

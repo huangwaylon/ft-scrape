@@ -1,10 +1,11 @@
 # 2023-08-10
 
-142 articles · [August 2023](../README.md)
+146 articles · [August 2023](../README.md)
 
 - [Global law firm Dentons’ retreat exposes China risks](9d120769-02ac-47d5-bb56-92c643fbed4b.md) · *ft*
 - [Singapore’s scandalous summer stokes unease over succession planning](f203596b-6d03-4f1f-a18b-b8570148c07d.md) · *ft*
 - [Ecuador presidential candidate Fernando Villavicencio assassinated](0519c542-4fb5-4c14-a474-1efc8ab4803c.md) · *ft*
+- [China’s economy falls into deflation](0c304154-9016-4656-9a33-d231bab1810e.md) · *ft*
 - [Japan’s role in US-China strategic rivalry](6b5b84cc-c59b-49d9-8db7-17de39867c76.md) · *ft*
 - [The logic of the de-equitisation trade](d18984e6-e6c7-4ca1-8e29-fba2c7696b5e.md) · *markets* (equities)
 - [Deposits at UK’s four biggest banks fall by £80bn](c6141a03-d978-491e-9777-a645baac63d5.md) · *ft*
@@ -14,9 +15,11 @@
 - [Third of England’s healthcare facilities at risk from heatwaves by 2050](47732c1e-1be7-4b71-9496-ade154cfb707.md) · *ft*
 - [Five smart buys to snap up this summer](fc0fa036-d828-4fd2-be5f-349299a478a4.md) · *ft*
 - [New Yorkers’ compassion put to the test by migrant crisis](f4c6c95e-42b8-4d65-8b3f-2f0fbd8feb74.md) · *ft*
+- [The dark side of the US sports betting boom](2e1a235a-8a46-47f3-b040-5ca21a04ebf4.md) · *ft*
 - [Billionaires’ Row — the men behind Manhattan’s skinny skyscrapers](d2c166c9-ad9c-4d0b-8902-4f26d456651a.md) · *ft*
 - [The future of vaping looks a lot like cigarettes](f72f17e4-a83d-4494-b1e7-a349cc7aebc2.md) · *ft*
 - [CVC explores sale of troubled Kenyan tea plantation](5a8c7509-9403-4289-b0b3-dce2ac3f2d57.md) · *markets*
+- [The little activist Engine that couldn’t](15af3c2c-d28e-4c89-a7a8-78f718d072c8.md) · *ft*
 - [Kenya’s William Ruto: ‘We are not running away from our debt’](214dbc09-c8ad-4645-b943-8a182a08bd46.md) · *ft*
 - [Online booking agents turn up heat in long-running Ryanair battle](56e1a876-ddcf-44b7-ba73-32a3c67283db.md) · *technology*
 - [Rishi Sunak weighs following Joe Biden on curbing tech investment in China](cfcfcae7-3af9-4d6f-b690-a45ea864cf5e.md) · *ft*
@@ -62,6 +65,7 @@
 - [You won’t find theatre like this anywhere else — highlights from the Edinburgh Fringe](b89cf7ee-ace0-4f14-b763-5a4c4e56cfb8.md) · *ft*
 - [Learned by Heart by Emma Donoghue — the school girls’ secret liaison](1bdb99e8-d766-47a1-b54c-d654ae26cc05.md) · *ft*
 - [Amazon tracks and targets US staff over failure to work 3 days in office](7f058b6f-3a2b-4aeb-b77b-dc68102ebd77.md) · *technology*
+- [Niger is the graveyard of French policy in the Sahel](0d94d586-cab1-49f2-bc82-366ac31ab9a6.md) · *ft*
 - [X chief Linda Yaccarino revives ‘client council’ in effort to woo advertisers](a8ef9a7b-fa19-43b2-9046-44ae9970be8c.md) · *technology*
 - [Lebanon’s ex-central bank chief hit with international sanctions for alleged graft](025c2655-b0cb-444c-83f3-a3837b7a9144.md) · *ft*
 - [Gas price spike underscores Europe’s vulnerability to global energy shocks](452f2664-fd70-4f91-b8a2-1a208f72c4e4.md) · *markets*

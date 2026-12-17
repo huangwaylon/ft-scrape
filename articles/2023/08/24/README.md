@@ -1,6 +1,6 @@
 # 2023-08-24
 
-139 articles · [August 2023](../README.md)
+141 articles · [August 2023](../README.md)
 
 - [India's Chandrayaan-3 probe lands near lunar South Pole](81aa5992-677a-497f-bab3-151c58b43d10.md) · *ft*
 - [The local government debt that threatens China’s economy](e8cb37b6-df30-4729-8509-8fc4d482d287.md) · *ft*
@@ -20,6 +20,7 @@
 - [Turkey leads London and Milan in 2023 IPO race](b9660c3a-b218-4320-b5ea-377a0214f1f9.md) · *markets* (equities)
 - [How to open a bottle of wine without a corkscrew](e20f8bed-f787-4420-85af-b13a45a99279.md) · *ft*
 - [UK construction companies go under at fastest rate in a decade](f9fc08ab-37f9-46d3-bebf-d5961258f380.md) · *ft*
+- [Andrew Scott and Simon Stephens on making Chekhov radical again in ‘Vanya’](078e5bce-465c-4515-b90d-300074217183.md) · *ft*
 - [The Brics don’t stack up as a committee to run the world](dc227378-6e08-46bd-abc0-77344b1cac28.md) · *ft*
 - [Italy is flying in the wrong direction with price cap plans](83f46a6d-3c0d-4e60-8516-8b895b943296.md) · *ft*
 - [The west is suffering from a crisis of courage](cfb58582-2afb-4f5c-99ad-583684a32027.md) · *ft*
@@ -80,6 +81,7 @@
 - [Norwegian/Fredriksen: shares lack lift even with lighter debt payload](7d39d369-c1bc-4f59-8388-09574902ff70.md) · *lex*
 - [FirstFT quiz: the week in news](ecefbaef-0ce3-4e91-b815-77c82e821016.md) · *ft*
 - [Afire film review — a brittle comedy of manners set on Germany’s Baltic coast](87484ff4-7310-42fe-9c6a-7fdb246f3178.md) · *ft*
+- [The Blackening film review — horror spoof has fun with African-American comedy tropes](13a72bbe-58bc-44ca-8ae8-1367247e00cb.md) · *ft*
 - [Scrapper film review — British debut of trauma and father-daughter tenderness](1d976146-85a9-409a-ab07-e3dfeb4ab324.md) · *ft*
 - [Mob Land film review — sheriff John Travolta is outshone by bad guy Stephen Dorff](cea51dd2-7cb3-4b04-bd7c-deba7c3e7969.md) · *ft*
 - [Norway has a chance to transform climate finance](c4bf95e2-6868-448d-bfca-5871dd2fb492.md) · *markets*

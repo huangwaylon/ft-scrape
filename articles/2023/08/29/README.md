@@ -1,12 +1,13 @@
 # 2023-08-29
 
-123 articles · [August 2023](../README.md)
+126 articles · [August 2023](../README.md)
 
 - [Trial dates set for Trump in election interference charges](b885513a-a5ed-4106-b4f0-8eba83805d56.md) · *ft*
 - [China’s shoppers hesitate to spend big in face of deflation](fab5cae4-d741-4045-ad89-8e890ec3cc17.md) · *ft*
 - [Can China arrest the renminbi’s slide?](f93c31c6-0d7c-410e-8365-923524d0df1c.md) · *markets*
 - [Mayor Sadiq Khan drops plan for zero emissions zone in central London](d373d159-7a96-427a-9d97-14542eac8527.md) · *ft*
 - [Will lower carbon and energy prices help UK industry bridge divide with EU?](28b5ac3b-e416-423a-8449-8320d7e79154.md) · *ft*
+- [Asset managers target Ireland’s rising number of affluent individuals](0e7cec34-5ffc-402c-8645-b72c6f36d7b3.md) · *ft*
 - [Japan’s cyber security agency suffers months-long breach](de0042f8-a7ce-4db5-bf7b-aed8ad3a4cfd.md) · *technology*
 - [An unlikely alliance in Brazil](1630184a-a5cf-4af2-b240-cf0f77667771.md) · *ft*
 - [Trailblazers: a video series](b4b55b56-c92b-4d95-985a-ba9a5f6155c8.md) · *ft*
@@ -37,6 +38,7 @@
 - [Why the battle for next year’s European elections begins now](aa592c47-af48-405a-b2ea-bb03e653b4f8.md) · *ft*
 - [The loan with the 545% interest rate](c784aee2-cd60-4fd6-9fbb-c865bf3f7850.md) · *unhedged*
 - [US companies see China as ‘uninvestable’, warns Gina Raimondo](8c1bbbf5-921e-4263-bf10-04b7e10b6b75.md) · *ft*
+- [UK aviation regulator prepares probe into air traffic control chaos](03c0e257-ae88-41a0-b571-ae91f1eabe8c.md) · *ft*
 - [Country Garden asks for more time to repay renminbi bond](d42d9d87-1687-4e13-b5ff-a12f075e7b9a.md) · *markets*
 - [People are still working from home. Does it matter?](3ea0fae8-f72d-4abd-9754-a04d40c65e0f.md) · *alphaville*
 - [UBS settles Credit Suisse lawsuit against popular Zurich finance blog](f182fa97-ae41-4caf-bb17-10f582c5567c.md) · *ft*
@@ -50,6 +52,7 @@
 - [The rule of law is in more trouble than democracy](ecbd1d55-ce7a-488a-bb39-e039a40dfbd7.md) · *ft*
 - [German wages rise at record pace in second quarter](7a235c3f-272c-4eec-9785-778a43abeb2f.md) · *ft*
 - [Carlsen and Niemann resolve cheating claim dispute that divided chess](f4af13ac-b999-4037-82da-9ee20ac1ed8e.md) · *ft*
+- [Germany arrests alleged Russia drone supplier](0b8bb638-fdda-4459-8b59-3b8bafebeac7.md) · *ft*
 - [UK foreign secretary hits back at Tory critics of China policy](02ba955d-5bf8-424c-8bad-c0218baf5c31.md) · *ft*
 - [3M agrees historic $6bn settlement over combat earplug lawsuits](7e7a0ea6-986c-44ce-ad35-e427def71a6a.md) · *ft*
 - [Hashdex aims for first US spot bitcoin approval with novel filing](1d25ed73-f161-48b2-8b44-1922e1e1e29c.md) · *markets*

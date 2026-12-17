@@ -1,6 +1,6 @@
 # 2023-08-31
 
-140 articles · [August 2023](../README.md)
+153 articles · [August 2023](../README.md)
 
 - [Chaos in the air as UK air traffic control breaks down](04a86eab-e105-404f-bfb6-2f24cb86b8dd.md) · *ft*
 - [Will a rare strike threaten the ‘buy Japan’ moment?](abd4bdfd-79ce-495f-b7f1-04c67b61f433.md) · *ft*
@@ -29,6 +29,7 @@
 - [Everton suitor 777 hails new era of football ‘hyper commercialisation’](8fc36dbe-23c1-4aae-a288-dc2c2f1d7c5f.md) · *ft*
 - [On the frontline of wildlife tourism in South Sudan](a72ed447-75e1-427e-b941-fb3b2da94efd.md) · *ft*
 - [JPMorgan AM to switch smart beta ETF to an active strategy](80780600-00a5-461f-b11b-bea5549617d8.md) · *markets*
+- [Gary Gensler unleashes biggest SEC regulatory blitz since financial crisis](413408f9-8c57-4420-ae44-19ccd06df0d0.md) · *markets*
 - [Meet Europe’s most powerful banker](53e98438-ade4-46e6-895d-981b6349c5af.md) · *ft*
 - [Fed warned Goldman Sachs over risk and compliance oversight at fintech unit](d17609f2-e693-4d41-95ea-602878abeccf.md) · *markets*
 - [Biden’s plan for a US-Saudi-Israeli peace deal](cf8a4175-73d0-4634-af94-3cb0865b3f40.md) · *ft*
@@ -53,12 +54,15 @@
 - [Would an annuity work for you?](92bf17b6-eefe-4e9f-8996-58f7c6619035.md) · *ft*
 - [Jarosław Kaczyński should go to jail, says Poland’s ex-president Lech Wałęsa](28370c29-359b-4058-9116-be1e82695411.md) · *ft*
 - [Inside Antoinette Poisson’s 17th-century Breton townhouse](9ebb9fb7-eb40-4808-bf86-9138feb44a1a.md) · *ft*
+- [Young families join the Tokyo drift from city to country](329ce4f5-cc41-4cfe-8248-136df12936ba.md) · *ft*
 - [The biggest risk to US democracy? You’ve probably never heard of them](9bc6c059-78c1-4fb3-afc8-9bec66f53160.md) · *ft*
 - [Mark Thompson faces ‘peak disruption’ as he takes CNN helm](dca75225-8c59-417d-ab56-e948d5ebdf7b.md) · *ft*
 - [The Portrait, London: ‘Richard Corrigan deserves his own portrait in the gallery’ — review](9c039ae0-390d-4ff9-aa91-c84acc4ba312.md) · *ft*
 - [What you need to know today](90e096e4-3a3e-4987-abf5-9454560433cc.md) · *ft*
 - [Eurozone core inflation edges down ahead of crunch ECB decision](4816aa38-e135-4b31-9c1a-bcddf452b780.md) · *ft*
+- [Police chiefs given powers to sack rogue officers automatically in England and Wales](eb3d2160-9910-4655-874d-07cb5ba6ca13.md) · *ft*
 - [UK interest rates may not rise further, says Bank of England’s top economist](ad7e3f6b-79c9-41b6-bda3-041fe3e51315.md) · *ft*
+- [China tech: fear of falling behind forces censors to tolerate chatbots](f80bf514-08c3-4340-a7da-67c9397f81f4.md) · *lex* (technology)
 - [The paperwork problem with the Russian oil price cap](5d6f1d25-392d-4231-b54d-1105798c65ae.md) · *markets*
 - [At least 73 die as fire sweeps through Johannesburg apartment block](d5720880-2b91-4112-b954-4cfdd8447eb6.md) · *ft*
 - [Xi Jinping to skip G20 summit in India, western officials say](7b558be4-39ac-486e-abed-fc1274f80856.md) · *ft*
@@ -73,11 +77,13 @@
 - [We cannot give up on the global pandemic treaty](17fec31b-909e-4bea-8c0f-cc3e2a597cd8.md) · *ft*
 - [Imperial Island — the long shadow of the British empire](1683ab6e-920f-42f7-bc2c-b1dda2b02a11.md) · *ft*
 - [Invitation to a Banquet by Fuchsia Dunlop — the surprising truths about Chinese food](29a158e8-6b30-494e-91d4-d6348a12cfde.md) · *ft*
+- [US regulator warns Reckitt on baby formula manufacturing standards](bf21ff4b-09fa-4b9c-9153-7d1e941918b3.md) · *ft*
 - [Libertarianism is having a moment with Argentina’s Milei](e7d8cc63-49b0-4366-96de-87e217c4288f.md) · *ft*
 - [UBS: risky acquisition puts wealth manager top of the league in Europe](342c523a-6e59-4f3b-b0cd-39d1580a1b26.md) · *lex*
 - [Wilko announces job losses after rescue bid falls through](71e4344a-92a0-49ba-acce-4e001539b620.md) · *ft*
 - [FirstFT quiz: the week in news](faa04bb7-9719-408c-af4c-40c12e748186.md) · *ft*
 - [Nadhim Zahawi working with Barclay family on Telegraph bid](2531a44c-ae53-4727-a3e2-0ecefe031485.md) · *ft*
+- [Energy drinks: parent revolt risks regulatory crackdown](41452b99-f624-4581-831e-ad02e9efe0b2.md) · *lex*
 - [Nuclear power’s future is being disrupted](0faade4f-d239-47ed-a041-f7a503fef500.md) · *gillian-tett*
 - [Adani shares slide and politicians demand action after reports on hidden investors](33686cb6-d774-4868-a43b-4bc8975aff7f.md) · *ft*
 - [Passages film review — a multilingual love triangle starring Ben Whishaw](6b72f167-d8f9-4f7b-adf1-c38b80dbacca.md) · *ft*
@@ -87,11 +93,13 @@
 - [Past Lives director Celine Song on romance, reflection and reconnection](60ff65cb-0609-40a6-9a6e-4989ec1c66fc.md) · *ft*
 - [The Fed gets ratioed, bank capital edition](98589f4c-0e38-4785-b7b6-a80f1aefaaa9.md) · *alphaville*
 - [Africa’s contagious coups](09e107c5-ea2d-461c-ad21-609aca0729bd.md) · *ft-view*
+- [Chechen warlord shows loyalty to Vladimir Putin after Yevgeny Prigozhin’s demise](40a013e9-fab2-4ea4-9c3f-e23cc87a89aa.md) · *ft*
 - [M&S takes UK to High Court over blocked rebuild of London flagship](60918c5f-c5b1-421e-823d-ab099c122fd5.md) · *ft*
 - [What the housebuilding row tells us about Brexit](832a5207-039e-4c5f-a3e8-d18ddd397ed7.md) · *ft*
 - [Over 100 schools in England ordered to close buildings over safety concerns](32141bc7-c952-46e0-ba28-9870fdedb7d9.md) · *ft*
 - [US Supreme Court’s Clarence Thomas details trips paid for by billionaire](8e17f7ce-ea15-4cc3-bcf7-b5f3c252a17c.md) · *ft*
 - [Dollar General: rural America is no longer a gold mine](48f517c9-9ebe-4eab-8eff-281dddbe9f7d.md) · *lex*
+- [‘The most loyal’: Tory rising star Claire Coutinho enters UK cabinet](fbf83227-cd64-40b5-9b42-94b3d9be5b70.md) · *ft*
 - [‘Deal of the century’: how UBS’s rescue of Credit Suisse proved a boon](ca733a5c-0580-4886-b983-1caf9976a579.md) · *ft*
 - [Junior doctors in England to join consultants in NHS strike](e3ded8d6-5da6-46e2-bb54-88343edb4fce.md) · *ft*
 - [Mitch McConnell ‘medically clear’ to work after second freeze](4b4716f9-5eb5-48cd-8246-b9398107484d.md) · *ft*
@@ -100,11 +108,15 @@
 - [Northern Ireland police chief refuses to quit over latest controversy](db38a20d-ebc4-4ead-bea2-76258720ae50.md) · *ft*
 - [China property downturn spreads to trophy office buildings](a5978660-f0a0-452f-a745-74515622b44e.md) · *ft*
 - [UK households to be paid to cut electricity use for second winter](0e4b9b5c-da2d-4e46-a41f-33441b3118a6.md) · *ft*
+- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](0872aeb3-8f68-4c22-bff2-99ea8b5318b4.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](0dade33f-2242-47d3-b7ee-b1f5a2eeef3b.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](12310a9e-e3d9-4fcc-b817-53ab642570b3.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](17cb5293-1f82-489d-91a9-1ee95f9b7fba.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](24dc5914-faa2-4dca-9fe0-ad1d53d7be6c.md) · *ft*
+- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](2d41b7c8-cf77-450f-bb71-c4b947428790.md) · *ft*
+- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](30c6508a-27b0-43aa-b6a9-79d9c81774b9.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](3314160a-c71f-4dde-b212-f921aa172e28.md) · *ft*
+- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](4021c416-1136-4071-93a0-33cbe7893af5.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](50198451-61b0-4d24-a2e2-8c8d9957da89.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](504ad4a3-a490-4cae-b1d7-4c8e54b24533.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](5d75a4a4-9ff7-4da5-8df0-73033110eb92.md) · *ft*
@@ -126,6 +138,7 @@
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](ab834d89-6a89-4c0f-aafa-df32a660ed94.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](aeb9fd96-0b7a-47f6-b506-d3c328b454ec.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](b6b2084c-ce70-40d3-8352-a29c746b40f2.md) · *ft*
+- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](bcc74620-5d99-48ac-9d7a-63eb7d1cd887.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](c22c113c-672f-4b64-94b8-be73c3a69799.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](cee11075-8576-469a-9f67-51f4ff584f20.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](f8167c91-b500-4bde-802e-21bb925a0319.md) · *ft*
