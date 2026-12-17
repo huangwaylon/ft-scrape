@@ -1,6 +1,6 @@
 # 2023-09-27
 
-128 articles · [September 2023](../README.md)
+134 articles · [September 2023](../README.md)
 
 - [Hollywood writers reach deal to end strike](43416f88-c508-4466-b7f9-c5263f99025a.md) · *ft*
 - [What ‘peak oil’ will mean for China](6acfcbb4-0a29-4f4a-bf13-d0242072fdae.md) · *markets*
@@ -49,9 +49,11 @@
 - [How salt interiors became flavour of the month](b310e58c-dea9-43e9-a110-840fcf7c5dff.md) · *ft*
 - [UK regulator to launch review of private market valuations](ee008ac7-2f0f-4b65-a016-0e2ec00e8c26.md) · *markets*
 - [Paul Polman: Nagorno-Karabakh crisis reveals CEOs’ ‘shyness’ on human rights](86052a5a-a18d-4b0c-97d3-45acd4265336.md) · *markets*
+- [Rishi Sunak’s new strategy exposes 13 years of Tory failure](fec9244a-d476-40b4-b097-6accf4c65bd6.md) · *ft*
 - [The Maverick — George Weidenfeld, publisher to saints and sinners](529d600f-d17a-4d6b-8f4b-e0b8b4859cee.md) · *ft*
 - [The Lex Newsletter: finally, final salary pensions weaken their grip](272b9173-dac8-4ecb-9a55-319980903ae9.md) · *lex*
 - [France unveils modest spending cuts for next year](c1ba2877-c5cd-47d6-bf64-9fa4a7185435.md) · *ft*
+- [Bridge: When obvious play is rejected by opponent, question why that might be](4bd7764f-cadb-472a-aa67-faf4c5323066.md) · *ft*
 - [My experience with LTCM points to a key lesson for investors](7d19ee97-14d0-4074-8ac6-d02eff998664.md) · *markets*
 - [Morrisons boss to be succeeded by former Carrefour chief](58044bac-6ac7-4cbf-9d27-c929c0a9d0a3.md) · *ft*
 - [GB News suspends Dan Wootton after Laurence Fox comments](5268a79b-464d-4846-84cf-6262d09a767a.md) · *ft*
@@ -90,7 +92,9 @@
 - [FirstFT: Stocks and bonds on course for the worst month of 2023](c40863f5-ce0c-4106-9c23-c01c12b77e5b.md) · *ft*
 - [Correction: TSMC](31f41215-b8a7-46a3-b9c4-b9091913ba8d.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](06efc092-be59-4909-8958-cccf45fde798.md) · *ft*
+- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](1129d641-9a4d-4a84-901e-e347a8431c1a.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](16c14dee-3100-4b92-aef8-c7b168dbdc2f.md) · *ft*
+- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](16d46c28-c708-4732-b065-11399c84b5d1.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](24d2efa1-dc69-49cd-9e0c-55c42e74dc5a.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](25af5963-ef36-4e5d-999c-84651997cea5.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](4aa42347-78a9-4af7-920f-7cd1d44484cd.md) · *ft*
@@ -110,6 +114,7 @@
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](bb2edc02-3254-4efc-8ad3-81a4e5fe84c2.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](c31fede4-30ed-4fd8-8f2c-4b2606fdd286.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](cc70f576-f0a9-45db-931a-90dffbed3939.md) · *ft*
+- [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](db088686-13e8-43c4-9253-d68c85040ca4.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](db6e003e-f785-447d-8783-0e5457e0d0f1.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](dd7fecbe-0958-45e8-b8d3-ee3ab2f3c620.md) · *ft*
 - [News updates from September 28: US mortgage rates hit 22-year high, Evergrande chair under ‘mandatory measures’](df11d258-7324-48e7-9d9d-6e3d1eb6477b.md) · *ft*
@@ -126,6 +131,7 @@
 - [National Gas explores paying UK households to turn down heating](fb8a96d5-a66d-43a0-bc24-5ab1ed8962d3.md) · *ft*
 - [Liverpool has more stable jobs than other regions, research says](31c77c99-da00-405e-8306-3af3a7c17f51.md) · *ft*
 - [UK home sellers increase discounts to secure deals, Zoopla data shows](908b2173-f10f-4232-9338-e634b81e9736.md) · *ft*
+- [Letter: Bankman-Fried’s parents may reap what they sow](fdb82ef1-2815-47e1-b34c-3c08baac4d2b.md) · *ft*
 - [Letter: For Brussels greenwashing challenge, look at Lego](eac3d811-66fc-4fea-a357-8316c134846a.md) · *ft*
 - [Letter: How Europe can avoid the weaponisation of rare earths](bcc2667b-22e4-499e-ba25-fdef0915eaf3.md) · *ft*
 - [Is it good when Wall Street compares today to 2007?](979690cc-341f-4e89-b398-f28a9e27d7bd.md) · *alphaville* (markets)

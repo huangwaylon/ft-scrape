@@ -1,42 +1,108 @@
 # 2023-10-23
 
-39 articles · [October 2023](../README.md)
+105 articles · [October 2023](../README.md)
 
+- [Toyota nears mass production of solid-state batteries](6224f235-568c-4e2f-8247-e7dacf0ef20c.md) · *ft*
+- [Letter: Farcical yet fascinating](6943cc14-cfde-48d8-ba19-5895a273b8d4.md) · *ft*
 - [Letter: China, South Korea and the middle-income trap](5f248dc8-2dba-49eb-a04e-c9a99e58486c.md) · *martin-wolf*
+- [Letter: Photocopier encounters beat Zoom calls any day](78e39887-b192-469e-a544-412c2a29b4eb.md) · *ft*
+- [Letter: Japan should not be selling prize assets to foreigners](98e2ed0a-7d22-4ac3-abb4-6a6533f6d7aa.md) · *ft*
+- [Letter: FTX echoes Trollope’s novel of financial fraud](1f9c3a13-5c10-4f14-a530-9c8e490ca0ea.md) · *ft*
+- [Business class video: Inside F1 Academy](49268b66-ad76-4b03-916e-9686ddfa9b02.md) · *ft*
+- [Work Watch: Is the secret to employee happiness not working?](37ea5f40-b376-462a-9fc6-e1f98eaae82e.md) · *ft*
+- [Aviation is on ‘a precipice’: Airbus plots course to net zero for UK aerospace](1b99cd0b-0201-4109-b7da-24efcbf61f5b.md) · *ft*
+- [Letter: Gaming, the male gaze and why sector needs reform](be472230-c4f5-4e48-a577-e5a40988f4c3.md) · *ft*
 - [Letter: Shelving plans to improve corporate governance is wrong call](6ad69e93-af35-4c95-97aa-542f79a76cdd.md) · *ft*
+- [What are digital bonds and how are they issued?](3717fe36-1536-43ef-ace4-b63e5efe778e.md) · *markets*
 - [Why have ETFs not caught on in the UK?](a4ea0a4b-c639-4155-94e2-013d42b0af4f.md) · *markets*
+- [European banks to reveal profit boost from higher rates](402ea873-598e-46dd-a7b6-27c01603bf29.md) · *ft*
+- [Ikea and BT among 130 companies to push COP28 for a timeline to ditch fossil fuels](653560ff-6706-4e18-a7c0-36b8f6b8f282.md) · *markets*
+- [A Race Around the World podcast review — how two intrepid women travelled the globe](7169c589-e495-4b78-9dfe-0cdb3eee6711.md) · *ft*
+- [What is robo-advice and how can it provide low-cost financial planning?](6694bb4a-a585-496a-b7f3-d1841984f9b3.md) · *markets*
+- [Azerbaijan’s victory over Armenian enclave raises fears of another war](0ccdf385-dab8-42f2-ba4a-b58c8cbbebe3.md) · *ft*
+- [Robo-advisers: a clickable guide](15715c03-9b76-4c6d-a37d-26fe950e1772.md) · *markets*
+- [Tougher UK crypto regime sparks boom for compliance advisers](f8ee45e6-3783-4353-923d-549dc73790dc.md) · *markets*
+- [How can data-screening help investors meet ESG standards?](02895297-c8d1-4dde-8998-8c5206ec2aad.md) · *markets* (technology)
+- [Three UK manufacturers given millions in free carbon allowances for closed plants](50229b7c-e937-482d-9923-dea25dea6fc7.md) · *ft*
+- [Menswear embraces dramatic new lengths](1acffbb3-7b12-4c3a-9f74-2011a46daacc.md) · *ft*
 - [Genre round-up — the best new debut fiction](76d0d700-9ac9-46d5-b050-2b8d4f0b06f7.md) · *ft*
 - [Cryptocurrencies under renewed focus after Hamas attacks](2ce706c4-9c59-415c-9591-0e7d6502a08b.md) · *markets*
 - [The return of the rice crisis](416736ec-7960-496d-b6c8-fd7a2fd99668.md) · *markets*
+- [What do digital wealth management platforms offer?](52986a9e-0c41-453c-84ce-621081a19bc0.md) · *markets*
+- [How China’s property crisis has unfolded, from Evergrande to Country Garden](a387a533-5995-43a9-b472-ce5691969657.md) · *ft*
 - [Will India’s rise above China mean higher ETF returns?](460ee3ca-9e54-4cec-9d0b-a9896c007bc9.md) · *markets* (equities)
 - [Investors snap up fixed income ETFs despite bond rout](7b2c6869-24ba-4b67-b7b0-ca0658cb1587.md) · *markets*
+- [How is blockchain changing financial services?](d0447dcd-9aa5-4f71-9919-5061e77772d5.md) · *markets* (technology)
 - [FTAV’s further reading](c3ffda2d-1e46-4fb5-b190-1cb60198feea.md) · *alphaville*
 - [Don’t worry about money market funds](0190c478-bd01-40a6-8db8-4d21e037508b.md) · *alphaville*
+- [Day 17 of Israel conflict as it happened: Rates on hold as war prompts Bank of Israel to cut growth forecasts](1f6eb661-5027-4730-8067-6561da5b9620.md) · *ft*
+- [Day 17 of Israel conflict as it happened: Rates on hold as war prompts Bank of Israel to cut growth forecasts](41bd794d-74b3-4d04-95f6-7b1ba96d3cf9.md) · *ft*
 - [Day 17 of Israel conflict as it happened: Rates on hold as war prompts Bank of Israel to cut growth forecasts](69114242-f847-4374-bc2d-27f7aed8e984.md) · *ft*
+- [Day 17 of Israel conflict as it happened: Rates on hold as war prompts Bank of Israel to cut growth forecasts](fe9bd250-92cf-4827-beea-0f069564fbad.md) · *ft*
+- [Roche agrees $7.1bn deal for Telavant to boost drug pipeline](909ba009-9384-4889-b40d-664853e437b6.md) · *ft*
 - [Interconnectors: why long-distance electricity makes sense](54344f52-e3c3-421a-a9e0-eaf0f77ce889.md) · *lex*
 - [Britain’s trillion pound shortcut to financial repression](2f5c35ef-a332-4532-95b0-4366d0321862.md) · *alphaville*
+- [China and Philippines trade accusations after collisions in South China Sea](72dd0585-1966-49a3-8b90-7a192ad73015.md) · *ft*
 - [Five stars for the visceral and thrilling Young Fathers — review](5e1b368f-9d72-4819-89e1-8d1438183b11.md) · *ft*
+- [The best B&B in the world?](8da17804-9d9d-481c-9734-b91a7688b055.md) · *ft*
 - [EFG London Jazz Festival’s top 10 gigs to see, from Joshua Redman Group to Tyshawn Sorey Trio](c54b6103-19f0-4c30-bc74-6c7cdf46d626.md) · *ft*
 - [EU’s top diplomat urges ‘humanitarian pause’ in Israel-Hamas war](88dc6455-4be2-440a-91f2-f1a1d8a45243.md) · *ft*
+- [UniCredit strikes first deal of Andrea Orcel era with Greek tie-up](4e8f520e-f49f-48ef-964b-7f01347a7ed7.md) · *ft*
+- [Solar company Sunnova warns of looming energy crisis](387e26e3-9248-4623-b44c-02eb08c8414c.md) · *ft*
+- [Boeing tries to rise above quality failures at 737 Max supplier](36de7bd8-fd86-4493-824b-469ec804471b.md) · *ft*
+- [Israel and the lessons of 9/11](7073f476-73ca-4a3f-80bc-3ee5cb67fb09.md) · *ft*
+- [María Corina Machado claims win in Venezuela presidential primary despite ban](4eec8116-427b-4ac6-b84f-2f0a24b6ded0.md) · *ft*
+- [Foxconn: China probes warn Taiwanese to Gou figure](ff14e5d9-6e30-4c6e-a7b4-166275ac99f9.md) · *lex* (technology)
 - [Western graphite producers’ shares soar after Beijing announces export curbs](7246e215-8fed-49ab-ab61-b2ce5d0427dd.md) · *markets* (equities)
 - [New leftist anti-immigration party to challenge Germany’s far right](b18d8fee-b622-4e09-8865-4b200a62436c.md) · *ft*
+- [Steel and its discontents](84412b19-2502-4c9e-9e06-ca1565bd2a87.md) · *ft*
+- [Valentino Zucchetti’s inventive Anemoi is the highlight of a Royal Ballet double bill — review](9bf810b0-3ee8-4f6c-a72e-80ea28e61892.md) · *ft*
+- [Ministers should reconsider rail ticket office closures in England, MPs urge](60274c8c-2457-45b7-8004-e4c2037c2521.md) · *ft*
 - [The G20 must become leaner and meaner if it is to stay relevant](73592929-3222-448d-804b-387d3d40eb77.md) · *ft*
 - [Chevron/Hess: supermajor builds bulk for long game with $60bn buy](be6d23ea-4da7-410f-8339-f38c8c8854bc.md) · *lex*
 - [Five stars for Emerson String Quartet’s farewell concerts in New York](73952f24-d577-4376-a59f-86ac0127501e.md) · *ft*
 - [LFS: low-functioning statistics](77aab56f-1ce6-40ae-982b-55346b7dd530.md) · *alphaville*
+- [Recep Tayyip Erdoğan submits Sweden’s Nato bid to Turkey’s parliament](c261c0f7-7c94-42d0-8508-45f9fd621762.md) · *ft*
 - [London tenants pay out 35% of income on rent](d0ce8049-a6db-4765-9e93-dee98910bfe1.md) · *ft*
 - [It is time we paid nature back](9b3a632a-0624-4f53-8cf3-2a1a372a596f.md) · *markets*
 - [Northvolt plans Stockholm listing for potential $20bn IPO](ca7a87b7-8f37-411e-851e-cb83750dba0f.md) · *markets*
 - [Giorgia Meloni’s eventful home life whips up a national family drama](7daa2983-aca9-4f81-a754-415d55676c4f.md) · *ft*
+- [WPP-owned media agency sacks Shanghai-based executive facing bribery claims](216f8629-13ed-4fe0-a04c-0e84494d313c.md) · *ft*
+- [Businesses push for clarity on fossil fuel phaseout](14918657-949c-4ef4-87b0-c942abda6673.md) · *ft*
 - [Are wealthy UK trusts hoarding their charitable donations?](b3d6926c-fcc5-48d5-ad7d-bd9f6719687e.md) · *ft*
+- [St James’s Place suspends trading in property fund](74434f3d-403b-4204-b073-d191e4907882.md) · *markets*
+- [Correction: Revolut](2ecca63f-4df4-4cf4-b69a-dbfd61677a88.md) · *ft*
+- [Correction: Eviden](89982220-7777-4415-841e-55fc9d60fe72.md) · *ft*
+- [Hamas releases two more hostages seized in assault on Israel](360a4189-90b2-4ffa-a5d7-de4001bc5c91.md) · *ft*
+- [FirstFT: Hamas releases two more hostages](848ff9a0-4f30-4aa9-a646-2dcdfbc5da76.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](02db3877-5bdf-4905-bbf2-d3cb045d104f.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](07bd764d-dfe5-4290-8644-a9785ee82c1a.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](1d795f22-4966-4b34-8ac3-0989e84b4afe.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](22c6eec9-321b-44a7-8a1e-0f369a0aacbd.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](22e7d8c9-5b1c-4467-bbb0-5e5f7c983aa3.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](22fa6961-0b70-4f2d-b08f-c41482e6e484.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](2cc84cb7-546a-4132-91d0-803efadb2430.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](32e2fbc6-2d0c-46b9-8101-ab82174fbe3d.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](36a2c782-c5de-4e38-9f50-f421e250c215.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](4742f26c-fb88-44b8-9d85-2544a726f858.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](576cd4cb-72c2-4a4e-bd8e-64b914c4962b.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](587f3177-5587-4350-a08d-866eb8ce8951.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](6250a98c-6cd3-4ecb-ac85-0132e5f51bb5.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](631edacb-ba61-42ea-a725-3d6dc429f961.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](6d3db004-f495-4703-b89b-73aca51fe4ee.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](72adc1e2-8c72-4984-8333-bdf1a836327d.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](72ede91b-0903-4a8f-9d6c-245aaf1ea316.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](757fb100-6e36-49f5-aede-46ebde705e64.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](7eb8010d-76e2-463c-af95-180053f7c104.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](82a882d9-b7ec-4bed-b4eb-1f33c080c22c.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](85c476d6-fa9e-4c93-9aa6-4fce339a0483.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](8cb5bd3f-01f3-42d6-9578-9a9ea8808ef5.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](944eef6e-30c7-4539-87b9-c935b8034c86.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](b13cc578-0f4e-49f4-9bb2-36625ab35b38.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](d608e385-21bb-4bc7-a69d-a1e19b172622.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](d6257a17-f64e-4708-9e2b-3acd4fef8ddc.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](e2f78802-f83d-4c77-badc-d48fd532e963.md) · *ft*
+- [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](eba0c2f9-658f-49b9-812f-ca0483b94bc9.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](eca65b47-7658-49dc-a492-067a44cb7d11.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](efda4cbf-7d29-4f57-affe-96d291fd2d74.md) · *ft*
 - [News updates from October 24: Alphabet’s cloud unit misses on sales, UK unemployment rises to 4.2%](fd37874f-f63e-4979-b2fd-a1d073df8b03.md) · *ft*

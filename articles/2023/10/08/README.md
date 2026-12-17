@@ -1,7 +1,8 @@
 # 2023-10-08
 
-72 articles · [October 2023](../README.md)
+106 articles · [October 2023](../README.md)
 
+- [China price pressure offers hope of Christmas cheer for western shoppers](c1283697-d71b-4809-a03f-d5f3618d6138.md) · *ft*
 - [India must not let conglomerates ‘define its destiny’, warns banker Uday Kotak](518e516a-df00-47fd-b7b3-183599c47485.md) · *ft*
 - [Four high-design escapes in Europe](6d73de0c-a7d6-4f6e-a347-1d3dbddab522.md) · *ft*
 - [Work watch: egg freezing as a benefit for staff](e0d1cd28-a632-4040-a7ed-db54e71e19af.md) · *ft*
@@ -11,7 +12,9 @@
 - [EY finance chief left after failure of spin-off plan](ab1b649c-553c-41a5-8701-fd333c0db2b1.md) · *ft*
 - [Safra: a family in turmoil over the will of the world’s richest banker](290bddfa-a4d5-468f-80d9-623a27c826f3.md) · *ft*
 - [France urges swift deal on EU power reform to counter US subsidies](91d1242d-514a-4530-a4ec-ec7de862db3d.md) · *ft*
+- [Charlotte Dellal’s rural reinvention](76c32305-4e44-430c-b274-fc616a530d14.md) · *ft*
 - [Most disadvantaged UK students are still not going to top universities](f1d1de2e-d60f-46b9-85c2-b446e8ac1151.md) · *ft*
+- [The SBF trial is a reminder that crypto is a rotten business](588a5abd-e136-44ff-ba6c-be2068d0d80e.md) · *markets*
 - [Israel death toll from Hamas attack exceeds 700](8561ecb1-8c3f-4df0-92d3-4f935bcc6b06.md) · *ft*
 - [Working week: four days is flawed way for most](f65a837c-8c6e-4583-afb9-dfa97b65b9ff.md) · *lex*
 - [Day two of the attack on Israel: as it happened](0bf613f5-5778-4a8a-936a-1213e88337ae.md) · *ft*
@@ -23,54 +26,85 @@
 - [Day two of the attack on Israel: as it happened](3ad98acf-75f8-4b7f-9d15-551f82c857e0.md) · *ft*
 - [Day two of the attack on Israel: as it happened](497757b3-70c4-4276-9a9c-cb639bc40f89.md) · *ft*
 - [Day two of the attack on Israel: as it happened](5398048f-6e18-487d-b2a4-b906c7d25899.md) · *ft*
+- [Day two of the attack on Israel: as it happened](59224433-de7d-4b7a-930e-1126c79597bd.md) · *ft*
 - [Day two of the attack on Israel: as it happened](5e74b8a0-3905-40a1-a4ff-44620c2c51d8.md) · *ft*
+- [Day two of the attack on Israel: as it happened](6cbd484d-b027-4582-992f-c550b5836de8.md) · *ft*
+- [Day two of the attack on Israel: as it happened](73695270-d8a9-4eda-a5d9-bccce898ddb2.md) · *ft*
+- [Day two of the attack on Israel: as it happened](739224b7-ca21-43c4-bffc-a212723e9f54.md) · *ft*
 - [Day two of the attack on Israel: as it happened](8c379506-e9ff-416f-882c-8572e24cbcc7.md) · *ft*
+- [Day two of the attack on Israel: as it happened](8f26318a-c177-4a01-a686-e11f1cf14d9b.md) · *ft*
 - [Day two of the attack on Israel: as it happened](966dc1d3-2edf-466b-9325-0a318f31d6c6.md) · *ft*
+- [Day two of the attack on Israel: as it happened](9ced61e3-ab0a-4b69-9324-8a36183fb64b.md) · *ft*
 - [Day two of the attack on Israel: as it happened](abf64697-2e75-444d-9f23-6df9492e2be6.md) · *ft*
+- [Day two of the attack on Israel: as it happened](ae2eaebb-5129-4dfe-9d91-b03deb2c0bdb.md) · *ft*
 - [Day two of the attack on Israel: as it happened](bbce754d-d7fc-48fa-8236-1c5bc29bdab6.md) · *ft*
 - [Day two of the attack on Israel: as it happened](c4b12936-56fb-4465-9059-a4de1e8186ce.md) · *ft*
+- [Day two of the attack on Israel: as it happened](d027d563-4253-4b95-9507-1bad70e7f046.md) · *ft*
 - [Day two of the attack on Israel: as it happened](d6483584-dfa3-4129-ba29-4ac32da25609.md) · *ft*
+- [Day two of the attack on Israel: as it happened](d6a4533e-f376-4840-85bf-6e45a3249c14.md) · *ft*
+- [Day two of the attack on Israel: as it happened](d8956bc8-9459-4404-b127-3f222c8d5b51.md) · *ft*
 - [Day two of the attack on Israel: as it happened](dd81b32a-2673-4edf-b349-8ad7a645362a.md) · *ft*
 - [Day two of the attack on Israel: as it happened](e99c0a23-8e60-4644-96a4-2646f1fb05ae.md) · *ft*
 - [Day two of the attack on Israel: as it happened](eaa71da6-eb34-4423-b84f-126b25c483c5.md) · *ft*
+- [Day two of the attack on Israel: as it happened](f263b3a1-148b-4fb7-9325-16535adc7b94.md) · *ft*
 - [Day two of the attack on Israel: as it happened](f98205d7-5cc5-47a1-aaf2-c4800545c038.md) · *ft*
 - [Day two of the attack on Israel: as it happened](fa10ac94-8b38-46a8-9c99-21275b396e2c.md) · *ft*
 - [Day two of the attack on Israel: as it happened](fca0b8d9-b332-4641-917a-efc4a340047e.md) · *ft*
+- [Hundreds killed as Afghanistan reels from 6.3 magnitude earthquake](d6ace5cf-03b2-4d68-9a55-51b57346ea97.md) · *ft*
 - [FT readers: you and Vancouver’s great outdoors](536a81f5-0d68-4de5-8b00-496f274cd422.md) · *ft*
 - [NatWest and Lloyds among rivals weighing bids for parts of Metro Bank](fe6f375e-c52f-496f-90dd-9c34e64cb581.md) · *ft*
 - [Two Israeli tourists killed in Egypt shooting attack](6ed733f0-6a83-4979-914d-38419ef7b352.md) · *ft*
 - [‘Where is the army?’: Israelis in shock after bloody Hamas assault](79b99df3-18c2-473e-92e4-6836cbdcb5d2.md) · *ft*
 - [Is there such a thing as smart money?](4a1492b1-fef6-4a1d-aa98-3ff5a1aad510.md) · *markets* (equities)
 - [US consumers cut back on credit cards as repayment charges hit record high](1cfb6a5d-c460-465b-b27c-4941bd5e1acc.md) · *ft*
+- [Robert Menendez charges rattle New Jersey’s infamous Hudson County](85cd65e5-d89f-46d6-ad2f-29de8d36a756.md) · *ft*
 - [Who is ‘The Guest’: the Palestinian mastermind behind deadly Israel incursion](d52e8653-8ee6-40fd-a9b0-14fb5e1794c9.md) · *ft*
+- [Scotland’s independence impasse is not unique](7c555065-b377-4547-9f9d-07b818658b7b.md) · *ft*
 - [US emerges as rare bright spot as economic momentum slows](56584436-af18-4e3e-bb8c-024c557de585.md) · *ft*
 - [Keir Starmer prepares a pivotal speech and US Republicans seek a Speaker](c5d3fa3c-e562-423d-8660-b4a143585941.md) · *ft*
 - [A bitter blame game will follow Israel’s wartime unity](aa7eb6ba-6dc1-46dc-b96a-b7c3a1b0446e.md) · *ft*
+- [German voters give government parties a drubbing in state elections](d7e95c24-e1a2-49c9-989d-069e7530eaa8.md) · *ft*
 - [US effort to improve Israeli-Saudi relations in doubt after Hamas attack](4427e717-c563-4384-a621-a5221e72fd6d.md) · *ft*
 - [Israel’s darkest day](e2c526b5-5dd9-49ef-99af-73fe038faf06.md) · *ft-view*
+- [Metro Bank backs branch model after striking financing deal](4eb2aa0a-0c35-43ee-b921-ffc6cc5cdc58.md) · *ft*
+- [Labour proposes to speed up UK infrastructure projects](a2010ea9-9b72-4a27-a5db-3e92611c36e4.md) · *ft*
 - [FirstFT: Israel declares a ‘complete siege’ of Gaza](5af34c93-757c-4c81-b3d3-a3203949b231.md) · *ft*
 - [Letter: Fed rates slogan should read: ‘Normal for longer’](4edcf65a-3294-4f10-a713-0b2f30af1ed3.md) · *ft*
 - [FT Crossword: Number 17,543](9d10521e-f15e-44c2-b3d3-850786ded145.md) · *ft*
 - [Letter: Frictions and frustrations of modern office working](1f3b73d5-d6bb-497c-b463-32d4613dddd9.md) · *ft*
 - [Letter: Dissecting Sunak’s claim that ‘facts have changed’](871ae10d-3e57-4033-a31f-529a61513d01.md) · *ft*
 - [Letter: Eton’s investment decision put under the microscope](37a5abfe-7f9c-4a31-a10f-a9b549d26fe3.md) · *ft*
+- [Letter: Educating young people on space clean-up will be vital](8ddbc297-60a8-41dd-bf68-d768bbf93403.md) · *ft*
+- [Letter: Hiking visa fees risks leaving migrants in penury](77f5af8b-81c1-48d8-8b65-232c1667d76d.md) · *ft*
 - [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](0b831915-0cc3-4725-929f-ff34d53732c4.md) · *ft*
 - [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](0dd75bcb-2f1c-477d-962e-3b0f1df87ee8.md) · *ft*
 - [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](2216715a-5e56-4898-b503-688d2ad2855a.md) · *ft*
+- [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](22758320-d57c-48f2-b6ab-0b7b30e4edd8.md) · *ft*
 - [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](23938cc4-bec8-4aad-ad37-c3553a2451af.md) · *ft*
+- [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](320f6c36-48d6-4c76-87e1-f7bc7270067d.md) · *ft*
+- [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](3633bed8-cc3c-4fff-b2f8-d94b23e8da30.md) · *ft*
 - [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](366d274c-e8f3-405b-aae9-b80088b99e02.md) · *ft*
 - [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](3ceda653-1ad4-40f8-ad40-a5e750ea118e.md) · *ft*
 - [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](409b87be-a51a-4b63-b9be-d4315dee40b7.md) · *ft*
 - [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](428fa334-1460-4963-b90c-44facd1dc787.md) · *ft*
+- [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](4db6a6df-2970-4436-bccf-4c9ff51184ac.md) · *ft*
+- [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](4f9048d2-5c38-4e5a-bc66-48288bf4e43d.md) · *ft*
+- [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](5544d2e2-f2bb-47d2-a814-e0b1a8b3b4ef.md) · *ft*
 - [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](5f375f31-563a-4fef-910a-87c21bdbc1fb.md) · *ft*
 - [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](6fc8130e-8fbf-4a2c-8cdd-92a3d43c070b.md) · *ft*
+- [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](7258d710-bada-443a-81b0-19ca53fcb26d.md) · *ft*
 - [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](7ff9cf05-79c3-4c9f-b297-b031678b243d.md) · *ft*
 - [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](814223d6-b7d6-429f-aedb-604eb5fae292.md) · *ft*
 - [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](85237b27-682a-4bd5-820f-b357cdf4a6f9.md) · *ft*
 - [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](86aba53e-a967-4222-bdf7-d3157df2a172.md) · *ft*
 - [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](9e978399-b094-4818-91d8-22a855809047.md) · *ft*
 - [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](a3bbdbbc-e9d9-4caa-a70e-6f0aa04ec8e9.md) · *ft*
+- [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](b64c29c9-042b-485f-8234-4f2d7c63f4a1.md) · *ft*
+- [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](bfc595fc-9120-4eac-b625-dc470469fa6f.md) · *ft*
+- [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](c6b42307-1947-42f1-b40d-bac1b93d0f3f.md) · *ft*
 - [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](cc74b809-a3ea-4f3c-ab0c-7fbd6343bed8.md) · *ft*
+- [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](f1dfca56-d094-44ab-889e-71402606eea6.md) · *ft*
 - [News updates from October 9: Oil prices rebound, EU to order Illumina to sell cancer unit](fff3a80a-ebaf-461d-8da1-8940ad2bf147.md) · *ft*
+- [Letter: Remember, UK taxes pay for Scots policy innovation](cad7c6eb-7718-43bc-9d88-b7f932dfc354.md) · *ft*
 - [Letter: For Beijing, a Korean-style takeoff is probably unlikely](868302a6-f3bf-49dc-b24b-e8efff7a7923.md) · *martin-wolf*
 - [Letter: Latin America must be able to develop free of US-China rivalry](d8ad9d11-bd84-4bee-b46a-2029feb12a8a.md) · *ft*

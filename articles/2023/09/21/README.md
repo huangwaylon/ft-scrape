@@ -1,11 +1,12 @@
 # 2023-09-21
 
-178 articles · [September 2023](../README.md)
+191 articles · [September 2023](../README.md)
 
 - [Rishi Sunak announces U-turn on green policies](cccacf08-b378-48c0-9059-3e33b4586888.md) · *ft*
 - [Foreign investors still shunning China despite signs of upturn](0b8373a9-3f0e-41c4-9a5d-c816d0c8f9f9.md) · *markets* (equities)
 - [UK public support for ‘big government’ hits record high](9b2d0a2f-cb22-4575-9d57-31977a8c5c52.md) · *ft*
 - [Consumer groups put more value on security](93f23e86-7103-4b3e-88a6-af61280588e8.md) · *technology*
+- [Carmakers in UK to face EV sales targets despite delay to petrol vehicle ban](1d3201e1-bfbf-4eb2-aca1-06c83d87b1e6.md) · *ft*
 - [Wanted: another 3mn cyber professionals](7c048b07-4e4b-4f54-8aa4-dcde1ee71a13.md) · *technology*
 - [AI: a new tool for cyber attackers — or defenders?](09d163be-0a6e-48f8-8185-6e1ba1273f42.md) · *technology*
 - [Five easy wins in cyber security](d1d9aaab-edbf-4ca2-a90b-bc9332f73dd4.md) · *technology*
@@ -49,11 +50,13 @@
 - [Interest rates as it happened: UK and Switzerland surprise investors](1d37bcbf-46be-4328-99ea-32712e4af479.md) · *ft*
 - [Interest rates as it happened: UK and Switzerland surprise investors](1ee077a3-12e0-41a8-bfa6-3b711c309e26.md) · *ft*
 - [Interest rates as it happened: UK and Switzerland surprise investors](3bdb73d6-3689-4c53-bb51-9ab2b3ab67f7.md) · *ft*
+- [Interest rates as it happened: UK and Switzerland surprise investors](43c561ba-0161-49d1-aa43-64ac4871907a.md) · *ft*
 - [Interest rates as it happened: UK and Switzerland surprise investors](4400d1d6-7ebd-422e-9650-e2abb7f456e1.md) · *ft*
 - [Interest rates as it happened: UK and Switzerland surprise investors](4d9e12cc-410b-4c70-84ba-e3e2c17108e1.md) · *ft*
 - [Interest rates as it happened: UK and Switzerland surprise investors](52079e46-3e80-42fc-b55b-475633789531.md) · *ft*
 - [Interest rates as it happened: UK and Switzerland surprise investors](55d87161-d419-4dca-b91b-b29ad27bc169.md) · *ft*
 - [Interest rates as it happened: UK and Switzerland surprise investors](5888e087-4061-4133-971c-932cd826b025.md) · *ft*
+- [Interest rates as it happened: UK and Switzerland surprise investors](5ad5636b-77bd-4849-9b22-f15a22eff311.md) · *ft*
 - [Interest rates as it happened: UK and Switzerland surprise investors](5bbb60c0-4a7b-470c-915c-4924314ab52d.md) · *ft*
 - [Interest rates as it happened: UK and Switzerland surprise investors](63551336-a2b4-47f6-9d29-b6c55ae1afb0.md) · *ft*
 - [Interest rates as it happened: UK and Switzerland surprise investors](6518d580-0d37-4878-9e7a-9e4236e91ba9.md) · *ft*
@@ -78,6 +81,7 @@
 - [Yeah about that open IPO window . . .](1f4f2c37-d57d-4b18-a40d-929e1e1b5002.md) · *alphaville* (markets, equities)
 - [Indonesia’s battery travails and China’s EV largesse](c296c9b7-2b35-43a6-8e1f-0c5fbdae497c.md) · *technology*
 - [Poland signals halt to Ukraine weapons transfers amid trade dispute](0a4a460b-744c-4bcf-943a-2ed852718fef.md) · *ft*
+- [US Treasury yields climb as Fed worries spark global sell-off](63eae14b-4fc0-4827-aa49-043d986f060e.md) · *markets* (equities)
 - [Tories are stuck in a short- and long-term crisis](a77fff0c-6f14-4552-bc09-9295d04dfd34.md) · *ft*
 - [Russia targets Ukrainian cities in pre-dawn missile attack](7c7090e2-26f4-4499-9711-62575f486e96.md) · *ft*
 - [SoftBank finance chief criticises S&P for lack of credit upgrade after Arm deal](fbe559fc-2883-46a5-afdd-99308c57261f.md) · *technology*
@@ -97,6 +101,7 @@
 - [Tech remains central in ‘hot peace’ between China and US](4dda44db-1795-4c1c-8e77-bd7fcaba3a71.md) · *technology*
 - [Turkey raises interest rates for fourth time since June](bede6cb2-8812-41bb-9700-ba78408a3eaa.md) · *ft*
 - [Frieze reveals highlights, from £15mn Freud to stone-age axes](808bc97b-28b9-4061-98c0-270a5af6f3a2.md) · *ft*
+- [Brad Mehldau live review — jazz piano with unique interpretations](594450ae-49f7-46f5-9b6a-4a7abf7e2219.md) · *ft*
 - [Slovakia to drop ban on Ukrainian grain imports](d699a3c4-2ea2-4648-833e-e3b3aea27848.md) · *ft*
 - [Kokusai Electric: Japanese listing arrives in time for chip boom](aa2a4dd6-211c-4520-b753-5d58006dd44f.md) · *markets* (lex, technology)
 - [Bundesbank warns eurozone must avoid entrenched inflation ‘at all costs’](db427b82-394c-414b-8aee-33f7456e03f2.md) · *ft*
@@ -107,6 +112,7 @@
 - [Rupert Murdoch steps down as chair of Fox and News Corp](15bbf59d-c0de-48d4-afd3-cebc9c254f46.md) · *ft*
 - [ITV’s Carolyn McCall blames ‘stagnant’ UK economy for advertising downturn](09f75d81-0d30-4a05-8f8e-36210be2528a.md) · *ft*
 - [Back into the active/passive trenches](c93a12ae-ee38-4826-b1ae-51717cd4fe64.md) · *alphaville* (markets)
+- [The Abuse of Power — Theresa May points the finger of blame](138dbf99-b25f-432f-b258-7b86e55445f7.md) · *ft*
 - [Cisco agrees $28bn deal for cyber security group Splunk](3c8c26b5-47b0-46dc-baff-1cd1cc6579a6.md) · *technology*
 - [UK banks: valuations disappoint despite rising profits](bbf140a6-253b-4c34-af6f-e0802b25199f.md) · *markets* (equities, lex)
 - [Russia puts squeeze on oil market with diesel export ban](5f07bec3-c219-4223-a4ab-7597c1a87e26.md) · *markets*
@@ -139,9 +145,11 @@
 - [How net zero became an election issue around the globe](f6667506-d38f-43c2-8e75-b39c72112a41.md) · *ft*
 - [‘Vibrant and electric’ selection makes Booker prize shortlist](f599f376-d394-41dd-b967-8ad0b2ee8b2c.md) · *ft*
 - [Rishi Sunak plans to overhaul A-level system with ‘British baccalaureate’](d62fde2b-0803-4211-805e-4bd571714600.md) · *ft*
+- [Well, actually: Our ‘Dumb Money’ movie review](52c9498d-92ce-42f1-9a34-39bd3ab93505.md) · *markets*
 - [Rachel Reeves: From the OBR to new fiscal rules, we will bring back stability](9c1eea5b-4fcc-4828-bd8a-f6e63cfc5b5b.md) · *ft*
 - [Labour vows to strengthen UK’s fiscal watchdog](e4096779-dcdb-4cf0-9f28-da9ccc89841a.md) · *ft*
 - [Cross-border cargo trains disrupted as US strains to contain migrant rush](db332138-e91f-4271-b100-be44d9b25e8c.md) · *ft*
+- [FirstFT: Rupert Murdoch marks end of an era and hands over reins to son Lachlan](2856f547-cfa6-46cd-aeb4-42211aff4d51.md) · *gillian-tett*
 - [US climate chief rails at Asian coal as geopolitical tensions shadow UN summit](b756cb59-09e2-4c3f-af58-720ac178f58e.md) · *ft*
 - [Correction: US interest rates](f0bb95fa-c024-49d5-ad6f-621fe166a3e0.md) · *ft*
 - [FT Crossword: Number 17,529](76e4ef63-5d9f-495d-a881-b2a9370c3dcb.md) · *ft*
@@ -155,12 +163,17 @@
 - [Joe Biden raised Canadian Sikh’s death with India’s Narendra Modi at G20](54721d57-fe1b-4d28-ab9b-a664f110770b.md) · *ft*
 - [News updates from September 22: US senator Menendez indicted, Bank of Japan maintains ultra-low rates](001ad953-a56a-4857-a2dd-9c995bc57bc8.md) · *ft*
 - [News updates from September 22: US senator Menendez indicted, Bank of Japan maintains ultra-low rates](2237358e-9c81-459d-b3f1-dbbe31fbaec7.md) · *ft*
+- [News updates from September 22: US senator Menendez indicted, Bank of Japan maintains ultra-low rates](228c952e-6efe-4cd7-a7bd-9d77334ae9d6.md) · *ft*
 - [News updates from September 22: US senator Menendez indicted, Bank of Japan maintains ultra-low rates](2a13f884-eedc-4185-904a-49d3bdab7edd.md) · *ft*
 - [News updates from September 22: US senator Menendez indicted, Bank of Japan maintains ultra-low rates](2bab4978-3570-401b-8b6b-72d6e9c7a634.md) · *ft*
 - [News updates from September 22: US senator Menendez indicted, Bank of Japan maintains ultra-low rates](2ebf2cd8-82c6-4fe7-a601-200de963a4d8.md) · *ft*
+- [News updates from September 22: US senator Menendez indicted, Bank of Japan maintains ultra-low rates](3899bfe6-313f-48f5-bde2-5741c5f2c3fc.md) · *ft*
+- [News updates from September 22: US senator Menendez indicted, Bank of Japan maintains ultra-low rates](44f07c9b-22ff-46c9-b3b9-7d191658c244.md) · *ft*
 - [News updates from September 22: US senator Menendez indicted, Bank of Japan maintains ultra-low rates](4581d84e-fe61-49e1-962e-3a6533df0266.md) · *ft*
+- [News updates from September 22: US senator Menendez indicted, Bank of Japan maintains ultra-low rates](4a2f9c91-063f-44e1-bb9c-b5a055de016e.md) · *ft*
 - [News updates from September 22: US senator Menendez indicted, Bank of Japan maintains ultra-low rates](558d7fbc-4ac1-4356-b2c7-c7ffbe6cc0c5.md) · *ft*
 - [News updates from September 22: US senator Menendez indicted, Bank of Japan maintains ultra-low rates](62a805f0-4abe-4c06-9748-44c2c51f0d97.md) · *ft*
+- [News updates from September 22: US senator Menendez indicted, Bank of Japan maintains ultra-low rates](677645b9-1b45-4335-8cb9-14dfe6d1b300.md) · *ft*
 - [News updates from September 22: US senator Menendez indicted, Bank of Japan maintains ultra-low rates](68cda15a-e677-4bd5-8bd1-fd5297287c35.md) · *ft*
 - [News updates from September 22: US senator Menendez indicted, Bank of Japan maintains ultra-low rates](6cd5e3a4-5b78-489a-8c77-c4b1bc4d337e.md) · *ft*
 - [News updates from September 22: US senator Menendez indicted, Bank of Japan maintains ultra-low rates](733930aa-a1b0-401d-b933-6f436bf5d636.md) · *ft*

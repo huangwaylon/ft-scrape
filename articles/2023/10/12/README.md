@@ -1,8 +1,10 @@
 # 2023-10-12
 
-126 articles · [October 2023](../README.md)
+184 articles · [October 2023](../README.md)
 
+- [Nasa reveals asteroid dust from Osiris-Rex mission](66308cb4-4e35-4d65-ae3d-e28de8986e4d.md) · *ft*
 - [Neil Shen plots global expansion for Sequoia’s China spin-off](6e3b6905-0b0f-4215-80a4-4082cb899966.md) · *technology*
+- [Water worries test Northern Ireland’s stagnant politics](3bfecbd2-d160-467d-80e6-e44971cd18e8.md) · *ft*
 - [China bars brokers from opening offshore trading accounts](5df833ab-0a84-4e6c-b2bb-497bf15407fc.md) · *markets* (equities)
 - [Hamas is not Israel’s only concern](fe4187de-6223-41b0-81c3-4042677344e9.md) · *ft*
 - [AllianzGI unrattled by surge in ETF popularity in Taiwan](d7a97213-94f8-4c27-8325-ae10b69df352.md) · *markets*
@@ -11,12 +13,18 @@
 - [The UK’s bunged-up planning system won’t be easy to unblock](59dc9714-9915-4eac-8e9c-0b48a218751b.md) · *ft*
 - [The case for a sterling squeeze](1404d625-b4c4-472a-904f-f778a632c8c7.md) · *alphaville* (markets)
 - [Europe’s first ‘lift free’ ski resort](c0b661a4-b6ad-418b-98f5-0fe2c17c9736.md) · *ft*
+- [UK house prices drop 13.4% from peak in real terms](3effe9ea-19ba-4239-af04-0ecb80a6e532.md) · *ft*
 - [Pink Snow: news from the slopes](f6c55e10-d97a-423c-9e8e-f8211549f3bd.md) · *ft*
+- [Luxury groups bid farewell to the ‘roaring’ pandemic years](13cd640a-aeac-4333-9da4-1ee8cb2943ba.md) · *ft*
+- [25 ski trips to book now](6386ad48-76f1-46f5-bdc3-8f44e4a8acb6.md) · *ft*
 - [Hamas is not Israel’s only concern](b014e7cf-6cb4-4a84-ab9b-47d746715389.md) · *ft*
 - [EU becomes ‘real player’ in debt markets but faces investor scepticism](85ed3082-483a-4637-b755-41844ed0c95f.md) · *markets*
 - [Labour aims for repeat of historic by-election triumph as Tory support weakens](b9a743ac-a7dd-4806-a461-b457df8e3999.md) · *ft*
 - [Where are the women designers?](5bb8a756-54e9-4968-a80b-67d93323fc0e.md) · *ft*
+- [Central banks still need to justify the case for ‘higher for longer’ rates](65d5757e-ebec-42df-9f67-31fc3304d9d0.md) · *ft*
+- [Military briefing: ‘Everything you can imagine and worse’ awaits Israeli army in Gaza](55d70ab0-f18f-4de7-a4c9-0e14a717ea2a.md) · *technology*
 - [Avoriaz: a ski city in the sky](c1bf00d2-7de1-4c57-b972-91ca6aa1738a.md) · *ft*
+- [Red, juicy, heat resistant: the hunt for a climate-proof apple](196c65d5-60de-41c6-9b2d-1c615148d341.md) · *ft*
 - [‘Bottom of barrel’: Ukraine’s counteroffensive at risk from US aid delays](793e53c6-dd44-4b78-8f22-009a17c724e9.md) · *ft*
 - [Sunak’s green U-turn dismays sustainable investors](de793144-99ff-47b6-b419-6fd415d202fa.md) · *markets*
 - [SEC poised to shine light on short selling with stock loan disclosure](3a4d0dfb-5091-4846-81ae-23d3de9a8ceb.md) · *equities*
@@ -24,22 +32,32 @@
 - [Behind ExxonMobil’s contrarian $60bn oil bet](f389210f-ea4d-492d-b562-62aadd6ddc42.md) · *markets*
 - [The mystery of the Adani coal imports that quietly doubled in value](7aadb3d7-4a03-44ba-a01e-8ddd8bce29ed.md) · *ft*
 - [Gear guide: what to buy skiers this winter](b2bb98fe-1e6b-4913-8f51-a6dcdc078d6f.md) · *ft*
+- [Teju Cole: ‘Fiction has to touch on your bruises’](42521345-b105-42ad-a7f0-2c55bd756b1b.md) · *ft*
+- [Why Europe’s economy is forecast to remain in the doldrums](bc32808b-ed72-48d7-b54a-8065c9c73704.md) · *ft*
 - [FTAV’s further reading](87877914-4d72-41f6-a05b-67f844afa77b.md) · *alphaville*
+- [The multipolarity thesis: the verdict of Unhedged and Chartbook](46911803-0042-471d-ad3e-89f88e3379d8.md) · *unhedged* (markets)
 - [Sri Lanka reaches preliminary debt restructuring deal with China’s Exim Bank](b1f6f3fa-13cd-43c6-a95a-aff1d629d478.md) · *markets*
 - [KPMG fined a record £21mn over ‘textbook’ failures in Carillion collapse](7760aa6a-3c0b-4fde-b44f-98815773980e.md) · *ft*
 - [Global water cycles are ‘spinning out of balance’, weather agency reports](a8c1b4cb-e7ec-4dd7-9eac-8adc2d874a96.md) · *ft*
 - [The regulatory nightmare of TLAC](cdb336b6-07ff-4775-b21e-45998cb539a4.md) · *alphaville*
 - [Apollo to buy Wagamama owner in £506mn deal](13ae7cce-e9a3-45be-bd0a-4ce52809f286.md) · *markets*
+- [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](01c79c67-89a4-4f85-83ac-0df9fcbbce84.md) · *ft*
 - [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](0735357d-bb6a-46d1-9679-8d6d48eb6eb3.md) · *ft*
+- [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](1ed0c9b3-20ee-4e35-a02d-7610ca3704b1.md) · *ft*
+- [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](22856d41-0a24-463c-b4b2-0174997636b2.md) · *ft*
 - [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](3848e705-cb44-4729-a1c2-f646de514812.md) · *ft*
 - [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](3cc965dc-22a5-497d-ac9c-6a93d466f252.md) · *ft*
 - [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](4693860e-8bda-49f9-a2db-bf4a9f5fb4de.md) · *ft*
 - [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](4c486165-2ce9-4ec2-a8a8-7b50447773cc.md) · *ft*
 - [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](4d7405cc-5ffa-4b82-a1d0-67e57560d45a.md) · *ft*
 - [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](5378a51f-24d9-4b54-b1f9-8a39453d3a37.md) · *ft*
+- [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](5fb021e7-d6e9-4ced-97e4-39fb59d27a9e.md) · *ft*
+- [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](6569041d-3811-4657-bb57-06ca451cd0d4.md) · *ft*
 - [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](66c65a18-1b00-4afe-b36e-5ba18699eb03.md) · *ft*
 - [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](71324f8b-91af-4f2c-bda1-44d91fc9e68d.md) · *ft*
 - [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](71c73e22-39ba-42dc-966f-a0518bac5699.md) · *ft*
+- [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](74a99c6f-7020-4f22-a2bf-a536180ffc89.md) · *ft*
+- [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](7b3ecc2a-7761-4246-b782-e2b2f6f42c30.md) · *ft*
 - [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](7f71d8a8-2bb3-4fee-8506-af7e42b7044b.md) · *ft*
 - [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](7ffdbacd-18be-4be3-aad2-458d16c03c88.md) · *ft*
 - [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](80cae1d4-b82b-4e8a-8fa5-c16341b0d1e0.md) · *ft*
@@ -47,24 +65,35 @@
 - [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](938dfc1d-8424-4b4b-bd67-ebc14ef0bdb3.md) · *ft*
 - [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](a166dfe5-00f8-464e-8119-599b2a9cd69c.md) · *ft*
 - [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](ab4f3fa4-d1c2-4987-9e65-156675189f60.md) · *ft*
+- [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](c397c561-decb-49cb-bf7b-45c70316f2d7.md) · *ft*
 - [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](cc5acba3-034a-463c-b4db-90bb8d7ed6a2.md) · *ft*
 - [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](e3021df3-e318-40d1-bfd0-3e6b51472ee9.md) · *ft*
 - [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](e5a933b0-6b4c-4fef-8caa-16cb56732ec0.md) · *ft*
+- [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](f54a14a6-b5b5-42ab-9183-dff0f6e0db46.md) · *ft*
+- [Day six of Israel conflict as it happened: Blinken plans Middle East tour to prevent conflict ‘spreading’](f7d0531c-138f-4f77-94af-422ac0133da8.md) · *ft*
+- [Huawei’s comeback and Japan’s time to shine](52f1b912-899f-40b4-adde-e418fe706678.md) · *technology*
+- [Rates decisions ‘finely balanced’, says Bank of England chief economist](5feb5487-f18d-497b-8daa-6bdb7a9086cd.md) · *ft*
 - [Google: searching scrutiny poses $20bn threat to Apple payouts](1e42df01-e117-4910-a9b6-3fc3ce818e58.md) · *lex*
 - [China banks: intervention hints at dark times ahead](54544fe1-02d3-424e-943f-ec99a771a443.md) · *lex*
 - [Competition watchdog launches probe into TV groups including BBC and ITV](8bf151e6-96fc-4fde-bda5-d5d81ed5ff92.md) · *ft*
 - [US inflation higher than expected in September](177d2346-8b74-4e98-9bd3-fd61585cc78a.md) · *ft*
 - [Bernie Ecclestone pleads guilty to £400mn tax fraud](fe4aebde-0917-48a7-b646-502389d2f08a.md) · *ft*
 - [Hamas war stirs Arab world’s antipathy to Israel](aad9fb2d-3fc5-48de-b79b-8d4971e36c10.md) · *ft*
+- [Mountain, London: ‘Truly fascinating’ — restaurant review](5dddbaa9-f40b-43ce-bc5e-534fcde4cee4.md) · *ft*
 - [The Disneyfication of the national brand](f358b4dc-3fc0-4475-b5c8-0a4d58137033.md) · *ft*
 - [Three ways to think about the future world economy](cf38927e-6685-425d-b696-37645b638433.md) · *ft*
+- [Made in Qatar](48f7ebeb-bb24-4376-8816-39b7bc2cb5fd.md) · *ft*
 - [Want to join the FTAV Pub Quiz but don’t have a team? Read this](abc0ba90-7431-46e9-ac17-eb7a421692e8.md) · *alphaville*
+- [UK launches consultation over crackdown on disposable vapes](460524ab-94d3-4d68-914f-1f68e3752450.md) · *ft*
 - [What do Metro Bank’s financial woes mean for customers?](7a26a264-04ef-4f38-b7ba-869d9128028b.md) · *ft*
 - [Germany promises military aid to Israel to avoid ‘apocalyptic’ conflict](9b1d9eb9-568d-410b-aeae-eed876e34c98.md) · *ft*
 - [David Grossman: Israel is in a nightmare. Who will we be when we rise from the ashes?](50f33279-d637-426c-bb8b-3ce3965c14f3.md) · *ft*
+- [Ikea returns to cutting furniture prices as inflation pressure eases](fc5021b3-44ac-47ba-9c27-2323acdb071e.md) · *ft*
 - [Jon Fosse’s A Shining — light in the darkness](1311327b-256c-4aa8-8f27-cae17fa8e822.md) · *ft*
 - [Vanguard funds invest in China military groups, report says](a37c6b7c-bec1-457b-8125-a3dbe2a8a275.md) · *markets*
+- [Spy masters — the hidden lives of Ian Fleming and John le Carré](d6b20a23-6c33-44be-bf1d-e0789a8d65bb.md) · *ft*
 - [Prisons are reaching bursting point in England and Wales, ministers concede](17b0c073-d726-437b-ba9e-7f2475b75741.md) · *ft*
+- [Hospital waiting lists hit record high of 7.75mn in England](ffedbdff-e7f8-419d-97ee-60b7b530220e.md) · *ft*
 - [It’s not just London: the struggle to reanimate Europe’s IPO market](4276389d-27d2-4413-8603-9279569a990f.md) · *alphaville*
 - [Employment soars to record high across advanced economies](7ab8657e-970f-4cee-ab1b-ea2ee4194b20.md) · *ft*
 - [Russian rouble rebounds after Kremlin brings back capital controls](6aa50bfc-359c-49b7-8561-9bdc268abb61.md) · *markets*
@@ -77,35 +106,59 @@
 - [Antiparos, an upscale antidote to overcrowded Greek islands](4d73d27f-2266-439e-a9e3-4bdebf2bf1bd.md) · *ft*
 - [US sanctions two oil tanker owners for violating Russian price cap](9d350e2e-e974-4ce9-8a84-9e70f9fc791b.md) · *markets*
 - [Frieze fairs open in style with big-hit art sales](6ea1bbf3-78b6-4e04-83bf-a8649679993a.md) · *ft*
+- [FirstFT quiz: the week in news](74963005-17d3-4d3e-8f2f-6c3fa4def9a4.md) · *ft*
 - [European gas prices soar on global supply disruption fears](29ac8ac5-539e-43e3-b6eb-e86916fc5059.md) · *markets*
 - [Israel-Hamas war prompts rare call between Iran and Saudi leaders](05328755-6990-4d00-830b-c537b078f0cc.md) · *ft*
 - [The Miracle Club film review — Maggie Smith brings gritty severity to Lourdes pilgrimage comedy](fbaf4d7b-43d0-4a8d-b3d3-54bf32320b9d.md) · *ft*
 - [Smoke Sauna Sisterhood film review — magnificent visual poetry from Estonia](aadd2483-6d39-445c-8c9e-15c794006099.md) · *ft*
+- [Dalíland film review — Ben Kingsley is touchingly agonised as the Surrealist maestro](7d7bc32b-b7af-4caf-9dd8-561991f74ed9.md) · *ft*
 - [Silver Dollar Road film review — sobering story of a black community in North Carolina](ba84fdad-f850-475b-87ca-0df33b4f16b1.md) · *ft*
 - [Cloud busting will mean a messy time for tech regulators](a899d150-af30-44a4-8da2-4768eb75023d.md) · *technology*
 - [EU relations are the missing piece of Labour’s growth plan](9312907d-af1d-4c3b-b746-b7acb64aff2f.md) · *ft*
+- [Sculptor sticks with Rithm deal after sweetened offer for hedge fund](31760302-e721-4b50-8e1d-86e2cdebcbf6.md) · *markets*
+- [Bridge: awareness of entries, avoidance play, and hand reading bamboozle uneducated robot](28304142-051e-4d91-83f5-c395013d7b47.md) · *ft*
 - [AMC boss Adam Aron was victim of blackmail attempt in catfish scam](ccb41553-9068-42cc-a9fb-91886a7e6a67.md) · *ft*
 - [Barclays/Jes Staley: risk-seeking habit lingers on in bank’s structure](e9249404-9eb3-4d2f-9896-3c21825522c6.md) · *lex*
 - [Ericsson/Vonage: counting the cost of a poor call](420b28ad-6ca0-48c4-a420-373c15711293.md) · *lex* (technology)
 - [How rising conflict is reshuffling global supply chains](98766d3f-65ad-41c0-84cc-9b6e2757a17c.md) · *gillian-tett*
 - [Sculptor Capital: grey areas cause grey hairs in messy bidding war](b5326430-18c0-43a4-9fda-5ccc30707de1.md) · *lex*
+- [Endangered flora and fauna to emblazon new UK coins](4128ea74-379f-476f-a73e-d23c299cdf94.md) · *ft*
 - [EU opens probe into Elon Musk’s X over Israel-Hamas war misinformation](a4ab23c7-977a-46b1-8d00-33923ceaee89.md) · *technology*
 - [The lessons from Metro Bank’s struggles](18f173e8-2d10-4a7d-bb47-b4c01f29dced.md) · *markets* (ft-view)
+- [Cost of London-to-Birmingham leg of HS2 jumps by a fifth to £54bn](34355227-b73f-4d27-9ba9-9b2a05a9355b.md) · *ft*
 - [US senator Robert Menendez accused of conspiring to act as an agent of Egypt](afb59997-f4be-499a-a0c1-5b747126cd89.md) · *ft*
 - [FDA issues ban on RJ Reynolds menthol-flavoured vapes in US](c8d0b39c-0edd-4400-8640-35078a601516.md) · *ft*
 - [Western allies back efforts to tap profits from frozen Russian assets](78692f48-bca5-49fb-bca0-fa103e5df58a.md) · *markets*
 - [UK to deploy naval task group to eastern Mediterranean](a91f5f32-6f1e-4684-952f-91032c8c1ae4.md) · *ft*
+- [Gaza on the brink as air strikes and shortages leave no safe place](c954c928-fa37-42f1-8734-0299453b4ecd.md) · *ft*
 - [Public problems for private equity](5d61d270-c17f-43e5-befe-9743a98b703f.md) · *markets*
 - [India and Pakistan face off in rare clash at Cricket World Cup](fe168db2-0574-4c96-8b2d-e751e556de2c.md) · *ft*
+- [Public problems for private equity](d1a63b82-d659-4b87-b859-a6d1c123cf26.md) · *ft*
 - [PGA Tour to weigh outside investors as talks over Saudi tie-up continue](97ac05c0-296a-43a7-a526-eab1adf7d43e.md) · *ft*
+- [‘That seems pretty bad’: Bankman-Fried jury hears tape from Alameda’s final days](2be2c28b-a920-483f-9b74-b873409c778e.md) · *markets*
+- [FirstFT: Israel tells 1.1mn people to leave northern Gaza](b7a453cd-aa10-432b-936a-6b288892d4b0.md) · *ft*
 - [Deutsche Bahn nears sale of red London bus operator Arriva](59763935-8865-4677-9af3-34d98af62a3d.md) · *ft*
+- [US lab-grown diamond producer files for bankruptcy](cf288769-2af9-4bc2-bbd9-b1182d93c62f.md) · *ft*
+- [FT Crossword: Number 17,547](fe8961b3-0e36-4d60-b832-fe56e40ed8f9.md) · *ft*
 - [Letter: Let’s ban non-disclosure agreements everywhere](dda13037-6180-440c-8b61-7e0734e6c726.md) · *ft*
 - [Letter: You’ve convinced me — antitrust is a pressing issue](23034d92-ea23-4221-acd5-f45daa39f080.md) · *ft*
+- [Letter: In an imperfect world, the UN is only forum we have](38d37c16-1dbe-42ac-85d6-db8415fb79cc.md) · *gillian-tett*
+- [Letter: China’s vast population makes comparisons hard](5b784aa4-2337-4017-a88c-cbde2d70fd40.md) · *martin-wolf*
+- [Letter: Ukraine can link reconstruction with anti-corruption reform](0d4ba646-4aee-4cb6-aed2-7842abc29878.md) · *ft*
 - [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](04082634-1c83-4166-aede-2f2f5ec9ec39.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](0b6d3fe7-eba9-4a44-b839-a486b5f81bd4.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](0c9bfaa7-9de3-46ad-a27a-b436d7dee240.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](1281825a-fa53-4abc-9039-0ddfab2b2a7f.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](1ae4180f-f5ec-4e99-85c7-4601bb3a2a0c.md) · *ft*
 - [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](200089ba-f136-40cf-a0ed-4beefcc32dc2.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](2128d3c0-9b18-4a34-8926-7049a4a60e15.md) · *ft*
 - [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](21497308-1b98-463f-af28-dfedcff916dc.md) · *ft*
 - [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](2a01ee5b-304d-478d-9a63-328b1dae405a.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](2fee6e44-7070-4204-9324-215a6c7effea.md) · *ft*
 - [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](393293f5-66ee-4bab-9dee-f47372a72db7.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](4d9c2a37-22b2-41fb-8d77-5ada39b161d2.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](59c092c6-8bea-4090-af94-995086041973.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](5aecf751-36ff-4835-aac2-1db645f4284f.md) · *ft*
 - [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](5dc691f8-b8e9-409d-aca3-3e34df035038.md) · *ft*
 - [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](61016201-4ab8-4fac-bf97-3e4bb26adea2.md) · *ft*
 - [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](67338055-addc-4326-bb96-8f6c5f061a28.md) · *ft*
@@ -114,8 +167,13 @@
 - [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](6f614e5d-b9f5-4c10-868f-6dd5d9681f1b.md) · *ft*
 - [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](7c3ef0d5-dcc0-4b2f-a9f2-5069c3bad0ae.md) · *ft*
 - [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](80931140-51c0-4dd5-81b1-084af051d1a1.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](869dbbc7-feff-451b-8f9a-eb9cf8bdade6.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](88822b0c-16e6-44db-9f5c-255796db384d.md) · *ft*
 - [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](916392af-ce12-47c4-bb2e-9cc96241f58a.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](928f2754-3a22-45c9-aba4-dd52c58c9a10.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](9304e405-d84c-4667-bb5d-551e743c4e19.md) · *ft*
 - [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](a22be231-b5e7-4b40-8e93-a0c91137631c.md) · *ft*
+- [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](b5079a47-db73-4965-9bc7-b8b6f04df5bd.md) · *ft*
 - [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](c08d330c-1226-48b5-93c7-cc8ada90b1a1.md) · *ft*
 - [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](c2db9bf1-366f-44dd-89b4-5e34d3698e70.md) · *ft*
 - [News updates from October 13: Microsoft closes $75bn Activision deal, JPMorgan profits jump 35%](cff96e24-7625-412c-b81e-ac223a05a760.md) · *ft*

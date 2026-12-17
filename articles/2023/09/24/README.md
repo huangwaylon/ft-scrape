@@ -1,12 +1,13 @@
 # 2023-09-24
 
-77 articles · [September 2023](../README.md)
+78 articles · [September 2023](../README.md)
 
 - [‘What adjectives describe Xi Jinping?’ China’s new English textbook asks](0fe35beb-cb08-482b-a1b2-23a1de93fa25.md) · *ft*
 - [‘Robots can help issue a fatwa’: Iran’s clerics look to harness AI](9c1c3fd3-4aea-40ab-977b-24fe5527300c.md) · *technology*
 - [Polish far-right party jostles for third-place powerbroker role](080a68c7-e4d2-4814-915b-6b19b62e9b08.md) · *ft*
 - [Paternity leave in finance: ‘The more men do it, the less of a big deal it becomes’](1d0357e5-6f44-47de-867a-9e6772a59da8.md) · *ft*
 - [The Voice: a vote on indigenous rights divides Australia](40a5689c-2f00-411d-9fb4-b228567c5c08.md) · *ft*
+- [Brave new world: an architecture tour of central Milan](1f79ea9d-c635-41ba-8b71-188b7b0e6515.md) · *ft*
 - [Four extraordinary Latin and South American escapes](a3343e8a-34e1-4cc8-b18f-a068fcb837a5.md) · *ft*
 - [‘Dormant volcano’ returns to active duty to rescue Birmingham council](be4e44d7-b96c-4116-9fc2-8e426ad87bb2.md) · *ft*
 - [Private equity firms pivot away from traditional buyouts](84409cde-1197-49c9-bf88-dbe371e44313.md) · *markets*

@@ -1,6 +1,6 @@
 # 2023-09-12
 
-145 articles · [September 2023](../README.md)
+154 articles · [September 2023](../README.md)
 
 - [Vaccines rolled out for new Covid variant](debe2ef4-0571-4154-b8a8-4707229e2eb8.md) · *ft*
 - [US moves ahead with Iran prisoner swap and release of $6bn of frozen oil revenues](ec46ce21-99c6-4547-b4aa-2fc4bd3a3f11.md) · *markets*
@@ -38,6 +38,7 @@
 - [Money Clinic live: How to get a pay rise](6ac0b2f5-9040-497c-88c1-f3ca857a154a.md) · *ft*
 - [FTX update, Alameda P&L edition](2a4c6f2f-efdd-4487-b334-18532d908aff.md) · *alphaville*
 - [Metro Bank admits capital relief delayed](a84626c2-d912-4d05-b071-c38fd5310326.md) · *markets*
+- [What the spy saga reveals about UK-China relations](c6089260-6c5f-4194-aaf1-c3a990891865.md) · *ft*
 - [My perfect weekend in Paris: Le Collectionist’s Max Aniort](d094e0e8-799b-4639-acfd-b0cf5ec88109.md) · *ft*
 - [Hip hop hurray – a musical movement hits 50](327f0312-590a-4f96-b6c9-b83990e82e04.md) · *ft*
 - [US stocks fall as oil price hits highest level this year](583a5854-d07d-4fe5-b6af-db49faea20ef.md) · *markets* (equities)
@@ -47,11 +48,13 @@
 - [Ecuador’s mining and oil drilling bans to cost it billions in lost export revenue](3b8b1fd0-9c79-4a23-81ef-32ab13f666d8.md) · *markets*
 - [Ørsted faces reckoning over big bet on US offshore wind industry](248b7028-f237-4574-af53-3cbdd4f57066.md) · *ft*
 - [Primark owner warns of rise in shoplifting and abuse against staff](5acd1448-4e87-4718-8aba-cfd579091500.md) · *ft*
+- [German builders warn of crisis as they scrap record number of projects](add3030a-6e77-44f9-962a-cf0c1d98f104.md) · *ft*
 - [Italian sell-offs: state will keep fingers in many pies](b3895c57-b9cc-4916-9792-23c7eed11493.md) · *lex*
 - [Ten lessons from Zambia’s (incomplete) restructuring](304e907b-016d-4e8a-962e-e2e603ed7168.md) · *alphaville* (markets)
 - [Composer Jake Heggie on his death-row opera, Dead Man Walking](7b6d8a5e-6ec8-4058-9a03-99c36e21842d.md) · *ft*
 - [How to fund fusion energy](13a41189-cbc5-41a8-abac-8fdbfda11f44.md) · *ft*
 - [TotalEnergies extends cap on fuel price at French pumps](12af3c7c-f63f-4e9f-a33b-5e559adc01c3.md) · *markets*
+- [Théâtre de la Ville gears up for reopening with outdoor dance festival — review](c0f3a9c8-7b63-49b5-a59f-87d2bc318ea7.md) · *ft*
 - [Biden did too much with too small a mandate](1cf982bd-e40c-46bf-8c51-ea348edf1557.md) · *ft*
 - [Das Rheingold, Royal Opera review — Wagner’s epic drama of greed and fate flies by](1ade7938-7ecd-4cc1-b040-93bc0bf2a4b9.md) · *ft*
 - [Israel’s top court hears challenge to pillar of judicial overhaul](efce5453-208f-42af-b5a0-ab2205a66192.md) · *ft*
@@ -61,8 +64,10 @@
 - [England’s green watchdog finds ‘possible failures’ in applying sewage laws](fe739e79-ca9b-41ab-9895-314122da7ddc.md) · *ft*
 - [Another friendly Sri Lankan intervention](be2e1206-155b-4bc5-83e9-882802d25baf.md) · *alphaville*
 - [Renk plans Frankfurt listing to fund overseas growth](5ad857df-77f0-4f45-9dca-3545c739d4fe.md) · *markets* (equities)
+- [Kim Jong Un arrives in Russia for talks with Vladimir Putin on expected arms deal](ad449535-5c8b-4fb2-b0ae-2921cbd07589.md) · *ft*
 - [Smurfit chief defends switching main listing to New York after WestRock deal](42eed189-fe93-4718-990a-ecb29e05e9ca.md) · *ft*
 - [Ari Emanuel’s martial arts group TKO eyes $1bn earnings as it lists in New York](cbfd0d8f-7750-4e66-948e-c403b5ef6170.md) · *markets* (equities)
+- [Chinese property woes trigger ‘dramatic shift’ into US stocks](bb2763a2-b0d6-4370-83bb-792d077fdb7d.md) · *markets* (equities)
 - [Slug and Lettuce owner draws backlash over ‘dynamic’ beer pricing](f0934513-40e0-4028-909d-3f1683028d32.md) · *ft*
 - [Berlin considers stake in Thyssenkrupp marine unit to accelerate spin-off](ef2a46c8-f53b-4c91-b21d-96baa8633071.md) · *ft*
 - [RTX/MTU/Melrose: engine recall means risk now defines partnership](cfc237c1-d947-4142-994a-caae2ca99b81.md) · *lex*
@@ -70,6 +75,7 @@
 - [Angela Rayner pledges higher sick pay under a Labour government](962a7ebb-5ce6-4a61-aca8-a702417f1251.md) · *ft*
 - [Morocco vows to rebuild as hopes fade for more earthquake survivors](4301bb4e-26fd-42fa-8262-38c547f1200f.md) · *ft*
 - [IEA: backlashes mean oil and gas demand may not peak so soon](2a6e9de3-57d9-4fbf-99e0-18192aa51275.md) · *markets* (lex)
+- [Tesla: fantasy supercomputer projections boost stock](b47be4a2-e1e5-4dbf-86f6-609025b0f578.md) · *markets* (equities, lex)
 - [UK government weighs change to ‘triple lock’ to limit pension increase](b21b9f3a-6692-4a74-9e81-b0cb9d44c421.md) · *ft*
 - [What tennis can teach investors about risk and return](ecbc40ea-2f2d-4d41-b59d-ef0203baf003.md) · *markets*
 - [FBI investigates after MGM’s casinos and hotels hit by ‘cyber incident’](9dab4bf2-30cf-47c1-b95c-d57454ed9ef1.md) · *technology*
@@ -80,6 +86,7 @@
 - [We need the G20 — but what is it for?](53256c79-5d17-48f0-b604-80c28a2c1a48.md) · *martin-wolf*
 - [Republican House Speaker launches Biden impeachment inquiry](4060098c-f8f5-499d-bf75-9cc3d841b7a9.md) · *ft*
 - [UBS kick-starts Credit Suisse exit from Canary Wharf](4cf715ec-8260-4b1b-9a1f-95b4e9256891.md) · *ft*
+- [ECHR rules UK spy agencies violated privacy of Italian and US nationals](b026b623-fc6e-458a-bcd7-8b1aeed5bda2.md) · *ft*
 - [Soviet invasion of central Europe was a ‘mistake’, says Vladimir Putin](768a25fe-b171-4d1c-8283-5e225ee8572b.md) · *ft*
 - [Wells Fargo: asset cap lift will give valuation boost](4e3e0c3b-97ac-49ff-84c2-8bfd9402246f.md) · *lex*
 - [BP chief Bernard Looney resigns over past relationships with colleagues](b7b634e6-9fad-4c18-a66c-8050f1ed3565.md) · *markets*
@@ -88,6 +95,7 @@
 - [Rishi Sunak launched China reset despite alleged spy arrest](4014e560-3bc5-4e45-b78d-42646f484615.md) · *ft*
 - [Apple unveils iPhone 15 as it tries to lure consumers into upgrading](01d19702-9394-40c6-9451-388e3b34fc8b.md) · *technology*
 - [A Tale of Two Housing Markets](2bdd39c3-d98d-42e1-aff8-44776a557267.md) · *ft*
+- [Labour cannot fix UK through tax and spend, says Tony Blair](c39a9576-a8fb-416c-ad94-ba90b1e16a0e.md) · *ft*
 - [A Tale of Two Housing Markets](51dd1cea-aeb3-4f9f-a0fb-3a0c2325b2ee.md) · *ft*
 - [FirstFT: Kim Jong Un offers unconditional support for Russia’s ‘sacred fight’ in Ukraine](5120c4ea-83b4-46e0-9e1d-45232229e975.md) · *ft*
 - [Geography class: A northern English town looks to BAE Systems to help it ‘level up’](2163074f-e800-4531-8ad6-24045f21a622.md) · *ft*
@@ -143,6 +151,7 @@
 - [Letter: In climate crisis, discretion is better part of valour](d6a20af9-b0a5-4593-9012-661b60b7c2c7.md) · *ft*
 - [EY to create more than 1,000 jobs in Northern Ireland](95055e36-efe8-4428-8b4f-08f99d486552.md) · *ft*
 - [Letter: Let’s calculate pensions promise over a parliament](f4c21877-39f5-4099-97b2-c3a5b4331061.md) · *ft*
+- [Arbiter of corporate climate plans faces shake-up](dc48634e-c9e8-40d6-88a4-87450907ef94.md) · *ft*
 - [Letter: Territorial compromise is typically how wars end](71c670c2-19d8-4a65-b6df-8ad052cbb759.md) · *ft*
 - [Letter: To think — America could have been named Cuba](630b9ee0-f53c-41e3-9c88-2e930b6f4312.md) · *ft*
 - [Letter: Russians resident in the UK face fund manager discrimination](8dbf8529-70df-4458-b052-c11b9963d2b6.md) · *ft*

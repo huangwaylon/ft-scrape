@@ -1,6 +1,6 @@
 # 2023-09-13
 
-161 articles · [September 2023](../README.md)
+165 articles · [September 2023](../README.md)
 
 - [Parliamentary researcher denies spying charges for China](2a99cae2-a957-4e66-8407-295d150fa6e7.md) · *ft*
 - [China’s newest aircraft carrier prepares to take to the seas](8df104a2-61ea-4942-92cb-44f134624adc.md) · *ft*
@@ -86,9 +86,11 @@
 - [US bank reform is going backwards](eb0c389e-3b25-457f-ae3f-994827fb32f6.md) · *alphaville* (markets)
 - [Hot property: five homes for sale in New England](f1762597-8770-42e5-8608-3bf1eee03ce8.md) · *ft*
 - [Birkenstock: $8bn IPO valuation could lead to blisters](43f5755b-804c-4d89-b65f-8352e5d265bf.md) · *markets* (lex)
+- [Curtains, the window to the soul of your home](db2c9067-652d-4af4-bea5-8b7bbd383644.md) · *ft*
 - [The Architect — a powerful immersive drama marks the murder of teenager Stephen Lawrence](f87afe9f-a0e3-487b-b71c-dfa870b8a1ad.md) · *ft*
 - [Blackstone combines internal units as it sets sights on ‘next $1tn’](4b96b310-07f9-43c8-910f-aa7f431e05a8.md) · *markets*
 - [SocGen battles Clifford Chance over fallout from unpaid gold bill](bed7066b-702e-4793-bc02-9bcf4919c048.md) · *ft*
+- [Elon Musk and the dark side of geniuses in the workplace](e0694dfa-ec3d-48f1-bb32-d3723a4fecf1.md) · *gillian-tett*
 - [The race to save Ukraine’s abducted children](888ca4dd-7cda-4873-ab49-6df7ca1b1ad9.md) · *gillian-tett*
 - [Bonfire of the NFTs](caf40a55-8673-40d4-a10e-46778e207677.md) · *alphaville* (markets)
 - [American Airlines: bumpy economic landing set to jostle carrier shareholders](04fba0f0-7b76-434d-93d4-55bb583fe4c2.md) · *lex*
@@ -143,11 +145,13 @@
 - [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](a98ec2ad-b266-4e9a-ab79-d16204bc1810.md) · *ft*
 - [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](ac5e37a8-bc8b-4add-82bd-40dd27dacbba.md) · *ft*
 - [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](b8dd9a09-c768-443b-aa65-28adce3261e9.md) · *ft*
+- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](ba7a3f51-9576-4eb7-b189-9678c53edeea.md) · *ft*
 - [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](bb82a3e4-16a6-4ff8-b01f-9b38c34876c1.md) · *ft*
 - [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](c5e280f4-39e4-4876-bf5d-e7871adf61a4.md) · *ft*
 - [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](c78cdd68-8dc5-4638-a99b-c07cd417cf9a.md) · *ft*
 - [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](d490e857-7b64-4474-82f8-d8ba69816716.md) · *ft*
 - [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](d5c0a1a1-79d9-493a-ae5c-56af4879a617.md) · *ft*
+- [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](db6c6e65-e61b-4db3-b05e-5c98752ace96.md) · *ft*
 - [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](f36055af-1c3a-462f-9409-36cda49af77c.md) · *ft*
 - [News updates from September 14: ECB raises rates to all-time high, Arm shares jump in debut](f71b5352-edff-470f-86a5-8f35afb9e3ae.md) · *ft*
 - [Letter: Women who spurn big jobs deserve respect too](6672772f-ff39-4048-a40e-ff992a173546.md) · *ft*

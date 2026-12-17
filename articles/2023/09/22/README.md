@@ -1,6 +1,6 @@
 # 2023-09-22
 
-148 articles · [September 2023](../README.md)
+166 articles · [September 2023](../README.md)
 
 - [Letter: It’s not enough for Starmer to dia­gnose Brexit prob­lem](1a3f5125-e066-44c2-9844-c0695ed18010.md) · *ft*
 - [Letter: Why plebis­cites in Don­bas and Crimea won’t work](e5a05617-87c1-4823-bdd1-a5680d6a3ef0.md) · *ft*
@@ -33,7 +33,11 @@
 - [Generative AI: a legal revolution is coming — eventually](0f36eb4e-b90f-4ffe-befc-daf01829c182.md) · *ft*
 - [Standout examples of in-house lawyers’ work](5a3e4e8e-27ed-46e9-b9c3-acc4409007a3.md) · *ft*
 - [Kylie Minogue: Tension album review — Padam Padam sets unmatchable peak](e5f64734-dbf0-4e04-923c-24ac6fc2fb59.md) · *ft*
+- [Silchester-backed asset management boutique shuts its doors](3e7db89b-e85a-4b2d-b53e-a3e93876e927.md) · *markets*
+- [Doja Cat: Scarlet, album review — rapper puts freedom over fans with smart hip-hop](430b6bf2-5fe1-4f82-bd29-dbbeeb72710b.md) · *ft*
+- [Asahi chief warns climate change could lead to beer shortages](606b4b8a-d943-418f-a2c3-c6e8adc851cc.md) · *ft*
 - [Asynchrone: Plastic Bamboo album review — jazzy reworkings of Ryuichi Sakamoto’s music](aa405d7f-ddc8-493f-a362-42e046a8ee44.md) · *ft*
+- [Phoenix takes stake in Hambro Perks in push to invest pensions in private companies](5ceaf758-d480-4fb7-86ac-ac55108c5906.md) · *markets*
 - [Will oil price rally mean even higher air fares?](5d272c2a-da0e-41d6-a395-165aed7a154f.md) · *markets*
 - [Rupert Murdoch steps down](dd55d0dd-c499-489b-a56a-c25673837d96.md) · *ft*
 - [Lawyers face conflicting strategies for adopting AI](8dfad6b4-11e4-4724-bc6f-0a49e4b91ae9.md) · *technology*
@@ -59,6 +63,7 @@
 - [Decarbonising small businesses: too much demand and not enough supply](fdadee4c-6dcd-4b12-a08c-93924da69253.md) · *ft*
 - [How to host the perfect dinner party](11f9ead5-2ffc-4c1c-94c2-1de858476d7d.md) · *ft*
 - [Yen tumbles after Bank of Japan maintains ultra-low interest rates](def7e6ce-5808-435e-b826-e67237a1b8cd.md) · *markets*
+- [Why everyone loses from Poland’s Ukraine weapons tantrum](1eea0537-99c1-4f4f-aea0-cac4b203851d.md) · *ft*
 - [Fact-checking some dull bits of Elon Musk’s biography](096d1fca-3ee4-4750-8069-9bded7540fab.md) · *alphaville* (technology)
 - [FTAV’s further reading](1b387c8f-2c7c-4b3d-96f3-7f7cc0a6187f.md) · *alphaville*
 - [Bad correlation is back](afc90e17-253d-49a7-bc39-dc5fbe31e648.md) · *unhedged* (markets)
@@ -70,6 +75,7 @@
 - [Rishi Sunak’s worthy A-level reforms held back by fantasies on tax](9018226e-9932-4bb4-a602-3b0a67b0c516.md) · *martin-wolf*
 - [The best museum gift shops in the world](35ed22a5-f218-4f0e-bda0-af764acca02d.md) · *ft*
 - [An audience with Vanessa Redgrave](191e821e-a6ce-43c2-82ed-072a2065cc0d.md) · *ft*
+- [Artist Anthea Hamilton: ‘Camp architecture really hits all my buttons’](2573ad2b-eb5b-4911-b1e0-e34700f0676a.md) · *ft*
 - [What happens when an arts icon dies?](b932214a-4a2a-4acf-aa61-580c7d7d960e.md) · *ft*
 - [FTAV’s Friday chart quiz](b02f8282-f430-4abe-9ad0-c737a858f4d4.md) · *alphaville*
 - [UK recession risk increases as services activity falls](9a2492c0-2ca1-40cb-ba77-ab4414e81e98.md) · *ft*
@@ -94,28 +100,37 @@
 - [John Fetterman, dress codes and American anarchy](cbd5962f-0527-460d-915f-cc07c470ed98.md) · *ft*
 - [Populism could derail the green transition](b9912ffe-08dd-4653-863c-21885d727d20.md) · *ft*
 - [Brokers > Dealers](707a7421-e4fd-4172-985b-3a5ac9c2059b.md) · *alphaville* (markets)
+- [FT Weekend Quiz solutions](3c6da9cd-9f0f-4188-a041-2a6c4aa358ea.md) · *ft*
+- [Wall Street’s token crypto gesture](2f1badb9-9e13-4798-b12c-cd544694a5ee.md) · *markets*
 - [FT Weekend Quiz: Chrysler Building, the solar system and Cleopatra](ba843bee-72e3-4367-b3cb-246009b9f18a.md) · *ft*
 - [FT Weekend Magazine Crossword Number 658](b7eb9c69-e3ae-4929-b016-bc4c44af0e75.md) · *ft*
 - [‘Sustainable’ debt pioneer ditches controversial ‘blue bond’ label](68bcb820-c4af-42b7-84b7-ca2682af60ad.md) · *markets*
 - [Amazon to join peers with ads on streaming services](d9ade42c-939d-4e9c-a55a-60c0fac7dc04.md) · *technology*
+- [Russell Brand learnt his tricks in television studios](2e4d8b72-5d83-45bc-bdb3-ed6779fb931e.md) · *ft*
 - [US and China to launch economy and finance working groups to stabilise ties](e2ae5f3f-ac6b-4427-be87-8b815dd180ed.md) · *ft*
 - [Smartphones/China: homegrown rivals eye Apple’s market share](faf1e353-74be-4eb6-b4fc-43fa09f2a497.md) · *lex* (technology)
 - [HMRC boosts scrutiny of overseas accounts](69b297ae-7e64-4a6a-ac32-25afd699f158.md) · *ft*
+- [Italian debt: rule changes could put pressure on investors](310c18a0-35c7-48c4-b284-6d7bddd1c89d.md) · *markets*
 - [The slow, lingering death of the UN?](85fc76b2-ceb9-4417-90bb-95f3a61055eb.md) · *gillian-tett*
+- [Boys from the Blackstuff review — blistering Liverpool stage adaptation of the landmark TV series](5ac6d2a7-41fe-4221-bdb2-efdb7b561292.md) · *ft*
 - [Bold new programmes from Northern Ballet and English National Ballet — review](0aa60daa-40f9-4f06-a95e-5c7352f0cc5a.md) · *ft*
 - [Adevinta/Permira: low valuations in European classifieds catch private equity’s eye](8a4d8234-6173-46de-85fd-4d729ceb7e83.md) · *markets* (lex)
 - [US senator Robert Menendez indicted on federal bribery charges](0788201c-ec72-4ba2-810c-e77c34315295.md) · *ft*
 - [Is Rishi Sunak’s net zero U-turn a vote-winner?](f1f509f7-99a3-42d7-98a4-418f14c99b39.md) · *ft*
 - [Landlords welcome Sunak’s energy efficiency rule move](0b04d175-bbe7-4b61-afbf-ee6f37ec4455.md) · *ft*
+- [Investors blocked from betting on US congressional elections by regulator](4be45329-bd7c-4a3c-92b5-c6b4e442af30.md) · *markets*
 - [The Lex Newsletter: IPOs pop and drop](f29db698-1c69-4a03-b27f-f6c8d0a0bddd.md) · *lex*
 - [Microsoft/Activision: messy process yields a better outcome for consumers](00542059-09fc-4c83-8592-143e58592f40.md) · *lex* (technology)
 - [BuT wHO wILL bUy aLL ThE treASUrieS?!](8001a166-b02e-4d33-88a8-54a0553edf02.md) · *alphaville* (markets)
+- [Conservatives auction dinner with UK chancellor and golf with David Cameron](37a94622-3bb0-4f94-9f82-3f9af3a6f1bf.md) · *ft*
 - [Council of Europe urges UK to repeal parts of Troubles legacy law](f6cf77d0-b77a-46ca-afdd-9acc3aafaf2e.md) · *ft*
 - [US auto strike expands to 38 General Motors and Stellantis facilities](c0a9ace0-2a01-43e9-b13b-f3ce1195f99a.md) · *ft*
 - [A Flemish festival of flowers](9a4da0a0-c987-4b50-8d80-eeedf307c200.md) · *ft*
 - [The rise of the listening bar](7986510a-6300-419f-a090-bc0aa0459797.md) · *ft*
 - [Prada keeps up with the times and ahead of rivals at Milan Fashion Week](d5fca984-6c6b-4fee-84a2-d394e9c40b5f.md) · *ft*
 - [Marine Le Pen should stand trial for embezzling EU funds, prosecutors say](da82fa77-af72-40ac-aec6-a6c2af764438.md) · *ft*
+- [Booking accuses EU regulators of acting unlawfully in blocking Etraveli deal](460dfae0-5ded-4d62-93ba-e100e1363d82.md) · *technology*
+- [The tech IPO window is open, but not wide open](1ff4ca3d-6c8f-48fe-99dd-e8b6759f7d9a.md) · *markets* (equities, ft-view, technology)
 - [Crispin Odey faces first lawsuit over alleged sexual misconduct](acfd8141-ea81-43ca-9c72-e3010cf526f5.md) · *ft*
 - [Investors devour risky corporate debt in boost to LBO business](58618a73-7d37-43fc-87cc-6f21cb5d48c0.md) · *markets*
 - [Russian state TV promotes new Tucker Carlson show](5e204059-9455-4b77-a5f7-b5d7fd81e48f.md) · *ft*
@@ -130,6 +145,7 @@
 - [Why Rishi Sunak thinks his net zero gamble will revive Tory prospects](ccdecf15-33a8-4493-86f2-20d3fc434df5.md) · *ft*
 - [Russia plans to increase spending by more than 25% next year](e0aa40c4-c185-4974-b35c-ca2decca1128.md) · *markets*
 - [Battle of the Kurz movies: is Austria’s ex-chancellor plotting a comeback?](a47113c1-c96d-4c50-8b35-21ea4a38479f.md) · *ft*
+- [Lessons from the LDI debacle](4cc9e410-913e-4589-b32c-d4b03e4c45f9.md) · *markets*
 - [Lachlan Murdoch: now the leading man in a long-running family drama](9aa9ef88-3cd3-425e-87d3-ea00eea4aaf5.md) · *ft*
 - [Letter: Deconstructed butty will give anyone palpitations](426ac3a1-b587-4871-b738-bbf592312f3c.md) · *ft*
 - [Rishi Sunak considers move to ban smoking for next generation](b62856fe-fd6c-49bc-a7ce-4c3856a7ad8e.md) · *ft*
@@ -137,11 +153,13 @@
 - [Letter: How humans keep a seat at the table in world of AI](a96521f4-5d7d-4a63-945d-da0ba7db132e.md) · *ft*
 - [Letter: Hair shirts are fine, but let’s not sell Britain short](bade5319-9456-4c62-803e-1c4de3e2dcf7.md) · *ft*
 - [Letter: Why the leather industry is on a hiding to nothing](ac82d361-a838-4181-aa92-f8ecfcd8913e.md) · *ft*
+- [Letter: A more charitable take on BP boss who didn’t fess up](2e03563c-4d82-4686-961e-6814eabb15be.md) · *ft*
 - [Letter: Lovers’ tiffs and guitar riffs](9b9cb25c-c546-4e09-a19f-e6c23db52b90.md) · *ft*
 - [Letter: My nagging doubts about Amy’s Yiddish nickname](966a6d78-3b82-4b7a-ad75-0f66db4bc666.md) · *ft*
 - [Correction: Zegna revenues](0d35b688-73d5-478e-a063-5bff06476b6d.md) · *ft*
 - [Correction: London Community Housing Fund](0519a800-6404-4e99-b672-a8eae7942b41.md) · *ft*
 - [Letter: Musk, the Fall of Rome and the usurpation of the state](94952fde-f72e-4884-9bbe-83600020306d.md) · *ft*
+- [Jeremy Hunt plans Isa overhaul to boost share ownership](5849ad2e-2c11-4294-a334-f7c480f7a1eb.md) · *markets* (equities)
 - [What is it about men and the Roman empire?](bdbbcee8-07cd-40ee-980b-067d61f388d5.md) · *ft*
 - [When it’s time to dial down the volume](a829f45f-ca8c-4942-9dfb-29d727855ff5.md) · *ft*
 - [Winners don’t do irony](ad2c568b-e76f-40c8-92a9-5622a6b50776.md) · *ft*

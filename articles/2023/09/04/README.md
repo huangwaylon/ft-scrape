@@ -1,6 +1,6 @@
 # 2023-09-04
 
-163 articles · [September 2023](../README.md)
+169 articles · [September 2023](../README.md)
 
 - [Geography class: The Nimby tax on Britain and America](4e0aec12-68f4-4e43-8803-c070513fc32f.md) · *ft*
 - [Economics class podcast: Rishi Sunak’s dash for oil and gas](0945c234-4e5e-4bfe-b699-642caba474c1.md) · *ft*
@@ -32,6 +32,7 @@
 - [Gabon coup deals setback to France’s strategy in Africa](ff95df35-0526-472f-ae48-c8c028064237.md) · *ft*
 - [Wanted: skilled workers to combat the rise in cyber crime](1e56ff58-9840-4a7e-817b-00ea104b5e90.md) · *technology*
 - [Companies now need to be more careful in denials of wrongdoing](64f78ebe-bc09-42f7-8ece-8d1a77c38485.md) · *ft*
+- [Artist Catherine Opie on the Vatican — an outsider’s view of an arcane world](6e41cf41-a749-465b-b4c6-9823d2f4d01e.md) · *ft*
 - [Sleuths and suspense — best new crime fiction](555f213e-a2df-48bc-821d-4da1e8ab0311.md) · *ft*
 - [The high costs and slow take-up of virtual reality for employee training](1f71b21b-93b3-4057-91cf-0ac813187e29.md) · *technology*
 - [China fast-tracks approval of large batch of ETFs](c16a0091-ad36-4d01-bc03-4bc73d77b1a2.md) · *equities*
@@ -39,11 +40,13 @@
 - [How managers can support neurodivergent employees](c3901412-6331-46ae-9722-7d9c296f6e9f.md) · *ft*
 - [UK banks tighten up on work from home](5ca5f64d-afce-4ac6-bb40-d16746f4e116.md) · *ft*
 - [Remembering Ann Lowe, the unsung creator of Jackie Kennedy’s wedding dress](900ee3bf-f63d-4e68-86b9-7b36a360e171.md) · *ft*
+- [Energy supplier seeks to overturn new financial resilience rule](a099196a-d416-406c-9763-db214df703b3.md) · *ft*
 - [Six of chef Hélène Darroze’s favourite Paris restaurants](624edfa3-7006-4115-aef2-42b3df1835cf.md) · *ft*
 - [Why the electric vehicle battery race needs a recycling revolution](73138e84-701a-4e75-9ca8-7725d0867eb5.md) · *ft*
 - [The UK is at risk of running low on water. Why?](19caeb90-b5c9-46b2-9118-8d69d4c48d53.md) · *ft*
 - [LSE Group draws up plans for blockchain-based digital assets business](ce177de8-2828-4fe2-827f-1c25dcbc99ff.md) · *markets*
 - [BMW chief warns EU combustion engines ban is stoking price war with Chinese rivals](0bca2cc9-a17f-48f4-8d53-de7f696ff956.md) · *ft*
+- [The downsides of upskilling programmes](45a49797-e7fa-4819-ae22-87d0f65fff64.md) · *ft*
 - [The EU is poised for a giant leap towards further integration](2183b4a4-5ed8-4163-8d6a-a533bb0a3f8f.md) · *ft*
 - [The Changeling, Apple TV+ — thick with twists, turns and horror](f1f01863-861b-4a6e-85a4-b1afd2c9a0a7.md) · *ft*
 - [Secret paper trail reveals hidden Adani investors](324dbddf-5a16-46e6-98b7-903862eb301d.md) · *ft*
@@ -75,6 +78,7 @@
 - [And the winner is . . .](b603403a-2593-4851-9c8e-9b2e7b89a79d.md) · *alphaville* (markets)
 - [Biodiversity body warns of $423bn annual hit from ‘invasive alien species’](e574795f-77a6-4407-a7af-dbafe01f9494.md) · *ft*
 - [Ergomed/Permira: buyout group sees drug trial group as contract thriller](04b9d674-31f4-4dd3-84a0-87ea2d48e461.md) · *markets* (lex)
+- [Russia proposes joint naval drills with North Korea and China](807b232b-1652-4574-8368-ad7ced8d66d4.md) · *ft*
 - [The numbers behind London’s free school lunch scheme](cbcb7d44-67e6-409e-912c-157e6361f860.md) · *ft*
 - [Albemarle/Liontown: US lithium producer willing to pay up down under](89a4d966-da51-4bba-bb9b-3bb10f671463.md) · *markets* (lex)
 - [Chess: new England No 1 as world No 25 Nikita Vitiugov transfers](087d86de-92e7-48d1-882a-f979803c1489.md) · *ft*
@@ -102,6 +106,7 @@
 - [Apple and Microsoft fight Brussels over ‘gatekeeper’ label for iMessage and Bing](137d655b-c264-460f-bbe8-a269f0a3d8ac.md) · *technology*
 - [Here comes Russia’s corporate hit list](b4a473c4-b582-406f-82bb-c05a8130fe9d.md) · *alphaville*
 - [North Korea’s Kim plans to visit Putin in Russia to discuss arms sales, says US](11cc1d36-6783-4ab0-96d1-edd27d06b54d.md) · *ft*
+- [US High School Economics class: It may not feel like it, but the planet has many reasons to be cheerful](9372380f-0115-4a41-b2ce-1d748f0988cf.md) · *ft*
 - [US High School Economics class — Economist Kate Barker: ‘To tackle inflation we should put taxes up for the better-off’](81af9537-eb8e-4c28-aebc-9f72c5ce417b.md) · *ft*
 - [CVC to buy Dutch infrastructure firm DIF Capital Partners for €1bn](1b248294-ccf0-4d07-9766-7ffb563dfe31.md) · *markets*
 - [US High School Economics class: Cash is no longer king in Japan as use of coins drops sharply](fbec54d2-56a9-4996-9430-eb99e9ee2512.md) · *ft*
@@ -112,6 +117,7 @@
 - [US High School Economics class — Global inflation tracker: see how your country compares on rising prices](7a987e2b-b8f4-49a8-949d-e99241520a59.md) · *ft*
 - [US High School Economics class: UK set to push back new recycling scheme amid industry concerns](1e85bc93-f39f-4a60-a863-b98d4ef264a1.md) · *ft*
 - [US High School Economics class — Adam Posen: ‘Russia and North Korea worked hard to be self-sufficient, it has not turned out well for them’](cd6719a3-cd3f-43e4-9c43-4664a0f399ac.md) · *ft*
+- [US High School Economics class: It is time to fix Britain’s broken tax system](4f58ab34-e42a-4c02-8efa-15878d4aa200.md) · *ft*
 - [US High School Economics class: Russia bombs Ukraine grain silos in ‘barbarian’ attack on food supplies](b2c019dd-102a-4161-bbfb-ba273c594077.md) · *ft*
 - [US High School Economics class — John Williams: ‘I don’t have a recession in my forecast. I have pretty slow growth’](4f302e96-c55a-439d-83f4-960395257cd3.md) · *ft*
 - [US High School Economics class: Baseball tries to beat the clock to appeal to younger fans](c85b9e8f-a1c0-4550-8d3f-90f0ebf3b022.md) · *ft*

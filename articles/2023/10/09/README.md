@@ -1,40 +1,60 @@
 # 2023-10-09
 
-106 articles · [October 2023](../README.md)
+160 articles · [October 2023](../README.md)
 
 - [Hong Kong developers hit by Federal Reserve’s ‘higher for longer’ interest rates](ff85795c-bd02-4303-8a2a-5b87e876e8a7.md) · *ft*
+- [Politics class: Rishi Sunak’s premiership under scrutiny at fractious Tory conference](3ae70648-494e-490b-95c9-0e4e8d5fc0f9.md) · *ft*
 - [China expert Matt Pottinger: ‘Even with a weak economy, Xi is feeling emboldened’](3de1aca1-f923-4b47-817b-af5da1a30f44.md) · *ft*
 - [‘You’re competing with the commute’: how businesses are rethinking their offices](c262daf2-57e0-4360-bf3f-cee4fd1cb1d9.md) · *ft*
 - [Business schools target the switch from military to business life](bd5f39d9-8c88-40ce-8faf-755f14703c87.md) · *ft*
 - [Israel responds to historic Hamas attack](e2ff9480-9ab7-47d6-b0d9-b0d2a6931552.md) · *ft*
 - [Copper producers warn of lack of mines to meet demand for metal](b3ad2631-f8b9-41df-8e2e-b4493738ded8.md) · *markets*
+- [Goldman Sachs and the lessons for co-CEOs](032357a6-f38b-405e-90fe-5589cb710b5f.md) · *technology*
 - [Climate change the ‘most common’ reason for portfolio exclusion](9813c611-65a0-432b-943d-a0f7a424d8da.md) · *markets*
+- [McCartney: A Life in Lyrics podcast is another hit for the ex-Beatle — review](5225f20f-4a12-410b-9e48-bed802b8bdac.md) · *ft*
 - [Why the world has been footing the bill for Putin’s war](8593ee84-1671-42fd-aaf4-80ddd7be16dc.md) · *ft*
+- [Textiles weave their way into Moroccan export bounceback](ec568c4b-5ed7-4aa1-bd44-72c79b5e3ccd.md) · *ft*
 - [Military briefing: the advance of Ukraine’s ‘mosquito navy’](86dd7061-e54d-48a4-a06a-347b1732bcb9.md) · *ft*
 - [Labour vows to reinstate 2030 new petrol car sales ban](1b40cdfe-2289-4ee0-a88c-df5f7b1712e1.md) · *ft*
 - [Unwell over-50s at risk of poverty unless UK benefits rise, study finds](d6e34d48-5e4e-451d-9904-2a0f28d61686.md) · *ft*
 - [1963 – the year that changed motorcar history](88982671-e34b-4164-9cf1-b992c8f12c33.md) · *ft*
+- [Investors should fight the temptation of cash](49c1df89-7890-4643-920b-10443a05592e.md) · *markets* (equities)
+- [Holy roast: the best of the City of London’s church cafés](4e0d5d76-9767-4922-87c6-97cc9932ce35.md) · *ft*
+- [‘You say to hell with it and restart’: Milei surge upsets Argentina’s centre-right](46ea7f81-eb1b-47a0-a3c5-00f03f8212d4.md) · *ft*
+- [Rabat plots route past earthquake shock and tougher economic straits](6c90d85b-58a9-4aa9-b524-3a7a9db94ce2.md) · *ft*
+- [‘We need to conquer Gaza’: Netanyahu faces demands for ground offensive](f9ad87a3-1145-43d5-8b00-72399e187aa4.md) · *ft*
 - [Israel responds to historic Hamas attack](86557621-9ccc-485b-9c56-3874280043d7.md) · *ft*
 - [Oil price jumps to $89 a barrel following Hamas’s attack on Israel](1e68f3ef-b66f-4d31-ad5f-27455e360d7c.md) · *markets*
+- [Macron and Scholz try to repair the EU’s Franco-German engine](d18031b0-dcdd-4b01-b287-b7246b591593.md) · *ft*
 - [Asset Management: How Schonfeld fell into Millennium’s arms](f5fd7a3b-9cdc-4a9a-815f-fddf7ade3a9d.md) · *ft*
+- [Why the term premium is rising](3f0e0911-579f-4257-b842-42e4b8fd3c5c.md) · *unhedged* (markets)
 - [We need to talk about super-seniority](4745d097-a236-48a1-876b-547196b3c685.md) · *alphaville* (markets)
 - [Israel imposes ‘complete siege’ on Gaza as Hamas threatens hostages](1569b97d-cd59-4ab4-8180-e826884cc04a.md) · *ft*
 - [FTAV’s further reading](d389bd3c-7f76-4aac-a00e-38ff0e7be5d6.md) · *alphaville*
+- [GSK signs £2.5bn shingles vaccine deal with China’s Zhifei](fcf72c1d-b26f-45b4-b4c7-98cae0ea94df.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](01a15526-3dc4-4509-b13a-1dd555e8149a.md) · *ft*
+- [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](029c2a2a-b877-4018-964f-a0638182ecc3.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](071b5938-2259-4f8c-89dd-b25a0843e6e8.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](0cbeffbe-ec90-4f74-9322-209dbfd4372e.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](14f5c6d2-af22-4310-b7b1-62ceede5b4d2.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](152ba1f0-9647-4322-bb51-661a6b00f58e.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](19fa0b33-d1e1-4711-b83a-37e80c3b3c52.md) · *ft*
+- [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](2a377caf-9a2d-46f2-9d3f-a1d128d9a9da.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](2ee6a601-67cd-437e-a306-ffe1f95d4f85.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](37ffd43f-625c-443f-bc00-f9e3e83ca5e8.md) · *ft*
+- [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](3c56e2aa-9db0-4078-be6e-5136472e289e.md) · *ft*
+- [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](403cd530-42da-493a-b212-db9b64a7e73e.md) · *ft*
+- [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](413a1dc9-c861-4cda-994f-2c92c79f4dee.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](43cdfd25-b042-46fb-8d2e-d260c52da8ed.md) · *ft*
+- [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](46ec7225-e96d-443c-8e9c-70389a68f1e8.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](47952dbc-f9a2-4180-bd31-da966172afe4.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](5771f4a1-2207-4fd1-8d99-d9166a3a8d9e.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](5d3365c8-4f8a-4a7c-83bd-b67c671ab52b.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](5fc310c8-b392-4d58-8895-64b627ca4b1f.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](5febc880-a81b-4a03-8bff-7d3deaf0c7c0.md) · *ft*
+- [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](6063d7fb-1d92-429e-bbbc-b07fba29a481.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](6522c029-9f43-4e8c-b540-426fd57855de.md) · *ft*
+- [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](680762c4-b3bd-4962-9609-4c8b404c215d.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](7cf06006-fdb3-42d1-9f02-5104324ce4ae.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](7ebae95e-629c-4433-addb-4a8932d005dd.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](83750fbc-fb9c-4033-8893-5ddd1d521157.md) · *ft*
@@ -44,12 +64,18 @@
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](a36c2c37-d800-4349-be52-e783672ce8e8.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](ac277266-0693-4e0b-9476-54e620b2df96.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](b67586c5-897d-4440-9e7f-e03af7bf0872.md) · *ft*
+- [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](ba89884b-07c0-4e9f-91bf-588d69592dbe.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](c206bcaf-00a5-4872-98f7-d653c2cccc2e.md) · *ft*
+- [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](c4eb7409-aa64-4e00-8a17-2655d3d56784.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](cb21a8a3-a292-45b3-9378-34d8a2d6d24a.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](d6475ae5-1399-4d37-9421-94a4aeeff43d.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](e2fa9423-1542-4d33-b156-24ddd9e2e3cb.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](e666834a-2ce7-4a81-b287-df1f4df18d8e.md) · *ft*
+- [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](ebfa10f6-eaed-4450-893f-67841e4e3906.md) · *ft*
+- [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](ee5fa2ec-a164-4fa2-a6ff-e474b74413cd.md) · *ft*
+- [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](f3ef6824-37e9-43ed-9c22-e928034fa82c.md) · *ft*
 - [Day three of Israel conflict as it happened: Total death toll tops 1500; Israeli defence minister orders siege of Gaza](f82470b7-f9cc-42e5-b799-158570c2d34b.md) · *ft*
+- [Labour’s big moment to show change confronts an unexpected test](1c827aa0-53e0-4b88-804f-6d68abd8c836.md) · *ft*
 - [Google/smartphones: price, not AI, will lift Pixel’s market share](e410528d-730f-4e7e-9487-6905cc15ca74.md) · *lex*
 - [Pothole call-outs up by a third in two years, warns AA](b60e21d2-7b9a-4333-9134-2d6a66240768.md) · *ft*
 - [Bid by German auto group Schaeffler values Vitesco at €3bn](0be98f9c-8641-466c-ba5d-3e50086b45f4.md) · *ft*
@@ -58,53 +84,81 @@
 - [The best new sci-fi: Pratchett and Marvel’s Avengers get the redux treatment](172c2bbf-01e7-496f-bf83-09a597a94e7f.md) · *ft*
 - [HSBC/Citi: taking over China wealth unit is easy win](c7b3556c-8521-44ef-99cf-6a73e7ea6ecc.md) · *lex*
 - [Covid antivirals lose spark as regulatory scrutiny increases](c4b3f696-327f-4a3a-8594-885599ae6f8d.md) · *ft*
+- [The very costly and unpleasant business of saving Metro Bank](f1725cea-438c-4865-98c6-bc0e20b3d85b.md) · *alphaville*
 - [Israel’s central bank to sell $30bn of foreign reserves to support shekel](a2c3b1c8-3ad0-42f2-bcad-43d7a4b2e5b0.md) · *markets*
 - [Soaring insurance costs threaten hurricane-prone US states](f91a1f58-3778-4e6e-9d77-65128af3bb6f.md) · *ft*
+- [The news is depressing — but data can help us](5e535a84-1794-450a-bbe4-1b10a876e5bd.md) · *ft*
 - [Claudia Goldin awarded Nobel Prize for economics](be2d2806-957a-4f6b-8922-aed2cabaaa9a.md) · *ft*
 - [US antitrust has reached a turning point](6c550fd5-9a4a-45d1-a457-296c0a52e192.md) · *technology*
 - [And the winner is . . .](30185d63-3845-44c6-b7c8-fa176ee419d4.md) · *alphaville*
 - [The IMF is under pressure but on a mission](6fbabeb9-2e98-4a7f-9779-e3d803c3b065.md) · *ft*
 - [Nelson Peltz in fresh push for Disney board seats](bee3f6c9-2181-4c4b-8dc7-66c007aee5dd.md) · *ft*
 - [Janet Yellen sees no market ‘dysfunction’ from US bond rout](9a70879c-9b70-4b56-bf02-e8695d3e3850.md) · *ft*
+- [EU regulators to order Illumina to sell $8bn cancer treatment group](466e8009-a7e7-41f4-8ec7-8e101fbca884.md) · *ft*
 - [Mark Carney endorses Labour’s shadow chancellor Rachel Reeves](13aeb762-5636-4423-b964-9128e2d9137d.md) · *ft*
+- [Odey to close wealth management business](d1b3ad95-a69e-44bb-b254-8719ea7ed7c7.md) · *markets*
 - [Rising interest rates curb lending growth for big US banks](a07ad737-623b-4ea3-aa50-e31b9beb3be5.md) · *ft*
 - [Frasier reboot has none of the old supporting cast or old charm — review](faf80549-b5d4-49bf-b2f9-5c436de8183f.md) · *ft*
 - [Biden’s Mexican border nightmare](68235bfd-e584-444f-8d61-c68737a6988d.md) · *ft*
+- [Chess: US Championship start sparks Bobby Fischer memories](4a8d2447-7271-40ba-b68c-6d58537cba75.md) · *ft*
 - [Military briefing: the groups that pose the deadliest threat to Israel](29da8c4e-f84e-475f-9da2-be95347aa923.md) · *ft*
 - [Gaza Palestinians braced for most punishing assault yet from Israeli military](2e6fb418-d2c6-4b97-ab6f-ca7e11545b8a.md) · *ft*
 - [UK fraud agency to boost permanent staff by third, top official reveals](95cc74e0-1209-429c-ab6e-eb89558a89b3.md) · *ft*
+- [Schaeffler/Vitesco: complex deal greets era of fewer moving parts](7937ed7d-01a7-4e58-80b2-f6385e230629.md) · *lex*
 - [How to beat Sam Bankman-Fried at trading when you’ve already lost](7ba0f356-6b4b-4ca1-9a84-3d88f47750d3.md) · *alphaville*
 - [Why women won](824618a4-bbde-47cd-8c73-38ceeef2da4a.md) · *alphaville*
+- [UK’s Rwanda migration policy comes under Supreme Court scrutiny](fd885f11-ad65-4bf5-a886-34b2c78d8097.md) · *ft*
+- [Podcast series: Martin Wolf on saving democratic capitalism](6493fc4d-6973-421d-bb6e-78a4a73b66a4.md) · *ft*
 - [In politics, delusion makes the world go round](0721179a-d3fb-42b9-9486-f3b5137ada77.md) · *ft*
 - [Clydesdale Bank charged unfair fees to small businesses, High Court told](949ccb29-62b4-4eb5-90a0-54116ba40560.md) · *ft*
 - [A test for the IMF’s legitimacy](45f69511-d0d6-439d-840d-dcbb7682741f.md) · *ft-view*
 - [US senators seek Xi’s help to pressure Iran on Middle East conflict](b0a314d4-e5d5-4413-888e-d863921c4841.md) · *ft*
 - [Israel must think before it acts on Hamas atrocities](6004bc21-3e2c-4738-b5d7-02b34e5bc8cc.md) · *ft*
+- [Sanctions-hit oligarch Mikhail Fridman returns to Moscow](d9d3e2d0-fbec-4759-ab46-17071b2c93f9.md) · *ft*
+- [Economic momentum slows to weakest levels since lockdown](634a0700-1df7-48f9-85bf-96dd89a28b31.md) · *ft*
 - [Elon Musk/SEC: fair and efficient markets depend on timely disclosure](f4bbff2f-c355-42a8-9bbb-6bf41568aa3b.md) · *lex*
 - [US High School Economics class: Nigeria’s economic reforms need to regain momentum](d75edf4a-53b2-45d6-93ed-b598911bce07.md) · *ft*
 - [Keir Starmer offers business a ‘partnership’ with government](4135dbac-a2c4-494f-8292-e32489a3b45f.md) · *ft*
 - [What links Hamas to the ‘Axis of Resistance’ and its patron Iran?](a06e7ea0-a7f8-4058-85b7-30549dd71443.md) · *ft*
+- [Argentine peso plunges as presidential candidate Javier Milei touts dollarisation](52b01eb8-9177-48e0-a4f5-2d344934cf98.md) · *markets*
 - [FirstFT: Israel prepares ground invasion of Gaza](1dcfb610-7a5d-45e7-97ec-a82bf563c78b.md) · *ft*
 - [Why successful companies need to be good at failure](c2c2529e-9829-4484-bc25-1ab51888408b.md) · *ft*
+- [For India tech start-ups, IPO success hinges on foreign investors](cc7347d8-5b9e-47c8-8f52-9cdf73875248.md) · *markets* (equities, technology)
+- [Letter: China’s way is a currency peg and capital restrictions](b1db4cc5-867b-4503-ae39-9e8cb509300d.md) · *martin-wolf*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](03c5b0d3-8523-44d2-97fb-302552562e98.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](12ba10d2-3e6e-49e1-baec-b837e17763e0.md) · *ft*
+- [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](13e2257a-be34-433a-b197-c9dba5ba14ee.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](1411baad-f970-481f-bdc2-20b5075c41c5.md) · *ft*
+- [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](14ecb911-8929-4f34-9e90-4526376a1808.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](1781c05a-f8bc-4314-9bb3-a087c9811d43.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](18ab6f79-809d-43be-9488-5efc0252f8c7.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](2c064f69-97a8-47c0-a535-f7064bedc068.md) · *ft*
+- [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](2e0d2b12-b1ab-445e-a0e8-99ab8acf3b08.md) · *ft*
+- [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](2fa1c993-92f9-4cf5-b601-549c755bf814.md) · *ft*
+- [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](32c7dda6-0f09-4a73-97fb-b4fb7542053f.md) · *ft*
+- [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](3dd64b34-b4a8-4a2d-8e42-d368d43850fc.md) · *ft*
+- [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](50635aa9-4e12-46df-9a35-f8f9c090556d.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](51f2988b-912a-4fd7-8fcf-035d8c11a57f.md) · *ft*
+- [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](52a3bd13-b6f7-47f8-8ebc-4b5b68f98cce.md) · *ft*
+- [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](56163e1e-eddb-45f7-a688-4bf97ed5a39c.md) · *ft*
+- [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](5a4e2ddd-4240-461c-a640-063b8950a255.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](5c686bc8-61e3-462d-b31b-80f2fe67f2d2.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](5cafc10a-b3e3-4e98-97f0-0509dbbdfe40.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](6dcaf31a-c017-42df-bbd2-53a6bf5c137d.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](718050b6-5b18-4339-848f-a6b37019a07c.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](7ddd240d-043c-473a-8214-fa565e774418.md) · *ft*
+- [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](7f1c74ee-7f0b-45b7-a6be-59f646be2763.md) · *ft*
+- [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](88fb6cb8-8c0b-4753-a5cc-cd7307b2498a.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](9304682d-d03c-46c9-a9bb-caec6a601d9f.md) · *ft*
+- [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](941f05ca-d870-4c79-8211-e70bd2146052.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](aa83a564-00d1-4518-8ad3-c84c38fad3a6.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](b07aab3b-f0d5-4d1e-b84a-c39daf7835b3.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](c4d1caac-15f8-49bf-bd9a-f33d19c02ebb.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](e5e3b66b-e1c3-4dae-acb2-848ec3e0155c.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](eb2f9dd8-f795-4d64-bf95-ddc2058ab20b.md) · *ft*
 - [News updates from October 10: Birkenstock prices IPO at $46 a share, Investors cut bets on US rate rises](f9e0ac6d-ae94-445c-8d66-f61d7eb5d87b.md) · *ft*
+- [Why attracting BlackRock’s Larry Fink is not enough for Japan](4285160f-a3b2-4edd-ba44-ac7a1b00227d.md) · *markets* (equities)
+- [Letter: Why India’s green energy transition is a success story](39213698-7fb9-4f85-9053-f62059a61b67.md) · *ft*
 - [Letter: Dyson is on to something with return-to-work move](84794970-ca80-4e83-aeb2-a4f98d15bddf.md) · *ft*
 - [Letter: History teaches us that Fed rate regimes rarely last long](2ecb43a3-9ffc-4c47-814f-b54cb94e8a65.md) · *ft*
 - [Sam Bankman-Fried claims innocence in FTX crypto fraud trial](1ffcad75-f799-47c6-868e-6a02b39216de.md) · *ft*

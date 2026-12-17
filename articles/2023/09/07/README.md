@@ -1,6 +1,6 @@
 # 2023-09-07
 
-152 articles · [September 2023](../README.md)
+153 articles · [September 2023](../README.md)
 
 - [Former Proud Boys leader sentenced to longest prison term for US Capitol riot](2dff95f7-f3f9-4a7b-b463-fc1ca132639f.md) · *ft*
 - [Japan and South Korea’s rapprochement is shakier than it looks](73b274f9-3244-4cda-9228-326e04d14a1a.md) · *ft*
@@ -50,6 +50,7 @@
 - [Understatement is getting Rishi Sunak nowhere](5320d378-0a0b-4ac5-944b-14a9d29e0d97.md) · *ft*
 - [Weather disasters in Europe to push up insurance prices, warns Lloyd’s of London chief](c6f2b354-8d55-4f06-86b2-93e5db2be920.md) · *ft*
 - [Direct Line agrees £520mn sale of brokered commercial insurance unit](641bddf2-9613-4bcc-b381-0c7635d490ba.md) · *ft*
+- [Ex-Tory minister Chris Pincher to quit as MP after groping scandal](32c3132a-9f8e-4da5-af3d-6dd05e93e736.md) · *ft*
 - [BAT sells Russian business to local management](03989cf4-8310-42b6-a4d3-d435f7753047.md) · *ft*
 - [No phone, no food — the wild rise of the survival holiday](e1b43290-8425-4266-83b8-dc1b870e9049.md) · *ft*
 - [Mexico gears up for female-led presidential race](09487e7d-6cd6-404f-8d34-2dcc0d5c20bc.md) · *ft*

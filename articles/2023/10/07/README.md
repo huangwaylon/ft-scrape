@@ -1,6 +1,6 @@
 # 2023-10-07
 
-27 articles · [October 2023](../README.md)
+29 articles · [October 2023](../README.md)
 
 - [John Lewis seeks to woo Middle England after Sharon White quits](5c8eaecc-6ebe-47da-a264-d88d3e7706a3.md) · *ft*
 - [Rachel Reeves to pledge new lock on Labour green fund investment](a61262c6-a342-4a1c-96cd-414e447f6924.md) · *ft*
@@ -20,6 +20,7 @@
 - [New energy drinks – without all the nasties](d6f1d56d-ca86-43df-b14c-de076c76cc91.md) · *ft*
 - [HTSI editor’s letter: horses for courses](b1b373b9-3ac8-4945-8e47-fafcec9faca0.md) · *ft*
 - [Ageing Europe tries to boost birth rates](c11ef0af-717b-4266-817d-533426363aa7.md) · *ft*
+- [Star treks: Vancouver’s best hikes for all levels](13824a0e-902f-4fc6-b57c-91593e3d3495.md) · *ft*
 - [Investors’ use of Fed overnight facility halves from peak](224d09a5-26c2-4b39-b11f-4a8b6c53048f.md) · *markets*
 - [How much is The Telegraph worth?](0da98427-b455-40b3-a989-0d42c0631397.md) · *ft*
 - [US law firms ask staff to spend more time in the office](beece3e8-a2a5-4719-af00-5b5399abff2f.md) · *ft*
@@ -29,3 +30,4 @@
 - [Audacious Hamas attack is a pivotal moment for Israel](6d57fdd4-935c-45d3-aa7c-1492f6fb65f7.md) · *ft*
 - [Timeline: The Arab Israeli conflict](87d922b1-08ab-4f81-9768-cc7878a17ac4.md) · *ft*
 - [Six suspects in murder of Ecuador presidential candidate killed in prison](f37c7de1-2014-469d-9f9a-8cab861a12a5.md) · *ft*
+- [The day that stunned Israel: attacks shake faith in intelligence services](575cfb86-3a96-42b2-9af6-e9ae2a011f18.md) · *ft*

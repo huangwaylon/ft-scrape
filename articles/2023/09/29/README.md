@@ -1,6 +1,6 @@
 # 2023-09-29
 
-130 articles · [September 2023](../README.md)
+139 articles · [September 2023](../README.md)
 
 - [South Korean minister says China must push Pyongyang to curb nuclear plans](2e5f9c78-ae3e-450b-b7ce-76bd6e9f03d6.md) · *ft*
 - [Chinese high-end EV brand Zeekr expands into Middle East](e9c2a943-6ba2-457c-a7ab-aa52729421e6.md) · *markets*
@@ -14,6 +14,7 @@
 - [Why are white Britons dying at higher rates than other ethnic groups?](f51ee83d-8a9b-4eba-8a04-5609c70a74fa.md) · *ft*
 - [The most lustworthy autumn coats](7397006d-7370-44f9-8210-3de2dcc92073.md) · *ft*
 - [Should I invest in UK student property?](4b9ee387-9c6b-4a91-96ec-eac95568199b.md) · *ft*
+- [Resin adds a sculptural mystery to design](bbf1193a-1a52-4fb9-9557-7b0323fa2bae.md) · *ft*
 - [Tech IPOs lose their shimmer](907ffbc3-de6b-41c4-9380-66ee142d90d7.md) · *ft*
 - [Designer Max Lamb: ‘Touch, touch, touch’](616b92de-6f14-4d72-8714-65b0b95f1f4d.md) · *ft*
 - [Sometimes, a random solution is best](61f67834-c228-44bb-b1e9-9a60d6b57d27.md) · *ft*
@@ -24,14 +25,17 @@
 - [Lawrence Van Hagen on mixing art advising, curating and collecting](04a483ab-304f-4363-b1f3-6d67c9488879.md) · *ft*
 - [A new museum in Finland marries green design and gilt-framed paintings](21dbe62b-9d60-436a-a085-cfda3b645e20.md) · *ft*
 - [EY sets up six-way race to lead firm after break-up failure](1b637c5b-dfec-484b-8e36-a6e1130a6d54.md) · *ft*
+- [The radical Republicans willing to shut down Washington](bc7b3f50-87af-448f-b86f-1ff9464bfd43.md) · *ft*
 - [Boiling Point TV review — sequel to the single-shot restaurant drama arrives on BBC1](49b3396a-c4b6-4b77-9c80-c092ddb07674.md) · *ft*
 - [Gagosian Open takes art outside the white cube](d6a043db-5132-4026-9544-317106ba2e80.md) · *ft*
 - [Poll-driven politics does nobody any favours](4ee301ce-e6ba-45ab-8fd5-0cbe3e5c5980.md) · *ft*
 - [UK pushes for greater access to AI’s inner workings to assess risks](4427689c-b98e-483e-bde3-2d82808a266f.md) · *technology*
 - [PAD London 2023](eb4bfea3-3e85-4ed0-ac4d-85750d39ed83.md) · *ft*
+- [Investing for income in the ‘new normal’](b931aa15-02b7-4db0-9853-5f5778ed858d.md) · *markets* (equities)
 - [How to make Isas even nicer](e0f8f23e-36ac-4b8e-877b-5bd1ec26fca2.md) · *ft*
 - [Kenneth Grange: ‘The government once had ideas about how to use design’](2afa4913-7dfc-47ba-87d8-b035ec351b8f.md) · *ft*
 - [Extremely Online — attention-deficit disorder](9b6ea377-64db-4c45-a062-5c9198288728.md) · *ft*
+- [How UK inheritance tax compares internationally](a35486a5-95d2-4720-a97a-058e173fb7fc.md) · *ft*
 - [Sky suffers mobile outages in push to strip Huawei from UK 5G networks](b8135588-90b9-4a65-b368-e8e377e7b1a6.md) · *ft*
 - [My dad, the demigod](ebb595d4-20c3-448f-b937-2351b72ae459.md) · *ft*
 - [Liberal outsider to challenge anti-Ukraine politician in Slovak elections](69f67650-684e-4122-a32c-b4f915aeffe4.md) · *ft*
@@ -68,6 +72,8 @@
 - [Peering at Eton’s £100mn bet](02dd949f-aa7a-46ac-847c-80654ea81269.md) · *alphaville*
 - [HSBC executive to leave after criticising UK’s stance on China](b4e24962-88f3-4f4f-8ba4-13c60e5d4af9.md) · *ft*
 - [UK money supply contracts as higher interest rates weigh on lending](d401434d-f461-4e8d-b6b7-5f575426be9b.md) · *ft*
+- [The Poem: ‘Hackney Road’, by Amy Acre](acb88f06-549c-4078-a8b6-5a075b79919a.md) · *ft*
+- [France pushes ‘new vision’ for development finance](b650156e-841c-478a-a287-5a5a32d48a54.md) · *ft*
 - [In search of James Baldwin’s lost house](76d36136-91d7-4d77-b908-86231867068f.md) · *ft*
 - [Frans Hals at the National Gallery — a superb, swaggering show](d51f6dc5-fe6b-4356-a1c7-f69901d8f3d7.md) · *ft*
 - [Pendragon: what should investors make of the three-way M&A pile-up?](f78aed4d-8698-463d-a863-bfa96cef444b.md) · *ft*
@@ -103,8 +109,11 @@
 - [US Supreme Court to hear cases over free speech and social media](deb7d676-3f32-40ed-8f45-73a6b4972e9c.md) · *technology*
 - [Nike: going the distance](e207db5a-3186-42cc-8f6a-87cab80b83be.md) · *lex*
 - [What do Sunak’s Conservatives stand for now?](3dd924e5-4832-40d9-87b8-6b00203ba20e.md) · *ft*
+- [Directors’ Deals: Mike Ashley explores his options](8b8023b0-f96e-4589-8ac7-12de7b7b4bad.md) · *ft*
+- [Carbon offsets: giving sustainable forestry a green light](a0feac71-7c5f-45f0-8260-3c6319637f6d.md) · *ft*
 - [Investors welcome more signs of inflation easing in US and eurozone](3499aa6a-573e-4d26-85e6-d66e56b48033.md) · *ft*
 - [In the US, workers’ rights are moving to centre stage](7f3e3c7d-fc19-4acc-9a25-3df47045bf8b.md) · *ft*
+- [Departure of CEO adds to crisis at South Africa’s port and rail monopoly](8cec5021-1cc5-47d2-9a3f-e1cf7ca7bd2c.md) · *ft*
 - [Wilko collapsed owing unsecured creditors almost £550mn](d5837b17-ddc7-4ec8-9100-68fe79be45c3.md) · *ft*
 - [What Lina Khan’s antitrust case could mean for Amazon](70985afa-65e0-45fa-9c7c-ab898eeac55e.md) · *technology*
 - [Sunak and Starmer flip-flop on policies](fa654fad-e30d-4908-a223-f3fbddf2d1e9.md) · *martin-wolf*

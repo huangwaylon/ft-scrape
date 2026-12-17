@@ -1,7 +1,43 @@
 # 2023-10-27
 
-3 articles · [October 2023](../README.md)
+39 articles · [October 2023](../README.md)
 
+- [TikTok shops around for options in wake of Indonesia app ban](e5f839d2-1fd3-45b7-b9e4-aeda22c19d01.md) · *technology*
+- [Higher interest rates spark tougher treatment for companies missing profit targets](f6088d6d-b001-46a4-a838-79293eedd72d.md) · *markets* (equities)
+- [Meet the first climate refugees from the Americas to flee rising seas](7351d53f-ac37-4716-8715-9af005874001.md) · *ft*
+- [Union workers score big pay gains as labour action sweeps US](f0c34048-b9dd-40c8-b5cc-91e9d5c11de4.md) · *ft*
+- [The Gilded Age series 2 — lavish costume drama returns with light entertainment](77d4c458-7023-422f-b55e-5a3b6a0043fd.md) · *ft*
+- [How Sunak’s Bletchley Park summit aims to shape global AI safety](e0574e79-d723-4d94-9681-fae22648e3ad.md) · *technology*
+- [India’s quest to be the next whisky superpower](0481e5ba-205b-4e3d-b27c-8d710cad9781.md) · *ft*
 - [How can UK retail investors get into India?](520a36e4-a32f-4b93-a990-f38b2ee9ceb6.md) · *equities*
 - [FTAV’s further reading](c9311ff8-0bc1-4f65-892c-a783abee45b8.md) · *alphaville*
+- [The American boom](0ab67f38-8738-4959-b8d1-374dd8a0ce48.md) · *unhedged*
+- [‘Halloween’ and what makes a good horror film](05f97f81-56b1-4c3a-b4f9-8fb853cc43d9.md) · *ft*
 - [Imaginary bitcoin ETFs are already 30 times more valuable than all the actual bitcoin ETFs](d0bbc3b6-a4e4-4ed8-be58-8a1d5c62eff9.md) · *alphaville*
+- [IAG and Air France-KLM report record profits over summer](b0ec4815-fcad-45e7-8471-7d64fb45b405.md) · *ft*
+- [Why October 2024 election (and Tory defeat) look more likely](be5a28f6-a0e2-47b1-b5b0-4f6bc307c669.md) · *ft*
+- [Finding the light at Candili](eb809862-1c6c-4650-a52c-747dfbb7e166.md) · *ft*
+- [Gina Rinehart takes second strategic stake in Australian lithium sector](ddfd6035-45c3-4ada-bb92-a11b9e12b7f0.md) · *markets*
+- [Ghosts, ghouls and to-whit to-whoos](27257ed4-b660-4a0d-8305-ad917fc49269.md) · *ft*
+- [Jamie Dimon to sell JPMorgan stock for first time](8dfffd9b-3d9c-4819-a3df-9655f9888fac.md) · *markets* (equities)
+- [A £760 steak from Japan must be very well done](efbe9727-9594-4f0e-8cbf-fc60d718c0c0.md) · *ft*
+- [Rémy Cointreau drops to three-year low as US consumers shun cognac](9794a848-7221-4a04-b024-cc652f4fc71f.md) · *ft*
+- [FT Weekend Quiz: The Mass, Rudyard Kipling and Iron Maiden](95bb852a-fa7a-49f0-9e72-bba643778ce8.md) · *ft*
+- [Triumph of the GOP end-of-days caucus](a922cb8e-ddaa-484c-a720-e4c4e970304f.md) · *martin-wolf*
+- [Asset manager T Rowe Price warns outflows will persist in 2024](947abc2d-4e01-40d5-ae18-dc805368e3d2.md) · *markets* (equities)
+- [The Lex Newsletter: hair-trigger selling brings High Noon to equities](e25c85da-68bb-43bb-b192-d335583b9d14.md) · *equities* (lex)
+- [FTAV’s Friday charts quiz](fb650d40-e915-4f30-a3f1-83f232ad8f78.md) · *alphaville*
+- [Hong Kong denies visa to scholar of China’s 1989 Tiananmen crackdown](c58cebc8-1c88-4ba7-affe-1eb212990c2f.md) · *ft*
+- [Directors’ Deals: Genel chief elevates stake](094dfd68-d7d8-4d39-9752-c78b442f9c9b.md) · *ft*
+- [Hamas leaders surprised by US ‘going into battle’](c494c04f-705d-4100-9a0d-574826e5fd67.md) · *ft*
+- [Big Oil bets big on extended life for fossil fuels](7788e961-1784-4044-8437-2e6c32ead570.md) · *markets*
+- [London mayor says Sunak plan for HS2 Euston leg ‘verging on fantasy’](3f043d86-e7ee-4bf1-87eb-0a8e5e2c263a.md) · *ft*
+- [Hershey: snack maker’s valuation slims on diet drug fears](3caaed96-bc3f-40cd-951d-411811d41238.md) · *lex*
+- [How solid-state batteries could transform transport](f4353d2b-f941-475b-bc1d-a64475503ea6.md) · *technology*
+- [Google paid $26.3bn for search default deals in 2021, executive testifies](f22f5085-0e8f-46eb-b1de-55550651459f.md) · *technology*
+- [UAE poised to come off financial crime ‘grey list’](cc8f3d4f-ccb0-4bca-93e3-bc2955de446d.md) · *ft*
+- [Cracks in the credit market are starting to widen](fc7f9c8c-cc7f-44f9-956d-0cf7d151ef93.md) · *markets*
+- [The legal battles over ‘princess of Uzbekistan’ and her frozen millions](a471ca66-1937-405a-afd6-6514a4016085.md) · *ft*
+- [Dozen Tory MPs seek new seats in push to stay in office beyond next UK election](b5cf75b9-8a49-41fa-abe7-f815c0095431.md) · *ft*
+- [A glimpse into the family photo albums of tomorrow](3f53cb8a-08e1-4ca8-9b57-557ee249cc28.md) · *ft*
+- [FT Crossword: Number 17,560](c9b82f3f-f1de-47d4-bd13-6cbbe5b84de1.md) · *ft*

@@ -1,13 +1,13 @@
 # FT article corpus
 
-100025 articles, filed by publication date (UTC) as `YYYY/MM/DD/<id>.md`.
+101504 articles, filed by publication date (UTC) as `YYYY/MM/DD/<id>.md`.
 
 | Year | Articles |
 |---|---|
 | [2026](2026/) | 9911 |
 | [2025](2025/) | 3937 |
 | [2024](2024/) | 2286 |
-| [2023](2023/) | 35665 |
+| [2023](2023/) | 37144 |
 | [2022](2022/) | 44929 |
 | [2021](2021/) | 3285 |
 | [2020](2020/) | 10 |

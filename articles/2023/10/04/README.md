@@ -1,15 +1,17 @@
 # 2023-10-04
 
-169 articles · [October 2023](../README.md)
+186 articles · [October 2023](../README.md)
 
 - [PM Sunak expected to scrap HS2](8d44b1e8-fa28-4ec9-b49e-08b414f2fdcd.md) · *ft*
 - [Letter: Spare a thought for the Labour shadow chan­cel­lor](ed4329ac-00da-41af-98d5-a995b4028299.md) · *ft*
 - [Letter: Tak­ing a work­ing-class lens to inher­it­ance tax debate](83047542-4eac-4a61-9c4a-9e3c9d128b92.md) · *ft*
 - [Letter: West aligns with India’s cit­izenry, not with a party](8f196c24-1260-40a9-a78f-3c489e91f28d.md) · *ft*
 - [Letter: PPF pay­ment hol­i­day would be Trus­sian folly](7d97104e-4131-4d7c-b04f-ebb2b241c1db.md) · *ft*
+- [India’s Narendra Modi pushes business revival in troubled Kashmir](5c160baf-d143-4d43-9720-87ee5f4a5b35.md) · *ft*
 - [‘Now what?’: Kevin McCarthy’s historic downfall stuns Washington](840adb46-b259-4a07-8fe3-34dd5de8bd91.md) · *ft*
 - [McCarthy ousted as US House Speaker](237c16a1-3933-4460-bf8e-647baa0ee46e.md) · *ft*
 - [The ‘rabidly anti-HS2’ aide who has Rishi Sunak’s ear](6d381472-93a4-4138-96bb-d73a202c25dc.md) · *ft*
+- [‘Fragile’ NHS confronts winter crisis made worse by strikes](54bd0865-c4f9-43cb-9e76-10da6a1c57e8.md) · *ft*
 - [Argentina’s $16bn saga with a US court](6a31a5c8-0802-4d83-a091-5cfe61d7e6fe.md) · *ft*
 - [Ethiopia’s plan to rebuild in the wake of a ‘brutal’ war](33a91728-c23f-4165-a659-1debb4dc506e.md) · *ft*
 - [Musician Don Letts: ‘It took a bloody long time for black British to mean something’](39a0aa81-2ced-41a2-b635-2c42cf4a8acf.md) · *ft*
@@ -36,6 +38,7 @@
 - [Call for entries: Africa’s Fastest Growing Companies 2024](3c596610-7be2-4670-9284-f6ec89fd8365.md) · *markets* (technology)
 - [McCarthy ousted as US House speaker](35716e4c-ef04-40e1-b705-0c180ff20cb7.md) · *ft*
 - [Decades of disjointed government policy have eroded UK equity culture](4a7c7448-b143-4d92-8841-c840129f1eff.md) · *alphaville*
+- [Packaging industry decries confusing EU recycling rules](ffe8ab47-6629-474a-accd-9249bb40e74b.md) · *ft*
 - [US growth is good, but less good](571e345b-f774-484e-90f3-1a7efef45b8c.md) · *unhedged* (markets, equities)
 - [Bank of Japan buys $12.7bn of bonds as yields hit highest in a decade](8bad0833-c293-44e0-899b-dad537110a07.md) · *markets*
 - [Tesco raises annual profit forecast](c99ede48-f763-4a92-8113-5a3ee863ec13.md) · *ft*
@@ -58,10 +61,14 @@
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](24a84269-7a77-473a-988e-8855a8ca228a.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](307c097a-4b81-4287-bd83-7881022de8c5.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](42ae844c-e7a7-4a9a-bc0b-9a6801e0e0ff.md) · *ft*
+- [Rishi Sunak’s first Tory conference speech as leader: as it happened](455e95a4-deb9-4d20-9b02-f941ea2a6da5.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](4720a955-811b-40cf-a62e-785ca41b1f10.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](48425d33-8f3e-4275-9fb2-fcb223e6d180.md) · *ft*
+- [Rishi Sunak’s first Tory conference speech as leader: as it happened](506b528d-556a-4ddf-922f-d9381b47b0c4.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](559583ab-01af-4188-b769-c9231b823e0e.md) · *ft*
+- [Rishi Sunak’s first Tory conference speech as leader: as it happened](57077c4e-1127-4535-8600-c90424982a81.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](6323248b-f075-44d6-ae44-879b2ccdaa85.md) · *ft*
+- [Rishi Sunak’s first Tory conference speech as leader: as it happened](6346887d-b1a5-467e-8df6-d02b6c37aab9.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](63c4c932-8899-4c9b-afc7-596e55b16e3b.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](69524ec1-deb3-46d7-a21e-de33c2f8ebc1.md) · *ft*
 - [Rishi Sunak’s first Tory conference speech as leader: as it happened](73712e75-5b97-4b33-85b7-8fc4b0b3a0ed.md) · *ft*
@@ -136,21 +143,31 @@
 - [Senior Democrats warn Joe Biden on push to normalise Saudi-Israel relations](b0112f8c-b5a1-4112-99b5-cc82b730f542.md) · *ft*
 - [The HS2 rail line: what has been cut and what will replace it?](bf7c33c5-035e-4241-8c53-6d7e09f8b6bb.md) · *ft*
 - [Chile’s conservatives push ahead with rightwing constitution](c1fe4445-baff-470e-b637-ae55f0dd8f16.md) · *ft*
+- [FirstFT: JPMorgan races to beat new capital rules](710ce437-12bc-4071-87a5-c13cac382086.md) · *gillian-tett*
 - [Oil plunges $5 in biggest one-day drop in more than a year](0a275aa9-14de-4a88-b6d0-25589efe07dd.md) · *markets*
+- [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](14acfc44-87d9-4ec1-bb1c-2919a807378f.md) · *ft*
+- [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](23a3e7cd-aca5-4584-a606-327126f19dc3.md) · *ft*
+- [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](283d219e-a971-4d42-bf6b-bde8d196b8ae.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](51253c21-4cfb-4cac-af02-f43b81fada26.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](59eef259-4696-4031-a439-ad0f98ba914c.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](60c40c2c-dc70-48dc-ad34-937353e9ab33.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](6196ff42-8e28-459c-8cc5-f3a9702be412.md) · *ft*
+- [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](6228a414-b007-4701-91bb-c7a3f81e98f8.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](670f128d-1750-4617-b398-95b7c09ca5e8.md) · *ft*
+- [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](679b4394-a2fd-4943-81bb-8bd007e65079.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](699ae5f5-9c4e-4107-8fd6-1fc52f4f9d52.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](6a8cc1ee-f148-4cb6-8e26-52faba232182.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](6fe57b9d-38b0-465e-b2fc-a7ee920b03cc.md) · *ft*
+- [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](74396f4a-29e6-4cbc-8bd0-2f18f4b908d7.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](7608e48d-366f-4268-89ac-715b624199c9.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](76eb9d47-235d-4850-a7b0-77fb3586fcf6.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](77a454ca-09ea-4263-9827-26e6ef516e73.md) · *ft*
+- [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](7969ec36-aa78-4679-b702-14d6c42965bf.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](79dea2d6-d28c-4e90-9ebe-1064e9349cfb.md) · *ft*
+- [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](7cc97750-296a-459d-b71c-df0c268c1071.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](8a473dbb-1450-418a-a02a-d66bc2e2d433.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](91c5b982-47e4-4226-a93d-33b79d8c01f0.md) · *ft*
+- [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](92e8347e-4760-4b18-b4aa-5cbc7f2499ec.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](94c3b176-7d63-40d2-a3d1-7bdf33c5283d.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](9f5c8a71-b1c7-4afd-9db6-6fc008c9a4ab.md) · *ft*
 - [News updates from October 5: US fighter jet shoots down Turkish drone, Brent falls below $85](a181775e-ddc8-4887-ab78-c36a895cdc73.md) · *ft*

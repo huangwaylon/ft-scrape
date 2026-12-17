@@ -1,6 +1,6 @@
 # 2023-09-25
 
-127 articles · [September 2023](../README.md)
+136 articles · [September 2023](../README.md)
 
 - [Senior Nomura banker barred from leaving mainland China](115b87c9-532d-468d-903c-127f8f31667b.md) · *ft*
 - [China and EU agree export controls ‘mechanism’ to ease trade tensions](c336f9e7-3867-469b-8cc8-5cd32faee722.md) · *ft*
@@ -95,6 +95,7 @@
 - [Scrapping HS2 will damage trust in Britain, warn US buyers of Birmingham City](c4d68338-fa60-43c8-b9db-de4edc9cb520.md) · *ft*
 - [Houthis blamed for Bahraini soldiers’ deaths on Yemen border](f5ca12f2-647f-4e6d-bfa0-701c48af0a14.md) · *ft*
 - [Liberal Democrats vow to knock down Tory ‘blue wall’ in south of England](afb42ecf-a3f4-4a85-a9df-846cc199e0fd.md) · *ft*
+- [FirstFT: Ford suspends construction of EV battery plant in Michigan](d2644e5f-dba8-4e58-aeff-6f4a1cd9c315.md) · *ft*
 - [Ken Griffin joins Paul Marshall’s bid for Telegraph Group](3b7d0433-766c-4d39-9898-498b989ebe60.md) · *ft*
 - [Coty pushes ahead with plans for dual Paris listing](6b118633-f464-4022-94be-15c9c4998426.md) · *markets*
 - [Jeff Bezos’s space company Blue Origin picks Amazon device chief as CEO](cf1fcacf-453d-4598-ba35-893491481855.md) · *technology*
@@ -105,15 +106,23 @@
 - [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](18bd0b88-9daf-4d12-be6f-165259e5ab64.md) · *ft*
 - [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](19e6e3ae-e54f-4561-b761-849913170eba.md) · *ft*
 - [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](2a5b6e80-181c-4cbd-ab3f-48f222b7b511.md) · *ft*
+- [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](2df82d31-09e1-4ad6-bbfe-1accae0beb5c.md) · *ft*
 - [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](3108f40f-a744-4570-b29b-137a1ef05712.md) · *ft*
+- [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](339be264-ea4d-4949-af1d-b661e0208770.md) · *ft*
 - [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](49f21091-ce59-499f-b21f-9c3e2194a006.md) · *ft*
+- [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](4e5169b4-b77a-4eb8-940b-324a49af9843.md) · *ft*
 - [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](51c70973-687d-47b0-ae5a-ddc8629a43bd.md) · *ft*
+- [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](531eb8e9-f915-4bc1-9fa5-c0215922211e.md) · *ft*
 - [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](53937650-4e4f-43d0-be4d-fbef430fcfb7.md) · *ft*
+- [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](6200b08a-dc09-4f9d-91f8-be4707aa790b.md) · *ft*
+- [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](65cb0d10-d013-4bfa-915d-302eb00c06ad.md) · *ft*
 - [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](69a94b30-a287-4189-9459-da4a91c4b8d2.md) · *ft*
 - [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](6bd47f32-a945-4567-9984-4bcd647dd221.md) · *ft*
+- [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](8b231440-5c56-485a-a31a-826b396c96db.md) · *ft*
 - [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](8e215f62-de4b-4d1d-b5bb-f0960b198271.md) · *ft*
 - [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](8fefaa23-9331-4561-9c9a-001621c77a53.md) · *ft*
 - [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](90acdf48-a488-4959-8b02-81897e44ede1.md) · *ft*
+- [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](94c22858-961b-42e5-94dd-18aaa2e48c2a.md) · *ft*
 - [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](a3d763c1-a06f-4e02-a413-b8c1058eb5c9.md) · *ft*
 - [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](a6c63d51-603f-4498-b510-0337d5712818.md) · *ft*
 - [News updates from September 26: US launches Amazon lawsuit, JPMorgan to settle Epstein lawsuits](ada2d78b-bb39-4123-8031-6d631627634a.md) · *ft*

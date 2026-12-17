@@ -1,20 +1,50 @@
 # 2023-10-22
 
-16 articles · [October 2023](../README.md)
+46 articles · [October 2023](../README.md)
 
+- [US High School Economics class: Late payments rise on US loans tied to inflated pandemic credit scores](f0e10c69-e9cc-469e-a947-7df74c8a221f.md) · *ft*
+- [US High School Economics class: How is the US economy managing to power ahead of Europe?](a3f7ddd4-57a8-43c9-851d-1fbf8c2872ae.md) · *ft*
+- [US High School Economics class: Bets against shekel heap pressure on Israeli central bank](97943fb1-8344-4ecf-9bb2-06c637ca05dd.md) · *ft*
+- [Economics class: Millions of UK families could face cuts to value of their benefits next year](6ded3de7-1476-4c1a-b68e-1ed64f65afa5.md) · *ft*
+- [Private equity firms face worst year for exiting investments in a decade](cf590028-d15c-4782-be2b-131fe08d703c.md) · *markets*
 - [Investors say Scotland would pay a premium on bond sales](d20bad1c-8cb6-491f-b895-3881a357b9b5.md) · *markets*
 - [UK infrastructure has deteriorated in last 10 years, manufacturers warn](d348bebe-4fa4-4bf4-bbf6-72dab6d0f8fd.md) · *ft*
 - [Europe at risk from Israel-Hamas war, warns Dutch justice minister](6573a820-582c-42b5-80c1-cf0ba1caed1f.md) · *ft*
+- [Lack of port infrastructure threatens Scotland’s offshore wind boom](aff4d90e-91a8-43cb-987b-e237a87b08e5.md) · *ft*
+- [Lloyd’s of London warns insurers climate-related pain is still to come](44cc0731-e863-468a-a6b7-f55e4d28e90d.md) · *ft*
 - [US signals intention to engage with Niger junta](766bbc4a-170f-4b98-a712-fc70745ce076.md) · *ft*
 - [Benjamin Netanyahu won’t say sorry](32c75cfc-d94f-4fa1-a2ed-b91f8ba90296.md) · *ft*
+- [EU considers price cap extension to avert winter gas crisis](726a03af-9993-4fc9-bbb3-cfee4e7245b0.md) · *markets*
+- [Attractive CEOs: handsome is as handsome does](449b451d-3dd6-4859-a9ca-27f6539a03f4.md) · *lex*
+- [China launches investigation into iPhone maker Foxconn, says state media](e6abcb86-1c80-4914-ae54-c7df94d7a9e0.md) · *technology*
 - [Diplomacy faces four tough challenges on Israel and Gaza](6e028726-39bf-4e5d-a940-4ac0305fe17c.md) · *ft*
+- [Rooms to dine for](af9cc799-aaab-4c97-b1d5-f399c903e656.md) · *ft*
+- [How will the ECB respond to bond market turmoil?](9e3d4aa3-54ed-4852-84ef-0011d02a5fa7.md) · *ft*
 - [Jeremy Hunt looks to extend help for first-time homebuyers](bac16aef-47e7-4bbc-85cd-4d1ceebd1059.md) · *ft*
+- [Big companies defy expectations to become even bigger](0ddb8e87-feed-4506-a682-4af1386532bc.md) · *markets*
+- [Scottish ‘kilts’ could be a financial innovation too far](47b61a97-ea4c-42f7-b6ab-509b7acc4ef1.md) · *markets* (ft-view)
+- [Rightwing populists perform strongly in Swiss parliamentary elections](546f4872-0862-4a06-bd9a-d4dc8cf68419.md) · *ft*
+- [Israelis queue to buy guns in aftermath of Hamas attacks](08abac9a-5d5e-4a35-9ea8-64b0b6a5fd64.md) · *ft*
 - [Gaza consumed by hunt for water](22e939a4-f62c-4e49-bce0-79dd08901f98.md) · *ft*
 - [South Korean Christians turn to AI for prayer](9aeb482d-f781-45c0-896f-38fdcc912139.md) · *technology*
+- [FT Crossword: Number 17,555](cde71659-33dd-4c8d-b865-cb8465baa034.md) · *ft*
+- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](07ebd555-07b8-447e-bdcc-536b51958d4f.md) · *ft*
+- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](0b9e183d-07a0-43a9-8787-418766ec2450.md) · *ft*
+- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](2ce9e992-a1b4-4124-a828-bc99f9bdeed1.md) · *ft*
 - [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](34f38345-0257-4ac2-851e-83ac5a87cfa8.md) · *ft*
 - [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](3bcdd787-1f5e-43dd-8cad-ace1c86ccd06.md) · *ft*
 - [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](53f66866-a16a-4987-9ed1-5470f10ca5be.md) · *ft*
 - [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](61460396-7b61-45c6-8c03-1e34cc0a49f7.md) · *ft*
+- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](82a49038-f43e-4800-bae7-5733656ce7e7.md) · *ft*
+- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](88b59c2a-0218-4fb7-b68e-5d199b811e37.md) · *ft*
+- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](8cb77174-094f-450d-a2ae-41c2ef043701.md) · *ft*
+- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](91c7e079-a104-4717-b796-64c87e2ab206.md) · *ft*
 - [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](97d67c5c-0fe4-400d-9268-e1e5fdbdcfe7.md) · *ft*
 - [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](a5ea310d-3b00-486f-a34a-0e805f388327.md) · *ft*
+- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](b0bcda82-3463-42bd-a0d4-25c8a826b99b.md) · *ft*
+- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](bf9af2f3-b37f-4311-884f-c4138b8bd764.md) · *ft*
 - [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](c6f2dc17-5893-46a3-999b-41b8203a0608.md) · *ft*
+- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](c71d8635-c987-4575-ba60-c707648e7315.md) · *ft*
+- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](d1c79f54-4f4c-4fa1-8b71-7f18b409968d.md) · *ft*
+- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](f48c1b14-eda1-41fd-82e6-53577042c8fc.md) · *ft*
+- [News updates from October 23: China stocks hit lowest level since 2019, Chevron to buy Hess for $53bn](fcefc6b7-6591-48e9-80b2-3e81f096abc1.md) · *ft*

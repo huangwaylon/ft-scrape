@@ -1,61 +1,105 @@
 # 2023-10-20
 
-57 articles · [October 2023](../README.md)
+101 articles · [October 2023](../README.md)
 
 - [Joe Biden urges Congress to provide new funds for Israel and Ukraine](b203de84-7a1c-4e1b-844a-740742751c83.md) · *ft*
 - [Peru’s megaport aims to reshape region’s maritime traffic](fd79b514-968e-4191-b984-cd0147292f5e.md) · *ft*
 - [Peru’s prime minister on fatal protests, renewal and reform](707592ed-408f-45fb-b871-b6ea571ada9f.md) · *ft*
 - [Peruvian tourism steps up from trekking to luxury experiences](42bbb73c-886c-4633-b7f3-898c22f55b83.md) · *ft*
 - [Deep divide persists between ‘two Perus’](ce4935c8-88cd-464e-8f79-2e244acc535a.md) · *ft*
+- [The Eras tour movie: can Taylor Swift get any bigger?](95f4c310-ecd6-44c1-906b-f55d0577e525.md) · *ft*
+- [Can Argentina dollarise?](1674f89e-5b7b-4c55-97e0-726441b92946.md) · *ft*
 - [UBS and Barclays buck trend with substantial China ETF bets](b587f6d6-d12b-4e0c-8803-d46505766fd6.md) · *markets* (equities)
 - [Deloitte UK plans to axe 150 graduate consulting jobs](2995b665-e94d-4843-a75a-dad7684a1e94.md) · *ft*
+- [The theme park where France rewrites its history](a031d7ab-e7cb-4405-8269-a6e89f64555c.md) · *ft*
 - [How to build the ultimate sustainable wardrobe](d1a5359e-1f3e-41d2-9426-5e999575d8c2.md) · *ft*
 - [‘Give workers power to ditch pension schemes’](45d46080-b02c-441f-bf5f-b0cd206c7163.md) · *ft*
 - [Australia’s ‘iron lady’ Gina Rinehart takes a big bet on lithium](8f7cb684-a385-437e-9f40-4b533e851add.md) · *ft*
 - [‘I have a feeling this is going to last’: Israelis evacuate the border with Lebanon](e4c72f79-a73d-41f5-ad92-46233ba31e82.md) · *ft*
+- [Weinberg: Dawn/Symphony No 12 album review — BBC Philharmonic rekindle long-lost maestro’s legacy](4ff088ec-8935-4470-a8ac-6e9248853bed.md) · *ft*
+- [Beauty group Puig says potential IPO would bring ‘discipline’](85cb0157-386f-441b-a0ca-a2afde69d2ce.md) · *markets*
 - [What is Saudi Arabia’s next move?](684ae20d-16ac-4bc6-86eb-1655897ce28b.md) · *ft*
+- [US groups lobby to refine proposed limits on China investment](66f344cd-fbfd-42b2-8b72-acdba52d0922.md) · *technology*
 - [China threatens $69bn Broadcom-VMware mega-deal](c694a316-0560-488d-9479-709e5affd416.md) · *ft*
 - [Crunch time for student buy-to-lets](b0010fd9-648f-4a6d-890f-c7d78a470fb8.md) · *ft*
 - [SUV sales in Ireland rise as richer drivers demand roomier cars](fba7a808-e03e-40c6-9795-38c05abc844a.md) · *ft*
+- [Not Vital’s castle in the Alps: ‘They say it has 100 rooms’](7eb5cb6e-965b-4f32-9fd8-413b9e73c1e5.md) · *ft*
 - [Soema Montenegro: Circulo Radiante album review — a poetic tour of South America](cc516208-67b9-4e42-813d-c78584566cd3.md) · *ft*
+- [Why are some jobs so ‘greedy’?](7f9c726e-5682-4330-bae9-31b07144f12e.md) · *ft*
 - [Pain trade: rout ruins ‘year of the bond’](62430601-8c87-4d27-a440-db78f5250a71.md) · *markets*
 - [Can Argentina dollarise?](fe335a30-9c35-4836-9399-e2f259dfaa95.md) · *ft*
 - [Why everybody who’s anybody in Manhattan real estate relies on Jon Mechanic](edf445c6-9d67-4fae-b282-51a35ba8e0f8.md) · *ft*
 - [Forgotten to return your library book? Don’t worry about it](93cf6d42-52fd-4f98-b17f-022ac04d7211.md) · *ft*
 - [Taylor Swift’s Eras tour hits movie theatres](f5df1e8e-238e-4b39-b649-6ee4565f5fa3.md) · *ft*
 - [Why the EU-US summit won’t yield any breakthroughs on trade](f75ad20b-e520-4c8f-a18d-d07952b0be30.md) · *ft*
+- [US blamed as climate fund dispute threatens to blow up](7932f7a5-df2b-493d-9244-6a333e1e12d6.md) · *ft*
+- [China imposes export curbs on graphite](8af8c05c-8e54-40e9-9051-5a0b2b036c32.md) · *ft*
 - [FTAV’s further reading](56f70260-2dd1-4a06-b49c-db9963011bdc.md) · *alphaville*
+- [Is the term premium rubbish?](10c93de4-fa55-492b-a5ea-9f3c460449c6.md) · *unhedged* (markets)
+- [Tightened US rules throttle Alibaba and Baidu’s AI chip development](ef157204-a204-4512-8c50-fe60e166b41e.md) · *technology*
+- [Brookfield’s ‘core’ weakness](7e0c3f90-872c-4f7b-941b-db35a8499e12.md) · *alphaville*
 - [Indonesia presidential race starts with Joko Widodo’s legacy and family in focus](893d7146-7842-4683-9d2d-da10a0ae4f24.md) · *ft*
 - [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](4d0fbb77-f416-4846-bd7b-438165ed87d4.md) · *ft*
+- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](5742cb5a-00d1-4f2f-a6fd-950f90bb9b70.md) · *ft*
 - [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](73c9cf37-265d-4833-88f3-7b21f4271bac.md) · *ft*
+- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](8f883994-8e67-4969-a46a-19b5017717eb.md) · *ft*
+- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](91046381-7300-40c5-8773-a4e1dda3013b.md) · *ft*
+- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](9248cafd-8130-4bd6-a6a7-10d73866bfca.md) · *ft*
+- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](9d459777-c720-4685-b331-e07eb12c28fa.md) · *ft*
+- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](a55934f8-3975-48fd-8b41-9478fdbe70c2.md) · *ft*
+- [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](a75d1efd-ff9f-4930-a6eb-dc1ff6d2fcd4.md) · *ft*
 - [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](b6a1ed20-838a-49f1-a4b6-6b734a0478fc.md) · *ft*
 - [Day 14 of Israel conflict as it happened: Israel confirms release of two US hostages by Hamas](c20081ad-6591-4f1f-852f-dca3b84f8955.md) · *ft*
+- [UK government borrowing was lower than forecast in September](04025c7b-6a47-4845-b36c-c61988a639f8.md) · *ft*
 - [Telegraph and Spectator put up for sale](e4d50a28-3228-4623-a4a6-3143baa638de.md) · *ft*
+- [Historic by-elections and the curious case of Tamworth](71d1d0b8-a134-4d83-8de6-8b6d197abb1c.md) · *ft*
+- [How Alfie Nickerson became the poster boy for biodynamic British flowers](7a60380e-4a01-4883-859b-5fd4412c1231.md) · *ft*
 - [A mother and son keep in step, at Knepp](2fea87e0-746c-4830-87b2-3c8d332543a0.md) · *ft*
 - [Finding the sweet spot in Crete](57f64612-499d-4e77-8811-0d383b622153.md) · *ft*
+- [Architect Peter Barber talks taste](aef3fa48-ce9a-47bd-9a69-f72ed84ddc2b.md) · *ft*
+- [How To Spend It Wisely: the sustainability special 2023](6ad07d63-5524-4167-ad9b-fc537efd8de5.md) · *ft*
 - [Sampha celebrates family with sophisticated psychedelia in Lahai — album review](a7d865a1-46a4-413d-87e7-0a03e978e8a0.md) · *ft*
 - [House museums #39: Ernő Goldfinger’s 2 Willow Road](6b45246a-8323-4e85-8067-1b5de1a17dd8.md) · *ft*
+- [Postcard from Veneto: celebrating with the knights of dried cod](abb14411-5fc9-4b8f-9e06-e030daaecf4d.md) · *ft*
 - [The North Light by Hideo Yokoyama — what happened to the Yoshinos?](55d44d4b-0f3a-4ef6-9b1b-7b7c07fbdeab.md) · *ft*
 - [Record fall in German producer prices points to ‘big drop’ in inflation](856f76f3-5697-4bbc-8bf3-90ac019a5201.md) · *ft*
+- [The best autumn stew recipes for cold nights](39c7aedc-d769-4962-8d0b-519710ca796c.md) · *ft*
+- [High schools and the High Weald: the appeal of south-west Kent](48745811-c225-46dc-81c8-2bee713f542a.md) · *ft*
 - [Stop blocking the aisle: how to board an aircraft](1c9750df-142b-4086-ae89-91c47da4bd81.md) · *ft*
 - [How will the world’s biggest coal exporter wean itself off the fuel?](fd250022-bde7-43e4-812e-028679cde9c6.md) · *markets*
 - [‘I’m living the story’: Gaza journalists risk their lives to deliver the news](f5e7f029-25da-484e-ab5e-1211eba3738a.md) · *ft*
 - [Wealth manager Nutmeg to offer ready-made ‘thematic’ portfolios](76126555-17de-42e3-8f16-4cb286bacaec.md) · *markets* (equities)
 - [The emotional toll of FTX’s collapse](56810338-dc90-4919-a1f2-f3597eb62a60.md) · *markets*
+- [FT Weekend Magazine Crossword Number 662](6337a84a-5ed1-4083-86be-c6e3eb8d0169.md) · *ft*
 - [London retirement community wins UK’s Stirling Prize](b5b25348-6a70-4896-83f4-d63653b5d70c.md) · *ft*
+- [Anya Hindmarch takes back control of luxury brand as turnaround picks up pace](73bb1b20-1917-4ff2-9aa5-1d24bee6d5ad.md) · *ft*
 - [How to read FT Alphaville for free](b6cdf8d1-7435-460b-9a68-df456a143ce5.md) · *alphaville*
 - [Niche luxury: less bling can mean ka-ching for top brands](b1253a63-ac94-4a0d-9374-d163c141ef08.md) · *lex*
 - [Avanti to cut services on some of UK’s busiest intercity routes before Christmas](300768a4-19dc-4b93-9c25-a96dd89e9731.md) · *ft*
 - [The Lex Newsletter: a penny for the ferryman, a farthing for Mastercard](2515b713-f170-41e2-9995-5cd18b54ea6a.md) · *lex*
 - [Labour’s twin victories suggest it may be too late to save Tory bacon](7fa17e9b-8b85-4e71-91b8-0371d42201f6.md) · *ft*
+- [Bad Bunny’s braggadocio gets old in Nadie Sabe Lo Que Va a Pasar Mañana — album review](9dab396e-e30a-456e-9bbc-0dca45edfd67.md) · *ft*
+- [Labour’s historic by-election wins](f83884bc-46cf-46a3-8afa-2299083b4fd6.md) · *ft*
+- [Tulips great and small](0a70b110-0c1b-4e0e-b329-0871f67703dc.md) · *ft*
 - [UK university staff vote to end acrimonious pension dispute](4f54383c-d1f7-40f0-8453-784aaf7eae5a.md) · *ft*
 - [Biden’s vast diplomatic challenge in the Middle East](ea65484f-81e9-4d26-ac6b-846a9b5d7685.md) · *ft*
 - [Labour lets itself dream of power after by-election triumphs](bcce13c4-863e-4f72-9ae6-563391be68c5.md) · *ft*
 - [Investors’ Chronicle: Whitbread, N Brown, Bellway](b6f082ba-2f4d-429f-a871-92b4341f3a8c.md) · *markets* (equities)
 - [Directors’ Deals: Israel gas company leaders show faith](a51d2393-45d9-4015-b522-0e40cf08d678.md) · *ft*
+- [We must ditch the ‘stalemate’ metaphor in Ukraine’s war](5791ec24-3aa0-4a98-a89f-f955c3abcde5.md) · *ft*
+- [US-China trade tensions regain momentum](f855f890-da80-499a-99f5-14193a57f2f9.md) · *ft*
 - [The west’s diplomatic balancing act in the Israel-Hamas war](945a36a5-6e2d-4aa8-8b51-3e3253f59c33.md) · *ft-view*
+- [Labour’s historic by-election wins](2fe12508-7b22-4aaf-b9f1-cb034d4b9fa0.md) · *ft*
+- [Donald Tusk: a Polish ex-premier aiming to restore liberal democracy](ec58a470-3c84-467c-b395-06d7b365a8c3.md) · *ft*
 - [Tale of emperor whose ineptitude ended his dynasty unnerves Chinese censors](1f8d51c9-6de6-49cc-ae0a-c7947fe21de2.md) · *ft*
 - [Hamas releases two American hostages taken from Israel](9001c331-2c4b-4e0b-9e4c-4b8b77b772fe.md) · *ft*
+- [Letter: Why Japanese decorate their manhole covers](54b668f8-ed6f-4996-a884-77c0a45ad8ef.md) · *ft*
+- [Letter: Britain needs more high-speed rail, not less](8556f2f5-17da-4919-8e6d-5d764b139335.md) · *ft*
 - [Letter: Russia’s looting soldiers tell real story of its economy](a2fb8dd9-66df-4311-a9ff-fb43129afb6e.md) · *ft*
+- [Letter: Zen and the art of product juxtaposition](9b05be50-f90a-4d92-85db-aa8a526e6be9.md) · *ft*
 - [Letter: Preserving wild nature is not just about the picturesque](501d1a2e-b238-47bb-b136-e960be7418c7.md) · *ft*
+- [The humbling of the maths snobs](fd0bf457-f20b-4121-bcae-145df24c8d1c.md) · *ft*
+- [Let’s pause for breath and consider our shared humanity](8e1099d1-0d09-43e3-80a9-0068e62ab00d.md) · *ft*
+- [Federal Reserve warns of growing geopolitical risks to global financial system](2a17e75b-d892-4459-a42f-6005c48cccfc.md) · *ft*
+- [FT Crossword: Polymath number 1,253](8f3d1abc-2500-4208-aae2-d1da92932de7.md) · *ft*
 - [FT Crossword: Number 17,554](6d8409b5-aafd-432e-8e0b-67d1da16e90b.md) · *ft*

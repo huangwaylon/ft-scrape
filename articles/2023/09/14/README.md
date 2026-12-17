@@ -1,6 +1,6 @@
 # 2023-09-14
 
-162 articles · [September 2023](../README.md)
+169 articles · [September 2023](../README.md)
 
 - [Thai voters complain of betrayal after Thaksin Shinawatra’s return](516e2ba6-1b23-4c4c-bdb8-524c7074266e.md) · *ft*
 - [Harry Styles was right about oversized collars](a75f6953-8320-40bc-ad61-b5bdc7fbccb4.md) · *ft*
@@ -73,6 +73,8 @@
 - [Defence tech start-up Helsing raises funds at €1.5bn valuation from Saab](98611826-4677-4b49-b36f-d4ebd73b4b25.md) · *technology*
 - [Clean data must be as much of a right as clean water](dd4d11e4-282a-46f9-9234-963374165fe5.md) · *technology*
 - [ECB raises interest rates to all-time high](646d95e6-330f-4784-af76-3cf07f25c06f.md) · *ft*
+- [Tungsten West warns of insolvency risk in race to secure critical UK permits](cee69c1e-710c-45fb-bd15-f18e5639c1d0.md) · *markets*
+- [Sunak admits UK needs more investment to combat China’s security challenge](cd038040-9944-4f07-a5b3-d8719e54a22f.md) · *technology*
 - [Vladimir Putin ‘gratefully’ accepts Kim Jong Un invitation to North Korea](4f730f46-9e32-4ca1-9527-6f8def6e4330.md) · *ft*
 - [Shipping industry: risk of war has yet to be fully priced in](3b1f7908-21bf-4c68-8832-8579b22447cc.md) · *lex*
 - [HS2 route north of Birmingham in doubt as Sunak and Hunt explore more cost-cuts](72b47640-04ab-4646-9316-dba772b67470.md) · *ft*
@@ -84,6 +86,7 @@
 - [THG shares plummet after group lowers annual sales forecast](1d1903b4-1ce9-492f-8ca9-4e6748b5e456.md) · *ft*
 - [Western security depends on rebuilding Morocco](94622649-97f4-4be0-ac04-c32da2b843a2.md) · *ft*
 - [Mounting instability in Northern Ireland drives call for reform of Good Friday Agreement](4bb65017-7e5f-448f-ba92-28c12ca380f4.md) · *ft*
+- [Stephen Parkinson appointed UK director of public prosecutions](bd1441da-715a-45c0-8ca4-744316098ff1.md) · *ft*
 - [MGM hack followed failed bid to rig slot machines, ‘Scattered Spider’ group claims](a25d2897-b0ce-4ba7-92ed-ff5df09d1b47.md) · *technology*
 - [Hipgnosis has sold some songs to itself, and that’s not even the odd bit](b9ce0d69-4245-470d-8adb-3827a5217de4.md) · *alphaville*
 - [FirstFT quiz: the week in news](907533fd-0c49-41f6-be21-44dc3c144311.md) · *ft*
@@ -105,12 +108,14 @@
 - [UK regulator curbs misleading promotions of lifetime mortgages](2aa11b90-11a6-4b9e-bdd8-86a321cf76ad.md) · *markets*
 - [Nasa signals turn to data-driven approach in search for UFOs](40000993-f5c8-4249-9d85-a7d4ebad2c1d.md) · *technology*
 - [US car workers launch strike against big three Detroit automakers](4374cc14-7db5-402e-bdd7-b090a552f929.md) · *ft*
+- [First person convicted for Brazil’s January 8 riot gets 17-year sentence](ba019e16-389b-4973-bd9f-c8d83b61c432.md) · *ft*
 - [Hunter Biden indicted on federal gun charges](509e6809-d20a-4389-b2f5-3e100584c352.md) · *ft*
 - [Tories hit out at Labour plan for migration deal with the EU](a18edde2-6403-4b57-ac25-b305cf26b127.md) · *ft*
 - [European powers to retain sanctions aimed at deterring Iran nuclear ambitions](a91b53ed-65fb-4ff2-af13-698366ad9245.md) · *ft*
 - [Three IPOs test the market](74d8b9d5-79b7-4309-b34e-7409cc6f54b0.md) · *markets*
 - [Blame game breaks out over delays to reforms of England rental market](d7d5cfb2-d392-48a1-99ea-3567c8f5e552.md) · *ft*
 - [Three IPOs test the market](b67a1caf-1d99-4001-a9e9-1482f5556b6f.md) · *ft*
+- [FirstFT: Uranium prices hit highest level in 12 years](2a386325-8333-4fb5-ab3f-ab10bbeea6ee.md) · *gillian-tett*
 - [‘Defending the portfolio’: buyout firms borrow to prop up holdings](be9e095f-71b8-402f-a404-1172d6df1fb7.md) · *markets*
 - [Chinese defence minister under investigation by Beijing, US believes](d0fa10c5-303c-4129-8283-a147639f70b3.md) · *ft*
 - [Correction: Big Read](4cac42fa-0e30-4e53-8060-ca51d6e297c2.md) · *ft*
@@ -152,9 +157,11 @@
 - [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](d7d0d1f7-ded3-4e80-8f82-7bd87e2b3e04.md) · *ft*
 - [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](da802f31-c140-49bf-90de-2470688a4238.md) · *ft*
 - [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](db2b781b-f45a-405c-8b8e-698d603d9483.md) · *ft*
+- [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](dcad543e-f97a-4f46-b350-c07ed895058f.md) · *ft*
 - [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](ebef843b-4d99-431a-b626-3a6996200130.md) · *ft*
 - [News updates from September 15: Union launches strike against Detroit carmakers, Zelenskyy to meet Biden in Washington](faacb306-c3a6-4632-a94a-1db163efcf53.md) · *ft*
 - [Correction: UK mortgages](41e24d09-bb67-40c8-88a4-dce02e37e46f.md) · *ft*
+- [Letter: Is ‘territorial compromise’ even in Russia’s lexicon?](d4776402-5125-4688-b2fa-efb073e2c43f.md) · *ft*
 - [Letter: Banx’s lunar vantage point lacked a bit of accuracy](20d47512-d597-4f60-b01a-5141159da8d5.md) · *ft*
 - [Letter: Ordinary, decent small-c conservatives need a say](67fc5f9f-7fc5-4d44-8b87-b51362a0292d.md) · *ft*
 - [TSMC bets on silicon photonics to enable more powerful ChatGPT](4e37f5b1-1364-4e35-a7bd-decb190e1bd3.md) · *technology*

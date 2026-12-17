@@ -1,8 +1,9 @@
 # 2023-09-20
 
-166 articles · [September 2023](../README.md)
+181 articles · [September 2023](../README.md)
 
 - [Indian growth attracts global investment banks despite low fees](d4fe93db-8a6c-402e-bf30-382d0ca9fb4b.md) · *ft*
+- [Can I start a business when I have MS?](6332c939-1dd0-47b7-a2ca-07aa206c9040.md) · *ft*
 - [HS2 costs set to jump as inflation undermines rail project’s future](9caa662c-40b1-47f1-ba4a-1a500df119ab.md) · *ft*
 - [Emmanuel Macron rolls out red carpet for King Charles’ visit](98a3951a-7282-4a28-b817-37d073f6a91a.md) · *ft*
 - [Monzo clients rush to sign up for BlackRock offering](7424b2f8-633e-4162-8e6d-ef435afe3d18.md) · *markets*
@@ -26,10 +27,12 @@
 - [Dithering and indecision: the British infrastructure curse](66cc9a84-6d03-41c6-ad28-af3a1494f0cb.md) · *ft*
 - [London Fashion Week hits the ‘wearable but interesting’ sweet spot](fc95bec5-09b2-4a83-9df9-a3e2ee6eb24a.md) · *ft*
 - [Oil prices are not a barrel of fun](33211527-33aa-4c1f-be1a-56133d9994d8.md) · *markets*
+- [The push to dominate the battery supply chain](2015ae0d-6162-46eb-9ab8-ab79554eb89c.md) · *ft*
 - [The push to dominate the battery supply chain](21522768-0e70-451a-aeae-eb683f957e3f.md) · *ft*
 - [Can hot IPOs revive the market?](fb8c5eda-b589-48ee-a4fc-3b735971de75.md) · *markets*
 - [Diamond industry slams looming sanctions on Russian gems](b6f7265c-894e-4130-a7b1-c7080b6230be.md) · *ft*
 - [We read Dominic Raab’s CV and have some suggestions](7d2dc352-ed83-4e78-864f-ab4000684a45.md) · *alphaville*
+- [FTAV’s further reading](01bafb55-fabc-4da3-9e9f-814f46f0b6ac.md) · *alphaville*
 - [Rentals won’t save the housing market](afccff6d-2b0b-4299-8d12-75ea8b6c12e3.md) · *unhedged* (markets)
 - [WhatsApp launches in-chat payments service for businesses in India](64104575-50ed-49ef-b9c9-4354294d96d2.md) · *markets* (technology)
 - [Investors slash bets on UK rate rise after inflation falls to 6.7%](687fca49-efb5-4203-8c27-605d473cbfb6.md) · *markets*
@@ -52,7 +55,12 @@
 - [Rome to probe Ryanair’s selling practices in escalating row](dc45de9f-68c2-41d0-8640-04b88864caa8.md) · *ft*
 - [The Royal Opera’s La forza del destino goes at full throttle — review](f84ab314-8ae3-44d4-99bf-51d20bd3fa04.md) · *ft*
 - [Met Police officer charged with murder over shooting of Chris Kaba](20e7f684-a7d0-49cf-9ab6-405b765fa6a4.md) · *ft*
+- [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](0156a43a-c74f-419c-ade3-54451c1a4e28.md) · *ft*
+- [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](015f4eb1-310b-46de-b7df-30e261583641.md) · *ft*
+- [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](109752b0-bccb-4916-a8b3-93f9d6535b3a.md) · *ft*
+- [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](21a42cb4-22d9-4e91-91e0-98c9f6c22aa0.md) · *ft*
 - [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](2961b2ea-0f49-475b-a7eb-54282dcb2aaa.md) · *ft*
+- [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](2c720f27-4985-4ae5-ab17-febcb3872663.md) · *ft*
 - [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](498fe270-4c27-4357-8e1d-5a8af61a8530.md) · *ft*
 - [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](4efb3581-1676-40d9-9cdc-f1960d0de18b.md) · *ft*
 - [UK net zero news as it happened: Rishi Sunak shakes up environmental policy](54f237b3-f0a8-4b37-a3e4-d7f32b7e2a3b.md) · *ft*
@@ -134,16 +142,23 @@
 - [Letter: An idea for funding the UK’s Serious Fraud Office](33af2e4d-51fc-4f07-83f5-a58b65cf4a40.md) · *ft*
 - [Letter: Shipping navigates its way to a just transition](65c41f11-b488-462a-b0e4-1951607b9b09.md) · *ft*
 - [UK data watchdog fines illegal nuisance callers record £590,000](c263d1cb-4b36-4d7d-83cb-6da3894b0838.md) · *ft*
+- [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](045e005c-9fc9-436e-b137-237c433c3746.md) · *ft*
 - [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](06b73f79-d069-47ea-83a7-dd9cd5e76b4d.md) · *ft*
+- [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](09fd6a10-b403-42ef-a56a-415aeb30464e.md) · *ft*
 - [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](0fdc5398-ffad-41cf-8015-5e4fc3cd5904.md) · *ft*
 - [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](13018957-12b7-463b-a4b7-db7ec30d32b4.md) · *ft*
 - [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](14140252-6047-494f-8a33-2a8b3872b562.md) · *ft*
 - [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](1aa345ab-b9d2-461d-b3d5-76f10d75244b.md) · *ft*
 - [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](1ac23c2b-06ab-4441-be5a-2630b0341fea.md) · *ft*
+- [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](1f703193-9349-4805-8535-5f8486ae63e9.md) · *ft*
 - [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](1f7a74d3-62a9-40f5-8f66-39543c6b4178.md) · *ft*
+- [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](305df626-1e50-4917-a214-d1b457b00383.md) · *ft*
+- [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](3648264f-9d4f-499d-8d0a-d0bbc5fdcaaa.md) · *ft*
 - [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](3e764de3-5de1-4c4b-8261-9cdb3b2b0de5.md) · *ft*
 - [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](405b9222-440d-4ab6-8c2b-1fe5df808658.md) · *ft*
 - [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](42abf44c-d2dc-479e-8edb-33c908c58085.md) · *ft*
+- [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](4bd70c66-3712-4d61-bf58-d71841ed516d.md) · *ft*
+- [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](526a6d25-d887-46fa-a594-e12d99bd7da1.md) · *ft*
 - [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](556b16bb-2677-4149-be79-f397e214bbb8.md) · *ft*
 - [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](598728a3-431b-4462-af70-95e7c1f7cec3.md) · *ft*
 - [News updates from September 21: Rupert Murdoch to step down as Fox chair, BoE holds interest rates](6c8f4800-2e8f-4370-9234-8d9b35ea1677.md) · *ft*

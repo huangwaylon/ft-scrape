@@ -1,17 +1,26 @@
 # 2023-10-17
 
-68 articles · [October 2023](../README.md)
+115 articles · [October 2023](../README.md)
 
+- [New UK lottery operator expects to fall short of charity money vow](fb0bb1a3-4a70-44d8-8d63-8ab09afa19cc.md) · *ft*
 - [Wealth flight: should we care when the rich threaten to go into tax exile?](1526b3e2-97c2-41dc-a9a4-66dd87933ae8.md) · *ft*
 - [Meet Daisy — she wants your waste tech](ea502221-6ed9-43a5-95ff-fff30517e144.md) · *technology*
+- [New tech is both a threat and a benefit for women’s access to work](72d1c4e4-4455-46af-b20a-5665ef7552f7.md) · *technology*
+- [Diversity tussle sparks fears over women’s progress in the workplace](94426563-92be-40ae-95f4-5a9ca85a2924.md) · *ft*
+- [Tina Brown: what ‘Stalin in high heels’ did next](9ef65230-6fc5-4e45-92c6-0a60740d0b56.md) · *ft*
 - [Mexico revives century-old railway in $2.8bn bid to rival Panama Canal](bbe8e851-e9f2-4ed1-a4a7-051a670b40e0.md) · *ft*
+- [We must resist the temptation to censor media and film archives](947c1071-409e-4d96-b6d0-3d408715179c.md) · *technology*
 - [Father and Son by Jonathan Raban — a moving coda to a writer’s life](e97cc4f0-4e56-4d47-abef-255a19c670bb.md) · *ft*
 - [The first rule of open-source sleuthing is do no harm](e69aed61-f3a9-4e18-883e-f612a080d86a.md) · *technology*
+- [UK boards prioritised experience over diversity last year, says headhunter](0da40daf-6448-4ed5-853b-d5c4d8f168d7.md) · *ft*
 - [Why hybrid working is a ‘game changer’ after maternity leave](1ab341fe-5f2a-4d21-ab64-71d114a68a9b.md) · *ft*
+- [‘A sense of solidarity’: how Poles mobilised in historic vote](70c1a6f8-fff7-4f70-ace2-98eb9173dc05.md) · *ft*
 - [Meet Miami’s most exciting chefs](2b89ecd3-0b58-450e-9c07-14819c6ecb98.md) · *ft*
 - [How to make space-based solar power a reality](2d43ed21-9f9d-4e90-a18b-ad46f0a4760d.md) · *ft*
+- [Hamas destroyed their Zionist utopia. What would it take for Jews to return?](03d20d90-97ca-472e-a9d2-0a64369133db.md) · *ft*
 - [‘Netflix effect’ returns as studios license old shows to their streaming rival](fd84f6bb-b3e1-4691-9b90-f6f90c16bae6.md) · *technology*
 - [Israel orders freeze on crypto accounts in bid to block funding for Hamas](e03a370b-777f-46c2-8576-d1cee731efe2.md) · *markets*
+- [Fear of Gaza exodus looms over Egypt](feab5a29-a10a-4d6c-9035-ece2546c12a3.md) · *ft*
 - [US bond market is losing its strategic footing](40d9f352-82ed-4e4d-a53b-5f9404613d4a.md) · *markets*
 - [How Microsoft beat the odds](da0cad8e-54ef-4af5-843c-2016583899e0.md) · *ft*
 - [Investment Masterclass: Isa investing is changing](ec8131c8-8811-4f1a-b242-ce1c193cee2b.md) · *ft*
@@ -19,17 +28,30 @@
 - [FTAV’s further reading](634cf27f-9eb6-4397-8fd1-c842fc14da42.md) · *alphaville*
 - [Private credit returns are great (if you believe the marks)](fb73fbeb-66f9-4e5e-b226-da3955aaf559.md) · *alphaville* (markets)
 - [UK wage growth edges down as labour market eases](01040c9f-95d9-45d0-9904-af9422323014.md) · *ft*
+- [St James’s Place overhauls fee structure after regulatory pressure](fb7ea8fa-3f5d-4e3d-b8b0-5412b16faf2b.md) · *markets*
+- [How Microsoft beat the odds](9b4f65f7-220b-4cb1-8278-72c04fbb394c.md) · *ft*
+- [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](17ede863-56b2-45bf-bb71-459187750c6f.md) · *ft*
+- [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](455b9d1b-1dcc-4356-a253-0098976b8a91.md) · *ft*
+- [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](4678f8a8-4d7f-4a83-8b9b-d14cd24bc0c2.md) · *ft*
+- [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](5a1d7908-d42d-4499-8d25-ebf755202a9d.md) · *ft*
 - [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](5d459aff-668f-46fe-bc19-8408c690bbed.md) · *ft*
+- [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](7b4f05e5-0ef5-46db-9ff3-11cf1abf8cc0.md) · *ft*
+- [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](94e2ed11-8e71-42f7-a1f9-01e70b642688.md) · *ft*
 - [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](b226b132-c1da-4d9b-951f-79029aea02e2.md) · *ft*
 - [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](b22965d5-9e79-4f79-8305-35ae588f879a.md) · *ft*
 - [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](bab50d3c-38d5-40e1-bc34-b1ea292ff613.md) · *ft*
 - [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](c0dbd9cf-249c-4890-aa04-9715857a9faa.md) · *ft*
+- [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](c4d0ae94-8bb7-4167-a823-924d31ed8ad4.md) · *ft*
 - [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](c6dedf84-b37c-4d30-9294-ef8e379d2273.md) · *ft*
 - [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](d1ab0754-f717-4772-9efe-278ad63554c5.md) · *ft*
 - [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](d924f613-5d05-41bd-bf44-b7fc6a54beba.md) · *ft*
 - [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](eb2e4f86-a8ad-4ce2-b7cb-405ff9fb5143.md) · *ft*
+- [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](f3b96b65-9e01-4d90-9769-683e0b7e7331.md) · *ft*
 - [Day 11 of Israel conflict as it happened: Jordan cancels summit with Biden, other leaders](fbab2ef4-b8c4-43ab-bd09-6069a216d849.md) · *ft*
+- [Rishi Sunak’s missed opportunity to tell a good story](7d6eaade-b177-4d67-863b-b40fb6b4f521.md) · *ft*
 - [Jordan warns Middle East is at edge of ‘abyss’](03eef745-6821-4a3d-a428-231f1f90c252.md) · *ft*
+- [600 UK auto jobs at risk as Volta Trucks plans for bankruptcy](97b2d3d6-cac4-4f72-a9cd-ba8aaaf4b249.md) · *ft*
+- [Poland election result confirms victory for coalition led by Donald Tusk](50198396-4ea0-41cd-b7db-67bb0df700b2.md) · *ft*
 - [Learning British financial stability lessons](27585f33-d270-47c6-b1d7-b08277dbb487.md) · *alphaville* (markets)
 - [KPMG cuts jobs and freezes pay for deal advisory staff](4b0b22d5-3279-4ffc-bbd5-e70498c1ca12.md) · *ft*
 - [Cellist Ayanna Witter-Johnson: ‘I want to share where I’m coming from in the most enjoyable way’](e8dfbb5b-80a8-448b-9da4-9f7705d76c55.md) · *ft*
@@ -39,34 +61,59 @@
 - [Umicore shares rally after Canada offers subsidies for battery materials plant](f3aa56f4-4aac-47c1-97b3-0d437fc00db6.md) · *ft*
 - [Mikhail Fridman challenges UK sanctions to pay £30,000-per-month London mansion costs](02289774-3b88-4b45-a4b0-c124f9b3ca55.md) · *ft*
 - [UK watchdog backs CAA decision to cut Heathrow’s landing fees](348e9618-e4a8-49ca-ac19-3a08cd2daba6.md) · *ft*
+- [Rolls-Royce: new chief needs steadier engine for long-term growth](770b359b-fb4f-4b9f-9706-2ffb0ecb62a5.md) · *lex*
+- [Humanity must prevail in Gaza](533c607f-84ba-4a13-8220-2a1f06d901f5.md) · *ft*
 - [Three-way by-election battle offers hope to Tories as Lib Dems scrap with Labour](22be14ad-f5ad-4d57-b2fc-2ed4a48f21f5.md) · *ft*
 - [UK venture capitalists explore ways to boost pension fund investment](4df746f8-193e-4b74-b05e-76b7c698784f.md) · *ft*
 - [Jupiter: fees squeeze keeps pressure on asset manager](549c5880-92fe-4395-bf14-57cc2124f9e4.md) · *markets*
 - [Leonardo DiCaprio’s next role: investor in sustainable luxury watchmaker ID Genève](462034ec-e5f2-4306-b9ef-46e7a8535a70.md) · *ft*
+- [Two-year Treasury yield hits 17-year high after strong retail sales figures](4fe3b36f-26c7-4d2d-8ef9-616d4eced5cc.md) · *markets*
 - [Chess: watch phobia derails Magnus Carlsen at Qatar](48235289-df98-47ab-a5ea-bf0c58a2df0f.md) · *ft*
 - [Poles celebrate a victory for pluralism over populism](e1d7f9bc-70c2-4ad8-980e-a25e128ccfc0.md) · *ft*
 - [Umicore: cathode capacity expansion cuts signal slower EV revolution](43086a20-5299-4e1a-a017-3d769ad3a407.md) · *lex*
 - [The Wizard of the Kremlin — what really drives Putin?](939fe246-327d-49b0-966c-3a012789c3b8.md) · *ft*
+- [UK lawyers raise ‘significant concern’ over Israel’s conduct in Gaza](dab1c9ff-500d-48af-a20b-43aea6382471.md) · *ft*
 - [How to finance a faster shift to a better world](b0ba46e4-77ae-495b-9166-2d11a077858d.md) · *martin-wolf*
 - [Ambani’s youngest son too inexperienced for board seat, proxy advisers say](f6777d90-4c23-42d2-a81e-8846bd0904ae.md) · *ft*
 - [Choice/Wyndham: checking in on budget hotels](bf58f86e-72f1-4305-be24-f3c31b12057c.md) · *lex*
 - [Populism is not the way to prosperity for Argentina](21568947-c1e4-4b56-9e98-3d067805ac49.md) · *ft-view*
+- [Germany caves in to French demands over EU electricity market reform](73629c7f-d8a8-4d31-9487-02301c9fe894.md) · *ft*
+- [Jordan cancels Biden summit after deadly explosion at Gaza hospital](5857e875-53e3-4f1d-bc36-e6e22acae90f.md) · *ft*
+- [Rishi Sunak to push ahead with plan to end no-fault evictions in England](54ac6d1f-793c-4f7f-a342-70c07c06d69f.md) · *ft*
+- [Sam Bankman-Fried’s lawyer rebuts claims of frivolous FTX spending](28236b84-f2c2-449e-b6cd-17f35572d0f5.md) · *markets*
+- [Japan’s new direction](d10aa8f9-d660-4ce1-9473-690d199ce84d.md) · *markets*
+- [Keir Starmer faces growing mutiny from within Labour over Israel-Hamas stance](7417ff05-fa1b-4df8-aab7-71c3407e166f.md) · *ft*
 - [Government and NHS doctors to reopen talks over pay](b4a4f4b9-a50f-4330-b150-b01ea5cb3bcd.md) · *ft*
 - [UK state expenditure not tied to government priorities, think-tank says](2c0be2af-e482-41c5-bfaf-d5d4e74960d6.md) · *ft*
+- [Pentagon accuses China’s fighter jets of ‘coercive’ acts in Indo-Pacific](db50f6e3-93f6-4d1b-8d4f-19b17e43a410.md) · *ft*
+- [What's the point of meetings?](61686db8-c135-4c55-986d-b6ac6cc412bf.md) · *ft*
 - [Japan’s new direction](eccbdbce-6c30-4e0d-8f73-f33b9988c15f.md) · *ft*
 - [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](025771e3-9a79-4202-a6ea-0ab60114ea12.md) · *ft*
 - [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](11ccd638-919e-497d-801b-967c4856dadb.md) · *ft*
 - [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](136a5782-1a16-43ca-9f96-d48fa84a3251.md) · *ft*
+- [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](1da40acb-4284-4e49-a4f9-3f86a97cae03.md) · *ft*
 - [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](1ffc5c64-bb69-4f67-8b86-d5f4b3ae47e1.md) · *ft*
 - [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](23419fb6-9279-457b-8665-ee3145a0914d.md) · *ft*
+- [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](235ccc6e-759e-4511-b73c-7314197e1853.md) · *ft*
+- [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](4b9056e1-9110-4da2-a937-515067ebd67d.md) · *ft*
 - [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](5e1b0b31-a4bd-4d5f-a0c2-b28eb304c061.md) · *ft*
+- [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](6ce3931f-59f7-4d5b-8ace-020adf9a0cb8.md) · *ft*
+- [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](73240063-2106-4c63-a8b9-a883ecfbb8b2.md) · *ft*
 - [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](85c7d9af-1b39-4911-bf69-bbda79414f7c.md) · *ft*
+- [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](a230af60-e586-4dc1-a197-87cc042ef930.md) · *ft*
+- [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](b61e1bba-3d9c-4220-8cd0-1805726a89de.md) · *ft*
+- [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](c4183ad4-c2b5-4bb0-a216-172c2b1bec6d.md) · *ft*
+- [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](d7103d79-43b3-41e4-9496-000d247f57a1.md) · *ft*
 - [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](e3b1b411-018b-4d3a-908f-63ced8ae75bf.md) · *ft*
 - [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](ed2b7e8a-751f-41fd-8df8-44938337d425.md) · *ft*
 - [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](ed95c252-8911-45f7-9676-e5d42260bf9f.md) · *ft*
 - [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](ef6f7845-f30b-4a96-9b61-f7e7629feddc.md) · *ft*
 - [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](f5ecbc90-aaca-48d5-b387-c2cd6095be7b.md) · *ft*
 - [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](f99d15c7-737c-470f-a190-f0783ab4c505.md) · *ft*
+- [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](fd8d39bb-77fc-4bb5-88b6-d6c30e1d7fb5.md) · *ft*
 - [News updates from October 18: Netflix beats subscriber expectations, China’s economy grows 4.9%](ffed360c-2c14-4922-911c-3336c8d76428.md) · *ft*
+- [FT Crossword: Number 17,551](84fac76a-3fee-42c9-bad5-5f31058ef95b.md) · *ft*
+- [Letter: Volunteering — that will spice up your retirement](20b538d8-6714-46db-a14f-eb5d826fa827.md) · *ft*
 - [Correction: Alexandria Ocasio-Cortez](219b8579-2746-435d-9ee4-ab99710f166e.md) · *ft*
+- [Letter: Corporate Britain’s salvation lies with Pension Protection Fund](37167e49-ad0d-49d6-b99a-a7c7d1a7b604.md) · *martin-wolf*
 - [Venezuela government and political opposition to revive talks](2ad35299-fb3e-407b-b492-134001f1a75f.md) · *markets*

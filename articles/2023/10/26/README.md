@@ -1,6 +1,68 @@
 # 2023-10-26
 
-2 articles · [October 2023](../README.md)
+64 articles · [October 2023](../README.md)
 
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](07540b7f-48c1-4093-8692-7fa5cf2e54a7.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](378a7f6f-ab39-43b5-b71d-0ad8f4162d2a.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](3fe19117-8b88-4936-be2c-772ee18e83b4.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](415a3a5b-f163-4b78-a14d-002c0650531d.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](418d745c-27ac-4e0c-814c-b34c4515bc52.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](4878b484-a555-4a79-a6f5-7cb3485f450e.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](49e7798e-e7a2-42fa-9c5e-f260233c3bb1.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](9a61f845-13ca-4b61-be22-21e2d66412a3.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](a1c25c5e-5c75-40de-ba88-2fbc90539a24.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](ae970332-932e-40fd-acb1-576d86be0aa7.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](af769380-09fd-4ce6-982e-bd849abf173f.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](c2124bba-e6d8-49b0-88b2-5bb56bf70c11.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](d3521cdf-892e-4387-8d44-6bf15dfb48a8.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](d3b53159-3c65-45d8-a016-bef5423c4853.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](e53aacc7-2b16-48f7-8cca-7741828034eb.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](e9ab0f7e-73bf-4cdd-a184-8eeb081f1f08.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](eda603ab-28f0-4b1e-982c-170a953e1d9c.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](f57819e5-fa25-4668-9787-441862422d41.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](f5ac9839-b5e5-4795-97f5-4b25e18a9dc2.md) · *ft*
+- [News updates from October 26: US GDP rises 4.9%, Ford strikes deal with auto union](f73e115f-dd03-4fa5-8358-fe00fe2fedeb.md) · *ft*
+- [US House Speaker: Fourth time's the charm](bac185a0-f9ca-4ce5-ad9d-baa7a3491352.md) · *ft*
+- [Bodies pile up in Gaza as grieving relatives struggle to bury the dead](a3fded7d-7b91-4733-9e28-e3eb84026554.md) · *ft*
+- [Why ditching hydrogen heating for homes makes sense](d3e9e01a-4546-46b5-b212-ee6beaeb69b5.md) · *ft*
+- [The west appeased Putin once. They’ll do it again](c2fb8b38-5d3f-4229-8729-6b8098d096fd.md) · *ft*
+- [Qatar’s super-fixer role in Israel-Hamas war brings praise and scrutiny](12954a13-7f92-4a6e-bfc9-35c59eb18027.md) · *ft*
+- [Toxic — Sarah Ditum reframes a decade of vicious misogyny](fe213c38-dbfa-4e05-81a8-79980a0ae59e.md) · *ft*
+- [The Women Who Made Modern Economics by Rachel Reeves — credit where it’s due?](e3270587-3b6a-4aac-85fa-e616e38e425a.md) · *ft*
+- [New book from UK shadow chancellor Rachel Reeves lifts from Wikipedia](e4c190b0-cc4e-4dc4-945b-9f680ce1c67f.md) · *ft*
+- [White Holes — Carlo Rovelli takes us on a flight into space and time](a7f6453b-243e-4138-b31f-c8ec81fc8836.md) · *ft*
+- [US House Speaker: Fourth time’s the charm](aaaa64c2-7027-49e1-b8b6-eefe89bc855f.md) · *ft*
+- [Military briefing: the medics battling on Ukraine’s ‘second frontline’](0f168ef9-d8a8-47c4-8883-017936cd0f2f.md) · *ft*
+- [FTAV’s further reading](bfce78cd-a611-4fb8-9fee-284cd7ba2c1f.md) · *alphaville*
+- [EU squabbles over ‘pause’ in Gaza conflict in bid to supply aid](bc54ea44-fb2d-44b2-b6a1-541bd7eb9db0.md) · *ft*
+- [Chipmaker SK Hynix says it opposes merger between Kioxia and Western Digital](af2f79cf-5a55-48f5-aad1-72b6dd6729b6.md) · *technology*
 - [Double dipping: not just for crudités](840361cb-a0bb-48c8-afe3-f1c214d11cc8.md) · *alphaville*
+- [Unilever’s new chief says corporate purpose can be ‘unwelcome distraction’](72ea5061-914a-4bfc-874f-94163bb10c2f.md) · *ft*
+- [Zambia’s byzantine restructuring ordeal is almost over](f2af8a39-4d9b-418d-82f3-4dec0ba01f46.md) · *alphaville* (markets)
+- [Switzerland revises election results after counting error](9b2265e6-2d4e-4b10-8309-0a905d72f5cc.md) · *ft*
+- [Euroclear earns €3bn from Russian assets frozen by west](88ff88c4-6efe-40b7-b635-80eb6bd73c2c.md) · *markets* (equities)
+- [The pressures and pitfalls of attributing blame for atrocities](0d2b4ebc-aedc-44d6-ad91-cbcc82874e0e.md) · *ft*
+- [Mark Rothko, Fondation Louis Vuitton — a retrospective full of surprises](dc66222e-5004-4fd4-b7c0-e10ebbdf07dd.md) · *ft*
+- [Zambia reaches deal for debt relief on $4bn owed to bondholders](24f46dbd-58a2-474e-badc-6156509bf42f.md) · *markets*
+- [Time to get serious about the dangers of quantum computing](9ac38cf4-874e-4842-8be9-8fac2a3e898d.md) · *technology*
+- [Turkey raises interest rates for fifth time in as many months](d4a3111e-2f1f-4e1a-90a5-7b430daa7b76.md) · *ft*
+- [Cat Person film review — poised performances in a short-story adaptation](2e21aab1-e217-4e25-a013-d7ab227e0f3b.md) · *ft*
+- [Beyond Utopia film review — stark documentary follows North Korean defectors](a9c5828f-c5b5-465e-9fde-e4a081fe1502.md) · *ft*
+- [The elephants in the room at the NI investment summit](7162a470-b271-4c2b-9064-d915366785cf.md) · *ft*
 - [Morgan Stanley: Pick of the bunch will garner no low-hanging fruit](60d7e9f2-fb5e-42c6-9fb0-19061e2e955b.md) · *lex*
+- [A power vacuum raises conflict risks in the Caucasus](6131e5e1-44c6-42da-99bb-32878e91fb78.md) · *ft-view*
+- [Israel’s war cabinet: the men planning next move against Hamas](eebddeb0-9745-45ae-a7fb-55f574bb45b1.md) · *ft*
+- [Conservative MP arrested on suspicion of rape](cef020da-f071-4312-8c59-52ad7989e76a.md) · *ft*
+- [Amazon reports robust sales while cloud growth remains steady](a7de8729-2c0d-4b05-8cbf-b2bf2e731502.md) · *technology*
+- [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](0238b6c3-62bc-4cb2-81aa-d4156dcfd485.md) · *ft*
+- [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](120c7701-3514-4e73-b92f-174a2c4057b6.md) · *ft*
+- [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](263f4431-f798-40ae-a671-208494c7b0ad.md) · *ft*
+- [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](ae26ad01-cf70-4a8c-a3a2-55dc99d60b42.md) · *ft*
+- [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](b08d1150-a10a-4058-a463-0e932bc41953.md) · *ft*
+- [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](caae3abd-c36e-40f3-b783-f8f0562180d7.md) · *ft*
+- [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](d9376e4e-c792-4279-8c98-3de060846bac.md) · *ft*
+- [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](d9a462c7-261d-490f-8ed4-327f6703a077.md) · *ft*
+- [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](f2ef86fd-8fbc-4e4f-b592-cedb2614e222.md) · *ft*
+- [News updates from October 27: IDF expands Gaza ground operations, Fed’s preferred inflation gauge hits 2-year low](f93c358b-0796-46fe-8909-d311b5fee87f.md) · *ft*
+- [Letter: Why people speak up for the Palestinians](bc42312c-fcbb-4acb-9237-cf80f2972838.md) · *ft*
+- [Letter: Remember, diversity is so much more than skin deep](b05a52a7-5750-4cbb-a490-61da2e708c20.md) · *ft*

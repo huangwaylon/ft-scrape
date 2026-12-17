@@ -1,6 +1,6 @@
 # 2023-09-30
 
-40 articles · [September 2023](../README.md)
+42 articles · [September 2023](../README.md)
 
 - [New EU trade rules could snarl Northern Ireland supply chains, companies warn](5feb3913-96e0-4b07-b4fa-4137af4eacdc.md) · *ft*
 - [Overheard in the newsroom: what next for X?](9da94a84-7833-4978-8f1f-a71c273a4e20.md) · *ft*
@@ -29,12 +29,14 @@
 - [JPMorgan pursues Sports Direct over commercial property spat](a35a9db2-b4ab-40f2-ba6d-abfd72fc00cc.md) · *ft*
 - [Revolut attracts UK watchdog scrutiny over red-flag accounts](2faf1799-78d9-4316-8e1d-590d2c601ac6.md) · *markets* (technology)
 - [Extreme weather hits lovers of sweet treats in the pocket](4555bfe2-2d8f-49eb-b341-1b2f3f2e9190.md) · *markets*
+- [Afghan currency posts world-beating rally in third quarter](d16675fa-8882-46bb-a31a-216e1626f507.md) · *markets*
 - [New head of the US military aims to dodge the political fray](15052555-c4c8-4933-8441-ec6e048431bf.md) · *ft*
 - [US High School Economics class: Europe’s airlines clash with Italian premier over planned fare cap](e9a472c2-2ef8-49c7-8d6e-fc1927d4b4fb.md) · *ft*
 - [US High School Economics class: Amazon & the FTC](0c03aeab-4c77-420c-a824-53059cd1ae87.md) · *ft*
 - [US High School Economics class: Argentina risks hyperinflation after election giveaways and dollar pledge](7c210755-fb0e-4e96-9b23-fae38b1b6a16.md) · *ft*
 - [US High School Economics class: Obesity drugmaker’s expansion raises dominance worries for Denmark](0cb058a8-a592-4445-b7a1-470e81027138.md) · *ft*
 - [Nigeria’s infrastructure held back its students](6bf8f340-ee33-495d-b7af-2bcce50ff3a7.md) · *ft*
+- [The silver lining of technology](ace77f2f-5b1e-4ad7-9b61-c06cfc56b562.md) · *ft*
 - [Covid-19 changed our school system for the better](12af7b26-6870-4868-b1ae-43a92eafd985.md) · *ft*
 - [Axel Springer expresses interest in buying UK’s Telegraph group](02b33de0-06d1-4d03-8506-36faf870119b.md) · *ft*
 - [Serbia will not send military forces into Kosovo, Vučić insists](92e0416b-046a-47dd-a785-07091e63277a.md) · *ft*

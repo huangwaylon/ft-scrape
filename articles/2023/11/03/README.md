@@ -1,6 +1,50 @@
 # 2023-11-03
 
-2 articles · [November 2023](../README.md)
+46 articles · [November 2023](../README.md)
 
+- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](18af61dc-ead5-497c-9ab0-c6756e9f58d8.md) · *ft*
+- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](1af06743-e1eb-4dc0-94fc-06747eb9d3bd.md) · *ft*
+- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](2aef727a-22dd-4436-afa1-28308404845f.md) · *ft*
+- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](32b62ce6-d7a8-4c2f-bcc3-42813207ad47.md) · *ft*
+- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](4ff75519-a9a2-43bc-807b-1eacf3d6d122.md) · *ft*
+- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](795e2599-568e-4dfc-8640-480698bb4cbe.md) · *ft*
+- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](821bedda-c06c-4937-9721-263e105daf7f.md) · *ft*
+- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](896855b1-99b4-461e-9b66-1e72b5c721d7.md) · *ft*
+- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](a12bea04-3f9b-4438-a5f7-a3e4162c4da7.md) · *ft*
+- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](a95c6513-1199-4a13-abf8-0a2d6ee862c6.md) · *ft*
+- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](e3b28323-3597-461f-bb93-799ddf1ae90a.md) · *ft*
+- [News updates from November 3: US jobs growth slows more than forecast, Maersk to cut 10,000 jobs](e51413f4-4a29-4038-90fa-5055476b4a86.md) · *ft*
+- [Time to climb the big tech beanstalk](324e313c-f6b6-46a2-9c93-3164bb22b98c.md) · *ft*
+- [Sam Bankman-Fried found guilty](115a3f13-963c-4dac-85e8-1a37a5cbab1e.md) · *ft*
+- [FT readers — what is your favourite book of 2023?](491c7673-fdd8-474f-b550-acbfc8cd71e5.md) · *ft*
+- [Kibogo by Scholastique Mukasonga — tales with a twist](8089b581-83bd-4d60-b149-a191b09042f0.md) · *ft*
+- [Republicans’ climate stance sets up new 2024 election front line](4b82039f-9e98-4446-bcb6-0933e28d75b9.md) · *ft*
+- [Why I want me some transition risk](2832f1b8-6b01-4a0d-8953-cb6dec8cc94e.md) · *markets* (equities)
+- [Canadian conservatives have found a way to win back young voters](1cfe0682-be4c-4f4d-b389-e1df1187271d.md) · *ft*
+- [Challenger banks look to exploit higher savings rates](5a32d71c-18b0-4ee1-b3b4-6d5704efd6fe.md) · *markets*
+- [Goldman’s next big growth bet](27724dec-6b1c-4f48-9316-7b987fe05507.md) · *ft*
+- [Stockpicking ETFs attract inflows from European investors](03541606-5c29-453d-b5e8-30f45a686d8a.md) · *markets* (equities)
+- [The scandalous, scarcely believable journey of the little Kandinsky](54270b2e-574a-400d-8abb-f87fb1a8e026.md) · *ft*
+- [Northern Spain’s cooler beaches lure tourists away from scorched south](ed739236-7430-4dc1-95f5-4a23534d8841.md) · *ft*
+- [FTAV’s further reading](e6146429-e30f-4888-807c-1bb57716e55f.md) · *alphaville*
+- [Antony Blinken calls for ‘humanitarian pauses’ in Gaza](b8afca71-d1b3-4ff9-8cef-c6178429ceab.md) · *martin-wolf*
+- [Maersk cuts 10,000 jobs as shipping boom ends](a73e1033-ee56-461e-89dc-80b82d30d0a1.md) · *ft*
+- [The brilliance of Brazilian modernism](2d4891db-e8e2-4bdd-9a8f-39323347d983.md) · *ft*
+- [Sunak’s AI summit succeeded, but not in the way the UK hoped](7b8e27a5-3eec-4e52-a79e-89ba9802e288.md) · *technology*
+- [How to host a jamón party](0f5389b3-2360-426c-931e-fc205ad7a49f.md) · *ft*
 - [Wall Street records best week in a year after US jobs growth slows](52e76c22-3e0a-420b-8fdb-b5594d74cba8.md) · *equities*
+- [Humanity is out of control, and AI is worried](ce7dcbac-d801-4053-93f5-4c82267d7130.md) · *technology*
+- [Lawmen: Bass Reeves TV review — stand-offs, shoot-outs and a God-fearing officer of the Wild West](a7017d8a-5600-40b6-b6ef-f0abb298d840.md) · *ft*
+- [FT Weekend Quiz: Monopoly, the King of Scots, antivirus software](40e5feda-41c2-485a-bd0d-96be68f6a78c.md) · *ft*
+- [Sam Bankman-Fried’s judgment day](572ecb8c-72fb-40b1-b821-80868ce0434f.md) · *markets*
+- [Divorce in the cost of living crisis: give us your views](d9415ebf-32f9-442d-a418-1bf06625557f.md) · *ft*
+- [Vodafone hopes sale of Spanish unit will ring in turnaround changes](57b53ba7-2329-4f41-8fb2-13d6542578a2.md) · *ft*
+- [Raiffeisen generated almost half its profits this year from Russia](0df0617c-bb98-4185-b57c-422c8d34d52f.md) · *ft*
+- [Russian air strikes hit targets across Ukraine](b5e575fd-7bc2-4359-84d6-f2ed0196ffa9.md) · *ft*
+- [Pakistan steps up Afghan expulsions despite international criticism](2f59c440-e5b9-468f-8fa1-dc8272fff3b4.md) · *ft*
+- [‘The pieces fell into place’: how Saudi Arabia won football’s World Cup](7f86882f-6cc6-4259-9520-6fa07e9669be.md) · *ft*
+- [Sri Lanka has its stay — and it comes with a twist](7cf3e17e-cd84-4f98-b745-671ab6ef04bb.md) · *alphaville* (markets)
+- [Bill Gates: There are amazing climate technologies — getting them out is the challenge](77e4dd04-9190-4987-8621-4e724dc579ff.md) · *ft*
+- [UK public services face deepening squeeze amid stubborn inflation](1fbc75ab-3461-4481-b037-5d369d1773b4.md) · *ft*
 - [Equity market rally risks being another head fake](05439c76-9d19-4b65-ac70-cc3ee9568e72.md) · *equities*
+- [Chandler Bing and the fiction of forever friends](e5d7daed-ffe5-4cd5-9b24-cefbfd13e293.md) · *ft*

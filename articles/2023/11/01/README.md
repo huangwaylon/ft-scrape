@@ -1,7 +1,51 @@
 # 2023-11-01
 
-3 articles · [November 2023](../README.md)
+47 articles · [November 2023](../README.md)
 
+- [Letter: Mov­ing account of life in Gaza under Israeli attack](7ae9e80e-e1c7-45ab-8151-c5c30569814e.md) · *ft*
+- [OpenAI/Microsoft: buying startup would be intelligent move for giant](ac8710fb-648d-4c3f-bf4f-81f9c9da16fa.md) · *lex* (technology)
+- [Letter: Gov­ern­ment needs timely and reli­able labour data](8f6958aa-12ce-494a-a274-6253a3891bf4.md) · *ft*
+- [Is the UK workforce really off sick?](8010af72-5278-435c-94dc-212388986d3e.md) · *ft*
+- [Endeavor’s Ari Emanuel eyes public market exit as Hollywood tempers fray](e318f76c-8775-4060-a98c-e028ce4a0064.md) · *ft*
+- [Is rule by WhatsApp sending wrong message on transparency?](5b91aaf2-0909-4255-bd5a-777a90632324.md) · *technology*
+- [Egypt-Hamas talks stalled on Gaza evacuation of foreign nationals](904cc170-c8a3-4f32-94d9-658b8f1b849e.md) · *ft*
+- [Private equity: higher rates start to pummel dealmakers](8b4a5df6-7f6d-480f-8d20-55793854c37e.md) · *markets*
+- [The dangers of succeeding a star CEO](789f72e6-aa91-445e-b72e-838a6997ae3a.md) · *ft*
+- [Letter: In the rush to adopt AI, employ­ers must take staff with them](cfccdd68-d8c8-4466-89c4-b3b795b11b8a.md) · *ft*
+- [The private equity reckoning has begun](4aa844b1-1334-4ad2-a6e3-e6407f8544f5.md) · *markets*
 - [FTAV’s further reading](8d64bf2d-ea25-4559-8b8e-491680ad7501.md) · *alphaville*
 - [Japan is changing, slowly](9f77194e-2b9c-482d-843d-72176ee852a7.md) · *unhedged*
+- [A Day in the Life of Abed Salama — a story of Palestinian pain](7007612c-913b-40ce-a627-7df614948787.md) · *ft*
+- [Toyota profits double on strong sales and weakening yen](a61bf5e7-1756-4f3a-9ca6-3b0cc480269b.md) · *ft*
+- [Atom takes valuation hit as it raises £100mn in new equity](7ae26122-9622-406f-a7b5-dcbca36c4352.md) · *markets*
+- [Why I won’t dress my age](2da3ca06-d28d-450d-8699-a9c2abe8a2a0.md) · *ft*
+- [The Bevza sheaf that spiked the Ukrainian resistance](d1a6c8b0-e533-4cce-8547-d016efb8c2f4.md) · *ft*
+- [Pumpkin in agrodolce — a Ravinder Bhogal recipe for your Halloween leftovers](2e2a8ec6-922d-40b1-93e8-c93b87154096.md) · *ft*
+- [Microsoft pioneers use of generative AI in software — at a price](81db7c36-f9ae-496b-9dd4-971aefe6f9a9.md) · *technology*
+- [The Lex Newsletter: UK’s battered wind energy sector will renew itself](833fd1f5-6b2f-4987-890a-19b4bc66b309.md) · *markets* (lex)
+- [The new hotel opening up Iceland’s wild interior — in winter](e3043638-a671-431e-a682-19f806e9edd7.md) · *ft*
+- [US demands climate data as insurers make cover unaffordable](6682aaed-ea7a-489a-9acc-8eca73b64451.md) · *ft*
+- [The perils of an unquestioning ‘album culture’ in politics](c60a31f1-aad0-4d89-bdd5-81bcfcc0be8a.md) · *ft*
+- [US, China and 26 other nations agree to co-operate over AI development](0869d0ec-a6fd-4fec-844a-61f837ed21a9.md) · *technology*
+- [Why women are at the sharp end of the rental crisis](9ba4dfb8-4f93-4ef4-a1bd-b24744b58bdd.md) · *ft*
+- [Kenneth Branagh’s King Lear has intelligence but lacks emotional depth](bc538c76-905f-488e-b3a9-49d266abb068.md) · *ft*
 - [Hunterbrook: headline earnings will come with conflicts of interest](3c861c6c-87be-459d-b62f-b44bf2d750ac.md) · *lex*
+- [Rising UK minimum wage helps reduce income inequality](b835525a-ce2a-4c3e-9ccd-2f4a42544e3a.md) · *ft*
+- [Apollo reworks pay for executives among ‘next generation’ of leaders](3d7b573c-85d6-4c4f-a5f2-0a0de9dafe81.md) · *markets*
+- [Estée Lauder shares plunge as slow China recovery prompts outlook cut](8edd88ad-f57e-4260-bf21-fc8a1984eec5.md) · *ft*
+- [Labour dissent on Israel-Gaza grows as latest shadow minister calls for ceasefire](6f6bf22c-154c-49e0-b9c0-1366b85d9f9d.md) · *ft*
+- [FirstFT: Israel army at ‘gates of Gaza city’](4d3d9e6d-c3bb-43c9-af2a-d1d1bb0ee745.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](3bd72eab-0b21-4b5d-ad06-96f751608631.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](465c7883-8c5f-4245-b821-c31a9e0fbc86.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](4ad5794f-bdc3-4b6a-857e-2823fe63c346.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](4b709cb7-b166-4c46-a390-c9aa0c9f6df9.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](580b1ef4-3df6-4a84-a555-fa4f8981e86b.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](6b49b991-d62f-4856-a4fc-419fe011e9fb.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](6f545917-2547-4104-a788-9968f8031ea2.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](7bb7aae6-97d3-43eb-8846-78deb916b4ae.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](8347936c-f139-4f92-941f-72638dc026f1.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](9a0c150b-87c7-46bd-b54e-92654902167d.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](9f76a668-c7d5-4526-8e4f-d69255a9b30d.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](a0e71705-6bbe-4f20-865f-83d9a354c6c4.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](abf011dc-8410-429c-ad5f-1fd60ceb3f7b.md) · *ft*
+- [News updates from November 2: Sam Bankman-Fried convicted, BoE leaves rates unchanged](d2a151e9-dc36-442b-bcaa-556de580a6dd.md) · *ft*

@@ -1,21 +1,25 @@
 # 2023-09-28
 
-147 articles · [September 2023](../README.md)
+157 articles · [September 2023](../README.md)
 
 - [New gas and oilfield gets approval](748e5423-4168-4d8c-992f-de52f35aff2f.md) · *ft*
 - [China’s top developers lost close to $3bn due to weakened renminbi](3eb70da7-2362-428b-b5d2-923f0fab4529.md) · *markets*
 - [Absent Donald Trump draws fire from Republican rivals](b7bdde15-e47c-402a-865e-149e5b7000e5.md) · *ft*
+- [India hits fantasy sports sector with back taxes in escalating battle](250175d7-43f9-4e1b-8ab0-930db6feb622.md) · *technology*
 - [IBM’s former IT services group plans to separate its China business](b7ee6f8c-356f-44f9-8710-ec6ac7eabaa5.md) · *technology*
 - [Bidenomics and global trade](acee8321-5cc9-4551-943a-3aa0d992022f.md) · *ft*
+- [VPN maker Nord Security nets $100mn in funding led by Warburg Pincus](04f7a4fb-a985-4305-a161-c26cd0b1a99d.md) · *markets* (technology)
 - [Christie’s to offer $65mn Monet never seen in public before](248356f2-559e-4880-8887-f01cb31989d5.md) · *ft*
 - [Steel traders raise alarm over imports by Tata Steel UK](84ca2f14-aeba-45aa-98b8-0353c013f9be.md) · *markets*
 - [Risks but potential rewards remain in private company investing](d51f3484-e33d-43ec-a6e0-ff0f98491403.md) · *markets* (equities)
 - [Adani switches UK auditor to firm with four partners](34be1253-dbab-4073-8d50-250c4c923ac7.md) · *ft*
 - [Will Heathrow’s third runway finally go ahead?](a8ca67d4-23e2-4a43-846b-12ea46c7c382.md) · *ft*
 - [England’s drinking water watchdog seeks powers to directly impose fines](f0e805e3-a316-478d-b43c-31c8cf68375c.md) · *ft*
+- [Video: Protecting critical infrastructure](10185157-aac7-4659-a301-fb4368aba404.md) · *technology*
 - [Jersey Shore mobilises against offshore wind power](6c554282-45a4-4e49-a9c5-477a880b1bfd.md) · *ft*
 - [The photographers exploring “the chemistry between humans and nature”](d1fd0202-bdac-4440-81c6-1d21717ecccc.md) · *ft*
 - [My First Million: Thom Elliot, co-founder, Pizza Pilgrims](0029a72f-cf02-4b23-b092-6e970ed3023c.md) · *ft*
+- [Robeco joins ranks of active managers entering ETF space](1dd3cff9-946a-47b1-9620-1b09bc687dd0.md) · *markets*
 - [Is an M&A revival wishful thinking?](da5fff02-ebcc-442d-8176-ca09b42b5a46.md) · *markets*
 - [Obesity drugmaker’s expansion raises dominance worries for Denmark](c4e8a5e2-6be4-47dd-a995-ffe4eb0b05b7.md) · *ft*
 - [New York immigration crisis exposes tensions among Democrats](d5633f70-dfed-4e08-b971-705516da6b79.md) · *ft*
@@ -29,6 +33,7 @@
 - [Video: Navigating a new era of cyber warfare](ead3796d-5d5d-4390-9e63-8f1597313935.md) · *technology*
 - [Sarah Lucas, Tate Britain review — smut and sensitivity side by side](8a4856de-f357-4eca-a763-4652eebd6c25.md) · *ft*
 - [Video: AI & cyber — threat or strategic opportunity?](0ccfe59a-983f-48fa-885f-0035491af8bf.md) · *technology*
+- [France looks at windfall levy to ‘take back control’ of energy prices](37f01a3f-39d7-4a9f-9120-cc1e2cd79c1f.md) · *ft*
 - [Bidenomics and global trade](cd6257be-0b8c-4499-84d8-73a987f9c3b4.md) · *ft*
 - [What does China ‘de-risking’ actually mean?](aee1c125-8114-4ec2-9295-b565f8552ed9.md) · *ft*
 - [South-east Asian conglomerates’ returns fall at end of ‘golden age’](c74a8331-60af-4d61-86c3-e0c3cb2ea00d.md) · *ft*
@@ -38,11 +43,13 @@
 - [OpenAI and Jony Ive in talks to raise $1bn from SoftBank for AI device venture](4c64ffc1-f57b-4e22-a4a5-f9f90a7419b7.md) · *technology*
 - [Taiwan unveils first locally built submarine in pushback against China](90e61099-4c36-428f-b1c6-3d302ae95638.md) · *technology*
 - [China’s EV makers look west as Huawei puts in overtime](1727b85a-b4d8-4669-9e36-8cc45e09a5c1.md) · *technology*
+- [Arçelik and Whirlpool white goods deal faces in-depth probe by UK regulator](48962d95-4a60-4b4e-b72f-57394dc32f34.md) · *ft*
 - [Sunak’s attempted reset is all pain, no gain](799df8f1-d1e4-44b4-939b-1a292c340d6d.md) · *ft*
 - [Rising headwinds threaten US economy’s resilience](dec92561-c4b9-4432-8e59-b4c793484121.md) · *ft*
 - [US stocks rally as oil price retreats from recent high](ef361aa4-cb62-4512-85ae-9eceff9fe894.md) · *markets* (equities)
 - [FTAV’s further reading](edbb1451-9f7e-404d-89cd-192ce346ea50.md) · *alphaville*
 - [Master chess style in 23 moves](858c4d14-93a5-4d37-bb94-fa4632a57bea.md) · *ft*
+- [Democracies need to work quicker and smarter. Here’s what that might look like](115dd027-cbae-4153-9acb-815ac7d47855.md) · *ft*
 - [Europe should worry but not panic over China](4fa8b125-6095-480a-954d-c68ae5868603.md) · *ft*
 - [64 Goodge Street: ‘A gorgeous room’ – restaurant review](2d7fd5c7-01ad-42bb-9191-31ae7790f789.md) · *ft*
 - [Nagorno-Karabakh republic will ‘cease to exist’ from January, says its leader](ed4f7b35-af91-4ac7-b0b3-55604a2edb7a.md) · *ft*
@@ -78,6 +85,8 @@
 - [Why the Lib Dem’s Ed Davey doesn’t use the B-word](02aecb74-df48-4b3a-a966-542f8f70866b.md) · *ft*
 - [Return of the Caesars: the making of emperors and dictators](b869362f-952a-42cf-9d2b-f97300d235b7.md) · *martin-wolf*
 - [The Old Oak film review — Ken Loach’s urgent picture of economic distress and xenophobia](cdd4bdad-45ba-428e-ae2f-40a69a70d703.md) · *ft*
+- [FirstFT quiz: the week in news](59761363-b1da-4f4f-bb99-ea5b5cbdcf41.md) · *ft*
+- [Big insurers cover dirty coal mining projects despite climate pledges](02cf3126-9d85-4951-9ca3-84757128c6ed.md) · *ft*
 - [Moody’s warns of ‘systemic risk’ from leveraged lending market](8371909f-1d3e-43ed-8b45-81f9b3e55473.md) · *markets*
 - [AMS Osram: rights issue offers to light the end of the tunnel](c2783394-9bf1-4f70-b667-5546c80242af.md) · *lex*
 - [Ofcom defends itself as complaints about GB News show grow](f04b2343-4057-475e-9241-2751c4733896.md) · *ft*
@@ -96,6 +105,7 @@
 - [ESPN nears broadcast deal with Tiger Woods’ golf league](8e259d66-1265-460f-b5f6-b48a074ab9b1.md) · *technology*
 - [How high, and for how long?](d7efffbf-3a51-49db-809c-58866ef41c4b.md) · *markets* (equities, technology)
 - [US accuses China of launching global information war](6512ea12-185c-43e6-9d9f-ed1af793e58f.md) · *ft*
+- [Linda Yaccarino set to present new plan to long-suffering X bankers](474b30e9-a726-4571-8475-9adabbbc8169.md) · *technology*
 - [How high, and for how long?](ff82c91b-67e6-430e-88cd-01c2b5d573d5.md) · *ft*
 - [Tesla’s black workers faced widespread racism, US agency alleges](e2804670-6436-48fb-8fd0-c9da5599e90b.md) · *ft*
 - [FirstFT: Global financial watchdog to probe hedge fund borrowing](10dc7690-4a2c-4233-a90d-f1224d56e9f7.md) · *martin-wolf*

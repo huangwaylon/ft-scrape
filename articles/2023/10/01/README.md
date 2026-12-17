@@ -1,10 +1,11 @@
 # 2023-10-01
 
-74 articles · [October 2023](../README.md)
+91 articles · [October 2023](../README.md)
 
 - [Artificial sweeteners: the health controversy that will not go away](7d40bdcc-34b5-44c3-bf46-612ab47979e3.md) · *ft*
 - [Women’s golf tour explores capital-raising in bid to boost sport’s profile](a51a9016-325a-4380-ab08-ea6515758407.md) · *ft*
 - [Germans shrug off economic gloom at booming Oktoberfest](c251bdfe-9ba3-4204-b933-b7bd6b514549.md) · *ft*
+- [New Brexit border checks to cost business £330mn a year](015e1f25-0725-49f1-9a7d-bf9ec0dc4678.md) · *ft*
 - [Germany is failing to protect power groups from cyber attacks, warns Eon boss](86c67471-52ae-40ff-b99b-b0c13b52c524.md) · *technology*
 - [UK exporters face hefty EU carbon tax bill after Sunak weakens climate policies](53e91aab-3290-4eb8-944d-19b9ee915baa.md) · *ft*
 - [Georgia’s reluctance to move against Russian agent tests its allegiance to west](8d7656ec-bf28-48a4-9508-6739b5bf1bb5.md) · *ft*
@@ -18,14 +19,17 @@
 - [The ghastly modern office needs a reboot](3b91c7db-7cd8-42d9-8ec2-a916e05354e5.md) · *ft*
 - [Recycling: plastics are a bottle neck in the war on waste](d09f7369-e1d8-45e8-8e2a-8d9e166fc987.md) · *lex*
 - [Turkey detains 20 people linked to Kurdish militants over Ankara bombing](7304daf0-047c-482d-8916-18cba5541802.md) · *ft*
+- [A remembrance of Diet Cokes past](1e7b30e8-9c35-4613-b425-ba64789f88b4.md) · *ft*
 - [Rishi Sunak will not commit to tax cuts as fractious Tory conference starts](a9e94896-c504-4f73-bf4e-e539d95ba870.md) · *ft*
 - [Russia and North Korea are baring their teeth](8b14a460-4224-4922-a52f-7400edc2739a.md) · *ft*
+- [Germany must invest to neutralise the far-right threat](ff6f9bbe-d50f-413d-8287-51f3fe070142.md) · *ft*
 - [UBS settles with Mozambique in Credit Suisse ‘tuna bond’ case](69290c72-08bf-43e8-be44-e14041acb603.md) · *ft*
 - [VCs tell start-ups to delay IPO plans after Arm and Instacart underwhelm](2b8f723d-52b0-4ea5-9703-7c65e3c6bd35.md) · *markets* (technology)
 - [Is the US jobs market slowing?](44365acc-6199-4d2d-aedb-cc6f41aad834.md) · *ft*
 - [Some Republican donors worry legal troubles will win nomination for Donald Trump](03f885a1-412c-41af-afa8-8eafa7a2e86f.md) · *ft*
 - [Saudi Arabia predicts budget deficit as it funnels money into gigaprojects](0d29cb87-2685-49fa-a38a-979aea2c59d8.md) · *ft*
 - [UK retailers demand protection from shoplifting surge](7b04083d-1e67-44c6-ba81-7b60cdfb7d81.md) · *ft*
+- [Global lessons from inflation’s rise above the UK target](224ab833-5f23-4169-82ec-99f29e22a3d0.md) · *martin-wolf*
 - [Corporate fraud cases, election speeches and jobs data](0a89363c-d6ce-46bf-b011-a3275396cba7.md) · *ft*
 - [Poland opposition takes to streets as hard-fought election looms](a823f9e2-ee20-4c1f-8e7e-40076ab09131.md) · *ft*
 - [Joe Biden seeks to reassure Ukraine as war aid becomes US political battleground](9f6a2eff-fe6c-49c5-bf40-eba30b36c64c.md) · *ft*
@@ -34,12 +38,19 @@
 - [Geography class: UK regulators approve plans for new Rosebank North Sea oilfield](bb60cc47-376a-46da-9bb2-333ac98fcf66.md) · *ft*
 - [Economics class: Rishi Sunak considers move to ban smoking for next generation](7577f7a2-aaba-4645-988d-64e672b0f9d8.md) · *ft*
 - [Politics class: English devolution ‘comes of age’ as Manchester takes on the buses](fb8f8ac7-df3f-4835-9ab9-38cbe4d5ebe1.md) · *ft*
+- [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](05082cf5-1e97-451c-b3dc-968986aac748.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](08b00336-2db1-45a1-a356-a12b6b1673e0.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](0fb03e4d-ed44-4c02-8f86-b1a26017937d.md) · *ft*
+- [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](156744cb-14f4-4f1c-8de9-8b800aa47518.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](160a6185-b35a-4730-9f58-19c18fce0932.md) · *ft*
+- [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](1872fd73-ce0c-40d4-855b-f51c0c3239d2.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](1903de36-6bb2-4f26-b647-87f294f25086.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](1ae9cafd-4352-44c3-a532-98e750f3d694.md) · *ft*
+- [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](1ec6fe98-9134-480b-93a0-b41acf24acab.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](264559e7-9275-4c03-a2da-1a73c6fe628f.md) · *ft*
+- [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](28928e9a-559d-4325-9924-38d91169d5e7.md) · *ft*
+- [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](2e13b6bf-0c4b-49ab-94b4-680ae87d5819.md) · *ft*
+- [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](36d78f09-daa1-4946-8cf1-57f83ec07b11.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](373591f5-923c-4524-a90a-a5d7dd71027d.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](4404c471-1cd4-4f3b-ac55-f112c5bbb54c.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](4a8868c8-b5d0-48cf-bcf2-05d9e8cca7cf.md) · *ft*
@@ -62,17 +73,23 @@
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](9f6beb1e-ef74-443b-ac3b-4a66287ff80c.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](a2708aae-18a0-46f8-984b-0de679fdeb03.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](a593991d-9189-432f-a5b1-c43378ecb21a.md) · *ft*
+- [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](baf76942-eafd-482e-ba2c-57e88c99c316.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](bda7b3a5-b8b3-4b83-b72d-b1009dc0f1bc.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](bf75f4c0-b7de-40f0-b92b-bf3e270fc99e.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](c609695b-a6ef-4ffa-9341-c9894bdf2cf8.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](c9003d5e-0227-4fdd-b2ff-31a17f151a0b.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](de7a4e8a-e09d-4fc8-8bde-ad3bdbd75f9a.md) · *ft*
+- [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](e2196809-8ecd-4508-9f1e-0567b879c30b.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](eba623ae-7b7f-4b9e-b9e9-79a6cd4a435f.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](ed3b949d-5216-49f4-a368-8c4d52f9c68b.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](ed3d99aa-045c-472e-b7dd-9ff014286a2e.md) · *ft*
 - [News updates from October 2: Treasury yields hit 16-year high, Tesla reports weak Q3 deliveries](f90939ef-dda9-4d81-9114-1f368ed68f54.md) · *ft*
+- [FT Crossword: Number 17,537](2843ebc9-4bcb-4a86-82d1-afc1bab0fee4.md) · *ft*
+- [Overseas real estate buyers identify Japan as an opportunity](2a7b1b4e-f714-49c8-a537-18ac5f765aa7.md) · *ft*
 - [Yen tumbles and shares soar as Japan inflation begins to bite](20babfca-7bf7-44b1-9b6e-2fd69dcfe85f.md) · *markets*
 - [Sun rises on resurgent Japanese art market](868832ce-dd06-4f87-8d02-d9f431273351.md) · *ft*
+- [It’s time for Japanese equities to leave the doldrums](02473f16-cdb9-423c-8762-0b512ca8191b.md) · *markets* (equities)
 - [Japan government sweeteners aim to attract investors](8dfb9f1a-2509-48c9-9c83-fe09488579ea.md) · *markets*
 - [Bills set to soar as UK water companies seek record £96bn spending](f92df631-4bae-4995-81cc-66028c62edfb.md) · *ft*
+- [Japan’s prime minister Kishida says: ‘reassess our economy’](40225f2c-e10f-47b3-a3ce-cdf9b15d66b3.md) · *markets* (equities)
 - [Investors read the runes on course of Japan’s monetary policy](7e1100b6-b4a5-468d-a75c-3f153bad0bc1.md) · *markets*

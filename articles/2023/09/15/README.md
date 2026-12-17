@@ -1,6 +1,6 @@
 # 2023-09-15
 
-132 articles · [September 2023](../README.md)
+136 articles · [September 2023](../README.md)
 
 - [Taiwan opposition candidate to push US for clarity on defence commitments](4df769a4-f5b3-4fd6-bc5d-9001132c2def.md) · *ft*
 - [CAA’s top team eyes over $200mn payout in Pinault deal](a28fcb5e-5c25-466a-ba39-d4b36c98a22f.md) · *markets*
@@ -18,6 +18,7 @@
 - [Why brown watches are all the beige](033f15c1-abae-49b5-92f5-f3569e44cc95.md) · *ft*
 - [Riding the Chinese dragon gets a lot harder for investors](7e316b44-75f4-4a1d-ae5c-ef33d5272720.md) · *markets* (equities)
 - [EU tries to buy time in electric car race with China](6ff35ad6-b83c-4613-97a5-027dca7b8ae0.md) · *ft*
+- [Rodgers and Hammerstein: Oklahoma! album review — reviving the 1940s Broadway sound](408ba064-2658-4632-9cc7-a979466c9534.md) · *ft*
 - [Binance criticised for ‘cynical’ crypto donations after Morocco earthquake](62aa9940-89ae-4f7d-9e62-380a11de8a68.md) · *markets*
 - [Is the state pension really ‘a Ponzi scheme’?](cb7d3b26-ba7d-4968-ad47-c3c553827887.md) · *ft*
 - [St James’s Place/wealth management fees: new rules bring needed self- reflection](f27a6337-c204-478d-a8e7-9148997b519c.md) · *markets*
@@ -51,6 +52,7 @@
 - [Cayman Islands to open Singapore office to lure Asia’s wealthy](a8569842-e1d1-46d6-915e-5f0705634a4f.md) · *markets*
 - [Starmer prioritises control over unrealistic aim of ‘stopping the boats’](015b1861-c3d9-426f-9f01-338ff8f48839.md) · *ft*
 - [Men’s style goes back to school this autumn](349a53d7-e721-4ed4-9ae7-837383e34cd2.md) · *ft*
+- [The cult cool of Japanese lifestyle magazines](29518af6-0d3d-4f3a-970b-7fe968029daa.md) · *ft*
 - [Why menswear needs Martine Rose](db11c231-6ff9-484e-8c5d-747a525b5363.md) · *ft*
 - [Miami firm 777 Partners agrees to buy Everton Football Club](a79678b5-dfac-4fe9-9fd0-3a408ca6b2fc.md) · *ft*
 - [EU warns of ‘possible’ Chinese retaliation over electric car probe](877f2ff6-73f3-493d-9bb1-61ac54afd030.md) · *ft*
@@ -121,7 +123,9 @@
 - [Russia routes thin-hulled oil tankers through Arctic for first time](34551893-e9ef-49cc-b256-f8ac21d4bd39.md) · *markets*
 - [Letter: Lawyers would do better sticking to their day job](5659dd7f-7f8e-4b53-b0fb-9d10561ea0a4.md) · *ft*
 - [Letter: Forget blue light filters and sleep-tracking apps](790641b0-1561-4d21-b988-f15f5347a6a6.md) · *ft*
+- [Letter: His and hers](12b1c880-f344-407c-beed-9adc0b8fc001.md) · *ft*
 - [Letter: US college admission is obsessed with diversity](aaf80db5-e0e7-4115-bdf8-710c6ae7f938.md) · *gillian-tett*
+- [Letter: What the Starlink boss is doing is ‘unconscionable’](3c0ac971-b196-4470-a5f7-b110c1537054.md) · *ft*
 - [Letter: Music communicates where language can’t](246cfcbf-a691-4d14-87ed-4d60c5e729b2.md) · *ft*
 - [Letter: Plea for some ethical coverage of the rich at play](b27044b6-41dd-4724-b4a8-b90d45531f7f.md) · *ft*
 - [Letter: Brunelleschi’s God or the one created by Facebook](8cf14228-656d-41ae-80d3-009e3132157d.md) · *ft*

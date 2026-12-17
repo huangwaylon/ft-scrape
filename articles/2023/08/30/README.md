@@ -1,6 +1,6 @@
 # 2023-08-30
 
-150 articles · [August 2023](../README.md)
+151 articles · [August 2023](../README.md)
 
 - [Letter: Luxembourg leprechauns and the US tooth fairy](2a949236-d229-4264-b8a1-2d3f4b1d50fd.md) · *ft*
 - [Letter: Does Nietzsche also help explain concept of woke?](bc0c834a-04d9-4be5-83d7-29970a0935f7.md) · *ft*
@@ -38,6 +38,7 @@
 - [Amazon threatened with legal action over sales of ‘unapproved’ drugs](bdef6019-e2bd-4480-8021-acade5b43748.md) · *technology*
 - [US allies need to wake up to the Trump question](b6517cd6-5e9c-4e5b-a07b-f4a76a83ae18.md) · *ft*
 - [EU imports record volumes of liquefied natural gas from Russia](1e70ff72-52d8-46b6-a8f4-fcc86fb88a6d.md) · *markets*
+- [Ukraine seeks French help in wooing global south](0d719deb-70da-460f-bf88-e29d8ae81345.md) · *ft*
 - [The Russian Banker, Part 1: The Raid](88a0364b-9740-4265-8d16-4b782e16f8ee.md) · *ft*
 - [Inside Goldman Sachs’ private equity partnership with China](0d9afc5a-d1c6-4300-bbfb-8c5053cd6796.md) · *markets*
 - [Saudi Arabia makes first move in mixed martial arts by taking stake in league](015461d5-87aa-488b-a2a8-f00026fbc8c0.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-08-31
 
-153 articles · [August 2023](../README.md)
+155 articles · [August 2023](../README.md)
 
 - [Chaos in the air as UK air traffic control breaks down](04a86eab-e105-404f-bfb6-2f24cb86b8dd.md) · *ft*
 - [Will a rare strike threaten the ‘buy Japan’ moment?](abd4bdfd-79ce-495f-b7f1-04c67b61f433.md) · *ft*
@@ -109,9 +109,11 @@
 - [China property downturn spreads to trophy office buildings](a5978660-f0a0-452f-a745-74515622b44e.md) · *ft*
 - [UK households to be paid to cut electricity use for second winter](0e4b9b5c-da2d-4e46-a41f-33441b3118a6.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](0872aeb3-8f68-4c22-bff2-99ea8b5318b4.md) · *ft*
+- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](0973d3f3-fac5-4772-8346-0a6ef8681508.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](0dade33f-2242-47d3-b7ee-b1f5a2eeef3b.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](12310a9e-e3d9-4fcc-b817-53ab642570b3.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](17cb5293-1f82-489d-91a9-1ee95f9b7fba.md) · *ft*
+- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](2154ad18-8e95-4ba2-a705-29faedc75655.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](24dc5914-faa2-4dca-9fe0-ad1d53d7be6c.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](2d41b7c8-cf77-450f-bb71-c4b947428790.md) · *ft*
 - [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](30c6508a-27b0-43aa-b6a9-79d9c81774b9.md) · *ft*

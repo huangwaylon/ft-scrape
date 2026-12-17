@@ -1,11 +1,12 @@
 # 2023-10-15
 
-76 articles · [October 2023](../README.md)
+92 articles · [October 2023](../README.md)
 
 - [Crime wave in Ecuador a top concern as voters choose new president](e65e59c5-e882-4ec1-8d8c-f4f61f790636.md) · *ft*
 - [‘Mr Security’: Hamas war tarnishes Netanyahu’s image as Israel’s defender](2f826acb-c1d2-4144-a9cc-73d008a727a3.md) · *ft*
 - [EU delays approval of Novavax’s revised Covid jab](2e10b2ab-7d0c-48a3-b49b-8de8dc302c6d.md) · *ft*
 - [The house that Blue Mountain School built](94c86ac3-f173-44b8-9dc7-f6eaaf96ac54.md) · *ft*
+- [Santander prepares $250mn expansion of investment bank](8fdce3d5-be31-4141-8b4b-8e7e18e14b7e.md) · *ft*
 - [Israel-Hamas war sends jitters through neighbours’ debt markets](d9871d2e-97d8-48ad-948d-f9ed5247a067.md) · *markets*
 - [The overlooked genius behind the Black is Beautiful campaign](0e16d148-3ed6-4995-8d70-4889411d31a6.md) · *ft*
 - [The nuclear dispute driving a wedge between France and Germany](b1dbd7b4-d8b9-45eb-bd18-4976f7c9af5e.md) · *ft*
@@ -29,6 +30,8 @@
 - [Day nine of Israel conflict as it happened: US warns Iran against escalating Israel-Hamas conflict](64084d05-3dd0-45d8-bb8a-24191c0f1362.md) · *ft*
 - [Day nine of Israel conflict as it happened: US warns Iran against escalating Israel-Hamas conflict](763c9084-1134-4777-9257-49f019538581.md) · *ft*
 - [Day nine of Israel conflict as it happened: US warns Iran against escalating Israel-Hamas conflict](8db0a86c-8ec1-48fb-bf1f-ee83269bb2d2.md) · *ft*
+- [Day nine of Israel conflict as it happened: US warns Iran against escalating Israel-Hamas conflict](936d0a00-357f-427f-b690-586064b2c0e0.md) · *ft*
+- [Day nine of Israel conflict as it happened: US warns Iran against escalating Israel-Hamas conflict](994a3d64-5e9a-458c-81e8-c5febf9ef3c6.md) · *ft*
 - [Day nine of Israel conflict as it happened: US warns Iran against escalating Israel-Hamas conflict](9a2d438a-168a-4a5c-ac4b-a50fcb1cff3b.md) · *ft*
 - [Day nine of Israel conflict as it happened: US warns Iran against escalating Israel-Hamas conflict](9d2f45aa-d38e-4ad7-97b1-4dbd016f2d13.md) · *ft*
 - [Day nine of Israel conflict as it happened: US warns Iran against escalating Israel-Hamas conflict](aee8f182-fc9f-4247-ba45-2d132edcbfa2.md) · *ft*
@@ -38,6 +41,7 @@
 - [Four fantasy island escapes](05dcbca2-8ed3-442f-9abd-5f19754d0559.md) · *ft*
 - [Did Israel bomb a civilian evacuation route in Gaza?](95c5fcf1-c756-415f-85b8-1e4bbff24736.md) · *ft*
 - [Western capitals urge restraint in private discussions with Israel](ace598c3-868d-4a05-ba09-022eb89b7b1d.md) · *ft*
+- [Is the bond sell-off over?](941c4366-bfeb-4f7d-a170-32b4957ac4bf.md) · *markets*
 - [Israel-Hamas war unleashes wave of antisemitism in Europe](ed744535-d04f-4519-ac27-2be077cac912.md) · *ft*
 - [The strange death of corporate Britain](3ae7b956-6d57-432b-9ad9-268af53556e2.md) · *markets* (equities, martin-wolf)
 - [Geopolitical volatility returns to the financial markets](9152bc6f-1b8e-4edc-a071-9b274d8bbe45.md) · *markets* (ft-view)
@@ -61,10 +65,17 @@
 - [Politics class: The ungovernable Republicans](952b9c30-a7cc-48c5-9d06-db81a04a57d9.md) · *ft*
 - [Economics class: The hard economic reality for anyone wanting to govern Britain](13a5f0ab-60a5-49bd-a6c2-f8660e889eec.md) · *ft*
 - [Republican chaos hampers US effort to send more aid to Israel and Ukraine](15ac82e9-eeab-4ec8-9988-69b279d710fe.md) · *ft*
+- [IT services group Atos appoints Jean Pierre Mustier as chair](fa114860-2951-47ea-acad-00ac077f0dd8.md) · *technology*
+- [FirstFT: Humanitarian crisis in Gaza grows](2bc2712e-b3d6-45cb-b113-b7159af69f44.md) · *martin-wolf*
 - [FT Crossword: Number 17,549](3ee26994-c7d5-435c-aeb1-75dc46e44d48.md) · *ft*
+- [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](0812b6ea-149e-4b30-ba81-e620b56e21b6.md) · *ft*
 - [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](0a66086a-1412-46f1-8810-2a27b08b9c50.md) · *ft*
+- [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](18966cc9-6447-40f8-8e5b-271e024f3286.md) · *ft*
 - [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](32c6fc3b-61f0-4dd3-8c66-7a59e3408fa9.md) · *ft*
 - [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](3e137e01-b4f9-4086-aac6-325aa3e09666.md) · *ft*
+- [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](456f875d-fd4a-4f9c-bf9c-09673799e747.md) · *ft*
+- [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](4cf91ce6-d8a5-4e33-84e0-7b7fc618b511.md) · *ft*
+- [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](4e7be137-85d0-403d-837e-fdeebaa1ed14.md) · *ft*
 - [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](5c74bf60-13b9-418b-9cb9-7b83451f6c6a.md) · *ft*
 - [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](66c126ff-6054-4922-8560-41f7d6004b4e.md) · *ft*
 - [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](6d215186-aa6c-42c4-b804-3f21fdbecd57.md) · *ft*
@@ -72,9 +83,14 @@
 - [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](af5e12a9-7363-441a-8ffa-7cb38009a6c3.md) · *ft*
 - [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](cea155a2-3b87-4043-b7a2-adfadab98d3e.md) · *ft*
 - [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](e31a901a-382c-4c4f-86c1-a072337210f1.md) · *ft*
+- [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](e3661ddf-a712-4772-9bb0-d74dbf314a72.md) · *ft*
+- [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](e46d2775-08bd-49be-ae71-6247a7c4541d.md) · *ft*
+- [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](ef9509d9-25d4-42a1-a60c-5f2b76cf447d.md) · *ft*
+- [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](f3f41fbb-bc99-4d80-8ede-19340d04b5f1.md) · *ft*
 - [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](f694dc41-3cc8-4fb3-ac56-eaecb3e40fd0.md) · *ft*
 - [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](f73a9a60-7225-424b-a115-ee079ca62833.md) · *ft*
 - [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](f8049df3-1d84-4979-8fbd-8534dab5c9fe.md) · *ft*
+- [News updates from October 16: Judge imposes partial gag order on Trump, Binance stops accepting UK users](fe73096b-d302-41d2-a81d-4dc035e328cf.md) · *ft*
 - [Shipping industry concern mounts over bullying and sexual harassment](16cb8261-9064-4e59-b869-c0b7c99ac8c3.md) · *ft*
 - [UK law firms concerned over costs as billable hours fall](e2b95be2-97bb-403f-a154-41b200b71ee2.md) · *ft*
 - [British prisoners face serving time abroad to ease pressure on jails](38f77e70-6cbf-4dd0-976c-4d2765038ea4.md) · *ft*

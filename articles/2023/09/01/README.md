@@ -1,6 +1,6 @@
 # 2023-09-01
 
-139 articles · [September 2023](../README.md)
+145 articles · [September 2023](../README.md)
 
 - [Irish manufacturers buck European trend with rise in activity](03cef5ac-dbf2-4d4a-8f37-e48dae091551.md) · *ft*
 - [Hurricane Idalia leaves Florida flooded](2ad38e5a-a231-481c-9e18-c46ca72d28a6.md) · *ft*
@@ -40,12 +40,14 @@
 - [Climate engineering: a quick fix or a risky distraction?](da1c7642-3d88-40f5-a4c2-682455194b21.md) · *technology*
 - [‘Cornerstone’ investors prop up US IPOs in shaky market](29138009-8c4b-45af-965e-ade4129f7b9b.md) · *markets* (equities)
 - [Cash buyers wield a new level of power in the property market](345ecf9d-c540-4fad-8ca4-a7d62095e63f.md) · *ft*
+- [‘Friday is just a dead day’: how a summer perk became a year-round staple](0ef697b0-1b65-424f-a650-dc3329ab1509.md) · *ft*
 - [Options: don’t be a hero — steer clear of zeroes](dc255612-f9f0-4708-b3df-39ec8e8b48d2.md) · *markets* (equities)
 - [Argentina should beware the dollarisation fairy](ce580dc9-7b89-4c59-a0de-917ad8dc892e.md) · *markets*
 - [Puma Blue: Holy Waters album review — bedroom pop takes a big step forward](7ec88911-4813-4131-b0d8-5a736e5025df.md) · *ft*
 - [US should use chip leadership to enforce AI standards, says Mustafa Suleyman](f828fef3-862c-4022-99d0-41efbc73db80.md) · *technology*
 - [Are you too passive about your passive investments?](b5c6e60b-7e69-497e-8355-9507b76a78ad.md) · *markets* (equities)
 - [Pygmalion: Vespro della Beata Vergine — a nimble take on the Monteverdi masterpiece](f3a78794-b8b3-42fb-8d9e-839f55985c64.md) · *ft*
+- [The ECB is in a pickle](109b4127-12dc-4cd4-83b2-8e92061c4106.md) · *ft*
 - [Royal Blood: Back to the Water Below review — rock’s supposed saviours reach their limit](76f7c6e3-22af-4455-ac9b-c85f32cfca53.md) · *ft*
 - [The Bank of England is wrong to fear wage rises](a2fa2f8e-b1fe-413d-8ae3-ad36721f63c8.md) · *ft*
 - [The ECB is in a pickle](39e4341e-cee7-4cfb-8d3a-ecafd86725a8.md) · *ft*
@@ -75,6 +77,7 @@
 - [Why the ESG agenda is sputtering in Japan](c518cca9-1789-4274-a2a0-63bf703659ac.md) · *markets* (gillian-tett)
 - [Ranjani Shettar’s nature-inspired sculpture at the Barbican, London](ee6d6411-cfdd-466a-b84a-cceb07d5078d.md) · *ft*
 - [Ultra-processed food furore leaves a woolly taste in the mouth](3fefb452-457e-4e4e-a495-8bb0942ef9ee.md) · *ft*
+- [Thai king cuts Thaksin Shinawatra’s jail sentence to one year](1588c322-b4de-48e0-9c92-a9b081ae825d.md) · *ft*
 - [Bitcoin price slides after SEC pushes back ETF approvals](8c8444b8-0020-4064-87e7-385915944cc2.md) · *markets*
 - [EU set to block Booking’s €1.63bn purchase of Etraveli](1ea2972c-6528-4880-9365-e3b6ccc0bfe3.md) · *ft*
 - [Andrey Melnichenko: ‘It’s pointless to talk about good and evil’](2938964e-7dd1-4bad-be76-b78bf1cae34a.md) · *ft*
@@ -99,11 +102,13 @@
 - [The Lex Newsletter: weighing up bosses good, bad and far-sighted](0425b271-63d3-4466-b15a-777b3bd0735d.md) · *lex*
 - [Hollywood strikes cast shadow over Venice film festival](3d04a772-fe53-4e11-8e33-6c66faadd892.md) · *ft*
 - [Aurubis: green aims blackened in recycling scandal](53740b4a-3e6c-4e10-a923-796d7c85dc77.md) · *markets*
+- [UN ‘alarmed’ by deaths during protest against its DRC peacekeeping force](16690c3a-1e36-46c2-8af0-4dbe53fd5a8b.md) · *ft*
 - [Liz Truss mini-Budget fallout like swimming with crocodiles, says BoE’s top economist](19332312-40de-4cb0-be37-cd838cde5688.md) · *ft*
 - [Novo Nordisk briefly eclipses LVMH as Europe’s most valuable company](97e89e94-38cb-4a22-9a17-c110e39958bc.md) · *ft*
 - [Xi Jinping’s absence challenges G20 status as global leadership forum](0d5b7b33-3fe3-41d8-b910-cec19a127313.md) · *ft*
 - [How to be an octogenarian icon](f1618ba6-a004-4d86-8a2b-a99dafbe465f.md) · *ft*
 - [Five of the best DIY tools](6759b784-2572-4556-bd90-71c91d4691e3.md) · *technology*
+- [Lloyds in talks with Barclay family over Very Group](0993ee08-ef6a-470d-b2c6-e8d9be894174.md) · *ft*
 - [Octopus Energy to buy Shell’s UK household supply division](d4e50fd6-4261-4987-ba72-cc55c43fbc34.md) · *markets*
 - [A new blow for Generation Rent](6db8d89b-23a4-47ef-bde1-9db283c7b856.md) · *ft-view*
 - [Luis Rubiales, Spain’s unrepentant football boss](eeb72f9d-4845-4a0c-8a2b-5e8d21d58fcf.md) · *ft*
@@ -126,6 +131,7 @@
 - [Letter: For port decanters, height equals circumference](5a004e02-1c3e-4101-b807-0a0310eee662.md) · *ft*
 - [Letter: Injudicious juxtaposition](4316461c-3a32-4826-a7dc-e1e1d99c5c89.md) · *ft*
 - [Letter: Why Britain remains stuck in the slow lane](7fcfbdc6-3eda-40b9-b389-214eede8f9b9.md) · *ft*
+- [Letter: Stalling robotaxis create a legal minefield](363fcd69-144a-46f4-8df0-c68dddb8da23.md) · *ft*
 - [Letter: When rite is wrong](66c6be6d-65c9-4742-a928-7571e75b181e.md) · *ft*
 - [Letter: Counterfactual pricks Putin’s anti-Nazi balloon](ac97ebcd-603b-4880-8fa2-13f8a9f4422a.md) · *ft*
 - [Letter: Subjective impressions of a tired and tatty England](94ff8103-2a64-4f29-b02d-8c7fa9d45352.md) · *ft*
