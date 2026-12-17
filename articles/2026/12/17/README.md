@@ -1,6 +1,6 @@
 # 2026-12-17
 
-28 articles · [December 2026](../README.md)
+29 articles · [December 2026](../README.md)
 
 - [Blair fumed after being told bombing Taliban would not be legal, papers show](afd50009-4667-4838-a794-ed05ac4176c0.md) · *world*
 - [Anthropic data centre partner pays steep borrowing cost on $5bn debt sale](6fbf3c08-04f2-4a45-9553-7e4ffdb92c02.md) · *home*
@@ -30,3 +30,4 @@
 - [Donald Trump vetoes bill to release more Epstein files](ff204306-3043-48f3-b521-2dbd0bdcd169.md) · *home*
 - [Reliance and Repsol join forces to drill Venezuelan oil](efbbbf96-8920-428d-8816-324e23da71a5.md) · *world*
 - [Europe’s monetary plumbing](d7d65b4f-bce8-44ab-89ef-91538baa852c.md) · *world*
+- [Imperial Brands rejects £28.8bn bid from rivals](37b6cf99-d475-418b-acdf-57400f3a30b0.md) · *home*

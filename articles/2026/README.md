@@ -1,10 +1,10 @@
 # 2026
 
-9864 articles · [all years](../README.md)
+9865 articles · [all years](../README.md)
 
 | Month | Articles |
 |---|---|
-| [December](12/) | 609 |
+| [December](12/) | 610 |
 | [November](11/) | 867 |
 | [October](10/) | 878 |
 | [September](09/) | 907 |

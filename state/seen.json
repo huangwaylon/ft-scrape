@@ -1883,5 +1883,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "37b6cf99-d475-418b-acdf-57400f3a30b0": {
+    "firstSeen": "2026-12-17T08:34:55.460Z",
+    "feed": "home",
+    "title": "Imperial Brands rejects £28.8bn bid from rivals",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
