@@ -1,11 +1,12 @@
 # 2023-07-10
 
-129 articles · [July 2023](../README.md)
+145 articles · [July 2023](../README.md)
 
 - [Correction: Jacque Abron](d219cb30-799e-40b6-87db-6f99a33eddfb.md) · *ft*
 - [Correction: Insulation panels](a8c7f42a-dfe3-4c31-9513-64f254499053.md) · *ft*
 - [Letter: Ivy League credentials of those ruling on education](e156e0b8-3f0e-4d3b-9ad1-0164f9d93ed2.md) · *ft*
 - [Letter: Are recent pay awards a reflection of UK priorities?](14ca87e9-c7cc-4beb-a5ae-931a45df740e.md) · *ft*
+- [Letter: Why inflation may not be more sticky than in past](46033900-5d09-466d-b595-df771bfd4aa0.md) · *ft*
 - [China’s youth left behind as jobs crisis mounts](72d697d7-113b-4219-af3c-f19fa4c72a0d.md) · *ft*
 - [Letter: Human bank managers were a breath of fresh air](a9c82b20-9b58-4245-8040-231be11c2e95.md) · *ft*
 - [Letter: Untangling ESG mess will need more than regulation](246010cd-5274-4f20-b63a-7eaaa6186251.md) · *ft*
@@ -13,9 +14,12 @@
 - [SVB Financial sues US banking regulator to recover $1.9bn](be632d91-29c2-4db3-87bf-66029cbcd855.md) · *ft*
 - [Employers wake up to the power of a staff nap](f1ce74f0-3c30-4619-98a4-5a7c5acce104.md) · *ft*
 - [How Worms turned Debbie Bestwick into a games industry female winner](41f7184f-fb49-4af4-8c9a-7bfb908cab91.md) · *technology*
+- [I’m hustling for business. Hold my Pimm’s while England bowl](1e8b55c0-6adf-4b8b-9e29-9407a13d8c71.md) · *ft*
 - [Letter: Horizon hints at meaning of ‘making Brexit work’](f58c8fe9-8174-4b92-840e-4cb799e179b1.md) · *ft*
+- [Letter: Canary Wharf should follow New York’s example](3376388e-d9cb-4e54-8ad1-649c439ded01.md) · *ft*
 - [Letter: Kazakhstan’s integrity hangs in the balance](903a1dda-8c89-401e-82e1-b0428ad02b74.md) · *ft*
 - [Kering paid €3.5bn for fragrance company Creed](79ca0a2d-4114-425c-8b35-74042838ae6f.md) · *ft*
+- [Loan losses mount for US banks](18f376b7-46e9-4479-8a5c-0936cec1e766.md) · *ft*
 - [Banks rush to lock in cheap funding with record sales of ultra-safe debt](246964d5-1209-4bf2-8406-471f217ee4aa.md) · *markets*
 - [The BIG picture: a cycling tour of Copenhagen’s most trailblazing 21st-century buildings](945bc5eb-fa17-4cd5-b642-1133df01bd3d.md) · *ft*
 - [Gary Lineker and his Goalhanger teammates on their podcast empire](5a3c53cb-cad8-4184-9724-21ba236d5f00.md) · *ft*
@@ -36,6 +40,7 @@
 - [Forget Farage: who will fight for the genuine unbanked millions?](bed60941-bd7c-4f26-a482-05d84c7650e7.md) · *markets*
 - [Loan losses mount for US banks](1a4273ea-7c32-4840-b3b9-1d34dcd3cd5e.md) · *ft*
 - [Deutsche Bank wins credit card deal for Lufthansa frequent-flyer scheme](640bfae2-fc98-441e-a651-19c4c40112d4.md) · *ft*
+- [From TSMC to Samsung, Asia’s chipmakers struggle to go green](40b02b1b-222f-40cb-b786-eacb3f01e697.md) · *technology*
 - [Why the EU parliament needed ‘Qatargate’ to reform](7bec7ac3-d29b-4659-aeb0-545f1c2960d3.md) · *ft*
 - [The dead cat launch](5e281a4b-3878-4a45-9b13-4f936b0d5793.md) · *alphaville*
 - [Philippe Jabre’s unexpected second act](4bb21601-a380-4645-bd0b-e93001ddbb5a.md) · *markets*
@@ -48,6 +53,7 @@
 - [China fund managers cut fees after pressure from regulator](c95850c6-9746-4811-9ef1-6a83738134a9.md) · *markets*
 - [Global stocks edge up as investors weigh inflation outlooks in the US and China](adbbef31-cf84-4507-a5b5-06ffbd2ec681.md) · *markets* (equities)
 - [Tax cuts, tax rises and keeping it together before and after election](fe37420b-7056-468f-93f5-1638204f1a12.md) · *martin-wolf*
+- [Chinese developer Kaisa sued over onshore bonds](2ee571c5-e428-4a41-a5eb-35cdbe311236.md) · *markets*
 - [Politics trumps trade in US and Mexico ahead of 2024 elections](0b7732bf-5937-4763-85fd-0391ee328972.md) · *ft*
 - [UK homeowners rush to remortgage because of rate rise fears](6bf16250-db79-449a-a82c-5eac6377d285.md) · *ft*
 - [Dutch PM Mark Rutte to quit politics after collapse of coalition](1f0254b9-9a1c-49a3-ac29-8b98672274bf.md) · *ft*
@@ -59,16 +65,19 @@
 - [Joe Biden says UK-US relationship is ‘rock solid’ as he meets Rishi Sunak](d186e0a8-205b-468d-91e8-a7db1cad8da7.md) · *ft*
 - [Lana Del Rey brings glamour and mystery to Hyde Park — review](da84f570-3cb9-4498-b718-3b8ae5ad41ff.md) · *ft*
 - [Irish broadcaster RTÉ suspends management team over pay scandal](038da053-9398-4d42-bfe1-3204c15f9347.md) · *ft*
+- [Turning the critical minerals melee into an orderly queue](28a0d0e3-b504-47cd-86e2-6155b5aa9720.md) · *ft*
 - [Erdoğan agrees to support Sweden’s Nato bid](cf7f5967-a524-4e0c-ab12-b2bf4ca70472.md) · *ft*
 - [Five stars for a triumphant Blur reunion at Wembley Stadium — review](91d8cf71-786a-42f7-a9e9-10bafe5d207a.md) · *ft*
 - [EasyJet cancels 1,700 flights this summer due to ‘air traffic control delays’](5735a40d-219c-4edf-9697-e1e9372d5072.md) · *ft*
 - [Mozambique ex-minister set for US extradition over $2bn ‘tuna bonds’ scandal](eb1367cf-42d7-407d-9df1-822ef3aa9f46.md) · *ft*
 - [Chess: Carlsen scores two maximums in a golden age for grandmasters](de49c71b-2f0a-451d-8314-1873fc9e4a29.md) · *ft*
 - [Vladimir Putin met Yevgeny Prigozhin a few days after failed Russian mutiny](b026a710-ed24-47f2-bf9c-a61e30724b6b.md) · *ft*
+- [The relentless rise of the IRA](1b8a147d-88cd-43a0-9dd0-565c3d52b0fb.md) · *ft*
 - [EU-US data-sharing deal comes into force amid threats of legal challenge](f54549cc-9eb7-4f98-9eb5-5149238be5e9.md) · *technology*
 - [BT/Philip Jansen: fibre vibe leaves chief in unmerited sackcloth](02f7d873-cd07-4e62-9676-3990b4042959.md) · *lex*
 - [Claims about BBC presenter ‘rubbish’, says young person’s lawyer](b11c2d67-6085-47ca-95de-e2ea46085aed.md) · *ft*
 - [Baseball tries to beat the clock to appeal to younger fans](7997994d-6ab3-4c94-b61d-91b2ccdf7ed9.md) · *ft*
+- [Thames Water: capitalist cistern cracked by implicit contradictions](30edafe1-9cbb-4fb3-9bd0-6b96955cff30.md) · *lex*
 - [Simon McBurney stages a brilliant, shattering Wozzeck at Aix Festival](1ded3570-f75d-4a10-b3b3-adb36e18fa0a.md) · *ft*
 - [Investor lessons from taking the temperature of markets](9763fe5f-5cfc-4df1-89bb-54a2a7b0ed03.md) · *markets*
 - [Top US bank watchdog outlines tougher rules for larger lenders](53852961-c004-4f68-8b6e-16ccc979d876.md) · *markets*
@@ -81,17 +90,20 @@
 - [Prospect of China deflation fuels concerns over economy](7080e576-c3ac-4fa9-a3e8-d0df6bcf4dac.md) · *martin-wolf*
 - [Cruise lines: operating leverage plus financial leverage powers ocean-goers](7069cf94-e29b-4b25-a0a8-a6c93517fb55.md) · *lex*
 - [Qatar Investment Authority takes 5% stake in Washington Wizards owner](e2eb8398-13c5-40e3-8471-f26d617f1ff4.md) · *ft*
+- [Plans to expand London City Airport blocked by local authority](273d1bea-1cd9-42d4-beb0-81a8178bb02b.md) · *ft*
 - [Jeremy Hunt’s ‘Mansion House reforms’ seek to channel pension savings into unlisted firms](71a692b1-7b37-44ce-8131-52463de02062.md) · *markets*
 - [Does private equity improve companies?](1e774a0b-146c-47df-bfce-8e867c02cf74.md) · *alphaville* (markets)
 - [Braverman makes concessions on small boats bill](d54890c7-989d-4769-a32c-1f77e9d2576e.md) · *ft*
 - [Jeremy Hunt’s plan is pragmatic but not bold](010110c9-d8f9-4e63-a64d-4c101fae52c1.md) · *ft-view*
 - [BAE Systems secures UK order to boost output of battlefield munitions](e04398d7-b4d4-4951-963c-6bd33665ff8e.md) · *ft*
+- [FirstFT: Turkey backs Sweden’s Nato bid](b213ea38-b81f-4f3e-970e-0db4d0073b67.md) · *ft*
 - [How to master the art of schmoozing](d48dbda7-aff3-4f73-9268-7e3956bd638b.md) · *ft*
 - [Covid-19 inquiry still waiting for Boris Johnson phone messages](85759e7d-89f8-4b27-9eb3-37335626283f.md) · *ft*
 - [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](016043f8-96bf-44f7-aefb-9eb8adcb1fe5.md) · *ft*
 - [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](0903e9f0-7893-4f52-b709-e9a2b2097d32.md) · *ft*
 - [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](108f0603-f37f-4a6a-bc5f-43de78beaa7a.md) · *ft*
 - [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](12a6c0e0-2c9b-482f-8388-e2da3a0b6db9.md) · *ft*
+- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](14320a6f-42d7-4319-9766-926477f4f30a.md) · *ft*
 - [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](3407c39f-555a-4867-8f6a-4e99dd366163.md) · *ft*
 - [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](37fdf4e0-1739-46ab-adc3-76ccb1a23c54.md) · *ft*
 - [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](39e4aefc-5484-47a9-a0bd-4c91f71699cf.md) · *ft*
@@ -118,11 +130,15 @@
 - [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](b2c131d8-e717-41ca-8b09-7f17a3764543.md) · *ft*
 - [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](b917b657-c521-425d-9930-6b26a1df3a79.md) · *ft*
 - [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](c136bb95-f206-471c-9d4d-aaebd4eee83f.md) · *ft*
+- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](d66d328b-f23a-41b7-9f12-416a016d299d.md) · *ft*
 - [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](dd0d1963-6b2b-417e-9442-279d692c73da.md) · *ft*
 - [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](dff88674-243a-4632-ad96-fa66eefdcb9d.md) · *ft*
 - [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](e1d23d70-02ba-4f05-95e0-e3de12a0ff60.md) · *ft*
+- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](ebb2fbd5-4334-4937-a2f1-9e67799a007d.md) · *ft*
 - [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](f05d07e0-4ad4-44af-b3f6-38bdc90a1450.md) · *ft*
+- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](f680a0ab-e926-42c6-96ef-15df6132c46e.md) · *ft*
 - [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](f7471a9d-8c68-43dd-95b9-ff16513fbecd.md) · *ft*
+- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](fcc0eed8-e702-4c6a-bd8e-e5dd05e22b17.md) · *ft*
 - [FT Crossword: Number 17,465](fb156c29-e1e1-4df5-9e85-ab8a1d98838d.md) · *ft*
 - [Letter: COP28 president must incentivise climate action](8c379414-4519-42c0-a9ad-db3cd562c681.md) · *ft*
 - [Letter: How water industry can stay private and work for the public](ecbded08-afe6-45a3-90d4-b5605d36b353.md) · *ft*

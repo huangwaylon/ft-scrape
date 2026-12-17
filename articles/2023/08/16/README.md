@@ -1,18 +1,26 @@
 # 2023-08-16
 
-59 articles · [August 2023](../README.md)
+78 articles · [August 2023](../README.md)
 
+- [Community sits at the heart of city cycling initiative in Brazil’s Fortaleza](868fc635-c83a-4e97-a5bf-dfeec5e8815c.md) · *ft*
 - [The controversy around share buybacks](dfb6e5a4-b873-4962-8f6e-544fd5efa0dd.md) · *equities*
 - [Greensill charged ‘excessive’ fee to arrange NHS project financing](9e58011b-dbe6-4ac3-8d8a-7654c45e35c8.md) · *ft*
 - [Norway oil fund chief attacks UK backlash against green measures](4e93c3fa-936e-45d8-9f23-5f5aef07223f.md) · *ft*
 - [My First Million: Aron Gelbard, co-founder of Bloom & Wild](68cb9c92-cd9b-417e-95d5-2d0dfd7d6ee4.md) · *ft*
+- [US asks Iran to stop selling drones to Russia](c237c531-a51e-4205-a934-0a13e0a50482.md) · *ft*
+- [Holiday dreams — an Amy Hwang cartoon](e99175a0-f19d-4413-8d47-ec76aa257277.md) · *ft*
 - [The Wide World — a sweeping saga of family fortunes and ill-gotten gains](7382e3ee-8a71-4f51-a2f1-b6cd8769113c.md) · *ft*
+- [US green technology investment leaves Europe in the shade](33ebbb0e-c7fb-448b-84b8-3c6cdfb05be4.md) · *ft*
+- [The scourge of climate doomism](60f6e94a-eb3b-4a3e-9ef6-273262967121.md) · *ft*
 - [How to spend it in . . . Batroun, north Lebanon](6a1b15c4-dae3-4ec6-8338-c51511dc9439.md) · *ft*
 - [Inside the $220bn American cleantech project boom](3b19c51d-462b-43fa-9e0e-3445640aabb5.md) · *technology*
+- [North Korea claims US soldier was escaping ‘racism’ in military](465d9cf8-7e36-4792-9876-d0f500aa1aed.md) · *ft*
 - [Germany: Willkommen to normality?](5a1d0db9-a005-4a73-b32d-e1d07619407b.md) · *alphaville*
 - [Why Buffett likes homebuilders](4b30a535-9458-4e97-a763-b637c26693af.md) · *unhedged*
 - [FTAV’s further reading](7398bc28-eab9-4615-8df6-3146560da050.md) · *alphaville*
+- [UK inflation slows to 6.8% in July as energy prices fall](49fe9a67-a50c-459e-8777-81accd371c57.md) · *ft*
 - [Pratt & Whitney/RTX: engine recall puts cash flow into reverse thrust](092f9baf-fddd-42b5-8895-30ee8605c22b.md) · *lex*
+- [Rishi Sunak’s solutionism approach to small boats hits a wall](4c09b9ef-d6d9-4654-8f2e-7e443c7349a4.md) · *ft*
 - [More than 4mn Sudanese displaced by ‘senseless’ war, says UN](b84f8c65-74f0-44bc-8066-e9f1191a5703.md) · *ft*
 - [Admiral says ‘cycle is turning’ after surge in cost of motor insurance](6cd344c1-81d1-4c98-a017-e62b3e5426d7.md) · *ft*
 - [Today’s investors don’t understand the impact of geopolitics](3f7dbafd-2d4c-40a5-bd77-a021848fe8f8.md) · *ft*
@@ -20,14 +28,18 @@
 - [China’s housing market is . . . not good](21a2e806-0a7e-4e98-aa21-013c027bbac1.md) · *alphaville*
 - [Retail investors complain to Chinese regulator about Zhongzhi](aa329bc5-cb2a-4a74-8763-638accbd4ccb.md) · *ft*
 - [Tesla slashes model prices in China as electric vehicle price war accelerates](32894a32-d094-43cb-af96-ee5d29bffa0d.md) · *ft*
+- [Flirting with default, Argentina is turning rightward](e907fec7-ee9f-4d63-8b12-1340c4a3798d.md) · *ft*
 - [China thwarts Intel’s $5.4bn Israeli chipmaker purchase](416091c1-0762-4530-a6d7-c89528734047.md) · *technology*
 - [VinFast/Vietnam: founder is main beneficiary of EV company listing](35c438ea-1bdf-49e6-84b5-164adbfdfb5a.md) · *markets* (lex)
+- [Bridge: Lacking both entries and confidence, declarer must enlist help of unwilling opponent](3ccda763-a8bf-482b-af7c-f04a5cd7ee89.md) · *ft*
 - [Business deserves deeper insight into the security threats the UK faces](b1f336d7-3545-47b8-834a-f49fe249c561.md) · *ft*
 - [Joseph Grigely at Massachusetts Museum — fantastical gardens of words](89390b65-0672-4da6-b01b-b2390754ab1d.md) · *ft*
 - [UK moves to combat antimicrobial resistance with overseas investment](cb4a3d5c-918b-4505-9435-d6963ad27f0a.md) · *ft*
+- [Caret — disability meets desire in volume 3 of Adam Mars-Jones’s series](25f4b14a-7280-466c-aa0b-c78871a3b3ba.md) · *ft*
 - [Is the vibecession really over?](5a99717e-1ce1-4c56-a6f0-04b39ba96956.md) · *alphaville*
 - [Five stars for the beguiling and demanding role-playing fantasy Baldur’s Gate 3 — review](81b57d25-fb3a-4ddb-8dc1-69436ff44756.md) · *ft*
 - [Can I avoid a family rift over probate?](52066fb6-d776-4257-b5af-dd88fb3f9e53.md) · *ft*
+- [Tencent sales squeezed by slowdown in domestic gaming](1d032f2d-85a4-42f1-adeb-ecca9ec91398.md) · *technology*
 - [Vladimir Putin plans meeting on Russian currency controls after rouble’s slide](52e2cfc3-1157-424d-bf08-1b9544c99803.md) · *markets*
 - [Ukraine defies Russian threat as container ship leaves Odesa](3fbb9cc8-3805-4591-9694-5c45cfd8c51b.md) · *markets*
 - [Admiral: insurer fires starting gun on price recovery](dda9313c-11d4-4578-a2e2-812c84301a31.md) · *lex*
@@ -37,12 +49,18 @@
 - [Transplanted pig kidneys provide ‘life-sustaining’ functions in human for first time](79a3d940-48c1-4d11-a115-b63fe95d2543.md) · *ft*
 - [JD Allen/Sebastián Chames Quartet at Pizza Express Jazz Club — a night of contrasting styles](8802bda9-46d5-4a7f-850d-6b9f4dd8def5.md) · *ft*
 - [Jamie Oliver to steer clear of challenging mid-market in London return](7723babe-a93b-43d1-bf8c-e1f369022c78.md) · *ft*
+- [Target sales hit by Pride backlash and consumer caution](6da2b2d3-7199-4ba5-a425-415a99126fdf.md) · *ft*
 - [Pesaro’s Rossini Opera Festival revives another forgotten work, Adelaide di Borgogna](98d25d46-e835-4154-b1ec-570b2b78627f.md) · *ft*
 - [When a neighbours’ spat becomes a human rights dispute](ccf5cc73-3692-4ef7-8cab-c3a1843317fd.md) · *ft*
 - [Pickleball is redefining retirement in the US](7b0cf441-357a-481e-8ff4-411345721c80.md) · *ft*
 - [The non-graduate job market is booming. Why go to uni?](4326639a-1d9b-468d-a422-88b91be0adf0.md) · *ft*
+- [Saudi Arabia cuts holdings of US Treasuries to 6-year low](2925952d-1e20-4748-8fa4-05b3605fc46a.md) · *markets*
+- [The US and Iran look for de-escalation](12a725cb-ee9a-469a-b20e-a0c3556e7056.md) · *ft-view*
 - [A mind-infecting virus: the dark dreams of QAnon](de905d13-23d4-4f13-a12d-c66cade6c5aa.md) · *ft*
 - [UK to host AI safety summit at start of November](1d3043db-b68d-496e-8fda-4654f8af15bc.md) · *technology*
+- [UK headline inflation eases but core pressures remain](4acfb210-93fb-4958-a328-e4501fb7dae2.md) · *ft*
+- [Target: profit gain is no salve for US spending shift](05bb7e9c-aa8b-434a-8360-411db71c0841.md) · *lex*
+- [UK arrests part of wider western moves to disrupt Russian spy networks](62670504-b37f-48e7-b493-3ead28986dd4.md) · *technology*
 - [Argentina’s Milei aims to balance budget within months, adviser says](d0219348-8990-484a-a4c8-dbd5923cb4fd.md) · *ft*
 - [FirstFT: Big Four accounting firm EY rebuffs TPG deal proposal](436d7fa4-a431-475f-8b11-599dfcbf4075.md) · *ft*
 - [Nigeria’s president appoints new cabinet](7e2a960b-7475-4f87-97af-3316cf478e89.md) · *ft*
@@ -58,6 +76,7 @@
 - [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](b05b57c8-1bf1-40ad-911f-3d010d10ef1b.md) · *ft*
 - [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](d453844d-594e-41f1-be34-196981f5cd23.md) · *ft*
 - [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](d66c31dc-179e-4fd8-bec3-4701256f3d7c.md) · *ft*
+- [Live news updates from August 17: China Evergrande files for US bankruptcy, Sunak to meet with Saudi crown prince](fdb1ada2-0475-493a-a779-b94fe5cccf19.md) · *ft*
 - [Letter: It raises the question — who are banks there to serve?](7b1a2297-25dd-46a3-9f34-6961abaff172.md) · *ft*
 - [Letter: When de Gaulle’s mastery of language let him down](e5cf0eea-0888-4379-9495-ca81de8e131a.md) · *ft*
 - [Letter: Biden wants to avoid Hillary Clinton’s mistake](dc0fb5bf-6f1b-49d9-bccc-0f3e91ba48a2.md) · *gillian-tett*

@@ -1,36 +1,58 @@
 # 2023-07-31
 
-89 articles · [July 2023](../README.md)
+143 articles · [July 2023](../README.md)
 
+- [BHP expects Indian steelmaking boom to drive its coal business](0833e5d8-af1e-4494-8503-ab43a4504932.md) · *ft*
+- [Altice fraud arrests throw spotlight on Patrick Drahi’s elusive right-hand man](3e0322ee-276b-45e5-8aef-76ce951fda14.md) · *ft*
 - [Investment flows poised for historic shift after ‘giant leap’ by Bank of Japan](40d9ea33-fb26-4fc1-96de-716d8de03773.md) · *markets*
 - [Letter: Anecdotal evidence points to Trump feelgood factor](03ed83e6-c795-408b-861c-38cd6539071e.md) · *ft*
 - [Letter: Ruling opens door for litigation funding groups](fc674376-500e-4eb9-b788-45c3cb035f6b.md) · *ft*
+- [Letter: An aggressive approach by trustees would be risky](1731edf6-50a2-4546-8ee1-65df28cce923.md) · *martin-wolf*
 - [‘Absolute loyalty’: Xi Jinping turns anti-corruption focus to China’s military](279a90a3-c550-40a2-9484-8a6eebca628b.md) · *ft*
 - [Letter: Schemes will have to tread carefully around watchdog](f32f6fd4-8df3-4b66-91d3-31f9f4ce07d9.md) · *ft*
+- [Letter: Banks can boost financial literacy among customers](a957c925-b389-4a42-a2de-bb9362ceb649.md) · *ft*
 - [Bank of England poised to raise rates to fresh 15-year high](0140014e-1801-4fc9-ab6a-f0e0506dbe4b.md) · *ft*
+- [Letter: Coutts boss was too senior to have made an ‘error’](3bb09b89-0bd3-4e5b-9d08-91aea2096745.md) · *ft*
 - [Letter: Modi’s BJP has overlooked rich heritage of Muslims](3e60ebc1-0b7b-472c-bcdb-869c299cfa5c.md) · *martin-wolf*
+- [Letter: Private equity specialists could lend a hand to pension funds](be849b6d-90f3-4012-8ba2-2a58cf3e6790.md) · *ft*
+- [The economic impact of extreme heat](dd201424-4d21-4bd9-8e16-ddc3012645fb.md) · *markets*
+- [Best new audio books — tales of our tangled lives](19e83ce2-f516-4cc8-85f2-c06ace30a204.md) · *ft*
 - [First new US nuclear reactor in three decades may be among the last](5d8e0c6c-59c9-4b40-806f-604889dd5fb6.md) · *ft*
 - [Five toys for grown-up kids](a8cdd24c-9fec-42d9-bc88-48f69632bad9.md) · *technology*
 - [UK searches for tech innovations to boost occupational health](7e98dd98-5734-4a0c-9630-978ca776885f.md) · *ft*
 - [These superfund zombies won’t take over the pensions market](5d8a9e4d-fc09-4886-99a8-dbe695bbafa2.md) · *ft*
 - [Wolf review — BBC1 dark-hearted thriller is filled with tenuous twists](15c302c7-9679-4e71-b72a-7761400faf79.md) · *ft*
 - [SEC asked Coinbase to halt trading in everything except bitcoin, CEO says](1f873dd5-df8f-4cfc-bb21-ef83ed11fb4d.md) · *markets*
+- [Moving towards a multipolar world need not be a bad thing](33888a23-2cdf-4b04-bd16-8529acdc386c.md) · *technology*
+- [Organist Anna Lapwood: ‘You almost become part of the music’](1a23fa2e-a4ef-4995-8e70-1b3615459dc2.md) · *ft*
 - [Delivery workers feel the heat of climate change](891ad973-56e3-464d-9b72-574534f34c53.md) · *ft*
 - [Agatha Christie & the Dandelion Poisoner podcast mixes arsenic and old cases — review](64e3f883-b31f-40fe-b17b-fe23dbf06ef1.md) · *ft*
 - [Profits stall at London’s ‘magic circle’ law firms during pivotal US expansion](e244d32e-2a5b-4410-8e74-2068c9a40954.md) · *ft*
 - [ECB needs more ‘critical mindset’ on banks, says Bundesbank deputy](068cbed7-7e6d-48ce-8ed4-274c964d1d4a.md) · *ft*
+- [Luxshare’s wins with Apple make it Foxconn’s biggest challenger](66ebe474-bc27-4fae-bd5b-6b9b90d46a6d.md) · *technology*
 - [Companies with good ESG scores pollute as much as low-rated rivals](b9582d62-cc6f-4b76-b0f9-5b37cf15dce4.md) · *markets*
 - [Hollywood’s fight is your fight](304be2e4-500e-4b97-b73c-f90ea4373572.md) · *technology*
 - [Ambition alone will not build UK nuclear power](7499350a-2a4c-430d-a23f-415f3780e0aa.md) · *ft*
+- [Seabed watchdog accuses miner of ignoring procedures after spill](25907d7e-8ba0-40fe-82f0-ee8d01d10bd1.md) · *ft*
 - [Hot rocks: German cities dig deep for green energy](8561d309-0668-43d7-80f8-ec075cb0e402.md) · *ft*
+- [How Silicon Valley is helping the Pentagon in the AI arms race](2ed278cc-6c3f-4569-b73c-64ad378f3ea8.md) · *technology*
+- [Worldcoin’s premise is a disturbing one](59b09c99-2c46-4d23-b861-5d520a85162c.md) · *markets* (technology)
 - [The economic impact of extreme heat](7c44284d-8665-476f-a8d5-b4c2b2fe4b6f.md) · *ft*
 - [Pakistan PM Shehbaz Sharif vows to punish attackers after bomb attack](e758b861-70ed-4c48-ab43-9be0f953a665.md) · *ft*
 - [Weak Chinese factory activity puts pressure on Beijing to support economy](27f262e2-166e-406c-888b-09936ece8f45.md) · *ft*
 - [FTAV’s further reading](1463e0ae-3335-453c-82db-e372e66488f5.md) · *alphaville*
+- [BT appoints Allison Kirkby as next chief executive](b1a15536-b5f2-4aea-8f6a-0ba7c3179430.md) · *ft*
+- [Former Disney executives return as advisers to chief Bob Iger](0622fef2-af6b-4f3d-8c66-f3b8afd0c0dc.md) · *ft*
 - [State-backed support puts renminbi on course for best monthly rise since January](4ab2625e-fea5-4f58-b90c-766acba3b930.md) · *markets*
+- [Does what3words know where it’s going?](036e9470-97cd-4e7f-84d7-4262e457d17b.md) · *alphaville*
+- [Capita chief Jon Lewis to step down](e2ab5573-e7ca-4255-b7fa-491675ca65fd.md) · *technology*
 - [Beer drinkers balk at Heineken’s prices](a1f10d78-7eba-4a48-b9a7-4b19ce271744.md) · *ft*
+- [Industry calls on UK to accelerate carbon capture as new projects approved](d2e46191-282b-4718-af1f-1cfedfbf7d23.md) · *markets*
+- [AI: price models do not acknowledge high variable costs](eea17b1b-41af-4b38-b88f-d9ebf1262418.md) · *technology*
 - [US stocks notch longest monthly winning streak in two years](dd31e8d4-4bcb-4b01-b390-7dddb3a4572f.md) · *markets* (equities)
+- [Until now Rishi Sunak’s ‘moderate’ pose was his advantage](616e0e1a-cb42-4d2e-b155-cf277f06f7eb.md) · *ft*
 - [Eurozone economy returns to growth in second quarter as inflation falls](e561ca3e-700d-4819-a61d-d3b4831181e4.md) · *ft*
+- [UK mortgage approvals and consumer credit jump despite higher rates](0dc10391-2357-4c04-985e-359bbaa1e334.md) · *ft*
 - [Le nozze di Figaro at Salzburg Festival — brutal but brilliant](907afa47-86c2-43e6-aa4c-d5f92793f8cc.md) · *ft*
 - [Chef Dominique Crenn’s bold Paris homecoming](f122067f-da7a-4390-ab7a-8f7db0722dcc.md) · *ft*
 - [A lobster roll through the Hamptons](257dcda0-4d35-43fa-bc5d-5486207a17e8.md) · *ft*
@@ -38,30 +60,55 @@
 - [Ukraine’s EU road is littered with obstacles](83f1131c-4b3b-4f04-9faa-69cb152ad981.md) · *ft*
 - [Audit firms fight to block expansion of fraud detection role](c25de9fb-a808-4946-ade6-80d76a66a311.md) · *markets*
 - [Mobilising millions to build black wealth](9fa9e734-7edf-4293-848b-0325fe522fed.md) · *markets*
+- [Bank of Ireland joins AIB in reporting bumper profits](d03b03d9-61f3-4d88-804b-43b7b59bee8d.md) · *ft*
+- [The BoJ’s tightrope act](21f7e487-34f2-46da-8c13-eb4c93d80fc9.md) · *alphaville* (markets)
 - [Globalisation: the year so far](4376b3f5-21dd-42e4-a91b-173e4941ad33.md) · *ft*
+- [Lebanon central bank’s first deputy takes over as interim governor](9642b00e-5fde-407a-a290-4cf01369335f.md) · *ft*
+- [MPs are stuck as UK parliament crumbles around them](4b450ac8-6211-4063-8cb4-bfc98cbe8d69.md) · *ft*
 - [Ask a Stylist: which sandals can I wear for walking and work?](ea243792-91c7-4ff3-9932-d932a040d05a.md) · *ft*
+- [UK accounting watchdog appoints Richard Moriarty as chief executive](06e8942b-9384-4fa6-a2e8-97450077f103.md) · *markets*
+- [UAE state energy company brings forward net zero target to 2045](a5830466-0167-4edc-aa9d-2442632dce35.md) · *markets*
+- [Buffett’s favoured advisory firm takes stake in Italian machinery maker IMA](0a9503f4-cf14-4eb0-8776-62584f4b8982.md) · *markets*
 - [The Bank of Japan’s timely tweak](4b7285d5-f2f2-4be2-88ff-b02912705f4b.md) · *ft-view*
 - [Carbon capture and storage: revenue transparency required](dac34f85-0422-4d94-b35b-01582949c8f8.md) · *lex*
+- [Teaching unions call off strikes in England after accepting pay offer](c9156b69-4bbe-42e9-b511-7fbf11ffbb65.md) · *ft*
+- [The real scandal of central bank digital currency](7ad33055-2618-4a43-97c3-a1ed6bbc0e2e.md) · *markets*
 - [Niger junta accuses ousted government of authorising French military attack](2c2c027e-52f3-42c9-8bd5-2bdb323bacf3.md) · *ft*
 - [The best luggage conjures travel’s golden age — just don’t use it as furniture](c7c6b6ee-de47-4a1a-bc9a-a2ae5bcaa2ff.md) · *ft*
 - [Bank of Ireland: deposit glut yields bumper earnings](30a3e3e2-2004-464f-8040-89abb88e07c1.md) · *lex*
 - [UK competition watchdog reopens Microsoft-Activision deal to scrutiny](8cdda768-f7bf-4c7f-b021-a9869a1e70b2.md) · *technology*
+- [China widens controls on drone exports](82a48953-36b7-40b9-98f2-fd1b984489ee.md) · *technology*
+- [The west must match Russia and China in the dark arts of the grey zone](255b091f-f885-4abe-b5c1-f99fb787cd8f.md) · *technology*
 - [Chess: Michael Adams wins eighth British title at 51 as young guns fall short](eb3ea5d5-0637-4561-9b88-f9d7d547504b.md) · *ft*
+- [Legal services: US firms lay down the law in the UK](1c4e53a2-785d-48c5-889a-e4a5e6d6b99f.md) · *lex*
 - [Oil magnate told Donald Trump to drop presidential bid and become ‘kingmaker’](c93982ee-4387-4c95-9bb1-a7cd3b89bbe7.md) · *markets*
 - [Womad Festival review — a surprise round every corner](5eb4490c-3e38-4459-a134-f48620a913ec.md) · *ft*
 - [AI entering the dating pool is a bleak prospect](12977678-846b-4b0d-bfc1-3af09e3784ae.md) · *technology*
+- [China ousts top generals from nuclear Rocket Force](0375c760-7902-4a41-b8f4-1b41026a38fd.md) · *ft*
+- [Elon Musk’s X Corp sues anti-hate speech group over Twitter claims](96a06e9a-5fc8-4a28-ae10-5aed0138bfa2.md) · *technology*
+- [When granny gets LBO’d](2ba83b78-b11f-4cf2-bafd-4dad77814255.md) · *alphaville* (markets)
 - [Israel says road to normalising ties with Saudi Arabia is ‘still long’](77f44f53-e026-4aa1-9729-b3bd44725d22.md) · *ft*
 - [UK commits to carbon capture while expanding North Sea drilling](25a74caa-d851-4d38-aa23-98479dcfde67.md) · *ft*
+- [Johnson & Johnson: second talc bankruptcy dismissal hits share price](1416015e-e355-49a9-8b9e-0036407d5e5b.md) · *lex*
+- [Aston Martin aims to raise £210mn to clear high-interest debt](5e108eb4-3a95-44e9-a541-dea9b84d4e26.md) · *ft*
 - [Birkenstock owner eyes $8bn valuation in September IPO](d5169df7-f9d3-44c6-9e76-3256f3f68683.md) · *markets*
 - [Ron DeSantis vows to crack down on Federal Reserve’s ‘social engineering’](40cfecfb-e597-4bba-9ca6-a0fccb187184.md) · *ft*
 - [Rishi Sunak downplays green policies to court middle England](3c802ce1-81ee-4630-a480-37c9ff0b7993.md) · *ft*
+- [Basel III: Endgame](e8dff41b-6854-4759-b69c-97b4eea21929.md) · *alphaville* (markets)
 - [Tories select ex-senior advisers for plum parliamentary seats](ac6a8c09-0a6c-4cea-9573-3f1049459ab6.md) · *ft*
 - [FirstFT: Trump supporter bankrolls Robert F Kennedy Jr’s White House bid](a139edc5-a991-47d5-8403-ae90635d2d1b.md) · *ft*
+- [Correction: Paramount Energy & Commodities SA](66d7fed9-38a2-4944-8ea6-c03f62890141.md) · *ft*
 - [Farage says Coutts will allow him to retain his bank accounts](2ccd6eac-d56b-4d86-8373-37772b3776dd.md) · *ft*
 - [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](00b994b0-9817-4920-bbf4-d564b68f2b67.md) · *ft*
 - [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](07a32bc4-fb48-49de-a77a-d6be325d62cb.md) · *ft*
 - [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](16cdc8a2-727e-44d6-8a41-94d606937731.md) · *ft*
+- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](174c3694-8ec3-4b60-99cf-cea96e904cb2.md) · *ft*
+- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](185cc484-9faa-462a-acc6-f1a7b22b4d4d.md) · *ft*
+- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](26b034a4-a23e-49fc-be80-0316c186579e.md) · *ft*
+- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](287f8795-bf5b-4dce-9e42-5bb1c14c5225.md) · *ft*
+- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](2b9a0587-90cc-40f3-91d0-13267ed9e6ec.md) · *ft*
 - [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](324a2bca-9754-4af3-b251-c515ebe5317d.md) · *ft*
+- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](3f858900-c812-404c-8ee7-b143c0a3d8aa.md) · *ft*
 - [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](45d26222-fcfb-4b70-836e-8b69754951c9.md) · *ft*
 - [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](4ae72cec-d785-4e83-876a-0eb9dff27a64.md) · *ft*
 - [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](5404c2b7-062c-48db-ad0b-947eb1687bf4.md) · *ft*
@@ -73,6 +120,8 @@
 - [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](91ca1fe8-d439-4182-89ac-33e2e1602f51.md) · *ft*
 - [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](948a9a30-bc2f-451b-8777-b2309dabaa4d.md) · *ft*
 - [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](9683a8d4-be97-4287-84c1-2b53a74c6218.md) · *ft*
+- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](9b29019f-dd1b-4ca5-8d99-452b28800a5d.md) · *ft*
+- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](a1872d6c-ffd2-4103-83f8-864cbb50df9a.md) · *ft*
 - [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](b0f6ddf8-4ef0-414b-84c1-dfccdfb8f7dc.md) · *ft*
 - [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](bcc23c55-674c-4e3a-a30f-31be9d79b98e.md) · *ft*
 - [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](c5fa7949-d3d6-4239-ac77-97036614ee41.md) · *ft*
@@ -83,6 +132,7 @@
 - [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](e1fbcced-7656-4e19-92c9-f5c8ab057159.md) · *ft*
 - [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](f244df5f-d56b-4381-bf52-6802df93f02b.md) · *ft*
 - [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](f78d23e0-6aef-43de-ba65-5bf81171d49e.md) · *ft*
+- [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](fa036ccd-1107-4fc5-a1f4-40f2f7cdae2f.md) · *ft*
 - [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](fbb157a5-17e6-4ae1-a014-89f69f4f98ce.md) · *ft*
 - [Live news updates from August 1: US credit rating cut, Trump indicted for attempt to overturn US election](fcfd00ec-93d7-4d1e-8baf-1cf0a4bdb16f.md) · *ft*
 - [Letter: Ministers have shown a contempt for governance](722ed3b9-29a4-4fa3-b05b-c3c385d91cde.md) · *ft*
@@ -90,4 +140,8 @@
 - [UK shop prices dip for first time in two years, industry data shows](f9f49c9b-096b-4baa-a1ce-92954d554e08.md) · *ft*
 - [UK ministers plan task force to plug nuclear skills gap](2e420836-c529-484b-a119-9f0b833acb08.md) · *ft*
 - [China’s overseas investment in metals and mining set to hit record](dff6b029-43af-46e7-947d-06981cd988ec.md) · *markets*
+- [Why Nissan’s woes in China are not just about electric vehicles](2411c084-59fb-4b2f-80c4-152598513bc4.md) · *ft*
+- [Letter: Comments by NatWest chair are alarming](85fee4eb-5389-43ea-ac34-3804bb5e1406.md) · *ft*
+- [Letter: Lobbying activity should be captured on register](45f1d0cd-a810-4c00-b8b1-84106512092b.md) · *ft*
+- [Letter: Starmer has a chance to seize high ground on climate policies](1623edad-be44-4896-a4a5-e7f9d0b9bc5b.md) · *ft*
 - [Donald Trump donor pours cash into Robert Kennedy Jr’s White House run](bafd0e2b-901a-4c47-b721-5c563532028a.md) · *ft*

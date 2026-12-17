@@ -1,5 +1,59 @@
 # 2023-08-31
 
-1 articles · [August 2023](../README.md)
+55 articles · [August 2023](../README.md)
 
+- [Another coup in Africa](a531c4d7-7c59-41a1-925e-b86242f7389d.md) · *ft*
 - [FTAV’s further reading](b3bc0ca3-13f5-42cc-b390-283638ad6a8c.md) · *alphaville*
+- [Extreme renting: Estonia start-up boom fuels EU’s biggest cost rises](83d8968e-a0f4-460f-823e-82f98ebe8453.md) · *ft*
+- [Brazil’s jewellery scandal adds to Jair Bolsonaro’s legal woes](a43392bb-41e4-435d-a40c-06c0ceec89d9.md) · *ft*
+- [UK pension schemes could save £2bn in fees, research finds](bedbe58f-1dde-4c09-9bd8-7d55acdffcbe.md) · *markets*
+- [Simon Schama: ‘We’re in that magical place between holiday drowsiness and ambiguous early autumn’](2db2856c-2192-479e-b6ff-253e718752ef.md) · *ft*
+- [On the frontline of wildlife tourism in South Sudan](a72ed447-75e1-427e-b941-fb3b2da94efd.md) · *ft*
+- [Meet Europe’s most powerful banker](53e98438-ade4-46e6-895d-981b6349c5af.md) · *ft*
+- [Fed warned Goldman Sachs over risk and compliance oversight at fintech unit](d17609f2-e693-4d41-95ea-602878abeccf.md) · *markets*
+- [How a Vietnamese tycoon built a carmaker worth more than General Motors](714a6beb-9815-4efe-b7b4-5c5921e96879.md) · *ft*
+- [Chinese airlines extend losses despite end of pandemic curbs](0d27a68c-7ca0-4069-a401-a5522755d9d1.md) · *ft*
+- [Klarna ready for IPO when conditions improve, says chief](61740c94-5099-438e-9224-24bd143d83aa.md) · *markets*
+- [‘Safe pair of hands’ Grant Shapps appointed UK defence secretary](f86918ee-5e5c-4134-ba02-1df1be510c81.md) · *ft*
+- [US stocks endure first monthly drop since February](56cf449e-83db-4e20-a8e8-7f1cf210610b.md) · *markets* (equities)
+- [Microsoft to unbundle Teams to appease EU competition worries](00ecd59c-d1a8-416d-8a81-05199ed9c471.md) · *technology*
+- [The dangers of leveraged ETFs](ce896be0-6e33-4636-a648-7af4bf250790.md) · *alphaville* (markets, equities)
+- [Inside Antoinette Poisson’s 17th-century Breton townhouse](9ebb9fb7-eb40-4808-bf86-9138feb44a1a.md) · *ft*
+- [The biggest risk to US democracy? You’ve probably never heard of them](9bc6c059-78c1-4fb3-afc8-9bec66f53160.md) · *ft*
+- [The Portrait, London: ‘Richard Corrigan deserves his own portrait in the gallery’ — review](9c039ae0-390d-4ff9-aa91-c84acc4ba312.md) · *ft*
+- [UK interest rates may not rise further, says Bank of England’s top economist](ad7e3f6b-79c9-41b6-bda3-041fe3e51315.md) · *ft*
+- [Foreign investors sell China shares at record pace in August](8a6d78e1-fa95-4e7c-aade-47b33f658468.md) · *markets* (equities)
+- [Wildfires expected to spread beyond traditional danger zones, scientists warn](9947a60a-3a89-4824-b285-87060d3ad973.md) · *ft*
+- [What happens when AI passes through the ‘uncanny valley’?](61f22acc-d359-441e-8c3d-875fcc4f95b2.md) · *technology*
+- [Lex Greensill and the coconut ‘army’](773c1453-da4f-4264-ab1a-336d1890c527.md) · *alphaville*
+- [We cannot give up on the global pandemic treaty](17fec31b-909e-4bea-8c0f-cc3e2a597cd8.md) · *ft*
+- [Invitation to a Banquet by Fuchsia Dunlop — the surprising truths about Chinese food](29a158e8-6b30-494e-91d4-d6348a12cfde.md) · *ft*
+- [Libertarianism is having a moment with Argentina’s Milei](e7d8cc63-49b0-4366-96de-87e217c4288f.md) · *ft*
+- [Wilko announces job losses after rescue bid falls through](71e4344a-92a0-49ba-acce-4e001539b620.md) · *ft*
+- [The Fed gets ratioed, bank capital edition](98589f4c-0e38-4785-b7b6-a80f1aefaaa9.md) · *alphaville*
+- [M&S takes UK to High Court over blocked rebuild of London flagship](60918c5f-c5b1-421e-823d-ab099c122fd5.md) · *ft*
+- [Over 100 schools in England ordered to close buildings over safety concerns](32141bc7-c952-46e0-ba28-9870fdedb7d9.md) · *ft*
+- [US Supreme Court’s Clarence Thomas details trips paid for by billionaire](8e17f7ce-ea15-4cc3-bcf7-b5f3c252a17c.md) · *ft*
+- [Dollar General: rural America is no longer a gold mine](48f517c9-9ebe-4eab-8eff-281dddbe9f7d.md) · *lex*
+- [Junior doctors in England to join consultants in NHS strike](e3ded8d6-5da6-46e2-bb54-88343edb4fce.md) · *ft*
+- [Ecuador endures car bombs in latest wave of violence ahead of run-off vote](0bcff64a-4a16-49e4-87dc-03295e40b63d.md) · *ft*
+- [FirstFT: China boosts support for housing market and renminbi](060415e6-998e-45b2-856c-517575aca59d.md) · *technology*
+- [Northern Ireland police chief refuses to quit over latest controversy](db38a20d-ebc4-4ead-bea2-76258720ae50.md) · *ft*
+- [China property downturn spreads to trophy office buildings](a5978660-f0a0-452f-a745-74515622b44e.md) · *ft*
+- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](0dade33f-2242-47d3-b7ee-b1f5a2eeef3b.md) · *ft*
+- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](24dc5914-faa2-4dca-9fe0-ad1d53d7be6c.md) · *ft*
+- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](3314160a-c71f-4dde-b212-f921aa172e28.md) · *ft*
+- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](504ad4a3-a490-4cae-b1d7-4c8e54b24533.md) · *ft*
+- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](5d75a4a4-9ff7-4da5-8df0-73033110eb92.md) · *ft*
+- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](65aa2932-4856-4482-952b-58cff8e35132.md) · *ft*
+- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](77123b4b-9ace-4421-8725-13f726278e87.md) · *ft*
+- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](7d5b5e9c-fc4b-4808-9716-a71216ba4bb1.md) · *ft*
+- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](8766398a-197d-45c1-9f37-9b801202434c.md) · *ft*
+- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](91d82b7a-440e-4a51-8450-4300158ce2f0.md) · *ft*
+- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](9456a98b-54d8-44d8-afd9-c13cabb22ff3.md) · *ft*
+- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](ab834d89-6a89-4c0f-aafa-df32a660ed94.md) · *ft*
+- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](aeb9fd96-0b7a-47f6-b506-d3c328b454ec.md) · *ft*
+- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](b6b2084c-ce70-40d3-8352-a29c746b40f2.md) · *ft*
+- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](c22c113c-672f-4b64-94b8-be73c3a69799.md) · *ft*
+- [News updates from September 1: US jobs grow more than forecast, Walgreens Boots CEO steps down](f8167c91-b500-4bde-802e-21bb925a0319.md) · *ft*
+- [Frieze Seoul 2023: what you need to know](cd0bd82f-a73c-4a9f-b033-48d4b6fe6a07.md) · *ft*

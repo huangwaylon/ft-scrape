@@ -1,6 +1,6 @@
 # 2023-06-23
 
-127 articles · [June 2023](../README.md)
+128 articles · [June 2023](../README.md)
 
 - [China’s anxious parents turn to tutoring black market after Xi Jinping’s crackdown](a23cdb7b-8bda-402a-af4e-04f06f93e264.md) · *ft*
 - [Letter: Can monetary policy work in a fixed-rate world?](4889eec9-6612-482a-896e-684390b087b0.md) · *ft*
@@ -8,6 +8,7 @@
 - [Letter: India’s architecture was a statement of British intent](90f42105-6218-45ea-954d-8e9314d9c63f.md) · *ft*
 - [Sing it loud: Britain’s grassroots music scene is under threat](de087be9-3d11-451f-ad3b-32bf73492f30.md) · *ft*
 - [Don’t run away and buy a vineyard](07fca889-a219-47fe-89f6-588c66cc98a7.md) · *ft*
+- [Halfords: fickle trends can lead down a bumpy road](5b43a0b7-00a9-475f-a6fe-bd63675c713f.md) · *ft*
 - [Guatemala gears up for tainted presidential vote](7f87b81b-8bad-416d-b61e-0ce37b601561.md) · *ft*
 - [Central banks’ battle with inflation enters new phase of ‘pain’](d5edc601-bcc5-4810-bb57-130382f42113.md) · *ft*
 - [Is a healthy retirement only for the rich?](4de0ac9e-0cf1-41f1-86da-4d2737cc5939.md) · *ft*

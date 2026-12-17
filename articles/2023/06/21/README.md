@@ -1,6 +1,6 @@
 # 2023-06-21
 
-179 articles · [June 2023](../README.md)
+186 articles · [June 2023](../README.md)
 
 - [Temperatures spike as seas warm up](dfe0d2a2-a3a3-4208-ac9e-969af7657ee2.md) · *ft*
 - [A spending injection alone is not the cure for China’s ailing economic recovery](d7544462-8449-490b-a321-cd4501a8ccbc.md) · *ft*
@@ -103,12 +103,14 @@
 - [Final Fantasy XVI review — a silly, self-aware and strikingly intimate sequel](bf816f3b-0ad0-469e-8fa9-ec6ca0b461fe.md) · *ft*
 - [Adnoc/Covestro: strong chemistry explains the attraction](f08348b0-cada-44dd-a595-37c6d43bc1c3.md) · *markets* (lex)
 - [Hampshire havens in the Test Valley](8e37311d-3764-4f7d-8b70-cbb53378df47.md) · *ft*
+- [Jarosław Kaczyński returns to Polish front line for election battle with Donald Tusk](96d6bae4-13b1-4bc9-80a2-d5d273fb9a40.md) · *ft*
 - [Q&A: What should I do about my mortgage?](3130de51-2f7c-4894-acc5-f0d71fecee11.md) · *ft*
 - [Amazon ‘tricked and trapped’ customers with Prime service, FTC claims](a0a3791d-71d6-42f8-9da2-49c7c2dde78f.md) · *technology*
 - [EU agrees measures to target Russian sanctions evaders](4531e5da-7520-408f-8f58-0714a04a785a.md) · *ft*
 - [Why we are all so angry at work](41c7717d-8b66-41d8-b33d-231500785dc5.md) · *ft*
 - [Latest delays to HS2 forecast to add £366mn to soaring final bill](aae1adae-322c-4be7-b574-d02c665bb4e5.md) · *ft*
 - [Secret Invasion, Disney+ review — Marvel Cinematic Universe takes a turn for the gritty](41cef6fa-2deb-4a2c-9f0b-43662acb4505.md) · *ft*
+- [Jonas Kaufmann offers sensitivity rather than passion in Royal Opera’s Werther — review](bfbe87a8-d3fd-443c-9b6c-4baa0777d601.md) · *ft*
 - [UK ‘global outlier’ as inflation refuses to fall](da2ded05-40a2-4196-aced-b32bb4ae89fc.md) · *martin-wolf*
 - [Saving capitalism from the culture wars](2030c018-9668-4682-af37-1580cf09d960.md) · *markets* (ft-view)
 - [Settlers launch West Bank attacks in revenge for Israeli deaths](9a87984f-9f36-406e-a708-5b85c036861c.md) · *ft*
@@ -126,12 +128,17 @@
 - [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](022186d4-110f-4e51-ab78-87ccac6be817.md) · *ft*
 - [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](0b752fe4-d65a-4cd7-955e-30475b4182a6.md) · *ft*
 - [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](0f627cd0-53f3-4847-92d4-378dc3943707.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](0fe68ddf-d764-4d68-bae2-6ebf1f482975.md) · *ft*
 - [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](1419fa85-f213-480d-813e-8d0a9078133f.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](15820e9c-869d-46f2-9dca-acd3ff7fc1a9.md) · *ft*
 - [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](18c98d37-9f3a-4fbc-b4db-603d857d1b91.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](19adfe10-e6f4-490b-8e9f-b04fbbbc5c81.md) · *ft*
 - [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](1a16ad5e-e836-4284-a9fc-e33e1df4b3f7.md) · *ft*
 - [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](1dfbe598-8d0c-4c03-95a1-a160263d006a.md) · *ft*
 - [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](2262802f-1016-4312-8f3b-f277539a0e07.md) · *ft*
 - [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](3863f834-88fb-4315-8b13-5cda821d6ac6.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](44b9eac0-5149-45c1-839d-fded76ce830f.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](49e70010-5200-480c-88ae-bf2ab852a0e7.md) · *ft*
 - [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](4dac1f05-b065-4f64-9fd8-4d5ca58be514.md) · *ft*
 - [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](5037d36d-ccfc-4139-8afb-cd01010f88bd.md) · *ft*
 - [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](5a19a6e9-7356-45c0-9704-843c387df683.md) · *ft*

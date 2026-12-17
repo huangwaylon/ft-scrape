@@ -1,70 +1,130 @@
 # 2023-07-27
 
-67 articles · [July 2023](../README.md)
+127 articles · [July 2023](../README.md)
 
 - [HP to move production of millions of computers to Thailand and Mexico](1a68ef89-92f2-4e35-856a-122d4e461571.md) · *technology*
+- [UK lobbying watchdog criticises government for rejecting reforms](44ed5a4f-e845-48dc-9498-7cf2fa3f5048.md) · *ft*
+- [Russian defence minister vows to strengthen military ties with North Korea](59ee0cb9-ae11-4e42-8629-15cf70b3ad34.md) · *ft*
+- [Yen leaps on reports of Bank of Japan policy tweaks](1ed465da-6c6b-4644-b4ca-aac09e159da8.md) · *markets* (equities)
+- [US hits highest interest rates in 22 years](4d91d395-fcdd-4ad8-9d60-51ee5c4b50bb.md) · *ft*
+- [Lawyers take frontline role in business response to cyber attacks](2af44ae8-78fc-4393-88c3-0d784a850331.md) · *technology*
+- [Why US debt will continue to rise](61823af9-c6c1-4e3d-bcea-83b638c204a3.md) · *markets*
+- [Cricket’s ‘superpower’: India rises from ashes of old game](b47dae63-0dc3-4c3c-be5b-347e10d2bc8a.md) · *ft*
 - [How the Brics nations risk becoming satellites of China](08faba62-aa6e-4914-957b-d7e65ac069f2.md) · *ft*
+- [Why European investors are rushing into some bond ETFs](374d39a2-8d76-45ff-ad30-b22becad3083.md) · *markets*
 - [Will Mongolia’s crackdown on graft unlock its mineral riches?](5e3a1ae5-e490-404b-8339-3aede148cbc7.md) · *ft*
 - [The Visionaries — the women who fought totalitarianism with their minds](01b986ec-f8b5-4ff3-bec0-113285457bb6.md) · *ft*
 - [Centerview bankers face off in court over ‘oral partnership agreement’](243f1cfe-25bc-4b11-a11e-928104ef6ec9.md) · *ft*
+- [Diss from a Rose sealed NatWest CEO’s fate](421dca8b-c024-4a05-ba32-42164f153400.md) · *ft*
 - [Brazil to launch ‘most ambitious’ green transition package](373079cb-63fe-45ad-a0cd-40ee8c4ca948.md) · *ft*
+- [Sudan power struggle risks turning into civil war](51e38b9e-cd87-430e-b569-6fc6f4350ce8.md) · *ft*
+- [‘Last hike of the cycle’: economists predict Federal Reserve is done with interest rate rises](ab27ead5-96b4-4bfa-90e8-8135600c541b.md) · *ft*
 - [How a southern Italian crime family’s reign ended in tragedy](bab4fd0b-eba4-49ae-b26d-02079ce65d1b.md) · *ft*
 - [Sudan power struggle risks turning into civil war](6ad4b96e-e88c-4843-a777-ed4b0f7c37ff.md) · *ft*
 - [US hits highest interest rates in 22 years](cdfd22cc-91d8-4048-a3a9-fe0ba776aabb.md) · *ft*
 - [BNP Paribas faces US fine over messaging violations](02561627-e015-4397-8270-dd1f88d83927.md) · *ft*
+- [FTAV’s further reading](9d558112-d327-411f-8ae9-35d00278627f.md) · *alphaville*
+- [Military briefing: Ukraine switches to artillery power for eastern push](e26ea4c9-90ed-48e5-a599-b2f306682e18.md) · *technology*
+- [Shell and Total profits shrink as oil and gas prices fall](452a55c6-1f4e-48f2-8e8a-142ebe0e70dd.md) · *markets*
 - [British Gas first-half profits jump almost 10-fold](07175b12-b376-4019-8107-a219428847dc.md) · *ft*
+- [Barclays shares slide after earnings reflect fading rate windfall](2e22e11f-5366-4b81-a54a-b306e04a3dc8.md) · *ft*
 - [Huawei’s comeback ambition and China’s jobless grads](337a1fe8-cfc1-4df9-8079-3941ea0d1245.md) · *technology*
+- [Measuring the Bank of England’s global-local dilemma](78744996-cdc5-482b-ad4a-1435cd1c78bb.md) · *alphaville*
 - [Foxtons’ profits climb on higher rents as buyers retreat](5a3d06e2-d442-40e5-b729-6ea0eb6e899c.md) · *ft*
 - [US economic growth accelerates to 2.4% in second quarter](f3a4cd40-4b9d-4bb8-802a-1bf61cff726d.md) · *ft*
 - [Turkish central bank predicts inflation will soar close to 60% by year-end](6881ea01-5243-4b18-b5c8-0620a4906121.md) · *ft*
 - [Swifties are a symptom of years of low interest rates](bd8a1876-30e5-4a6d-8619-7742e11765b0.md) · *ft*
+- [Emerging market bonds: peers show Powell better turn of speed](35897653-f4e9-42a1-8be4-6ebfef377964.md) · *markets* (lex)
 - [The Midland Grand Dining Room Restaurant: a superb station restaurant — review](380d4b1a-d41a-4412-baa8-2a9fe5f4df03.md) · *ft*
+- [The red-hot issue in the Spanish elections should be climate, not culture wars](33bcf8b3-6ec8-48cf-89cf-0e4ae6fe0e76.md) · *ft*
 - [Meta: $88bn asset stack sets vast payback challenge](c384c597-14e8-48a6-b03a-65c8c446aacb.md) · *lex* (technology)
+- [ITV looks to sell more content to US if Hollywood strikes continue](6a76f833-3d0a-4fb2-8c32-241680526de4.md) · *ft*
 - [EU probes Microsoft’s bundling of Teams with Office software package](b08e75c9-0e28-49f1-8393-c1c59a33dd7d.md) · *technology*
 - [NatWest saga shows running a bank is more of a high-wire act than ever](4bab6dd5-d7f4-486e-8d02-5f070692174a.md) · *markets*
 - [How an ugly American hiking shoe became cool in Europe](55b78613-f671-47ab-ab2a-afd1a89e6b7a.md) · *ft*
+- [Wizz Air reprimanded over ‘unacceptable’ handling of complaints](2e27dca3-6c1a-4904-a0fc-e19f9ded16aa.md) · *ft*
+- [Sage/SAP: UK software group gives a good account of itself](564445c0-46d4-44d2-be28-5274581007e2.md) · *lex* (technology)
 - [Barclays’ drama-adjusted income chart](01a68f4f-0a3a-4c24-bf69-89cc661e9959.md) · *alphaville*
+- [Didn’t You Use to Be Chris Mullin? — genteel gardens and gentle polemics](611882bf-c89a-4d58-a0e3-1b62b34d31b5.md) · *ft*
+- [Emmanuel Macron hits out at ‘a new imperialism’ in Indo-Pacific](6851331a-1c43-4053-83da-5bc42a812539.md) · *ft*
+- [Carlos Acosta at 50 — a showcase of stamina and stylistic range](244df86e-32cf-492a-93ee-217e3699ede5.md) · *ft*
 - [VW cuts global delivery forecast after sales fall in China](349133f0-7259-491b-9d13-2663f01eb34e.md) · *ft*
 - [ECB raises interest rates back to record high](440068b1-4c39-4ad9-94ee-2d54a1097fb2.md) · *ft*
+- [UK rebuffs EU offer for strategic dialogue](1147fc63-59f9-45c3-aee2-a15ee570bb84.md) · *ft*
 - [Nestlé says price rises will ease this year as it upgrades sales forecast](a524f20f-5805-4056-ba7d-0cde66966b48.md) · *ft*
+- [UK ‘routinely’ housing child asylum seekers in hotels is unlawful, High Court rules](54c9843f-fc67-4014-ac79-16b154c64d33.md) · *ft*
 - [Poland can achieve its goals with an open, pro-EU approach](7296bf43-a025-41b9-939b-061653e74e07.md) · *ft*
+- [Wagner boss Prigozhin appears on sidelines of Russia-Africa summit in St Petersburg](0a69c5e8-803d-4bd6-b5f8-8f36073372fc.md) · *ft*
 - [Coutts chief steps down after Nigel Farage furore](abc2e973-ffce-4ac7-9cf1-45b4490ea276.md) · *ft*
+- [St James’s Place shares drop heavily on planned fee reduction](48ea21d9-6105-482a-b930-0c17c740bc04.md) · *ft*
+- [What makes empires rise and fall?](9165f2e6-e105-4d4a-a5d1-ed3c0376cc88.md) · *ft*
+- [Europe should not be too relaxed this summer as big challenges await](5d4d3bbe-e319-47e2-8e79-736231e95eb7.md) · *ft*
 - [Regulators announce ‘Basel III endgame’ rules for large US banks](d4d15a2a-1568-47db-bd29-937a478dc768.md) · *markets*
+- [Three of the UK’s largest lenders cut mortgage rates](10ecb1d4-bac0-4e28-b8b9-1cbd6c09a87e.md) · *ft*
 - [Hot property: five homes for sale in Hampshire’s New Forest](1487a3cb-e47b-45e8-8ddf-9b33ff0dd8c3.md) · *ft*
 - [FirstFT quiz: the week in news](2d2e7835-ef3d-4fa6-bff7-92644134b3f4.md) · *ft*
+- [Private debt capital: sharp-elbowed players are happy to clip coupons](2313db86-653a-44ce-b16f-c0172254c463.md) · *markets* (lex)
 - [Brexit baggage weighs down UK moves to welcome Europe’s youth](aea7ba84-0e89-4bee-aaa5-785499ef2d59.md) · *ft*
 - [Talk to Me film review — Aussie horror possessed of a superior intelligence](cc7f9326-5323-4a61-a17b-8b2a6fa994ad.md) · *ft*
+- [My Name Is Alfred Hitchcock film review — a masterclass on his art from the man himself](4630254f-fac2-4ff5-af75-1f62c20ae865.md) · *ft*
+- [Time to retire the ‘emerging markets’ label](1bb0b83f-6b0c-4c1d-9bd0-72a84392e7de.md) · *ft-view*
 - [L’Oreal on lookout for further acquisitions after Aesop, says chief](1c23064c-6306-41da-ae2a-4c03c81ff214.md) · *ft*
+- [Sinéad O’Connor, singer, 1966-2023](fce349c1-8063-4f1c-aceb-098b7e48c22c.md) · *ft*
+- [Fear and loathing in the American high school system](0f348d7d-bfdc-49f4-b5b2-f2398422f429.md) · *gillian-tett*
+- [Russia raises conscription age as fighting intensifies in Ukraine’s south](760cc6c5-9d91-493d-94ca-86215c552fd7.md) · *ft*
 - [UK seafood sector in talks to clean up labour standards on fishing vessels](0f7c1f68-87e7-404a-b405-c54d4dd72904.md) · *ft*
+- [Kering buys 30% stake in Valentino from Qatari fund](8bcc67b8-4d21-414f-9731-f971f83c099a.md) · *ft*
+- [Niger army backs coup against pro-western leader to prevent ‘bloodbath’](0543a8f0-f8f3-4cc6-a38c-c504df81dc5d.md) · *ft*
+- [UK under fresh pressure to bring home nationals held in Syria](39adea5e-5fe9-4042-8b27-fc0789c22d8d.md) · *ft*
 - [Scottish government unveils post-independence citizenship rules](4134c4e1-6e1b-45e3-ba35-1be19de193e5.md) · *ft*
+- [The billionaire charged with insider trading](3e16639b-352a-4e96-a7a7-a8a4d57ec273.md) · *markets*
+- [FirstFT: New charges brought against Trump](00ac90f4-0768-4a1c-a4e7-34ae3ea0d1bb.md) · *ft*
+- [Surf Air valuation slashed in first US direct listing in more than a year](3029dce5-362a-4465-bbe3-d84919c7c7b9.md) · *markets* (equities)
 - [Correction: P&O Ferries](2a6ea45d-901c-498d-9fde-8d51bda77857.md) · *ft*
+- [Intel shows signs of rebound from fall in PC chip demand](702cbc7d-3fac-4f19-9bb9-ac02efa71fe8.md) · *technology*
+- [Lighter, sweeter, cruder, stronger](20137f6b-42c2-49e8-b5a9-aaf1c8c0e69a.md) · *alphaville* (markets)
 - [Developer of blocked Keystone XL pipeline to spin off oil business](47061f57-2239-407c-88ee-692d1af991b9.md) · *markets*
+- [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](05864a1e-ff72-4a17-ab5f-3be1836da776.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](0ca98d52-bf8d-41e7-aaf0-292585dcc300.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](125dfc57-92bd-4fdb-9d8f-fa487c2f11f0.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](17157ef5-78f4-44b8-a334-5f430bfa59b6.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](19a65b00-8319-4c1d-9f26-e81157ebfd39.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](200609e7-4d3e-4bef-91d7-f174805a0202.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](23ed5383-210a-420b-b55e-7d7fa304e8fb.md) · *ft*
+- [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](260a53ba-1e95-404c-8975-8dee84cebbbd.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](26371fb6-de85-4490-9b1c-fdb7c5a8606c.md) · *ft*
+- [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](29fa47c5-d581-4a65-943d-012594f58f75.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](378cab27-6fc1-48de-b45f-84a36eaa8d11.md) · *ft*
+- [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](490c5464-9d25-46c4-bcf1-066c0ebad6db.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](4c37a4e6-6e31-4eae-8c2a-3184949e1159.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](4e5a48c7-866a-4017-a27d-ec32a32e1259.md) · *ft*
+- [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](5ad80106-a5ff-4949-9474-daed018878bf.md) · *ft*
+- [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](707b9746-9ae6-4508-a841-b59e0846e43b.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](70cc5b18-fbea-4c37-8f3f-0e51aacc8c30.md) · *ft*
+- [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](75ab57e7-46ae-4577-9133-bdb6c9c67d85.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](7fdefe09-d4d9-4530-9221-0a423fd93fab.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](9e4684fc-d4c0-4374-8942-c350d28ef2fa.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](a3672635-aaf8-468e-a0e5-36fc0dd09a9d.md) · *ft*
+- [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](a8b50415-32ae-4573-ad0d-48ba6ad1f6e8.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](a9885cd3-18ea-4b30-a11a-a9222da68355.md) · *ft*
+- [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](ada200a0-c422-44ac-b86c-868dc64a89dc.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](b04c17d2-9660-42a1-ad86-eb2005879500.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](b358e3a2-fd3a-463b-8716-28b696db5626.md) · *ft*
+- [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](b48e3ded-6130-42d7-b91a-b2bc3a409d6b.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](c6899177-8990-4c69-898a-518b5fc775c8.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](cdd5677e-b45b-4b94-aab8-77c61b578cff.md) · *ft*
+- [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](ceb909d4-0059-46e9-ab38-38914421b82a.md) · *ft*
+- [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](cf91f801-d986-4a15-bcf8-5d139918e2b5.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](d10aaa6f-47d4-4285-b06e-3cff7bd0bd91.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](d5db0b35-9ce4-4fa4-b711-66659a189ea5.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](d69e3e8f-7ae5-4a97-92be-35767d60d704.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](d940d21f-62b1-4c23-bb17-79ab234f903c.md) · *ft*
+- [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](e736f551-23fb-4947-9b03-83877c41415c.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](e788d6f6-a894-4d51-a444-8c4776543c4b.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](ec000d3b-afd7-4b05-b7b4-ba2357022aea.md) · *ft*
 - [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](ed78ced4-98f2-4953-80db-e73624d93274.md) · *ft*
+- [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](efb14d0e-ede0-49d9-9249-f140fcf23e71.md) · *ft*
+- [News updates from July 28: Bank of Japan tweaks bond buying strategy, Measures of US inflation and wage growth cool](f0314557-cf41-4042-b95b-c33e4c9b4404.md) · *ft*
 - [Letter: Technology can play key role in motivating workers](390155c4-4864-49d8-b676-6b330d3d97c3.md) · *ft*
 - [Letter: Diversity initiatives will unlock start-ups’ potential](8d5c89c8-dcb0-4bb3-8f9c-61e42117256a.md) · *ft*
 - [FT Crossword: Number 17,480](0aaa89c3-1c98-4143-965b-342bd0a5892f.md) · *ft*

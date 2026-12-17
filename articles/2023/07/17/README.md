@@ -1,6 +1,6 @@
 # 2023-07-17
 
-124 articles · [July 2023](../README.md)
+138 articles · [July 2023](../README.md)
 
 - [Correction: Elon Musk’s China trip](a834a15e-bd5b-49da-ae19-6f7ff0710d6d.md) · *ft*
 - [Letter: An AI in play can keep the doctor’s mistakes away](29e10b2f-dfab-4f27-8a34-f7a9c7920ae0.md) · *ft*
@@ -37,6 +37,7 @@
 - [Can Tories prevent a massive defeat?](59aaaf0a-0197-4fe8-9ce9-941b545ab19c.md) · *ft*
 - [Can Tories prevent a massive defeat?](181b4967-ef20-4aa2-b3a4-7a2e2da5d063.md) · *ft*
 - [Why Brazil’s Lula is a bellwether for EU-Latin American relations](e0b7b9a7-753e-420c-a728-ec1fed5ca2a1.md) · *ft*
+- [BlackRock expects ‘trillions’ in bond fund investments](f4ff421a-a52c-478b-8d0f-b623cd7bfe72.md) · *markets*
 - [Where’s the credit cycle?](f5151c99-2385-46e1-ba9f-6c9acae479da.md) · *unhedged*
 - [FTAV’s further reading](3a50a414-8334-4949-800b-047de040c64d.md) · *alphaville*
 - [Taiwan election candidate risks China’s anger with planned US trip](2f6ed20f-4095-4481-895d-39128c2d384e.md) · *ft*
@@ -46,6 +47,7 @@
 - [Labour’s reversal on benefits cap spells more contortions to come](c1ac043a-8f63-4d7e-800f-4c1a2468b0da.md) · *ft*
 - [Russia pulls out of Black Sea grain deal](c0c62c3c-54fa-49c7-9d5c-53deb91bf989.md) · *markets*
 - [Chinese foreign minister’s absence sparks speculation](aee7706b-9478-44cc-ba4a-e48c165febe9.md) · *ft*
+- [Microsoft to face EU probe over Teams and Office bundling](014172b7-d125-442a-addd-85b7a71d34b1.md) · *technology*
 - [Join the jetty set: four of New York’s best sailing clubs](222ef4e3-ea0e-432b-8b0b-ef5ab4502c1f.md) · *ft*
 - [XTX profits hit record £1.1bn after volatile markets boost trading firm](330ef72c-02fa-4f48-9528-6b654c10d308.md) · *markets*
 - [‘A very bad product, destined to fail’](679cd932-9250-47c6-9ea0-2e00acae9cc5.md) · *markets*
@@ -53,6 +55,7 @@
 - [EU seeks to seal Mercosur trade pact as summit highlights rift over Ukraine war](423f37e0-f3a9-448b-87fe-6e60b3384505.md) · *ft*
 - [Europe resumes its historical hunt for precious metals in Latin America](ede910b3-f141-4d1b-8b7e-3ba1b56e9539.md) · *ft*
 - [Chess: who is the greatest — Fischer, Kasparov or Carlsen?](ffcc3382-e2ec-4041-9458-aeb4b31eb77e.md) · *ft*
+- [The Nasdaq-100 is being reshuffled so it’s slightly less tech top-heavy](35dae6f7-9554-442d-abfa-608adcbc72aa.md) · *alphaville* (markets, equities)
 - [European luxury stocks tumble after Richemont suffers US slowdown](f03b27dd-041e-41c6-ae5c-bac6cce58af9.md) · *markets* (equities)
 - [BBC Proms get under way with a concert of popular favourites — review](c8a874d0-420c-472a-b502-495855ff3468.md) · *ft*
 - [Western capitals must keep lines open to Moscow](c90e024c-1b88-4f30-9279-7f6636107933.md) · *ft*
@@ -67,12 +70,16 @@
 - [AI risks deepening unequal access to legal information](2aba82c0-a24b-4b5f-82d9-eed72d2b1011.md) · *technology*
 - [Financial ‘jaws of doom’ threaten English councils as cost pressures mount](ef0c8339-2ec3-4802-8169-6c0bf938ea02.md) · *ft*
 - [HDFC Bank boosts profits as it rides Indian economic boom](30190e67-0934-48de-a6ae-f0770382a455.md) · *ft*
+- [Eli Lilly drug shown to slow Alzheimer’s progression](0484ca14-89c3-49bb-87f1-48c2dac1dc52.md) · *ft*
+- [Indian banks: home loan trend will help HDFC forge ahead](f505872d-a892-4e75-bffa-f97d3441206d.md) · *lex*
+- [How to create an alfresco dining Arcadia in your garden](262d82dc-264f-4e9b-8562-d2d75d1ddb1b.md) · *ft*
 - [Dover warns of long ferry delays as Britain’s summer getaway begins](e574cf36-9c66-49bd-a8bd-2a12efd57afe.md) · *ft*
 - [Nickel fraud defendant blames losses on Trafigura’s ‘own mischiefs’](86b9b185-3a55-4209-938d-b2f620390b71.md) · *markets*
 - [UK watchdog proposes tougher rules on ‘finfluencers’](783ee998-232a-4f08-8ab5-aa589e2819d8.md) · *markets* (technology)
 - [China’s sluggish economic recovery](d7528b7f-d879-4b47-a45b-cbb58545e7be.md) · *ft-view*
 - [Cambridge university should halt funding from fossil fuel groups, report finds](54d9087f-1f49-4a29-8e79-ca74591590e6.md) · *markets*
 - [Why childhood is getting longer](5dc65741-ab4e-41f2-9475-725b64bb73d1.md) · *ft*
+- [Hargreaves Lansdown chair to quit after criticism from co-founder](0be8aef8-c4a9-4428-80af-0c8739e1d062.md) · *ft*
 - [Why China’s economy needs a plan B](1bbb4a76-d88a-4796-8f26-52bb070b558e.md) · *ft*
 - [UK government has ‘mixed scorecard’ on levelling up admits adviser](e1875c2c-93bc-4a7f-b04a-cd0a6155f6d1.md) · *ft*
 - [Europe faces winter gas crisis if Russia halts supplies, IEA warns](ef5ba007-0d92-4edd-8ec7-b86f792d98b6.md) · *markets*
@@ -86,8 +93,13 @@
 - [Economics class: Why China is flirting with deflation as the west battles rising prices](9f9ba4a2-4604-49c6-98e8-9c979f5af8be.md) · *ft*
 - [Emmanuel Macron opts for ‘stability’ as Élisabeth Borne stays on as PM](179ce994-d8fe-46ac-97ca-c09a449e1852.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](00154ff1-8e7e-448c-adf5-055b9929c2d9.md) · *ft*
+- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](00c4ce45-431f-4150-bc37-8fc6409ae565.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](00ebfdc1-3f20-4cfb-a91a-4598689e65bd.md) · *ft*
+- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](05c64cab-e668-4164-a190-45bd4fa496c4.md) · *ft*
+- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](0e3afd56-a25a-4bba-9302-5604bda630c1.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](13460e50-30ec-40de-b2b1-41a2dff84f90.md) · *ft*
+- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](13c1e02e-c027-4f91-88f2-d81f558a58e1.md) · *ft*
+- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](1baea02e-6cce-4861-8eb2-0a5f74168111.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](259c7679-a07a-47a2-8f9c-0376cd27431d.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](26d2d9e3-a27e-48c4-98df-687646f54880.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](297482dc-d3e3-4c51-a86e-501439c63189.md) · *ft*
@@ -105,6 +117,7 @@
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](7e4650df-4968-48b8-bd46-96e8115f3acd.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](a539214f-d89f-4e26-b7cd-3574f8c414a5.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](ad17d108-9ce5-49bb-b5fb-481fea06cdc6.md) · *ft*
+- [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](b3b12c39-8c20-486b-897c-1b322b1d5ed7.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](c4e59317-5077-4f7a-8b3b-442adc4f15aa.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](c92e00a7-449d-4d81-9c16-4b1e4ab3831a.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](cbc23209-af56-485b-a100-153665a1481b.md) · *ft*
@@ -119,6 +132,7 @@
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](f194dd6f-796a-4bde-9887-610e6ab64e9c.md) · *ft*
 - [Live news updates from July 18: BBC hires Deloitte to review procedures, Morgan Stanley profits fall](ffd09fda-3d32-40c4-bde9-b8cc3ff13b28.md) · *ft*
 - [FT Crossword: Number 17,471](b160988f-6a5c-42b7-8fc7-07955d87aca5.md) · *ft*
+- [UK to boost ammunition stockpiles by £2.5bn](03aae823-779a-4b65-9f75-0f388f7372ea.md) · *technology*
 - [Rolls-Royce in a ‘good position’ to develop small nuclear power plants](abf86513-424f-4759-bfdf-171e59f0df3c.md) · *ft*
 - [Harrods to launch private members’ club in Shanghai](ec6dd14a-e93b-48a1-9ac2-5a5a6d219713.md) · *ft*
 - [China’s corporate woes are narrower than ‘Japanification’ fears](ff8750bb-66c7-402e-8026-01a01560b915.md) · *ft*

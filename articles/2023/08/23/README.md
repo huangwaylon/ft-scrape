@@ -1,24 +1,89 @@
 # 2023-08-23
 
-20 articles · [August 2023](../README.md)
+85 articles · [August 2023](../README.md)
 
+- [Donald Trump ducks out of televised Republican Party presidential debate](31e1fd4b-ee7d-46df-a809-25f36f4494da.md) · *ft*
 - [Brazil’s congress approves looser spending rules in boost for Lula](2927921f-92bc-4975-bdbf-afda3f778966.md) · *ft*
+- [Property with perks: rich homebuyers embrace the branded residence](414cf869-0823-4331-9a59-62e30eb7406e.md) · *ft*
+- [How do I switch from a desk job to hands-on work?](e0258441-430e-40c3-bc1f-5afc984ce400.md) · *ft*
+- [The transfer of wealth from boomers to ‘zennials’ will reshape the global economy](63027e28-724a-40bc-a929-7dec5125926c.md) · *ft*
+- [Global stocks head for worst month in nearly a year](8894946c-0b0b-4f6c-8e2b-cd18fbbd73c6.md) · *markets* (equities)
+- [Did Binance miss its chance to rule crypto?](72cb2066-2a37-4b30-bc38-5d77b6d17961.md) · *markets*
+- [All eyes on Jackson Hole](85df43cb-c4d6-4f30-9614-d0f901130072.md) · *ft*
+- [New bacterial ‘dark matter’ offers hope for a drug-resistant world](a8d62524-3f3f-4d61-a27f-a689a13f9232.md) · *ft*
+- [The risk of an augmented doom loop for Europe](5098a302-2add-4d94-92ab-71d72f18f1f3.md) · *ft*
+- [Donald Trump’s Republican party debate no-show deepens rift with Fox News](2aa51903-0e79-486b-8920-dbeea87f746c.md) · *ft*
+- [What can my wife do about NHS workplace bullying?](ddc67a2a-2c86-4ca3-a4da-bdeaf7d5ca1c.md) · *ft*
 - [European crypto ETP inflows rise after BlackRock bitcoin filing](3ca11cd4-4de4-4354-b735-73db743a803c.md) · *markets*
+- [Mnangagwa’s presidency of Zimbabwe falls short of low bar set by Mugabe](6db84250-391b-48e4-a7f3-8a1ee3e42985.md) · *ft*
+- [Arm searches for growth beyond smartphones](0139781c-1db5-4104-bf4f-fdc087971020.md) · *markets* (technology)
+- [What the great EU patent fight means for global competition](ebd533a7-b8d1-4d51-bd2e-8288c60490d1.md) · *technology*
+- [Europe poised for arrival of ‘zero-day’ options](03aff5ea-b6ff-4494-83e4-b3862887f399.md) · *markets* (equities)
+- [In season — an Amy Hwang cartoon](0a9cc3fc-34c4-4826-b39c-98548f9cf1fb.md) · *ft*
 - [The red flags surrounding Arm’s IPO](1ac8df8f-5ead-4960-8f8d-86660397a8db.md) · *technology*
+- [‘Bridges with everyone’: how Saudi Arabia and UAE are positioning themselves for power](3889c33d-4830-407c-a3f6-f9e3cfaaa35f.md) · *ft*
+- [Comedian Jenan Younis: ‘There are certain roles you are expected to play’](29fb7138-7d21-4cb0-8fcd-2b4ef2f6b7ef.md) · *ft*
+- [Ice drifting with the real Michelin man](1ebf75b5-74ff-43ca-8bfb-ae724bfcd23c.md) · *ft*
+- [Have consumer goods price rises peaked?](b92f4c2f-1320-41d9-9c56-a36e2ede4dda.md) · *ft*
 - [Pension funds shake off crypto worries with backing for broker Hidden Road](04090303-2b67-4567-82fc-cde5126bb85e.md) · *markets*
+- [Did Binance miss its chance to rule crypto?](8db8502a-4598-4161-9c2b-42b9ebf7d733.md) · *ft*
+- [Unions’ warning to Wall Street](e156e04c-114c-4591-b728-7b9ef9e97a21.md) · *unhedged* (markets)
+- [Well I would ask 500 times](7f5ad5fc-527b-4d27-9e4b-676e81671f32.md) · *alphaville*
 - [US stocks rise and bond yields fall ahead of Jackson Hole conference](bc090fc2-d433-4c8b-a440-cca29f6f9c73.md) · *equities*
+- [Russia fires ‘General Armageddon’ in Wagner crackdown](6c38ad79-a1f0-4a8a-aeff-b7c796427006.md) · *ft*
+- [Falling eurozone business activity raises doubts over ECB’s next move](44fef04e-0ebb-4ae3-bfbc-49c174d1db1e.md) · *ft*
+- [The ‘unbanked’ deserve as much attention as the ‘debanked’](747b6d27-46cb-4f7e-a617-f63249e5bd8d.md) · *ft*
+- [Summer fish pie with a kataifi crust — a Ravinder Bhogal recipe](df1ac40e-aecc-48f0-a1da-6aa58dab8412.md) · *ft*
+- [How corporate scandals get swept under the rug](75f53530-349d-43fc-81c9-dbe203f3134e.md) · *markets*
+- [BlackRock’s support for climate and social resolutions falls sharply](06fb1b85-56ba-48cd-b6f6-75f8b8eee7e1.md) · *markets*
+- [US student loans: consumer groups prep for a mortar boarding](91ea70dc-1b91-470b-b5bd-52978c431544.md) · *lex*
+- [New York and New Jersey have opened a new front in their eternal war](4796472e-59e7-48cd-a101-d2a8aac73132.md) · *ft*
 - [Alphaville presents: Pin the valuation on the electric vehicle SPAC](a2bf0a4c-10c3-4aab-99c5-7a645eb305f5.md) · *alphaville* (markets, equities)
 - [Seafood/Fukushima: waste water release threatens export trade](85638a78-398b-49a2-9df2-811b07141bbc.md) · *lex*
 - [Roche inadvertently publishes positive results from lung cancer drug study](b84e072d-4c90-4933-9484-198ed2d383e3.md) · *ft*
+- [Singapore seeks documents from banks in money laundering probe](a765d8af-33da-47eb-afeb-c4e2a784f5f9.md) · *ft*
+- [Vanguard share class monopoly faces challenge with unique filing](7775d435-7a14-43c1-86b5-d0a0a5eb0140.md) · *markets*
 - [US regulators impose tougher disclosure rules on private funds](7b31f328-27b0-4a96-8477-1aa2b6bd3ae4.md) · *markets*
+- [Qatar sovereign wealth fund to invest $1bn in India’s Reliance Retail Ventures](b3e8f81b-7468-45ce-b75e-25649f883578.md) · *ft*
+- [Next to Normal, Donmar Warehouse review — the Tony award-winning show pairs despair with razzmatazz](1722cc7b-f32b-48ed-9a37-d463146f2646.md) · *ft*
+- [Reckitt Benckiser: too many sterile quarters leave share price flat](641c2447-0628-403b-a4d0-977507287eeb.md) · *lex*
+- [Brain implants give a voice to people who cannot speak](ac5da810-5079-4f10-861b-273acbf09bb3.md) · *technology*
+- [Apollo sued over $570mn tax payout to top executives](715cb48a-a688-469b-9201-06f4f77ad297.md) · *markets*
+- [Bridge: One suit offers salvation; declarer exploits it perfectly](4fbe9ea3-eff0-473f-92ef-a41547ddd31e.md) · *ft*
+- [Workplace flattery gets you everywhere](402501f8-c48d-4052-a6c1-fd59ae7ce9cb.md) · *ft*
+- [Alison Rose eligible for £2.4mn from NatWest despite resignation](6f341619-2fd0-464a-a3fa-99b29cadb371.md) · *ft*
+- [Yevgeny Prigozhin in fatal plane crash, Russian officials say](812c9da3-80f2-4fe1-8fad-0b4441d1977a.md) · *ft*
+- [Principles for good industrial policy](8e4278a8-9f8c-42a6-8168-6d0b234a2d16.md) · *ft-view*
+- [Better: over hyped Spac deal has shaky foundations](9fd216b9-45d1-40f1-b026-4a62af6096fc.md) · *lex*
+- [Foot Locker cuts outlook with warning on consumer spending and theft](316005a1-1796-43f2-9573-16a2cf478689.md) · *ft*
+- [Mallinckrodt: legal rejig may slash $1.1bn from opioid victims’ trust](2e562bd0-5365-42c8-9fb2-fe6d5a803b19.md) · *lex*
 - [Republican candidates split over Donald Trump, abortion and Ukraine at debate](3a58cc7a-879a-4f50-9192-6bd81d83aa0e.md) · *ft*
+- [Wilko administrators warn of ‘likely’ job losses and store closures](43eddf02-613d-418e-ac8f-a07c87ef9ba4.md) · *ft*
+- [Rudy Giuliani surrenders to Georgia authorities in 2020 election case](73fcd7c6-2914-4c45-9f5d-4bc0d255f9b7.md) · *ft*
+- [Former BBC and New York Times boss Mark Thompson in talks to run CNN](f4883744-c530-420c-a0c0-99b0d690e5ae.md) · *ft*
 - [FirstFT: Wagner warlord Prigozhin in fatal plane crash, Russia says](71557c5c-6911-46cb-8b9a-c5479071bc9a.md) · *ft*
+- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](022356e7-d804-4fdf-91f5-57855be6bb35.md) · *ft*
+- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](102efa7d-79f7-4046-967a-44b580d93bd1.md) · *ft*
 - [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](2a2ffc76-bd58-4eb2-96ff-8d085bdf845a.md) · *ft*
+- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](2b6339b2-29e5-4602-b7d6-c086ee646b7a.md) · *ft*
 - [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](3284e923-d8dd-424f-a68b-d019382413fc.md) · *ft*
+- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](347e80bb-3ef1-4a36-850e-0ebbce7b0bd3.md) · *ft*
 - [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](34e52241-0f71-4b13-b254-ceb71465aff8.md) · *ft*
+- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](6facc3a3-d1f9-4f12-8998-bc40b0df8b7e.md) · *ft*
+- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](7f3ec7fc-5931-42a8-a515-490fd1ed05da.md) · *ft*
 - [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](9599933a-7d6c-4109-bfa8-9ee2af3448fe.md) · *ft*
+- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](a6bbf8f6-ad60-41b0-8c1b-a32fbeea5863.md) · *ft*
+- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](b1502ebc-f2e6-47ab-9750-6a57a2f82b50.md) · *ft*
 - [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](cff045ad-6c46-4869-9d9f-3ad2700bdcbf.md) · *ft*
 - [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](d249c05f-e3ea-4341-9f16-2c4ffbc6a9d0.md) · *ft*
+- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](e515d979-7e51-44af-bc0d-4525f9775960.md) · *ft*
+- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](e8e72564-add5-423f-b03a-80f9d8f55d51.md) · *ft*
+- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](ea7baa4d-0c76-44df-9b81-0bc876d522b6.md) · *ft*
 - [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](efa6b346-0f5f-46ec-9535-2a63a923d796.md) · *ft*
+- [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](f2b48319-e046-4c7d-abcd-dc83b05cca0b.md) · *ft*
 - [News updates from August 24: Brics invites six nations to join, Putin confirms Prigozhin’s death](f6947e38-f56a-45ed-a6d3-acd91fd3e771.md) · *ft*
+- [‘A signal for the whole elite’: the demise of Yevgeny Prigozhin](92ec0654-b426-438b-b8e2-390ebfb91671.md) · *ft*
+- [Letter: Time to flag up the merits of investing in Britain](b1261a7f-295f-4c88-bd5b-7581c97eb022.md) · *ft*
+- [Lockdowns cut infections during pandemic, UK Covid inquiry told](97847d9f-f5b2-4ed8-83f9-3bcfab7dac68.md) · *ft*
 - [Letter: Surprising how the Saudis spend their petrodollars](51c3b918-00ca-4be4-8c8c-78e1961cd2ca.md) · *ft*
+- [Banks agree near $500mn settlement in stock-lending lawsuit](7fc36e60-ab66-4c16-bcc8-2d77e08d1a57.md) · *ft*

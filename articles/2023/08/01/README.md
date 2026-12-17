@@ -1,22 +1,30 @@
 # 2023-08-01
 
-76 articles · [August 2023](../README.md)
+107 articles · [August 2023](../README.md)
 
+- [The factories on the front line of China’s economic slowdown](e9f5cdd9-7fb2-4425-bd32-30739e5819cb.md) · *ft*
+- [Booming markets neutralise impact of Fed's interest rate rises](a0b09091-5551-48d3-afce-de2287775e56.md) · *ft*
+- [Meta prepares chatbots with personas to try to retain users](fa76c8ce-cdfd-458c-baec-73dceb2d2ad5.md) · *technology*
 - [Sovereign Funds — Zongyuan Zoe Liu on how Chinese money talks](ff2d94e9-fa0b-4e3b-a248-afa2bb2e2653.md) · *ft*
+- [What Barbenheimer teaches us about the pointlessness of rivalry](425d1a9c-b8ff-4a17-8fb5-0ab7d11e3a3e.md) · *ft*
 - [‘Open science’ advocates warn of widespread academic fraud](fcad4a70-5ba0-4c42-bcec-332cf3b19f5d.md) · *ft*
 - [Koran burning unleashes fierce debate over freedom of speech](7c55a6ba-9934-4c77-bd79-febacf01a4f2.md) · *ft*
 - [Germany’s boiler ban will have ‘unintended consequences’, warns industry](01313136-7d2c-4e23-a746-7f9d0b1dddca.md) · *ft*
 - [New British American Tobacco chief calls for ‘better’ vaping rules](9b132079-6499-4f18-8a5c-78972a2ab817.md) · *ft*
+- [Top stock pickers hit by ‘tremendous’ amount of uninvested cash](e1e0f261-99d3-48b0-90a7-4f9ba3c03f3e.md) · *markets* (equities)
+- [Investors should still expect a bumpy road ahead](c9ff97b9-c485-494e-9474-6bb5507be554.md) · *ft*
 - [US faces hurdles in ramping up munitions supplies for Ukraine war effort](b2c89d88-3e71-4787-920f-5385236aa684.md) · *ft*
 - [What swimwear would Helena Christensen wear?](1d755c71-4a3c-49ff-a2d8-bd5771d82b21.md) · *ft*
 - [Allison Kirkby, the Glaswegian telecoms turnaround expert taking over BT](0ce9b517-3daa-4620-b7a3-7015fbfab787.md) · *ft*
 - [The Barefoot Billionaire embroiled in Altice’s fraud scandal](fcac0ad9-e50f-4054-a4bc-384421f172a9.md) · *ft*
+- [In search of British Columbia’s sea wolves](51d55b7c-2b78-42f6-816d-2f5a2a4528f8.md) · *ft*
 - [Tech cold war: South Korea pivots from China to US](c164c880-a832-422f-8fb4-29b2185d4982.md) · *technology*
 - [The lost world of Zürich’s émigrés: an insider guide](1001787c-1eb0-4c8e-8a2f-b939ecdd2726.md) · *ft*
 - [Peak social media: The future](49255fb4-44dd-4767-ae17-f8785122f577.md) · *technology*
 - [The financial advice we'd give to Barbie](b1f1b00f-7ad9-421e-8906-c0c5449aee7c.md) · *ft*
 - [Booming markets neutralise impact of Fed’s interest rate rises](00df89d2-43e0-4ba5-b39d-d020efd38e26.md) · *ft*
 - [HSBC to launch $2bn share buyback after profit boost from interest rates](efb868a1-cf83-4966-9bf0-ee7dd1b29644.md) · *markets* (equities)
+- [Dollar primacy and the web of global responsibilities](c649546a-b52a-4724-b0fb-ccdae13255a9.md) · *alphaville* (markets)
 - [SoFi is just a bank](4626899c-750c-4730-9bf0-dc29a20b7261.md) · *unhedged* (markets)
 - [FTAV’s further reading](cd28803f-ef80-4dc6-b887-84270c8107d7.md) · *alphaville*
 - [The financial advice we’d give to Barbie](7680dc1d-3e7d-420a-a8ab-0ec349bb1e97.md) · *ft*
@@ -32,32 +40,45 @@
 - [Metro Bank returns to profit on higher interest rates and cost controls](dfc0ea6a-24d4-4e99-913c-3591897db262.md) · *ft*
 - [Man Group shares tumble as performance fees and profits collapse](c7cdbfd1-f864-4a42-a145-a51c6c7aacd9.md) · *markets*
 - [Uber makes first operating profit after racking up $31.5bn of losses](dae2b90e-1ba0-4e8f-aabc-34aae4ca05d7.md) · *technology*
+- [Herbie Hancock at the Barbican — a master innovator possessed](2effa6c8-9dd6-4007-864a-c77769a0500a.md) · *ft*
 - [Eurozone unemployment rate hits record low](0da84bc0-9dcc-405a-abd7-e3aa48cc365f.md) · *ft*
 - [Reynolds at Kenwood — how the chronicler of Georgian England captured a changing country](12bf38df-500a-4a9b-85fd-ded139265e1e.md) · *ft*
 - [Greggs sales boosted by new openings but margin pressures remain](4a8188f2-67af-4761-951c-e9fba65f0225.md) · *ft*
+- [Wizz Air faces pushback on plan to give chief extra time to hit £100mn bonus](926cd391-198e-48ae-a7cb-fdea3e363fe7.md) · *ft*
 - [US tightens travel rules for Hungarians over ‘security vulnerabilities’](1bb25555-e2b8-4606-acb9-b69e719caa71.md) · *ft*
 - [France to evacuate EU citizens from Niger after military coup](a0001c8a-4405-4f82-9444-35924ab6838f.md) · *ft*
+- [Mainstream German parties have made it too easy for the far-right AfD](919fad77-3c02-443c-9016-9a6c351cbce8.md) · *ft*
 - [Three large UK lenders cut mortgage rates as inflation outlook improves](4d45fa8f-2d34-489b-82c6-23ad577fdc93.md) · *ft*
 - [Glasgow university spinout raises $43mn to ‘digitise chemistry’](be25204a-6ad6-4db5-bbf5-f819954d0ce5.md) · *technology*
 - [All That She Carried — the extraordinary history of a mother’s gift](c7551ac6-3ce7-4a41-8007-76cf62d4c52b.md) · *ft*
+- [Uber: steeper driver charges are only a short-term fix](e9eb7e98-c814-41d8-aa05-f7565ff55800.md) · *lex* (technology)
+- [Don’t worry, it was just a “scam”](bcd2a2b9-28da-4398-b01a-0b5c1b3423f2.md) · *alphaville*
 - [Roger White/AG Barr: veteran bosses show how to beat the averages](e9c70383-eb1a-4aec-99c0-8d0d9645ba84.md) · *lex*
 - [Daniel Křetínský in talks to buy unit of ailing French tech group Atos](1b6d4c2a-ff4e-461d-9a74-ac5ae2c4c6b9.md) · *ft*
+- [HSBC: Quinn’s defence of the universal model is paying off](26fede07-295e-4c10-8822-c62d276082e5.md) · *markets* (equities, lex)
 - [Wirecard’s auditor EY was too gullible, Singapore suspect claims](db9fa3d7-11da-476e-beea-d5ed0ad137ed.md) · *markets*
 - [The bar bringing indy mixology back to Mayfair](071db6e5-9656-46ee-b006-466110b76f7a.md) · *ft*
+- [House committee quizzes BlackRock and MSCI on China investments](571db526-d184-4e60-b8a5-30a77d9e3eea.md) · *markets*
 - [Scotland’s crackdown on short-term rentals leaves landlords fearing for their future](ea207185-dffd-4633-948d-9de554d1ce2a.md) · *ft*
 - [Labour faces test of by-election appeal in Scotland after ex-SNP MP ousted](1c3dd673-608f-43c9-8713-6c361ad78023.md) · *ft*
 - [French newspaper faces mass departures over appointment of rightwing editor](24e4d6f1-429f-49a7-be39-cb8e0442e99e.md) · *ft*
+- [Niger coup highlights west’s failing policy in the Sahel](e914c375-7c08-4d3a-8cf1-aae83ee3b74f.md) · *ft-view*
 - [Sarah Breeden appointed deputy Bank of England governor](ca49c4d3-e79a-43e8-b4fb-0114b6bdc20a.md) · *ft*
 - [Molson Coors capitalises on Bud Light backlash with record sales](d044f8ed-19dc-4422-9d73-d380044f6b19.md) · *ft*
 - [The case for a soft landing](d9177d21-665a-4ff6-b8d4-727674f2ba83.md) · *ft*
 - [Cheshire investment group heads for $1.6bn NY listing with Michael Klein](267caa3a-a921-487c-a0a5-f7ae819865e6.md) · *markets*
+- [Donald Trump indicted for ‘unprecedented’ attempt to overturn US election](f53a9be4-adf4-4774-b5c1-0c81791e4c96.md) · *ft*
 - [The case for a soft landing](915d84d0-4dcd-40fb-b5aa-ef9476a14c76.md) · *ft*
 - [Fitch downgrades US on ‘erosion of governance’](a7dfd132-ba8c-481f-aa7a-2f0731751559.md) · *alphaville*
 - [Best of: Why we love to hate the middle manager](46942920-4cf1-4bff-a62f-88a3a5365dd1.md) · *ft*
 - [Correction: Adri­ana fish­ing ves­sel](0801dcdb-e6a5-406e-81a0-7637e12e15fb.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](010fdef5-cdca-4784-986b-b5d122bb1233.md) · *ft*
+- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](03027f8e-e67e-4f44-a6b9-4608a89dfb05.md) · *ft*
+- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](0333e473-c646-46c0-a6d8-d91886d6fcfa.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](0aa2ad1b-9a0e-4d0a-b1de-c3c87668f795.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](12feb7b2-f303-40f1-a548-ada1620fefcb.md) · *ft*
+- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](13ecb303-a8cf-4727-bc51-5bcf51ebeaa2.md) · *ft*
+- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](1687ce7d-19ed-4628-80cb-d2f95a397b7c.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](1ddd1396-bd68-4c51-98f0-f0cef52983c5.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](27b7a4cf-639f-4830-a385-c3382e3e521e.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](514b19b2-c951-4cb4-b45f-9dde6b16db7d.md) · *ft*
@@ -65,11 +86,17 @@
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](58dd1b12-42f7-46a5-babb-85acbc5a0cbf.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](5bcac55e-678e-4665-abcd-a242497252b6.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](6170a464-718d-4364-a7ae-c6b5bbe5d0a3.md) · *ft*
+- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](62eb4e8e-0454-47b4-b6ec-563f57eb2599.md) · *ft*
+- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](6f66de51-0d9a-4893-8144-d5fd6fa9c049.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](829b4458-e2a0-4cfd-a501-16295827814b.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](8d0b4fa7-4635-41f6-8d37-bfc6260e0f65.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](8ef0a170-0855-4048-b581-bd0a8fe14f05.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](930c653c-8729-4336-b534-084c5ccd93e1.md) · *ft*
+- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](9915ceaa-0732-41e6-9b21-535989be57fc.md) · *ft*
+- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](9a652a1a-3e1f-4cd9-b25b-87e66a8f9ffd.md) · *ft*
+- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](9b3bfc2d-45cb-4cf4-9e8f-a6a94e90dd3c.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](a4c039c9-cdfa-4280-9df8-76a7000fff3d.md) · *ft*
+- [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](a99ca62d-658a-4a06-ba81-f1d0a062de33.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](d4ee9f5f-ad64-4b1d-ae08-a80abec57a61.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](db03def5-b6d8-483b-9603-2e1cdae2c508.md) · *ft*
 - [Live news updates from August 2: Oxy profits plunge 83%, Russian attacks on grain silos push up wheat prices](dc10a1e2-7f12-4a30-bf4e-1fb72ca74f09.md) · *ft*
@@ -77,4 +104,8 @@
 - [Letter: AI speak is chilling](2f9a6a49-9269-4769-b812-2881c00d4227.md) · *ft*
 - [Letter: Centrist approach won’t solve world’s problems](fe05e4b1-f488-445d-b44c-0651c40a156d.md) · *ft*
 - [Letter: Modi would happily wear ‘illiberal democracy’ badge](e339ecca-e418-4d78-86c6-9e73547df08b.md) · *martin-wolf*
+- [FT Crossword: Number 17,484](dcd50bcb-39cc-45a3-a05c-4d8cbb02507e.md) · *ft*
+- [Letter: Energy certificates used for political expediency](8b855cbd-8438-4a16-8d2b-d8e4a29dc4b7.md) · *ft*
+- [Beijing must start spending to secure China’s economic future](9f3194e1-668e-4bed-bc71-41bb6292ddb0.md) · *ft*
+- [UK to back plans to speed up construction of power networks](9cf0c851-7980-4380-b9b5-78cbb7cfa4db.md) · *markets*
 - [Foreign Office report reveals ‘grim’ human toll of UK’s overseas aid cuts](dc616147-dc2e-402d-811c-8cfb59f53725.md) · *ft*

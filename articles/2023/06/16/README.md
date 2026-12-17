@@ -1,6 +1,6 @@
 # 2023-06-16
 
-142 articles · [June 2023](../README.md)
+143 articles · [June 2023](../README.md)
 
 - [Partygate report finds Johnson deliberately lied](4b7fe76a-d3e9-4775-a13b-eb8b7cd47fdf.md) · *ft*
 - [Three Arrows Capital’s NFT collection sold for almost $11mn at auction](9f6afce5-3a69-4f17-83e1-96ab1e9818c9.md) · *markets*
@@ -81,6 +81,7 @@
 - [Number of UK graduates repaying loans rises to 2.5mn](aa132052-dc9e-44ce-bde1-6008a1ed00a3.md) · *ft*
 - [Disapproval of Russia in former Soviet states is rising](70452a40-ef50-428c-b103-d05eb5e4516b.md) · *ft*
 - [Nadine Dorries: ‘I’m actually smarter than these guys in No 10’](4f3d3cb2-2a28-4df5-a650-2b4c4c8b0698.md) · *ft*
+- [Consultants will have the last laugh from the EY fiasco](3866996f-b653-45ed-ab01-edc51dd063b2.md) · *technology*
 - [Ex-head of police watchdog for England and Wales charged with rape](5bd2da56-2173-42a0-b6d6-db45ee24876f.md) · *ft*
 - [Cineworld bosses secure near $35mn exit payout](26dfe7e1-a0f9-43b9-9fad-9a839fcca2c3.md) · *ft*
 - [Cryptofinance: Arrested Development](bc803aa7-8d6b-4fcb-a632-88714a5dde7d.md) · *markets* (technology)

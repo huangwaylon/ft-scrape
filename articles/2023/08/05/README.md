@@ -1,8 +1,9 @@
 # 2023-08-05
 
-26 articles · [August 2023](../README.md)
+27 articles · [August 2023](../README.md)
 
 - [Cheap deals and weak lira boost Turkey’s tourist appeal](aec6d240-c2b6-4836-988c-607659d70a79.md) · *ft*
+- [Rishi Sunak’s Brexit climbdowns rile Eurosceptic Tory MPs](22b6adac-478e-41ae-812b-a6aab64eeb07.md) · *ft*
 - [Something for the weekend: a Hollywood moment](752a8503-1a87-4ffe-bef1-2fbfc0e6e966.md) · *ft*
 - [What to drink at a dinner party](b31ce09e-6909-4600-a87e-7942a84b1439.md) · *ft*
 - [Illustrator Fee Greening: ‘I have delusions of grandeur about paper’](dc721297-f19c-4497-a67a-10e9d43de442.md) · *ft*

@@ -1,37 +1,88 @@
 # 2023-08-22
 
-33 articles · [August 2023](../README.md)
+84 articles · [August 2023](../README.md)
 
+- [Donald Trump says he will surrender to Georgia authorities on Thursday](c9ae8ce4-e281-43ba-a262-9ef8949e6172.md) · *ft*
+- [Thailand’s former PM Thaksin Shinawatra jailed after return from exile](4ef9ba75-21a4-4b06-b486-25e094d07dd3.md) · *ft*
 - [The perils of investing in a boutique winery in China](8576ecef-844e-407d-8920-eef8729799f6.md) · *ft*
 - [The quantum revolution: Live at Founders Forum](53b853a0-315a-4496-a92f-e2d224525330.md) · *technology*
+- [Extreme renting: how rising rates turned the screws on tenants across Europe](2748d160-03ee-433c-b822-6c07918d1797.md) · *ft*
 - [How fast is my plane going?](bd7026c0-d27f-4861-bf73-8d20e1cd57ca.md) · *ft*
+- [Eurowhiteness — the limits of European solidarity](0897e2a8-41a1-4031-9e1c-8dc47c954a21.md) · *ft*
+- [Taiwan bourse launches ETF portal as investor demand surges](0bde82c0-0b6c-42d4-81c4-cd4091dc023f.md) · *markets*
 - [The autumn/winter 2023 fashion trends to know](ea331f3b-9b6d-4995-8258-16726f689661.md) · *ft*
 - [Novelist Ottessa Moshfegh finds joy in simple clothes](aab56e1c-ecc3-4847-add1-6b00c20376a8.md) · *ft*
+- [Brics bank strives to reduce reliance on the dollar](1c5c6890-3698-4f5d-8290-91441573338a.md) · *markets*
 - [CEOs extol benefits of AI on earnings calls but not in official filings](717dfab8-973e-416b-aac6-24c5c9cb1fe8.md) · *markets* (equities, technology)
+- [The Quantum revolution: Live at Founders Forum](1b6a8dac-71ba-4361-b97f-3ddee63e0f33.md) · *ft*
+- [Leadership skills neglected for too long, warns UK management body](815a27a9-aaa8-4d50-944e-cf3f9393c3a7.md) · *ft*
 - [Author Ned Beauman: ‘If I’m out I’m wearing Rick Owens’](22cf9bac-67e4-4ea0-9d24-6532248ede8f.md) · *ft*
+- [The minimum wage has passed the high inflation test](563779a3-a16d-468b-bbae-c0a6edff9ce3.md) · *ft*
 - [Why pixels are popping up in fashion](a7ebbe0f-c1ea-41e8-9d81-29184eb3680e.md) · *technology*
 - [Dior’s Kim Jones on fashioning ‘The Waste Land’](12bde9c8-0b32-47af-a832-e270b15eb22c.md) · *ft*
+- [The economics of acting](227f8df9-e486-400c-a744-775cab5db38c.md) · *technology*
+- [Grace Wales Bonner on James Baldwin, Paris and bringing an ‘Afro-Atlantic spirit’ to luxury](531bc772-76dd-411c-8ea4-e66a85e4de7d.md) · *ft*
 - [China’s interest rate caution shines light on $56tn banking system](01d9f682-d967-488b-a532-5cc7627b02cd.md) · *ft*
 - [FTAV’s further reading](a945b4c6-6d8e-49cc-82d3-f4ca3c026110.md) · *alphaville*
+- [(3x3)rd time’s the charm?](0811f4ba-2db1-47fd-af09-ebbb41a4e339.md) · *alphaville* (markets)
+- [Microsoft significantly reworks $75bn Activision deal to win UK backing](ba6a13de-5318-4630-b8f8-9680d4529642.md) · *technology*
 - [Global spread of birth rate decline makes problem more not less urgent](d317a2eb-5cda-4955-b90d-ec4c6b86018c.md) · *ft*
 - [US bank stocks weigh on S&P 500 after ratings downgrades](d32dcce9-2aa7-454a-9b99-1fabacbc866a.md) · *markets* (equities)
 - [Engineer Wood Group lifts guidance after ‘significant contract wins’](2287b69d-e21e-4c21-8ec7-76b434fe0e43.md) · *markets*
+- [South Africa and China find common ground on Brics expansion](0bbc66ce-d3c0-45b4-967b-6f0bf4c59997.md) · *ft*
 - [23andMe: DNA testing kit company needs drug discovery](eeb86ea6-8398-4381-9534-f6778751dd6a.md) · *lex* (technology)
+- [Donald Trump’s absence set to divide Republican primary debate](d6f27f4e-dfa0-4501-97fd-c8deef4147a9.md) · *ft*
+- [Resentment makes the world go round](ffe9b555-fd6f-483c-90d2-6b2926351566.md) · *ft*
 - [Bomb Rush Cyberfunk review — snappy skater video game pays homage to cult classic](06ed05cb-4baa-418d-8065-5f8830970dc3.md) · *technology*
+- [Arm/SoftBank: even an army of underwriters cannot stand up $70bn valuation](7b3d59d4-4663-42f7-b44b-bf24bbecca40.md) · *markets* (lex, technology)
+- [It’s far too early to declare the end of inflation](c9915cd9-efc6-4d9c-99bc-22a0be14b48e.md) · *ft*
+- [Crypto has ‘amplified financial risks’ in emerging markets, central banks warn](dc6d7505-03b5-4cc2-8fc9-6e3ea2efa63a.md) · *markets*
+- [The Niger coup’s lessons for the US and France](ee6fb170-3284-46fa-9eb7-da64212c4989.md) · *ft*
+- [Japan’s release of radioactive water from Fukushima angers China](e7603aeb-e9a0-4500-9455-491e4fe00e01.md) · *ft*
+- [NS&I increases green bonds interest rate to 5.7%](57903a48-3613-4f25-8b54-87d47615f83e.md) · *markets*
 - [Network Rail faces court case over fatal Scotland train crash](79eb7366-1cde-4f11-82d8-c44b43e576f0.md) · *ft*
+- [Brics: the mighty dollar is secure for now](5ff9cb01-e4c0-4cc6-b6c6-9ccb3c3b11b9.md) · *markets* (lex)
 - [Is sterling spent?](aec06a7c-24ab-4cb3-ba48-129f8b23a6c2.md) · *alphaville* (markets)
+- [Chess: Magnus Carlsen is level against Indian teenager in World Cup final](b5bb2613-fe5a-4da0-b016-f6256ea051b9.md) · *ft*
 - [Time:Spans festival, New York review — cutting-edge music gets 20th-century grounding](d5be3946-4305-437a-9445-0427091ec55c.md) · *ft*
 - [Axel Springer settles lawsuit against former Bild editor](f1995bd3-95e2-4ed5-b713-1b706febe824.md) · *ft*
 - [‘Modestly beautiful’ Rutland hit by rising interest rates](e3218d00-73fa-4bd8-9b97-49f0328bd727.md) · *ft*
 - [The Garden of Words — oddballs collide in evocative anime drama](dd2a322b-b5ea-4d2a-aef8-6a187bfbe0e2.md) · *ft*
 - [Teva Pharma: generics titan attempts to put the stopper in legal problems](bc894edb-fad0-4f94-9137-237e1cd276cc.md) · *lex*
+- [UK to proscribe Wagner group within weeks, say government insiders](2a40078d-b3b2-41ce-88f9-c792c24216db.md) · *ft*
+- [Spain’s opposition to have first shot at forming government](82662de3-b00a-4315-a9ca-27eb8df4027f.md) · *ft*
 - [Money Clinic introduces Unhedged: Hot new bad idea](88a672e6-f24a-4c65-b16b-32d91c8e11e2.md) · *markets*
 - [US tells China to be more transparent with economic data amid slowdown](bfb48092-b235-4d30-a1d6-7a600e61cb53.md) · *ft*
 - [Why we’re so f***ing angry at work — and how to stop](a6fe9533-973a-46b5-8678-094b6b19040b.md) · *ft*
 - [Why we’re so f***ing angry at work – and how to stop](5a53a7ac-f7f5-4041-b2ef-f0f92ac1011c.md) · *ft*
+- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](08263bf2-c7b8-4856-8b03-a17b49164afe.md) · *ft*
+- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](154abe2e-4e45-42b4-840e-9903b21fc689.md) · *ft*
+- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](159cb16e-9600-427e-b26e-8ed38d7ddef7.md) · *ft*
+- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](2d9d9f14-c22d-4dd4-8fd7-79a38cc4f217.md) · *ft*
+- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](2fd1cbae-ca8c-40e4-a457-9138c82e33b3.md) · *ft*
+- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](30e1ebf2-772c-456f-8e67-e81a4108c438.md) · *ft*
+- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](3b7a903f-5767-482c-8a64-044b43596a44.md) · *ft*
 - [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](56fc4c10-12cf-433c-98c9-f63f0b8c2c57.md) · *ft*
+- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](68f6bc18-f577-445b-9f1f-e76376cc38f0.md) · *ft*
+- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](6f15ebc0-1871-4d24-807d-238357453a4e.md) · *ft*
+- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](721c9970-5de7-474a-ace6-14fedfa5f6a7.md) · *ft*
+- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](7af5f5a6-a886-41f1-8ede-f9893bbdb4a7.md) · *ft*
+- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](7ec48ad7-e8b6-423d-b60b-860cea3e9a48.md) · *ft*
+- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](8fb17700-2e5a-4e4c-b2e6-48da9f8fdf2e.md) · *ft*
+- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](91527c7c-d5f8-4c39-b4e3-2c7c95d5a158.md) · *ft*
 - [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](9a9a8f45-0c0c-4275-b2ee-7f8ee2e93ee8.md) · *ft*
+- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](9fc4419a-0ff9-47d2-8a41-0081da5136bd.md) · *ft*
+- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](a16fe617-9ad9-4c58-a2f2-b088ac984760.md) · *ft*
+- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](a27351fb-82e0-4146-8bd3-17a409ecd66d.md) · *ft*
+- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](ac019c98-87be-4db7-8cec-25a91920d621.md) · *ft*
+- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](b4d478cb-4018-4b0d-a4a6-eb00ae9346a7.md) · *ft*
+- [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](d4441a97-1835-46e9-9ca2-ff9c09019b04.md) · *ft*
 - [News updates from August 23: Plane carrying Prigozhin crashes, Nvidia beats Wall Street estimates](db6c02c3-4f5e-4c7d-8f6c-2d0d9f971ea3.md) · *ft*
+- [Prosecutor-turned-president looms over South Korean business](97109753-323a-40be-9336-d24be826a6d2.md) · *ft*
 - [Saudi Arabia consulting boom bolsters PwC’s UK partner pay](9a1edbb4-8982-4a07-86ab-b9e5e262fbf1.md) · *ft*
 - [Letter: Children will have little truck with AI babysitters](241cf7ee-6393-4553-87f1-477c48d07b93.md) · *ft*
+- [FT Crossword: Number 17,502](da33af25-d8b9-447c-bf48-32045382cb39.md) · *ft*
+- [Letter: A US Guy Fawkes: toupee, orange face and red tie](d4e54219-b385-4818-8fa1-581f46115fdf.md) · *ft*
+- [Letter: Hain’s overseas territories jibe misses the real story](5b1ca5a2-74a0-4451-921d-fa0712129c8f.md) · *ft*
+- [Letter: Cripps’ words on coal and steel pact still ring true](b5a78406-526c-4484-ab7c-c83e96ac97ec.md) · *ft*
 - [Letter: Justice requires states to match words with action on corruption](3b9f40df-f3a9-4dae-8776-831a23739bbc.md) · *ft*

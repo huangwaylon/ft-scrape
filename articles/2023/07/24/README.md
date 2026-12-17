@@ -1,32 +1,42 @@
 # 2023-07-24
 
-101 articles · [July 2023](../README.md)
+138 articles · [July 2023](../README.md)
 
+- [How Deutsche Bank’s 13-year attempt to kill off an IT system finally worked](bb246f41-4e67-41c5-ae05-7bf1fae45f67.md) · *ft*
 - [Letter: Race to zero must be fair for other countries too](7a4dc8f3-c0ff-4bd7-a51a-1b3c19ce352c.md) · *martin-wolf*
 - [Letter: Nanny state claims ignore hypocrisy over corporates](f1d33144-b134-41a0-85bf-e54b9e0a41a8.md) · *ft*
 - [Letter: Macro stewardship holds key to climate action](b36ebf0f-287b-4e84-bc67-864bec8130cb.md) · *ft*
 - [Letter: Recent defence spending increases are not enough](e1997d2f-4aaf-4a0d-ae76-f40f585cc4b5.md) · *ft*
+- [Letter: Reagan-era beneficiaries put to the test on taxation](80d0465f-3b2b-4568-b191-e1af3b568707.md) · *ft*
 - [China sounds out foreign buyout groups over boosting inward investment](da77a8fe-fbb7-4787-8f1c-eb78dffe0a8f.md) · *markets*
+- [It’s getting to a point where a business can’t even greenwash anymore](cc3f309b-b7d0-4822-af39-bf2474360b22.md) · *ft*
+- [Is the UK economy still a global outlier?](9d6de7b3-a31d-465b-b61b-e0a0f81ceb4a.md) · *ft*
 - [Cait Hewitt: ‘I hope the era of aviation exceptionalism is over’](add3e6d8-21b1-46c7-b821-66678f4ea17c.md) · *ft*
 - [Letter: Irish neutrality move creates UK conundrum](7ef674ca-01ea-4e18-ae02-74bcad43b28b.md) · *ft*
+- [Letter: CEO bonuses don’t help with succession planning](f92fba49-5bb6-4aab-80fd-c0c19cdec6ca.md) · *ft*
 - [Letter: University degrees are devalued in minimum-wage job market](7d3d45d1-d1bd-44ea-b0d2-cf1368f34b40.md) · *ft*
 - [A missed shot for women’s football](e508cdcd-66e8-4edb-9433-620d3d5cefa5.md) · *ft*
 - [Australia ETF assets surge to new record of A$150bn](b37d3025-4f4c-42ec-a37b-284c597fcbd5.md) · *markets*
 - [How the sky became the limit for France’s Rafale jet](28753610-444d-46b6-9e39-abdf7d6c83ee.md) · *ft*
 - [Federal Reserve to signal it is not done yet on interest rate rises](337b80f1-a52b-4a27-bd68-76ac7029292f.md) · *ft*
+- [US battery start-up bets on Germany amid fears over Chinese dominance](d9640938-f177-485d-88f2-1ee1b7c306d9.md) · *technology*
 - [Ukraine war casts a shadow over Vladimir Putin’s summit with African leaders](c4df66ad-4353-4b22-86b8-1207329fe36a.md) · *markets*
 - [Does the yeti exist? A new podcast joins the hunt — review](ab358a49-3086-4e09-91fb-2d2b4877d93f.md) · *ft*
 - [Mediobanca makes bet on London with start-up venture](2c3f1f1e-6525-4ac5-bdcd-8b023acc2f27.md) · *technology*
+- [A missed shot for women’s football](918e8a92-b4c5-457f-8e8d-08811cbd2b2f.md) · *ft*
 - [The UK and EU are discovering a post-divorce harmony on regulation](8ef7c2c6-7eaa-4e30-bf27-49995ec48829.md) · *ft*
 - [Thaddaeus Ropac interview — from baffled boy to global gallerist](442b3e9a-bc79-4a7e-838d-7e5b04a2e757.md) · *ft*
 - [US junk loan market hit with flurry of credit rating downgrades](53070419-cbfb-4f83-91b3-07f7460b5417.md) · *markets*
 - [The cost of living crisis is no reason to buy now, regulate later](fbd79070-9ce3-495b-b426-bc5a2be64d3e.md) · *markets*
+- [The Federal Reserve needs to stay put on rates](de63c1b2-a65f-479c-a916-2fee4c40fcd1.md) · *ft*
 - [How China’s military is slowly squeezing Taiwan](f7922fdb-01bf-4ffd-9c5c-79f15468aa71.md) · *ft*
+- [UK regulator drops market abuse probe into former NMC Health boss](e541481f-2604-4b28-8c34-e75cdf7b91b6.md) · *ft*
 - [NetEase’s ‘Eggy Party’ success leaves gaming rival Tencent scrambling for hits](335192d2-5d62-4cb4-aae7-fd31950393a1.md) · *technology*
 - [The rise of AI forces us to reinterpret our human intelligence](dbe9be14-b94e-484e-accb-c135f7527fa4.md) · *technology*
 - [Best new thrillers — a female serial killer and menace in mid-air](90ce7c26-2f70-4243-98f3-796d6e8d66e6.md) · *ft*
 - [Adidas scores a hit with first batch of unsold Yeezy shoes](e904ca26-441a-490e-aa3a-905579a7534b.md) · *ft*
 - [Regional CDU leader calls for Germany to restrict right to asylum](af6def2d-c876-45fa-938d-c4fbf9603263.md) · *ft*
+- [Argentina to weaken peso with trade taxes in bid for IMF funds](bd7864f4-2712-4590-a7e2-aaed9c09f8cf.md) · *markets*
 - [Asset Management: Hedge fund billionaires cool on DeSantis](d0e6ff9d-397c-4771-b50f-bac28a682992.md) · *markets*
 - [What Spain’s messy election result means for Europe](e2197f9b-9554-4915-a0d9-2e2897438471.md) · *ft*
 - [FTAV’s further reading](b582e39e-9894-411d-8771-e7ed4b762e43.md) · *alphaville*
@@ -34,20 +44,26 @@
 - [Sam Altman’s Worldcoin crypto project begins international rollout](b7a867f4-2462-4d1b-a805-b821bf0804f6.md) · *markets* (technology)
 - [Ryanair early summer profits nearly quadruple on higher prices and booming demand](b6fbbfde-a57b-4006-b44f-d429b47ad6d7.md) · *ft*
 - [Chinese property stocks fall despite Dalian Wanda avoiding default](f1022f0e-c137-4d4d-a854-64bfd2dc783c.md) · *markets* (equities)
+- [US stocks edge up as investors prepare for earnings and Federal Reserve meeting](d05c687f-1db9-4b37-9c78-cf6f3ce20668.md) · *markets* (equities)
 - [Leading Israeli businesses to strike in protest at judicial reforms](f0f4ada4-5cdc-4bd8-b78a-dee1f709b7ad.md) · *ft*
 - [Julius Baer pulls in more than $10bn after Credit Suisse collapse](c95123b3-41b0-405d-8edc-369ee5fd7ba1.md) · *ft*
 - [Bain Capital buys Gautam Adani’s stake in shadow bank](4ff28639-3db2-4401-a8c2-20e52e1cbd4f.md) · *ft*
 - [Labour’s Uxbridge defeat draws political strategy into spotlight for Keir Starmer](223c9e8e-889d-429d-9f6c-ef655826e495.md) · *ft*
+- [German opposition leader sparks anger as he eases stance on far right AfD](cbae9811-950e-4565-b338-27922f081cb6.md) · *ft*
+- [UK economic activity slows as rising interest rates hit spending](d09a949d-803b-493c-aebd-5fb707f428d5.md) · *ft*
 - [Shares in Martin Sorrell’s S4 Capital tumble after profit warning](808f5b2a-8321-4990-81e8-79522d046236.md) · *ft*
 - [Eurozone economic downturn deepened in July, business survey indicates](69c32792-8759-409b-9ad7-f094b5a508ab.md) · *ft*
 - [Atelier Vime’s Provençal shop returns for a sublime seasonal outing](f1689036-132c-42fd-b658-0527c87e16ef.md) · *ft*
 - [Spain goes into political limbo](8956f780-1a47-4a09-9127-bbf6fa9203db.md) · *ft-view*
 - [The women who make the watch industry tick](ab17285c-a03b-4fd2-afba-b696c60c864d.md) · *ft*
+- [The green treasure chest buried in Ukraine](ad32d42e-d75e-4344-9e51-623616b2b0e3.md) · *markets* (gillian-tett)
 - [Vodafone revenues boosted by price rises as turnaround continues](66ab0212-409f-41ba-9350-1cb09e2cd158.md) · *ft*
+- [Global food crisis that resolutely fails to happen](d5ebcfa5-b4ce-4774-a4f3-5adc07161791.md) · *markets*
 - [Pulp at Latitude Festival, Suffolk — triumph of pop’s outsiders](7fd3d193-9acc-4b71-98e3-29cc5072366d.md) · *ft*
 - [Repatriation flights begin for tourists stranded on Rhodes](a617fd90-0f4d-43a1-bcba-a8c9b5167e74.md) · *ft*
 - [Israeli parliament approves first part of judicial overhaul](eac2b063-2f22-4149-99b2-dda967872cd9.md) · *ft*
 - [Ukraine’s frustrating summer](e6e920ff-6133-4356-8666-4ba83e1992ee.md) · *ft*
+- [Drones hit Moscow buildings and weapons store in Crimea](955ab381-03f2-4204-be0e-54003adae34d.md) · *technology*
 - [Why is there so little storage in modern homes?](600493e5-51fe-430a-bc99-3556ada308b8.md) · *ft*
 - [Twitter/X: maverick rebrand leaves Musk with a cross to bear](26ad7a3c-6a8a-4a8d-b25f-b58079aab675.md) · *lex* (technology)
 - [Gatwick airport set to avoid strikes in peak summer travel season](ccd17bfa-a510-4b9b-a6ce-84342c62e46a.md) · *ft*
@@ -55,8 +71,10 @@
 - [A few charts about disinflation, liquidity and gravity-defying stocks](8443bda8-fcc8-4ac8-8103-f07a0619b743.md) · *alphaville* (markets, equities)
 - [Rishi Sunak signals he is ready to soften UK green policies](32a89204-0df8-4de1-a2dd-ab73c9cce202.md) · *ft*
 - [Memo to Sadiq Khan: here’s how to redesign Ulez](c476db8d-ab81-4936-855c-89033d60abc2.md) · *ft*
+- [Julius Baer/Credit Suisse: wealth manager is unclear fallout shelter](d12c8261-8184-49b3-8183-0de3e1cf4999.md) · *lex*
 - [Antony Blinken & Gina Raimondo: To shape the future of AI, we must act quickly](eea999db-3441-45e1-a567-19dfa958dc8f.md) · *technology*
 - [SoftwareOne/Bain: board hostility remains bane of bidder’s life](476354ed-cf98-47db-bd8f-45d273338af5.md) · *lex* (technology)
+- [Paris l’Été festival — dance keeps the French capital alive](ea50120a-f35d-4468-9ba7-c041cda4e5a2.md) · *ft*
 - [Hedge fund Sculptor agrees $639mn takeover by Rithm Capital](3ba552e6-541a-4f18-9898-5062578f9736.md) · *ft*
 - [Saudi football club approaches PSG with record €300mn bid for Mbappé](3fd7a9a3-0856-4aae-8e3b-8ddcee2ca304.md) · *ft*
 - [Credit Suisse fined $388mn over Archegos collapse](bee46da8-6677-4ecd-9e27-9a3760737d9f.md) · *markets*
@@ -65,7 +83,10 @@
 - [Housebuilders cast doubt over UK government plan to deliver new homes](38b9bf3e-a4ee-417e-a192-b2e2e5f0e63d.md) · *ft*
 - [The logo of X, formerly Twitter, wasn’t actually stolen](da262b2a-f39a-466b-9b2f-2f8fa84f0117.md) · *alphaville* (technology)
 - [LVMH becomes late addition to running order of Paris Olympic sponsors](07ac19d4-c5af-48b3-8b45-284d82f649ad.md) · *ft*
+- [FirstFT: US security officials scrutinise Abu Dhabi’s $3bn Fortress takeover](f85a0c7e-597e-41d3-8e73-1486484b1a62.md) · *ft*
+- [Chinese base in Cambodia nears completion in challenge to US naval power](cec4bbb9-8e92-4fc1-85fb-ded826a735c5.md) · *ft*
 - [Biden administration sues Texas over floating border barrier](203b9962-b0f7-4979-b81d-660fdc56ab75.md) · *ft*
+- [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](0196ed9c-0456-4b8a-8516-678173492ffe.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](084ce306-c606-4aac-bad7-771b293e4fc2.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](107a58bd-7ae8-4e3a-ae5b-9fae8627e45e.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](11ee96de-5ef3-489d-ae14-f5f4f1818c7a.md) · *ft*
@@ -74,23 +95,37 @@
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](201d3c75-bf0d-413c-adf7-abcbdf3aa8ef.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](22d1acd3-4565-4151-aba8-1b7ccd74339c.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](2470f655-ff93-4a75-88f6-34c2edbb0623.md) · *ft*
+- [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](24aed250-614d-40d2-9326-f53424f911dc.md) · *ft*
+- [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](2e5fdae4-9817-43f2-a3f1-36a428586a7c.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](37e397c0-4f27-48a3-b82e-1ada7066a712.md) · *ft*
+- [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](38feb2f5-7807-4ccf-b564-cbbdf2c0e362.md) · *ft*
+- [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](431029bf-0e99-45d3-983b-caa53639e2e7.md) · *ft*
+- [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](4fac5a0b-4909-4f80-8224-1c35e272920c.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](5334820c-e7f2-41c4-8228-3580d0fac83f.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](5ef61c78-5948-4ed4-9740-2ef0b809d8ac.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](607015e9-e0b2-46bc-9511-770f950e7b69.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](66d4b1d4-3b4e-4986-a8c9-50fbf3d983ee.md) · *ft*
+- [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](69320d5c-1e06-4ab2-9bf6-5dc3d0341045.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](6ab3e39a-44f8-4e13-a3c9-80748001c094.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](76e9c420-4f91-44fa-a419-155c1a9092d5.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](7d6bc7fd-107d-4de2-9338-781a1cc868c6.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](8bac8173-cdbf-400d-9e11-3da61f1ee6a3.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](9763e759-697d-43f1-a321-0854ddd70db3.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](9c3b9c0f-1aa3-497e-a30c-73bba071dfe6.md) · *ft*
+- [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](a5869e70-dd70-43c5-861f-f568908dfd78.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](a65d6951-3257-4fec-9796-8c6f0199ecf3.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](aae9d804-3fd0-4350-a35a-747da4ac92c6.md) · *ft*
+- [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](b66f415d-690e-4b70-b2a5-be92a58ed6aa.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](bae66f2e-a6d4-414f-b679-7b6e1e92ad8a.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](c819fbde-6d0f-42d8-9590-aaae7aae2cd5.md) · *ft*
+- [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](d0e3b9f3-78d7-4453-a794-0b01cbbf192b.md) · *ft*
+- [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](dffddac7-6528-499c-bdd0-4f71a4d1aec8.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](e09591d7-c86d-4c9d-8a54-3f07d941209f.md) · *ft*
+- [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](e2bfef69-8fa4-469b-8222-d3de056368b8.md) · *ft*
+- [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](e7b29d0a-1683-4fd0-9178-e44ff61e8bfd.md) · *ft*
 - [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](e89bac65-14ad-4b66-9dd7-2d2fa94cbf2b.md) · *ft*
+- [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](fa57aeab-2cc7-4dd3-b8c4-a4d924fb8d4d.md) · *ft*
+- [News updates from July 25: Microsoft and Alphabet report rise in revenues, UK government faces £150bn bill to cover Bank of England’s QE losses](fae06876-6ac8-4ef8-b005-b0dd27433cb2.md) · *ft*
 - [FT Crossword: Number 17,477](d265a5c1-5328-4d12-89f7-94128bf6e204.md) · *ft*
 - [Letter: Coutts affair demonstrates you can’t bank on ESG](3b8cd4ee-a198-48f7-a09d-4da2ae0b55d6.md) · *ft*
 - [Telegraph results boost sale prospects for new owners Lloyds](db269d9e-1482-43b5-b17c-0caef70d45fd.md) · *ft*
@@ -102,4 +137,6 @@
 - [Radiographers in England to strike as data shows scale of disruption](34828ca2-32bf-455f-9c00-9749e87e1260.md) · *ft*
 - [Letter: Plastic producers should fund recycling schemes](ad9c651f-3b9f-423f-b1ba-f3588f3f0ffc.md) · *ft*
 - [Letter: Doctors’ pay is also an economic imperative](b9bdc31b-13ba-4816-b3ed-652119b9ee1d.md) · *ft*
+- [Letter: Military procurement requires teams with a unique mindset](a2e14101-b8c9-455a-92bc-5bef32665474.md) · *ft*
+- [Correction: Ken Griffin](029c35dd-f84d-4027-9ee9-78170ff1578b.md) · *ft*
 - [US regulator reports rising number of flawed audits](0b83aafa-bf98-4ccc-b4c6-3fb0b7fd2412.md) · *markets*

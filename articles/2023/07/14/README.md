@@ -1,8 +1,9 @@
 # 2023-07-14
 
-134 articles · [July 2023](../README.md)
+144 articles · [July 2023](../README.md)
 
 - [Letter: Pleas for pay restraint don’t add up for bosses](ce897fab-de0e-4946-80e9-01a909064bfd.md) · *ft*
+- [Letter: EU’s claim energy treaty favours fossil fuels needs a reality check](2ebd6173-ee85-464a-af12-cd6fe610fefa.md) · *ft*
 - [Wealthy collectors seem undeterred by global turmoil](e1d9edc6-2774-47f4-9c8d-432ad0fea3d0.md) · *ft*
 - [AI hits the music industry](bee12905-77de-4026-bcf5-abcd2393d1d9.md) · *technology*
 - [Abrahamsen: Left, alone album review — magic and mystery from a miniaturist](57bff303-7f6d-4a52-9fe8-bfa4b05d96ee.md) · *ft*
@@ -17,6 +18,7 @@
 - [FTAV’s further reading](579a9ba7-d0d3-48f2-8ee4-117edc5c7580.md) · *alphaville*
 - [Up close with images of immigrant stories at the Rencontres d’Arles](56af352b-7778-4c50-b816-f527bff75a9c.md) · *ft*
 - [More than 120 senior Credit Suisse investment bankers flee for rivals](940e666b-a3e2-4de2-9f1d-a9472d3b300e.md) · *ft*
+- [What I’d put in my Museum of the Economy](2abde970-1520-499e-b63e-45479d812b2f.md) · *ft*
 - [Has the global trade recession already started?](1695b888-95ff-4b26-b3ef-1e4dbde74cad.md) · *ft*
 - [When wild swimming goes bad](eb8a78bb-b8d6-4a0b-893c-8528663a81a8.md) · *ft*
 - [Double or quits: valuing Wall Street](e2c2b080-1b6c-4be7-8c5b-f5f9c901048c.md) · *markets* (equities)
@@ -24,11 +26,13 @@
 - [Avoiding a commercial real estate crash requires some imagination](941358f7-675a-4643-927a-2e1b3d97d9a9.md) · *gillian-tett*
 - [Home ownership in Britain has become a hereditary privilege](985a608e-17a3-42ff-abb1-d78a10627a12.md) · *ft*
 - [How to opt out of Hunt’s risky plans for your pension](b13e149f-459f-410a-a4a9-9fb9422ea993.md) · *markets*
+- [No Trade Is Free — Robert Lighthizer’s lessons from Trump’s tariff war with China](327ee953-144f-43e1-8024-296ab001a38a.md) · *ft*
 - [Colour and cautious hope on a ‘bling bling’ bus journey through Guatemala](ccacd0ff-6980-4a6e-af75-832ed6f21d27.md) · *ft*
 - [Help, I’m in a toxic workplace](9e3c231f-7f6d-490a-8fe3-b8081c5ccd03.md) · *ft*
 - [How to spot investment opportunities in AI](7a71efeb-b30e-4957-a1d1-469051f1e17b.md) · *technology*
 - [Bob Iger’s plan to reshape Disney, again](dc2294d0-426f-41a5-a2fa-9267aa10a2ca.md) · *ft*
 - [Airbus defence boss says European countries failing to collaborate](97276ec1-e6f8-4fec-8fc2-2ec3b5319ebf.md) · *ft*
+- [The prospect of the childless city](31d9e4b7-a0d8-4316-bd42-9b097c0cb3a0.md) · *ft*
 - [EU asks metals producers to explore making chip inputs after China export curbs](b08c11fe-8b09-4819-b8be-02e63b0bf2df.md) · *markets* (technology)
 - [Prince Mohammed bin Salman invited to visit UK in autumn](c8d104f0-09d3-4df9-a3a0-d7fac8a77c0d.md) · *ft*
 - [Pentagon at war with football coach turned senator over abortion policy](9e174f19-ea85-48f6-b01e-c7c9cfe23ed5.md) · *ft*
@@ -38,6 +42,7 @@
 - [ChatGPT generates US investigation](b895b62a-81c4-4ab3-917f-b9c337172176.md) · *ft*
 - [Australia picks new central bank chief after backlash over rate rises](d45ff464-fdf3-48e0-8ef0-4af8723c88f2.md) · *ft*
 - [Can Cornwall get a slice of the lithium revolution?](547eec99-f4f4-4907-ace2-3a8385a87b95.md) · *markets*
+- [AI hits the music industry](0b5ee5ad-c7a9-4cd8-be6c-c292a0430338.md) · *ft*
 - [Are ‘excess savings’ real?](6445ca93-83c7-4cd7-82ee-a5be8e8d9e65.md) · *unhedged* (markets)
 - [Lebanon’s buried treasure](348d4e5b-6ad7-476b-bbdf-958a93d570d0.md) · *alphaville* (markets)
 - [Nokia and Ericsson hit by weaker demand in US](c6630e49-e29a-4360-af0a-83758eec9e10.md) · *ft*
@@ -65,6 +70,7 @@
 - [My shaggy garden story](354e7123-dfaf-4889-974d-af9d3e79b21f.md) · *ft*
 - [From finance to furniture: the extraordinary designs of Mircea Anghel](ade1b422-515c-4352-8d90-6e4f673a0852.md) · *ft*
 - [The Poem: ‘Woman Returns to Childhood Home, Carries Out an Act of Theft’ by Rebecca Goss](a6bad9b5-f053-4d21-9122-578bfef15f42.md) · *ft*
+- [Singapore tycoon arrested over graft agency probe involving minister](345d320a-d9e9-4ad6-8de4-677c82a3cf30.md) · *ft*
 - [BlackRock predicts ‘trillions’ in fixed income investment as profits rise](70fe6c26-5604-4bd5-b7df-cd4477815a74.md) · *markets*
 - [China will avoid deflation, central bank official says](6e1b55c2-4173-419c-8c59-cf7e969b259b.md) · *ft*
 - [Disney needs to plan for a future where Bob Iger is not indispensable](ca75612a-2075-483b-896e-96aad63966ff.md) · *ft*
@@ -72,6 +78,7 @@
 - [Follow the money on ESG attacks](bc9a08e7-3c93-4a72-9add-e4c9b41e73c7.md) · *markets*
 - [Inflation stays high in Sweden despite Beyoncé effect proving transitory](e80f4633-5d86-47a2-adeb-ef85869f1124.md) · *ft*
 - [JPMorgan reaps profit boost from higher interest rates](a0597653-d129-4287-ae42-442767eecb6e.md) · *markets*
+- [Gatwick airport to be hit with strikes in peak summer travel season](cee9b1d9-9f93-4893-82b9-2e026bd19f45.md) · *ft*
 - [Cathay Pacific: a chance to regain altitude as turbulence subsides](af6e6049-ffa0-4ef6-af8f-aa0e14e1dd63.md) · *lex*
 - [Nick Drake and Black Sabbath’s Geezer Butler — twinned under a musical dark star](979530e4-025b-4d57-9c93-9425ac191dde.md) · *ft*
 - [More on uninsured bank deposits](efdd518d-e0fd-47c1-8b68-f10b282ce3aa.md) · *alphaville*
@@ -82,6 +89,7 @@
 - [FT Weekend Magazine Crossword Number 648](ee940d89-3a41-4d16-b3b7-15e3d6e5a3b7.md) · *ft*
 - [Dimensional files for Vanguard-style ETF share classes](3acf9a66-4991-4a8e-bdfa-7ee542a6b965.md) · *markets*
 - [Citi profits drop as slowdown and lay-offs bite](8a03f73b-4963-46c9-a166-f56130bf7318.md) · *ft*
+- [Thrilling Ashes series gives England cricket team chance to inspire new generation](2aa90d73-6b73-44c9-a987-9bae25753cd5.md) · *ft*
 - [Investors should seek smarts on sums of the parts](4031ac79-a85c-48d5-b8af-6026427f19a4.md) · *ft*
 - [A lament for British silliness](027541ef-449b-4456-924f-a53976f56cca.md) · *ft*
 - [The arrival of the Anthropocene is our final warning on climate](c283bb9c-1a67-4659-830d-98580fef2900.md) · *ft*
@@ -122,10 +130,12 @@
 - [Quant funds move into unfettered pink sheet stock trading](8e137704-dc72-4b16-b225-b5f78b03df9b.md) · *markets* (equities)
 - [Yevgeny Prigozhin’s ‘toxic’ media empire left in Kremlin limbo](723a967f-213b-45b4-8ca6-792aa8e10ba0.md) · *technology*
 - [Letter: Asterix illustrates some galling flaws in tech chiefs](5d79d436-d346-490f-84ff-21bc2bbe50d5.md) · *ft*
+- [Letter: There’s nothing simple about defining luxury](4046e88f-1ccc-49dd-a8f8-3ec4b01e1ed9.md) · *ft*
 - [Letter: Efforts to save the world should leave hubris aside](1717316a-059e-4dc3-bafa-422372d22b79.md) · *ft*
 - [Letter: Children’s speech struggle is potential catastrophe](956de136-ebd3-4b91-822e-82ba79df9ae2.md) · *ft*
 - [Letter: Oracy’s role has greater benefits than talking well](a2118dce-6219-4e32-a8a3-8ef824278ab7.md) · *ft*
 - [Letter: Time for a break from remote destinations?](19804c5d-7df7-467e-88d8-61b1c589c105.md) · *ft*
+- [Letter: How the wording of oral questions speaks volumes](171d13c2-b401-4df1-aca6-deaffc9246cc.md) · *ft*
 - [Letter: Wealthy flyers can pick up the bill for their emissions](8f557668-5340-4c21-8307-84c76bddc8cc.md) · *ft*
 - [Letter: Pollution from airlines begins on the road](70793ed4-14ee-45ae-a33d-ab29d170471c.md) · *ft*
 - [Correction: Proposed consolidated payments for public sector workers](b3d59e3a-ed3e-4e93-8e3e-6497dea34ce2.md) · *ft*

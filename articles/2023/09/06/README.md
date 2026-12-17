@@ -1,6 +1,43 @@
 # 2023-09-06
 
-2 articles · [September 2023](../README.md)
+39 articles · [September 2023](../README.md)
 
+- [Disney throws a lifeline to US Open tennis players amid cable blackout](9ab5a5f0-3d6e-4178-8804-7db73e825edf.md) · *ft*
+- [Chanel’s British muse](f2fff3ce-2e69-4110-972d-03842bee14ea.md) · *ft*
+- [Can we sell my husband’s flat without paying capital gains tax?](3d8f38e6-29bb-4b53-9f2e-0d326beb2bd2.md) · *ft*
+- [How digital cash got caught up in the culture wars](ab8fbe73-34bf-4624-b394-97f995551f7a.md) · *markets*
+- [Wednesday’s Child by Yiyun Li — brittle fractures of the heart](6e6a8c83-164a-4003-8611-0c5d485eb693.md) · *ft*
+- [Local government audit is a serious mess](6052c8a2-673d-48a2-8efd-c884956c8d43.md) · *ft*
+- [Ukraine doubles down on counteroffensive](1fd86093-3216-4648-b9aa-4472a64cda7c.md) · *ft*
+- [North Korea leans on Russia to bolster weapons trade](75b53954-f78e-4aba-bedc-453b7886ac52.md) · *ft*
 - [The Goldilocks equilibrium](b2f0d5be-c8d1-474d-9d34-3d1e2f2fee36.md) · *unhedged*
+- [FSB warns of risks posed by hedge funds’ ‘hidden leverage’](3ac828d2-1cef-48ec-b3f3-07601aa226c3.md) · *markets*
+- [‘A higher likelihood of a crisis’](ee6819b3-6f1c-4519-b974-6e1ca57b7d00.md) · *alphaville* (markets, equities)
+- [Early onset cancer cases rise 80% in past three decades, BMJ survey finds](b3140954-3cd0-4a3e-b554-92efa7ed7538.md) · *ft*
+- [Conductor Antonio Pappano on his new Ring Cycle: ‘These are theatre pieces and are to be sold as theatre’](898d96f6-476a-4e79-a2fc-2e8f21af0f12.md) · *ft*
+- [Swiss bank regulator steps down citing toll from ‘permanent stress’](d9b59c8f-cc7f-4836-b4a6-b6fb24b7b250.md) · *ft*
+- [Bridge: Anticipation of likely course of defence opens mind to alternatives](1f126135-caee-4ef6-84a3-411b4ce04518.md) · *ft*
+- [BAE Systems’ pension scheme awards £23bn mandate to Goldman Sachs](f808b7fc-5802-4ac1-bc0f-85a9397fc5f2.md) · *markets*
+- [UK pulls back from clash with Big Tech over private messaging](770e58b1-a299-4b7b-a129-bded8649a43b.md) · *technology*
+- [Barratt warns it will be at least 2 years before recovery for new homes](143b8af4-2904-415d-bae4-3cf5002b7460.md) · *ft*
+- [Local government holds the key to rebuilding Ukraine](2a70f61f-903b-483b-8512-7a954f9fe769.md) · *ft*
+- [Russian rocket attack on market in eastern Ukraine kills 17](6a9e210b-d3d4-4020-b9a4-a73cf1abc0c5.md) · *ft*
+- [UK to rejoin EU Horizon research programme](87093b77-5a94-41b1-b943-9a89ac71118b.md) · *ft*
+- [An insider’s guide to Rio de Janeiro](acf3d24b-71ac-40d3-ac35-d523367fdc48.md) · *ft*
+- [Northern Ireland amnesty bill clears final hurdle](e0349cdd-a1cc-48c3-818d-1f88ae9712c9.md) · *ft*
 - [Schott Pharma/IPO: skinny jabs boost drug packagers’ margins](4a29c6e7-5f23-486f-90c0-3ae299d7f024.md) · *lex*
+- [Telefónica/STC: Spanish deal spreads risks and builds soft power](225dbfca-f858-464e-be73-c19c32cb2ac0.md) · *lex*
+- [ECJ rules sanctions on Russian tech boss should be lifted](7ee99900-198a-41b0-8b94-1d6b39e7b43d.md) · *ft*
+- [UK and eurozone housebuilding hit by ‘perfect storm’](b65f55cf-8b0a-40dd-a842-b2e3f2d06c4f.md) · *ft*
+- [US law firm removes diversity criteria for fellowship after challenge](b0c492fc-ed6e-448d-b633-8ef3d94e5b4e.md) · *ft*
+- [Lawsuit seeks to declare Donald Trump’s presidential bid unconstitutional](273943cb-8baf-4c89-832e-ee32cce7f2f5.md) · *ft*
+- [Joe Biden administration to restrict Alaska oil and gas drilling](857d2d39-5f9a-4282-abc0-d8a2ea0ecdae.md) · *markets*
+- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](0fb24e49-4eb4-43cc-99e9-d967ac3f9d7f.md) · *ft*
+- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](41ae8bd0-5102-4328-8f43-35547a2e9625.md) · *ft*
+- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](5e676806-f420-40f0-b81d-d92919085a12.md) · *ft*
+- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](7b442ca0-875c-4a0f-8b97-7bb81a0955ce.md) · *ft*
+- [News updates from September 7: Former FTX executive pleads guilty, rouble and renminbi sink](b3a73c48-edc0-42be-9591-39b309366a12.md) · *ft*
+- [Letter: Tax income, dividends and capital gains as one item](fc8b0071-8691-404e-abb6-287bbe5f13fe.md) · *ft*
+- [Unions boss calls for wealth tax to tackle UK’s ‘rampant’ inequality](71b8e440-3747-4787-a089-3e36f299289f.md) · *ft*
+- [Letter: West turned blind eye to decades of Gabon misrule](7b910cd0-eff3-4f65-a537-a08bcb85e34a.md) · *ft*
+- [Brazil’s Lula seals pact with opposition parties in hopes of political boost](64494bfa-56af-49c1-9e9a-e3ada0e8eaf6.md) · *ft*

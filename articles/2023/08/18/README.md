@@ -1,29 +1,43 @@
 # 2023-08-18
 
-53 articles · [August 2023](../README.md)
+86 articles · [August 2023](../README.md)
 
 - [Bitcoin shaken out of lull by SpaceX sale worries](062aab9a-c31d-4e87-b032-a0cdde0810d6.md) · *markets*
 - [Letter: Killing is a wake-up call for Britain’s ties with Ecuador](873ddf13-4502-4680-a650-2a877272a0c9.md) · *ft*
+- [Fight for Brazil chemicals group Braskem draws in foreign bidders — and Lula government](bbdfa92a-8c62-48b5-922d-3d77bb1ff51b.md) · *markets*
 - [How pasta became political in Italy](71d1758c-705b-4959-9ae6-6f2c0f5457a6.md) · *ft*
 - [The Conservatives risk driving a wedge between themselves and the electorate](cdba113e-937b-4362-8f5c-60781875c353.md) · *ft*
+- [Saudi Arabia and UAE race to buy computer chips](a094777e-7526-484c-8185-9492dd740c27.md) · *ft*
+- [It’s hot . . . but it’s raining. What shall I wear?](8212a31a-b203-4afa-a6cb-63db6c014bb7.md) · *ft*
+- [Russia’s bootleg ‘Barbie’ viewings attract huge numbers](5c878159-0ee5-4a20-a9ef-e9a00b42ecee.md) · *ft*
 - [The UK is doing a shoddy job of keeping up with the neighbours](b1321c43-e183-4c52-90a1-4f2eed08e88f.md) · *ft*
 - [Dudes rock. So why don’t they make movies like ‘Cliffhanger’ any more?](4d69c26d-254f-4b20-99b3-18251dda6c8b.md) · *ft*
 - [What moving house does to your brain](c79ae0fa-0fb3-4e00-a233-e5b3b0832a8b.md) · *ft*
 - [All the president’s defendants: 19 face one-week deadline in Georgia Trump case](37e52a12-6364-4d39-823a-5230687d7df4.md) · *ft*
+- [Soho House teams up with Michael Milken to bring The Ned to Washington](a7d8983e-9937-48f5-9610-ef3abb5ff4f6.md) · *ft*
 - [Sanjeev Gupta claims Lex Greensill assured him loan documents ‘are irrelevant’](b0a5def6-3576-499f-af22-3fe1d14cf825.md) · *ft*
+- [Tourism at inflationary hotspots tests ECB](e64a1946-fc3a-4065-b01c-d57db32a7535.md) · *ft*
 - [Is a degree worth it?](490b8aa2-99c2-497f-ab75-1f8c74215803.md) · *ft*
+- [China’s quest for self-reliance risks choking innovation](db006725-421a-464d-870e-3e8e48b8814f.md) · *ft*
 - [ETF investors set to pay for helping reduce meme stock risk](85d87a52-585a-4935-a6e0-4aff7dabe0c9.md) · *markets*
 - [Grab your popcorn: the Sculptor hedge fund saga continues](cdf78405-f73f-4c79-8d3e-efc423d0358d.md) · *ft*
+- [Bid for US Steel promises national security through consolidation](19ef2f73-8898-4999-a1f9-8c761f5ecaba.md) · *markets*
+- [Introducing: The Russian Banker](9c487809-2ab4-49fd-907f-f2277965a412.md) · *technology*
 - [Japan’s core inflation slows as energy prices fall](29b9fd69-87c7-4797-9170-614603f55faa.md) · *ft*
+- [How pasta became political in Italy](e668042e-1e58-45cc-8793-8f273a037390.md) · *ft*
+- [India’s Narendra Modi ‘playing God’ with return of cheetahs](b5f2547d-9f7a-4e05-8590-ae8f3f19733f.md) · *ft*
 - [Chinese developer Evergrande files for US bankruptcy protection](0ca833a8-df28-4e28-b313-611c5bb2e500.md) · *ft*
 - [Bond yields gone wild](77fe5d80-8537-47a2-9748-7f452f393b69.md) · *unhedged*
+- [The Complete Sonny Clark Blue Note Sessions captures a standout legacy — album review](72b5311c-6064-42ce-b066-8b27c8b863ef.md) · *ft*
 - [Shadow money without a central bank](8df9d3df-a218-4df4-8dc1-88b5c37f2b3c.md) · *alphaville*
 - [FTAV’s further reading](e4b46e4f-70ed-435b-90b5-70f1df8450e1.md) · *alphaville*
 - [Toshiba may be the reason Japanese market’s party doesn’t end yet](92d49635-f03c-4e95-b71e-956baf2dbb99.md) · *markets* (equities)
+- [Jon Batiste: World Music Radio album review — the Grammy winner loses his place](2cbd929c-c0df-4a5e-8747-5dd874dac1c6.md) · *ft*
 - [Train drivers’ union sets new strike dates in England](88f2d024-0b26-46d3-8c30-11d0bd5b1d7b.md) · *ft*
 - [Global shares endure worst week since March on interest rate worries](69531060-c072-4981-bdf2-0d5222bc1994.md) · *equities*
 - [Diluting worker pledges leaves Labour open to fire from all sides](84b0dc38-2384-4d55-9cbd-71ea9a0bb99d.md) · *ft*
 - [Four idyllic hideaways to book now](7569069c-6ce1-4c86-9f71-0886d0cdac8c.md) · *ft*
+- [Adyen co-head admits payments group must rebuild investors’ trust](dab207fc-5100-4b63-b793-1b5cd6242cfc.md) · *technology*
 - [Novartis plans to spin off Sandoz in October](85a15324-2569-4ff3-97c5-8e6d528eb0d1.md) · *ft*
 - [A laboratory of solar energy gives Lyon its moment in the sun](ed48f2e0-6d75-4bf7-977a-3a75ac719453.md) · *ft*
 - [Indian academics threaten walkout in free speech row](96a0cf38-bb91-4ce3-80cc-8f5ff20f9acc.md) · *ft*
@@ -32,24 +46,43 @@
 - [A ‘pause for thought’ in sustainable debt](20d25a7f-48b2-436e-b2a3-3b8a30fbe624.md) · *markets*
 - [Premier League to set out protocol forcing ‘bad’ owners to sell](64389b93-0ecf-43bc-9f07-0452b1d11df0.md) · *ft*
 - [US approves Denmark and Netherlands sending F-16 jets to Ukraine](57f4aad7-b97a-4c3a-98b4-fa3f2a84ec3b.md) · *ft*
+- [Zimbabwean novelist Tsitsi Dangarembga: ‘People should not feel they are on the brink of extinction’](944f8e24-84e2-4386-af0e-80c5e8d1e1ca.md) · *ft*
 - [Creditors in ‘Ponzi-like’ scheme face losing millions](4bb1f2c2-356c-486c-bc7d-54940267ef9c.md) · *ft*
 - [UK government buildings hit by 130 sewage leaks in past year](0e5146d2-39fb-4800-bc26-a8886d4ac8cf.md) · *ft*
+- [FT Weekend Quiz solutions](829e6c70-ef0d-4394-b3d2-02f334ceb44b.md) · *ft*
+- [Louis Garrel on turning his mother’s marriage into heist comedy The Innocent](ce50e212-02e4-4fe2-b9c7-ca1dc7759dc3.md) · *ft*
 - [FT Weekend Quiz: The Twilight Zone, Canary Wharf and the Colorado beetle](61a56367-98ec-4d07-8b48-22578c02116f.md) · *ft*
 - [FT Weekend Magazine Crossword Number 653](79fbe560-af02-4254-9730-bebd7d7dcf3f.md) · *ft*
+- [Investing in Japan: a triumph of hope over experience](2b890a7b-8151-40de-b673-d832149f42ea.md) · *markets* (equities)
 - [Sebastian Kurz charged with giving false testimony to Austrian parliament](197bd8fb-1376-41a1-8608-73fa18f856f0.md) · *ft*
+- [EU hits gas storage target before November deadline](e5c3ebd4-0758-4bd3-802c-8a5a82f58034.md) · *markets*
+- [Admiral/motor insurance: rising premiums set the course for better profits](4b764a7a-7ad0-47fc-8b28-590710912ac4.md) · *ft*
+- [China’s Japanification](52c805d5-c759-46cc-a0fe-2de2f2d71850.md) · *alphaville*
+- [Ukrainian tax official allegedly targeted in attempted violent attack](79371778-3f84-4296-991d-0e6627fdd11b.md) · *ft*
 - [WeWork announces 1-for-40 reverse stock split to retain New York listing](43d6f81b-05f5-41c1-b21e-d25d88a4110f.md) · *ft*
+- [Geography class: The sudden warming of the oceans](ada4da5d-6d0d-46a2-a333-4171d3e4f80f.md) · *ft*
+- [UK banks: politicised lenders will shoulder duty to limit cash dashes](d5178803-afd6-4013-9d73-651885542e85.md) · *lex*
+- [Camp David pact eases Japan-South Korea tensions](1e1652d5-452c-48fc-b726-1251b707c8e6.md) · *ft*
 - [Here come the driverless taxis](84ef1d6c-f731-4c78-a056-5bf368beac2b.md) · *technology*
+- [EQT/Suse: buyout group pulls IPO flop off the market on the cheap](dd41406d-0373-4352-9dfd-7e80ed5ee0a8.md) · *markets* (lex, technology)
 - [Oil tycoon Eugene Shvidler loses bid to overturn UK sanctions](3701813f-678e-44fe-8c01-1149f272c270.md) · *ft*
 - [The Irish gardens that rose from somnolence to magnificence](9d59b97b-5cda-4478-a517-cacde716f16f.md) · *ft*
 - [Women’s football: US grassroots game outgunned by European money](1fab9b0c-d4de-453f-8b33-40c8a21f5b5e.md) · *lex*
+- [Javier Milei, Argentina’s presidential hopeful biting at the establishment’s heels](4774b4f9-afb4-46c8-9878-1c8dde70ee74.md) · *ft*
+- [One year on from Biden’s Inflation Reduction Act](edc8f101-b16a-455b-a67f-4fa593d0ec39.md) · *ft*
+- [Angela Rayner defends Labour party’s stance on workers’ rights](1b4d4493-d62c-4556-aa4f-f2b295aec979.md) · *ft*
+- [What can the UK do about its inflation problem?](23d87d51-0a9a-485b-bce2-d0ba3b77210c.md) · *ft*
+- [Inquiry launched into murder of seven babies at English hospital](c0033fb5-b1f4-44aa-aca5-28096fce9eb6.md) · *ft*
 - [Gianni Infantino sparks World Cup backlash with comments on football equality](cee08c89-4cba-4763-a869-e9823fc118f0.md) · *ft*
 - [The AI wave will only benefit smart stockpickers](7283d1b0-80b1-4fe7-b077-df28c5ca035e.md) · *markets* (equities, technology)
 - [Political violence in Ecuador damages socialists’ chances of regaining power](4761f282-92bb-4ea0-a114-689a57e19296.md) · *ft*
+- [Britain’s intergenerational unfairness: reality or myth?](2f4057cf-6d1a-492e-8af3-46a7b239a909.md) · *ft*
 - [Letter: Did Russia’s priests have a part in Putin’s palimpsest?](d09a8e95-35a6-46da-a7a8-e8b92cd764e1.md) · *ft*
 - [Letter: Here’s a bit more to chew over in the obesity debate](4c993cc3-f2af-45ea-aff0-583ec3360981.md) · *ft*
 - [Letter: This schooling trend has all the pitfalls of gentrification](877dd52f-ac93-42cd-9dac-cf2872e16b4c.md) · *ft*
 - [Spanish request for new EU languages adds to translation woes](5de62c76-6db1-4f47-a53f-37c03d696b73.md) · *ft*
 - [Strong US economy forces investor rethink on interest rates](d026279b-83c7-4ed1-b54f-40220e16cab4.md) · *markets*
+- [Letter: How Behan would have relished this line of inquiry](74196ff3-7ca5-4c9d-a6d5-d396f5d94293.md) · *ft*
 - [The age of the clever fool](1dbc675b-944d-4fb3-8889-6be7526cf11e.md) · *ft*
 - [When your virtual fitness instructor becomes your BFF](03452f51-1484-4788-ad3f-822ce0139e64.md) · *ft*
 - [Top police commanders arrested over Brazil capital riots](02d836d4-94da-4b93-920b-6fb357a9eea0.md) · *ft*

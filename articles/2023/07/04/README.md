@@ -1,6 +1,6 @@
 # 2023-07-04
 
-135 articles · [July 2023](../README.md)
+138 articles · [July 2023](../README.md)
 
 - [Trump Media merger partner reveals $18mn preliminary settlement with SEC](84ff4069-623d-41e2-99d2-08f3c0724c8d.md) · *markets* (technology)
 - [What equity markets got wrong about China](ad08c5d0-3842-4593-b2d5-c300efec86b7.md) · *markets* (equities)
@@ -47,6 +47,7 @@
 - [Tories want lower migration while skipping the unsayable on taxes](bfa1f9f1-413c-4357-8d6a-340bd3b94071.md) · *ft*
 - [European stocks edge higher as investors return to property shares](04e008d8-3ef2-4500-be27-66633e6387e8.md) · *markets* (equities)
 - [Average 5-year fixed UK mortgage tops 6% as savings rates lag behind](6958e5be-c197-470d-bda2-131c80fc1e05.md) · *ft*
+- [Billionaires Daniel Křetínský and Xavier Niel compete for Casino](f070dfea-546d-403d-ad87-2a8b187be05c.md) · *ft*
 - [Japan gets UN nuclear watchdog’s approval to discharge water from Fukushima disaster](e5ac3483-cd26-4764-999e-76e5386890d8.md) · *ft*
 - [Outsider threatens to shake up Mexico’s presidential race](5dbbe48e-3fa6-440d-820d-94cf036d8f75.md) · *ft*
 - [Behind the wheel of the electric Rolls-Royce Spectre](1f26a0cd-4beb-4e9e-ae64-1560d9477f26.md) · *ft*
@@ -97,6 +98,7 @@
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](30758f24-f70c-487e-a723-3c36f271c763.md) · *ft*
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](3250171e-cc73-43a3-a783-445f1cf0674a.md) · *ft*
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](38a3936a-a97f-4fdb-b7c4-c61aff9fb231.md) · *ft*
+- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](3f3cb49c-ef8c-470c-8469-960ac6305712.md) · *ft*
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](4324d326-1a23-4721-80a7-4d230ffb2023.md) · *ft*
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](47290a5b-a23a-444e-ba06-d35bff9998b9.md) · *ft*
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](47d6453d-920b-4eb0-8437-02eb85bec82c.md) · *ft*
@@ -128,6 +130,7 @@
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](ec3feea9-ccaf-4a8b-a851-660a183104b4.md) · *ft*
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](f551f443-f057-4bd0-a240-fbaff04fec8f.md) · *ft*
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](fa7583ab-1d96-4001-bfc1-c66edd8da926.md) · *ft*
+- [Letter: Our view of climate crisis gets in the way of fixing it](438869b1-6e08-4c1a-8c61-8b2ff4413663.md) · *ft*
 - [Letter: Banks must use data to help vulnerable customers](1edaaa9d-ce3e-4fc8-91f6-a6db16b9b26d.md) · *ft*
 - [Letter: True historic shifts achieve more than Bidenomics](738de31d-6fcb-4ecf-809c-28954903f20b.md) · *gillian-tett*
 - [Letter: No, Mr Bond. Nowadays, I expect you to not get high](0aebed60-7bc5-4b48-ade4-844f1971f22d.md) · *ft*

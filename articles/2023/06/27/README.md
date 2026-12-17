@@ -1,6 +1,6 @@
 # 2023-06-27
 
-134 articles · [June 2023](../README.md)
+141 articles · [June 2023](../README.md)
 
 - [Labour covertly met US Democrats during Sunak’s Washington visit](5af11638-2189-4f25-8333-a3360d348725.md) · *ft*
 - [Peak social media: Trouble at Twitter](c0593485-77b7-41c8-8e0b-bb6f91d29e1c.md) · *technology*
@@ -27,6 +27,7 @@
 - [The return of the in-office doctor](9596cf77-6048-411f-994b-33c6c0351229.md) · *ft*
 - [FT readers: your favourite outdoor urban swimming spots around the world](de25e8e3-3549-4e04-9c78-21662815eed6.md) · *ft*
 - [UK’s projected windfall tax take from North Sea levy drops 40%](8dfb1b63-5686-41db-899d-7965b6ec34f4.md) · *markets*
+- [There is not a school-shaped solution to every social problem](5254ed96-658a-4f12-9942-25eb3bade304.md) · *ft*
 - [Will Canary Wharf become a financial ghost town?](a584ce17-bb23-4841-b4c3-943e5e652a61.md) · *ft*
 - [Peak social media: Trouble at Twitter](10a7dd73-9db5-4a01-9b49-199105a2d6c4.md) · *ft*
 - [Elton John plays final UK concert at Glastonbury](ee758df0-4ce7-45f4-9f90-c0f841d993f4.md) · *ft*
@@ -79,8 +80,10 @@
 - [German bond market signals fears of eurozone recession](0b39104a-3747-4e91-8a77-83ccc1dd306a.md) · *ft*
 - [Boris Johnson’s Daily Mail column broke rules, vetting body warns](f438ee6b-bd71-4908-9e47-3faf8d23181a.md) · *ft*
 - [One question remains about FTX customer funds](3271e867-ba9b-4041-920c-8b64d6ac9d3e.md) · *alphaville*
+- [Boris Johnson faces fresh questions over 2018 party at Lebedev villa](53d32fbc-a1e5-495b-b068-cf7d7a202f78.md) · *ft*
 - [A spiralling cycle of violence in the West Bank](5cfebf50-fae0-459e-b304-6d0e3d73563b.md) · *ft-view*
 - [Sam Bankman-Fried fails to dismiss criminal charges related to FTX](935ec2fc-ce52-424c-a615-a7d49c26c397.md) · *ft*
+- [Lordstown Motors: EV maker’s ruin is among Spac blowbacks that will endure](57d42eca-b566-4ce0-942c-1bbabebf6e01.md) · *lex*
 - [Odey Asset Management in talks with SW Mitchell over Oliver Kelton’s funds](0f4b199c-a6a2-4919-844a-6fb498862117.md) · *markets*
 - [ECB’s Fabio Panetta to become head of Italy’s central bank](c13567ba-82a1-44d0-a454-d253a13af096.md) · *ft*
 - [Bio secures second term as Sierra Leone leader](5a3aa4c8-5eb8-46fc-a01c-2bc4310ddfeb.md) · *ft*
@@ -103,7 +106,11 @@
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](2edaee96-9d2e-44cf-83bc-8b47f5d6271f.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](3318cbc5-a197-4689-a780-ccb1035ae61c.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](3ea43551-6c9c-487a-83f6-3defc7dbce5b.md) · *ft*
+- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](55a5ad7c-c84d-4946-becc-f92c38957027.md) · *ft*
+- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](589d8428-79b3-413c-9232-1f73bc0a5357.md) · *ft*
+- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](59f434f5-4b00-4442-a0e3-05b26983828c.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](5cbb54f8-50b1-45ec-a16c-1a2d30c3fcc7.md) · *ft*
+- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](5d38b527-b9c3-4803-aaa8-5df3a53a1d65.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](5e30f702-6631-47a5-b3c8-0fd2a0c97cd8.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](64727bd8-ff97-44a1-803a-24a01aff2978.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](6c07092b-165c-43de-9425-9c8d543c15be.md) · *ft*

@@ -1,11 +1,12 @@
 # 2023-08-15
 
-60 articles · [August 2023](../README.md)
+81 articles · [August 2023](../README.md)
 
 - [Traders are not pricing in a policy of benign neglect on US inflation](ac8300ce-9456-44c9-a763-42dd65df0e0a.md) · *ft*
 - [Donald Trump and 18 others charged in 2020 Georgia election interference case](7fa26c57-db05-4875-b676-2fc404cff3de.md) · *ft*
 - [China stops reporting youth unemployment as economic pressures mount](a14ef388-5fea-4696-9791-0379b37e68bf.md) · *ft*
 - [Japan growth surges as weak yen boosts exports](7b384d9c-ae10-4baf-bc85-34ba8ff5b15c.md) · *ft*
+- [A looming ESG crackdown](f39ba308-5d58-4954-8cd5-3fb36c0088d9.md) · *ft*
 - [SEC lawyers subpoena fund managers over ESG disclosures](518387b0-5c4c-4ff7-8221-27be0bb0b8ac.md) · *markets*
 - [BBC Proms review — András Schiff goes from shaky Schumann to blazing Bartók](21d96ce2-d570-4ede-91f5-82fa0228a54d.md) · *ft*
 - [Superstar lawyers: the poaching war between Paul Weiss and Kirkland](48b34ecf-9831-4a26-8605-a4591104e677.md) · *markets*
@@ -18,30 +19,45 @@
 - [Court date completes suspended Nigerian bank chief’s fall from grace](dd3b9b4d-e76c-4152-973e-61d728414fff.md) · *markets*
 - [Has Binance blown its chance to rule the crypto markets?](34863476-19d6-4317-a075-46d35cfb4444.md) · *markets*
 - [This English village shows how a pylon backlash threatens the green energy shift](f216dcfb-6e95-4e01-ab89-b5f6f331c8d2.md) · *ft*
+- [Brics creator slams ‘ridiculous’ idea for common currency](d8347bd0-cc4f-4c3b-9225-0ccd272330a6.md) · *markets*
 - [A looming ESG crackdown](82276b70-9a26-4b90-8b90-d17d6c4a2535.md) · *ft*
+- [US government-backed start-up on course to become mining unicorn](ea5f290f-eb90-4fe5-b76b-f7762299206f.md) · *markets*
+- [The (un)surprising economics of subscriptions](44cfccf8-179f-43bd-95a1-fcc00d4dbae8.md) · *alphaville*
 - [BDCs’ big promises](c3e4b3db-34d5-4574-a2e1-59b5832b115d.md) · *unhedged* (markets)
 - [FTAV’s further reading](b776cc14-38ce-4c36-93cb-cdd0fb598ff6.md) · *alphaville*
+- [Record UK wage growth fuels inflation concerns](74822391-ee1b-4ed4-ad07-dd06582e5711.md) · *ft*
 - [M&S edges closer to FTSE 100 re-entry after lifting annual profit forecast](1a48719d-4853-48cc-82df-bba5ad451971.md) · *ft*
+- [Departing L&G chief urges UK to ‘reverse’ trend of underinvestment](a80c1f4f-9328-461d-852e-f36acf547b7d.md) · *ft*
+- [US Treasury yields hit highest level this year after strong retail sales data](a2d5463a-f140-4e13-bfe2-3607dd2149c4.md) · *markets* (equities)
 - [Russia raises interest rates to halt collapse in rouble](641585f7-38fc-4d58-88aa-4b34a51e20af.md) · *markets*
+- [Not all asset managers can handle the responsibility of direct lending](36f88b9e-0022-4b50-8ba5-3dea0b44adb9.md) · *markets*
 - [Germany’s foreign minister cancels Australia trip after plane ‘debacle’](81c3f7a3-ca5c-4ff6-85c0-b1dc6b68ace4.md) · *ft*
 - [Why industrial gas demand has failed to recover](047e6a9a-56c9-4360-9d1e-7de2f6651657.md) · *markets*
+- [The time for instituting a new global corruption court is now](d37b8de0-20c8-4d43-b2bf-7d91627b6ec9.md) · *ft*
 - [A Botswana safari by bike](255bad92-62ac-40aa-ac2d-11c983158777.md) · *ft*
 - [How to get industrial policy right — and wrong](cf959d07-33d6-48ca-8882-a649f3c3f5dc.md) · *ft*
 - [Carlsberg raises forecast on ‘solid’ performance](20212fe1-2e6b-4088-8e70-4f98a5662d54.md) · *ft*
 - [China banks: risky trusts overshadow larger lending peers](07cb5e7b-70a5-4644-b9e2-b72d982efd38.md) · *lex*
+- [Companies don’t expect interest rates to fall any time soon](e7b42fce-9dbc-4fe2-9bcf-4e206f489a9b.md) · *alphaville* (markets)
 - [Istanbul mayor announces re-election bid in challenge to Erdoğan](4e56de77-3306-4b47-975c-7f092883af40.md) · *ft*
 - [Three Bulgarian nationals arrested in UK under Official Secrets Act](e3e95bae-e4e0-4ec4-9d21-5db3eeb703a9.md) · *ft*
 - [Italy’s deputy prime minister pushes to water down bank windfall tax](a6a29989-5cf4-4698-be1e-78f3b497620e.md) · *ft*
 - [Argentina’s perilous path to economic stability](63313a6c-5fb3-4972-9201-93f46c3d65d2.md) · *ft-view*
+- [Lawyer withdraws from Hunter Biden case in fresh legal twist](e588a950-74f7-4cd4-ba25-ff80a1d95cbd.md) · *ft*
 - [L&G/Nigel Wilson: legacy of inclusive capitalism leaves insurer better off](4ff8c3de-ba3f-443c-9a1d-460d7e7e0b3c.md) · *lex*
 - [Clashes erupt between rival militias in Libya’s capital](1346159c-0745-499d-a4bf-9c8d71b505b1.md) · *ft*
 - [Fund managers grow more gloomy over outlook for European stocks](71ee78cd-0753-40f9-809c-09495fd9abbf.md) · *markets* (equities)
+- [How Donald Trump’s criminal charges are defining his White House race](ddde3d8e-4222-4144-861c-f21714df5d31.md) · *ft*
+- [US P&C insurers: paradise lost as severe weather event hits Hawaii](fb3c774c-4918-435c-8ac5-a5e723af38dd.md) · *lex*
+- [Ukraine turns up pressure on exiled oligarch Dmytro Firtash](003d27f5-3658-47d4-9ac9-d549dc92f63d.md) · *ft*
+- [Argentina struggles to avoid economic collapse after shock primary win](4171ee2c-a647-47db-a208-7ead73e88b5e.md) · *ft*
 - [UK lenders bet on inflation falling with mortgage rate cuts](2fb780cc-e0af-46a6-9eee-3e0d6635895f.md) · *ft*
 - [Northern Ireland terror anniversary overshadowed by fear over police data leak](87e4c7de-c0c7-48b4-8605-307cbf065b5b.md) · *ft*
 - [UK to fall behind in growth of low-carbon power output, study finds](4a6cb931-efd9-4f05-a301-93419ca5a966.md) · *ft*
 - [TPG approaches EY about buying stake in consulting arm](b12f8d4f-0cd6-4745-88dc-3a7c99a05a71.md) · *markets*
 - [Joe Biden to visit Hawaii amid criticism of wildfire response](0a5cbda6-e13b-452b-9ca1-ed58758d6cc4.md) · *ft*
 - [Apollo calls off Yellow bankruptcy manoeuvres with $500mn loan sale](447083ab-cb10-492f-975f-d45f6740943c.md) · *markets*
+- [British army’s £3.2bn battlefield radio ‘next procurement disaster’, MPs warn](e2b9443f-7ef9-46ee-bdb7-2abc092a5907.md) · *technology*
 - [China slows down](7d4c5505-1525-42b6-a7d2-061a85d6712a.md) · *ft*
 - [Why diversity strategies fail – and how to fix them](966fe2ee-31d5-400b-956d-108766ba86c2.md) · *ft*
 - [Why diversity strategies fail — and how to fix them](987f3462-e8e4-47fd-9ad2-2e1137e36d83.md) · *ft*
@@ -53,12 +69,17 @@
 - [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](48d432d4-5793-469b-8fda-f071223fa57f.md) · *ft*
 - [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](50c2136c-0070-4b23-8ee4-e3ddb025c077.md) · *ft*
 - [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](5638c0ca-c50d-4e1b-852f-b7753a569d2b.md) · *ft*
+- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](5737ff9d-dd75-4fa2-b153-60f542d92208.md) · *ft*
+- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](5ffcc623-580f-47b9-a82d-61b402015bc5.md) · *ft*
+- [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](7171309c-b318-4a9b-98b7-6844c6093062.md) · *ft*
 - [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](db67969c-32f6-4542-bc52-0276dad15043.md) · *ft*
 - [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](de8c9ada-332c-488c-9803-19563f55d4af.md) · *ft*
 - [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](e384e63d-5751-487c-a78e-287969f2cb5d.md) · *ft*
 - [Live news updates from August 16: UK inflation slows to 6.8%, Fed minutes signal ‘two sided’ risk](e85494c1-1cd1-47e2-8d95-a1312368efd2.md) · *ft*
 - [FT Crossword: Number 17,496](3b48d5ab-51c0-415b-8d63-bdadb315ab0d.md) · *ft*
+- [Letter: Column articulates what we all experience every day](f02c6ed1-3677-476d-ab28-09a95ad64c2b.md) · *ft*
 - [Letter: Putin’s approach is more like Hitler than de Gaulle](a6b4d504-8d31-4e4e-a8ba-98d533888bbb.md) · *ft*
 - [Letter: West’s aid effort should focus on doing basics right](e469dd0c-acfc-4b02-8a02-13090a7f9f3f.md) · *ft*
+- [Letter: Time for the FT to retire this demeaning descriptor](f185c92c-b239-4294-b04d-60a8a44e4c4b.md) · *ft*
 - [Letter: Catholics these days come in all political hues](7f5b6900-ae22-4461-82fd-9aa470967a61.md) · *ft*
 - [Letter: UK is missing a big opportunity in voluntary carbon markets](2bcb3332-a557-42f9-9d09-71c09a261db8.md) · *ft*

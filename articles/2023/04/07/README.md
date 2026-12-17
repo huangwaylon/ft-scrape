@@ -1,6 +1,6 @@
 # 2023-04-07
 
-92 articles · [April 2023](../README.md)
+93 articles · [April 2023](../README.md)
 
 - [South Korean biotech companies seek to diversify from China as US tensions rise](49870c62-4be2-453b-a93d-fe8cb59bdd35.md) · *ft*
 - [China’s fertility treatment rules push single women to Hong Kong](b47c1d78-defa-48c1-9db6-ab6a6f765b04.md) · *ft*
@@ -63,6 +63,7 @@
 - [Death of business travel has been greatly exaggerated](fe86402f-c23d-47c1-be14-0922d91a9577.md) · *ft*
 - [MPs criticise Labour over ‘gutter politics’ advert attacking Sunak](b8c82c7d-125f-49a6-9926-a204510b88da.md) · *ft*
 - [Russia’s foreign minister threatens to scrap Ukraine grain deal](08881613-80d3-4e82-bff3-d4811b85ad27.md) · *ft*
+- [Long Story Short: what we did well](911a9c94-f1d2-4187-927b-c583d94dd677.md) · *ft*
 - [Leaked US war files contain ‘fictitious information’, says Ukraine](03fa9789-3d1b-4d06-9064-371bb4eb11eb.md) · *ft*
 - [UK doctors’ union urges government to avert strike with ‘credible’ pay offer](87c54b56-9b36-4e55-81d7-5267e84f8450.md) · *ft*
 - [Tea with Xi: Macron gets personal touch as China visit highlights EU differences](2ed66f61-f511-4d05-8f3a-57cd01d04067.md) · *ft*

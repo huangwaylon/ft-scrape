@@ -1,6 +1,6 @@
 # 2023-07-03
 
-130 articles · [July 2023](../README.md)
+136 articles · [July 2023](../README.md)
 
 - [Janet Yellen to visit China in new US push to ease tensions](c35346dc-985b-42bf-bab3-363d7f880783.md) · *ft*
 - [Correction: Global liquidity](685f8f94-7adb-44e0-91f7-2100670dca2e.md) · *ft*
@@ -27,6 +27,7 @@
 - [A defining moment for central banking](4b2063a4-0e43-4552-ba1f-6ab3f259e203.md) · *ft*
 - [Best new sci-fi books — supernatural Shakespeare and paranormal sleuths](a6d5d3f1-9c5a-4428-9c7c-eeac8d15569e.md) · *ft*
 - [EU considers Russian bank concession to safeguard Black Sea grain deal](d3e5c2df-3ba2-4420-a115-e437214ad509.md) · *ft*
+- [EU rail industry warns over proposed ban on ‘forever chemicals’](45381491-eb51-4da8-8b36-d48e68a1054c.md) · *ft*
 - [BlackRock fires opening salvo in US buffered ETF price war](ed3cd1bf-76d1-44f1-9637-14a976be05cb.md) · *markets*
 - [Wimbledon 2023: the favourites, the ones to watch and the new faces](31b15b10-4275-4fbd-b1d7-4e3ed4c1c7a2.md) · *ft*
 - [David Bowie, Ziggy Stardust and me](778a58e5-84f2-4b96-81fd-cb435adf7dff.md) · *ft*
@@ -41,8 +42,11 @@
 - [Asset Management: Pimco prepares for ‘harder landing’](6b5478da-ecf1-4aef-ab3b-9759bd1b42df.md) · *markets*
 - [What the French riots mean for the Franco-German relationship](ecd14e9f-3309-4c0c-b710-39f4b411f482.md) · *ft*
 - [Pakistan’s businesses urge more help for crisis-hit economy after IMF deal](94a24282-d262-45c2-8676-389e61334956.md) · *ft*
+- [FTAV’s further reading](5984ae7e-3961-4c97-94ac-6c154c07e930.md) · *alphaville*
 - [Wall Street stocks edge higher as Tesla boosts tech shares](692df981-146a-46d8-8502-978826914103.md) · *markets* (equities)
+- [What first poll in Nadine Dorries’ seat tells us, plus its caveats](6baafe11-b6e5-4149-b977-1a62c83bb537.md) · *ft*
 - [French unrest eases after six nights of protests](93c648ee-3c9f-4720-a744-60974c52fde3.md) · *ft*
+- [Love Songs, International Center of Photography review — sex has never seemed so shallow](37a2ebf2-bfb9-4b06-a6d0-36811481537f.md) · *ft*
 - [Beware a Chinese ‘dollar avalanche’](7172d136-dd14-404a-8a5c-92125af2b24e.md) · *alphaville* (markets)
 - [AstraZeneca shares fall after cancer drug trial disappoints investors](5eb6f262-4841-4f77-bed9-bd80269a08a4.md) · *ft*
 - [Israel launches largest military assault in West Bank in years](ff0405ec-cbbb-4a1a-bab7-ca57ffe43d96.md) · *ft*
@@ -89,6 +93,7 @@
 - [The global stock market rally isn’t as narrow as you think](06a485d9-c880-4097-bb99-02ab98697d1a.md) · *alphaville* (markets, equities)
 - [UK temperature record for June throws spotlight on government](eaad8a22-7354-4990-9b2d-5e60cc61fe11.md) · *ft*
 - [Lawyers working on UK asylum removal orders could receive extra fees](f5aa0555-02dd-4a0b-89e9-3f9d1fc4f683.md) · *ft*
+- [Harvard’s legacy admissions targeted after race-based criteria ruling](6045f442-640d-45d5-9cb8-dab7f3bee405.md) · *ft*
 - [Prigozhin appeals for public support as Wagner continues recruiting](68b98279-7904-4ffd-84b2-07fda79755f0.md) · *ft*
 - [UK watchdog summons bank chiefs to tackle accusations of ‘profiteering’](d7294174-c375-4cf3-b095-62b9e10461fd.md) · *markets*
 - [Stress test discrepancy prompts Bank of America to delay dividend announcement](afeb5570-89a5-4c0d-b522-bc7337a732d8.md) · *ft*
@@ -118,6 +123,7 @@
 - [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](c028efeb-c95a-4a7a-85a4-d5692dbd4904.md) · *ft*
 - [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](c1a6c104-bfa0-44a3-99d1-5b54c642e803.md) · *ft*
 - [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](c1bfb304-ab9b-455c-8c05-0a362171ed9c.md) · *ft*
+- [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](dc4c3b5b-018c-43eb-83b6-d56f71718184.md) · *ft*
 - [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](eb6d0399-fe4f-4eaa-87cb-e1b9ad80d4db.md) · *ft*
 - [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](efd2c8f9-5cd6-4d63-a372-9e5ced0d8e07.md) · *ft*
 - [Live news update from July 4: Thames Water faces ‘huge resistance’ from investors, seven injured in attack in Tel Aviv](f0685ab5-d0c0-4af4-8ed3-49be81499806.md) · *ft*

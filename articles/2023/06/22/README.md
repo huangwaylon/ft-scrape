@@ -1,6 +1,6 @@
 # 2023-06-22
 
-144 articles · [June 2023](../README.md)
+149 articles · [June 2023](../README.md)
 
 - [In-house lawyers grapple with ESG demands](6e094e6d-b97d-45dd-941f-39f5b5fa1f14.md) · *markets*
 - [Modi tries to deepen US tech ties](d32d9759-3eab-4a62-8cd9-5b9cea6f7e19.md) · *ft*
@@ -9,6 +9,7 @@
 - [Indian stock market surges as foreign funds buy into national growth story](b8d901f4-7306-4b8d-8ce2-4589f7e3f3f1.md) · *markets* (equities)
 - [ESG investors play the long game](959dfa93-e6de-441e-9328-9a99c11bd54d.md) · *markets*
 - [Trump’s rivals vie for piece of evangelical ‘love fest’](51174ccf-97a1-4852-b9b5-3cd482b09b1a.md) · *ft*
+- [Critics accuse IMF over countries’ debt deadlocks](13e77edd-dcb0-4275-b51c-0daf44eec760.md) · *markets*
 - [Treasury investors bet on US falling into recession](d696cca8-a15c-461f-a97c-76df02f0a10f.md) · *markets*
 - [Mustafa Nayyem of Ukraine’s reconstruction agency: ‘We have great goals, we will achieve them’](fcc4c781-38c8-471f-ba75-dc98559c1f26.md) · *ft*
 - [The search for sustainable sandals](9fc06e69-15c6-48ec-9e84-9d5782dee136.md) · *ft*
@@ -20,6 +21,7 @@
 - [Lawyers say Wall Street should be ‘on notice’ after Epstein settlements](2d7e6671-5779-49ab-9b26-c36291f63a44.md) · *ft*
 - [Russia gas flows through Ukraine could stop next year, Kyiv says](bfe11756-a8be-42ea-a439-88b7d0f88f8d.md) · *markets*
 - [German opposition ‘disrupter’ battles rising far right and internal rivalry](c396be0d-c315-4b90-b7ba-bfd8d179a274.md) · *ft*
+- [When should countries intervene to prevent mass murder?](229b2272-5acc-4483-96f2-67e7ef56760c.md) · *ft*
 - [Swiss customs descend on Liste art fair’s VIP opening](14e71f67-5d09-41c5-a3e1-55781da728a2.md) · *ft*
 - [Rocket Internet’s Oliver Samwer to earn €260mn dividend payout](d1f51578-a403-4e8c-8054-8440de4bad22.md) · *technology*
 - [Bundesbank lessons for today’s central bankers](30153339-4abb-4cf1-9039-bfde65a1789e.md) · *ft*
@@ -56,6 +58,7 @@
 - [Church of England dumps oil majors over climate concerns](9af6184a-ed15-4ef4-9c26-d0a9c5c39c1f.md) · *markets*
 - [Rescuers find ‘debris’ in submersible hunt](45cf451c-0475-47af-b8fd-4d2a228a72bb.md) · *ft*
 - [Ukraine and its partners are beginning to win the peace](88a3d474-5dba-466f-9db8-0a347857eca8.md) · *ft*
+- [Cleantech arms race is ‘good for climate’](51ede8bf-e269-4476-b05c-7d01386e2d02.md) · *ft*
 - [Filmmaker Sally Potter on her first album: ‘Part of me relishes being a renegade’](b681be00-9061-4fca-8e0b-057256ffd8be.md) · *ft*
 - [China’s dominance of solar poses difficult choices for the west](fd8e7175-9423-4042-a6f7-c404afdfcda4.md) · *ft*
 - [Bank of England raises interest rates by 0.5 percentage points](1b6efb82-99b7-4b06-b2b6-f2999dfd3df9.md) · *ft*
@@ -87,6 +90,7 @@
 - [Ocado: Amazon bid rumours provide food for thought](ec94ff8a-9ffc-477a-bc43-27b6d8fb4804.md) · *equities* (lex)
 - [FirstFT quiz: the week in news](4f6a9c37-447c-4353-9007-71fc406ad94c.md) · *ft*
 - [Almost 770,000 Calpers members hit by cyber attack](5da0ed72-b1ab-4ed9-b154-2358bcce3043.md) · *technology*
+- [The Bank of England’s credibility is still on the line](56a613a9-8ba3-4158-a104-750035d50c3d.md) · *ft-view*
 - [Elliott/NRG: clash between energy group and activist will be a slow burn](5eab7bab-705f-49c5-a0f3-e386baa1b798.md) · *lex*
 - [Rishi Sunak’s future looks tied to Bank of England success on inflation](ed53ac18-c399-4066-a2f7-5c60f0ffead9.md) · *ft*
 - [PayPal/KKR: payment group finds willing buyer for its specialist assets](67a168c9-5312-4138-9f6e-0dc111377263.md) · *markets* (lex)
@@ -99,6 +103,7 @@
 - [TikTok operating chief Vanessa Pappas to step down after five years](5e77c28e-193e-44b0-8e2d-5160b1d57b8c.md) · *technology*
 - [FirstFT: ‘Catastrophic implosion’ kills five aboard submersible](e9d47511-9909-4022-8958-58f7b0dee12e.md) · *ft*
 - [What’s going on with car insurance?](38e58ce1-bffd-43f8-b07d-0d2a1ca1d0d5.md) · *ft*
+- [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](08e6542f-9d7f-4bcb-94c0-261bb943692b.md) · *ft*
 - [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](0bf4f893-33f5-4e4d-ba4b-67be63d4b414.md) · *ft*
 - [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](0d1ad855-b044-4223-80d0-c0f40ea71466.md) · *ft*
 - [News updates from June 23: Wagner chief calls for attack on Russian army, Moody’s warns of private credit market challenges](0d77492b-28a9-4435-90e6-14e18cae9027.md) · *ft*

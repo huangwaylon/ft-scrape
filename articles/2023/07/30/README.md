@@ -1,28 +1,57 @@
 # 2023-07-30
 
-35 articles · [July 2023](../README.md)
+71 articles · [July 2023](../README.md)
 
 - [Sky wins court order to block illegal streaming of hit shows and football](ed022ce0-521a-465f-86b8-b7ea2c403407.md) · *technology*
+- [Working from home is full of surprises](fe33dcac-8771-4d11-bad2-6938a38f515b.md) · *ft*
+- [Can Starling Bank make tech its business?](aee8bef3-3069-425f-a322-72e7cad6fda3.md) · *markets* (technology)
 - [Data sovereignty push boosting demand for digital infrastructure, says NTT](a2b5cfae-c911-47d8-8fc9-9ef91aef082b.md) · *technology*
 - [McKinsey chief plans second term after years of crises](19c48dbb-c93c-41e3-b9e2-025f6790e9d3.md) · *ft*
 - [DTEK’s Maxim Timchenko: ‘If we are crushed, technically or financially, then we would lose this war’](7ed09ccf-e9f5-4bcc-acb8-08653e593152.md) · *ft*
+- [Madrid’s Isabel Díaz Ayuso boosted as leader-in-waiting by right’s election setback](6968456c-529d-4b8c-bd62-f2370d645fd5.md) · *ft*
 - [Putin is looking for a bigger war, not an off-ramp, in Ukraine](861a8955-924e-4d3e-8c59-73a13403e191.md) · *ft*
+- [Luxury sector slows after ‘bonkers’ post-pandemic spending spree](ace8104d-ae80-4969-949b-62d301239d29.md) · *ft*
 - [High exposure to lead hits children’s ability to learn, says report](18bdb66d-862a-4069-b313-fdf08ed6a0cc.md) · *ft*
+- [Will there be enough cables for the clean energy transition?](c88c0c6d-c4b2-4c16-9b51-7b8beed88d75.md) · *ft*
+- [House of Lords speaker calls for better vetting of prospective peers](b235f5e8-7513-4965-96a8-5a9bc89b7a82.md) · *ft*
+- [Hearing loss: AI devices should pass cool aid test](a80c2faa-964a-4838-862c-bcda84035607.md) · *lex* (technology)
+- [Drones strike towers in Moscow’s business district](92e8a313-4b11-4141-bb31-4509819e72e1.md) · *technology*
+- [Energy groups mount campaign against tough US clean hydrogen rules](b8815253-64c6-4509-ac33-06d4745a6caa.md) · *markets*
 - [The limits of Meloni’s pragmatism](4cce6862-4291-4461-a23d-c0e2a40c0424.md) · *ft-view*
 - [What’s wrong with tech giants riding the AI wave](31dc322a-b2a1-4ef3-9a9d-d7268d58fac5.md) · *technology*
+- [Will the US labour market slow further?](44d8861b-f1d8-48b6-8549-d4c12eea80a5.md) · *ft*
+- [Wanted: a new framework for US-EU relations](f94a4b1d-72af-4f93-ad6e-efc30a78c535.md) · *ft*
+- [Blackstone’s Breit sells property to finance push into AI data centres](e6f2e31f-265e-4145-9689-93048e5a440d.md) · *ft*
+- [Lebanon fails to find successor to central bank chief as term ends](7c14f40a-216e-40f2-822d-0b370b561850.md) · *ft*
+- [Regional heads threaten Niger coup leaders with military intervention](15208068-ad77-4a61-9946-7bb514095460.md) · *ft*
+- [European car industry can withstand cheap Chinese EVs, Bruno Le Maire says](f53f4ed6-31a7-4a5e-b0cd-e84a7204abdf.md) · *ft*
+- [Donald Trump’s costs mount as he battles legal peril on several fronts](e6189f98-6f0f-4e42-877a-ef79e78065fc.md) · *ft*
+- [Week Ahead: UK rates set to hit 15-year high](f7bc85ca-7eb7-465f-8990-9572f7be4dd5.md) · *ft*
+- [Pressure mounts on UK financial regulator to overhaul bank rules for politicians](fc3f6631-1a07-4457-9e70-4076adf240be.md) · *markets*
+- [CBI to resume external events after sexual misconduct scandal](b13c15b7-1347-49e5-b2f3-9a775dcf1b7d.md) · *ft*
 - [City investors putting UK security at risk over ESG, ministers warn](0c777d3c-c441-4730-be12-4b21aa70c216.md) · *markets*
+- [UK needs to step up engagement with Africa on security, says foreign secretary](12fa65a1-3fa3-4152-bb2f-4b41c401c9e7.md) · *ft*
+- [UK government cuts cost of polluting in latest anti-green move](dfa3b6dc-e00c-4d9a-b155-a419845a39e4.md) · *ft*
+- [Denmark and Sweden explore ways to stem diplomatic crisis over Koran burning](a6bdfbdf-c51a-430e-960b-84dfac1a8743.md) · *ft*
 - [Universities demand more help for poorest students in England](1645a04b-ba88-4dcf-830e-1722aafe2df2.md) · *ft*
 - [FirstFT: Blackstone pivots towards data centres](3abd6d93-5ca0-4a1d-990d-99d47fc6f373.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](0aba6b56-23dd-4a99-add3-84ab4fc69859.md) · *ft*
+- [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](117a62fb-67eb-487f-b33f-15e3d7e10980.md) · *ft*
+- [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](1c28a8a5-70e8-4d19-9016-022ade6d3ee0.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](1e4b87be-2627-4c58-82c2-a2316f20089d.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](238c96fa-c1ad-4410-a0c9-7d9bdfa64fd8.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](26e60506-b494-442c-a5bd-cbeca2ac8ce2.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](289e217e-17f8-44e8-86b5-baa67159d1ea.md) · *ft*
+- [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](2f91011f-8e6d-47ca-93c1-537ef09dabf3.md) · *ft*
+- [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](3493b6e1-9165-4033-8345-e69884ad72fa.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](605ff533-9029-45f8-bf7e-88488a7d7cc7.md) · *ft*
+- [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](6923079c-bc64-4384-985d-de9803c41dfa.md) · *ft*
+- [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](6a4fb3b5-f903-4d0a-bf4f-84658ca8ee55.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](724e00ec-46a8-4e34-90ab-b31e36e8c6e4.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](72c28ca0-c28e-4e87-9940-a5c8f7db7c85.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](76e5743a-dcc2-4617-a9b8-77aa779d45c3.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](849005bf-6154-459a-ac24-a6863943cd6d.md) · *ft*
+- [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](8b0f1c14-4635-4d1e-b479-c4afd77e2168.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](8c010059-68c5-40f3-a729-83423466c8a8.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](95c758f9-1570-4692-9394-c263aec78321.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](a074d372-07e2-4df9-ba4d-9857291616ce.md) · *ft*
@@ -30,10 +59,17 @@
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](b364ea8f-1bf4-4ef0-8fb7-4110fe415de2.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](c092d7be-d0f9-4911-9b76-28aad65d818d.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](c9324745-519a-40cc-9cbc-6dcde0c39edf.md) · *ft*
+- [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](cb386489-798c-4ac7-823b-b66ccc94cd93.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](cd00477a-f017-4ef2-b3f6-0e53ed80d2dc.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](d4dc3009-9aa3-465d-a188-a6b8db2173f9.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](e12fd8b5-4c3c-425e-b03f-ecc5cccce633.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](e9705d3f-f85e-4ca9-bd7d-38a395ffc0f6.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](ebbeecee-ad40-46b4-b27a-11e29fd344a7.md) · *ft*
+- [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](ed878661-8862-4358-a5d3-62273922bdd2.md) · *ft*
+- [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](edb36b4b-3bd3-4029-92e8-f39d1030475b.md) · *ft*
+- [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](f985946e-6d9d-496e-8a52-2e53f3cf2f72.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](fbf49773-57ec-4c43-9043-bb8d1a2af4cb.md) · *ft*
+- [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](fc05d4bb-885f-47ab-b492-9ffa1f901c1d.md) · *ft*
 - [Live news updates from July 31: Eurozone inflation falls to 5.3%, Birkenstock considers September IPO](fe968821-5aad-4dec-84a0-d30c3db89403.md) · *ft*
+- [FT Crossword: Number 17,482](c374365d-c1c5-495f-9f8d-8f3960738305.md) · *ft*
+- [UK’s nuclear power ambitions for 2050 lack clear plan, say MPs](c76a1d8b-248e-4bbb-9802-5a99bb8139c5.md) · *ft*

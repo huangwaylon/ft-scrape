@@ -1,6 +1,6 @@
 # 2023-06-08
 
-152 articles · [June 2023](../README.md)
+153 articles · [June 2023](../README.md)
 
 - [Letter: A US debt deal deserving of scorn not celebration](1a50d658-a2b0-4a6f-88b8-4fc05e67c339.md) · *ft*
 - [Letter: Pandemic prevention is what WHO must focus on](5be3bb24-7ff3-44fc-8138-e6567509b778.md) · *ft*
@@ -130,6 +130,7 @@
 - [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](5f0b8fe2-48b6-4418-8f51-43fe8d574dd9.md) · *ft*
 - [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](718e9ca6-6479-4240-9512-b26de3a86107.md) · *ft*
 - [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](7b58a891-65a1-4a38-8614-9b7ad80bcbfe.md) · *ft*
+- [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](7b5e8f95-115a-42c8-bb4c-4cb8ce1486dd.md) · *ft*
 - [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](8a9cc96a-c91e-4b13-9e25-66b4b7ea5c2c.md) · *ft*
 - [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](8ad64910-8dfd-4699-9d47-1da94c94699c.md) · *ft*
 - [Live news updates from June 9: Trump charged with 37 counts, Boris Johnson to stand down from parliament](9589126e-e7c0-4117-bd35-e781088d5884.md) · *ft*

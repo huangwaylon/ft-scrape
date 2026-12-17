@@ -1,6 +1,6 @@
 # 2023-07-07
 
-144 articles · [July 2023](../README.md)
+159 articles · [July 2023](../README.md)
 
 - [Mark Zuckerberg launches rival to Twitter](f8f31f0f-4e0a-4e9f-b71b-ee7f08ade760.md) · *ft*
 - [Chinese regulator takes aim at market-moving ‘little essays’ on social media](2d4d1ec2-b7a9-4454-ab2a-46bc159faf5c.md) · *markets* (equities)
@@ -22,6 +22,7 @@
 - [Japan’s watch market rebounds but demographic time-bomb is ticking](dc1db013-fe70-40f3-8e9f-8ab368c398c5.md) · *ft*
 - [Copenhagen’s clean and green aesthetic brings in the buyers](0dc6fa5f-4aef-4ec8-a95a-4411a9c22f85.md) · *ft*
 - [How to develop a jewellery icon](41604e3f-2c2b-44f2-b75c-f3500c536dd2.md) · *ft*
+- [Rescue your retirement — and your pension plan](ef0b5223-beda-464b-a645-1191348c0ae4.md) · *ft*
 - [Regime Change — a conservative battle cry](a05b7aba-4ebb-4795-bffa-b5a776dd2ec4.md) · *ft*
 - [How pearls went from bourgeois baubles to boys’ bling](45c9b699-4945-4669-9e8b-8c5f260aab86.md) · *ft*
 - [Deconstructed watch: Ulysse Nardin Freak ONE](a105ef0f-0002-4390-a842-893d3ee0e8e2.md) · *ft*
@@ -53,6 +54,7 @@
 - [Bond bull markets: lessons from the past](ea867ea4-08ec-40ab-9bfb-a3dc4de3fe94.md) · *markets*
 - [Investment timing: downhill trend saddles cyclicals with discounts](3e58ca73-94ac-4cd4-99a3-cd2f00792b0e.md) · *ft*
 - [Stone rarities show scale of Tiffany’s newfound ambition](ba06fa81-d1bb-4eb0-bb20-23cced904402.md) · *ft*
+- [Six more women say Crispin Odey harassed or assaulted them](ea92e2af-0beb-4990-8082-4a88e230acdb.md) · *ft*
 - [Gouache holds its own in the face of digital rivals](581197ac-3e90-4471-b8b8-3fe89cf8b654.md) · *ft*
 - [Gupta’s landlord and lender push to wind up trading firm](f1ac3698-8688-4da7-bb3a-c72846ae8eda.md) · *ft*
 - [Jewellery industry urged to see the light on sustainability](d8cdeca1-fd9a-4746-971e-af321659b1ec.md) · *ft*
@@ -65,6 +67,7 @@
 - [The Chicago private equity firm behind a mega-deal](882a340a-00f3-44ff-8f49-7a943b115598.md) · *markets*
 - [FTAV’s further reading](89f7ab40-a31c-49cb-a139-2de7bb51ddf3.md) · *alphaville*
 - [Why Spain’s election threatens the EU’s climate agenda](2f653cc5-1b96-4b26-92bc-7796a4c7917c.md) · *ft*
+- [Something has changed](8baad47e-6ab9-431c-a570-fea13889a12d.md) · *unhedged* (markets)
 - [Janet Yellen says security should not derail US-China economic relations](c3bdcb03-8ac9-4ee1-8770-3f5896727878.md) · *ft*
 - [What exactly is your problem with stock index concentration?](13f34a3f-8dab-4797-8e40-e1436be9cd23.md) · *alphaville* (markets, equities)
 - [Brazil’s tax reform wins approval in lower house of Congress](38b6d3ed-47eb-4581-be9b-59113e0f5026.md) · *ft*
@@ -72,9 +75,12 @@
 - [UK house prices fall 2.6% in biggest annual drop since 2011](681188a5-f508-48de-b09c-b4721cf0a44a.md) · *ft*
 - [Lil Uzi Vert: Pink Tape review — an exhausting litany of sexist jokes and brags](a99c79f8-4175-452c-b31f-3faec733f13d.md) · *ft*
 - [Get the Barbie look (for grown-ups)](c1a722d8-63ca-4d6f-af52-be759de09151.md) · *ft*
+- [Wall Street stocks fall on mixed jobs market data](9b769928-6dbb-4ae1-ad10-323c62a0363d.md) · *markets* (equities)
 - [How to host a summer party](51da6440-ed27-454e-99a5-c3499cd70c3b.md) · *ft*
+- [Power shifts in regions no longer rest on UK’s ‘realignment’](66b6eaab-f43e-4b99-bd0f-d43944638c6b.md) · *ft*
 - [Tamara and Natasha Surguladze: ‘In Georgia, a meal can last all day’](44a5385b-05d0-4b34-af59-f81e16063394.md) · *ft*
 - [JJ Martin: ‘I’ve relaxed into the beautiful chaos that is Italy’](5ef08b70-37fa-451a-8f90-36df69b232fe.md) · *ft*
+- [Architect and designer Vincent Van Duysen talks taste](6ba4ff8e-78d2-44d7-bcfd-bf3b47591b0a.md) · *ft*
 - [Xin zhong shi, and the rise of the made-in-China movement](c179020c-ccb8-4748-96ce-97a8cc5ce28e.md) · *ft*
 - [The call of Porquerolles](37e30641-bde5-4007-b54f-dc74d56edd50.md) · *ft*
 - [Margherita Cardelli Cavaliere and Gerardo Cavaliere: ‘You don’t leave the table until the important discussion gets resolved’](bcfceb1e-3664-4bf2-9231-78fc64e66730.md) · *ft*
@@ -88,12 +94,15 @@
 - [Psychonauts — the golden age of narcotic inquiry](91396846-d90f-49fc-b705-a608dfa5bcb1.md) · *ft*
 - [Mister, Mister by Guy Gunaratne — the life and times of a jihadi poet](c6f0e7c7-26cf-4718-8b01-31d1a9e250bf.md) · *ft*
 - [Time for a new climate target?](ad442475-a7dd-4903-a24a-9989c4f38000.md) · *ft*
+- [Singer-songwriter Hamed Sinno put poetry into Amazon posts](98eb8074-513a-4f4d-ab0f-e07c75850f61.md) · *ft*
+- [House museums #24: Fumio Asakura Museum of Sculpture](8f30f7ae-70f8-4abf-8afd-891569cf5ecf.md) · *ft*
 - [France cracks down on fireworks used in clashes with police](ba13d4e1-1aae-4d23-bd8a-a844d15bc59a.md) · *ft*
 - [Open Society president Mark Malloch-Brown: ‘Obviously “Lord Global” got that wrong’](e7d7aab6-1fa9-47bb-a019-49d687752433.md) · *ft*
 - [BP in talks over insurance deal for £30bn pension scheme](78934baa-e97e-4cd1-b07c-b0957d945f7b.md) · *ft*
 - [Cryptofinance: BlackRock takes on SEC in bitcoin ETF battle](429c9e41-3dc3-4ed3-bd32-287200ceb44b.md) · *markets*
 - [FT Weekend Quiz solutions](202892a2-c411-4b03-9bf7-e5214b366829.md) · *ft*
 - [Then You Run review — teenage heroines take on heroin dealers](8693af5e-7beb-47b6-a0d2-4c3c79f58384.md) · *ft*
+- [FT Weekend Quiz: JM Barrie, Perugia and ‘Citizen Kane’](fda9be51-aab7-4183-afa5-25ee9eb38a27.md) · *ft*
 - [FT Weekend Magazine Crossword Number 647](5f4456b7-2c5f-4f6b-9fef-12f506f86c40.md) · *ft*
 - [Non-doms caught up in UK ‘fiscal drag’](6fcdecd1-d8ca-4312-965c-462edd698650.md) · *ft*
 - [Samsung: AI chip stock frenzy needs reality check](c0f7c0e5-831a-47cf-a73c-a138b0ec3a2b.md) · *lex* (technology)
@@ -112,12 +121,14 @@
 - [The airlines versus flight shaming](428b3fbc-83e0-43ae-90e3-ea5f2022b57f.md) · *ft-view*
 - [OneSavings Bank: rational customer behaviour pummels bank’s market value](d0419a2a-b295-435f-8cca-e2a432a70371.md) · *lex*
 - [Nobody likes UK plc like UK plc likes UK plc](ec0a14b2-2aa6-43a7-b99c-7c86def8988b.md) · *alphaville* (markets, equities)
+- [The Lex Newsletter: scapegoating catches sheepish banks on the hoof](5f137d13-a74f-4abe-b9ff-8036c57fe13a.md) · *lex*
 - [NFTs/OpenSea: digital asset prices have further to fall](3c2f7244-fcd6-4068-a52d-b3987523b660.md) · *markets* (lex)
 - [Scotland calls on UK ministers to decriminalise possession of all drugs](35a4df67-7158-42af-be28-94be6d60f907.md) · *ft*
 - [Telegraph Media Group seen as a ‘distressed asset’, ex-director says](f0e49fb1-0baa-49e2-8d64-878dfcee253e.md) · *ft*
 - [Walk on the wild side with rambling roses](c2af2c57-b689-4a32-8948-6b29bce4b1bb.md) · *ft*
 - [Eight garden parasols to cover all bases](b03c7489-22cb-4dd8-bad0-60dc6dfcb878.md) · *ft*
 - [Ant Group launches $6bn buyback after regulatory crackdown ends](295813d8-edd5-4eaa-8251-70a141209847.md) · *markets* (technology)
+- [UK plans to ease cancelling subscriptions come under fire](8cc19f43-2b24-4ff7-bf57-d3fa4bba585b.md) · *ft*
 - [WHO urged to pay reparations to DR Congo sexual assault victims](b40feb79-9ddc-4af6-8dfb-34c84c215d3e.md) · *ft*
 - [Keir Starmer’s bid to smash the class ceiling](bf5e32cb-cf31-4b45-85cc-80de191d5259.md) · *ft*
 - [Barbie is a brand that keeps changing with the times](6d02f389-d1be-4755-9b4f-264d4812c458.md) · *ft*
@@ -143,6 +154,10 @@
 - [Letter: Private healthcare is far from immune to the plight of the NHS](25244820-ecac-4af3-ac47-adb5a4a78c5b.md) · *ft*
 - [Amanda Staveley: the ‘fearless’ financier easing Saudi drive into sport](3c2c6fef-7f24-4456-8f53-037685616e74.md) · *ft*
 - [OECD pressed Australia to drop plan to reveal where multinationals pay tax](b21cfde0-8940-45db-b3e3-3e9807d7b957.md) · *ft*
+- [Luxury cruise liner’s launch delayed as dozens of ships face potential safety hazard](8cfa4fdf-6d8d-486f-8be9-e14cafb36a43.md) · *ft*
+- [Diverse is not the same as cosmopolitan](89412e38-875f-4679-bd8b-410817dde8b5.md) · *ft*
 - [Dutch government collapses after immigration dispute](95c66fb5-9cbe-492e-abc9-b2affa2137d3.md) · *ft*
+- [Hunt looks to City of London to bolster UK growth](a8383582-74cb-4187-bb30-1da5304cbeec.md) · *ft*
+- [Hunt rules out big UK tax cuts and admits inflation goal ‘challenging’](57af465d-bf51-464b-9592-92d8de16bb92.md) · *ft*
 - [FT Crossword: Number 17,463](7e42f2de-f47d-4aad-8126-5e0b080c2f56.md) · *ft*
 - [FT Crossword: Polymath number 1,238](3ed6161f-e48a-4228-a277-e35dcdd98506.md) · *ft*

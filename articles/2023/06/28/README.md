@@ -1,6 +1,6 @@
 # 2023-06-28
 
-159 articles · [June 2023](../README.md)
+165 articles · [June 2023](../README.md)
 
 - [India gears up for multibillion-dollar battery subsidies](d6f827e8-6f4e-4d2d-9f79-57540717d9f6.md) · *ft*
 - [China’s $7tn energy overhaul sparks battery ‘gold rush’](42627028-5425-4fea-9872-b25023c9f3cb.md) · *markets*
@@ -49,9 +49,11 @@
 - [Private equity’s field of dreams](a3c3f7f4-dd8f-42a1-9f68-d939a6cd5d88.md) · *markets*
 - [Oceans hit by extreme heatwave](cbc3b7cc-916e-4913-98ae-0bbb78cc8708.md) · *ft*
 - [How a big biotech’s start-up gamble went wrong](13073d23-ef5f-4b5d-a942-88f032f58a89.md) · *ft*
+- [Why are so many newly floated companies being taken private?](7ef9ffa4-100f-4d9e-b752-8ac5f7b9b0f9.md) · *alphaville* (markets, equities)
 - [How the EU trade agenda lags behind what was promised](75854087-5103-420c-8cd0-33b2c03eabb7.md) · *ft*
 - [CRE’s strains are contained](239e3804-b05a-45f6-acaa-3bd748eb64fe.md) · *unhedged* (markets)
 - [FTAV’s further reading](cd1c2c90-a70d-4952-be90-eb86c977ed44.md) · *alphaville*
+- [Menopause in the workplace: breaking taboos](730dc8c5-1ac0-4aba-af21-1ac074540c3f.md) · *ft*
 - [Boohoo raises ‘serious concerns’ about Revolution Beauty board](a4bd1075-e53b-4617-9efd-5f7079e6cb20.md) · *ft*
 - [Wall Street shares waver as central bankers warn of more rate rises](120163b4-5bf3-4a84-b4d9-5872effa5b94.md) · *markets* (equities)
 - [UK government looks at nationalising Thames Water as crisis deepens](deaf19d6-8da1-4241-a1e6-2635535de88e.md) · *ft*
@@ -61,6 +63,7 @@
 - [The EU must not lose its nerve on Slapps and honour ‘Daphne’s Law’](2b3ece00-3e4a-4660-a323-a370b8ea3f2d.md) · *ft*
 - [Sichuanese picnic rolls — a Fuchsia Dunlop recipe](684060f1-60ba-4fd8-b149-94ec10360ac3.md) · *ft*
 - [Protests break out in France after police shoot teenage driver](250e7246-1c2a-4039-a162-f64f71b82782.md) · *ft*
+- [Italy’s Giorgia Meloni rails against further European Central Bank rate rises](5d8035c8-72f6-4336-8e12-21d12f0dbcd3.md) · *ft*
 - [What’s next on the road from Paris to Dubai for climate finance](c2f2ffba-c2f8-4e80-a19b-44672cb53b2c.md) · *ft*
 - [How heat discrimination divides US cities — right down to the trees](bfd7447a-72c1-4ae7-b508-18b3b5784d2f.md) · *ft*
 - [Politics hang over US brands during Pride month](4475c535-5010-4c8f-9821-c1f393a6f326.md) · *markets* (gillian-tett)
@@ -68,9 +71,11 @@
 - [The Trouble with KanYe, BBC2 review — the disturbing new incarnation of Kanye West](0d3cbcc1-44f3-41f3-b82a-8127748271b3.md) · *ft*
 - [Naples in Paris, Louvre — Italian treasures travel to the French capital](fcdc155c-943b-49a0-a586-b20c7f016df3.md) · *ft*
 - [The Lex Newsletter: every start-up is now an AI start-up](729b8705-e8fa-4ef1-beb7-2d3f6fe5d06e.md) · *lex* (technology)
+- [Silver Lake’s Egon Durban says firm focused on ‘all-in bets’](5c19de5d-6ff4-40fb-87b7-16c65bfde320.md) · *markets* (technology)
 - [How to avoid the shallow end of pool design](29158444-32d0-4746-b872-87df8e070638.md) · *ft*
 - [Britain is being primed for a ‘hopeless’ election](c8f3e72c-a51b-4ad2-8189-1f07163c7e86.md) · *ft*
 - [Police raid more than 20 offices and premises in Adler Real Estate probe](5d8ae33a-13fc-4db5-b1ba-22d80c80c5e8.md) · *ft*
+- [EU rejects US offer to end steel tariff dispute](42d968e5-cb13-4ccb-9f93-b1a321303a14.md) · *markets*
 - [Stendhal syndrome: theft, passion and art’s captivating power](3477b8d5-842c-4572-99c4-5460fa4ea890.md) · *ft*
 - [Thames Water: bursting balance sheet requires large financial plug](d7ab5846-5701-47bd-b6d4-95af9a96d7f0.md) · *lex*
 - [Pension schemes argue London listing reforms would damage City](be9c4142-052b-421d-852b-ae379b99597f.md) · *markets*
@@ -91,6 +96,7 @@
 - [Switzerland vetoes export of 100 tanks to Ukraine despite never using vehicles](f33417b0-89a6-4212-a052-41da96f75234.md) · *ft*
 - [Germany’s failure to attract business investment ‘alarming’, say economists](2e3dcd37-954d-49b9-aab5-a2947598d2a4.md) · *ft*
 - [Korski drops out of London mayoral race after groping allegation](936d71ce-cf12-400d-adbb-a7a0c302cb81.md) · *ft*
+- [Israel critics investigated over call to resist judiciary overhaul](4f4d6d8d-7b7e-45b3-9bc5-be221508f31b.md) · *ft*
 - [Aerospace industry races to catch up as travel demand surges](a0f31806-26d8-4639-a61a-9bd27152b4ca.md) · *martin-wolf*
 - [Central bank chiefs warn interest rates will keep rising](75b779bd-4023-4370-9916-adbc4d57ff2f.md) · *ft*
 - [Canary Wharf is changing, not dying](8156bd84-978f-4860-886c-92ce7abba58d.md) · *ft-view*

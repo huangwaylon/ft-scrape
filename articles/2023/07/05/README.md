@@ -1,6 +1,6 @@
 # 2023-07-05
 
-153 articles · [July 2023](../README.md)
+154 articles · [July 2023](../README.md)
 
 - [China’s efforts to understand Europe remain a work in progress](2069b8a8-77a0-4616-95a8-c9dc3dcfb79f.md) · *ft*
 - [China gets a new central bank chief as economy struggles for lift-off](1c23353c-bda7-4ab5-b02a-e9bff11768ca.md) · *ft*
@@ -132,6 +132,7 @@
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](88ccf8c5-2150-4166-a5af-1b65546c6f8c.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](9acd2dc9-8887-4bc3-82cb-6b9af2124378.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](9c017756-60fa-41ef-8f18-f26b8c184efd.md) · *ft*
+- [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](9d5502c1-1727-4057-b9ae-d369ea2dbb80.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](9da3d109-1fdb-41d6-8986-21a4d43e5fed.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](afb78e10-2a5f-4dbc-9e26-57c6cf4e2308.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](b1690a69-0a8d-4460-b411-354a2715fd34.md) · *ft*

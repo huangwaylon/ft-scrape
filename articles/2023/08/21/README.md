@@ -1,31 +1,42 @@
 # 2023-08-21
 
-50 articles · [August 2023](../README.md)
+81 articles · [August 2023](../README.md)
 
 - [Letter: Why Europe’s democratic deficit myth lives on in UK](285195bb-08bf-4878-9b41-16132b225dc1.md) · *ft*
 - [Investor Boaz Weinstein leading rival bid for hedge fund Sculptor](4b5f24b4-8485-4022-bb61-65d3589780b6.md) · *ft*
+- [Relevent Sports, the billionaire’s media group selling football to America](18f1a34b-22e4-4ee1-b522-403eeec073a7.md) · *ft*
 - [Advance of the AI adviser: machine learning’s role in managing fortunes](6766a3bd-1cec-4e88-9f51-5ed93b39528c.md) · *markets* (technology)
 - [Drought causes headaches for Panama Canal](0a5a5af1-4f2d-441b-bebb-9449e191e580.md) · *markets*
+- [Introducing: The Russian Banker](97dc9c1b-7fff-47c1-86b7-b1c1eb27230c.md) · *ft*
 - [As autocrats deepen international ties, their opponents seek strength in solidarity](b0c3a9bb-6073-4ab8-ae0c-0da721bbece4.md) · *ft*
 - [Too much is at stake for UBS to fail in its integration of Credit Suisse](6376a704-1c61-4c5f-8f81-e7e924a31bac.md) · *ft*
+- [Empowered files for Ark and 21Shares-branded bitcoin futures ETFs](dcfcb13a-4536-41b0-bb6c-9726e9761a44.md) · *markets*
 - [The choices of strategy for Jay Powell](e084a147-9d84-4904-a2f1-c0254c72f9f9.md) · *ft*
+- [UK leads in genomic sequencing but must invest more, warns top scientist](94101adc-1c22-4edd-97cd-438e074353e6.md) · *ft*
 - [Paris’s best silverware gets a polish](b67fb1f9-b2b5-4928-ac18-b01e2f5326a1.md) · *ft*
 - [Wanted: The Escape of Carlos Ghosn — is the automobile titan a ‘victim or a villain’?](d4c37232-c0bd-4aec-8561-c0e1b6fce4a4.md) · *ft*
 - [The Price of Truth, Channel 4 — punchy portrait of Russian journalism under fire](0f1b9c11-267a-44f6-8273-7bc660d6c082.md) · *ft*
+- [The Santiago Boys is a dizzy ride through Salvador Allende’s Chile — podcast review](f70cfd9a-7d62-4834-abf7-615f4bee3229.md) · *ft*
 - [Private fund industry prepares for battle over sweeping US rules](2d304e88-f99e-4b3f-bc39-0debd937675b.md) · *markets*
 - [Director Penny Woolcock: ‘You can learn a lot from looking at the edges’](7013e875-2529-4d92-bf4a-f6404e50e50a.md) · *ft*
 - [Drought causes headaches for Panama Canal](3a9e06b6-2b46-4f80-8204-93855ee50a44.md) · *ft*
 - [The à la carte world: our new geopolitical order](7997f72d-f772-4b70-9613-9823f233d18a.md) · *ft*
+- [Letter: Why excluding China from the AI summit would be a mistake](3829707c-b93e-4715-bc7e-4de917e76914.md) · *ft*
 - [Citi considers overhaul that would hand more power to chief Jane Fraser](c8349012-5cbf-4434-9486-9a8f0e22d6b3.md) · *ft*
+- [The best new books on economics](28a3dfb4-8c0f-495c-87b7-2a0cb643be51.md) · *ft*
 - [Ukraine nears deal with global insurers to cover grain ships](6b9996cb-44a5-4074-b226-6176cf65cc2f.md) · *ft*
 - [The battery revolution](46319aa4-a395-45ab-be4f-dde8d038e23b.md) · *ft*
+- [China growth hopes fade after modest rate cut](6d2927c0-bf6f-4b56-87ba-9d8a26fff921.md) · *ft*
 - [Anti-corruption candidate wins Guatemala presidency in landslide](272df916-7eeb-413e-a67b-762365d14b91.md) · *ft*
 - [Ignore the angry bleating of aggrieved creditors](43166af6-9e43-4129-b47b-10cd36460054.md) · *alphaville*
 - [FTAV’s further reading](3d204be1-0985-494f-998a-c8503132d4cc.md) · *alphaville*
+- [China’s confidence deficit](5100279b-d063-4f31-aa9d-f36e5de99c47.md) · *unhedged*
+- [Beware, a 2023 Spac oddity](0ee1ae81-b457-4127-ab43-fecc245672d5.md) · *alphaville* (markets, equities)
 - [Australian prime minister Anthony Albanese arranged PwC internship for his son](ee94feb7-b8e9-46be-9841-9abf7a22bd68.md) · *ft*
 - [Xi Jinping to pay state visit to South Africa ahead of Brics gathering](0f7350a2-e17f-430f-8ee1-e6304024cb24.md) · *ft*
 - [Australia’s IAG reports $4.5bn of Greensill legal claims](52fdd08d-54f9-403e-850f-27bfea022e77.md) · *ft*
 - [European gas prices rise on growing prospect of Australian LNG strike](3422e61b-2869-44b2-8cc4-f26cf45dbe46.md) · *markets*
+- [How my AI friend ‘Pearl’ helps me manage my diabetes](2dee3eb0-5e7e-465e-b8c0-595647125d7f.md) · *technology*
 - [Old people are the worst](0b0b4348-403e-45b6-a244-802b0bf7df42.md) · *alphaville*
 - [Goldman Sachs explores investment adviser sale in retreat from mass market](5286af4a-3d89-4814-b45c-ebb67eb4b5b2.md) · *ft*
 - [German producer prices fall at fastest pace since 2009](53536e55-3a2e-4877-a7dc-e4dc189a2020.md) · *ft*
@@ -34,20 +45,40 @@
 - [Paris Olympics promises Seine clean-up after pollution spoils triathlon](767d97e5-67f2-43b7-be27-edddeb3fdbe2.md) · *ft*
 - [The uneven response to US natural disasters](43dc52b3-b2f0-4766-834f-08bebcf46676.md) · *ft*
 - [British serial killer Lucy Letby to spend life in prison after murdering 7 babies](e3047d98-07f1-4071-ae95-22334463e7fb.md) · *ft*
+- [Stormzy, All Points East review — London rapper delights with singalongs and soul-searching](f9ed9b09-faf8-4194-9999-c1363c85c363.md) · *ft*
 - [The Yellow Wallpaper, Copenhagen review — unsettling new opera takes on motherhood and mania](8ec2593b-6db3-4cba-9bb5-13458e3d7fbe.md) · *ft*
+- [Can King’s Cross provide a template for UK regeneration?](7421db66-3b79-451d-91f3-ed7e8462fdf5.md) · *ft*
 - [Why Treasuries have been clobbered lately](b6e99863-cdd3-4b63-af08-2e7f9afdcec8.md) · *alphaville*
 - [Endgame, BBC Proms review — György Kurtág turns Samuel Beckett’s absurdist play into a haunting opera](4265bf06-fa3e-4096-98e7-183906be30a3.md) · *ft*
 - [University is more than just a springboard to a job](daf145c6-99fa-4c53-bc76-3fd3f77c076a.md) · *ft*
+- [When small is beautifully organised](0863ba88-af17-4b27-8ddd-2752fb71a99e.md) · *ft*
+- [Thungela: rail fails transport miner from ignition to ignominy](9bee6673-0bae-46c1-957d-24bf1dfedec4.md) · *lex*
+- [Bloomberg overhauls management team with Mark Carney to lead new board](4e298ff7-8d34-4498-8908-dc945e2bc93e.md) · *ft*
+- [Bloomberg LP has a new CEO](a91ba752-bdea-41ff-8199-1c49539e346f.md) · *alphaville*
 - [The great opportunity of women’s football](b2bbb64c-bb9f-4ec3-8b60-a76464bd0b8b.md) · *ft-view*
 - [Citi: Fraser the Razor needs sharper edge in her battle with The Blob](da36296d-3c0c-4911-bd1a-f90fc3a89ab4.md) · *lex*
+- [China’s growth response falls short](b435c5a2-ac26-4065-b979-6e18a4014d1d.md) · *ft*
 - [Finastra/buyouts: sunk costs come to the fore as deals hit rocks](ac338d8a-76d5-4386-9ab0-05916489ee66.md) · *markets* (lex)
 - [FTSE 100 bosses given average 16% pay rises](3a55f34e-466b-4649-8f75-95188fe7ce80.md) · *ft*
 - [Police halt probe into cash-for-honours claims against King’s charity](e220e11e-23c0-41b1-aad8-e723c068c396.md) · *ft*
 - [FirstFT: UK chip designer Arm unveils US IPO plans](7c464758-4beb-400c-8b43-eb110db921be.md) · *ft*
+- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](163c875e-10b6-44b6-be82-163d4221b5a7.md) · *ft*
+- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](34b68db8-6ef4-41f2-a9cb-162974137a10.md) · *ft*
+- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](4d63b4fd-69e6-42da-8618-48779e790cc9.md) · *ft*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](4e3ba252-4221-4686-91e8-bec497595482.md) · *equities*
+- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](55e6f1b4-73ca-4b70-884d-45d82fcb4663.md) · *ft*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](5ac21f28-b8fd-475a-9999-7e872a5cf6a1.md) · *ft*
+- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](5e1d3573-8b9e-4310-981d-dd3b583f8fd2.md) · *ft*
+- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](71307e38-f1af-4e02-9bd4-b8a96702659e.md) · *ft*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](758ad685-6cc2-4b8f-965c-5eb17df3256f.md) · *ft*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](7f4077da-6fdc-4751-8378-7cde69eb061c.md) · *ft*
+- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](8e54ef49-14f7-4545-b468-2ca3cbe61242.md) · *ft*
+- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](a1f41169-f26d-4bca-b6a5-30342eaf2e6d.md) · *ft*
+- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](a827d076-93e3-42de-a0f5-21917dbcf41b.md) · *ft*
+- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](a83d8157-7506-41ea-8028-aa5080185d56.md) · *ft*
+- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](bbcedf32-34b5-4420-966c-415fff331efc.md) · *ft*
+- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](d10e580f-3573-4e48-ae1e-3de492508a43.md) · *ft*
+- [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](d5fa3ef5-9ecd-44d8-9576-84a47e927c43.md) · *ft*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](e4b6ea57-ad5b-45c2-abf6-9e9c7f990a01.md) · *ft*
 - [News updates from August 22: Microsoft submits revised Activision bid, BoE warns on corporate default risk](eac99f44-add1-4a08-94e9-d496d4821d6c.md) · *ft*
 - [Letter: Schumpeter’s view on the tax state is worth recalling](cafa550d-2ac7-4c23-bcca-cb871aaef19f.md) · *ft*

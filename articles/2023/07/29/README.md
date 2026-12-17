@@ -1,6 +1,6 @@
 # 2023-07-29
 
-16 articles · [July 2023](../README.md)
+20 articles · [July 2023](../README.md)
 
 - [Chinese feminists flock to see ‘Barbie’](f3eaa24f-cd66-476f-815f-6d0536b34d62.md) · *ft*
 - [‘Preoccupied by survival’: funding crisis threatens future of Edinburgh Festival](d4374ed7-0e57-4f77-b3ee-f6912cc11e20.md) · *ft*
@@ -15,6 +15,10 @@
 - [Food, the Edinburgh show cooking up thought-provoking comedy](84c6ebd6-958a-49eb-8492-2bf1db655d4e.md) · *ft*
 - [A summer garden special](d6deeb8f-5823-4803-8ee9-80ae42c686e7.md) · *ft*
 - [A victory for common sense in Spain](29e42d8b-be6a-4790-8fc5-ee1a69e07719.md) · *ft*
+- [Why Rajiv Jain is betting on an Indian yoga televangelist](3cc4827b-3c05-4205-b073-0d91e1cb7b38.md) · *ft*
+- [Bosch boss urges Europe to be more competitive and worry less about China](c925029f-6f56-42e5-b940-6f323beaf5e1.md) · *ft*
+- [Mitch McConnell’s ‘sandbag’ moment stokes anxiety over US gerontocracy](e699e290-4596-4d23-b50d-57b3ecc39f8b.md) · *ft*
+- [Bank of Japan policy shift boosts appeal of home market for local investors](e8028d7e-6244-42fe-9cbd-b8c461b5a208.md) · *markets*
 - [SK Hynix and Samsung’s early bet on AI memory chips pays off](8f65a241-414b-4661-8923-78f6b9941b65.md) · *technology*
 - [Confidence grows that Federal Reserve can deliver a soft landing for US economy](078cc92a-015d-4cc3-9c5a-46849f359000.md) · *ft*
 - [Colombian president’s son arrested on money laundering charges](c900824b-a74a-43c4-b7f4-92ddb9989927.md) · *ft*

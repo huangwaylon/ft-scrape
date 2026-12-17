@@ -1,43 +1,60 @@
 # 2023-08-03
 
-83 articles · [August 2023](../README.md)
+112 articles · [August 2023](../README.md)
 
 - [Donald Trump indicted for attempting to overthrow 2020 election](a9bd0aec-df39-4a0f-b1ce-e28e3c661c86.md) · *ft*
 - [Indian opposition corners Narendra Modi on Manipur violence as fears of wider unrest grow](64018b44-677a-4e7b-a5c3-3eee6af483ec.md) · *ft*
 - [Will Donald Trump end up in prison or the White House?](21f0d15b-1ee5-4fcd-b71d-95f9060662ad.md) · *ft*
+- [TCW agrees deal to buy Engine No. 1’s ETF business](73ca905c-42bc-4057-84aa-f8bb00a3f487.md) · *markets*
 - [Ousmane Sembène: ‘the father of African cinema’](c983d8dd-465d-4627-8900-333058e95160.md) · *ft*
 - [The Future Future by Adam Thirlwell — from Hispaniola to the Moon](ccf0dbd7-6a63-42c0-8434-19b1e8023a98.md) · *ft*
+- [Van Cleef goes on the Grand Tour](b4124ca7-a502-40ef-8f04-989ccbf697e9.md) · *ft*
 - [Lawyers warn of ‘massive’ test for attorney-client privilege](691ca70f-0bef-4bde-9379-cd98673457eb.md) · *ft*
 - [US seeks to set aside convictions in KPMG audit scandal](d61e3a06-3bf0-48e2-97f6-736bbe9ecb80.md) · *markets*
 - [Do you have a plan for your retirement money?](38b4e1ce-582f-4fee-b6f2-8127ecfd9d5d.md) · *ft*
 - [Miu Miu’s very good year](f98bf365-2e4c-448b-85bf-7f2a8164ae7f.md) · *ft*
 - [Goldman Sachs hit by senior departures as lower pay and overhaul take toll](fc36dc01-2299-40f8-a00c-3288fac1d37c.md) · *ft*
+- [Varadkar says Ireland must ‘do more’ to monitor Russian naval threat](bfb26fd9-c1f5-49af-af97-f70351b20451.md) · *ft*
 - [UK chip sector cannot ‘recreate Taiwan in south Wales’, says tech minister](7bb96cc9-eabe-43d8-a552-2107354c3ea0.md) · *technology*
+- [UK and EU divide opens up on dealmaking regulation](c89fc1b9-5b1b-4f1c-9906-7f0e322fb3ac.md) · *markets*
 - [Advertising has reached a new low in the age of podcasts](d92e3403-079e-4d29-a813-d0868c5de592.md) · *technology*
 - [A hard landing for Europe?](04501d8e-7c99-4942-9951-ba0e5622eb00.md) · *ft*
 - [Donald Trump pleads not guilty during first appearance in 2020 US election case](3dba52fe-855c-4c63-82b0-4900b0ae7ed9.md) · *ft*
 - [HMRC under fire from small businesses over cuts to phone services](b8cd5712-0d8e-4331-83ad-86f7954c4d67.md) · *ft*
+- [Israeli tech sector sounds the alarm over Benjamin Netanyahu’s judicial changes](f893c5ca-8f53-4f18-a368-57c1a10b0217.md) · *ft*
 - [National champions now dominate in banking](d1cac5f8-933f-42e3-9fe1-4c7ac562fc1a.md) · *markets* (equities)
 - [Investors turn gloomy over Europe’s economic outlook](86e81a5b-b946-4e1f-b7a0-aa23efb6323c.md) · *markets* (equities)
 - [Inside EY’s brewing succession battle](91991872-a1eb-48c5-93e8-159fe103b796.md) · *markets*
+- [Higher yields threaten the equity rally](645907db-e304-4dd8-966b-576aa3bc8108.md) · *unhedged* (markets)
 - [FTAV’s further reading](d948a97e-2d29-4d99-ab97-f75fd5db9b19.md) · *alphaville*
+- [AB InBev reports steep drop in Bud Light sales after trans backlash](e77c3c2a-7fc6-4b96-8f74-cd7542fbb93a.md) · *ft*
 - [Apple in India and Nintendo’s IP push](14bc9c12-0f68-4435-bdb2-6ea318a7e215.md) · *technology*
 - [Adidas pledges to donate €110mn to charity from Yeezy sale](e8e5d8d8-f2c5-4990-bbc8-fd43e966413c.md) · *ft*
 - [SocGen beats profit expectations despite rate rise cap in France](0b8318f5-f4e8-4831-922d-632591fa6a10.md) · *ft*
+- [NFL star Tom Brady takes stake in Birmingham City football club](c10bace2-1327-456e-8098-33573dc298cd.md) · *ft*
 - [After divorce with EU, UK’s future involves getting closer](19544b54-1c99-4e84-b1f5-4c0675b087e8.md) · *ft*
 - [Gautam Adani’s Ambuja Cements buys Sanghi Industries in $600mn deal](13b7724a-59c2-4e49-8ed9-17b857cea3a7.md) · *ft*
 - [Climate activists arrested after scaling Rishi Sunak’s roof in North Sea oil protest](bdbfd127-1f20-47c3-b8fe-d93d3659b2fd.md) · *markets*
+- [Free Lunch summer reading](7d3640bd-73a7-4058-89ca-43ed4b37cf71.md) · *ft*
 - [GAM urges shareholders to accept Liontrust takeover as outflows rise](d1c3356a-d6de-4b70-b806-e0e628abdff1.md) · *markets*
 - [Cadet, London: ‘The rest will be history’ — restaurant review](53cd55f3-bf5d-42ad-812d-bac7e3f2d4c1.md) · *ft*
+- [Courting Middle Eastern autocrats won’t solve Europe’s refugee crisis](49a52369-62ee-4eb5-9efb-ad1f066a5734.md) · *ft*
+- [Israel and the US are battling identity crises](9a8a9bc0-0a81-43e6-b215-bde2611ba6cc.md) · *ft*
 - [Are Scotland’s rent controls working?](2152bba5-9da4-446f-b780-2fa4fe5e3c7d.md) · *ft*
 - [Zelda and Super Mario Bros Movie push Nintendo to blowout results](bbf23093-d388-4c4d-ba4e-170273991f59.md) · *technology*
 - [Turkey’s inflation rate jumps to almost 50%](2128b96c-2696-4df6-8d7f-0c625a7b2497.md) · *markets*
+- [Open Up — Thomas Morris’s surreal short stories of men on the edge](f7520dfd-d69a-4f05-bfbe-e6dbb5055753.md) · *ft*
+- [The Lost Flowers of Alice Hart TV review — gripping tale that resists sensationalism](7216168f-0521-4c5a-8ff9-dd4db5e75be1.md) · *ft*
+- [Lufthansa posts record profits as ticket prices soar](479f6335-58a0-4cfd-beb9-333b6672f28e.md) · *ft*
 - [Rolls-Royce profits surge on global travel rebound](4ee987b0-8c07-4eaa-9da3-7d076cbe197c.md) · *ft*
 - [Infineon spends extra €5bn on Malaysia plant in bet on electric vehicles](e987dd0f-6076-4c0e-9650-a59bf2d9a254.md) · *technology*
 - [Worldcoin/Altman: lowballing for eyeballs will not brake AI juggernaut](52ba2a7e-1212-4b08-9ff2-d44175f46a59.md) · *markets* (lex, technology)
+- [The Winding Stair — Jesse Norman holds up a mirror to political chicanery](31e3ce42-d74c-4275-9a63-4d423b75675c.md) · *ft*
+- [Citi investment bank head Paco Ybarra to leave after 36 years at lender](9a14feb8-a611-42b7-bbaf-31aaa09d202f.md) · *ft*
 - [The Indian Queen at the Salzburg Festival review — too much control](ffad2046-d92f-42f1-8b93-b2c5b4381bfb.md) · *ft*
 - [Separating the haves and have-yachts](3424cbc9-f33a-436a-bbb1-e8f60f4cbf46.md) · *alphaville*
 - [There is political logic to Fitch’s downgrading of US debt](b50c561f-3339-4857-ac4a-6d6e5fec6587.md) · *markets* (gillian-tett)
+- [Wizz Air chief hails ‘capitalist spirit’ behind £100mn bonus package extension](7cfb20d3-7d44-49be-8b81-effedb460c43.md) · *ft*
 - [UK discount retailer Wilko on the brink of collapse](9bbb9317-fe3c-4efa-8680-022c2e73132c.md) · *ft*
 - [Hot property: five homes for sale in the French Alps](55743bae-af29-46fa-8238-945a6b6a4ea2.md) · *ft*
 - [FirstFT quiz: the week in news](226ce19f-0268-4838-b910-2914a1d42e71.md) · *ft*
@@ -46,19 +63,26 @@
 - [You Hurt My Feelings film review — director Nicole Holfocener zooms in on neurotic Manhattanites](78945651-a397-4ec3-966f-bd6e6262357e.md) · *ft*
 - [Paris Memories traces the aftermath of a terror attack — film review](02c33143-5ca6-419f-b4d1-83df06dfa77a.md) · *ft*
 - [Black trans sex workers tell their vivid stories in Kokomo City — film review](5debd7ed-6a0e-4d50-a0f2-1c005123561b.md) · *ft*
+- [Joy Ride is a goofy, travelogue farce — film review](a7f67024-23c8-484e-91f5-a320b829fd4a.md) · *ft*
 - [Brexit ideology is being shunned as economic conditions deteriorate](0591d2ff-12ed-46e4-969d-738543b7c46b.md) · *ft*
+- [Saudi Arabia says it could deepen oil production cuts](acf3d816-c158-4ed4-b5bd-bed8e60d08a3.md) · *markets*
 - [Britons paid record £16.7bn in capital gains tax in 2021-22](1987db3a-a542-4052-88ce-440ff798784a.md) · *ft*
 - [The aftermath of Silicon Valley’s ugliest decade](80c95ff0-9719-4019-b92f-52e69a92cf71.md) · *technology*
 - [The Bank of England walks a tightrope](e1ee9b5a-8dd0-4caa-bb62-7c8aff20d5f8.md) · *ft-view*
+- [Apollo chief warns private equity industry ‘in retreat’ as rates rise](7d24db29-9046-42d3-a221-efb9e54db702.md) · *markets*
 - [London Stock Exchange Group teams up with Microsoft to develop AI models](e380f4a7-1144-428e-9dfc-b541ae23c21a.md) · *technology*
 - [Warner Bros: embattled Zaslav needs a script doctor](afd4fca7-784c-4a52-bb64-dbc52cb49693.md) · *lex*
 - [ICE/LSEG: New York’s strength gives London the delta blues](665bb508-b45e-465d-a359-33645fb2b9a5.md) · *lex*
 - [Bacteria in mosquito guts trialled as weapon against malaria](c4db7776-e776-4717-bf9d-7792d5ff0ad0.md) · *ft*
+- [New superconductor frenzy seems too super to be true](3e76f8a1-cc4a-4794-82eb-49b31a3c1e2b.md) · *ft*
 - [Fine banks that blacklist customers for political views, says UK chancellor](827bb98f-8f35-4001-877d-aff261be3b5a.md) · *markets*
 - [White House urged to limit US investment in Chinese stocks and bonds](cd6bbac2-4561-4f00-83a8-4b80068e1073.md) · *ft*
 - [Uber finally delivers](a0d10c90-fd01-49dd-9fba-7c432813415c.md) · *ft*
 - [US sailors charged with passing military secrets to China](e4c30175-5fba-448b-95d2-892110509221.md) · *technology*
 - [Uber finally delivers](1a666962-f2e9-43a4-9cb7-96fe6862f529.md) · *ft*
+- [Amazon’s online sales lift earnings and send shares higher](56e2950a-d8c7-46ff-aa36-3d2587424cc4.md) · *technology*
+- [Apple profits rise as services arm surpasses 1bn users](17d63b45-6005-499d-96ba-d141f732436c.md) · *technology*
+- [Sadiq Khan widens London car scrappage scheme but stands by Ulez](13376007-1fcc-4f23-bfe8-552a9205e5ee.md) · *ft*
 - [Correction: Meta’s Trusted Partner Program](9abb074a-86e8-4125-bed6-be0dfcfb7848.md) · *ft*
 - [FT Crossword: Number 17,486](36afc648-5465-4f73-bc4c-53a7223d1825.md) · *ft*
 - [Letter: What is the true cost of the latest travel boom?](de685203-ef1f-4f28-9bba-ba3e36113c29.md) · *ft*
@@ -67,6 +91,7 @@
 - [Letter: Women’s emotional touch is needed in tech sector](2d550a8f-9fcc-40ca-880c-f3c0f357ab47.md) · *ft*
 - [Letter: AI tools must be open to scrutiny and public debate](d2e76759-b5e0-4161-98b1-7f50339d2d48.md) · *ft*
 - [Pay UK households to accept new power lines, report urges](8eee1ecd-59ef-474a-8d7f-909da735063a.md) · *ft*
+- [New diagnostic centres to boost NHS testing capacity in England](1f050548-feed-41dd-8775-0ad902a4bf96.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](016d8637-a4ae-4d34-9d95-d83cdfc9c6ef.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](09945a6a-7b1b-47e8-8b15-a052e7736cf4.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](1d38bd38-cf57-468d-aa5a-6539abf9bfa8.md) · *ft*
@@ -76,12 +101,16 @@
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](311d131d-27e1-4a38-90d5-a6a217fbeb8f.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](471ec0aa-f2e7-41fc-8967-f5f4f23811fb.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](60580b6f-3ddd-4e6e-af9b-ecff204a3edc.md) · *ft*
+- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](6d7a40bf-c8bf-4410-9fd3-fd974eb678c2.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](86e75982-9cec-4626-8c7d-49d8f8c237c7.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](90bb433d-b743-43bf-acc6-d1d5e8075eee.md) · *ft*
+- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](96a09972-0688-4ca7-93c4-459eb42d1f72.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](a796de5a-9111-4a3a-b93a-2f2f39992bab.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](a842692d-c648-4327-8523-18c08afc8c98.md) · *ft*
+- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](b073a38a-c7ea-4139-8295-3c4d0042bfa7.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](c28b6fe1-0135-4102-8bff-9e11aaa65eaa.md) · *ft*
 - [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](f4f4ac78-3340-46df-af91-85c10a732f0e.md) · *ft*
+- [Live news updates from August 4: Moscow hands Navalny 19-year prison, US jobs growth lower than expected](fc73f25a-7ecd-4092-98c1-76acc3257faa.md) · *ft*
 - [KKR in talks to buy publisher Simon & Schuster for more than $1.6bn](8caf5427-c383-44ca-8330-50caab7280d5.md) · *ft*
 - [Rishi Sunak’s dash for oil and gas](f7d5c73d-4268-4c48-b8d4-2b34c591e6a1.md) · *ft*
 - [BoE pushes interest rates up to 5.25%](52559f1e-4c79-45bb-9b74-6affb8f20682.md) · *ft*

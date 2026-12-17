@@ -1,11 +1,12 @@
 # 2023-07-18
 
-137 articles · [July 2023](../README.md)
+150 articles · [July 2023](../README.md)
 
 - [The old approach to US-China relations no longer works](92728c53-839f-4d7e-870e-5758a5283a83.md) · *ft*
 - [Big LNG buyers and producers to tighten methane monitoring](2cbb9457-61b7-4d6a-8d26-28c79f48777e.md) · *markets*
 - [Extreme heatwave spreads across southern Europe](79d54dca-2e13-47a8-8b6a-991521dc6e25.md) · *ft*
 - [Asian tech rivals pare back ‘superapp’ approach as losses mount](415f96fe-6b0f-41a8-918d-557df7b70d10.md) · *technology*
+- [World Bank to ‘stretch every dollar’ with new lending measures](3b1928e3-5531-47a7-b11a-fbb9bd067fc7.md) · *ft*
 - [Rainbow polishes to make your nails pop](a53d761c-6725-4f8b-8cb0-e540cd532720.md) · *ft*
 - [Just blaming wage growth for inflation is misleading and dangerous](c31f98af-4cb2-4f93-be7f-8ae266ce5bfb.md) · *ft*
 - [Petro courts foreign investors to fulfil Colombia’s ‘potential’ beyond oil](fe2113c1-a128-49a4-b4fc-8282e66aee67.md) · *ft*
@@ -27,6 +28,8 @@
 - [Goldman Sachs wants you to lower your expectations](cd147602-51d2-40e9-9cb9-5c1611836d64.md) · *ft*
 - [China’s economic slump](2b1a29c0-0cb9-4d85-9f43-ccb0568e1352.md) · *ft*
 - [Am I paying too much for insurance?](d9b0de7b-ba82-45b7-8447-987d869397d5.md) · *ft*
+- [Peak social media: The power of influencers](3e46754c-eb11-4eb6-a3ae-354468dd0b5c.md) · *technology*
+- [China’s economic slump](bae02e6b-2660-405f-9f73-b6a9e7a64649.md) · *ft*
 - [Am I paying too much for insurance?](0af8c803-fc7b-458c-b22d-c3e886298be7.md) · *ft*
 - [Chinese developer Evergrande reveals $81bn loss from property crisis](df24ce99-99c9-48da-8f00-4436fa7866ff.md) · *ft*
 - [Peak social media: The power of influencers](e2518533-a33d-4126-91a4-2fc5961db399.md) · *ft*
@@ -44,6 +47,7 @@
 - [Saudi Arabia agrees deal to buy Turkish drones](23691b9d-b395-4333-84c0-f09a24e12a27.md) · *ft*
 - [UK grocery inflation eases for fourth consecutive month](bfa8de78-f751-4d89-b4f1-062d623f3f98.md) · *ft*
 - [Secret talks to return Ukrainian children taken by Russia](8d20d8be-6975-4497-aa5c-6c74d76b74e0.md) · *ft*
+- [Tesla co-founder’s battery recycling start-up closes in on $5bn valuation](4a7522f2-855d-4be3-be1a-d33f85713463.md) · *ft*
 - [New window on the secret life of orchids](e32a8664-c2f1-4532-beab-e9873ca7e51e.md) · *ft*
 - [Peninsula Istanbul: glamour on the Golden Horn](bc9d4d7d-623f-4e70-8bfa-99e1dfc2fa72.md) · *ft*
 - [Clean hydrogen projects need cash to lift off](1d4e5402-a4af-4b0d-a478-293b96bc0f55.md) · *ft*
@@ -53,8 +57,10 @@
 - [Gautam Adani pledges to expand empire in defiance of short-seller attack](7b5485d2-9691-4d68-8ff4-be60185b394a.md) · *ft*
 - [UK ‘over the worst’ of food price inflation, says Ocado chief](4fd64691-020d-4dee-bd6b-b7885e0983b5.md) · *ft*
 - [Evergrande: crash-test dummy points to bond pile-up ahead](8cdebc55-bfe9-4447-a6e6-0eb9884e4ff1.md) · *lex*
+- [Nato must support Ukraine with clearer road map to membership](4019c2d4-d257-4a97-a1aa-05aa9ce7a4c8.md) · *ft*
 - [Banks defend speed at which they offer better deals to savers](569b7f05-4b86-4167-b0c5-985602ee05da.md) · *markets*
 - [Bank of America’s trading arm helps profits beat expectations](a8f7d500-06d1-4ad4-b505-8de2abba0f6e.md) · *ft*
+- [Wall Street banks ditch bullish dollar bets over ‘soft landing’ hopes](44ab6ef5-6014-438e-9d14-f8d042000722.md) · *markets*
 - [Why United Airlines’ huge bet on Newark airport is not paying off](23078c3e-bc4e-4a22-9463-c3e9e7cd4ba0.md) · *ft*
 - [Ukraine links Russian air strikes to Moscow’s grain deal withdrawal](82fbc473-7ce0-4140-9eba-a4cbcbd5d542.md) · *ft*
 - [Morgan Stanley predicts assets under management will hit $20tn](c069349a-e697-4f04-9ae6-d055a9d2b00b.md) · *ft*
@@ -67,16 +73,20 @@
 - [US investment group GQG backs Indian yogi-fronted food business](b1779a03-0a62-49e5-8b62-51c7cb57d601.md) · *ft*
 - [Osip Mandelstam — a Russian poet who could not be silent](8c696d8e-e7e9-4335-b391-cacb457c1c17.md) · *ft*
 - [Direct to consumer: Oddity is an exception to the Allbirds lesson](037e93d5-70e2-4dc1-89a8-5e07a2690f04.md) · *markets* (technology)
+- [Swedish property: banks are playing it cool as property risks heat up](7b658b6a-a7f2-480a-b37f-fa166dab51a8.md) · *lex*
 - [Carlos Ghosn says he filed $1bn lawsuit so Nissan managers cannot ‘sleep quietly’](8cae1024-896b-4487-8a18-66c61f807745.md) · *ft*
 - [EU carbon credits: when supplies are short, positions should be long](e4d0a22c-1ab7-4d9c-951f-00dda2cee202.md) · *lex*
+- [Jamaica, we have a CBDC](91ac9f03-1ff8-47c9-bd0f-64449e2159d8.md) · *alphaville* (markets)
 - [Global antitrust needs police as well as guard dogs](3b86fbd5-3f2b-45ee-af1c-b88e8fbb4c45.md) · *technology*
 - [Donald Trump says he is target of criminal probe into 2020 US election](ae191b41-ec90-4ace-a9e5-ae0a3b053f28.md) · *ft*
 - [Microsoft to charge $30 per month for generative AI features](a0bc149f-404b-45c3-836c-2297035526c9.md) · *technology*
 - [Alzheimer’s drugs: new medicines bring new hope to dementia battle](1a641322-7c14-44fb-b236-c8699ace8aa5.md) · *lex*
 - [Tata Motors set to announce plans to build UK battery factory](cc0e3bf1-a203-4e56-b4d1-fc669ee5589e.md) · *ft*
 - [Western leaders are making a sensible bet on India](c9de715e-2e29-4a7f-880b-1509c04bf11b.md) · *martin-wolf*
+- [Odey to reopen James Hanbury fund as emergency transfer nears](4ed41b58-0c9f-440c-884a-337b52c10b26.md) · *markets*
 - [Christian McBride’s trio at Wigmore Hall — three strong personalities play as one](187f1626-a154-476f-b67a-8e1520bf59b1.md) · *ft*
 - [Hollywood’s strikers are writing a script for other industries](91981f2c-ffa0-4a9d-a76f-b7d5f3d4ec03.md) · *ft-view* (technology)
+- [Macron chides Brussels for hiring American economist](2e57643d-cea3-4f12-ae97-b74778db5a85.md) · *technology*
 - [India ‘hopeful’ on G-20 economic agenda despite Ukraine war rift](b6fc7902-6b12-41d1-89de-e92f316f3e26.md) · *ft*
 - [BBC appoints Deloitte partner to oversee Huw Edwards review](d71d0140-0d43-4149-a763-caa0060bce76.md) · *ft*
 - [Tesla robotaxis are worth $700bn, or $870bn, or zero](1e24011c-9865-491d-8a0a-7e6c434180d1.md) · *alphaville*
@@ -86,6 +96,7 @@
 - [EU and Latin America fail to agree stance on Ukraine war](8312ab1d-78cc-4215-a2ed-808b81023b3f.md) · *ft*
 - [Russia threatened to ‘declare war’ over enforcing Putin arrest warrant](1c8a6b2d-a190-46ec-90ad-fa3410998ae1.md) · *ft*
 - [Getting inflation wrong](cb428ab0-0c05-442d-9cbb-2e95e229d3c7.md) · *markets*
+- [Technology remains core battle with Beijing](68f78a57-c2f4-4382-bbdd-39131630b236.md) · *technology*
 - [Getting inflation wrong](9f5cbae5-d770-4d06-83c1-ced8876c33a9.md) · *ft*
 - [Kremlin oligarchs eye Carlsberg assets as Kadyrov ally takes over Danone unit](d5234953-cddf-4b64-8a55-dc749843ab5c.md) · *ft*
 - [FirstFT: Wall Street divided over how bad Goldman’s results will be](0dce8e7c-3f16-46d1-a6bc-dd41e5b147fe.md) · *ft*
@@ -119,6 +130,7 @@
 - [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](a43029da-8f0e-4dbf-8b64-3ed32d548d5f.md) · *ft*
 - [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](b5496d77-bd32-4aa6-8607-15c55d42c480.md) · *ft*
 - [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](b8fdd2c6-05bc-4d4d-968d-2d9861ab2524.md) · *ft*
+- [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](bba691b1-c31d-4445-b1a1-e5d13a355faa.md) · *ft*
 - [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](c228eb77-5701-456c-bf68-f3f55a720a12.md) · *ft*
 - [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](c42ae092-e9f0-44d3-a4e5-377041f4893b.md) · *ft*
 - [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](ce93db85-a84f-4178-bb26-3b844018ecbb.md) · *ft*
@@ -132,6 +144,7 @@
 - [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](e8a449d9-dd2c-406a-ac25-a594bd5194e6.md) · *ft*
 - [News updates from July 19: Goldman Sachs profit tumbles as slowdown hits trading, UK inflation falls more than expected in June](fb2e19d7-53f3-49da-90c8-7dd551a9563d.md) · *ft*
 - [FT Crossword: Number 17,472](f20b365f-58fe-4182-8320-5005001c1c3c.md) · *ft*
+- [Barbie film review — Greta Gerwig’s day-glo comedy gives Mattel the last laugh](4efa2465-1045-4dc3-97ad-4b8e91a718e4.md) · *ft*
 - [Price of UK car insurance accelerates to all-time high](aa77705b-9d4b-41a5-a167-768d5f0a40d4.md) · *ft*
 - [UK-listed company profit warnings rise for seventh consecutive quarter](44fbb18b-762c-4878-95ec-995da0cc02a7.md) · *ft*
 - [Farage rounds on Coutts over account closure](32caf9bc-baf6-4e35-a0ee-8ef1da8ed5cf.md) · *ft*

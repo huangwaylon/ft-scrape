@@ -1,6 +1,6 @@
 # 2023-07-11
 
-120 articles · [July 2023](../README.md)
+144 articles · [July 2023](../README.md)
 
 - [China to lay down AI rules with emphasis on content control](1938b7b6-baf9-46bb-9eb7-70e9d32f4af0.md) · *technology*
 - [Hong Kong’s crypto grey zones lure Chinese visitors](a0606828-9097-4d06-abd4-09059d96a1f2.md) · *markets*
@@ -18,33 +18,42 @@
 - [Splashing out: FT Globetrotter’s summer swimming guide](c61f69ce-b5d6-4c2f-9720-9fca32605474.md) · *ft*
 - [EU parliament chief wades into environmental law debacle](72330322-485e-422b-9833-31dc7cd70b8a.md) · *ft*
 - [Military briefing: cluster bombs offer Ukraine swifter end to war](8e49e1ba-7173-4c80-abd1-bcbfc28e760f.md) · *technology*
+- [Ron DeSantis’ presidential bid is floundering — and so are his clothes](4ef0ddba-f801-4439-8660-17d8ee5b047c.md) · *ft*
 - [It’s time to relearn the lost art of leisure](14798e52-f5b2-44eb-bd85-96399af98ef3.md) · *ft*
 - [OECD tax plan targeting multinationals beset by clashes](630464b0-c3c0-4f60-8a9e-c43cea54285b.md) · *ft*
 - [Nick Clegg: Openness on AI is the way forward for tech](ac3b585a-ce50-43d1-b71d-14dfe6dce999.md) · *technology*
 - [FTAV’s further reading](351976cf-77da-4927-8340-df6eb4dd3aca.md) · *alphaville*
 - [Hedge funds slash bets on US stocks after tech-led rally and pivot to Europe](598cf154-86e6-408f-ad7d-c3a373d58141.md) · *markets* (equities)
+- [Demand for European bond ETFs hits record high in first half](8f038304-d201-45be-a26b-e163ba734747.md) · *markets* (equities)
 - [Investment masterclass: Four ways to beat the market](233ecd1f-b654-4120-8ee8-c202d9535be8.md) · *ft*
 - [Peak social media: The debate over young users’ mental health](5d5098cc-a738-437c-8b12-f682763991e3.md) · *technology*
 - [Peak social media: The debate over young users’ mental health](f4a53858-25f9-41f1-b887-c470162e369d.md) · *ft*
 - [Nato torn over Ukraine’s membership bid](6a939430-492c-4daf-9fe0-94da9972e637.md) · *ft*
 - [Bargain-basement Britain](6b828faa-aba1-43cc-9073-c139c5c0f9f9.md) · *alphaville* (markets, equities)
 - [Why Erdogan’s move to reheat EU accession is a challenge to Brussels](81cbc278-d2a9-423f-a94c-fd00faa69623.md) · *ft*
+- [Investment masterclass: Four ways to beat the market](dd68c985-e058-48f1-a6ea-4cb064ccc315.md) · *ft*
 - [Protests erupt in Israel over plan to limit top court’s powers](19754ab1-b34f-4c35-a7ac-31c382c52db7.md) · *ft*
 - [UK pay grows faster than expected](2b6328a4-1cbf-432a-ae4f-e53284982b97.md) · *ft*
 - [US says it ‘intends to move forward’ with transfer of F-16 jets to Turkey](cd8e7cc1-30c8-4b53-a605-8524d5815156.md) · *ft*
 - [Centrica strikes $8bn deal to import more gas from US](153fd659-c354-43c9-a79b-4d7d8bd935ee.md) · *markets*
+- [Jeremy Hunt’s plans avoid upsetting anybody, but risk drifting](d7a9a1fd-1a1b-4d08-b034-13efd282475c.md) · *ft*
 - [OECD says rich economies on cusp of AI ‘revolution’](64c33d29-7c76-40bf-8a88-c4b3afea26de.md) · *technology*
 - [Volodymyr Zelenskyy attacks Nato compromise on Ukraine membership](297375a6-43d5-4c8e-8f5c-7b487f168901.md) · *ft*
 - [US stocks advance ahead of inflation data](465d0745-f9db-4b85-a17c-66ec96cf1092.md) · *markets* (equities)
 - [UK mortgage costs pass mini-Budget highs](0bd85601-f554-4c6f-bf57-1413b116a91e.md) · *ft*
+- [Restaurant review: there’s something fishy about the new Manzi’s](e9117f8f-0204-493c-bdac-497897805a79.md) · *ft*
 - [Amazon becomes first US company to challenge EU digital rules](acee8a02-d29c-4286-bd40-9ba3a94d552d.md) · *technology*
+- [Taiwan plans massive safety drill to practise for possible China attack](26c67b03-011c-43ff-9fd7-ebfb1ffb3804.md) · *ft*
 - [Bridge: Finesses delayed, problem suit can be sorted at end of hand](22747ca3-d655-4c4d-8052-034e50513b33.md) · *ft*
 - [The chef and the sandwich shop owner at the heart of Trafigura’s fraud case](ffd5f8ef-c55c-48e3-8a7c-3107ef275d0b.md) · *markets*
 - [Pepón Osorio, New Museum review — affecting exhibition makes the heart beat again](75134811-8fd9-4979-b89a-875e0884e67d.md) · *ft*
+- [The key to unlocking European gas supplies](4624192b-902d-415b-931e-6aa4557e949e.md) · *ft*
 - [There’s a hot new hedge fund hotel](779f8bdd-5e21-4486-9a82-9b21c34a1b60.md) · *alphaville* (technology)
 - [Singapore’s Temasek reports worst returns in 7 years](20ea0155-4e71-4b9c-9bb6-bc24c098e0f8.md) · *ft*
 - [Geely Auto: European access through Renault matters more than component sales](12cbea04-a75b-4b4b-a3e9-5facf7f64b33.md) · *lex*
+- [BBC crisis deepens with new allegations against presenter](f072746c-aead-48de-af2b-badb0f159eb6.md) · *ft*
 - [There is now a ‘collective Putin’ in the Kremlin](9a7d8d5f-a332-41e8-9845-db805dfc7ed4.md) · *ft*
+- [Channel migrant crossings to increase over summer, Rishi Sunak says](328b809c-adc6-4afa-913a-3f0788da3af2.md) · *ft*
 - [Liz Truss seeks to revive her ‘pro-growth’ agenda with economic project](723d8dbd-f06a-425f-a613-6c32211356c1.md) · *ft*
 - [UK plans to overturn ban on ‘naked’ short selling in gilt market](0c43e291-b0a5-4d07-9bfd-8825af66c75f.md) · *markets*
 - [Can’t hold the capex down](04f4268f-481d-400b-ad23-3e17f1e28cd0.md) · *alphaville* (gillian-tett)
@@ -54,24 +63,34 @@
 - [Royal Opera’s The Marriage of Figaro is the wedding gift that keeps on giving — review](0d3d120e-cf46-4d70-9dbe-be9dcae30bdf.md) · *ft*
 - [Jazz at Lincoln Center Orchestra with Wynton Marsalis, Barbican — a century of jazz history](8af36810-8e07-4b5d-a813-35a6e1cd9c0e.md) · *ft*
 - [US judge denies FTC attempt to block Microsoft’s Activision deal](e94b9d46-ae94-4563-b09c-0032a9e7530d.md) · *technology*
+- [UK hydrogen heating trial ditched over residents’ concerns](f33c6c03-16c4-4b81-b5f7-1814c10aaba4.md) · *ft*
 - [EU set to clear Broadcom’s $69bn acquisition of VMware](8b2eca3b-8ad5-4c29-a4d7-72a3df9ee6bd.md) · *technology*
+- [Apple/China: tech trade war has not halted a deepening relationship](37169503-308e-41df-ad03-c46f876c8c8e.md) · *lex* (technology)
+- [Russian ex-submarine commander shot dead on morning run](8022bce7-071d-4b1b-9fe7-717f539ba7b5.md) · *ft*
 - [Kingspan: the heat has escaped from long-term growth strategy](8bee9b16-7dc8-474d-9433-e6dee8b86342.md) · *lex*
 - [Sweden poised to strengthen Nato’s northern defences](4cff8111-cd18-49cb-b9a6-9935d88b73ff.md) · *ft*
 - [Bank of America to pay $250mn for overdraft and credit card abuse](2f649f9a-eb08-4213-8cc1-97afacc83869.md) · *markets*
 - [Scientists close to proving Earth has entered man-made Anthropocene era](3f3452fe-d094-4915-8512-49a92dba1a50.md) · *ft*
+- [Australia-EU trade deal stalls over meat quotas](f9542f78-beaa-4f00-a161-bd85fdf65d82.md) · *ft*
 - [Harvard withdraws papers in dishonesty expert scandal](64f76797-d390-45fd-b00f-2cab6412bdcb.md) · *ft*
+- [Nuclear power Spac: Sam Altman, AI king, seeks to split atoms](dfa90dec-3c94-49fd-abf4-539e8e21e2d7.md) · *lex*
+- [Nato caution on Ukraine risks emboldening Moscow](fc3a50a8-d846-40de-b9dd-bf00e316ecda.md) · *ft-view*
 - [The west must recognise its hypocrisy](7a2ea643-4adb-465a-9188-20363622b379.md) · *martin-wolf*
 - [UK ministers intervene in 8 deals involving China-linked investment](3ae6098f-8b71-4551-af69-e0be3cebaa73.md) · *ft*
 - [The BBC’s coverage of their suspended star is a mistake](1d3d481f-019c-4598-8fe5-47f5f591ddaf.md) · *ft*
+- [Why the bond market matters now](722c2d9f-9004-48de-9008-2ed111fdbb11.md) · *markets*
+- [Why the bond market matters now](46db8a00-fa0e-4326-8392-0832ad20f69c.md) · *ft*
 - [Saudi Arabia sought central role in professional golf](affd1d1f-7cf8-495e-b832-4725e091f6eb.md) · *ft*
 - [Hunt orders ministers to find £2bn savings for public sector pay rises](41549091-24c0-4482-b23e-63a375e55fcf.md) · *ft*
 - [FirstFT: Arm seeks Nvidia as anchor investor ahead of New York listing](1cbeeee0-bfd9-446d-8c6f-46ca69b6d015.md) · *martin-wolf*
 - [How to master the art of schmoozing](5b851166-6825-4a0d-b6eb-f890e43b9d7c.md) · *ft*
 - [Municipalities aren’t going to drive US economic growth](bf294a55-1886-4906-97ac-3bc7ca2e4765.md) · *alphaville* (markets)
 - [Live news updates from July 12: US inflation slows more than expected, Disney extends Iger’s contract](0460cfac-d8b8-4b28-9288-1513ee5883d9.md) · *ft*
+- [Live news updates from July 12: US inflation slows more than expected, Disney extends Iger’s contract](0757a98e-43d0-43b2-a3fd-83eb619b97d4.md) · *ft*
 - [Live news updates from July 12: US inflation slows more than expected, Disney extends Iger’s contract](0b8d68c1-5e31-4239-a8dd-aa60f2b68df6.md) · *ft*
 - [Live news updates from July 12: US inflation slows more than expected, Disney extends Iger’s contract](0e0b865d-42f0-49bc-a1ac-243b26d4e7e7.md) · *ft*
 - [Live news updates from July 12: US inflation slows more than expected, Disney extends Iger’s contract](13b324a2-a9a5-4861-bbdc-a8737a8b962b.md) · *ft*
+- [Live news updates from July 12: US inflation slows more than expected, Disney extends Iger’s contract](16ad36cf-c247-4bd7-82c4-fce277e08e89.md) · *ft*
 - [Live news updates from July 12: US inflation slows more than expected, Disney extends Iger’s contract](189defb8-becd-472d-b042-cf1f4866b707.md) · *ft*
 - [Live news updates from July 12: US inflation slows more than expected, Disney extends Iger’s contract](1d93e8ee-f053-40c4-99be-7068edb85cdc.md) · *ft*
 - [Live news updates from July 12: US inflation slows more than expected, Disney extends Iger’s contract](2c222577-278c-40b9-8624-9b8c60aa581b.md) · *ft*
@@ -104,20 +123,25 @@
 - [Live news updates from July 12: US inflation slows more than expected, Disney extends Iger’s contract](ca4244c5-c2ce-44c7-bfaa-c6f9b98c92f9.md) · *ft*
 - [Live news updates from July 12: US inflation slows more than expected, Disney extends Iger’s contract](cfbb21d3-908e-4835-9d03-70b8899681a0.md) · *ft*
 - [Live news updates from July 12: US inflation slows more than expected, Disney extends Iger’s contract](d1ae7b58-d055-48b3-bd90-4a095f4b3039.md) · *ft*
+- [Live news updates from July 12: US inflation slows more than expected, Disney extends Iger’s contract](d5250cf5-34a9-4532-a33b-4e9d787a3f1f.md) · *ft*
 - [Live news updates from July 12: US inflation slows more than expected, Disney extends Iger’s contract](da685b13-e259-4666-aa32-a6010462d41e.md) · *ft*
+- [Live news updates from July 12: US inflation slows more than expected, Disney extends Iger’s contract](dc621dfe-f24e-46f5-8188-d31ad53406d4.md) · *ft*
 - [Live news updates from July 12: US inflation slows more than expected, Disney extends Iger’s contract](def5453a-ee46-4f96-8936-096fb589717b.md) · *ft*
 - [Live news updates from July 12: US inflation slows more than expected, Disney extends Iger’s contract](df3ef773-d90d-4619-9eb3-2da6740c08bd.md) · *ft*
 - [Live news updates from July 12: US inflation slows more than expected, Disney extends Iger’s contract](e331add0-067e-435f-b5bd-047a78332fc2.md) · *ft*
 - [Live news updates from July 12: US inflation slows more than expected, Disney extends Iger’s contract](e4b01cc4-641a-4a03-964e-1b3e6196b74b.md) · *ft*
 - [Live news updates from July 12: US inflation slows more than expected, Disney extends Iger’s contract](e6d1baff-edda-4876-8e16-016b5724282a.md) · *ft*
 - [Live news updates from July 12: US inflation slows more than expected, Disney extends Iger’s contract](e746a10e-d0c9-45be-9631-dc07c6c5bd66.md) · *ft*
+- [Live news updates from July 12: US inflation slows more than expected, Disney extends Iger’s contract](ed1fcb27-57c5-48ef-8b2e-0fbe26b8c607.md) · *ft*
 - [Live news updates from July 12: US inflation slows more than expected, Disney extends Iger’s contract](ef07de8f-15dc-4924-b797-8370fc00ef7a.md) · *ft*
 - [Live news updates from July 12: US inflation slows more than expected, Disney extends Iger’s contract](f1b2ae9b-4889-483e-a3d8-33bcf0ba75c6.md) · *ft*
 - [Live news updates from July 12: US inflation slows more than expected, Disney extends Iger’s contract](f85b6ae9-cd9d-4e9a-8119-a850badcb7e2.md) · *ft*
 - [Live news updates from July 12: US inflation slows more than expected, Disney extends Iger’s contract](ff74870e-7ad2-48ed-b574-ad5abf0f2e1e.md) · *ft*
 - [FT Crossword: Number 17,466](f2237742-273a-4e6e-8054-5b64da4b6e6a.md) · *ft*
 - [Toyota to step up hydrogen fuel cells push outside Japan](8655c3bb-0094-4d17-a3c9-81028d4bb344.md) · *ft*
+- [Intervention to shore up the yen will not work](e80565a1-9f3c-41d3-9518-48ec2c43d288.md) · *markets*
 - [London and South East gain half of net growth in jobs since 2010](8ab5b463-e0c1-4677-bec5-ae38efebc0d5.md) · *ft*
+- [Letter: Emails can reveal things kept close to your chest](d5624778-d5c1-4578-bae6-7e946aadc31c.md) · *ft*
 - [Letter: Nationwide’s giveaway is a mutual going exclusive](52e9199e-5297-4e41-b803-c20a7c544160.md) · *ft*
 - [Letter: Affirmative action in education fails majority](e464c962-2a68-4076-8c0b-154894371faf.md) · *ft*
 - [Letter: Hip fractures highlight preventive health is key](67406c04-9d62-4ee6-9dc0-06f739e01b7d.md) · *ft*

@@ -1,30 +1,43 @@
 # 2023-07-23
 
-55 articles · [July 2023](../README.md)
+73 articles · [July 2023](../README.md)
 
 - [Modi crackdown leaves top Indian think-tank struggling](ee2b8b03-315b-4074-acac-173b8c2e7124.md) · *ft*
 - [Central banks must not be blind to the threats posed by CBDCs](53b48346-1802-4164-bbdc-ccdc034fa9ec.md) · *markets*
 - [China’s data ‘black box’ puzzles economists](f1ce1c09-b4fc-42cf-bc68-fb7d969cbbe0.md) · *ft*
 - [Transformers: the Google scientists who pioneered an AI revolution](37bb01af-ee46-4483-982f-ef3921436a50.md) · *technology*
+- [Rome turns to Bank of Italy veteran to keep seat on ECB board](22eaaeb1-68c1-4bc3-b09f-cbb9b78915a2.md) · *ft*
 - [Care homes close as mortgage rate rises make businesses ‘unviable’](53a9715b-457b-48fd-bdd9-bfbff9ba5e95.md) · *ft*
 - [Argentina hits milestone on path to gas export bonanza](a3982bb1-75cb-4988-8677-07499337fbda.md) · *ft*
+- [Tattoos have reached a turning point at work](f639e386-19eb-458c-8d16-2db541f7011b.md) · *ft*
+- [Work dries up for US consultancies in China after national security raids](0b869421-10fd-41e7-8280-5d09a224062f.md) · *ft*
 - [Funding crisis threatens early warning system that alerted world to Covid-19](1dd68210-708e-4570-bd6e-5a8889c2c039.md) · *technology*
+- [Women in football fail to score top jobs off the pitch](64aa2382-c1ba-404d-8c30-31fe86f8076e.md) · *ft*
+- [EY hires corporate crisis adviser to examine failed break-up plan](1f13a0ad-3a9c-4495-be38-d55999a1b84c.md) · *ft*
 - [Europe is far from completing its energy transition](214be364-d38a-47c8-a9f6-67e263fc9a0a.md) · *ft*
 - [Conservatives aim to oust Pedro Sánchez as Spain votes in summer election](ad2337a5-0ee7-4274-9d69-9efa7b3f2c4f.md) · *ft*
 - [Domicile: amid migrant crisis, nations woo footloose rich](2c4565ad-713d-47e1-84c0-d92efc885dd1.md) · *ft*
 - [Grant Shapps vows to ‘max out’ UK’s North Sea oil and gas reserves](407b834e-a503-4de9-acab-fcf88d76dbb3.md) · *markets*
 - [An ‘immaculate disinflation’ in the US is not guaranteed](787426e2-e658-4dc3-a791-e00ccea2fab2.md) · *ft-view*
 - [Poland’s ruling party primes migration vote to coincide with election](d86643c2-41df-439f-ab70-31b1b577979c.md) · *ft*
+- [Benjamin Netanyahu in hospital as crisis erupts over Israel’s judicial overhaul](39cabf17-d225-48c1-931b-ac5bf0d041d1.md) · *ft*
 - [How debtors and creditors steered Carvana away from bankruptcy](5633d613-3a92-477d-85b8-aab4894d2202.md) · *markets*
+- [Why wealthy Americans are reining in discretionary spending](25bb832a-9503-4759-a8a4-66bc1d9acaf0.md) · *ft*
 - [Barbie is a rare winner in the corporate culture wars](922050d6-cd10-4f6e-aa49-5ed2dec8782b.md) · *ft*
 - [UK banks lead global rivals in passing on interest rate benefits to savers](1d2949d6-00d1-4c18-af81-01439fa7cfc5.md) · *ft*
 - [Twitter changes logo to X in corporate rebranding](a4330d6b-03cd-41a2-a391-a08d3580b3d1.md) · *technology*
 - [Sadiq Khan looks for ways to mitigate financial pain of Ulez expansion](f730905a-96e4-40e8-b23b-472032538a6a.md) · *ft*
+- [Odesa cathedral severely damaged as Russia bombards port city](0ff02427-af13-4b53-a4ae-5e2a8ea23eb5.md) · *ft*
 - [European central banks could speed up bond sales, say economists](1ba226b5-2144-4b64-b48d-af6255ce4a54.md) · *markets*
 - [The government needs to be far bolder on pension reform](04d63a93-5205-4eb3-b0f0-60d230cd848b.md) · *markets* (martin-wolf)
 - [Greece mounts mass evacuation from wildfire-hit Rhodes](9c67eb16-931b-462c-9174-32245725da07.md) · *ft*
+- [Will the Federal Reserve signal it has finished lifting rates?](c6e54061-e9a2-4870-8488-ac63cc6268f6.md) · *markets*
 - [Israeli democracy is fighting for its life](b027a525-05b1-45fc-a2c2-f131d341bc6b.md) · *ft*
 - [Treasury to summon bank chiefs to address ‘de-banking’ after Farage furore](ea05c9f2-52c5-405d-9af4-b4cb66b6f157.md) · *ft*
+- [British berry growers accuse supermarkets of pocketing soft fruit profits](074240fd-3a3a-4ade-a927-1f1a9da60f06.md) · *ft*
+- [The Week Ahead: Fed, ECB and BoJ set rates, and Big Tech earnings in spotlight](dd5f810c-c0c6-41d7-add7-2fec401fa958.md) · *ft*
+- [‘Barbenheimer’ delivers year’s biggest opening weekend at North American box offices](32e61ef6-df02-4cab-93a9-239ff0b076d8.md) · *ft*
+- [Billionaire donors cool on Ron DeSantis over rightwing policies](9ebbe70c-48a5-41ae-95fe-45872566ed4b.md) · *ft*
 - [Spain faces uncertain political future after election deadlock](4ed90f29-5191-4197-a39b-13982eec86c9.md) · *ft*
 - [FirstFT: Protests erupt over Israel’s proposed reforms](5e93352e-51d7-428e-afce-3034e902f53f.md) · *ft*
 - [Sunak tilts housing drive to inner cities to meet 1mn new homes pledge](62d2b839-23eb-4a77-adf8-6f6aabcb4e6d.md) · *ft*
@@ -40,6 +53,7 @@
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](75c20f19-3edf-495d-9f82-9f6bead43ccb.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](7897044c-97d8-4837-a96b-8dce0e7daeae.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](7c37e7ca-3338-4ad3-ab2d-cdb209790bf6.md) · *ft*
+- [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](80dfad5c-d99a-41b9-973e-19ce8705295e.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](8b0dbfed-304b-4bc9-b6d1-1ca82cd4e98c.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](8b2271a6-0772-4d25-a462-8efaf996f553.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](8c927f93-1d5c-4018-ae0d-34934ad5c942.md) · *ft*
@@ -47,10 +61,14 @@
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](a3122776-d1bd-472c-bfaa-b3cbc051dff3.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](ae0759cd-ecf8-4766-84a8-a72f1b7581a0.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](babc0d68-556a-4c2e-8699-93930b5b067a.md) · *ft*
+- [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](bd450240-0931-45e3-a80b-1f3d0134a181.md) · *ft*
+- [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](c19554a0-d270-4fbc-bedc-c294f0a873d8.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](c89412ce-abe6-48c1-bcd1-b4bfc3452062.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](c9387299-e690-4d7f-a40f-4338b17c4d83.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](c9ae2355-e277-4ccb-a1a1-2bd7f52cb172.md) · *ft*
+- [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](d6cfc469-68eb-4240-b585-f6a0ffda1f36.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](dfebc334-5085-4566-b570-cc3a5b5db865.md) · *ft*
+- [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](e3a582c6-ef11-42c7-ae0a-26922596c96e.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](e815753c-5100-4407-a6c4-0c6c6744d58b.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](f103a7fe-a2ee-44ed-bca2-f32a55b3f5b7.md) · *ft*
 - [News updates from July 24: Credit Suisse fined $388mn over Archegos collapse; Israel passes controversial judicial overhaul law](f42c3e67-bf14-4750-8e1d-5c90c7210fd5.md) · *ft*

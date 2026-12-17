@@ -1,6 +1,6 @@
 # September 2023
 
-43 articles · [2023](../README.md) · [manifest.jsonl](manifest.jsonl)
+392 articles · [2023](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -18,14 +18,18 @@
 | [2023-09-14](14/) | 2 |
 | [2023-09-13](13/) | 1 |
 | [2023-09-12](12/) | 4 |
-| [2023-09-11](11/) | 3 |
-| [2023-09-08](08/) | 3 |
-| [2023-09-07](07/) | 2 |
-| [2023-09-06](06/) | 2 |
-| [2023-09-05](05/) | 2 |
-| [2023-09-04](04/) | 1 |
-| [2023-09-01](01/) | 2 |
+| [2023-09-11](11/) | 4 |
+| [2023-09-10](10/) | 12 |
+| [2023-09-09](09/) | 12 |
+| [2023-09-08](08/) | 36 |
+| [2023-09-07](07/) | 33 |
+| [2023-09-06](06/) | 39 |
+| [2023-09-05](05/) | 52 |
+| [2023-09-04](04/) | 87 |
+| [2023-09-03](03/) | 28 |
+| [2023-09-02](02/) | 17 |
+| [2023-09-01](01/) | 44 |
 
-**By section** (an article can be in several): lex 15 · equities 10 · alphaville 9 · unhedged 4 · ft-view 3 · martin-wolf 2
+**By section** (an article can be in several): (none) 283 · markets 38 · lex 23 · equities 20 · alphaville 18 · technology 13 · ft-view 6 · unhedged 5 · martin-wolf 3 · gillian-tett 2
 
-**By source**: listing 43
+**By source**: sweep 349 · listing 43

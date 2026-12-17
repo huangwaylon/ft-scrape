@@ -1,8 +1,9 @@
 # 2023-07-13
 
-141 articles · [July 2023](../README.md)
+162 articles · [July 2023](../README.md)
 
 - [Mortgages set for sharp rise](eb338bff-3b36-4859-bc1d-f4e8ffc4fcec.md) · *ft*
+- [Why do the wealthy escalate disputes beyond comprehension?](2b4acd94-6395-4611-8cb7-b75d87b05454.md) · *ft*
 - [US inflation cools](362e9311-4272-4b7d-a451-ef643de99600.md) · *markets*
 - [Farm robots poised for growth as labour costs rise](954b4250-e1bb-4a28-95b3-2b5f323a3e07.md) · *technology*
 - [Iran’s relationship with alcohol is reaching a tipping point](66375aeb-6bfc-48de-a94b-2d92951d8f1e.md) · *ft*
@@ -10,6 +11,7 @@
 - [Why China is flirting with deflation as the west battles rising prices](cf4dc73c-1164-42df-83b1-083be279c6fc.md) · *ft*
 - [Investors and regulators focus on food tracing](87cdd578-ab8e-43a1-8e18-9840ed121d89.md) · *ft*
 - [Europe’s first bitcoin ETF set to launch after 12-month delay](1d1de06a-a904-4db3-9017-4c061bd6854d.md) · *markets*
+- [US junk bond market shrinks as rising rates put off borrowers](19e2f31d-b7a6-4fcd-808b-9fe2d71453f5.md) · *markets*
 - [Four exhibitions celebrating summer](e5d57ae0-871d-4a0c-bc0f-8e829f985957.md) · *ft*
 - [A modern Maginot line is the last thing Nato needs](eadfab31-a159-422e-94ae-9782d0246dd5.md) · *technology*
 - [Start-ups develop smarter uses for straw](b1709f76-0995-4861-87a2-a18e747d88ba.md) · *ft*
@@ -18,6 +20,7 @@
 - [US inflation cools](9efd6032-5cac-482e-b4aa-c0da730d0066.md) · *ft*
 - [Will this year’s climate talks be a washout?](44a51930-05e0-46a1-9688-81dfdf2ede28.md) · *ft*
 - [Wagner faces challenge in African stronghold](9bf4dea4-4896-4793-9eb1-4a7a7eae5f83.md) · *ft*
+- [Extreme wildfires are here to stay. Can human beings really fight them?](540fa28d-9590-4ea2-99d7-453e3e2c3086.md) · *ft*
 - [Why airlines are hoping for a less chaotic summer than last](7b5d573d-70ef-4504-9962-df7786b20726.md) · *ft*
 - [MPs call for UK pause on deep-sea mining to protect biodiversity](32598cb2-c795-4a3b-8f1b-aa87a34191ef.md) · *ft*
 - [The emissions market failure that still threatens the planet](c17ab330-3803-4629-9e54-2c6a3ed33814.md) · *ft*
@@ -32,6 +35,7 @@
 - [What comes next for Microsoft’s $75bn Activision Blizzard deal?](08dc059a-ca79-489f-89e5-2209f1a60965.md) · *markets* (technology)
 - [Climate ministers raise pressure on COP28 summit host](b8d41f68-e08c-4f83-8e00-01b0d1949581.md) · *ft*
 - [Food campaigners push for clearer labelling on nutrition risks](326c4c96-e4d4-4052-bf29-6b5ea3c9bd9b.md) · *ft*
+- [Jean-Laurent Bonnafé, BNP’s longtime ‘introvert’ boss](ff955075-e78b-410d-919f-3d29713b1101.md) · *ft*
 - [Will this year’s climate talks be a washout?](8d192b4f-ce1d-46be-996d-1653efd7e233.md) · *ft*
 - [India commits to new defence contracts ahead of Narendra Modi’s Paris visit](d94026aa-6b88-44a4-8b41-1a20bed3a7ca.md) · *ft*
 - [Why Japan is the EU’s best friend in Asia](d1d4f944-331a-411c-8bc2-737d39c73f74.md) · *ft*
@@ -41,6 +45,7 @@
 - [Google releases chatbot in Europe after addressing privacy concerns](599e7ba2-1e74-4326-8ce2-d4a47c6f76a6.md) · *technology*
 - [US tech can’t quit China and Netflix dives into Asia](1cc91834-ef81-4a5d-9efd-edc5146ba1a3.md) · *technology*
 - [Swatch sets half-year sales record as demand grows](be577da0-62bc-4f99-a23d-e7d420c27e4d.md) · *ft*
+- [Turning a chart on its side to better understand sterling moves](1e393b54-f870-403f-bef2-5dfb376ce11c.md) · *alphaville* (markets)
 - [Uniqlo owner raises annual forecast after surge in post-pandemic China sales](37c401f3-5fe4-4ddc-a07c-7d0d6e774d85.md) · *ft*
 - [Video games lose out in UK’s weak post-Brexit model](6cddf03f-48fb-43c0-b61b-a4c6fd1197b2.md) · *ft*
 - [Russian general attacks ‘senior bosses’ after being fired](27945de7-e622-4b69-b22d-46044baf514d.md) · *ft*
@@ -52,10 +57,12 @@
 - [Ethical consumers and the brave new trade policy](879f271a-3436-4b29-9503-dec485ad0a16.md) · *ft*
 - [So long, sourdough. I’m a sando man now](68149621-aaf4-48d0-83e2-31edd75c43c1.md) · *ft*
 - [Inside the secret world of the authors’ club](98a1aeb0-2e01-4dd5-9ae8-f8cb0f6f49e3.md) · *ft*
+- [Surge in transatlantic travel leads to Delta Air Lines earnings record](1ae7a9d4-1216-4009-828b-fc2af56ae854.md) · *ft*
 - [Berlin orders €4bn of tank munitions from Rheinmetall](a3b66e94-826c-49f5-9f47-2af44804c820.md) · *ft*
 - [UK response to Chinese spying ‘completely inadequate’, report finds](f7031bde-8d5d-4e78-8043-1fd726408597.md) · *ft*
 - [Is oil ‘back from the dregs’?](1667ba92-e707-45bd-9eee-09218b769e4a.md) · *markets*
 - [In search of the perfectly packable holiday hat](b2d9665c-a725-4e5a-97b9-43a89f924865.md) · *ft*
+- [Frieze buys The Armory Show and Expo Chicago fairs](3065a3ff-9fc9-4949-be08-b02810c826de.md) · *ft*
 - [Summer streaming hit Hijack and how weekly viewing is taking off](20501705-0616-46b5-8794-5fe01db0b4c2.md) · *ft*
 - [Lioness — lessons from a woman’s midlife crisis](a9adf652-a648-4dad-939c-07fb1dbe6ee3.md) · *ft*
 - [Uniqlo: Chinese growth supports push against Inditex in Europe](c6ab175b-55cb-4ce0-8820-b8513bf29a96.md) · *lex*
@@ -67,7 +74,10 @@
 - [Should the AI doctor see you now?](d4002272-bed3-4339-ab5f-e657d29291f0.md) · *technology*
 - [Distressed debt: the gains in Spain will chart the mounting strain](54c66483-0636-470a-b73b-fc9e9188b92b.md) · *markets* (lex)
 - [UK employers’ insurance levy payments to fall as pension rescue scheme prospers](b663cb6f-2c8d-4563-8382-3a20b893299c.md) · *ft*
+- [Disney: ascent of the Iger will hamper House of Mouse](5f1bc330-6dc1-4bf1-b9e7-40092a419a7f.md) · *lex*
+- [Hawkish ECB said more interest rate rises may be necessary, minutes show](6c35a3e7-62df-43fc-8fd0-0243c73da22b.md) · *ft*
 - [The bond between British business and society has eroded](31cd0f86-0304-43ab-a39d-a2988c806b14.md) · *ft*
+- [Hays’ recruitment fees hit as UK job vacancies plunge](2fa6cfd6-9301-4d49-a54a-879768ccbb47.md) · *ft*
 - [US regulator approves first over-the-counter birth control pill](b2022545-8e18-4dc7-b3d4-335b560f9a23.md) · *ft*
 - [UK watchdog says telcos must make cheap offers visible to the vulnerable](9d38051a-df9b-4fd4-9de0-95c18e416229.md) · *ft*
 - [NS&I boosts one-year fixed savings rate to 5%](5921927e-9673-4edb-87d5-201962fb5f22.md) · *ft*
@@ -75,14 +85,19 @@
 - [Hot property: five homes for sale in the Greek Aegean Islands](722f58ca-a947-46dc-b158-9d274aa94fe9.md) · *ft*
 - [BP/renewables: German breeze wheeze saves face — and capital](61bf65d0-39e5-457b-8c81-5f4c45b39279.md) · *markets* (lex)
 - [Chinese-backed carmaker Lotus ‘studying’ US factory](e08eeb8a-3ffe-4e79-88cf-d768450ec27a.md) · *ft*
+- [EU resumes Japanese food imports banned after Fukushima disaster](0fb8cd4a-a99e-4c55-a1b7-5928b406e24b.md) · *ft*
 - [FirstFT quiz: the week in news](3cac9e66-6c49-417a-bbc3-087667d2d6ff.md) · *ft*
 - [Lib Dems look to deepen Tory gloom with west country by-election win](4f25518f-161c-4765-9b57-f2f8830988b7.md) · *ft*
 - [ChatGPT maker investigated by US regulators over AI risks](8ce04d67-069b-4c9d-91bf-11649f5adc74.md) · *technology*
 - [Squaring the Circle film review — the story of Hipgnosis, rock’s greatest cover act](b4c98062-e4a5-4397-aaba-478ddf44922c.md) · *ft*
+- [How Britain can get trade with the EU back on track](239a04e0-279f-4d2a-b7ea-50c84cdf4f2b.md) · *ft*
+- [While We Watched film review — bleak glimpse into India’s changing media](0b4d09e3-e6f7-415e-8944-296d0e0dbe72.md) · *ft*
 - [Nigeria’s recovery might be a better bet than South Africa’s](ce218744-f04b-423c-9b93-4d1a2c6af092.md) · *ft*
+- [Nick Train says UK equities could stay cheap ‘for a very long time’](9cc5c6b7-9d9f-48e1-a59d-0e714824d96e.md) · *markets* (equities)
 - [Exxon boosts low-carbon efforts with $4.9bn deal for Denbury Resources](58ccdf6f-70c5-4186-a3b4-f93d13c0df7a.md) · *markets*
 - [Rivian investors need a reality check](c8489b8c-e125-472a-aeba-4969b812614a.md) · *ft*
 - [Hipgnosis considers sale of music assets in effort to narrow share price discount](5c46b539-62cc-4e65-811d-ba887d92d7e9.md) · *markets* (equities)
+- [UAE sets ‘mid-century’ goal for fossil fuel phase-down in climate summit agenda](0e76d2ef-6f48-4377-8c8d-069a39f1ede1.md) · *markets*
 - [Ripple coin: sometimes a security, sometimes not](cdc20435-ff3e-4148-96b7-81f70211cc2d.md) · *alphaville* (markets)
 - [Cities recover faster than England’s rural areas post-pandemic](48662edf-7a31-49cd-bffd-e1fae29ed5a3.md) · *ft*
 - [Joe Biden predicts Ukraine war will not ‘go on for years’](1d76aa7f-3d79-40ee-915a-bbf612511dbd.md) · *ft*
@@ -94,10 +109,13 @@
 - [Top Fed official calls for two more interest rate increases](867b52f5-878e-48a2-ac31-a7f96a45ae2b.md) · *ft*
 - [The 2023 Unhedged stock draft](a0c5c8f7-6b7a-47ed-aca4-4fc4dbdd42eb.md) · *markets* (equities, technology)
 - [SEC dealt legal setback in effort to tame crypto market](c546023b-4ac0-4df0-bf8d-5185e7f154eb.md) · *markets* (technology)
+- [FirstFT: Investors and Fed official pour cold water on stock market rally](ab260f26-fe58-4417-b775-17c545643d73.md) · *gillian-tett*
 - [WHO warning on aspartame makes life less sweet for drinks makers](e9a77e40-7f4b-4bbe-bfc1-c938c3c6c952.md) · *ft*
+- [Live news updates from July 14: Higher rates boost JPMorgan profits, China’s central bank dismisses deflation risk](029aa3a4-fb01-4df4-af7f-0d12cb35a57d.md) · *ft*
 - [Live news updates from July 14: Higher rates boost JPMorgan profits, China’s central bank dismisses deflation risk](07723dd9-cf4f-410c-9e9f-5baf32c3cd49.md) · *ft*
 - [Live news updates from July 14: Higher rates boost JPMorgan profits, China’s central bank dismisses deflation risk](1325ad5d-0b79-469f-af82-a97b79fcad8d.md) · *ft*
 - [Live news updates from July 14: Higher rates boost JPMorgan profits, China’s central bank dismisses deflation risk](2138a1e8-f0de-43d8-afee-895f22ad753d.md) · *ft*
+- [Live news updates from July 14: Higher rates boost JPMorgan profits, China’s central bank dismisses deflation risk](26444d6e-0c94-47e9-baa9-85e6ceff0d35.md) · *ft*
 - [Live news updates from July 14: Higher rates boost JPMorgan profits, China’s central bank dismisses deflation risk](32f72a33-f6ba-469b-9cf1-afeace09ffa2.md) · *ft*
 - [Live news updates from July 14: Higher rates boost JPMorgan profits, China’s central bank dismisses deflation risk](347bb1d8-3b1c-4cf8-b795-a449c3da83b8.md) · *ft*
 - [Live news updates from July 14: Higher rates boost JPMorgan profits, China’s central bank dismisses deflation risk](3679771f-409c-4459-9969-f6e88249449b.md) · *ft*
@@ -115,6 +133,7 @@
 - [Live news updates from July 14: Higher rates boost JPMorgan profits, China’s central bank dismisses deflation risk](646bf961-1b4f-4b05-9f48-0fcb24f5c6ba.md) · *ft*
 - [Live news updates from July 14: Higher rates boost JPMorgan profits, China’s central bank dismisses deflation risk](66034294-8ec3-4674-9ae9-eb895d3222c5.md) · *ft*
 - [Live news updates from July 14: Higher rates boost JPMorgan profits, China’s central bank dismisses deflation risk](6f741961-e889-4e9f-b318-0290904f4544.md) · *ft*
+- [Live news updates from July 14: Higher rates boost JPMorgan profits, China’s central bank dismisses deflation risk](71ca6416-7786-43ca-a489-7ff418455aa0.md) · *ft*
 - [Live news updates from July 14: Higher rates boost JPMorgan profits, China’s central bank dismisses deflation risk](7703f89d-6bac-42df-b939-ac39f23826e7.md) · *ft*
 - [Live news updates from July 14: Higher rates boost JPMorgan profits, China’s central bank dismisses deflation risk](875ec01f-84c1-4646-922d-1fe556c5f62e.md) · *ft*
 - [Live news updates from July 14: Higher rates boost JPMorgan profits, China’s central bank dismisses deflation risk](8b7b0ac2-a2d6-4461-a692-89429709f6d5.md) · *ft*
@@ -132,10 +151,12 @@
 - [Live news updates from July 14: Higher rates boost JPMorgan profits, China’s central bank dismisses deflation risk](d99e14ca-6cd5-4cbb-a382-b65a94e8f397.md) · *ft*
 - [Live news updates from July 14: Higher rates boost JPMorgan profits, China’s central bank dismisses deflation risk](daac0acc-eb36-41c0-abac-ba06d4e7911b.md) · *ft*
 - [Live news updates from July 14: Higher rates boost JPMorgan profits, China’s central bank dismisses deflation risk](e120f612-a01d-453e-bd2c-e4c38f3a4a1b.md) · *ft*
+- [Live news updates from July 14: Higher rates boost JPMorgan profits, China’s central bank dismisses deflation risk](e588f9ae-c383-459d-9ed1-7dbbd9af9870.md) · *ft*
 - [Live news updates from July 14: Higher rates boost JPMorgan profits, China’s central bank dismisses deflation risk](e5ee4f8c-94e1-414b-9898-ef482e82a1d0.md) · *ft*
 - [Letter: Arbitration offers another route to relieve courts](0e1e4419-5f8d-40db-8ac1-921cdc1ba939.md) · *ft*
 - [Letter: How migrant workers can boost climate finance](948cea5c-77e3-4f0a-b6eb-1ad6c62aad15.md) · *ft*
 - [Letter: Green credentials are best foundation for real estate](27051e15-6431-4e66-8b6f-1ce290bbbd27.md) · *ft*
+- [Letter: Why handling of risk may explain troubled waters](2f1356bc-6572-49e0-9b19-cd0525b476d6.md) · *ft*
 - [Letter: Pension plan will require actions to match words](6949ea93-b434-434a-bae4-957748bd87c1.md) · *ft*
 - [UK needs better space strategy as global race picks up, warn MPs](89597a71-ff71-48ac-9860-d987fc71c68f.md) · *ft*
 - [UK politicians to investigate sexism in the City](9df3f9b1-d7ae-489a-ac9e-bc5f8f929e37.md) · *ft*
