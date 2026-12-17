@@ -1,6 +1,6 @@
 # 2023-04-05
 
-160 articles · [April 2023](../README.md)
+169 articles · [April 2023](../README.md)
 
 - [Letter: Looking at wrong culprit for financial market woes](d7e51b36-956f-4a80-9f43-cf017418aade.md) · *ft*
 - [Letter: China memory-chip maker’s property play](f031c592-bc05-43f2-9d76-cd70801389d7.md) · *ft*
@@ -62,10 +62,13 @@
 - [Japanese group to buy Franco Manca owner in £100mn cash deal](4335e5d9-297e-488e-ba68-596615799c4a.md) · *ft*
 - [Israeli police clash with worshippers at Jerusalem’s al-Aqsa mosque](f753e609-b115-45dd-971e-2317db7fe415.md) · *ft*
 - [UBS shareholders line up to question Credit Suisse deal at AGM](74313a98-6a71-4410-b6b9-69622d25b314.md) · *ft*
+- [Bridge: aggressive bidding finds excellent sacrifice, but few opponents make contract . . .](df1cfbc0-76c0-47d0-ba42-3a4418b154bd.md) · *ft*
 - [Nicola Sturgeon’s husband arrested in probe into SNP finances](634023dd-c499-4e68-9d77-5b17b6326b5e.md) · *ft*
 - [Rack of lamb with new garlic and new potatoes — a Honey & Co recipe](1e2d406f-d8de-412a-848b-80900efb0566.md) · *ft*
 - [The number of non-active young people is a global problem](23f486e8-fa19-483b-8305-b4c4c6014354.md) · *ft*
 - [The Wealth of Greedflations](e1c6b39d-00ca-4976-bf10-0034727f9272.md) · *alphaville*
+- [The Ukraine war will define EU-China relations](e94bf5a7-f015-4fd4-a79d-61cc8a67000e.md) · *ft-view*
+- [Risky AT1 bonds rebound from plunge after Credit Suisse wipeout](f18661f6-4a1b-4dbf-bf77-b57c1661dc79.md) · *markets*
 - [It’s time to end Dickens’s dominance of the small screen](eb88e63d-8f51-4d18-a871-b5227e2419ff.md) · *ft*
 - [Deutschland 83 creator Anna Winger on why refugee stories matter](43aeb01f-bb38-4ae0-9d7e-fbb47f381c36.md) · *ft*
 - [Inside the fossil fuel stand-off that’s ensnared global banks](0444b0b4-4648-4b88-bcbc-f02820f89f8f.md) · *markets*
@@ -113,9 +116,12 @@
 - [FedEx: beware the blunt instrument of cost cuts](9f3501c4-d0e7-4c3e-ae1e-f1b26d079eb6.md) · *lex*
 - [Dorset residents unite against plan to moor asylum seekers in port](29ff62ed-c0ba-4ece-9843-7bea9a9ca144.md) · *ft*
 - [Johnson & Johnson: talc settlement shows virtues of Chapter 11 process](3ea19b86-6023-443f-b87e-be5020182054.md) · *lex*
+- [Argentina faces €1.3bn bill after losing case over GDP-linked debt](b844fc1e-f6a4-4b86-aa80-ebefa5518741.md) · *markets*
 - [Cash App founder Bob Lee fatally stabbed in San Francisco](f5a27cff-2582-4172-87a4-2861c43c2c7d.md) · *technology*
 - [Scotland’s new first minister dealt early blow by arrest of Sturgeon’s husband](b31b8e57-0af0-4b1c-bfe7-b201458b4d9c.md) · *ft*
 - [UK government publishes plans for post-Brexit border checks](c31642e9-3b75-48f9-be47-3a930928e9f2.md) · *ft*
+- [Ukraine ‘ready’ to talk to Russia on Crimea if counteroffensive succeeds](d68b4007-4ddf-4320-b29a-f2eee2662d6e.md) · *ft*
+- [Hedge funds made $7bn from betting against banks during turmoil](a8a56860-6092-4b55-aa50-78d989601bab.md) · *markets*
 - [Savvy Games buys Scopely for $4.9bn](1f468aa0-41a9-4955-bd9d-906c10022fad.md) · *technology*
 - [FirstFT: Hedge funds cash in on banking chaos](6b77bdb3-49dd-4a35-83f1-689647e52aca.md) · *martin-wolf* (gillian-tett)
 - [Uniqlo owner joins clothiers exiting Myanmar](c4c10380-87c6-4bcc-b6ca-87640be3912f.md) · *ft*
@@ -134,7 +140,9 @@
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](35d2a96f-13ea-4106-afa5-8531bf2892f7.md) · *ft*
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](3acb2a0c-cd0d-453f-98aa-3935c46f3686.md) · *ft*
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](4d3b79f8-5b61-461a-8d1b-b521dbddad32.md) · *ft*
+- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](53221643-e327-4384-bc21-887bfee42287.md) · *ft*
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](548fa561-6ea6-43ac-b688-ff0e96154a0d.md) · *ft*
+- [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](67fc8aa7-599b-428d-961b-09ae22b21095.md) · *ft*
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](7029011d-b26e-4a2c-8f99-70d6f784647b.md) · *ft*
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](89710fb4-afe4-47b3-b6db-54d043234f86.md) · *ft*
 - [Live news updates from April 6: IMF warns of global growth slowdown, US jobless claims rise](a2691c81-4096-49b6-b250-904d7eb0f411.md) · *ft*
@@ -159,6 +167,7 @@
 - [UK to launch mobile phone-based national emergency alert network](3f456b4e-8c31-494a-b1ae-c58ebced5778.md) · *technology*
 - [UK passport delays hit ‘unacceptable level’ in 2022, says report](d65ee653-a75b-4946-8779-d6bca0d36ea9.md) · *ft*
 - [UK health chiefs warn 4-day junior doctors’ strike risks patient safety](2825a0bb-3915-4167-a673-2b53dcb152de.md) · *ft*
+- [Letter: Italy’s Ethiopia invasion and sanctions fallout](dbbe1d7b-14b2-4fb4-900d-50d1ed84679f.md) · *ft*
 - [Letter: Trophy hunting — the conservationist’s defence](79e4ce4a-3da2-4934-b059-8a734bae0a3d.md) · *ft*
 - [Scott Benton loses Tory whip after video of lobbying meeting published](7c3e54e4-0b3f-42c8-967f-3eb3f72e1acb.md) · *ft*
 - [Saudi Arabia cuts oil production](6ca60be7-7271-42e9-9c32-8adbab47abe9.md) · *ft*

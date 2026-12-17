@@ -1,17 +1,64 @@
 # 2023-05-14
 
-13 articles · [May 2023](../README.md)
+60 articles · [May 2023](../README.md)
 
+- [The unstoppable advance of the acronym](29c662fd-339d-41da-b4cc-9eecb81e79b5.md) · *ft*
+- [G7 and EU to ban restart of Russian gas pipelines](3568257b-9ab9-43b0-be96-04828b375fa2.md) · *markets*
+- [Behind the scenes: who are the FT’s crossword compilers?](91cd7e99-fb41-4353-a8f1-a86da173480d.md) · *ft*
 - [How Iran will profit from Shell’s Iraqi gas project](09c0358c-6e95-4358-8863-3077c5749e85.md) · *markets*
+- [Shipping groups press Chinese counterparts for sanctions-proof contracts](7b266b81-3d6c-41cb-aa98-0b200857f2be.md) · *ft*
+- [Algorithms prop up the market as fretful humans sit out the uncertainty](1c359259-5c29-4be6-9cb3-776dbacd0f70.md) · *markets* (equities)
+- [From Hollywood to Scudetto — how an Italian movie producer revived Napoli’s fortunes](175fc339-d1c5-4e71-9a6c-02aec4ffc50a.md) · *ft*
+- [Tracking Lady R: the covert voyage that allegedly took South African arms to Russia](6485f5a6-1188-4b2f-8f9b-dbedced1afbd.md) · *ft*
+- [Cash-strapped Novavax urges governments to honour Covid jab deals](1ab1c36f-d81a-4cd2-a890-4f756ca90733.md) · *ft*
 - [Fake meat: has-beans suffer a market panning](b076eabb-d1d4-4260-bff7-0e808bfc142b.md) · *lex*
+- [Russian energy exports fall since last year’s Ukraine invasion](4eaf0f71-8f91-4193-bf01-fc7f5e105a5e.md) · *ft*
+- [Pressure grows on UK to stop ‘abusive litigation’ by oligarchs against critics](99e45700-b610-47f1-a7e6-160451355ae1.md) · *ft*
+- [How to fix Britain’s water industry](f2be142e-117c-44d2-a00c-4603749ba062.md) · *martin-wolf*
+- [Oaktree’s Howard Marks warns of crunch time for private credit](7ee93e71-e6b1-40e9-8e81-9b9a7054274e.md) · *markets*
 - [OpenAI’s Sam Altman nears $100mn funding for Worldcoin crypto project](f1de2aee-ee13-45e1-bd61-0a269cd650d3.md) · *markets* (technology)
+- [Will US retail sales rebound as inflation cools?](f5cfd302-5f9a-463e-b361-1e9ae9395632.md) · *markets*
+- [Tiger Global looks to cash in part of $40bn portfolio of private companies](2f51e568-024d-4431-aef1-063477807e51.md) · *markets*
 - [Keir Starmer scales back plan to extend voting rights to EU citizens](d18fff3f-d396-43c1-bffa-43aee03a6477.md) · *ft*
 - [Eurovision 2023 — Sweden’s Loreen wins nailbiter after Finland makes a late Cha-Cha-Charge](73811aa8-d2d2-417b-9109-4a8390f4a42e.md) · *ft*
 - [How to end the US debt ceiling stand-off](6f11aa86-31d0-4ada-a108-9499706e714a.md) · *ft*
+- [The perils of economic forecasting in uncertain times](e5cff3d4-af37-47e6-9d95-e8b7c55a088d.md) · *ft-view*
+- [Biden official says border crossings down by half since Covid rule expired](19880c3d-1622-4bb5-8f51-831d8ea8ec69.md) · *ft*
 - [G7 leaders gather in Hiroshima](1abe7de7-d94c-414f-aeb9-e7c132fe4d93.md) · *ft*
 - [Thailand’s pro-democracy opposition leader seeks coalition talks after poll victory](70a51d5c-d13f-42de-afd5-0ef056b045fd.md) · *ft*
+- [German Greens suffer worst result in more than 20 years in regional poll](59228cc2-7561-43c8-8561-c63bfbfbd069.md) · *ft*
+- [EU under pressure to extend access to London clearing houses](8d1350b8-ac86-43f2-a63a-f893a487a6cb.md) · *markets*
+- [Suella Braverman to press ahead with UK pledge to curb migration](9281e715-54fb-4a8a-804d-421f3ef2822d.md) · *ft*
+- [FirstFT: Outline of a US debt deal emerges](a23f6566-0eaf-4389-8a9f-d70cbbd6fc09.md) · *ft*
 - [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](05c29685-e8ff-4334-9e04-8d59e1507810.md) · *ft*
 - [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](07165063-fd01-48cb-91e0-49ab388d522a.md) · *ft*
+- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](0cb6f7a5-350a-4509-9b63-97e8d6376ebb.md) · *ft*
+- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](0f87234d-5f44-42a4-bc08-24a30dc8488e.md) · *ft*
+- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](0fd21b28-c0c9-414b-a0fd-f782a6d2b7b6.md) · *ft*
+- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](14f2dedd-e852-4bdd-a244-627688ee8b59.md) · *ft*
+- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](1704ef06-c203-4dc0-b628-3affd5b3c3ad.md) · *ft*
+- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](18c91273-2002-4367-8330-a1aa6f27ee6a.md) · *ft*
 - [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](36323d68-f4a2-40be-b2d3-ab5b7dbf1fa9.md) · *ft*
+- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](744e3ef8-1570-45d6-8ff3-c60c7c17fdcc.md) · *ft*
+- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](79c2c7eb-2da2-48d7-894d-ae9e8b61a257.md) · *ft*
+- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](7e02f16f-b7b6-461d-a5b1-4afc5c821192.md) · *ft*
+- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](884a3dc6-009b-4a50-a370-e46a3c903ff6.md) · *ft*
+- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](8e083192-0ba3-4612-81b8-59f6d75da0c4.md) · *ft*
+- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](8f6b3abc-5371-4588-bb1c-14cc80953c8f.md) · *ft*
+- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](94e62717-e2b9-4840-83fe-8f97680713f4.md) · *ft*
+- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](a2e5d68b-520f-4e26-b4ea-f7195107d3cd.md) · *ft*
+- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](ac713a9a-07c8-4d64-86bf-615565d75002.md) · *ft*
+- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](ae36a8e0-369f-4231-8c4c-c7d463af68ff.md) · *ft*
+- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](ae74fd8b-e617-4776-9654-150135b8b623.md) · *ft*
+- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](b1defd26-6b06-470f-8fc5-506667d3d3b0.md) · *ft*
+- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](bcba2907-b784-48c4-82d2-c21d4d7943c1.md) · *ft*
+- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](c7521842-17f7-426b-8c4f-5d0c017a84e5.md) · *ft*
+- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](dea4e5b4-1f95-4ee4-85d2-d2f2d3ccc8c1.md) · *ft*
+- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](dfaa9cc8-48da-4471-b3cc-bcc811b4d268.md) · *ft*
+- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](e0ce1f04-2691-470b-a00a-e2c813057363.md) · *ft*
+- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](e1d21cf4-68cf-4361-8245-c4a3dd4185aa.md) · *ft*
+- [Live news updates from May 15: EU clears Microsoft’s Activision deal, US household debt hits record](ec0fe0d1-751d-4421-814f-77aabca20c8a.md) · *ft*
 - [If it ain’t got that swing: three of Hong Kong’s top golf courses](2285e254-2bf5-4f80-b3a0-410166fc73b5.md) · *ft*
 - [FT Crossword: Number 17,415](27ab532c-7e64-41ae-b255-63faa037158a.md) · *ft*
+- [UK staff shortages hit education and health hardest, report finds](2ac64db2-e65b-470f-b397-eaa84a0e8e8b.md) · *ft*
+- [Belarus leader Alexander Lukashenko re-emerges after health scare](fda167a9-a8c7-4f99-ae2c-2c570f18ccac.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-04-02
 
-100 articles · [April 2023](../README.md)
+104 articles · [April 2023](../README.md)
 
 - [‘Work until I die’: China’s over-50s cut out of job market in economic recovery](e93d9c41-2eaf-4d8f-a139-476573f01654.md) · *ft*
 - [UAE climate event organisers warn speakers not to ‘criticise corporations’](9ddd07b6-5d85-4b32-a0f8-d3cff4a5faca.md) · *ft*
@@ -87,10 +87,13 @@
 - [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](92d06538-d289-4a28-b8c6-b52a7c214bc6.md) · *ft*
 - [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](9451879a-b324-44cb-9c88-cf01abc4966f.md) · *ft*
 - [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](a3ab6813-eab0-416a-a0a9-8ce44f593016.md) · *ft*
+- [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](a3ed540a-879d-4c8a-b411-5cf20c2ef576.md) · *ft*
 - [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](a5e8074d-514d-4de2-90e7-ffe0420e67a1.md) · *ft*
+- [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](a7813457-668b-4434-a742-efc77e349ed2.md) · *ft*
 - [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](ac09d4d1-97aa-4fcb-ba6c-e8e491452cdf.md) · *ft*
 - [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](b59b6a69-b5d6-491c-800c-24b483053e5a.md) · *ft*
 - [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](b82e8df8-1d9f-4a14-bc4b-69a596b65601.md) · *ft*
+- [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](b832fc85-56e1-459a-93fb-bcd5061ea61a.md) · *ft*
 - [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](b9bdc6a1-10a7-4ffe-9e23-c15a3a48bebd.md) · *ft*
 - [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](c128bc32-c355-41c7-ac69-4abad0d2407e.md) · *ft*
 - [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](c5232595-452b-41ce-b22d-10c3273e174a.md) · *ft*
@@ -102,3 +105,4 @@
 - [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](ed03739c-d137-4b8f-9be8-db15d91464ec.md) · *ft*
 - [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](ef384220-3aa1-4a0e-b63b-3231dbcb799b.md) · *ft*
 - [News updates from April 3: Oil prices surge after surprise Opec+ production cut, Trump arrives in New York to face criminal charges,](f1ac0855-8071-478d-97a9-952fefaf1160.md) · *ft*
+- [Endeavor’s UFC to merge with WWE in $21bn all-stock deal](b132e6aa-00c2-4171-bc87-7c18f716964f.md) · *ft*

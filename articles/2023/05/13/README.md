@@ -1,8 +1,28 @@
 # 2023-05-13
 
-4 articles · [May 2023](../README.md)
+24 articles · [May 2023](../README.md)
 
+- [Something for the weekend: the economics of Eurovision](a3acf701-fc50-48ed-b4ec-cb7f06400d92.md) · *ft*
+- [The relative decline of the M&A banker](4a53af1c-32f4-4bb8-84ad-993af9bae048.md) · *ft*
+- [By meddling with justice, UK politicians are undermining it](7f8d57a7-4230-41b9-ba69-88717474a732.md) · *ft*
 - [The melting magic of the perfect cheese toastie — and how to make one](97cae358-3893-4825-9395-094720355bfd.md) · *ft*
+- [Actor Maureen Lipman: ‘I fear flying and driving at night and cancer’](d55ca985-6fd3-4e26-92b9-fe7b4fdfc69c.md) · *ft*
 - [Letter from Mexico: a five-hour wine tasting full of surprises](b764ef84-6404-410e-b939-62ece0506e7e.md) · *ft*
+- [Recep Tayyip Erdoğan fights for survival with strategy of hope and fear](297d9079-715d-4815-b882-a12e4975093e.md) · *ft*
+- [Tamar Adler’s fantasy dinner: Margot Henderson, Jeeves and the cast of ‘The Last of Us’](d3aa10b2-e4c0-41f4-a5d6-0fb36960f7f6.md) · *ft*
+- [Signs of the times: three graphic design tours of Zürich](95d11c7e-fc2e-411b-95bb-139584cd6342.md) · *ft*
+- [Great British Rail: the case for tackling ticket price confusion](f027b579-b98f-4944-a390-c66296dcf8ba.md) · *lex*
+- [The other Freddie Mercury: inside the singer’s London home](5f27931f-a316-4ead-b968-167fb7f5b1d3.md) · *ft*
+- [From pests to pathogens: how healthy is your horticulture?](720f2632-8a2c-4801-b4bf-7c1179443595.md) · *ft*
+- [French football club PSG prepare for a summer revamp](c01f6e88-04d1-4a75-89ef-fdbc24836914.md) · *ft*
+- [Wildfires in forests of Canada and Russia put climate scientists on alert](6adb3a9b-c31a-4a36-a45e-0f1239d98014.md) · *ft*
+- [EU states back ban on destruction of unsold clothing](65aa12f3-7aa6-445e-9f20-dafbf308b35d.md) · *ft*
+- [Modi’s BJP concedes crucial state election in rare poll setback](b24f425c-c73c-42a4-9288-65f4dc2f0be9.md) · *ft*
+- [Belarus caught in the crossfire](796ea054-0675-4f2a-a147-f62e5b2fd9a3.md) · *ft*
+- [Adani Group seeks to issue shares for first time since short selling attack](bf1232c1-1496-40d9-a6f6-b6d857033c3b.md) · *ft*
+- [Investors predict ‘imminent’ US high-yield bond sell off](40228b9c-a579-4b83-8f50-1f28d859e1db.md) · *markets*
 - [Consumer goods groups face retailers’ resistance over higher prices](04e5c52e-b832-47cf-82bf-fb23f9881065.md) · *ft*
 - [US states’ social media laws to protect kids create challenges for platforms](1bd99ff1-c8c3-4f28-b011-e2f8aeaba833.md) · *technology*
+- [China’s EV industry braced for shakeout as prices plunge](4aab9565-0bec-4243-bcfd-1f9a7845eef0.md) · *ft*
+- [Beware the ‘bad-ish’ actor when it comes to AI](34801ffb-ee95-4efb-98e2-5310beee076d.md) · *technology*
+- [Japan pushes for strong pledges on tackling dementia from G7 allies](25bd68d4-cf44-469a-9afc-d546d7856937.md) · *ft*

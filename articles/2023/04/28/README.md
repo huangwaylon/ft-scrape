@@ -1,6 +1,6 @@
 # 2023-04-28
 
-145 articles · [April 2023](../README.md)
+158 articles · [April 2023](../README.md)
 
 - [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](08bb4de0-e01a-433e-860c-9992271f2c27.md) · *ft*
 - [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](0e7bcf1f-5565-427f-8854-6d20ddc1b22b.md) · *ft*
@@ -9,8 +9,12 @@
 - [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](3d900d54-070c-4d49-be03-564d0f639f6f.md) · *ft*
 - [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](462de600-9990-47ab-9c02-c4720d674e4c.md) · *ft*
 - [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](4970db0a-c5fc-4bff-b4da-07c21773e36d.md) · *ft*
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](5605fe87-2096-4b56-a0f6-bd7b578d966b.md) · *ft*
 - [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](68354fd3-e6b3-4213-ab95-018f4a875cf3.md) · *ft*
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](7786ebc3-7089-4c8e-8919-826d5176a07b.md) · *ft*
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](78071df4-431c-4859-8110-dfedc88a1153.md) · *ft*
 - [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](7af9b0e5-6a20-442d-9990-98117377d7b7.md) · *ft*
+- [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](7d467bf2-e325-4909-8541-3b5715069f86.md) · *ft*
 - [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](7f78accb-cb10-418a-800c-4a92ce120894.md) · *ft*
 - [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](88e43de9-39d2-480d-b7fc-1633e5531528.md) · *ft*
 - [Live news updates from April 29: BBC chair quits, Exxon and Chevron profits slide](8a4face7-5883-4a0e-bf55-848197353742.md) · *ft*
@@ -47,6 +51,7 @@
 - [Policymakers and business need to adapt better to structural uncertainty](38a58dfe-8309-447c-a18b-b0528186a8f0.md) · *ft*
 - [Pay rises alone will not stem the flow of Britain’s medics](f0fe5dcc-3797-4796-a19e-a2ee6c1b7be9.md) · *ft*
 - [‘Pitched battle to the death’: who has the edge in Sudan’s bloody conflict?](0ff56833-eac2-44eb-b4bc-3381e8ce9528.md) · *ft*
+- [Energy stocks: vertical integration smooths out the ups and downs](4fd19ca9-9d45-4146-a2ae-a05b796aeecd.md) · *markets*
 - [Seif Kousmate’s unsettling pictures of disappearing oases](5f196e20-58ae-47c2-8612-e2eaafdc8a0f.md) · *ft*
 - [Cannabis companies proliferate on list of fastest-growing American businesses](1b2e8e3e-27c8-404b-b90d-cb89352b8b9f.md) · *ft*
 - [The very good reason not to hold referendums](99065a16-c92e-4be5-807e-29d6cc1ce3aa.md) · *ft*
@@ -59,6 +64,7 @@
 - [‘I’m 22 and I earn more than my parents’](71a280e9-807e-4b10-b1e3-28cdfc9ec406.md) · *ft*
 - [Google’s DeepMind-Brain merger: tech giant regroups for AI battle](f4f73815-6fc2-4016-bd97-4bace459e95e.md) · *technology*
 - [The National Trust must transcend the culture wars](816fa4d7-05de-44ca-b772-64889c172c57.md) · *ft*
+- [‘Public security is impossible’: Lula takes on Brazil’s gun owners](5c73e5ed-c305-4ea1-bfe3-36aee4b66aad.md) · *ft*
 - [Surge in UK current account switching](d15021f5-aa70-4ced-82b3-e650c42acbec.md) · *ft*
 - [Joe Biden urges Wall Street donors to fill $1bn-plus campaign war chest](33decf89-aeaf-4a7d-802a-715d057d1e81.md) · *ft*
 - [Chanel boss seeks to put IPO rumours ‘to rest’](9509b519-9ceb-435f-bf87-8956fb81a318.md) · *ft*
@@ -68,11 +74,13 @@
 - [EU to extend market access for Ukraine foods despite pushback](54390e1f-f755-48d1-b87d-e27c77b46245.md) · *ft*
 - [Spitzer’s research settlement at 20](b77b1fc1-7cbe-4e9f-9ef7-ccf3d2f637bf.md) · *alphaville* (markets)
 - [Techs good, transports bad](b0bebbb8-4b49-4776-9558-4a6ac0caa40a.md) · *unhedged* (technology)
+- [Opera Rara’s Mercadante: Il proscritto album review — boiling revival of a forgotten score](fd500f6b-a0cd-4711-bd3c-6c46c14f00bc.md) · *ft*
 - [Eurozone returns to weak growth in first quarter](dcfa4163-2e36-43a8-a0a0-70a35818f98a.md) · *ft*
 - [Bank of Japan drops part of forward guidance on rates and starts policy review](d69fd756-6dac-479e-8b1a-8b706b973709.md) · *ft*
 - [NatWest shares slide on disappointing deposit figures despite profit surge](57ef02a7-e122-432f-a118-75b49f766ac1.md) · *ft*
 - [Rome’s waste crisis turns into golden opportunity for Dutch](70720089-7980-4946-a752-5b180772e5ed.md) · *ft*
 - [Russian missile attacks kill at least 24 in Ukraine](243348f4-cdbc-4b06-9ac9-1b4a73eb2d21.md) · *ft*
+- [AT1vengers Assemble](76ac0f6b-34d9-4c15-91ab-7aadc5f7931e.md) · *alphaville*
 - [Brexit U-turn tells us a lot about Rishi Sunak — and his potential successor](f44ab7ea-078a-4ec5-83c1-847ad0536ff7.md) · *ft*
 - [Meet the supercar spotters](22b38695-e35e-4349-891f-f28f32ef2b57.md) · *ft*
 - [Amanda Feilding – the first lady of LSD](413af6e6-0344-4567-94ee-1cba0a21e462.md) · *ft*
@@ -83,6 +91,8 @@
 - [Ceiling decoration that goes above and beyond](782f6251-310a-406a-848b-90403524ce22.md) · *ft*
 - [Dancing in the streets: outdoor party gear](ac0592f4-6cdd-4fb1-88eb-31615da71fe6.md) · *ft*
 - [Nines: Crop Circle 2 album review — hard-boiled road rap with a complex sound](ad649cb3-f5e9-4cbc-9c06-77944310683e.md) · *ft*
+- [Coronation ceramics: are they iconic — or ironic?](5e2de835-33b6-449b-9bab-93111a975eaf.md) · *ft*
+- [Auction Hunter: reflections on buying an antique mirror](77544833-5a7b-4bb1-9779-7b07946814f8.md) · *ft*
 - [LVMH aims high for Tiffany after lavish revamp of New York store](61b2e4e9-adfb-4a36-8ac1-009c5ff3ca84.md) · *ft*
 - [Mina: Ti amo come un pazzo — passionate new album from an Italian icon](e81d8c11-27b7-4163-a179-d88bd1e4867e.md) · *ft*
 - [Humanity has built AI in its own image, heaven help us](b82f9235-6a8c-44ae-83c0-f53622accf47.md) · *technology*
@@ -90,7 +100,9 @@
 - [Philippines and Taiwan disclose China maritime and drone incursions](e7ce4d29-4163-4351-b49d-58b9e2f32dfb.md) · *ft*
 - [The fight over fossil fuel phaseout vs disclosure](461fad31-f3e4-483f-a625-f7beee42347f.md) · *markets*
 - [Deborah Levy: ‘Art isn’t there to explain away complexities’](dbbb9301-b92a-47d7-a763-d5d8d84c3672.md) · *ft*
+- [Deutsche Bank/Numis: deal buttresses City’s appeal](6c0e847d-3d33-432d-96bf-d2e1b443b316.md) · *lex*
 - [Right-wing Israelis urge PM Benjamin Netanyahu to push on with judicial overhaul](f9680b9a-5491-4009-9991-04b5e133805c.md) · *ft*
+- [The Bahamas, FTX and the limits of offshore crypto markets](58775f64-ab1f-4d1f-8be4-c9c67343c8ce.md) · *markets*
 - [FT Weekend Quiz solutions](268b8162-efe1-494f-bc8c-98cbeccca28c.md) · *ft*
 - [FT Weekend Quiz: Sean O’Casey, ‘Halloween’ and orca](b7f68e34-586f-420f-94b0-d0966dad04dd.md) · *ft*
 - [FT Weekend Magazine Crossword Number 637](c07c1e6f-f76c-4260-9da3-01a07e495845.md) · *ft*
@@ -112,6 +124,7 @@
 - [English National Opera’s Symphony of Sorrowful Songs — the effect is enthralling](21e7464f-9930-46d7-ac0a-f96d50fb860f.md) · *ft*
 - [Here’s the full Fed report on SVB](0cb10693-64f8-4366-9c50-52ff63dc4347.md) · *alphaville* (markets)
 - [The Lex Newsletter: AI’s so hot right now](c37dd3ea-82f2-47fd-a2f9-ff01e2d4f37b.md) · *lex*
+- [The grass is not always greener in Piet Oudolf’s ‘aesthetic of decay’](66ec728a-ef43-4f78-830d-75d5f335b1aa.md) · *ft*
 - [Anatomy of a bank panic](95265161-a90d-40ef-b7b6-761d048e6d9b.md) · *alphaville*
 - [First Republic shares plunge again as survival plan fails to materialise](5f7b8cd0-ab9b-4816-b06e-cf0b58c436b7.md) · *ft*
 - [Tom Ford bows out from eponymous brand after multibillion takeover deal](a03e36a2-cec7-4fd0-8888-4d099a66cea3.md) · *ft*

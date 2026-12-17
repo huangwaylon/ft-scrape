@@ -1,6 +1,6 @@
 # 2023-04-12
 
-143 articles · [April 2023](../README.md)
+151 articles · [April 2023](../README.md)
 
 - [Elliott and other activists shake corporate Japan into action on investor returns](fc3064ce-a1d3-4f92-91af-ca288f6a4401.md) · *ft*
 - [Renminbi’s share of trade finance doubles since start of Ukraine war](6d5bbdbc-9f5d-41b2-ba80-7d8ac3973cf3.md) · *markets*
@@ -45,6 +45,7 @@
 - [EY’s US firm to embark on $500mn cost savings after scuppering break-up plan](c996bb63-e01a-4ecf-b44c-1f0be1188b92.md) · *ft*
 - [Spring in the Tory step](ec3e7830-c484-409f-b7fb-cd11fcf8e56e.md) · *ft*
 - [US aims to dramatically expand EV fleets with tough new emissions rule](5ac09cc2-e221-426d-b017-6fc589547c5c.md) · *ft*
+- [China backtracks over no-fly zone near Taiwan](ea16f9af-1687-4661-81ea-fd9eb6e09b3d.md) · *ft*
 - [Henry Holland’s super-striped ceramics collection for Paul Smith](4e48c9a9-63f9-4165-bd7d-98ff915f2d7f.md) · *ft*
 - [Lamb and pancetta spiedini — a Rowley Leigh recipe](1a6eb1a4-a6cc-46f4-93c0-0158d9a0f416.md) · *ft*
 - [An annus horribilis for UK stockpickers](7fd4491c-cff6-4dee-8b08-87db08e4c008.md) · *alphaville* (markets, equities)
@@ -54,6 +55,7 @@
 - [Matisse, Musée de l’Orangerie review — pictures from a pivotal decade](4a5b1c3c-9e8c-4973-8fed-5bc9b0ec055a.md) · *ft*
 - [Washington and London crack down on financial fixers for Russian oligarchs](5f783731-b414-4ac1-a5eb-85bb2137a0dd.md) · *ft*
 - [The Lex Newsletter: Twitter’s chaos monkey is still running the show](c670fa8f-eee5-40e4-9df1-410a7d0fd66f.md) · *lex* (technology)
+- [Joe Biden’s long Good Friday](b371438a-dbdc-4d17-8fca-1efc1ba51895.md) · *ft*
 - [Climate crisis means aviation must change — whether it likes it or not](bbfe7462-2eaf-4129-8030-ec767325a643.md) · *ft*
 - [Ukraine probes alleged beheading of captured soldier by Russian forces](8653131c-3ea9-4c98-84e7-8ece3075ed97.md) · *ft*
 - [UK levelling up plans risk freezing out growth hubs, business leaders warn](d426d2e1-e066-4e3a-8f7f-0b3fa48dd32f.md) · *ft*
@@ -80,6 +82,7 @@
 - [China’s AIIB calls for multilateral lenders to keep prized preferred creditor status](0cf1b76c-78b5-4606-8d24-334ef1ac644a.md) · *markets*
 - [JPMorgan orders senior bankers to work 5 days a week in the office](598ec280-f449-45a6-a928-239a2a95c70f.md) · *ft*
 - [IHG: no permanent Holiday Inn New York just yet](bba8762a-c434-496c-8e67-e9e0b2fdb45d.md) · *markets* (equities, lex)
+- [Goldman reshuffles trading executives after exit of top money spinner](b67418fd-abfd-41ea-81bc-8f6869245be6.md) · *ft*
 - [US public broadcaster NPR leaves Twitter after spat with Elon Musk](b9fbfde1-6022-4b41-be01-3ccf97e05ad8.md) · *technology*
 - [LVMH buoyed by China even as pace of US sales growth plateaus](bc10ab2b-a4fd-4afc-8ba1-3380a5098e23.md) · *ft*
 - [Milan show revives the reputation of architect Angelo Mangiarotti](1db06799-f3f1-439c-ae19-4f9bf50eeabc.md) · *ft*
@@ -117,6 +120,7 @@
 - [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](3b7b2d17-f558-43b3-9790-ec7ceb3ecaea.md) · *ft*
 - [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](49efb9bb-a00f-4bbc-8174-0afbdde3b783.md) · *ft*
 - [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](4f76ab4b-0fcc-4ec9-a039-0332a18068e3.md) · *ft*
+- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](51267073-fc38-48ff-a7ca-deaabd9456fa.md) · *ft*
 - [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](52043590-e8a0-4947-aa3d-213aa017d8e5.md) · *ft*
 - [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](57d512f5-b46d-4f84-893a-d7442bdd4abf.md) · *ft*
 - [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](60d7050f-c33f-44d5-8577-401b8d0166d2.md) · *ft*
@@ -128,13 +132,17 @@
 - [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](7a27db60-9090-4404-b4b8-e39ae8dec93c.md) · *ft*
 - [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](8dd552c3-77ec-4943-98b4-c94ac81b03c1.md) · *ft*
 - [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](97bb382f-8bc9-4ed6-b075-c5831cd79da1.md) · *ft*
+- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](a3c2230e-8f03-402e-8139-d98ac7e72472.md) · *ft*
 - [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](a5960abf-0272-49f6-b468-78064c33e6c4.md) · *ft*
 - [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](ac2bff9c-4dcc-4508-b183-da1234e9302e.md) · *ft*
 - [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](b031c100-af0c-432e-811b-b89978f2b47f.md) · *ft*
 - [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](b2846cde-c387-4c3e-a886-84a048e07b2b.md) · *ft*
 - [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](babefd07-15a7-434e-8943-964e0014b479.md) · *ft*
 - [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](c371ed87-668a-4eb3-86cd-78f1adbca867.md) · *ft*
+- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](c93250fe-ef3b-48ef-879b-342ba9fed5b2.md) · *ft*
 - [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](cacb5a54-b9d3-4ed9-b0b3-11e1c1d412bb.md) · *ft*
+- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](dd219fdd-c3df-4209-a687-ec2b45da1a9e.md) · *ft*
+- [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](eec2868a-c67b-4d54-b815-a089e90ccbc7.md) · *ft*
 - [Live news updates from April 13: FBI arrests suspected leaker, China’s March exports surge 15%](fb57811b-108d-4baf-b45f-d0bfa76ba356.md) · *ft*
 - [Tupperware on the brink of collapse](0305af0b-f748-4bea-9ec3-85060204f83c.md) · *ft*
 - [Letter: A distinction Khan forgets in the levelling-up debate](c7112a88-418c-4d44-9b23-5b0156f2a714.md) · *ft*

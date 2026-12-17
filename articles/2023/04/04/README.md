@@ -1,8 +1,10 @@
 # 2023-04-04
 
-131 articles · [April 2023](../README.md)
+144 articles · [April 2023](../README.md)
 
+- [Letter: A mistake to wait for Big Tech to self-regulate AI](afe08ed3-f08d-4bb0-af14-ed2a04f4a433.md) · *ft*
 - [Trump to be indicted in relation to porn star pay-offs](f1906aa4-8ccb-4ede-b540-afa8af2c6143.md) · *ft*
+- [Letter: Recalling Kaunda’s Zambian cabinet choir](a85982dd-a201-4944-8ed3-e6a98c442d09.md) · *ft*
 - [Allwyn planning to bid for majority stake in Irish lottery](0ca3be04-c413-4c82-8760-3fe9e3590506.md) · *ft*
 - [Manhunt for fugitive Sikh separatist puts India’s Punjab on edge](1e11a2f2-78c3-41be-ae34-1de5f226a60d.md) · *ft*
 - [China’s ‘battery king’ faces scrutiny over EV market dominance](9f411244-eb72-493f-86d2-e7bf77de757e.md) · *ft*
@@ -17,7 +19,10 @@
 - [Brussels calls on China to use influence with Russia to rein in war](d9b3fa90-ed86-431a-8942-896257f60c2e.md) · *ft*
 - [Gender equality ETFs delivered best performance yet in 2022](957c8255-f2a9-4a9c-8c40-7c0fe42af26e.md) · *markets*
 - [Shorter life expectancy gives UK pensions an unexpected windfall](8af4e821-1e14-4c6a-a98c-1b670851b38c.md) · *ft*
+- [The next steps in the case against Donald Trump after arraignment](9cb0d5a7-74d4-4f0f-a19f-1771fde40ddc.md) · *ft*
 - [French police deploy rough tactics at anti-government protests](951e49de-69b4-4420-bcae-73a110a57171.md) · *ft*
+- [Nato debates more Ukraine funding as membership timeline stalls](6172067c-00d3-4fb9-992e-bcb4264ea8c2.md) · *ft*
+- [In the footsteps of power: a ‘Borgen’ tour of Copenhagen](5c364a17-1474-417d-ac46-24fc338f62dd.md) · *ft*
 - [UK scales back probe into Mikhail Fridman four months after raid in London](132851c0-5a5c-4205-a621-518974a98838.md) · *ft*
 - [How Spain has taken on the problem of precarious work](293aa201-c63b-4144-86b9-84e7bd892d69.md) · *ft*
 - [Fatal fire at migrant centre follows mounting tension at US-Mexico border](86644fdf-a32a-4fb3-a12c-78b7ec57e767.md) · *ft*
@@ -26,6 +31,7 @@
 - [WWE’s McMahon rises from the ashes, again](69e183ff-f445-4255-8190-4ad6da0176fe.md) · *ft*
 - [Illumina battle with regulators threatens cancer breakthrough, warn Grail alumni](88695820-f343-4eea-825e-f6d36db7cbc7.md) · *ft*
 - [Tunisia’s ‘hostile environment’ pushes migrants across Mediterranean](c5304e43-785a-4fee-b9fa-115f8491c92f.md) · *ft*
+- [Does the noughties skirt-over-trousers look deserve a second chance?](bfb49062-7a4a-4b2c-ab7d-2bc6669ffc63.md) · *ft*
 - [London office market lags behind pre-Covid levels despite more deals](37771551-5277-423b-896e-4720db3e4b13.md) · *ft*
 - [Texas leaders threaten wind and solar boom with legislative push](f0f38eec-6cec-49bc-9390-ed4ac4402525.md) · *markets*
 - [Gilbert & George Centre — deceptively magnificent within a slice of the old East End](ce577b11-38b7-4f07-9a91-72e01a85c1cd.md) · *ft*
@@ -34,6 +40,7 @@
 - [EU pressures China to help end war in Ukraine](14b82368-7f43-4bbf-bde1-ae38b7457356.md) · *ft*
 - [EU pressures China to help end war in Ukraine](230ffd83-9afc-4cef-99ce-bd05b8b3839f.md) · *ft*
 - [The quantum revolution: brain waves](3bce4d6c-c505-44a3-9acf-0783d9468a5c.md) · *ft*
+- [Hard truths and realism as Macron and von der Leyen head to China](3bb074da-9aee-4eac-8fe4-2ea794329473.md) · *ft*
 - [Art Basel/UBS report finds slowing growth despite big-ticket successes](60666266-4d5f-4a8b-9f02-ea4650fed1a6.md) · *ft*
 - [FTAV’s further reading](c827d01d-bb9c-4841-8e79-2200ea710cb1.md) · *alphaville*
 - [Opec isn’t scaring anyone](535de452-e27d-4b8b-84bf-58ab4e910e86.md) · *unhedged* (markets)
@@ -41,6 +48,7 @@
 - [Virgin Orbit files for bankruptcy protection in US](d27cc6ab-43af-4694-8678-2f18415537e8.md) · *ft*
 - [Rathbones agrees wealth deal with Investec to create £100bn business](2bb02772-4f84-4fb9-8d68-f38b8c8b21b1.md) · *ft*
 - [That Opec+ cut you ignored? It’s a bigger deal than the bank runs](1c409707-4bf6-44e5-a84c-56df95512618.md) · *alphaville* (markets)
+- [US Treasuries rally and dollar falls on signs of cooling labour market](ba7eeddd-0750-4726-8678-698daa70deb2.md) · *markets* (equities)
 - [Nigel Lawson’s successors all failed to escape his shadow](b7d0752c-b4b2-4ce0-a28d-de134fd80a7f.md) · *ft*
 - [Credit Suisse chair re-elected after apology to investors at bank’s final AGM](1aed8dc4-8a42-4b72-a488-b3052e8d3de8.md) · *ft*
 - [Donald Trump pleads not guilty to criminal charges in New York](b34b3b9a-948b-42f8-8124-94adb4423216.md) · *ft*
@@ -56,6 +64,7 @@
 - [Opec takes the reins](f052610c-b1c2-423a-8f7f-ac6f58cee74d.md) · *markets*
 - [Patricia Highsmith — too good for the movies?](e38c943a-3d3d-474d-b098-b759a75810e9.md) · *ft*
 - [Russia warns Finland’s Nato membership risks escalating conflict](fe22b154-0135-4661-90bd-e1f75985115c.md) · *ft*
+- [The false choice of confronting Russia or China](0419e1d2-a6b6-42cb-8e0b-b452a6d1d8a2.md) · *ft*
 - [Chess world title match starts this weekend](cdcff8e8-5c69-45c1-8962-ed97d2f0eab9.md) · *ft*
 - [SMFG/Wall Street: hiring plan is well-timed — retention is a longer game](af073f9d-4cf3-4066-ac66-cfeeee20aa58.md) · *lex*
 - [EU housing market boom ends with first quarterly price fall since 2015](c6a5e76e-522d-4219-8604-8ca732d0d537.md) · *ft*
@@ -65,6 +74,7 @@
 - [Paris/e-scooters: a bump in the boulevard to profitability](9d3101c7-71d8-4b4a-9e4d-5470fc51ca62.md) · *lex*
 - [Saudi Arabia’s PIF discloses investments in dozens of buyout firms](ae208881-721e-4755-b10e-2a9fa54ecc37.md) · *markets*
 - [Mining tycoon Beny Steinmetz blames George Soros after losing bribery appeal](a436b0b3-7c9e-4185-903b-b2cb6bd0598f.md) · *ft*
+- [Rathbones/Investec: consumer duty will test mettle of defensive merger](8aed4304-28f6-4cff-817f-c5a06173d7ee.md) · *lex*
 - [Fugitive businessman wanted in the US emerges in Russia](a19ece23-cdd2-4081-952c-3de6411c52b3.md) · *ft*
 - [L’Oréal/Aesop: deal tags premium beauty as absolutely fabulous](a4cb783c-ceda-48cd-8bf7-9896955fe5fe.md) · *lex*
 - [Sanjeev Gupta’s Wyelands Bank censured by Bank of England for regulatory failings](1517addf-738b-4663-928b-0c84153e1a16.md) · *markets*
@@ -72,8 +82,10 @@
 - [Glencore’s bid for Teck Resources revives animal spirits in race for copper](b2f6ec18-3d0f-4d27-bb76-c78d027e205f.md) · *markets*
 - [Frank founder charged with defrauding JPMorgan in $175mn sale](78dedc7f-be14-4938-8d15-5e51b4b7d61f.md) · *ft*
 - [The madness of the £25 Martini](e9831f74-3bb1-4bdc-ae35-21d5c14f13de.md) · *ft*
+- [Police raid headquarters of Europe’s largest political group](6d155d86-d7ab-4e7e-b9a9-a67facb4193c.md) · *ft*
 - [US job openings fall to lowest level in almost two years](b7340b0f-7919-40d6-9f93-604f005e6551.md) · *ft*
 - [Russia’s cowardly act](a9ceaeb8-f7b5-4f57-984c-1b8f3e013014.md) · *ft-view*
+- [Waging war on trade will be costly](92d95586-f1eb-4148-ae32-1864f7deeb43.md) · *martin-wolf*
 - [Bank of England’s chief economist hints at May interest rate rise](6890be22-9280-460a-bd2a-3c45f2cf531f.md) · *ft*
 - [Dimon/US banks: guardians of the galaxy beat masters of the universe](697482f6-8067-4088-b575-63b4632586cd.md) · *lex*
 - [CBI cancels events as pressure mounts over workplace misconduct](6dd63d9b-69b9-45e9-b292-0f7dd8aae396.md) · *ft*
@@ -125,6 +137,7 @@
 - [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](eb421f0f-c379-44e6-b7b2-630e67debf0f.md) · *ft*
 - [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](f79d5eb9-979b-4022-8eb7-15d22f879326.md) · *ft*
 - [Live news updates from April 5: Silvio Berlusconi admitted to hospital, Nicola Sturgeon’s husband arrested](f9133f29-6e30-4215-b3bc-68fe28f5bec8.md) · *ft*
+- [Letter: Those advocating land for peace misread Kremlin](8ff8e406-de38-4467-87d8-741d135a7dbe.md) · *ft*
 - [Letter: Diverging trends in voter turnout in India and UK](c30788f0-de75-4be3-a32c-f64fd6281ba1.md) · *ft*
 - [FT Crossword: Number 17,378](068dbc78-99c6-49ca-8191-f10333abd073.md) · *ft*
 - [Letter: If Biden were to rejoin Iran deal, it aids Israel’s security](09f6a87d-dab0-49d2-8992-0dd0ef2a461e.md) · *ft*

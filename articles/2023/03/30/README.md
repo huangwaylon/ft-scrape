@@ -1,6 +1,6 @@
 # 2023-03-30
 
-159 articles · [March 2023](../README.md)
+163 articles · [March 2023](../README.md)
 
 - [More French protests against Macron’s pension reforms](abccb196-6097-4b64-a89c-4d17aed31d67.md) · *ft*
 - [Ken Griffin’s Citadel to reopen Tokyo office this year](b14f0c44-24a3-4cad-a545-c42af6ed97d2.md) · *markets* (equities)
@@ -11,6 +11,7 @@
 - [Asset managers take aim at ‘unstable’ EU green fund rules](212424ce-363b-4be2-81a1-79532a08ec7c.md) · *markets*
 - [The Noble Rot guide to Burgundy](b00acbfb-c4f9-4bed-8547-a91dff5ed12e.md) · *ft*
 - [‘Total distrust’: rise of the Russian informers](b1657ee3-eb9d-41c7-851e-5900c74bd934.md) · *ft*
+- [Hong Kong’s reopening boosts optimism in wealth management](dfd0f5da-66fb-451a-9a98-501e928c074c.md) · *ft*
 - [Meta bosses look at political ads ban in Europe](1a133b5c-35f9-4776-99fc-7c02095ff2aa.md) · *technology*
 - [Battle to curb Israel’s court unites Netanyahu’s coalition](1376071a-af5d-4f4c-ac96-402897ef2799.md) · *ft*
 - [Fox News’ populist mask has slipped](65b56216-a4a3-49b1-8298-44f0a2ebc9c3.md) · *ft*
@@ -49,6 +50,7 @@
 - [Lessons from a big bet on poverty statistics](4353640b-4469-46ab-a3a0-7d3cb0d8f07b.md) · *ft*
 - [Socca, Mayfair: a French-Med bistro of overwhelming excellence](7227c7ae-6290-4882-828f-f0361c5a6b8c.md) · *ft*
 - [It’s morally repugnant, but isolationism on Ukraine makes some sense](66d14284-17b7-43c6-a4ae-90192862a328.md) · *ft*
+- [Sanctions on Russia need constant strengthening](d92d321d-378e-42b2-82fa-89ed50ab6c85.md) · *ft*
 - [Chickens are ‘coming home to roost’ in the shale patch](984c4cdc-3790-4f05-97fa-767cc17524bd.md) · *markets*
 - [The big new trends from Watches and Wonders 2023](f4d8be73-8bf3-4a2f-a63d-27aed3fb1052.md) · *ft*
 - [EU agrees compromise on nuclear energy amid French pressure](02adde01-3b27-4743-8c17-2e39ab682660.md) · *ft*
@@ -110,7 +112,9 @@
 - [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](2167acb5-8799-435c-b11a-ce0e2b40a200.md) · *ft*
 - [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](2aad8df8-1d97-4e08-8dc7-029dd95e7162.md) · *ft*
 - [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](39dcf982-3db3-4f83-b081-73e110c132e4.md) · *ft*
+- [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](3aa6613f-09b1-473a-afbb-255c4b089880.md) · *ft*
 - [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](3ba5872b-4b1a-4c03-91ea-c3c26bd8d3ca.md) · *ft*
+- [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](41ca700b-1e58-4b4e-b29f-e3de1ff25fd5.md) · *ft*
 - [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](44b92176-4ebe-4ee7-a9d9-ee62da23686e.md) · *ft*
 - [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](4afade1d-13e5-461e-a9d7-b5eced6937ca.md) · *ft*
 - [Live news updates from March 31: Nasdaq posts biggest quarterly gain since 2020, Eurozone inflation slows](504d5c4a-8f1e-4a6b-baed-e9dbf52699e6.md) · *ft*

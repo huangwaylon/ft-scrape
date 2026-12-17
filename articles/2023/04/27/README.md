@@ -1,11 +1,12 @@
 # 2023-04-27
 
-83 articles · [April 2023](../README.md)
+100 articles · [April 2023](../README.md)
 
 - [Japanese ispace lander crashes on Moon](7ac77938-e06a-4272-82b7-268fc4169a15.md) · *ft*
 - [Why the Tories worry about Labour’s charm offensive with business](1a832679-26d0-4c09-9a06-198a05bfb50a.md) · *ft*
 - [Is Turkey about to see the end of the Erdoğan era?](3cca0514-12e9-464f-81a6-ed42a289765b.md) · *ft*
 - [The Magic Kingdom goes to war](03cd97f8-7755-47b2-8b53-3c6c312b22fc.md) · *ft*
+- [Talcum powder cancer claims target J&J’s new consumer carve-out](6bee5715-363a-4b22-9bca-9bb885257ea1.md) · *markets*
 - [Investors defy Goldman, Wells Fargo and BofA in vote for climate plans](8318f146-a41c-49f8-94df-811799b0c60f.md) · *markets*
 - [US growth slowed sharply in first quarter as Fed pushed rates higher](3f222f39-f40d-4a6f-92c8-a74a022e11e3.md) · *ft*
 - [Will the extraordinary boom in luxury goods ever end?](72208629-1213-4ece-b405-1e2c21c08868.md) · *ft*
@@ -24,19 +25,25 @@
 - [Inside the elite British college for the world’s best nannies](4b989ba8-52e2-402b-9410-9f719e4d077b.md) · *ft*
 - [The Story of the Forest by Linda Grant — fate and fortune](5559ed74-7888-4892-90e7-139c98a46c9f.md) · *ft*
 - [Why Microsoft’s Activision Blizzard deal could be on its last life](32dbd9da-d0bc-4f54-a719-3f1e7f624ac1.md) · *technology*
+- [CBI to be renamed as part of root and branch reform](6d792de4-3f97-4d54-8c32-8279bd0bd527.md) · *ft*
+- [The challenges for Bank of Japan governor Kazuo Ueda — in charts](712f8d8c-17d0-4f56-94f9-593a488f3f84.md) · *markets*
 - [The (significant) holes in the EU’s defence investment plans](d0e2d2fd-38c4-45e0-8128-4e9d7f1bc4e9.md) · *martin-wolf*
 - [Horn of Africa drought made 100 times more likely by climate change, scientists report](b5a90d16-c053-4e24-b831-49e8cd59b2dd.md) · *ft*
 - [FTAV’s further reading](d64985dc-b7cd-478a-b1f6-d78659f2437a.md) · *alphaville*
+- [Where’s the credit crunch?](0165a23c-e3a5-4fff-8202-9415a12839e7.md) · *unhedged* (markets)
 - [Japanese brewer Kirin strikes $1.3bn deal to buy Australian vitamin maker](7db31838-d54c-421b-aa4e-6361ceee63fe.md) · *ft*
 - [Deutsche Bank says it was hit by a ‘speculative attack’ during turmoil](c01ae94c-8d4c-4028-88b4-bb354ca64bdb.md) · *ft*
 - [Barclays’ profits jump 27% in first quarter](fc500fc9-87e6-4573-a9bb-368a8e1ddfdb.md) · *ft*
 - [Microsoft trims hardware output, India seeks new investors](9f37cf2b-b901-4aff-b0ff-5a7f23621ca3.md) · *technology*
 - [Investors including Xavier Niel buy stake in GAM](a2120b15-54cf-495b-81f5-7fa3e45ef16e.md) · *markets*
 - [Tucker Carlson launches tirade against US media after Fox exit](52651552-c4a2-43da-86d0-d2dfb75fe663.md) · *ft*
+- [Singapore doubles property stamp duty for foreigners to 60%](00a4c68b-ed4f-4154-b56b-e70705d17042.md) · *ft*
+- [UK sets out biggest shake-up of gambling industry since 2005](2e9baa4d-6d90-43bc-8bfb-66c1644e433a.md) · *ft*
 - [Sunak’s small-state aims cannot keep up with the march of society](8f573029-c1fb-4a53-a0a8-0c1dc4d9992e.md) · *martin-wolf*
 - [AstraZeneca hunts for more China deals after signing partnerships](bbd528e9-610d-432e-9fd6-3157ca850992.md) · *ft*
 - [Big Tech gains fuel best day for US stocks since January](e56ec148-c69b-47d9-b4c6-1ce9c2ef9c24.md) · *markets* (equities)
 - [Unilever chief says group is not ‘profiteering’ from inflation](e3b2e724-6624-4a6f-8b80-9d5f6a0bb070.md) · *ft*
+- [AI use in advertising an ‘opportunity’ not a threat, says WPP chief](1cf9604d-3568-4588-bb4a-178d6eacada6.md) · *technology*
 - [Japan’s SMBC plans to triple stake in Jefferies in Wall Street push](49654c8b-6182-47e0-963d-18671113b0ff.md) · *ft*
 - [UK will ‘endeavour’ to continue Sudan evacuations, says foreign secretary](465d1ae1-e8f5-406f-b342-5a6db8789a3b.md) · *ft*
 - [Lympstone Manor: outrageous views and bijou food — restaurant review](9081de1d-c4de-43f9-83ec-5b8283dda5f9.md) · *ft*
@@ -47,7 +54,9 @@
 - [Corporate raiding returns dissected](4f42021a-0fb5-48ba-a4f7-6117c35db846.md) · *alphaville*
 - [Dispatch from Kyiv: spring returns to Ukraine’s economy](7c919e06-c801-4aa7-99cb-10a9391ad77a.md) · *ft*
 - [South Korea ponders the high cost of being America’s friend](d5a05da6-860e-44d9-a42a-99f57ad190e2.md) · *technology*
+- [Erdoğan forced to cancel events after falling ill weeks before Turkish vote](1811da03-74ca-4dde-9bcc-158c0b4534ed.md) · *ft*
 - [Goldman Sachs loses taste for China’s cheese lollipops](fa9558ff-0828-45c4-b546-12035e3b6eea.md) · *ft*
+- [European commercial real estate dealmaking falls to 11-year low](16bf0b7a-8628-436a-a549-9abed859609e.md) · *ft*
 - [Chinese liquor: ZJLD is no match for Kweichow Moutai](c990133d-0ba9-45ab-bcc2-42cae0ae007b.md) · *markets* (lex)
 - [Why do we like to be beside the seaside?](3972046a-e37a-4141-bfd6-bc9875a65f64.md) · *ft*
 - [The UK’s online safety bill will not keep us safe](8164fc7d-1865-4c35-b318-da68b7152104.md) · *technology*
@@ -60,9 +69,12 @@
 - [Berlin scuppers Erdoğan’s efforts to boost Turkish diaspora votes](12e566ed-18bd-48e5-84f1-b8c57d6bde41.md) · *ft*
 - [China seeks ‘damage control’ on Ukraine with call to Volodymyr Zelenskyy](c2799a3b-6339-4e68-b06f-7c0e9edf2a2c.md) · *ft*
 - [AI wants to know what dove is](4a6d60bd-62a2-4c98-a0c9-5d58814ce0bf.md) · *alphaville*
+- [Eli Lilly to seek approval of obesity drug that could disrupt weight loss market](905f5e2e-2696-4a46-9446-5684667824c0.md) · *ft*
 - [Vodafone appoints finance head Margherita Della Valle as permanent chief executive](f9dfa769-dfa6-45ad-918e-6ad6b94de22f.md) · *ft*
 - [Nice but not so easy as sales slow on the Côte d’Azur](541bdc1b-1cf7-4dfe-bd66-6fe1989dfe58.md) · *ft*
+- [UK gives Stormont more time to repay £300mn loan in tough new budget](3f2454a7-7f07-4df8-b987-ed8cd7414f47.md) · *ft*
 - [India’s biggest condom maker lifts dreary IPO market](4cbf7635-2c51-4be4-811f-283fc1d436b2.md) · *markets* (equities)
+- [Barclays: bank should take bolder steps to signal its newfound stability](21e63d8c-1e05-47cc-8932-98862b4dbdbc.md) · *lex*
 - [Polite Society — British-Pakistani life gets a madcap kung-fu mash-up](7c762f95-ad99-4e3f-a7fa-42d72c15751c.md) · *ft*
 - [Artist Erwin Wurm’s guide to Vienna](c8316b9c-c8ac-44de-bb48-322917baec15.md) · *ft*
 - [The Unlikely Pilgrimage of Harold Fry — Jim Broadbent goes on a very English odyssey](a216ee4c-f5a2-4e3f-8fef-baf332e2467c.md) · *ft*
@@ -73,12 +85,17 @@
 - [Mukesh Ambani and James Murdoch win rights to show ‘Succession’ in India](34cd3e97-90b3-49eb-9a82-0ba12301cbad.md) · *technology*
 - [Win Bischoff, banker, 1941-2023](90ff7f42-feb8-49c7-8fec-2eaa0eb1d6ec.md) · *ft*
 - [Bank of England warns insurers over corporate pension deals](c9533569-1035-4134-8455-069de2fe6f8c.md) · *markets*
+- [How to make US money market funds safer](20cc8083-45b4-4f3a-a692-c535a07517b2.md) · *markets* (ft-view)
 - [Iran seizes US-bound oil tanker in Gulf of Oman](42877f18-a3f5-4696-ab66-6849165ac29f.md) · *markets*
 - [Caterpillar: share price slide offers opportunity to dig in](d4f694b5-e6ef-4434-ad65-fe1b2f6cab0b.md) · *lex*
 - [BP defends climate strategy at AGM clash](2dd5f69a-0795-4588-ac0f-50190a7e1e68.md) · *markets*
+- [Giorgia Meloni endorses Rishi Sunak’s hard line on immigration](195c00f6-affa-4c2c-8595-70f1f1a6c9cb.md) · *ft*
 - [UK government set to U-turn on plan to scrap or revise all EU law](ce458b68-b0ea-453f-8730-a174256e7c4e.md) · *ft*
 - [Lloyds tells office staff to be back in the building two days a week](74ecf77e-df73-4d43-9bfe-153ec3a3f025.md) · *ft*
+- [Amazon says cloud growth slowed as customers cut costs](38ccf8f8-b7da-430e-9a64-a3a7d1aff291.md) · *technology*
+- [FirstFT: Biden begins fundraising push](5c3d7b05-003e-4f3d-bad1-e5d35b07d367.md) · *ft*
 - [First Republic works on plan to prevent government seizure](818c44cb-0612-47c7-8b6f-3f5e1c38f009.md) · *markets*
+- [Letter: Europe should stop fetishising fiscal discipline](920ee25d-73d5-46c7-b4eb-1d6393ad5601.md) · *ft*
 - [Letter: Jospin talks left, acts right, — Blair does the opposite](d15c9579-000f-4f02-abb8-895ff8dcd82b.md) · *ft*
 - [Letter: The American president’s Irish identity is real to him](4306c0f4-2407-4c1b-8d27-4733ec13fa6a.md) · *ft*
 - [Letter: This ratio explains why EU banks are undervalued](d1a5d5f2-d390-4611-bcc5-18f3cf8b23bf.md) · *ft*

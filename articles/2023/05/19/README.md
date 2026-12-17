@@ -1,0 +1,67 @@
+# 2023-05-19
+
+63 articles · [May 2023](../README.md)
+
+- [Letter: A short seller’s bear necessities](2f03989f-efa3-4305-b871-7c32690c807d.md) · *ft*
+- [Letter: Time has come to stop investors betting against bank stocks](7710ebea-02d7-429d-a262-7b9045274da9.md) · *ft*
+- [Don’t make UK supermarkets the ‘greedflation’ bogeymen](a0b803e5-d41e-4ceb-8004-9b6bc7b24e66.md) · *ft*
+- [Why the watered-down EU law bill remains mired in controversy](d515a617-15d0-457f-a3df-873524a4bc67.md) · *ft*
+- [Divestment dilemmas in Russia: business teaching case](7eee035c-b182-4e04-a3c6-541a7ddf3da0.md) · *ft*
+- [Jaune Quick-to-See Smith, Whitney Museum review — Native American artist with a hammer of outrage](4b51efad-60ce-4f33-ab15-c2b008b07873.md) · *ft*
+- [Can AI be regulated?](8446842c-537a-4fc4-9e02-667d719526ae.md) · *technology*
+- [German right cries foul over return of Benin Bronzes to Nigeria](949fa139-364a-479e-9e0e-2ace83df7000.md) · *ft*
+- [M&S and Diageo pension schemes hit by Capita cyber attack](ff150b65-8dc6-48c8-b2e4-6b8fbee4ea03.md) · *technology*
+- [How England’s flats turned into second-class housing](df25ccc7-5dcf-446e-8a07-332ad5612f09.md) · *ft*
+- [Fund manager Amundi shifts assets from US to China](97c0ffab-da61-4b29-ae6a-94b97c07155b.md) · *markets*
+- [Moscow’s decision to resume flights to Georgia sparks backlash](e4a5e19c-0aa2-4af3-ba73-28031e12e0ca.md) · *ft*
+- [Syria’s president Bashar al-Assad welcomed back into fold at Arab League summit](cab11131-824f-41ab-a20d-87db015c6b35.md) · *ft*
+- [Lewis Capaldi: Broken by Desire to Be Heavenly Sent — the heart-on-sleeve bawler returns](20dddc52-3b38-4f14-916f-27d35334f507.md) · *ft*
+- [Ultra-Processed People by Chris van Tulleken — how our food turned to junk](750bf62c-c6d6-4651-bf9a-5c46502a3369.md) · *ft*
+- [NatWest: mass free share offer could revive UK stock ownership culture](ef465b3f-e045-4e6e-a669-e76fb378be81.md) · *markets* (equities)
+- [Russian push to lure western attendees to St Petersburg forum stalls](3e32160f-0b66-42b4-b973-484cb7650da9.md) · *technology*
+- [When Wizz Air wrecked the immigration stats](1cdf2ddd-604f-4580-bbb1-17aae2d88f32.md) · *technology*
+- [Once Upon a Time in Northern Ireland TV review — a moving and introspective history of the Troubles](a621450e-ea50-459d-a4df-7791f7e82a4c.md) · *ft*
+- [How to invest in wind farms, motorways and mobile phone masts](e04ddbf1-bf9c-490c-94ac-657743d55c25.md) · *markets*
+- [Icahn regrets losing $9bn on short bets](025a9a00-00ca-407e-8ae6-85075efe5a01.md) · *ft*
+- [Latvian bank owner faces murder plot trial over lawyer’s killing](fa2c201d-045d-4b04-b1b5-b57021bd3c87.md) · *ft*
+- [A Chinese comedian walks into a political storm after army joke falls flat](f590f4fa-c064-4f5b-a0af-47afbfcdb27e.md) · *ft*
+- [FTAV’s further reading](e5558831-1163-413f-88be-31e0337182a4.md) · *alphaville*
+- [Hotelier and designer Liz Lambert talks taste](1357a04b-44f0-4bae-aa35-ae5151aaeeb7.md) · *ft*
+- [Carmakers face new Brexit angst](33f97c44-c0dc-49b3-8824-4fe93a65845b.md) · *ft*
+- [Red Team Blues by Cory Doctorow — a locked-room mystery for the tech era](c1f01101-8f95-4c64-90c5-c688350a8445.md) · *ft*
+- [House museums #17: Dylan Thomas](fdd1e264-870f-4d01-86ab-665825897e17.md) · *ft*
+- [‘Glass is jazz’: finding artistic freedom behind the Iron Curtain](4415ebc7-0710-4545-82a4-be2056c83bfd.md) · *ft*
+- [The Memory of Animals by Claire Fuller — letters to a laboratory octopus](2c5ee503-e946-4d03-971e-efbf2aeca34d.md) · *ft*
+- [How to furnish a garden](98415f98-0e7e-409f-9baa-5d8ee0308caa.md) · *ft*
+- [Will nettles win medals at the Chelsea Flower Show?](79e73306-03f9-41b3-92b9-4eb4af9014e6.md) · *ft*
+- [The Postman of Abruzzo — a foray into feuding and the fantastical](5dd9fefd-d8e2-4b06-a2be-f1407cdb2315.md) · *ft*
+- [A new experiment in blended finance](966908d1-1058-4bf5-bd93-463c56c2ec44.md) · *markets* (gillian-tett)
+- [Economist Daron Acemoglu: ‘When mistakes involve powerful technologies, you’re going to have trouble’](67e49261-d046-424e-adf7-7cef5cb00292.md) · *ft*
+- [The Exceptions — sexism under the microscope](c18a902b-0537-4548-b839-e5afa6390e51.md) · *ft*
+- [Taking control over migration will inevitably bring political pain](470e10b4-09b9-4606-9cb0-b499edeee574.md) · *ft*
+- [Xi Jinping pushes Central Asian defence co-operation plan](4538f230-c782-40dd-ab7d-7304ac7099cd.md) · *ft*
+- [Panasonic: finding new clients should come before heavy spending on capacity](0a3b3d26-9bc7-4374-a24c-2dc13af351c0.md) · *lex* (technology)
+- [Mami Mizutori: With climate disasters increasing, prevention is better than cure](4e960f80-0a7e-4e92-82fb-90c27c112098.md) · *ft*
+- [Germany’s Dax stock market powers to record high](83a5bc5d-9478-4d59-87eb-2a7c10ec52fa.md) · *markets* (equities)
+- [Indian market regulator has ‘hit a wall’ in Adani probe](5f9e844a-771f-4c65-beb2-ed2964bee6c9.md) · *ft*
+- [UK household energy price cap to fall by £1,200 in July, analysts forecast](56e446cb-9efe-410f-b7e6-e9cc0393fb92.md) · *ft*
+- [UK children receive above-inflation earnings boost](32761edb-fc1f-469a-9233-7fe2f67e6df6.md) · *ft*
+- [Jay Powell says rates ‘may not need to rise as much’ due to bank stress](8009c0f9-9953-4a5b-b476-fa7a55c9a1cb.md) · *ft*
+- [G7 focuses on Ukraine and China’s ‘economic coercion’](68a5a307-9cbd-43a0-9955-6fb6f3bd2764.md) · *ft*
+- [Srichand Hinduja, businessman, 1935-2023](23abdc55-49cb-4372-a012-ce06bd5bfa23.md) · *ft*
+- [Does Rishi Sunak have an industrial strategy?](197acbf3-2766-4526-bbfc-dbfc6253fc0e.md) · *ft*
+- [US signals support for allies to send their F-16 jets to Ukraine](2b649fbe-5313-48d6-a1f3-6f1ddbb35254.md) · *ft*
+- [Network Rail doubles spending on adapting to climate risks](015fe23e-2088-4f2e-958c-5c74f4b8537c.md) · *ft*
+- [How Japan got its swagger back](6f0ae959-d8de-4b4d-b44b-fda5a5c91821.md) · *markets* (equities)
+- [The dollars are not fragile](a5d95a2d-c7c1-4bed-9494-a563c368ac60.md) · *markets*
+- [Letter: Off with their headlines!](50b360dd-29e5-405c-b257-f56e39384506.md) · *ft*
+- [Letter: Keeping a cluttered desk is one way to look busy](601277a3-93df-4955-8dbe-7ce89a886c59.md) · *ft*
+- [Letter: Dupes, as duplicates, deceive but don’t defraud](66df7f35-ee56-4de0-a132-bfc5ed2f65b4.md) · *ft*
+- [Letter: Gentrified? Perhaps. But you get what you pay for](8e8b6c2d-6038-4174-a1ad-10d1044e367e.md) · *ft*
+- [Letter: France and Britain have one more thing in common](724090e6-a9be-44d5-bc94-437b0296fc8a.md) · *ft*
+- [Letter: Don’t forget the conductor who championed Bumbry](beab9aa6-acfe-4d3d-b669-15e49918fe99.md) · *ft*
+- [What women employees say about Goldman Sachs’ culture](54bc83e3-aeaf-46a2-b004-e2deb0785022.md) · *ft*
+- [We’ve all got ADHD symptoms. Right?](815edfa3-aa28-411e-a749-40d0a0d2f744.md) · *ft*
+- [How earphones freed the individual](268a967a-0f8c-4193-a46f-ed794726445f.md) · *technology*
+- [Lawyers for Jes Staley blast JPMorgan’s ‘absent’ claims over Jeffrey Epstein ties](82486f6d-a507-497b-a059-fe764965a7e5.md) · *ft*
+- [FT Crossword: Polymath number 1231](b21f34f3-b4fe-41ae-a091-5d9dd662292d.md) · *ft*

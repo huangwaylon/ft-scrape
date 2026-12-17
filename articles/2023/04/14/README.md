@@ -1,7 +1,9 @@
 # 2023-04-14
 
-122 articles · [April 2023](../README.md)
+134 articles · [April 2023](../README.md)
 
+- [India’s opposition calls for probe into fall in Gandhi YouTube views](0b1f361f-1404-4525-b941-3e152be7343e.md) · *technology*
+- [Boeing warns of delays to 737 Max deliveries over production issue](2d5d8b71-471a-46e0-98c1-4b4d152aeec9.md) · *ft*
 - [Singapore asks banks to keep quiet on wealth inflows during China boom](ea198ae9-7157-4e3c-9832-2db4cf93d1c2.md) · *ft*
 - [Letter: Beijing’s belligerence is unlikely to sway Taiwanese](9a3ba62c-2697-43fc-bbc4-d22d9cccd2e0.md) · *ft*
 - [Letter: US policy on Indonesian nickel is not a surprise](416cf4d6-4063-49f0-a8b6-3c02298c3689.md) · *ft*
@@ -20,12 +22,14 @@
 - [Ghana default puts domestic debt ‘can of worms’ in the spotlight](7e008f0d-1ae9-4b8a-8caf-4e014fdf2f41.md) · *markets*
 - [Everyone hates offices — I want to buy them](e3e56013-6e6e-4df7-a61b-e769c81bf6c8.md) · *markets*
 - [Top Charles Schwab investor sold entire stake amid banking turmoil](059e8214-0b38-44d6-8c76-23aaed2bbd4e.md) · *ft*
+- [Keeping up with Kim Kardashian’s forest garden](1a48f36e-7d3f-4cb9-8c22-e93291a06769.md) · *ft*
 - [Asda price: how buyers bagged a £6.8bn supermarket chain for £200mn](d6f59905-449d-45d4-bbba-ed49f111620d.md) · *ft*
 - [Can Intel become the chip champion the US needs?](8fd0bb2b-429d-4699-a6d4-aac20e01641f.md) · *technology*
 - [IHG: listing questions keep Holiday Inn owner occupied](c78a5945-0204-4a1d-8f51-0dec7330c0cf.md) · *ft*
 - [SoftBank’s Alibaba account begins to run low](b33ea803-4a11-4dfb-ab01-ab673f9eef8f.md) · *ft*
 - [Joe Biden in Ireland: ‘Your feet will bring you where your heart is’](8a04a11c-1898-400d-aeae-222672dced9a.md) · *ft*
 - [The new age of the night train](48f4b7d9-1e49-4c78-b8a2-ed8c8fedafd3.md) · *ft*
+- [After the easy money: a giant stress test for the financial system](7b5143e0-7e11-4e42-9f37-a9f1d1a0b6d8.md) · *markets*
 - [Open AI’s ‘red team’](d352a1f9-e398-4402-bc7a-c04f285a6f15.md) · *ft*
 - [Roald Dahl, rewrites and the truth about ‘sensitivity readers’](5148322c-144d-4347-8790-696c604aedad.md) · *ft*
 - [The secret gamblers using AI to hack horse racing](386f54d3-f8ae-47cb-9d50-8ece2ed2c43a.md) · *ft*
@@ -40,10 +44,12 @@
 - [Metallica: 72 Seasons album review — thrash-metallers bare their souls](4992931c-b940-43b3-8554-53edd703158b.md) · *ft*
 - [Feist: Multitudes album review — songs of strangeness and ecstasy](6030667a-2269-43c5-8038-b660425f8578.md) · *ft*
 - [German foreign minister warns China on Taiwan](ee68c647-0cb7-4924-99f9-d2b5f25a8870.md) · *ft*
+- [Transatlantic — new Netflix series paints wartime escapades with unexpected glamour](159d14f8-bbd5-47d6-a8f2-bc86d5f5104b.md) · *ft*
 - [Dechra Pharmaceuticals shares soar as PE firm targets petcare boom](ef7de40e-e1fc-47a7-8a95-78f8606225c6.md) · *markets*
 - [Lyra, Channel 4 review — an elegiac reflection on journalist Lyra McKee](bcfa1c6b-9cd4-45fd-96ae-a769b6ba3371.md) · *ft*
 - [Suella Braverman’s route to power is blocked by an uncomfortable truth](7975c904-1fcf-49fc-a19a-85761f57ba17.md) · *ft*
 - [Design star Harry Nuriev on his ‘inappropriate’ style](b7d7553f-1f90-4f21-be4e-22ccf9056476.md) · *ft*
+- [At home with the Princess of Soho](0607774c-e323-4e38-92da-48663c5cff04.md) · *ft*
 - [US stocks end week higher as big banks beat expectations](f1ce0d76-526e-4829-b187-2f07c86d72d3.md) · *markets* (equities)
 - [What’s with all the farmers’ markets?](03ddce13-9296-4921-9d1a-ca54736d26ba.md) · *ft*
 - [Top shear: the FT test drives three (very loud) battery-powered lawnmowers](c064c2b6-374e-456f-8cd5-8144064991e0.md) · *ft*
@@ -69,10 +75,14 @@
 - [Debt and decisions: what lies ahead for John Lewis](fc9c7e66-c86c-4c49-bdef-1fa0151eb2d0.md) · *ft*
 - [FT Weekend Magazine Crossword Number 635](a0ad711b-f997-4594-8bc5-3614eff3e496.md) · *ft*
 - [Julian Siegel Quartet, Vortex Jazz Club review — free-flowing sounds from a skin-tight band](ada92589-32fd-414c-8f8b-36e1766abb11.md) · *ft*
+- [Citigroup profits beat forecasts after consumer spending offsets deals slump](046e573e-458e-4c17-8be7-98403a506f69.md) · *ft*
 - [North Korea claims successful solid fuel missile test](5ae410f0-fd27-4090-a8f5-a36a70de6759.md) · *ft*
 - [How Discord became the place to leak US government secrets](add0d87c-bb54-462a-87e1-513736e225ef.md) · *technology*
 - [Why banks must keep faith in their living wills](93fb448d-76e4-48c3-a08b-dc172179704a.md) · *ft*
+- [Federal Reserve’s Christopher Waller backs interest rate rise in May](218f6e5a-0c25-4102-8281-21f72d34f4b6.md) · *ft*
 - [Europe will bend to America’s will on China](d1383304-dc2c-4053-987e-d25de53e1c19.md) · *ft*
+- [Is the $12tn private market the ‘next shoe to drop’?](28fa833c-3d4a-47ec-b7d9-e4e56f97867d.md) · *alphaville* (markets)
+- [HSBC warns rate rises may scupper sale of French retail unit to Cerberus](1b7df76e-1117-4873-aad7-775d56092b5b.md) · *ft*
 - [Lufax: Hong Kong listing lowers risks](36325d62-69d0-4c20-b784-f3b4bfb4105a.md) · *markets* (lex)
 - [Air Guardsman charged over US classified document leak](4c724d50-a942-4242-b08c-cccf83ac6bee.md) · *ft*
 - [Juice spacecraft begins eight-year voyage to Jupiter after successful launch](1021dec1-83ca-4390-aa9f-a043c70e3184.md) · *ft*
@@ -101,6 +111,7 @@
 - [Jack Teixeira, the airman accused of spilling US intelligence secrets](9cf962c0-0ca6-4703-bf9e-4e32a9104064.md) · *ft*
 - [Police seizure of motor home symbolises bumpy start for Scotland’s first minister](1d089207-994d-482f-9daa-f213bf6241c7.md) · *ft*
 - [UK’s re-entry into EU’s Copernicus space programme is in doubt](86e803ee-ba6c-4de5-8ad7-6b85139aff7c.md) · *ft*
+- [Nurses in England to stage biggest strikes yet after rejecting pay offer](3a019c8c-fd88-432c-8835-3873e5d29cff.md) · *ft*
 - [Banks crisis looks short but lessons must be more enduring](f9dba956-b8c7-4a88-bdfa-bc091361dbbe.md) · *markets*
 - [Lula vows partnership with China to ‘balance world geopolitics’](766ed3aa-3f51-4035-8573-43254c9756d5.md) · *ft*
 - [Letter: Lehrer’s rapper riposte was the acme of courtesy](3f03f687-5640-4f5e-8fc2-dfe5005c2ce5.md) · *ft*
@@ -117,6 +128,7 @@
 - [Letter: Remember animal rights in race for a winning edge](fc114695-3a4c-4034-bb66-ecac632e0c63.md) · *ft*
 - [Letter: Why N Ireland conflict had an international solution](210245e4-31a4-42f2-8226-049e8419ac85.md) · *ft*
 - [Letter: It’s no wonder men feel threatened in today’s battle of the sexes](5b8f7253-4362-448d-ab77-d161b831b422.md) · *ft*
+- [Arsenal and Labour: lessons from two revolutions](1bf2be4e-e333-49ce-8db6-ebb5b45ab7e5.md) · *ft*
 - [How nerds (almost) took over the world](bc02491f-a879-4981-913c-b4a6ee1ca877.md) · *ft*
 - [After the Tupperware party](f343978c-c2ce-4dcc-9fe0-53cb02abdc52.md) · *ft*
 - [US Supreme Court puts abortion pill restrictions on temporary hold](896c582b-55e7-4c9b-94d2-c0a1b5dea4a8.md) · *ft*

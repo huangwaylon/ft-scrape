@@ -1,6 +1,6 @@
 # 2023-04-11
 
-135 articles · [April 2023](../README.md)
+140 articles · [April 2023](../README.md)
 
 - [Junior doctors strike for more pay](e8f1eee6-1957-4dc1-8034-be6a954da0c2.md) · *ft*
 - [Is HS2 still worth building after all the UK government cuts and delays?](1fbe8818-5fb2-426d-89d8-3fc4b0ea55fe.md) · *ft*
@@ -32,6 +32,7 @@
 - [Why Macron’s Taiwan shrug has irked the rest of Europe](42fa19de-2b37-4d0a-a425-de0576f9ec59.md) · *ft*
 - [Beware Wikipedia-surfing Kissinger wannabes](435d874f-b80b-42f8-9105-868ec350bf6a.md) · *alphaville*
 - [Further reading](74216ca5-65be-457f-b5d2-3bd5e68d59a6.md) · *alphaville*
+- [The spring in Wall Street’s step isn’t justified](c1c10af2-1694-4bc3-88db-792db8411bdc.md) · *unhedged* (markets)
 - [US and Philippines launch largest joint military exercise in decades](893aac2b-dcc0-41b5-83b3-f192f3fd5146.md) · *ft*
 - [Sweden’s top pension fund fires chief Magnus Billing after US bank losses](ccc5454a-7e07-4913-ab94-eda1a342948c.md) · *markets*
 - [China to review Australian barley tariffs after trade tensions ease](ab707af2-494f-4032-a257-61723316c8c3.md) · *markets*
@@ -82,6 +83,7 @@
 - [Macron allies defend his comments on Taiwan](7fea36c3-805e-48c0-8077-a7beffb9c5de.md) · *ft*
 - [Scottish National party auditors quit six months ago, new leader reveals](47e969e8-ce3e-4854-ad35-0310de769798.md) · *ft*
 - [Rishi Sunak appoints former top Morgan Stanley executive as business adviser](4674b4de-fd1c-4e11-9bb0-2198a5700f34.md) · *ft*
+- [HSBC hires dozens of SVB bankers in US push](c7887baf-95a8-4839-9219-722870f0ed92.md) · *technology*
 - [Manhattan prosecutor sues to block Republican subpoena over Donald Trump case](b3964a1a-8a65-44f6-b0a3-43f7ab7c93f7.md) · *ft*
 - [FirstFT: EY US to begin cost-cutting](6e1bc94f-5f6a-47ac-9e7a-84c3dff9382e.md) · *martin-wolf*
 - [What’s stopping women from reaching the top?](a5294aa0-29d8-4480-8162-e8853f9cbddc.md) · *ft*
@@ -122,8 +124,11 @@
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](9d173db1-c3d3-4afb-a5b7-e2d92ee3f2b4.md) · *ft*
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](a16fd800-fd93-4d88-a7d9-a42ad35167eb.md) · *ft*
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](a4c9f94c-2e5a-4cf4-af74-3c18558ec5c9.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](a7807ea3-5ebf-40cb-a715-20e5d3c54ed2.md) · *ft*
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](a7c1ebfc-8e80-45e6-9c4e-0aa4da418786.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](aa840a8d-4918-4a8c-a0fb-177b19ad1743.md) · *ft*
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](b5437a63-0ff6-47e8-bbdb-2f9b6626f807.md) · *ft*
+- [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](b707d7dd-d6c3-46c6-b542-5a26b3819d78.md) · *ft*
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](bbba164c-0cba-4e19-84a2-211246c12f97.md) · *ft*
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](c718bb30-ab36-489d-8db3-dc53023301c1.md) · *ft*
 - [Live news updates from April 12: US inflation eases, LVMH sales jump on China rebound](dba9baf4-e95d-46af-959c-5aa48b9ab88e.md) · *ft*

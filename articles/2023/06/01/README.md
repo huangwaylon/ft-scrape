@@ -1,0 +1,43 @@
+# 2023-06-01
+
+39 articles · [June 2023](../README.md)
+
+- [My First Million: Joanna Jensen, founder of Childs Farm](fc58eb31-e0d5-45c6-84d9-355a4c43a5aa.md) · *ft*
+- [Resilient US junk bond market baffles investors](2ed6fbda-760a-47ee-8b65-32849e44fa00.md) · *markets*
+- [ETFs charge into collateralised loan obligations](a9967134-0128-4ecb-bc22-b726c74218a5.md) · *markets*
+- [Financial coaching: bridging the advice gap or a new danger?](b781e34a-3a56-4bf8-b57d-94e8a203a2c8.md) · *markets*
+- [FTAV’s further reading](26e8d3a3-34e7-43b2-9927-829047027d0f.md) · *alphaville*
+- [US defence chief warns incidents with China’s military could ‘spiral out of control’](c1a6f1fb-13f0-4104-9f43-156c4e31abea.md) · *ft*
+- [Zelenskyy pressures Nato over Ukraine’s bid to join alliance](0dbd02cd-8a7a-4071-8486-4f7387c198e5.md) · *ft*
+- [Beijing calls on Arm to intensify chip co-operation with Chinese companies](c72f4ebd-3b98-4677-b688-6631a6b1cb5a.md) · *technology*
+- [The big thing about tiny restaurants](3ed010ce-c129-4deb-82a1-0ba072b216ae.md) · *ft*
+- [The feeling when your passion is also your job](145daff7-78c1-4efa-be1a-04f6c394e39f.md) · *ft*
+- [The case for ‘team transitory’ lives on](8009bc16-68a5-4d2b-bdfe-31c5b99ea0b8.md) · *ft*
+- [BHP to pay $280mn after underpaying 30,000 staff for years](846ff4a8-f5ab-4524-b8ba-3de88fa78881.md) · *ft*
+- [The world’s first meme bond (ish)?](81ab55b6-d1dd-4102-bedb-beb6fbccbe9f.md) · *alphaville* (markets)
+- [Watchdogs must ‘up their game’ to prevent future bank failures, says BIS](1c849c74-6c31-40f2-86cb-7bca7b2ad552.md) · *markets*
+- [Beware ‘death by GPT syndrome’](aa78650b-9738-4c71-a4e0-ae5e5c3a9e2d.md) · *technology*
+- [Chaumet pays homage to the pansy](dfcc6e02-c388-4007-a630-7e414ae4ce3d.md) · *ft*
+- [Guy Ritchie’s The Covenant is a sturdy war movie — review](1dc75b6a-2df8-4121-a1e6-9c913d6c6349.md) · *ft*
+- [Mad About the Boy: the Noël Coward story swooningly told — film review](5c8a4084-3a94-4f97-ad67-0da07db8ec11.md) · *ft*
+- [Polish government faces backlash over pro-Russian activities inquiry](2ea5ae71-9331-4b69-b9ea-ca612c754b3f.md) · *ft*
+- [PMI should forget wellness and focus on smokers who want to quit](cc3c6611-a632-426b-82ec-43cac3bd1ec6.md) · *ft*
+- [Dollar General shares plunge 20% after gloomy sales forecast](060033af-ad25-468e-a38e-6f6bdc5d563c.md) · *ft*
+- [‘Primate AI algorithm’ predicts genetic health risks](af659789-e14a-461d-9626-77f62a2bccd9.md) · *technology*
+- [Starmer under pressure to rebrand flagship ‘green prosperity plan’](f93fb6f1-3c96-4fd9-a8f3-a457f2612a1a.md) · *ft*
+- [Lula nominates personal lawyer to Brazil’s supreme court](675f4053-0c67-46d8-8c66-fd7e63529ce2.md) · *ft*
+- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](2b7b7624-4751-4506-b3b1-44654e80095f.md) · *ft*
+- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](2cac8303-6a04-4a40-9120-b48955c6a73d.md) · *ft*
+- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](36413a62-0bcd-4b81-9120-fb5408d54c61.md) · *ft*
+- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](42bcd30d-7cab-45d2-bee0-8509bfb0701d.md) · *ft*
+- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](4f401049-3f50-4ee6-a171-aef107d9f957.md) · *ft*
+- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](4f505bf8-06cb-4c2e-8e3c-771c8f4addc6.md) · *ft*
+- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](79f93a82-fff0-4587-aaaa-9395a2eff74d.md) · *ft*
+- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](8271a184-193d-428a-94d5-4fbc65e227b8.md) · *ft*
+- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](868f7c27-39b7-4b8b-a247-a1a53a49deac.md) · *ft*
+- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](d141dd2f-ecac-4398-9fee-436018394a66.md) · *ft*
+- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](ece59762-a6f4-44e6-8858-90041f0958e6.md) · *ft*
+- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](f188be56-cf56-4bb4-b6e0-144208c2d608.md) · *ft*
+- [Letter: PwC’s tax division could learn from its audit unit](50002e6c-d2ca-4444-b7b9-828b42770ec7.md) · *ft*
+- [FT Crossword: Number 17,432](dcefc9be-d0b7-45f1-9f28-8d183bb3af32.md) · *ft*
+- [Saudi Arabia expands lithium processing to supply BMW](89b26197-87e9-4aa6-adde-797131af3d8a.md) · *markets*

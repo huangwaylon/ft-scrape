@@ -1,34 +1,49 @@
 # 2023-04-23
 
-59 articles · [April 2023](../README.md)
+78 articles · [April 2023](../README.md)
 
 - [China urges jobless graduates to ‘roll up their sleeves’ and try manual work](b0a85810-e8a2-4868-a88a-3049d54d101b.md) · *ft*
+- [Shifting production from China is impossible, says shipping boss](ed7357fa-1da5-485c-ae59-ed21ab1e6e9d.md) · *ft*
 - [Central banks load up on gold in response to rising geopolitical tensions](631003da-2bf0-4e08-aece-6a8ade9260d2.md) · *markets*
+- [Five hotels getting sustainability right](571017dd-e329-4c7e-8bf5-110706ece2b8.md) · *ft*
+- [Chip designer Arm makes its own advanced prototype semiconductor](72897dde-2d84-48b1-8bd7-390e66049d40.md) · *technology*
 - [‘No elected democrat has lasted’: warring generals plunge Sudan into fresh bloodshed](eec4f765-7ebc-43f4-a05e-e99781245554.md) · *ft*
+- [US college fees drop as student numbers decline](2cf8b40a-9a20-4b72-8e08-ad8dc73a3dca.md) · *ft*
 - [Allies keep close watch on British plans to reshape armed forces](4b3b0c18-8049-4956-b3e9-196640595065.md) · *technology*
+- [Wealth management consolidation leaves smaller groups on borrowed time](6bd98d0c-e556-4358-aa0a-a80e1628517f.md) · *markets*
+- [‘Who will pay the bill?’: Poland’s defence spending spree raises questions over funding](91590a6d-2739-42c6-bb29-4d2aeac21bf7.md) · *ft*
 - [‘The flattening’: tech sector calls time on middle managers](21ccfe54-88f2-4360-a67e-d3fe1e7df1e5.md) · *technology*
 - [France’s struggle to deliver a second nuclear era](d23b14ae-2c4e-458c-af8a-22692119f786.md) · *ft*
+- [Business travel has not bounced back — and there is no guarantee it will](50956b74-bf86-4b36-a112-d73be92ce552.md) · *ft*
 - [Cross(word) ing the Atlantic with the FT’s first US puzzle](4e4b926f-6fc1-40e9-9d6d-92c52dfc898e.md) · *ft*
 - [SVB’s new owner fights to rebuild brand and stem outflows](59071b51-fc84-466c-9061-1ecbe7a37613.md) · *technology*
 - [ING sues China’s biggest bank over copper trading losses](bfcdfb5a-4c29-41f9-b7f6-ab715e83e09e.md) · *markets*
 - [HR tech: when the computer says no](a6bde1a4-f809-4743-a1bb-efc1630fd590.md) · *lex* (technology)
+- [It’s edimental, my dear: how to mix edible and ornamental plants](ec354895-9014-4187-8a24-4096d2828df0.md) · *ft*
 - [US renewables industry joins Big Oil to fight delays to project permits](adf4d72c-9c7b-46a5-960f-70a700072721.md) · *markets*
 - [Ron DeSantis launches new effort to curb power of ‘woke’ Disney](7e8c0847-da48-4cc2-9bb5-ff2d1cad1b96.md) · *ft*
 - [How fast is the eurozone recovering from the impact of high gas prices?](54894b7d-f794-475e-9bba-512687220536.md) · *markets*
+- [Fed weighs impact of banking turmoil on next interest rate moves](a2cd8a2c-d86b-49de-9c31-d49ada351770.md) · *ft*
 - [No rain in Spain pushes olive oil prices to record levels](9e37accd-dbbc-4681-8811-2431b4741765.md) · *markets*
 - [UK live events Covid insurance scheme paid out just once](c6727eba-d9bc-4935-ba5a-6ca6e8f025c2.md) · *ft*
 - [Europe has to be much clearer when it comes to China](c32b36f7-08e7-4243-bc53-4ecb71e434a0.md) · *ft*
 - [Janet Yellen’s welcome overture to China](014886d8-cc20-4c27-bec0-56863a72f777.md) · *ft-view*
+- [What strong gold says about the weak dollar](e9c78b99-8a29-47e2-b5bf-9f7542608cf6.md) · *markets*
 - [Diane Abbott suspended from Labour party after racism letter](c59a2aca-e70a-4f14-a4f9-39cf30c96631.md) · *ft*
 - [Chinese diplomat draws ire from Baltic nations over statehood remarks](da1eead6-db4e-482a-b301-8b9dba2d0ffa.md) · *ft*
 - [Bed Bath & Beyond files for Chapter 11 bankruptcy](281e3fc9-a9ac-4414-b5c7-60bc2d73831c.md) · *ft*
 - [Lula’s stance on Ukraine war mars his Iberian trip](14eb70f0-201b-41c6-af16-2c427b12acc2.md) · *ft*
 - [Dowden defends appointment of BBC chair as ‘transparent’](c93d191e-fafa-4c84-ab8b-a66aef45b8c3.md) · *ft*
+- [Back to life](7870486b-c5b0-48d4-9a53-178569f96b10.md) · *ft*
 - [New Wall Street ‘fear gauge’ to track short-term market swings](566cd60f-1189-4aee-9333-f665d8ff7a2e.md) · *markets* (equities)
 - [NBCUniversal chief Jeff Shell ousted over ‘inappropriate relationship’](d3c7d54d-9296-46fc-8ef4-80cded5dd079.md) · *ft*
 - [US urges South Korea not to fill China shortfalls if Beijing bans Micron chips](64c58ee2-a604-4d31-84f4-bc0aa6d8343a.md) · *technology*
 - [FirstFT: Credit Suisse reveals extent of deposit withdrawals before UBS takeover](3b00cfc4-ea84-4abd-8b88-3dcfc59c1303.md) · *ft*
+- [Live news updates from April 24: LVMH hits $500bn market value, Tucker Carlson departs Fox](0562ea23-5be2-4899-a067-fd19a15130f1.md) · *ft*
+- [Live news updates from April 24: LVMH hits $500bn market value, Tucker Carlson departs Fox](0cdc6814-47fa-401b-8e81-bcea34bd4aab.md) · *ft*
+- [Live news updates from April 24: LVMH hits $500bn market value, Tucker Carlson departs Fox](101b0742-1c9b-4161-9fb1-73126788f7d7.md) · *ft*
 - [Live news updates from April 24: LVMH hits $500bn market value, Tucker Carlson departs Fox](1278d7a7-eaea-4e23-8b13-27d4e86b3eea.md) · *ft*
+- [Live news updates from April 24: LVMH hits $500bn market value, Tucker Carlson departs Fox](306b04c2-32d0-4367-9586-18a5544a54f4.md) · *ft*
 - [Live news updates from April 24: LVMH hits $500bn market value, Tucker Carlson departs Fox](3c3882ba-1ab6-48ab-a46f-ad8a68da6222.md) · *ft*
 - [Live news updates from April 24: LVMH hits $500bn market value, Tucker Carlson departs Fox](3fd08fd5-124a-4241-b253-d49a8887f44e.md) · *ft*
 - [Live news updates from April 24: LVMH hits $500bn market value, Tucker Carlson departs Fox](4058527d-f83b-418d-9778-813306957dda.md) · *ft*
@@ -57,7 +72,11 @@
 - [Live news updates from April 24: LVMH hits $500bn market value, Tucker Carlson departs Fox](cedda44d-5aa8-49b0-ae91-540e104d9de4.md) · *ft*
 - [Live news updates from April 24: LVMH hits $500bn market value, Tucker Carlson departs Fox](d520a9e6-e502-4596-a533-d4587a1697c1.md) · *ft*
 - [Live news updates from April 24: LVMH hits $500bn market value, Tucker Carlson departs Fox](d8712cbf-9566-42d1-ae15-98b2ccb19719.md) · *ft*
+- [Live news updates from April 24: LVMH hits $500bn market value, Tucker Carlson departs Fox](e075c38d-c4aa-42c5-8fbb-e619bad9693d.md) · *ft*
 - [Live news updates from April 24: LVMH hits $500bn market value, Tucker Carlson departs Fox](f99761e7-10ef-48fa-ac37-2aea040195f3.md) · *ft*
+- [Taiwan’s top display makers cut production for consumer devices](c89fb561-99d4-486b-aca7-95a5fe7f8642.md) · *technology*
 - [FT Crossword: Number 17,395](d075c99d-ad2c-422b-af74-8103068b5543.md) · *ft*
 - [Wonderful waterways: two routes along Melbourne’s Yarra river](6d4d80bb-3cf9-4b92-b246-537be944db3f.md) · *ft*
+- [UK leads rise in chief executive departures](8bd5faec-44e7-48ee-a5c8-2c3ce2ead3e5.md) · *ft*
 - [Tech sector drives rise in profit warnings from UK companies](6e8313f0-0b8e-4b58-a35b-96781d676e7e.md) · *technology*
+- [Rishi Sunak seeks to win back corporate Britain with new business forum](99b5e2cf-ce39-4fa7-9d45-257e14a2a612.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-04-15
 
-29 articles · [April 2023](../README.md)
+30 articles · [April 2023](../README.md)
 
 - [The quantum revolution: The way the world is](9b0262cf-6889-4ed0-8014-e27a85089951.md) · *ft*
 - [Something for the weekend: the future is green](97d4dcc0-5ce4-419c-beda-9b83000a2a3d.md) · *ft*
@@ -24,6 +24,7 @@
 - [HTSI editor’s letter: up for some interiors bingo?](0beeed7a-9e5d-4b7d-9825-5a2924ed1d8c.md) · *ft*
 - [Pro-independence movements struggle in Catalonia and Scotland](18c0bb3a-43b1-4202-9bff-4cd3ae83b3fc.md) · *ft*
 - [Netanyahu’s calibrated security approach stokes cabinet tensions](f1a09be7-828f-4848-93b7-914910cb6ee7.md) · *ft*
+- [Finance ministers defy gloomy IMF message to hit upbeat note](bf800249-f5da-489e-8e3a-4a29b1ac04a5.md) · *ft*
 - [Sudan paramilitaries clash with army in struggle for power](997166c7-0b2f-48f0-a7ff-a98e7b51243e.md) · *ft*
 - [French stocks enjoy renaissance on back of Chinese demand for luxury](0c7b81a5-a568-4c12-b12f-43ccb5a96305.md) · *markets* (equities)
 - [Dubai court orders KPMG to pay $231mn for Abraaj fund audit failure](0843cd97-ca9b-4f8e-b54e-0a7c779d0e8d.md) · *ft*

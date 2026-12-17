@@ -1,31 +1,84 @@
 # 2023-05-16
 
-27 articles · [May 2023](../README.md)
+80 articles · [May 2023](../README.md)
 
+- [G7 host Japan seeks unity on threat from China](0998ac9a-58eb-44e2-b362-42cf5a0d468b.md) · *ft*
+- [Tech start-ups: valuations are even lower than data suggests](bd147bf8-9e82-459b-a47d-fdb731e2777b.md) · *markets* (equities, lex, technology)
 - [Business schools target executives’ green gaps](88499a8f-0f90-46fd-8cb0-903966e81a6c.md) · *markets*
 - [Egypt’s exchange rate uncertainty stifling business, say entrepreneurs](b69bbce2-11e1-4da8-9608-b7af2a6fd329.md) · *markets*
 - [Norway’s $1.4tn oil fund to step up ESG proposals to US companies](62e3c629-44cf-43f7-9682-a056f9b5c634.md) · *markets*
+- [There’s no such thing as a digital native](9851a259-f438-4cd2-8cb5-1997298c1b86.md) · *technology*
+- [The digital euro: a solution seeking a problem?](7c892d3b-c646-4247-9504-5f755e486101.md) · *markets*
+- [Brazil’s Speaker vows to stop Lula going ‘backward’ on reform](e546e85e-ec56-4f06-88de-6ab434be8da6.md) · *ft*
+- [Ford to scale back China investments amid EV competition from local rivals](7008a802-43c7-43e2-9a54-feef6da7fd1d.md) · *ft*
+- [Record buyback spree attracts shareholder complaints](eaa1a31c-580c-405b-b438-a59504198ac8.md) · *markets* (equities)
+- [US grabs majority of euro swaps trading after Brexit rift](70024181-4f24-45b8-a47e-33233caf28f4.md) · *markets*
 - [US and EU step up efforts to co-ordinate sanctions policies](9dcc6d8e-89cc-46ce-beeb-db5e37f9bc09.md) · *ft*
+- [Ford to scale back China investments](02827f14-b8d4-49b4-ab79-fe0730dc3558.md) · *ft*
+- [Wayne McGregor’s UniVerse: A Dark Crystal Odyssey — superb dancing and fantastical imagery](f4b7b483-bed8-4223-9242-19f82bba4c21.md) · *ft*
+- [Rishi Sunak faces ire of Brexiters after ditching ‘trivial’ EU-era laws](e6682422-67cb-47a8-a7d0-fb47f09d4301.md) · *ft*
+- [Krispy Kreme boss shrugs off UK’s tightening anti-obesity rules](fccf5ae7-6cbb-4ea5-87e9-46ac6d10a112.md) · *ft*
+- [The case for rethinking fiscal rules is overwhelming](d57567c3-cd97-4cbe-be00-6cf50886b308.md) · *ft*
+- [Political pushback puts brakes on Brussels’ green agenda](9f36ae94-fc37-43d6-9bf2-57c4079c93d1.md) · *ft*
 - [What is living in a tax haven actually like — and is it worth it?](ddd976dd-31c0-408e-a299-098c4c087b9f.md) · *ft*
+- [Ford to scale back China investments](d606562e-f517-495d-a960-f75fa4974012.md) · *ft*
 - [Best of Money Clinic: Help! What should I do with my mortgage?](0e91a392-5aad-4d39-9527-9753edd72e0a.md) · *ft*
 - [Top EU diplomat calls on bloc to court developing countries](c87a3208-8816-4144-860a-4a27d6f5baeb.md) · *ft*
+- [The consumer wobbles, a bit](98e93810-3329-486d-ad88-d8bb53ecb347.md) · *unhedged*
+- [UK wage growth shows little sign of easing](81e7f163-a7f2-4f4a-a9e9-c23b9989e3ca.md) · *ft*
+- [Japan stock index hits 33-year high as investors warm to Tokyo story](af96b1e8-59bc-4e01-bf43-863953a51dd2.md) · *markets* (equities)
+- [US stocks retreat on debt ceiling concerns](e0702827-c666-454e-95d4-56ba01001166.md) · *markets* (equities)
 - [Marking out the paths to victory](7d960d23-86ff-4e1f-b707-824262db1fca.md) · *ft*
 - [Ecuador’s president launches his defence as impeachment trial begins](bc637693-e4a3-478e-afc8-3a8649921c9c.md) · *ft*
+- [Landsec boss warns of ‘higher for longer’ interest rates](ac7b9a1e-18b7-4c05-b847-7a13b1b38a59.md) · *ft*
 - [UK competition tsar calls for crackdown on utilities ‘ripping off’ customers](2723bd15-7c41-4593-9021-8a07e328cb09.md) · *ft*
 - [Netflix alerts telecoms groups over looming account-sharing crackdown](13f719af-b406-4c53-b283-d91e002dde5a.md) · *technology*
 - [Is Suntory still king of Japanese whisky?](78544cad-0086-4305-a045-b0a73d90ebcf.md) · *ft*
 - [OpenAI chief says new rules are needed to guard against AI risks](aa3598f7-1470-45e4-a296-bd26953c176f.md) · *technology*
+- [Goldman’s SVB client-or-counterparty conundrum](e80fe20a-5102-4ba3-af7f-1c714ceed9f2.md) · *alphaville*
 - [The energy mega-deal stuck in the pipeline](76f0c8a1-a70d-49dc-89d5-b20cfd3e5fa5.md) · *markets*
+- [Labour demands full investigation into Teesside freeport project](0308d5e4-1e7e-44e8-aa07-e76960adcbdd.md) · *ft*
+- [Alibaba: contrarians Loeb and Burry jump in as SoftBank exits](f6e608bf-011f-46bc-87ac-ded2e53c05e7.md) · *lex*
+- [Russia appears to target US made Patriot system during strike on Kyiv](86831fe5-edc3-42ac-b5e9-339eb710a0d4.md) · *ft*
 - [Former Audi boss pleads guilty to Dieselgate charges](802852e4-db18-4914-8f9c-1fa8cf17d8ca.md) · *ft*
 - [America is hurt by its debt ceiling theatre of the absurd](05c42080-e3d9-4d3c-8651-e40c548efaa3.md) · *martin-wolf*
+- [French authorities seek €2.5bn from banks over tax fraud probe](b618e690-ae59-4431-8128-49ce8c056d51.md) · *ft*
 - [FTC warns of ‘rampant’ pharma consolidation as it targets $28bn Amgen deal](bbe06477-22e6-4d46-a4c2-03964a2f8f78.md) · *ft*
+- [Boohoo reassures investors after slumping to loss](f3f21660-d672-4e7b-bd5b-a0f07ec150cc.md) · *ft*
 - [Vodafone/Della Valle: calls for a break-up will intensify](8ef0ae45-6304-4803-b104-2b625ad77eaa.md) · *lex*
+- [GAM/Liontrust: lowball offer exploits fund manager’s dire record](a3563059-edc7-4885-a722-b420cf56aaef.md) · *markets* (lex)
+- [Nurses union chief to meet UK health secretary amid pay dispute deadlock](b37808d1-edc9-4f2e-8227-ffb3e0a68064.md) · *ft*
+- [To BoEdly go . . .](cc9cb55c-511e-43d9-b386-8bfd8c258d1f.md) · *alphaville*
 - [Bosses of failed US banks refuse to hand back millions of dollars in pay](26ed4163-84d3-45af-a784-8aeb4abc288b.md) · *markets*
+- [Chineke! Orchestra and Manchester Collective, Southbank Centre review — boundary-pushing bands light sparks](e2694490-136e-48ec-b9b5-b2e053ef2fb3.md) · *ft*
+- [Ukraine detains Supreme Court chief justice on suspicion of bribery](87baf538-2282-4bd4-a492-12ea17213c72.md) · *ft*
 - [France issues arrest warrant for Lebanon central bank chief](dd202c39-ea23-49a3-b78c-135cc65b1dd2.md) · *ft*
 - [Germany jails jewellery robbers for spectacular €116mn raid](dea91c39-4b77-4cfb-b255-1bdfb16ab557.md) · *ft*
+- [What to expect as US nears ‘unthinkable’ debt default](ce2acb70-ccd3-4c1e-9f2a-a37319cf9d08.md) · *markets*
+- [Biden to cut short overseas trip as US debt ceiling talks inch forward](979df6c0-f91f-4bff-b106-f049ab8ffdc7.md) · *ft*
 - [Fund managers cut commercial property exposure to lowest since 2008](2b07f21f-7be8-4c93-9459-2e8b8ccfc2f4.md) · *markets*
 - [Millions in UK face loan repayments battle as cost of living rises](0ab3ad47-08a2-487a-9cd1-1a12774220ed.md) · *ft*
+- [FirstFT: Ageing populations hit government credit ratings](bbb71e31-1b11-42ff-b76f-494c90cfca82.md) · *ft*
+- [Emmanuel Macron condemns attack on relative after pensions reform protest](d5e94567-4c44-46b5-96c3-8001cd0abcfe.md) · *ft*
 - [Keir Starmer strives to paint Labour as party of housebuilding](4ac18db4-2016-4543-9b3f-b708e9724246.md) · *ft*
+- [Stellantis warns of factory closure if Brexit deal is not renegotiated](8c80eee7-74be-460b-b53a-3bd53caaef11.md) · *ft*
+- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](020f5859-150a-4bb9-a7e1-ad9808a73344.md) · *ft*
+- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](0bda44ba-d0d4-47df-9e00-3574b32972ac.md) · *ft*
+- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](1451defd-c06c-4c4a-973e-41377a7cd7b9.md) · *ft*
+- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](150cc189-3ac1-4e2b-966f-5bcfd47bfee4.md) · *ft*
+- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](3d0d82b5-c992-494c-9f31-6316c3725b10.md) · *ft*
+- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](3ec27076-2cde-44c6-b8f5-db1d9d623209.md) · *ft*
+- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](908fa1a4-e695-41e6-913d-49bae7604f92.md) · *ft*
+- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](96b4f2e6-d0e5-4a55-a655-f91fc5b86d02.md) · *ft*
+- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](b48a57dc-e9ea-4927-b132-a49926a35f8e.md) · *ft*
+- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](b6854657-d9cd-44d7-a0aa-882937ffaf49.md) · *ft*
+- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](b6a1d256-ffa8-41c7-8ed0-84756c2011e3.md) · *ft*
+- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](b9788d81-ba4e-484e-b78d-c6d4effc1796.md) · *ft*
+- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](db21b7d7-fadf-4609-ba30-800c6e963f4d.md) · *ft*
+- [Live news updates from May 17: Biden ‘confident’ in avoiding default, Russia extends grain export deal](fd3eb8ae-63e1-437e-b420-d5db5c873145.md) · *ft*
+- [Letter: OECD’s polluter pays principle is 50 years old](ec868f82-0ac2-44f3-b7b7-377a93223e4e.md) · *ft*
 - [UK self-storage industry set to pass £1bn in revenue](b0c50eaa-136b-40d4-8fd1-62fbb715318e.md) · *ft*
+- [Gauging India’s middle-class opportunity](be53790c-ea16-4e5c-9410-bac189fb2636.md) · *ft*
 - [Make it easier to hire overseas workers, UK ministers told](603598be-3308-4f13-af6c-b774b69f73d3.md) · *ft*
+- [MPs call on UK ministers to regulate crypto like gambling](ee3d354a-3d57-44b3-bdad-175a69dbf7f8.md) · *markets*
 - [Do you see me? Staying visible in a hybrid workplace](9738171c-13f7-4205-ad8b-66fecaded91d.md) · *ft*

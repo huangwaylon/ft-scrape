@@ -1,36 +1,70 @@
 # 2023-05-08
 
-52 articles · [May 2023](../README.md)
+123 articles · [May 2023](../README.md)
 
+- [Letter: Follow il Duce’s example](f4feac90-6cc0-4274-9286-03cdc5e42d8b.md) · *ft*
+- [Letter: Tibet is right to challenge China’s sovereignty claim](8e2de0b9-5833-4dab-9e36-66279928a7a4.md) · *ft*
+- [Letter: OK for Zuckerberg, but not, apparently, for Brazil](43655270-9e8d-4aaa-b2ac-139c9b7f5a6a.md) · *ft*
+- [Letter: The Big Pharma template for artificial intelligence](d7221c72-6081-49ce-bb77-b0a9cc807206.md) · *ft*
+- [Fate of Silicon Valley Bank’s Chinese venture hangs in balance](fb5ac158-5f03-48e1-af7d-bd487cfb10cb.md) · *ft*
 - [Letter: German immigration move is encouraging sign](783347e6-2870-495f-aec6-332c118fa2dd.md) · *ft*
+- [Letter: No ‘one-size-fits-all’ to EV charging point rollout](f736e531-0af5-4bd9-bb1d-6f064514c3e2.md) · *ft*
+- [Negotiation in the age of the dual-career couple](161e9593-02cd-438d-a471-afea569c1f47.md) · *ft*
+- [Letter: Brexiters’ dream of divergence from EU laws risks backfiring](aeae93d9-bcdd-4e8e-8d46-3dde2d6a6868.md) · *ft*
+- [Bluesky tries a new answer to the social network question](b3bf246f-af52-4dd4-b671-72061e4c53b4.md) · *technology*
 - [With a liquidity crisis looming, investors must switch their thinking](8d7a3198-254d-4bdf-8998-1d4fb0627d3e.md) · *markets*
 - [Turkey: Empire of Erdoğan, BBC2 review — lucid survey of the president’s rise](31712d32-3e3f-4b92-ad25-cb7da73af12a.md) · *ft*
 - [Russia’s energy sector hit as Kremlin forced to increase tax](f4b89276-efcf-4731-9ed3-7afea3be4c27.md) · *markets*
+- [Paul Girolami, businessman, 1926-2023](b7aa3296-164a-4797-850c-f5b986fffba0.md) · *ft*
 - [Eye of the Collector’s Nazy Vassegh: ‘I don’t need 150 galleries to sustain this model’](7b48516d-6506-4dc1-9f76-026ed5b4952a.md) · *ft*
+- [Falling crude prices and recession fears bring US oil and gas rally to a halt](067a49c9-e068-4553-abba-33c7e4f9fe50.md) · *markets* (equities)
+- [The problem with concentrated power](f22f4147-b4ba-490e-943b-1c0ac3320f6f.md) · *ft*
 - [The best herbal teas](8efb3f00-b19d-49fb-b7a0-089650c9e8cd.md) · *ft*
+- [Bentley chief’s ‘concern’ over UK’s failure to attract battery investments](6d7a0990-eabd-4bce-a628-3392a00cd2e5.md) · *ft*
 - [Former BoE deputy calls for radical overhaul of bank funding](f0fe6555-7929-4b4d-8739-028b3b0aad4e.md) · *ft*
 - [Nygard vs Bacon: how a gated-community feud ended in a $203mn defamation payout](cc8f0c01-d6d8-4fe1-a141-5bc92f1c1096.md) · *ft*
+- [Armenia and Azerbaijan to resume peace talks in Brussels](f42c16b6-1c36-4d14-ab51-9d85e1da4d49.md) · *ft*
 - [Warren Buffett’s chosen successor learns to relish Berkshire spotlight](921543ad-d568-44b1-9582-77d1d1184125.md) · *markets*
 - [New ETF platform aims at institutions and hedge funds](947d1040-cf7f-4944-a1b1-5353f1e19182.md) · *markets* (equities)
 - [Ground control: a guide to Zürich’s world-class coffee scene](f2c93d9a-cc14-47a3-8754-9ef2e9cd63eb.md) · *ft*
 - [Best new crime books — from Nesbo noir to Victorian menace](16113057-45dd-47f9-a1a2-55dd269bb4b2.md) · *ft*
+- [Two Alzheimer’s drugs offer hope to patients after decades of waiting](b18aefc1-ccbc-442e-a23c-117f27826d71.md) · *ft*
+- [What is really driving ExxonMobil’s clean energy commitments?](b79a9804-4f28-4945-a4bd-1144eb729e78.md) · *markets*
+- [US debt ceiling deadline looms](f5fe2192-1d34-4e22-a5ce-f6e18066b9c2.md) · *technology*
 - [Wall Street subdued as US regional bank rally loses steam](6b68e3e3-5153-4d9e-95a1-2fd5d0b948b4.md) · *markets* (equities)
+- [Why Buffett prefers cash](7cd95541-2382-41ac-a251-00feed68f9d8.md) · *unhedged* (markets, equities)
+- [FTAV’s further reading](edbac91e-6363-442b-af5e-00bfb95a37c1.md) · *alphaville*
+- [Australian pension fund buys $660mn stake in European mobile towers](85f54491-8ae6-4724-9447-aa0d75680b3f.md) · *ft*
+- [The ChatGPT market shock](ab30cfac-4abf-4a44-8348-7ae90a82619e.md) · *alphaville* (markets, equities, technology)
 - [Political calculus complicates path to US debt ceiling deal](5bcfd6dc-9c57-4375-9db5-ce761d2de5e6.md) · *markets*
 - [Tech stocks: recession will divide sector and giants will win](21c1694d-ad0f-4743-b3b0-7229d15bb47d.md) · *markets* (equities, lex, technology)
+- [PwC Australia chief resigns over tax law leaks](8e89f9f5-fed9-46e9-95e7-70eb9d698952.md) · *ft*
+- [Three exhibitions to kick-start summer](354b4c57-990a-4f1b-b73c-d0cd03dc6160.md) · *ft*
 - [Mick Hucknall: ‘My audience want me to sing the song like it sounds on the record’](4a2dd484-ff28-4a0f-949a-837a377eb201.md) · *ft*
 - [German recession fears resurface as factory output falls](abdb4921-0e93-4e2a-a9fa-95c15af56e0a.md) · *ft*
 - [Metropolitan Opera’s Don Giovanni review — a rich experience with real-world resonance](a9257154-cd50-405e-a4ff-41b6d4298f49.md) · *ft*
+- [Welcome to Normal: the town that holds the keys to Rivian’s future](ff4002a9-57a3-448c-af49-f665f38340ae.md) · *ft*
+- [The US and Europe fear a new refugee crisis](f408b448-7bff-4837-8505-21e6e994c40e.md) · *ft*
+- [Russia launches barrage of drones at Kyiv as counteroffensive looms](ff169107-a35f-4336-920d-c64fcddbd863.md) · *ft*
 - [Will the EU still have Big Pharma’s back abroad?](613528d8-a61f-43f7-95d6-4d0f9fc3ed61.md) · *ft*
+- [Live news updates from May 8: Apple launches bond sale, Fed warns of potential credit crunch](00ffe965-29ae-4967-9211-98c2a4e79448.md) · *ft*
 - [Live news updates from May 8: Apple launches bond sale, Fed warns of potential credit crunch](0997b604-91ec-41cf-ad4b-c0171a993dd7.md) · *ft*
+- [Live news updates from May 8: Apple launches bond sale, Fed warns of potential credit crunch](1b5d519e-1dd5-4540-a89a-65c225192616.md) · *ft*
+- [Live news updates from May 8: Apple launches bond sale, Fed warns of potential credit crunch](3dd4d553-c61c-4cd5-9b0b-6ae67229f53d.md) · *ft*
 - [Live news updates from May 8: Apple launches bond sale, Fed warns of potential credit crunch](60b0d9e4-3370-410b-a8d7-cccaf40e5cfe.md) · *ft*
 - [Live news updates from May 8: Apple launches bond sale, Fed warns of potential credit crunch](61fe32e7-6d27-471f-b05e-d88a1bb743d0.md) · *ft*
 - [Live news updates from May 8: Apple launches bond sale, Fed warns of potential credit crunch](6d98007a-9e44-4426-b5fe-548f8f147fc8.md) · *ft*
 - [Live news updates from May 8: Apple launches bond sale, Fed warns of potential credit crunch](7e463b93-7095-4c93-9c92-201b06b12009.md) · *ft*
 - [Live news updates from May 8: Apple launches bond sale, Fed warns of potential credit crunch](9980d74c-a7a0-4fbd-8dc9-2e47ba2d4f52.md) · *ft*
 - [Live news updates from May 8: Apple launches bond sale, Fed warns of potential credit crunch](9bcf3404-3973-4e1d-a8eb-a70a8d018dff.md) · *ft*
+- [Live news updates from May 8: Apple launches bond sale, Fed warns of potential credit crunch](b076840a-55d4-44ad-9424-169ff4bbdfad.md) · *ft*
+- [Live news updates from May 8: Apple launches bond sale, Fed warns of potential credit crunch](c2e2d33f-1227-4856-af60-1277b7bae805.md) · *ft*
 - [Live news updates from May 8: Apple launches bond sale, Fed warns of potential credit crunch](e3b5c9b3-e249-4bfd-92a8-326d13785777.md) · *ft*
+- [Live news updates from May 8: Apple launches bond sale, Fed warns of potential credit crunch](f853346a-0b69-418e-9c7f-c26e59078a68.md) · *ft*
 - [Volkswagen plans jobs shake-up at struggling software arm](62391fa9-f545-4204-a098-a67af7618dbd.md) · *ft*
+- [The path to UK election victory still lies through the middle ground](1cd4ef51-01e3-4774-a82a-7ab657f55f24.md) · *ft*
 - [China banks: crackdowns pose risk to profits from deposit rate relief](096903df-65e3-4c99-a755-d888829783a2.md) · *markets* (lex)
+- [UK biotech start-up raises $130mn to solve capacity bottleneck](c8a3466d-2d0a-40ba-b0fe-02e0c34e2d09.md) · *ft*
 - [Credit cards: issuers could use their own flexible friends](9ce0ed34-6ace-42fc-bb9a-afaa8d2a0335.md) · *lex*
 - [Rishi Sunak faces Tory dissent over policy on China and UK housing](9248757c-8f70-4b37-82d4-ed16d4b2c23e.md) · *ft*
 - [European water: climate change creates case for liquid investment](0c5bba4e-293a-4045-bcca-639159141dbe.md) · *lex*
@@ -38,19 +72,56 @@
 - [Chile’s rightwingers to lead constitution revamp](b9364b98-531b-4b1d-97f0-bce4fbd0728f.md) · *ft*
 - [China raids multiple offices of international consultancy Capvision](fc364119-979d-4090-83bf-2e6a24d5b175.md) · *ft*
 - [Taking a CLOser look at insurers](dd85253e-2e72-4eb9-96a4-6f3de24567f6.md) · *alphaville* (markets)
+- [UK water company dividends jump to £1.4bn despite criticism over sewage outflows](ee03d551-8eee-4136-9eeb-7c8b51169a99.md) · *markets* (equities)
+- [JPMorgan ordered to pay Frank founder’s legal fees in fraud case](0f8f6317-6a48-4bd0-85f4-2f04f817c84f.md) · *ft*
+- [As Buhari prepares to depart, Nigeria is in desperate need of serious reform](0f53d848-40ae-4700-a34c-63f856deb6d6.md) · *ft*
 - [Buffett/capital allocation: Berkshire’s cash earns big interest while deal hunt continues](d6b43cb9-b501-4b96-bdeb-b0627433b642.md) · *lex*
 - [Coronation Weekend’s ‘Big Help Out’ aims to kick-start volunteering sector](8ba02eb9-398c-4df6-82c6-f67815831a69.md) · *ft*
+- [Federal Reserve warns of credit crunch risk after US bank turmoil](77d42ab5-694b-4bdb-9e5b-d8e106e2c02f.md) · *markets*
 - [Night School, Class 4: ESG reshapes the boardroom](32684026-e5c6-47a0-af95-d62c2e1c35d2.md) · *ft*
+- [FirstFT: Fed warns of credit crunch risk](1e0b737a-6288-4284-86f0-c163ccb7af74.md) · *gillian-tett*
 - [Canada expels Chinese diplomat for allegedly targeting lawmaker](e99a50fc-1adb-4162-84ca-319529938bea.md) · *ft*
+- [Met ‘regrets’ arresting anti-monarchy protesters during coronation](e7ad1c94-1e7d-436c-95c3-bc0401b8ba05.md) · *ft*
+- [Jury set to decide writer’s claim that Donald Trump raped her](41028a77-24a5-4af5-afe7-8bff65dc5d5f.md) · *ft*
+- [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](04d1889d-cabd-4805-b245-0818c909cfe8.md) · *ft*
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](08b7322a-fdc8-45a4-9b5b-6bf4aa5ca890.md) · *ft*
+- [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](0a63493e-7e06-4575-be98-8ea0453ccb23.md) · *ft*
+- [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](13a2c370-d5fb-4f0b-b9f1-5263596d8bed.md) · *ft*
+- [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](2c35966c-820a-4c3a-9257-dedb185a1b17.md) · *ft*
+- [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](33d9a149-9249-496f-b810-001fe7d146e3.md) · *ft*
+- [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](42801cac-e804-4860-9fc4-7e1dbdf1828b.md) · *ft*
+- [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](48510d15-efb4-469e-9f1c-49d3f9b4e46a.md) · *ft*
+- [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](4e9eb5e1-7207-460e-8826-0f25fd99e305.md) · *ft*
+- [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](4f938366-3e0c-4199-a72f-8ce2956dc115.md) · *ft*
+- [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](54a40851-620b-40d1-83f2-0b6ea45e2561.md) · *ft*
+- [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](5a1879ab-f8bc-48e5-984c-43947446cfe6.md) · *ft*
+- [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](5d21ddbb-f20d-428d-a6a9-f98f87bdd43c.md) · *ft*
+- [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](70496ad8-6189-4716-afc8-69a28fcca095.md) · *ft*
+- [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](7241f64e-2ea0-4a45-bd63-848b1afdef8e.md) · *ft*
+- [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](72ff4cae-56b8-4b52-a403-40a131352278.md) · *ft*
+- [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](775b2d70-92c4-4625-aa00-b2d8b22a759f.md) · *ft*
+- [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](79573c85-f48e-42cc-b008-d2efaaed0526.md) · *ft*
+- [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](7f97b200-62f5-480e-9ffd-53e86a52eb99.md) · *ft*
+- [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](92161bf5-efd2-4a76-aec0-2381ad23cb54.md) · *ft*
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](97f84846-750f-4123-8acf-bbbca4db5284.md) · *ft*
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](a7a539ac-44e5-4c26-9ad7-1458a8eb6868.md) · *ft*
+- [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](ac6ea45f-0930-46d9-ae19-f295233c084d.md) · *ft*
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](c653de04-f4f7-4565-b79f-01de041e148f.md) · *ft*
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](c69125e2-a8d2-4ccd-a25b-bceb0c9d8f42.md) · *ft*
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](c875f8ee-d0f2-4fcd-b3f2-4436655046b8.md) · *ft*
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](caf3b352-9de1-47a3-86dc-fe770dc5c909.md) · *ft*
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](ccaae1b6-52d3-440c-bd8a-2a6737846b71.md) · *ft*
+- [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](d4e88f6f-8912-4040-b0e3-a87b776d9102.md) · *ft*
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](e2f60f5a-7f00-4fa0-a525-c9db639f13f0.md) · *ft*
+- [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](e3216b87-0459-423d-b4f8-0a3a1765e5ab.md) · *ft*
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](e3cfa2cc-a872-4fe4-8560-3e3b4a1aeaca.md) · *ft*
+- [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](f7250520-5322-4fd8-b377-c409ddd2a39c.md) · *ft*
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](fb67e194-9fd7-4c41-aae2-d4d843e93b92.md) · *ft*
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](fb761e61-d351-465f-82bd-257c62c42851.md) · *ft*
+- [FT Crossword: Number 17,410](2a3c968c-7a45-4e28-ac32-4249d0d7dada.md) · *ft*
+- [Letter: Make bosses grant put options to investors](a7006b69-4b64-4424-8d01-32315f02df80.md) · *ft*
+- [Rishi Sunak to allow pharmacists to prescribe some drugs directly](eafd7469-a426-4fa1-bbec-ccb073b0ba10.md) · *ft*
+- [UK manufacturers urge ministers to draw up an industrial strategy](f5d9b88c-b3f5-4d99-ac3a-76dc1c7494fd.md) · *ft*
+- [Letter: Are education publishers the AI canary in coal mine?](a5ec88f8-f79a-43da-80ae-2afd958d8c53.md) · *ft*
+- [Letter: How hobbling China’s economy risks making war more likely](e323417a-e62e-4bb6-acf0-583f6733e296.md) · *ft*
+- [Millions watch coronation on TV](d603077b-8557-4b94-9fee-18ac15915d61.md) · *ft*

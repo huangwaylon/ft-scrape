@@ -1,6 +1,6 @@
 # 2023-04-03
 
-144 articles · [April 2023](../README.md)
+152 articles · [April 2023](../README.md)
 
 - [Politics class: Scotland’s incoming first minister has a daunting in-tray](283230ca-9f02-444a-80e9-ea879af4b2ad.md) · *ft*
 - [Taiwan clings to its rare diplomatic friends as China looms large](9954b9dc-5a30-41ea-9225-b733cae3d0df.md) · *ft*
@@ -74,6 +74,7 @@
 - [CBI faces fresh claims of sexual misconduct](e58eef41-94c0-47db-9e6f-ba9f1a476b57.md) · *ft*
 - [America faces a giant TikTok challenge](f01e77a8-6814-4dad-bf2b-b7aebd22379b.md) · *ft-view* (technology)
 - [US antitrust regulator orders Illumina to unwind $8bn Grail deal](3848cf02-8d00-4286-ab96-f3d72bde3c8e.md) · *technology*
+- [World Health Organization official accused of sexual harassment](fc5f2be3-af65-48c3-bd42-da19763d9daf.md) · *ft*
 - [NatWest: UK still struggling to cheque out](617baf1e-9327-43d5-bc67-70df5c0f1b0b.md) · *lex*
 - [HSBC forced to defend SVB UK deal to fractious Hong Kong shareholders](d9328ce2-5290-448c-b071-10b7470bcc96.md) · *ft*
 - [Israel political crisis could cut 2.8% a year from GDP, central bank warns](9c438696-2cf5-426c-b1da-f797cfc5019a.md) · *ft*
@@ -90,6 +91,8 @@
 - [Bob Iger calls Ron DeSantis ‘anti-business’ in fight over Disney district](ef6788db-4063-4eca-8a95-724bf7ef5b5c.md) · *ft*
 - [Blackstone fund hit by $4.5bn of withdrawal requests despite property pitch](896cf17a-1f86-4ce7-9482-3414177e348d.md) · *ft*
 - [Ofwat has fined just one water company over 1994 sewage spill rules](95a62770-c6f4-4cbc-ad90-495e5803d232.md) · *ft*
+- [Radical tax-cutting UK chancellor Nigel Lawson dies at 91](b31fef01-041a-4e1b-bd6c-96038a5b75f8.md) · *ft*
+- [FirstFT: Trump prepares to face charges](b757a212-6898-45c4-9cb4-d2d851b4a70e.md) · *markets*
 - [China Inc keen on setting up shop in the US despite tensions](c15a8a59-eb48-421b-84a6-f4c138aeddb5.md) · *ft*
 - [Nigel Lawson, chancellor and journalist, 1932-2023](b4f4cd59-97b1-4bca-8ea4-b11f0256db65.md) · *ft*
 - [One in six people worldwide experiences infertility, says WHO](f0795f48-24ea-4ab6-b29c-9bc0225f9038.md) · *ft*
@@ -108,16 +111,21 @@
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](2511755e-3e3e-4efe-b551-b0b46a64595c.md) · *ft*
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](2620cc72-7470-4196-86d6-414d553604b1.md) · *ft*
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](2d014a2f-083c-4e83-9e07-b5c97b9e04b6.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](2e39972f-b01d-477f-ba0e-65fe8f858484.md) · *ft*
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](2ec7170e-45b6-4e83-8765-670dad3cfc3e.md) · *ft*
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](34510013-7fb1-493f-88a0-2cc38dc44ead.md) · *ft*
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](4bf0b4ac-48e2-4f11-af62-b6429767ddc4.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](5791c39d-459b-4325-8167-d6a1c1efaf46.md) · *ft*
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](5a3f6ab9-f71f-4db3-a004-9d4a8eb7533d.md) · *ft*
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](5e32c999-c29b-40ca-88c6-fa0ffeb2a49e.md) · *ft*
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](602dcb6b-f960-4965-9438-7c5d9d563cb5.md) · *ft*
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](6732d8bd-f9ba-4d18-ae5e-f43826fb6c3d.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](6ca4e396-ebd7-4952-95fe-551b9baa5c36.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](802dbdf1-3066-4870-ac38-7b66355b4f7b.md) · *ft*
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](80cb0873-1222-4201-8ef4-ae55e25eef60.md) · *ft*
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](83005e9a-305b-4fcd-b45a-636f5b37e82e.md) · *ft*
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](88506814-0772-4b2a-8bd3-4a068d15c3be.md) · *ft*
+- [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](88952bbb-ec57-4072-b7eb-4147e1a2e150.md) · *ft*
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](9244cb28-52c6-40e2-b26b-20542d7ea2bc.md) · *ft*
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](9496876f-a3f8-4098-a0ef-06ad81216b21.md) · *ft*
 - [Live news updates from April 4: Trump pleads not guilty, Kremlin calls Finland’s Nato entry an ‘aggravation’](9b0582c6-ab7b-44d2-a32f-3b3848539f82.md) · *ft*

@@ -1,15 +1,19 @@
 # 2023-04-10
 
-121 articles · [April 2023](../README.md)
+128 articles · [April 2023](../README.md)
 
+- [China’s financial sector rocked by expansion of anti-corruption drive](eb144b2a-314e-4420-8ce5-10ee4fde549a.md) · *ft*
 - [Letter: Government action is key to closing gender pay gap](5b70032d-bfac-4f18-b352-6522f57c2d86.md) · *ft*
 - [Letter: Credit Suisse exposure, an investor’s worst nightmare](59b0bf7d-cc93-4395-9ad1-6d0089c798ba.md) · *ft*
 - [Letter: Justice for sub-postmasters was decade-long campaign](f9c1991c-4c8a-4400-85a7-af75ac7b26bf.md) · *ft*
+- [Hong Kong’s richest families hit by property slide](bc6d6295-325c-4f15-ae5c-a25e65bd4482.md) · *ft*
 - [Letter: Keep Golems on a leash to avoid a digital Gulag](976f264f-fe55-44fb-ab25-00d151bd84e9.md) · *ft*
 - [Letter: Israeli democracy, the judiciary and Netanyahu](527903ca-3cfd-4316-855c-90c8bd75f321.md) · *ft*
+- [Mayor Sadiq Khan: ‘You don’t make the UK more level by making London poorer’](baee7354-9f13-4592-b2c4-a23c3a57c4c1.md) · *ft*
 - [UK first-time buyers opt for smaller homes as higher mortgage rates bite](7f8f9b68-e795-4ae2-81f9-37a2c45d4fa6.md) · *ft*
 - [Pay for FTSE 100 chiefs rises by 12% despite cost of living crisis](454a5645-ccc8-4b20-a5b4-7de65effefef.md) · *ft*
 - [Letter: Meters must be part of the water solution](8aaf8df8-f70f-488b-b221-d74731318dfc.md) · *ft*
+- [Letter: Reading the runes on China’s charm offensive](bf44669a-fbfb-4cb1-8710-f2dceea8bb4b.md) · *ft*
 - [Letter: Antitrust has role in policing the AI landscape](953817f5-5bc4-49e1-b583-977cc4780eca.md) · *ft*
 - [How on trend is your house?](df8cd00b-52f7-47a1-b569-baa1bc0d0205.md) · *ft*
 - [The rising influence of Mrs Assad](82de5cb0-749b-4cd3-a100-91633589c4c6.md) · *ft*
@@ -46,6 +50,7 @@
 - [London Sinfonietta stays optimistic while Mitsuko Uchida bedazzles with Beethoven](59a1dc39-1dd4-40f5-a63d-7489dcf7e744.md) · *ft*
 - [Why Taiwan matters to the world](11b82a88-57ae-44b1-8368-864f42ffac7f.md) · *ft*
 - [Boom time for boardroom raiders as activism hits record highs](f8f6415e-2916-438f-a221-702eef4bb1fe.md) · *markets*
+- [Burford: Argentina win helps vindicate valuation practices](bff6ced8-206b-4985-8b46-bb68e7babe9a.md) · *lex*
 - [The UK government has sparked an encryption row over powers it might never use](96964279-8011-4d46-9b90-69e016d39e7f.md) · *technology*
 - [What to expect at this week’s IMF and World Bank meetings](036f311b-3b5e-456a-899d-e07be9c01f70.md) · *markets* (gillian-tett)
 - [India boosts investment along disputed border with China](c83f531d-fa06-48ae-ad23-2b8edc9d2009.md) · *ft*
@@ -112,7 +117,9 @@
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](a473a12e-88fe-492b-8fe5-5741c7af9e9a.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](b14530ea-105e-4385-a0d6-317ae1ce08df.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](b1c2f4a4-6cd2-46a0-b4e9-57ae9f9d97fc.md) · *ft*
+- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](c849b095-fa24-4d55-be09-e35d33bf02ae.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](ce12f6e1-645b-44a7-8b12-e16508314d45.md) · *ft*
+- [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](ceebe0df-637c-4058-ab8b-8e374046efb3.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](d27fc84a-eee5-43fb-9d2f-eecd3914784f.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](d619e88d-436e-47ec-8e46-5bd7edd84c24.md) · *ft*
 - [Live news updates from April 11: IMF lowers growth outlook, Sweden’s top pension fund fires chief on banking losses](daa7aa33-05aa-4dbb-9205-c103a3edc2fd.md) · *ft*

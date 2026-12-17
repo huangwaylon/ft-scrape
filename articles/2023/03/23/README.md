@@ -1,6 +1,6 @@
 # 2023-03-23
 
-156 articles · [March 2023](../README.md)
+159 articles · [March 2023](../README.md)
 
 - [Letter: Credit Suisse, ‘cocos’ and administering the last rites](986f78ce-c16e-455e-8f15-38752ae8d7db.md) · *ft*
 - [Letter: England’s high-speed rail project has water solution](dc4d31d7-11c9-4455-8f72-106df4e49b85.md) · *ft*
@@ -27,6 +27,7 @@
 - [Further than the Furthest Thing, Young Vic review — a volcanic contemporary classic](ce8bbfcc-f5e4-4d95-9f18-779f36e5e41a.md) · *ft*
 - [Arm seeks to raise prices ahead of hotly anticipated IPO](25ea2570-264d-472d-8ef8-3a02003e87ab.md) · *markets* (technology)
 - [Solar power: Europe attempts to get out of China’s shadow](009d8434-9c12-48fd-8c93-d06d0b86779e.md) · *ft*
+- [Chipmakers fight spread of US crackdowns on ‘forever chemicals’](8352e84b-284c-4ebe-a7c1-5e2093566e0d.md) · *technology*
 - [‘Master of clocks’: can Macron wait out a crisis of his own making?](edbcdfa3-dae0-4732-8fa1-0bbd8e175475.md) · *ft*
 - [Risk of ‘industrial capture’ looms over AI revolution](e9ebfb8d-428d-4802-8b27-a69314c421ce.md) · *technology*
 - [Germany risks running out of gas next winter, regulator warns](0c305687-45eb-411c-b855-706ff56cec3a.md) · *markets*
@@ -54,6 +55,7 @@
 - [Policymakers are bungling their response to failing banks](33c0d6aa-f6ac-4f2d-929f-09ba4f8f4cf1.md) · *markets* (martin-wolf)
 - [We should regulate SUVs out of existence](7612e3c0-0e10-4cfb-895d-40b2e5d083b9.md) · *ft*
 - [Fears of an energy price surge percolate through sector](9264df51-fcbf-4332-bc1f-52afb7f484f2.md) · *markets*
+- [EY’s US boss warns it is ‘premature’ to say whether break-up plan can be salvaged](fe91be7f-6ee8-4f45-a740-4cbce8a8cd89.md) · *ft*
 - [My life’s journey through the restaurants of Little Italy](29eb4635-26ff-4a40-b759-fd8df943470a.md) · *ft*
 - [Ford forecasts electric vehicle division will lose $3bn this year](d91c5e89-b84c-4870-b1f4-a580ded4d428.md) · *ft*
 - [Rahul Gandhi sentenced to two years in prison over Modi remarks](3c5af11d-6cb4-41e4-b1cb-30006b00cd39.md) · *ft*
@@ -73,6 +75,7 @@
 - [Red Wall mayor accused of ‘conflict of interest’ over property assets](80e8aec4-35e3-4a12-b202-bd0db7954f69.md) · *ft*
 - [Kazakhstan to step up monitoring of goods re-exported to Russia](b4e8c02a-adb5-4148-9b15-c0cf2845fa0f.md) · *ft*
 - [The Patriarchs — the story of male dominance](ff4ace17-5339-42b1-a147-ad64793e82c7.md) · *ft*
+- [China says it ‘firmly opposes’ forced sale of TikTok](7fc2641a-6991-48e8-bc48-fdc297a72c94.md) · *technology*
 - [Junior doctors in England announce 96-hour strike after pay talks fail](d0ec99f1-612d-4047-9b95-0a1629df4ec2.md) · *ft*
 - [Greed: bad, actually](ced0997e-ed01-4cba-82af-0209287d55fe.md) · *alphaville*
 - [Owlish — a surreal foray into repression and magical escape](9f20ce25-2d4c-465f-93ac-561b37a25fd1.md) · *ft*

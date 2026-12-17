@@ -1,0 +1,13 @@
+# 2023-06-17
+
+9 articles · [June 2023](../README.md)
+
+- [Something for the weekend: books to make space in your suitcase for](701655af-42af-49e1-9492-d165d204916a.md) · *ft*
+- [Palaeontologist Henry Gee: ‘Our lives are short and finite. After that you’re compost’](87b79600-d8d7-4fb8-839b-4c22a91d03f5.md) · *ft*
+- [Elizabeth Gilbert: the novelist steering through a social media storm](7bf3aafd-4fbb-495d-a256-1ffd0e716530.md) · *technology*
+- [Apollo’s mission in finance](b378bf35-4afb-4064-b17f-c81803cb618b.md) · *markets*
+- [Green shipping: mooted carbon tax set to make waves](c7eafc18-4f0a-411f-8ebb-d9399b3ff86a.md) · *lex*
+- [UN climate summit female delegates reveal bullying and harassment](0ff09ae9-276e-4fc7-b90c-df27c5bc975e.md) · *ft*
+- [‘The settlers are strong and we are weak’: West Bank Palestinians lose hope as violence escalates](588dd08f-e0f9-4cf8-8b12-ad169bad8f7d.md) · *ft*
+- [Antony Blinken meets China’s foreign minister in Beijing in bid to reboot relations](749da706-9eaf-4a74-880b-dcc62f436dc9.md) · *ft*
+- [Sunday Number 7: US Puzzle](a2614e5e-2aaa-4d7e-afe9-357c5ebe3fc4.md) · *ft*

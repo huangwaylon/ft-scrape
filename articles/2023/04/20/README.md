@@ -1,6 +1,6 @@
 # 2023-04-20
 
-142 articles · [April 2023](../README.md)
+147 articles · [April 2023](../README.md)
 
 - [Foreign investors take fresh look at Japanese stocks but doubts persist](a91c5e79-2e57-4e9f-9fdd-789609159e46.md) · *markets* (equities)
 - [Deribit sets up crypto exchange battle with push into free trading](4a1e8167-890f-4117-954f-b1fff4055299.md) · *markets*
@@ -91,6 +91,7 @@
 - [India’s democratic backsliding](6c98e1aa-85da-4738-b889-fc4d76d1d0bc.md) · *ft-view*
 - [Biden pledges $1bn to UN climate fund and implores world leaders to act](e8f13c79-80d3-4206-8456-490fe99f571d.md) · *ft*
 - [Meta plans to cut 10% of UK workforce in retreat from London](43feb6da-3840-465a-adba-6b8e9fc966bc.md) · *technology*
+- [US regional banks: gloomy weather ahead means umbrellas remain at hand](76f20879-5596-4f7f-939b-c8b3e65e32c1.md) · *lex*
 - [Blackstone: from landlord to lending officer](4e020807-6e8b-4c0d-8d14-f586e3801939.md) · *markets* (lex)
 - [Big Tech is racing to claim its share of the generative AI market](42e3e384-e79c-41c2-ab36-82c35456e7c6.md) · *technology*
 - [A Nato bank is the best way to fund defence in a more dangerous world](18e62451-d066-497e-93dd-f42decd59410.md) · *ft*
@@ -119,6 +120,8 @@
 - [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](4c392477-c7e5-4a6e-809c-5fbc1d18c05b.md) · *ft*
 - [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](4ea7968e-6ec7-4742-8c4d-f4b58cf98ab1.md) · *ft*
 - [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](4ff68ed9-d4ce-4635-890e-5446833593af.md) · *ft*
+- [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](5b973a5d-f3da-4312-a629-32daf927d9cf.md) · *ft*
+- [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](60d6a140-7027-4479-acdf-cd4a3b1cfd23.md) · *ft*
 - [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](6e44cb59-d2f7-4b22-9c70-be542f387755.md) · *ft*
 - [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](6f69f335-ab3d-4874-96e4-184194a860f0.md) · *ft*
 - [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](72eec2a0-e24a-4285-b2ab-a38a9ebc9042.md) · *ft*
@@ -127,6 +130,8 @@
 - [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](80f9ab0c-7df2-4571-bf10-c617cce4feb7.md) · *ft*
 - [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](852857d2-c06e-41dd-b4f8-977bc6541091.md) · *ft*
 - [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](98e87e37-33e3-4f6f-9993-62166afdca27.md) · *ft*
+- [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](b8be51a7-0a9e-4fcf-be64-3b7060f11300.md) · *ft*
+- [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](ba5cedcd-8503-4b7d-b93e-0aa0210aeca1.md) · *ft*
 - [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](c385a94f-1438-4117-a03e-5e95378c0fc2.md) · *ft*
 - [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](ca63de40-5ed2-46ca-be36-0e931e24de41.md) · *ft*
 - [Live news updates from April 21: Deloitte to cut 1,200 US jobs, UK deputy PM Raab resigns](cbe2b82d-bbbe-4981-b875-d20fee79032e.md) · *ft*

@@ -1,56 +1,90 @@
 # 2023-05-03
 
-88 articles · [May 2023](../README.md)
+153 articles · [May 2023](../README.md)
 
+- [European carmakers play catch-up in China with record investment](aa3472f2-c8d5-4a80-8a24-5b6b7c2fd7bc.md) · *ft*
 - [AI ‘Godfather’ warns of dangers as he quits Google](a3ee6f51-cdbd-46ef-a61b-71e7c5077051.md) · *ft*
 - [‘We have survived’: China’s Huawei goes local in response to US sanctions](32f40217-dc3e-4e02-9433-0c20ae3d7d79.md) · *technology*
 - [Letter: Hybrid solutions not single technology are way to go](14d32ec8-8145-414b-a55e-81f9db8cc7ce.md) · *ft*
 - [Letter: Time to scrap FRS17 measurement of pension scheme deficits](2caf742f-2100-46e6-b036-b60cd9b00b43.md) · *ft*
 - [US stocks slip after Fed chair dims hopes for interest rate cuts](ca876068-270d-40bd-8cda-add83bf321ce.md) · *markets* (equities)
+- [AI regulation: controversial forecasts could mean strident oversight](86dddeb7-6f25-4c91-8776-e9249fe5f52d.md) · *lex* (technology)
+- [How EY’s Project Everest collapsed](97d6c187-910c-4275-9eb5-55950e9417fc.md) · *ft*
 - [Salim Kechiouche’s power plays](8b15780d-8c70-418b-b1ba-d7dcee2b5532.md) · *ft*
 - [Carl Icahn goes from activist to Hindenburg target](d3dc1b7a-9212-4105-b8f6-0bfb0c69ebc3.md) · *ft*
 - [Chile’s move to control lithium alarms industry](6cbc4d6f-fc7f-4039-93fc-bf64421984bc.md) · *markets*
 - [New Vale base metals boss Cutifani to focus on margins, marketing and potential IPO](a9a0bc98-98b1-4674-a137-c37d89104c44.md) · *markets*
+- [Russian spy network smuggles sensitive EU tech despite sanctions](bf892731-2f1c-4c52-b90b-b44ca1911263.md) · *technology*
+- [The billionaire Republican donor at the centre of Clarence Thomas controversy](3e02c4c5-319e-47b6-9832-b8cbd4c715ff.md) · *ft*
+- [Linton Kwesi Johnson: ‘We were the rebel generation’](d3d4f926-5396-44c4-ae1d-ec7f2222c8e0.md) · *ft*
+- [The ‘slow coup’ taking Tunisia back to autocracy](993bf045-a2f0-45fc-855b-4588dc300a5c.md) · *ft*
 - [Turning whales into carbon-based assets won’t be easy](b8ec1997-67d0-42a7-a7bb-ff8e2dd02a90.md) · *markets*
 - [Paths to a ‘cold peace’ after Russia’s war in Ukraine](4dede23d-7540-46e3-b155-5441bc71934d.md) · *ft*
 - [US regional bank stocks still under pressure](c9fd9db8-23a4-45f8-b499-b597f896e491.md) · *ft*
 - [Risk of Fed fissures grows as inflation fight tests resolve](48be3a22-424d-4db5-940e-9b0b13cef876.md) · *ft*
+- [Please help us compile our Europe’s Diversity Leaders ranking](7a32f4f3-0c00-427a-bc10-ce551812a73d.md) · *ft*
+- [Iran’s president visits Syria as he seeks to bolster Tehran’s sway over ally](c2d92ff7-c0cf-47a6-bbfa-e940778314b9.md) · *ft*
+- [Three failed US banks had one thing in common: KPMG](feb33914-493e-467c-b67e-28fcd1b3814d.md) · *markets*
 - [Schwartz kicks off Carlyle tenure with lots of listening but no big ideas](be5259de-ee99-4a9f-a33d-e1d28bc78ff9.md) · *markets*
+- [The early, early bird — an Amy Hwang cartoon](346f2660-4de7-4c8d-8cc7-311112ba4c03.md) · *ft*
 - [Bramble: The Mountain King and the new wave of folk horror games](37be2b74-8601-4456-97a8-63fdaa2aa42c.md) · *ft*
 - [DWS partners with Galaxy Digital to develop crypto ETPs](f931dcfd-bcfe-4da1-b272-d896664015f1.md) · *markets*
+- [Refurbished iPhones boost Apple’s share of Indian market](7ffc9881-7414-4b04-9687-9f95dbb3948e.md) · *technology*
 - [US regional bank stocks still under pressure](fcb5adc1-17f7-4662-9639-765e2657d2b3.md) · *ft*
 - [What the EU learned from panic-buying Covid vaccines](cd98dd19-273d-45fc-9249-115579c0e9bf.md) · *ft*
+- [BNP Paribas profits boosted after windfall from Bank of the West](f828105c-3afd-4a4e-8688-1bc17acff137.md) · *ft*
+- [FTAV’s further reading](5de91f9d-24a4-4adf-8d8e-e336e60e2590.md) · *alphaville*
 - [Bank runs are different now](4777c0c6-406f-4c41-98a2-1e03ab76ce23.md) · *unhedged*
 - [How EY’s Project Everest collapsed](4987c318-ea81-407f-a7c1-3f4d40f65a95.md) · *ft*
 - [Apple is a Chinese company](bf8e3846-2421-4f91-becf-2dfe39ec9941.md) · *alphaville* (technology)
 - [Gird your loins for the FT Alphaville pub quiz](59bbb2c6-e4f7-4464-a235-c102cc206511.md) · *alphaville*
 - [US investor interest in China cools as political tensions grow](7610d2e1-1e98-4774-a8e6-10847d7f4f21.md) · *markets* (equities)
+- [Keir Starmer U-turns on pledge to abolish university tuition fees](410a5b9d-1e95-4800-9d99-eae194529f9b.md) · *ft*
 - [Luxury car demand boosts profitability at Porsche and Aston Martin](111e5d15-8ceb-470d-9586-f99c28e7323c.md) · *ft*
 - [Russian military ship spotted near Nord Stream pipelines days before blasts](09fa38a4-afaa-4d2b-98af-0cb4a4bd53b9.md) · *ft*
+- [Lloyds quarterly profits jump even as loan loss provision climbs](abcd20b6-0a07-4a82-b57b-85b2719a2024.md) · *ft*
 - [How to build a Chinese noodle soup — a Fuchsia Dunlop recipe](7f0f19e5-a984-4340-b274-e6c856a0f41b.md) · *ft*
+- [Washington signals support for South Korean chipmakers in US battle with China](ec1d488e-ae3b-43d5-9231-a751db775f50.md) · *technology*
 - [Central banks bow to the inevitability of digital currencies](fd8f979e-e4a2-4752-9400-951e4c969578.md) · *markets*
+- [Scottish National party appoints auditors ahead of May deadline](e5c4e0b5-2088-4a1c-867f-b7744d7ea944.md) · *ft*
+- [Her parents survived prison and separation to flee Iran. Her art tells their story](65670476-ba0a-4f08-afd1-ab1d9a69d600.md) · *ft*
 - [An investor wake-up call on artificial intelligence](f0b04f43-8e75-4745-b1db-530959dfab06.md) · *gillian-tett* (technology)
+- [Price of cheddar, milk and eggs soars above UK headline inflation](ce8406ba-b107-4e4a-b115-6fd6d265dd3a.md) · *ft*
 - [The Lex Newsletter: Italy puts a new spin on national security](7fdd6f5f-2bc7-4f4e-a452-b9bb4412f50f.md) · *lex*
 - [America’s anything-goes Supreme Court](f2a34faa-9ef7-4e11-9ea1-ef65e6c1d4ae.md) · *ft*
 - [How to keep fresh when camping](cdce1434-630d-4cee-a8d2-256ac5f2b785.md) · *ft*
+- [Police arrest 150 in global crackdown on Italian mafia group](6e0dc2ae-f998-4314-8763-f5de2ce1be45.md) · *ft*
+- [Listings overhaul must stop London’s sucking sound getting louder](6ac06232-8602-41bb-badd-a97fe41144d5.md) · *markets* (equities)
 - [Russia accuses Ukraine of attempting to assassinate Vladimir Putin](9e43126a-174c-48df-89dd-69a9614ddf67.md) · *ft*
+- [Shell, BP and Total out-trade Vitol, Trafigura, Mercuria and Gunvor](a82327a7-8ff7-4671-baac-cdeaeae135df.md) · *markets*
 - [Once Upon A Time World — revelry and wrong-doing on the French Riviera](7ab282e4-794c-499a-a9cb-9fcc633bdb52.md) · *ft*
 - [US-China rivalry could trample Panama underfoot](4ed2907c-4c9e-40e5-b6c8-dcbb832eba99.md) · *ft*
+- [UniCredit’s Orcel plays down talk of BPM deal as profits hit a record](dae3d5a1-3fbf-4db2-bb86-e886d230ce0b.md) · *markets* (equities)
+- [FCA contacts Capita’s clients over cyber attack](9a6c1e80-6302-4749-8841-3c5971d5d1cd.md) · *technology*
+- [Iran seizes second oil tanker in a week as tensions with US increase](1f086f6d-5902-4ba2-baeb-243bd66669eb.md) · *markets*
 - [Thailand: auto hub history provides head start in race to electric](5302fc81-a11b-4c3e-871a-c2aa293ae84d.md) · *lex*
 - [LSE chief calls for higher UK executive pay to retain listings](596e3474-51a0-4dc1-b865-929658ec74d5.md) · *ft*
+- [Brussels backs use of EU budget to fund arms factories](56adcea4-2538-4ef3-9fde-f80edf6ca4a0.md) · *ft*
+- [US private funds face more disclosures under new SEC rule](ad10181a-3bf2-40ff-9c9e-f45725ab97d3.md) · *markets*
 - [Janus Henderson inflows! INFLOWS!!!](4f49942a-f563-41c4-8366-de55ac733f71.md) · *alphaville* (markets)
 - [Barclays’ chair defends ‘unsatisfactory’ share price at testy AGM](377e0105-80c3-4dee-a605-333ccecc1802.md) · *ft*
 - [A Small Light, Disney Plus — the story of the woman who hid Anne Frank](67554677-3818-46c7-a3bc-dc5f2e8f4a9f.md) · *ft*
+- [UK strikebreaking legislation unlawful, unions tell High Court](5841bd06-6f72-41d9-953b-ad5b82bd6933.md) · *ft*
 - [Addison Lee operating profits lifted by post-lockdown demand](713818b9-6662-43ee-a691-ec6b0fab4720.md) · *ft*
 - [UK listing rules: watering down investor safeguards won’t turn London’s tide](e1b233b6-df66-4635-9d02-acebf20d8d97.md) · *markets* (lex)
 - [Eli Lilly to seek US approval after Alzheimer’s drug trial success](11a59576-e057-433a-b1f9-393159bda85c.md) · *ft*
+- [Truckers show the way to a greener Port of LA](3c3dba5e-ce8e-420d-940d-98977b1dbdec.md) · *gillian-tett*
+- [UK’s new fraud strategy too weak to tackle soaring crime, say experts](76b66e7d-94f3-42d8-9749-f0839e9a6edd.md) · *markets* (technology)
 - [The best security tech for home and away](e667b0b8-f86b-446c-87df-10b72ef3913d.md) · *technology*
+- [Why billionaire succession is so hard](e5b7c544-0d9f-44d4-b211-8632513e482c.md) · *ft*
 - [Unilever shareholders reject pay plan in big blow to incoming chief](4c156239-27ef-4910-a4ef-6f969afde25d.md) · *ft*
+- [UK opens probe into $20bn bid by Adobe for Figma](9277dc72-0b64-47ca-a62f-a90f9a5086d8.md) · *technology*
 - [US Treasury announces first buyback scheme in decades to boost liquidity](808f8b31-61ac-4f8b-aec1-744ea9b4b6b3.md) · *markets*
 - [Jair Bolsonaro’s home raided by police as part of vaccine probe](18501fcd-3192-46bc-8377-4784b911f23d.md) · *ft*
 - [Rapid growth of AI spurs calls for greater regulation](076da9e9-5dd9-4906-83cf-46fd99b2e9ca.md) · *ft*
 - [Top WHO Covid investigator fired for sexual misconduct](0b630a0b-861e-435b-a7d0-6a67937b87ef.md) · *ft*
 - [Britain should beware mixed messages on tech](edb1c633-e646-4687-8896-78390e9bdd3a.md) · *ft-view* (technology)
+- [Jamie Dimon sees wealth management opportunity in First Republic deal](67b09f81-c06f-4369-ac46-d89229857804.md) · *ft*
 - [UK investors sound alarm over London exchange rule changes](21d26570-5a0a-408f-9689-980ced746d81.md) · *markets* (equities)
 - [Jim Cramer: luxury stockpicker](0bba8214-dfe2-4d26-ab22-af0f99379aee.md) · *alphaville*
 - [FTC seeks to ban Meta from monetising children’s data](05eeb0f8-d5b4-4c8c-bd98-7d843bbd4f53.md) · *technology*
@@ -58,6 +92,8 @@
 - [UK competition watchdog launches review of AI market](76f12980-657e-405c-b510-9ee8bbfb81b7.md) · *technology*
 - [FirstFT: PacWest teeters on the brink](47ff3241-1654-4d2b-91ee-a457ada8a453.md) · *ft*
 - [Former OpenSea employee convicted in first NFT insider trading case](924de435-966a-4807-a71a-b7de27249bf3.md) · *markets*
+- [PacWest plummets 50% as it explores potential sale](1f4550dd-9409-4307-bc4e-a97da6364c8c.md) · *ft*
+- [Johnson & Johnson consumer arm’s shares jump in biggest US IPO since 2021](c04534a2-8227-4f6d-966e-0e7140645ea0.md) · *markets* (equities)
 - [Multinationals add China-Taiwan risk clauses to contracts as tensions rise](04d855c9-2694-42cb-b31e-c35075e166e7.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](0168bf02-b49b-4f54-ac6a-ee35c3799c89.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](02db699d-c370-4410-aa35-af2b2d30fbc4.md) · *ft*
@@ -66,27 +102,56 @@
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](0b8f961d-3bc0-449e-a55d-19e964af1a07.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](10a2fe88-fb7b-4b0d-97f6-ad0083f54bae.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](1a55d654-afc1-4110-871a-2354dfb27003.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](1b9d686c-2730-4563-8220-34318d616a06.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](1d12fcca-c4cc-49f3-8115-acfe454d5c6e.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](2f7d3453-e937-4e7c-a06a-6eadd4660868.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](3003ace6-2353-4484-89df-3ec498677613.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](3ad99b99-a131-4d19-b8a2-aa491472550d.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](3c37bd80-4374-4b73-ba4f-5e4784a6cb77.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](425346e5-8cd5-4cec-8317-689508231939.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](4de70e0e-15d0-480f-8645-7a59104868d1.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](667e3f73-eb64-4468-b711-3dafe08f4719.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](66a0fb41-d1cd-4df7-9269-5275a69605dc.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](67e4eb22-b4f0-48ee-91df-cb949ab6c3a6.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](6c60db17-949e-4e98-a2b1-7cc6bf066487.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](703351fc-b9e9-4843-ad72-05f2b009854e.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](811148a4-e802-4009-a54d-8949eab3c042.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](81fd2566-4aae-4bdf-8d92-77f2f4847eb2.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](841f6263-bb9a-4391-a67e-2e59c5810301.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](8b374b9b-7d9e-4aec-a85d-e7d38e1aec0e.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](8c119061-c060-4d8a-b1b8-1189788d0d41.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](8c9ccc75-b38c-401f-9755-5ba48c455941.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](90d20128-ccc7-4255-aae6-29e5652874a8.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](95505f23-1138-4bce-9fa8-bda2bf5e088e.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](955cfbc9-da46-4f46-b8c3-60c6270124d1.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](9ac21268-24aa-47b3-a3d8-5ca43c7de2b3.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](a1f7d56b-3a0a-458c-84bf-4fdaa485ae79.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](ad049c84-1bad-4a03-bf95-ab80cd7fb16a.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](b13e709e-3992-41c3-87ac-92a551bfe0ae.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](b3960197-a01c-4915-93ca-422894e241ae.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](b45dc03d-2173-465a-bc98-2bb3a040b044.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](bb297971-82ef-43c5-bd6d-3e940debffb2.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](bf9afc5b-f299-42b1-b1dd-75c648febf78.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](c6300376-b4cb-4162-8dbc-c9c1db8e5e1a.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](cc619483-e0c3-40a9-b8b7-c8f134944d31.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](d27c3dbe-7456-41db-9cb1-418b3c9cb2ff.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](d54e22de-5896-4c66-a042-9fa530a96e91.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](e4eabfe8-c617-4a72-b60c-138c0a210404.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](eb6e3f9c-fbf8-4e97-ba08-5b14f9bcfec1.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](ed1f8361-a6c1-4e82-9c40-544db7b6e64b.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](ee203df2-7bbc-4dc8-bad6-80b629dd81da.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](eec077d8-b921-4e1b-a7bb-a53bfc74b0dc.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](ef62a7a0-8a2d-48ec-9f57-17e13237a58c.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](f337903d-fbf5-4128-acb8-c7c702c07715.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](f6e27df1-bc5b-4def-a248-a9cac3b1a9f4.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](fa779ff3-be19-41bd-8e23-447bf5d514c0.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](fe07ce97-a2ac-4853-8f9f-b70557ee7cf9.md) · *ft*
 - [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](fe312cf2-b32b-4540-87fb-bdba5914be8a.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](fe6c3c4d-8cfd-4d35-8035-f2788a4e9d85.md) · *ft*
+- [Live news updates from May 4: ECB raises rates 25bps, Apple reports weaker revenue](feb29332-02aa-4510-a7f7-9bd29b26ec7b.md) · *ft*
 - [Chinese airlines will be allowed to expand their flights to the US](1816dd3b-daab-4f27-acc2-41c0ab626f03.md) · *ft*
 - [Letter: Often it’s the correct skills but wrong personality fit](03208a5e-c4ca-4db0-9db9-d64e86261b15.md) · *ft*
 - [FT Crossword: Number 17,405](82155d83-19e6-41c4-88e5-b358dd09a0b3.md) · *ft*
 - [Letter: UK requires ID cards and electronic voting machines](59328114-7b74-4799-adf9-33a3e3f6ef52.md) · *ft*
 - [Letter: Here’s a pay-for-performance scheme for bank executives](69d6fdcf-0f51-4bc7-ad98-95016b7b0023.md) · *ft*
+- [Buyer plans to make Jeffrey Epstein’s infamous islands a luxury resort](169c876a-63f8-43d9-b412-d191dc2959f7.md) · *ft*

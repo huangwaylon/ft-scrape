@@ -1,6 +1,6 @@
 # 2023-04-18
 
-134 articles · [April 2023](../README.md)
+141 articles · [April 2023](../README.md)
 
 - [Japanese carmakers’ China sales hit by sluggish EV rollout](767b5d54-7781-400b-bcf3-16959ee7ec20.md) · *ft*
 - [EU bonds have not lived up to high expectations](dc82d584-4961-4af3-ab32-eb504bb3e375.md) · *markets*
@@ -92,6 +92,8 @@
 - [US commander pushes back against colleagues ‘guessing’ Taiwan invasion date](753bec2b-9c55-49a8-9d34-7c286af505f3.md) · *ft*
 - [Record EU gas storage raises hopes of cutting Russian dependence](0b0c6e35-7667-42af-8616-e525938b8d8f.md) · *markets*
 - [US senators criticise Credit Suisse over Nazi bank account claims](32640237-3c0b-4c87-ba5c-75ac914c6866.md) · *ft*
+- [Sunak aims to woo Britain’s business leaders in corporate reset](c6539b91-6049-4670-ad7d-be00ee59a12f.md) · *ft*
+- [Netflix delays account sharing crackdown after ‘cancel reaction’](43af9830-de8f-4eb5-9302-bbd42eb915d3.md) · *technology*
 - [FirstFT: Fox settles defamation case with $787.5mn payment](c42712f6-ac6d-441c-b9ea-3fb091d32c0c.md) · *martin-wolf*
 - [BBC chair’s position in balance over ‘grim’ conclusions of draft report](d2ee7d01-0fe4-48f9-b134-993395a1c5d2.md) · *ft*
 - [How to turn around a toxic workplace culture](0491669f-bbc3-447a-a323-005a8b108ea4.md) · *ft*
@@ -99,9 +101,13 @@
 - [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](07cfd290-7639-4d8a-b640-01ee967e4d6c.md) · *ft*
 - [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](0c742471-c6b9-4d0a-85f8-4e19642d810e.md) · *ft*
 - [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](0dbbb141-7f50-438e-9274-2880dcf34595.md) · *ft*
+- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](249f9f29-4bd3-4665-b4be-69894cb9e953.md) · *ft*
 - [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](2a391c72-2c68-4de3-a8c4-57633169832a.md) · *ft*
+- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](2b05c140-d0cd-4741-be37-92d017e8bfe6.md) · *ft*
+- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](428c9700-41a4-4777-8f37-4c208dc1442a.md) · *ft*
 - [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](46db2fbd-faee-4ea7-b9ab-84b87155a6aa.md) · *ft*
 - [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](4bc18633-1b6a-4785-a630-5a55deee1300.md) · *ft*
+- [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](4f96d34a-e261-4cb9-b3e5-49792d4084bc.md) · *ft*
 - [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](5e9c114c-f395-4d88-b02c-eb5c6916adee.md) · *ft*
 - [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](5f55f873-bd3a-44c3-b27d-0620d3771c5f.md) · *ft*
 - [Live news updates from April 19: Tesla margins narrow, UK inflations stays in double digits](6bd7f7e8-f6d9-4d05-9897-6f1bc6825968.md) · *ft*
@@ -133,6 +139,7 @@
 - [UK warns of attacks from new ‘Wagner-like’ Russian cyber hackers](18872afa-8758-48e2-a135-6103f9541d41.md) · *technology*
 - [Central London house prices suffer biggest annual fall since 2019](ab120f92-fa1b-4094-aff1-38f136bb104f.md) · *ft*
 - [UK needs higher standards for low-paid workers, says think-tank](4a9f95c4-7693-43e7-87a5-d96a590feb14.md) · *ft*
+- [How to turn around a toxic workplace culture](b3d1e963-1c11-45e9-a2ba-b68001dc561e.md) · *ft*
 - [Correction: tech skills](912d78ea-a592-40e3-8339-8977593af02d.md) · *ft*
 - [Correction: General Sir John Wilsey](2a980085-79d3-40e3-b971-2d87e148d357.md) · *ft*
 - [Netflix: cheaper content and more subscribers won’t make up for disappointing forecasts](54188f33-5bd2-4f46-b71d-30d542b1b48d.md) · *lex* (technology)

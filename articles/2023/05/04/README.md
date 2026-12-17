@@ -1,30 +1,56 @@
 # 2023-05-04
 
-83 articles · [May 2023](../README.md)
+130 articles · [May 2023](../README.md)
 
 - [Rishi Sunak and Keir Starmer go head to head in battle for local council seats](2b79aea6-afcc-46b6-8f3e-0f21cc7f0564.md) · *ft*
+- [Decline in US regional bank stocks weighs on Wall Street](b1193b30-78fa-451e-a991-a93abee7a4f2.md) · *markets* (equities)
+- [The unknown Indian company shipping millions of barrels of Russian oil](6f81585c-321a-41fb-bcdb-579e93381671.md) · *markets*
 - [Looking at London through the eyes of three contemporary photographers](ab5fe576-2a93-4419-acac-0e5bef1b841f.md) · *ft*
+- [Steal his look: King Charles III](84704a20-b5b9-45b2-ba69-82ccefc7e695.md) · *ft*
+- [Veteran of 1980s banks crisis hits out at sale of First Republic to JPMorgan](1f2edfeb-b8d9-40a4-9496-d51edf07dd27.md) · *ft*
 - [Swear to King Charles? So help me God](18d584f4-6c19-49c1-b55c-a3af9c4a1140.md) · *ft*
+- [Big investors call on companies to slash use of plastics](20461b08-76d4-4413-bebd-49b78c3f5de9.md) · *ft*
+- [It is time to move to banking without subsidised deposits](7a2360ce-0a63-44f4-aaba-0469a7b5c744.md) · *markets*
 - [Sri Lanka’s farmers learn lessons from organic debacle](3c9094eb-12bb-4058-acea-35b0240fa665.md) · *ft*
 - [13 lessons from a climate change diplomat with months left to live](5d307386-8896-4fcc-a9fe-b10678775e10.md) · *ft*
 - [Paris shaking off ‘backwater’ tag as international banks expand](0b987c8b-014e-4e1b-982c-c9b808efa04d.md) · *ft*
 - [Traders grow wary of ‘unloved’ bitcoin rally](672e8853-4d4f-4dc1-a8b4-f676f03d8279.md) · *markets*
+- [The paradoxical lessons from EY’s punishment over Wirecard](be98c5e5-00ea-4d88-bf9f-8df4c6da0b63.md) · *ft*
 - [Hungary makes changes to judiciary to comply with EU demands](37ab72eb-b187-4589-97c7-37875ebac123.md) · *ft*
 - [Fish exports are a drop in the ocean next to overseas student fees](6cb2a75d-e5e8-4005-b268-45baf5f138b1.md) · *ft*
+- [Vodafone and CK Hutchison poised to unveil £15bn UK mobile tie-up](8338f96e-b01e-49d1-bbdc-36160deb2c31.md) · *ft*
+- [‘Getting close’: Federal Reserve chair seeds expectations for pause in interest rate rises](84b97895-a0c3-4e38-8b7e-4711a0924fc2.md) · *ft*
 - [Energy costs create headwinds for vertical farms](bfb334fe-d53e-405c-956a-304d5abcd9ee.md) · *ft*
+- [The war over CEO pay in the UK](f8d1a390-ec75-400a-af1b-25b8e62db2f7.md) · *markets*
+- [São Paulo exhibitions offer a window on to a Brazil seldom seen](ac215a62-3eef-40d6-a72e-21ccc7b4f239.md) · *ft*
+- [AstraZeneca chair says it is paying CEO enough to ward off US rivals](fb9f6c33-c745-468b-bb21-cd253b448e44.md) · *ft*
+- [Has Twitter discovered a better way of correcting online falsehoods?](d4e4f0f2-6240-4b19-b85f-7ca2da3a3aa9.md) · *technology*
 - [Fed hints it might pause rate hikes](d887cc7a-2e78-407a-b434-12b53a0c93bc.md) · *ft*
+- [How far will the rehabilitation of Assad go?](be0d487a-63ec-427f-8aa4-526eb99f5ebc.md) · *ft*
+- [How far will the rehabilitation of Assad go?](6cac1697-1679-40df-b400-86f39539d939.md) · *ft*
 - [Chinese tourist spending rebounds to pre-pandemic levels in boost to economy](70c6fcf5-a433-4e16-a52a-96f4e27fdbaa.md) · *ft*
 - [Win’s world](ed2897b5-a925-4274-a19b-98e7bc6afec1.md) · *alphaville*
+- [Why the EU’s latest defence idea will bend its own rules](c98bece8-35f8-4a1c-8dc6-3519446b759f.md) · *technology*
+- [The Fed: no secrets, no promises](8b64f194-479e-4a56-96f9-572e3f9eb0d6.md) · *unhedged*
+- [FTAV’s further reading](a0f1ae79-6d82-49f1-bffc-1f8548be5d36.md) · *alphaville*
 - [Feel the farce with your very own R-Star Wars memorabilia](4fddeca8-6744-4f13-940a-3133423f4a56.md) · *alphaville*
+- [FirstFT quiz: the week in news](890629f3-6180-4531-a2a5-d670207ca87f.md) · *ft*
 - [Maersk warns of ‘radically changed’ world as profits tumble](c9808a10-a9d9-45ee-ac80-3da93172f290.md) · *ft*
 - [ChatGPT ‘portfolio’ outperforms leading UK funds](c8de53ac-6978-4b88-b7ed-7cdbcbfebbbf.md) · *markets* (technology)
+- [Pinduoduo owner moves headquarters to Ireland amid US-China tensions](801ac5c4-9863-444e-986a-1e40280ea07f.md) · *technology*
 - [How ‘local’ are the local elections?](1cf1b54c-8e58-41b8-a0c0-f95fe8600b93.md) · *ft*
+- [GAM board recommends £96mn takeover offer from Liontrust](86cc76c4-94a6-435a-813b-cc550204c64e.md) · *markets*
+- [Tech executives meet senior US officials for ‘frank discussion’ of AI risks](d6dc488c-a01c-4115-91cb-479e4b4c7932.md) · *technology*
 - [US rejects Kremlin claims it was behind drone attack](34fe3efd-9951-48c2-8051-e4af7705c1c2.md) · *technology*
 - [We have gone back to bailing out the banks](65d1576b-5931-4a79-958f-1fffc1156b66.md) · *ft*
 - [Cities are back. Here’s how to make them work better](940244d7-a45a-4a02-8075-fd6c6536d83f.md) · *ft*
 - [The Guest — a transgressive woman in a transactional relationship](3c348119-0802-4426-8a87-9d647b596225.md) · *ft*
 - [Nessa, London: ‘It feels a bit like the future’ — restaurant review](71ce69d7-69ec-4e04-827f-a3a5ddadaa0b.md) · *ft*
+- [The crowning of King Charles: a new start for the British monarchy?](0b4f111e-d79a-408d-a48a-21395d2680ad.md) · *ft*
+- [Carlyle’s new boss attracted to role because of valuation gap with rivals](a9ed9f67-c21d-4cf5-8825-a9e8b9bf6f82.md) · *markets*
 - [Can we reclaim stamp duty on our new home?](2fe27d2a-d8c4-4ebe-a540-d60e799b96b0.md) · *ft*
+- [Icahn/Hindenburg: gadfly gets a taste of his own medicine](d69dc286-b3e5-448e-964a-e7aaea26c81c.md) · *lex*
+- [FT business books: what to read this month](5625272a-5097-497b-a961-924c3e44f612.md) · *technology*
 - [Oliver Stone’s plan to revive nuclear power](222cf0e2-2a43-4181-adcd-656c2398d605.md) · *ft*
 - [Canada’s TD Bank calls time on acquisition of US lender First Horizon](2b133412-3f62-4220-9b47-a369d8c859b8.md) · *ft*
 - [How technology reinvented chess as a global social network](5758fb6f-65c9-4423-b969-7ea2a207081b.md) · *technology*
@@ -34,35 +60,47 @@
 - [ECB raises rates as Christine Lagarde warns of ‘more ground to cover’](bd3c28cc-3407-45a9-9c72-9c89c9aa9740.md) · *ft*
 - [The House of Doors — adultery and intrigue in 1920s colonial Malaya](a225e9b6-f324-44b1-bf27-f547b7c33ebc.md) · *ft*
 - [PDD: Chinese ecommerce group seeks shelter in Ireland](7a330fd4-f989-447b-9743-ed6a232467be.md) · *lex*
+- [Nelson Peltz calls for new deposit insurance scheme after bank failures](14e29166-f18e-45cb-b395-e67fc12170dc.md) · *ft*
+- [Mercedes-Benz puts forward China pragmatist to chair supervisory board](020f4cb1-d70a-478a-b362-7a9e5f93243e.md) · *ft*
 - [Adani Group exits Myanmar with sale of port business](9e62df75-4b01-43f7-8001-cda6c2875ff0.md) · *ft*
 - [Bank of England looks to cut City wrongdoing penalties to incentivise co-operation](e73543fe-4766-41a0-863a-718006ec523e.md) · *markets*
 - [For Hongkongers in Britain, democracy is something to be worked at](4094e566-9c54-42ef-95ac-068e2f625985.md) · *ft*
 - [US authorities probe Goldman Sachs’ role in SVB collapse](4b4eb2ae-6858-4ea9-9151-b68d336b72e0.md) · *markets*
 - [UN experts condemn ‘imminent’ execution of Saudi protesters](0d393a6c-8227-45b8-b193-b14ac6a79c9c.md) · *ft*
 - [Russell Maliphant embraces abstract expressionism in Vortex at Sadler’s Wells](9a846081-8c5c-47a2-9f14-ddd3ef42aa5c.md) · *ft*
+- [UK financial regulator to overhaul whistleblowing policies](e8f5e203-aa7b-4a27-b987-2d2f37249e38.md) · *markets*
 - [Western Alliance shares recover after it denies report of potential sale](bf2bd5af-1e55-4be3-b29d-f5cae9533b29.md) · *ft*
 - [Chinese companies told to step up data checks on auditors](01463f53-73ce-4fbd-bc90-a439ddae638e.md) · *markets* (technology)
 - [UK mortgage approvals beat forecasts to hit five-month high](c5e2fbdb-50f5-4ba7-a978-b9fa2cef85fe.md) · *ft*
 - [Former German chancellor Gerhard Schröder has no right to Bundestag office, says court](4dd957dc-a91b-4a93-bc03-c0225408b250.md) · *ft*
 - [Britain needs more than a streamlined coronation](c23bb75f-1f9b-4c3f-a8a4-5ceb5a670067.md) · *ft*
+- [Hot property: five homes for sale in Lake Como](0e74ad56-2b43-4a1c-a741-2403f9a09e93.md) · *ft*
 - [Tatjana von Stein’s theatre of interiors](1c8b0040-efde-44d6-9177-98324fd0d391.md) · *ft*
+- [Harka film review — story of poverty and desperation from Tunisia](71abadfd-1b5b-4792-8e2e-85bae021f6a5.md) · *ft*
 - [UK and EU finding more and more areas of mutual interest](1d99aa38-30da-4c1c-b3ab-284b95367ce8.md) · *ft*
 - [Guardians of the Galaxy Vol 3 film review — Marvel’s space misfits misfire](2f8e6cdf-854e-4d5c-8698-bdfac35443f6.md) · *ft*
 - [Pamfir film review — Ukrainian drama portrays a pre-invasion tinderbox](7c1ea2d5-4c42-4e32-b3b5-3a32057a0bef.md) · *ft*
+- [How a rescue turned to regret in Bed Bath & Beyond’s bankruptcy](187ceeda-9a60-4160-82a2-2329b204fecf.md) · *ft*
 - [Virgin Money: conservative loan provisioning highlights risks](c6d445e5-de22-47af-92fa-04f5b0c86f5c.md) · *lex*
+- [Judge investigating Lebanon’s central bank chief is ousted from office](281825db-e048-4c42-84c1-a4b5d18e1ff5.md) · *ft*
 - [What could usefully happen in the UK’s ‘big tent’ conversation on pay](f9cd01bd-89d1-4d54-9e73-cb575d22b5b0.md) · *markets*
 - [The rate raising cycle is moving into its final stages](e1577b0f-6d91-49bb-8aaf-3df375703c25.md) · *ft-view*
+- [Kenvue IPO: corporate carve-outs provide rare payday for bankers](dc7a66c1-0739-4258-97b5-598d992f7f1f.md) · *markets* (lex)
 - [Banking crisis/private equity: bargain prices create huge opportunities](615701db-3d05-4b26-aad9-f03c7bf99430.md) · *markets* (lex)
 - [UK plans to widen list of valid voter photo ID amid concerns over turnout](b997b945-dd23-4e83-9ac5-e599c1850ffe.md) · *ft*
 - [RMT votes to extend strike action in dispute with UK train operators](0562a312-5cc7-4603-a4f4-26099d4d6aa3.md) · *ft*
+- [Ed Sheeran wins ‘Let’s Get It On’ copyright infringement trial](02cb9be3-3335-4cad-841a-de89b9fe9cbb.md) · *ft*
 - [Gove to speed up housing reforms to help tenants and leaseholders](e70070fd-f6bb-4739-b6c7-f429899f4fec.md) · *ft*
 - [Oaktree Capital’s Howard Marks to undergo cancer treatment](6891fe1e-3feb-40f3-ba45-6f83326b5864.md) · *ft*
+- [What’s changed for regional banks this week?](8ec4ec6a-228f-4a54-91a3-c14920358c8d.md) · *alphaville*
+- [Capita warns some pensions data ‘likely’ to have been taken in cyber attack](baa794ff-90dc-4d6c-a930-64dae7391940.md) · *technology*
 - [FirstFT: All eyes on US jobs data](b0e90687-4e43-46cd-a871-4d0d5c601bc2.md) · *gillian-tett*
 - [Correction: Randy Fine](fc7a63cd-5699-4b86-86fd-c5b45bfadedf.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](030fd015-4cc9-4267-83a3-8d969a8ddf7c.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](066d37c4-26b2-4fbd-9d9e-06cf2bee9af2.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](1a13c65c-8bd7-4592-a34e-cb6b9ff9e356.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](1bd11649-c21f-4b6e-8355-33c670908615.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](1ff45039-9095-4ab5-9792-33166134f1e5.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](2212a14c-ef73-4756-b910-e3cf0ea39b03.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](311f9334-cd20-48fe-b499-9a60049c1137.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](3ad6bf3f-a114-479c-bd5c-47bfb2b541a3.md) · *ft*
@@ -75,13 +113,22 @@
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](a0fb6a57-f258-4430-b418-9e77d4d64039.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](af7a786b-94d5-471a-ba3a-9949b70024d8.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](afd9bb8c-e04f-4ea2-8738-9dcf3cb1e3d9.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](b2ac26ba-7ba9-429f-bf54-e143f18997bb.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](c2a7492f-f6a9-48dc-bf0d-0ce57acce2ff.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](c4993503-61a9-4df4-99b2-98b529fbde31.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](c5cc396a-9f0a-487d-b016-6a953216f607.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](c905c94b-4953-431b-9a84-e3658c454ff7.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](d06f3650-43ce-4e56-b303-e606920b281e.md) · *ft*
 - [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](e1709f50-38e4-472b-9be8-583b5d4f3031.md) · *ft*
+- [Live news updates from May 5: US adds 253,000 jobs, WHO says Covid-19 emergency is over](f6dc85d1-f359-4ed6-8ca6-3a57906a0d08.md) · *ft*
 - [FT Crossword: Number 17,406](1b5abbff-4e10-4ad4-9e49-0d7920347fc3.md) · *ft*
+- [Letter: Billions become trillions](9767f382-1f92-4374-b266-846403628ddd.md) · *ft*
 - [Letter: Churchill’s weighing scales are not the best analogy](f14458dc-0ef2-4232-80a3-c6d9f9a7255e.md) · *ft*
 - [Letter: Home is where Britons should learn arithmetic](e10dba4c-a5a8-42e2-930b-f95d6bad8997.md) · *ft*
+- [Letter: Creative sector moves to put its house in order](f96ab952-b216-451b-abad-103f741fb3ec.md) · *ft*
+- [Letter: Here’s one way Labour can renationalise water](9d353979-5fab-43d9-bb1c-ea4730cad07e.md) · *ft*
+- [Ed Sheeran puts his vulnerability centre stage in Subtract — album review](d4026e8f-c313-48a0-bd53-f220638e8d86.md) · *ft*
+- [TSB hits out as social media fraud redress plan is dropped](9d2a8be3-498e-4a5a-b229-b502713c9f90.md) · *technology*
+- [UK telecoms groups accused of overcharging ‘bundle’ customers](4f36944d-8420-4248-992f-4b87a5809d7b.md) · *ft*
 - [Charles Windsor to finally get his crown](5101aeba-2f17-4400-8329-73f06e5675e2.md) · *ft*
 - [Apple: ‘hey Siri, can you raise the dividend?’](9bae7830-ef26-4eee-9e51-43a74a4558d1.md) · *lex* (technology)

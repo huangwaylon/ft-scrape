@@ -1,21 +1,46 @@
 # 2023-05-07
 
-17 articles · [May 2023](../README.md)
+42 articles · [May 2023](../README.md)
 
 - [Only connect: hybrid work fuels demand for female networks](9b239dfb-78c7-49f9-9498-6048b0117de9.md) · *ft*
 - [Investors warn Turkish economy in for ‘tough period’ regardless of who wins election](2efd84e6-ddf9-455f-8941-eccf80814eed.md) · *markets*
 - [Push-buttons are coming back, hurrah!](0fa5b3e9-c023-45d2-bbd4-7bbb258d99ba.md) · *technology*
+- [Saudi Arabia’s journey from troublemaker to diplomat](a619d07c-70e3-453c-83b3-3ce2ff903a78.md) · *ft*
+- [Will a price war accelerate the switch to electric cars?](4e26665e-477e-4699-8c7c-7a6aac1e5fb7.md) · *ft*
 - [Five garden gadgets that really cut it](ea883f5a-f816-48b4-a3de-c40836ad2368.md) · *technology*
+- [Incomes stagnate for all but the richest in the UK](0c9fa30c-3c09-4c38-b182-0068bc63a6a1.md) · *ft*
 - [Will anything revive UK productivity?](0bad26d0-92a3-4f70-8ae3-9dff6c77d8f1.md) · *ft*
+- [City grandees call for higher pay to lure and retain executives](b7d1731e-3444-4a17-b326-5e13faa59e69.md) · *ft*
 - [Barrick Gold boss hunts for takeover targets](db1911e9-ac77-4176-8afc-3c6e266ef027.md) · *markets*
+- [Air fares soar above inflation as carriers cash in on travel demand](223e693b-caa6-48e5-8dd4-44302d068f96.md) · *ft*
 - [A cryptic tour around the globe with the new FT World Puzzle](a3c10170-5fba-4bee-b34f-a837c2e1f084.md) · *ft*
+- [Deals between European private equity firms halve year-on-year as rising rates hit](fc193548-9f16-4e2c-9845-69beac2b2c69.md) · *markets*
 - [UK equities: changing of the guard as new king takes over](0eb69eb5-69dd-4df0-ae73-d58833667f38.md) · *markets* (equities, lex)
+- [Revolut boss blames UK licence delays on banking crisis](7964b4b4-6020-4faa-a282-b90ca1dafaff.md) · *markets*
+- [Zimbabwe to launch gold-backed digital token as currency concerns mount](64eb2348-23a1-4786-acd8-42bfa8c1fb05.md) · *markets*
 - [Four grand hotels that have had a glow up](036c1746-7b32-4e94-97a8-f60725bf7291.md) · *ft*
+- [PwC launches review over Australian tax law leaks](5bad0225-44b8-44ec-91f3-db786431708f.md) · *ft*
+- [Will US inflation continue to fall?](80bda675-6564-4690-bc08-db16c16faf6d.md) · *ft*
+- [Lula’s move to scrap spending cap sparks fears of debt build-up](fbc54cc6-42d6-4910-80b8-a38793f5e7e8.md) · *markets*
+- [Ukraine’s friends should wake up to its progress in fighting corruption](7dc2aa71-37d9-4f0e-a8ea-db71e4b6e9de.md) · *ft*
+- [Biden subsidies stoke arms race among states to woo projects](61431f7d-06c5-439d-81d8-662419dc4cb4.md) · *technology*
+- [At the coronation, even the royals opt for a bit of ‘stealth wealth’](9d698209-6f25-4309-b5bc-8dc02f3f2621.md) · *ft*
+- [US debt ceiling debacle adds to economists’ fears of turmoil](7b523066-9b1a-4a91-8912-48983557eaf2.md) · *markets*
+- [Lib Dem leader leaves door open to coalition with Labour](34d555d6-7d0e-4cb0-ba29-1a171089aba8.md) · *ft*
+- [Russia starts partial evacuation from southern Ukraine](dc00410a-afcf-4f93-b930-525a08a3e8ba.md) · *ft*
 - [Coronation day arrests prompt fears for UK civil liberties](2f6e2681-2325-48ff-8d4d-b991c8110d97.md) · *ft*
 - [Arab League to readmit Syria after decade-long hiatus](5f2bdc35-f3b6-41d8-8ca2-de6f7f5aad53.md) · *ft*
+- [It is time Ofgem rose to the challenge of upholding net zero](304a309c-c7a5-42c1-aa62-08afe2fd7ccd.md) · *ft*
 - [Post Office boss repays part of bonus relating to IT scandal](1e0c5a9e-6ef6-42eb-8357-f49c27e16e74.md) · *ft*
+- [An economic miracle in India](07a246d3-db87-4803-b900-f891c49686ad.md) · *ft*
+- [Coronation ceremonial gives way to communal celebration](eaa8c695-8b03-409a-af51-e267008e5b46.md) · *ft*
+- [AI needs superintelligent regulation](7ba3e97b-d930-4f96-8365-f840eaabf523.md) · *ft-view* (technology)
+- [Janet Yellen warns of ‘constitutional crisis’ over US debt ceiling impasse](381421bf-0795-4adf-8aef-c8541bd93385.md) · *markets*
+- [Central banker to head Slovakia’s caretaker government in political crisis](e5552d5f-cc37-475e-a0e7-636958dedd50.md) · *ft*
 - [Labour to clamp down on foreign buyers of UK properties](00cb1654-4681-437d-96c9-4ddd7466cddd.md) · *ft*
+- [Brussels plans sanctions on Chinese companies aiding Russia’s war machine](dc757bea-d7eb-487b-b5d1-1d4360cfb9d5.md) · *ft*
 - [Politics class: How education became the new faultline in British politics](72cad31c-8429-4794-b01d-385f46332247.md) · *ft*
 - [Economics class: Fish exports are a drop in the ocean next to overseas student fees](572b2bd7-ecbb-4fa9-943c-a72eb547f64e.md) · *ft*
 - [FirstFT: US faces ‘constitutional crisis’ over debt limit impasse, Yellen warns](7198a698-3040-46b0-a653-ec6ea074f7ce.md) · *ft*
+- [Tech groups call for changes to EU data-sharing proposals](8ce1f3a9-1859-499f-972e-d4801b9d44d1.md) · *technology*
 - [FT Crossword: Number 17,409](54cbef7c-2f5c-452b-9c5c-eb0026cdd2e1.md) · *ft*

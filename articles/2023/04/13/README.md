@@ -1,9 +1,12 @@
 # 2023-04-13
 
-125 articles · [April 2023](../README.md)
+137 articles · [April 2023](../README.md)
 
+- [China’s war games in Taiwan hone military strengths but reveal restraint](c3f4a4dd-7df3-4299-a5f4-d875b69eb574.md) · *ft*
 - [Hydrogen and heat pump info wars risk reinforcing status quo](b9706a0c-46cb-41b0-8b6b-cb4361b74a9d.md) · *markets*
+- [UK’s goods exports lowest in G7 following Brexit, study finds](fd35fe46-7438-400f-b792-8d33226dca0d.md) · *ft*
 - [St James’s Place poaches LGIM fund head as chief investment officer](f098c212-cc1c-4636-bcf7-6f564457ad98.md) · *markets*
+- [Macron’s flawed diplomacy in China](f9618fb8-95d9-4c75-93a9-9cca8f8759d0.md) · *ft*
 - [From cycle-powered lights to recycled sets: how theatre is going green](092d930e-2fd3-4041-984a-f103c78902e3.md) · *ft*
 - [How antitrust fears clouded the largest buyout of 2023](812ff3fe-2410-41f9-a434-686bd13c4289.md) · *ft*
 - [Germany torn over energy policy as nuclear plants shut down](24247417-2a69-47ab-bab3-b81befad8335.md) · *ft*
@@ -30,18 +33,23 @@
 - [The rent is still too damn high . . .](d9625c18-c1a3-4bd0-ae38-696dd903ef2c.md) · *unhedged* (markets, gillian-tett)
 - [Chinese exports roar back to life in sign of economic recovery](0a8cd93b-473c-42f5-af36-c5379d2f1231.md) · *ft*
 - [Imran Khan says Pakistan’s economic crisis requires ‘surgery’](481b1d9c-dd54-4748-8d3d-ecb2addbf081.md) · *ft*
+- [UK economy rises above pre-Covid levels despite failing to grow in February](af5820bf-0af6-4228-8223-4cb79cc5a6d6.md) · *ft*
 - [Tesco forecasts flat profits after inflation hits supply chain](97aea230-b976-4743-9e1b-85c205fb1372.md) · *ft*
 - [FTAV’s further reading](4758e00e-0138-42d9-8122-66a25262de67.md) · *alphaville*
 - [FirstFT quiz: the week in news](36a9df90-4b1a-43ab-b90e-9d0c92405fc7.md) · *ft*
 - [SoftBank unit’s sale to founder’s brother raises governance concerns](5835a757-c46a-4449-8dcf-df0274381aba.md) · *technology*
+- [US stocks jump as investors bet on slowing interest rates](bb1cc088-bcc0-41d9-b713-424c2015a387.md) · *markets* (equities)
 - [Truss blames ‘woke culture’ for failings. Is anyone listening?](c1c0a3c8-f811-4ad9-bce1-97f422436a1a.md) · *ft*
+- [Russia’s chip deals and Alibaba’s new era](a44121de-11f3-41ec-bf58-1e5a3fc5d06c.md) · *technology*
 - [Russia ordered by court to pay Ukraine $5bn for Crimea energy assets](0d6e414e-470d-4ee3-ba2c-c409ffa5ea09.md) · *markets*
 - [The EU must be more ambitious in its response to climate change](59389c67-23ba-4083-85a3-696a1b5731f3.md) · *gillian-tett*
 - [Avant-garde style – that’s unnervingly seductive](c47216f7-990c-4947-8a87-608cf33df502.md) · *ft*
 - [What the mainstream media gets right](74d5682a-5203-48df-8535-880d27bf7284.md) · *ft*
 - [Zapote, London: a modern Mexican muddle — restaurant review](0f64fa4b-e587-4633-b3c4-5579e3d4aef0.md) · *ft*
+- [The perils of Emmanuel Macron’s strategic assertiveness](b57c5aee-4038-4edf-90af-dd4d34e16c6d.md) · *ft*
 - [North Korean missile launch triggers evacuation alarm in Japan](84b2d937-0216-4d7f-909c-a20b39d9437b.md) · *ft*
 - [WisdomTree faces revolt by largest shareholder](21f80b52-64f9-4238-b7e3-16d324cb6fe6.md) · *markets*
+- [Japan should learn to love Warren Buffett](faec8ba8-2b3e-4c01-832f-e714fd770eb0.md) · *ft*
 - [Germany pushes Intel to spend more on €17bn chip plant](ba5aa0c8-76a3-4241-88cc-b88b1d8dc0de.md) · *technology*
 - [Herzog & De Meuron’s M+ museum offers a new take on Asian art](8921f853-c5b9-436b-b6d0-c1bc8e5d7f85.md) · *ft*
 - [Hamnet, Swan Theatre review — tender take on Maggie O’Farrell’s novel](2fe8e74d-eb0f-47f8-a1c3-03445076fca3.md) · *ft*
@@ -58,6 +66,7 @@
 - [Wirecard boss threatened ‘legal steps’ against KPMG over special audit](8cc465f1-87e8-4e3a-a857-b04173bdce21.md) · *ft*
 - [Ferrovial shareholders back plan to move to the Netherlands](ccbda0c4-7dd2-4885-8733-525045005dca.md) · *markets*
 - [BP commits to Gulf of Mexico as $9bn platform comes online](1f785360-d5a4-41c6-87a0-78fb3fdb7c1a.md) · *markets*
+- [Tech Tonic Season 6: The Quantum Revolution](f561efde-66ca-40d1-bd9e-79a72af8ccf5.md) · *technology*
 - [One in 10 patients wait for more than 12 hours in A&E across England](11cc8852-5586-42bf-b8ab-3e7caea16ad7.md) · *ft*
 - [Tesco: operations resilient amid battle of many fronts](5133595d-7d24-432d-81e5-bd2ffff85f7d.md) · *lex*
 - [Premier League to phase out shirt-front gambling sponsorships](a49515f4-d60a-45b5-8990-3f92cf4885c9.md) · *ft*
@@ -92,7 +101,10 @@
 - [Indonesia’s GoTo far from profitability one year after listing](98315d97-7981-4d99-aba7-bf758db0b470.md) · *ft*
 - [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](023c62a9-e7fa-423c-b3c5-b1c405d805cb.md) · *ft*
 - [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](1801a1cb-1705-400d-b400-21b5cd73eb5a.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](1949b282-e87a-4fc7-a32f-9ce1df45bd5e.md) · *ft*
 - [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](27c52b35-8b8a-480c-827e-b4058d1fdee5.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](29411f45-1aa8-4d66-ae16-ceab18ff5570.md) · *ft*
+- [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](2a9b1d1d-2f4d-45f8-b51d-604b16703b50.md) · *ft*
 - [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](2c07ad3d-486c-422a-8b4a-637550c49a00.md) · *ft*
 - [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](2d307bfb-2b74-467b-aff9-4d5c08b4c289.md) · *ft*
 - [Live news updates from April 15: US banks report strong profits, Macron’s retirement plan cleared](5546bba2-9d3c-4227-8cc1-7d45ab25c114.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-05-01
 
-107 articles · [May 2023](../README.md)
+138 articles · [May 2023](../README.md)
 
 - [Letter: Has Yellen inadvertently encouraged Beijing hawks?](dd66a99a-e9d9-443d-bd61-22c5c5d210bf.md) · *ft*
 - [Letter: It’s time we spoke about those NHS staff pensions](cc596893-852f-47fc-a37d-98545fb45567.md) · *ft*
@@ -10,15 +10,21 @@
 - [Economics class: Pret A Manger to increase cost of its coffee subscription by 20%](1f87080e-6ade-4a3a-86ee-4614a3c9f481.md) · *ft*
 - [Politics class: Joe Biden’s high-stakes election gamble](31bce1a9-a04a-454e-aecf-f980ab1e9ffa.md) · *ft*
 - [Letter: Pharaohs to Freud — what Keynes said about gold](3a8b4d20-9b5e-4d35-94bd-9affd6e46e66.md) · *ft*
+- [Letter: Kings don’t take kindly to coinage-clipping bankers](410bb0bc-aa58-42a1-a2dd-737ce5da3120.md) · *gillian-tett*
 - [Letter: Governance of deep-sea mining must avoid conflicts of interest](b5a46b3c-58b3-4b1d-a683-007b9b2fe5dc.md) · *ft*
+- [Deutsche Bank plans to beef up investment bank advisory team](289e570d-5d84-49d5-934f-9ed6b7075fc8.md) · *ft*
 - [We’ve got 24 hours to save the CBI](437dbeaa-d1cf-4a97-8f42-e49f5db47e40.md) · *ft*
 - [UK partnerships with life sciences groups threatened by NHS pressures](b2cf3d20-c708-45da-bc10-a2aa0a86fef3.md) · *ft*
 - [UK government to water down fraud proposals for tech groups](6da65e87-e7ab-483c-ac10-5afe8b16340e.md) · *markets* (technology)
+- [UK employers push to cut pension scheme payments after rates windfall](dca602c5-b447-4087-a524-59dcc0797c09.md) · *ft*
 - [First Republic in limbo](ac3776cd-7bbc-4c42-a168-eac03445d93f.md) · *ft*
 - [A horticulturist’s green-fingered guide to New York](a17d6c08-6b2f-40eb-8e88-45840b9b7fc2.md) · *ft*
+- [The best new sci-fi: action-packed plots and pure ‘nerdstalgia’](0ca60cb5-3de3-4382-941f-1c05312b4356.md) · *ft*
+- [‘Sport can unite us’: Northern Irish stadium looks to Euro 2028](2c21a4e5-603b-4a06-b663-d18aa39f8974.md) · *ft*
 - [Iran keeps inflation data under wraps as economic crisis deepens](c86fccb4-f56e-43b7-a596-29c036cb4ec1.md) · *ft*
 - [China, America and why not all growth is equal](7276f9d6-1fc3-4623-a5cb-4fc0c43a9d40.md) · *ft*
 - [Role of lawyers in misuse of NDAs to be examined by UK regulator](52a37e1a-cb1f-4f31-8e99-d70a798386b8.md) · *ft*
+- [Total’s chief tells investors European listing to blame for oil group’s trading discount](5de5be09-347e-4624-be4b-efe9a951b8b9.md) · *markets* (equities)
 - [Labour has leverage to carry out private equity tax reform](65a72a73-cba8-420b-9401-12aa1265e626.md) · *markets*
 - [Getir in talks to take over German grocery app rival Flink](23858b1a-b105-416d-859b-be3f95cd4290.md) · *technology*
 - [Brazilian rapper Emicida brings his laidback songs to London’s Barbican](90cf310c-dab5-41bf-9d03-cf77238709e0.md) · *ft*
@@ -27,8 +33,12 @@
 - [FTAV’s further reading](4ffc6b33-00bf-43dd-a9d7-302d2c6bb171.md) · *alphaville*
 - [Think Twice — a Michael Jackson podcast that doesn’t rush to judgment](35f3155e-9ea4-4f9c-ad00-a7956d33f689.md) · *ft*
 - [First Republic in limbo](93c105fd-dd63-463c-bf00-91ecaad56f7b.md) · *ft*
+- [Japan’s Astellas to buy US biotech group Iveric Bio for $5.9bn](fa8b17e0-ea52-4450-8218-d721f76c6d9e.md) · *ft*
 - [Meeting Charlie Munger](c559a871-ac52-47a5-856b-ebc58ceacf9d.md) · *markets*
 - [Alibaba founder Jack Ma takes up teaching post in Tokyo](e4fe6a56-2c1f-4a44-8e05-4af512253756.md) · *technology*
+- [JPMorgan to acquire First Republic’s deposits as US regulators step in](0c61a540-e6be-4bca-8054-841d9983756b.md) · *ft*
+- [De-dollarisation: oil market is a slippery slope for anti-dollar crowd to climb](4dc7ced2-975d-4863-89af-2e7dc6844721.md) · *markets* (lex)
+- [Chess: Ding Liren captures world crown after dramatic tie-break](d0583a5a-b8f6-4055-aee2-3c3f96148048.md) · *ft*
 - [US approach to financial regulation is set up to fail](837502bd-ab33-4b7b-93c0-412bd235cbbd.md) · *markets*
 - [Defence spending: global arms race has overlooked Asian sector](58d1f9ae-0afa-46ce-b65f-fa4d1afa1e39.md) · *lex* (technology)
 - [China could play a crucial role in ending the war in Ukraine](5c9b6e15-afce-4747-8ad1-ff9aa24b6dc3.md) · *ft*
@@ -36,12 +46,17 @@
 - [Ghana’s government to stop borrowing from central bank](3555f490-a1a1-4d5f-ba14-30724d7d0b0a.md) · *ft*
 - [Disney uses Ron DeSantis’s own words against him in free speech lawsuit](e2ac9142-107e-4d45-8fd9-cf5f274cab8c.md) · *ft*
 - [S&P criticised by pension funds over dual-class shares decision](0a09f926-86a2-4f6d-9b37-86ed98cc8a7a.md) · *markets* (equities)
+- [Paraguay’s ruling party wins convincing election victory](01b74cfa-c66d-4b29-b8ad-4fd34994a488.md) · *ft*
 - [America needs a new strategy to court the global south](38a96f3b-6043-43f0-899b-ef9c50f97bec.md) · *ft*
 - [Sanofi/Provention: innovative diabetes drug is a good fit](7b7ae52e-b365-43dc-ba9a-a5cc11e70cc3.md) · *lex*
 - [US regional bank shares drop after First Republic failure](fce2e2a0-2b07-481b-afa1-5e0c4209ca81.md) · *markets* (equities)
 - [US live news updates from May 1: JPMorgan to acquire First Republic’s deposits, Morgan Stanley to cut 3,000 jobs](24644cde-44ce-48d9-a4af-2618445bdbf5.md) · *ft*
+- [US live news updates from May 1: JPMorgan to acquire First Republic’s deposits, Morgan Stanley to cut 3,000 jobs](2a8075c4-7441-4464-b164-68fe08709908.md) · *ft*
+- [US live news updates from May 1: JPMorgan to acquire First Republic’s deposits, Morgan Stanley to cut 3,000 jobs](352e82b0-f6bc-4900-8096-77db29d94e53.md) · *ft*
 - [US live news updates from May 1: JPMorgan to acquire First Republic’s deposits, Morgan Stanley to cut 3,000 jobs](3b289fa7-a6cb-4f00-adfd-7ff915922b20.md) · *ft*
 - [US live news updates from May 1: JPMorgan to acquire First Republic’s deposits, Morgan Stanley to cut 3,000 jobs](3f4ab42c-67c0-4451-8041-b4a5eae712f9.md) · *ft*
+- [US live news updates from May 1: JPMorgan to acquire First Republic’s deposits, Morgan Stanley to cut 3,000 jobs](49d28d70-08b6-4993-8903-0552d0302483.md) · *ft*
+- [US live news updates from May 1: JPMorgan to acquire First Republic’s deposits, Morgan Stanley to cut 3,000 jobs](4d617f80-8091-4521-ad28-9c1eeede2283.md) · *ft*
 - [US live news updates from May 1: JPMorgan to acquire First Republic’s deposits, Morgan Stanley to cut 3,000 jobs](4ef47094-3db5-48a1-a3ac-ad2f1c2afc04.md) · *ft*
 - [US live news updates from May 1: JPMorgan to acquire First Republic’s deposits, Morgan Stanley to cut 3,000 jobs](840a834d-58d4-4c82-807d-41c3f6cc028b.md) · *ft*
 - [US live news updates from May 1: JPMorgan to acquire First Republic’s deposits, Morgan Stanley to cut 3,000 jobs](96d7f9bc-7b10-4e51-826b-14255f1f946b.md) · *ft*
@@ -54,11 +69,16 @@
 - [US live news updates from May 1: JPMorgan to acquire First Republic’s deposits, Morgan Stanley to cut 3,000 jobs](f8933170-be5c-45c4-abee-14876c63f3c2.md) · *ft*
 - [In the US, reports of religion’s death may be overstated](6a32c600-7b95-4014-90ea-ac9e578ccb98.md) · *ft*
 - [Vodafone: new boss must right-size unwieldy telecoms group](031c1d97-8aa3-4347-ac70-29f64b354940.md) · *lex*
+- [EU countries must work towards greater self-reliance](bbad3b52-5665-4937-acdf-c9b53cde699e.md) · *ft*
 - [How Jamie Dimon swooped on the remains of First Republic](5fbdf550-a8d9-455c-b62b-ff542b1c18bd.md) · *ft*
+- [No ‘winner’s curse’ in the First Republic auction](d820bb69-c01e-49a4-967f-259049c879dc.md) · *alphaville*
 - [Health unions poised to vote on government pay offer](5c68d33c-c261-4e4d-95b2-2a854993810e.md) · *ft*
+- [What the protracted game of chicken over First Republic tells us](f00f0b92-894e-4d9a-92ae-aa18225916b3.md) · *ft*
 - [Erdoğan says Isis leader killed in operation by Turkish forces](dca7f466-734a-4ae7-87a7-12f8f8057937.md) · *ft*
+- [Veuve Clicquot pops a cork for the new King](a815aaad-e3c7-42f6-bf80-d782c555c35e.md) · *ft*
 - [The risk of an urban doom loop for America’s old-line cities](c3d8f0a8-848b-4aa5-b708-f6c525f73ee0.md) · *ft-view*
 - [Why Arsenal’s struggles show you shouldn’t count out Donald Trump](856a8c20-60d2-41a4-8506-002228d15768.md) · *ft*
+- [Italy unveils measures to boost flexibility in labour market](265839f6-7df0-4c09-8438-c67eff55feb6.md) · *ft*
 - [JPMorgan/First Republic Bank: shareholder losses dwarf saviour’s gains](df91ab77-5ddd-4c64-b25b-da95cd12f1f7.md) · *lex*
 - [Arab world weighs price for Assad’s rehabilitation](44543724-9576-4a6d-adcf-618a6f33736e.md) · *ft*
 - [Bank regulation in spotlight after JPMorgan buys First Republic](21fd72ef-bb0f-4af1-8a7f-f66f14cb6e59.md) · *markets* (martin-wolf)
@@ -66,6 +86,7 @@
 - [The difference between First Republic and other recent bank failures](3044e4c8-d26a-4f75-b33f-376b9865aa22.md) · *markets*
 - [US bank agency recommends higher deposit insurance for business accounts](e9307ea5-57cf-4c73-99bb-d381d2c14d74.md) · *markets*
 - [US says more than 20,000 Russian forces killed in Ukraine since December](906514d4-8176-47bd-b029-1ce877214412.md) · *ft*
+- [Pandemic-era graduates struggle with teamwork, say Deloitte and PwC](a8b20502-8238-4655-ba82-30d6243332d9.md) · *ft*
 - [Night School, Class 3: Big Tech vs the insurgents](f4fc7644-cec1-4674-ab79-7f5d8ccb4cee.md) · *ft*
 - [US government risks running out of cash as soon as June 1, Janet Yellen warns](4b8fab03-0ee6-4bb9-bb79-f0b4a657bc5d.md) · *ft*
 - [Investors warn of First Republic aftershocks at gloomy Milken gathering](08907106-b792-4b94-b14e-f2d38c72bc48.md) · *ft*
@@ -73,9 +94,14 @@
 - [FirstFT: First Republic aftershocks](d17bad28-1bfa-4c74-8411-afc18ee1482f.md) · *ft*
 - [Joe Biden says US commitment to defending Philippines is ‘iron clad’](61e8ddcf-a5b8-4bbf-9090-d068b218512b.md) · *ft*
 - [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](060c2826-581d-400a-8158-9b4036e58fd4.md) · *ft*
+- [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](0ad98e6f-fb10-47aa-b120-eaf18ac7eeaa.md) · *ft*
+- [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](0cef14a7-422e-46ce-9723-18cdc5c6f03a.md) · *ft*
+- [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](0f1845ac-8d6b-49ce-b91c-1d042d5ea840.md) · *ft*
 - [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](16c9c9d0-7949-4d86-9fe8-088f01ec1f73.md) · *ft*
 - [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](1f20c363-7a28-4ae1-8144-af2874cef85c.md) · *ft*
+- [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](21665d31-1c2f-4be8-8cc7-658639a5630e.md) · *ft*
 - [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](272761ae-4197-47cb-ab00-468c957b1e2f.md) · *ft*
+- [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](2985c1b1-7f05-429f-b9de-1ac37fbfc7a8.md) · *ft*
 - [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](29fd2414-8066-466c-9dc3-06d4fa157e40.md) · *ft*
 - [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](3815e842-aff8-42b6-818a-ee5c8dc253db.md) · *ft*
 - [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](3a6d251d-aaf5-42ef-8024-a61539351722.md) · *ft*
@@ -85,11 +111,15 @@
 - [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](450c4182-7154-438c-8628-288a76aa28c0.md) · *ft*
 - [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](459a1425-1fb5-4bb9-bd66-d3feb5913d7e.md) · *ft*
 - [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](4b224d13-e7c7-44c0-8a6a-14bfcfea5c69.md) · *ft*
+- [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](510ee800-7eda-4251-94ab-4068c75bfe8f.md) · *ft*
+- [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](5223279f-4714-49e6-bca5-d5af1704a740.md) · *ft*
 - [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](575808cb-b44b-432b-9527-9b2d61be555c.md) · *ft*
 - [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](59bf5307-9b44-4116-947a-0aa403b3e2fd.md) · *ft*
 - [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](5fcfc3a6-38a8-4694-a414-097730d0fcaa.md) · *ft*
 - [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](60741c30-5b6f-4096-a529-7a017fe7dd56.md) · *ft*
 - [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](6291f7ff-fbb9-4950-a396-212f48332598.md) · *ft*
+- [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](66c6f2f7-6b6c-4cce-9830-04fc516cd898.md) · *ft*
+- [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](6d82160b-28b0-4479-aaa8-8d997fb65a24.md) · *ft*
 - [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](70decc5a-6950-42bd-a4ba-25095a8945ac.md) · *ft*
 - [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](8112f3c4-ee53-488c-add4-ffaebd874f00.md) · *ft*
 - [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](c894b29f-ccb7-4bae-83b6-6647bc7c9527.md) · *ft*
@@ -105,6 +135,7 @@
 - [Live news updates from May 2: US job openings hit two-year low, Eurozone inflation picks up](efc73b7d-5f71-4f1b-b4ba-242bcd4cecc2.md) · *ft*
 - [Correction: US and South Korea](3aa9e886-8775-4af7-b72b-c98fac6d42b9.md) · *ft*
 - [FT Crossword: Number 17,403](0e69c820-f989-4648-8a2f-fbe7a644953c.md) · *ft*
+- [Letter: No wonder China thinks its ‘peaceful rise’ is thwarted](1c8c81da-4189-4f59-b42a-0c8fd20d91dd.md) · *martin-wolf*
 - [Letter: Make Big Tech pay visual artists for the IP they use](b960ec2f-8d7f-4925-8e81-afed89e25410.md) · *ft*
 - [Letter: Farmers must feel co-ownership to propel EU reform agenda](4ce6e1f4-5676-4f8e-8641-53fffe32e843.md) · *ft*
 - [Nurses strike across UK](3df9b86d-8d20-46aa-ba11-86043dced069.md) · *ft*

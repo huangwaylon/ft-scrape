@@ -1,6 +1,6 @@
 # 2023-04-17
 
-151 articles · [April 2023](../README.md)
+158 articles · [April 2023](../README.md)
 
 - [China starts ‘surgical’ retaliation against foreign companies after US-led tech blockade](fc2038d2-3e25-4a3f-b8ca-0ceb5532a1f3.md) · *ft*
 - [Letter: Memo to IMF: you need to get out more](8bf612ac-dd7a-47b0-9ba4-3d992e2d5ebe.md) · *gillian-tett*
@@ -28,13 +28,16 @@
 - [Sticking with the US market pays off for Deutsche Telekom](1257dea7-d440-4411-9326-716c416ec23a.md) · *ft*
 - [Motorbikes so good even Aquaman wants to ride them](e546641c-0123-4490-8868-75ee94777b0b.md) · *ft*
 - [‘Transformational change’: Biden’s industrial policy begins to bear fruit](b6cd46de-52d6-4641-860b-5f2c1b0c5622.md) · *technology*
+- [UK gilt market returns to normal as ‘idiot premium’ subsides](3e7cbab5-7ac1-450a-8bb3-26ca9ce6c456.md) · *markets*
 - [‘Anxious and frustrated’ Lula takes swerve to the left in Brazil](0677988f-a583-46d7-9aef-d09ca4d49a33.md) · *ft*
+- [Where Are You Going? podcast review — a simple question for strangers prompts unexpected answers](393b557a-7b68-4495-baf3-706f45321dec.md) · *ft*
 - [Turkey to make inaugural deliveries from big Black Sea gas discovery](959b6f1d-8aaf-472f-9f61-7fdca4b1685e.md) · *markets*
 - [Banking turmoil creates uncertain outlook for bond yields](fa785a86-dfc8-411e-b1f6-14d64241e4a7.md) · *markets*
 - [New standards keep the greenwash off green bonds](e8d0976e-e67e-46bb-89d3-9ae7efe99ec8.md) · *markets*
 - [Turkey’s voters lose faith in Erdoğan](b8d49d5a-75b9-4267-86f1-4c8702333f51.md) · *ft*
 - [FTAV’s further reading](c4fe6c72-566f-4d71-b231-038322015843.md) · *alphaville*
 - [Active European funds deliver worst returns in more than 20 years](c4ba7bc2-0e70-4963-b772-cab462267c95.md) · *markets* (equities)
+- [Drops of God, Apple TV Plus — an unexpectedly tense drama about wine](533e9e74-e38a-400e-9f1f-91414545dd2f.md) · *ft*
 - [The UK’s financial watchdogs: 10 years on the political tightrope](6cf198d9-c9a9-4ad6-b92b-a01626eadd6f.md) · *markets*
 - [Producer John Berry: ‘Subsidised theatres could learn a lot from the commercial world’](7140a890-07c0-482e-8eb9-8180ddfef356.md) · *ft*
 - [Immigration is back in the US](9974c765-3258-4b5c-a244-95ee6fda419f.md) · *ft*
@@ -46,7 +49,9 @@
 - [Margins will fall, but to where?](9cf3d8d5-6ae9-4909-8896-36997e146023.md) · *unhedged* (markets)
 - [Elon Musk’s SpaceX calls off first attempt at Starship launch](3275d26f-0c9d-4c25-b398-f9fb8a358665.md) · *ft*
 - [Chinese property prices rise ahead of first-quarter GDP release](1af5c360-223b-409e-ac70-af287cfc389c.md) · *ft*
+- [Fourteen reasons why AI pop won’t eat itself](61a0a4d1-6d96-44b4-8f5b-5245d3f0289b.md) · *alphaville* (technology)
 - [US stocks advance after mixed bag of earnings](1ac90358-3d54-4962-be76-6afc650bf2cf.md) · *markets* (equities)
+- [NHS strikes are one subplot of UK’s gloomy economic story](657e649e-721f-4810-b210-7f5a9f8e3fa8.md) · *martin-wolf*
 - [House museums # 12: architect Victor Horta](4f42711d-5116-4627-ae00-9271cbb91409.md) · *ft*
 - [Judge delays Fox defamation case by a day](3f339513-e56d-4f7a-aa5c-8051380cabaf.md) · *ft*
 - [Sega Sammy launches €706mn offer for Angry Birds maker Rovio](caf6f4dd-8fb1-4b73-a057-790ab374f35a.md) · *technology*
@@ -56,6 +61,7 @@
 - [THG receives takeover bid from Apollo](95a44c6b-a2a9-4b34-a404-ba92280f21d3.md) · *markets*
 - [Global trade splits worry WTO head](7cc5359b-55c0-4dd1-b445-6b4f2a91234e.md) · *ft*
 - [Chess: Nepo leads 4-3 in world title series as Ding freezes in time pressure](493d30d8-aa14-45bc-abfb-4f34fe153c32.md) · *ft*
+- [How the Ukraine war has divided the world](40c31fda-1162-4c40-b3d5-b32e4ac5d210.md) · *ft*
 - [Swiss-owned company’s Russian gold trades expose gap in western sanctions](6d51fd1e-07b4-4aa6-95b0-e1634816bf3d.md) · *markets*
 - [Putin critic jailed for 25 years by Russia court for ‘treason’](0a190259-193c-4ddd-9423-a4180000860d.md) · *ft*
 - [Depositors pull nearly $60bn from three US banks as Apple raises pressure](7bebe3d8-0b6f-417a-b531-6690c0f834b3.md) · *ft*
@@ -132,6 +138,7 @@
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](83736bf8-64d8-48f4-b134-fd8a78eb81ba.md) · *ft*
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](8e0d5d55-2fd3-4ad3-9289-78998a821e64.md) · *ft*
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](9e45fa8d-bcf0-4c68-9e7f-dc0b23b14a91.md) · *ft*
+- [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](aed7cbad-d588-4f5b-aa5f-425b621a88c5.md) · *ft*
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](b4d11e2a-5253-4005-b47b-27837bbab9aa.md) · *ft*
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](c044dd29-467c-44df-8154-e890cdec808e.md) · *ft*
 - [Live news updates from April 18: Fox settles Dominion case for $788mn, G7 commits to tougher Russia sanctions](c2df1aea-c027-4b67-bf4d-8b0e7a7b352d.md) · *ft*

@@ -1,9 +1,10 @@
 # 2023-03-24
 
-150 articles · [March 2023](../README.md)
+155 articles · [March 2023](../README.md)
 
 - [Letter: A word of caution around one of your banking ‘fixes’](59a4d261-f80c-4f1e-bc7f-364426847f92.md) · *martin-wolf*
 - [Letter: Limited liability is crux of the moral hazard problem](35e3e053-372e-4f97-b96c-982a6b51e559.md) · *martin-wolf*
+- [Letter: Swiss central bank has put its independence at risk](370bc681-4da9-41e9-9156-8a777dccb0b2.md) · *ft*
 - [FT Crossword: Number 17,366](01b72a4c-07df-4d8b-97a3-95041377ba7d.md) · *ft*
 - [British retail sales jump as consumer confidence improves](31398206-f8fc-41b0-8af3-c04504b2e3e0.md) · *ft*
 - [Letter: An ‘incomplete picture’ of Singapore MPs’ interests](c5086601-0f84-44cf-bfc3-654476a89b65.md) · *ft*
@@ -22,6 +23,7 @@
 - [Deutsche Bank weighs on bank shares](a730721b-afaf-4e81-b5aa-dcbbd98f3bd3.md) · *markets* (equities)
 - [Fashion designer Heidi Middleton’s Brisbane](7fd1a99b-19a9-4a71-955f-a764576a2cee.md) · *ft*
 - [How to wear stripes this season](c2d7e2b3-31ff-46de-a498-08e6b10f038d.md) · *ft*
+- [A congressional TikTok smackdown](585327e0-a2c6-43cc-bd40-a0205c58df08.md) · *ft*
 - [The art of the celebrity interview, with Sam Fragoso](85858c79-52ad-4425-8d4c-fbac671ea52d.md) · *ft*
 - [Shakespeare’s Book — the course of bookselling never did run smooth](f12d225c-12ae-43c9-b8f4-290e8fcad11b.md) · *ft*
 - [Inside the boardroom bust-up that shook Scottish Mortgage](84c6442c-4108-4094-b94d-8585517da00a.md) · *markets*
@@ -30,6 +32,7 @@
 - [Insurer Zurich experiments with ChatGPT for claims and data mining](45e5525c-ac45-4a49-a55c-8833d1a036b9.md) · *technology*
 - [Financial turmoil could end up doing rate-setters’ job for them](bea73b1c-8bd4-4db3-b3a2-aeabf3aa5b0e.md) · *ft*
 - [Time to ask what the directors were doing at these failed banks](17fb5f84-0931-4c65-bca8-b8e1aa982df3.md) · *markets*
+- [Bank crisis: should I worry about my portfolio?](55643dcc-4c90-4206-be20-5c24a5391616.md) · *ft*
 - [‘Stuck in this Nazi building’: Germany’s bickering coalition halts finance ministry move](6091028e-24fa-4ca2-abf0-4bb7e65498d5.md) · *ft*
 - [Carl Icahn says Illumina directors demanded extra insurance for Grail deal](a9506c54-cef5-4f30-b363-dca2739c48dc.md) · *ft*
 - [Copper price to surge to record high this year, Trafigura forecasts](c3da84fd-efe2-4487-accb-511a8104ee3e.md) · *markets*
@@ -89,11 +92,13 @@
 - [What’s eating Deutsche Bank?](1bef3178-45f2-4168-ac6a-32604ffe033f.md) · *alphaville*
 - [So you think you know your supply chain?](687c2a10-403b-4a93-85c0-3ede41af5d09.md) · *ft*
 - [Rahul Gandhi barred from India’s parliament following conviction over Modi remarks](e838bc56-935b-436c-b76e-4f98f79f13b8.md) · *ft*
+- [UK crypto companies call for help to break a banking barrier](062776ee-02b4-4c64-bbcc-b7fb3570ee6e.md) · *markets*
 - [Olivia Colman excels in a ribald and raucous Great Expectations](905454ab-e771-4b5e-be6b-c39c6a647875.md) · *ft*
 - [Is that it? Banking crisis over?](73800bb5-2a6a-4875-ab49-de7d0421543f.md) · *martin-wolf*
 - [Banks might behave responsibly if treated like adults](a718dad2-2050-4682-8cab-14d6fcd9db2c.md) · *markets*
 - [Sweep away Ofsted grading and allow teachers to teach](b23a303e-346d-4e31-805e-5b108f1ece90.md) · *ft*
 - [Binance suffers two-hour outage after software glitch](aa0d8d2e-9040-410e-a1cd-5de7eeef8ca1.md) · *markets*
+- [UK regulator U-turns on Microsoft’s $75bn Activision deal](4824dae0-847d-46d7-aa85-7a37daf82156.md) · *technology*
 - [Eurozone businesses report strong surge in activity](039390f4-7ac7-434b-96b0-58697fc2ea32.md) · *ft*
 - [UK Home Office works with US defence start-up to identify small-boat crossings](4e01883a-2d54-4bd0-93e7-5a9f087443f3.md) · *technology*
 - [China is tightening its embrace with Russia as it builds bulwarks against the west](bbaa4006-318e-4dbe-b7d4-3c21aa5e8887.md) · *ft*

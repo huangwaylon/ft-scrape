@@ -1,6 +1,6 @@
 # 2023-04-19
 
-124 articles · [April 2023](../README.md)
+134 articles · [April 2023](../README.md)
 
 - [Letter: Five QE questions for the Bank of England sceptics](0c663793-fb6f-4619-a72d-07696653bfa9.md) · *ft*
 - [Just Stop Oil protester disrupts snooker at Crucible Theatre](0729962b-8dc2-49b3-ad7d-0aedd1ada147.md) · *ft*
@@ -9,6 +9,7 @@
 - [Letter: Leave tree planting to farmers, not far-off boardrooms](b66e64a0-d1df-4661-ad21-eba8506bda35.md) · *ft*
 - [I want to move out of my tech job but how do I sell my transferable skills?](90fa31e4-b33c-477e-8d60-42792b0aa14d.md) · *ft*
 - [Allianz puts N26 stake up for sale at steep discount](642eb029-abe9-420a-b3f3-4d43d5a72c8c.md) · *markets*
+- [Action on prepayment energy meters doesn’t go far enough](1db37d63-770e-46df-b6a8-6f17b011719a.md) · *ft*
 - [Mallorca’s most romantic destination, reborn](978b8292-af45-4341-83af-20be82c41b9f.md) · *ft*
 - [Why Apple can’t leave China](254a0baf-dcd7-42b6-b577-8af96fcfc166.md) · *technology*
 - [The TikTok divide](f8c27645-1e1a-4453-a867-ba4e8c2f6a69.md) · *ft*
@@ -30,8 +31,10 @@
 - [Britain’s ‘capitalism without capital’: the pension funds that shun risk](03280cd7-8013-4212-a98e-e0c35194d009.md) · *markets*
 - [Introducing Behind the Money: Night School](9ef4b117-a4e5-44da-a734-bac40bfc006c.md) · *ft*
 - [‘Population anxiety’ fuelling harmful fertility policies, says UN](5fa982c0-7524-4d1d-9e7c-0e9778a42b77.md) · *ft*
+- [Warsaw ghetto commemoration seeks to overcome post-Holocaust politics](470c1f2a-4d6f-4a5a-95f3-abf87f575af8.md) · *ft*
 - [Why Apple can’t leave China](c48a06e5-6a34-4f55-9316-2122f12a97fc.md) · *ft*
 - [The TikTok divide](b4618318-2b3d-42cd-bb71-3686d4b044af.md) · *ft*
+- [Fox pays high price to end bruising Dominion defamation case](3d1e6738-3fc6-4f98-8460-ac8092c371b1.md) · *ft*
 - [Peering through the window into US offices](3de2bba1-c39e-44f1-af94-b9d259798b4c.md) · *alphaville*
 - [Belgium PM De Croo proposes nitrogen flexibility for farmers](7df8512c-c1cc-4d5c-822b-4a86933ff9eb.md) · *technology*
 - [The market is up — narrowly](c74e113e-9cdc-416a-aec5-c507f05a8a96.md) · *unhedged* (markets, equities)
@@ -53,10 +56,12 @@
 - [Germany to bolster army with upgrade of 143 Puma infantry fighting vehicles](4486c9f4-e801-4c61-82e4-ff959dd56f79.md) · *technology*
 - [The Lex Newsletter: Beijing’s dreams of a global investment bank get a wake-up call](c65084aa-fc48-40d3-a3d6-ead1cfbdc35d.md) · *markets* (lex)
 - [Morgan Stanley chief warns investment banking may not recover until next year](a78b6851-7ce8-4cd8-8431-7a04882ddca4.md) · *ft*
+- [Google to open up app payments after UK watchdog probe](45ff9420-71c7-4995-8340-1da37c533c36.md) · *technology*
 - [Lidl wins battle with Tesco over Clubcard logo](8e71eee3-677f-4e4f-870d-fefa589ff185.md) · *ft*
 - [Mega-banks in small states spell danger](76dd2968-9e03-4151-bad9-62624e9fc779.md) · *ft*
 - [Jaguar Land Rover pledges £15bn investment in electric vehicles](0b6d287d-8266-46fa-b82b-b63ea61da5b1.md) · *ft*
 - [Heineken: despite price rises, European consumers belly up to the bar](7509261c-fc5b-4a38-ba4f-e663cf9aead8.md) · *lex*
+- [Credit Suisse files London High Court claim against SoftBank in $440mn dispute](133b2455-e09f-4ab6-9178-334be8e1ae06.md) · *ft*
 - [Private Lives highlights the pain behind Noël Coward’s quips — review](0b43d276-36fe-480f-bfcc-401e60636f71.md) · *ft*
 - [What happens when quants go ‘Mad Men’](fae90751-ee81-4262-b8e9-7a9ee20e9fae.md) · *gillian-tett*
 - [Fisking Moulding’s fulmination](a8e26f86-c877-43f9-8dc1-02c9448af909.md) · *alphaville*
@@ -66,6 +71,7 @@
 - [UniCredit/BPM: a tempting morsel for another day](d0ad5283-b68c-471a-8ab9-5f4ccee590d3.md) · *lex*
 - [Germany to ban new gas and oil heating from next year](fbb800a9-5c6e-4781-943b-a6235f4149c9.md) · *ft*
 - [Why GCHQ’s first female director matters](f0c310dd-c565-4c03-b8c6-02535875b581.md) · *ft*
+- [Stability in Northern Ireland will lead to US investment, says envoy](17c4437d-d407-4488-9d0c-cfcec7f6110e.md) · *ft*
 - [Threats to the dollar’s dominance are overblown](0ab31d6c-7b08-4af7-acee-c27d8496e909.md) · *markets* (ft-view)
 - [India to overtake China in the population race](15e01d29-c3a3-4eb3-b509-1845646da452.md) · *ft*
 - [EU gas usage falls 18% after price shock caused by Russian supply cuts](a4d4e1ce-5444-42c7-bda6-6fda77cc2fe7.md) · *markets*
@@ -100,6 +106,8 @@
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](5ee96287-dc85-4efe-8bb9-eaf2c45cdca9.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](5f4a5ba7-8557-4535-864e-6fd5a362c9a8.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](6131d921-3ad3-40ef-93a4-377fc7690062.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](62b49cce-fc53-4c5c-92de-5f16914bba45.md) · *ft*
+- [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](647447d7-e1d4-4d90-a008-5295351c25e0.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](73bab126-4bf3-4cd6-8015-a29979b63d7f.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](74ef93f4-8e34-4212-9acb-af6ac4d2911e.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](751cf284-80b3-4fe8-a2a0-4669a5b4555c.md) · *ft*
@@ -122,7 +130,9 @@
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](fc961d99-b4f8-4065-b4e7-1d5517c95b7b.md) · *ft*
 - [Live news updates from April 20: SpaceX rocket explodes, Nato chief makes first wartime Ukraine visit](fcb60f19-6f02-4311-8bba-b30851f193d3.md) · *ft*
 - [Letter: I never have a clue anyway](39649b8a-503a-4dad-a031-8b546a1f34d5.md) · *ft*
+- [FT Crossword: Number 17,392](3d79a488-efa2-45b1-ac2e-26fbf59693c6.md) · *ft*
 - [Rishi Sunak belatedly declares interest in his wife's child care investments](4f058b4c-be50-4a18-a148-3e10901f889e.md) · *ft*
+- [Letter: Italian citizenship is elusive for children of immigrants](40e85729-f733-4e42-a2fc-de13acdf38bb.md) · *ft*
 - [An overdue reckoning for Macau’s casinos](36bf62a6-523d-492c-b734-e4b15145b140.md) · *ft*
 - [Letter: Germany’s ‘progressive’ approach to drug policy](7040d3da-1808-457c-b334-554846a1b36d.md) · *ft*
 - [Letter: For Syrians, Ukraine war is worst kind of déjà vu](17ddba7c-3db8-413a-9c01-f3c1cb0f2b00.md) · *ft*

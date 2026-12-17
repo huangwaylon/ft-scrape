@@ -1,6 +1,6 @@
 # 2023-03-31
 
-141 articles · [March 2023](../README.md)
+147 articles · [March 2023](../README.md)
 
 - [China’s YMTC set for chip comeback despite US export controls](9ad41255-dfa9-419f-9e30-0ab537ab54fd.md) · *technology*
 - [Tech leaders warn of profound risks of AI](c3bfd1d5-7923-45a7-947a-ad558e654d9d.md) · *ft*
@@ -40,6 +40,7 @@
 - [Japan to restrict semiconductor equipment exports as China chip war intensifies](768966d0-1082-4db4-b1bc-cca0c1982f9e.md) · *technology*
 - [Best of: How Shakespeare gave actor Michael Patrick Thornton his life back](abfdd9e8-5765-4d6d-a213-48a550a636cb.md) · *ft*
 - [Why Beijing thinks the EU’s China rhetoric is written in Washington](9e22e2af-ee96-47d2-ba11-8074c9c1115d.md) · *ft*
+- [FTAV’s further reading](4b354c81-6369-4a8d-bff3-7cb5f929dab3.md) · *alphaville*
 - [Insurers are not banks](0113a444-d4bd-4088-8d65-869f9e22d30a.md) · *alphaville*
 - [Banks fail, stocks shrug](aa7579d8-48ab-46e7-ba21-e1aaabf67a8d.md) · *unhedged* (markets, equities)
 - [UK house prices post steepest fall since 2009](2f290c38-cc46-4ced-931c-e3b5feb4efda.md) · *ft*
@@ -70,6 +71,7 @@
 - [Billy Valentine relaunches a label and his career with social-commentary covers — review](158f3291-1e50-47c3-806c-931dbfaca934.md) · *ft*
 - [UK government threatened with legal action over Australia trade deal](b3d55007-f5fe-4095-99f3-686376be7e42.md) · *ft*
 - [Missy Mazzoli: Dark with Excessive Bright album review — weightless and expressive](d5e67f87-c6a1-4fa5-ad58-2ad184b7c40a.md) · *ft*
+- [Decathlon invests in India push](5089a8fe-d46d-44c0-8be6-9e4022e1ce67.md) · *ft*
 - [Artist Roni Horn: ‘I love ambiguity, I love paradox — it’s a total turn-on’](d9d6ae0c-f7ca-4a0c-b2d3-876f8e74c040.md) · *ft*
 - [The GDP forecast bug in public sector pensions](2bf81053-3ebc-4e20-ab00-1f84f3686700.md) · *alphaville*
 - [Time for a new UK green investment bank?](b68d7507-91f5-40ee-90b7-61a156568650.md) · *markets*
@@ -82,6 +84,7 @@
 - [Washington trains its sights on Binance](fff2460a-39dc-43cb-93ac-62d09e1e0e97.md) · *markets*
 - [FT Weekend Quiz solutions](1207e8c4-59cf-42f6-83bf-7bb1bbc9913d.md) · *ft*
 - [FT Weekend Quiz: arrector pili muscles, Tim Burton and ‘The Simpsons’](f884d32d-f71c-4555-bdc9-72fa7f1a52ea.md) · *ft*
+- [FT Weekend Magazine Crossword Number 633](3b270ee5-5d24-4c42-91f7-deebcef625ac.md) · *ft*
 - [UK economy marginally expanded in final quarter of 2022, says ONS](1a889c5b-53a1-4d2e-bc10-644ffe9dae14.md) · *ft*
 - [Biden offers olive branch to allies in electric vehicle subsidy dispute](6b7fdca1-d2ab-41b4-aad1-73b87e2d4bbd.md) · *ft*
 - [Honey, I’ve misplaced our AK-47](cf8305bc-6500-447d-ad28-d6522997141a.md) · *ft*
@@ -89,6 +92,7 @@
 - [Cineworld lenders prepare to oust CEO in management shake-up](b2507c4b-fc61-426a-8f55-d68750fed2cf.md) · *ft*
 - [Humza Yousaf: New first minister vows to deliver independence for Scotland](d82d8846-0887-451a-8676-048fcf287e5b.md) · *ft*
 - [Sharing patient data is something to be celebrated, not feared](2af660ee-4a28-4e9d-b1c5-007951301846.md) · *technology*
+- [Energy suppliers lose legal challenge against UK government over Bulb sale](44cf9213-4264-45ba-bc51-67b3301cb20a.md) · *ft*
 - [Italy temporarily bans ChatGPT over privacy concerns](3ce7ed9d-df95-4f5f-a3c7-ec8398ce9c50.md) · *technology*
 - [Capita hit by IT failure that left staff unable to access services](00f9591f-e07a-4339-ba3e-413818602515.md) · *ft*
 - [Mortgaged landlords face falling profits and refinancing hurdles](d7b15309-7b27-4649-9838-895c43be1bc8.md) · *ft*
@@ -101,12 +105,14 @@
 - [Reynolds masterpiece set to be secured for public in groundbreaking deal](2ffb1c12-8aee-4dd3-8160-2f1bc7dc2c18.md) · *ft*
 - [Warner Bros Discovery scales back music sale as bids fall short](8512a72b-ef8d-4bdc-bdea-8da6a46918b4.md) · *ft*
 - [How to recoup your gardening losses after a severe winter](4c4a7114-2d1c-4c4a-ba00-fb14e99bea13.md) · *ft*
+- [Dior heads to Mumbai as luxury brands ramp up destination shows](40d35bc7-a76d-4457-8319-45d87812262c.md) · *ft*
 - [The Lex Newsletter: the banking crisis phase II](cdc991e2-79b2-422e-939e-f43cfa5882cc.md) · *lex*
 - [UniCredit shareholders back CEO Orcel’s pay package](6db56bbb-4dd6-4ffc-a201-e804a89bcaf2.md) · *ft*
 - [New John Lewis boss tells employees business must change ‘at pace’](0136dede-e950-4e52-b307-86a7a534f6c8.md) · *ft*
 - [Have the UK’s green plans hit a red light?](f1fac6eb-c509-4095-90fd-e0064f807559.md) · *ft*
 - [The wheels of justice turn for a former US president](a392b9b5-3542-4f87-be39-4093a9e797b2.md) · *ft-view*
 - [Investors’ Chronicle: AG Barr, JD Wetherspoon, Bellway](89877922-95f1-4bba-9875-d2a81e005b77.md) · *ft*
+- [Directors’ Deals: Litigation funder boss builds stake](4b4bac49-57f8-43f6-ba01-6d509fba40f2.md) · *ft*
 - [Nikola: electric vehicle stocks keep rolling downhill](7eff8e49-54c2-49b9-ab07-eea0adcb9866.md) · *lex*
 - [Inflation falls ease pressure on central banks](4a769cb2-6b57-4a21-92e1-29e36e446285.md) · *ft*
 - [Donald Trump: a criminal indictment arrives for the former president](c52cd9df-a35b-455d-8996-82cc2ebb37b6.md) · *ft*

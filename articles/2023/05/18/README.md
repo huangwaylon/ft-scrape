@@ -1,0 +1,77 @@
+# 2023-05-18
+
+73 articles · [May 2023](../README.md)
+
+- [Xi Jinping courts Central Asia as Russian influence weakens](1221b64b-5513-4a1a-9590-6bf79b6ae7b4.md) · *ft*
+- [ChatGPT creator testifies before US congress amid fears about artificial intelligence](34e41d31-1fbf-42c9-b967-72cddd7ecc3a.md) · *ft*
+- [Will the digital euro come online?](264dcabc-88bc-4b41-90c5-99f414801ab9.md) · *ft*
+- [Venice exhibition restores African architects to the story of Tropical Modernism](5b5c1d86-6a53-4c42-9d15-d602231c0b1e.md) · *ft*
+- [Icônes, Venice review — a powerful collision of ancient and modern themes](338475a6-7c44-47eb-af58-ff437b8c7ca0.md) · *ft*
+- [Uzbek pavilion lures Venice visitors into the labyrinth](6c8b5142-2633-493c-827a-a625a57488b6.md) · *ft*
+- [The debt ceiling crisis is distracting Biden from his geopolitical agenda](d3362264-9392-4e0c-9e67-7bcdca9d4489.md) · *ft*
+- [Can the world sustainably satisfy its hunger for fish?](3ca31ec3-1500-49b1-9117-858fe5e70b56.md) · *ft*
+- [Latin America’s tech industry is thriving on adversity](8b2347ed-ebc6-4dae-8537-f2d7ccfae594.md) · *technology*
+- [New York auctions get the jitters](4853e1d3-8196-4e2e-86e4-f20326d3fcb2.md) · *ft*
+- [Norman Foster tackles the emergency shelter](47841b67-e5a3-469b-98fd-26a4fd3b8a1c.md) · *ft*
+- [China’s next generation](5545356d-279f-42af-af9a-904115f7655d.md) · *ft*
+- [Soldier Sailor — rites and wrongs](05ec485c-f0b4-4636-81ad-0d68a80847a9.md) · *ft*
+- [Need to Know: how will UK crypto regulation affect me?](70e3ec7c-d0ec-4157-8978-66cb87337ffd.md) · *markets*
+- [Why are central bank forecasts so wrong?](1b0203bf-ad58-4189-ad90-38b59b24f236.md) · *ft*
+- [From Russia to America, the politics of patriarchy](6d8a8446-05fb-415a-a95a-c4d3248d8573.md) · *ft*
+- [FT Schools competition: risks and responses to climate change](248a45e1-6381-4af3-a683-e7bff599d386.md) · *ft*
+- [China is elephant in the room as leaders head to G7 summit](15f67705-a9e3-49f5-a14d-052db3044e30.md) · *ft*
+- [EasyJet narrows losses and expects to operate at pre-Covid capacity this summer](254bfaf6-4ad7-4856-8744-53649b5887e5.md) · *ft*
+- [US stocks hit highest levels in nine months on debt ceiling deal hopes](4a10da3c-c81d-49e3-9106-7dfd8c515540.md) · *markets* (equities)
+- [Labour’s gamble on building on greenbelt](6db4a678-a602-4f37-bf81-579d47bbae2d.md) · *ft*
+- [Sony considers partial spin-off and listing of financial services unit](0e89cc9c-531a-489b-b6ed-678c135fd318.md) · *technology*
+- [The right response to AI is more mundane than existential dread](48dfc7f4-bc38-4040-bcaf-d58a686cbfdb.md) · *technology*
+- [Match the luggage to the TV character](029cf63b-091c-43a5-a503-cbb3034399ea.md) · *ft*
+- [UK publisher Future warns drop in readers and ads will hit full-year results](1fcc7540-ff86-4017-a186-809a50b10302.md) · *technology*
+- [Burberry warns UK losing ground to Europe after loss of tax break](3d8427dd-c73d-4836-b466-a2632fff5c14.md) · *ft*
+- [What comes after peak coal?](6e548eab-312d-4434-9a43-d49124c5c2ec.md) · *markets*
+- [G7 leaders to discuss proposal for Ukraine peace summit](54b763e8-c7ee-40a8-aabc-2dfecbccf4e0.md) · *ft*
+- [Beyoncé, Cardiff review — star power on full display as the voice takes centre stage](ebf0f6ca-3a75-48da-b8ea-18c2f914eff3.md) · *ft*
+- [Ghana secures $3bn IMF deal after creditors agree to debt restructuring](dcbe7953-334d-4e39-890f-4bbf8d0917b1.md) · *ft*
+- [London’s economic growth outpaces all other UK regions](789406ef-506b-4a06-8acf-4f50c976b868.md) · *ft*
+- [Walmart raises guidance after first-quarter results top expectations](2ecc5567-3b97-4146-9785-0ab021f5f50d.md) · *ft*
+- [Reform planning rules to boost clean energy, National Grid boss urges](2f55255a-d39a-4ce9-a07f-37f6f88eda1d.md) · *ft*
+- [Alibaba kicks off unit IPOs as revenue growth weakens](25be4a54-b837-468e-a554-391bab10b55b.md) · *markets* (technology)
+- [Harness the power of AI to tackle financial crime](ff760b96-730a-407a-91b0-1246d468b655.md) · *markets* (technology)
+- [Calpers signals ‘appetite’ to increase bets on private equity](233204dc-93d7-4cd0-ba06-d699659dbec7.md) · *markets*
+- [South Africa and the limits of having it both ways](87ac2fe5-1456-4533-9193-a6f527b7887d.md) · *ft*
+- [Cannes Film Festival begins in the wake of scandals with Jeanne du Barry, Strange Way of Life and Monster](f6ec75af-99d0-46bd-b033-ac9a7bff4628.md) · *ft*
+- [Failure is not an option when it comes to EU enlargement](1389f010-3bbc-4814-91e9-dafb64d4df70.md) · *ft*
+- [BT/UK broadband: jobs cuts will arrive only in the best of possible worlds](d2d9a395-42b5-4adf-9e44-46e28e159be7.md) · *lex*
+- [Congress could vote on debt ceiling bill next week, Kevin McCarthy says](f8813e49-62d7-459f-b38f-c844840987c2.md) · *markets*
+- [Credit Suisse CDS: déjà vu all over again](51e6d307-6d4f-4436-8b24-6f8800c278d3.md) · *alphaville*
+- [Are You There God? It’s Me, Margaret — beloved novel finally comes to the screen](7bd99713-d3e2-4aa5-bb10-f55880acbb6a.md) · *ft*
+- [Beau Is Afraid film review — Joaquin Phoenix leads a frantic, faux-experimental folly](7bd688d8-b563-4fe7-a3c1-998892c63e9a.md) · *ft*
+- [Nam June Paik: Moon Is the Oldest TV — pinbright new documentary about the trailblazing artist](217e9877-04be-4b0a-9bdb-33c5c739dcca.md) · *ft*
+- [Fast X — the Fast and Furious finale promises star power, fist-fights and traffic violations](cfa46b30-e55e-4328-8f9d-9da764117cce.md) · *ft*
+- [Why business is fretting over the Windsor framework](78923165-3b6f-46fd-84cb-d77f91a7b4ae.md) · *ft*
+- [Fed’s Bullard suggests higher rates as ‘insurance’ against inflation](0031bfc1-b8d8-4c2e-b827-b23ae06764f4.md) · *ft*
+- [Ireland opens debate on future of military neutrality](67279122-7cf4-41ad-bc98-24fe8a51538f.md) · *ft*
+- [Supreme Court sides with tech giants over legal shield for content](46cfa976-d8a4-4514-8c79-f4003d3005df.md) · *technology*
+- [UK awards first round of carbon storage licences](2c907ac7-9d3e-4d6c-ab26-dde454332096.md) · *markets*
+- [Clamping down on Russia’s sanctions evasion](5ecbc9f0-ee9e-46db-8a67-91f2fdf985d3.md) · *ft-view*
+- [G7 to impose fresh sanctions on Russian ships, aircraft and diamonds](fa5b007c-b09b-422e-a011-b102332ab3ac.md) · *markets*
+- [Rishi Sunak rules out coalition with Democratic Unionists after next election](e8f6351b-0cf1-40df-90b3-0ea03c99ff60.md) · *ft*
+- [Ken Jacobs expected to stand down as CEO of Lazard](d8ee5569-d612-46ed-8afa-7e2b628ac568.md) · *ft*
+- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](00d804be-31a5-40da-a41a-1b19f41ab710.md) · *ft*
+- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](0eb41843-31ca-4e9d-8043-b18634dbcc91.md) · *ft*
+- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](55b28fb0-2acf-4708-8a6d-34c44b964593.md) · *ft*
+- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](76340534-3398-4842-b7ee-79b765764b58.md) · *ft*
+- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](7f78ccb3-03ee-4dd3-9bc4-9fb4c6c428a4.md) · *ft*
+- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](bfabc42c-4e4c-4e7d-a222-fe27a169136d.md) · *ft*
+- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](c26cbfde-6075-4785-906e-6bf0959dd774.md) · *ft*
+- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](c81e0592-55fb-4efe-a174-b33c0d812e45.md) · *ft*
+- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](c8a314e5-6458-45f1-9f8b-180fea8d0594.md) · *ft*
+- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](d4197421-127e-4229-aa33-9f4bdf42f46c.md) · *ft*
+- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](e4c25290-2780-4f8d-b932-3ea4626cdda4.md) · *ft*
+- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](f1564557-ee2d-4098-8254-a34264fb3ebd.md) · *ft*
+- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](f2a2e7ca-026c-4b98-ac18-b12cec7805ca.md) · *ft*
+- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](f420f5c6-7edb-4f7d-b33a-afe6afddf8c6.md) · *ft*
+- [Letter: AI’s mobile integration is good news for creatives](083d2280-5a90-4368-a5b9-6cff53958e87.md) · *ft*
+- [Japan PM Kishida invokes Hiroshima’s shadow at G7 summit](44620766-0e11-461c-b3e3-91f9e64af150.md) · *ft*
+- [Under Japan’s presidency, the G7 will defend the rule of law](746e4f66-3963-4991-860e-8cecb4673694.md) · *ft*
+- [AI will test faith in democracy, Tokyo warns](6a6b91ca-62d0-43ac-a1c5-717ee218a2e6.md) · *technology*

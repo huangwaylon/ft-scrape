@@ -1,8 +1,9 @@
 # 2023-04-06
 
-85 articles · [April 2023](../README.md)
+92 articles · [April 2023](../README.md)
 
 - [Is this a tipping point for Japan’s start-ups?](38bf03c0-c27d-479c-8a58-fb2cf021e821.md) · *technology*
+- [China clears path for foreign investors to $5tn swaps market](2c79b684-9f7f-48e8-a07d-1c3c5b733176.md) · *markets*
 - [Chinese diversification helps fuel Singapore start-ups](49134abc-60d0-4a39-9903-361f720c9081.md) · *technology*
 - [Asian fintech rises above global investment dip](72dbc66f-cc17-4562-8a41-0d1c06690690.md) · *markets* (technology)
 - [Logistics turns to tech to meet new demand](37a0110a-4b5e-4d7d-8a1c-652f57dde258.md) · *technology*
@@ -32,12 +33,15 @@
 - [Ukraine's other battleground: the economy](3b2827c3-e4e1-4fd7-8ca6-1074f2edb5a1.md) · *ft*
 - [Chamath Palihapitiya learns there’s no such thing as free money](0a1fd34a-14ea-49df-bbed-32df11fd64d8.md) · *technology*
 - [Why defrosting the EU-China investment deal will be difficult](42bf47db-fee1-43df-90de-df6bcba88794.md) · *ft*
+- [No margin compression, no ’23 recession](c5843a36-4854-485b-980f-0e50381e4d78.md) · *unhedged* (markets)
+- [FTAV’s further reading](5e6609de-55ea-4f61-bdc4-b1de769938d0.md) · *alphaville*
 - [AI’s other winners and the new battery battle](f1b9dcaf-5c43-41bf-87f8-7cc0cdf1e1e1.md) · *technology*
 - [US stocks rise as investors await crucial jobs report](cd3ade63-ddfc-4de4-bd16-1561c5037e17.md) · *markets* (equities)
 - [Patrick Caulfield prints reveal unseen images](5a57995d-becc-44d6-aef2-70fb7acfe993.md) · *ft*
 - [Humza Yousaf will struggle to banish SNP mood of decline](8804e004-413b-4f9f-9ce0-119b4bcd671e.md) · *ft*
 - [India’s central bank holds interest rates amid global banking turbulence](005e7dce-9520-4548-a0d9-303943f4a820.md) · *ft*
 - [Germany seeks to limit Brussels’ scope on national debt reduction plans](02c5ac35-a54b-4111-9187-0c3ce02441b4.md) · *ft*
+- [Saudi Arabia and Iran hold meeting in Beijing as China expands its influence](52f2f672-9fd4-4a4d-a486-2714498ab9a1.md) · *ft*
 - [Quo Vadis, London: ‘Beyond my most fevered anticipations’ — restaurant review](21eca209-952f-41b5-a5b2-4d96a78252b3.md) · *ft*
 - [After 25 years working alone, I tried WeWork](ebf46c04-cb7c-4af7-bd3d-cf3543c00952.md) · *ft*
 - [A post-Putin Russia may look like Serbia after Milošević](bb2aa15a-b467-4418-9d43-5d06e608a699.md) · *ft*
@@ -52,6 +56,7 @@
 - [Joe Biden’s chips choices undermine bipartisan industrial initiatives](fba7dc45-619e-4d1f-89d4-5f8ac467b5d5.md) · *ft*
 - [The Soviet Century — the path to Putin’s Russia](25dc9e07-8254-4809-bb8b-bcecead8fc76.md) · *ft*
 - [Opec puts the power of the Russian price cap to the test](cab2ee36-a037-4b8e-82d4-cf7e5de60199.md) · *markets*
+- [Basquiat x Warhol at Fondation Louis Vuitton — sparks fly in dazzling collaborations](b492cd80-54d6-4712-acd0-17b44fb13bc6.md) · *ft*
 - [UK issues veiled warning over direct rule for Northern Ireland](a245b44c-0868-4fb4-9ba4-42de08047faf.md) · *ft*
 - [China futures: Morgan Stanley hopes to enter land of opportunity](53509f0a-ced7-4054-bca9-7fb68c4b1f2f.md) · *lex*
 - [Xi Jinping warns against escalating Ukraine crisis as he meets Emmanuel Macron](b9b130c4-e6ec-4e91-910c-791635a6a81c.md) · *ft*
@@ -71,6 +76,7 @@
 - [France hit by more protests against pension reform](918433ca-f567-4530-b533-20f7f50ed38e.md) · *ft*
 - [Former Italian leader Silvio Berlusconi has leukaemia, says his doctor](4fdb6267-e96c-470e-92a0-a99cde989228.md) · *ft*
 - [The Outwaters — avant-garde odyssey with a cosmic hint of Kubrick](88d88318-d148-41ca-9a55-d79dd221d888.md) · *ft*
+- [Air film review — Ben Affleck’s love letter to a pair of trainers](2d925422-b0e8-4959-887f-5ad6a675e20a.md) · *ft*
 - [The Super Mario Bros Movie — a beloved game made squarely into a film for actual children](ecda7228-07a5-4003-838a-57288b150ad2.md) · *ft*
 - [UK sets out £14.6bn science scheme as back-up to EU’s Horizon](09530441-b1e0-43f7-9676-db0db5301e48.md) · *ft*
 - [Godland film review — immersed in the pitiless landscape of Iceland](b533ffdd-fed5-432b-8dfa-2b548f7cfdb5.md) · *ft*
@@ -79,6 +85,7 @@
 - [How will the Rathbones-Investec tie-up affect me?](ea4bcfd6-b203-45f6-9965-64d9b262a7b1.md) · *markets*
 - [David Pecker: publisher who made a Trump fanzine of the National Enquirer](2056d7c1-5695-4a7c-a398-d0568209b7d6.md) · *ft*
 - [How should we regulate ESG research?](e1cd27c0-aec0-4c44-8d9f-64bef387a576.md) · *alphaville* (markets)
+- [The claims and counterclaims about freeports](d0f872f7-5203-4b4d-9af0-a770054c7c27.md) · *ft*
 - [The long party in tech stocks is not over yet](53c4230b-7614-4d96-99da-dca91a98db64.md) · *markets* (equities, technology)
 - [Bank of America cuts short conference after outrage at comments on Ukraine war](119a620c-bf47-4b2f-90a7-5473828c8b16.md) · *ft*
 - [Is ‘Fortress UK‘ a vote-winner?](c14b0fe3-d1fd-4afb-b0c4-c955f280ffa2.md) · *ft*
