@@ -2051,5 +2051,45 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "4a7b60ce-8637-4c85-abb7-44bde0c1fb9f": {
+    "firstSeen": "2026-12-17T14:14:17.192Z",
+    "feed": "home",
+    "title": "Lutnick to be grilled by US lawmakers about Nvidia chip scandal",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "123215b3-f2d6-4384-893d-9215f625a83a": {
+    "firstSeen": "2026-12-17T14:14:17.192Z",
+    "feed": "home",
+    "title": "ECB raises interest rates a quarter point to 2.75%",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "e44f611b-d37f-4a7d-be80-e13a223b8f09": {
+    "firstSeen": "2026-12-17T14:14:17.192Z",
+    "feed": "world",
+    "title": "Alleged conman inserts himself into US-Iran talks",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "cf98e7a3-ebf2-4cae-9ddd-8236ce59b7bd": {
+    "firstSeen": "2026-12-17T14:14:17.192Z",
+    "feed": "world",
+    "title": "The ECB raises rates again and forecasts higher inflation next year",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "1eb7b2bc-5f50-482b-8d5a-889392d08420": {
+    "firstSeen": "2026-12-17T14:14:17.192Z",
+    "feed": "companies",
+    "title": "Auditor BDO admits error in its own accounts",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
