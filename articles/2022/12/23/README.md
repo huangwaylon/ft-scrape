@@ -1,6 +1,6 @@
 # 2022-12-23
 
-94 articles · [December 2022](../README.md)
+95 articles · [December 2022](../README.md)
 
 - [Letter: Central banks have just two key variables to watch](c8176e38-e71d-4079-bcdc-fc903298aa2b.md) · *ft*
 - [Letter: Promising an industrial strategy is the easy part](6c618a06-f54a-48ae-a75f-46690982488e.md) · *ft*
@@ -95,4 +95,5 @@
 - [Bankman-Fried associate admits to misuse of FTX customer funds](cc3c3402-785d-4441-9edf-743bb0596ea6.md) · *markets*
 - [Books I plan not to write in 2023](2452cf79-c12e-4ec3-8ad0-60c5c18a013a.md) · *ft*
 - [Wrapping is as valuable as the presents it conceals](a21482ff-f0a0-4c10-83a9-82000347ca94.md) · *ft*
+- [The imitation game: can software make artists redundant?](094e5e66-894e-44c1-a227-caafcd689752.md) · *ft*
 - [Mary and the quest for peace](a0e81f46-f83a-498c-b2da-70216a154326.md) · *ft*

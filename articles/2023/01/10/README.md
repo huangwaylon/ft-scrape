@@ -1,23 +1,26 @@
 # 2023-01-10
 
-133 articles · [January 2023](../README.md)
+144 articles · [January 2023](../README.md)
 
 - [Letter: Don’t overlook benefits of innovation and reform](8a20df54-dfd4-41be-992a-2a4cde7a282e.md) · *ft*
 - [FT Crossword: Number 17,301](9ea57da7-6fb7-46af-a599-1cc718728d8b.md) · *ft*
 - [Philosophy class: The start-ups seeking a cure for old age](e37bc4eb-e01c-4a2d-944c-f3bca5ce0dc2.md) · *ft*
 - [Letter: God’s work continues through old churches](cbdbe360-241c-4a78-8a8e-4e2476fa7e26.md) · *ft*
 - [The Toshiba harbinger for private equity](3b8ec880-3695-4355-a2b3-f005cf15779e.md) · *markets*
+- [Letter: Central banks can help restore trust in crypto](b6c9d773-e26f-47b0-8d6a-78c542cc8812.md) · *ft*
 - [Christmas spending fails to keep pace with UK inflation](17d097ff-528c-4015-89a0-6e05e9232aa1.md) · *ft*
 - [Letter: A rounded financial education involves more than just maths](7e394c02-0166-45a4-b534-6bed3f652514.md) · *ft*
 - [Toyota leasing unit warns of ‘unprecedented’ challenge to boost EV sales](d4bec71c-c787-4a76-b479-01ac63f5a427.md) · *ft*
 - [Lack of snow in unseasonal weather threatens Alpine skiing](e1055cfa-5045-426c-82e6-21f7f3f09c0a.md) · *ft*
 - [China’s Covid patients face medical debt crisis as insurers refuse coverage](c049eb2d-4455-4ed3-b775-2c6818ec5737.md) · *ft*
+- [Potentially classified documents discovered at Biden think-tank office](df1effb2-a3c3-47da-8e29-52492afa23a1.md) · *ft*
 - [Virgin Orbit shares sink after rocket ‘anomaly’](f7003150-436f-42c6-84e7-81b792d23758.md) · *ft*
 - [Pfizer gears up to make Covid drug Paxlovid in China](c7bd523e-54e1-46b6-ae27-10e75f7b5db0.md) · *ft*
 - [Pakistan secures more than $9bn of pledges for post-flood recovery](a96fbd92-2148-4520-9e89-31becab61304.md) · *markets*
 - [UK government set to miss SME procurement target](9cdfa44c-2c3d-4b93-bd60-781c9187cb0d.md) · *ft*
 - [UK still ducking the issue on gas storage](d4e9b2d0-6eda-4ba8-bbd5-5b01ed349b05.md) · *ft*
 - [The pursuit of profit with purpose requires patience](e136ffd9-56f5-4645-bec2-edf021fa46c4.md) · *technology*
+- [Young, gifted and broke — navigating the cost of living crisis](f700d8f6-784f-4809-9848-48884be5d030.md) · *ft*
 - [White House under pressure to expel Bolsonaro](4d505695-7597-4713-880c-50fe4e14e31d.md) · *ft*
 - [Bootcamp, but make it Positano](26f3a65a-d616-407e-82b3-d5c32992fdf5.md) · *ft*
 - [Vale weighs offers for stake in base metals business](b03bc946-73da-44d5-8d9e-5541ddb5038b.md) · *markets*
@@ -28,11 +31,13 @@
 - [The spy chief behind a $240bn corporate empire](674632c0-7ab5-486d-8cc2-4b024d2b04ab.md) · *ft*
 - [Bob Diamond says digital currencies to have ‘very important place’ in finance](16089458-3aa9-4f20-82ec-4de47b4b2dd4.md) · *markets*
 - [The Creative Act by Rick Rubin — a self-help manual to unleash the musical artist within](252b2c02-f6a8-4ade-a563-eefb30826ca5.md) · *ft*
+- [Xi Jinping’s plan to reset China’s economy and win back friends](e592033b-9e34-4e3d-ae53-17fa34c16009.md) · *ft*
 - [Where — and how — to make the best of artichoke season in Rome](da0e0318-c8fa-41f2-b686-0dce395e1371.md) · *ft*
 - [Private jet business booms despite commercial airline revival](efd7a9d4-0ce4-413a-8f8b-b7f64cd37bef.md) · *ft*
 - [Solving UK strikes is not about winning the argument](64b62139-a994-418f-a803-402b0686e85d.md) · *ft*
 - [Shareholders bring US abortion battle to the boardroom](28350e88-119b-488c-8aa4-97489926ec21.md) · *ft*
 - [Where regulators could reform Wall Street in 2023](11452e93-acd2-451b-8a78-3a9a49e0c209.md) · *markets*
+- [Barclays joins forces with insolvency specialist to chase Covid loan money](dd3d9a40-96d1-4b34-a6c7-b5e76b843103.md) · *ft*
 - [Energy crisis and inflation help push Austrians towards far right](b2f3894e-1bf2-465f-ac4b-d3e71d6ab685.md) · *ft*
 - [Joint Nato-EU declaration enshrines ‘importance of the transatlantic bond’](a3a1e57a-25fe-43c0-9eab-d1579c125cde.md) · *ft*
 - [White House under pressure to expel Bolsonaro](b35484eb-5cbd-419f-b688-5943404c6836.md) · *ft*
@@ -42,6 +47,7 @@
 - [Olam explores listing agricultural arm in Singapore and Saudi Arabia](1e0733a9-9da9-4d35-a343-0e2770023966.md) · *markets*
 - [Electricals retailer AO boosts profit guidance](3404cc6d-3756-4443-aecb-af64141cd37c.md) · *ft*
 - [The Mark Twain of cartels](d235a4e5-1231-451f-8665-81695e7c4261.md) · *alphaville* (markets)
+- [UK recruiter Robert Walters warns of hit from slowdown in US tech jobs](f8648a28-30ff-4bf8-8e53-d640e0b1535c.md) · *ft*
 - [US greenhouse gas emissions rose again in 2022 despite climate goals](3459ec6c-6f0b-4b23-9bce-122609b188e0.md) · *markets*
 - [Further reading](6089a39d-8d5b-4fd9-9a83-9444038e5954.md) · *alphaville*
 - [US stocks advance as investors await inflation data](c7e6b759-cb16-42fa-a9b7-6a590c02b908.md) · *markets* (equities)
@@ -60,9 +66,11 @@
 - [ProShares draws record inflows as investors bet on volatility](38255fae-55c2-477d-b695-00d440cc27ba.md) · *markets* (equities)
 - [Spare by Prince Harry — complain and explain](d805d715-6138-4336-b806-145e9a03c9f0.md) · *ft*
 - [Bank of England criticises UK banks’ risk management systems](4758200d-4356-47f8-a8c3-8eee21b79ba8.md) · *markets*
+- [Fund manager Terry Smith blames central banks for poor performance](d7ab828e-ebc9-4b7e-9301-fd023019f780.md) · *markets*
 - [New generation takes on France’s longest-running hip-hop dance festival](b247babc-9f95-4e97-b934-ab765eddbeec.md) · *ft*
 - [2022 was fifth-warmest year on record, finds climate report](53e2b7e0-7de7-4c23-9c41-2084c37b7179.md) · *ft*
 - [$100 a barrel oil looms again, analysts say](55e3c21f-9421-4e91-b8b6-c0ed8ed3a876.md) · *markets*
+- [Hype around quantum computing recedes over lack of practical uses](d64e45b4-692a-429e-bc64-146303ec7fdf.md) · *technology*
 - [Coinbase to slash a fifth of workforce as crypto crisis deepens](03f0aada-961b-46af-86e2-ebace64728e8.md) · *markets*
 - [German carmakers signal easing of supply chain woes](d505eb80-4f29-413c-96ff-00d592175421.md) · *ft*
 - [Amazon plans closure of three UK warehouses as it cuts costs](8c4c73ab-754b-4611-93c8-93f8781373dc.md) · *technology*
@@ -72,6 +80,7 @@
 - [BioNTech buys UK AI start-up InstaDeep in £562mn deal](6670acad-8a5b-4c4a-b6a8-48dc307b6d4d.md) · *technology*
 - [World Bank warns global economy on ‘razor’s edge’ of recession](0012b878-cdcd-446e-8c0c-c008709a11c1.md) · *ft*
 - [Chief of Digital Currency Group defends record amid call for sacking](4d211526-c395-4378-bd5a-dbe653b64fc1.md) · *markets*
+- [Misfiring war in Ukraine creates potential for Russia’s disintegration](d66c61e8-8511-459a-9116-70703ff2471f.md) · *ft*
 - [LME/Nickel: bad data fostered bad decisions at chaotic metals market](ea3a3df4-042e-4562-bff9-5c6e49173fdf.md) · *markets* (lex)
 - [At least 17 killed in Peru as anti-government protests intensify](4e1b33ee-5460-4bb4-b60d-bd80d804ac2f.md) · *ft*
 - [Robert Walters: earnings cycle suggests hard work is still to come](64bedbca-164d-4fa8-b735-7f7711fb25f6.md) · *lex*
@@ -96,6 +105,7 @@
 - [Ukrainian troops to travel to US for Patriot missile training](105b987e-9234-44e3-bc24-863913ee417c.md) · *technology*
 - [Former Donald Trump executive Allen Weisselberg sentenced to 5 months in jail](4c22479f-7a7d-4af7-8d08-5c2be067924d.md) · *ft*
 - [Ambulance workers to strike as tensions with ministers flare](2f1937d3-6eff-4e64-be85-712ac270bb46.md) · *ft*
+- [Four US senators question Sullivan & Cromwell’s role in FTX bankruptcy](f760ae83-9802-4f12-a90b-c37773b1616c.md) · *markets*
 - [FirstFT: Goldman employees await their fate](0eba8e9d-f8fa-4bea-ac34-2e0553ba926d.md) · *martin-wolf*
 - [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](08b02698-e3d2-4db7-bdc7-6d3d2f6d2680.md) · *ft*
 - [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](08e8cdfe-a4ea-4d24-b7a9-34b5c5153cdc.md) · *ft*
@@ -123,6 +133,7 @@
 - [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](a0805844-a093-4d3d-a388-d38b2194ecc9.md) · *ft*
 - [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](a871f14b-1292-4b2a-839a-d81e1138f1a4.md) · *ft*
 - [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](b2a41bf9-f7ea-4da5-867e-621f9281d8a0.md) · *ft*
+- [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](c0808d08-7c57-49fc-b50d-4e3055ed28e9.md) · *ft*
 - [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](c0c91701-fed1-456a-932e-2ab6eeed42a6.md) · *ft*
 - [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](ca647593-d832-47fe-a9e5-69646f748723.md) · *ft*
 - [Live news updates from January 11: Goldman Sachs makes job cuts, UK plans to send tanks to Ukraine](d1070610-e91d-422b-9548-cbce619df89d.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-01-26
 
-121 articles · [January 2023](../README.md)
+133 articles · [January 2023](../README.md)
 
 - [Letter: Be warned — transparency on pay causes more misery](93514ad2-e087-463a-b624-5cabd48909d4.md) · *ft*
 - [Amazon workers take industrial action for better pay and conditions](2759bd2a-4c58-4a87-a775-fbe160b6e02f.md) · *ft*
@@ -28,6 +28,7 @@
 - [George Takei stars in Allegiance, a gripping musical about Japanese internment — review](4d4189c5-a533-4667-a3d2-46686bc88c5e.md) · *ft*
 - [The end of Chinese lockdowns and the reopening of trade](179a4641-2de1-4180-91d6-1e9613117466.md) · *ft*
 - [Five stars for The Fabelmans — Spielberg’s Oscar-nominated memoir of his youth](6d0643a7-991d-4981-84c0-8f20a74c499d.md) · *ft*
+- [Reasons for scepticism over Swedish rare earths find](b9ec0bee-af4c-44a6-8b07-19786b780594.md) · *ft*
 - [US economy beats expectations with 2.9% growth](fbba8bba-b96b-498e-884c-fdd7be1b102f.md) · *ft*
 - [How Biden’s climate law is charging US green spending and provoking Europe](6d43e8be-9b93-4430-b4d7-fe74fafe2835.md) · *ft*
 - [Franklin Templeton: an old-school stockpicker tries to reinvent itself](be489976-f393-4b11-a407-5fdf87540bcb.md) · *markets*
@@ -37,12 +38,14 @@
 - [Tesla sees a bumpy road ahead](08790630-8d8d-41c6-8523-837fb7ff5aeb.md) · *ft*
 - [Can Hindenburg take down Asia’s richest man?](1127bf47-9077-4148-b313-d6e4e75f5e2f.md) · *ft*
 - [Tesla sees a bumpy road ahead](e8a96770-a71d-4f56-9b74-ed7ecd625c6d.md) · *ft*
+- [Further reading](b690249e-41ad-49f1-ac20-0870257c66e9.md) · *alphaville*
 - [The magic of an SDR-denominated bond](60a9e577-0bd3-4898-ac18-6ea9ff3573dd.md) · *alphaville* (markets)
 - [Supply chains shifts and splits](2f8985cf-a13d-4618-9824-13a75c9555a3.md) · *technology*
 - [Sacked to the future](ea4347de-6224-478a-964a-b8f5d270dd8e.md) · *alphaville* (technology)
 - [Philippines records strongest economic growth in more than 40 years](bae5919d-f8eb-4b40-87b4-9f8e769615d2.md) · *ft*
 - [Why Trussonomics was doomed: Tories cannot stomach spending cuts](29e6a376-c45e-4fd2-802e-c160b58fa37c.md) · *ft*
 - [Wall Street stocks rise after data show US economic resilience](38785227-bfcb-4558-b53e-261114a847f6.md) · *markets* (equities)
+- [Toyota chief Akio Toyoda to step down as world’s biggest carmaker wages EV battle](11e4e53e-d4b0-4de3-b4eb-28c97b52b0a1.md) · *ft*
 - [Kyiv rocked by explosions as Russian barrage targets cities across Ukraine](715854a4-eebe-4249-8c39-d0e9229c100a.md) · *ft*
 - [Lessons of lost worlds](311c58fc-f572-4421-a7db-b2477ed99a56.md) · *ft*
 - [The North Circular’s Ace Cafe is destination dining for the authentic British fry-up — restaurant review](a20e0a48-4d3a-4351-bfad-46a7d2111011.md) · *ft*
@@ -61,10 +64,12 @@
 - [Capital Group appoints Mike Gitlin as new chief](dcb42634-14ac-4641-a818-ce2056d4a957.md) · *markets*
 - [Royal Mail takes £200mn hit from postal strikes](8c68dc3d-c28b-48ca-92b9-6c0b6b907fdd.md) · *ft*
 - [In times of crisis, quant analyst recommends quant](1f4515b0-5465-4766-acc5-a13026c5f3eb.md) · *alphaville* (markets)
+- [UK productivity in third quarter of 2022 barely higher than in 2019](b9495003-c630-4ee4-83aa-e9c144c92f39.md) · *ft*
 - [Pressure mounts on Nadhim Zahawi over his tax affairs](da33add9-897d-478a-8cd5-3b426ed13066.md) · *ft*
 - [UK food and toiletries face scrutiny over ‘green’ claims](96b0125d-6a93-46ba-aee8-ac5ed83eea95.md) · *ft*
 - [Party City: volatile helium costs forces retailer to rethink its business](520865c5-86f9-465b-9632-bd2a94a2e7d5.md) · *markets* (lex)
 - [On Savage Shores — overturning Columbus’s ‘discovery’ narrative](136be94f-3721-4f54-a5df-319cf9c868cc.md) · *ft*
+- [Smile, you’re on USD](0e158590-4388-4e4f-966f-3cf795a9183a.md) · *alphaville* (markets)
 - [Shell reviews UK and EU household energy supply businesses](d06c0b3d-1af2-4a96-b607-f5c9db92b76d.md) · *ft*
 - [LVMH lifts dividend as record profits defy downturn](ec74790b-761c-475d-97ef-97c90bde08ea.md) · *ft*
 - [The Fed finds itself in a nasty hole](44289101-b03f-4c84-b50b-0e6969b0a17a.md) · *markets* (gillian-tett)
@@ -75,6 +80,7 @@
 - [3i: market discounts toppy valuation for European retail investment](704a1f1f-ac5e-49c2-99e2-4c28f030c0df.md) · *lex*
 - [US designates Wagner a ‘transnational criminal organisation’](99ac07c6-7b1e-4e27-a18f-bf80fc502cec.md) · *ft*
 - [Vanguard’s net inflows fall by half to $151bn](9051a45f-c7f4-411f-bc12-aaea4bc21920.md) · *markets*
+- [US dollar hits reverse gear as Fed cedes rate-rise ‘driver’s seat’](84e98e21-0c89-486b-8ec9-b4c56c8af129.md) · *markets*
 - [Israeli forces stage deadly raid on West Bank refugee camp](ea0e4301-bfb4-432a-9512-fb4a9d1e768b.md) · *ft*
 - [Russia bans largest independent news website Meduza](bae1d751-f032-4662-a346-873c91740472.md) · *technology*
 - [South African Reserve Bank cuts forecasts after blackouts hit economy](dda4ab82-0af2-482e-80eb-a2980978e94c.md) · *ft*
@@ -95,14 +101,20 @@
 - [Intel’s weak guidance points to more trouble ahead for US chipmaker](8e1d1867-cf12-43f0-a4c5-763446646dc1.md) · *technology*
 - [Bed Bath & Beyond says it received default notice from JPMorgan](9d44cb8c-f296-4a63-8ad7-5352689c24d9.md) · *ft*
 - [Jeremy Hunt to defy rightwing Tory MPs by rejecting calls for Budget tax cuts](1377df71-4f36-49b3-9467-2ed5ee0a9a49.md) · *ft*
+- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](0ae516b1-ed72-4912-bf54-330f97f9ad39.md) · *ft*
 - [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](0b062bbc-ab9f-42c6-b6b0-50bfbd65db92.md) · *ft*
+- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](105080cd-55a8-4481-9384-1f0b82e7e46c.md) · *ft*
+- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](11cdbdd3-0994-4d58-9948-371ea3da0c9d.md) · *ft*
 - [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](1711750a-599b-4149-ac8d-537dd11773be.md) · *ft*
+- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](1852d00a-19d5-4e2c-af07-71298eb428f8.md) · *ft*
 - [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](20884c05-56e8-4dae-8f8d-d2c678ad08aa.md) · *ft*
 - [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](215d7710-1b9f-42f0-9b2b-d0ef89308df3.md) · *ft*
 - [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](27e69362-cc0a-4cc7-a6ef-0830aad011d0.md) · *ft*
 - [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](31eef610-73d5-4986-96e2-ae66841dd6a2.md) · *ft*
 - [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](3b10c8d2-e133-4635-801b-69257f3bb63b.md) · *ft*
+- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](443f04fd-ce5e-4547-9e3f-c28b61b0a0a2.md) · *ft*
 - [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](457fc151-b90b-42ad-8c19-2a0853f21a37.md) · *ft*
+- [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](582d0c97-e5f4-4a69-bb15-0ead382f2797.md) · *ft*
 - [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](5beba556-1de5-4a2c-94da-2f9091fa90d1.md) · *ft*
 - [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](5bfcf860-04a2-44c1-98b5-4d7f5bc3da69.md) · *ft*
 - [Live news updates from January 27: US consumer spending softens, Goldman’s CEO takes 30% pay cut](5ef22086-3849-4d12-a301-eb4d44e2d17d.md) · *ft*

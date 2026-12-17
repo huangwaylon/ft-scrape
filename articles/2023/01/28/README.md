@@ -1,13 +1,15 @@
 # 2023-01-28
 
-29 articles · [January 2023](../README.md)
+33 articles · [January 2023](../README.md)
 
 - [FT Crossword: Polymath number 1215](c5be216e-0696-4f07-a99b-beef12113e5c.md) · *ft*
 - [FT Crossword: Number 17,317](42a4116a-9755-48d6-b005-942493ed8f89.md) · *ft*
+- [Prosecutors ask court to ban Sam Bankman-Fried from contacting FTX colleagues](9c09fede-e75a-45fc-a3ef-5a64aebb2de1.md) · *markets*
 - [Netherlands and Japan join US in restricting chip exports to China](baa27f42-0557-4377-839b-a4f4524cfa20.md) · *technology*
 - [Frame co-founder Erik Torstensson talks taste](5a8d1b23-9266-407d-8581-1a12de2e365c.md) · *ft*
 - [When the BBC put cameras into viewers’ hands](bafc452f-b843-49e0-b7a3-a01187c6290a.md) · *ft*
 - [Football’s multi-club owners start to feel growing pains](c988ede0-1aef-45da-8879-59f861a3811f.md) · *ft*
+- [Austria finally fell in love with red wine. It wants you to do the same](82b92338-e588-4300-9629-402da479fff5.md) · *ft*
 - [Rollout of overseas power link leaves UK reliant on neighbours for energy](d2652702-1100-47c9-ae62-e562806bb154.md) · *ft*
 - [Carbon counter: heat pumps are a greener, costlier option](9409212a-8b60-481a-9bce-fd42f9d614f8.md) · *lex*
 - [Across Iceland, in the footsteps of WH Auden](c733d3d8-7954-4bdd-bdd0-be50e8ccd53e.md) · *ft*
@@ -26,6 +28,8 @@
 - [EU and US step up pressure for a Kosovo-Serbia settlement](9f2ffa10-0cf7-447c-b0bb-61c1cbc3d74a.md) · *ft*
 - [Kering picks Italian designer as Gucci creative director](541e7cba-5b9c-4159-8441-c82f8e1562c5.md) · *ft*
 - [Flybe cancels all flights after entering administration for second time](ae9d23ff-7270-4f91-8dfc-964aee48771a.md) · *ft*
+- [China’s comeback turbocharges base metal prices](6fe0849d-7253-4f3a-b901-a6638ccda21e.md) · *markets*
+- [Climate graphic of the week: Northern Asia suffers extreme cold](15f078eb-12c5-46fd-a6d0-2e1c5c5f9aa3.md) · *ft*
 - [Britishvolt collapse prompts calls for shake-up of UK subsidy policies](65515ed1-b887-495e-af34-ff9ba86ceeb2.md) · *ft*
 - [UK tech start-ups hasten overseas expansion after R&D tax cuts](f9b8a08a-2e98-4e10-9dd1-188d30408c36.md) · *technology*
 - [Republicans vow to probe US banks and asset managers’ ‘ESG agenda’ in Congress](cd226411-f0db-4027-90cb-f067381817fa.md) · *markets*

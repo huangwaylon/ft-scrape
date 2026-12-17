@@ -1,19 +1,81 @@
 # 2023-02-15
 
-15 articles · [February 2023](../README.md)
+77 articles · [February 2023](../README.md)
 
 - [Letter: Republicans could win in 2024, but not with Trump](358f09c6-7a86-456b-9ece-48b596b88c62.md) · *ft*
+- [FT Crossword: Number 17,333](674c3da0-e9e8-4cb0-9acf-9202e610f387.md) · *ft*
+- [Letter: Groundless assertions about a trusted profession](444b411b-01f1-469b-a65f-6be3d4c04a4d.md) · *ft*
+- [Letter: Big Oil should make way for those who can deliver](11c6b2cc-3010-45c6-8f66-039a737ed218.md) · *ft*
 - [Letter: How a Lucy chatbot can call out corporate-speak](37fe5ed5-469f-48c1-ab47-a5b92bff452e.md) · *ft*
+- [CanSino says vaccine demand down after China’s mass Covid infections](b201dc98-2187-43de-817a-c9a3d0d981b9.md) · *ft*
+- [SoftBank’s future rests on Arm](3b415060-13f1-4248-9d36-fe6c2bf0c879.md) · *technology*
+- [UK equalities watchdog ‘satisfied’ with Labour action on antisemitism](1d7583e3-b20b-40a1-b040-9398c1eedc67.md) · *ft*
+- [Letter: No substitute for experience if UK wants tech entrepreneurs](08a06d9b-c6a6-4aaf-a0c8-890bf04bf0bf.md) · *ft*
+- [Europe’s Big Tech trust buster](45857293-366a-4347-96dd-f5a37fbc6385.md) · *technology*
+- [Strong dollar fuels wave of emerging market currency devaluations](fcec3adf-e31f-47d6-b846-d956dae17091.md) · *markets*
+- [$50bn credit fund caught on both sides of distressed debt dispute](86041f8f-b6ad-42d8-96c7-9348134e5e11.md) · *markets*
+- [‘Eating your young’: US airlines poach pilots from regional affiliates](70f0805c-18ed-49d6-9d89-aabb0ea36324.md) · *ft*
+- [Military briefing: Russia prepares Ukraine spring offensive](164360c3-1b37-46c9-b26a-4444d2045eef.md) · *ft*
+- [Syrians left to fend for themselves as earthquake relief fails to materialise](4ee695f6-15ee-4670-8f9f-a3a911705c06.md) · *ft*
+- [NGOs accuse EU’s lending arm of due diligence failings](cdda4973-3957-45c2-b3ff-dc80218323de.md) · *ft*
+- [Donatello: Sculpting the Renaissance, V&A review — exhilarating glimpse of Florentine master](cd769105-b0b4-4117-99ee-b0675c85af17.md) · *ft*
+- [Ukraine claims Russia using balloons to distract its air defences](3e9dc50b-a52d-4a78-b7a4-e1367ef6ed8d.md) · *ft*
 - [Ireland scraps scheme offering residency in exchange for investment](00c75b49-4390-4c08-a4d0-529b6d7d2942.md) · *ft*
+- [Dispatch from northwest Syria](87de3090-7b0a-4270-81b6-9352a251d5ba.md) · *ft*
+- [‘We are for peace’: Latin America rejects pleas to send weapons to Ukraine](fc8d51c8-5202-4862-a653-87d1603deded.md) · *ft*
+- [The $10bn telecom takeover brewing in Latin America](5a4d5b90-2b3a-4e06-afa8-73a3eefa8ca5.md) · *ft*
+- [The goods inflation warning](d2871655-30ad-4a60-98ff-57e5e960a6dd.md) · *unhedged* (markets)
 - [Barclays’ guidance disappoints as bank cuts bonus pool](0c97d93a-bdb1-48a3-8179-b6cbef1f0b4e.md) · *ft*
+- [Further reading](fd1acd9b-71a9-4ea6-a607-da8b9664c7f9.md) · *alphaville*
 - [Billionaire Jahm Najafi set to launch $3.75bn bid for Tottenham Hotspur](c3795725-eb77-4681-848d-20c37c990386.md) · *ft*
+- [EU to hit Russia with trade bans and tech export controls worth €11bn](0d3babcf-e047-4b5f-bb0f-1c3011bb96e0.md) · *ft*
+- [Hargreaves Lansdown head defends strategy after founder’s criticism](fe8804f0-ce44-46ea-888d-7cb312d53f57.md) · *ft*
 - [Anywhere but here — an Amy Hwang cartoon](0bc88ad2-b922-46f7-8424-1bf7728ab08b.md) · *ft*
+- [ASML reveals intellectual property theft by China employee](b686c84a-8d5f-46dc-af67-90cbf635170a.md) · *technology*
+- [Pork meatballs braised in sweet and sour cabbage — a Honey & Co recipe](fb6f522b-a149-4ca4-9db4-69465afa24f6.md) · *ft*
+- [Kering sales hit by weaker Gucci performance in China and Balenciaga controversy](4b05e651-ed20-47b4-9a6f-5e632ebe8fc1.md) · *ft*
+- [New EU law ratchets up corporate deforestation risk](5b8bd9eb-7104-41d4-86c1-475bc7723069.md) · *markets*
 - [EU set to investigate Amazon’s $1.7bn purchase of Roomba-maker](b05a1260-ee5a-4ac8-9a34-31cdb8104cf1.md) · *technology*
+- [The Republicans have an acute Trump dilemma](ab8b9805-6a46-4824-9827-45a2099116cc.md) · *ft*
+- [TSMC: Bearish Hathaway’s getaway puts crack in the mirror trade](713ed999-6378-4f60-a4e4-c8d29bec76e2.md) · *lex* (technology)
 - [UK police vulnerable to Chinese spy equipment, says watchdog](4e528f1f-1558-40a6-b9c3-5ccb02d1e0c2.md) · *technology*
+- [China’s elderly protest against health insurance reforms](49430f0f-440f-4f36-aa77-3c433db4a2be.md) · *ft*
 - [Capricorn terminates NewMed merger after activist pressure](4d29c69e-d94d-4d6a-823e-b139975f300e.md) · *ft*
+- [Nicola Sturgeon had run out of ideas on Scottish independence](40b11dcb-f0df-44d6-be07-207b09528c02.md) · *ft*
+- [Lessons from a disaster: building homes for an earthquake](67a83b8f-fc04-4e96-88b0-c4f89c9eabbf.md) · *ft*
+- [The Vatican and the moral conundrums of AI](40ba0b91-7e72-415b-8ac6-4031252576cc.md) · *technology*
+- [En pointe! The best ballet flats](aea484ca-e5f9-4684-bfa3-5568ef2fbe1c.md) · *ft*
+- [Hargreaves Lansdown: co-founder is right to call out costly tech tilt](df944734-04aa-4557-9805-678851653a6e.md) · *lex*
+- [Sterling drops as inflation data points to Bank of England pause](5b0daf81-8bf1-4029-b6b2-23b75592b98d.md) · *markets*
 - [Human Rights Watch demands full reparations from UK and US for Chagos Islanders](19d5d97d-59b9-409f-87d1-39547fd3834a.md) · *ft*
+- [Xinjiang governor cancels Brussels and London visits after outcry](a79d2e2f-102d-43b2-aa9a-851ad50679d6.md) · *ft*
 - [Inflation data adds to evidence price pressures are abating](b0992816-7408-4083-b63b-facc852fd141.md) · *martin-wolf*
 - [Sturgeon’s exit does not remove threat to the UK union](c03eb4a1-17aa-4bff-af1f-b518be60df4d.md) · *ft-view*
 - [Scotland’s independence movement faces strains as Sturgeon exits](bbc13407-6286-43e5-9d22-6dc296c7aa9a.md) · *ft*
+- [Sam Bankman-Fried’s bail guarantors included former Stanford Law dean](347e2d5c-b146-472d-bbd1-3793300dd79b.md) · *markets*
+- [World Bank president David Malpass to leave early](d9e3f0c5-007c-49c0-8efb-3f16be00f300.md) · *ft*
+- [New SBF bail docs just dropped](8602b8af-64e3-40f6-b61c-26d0cac51f51.md) · *alphaville*
+- [FirstFT: CBO warns US government risks default as soon as July](e670b020-934c-44ed-a9bd-ce35d41bfc6c.md) · *ft*
 - [Thai pandemic borrowing binge prompts calls for repayment delays](4e9e6e11-cfd8-472e-95bc-bfd2673b1e15.md) · *ft*
+- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](122e9c68-627b-4feb-9fb5-2598f993f3ad.md) · *ft*
+- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](140e9c8d-6b0d-4826-99d0-cc0879779e12.md) · *ft*
+- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](18cfce8d-0675-4a9e-9d8d-cb16fd986d8b.md) · *ft*
 - [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](1df72fe4-c856-4746-abda-94369ec1771a.md) · *ft*
+- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](2fb7d65e-8f42-4a2b-bd58-ee442541746c.md) · *ft*
+- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](3b79d999-fd4d-4e96-a165-683913e6c640.md) · *ft*
+- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](3dd7a3c5-0bf6-4c58-b7ec-dfd09b9a2a99.md) · *ft*
+- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](5455af5f-70d1-4b22-ab55-b75178b691c4.md) · *ft*
+- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](5535d3a7-38a5-4ad8-9b28-1a803197b5aa.md) · *ft*
+- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](59a4b263-5f5f-4904-97fd-05e42774cfd0.md) · *ft*
+- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](5b8cc715-e0bc-44e0-95f5-5f73351d440a.md) · *ft*
+- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](aab5b692-6d63-45c0-a89c-d430a212c3d4.md) · *ft*
+- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](afe5fee5-8f1f-461d-b7b9-2ae0a25dbd91.md) · *ft*
+- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](bca25368-7dc3-445b-94fe-4b8d00993c77.md) · *ft*
+- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](c216bf0b-5151-413a-b820-2ef52ffa1f01.md) · *ft*
+- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](c65c720d-0691-4e6a-a087-29fc80bd4735.md) · *ft*
+- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](c6c33305-c6ec-49ad-b3d4-6122ee30dcf5.md) · *ft*
+- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](cabf49cf-da22-4661-8124-65328fd58484.md) · *ft*
+- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](eb0f8691-3b4f-4889-9863-7caabc5129ae.md) · *ft*
+- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](ebe1116b-7e45-410e-8c26-0b9879a4200b.md) · *ft*
+- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](f1e96892-2932-41e7-97b8-e57a88c3a307.md) · *ft*
+- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](f25153a8-5139-47b3-b824-a19d3b693b68.md) · *ft*

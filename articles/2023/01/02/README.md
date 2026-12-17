@@ -1,14 +1,16 @@
 # 2023-01-02
 
-77 articles · [January 2023](../README.md)
+79 articles · [January 2023](../README.md)
 
 - [FT Crossword: Number 17,294](e4aee3d2-03b7-4144-b271-9474aea19565.md) · *ft*
 - [Hong Kong home sales drop to lowest level since 2008 financial crisis](9c595e08-fa26-453c-a91b-ee9412f741ce.md) · *ft*
+- [Japan to offer families ¥1mn per child to leave Tokyo](56d754c7-729d-46c3-8410-1f71c28d8935.md) · *ft*
 - [Taiwan counts on military conscription reform to deter China invasion](c8762364-da8f-4543-a440-1ea72ccfabbf.md) · *ft*
 - [Make work better in 2023](24b26c43-3167-4e41-8d99-909ecb297dd7.md) · *ft*
 - [The business of being Dr Barbara Sturm](a428d6cc-217f-418f-b5a3-3b9afd20859b.md) · *ft*
 - [Hollywood talent agencies seek new deals tied to Netflix ads](c31e104d-0154-4508-b4c2-5c0d643bd9ae.md) · *technology*
 - [Black America’s record employment gains at risk as Fed tightens rates](1e5432a6-a32e-403a-b0f6-c85db854b7ca.md) · *ft*
+- [Running with the pack: the rise of canicrossing](64bf95f3-f4fc-4928-b77b-d3dcee57b30c.md) · *ft*
 - [European asset managers use ‘subadvisory’ to crack the US market](c6756631-706f-4d18-96f5-bfdd66c2554f.md) · *markets*
 - [Brussels plans energy market overhaul to curb cost of renewables](9c92f25d-26ee-40ae-b043-eb6cd7a22211.md) · *markets*
 - [Flink hits €400mn in sales as German grocery app seeks to narrow losses](799ea00d-e01c-4e20-8411-4339cf50a03e.md) · *technology*

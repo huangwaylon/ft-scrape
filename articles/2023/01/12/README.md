@@ -1,6 +1,6 @@
 # 2023-01-12
 
-144 articles · [January 2023](../README.md)
+146 articles · [January 2023](../README.md)
 
 - [FT Crossword: Number 17,303](cc158777-c7b6-4cce-9b6f-8b66055958b5.md) · *ft*
 - [Letter: US voters have had enough of Republican histrionics](396f146c-762f-4620-ac11-9181fd4c0e73.md) · *ft*
@@ -40,8 +40,10 @@
 - [The uneasy US housing stalemate](ec6d673f-2c49-4ec6-ae72-6ab2e5e1f865.md) · *alphaville*
 - [Japan, inflated](d1c0f553-3988-4cca-bc2f-bff2248683a8.md) · *unhedged*
 - [A PlayStation on wheels and China’s battle of the platforms](56c0ec88-e797-4fe6-a750-7882b87f1907.md) · *technology*
+- [Abu Dhabi oil chief appointed president of COP28 climate summit](fbe791c6-f6f2-4602-892c-8261ef34bedf.md) · *markets*
 - [Centrica forecasts near eightfold rise in earnings after energy prices soar](2a1c0de7-d2e0-44aa-8265-bc3bafb1e354.md) · *markets*
 - [TSMC gives cautious outlook despite strong earnings](077f9665-4fd1-4c3e-aae6-b3fe4071e503.md) · *technology*
+- [UK inflation may not have peaked, warns Tesco chief](fcf765a1-133b-44f9-8adc-ad0c9a2fd17f.md) · *ft*
 - [Sunak and Starmer are scarred from their defeats by populists](9c849696-95b8-4427-bbd6-893fd0467880.md) · *ft*
 - [Nigeria’s $53bn wayward means](39a7f29c-3c5b-449d-8eb7-b26cf842748d.md) · *alphaville*
 - [Ubisoft shares plunge after forecast cut](626c9535-bf43-4d91-9626-baf2f0a6c0fd.md) · *technology*

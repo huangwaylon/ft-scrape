@@ -1,55 +1,116 @@
 # 2023-02-06
 
-51 articles · [February 2023](../README.md)
+112 articles · [February 2023](../README.md)
 
 - [Letter: Oxford-Cambridge cluster report was incomplete](6ac7839f-3ee9-49d2-ad5e-5cd7369aefca.md) · *ft*
 - [FT Crossword: Number 17,325](ccb5080f-7836-429c-b16d-4cc9b58c6329.md) · *ft*
+- [Letter: Americans should know a bargain when they see one](8d044eb8-1031-4e0e-8f79-362129f4a395.md) · *ft*
+- [Letter: Republicans use ‘woke’ as part of dog whistle politics](176c3cbb-19e9-40a6-b95c-9467149d3223.md) · *ft*
 - [China’s military keeps rivals on edge with balloon strategy](8a2c77c3-58cc-471d-a187-1823faa4f1b6.md) · *technology*
 - [Unions and ministers trade recriminations ahead of biggest NHS strike](d7d3cbc8-c2eb-42d4-b70c-e8aa3541ba5e.md) · *ft*
+- [MPs take aim at ‘flawed’ plans to reimburse scam victims](96a51132-db2d-469f-ad09-cdd4ff44b043.md) · *markets*
 - [Letter: Beyond the Fringe](d02c41b6-468d-4030-8e33-b1a1b2b0923d.md) · *ft*
 - [EU deforestation law triggers ire of its trading partners](c2f2eea9-1eb5-478f-ac53-5666776c0a35.md) · *markets*
+- [Letter: Brexit has lowered the tone of UK public discourse](abd45445-10bf-48cb-8165-79627d53b33f.md) · *ft*
 - [Letter: Enough of photo-ops, it’s time to roll ‘down’ sleeves](4ed73976-0561-4437-a6a5-69273fcc691e.md) · *ft*
 - [FT Film: Capture — notes for schools](639add39-2119-44a7-aa86-7185494a35cf.md) · *ft*
+- [Letter: China is the key to unlock Zambia debt restructuring](0f060857-3484-4662-bf33-2183bb115d74.md) · *ft*
+- [Letter: Reeves may be right about ‘the years of Tory failure’](2fef9d28-7392-4f9a-9852-3e9880f288bf.md) · *ft*
 - [Letter: Governments spurn families’ role in education at their peril](cb119717-594f-4ac0-8838-492963d1678c.md) · *ft*
+- [Sixth Street among firms preparing bid for German football media rights](71e9f45d-bedd-4db9-8de7-566ffe73d998.md) · *ft*
 - [‘You’re a founding partner having a fling with a staff member. How can you not see a problem?’](906d6859-1cd0-4bb9-9d2e-01adef5ade5f.md) · *ft*
 - [Management research: why are so few of its ideas taken up?](7cf1deb9-f8dd-498e-9cab-e8bf3a615ee9.md) · *ft*
+- [Pension schemes advised to sell LDI funds after gilt chaos](b06f5a77-f8de-4d02-a307-5ec07a7494da.md) · *markets*
+- [Renewables groups sound alarm over UK grid connection delays](bc200569-cb85-4842-a59a-f04d342805fc.md) · *ft*
+- [A business school battles on in Kyiv](934ab61c-ada0-4abc-a1c7-f908b5051c7a.md) · *ft*
+- [Hong Kong pro-democracy activists go on trial in landmark national security case](10830d35-8152-499f-8ea5-ea8594e7bfd7.md) · *ft*
 - [How long would you wait for a steak?](78c7f673-eba5-4bbf-a96d-f64b9c05aa34.md) · *ft*
 - [Unhedged’s Rob Armstrong on a puzzling US economy](80ce8363-d99f-471f-9132-c180d61d94fb.md) · *ft*
 - [The paradox of financial conditions](7eb30653-2cfa-4c9e-b968-34749c3116e3.md) · *ft*
+- [Talc ruling a blow to J&J and the ‘Texas two-step’ bankruptcy jig](e8eb2715-54cd-4dd0-8ca7-cc342ef49973.md) · *ft*
 - [Memories from the Dancefloor podcast is a deep dive into queer history — review](e31d76a7-1b79-4289-9694-919c5a902fce.md) · *ft*
+- [Australian films project a different image](2df8b1b8-11f8-4227-b684-d47008ae55f5.md) · *ft*
 - [Re-opening of Beirut blast probe reignites feud inside Lebanon’s judiciary](6002c06c-dedb-4732-afa7-71af48695f4c.md) · *ft*
 - [Can the NHS be fixed?](ea48ee77-e22f-4c27-bf76-453e44308656.md) · *ft*
 - [How the $3.9bn Americanas scandal has shaken corporate Brazil](e7178ec4-1530-4c51-a5b1-cfacabe6c832.md) · *ft*
+- [How Elliott became the McDonald’s of activism](704e2ac3-74ad-41ef-88c1-ddebebe92cbf.md) · *ft*
 - [Moldova’s PM calls for more EU help to curb Ukraine war smuggling](1ca19554-2b04-49f5-a862-c62c4c82840b.md) · *ft*
+- [Letting the public decide is key to Big Tech regulation](0b453a6b-e8de-4a87-b973-108e635a7dfe.md) · *technology*
+- [Happy Valley’s classy finale — and the legacy it leaves](50bde33a-adb1-492f-8ef0-cc63a037b485.md) · *ft*
 - [Capital gains tax eats away at returns on India ETFs](7648d536-ae2f-43b0-b84e-77b3b6d5fcea.md) · *markets* (equities)
 - [Telecom Italia: KKR’s €20bn offer should not be dismissed](b316d1bf-b1c4-469f-a9d1-20c2ecf8195b.md) · *lex*
 - [Joe Biden starts making his case for a second term](a1a6d4c5-1f04-4543-b5b8-48b8d6e90c51.md) · *ft*
 - [In praise of uniform](ee1d8452-3555-4755-ba19-9ba6fd7b4af4.md) · *ft*
 - [Enel chief defends strategy in crosshairs of Meloni government](c9778450-bb14-419b-9d7b-e67ca82b4b44.md) · *ft*
 - [Unhedged’s Rob Armstrong on a puzzling US economy](8a1ae785-458e-469d-baf5-b0d76840f577.md) · *ft*
+- [World’s biggest gold miner Newmont offers $17bn for rival Newcrest](8ca4f858-0807-4400-87e7-c5902d16225b.md) · *markets*
+- [The day after the drop-dead debt ceiling date](f5da8b73-9375-4006-9557-f31a1dbc8a01.md) · *alphaville* (markets)
+- [The enigmatic US economy](b88a3908-da37-4e39-b697-81cde7fbc222.md) · *unhedged*
 - [Renault and Nissan foresee greater ‘freedom’ in alliance reset](e3a1664b-adb5-48a4-85bf-7bc6d9cee560.md) · *ft*
+- [Disney cuts ‘Simpsons’ episode with China labour camp reference in Hong Kong](05d7df58-fc9a-4278-a0d7-3af5e34bc0c2.md) · *ft*
 - [Further reading](c7279403-c5e5-41b8-934e-4cf2b20b2347.md) · *alphaville*
+- [China steps up condemnation of balloon shooting by US](78959cfd-da92-47d9-9d69-3de468e2ed6d.md) · *ft*
+- [Investors snap up Wanda bonds in bet on China property revival](4c125804-e252-4a26-8714-d37b21c2b508.md) · *markets*
 - [Stocks and government bonds fall as investors worry over US rate rises](9d3e9713-6cbe-4ddd-a4b7-02a81a4913e7.md) · *markets* (equities)
 - [Truss has a ready and willing audience in Tory party](d39355ee-12b1-45f5-848d-498c08e6a23b.md) · *ft*
+- [Rothschild family plans to take investment bank private](62d9a1cc-d822-4093-80d2-d8b184d62880.md) · *ft*
+- [Spanish court upholds Andrea Orcel’s Santander claim but cuts payout by €8mn](c8a62be9-48b4-47b2-a9ec-78b97e8bb66d.md) · *ft*
+- [The menopause makeover — what to make of a ‘gold rush’ of new products](c28f583c-3274-4898-ad02-9c193ff880a2.md) · *ft*
+- [The hidden cost of back to work](dd0749e3-1465-4ab8-ac53-f73bf43489d1.md) · *markets* (gillian-tett)
 - [Chess: Fide raises profile of women’s game with Grand Prix](07814d7a-1872-45b2-807b-49daf553d754.md) · *ft*
 - [Joe Biden’s green spending awakens Europe’s green-eyed monster](5a1f6df0-e397-4b9d-8eda-e4e2832f13e2.md) · *ft*
+- [Brexit could be reversed — here’s how](0d195d46-b348-4325-824f-c33889bb2cc0.md) · *ft*
+- [Manchester City accused of financial rule breaking by Premier League](ac47e189-4466-46c2-b07b-34d61d947660.md) · *ft*
 - [Ministers urged to limit ‘generous’ UK pension reliefs for highest earners](c3654ea9-1417-4817-8526-305cc5898a44.md) · *ft*
+- [Anglo American chief sounds alarm on South African infrastructure](9711a26b-228e-4dc6-9963-10a5bce78cae.md) · *ft*
 - [Search wars reignited by artificial intelligence breakthroughs](b236b70d-82dc-40f8-84be-dc4daff151e4.md) · *technology*
 - [America’s library wars are heating up](dea4318c-6ecc-4dbd-8952-1ee025061a47.md) · *ft*
+- [Rothschild & Co: bid for weak stock pulls a reverse Goldman Sachs](f6b77f62-03c5-4f97-a1d7-ab2702c10ffa.md) · *lex*
+- [What Biden should say in his State of the Union address](b49797ad-16e7-43d7-b083-9fa114ab3925.md) · *ft*
+- [Ant Law, 606 Club review — A-list band support the sideman turned headliner](202fdd5c-f4f6-4098-b976-b5528e1d26c9.md) · *ft*
+- [Adani to repay $1.1bn share-backed loan early in push to stem crisis](690fed8f-c286-4ff2-a899-de9d398ec761.md) · *ft*
 - [Ford has bigger problems than an EV price war](752c7ce2-bb2d-4681-811e-3a1a29e0d31a.md) · *alphaville*
+- [Eurazeo ousts chief Virginie Morgon after shareholder power struggle](088154c3-4ebd-4443-bcac-de5d872bd5ae.md) · *markets*
+- [Newmont/Newcrest: US miner will have to lift offer price to win target](6f85ec99-fa00-49c9-870b-19921c3c0be0.md) · *markets* (lex)
 - [Rolls-Royce boss turns to former BP executive to lead overhaul](2c3152b4-e43c-4098-bd0b-32cedabfcde4.md) · *ft*
 - [Information hoarding won’t benefit governments in the long run](defd4e31-6df1-4f08-b949-eabb11dd542e.md) · *technology*
+- [Hogwarts Legacy review — 1890s-set prequel is a step forward for Harry Potter](4a5f1cdc-82cb-4ddc-83f5-141008d0a0d7.md) · *ft*
 - [Corporate ‘privacy’ concerns must not derail Europe’s Data Act](4a647843-84ce-458b-8494-782166705f07.md) · *technology*
+- [Magistrates in England and Wales told to halt prepayment meter warrants](154bcc7f-20f5-47e8-96ba-467a23611733.md) · *ft*
 - [Self-storage M&A: US rivals jockey to grow asset bases](81aa7611-e922-4397-a644-f4c505b3f8c3.md) · *lex*
+- [Gold rush continues with $17bn mega-deal](dd0b1be5-8c55-4e32-8b5b-868d3bb81294.md) · *markets*
 - [Why Turkey and Syria’s calamitous earthquakes were decades in the making](2ad5920c-aab6-4446-bcbd-9a5b355eed1b.md) · *ft*
+- [The punctured hopes for a US-China reset](7604e4d5-2b3a-4059-8b67-f42f06b13080.md) · *ft-view*
 - [Russia’s budget deficit soars as energy revenues slump by almost half](3def31b3-ca3d-4d6b-8add-3008ac6dfb44.md) · *markets*
+- [‘We are without hope’: desperate aftermath of huge Turkey-Syria quake](ef08b4ad-4ba7-450c-92d3-83704ee4ea22.md) · *ft*
+- [Google reveals plans for Bard chatbot as AI tech race heats up](66fad3e0-f530-48c1-984c-82578274ce7a.md) · *technology*
+- [US says it does not plan to return spy balloon debris to China](bdf29ea5-bfdf-43f6-a845-38788544fdab.md) · *ft*
 - [Ministers and unions deadlocked in dispute over NHS pay in England](a68d401a-b414-416f-a1e9-9ce3117fad5f.md) · *ft*
 - [Tackling local crime key to ‘levelling up’, says think-tank](75269641-e615-4aee-908a-c8ad889a0226.md) · *ft*
 - [UK to design ‘digital pound’ that could fend off future private tech rival](5730d761-2a7e-470f-8bee-953b64f7775d.md) · *markets*
 - [Rishi Sunak poised for mini-reshuffle after Nadhim Zahawi’s downfall](f34dc686-205a-41a2-abad-f7431737842a.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](03f6b760-d1bc-4333-b3a7-42f2d0745d27.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](053fe54c-1c94-4269-ade8-f976cdef7c72.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](1d6798c2-bb47-4e2f-a327-26c34270c4cc.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](225a2f3a-25a7-44d5-a0de-a426ee55cec9.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](225e77be-6178-4aec-ac70-67db2543e107.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](2f241465-8e76-4458-85ac-344cc161eadb.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](38597095-afef-4e9b-ab39-34d61ead0c1f.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](6c3a768c-62b4-41e8-83ce-b8382aaab594.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](76d66f2e-c2d0-4f20-bc11-1b0b040e7d53.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](7927f8ff-8e45-453c-8e00-9134f9db7886.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](8ed54d8d-5430-46a7-8946-ff6f025fac3f.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](926e1c05-2521-479c-931f-49d0f0e9109f.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](a4fc28cb-a4b1-4aa6-b239-32fe06060106.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](a60b4ecf-6916-456d-91d6-8660e7429064.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](a694fe36-093a-4208-9ba4-89bd4380269b.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](ab3575d1-1d71-4eb5-9717-ac94c680efa5.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](b732bbbd-7e41-45c2-bce7-f61826b6292b.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](cbb8b8e8-f399-4a9a-99aa-21a4676ce5d4.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](d08431fa-b7fb-4135-bf4f-fdf45fc12554.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](de026415-3a43-4cc4-90e0-9942e8463535.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](e0a3e45b-9973-49b8-9352-6fb69deea75d.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](f5ed27c0-0d6a-424e-be84-eb33fd88f101.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](f943e62d-47f3-4d06-a209-43374da35dd4.md) · *ft*
+- [New Carlyle CEO Harvey Schwartz in line for $180mn pay deal](3fe11bf3-42b0-4eeb-9af6-b3f4016321a4.md) · *markets*
+- [Joe Biden to revive plan for billionaire tax in State of the Union address](2d36d134-e5da-4236-b34d-5c708a110e6c.md) · *ft*

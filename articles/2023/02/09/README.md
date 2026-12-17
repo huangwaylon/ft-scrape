@@ -1,44 +1,115 @@
 # 2023-02-09
 
-40 articles · [February 2023](../README.md)
+111 articles · [February 2023](../README.md)
 
+- [Letter: Changing insurance trends are evolutionary, not rapid](e4187077-0823-4433-bdc4-277801299f00.md) · *ft*
+- [Letter: The dangers of charter cities — in one sentence](ad3ecaef-4361-498a-82cb-2e7ea0dad0ed.md) · *martin-wolf*
 - [Millions of young people unable to access mental health services in England, says watchdog](44a3a522-7bc7-43d6-9ab1-eeef426dd433.md) · *ft*
+- [Letter: China spy balloon sparks Pooh Bear memories](2acdfa3b-b76a-4933-9eb7-a74017f28a6e.md) · *ft*
+- [UK house prices showing most widespread falls since 2009](3050755d-6b74-4c2c-a398-6ae1acc428ae.md) · *ft*
+- [Letter: Mancunians may feel they speak ‘accentless English’](d1db5613-7530-4e37-9477-a6230555bbf8.md) · *ft*
+- [Foreign investors start 2023 with record $21bn push into China stocks](d2ffd71a-8f18-482f-b232-92855cf52e7a.md) · *markets* (equities)
+- [Chinese tech group’s Nasdaq IPO signals revival for offshore listings](b1a8673a-5f72-49c0-a54e-2df98b4fc2fe.md) · *markets* (equities, technology)
+- [FT business books: What to read this month](4f9b3c8d-c53e-452d-a4f0-b6434771d12f.md) · *ft*
+- [UK housebuilders’ profitability no less remarkable than BP’s returns](c9a8bb46-2cb8-4223-8e82-675f4f412df9.md) · *ft*
+- [What an MBA taught America’s top doctor](1ad1b2f2-570c-42d4-8e81-57476f2ef252.md) · *ft*
 - [Ukraine series: life in a war zone](f157c314-cb22-4d2d-a9dd-1af91ff30ce0.md) · *ft*
 - [Ukraine wrongfoots reluctant EU states with accession reforms](25e40f33-dd90-4ba9-84a9-3cd5812dfd7b.md) · *ft*
+- [How Russia’s propaganda machine is reshaping the African narrative](d427c855-c665-4732-9dd1-3ae314464d12.md) · *ft*
 - [Five hurdles to minting a CBDC](82317357-65d1-478b-97e2-4145a94d7333.md) · *markets*
 - [Emerging market and Europe equity ETFs jolt back into life](8d1e55ba-377e-4ddf-87bb-2d65d1abf999.md) · *markets* (equities)
+- [Disney to axe 7,000 jobs](414ee9e7-ece0-4bfe-8219-d5e62e5b94f2.md) · *ft*
+- [‘Street fighter’ Harvey Schwartz takes the helm at rudderless Carlyle](4946b6e2-bb66-4a8f-8328-28b26fcb20d1.md) · *markets*
+- [Military briefing: how the UK took a vanguard role on arms for Ukraine](8fdfc1fb-e500-4acb-b11e-6f8555c95512.md) · *ft*
+- [Turkey and Syria’s devastating earthquakes in graphics](337edef6-05c9-498c-a3f0-13776082f218.md) · *ft*
+- [My night of Viking mayhem at Up Helly Aa](f4cec455-34a6-4c02-9580-663a10194810.md) · *ft*
+- [‘Sam? Are you there?!’ The bizarre and brutal final hours of FTX](6e912f25-f1b7-4b19-b370-007fbc867246.md) · *markets*
+- [Israel urges crucial tech industry to separate politics from economy](c156ad92-babd-4c99-aa44-59465fb13a30.md) · *ft*
 - [De Kooning and Richter hit the block at Phillips for £24mn](6fe598fa-731b-4728-8932-88c563f41998.md) · *ft*
+- [Investors back legal petition against Shell directors over climate goals](e7dfc39f-90af-4819-8675-1ec84bb650c4.md) · *markets*
 - [We need to bring honour back](398f7c12-6d10-46fb-bc40-774ba5223334.md) · *ft*
+- [Europe breaks new ground in backing strategic green industries](4a87320d-f401-4f9e-a021-282ad99fd139.md) · *ft*
+- [Ukraine series: life in a war zone](920c868b-5ccd-4196-9b1e-d6f2ae2c488b.md) · *ft*
+- [How Barcelona lost its way](18f0ca8c-607b-4633-a83f-e99f71a046e8.md) · *ft*
+- [Disney to axe 7,000 jobs](2030ad0a-a729-4496-b0a4-6691862e4496.md) · *ft*
+- [MSCI revises Adani Group weightings after free float review](88e468fd-be08-4fdd-ba5a-f64f06f2bf28.md) · *markets* (equities)
+- [Why the EU’s ‘Zelenskyy’ summit may leave big problems unsolved](c66d87a0-9472-4c81-ac4e-c121eb5a7df2.md) · *ft*
+- [Further reading](6e6ab2c2-4c37-4b4b-8e70-f206bc4979c6.md) · *alphaville*
+- [In defence of diversification](bb25235f-4bf5-4136-b21f-3e3ff2d687f6.md) · *unhedged* (markets)
 - [Toshiba receives $15bn buyout proposal from private equity group](341042e9-9e23-458e-9db4-ed875d44cf33.md) · *markets*
 - [Japan’s grounded jet dreams and Apple in India](73ce7d9d-6dee-48cf-9e24-b9e87a83517e.md) · *technology*
+- [Netflix’s affable killer defies death and cancellation in last season of You](2259540c-69d8-4cea-a696-7dea650509a1.md) · *ft*
+- [Unilever warns of more price rises after record 13% increase](751e0fc9-7597-451a-8c97-f28bd18983aa.md) · *ft*
 - [What did value stocks *really* do in January?](f0e58400-216a-445b-aa9b-01950ac1e08c.md) · *alphaville* (markets, equities)
 - [German inflation hits five-month low of 9.2%](985e3794-3691-48d6-84c2-ff1f23855163.md) · *ft*
 - [John Major is right to underline peace needed in Northern Ireland deal](1d88d7d9-9de6-4851-86d7-56e3a4b9c2ae.md) · *ft*
 - [US companies mount resistance to proposed ban on non-compete clauses](6602eda5-70ac-416f-a78b-f29e44af1768.md) · *ft*
+- [OK, but what’s the deal with this StanChart-FAB bid story?](087c9789-70a2-4d9c-9e81-b2e2497f7284.md) · *alphaville*
+- [Italy calls for one-year extension to spend EU recovery funds](8464d9d2-d034-43e6-89cd-9bec2b7c393c.md) · *ft*
 - [AstraZeneca chief says industry should not pay for NHS Covid costs](70a9188d-2efa-49cf-bbb3-da3f28857ba6.md) · *ft*
+- [Fallow, London: ‘Sit, eat and take notes’ — restaurant review](71ff1a48-c74a-4df7-a02b-2bf33872c192.md) · *ft*
+- [Volvo Cars’ electric sales triple despite rising costs](70a0a502-f803-4066-a57b-5593b7ad7136.md) · *ft*
+- [British American Tobacco chief warns Russia exit could drag into 2024](ffdd1c16-1cb8-46ab-81fb-8fae80fb9198.md) · *ft*
 - [Zurich chief says inflation threat to insurance margins is easing](dae63a91-7db9-410b-9ca4-7ce656435279.md) · *ft*
 - [BP: No longer ‘Beyond Petroleum’. Again.](40d3b9ac-9cb8-494e-b730-a04eafe447a8.md) · *markets*
+- [Poland and Slovakia signal willingness to send fighter jets to Ukraine](04660e5a-8253-41de-a4a5-b25fac30a69d.md) · *ft*
+- [Entain shares drop after MGM rules out takeover](38c40ce2-d16d-40a1-a319-84682751c1b8.md) · *ft*
+- [China coal: energy shortage ensures chemical romance ends badly](089f58ca-2ba8-4f78-933b-043920f4e8a8.md) · *lex*
 - [London’s economy bounces back faster than other English regions](ab1f5f96-0da1-43ab-890c-a324087b8597.md) · *ft*
 - [Turkey-Syria death toll tops that of devastating 1999 quake](a1f1c250-5d40-4d7f-9bfc-b392e29c33cc.md) · *ft*
 - [Tesla: resilient carmaker gives shorts $7bn headache](f9ec633b-b944-4fbe-8295-f1764c68570f.md) · *lex* (technology)
+- [UK regulator launches probe into telecoms price rises](d1f16495-80b1-41c8-b91d-58a717ffe497.md) · *ft*
 - [Death of a loved one: poignant reflections on grief](2c202046-cf65-43e1-82a8-7e456ace16d8.md) · *ft*
+- [Jon Thompson to become new chair of HS2](0413f730-ae59-4f20-91c9-233a8b305852.md) · *ft*
 - [Nelson Peltz calls off Disney proxy fight](1eeca7df-4483-4d8f-8042-ef064f5b5970.md) · *ft*
 - [Trafigura faces hit of up to $577mn over alleged nickel fraud](f20a3a28-84aa-4228-951d-cb0ca1021cc1.md) · *markets*
+- [Migrants by Sam Miller — rethinking migration](33930c8a-f49d-4d3e-8e2e-67bfab48e30e.md) · *ft*
+- [Credit Suisse: Robinson and Goldberg incorporated, headquartered Zurich](a1377d61-91c3-4e5b-97af-c4f727c03d0a.md) · *lex*
 - [Chinese balloon had multiple antennas for intelligence gathering, US says](96992b83-58f7-4cdb-9900-a2bc59677ebf.md) · *ft*
+- [UK delays Northern Ireland election deadline by a year](4b17a6b4-238f-4f66-869d-ef4ce3a86603.md) · *ft*
 - [Unilever: battling the matrix would bring marginal improvement](09fdf695-9c00-494a-a805-7f7386967e5d.md) · *lex*
 - [Women Talking film review — rage and reason in the face of ungodly acts](489d00dd-746a-47f6-8d14-9314cfbc421e.md) · *ft*
+- [Nothing Lasts Forever film review — funny and caustic profile of a panicked industry](1c21d4cd-1e31-49b5-a737-398fd833b331.md) · *ft*
 - [Magic Mike’s Last Dance film review — male stripper franchise’s unwanted encore](c938cd48-572c-4e40-8252-d4f7fb6ae2e9.md) · *ft*
 - [Blue Jean film review — Rosy McEwen is a revelation in this punchy drama](59b5108b-7c7d-43b9-9652-30015ca475fb.md) · *ft*
+- [Brexit’s costs for business keep growing](93f93498-fd59-4fc8-8572-a38a9a8ddf8f.md) · *ft*
+- [Why the new internet search wars will be different](44befdae-b388-49f1-a4dc-e9fd4a67f81d.md) · *technology*
+- [Tech lay-offs are a golden opportunity for the public sector](28a22e7a-9ac7-4814-ad0f-aba5426fe388.md) · *technology*
+- [How steep is your curve?](073f3c0e-4766-45e9-89a1-8e990a777eb3.md) · *alphaville* (markets)
 - [Iger/Peltz: pre-emptive cuts help House of Mouse win by a whisker](c245da50-d1af-4cd9-a1e9-2afd458eb37a.md) · *lex*
+- [ExxonMobil boosts energy trading ambitions to compete against peers](18f8de6d-ff22-4d41-b16b-90e013c2d7aa.md) · *markets*
 - [Rishi Sunak distances himself from new Tory deputy chair](54a565c4-e009-424f-9658-11cccb3f54ea.md) · *ft*
 - [Wagner Group leader stops recruiting prisoners to fight in Ukraine](32631455-50a7-489f-82ed-c2ab5c9851da.md) · *ft*
+- [Adidas shares slide as fallout from Kanye West tie-up deepens](91fb1097-5d82-459b-969a-ab77a6b2a9f5.md) · *ft*
+- [Crypto exchange Kraken ends staking programme and pays $30mn in SEC case](77312c18-899f-4460-a858-fe5439373cb5.md) · *markets*
+- [FirstFT: Lula and Biden aim to reset Brazil-US relations](48d1dae2-74e2-4733-8363-b00d0538ad51.md) · *markets* (gillian-tett)
+- [FirstFT quiz: the week in news](9b8a1d61-2192-49dd-b975-0f2a6f41c031.md) · *ft*
+- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](11d1ab16-d774-4450-95c8-3c2abbc4c60d.md) · *ft*
+- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](157b65db-b682-49b4-958f-a993696f6a48.md) · *ft*
+- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](17b18ec1-e320-4844-87f4-bbe6dedc1ce9.md) · *ft*
+- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](454e61eb-9263-4917-b1e3-2768b6429526.md) · *ft*
+- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](49af31c5-d761-4286-ba86-8f1783fb1f14.md) · *ft*
+- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](4a326d49-d5b4-45c3-80c1-d2c511853ce3.md) · *ft*
+- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](4b2aa348-e4c8-4832-a262-76f83aa1d0c3.md) · *ft*
+- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](715898d4-87eb-4edb-91bf-90a8dd158217.md) · *ft*
+- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](76f70871-9820-410c-aa67-3f81876c0742.md) · *ft*
 - [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](778a66c9-15b1-40bd-877f-22f84c4f03c9.md) · *ft*
 - [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](7a6825d2-8536-4146-8bcb-c500280b3f71.md) · *ft*
+- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](803eaaea-3167-492d-8b8c-4d6182943285.md) · *ft*
 - [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](86b7aade-6c06-4534-9328-9a26031ddb89.md) · *ft*
+- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](8fbeb88e-09ed-4e5f-875c-a982287cf3e2.md) · *ft*
 - [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](94cb96c7-e15a-4259-8c08-be672a4f2773.md) · *ft*
+- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](94f7f8f6-2228-401e-ab01-2aa1ddac4c94.md) · *ft*
 - [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](9642f633-b6a5-4737-9f4d-dd435d66123c.md) · *ft*
+- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](9aa05b92-5aa8-4d32-896e-ec8e8ed1046d.md) · *ft*
 - [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](9d9631ea-49ca-42dd-ba1a-edcfe936d261.md) · *ft*
+- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](a610c92d-ea2b-4626-b5c8-9242915848cf.md) · *ft*
 - [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](ac8403a3-1f8b-4128-bbff-3dc9fdb8802d.md) · *ft*
+- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](b5322bad-87ce-457e-967c-1746775c6ece.md) · *ft*
 - [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](b7ba29b9-fd24-4089-b8a8-17add6643967.md) · *ft*
+- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](c3c762ec-f752-4c0a-9ae3-994fd24d71e5.md) · *ft*
+- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](d9d90919-41c1-4682-a49b-2f1cc8bbaa00.md) · *ft*
+- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](f77844dc-bdc5-4435-8fc9-44c63ab69691.md) · *ft*
 - [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](fb273642-cc1f-4f84-8e80-c28c77e8bd49.md) · *ft*
+- [Live news updates from February 10: Russia cuts oil output, US shoots down object above Alaska](fc6b91f6-794f-4114-a2cc-ed9b6a3c5686.md) · *ft*
 - [Tiger Global defends its valuation of privately held tech companies](237a5096-8bbc-41b6-bf7e-43a133e1edcf.md) · *technology*

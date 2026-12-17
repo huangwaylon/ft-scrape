@@ -1,6 +1,6 @@
 # 2023-01-11
 
-144 articles · [January 2023](../README.md)
+157 articles · [January 2023](../README.md)
 
 - [Letter: For Google and Facebook, capital efficiency was key](a5404b7e-0ab2-4417-bc7e-95e4cb3c1837.md) · *ft*
 - [FT Crossword: Number 17,302](2ced32ec-1672-4022-b145-f2801441b082.md) · *ft*
@@ -18,6 +18,7 @@
 - [North American leaders set aside tensions to focus on chips and migration](5246edf2-bea7-42f7-b2d7-4420f04cf856.md) · *technology*
 - [Microsoft: AI will not turn Bing into a Google-killer](55a0498a-66e4-4a43-b733-fd832ec09d9b.md) · *lex* (technology)
 - [How do I pursue a law career that aligns with my values?](aebc4ca3-feb3-42e9-9d2f-b7a51033628c.md) · *ft*
+- [A philosophical dilemma for Wirecard’s fast-living chief witness](b1fbd0b7-0486-448e-bb84-ffe3c8327fa8.md) · *ft*
 - [Managers must learn why workers deserve a fair share of the spoils](9fec4cfa-71c5-4cf3-a48e-2d6fdf9937db.md) · *ft*
 - [What Terry Smith gets wrong (and right) this time on Unilever](ba86e2b2-cf44-42a9-9a76-5461c4b2bc54.md) · *ft*
 - [UK government announces anti-strike laws](4ad031e4-fc04-4d2b-a1bb-412f21a182fe.md) · *ft*
@@ -27,6 +28,7 @@
 - [Five names to know for your holistic overhaul](048169ef-70f0-4caf-9a17-6bdb5bb774c8.md) · *ft*
 - [How Germany became Europe’s leading Big Tech trust buster](06e2f3ea-a752-48ca-beb1-ca1a948afcd7.md) · *technology*
 - [Bitcoin futures ETFs retain allure despite crypto winter](a0c3918c-c1b3-4aa1-a4d7-50e982faa308.md) · *markets*
+- [Spies, cash and luxury hotels: EU corruption probe explores Morocco links](203bbd3e-174a-456e-a187-8b4746010129.md) · *ft*
 - [Gambling mogul and museum-founder David Walsh: ‘Art is all about sex and death’](d8c527f5-5673-49bc-9008-9800afb9eb7f.md) · *ft*
 - [The Wife of Bath — a medieval everywoman’s afterlife](92bce664-6a3b-4e6c-841b-da3253fb644e.md) · *ft*
 - [Welcome to Samburuland](cf22acf3-e751-4945-991a-32fa7368b70e.md) · *ft*
@@ -42,6 +44,7 @@
 - [Brazil’s Congress riot: how Bolsonaro supporters stormed the capital](0a070158-0e2b-48bb-8cba-de7098de28da.md) · *ft*
 - [Gold prices surge on expectations for slower Fed rate rises](0cfdf85b-83b8-4737-a66e-72b90218af30.md) · *markets*
 - [‘High-earning men face a state pension shortfall’](ef977b39-b410-462a-83e0-f8f7bb96bc04.md) · *ft*
+- [UK commercial property dealmaking at lowest level in over a decade](a0976966-1e64-427d-b165-36e4da21433d.md) · *ft*
 - [Dark clouds descend over Goldman Sachs](6e47767d-d51f-41f5-ba8d-7719330dc2c5.md) · *ft*
 - [Toyota’s EV struggle](043963cf-00da-436d-95a0-505f5660756c.md) · *ft*
 - [Uniqlo owner to raise wages in Japan by 40% as inflation climbs](96d85a9d-dcbe-4cf9-9176-f95887b492a7.md) · *ft*
@@ -53,7 +56,10 @@
 - [Further reading](78bfaeef-6f86-45a3-aa00-ddf8988ef34f.md) · *alphaville*
 - [Trade unions vow to boycott NHS pay review body](956f196b-f9c0-4abb-a514-684a64462d9b.md) · *ft*
 - [Setting NHS minimum service rules poses a risk for Tories](26a244bc-f1a1-423b-99fe-96b6c27264a2.md) · *ft*
+- [Global stocks rise ahead of US inflation report](e07084e9-43f2-4b58-9c4e-2b7b7a92449e.md) · *markets* (equities)
+- [Bernard Arnault promotes daughter Delphine in LVMH reshuffle](d19be844-3967-4661-baaa-10d209df1e89.md) · *ft*
 - [GMO loves deep f***ing value](8c8c18bc-b7c6-4137-8ff4-5fee11f7c695.md) · *alphaville* (markets, equities)
+- [Meet the beauty brands upcycling food waste...](c5356359-77f7-400d-bf54-2f69a9666c6f.md) · *ft*
 - [India’s new railways project picks up speed](77b1db06-4f8c-4866-8f4a-4f489dce44cd.md) · *ft*
 - [Whale by Cheon Myeong-kwan — sins of the mother](49020775-2612-46fa-baa3-1998f10d63da.md) · *ft*
 - [Tomato and rice soup, with basil oil — a Honey & Co recipe](392a8086-0639-431f-bd33-8d500714f614.md) · *ft*
@@ -64,6 +70,7 @@
 - [Are Britain’s striking public sector workers underpaid?](fac8062a-bd83-486b-ac6f-582f1931750b.md) · *ft*
 - [Egypt’s pound plunges to new low as authorities try to stem currency crisis](fa457ac5-2c92-4348-b686-3a04df721f4b.md) · *markets*
 - [Darktrace shares slump below IPO price after new customers slow](5180d03c-016e-4cd1-81e2-1b976111600d.md) · *technology*
+- [German village becomes climate flashpoint over ‘painful’ coal revival](abb4e299-f10d-421a-b107-ec686c701dc2.md) · *ft*
 - [The Lex Newsletter: call this a winter of discontent?](93345a02-8118-4e59-a58e-0c2cb49a0361.md) · *lex*
 - [JD Sports profits boosted by young shoppers](8f346f37-7548-4a42-954a-36ef9299fa30.md) · *ft*
 - [The best men’s boots](d7cb9bf7-4e57-40e4-ad72-66692678035c.md) · *ft*
@@ -85,9 +92,13 @@
 - [High and dry in Manhattan: buyers and sellers in housing market stand-off](861780b3-09c5-429d-bbaf-2b54d1177d65.md) · *ft*
 - [Saudi Arabia launches mining fund in effort to reduce oil dependency](46bf21a4-e626-4581-ad85-8b74bbd82e4e.md) · *markets*
 - [Minister sets out ‘science superpower’ ambitions for UK](f8ab4a3b-1e33-4af3-9353-29f0dd9856ca.md) · *ft*
+- [UK sets new record for wind generation thanks to blustery conditions](ce21ae61-5824-47fa-8f96-2aaf96ad58ec.md) · *ft*
+- [Sweden says Nato membership talks with Turkey are ‘going very well’](0ff4aea7-9e61-4433-aacf-a5e583ff2c0c.md) · *ft*
 - [LVMH: heirs and spares should not detract from luxury growth prospects](fa594a93-48b8-4a1e-8873-178500001009.md) · *lex*
+- [Royal Mail unable to dispatch overseas packages after ‘cyber incident’](19eaf025-871f-4da8-9a02-ea1c39283f37.md) · *technology*
 - [Salary transparency could fix the UK’s pay gaps](ce417b9a-53e8-47b4-a988-ed86b74e5b35.md) · *ft*
 - [Unhappy endings — Netflix’s abrupt cancellations](cfd85f66-6c9d-4f16-b08d-eab06b427a1d.md) · *ft*
+- [UK and Poland confirm plans to send modern heavy tanks to Ukraine](092b8894-4441-4747-bfd4-5b21a0c68709.md) · *ft*
 - [Wirecard CEO ‘demanded retrospective changes to data’](1aa06e23-9767-42cc-aa33-17212b287d58.md) · *markets*
 - [Tesla’s Cybertruck may spell the end of Big Tech minimalism — if it ever gets here](82935e16-bf84-4a74-873e-932264954b37.md) · *technology*
 - [Britishvolt shareholders pitch rival bid to thwart Indonesian takeover](3127ab8a-aaa3-4d0e-91b6-326c556e1da2.md) · *ft*
@@ -103,6 +114,7 @@
 - [FTX identifies $5bn in liquid assets as it is cleared to explore some sales](f40df0b3-daef-47b9-93b3-0a1f775a4b92.md) · *markets*
 - [FirstFT: Disney under siege](0ec03a83-0227-4c5d-8261-40d151906b1f.md) · *ft*
 - [Apple promises to disclose more details about app removals](678ee20b-8e11-443b-8bfe-a37162ab727f.md) · *technology*
+- [Goldman Sachs makes ‘brutal’ job cuts in quest for lower costs](df3ec355-4221-468d-980c-63f170382d17.md) · *ft*
 - [Walt Disney picks new chair as it prepares for proxy battle with Nelson Peltz](50c993e0-92f0-4459-8e76-eaaf3e7291c1.md) · *ft*
 - [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](02143b72-5364-43f6-8ac9-1712559451e6.md) · *ft*
 - [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](04962a15-9e38-484c-a005-442c8507f14c.md) · *ft*
@@ -144,5 +156,6 @@
 - [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](e6c0419b-0ee1-4f10-bcde-932fff68c1bc.md) · *ft*
 - [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](ea29c10d-e002-4416-898c-d75c933d63db.md) · *ft*
 - [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](f0a5e3d0-2e0b-4fbd-9e24-13d6db6ed340.md) · *ft*
+- [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](f1e6b3fa-5744-4315-b8a8-a60f2487f551.md) · *ft*
 - [Live news updates from January 12: US inflation hits 15-month low, IMF predicts growth to hit ‘bottom’ in 2023](fcbad3c4-e8f9-4fcf-af11-197ece8adc56.md) · *ft*
 - [Vietnam’s Trong consolidates power with dismissal of deputy prime ministers](16a765ef-cdc7-4439-acaf-8d4beb17fd28.md) · *ft*

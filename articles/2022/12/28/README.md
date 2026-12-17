@@ -1,8 +1,9 @@
 # 2022-12-28
 
-52 articles · [December 2022](../README.md)
+61 articles · [December 2022](../README.md)
 
 - [FT Crossword: Number 17,290](b342f3f6-79a9-45c6-9546-69e98fe0f748.md) · *ft*
+- [Letter: How state can target aid to UK’s vulnerable businesses](261e444a-800e-4c42-9de1-4635201088ff.md) · *ft*
 - [Letter: Do public sector workers undervalue their pensions?](3a4ae782-654d-4699-a76c-3bf9c00a0ee0.md) · *martin-wolf*
 - [Michael Gove announces £1.4bn devolution deal for north-east England](e145a12b-cddd-4cf1-9a8a-777ac44c970b.md) · *ft*
 - [Letter: Fall in real wages is an issue that also stokes extremism](019e8f79-8f26-46d3-93b3-871075761f5f.md) · *ft*
@@ -16,6 +17,7 @@
 - [Reservation Dogs season two review — peerless exploration of American minority identity](06714bc3-d146-455c-aabd-3677f5b74c53.md) · *ft*
 - [How the City of London adapted to hybrid working](452ca161-d745-47d3-b923-4b6fe47857eb.md) · *ft*
 - [Agritech and foodtech sectors suffer funding slump](2d2557bc-dd10-4702-b230-fef02048698c.md) · *ft*
+- [The top HTSI stories of 2022](c3705d5c-07ba-4033-b299-fdab05ccc97e.md) · *ft*
 - [Eletrobras plays down risk of renationalisation under new Brazilian government](c43ff627-51e3-476a-9c07-2338c3e48fef.md) · *ft*
 - [UK banks to ease pressure on mortgage holders as late payments set to surge](456b41ec-ae6f-48c5-b4e2-d35c877799e8.md) · *ft*
 - [Race is on to develop new generation of weight-loss drugs](8054d902-1be8-4580-b527-67af455aa4d3.md) · *ft*
@@ -30,21 +32,28 @@
 - [Clutch of emerging markets bucks trend with huge ETF outperformance](f314dc8b-c37a-4fab-993a-0429c5760447.md) · *markets* (equities)
 - [Best theatre shows of 2022](14b8dc9d-bafa-41bf-b0a7-6f6ce6c1ff48.md) · *ft*
 - [Energy crunch will trigger eurozone contraction in 2023, economists warn](df5e9ebb-51e3-4c20-9c61-3192f76afbc9.md) · *ft*
+- [Inflation in the Baltics: a warning for the rest of Europe](cf88d42a-6b59-4520-9c70-638b267c8de0.md) · *ft*
+- [Inside London’s rental crisis](4a7a19b7-0f17-4702-9949-e0ff6f4f605e.md) · *ft*
 - [Why do so few video games feature children?](27da5e5d-e9e5-4d9a-8661-9b323bcb5c99.md) · *technology*
 - [Financial trends: risky model will spawn new China crises](60c32c59-4307-4d47-b9fe-8ab3081c10bd.md) · *lex*
+- [Wall Street stocks slip after China softens Covid policy](d455c000-4aaf-483d-9542-b19737692bbf.md) · *markets* (equities)
 - [The new world order and the rise of the middle powers](188a742a-d452-4a0a-8a65-9f530706fdc7.md) · *ft-view*
 - [Can you justify spending $1,100 on jeans?](07fefeac-4388-4900-8e20-7e9b73dddae1.md) · *ft*
 - [Financial trends: chapter and verse on resurgent US bankruptcy](ef4d7633-4893-42d3-9288-42b5936f6fc3.md) · *markets* (lex)
 - [Three ways Big Tech got it wrong](6461ee3b-cb4e-4c43-93e5-846066a34c94.md) · *technology*
 - [Bait director Mark Jenkin: ‘Film is only 130 years old. We should still be playing with it’](d8c20b81-f0c5-4bc3-95eb-30ec3a8700b1.md) · *ft*
+- [Twitter rival Mastodon rejects funding to protect non-profit status](de808736-2e05-4c3b-a53c-55b170ae9efd.md) · *technology*
 - [Exit from zero-Covid is no easy path for China](fa047a9a-a86e-416c-8d7a-56e7fbeca502.md) · *ft*
 - [Central Asia emerges gingerly from the shadow of Russia](b31925cd-2cc1-46cd-ab96-1e5200d68994.md) · *ft*
 - [Kosovo closes border crossing as tensions with Serbia intensify](0adb2fb9-9f9f-4a56-b0f0-3fce08456cd3.md) · *ft*
 - [Hong Kong abandons last Covid curbs to revive economy](a489fdc2-7b2e-4842-9b91-f822ed6b60be.md) · *ft*
+- [Employment tribunals in England and Wales suffer severe delays post-Covid](40cd3124-0142-4973-8df1-d4c3b0bbd0eb.md) · *ft*
 - [Hastings chess tradition still strong after more than a century](076000d7-d026-4c4c-bc47-3bf2d9095a03.md) · *ft*
 - [Financial trends: investors seek safety via Great Rotation](b84912a4-7c29-425b-955b-3f7275a91572.md) · *markets* (equities, lex)
 - [Quarter of Russian crude oil shipments in December have used western insurance](7da74e6f-fba6-4129-8153-3c40d23986b9.md) · *markets*
 - [European natural gas prices drop back to pre-Ukraine war level](6f83306f-14ef-458f-a47e-1cac9c6c6dc6.md) · *ft*
+- [US charges crypto trader with fraud in Mango Markets case](ba7125ed-bb82-4d31-a012-f7a1b68093fb.md) · *markets*
+- [Why Rishi Sunak should fight the next election on tax rises](c170f645-1208-49ba-b619-0273ee9b9a3f.md) · *ft*
 - [Financial trends: gilts viewed once again through a macro lens](e7c7f93a-b422-4f38-8750-6bb294c8a833.md) · *markets* (lex)
 - [Why we should all be reading more fiction](ac4a0ede-f0e1-4ff6-b1bf-c99f09947b69.md) · *ft*
 - [Exxon sues EU in move to block new windfall tax on oil companies](4bd2590f-3aa3-4f0b-a001-165f61c7af5f.md) · *markets*

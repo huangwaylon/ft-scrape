@@ -1,6 +1,6 @@
 # 2022-12-20
 
-123 articles · [December 2022](../README.md)
+131 articles · [December 2022](../README.md)
 
 - [An epicurean tour of Hong Kong with Rosewood Hotel Group’s Ivan Suardi](81ce5b35-1fc4-4593-89f8-6971d397d10e.md) · *ft*
 - [FT Crossword: Number 17,282](b8db7a3d-cec9-464e-9cee-cf0b63f1ac81.md) · *ft*
@@ -14,9 +14,12 @@
 - [Deal cut at COP15 to protect wildlife](8fd558ad-a0f0-4d36-8200-7c5320b746b4.md) · *ft*
 - [Harvey Weinstein convicted of rape in Los Angeles trial](12a54b4b-b7e5-4de6-8a5e-554f6ff7065c.md) · *ft*
 - [Pat Cullen: the union chief leading Britain’s striking nurses](ffc45a5e-2893-40d5-bd59-5d208ead41dc.md) · *ft*
+- [Private equity’s debt tower is teetering](d18aa96f-b807-48c1-b98d-92dd562ad160.md) · *markets*
+- [Bank of Japan stuns markets with yield control policy change](c0efa373-062e-4312-916a-b9e86196cae1.md) · *markets*
 - [The HTSI holiday food and drink guide](b4db0ad1-e81e-4f07-9aad-ef1e0f9e9c46.md) · *ft*
 - [Dim sum is for life, not just for Christmas](6d3b9946-831f-477d-8967-50323f140a3c.md) · *ft*
 - [The new cool of cognac](8116ad7e-02a6-4c79-8f7e-43ae55c17061.md) · *ft*
+- [Wirecard on trial](ea121607-91dd-441d-966a-0c0476ac6848.md) · *ft*
 - [Best of: Money Clinic meets Joe Lycett, comedian and consumer champion](0fda7fe4-bf46-4dc6-97e5-82085ed9cbaa.md) · *ft*
 - [Billionaire Oleg Deripaska’s Sochi hotel complex seized after Russian court order](32052a11-89f3-4642-8dd4-11433a32f8a2.md) · *ft*
 - [Russia and China are sharing strategies to undermine Nato, says top US diplomat](3146a413-9aba-4fd4-86a7-671bce0e6c00.md) · *ft*
@@ -44,10 +47,12 @@
 - [The year ahead](bc767358-d9f1-494e-b83c-c18730a01b4f.md) · *unhedged*
 - [“Downshift” or speed trap?](52987c8a-4a09-4cf3-a11e-154ce16b3751.md) · *alphaville*
 - [China’s media promise ‘normalcy by spring’ as Covid sweeps country](9939220e-0d2c-4d43-8d62-03c7905e0123.md) · *ft*
+- [TSB fined £49mn over IT outage](b0f6a461-7314-42fd-b76b-7a134bd77fac.md) · *markets*
 - [FTX seeks to claw back Sam Bankman-Fried’s political donations](f3ce4177-470e-408d-9c6b-7bafe6927927.md) · *markets* (technology)
 - [Elon Musk’s Twitter is ‘stirring up’ digital polarisation, says Bill Gates](8759f405-62df-4df5-a024-c45bdb1a3622.md) · *technology*
 - [Further reading](e58f71af-b909-49da-ab4e-980e847ac788.md) · *alphaville*
 - [Hong Kong and mainland China to expand Stock Connect scheme](8983e7fe-3e88-4fc1-9e13-46add87ff9c2.md) · *markets* (equities)
+- [Rwanda policy is surely Rishi Sunak’s worst inheritance from Boris Johnson era](bd08ef16-c7fb-4161-9233-7880fa3f9337.md) · *ft*
 - [Global bond markets take hit after Bank of Japan’s shock policy move](b8ac0044-a2d2-4c82-92bc-c52ab0b216cf.md) · *markets*
 - [UK cites security risk as it orders sale of Russian-backed broadband provider](aec80a30-a5ae-43dd-abff-c8b10fb6d46c.md) · *ft*
 - [10 coffee-table books to give a culture lover](05c90f26-6f44-4577-8152-757675f5aff3.md) · *ft*
@@ -81,6 +86,7 @@
 - [UK strikes: are pay review bodies fit for purpose?](0953587e-6a20-40d4-8459-d4d7a2aa4d27.md) · *ft*
 - [Musk/Twitter: bizarre equity offering provides vibes in place of value](5d592131-def3-4727-8fd6-6a71673cdaa3.md) · *lex* (technology)
 - [Vladimir Putin warns war in Ukraine becoming ‘extremely complicated’](b7815d37-97e4-4658-bed4-402b4811f012.md) · *ft*
+- [Media groups shed $500bn in value as shares head for historic drop](e4f2b787-283f-4872-916f-92d096fc7120.md) · *markets* (equities, technology)
 - [Sixth Street leads $2.3bn debt package for Maxar Technologies buyout](ed52e08c-5ec1-4252-b6c1-07dc80049ffb.md) · *markets*
 - [FirstFT: Mr Zelenskyy goes to Washington](c115318f-6c11-457d-9c38-1abfbccd9c79.md) · *martin-wolf*
 - [Mat Ishbia agrees $4bn deal for NBA’s Phoenix Suns and WNBA’s Mercury](6fbd327e-ba8e-4536-8aa4-38be4a305df6.md) · *ft*
@@ -91,6 +97,7 @@
 - [Asian airlines rush to restore routes as air travel recovers from Covid](6f06ebc1-74eb-412e-a20d-eb8c75072ed7.md) · *ft*
 - [Sam Bankman-Fried signs documents paving way for US extradition](9f8c50bc-adeb-4ace-a155-eacc13ed2c18.md) · *markets*
 - [Tesla share slide sends valuation below ExxonMobil](0f051e02-da07-4d7f-a2fc-0a62b96cc790.md) · *markets* (equities)
+- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](009bbc16-94ca-4f3f-a819-0898d82e16c6.md) · *ft*
 - [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](045ddd97-2a24-4cc1-9fb6-962165e9b9a4.md) · *ft*
 - [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](1587ce80-98ce-4abc-b983-c04a5a2c49c1.md) · *ft*
 - [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](17462e62-024f-4fa5-89a4-c0019c0ddb80.md) · *ft*
@@ -125,3 +132,4 @@
 - [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](e68c4561-5083-4631-a78b-22287d6b959d.md) · *ft*
 - [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](e6fb2c60-2003-41a9-8e82-8235fc763425.md) · *ft*
 - [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](fbc75b2c-5041-4bca-92b6-571a10a54d75.md) · *ft*
+- [Live news updates from December 21: Biden greets Zelenskyy at White House, Bankman-Fried set for US extradition](fedf8282-f597-43ae-bd16-8343fcace2c9.md) · *ft*

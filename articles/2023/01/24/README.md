@@ -1,13 +1,16 @@
 # 2023-01-24
 
-105 articles · [January 2023](../README.md)
+126 articles · [January 2023](../README.md)
 
 - [UK ministers should end ‘fiction’ of inflation-linked fuel duty rises, say MPs](7ff6da3a-0ae2-4678-97a2-9a83bb0559fb.md) · *ft*
+- [FT Crossword: Number 17,313](cf7a5858-6a25-4e5c-a9ac-34182d9976d5.md) · *ft*
 - [Letter: Retaining care workers has benefits across the NHS](3df1dfe0-5592-46de-b0b3-0d33acfdbcd0.md) · *ft*
 - [RSM International boss says she is open to merger talks with rivals](84b94d28-6117-451c-ba28-6495b27da377.md) · *ft*
 - [Letter: Don’t dismiss Azerbaijan’s concerns over Karabakh](43a58512-afc7-455c-9ead-7a22357f0b07.md) · *ft*
 - [Letter: Choice? What choice?](f7f58d35-a75c-4817-a004-a6a1ef7b229f.md) · *ft*
 - [Seven must-stay hotels in Singapore](23dec305-a95f-4257-8684-021d57dde6c7.md) · *ft*
+- [Investigation ordered into Nadhim Zahawi tax evasion](b9e9245b-d9a2-4ab0-9573-f18d9c196958.md) · *ft*
+- [Letter: India’s hydrogen plan is model for how to grow and stay green](d34719d0-ff88-47b3-aa20-360268a00628.md) · *ft*
 - [China property bonds rebound on support measures from Beijing](b331944c-642c-41d7-885b-7e3b047c9f9c.md) · *markets*
 - [China’s record $2.6tn rise in savings fuels ‘revenge spending’ hopes](2c066d1c-11a8-455a-8a9f-31f3d3d46b99.md) · *ft*
 - [Bank of Japan eases bond market strains with loans to banks](3c340d1d-998d-4978-b885-cea80ac59f81.md) · *markets*
@@ -17,14 +20,19 @@
 - [It is time for a boardroom entente at UK plc](fc691b29-794d-4ceb-beed-13f7bd7c5516.md) · *ft*
 - [What makes Japanese eyewear so good?](8cff31c9-e020-4821-8ac8-924afe9ecbf6.md) · *ft*
 - [Germany’s tank dilemma](6bfe2d6d-148d-4df9-8cd3-1a7f766aec4d.md) · *ft*
+- [Wagner Inc: a Russian warlord and his lawyers](8c8b0568-cdd1-4529-a4fd-82e57983ddc5.md) · *ft*
 - [The rise of Esther Crawford in Elon Musk’s ‘hardcore’ Twitter](3cb1c98d-2f83-4838-9370-3f6817de6278.md) · *technology*
+- [How (not) to explain economics to the public](e14d9333-7c3b-442a-9857-099f38404b86.md) · *ft*
 - [BlackRock’s iShares regains pole position from rival Vanguard](c5a4c73e-e522-4a47-88eb-da5915f1fe77.md) · *markets* (equities)
 - [‘Ticking time bomb’: Spain’s Vox party stirs controversy over abortion rights](6fc6d346-123e-464a-a873-d2e908da509d.md) · *ft*
+- [FTSE 100 companies’ staff suffer real-terms pay cuts](ce05173c-b654-4478-91b1-6b958c5fc784.md) · *ft*
+- [Lazard expands venture banking unit as part of private capital push](b75ffd3a-f65b-4ecc-b658-11556637fcb2.md) · *ft*
 - [Trouser design would benefit from more open discussion of the crotch](2bfedfdc-ae98-4b85-90c4-5d90a0a03b74.md) · *ft*
 - [Nigeria’s elite trade pre-election verbal blows with ex-president Obasanjo](5bb32825-0b5b-461d-946e-1a8e3915220c.md) · *ft*
 - [How to research your next investment](b9a7dbb8-e5ed-447e-87ba-6cb65d10b5ba.md) · *markets*
 - [Who really pays for your rewards?](0b3349c2-0019-43c3-85ec-fbc6bcbf86b5.md) · *alphaville*
 - [Trawler’s case tests Norwegian control over Arctic archipelago’s resources](8f8014dd-b927-446d-ad89-a733cc8bbd9f.md) · *ft*
+- [US touts Biden green subsidies to lure clean tech from Europe](ca95d8e4-79f4-44bb-9d74-df86809de098.md) · *ft*
 - [Britain is losing its chance to become a life sciences superpower](70e1733d-ecd9-4c8e-bd6a-54b31377ede3.md) · *ft*
 - [EU debt suffers under competition with sovereign borrowers](9ca73db9-9773-483b-b4bc-e4e2c7646726.md) · *markets*
 - [A Space for the Unbound game review — teen romance that blurs fantasy and reality](74911867-1472-4ddd-966a-9aa9fecd1160.md) · *ft*
@@ -35,15 +43,20 @@
 - [Brussels takes aim at crypto in sweeping new banking overhaul](39ede227-fe67-421a-81d6-60f3d745c6ca.md) · *markets*
 - [Further reading](2a62c24e-ebcd-45f1-a2de-f15ddd93e386.md) · *alphaville*
 - [Elliott builds activist stake in 146-year-old Japanese conglomerate](ac43e9dd-1e83-47c7-9401-112964465545.md) · *ft*
+- [Is Big Tech flabby?](d785f757-b9fa-4691-ac10-28436fa2ec51.md) · *unhedged* (markets, technology)
 - [UK public sector borrowing more than doubles in December](0cdfb47a-4b18-4229-9fda-ca64e042405c.md) · *ft*
 - [Swatch expects bumper sales as China emerges from Covid curbs](74a707f2-9478-45c0-8014-823104d37021.md) · *ft*
 - [Rishi Sunak is the political equivalent of a painkiller](aa33f8b8-08e1-4f76-9c8b-731427d65029.md) · *ft*
+- [Stock markets subdued as investors assess flurry of earnings](c32b2713-98f0-4d04-88ac-1f764432b7db.md) · *markets* (equities)
 - [Eurozone activity unexpectedly grows for first time since June](5b6de537-f3ec-41a1-9024-3a614b379c2c.md) · *ft*
 - [Why passive investing makes less sense in the current environment](3003cae0-fb3d-43fd-8938-86b87daba7e7.md) · *markets*
 - [UK business confidence hits two-year low as recession fears mount](12abedb8-05f3-4ea8-9596-36c9aa52745b.md) · *ft*
+- [Plant-based, allergen-free – and totally delicious](dfac1056-932f-4062-a6a2-d5e48ef00902.md) · *ft*
 - [Parisian Days by Banine — model citizen](2b9a3885-f9f4-40a3-9c0a-00f5d039013b.md) · *ft*
+- [Portrait Milano: a secret piazza is reborn as Ferragamo’s latest hotel](b7713c8d-9172-4ae7-a0d2-1ed332ca5201.md) · *ft*
 - [Cruise booking recovery gives Saga a boost](bcc832f2-7f57-4b5f-ab82-0ff7ed93eb8d.md) · *ft*
 - [But what about my garden leave?](4dbe4c46-647f-4019-b0c7-b8c8a752501c.md) · *alphaville*
+- [Joseph Beuys, Thaddaeus Ropac review — intimate drawings from the artist-prophet](dbae1136-586e-4ad4-8459-3f13f6370ad0.md) · *ft*
 - [Europe needs its own Inflation Reduction Act](4c44da1c-d4c2-43a5-9b9c-4da9d12c35ce.md) · *ft*
 - [Fashion chain Primark posts record Christmas sales](cf3855ce-64d2-4127-8478-6009acbcbce0.md) · *ft*
 - [US and Germany prepare to send tanks to Ukraine](2c813a5f-a08c-451b-bae8-e734a2b04500.md) · *ft*
@@ -51,6 +64,7 @@
 - [Dai Nippon Printing: Elliott’s value swoop relies on greater foil theory](aa8e67c5-ff35-4dcf-896f-f76c0a4da669.md) · *lex*
 - [Property mogul René Benko cleared in bribery case](ed362478-e01f-4636-a20f-116dbf468536.md) · *ft*
 - [Eurostar boss says peak trains are left a third empty because of post-Brexit passport delays](6c0fe235-b815-4fff-9e7d-e103cf43ba2a.md) · *ft*
+- [Ukraine officials resign as Volodymyr Zelenskyy moves to ease corruption concerns](9b5da3fc-d408-4df2-84ca-48bdcbde594e.md) · *ft*
 - [Grey dawn](dc1452b8-0fe6-4b03-8108-1eaea34fa4b6.md) · *alphaville*
 - [Greece must show robust data matters and stop persecuting Georgiou](1c1fa1bc-a620-4b5e-9495-6fde0417b7bc.md) · *ft*
 - [Gas and mining boom to transform Argentina’s economy, minister says](390c3f2e-9625-4fd4-95c7-526d4ab58a21.md) · *ft*
@@ -66,6 +80,7 @@
 - [Oilfield services groups cheer ‘structural upcycle’ after highly profitable year](5c5c88cc-6584-4086-9b80-212dd4b4ec35.md) · *markets*
 - [UK competition watchdog to ease rules on climate change action](6513ae6f-2347-409c-9be1-eee673d9447f.md) · *markets*
 - [Fire and rehire should be ‘absolute last resort’, UK warns](b45cb3d9-923d-477f-b44d-5f21724fac3c.md) · *ft*
+- [Tanks: Rheinmetall will gain as German leopard changes its spots](8f5bc67c-a140-4ce2-9e69-e5a87dafd65e.md) · *lex*
 - [Glitch at NYSE briefly halts trading in dozens of blue-chip stocks](f53e3159-ab98-4926-ab41-63a577355825.md) · *markets* (equities)
 - [When does HMRC charge a 30 per cent penalty over a tax dispute?](857f207a-ab98-4d50-9b8b-5fb033ccabf6.md) · *ft*
 - [UK forced to reconsider £1.4bn English Channel electricity cable project](6fe6ee17-18d7-43e2-a3fc-a7e377218bb9.md) · *ft*
@@ -77,9 +92,12 @@
 - [Barclays set to reveal Cathal Deasy as co-head of global banking](88d6692a-ac5d-48b8-85d5-b7cabfbf6ce4.md) · *ft*
 - [The case for sending western tanks to Ukraine](1a37daa6-2bcf-439a-a442-6462a9339987.md) · *ft-view*
 - [Lebanon prosecutor challenges reopening of Beirut explosion probe](e9266d9c-6894-4a7f-b315-ea70a21138de.md) · *ft*
+- [Netherlands opposes new EU money to counter US green subsidies](f1cfc042-2620-453d-b0c0-585c79571d9a.md) · *ft*
 - [Hunt examines new fiscal powers for mayors in England](414e1f83-4d81-46f1-9f8a-84aa4a4aaa57.md) · *ft*
+- [Rishi Sunak to face renewed calls to fire Nadhim Zahawi over £5mn tax dispute](c99c84ee-954e-4741-80a7-d34e35eff0e5.md) · *ft*
 - [Classified documents found at Mike Pence’s private residence](ffd61563-d093-486c-8e9b-2a0676381e1b.md) · *ft*
 - [From Iraqi oilfields to Tory HQ: how Nadhim Zahawi mixed business and politics](9a495d3c-8c8e-4938-8075-44644c0ad7eb.md) · *ft*
+- [Murdoch scraps merger of Fox and News Corp after investor pushback](e468c2e9-9ebb-47d5-86bb-ec2ab6b7cee5.md) · *ft*
 - [NYC pension schemes test support for climate action at bank meetings](f768fb05-a91a-4996-8c38-b8b64dfa9def.md) · *markets*
 - [FirstFT: US and Germany to send tanks to Ukraine](852f2c14-7165-4f00-9985-fffae247a8af.md) · *martin-wolf*
 - [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](02d2f86d-88e9-437d-a00d-bf6983bc3e71.md) · *ft*
@@ -103,7 +121,10 @@
 - [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](83ab1e01-8a11-4fa6-bc4b-efe4713bdc5d.md) · *ft*
 - [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](89851571-c516-4f73-8bbf-7a41466314c3.md) · *ft*
 - [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](925ff366-c485-434c-9368-676f0a39e187.md) · *ft*
+- [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](98ae59f0-aec1-4723-8bcf-681f1e887486.md) · *ft*
+- [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](aea46b14-16cf-4408-a5f0-4ac9a993393b.md) · *ft*
 - [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](b0b36e8b-fa2a-4b16-a63f-3a982969545f.md) · *ft*
 - [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](ea676a2b-0464-4c25-bc30-ff23424a1c60.md) · *ft*
 - [Live news updates from January 25: US and Germany to send tanks to Ukraine, Apple supplier issue profit warning](ef1b9de0-8b16-4681-9b73-58044b4be3a6.md) · *ft*
+- [The truth about ‘entitled millennials’](cba585b4-acf7-46ee-b194-c40f0eb5ccff.md) · *ft*
 - [The truth about ‘entitled millennials’](0e63a919-0d8b-4aa4-9ec4-00b852e4e043.md) · *ft*

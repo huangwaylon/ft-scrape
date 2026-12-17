@@ -1,10 +1,11 @@
 # 2022-12-22
 
-106 articles · [December 2022](../README.md)
+116 articles · [December 2022](../README.md)
 
 - [Letter: Federal powers exist to thwart America’s Nimbies](ad7687a6-b603-4684-a320-de1add5dac8a.md) · *ft*
 - [FT Crossword: Number 17,284](0784af6f-5626-48e2-80ae-50f1c1bb39b9.md) · *ft*
 - [Letter: Alzheimer’s breakthrough is not the end of the story](87007190-b2a0-4ef6-b8d0-d7c8bd13647d.md) · *ft*
+- [Letter: The EU still has a problem with its state aid rules](85f99fa1-bece-4b64-ac3b-673781e4ec63.md) · *ft*
 - [House prices in central London fell by a quarter over five years](4b657525-4ee6-4e5a-b8dd-b46c686fc60f.md) · *ft*
 - [Letter: Unpaid carers are Britain’s hidden workforce](1a6821fe-2579-48cf-9f25-8c6c2be1c151.md) · *ft*
 - [China tells factories to prioritise government Covid orders](da57afc5-2346-45f0-91da-1284963f3579.md) · *ft*
@@ -12,6 +13,7 @@
 - [Brazil lawmakers approve $28bn increase in spending cap for Lula plans](10ce1041-a9bd-4f03-b98c-4fa19227198b.md) · *ft*
 - [UK business needs to brace itself for much higher taxes](092f8a2e-7b30-4d6e-aa50-81f13bc196f1.md) · *ft*
 - [UK childcare in crisis](6b3bc539-6d44-4c6b-9052-0ab8b4e20e5e.md) · *ft*
+- [2022 Year In Review](47408db8-ad6d-465f-9af7-a66d504a4e50.md) · *ft*
 - [The Megève outfitter that helped define modern skiing](98b35e73-b118-4eb7-a226-78d30906ea16.md) · *ft*
 - [Syria racked by fuel crisis ‘in worst year yet’](99cd1377-b6df-48ac-8efa-7f53bbb5c252.md) · *markets*
 - [What this year in crypto has taught us](bd850edf-9c4c-49b0-9449-e0da314f5729.md) · *markets*
@@ -19,9 +21,12 @@
 - [Vanguard on track to lead US ETF sales in 2022](7eead001-4ee0-49b2-a540-afe4f4831046.md) · *markets*
 - [How England and Wales lost their religion](c7bf3abe-e88c-4f9a-b6ee-076fa399bc5b.md) · *ft*
 - [Insurance industry pushes back on US climate risk data demand](94c0e3d1-9e2d-4843-aafa-4fadcec1bc81.md) · *markets*
+- [Carlyle: the buyout pioneer in need of a CEO](36a105ce-f048-451e-bbc8-6136ec932f96.md) · *markets*
 - [UK companies brace themselves for escalating battles with auditors](bc122572-75eb-4cdc-8178-bc761b5c0cc5.md) · *ft*
 - [Ian McKellen sends festive feathers flying in Mother Goose — review](769a07ad-a63f-4a01-b9ac-b7bc590451e8.md) · *ft*
+- [Porsche and the decline of the German stock market](35969e71-8a65-477c-8496-b36d7bb24eda.md) · *markets* (equities)
 - [Royal Mail staff warned company in ‘fight for its life’ as more strikes loom](3eec7749-9899-48c0-abd0-1b502355ed1a.md) · *ft*
+- [The ECB’s three Ts are key to avoiding a new euro crisis](25e3daae-6417-404b-b0b1-35552d032afb.md) · *ft*
 - [UK childcare in crisis](161a1a37-5635-4e6e-a0a9-21bfbd03acaa.md) · *ft*
 - [From the archives: Three falls in the Alps](21926438-5c29-49f5-b10d-f0d1fecb7ade.md) · *ft*
 - [The mysteries of Christmas shine in the National Gallery’s paintings](f7419ccb-f946-42a9-a507-b69ee22f8bfb.md) · *ft*
@@ -40,10 +45,12 @@
 - [Tim Hayward’s kitchen nightmare before Christmas](cb094563-fb11-4a38-8ced-0bf2dafd70b8.md) · *ft*
 - [How professors’ children are shaping the world](3ed630a9-00e2-490a-a411-eb0a5bb42ad4.md) · *ft*
 - [Benjamin Netanyahu says he has formed new Israeli government](34f74b11-8ada-44a9-9c39-e0e22115616d.md) · *ft*
+- [Japan approves nuclear energy U-turn to avert crisis](721b66c6-fd73-432f-aef9-fe59befba2cf.md) · *ft*
 - [A coup or not? Peru crisis highlights Latin American polarisation](e1f7bf2c-872b-424a-8182-e654c9581d97.md) · *ft*
 - [Who would be a central banker in 2023?](a5c855ba-8194-41c3-9dc1-dcf7d48d99af.md) · *ft*
 - [Judge rejects MEP’s plea to be released in Qatar corruption scandal](591389f6-1fe4-41e3-91d0-f6551ee94428.md) · *ft*
 - [Hong Kong property: developers mourn demise of ‘coffin homes’ boom](fadf2b05-d8a5-4c92-ac04-8752ae5e6cea.md) · *lex*
+- [US banks: mind the $690bn bond valuation gap](9d00c9b7-5f22-47af-98a3-9d55624b6143.md) · *markets* (lex)
 - [Revenge of reality: how technology was discounted in 2022](375d6bf1-70c5-4091-810e-4b75bfdc7024.md) · *technology*
 - [Person of interest 2022: the longlist](04f9a614-c4ab-4f60-b615-20592042eb49.md) · *alphaville*
 - [10 Money Clinic episodes to shore up your finances in 2023](520266f7-e10a-4ba5-8e8b-d43813407942.md) · *ft*
@@ -57,11 +64,13 @@
 - [FirstFT quiz: the week in news](d3f255ea-c050-4eb1-b9f2-a86c1b6ad236.md) · *ft*
 - [Let’s fix the dodgy plumbing of our shareholder democracy](24dd9cf3-2dd4-4d58-831b-f65c9f9b6b81.md) · *ft*
 - [Packed houses for two Christmas concerts in London](0b56279b-043b-4e30-b970-e6508484cb7e.md) · *ft*
+- [Octopus/Bulb: falling energy prices reduce cost of government support](401be45d-d993-4de6-a313-775019603d17.md) · *lex*
 - [Peter von Kant film review — Ozon salutes Fassbinder with gender-swap update](9a92c1a2-20c3-4fb5-b04f-b30bdd19532f.md) · *ft*
 - [Corsage film review — Vicky Krieps crackles as an empress on the edge](8226a51a-d21d-49bf-aed3-9c04697d4666.md) · *ft*
 - [The Pale Blue Eye film review — Christian Bale and Edgar Allan Poe meet in ripe malarkey](8636b03f-5cc0-4563-a591-1444a4c27c86.md) · *ft*
 - [Brexit’s comeback year](1b4b8e8a-fe10-4146-80d6-6a1b776a0cf8.md) · *martin-wolf*
 - [I Wanna Dance With Somebody film review — glittery Whitney Houston biopic plays the hits](8a3bd3d7-2eab-4d5e-a8c4-9d5ebffec6ee.md) · *ft*
+- [YouTube secures $14bn NFL streaming deal as Big Tech chases sports rights](44953d73-cc46-4bea-bcb3-65661643c5fe.md) · *technology*
 - [America should be wary of singling out TikTok](42e94919-3d78-4ff9-8c7e-64d3c6f85a4d.md) · *gillian-tett* (technology)
 - [US Senate passes $1.7tn spending bill that includes new aid for Kyiv](0a7c53bf-bff3-4af1-9eba-e2b28fe339bc.md) · *ft*
 - [Scotland passes bill to make it easier to legally change gender](f4d3f80f-4556-4a25-9e32-4c58df09c596.md) · *ft*
@@ -95,6 +104,7 @@
 - [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](6a505d16-984f-4d8c-bbf3-ad546f65588b.md) · *ft*
 - [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](6a51776a-6a62-4cf6-93ec-6f9c6d28a132.md) · *ft*
 - [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](6fd61f4f-b16f-44a4-b8eb-1ed07f1ca49b.md) · *ft*
+- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](71fd0c13-0b90-488c-8d3f-8c8d2f063a9c.md) · *ft*
 - [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](754ea836-52a6-4dd3-99c0-d079a3faf2fe.md) · *ft*
 - [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](90dfe9ad-8b27-4dc6-96af-26e551155b90.md) · *ft*
 - [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](9aef90fe-43d5-469c-8f83-484a3e229ab0.md) · *ft*

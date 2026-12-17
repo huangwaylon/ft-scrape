@@ -1,0 +1,46 @@
+# 2023-02-21
+
+42 articles · [February 2023](../README.md)
+
+- [Investment scam reports rise by 193% in five years](c02a6d68-c58a-4b98-9294-bd2f382d5b40.md) · *markets*
+- [Letter: EU must grant Ukraine ‘privileged partnership’](0a3adbb5-492a-4f69-b5dc-9caafca1ac00.md) · *ft*
+- [UK planning laws need ‘modernisation’, Segro chief executive says](60a10a78-5dd5-42ef-a091-e1fcb9c0efa2.md) · *ft*
+- [Newmont’s $17bn Newcrest bid ignites gold sector M&A buzz](475ba2d1-6560-4eb8-a1ae-9dc19ba47647.md) · *markets*
+- [Ming Smith, MoMA review — a photographer who paints with light](14cfe06e-4caf-493b-a527-431811008513.md) · *ft*
+- [The World Bank prepares for a new, greener mission](5945ac4d-a0a9-434f-8b79-68875849b7df.md) · *ft*
+- [How to have stronger hair](b871afb3-b727-4e3e-8a38-e21c7102e0c8.md) · *ft*
+- [What de-influencing tells us about the state of the creator economy](38d04f54-a8b3-435e-b2bd-2f392e3b31f4.md) · *technology*
+- [A neglected tool of central banks shows its worth](aa991a72-f91b-4eec-bad9-9571360d2a4e.md) · *markets*
+- [Russia’s ‘second front’](5669548f-f0c0-4cc7-b9d7-131ab164639a.md) · *ft*
+- [Kate Forbes’ stance on same-sex marriage hinders path to SNP victory](83638a69-7840-4586-883d-da21a79280f4.md) · *ft*
+- [Russia to suspend participation in nuclear arms treaty with US](74a5d3f6-7e41-40e5-bc8e-ba22a93e2cf4.md) · *ft*
+- [Kate Forbes suffers big setback in bid to become Scotland’s first minister](d30bfc33-9fe7-4db2-8bbd-fd92e49ed3fd.md) · *ft*
+- [British business enjoys surprise rebound after six-month decline](72cd2b56-df35-41d3-84f1-db5ba5190caf.md) · *ft*
+- [Matt Hancock MP is promoting NFTs for his former Ukrainian lodgers](658b332b-4c0c-408f-8907-4ea1f3260069.md) · *alphaville*
+- [Walmart issues cautious outlook as Fed rate rises sink in](785dd1a2-099c-4299-9290-26bbce30ce57.md) · *ft*
+- [Quartet: How Four Women Changed the Musical World](e2c851be-369d-463f-8740-36f098d0a209.md) · *ft*
+- [A cosmic death spiral may tell us about the age of the universe](d3c09594-6fbd-4a6d-a839-89a154b6dae7.md) · *ft*
+- [Credit Suisse shares hit new low as chair’s claims come under scrutiny](d17a1815-40d7-478a-b716-59b1462ecafc.md) · *markets*
+- [Chancellor set to maintain personal tax rates despite windfall, experts predict](2538184c-b704-45b6-8d46-a89c65c73832.md) · *ft*
+- [Beating the Chicago chill](5216d936-7164-48b3-b501-72dc62a59c99.md) · *ft*
+- [E-money groups need ‘significant shift in culture’, UK regulator says](08e36e55-11f1-4edf-abec-89f858a69db7.md) · *markets* (equities)
+- [DUP warns Rishi Sunak ‘very key issues’ remain on any Northern Ireland Brexit deal](85d04e2d-edfa-4d3c-a39e-e34dd1bbc945.md) · *ft*
+- [Official review of UK anti-strike law ‘not fit for purpose’, say experts](02bcbb02-faa4-49b3-aabc-8e45b95613b1.md) · *ft*
+- [Why are UK public finances in much better shape than expected?](22e1f703-802b-44f9-a1ce-cc3ca3a51de9.md) · *ft*
+- [AbbVie accused of overcharging Dutch for flagship drug Humira](58707816-6332-450e-bcbf-673203176cc0.md) · *ft*
+- [Rishi Sunak weighs 5% public-sector pay offer to end waves of strikes](b779fdd6-89b5-4005-a482-7cbb11db5af1.md) · *ft*
+- [McKinsey to cut up to 2,000 jobs in back-office restructuring](946d816b-7b67-4f39-94a9-41dd5cc45daa.md) · *ft*
+- [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](2d0045e2-16b7-45b1-ad6c-328199c7043b.md) · *ft*
+- [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](39a8f2dd-3237-4478-b523-1c94eb54cc21.md) · *ft*
+- [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](515f82d6-d32c-42c8-9685-3b9d495a20b3.md) · *ft*
+- [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](5ba9228f-0d4e-4ff4-8546-3cf7ad5b777b.md) · *ft*
+- [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](7200cd75-2e4a-45d2-a811-a19ff19a8f2e.md) · *ft*
+- [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](75168236-7c70-4f17-8baa-a4d9f69eec23.md) · *ft*
+- [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](7719e1b0-6586-4448-b046-0e4ab850eefd.md) · *ft*
+- [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](7faa02a3-703d-4a4e-943d-a4f2e55fb996.md) · *ft*
+- [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](851f9971-26fc-4ea3-bac8-bf1be5270fff.md) · *ft*
+- [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](969ec1af-a9a3-4ab4-9623-e4377de1e474.md) · *ft*
+- [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](b44023ac-710f-4661-a7fa-91272b0f46ac.md) · *ft*
+- [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](ba4cfe2f-2a82-402c-98e4-8446ce423a28.md) · *ft*
+- [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](f93da3c4-9447-482e-a1cf-8d1195f190d9.md) · *ft*
+- [Correction: Kristóf Szalay-Bobrovniczky](26a90d78-d146-4b68-a27b-cd8b5f39e63e.md) · *ft*

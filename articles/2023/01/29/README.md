@@ -1,17 +1,24 @@
 # 2023-01-29
 
-59 articles · [January 2023](../README.md)
+80 articles · [January 2023](../README.md)
 
 - [FT Crossword: Number 17,318 (News Puzzle)](175df2d8-2e31-48ac-8151-497149972288.md) · *ft*
+- [The problem with Kishida’s ‘new capitalism’ philosophy](44846936-4cf0-4cb5-902c-dfe534feb5d8.md) · *ft*
 - [Japanese companies step up intelligence gathering as US-China tensions mount](ad6568a4-ca3d-4334-8ad6-7939ce5600b0.md) · *ft*
 - [Memphis police disband unit connected to death of Tyre Nichols](e6b3ce97-06cd-4089-aa2d-d2cc79078215.md) · *ft*
 - [Four cultural spots to hit this spring](a841ccaa-55e8-424c-a3b9-5a7954e5fbc5.md) · *ft*
 - [BlackRock steps up spending on US lobbying in face of anti-ESG attacks](c8bb6b6c-ad36-41b4-a942-6063e5dd4aee.md) · *markets*
+- [China’s film industry shoots for post-Covid recovery](115485a1-99b7-4b3b-85dc-759179833981.md) · *ft*
 - [The shock of mass lay-offs is only the beginning for companies](7da265f6-d4c5-4542-af0c-d33858773572.md) · *technology*
+- [RQ Bio partners with AstraZeneca in Covid antibody fight](af9174df-2d5d-4452-ba91-bf1ab1714f1a.md) · *ft*
+- [US egg prices boil over as avian flu and feed costs hit supplies](b43465b2-49b5-4bd3-a7f9-2e517128ec0a.md) · *ft*
+- [Inside the ‘Qatargate’ graft scandal rocking the EU](4663bc9e-eaa5-485f-baaf-2a85dc0eac07.md) · *ft*
 - [Hungary’s soaring inflation puts squeeze on Viktor Orbán](6074bbc2-247b-46a1-bcce-03c464cec8b4.md) · *ft*
 - [‘Flying with one engine’: why global food supplies are at risk despite falling crop prices](067a22f4-20e8-4bce-8eb4-7a928f7ee65c.md) · *markets*
+- [French banks set to lose out on rising rates due to loan repricing rules](e0b1d6cb-46dc-4275-adad-0182528b3d1b.md) · *ft*
 - [The grim world of office spyware](0ef408e3-58ec-4191-b1dd-19ec18310c61.md) · *technology*
 - [Black box economics: Russia’s internal struggle over classified financial data](42b53987-8280-469e-8014-9ddb0c98463b.md) · *ft*
+- [Investors wait for signs the Bank of England’s heavy lifting is done](c641d43a-0817-4fe5-b038-cc88ea1781b8.md) · *ft*
 - [A new generation refuses to keep quiet on age discrimination at work](7dc366e1-3553-4d86-874f-3ae12ff8effb.md) · *ft*
 - [3D printed homes: nozzle application for tech will ensure prefabs sprout](648e8306-cc0b-4abc-929f-de4184be7a79.md) · *lex* (technology)
 - [The News Puzzle: Test your knowledge of this month’s events](70acb250-0018-44ea-9f03-7f735e780994.md) · *ft*
@@ -20,11 +27,15 @@
 - [Europe’s wind industry flags further weakness in 2023 despite energy demand](74ff8ff7-8009-413a-8f2e-2a3c34695d78.md) · *ft*
 - [Israel to loosen gun laws after Jerusalem attacks](00d190c8-f054-4794-8096-3c75d9e11b77.md) · *ft*
 - [The two amigos putting Garnacha on the map](8cbea551-9dae-44a0-9322-ddf8ac56d246.md) · *ft*
+- [Nuclear industry calls for new UK reactors as ‘matter of priority’](86689352-2840-4d76-9bf8-f26fe28a8566.md) · *ft*
+- [Scholz rules out sending fighter jets to Ukraine](4cf676d1-6c48-4b08-8ebe-e2f0bae3be09.md) · *ft*
 - [The world is not ready for the long grind to come](4e5f3e36-cdab-4661-90e2-0c0d94a2100e.md) · *ft*
+- [Beware hollowing out the City of London](6d2182f7-c71c-449f-bdab-b54480765735.md) · *ft*
 - [Zahawi affair raises doubts over Sunak’s ruthlessness](85f4f536-c067-4075-9f63-eb1610fb9957.md) · *ft*
 - [The EU should welcome a green subsidy race](cb8c5590-ad1f-4213-b8e1-ce4a41b76eaa.md) · *ft*
 - [Another threat to UK media freedom](73e39ffd-b146-4fea-9500-358dcae5dd52.md) · *ft-view* (technology)
 - [Will the Fed’s rate decision bring it closer to achieving a ‘soft landing’?](d1e188ee-2212-4476-ae60-bb4d689995aa.md) · *ft*
+- [Rio Tinto apologises for losing highly radioactive capsule](df6041db-b736-4586-8e75-42f8c9c4a649.md) · *ft*
 - [Brussels loses bid to join legal fight over Spanish green subsidies](5632d1a5-8e53-4f20-b39f-8a148a375526.md) · *ft*
 - [Drones target Iranian military site in Isfahan](711db19b-59e1-4be6-b67f-963a88f49e62.md) · *ft*
 - [Why the CoBrA art movement still has bite](84e65e81-029f-4f45-9ea1-f4f15422a589.md) · *ft*
@@ -34,15 +45,20 @@
 - [Adani Group says short seller’s report was ‘calculated attack on India’](f0403ce4-98f9-4aed-8af7-a7f0b3ad1445.md) · *ft*
 - [Nato boss seeks to strengthen Asian alliances](fa2001dd-6e80-4728-a8e9-756521d38b6c.md) · *ft*
 - [Can Rishi Sunak move on from the era of ‘Tory sleaze’?](c1e8c3bc-9c87-4c02-bed2-e15396450e5a.md) · *ft*
+- [EU to consider listing Iran’s Revolutionary Guards as terrorists](49545fc1-e318-43c9-9bfd-142a4c3b65e4.md) · *ft*
 - [FirstFT: Interest rates set to reach 15-year highs as investors worry](30fdf981-a06e-4e61-8f68-3b05a1823fd6.md) · *ft*
 - [Geography class: Geography is (almost) everything](54062e8a-c0a1-4642-bf67-a1e68566c4f9.md) · *ft*
+- [Economics class: China’s record $2.6tn rise in savings fuels ‘revenge spending’ hopes](18903775-d289-4d97-a60f-5d6d19060bef.md) · *ft*
 - [Politics class: Hunt examines new fiscal powers for mayors in England](4d6f12cd-c073-432a-abe5-8a4a91967e4d.md) · *ft*
 - [Live news updates from January 30: Unilever appoints new CEO,](216fc420-ed7d-450a-99c6-d2f7bade644e.md) · *ft*
 - [Live news updates from January 30: Unilever appoints new CEO,](237864f5-f0ba-4e59-a2fa-83a312e4522e.md) · *ft*
+- [Live news updates from January 30: Unilever appoints new CEO,](248be0a9-a814-4ae5-bf7e-2a6095253fa1.md) · *ft*
+- [Live news updates from January 30: Unilever appoints new CEO,](2c0c95e8-7b2c-40f0-96e0-3e26cea24e7c.md) · *ft*
 - [Live news updates from January 30: Unilever appoints new CEO,](2ceccaad-5626-4250-bb76-9dd78bebcc7d.md) · *ft*
 - [Live news updates from January 30: Unilever appoints new CEO,](2eeb708c-5fc8-44fc-bf2d-18a54372e720.md) · *ft*
 - [Live news updates from January 30: Unilever appoints new CEO,](31c76d2b-e9dd-49bd-8f0e-7eb51f03ae81.md) · *ft*
 - [Live news updates from January 30: Unilever appoints new CEO,](32629b29-c4a2-4d80-b5a7-e4716b18abe0.md) · *ft*
+- [Live news updates from January 30: Unilever appoints new CEO,](365f25a2-24e9-4954-845d-c7cb82d51fd7.md) · *ft*
 - [Live news updates from January 30: Unilever appoints new CEO,](39ff22f9-5c23-4097-8d07-648d01dcfbe8.md) · *ft*
 - [Live news updates from January 30: Unilever appoints new CEO,](3be2ec04-c470-47d2-a1b1-de5f30ddd286.md) · *ft*
 - [Live news updates from January 30: Unilever appoints new CEO,](457fe1a7-7276-4494-825f-4e31ac6d7da1.md) · *ft*
@@ -54,8 +70,13 @@
 - [Live news updates from January 30: Unilever appoints new CEO,](6e0aa420-618f-4fbb-9e98-5a26a2aec99e.md) · *ft*
 - [Live news updates from January 30: Unilever appoints new CEO,](76cae7df-c3d0-47ef-8f80-a16548b231ee.md) · *ft*
 - [Live news updates from January 30: Unilever appoints new CEO,](821d63f4-f1d9-4785-8ccb-7c512a1cbe02.md) · *ft*
+- [Live news updates from January 30: Unilever appoints new CEO,](8aa0a6cd-a7fe-4374-81ed-787e13560116.md) · *ft*
+- [Live news updates from January 30: Unilever appoints new CEO,](8aece8f1-653d-4e12-b93e-68efe24772a2.md) · *ft*
 - [Live news updates from January 30: Unilever appoints new CEO,](a1816bb8-dede-4f5e-987f-3a6446fc1462.md) · *ft*
 - [Live news updates from January 30: Unilever appoints new CEO,](ac94cf97-1674-4305-bb9e-6b35cd068c0c.md) · *ft*
+- [Live news updates from January 30: Unilever appoints new CEO,](acd7150d-5362-4604-9f9f-1adbb793fd52.md) · *ft*
+- [Live news updates from January 30: Unilever appoints new CEO,](ae1105f4-2d15-471c-a4c8-fba110104782.md) · *ft*
+- [Live news updates from January 30: Unilever appoints new CEO,](b10c3842-ce2f-4df4-af25-5ba5df025a83.md) · *ft*
 - [Live news updates from January 30: Unilever appoints new CEO,](bebc961c-916b-4c42-a591-b6f6e06c2dd5.md) · *ft*
 - [Live news updates from January 30: Unilever appoints new CEO,](d8118c65-209c-426c-9b58-faff00c49691.md) · *ft*
 - [Live news updates from January 30: Unilever appoints new CEO,](e5dd2e83-8c91-4c0d-8284-9ec577a58257.md) · *ft*

@@ -1,30 +1,97 @@
 # 2023-02-13
 
-26 articles · [February 2023](../README.md)
+93 articles · [February 2023](../README.md)
 
 - [Labour and Tories trade blows over government ‘debit card waste’](3fd6cd10-7538-4f08-b0b9-226e3d58de10.md) · *ft*
+- [FT Crossword: Number 17,331](4d05e30d-ee65-4d1f-b076-d1ba89717757.md) · *ft*
+- [UK pub closures in 2022 near to highest level in a decade](08bd9a70-63f9-49a4-8cc5-fa071d3d229a.md) · *ft*
+- [India’s tech investors struggle to cash out as funding falls](ebd77a81-cef6-4df9-a921-c22680c2923f.md) · *technology*
+- [Correction: BP climate commitments](4e14ee4b-0f83-43fc-af3a-a3b5ba10ece9.md) · *ft*
+- [Letter: Bears, spy balloons and Xi](b6412185-90ff-4148-b5e9-4111bb3fcc99.md) · *ft*
+- [Letter: The right lessons to take from the LDI debacle](04c472b3-779d-482e-a767-3cd20b1a7271.md) · *ft*
+- [Letter: This boomer’s solution is to tax property properly](7666839e-5767-48d5-be74-6de3c3479756.md) · *ft*
+- [Letter: Here’s my road map to Britain rejoining the EU](28abb11f-d92e-465d-b4f9-24cd892de9bb.md) · *ft*
 - [Letter: China the ultimate competitor — and capitalist?](7ba977f0-0700-416b-a2fa-767f255566d0.md) · *ft*
+- [How economic reasoning can find solutions for problems, big and small](1bc7835f-2791-4507-bf36-98d323a046d2.md) · *ft*
 - [Is there such a thing as too much pay?](29d7826c-b591-4c02-aa13-d570f5629c11.md) · *ft*
 - [Zambian finance minister criticises creditor delays in debt restructuring](b136a36b-5822-4647-8efe-67fc18b00ea3.md) · *markets*
+- [BP defends transition strategy after curbing retreat from oil and gas](96b814e6-16a6-4865-8758-d2528ce515b9.md) · *markets*
+- [Senior Conservative business leader quits party and switches to Labour](0668efbd-ca9c-4b8b-a1c1-0c2adcd75348.md) · *ft*
+- [Six numbers that show why Credit Suisse has little leeway](03190535-8832-4c93-8b68-4f58115f6ca3.md) · *ft*
 - [China and America are locked in destructive codependence](adb0ba48-eea2-43c0-aa28-f0a93b3d4203.md) · *ft*
 - [Politics round-up — inside stories on turbulent times](241d96b1-9b37-4854-af10-ff54945f63d1.md) · *ft*
+- [Can this man turn Amazon around?](a8cdfe3a-a445-476c-b4a7-367468ac1398.md) · *technology*
+- [Peru crisis deepens as agreement on early polls eludes lawmakers](a353839d-4c36-446c-b680-ff7097d3918e.md) · *ft*
+- [Giorgia Meloni bristles over Italy’s ‘junior’ seat at European table](f9fe7c36-7026-4765-9852-17ba43930b03.md) · *ft*
 - [Rush for US clean energy subsidies boosts brokers and lawyers](c09ae3c0-80e4-48ae-a51e-1b4386cf0927.md) · *ft*
+- [Syrian refugees in Turkey face rising hostility](f527418c-6c53-41c6-a483-4f2f656a94a2.md) · *ft*
 - [Why Moldova’s PM reshuffle is being spun as a show of strength](9cb342af-ee02-45d2-bf34-1ffafee6d798.md) · *ft*
+- [Asset Management: Tiger defends private valuations](a4878a44-1ab6-4021-ba09-9b1df730021a.md) · *markets*
+- [A lesson for Italy from Germany’s debt management](393081f8-9eb0-4f15-b44f-92009d3894aa.md) · *alphaville* (markets)
 - [Earnings: more mixed messages](38e838a0-bdb3-4d23-b1f5-1d0cb0cb5000.md) · *unhedged* (markets)
+- [New podcast Why Women Grow looks at gardening from a feminist perspective — review](8d32473a-8426-4ad9-893d-3d419bae8e21.md) · *ft*
+- [EY quits as auditor of MJ Hudson following ‘loss of trust’](0910d31f-f2f5-4721-a942-77d03ff9b389.md) · *ft*
+- [What’s the McFlurry about fashion and fast food?](1b9f2cf0-a0db-4778-a313-fb459bae0fba.md) · *ft*
+- [Ban on Gove’s ‘piggy bank’ risks stalling regional regeneration plans](c10bdfc1-abf2-4712-bde2-300b1e0e7310.md) · *ft*
 - [US stocks rise as investors look to inflation data](392b76e7-7a4f-4afa-ac63-9655043150bd.md) · *markets* (equities)
 - [EU set to avoid recession following gas price falls, says Brussels](c70c734d-d27d-40c8-a684-490b81760090.md) · *ft*
+- [Stan the Man](0990f3c9-b762-4c98-9eee-05f80410cced.md) · *alphaville*
 - [China accuses US of 10 balloon incursions in its airspace](1870e6ba-3ecf-41d9-ab0f-8fa3d0a33ea3.md) · *ft*
+- [Vulcan increases lithium targets as demand grows from carmakers](b4ce6466-451e-4392-aceb-53f84acb8269.md) · *markets*
+- [Germany’s policy shift is real but still falls short](cd19430d-8506-4e16-9c43-c341accc6547.md) · *ft*
 - [Shareholder revolution](89d9482c-8ad5-43fc-b624-cc7b2f9d7e74.md) · *markets* (gillian-tett, technology)
 - [Military briefing: why Volodymyr Zelenskyy is pressing for western weaponry](73153e67-206d-47cb-82f5-01db8456675d.md) · *ft*
+- [The EU’s turn to dodge litigation that stops it going green](d2c3f52e-7d85-4126-86cd-b35e5ba7c688.md) · *ft*
+- [US regulator orders halt to minting Binance-branded stablecoin](8817e1a5-e788-4398-abdb-ae9d4f0e905f.md) · *markets*
+- [It makes no sense to blame the west for the Ukraine war](2d65c763-c36f-4507-8a7d-13517032aa22.md) · *ft*
 - [Singapore banks: Adani saga raises doubts about overseas push](1e232a27-d909-4803-b7b9-aa156305ea0d.md) · *lex*
 - [Nato is in ammunition race against Russia in Ukraine, says Stoltenberg](3d3c9102-b8ef-4b1c-a8dc-6c844de71981.md) · *ft*
+- [US fintech FIS to spin off Worldpay payments business](1059bf17-1b65-4163-ae95-56fe605f3309.md) · *markets*
+- [Will trade decoupling become capital decoupling?](1c77767f-8228-4865-9c6f-a11d7f4eee40.md) · *martin-wolf*
 - [The detailed, subjective ranking of research note graphic design you’ve always wanted](215ff743-c10c-46e7-a63a-7b3aea353ca2.md) · *alphaville*
+- [Ordinary Americans are counting the cost of thriving](b00b992f-dbd4-454d-8db9-2f1ee4f50fac.md) · *ft*
+- [Two Sisters by Blake Morrison — the challenge of family memoir](7ffaadcd-33ad-42af-873e-034755e8faae.md) · *ft*
+- [China shows that suppressing strikes only fuels discontent](7567761b-4fcd-4c03-8ccd-a8f97efe50ff.md) · *ft*
+- [For better or for worse, I’m British now](4a5108e7-d0d3-43ac-bb5a-86263f9b49ae.md) · *ft*
+- [Liberty Global buys 5% stake in Vodafone worth £1.2bn](1ef28c4f-24e9-4026-82ff-10e688c48842.md) · *ft*
+- [Britten Sinfonia, Barbican review — Delius rarity and oud master delight in thoughtful programme](2e5c1ec5-e679-411f-a0c5-e46a9e1f2351.md) · *ft*
 - [Birth, death and BLS](072482b0-05ab-4d61-8947-2a6d94b49b94.md) · *alphaville*
 - [What to wear to your company offsite](0d9ab217-f736-4a55-b16f-a1fe082cf381.md) · *ft*
 - [Chanel owners among French families backing Rothschild delisting](5286c96a-b62f-4616-b468-1ec674be7300.md) · *ft*
+- [EU energy: strict rules on green hydrogen hurt nascent industry](1c89c276-ad15-4a8f-bb94-f651c770dc68.md) · *lex*
+- [Kape Technologies: Teddy Sagi gambles on quiet minorities](b2015b87-d92b-4883-99f7-ed5147a99211.md) · *lex* (technology)
+- [Brexit has cost UK £29bn in business investment, says BoE rate setter](270cb4f7-31eb-4dac-bd36-2250f49de057.md) · *ft*
 - [Frederick Barclay told payment to ex-wife in £100mn divorce is ‘essential’](b0c0dc63-e7ce-494a-88f4-83cec5e27169.md) · *ft*
+- [Drop in gas prices fuels EU economic optimism](4bb9dff5-ee3a-430b-a3d3-2ca3d2018de4.md) · *ft*
+- [A sound choice for the Bank of Japan’s next governor](a4dc351f-7ef4-4e81-befd-57a6b957f8e6.md) · *ft-view*
 - [FIS/Worldpay: finserv group should not rush for a divorce](7f2b7ee2-e030-4e55-a1c1-82c7d4c393f7.md) · *lex* (technology)
 - [Belfast shipyard that built the Titanic prepares for relaunch](4ac1d68d-f5ee-4654-9745-816b84a8f088.md) · *ft*
+- [France and Germany split over EU green hydrogen rules](5c32002f-b095-49e3-aae0-660a48d38815.md) · *ft*
+- [Ford to license electric vehicle battery tech from China’s CATL](08f08895-0ea0-40da-af31-2d29e2ae62e9.md) · *ft*
+- [Homeworking tax rules in UK need to be simpler, say experts](8526adc6-bbad-430f-aa88-9489ed4ea9a6.md) · *ft*
+- [US recovers electronic components from suspected Chinese spy balloon](f7b6f73a-b0a8-49f8-bf64-ec6ce7df7aa7.md) · *ft*
 - [FCA to gain powers to crack down on ‘buy now, pay later’ firms](87399d17-8d93-4a6a-a056-b062ed07ce79.md) · *markets*
+- [Western intelligence shows Russians amassing aircraft on Ukraine border](3fd6e91f-71e4-4c02-9360-be20a2a78763.md) · *ft*
+- [Live news updates from February 14: US inflation slows less than expected, Xi promises greater trade with Iran](08dd4867-1cca-4491-9adc-007d55068d48.md) · *ft*
+- [Live news updates from February 14: US inflation slows less than expected, Xi promises greater trade with Iran](0f74fc26-0614-4066-b682-7e61f1f811ff.md) · *ft*
+- [Live news updates from February 14: US inflation slows less than expected, Xi promises greater trade with Iran](20c927c8-f86a-486a-997e-1f1ab457c85b.md) · *ft*
+- [Live news updates from February 14: US inflation slows less than expected, Xi promises greater trade with Iran](290ca59b-bb2b-494d-a6bf-fe892c64581c.md) · *ft*
+- [Live news updates from February 14: US inflation slows less than expected, Xi promises greater trade with Iran](4f2c3c54-47fd-41d9-942f-c3b154dd429e.md) · *ft*
+- [Live news updates from February 14: US inflation slows less than expected, Xi promises greater trade with Iran](54206768-04c8-43f0-ba64-f67622f0f727.md) · *ft*
+- [Live news updates from February 14: US inflation slows less than expected, Xi promises greater trade with Iran](61fede61-65cb-4fce-8a3c-d16f4f4c08a4.md) · *ft*
+- [Live news updates from February 14: US inflation slows less than expected, Xi promises greater trade with Iran](642bce5d-3288-41c5-b7f7-ab34810efa84.md) · *ft*
+- [Live news updates from February 14: US inflation slows less than expected, Xi promises greater trade with Iran](6cadc0b1-e75b-4345-aca9-66201e68b1c5.md) · *ft*
+- [Live news updates from February 14: US inflation slows less than expected, Xi promises greater trade with Iran](7a41a3b5-f113-40bb-b84e-ea17b5d0ae5a.md) · *ft*
+- [Live news updates from February 14: US inflation slows less than expected, Xi promises greater trade with Iran](7e539332-b20a-4633-a112-fa527eae91fb.md) · *ft*
+- [Live news updates from February 14: US inflation slows less than expected, Xi promises greater trade with Iran](90a33ef2-c13e-4d0c-aeb4-c40b4713037e.md) · *ft*
+- [Live news updates from February 14: US inflation slows less than expected, Xi promises greater trade with Iran](9850f08b-d07c-43f5-91fc-385d139bcf6b.md) · *ft*
+- [Live news updates from February 14: US inflation slows less than expected, Xi promises greater trade with Iran](9895ab53-703c-4138-88ab-0201f21f5ac1.md) · *ft*
 - [Live news updates from February 14: US inflation slows less than expected, Xi promises greater trade with Iran](9d79716e-4630-4d63-b9de-7c6bd8ece063.md) · *ft*
 - [Live news updates from February 14: US inflation slows less than expected, Xi promises greater trade with Iran](9f3f2b3a-4f61-444f-823f-9b604ab6cba8.md) · *ft*
+- [Live news updates from February 14: US inflation slows less than expected, Xi promises greater trade with Iran](afc7444c-71b8-4c6c-8a00-6d8d8e1deaa1.md) · *ft*
+- [Live news updates from February 14: US inflation slows less than expected, Xi promises greater trade with Iran](c4afd1c1-e169-41d7-ab79-c437afb16d89.md) · *ft*
+- [Live news updates from February 14: US inflation slows less than expected, Xi promises greater trade with Iran](c76454bc-9508-404a-9519-0b3c3cc48ad2.md) · *ft*
+- [Live news updates from February 14: US inflation slows less than expected, Xi promises greater trade with Iran](dda3ed63-0fa9-4cd6-b1e4-0d62ec6fd1ad.md) · *ft*
+- [Live news updates from February 14: US inflation slows less than expected, Xi promises greater trade with Iran](de9870af-3025-4de6-aa32-59e6f2b12b03.md) · *ft*
+- [Live news updates from February 14: US inflation slows less than expected, Xi promises greater trade with Iran](e8b41237-4830-4d53-894a-61959c1964f7.md) · *ft*
+- [Live news updates from February 14: US inflation slows less than expected, Xi promises greater trade with Iran](fb42d084-0a87-4203-aaaa-0fd46d838bf1.md) · *ft*

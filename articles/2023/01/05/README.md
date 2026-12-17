@@ -1,6 +1,6 @@
 # 2023-01-05
 
-143 articles · [January 2023](../README.md)
+151 articles · [January 2023](../README.md)
 
 - [NHS in terminal crisis](f15af642-b604-4783-a276-ddd01be3733a.md) · *ft*
 - [Letter: I trust they didn’t think I was watching daytime TV](86c8d659-fb70-447f-aea2-3ebf7cd95108.md) · *ft*
@@ -16,6 +16,7 @@
 - [Gallerist Richard Koh: ‘Younger buyers are coming in — the idea of collecting is different’](31da4f37-60b7-4fbd-9b89-4ee6b7b36626.md) · *ft*
 - [‘Museums aren’t the be-all’: inside Singapore’s independent art scene](483da502-ccf0-4eb7-b51b-82e0399097a7.md) · *ft*
 - [Artist Mit Jai Inn: ‘My work is a process, a living condition, not painting’](8074bcf3-81de-4b94-8854-ca36ec01d5bf.md) · *ft*
+- [Letter: Kensington and Chelsea got it right on energy-efficient rules](e217ec44-5e7b-43d9-9016-e9ca1a779296.md) · *ft*
 - [UK needs ‘war effort’ to cut energy bills and carbon emissions, say MPs](3fa3951b-0e7c-4258-b9b3-5fd2ecff7f5e.md) · *ft*
 - [UK sales of electric cars overtake diesel for first time](5e0379d4-c8fd-4961-8c63-b8ddd2844a90.md) · *ft*
 - [Taliban’s move to block women aid workers disrupts and divides NGOs](6bdffb37-b0e8-4fba-8e18-e9e93eb23cc7.md) · *ft*
@@ -23,6 +24,8 @@
 - [Amazon plans to cut 18,000 jobs to rein in costs](0371225d-3131-4937-8af2-03582ca5e44d.md) · *technology*
 - [Glencore shareholders demand more clarity on coal plans](ba8d8d18-d44f-4600-9ef3-27813b849f2f.md) · *markets*
 - [Windfall levy shouldn’t blow UK’s green ambitions off course](6c952368-b51f-40eb-8293-243b75f8e1c8.md) · *ft*
+- [Falling inflation in Europe](e1c27a3e-b00a-40ed-b9cf-bbddcf2b880d.md) · *ft*
+- [Forget the luxury fleece](df7eda5d-5a23-4221-9ed8-c5255c14bc18.md) · *ft*
 - [Can awe change the way we see the world?](181bddaa-54c9-493c-92b5-29b7b88a23df.md) · *ft*
 - [Godot at 70: waiting for Beckett’s classic to evolve](2ceb1529-9d35-4975-8317-ba045ba00425.md) · *ft*
 - [The coming corporate dramas in Hollywood’s age of anxiety](8a8d613c-b804-451b-a084-f03ac716e14e.md) · *technology*
@@ -69,6 +72,7 @@
 - [Keir Starmer to review Labour pledge to abolish university tuition fees](1bafcd0f-628e-46bb-b9ae-3a84f3f1e94f.md) · *ft*
 - [SEC intervenes on Binance US bid to buy assets of bankrupt crypto lender](db3dcbe4-e55d-46f4-945f-4ff6bcefc722.md) · *markets*
 - [The natural gas war premium is gone](1c303348-7a02-474e-8ae9-7985a16377c5.md) · *markets*
+- [Ask a stylist: how to look more memorable](e0a7520d-fe60-42b7-a975-9c8f67b18d79.md) · *ft*
 - [Equinor and RWE to build hydrogen-ready power plants](e047ef5c-6a9a-46fe-98e4-84093dfb5b54.md) · *markets*
 - [World elections will shape the outcome of the war in Ukraine](c6972372-a02a-4b42-abba-3d98296e08f3.md) · *ft*
 - [In (partial) defence of Silicon Valley](ae6575ea-2af4-4557-bce2-f924dca7d676.md) · *technology*
@@ -88,6 +92,7 @@
 - [The surprising Covid legacy for America’s homeschoolers](0a77bfd8-87ae-448a-b5e4-b8133b0891f4.md) · *ft*
 - [The Strange Survival of Liberal Britain — the pre-first world war age of anxiety](03a7d2cb-4284-4c8e-bc7a-3bff58dabc4c.md) · *ft*
 - [Bed Bath & Beyond; going, going & gone?](923b310c-3137-465f-9823-6df01cf7dcb5.md) · *alphaville*
+- [The consumer strains in the UK’s era of less for more](9f516a10-a3a7-48cf-b6f2-59931acc4337.md) · *ft*
 - [First Abu Dhabi Bank backs away from Standard Chartered bid](88d2aef8-d706-4c53-bc75-5689ad8e9b7f.md) · *ft*
 - [Hot property: five homes for sale with ‘wellness’ features](ed113a46-8a63-4be0-9734-c02eff6a03ea.md) · *ft*
 - [European gas: weathering the coming storm](8b410d45-7dd3-4a56-a83c-8cec4bd41d6f.md) · *lex*
@@ -98,6 +103,7 @@
 - [‘Social tariff’ needed in Britain as high energy bills set to endure](72cd7111-8306-4840-92af-7bd4b6f99b1c.md) · *ft*
 - [Antonio Banderas is a cashmere-smooth Miami hitman in The Enforcer — film review](0d1a3bf7-ad09-4cf9-9b54-9e8bb9594f0f.md) · *ft*
 - [A Man Called Otto film review — Tom Hanks gets ratty in confused black comedy](0e10ea74-48ac-4217-b858-27d27cb1d30e.md) · *ft*
+- [Alcarràs review — bruised, bucolic film has notes of bitterness](e2e8e8d8-210c-490a-95b8-b50311527c84.md) · *ft*
 - [An encouraging start to the year](ff488ad8-03d3-4a4c-b471-100a1d98130e.md) · *ft*
 - [Conductor Edward Gardner: ‘We are being asked to widen what we give audiences’](28735b96-e45c-4225-9d50-ebe23ced2137.md) · *ft*
 - [Turkish court freezes opposition party’s campaign funds ahead of elections](1a8f2959-e7f8-4518-a2cf-4c43c7e06a13.md) · *ft*
@@ -111,6 +117,8 @@
 - [SEC says ex-BlackRock manager did not disclose conflict of interest with film studio](8cb4a05b-2fc2-4b51-a492-ae7ae34e6a1e.md) · *markets*
 - [FirstFT quiz: the week in news](ad543083-1bc6-43f6-8f23-2992fb702033.md) · *ft*
 - [FirstFT: Historic deadlock](f615f418-d00a-4dd2-89b2-96ba65e2362a.md) · *ft*
+- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](10e18f30-fab4-4300-8ec4-f289a26cf089.md) · *ft*
+- [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](1b8cabdd-60e4-4629-95e3-2089adabf28b.md) · *ft*
 - [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](1c790ee0-dd39-4de1-bd5a-68c5de9a4e0d.md) · *ft*
 - [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](23ec44b1-62fa-4e1c-aee7-94ec0ed728dd.md) · *ft*
 - [Live news updates from January 6: US job growth slows, Shell to pay $2.4bn in windfall levies](2a5e40f1-3d45-4fe8-b118-b1964bd6630d.md) · *ft*

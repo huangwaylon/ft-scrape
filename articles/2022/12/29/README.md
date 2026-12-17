@@ -1,6 +1,6 @@
 # 2022-12-29
 
-66 articles · [December 2022](../README.md)
+67 articles · [December 2022](../README.md)
 
 - [FT Crossword: Number 17,291](20f1df74-f482-44b5-a66f-6389c24ff33a.md) · *ft*
 - [Letter: Brexit sulking does not explain underperformance](f910e5f7-59d2-44d4-8bed-f0bd2f68e3e8.md) · *ft*
@@ -61,6 +61,7 @@
 - [World must be vigilant amid China’s Covid reopening](7ae52dde-1074-48e4-9380-9a50211edb9c.md) · *ft-view*
 - [Green champion Marina Silva returns to Brazil’s environment ministry](1d188031-12e8-4c5e-9aa6-374e8915d66a.md) · *ft*
 - [Small UK companies struggle to secure affordable bank loans](f7940fc4-9950-4f5e-998b-f5fb329d6934.md) · *ft*
+- [UK weighs Covid restrictions for travellers from China](87e77db4-21a6-404d-b0b8-dc5eae27dfbe.md) · *ft*
 - [AmerisourceBergen slapped with federal lawsuit over opioids crisis](e48135e2-7d09-4cbd-b433-46f3835c4a62.md) · *ft*
 - [Pelé dead at 82 after stellar football career for Brazil](37b17abe-42f3-4454-843f-0fabda968ae9.md) · *ft*
 - [Pelé, football star and global symbol of Brazil, 1940-2022](9a54070a-d503-41fc-816c-e6f9d477951c.md) · *ft*

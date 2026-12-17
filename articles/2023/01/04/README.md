@@ -1,6 +1,6 @@
 # 2023-01-04
 
-130 articles · [January 2023](../README.md)
+136 articles · [January 2023](../README.md)
 
 - [Letter: Some facts omitted in tale of Dostoyevskian intrigue](d6b81ca2-c3c0-4066-89fa-a41b755dfd09.md) · *ft*
 - [Letter: The divergence in UK life expectancy is disturbing](0991b66e-aa8f-434d-80cb-db9bd1f0c2a2.md) · *ft*
@@ -117,6 +117,8 @@
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](78bb165e-03a7-47e9-b19b-3555ecc9ddb0.md) · *ft*
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](8c0db906-a85b-4c56-a228-8d0aaf572b94.md) · *ft*
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](9f1bfcac-54b8-499e-b9d6-2221479dc00a.md) · *ft*
+- [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](a5825fe3-de4d-42ee-9e59-0dae215e5fe0.md) · *ft*
+- [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](aa48e9d4-dad8-4a9b-a59b-cd49e7c77db0.md) · *ft*
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](ad200279-b67e-46ea-b87a-e56559504394.md) · *ft*
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](b3d909e5-70b3-4c47-8d53-b43d14a5f4e0.md) · *ft*
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](b68d2926-e6bb-4b9c-b220-369aba8c9aa4.md) · *ft*
@@ -124,8 +126,12 @@
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](b847ce47-52fb-4166-9adc-3e3e9bb0511e.md) · *ft*
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](c49e7553-c25b-43b8-b7c6-b45957c4cd5c.md) · *ft*
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](c7794f79-9aa5-4c15-a532-9e1e5cfd08e1.md) · *ft*
+- [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](cd24b9cf-de0b-445a-83ef-2d172180c266.md) · *ft*
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](d186e9c8-319f-43a1-99e6-d9bd32a93147.md) · *ft*
+- [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](d1c9324b-1146-465d-9acd-eb378cfffc5f.md) · *ft*
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](d3ea6145-5caa-457a-99f6-5ad6c4c8e5b4.md) · *ft*
+- [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](d8b3aaf6-0581-4cac-997d-7ec30e8203fe.md) · *ft*
+- [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](dce05e56-1746-4f4d-a596-dc709098619d.md) · *ft*
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](e160541c-5c7d-41af-a663-e56221990f4d.md) · *ft*
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](e71496a1-179d-4512-a2a7-ddee4a063e9e.md) · *ft*
 - [Live news updates from January 5: McCarthy set to lose tenth Speaker vote, Amazon to cut 18,000 jobs](fd4f0cb3-0439-4ce4-b557-bca468c703ef.md) · *ft*

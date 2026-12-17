@@ -1,0 +1,60 @@
+# 2023-02-20
+
+56 articles · [February 2023](../README.md)
+
+- [A shift in fund flows from Japan will be felt around the world](64ddc873-0458-4df4-ad1e-cdee396c9dd3.md) · *markets*
+- [Letter: Guterres has no excuse for delays helping Syrian quake victims](63992947-a63c-4ab7-ab92-4f4a3ea6fb6c.md) · *ft*
+- [CEO whisperers: who does the boss turn to in their hour of need?](e24f8965-6848-4f66-96d5-e39674a61cb3.md) · *ft*
+- [‘You look like you’re swimming in cash when everyone else is swimming in sewage’](5205126e-35b9-4b6f-84bf-20aeed7e95f3.md) · *ft*
+- [Scottish business leaders call for reset with SNP after Sturgeon](9e28c606-2673-498f-9489-2caabab63e69.md) · *ft*
+- [Biden in Poland for Ukraine war anniversary](27da6ee5-1074-4f5f-8571-2a4dd0d57043.md) · *ft*
+- [Impact funds help fight dementia and antibiotic resistance](2730bf0a-91e6-4d5d-8e96-142c8ce8c57c.md) · *ft*
+- [Private equity firms seek piece of the impact investment action](d20ca1f1-ebb2-4ab1-a3ff-8b61191e0186.md) · *markets*
+- [The rise of kitchen table economics](e53e4b14-4653-4b6e-a72f-d50f75e97cb7.md) · *markets*
+- [The Last Soviet — podcast tells the fascinating story of a lone cosmonaut](a372b67c-a746-45c2-9fb0-db86d7590df6.md) · *ft*
+- [US gas export plant hit by blast reopens with uncertain future](722c8d75-b450-4832-b1f8-172e32842bae.md) · *markets*
+- [Investors channel funds to safeguard biodiversity](d50fc9f9-a9f0-4b5b-b64d-49a954d56a21.md) · *ft*
+- [The appeal for executives of having private equity owners](bef7391b-b4a5-49cb-b07d-984c666f9ab1.md) · *markets*
+- [Joe Biden’s planned US building boom imperilled by labour shortage](e5fd95a8-2814-49d6-8077-8b1bdb69e6f4.md) · *ft*
+- [World Bank member nations split over plans to expand balance sheet](0e1eb247-3703-40ed-8389-b91111494fc4.md) · *ft*
+- [Micro-lending market takes rising interest rates in its stride](2b53d526-0bba-4e88-8a4e-7168499078c0.md) · *ft*
+- [Manchester Museum’s new South Asia Gallery focuses on personal stories](b405a4b4-9841-4427-9052-a8987ebfb07e.md) · *ft*
+- [Further reading](4ffbe975-c9f6-4383-a96d-11f73ee834ac.md) · *alphaville*
+- [South Korea’s ruling party leader hints at need for nuclear weapons](ef4d3f20-72db-4e0e-82b6-eb36ecfc4c84.md) · *ft*
+- [Biden vows ‘unwavering support’ for Ukraine during surprise visit to Kyiv](5067361c-9dcc-43dd-8a0a-aed959cfb943.md) · *ft*
+- [Quentin Blake does Macbeth – with whisky](6afbcfcb-1007-49d5-93bb-bad488c7cad5.md) · *ft*
+- [Six emerging messages around COP28](ccf81550-97cf-4585-bb38-0e52697e40ee.md) · *markets* (gillian-tett)
+- [Woodford fund supervisor in advanced talks with UK regulator](07b54e99-c1e2-4acf-97b0-7304ef105575.md) · *markets*
+- [There is no quick path to peace in Ukraine](3ff52359-fab7-430f-9e61-b62436fe653f.md) · *ft*
+- [English National Opera bounces back with a gripping Rhinegold](d7fa1849-8583-43ca-a3f7-e93ec9163c72.md) · *ft*
+- [Government by the people](41933f60-2e07-4768-9742-bac536cbca01.md) · *ft*
+- [Netherlands warns of Russian attempts to sabotage its energy infrastructure](ec436b8f-d00f-4525-b6e0-174cc9abaea4.md) · *markets*
+- [The next World Bank president has a huge task on their hands](db119cf3-4673-4748-ae0b-8921dc4daef5.md) · *ft*
+- [How banks may catch signs of dementia before the doctors do](3270ab0d-4675-4f7e-b4de-81dea0409bfc.md) · *ft*
+- [The stock market’s $150bn trade in energy-to-waste](d4baa456-2ff4-478b-9720-4b4a16891e2f.md) · *alphaville* (markets, equities)
+- [China’s top diplomat to discuss Ukraine war during Moscow visit](d859f131-dc19-43bc-92f0-b146443a8f26.md) · *ft*
+- [European consumer confidence hits one-year high as energy crisis eases](925e82bf-a7f0-4870-b881-ae745933e66d.md) · *ft*
+- [The problem with the argument for reparations](0e4d234e-b074-4f58-af9e-2908509c801d.md) · *ft*
+- [Derivatives market still hit by fallout from Ion Markets cyber attack](445ec6b7-50b6-4e8d-939b-6c321f4dc4ea.md) · *markets* (technology)
+- [In bridge, information from trick 1 sets up excellent defensive deduction](9c5005d6-0f9c-4902-8383-6928d079c51f.md) · *ft*
+- [ChatGPT hype sparks hopes and fears around AI](ecda8734-4e3e-4e7e-9c26-ed5cbfde71e5.md) · *technology*
+- [Liverpool FC owner John Henry calls off sale](7fb9cc76-bb7d-475c-adc3-693c664e12e5.md) · *ft*
+- [Rishi Sunak urges Tory MPs to back deal with EU on Northern Ireland trade](ca1607ee-872f-436d-8efe-c8331abbef48.md) · *ft*
+- [Campaigners call for freeze on UK household energy costs](3bf8097d-5689-44ad-be57-52e8ca7238ab.md) · *ft*
+- [PRA head tells UK insurers it is time to move on after Solvency II debate](15c8bf6a-edd8-45f7-ac18-a8a20d1d1234.md) · *markets*
+- [Oxford university stuck with Sacklers as opioid deaths led others to cut ties](31cb17b1-ce82-4d3b-b400-86d275da49d0.md) · *ft*
+- [FirstFT: Putin marks first anniversary of Ukraine invasion](d14595be-6186-4a01-9f52-c6ff417dba84.md) · *ft*
+- [BHP looks to China and India growth as it takes $1bn inflation hit](4e086aac-82ce-4052-bf7d-cb947ca3cfda.md) · *markets*
+- [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](01e077a3-f2e8-41c9-baa9-0792614c469f.md) · *ft*
+- [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](104b8ac4-741e-47e9-bf02-2012b6397fe3.md) · *ft*
+- [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](113066f7-7d8a-431a-bc06-293ee6f6d525.md) · *ft*
+- [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](24c7a026-37cd-48d5-9f43-6d2d3d8b7e45.md) · *ft*
+- [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](477bdafe-7dfe-4164-9254-236d3e4ad3d3.md) · *ft*
+- [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](5dc3a18f-1070-4c49-8435-8d0ef20d1c58.md) · *ft*
+- [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](9264ce34-188f-4248-9e21-0c55f9f1430a.md) · *ft*
+- [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](926cd95c-0ca4-4e88-9638-eed20ac1ef24.md) · *ft*
+- [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](98bbc27a-18ea-4632-b47a-b6a62315c00a.md) · *ft*
+- [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](99713da6-90b7-47d9-887f-6de97bdfbfa2.md) · *ft*
+- [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](bff8ffbd-1a1a-4750-90a9-4d019ce1aa22.md) · *ft*
+- [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](cd47edb5-e3c7-4c94-a757-7188c4c8a53e.md) · *ft*
+- [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](d32e9ef3-65d7-4e9c-818e-c5f18323e464.md) · *ft*

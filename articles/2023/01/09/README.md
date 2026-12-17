@@ -1,11 +1,12 @@
 # 2023-01-09
 
-137 articles · [January 2023](../README.md)
+142 articles · [January 2023](../README.md)
 
 - [Letter: The office ‘meeting bloat’ has a simple solution](c317ba4a-dd6c-4153-b16b-ff9de7eaf296.md) · *ft*
 - [Letter: Taiwan ‘has never been a part of communist China’](ecc8162c-7cbf-451d-b5be-e9667ad9b6c2.md) · *ft*
 - [Letter: Cryptos serve useful social role, particularly in EMs](32f5d50a-8c0f-4a8b-a616-8a2623430c83.md) · *ft*
 - [FT Crossword: Number 17,300](9a79bcb9-0231-417f-a1a1-dab06b4c65f0.md) · *ft*
+- [Letter: Defining an average year](c8ce7a2e-b4df-437f-bd91-33d64dd3e0c7.md) · *ft*
 - [Letter: How to stop Sturgeon’s bid to break up the union](79780d28-8567-4ebc-b7cf-6105fd2729e1.md) · *ft*
 - [UK manufacturers issue warning over cuts to energy support](f7ad7226-34e9-4408-b9ed-49fdec67461c.md) · *ft*
 - [Women pass 40% mark on European financial services boards but hurdles remain](adb0000b-34d4-46f3-a71a-92ba0aa0c3cf.md) · *ft*
@@ -25,6 +26,7 @@
 - [Bolsonaro supporters storm Brazil’s capital](a1d45b45-db50-4d9f-bc75-a00c5491b2a3.md) · *ft*
 - [Seven must-bid-for winter auctions](55cdf532-2669-4449-bea6-ba18d1eb6d12.md) · *ft*
 - [Water security in focus as England faces threat of another summer drought](5c46d8c3-c0bc-4ae6-8b0d-b8721ff28ac6.md) · *ft*
+- [Fall in tech stocks in 2022 helps fuel recovery for short sellers](d1e4beab-98ea-4636-954c-3163486e9f06.md) · *markets* (equities)
 - [Ronald Lauder’s private collection at the Neue Galerie shows art through the eyes of a billionaire](242eb642-4e95-403b-adc9-48319bd3598b.md) · *ft*
 - [The Murdoch family trust: how the scions could battle for control](58a752a3-0dad-433c-97cd-047b1ff7fe39.md) · *ft*
 - [Why gold is the bright stuff for would-be sanctions busters](c0903d85-f56d-4233-9650-c501ce2bab1a.md) · *markets*
@@ -134,8 +136,11 @@
 - [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](e09c899c-1ea4-44df-8987-3ddf391a9095.md) · *ft*
 - [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](e30ed69a-c43d-4abc-83bf-e37a4cf5ef4c.md) · *ft*
 - [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](e4238609-49e6-4bb8-ab5c-48a670edb2b0.md) · *ft*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](e47dbf94-89e5-40ed-8851-81fced5a1697.md) · *ft*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](f0dcbc87-a51f-4134-b546-04746d2b8b7d.md) · *ft*
 - [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](f1b503cf-054c-4221-aa68-1dd9e218ac17.md) · *ft*
 - [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](f4d817bf-2df9-46af-a06d-91bf88e5d23d.md) · *ft*
 - [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](f703a8c4-36e5-4d7d-834d-73ae5864cdb3.md) · *ft*
 - [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](fbe3fb07-cbd1-4cca-a7ff-f49214da220c.md) · *ft*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](fd562a8f-90bc-41d0-9468-3b886758abcb.md) · *ft*
 - [Teneo buys UK financial PR firm Tulchan for more than £65mn](41454711-fe68-453b-9dce-0e8507e45018.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-01-08
 
-69 articles · [January 2023](../README.md)
+71 articles · [January 2023](../README.md)
 
 - [Casino mecca Macau gambles on becoming a global tourist attraction](c997ce4b-f818-40ed-a0c5-752f32799a9c.md) · *ft*
 - [Japan’s reckoning with religious threats, real and imagined](adbb7357-bd37-480c-8dbd-fa75db0b6ba3.md) · *ft*
@@ -18,6 +18,7 @@
 - [How much of a threat is Reform UK to the Tories?](9c931c8b-646c-4b5d-bfa4-69e4cadf97da.md) · *ft*
 - [Adventures to get the pulse racing](07dc2946-e6a9-4c14-b57f-6e7615bcf9af.md) · *ft*
 - [How to gear up for a winter hike](1860064d-216c-4205-b790-eb66ce555fd0.md) · *ft*
+- [Musk/multitasking: the cost of being thinly stretched](1997d785-3b09-440f-82b5-9111b4df01c8.md) · *lex* (technology)
 - [Joe Biden heads to front line of US border crisis with trip to El Paso](f4324c0b-006d-49b3-856d-a449362c0768.md) · *ft*
 - [London Olympics failed to deliver increase in sport participation](59a6b15d-02f2-40fd-b1a1-3f6722c197f2.md) · *ft*
 - [Thousands cross Hong Kong-China border as Covid restrictions end](f5573bed-1d2c-41f2-99a8-a71a1543c201.md) · *ft*
@@ -48,6 +49,7 @@
 - [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](283feedf-ae75-47b6-b57c-6390d9b52db0.md) · *ft*
 - [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](2a779fc5-d043-4de3-a0d4-c68f190e5bf5.md) · *ft*
 - [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](2e2c3988-77ce-4218-a150-81e0183fb060.md) · *ft*
+- [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](3ae8f3fd-30c4-4de3-bee2-329552f0dea5.md) · *ft*
 - [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](3bf1fbec-3b44-4f38-b565-c39cb5e9674b.md) · *ft*
 - [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](423f0731-dfae-42ec-93c8-efd4b650a9a6.md) · *ft*
 - [Live news updates from January 9: UK mulls supplying tanks to Ukraine, White House under pressure to expel Bolsonaro](44c0dc90-5591-4780-854d-7838d124e5cb.md) · *ft*

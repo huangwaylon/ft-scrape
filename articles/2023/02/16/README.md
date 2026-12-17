@@ -1,0 +1,71 @@
+# 2023-02-16
+
+67 articles · [February 2023](../README.md)
+
+- [Letter: West has ignored a host of warnings about Ukraine](48ea2b2e-c46a-457d-8e83-a84e6ba572ed.md) · *ft*
+- [Letter: The Solebay Tapestry’s contemporary resonance](4a5c0298-81da-464c-b23e-a2e402038af8.md) · *ft*
+- [The SEC’s crypto crackdown](f6583edd-0ad0-4846-a54e-794c486918fe.md) · *markets*
+- [State Street and Invesco eye listing of Japan active ETFs](efdf6d0c-510f-4309-b830-5677eba8e299.md) · *markets*
+- [US crackdown turns up the heat on crypto market](6b8747c2-9c4a-4406-969c-0b8fa73c614c.md) · *markets*
+- [Egypt’s economic woe spreads across all classes](13286c00-e0ca-46d7-92d5-83319372cbde.md) · *ft*
+- [The US plan to become the world’s cleantech superpower](e0b55820-3a16-4018-a417-0e7c91737ffd.md) · *ft*
+- [Handel the composer-philanthropist celebrated in concert and online archive](8c16cc91-3bd9-4a40-94b1-811e09dc14e2.md) · *ft*
+- [Munich Security Conference charts new role after uninviting Russia and Iran](453fc4f5-c47c-4e15-8d71-a7f9f7c45ae1.md) · *ft*
+- [Demand for morning-after pill rises in US as abortion restrictions spread](946272b3-0216-467a-bc1e-5be888b3b7dd.md) · *ft*
+- [Pharrell Williams, the future of fashion?](a01cf299-ac4c-41c3-8815-b6aa5ed5324a.md) · *ft*
+- [Five stars for Standing at the Sky’s Edge, an exhilarating, big-hearted musical — review](f79037a8-7b3e-4205-927d-0221f1d85ea4.md) · *ft*
+- [He wanted an adventure. He ended up in Ukraine’s most brutal war zone](f1983056-c34f-4646-946a-6328200d65e7.md) · *ft*
+- [Investors drop bets on falling US interest rates in face of stubborn inflation](cfeb7645-d9d2-41f0-9020-7ee02226a9df.md) · *markets*
+- [Art market optimism defies recent nerves](8daaffe0-b67e-48f2-b7c0-f785035e0966.md) · *ft*
+- [Eurozone central banks face credibility test on losses](b769bae6-fe06-4374-8e9f-f3440cb8c379.md) · *ft*
+- [Ukraine war pushes US to review arms stockpiles](a3c943e9-9071-49b8-9f6d-2b82e1f8167b.md) · *ft*
+- [Whatever happened to the metaverse?](bddec314-3f4c-4296-ae6f-eb2a5328c109.md) · *technology*
+- [Spy balloons, sky clutter and UFOs: what flies in the ‘forgotten space’?](c2822440-079d-46d2-aa59-f0ad80175895.md) · *technology*
+- [Ukraine series: how long will the war last?](b3f7ea51-dcc2-4011-b3ac-45faabdc35c7.md) · *ft*
+- [China’s top diplomat visits Rome, uncertain of his welcome](2e57ac23-516d-4d92-ac9d-1f442ef81132.md) · *ft*
+- [Private markets don’t ‘launder volatility’, honest](22a81f4b-c2bb-4ea0-b6fb-69111ecedb43.md) · *alphaville* (markets)
+- [EBRD warns high inflation in central and eastern Europe will linger](f164c752-2803-48c3-af62-b4511bb28d53.md) · *ft*
+- [StanChart chief vows to succeed alone after Abu Dhabi takeover interest](fe939bc2-988a-43e8-9cd1-fc1e3f11b3cc.md) · *markets* (equities)
+- [A big deal, gone badly wrong](e0749c54-2a09-43b1-a92d-1db6daf0e947.md) · *unhedged* (markets, technology)
+- [Schneider Electric boss to step down after two decades](b691982f-df5d-4f58-9ad0-44e84c135255.md) · *ft*
+- [ChatGPT fever and Japan’s rocket dreams](8f465185-7354-414e-96f3-acd771db4d4b.md) · *technology*
+- [BTS agency Hybe in corporate battle over K-pop talent stream](e0fec530-6a85-4ad0-8c97-fc040d7383af.md) · *ft*
+- [Wall Street stocks fall on latest sign of persistent inflation](a71b05d6-9850-4d1a-8fad-294a180c213d.md) · *markets* (equities)
+- [Arvind Krishna: If AI can replace labour, it’s a good thing](e8fedb6b-b55a-483b-b3a6-f4bc266957c6.md) · *ft*
+- [Nothing Special by Nicole Flattery — two teenagers in Warhol’s Factory](af80fef6-f8ee-4af6-9f8d-f85708e9a2ed.md) · *ft*
+- [PwC probed over its auditing of collapsed property group Intu](9a1e258d-019f-492e-8684-d29c3859a26d.md) · *ft*
+- [‘Management of misery’: Madrid leader faces backlash over healthcare spending](59ea0ce5-9835-412e-8df4-d1801468822f.md) · *ft*
+- [Saudi Arabia-backed group to invest $265mn in Chinese esports company VSPO](c7728605-3861-45de-aa76-37e8599e1e7c.md) · *technology*
+- [Consumers shopping around for insurance, says comparison website boss](dbe3d551-0193-49de-8c03-1d78f2af341a.md) · *ft*
+- [Switzerland rules out confiscating Russian assets over Ukraine war](ec1d9ca1-0511-46e9-8ade-e92b2a05c48f.md) · *ft*
+- [Martin Wolf shines a light on the doom loop of democratic capitalism](c75ea417-3baf-46f8-ab3a-252657c57b9c.md) · *martin-wolf*
+- [Bustling Bristol lures homebuyers](a01a9fc3-49bf-4ed1-89d1-5f36caede5c8.md) · *ft*
+- [Sebastian Stan and Julianne Moore star in tricksy thriller Sharper — review](d83780c8-8459-42a7-8c59-5f047666a51e.md) · *ft*
+- [The Son — a mysteriously appalling new film from Florian Zeller](8523df66-41ed-421a-a72f-44fc1ff8c068.md) · *ft*
+- [Marcel the Shell With Shoes On film review — animated seashell makes it big in the real world](8424b0d7-c463-47c0-83d2-00719e9a46da.md) · *ft*
+- [Ant-Man and the Wasp: Quantumania — Paul Rudd returns in good-natured B-movie sequel](fe3a31ce-8448-442c-bab1-de8151b5dc3d.md) · *ft*
+- [China’s top tech dealmaker Bao Fan goes missing](a524642d-5dba-4ef0-bc77-b9b571dd90ac.md) · *markets* (equities, technology)
+- [Gautam Adani’s woes will spur ‘democratic revival in India’, George Soros says](58689a0a-4154-45f9-a562-5f0145ec8091.md) · *ft*
+- [CEOs forced to ditch decades of forecasting habits](456baa69-83df-4c7f-af7b-49e6451a1183.md) · *ft*
+- [YouTube chief executive Susan Wojcicki to step down](f711eef6-c133-495a-9b81-9e463d9fc710.md) · *technology*
+- [Critical care nurses in England join strikes as pay dispute deepens](9e9c684b-443e-4d9c-8ae5-7ec1c34a0150.md) · *ft*
+- [US M&A: primary care dealmaking is in rude health](4d472ee4-9e47-4179-8bb5-eddfee988b49.md) · *lex*
+- [US leads search for new World Bank chief with climate at heart](d5ecdf83-bd91-4b6b-b382-8181da7db56d.md) · *ft*
+- [Tesla workers claim they were fired in retaliation for union drive](c7e22082-3336-4a88-9f8c-65aa629a2a80.md) · *ft*
+- [Sunak gamble on sealing Brexit deal spurs warning from Eurosceptics](fb0618b8-5606-4400-bc22-c5aaf90bb638.md) · *ft*
+- [Biden to speak with Xi to ‘get to the bottom’ of spy balloon incident](47aad498-0519-43eb-b696-add284c73c4b.md) · *ft*
+- [Tesla to recall nearly 363,000 cars over self-driving software flaw](611ef6e6-0463-4548-9976-122b5ce60905.md) · *ft*
+- [SEC sues stablecoin operator Terraform and chief Do Kwon](eec3993a-5613-482f-a8a4-3d640c7c9e20.md) · *markets*
+- [Switzerland helps China Inc satisfy its itch for overseas listings](83275ac1-0c83-44aa-9d6b-9e1019c05f0f.md) · *ft*
+- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](04da9328-ebe2-4f2a-a2f9-d502a2bf58ec.md) · *ft*
+- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](0ae1698f-6075-49bc-9f24-32a716a8dd6c.md) · *ft*
+- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](0fcec886-6c96-40fd-80b6-54d5e5f8550b.md) · *ft*
+- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](2621c6f7-69a2-4037-b83e-2c7541f72a57.md) · *ft*
+- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](309d26c8-b64e-403f-b9cc-448964e752fa.md) · *ft*
+- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](38f06e19-85a5-48f6-a285-61368f85faa7.md) · *ft*
+- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](43ef03a6-ed94-4b24-9929-a29cf2f09d91.md) · *ft*
+- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](582f4432-3efa-4e60-9153-579d76a90ab8.md) · *ft*
+- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](6d067026-c59b-4c20-a4b7-e22ed4041d09.md) · *ft*
+- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](79a564c2-0296-4d8d-ab35-1c577b3c00a0.md) · *ft*
+- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](d604716b-7a0f-4081-83ca-57aadf9e91bd.md) · *ft*
+- [Live news updates from February 17: Qatari banker bids for Man U, European gas hits 18-month low](dba421eb-002b-42a1-9d82-c5a27ccd3939.md) · *ft*

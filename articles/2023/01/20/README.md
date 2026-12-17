@@ -1,11 +1,13 @@
 # 2023-01-20
 
-114 articles · [January 2023](../README.md)
+133 articles · [January 2023](../README.md)
 
+- [Letter: Family businesses are widely misunderstood](49739506-b5dc-4029-b4c4-d155eac58b6c.md) · *ft*
 - [Letter: How the UK’s main parties can prove green credentials](24488c3a-095b-44b8-ad72-f81738338aa1.md) · *ft*
 - [FT Crossword: Number 17,310](72da5774-1172-4083-9e94-79693c141177.md) · *ft*
 - [Letter: Debt solutions require more stick, less carrot](c0829116-5854-4806-9868-b59958a7314e.md) · *martin-wolf*
 - [UK consumer confidence suffers fresh drop](32e01cc7-325e-484d-a7bc-0bff3a46d642.md) · *ft*
+- [Relatives angry as Covid kept off Chinese death certificates: ‘What are you trying to hide?’](50117091-cdac-4f61-8338-bf20d964fe4c.md) · *ft*
 - [Letter: Why stuffing boxes of cereal is a quantum leap](7258091a-bf6a-426b-a2e9-3a420d3dbfe8.md) · *ft*
 - [Letter: Charities are left out in the cold by the energy squeeze](f49a07d7-687d-4f0e-8ee2-e78a56a357ca.md) · *ft*
 - [Letter: Give EV owners real-time data on charging points](cbe9102f-f5e1-4481-b9af-cc5a55b578d8.md) · *ft*
@@ -32,12 +34,14 @@
 - [Britishvolt: how Britain’s big battery hope ran out of charge](937ac165-5fcc-4ae8-bd00-3616d7a32cf1.md) · *ft*
 - [Nigerian democracy still has a pulse](5b6b17a6-36b7-4713-b971-4787ba8e5e75.md) · *ft*
 - [UBS to raid boutique banks for M&A dealmakers](828acaa5-c0f9-4bca-aa5c-6205b2b844a2.md) · *ft*
+- [FT Money’s guide to the January 31 tax deadline](7e73b65a-3a8a-4747-9207-4d360f3a6ac1.md) · *ft*
 - [Is life in the UK really as bad as the numbers suggest? Yes, it is](ef830f78-75ee-4b91-a48e-04defa0f96d4.md) · *ft*
 - [The outlandish double life of an American conman in Scotland](f3f1f551-c53e-4102-9e1c-445915422639.md) · *ft*
 - [Davos delegates praise Biden’s ‘huge’ green package, as Europe voices complaints](ee3362b3-a7eb-48fa-992b-d2cb1054761e.md) · *ft*
 - [Investor Jeff Ubben questions ESG funds in second act as activist](33bf3388-2e3d-49f6-bc61-a7a063ec9f0e.md) · *markets*
 - [Netflix's CEO steps down](5296233e-a30d-4235-ab59-a0fe5a140b8d.md) · *ft*
 - [Martin Wolf: in defence of democratic capitalism](877d1a2d-67df-46a4-a3af-8e28198b944a.md) · *martin-wolf*
+- [Vladimir Putin is losing the energy war](daf62a50-bf3d-4513-bbef-9e56cca1dcc5.md) · *ft*
 - [Profit warnings: when bad news really matters](05597369-3ce1-45b9-9ef1-54cd3613c0c9.md) · *markets* (equities)
 - [US Supreme Court takes on the internet](131c1c6f-7adc-4217-b251-6e7e18570581.md) · *technology*
 - [Kenyan killing exposes prejudices faced by LGBT+ Africans](29a6db93-acde-4c4a-9c11-20fe852b7c9b.md) · *ft*
@@ -45,7 +49,10 @@
 - [The view and views from Davos](0b1ffb81-a6f4-4526-927f-ba5b5e143104.md) · *ft*
 - [Surviving US healthcare. Plus: Prince Harry’s ‘Spare’](4a6fab33-9fcf-4efd-8a5e-c0a134c33487.md) · *ft*
 - [Lagarde vows to stay the course in ECB battle against inflation](c91ff63b-afd0-4357-8831-cf44a967dc7a.md) · *martin-wolf*
+- [Our 2023 stock picks](dff8222f-163f-4998-bb5b-d225eaa5e809.md) · *unhedged* (markets)
+- [Russian stirring over UN environment top job exposes global faultlines](e9a460da-7288-4c84-922b-a35c14f3da1f.md) · *ft*
 - [Some proof (as if it were needed) that you’re right to ignore Davos](fb9e04ef-e8a2-4017-b307-ac10a3e40326.md) · *alphaville*
+- [Keeping the powder dry](6b64d81c-92ba-4d93-8241-154b1bb3b354.md) · *alphaville* (markets, technology)
 - [Crypto broker Genesis puts lending unit into Chapter 11 bankruptcy](c040bc6c-08be-48dd-8af9-3b11b8b67c99.md) · *markets*
 - [Australian coal producers post bumper profits despite China ban](eb7725d7-beed-4b8f-8f9f-175990abdd06.md) · *markets*
 - [British retail sales drop unexpectedly in December](10171297-7ad8-4908-9d95-ee487848ef87.md) · *ft*
@@ -57,13 +64,16 @@
 - [Further reading](b9c11dc1-5c6a-4fc7-a7c2-b84a21fc2c58.md) · *alphaville*
 - [Inside the spaces that care](a2b2d6a9-a113-4e0b-bb13-9b5914db3a04.md) · *ft*
 - [Why doesn’t Sunak tell it straight on tax rises?](01e9d8f4-3b79-4451-ab3d-cf123f5b7433.md) · *martin-wolf*
+- [Cult Shop: a temple to ultra-minimalist accessories in Copenhagen](44c47207-1682-430a-856f-02a27675e20c.md) · *ft*
 - [Ericsson warns profit margins at core equipment business set to worsen](dd5cb329-f5bd-4b78-bde1-ca7510daaa7a.md) · *technology*
 - [Måneskin: Rush! album review — strutting songs of sex ’n’ drugs from Eurovision winners](2f9c0030-81c9-41a2-8428-cdce61382fb0.md) · *ft*
 - [Kenny Barron: The Source album review — shape-shifting modernism](0f2a1033-3c0e-4d24-9629-c8b30cafa28c.md) · *ft*
 - [What Shakira gets wrong about men and their cars](a07bedac-ec71-40eb-94f2-c7f3002cb1b6.md) · *ft*
 - [Toy Fights: A Boyhood — Don Paterson’s memoir](0634f380-eeda-4752-b26b-270acc48e0c9.md) · *ft*
+- [German Fantasia — a haunting chronicle of guilt, truth and Nazi brutality](85fe4214-7109-407f-93a0-35ec4dbca674.md) · *ft*
 - [Alphabet swings axe as Big Tech retreats from pandemic boom](2b086e98-bb08-490b-8d7b-9325f3c69783.md) · *technology*
 - [Knives out: Sheffield’s craft steel revival](8e29a0d5-505b-4264-a028-23ac5cc41f0d.md) · *ft*
+- [Hot property: five homes for sale on islands](fa862773-c32d-4d3f-bacb-1ec29bbca3b3.md) · *ft*
 - [Hot air, cold climate: why CEO activism at Davos may have peaked](4bfcf429-836d-4ef0-b8b8-24ed7aacb50e.md) · *markets*
 - [Hedge fund Oasis takes 5% stake in The Restaurant Group](88637c61-0274-4d3d-8b3e-f08137acc20f.md) · *ft*
 - [Patricia Kopatchinskaja and Fazil Say defy expectations in Janáček, Brahms and Bartók — review](971dd29c-d36c-4073-a597-f8fc4d5d41b5.md) · *ft*
@@ -73,12 +83,16 @@
 - [FT Weekend Quiz solutions](dd267021-c536-41bf-9b0c-648e510dda76.md) · *ft*
 - [FT Weekend Quiz: The Oscars, Kenny Rogers and the Watergate](fe5d5dca-dba2-4421-b92c-055f0d795fe6.md) · *ft*
 - [FT Weekend Magazine Crossword Number 623](1baf88fa-7711-4207-855c-93d4dea27190.md) · *ft*
+- [Germany defies allies’ pressure to send tanks to Ukraine](e17e1724-3847-4093-bf2a-ac471ed209e7.md) · *ft*
 - [Sailor Isabelle Autissier: ‘The ocean is the axis around which my life has turned’](e8dc6b20-665c-4316-81fd-9713dfd07103.md) · *ft*
+- [Insurers in talks on adding state-backed cyber to UK reinsurance scheme](84221be3-2beb-4710-9970-5bccac2a98ed.md) · *technology*
 - [Crypto shrugs at US crackdown on illicit activity](5f608ff2-8178-428c-b8d8-ddeb4c5a60da.md) · *markets*
 - [Employers confronted over missing pension contributions](108adfeb-27a5-48ec-bf53-c792a6afd6bb.md) · *ft*
 - [Pension regulator must tackle rule-breaking employers](aa10d9cc-0ac0-49ca-841f-ef57b767aff9.md) · *ft*
 - [Celebrity speed dating in Davos](82ef4ac9-2f00-4e28-9803-1685423efd8a.md) · *ft*
 - [Deutsche Bank slashes investment banker bonuses but rewards traders](34282ee2-9a7f-41c2-8b74-b97c4d4f752e.md) · *ft*
+- [Morgan Stanley pulls the Pepsi trick on Goldman](66297467-cfad-47f2-90cd-c2b0f3f6ade1.md) · *ft*
+- [Close Brothers: hefty provisions for legal lending hit City bank](685bce3b-135b-42ce-9acf-54aa72851d12.md) · *lex*
 - [Orsted: shareholders suffer from erratic cost control](f14ed923-fd36-4893-8862-18219f236def.md) · *lex*
 - [ChatGPT will force school exams out of the dark ages](41243091-d8d7-4b74-9ad1-5341c16c869f.md) · *ft*
 - [Why are Ukraine’s allies arguing about tanks?](f8ba6d3d-0688-4b0e-b3e9-99d83953999e.md) · *ft*
@@ -93,14 +107,17 @@
 - [Return of London’s Chinatown parade marks revival of business optimism](32b7cc48-0be2-4f03-a67f-fc817c3be7d4.md) · *ft*
 - [Mel C aims to spice up Julie Cunningham’s how did we get here?](0f9a79ba-41a5-473d-a2c2-c75640599f5c.md) · *ft*
 - [FTX lawyers accuse Sam Bankman-Fried of ‘assault by Twitter’](5bc8e50c-3ca6-4915-8f5d-f539166a78e3.md) · *markets*
+- [SLB: oil services group flexes pricing power](4a243a58-82ca-4f9b-862c-6335e2cf93bb.md) · *markets* (lex)
 - [Fed governor backs quarter-point interest rate rise at next policy meeting](6eb37708-73dd-4438-98b6-6115dd1b77bb.md) · *ft*
 - [Plastic recycling scheme delayed to October 2025 for most of UK](7a7af781-dfb5-4b48-853f-51d538e2bada.md) · *ft*
 - [Scholz not ready to lead from front on deploying tanks to Ukraine](14939aed-8c70-4cc5-9118-cea6006dbd6a.md) · *ft*
 - [The Met has a culture of misogyny — to fix this, police must first admit it](45860c2b-c16b-4c4b-9dc1-ae1889096284.md) · *ft*
 - [UK police face calls for better oversight after Met serial rapist case](2051730a-1270-4064-bd98-d6c0055e59c3.md) · *ft*
 - [Things are looking up for the global economy](95064f87-edae-431d-8aea-f6486ad5ce23.md) · *ft*
+- [Labour calls for Nadhim Zahawi to be sacked over tax settlement payment](6c5ce1c9-528a-4f32-bca0-e4b1e21ce21d.md) · *ft*
 - [Rishi Sunak agrees to pay fine over not wearing seatbelt](a9d83016-818c-4e60-b4e6-b357d3600782.md) · *ft*
 - [Letter: Size of the garden has something to do with it](55f8c603-46a7-46a7-9269-b4838132f634.md) · *ft*
+- [Letter: A good illustration is the reason to read the article](f1a52890-30bb-4204-b855-81b6ab885609.md) · *ft*
 - [Letter: A poem in the C-suite — now that is mindfulness!](81eb4f04-24c9-4e4c-bf8a-05847b22211c.md) · *ft*
 - [Letter: Harry’s book fuels debate on palace’s existential crisis](9c56b883-4587-42f1-baa3-2d36aaaaecdd.md) · *ft*
 - [Letter: The debt that Gershwin owes to a synagogue chant](954f945e-7555-4926-a613-f765bd01d0a9.md) · *ft*
@@ -108,6 +125,8 @@
 - [Letter: Cornwall may regret its big game fishing bet](a6e5bf8a-d44f-45c1-b716-6ff5bb4db771.md) · *ft*
 - [Letter: You got me thinking . . .](10f9985e-5888-414c-bc4c-3935b1614fab.md) · *ft*
 - [Letter: Clunk click every trip!](e85db8e4-8e02-4596-bb46-6bf435d7bd14.md) · *ft*
+- [Letter: Proper reading of history shows Russia was often the aggressor](f1e86590-9bc6-4a96-8da3-6252fb4a3262.md) · *ft*
+- [Rentokil takes on the world’s rat problem with facial recognition](641036f1-acbb-409b-9b78-e63c04bdf4e7.md) · *technology*
 - [From Don Papa to Casamigos: founders toast payday from spirits start-up boom](26e6b98f-b815-4509-b55d-ab939c1ed003.md) · *ft*
 - [Cautious crypto companies make muted return to Davos](98ee82a3-c876-49b5-9e7f-268c32e8dff6.md) · *markets*
 - [‘Nightmare’: collapse of leading crypto lender traps investors](64648e10-cc09-4304-a274-87b66d37d3bc.md) · *markets*

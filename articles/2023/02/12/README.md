@@ -1,18 +1,57 @@
 # 2023-02-12
 
-14 articles · [February 2023](../README.md)
+53 articles · [February 2023](../README.md)
 
+- [Deutsche forex mis-selling probe finds staff acted in ‘bad faith’ for years](fdf18808-3d97-4145-b4d8-18323559f3d6.md) · *ft*
+- [‘Brutal’ conditions in Scotland’s NHS increase pressure on Sturgeon](ee216e3e-2a3e-42f9-b6cb-8bd729e06898.md) · *ft*
+- [Psychological safety: the art of encouraging teams to be open](5d544a25-d7dc-41ad-8b42-fe92406d25d7.md) · *ft*
 - [‘Shrinkflation’ hits Poland’s shoppers after costs soar for manufacturers](ab4e9f46-9cbc-4e12-a53c-bfe6bf5bc1a9.md) · *ft*
+- [German coalition wrestles with national security reform](fe4b9150-bfa0-4bd8-98a6-32b4f234efe7.md) · *ft*
+- [Lawyers’ six-figure bonuses dry up as job cuts gather pace](a7d2447c-d951-42b6-aedf-5769ce7d58bd.md) · *ft*
+- [Airline passengers face higher fares under new EU emissions rules](3b81be27-09ee-4251-8dda-22a2d7ea7479.md) · *ft*
+- [Datawatch: Death toll in Turkey and Syria earthquakes reaches historic scale](bdb1e9aa-de0a-47d0-856e-e6b23c4d0398.md) · *ft*
+- [UK fund manager Osmosis wins $4.5bn green transition investment mandate](82073275-b3d6-4b11-9832-f24197b1ea94.md) · *markets*
+- [English football starting to resemble a European super league](f8eb06ff-ccc4-4d92-8b48-5ed53dc6f83a.md) · *ft*
+- [How not to be the panellist from hell](e858e926-f6b9-4aab-918e-86ec45f9a3f1.md) · *ft*
+- [Biomethane: rotten returns recede in positive what-whiff scenario](de085251-0773-4323-9102-a14da6d49a16.md) · *lex*
+- [‘Dark horse’ Kazuo Ueda upsets expectations for next Bank of Japan governor](f2131796-f441-47e0-b1d0-c52d60064090.md) · *ft*
+- [Richard Sharp under new pressure to resign as BBC chair](a637badc-184f-46a5-ac01-d85a10284e86.md) · *ft*
+- [Guy Hands’ Annington Homes gears up for legal battle with UK government](e48e9bfd-5034-4c4b-b0ba-75a14b73955f.md) · *ft*
+- [The untold story of the world’s most resilient currency](f280de11-48c7-4526-aa92-ad1e1b7b6ed1.md) · *markets*
+- [How quickly is US inflation receding?](4893dc7e-cd52-43d6-bc00-686a9878841e.md) · *markets* (equities)
+- [Consigning transport’s diesel dependence to history is a long road](020e0ddd-2a3e-415d-bc64-7fb63dcbe3b6.md) · *ft*
+- [Investors bet rates will stay high for longer as Fed inflation message sinks in](56697645-5708-4c1d-9561-3c226db364e7.md) · *ft*
+- [Erdoğan targets Turkish building developers as earthquake death toll tops 33,000](a18235aa-dd1a-480d-9705-fe90b47d8b9b.md) · *ft*
 - [British university students hit by delays in post-Brexit travel scheme](684dd2c7-26bf-4821-95bb-6c6fa1450128.md) · *ft*
+- [US shoots down fourth aerial object over North America](b12e383b-4ee6-4b0d-bb30-a793ca5a1766.md) · *ft*
 - [Goldman Sachs chief tells partners he should have cut jobs earlier](d5016b0c-90f2-4ec1-a049-2fd3d16375bb.md) · *ft*
+- [Cutting carbon and growing careers: business schools in charts](6cbaa3c6-dfd6-4880-a645-5024b3f68fd3.md) · *markets*
+- [What I learnt from my MBA](aa9e810d-4508-4213-8e9a-1fc2314006a5.md) · *ft*
 - [MBA experience: finding new drive](ea435d8c-57ee-4fb6-96f2-a243cfbf4939.md) · *ft*
 - [A quarter century of the FT MBA Ranking](764d2523-ba06-4178-8e9f-603b7286af4e.md) · *ft*
 - [Making MBA funding add up in tough times](8e409099-a647-44a6-81d1-54f48d3b613a.md) · *ft*
+- [MBA ranking 2023: business school profiles](0cc0c672-f66e-445d-8df6-b019c169de0b.md) · *ft*
+- [MBA lessons from Elon Musk’s ‘hardcore’ work demand](e2fa92b7-35c7-4091-84e6-04a2202bb941.md) · *technology*
+- [Former Cyprus foreign minister wins presidential election runoff](975faf1b-745e-4696-b11e-078b31255913.md) · *ft*
+- [Olaf Scholz’s party loses Berlin election to CDU](8b65e355-7031-4d99-80ef-d087a5e71255.md) · *ft*
+- [UK taking ‘big gamble’ on further drop in energy prices, infrastructure expert warns](f11dcdbf-121d-47f0-9618-1daf379401b5.md) · *ft*
+- [FirstFT: US military rushes to identify downed object](65360a0d-2ec7-4aca-940d-dacd74980062.md) · *ft*
+- [Ineos bucks energy crisis to secure €3.5bn for Europe petchem plant](3e1ffa46-ed70-47b7-acd1-45927e5d7b03.md) · *markets*
+- [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](06cd8dd5-0654-49cb-b84a-d1d301cd15c3.md) · *ft*
 - [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](12c2fcb3-4597-40e2-8e9e-cc3b1ba1df61.md) · *ft*
+- [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](1465ab8c-1f62-456f-b660-e46d8aaf0792.md) · *ft*
+- [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](258443ae-e7d3-4b5d-89b2-997d98a92b5c.md) · *ft*
 - [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](26fb8abc-2c64-43d7-80bc-e228d6d0bf4a.md) · *ft*
+- [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](2d245a01-d3de-48b3-ad6b-b5d33b63e221.md) · *ft*
+- [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](3e543100-7d09-476a-a1a8-26e8cc7123b3.md) · *ft*
 - [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](408f45ab-d207-4f36-b0e9-b7dd88ff7569.md) · *ft*
 - [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](548f1ca7-5333-4365-9bdc-78746febe62e.md) · *ft*
 - [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](61817bcc-861c-4f5e-b171-b93e8fac276d.md) · *ft*
+- [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](755f3374-830f-407c-9031-e4e4fddcf750.md) · *ft*
+- [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](78844fc8-0093-4a7b-ace0-9f62c3f1cee3.md) · *ft*
+- [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](9948a4b9-15df-4f4a-a88a-c836ae80af58.md) · *ft*
 - [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](9db06be4-92ec-4832-b416-b396d1ae5988.md) · *ft*
+- [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](a5df00b9-033f-4290-8f44-53ce494596aa.md) · *ft*
+- [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](bed8b932-ba13-4c15-aee2-a8d26d25a0f4.md) · *ft*
 - [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](dc673a5c-b05f-4fed-b399-4c1812075985.md) · *ft*
 - [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](fdb82cad-625a-49ed-9502-dfe8db1eda3a.md) · *ft*

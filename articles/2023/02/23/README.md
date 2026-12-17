@@ -1,0 +1,42 @@
+# 2023-02-23
+
+38 articles · [February 2023](../README.md)
+
+- [FT Crossword: Number 17,340](88dae972-8346-4b72-b9d0-9c4d886864e6.md) · *ft*
+- [UK public services need more cash to arrest further decline, says damning report](c3aa192f-4b48-4d0f-b231-c7211128d038.md) · *ft*
+- [David Bowie’s vast archive donated to V&A Museum](a9a638b4-183b-4d05-aac3-414c5db1d3e5.md) · *ft*
+- [Letter: Nuremberg is wrong model for Putin’s crimes](ccdb7b1b-6f4f-4060-b972-6fe08fec136f.md) · *ft*
+- [Nvidia extends its AI ambitions to the cloud](e0ed74c3-c156-4b8c-b904-242298edb3a6.md) · *technology*
+- [Regulating investment consultants would not have prevented the LDI crisis](1b29ce99-83e8-4418-852d-2683b4e8b694.md) · *markets*
+- [The Fed alone cannot bring inflation down](c4a030b0-45a2-4bb1-93ff-830e78f2bc6c.md) · *ft*
+- [Old Babes in the Wood by Margaret Atwood — gripping and imaginative short stories](94cc5aa1-0e4e-4b77-b21e-dfcd53b51e58.md) · *ft*
+- [World Bank development candidates garner support from Mottley](959889d4-b840-4615-9b0f-46b2af6b1aa3.md) · *ft*
+- [Sue Williamson in Plymouth — stories of pain and resistance](c38bcdb5-6273-44f7-8e6f-cb1764f5e081.md) · *ft*
+- [Frieze LA secures city’s status as an art market destination](9b81b4ca-3561-4b9d-b205-1e151462e1c3.md) · *ft*
+- [Rich People’s Problems: I just haven’t got enough money](98771a87-ff63-498f-8b50-8e1027ca9485.md) · *ft*
+- [Local variations in NHS performance are damaging the whole service](addf02b6-dcad-4a88-ac84-a75fccf6fbf8.md) · *ft*
+- [Ukraine series: the battle for Bakhmut](b31d5bcd-b05f-4408-b71f-bc700b3d532e.md) · *ft*
+- [Why a UN vote on Ukraine may show global shift against Russia’s war](5ed94a49-68aa-411b-ab29-b68a30be5147.md) · *ft*
+- [Further reading](6c976949-c455-4921-a9f7-d6cc4ff827dc.md) · *alphaville*
+- [Apple’s AR push and the tech industry’s auto hopes](40cae917-6a31-477f-b255-e5c229580137.md) · *technology*
+- [Anglo American takes $1.7bn writedown on Yorkshire fertiliser mine](718bea2d-d199-4a42-9386-20ff6e6fe61f.md) · *ft*
+- [Keir Starmer pledges to make UK the fastest-growing G7 economy](a12a1eca-35b9-4050-b32b-7e91e94b935e.md) · *ft*
+- [WPP joins global rivals in defying fears of ad slowdown](027803bb-b126-4868-a345-df0062cc9ef6.md) · *ft*
+- [The Earth Transformed — an epic survey of our interaction with the environment](d0ac4b37-f13a-455d-993a-ebc5f0c67028.md) · *ft*
+- [What would Isamu Noguchi want?](3b51bdfd-c12a-4c72-a641-97fedc3392ac.md) · *ft*
+- [Mount Street Restaurant, London — historic fare with a modern twist in a sumptuous, Bond villain-ish setting](d647f54f-629f-4f7d-848e-dceb0dc73a6c.md) · *ft*
+- [Are awards shows on TV about to get even duller?](9764b2cf-7ec2-440b-b2f5-742f0d7a6f5c.md) · *ft*
+- [Keyboard wizard Rick Wakeman weaves a magic spell at the London Palladium — review](88c45790-ccf4-4d26-beb2-f57a4da940ff.md) · *ft*
+- [AI can help us build imagination machines](dbaa3335-7d9c-4c0a-8092-0751c3fab6e4.md) · *technology*
+- [Chinese bank executive in line to take the helm at PBoC](fcb9ac8a-8b20-485b-aac9-2d6b13d1eae1.md) · *ft*
+- [Wood Group/Apollo: oil services group cannot ignore bidders forever](c4a5ae37-fae1-4d6e-a3a0-077450668e31.md) · *lex*
+- [Broker film review — baby-trafficking tale finds room for the kind-hearted](db8a060c-f0f7-4789-a087-e97818a72b3c.md) · *ft*
+- [DUP demands threaten to sink Sunak’s protocol deal](e583486b-6406-4e59-bdc4-8b19b068e886.md) · *ft*
+- [US investors need to keep a much closer eye on everywhere else](39b88d2a-485f-4a68-a4f1-d71c01247f56.md) · *markets* (gillian-tett)
+- [Domino’s Pizza: fast food fatigue sets in](0023606a-02d1-48e0-b941-c9d7ad9788e1.md) · *lex*
+- [Israel’s alarming plans to erode judicial powers](d17b872f-1330-4143-b6e3-35bff95bb1f1.md) · *ft-view*
+- [Ozy Media founder Carlos Watson arrested on fraud charges](0669ff08-05d8-4a99-bdec-30f89d59acd6.md) · *technology*
+- [US gas exporter Cheniere bets on lasting demand with expansion plan](e5e0d287-029f-4c20-a41a-d668e18fe85e.md) · *markets*
+- [PPE Medpro fights back against UK government claim of contract breach](fbe4eb9d-4d2a-496d-935f-e92b2bf1f3e9.md) · *ft*
+- [Cocaine Bear film review — a transcendent power chord of dumbness](db3e4bd0-f174-43ed-b293-04e4a689aaca.md) · *ft*
+- [FirstFT: Pressure grows on JPMorgan over Epstein links](35b9302f-e54c-4915-9c3c-2776da09565f.md) · *ft*

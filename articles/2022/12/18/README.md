@@ -1,6 +1,6 @@
 # 2022-12-18
 
-77 articles · [December 2022](../README.md)
+80 articles · [December 2022](../README.md)
 
 - [Covid outbreak throws Chinese factories and supply chains into chaos](598c81b7-bbc7-40f2-ba04-eed0dddfb989.md) · *ft*
 - [Biggest US shale operator says more drilling would harm industry](2767ea41-a830-41b8-92a3-dce1ee809e02.md) · *markets*
@@ -37,6 +37,7 @@
 - [Argentina win epic World Cup final against France on penalties](148123e2-675b-459d-8aeb-a13c41dfc8c4.md) · *ft*
 - [EU corruption scandal could hit ties with Doha, Qatar diplomat warns](28fa5d28-228e-4ef9-9d50-d5771c794e8a.md) · *ft*
 - [France condemns Israel over lawyer’s deportation](81e63834-e783-41b4-9b5d-4f9c4ebf666a.md) · *ft*
+- [FirstFT: Musk followers vote him out as Twitter chief](82344861-9a2e-4fa0-a711-0ea50f378bd2.md) · *ft*
 - [Mounting global price pressures threaten to trigger more rate rises](7354b85e-64b5-4cc5-bcf3-ee74fe6d4915.md) · *ft*
 - [Fifa World Cup: Messi finds fitting ending to cap Argentina’s long quest for glory](9efc7fd3-5e82-412d-98fe-9006bfb7f00f.md) · *ft*
 - [Activist group Follow This launches climate campaign against Big Oil](c695432d-436a-4784-aa66-a06bfeec186d.md) · *markets*
@@ -55,9 +56,11 @@
 - [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](3ccac515-aea9-47c1-8349-5ffb7d70947a.md) · *ft*
 - [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](3d9dd4f2-c59b-49ae-bd3a-e9edb97cf3a2.md) · *ft*
 - [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](5e3b6767-92b8-47c3-9c4b-f0b961da8118.md) · *ft*
+- [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](73db0740-bf61-4c31-a9e4-50dcb7366c2d.md) · *ft*
 - [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](788d1ad4-877b-4f76-ac1b-26ba9f44a27b.md) · *ft*
 - [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](7d4f85d4-efb2-499e-87cd-a699fa14ad51.md) · *ft*
 - [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](87cc9ddc-feb5-448d-bb3b-b85de90b9854.md) · *ft*
+- [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](88f5070f-5e23-4054-ab75-3f51f769a2b8.md) · *ft*
 - [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](89d68ae2-7f15-4c7d-871f-3cf3e4714931.md) · *ft*
 - [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](8a4a71a8-adca-4740-9f21-a877370df390.md) · *ft*
 - [Live news updates from December 19: January 6 panel suggests prosecuting Trump, Bankman-Fried agrees to US extradition](8d85f040-028f-435d-9516-74ade0b86fe6.md) · *ft*

@@ -1,24 +1,57 @@
 # 2023-02-05
 
-20 articles · [February 2023](../README.md)
+53 articles · [February 2023](../README.md)
 
+- [Death and Japan’s nuclear shelter salesman](5dbd0e08-5eec-4486-a1ba-fe1948d11159.md) · *ft*
+- [‘Horizons have shrunk’: Japanese tourists reluctant to venture abroad over Covid fears](86f5f643-149b-46ed-acb5-9bbc1d53a027.md) · *ft*
 - [Toyota’s new chief set to steer conventional course towards electric future](0e8c0bfe-3783-46d3-a740-8a9cba7724b3.md) · *ft*
+- [The sheikh’s empire driving Abu Dhabi’s meteoric stock market rise](5c8c3dc3-d08a-498a-9ca9-c294db9a3180.md) · *ft*
+- [Plight of Saakashvili casts shadow on Georgia’s EU aspirations](8a3b2307-7e5e-4ec6-8913-834e3d13921e.md) · *ft*
+- [SpaceX rockets power record number of satellite launches](cb91b450-62bc-438f-aa16-650a846eaa32.md) · *ft*
 - [Baillie Gifford sheds more than £100bn in assets in 2022](ad70bffc-78e1-4370-87e4-9dfe63d5e987.md) · *markets* (equities, technology)
+- [Turkey and Syria face challenge to mend ties after years of ‘zero trust’](2658b1e8-8623-48be-a8aa-40c59feaab92.md) · *ft*
+- [Can the pioneer of blockchain gaming survive the crypto winter?](676222fc-af67-4047-ba78-2f304ae32553.md) · *markets*
+- [Cradle to grave: is Britain’s NHS broken?](d9db05e7-bb1c-4f38-9a02-bd6b66c9c99b.md) · *ft*
+- [Adani ditched Big Four auditor for UK subsidiaries](dd03f08a-a7e5-4120-bff0-30e910191695.md) · *ft*
 - [Why some women are ditching Big Law for smaller firms](a5e33d59-4cb0-440e-b4d0-3b0a3090ee73.md) · *ft*
+- [US companies say EU climate goals are deterring new gas deals](5f13fee7-dc04-4f47-bd06-cfbb3c444011.md) · *markets*
+- [Investors pile into market rally as economic slowdown risk ebbs](53b883de-decf-4d84-bb5e-661bb855b1fd.md) · *markets* (equities)
+- [Ukraine prepares for renewed Russian offensive](268bd522-4794-4f3d-895f-f58a55536af9.md) · *ft*
+- [Workplace bullying should have no place in politics](043528e0-6273-4d91-8699-67a649b9dea2.md) · *ft*
+- [Amy Powney’s farm-to-fashion quest](12a1d7a0-8afa-43cb-baf0-fe3882d1ffea.md) · *ft*
+- [Iran agrees to pardon ‘tens of thousands’ of prisoners](d1dd960b-5ada-4536-bf8d-ce81b70f9555.md) · *ft*
+- [How the spy balloon popped a US-China rapprochement](c993c00f-a6e7-413c-8396-09a38479eacd.md) · *ft*
+- [France and Germany set to push back against US green tech poaching](bea6f909-b26f-46cb-8d55-7d5d282555b3.md) · *ft*
 - [Five city breaks to book now](d2654560-c8ff-4887-8cce-9b75114ddad4.md) · *ft*
+- [Rishi Sunak warned of Tory backlash if he tries to take UK out of ECHR](2117480f-a9e5-4768-b365-1eedc666bc40.md) · *ft*
+- [Billionaire Koch’s donor network says it opposes Trump’s re-election](72d8a8b3-6ac4-45a9-ab5a-53dc1c6c4998.md) · *ft*
 - [FirstFT: Massive earthquake kills more than 1,000 in Turkey and Syria](939a79ff-b85f-4e85-9c5d-58bc178fb6c9.md) · *ft*
+- [Economics class: Is the IMF right about the UK economy?](3308747f-ae2b-4433-9319-f1840de69ae6.md) · *ft*
+- [IB TOK class: On Savage Shores — overturning Columbus’s ‘discovery’ narrative](7db16ddd-017a-4f57-af88-a256f05631f5.md) · *ft*
 - [Ukraine to replace defence minister in first major reshuffle since invasion](511b0e27-f001-41d3-9248-68614d731005.md) · *ft*
+- [Carlyle hires ex-Goldman Sachs executive Harvey Schwartz as chief](44ababbf-a6b0-4a4a-8e36-8765783271f3.md) · *markets*
+- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](130ccb66-ab5a-41c7-985a-d04e8e98f61b.md) · *ft*
+- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](1ba64753-f9b1-431a-9319-6298a814f85b.md) · *ft*
+- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](21169853-171b-4243-a1a2-dd179d20735b.md) · *ft*
 - [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](21aefbcd-5f0e-49b9-98d6-cfbab3ec835a.md) · *ft*
 - [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](39b1886b-fe34-493c-96d5-882d593519d2.md) · *ft*
 - [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](39bf438a-77ff-4fba-9849-9db462ad6f2f.md) · *ft*
 - [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](3dfebc28-0142-4352-8502-a213d71d7d12.md) · *ft*
 - [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](40cb9e7f-d51a-475d-b3d3-8b75474ae7d4.md) · *ft*
+- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](58e8db8b-01e6-4b16-972a-75d7460034b4.md) · *ft*
 - [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](5ab0a900-f46e-4de1-8358-203facc390ea.md) · *ft*
+- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](6502c982-c16b-4109-a992-78feabb38f77.md) · *ft*
+- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](6ba87ad4-8cb5-47df-82eb-7001df559013.md) · *ft*
 - [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](7921e354-72f5-44d9-ac45-5d873aa4b719.md) · *ft*
+- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](82662962-f643-4c3d-b822-9338f5f3a316.md) · *ft*
 - [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](82a997c5-1e57-4d29-b389-3ade375264e3.md) · *ft*
+- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](8b82753c-d494-4bbd-bf1d-671a35a186d3.md) · *ft*
 - [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](99aa0e9f-ff3c-46dc-b2a9-593c904c4bef.md) · *ft*
 - [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](a9c3beb8-dec1-468b-9063-91a07f4a4535.md) · *ft*
+- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](aac288e5-fee1-46c9-bc8c-1b6f2a327c14.md) · *ft*
 - [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](b0419654-083f-41a5-8dd5-3ca8b151905a.md) · *ft*
+- [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](c34cf326-ea06-4ce6-ae85-dc4c334e6bd0.md) · *ft*
 - [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](c6f65b86-5df2-45e6-ad94-b37e2cb0bec0.md) · *ft*
 - [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](dad48846-512e-4416-b1d3-6abc6245abc4.md) · *ft*
 - [Live news updates from February 6: Quake hits Turkey and Syria, Rothschild family plans bank buyout](f8913685-e66b-497a-9cb6-432d3799fd1b.md) · *ft*
+- [Correction: Kepco](898ea3a4-b8a7-4f81-86ac-827e4561377a.md) · *ft*

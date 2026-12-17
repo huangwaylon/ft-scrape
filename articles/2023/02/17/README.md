@@ -1,0 +1,69 @@
+# 2023-02-17
+
+65 articles · [February 2023](../README.md)
+
+- [Letter: Your reweighting of MBA rankings should go further](b198ed47-1b9e-43c6-b358-ac43803d8987.md) · *ft*
+- [Chinese TV series shines light on Xi Jinping’s anti-corruption crusade](abdeebc2-0bbe-4c78-83bd-a4515d814694.md) · *ft*
+- [Letter: Some questions for the Centrica chief executive](72770f3e-0776-4d7b-a5bd-b47c5387fa92.md) · *ft*
+- [Letter: Lack of non-compete rules isn’t an issue for California](9798e63c-21ff-4330-8471-2a46d327ef21.md) · *ft*
+- [Fox owner Rupert Murdoch called stolen US election claims ‘crazy’, court filings show](ce6310dc-d9b5-44ad-8d31-df15aeb46d66.md) · *ft*
+- [Letter: Here’s a name to consider as Biden’s running mate](554c7079-75b0-4630-a91e-965974fa188b.md) · *ft*
+- [Letter: The economic conditions that make wars more likely](d87d1d35-3272-490a-b8cc-e6a33de75ac3.md) · *ft*
+- [Restructuring experts gear up as inflation drives insolvencies](237755e6-243d-4daa-a146-f99b5727a79b.md) · *ft*
+- [Consultancy alumni networks focus on mutual benefits](89fbf4cd-978a-4679-b897-48d677a0317f.md) · *ft*
+- [UK’s Leading Management Consultants 2023: the ratings](8f66961e-8792-4f01-972c-90c5bb141385.md) · *ft*
+- [Flexibility is a deal-breaker for consultancies to hire and keep staff](e7b638aa-7f4f-434d-8ffb-54981d99aace.md) · *ft*
+- [Nigeria’s ‘democracy generation’](04fab419-2594-4053-86bd-abd12bdcebe4.md) · *ft*
+- [‘It’s just outrageous’: UK leaseholders face down landlords over insurance costs](406f6c7e-1d6e-4ef1-befc-bb0e27986d3b.md) · *ft*
+- [Can gamers outplay the rapacious capitalists?](d66525d3-8599-41b1-be09-15d26ff0556a.md) · *technology*
+- [Black Americans ‘trade up’ to higher-paying jobs amid labour market squeeze](99f42fe4-e6fb-4d4d-b40d-b72f23e5f48d.md) · *ft*
+- [Subprime lenders: FCA is a finger-waving friend indeed to Amigo](d901baf7-5a98-4c84-8804-9894b46cfff9.md) · *markets*
+- [Would you sell your business to your staff?](28642971-218a-4716-a95e-dc7482c1ea04.md) · *ft*
+- [Got the Keys to the Kingdom captures Chris Potter’s warm intensity — album review](d9e294d4-982e-42b5-8e44-266839bec604.md) · *ft*
+- [It’s all about the chips in the AI war](0a16c45f-5739-43ad-abdc-1b91afa83e0d.md) · *technology*
+- [Retirement coaching: coming to a workplace near you?](1ecbc941-01f9-48e7-8b20-a470fa6b9548.md) · *ft*
+- [JPMorgan’s Jeffrey Epstein problem](951e6b88-9704-487a-97b2-b16cf09224f8.md) · *ft*
+- [HMRC chases 4,300 social media influencers and online earners over tax](60e4b99c-4aac-4066-a013-d1070d24b816.md) · *technology*
+- [Fed faces new inflection point amid troubling inflation data](fba4dd36-eedc-4bec-a63a-113581a21141.md) · *ft*
+- [US energy groups queue to go public as sector returns to favour](cc7f06a9-c8ab-442d-9879-42c6fd5ca00d.md) · *markets*
+- [Artist Nick Cave on police violence and history repeating](c1f5f2e4-49ed-4123-ae93-45fa9a39341a.md) · *ft*
+- [Further reading](9defb9d9-6364-4478-9d9e-3960da5ddb14.md) · *alphaville*
+- [Hermès enjoys ‘exceptional’ year after strong demand from China](e928bbcc-b71f-4eee-890e-e42efe4d5cf7.md) · *ft*
+- [Shein gives investors lofty revenue projections as it prepares for IPO](9709f1b8-a8b8-4210-bdd8-784a3025758d.md) · *markets* (technology)
+- [Purplebricks seeks buyer as it warns on earnings](1a0f5ea9-40d4-431a-a184-20eab649fb65.md) · *ft*
+- [S&P 500 ends in second weekly loss on fears Fed will keep rates high](473e461b-f8e9-4769-88a6-2f04b252b612.md) · *markets* (equities)
+- [Mercedes-Benz posts profit rise but warns on ‘sluggish’ demand in Europe](fbdd3238-2b12-4d3b-a773-f91ce38fb423.md) · *ft*
+- [NatWest warns earnings boost from UK rate rises might have peaked](c5eba3b8-f504-49bc-bf5f-919899a557bd.md) · *ft*
+- [Index funds now own more of Tesla than Musk](1d7f0a9f-4b46-4cf2-a02d-c38c91d1bff2.md) · *alphaville* (markets, equities)
+- [Voyager — the memory of Pinochet’s victims, written in the stars](387c2fcf-3355-4808-9d51-73f918f5cd28.md) · *ft*
+- [Sober minimalism? Scandi furniture takes an experimental, joyous turn](c2602b49-0056-48e4-a964-2ec310edc5f4.md) · *ft*
+- [How Liz Truss’s Very Powerful Economic Establishment stopped me buying a Lamborghini](9a091fe2-86d8-4187-9491-8f5fdafd26b9.md) · *ft*
+- [Hello Tomorrow! — atmospheric sci-fi lands on Apple TV Plus](7f2f1b95-600c-45b4-9b17-30e6be898608.md) · *ft*
+- [FT Weekend Quiz solutions](fd14a06a-2a31-49e6-b6a1-1c756a51ffa3.md) · *ft*
+- [FT Weekend Quiz: Mr Knightley, Bavarian secret society and the Ayers Rock](bcbeb984-c6ce-4cee-a002-3001d1e1f72d.md) · *ft*
+- [Can ‘clean’ jet fuel get airborne?](32d9e739-130a-44ea-84e1-c664073ebec2.md) · *markets*
+- [FT Weekend Magazine Crossword Number 627](c2d86f98-d383-4ef4-bd13-c181f3ff4356.md) · *ft*
+- [US crypto clampdown promises benefits for Coinbase](9326fa1c-197f-4193-be3b-df63c12fc5c0.md) · *markets*
+- [Russia’s ‘big’ Ukraine offensive advancing in ‘metres not kilometres’, says UK defence secretary](68946ac6-8ea2-4bed-ac2b-5d6c135db9dc.md) · *ft*
+- [Devolution has stoked brutality and division in our politics](050a7f96-4769-4fe9-aa80-617585b9087c.md) · *ft*
+- [Former guard at British embassy in Berlin sentenced to 13 years for spying](82f4e351-ea23-415e-8f90-059fd31e93de.md) · *ft*
+- [When you wish upon R*](af75e281-c128-4e4c-aeec-1ad4fa804f94.md) · *alphaville*
+- [Hermès: a timeless classic in turbulent times](829984d3-0fe2-4198-8232-332fa498433f.md) · *lex*
+- [NatWest: interest rate peak signals lower gains ahead](214556c1-fbc4-483c-9d13-979bb934d0c0.md) · *lex*
+- [The science of gardening](6579ff89-6850-4089-80e4-ddc7ad5fd8cc.md) · *ft*
+- [US wraps up Chinese spy balloon debris salvage operation](896e2739-8250-4494-be85-70b5fe425199.md) · *ft*
+- [KPMG settles with Carillion liquidators over £1.3bn audit negligence claim](5d0217af-cadf-4fd6-90e9-836fa9aead7a.md) · *ft*
+- [‘Fresh perspective’ needed to revive Scottish independence, says John Swinney](5f29f14f-23e2-46a1-8839-2ea71b784188.md) · *ft*
+- [Sit back and let the bots, MBAs and consultants slug it out](b2391b8e-84ac-473f-b9ed-ee9eb884bf45.md) · *markets* (equities)
+- [Investors’ Chronicle: Relx, Barclays, Plus500](179f5256-e700-4071-9cef-d7e18218606c.md) · *ft*
+- [Directors’ Deals: Dunkerton increases Superdry stake again](b743b036-fb4e-4756-9700-2c36b500f95d.md) · *ft*
+- [Sunak gambles on Northern Ireland deal to reset UK-EU relations](0a1d0e42-19cc-45d3-bff6-11d45b496f6b.md) · *ft*
+- [Beyond the balloon: the US-China spy game](35d37c69-170c-4ae2-bde1-62ce0e8609b2.md) · *ft*
+- [Nicola Sturgeon’s departure leaves Scotland searching for a new independence flag-bearer](11996ac4-8deb-457a-b1e5-406599cf5584.md) · *ft*
+- [From Haiti to Japan, what happens after film crews leave disaster zones?](0a327bfd-4dca-4ab9-ac90-b215324466bb.md) · *ft*
+- [The contrarian dilemmas in markets for 2023](0f4a00bd-177c-4b54-a67c-a01c3f6948da.md) · *markets*
+- [Letter: A youthful curmudgeon’s take on today’s office ethos](c56016a7-aee1-401e-8daf-0ca3680bcd24.md) · *ft*
+- [Letter: Countries that learn from mistakes are the real deal](f4c6a1e8-4cea-4b0f-8d4c-d66ad2220f9a.md) · *ft*
+- [Letter: An unfortunate headline choice for some readers](aacea0cb-13dd-4658-885f-c840f884d3df.md) · *ft*
+- [Letter: Getting mad at oil majors won’t solve climate crisis](4fbcf428-3b19-458a-8766-ff46e148d651.md) · *ft*
+- [Son of former Qatari PM bids to buy Manchester United from Glazers](47caa586-3e0e-432f-b926-17fb1f1761d6.md) · *ft*
