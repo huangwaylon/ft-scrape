@@ -1,6 +1,6 @@
 # 2022-11-12
 
-29 articles · [November 2022](../README.md)
+31 articles · [November 2022](../README.md)
 
 - [FT Crossword: Number 17,250](7a03715c-463f-4356-8a9b-d307c6795456.md) · *ft*
 - [FT Crossword: Polymath number 1,204](7e925949-ac6c-4197-8949-0aa86dcb2bca.md) · *ft*
@@ -14,6 +14,7 @@
 - [Hedge fund admits half its capital stuck on FTX exchange](726277bb-35a1-4d35-9df9-3e1cca587b77.md) · *markets*
 - [A masterpiece museum makes Antwerp ideal for an art-filled city break](547f6899-a3d7-4650-8f94-f5dd8925c8d4.md) · *ft*
 - [California’s finest: the Silicon Valley Cabernet](fae420df-25b9-41db-b60b-6f9e5b7b0404.md) · *ft*
+- [Russia maintains grip on global nuclear energy landscape](ffe76530-8fcb-45c3-aade-dc307af9c82f.md) · *ft*
 - [Could France find its next football star in Brooklyn?](f791adbc-fed5-4818-ae30-3de1bf2fd709.md) · *ft*
 - [What the midterms mean for investors](ac6ebcf0-a03e-4a02-821b-a428eb659771.md) · *markets* (equities)
 - [Vinyl/hifi: top-end stereo makers skip a beat after pandemic boom](aa4055d9-471d-48a8-ad62-248784eecee9.md) · *lex*
@@ -29,5 +30,6 @@
 - [Ukraine warns it will take time to restore power and water in Kherson](55e3ff7e-4ce7-42f1-bfb9-1264ad543e64.md) · *ft*
 - [Companies rush to raise cash as stocks steady and inflation eases](1a894d4c-4c3d-49e5-86c2-6e1809fd7b9b.md) · *markets* (equities)
 - [Imran Khan signals desire to build bridges with Washington](92dc971e-672d-4451-ba27-493627297b46.md) · *ft*
+- [FTX held less than $1bn in liquid assets against $9bn in liabilities](f05fe9f8-ca0a-48d5-8ef2-7a4d813af558.md) · *ft*
 - [R&D cuts would blunt the UK’s competitive edge in innovation](aadb50d1-9025-4109-a123-f62f4113aeca.md) · *ft*
 - [FTX balance sheet, revealed](0c2a55b6-d34c-4685-8a8d-3c9628f1f185.md) · *alphaville* (markets)

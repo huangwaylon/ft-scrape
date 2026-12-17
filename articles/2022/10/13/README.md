@@ -1,6 +1,6 @@
 # 2022-10-13
 
-165 articles · [October 2022](../README.md)
+169 articles · [October 2022](../README.md)
 
 - [Crisis-hit Sri Lanka snaps up cheap Russian oil](59e4ff01-f8eb-4ba1-95e9-bcaa76bcbb10.md) · *markets*
 - [Bank of England announces end of emergency bond buying](70e72bdd-3156-409a-99d3-dc845dd3c81c.md) · *ft*
@@ -132,6 +132,7 @@
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](51e859b3-b053-4262-8472-71c5f5b5edb5.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](5f6f2e5e-c27f-4b86-8351-b33ab2c161cb.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](68620a28-1d04-4bfa-ae47-984a428b51dd.md) · *ft*
+- [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](74d096b3-fd69-4305-9ba6-609ec50173f5.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](75886956-6f27-44b6-b8a8-f5d1ca1fcb2d.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](78942726-9235-485e-9393-d6d889415b86.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](7928e194-ea06-4c0a-82b3-bcb6a14057fd.md) · *ft*
@@ -139,15 +140,18 @@
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](7c90b6b2-1509-4598-a261-aaf087ceb466.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](7da03863-7324-4d66-9fe0-e947e24157e4.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](810b7620-8c10-499f-95ff-899e91cc7a35.md) · *ft*
+- [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](81e21736-3c4d-4078-9e4e-bda9371de69b.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](85806492-8011-45d7-8224-e79d313c2101.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](87eb2a51-f36a-4ce3-bd6c-556b98a28d03.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](8a83c84c-cf95-49ae-8990-7d8f21e025f5.md) · *ft*
+- [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](98e594db-c3d4-46ca-be81-bc18a9906bd9.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](9f45410c-c585-49d9-b37f-61c0ebaa7742.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](a10bf4a3-71f5-4a16-8007-d33dccae5517.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](b5f4e8a3-4273-4b49-8e8f-5c519832927e.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](b90370b6-630c-48e4-a8d5-81b0a0c1fd79.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](c0bd91dd-abde-4ad5-a45a-929d6f5b8055.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](c414b97c-e932-4ccc-868e-5fc32ab22976.md) · *ft*
+- [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](cb601a2f-c8d4-454e-b96c-cf04281a16fb.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](cb7135ee-b410-40af-9911-b45a41c35c4f.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](cc924f38-9304-4d22-9d97-06d8f2ed6cbe.md) · *ft*
 - [News updates from October 14: Truss ditches UK corporation tax plan after sacking chancellor, US bank reporting season kicks off](d1871a6d-65c8-4ba4-b6a3-e966d42d9dca.md) · *ft*

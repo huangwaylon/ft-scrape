@@ -1,10 +1,11 @@
 # 2022-10-19
 
-143 articles · [October 2022](../README.md)
+149 articles · [October 2022](../README.md)
 
 - [Pakistan seeks billions in loans for ‘mega undertakings’ after floods](f6235051-c569-4039-aa0a-35b26ca8b673.md) · *ft*
 - [Latest chancellor, Jeremy Hunt, warns of eye-watering public spending cuts](f1d610e6-7c2c-4d9f-afb5-598b55060b99.md) · *ft*
 - [Letter: Now is the right time to lift the Iran sanctions](ede80935-299f-4dc1-b846-27f06f4dfa3e.md) · *ft*
+- [Letter: A better use for the billions spent on energy subsidies](13fadc43-1c23-46af-85cd-b63cf6aaee80.md) · *ft*
 - [Jeremy Hunt reinforces return to ‘orthodoxy’ with Economic Advisory Council](b4814dac-3333-4b3f-9fb2-13c29bc9578f.md) · *ft*
 - [This is a terrible time to overhaul debt advice services](0a37e0d1-aace-4202-8274-0e140fefe722.md) · *markets*
 - [Asian art and luxury buying boom](987f5b86-3430-41ce-9dbc-da6c15b28c42.md) · *ft*
@@ -26,6 +27,7 @@
 - [Dutch central bank urges pension funds to guard against UK-style crisis](b4f5a2a9-ead5-4605-b364-eded869cb1a1.md) · *markets*
 - [Erdoğan gears up for huge pre-election spending spree in Turkey](b8ed297d-c054-4454-878b-e07656e764aa.md) · *ft*
 - [‘It’s the wild west’: KPMG Saudi Arabia](cfee4d27-a038-4680-8e7f-2809568e2eaa.md) · *ft*
+- [New European Super League boss eyes kick-off in 3 years with different format](28a6bb35-ac53-4365-abf2-7d6e1a57d3e9.md) · *ft*
 - [Hedge fund VR Capital resists Ukraine’s Naftogaz restructuring](d7eaa7f7-5549-4904-a431-19b0e7518c2c.md) · *ft*
 - [Rupert Murdoch faces sceptical investors in bid to reunite empire](e0c40b17-a0ab-4dbe-aa6c-2c4f860b2899.md) · *ft*
 - [Why should we care about TS Eliot’s The Waste Land?](210d7f37-115e-4197-b392-ffb094ed2699.md) · *ft*
@@ -39,6 +41,7 @@
 - [UK inflation hits 40-year high of 10.1%](dec290b0-dc52-4486-81c7-2173188e281b.md) · *ft*
 - [Asos launches shake-up after ecommerce boom deflates](e638698d-99e7-4e09-8970-88bb632dd299.md) · *ft*
 - [Nestlé and P&G feel squeeze as global consumers tighten belts](e6a1a3cd-f018-4184-b94e-d035413ddbc8.md) · *ft*
+- [Retail investors become vigilantes in hunt for crypto’s most wanted man](1a7d82ff-9986-4890-99e8-048940ce8553.md) · *markets*
 - [Bill Gross: Bond-fund taxonomist](08fc7c13-3a73-481b-a049-95fae622afe3.md) · *alphaville* (markets)
 - [Stocks turn lower as inflation concerns temper earnings](af9d41c0-b188-47dd-9660-b148bbd111fe.md) · *markets* (equities)
 - [Further reading](80a96b98-a64e-46ac-be30-cd5695d7c1f3.md) · *alphaville*
@@ -51,6 +54,7 @@
 - [Kakao’s co-chief resigns over messenger app service outage](672887f0-6ab3-435c-9350-9b0d1b881c7b.md) · *technology*
 - [US export curbs will have ‘limited’ impact, chip tool supplier ASML says](4e5687df-737a-4d62-bb53-b3f316f52e2c.md) · *technology*
 - [Pig cheek and fennel ragu — a Ravinder Bhogal recipe](c403bce9-0022-4f26-935e-59478a06e486.md) · *ft*
+- [Iranian climber who competed without hijab arrives home to hero’s welcome](0399a510-e175-4204-a1f5-818fa20c01a5.md) · *ft*
 - [‘We look to empower black businesses to make a positive difference’](f0a4043c-e8f9-4eae-a102-b0455e6bbd5f.md) · *ft*
 - [Swiss Re: a bulwark against natural disasters](c9ca86b1-8718-433e-a120-142bfb7980ed.md) · *lex*
 - [Putin’s war drives corporate litigation risks](e6a44f3e-3c43-4d93-9876-7508c2837604.md) · *markets*
@@ -60,6 +64,7 @@
 - [The Lex Newsletter: Brazil’s election splits the country in two](8ce361b7-536b-4b13-ab7c-72545328a051.md) · *lex*
 - [Angel Olsen brings full-blooded energy to her songs at Brixton Academy, London — review](788b88a5-54e0-4829-a3f7-9410317d263f.md) · *ft*
 - [‘There is such high need’: Teachers step in as UK cost of living crisis bites](0aea0e73-77e7-4737-a2b8-f81721ae7e23.md) · *ft*
+- [Containing China is Biden’s explicit goal](398f0d4e-906e-479b-a9a7-e4023c298f39.md) · *ft*
 - [Uber rolls out ad business to reach more riders](20dded9d-98f7-4b47-9528-8eb72ef62d31.md) · *technology*
 - [There is no path back for low-tax liberal Conservatism](9793a592-dfec-4c37-97dc-7e986b80106c.md) · *ft*
 - [Vladimir Putin declares martial law in occupied regions of Ukraine](8cdb1346-0950-41aa-b3e2-fbc28542f506.md) · *ft*
@@ -86,6 +91,7 @@
 - [US antitrust warnings lead to corporate board resignations](879ac962-0a30-488e-a964-a83a9162ead4.md) · *markets*
 - [Brussels is right to press Poland on rule of law reforms](ff210b4e-e28d-4ab2-afec-d34c89f5c606.md) · *ft-view*
 - [VW faces legal action over climate change lobbying activities](39c4c1d4-537c-44c6-9c55-fdfe7b810294.md) · *ft*
+- [Ukrainian officials ‘shocked’ as Republicans threaten tougher line on aid](188401b5-229e-490a-9254-42167735d030.md) · *ft*
 - [‘It’s hard to see a way back’: Liz Truss reels from deepening chaos](52f0d575-e17d-4957-9f75-f363d4f3e30c.md) · *ft*
 - [Zambia questions ex-minister over alleged Glencore political payment](d4d8d2aa-4ba0-40a0-8a0e-f8fdfee840c2.md) · *markets*
 - [Italy will never be ‘weak link’ in western alliance, says Giorgia Meloni](b06a298f-8e3f-4600-b35b-a157b00ab707.md) · *ft*

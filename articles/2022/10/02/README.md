@@ -1,6 +1,6 @@
 # 2022-10-02
 
-93 articles · [October 2022](../README.md)
+97 articles · [October 2022](../README.md)
 
 - [Indonesia on the hunt for investors to back its new capital](619239e9-c9c7-43a9-84ea-8ea2c3847f52.md) · *ft*
 - [Japan’s ‘nuclear lost decade’ to add chill to European winter](bce753b9-2b82-4895-a651-01ce91df7627.md) · *ft*
@@ -39,6 +39,7 @@
 - [Texas anti-ESG law endangers financial stability, says Sarah Bloom Raskin](68bf29db-2d32-403d-bad2-d38b7a7e6ea3.md) · *markets*
 - [Geography class: The new era of stronger hurricanes](0a89891c-5f92-491d-aaf2-5009f0298ae2.md) · *ft*
 - [Nato’s Jens Stoltenberg warns Russia of ‘severe consequences’ if it uses nuclear weapons](36ca9f0b-d287-47ac-8944-36171dbd9a10.md) · *ft*
+- [Credit Suisse reassures investors over its financial strength](c62bea1f-2929-4473-838d-665dc6c45f83.md) · *ft*
 - [Under-fire Truss and Kwarteng prepare to face Tory faithful](25eeb5bc-0fbd-40d7-a9d0-3fc696eb46c6.md) · *ft*
 - [Kwasi Kwarteng under pressure over champagne reception at home of hedge fund boss](7f5fc97a-0446-480d-ac9a-2a5f503c7622.md) · *ft*
 - [Celsius Network founder withdrew $10mn ahead of bankruptcy](5f7c9eab-ca5f-4425-91be-5781313c9723.md) · *markets*
@@ -46,6 +47,7 @@
 - [Biden to visit Florida and Puerto Rico after storms lash US](d3bd1004-509e-4f0f-82e4-5797b557d1aa.md) · *ft*
 - [Apple already building latest iPhone 14 in India](1da1caa6-cd98-4335-902a-1bec453fc61e.md) · *technology*
 - [Correction: Charley Cooper](27709d92-fd79-4329-9939-ba5ebc0ccb01.md) · *ft*
+- [FirstFT: Bolsonaro closes gap on Lula](a18cf981-3973-4f9b-a20d-f2d6b962e8ad.md) · *martin-wolf*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](072fa693-6a5e-4e56-b2f6-5491188a17ad.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](08c5e4a9-e511-48fc-9e0e-005043be9759.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](1202fa27-f31e-489a-94e0-d1c5f16d20b5.md) · *ft*
@@ -78,7 +80,9 @@
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](b6ac7ecf-902b-4996-8a21-aae706b515ee.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](b99556eb-d2c9-454b-8dd0-5704d4c732db.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](bc434f34-657e-4d24-ba06-cfc3a116cd26.md) · *ft*
+- [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](be82742b-a9cd-4fa6-a877-0b3ea8cd8e17.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](c2264049-059e-4071-b8b4-1c7754705ab8.md) · *ft*
+- [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](c9cb7e4c-1ece-4b42-be69-04710a528024.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](ccbf561c-5e8c-4aea-bb1c-47bc1013a523.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](d61661b3-b7bd-4092-9a33-c374ff3a4e9c.md) · *ft*
 - [Live news updates from October 3: Kwarteng unveils tax plan U-turn, Kardashian pays $1.3mn fine to SEC](d7a29945-9add-450b-9c64-d12306caf77b.md) · *ft*

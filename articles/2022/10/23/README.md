@@ -1,6 +1,6 @@
 # 2022-10-23
 
-92 articles · [October 2022](../README.md)
+96 articles · [October 2022](../README.md)
 
 - [Red Bull co-founder and F1 team owner Dietrich Mateschitz dies at 78](e2688798-6a16-4930-a989-e9b47220fa3a.md) · *ft*
 - [AmorePacific shifts cosmetic sales focus on US and Japan](405c8cfd-3de4-4550-9ec5-0c4e9fb5b9fb.md) · *ft*
@@ -58,6 +58,8 @@
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](1d190bc6-e7df-4a04-8a3c-2fecb784a8c5.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](1d53469b-b00f-411c-80e0-56d7aecd0633.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](2276048d-5230-461b-b51a-ecbf57b4cfda.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](32762fa6-55da-4c3e-a62e-e4b838581fa1.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](368ba273-f1ee-4a30-b7c8-d74501c00121.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](3ae06257-f465-4d61-9ad7-9611f054b36c.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](4028a2a0-5791-4b9e-a908-e6bb875b537b.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](422c144a-60db-4f10-9fcc-1b3c608aa2fd.md) · *ft*
@@ -74,7 +76,9 @@
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](74e4daef-53b4-417b-8589-7b5a8fa432cb.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](792fc80c-e3a5-4ce3-8144-db2ff29132b7.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](830f3766-c0a7-4f04-9327-a96bd314efb4.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](83f2f389-9336-4c69-a7ab-db819111c9af.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](8732f08b-ec84-4c58-a5c6-7ca7e72ee391.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](967bd5f1-711f-4fcc-8623-977f1db2496f.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](990f8f3d-d28a-4944-87e6-beff47c4c5e5.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](9b000753-31db-4ccc-862a-97725be35fb3.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](9d243f08-62f8-4013-9deb-c9ac94297117.md) · *ft*

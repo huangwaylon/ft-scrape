@@ -1,6 +1,6 @@
 # 2022-12-05
 
-24 articles · [December 2022](../README.md)
+29 articles · [December 2022](../README.md)
 
 - [Letter: Drone warfare: more honoured in the breach](b78ed9d1-e06e-41db-8f37-2ae5bdf55d82.md) · *ft*
 - [Correction: HSBC’s Canadian business](43dc04b2-31d1-4c3f-8214-416cd74c0d91.md) · *ft*
@@ -26,3 +26,8 @@
 - [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](62e74800-4c76-4612-89e6-e17066a39522.md) · *ft*
 - [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](75721f89-0551-4241-9951-90d1b004d68e.md) · *ft*
 - [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](7bc035da-79ac-44b9-8f8e-243acc61e90f.md) · *ft*
+- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](a0298fdf-37b3-4609-aba0-09f0d48ce799.md) · *ft*
+- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](a565297a-f054-4fb7-82ce-a7891416ac74.md) · *ft*
+- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](a9d7b5d3-a90e-4295-8ac0-c5764ccf4aac.md) · *ft*
+- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](f42c27ae-6263-43aa-916a-196087b9e8ec.md) · *ft*
+- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](feb24288-f934-4cf5-a498-075f1ef16e09.md) · *ft*

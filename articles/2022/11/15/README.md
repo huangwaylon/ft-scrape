@@ -1,37 +1,53 @@
 # 2022-11-15
 
-98 articles · [November 2022](../README.md)
+148 articles · [November 2022](../README.md)
 
 - [FT Crossword: Number 17,252](6beed501-20e8-448f-8512-035087f7ebde.md) · *ft*
+- [Letter: Hybrid working changes the role of cities forever](f97ab2af-0983-442d-a342-6e4375920193.md) · *ft*
 - [Letter: Arts cuts in London make country culturally poorer](90777699-cf52-40fc-a50d-349226dcd28a.md) · *ft*
 - [Letter: Simpson’s ‘stewed cheese and a sausage’ can be saved](784e466a-1967-4802-9cf0-4b7256ac8b8a.md) · *ft*
 - [Home Office still in dark on true cost of fraud in UK, says watchdog](6b34a5ed-d5b2-49b6-8395-55252d46cfe3.md) · *ft*
 - [Letter: Regulatory divergence poses threat for fund back-offices too](1aba4fa6-1a21-4720-ad37-f9e8a555af9f.md) · *ft*
+- [Warren Buffett’s Berkshire Hathaway buys $4bn stake in chipmaker TSMC](6d4bb1f4-270a-46bd-8069-81148b636647.md) · *markets* (equities, technology)
 - [Cryptocurrency market struggles to recover after FTX crashes](7bea11df-d7b6-4a8c-ba0d-2782911ec211.md) · *ft*
 - [China’s offshore ‘police service stations’ spark European alarm](147ce066-cc5b-4af6-98cd-9ba39eb29829.md) · *ft*
+- [While the world fights inflation, China’s problem is deflation](b68a10bd-45fe-4bb1-8edc-e7c7fb441f83.md) · *ft*
 - [G20 leaders to agree draft communiqué rejecting ‘era of war’](4a3197fd-cd9d-4517-9ac2-bce69dce5e0b.md) · *ft*
 - [Foreign companies adopt ‘China for China’ strategy](e3d871cf-6ae7-4e64-8ab3-26c8f007df4a.md) · *ft*
 - [Ocado chief plans technology push into south-east Asia](0e31a61c-e931-4679-a335-4e3266d153c2.md) · *technology*
 - [A tussle over medicines pricing is looming in Britain](20e235da-f9bb-45cc-98c2-ec2c1640b618.md) · *ft*
+- [Carmakers switch to direct deals with miners to power electric vehicles](a8e0f1bb-f69a-4a77-b762-02f957e47f5c.md) · *markets*
 - [Weak yen puts Japan’s economy into reverse in third quarter](1b55437b-64b5-4bdd-8b2e-6e9fb2a4c94b.md) · *ft*
+- [Baby love: the brands getting into children’s skincare](bdc7ba5e-d594-439f-9b84-3bd2529d85d0.md) · *ft*
+- [Inside New Zealand’s clean, green beauty scene](bb1adb21-108e-4ce7-85ab-373818d54613.md) · *ft*
 - [Egypt battles climate change as world’s eyes turn to COP27](1072ac37-2476-4dca-9eec-461e12ead993.md) · *ft*
 - [The cracks in the US Treasury bond market](632411eb-c3fa-4351-a3b6-b0e30bdc0ef7.md) · *markets*
 - [Central banks to shift away from ‘jumbo’ interest rate rises as outlook darkens](117b77c6-6c28-418d-8939-c3a2bf7cd152.md) · *ft*
+- [Where to drink vermouth in Madrid](399510a2-85ee-48a2-9827-73c23a3ab3d8.md) · *ft*
 - [FTX bankruptcy case stalls as lawyers confront crypto chaos](1dfe903b-d164-4d7e-a4ce-1753cdb627c9.md) · *markets*
+- [Axa seeks better Monte dei Paschi deal after leading capital raise](d1059dac-cc8e-458c-88cb-2d787c2ae72a.md) · *ft*
 - [World population reaches 8bn as it grows older](342d059e-7252-4212-8bfc-1f508b063f17.md) · *ft*
+- [BlackRock ETF stands to benefit from revised Bank of Japan policy](a19a7fd5-fd2b-49a8-ab10-f0e03c316423.md) · *markets*
 - [YouTube expands shopping features following digital advertising slowdown](8a155d40-bc71-411a-bbb6-a3a1044a15ac.md) · *technology*
 - [Singapore Airlines’ pregnancy pivot should set an example to others](eaa9dbb8-5b0a-499d-bdf1-3a877b3f8b6d.md) · *ft*
 - [EFG London Jazz Festival — 300 gigs showcase eclectic, thrilling mix](905f94ce-61e4-44c2-ad17-b28af741e615.md) · *ft*
 - [Cruising the Nile aboard Agatha Christie’s original steamer](d4d5a5b5-3694-4a5e-a812-1e9dc638077f.md) · *ft*
+- [World Cup: how Qatar’s footballers are helping to forge Gulf state’s identity](be11cbe1-34a6-4d23-aa13-7a457fd71fcc.md) · *ft*
 - [HMRC sues EY over alleged misrepresentations in Ritblat tax case](42544fac-f118-4e6e-a0ef-038e6da03dd1.md) · *ft*
+- [Tech lay-offs teach us a lesson about the ‘war for talent’](b6fdff1c-94a1-41d6-ae52-5dcbffa5dcea.md) · *technology*
 - [Climate tech to save the planet: star power](89d2f9e2-019a-40aa-b79f-382cdf5a3cc2.md) · *ft*
 - [California ports logjam eases after holiday import rush](8e8baf13-7c53-4a67-a7ef-64e9cd8fc89e.md) · *ft*
+- [Cross-Channel deal marks thaw in Anglo-French relations](fc4f4784-6b09-420c-95ea-55a4120592c8.md) · *ft*
 - [Donald Trump officially launches 2024 US presidential bid](32832f0e-57e2-4d7b-8bb3-1e3e8218c109.md) · *ft*
 - [Amazon set for big job cuts](fbd752c2-f3d4-4727-8b5d-55eb881f5692.md) · *ft*
 - [UK faces late parcel deliveries over Black Friday and Christmas](84a3a923-2984-4c72-8485-8ce04abb44e4.md) · *ft*
+- [Amazon set for big job cuts](f37ed9f8-35a6-4ade-99b2-b6a772eed344.md) · *ft*
 - [Climate tech to save the planet: star power](4db652f4-3177-47ab-90ff-f6a855d77239.md) · *technology*
+- [Should I pay off my student loan early?](74b6a81e-a3c9-44a7-84f7-8c41a974a443.md) · *ft*
+- [Wait, wasn’t bitcoin supposed to solve this?](3746542f-3f13-46c7-a236-586dffed3b61.md) · *alphaville* (markets)
 - [Should I pay off my student loan early?](464f61ee-9ae3-4eff-8ba8-315be1ffa5ab.md) · *ft*
 - [EU broadens Iran sanctions regime in response to brutal crackdown](7d91975e-22a5-426d-960a-c5faa59268e2.md) · *ft*
+- [I’ve got a China rally to sell you](c60fc233-bdf6-4068-9ba9-a3deeebe8981.md) · *unhedged* (markets)
 - [Chinese city tiptoes away from zero-Covid](107763ed-8977-4999-829d-839b1928eb8f.md) · *ft*
 - [Rishi Sunak to hold surprise meeting with Chinese president at G20](28d17581-5512-4d9e-9156-a62bc9a78d2d.md) · *ft*
 - [Chinese stocks extend gains after Joe Biden and Xi Jinping meet at G20](adbc2319-4ea7-4b35-a00a-258cba2fb21d.md) · *markets* (equities)
@@ -40,56 +56,89 @@
 - [BAE Systems bullish as defence spending rises](bfa2aa8b-4b05-4d3d-ba2b-b6fdfea49824.md) · *ft*
 - [UK public sector workers hit hardest by cost of living crisis](6ccf6ca9-be88-4a10-b0fa-43451fc7eb70.md) · *ft*
 - [Further reading](554dee71-93d0-4f44-b0d6-8028bc3aba6a.md) · *alphaville*
+- [US stocks advance as inflation data spark hopes of smaller Fed rate rises](d7e03a3b-61aa-4db2-8951-80f77786d30b.md) · *markets* (equities)
 - [Vodafone cuts outlook after weak performance in Germany](7bd53cab-a701-4e44-ab6a-38f33f917d41.md) · *ft*
 - [Bad smell lingers around Tories as past failures return to haunt them](5975e203-ec30-48e6-a89f-30561a3788f1.md) · *ft*
 - [Landsec swings to loss as London office valuations drop](ad1d5c2a-c0f2-4308-8d76-4e84a60c2a22.md) · *ft*
+- [Sanjeev Gupta’s Liberty Steel nears deal with creditors led by Credit Suisse](e50c48a2-5b87-47fd-971e-fa9c3e20bb44.md) · *ft*
 - [The Rape of Lucretia review — scorching music and noble singing at the Linbury Theatre](bb04e645-800f-428a-9363-2b4035757c65.md) · *ft*
 - [England’s nurseries demand relief on business rates](49f5dc0e-91a9-4afb-8cda-f4aa0c1f9eea.md) · *ft*
+- [Russia launches new missile barrage against Ukraine](f114b138-31f0-4c9c-b7c8-d74d543df6c8.md) · *ft*
+- [Luxury market forecast to grow despite global recession fears](8b795dde-cc05-4d2b-b84c-35234e4b47ab.md) · *ft*
 - [Imperial Brands takes £400mn-plus hit to profits as it pulls out of Russia](030a9481-f1ce-4890-9bd4-e741ff4b3190.md) · *ft*
 - [CZ wants to see your crypto cards](2659c234-1e0a-4acf-a8af-63656f3f7a14.md) · *alphaville* (markets)
 - [TSMC/Warren Buffett: Taiwan chipmaker merits a ‘forever’ trade](a7fe7ae9-4cf0-4c62-86b7-575b51a08f45.md) · *lex* (technology)
 - [Matt Hancock has undermined the role of MP, says Rishi Sunak](263d3b64-c726-443d-adab-6ff9f6acbfbe.md) · *ft*
 - [God of War: Ragnarök review — a thrilling game imbued with heart](bfae2293-cef3-45ec-9617-35d1f5d6e5d2.md) · *ft*
 - [The solar industry has a Xinjiang problem](ba5d5853-4188-4956-825e-6a2e43c0bef4.md) · *ft*
+- [COP27: The loss and damage debate is intensifying](f4a5860f-ee00-4212-9445-9af07671bb29.md) · *markets*
+- [IEA warns surging diesel prices risk worsening European energy crisis](e6984b1f-8ee0-4fc7-a1ed-ff7bc162a01f.md) · *markets*
+- [Global decline in sperm counts is accelerating, research finds](1962411f-05eb-46e7-8dd7-d33f39b4ce72.md) · *ft*
+- [This was the year liberal democracy fought back](4b12a726-0be0-4308-a904-74e8f2effb6b.md) · *ft*
 - [Credit Suisse to sell much of securitised products group to Apollo](856d07ea-7e3d-45a9-86dc-c0ef186ba0a3.md) · *markets*
 - [Lloyds hires HSBC strategy chief to run Scottish Widows](1ad62427-4d21-4efd-8075-53b1692ca46b.md) · *ft*
 - [Nicola Sturgeon: Scotland can no longer rely on Westminster’s economic stewardship](a8b86ed2-7ff7-4323-8fdf-18e4698398e2.md) · *ft*
+- [Tech billionaire wins board shake-up at Australia’s biggest polluter](2b50a1e3-9b86-4910-b27b-8e12893d6e15.md) · *ft*
 - [Walmart lifts guidance as richer consumers go bargain hunting](602c768e-bf8f-4f9c-bd00-ff0d91bf9491.md) · *ft*
+- [Russia and Ukraine close in on grain deal extension](85ffe3ea-c713-4c0d-8b6d-80da3c328c1f.md) · *ft*
 - [Germany finishes construction of its first LNG import terminal](ada3fc2b-c845-4c0a-92c7-984498812fc4.md) · *ft*
 - [Australia prime minister seeks end to China’s trade sanctions](00b1efa3-292d-4c9c-9f0d-d6989ef5ae9a.md) · *ft*
 - [Revealed: FTX’s emergency fundraising term sheet](54d946a7-f25f-4ef2-b1e7-292f851c12b3.md) · *alphaville*
 - [When algorithms lend authors a helping hand](bdcb7c80-d7bd-42da-87eb-8f33233a3616.md) · *technology*
 - [Financial centres: Paris powers past liquid, disliked London](59b19843-e67b-4528-a682-69401879d419.md) · *markets* (equities, lex)
 - [First major UK show of American painter Forrest Bess explores in-between spaces — review](6307f289-ff8e-4681-abd1-70ee3743b9c4.md) · *ft*
+- [Putin’s Wars: From Chechnya to Ukraine — atrocity and over-reach](c7122019-0d98-440d-9406-3ce236c70e51.md) · *gillian-tett*
 - [E-scooter pioneer Bird warns over future amid cash squeeze](9617a3dd-a2fb-4e2f-abbc-c4498b7a7315.md) · *technology*
 - [Central banks are right to act decisively](b52856ef-0f98-4c80-8e0b-dec49c055628.md) · *martin-wolf*
 - [My search for Stirling Moss](915a5741-a5bc-4fea-a814-ac6355c13d62.md) · *ft*
+- [UK energy windfall taxes: removing the welcome mat to global money](e16640fe-ad79-4d6f-a4b2-b0c96a1f6036.md) · *markets* (lex)
 - [Climate tech 2.0 still has a one per cent problem](17033295-5cfd-4623-ba21-e1ca1f34ce67.md) · *technology*
+- [COP27: India draws support for wider climate target than coal alone](eedc63fd-8f69-49f8-9a22-2dfe77d6a24a.md) · *markets*
 - [Luxury turkey off the British Christmas menu as ‘dire’ avian flu hits flocks](6900c12d-deb1-4b6b-91cf-f0869da2fffe.md) · *ft*
+- [Israel protests to US over Shireen Abu Akleh investigation](ba69ab17-f8d7-4b8a-a601-77afa4a5a71a.md) · *ft*
+- [Walmart: retail investors need to know their LIFO from their FIFO](e90e07c3-39c1-4004-91f8-8bcdac8ee67e.md) · *lex*
 - [FCA admits being unprepared for mini-Budget’s threat to pensions](550c9bbc-ff30-4639-87dc-ed3993931869.md) · *markets*
+- [Ukraine: $1tn reconstruction effort will need private capital too](624aba68-6120-4e55-9dbc-746ead6662ef.md) · *lex*
 - [Alphabet faces call from activist fund to cut headcount](6daa5d29-8595-4630-a633-eb1f8b138446.md) · *technology*
 - [COP27 puts the spotlight on Egypt’s human rights record](6a45c5ee-7895-4138-9a59-c26b9e5089cb.md) · *ft-view*
+- [Rishi Sunak tells UK bosses to curtail their pay](c5bc36cf-466a-4149-96e7-1f67efa72dc3.md) · *ft*
+- [Fresh overhaul of UK post-Brexit farm payments sparks anger](9d0fb5c3-3e6b-4b78-a3d8-93723ac59f5b.md) · *ft*
 - [Ukrainian air defence may have fired missile that killed 2 in Poland](6606c639-2632-443b-9359-52d8a9964068.md) · *ft*
 - [Goldman Sachs paid more than $12mn to partner accusing bank of misogyny](25b7aaf9-0546-4240-a316-a3118ae7640f.md) · *ft*
 - [Jeremy Hunt faces huge challenge to ease gloom and sow seeds for Tory revival](0002757f-bcbe-44b3-975f-b1025d3b0c68.md) · *ft*
 - [McCarthy wins nomination for House Speaker as Republican divisions deepen](a7442c1b-da0d-417e-81f5-3535a12fa227.md) · *ft*
 - [FirstFT: Emergency talks](896a04b6-0f5d-47d9-b0b3-e1a2a911f4f4.md) · *martin-wolf*
 - [Ford chief warns electric vehicles require 40% less labour](8df00b42-4e3f-4a45-b665-2726720105e0.md) · *ft*
+- [How to win the war for talent](faf23ab4-427d-4a73-a82e-f06ba5a04f64.md) · *ft*
 - [How to win the war for talent](72c2debe-1fa0-41db-af6c-ef1b2bc7fba1.md) · *ft*
+- [Former Trump Organization executive testifies about apartment payments](b7d4c336-5585-4a5c-a899-732aec8baa58.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](01fff250-4969-4cf3-bcc5-e8f7f9f547e5.md) · *ft*
+- [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](023ac117-2124-469d-9ae9-1623797b02a5.md) · *ft*
+- [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](038afd84-8091-4a26-aff1-8bb2b9bd7227.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](085aca06-900d-495c-97b0-259710129f11.md) · *ft*
+- [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](0936975a-e396-4a4a-95c1-af48c6ce1bae.md) · *ft*
+- [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](0ff5035c-7697-4731-8bef-3dc09973063e.md) · *ft*
+- [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](161c1113-5b0d-421b-89ca-67a5fb94ea59.md) · *ft*
+- [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](1825a89b-ccf6-4c73-a06e-033e718d9068.md) · *ft*
+- [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](1933c3ca-af30-417c-94c2-908c656bf48d.md) · *ft*
+- [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](1db5e8a9-db9f-42c5-808a-42cb140374b3.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](20509488-9d35-4461-88bb-e20f89432bec.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](243b1ff1-54d3-477e-9418-ceb2c62420d1.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](251cc17b-9222-499f-bb27-8b112bc69917.md) · *ft*
+- [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](265502f1-34b1-4a70-b68e-1cd7269d794f.md) · *ft*
+- [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](271255d8-a6d5-4d37-be0f-5ca439957a30.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](2ac933d8-357d-4663-953a-642e14204621.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](2f0d7921-3f66-458e-99b6-35a0e7962091.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](2f55216a-71b4-42e5-8e3d-a9f3885de683.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](2fc0a8f3-d59b-4d80-bfbb-c3f3439c3f12.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](3312f1c5-9775-4699-bda2-1d1a58b214b7.md) · *ft*
+- [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](3cd72864-5000-4e4a-9a85-f420d09f28d2.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](3e60d0a9-a49e-4b36-b04b-323854a54219.md) · *ft*
+- [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](4168e91d-01e0-406a-86a8-33757f5fbc4a.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](4751c337-46f1-4167-a34c-fc1699eb3e2d.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](47f250b0-e316-47f1-8cb4-a1cdca521d4b.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](512393a5-d548-4509-86e1-e587fc230e33.md) · *ft*
+- [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](54297fd1-cc51-464f-9d20-31dd0348e45e.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](67b7189f-e370-43d5-a181-70021bab492c.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](6abd57c7-9974-4508-a368-0e082ca89906.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](765bde07-e964-42c2-90d7-2cfb850123f9.md) · *ft*
@@ -97,6 +146,7 @@
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](8ec96597-7af4-416d-ba3b-92f19ebb1812.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](8f0963eb-c9c3-4bc9-a7b6-a38df6b7ff17.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](9054a296-454a-42ee-a3eb-4009296fbe58.md) · *ft*
+- [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](947bc92d-67a1-4df8-93c4-bccf8fd361a9.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](97fe25c4-acb7-4624-924a-30ebb47a149b.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](9d925fe9-16d3-456e-ba9e-d598c2e10388.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](ff8bf7df-7e70-40af-9b42-c147e3652e8c.md) · *ft*

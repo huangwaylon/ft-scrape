@@ -1,6 +1,6 @@
 # 2022-10-31
 
-137 articles · [October 2022](../README.md)
+139 articles · [October 2022](../README.md)
 
 - [FT Crossword: Number 17,239](df6384de-e65e-4c99-a4aa-1066c1f17629.md) · *ft*
 - [Letter: Turkey trumpets case for Ukraine diplomacy](a09544e8-8daa-4fa4-82e8-0f62e754033c.md) · *ft*
@@ -97,6 +97,7 @@
 - [Biden claims oil companies are ‘war profiteering’ as he floats windfall tax](1f57f405-94c8-44cb-8fae-5f9e6390bf72.md) · *markets*
 - [Monte dei Paschi cash call 93% covered but shareholders shy away](924b8892-cd95-46f0-97c0-8468ee6e9660.md) · *markets* (equities)
 - [Rishi Sunak signs off on across-the-board tax rises to plug £50bn hole](525afdfa-b549-4009-84b8-d40528d21754.md) · *ft*
+- [Deloitte picks US boss as global leader amid Big Four upheaval](cf763ba4-6849-4d39-9dd7-5e7d0e743268.md) · *ft*
 - [The four routes to easing Northern Ireland’s political impasse](8abfe3f2-d07c-41d2-9077-dbc4c951f210.md) · *ft*
 - [Prosecutors charge accused assailant of Nancy Pelosi’s husband](5db63be0-3bdc-46c5-86df-dfbaa854d103.md) · *ft*
 - [Former Deutsche Bank trader seeks to overturn ‘spoofing’ conviction](e4b44c3c-2f7e-4f1c-bef0-07f75e908b99.md) · *ft*
@@ -127,6 +128,7 @@
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](a53cea9b-4820-4534-824f-374ccc85dfc9.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](ade31025-c16c-4fb6-a0e6-76ba9d902a8d.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](b292a386-0bd9-4d5e-be2b-2a91bd241060.md) · *ft*
+- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](b3702cfd-f916-4bb8-bb73-e43c9d8ae6e1.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](d2014b0b-9bad-48c9-8620-ccd2ec0c3fea.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](d73a119a-d3e8-4d87-85af-625de00ef16e.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](db5fd9f9-b2d6-4945-adfe-e40796669286.md) · *ft*

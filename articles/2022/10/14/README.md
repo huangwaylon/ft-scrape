@@ -1,11 +1,12 @@
 # 2022-10-14
 
-174 articles · [October 2022](../README.md)
+181 articles · [October 2022](../README.md)
 
 - [How Xi Jinping plans to tighten his grip at historic Communist party congress](74ef56a5-07f2-45bb-b151-eba0df32bf1c.md) · *ft*
 - [Cannabis stocks: after years of hype it’s high time for profits](0d1daf18-7225-48ff-88b8-7e7954b72fa9.md) · *lex*
 - [China’s internet scrubbed of rare protest against ‘dictator’ Xi Jinping](caa6e91f-1289-443e-a47d-285aa8ab675f.md) · *technology*
 - [Letter: Here’s a dollar policy that outdoes the Trump tariffs](cec63ffa-b0af-4b5c-84a2-1ab9e1424e6b.md) · *ft*
+- [Letter: ‘Informative, well-written and laugh-out-loud funny’](c96e4f21-8644-4337-a7bd-7c9268326ad2.md) · *ft*
 - [Letter: A bleeding-heart Belgian’s Brexit blues](1fd43301-d34a-4387-9e8b-d35404c9592f.md) · *ft*
 - [Letter: Britain must stick to its supply-side revolution](027dac1d-6479-42fa-9f69-56cf51b08afa.md) · *ft*
 - [Tory MPs plotting Liz Truss downfall](960556f1-6728-4112-a86e-d256a0fad54d.md) · *ft*
@@ -28,6 +29,7 @@
 - [Law firms grapple with ‘how to innovate’ question](69456d52-82fc-46ee-878a-68cd0ef04e41.md) · *ft*
 - [Letter: China needs more than a change at the top](e44f6573-c0fd-4f3a-9d9c-486d3223e8d9.md) · *martin-wolf*
 - [Letter: India’s attacks on freedom recall Gandhi’s Emergency](aa28cf45-04eb-43fe-87f7-3951d678bc95.md) · *ft*
+- [Truss’s possible U-turn on tax cuts](ad7e2999-2c38-4943-bd1d-c6fee0b216b3.md) · *ft*
 - [From dandies to cruising, Art Basel talks probe life in Paris today](c2aecfb6-3b06-471a-92a3-4a2730fb5d4b.md) · *ft*
 - [Presents for skiers: our pick of this season’s new kit](7258d507-5ee2-434e-9eb3-ecd4e05bc233.md) · *ft*
 - [Art Basel’s latest emerging galleries section spans Beirut and Bogotá](4532f61b-e54c-4794-9093-20105f5723aa.md) · *ft*
@@ -56,15 +58,18 @@
 - [Processing hold-ups at US custody bank exacerbated UK pension sell-off](6c08c96a-97ab-4f46-a9fb-47d822a15b59.md) · *markets*
 - [First tracks: news from the slopes](62ae520a-8675-4650-8db9-4a4dadaadb5b.md) · *ft*
 - [Art Basel’s new Paris fair marks city’s rise](9a35c5ef-844f-4b68-b106-f52bd2d5f6d0.md) · *ft*
+- [Qatar counts down to World Cup kick-off after $200bn soft power bet](70b067cc-8b7f-492a-b48e-fc4d6f8bb33c.md) · *ft*
 - [Can equity release help hard-pressed pensioners?](65b2be02-edc7-4509-8a64-79fd7eb41649.md) · *ft*
 - [Adrian Vermeule’s legal theories illuminate a growing rift among US conservatives](5c615d7d-3b1a-47a2-86ab-34c7db363fe4.md) · *ft*
 - [Truss’s possible U-turn on tax cuts](ad990682-4de3-48d5-805a-0d44523d528b.md) · *ft*
 - [EU ready to sign off on training for Ukrainian troops](ea2e10fd-c029-4b4f-a7c1-a1ac0c569e52.md) · *ft*
+- [Investigation needed to hold those behind UK pension crisis to account](98c35e6a-079b-498a-9842-f8b0f3faf232.md) · *markets*
 - [Inflation, a shelter story](0b8b7aa4-f338-4210-9cbf-e2f7e5bbfecb.md) · *unhedged* (markets)
 - [Bonny Light Horseman: Rolling Golden Holy album review — old songs meet modern lyrics](1cf70e3c-5da9-44ee-9b40-160e73b95c2d.md) · *ft*
 - [Dunedin Consort deliver bright performances in Bach: Orchestral Suites — album review](b4976a5c-d65e-4623-b6e1-05b4f08b2cc9.md) · *ft*
 - [China’s chip darling YMTC thrust into spotlight by US export controls](404d36cc-9e4a-4ac6-9291-b5580c27cc05.md) · *technology*
 - [The home in 50 objects from around the world #50: chopsticks](260d68c7-dc69-4e4f-9d71-9938e6a58aa0.md) · *ft*
+- [Danone looks to offload Russian dairy and yoghurt business](ab44a126-47b5-4f81-af5c-6bfed23fdec9.md) · *ft*
 - [Cambridge university library wins Riba Stirling Prize](edd5b491-b4c3-431f-9c2b-647297fff704.md) · *ft*
 - [Total accused of being complicit in Russian war crimes in Ukraine](8537a252-2f2c-4058-9313-f5e7e28eb56d.md) · *markets*
 - [Royal Mail weighs lower salaries as it seeks to cut 10,000 jobs](e005ae75-d21b-442a-9c9c-fd4f2ddea36f.md) · *ft*
@@ -108,6 +113,7 @@
 - [US senators push for regulator crackdown on carbon offsets market](0305d45b-389f-4aad-9407-d923c954e741.md) · *ft*
 - [Idea: tax energy companies’ market cap instead of profits?](1de36bea-1337-4907-879b-6c8c56bf302d.md) · *alphaville*
 - [Morgan Stanley profit knocked by investment banking downturn](0b8e8359-cd02-4a52-b8de-cb0088a7cb3b.md) · *markets*
+- [EU energy policy: a problem shared is a problem halved](a1dc2b73-ab4a-4661-813b-4554685417a8.md) · *lex*
 - [Citigroup accelerates exit from Russian operations](732324f6-465c-4ff1-80cf-eaac65be300d.md) · *ft*
 - [Hungary’s overnight interest rates jump in attack against forint short sellers](beb4601f-268b-47f0-a784-13f0586420ad.md) · *markets*
 - [Most Britons have ‘no idea’ about their likely retirement income](fafb219f-f19a-4c85-b039-66b8d57efc00.md) · *ft*
@@ -164,6 +170,7 @@
 - [Xi Jinping: China’s everlasting emperor awaits his third term](2f5ae8b7-b42c-49e4-8d49-225cd2b6107c.md) · *ft*
 - [Luxury’s grand illusion needs the wealthy to keep faith](3c1543ea-fac7-4aea-bb41-1b1772ffe0e9.md) · *ft*
 - [Why the business world is so bad at politics](f268d517-94aa-4710-97f4-46fc2fcfe494.md) · *ft*
+- [Angela Lansbury, actor, 1925-2022](8bbfdc36-671e-4c2c-ad55-c012ec638a4f.md) · *ft*
 - [Iran’s women have been fighting this fight for a long time](10f54419-2243-49be-9d94-01ee67e05850.md) · *ft*
 - [The secret charm of the £650 pigeon](b75abbf5-fed5-451e-be49-246530778af9.md) · *ft*
 - [Most rapid grocery apps fail to deliver for investors](be07c7ae-765d-4d29-b8cd-26ad8b4ccaed.md) · *technology*

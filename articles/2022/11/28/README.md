@@ -1,32 +1,112 @@
 # 2022-11-28
 
-28 articles · [November 2022](../README.md)
+108 articles · [November 2022](../README.md)
 
+- [Letter: Southern Water ‘among the best in the industry’](a9b01e43-9620-41cf-8ef0-5385a0f97e4a.md) · *ft*
+- [FT Crossword: Number 17,263](08c4a965-8b8e-487b-960f-a027696cb848.md) · *ft*
 - [Letter: Nordic businesses bridle at EU emergency powers](ddca0a7f-e946-4b60-b131-5caf95897190.md) · *ft*
 - [Crypto fraud jumps by a third in UK](c7d2eeae-9a66-4dc4-a10e-11dcd2807600.md) · *markets*
 - [Rishi Sunak signs off on £18mn public information campaign to save energy](d55c422f-ec1e-47c6-a298-984c0d7bd8a5.md) · *ft*
 - [China’s zero-Covid protests create a rare nationwide coalition of interests](9fd310a3-cc3f-422a-960c-6a2b63d144dd.md) · *ft*
+- [Letter: The bill that Scotland and Wales want scrapped](cc799c14-a16a-4750-89fb-c6aa18c3c04c.md) · *ft*
+- [Letter: Brussels plan for workers in the gig economy must go further](fc5c8b36-5565-431f-b0fa-d65b1b054a43.md) · *ft*
+- [Why a rich mix of measures is needed to nurture wellbeing](59f6914a-efec-453a-9055-90d9e9378fe8.md) · *ft*
+- [Pictures of health: the winners of Britain’s Healthiest Workplace](d8732912-5edb-4dd0-a4c8-74aac6662b69.md) · *ft*
+- [Greetings from Qatar and here’s five seconds of solidarity](6c283507-e53b-42b0-80af-7bd0481dafcf.md) · *ft*
 - [Global stocks fall sharply after China’s zero-Covid protests](ce71fa91-7419-4ddf-be89-ba56faf58123.md) · *markets* (equities)
+- [Energy transition and crisis drive growth in specialist courses](fbe21b9a-5171-4707-a32c-51d2b63c6859.md) · *ft*
+- [China rocked by protests against ‘zero-Covid’ policies](7d302288-10e1-49bf-a56c-7424e60417ea.md) · *ft*
 - [Hard line on China rattles Lithuania’s allies](a3c97e49-ec9a-4af2-b13d-1aff88e86474.md) · *ft*
+- [Global PR trade body at war over Ukraine comments](c54fd84b-dee8-454c-aa79-ec9cb69b2736.md) · *ft*
 - [Best new books on the environment](8b84893a-ab0c-494b-95eb-67ca68684400.md) · *ft*
 - [Access to EU public registers ends: ‘We are going back to era of corporate secrecy’](09d51f7f-4afd-4328-8131-ac7badcf529f.md) · *technology*
+- [Digital trade must not become a zero-sum game](619a6958-bb4b-4fca-a511-329704f89699.md) · *technology*
+- [Vinted thrives as shoppers turn to second-hand fashion](acc7c966-9a54-4ca3-b4ad-449b93537ccc.md) · *ft*
 - [Sr — Robert Downey Jr.’s documentary is hijacked by its subject](ac4a1e97-091e-42a5-b029-e8cb6ed69016.md) · *ft*
 - [Notting Hill hip? How the west was (re)won](8bcb3de3-5c09-462f-8107-eb8cf6b2b82c.md) · *ft*
 - [Spain risks falling short on promise of EU recovery funds, warns Catalonia](ccf9476c-c62c-463c-a4b7-edbb302b5eb3.md) · *ft*
+- [Akzo warns of painter scarcity as it backs robot to ease labour crunch](e7feeb38-a2a4-4010-8c7f-e62012ed0f19.md) · *technology*
+- [Canyon Bicycles targets motorists with ‘SUV’ and cargo bikes](923c8042-b45a-4544-932d-062cfac8518b.md) · *ft*
 - [Qatar World Cup provides rare source of unity to Arab states](d0893caa-ca60-4ecc-88b4-bb3108346ef4.md) · *ft*
+- [The week that could unravel the global oil market](3c15dd27-9b7a-4905-aaa6-f6009b1aec50.md) · *markets*
+- [Operation Morning Light podcast review — a toxic Soviet spy satellite falls to earth](4ea5d619-252b-416e-bb4e-b8809798f2d9.md) · *ft*
 - [China rocked by protests against ‘zero-Covid’ policies](9759cc29-8d70-4b27-83b4-f031635d20d8.md) · *ft*
+- [US subsidy spat overshadows transatlantic talks](27e186cb-422e-4d46-ad1c-09ee400c289c.md) · *martin-wolf*
+- [Asset Management: Howard Marks’s least important thing](24ca1226-b8c1-4dc6-ad21-4e0a8d7f1136.md) · *ft*
+- [Margins are still too high](c7ccc825-42b6-4110-81ef-9a91ee1d5a84.md) · *unhedged* (markets)
+- [FTAV comment gold](bd44d7cd-b772-4702-98d6-3ecea6cd3813.md) · *alphaville*
+- [Qatari owners of Paris Saint-Germain target valuation of over €4bn](5fc68e1a-769f-4b55-b6f7-ffceb31f23e9.md) · *ft*
 - [Boohoo more than doubles stake in cosmetics retailer Revolution Beauty](f3143f16-18f2-41e8-8179-e5dbcccc5aa7.md) · *ft*
+- [Years of austerity are now writ large on the UK state](e9fef496-7bd2-4bee-ac9b-e17359944eae.md) · *ft*
+- [Macau casino stocks soar after new licences granted](25931f5a-18e0-4447-ad2e-518d9960bfb3.md) · *markets* (equities)
+- [Barclays chief to undergo treatment for cancer](384a3ffb-3f45-4bce-a9e2-e4823ca6b935.md) · *ft*
+- [Cost of funding pension scandal payout for UK steelworkers falls sharply](8396319c-6903-4ec0-a495-e7075cad3406.md) · *markets*
+- [Hernan Bas’s universe of extraordinary ephemera](1f7527c4-1a68-474b-b5eb-98fc7902860e.md) · *ft*
+- [Rolls-Royce tests hydrogen-fueled aircraft engine in aviation world first](2bcee729-117a-4a31-b9c0-b1957f370cc8.md) · *ft*
+- [China: stocks becoming uninvestable amid lockdowns and protests](d1371e3b-5c87-4bf5-8f56-31e94aff099a.md) · *lex*
+- [Whisky galore on a tasting tour by tall ship](ba802893-e83c-4a0d-8d30-a6d714d00e63.md) · *ft*
 - [The knowledge gap](a5e91570-f0df-4c0a-955b-fb582abc2d74.md) · *ft*
+- [XP: Brazil’s Robinhood goes from hot sensation to cold case](cba8bd9f-e2ee-4f8d-a3b1-6d3a1b3ecf11.md) · *lex*
+- [Blackstone’s BREIT defence](f068d13e-e604-4a5c-a3cd-ef6dff6b076f.md) · *alphaville*
+- [Lady Chatterley’s Lover film review — Emma Corrin goes full boho glamazon](a8095161-846b-490e-95fb-a61178a4b889.md) · *ft*
+- [Roald Dahl’s Matilda: The Musical film review — boisterously efficient](9946fc00-c27f-48fd-8f88-b9632a6491e4.md) · *ft*
 - [Lawyers and lobbyists get creative to avoid US-EU green trade war](d2a55943-a4eb-4401-9875-309cfc877494.md) · *martin-wolf*
+- [Xi Jinping’s pandemic triumphalism returns to haunt him](1b8104be-8abf-422a-a58d-354231590acf.md) · *ft*
+- [Flamenco star Israel Galván enchants at Sadler’s Wells](cb14a56d-532d-4af7-b223-1f081a34f78e.md) · *ft*
+- [Chess: John Nunn wins World 65-plus Championship in golden year for England seniors](ad2878a9-e7b2-4f48-a490-0068a2d928be.md) · *ft*
+- [National Grid calls off plan to ask Britons to cut energy usage](c43f9349-2ee7-4336-b847-7f8a8d9e800a.md) · *ft*
+- [Tackle the ‘credit invisibles’ to help close the racial wealth gap](ee7e19bd-631e-4575-b0b7-8b747f74185a.md) · *ft*
+- [The IPO outlook in one word](68690a3f-b2f5-4649-86ef-31f49d5f4de5.md) · *alphaville* (markets, equities)
+- [PSG/Qatar: football expands financial sphere of influence](814a821e-5405-4166-8ac9-e4ab96dea8e4.md) · *lex*
+- [BT strikes set to end after staff offered extra £1,500 pay rise](7b5cd597-ed59-4d2b-867c-875763c051e0.md) · *ft*
+- [Loretta Mester: The costs of stopping tightening too early are high](4487d4e4-f39d-422a-be86-511dd1d79a42.md) · *ft*
+- [Crypto lender BlockFi files for Chapter 11 bankruptcy](36a6ec4e-15f8-4b15-8bfa-076b87004264.md) · *markets*
+- [H2O tells clients French regulator did not accuse it of fraud](2aacd956-afaf-475c-a0a2-896f74fc41a0.md) · *ft*
+- [It is time to revisit the 2% inflation target](02c8a9ac-b71d-4cef-a6ff-cac120d25588.md) · *ft*
+- [US lawmaker pushes bipartisan bill to regulate crypto](7a8e4c6e-f93b-4111-8b03-de8a2e464819.md) · *markets*
+- [EU’s proposed carbon removal rules open to greenwashing, say experts](c3ab4d6d-a7af-4462-8616-a8a47cf69e51.md) · *ft*
+- [Is it ethical to make — and play — war games?](c99c83b0-dfe5-40bb-95b9-9088041aadad.md) · *technology*
 - [Sibanye-Stillwater approves €588mn lithium project in Finland](efa4be2f-75af-4a93-8560-d1a6f326917b.md) · *markets*
 - [Top Fed official warns US unemployment could hit 5% next year](de68e9e7-0887-420b-a1ac-12c27009bbd6.md) · *ft*
 - [An anti-Slapp law is essential to the health of UK democracy](d326a338-6970-460b-b587-2970cece25f5.md) · *ft*
+- [Netanyahu moves closer to power after pact with ultranationalist](e781ea6b-a87c-43ef-a3f7-99a10073cc28.md) · *ft*
+- [Labour outlines plan to place more Britons in work](7b5a034e-7a14-475d-9561-9ffd9efd4078.md) · *ft*
 - [Decision time for Xi Jinping over Covid protests in China](dafd449f-fe16-47a7-9351-220c022e6de8.md) · *martin-wolf*
+- [Shell to buy Europe’s biggest biogas producer for €1.9bn](ab11e006-3aab-4bf1-97a3-40124c3c0ad4.md) · *markets*
+- [Dementia/Biogen: causal controversy means investors must take a stance](db5d5c65-344f-4138-94cb-fb12ac916281.md) · *lex*
+- [The start of a new era for Europe’s fintechs](df0efa6a-8dd1-44f8-96cb-92f94f02c9b7.md) · *ft*
+- [Christine Lagarde says ECB ‘not done’ raising interest rates](56c3493e-b0f2-4341-a35e-d4c59ae62aad.md) · *ft*
+- [US trade moves sour the transatlantic relationship](aa679366-847d-4f9c-be5d-7d1c763f77c1.md) · *ft-view*
+- [Leon Black accused of raping woman at Jeffrey Epstein’s New York home](b84f4292-33de-44f3-b577-39a805a4dea4.md) · *ft*
+- [World Cup: Gareth Southgate must pass Wales derby test and plot England’s path to glory](e6c1b8b4-af01-4b55-9046-f3ebb8489e01.md) · *ft*
+- [Europe’s imports of Russian seaborne gas jump to record high](81db1e45-6ef9-4034-879b-82597e2b87f9.md) · *markets*
 - [FirstFT: Getting tough on China](a2c86ae5-0390-4891-a10d-d6a5a3ad5f67.md) · *ft*
 - [Emmanuel Macron to use US visit to highlight Ukraine war’s economic toll on EU](9098fb12-28db-4e39-b1d7-8c5c913dc0fe.md) · *ft*
+- [Former MI5 chief warns food supplies are matter of national security](d4677b1e-66b0-43d5-afa2-5138bff633ac.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](09af1ee6-0b23-483a-a6d3-54c6797e8fed.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](27686451-ddac-4903-83e3-71b8d08db809.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](3537534e-91e2-4091-88a5-9bc771b56527.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](3994ba51-6712-42d8-b83a-6acc9e5e5369.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](3ea142d6-c699-4a6a-89bd-7150202cbd6d.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](3f75e3ef-f44f-4800-abe1-7e3ed7c34d86.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](4ca3401d-47da-4e3e-949f-76a2265d2891.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](4d01c298-f37e-4874-b43b-ddff85ea27f6.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](58c60023-9846-45da-8de8-13f24875b4ed.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](5aa97c34-2118-4e1d-a22a-f7733fb7e12c.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](7052be18-9a3f-4e1a-9afb-a963a3124d5c.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](722c94bc-dada-4953-a884-681508499952.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](796fdfa1-b1ed-464b-b3ce-cf237d37348e.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](7e2949cc-522e-475c-bc74-bf3d29d4160b.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](84a6c52a-821b-483a-a37d-501b3b4cf5f9.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](90581978-4cc7-4866-a0c6-8ca51739b5fe.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](aa3a7ae2-91e9-4e2b-9b0e-e64f47d2e362.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](aad14285-ee86-431d-a653-73fdd7b9acd2.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](aecc352b-fc66-4899-a96b-cbebf109e47f.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](c2a8275f-6f54-453c-a141-fb945d01a713.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](c2d1d802-0ff7-47bb-8138-2574ae925fc9.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](c5914f71-0d11-4e72-8200-e63238d85677.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](c5afed6a-87ea-48cc-9915-f12390441f00.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](e1fee518-a241-463e-a960-3a5b87f808b6.md) · *ft*
+- [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](f39ed428-99b0-4dcb-910b-6e13004e313c.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](f4de199c-9b5b-4d97-8020-d746208b46b4.md) · *ft*
 - [Live news updates from November 29: Biden says US will avoid rail strike, Former Credit Suisse chief defends record](f98e82ec-293b-4e77-9a69-cc8c45000802.md) · *ft*

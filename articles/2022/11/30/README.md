@@ -1,34 +1,70 @@
 # 2022-11-30
 
-30 articles · [November 2022](../README.md)
+66 articles · [November 2022](../README.md)
 
+- [FT Crossword: Number 17,265](2edce1bf-ca8e-46f3-9fb1-1db261ed89e4.md) · *ft*
+- [Letter: Ministers would do well to recall Hezza’s red tape quip](ef7c10e2-fb24-493f-ab6b-8ba390cccc51.md) · *martin-wolf*
 - [Letter: Words more telling than those on the Brexit bus](29f42ca4-b0d5-4f57-af01-34cb4269a433.md) · *martin-wolf*
+- [London’s financial sector told to tackle class prejudice](7367f8fa-c922-411c-966b-a95eba7172eb.md) · *ft*
 - [Companies will find it hard to diversify away from China Covid shock](48d17c26-30d5-410d-a6ec-54a121f845c7.md) · *ft*
 - [US Senate passes bill protecting same-sex marriages](f57935c5-cfd7-423c-a55e-6d6a6fb37fd6.md) · *ft*
+- [Pakistani former spymaster Asim Munir takes over as country’s army chief](5f6e5295-76df-4f66-bb2b-59bf2c86e17d.md) · *ft*
 - [Letter: Paying off cyber hackers just encourages them](2d4536bb-f837-4f6e-a385-4ce6bf6eb1c3.md) · *ft*
+- [Letter: Danger for CCP is replay of its own revolution script](3e00a027-df3e-4ab9-930e-47fc09a926c0.md) · *ft*
+- [No way to run a railway: UK’s trains have veered off track](5861ca38-2d4b-4bf9-85d8-b89de149645e.md) · *ft*
+- [I want to quit my job and travel — will it affect my career progression?](091494ce-6c1f-4d2e-89e2-467bc9ea0e38.md) · *ft*
 - [Why ‘buy, borrow, die’ tax strategy could become ‘buy, borrow, pray’](fadefbe6-f83a-4f89-b06b-a242d6481606.md) · *ft*
 - [Guangzhou eases restrictions despite worsening Covid outbreak](cc8502e1-a59b-4df2-a392-2fec4ab72edd.md) · *ft*
+- [My First Million: Jeff Dewing, Cloudfm founder](7901e707-2460-451e-98e0-0d4616b77a9e.md) · *ft*
 - [China enlists Alibaba and Tencent in fight against US chip sanctions](1d017204-96e8-4d0a-a737-83cf091d41da.md) · *technology*
+- [‘We were too gloomy’: Europe’s business leaders turn more upbeat](4e5cfae0-22a7-47fd-9bde-9d05c2da47c7.md) · *ft*
 - [HMRC chases 5,500 offshore companies for missing property taxes](3d767e38-3a47-43e6-a8ff-1e763715a33c.md) · *ft*
 - [Rising prices and supply chain risks threaten Europe’s renewable aims](de817195-f21c-4055-ae0a-67430f20be1e.md) · *ft*
+- [The next big thing in nuclear will be very small](50e44c7d-28d3-442d-930d-edb1791e4ad1.md) · *ft*
 - [Goldman makes ‘white-label’ bet on white-hot ETF market](c61e3b6c-baba-4516-8257-778cb67859eb.md) · *markets*
+- [Hubris and the risks of over-mighty tech bosses](f01568aa-3889-4389-b7ba-00d26e33b6a9.md) · *markets* (equities, technology)
 - [World Cup briefing: Iran’s emotional journey comes to an end](f12fbe33-99b5-41d2-ae8a-0e70b009aace.md) · *ft*
 - [Fed officials in danger of splitting on future rate rises, warn economists](2fc01b1e-fe5b-43b2-825f-bf6a3679a9fd.md) · *ft*
+- [US House passes bill to halt rail strike threat](066ca9f0-02d2-417d-8e1d-5e04c191bb9c.md) · *ft*
 - [Private equity’s mystery boxes](e44a3239-cb76-4ee7-b2dc-3c265852981c.md) · *ft*
+- [Banks set to resist EU grab for a chunk of clearing business](4316a6b0-2ce9-4014-8b5e-d4a086f59447.md) · *markets*
+- [Neural stonks predictions](76e5a4b0-90d0-45ee-88f3-c819a1ea6ee7.md) · *alphaville* (markets, technology)
 - [Klarna aims to return to monthly profitability in 2023 as losses double](444e9971-16f0-48ba-b4b6-ad970cc116c1.md) · *ft*
+- [Binance re-enters Japanese crypto market with deal for Sakura](a9e93da3-80d1-4de1-b1a4-8fc70bc1a549.md) · *markets*
 - [US stocks record first back-to-back monthly gains since 2021](3c5bf724-8113-4755-bc35-7626e7e6f8f1.md) · *markets* (equities)
+- [BDO partners take pay cut as recruitment drive hits profits](585f9efe-aad0-4924-a2e3-fd89af471834.md) · *ft*
 - [The World Bank’s guarantee debacles](34f1198c-6d36-4328-816a-e30a85ada6d7.md) · *alphaville* (markets)
+- [The Crown and the curse of relatability](693f2448-1690-4332-8e28-155182fc85df.md) · *ft*
 - [HK IPOs: healthcare opportunity provides pocketful of Sunshine](f300a44f-cbf0-4cc9-b6b9-055792b7a913.md) · *lex*
 - [UBS chair rules out more US acquisitions after aborted Wealthfront deal](c599100d-8d4e-48d7-9ef6-ab297db5af53.md) · *ft*
+- [Jiang Zemin, influential president of China, 1926-2022](0bdd3235-16d0-44d1-9ed5-4d37abfc5d73.md) · *ft*
+- [American Midnight — a dark and overlooked period of US history](61a319b2-4930-4f1e-b048-ec4647b7c173.md) · *ft*
 - [Mulberry warns rich shoppers shunning London for Europe](25d26176-91a2-418c-8979-8ec045dda08e.md) · *ft*
+- [Chinese property developers plan private placements after ban lifted](9827f8d4-4cf8-4238-9441-55410091571a.md) · *ft*
 - [Violent protests break out over Adani port in southern India](cd042fca-c2b8-4f7c-9505-0f79a6a98e49.md) · *ft*
+- [Celebrity interviews on TV need a radical refresh](eb857f3a-ba95-4d1e-afeb-a80913d9e605.md) · *ft*
+- [The 6G showdown with China is coming](4a1eaf64-c956-45ab-9473-d1437e36d3a4.md) · *technology*
+- [Sun, sea and tax breaks for homebuyers on the Costa del Sol](add7e35b-49c9-46a6-b2fd-f2b9d5a35efd.md) · *ft*
+- [Hungary faces freeze in EU funding](5ece6ecc-5973-40ac-9ba2-4193f042dacd.md) · *ft*
 - [Corporate concentration: boardroom rosters plagued by same old faces](ea779113-1dcb-4b20-9399-d069229f9f9f.md) · *markets* (lex)
+- [World Cup: Germany’s reputation as a ‘tournament team’ put to the test](73e22d71-24c1-4f88-9198-e8d6cacb7839.md) · *ft*
 - [UK justice ministry requisitions police cells after jails fill up](ebbced96-8a85-47a4-86d0-e1b5e1491b85.md) · *ft*
 - [Fall in eurozone inflation fuels growing optimism](29880492-426b-43ff-a0ba-1141f97a898d.md) · *ft*
+- [EU to raise concerns over UK’s freeports scheme](6c024b54-a10b-4bf3-8373-54ec87d9448f.md) · *ft*
 - [Rishi Sunak sets up strikes unit as more public sector workers vote to walk out](1e84ae7a-825c-4f1b-9eda-659407f0bec5.md) · *ft*
+- [Cyril Ramaphosa’s presidency under threat after panel finds he ‘abused position’](2f2f1f47-8aaa-494f-aab3-6ebf80ee73fa.md) · *ft*
 - [FirstFT: Turning up heat on Musk](27c20804-fc36-41f7-9939-17484e2370e2.md) · *ft*
+- [UK to deploy Elon Musk’s Starlink in first test of satellite for rural connectivity](a3ed483e-f76a-4ba6-a57f-a8ad8cf5b271.md) · *technology*
 - [Live news updates from December 1: Biden prepared to speak to Putin, Blackstone caps property fund withdrawals](03aaeb0f-2e5a-4daa-81e9-fb91d6a4ec21.md) · *ft*
 - [Live news updates from December 1: Biden prepared to speak to Putin, Blackstone caps property fund withdrawals](0456049e-5d2f-46be-ae5c-2a494a78f03f.md) · *ft*
 - [Live news updates from December 1: Biden prepared to speak to Putin, Blackstone caps property fund withdrawals](2fe36a47-fb7c-4eb5-b996-c25bb8356fe7.md) · *ft*
+- [Live news updates from December 1: Biden prepared to speak to Putin, Blackstone caps property fund withdrawals](3f4a2ecf-40e0-4c87-a6a0-166dda631d66.md) · *ft*
 - [Live news updates from December 1: Biden prepared to speak to Putin, Blackstone caps property fund withdrawals](42d7a42d-dace-44a2-8f79-77540fe16a13.md) · *ft*
+- [Live news updates from December 1: Biden prepared to speak to Putin, Blackstone caps property fund withdrawals](50a4756c-6d1e-4363-8f30-d62e6d67a1ba.md) · *ft*
+- [Live news updates from December 1: Biden prepared to speak to Putin, Blackstone caps property fund withdrawals](59a08595-9367-44a0-bca6-fc2ab1e33f9f.md) · *ft*
+- [Live news updates from December 1: Biden prepared to speak to Putin, Blackstone caps property fund withdrawals](83f6a63d-c658-4a07-8973-84345dec41b0.md) · *ft*
+- [Live news updates from December 1: Biden prepared to speak to Putin, Blackstone caps property fund withdrawals](8bd182ba-8ef3-4b02-95a0-3fb03be3dc0b.md) · *ft*
+- [Live news updates from December 1: Biden prepared to speak to Putin, Blackstone caps property fund withdrawals](a16cec69-736b-4f04-9a2a-7d497dee8e39.md) · *ft*
+- [Live news updates from December 1: Biden prepared to speak to Putin, Blackstone caps property fund withdrawals](abc55e54-1611-46db-9f55-31692f6d1344.md) · *ft*
+- [Live news updates from December 1: Biden prepared to speak to Putin, Blackstone caps property fund withdrawals](b7d72137-4415-4997-9cae-68999ea56ec1.md) · *ft*
 - [Live news updates from December 1: Biden prepared to speak to Putin, Blackstone caps property fund withdrawals](d1b3e965-7412-4eef-b306-c22b3c2ddfcb.md) · *ft*

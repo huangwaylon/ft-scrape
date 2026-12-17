@@ -1,9 +1,10 @@
 # 2022-10-25
 
-139 articles · [October 2022](../README.md)
+146 articles · [October 2022](../README.md)
 
 - [China’s wealthy activate escape plans as Xi Jinping extends rule](3e2376bf-24ef-407f-b0b0-c60bed4ec97b.md) · *ft*
 - [India’s IT outsourcers crack down on moonlighting employees](a9b154ab-835a-42f4-8125-6825b49dc772.md) · *technology*
+- [TSMC battles to stay ahead as world demands ever-smaller chips](eb80c01e-6808-4a03-a8db-3c720a4fdc8c.md) · *technology*
 - [‘Diaspora philanthropists’ aim to help revival of UK regions](2af54d19-e17b-48c6-bbce-c1199c768eb4.md) · *ft*
 - [Should I be worried about my pension?](40963960-96ec-4629-9684-71603e68c968.md) · *ft*
 - [Climate tech to save the planet: Out of thin air](ca771ae5-b86a-46ed-9af9-f785cd9e3b3c.md) · *technology*
@@ -28,19 +29,23 @@
 - [Trump provides last-minute cash injection for Republican Senate hopefuls](0cbd44eb-16a9-4bdd-8bbd-b0153e9052f9.md) · *ft*
 - [Silicon Valley rethinks the corporate conference for the post-pandemic age](7a2ef954-6ce5-4995-ab04-72b91029ff59.md) · *technology*
 - [Can we use my late mother’s ‘homemade’ will?](1fe13a5a-b917-43ef-8fd0-7fc59358fc33.md) · *ft*
+- [China’s limitless presidency means limited diplomacy](f22b2616-7232-45f1-bdf2-9524c4ca4061.md) · *ft*
 - [Scholz and Macron seek to calm rising Franco-German tensions](b589c6ba-aded-42da-8adb-5a6d50b7aec1.md) · *ft*
 - [Rishi Sunak takes the reins](b5b7d4f2-3b89-400a-b7d4-256f416a9a9d.md) · *ft*
 - [EU struggles to avoid COP-out on climate goals](a6db9c1f-c914-423e-9c22-fe5550379b07.md) · *ft*
 - [HSBC announces leadership shake-up as profits beat forecasts](9b3be3b6-e36d-4329-a8d4-5085f026411b.md) · *ft*
 - [Xi speaks, and investors listen, finally](5514db89-0a5b-4725-99ec-8d53b42cea81.md) · *unhedged* (markets)
+- [UBS profits slide as turbulent markets spook rich clients](f5a348a1-a1dd-43b4-9793-1b3ad2bebfbc.md) · *ft*
 - [Renminbi hits 2007 low after Xi unveils harder line leadership](beb82d8b-e0f4-49f6-8848-02f65b71a1b4.md) · *markets*
 - [Further reading](c2e36261-a97f-407e-b2c3-987810039e51.md) · *alphaville*
 - [China’s growth stutters as exports fail to rescue economy](a53c4f92-0999-4cd1-beb7-c901c0f6cb19.md) · *ft*
+- [History-making Sunak levels with a Tory party splintered by years of conflict](d4af5cc2-cf73-46d9-877b-16fc52557740.md) · *ft*
 - [India welcomes Rishi Sunak as UK’s first Hindu prime minister](bd823a06-990a-4b7a-b749-36c5a715256f.md) · *ft*
 - [Should we all get to trade Treasuries?](58184e30-b641-470e-8ce4-65997ec3def9.md) · *alphaville* (markets)
 - [Rishi Sunak warns UK facing ‘profound economic crisis’](465f2031-84ba-4faa-9f46-c3265166d973.md) · *ft*
 - [John Fetterman struggles in pivotal Pennsylvania debate with Mehmet Oz](2a250092-b35c-4682-9ec3-7beb95cb95e6.md) · *ft*
 - [Amundi warns on hidden leverage in the financial system](4dfd546b-bff6-4dfa-a858-06b855001faa.md) · *markets*
+- [Why men’s trousers so rarely fit](e7956680-b399-4e26-9455-741c7c1b3441.md) · *ft*
 - [America’s English football takeover](6f7c3b92-42d1-46d8-9dc3-0276c1ef703f.md) · *alphaville*
 - [Colombia’s tax chief defends reform plan targeting oil and coal](526ea02a-7d51-472b-ae9e-c223b433d11f.md) · *markets*
 - [How Zimmermann put Australian fashion on the map](0bdd62b9-775e-403c-b564-c748d4859ee7.md) · *ft*
@@ -75,6 +80,7 @@
 - [Rishi Sunak reappoints Jeremy Hunt as chancellor](b2aac231-091a-4953-8843-cf84c38c1260.md) · *ft*
 - [Uyghur activists sue UK government over Xinjiang cotton imports](3c29e3b0-63f2-46be-9445-07d98f4f7024.md) · *ft*
 - [GM: making good speed on an ever-rougher road](a8b07cd8-a4c2-47db-9d67-5f903bb21bff.md) · *lex*
+- [ChemChina sells back 12% Mercuria stake](e6d131d6-6253-4ac7-922f-49de2bb0ecf1.md) · *markets*
 - [Progressive Democrats withdraw letter urging Biden to talk with Putin](b08634e3-b0f2-44d4-9cc3-4b7edc8a1329.md) · *ft*
 - [West Texas gas price falls below zero as pipeline outages trap supply](8fe8997d-a428-4dda-90e9-d5b4d78bd5ae.md) · *markets*
 - [A semi-interested American’s guide to what’s going on in the UK](d8795eda-65d0-41e1-9338-97196d69ef85.md) · *alphaville* (markets)
@@ -133,6 +139,7 @@
 - [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](fc56a59e-50ed-4b00-b56b-3da253c98cf2.md) · *ft*
 - [Live news updates from October 26: Meta shares plummet, US mortgage rates hit 21-year high](ff618502-ed53-4e60-b7c0-e2e9a56129db.md) · *ft*
 - [FT Crossword: Number 17,235](386cdc4a-9148-42c8-8088-05bb259ddce5.md) · *ft*
+- [Hit film Return to Dust has vanished from China’s cinemas. Why?](e1cc4df7-b671-4a15-b417-48f18b722b34.md) · *ft*
 - [Why the yen will rally from its current pain point](ed63bdfc-0c23-4b70-890c-21650e398e55.md) · *markets*
 - [Weak pound adds £6bn to UK company dividends](3487593d-4640-4c05-9a7b-026fbd1bdcfd.md) · *markets*
 - [Letter: A sceptical take on the ‘planetary perspective’](aa0fd3ae-e02f-4293-b2e8-cc54ed2ae429.md) · *ft*

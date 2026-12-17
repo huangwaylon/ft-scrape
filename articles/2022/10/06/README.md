@@ -1,6 +1,6 @@
 # 2022-10-06
 
-153 articles · [October 2022](../README.md)
+160 articles · [October 2022](../README.md)
 
 - [Liz Truss makes key speech at Tory party conference](ab52ea52-be78-4059-93c4-00d05cec53d8.md) · *ft*
 - [Indian Premier League cricket team defends global expansion](d4b6fc24-f148-4d44-987f-77ee3e4b9e06.md) · *ft*
@@ -9,6 +9,7 @@
 - [Xi Jinping cracks down on disloyalty ahead of Communist party congress](ad65cbdb-5c51-43f5-b936-1a50e7433546.md) · *ft*
 - [Opec+ unleashes shockwaves with big cut to oil production](9ff534c5-3b99-40d0-84f2-19b88743190e.md) · *markets*
 - [Elon Musk’s deposition delayed as he wrangles with Twitter over deal](2d7a5359-5de7-42ad-b5ba-955d35d127cd.md) · *technology*
+- [Liz Truss’s obstinacy spells trouble for energy too](42461087-defc-4633-9473-81d87c005238.md) · *ft*
 - [The quiet resurgence of master weaver Peter Collingwood](d2acbf8b-2302-4ee6-91c4-3dfaa84559fc.md) · *ft*
 - [US cities fight to attract foreign investors’ money](2a9743c3-f641-4218-963b-c3899959890f.md) · *ft*
 - [National security reform increases costs for investors from US allies](ead0e072-d5f5-412b-9373-f27ddcee22d9.md) · *ft*
@@ -34,6 +35,7 @@
 - [A Friend of the Family, TV review — the true story of a surreal abduction](fc64b8f8-e00f-495d-b4a5-267b9d554df0.md) · *ft*
 - [Protests show Iran’s social contract is broken](be60aa36-f569-41c6-9c8f-46a5bf22faaa.md) · *ft*
 - [Why foreign banks find the US a tough market to crack](cfe476c8-ca3e-42b1-afc9-873acfabcf0e.md) · *ft*
+- [Blues for an Alabama Sky review — a wonderful, bittersweet staging at the National Theatre](ae3c7d11-ceaa-40b4-8275-c44577e2ea7e.md) · *ft*
 - [EU energy pact vital to avert industrial decline and unrest, says Belgian PM](11e5f521-9811-459f-84e2-bf8d335a151d.md) · *ft*
 - [Why Japan remains the biggest investor in the US](7d82485f-0668-4823-b9d3-ca59d6ad4913.md) · *ft*
 - [Rustbelt renaissance: Pittsburgh becomes an FDI standout](2da8f284-59f6-42a6-a154-aa58caf7e4b6.md) · *technology*
@@ -50,6 +52,7 @@
 - [Zambia’s chance to set the global financial architecture](e8e95a2d-97bd-46ab-b55d-6542a9e92ad3.md) · *alphaville*
 - [Former Rusal chief launches London’s first mining Spac](69dd7232-adf6-4e5e-abe0-3505ddbac413.md) · *markets*
 - [Do Kwon denies prosecutors froze $67mn of his cryptocurrency assets](23244b9f-ba86-4941-94c6-6ab0025fa550.md) · *markets*
+- [Further reading](a9361da7-2814-45ad-81dd-e7b0c4f5050e.md) · *alphaville*
 - [Shell signals end to record profits run as refining margins drop](31dad9c5-1799-42c0-bc7e-b08f441559e1.md) · *markets*
 - [The Vision Fund shrinks, and AirPods head to India](18f8a5fc-65c6-4cf7-9404-bdc754c79830.md) · *technology*
 - [Wall Street stocks close lower as investors scrutinise economic data](445d8e20-1e8b-44e9-9b6a-defe48005cd9.md) · *markets* (equities)
@@ -65,6 +68,7 @@
 - [Imperial launches £1bn buyback programme](a6fbe32f-1d63-4466-8bce-f56e7bb1cb91.md) · *markets* (equities)
 - [The Inverse Cramer ETF might soon be a thing](1ce4242f-c096-43e2-bbc8-92c47e098952.md) · *alphaville* (markets)
 - [Bank of England says £65bn gilt intervention staved off UK financial ‘spiral’](09c43669-18a9-4476-9a95-044a2448d400.md) · *markets*
+- [America is history’s most successful failing state](bd3b6e96-4b45-4d7e-839f-f54715b5f568.md) · *ft*
 - [Opec+ and US escalate oil fight](17c4d291-cda6-444b-b85f-057723795596.md) · *markets*
 - [BT staff step up strike action as Virgin Media O2 offers pay rise](9938f4b4-008c-44b4-bf61-e1766f868b56.md) · *ft*
 - [Suede’s new songs outshine old favourites in return to Camden](ea5a58b1-9479-4c11-9af2-c83c42c123ca.md) · *ft*
@@ -74,6 +78,7 @@
 - [Britain needs a growth strategy for the second machine age](cd71b0ec-69c4-40ba-9efd-cb4455a709ad.md) · *technology*
 - [Vietnam: cheap stocks make it country of now](46513693-d21a-4c9e-98ca-e7b5f3939a8b.md) · *markets* (equities, lex)
 - [Woodford fund investors warned illiquid holdings to curb future payouts](c9cd090f-5c0d-4fd8-8d14-06effa1512bc.md) · *markets*
+- [EU and Norway agree ‘joint tools’ to tackle Europe’s gas crisis](5e386cc3-463d-4417-afdf-7c1009bc948b.md) · *ft*
 - [UK households urged to reduce energy use to avoid winter power cuts](f0da82e8-4caa-40a5-88ef-591df08bb190.md) · *markets*
 - [IMF chief issues gloomy assessment of global economy](c7ef582f-15e9-440c-be0d-8d021096904d.md) · *ft*
 - [Viasat’s Inmarsat deal risks making in-flight WiFi more expensive, says CMA](4e1e8104-9478-41c9-a859-ce8b60db3ec8.md) · *technology*
@@ -100,6 +105,7 @@
 - [Strikes by energy workers hit French fuel supplies](121fecdf-5a0d-4587-afb6-b770f88f8809.md) · *markets*
 - [Four flashpoints that could threaten financial stability](5fb85f38-dcdc-4550-a164-2a3fdd7ae612.md) · *markets* (gillian-tett)
 - [UN human rights council blocks debate on China’s abuses in Xinjiang](e00c7c4f-f28a-4d6e-b9a4-eb89df8d6d81.md) · *ft*
+- [Fed officials back further rate rises to tame high inflation](7192f304-5d6b-41bf-b727-8801e79729a1.md) · *markets*
 - [The battle for control of the global oil market](96265599-5f0c-4cbe-b508-c4900c380224.md) · *markets* (ft-view)
 - [Are we really free from gilts?](9d4ebca8-4a01-4e09-8b9b-f3ec8eddb154.md) · *alphaville*
 - [US says ‘nothing off table’ in response to Opec+ oil cuts](b9389843-85d4-4ca7-9540-903503a1fffb.md) · *markets*
@@ -153,5 +159,6 @@
 - [Letter: If Truss taxes land, she won’t need spending cuts](eee368ac-19f6-488c-bdd3-deb29473a426.md) · *martin-wolf*
 - [FT Crossword: Number 17,219](d53f5687-0b48-4230-a57a-36408c3d6f17.md) · *ft*
 - [Five of the best sento bathhouse experiences in Tokyo](942ea8b9-08f3-482a-bd4a-acec5f1d0633.md) · *ft*
+- [UK recruitment frenzy slows in September](75f50a9e-df40-4904-8c6e-9051f571c3e4.md) · *ft*
 - [UK starts new round of licences for North Sea oil and gas](81c32435-983c-4b33-b8b6-fa50f24ba4d3.md) · *markets*
 - [Joe Biden to pardon thousands for ‘simple possession’ of marijuana](f08d1bc2-467f-44e2-bf29-16c2c2ee72c0.md) · *ft*

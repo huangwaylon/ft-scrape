@@ -1,6 +1,6 @@
 # 2022-11-10
 
-108 articles · [November 2022](../README.md)
+150 articles · [November 2022](../README.md)
 
 - [FT Crossword: Number 17,248](605187c2-c887-47fc-b080-777dd1ec5be1.md) · *ft*
 - [Letter: When Pentland Mahaffy is mistaken for Keynes](d6c3bfa4-581b-4b70-b758-ac6d4fd3e167.md) · *ft*
@@ -10,27 +10,45 @@
 - [Letter: The Middle Kingdom’s middle-income trap](b4c754cb-5bd3-49f3-bedd-fbe03fd4dcc3.md) · *ft*
 - [UK house-buying demand falls at fastest pace since 2020 lockdown](8430ac96-f4f8-4355-a642-07f44a6a4df5.md) · *ft*
 - [UK lags behind developed nations on post-Covid employment recovery](650a0b9b-026f-4c2f-ad75-37a6202ea8fe.md) · *ft*
+- [UK and Switzerland to sign research collaboration deal](19a42e68-1cd7-430f-b2f5-fb60c992dbd1.md) · *ft*
 - [Letter: Kerry’s initiative is exactly what the carbon market needs](261853e4-5fa5-4e4f-9aee-9dbf1d68b9e6.md) · *ft*
 - [Joe Biden says Elon Musk security concerns ‘worthy of being looked at’](4aa5db6f-2fa2-430a-a45a-c07fb7d14042.md) · *technology*
 - [Imran Khan sets up a rare showdown with Pakistan’s potent military](64a34ac0-a1a9-41fd-b0de-e2606e08ef2a.md) · *ft*
+- [Electric truck maker Rivian warns supply chain problems will persist](3b4bc135-b4a5-41eb-8042-1aede0ca1bd4.md) · *ft*
+- [Republican red wave fails to materialise in US midterm elections](24da67e8-f7e2-4b00-b889-7c20460a5c53.md) · *ft*
 - [Green groups fear EU chemicals reform is ‘off the agenda’](1be73149-86b8-4639-8f18-700a82e0b65d.md) · *ft*
+- [German chemicals giant stockpiles coal to keep producing](deb32ffc-05d2-4171-8569-cb9b9ee93300.md) · *markets*
 - [Death of a soft-landing salesman](d52fc13f-ab17-4143-9806-00732d02df88.md) · *alphaville*
+- [Paul Allen’s art collection fetches record $1.5bn at auction](27df38a4-0e7b-45ab-827f-bd530689304a.md) · *ft*
+- [The next chapter in children’s picture books](4e0de340-415e-4bb9-bbfd-9c40c4777a18.md) · *ft*
 - [The art of the perfume bottle](a9a02d56-ccdc-4416-9105-0d4d41e669c0.md) · *ft*
 - [Lebanon’s failing state forces unplanned shift to solar power](118fdb22-b51c-4579-b55b-a04625a33022.md) · *ft*
+- [Cerberus in checkout line for $14bn payday](ee232fc5-5362-4bb9-a402-8d9609dc15b1.md) · *ft*
+- [Business leaders see a split Congress as reason to celebrate](3428b2bc-a2d8-4df3-9247-20e1aaff2de8.md) · *ft*
+- [James Corden surprises as a cuckolded husband in Mammals — TV review](e8ac400c-26f9-451e-bfb8-256ac203250a.md) · *ft*
 - [Real estate mogul René Benko faces a more critical spotlight](41efa6a7-75eb-46e4-b146-8247eb9aa793.md) · *ft*
 - [How to choose an investment trust: five things to consider](d7247f5c-f25d-43bd-a7ad-5fdc80f58851.md) · *markets*
 - [ETF growth in Europe attracts new white-label providers](7f4bb20e-03a1-4e5d-918c-f481c089fdc6.md) · *markets*
+- [Ghost Music by An Yu — a haunting rite of passage](58be6dee-19d3-42c8-9db7-152bd7023a0a.md) · *ft*
 - [Mood shifts on gene-edited crops as droughts and wars bite](337ba132-cc33-42a9-9df3-cd53114200bc.md) · *ft*
+- [Fund managers sound alarm over fragmenting regulation](f8580286-82e0-403e-9828-d5c063728d1f.md) · *markets*
+- [Spyware affair tarnishes Greece’s restored image](dea354b8-fbeb-4a06-bbaf-833fa8134605.md) · *ft*
+- [‘It’s all about abortion’: how women clawed back ground for the Democrats](e79d0a5b-0590-4d68-9b8e-9697b716bcc1.md) · *ft*
 - [When American ideologies collide: James Graham on his play Best of Enemies](90a535fb-d96d-4281-818b-63f72fecbf0f.md) · *ft*
 - [US inflation cools to lowest level since January](1d93c771-ee91-40a6-a878-be120d59f43c.md) · *ft*
 - [How the unlikeliest World Cup ever came to be](669d442e-3274-4a79-a58c-e1ca282c1d84.md) · *ft*
+- [US midterm elections: what we know so far](326c3559-7d88-41fd-af19-79ddffa15526.md) · *ft*
 - [Psychedelics and business could make for a bad trip](4da607e4-c2af-4002-ab96-cfe79269aff2.md) · *ft*
 - [US midterm elections: what we know so far](18e1a822-f6e6-4eb3-a166-43387700cd1c.md) · *markets*
+- [Introducing Tech Tonic, Season 5: Climate tech to save the planet](5d7ae199-8c3d-4f3c-8c6d-cd6947b24b1f.md) · *ft*
 - [How the Ukraine war reshaped US alliances](a516149f-469f-49e1-91a3-c803e3cd1f26.md) · *ft*
+- [Chinese tycoons’ fortunes shrivel as lockdowns and crackdowns bite](53431b5b-88fc-4400-b834-3329e2af64fd.md) · *ft*
+- [Brookfield and EIG bid $12bn for Australia’s Origin Energy](cbafc021-9e3e-468f-aa69-96d9491270d3.md) · *markets*
 - [Some suggested slides for SoftBank](228162ad-b224-40ce-b3c6-7ca75de9aee4.md) · *alphaville*
 - [How the Ukraine war reshaped US alliances](2d1dd859-72f9-42f6-8bb9-2f575c745421.md) · *ft*
 - [EU struggles to save face at COP27](947096d6-1b2f-460d-8901-ef4028795e0b.md) · *ft*
 - [The UK equity discount, redux](a4bfe012-855b-43f9-a27d-403f04609852.md) · *unhedged* (markets, equities)
+- [Time to open up UK bond markets to give investors more options](e4c7dbd5-59b8-49fe-adc5-5cca1e79e60d.md) · *markets*
 - [AstraZeneca drops submission to US regulators for Covid-19 vaccine approval](85bec048-f0b8-4170-927a-5461cd02070a.md) · *ft*
 - [JPM: ‘A new wave of crypto deleveraging underway’](0eab508f-3a27-412c-b807-fd57f1c5298e.md) · *alphaville* (markets)
 - [TSMC seeks neon while Sony slashes plastic](08562fdb-6441-4597-8469-22d7e7d2a090.md) · *technology*
@@ -40,35 +58,54 @@
 - [As strikes abound, Rishi Sunak must go against his political instincts](f44f3df9-05cb-4ba7-aac6-3615087f537c.md) · *ft*
 - [Centrica launches £250mn buyback as energy prices drive up profit](c9bf01c7-24fe-48b2-9209-1d3e9f702971.md) · *markets*
 - [Bayer: Roundup case blights crop giant’s bumper harvest](4d74a050-3fbb-4dda-bca4-f622699e9bc3.md) · *lex*
+- [FirstFT quiz: the week in news](bdf0925a-db2b-4853-99f3-942b4ba39f76.md) · *ft*
 - [The EU begins to grasp its fiscal nettle](70c8a1e2-f7fd-4120-b469-fe0eb8bf2519.md) · *ft*
 - [Foxconn to keep expanding in China despite Covid disruption](9d4487d5-7746-49d0-bef6-6097ae9e27a6.md) · *technology*
 - [Meta job cuts provide a post-pandemic reality check: ‘The bubble has burst’](c73e861f-0d98-4b34-b5b7-25f7bc2e5d2b.md) · *technology*
+- [Vatican’s former audit chief launches €9.3mn legal case over dismissal](da5d4fe2-ac5a-4e34-b51d-f30589c90c60.md) · *ft*
 - [Political arms race ends in a coin flip](97b8f3ed-dce0-4c1e-ae5f-91c51453af4a.md) · *ft*
+- [The looming legal showdown on climate justice](b5c71b5e-4a3d-4dcd-ba85-e447cf866d92.md) · *markets*
+- [Joe Biden’s energy agenda survives the midterm vote](c9201ff5-dc94-4ece-b5f5-79fcb7b2690a.md) · *markets*
+- [Untangling the knotty empire of Bankman-Fried and FTX](c28e0570-d4c4-433c-b0a0-c99fba613822.md) · *alphaville* (markets)
 - [Japan cars: established stock patterns are changing](ff017be0-cdea-415e-8862-17843eeeebd1.md) · *markets* (lex)
 - [WeWork to close offices in cost-cutting drive](7e01ed7b-3ce3-485b-9b4d-e64acd165cf7.md) · *ft*
 - [Making Modernism at the Royal Academy — the female artists freed by Expressionism](89127c3d-83d7-4872-a0bb-bc711d8506a8.md) · *ft*
 - [Politicians must shout about the benefits of skilled immigration](927cf298-b6db-4002-9939-8beb5a3e5dea.md) · *ft*
 - [Top five Aveva investor to reject Schneider’s ‘opportunistic’ takeover bid](23a27aba-9121-484c-849c-2f9ebc96f178.md) · *technology*
 - [Co-op Bank targets acquisitions after profits surge](ca3aa802-af48-42aa-9fd0-791d5b1d010a.md) · *ft*
+- [The Song of the Cell by Siddhartha Mukherjee — what makes our cells tick?](e2f64430-6be3-443c-bac7-4d570a01e471.md) · *ft*
+- [Elon Musk bans remote work at Twitter](899bb401-1ab0-43aa-8ab1-102111b49568.md) · *technology*
 - [The Crown gets the fashions right](002f0194-2b79-4f60-80e0-480a0fe3d3c4.md) · *ft*
 - [Jeremy Hunt has a choice between politics and economics](0f0d630a-4e2a-4589-9de3-f05dfea7329e.md) · *ft*
+- [Discount retailer B&M reports fall in sales and profits](ee8467b4-d8b4-45f8-af6b-4ea42c8df36d.md) · *ft*
 - [Sam Bankman-Fried apologises for FTX crisis](43ff8a61-39d4-42d6-acaa-92b9f496e5df.md) · *markets* (technology)
 - [Do not mistake Kherson retreat for a crack in Putin’s armour](01cdcc3e-22b9-4230-ac11-6c7056098f3f.md) · *ft*
 - [America’s deep suspicion of globalisation makes it an outlier](6b0b6e4e-d6f7-4f7f-989b-e89ebb175121.md) · *ft*
+- [Amazon debuts new warehouse robot that can do human jobs](c8933d73-74a4-43ff-8060-7ff9402eccf1.md) · *technology*
 - [Watching tether wither, together](86ff86f9-a0b1-448f-af11-b8dd9ae8577d.md) · *alphaville* (markets)
 - [Record $1.5bn auction reveals Microsoft co-founder Paul Allen as voracious collector](09ddb706-c11f-45c8-a5c5-483722d12acb.md) · *ft*
+- [EU and UK ‘not that far apart’ on Northern Ireland protocol, says envoy](00123cad-c478-4b47-80e1-b132bc5a1d64.md) · *ft*
+- [Joe Biden and Xi Jinping to hold first in-person summit ahead of G20](7ae64e77-70ab-4282-9fb0-914ec4cd43a4.md) · *ft*
 - [Abolition of UK ‘tampon tax’ benefited businesses, not women, says think-tank](1b43b113-4dd0-4548-8bf8-0a629b3796c0.md) · *ft*
+- [Centrica: long-suffering shareholders share in windfall profits](cdb08d8a-fbe9-45f1-9969-73a4ccd33316.md) · *lex*
 - [Paris warns of ‘consequences’ as France accepts migrant ship rejected by Italy](75690229-6e6b-4c16-a873-d1784d50df63.md) · *ft*
+- [Hot property: five homes for sale in Stockholm and its suburbs](3f4b582f-38ff-4caf-aa55-3b4ae6ea6707.md) · *ft*
 - [Why it’s always Fair (Isle) weather](3a24f7ae-4d52-46af-a15d-d3781a25b518.md) · *ft*
+- [Retrograde film review — fascinating chronicle of the US exit from Afghanistan](40c6576e-721c-4271-8bf4-8395a73cef3d.md) · *ft*
 - [Causeway film review — Jennifer Lawrence returns to her roots with gut-punching drama](9b0c4246-e454-4830-8018-c8c85074e103.md) · *ft*
+- [No Bears film review — Iranian dissident’s brave and brilliant act of defiance](571a9146-1c83-4d94-a6b2-6e112f6cd89d.md) · *ft*
 - [Dominic Raab’s Bill of Wrongs](7f0caafb-a92f-481c-8899-88cd6bed8fa9.md) · *ft*
 - [Jeremy Hunt set to delay social care reforms to help fix UK public finances](a8b0ea6e-a161-46ed-8cdc-5aad21d2d06e.md) · *ft*
 - [Fisking SBF’s mea culpa](06cdc522-c8b8-4ea7-ac73-02c311c450a9.md) · *alphaville*
+- [Video: FT events at COP27](c82ea24a-5f39-404f-a236-67d4dcf91b82.md) · *ft*
 - [Crypto’s future may be divided, not dead](b2b60629-953c-4fd8-bebf-2a0c78ecfe4b.md) · *markets* (gillian-tett)
+- [Fed officials back slower pace of rate rises after inflation data](e21f4164-d2f4-4c37-a42b-f7fd24d1473f.md) · *ft*
 - [NHS England under ‘huge strain’ as waiting times hit record high](f5df704b-fca0-4ab4-bdff-fb064a561478.md) · *ft*
+- [Judge scrutinises Bulb administrator Teneo’s £25mn fee](34eb7b19-d4b9-43d5-8b8c-26a84fdb9c29.md) · *ft*
 - [UK freeze on Russian assets hits £18bn as part of Ukraine sanctions](80a7f361-0de0-45ad-94a8-57aa6088f0e2.md) · *markets* (equities)
 - [Twitter: Musk’s super app ambitions not so super](9dda7d5c-38d9-41b2-8dfb-4b21d5da48ba.md) · *lex* (technology)
 - [Amazon scrutinises lossmaking units in search of savings](b6e8e01c-cc48-43cc-9405-2fc67ff20817.md) · *technology*
+- [Juul Labs secures cash bailout and cuts jobs in move to stave off bankruptcy](ef3f40b0-d977-4d40-b75a-9cc1a9cac65e.md) · *ft*
 - [FTX crypto ETPs suffer precipitous falls](c87c3866-96af-4ab1-8150-da440b428256.md) · *markets*
 - [FTX’s $8bn crunch exposes a dog-eat-dog cryptosphere](bb2c5b09-692e-410c-a86f-a6f8d825aa84.md) · *markets* (ft-view)
 - [FTX: Wall Street might cover the liquidity issue but not its insolvency](3dd8c4e3-4e93-45f6-925f-847697b5b4f4.md) · *markets* (lex)
@@ -77,6 +114,7 @@
 - [Rio Tinto’s bid for Turquoise Hill hits snags](979ef045-f917-407e-bce7-c1ba7ff63ece.md) · *ft*
 - [JPMorgan’s “transitory” intransigence](cc669d55-2c58-4b52-ae62-edafd9f3657d.md) · *alphaville*
 - [Hunt plans post-election squeeze on spending with ‘Austerity 2.0’](e3317b16-be1c-464b-a289-db6af2df1f0e.md) · *ft*
+- [FirstFT: Easing US inflation triggers relief rally](aaae74fb-7ee7-4f85-8e28-92a0267fad85.md) · *ft*
 - [Rishi Sunak and Micheál Martin strike positive note on Northern Ireland protocol talks](65c8d322-b877-4e53-9334-36c546f8717b.md) · *ft*
 - [US warns Europe a conflict over Taiwan could cause global economic shock](c0b815f3-fd3e-4807-8de7-6b5f72ea8ae5.md) · *ft*
 - [Bank of England to start unwinding £19bn emergency bond-buying position](313508b9-9133-4936-9edb-4eec5a1cf0cf.md) · *markets*
@@ -97,13 +135,17 @@
 - [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](395fc0c3-5e54-4063-af96-2f29f2dc1061.md) · *ft*
 - [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](3cd4dc86-bd79-4c66-b6ed-76ebfa769970.md) · *ft*
 - [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](4697bb79-555f-4333-b9ea-fabc9aaa582a.md) · *ft*
+- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](46ec05dd-08a8-4f1d-938e-f4fb791364ff.md) · *ft*
 - [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](4c2c01f4-4993-42e8-9020-26e664917f9c.md) · *ft*
 - [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](4d040a80-de20-4ff1-9eda-24acf59ae771.md) · *ft*
 - [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](538a7286-9bc5-4dac-b310-82a8331cabd8.md) · *ft*
 - [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](557c60ca-e90f-4457-82c2-c49f999103ce.md) · *ft*
+- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](6e5d252a-8b06-4e2c-90b5-9f1245ab4dac.md) · *ft*
 - [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](7dc80aa0-07d5-4dee-9e6a-81029e68ce0d.md) · *ft*
 - [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](811abf72-256c-4dbb-8820-0e3a46b16618.md) · *ft*
 - [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](931550d3-db2c-4c56-8277-b581afe409da.md) · *ft*
+- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](a92415a9-2554-4b70-b35e-da1642b564d9.md) · *ft*
+- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](b55d21a7-969d-42b4-9e59-ddaa2f6ca6a8.md) · *ft*
 - [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](bfe4ce11-2008-4282-932c-e9a471beb58f.md) · *ft*
 - [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](c9bf73e3-b245-49df-b51e-bf1d894937f4.md) · *ft*
 - [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](cd5dad26-d94e-49ce-8fe8-6fc231289845.md) · *ft*

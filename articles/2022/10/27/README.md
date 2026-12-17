@@ -1,6 +1,6 @@
 # 2022-10-27
 
-156 articles · [October 2022](../README.md)
+166 articles · [October 2022](../README.md)
 
 - [German exporters rethink €100bn ‘love affair’ with China](cfea4a58-eec5-410a-92c8-47bc8a7dace3.md) · *ft*
 - [Suella Braverman reappointed as Home Secretary following past breach of ministerial code](dc4fb182-50b5-4c97-974c-c73521aa3f79.md) · *ft*
@@ -57,10 +57,13 @@
 - [How to make the UK’s budget maths add up](cc0e8b29-aa05-4c0d-8f43-30f62554f69c.md) · *ft*
 - [UK green hydrogen set back after ITM suffers further production hit](3049b974-0d38-430c-9e71-cc8cf95d20fd.md) · *markets* (equities)
 - [Speedboat Bar is making theme restaurants cool again](2381e8b8-35e1-4c30-9cbc-734712d8593d.md) · *ft*
+- [The Seoul tailor reviving Korean suitmaking](06b48c1a-ac16-4173-8dc6-e16f795a4d17.md) · *ft*
+- [Rombo by Esther Kinsky — oral histories of an Italian earthquake](f5342982-d6b6-4f40-9444-5755466d761d.md) · *ft*
 - [The Netherlands may be the first country to hit the limits of growth](4c56c9b2-f4ad-4956-9216-655acebd845d.md) · *ft*
 - [Is Mother Dead — a lacerating story of memory and estrangement](85417274-755c-4b20-a508-6b55bebe37f7.md) · *ft*
 - [Cull of the corporate zombies](73ca93a2-2f91-4236-9dec-400ab125d43d.md) · *alphaville* (markets)
 - [Danske Bank braced for money-laundering fines of $2bn](8535bf21-fb42-4177-a7a6-d1f053d398e9.md) · *ft*
+- [STMicroelectronics warns of slowing revenue growth amid chip downturn](b13c4040-5bd0-4c41-92e4-6c6b1404155e.md) · *technology*
 - [Climate graphic of the week: World on track for up to 2.6C temperature rise by 2100, reports UN](b1796010-3c8f-4d79-8993-c32255736240.md) · *ft*
 - [What to watch for in this quarter’s Big Oil earnings](82b3326f-f06e-4663-b895-6d59f8568606.md) · *markets*
 - [US firm Nuveen buying one of Europe’s largest private lenders for over $1bn](64dde48d-233e-4cdb-a578-2472c6d19379.md) · *markets*
@@ -85,12 +88,14 @@
 - [The unbearable stability of bitcoin](858fb2d9-8dac-44b3-a18c-6c14aa5090b7.md) · *alphaville* (markets)
 - [French market regulator resigns in protest at new chair](907f3701-70ca-4d9b-b284-c68f999c3b03.md) · *markets*
 - [Mussolini remembered: benign perceptions of the fascist leader have helped Italy’s far right](dd6e8326-6f93-40e6-8180-e12b0d7519bb.md) · *ft*
+- [Mastercard/Visa: new bill will do little to challenge duopoly](dbeed416-de9c-47cf-8381-5934e0409ded.md) · *markets* (lex)
 - [Renewables: Big Oil is missing the opportunity high profits create](3f67d0ce-c6f0-43ec-9522-ca8ac215fba0.md) · *markets* (lex)
 - [Twitter ‘cannot become a free-for-all hellscape’, says Elon Musk](93cc2ea6-d2bc-406c-8c2d-d786ec5b1490.md) · *technology*
 - [Forget the humanoids — it’s industrial robots that will transform the world](5c88722c-5863-442e-b719-8a1239e39e39.md) · *technology*
 - [Shopify shares rise sharply after earnings beat analysts’ estimates](fd4e438f-b0c1-4d92-be9f-3f8a70b4c148.md) · *markets* (equities)
 - [Biden avoids radical shift in new nuclear weapons policy](05b71f9a-0fbb-4be5-821a-d2d50b611005.md) · *ft*
 - [Cases of drug-resistant tuberculosis rise for first time in almost 20 years](ddde76cf-6b83-4f79-be3e-247d5a987d95.md) · *ft*
+- [Egypt reaches $3bn IMF loan deal after agreeing to float currency](d9e1d1be-4147-4c6c-998c-f37a73476b1a.md) · *markets*
 - [Steeping beauty: my love affair with Chinese tea](4a6bc3bc-dfb9-4a56-8489-ede6234d5a79.md) · *ft*
 - [The price of victory](72a9f2f9-1f69-4c8f-9a94-866d9bf100c1.md) · *ft*
 - [Musk promises Twitter won’t ‘become’ free-for-all hellscape](5bef730b-4897-4fba-a104-4762dde685fd.md) · *alphaville* (technology)
@@ -120,12 +125,14 @@
 - [Letter: I am still in Hong Kong, your letter writer is not](e348bb7a-13df-4c59-9cf8-af82a63a159d.md) · *ft*
 - [Letter: Insurer-managed pension funds come with a caveat](7e96d08d-d7e9-444d-8c41-6428a98b4ba0.md) · *ft*
 - [FT Crossword: Number 17,237](154a4b35-3475-4283-8c28-efb665a95365.md) · *ft*
+- [Letter: Two data points show just how unequal US is](d68570c3-41d2-4351-99b4-3f98400c49b4.md) · *ft*
 - [British business and universities demand R&D be spared cuts](8038eac5-69a5-474f-a972-a23da089d1c3.md) · *ft*
 - [Gojek superapp founder uses tech-style reforms to ‘disrupt’ Indonesia’s schools](d3e5b05a-f714-4465-821d-2970a0aea3e1.md) · *ft*
 - [The great decoupling with China will reshape markets](766e5c91-be46-4ac3-8089-96d5b760bd4d.md) · *markets*
 - [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](015409fa-f52c-484f-80bd-846800c7f061.md) · *ft*
 - [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](248f37d7-31d0-499a-92d1-269fb134aa56.md) · *ft*
 - [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](2594eace-7320-4629-b7b0-4ac5c42162ed.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](278f0bb1-a7ab-4ef4-b4c8-1b38db1e03ca.md) · *ft*
 - [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](31334343-a029-467d-b1ce-c98203200e41.md) · *ft*
 - [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](33d405c2-b602-4118-a0ac-79d03ebe7e8a.md) · *ft*
 - [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](34ded15c-7b7f-4185-a4ef-17fdbb299f42.md) · *ft*
@@ -140,15 +147,18 @@
 - [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](613b747f-3589-4d75-8953-95b964258d34.md) · *ft*
 - [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](6ed25807-34d5-4dd1-b423-b8447a3582c0.md) · *ft*
 - [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](715b2271-2ca1-4b40-a361-835e2504f1f4.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](7f2becb3-d170-4bef-89f3-a1bf26447b01.md) · *ft*
 - [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](87558429-32de-4a36-8276-0a27c208ed45.md) · *ft*
 - [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](9f99355d-762a-4ed7-a1b9-061e4be7524f.md) · *ft*
 - [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](a0b3d859-969b-4f54-9a09-e6dbb15e3321.md) · *ft*
 - [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](a4ab1321-9774-4c58-9a7d-286ded6cc408.md) · *ft*
 - [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](a649e1db-bef5-4144-8a93-d55508fc036a.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](ae8641e3-d458-438c-9804-c5d488bece2d.md) · *ft*
 - [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](afe868ec-5d30-4067-a28a-7fa4a990c108.md) · *ft*
 - [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](b213711a-af57-4c36-9cca-77992a2e2955.md) · *ft*
 - [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](b4120822-d0c8-497f-a1d6-ed3bbae63552.md) · *ft*
 - [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](bb8b4d60-6a71-4c0f-a9f4-4ee312c39166.md) · *ft*
+- [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](c1dca686-a4a7-464a-9460-e3315990181e.md) · *ft*
 - [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](de3d3df0-1931-4bad-9beb-340a028f0b53.md) · *ft*
 - [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](de57e5ca-3f50-421c-abd6-c843c7de1f88.md) · *ft*
 - [Live news updates from October 28: Musk to create Twitter moderation council, Exxon profits triple](ea963a08-bfba-4488-b9a1-d92ee3ec5a31.md) · *ft*

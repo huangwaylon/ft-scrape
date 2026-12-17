@@ -1,16 +1,28 @@
 # December 2022
 
-105 articles · [2022](../README.md) · [manifest.jsonl](manifest.jsonl)
+473 articles · [2022](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
-| [2022-12-06](06/) | 18 |
-| [2022-12-05](05/) | 24 |
-| [2022-12-04](04/) | 17 |
-| [2022-12-03](03/) | 9 |
-| [2022-12-02](02/) | 16 |
-| [2022-12-01](01/) | 21 |
+| [2022-12-18](18/) | 5 |
+| [2022-12-17](17/) | 7 |
+| [2022-12-16](16/) | 24 |
+| [2022-12-15](15/) | 22 |
+| [2022-12-14](14/) | 26 |
+| [2022-12-13](13/) | 23 |
+| [2022-12-12](12/) | 17 |
+| [2022-12-11](11/) | 25 |
+| [2022-12-10](10/) | 10 |
+| [2022-12-09](09/) | 34 |
+| [2022-12-08](08/) | 31 |
+| [2022-12-07](07/) | 20 |
+| [2022-12-06](06/) | 33 |
+| [2022-12-05](05/) | 29 |
+| [2022-12-04](04/) | 25 |
+| [2022-12-03](03/) | 14 |
+| [2022-12-02](02/) | 67 |
+| [2022-12-01](01/) | 61 |
 
-**By section** (an article can be in several): (none) 76 · markets 15 · technology 10 · lex 3 · alphaville 3 · unhedged 2 · martin-wolf 1
+**By section** (an article can be in several): (none) 361 · markets 65 · technology 26 · equities 12 · lex 12 · alphaville 9 · ft-view 4 · unhedged 4 · martin-wolf 3 · gillian-tett 3
 
-**By source**: sweep 105
+**By source**: sweep 473

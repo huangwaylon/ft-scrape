@@ -1,6 +1,6 @@
 # 2022-10-26
 
-166 articles · [October 2022](../README.md)
+168 articles · [October 2022](../README.md)
 
 - [Chip start-up pushes into Taiwan in quest for ever-smaller chips](ec4f10c3-3c3d-472d-b881-ed492080417f.md) · *technology*
 - [Wall Street banks split over EM equities outlook after $2tn rout](9558c605-6e46-45fa-8a90-32346b06ef40.md) · *markets* (equities)
@@ -79,6 +79,7 @@
 - [Thousands of children aren’t turning up to school post-lockdown. Why?](e9c632bf-5f42-4e83-a0b8-ea14b8bb8aa5.md) · *ft*
 - [Barclays: bank sees no problems but prepares for them anyway](20eb00d9-f113-4d9b-a471-5f077bf639bf.md) · *lex*
 - [Germany unveils plans to legalise cannabis](ac495141-4270-454f-a5aa-53a9f2152baf.md) · *ft*
+- [Saudi wealth fund targets $24bn investment in Arab states](fefe4857-10b8-497b-9904-da86daf5c7bb.md) · *ft*
 - [Why billionaires are obsessed with bunkers](c0ee992f-2fb8-4ae0-816f-bc849bf1b60b.md) · *gillian-tett* (technology)
 - [Stand-off in Chiswick as homebuyers and sellers hold back](95f9d422-b4c6-4499-b7d0-240b53377baa.md) · *ft*
 - [Sweden’s private schools set for boost from new government](7bf1fe8d-c440-4cf2-8615-ac06c40031b8.md) · *ft*
@@ -156,6 +157,7 @@
 - [Live news updates from October 27: Musk vows not to turn Twitter into a ‘hellscape’, Putin denies plans to use nuclear weapons](e14c5155-e429-49af-8ec3-03daf1e9c808.md) · *ft*
 - [Live news updates from October 27: Musk vows not to turn Twitter into a ‘hellscape’, Putin denies plans to use nuclear weapons](e60ad05d-5759-43df-af55-f761fe06ab8d.md) · *ft*
 - [Live news updates from October 27: Musk vows not to turn Twitter into a ‘hellscape’, Putin denies plans to use nuclear weapons](e795b917-1ddd-4000-b50f-87d82ddb4107.md) · *ft*
+- [Live news updates from October 27: Musk vows not to turn Twitter into a ‘hellscape’, Putin denies plans to use nuclear weapons](ec4aa096-676a-4e87-a77c-de747b1296f8.md) · *ft*
 - [Live news updates from October 27: Musk vows not to turn Twitter into a ‘hellscape’, Putin denies plans to use nuclear weapons](efa7ec58-17c9-4f5d-8c3c-acc8b32ca3d4.md) · *ft*
 - [Live news updates from October 27: Musk vows not to turn Twitter into a ‘hellscape’, Putin denies plans to use nuclear weapons](f51a38f4-be94-4505-89c6-7e01b25004bc.md) · *ft*
 - [Live news updates from October 27: Musk vows not to turn Twitter into a ‘hellscape’, Putin denies plans to use nuclear weapons](f9bb3c9f-4284-4f25-9f80-e417ef93cc11.md) · *ft*

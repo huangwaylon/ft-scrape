@@ -1,9 +1,11 @@
 # 2022-10-24
 
-165 articles · [October 2022](../README.md)
+176 articles · [October 2022](../README.md)
 
 - [European offshore wind companies push into Asia to beat Chinese rivals](78939100-8c47-45f7-b9c6-e65c593c733d.md) · *ft*
+- [China’s YMTC asks core US staff to leave due to chip export controls](97147102-a02c-48df-b3a0-28c77c4c298f.md) · *technology*
 - [China’s GDP growth below target as property and zero-Covid woes mount](2c14d583-d86b-4a08-b03a-f329c057c678.md) · *ft*
+- [Letter: Finding a rhyme for Boris might be the challenge](32ff8e9c-f43f-4e8c-981a-7f80e38f54cf.md) · *ft*
 - [Letter: UK Tel Aviv embassy plan fits a Trumpian world view](8098d6a3-333a-4233-a914-301c8a68a233.md) · *ft*
 - [Politics class: The US midterm elections](8d8ad9eb-f096-46d2-aab3-890ab7d369a9.md) · *ft*
 - [Letter: NHS spends a pittance on prevention and that must change](30f88695-4b1f-436e-a9ce-bb796cba249c.md) · *ft*
@@ -34,9 +36,11 @@
 - [Monkeypox recedes as doctors draw lessons for future outbreaks](804104fc-14d4-40c8-9007-bb84c4b0e44d.md) · *ft*
 - [Romania offers cautionary tale on pitfalls of energy subsidies](af21a9ee-6794-4381-9561-2efb7f096e66.md) · *ft*
 - [Riding with the wildebeest: a horseback safari across the Maasai Mara](0fd4a5b2-dee7-430d-882c-319c6b486787.md) · *ft*
+- [Dangers of invading nature become ever starker](1b570876-1361-494f-b525-51cbea4feaa1.md) · *ft*
 - [Discover Manet & Eva Gonzalès at the National Gallery — a tense and tender teacher-pupil relationship](2e394586-a584-4f89-9510-fe563462ae3f.md) · *ft*
 - [Ecommerce will boost demand for air cargo, says chief of handler WFS](eb1d56f4-144e-41bc-a61c-a2e3a0861724.md) · *ft*
 - [TSMC: the Taiwanese chipmaker caught up in the tech cold war](bae9756a-3bce-4595-b6c9-8082fd735aa0.md) · *technology*
+- [Glitz and Gladwell: the infighting over prized JPMorgan wealth clients](3a4f3808-19fc-4a6e-85b7-ea0df18f079b.md) · *ft*
 - [Saudi Aramco exec spent week in Indian jail for having satellite phone](48624e9f-1ba0-4b31-aa9e-7e116552bf56.md) · *ft*
 - [Somewhere Boy review — Channel 4’s quietly moving series delivers eloquent performances](80ca248a-26bf-48d5-87e4-e297b0bfb584.md) · *ft*
 - [The LDI crisis is spurring a seismic shift in the gilt market](8d05c9d9-53d5-46e5-80c1-cbd83c549586.md) · *markets*
@@ -55,6 +59,7 @@
 - [Gilts rally as Rishi Sunak poised to become prime minister](b4efc70a-c5b7-48f4-86a2-188f8f380ea7.md) · *markets* (equities)
 - [Rishi Sunak’s ‘unity’ bid is stronger this time around](9fa602b7-8ffc-4d04-aae1-9b35baa1e56e.md) · *ft*
 - [How the stopwatch had begun on Truss’ time in Downing Street](3f74582c-8c89-47c4-a71c-2fc2c431fed4.md) · *ft*
+- [Eurozone business activity slides faster than feared](976647ae-c8f9-4b41-bc1b-17ffa5931ee4.md) · *ft*
 - [UK economy has fallen into recession, survey suggests](77a03e89-13c5-4d05-ad71-72a18bd05d7c.md) · *ft*
 - [Philips to cut 4,000 jobs worldwide after hit from legal action](807d7fc1-81ba-42c6-b87a-5ba6c46a72a5.md) · *technology*
 - [Have you clicked with a 35mm camera?](25cf33ed-9de9-4df3-a29f-f3348e396a8e.md) · *ft*
@@ -88,6 +93,7 @@
 - [Sunak and the City: business hopes for a twist-free sequel](f5696211-f9e1-46bc-9c45-95732bd40a40.md) · *ft*
 - [Pavement at the Roundhouse show they’re an act for the ages — review](f49fa063-a4ee-4083-a0af-9cc3b0d1d453.md) · *ft*
 - [UK universities face national strike as pay and pensions dispute escalates](a8122425-26b8-4e7c-9240-51333fc64ffc.md) · *ft*
+- [What’s driving the rich world’s falling fertility?](2f90b924-3122-4548-85fa-4c5a775c2cae.md) · *ft*
 - [Rishi Sunak’s uphill struggle to restore British stability](2aa1abda-94c3-4e9f-9dda-b4dfbf9ad770.md) · *ft-view*
 - [Xi Jinping strengthens grip on China as growth falters](518d469a-6074-4c56-ab82-a8d164ad1b1a.md) · *ft*
 - [US regional banks: heavier regulation would impede competition](ebed4935-4a9d-4d60-8b5a-c9f93e487008.md) · *markets* (lex)
@@ -145,18 +151,23 @@
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](bf8b3c0c-598e-4bc7-ab2c-cc6aaa2ee8a3.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](c0be1a53-dad3-4cb3-9877-3d2559c7c26e.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](c8801013-d9c7-4b85-8eff-3f4b2bbaaea8.md) · *ft*
+- [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](c9550ccb-f174-4092-96be-4e801c5fe137.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](ce8867a9-5a98-4e77-8774-dcb9789b7bc9.md) · *ft*
+- [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](d86ca2e1-1e31-4e60-895b-77c6044d3c7b.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](d91e9c42-3382-4c9e-8a1a-24f0dc626538.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](d94b638b-5269-47fa-9c2e-2be8873d96b3.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](de5a43ec-3b05-429e-8a9c-dde6703b4f38.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](e4f52475-d4c2-452f-9f9a-f97c4c74cbfe.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](ebe60f35-bdba-4f65-b95e-ba3212cf0d03.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](ecc15310-1c24-4faa-8b35-fec3e495d5a3.md) · *ft*
+- [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](edb0d906-a97d-4768-91a9-1e8d2b2d038b.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](eeccb20c-e149-460e-9ead-4b858086b2c4.md) · *ft*
+- [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](effb10c5-d336-451a-9d0b-1951b5e56378.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](f301debb-96ce-41bf-8f70-57843fdc6e75.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](f545195d-1924-4e77-83cf-c365b7dc103f.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](f9d48961-efe9-4940-ab6a-c837c097cf3e.md) · *ft*
 - [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](fb02f937-8f0f-4753-b1af-ec91a880343c.md) · *ft*
+- [Live news updates from October 25: Sunak fills cabinet roles, Alphabet reports growth slowdown](fb8f4cc5-5f8a-4ac6-be52-e8e42265feee.md) · *ft*
 - [Letter: Truss at least outlasted the 1746 ‘shortlived ministry’](3d61dc38-dadd-4f85-9b3d-64b867f8990b.md) · *ft*
 - [FT Crossword: Number 17,234](4baf2370-0497-4130-a315-096ab80ae567.md) · *ft*
 - [Letter: Power chief sets example with blackouts warning](1060e517-2858-44d8-985e-b5a512fd51b8.md) · *ft*

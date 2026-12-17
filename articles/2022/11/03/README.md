@@ -1,6 +1,6 @@
 # 2022-11-03
 
-133 articles · [November 2022](../README.md)
+151 articles · [November 2022](../README.md)
 
 - [Letter: How this name has been the butt of many jokes](ed1bc299-903c-4a12-ba79-5dbec3c582ca.md) · *ft*
 - [Letter: ‘Desk-bombing’ can help let off steam in the office](bade73bc-5dd1-4a82-9906-ce35f978f47e.md) · *ft*
@@ -11,6 +11,7 @@
 - [Letter: Ukraine needs Nato heavy weapons now](dc055c3e-5fe0-4b10-ac13-db45494715ac.md) · *ft*
 - [Complaints as Elon Musk plans $8 charge for blue tick](581faf90-b4f7-4c59-894f-08b05326291b.md) · *ft*
 - [CBS and former chief executive Les Moonves to pay $30.5mn over sexual misconduct claims](db678594-ff29-437d-b665-4cb804138d55.md) · *ft*
+- [Jair Bolsonaro urges supporters to end roadblock protests](67f523df-31ea-4a49-8893-297bf7094bfd.md) · *ft*
 - [China’s closed-loop crisis: ‘I’m human, not a machine’](cc3b4a5a-af35-41d5-beec-d2e1869ec38f.md) · *technology*
 - [BlackRock opens door for retail investors to vote in proxy battles](6446b81f-a1b4-492f-b335-62f0efe11e7c.md) · *markets*
 - [US midterms: Republicans on the rise](d072955e-2c92-431b-aa84-91f33a4ae19f.md) · *ft*
@@ -20,18 +21,22 @@
 - [The reimagining of Canary Wharf](54faa76a-a61d-4d3c-b9a9-76eb6f92a79a.md) · *ft*
 - [Crypto miners hit hard in digital asset industry’s downturn](9d899118-eede-4c74-b81d-bf4bf945fa1a.md) · *markets*
 - [China-bashing will get Europe nowhere](097b24ba-a967-45d9-a476-6aff268bc7b5.md) · *ft*
+- [US oil majors hold down spending despite White House threats](4192caf1-8626-4131-9777-ceb82860fdb3.md) · *markets*
 - [Asian ETF cross-listings ‘remove frictions’](f064e59e-3173-42b8-b34f-e87fb76a9e7a.md) · *markets*
 - [A Dead Body in Taos — a fascinating new play about technology and identity](85f05dbb-747c-40a0-976f-996bfe8df938.md) · *ft*
 - [How long can Japan’s central bank defy global market forces?](f9aca1c2-50c6-4040-8322-6ddfacda6cd6.md) · *markets*
 - [Azerbaijan warns investment needed to ensure jump in EU gas flows](bdde9836-6d31-470c-90bf-bdf0ff68f994.md) · *ft*
 - [Peel Hunt in talks with rivals to offer retail investors access to IPOs](d85ca9d4-d2ec-45b0-b8e1-bcb9afdf675b.md) · *markets*
+- [Life after 75: Fed’s inflation fight enters new phase](6678bc27-160d-44cc-878a-769e1d972500.md) · *ft*
 - [The good luck that’s still needed to avoid a world food crisis](59b44f65-746d-4631-831d-f3ddffb508aa.md) · *ft*
 - [Profiles in Ignorance — are America’s politicians getting dumber?](d23dfc2f-b70e-43b9-a482-35ca4437c7f4.md) · *ft*
 - [Lula faces struggle to reverse Brazil’s environmental destruction](8ce01a8c-6deb-45c6-95cb-99a66d4a84a3.md) · *ft*
 - [The rise and rise of currency hedging raises a financial system risk](0387c6fd-1c18-4ea8-bb70-bfa6b4537347.md) · *markets*
+- [‘The wolf is coming’: rising rates push Spain’s homeowners to the brink](0fb17e89-6d64-49ff-8f76-8c6e0132a528.md) · *ft*
 - [The case for creative destruction](44363a68-2636-4fe1-aa01-22c70e2a0630.md) · *ft*
 - [Hong Kong struggles to convince financiers it’s back open](79f6bd90-6652-4ae6-9711-2781bb43b425.md) · *ft*
 - [Vanguard’s low-risk UK strategies upended in 2022 market storm](ea139ae3-eead-4bcb-9183-007e57982b6b.md) · *markets*
+- [US midterms countdown: election deniers want your vote](141105e3-ceab-4d63-8f77-2869bde549c3.md) · *ft*
 - [Elon Musk plans to cut up to half of Twitter workforce](9164ab3f-39b7-45a4-ac25-8bf5a1c7f7df.md) · *technology*
 - [US midterms countdown: election deniers want your vote](947bd0ec-63ff-4748-8af0-84567ae704b9.md) · *ft*
 - [US midterms: Republicans on the rise](20aedbc8-aabe-4669-91a7-253c81e990e2.md) · *ft*
@@ -60,12 +65,14 @@
 - [Meet the granddaddy of robovacs](98b41999-71e8-445b-a33c-fbdd9602230f.md) · *ft*
 - [UK lenders to pay £12mn in customer compensation over pandemic flaws](8a8bbfbc-fdff-4f50-8e0e-1848d085f062.md) · *markets*
 - [Seven Empty Houses — tales of terror by Samanta Schweblin](3180569b-75ad-418c-82df-c500cb3ad6e0.md) · *ft*
+- [China and the US remain locked in mutually assured co-operation](717fcaf1-75ab-497e-81b1-a8e028582a23.md) · *technology*
 - [Turner on Tour at the National Gallery — how paintings of ports became points of departure](1052c9ff-c4e7-419f-a20a-33ba6397b40d.md) · *ft*
 - [Bank of England raises interest rates by 0.75 percentage points](7ee4ebdf-ac70-4c9f-84e7-1341ade60bc0.md) · *ft*
 - [IEA sounds ‘alarm bell’ on Europe’s 2023 gas supplies](90807412-dc98-4e04-b16d-f57f73bbed1b.md) · *markets*
 - [Sainsbury’s offered to lend £500mn to pension scheme after mini-Budget](e191befa-7290-4ec2-8df2-b28d23263e9c.md) · *ft*
 - [Pakistan’s former PM Imran Khan injured in apparent assassination attempt](8d9f1df8-84e6-4828-96f3-14237d4cd8c3.md) · *ft*
 - [Bank of England: The dovest hawk you ever did see](a4a14600-c774-4448-81cc-6c3ed93d9ed0.md) · *alphaville*
+- [Interest rates are returning to the old normal](5cef2ed9-07ae-45d2-8a3f-0efd61e67e83.md) · *ft*
 - [Lenovo revenues shrink as PC market suffers global downturn](89db1cee-18ed-4ad2-a02f-3d578e02963e.md) · *technology*
 - [Moderna cuts Covid vaccine sales forecast on supply chain ‘pain points’](96552545-af37-490b-826a-a1f1a20172ee.md) · *ft*
 - [Glencore ordered to pay £276mn for Africa oil bribery](8da90aca-ca1e-441a-8926-b252c5e93a15.md) · *markets*
@@ -77,6 +84,7 @@
 - [Britain must learn to love boring politics again](aeff8078-8ea3-44cc-a825-fabd4e815813.md) · *ft*
 - [Polish bonds: surge in 10-year yields shows high anxiety](30777131-44cf-4bbe-bdb2-2df2dca52bd7.md) · *markets* (lex)
 - [Britishvolt renews plea for £30mn state cash to secure survival](73a6e051-3f39-47a6-af60-2533f4a8a690.md) · *technology*
+- [Writing the Revolution — Wikipedia and the online battle over facts](872b64f5-e735-4feb-9580-1e362ba85b7b.md) · *technology*
 - [Northern Ballet’s Made in Leeds showcases a talented company](77624fb7-8598-4fd0-b8bc-d51854ceb601.md) · *ft*
 - [Russian proxies seize the advantage in Africa’s Islamist insurgencies](c9c61b6a-9cc0-4278-8e7c-76bd639ee881.md) · *ft*
 - [UK chancellor Hunt considers tax hit on dividends](13fee759-9332-480e-92d6-2550c4936f2d.md) · *ft*
@@ -88,20 +96,26 @@
 - [Big Tech’s capex arms race](9782f841-ccc0-4b16-8127-b52fabf07e51.md) · *technology*
 - [The Wonder — Florence Pugh turns spiritual sleuth in 1860s Ireland](c4366452-41c0-4e84-b1a2-feecaeff0dca.md) · *ft*
 - [16 mosaic-inspired buys](dba3cf56-4d6b-4e4e-b12b-5432296e1a66.md) · *ft*
+- [Art books that will take you to the ends of the earth](2b972e7f-841e-4485-9928-df403275fa67.md) · *ft*
 - [Return to Dust — rural Chinese love story hums with emotional truth](94b1689c-f42d-4e22-9252-7a448212e703.md) · *ft*
 - [One area where Brexit should deliver benefits](4823ea05-9dee-472b-ae1f-bc295a783378.md) · *ft*
 - [Call Jane — Elizabeth Banks stars in 1960s abortion activism drama](9db05b25-02b2-402c-82ea-161ed62f0f48.md) · *ft*
 - [Living film review — Bill Nighy seizes the day in Kazuo Ishiguro’s rewrite of Kurosawa](94303dbe-165c-4983-81d8-3ff5e1462b46.md) · *ft*
 - [Tech groups cut jobs and pause hiring amid ‘leaner times’](cb8b1a38-f6b8-4f26-bc8b-62e330bf3871.md) · *technology*
 - [Deal to end Ethiopian civil war welcomed by US and EU](88f606c3-03af-4de3-a91d-67af6ebf7f47.md) · *ft*
+- [Austrian political crisis grows as drama unfolds at corruption hearing](2061b421-d0d5-4fe0-8a4d-0e67a7f9484b.md) · *ft*
 - [Victim of Manchester Arena bombing could have survived, inquiry finds](d997d6f8-e9f0-4428-accc-7714b3657bf3.md) · *ft*
 - [David Montgomery considers potential Reach purchase](03b91853-2af5-45fb-b9ef-a363f0b5cec7.md) · *ft*
 - [Falls in UK mortgage rates predicted as BoE signals dovish outlook](ce61d3e9-2a32-4cca-b97b-92c563f7dbef.md) · *ft*
 - [Twitter: the bird is free but can’t fly financially](8e2d0070-051f-45ba-a676-994b76644220.md) · *lex* (technology)
+- [Netanyahu’s alliance with the far right bodes ill for Israel](0f9a10ca-de0f-428f-9a89-de5ee2dd836d.md) · *ft-view*
 - [ECB raises concerns over Spain’s proposed windfall bank tax](a04dae74-18c6-49d6-967f-7e9d3c5e2720.md) · *ft*
+- [UK doubles down on plans to deport asylum seekers](5907736b-377b-40ae-ae21-992756bcf2c4.md) · *ft*
 - [UK to ban ship insurance cover for Russian oil ahead of G7 price cap](0c62b2d6-315f-43bf-abd2-674753b27cbe.md) · *markets*
+- [US to deploy more nuclear-capable warplanes around Korean peninsula](6cb994bc-e75d-43d7-91d8-e4ba7ae0b52f.md) · *ft*
 - [BoE outlines two bleak scenarios for taming inflation](457f5404-54c7-456e-b388-88e170d14b07.md) · *ft*
 - [Iranian protests continue in mourning for those killed](d0f6df50-c52e-4e72-847e-3514b230728f.md) · *ft*
+- [Netanyahu bloc wins majority in Knesset, final poll results show](539db912-d743-4cfe-a721-236c251e81ba.md) · *ft*
 - [Judge authorises monitor to oversee Donald Trump’s businesses](82847425-33a1-4802-ae73-b2a3251ec7c5.md) · *ft*
 - [Jeff Bezos and Jay-Z prepare bid for Washington Commanders NFL team](212c4a9e-0ab0-4875-a65e-cf027b912f98.md) · *ft*
 - [Warner Bros Discovery warns of more cost-cutting as revenues slide](8402e874-05bd-4ff5-baa5-47c85c2e250e.md) · *ft*
@@ -115,11 +129,15 @@
 - [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](20285eaf-92d1-4576-9061-3800ca47448f.md) · *ft*
 - [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](2286df00-112d-4d7e-b244-7d59e891c455.md) · *ft*
 - [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](3b4af01f-2b38-4424-991f-055e6705c0e7.md) · *ft*
+- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](4270a253-0778-4823-ad7b-36990215de96.md) · *ft*
 - [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](44c8070f-b3b4-435e-8471-6f92bce07d22.md) · *ft*
+- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](4e6325ec-99b6-4da9-a8e0-a0d81da8160a.md) · *ft*
+- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](4f474adb-b9ba-427c-90ce-7715950fff7b.md) · *ft*
 - [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](53a30092-16e5-40be-b28c-94a6843e7857.md) · *ft*
 - [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](53e60cf9-d306-4e29-a18f-7d1853bc981e.md) · *ft*
 - [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](64ad9bbb-59c4-4cd3-aae6-da29e3c53511.md) · *ft*
 - [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](666fc67d-8502-4d1e-9eee-64d7b194dd42.md) · *ft*
+- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](7048d868-ccab-481b-adb6-08dc6e20b914.md) · *ft*
 - [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](88eb5d2e-b942-4442-8ec1-eff3caac8f71.md) · *ft*
 - [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](8e7aedff-109e-47da-9a33-5d0bc9462789.md) · *ft*
 - [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](9a5db479-cfb9-4c2f-963b-806d9264680e.md) · *ft*

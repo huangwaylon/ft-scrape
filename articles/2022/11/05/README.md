@@ -1,6 +1,6 @@
 # 2022-11-05
 
-32 articles · [November 2022](../README.md)
+35 articles · [November 2022](../README.md)
 
 - [FT Crossword: Number 17,244](c0a3519d-e7e6-4a4c-9179-ed5a2baab91c.md) · *ft*
 - [FT Crossword: Polymath number 1203](792b0bd0-ae40-4761-8ae2-d17f4fa7f64c.md) · *ft*
@@ -17,6 +17,7 @@
 - [How the Cubists used illusions to break and remake painting](776ec33d-692a-48e5-b090-26b508b5eeea.md) · *ft*
 - [Avian flu: wild birds need support too](5741c385-6cb8-431b-84a2-3502ae27b110.md) · *lex*
 - [Architect Indy Johar: ‘The scale of what we’re about to face is completely underestimated’](b1604232-bfcd-49a5-99eb-9ac540d22748.md) · *ft*
+- [Can a really, really big flagpole unite America? That’s the plan](bef183af-1eb1-4c63-9702-e09f6bf20f99.md) · *ft*
 - [Across Scotland in the footsteps of Bonnie Prince Charlie](1a497a50-1f64-486b-b770-fcc0bae2f045.md) · *ft*
 - [FTNB Special: your crash course to the US midterm elections](474f95fc-6325-4224-ad67-e90719d82c39.md) · *ft*
 - [Absolute crackers: stylish accessories for bonfire night](21de2486-513f-4ab3-9706-86bd1f9dee51.md) · *ft*
@@ -29,6 +30,8 @@
 - [Heat will almost double death rates in poorer Pakistan than richer Riyadh, scientists report](06b52342-c855-49b7-af86-a234f6283612.md) · *ft*
 - [New York legal ruling ends Fox’s battle with Flutter over FanDuel price](9c1d57fd-b1b6-4fba-9486-20e58359ffb5.md) · *ft*
 - [Electric vehicle start-up Arrival faces delay to first working van](2b02c573-9342-44df-bb4b-9223a78e2a09.md) · *ft*
+- [US companies endure record knock for missing earnings forecasts](53729cde-26dd-4d43-8c14-784a46350170.md) · *markets* (equities)
+- [FT News Briefing special: Listen to our crash course on the US midterm elections](33ef57b7-e879-4b1d-b1ab-8eb59c2569b0.md) · *ft*
 - [Interest rate rises boost Warren Buffett’s Berkshire Hathaway results](727e05f1-0eec-4c5c-8331-07dfadb5da23.md) · *ft*
 - [Three growth-friendly reforms for the UK’s broken planning system](e0ddf60d-4125-4f06-a637-66a51e188dba.md) · *ft*
 - [Italians demand end to Ukraine arms shipments in Rome peace march](fd828050-9d9d-4aa2-ad59-01cac0047fee.md) · *ft*

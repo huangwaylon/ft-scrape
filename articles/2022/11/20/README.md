@@ -1,34 +1,73 @@
 # 2022-11-20
 
-30 articles · [November 2022](../README.md)
+69 articles · [November 2022](../README.md)
 
+- [Tech start-ups tap into Australian minerals sector’s need to decarbonise](73fa3e29-4574-4346-a98e-59782ba9fff9.md) · *technology*
 - [Sony-Honda venture plans to tap entertainment prowess for its electric cars](ab89a541-4e92-4a0b-937a-4230947eabdd.md) · *ft*
+- [Elon Musk reinstates Donald Trump’s Twitter account](69274426-7fc2-451e-80f0-80a9f66ae56e.md) · *technology*
 - [Politics class — By the numbers: what we have learnt from the 2022 US midterm elections](da6bbc55-8cfe-48d6-a05d-faaf7677409f.md) · *ft*
 - [Cracks in the US Treasury bond market](3dfa5ac9-bed0-4803-99b7-155cc753e473.md) · *markets*
+- [Xiaohongshu sheds up to half its implied value in private markets](d521c22a-22bf-4d44-a478-7ac3bf4a4538.md) · *markets* (technology)
 - [Revived Bill of Rights faces opposition in both houses of parliament](e552daa6-d352-4dff-96ad-02a3a37c1ae7.md) · *ft*
 - [European industry pivots to US as Biden subsidy sends ‘dangerous signal’](59a8d135-3477-4d0a-8d12-20c7ef94be07.md) · *ft*
+- [Russians struggle to make sense of Ukraine war after Kherson retreat](2aa769e3-c0f1-430b-bb26-c6cf10e4b529.md) · *ft*
+- [Bristol Myers Squibb warns US price reforms will dent drug development](a763ba0d-e48e-47e4-aba0-a71ee7e18d1f.md) · *ft*
 - [UK energy regulator accused of shifting costs to consumers](93b25ac5-59a5-4f74-96ef-00cb94dcef20.md) · *ft*
+- [Santander boss hits out at bank windfall taxes](0431e151-bde5-456b-a9e4-ac311ee80bab.md) · *ft*
+- [Five Irish retreats for body and soul](86798353-35f3-49f8-a1a3-96e56288c126.md) · *ft*
 - [Cellnex says European towers M&A is ‘over’ as it seeks to rein in debt](dde5b79f-6818-4f60-b466-6791d21e67cb.md) · *ft*
+- [The challengers: women break through in the boxing industry](49c77174-75f5-442e-be37-a5207d6183da.md) · *ft*
 - [Eurozone edges away from risk of deep winter recession](0717e4b8-3b69-4b3c-9ba8-bd9d62707f2d.md) · *ft*
+- [When your boss becomes your banker](37e506f6-d10a-45f9-a40f-9af7e95c2f99.md) · *ft*
+- [New job, new you? Well, maybe . . .](afc7d944-4002-469b-958d-2b0d2ad6e61f.md) · *ft*
+- [Malaysian elections produce country’s first hung parliament](47c9cc10-451e-4fe3-ae22-0cdbf0812f56.md) · *ft*
+- [Spreadsheets: error-ridden models take a toll](8ba3ac06-8554-49dd-be72-dd603dc76612.md) · *lex*
+- [COP27: UN climate summit ends in discord after agreeing help for poor nations](b3a6ea05-1357-4564-a448-27b16a376a4a.md) · *ft*
+- [Turkish jets strike Kurdish militants after Istanbul bombing](b5c0de74-cc60-4465-a1ff-352af3164c7e.md) · *ft*
+- [Dollar tumbles from 20-year high as US inflation eases](2c5c83e4-adb4-4055-b8df-7d886c542ace.md) · *markets*
+- [Colombia signals rethink on pledge to curb oil and gas exploration](80119e85-8e80-48cd-9740-1594d0bd8d87.md) · *markets*
+- [Growing list of books targeted in America’s school culture wars](5d9ce954-ed2e-4c15-81d8-91a5b2a88905.md) · *ft*
+- [Climate graphic of the week: Will the world phase down coal within 8 years?](f5ae04d2-8861-4414-adf7-b09e38221df4.md) · *ft*
 - [Jeremy Hunt’s fiscal rules mimic the EU’s — just as it departs from them](02b8996f-8dd2-438f-8ead-ce9321ddfaae.md) · *ft*
 - [Crypto should be regulated with existing law, says former FDIC head](b9f44f89-bc9c-4fc7-affb-f6e9b1f50323.md) · *markets*
 - [UK business leaders urge Sunak to seek better EU relations](ab228177-a564-4623-b907-37f3d60dff24.md) · *ft*
+- [Crypto: new asset, old problem](a9661f21-dbeb-44c2-9796-2b31f5825645.md) · *markets*
 - [Economics class podcast: Jeremy Hunt’s sombre Autumn Statement](f4458fc2-6044-4a04-bd60-ccf8bc022edd.md) · *ft*
+- [Will Turkey cut interest rates again despite roaring inflation?](7ff80aaf-c1a4-4921-b4c8-1a18a49fe41d.md) · *markets*
 - [Labour explores replacing House of Lords with elected chamber](de6de4fc-4129-4aa2-88d4-fc1b5d49bf8c.md) · *ft*
 - [Brazilian economist to lead top Latin America development bank](f7dee9f0-007b-49fb-84f2-76e6e4f371b8.md) · *ft*
 - [COP27 ends in tears and frustration: ‘The world will not thank us’](03d7609b-decc-40fc-8029-a6cdebb11752.md) · *ft*
+- [Louis van Gaal: the Netherlands’ septuagenarian innovator](e4392e26-2361-4a34-8d9c-8924b1770c18.md) · *ft*
 - [FTX businesses owe more than $3bn to largest creditors](5d826ca9-389e-41ec-a38b-da43211da974.md) · *markets*
 - [Northern England hit hardest by decline in UK rail services](98c484fc-92a1-48fe-8f0f-bc14be7d05b4.md) · *ft*
 - [Cost of UK plan to break Big Four stranglehold rises to £1bn](347e5dbb-c8e1-4cd0-8989-93fba1f935d4.md) · *markets*
+- [Week Ahead: Biden talks turkey](b54df7ab-64ff-4e19-9676-533d39dbe480.md) · *ft*
+- [Climate talks fall short on the most crucial test](38368957-19e6-467d-9969-4dbd71f835d1.md) · *ft-view*
+- [World Cup daily: England attack faces early test against Iran](7a3f2f05-5fc5-4edb-b832-f7a5cb924787.md) · *ft*
+- [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](06f75aa7-7b89-4c3f-a1b0-2bc549ed6343.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](107b3d51-0c18-4e1f-89ed-1dacedb1210d.md) · *ft*
+- [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](12a99896-d2b4-4770-b3a8-d4da0e85dd4c.md) · *ft*
+- [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](12b64f53-f199-42d1-8c31-095d20267156.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](1bcbc874-f3e8-4f5b-92ea-3518e575079e.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](23476daa-2ced-4e9e-afc3-fc9f181d0b77.md) · *ft*
+- [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](26f8b126-fb7a-456c-b3a2-9fb85488e4a2.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](29d3ef69-bb30-4187-ab2a-a4babd4c3854.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](2fc4b42f-a541-4eb6-861c-9a38ef087602.md) · *ft*
+- [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](396d547d-3969-4513-aec6-760e4fc1b50c.md) · *ft*
+- [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](4439dd29-562a-4ce1-9062-6f35cf6fbe19.md) · *ft*
+- [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](50372b8f-4995-4458-a0fd-82438eb00058.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](632fc544-313f-44ac-bd9a-cb6aa094f611.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](641f07de-780d-4124-9283-ea8c974a3bbd.md) · *ft*
+- [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](932e059b-74b7-40b4-9b82-2c7fe39315ba.md) · *ft*
+- [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](95bb7122-8144-4763-bfd2-1964efbf7213.md) · *ft*
+- [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](995e2960-5360-4962-ac5e-52e514aac50a.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](9f4f8c2e-1613-4185-b114-c40423918b19.md) · *ft*
+- [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](a5fcb5ea-0b60-474e-9b57-0fc0275b05f3.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](b7e70173-1732-4008-8390-f11b3684faed.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](b981ee11-b686-4742-bc16-a4dc21eb40a5.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](d3259440-b317-476c-acbb-3d761ad28c52.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](d7ce268f-e582-48b9-9bdf-14ebc19aeee8.md) · *ft*
+- [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](da647669-1d63-4a6c-a526-6d2ef9164377.md) · *ft*
+- [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](ea98a3c3-9330-4a68-b98b-926a87c71a74.md) · *ft*
+- [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](ef351aae-9e98-4018-9d3b-eadf9e783a6c.md) · *ft*
+- [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](f21408ee-17da-4e39-a908-f160adbed207.md) · *ft*

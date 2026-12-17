@@ -1,6 +1,6 @@
 # 2022-11-01
 
-131 articles · [November 2022](../README.md)
+132 articles · [November 2022](../README.md)
 
 - [Letter: Toilet humour?](ecbaeac8-d26d-4813-96fe-e689cc9fd41c.md) · *ft*
 - [FT Crossword: Number 17,240](49bbe292-589f-4e1b-a390-5216e60670b0.md) · *ft*
@@ -84,6 +84,7 @@
 - [UK spy chief warns of growing threat from ‘hackers for hire’](f5dd912e-b110-4c64-bebd-ca07185bf72e.md) · *technology*
 - [Rishi Sunak postpones showdown with City regulators over proposed ‘call-in power’](bd99343b-1042-4d2c-bf04-389ea8f451cb.md) · *markets*
 - [Bracken Bower Prize 2022 — the shortlist](659c9e9a-6874-4ead-a2f5-6d5c30593caa.md) · *ft*
+- [A migrant crisis partly of the UK government’s making](cfd33832-4679-4db4-9ad8-62aeb0550dae.md) · *ft*
 - [Musk outlines Twitter premium subscription plan for $8 a month](3c2b147a-864c-475c-8d0f-7f1dcf534e5a.md) · *technology*
 - [Denmark’s centre-left prime minister secures slender majority](0fa89b50-ae93-400f-9d95-ee2cfbfcdfad.md) · *ft*
 - [FirstFT: Netanyahu on cusp of comeback](99f6d50e-1443-48f1-ae1c-baea4618290b.md) · *martin-wolf*

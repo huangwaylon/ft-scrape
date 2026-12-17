@@ -1,8 +1,9 @@
 # 2022-10-03
 
-157 articles · [October 2022](../README.md)
+161 articles · [October 2022](../README.md)
 
 - [Letter: Winners and losers from the BoE intervention](ce496732-ed9f-411a-b6da-057cef8cf093.md) · *ft*
+- [Letter: Kwarteng, as a historian, will surely know this quote](b66f0efa-48ca-4513-ade2-120b4cab6ef1.md) · *ft*
 - [China’s demographic crisis looms over Xi Jinping’s third term](199c92ca-4f1e-4898-9152-d021936f6ab4.md) · *ft*
 - [‘Crypto paradise’ Singapore stung by high-profile collapses](e7b85235-87e8-44c7-a97f-2d2ffa253465.md) · *markets*
 - [Brazil election goes to second round after Bolsonaro closes gap on Lula](cc6ac1a7-5c3b-4e81-97c6-7ce586953d8c.md) · *ft*
@@ -14,6 +15,7 @@
 - [A non-random walk down Lombard Street](713158dc-16c2-472c-b3b9-af6e26d6d3fc.md) · *alphaville* (markets)
 - [Europe’s biggest media group holds its breath for M&A approval](f422551f-774e-48ca-be35-7ed764d2484b.md) · *ft*
 - [What are Liz Truss’s options as revolt builds among Tory MPs over ‘mini’ Budget?](3f23c3f6-7425-452e-a1ad-65b000c995ee.md) · *ft*
+- [Letter: Boards, like football managers, must put out their best team](b2bf3ff2-dbef-42c2-8328-cef6337c955e.md) · *ft*
 - [Lucian Freud’s final etching](eb940ae5-4dea-4502-a4bd-ae35426a8a05.md) · *ft*
 - [The race to reinvent the space station](7b01d52a-3143-4b18-aaad-f392f9f6e8ba.md) · *ft*
 - [Thematic funds pause for breath after market setbacks](87a369e3-86fa-4cf4-be0f-41afd73df9ce.md) · *markets*
@@ -73,8 +75,10 @@
 - [Ofgem admits Britain is at risk of ‘gas supply emergency’](f737a827-a069-41c4-8141-73b8f9f56fae.md) · *ft*
 - [Former Bulgarian premier faces struggle to build coalition](81bf2a8f-4b8c-4014-a9b5-2d5f6af0b539.md) · *ft*
 - [Iran’s Ayatollah Khamenei blames US and Israel for street protests](ba83383a-63ed-4a0d-93a4-2e345911b124.md) · *ft*
+- [Vodafone and Three in talks to create UK’s biggest mobile operator](b17eff4c-f0ca-4b36-8f1d-c69baf0e1aac.md) · *ft*
 - [Legal setbacks hit Macron’s top adviser and justice minister](37b153d5-7aa9-49c2-b331-e22976e6cf38.md) · *ft*
 - [Industry is now looking to US on green issues — everyone else must catch up](db7b1dc9-942d-4ec1-96ed-dc46cec74df0.md) · *ft*
+- [Opec+: Saudi Arabian willingness to help Russia may run out next year](e0d1fcb6-94f9-46c7-b237-b851f1ca7542.md) · *markets* (lex)
 - [Kwarteng U-turn: volatile markets are hungry for bad news](40c4f738-c450-4791-bae4-04d6c07e0501.md) · *markets* (lex)
 - [Swedish geneticist wins Nobel prize for decoding DNA of human ancestors](285ac49d-4643-4aff-8a6c-e5c1460f3631.md) · *ft*
 - [The American way of death goes green](f315da3a-c877-4f7f-b369-2f967c43b21c.md) · *ft*

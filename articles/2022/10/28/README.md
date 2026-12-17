@@ -1,12 +1,14 @@
 # 2022-10-28
 
-118 articles · [October 2022](../README.md)
+138 articles · [October 2022](../README.md)
 
+- [Shanghai business optimism hits record low as Covid controls linger](9e90d94a-030e-4e2b-92c7-9f4ef90b0986.md) · *ft*
 - [Elon Musk closes $44bn deal to buy Twitter](b429b624-bf82-4ccd-bf69-b75055403952.md) · *technology*
 - [Letter: What Tories could learn from boardroom reshuffles](2c34566a-ac4b-4ee8-a99e-4f2e1e834145.md) · *ft*
 - [Letter: A PM is no different from banker or football director](2d7e60ef-08cc-4395-9a22-148e1f6f8835.md) · *ft*
 - [No ‘adults in the room’: Xi Jinping catches global investors off guard](6589ecaa-b609-4714-b966-d498b03a2d88.md) · *markets* (equities)
 - [UN chief warns ‘no credible pathway’ to avoid climate disaster](ef32f149-7faa-46aa-93ab-bd19470cd71b.md) · *ft*
+- [Engaging the young in family business culture](127d88cd-9bbb-4921-b517-e237423291b3.md) · *ft*
 - [How not to fix the cost of living crisis](3e7809e0-2c33-4571-9690-974b8eb95815.md) · *ft*
 - [Imbalances in housing wealth demand radical tax reform](0e1a9b0b-2388-4af0-81f4-fcf715aa2a47.md) · *ft*
 - [Letter: Central banks also have to consider risk of deflation](325ccc33-1131-4fcf-b5ef-17d5a48dbeca.md) · *martin-wolf*
@@ -22,18 +24,22 @@
 - [Rich People’s Problems: Am I barking mad to pay for pet insurance?](af0ded3e-158c-4678-a1ce-a67256db4d06.md) · *ft*
 - [Five of the worst ETF first-year performances are crypto-related](fcddbf21-5a04-489d-8ba4-8ae555a44a5a.md) · *markets* (equities, technology)
 - [Marks and Spencer bets on property shake-up to revive its fortunes](c36f10d4-3b30-48f7-9762-8800ac040d9c.md) · *ft*
+- [Faith, Hope and Carnage — Nick Cave on life and loss](129bf65d-8da3-4312-87ff-ea738d9a8460.md) · *ft*
 - [Mortgage shock: what next for embattled borrowers?](2cd121cb-1e6b-4d35-9cd3-609a51b9ef8b.md) · *ft*
 - [Brazil’s high-stakes election goes down to the wire](9a2d1bca-5d91-4b55-b7ec-763815785c35.md) · *ft*
 - [Lost UK pension pots soar to 2.8mn](9137fcc2-eef3-435a-a55e-0219112c940b.md) · *ft*
 - [Biden keeps low profile on midterms campaign trail as he weighs 2024 run](4f371bc3-b42d-4a54-b1ab-2c7634d4c9ad.md) · *ft*
 - [Credit Suisse decides it can’t afford First Boston](024a7044-da16-45cc-b55b-3ae34e518bdd.md) · *ft*
 - [The Bear and the chefs shaking up kitchen culture](b355f38f-56f6-4723-859b-7f8c3ad9c086.md) · *ft*
+- [FT investigates KPMG Saudi Arabia](16f91565-28e3-4d91-823a-1d6873137744.md) · *ft*
 - [Dine out at 6pm? I’d rather not, thank you](7f289b29-5465-40a8-8b33-eb4a4cd7f073.md) · *ft*
 - [Britain and America’s electoral geographies are broken](940323de-74b7-459d-bb13-0a55409f7135.md) · *ft*
 - [FT investigates KPMG Saudi Arabia](4798460f-f363-42fe-9bc1-0e156f3242ad.md) · *ft*
 - [Letter: The UK levies VAT on food like a Mad Hatter’s tea party](51fb9f90-fdd8-47a4-9886-adc763b579fb.md) · *ft*
+- [Why EU officials flag risk of Ukraine weapons being trafficked](3a427acb-7368-4019-adb2-dff5542c0d39.md) · *ft*
 - [Zuck warned you, and you wouldn’t listen](78238557-6e8a-4c6e-9f7f-9357b01087a2.md) · *unhedged* (markets, equities, technology)
 - [Leif Ove Andsnes tackles Dvořák’s charming miniatures in Poetic Tone Pictures — album review](5fb437c5-9b9c-4368-9018-08b1989a7d69.md) · *ft*
+- [The Brother Moves On: $/He Who Feeds You . . . Owns You album review — songs of protest](9e63eb3d-3be8-4a63-9764-5c15ac237561.md) · *ft*
 - [META and the AMaZiNg disappearing market caps](381e79d2-8e98-4f67-ac42-c2bce5a8dac2.md) · *alphaville* (technology)
 - [Meta’s woes spur brutal reassessment of Big Tech’s bets](f24edcb8-74a1-45da-8eb9-108ecc0da9ae.md) · *technology*
 - [NatWest shares drop on rising costs and darkening economic outlook](6abe3dfa-91b8-4025-a874-d073a60b0fd5.md) · *ft*
@@ -48,14 +54,17 @@
 - [British Airways owner IAG’s revenue returns to pre-pandemic levels](ebac1fdb-56bb-4425-a7a7-e1f8eace42d3.md) · *ft*
 - [Airbus sticks to delivery target despite supply chain problems](5fb3f8f0-685b-4f69-b812-e69f68110ce4.md) · *ft*
 - [Fred Again: Actual Life 3 (January 1-September 9 2022) album review — warm and lively](4ba51073-727e-4137-a435-21af0684ec56.md) · *ft*
+- [Benjamin Clementine reins in his flair on And I Have Been — album review](a8c9346e-12c7-4a84-8c9d-41e44c68b823.md) · *ft*
 - [Glencore cuts production guidance as war, strikes and floods bite](ea4ec231-3b06-48dd-ad84-acad55db7e12.md) · *markets*
 - [VW says supply chain problems are becoming the norm](8ae18e67-62c3-4276-a266-682c6cafab82.md) · *technology*
+- [Macquarie warns of US recession as energy hedges drive up profits](89f7cd12-aee1-40fd-bd4f-bf987019a480.md) · *markets*
 - [Child’s play: the limited-edition furniture designed by six-year-olds](22ad205f-bf98-41c8-b0de-2be5301e2a4e.md) · *ft*
 - [The scourge of the minimalist Scandi concrete plant pot](3ef119a2-907f-4516-9216-43da072a9a35.md) · *ft*
 - [Living through the age of domestic turmoil — and the Tories](373d8535-01bc-4a7d-90d2-994846b70089.md) · *ft*
 - [The best kit for winter runners](c8628142-1003-4d15-8418-867114462fef.md) · *ft*
 - [How furniture design is tackling the plastics paradox](0a623856-8a23-457a-b4e8-646c847da871.md) · *ft*
 - [Kanye West’s anti-Semitic provocations reverberate across Los Angeles](b599b38c-c25f-4624-ac9e-c057befba350.md) · *ft*
+- [Exxon profit triples to record $20bn amid furore over high petrol prices](afd23c9d-6911-4fa1-bfc8-21dc1bbc9c52.md) · *markets*
 - [Centrica reopens UK’s biggest gas storage site](a5aad1b7-697a-4949-b809-abed62c21f94.md) · *markets*
 - [Equinor and Eni report bumper profits](a2b8d0dd-b32c-439f-87f3-e18b13578d3f.md) · *markets*
 - [Amazon: big spender must cut costs](76af7499-9a68-4aef-92ec-625964a98924.md) · *lex*
@@ -66,6 +75,7 @@
 - [FT Weekend Quiz: Wisconsin, Aristotle and biathlon](3841bf37-8780-4766-ac11-886d23650594.md) · *ft*
 - [FT Weekend Magazine Crossword Number 613](860a838a-389b-47e1-872e-5a27bd3d962c.md) · *ft*
 - [Jon Stewart: ‘Ain’t nothing as agile as authoritarian regimes’](2d51bf47-e277-4cce-a293-15c0317732b8.md) · *ft*
+- [Tyshawn Sorey Trio: The Off-Off Broadway Guide to Synergism album review — thrilling](13c054a2-26e8-4159-acb9-f0708c8279e9.md) · *ft*
 - [The health paradox: a dearth of doctors and a surplus of applicants](3f8c35ed-e7b6-4f96-b965-a2b97bee45cc.md) · *ft*
 - [Haunted by design: how buildings can make us see ghosts](ab680785-78d4-4572-8fba-bd6f4bbccabc.md) · *ft*
 - [FT Cryptofinance: Lessons from Singapore](66fc5b69-79f6-4e91-ae54-ff420e274fbd.md) · *markets*
@@ -73,11 +83,16 @@
 - [Seven spooktacular Halloween charts in a scary year for markets](0b69d3c6-c585-4a03-a957-cb7936276514.md) · *alphaville* (markets)
 - [Hybrid bonds pose dilemma for borrowers and debt investors](3c72fe98-4126-4f8d-9c93-7e8b9616916c.md) · *markets*
 - [Desperately hard choices lie ahead for Sunak and Hunt](0b296400-0239-42ea-aadf-0845041ca2d0.md) · *ft*
+- [Michael Klein to merge advisory firm with Credit Suisse investment bank](09a1fb3a-54f2-4830-9ba7-8c86ea917071.md) · *ft*
 - [Japan unleashes $200bn stimulus](eed2bb55-e769-4a0f-b2f1-0141698ae3f3.md) · *ft*
 - [A dead cat bounce 250 years in the making](f244efd0-fc43-4b57-bc87-7ee343da70d6.md) · *alphaville* (markets, equities)
+- [NatWest: pessimistic outlook smooths profits, spooks market](226793bc-11c9-4b6c-9989-70b49d7717a9.md) · *lex*
 - [Raised UK immigration estimates could cut fiscal hole by £5bn, say economists](f3761a9a-73c8-4b14-9afb-0ce8bc7d3169.md) · *ft*
 - [Offshore fund centres tighten oversight after UK’s LDI crisis](ddac8beb-338c-4e76-b8aa-bdb0ec3a4ba9.md) · *markets*
 - [Tesla rival BYD smashes profit record ahead of European push](966dbbda-ad05-44c9-a0d2-8e9340cd692e.md) · *ft*
+- [Elliott Management raises stake in takeover target Swedish Match](9bd0b6ac-5816-44de-97e9-b4a508678c90.md) · *ft*
+- [Suspect to be charged with attempted murder in attack on Nancy Pelosi’s husband](74724252-1551-4cd0-bd3e-abe50907bad7.md) · *ft*
+- [Russia’s central bank warns Putin’s military draft will push up inflation](d3d8c76d-c29d-4cc0-a6d1-188463a351f2.md) · *ft*
 - [The Lex Newsletter: Tech rout — it’s really Zuck’s](d9a3c9be-e17e-43fb-8676-d5aaa88374ff.md) · *lex*
 - [Sixteen shades of blue: an autumnal garden spectacle](9b3a4c93-239f-4cb8-ae4d-f71617c8280e.md) · *ft*
 - [What commuters get up to when they no longer commute](1c8e8660-43bf-425c-b7a2-ef807635f258.md) · *ft-view*
@@ -87,6 +102,8 @@
 - [Investors’ Chronicle: Softcat, Bloomsbury, Whitbread](5840beb5-2cbe-4335-9739-63fa6b553c8d.md) · *ft*
 - [Directors’ Deals: Vistry chief eyes housing market bargain](b5486831-2d4a-45a4-8339-81aa41a2858e.md) · *ft*
 - [The Fed’s dilemma: how long to ‘keep at it’ on inflation](55a8b198-4f48-4eb4-b446-0e6166608e4a.md) · *ft*
+- [Big Tech blues: investors turn sour over runaway costs](6c7cf0d3-c78c-4daa-9029-1f7c45f7708d.md) · *technology*
+- [Exxon/Chevron: energy stocks still have gas left in the tank](cce3e893-ebba-459d-91b6-13f3f3e01275.md) · *markets* (lex)
 - [The HTSI Travel issue 2022](8922063a-c68d-4424-a4dc-2f64105e905e.md) · *ft*
 - [Get on the case with the best travel kit](bd632af0-607a-47fe-8b9b-dbcf5682975c.md) · *ft*
 - [Great escapes for the autumn season](b695104e-ac82-45b3-970e-d14c13cd3d76.md) · *ft*
@@ -100,6 +117,8 @@
 - [Letter: Here’s a climate change ploy to incentivise Big Oil](53d9bc62-17f3-41a1-86fb-5b1061de025d.md) · *ft*
 - [Letter: Britain’s woes reflect an evisceration of Tory talent](97434721-d70e-4528-a195-a347461c3360.md) · *ft*
 - [Letter: Two qualifications for your investment analysis](d3a25206-93de-4635-8eb4-c7190b7a069e.md) · *ft*
+- [Letter: Hot war over Taiwan will be disastrous for China](2db56e54-ada8-4298-934f-186ec3539de4.md) · *ft*
+- [Letter: Conflating Russia with USSR suits the Kremlin](ab6ad7ce-4294-48c7-b75d-2f6e88b55cfa.md) · *ft*
 - [Letter: PM’s newfound prudence recalls an earlier hothead](bfcba6c6-d6a0-4460-b748-43e5cd0e9b61.md) · *ft*
 - [Elon Musk moves to address content issues as he takes control of Twitter](8ccae1fb-2727-4c60-be28-91a5bad05a33.md) · *technology*
 - [Letter: Let’s pray Carney’s quip has no economic analogue](d9e8cfcb-6bae-46f9-86d5-dc91e4b9acf3.md) · *ft*
@@ -116,6 +135,7 @@
 - [London’s prime property market still reeling from mini-Budget](368a2718-0b1d-401c-82b1-e6235472f037.md) · *ft*
 - [Li Qiang, Xi’s right-hand man](743087b1-da6f-4f89-a936-aecb977acd90.md) · *ft*
 - [China’s C919 jet inches forward against duopoly of Boeing and Airbus](6fa03ebe-6f99-4357-8937-9b98dcda143b.md) · *ft*
+- [‘We have come a long way’: ‘Twice migrant’ Asians celebrate Sunak’s arrival as UK prime minister](789d0390-99a2-45ec-a567-dc998e170fd8.md) · *ft*
 - [Charlie Munger’s Daily Journal is still betting on stocks](8acdce88-d438-418d-8c62-c19cb57a502c.md) · *ft*
 - [FT Crossword: Polymath number 1202](8bc8032d-7791-4ac8-a4d4-504e23c3882f.md) · *ft*
 - [FT Crossword: Number 17,238](01f030ca-6aca-45e3-b5e5-26fc0d983371.md) · *ft*

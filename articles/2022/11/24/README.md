@@ -1,28 +1,118 @@
 # 2022-11-24
 
-24 articles · [November 2022](../README.md)
+114 articles · [November 2022](../README.md)
 
+- [Letter: Even diplomats’ letters can seem a PR own goal](d1fed3a6-f610-4937-b7e9-51c30581ab67.md) · *ft*
+- [Scottish second independence referendum rejected by UK Supreme Court](8b6c0afc-1a03-4303-9efd-ffecfe80a6b0.md) · *ft*
+- [Gove cuts housing association’s £1mn funding after Awaab Ishak death](f979258d-acdd-45b5-a87c-e867cbaa1536.md) · *ft*
+- [Letter: This Pomeranian-sized bullfrog has nothing to fear](89f35670-fc79-4b12-8962-bc19f590e0b2.md) · *ft*
+- [Letter: Scots need more clarity on economy before new vote](b41434a1-a973-49c5-a8eb-61dcaf085850.md) · *ft*
 - [Water companies face fresh accusations over sewage breaches](f9453ca8-d45b-4f5d-be97-ca6334468a56.md) · *ft*
+- [How China’s close contacts are piling pressure on Beijing’s zero-Covid policy](63c34374-d89c-41d4-a797-9804b5cb58d9.md) · *ft*
+- [National Lottery: how to gamble £600mn of public money](cc950054-1f87-40d1-aa7c-7dc11ba3b29c.md) · *ft*
+- [The loud, louche cool of Casablanca](f137a2f6-c92b-4937-9e43-a4959465f1f5.md) · *ft*
+- [90,000 migrants arrive in Italian ports](4ca77b4b-2198-4761-a161-ab68eda21d1a.md) · *ft*
+- [‘Amazon of Africa’ Jumia restructures after ousting co-founders](cb1fcc33-473a-420f-8065-4e3533e54f63.md) · *technology*
+- [HSBC follows BlackRock with downgrade to ‘lighter green’ ETFs](47fe8139-1672-4d6c-a19b-d3a7cae4757b.md) · *markets*
+- [Men’s skincare doesn’t need to be macho](7de9afdb-1bfc-47d5-9ab3-9c9d15ccfbac.md) · *ft*
+- [Lex in-depth: the cost of America’s ban on Chinese chips](d3935b9a-a203-435d-b1a9-a22bcc9d79e7.md) · *technology*
+- [Yandex seeks Putin approval for restructuring plan](5ac72014-d7af-4435-aaaf-2a15033fb2a1.md) · *ft*
 - [Crypto’s bad incentives are dying](1eb245f9-ee69-4994-b37e-1c3152a48e83.md) · *alphaville* (markets)
+- [The geopolitical threat to globalisation](51ac3713-8853-4629-b10b-1941a14ca38e.md) · *martin-wolf*
+- [In the court of Mar-a-Lago, ‘King’ Trump still reigns supreme](66e9fa9a-00c2-4394-8bf8-3552f76c9079.md) · *ft*
+- [Rediscovered Zoffany painting headlines London’s Old Masters season](d3b44d4f-9b97-49a6-872d-5cd1f56aaf59.md) · *ft*
 - [Video games industry looks to the cloud](da3f585e-2aa6-4c43-a037-47b066985ef2.md) · *technology*
+- [World Cup briefing: ‘Growing’ stadiums point to enthusiasm gap](aed4ba6a-4d74-4970-ae52-f0c8302fe1d5.md) · *ft*
+- [Brad DeLong: ‘The US is now an anti-globalisation outlier’](791fe484-595f-44f9-86e7-55bdbbbd22e8.md) · *ft*
+- [Disney awarded Iger $10mn consultancy deal to advise CEO](c6175aba-3749-4515-bb47-9abdcc6504ec.md) · *ft*
+- [Mrs Warren’s Profession review — a stinging satire on family and exploitation](a4900c2d-608b-4d93-8975-4d6cd39a4744.md) · *ft*
+- [PCP car loans: an accident waiting to happen?](99302212-a59e-466e-9b59-13015cd2ab10.md) · *ft*
+- [Poorly equipped German army awaits financial reinforcement from Berlin](d094cd2f-7807-4e84-b404-83e15cd88975.md) · *ft*
+- [European Council president to visit China next week for summit with Xi](ec6c4fc7-5fe8-4ec1-8a6c-b923c432c2ae.md) · *ft*
+- [Fintech upstarts challenge payment card empires](bb67f505-e6e5-40c4-a18f-17941560bebf.md) · *markets*
+- [Ofgem urged to force UK energy companies to have internal auditors](397957f4-4a79-469f-b31b-e01a73fb8ca8.md) · *markets*
+- [Hong Kong’s Swap Connect trading scheme faces delayed launch](91ecae96-af5a-4aeb-b207-f152ee94bd63.md) · *markets*
+- [Disney should not be so reliant on one man](6c0b203e-3c00-41f4-9cd9-5ec3dc4c29bc.md) · *ft*
+- [Martin Wolf: The geopolitical threat to globalisation](e8c30276-bfbf-48f6-9654-045d3002eba8.md) · *martin-wolf*
+- [90,000 migrants arrive in Italian ports](8c2b9d4d-404b-40e4-b71a-6f0fd5f490ff.md) · *ft*
+- [Bill Ackman reveals short position against Hong Kong dollar](7473ad0c-cc15-49f3-aec1-a52cfe99e2ae.md) · *markets*
+- [FTX’s bankruptcy hearing: the highlights](60d00a94-0305-45ea-9938-3eabe30c049e.md) · *alphaville* (markets)
+- [EU to freeze funds until Hungary delivers on rule of law](b3ac1392-55f6-42af-9f93-11996d415c60.md) · *ft*
+- [Wall Street looks at 2023, sighs deeply](f50694b7-affa-4733-b217-edbeb1cec113.md) · *unhedged* (markets, equities)
 - [Foxconn offers $1,400 payout to quell protests at China iPhone plant](40f3bb34-2a4e-4c3e-8f86-6ece3548dbbd.md) · *technology*
+- [Further reading](0eae9134-2d04-47ad-8c38-9af49c860d15.md) · *alphaville*
+- [JD.com’s pay cuts and LG’s US battery bet](baa82cb6-adf4-4034-bc84-e32950eb607f.md) · *technology*
+- [Europe’s energy crisis set to linger for years, industry warns](6c0b645f-2507-4b85-8c15-9b660adad324.md) · *ft*
+- [European stocks rise after German confidence boost](b499ba3b-65db-4678-a99b-0fcd209178f9.md) · *markets* (equities)
+- [Nicola Sturgeon’s tricky balancing act](fd8d0eaa-8dc8-4191-aba9-e3c67b3deb48.md) · *ft*
 - [FirstFT quiz: the week in news](d15cce90-b901-4e39-81cb-8d296e63aa73.md) · *ft*
+- [Jet2 back in profit despite summer disruption](5224012f-b7b2-4d32-9653-d2fccecd116f.md) · *ft*
+- [Brussels faces revolt over energy crisis plan unless it revises gas cap](570446b2-2cd5-4153-9890-29b7caa076b9.md) · *ft*
 - [The wealthy who like the idea of a wealth tax](f42b6b1a-c3a9-4b8b-8e45-a9d3dc677d4d.md) · *ft*
 - [Closure of Twitter Brussels office prompts online safety fears](f9fdace4-5eb2-4db2-929b-e34861fa0521.md) · *technology*
 - [Best books of 2022: History](aad1e4f7-cba7-47bc-9e08-5025f8eaa588.md) · *ft*
 - [Lula sets out expansive vision for Brazilian foreign policy](cce26727-6526-445c-a474-50638e6be0ee.md) · *ft*
+- [I’m in Qatar. But the real World Cup happens back home](e3ca18cc-611f-40cb-accd-6577e1d71964.md) · *ft*
+- [FTX: The Wallet Inspection](bea83002-3c38-4012-9311-e8644e4ff863.md) · *alphaville* (markets)
+- [Cavita redefines London’s Mexican food scene](e0f4a405-e615-40eb-870d-8b702fe0fcf5.md) · *ft*
+- [Protections for England’s tenants won’t be in place until 2023, says Gove](51528fe4-8d98-4dc9-a2f0-f22c70df2d06.md) · *ft*
+- [Chinese lenders to pump $162bn of credit into property developers](f7ff561e-82e3-46a8-aee0-a1fbfe513c29.md) · *ft*
+- [Dr Martens shares hit after profit warning](ed95cc0b-aaa9-405d-b581-191992475e90.md) · *ft*
+- [Rich People’s Problems: Have I got enough money to retire?](f1a1646e-5e03-4304-ba37-95208781d884.md) · *ft*
+- [Taylor Swift/Live Nation: superstar’s fury means headaches for ticket vendor](b8f23f49-0aea-47c0-9dd2-97918130b02c.md) · *lex*
 - [The lavish interiors created by women designers](d5a7b272-83de-4ab0-a344-bb8d2e0d7458.md) · *ft*
+- [The clock is ticking on a Russian oil price cap](723d5135-dc3f-44b1-aaef-a08ee1ffb905.md) · *markets*
+- [Sweden lifts interest rate to highest level since financial crisis](ea460148-1bfb-4319-914f-dc3a9897eb30.md) · *ft*
+- [Crypto investor DCG reveals web of investments between units](6b0e81ad-effd-4e1c-ad9c-0b9f708dcdf5.md) · *markets*
 - [Guillermo del Toro’s Pinocchio — horror-flecked fantasy brims with life](97f3f60c-b4ff-4310-9abb-452290336cbc.md) · *ft*
+- [Bones and All film review — Luca Guadagnino’s latest is an oddly bloodless cannibal romance](e67b2911-30ab-4e00-a3c2-95d1f93073c1.md) · *ft*
+- [Glass Onion: A Knives Out Mystery film review — Daniel Craig sleuths again in comic whodunnit](c5593989-4ad7-487a-93db-c700a01d46bd.md) · *ft*
 - [Net migration to UK hits record high of 504,000](e3038487-b2d9-4ac8-a5b4-712f8936ca47.md) · *ft*
 - [Elon Musk’s free speech absolutism may endanger fragile democracies](994f0ef1-5a82-46d2-af6a-7e7eb074fcd8.md) · *technology*
+- [Anwar Ibrahim sworn in as Malaysia’s prime minister](36a5d96e-4c66-4dea-8aef-2ddd3f198a77.md) · *ft*
+- [Why it’s comeback time for the 60:40 strategy](d9b0f64e-2436-4459-9293-453935c44dbc.md) · *markets* (equities)
+- [Best books of 2022: Health and wellbeing](733e56af-2901-43f7-b782-b82b253a974a.md) · *ft*
+- [The Harvey Weinstein investigation is acutely dramatised in She Said — film review](8d1a7e1e-07a6-4202-9058-d3e88a8a5d19.md) · *ft*
+- [Adidas to launch probe into claims about Kanye West playing pornography to staff](5f1ce4a4-3004-4a98-8887-72a429a3408b.md) · *ft*
+- [UK universities and Scottish schools hit by strike action over pay and pensions](a66b226a-0e9c-41cb-b03d-8bfce5d9b784.md) · *ft*
 - [Echo 3 TV review — the stakes of this jungle thriller are high but it’s hard to care](ba6df0b4-0fe4-4a13-9edd-e3ff73757e8e.md) · *ft*
+- [Bill Ackman, macro tourist, is back](c0309acd-d6e2-4d76-8942-c6309239f3cc.md) · *alphaville* (markets)
+- [Bank of England warns of future UK rate rises if inflation persists](8981df2f-f723-4a1a-8044-0e7a3e4856a0.md) · *ft*
+- [Oil tankers/Ukraine: higher prices are routed in longer journeys](3f8d383d-8a29-4267-a51d-ded319887643.md) · *markets* (lex)
+- [Arrival’s founder to step down as chief of electric vehicle start-up](ccd67239-cf53-4f9e-a009-05d2d329a8e7.md) · *technology*
+- [The Hours, Metropolitan Opera review — Joyce DiDonato is outstanding as Virginia Woolf](634ca5c8-4c6b-4c1d-b11e-50dbb04326de.md) · *ft*
+- [Winter chill settles over Edinburgh as homebuyers hold off](d925f650-3828-4783-9ef3-1a000fe263c8.md) · *ft*
 - [Are we ready for the approaching loneliness epidemic?](c3aef690-b5a5-4f0d-9da5-2bf4c560c4f4.md) · *ft*
+- [ECB has ‘limited’ room for smaller rate rises, warns board member](d97c6016-c6a0-443b-a08d-5bdcc448bd73.md) · *ft*
+- [Swiss mini-drama shows how far the Tory party is trapped](c2a917e8-0048-4b31-befc-f52efaa37982.md) · *ft*
+- [Blockchain may have a green future regardless of crypto](6d049669-1fac-40d8-bd24-955de5d29730.md) · *markets* (gillian-tett)
+- [Lars Windhorst set to sell Hertha Berlin stake to 777 Partners](a09cf29a-d88a-420f-a80a-0d52bc516045.md) · *ft*
+- [Spain pushes ahead with windfall tax on banks and energy groups](6988ef5b-21b6-4443-b603-d4ee4be57048.md) · *ft*
+- [Blackstone/Atlantia: the Benettons fashion keen deal with tragic echoes](dabddff3-4af5-4388-87a2-9bc090c82ac2.md) · *lex*
+- [JPMorgan and Deutsche Bank sued by Epstein victims](87767acb-ed1d-4074-808e-76bcdf5bf0d5.md) · *ft*
+- [What’s a $1.8mn private jet bill between Spac friends?](44b9216e-f73a-45ad-a8f3-1250de2db356.md) · *alphaville* (markets)
+- [Britain needs to improve its Brexit deal](75a84b97-d0d4-4117-b20f-ea4323ff637c.md) · *ft-view*
+- [Hungary rejects EU criticism over progress of anti-corruption reforms](fd73810c-bbaf-4660-9b70-5b066f23ad6e.md) · *ft*
+- [Talks to resume between Venezuela government and opposition](f12163f2-705e-4ef5-bf09-34da40be8cc0.md) · *ft*
+- [Argentina’s ‘final’ comes early as Messi and Co prepare to save World Cup campaign](5ce6517d-2558-4cd5-a505-9a4379501970.md) · *ft*
+- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](00bcfad7-66be-40c0-b4ea-c6fb565c5a00.md) · *ft*
+- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](0201aba1-e277-40f4-9b4e-edfd96fffa4c.md) · *ft*
 - [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](03584e9e-f5f0-470a-85ac-a5f062718ea9.md) · *ft*
+- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](0d5c3dd1-5e0f-4ba7-bf1c-4f6ac901e3a5.md) · *ft*
 - [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](0ed9ac71-2727-47f6-a93a-5796852f6122.md) · *ft*
 - [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](20d509d7-87c3-4ba2-8104-072c058718d7.md) · *ft*
 - [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](33eccccb-f462-4333-9d1f-2f9c69bdd324.md) · *ft*
 - [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](48c70b47-3155-4458-a74c-50cc5de1ba51.md) · *ft*
 - [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](49d4af40-e225-4ff5-a108-1c7c736c62e5.md) · *ft*
+- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](7902238a-87d2-4a61-ac72-1a1c0c3b765d.md) · *ft*
+- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](833c56e0-83b3-4156-9f2e-d97156d1e903.md) · *ft*
+- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](8b58322e-7bf9-4c32-b387-8885e8540400.md) · *ft*
+- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](a1142730-c1ff-4f6a-bc92-84906c9caca2.md) · *ft*
+- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](a6eb9cff-35b8-42f6-99a5-255fe5814e0a.md) · *ft*
 - [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](b478d4f6-b7e9-4402-bba5-723f1be902d5.md) · *ft*
 - [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](bcbf7b1d-00f7-4ee7-a706-7dd6770d23e0.md) · *ft*
+- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](cbc9b2ef-8f1b-46b6-a022-717f41f9f527.md) · *ft*
 - [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](d202c6ec-fdec-44b3-b0ad-b6f524bcfd61.md) · *ft*
+- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](db1aad95-6370-45bb-b046-19f200892fa4.md) · *ft*
+- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](deca7940-03bf-44bf-888e-8d6680f9f24a.md) · *ft*
+- [Live news updates from November 25: Russia dismisses Ukraine hopes of retaking Crimea, Covid infections falling in most parts of the UK](ed801233-820d-468e-98d8-3b0a799c345a.md) · *ft*

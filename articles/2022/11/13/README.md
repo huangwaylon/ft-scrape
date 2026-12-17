@@ -1,16 +1,18 @@
 # 2022-11-13
 
-56 articles · [November 2022](../README.md)
+65 articles · [November 2022](../README.md)
 
 - [Democrats retain control of US Senate after win in Nevada](06f72d0c-522f-4883-910a-189289a07f5a.md) · *ft*
 - [Cupid’s Singles Day arrow wide of the mark for China’s weary shoppers](e4686280-b6a7-4569-848a-b410d0d04cc9.md) · *ft*
 - [Biden and Xi try to steady collapsing US-China relations in first meeting](448004b7-5307-4eb8-9598-0e456f492133.md) · *ft*
 - [AI is giving insurers godlike powers, says Sompo chief](a3372e1a-d43c-403e-97e5-449b50d51b87.md) · *technology*
 - [US chipmakers reel from sharp boom to bust](1f310389-781b-4ffa-9393-e841cb0e8450.md) · *technology*
+- [The mortgage time bomb ticking beneath Poland’s banks](19235a7a-36f1-41a4-b58f-6adfdea53220.md) · *ft*
 - [Frasers’ Michael Murray: ‘When I became CEO there was only one way, the new way’](41ede4fb-a67d-4a25-a303-e9e18568f7e1.md) · *ft*
 - [Five celebration-worthy hotel restaurants](8b5a2ab5-ec0e-40d5-9aa8-5b346b61d444.md) · *ft*
 - [Advice to older workers: don’t be the office curmudgeon](9ed4fb21-f0c9-4a2c-90ae-a376ee93a71c.md) · *ft*
 - [Fed faces tough task deciding when to stop raising rates, official warns](6ce000d9-dfe3-4746-a6c7-72fa8181099b.md) · *ft*
+- [Qatar’s ‘soft’ World Cup policing strategy set to be tested](2f85a8ae-51ee-407f-a34f-a311b9838008.md) · *ft*
 - [SoftBank blazes a trail in losing money on tech bets](0e375355-85c7-4c4e-87fc-5e73ac268196.md) · *markets* (technology)
 - [Farewell Sir Gavin, for the third time](93010580-e497-4e87-a79c-65caae50db2a.md) · *ft*
 - [Biodiversity/sharks: meat of the problem is not the fin trade](1bee0df8-71bd-402f-8384-3a388bac37fd.md) · *lex*
@@ -18,6 +20,7 @@
 - [Sam Bankman-Fried’s fall cuts off big source of funds for US Democrats](428c7800-c72d-4c59-9940-4376fea6e263.md) · *ft*
 - [Jeremy Hunt says all Britons will pay higher taxes after Autumn Statement](d86fdcc3-e14b-42d6-848b-3f7dd11f8140.md) · *ft*
 - [Fund managers position to woo investors back to bonds](880373f9-4ea4-4fdd-bcae-d873ea59ac2c.md) · *markets*
+- [Jeremy Hunt’s fiscal juggling act](594bf6ec-3ae4-4d56-847e-2595211a92f4.md) · *ft-view*
 - [FTX collapse puts its auditors in the spotlight](930c6cea-5457-4dfa-9d47-666c0698c335.md) · *markets*
 - [Beware the creeping normalisation of the hard right](02433224-248b-4dc5-b881-95a5d205e8e8.md) · *ft*
 - [European regulators will struggle to supervise crypto groups, warns ECB](dd736e04-ecd1-47f4-8987-bf459ae0cefe.md) · *markets*
@@ -47,13 +50,19 @@
 - [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](6de837cc-c862-4633-a196-dbd815784320.md) · *ft*
 - [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](7afb8230-c0a7-4d91-b3ba-89623ae32dc9.md) · *ft*
 - [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](8134ce3d-e232-442f-815d-97c8b92d0bf2.md) · *ft*
+- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](82caa403-4392-46af-9028-4ce86ee768e8.md) · *ft*
 - [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](923d5917-a2d7-48de-9942-7324869a2556.md) · *ft*
 - [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](92450e95-0a16-4abe-bbb0-90268e9e511e.md) · *ft*
+- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](b3851900-94e7-4510-afb9-46a557d706a4.md) · *ft*
+- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](bbd1d2fa-86b2-42dd-8d3b-126d332037ef.md) · *ft*
+- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](c1957ed1-b7ee-4bd6-a6cc-c8a5b7119298.md) · *ft*
 - [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](c3821c74-cd4a-43dc-a103-a39a0173ab24.md) · *ft*
 - [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](c7492220-51a6-42fe-94d0-727a20416f06.md) · *ft*
 - [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](cd2db975-82a1-43d9-a846-c41dfa50291a.md) · *ft*
+- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](cf213951-b99e-4fd3-a83c-a40c587e6d5b.md) · *ft*
 - [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](df289921-1113-4aba-8016-ae64801b60ed.md) · *ft*
 - [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](e20ff22a-1318-421a-a469-3fd211f8b922.md) · *ft*
+- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](e24f5c8e-a2c3-44ed-901b-041bca2ede6a.md) · *ft*
 - [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](e26f49f1-1f7d-45cf-a3b7-fad6e5e817fc.md) · *ft*
 - [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](fafabe04-b7cc-46a1-a01f-4b528c27db4c.md) · *ft*
 - [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](fddf0e6b-9eaf-43ed-a389-d0a360b6c5e0.md) · *ft*

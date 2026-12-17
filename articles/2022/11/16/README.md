@@ -1,83 +1,145 @@
 # 2022-11-16
 
-79 articles · [November 2022](../README.md)
+141 articles · [November 2022](../README.md)
 
 - [Letter: Chair of Trade Remedies Authority defends stance](fb8d9f27-c2a1-4c44-aa22-578d2d1a569b.md) · *ft*
+- [Letter: How Biden aids the party and bolsters his legacy](3fc84d7d-da89-488e-be8f-137475d5084e.md) · *ft*
+- [FT Crossword: Number 17,253](06b050cc-06ed-4d7e-9407-87bf5ee71fb3.md) · *ft*
+- [China’s coronavirus test providers hit by payments crunch](2e3f9397-6745-45a1-ae7b-a1a6f7d7aed4.md) · *ft*
+- [China intervention offers glimmer of hope to property sector](0f4f179c-31de-4e4b-af80-9c5fdc305911.md) · *ft*
 - [UK regulator may force social media sites to reveal algorithms](463fa712-2477-4743-9eab-e7d07a8f13fc.md) · *technology*
+- [Yen rebounds from 32-year lows on hopes for slower Fed rate rises](f818a722-7cde-44ec-9836-10c82a049096.md) · *markets*
 - [Letter: FT app has a strange way of recruiting readers](47084b97-ac8a-4461-9735-0243bc5542c5.md) · *ft*
 - [Poland missile strike highlights the risk of Ukraine war escalation](5dd657b6-f5f2-4de9-aa75-a7e86605f9e7.md) · *ft*
 - [Letter: Don’t forget perpetuals pay a coupon every six months](aa32a176-7110-45f2-b4e1-770957115941.md) · *ft*
 - [Letter: A plea to the chancellor to rethink energy windfall tax](09f55568-63ab-4825-b20b-3df3ce6bcc5c.md) · *ft*
+- [How do I become an early stage VC investor?](69f09470-922d-4968-b3bc-202af1423a64.md) · *technology*
 - [Honey, I shrunk the Brexit dividend](115a7261-c3c0-444a-80dd-c949be4fa364.md) · *ft*
 - [Charlotte Rampling’s smoky-voiced reflections on love](372b8ace-e461-4880-8990-319573c14b59.md) · *ft*
+- [Twitter’s ‘collision course’ with EU](e5260a48-0272-465b-af56-1ad40700b6e6.md) · *markets* (technology)
 - [Lessons from a decade of ‘Candy Crush’](c309d765-161f-4a04-9e7a-97b86c4f68b7.md) · *technology*
 - [Apps for sharing thriftily — from food to tools](f2bdf73c-f100-4119-8919-475f072234bf.md) · *technology*
 - [German regulator postpones verdict on flaws in EY’s Wirecard audits](5443a081-ed0c-407c-b1a9-f354ba1bb4ca.md) · *technology*
 - [Ghana’s economy battling ‘malevolent forces’, says president](63865d24-c788-424a-a21f-76cd0ba6069a.md) · *ft*
+- [Investors warn UK government on dangers of new austerity wave](514f269b-dc0f-4eaa-82b4-ebff00b8c3e3.md) · *markets*
+- [Global dividends hit a third-quarter record](d222990a-65e0-4b5d-a8ad-9f3be190b864.md) · *markets* (equities)
 - [UK crisis shows the need for gradualism](7b044029-b065-4026-b43b-891c3aa6955d.md) · *markets*
 - [Elon Musk’s Twitter on ‘collision course’ with EU regulators](a8281bf4-bd83-42ac-875f-9061ee1b357b.md) · *technology*
 - [How not to fire people](a19b4a08-3fcb-480f-aaa0-1f2ab607447e.md) · *technology*
+- [World Cup favourites Brazil bank on European lessons and attacking talent](6bfd51ff-c5e2-4ab7-af00-6c6855ea7ee3.md) · *ft*
 - [Boycotting the Qatar World Cup? FT readers respond](b7f056a4-3e5c-4bf0-bb31-4066fefbb84b.md) · *ft*
 - [Should I take my divorce to arbitration?](02c14df9-840f-4aa4-91f2-3d1ffd0b2079.md) · *ft*
+- [Military briefing: how the battlefield will shift after Russia’s Kherson retreat](11b15e29-4a2e-48d0-8314-79386f96c3f9.md) · *ft*
 - [Nickel prices soar as ‘thin’ trading conditions boost volatility](eb2ca13b-858e-4b4a-8da1-9098606de449.md) · *markets*
 - [Billions flow to nascent US battery sector with push from climate law](05e7a6ba-bdde-4c3b-b7d1-657523204021.md) · *ft*
 - [Gold funds face challenges over responsible sourcing claims](5eaba6f9-7c56-4992-a77f-ffc11d54d6db.md) · *markets*
 - [Regulator orders ‘number spoofing’ crackdown to combat fraud](28634ba8-7cfc-47f3-bec7-3f8ed85be62c.md) · *markets* (technology)
 - [Fight over migrant rescue ship sours Italy’s relations with France](423ce636-92f3-46e6-bd0e-40ae9850c183.md) · *ft*
+- [What FTX’s collapse means for crypto](cda3a63e-706d-4dcc-a7aa-af2bcce1d205.md) · *ft*
 - [The Successor — Lachlan Murdoch’s inheritance of a media empire](25c730a8-8691-4d53-a750-1a6c6534a166.md) · *ft*
 - [Lithuania’s prime minister throws hat into ring for Nato succession](e84c62d5-eeb1-4147-98dc-55c26faf3db5.md) · *ft*
 - [Travel mini-series: the FT’s travel editor talks tourism](3b1eaacc-c05b-4568-99be-55c3877f8a5e.md) · *ft*
+- [UK inflation accelerates to 41-year high of 11.1%](1fcc250c-c1c5-4820-a5f4-4e48662a73aa.md) · *ft*
 - [Nasa successfully launches delayed mission to Moon](0e46d76c-1dce-460e-87c7-b211e92a89f2.md) · *ft*
 - [SpaceX/Musk: Nasa Artemis launch accelerates hunt for star bucks](64ba1e59-9c43-4f1a-9b50-714b71ce83b0.md) · *lex* (technology)
+- [US stocks fall amid mixed messages on consumer and manufacturing data](043827ef-c54b-412c-8b56-b4b3f931edab.md) · *markets* (equities)
 - [SSE profits soar on back of rising energy prices](c89c4ca6-b7b2-426d-beeb-6430134efcb1.md) · *ft*
 - [British Land’s property value slides as higher rates pinch](229fe036-58fc-4edc-bacc-2968e746d92c.md) · *ft*
 - [Test for central bank credibility looms on likely bond losses](b183de0c-7422-4fec-8b00-9a8195233819.md) · *ft*
+- [Ex-Tesla Australia director Kurt Schlosser pleads guilty to insider trading](23bedfaa-d99e-4d75-8003-3d75eec76399.md) · *markets*
 - [Mercedes-Benz follows Tesla and cuts EV prices in China](d5781c37-ee16-4ef5-94a9-b77a251aaadb.md) · *ft*
+- [The caging of America’s Kraken](6d5594a6-ce3e-4fa6-98d6-4ac504e2c1f8.md) · *ft*
+- [The Ritblat vs HMRC files](e03ca347-419c-43f2-b3c4-caf0cbc58bd2.md) · *alphaville*
+- [Low taxes cannot be the core Conservative mission](4ccc1034-5733-4a8b-b33b-583a779dcef7.md) · *ft*
 - [Ukraine and western allies at odds over missile that exploded in Poland](d417ea8f-62ee-4bb8-966b-a85a98fc6b3a.md) · *ft*
 - [ECB raises alarm over growing risks to financial system](90fa58bd-019b-4d2d-9abd-ad27b90d4902.md) · *markets*
 - [Elon Musk tells Twitter staff to commit to ‘hardcore’ culture or leave](082f3860-37fc-4e45-ab92-0da9ea3c508b.md) · *technology*
+- [The Lex Newsletter: the LinkedIn doomscrollers of the Ivy League](d77bc66f-8d48-488a-b93f-cb7235e59804.md) · *markets* (lex)
 - [Rishi Sunak to launch probe into Dominic Raab misconduct claims](a98fceb8-7bb1-4c77-a5d3-01d8811f2885.md) · *ft*
 - [Airbnb makes renewed push to boost supply as rental rates soar](40f3b66a-1ac5-48ed-a488-9b884fc5c06d.md) · *technology*
+- [Tory donor Cruddas attacks ‘anti-Conservative’ tax rises](138670e6-119e-4388-92d5-cc794514072c.md) · *ft*
+- [Target tumbles on gloomy holiday outlook](d5a08960-7af5-4759-a714-d6bb98bd9f4e.md) · *ft*
 - [Soho House boss Nick Jones to step down after 27 years](6a7694e2-38c8-4376-a9b8-afb9901ef6f1.md) · *ft*
+- [Berlin’s chaotic regional election must be rerun, court orders](e3e08200-ed82-4ffc-93bf-39316411ebb5.md) · *ft*
 - [UK awards £1.6bn Royal Navy contract to Spanish-led consortium](38d76fc2-9159-4b9d-ae4b-95f77562370d.md) · *ft*
+- [Experian: its optimism on credit outlook is misplaced](5d0b1b64-c09a-4e7a-935f-67f398a4c667.md) · *lex*
+- [Nigeria: energy boom has yet to benefit the economy](58bfd588-57e7-4b08-bc01-187daeffc720.md) · *markets* (lex)
+- [Treasury official proposes plan to make more bond-trading data public](347a2895-36ef-416a-987d-cef040404a14.md) · *markets*
+- [When absurdities collide](fc8052a7-07dd-4048-97d4-883e260f92c2.md) · *alphaville* (markets, technology)
+- [What Musk misses about how this generation works](2ecc2819-d54c-4539-9c9d-e849cfe618ba.md) · *gillian-tett*
+- [Joshua Redman, Brad Mehldau, Brian Blade and Christian McBride reunite as Moodswing at the Barbican](64ef6b55-9979-41cb-97e6-16ce3a7ca709.md) · *ft*
 - [EFG London Jazz Festival — fiery rhythms with Shabaka Hutchings’s stamp of approval](7bf490dd-6bbf-4195-b767-b73b6caaa39e.md) · *ft*
 - [China playing ‘long game’ as it co-opts UK assets, warns MI5 chief](2312d203-1324-4768-9d5f-46a1b335e731.md) · *ft*
 - [Bahamas could not have prevented FTX collapse, prime minister says](2b70c9f5-f8d9-455e-8dfb-05d1e8bc638a.md) · *markets*
 - [Inside Balenciaga’s new Garde-Robe](8a57cefc-6c4c-4fd9-b014-36efbdf9ec62.md) · *ft*
 - [Treating burnout doesn’t look the same for everyone](a510daff-e63d-46c5-a589-b3214d0679bc.md) · *ft*
 - [Blackout Songs review — witty and toxic show at Hampstead Theatre](50715d45-49d8-4e4b-8bc8-06feaeced881.md) · *ft*
+- [Watches for the ski set](26bf1e60-8a4a-468d-9e62-364a1159d52a.md) · *ft*
 - [Green ammonia: high energy prices hint at proof of concept](d928b4d1-85d5-40ee-acfd-05dd07bc088e.md) · *lex*
 - [Contract bridge: Angst-avoiding bidding tip will lead, in the long run, to better scores](197598dc-cc4d-4b0a-b846-8cd8ba816e69.md) · *ft*
+- [UK health spending over past decade lags behind Europe by £40bn a year](f752a1ad-4a23-408f-a549-4909974c6a2c.md) · *ft*
 - [Elon Musk discussed potential successor as Tesla CEO, says James Murdoch](61dccf45-10f7-4995-b002-1c529de72a29.md) · *technology*
+- [UK social housing rents set to rise 7% next year](3625aeb1-f103-4cbb-8246-0e97d221ba8a.md) · *ft*
+- [Jeremy Hunt prepares to step into fiscal storm with Autumn Statement](da4d5d80-f574-4680-8339-102f9e086551.md) · *ft*
 - [Dell Technologies agrees to $1bn payment over VMware shareholder suit](8c020070-e64d-4b68-9c6f-c0c8ed377908.md) · *markets* (technology)
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](058dcadf-fac8-4a55-a802-d9393eb2c6f9.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](0e49ec44-4c90-4df4-988b-d1b408d92e79.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](0f2fe505-8ad1-4052-b1af-ee1ea411ff0f.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](13a2fbcb-1658-4d1a-83cc-8cbeac0ff8a9.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](1689f4ce-75d1-4fad-9392-53a9f49d3237.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](17e0e6c0-127e-49d7-83bd-17f0e26911db.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](1842f099-f7cf-4640-a1e1-cc2ddb307581.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](1a1f036a-359a-4185-8f8c-6ab8315aacaa.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](1b68e272-99da-4a5f-88df-77a475e69d77.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](1b6ecd1e-8d88-4688-9c2e-0f32cbff6c05.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](1d2ec48a-7549-4ac6-9c05-9a030a79cf13.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](1df0516a-eeb9-43fd-b89a-515fd2bf758d.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](20dc33fa-2645-41ed-a10a-75cce2d9009a.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](2280307d-a950-4129-aced-3860ba56eb19.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](26165e33-f98a-4f33-b83a-67e0f3b136db.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](277adbb1-ab96-492a-ac80-0ec9a21249d2.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](2dcd38dc-23ca-429d-8cb9-4a389fc9cb1d.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](2e3328ff-748e-45cf-a485-da9be40f0c92.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](34428a81-0b6b-4270-af0d-4697223d3c9e.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](37deb38b-cd0d-4903-9ccd-f1c46c3b89a9.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](38476390-8f83-4aef-ad67-bebc20237fac.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](3a6d02fa-ebd8-4405-a16f-de3c24bb05a5.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](3b450bfe-de3b-4d60-9c14-eed273d88189.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](3bd19726-5b14-4a62-8f92-04dc039c1b4c.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](42919fa4-e480-43cd-bd26-612bf6a1792e.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](44f15c07-5384-4e48-a997-ccd08ebfcd2b.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](4606c4aa-7732-4c50-ac1c-03339ec506dd.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](48ef4e8d-84bc-4cd1-bbcf-58bca8857a4a.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](4bdaf08d-eb4e-498e-b5a9-97188fee02d9.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](4d311ab5-98f5-407a-9a7a-a6247b5f3dec.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](4f686a61-d340-4f42-9ca0-b6279223bfdc.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](52c20d7d-474b-444a-9f62-8a220370e613.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](57d57f7a-7d59-41ab-b4a4-f59447df1f0c.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](5d4b332e-0603-4d5d-91d4-83f2c998bdfe.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](5d78e80c-17ea-49fb-bcfa-eac5cc93617d.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](656785fd-bffc-4c3b-9031-97397ef5db8b.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](66d8e63d-279f-4854-bebf-bdd094944936.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](6a5d3546-fa66-44ff-bd9b-91ee2d0ea5e9.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](6eb7bab3-af90-473a-9719-617845715eea.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](6ee7da66-d669-4489-993e-910b66bffdb0.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](7c6f0f61-1214-41d5-baae-48fe14b3a307.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](8453a6bb-bf13-473e-a39f-8e9517aca718.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](8a975071-0281-4b3c-befd-8a0af23cadac.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](8abe69b7-6a6f-49a4-8475-bcde65f328cc.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](9d9de76b-55af-4906-800e-163b50f1027e.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](a7df8c11-f1c3-4f6e-a5f3-038cfd018734.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](a86b4e6b-ab02-4c9e-be00-7d4e35f223fb.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](aa046c08-7950-4c97-ba33-52296c83bf3a.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](b71a0b53-feaa-4c9f-8dd7-8d6a8aeccc87.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](b8a91d07-6102-4dd0-a867-b66799dca7c5.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](bf5a2882-007b-4a43-b5c7-c49c9965b92a.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](d59945ba-8be4-44e5-8b5c-8801e859139e.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](dc7f71ad-92e7-4e6e-b844-0a49a6a9815d.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](e552bbd0-4d36-42d8-8dd0-633d20437dd9.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](ea36bbc4-3ac3-481c-a9f8-c7dedc6ebfea.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](f00ea504-5a4b-4ec3-af79-b8beb9488aac.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](f2704e66-3bee-4184-b73d-cbcd16391bf4.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](f53c8dba-5cae-4bf4-a6df-f1ad13dcebdb.md) · *ft*
+- [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](f8c97bbb-cc38-41ac-979e-3e857c4b6497.md) · *ft*
 - [Live news updates from November 17: Hunt delivers Autumn statement, Pelosi to step down](fc9486bf-1e6a-4d58-8650-5701aaca63cf.md) · *ft*
 - [Republicans win back control of US House of Representatives](8430fec4-896b-422b-99c0-aed793f92610.md) · *ft*

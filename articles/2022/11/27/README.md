@@ -1,24 +1,62 @@
 # 2022-11-27
 
-20 articles · [November 2022](../README.md)
+58 articles · [November 2022](../README.md)
 
+- [Turtlenecks and nuclear power return to favour in Japan](1fb5b3b7-fb63-47bf-8282-9c9632b997a5.md) · *ft*
 - [Japanese chip company Ferrotec rejigs supply chains to access US and China](119d90c8-2e58-474b-bc05-4e62afd6c0cb.md) · *technology*
+- [Junta holding Aung San Suu Kyi in a concrete hut in the jungle](ddfd1989-5ffe-406c-bb44-4bf6858bd49e.md) · *ft*
+- [Scion of Taiwan’s late dictator Chiang Kai-shek wins in local elections](a6c20e0c-7f07-45e2-b8ff-f32cdf74c1e7.md) · *ft*
 - [How does the EU respond to Joe Biden’s $369bn green subsidies bill?](f16ddb43-818c-4c82-8700-0c710659d443.md) · *ft*
+- [Not working: can the commuter free sheet survive?](59870d20-525d-47a7-a139-5aa30a76c4e3.md) · *ft*
 - [EY attempts to smooth path to vote on radical break-up](810402d4-46aa-4f47-9e8b-2a4d20b3c203.md) · *markets*
+- [How cricket-crazy Pakistan became a major football factory](066cfb80-b86f-4833-880b-95bf844ec08c.md) · *ft*
+- [The fighter jet that could create a new alliance between the UK and Japan](a013530d-82f9-4a89-b5cf-5d76032d8c47.md) · *ft*
 - [TikTok enlists tech start-ups to boost struggling ecommerce platform](0e7f7cb5-a2d0-4f71-99ef-90c6f0a66d3a.md) · *technology*
+- [Latin America’s stagnation ‘worse than the 1980s’, says UN official](5c50cfec-6f07-46ed-8990-3c91fc3a34ad.md) · *ft*
+- [Get ready for a net zero business backlash](c881a2e9-24df-4621-bab1-c337154f00a4.md) · *ft*
+- [Backlog Britain: How public sector delays spiralled to record levels](ffdbd69b-1c7e-4fb2-b10a-d62c644bb988.md) · *ft*
+- [Iran targets Kurds sheltering in Iraq: ‘We’re being used as a scapegoat’](ffb4c539-c0e3-4055-8416-5dfc01ec885a.md) · *ft*
 - [Team behind Apple’s Face ID develops tiny robots to deliver drugs into brain](b0efda4e-acb2-4118-b7a9-1d6943a04a65.md) · *technology*
+- [China rocked by protests as zero-Covid anger spreads](d8231c04-5d7f-468e-8547-77587546734e.md) · *ft*
+- [Global beverages: dry World Cup will not hit growth](f4cbb3b4-32b7-4e0a-8e57-83b3f2b197b8.md) · *lex*
 - [What’s the flap about fans?](428241c3-e240-4a35-bcc9-0a1b2ef909c4.md) · *ft*
+- [Pearl Lam and Basma Al Sulaiman on their feisty, art-fuelled friendship](b8afaeb7-82a2-4fc5-aaef-decfd589a3a2.md) · *ft*
+- [Industrial strategy demands a new deal with the private sector](7a4e07e0-deb3-4ba9-b6ae-f75f961ad001.md) · *markets* (equities)
+- [Blood clot drug totally ineffective as post-Covid treatment, research finds](db1e6c05-b8bb-429e-8cbd-8ea0dde58bf0.md) · *ft*
 - [The UK government should stop doing stupid stuff](5a8d439b-da0f-41c0-9e6b-e857a75c2a30.md) · *martin-wolf*
+- [Did the US labour market cool in November?](894061f7-79bd-4d90-a2c3-fe0185af5663.md) · *ft*
 - [Labour to challenge ministers over Michelle Mone PPE contracts](0af34542-3a8f-4377-975b-68e633ec503b.md) · *ft*
 - [World Cup heralds final whistle for football greats](db8e4b81-9e40-46e3-bc44-7e1196171764.md) · *ft*
+- [Diphtheria spreads among Channel migrants dispersed from Manston](c83b4fb1-0a8c-4029-a226-79b7966343f1.md) · *ft*
+- [EU races to settle differences over level of cap on Russian oil price](43f61957-1978-4ec1-9d44-ff33e13faba8.md) · *markets*
+- [Global inflation likely to have peaked, key data indicators suggest](85498afc-43d3-4525-bee0-7ea7c6c05b34.md) · *ft*
 - [Shanghai protests: ‘We want everyone to hear our voice’](95352cdf-39b4-41a2-9c16-bc5dd13f96a4.md) · *ft*
 - [FirstFT: Challenge to Xi](b93c7774-c7ff-4d99-9812-4081bb2f1d97.md) · *martin-wolf*
 - [Politics class: Labour explores replacing House of Lords with elected chamber](479efa50-e86b-4a08-bd89-2bafe1d569b1.md) · *ft*
 - [Business class: How cricket-crazy Pakistan became a major football factory](ca3c6a1c-5ae1-40bb-9873-54ad84325444.md) · *ft*
 - [Economics class video — The Brexit effect: how leaving the EU hit the UK](58b6f2af-9171-46ed-97bd-4a4a0f7c0500.md) · *ft*
+- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](03366ec4-be87-4097-b0cf-d55b2c055d8c.md) · *ft*
+- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](12c2ae7b-8beb-4424-bfe0-7634647346f3.md) · *ft*
+- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](1c3b3482-85ac-4a25-be41-ba9629643dec.md) · *ft*
+- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](20a2cdf6-1ca9-49bc-a684-c47d4eafc547.md) · *ft*
+- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](56a0a7f2-f494-40d3-b640-59eb054869f9.md) · *ft*
+- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](594d50e4-f568-4570-8a80-1331d8f5c8a8.md) · *ft*
+- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](677fcd00-d1ae-4e41-a3c0-2f81fdd90853.md) · *ft*
+- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](703fa0f9-b009-45ca-9d7a-e84490efcc76.md) · *ft*
+- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](71c46901-630b-4115-a23e-8b719f7445f1.md) · *ft*
 - [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](92a16e45-c392-4138-8f31-16f44228c1c6.md) · *ft*
 - [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](9388c706-1536-457b-a0eb-9791c44bfa14.md) · *ft*
 - [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](93c2cd70-94ab-453b-895a-15b4f28ed294.md) · *ft*
+- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](95ba8469-d347-4c30-99d2-c07131832de0.md) · *ft*
+- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](a5489c6c-b0e5-42fa-a13a-8d58815fb4f4.md) · *ft*
+- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](b35112b6-3c32-49a9-8ae5-b7896cb2b247.md) · *ft*
+- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](b69f575d-0e0d-45aa-84df-b9212bb616af.md) · *ft*
+- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](bd5b587a-f2c2-4683-a95c-3c6243a7e2b1.md) · *ft*
+- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](c1cee7f2-cbc0-4f09-9e73-48c101a8ae1e.md) · *ft*
 - [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](ccd019e3-db15-413e-9b2d-df8079a8a93d.md) · *ft*
+- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](d50a7ddc-41f4-424a-81ec-90ccbf0f01ff.md) · *ft*
+- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](d70985d4-e9a3-4bd1-a600-1b9b87b3f099.md) · *ft*
 - [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](de9fe53c-6e33-41a8-8e68-77aa34f93706.md) · *ft*
 - [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](f0dbc4a5-b7b9-4d20-86d4-2fc5d5f85fc4.md) · *ft*
+- [Live news updates from November 28: China protests rock markets, Musk lashes out at Apple](fe4ace72-5ee0-4e57-aa5a-3ce286ebd9fe.md) · *ft*
+- [Geography class: Global floods and droughts will intensify sooner than expected, studies show](68fd93eb-109f-4d2c-8596-56ece50dc233.md) · *ft*
