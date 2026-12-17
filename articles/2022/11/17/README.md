@@ -1,13 +1,18 @@
 # 2022-11-17
 
-140 articles · [November 2022](../README.md)
+172 articles · [November 2022](../README.md)
 
 - [Letter: Nothing for the weekend?](2d4fc212-3456-4fa5-a673-44a530b5aa6b.md) · *ft*
+- [FT Crossword: Number 17,254](db0c2f47-8200-4a61-a3db-b949e48f2fbc.md) · *ft*
 - [Letter: The ash heap of history awaits acolytes of growth](4ae4fd61-130d-4e9a-a2bd-114e1268f4a7.md) · *ft*
 - [Letter: Crypto is heaven-sent for bad actors like N Korea](78c9efbd-04cf-42ef-8cd1-876a199b9a00.md) · *ft*
 - [Letter: Overseas students are more than a cash cow for UK universities](a18af755-d65e-451e-a5f1-fe8f0ac44a9b.md) · *ft*
+- [Letter: Ending the Covid patent truce should worry us all](d04df03a-46cd-460e-a6d2-8eeca196b72c.md) · *ft*
+- [France and Germany to fire up stalled fighter jet project](c9716512-268e-4346-8d6d-a811f8ce3b75.md) · *ft*
+- [Yale and Harvard law schools spark exodus from influential rankings](9923a954-c88b-4412-bc3f-ccefd3df439b.md) · *ft*
 - [Scaramucci’s SkyBridge bought $10mn of FTX token in return for investment](08370364-40af-4a1c-a85e-a9243be173c8.md) · *markets*
 - [Spat with Justin Trudeau upsets Xi Jinping’s choreographed return to limelight](2ea97930-72b7-4b47-96e1-3cbaf8bc2d05.md) · *ft*
+- [The curious case of Britain’s ‘missing’ banking jobs](986aa6b3-51c7-4124-8780-ddbc7e756f10.md) · *ft*
 - [Rishi Sunak and Jeremy Hunt double act takes centre stage](b24b5f5d-408a-476e-8ec5-1cb959a9f3d8.md) · *ft*
 - [FT business books: what to read this month](7641c4e2-6a6b-4a8f-ad6f-bb79fb4fa5bf.md) · *ft*
 - [Chemicals: core to a net zero future](b7da66dd-83df-421f-9f50-aa580cc6ae76.md) · *ft*
@@ -20,21 +25,28 @@
 - [Australia’s defence dilemma: projecting force or provoking China?](ec79d2a8-eafa-4048-a9b3-4befc20d8883.md) · *ft*
 - [Tech job cuts a wake-up call to Ireland’s economy](eec87770-44ef-45f6-b862-a8898068c50b.md) · *technology*
 - [Paolo Canevari’s Umbrian retreat](46e0881c-6a83-4e9b-9e85-efcffc733e26.md) · *ft*
+- [Brazil’s Lula joins leftist leaders pushing for change in Latin America](a06c83a0-b211-4fc6-9c41-e92e1860ba0a.md) · *ft*
 - [How to wear colour](aa185bc6-47e2-49b7-b1c1-297b2dd14b22.md) · *ft*
 - [US diesel and heating oil stocks scrape lows before winter](01e8347a-d2f4-4e30-9774-38b5aaa407fc.md) · *markets*
+- [Sign up for the FT’s Fashion Matters newsletter](be083513-52ec-4aa6-9336-3d18559a72a4.md) · *ft*
+- [Can Tesla investors claw back $56bn from Musk?](a755f169-e36b-4be9-845b-9ed5318cc4b9.md) · *ft*
 - [France challenges UK for title of Europe’s biggest equities market](db5d516a-4b35-4e85-8b02-4ddd73b48e0b.md) · *markets* (equities)
 - [Iraq reels from $2.5bn tax ‘heist of the century’](2f3067f1-fb59-4e29-a462-b8b9c12d86d5.md) · *ft*
 - [Political dysfunction catches up with Peru’s once stellar economy](5bd38a7f-2ed3-42c4-a405-a9c80a14d876.md) · *ft*
 - [World Cup: Gareth Southgate puts faith in England’s tried and trusted players](0b40a693-da76-4d4f-a787-e1204fbfffc7.md) · *ft*
 - [EY split threatens to weaken both sides of firm, say retired partners](53bd8a2c-39ca-4a08-9be0-d08944b6a20f.md) · *ft*
 - [How Americans ruined tequila — and the true believers saving it](57fb42b8-ebcb-4412-98cb-0f2982147816.md) · *ft*
+- [Trade should play its part in saving the planet](8e778156-15be-4804-b68f-8ba20e02e9a3.md) · *ft*
 - [Four of Madrid’s most mouthwatering menus of the day](c6f6f95c-260a-4103-bf9c-a03ca6c0007d.md) · *ft*
+- [Brazil’s Lula joins leftist leaders pushing for change in Latin America](aa42687e-3537-44cc-8ddc-2c53d8d8ce30.md) · *ft*
 - [Crypto broker Genesis halts withdrawals](0e66595c-4f9c-4cd8-b4fe-4b8ca7b049d6.md) · *markets*
 - [Show Me the Bodies — Peter Apps’ chronicle of the Grenfell deaths](e3be042f-f025-44be-9e6a-686a08409a9e.md) · *ft*
 - [Europe’s energy crisis increases risk of deindustrialisation](a047c53e-4d70-4862-af52-66f8905fbd1c.md) · *ft*
 - [Activision Blizzard games to go offline in China after NetEase deal falls through](2d3a2351-8c19-4e11-bf16-54d05a668840.md) · *technology*
+- [The US consumer is still spending](99ab9abe-00fc-433a-aff6-13f4131de155.md) · *unhedged*
 - [Australian stock exchange apologises for dropping botched blockchain upgrade](029dd01f-eaf5-493c-b195-299408b62469.md) · *markets*
 - [More allegations of Tory party bullying as Dominic Raab under investigation](0d682dba-3479-4b12-b244-7afbfd60a1a1.md) · *ft*
+- [Burberry to emphasise ‘Britishness’ as it targets £5bn of sales](a7095d29-8d93-4d0f-8b88-ca3dfda158f1.md) · *ft*
 - [Chinese city of Guangzhou struggles to rein in record Covid outbreak](55e8f2d6-f4a3-4ada-8b87-e4bbee697698.md) · *ft*
 - [Chips turn south and Ant seeks funds](fc584db1-0f1a-48eb-9d7a-8a61b72a8ae0.md) · *technology*
 - [Further reading](c33f2ea1-61a5-44af-87ea-6eede47cc25e.md) · *alphaville*
@@ -46,9 +58,12 @@
 - [Gaming group Embracer cuts earnings forecast and looks at spinning off units](121c749d-09c5-4c98-a07e-a12788bef7f2.md) · *technology*
 - [Royal Mail seeks to cut back deliveries to five days a week](abd60570-8125-4317-a3c0-d6b4539cc9ec.md) · *ft*
 - [It’s the economy, stupid (but not as we thought)](592e438d-b1ac-45a8-90e4-040b25732454.md) · *ft*
+- [Seiko’s lovable scooter watch](c9d55f3a-1aac-4b17-99ad-bc40a92c7804.md) · *ft*
+- [The Censor’s Notebook — an intimate exposé of totalitarian Romania](ca505da3-d0d5-403a-a495-e848ac441a11.md) · *ft*
 - [One-man states and companies are ruining the world](56cc6071-79fc-41e0-a30e-079a7afaf028.md) · *ft*
 - [The Last Chairlift by John Irving — a world of whimsy](3eeb1ec6-6809-4f83-8b3b-3cf2fb0d7230.md) · *ft*
 - [Saudi Aramco leads Riyadh’s $30bn investment push into South Korea](168a38a4-41d0-4bcd-98f2-58f7b1d62015.md) · *markets*
+- [COP27 enters frenetic final stretch](ea36b43f-30f9-40a5-9147-a41eba222bcb.md) · *ft*
 - [Andrew Forrest makes a bet on green reconstruction in Ukraine](0a3de155-dcf5-4c57-b17c-e48c00eabb88.md) · *ft*
 - [Kingdom of Dreams — the making of modern luxury as a ‘gothic fairytale’](f08ad56e-c730-479b-a4a0-e1c4235cad53.md) · *ft*
 - [Investors’ incrementalism lays them open to ambush](f75aa3c4-3611-4d9f-8033-b660c1c4c401.md) · *markets*
@@ -58,8 +73,11 @@
 - [Beware the proposed US crypto regulation — it may be a Trojan horse](3ae0bf36-24f5-44ff-8301-c90193ee3e2d.md) · *markets*
 - [Autumn Statement 2022: the chancellor’s speech in full](8af720e0-1946-4c42-8dcb-ee6ea679bbb6.md) · *ft*
 - [Jeremy Hunt unveils £55bn fiscal squeeze as UK economic outlook darkens](5daeca83-dc55-4371-bfe3-b20140cf1fe1.md) · *ft*
+- [The world according to SBF](be7b70a7-df7d-4304-a8c8-57a330ffae06.md) · *alphaville*
 - [New FTX chief says crypto group’s lack of control worse than Enron](7e81ed85-8849-4070-a4e4-450195df08d7.md) · *markets*
+- [UK markets take Autumn Statement in stride](e0606c19-a06a-4892-a4a3-507df3d13973.md) · *markets*
 - [Online calculator: how much is your pay rise really worth?](c0f03ded-f821-4e4d-a0b4-830be041fcac.md) · *ft*
+- [France to probe mishandling claims in Channel drowning](dc4490bf-9610-4d8e-9615-747032ae30a7.md) · *ft*
 - [Adler inflated balance sheet by €3.9bn and earnings by €543mn, BaFin finds](7672228f-551e-4ceb-bb95-5be31a7194a5.md) · *ft*
 - [Siemens: tech tactics are not priced into the valuation](b3da8860-852b-4a2a-aed7-efe4727ccf9e.md) · *lex*
 - [The FTX bankruptcy filing in full (updated)](c236d6f9-da5a-4da7-8dc8-5cd450dfe39d.md) · *alphaville*
@@ -73,9 +91,14 @@
 - [Three found guilty of murder over roles in downing of flight MH17](fa336186-8e3b-4c5c-8a55-ff1723ccf49a.md) · *ft*
 - [Stealth taxes, not wealth taxes](382e4091-1fd7-4acf-80cb-82f17b17838a.md) · *ft*
 - [FirstFT quiz: the week in news](8f129a60-0675-4cd8-821e-6d11141dc543.md) · *ft*
+- [UK electric vehicle owners to pay car tax from 2025](96b69444-b010-4029-9389-b447836d1aca.md) · *ft*
+- [Let crypto burn](ac058ede-80cb-4aa6-8394-941443eec7e3.md) · *alphaville* (markets)
+- [Autumn Statement: UK hits energy companies with new windfall taxes](d260cc63-e45c-4118-aab9-86ac39e92bfb.md) · *markets*
 - [The Menu film review — Ralph Fiennes savours the role of sadistic chef](3eaeec14-2b03-4856-81b2-ba338887ec9a.md) · *ft*
 - [Armageddon Time film review — a mundane New York coming-of-age story](52f7198d-f4f0-42fd-b622-c562c868bcfe.md) · *ft*
+- [The unintended memoirs of Paul Newman and Alan Rickman](8d53614c-d1ec-4571-a3fa-fff6d189dee5.md) · *ft*
 - [Bardo: False Chronicle of a Handful of Truths film review — Iñárritu puts himself in the picture](df3f0ba0-257e-4d89-b378-ce105399936f.md) · *ft*
+- [A Line in the World by Dorthe Nors — travels on the wild side](afec87a4-78b6-4d1e-a8db-6f6f8ee19196.md) · *ft*
 - [Aftersun film review — a masterful, nostalgic debut from Charlotte Wells](a7606f66-c0af-442a-a889-e80cbf660ead.md) · *ft*
 - [Jeremy Hunt returns to ‘fiscal orthodoxy’ in face of grim public finances](5608695a-ae0a-49bd-834e-78b473f754fd.md) · *ft*
 - [UK economy: Hunt prescribes shock treatment for patient capital](57c91d49-44f0-44db-b91a-e7aa70dee4cd.md) · *lex*
@@ -95,10 +118,15 @@
 - [Investment will be hit by Jeremy Hunt’s tax raid, businesses warn](f6134a7d-dd22-4aa0-9581-065d0cb9fa96.md) · *ft*
 - [The OBR horror show](4385c170-2126-4b8f-be89-94cff3a1fc01.md) · *alphaville*
 - [The Rishinomics growth plan is back — only worse](5b64d518-be0d-4b28-b4df-acff53fe41ee.md) · *ft*
+- [UK spends heavily to raise benefits in line with inflation](baddd81f-8e87-4457-85a2-4b1bcd483362.md) · *ft*
 - [A comfortable retirement is being sacrificed for many](27028cad-318c-4e7a-b922-ef09f36e548f.md) · *ft*
+- [The FT’s quick guide to the Autumn Statement](cdda3d56-4db1-40fa-8bf9-928f651170f7.md) · *ft*
 - [Germany warns of local oil shortages after EU ban on Russian imports](16a518df-44f8-4cff-a723-67143594a8b7.md) · *markets*
 - [UK to extend household energy support but curb help for business](103cff69-d867-4ba4-91b5-4979697bd050.md) · *ft*
+- [Hunt and Sunak are down to their last grains of hope](bd77887f-824a-46d3-a3ae-a526879fc7c1.md) · *ft*
+- [Wall Street banks fail to find buyers for $2.4bn in Tenneco debt](d1ffe9a4-25db-4204-a2e9-0d7e8398d223.md) · *markets*
 - [FTX: this messy bankruptcy will need years to work out](010a7b7e-da1b-4df2-a5e6-d39e7e7befb4.md) · *markets* (lex)
+- [‘Ordinary voters stuffed’: Rishi Sunak pins election hopes on tough Autumn Statement](91f0bdc9-d2c8-4e03-bb9e-4aa6e75cd2ee.md) · *ft*
 - [Jeremy Hunt offers no jam today and none tomorrow](549b15b0-2c7d-40db-aeaf-aa7c1bbf5448.md) · *martin-wolf*
 - [Bulb Energy bailout to cost UK taxpayers £6.5bn](2d19da21-b79f-4ee3-8c74-5c61abca7a13.md) · *ft*
 - [A dismal outlook for the UK economy](2be47c6d-ebe6-46c2-90b6-6cb0dfe89faa.md) · *ft-view*
@@ -108,9 +136,11 @@
 - [UK government departments face brutal spending squeeze after Autumn Satement](6a073e96-07a8-4c4a-b1ce-6737fc6e08ae.md) · *ft*
 - [Masayoshi Son owes $4.7bn to SoftBank following tech rout](4e709f78-48fc-4713-8904-cf1d8588116c.md) · *technology*
 - [Nancy Pelosi’s tenure as House Speaker is unlikely to be surpassed](5b68fd80-0a68-43bf-98e2-c436feca4c8a.md) · *ft*
+- [Democratic senators tell US regulator that Elon Musk has ‘undermined’ Twitter](8ade7dd5-6670-4451-a8a8-6b87805d3e81.md) · *technology*
 - [Trump Organization’s ex-CFO says he acted out of ‘personal greed’](a5fc8aae-e9d1-4add-be70-0c2ce3db6b3e.md) · *ft*
 - [FirstFT: The worst corporate collapse for 40 years](97d747c2-eec9-4fef-8ee5-168424331d9c.md) · *gillian-tett*
 - [Taylor Swift ticket sales cancelled after Ticketmaster overwhelmed](22551968-a546-4454-8a05-c3e256a78b43.md) · *ft*
+- [It’s time for tech founders and activist investors to get along](a1258a80-acd2-4f51-b5d4-af74fd56f5d7.md) · *markets* (equities, technology)
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](0c0f41aa-17e3-4f4b-aed3-cb1453d0e5ca.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](18d35346-caf0-4be7-bcdd-aea1b55d21cd.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](1c742c2f-200d-44a7-9099-8196d199ee63.md) · *ft*
@@ -126,6 +156,7 @@
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](66aadcac-9b00-41bf-99fe-51a28885e371.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](68715d8d-26c3-43db-92b0-6524977d5181.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](6be32f00-e3d2-4da6-b2bd-c4568bea1fa7.md) · *ft*
+- [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](79110fa1-7f01-429e-bb8a-748d1ba5c5a6.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](8178db2c-2777-40c1-942e-8200035d8d1f.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](89a24629-3879-470f-9ff4-be9f20080000.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](8f83c897-3298-434d-8489-e5bbe0b90ec9.md) · *ft*
@@ -141,4 +172,5 @@
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](e1371594-87b3-4f3d-898f-ce8f4e76e5d8.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](ebe8a819-e1cb-4029-8918-4b309dc63cdf.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](f03e905f-9093-4dda-92a3-4871ef00b523.md) · *ft*
+- [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](f76df70a-434e-4263-8dcc-7b146080511a.md) · *ft*
 - [Live news updates for November 18: Holmes sentenced to more than 11 years, Freeport LNG plant pushes back date](ff81e5b3-2018-4bbe-b3ad-5eb2f1aab305.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-11-01
 
-132 articles · [November 2022](../README.md)
+146 articles · [November 2022](../README.md)
 
 - [Letter: Toilet humour?](ecbaeac8-d26d-4813-96fe-e689cc9fd41c.md) · *ft*
 - [FT Crossword: Number 17,240](49bbe292-589f-4e1b-a390-5216e60670b0.md) · *ft*
@@ -19,7 +19,10 @@
 - [Mexico-on-Thames](521e2e3d-9543-45ea-8015-db8c4200a46e.md) · *alphaville*
 - [High interest rates? Time to get saving](ea589b55-bd30-427c-93ff-932e40aa72e0.md) · *ft*
 - [Climate tech to save the planet: How to keep flying](abf8907c-b0ca-4132-9aba-b387fa3c0bf1.md) · *technology*
+- [Lula’s comeback, Bolsonaro’s silence](558f2446-33a0-445d-a24e-85166a55265b.md) · *ft*
 - [How will we remember the age of cheap money?](1d2af214-caf6-4326-916d-b597577186c8.md) · *ft*
+- [Lula’s comeback, Bolsonaro’s silence](c35eae27-f635-48e8-b7f1-77b5dbdf3de5.md) · *ft*
+- [Crypto use for child abuse images doubling every year, says watchdog](993f4283-9fc7-4ec7-af77-ae27331961e8.md) · *markets* (technology)
 - [Banks prepare to hold $12.7bn Twitter debt on books until early 2023](d1879d0c-c52e-4f48-82f0-09458add4aee.md) · *markets* (technology)
 - [Portfolio-shielding active ETFs struggle to gain ground](5ace25fd-10fc-45e9-8926-760376b8d62a.md) · *markets*
 - [Germany struggles with its dependency on China](be082c77-1f9c-409f-86e8-eeb2bd9d1418.md) · *ft*
@@ -28,14 +31,17 @@
 - [Trick or tweet: Elon’s in charge now](de2505ef-322b-4c31-afa3-5e3f956c3742.md) · *technology*
 - [The retail poetry of Palace’s Lev Tanju](174b3efd-b0f5-4209-8ea6-b3fb1b03ee45.md) · *ft*
 - [Are you a travel ‘promad’?](aa62ed4b-5c14-4923-9aea-ac70d3071451.md) · *ft*
+- [Joe Biden fights to revive Democrats one week before midterm elections](ab8cbb48-4088-4a15-be4d-d00452af5bcd.md) · *ft*
 - [UK companies pay heavy price in creaking bond market](d8f503c8-ceb1-4f13-80da-7e596bf88e9d.md) · *markets*
 - [Giuseppe Eskenazi on five decades of selling East Asian art](8492d54d-f156-4ca7-ab5c-17a49aa4ea93.md) · *ft*
 - [Economists warn of deeper US downturn as Fed keeps up inflation fight](18cfa0e6-c10f-413a-96b8-cc6118e4e84f.md) · *ft*
 - [How to be a bear](34c513bd-d6d9-46a9-b909-125a95fbe4d1.md) · *unhedged* (markets, equities)
+- [China bars celebrities from endorsing products to boost ‘traditional virtues’](9102b795-f633-48da-875b-103e12cbdeb0.md) · *ft*
 - [Belgium under barrage of legal complaints for failing to house migrants](11a81c48-566c-482a-ae9b-39b3c3c3e559.md) · *ft*
 - [Climate tech to save the planet: How to keep flying](0ec30d7e-01da-4058-adc4-a1615753d679.md) · *ft*
 - [Take-offs and landings in US rateland](59268e17-2c5e-455d-80f2-acd7468c6a1a.md) · *alphaville*
 - [BP to buy back more shares after profit doubles to $8bn](f68de669-9e91-4aba-8fd4-9aa6eeae5886.md) · *markets*
+- [Further reading](c97e1be9-193d-47f4-94d3-3eb346ef106d.md) · *alphaville*
 - [Toyota profit plunges 25% on chip shortages and surging costs](092ad64b-eb3c-4e62-8a00-99153779808e.md) · *ft*
 - [US stocks dip ahead of Fed meeting](cef35c40-9f2e-4700-869d-282e8e81c729.md) · *markets* (equities)
 - [Immigration rhetoric without delivery won’t wash](a5d47d39-be3a-4606-8abd-132852d5ef51.md) · *ft*
@@ -49,6 +55,7 @@
 - [The surprisingly chilled bear market — credit edition](aa512f91-dd2a-4252-a540-3c018dd9fe01.md) · *alphaville* (markets)
 - [The original tick tock — the loudest trend in watchmaking](bc0696b3-37b7-453c-943f-9f9cc9f229fb.md) · *ft*
 - [Opec head: ‘Mixed messages’ are holding back energy investment](f3d5bccf-c15f-4ea1-a9de-e3a34d1f914e.md) · *markets*
+- [UK house prices fall in October as borrowing costs rise](7f2d77f2-4221-4b99-b939-373a70b1330c.md) · *ft*
 - [Uber passenger numbers surpass pre-pandemic levels](fe20a539-bd63-4cfc-8bb2-8d62c3d5be7d.md) · *ft*
 - [UK immigration minister admits asylum seekers are held for longer than law allows](3dbddff3-2e4a-481e-ba20-83f4d36e45ec.md) · *ft*
 - [Sustainable policy in turbulent times — a lesson from Italy](976f90ba-b05c-4673-b5b8-931a362ee0fe.md) · *ft*
@@ -71,14 +78,18 @@
 - [Kangaroo balls > crypto?](f74eae2e-b71b-48da-b10e-f006fc736ea8.md) · *alphaville*
 - [Hans Niemann in action again this week at St Louis](47ebf0b3-d04b-413b-a0c5-f77089b198cc.md) · *ft*
 - [Demand for US workers rebounds despite Fed’s efforts to cool economy](c2cc606c-3aef-4c1d-912d-d78da291d69f.md) · *ft*
+- [Norway’s Russian spy scandal should be a warning to all universities](92d17129-5ece-41fd-812d-c406b16a8831.md) · *technology*
 - [Children deserve better than this morass of poorly written books by celebrities](dc674b20-fd60-42d2-b589-5472274a55f3.md) · *ft*
 - [Morrisons to close more than 10% of McColl’s stores](92449162-b82b-46b6-97c3-a2cb2e266f0a.md) · *ft*
+- [Jair Bolsonaro vows to follow Brazil constitution without conceding election](00201127-baec-47e7-877e-60c18c64fbe5.md) · *ft*
 - [Home Office acted unlawfully over EU settlement scheme, court told](1dbdd209-864e-486e-ae91-b06924f09d03.md) · *ft*
 - [The Beirut bar-bookshop with a lot of bottle](59fb5e0f-1657-445c-a93a-dfac00824bea.md) · *ft*
+- [Italian corporates: Meloni’s turn to ride the not-so-merry-go-round](0a52bb10-7675-4119-b3dc-54f9acde5558.md) · *lex*
 - [Geopolitics is the biggest threat to globalisation](8954a5f8-8f03-4044-8401-f1efefe9791b.md) · *martin-wolf*
 - [US Supreme Court blocks Congress from obtaining Trump’s tax returns](cc231860-8ec9-48b1-b94b-b50db0e48ff1.md) · *ft*
 - [J&J/Abiomed: healthcare giant pays high price to bulk up on medtech](3be437f3-a4da-4ccd-a920-6e0be908a923.md) · *lex*
 - [Bank of England begins selling bonds as it unwinds QE programme](64e5dcdd-42a8-4013-a3bd-75a62cf8e6dc.md) · *markets*
+- [BP and Shell’s divergent tax bills highlight UK windfall flaws](a923cac1-cacf-4e8a-aa3d-a4fdac15e722.md) · *markets*
 - [US trustbusters: slaying of monster Penguin reflects mission creep](74484640-9d6e-459b-bdc8-dd9db1b63dc1.md) · *lex*
 - [Meta doubles down on its risky big bet](40f6f353-bfcc-4f24-bdac-8ed8195498e5.md) · *ft-view* (technology)
 - [UK spy chief warns of growing threat from ‘hackers for hire’](f5dd912e-b110-4c64-bebd-ca07185bf72e.md) · *technology*
@@ -88,6 +99,7 @@
 - [Musk outlines Twitter premium subscription plan for $8 a month](3c2b147a-864c-475c-8d0f-7f1dcf534e5a.md) · *technology*
 - [Denmark’s centre-left prime minister secures slender majority](0fa89b50-ae93-400f-9d95-ee2cfbfcdfad.md) · *ft*
 - [FirstFT: Netanyahu on cusp of comeback](99f6d50e-1443-48f1-ae1c-baea4618290b.md) · *martin-wolf*
+- [Benjamin Netanyahu’s rightwing bloc pulls ahead after Israel elections](e2b91dfc-c5a4-47da-aca8-03533beb36af.md) · *ft*
 - [Republicans slam Pentagon plan to pull permanent F-15 force from Okinawa](eef5faaf-cb2c-4d63-ba47-d3a772fc30eb.md) · *ft*
 - [Live news updates from November 2: Russia to rejoin grain pact, Fed raises key interest rate 75 bps](040dcf7a-36cc-4f3f-bc63-0b6cbbd1012b.md) · *ft*
 - [Live news updates from November 2: Russia to rejoin grain pact, Fed raises key interest rate 75 bps](0b80c58a-0ce1-49b8-addf-9047f9e695c1.md) · *ft*
@@ -127,7 +139,9 @@
 - [Live news updates from November 2: Russia to rejoin grain pact, Fed raises key interest rate 75 bps](d001fe7b-7357-44a6-bb13-6ef2ea7c980a.md) · *ft*
 - [Live news updates from November 2: Russia to rejoin grain pact, Fed raises key interest rate 75 bps](d8681fc3-ed58-40e3-a4c4-f60320c4b114.md) · *ft*
 - [Live news updates from November 2: Russia to rejoin grain pact, Fed raises key interest rate 75 bps](d95a1aee-acf3-4ad7-ac4d-3fee71e54e76.md) · *ft*
+- [Live news updates from November 2: Russia to rejoin grain pact, Fed raises key interest rate 75 bps](e18fabf5-1e84-4d27-8649-7428aba5fe3c.md) · *ft*
 - [Live news updates from November 2: Russia to rejoin grain pact, Fed raises key interest rate 75 bps](e7dc0db1-5611-4034-bde3-f61c2c1b1e46.md) · *ft*
+- [Live news updates from November 2: Russia to rejoin grain pact, Fed raises key interest rate 75 bps](ec314cb0-4755-4ca4-b4b8-9d824815aba6.md) · *ft*
 - [Live news updates from November 2: Russia to rejoin grain pact, Fed raises key interest rate 75 bps](f3b57f07-b390-43df-8130-65e70562d6d7.md) · *ft*
 - [Live news updates from November 2: Russia to rejoin grain pact, Fed raises key interest rate 75 bps](f4510c9c-6047-4aa5-b799-9f9d21f45153.md) · *ft*
 - [Live news updates from November 2: Russia to rejoin grain pact, Fed raises key interest rate 75 bps](f64e1edb-e298-426b-8780-dfc8e35ad176.md) · *ft*

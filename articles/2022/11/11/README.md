@@ -1,6 +1,6 @@
 # 2022-11-11
 
-142 articles · [November 2022](../README.md)
+152 articles · [November 2022](../README.md)
 
 - [Letter: When annual reports start to feel like ‘boardwashing’](cad08e3c-e225-425c-988b-a01ed9146d37.md) · *ft*
 - [Letter: The ghost of Marx still stalks Japanese politics](66117dc3-5aa0-4e62-a10d-e5e03bef02bc.md) · *ft*
@@ -13,10 +13,12 @@
 - [Elon Musk warns Twitter bankruptcy is possible as executives exit](85eaf14b-7892-4d42-80a9-099c0925def0.md) · *technology*
 - [Letter: Sir Evelyn’s quip about the NHS was so revealing](859cffaf-9346-4783-9439-ca8c4f4f849b.md) · *ft*
 - [Letter: Did Keynes borrow from Euripides for that quote?](4c187cbe-6b4e-46e3-b726-8045fc0ee4c5.md) · *ft*
+- [Letter: Inflation analysis fails to mention profiteering](8b131eb0-78a8-42ad-81ff-fece728dc9ed.md) · *ft*
 - [Trump and Murdoch’s marriage of convenience breaks down after US midterms](0c7da17f-59bc-4c0e-bec4-ef9e0e73fbbc.md) · *ft*
 - [Global carbon emissions hit record despite China slowdown](43ec935d-97e7-49fb-aeb1-edca183bec2e.md) · *ft*
 - [Indonesia’s president steps on to world stage as G20 host](5c3a481c-68a6-422a-9dd0-79009a6d2632.md) · *ft*
 - [Joe Biden’s student debt relief programme blocked by US judge](4121418d-a8c0-4e18-9cc8-319adb4e3111.md) · *ft*
+- [Letter: The free seat policy is one reason we’ll miss the ENO](c2e184d0-4ec5-4d1e-9100-00b3c506ab8a.md) · *ft*
 - [Letter: Memo to PM: science needs a long-term strategy](a5da3fcf-e248-4317-89ac-a28ac52557fb.md) · *ft*
 - [Letter: Banks must live up to their climate rhetoric](82039282-5acd-4b4c-b9e7-b4e0947c6267.md) · *ft*
 - [Managing the polycrisis era for executive pay](dd79647a-5399-43bf-bebe-ea3796df6c08.md) · *ft*
@@ -39,6 +41,8 @@
 - [What happens next to Britain’s Ukrainian refugees?](405b22b2-3b1f-499d-a794-e3a9d4326740.md) · *ft*
 - [Plight of Egyptian dissident Alaa Abdel Fattah overshadows COP27](d4d07560-1ef4-4858-916e-49c57710e4ff.md) · *ft*
 - [My week with Elon](9564167a-7f6d-4a49-9bb3-a98e7bf76207.md) · *technology*
+- [The crypto world must be made safer for investors and users](c79673b6-8475-4761-bae5-e5bc4e4d8b83.md) · *markets*
+- [Sam Bankman-Fried’s desperate dash for cash](9c475033-a2f1-405f-9974-bd00536f9000.md) · *markets*
 - [FTX founder’s mega mea culpa](61cdafc5-1d51-4aea-b533-35de119d1bbe.md) · *ft*
 - [IBM partners with new Japanese chip company to counter China](47282150-7c2e-49f5-8e9e-f61c3904e461.md) · *technology*
 - [Pandemic holds back fight against antibiotic resistance](5b2eb35b-5364-47c6-a1cb-57919ad72b75.md) · *ft*
@@ -58,6 +62,7 @@
 - [16 seasonal buys for dapper guys](db8aa421-e6d1-4ea3-96d8-9e37ed15f79f.md) · *ft*
 - [Jeweller Solange Azagury-Partridge: ‘Being glossy takes too much time!’](eada25f8-f5a3-4038-b9c9-766bb5b58323.md) · *ft*
 - [How to commission a portrait](464c51a5-953b-4888-bc26-731e4d1a0fe8.md) · *ft*
+- [17 foolproof gifts for fashionable men](8fa1660b-b08a-424b-bb0b-a33db31183de.md) · *ft*
 - [15 presents for the coolest women (and kids) you know](a6966cd7-557a-4129-a9a4-0b0c72133afe.md) · *ft*
 - [Women’s pains are still not being taken seriously](21366b6c-f986-4d27-89aa-f7fcd8c93f17.md) · *ft*
 - [13 gifts for gallivanting globetrotters](4574673e-a5b6-4db4-a759-623a75b39593.md) · *ft*
@@ -66,7 +71,9 @@
 - [16 presents for gardeners and craft lovers](300e7876-8981-43bf-98cd-07e95faa2f58.md) · *ft*
 - [Delle Pietre, a perfect palazzo in the heart of Rome](07a0d4cb-a9a4-4ecc-af51-fd7a812f3e17.md) · *ft*
 - [The HTSI holiday gift guide 2022](bf711a83-6550-4470-9ddf-f1a5a2132d18.md) · *ft*
+- [14 brilliant buys for beauty queens (and kings)](a5d437bc-42e8-4a2c-a73a-71bfc09b3275.md) · *ft*
 - [What’s on the HTSI editor’s Christmas wishlist?](d7d04830-6acd-4434-84b0-873a036cf809.md) · *ft*
+- [17 presents for festive foodies](acc720ba-fd6d-4cd0-97c2-0135e93f9fc0.md) · *ft*
 - [Global regulators circle Sam Bankman-Fried’s FTX exchange](79b6f14c-110a-4c66-82e2-286003c34717.md) · *markets*
 - [Childcare is broken: even a three-year-old could tell you](0a55aeb4-1f12-47b6-8582-2d025b1891d0.md) · *ft*
 - [SoftBank hit by $10bn loss despite Masayoshi Son’s defensive pivot](6a28c9ff-7d99-4669-93c6-c35b52c3d4c1.md) · *technology*
@@ -87,9 +94,11 @@
 - [Why the media got it wrong again](ecbdfb1c-91d6-4bad-bd74-764770ce5cda.md) · *ft*
 - [Angela Rayner: ‘Normally I say, “play the ball not the man”. But Boris was literally the ball and the man’](ec7bf67e-5261-41a2-a9a1-c4581d471b87.md) · *ft*
 - [Borders are holding the world’s eight billion people back](06910e49-accc-4e20-90dc-a3755872b54b.md) · *ft*
+- [FT Cryptofinance: Crypto’s Lehman moment](a4d31278-a5d9-4a02-a169-4996f4a8e8f8.md) · *markets*
 - [Binance chief Changpeng Zhao warns of ‘cascading’ crypto crisis](0fa4f3b6-213c-4e76-bcd9-fcf184a264a2.md) · *markets*
 - [Stock markets: US inflation’s apparent peak has bulls running](eac71437-8873-402d-9da6-9efc31d5fd9e.md) · *markets* (equities, lex)
 - [Jeremy Hunt leads chastened Conservatives back to ‘Treasury orthodoxy’](e840d2a7-b5a1-4bd7-9c2f-43d7587d9f19.md) · *ft*
+- [Sam Bankman-Fried’s $32bn FTX crypto empire files for bankruptcy](afe56c4e-2d68-457e-bbb2-476752d5f02e.md) · *markets*
 - [Shortcuts: cycling across Antarctica and Battersea Power Station’s first hotel](135b4a1c-63a0-4e94-8ad9-e4dec01cae36.md) · *ft*
 - [Exhilarating William Forsythe shines brightest in English National Ballet triple bill](ddc9dac8-d833-4ba3-bc70-97dd6ba39236.md) · *ft*
 - [Like rats fleeing a sinking ship . . .](677809df-274b-4bf9-8e02-62ce7eee5be5.md) · *alphaville*
@@ -140,6 +149,7 @@
 - [London Metal Exchange rejects calls to ban Russian metal](e9b2a837-2160-43cc-a4b8-c12b7dc1dbf3.md) · *markets*
 - [Changpeng ‘CZ’ Zhao, crypto’s ‘corporate raider’](d7980d58-b24c-4948-ab59-8199d16052b6.md) · *markets*
 - [American democracy surprises us all again](f8ee609a-53c4-4917-89ee-175178df6003.md) · *ft*
+- [‘Winter feels a scary place’: Bolton hospital braced for zero capacity](9d4eb83f-0466-4f34-a4d4-157bb0fd534a.md) · *ft*
 - [The real reason to get off Twitter](8a040159-502d-491d-8ad3-2200609dae71.md) · *technology*
 - [Ukrainian army recruits join British boot camp to prepare for combat](bb8c700c-07d1-438c-91a5-6744cb0be6bc.md) · *ft*
 - [Peter Kay, parochialism and post-Brexit humour](01e32527-ba05-429d-a3e1-132406959cc7.md) · *ft*

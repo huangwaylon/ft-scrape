@@ -1,6 +1,6 @@
 # 2022-10-30
 
-76 articles · [October 2022](../README.md)
+78 articles · [October 2022](../README.md)
 
 - [US-China decoupling ‘expensive’, warns Japan chipmaker executive](423a9a81-193f-4b3b-9a0a-bfea3da641d7.md) · *technology*
 - [More than 150 dead in crush at Seoul Halloween celebration](a9a7cfc0-fa9a-444a-a1f9-0d096943b066.md) · *ft*
@@ -39,6 +39,7 @@
 - [Geography class: World on track for up to 2.6C temperature rise by 2100, reports UN](1ffbfee4-5595-45fc-bc1a-f8471c7330d7.md) · *ft*
 - [Capital spending and investment zones face cuts in UK fiscal plan](5d6a0962-3592-4f55-b5bf-afb08fd7b70c.md) · *ft*
 - [Northern Ireland’s power-sharing system is ‘not fit for purpose’, says Irish PM](e73205b7-669b-4076-a6ab-9e482b8e6f23.md) · *ft*
+- [FirstFT: Lula completes triumphant comeback](f0cb2e66-9aa1-456c-8482-7ed1001543c2.md) · *ft*
 - [Correction: Credit Suisse](a426e1e7-7b6e-491d-bbbb-542de81ae74e.md) · *ft*
 - [Lula wins Brazil presidential election in historic comeback](979d9f22-eb96-46a8-a8c8-31e1cb452091.md) · *ft*
 - [Lula’s comeback is latest triumph in a life spent fighting adversity](83e6448e-751f-438f-b635-f5854b97cce0.md) · *ft*
@@ -76,5 +77,6 @@
 - [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](d9c63516-e609-43f0-8197-dfd8c132b518.md) · *ft*
 - [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](dd127b07-1553-4321-9ce9-24a1cd99c3b7.md) · *ft*
 - [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](eb46a157-42fa-41d1-902e-748d8083f0a5.md) · *ft*
+- [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](f8bcf4d2-9e0d-4ba7-940e-d091b8d5e6d2.md) · *ft*
 - [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](faa783de-32a9-41c1-8b73-2e2b6238cc07.md) · *ft*
 - [Live news updates from October 31: Russia suspends grain deal, Eurozone inflation hits record high](fb01deaa-9652-428d-8d7d-e15f50f84599.md) · *ft*

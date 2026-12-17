@@ -1,16 +1,18 @@
 # 2022-11-26
 
-32 articles · [November 2022](../README.md)
+35 articles · [November 2022](../README.md)
 
 - [FT Crossword: Number 17,262](5b9506fd-bfe9-4031-b6fa-333fd6751fad.md) · *ft*
 - [FT Crossword: Polymath number 1206](2fd4c24c-e4b0-451a-be62-e1bfa1b813f6.md) · *ft*
 - [Sunak’s short honeymoon](1d96c2ea-1316-4b65-926f-3f5963c35811.md) · *ft*
 - [The Louvre proves there’s still life in still lifes](6e324c01-4e2c-4de0-a481-fed9eb9e0939.md) · *ft*
 - [Something for the weekend: Succession edition](b8089442-c083-4595-ba7c-4f3f7b8eb8c1.md) · *ft*
+- [Poet Anthony Joseph on the challenge of ‘explaining life and existence in words’](eebee3df-dccf-4d67-8798-87042ae19f8b.md) · *ft*
 - [Miami nightclubs mourn absence of high-rolling crypto entrepreneurs](68ca53f4-50e1-4607-8b05-a8801d8b1cb5.md) · *markets*
 - [Anna Shaffer’s insider’s guide to London](b6c1f074-ec21-4329-b27e-dc842be7dbd9.md) · *ft*
 - [Taylor Swift is perfect at the three-minute Spotify song](afdd5bfe-c5ae-411c-900f-8c5eab846944.md) · *ft*
 - [New York in the slow lane — across the state by bike](b6da76fb-073e-4ed8-acc5-69a88a2c7ff0.md) · *ft*
+- [Hebe de Bonafini, activist, 1928-2022](ebdfa6e0-eb64-44da-9a7e-e672c3b26c30.md) · *ft*
 - [Gianni Infantino, global football’s unrepentant boss](81f2f802-36e4-4eff-8023-8d7b94ef90be.md) · *ft*
 - [FTX failure can play to the advantage of the old guard](b29b6f0e-0b4e-4d62-8b0a-4591db1af50c.md) · *markets*
 - [COP27 delegates rubbed shoulders with energy executives ready to cut deals](3fe55c62-9e51-40fc-9b26-77b14d741fae.md) · *markets*
@@ -33,4 +35,5 @@
 - [Catastrophe reinsurance set to soar after year of extreme weather, industry warns](cddcae5c-2783-4b40-9715-06104774248a.md) · *ft*
 - [Scotland’s island communities can count on Loganair despite sale plans, says boss](0234bfdc-ce44-4e1d-955c-5afc899268df.md) · *ft*
 - [Twitter’s $5bn-a-year business hit as Elon Musk clashes with advertisers](126219c4-5ac0-4c8b-996c-307c24a4cd61.md) · *technology*
+- [Scotland needs an offshore energy revolution](ddeac5b0-cd74-43f0-83bb-36b152b00286.md) · *ft*
 - [Chevron to resume Venezuela oil production as US eases sanctions](5bb62f19-a7c6-4e0d-9c6e-26fa50632cbb.md) · *markets*

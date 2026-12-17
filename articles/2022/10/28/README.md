@@ -1,6 +1,6 @@
 # 2022-10-28
 
-138 articles · [October 2022](../README.md)
+142 articles · [October 2022](../README.md)
 
 - [Shanghai business optimism hits record low as Covid controls linger](9e90d94a-030e-4e2b-92c7-9f4ef90b0986.md) · *ft*
 - [Elon Musk closes $44bn deal to buy Twitter](b429b624-bf82-4ccd-bf69-b75055403952.md) · *technology*
@@ -24,6 +24,7 @@
 - [Rich People’s Problems: Am I barking mad to pay for pet insurance?](af0ded3e-158c-4678-a1ce-a67256db4d06.md) · *ft*
 - [Five of the worst ETF first-year performances are crypto-related](fcddbf21-5a04-489d-8ba4-8ae555a44a5a.md) · *markets* (equities, technology)
 - [Marks and Spencer bets on property shake-up to revive its fortunes](c36f10d4-3b30-48f7-9762-8800ac040d9c.md) · *ft*
+- [Lebanon and Israel agree maritime deal despite decades of hostility](d3cb1acb-9824-431c-b6fd-55119ce93d0a.md) · *ft*
 - [Faith, Hope and Carnage — Nick Cave on life and loss](129bf65d-8da3-4312-87ff-ea738d9a8460.md) · *ft*
 - [Mortgage shock: what next for embattled borrowers?](2cd121cb-1e6b-4d35-9cd3-609a51b9ef8b.md) · *ft*
 - [Brazil’s high-stakes election goes down to the wire](9a2d1bca-5d91-4b55-b7ec-763815785c35.md) · *ft*
@@ -49,6 +50,7 @@
 - [Brazil could save 2022 for EM fund managers](1edfd86d-0628-40a1-a919-2afaeb3aaf51.md) · *alphaville*
 - [Further reading](fbaa7830-aed4-4eb2-9ef9-4b0dc0fac98c.md) · *alphaville*
 - [US stocks close higher for second straight week despite Big Tech bruises](80d02418-7796-41ef-95fc-50e3703e181c.md) · *markets* (equities)
+- [Sunak’s risk and reward of bringing back Braverman](e173f3aa-dc27-49d5-bf5c-eadf62a9039f.md) · *martin-wolf*
 - [Oyuna Tserendorj on the wide-open magic of Mongolia](5add7f6f-1a78-4cf3-9316-aead9e56e6e3.md) · *ft*
 - [Castello Sonnino, the Tuscan retreat blessed by Gucci](4a583541-413c-49fb-9a9e-1f8315e6627b.md) · *ft*
 - [British Airways owner IAG’s revenue returns to pre-pandemic levels](ebac1fdb-56bb-4425-a7a7-e1f8eace42d3.md) · *ft*
@@ -104,10 +106,12 @@
 - [The Fed’s dilemma: how long to ‘keep at it’ on inflation](55a8b198-4f48-4eb4-b446-0e6166608e4a.md) · *ft*
 - [Big Tech blues: investors turn sour over runaway costs](6c7cf0d3-c78c-4daa-9029-1f7c45f7708d.md) · *technology*
 - [Exxon/Chevron: energy stocks still have gas left in the tank](cce3e893-ebba-459d-91b6-13f3f3e01275.md) · *markets* (lex)
+- [BDO auditor fired for altering files earmarked for inspection](8103bd0d-26d3-4a1a-9fce-e3f729363567.md) · *ft*
 - [The HTSI Travel issue 2022](8922063a-c68d-4424-a4dc-2f64105e905e.md) · *ft*
 - [Get on the case with the best travel kit](bd632af0-607a-47fe-8b9b-dbcf5682975c.md) · *ft*
 - [Great escapes for the autumn season](b695104e-ac82-45b3-970e-d14c13cd3d76.md) · *ft*
 - [Sunak pushes for deal on Channel migrant crossings in first call with Macron](1e4549d2-a2f8-4b38-a4e6-231693c8a13a.md) · *ft*
+- [Sunak examines U-turn on revenue cap for low carbon electricity generators](77e90941-6ee3-40aa-9793-42b5e0e27040.md) · *markets*
 - [Musk becomes media baron with Twitter deal amid Big Tech sell-off](c8661eb8-d472-4ce0-a192-3535e13df110.md) · *markets* (technology)
 - [Who killed the social media ad boom?](0abf4840-2f5a-4eae-8414-1dfda77750b0.md) · *technology*
 - [Correction: French Laundry restaurant](8fe9c0b6-a172-4501-a879-031d67474881.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-11-07
 
-127 articles · [November 2022](../README.md)
+130 articles · [November 2022](../README.md)
 
 - [FT Crossword: Number 17,245](62cd3099-91d7-4217-9144-1ea36d0ca9cb.md) · *ft*
 - [Letter: More action, fewer words needed to plug skills gap](e069e1fe-0e0b-41cb-b502-b78d2366f220.md) · *ft*
@@ -83,6 +83,7 @@
 - [Ithaca: oil and gas explorer is making big promises from little Britain](8171b324-3fd1-4ba9-a47c-8be338ec6582.md) · *markets* (lex)
 - [It’s swing time for accessories](5919c07c-6b2f-4bee-a301-9dadc345a750.md) · *ft*
 - [Walgreens affiliate in $9bn deal for doctors’ group Summit Health](13d12b6e-6f78-4511-9a8a-e25d209cf4a2.md) · *markets*
+- [Donald Trump teases future presidential announcement on eve of midterms](df0c8b80-b88c-4761-84cc-d306a3648988.md) · *ft*
 - [US secures conviction in historic crypto dark web fraud case](fb95f044-a340-4901-9553-a7eaa58014e2.md) · *markets*
 - [The battle to put climate change before war and inflation](c9b51e86-04f3-46e8-a6b2-27b6850e0e1b.md) · *ft*
 - [America’s chip controls on China will carry a heavy cost](499b444f-74db-4596-8d89-4520ec3369b8.md) · *ft-view* (technology)
@@ -101,6 +102,7 @@
 - [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](112a7259-6738-43e5-bde0-30efa9ee169f.md) · *ft*
 - [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](15d98959-b764-4c6f-993a-620b6e27e76f.md) · *ft*
 - [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](16fe16c3-01c5-4643-b8db-8621350fc151.md) · *ft*
+- [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](1c76a27f-3d36-4c64-ab2b-ffc8c1a59183.md) · *ft*
 - [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](223f348a-b5d6-4634-a9c3-f66bc9ce02f1.md) · *ft*
 - [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](249472b0-c3c0-4be7-bfa2-4659754af7f8.md) · *ft*
 - [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](3087c2da-856b-432d-b1fa-fcbefe4c1362.md) · *ft*
@@ -128,4 +130,5 @@
 - [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](ebd841ed-63f0-432b-8030-01d7921fdc7a.md) · *ft*
 - [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](f07a815c-ef97-49f2-afff-3ec740b17bfd.md) · *ft*
 - [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](f28ffe7e-0aa2-45d6-8bb7-bb8d025adc5f.md) · *ft*
+- [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](fa377954-a909-4e37-80de-e5a1a4e8fc46.md) · *ft*
 - [Live news updates from November 8: Brussels to probe Microsoft’s Activision buyout, US voters head to polls for midterm elections](fd779ab9-367e-4f26-be73-88a6e9590547.md) · *ft*

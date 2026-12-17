@@ -1,6 +1,6 @@
 # 2022-11-19
 
-33 articles · [November 2022](../README.md)
+34 articles · [November 2022](../README.md)
 
 - [FT Crossword: Number 17,256](78a29302-15d9-4745-a85e-5a8ec765bcec.md) · *ft*
 - [‘I want to be doing this when I’m 80’ — BrewDog chief James Watt](c9ff18e2-73a1-427a-97a6-eb72552926c9.md) · *ft*
@@ -32,6 +32,7 @@
 - [Republicans split over strategy after US midterms disappointment](93ae1a82-3113-44e0-8c0f-9750075c5230.md) · *ft*
 - [India’s Reliance has ruthless Retail ambitions](8ea40bfa-dfe9-4513-877a-884777438940.md) · *ft*
 - [European World Cup teams to defy Fifa with rainbow armbands](e620c549-558b-425e-a9d1-fe83376362fb.md) · *ft*
+- [New FTX chief says crypto group will pursue reorganisation or sale](ecc6f488-f17d-4e0d-ab38-984d3e3ef5d5.md) · *markets*
 - [Labour is committed to maintaining financial stability](8e665812-0dfd-47c1-8ba7-f6181f9ee855.md) · *ft*
 - [BP praises Biden climate law while expanding US shale operations](e6dd54fe-bf24-403d-a909-db4981da3eae.md) · *markets*
 - [Ex-Bundesbank chief Jens Weidmann set to join Commerzbank](595a5c6a-b65c-4569-a9b8-ec61f5db6779.md) · *ft*

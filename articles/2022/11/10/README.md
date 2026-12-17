@@ -1,6 +1,6 @@
 # 2022-11-10
 
-150 articles · [November 2022](../README.md)
+158 articles · [November 2022](../README.md)
 
 - [FT Crossword: Number 17,248](605187c2-c887-47fc-b080-777dd1ec5be1.md) · *ft*
 - [Letter: When Pentland Mahaffy is mistaken for Keynes](d6c3bfa4-581b-4b70-b758-ac6d4fd3e167.md) · *ft*
@@ -18,6 +18,7 @@
 - [Republican red wave fails to materialise in US midterm elections](24da67e8-f7e2-4b00-b889-7c20460a5c53.md) · *ft*
 - [Green groups fear EU chemicals reform is ‘off the agenda’](1be73149-86b8-4639-8f18-700a82e0b65d.md) · *ft*
 - [German chemicals giant stockpiles coal to keep producing](deb32ffc-05d2-4171-8569-cb9b9ee93300.md) · *markets*
+- [US stocks record best day in over 2 years on cooler inflation data](c90f6775-28ff-4bcb-b36a-7b01d5672403.md) · *markets* (equities)
 - [Death of a soft-landing salesman](d52fc13f-ab17-4143-9806-00732d02df88.md) · *alphaville*
 - [Paul Allen’s art collection fetches record $1.5bn at auction](27df38a4-0e7b-45ab-827f-bd530689304a.md) · *ft*
 - [The next chapter in children’s picture books](4e0de340-415e-4bb9-bbfd-9c40c4777a18.md) · *ft*
@@ -32,11 +33,13 @@
 - [Ghost Music by An Yu — a haunting rite of passage](58be6dee-19d3-42c8-9db7-152bd7023a0a.md) · *ft*
 - [Mood shifts on gene-edited crops as droughts and wars bite](337ba132-cc33-42a9-9df3-cd53114200bc.md) · *ft*
 - [Fund managers sound alarm over fragmenting regulation](f8580286-82e0-403e-9828-d5c063728d1f.md) · *markets*
+- [Podcasts to help the pocket](27963145-4a17-481e-be91-9e771b5453ab.md) · *ft*
 - [Spyware affair tarnishes Greece’s restored image](dea354b8-fbeb-4a06-bbaf-833fa8134605.md) · *ft*
 - [‘It’s all about abortion’: how women clawed back ground for the Democrats](e79d0a5b-0590-4d68-9b8e-9697b716bcc1.md) · *ft*
 - [When American ideologies collide: James Graham on his play Best of Enemies](90a535fb-d96d-4281-818b-63f72fecbf0f.md) · *ft*
 - [US inflation cools to lowest level since January](1d93c771-ee91-40a6-a878-be120d59f43c.md) · *ft*
 - [How the unlikeliest World Cup ever came to be](669d442e-3274-4a79-a58c-e1ca282c1d84.md) · *ft*
+- [Military briefing: how Russia’s Kherson retreat changes Ukraine war](396db8b9-87c3-4b31-8b78-3c14ffcba3a7.md) · *ft*
 - [US midterm elections: what we know so far](326c3559-7d88-41fd-af19-79ddffa15526.md) · *ft*
 - [Psychedelics and business could make for a bad trip](4da607e4-c2af-4002-ab96-cfe79269aff2.md) · *ft*
 - [US midterm elections: what we know so far](18e1a822-f6e6-4eb3-a166-43387700cd1c.md) · *markets*
@@ -71,6 +74,7 @@
 - [WeWork to close offices in cost-cutting drive](7e01ed7b-3ce3-485b-9b4d-e64acd165cf7.md) · *ft*
 - [Making Modernism at the Royal Academy — the female artists freed by Expressionism](89127c3d-83d7-4872-a0bb-bc711d8506a8.md) · *ft*
 - [Politicians must shout about the benefits of skilled immigration](927cf298-b6db-4002-9939-8beb5a3e5dea.md) · *ft*
+- [EU proposes curbs on brake pad pollution to reduce auto emissions](216f95ca-d500-42bf-b67c-30c05722dcf3.md) · *ft*
 - [Top five Aveva investor to reject Schneider’s ‘opportunistic’ takeover bid](23a27aba-9121-484c-849c-2f9ebc96f178.md) · *technology*
 - [Co-op Bank targets acquisitions after profits surge](ca3aa802-af48-42aa-9fd0-791d5b1d010a.md) · *ft*
 - [The Song of the Cell by Siddhartha Mukherjee — what makes our cells tick?](e2f64430-6be3-443c-bac7-4d570a01e471.md) · *ft*
@@ -110,6 +114,7 @@
 - [FTX’s $8bn crunch exposes a dog-eat-dog cryptosphere](bb2c5b09-692e-410c-a86f-a6f8d825aa84.md) · *markets* (ft-view)
 - [FTX: Wall Street might cover the liquidity issue but not its insolvency](3dd8c4e3-4e93-45f6-925f-847697b5b4f4.md) · *markets* (lex)
 - [Charity watchdog warns Oxford college over cost of feud with ex-dean](e13a3a40-1a1d-4de4-90c4-c4f529061e1f.md) · *ft*
+- [FTX assets frozen by Bahamas regulator as crypto exchange fights to survive](c6658ce8-26a3-4580-9e64-6083a7d35eca.md) · *markets*
 - [Is the UK heading for another ‘winter of discontent’?](1a7b0ef7-d3be-4af6-b393-27900366bd40.md) · *ft*
 - [Rio Tinto’s bid for Turquoise Hill hits snags](979ef045-f917-407e-bce7-c1ba7ff63ece.md) · *ft*
 - [JPMorgan’s “transitory” intransigence](cc669d55-2c58-4b52-ae62-edafd9f3657d.md) · *alphaville*
@@ -144,11 +149,14 @@
 - [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](7dc80aa0-07d5-4dee-9e6a-81029e68ce0d.md) · *ft*
 - [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](811abf72-256c-4dbb-8820-0e3a46b16618.md) · *ft*
 - [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](931550d3-db2c-4c56-8277-b581afe409da.md) · *ft*
+- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](a523c49c-de89-40df-b978-4f8d10f76751.md) · *ft*
 - [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](a92415a9-2554-4b70-b35e-da1642b564d9.md) · *ft*
+- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](aefdfbd2-50de-4ed2-a7ca-8bb853fc0955.md) · *ft*
 - [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](b55d21a7-969d-42b4-9e59-ddaa2f6ca6a8.md) · *ft*
 - [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](bfe4ce11-2008-4282-932c-e9a471beb58f.md) · *ft*
 - [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](c9bf73e3-b245-49df-b51e-bf1d894937f4.md) · *ft*
 - [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](cd5dad26-d94e-49ce-8fe8-6fc231289845.md) · *ft*
+- [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](d10fbebb-bf0b-43a7-b92a-5347e8ea55ac.md) · *ft*
 - [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](d61f4a65-6eb9-44f3-9b06-e5fc73e15263.md) · *ft*
 - [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](e2ab6280-88a5-43b6-9325-5be3883a2417.md) · *ft*
 - [Live news updates from November 11: FTX files for bankruptcy as CEO quits, UK economy shrinks](fb7a99c6-bc4c-4b2b-acad-071c8817f8e9.md) · *ft*

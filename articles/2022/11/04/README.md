@@ -1,6 +1,6 @@
 # 2022-11-04
 
-172 articles · [November 2022](../README.md)
+173 articles · [November 2022](../README.md)
 
 - [Letter: Sunak is no stranger to the profound economic crisis](cf244203-9a72-4049-a0d9-af9bf82a9d97.md) · *ft*
 - [Letter: US midterms: bootstraps vs state dependency](3ec2963f-0fe6-48c0-8dfa-62013f58d8f7.md) · *ft*
@@ -136,6 +136,7 @@
 - [The stark message of the US midterm elections](19f189b0-7a0e-4af8-8259-665c7396f05e.md) · *ft-view*
 - [US jobs remain resilient despite high inflation](acdb4ce5-02a0-49fe-8807-e15d748c7c42.md) · *technology*
 - [Coinbase: ‘Tradfi’ earnings cushion blow from crypto slump](53d1bc81-3768-42fc-85a6-19cc16efae8a.md) · *markets* (lex)
+- [UK dividend tax: Hunt for revenues turns to the better-off](6699a74f-496d-4d06-877d-0e1493c6b7eb.md) · *markets* (equities, lex)
 - [Prime property’s movers and shakers](2bc70f62-2d9d-4acb-969d-6aead0fd2233.md) · *ft*
 - [How the art salon came home](11e571d0-f053-42c2-be71-1cbd54c4e891.md) · *ft*
 - [Peter Marino: ‘It might be easier to talk about what I don’t collect’](e594f07b-2d07-42b9-8eb1-452f37849f38.md) · *ft*

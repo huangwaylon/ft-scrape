@@ -1,6 +1,6 @@
 # 2022-11-20
 
-69 articles · [November 2022](../README.md)
+81 articles · [November 2022](../README.md)
 
 - [Tech start-ups tap into Australian minerals sector’s need to decarbonise](73fa3e29-4574-4346-a98e-59782ba9fff9.md) · *technology*
 - [Sony-Honda venture plans to tap entertainment prowess for its electric cars](ab89a541-4e92-4a0b-937a-4230947eabdd.md) · *ft*
@@ -44,6 +44,7 @@
 - [Week Ahead: Biden talks turkey](b54df7ab-64ff-4e19-9676-533d39dbe480.md) · *ft*
 - [Climate talks fall short on the most crucial test](38368957-19e6-467d-9969-4dbd71f835d1.md) · *ft-view*
 - [World Cup daily: England attack faces early test against Iran](7a3f2f05-5fc5-4edb-b832-f7a5cb924787.md) · *ft*
+- [FirstFT: Iger returns to Disney as Chapek ousted as chief executive](6a1a807d-4f47-43d2-810e-552b0b1dfa55.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](06f75aa7-7b89-4c3f-a1b0-2bc549ed6343.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](107b3d51-0c18-4e1f-89ed-1dacedb1210d.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](12a99896-d2b4-4770-b3a8-d4da0e85dd4c.md) · *ft*
@@ -58,14 +59,25 @@
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](50372b8f-4995-4458-a0fd-82438eb00058.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](632fc544-313f-44ac-bd9a-cb6aa094f611.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](641f07de-780d-4124-9283-ea8c974a3bbd.md) · *ft*
+- [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](662e54d6-ee61-4960-b935-2946dcff7584.md) · *ft*
+- [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](712b8bdb-65ba-4e4c-aba8-2c6b48a22a3f.md) · *ft*
+- [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](7761120b-2820-4be3-b813-c31c5e39d280.md) · *ft*
+- [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](7d4a82c4-35e5-48a6-b1de-a904d1cb1633.md) · *ft*
+- [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](8089e0cd-e27a-457b-b143-ee1ae3cd7f57.md) · *ft*
+- [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](87bdbad0-b3f5-43f0-86d5-dd3c69f6b002.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](932e059b-74b7-40b4-9b82-2c7fe39315ba.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](95bb7122-8144-4763-bfd2-1964efbf7213.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](995e2960-5360-4962-ac5e-52e514aac50a.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](9f4f8c2e-1613-4185-b114-c40423918b19.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](a5fcb5ea-0b60-474e-9b57-0fc0275b05f3.md) · *ft*
+- [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](b7a00636-9783-40d5-afc0-b939c66c8eaa.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](b7e70173-1732-4008-8390-f11b3684faed.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](b981ee11-b686-4742-bc16-a4dc21eb40a5.md) · *ft*
+- [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](bd65d55d-e406-4f3e-80df-da2a7efa3b1b.md) · *ft*
+- [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](be8bde3a-cebd-4c02-93d2-246da66aa528.md) · *ft*
+- [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](c1926917-52c0-4ad1-9213-adf0dd304c81.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](d3259440-b317-476c-acbb-3d761ad28c52.md) · *ft*
+- [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](d6db0b58-6387-4821-887b-fa40e0ad04da.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](d7ce268f-e582-48b9-9bdf-14ebc19aeee8.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](da647669-1d63-4a6c-a526-6d2ef9164377.md) · *ft*
 - [Live news updates from November 21: Iger replaces Chapek as Disney CEO, DOJ accuses two of $575mn crypto fraud](ea98a3c3-9330-4a68-b98b-926a87c71a74.md) · *ft*

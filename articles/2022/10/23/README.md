@@ -1,6 +1,6 @@
 # 2022-10-23
 
-96 articles · [October 2022](../README.md)
+97 articles · [October 2022](../README.md)
 
 - [Red Bull co-founder and F1 team owner Dietrich Mateschitz dies at 78](e2688798-6a16-4930-a989-e9b47220fa3a.md) · *ft*
 - [AmorePacific shifts cosmetic sales focus on US and Japan](405c8cfd-3de4-4550-9ec5-0c4e9fb5b9fb.md) · *ft*
@@ -78,6 +78,7 @@
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](830f3766-c0a7-4f04-9327-a96bd314efb4.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](83f2f389-9336-4c69-a7ab-db819111c9af.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](8732f08b-ec84-4c58-a5c6-7ca7e72ee391.md) · *ft*
+- [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](944bb221-9b0a-4457-a3d1-5dfd916063ee.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](967bd5f1-711f-4fcc-8623-977f1db2496f.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](990f8f3d-d28a-4944-87e6-beff47c4c5e5.md) · *ft*
 - [Live news updates from October 24: Sunak to become UK prime minister, China misses GDP target](9b000753-31db-4ccc-862a-97725be35fb3.md) · *ft*

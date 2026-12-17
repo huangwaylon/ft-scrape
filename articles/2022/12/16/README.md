@@ -1,28 +1,58 @@
 # 2022-12-16
 
-24 articles · [December 2022](../README.md)
+54 articles · [December 2022](../README.md)
 
+- [Fuel transfer from South to North Korea sheds light on sanctions evasion](41e47ba2-3e3b-414b-905b-df4336f22bed.md) · *markets*
+- [Why has Big Tech fallen in love with exchanges?](b8ffa049-cf19-45ec-aaf6-36adc613412e.md) · *technology*
 - [SEC doubles down on decision to reject Grayscale spot ETF](3f113f11-b5ea-4cf3-b2bb-2d9059f6b18c.md) · *markets*
 - [Toss of a coin that made a one-time game developer top of the quants](3f4bbd29-5adb-4a51-913b-f90fc5081905.md) · *ft*
 - [The tiny Paris pastel shop that changed art history](e1300f42-9019-4a68-9bef-a5345b48349e.md) · *ft*
 - [‘Avatar: The Way of Water’ expected to earn $150mn from US debut](c88cec10-c130-474b-9cf6-eaf6ac17c1f5.md) · *ft*
+- [Now could be Poland’s moment — but it needs to play by the rules](ba574a3f-c039-432e-8111-84a5adab629a.md) · *ft*
+- [Hedge funds raise bets against bitcoin miners](3af8a398-1767-4439-926f-563819cda07a.md) · *markets*
+- [The real reason for the NHS crisis](2ee16591-a973-4f9f-93e3-3ec6db66cf48.md) · *ft*
+- [Britain’s nurses launch historic strike](9bf8d3f1-3bff-4f2c-b527-419ba6f19270.md) · *ft*
+- [Elon Musk suspends US journalists’ Twitter accounts](650c7999-7f11-4201-9c0f-751e86e901df.md) · *technology*
 - [Global coal use set to reach fresh record](017c9e1e-3069-4bf3-8335-f1404abd6eb0.md) · *markets*
+- [How the EU tweaked its sanctions to unblock Russian fertiliser shipments](99621998-b147-4f6c-b79a-8bf9b12077a5.md) · *ft*
+- [Beijing death toll mounts as Covid sweeps through Chinese capital](73eba78a-1bdb-4b32-be3e-b0329470b946.md) · *ft*
+- [Beijing succumbs to Covid after Xi Jinping lifts pandemic restrictions](7da5e8af-3d15-40dd-ac63-e4e48cbb7eda.md) · *ft*
+- [Hong Kong launches first crypto ETFs](8a0d3ae9-4957-4ae9-a59d-496d5abbf6a3.md) · *markets*
 - [UK’s Labour party secures by-election victory in Greater Manchester](1dfe9937-95c8-4a91-8274-8cb48d04bf7a.md) · *ft*
 - [Japan scraps pacifist postwar defence strategy to counter China threat](1180f72c-b7aa-48cc-817b-69e7400fc6d3.md) · *ft*
+- [Games Workshop signs deal with Amazon for Warhammer films](01352564-0f75-405b-827e-f0714b4ebfa2.md) · *technology*
 - [BT to merge poorer performing units in £100mn cost-cutting drive](4a9ac84a-7ab5-4e0b-bf66-0488faad833e.md) · *ft*
 - [Herbert Diess to make comeback to corporate Germany as Infineon chair](b97f980e-8649-43ad-97f2-cfd8dbb4988a.md) · *technology*
+- [An insider’s guide to the spooky charisma of Savannah](67c37aad-d83c-4488-bdd6-ccf3a6172ed6.md) · *ft*
 - [US stocks extend slide as central banks point to challenging 2023](b39672fc-a60d-4cb2-bb3b-f659ea7d8ad1.md) · *markets* (equities)
+- [Mount Westmore: Snoop Cube 40 $hort review — rap supergroup offer lame lines and stuttering beats](0ea01948-6de8-4488-8e58-3e55c443ac90.md) · *ft*
+- [How to prune and train plants to create striking winter sculptures](a7f6ecf5-7c94-4d06-a414-3725b338cf85.md) · *ft*
+- [FT Weekend Quiz solutions](61f952bf-a95f-471e-9f6e-d68a3063fd5d.md) · *ft*
+- [FT Weekend Quiz: Key West, Jeff Bezos and Andrew Lloyd Webber](4f8b61a2-cbbd-4dfa-8298-807be8f45bb5.md) · *ft*
+- [FT Weekend Magazine Crossword Number 619](6536d7e1-2864-47fa-a096-d2265e9b3a14.md) · *ft*
 - [Binance outflows hit $6bn as Mazars halts ‘proof of reserves’ work](bb50a204-5239-4db0-9964-c3bf9339c594.md) · *markets*
 - [Annie Proulx: ‘You’ve got to keep moving!’](57ec8e5e-227b-4cf4-884e-e2d50ae6427a.md) · *ft*
 - [An exhausted NHS limps towards its high noon](0938a246-9974-41cf-afb0-07cf1ab53ef4.md) · *ft*
+- [Oliver Blume criticised by investors for dual VW and Porsche CEO role](91403fef-5e94-44de-b4ef-148fa5d9ca8d.md) · *ft*
+- [Goldman Sachs prepares to lay off almost 4,000 employees](bfac6875-5256-4ec9-9286-3e1cc6596d31.md) · *ft*
+- [Games Workshop/Amazon: video deal suggests lucrative brand expansion](bb14315b-12f4-4eac-85cc-d091772b5597.md) · *lex*
 - [Games Workshop: IP freely](b41c9aa4-f746-4516-aaf6-0301a715053f.md) · *alphaville*
+- [Russian oil cap: a boon for Asian refineries](249a923b-d54a-4294-9cf0-c12737e5d9c1.md) · *markets* (lex)
+- [Debt charities warn over surging mortgage costs for millions of borrowers](0ad6be31-aa19-410c-b0d2-7cfad3d5ffa0.md) · *ft*
 - [Directors’ Deals: Telecom Plus chair rings up a big disposal](a8098410-3db4-4699-8249-0f869c9ff880.md) · *ft*
+- [Advent/Maxar: when LBO loses its leverage](abdbdbbd-f4b4-47a3-a4f3-e2164a76db07.md) · *markets* (lex)
 - [Falling bonds and stocks damp investors’ hopes of Christmas rally](d6b05208-da17-4f12-be9a-60bcde68770f.md) · *markets* (equities)
 - [Central bankers damp down hopes of Santa rally](ada57680-777e-4a5e-964b-caaa04f110ee.md) · *gillian-tett*
 - [Peak inflation? The new dilemma for central banks](1e71ef31-3b73-4f61-8272-cc1053e69b16.md) · *ft*
+- [Letter: Baking a ‘pav’ is an Aussie invention — isn’t it?](25ab9628-2adb-40f5-aac2-183513eb51cf.md) · *ft*
+- [Letter: A traiteur of traitors!](1709bc74-5772-43da-9aa5-2345b5bdf8e3.md) · *ft*
+- [Letter: Being competitive doesn’t mean paying bankers more](403802a7-4651-4789-8453-2d58a5b5e2af.md) · *martin-wolf*
+- [Letter: Britain needs new ways to teach financial literacy](165d5a49-83bc-4554-a4c7-b3183d5f1712.md) · *ft*
 - [Letter: Prince is no match for Mozart, let alone Schubert](cd623293-01da-4218-aaa4-b495e566ca62.md) · *ft*
 - [Letter: Reichsbürger lawbreaking always has consequences](e7cc9e2a-9809-4a06-aa8e-12aaec743727.md) · *ft*
 - [Letter: It’s simple physics and chemistry — climate change will kill us all](25df0984-059d-43a0-95f7-6bc2acefabea.md) · *ft*
+- [US to buy back oil for emergency stockpile after fall in price](173b1bdb-44b9-4c50-8638-49298b61e08a.md) · *markets*
 - [Rishi Sunak struggles to defuse Britain’s ‘winter of discontent’](b1e26532-3aec-47bd-bc97-9e7aac33a3f4.md) · *ft*
 - [David Cameron lands teaching job at Abu Dhabi university](c4e46b1a-be31-450f-8d2b-ee5e99a8bb01.md) · *ft*
+- [The great crypto crisis is upon us](76234c49-cb11-4c2a-9a80-49da4f0ad7dd.md) · *markets*
 - [The God-fearing case for immigration](ec86726f-3629-4415-af2e-72b350448b3a.md) · *ft*

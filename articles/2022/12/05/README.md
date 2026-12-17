@@ -1,33 +1,114 @@
 # 2022-12-05
 
-29 articles · [December 2022](../README.md)
+110 articles · [December 2022](../README.md)
 
+- [Letter: For years workplaces have been constantly evolving](8970c6d8-1376-4bc9-ad2a-7183e109e8bc.md) · *ft*
+- [FT Crossword: Number 17,269](c7ffb9fc-2dc5-4450-b572-e9c0f09d4f97.md) · *ft*
 - [Letter: Drone warfare: more honoured in the breach](b78ed9d1-e06e-41db-8f37-2ae5bdf55d82.md) · *ft*
+- [UK to fall into year-long recession, CBI warns](d68a4d1a-6ed2-4033-a5f0-e6093fe2799b.md) · *ft*
+- [UK home secretary welcomes report calling for crackdown on asylum seekers](a44efa18-22fd-43a3-9f4d-05421d682e9f.md) · *ft*
 - [Correction: HSBC’s Canadian business](43dc04b2-31d1-4c3f-8214-416cd74c0d91.md) · *ft*
+- [Further reading](7b6e684f-8418-4ade-b163-85b56c8c1d40.md) · *alphaville*
+- [Letter: ‘In Europe, not run by Europe’, was a Tory slogan](18cb6dc3-7c2c-450a-9bb7-46d0c8e5a8b1.md) · *ft*
 - [Letter: The dismal reality of Brexit is eroding the constitution](3db526e7-37b6-4e14-a5b6-a27c1d6d485c.md) · *ft*
+- [Geography class: Mauna Loa eruption provides unique research opportunity for volcanologists](a7181eca-279f-446c-96a7-ab3a454e1dd1.md) · *ft*
 - [Louise Richardson: ‘I do wish our students were more resilient about nasty remarks’](b6e002a6-4fab-49c5-977b-a6f49d38d52e.md) · *ft*
+- [Why HR needs to go back to basics](d43972a9-fc98-4c4c-a424-7c48dd8df5a6.md) · *ft*
+- [Lifting the lid on Delaware — corporate America’s tax haven](6b28d569-cdb4-4f9f-865b-0b6346912cbb.md) · *ft*
 - [Asset managers pour money into tech platforms to take on BlackRock](5b941017-a3ab-43b1-b1b9-23bccd8ef9b1.md) · *markets* (technology)
+- [Salehe Bembury is the sneaker-whisperer](cc94f2ba-c7fd-4ee3-b83d-f10ab47d2f00.md) · *ft*
+- [Letter: Fowler and Lady Susan’s unfortunate question](eb407e69-dcf3-4f94-8790-cd0e1324c957.md) · *ft*
+- [The struggle is real for investors in the high-rate era](c89ce0a5-825f-4416-95d5-6597816a4cdb.md) · *markets*
+- [Cheap loans set to give young Greeks a shot at a home of their own](a098a165-2c33-4e13-abe0-12c26ba39901.md) · *ft*
+- [World’s largest gold ETF to use non-UK vaults for the first time](79511b58-9dc8-41e4-9d6f-d4572cd3a79a.md) · *markets*
+- [World Cup briefing: Final whistle blows for Qatar’s shortlived stadiums](ef35d3e8-28e1-4e4a-89fc-2f8c39144aaf.md) · *ft*
 - [Europe cuts gas demand by a quarter to shed reliance on Russia](0ab21afc-d034-4279-8ce1-4469d0ce8489.md) · *markets*
+- [Letter: Japan’s politicians play game of chicken on energy crisis](2c96261d-7484-4217-ab2e-4a38fb51eb69.md) · *ft*
+- [Is Octopus-Bulb a replay of Lloyds-HBOS?](734ac956-7ee2-4d57-81e0-423eb72bf6b3.md) · *ft*
 - [Five of the best tea boutiques in Paris](e2cf6061-488c-4af0-8015-3c9d241c06fb.md) · *ft*
+- [The struggle is real for investors in the high-rate era](4474b358-27b7-4d33-bba4-263444b40663.md) · *ft*
+- [US companies face backlash for bypassing investors on top pay](60d3059e-f6f6-4d46-91a9-884f059c9264.md) · *ft*
+- [Court ruling paves way for sale of Gupta’s Belgian steel plants](6fdce128-de66-40f8-b713-e53d0b1d9fcf.md) · *ft*
+- [Financial instability: the hunt for the next market fracture](7f651e23-d545-404f-a137-4f92b6486870.md) · *markets*
+- [Canada to send more warships through Taiwan Strait in signal to China](b19721e8-7bfc-44f2-9f72-971a63d2bfac.md) · *ft*
+- [Four days work for five days pay: rethinking our working hours](76e0355d-a53d-40d8-9d9b-2a78bb43ec70.md) · *ft*
 - [Finance ministers to tussle over Hungary funding](f32381a9-8009-467e-a047-3f3e262e38b3.md) · *ft*
+- [Asset Management: Is BlackRock becoming a tech company?](9b1923ec-8d09-483e-a91b-c5d4302b592c.md) · *ft*
 - [Job data bad](eab4ca4a-61f2-4e53-933a-89d27e87bf90.md) · *unhedged*
+- [Chinese stocks and currency rally on reopening hopes](e332c5a7-4cda-4773-8782-89faccadc35f.md) · *markets* (equities)
+- [Vodafone chief Nick Read to step down following turbulent year](9e31a53c-079a-4542-ab94-8b5f247bc65b.md) · *ft*
 - [Glencore to pay DR Congo $180mn to cover corruption claims](be43a77e-fe75-42f6-a84a-a92362192b20.md) · *ft*
+- [Papua New Guinea’s population size puzzles prime minister and experts](5a1a8d10-d2cd-4467-b877-06146cdb48e1.md) · *ft*
+- [Indian equities hit record high as investors look beyond China](f65249ee-243a-485a-8b79-a1c4534f460f.md) · *markets*
+- [US stocks stumble after hotter than expected services data](eef5f262-df94-4aca-97c1-a4871279a428.md) · *markets* (equities)
+- [Javid’s exit adds gravitas as Tories limp to the end](2631d291-b5e2-42cc-84c1-248ddd4f5caa.md) · *ft*
+- [Toyota to launch six electric models in Europe by 2026](b7c715fb-af2a-43d0-a726-806da8516eef.md) · *ft*
+- [Covid chaos at Foxconn iPhone plant causes 29% revenue fall](f0284cb2-ee5c-4fe1-8399-96db3dc6f86c.md) · *technology*
+- [UAE and Ukraine open trade talks](7f95b481-7ee9-494e-93d4-10e009e3df0e.md) · *ft*
+- [Fall in eurozone retail sales boosts chances of smaller interest rate rises](aa2c05f7-a489-41ef-b10f-0cbb3582acd1.md) · *ft*
 - [UK proposes NHS pension plan reform in effort to stop staff quitting](bb25954f-3847-4d71-91b0-5f115ffd79e0.md) · *ft*
+- [TikTok expected to escape the worst of the global ad slowdown](934e768c-1c40-496d-890e-ee6d0b948896.md) · *technology*
+- [Chess: Seven-year-old achieves historic performance in UK women’s blitz](43900cee-ec21-4fb4-a42e-598ec35cba06.md) · *ft*
+- [Australia, China and the judgment of the Solomons](463405f1-7e48-4ae6-a15c-03fe60844082.md) · *ft*
+- [What to expect from this month’s nature COP](e441c30d-9b9e-4be3-ab38-ceb8590a3fac.md) · *markets*
+- [Brooklyn’s in the House](096d1a9b-61d5-4394-bfb6-5e18409e5bc2.md) · *ft*
+- [Market turmoil threatens to undermine efforts to curb inflation, says BIS](c618d2de-8e26-4541-bd02-bcfda87c2956.md) · *markets*
 - [The go-slow gambit on Biden’s car subsidies](149a5dae-8eb4-46e3-ad9a-2ac5380a3f33.md) · *ft*
+- [Trafigura secures $3bn loan facility to provide Germany with natural gas](9a4b2f1b-0270-4fd6-89b6-b99482b6239e.md) · *markets*
+- [Vodafone: departure of Nick Read should accelerate restructuring](a5e352eb-40aa-421f-ad0b-da2f87c08aa3.md) · *lex*
+- [Labour moots ‘biggest’ transfer of power from Westminster](4b31a37c-b91b-4dc9-b361-0e38182181a2.md) · *ft*
+- [Crypto group Circle ends $9bn deal to go public through Bob Diamond’s Spac](c414257e-a917-4e2b-a022-572268d77515.md) · *markets*
+- [How FTX used Hong Kong cash-for-crypto shop to turbocharge growth](68dbe10a-fa38-443a-9790-dc96f2d8979a.md) · *ft*
 - [Vodafone needs a radical new chief to bring about real change](f4022bfb-806b-4a75-9c7c-2586441f0b14.md) · *ft*
 - [India takes off?](bded0537-b63d-4ca6-a308-0e6bacd21b4c.md) · *alphaville*
 - [Bicep bring their well-orchestrated electronic sounds to Alexandra Palace — review](49119077-f5cd-4707-a778-2d4f3087f7fd.md) · *ft*
 - [Thames Water warns of threat from inflation and leaks](c20ebf2a-b907-4d92-9741-9736bfca0288.md) · *ft*
+- [Europe urgently needs a new industrial master plan](2a68ef41-76ee-4406-a1f1-b64b2efc58a0.md) · *ft*
+- [Coinbase bonds: FTX saga saps credibility of Wall St wannabe](e889103c-096e-4597-9290-94c5278013a2.md) · *markets* (lex)
+- [Trucks: Tesla Semi pulls ahead as start-up rivals crash](31acfb27-8e74-4054-ae76-68159e03c35f.md) · *lex*
 - [Dior stages men’s show in Egypt as sales grow fivefold](1ce195b5-9ff8-4679-b03a-c8295ab5200a.md) · *ft*
+- [Russia accuses Kyiv of drone attack on air bases deep in its territory](b2bed58d-d109-4e8a-bab3-c81df55b28be.md) · *ft*
+- [Glencore: dirty business provides an embarrassment of riches](bb4324b8-e476-480e-9011-cf9255ee709e.md) · *lex*
+- [Cyril Ramaphosa fights back as scandal rocks South Africa’s presidency](ae1f6141-fd8c-4b5f-9c48-8d6979a6418d.md) · *ft*
+- [The west’s messy Russian oil price cap begins to bite](66e8faee-9cfa-4017-b0fd-6f884a672e76.md) · *markets* (ft-view)
+- [The right to die shouldn’t depend on your income](ffbc46a6-f4f3-49e0-8313-3bf6a46a4235.md) · *ft*
+- [RMT sets new Christmas strike dates and urges rejection of latest pay offer](ff27a325-9b36-4475-b14b-1463fb906628.md) · *ft*
+- [Morocco blur borders and win Arab hearts with World Cup campaign](8b9cb6ee-92fe-4424-b3e6-aa9a2f099973.md) · *ft*
+- [Bame workers report pervasive discrimination in finserv](44341018-20ec-4a9d-9814-e8021e4d3494.md) · *ft*
 - [Oil tanker jam forms off Turkey after start of Russian oil cap](d08d8583-cf2a-43e6-b262-d8eab81c98c8.md) · *markets*
+- [US Supreme Court weighs protections for designer opposing same-sex marriage](72c7865f-da4e-4f20-8793-54778cc5db19.md) · *ft*
+- [Bracken Bower Prize 2022: proposal for book on climate tech innovators](8b4793fc-7646-4996-844a-af9ac0ee08b0.md) · *ft*
 - [What about Blackstone’s $50bn credit fund?](36e2e8c9-a0a3-4f3a-bac1-1d333b144be9.md) · *alphaville*
+- [FirstFT: Facebook’s news threat](a67c971b-d50a-4db3-b639-29038dde78e0.md) · *ft*
 - [Account of the global chip battle wins FT book prize](fa250523-bb2f-4265-a9d4-a43d48a469d7.md) · *technology*
+- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](0f37ebf5-f4cc-4d07-bb41-e98843c22eae.md) · *ft*
+- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](0fc2dc01-e2d0-4fda-96fd-527e69dacc6d.md) · *ft*
+- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](14f7b719-9911-42ba-b0b7-454f62792395.md) · *ft*
+- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](1cc11204-92c8-4ce9-b7c6-4a58e728a35f.md) · *ft*
+- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](24200a46-391a-4a97-adee-dd044ba9449c.md) · *ft*
+- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](353843b1-07e1-433f-be6b-eb93b900fb80.md) · *ft*
+- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](392c45e8-2a93-4361-abc2-5b49e7795066.md) · *ft*
+- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](3c53cd55-7356-4821-a6eb-7f7cdf7f56f5.md) · *ft*
+- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](3f73b380-b2ca-4ceb-99f3-bd6202351b38.md) · *ft*
 - [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](4a8dd45a-a468-46be-a1a1-71217957f778.md) · *ft*
 - [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](62e74800-4c76-4612-89e6-e17066a39522.md) · *ft*
 - [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](75721f89-0551-4241-9951-90d1b004d68e.md) · *ft*
 - [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](7bc035da-79ac-44b9-8f8e-243acc61e90f.md) · *ft*
 - [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](a0298fdf-37b3-4609-aba0-09f0d48ce799.md) · *ft*
+- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](a4a6e611-d07f-475e-b5e3-5abc5342c89c.md) · *ft*
 - [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](a565297a-f054-4fb7-82ce-a7891416ac74.md) · *ft*
 - [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](a9d7b5d3-a90e-4295-8ac0-c5764ccf4aac.md) · *ft*
+- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](b41d2368-ce9b-4b2a-9712-ae68ca4e20de.md) · *ft*
+- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](b8db018c-c857-4760-a1cb-13ac1a1e5a81.md) · *ft*
+- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](cc6f1c69-f152-4017-b921-18ea74236b41.md) · *ft*
+- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](ccd50711-77fa-4447-b2a9-9f44bbd03581.md) · *ft*
+- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](d6291567-9c19-452c-a565-e3e00dc3a105.md) · *ft*
+- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](d7e22dd8-6e54-4ce7-a8a6-02b4b585e603.md) · *ft*
+- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](d8fdb5e4-ace3-4bdb-8cd5-6051ba13c802.md) · *ft*
+- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](dbb864a4-f993-46b1-8c44-ad5befaced7e.md) · *ft*
+- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](ddb6118c-7b85-40eb-ab80-f6f404381d46.md) · *ft*
+- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](e9c47d2a-c6de-43cf-abd5-9b064580bbaf.md) · *ft*
 - [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](f42c27ae-6263-43aa-916a-196087b9e8ec.md) · *ft*
+- [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](f752174d-011c-4a92-912f-55ba6cbd6c42.md) · *ft*
 - [Live news updates from December 6: Trump Organization convicted of tax fraud, Kirchner sentenced to 6 years](feb24288-f934-4cf5-a498-075f1ef16e09.md) · *ft*
+- [IB TOK class: Growing list of books targeted in America’s school culture wars](c82543f8-d149-40b0-9ff8-70d8afdfc7c0.md) · *ft*

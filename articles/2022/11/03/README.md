@@ -1,6 +1,6 @@
 # 2022-11-03
 
-151 articles · [November 2022](../README.md)
+159 articles · [November 2022](../README.md)
 
 - [Letter: How this name has been the butt of many jokes](ed1bc299-903c-4a12-ba79-5dbec3c582ca.md) · *ft*
 - [Letter: ‘Desk-bombing’ can help let off steam in the office](bade73bc-5dd1-4a82-9906-ce35f978f47e.md) · *ft*
@@ -9,6 +9,7 @@
 - [Letter: Multiculturalism has proved its value in society](4c087050-045d-4db2-bd44-ed4db4461b3c.md) · *ft*
 - [Letter: A cynical way to deal with UK’s political problems](6fe652b7-5854-4d93-a764-dcf682888fe7.md) · *ft*
 - [Letter: Ukraine needs Nato heavy weapons now](dc055c3e-5fe0-4b10-ac13-db45494715ac.md) · *ft*
+- [Construction slowdown threatens UK growth plans](245eafec-f0e5-484d-ad7d-9d4a5b9246f6.md) · *ft*
 - [Complaints as Elon Musk plans $8 charge for blue tick](581faf90-b4f7-4c59-894f-08b05326291b.md) · *ft*
 - [CBS and former chief executive Les Moonves to pay $30.5mn over sexual misconduct claims](db678594-ff29-437d-b665-4cb804138d55.md) · *ft*
 - [Jair Bolsonaro urges supporters to end roadblock protests](67f523df-31ea-4a49-8893-297bf7094bfd.md) · *ft*
@@ -61,10 +62,12 @@
 - [Greensill insurer says he would not have provided cover had he known of alleged ‘deceptive conduct’](e3883292-c49b-404a-8340-87b854089f51.md) · *ft*
 - [‘Obvious truths’ about inflation that are nothing of the sort](dd955a38-44c2-46eb-9db9-37b814ce3152.md) · *ft*
 - [How the US midterms will impact the energy sector](408c0961-0f66-4981-b4e7-9e13384f6032.md) · *markets*
+- [The most powerful voters aren’t who you think](3acc961b-da20-419a-9949-f93dd2cc313a.md) · *ft*
 - [To be, or not to be, a gastropub? The Baring somehow does both, deliciously](0891d903-2e46-4103-9aef-6d23d201361f.md) · *ft*
 - [Meet the granddaddy of robovacs](98b41999-71e8-445b-a33c-fbdd9602230f.md) · *ft*
 - [UK lenders to pay £12mn in customer compensation over pandemic flaws](8a8bbfbc-fdff-4f50-8e0e-1848d085f062.md) · *markets*
 - [Seven Empty Houses — tales of terror by Samanta Schweblin](3180569b-75ad-418c-82df-c500cb3ad6e0.md) · *ft*
+- [UK oil and gas producer Harbour Energy warns on windfall tax risk](7656b388-c4d6-4c1e-824e-6d389760ff0f.md) · *markets*
 - [China and the US remain locked in mutually assured co-operation](717fcaf1-75ab-497e-81b1-a8e028582a23.md) · *technology*
 - [Turner on Tour at the National Gallery — how paintings of ports became points of departure](1052c9ff-c4e7-419f-a20a-33ba6397b40d.md) · *ft*
 - [Bank of England raises interest rates by 0.75 percentage points](7ee4ebdf-ac70-4c9f-84e7-1341ade60bc0.md) · *ft*
@@ -75,9 +78,11 @@
 - [Interest rates are returning to the old normal](5cef2ed9-07ae-45d2-8a3f-0efd61e67e83.md) · *ft*
 - [Lenovo revenues shrink as PC market suffers global downturn](89db1cee-18ed-4ad2-a02f-3d578e02963e.md) · *technology*
 - [Moderna cuts Covid vaccine sales forecast on supply chain ‘pain points’](96552545-af37-490b-826a-a1f1a20172ee.md) · *ft*
+- [Netanyahu’s win comes at a cost for Israel](3d292037-fcec-44a6-b0da-4b292faa6aee.md) · *ft*
 - [Glencore ordered to pay £276mn for Africa oil bribery](8da90aca-ca1e-441a-8926-b252c5e93a15.md) · *markets*
 - [Lagarde signals ‘mild’ recession would not stop ECB from raising rates](c026994e-8d89-4e32-ac4d-571d6ccddce5.md) · *ft*
 - [Deloitte axes half of UK executive team](9c0c1db6-df16-4ecd-af71-8fe8ccd6e3ec.md) · *ft*
+- [Cathie Wood’s VC fund is doing LBOs](c2d1a4df-a44b-497b-a985-de7d46f79910.md) · *alphaville* (technology)
 - [Pickleball: the hole truth about sports investors’ new racket](daf91204-11f7-40f8-ab10-ffec34c59b7f.md) · *lex*
 - [Executives are only now waking up to their collective blind spots](8ab1b476-035e-45b4-8fe7-7247dadf3653.md) · *gillian-tett*
 - [BNP Paribas: diversified model damps rates boost](64721466-5c33-4a7c-8245-6d4d1c2bb435.md) · *lex*
@@ -103,6 +108,7 @@
 - [Living film review — Bill Nighy seizes the day in Kazuo Ishiguro’s rewrite of Kurosawa](94303dbe-165c-4983-81d8-3ff5e1462b46.md) · *ft*
 - [Tech groups cut jobs and pause hiring amid ‘leaner times’](cb8b1a38-f6b8-4f26-bc8b-62e330bf3871.md) · *technology*
 - [Deal to end Ethiopian civil war welcomed by US and EU](88f606c3-03af-4de3-a91d-67af6ebf7f47.md) · *ft*
+- [Andrew Bailey: I ‘would never’ stage a coup](cfd6a8e7-ae8d-4f45-b180-30b89f6bf308.md) · *alphaville*
 - [Austrian political crisis grows as drama unfolds at corruption hearing](2061b421-d0d5-4fe0-8a4d-0e67a7f9484b.md) · *ft*
 - [Victim of Manchester Arena bombing could have survived, inquiry finds](d997d6f8-e9f0-4428-accc-7714b3657bf3.md) · *ft*
 - [David Montgomery considers potential Reach purchase](03b91853-2af5-45fb-b9ef-a363f0b5cec7.md) · *ft*
@@ -129,6 +135,7 @@
 - [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](20285eaf-92d1-4576-9061-3800ca47448f.md) · *ft*
 - [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](2286df00-112d-4d7e-b244-7d59e891c455.md) · *ft*
 - [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](3b4af01f-2b38-4424-991f-055e6705c0e7.md) · *ft*
+- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](3d488e7f-971a-4e0a-8ec3-0ed0ebbf1426.md) · *ft*
 - [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](4270a253-0778-4823-ad7b-36990215de96.md) · *ft*
 - [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](44c8070f-b3b4-435e-8471-6f92bce07d22.md) · *ft*
 - [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](4e6325ec-99b6-4da9-a8e0-a0d81da8160a.md) · *ft*
@@ -137,6 +144,7 @@
 - [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](53e60cf9-d306-4e29-a18f-7d1853bc981e.md) · *ft*
 - [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](64ad9bbb-59c4-4cd3-aae6-da29e3c53511.md) · *ft*
 - [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](666fc67d-8502-4d1e-9eee-64d7b194dd42.md) · *ft*
+- [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](6f24ca20-9218-4a5c-b5f7-b7fef175a8ed.md) · *ft*
 - [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](7048d868-ccab-481b-adb6-08dc6e20b914.md) · *ft*
 - [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](88eb5d2e-b942-4442-8ec1-eff3caac8f71.md) · *ft*
 - [Live news updates from November 4: US adds 261,00 jobs, Musk to begin Twitter lay-offs](8e7aedff-109e-47da-9a33-5d0bc9462789.md) · *ft*

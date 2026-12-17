@@ -1,70 +1,103 @@
 # 2022-11-21
 
-112 articles · [November 2022](../README.md)
+160 articles · [November 2022](../README.md)
 
 - [Letter: An apocalyptic prediction of an uninhabitable world](dc6e1dd8-4a23-48be-b616-56a96cfd70ca.md) · *ft*
 - [Letter: Sustainability, governance and corporate behaviour](c35caeb6-c160-4945-b613-448d4cedb196.md) · *ft*
+- [FT Crossword: Number 17,257](d7623f41-3a22-40a9-95d1-83a413da4615.md) · *ft*
+- [Letter: Nervous homeowners are key factor in retrofit policy](eba386bc-42a1-43d6-be33-1e2004ab5940.md) · *ft*
 - [Letter: Understanding Walmart’s inventory conventions](1e78f71d-f416-4f8c-b47f-38c11f4d4fe9.md) · *ft*
 - [MSCI investors at risk of exposure to Xinjiang allegations, report says](d57c1744-34c4-4283-b733-60d8a0f03249.md) · *ft*
 - [Geography class: World population reaches 8bn as it grows older](8975852f-1931-4e22-b545-5def624fc3d8.md) · *ft*
+- [Philosophy class: What quantum physics tells us about reality](84f44e8c-e398-4ee1-a59b-11747633ded0.md) · *ft*
 - [Letter: It’s time Tories moved to embrace social insurance](a70cb68f-6dee-46e5-a4d9-b741fe2096b3.md) · *martin-wolf*
 - [Letter: Remember, central banks have no real liabilities](33af3e9c-59e3-4af0-a8af-e8aaf8c7dcef.md) · *ft*
+- [Letter: You had me reaching for my calculator for a minute](4e4a795d-67d1-4e58-9d51-dd71b4fe4f6b.md) · *ft*
 - [‘More smoke than fire’: China’s Pacific aid falls short of pledges](0a210f48-10d8-415a-bb67-3dd0f90695a4.md) · *ft*
 - [Letter: Plaudits for the vision of a Soane medallist](f9282d5f-666c-4c07-8742-afa113046c7b.md) · *ft*
 - [Letter: What EY is doing is exactly what it did 20 years ago](c60bda5f-08ec-4fbc-8ebb-13ebc5db3d55.md) · *ft*
 - [Letter: Democracies must guard against narcissists](9a32d101-6d22-4458-ae6f-13e0d3ce85f2.md) · *ft*
 - [Bob Iger returns to Disney as Chapek ousted as chief executive](22a99fef-d5b8-4ad3-8251-9b4918d7c6c9.md) · *technology*
+- [Carmignac shows faith in family business mindset as key to growth](7018cf94-1e62-48f0-b421-7d6fd5b035a9.md) · *markets*
+- [Start-up aims to make zero-emission hydrogen a commercial reality](d6d749d5-89ef-42a3-b21b-0d36241768bb.md) · *ft*
+- [Applying AI to the war on financial crime](aae4f11a-aa7b-47ce-b9a7-eb39f345dab3.md) · *markets* (technology)
 - [England’s stock of office space falls at fastest rate for 20 years](132c6158-13c7-487f-94fd-bc7e9efd9909.md) · *ft*
 - [Big Pharma targets $50bn obesity drugs market as demand booms](f28e8ca1-87a7-4c14-8b05-0ead0e831c0f.md) · *ft*
+- [Fintech start-up closes trade finance gap for small businesses](ee247696-21f3-41fc-a08c-b73ecc28af1d.md) · *technology*
 - [UK regulators call for action on hidden leverage threat to pension funds](2c03ce71-c7f6-4d99-a7fb-509bea069f57.md) · *markets*
 - [On a mission to solve fashion’s environmental problem](43441863-9f6e-4dd0-9b66-d29cfa920076.md) · *ft*
+- [Disguise gives fans a concert experience — from their living rooms](b3582d84-6b4d-41df-aab1-bb76789dab17.md) · *technology*
 - [Frogs, toads and the poetic road to productivity](13356050-a0e0-45d3-adb3-14333f256ada.md) · *ft*
+- [Ev.energy wants to be the ‘Android’ of electric car charging](6c785c16-b8c2-4d25-8f54-e0ea9b5ccb12.md) · *technology*
 - [Tighter controls on antibiotics promise to curb drug-resistance](523fde0d-79e2-4622-9c6d-4f5ff44432af.md) · *ft*
+- [Hospital monitoring systems that summon help in a heartbeat](679f8064-574e-4dbc-a3b6-9117fcaf5733.md) · *ft*
 - [The ‘Succession’ effect: how TV dramas got angrier about the rich](b3a10aeb-184d-46b8-9d64-9f5ea8a0d659.md) · *ft*
 - [Stephen Diehl: Crypto is the ‘commoditisation of populist anger, gambling and crime’](028e0109-6e87-42ed-8480-996cf645ce04.md) · *markets*
 - [Cyber specialist out to detect supply chains’ weakest links](dd04f86d-14a1-4359-9c94-0225c564bf02.md) · *technology*
 - [Coolbrook heats metal to 1,700°C — while it also tackles global warming](0b25c941-fcc4-46aa-a81a-0cffb4d1be32.md) · *ft*
+- [Kayrros: from tracking oil by satellite to tackling the climate emergency](a028b458-2346-4854-84ec-6df4bae86c36.md) · *technology*
 - [Inside the £33,000 humidor](ff1bb6f1-9306-4204-9b14-e15559ee9083.md) · *ft*
 - [The Fox at Oddington in Gloucestershire — a chichi country pub with rooms](0755f5a4-a169-49dc-b514-a93a048b7591.md) · *ft*
 - [David Baddiel: Jews Don’t Count asks why antisemitism often goes unchecked — TV review](3fc3c1de-7e65-46c5-a75b-7c26a9f4b411.md) · *ft*
 - [Best books of 2022: Business](416e1e1d-22e7-439b-9388-5d0cd56f5a9c.md) · *ft*
+- [The Gulf is partying while it can](740703ba-96b2-43d1-af9e-848cec61f1ec.md) · *ft*
 - [FT readers’ best books of 2022](140316f0-64af-4bb3-957d-dc60fcc91b17.md) · *ft*
 - [Why Visa and Mastercard have yet to face their Kodak moment](562559e2-1f17-47f7-92e6-57766c9900b0.md) · *markets* (technology)
 - [Biden’s antitrust adviser warns of ‘profusion of junk fees’ in US economy](f31534fa-e9e0-495f-bd43-7f65c5758624.md) · *markets*
 - [CNN wants to stay neutral in a divided America. Will anyone watch?](a289eb16-6aa4-4b4e-831a-aa4663b7c9fd.md) · *ft*
 - [US retailers face first real-terms fall in sales since financial crisis](ce51ac1b-c694-4460-8aae-3ae4dc87ad49.md) · *ft*
+- [Folk duo First Aid Kit: ‘We wanted to do something that felt daring and new’](98b46002-dfdc-46f8-aeb7-c54f8ff9c4f6.md) · *ft*
 - [Best books of 2022: Audio books](66328fc3-d086-45a2-9101-d5e239f28630.md) · *ft*
+- [Deep in Guyana’s jungle, just upriver from a thundering waterfall, my boat began to sink . . .](6a869ff3-2c54-4d5d-9cda-52329e369a03.md) · *ft*
 - [‘Little readiness for general strikes’: Iranians put jobs before pro-democracy protests](0fef4595-4784-4f56-832f-a0aef84188bd.md) · *ft*
 - [Tesla supplier warns of graphite supply risk in ‘opaque’ market](46e5c98e-f9cd-4e88-8cd5-23427522c093.md) · *ft*
+- [Pimco ETF makes history with move to open outcry pit](d45ede82-d651-452a-8357-c0395e9bb7a1.md) · *markets*
+- [Tokyo Vice review — stylish neo-noir series journeys into a criminal underworld](abf9be32-7169-4772-bc4b-a49e3fff48c4.md) · *ft*
+- [Grand Theft Auto’s story of success and moral panic told in a new podcast — review](ec1e3cc1-01d3-4aac-9f2a-465f1487ad68.md) · *ft*
 - [‘Ordinary Germans are paying’: anti-war protests stretch across central Europe](fedc259f-bf96-4a22-b032-bc181d4dd51d.md) · *ft*
 - [Best books of 2022: Sport](d759b1d2-6ddf-4d60-a266-7f517d7d0f61.md) · *ft*
+- [Best books of the year 2022](2dd61d03-13ac-4278-8214-678c1d9a33c1.md) · *ft*
+- [Cracks in the US Treasury bond market](aff61aec-a034-443b-b843-a8b971f10338.md) · *ft*
 - [Hong Kong leader tests positive for Covid after meeting Xi Jinping](0d351ad7-a2cb-4800-b4c0-8f72f36f9934.md) · *ft*
 - [EU faltering in international talks against fossil fuels](3cd01f4f-61ea-4bb7-86fa-91b52fcdbdd2.md) · *ft*
 - [Asset Management: ‘Tiger cub’ Coatue prepares for market reckoning](55eb30fb-4758-4e0a-af73-3db7bc78b863.md) · *markets*
 - [The strong dollar slumps](fe24ecfe-4ae5-4f45-9973-dc8ddec5843c.md) · *unhedged* (markets)
 - [An actual ESG success story?](02744717-6d46-4aa6-8ad5-33799331c0d2.md) · *alphaville* (markets)
 - [Further reading](6ae5d140-0f59-4fae-b1ab-57862570bb62.md) · *alphaville*
+- [Disney: return of the Jedi brings a new hope — temporarily](aa381a3a-981e-4c2e-b22b-9851b2c053de.md) · *lex*
 - [Virgin Money to boost buybacks after forecast-beating profits](d6ac9ffe-ae9b-4a8c-9d87-e8e7473778a5.md) · *ft*
+- [Oil prices whipsaw after Saudi Arabia denies report on Opec supply boost](c971b66c-5bc1-481a-b933-93930cd2284c.md) · *markets* (equities)
+- [World Cup 2022: Teams ditch rainbow armband plan after Fifa threat](9fcfb720-c503-4dd5-ab52-88411edf6910.md) · *ft*
+- [Tory anti-growth forces stand in way of a growth strategy](722c9982-7a10-4491-92f1-57bbdd872c57.md) · *ft*
 - [Sales at world’s biggest catering group pass pre-pandemic levels](7945f5af-5aa6-4782-863e-bbb75f78bae6.md) · *ft*
 - [China’s great debt-for-equity swap](237b0a40-f1a9-4d1c-9157-a0a47578a897.md) · *alphaville* (markets)
+- [UN climate chief plans shake-up of COP annual talks after criticism](7f4b8029-258a-4af5-9e72-abcd736468e1.md) · *ft*
 - [Weyes Blood finds abundance in isolation on And in the Darkness, Hearts Aglow](ed360cca-0a9d-44de-95a7-b37e04e74ec2.md) · *ft*
 - [Mini watches that make a big statement](9b218f89-9f78-41c2-a3a3-f5db5e34086d.md) · *ft*
 - [Colombia to resume peace talks with largest remaining rebel group](f79918bb-93b7-4fcc-8250-91d0d2012583.md) · *ft*
 - [Megadonors tighten grip on Republican fundraising](87c5687f-d564-4e8e-a1e7-5828a77cfeaa.md) · *ft*
+- [Electric car charger Pod Point issues profit warning on delayed home installations](ab4550b9-87d7-453a-9eff-5faa82e76c40.md) · *ft*
+- [Where democracy goes to the highest bidder](d712eaa6-2ff2-4180-a83b-05bbb3eb7c93.md) · *ft*
 - [The good, bad and ugly in the COP27 agreement](344ec421-510d-4099-a903-a818b8fb8f90.md) · *markets*
 - [Tired of umbrellas? Try a rain hat](f91a1603-612e-4d5e-8b8a-8d0b212326dc.md) · *ft*
 - [Ukraine shows how space is now central to warfare](9abc0a33-9aec-4159-921e-44ef5c70aca4.md) · *technology*
 - [Lygend/HK IPO: electric cars are still hot but related stocks are not](0658048d-2a9b-4751-8d1b-95e109a1a011.md) · *markets* (lex)
 - [Supply chain crunch easing, but ports as bad as ever](4e1c15ad-73a7-4ad5-99db-8da3755e23a8.md) · *martin-wolf*
+- [Florence + the Machine kick off a mesmerising (and curtailed) tour](aa39f62d-fd01-4e22-ae59-2548be1c8e00.md) · *ft*
+- [Björn Kuipers: ‘As a referee you get criticised, no matter how well you’ve whistled’](a1e04098-ebf0-4305-82e6-e6193faefca8.md) · *ft*
 - [Sinopec secures one of biggest-ever LNG deals with Qatar](c240a3ff-e67e-4bf2-bd9e-547eec0cfdec.md) · *markets*
 - [Crypto exchanges’ bundling of services threatens stability, says Bank of England official](5c12eb2b-390e-473f-a8ce-0a7f9dfc3a33.md) · *markets*
 - [Erdoğan signals possible ground offensive in northern Syria](3ffb9893-4cff-4751-8a10-5dda67cb9bfd.md) · *ft*
+- [Rishi Sunak rules out Swiss-style trade deal with EU](5bc9fd89-dd20-4848-b1ba-8abe646c643c.md) · *ft*
 - [Virgin Money: challenger bank has mature allure](5583c1db-d754-4376-8c43-61ffac675cdb.md) · *markets* (equities, lex)
 - [Cult of the star business leader is dangerous](fbd0ff01-9f99-477c-903d-bdaa519946cf.md) · *markets*
 - [UK watchdog warns against gamification of trading apps](2c6f77bd-44e7-46e4-847d-d5db3e05b89e.md) · *markets* (technology)
 - [FT Alphaville is sort-of on Mastodon](4daa7f1a-9825-4804-aed3-aa4365b16d3b.md) · *alphaville* (technology)
+- [Morgan Stanley’s top international executive to step down](4ccd75f4-b592-4e81-b1a1-6319a4702771.md) · *ft*
 - [Chess: Carlsen wins seven mini-matches straight in online Tour final](50786223-5ba1-4dfe-87a9-93a73007e8a4.md) · *ft*
+- [ABB E-mobility: charge point maker swerves public markets for cash call](64660c51-7cf3-4853-9342-26f7a3c3ccb2.md) · *lex*
 - [London Jazz Festival rounds off with beat scientists and sensuous plunking](12f09e0f-3153-44d7-a8c7-e1cd5a666e41.md) · *ft*
+- [The legacy and reconciliation bill will further divide Northern Ireland](a1fcf8b0-7986-4da8-a3c8-57dc7ad70004.md) · *ft*
 - [Contract bridge: Bad trump split requires swerve to new plan](25b9a24c-5568-415a-8077-4c8e575a0471.md) · *ft*
 - [Sunak should remember that end-stage governments can get a lot done](d5b3f780-61a1-403a-ba43-05c1ab63dfc5.md) · *ft*
 - [Eskom warns of lack of funds to fuel South Africa’s back-up power plants](02e15491-03eb-4102-aafe-83e7e9d4fdec.md) · *ft*
@@ -72,13 +105,18 @@
 - [Festive food and drink special 2022](30e61984-e01a-4c8c-9a08-769f4153d611.md) · *ft*
 - [René Jacobs takes a hatchet to Vivaldi with Il Giustino — review](c07e0d07-4652-4d5b-8f48-9528f931f8e3.md) · *ft*
 - [German producer prices fall for first time in over two years](646ae9f0-5c08-4070-a870-fac9675545f7.md) · *ft*
+- [Confident England kick off World Cup campaign with thumping Iran victory](ab9351d3-65d2-4d46-8a01-94abe590d85e.md) · *ft*
 - [How you treat the ‘non-elite’ is key to beating populism](35a5fc19-06b6-4d9e-b55f-ce03b871dba0.md) · *ft*
 - [Walt Disney executives staged revolt against ousted chief Bob Chapek](a9277a18-18f6-42ea-a1fb-7e762120846a.md) · *ft*
 - [Ex-BA boss says ‘heads should roll’ if Heathrow problems continue](cc1f74da-0a08-4eb3-871f-647eae26bb72.md) · *ft*
+- [Sunak hoses down talk of ‘Swiss-style’ deal with EU](b6eec9e2-3512-45e5-948b-5c222b014fe8.md) · *ft*
 - [Grindr: low free float disguises an unpopular Spac matchup](576490c8-4aee-4c47-8bc2-6a8a839e33c4.md) · *lex*
+- [Fintechs see big opportunity in small business lending](c3396898-83e0-454a-95c5-817c5ddc9a94.md) · *markets*
 - [Bob Iger’s management sequel at Disney](fceecaad-efd8-47ff-b447-13fa5af526e0.md) · *ft-view*
 - [Two Estonians accused of $575mn crypto fraud](7785c7c0-7175-43e2-ad43-e46b27bdcd4a.md) · *markets*
 - [Europe’s gas traders and exchanges warn of futures cap risks](a72a7c1c-f59f-439d-b219-1d13403bfe23.md) · *markets*
+- [Can the UK improve its Brexit deal?](96bca126-1889-470c-9e99-96ec88cf8be7.md) · *ft*
+- [FirstFT: Bob Chapek’s rocky final days at Disney](aab0f0d8-16f1-4ee8-b4d5-5dd8b39471a5.md) · *ft*
 - [Starmer warns businesses of end to ‘low pay and cheap labour’](3539c845-1ee4-4aae-8c2f-b0e693751f23.md) · *ft*
 - [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](007cc8b0-f23a-4950-8535-455a09d1bd81.md) · *ft*
 - [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](04ac18b9-1ed6-45e8-b0e7-2cd97ff1e8a1.md) · *ft*
@@ -107,10 +145,20 @@
 - [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](751e604a-f345-4222-b83b-c2256830db42.md) · *ft*
 - [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](7b1a117f-7740-49a4-94ed-3dd7ef877617.md) · *ft*
 - [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](87207f78-32e3-4634-bf78-45147f45d40d.md) · *ft*
+- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](87c9325f-39bc-478e-8fdc-9de8f88a95f9.md) · *ft*
 - [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](8fab644a-9f57-4a3d-8577-f8f4d115b80a.md) · *ft*
+- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](91462813-fcb4-45cd-b692-555c72faaaef.md) · *ft*
 - [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](9d2625e7-ffcd-4e94-a49b-6e07bc353c48.md) · *ft*
 - [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](a51fcc38-9d30-4eaf-bbe7-6639d149260f.md) · *ft*
+- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](aae1dfa8-7b68-4509-9cb8-32efd607ad61.md) · *ft*
+- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](ad7203f7-0023-4732-93b1-019bc1890068.md) · *ft*
+- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](b7d84569-0b3f-4a03-a6a4-cb675fbfe91a.md) · *ft*
+- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](bb3cb17f-504a-4229-b1dd-3123ea1bfea3.md) · *ft*
+- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](cf4fa819-ddde-497b-aa4d-9ed8fe70d1ee.md) · *ft*
 - [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](d243ec51-2fcd-459a-be35-e39dfbcf52d1.md) · *ft*
+- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](d26ee5dc-1774-4e01-abd8-ff9a5fc4fe06.md) · *ft*
+- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](e6523fca-fcf1-4629-9238-6d47158d29ad.md) · *ft*
 - [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](eb31cfed-ab68-4aaf-b456-80ea799a91d9.md) · *ft*
 - [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](f1e9afaa-256a-49ef-b605-53267de37ca6.md) · *ft*
 - [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](f956b08a-2fd0-4dad-9846-00c87548da02.md) · *ft*
+- [Live news updates from November 22: Glazers mull Man Utd sale, Bankman-Fried ran FTX as ‘personal fiefdom’](f978894f-7ee4-450b-8462-f449d8293169.md) · *ft*

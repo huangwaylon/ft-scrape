@@ -1,6 +1,6 @@
 # 2022-11-13
 
-65 articles · [November 2022](../README.md)
+66 articles · [November 2022](../README.md)
 
 - [Democrats retain control of US Senate after win in Nevada](06f72d0c-522f-4883-910a-189289a07f5a.md) · *ft*
 - [Cupid’s Singles Day arrow wide of the mark for China’s weary shoppers](e4686280-b6a7-4569-848a-b410d0d04cc9.md) · *ft*
@@ -54,6 +54,7 @@
 - [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](923d5917-a2d7-48de-9942-7324869a2556.md) · *ft*
 - [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](92450e95-0a16-4abe-bbb0-90268e9e511e.md) · *ft*
 - [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](b3851900-94e7-4510-afb9-46a557d706a4.md) · *ft*
+- [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](b49c4641-7004-4694-8eb3-dd746d2d8441.md) · *ft*
 - [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](bbd1d2fa-86b2-42dd-8d3b-126d332037ef.md) · *ft*
 - [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](c1957ed1-b7ee-4bd6-a6cc-c8a5b7119298.md) · *ft*
 - [Live news updates from November 14: Amazon prepares to cut 10,000 jobs, Biden meets Xi in Bali](c3821c74-cd4a-43dc-a103-a39a0173ab24.md) · *ft*

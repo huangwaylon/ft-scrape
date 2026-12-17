@@ -1,6 +1,6 @@
 # 2022-11-15
 
-148 articles · [November 2022](../README.md)
+154 articles · [November 2022](../README.md)
 
 - [FT Crossword: Number 17,252](6beed501-20e8-448f-8512-035087f7ebde.md) · *ft*
 - [Letter: Hybrid working changes the role of cities forever](f97ab2af-0983-442d-a342-6e4375920193.md) · *ft*
@@ -35,6 +35,7 @@
 - [World Cup: how Qatar’s footballers are helping to forge Gulf state’s identity](be11cbe1-34a6-4d23-aa13-7a457fd71fcc.md) · *ft*
 - [HMRC sues EY over alleged misrepresentations in Ritblat tax case](42544fac-f118-4e6e-a0ef-038e6da03dd1.md) · *ft*
 - [Tech lay-offs teach us a lesson about the ‘war for talent’](b6fdff1c-94a1-41d6-ae52-5dcbffa5dcea.md) · *technology*
+- [Special edition: DD goes forensic on FTX](efe83a4d-4ee2-48e5-8621-699b825eb491.md) · *markets*
 - [Climate tech to save the planet: star power](89d2f9e2-019a-40aa-b79f-382cdf5a3cc2.md) · *ft*
 - [California ports logjam eases after holiday import rush](8e8baf13-7c53-4a67-a7ef-64e9cd8fc89e.md) · *ft*
 - [Cross-Channel deal marks thaw in Anglo-French relations](fc4f4784-6b09-420c-95ea-55a4120592c8.md) · *ft*
@@ -91,6 +92,7 @@
 - [E-scooter pioneer Bird warns over future amid cash squeeze](9617a3dd-a2fb-4e2f-abbc-c4498b7a7315.md) · *technology*
 - [Central banks are right to act decisively](b52856ef-0f98-4c80-8e0b-dec49c055628.md) · *martin-wolf*
 - [My search for Stirling Moss](915a5741-a5bc-4fea-a814-ac6355c13d62.md) · *ft*
+- [COP27: Guide to the basics](e2020621-fbde-44ab-9497-a540bfc7425f.md) · *ft*
 - [UK energy windfall taxes: removing the welcome mat to global money](e16640fe-ad79-4d6f-a4b2-b0c96a1f6036.md) · *markets* (lex)
 - [Climate tech 2.0 still has a one per cent problem](17033295-5cfd-4623-ba21-e1ca1f34ce67.md) · *technology*
 - [COP27: India draws support for wider climate target than coal alone](eedc63fd-8f69-49f8-9a22-2dfe77d6a24a.md) · *markets*
@@ -141,12 +143,16 @@
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](54297fd1-cc51-464f-9d20-31dd0348e45e.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](67b7189f-e370-43d5-a181-70021bab492c.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](6abd57c7-9974-4508-a368-0e082ca89906.md) · *ft*
+- [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](70413d73-d9a2-43c8-ab5c-c27983059d72.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](765bde07-e964-42c2-90d7-2cfb850123f9.md) · *ft*
+- [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](775625f6-b37a-4f29-b6e8-6a14f81859c6.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](8d0f7ab9-3baf-4869-9eda-c15a62d1e871.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](8ec96597-7af4-416d-ba3b-92f19ebb1812.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](8f0963eb-c9c3-4bc9-a7b6-a38df6b7ff17.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](9054a296-454a-42ee-a3eb-4009296fbe58.md) · *ft*
+- [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](911e41d2-4b28-44d5-864b-3020a44d6cbb.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](947bc92d-67a1-4df8-93c4-bccf8fd361a9.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](97fe25c4-acb7-4624-924a-30ebb47a149b.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](9d925fe9-16d3-456e-ba9e-d598c2e10388.md) · *ft*
+- [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](e1324ca2-475f-429e-ba36-29ba13e3963e.md) · *ft*
 - [Live news updates from November 16: Fed official endorses ending jumbo rate rises, UK inflation hits 41-year high](ff8bf7df-7e70-40af-9b42-c147e3652e8c.md) · *ft*

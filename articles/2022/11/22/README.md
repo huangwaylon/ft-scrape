@@ -1,8 +1,10 @@
 # 2022-11-22
 
-134 articles · [November 2022](../README.md)
+171 articles · [November 2022](../README.md)
 
 - [FT Crossword: Number 17,258](f454113f-7eb7-40ab-91da-659d78ee3a4f.md) · *ft*
+- [Letter: No publicly traded entity could operate as FTX did](bd85d487-3ac5-407a-a612-b4dd36ea7980.md) · *ft*
+- [Letter: UN population projections on a different trajectory](d0ac4163-1e08-465f-af1f-d4d70b8557bc.md) · *ft*
 - [Australian business hopeful of better ties with China](17dfbf21-8100-4ec6-8fbf-f2496b82aeb7.md) · *ft*
 - [Letter: Britain requires a green taxonomy to hit net zero](4ae8ade1-f0d5-4fab-b756-1c2e17f0ddf3.md) · *ft*
 - [India releases more tech friendly data protection bill after backlash](0a72f522-2bfe-4da5-a831-2c96c8ce52ff.md) · *technology*
@@ -11,12 +13,19 @@
 - [Letter: What a name makeover says about weekend haunt](5d69d226-92aa-4086-bec4-edc0c9ca4269.md) · *ft*
 - [Letter: Here’s how to curb bosses’ pay, prime minister](2f0322c7-c969-4781-a5a0-0930b572eb27.md) · *ft*
 - [West could end reliance on Chinese batteries by 2030, says Goldman Sachs](458ebaf3-c1ee-499c-b7f3-2e5d7f1bb6df.md) · *ft*
+- [Letter: The money supply horse has already bolted](87f9b789-ca86-43c5-b28c-fdccbc9262e6.md) · *ft*
+- [Clothing piles up at Bangladesh warehouses as west cuts imports](827f6627-4af3-4cf6-9d3c-68a79ed91490.md) · *ft*
+- [Letter: Tame by the standards of Manrique’s lava field cave](f474e92c-8f25-4a47-a9e3-6d0b20173368.md) · *ft*
 - [Letter: From Blackbushe Airfield to the London Palladium](7b93531e-77f7-4313-9352-bfd8dcd3f219.md) · *ft*
 - [Letter: Climate change is the biggest market failure ever experienced](1be29f79-fd86-4930-a7b4-30796360afb1.md) · *ft*
+- [E-bike and e-scooter groups jostle for profits in rapidly expanding market](eeaf9cf4-5fc0-467d-bfcf-159e62d3a930.md) · *ft*
 - [Scotland’s rural labour shortage fuels demand for independence](aa87f43c-ab75-40c8-975f-0ce780798302.md) · *ft*
 - [Muddle over Welsh semiconductor company is a lesson in strategy](7467ec0e-9819-4a92-bd69-ca1d0b7762e2.md) · *technology*
+- [Flagship UK ‘Brexit freedoms’ bill slammed as impact study ‘not fit for purpose’](84e1f637-b56e-4690-a396-22ed66277fb8.md) · *ft*
 - [Book review: ‘Crassus’ by Peter Stothard](e8b0fb44-c126-4430-b3dc-1a48b355606e.md) · *ft*
 - [Agriculture chief: the Danube could be a model of innovation](6f356d9a-f9a5-408f-b44b-2e0b2d97dd37.md) · *ft*
+- [The Austrian start-up giving old technology a new beginning](984ea4e4-1b51-48c2-8ef1-c20e372d4d74.md) · *technology*
+- [Austria’s ski resorts feel the heat on climate change](ab7e35b9-4ea3-456e-aba4-361df3d6f9d6.md) · *ft*
 - [Austria faces energy crisis from a position of strength](9e8ba8be-8996-410d-bf90-ccbceb3d4090.md) · *ft*
 - [‘Eco-social’ tax reforms target Austrian households and industry](8064abc8-47c1-4686-a483-7699410cbb9f.md) · *ft*
 - [Austria’s start-up scene comes of age — but domestic VCs lag behind](bdaabdbb-fc69-4539-a58c-84e6c18a6514.md) · *technology*
@@ -26,8 +35,14 @@
 - [Autumn Statement digested: taxing times](5d50fe6f-4cfa-40e3-8863-0945bc961a8d.md) · *ft*
 - [Climate tech to save the planet: Techno-optimism or greenwashing?](3df59366-5986-4256-b09c-9091ab9691e4.md) · *technology*
 - [Vietnam tops tech growth market index](eeb2cf2e-cf3f-4c04-8645-e80878da8b10.md) · *ft*
+- [FT-Omdia Digital Economies Index: tomorrow’s top tech growth markets](eb373c95-eace-4a9c-9b45-9ace63ae12d5.md) · *technology*
+- [Northern Ballet and Birmingham Royal Ballet both work their magic on The Nutcracker — review](9cb651bd-861d-4fe2-b3ed-13c0a731510f.md) · *ft*
+- [Best books of 2022: Environment](db8aaeb6-141f-4a7c-b364-2296fb0d8065.md) · *ft*
+- [There is a deepening mental health recession](d5dc1d64-1f7b-4776-89fa-cad55e4f87d2.md) · *ft*
 - [ECB’s Holzmann backs 0.75 percentage point increase in December](2f43d51f-2863-40b0-bf6d-05fa0cf161a2.md) · *ft*
 - [My ideal day in New York: Architectural Digest’s Amy Astley](3622cd0b-f76e-46a7-8ca2-f2139241ac6b.md) · *ft*
+- [UN shipping rules targeting carbon emissions provoke storm of criticism](cb7bc1f4-cb8b-4555-bdf7-edf563a29501.md) · *ft*
+- [Autumn Statement digested: taxing times](ca47b276-874f-41c6-a51f-f1cd09b3ce5a.md) · *ft*
 - [US banks use thaw in markets to shift ‘hung loans’ off their books](0fbad193-6246-41b6-92be-f1e30cda66e0.md) · *markets*
 - [JPMorgan Asset Management launches active ETFs in Australia](7a0b0e2f-0b0d-4040-b454-2d8a5e952f6c.md) · *markets*
 - [Carmakers try to frustrate US push to cut China from EV supply chain](2bcb1c6b-61aa-4ec7-80ac-2c455fbc8099.md) · *ft*
@@ -45,13 +60,22 @@
 - [Bob Iger’s back at Disney. But who comes next?](19664ee4-96da-4395-b14a-de2dd0e1ecb5.md) · *ft*
 - [EU nods to Italy over NGO ships rescuing migrants](3c1b610d-ddb2-4680-b46a-26caf3fb0e72.md) · *technology*
 - [Climate tech to save the planet: Techno-optimism or greenwashing?](2de2b797-a2ac-4fb3-bb9e-920d27f6e752.md) · *ft*
+- [Don’t regulate crypto as finance](cd9be2d1-c641-4a94-b0d1-b28d2c79bc16.md) · *unhedged* (markets)
 - [SocGen and AllianceBernstein agree equities merger](05d33d75-0845-4fc8-8743-5602df1e6fe0.md) · *ft*
+- [China lockdowns reach record level as coronavirus cases soar](f724e3ad-8cae-4f00-8ad2-aa8a5c035fe9.md) · *ft*
 - [UK public borrowing rises as energy cap takes effect](da60d21b-7fe0-4b1f-85c7-bbf3f4a0b2f6.md) · *ft*
+- [US vice-president visits Philippine island off contested South China Sea](f5c3d97e-b9f4-4ce2-ab7c-5a11b10b9f94.md) · *ft*
+- [Further reading](dac86638-8ec5-4bd2-999d-06b787117d19.md) · *alphaville*
+- [FTX management tracks down $1.24bn in cash holdings](ecafba91-abb7-4445-836c-b3be910e85bd.md) · *markets*
 - [The Crypto Reaper comes calling for Genesis](434df7f2-f6a9-41d7-92f0-18afab6c1cff.md) · *alphaville* (markets)
+- [Spain approves mortgage relief plan](cf28c99b-508a-464f-a0e1-bcb988b5b0a9.md) · *ft*
 - [Brexit is far from being ‘done’](44d82952-8a0a-46b7-86d1-e88c79996159.md) · *ft*
+- [Enel seeks to slash debt with €21bn asset sale](cd0887b1-8820-4969-b3d1-96ae1199dc19.md) · *ft*
 - [Ukraine power companies warn of continuing electricity outages](2be7ac39-530f-4c80-8363-f05ec37234eb.md) · *ft*
+- [UK’s growth prospects worst among top economies, warns OECD](d6b84faf-f556-4fdd-ac27-65c2d514aa2f.md) · *ft*
 - [US stocks rise while oil prices steady](2c476645-d688-4bce-89a1-402b7dc28a80.md) · *markets* (equities)
 - [Third year of drought threatens Argentina’s grain exports](9acc85c3-a69b-423b-8d5a-da46cea49799.md) · *markets*
+- [Best books of 2022: Travel](8cc45b6a-80dc-4e19-9c37-8c3ce4091ae1.md) · *ft*
 - [Behind the row about nurses’ pay lies a sickness in the NHS workforce](b0e292ad-cb7d-42af-ae8a-5584631f33c8.md) · *ft*
 - [Chinese regulators warn IPOs of zero-Covid winners subject to tight checks](6e8aa1cd-bc1f-4fbf-a7fa-a7d2625e32d7.md) · *markets*
 - [Covid/China: fear of contagion still worries world markets](25287cd0-e990-4b07-8dd0-08b3df604726.md) · *lex*
@@ -70,30 +94,42 @@
 - [Best books of 2022: Technology](3e400a66-0bc0-4963-a9a4-55e6ef0112c4.md) · *technology*
 - [Kosovo delays crackdown on Serbian driving plates after US pressure](735ed80e-f89c-45a2-b052-30cb9d808ec2.md) · *ft*
 - [Babcock expects boom in military training demand on back of Ukraine war](3ce70a1f-1d94-442a-a6f7-238ddc81fe6f.md) · *ft*
+- [Iran nuclear chief announces enrichment programme expansion](8cfc9214-e835-4c58-beeb-4af3d38df276.md) · *ft*
 - [SocGen/Bernstein: research tie-up highlights struggle for independents](6c2c9f22-dcc1-49e5-b59d-e5bf549381bf.md) · *markets* (lex)
 - [Babylon/telehealth: strong medicine needed to recover from Spac setback](29127bc5-c0b2-4ffa-a54a-34dccb05ce09.md) · *lex* (technology)
+- [Covid-hit Hong Kong loses luxury shopping crown to New York](c1b600fa-fe0a-466d-9ec4-59ad62eea59a.md) · *ft*
+- [Russia threatens to restrict gas flows to western Europe via Ukraine](a112687c-52e3-41f5-ba45-3895669a29e6.md) · *markets*
 - [European asset managers blame regulatory confusion for downgrade of ESG funds](d74445d5-1275-4a1e-a118-70f2750ce7c9.md) · *markets*
 - [EU fund managers: ESG funds confused by 50 shades of green](3655eb18-4c54-4472-970f-cd571b76f8bc.md) · *markets* (lex)
+- [Fizz and chips](b713ca4f-855d-4309-b4e9-e94e0ac3d24d.md) · *ft*
 - [Meet the Mayo jeweller who’s conquered Rodeo Drive](59af7076-f159-42aa-924a-8bb11eea01d0.md) · *ft*
 - [When did TV series get so complicated?](4fd2b75a-e191-4417-9d96-0ee3124c7635.md) · *ft*
+- [Star soprano Julia Bullock: ‘Music helps you channel emotions in super direct ways’](ccacbb9c-407b-42f6-9a72-1d75eb51db75.md) · *ft*
 - [UK watchdog calls for reform of credit rating market](0a8cc141-4da1-4457-ae76-f0ab37bac8bb.md) · *markets*
 - [The market can deliver the green transition — just not fast enough](33ca0d1b-6173-4ce1-a072-a8d3c0b492be.md) · *martin-wolf*
 - [Focus finally falls on football as Qatar battles World Cup teething troubles](5fd6aa29-6095-4699-a134-91537ec8fd1e.md) · *ft*
 - [Ukraine crisis could transform the future of neutrality](2ddad5db-3500-44b9-a93e-d5ca40c7409e.md) · *ft*
+- [Ukraine needs emergency help to keep its people warm](bc5b2f48-3674-49c4-bc28-2a23ef5483ff.md) · *ft-view*
+- [EU’s proposed cap on gas prices labelled ‘a joke non-cap’](cb2a5ede-714e-4e5e-bbab-485b98ce4f96.md) · *markets*
 - [UK’s biggest rail union to hold strikes into 2023 after pay talks collapse](245ba1d2-89cb-4e16-a769-a93a607d8b89.md) · *ft*
+- [Rewe suspends German football links over World Cup armbands](f749e451-fdf5-4e6e-8e14-f71ad05178da.md) · *ft*
 - [US credit markets: autumn thaw gives LBO lenders some relief](8e2e4617-b39b-43a4-a792-f2a84ddc7c1d.md) · *markets* (lex)
 - [Trump Spac’s shareholders give it more time to clinch a deal](4d7c0bcd-fc23-4322-ac71-dfb8e04f1a28.md) · *technology*
+- [Investment manager Abrdn poised for FTSE 100 return](bd93f573-e5ce-408b-8d05-2e2bdfda9f88.md) · *markets* (equities)
 - [Sam Bankman-Fried ran FTX as personal fiefdom, court hears](470ce8e8-0e5d-4fe4-8b62-08eb0749da9c.md) · *markets*
 - [Raab defends UK Bill of Rights as ‘significant step forward’](3c1dff97-e72b-4150-8dfa-0763b2228d64.md) · *ft*
 - [Immigration overshadows economy worries for CBI delegates](67f61f1b-288a-4a85-952f-a0f2085717ff.md) · *ft*
 - [Treasury bails out BoE for first losses on QE programme](79c6c84f-229c-486d-ac04-18f385598d7f.md) · *markets*
+- [Pimco says buy bonds (please)](b087cf89-9b1e-4728-aacb-05bc2b821a70.md) · *alphaville* (markets)
 - [Cristiano Ronaldo leaves Manchester United in wake of Piers Morgan interview](80bb978f-2450-4c04-8643-bc2aaf7d7389.md) · *ft*
 - [Bullish Courtois takes lead role in last gig for Belgium’s golden generation](494a3135-aca0-45d7-9e9c-2cb95688e59d.md) · *ft*
+- [Rishi Sunak delays critical vote on UK planning reforms](b872acaa-3df4-4f78-81ba-e6605a4d687e.md) · *ft*
 - [US Supreme Court clears way for lawmakers to access Donald Trump tax records](2d519e95-eedd-42bc-bda1-f982dd52fe71.md) · *ft*
 - [Billionaire Barry Silbert seeks to reassure investors in his crypto conglomerate](49b899a9-53fa-444f-8a69-9d513cfe1b89.md) · *markets*
 - [Glazers weigh up Manchester United sale](0c9a11dc-1414-496a-bff6-ca7bd22e0240.md) · *ft*
 - [Labour plans to shake up UK by extending devolution](4cbeeb1e-29b4-4294-af15-23ec4a7d4f8a.md) · *ft*
 - [Goldman Sachs to pay $4mn penalty over ESG fund claims](0e2b6e41-4113-437f-824b-80d7acd29579.md) · *markets*
+- [What’s the point of HR?](ed84629d-e48c-4d7d-9f69-6f926f94ebf6.md) · *ft*
 - [Correction: San Francisco airport’s sea walls](a1bac250-eda8-4904-a4ae-e74048dce261.md) · *ft*
 - [What’s the point of HR?](2fd3de6a-d533-4d7c-8e99-a9bb21c5a15b.md) · *ft*
 - [Live news updates from November 23: Fed officials back slower rate rises, No 10 must ‘OK’ Scotland break-up vote](028f5b4c-bc59-4b6e-8647-dd1651052623.md) · *ft*
@@ -133,6 +169,7 @@
 - [Live news updates from November 23: Fed officials back slower rate rises, No 10 must ‘OK’ Scotland break-up vote](bb1153cb-55fe-41d1-b948-4bb4f2895c92.md) · *ft*
 - [Live news updates from November 23: Fed officials back slower rate rises, No 10 must ‘OK’ Scotland break-up vote](c25d1391-fd9f-408c-ad86-45108b6bce8a.md) · *ft*
 - [Live news updates from November 23: Fed officials back slower rate rises, No 10 must ‘OK’ Scotland break-up vote](c91008f4-5927-452c-81a3-4a5088236313.md) · *ft*
+- [Live news updates from November 23: Fed officials back slower rate rises, No 10 must ‘OK’ Scotland break-up vote](d50376e2-0d5d-4815-8d6a-fed7ee29b431.md) · *ft*
 - [Live news updates from November 23: Fed officials back slower rate rises, No 10 must ‘OK’ Scotland break-up vote](da1221e4-3839-4e07-8334-20bae484ad04.md) · *ft*
 - [Live news updates from November 23: Fed officials back slower rate rises, No 10 must ‘OK’ Scotland break-up vote](e3adb215-870d-4f77-9ae4-0cfa16d6d78e.md) · *ft*
 - [Live news updates from November 23: Fed officials back slower rate rises, No 10 must ‘OK’ Scotland break-up vote](f6678009-a368-4fa2-8d1f-e5cbd66aa160.md) · *ft*

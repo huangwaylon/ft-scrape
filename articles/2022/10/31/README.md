@@ -1,8 +1,9 @@
 # 2022-10-31
 
-139 articles · [October 2022](../README.md)
+156 articles · [October 2022](../README.md)
 
 - [FT Crossword: Number 17,239](df6384de-e65e-4c99-a4aa-1066c1f17629.md) · *ft*
+- [Letter: FT’s take on business in Riyadh irks this reader](d87ac076-a5a0-440c-b2c6-eb00d0a4405a.md) · *ft*
 - [Letter: Turkey trumpets case for Ukraine diplomacy](a09544e8-8daa-4fa4-82e8-0f62e754033c.md) · *ft*
 - [Letter: Investment funds should do what it says on the tin](3488aa53-5c17-4ec0-a63b-7834a58c50ec.md) · *ft*
 - [India’s ban on Chinese video games proves to be a double-edged sword](0de5258a-c54e-4e75-97cb-013f5fa22bdd.md) · *technology*
@@ -44,10 +45,13 @@
 - [Bank of Japan’s inevitable pivot looms as a risk for markets](7dc54c2c-898e-4c96-b312-dad57e250a61.md) · *markets*
 - [Slick lawyers test the limits in distressed debt machinations](c793931d-7780-412b-9619-1bab24f87e7b.md) · *ft*
 - [FT readers — what is your favourite book of 2022?](debabb9f-8eae-48cb-b27c-82f5b63c316b.md) · *ft*
+- [Paddlefish Caviar Heist podcast review — when the Russian mafia came for US fish](e31ce4b2-6dba-4b04-9be4-28b80528119a.md) · *ft*
 - [Investors focus on hunt for returns outside US, says Sumitomo Trust chief](d6fbafa6-af88-4b02-9dab-8514b868c2fe.md) · *markets*
 - [Fresh chills — the best new horror fiction](6076b87e-23a5-4a81-80c7-a43cdd59ff18.md) · *ft*
 - [How to be bullish](5d4be270-7bb4-44b5-beb2-2cca7cf1f4c3.md) · *unhedged* (markets, equities)
 - [Amundi sounds the alarm on hidden leverage](71274b29-7012-4f12-b2e4-cc6f8fee4108.md) · *gillian-tett*
+- [Why Ukraine tariffs cause friction in EU-US talks](b580f8b4-7b22-4e10-8781-230fbc338f3b.md) · *ft*
+- [Ukraine ships grain despite collapse of Black Sea deal](f5360ee8-3299-40dc-b06d-7908de12e266.md) · *markets*
 - [Lessons in market panics from Xi Lizping](1ea9722a-9706-4c95-b445-e2b3e471c0dc.md) · *alphaville*
 - [US to deploy B-52 bombers to Australia as tensions with China mount](7bac7178-e89d-41b6-81d9-237a84952536.md) · *ft*
 - [More than 130 dead after bridge collapses in Narendra Modi’s home state](8abc2fde-2491-4eb4-8aa0-a912d9df9eb9.md) · *ft*
@@ -64,10 +68,13 @@
 - [Can Elon Musk muzzle tech ESG?](5ba1c7fa-f24c-4db3-aee4-362e76a1847d.md) · *markets* (gillian-tett, technology)
 - [China’s economic game of dominoes](84836908-8614-49f8-8293-f5e342efb8be.md) · *markets*
 - [Task to build new EU gas benchmark will be ‘demanding’, admits regulator](bad64ee2-cd03-416f-b01d-f35dc39e67ae.md) · *markets*
+- [The nuclear threats that hang over the world](f3dce448-a7e4-4fbe-80a4-d317af4b8317.md) · *ft*
 - [UK mortgage approvals and consumer lending fall as rising prices bite](573e07c5-8fce-4788-a956-2f489e2877be.md) · *ft*
 - [Musk orders Twitter staff to work day and night on ‘blue tick’ charge](ad4efd13-3e9e-4e76-968e-6d27b2c9346a.md) · *technology*
+- [Reaching for the whiskey](fde5a653-da20-4fe7-bed5-27951372af4b.md) · *ft*
 - [Suella Braverman fights for her political life](f35f74c9-f020-4b7c-8641-9c62e27de82a.md) · *ft*
 - [Japan spent $43bn in October to defend the yen](e989cd3b-ebda-49dc-ad59-30f1532af531.md) · *markets*
+- [Eurozone inflation hits record high of 10.7%](d783e38e-7a58-4285-b68a-55e357bb8c4b.md) · *ft*
 - [UK calls off probe into Czech billionaire’s plan to raise stake in Royal Mail](8e3d8b88-274b-4fe8-97d5-a6e93e94c292.md) · *ft*
 - [Blackstone braves frigid debt financing market with $14bn Emerson unit deal](d92ee0ae-faeb-497d-a8a3-1cc165ef5db5.md) · *markets*
 - [There’s one inflation gauge that bucks the trend](87cecb4b-bd7d-4aa5-b8ea-f509eb2a7031.md) · *ft*
@@ -81,6 +88,7 @@
 - [The real horror in ‘The Watcher’? The overheated property market](269f61c4-a46c-4017-b561-96742f803177.md) · *ft*
 - [Why Chinese students are falling out of love with US universities](e636d024-c6d0-438b-90e4-6bb491c7560f.md) · *ft*
 - [Is the Bank of England heading for a bananas split?](bd41445c-d04b-4320-b7cb-44a21b1912af.md) · *alphaville*
+- [Musk is right: we do need a digital town square](f7721046-b339-49be-977c-7cc9f657a002.md) · *technology*
 - [George Soros: Issuing perpetual bonds would show that Sunak is serious](2d3084f1-8956-4347-8dbb-191ad1aee64b.md) · *markets*
 - [UK Covid inquiry to scrutinise Boris Johnson’s WhatsApp messages](96c5edee-d566-4f9e-858e-0d0ad5f133cc.md) · *ft*
 - [Wheat prices: Black Sea export threat is just one constraint among many](ca11b629-96de-4f41-9d73-63ddc67ee61a.md) · *markets* (lex)
@@ -101,7 +109,9 @@
 - [The four routes to easing Northern Ireland’s political impasse](8abfe3f2-d07c-41d2-9077-dbc4c951f210.md) · *ft*
 - [Prosecutors charge accused assailant of Nancy Pelosi’s husband](5db63be0-3bdc-46c5-86df-dfbaa854d103.md) · *ft*
 - [Former Deutsche Bank trader seeks to overturn ‘spoofing’ conviction](e4b44c3c-2f7e-4f1c-bef0-07f75e908b99.md) · *ft*
+- [FirstFT: Biden accuses Big Oil of ‘profiteering’](7dd24da1-d77f-4833-adc3-17d9a126e448.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](02c1cf92-2456-47db-a870-7d4ae0d0d80c.md) · *ft*
+- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](0aee1696-554e-42da-aa7e-d45f81d390fb.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](0ed7e381-7d77-4bf0-8ea8-dd39ca7b240f.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](0f071ed2-f461-410a-bb1f-02d45d4815cb.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](103f16bf-8da3-4cd3-90dc-1ebc2588642f.md) · *ft*
@@ -121,14 +131,21 @@
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](6bcb3bd1-2bff-49f5-8796-7a1f5e66be45.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](7576e7f3-b3cb-45bb-a35f-7c45b452c319.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](7da5c4aa-0e59-4678-9894-15383f16f70d.md) · *ft*
+- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](7df42f55-45f6-49c4-8387-426e3ba28a7e.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](8978e058-4173-4518-bcd5-2dab417ee4b6.md) · *ft*
+- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](96c4bfda-5936-40fe-827a-b49b047276e7.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](9a1ea8ee-2759-480e-9898-a453ad754f0e.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](a3a7fa89-154a-499a-a1ce-f444c281935c.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](a400be96-d2b3-4e52-b344-f018d28ada46.md) · *ft*
+- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](a536449c-4aeb-4770-9e36-0759a63a9212.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](a53cea9b-4820-4534-824f-374ccc85dfc9.md) · *ft*
+- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](ad331c58-bcd1-4255-a4d6-444fc8c09866.md) · *ft*
+- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](adb98396-f632-414a-9335-a432aba98394.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](ade31025-c16c-4fb6-a0e6-76ba9d902a8d.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](b292a386-0bd9-4d5e-be2b-2a91bd241060.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](b3702cfd-f916-4bb8-bb73-e43c9d8ae6e1.md) · *ft*
+- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](b8550b84-75a6-4b7a-8bc4-d946f7b91b9a.md) · *ft*
+- [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](bf0c1746-0fe6-4923-9518-c47291011b50.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](d2014b0b-9bad-48c9-8620-ccd2ec0c3fea.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](d73a119a-d3e8-4d87-85af-625de00ef16e.md) · *ft*
 - [Live news updates from November 1: US ‘concerned’ Iran might consider arming Russia, Aramco profits rise 39%](db5fd9f9-b2d6-4945-adfe-e40796669286.md) · *ft*

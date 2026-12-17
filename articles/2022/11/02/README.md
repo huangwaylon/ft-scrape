@@ -1,6 +1,6 @@
 # 2022-11-02
 
-152 articles · [November 2022](../README.md)
+162 articles · [November 2022](../README.md)
 
 - [FT Crossword: Number 17,241](a0ff7468-0740-4b43-a109-6ebbd731d8da.md) · *ft*
 - [Letter: Japan’s relatively affordable housing is a welcome sign](432a8e4d-515d-4646-a97d-d69c36d0b281.md) · *ft*
@@ -23,6 +23,8 @@
 - [Housebuilders need tough love — and fresh thinking](8c4b28dc-bdbb-413a-9195-b53dea359e32.md) · *ft*
 - [Life sciences IPO lined up for London](5d149923-f9d5-4199-be62-067d86c137fe.md) · *markets*
 - [Elon Musk’s juggling act](31b5c60d-8de1-4437-8e5e-70bc9d6d1375.md) · *ft*
+- [‘Permacrisis’: Collins dictionary word of the year](f153c102-50fe-4299-8b35-7d1aa822ac28.md) · *ft*
+- [Elon Musk’s juggling act](d4778c77-5e79-4692-9f49-cf1448b1b1c6.md) · *technology*
 - [JPMorgan’s internal feud over wealthy clients](154717b5-b652-431e-8286-c75a9d09b682.md) · *ft*
 - [Shein copycats chase its explosive growth](580f8ec3-61c2-4e40-9958-98481d582c45.md) · *technology*
 - [It’s time to rethink our approach to luxury fashion](5d8494bf-118f-4380-bf1d-0b2bf229222a.md) · *ft*
@@ -52,8 +54,10 @@
 - [Divided government, diminished profits](4a4b7440-bbb5-48e5-827c-d9ac2db82f7e.md) · *unhedged* (technology)
 - [Travel mini-series: planning a trip, with FT Globetrotter](3662baa3-0764-40bd-82e8-aef48a3c1a63.md) · *ft*
 - [Germany signals openness to long-term Ukraine funding](37c7341d-a21d-4f0b-baae-b34aca0676ad.md) · *ft*
+- [Travel mini-series: planning a trip, with FT Globetrotter](ef6f4f9b-e520-46f3-af37-3d0267d1c92d.md) · *ft*
 - [Britishvolt secures five-week funding lifeline from Glencore](402a65a7-a722-4056-b2a9-167536c0418c.md) · *ft*
 - [Further reading](568bb121-7cf0-4973-ab87-02802a410fb1.md) · *alphaville*
+- [Ferrari raises profit forecasts as losses mount at Aston Martin](c785369f-a50c-40de-a627-63785262293a.md) · *ft*
 - [GSK lifts guidance after shingles vaccine boost](b4de306e-8d1f-4ea2-a7a1-b46ecb383848.md) · *ft*
 - [Stocks sink after Fed chair points to higher rates to come](5b1649a4-3bcd-4686-ad62-800b99cf7a00.md) · *markets* (equities)
 - [Chinese stocks boosted by planned rollout of CanSino’s inhalable Covid vaccine](9ba584a6-4d99-41be-8c43-7ef57b6af8bb.md) · *markets* (equities)
@@ -82,6 +86,8 @@
 - [SEC proposes mutual fund-pricing rule to protect long-term investors](b5217ae6-a723-4c9c-ba68-ef78f5c47d74.md) · *markets*
 - [DSM: ingredients group captures bitter flavour of the times](6b769e6b-e7d5-452f-af6c-8d7e89ec3bb4.md) · *lex*
 - [Apollo was a major buyer in UK pension fund fire sale](87cb4ae6-df3b-46ca-b57f-06855cffa9f0.md) · *markets*
+- [Glencore flew bribe cash across Africa in private jets, court told](f279e6d4-dcff-414b-a7f3-25331d0f8971.md) · *markets*
+- [Tax perks for holiday rentals under scrutiny](ee826d88-d122-490e-8917-f6702c80aa67.md) · *ft*
 - [The robo-minister tasked with helping Japan go digital](875a3404-ab5e-4af3-b872-930226fabf19.md) · *technology*
 - [Foreign born population jumps to 10mn in England and Wales](021c294e-b0ee-423f-8cb2-9ad70373564a.md) · *ft*
 - [QIA/Credit Suisse: cash injection suits recipient’s objectives best](2fb6a4a8-4f83-40dd-b0c8-588299a295ab.md) · *lex*
@@ -104,6 +110,7 @@
 - [Rishi Sunak to review pledges made in Tory leadership contest](dd1cdab4-e90f-4122-a41d-1a56a69597bc.md) · *ft*
 - [Home Office reports surge in Albanians crossing by boat to England](4049021c-3057-45a2-8ba2-80afccfbed0e.md) · *ft*
 - [Why are Britain’s over-50s really leaving the labour market?](125df3f1-b0c0-4a5b-bf96-9bca0fc06404.md) · *ft*
+- [Hedge fund Elliott warns of more pain to come after 2022 market rout](f3bb0f96-1816-4481-8318-4f7583326a4a.md) · *markets*
 - [L’Oréal suspends advertising spending on Twitter](17281b81-b801-4a8f-8065-76d3ffb400fa.md) · *technology*
 - [Magic mushrooms study finds ‘significant’ effect on depression](45cc600f-6491-49c1-aa9b-0c346427714d.md) · *ft*
 - [FirstFT: Markets struggle to interpret Powell’s message](73eff90a-df27-4f76-9aff-c1ad132d73ea.md) · *martin-wolf*
@@ -116,6 +123,7 @@
 - [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](1b5dcf4a-4680-4449-8b3b-60742027e1bd.md) · *ft*
 - [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](1c5feb49-d04c-4021-ba91-300ed4f2c1c8.md) · *ft*
 - [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](28172209-8aaa-4128-b18c-2483c04a3ae3.md) · *ft*
+- [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](305b59af-1f5e-4858-ae5e-ead090d5455f.md) · *ft*
 - [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](3de98260-aebb-414f-9bb2-4d34aed801b3.md) · *ft*
 - [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](407d1cda-e71f-4638-9c94-3e2d63abe824.md) · *ft*
 - [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](43237d7b-b5eb-45b6-8fad-d6e9c4ed4f4f.md) · *ft*
@@ -138,6 +146,7 @@
 - [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](75ad19ad-8fe6-49ad-a699-7e92a87eb7c6.md) · *ft*
 - [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](7c97d8a8-b66f-48cc-b4d8-af69d513b925.md) · *ft*
 - [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](887f17bc-1e86-446e-8559-64d316264fe2.md) · *ft*
+- [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](89d75e3d-de14-45fc-8050-16b7e03251a6.md) · *ft*
 - [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](923771e5-9ecd-4271-91c1-1d9b99e7e3af.md) · *ft*
 - [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](a4367ae2-64cf-498b-ba9d-dd36e6a77d6a.md) · *ft*
 - [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](a9fe9b82-19f2-4727-9307-e8b15e4e2402.md) · *ft*
@@ -149,6 +158,7 @@
 - [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](d68ae1f1-dfa8-4c4c-bf45-731ba93b8605.md) · *ft*
 - [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](d7c6ba11-1dd4-4136-809f-42f129051e0f.md) · *ft*
 - [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](db9f1b25-f23b-4c3b-8cb7-929cbdba0252.md) · *ft*
+- [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](df5ed819-6caf-4479-99ff-4116578636bf.md) · *ft*
 - [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](e3158abd-714c-4172-af77-b53749e823c4.md) · *ft*
 - [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](f305cdb8-c44a-452d-bfb2-f3e0b6477718.md) · *ft*
 - [Live news updates from November 3: BoE raises interest rate to 3%, Ukraine’s nuclear plant disconnected from grid](ff5a342d-4f8a-4db7-a16b-fb5cb8d5d5e5.md) · *ft*

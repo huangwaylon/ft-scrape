@@ -1,26 +1,55 @@
 # 2022-12-15
 
-22 articles · [December 2022](../README.md)
+51 articles · [December 2022](../README.md)
 
 - [Chinese insurers pull coronavirus coverage as cases mount](7b965b03-c473-47b8-87f9-941ee056ddab.md) · *ft*
+- [Letter: Castillo’s ousting is opportunity for Peru to make a fresh start](a4f60cdc-79eb-4f3c-b74c-8c80aeebd33e.md) · *ft*
 - [This Nimby charter isn’t only a problem in housing](f5a9cc61-ecdc-44c6-a8c3-0be92440342f.md) · *ft*
 - [Spies and Lies by Alex Joske — inside China’s intelligence operation](d98af531-6227-4666-aac5-cc286d2ae413.md) · *ft*
 - [What if work is making us sick?](3db7b215-a486-4389-8f9f-c6ec4f74b406.md) · *ft*
+- [Be more Michelle](f93588d3-a0ab-486e-85f2-a04e31cc2b98.md) · *ft*
+- [France under pressure to tighten crypto-friendly regulations](188231ef-e2d4-4b1a-8457-24b8b3103def.md) · *markets*
 - [Battersea Power Station gets its first hotel](7b3a2c94-36ff-4f26-a238-2028e1731a51.md) · *ft*
 - [What do you think about high childcare costs? FT readers respond](6031c52d-221b-43e8-b1b5-908d190faa1c.md) · *ft*
+- [Letter: A soldier recalls his relief as Ike ended Korean war](25d05fc1-9017-4339-aa93-a72c52b6da4a.md) · *ft*
 - [Fed enters a new phase](fafde5fc-acbd-43e2-be24-2b27ab18f165.md) · *ft*
 - [EU leaders to debate response to US stimulus](cc0b5606-0269-49b2-a15d-3b464a39932b.md) · *ft*
+- [Rio Tinto reluctantly hunts for deals as mining industry consolidates](fb0ef893-da01-4fe9-906a-36ff272cce78.md) · *markets*
 - [Northvolt’s new chair urges Europe to follow US lead on battery subsidies](4e39bb68-58bb-465d-b11c-4b426640409c.md) · *ft*
 - [Inside Samsung’s Fold 4 and Japan’s hopes for IBM](847c35ba-cdff-4a1d-a8f2-5f878fdb0c86.md) · *ft*
+- [CAT got the cream](0258ee16-d123-47c2-b679-f16d5dd618c6.md) · *alphaville* (markets)
+- [Norsk Hydro plans ‘thousands’ of cost-cut initiatives as power prices bite](a0468372-2afa-4a9e-add8-ee4b7afea4b0.md) · *markets*
 - [The Book of the Most Precious Substance — Sara Gran’s fifty shades of vellum](f2c0f56d-aa24-48f1-9ea5-6a1cd8254a75.md) · *ft*
+- [The west must massively upgrade its financial commitments to Ukraine](16fd6919-c7c2-40fd-87c8-a9a07819ba02.md) · *martin-wolf*
+- [Grant Wahl, the pioneering journalist who got it right on Qatar](fed6b727-421c-4704-ab60-1787e7875818.md) · *ft*
+- [Bank of England raises interest rates to 3.5%](f8c52506-f76b-4bb0-99fa-c92ae83236e5.md) · *ft*
 - [European parliament to ban all unofficial ‘friendship groups’](76a9eca0-700e-48b6-b3ae-e44dcd06455c.md) · *ft*
+- [ECB raises rates to 2% and warns of more increases to come](c76d26a3-b103-49a3-92fe-ff50f8c9ac72.md) · *ft*
+- [China/US blacklist: chip designer Cambricon becomes tech war casualty](aa6c9b26-153a-4c94-a500-e5e7b9a1a159.md) · *lex* (technology)
+- [Crunch time for TikTok in the US](340e56e4-9db0-4399-b691-41f52decc71e.md) · *technology*
 - [Peter Thiel brands US midterms a ‘depressing disaster’ for Republicans](b6e883cb-6923-4bf4-a884-6de2ae167fcd.md) · *ft*
+- [Currys: impairment confirms costly Dixons deal](0183487b-29f1-42a9-b8d5-8d6e28881387.md) · *lex*
 - [Potentially toxic air pollution hazard identified on London Underground](ea29ae8b-4f0c-4faa-91e1-61f076055ec4.md) · *ft*
+- [Silence on biodiversity is deadly](d24a44c2-79d9-47d7-914c-ee86cde89710.md) · *gillian-tett*
 - [H&M/Inditex: inventory overhang weighs on profit outlook](3c752beb-90a8-4fed-b169-7f5e3c3bc386.md) · *lex*
 - [Ministers consider planning shake-up to boost affordable housing](9911efd1-1d38-4700-abef-120656e1c96a.md) · *ft*
+- [Windfall tax pushes Harbour Energy to snub North Sea licensing round](1a219f8c-5b23-497f-8db6-5fda92caacbd.md) · *markets*
+- [Scotland top-rate tax rises widen gap with rest of UK](0d33fa48-30ce-42a1-bab3-d8d707aa643c.md) · *ft*
 - [US hits Russian oligarch Vladimir Potanin with sanctions](e2d063a9-313f-4584-b205-7a2283f13eb5.md) · *markets*
+- [Unilever resolves Ben & Jerry’s lawsuit over Palestinian sales](b26ec3e1-2a80-4c91-a222-2174d6d450a9.md) · *ft*
+- [Christine Lagarde’s hawkishness reflects Europe’s stickier inflation problem](01ee0fa6-fcb2-473e-8bdc-006a6cba89e6.md) · *ft*
+- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](04847b5a-8f54-4cf8-91db-48a7f0f44b9c.md) · *ft*
+- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](11bd45ee-b7ca-425e-8a68-cd8de9753569.md) · *ft*
+- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](2efb129e-f4b7-4fcf-8fac-3d4f822dfd64.md) · *ft*
+- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](49d66711-c25c-4329-9d7b-adb170431b18.md) · *ft*
+- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](4e25b507-ecc8-48d8-9097-b6597aaa46d8.md) · *ft*
+- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](51da89e0-5600-4b33-9f39-761ff17e35a9.md) · *ft*
+- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](524cc13a-6e7d-435d-a6d4-00bbddb9719b.md) · *ft*
 - [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](afb31e5c-cba8-4f3a-800a-abce4df7421d.md) · *ft*
 - [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](b9e6682a-6f9a-4d55-bfda-2650b90fb851.md) · *ft*
+- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](ba47dd0c-fc20-4ee0-8e83-815161a18cf0.md) · *ft*
 - [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](bfc805f7-2a6f-4007-8b44-aa596a55b530.md) · *ft*
+- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](c121f932-ff1a-4f73-8aef-1cbdeb8e9cee.md) · *ft*
 - [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](e7908340-4cfa-4a84-86c5-e93ab9ee8950.md) · *ft*
 - [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](f826d1c2-cf49-40e8-926b-5f80f502feb1.md) · *ft*
+- [Live news updates from December 16: Goldman to sack up to 3,900, French nuclear reactor delayed](fc0354d6-5cda-4eb9-ade7-01d123e4c54d.md) · *ft*

@@ -1,6 +1,6 @@
 # 2022-11-18
 
-127 articles · [November 2022](../README.md)
+133 articles · [November 2022](../README.md)
 
 - [FT Crossword: Number 17,255](517052a3-b34d-49a5-94a7-322baebe6940.md) · *ft*
 - [Letter: Art vandalism is odd way to defend a common future](9a08b6c2-50dd-45a3-a68c-4721d45f3886.md) · *ft*
@@ -26,6 +26,8 @@
 - [North Korea fires suspected ICBM into waters off Japan](e6aad9f3-d528-4f15-bee3-298ab20fb2c6.md) · *ft*
 - [19 buys to put you in a spin](3b3c332b-18db-45d8-8268-653f1da99449.md) · *ft*
 - [Business champion sets Irish diversity standard](e222d1d4-806b-44b8-ac5e-c3cd47d7a856.md) · *ft*
+- [The best places for flamenco in Madrid](fd1fafb0-71bf-41ab-8279-d2b14ec9832e.md) · *ft*
+- [UK media has diversity sights fixed on 50:50 objective](a464da62-a582-4bba-b20a-44f0c9a09cb7.md) · *ft*
 - [Francesca Martinez: wobbliness is a way of ‘normal’ life](179b291d-8c77-49a7-bae5-03746059e632.md) · *ft*
 - [Masayoshi Son’s $4.7bn ‘IOU’ to SoftBank](e145d40b-2740-4b4e-8300-e11313e6ff37.md) · *ft*
 - [The masculinity crisis](2122af5e-f094-48e8-a9bc-67ca221fbdf1.md) · *ft*
@@ -47,6 +49,7 @@
 - [Checking in: the Ned comes to New York](12dda979-7dc3-4ed5-99b5-f2767358d2a4.md) · *ft*
 - [Mack knifed](45af92b9-3e06-477b-9226-ed659cfae5b7.md) · *alphaville*
 - [EU sceptical about a climate agreement in Egypt](13aabb68-7c47-42af-9f6c-584fde4b3d51.md) · *ft*
+- [Can the market rise without Big Tech?](e7bb2822-f2e2-4fad-8baa-2a63dc4ad433.md) · *unhedged* (markets, equities)
 - [Montparnasse Musique: Archaeology album review — from Paris to Kinshasa to Johannesburg](827f8043-2288-403a-96f3-cfb4f9243552.md) · *ft*
 - [Exonerated trader sues Deutsche Bank over Libor rigging allegations](3952a20b-dee2-44a9-8756-a6f393707bda.md) · *markets*
 - [Further reading](76922ee0-b58e-4f47-8ea0-a23002e1a2b4.md) · *alphaville*
@@ -95,7 +98,9 @@
 - [Royal Mail: financial crisis deepens as posties invoke the Santa clause](b77868b5-4d10-4834-a3e0-6f89c48441be.md) · *lex*
 - [Death of Iranian boy during anti-regime protests fuels fury](3fb168bb-da90-4286-b986-256ad4708607.md) · *ft*
 - [Stealth taxes could prompt UK entrepreneurs to sell, business warns](89728e07-c02f-42e1-a094-95e291844ab3.md) · *ft*
+- [Coinbase’s headcount: a mea culpa](d9c46f14-6309-4d16-83a1-173f86fc2cd2.md) · *alphaville* (markets)
 - [Climate summit at risk of ending without a deal](66b5c3e9-2df8-4ab3-8d23-c4b1ce2e0e51.md) · *ft*
+- [US grants immunity to Saudi Arabia’s Mohammed bin Salman](c787ac0c-5da5-4437-8881-ee8ef18ac22c.md) · *ft*
 - [Latin Americans fight it out to lead scandal-hit development bank](2bd60fd3-169c-476d-8d43-e429e6c99f1a.md) · *ft*
 - [The UK music bar reborn](8a94ef82-8dee-4e42-a486-9299ee8c7e64.md) · *ft*
 - [‘We really want to be first’: UK fights to lead new space race](06b31043-0a12-42f4-9b7f-54e1d1a19211.md) · *ft*
@@ -106,6 +111,7 @@
 - [Qatar faces the harsh glare of World Cup publicity](6e551dbf-ed22-41ed-9f3a-31d78d301367.md) · *ft-view*
 - [Elon Musk’s chaotic reign boosts Twitter — and its smaller rivals](50ed746a-e095-4280-abba-b34aa31634eb.md) · *technology*
 - [Gap: still threadbare, despite surprise profit](e6784b5f-ea5e-4c6e-9626-84f1bd8715b4.md) · *lex*
+- [Tory MPs hit out at Hunt’s tax rises](efeba04f-2f9f-43ca-b2ec-fc25a63217b1.md) · *ft*
 - [FTX: inside the crypto exchange that ‘accidentally’ lost $8bn](913ff750-d1f4-486a-9801-e05be20041c1.md) · *markets* (technology)
 - [UK government under fire over ‘inexplicable’ Bulb decision](c26cad7f-92b8-4335-a4eb-7dd4ec65af23.md) · *ft*
 - [European fighter jet project moves into next phase](f6a2028f-2001-440f-91db-9e13dcdb8127.md) · *ft*

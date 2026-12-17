@@ -1,6 +1,6 @@
 # 2022-10-17
 
-161 articles · [October 2022](../README.md)
+162 articles · [October 2022](../README.md)
 
 - [Japan hopes surge in foreign tourist spending will offer upside to weak yen](7ca839e6-0a6b-43cd-b354-ab003724d1f4.md) · *ft*
 - [Japan’s biggest refiner Eneos on acquisition trail despite yen fall](5889ef8f-025c-4142-b25b-abfe199df706.md) · *markets*
@@ -45,6 +45,7 @@
 - [Credit Suisse reaches $495mn mortgage settlement with US prosecutors](182fb7d0-4906-47ea-9063-ac8efd633966.md) · *ft*
 - [Further reading](3acf5c04-c8c6-4c91-aaac-96bd9e6ab95f.md) · *alphaville*
 - [China delays GDP data release in middle of Communist party congress](7fde9d30-0754-48cd-8502-658c175cd99b.md) · *ft*
+- [Hargreaves Lansdown chief Chris Hill to quit next year](edee1b75-e2ee-47b3-a20b-f78fed716d70.md) · *ft*
 - [Russia carries out drone strikes in central Kyiv](c33aed34-c2ea-4068-9ca1-457736887c5d.md) · *technology*
 - [Wall Street stocks rally as traders turn to corporate earnings](68f11b9f-ad85-456a-a398-6a1c54605c85.md) · *markets* (equities)
 - [China state banks step up dollar sales to support renminbi](b4a75f35-ccf1-4bec-8596-f3ed4ec6de6c.md) · *markets*

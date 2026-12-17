@@ -1,12 +1,13 @@
 # 2022-10-18
 
-158 articles · [October 2022](../README.md)
+160 articles · [October 2022](../README.md)
 
 - [Investment Masterclass: the cheapest way to invest](4df5a6c8-9c4e-45bf-a2da-77ed1fb46123.md) · *ft*
 - [Masters of rap could help bridge the financial literacy gap](85febcea-8519-47bd-96e0-71cd89bc1f98.md) · *ft*
 - [British public supports reset in relations with Brussels, poll finds](c583fe90-395c-42fe-8d82-1bcd0bebd57a.md) · *ft*
 - [Book review: Still Broke by Rick Wartzman](e46f6a2c-68b0-4554-aaa8-b7525e6f8f3d.md) · *ft*
 - [The best mascaras for luscious lashes](6df1a176-6905-42e6-9248-cbb957cf6698.md) · *ft*
+- [I work at a big tech group but have an attractive offer from a start-up. Should I take it?](e8f815de-d13c-43de-a54e-89fd92bdb3f4.md) · *technology*
 - [Latin America’s inflation lessons for the G7](47d7fa8a-47d9-4a4d-ade2-9472dca146b9.md) · *ft*
 - [Toyota was a hybrid pioneer with the Prius but struggles to leap to electric](23707b53-0737-4271-bce2-65471005f34c.md) · *ft*
 - [Christian Rynning-Tønnesen: End of electricity sharing is big risk](fbad6d78-041c-4382-bf01-30fe3102630a.md) · *ft*
@@ -50,6 +51,7 @@
 - [The tiger who came to Ai Weiwei](cbd098a6-fa5e-4657-8bd8-5b6a460adb72.md) · *ft*
 - [Peter Obi’s ‘Obidient’ movement shakes up Nigerian presidential race](92800e67-66a2-4eca-b5e5-009bf000c87a.md) · *ft*
 - [China’s GDP data delay fuels concern for economy](93daf530-14c1-4877-8d59-d4f184fec0d6.md) · *ft*
+- [Arctic Monkeys’ The Car album review — a stylish, plush affair](773c9da8-b642-4494-8928-9c37ce1211e9.md) · *ft*
 - [The energy sector’s divergent paths](9e4f6d80-0962-4d85-ae3a-8c69ac2a19c2.md) · *markets*
 - [In gaming today, ‘black people should not be an afterthought’](978c60ab-f780-4a9d-a4c2-4222de69f875.md) · *technology*
 - [Poachers turn gamekeepers in the gilt safari](4bcdb23d-e8eb-46a1-a149-49c49a157243.md) · *alphaville*

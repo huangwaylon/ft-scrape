@@ -1,35 +1,113 @@
 # 2022-12-08
 
-31 articles · [December 2022](../README.md)
+109 articles · [December 2022](../README.md)
 
 - [Letter: Why Ukraine should be wary of negotiations](fbf93cd2-d947-4856-b4c8-5a13a7b31256.md) · *ft*
+- [FT Crossword: Number 17,272](043b0535-d484-4bc0-9f9c-fa164a399cd2.md) · *ft*
+- [Letter: Britain derives its freedom from English common law](7d1c6020-c162-4d53-8569-a3be3bcd0652.md) · *ft*
+- [Letter: Ghana’s plan to swap gold for oil has implications for the dollar](403e39de-dace-4266-a525-5a36185faa82.md) · *ft*
 - [Fosun-owned Lanvin’s future hangs by a thread](fd6ec3b0-95ef-4bd4-bca7-0605dcd4aa30.md) · *ft*
 - [‘What’s the point of buying?’ China’s property woes push young to rent](f737dd05-26ed-452f-8acf-b16139fcea3d.md) · *ft*
+- [UK bank hubs offer lifeline to those struggling in a cashless society](2db87e56-8a45-4dc2-8f3b-227cf4902ca4.md) · *ft*
 - [The playground project](e4fdc9cc-b6bb-4c4f-b68e-1c12ba297fda.md) · *ft*
+- [Political turmoil in Peru](b004d733-271b-458e-8470-b8715eb78e52.md) · *ft*
+- [How threatened is Australia by the rise of China?](61b97a1b-2069-4ec3-9d5c-f7bf905ca8e1.md) · *ft*
+- [Four days' work for five days' pay: does it work?](1ecf62bc-2e9b-4b45-876b-9a8f4a09059c.md) · *ft*
+- [Western officials blame Turkey for oil disruption](990d893c-6acf-4d7b-a4cd-765ab2da2393.md) · *markets*
+- [US fund managers cross Atlantic to buy European oil stocks](5801e858-c25d-4cda-ba24-f2fdd883a3df.md) · *markets* (equities)
+- [‘Worth the wait’: Georgia run-off result cements Democratic Senate gains](8005fde9-3ed9-4aa7-adf9-3d3d6df0df89.md) · *ft*
+- [The risk of talking down trade](8508f559-d59d-4936-99ff-40e191a14e9c.md) · *ft*
 - [Four days’ work for five days’ pay: does it work?](177153f1-2cab-449f-a1dc-4fe4f2ea83cf.md) · *ft*
+- [Emma Corrin is luminous in gender-switching fantasy Orlando](35ee4846-61de-488d-9d61-d8906630e9e9.md) · *ft*
 - [Rupert Murdoch’s tricky dilemma over Trump](0c97e2e0-4c9e-4287-ab76-644ae55552a6.md) · *ft*
 - [The secret lives of MI6’s top female spies](741772c0-ee76-4d3d-bfcd-4fabc1fb405d.md) · *ft*
+- [ANC grassroots back South Africa’s Ramaphosa — for now](0eed14f9-fa45-4cc5-bc95-17d2c4efffec.md) · *ft*
+- [Monte dei Paschi: how far did Italy go to draw a line under its troubled bank?](f808de16-ae3f-499c-8927-702355287c50.md) · *ft*
 - [UK businesses turn to employee-ownership at record rates](27e25bf9-e1a0-445d-aa90-339eacb0c686.md) · *ft*
 - [Heavy selling of European equity ETFs reverses 2021 inflows](7b783262-2f4f-4260-9ca9-37ea0a12a776.md) · *markets* (equities)
+- [World Cup 2022 in charts: how football is changing](a7c29bcc-3ce3-4825-953e-b3232db83e5a.md) · *ft*
+- [Auction sales slide in Hong Kong](7b55f8a4-871f-4497-a801-b033e2966ffa.md) · *ft*
 - [Political turmoil in Peru](536f3a88-73a4-4a11-a21d-762588b55d04.md) · *ft*
+- [BT pension scheme warns it may need ‘support’ from company](087f551a-793b-4b20-8f8d-5b49a3b2e5d2.md) · *markets*
+- [Bluebell puts a target on Larry Fink’s back](60a13400-2f1f-45ad-b1ed-19e4442515c1.md) · *ft*
+- [Big cities drive half of global economic growth](24dbcc0f-7974-48d7-9824-ab86b58a3a29.md) · *ft*
 - [Hungary challenges EU to a game of chicken, again](05d0c1e5-1e53-4d8c-9867-9a7fd2760392.md) · *ft*
+- [Unions’ inflation warning?](96a5dba9-da0b-4af9-a7cc-94636ad98698.md) · *unhedged*
+- [Global regulator calls for ‘urgent action’ on clearing houses and insurers](ffc51ab8-5503-4d25-864c-b82bbe2eb1a8.md) · *markets*
+- [Trafigura’s shareholders and top traders to split $1.7bn in payouts](198febe1-08ec-4a63-8b8d-11793464ebfd.md) · *markets*
+- [Further reading](cf676008-d77b-4f6a-93d7-e5466d724754.md) · *alphaville*
 - [Tory party is nowhere near ‘peak retirement’](786beda5-ddb7-4408-b420-4e12bcc34705.md) · *ft*
 - [US stocks move higher as investors weigh slowdown risks](76f844f6-7458-48cc-b297-2d2bb8c5f4f3.md) · *markets* (equities)
+- [The robo-cot with a heart](477cd16a-3e5a-4ce4-a34a-fa08eaf02e7b.md) · *technology*
+- [Iran executes 23-year-old protester](42eda2bb-93dc-47c5-9b51-88eeb9941380.md) · *ft*
 - [The Plimsoll, Finsbury Park: ‘the most spectacular, inventive, beautifully crafted food’](6f7e8df9-6245-442f-9116-5604c4a1fec7.md) · *ft*
+- [Qatar’s World Cup is a festival of cosmopolitanism — not nationalism](239d36d2-7c36-48bc-bc7e-57624caa17f8.md) · *ft*
+- [Emancipation film review — the problem with Will Smith’s comeback movie](a5dcfae9-143b-4688-be4f-9049aaabb22c.md) · *ft*
+- [Fuel could soon become a deflationary force](343c335d-21d5-4f8b-9e57-7bfe5a868773.md) · *markets*
+- [Sportswear group Frasers defies retail downturn as it posts rise in profits](19c2ff93-ad52-4b26-8e9c-fc1b422fd49c.md) · *ft*
+- [Long-dated US bonds offer investors hope](9d5b9126-e1ec-4e35-ace9-c25c1a39b3e3.md) · *markets*
 - [Tesla/Thailand: tax breaks electrify local car market](6ef3ae63-a7cb-4d4b-a137-c7554f88dcd9.md) · *lex*
 - [ChatGPT is less wowed by itself than we are](6403641d-1f5f-4702-af4b-2f1bfe993559.md) · *technology*
+- [Fred Again brings old-school rave up to date at Brixton Academy](0ba1570b-0be3-46ed-af8e-fcfd82201e0c.md) · *ft*
+- [Xi Jinping hails ‘new era’ in China-Saudi Arabia relations](a3ad8e0c-d8e5-4fb3-b3af-39320ecf6b0d.md) · *ft*
+- [Neuralgia clashes with exceptionalism in Northern Ireland](8e158e6f-4209-424f-9381-4e3a4eec434b.md) · *ft*
+- [Little America Season 2 review — idiosyncratic stories of immigrant life](681d117f-b8c7-4d2f-a38c-4e94864abf70.md) · *ft*
+- [Hipgnosis sticks to song catalogue valuation as shares slide](060b53d5-8977-4fbf-8b7a-51c253135f8d.md) · *ft*
+- [In celebration of David Gardner](06e3db0f-af19-45da-96ad-256875872c41.md) · *martin-wolf*
+- [Crypto creditors anonymous? updated](706144ea-d626-4a47-95c3-48dc6e9bbc2c.md) · *alphaville* (markets)
+- [Barclays: the pegging will continue](d65dfc2d-f045-40cb-9fe0-33656806cad6.md) · *alphaville* (markets)
 - [Nocebo film review — Eva Green succumbs to hysteria in high-concept horror](90c2a199-6390-48a8-ae77-e2d6540d327a.md) · *ft*
+- [Mr Bachmann and His Class film review — remarkable glimpse into a multicultural German school](48b47862-e384-49bb-bd37-83ee763fc0cd.md) · *ft*
+- [The Silent Twins film review — unsettling study of a wordless world](c48f9778-2f75-4bbe-b9ee-ac377e272b59.md) · *ft*
+- [Harry & Meghan part one review — a Netflix appeal for both admiration and pity](f210284f-1ccf-407e-be1a-d5036d5b370c.md) · *ft*
 - [Hot property: five homes for sale with Christmas spirit](3110090b-bc31-41b0-99d3-102cc459af96.md) · *ft*
 - [UK pensions/LDI: crisis fallout has implications for scheme deficits](8ce28002-c722-46aa-8956-44bd7a138262.md) · *markets* (lex)
+- [Suspended Tory MP says party decision was ‘wrong and unjustified’](644ba237-4b8f-4448-84c0-c4652e00c7f8.md) · *ft*
+- [Shell’s energy supply arm sought £1.2bn of support from parent](d049da26-2f2c-4f05-bf15-6a643c6da9ac.md) · *ft*
+- [Wild — the wayward life of Peter Beard](62aec136-61df-42a2-b7f8-2423e7ab9b62.md) · *ft*
+- [Light needs shedding on the dollar swaps black hole](4d6a65f6-3616-4d00-b00e-b842351b95dd.md) · *markets* (gillian-tett)
+- [Wirecard bosses accused of ‘criminal racket’ as trial begins](a1f6408c-74f5-41aa-89cb-27180892a306.md) · *ft*
+- [EU revamps VAT rules in bid to stamp out fraud](024b2ac5-5434-4e65-8f97-b301b709f2de.md) · *ft*
+- [Republicans are wrong to oppose IRS funding boost](c29fc37d-6aeb-4e91-9177-47534bcef771.md) · *ft*
+- [Unilever: slimming down ice-cream brands could improve slow performance](53bb9da3-0d63-4e20-8f0f-01daa5773e87.md) · *lex*
+- [US House passes bill protecting same-sex and interracial marriages](ac580b38-5d24-4720-bd91-1d8a4a213e2a.md) · *ft*
+- [DS Smith to close Kent factory as it pushes ahead in Europe](349072ab-b503-4d73-8e95-75b90c195e24.md) · *ft*
+- [ExxonMobil: oil major is right to focus on pumping shareholder returns](e7e944e4-b705-4b4d-b5c8-4cabf9d1d941.md) · *markets* (lex)
 - [Croatia gets EU approval to enter border-free Schengen zone](5c46bcbb-7b1b-4e4b-827e-a9bc5dda5949.md) · *ft*
+- [Peru’s ousted president appears in court after being charged with rebellion](2057b224-7f84-4fd3-a0ad-9cd022f143f7.md) · *ft*
+- [Reports on alleged corruption in Unite union handed over to police](9abfd8a8-30bf-4087-b264-c70f91f68fc3.md) · *ft*
+- [Inquiry hears of postmaster compensation struggles](98a5c7e2-ffa7-4e04-a508-662970c3d280.md) · *ft*
+- [Numis warns of bonus hit as equity market activity dries up](5d356383-bfe4-4955-92e2-60f9dfa2e381.md) · *markets*
 - [UK ministers blamed for blocking possible rail strikes deal](f181e88b-777e-4285-902c-55f925213fd8.md) · *ft*
+- [Lula appoints Workers’ party loyalist as Brazil’s new finance minister](fae91099-70eb-4300-84af-de6c19f1f028.md) · *ft*
 - [FirstFT: FTC flexes its muscles over Microsoft-Activision deal](edc90bfa-cadc-4c68-9595-056ad38e2ed7.md) · *gillian-tett*
 - [US House passes $858bn defence bill with weapons funding for Taiwan](3392ecb4-e13a-4bb4-a05b-2029e070dcb9.md) · *ft*
+- [City minister sets out post-Brexit reform of financial services](93c92b43-32c5-47d2-83b9-7e9450ab6dfa.md) · *markets*
+- [City set for boost as Hunt loosens financial services rule book](7fd1b000-774a-45a2-bf89-611fde48f7ba.md) · *markets*
 - [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](0a0be2ce-3428-4a41-ad13-96179010e3b3.md) · *ft*
 - [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](0b4d148f-fafe-4aca-bf06-4cfb7c8db755.md) · *ft*
+- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](1f9ad5d6-7c3a-4b64-9fcd-0cf20ed9a00c.md) · *ft*
 - [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](2ab35678-a460-476e-98c1-95230602904b.md) · *ft*
+- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](3cb9231d-d6e9-45e8-a21f-c3c8a8e1c8b5.md) · *ft*
 - [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](43af4ab7-6b4d-41ec-9735-a1451ece1b78.md) · *ft*
+- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](51b7f0dd-b6ba-47b0-99d8-aa99d5075cd8.md) · *ft*
+- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](524ebdd5-ec1f-4a5c-872d-036d4cd7d9ef.md) · *ft*
+- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](5af2055b-0106-4b53-a1e4-ab99a32a7c4c.md) · *ft*
 - [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](5b172f7d-f934-4090-9365-31ed2a962193.md) · *ft*
 - [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](8000b024-9509-4897-b0f1-a76506c6f1b7.md) · *ft*
+- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](8b1ab8e4-4176-4b4a-8e46-2ecabef0b427.md) · *ft*
+- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](8b57c894-7408-46a4-80d8-7e91110e9e52.md) · *ft*
 - [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](998a0342-336e-40c9-92f2-a4316f13db9b.md) · *ft*
+- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](ac7f4d45-c50f-43c9-bb91-e3b307414e08.md) · *ft*
+- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](b1d1645c-2d96-4f3a-86f9-94f42d01d9de.md) · *ft*
+- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](bb086e49-1d99-4f36-882e-b5e72bb089fc.md) · *ft*
+- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](bb5c2cfe-f1f2-4af2-b6c9-0b818f498367.md) · *ft*
+- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](be0c15e6-5e36-4390-8bf9-8cd6ee27a45a.md) · *ft*
+- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](cf2b02ef-65d9-407b-bfd7-b0427ce75ca3.md) · *ft*
+- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](d1d7d9af-8874-429e-b3f5-da5d808d6d0f.md) · *ft*
+- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](d2fa3442-80d3-4ffa-a84b-36d89565cb19.md) · *ft*
+- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](dd52bdb4-efdc-4e62-9611-92755647f254.md) · *ft*
+- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](e3e9550c-38e7-45e9-b91a-06fd03a2d743.md) · *ft*
 - [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](e861c73f-5e88-4233-9343-edfbff317099.md) · *ft*
+- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](ed3d24e6-0646-40ec-8513-2ff2f4f1cf33.md) · *ft*
+- [Live news updates from December 9: Putin threatens to cut oil output, Bankman-Fried to testify at Congress](f61f84c2-a08d-4f0b-a51d-c1131c3566dc.md) · *ft*
