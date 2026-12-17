@@ -1,41 +1,133 @@
 # 2023-06-21
 
-37 articles · [June 2023](../README.md)
+129 articles · [June 2023](../README.md)
 
 - [Temperatures spike as seas warm up](dfe0d2a2-a3a3-4208-ac9e-969af7657ee2.md) · *ft*
+- [A spending injection alone is not the cure for China’s ailing economic recovery](d7544462-8449-490b-a321-cd4501a8ccbc.md) · *ft*
+- [Letter: Boris vote — that was the real curveball for Sunak](955d3c0a-6035-446a-be64-03fa8f95f0de.md) · *ft*
+- [Letter: Deep-sea mining start-ups should be careful what they wish for](fd1ab24e-a96d-4e71-ae78-7c442ba7d114.md) · *ft*
+- [The day nickel trades gave LME a rude awakening](bb285f43-08ec-44f3-b24c-3737fdb60bfc.md) · *markets*
+- [Ruffer clients question links with Crispin Odey](2280ec70-a256-48f6-a3ae-aa08a86ff2d2.md) · *markets*
 - [Mass UK house repossessions unlikely despite soaring mortgage rates](ac1808b6-33df-4f94-9ff2-2282f1c2bc1c.md) · *ft*
 - [The downfall of a UK hedge fund titan](2954af40-de3d-4bbe-a8fd-5706bd3eceeb.md) · *ft*
+- [Food and Drink mini-series: Rethinking Mexican food and drink](b9bc2753-1efb-47ee-9370-4196d52b2ca9.md) · *ft*
+- [The playful fine jewellery that ‘pops’ on social media](7f2e47c7-b117-4d3a-84cb-5fdfd4389103.md) · *ft*
+- [The ‘exhilarating’ discoveries that lure scientists to the ocean deep](e5c8c98b-832b-4fef-af42-2fba2adcb55b.md) · *ft*
+- [Murky world of global food trading is too important to ignore](481f3646-6b0f-4512-a0f8-f4746fc4c7ab.md) · *markets*
+- [15 summer festivals and events to book now](ef08a466-0e26-4cb1-84ac-8127e1f84c27.md) · *ft*
 - [Property-owning south Asian families face IHT challenges](4d3a67ff-af45-4089-933b-5ba8d86dfa84.md) · *ft*
+- [Developing countries ‘left behind’ in clean energy shift](763aef4f-6736-485f-87b4-27332d21f345.md) · *ft*
 - [TikTok prepares ‘Project S’ plan to break into online shopping](d1163c7e-ae25-473c-abef-f3afccd1a5b5.md) · *technology*
 - [EIB chief calls on EU states to rebuild Ukraine now](c3cdecae-b754-4842-8d1d-5c9cf6c8e170.md) · *ft*
+- [Mood rings aren’t just for kids](fc955e95-0935-48a2-b864-ee478a2686bb.md) · *ft*
+- [The designers modernising men’s jewellery](6c6c3d74-5b12-4c39-b614-770e42bb494e.md) · *ft*
+- [Synthetic embryos create an ethical catch-22](9b030a08-fec2-4481-b6b6-c1cba8e7660c.md) · *technology*
+- [In praise of cufflinks](cdefb40a-960f-40d5-ab1a-ce2905d02427.md) · *ft*
+- [$10bn pours into JPMorgan covered call ETF this year](469a8e31-a666-4474-be1f-f1b8f504187e.md) · *markets* (equities)
+- [Plump for pumps if the UK wants greener heat in homes](6dbc0194-8bce-44fa-a906-b8693d597783.md) · *ft*
+- [Kukas: ‘I was born looking at shapes’](d0ef1eb7-4d72-4b3c-bdd8-bc9eb3e4b340.md) · *ft*
+- [X-ray vision: a surprising source of recycled silver](b0d621e0-ea8e-4bdc-b028-74cb6112c86b.md) · *markets*
+- [Best summer books of 2023: Fiction in translation](ebd55a2f-b1f2-421f-af9a-236a59f47854.md) · *ft*
+- [Petrobras CEO says not keeping oil reserves up would be ‘fatal error’](958773d5-c11f-47db-85c0-a7f78a2b1af7.md) · *markets*
 - [Badi behaviour: the joys of river and lake swimming in Zürich](17abc354-e3b9-48b8-8a25-bdccb4426f7f.md) · *ft*
+- [‘We’re suffering’: soaring costs create opening for Sierra Leone’s opposition](b6e89db4-d4ec-47c1-8665-53b66701718e.md) · *ft*
 - [Credit Suisse’s lawsuit against SoftBank thrown into doubt after UBS takeover](b28796df-ee57-4c2a-9ac4-e86a54d9c93f.md) · *ft*
+- [Should Lazard go private?](fad82f6a-82f1-47f6-b25f-05fa21ed0ceb.md) · *ft*
 - [The secret lives of jewellers’ workbenches](1fc0cf7e-c4dd-4548-a269-9c5a5857486b.md) · *ft*
 - [Unpalatable news — an Amy Hwang cartoon](232e7b41-0117-4d2c-9cad-3658407c0b05.md) · *ft*
 - [JPMorgan to cash in insurance policy after botched $175mn Frank deal](359ad3a1-7c94-403b-8caa-0134a0443d1c.md) · *ft*
+- [Rwanda criticised for backing rebels in DRC accused of atrocities](a383687e-7c79-4312-8018-415e44749fe9.md) · *ft*
 - [Best of: What’s the point of HR?](c5e5353e-8462-4e25-87c4-89541c872ffc.md) · *ft*
 - [Pasta producers in hot water over soaring prices](e9870f4e-da53-45b1-92ae-82cdf17f5f95.md) · *ft*
+- [Pension tax upheaval boosts wealth managers](a95cc9c1-e04b-45b1-a9a0-2792f8b8bc07.md) · *markets*
+- [The crafty versions of cult watches](d435fdf0-f4b2-4681-afdd-de47cd899716.md) · *ft*
+- [Singapore’s GIC accelerates US deals as China cools](0835eac9-ea21-437d-8ed2-66707a2f3b35.md) · *ft*
+- [The discreet US campaign to defend Brazil’s election](07533564-2231-47a6-a7b8-2c7ae330efc5.md) · *ft*
 - [Best of: What’s the point of HR?](04c25361-018b-47be-af22-6d66ef314fde.md) · *ft*
 - [The downfall of a UK hedge fund titan](2e70c819-34af-405f-a1dd-cbd03409b3c7.md) · *ft*
+- [The trials and tribulations of AI voice tech](a5d2dc13-3139-4cb5-b2bf-233eda013c1b.md) · *ft*
+- [Masayoshi Son says SoftBank ready to go on ‘counteroffensive’](9664f724-cd92-4b8b-9aae-a8736a1bd984.md) · *technology*
 - [Is the yield curve lying?](aa775ede-ed46-4d23-91d7-8908bd7d687e.md) · *unhedged* (markets)
 - [Masayoshi Son is back and it’s beautiful](58c4b597-a580-4f08-bf0d-202b234f0b84.md) · *alphaville* (technology)
+- [Search for missing submersible focuses on ‘underwater noises’](0cb0f1f9-96f6-4df6-b04f-b60b28ac37d8.md) · *ft*
 - [Chinese luxury goods: the bear case](4bc4825c-ff8c-40ff-8dd5-f24edcd5df2b.md) · *alphaville*
 - [Why investors hate this bull market](b008b728-fc58-4461-83b7-b011311d9e96.md) · *ft*
+- [Tech leads US stocks lower after Powell says Fed has more to do on rates](635d70f8-e272-4c7d-bc0a-bc95ea6f71e9.md) · *markets* (equities)
+- [Trussite MPs quick to criticise Sunak over lack of mortgage support](de4812e4-9fbf-41b4-b46b-45a6787e3972.md) · *ft*
 - [UK government debt surpasses GDP for first time in 62 years](f8eba4ca-2402-4932-bd4a-7f4534b374bd.md) · *markets*
 - [THG chief Matthew Moulding relinquishes ‘golden share’ rights to ease governance concerns](573e2717-64da-4ba3-aa72-e86e7aa16b5f.md) · *ft*
+- [Halfords profits fall sharply as weaker economy hits consumer confidence](92613005-3e17-4a51-b3d2-e4d6735f0509.md) · *ft*
+- [India’s Narendra Modi embarks on US state visit to deepen defence and tech ties](f5f960ca-e916-46f5-a6d1-f4636fe0406c.md) · *ft*
 - [Elderflower creams with poached nectarines — a Honey & Co recipe](e1fe5b57-0974-402b-bd4a-57eab3da3c1d.md) · *ft*
 - [Best summer books of 2023: Science](b431e029-50e8-4b52-88fc-ca46ec585688.md) · *ft*
+- [Best summer books of 2023: Thrillers](dcb796af-2aea-46a9-b2c5-7c2d1afa1662.md) · *ft*
+- [America’s lavish red carpet for Modi](5f13266f-290a-4341-a2fa-a3eef9f42d31.md) · *ft*
+- [Composer George Benjamin: ‘Writing an opera is like diving into a pool for the first time’](52094451-0625-4a17-9480-1c1b7c2d80ce.md) · *ft*
+- [Revolution Beauty lambasts Boohoo’s call for new management](809eb29f-8678-49ea-8d39-bbfb29ceec32.md) · *ft*
 - [Volodymyr Zelenskyy pleads for ‘real’ reconstruction projects](e15e4bc0-c997-4eaa-8fb1-213fa66f9542.md) · *ft*
+- [The Lex Newsletter: US auto loans hit traffic](84123c7e-edb3-41ce-9feb-a5b77b86dad8.md) · *lex*
+- [Tony Blair’s unfinished business with Britain](a11e085f-0927-4b51-bdf7-4db23fac0f76.md) · *ft*
 - [Europe’s defence sector needs closer co-operation, says Saab boss](c2398b10-9b39-46f5-b15a-59a3519f919e.md) · *ft*
+- [Mike Ashley bought a £60mn stake in Next and no one noticed](ac66cab3-4fe3-4717-8f45-878fd1a03e6e.md) · *alphaville*
+- [UK inheritance tax set for record receipts](b0f0d68c-035b-4d22-9a01-fbe7160d166a.md) · *ft*
+- [Jay Powell says US inflation battle not over but defends ‘prudent’ pause](713f9bf4-009b-4f53-9b56-64eb85775ccc.md) · *ft*
+- [UK rents increase at fastest pace for 7 years](dfbecb18-7ed0-454c-b36f-b1f5e10be530.md) · *ft*
+- [US justice Samuel Alito defends fishing trip with billionaire Paul Singer](a4640200-12c1-4b3f-94ef-d71fa88b41e8.md) · *ft*
+- [Ashes showdown looks to put women’s cricket on par with men’s game](38505114-556c-472a-9bb1-7f51de522c7a.md) · *ft*
 - [Alfa Financial Software/EQT: six little tech companies could become five](b05da867-6e13-4cc9-9e60-60206830e1f8.md) · *markets* (lex, technology)
+- [So long, and thanks for all the fixed-rate mortgages?](a37036c2-9431-4c44-b264-f8e341ed8a2c.md) · *alphaville*
+- [Volkswagen plans external audit of controversial plant in Xinjiang](5abdff31-a003-4f83-bb93-bb435541d92e.md) · *ft*
+- [Singapore fines financial institutions over Wirecard-related breaches](edc816cf-681c-4c06-82f3-b91219310036.md) · *ft*
+- [The world according to ‘Blue Peter’](f4093701-5185-40da-b2a2-c35049687c07.md) · *gillian-tett*
+- [Final Fantasy XVI review — a silly, self-aware and strikingly intimate sequel](bf816f3b-0ad0-469e-8fa9-ec6ca0b461fe.md) · *ft*
+- [Adnoc/Covestro: strong chemistry explains the attraction](f08348b0-cada-44dd-a595-37c6d43bc1c3.md) · *markets* (lex)
+- [Amazon ‘tricked and trapped’ customers with Prime service, FTC claims](a0a3791d-71d6-42f8-9da2-49c7c2dde78f.md) · *technology*
+- [Why we are all so angry at work](41c7717d-8b66-41d8-b33d-231500785dc5.md) · *ft*
+- [Latest delays to HS2 forecast to add £366mn to soaring final bill](aae1adae-322c-4be7-b574-d02c665bb4e5.md) · *ft*
 - [UK ‘global outlier’ as inflation refuses to fall](da2ded05-40a2-4196-aced-b32bb4ae89fc.md) · *martin-wolf*
 - [Saving capitalism from the culture wars](2030c018-9668-4682-af37-1580cf09d960.md) · *markets* (ft-view)
+- [UK probes claims British scientists helped Iran with suicide drone programme](7f56ee54-b9b4-4e86-8db7-5854364efc75.md) · *technology*
+- [US bank consolidation: Biden vows crackdown while pushing deals](d518c24f-e34d-47e7-b743-2b117e66582d.md) · *markets* (lex)
+- [Thor/Winnebago: the wheels come off RV sales](2f9510e8-acab-42a9-a5c2-e264d2aab087.md) · *lex*
+- [UK fashion brand Christopher Kane on brink of collapse](c3726c2b-0bc7-484b-8ee7-c2a057714cfe.md) · *ft*
+- [Harvard dishonesty expert accused of dishonesty](a8c07365-f85d-47a0-98a4-b6f71da697ef.md) · *ft*
+- [UK pandemic planning held back by flawed assumptions, inquiry hears](d6300576-6e39-4b89-aa7a-cbe65557e9fb.md) · *ft*
+- [Odey Asset Management dumps stakes in UK companies](0e7c27d5-0d6b-4fc4-bccf-50641a9000d2.md) · *markets*
+- [FirstFT: Bond market flashes red](fde39eaf-8c5f-49b6-8bc9-ddfafb90af9a.md) · *ft*
 - [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](022186d4-110f-4e51-ab78-87ccac6be817.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](0b752fe4-d65a-4cd7-955e-30475b4182a6.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](0f627cd0-53f3-4847-92d4-378dc3943707.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](1419fa85-f213-480d-813e-8d0a9078133f.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](18c98d37-9f3a-4fbc-b4db-603d857d1b91.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](1a16ad5e-e836-4284-a9fc-e33e1df4b3f7.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](1dfbe598-8d0c-4c03-95a1-a160263d006a.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](2262802f-1016-4312-8f3b-f277539a0e07.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](3863f834-88fb-4315-8b13-5cda821d6ac6.md) · *ft*
 - [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](5037d36d-ccfc-4139-8afb-cd01010f88bd.md) · *ft*
 - [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](5aca9565-571d-473a-bb71-6ff914bc8b4d.md) · *ft*
 - [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](69a768dc-a8ac-47c8-8504-5808645c0481.md) · *ft*
 - [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](6c54fcec-701c-43f5-855f-1829a84480fc.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](6eaaa7ab-9fc7-4ba4-a479-593a245bb280.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](7b42398e-01b6-4ed8-95c8-9c5eeb548d68.md) · *ft*
 - [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](8100200a-a071-4d82-a096-7e92efb22362.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](88a3787f-e2c2-4e3d-a10a-a06d17577e47.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](8dd1ad72-1a5e-4058-84c9-1cf1615be2a8.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](a1ff2ce0-fe96-4e1c-a377-c679ff59e32c.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](a4f71c46-1287-4499-b3de-581901f69f20.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](a61b4d9b-0055-4375-adc1-90ab9db2b841.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](b7d661fd-7f9d-484f-b655-890c3b387d93.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](ba1ba18c-9427-44bb-94d1-8276301aa64c.md) · *ft*
 - [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](ba65001b-7a38-4c68-9d4d-504de8264259.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](bba4abea-c5ed-49d1-b410-610a9c77bd72.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](ccbbcbf6-9b8a-4889-b96f-2c2bda8ef63e.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](db4827a3-2ca1-4e2c-a563-1d8e79813a08.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](e4f05c26-2c2d-455e-94cd-37d5b4d83268.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](e6e9e464-203a-4a9e-ac0d-53cd546f8910.md) · *ft*
 - [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](e8ab66ae-f36a-4faf-919f-f38e80d5898f.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](f0f7b651-8f99-40de-8ae9-b790e490e21f.md) · *ft*
+- [Live news updates from June 22: Titan submersible passengers die in implosion, BoE lifts interest rate to 5%](f91a2b89-db96-4326-bdbd-ab1d3f757f50.md) · *ft*
+- [Asean seeks to demonstrate ‘unity’ in South China Sea drills](878473d2-dbd9-4dd9-958a-6a13175fb619.md) · *ft*
+- [Correction: Vertical Aerospace](a5780d4e-6256-47ff-a021-c50b361e24d5.md) · *ft*
 - [Letter: In the office is the new out of the office](1f8b006f-9673-407d-bcc4-7714b8e6fc9e.md) · *ft*
+- [UK needs pension ‘superfunds’ to drive business investment, says think-tank](d7e1eee6-99de-48de-b11f-8bf3ade79db2.md) · *ft*
+- [Theft of meat, sweets and alcohol in UK hits highest in decade](00daa46d-e378-4938-822a-495b3d1967e1.md) · *ft*

@@ -1,54 +1,127 @@
 # 2023-06-16
 
-50 articles · [June 2023](../README.md)
+123 articles · [June 2023](../README.md)
 
+- [Partygate report finds Johnson deliberately lied](4b7fe76a-d3e9-4775-a13b-eb8b7cd47fdf.md) · *ft*
+- [Three Arrows Capital’s NFT collection sold for almost $11mn at auction](9f6afce5-3a69-4f17-83e1-96ab1e9818c9.md) · *markets*
 - [Letter: Revisiting two of the great Remainer myths](ab56ac3d-3fa0-4452-bd7f-aa2798c78b45.md) · *ft*
+- [Letter: Reforms to general practice should not add to NHS problems](98bb9eab-4da9-4318-899c-189458663d90.md) · *ft*
 - [Is crypto a security, bro?](e945a541-9f36-4c1b-b1b0-c86c0b160e7e.md) · *ft*
+- [Central banks all over the place](91a0c236-a156-4faa-aff8-b681d93e6519.md) · *ft*
 - [African leaders begin peace mission to Ukraine and Russia](f7e92707-069d-4d40-8937-2f96290e7516.md) · *ft*
 - [The Israeli weapons and spyware falling into the hands of despots](a70a4460-0267-4a8a-8612-a6f6c187a3c6.md) · *ft*
 - [Boris Johnson’s farce reaches its final act — it’s time he left for good](53f300c0-04ef-45f6-845d-98eb713aa0bb.md) · *ft*
 - [AI and media companies negotiate landmark deals over news content](79eb89ce-cea2-4f27-9d87-e8e312c8601d.md) · *technology*
 - [Debate over 60/40 portfolio rolls on despite BlackRock stance](8b6221f8-daa4-4cd9-8c76-58c8e0f7fff0.md) · *markets*
 - [From porcelain bricks to bamboo baskets, Asian Art in London is a celebration](a80547e6-6ddf-4a4b-b9f9-9fb1415a33e2.md) · *ft*
+- [How long can the UK rental crisis last?](c163058e-6423-4d14-bb86-374bbb679989.md) · *ft*
+- [Russia’s latest space agency mission: raising a militia for the war in Ukraine](c194cb2d-3aa0-4195-9be5-e78c1d2fd183.md) · *ft*
 - [Turkey expected to double rates to 17% as new finance team fights to fix economy](f1864ccc-18cf-4d98-9eb6-104c5839de2c.md) · *markets*
+- [UK hotel owners battle on multiple fronts](dcaa9177-d777-45d1-afd8-78f9f177f99b.md) · *ft*
 - [London’s Treasure House art fair rises out of Masterpiece’s ashes](eaaf95ea-10ef-49c2-b76f-9eedd0a71bd9.md) · *ft*
+- [Industry changes put smaller investment trusts at risk](8e6f3b93-f8c0-46e1-861b-703c6ba32faf.md) · *markets*
+- [London’s summer art scene](aefc68a8-0837-466c-bb93-1ae27b60854c.md) · *ft*
 - [I don’t own green funds because I want to live](9bc1861d-8226-4793-94cb-ddfcb3f36332.md) · *markets*
 - [Pipeline boss says US green energy shift will need more natural gas as a ‘back-up’](f80e5bb7-407b-42e9-931e-46ecec78f506.md) · *markets*
 - [Artist Carrie Mae Weems: ‘I want to invite you in’](70fb34fb-ede1-4e0c-85de-70f9587fdd3d.md) · *ft*
 - [French AI fundraising sensation shows Europe’s got talent](7109ee54-65bd-46de-9366-05219a6b328e.md) · *technology*
+- [Aidan Gomez: AI threat to human existence is ‘absurd’ distraction from real risks](732fc372-67ea-4684-9ab7-6b6f3cdfd736.md) · *technology*
+- [Economic overhaul raises hopes for Nigeria’s new leader](8d9a07c4-281c-430f-a004-007960a0540c.md) · *ft*
+- [Pet by Catherine Chidgey — playground politics turns dark](4484343b-277a-4020-9ff2-b0328d2f01b9.md) · *ft*
 - [Female artists are front and centre in London Art Week](6600b803-7d2c-49b8-9374-49a22b03d484.md) · *ft*
 - [I ran food markets for eight years. This is what I learnt](0a20c590-a5ff-41e3-a550-c14ae00be760.md) · *ft*
+- [What the price of an ancient Roman nail tells us about value](4240569a-aa55-468e-8dc4-2953612c38d1.md) · *technology*
+- [Competition regulation: moats create safety — not excellence](432bc077-7d20-4772-80ce-254305cd3b2d.md) · *technology*
 - [Americans are staying right where they are](96cb501d-b188-4e50-af21-ca7115878f1b.md) · *ft*
+- [London’s summer auctions major on portraits old and new](6aac4c62-6165-42ee-89d3-abcd94e7ee32.md) · *ft*
+- [A guide to finding art advisers and avoiding the untrustworthy ones](50887c55-08ec-4ffd-848c-5f8262fc3cda.md) · *ft*
+- [Colombia’s ‘nannygate’ affair roils leftist government](d6279834-4ed6-4f78-b9ac-c969369a0321.md) · *ft*
+- [Central banks all over the place](98f4f1bb-15dc-4b15-b868-1412429f18c1.md) · *ft*
+- [Who’s taking over Silvio Berlusconi’s €4bn empire?](85d8d4bb-664a-4597-a6ab-1c3f1eea56b4.md) · *ft*
+- [A16z in the UK: a marriage of cryptovenience?](07b1df3d-7321-4d90-b79c-9719522fa876.md) · *alphaville* (markets)
 - [Alogte Oho and His Sounds of Joy: O Yinne! review — funky Ghanaian gospel](5775bce8-895f-4395-ab0a-20d0c921c05b.md) · *ft*
+- [How the EU’s budget woes spoilt von der Leyen’s ‘sovereignty fund’](679f324e-ae10-4c2a-8ac2-a27de41ae513.md) · *ft*
 - [A false spring for housing](e4194e20-df12-4626-8bf6-819fafc3f541.md) · *unhedged* (markets)
+- [How to have the perfect summer](d87855e6-b2d8-41b4-b8d3-ccb94d2c7af8.md) · *ft*
+- [Flush with cash — why do the super-rich need so many bathrooms?](63c92d1e-c2ae-47c7-b083-90633942d057.md) · *ft*
 - [Tesco chief sees ‘encouraging’ signs that inflationary pressures are easing](7b4acecb-32b4-49e1-bfb2-145e481ff841.md) · *ft*
 - [ITV in talks to buy ‘Fleabag’ maker All3Media](683ea2e6-fc9f-4b1c-845f-bee34b576a9d.md) · *ft*
 - [FTAV’s further reading](5402b56e-3a3b-4dd5-8fe1-38ac27a0b284.md) · *alphaville*
 - [Cooking over fire doesn’t get more theatrical than this](cb078b10-212b-4f98-b821-cc1e2b788544.md) · *ft*
+- [Odey Asset Management halts trading in fourth fund](103c24e2-f80c-4780-b99b-a90a975a8424.md) · *markets*
+- [Two friends, one angling fantasy in Montana](78efbcd3-75f1-4a4c-a7f0-7799697011a3.md) · *ft*
 - [Four sensational escapes to the sea](bca5bbfd-5140-43d8-92ce-ff62effc5845.md) · *ft*
+- [Johnsonism will haunt the Conservative party](bc11de9b-f188-4c95-a254-6792860f0874.md) · *ft*
+- [Oyster diving with Sweden’s fisher queen](4d1e634b-f464-4339-9a67-205a56aeadc5.md) · *ft*
+- [Japanese racing royalty Mai Ikuzawa’s black book of style](a737ed33-da04-41f4-b4dc-ad58815d45dc.md) · *ft*
+- [Germany ‘close to deal’ with Intel for €20bn chip plant](94ddf05e-58e7-4331-b596-36d53b2cb51c.md) · *technology*
+- [Xi Jinping meets ‘old friend’ Bill Gates ahead of Antony Blinken’s China visit](66c019cc-f431-47f9-81d0-89e37d7e269d.md) · *ft*
+- [The fashion auction of the year](d2657885-50fb-456f-a656-3b6c3e48c107.md) · *ft*
+- [How to move house and keep your sanity](af65c573-ad96-43b7-9d56-eaf8a80d574a.md) · *ft*
 - [Escape to northern France — wild beauty and historic charm](b5e2be83-6f1e-49bb-a15c-2b5ccb8873e4.md) · *ft*
+- [Statues, saunas and padel courts: trophy assets for the garden](811c9657-56e2-47b3-bf3a-1df7a05ec450.md) · *ft*
+- [The Imposters — Covid conundrums](31b337d2-84aa-45c6-b852-3c3c7c4de372.md) · *ft*
 - [Queens of the Stone Age: In Times New Roman . . . swagger, ambition and crashing riffs](bd1e674c-9cd1-4a44-bc8a-fe31959f185a.md) · *ft*
 - [ECB split over whether to keep raising interest rates after summer](b38bc9c4-6417-4285-b614-e9aaf77b98c3.md) · *ft*
+- [Boris Johnson urges allies not to oppose damning report into his conduct](47a496ff-ee02-4e09-9ce1-6133a1fa1c07.md) · *ft*
+- [US IPO market: Cava shows the benefits of a Mediterranean diet](10a1f273-c29f-4de7-9a19-caf631184f47.md) · *markets* (lex)
+- [Advertisers urged to disclose AI use in social media campaigns](2fdfa796-83ad-4456-beb4-274d9746b779.md) · *technology*
+- [The ‘crunchy’ debate between standard-setters](b87c61c1-cb25-4f8d-bdcc-e7905599c6b3.md) · *markets*
+- [Why it’s good to be a diva](af5e55b5-7902-411f-acf0-d0fa058826ed.md) · *ft*
 - [Number of UK graduates repaying loans rises to 2.5mn](aa132052-dc9e-44ce-bde1-6008a1ed00a3.md) · *ft*
+- [Disapproval of Russia in former Soviet states is rising](70452a40-ef50-428c-b103-d05eb5e4516b.md) · *ft*
+- [Nadine Dorries: ‘I’m actually smarter than these guys in No 10’](4f3d3cb2-2a28-4df5-a650-2b4c4c8b0698.md) · *ft*
+- [Ex-head of police watchdog for England and Wales charged with rape](5bd2da56-2173-42a0-b6d6-db45ee24876f.md) · *ft*
+- [Cineworld bosses secure near $35mn exit payout](26dfe7e1-a0f9-43b9-9fad-9a839fcca2c3.md) · *ft*
+- [Cryptofinance: Arrested Development](bc803aa7-8d6b-4fcb-a632-88714a5dde7d.md) · *markets* (technology)
 - [FT Weekend Quiz: B52’s, Arthur Miller and Evelyn Waugh](98a9e082-52c5-4d81-95ef-4e0635228449.md) · *ft*
+- [FT Weekend Magazine Crossword Number 644](8934e34d-1364-4cd5-9536-5b7c48110fa8.md) · *ft*
+- [What elevates ‘Jury Duty’ from TV prank show to life-affirming joy](4d6754f3-be36-4233-b387-25d28b66b3a4.md) · *ft*
+- [Carbon trading: a slow burn for investors](184ec1d1-a8e8-45e5-98ca-9a84e83d5f09.md) · *markets*
 - [Heineken at the frontier of human cognition](b00833b9-1a81-45df-b6b5-f5651ee418bb.md) · *alphaville*
 - [Corporate insolvencies surge in England and Wales in May](7ce2dd1b-ebe4-4f9d-9172-6d4b868df5af.md) · *ft*
+- [A second inflation wave? Really?](154b7d9e-21e2-4de3-a4dd-583d5f7b4566.md) · *alphaville*
+- [The Glazers: ‘slow decision makers’ controlling Man Utd’s future](4aa95354-e03d-472d-9c1f-9decba2c17b6.md) · *ft*
+- [France and Germany spar over future of EU budget rules](5b450f9b-698a-4709-9803-4e7963307d72.md) · *ft*
 - [Putting the US Back in USTR](35da9e03-d7ed-4d75-8d25-7a37a798534b.md) · *ft*
 - [ITV: gearing up for more drama might put off shareholders](8de3cdce-f575-4328-bc7b-5d5c7fa0e514.md) · *lex*
+- [High Court ruling opens door to fresh wave of Covid insurance claims](706317cc-a2d6-436f-97df-28e701d506cc.md) · *ft*
 - [Glenda Jackson, actor and politician, 1936 — 2023](9546b165-74e0-4aff-823d-2907d7d2a5ac.md) · *ft*
 - [Peel Hunt boss dismisses fears of exodus from London to New York](f7de6a43-4665-4403-90a4-75df8ee7070a.md) · *markets*
 - [Back from the brink](a33476dc-873c-4157-8a23-fe769a782be9.md) · *ft*
+- [Binance under investigation in France for alleged illegal practices](22be8c3d-8bae-4edf-ac3f-915794662f2c.md) · *markets*
+- [ECB warns Brussels against windfall levy on frozen Russian assets](4e6499e0-33db-423a-a74b-528118792d22.md) · *ft*
 - [Michael Jordan agrees to sell majority stake in NBA’s Charlotte Hornets](f4d7202e-7229-4d9d-a647-7dd9a672dbbe.md) · *ft*
 - [Updating UK abortion laws risks a backwards step for women’s rights](9cc4e217-196b-41c1-8918-0c1dad3d5122.md) · *ft*
 - [Anger mounts over Greek response to migrant boat before disaster](a8bb36e5-5be5-40a4-acdc-16446dedc298.md) · *ft*
+- [A paper trail is a pillar of democracy, as Trump and Johnson have discovered](4ea53e4f-e841-41d5-97ad-3adcdcabde51.md) · *ft*
 - [Central banks take divergent paths in battle against inflation](80b43043-519c-43ee-9486-5ebaaf9e5b86.md) · *gillian-tett*
+- [Russia has sent nuclear warheads to Belarus, says Vladimir Putin](2353be6d-7573-4b24-bf76-e77f4039f957.md) · *ft*
+- [US health insurers: higher bills to follow as seniors book deferred operations](45cba7f3-4e0f-4309-b0ee-e2a9441e2825.md) · *lex*
 - [Britain’s economic malaise](497543ea-5f85-4522-a4df-b15ff416cca8.md) · *ft*
+- [The week the City ditched Crispin Odey](ba1d445e-35e0-4233-a51a-808f568320cc.md) · *markets*
+- [UK government faces legal challenge over visa system for migrant fishers](1d0240fb-ce4d-420d-b42e-2b3d3a2045ed.md) · *ft*
 - [Germany finds that on defence, growing up is hard to do](e12bd49d-0e18-4730-8f70-8ddd296d503f.md) · *ft*
 - [Stock market scramble has left investors skittish despite rally](d64687ad-db3f-4e82-a9dc-d1346eb2e30e.md) · *markets* (equities)
+- [EU states back nuclear energy while diluting biodiversity reforms](ee8cfeb4-4c33-4f83-ad64-6b009ab5083a.md) · *ft*
 - [Damian Lewis: Mission Creep album review — a warm, rich debut](b2165651-1391-4c42-b6ef-47cbd4b55726.md) · *ft*
 - [AI-enabled teddies could tell children bedtime stories, says toymaker](acf0307c-ca6d-445d-889a-50cbe64d61e2.md) · *technology*
+- [Cambridge professor remains in post despite plagiarism](ae7f16ae-95ab-4aae-a676-0748e3e61b6d.md) · *ft*
+- [Investors brace for higher rates after hawkish signals from central banks](6f3aba08-080f-45b7-bcba-811f460b72d1.md) · *markets*
+- [Letter: Bloomsbury — living in squares, loving in triangles](f41f61d6-e346-4c1f-8dd9-aae7cb6d286b.md) · *ft*
 - [Letter: Lucas used theme parks, I prefer babysitting analogy](b8708846-0742-4286-be32-a532015911cf.md) · *ft*
+- [Letter: Imagine urban planning, but freed of the parking lot](4ea7188a-1ee7-4c14-96c2-9188fd46d8ca.md) · *ft*
+- [Letter: Non-disclosure agreements simply embolden abusers](053969e8-2ae9-4050-82f3-e34a43da2055.md) · *ft*
 - [Letter: What can we learn from Licht’s departure at CNN?](4c046c6c-6821-4e5a-8f47-d8488508b889.md) · *ft*
 - [Letter: Savers can band together to escape clutches of financial advisers](4d02827c-d2f7-43fb-93b5-68b2ada28645.md) · *ft*
+- [Tiger Global falling short in latest fundraising push](6ef0ed94-dcf6-4056-b884-8a7ef2d96c1e.md) · *markets* (technology)
+- [Correction: Jump Around song](752e9eb0-380c-4bdb-928c-86b465b16000.md) · *ft*
+- [Why the media is so self-obsessed](44f5098c-b35e-474e-93c0-dac161702d03.md) · *ft*
+- [Machines don’t dream](817762e3-6245-4707-896d-9ba718399f45.md) · *ft*
 - [The fashion magazine on the front line](d1ccd792-87f3-4077-97e9-ab769f06765c.md) · *ft*
+- [Spy chief, the late Martin Amis and Vogue editor receive UK honours](580c5682-cd64-4b90-86d0-4d2cbc44b9d1.md) · *ft*
+- [US electric guitar maker Fender picks Japan for first-ever store](06803920-b8aa-41ee-aed1-fc6cb7c5bcd5.md) · *ft*
+- [The damning verdict on Boris Johnson](cd0371c9-5777-48bd-94c2-197e61da33a7.md) · *ft*
 - [FT Crossword: Number 17,445](d4c23fb1-4d1e-4874-9f7f-9696a2ad42c9.md) · *ft*
+- [FT Crossword: Polymath number 1,235](82ee87ea-5316-4c77-9e43-633504c56b15.md) · *ft*
+- [UK households remortgaging in 2024 face £2,900 rise in annual payments](9940b3b2-1988-4658-95cb-fa312bd23185.md) · *ft*

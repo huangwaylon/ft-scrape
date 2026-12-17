@@ -1,31 +1,105 @@
 # 2023-06-20
 
-27 articles · [June 2023](../README.md)
+101 articles · [June 2023](../README.md)
 
+- [China’s ‘trinket town’ at heart of push for renminbi trade](8a884315-9340-4633-ad0c-fa27141c2570.md) · *markets*
+- [Will a Bank of England rate rise be enough to calm UK markets?](e82b72f5-7540-4733-8875-146d778b7adb.md) · *ft*
+- [When trading crypto becomes an addiction](c3a1ad0d-0f31-42fb-b744-99ef252fe817.md) · *ft*
 - [US and China meet in an attempt to ease tensions](b6fe533b-cc7f-421a-ad0e-965662f30f5c.md) · *ft*
 - [Can Iran’s march to nuclear statehood be halted?](63e3c340-0876-4146-abe5-be8599b4553c.md) · *ft*
 - [Qatar strikes second big LNG supply deal with China](4a647749-c88e-4819-9d06-f4cb30579be5.md) · *markets*
+- [Active management is no ‘sham’](d953e35a-8a59-448c-90a9-6a5b9b9eaa1c.md) · *markets* (equities)
+- [Anti-ESG funds fail to gain traction in the US](e031fc3c-524b-4284-865f-e9849d424b02.md) · *markets* (equities)
+- [Britain must pause its Northern Ireland ‘legacy’ bill](8662651e-90c6-40a5-b32a-b0a4ce6ec731.md) · *ft*
+- [Testing a tan with the man who sprays Kim Kardashian](d37a3493-6b3e-4f72-a528-ab82f7537b0e.md) · *ft*
 - [The smooth skin guide (no stubble guaranteed)](5fb743c6-88f3-4d7d-9800-48f28ca4caaf.md) · *ft*
 - [Best summer books of 2023: Health and wellness](24123d72-bd9f-404a-b625-95739a923eeb.md) · *ft*
+- [Asset managers pressure tech companies over possible AI misuse](a6926bb3-5615-4b93-95a8-77db943c7cf1.md) · *markets* (technology)
+- [Military briefing: Russian ‘Alligators’ menace Ukraine’s counteroffensive](d8fe8941-3703-433d-ac7a-dab9ba500481.md) · *technology*
+- [Can I give my girlfriend income from my rental property?](89e7fba9-1cea-45a3-a8dc-d29ddee004ee.md) · *ft*
 - [Best summer books of 2023: Economics](f52b45e8-a411-483f-8a4c-e02319f26eee.md) · *martin-wolf*
+- [Abu Dhabi’s ADQ wealth fund held talks to acquire Lazard](b006e3e0-6480-4ff0-ae08-6a0a725baf10.md) · *ft*
 - [Politicians must send the right signals on ‘green’ jobs](05f19822-6550-405c-9743-749ea56f810f.md) · *ft*
+- [Adobe’s $20bn deal to acquire Figma under threat from EU investigation](d041351e-0974-4a27-ada2-7c026f67e765.md) · *technology*
+- [Nicolas Party’s pastels celebrate the art and artifice of Rosalba Carriera](d362fbe5-4c0f-4d6b-b14e-8040201d503d.md) · *ft*
+- [What is happening with Abramovich’s frozen cash?](56a2c5dc-fb63-4b33-a64a-30c290e24492.md) · *ft*
+- [The bull run in emerging market currencies can extend](89929a27-6306-4dcf-b8e6-cb58c8e27e81.md) · *markets*
+- [China cuts benchmark lending rates as policy easing picks up](bd5ed59e-11f0-409f-ae51-c97c1f5eacbe.md) · *ft*
 - [Why the EU’s economic security strategy pulls its punches](0ae53b07-a51a-4ba6-9a74-ce0d72ec5995.md) · *ft*
+- [Alibaba replaces longtime chief Daniel Zhang in management shake-up](a3832a26-2750-4026-b048-7c0ba757cd15.md) · *technology*
+- [US stocks close lower on worries over further interest rate rises](33238ea5-c14b-49aa-931a-1431aec3db12.md) · *markets* (equities)
+- [Labour’s risky pledge on UK planning reform has some Tories calling folly](e47ca374-0f0f-41dd-a267-3d79d93eb464.md) · *ft*
+- [The curious case of Arki Busson’s risk-tech](3157c3ae-15b3-49e2-ba3f-1ea90b0bbac4.md) · *alphaville*
+- [Canada’s Alpha Auto to buy UK dealership Lookers for £465mn](8e07433c-5b76-403d-ae8f-5a764c1d544b.md) · *ft*
+- [West faces climate ‘hit’ if global clean energy push fails, warns fund chief](c455934b-92e7-45a4-aeeb-f833e5fc3ab5.md) · *markets*
 - [Designers rethink masculinity and the suit at Milan Fashion Week men’s](63f24d6f-3af5-458d-9c06-76623c92e781.md) · *ft*
 - [Best summer books of 2023: Visual arts](4d95294b-a9c5-4d6b-87eb-cec99c4abb04.md) · *ft*
 - [Labour party outlines vision for UK foreign policy overhaul](605c0f87-9596-406d-8204-ca02340c23eb.md) · *ft*
+- [Elliott accuses LME of rushed decision over cancelled nickel trades](877d3199-70f9-423b-8c2d-1cffe3129cc8.md) · *markets*
+- [Byju’s cuts further 1,000 jobs amid financial and legal woes](ffb46e79-5524-4bfc-ac78-a4bf848c9f53.md) · *technology*
 - [Flying taxis: lack of landing spots will delay sector take-off](25e7d00c-356c-4540-9833-aca046bace23.md) · *lex* (technology)
 - [Fall in gas prices widens LNG market](4d026c25-029c-4b93-92ea-53fee8c75fb2.md) · *markets*
+- [Missing Titanic tourist submersible has about 40 hours of oxygen left](aa2fa7b9-936f-4a10-b811-ff128331b1c8.md) · *ft*
+- [Lagos makes a haunting, brutal subject in MoMA’s photography show](b899578f-5c98-44f4-ada0-8b613846cfda.md) · *ft*
+- [Stop trying to rationalise western populism](790038fb-5e80-4fc0-a264-f4ef88c046a7.md) · *ft*
+- [Russian drone strikes target Kyiv and western city of Lviv](bd0a01db-4359-4400-8cb3-f479659cfbe0.md) · *ft*
+- [Cruelty does not bring order when it comes to refugee policy](35326258-3506-461c-b8a5-207594f6ed16.md) · *ft*
+- [How the bond market is driving up UK mortgage rates](a11ca42c-aa69-470a-9351-a2db3542f57a.md) · *markets*
+- [Best summer books of 2023: Classical music](75cb45b3-d7e9-4052-b08d-cda53be2278f.md) · *ft*
+- [Hunter Biden hit with federal tax and firearm charges](8ce72a0d-4ea5-4f94-b2f7-67c5ed66b8a8.md) · *ft*
 - [Jeremy Hunt calls in banks for talks over spiralling UK mortgage costs](cf83318a-23d7-4bc6-8fa7-6432b2f40531.md) · *ft*
+- [Lanxess: echoes of past should worry shareholders about future](5cfa1b0f-f089-4401-b91a-9707c32b2520.md) · *lex*
+- [Margrethe Vestager to run for European Investment Bank top job](abbe9cad-2cd1-4015-88fb-ff80145acbab.md) · *ft*
+- [Britain, land of the eternal mortgage](4fcb507e-d03c-4ef7-b385-74bc1e459d47.md) · *alphaville*
+- [Peter Gabriel, O2 Arena review — prog-rock grandee is a thoughtful showman](888582e4-8ec9-47dd-b162-13be10e9b997.md) · *ft*
 - [Osborne insists austerity prepared UK well for pandemic](05808970-09a0-4f86-af23-4f05db627742.md) · *ft*
+- [Telecom Italia: Italian saga series finale at risk from cornered Vivendi](9b0bca75-255d-4a92-a50f-4e36a7d10b91.md) · *lex*
+- [Hot property: five homes for sale on the coast](609c02d5-4902-4e44-9dd8-97e613aed3cb.md) · *ft*
 - [‘Qatargate’ judge steps aside after conflict of interest allegations](a5a7e309-a68e-4cba-8095-3e3724032e6e.md) · *ft*
+- [Brussels says no new money available for EU nature reforms](a324c572-956c-45ee-9919-f89a987a8283.md) · *ft*
 - [Greece prosecutes Egyptians for alleged role in migrant shipwreck](aea01506-4f86-41b4-9762-b51d07bf1761.md) · *ft*
 - [Change to Pirelli succession plan after Rome loosens Sinochem’s grip](c5d23522-fe10-4808-bc01-ffc184587b7a.md) · *ft*
 - [German chancellor presses China to give western companies ‘level playing field’](ca8a5ab5-981d-47ba-b80e-c24af5dfffe7.md) · *ft*
+- [Slovak president unnerves western allies by deciding against re-election bid](839281de-fd77-4b2e-a8e4-2d41a083cd6d.md) · *ft*
+- [Palestinian gunmen kill four Israelis in West Bank](2edcff54-e088-41fb-95df-47bdef747a41.md) · *ft*
+- [How to support the reconstruction of Ukraine](a7e0dc4e-1478-48e6-ab6f-39c04eed1839.md) · *ft-view*
 - [Make pragmatic decision to bring home unlikely game contract](b6aaf560-9c83-432d-91ac-b228517f1160.md) · *ft*
+- [Lazard/ADQ: public stockholders once a solution, now are the roadblock](8a0e8bd1-8df2-445d-9e80-183d89ecbd80.md) · *lex*
+- [Volkswagen, BMW and Mercedes hit by Xinjiang forced labour complaint](688470e9-d335-4c85-83d3-67ea64891035.md) · *ft*
+- [Schools in England warn pupil safety at risk as repair funds dwindle](310e21ef-1731-4ef1-8c6c-50b6e4f140a0.md) · *ft*
 - [Rishi Sunak under pressure to break silence over Boris Johnson report](0e6d1cef-04d9-4c1c-9a0e-b5d25d9d19db.md) · *ft*
+- [Chinese spy facilities in Cuba are ‘serious concern’, says Blinken](fe720f76-c07b-4308-a1cb-2e8710b2cbea.md) · *ft*
+- [Slowdown in junk-rated loan market hits US corporate borrowing plans](b3d4291f-857c-46c5-96b8-e67933b6e7e8.md) · *markets*
+- [FirstFT: US corporate borrowing plans hit by slowdown](688b4344-3ade-45a0-9a8c-f3e509a4ffad.md) · *martin-wolf*
+- [Singapore bargain-hunters target distressed Chinese properties](5ec8ba04-6a17-4e13-ac9b-344c881eef72.md) · *ft*
 - [Why investors hate this bull market](abc76540-1ae9-4d34-800f-6184ab61e133.md) · *ft*
 - [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](03a73c2a-49c4-45eb-8aef-8d8585d2e6a0.md) · *ft*
+- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](1e53a764-6b6b-4319-ab96-d9599fdcfa2e.md) · *ft*
 - [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](2c0b4f9b-1a4f-439e-97c1-cba8e9bfd1d4.md) · *ft*
+- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](4867ffa3-135a-45bf-87f5-fe5a108e45fe.md) · *ft*
 - [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](578a5cfc-0fc6-48c0-b591-d109ade72576.md) · *ft*
+- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](6b32057b-f8e9-4f0e-a7a2-56985faea8d9.md) · *ft*
+- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](7de38dae-90a2-406e-afd4-f6c33e32507a.md) · *ft*
+- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](909e01bf-32e4-4501-bb14-56af19e8b517.md) · *ft*
+- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](a15abc40-2d2a-44df-8ced-a1a33e261015.md) · *ft*
+- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](b11a8f48-33be-4bee-828b-8f1d1f21bbf8.md) · *ft*
+- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](b4777911-3cc9-476c-b204-b67184732b5d.md) · *ft*
+- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](b5679fa5-8ff2-4da8-8aab-88634b0c6cfd.md) · *ft*
+- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](bee1cd60-b196-4623-8d28-eb0ca3dd0705.md) · *ft*
 - [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](c0a6035d-d326-47ee-a020-cb84aa4e8786.md) · *ft*
+- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](c84261fa-9398-4f1e-b1cb-bad745166623.md) · *ft*
+- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](d3c43e28-c9a7-464e-8575-edbb3ee0db20.md) · *ft*
+- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](d84d93cd-108a-4845-977b-cad3f403ba81.md) · *ft*
+- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](e0f7ac13-38d5-4043-8a5c-6b4ade8aede4.md) · *ft*
+- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](e5c2c69c-ce39-4f1e-ad83-a858970905c0.md) · *ft*
+- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](e654b68d-06aa-4ca7-ae05-a1c74167f8c8.md) · *ft*
+- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](ed2411e8-c9ae-4342-9af3-ab49dd68ad59.md) · *ft*
+- [News updates from June 21: FTC sues Amazon over Prime subscription service ‘trickery’, UK inflation stays flat at 8.7%](f298a785-9b7f-4efe-b005-bcd9c1f323c1.md) · *ft*
+- [Letter: Recalling chancellors and attempts at witty analogy](f3f6557f-3350-4803-bafc-43aa932acdf7.md) · *ft*
+- [Letter: Talk of a Cern for AI is just rhetoric — don’t be fooled](d964a9a0-b1d3-401e-9331-e88594489738.md) · *ft*
+- [Letter: Enel chair clarifies views on nuclear and renewables](4e912945-6d21-42a1-9a31-2014fc371ddb.md) · *ft*
+- [FT Crossword: Number 17,448](d78d70d3-e2f8-41df-ba92-882a4d7d9d2a.md) · *ft*
+- [A second life for electric vehicle batteries is a challenge for the industry](46705c1e-215d-434c-a8eb-1ae3201f61b0.md) · *ft*
+- [Big UK retailers named and shamed for failing to pay minimum wage](50d2310c-8209-4f53-8a92-f7aab622b1d6.md) · *ft*
 - [NHS England emergency services still struggling, warns watchdog](4ee211f8-5c3d-4f98-97d6-7e55ecc409d8.md) · *ft*
+- [FTX bankruptcy ‘on track to be very expensive’ as fees top $200mn](b5adbcdd-304a-4147-8a4a-c81296ac7d2b.md) · *markets*

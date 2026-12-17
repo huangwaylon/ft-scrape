@@ -1,30 +1,75 @@
 # 2023-06-18
 
-26 articles · [June 2023](../README.md)
+71 articles · [June 2023](../README.md)
 
 - [Investors sour on Beijing’s bid to boost state-owned enterprises](8e585e43-5451-49c8-ba06-d9177d2971e5.md) · *markets* (equities)
 - [Post-Brexit grants mired in red tape and uncertainty, warn local leaders](92c36e45-15fc-4f19-b05d-3e1816fc601c.md) · *ft*
 - [Martin Wolf on saving democratic capitalism: epilogue](e6b691f9-25bb-4a16-9990-f2a73eb00de1.md) · *martin-wolf*
+- [AI shakes up way we work in three key industries](b34ef958-df28-41a1-b30f-dfaf46ff2a80.md) · *technology*
 - [OpenAI’s Mira Murati: the woman charged with pushing generative AI into the real world](73f9686e-12cd-47bc-aa6e-52054708b3b3.md) · *technology*
+- [The murky world of the job reference](b4e67c1c-a137-482e-a2a3-351ba406e4fd.md) · *ft*
+- [Airlines consolidate and relaunch to reshape Latin America’s skies](9968a67c-815c-4fde-8a05-436b8f1a411a.md) · *ft*
+- [America is telling a very different story about trade](e4e87c54-8265-4f04-ac67-d9cebbc54507.md) · *ft*
 - [New Bayer chief plans a radically different style to cut bureaucracy](1d0112ad-b523-4b78-aaa3-586b1f05ccb6.md) · *ft*
+- [The unexplained rise of cancer among millennials](90d5f2e3-d539-4149-a503-2114ac3ef355.md) · *ft*
+- [Generative AI will upend the professions](96a1877f-0bbb-48c7-be8f-4fed437810e8.md) · *technology*
+- [Lula struggles with rightwing Congress as Brazil’s ‘broad coalition’ unravels](b40822e5-80f5-46e1-b968-ae5382a70bc8.md) · *ft*
+- [Olaf Scholz to tread fine line in meeting with Chinese government](d545422d-506a-444f-8309-6bfc9402ea54.md) · *ft*
+- [Rate rises erode investors’ incentive to hold US companies’ shares](79b7775a-fe35-4591-ae4a-cc31eea1c81c.md) · *markets* (equities)
+- [AI in recruitment: the death knell of the CV?](98e5f47a-7d0d-4e63-9a63-ff36d62782b8.md) · *technology*
 - [AI in the workplace](271c5f5f-2dad-4a35-a1cc-83a4a1b7ad6d.md) · *technology*
 - [How a Frankfurt theatre became a PR disaster for Commerzbank](28f5912f-0770-40f4-a4d8-5b0b5ec5bfe5.md) · *ft*
+- [Washington’s embrace of Modi carries a price](910d0e5a-0691-445f-a045-325469a1d21c.md) · *ft*
 - [Junior auditors: give them a pay rise](7e6a208c-8815-404b-81ca-a919ffe25a31.md) · *lex*
+- [Rishi Sunak faces fourth by-election after suspended Tory MP quits](c7b0b1d1-7a49-4ddd-af67-31cf4d625b7c.md) · *ft*
 - [GM tries to catch Tesla by following its supply chain playbook](8e9b17d3-5e1c-4aad-9e28-e6b96648dd7b.md) · *ft*
 - [Will the US Treasury yield curve invert further?](a8e23f9b-3f71-4dae-ad33-2791d83261eb.md) · *markets*
 - [Lords must hold UK to its international obligations to refugees](285b3bb9-9428-45c3-ac1f-ef747a51208a.md) · *ft*
+- [Ukraine steps up strikes deep into Russian-occupied regions](d4878302-4cc2-474a-b587-972693e3636b.md) · *ft*
 - [Direct support for UK households ruled out as mortgage rates soar](b2c468ce-c544-4104-8d92-df27f017ef43.md) · *ft*
+- [UK clean power targets are unfeasible, experts warn](cd177c4b-6724-4194-879e-c27b88449e71.md) · *ft*
 - [Fidelity pushes into European corporate lending as banks retreat](97daa07c-d4d6-470c-9588-02365fea7870.md) · *markets*
+- [Italy strips China’s Sinochem of its influence as Pirelli’s largest investor](d69554c0-0252-4ef1-81a4-c3699ead4a54.md) · *ft*
+- [Benjamin Netanyahu pledges to restart Israel’s judicial overhaul](df2768bb-8230-4388-b0db-b1ed95f30cb2.md) · *ft*
+- [Billionaires find big wins in big government](f3c32240-49b5-4308-8044-df2ab384edee.md) · *ft*
+- [Unpeeling the secret of the stylish, sustainable dive suit](aecfc61d-f126-4943-aefb-41b744ca47d6.md) · *ft*
 - [Go big or go where? The new political dilemma](bac1b1ed-0aa8-4c0a-baab-efaadc2133c3.md) · *ft*
+- [SVB Financial to sell investment banking unit to management team](23078bb8-d7a1-4be0-bfb4-69292aaeeea5.md) · *ft*
+- [Chelsea FC’s £2.3bn Ukraine fund delayed by dispute over where it is spent](f5092573-8c68-4064-bd4f-dc539dd4292c.md) · *ft*
+- [Elemental’s poor sales add to fears that Disney’s Pixar has lost its touch](ef569855-d3ec-4952-a2ba-9c6df701498b.md) · *ft*
+- [AstraZeneca drafts plan to spin off China business amid tensions](d195f3d0-0101-414e-b190-9691e6c5661d.md) · *ft*
+- [India’s power minister accuses west of hypocrisy over energy transition](d27c3b26-275e-45c0-95fd-af64169e500d.md) · *ft*
+- [Geography class: First days of June bring record heat](ae27d6bf-8758-41b5-a371-1b16b5a36f58.md) · *ft*
+- [Economics class: UK economy returns to growth driven by consumer spending](95833fa4-4ac1-4287-87f6-5a3467083f6f.md) · *ft*
+- [Economics class video: The ESG investment backlash begins to have an impact](bbd44501-5efc-4d48-8ee0-300dc316379a.md) · *ft*
 - [Philosophy class: We need to examine the beliefs of today’s tech luminaries](f194f7a9-c8ed-4673-b12e-df7d6414e9a0.md) · *ft*
+- [Politics class: No, British democracy isn’t safer than America’s](f7feb826-6cc1-4ceb-8d03-ba1de49607b2.md) · *ft*
+- [FCA restricts movement of assets by Odey’s hedge fund](c2ab57b4-ecb1-46c3-81bd-2fab7e314dc5.md) · *markets*
+- [FirstFT: AstraZeneca drafts plan to spin off China unit through Hong Kong listing](08bb13ee-5aee-49b5-86b4-2b62b0d0a16c.md) · *ft*
 - [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](0d1409d4-50fc-4cc2-81fd-6943cec93f57.md) · *ft*
 - [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](103911c1-95a4-44cb-a978-6c78d4493576.md) · *ft*
+- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](1e4fe3cb-b94d-48ba-84b0-ccd7b6fa0aa0.md) · *ft*
+- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](1e716d0d-d141-4ac6-95f3-d52807c5bbc5.md) · *ft*
 - [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](21735636-d6c7-41d0-b46c-7387011e6a93.md) · *ft*
+- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](2897fbb2-4bd4-4f6d-af8c-56506ace21ba.md) · *ft*
+- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](3b4eb75d-6ded-47f6-b093-3579928662a9.md) · *ft*
 - [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](3ef37b7b-de57-45ff-8e74-581193608c67.md) · *ft*
+- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](3f53eb7b-a187-4fc4-901f-645d4d83204d.md) · *ft*
+- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](47ac4cd5-a958-4f63-ace3-bedc308a7931.md) · *ft*
+- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](47d6f520-b973-406d-ae95-405dcc3fba52.md) · *ft*
 - [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](5ff9a3a5-5d80-43fe-8229-53363fa46aca.md) · *ft*
 - [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](77b7cbe8-f355-4653-9d62-7facd28a5725.md) · *ft*
 - [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](8438fa0a-b389-4a8e-8090-b61b74930a89.md) · *ft*
+- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](8e58c41e-0a77-4814-8210-6530f33ebc1e.md) · *ft*
+- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](90458214-1fd1-4f77-90f0-271cc0a3febf.md) · *ft*
+- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](94602055-6f0d-40e9-886f-3867d8d9c5a4.md) · *ft*
+- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](963867a6-8d5f-4f87-8eba-461ec54f67dc.md) · *ft*
 - [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](ad29f304-2d91-4211-b99a-6ca011c85932.md) · *ft*
+- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](ca68093f-e2e8-40e5-8af6-52eea40e2fda.md) · *ft*
 - [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](cf33f2ec-6290-49ca-83af-0c4d5c2b2b42.md) · *ft*
+- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](e71d8c71-0fcf-4279-b932-155a980c3d7e.md) · *ft*
+- [Live news updates from June 19: Blinken meets Xi in Beijing; UK mortgage rates jump again](f35a618d-4cc1-4209-9554-971ac22614b1.md) · *ft*
+- [Thailand’s moment of truth: Pita’s struggle for new regime continues](fff53142-f594-4fe2-bc75-cd518fc295d0.md) · *ft*
 - [Martin Wolf on saving democratic capitalism: Hillary Clinton](2ab551d4-5dc5-41e5-ada6-6ead3bbe3535.md) · *martin-wolf*
+- [FT Crossword: Number 17,446](a66dfd8d-eb7a-4b11-b680-cadbee3a0847.md) · *ft*
 - [UK’s first deep geothermal energy project for 37 years switched on](774c05ac-373d-45dc-bcaa-8377ddacb58f.md) · *ft*

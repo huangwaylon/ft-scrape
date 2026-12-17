@@ -1,9 +1,10 @@
 # 2023-06-12
 
-86 articles · [June 2023](../README.md)
+121 articles · [June 2023](../README.md)
 
 - [AI ‘euphoria’ and EV bets drive South Korea market rally](4d00d49d-8738-4032-9431-24a2590400ac.md) · *markets* (equities, technology)
 - [Philosophy class: The threat and promise of artificial intelligence](866d351a-e7c4-44ec-ad4e-9721bd034b05.md) · *martin-wolf*
+- [Business class: Inside London’s ‘zero waste’ restaurant](7a756d25-eac6-4e2a-92e2-ad05077905da.md) · *ft*
 - [Politics class: US Senate passes bill to end debt ceiling stand-off and avoid default](d7c89ae8-f5ed-4e2b-8d1c-f8599968a28d.md) · *ft*
 - [Economics class: Saudi Arabia seeks to boost oil price with output cut of 1mn barrels a day](fc1821ea-bddd-4777-882b-15a4d67cce0f.md) · *ft*
 - [Economics class video: When water security runs dry](2afde138-5e52-4a46-adaa-331c93c3650e.md) · *ft*
@@ -14,11 +15,17 @@
 - [Argentina turns to IMF in last-ditch bid to stave off devaluation](920c16cc-3d5a-4d8b-a265-acd064d4133d.md) · *markets*
 - [Dressing like a picnic blanket is frivolous but fun](3eed3810-ea45-437d-a9bf-c28fcb61554e.md) · *ft*
 - [The Fed’s waiting game: is the US economy finally starting to crack?](7273f110-4c36-475a-8732-0a230f5dc533.md) · *ft*
+- [The best way to see Venice? As captain of your own ship](d77b7f50-8f58-4661-b1d5-08090dd8a769.md) · *ft*
 - [The framing of the Fed call on rates is too narrow](b5128074-a56e-4577-926e-4af92ad7ce04.md) · *markets*
+- [The CBI may need to break up to survive](cfda5dc0-6e9c-47a1-917d-9074b3f34f56.md) · *ft*
 - [Podcast review — Intersections: Detroit is a portrait of a resilient city](17c35784-5266-494e-8741-c157fb74af51.md) · *ft*
 - [Lex Greensill faces Swiss criminal case alongside ex-Credit Suisse bankers](4df002e4-3d8f-4e7b-b67c-fd2ae44d91d4.md) · *ft*
+- [Opioid victims fear the pain of junior creditor status at Mallinckrodt](a5810a4d-0fe6-418c-970e-7d5acf744af9.md) · *markets*
 - [‘For money alone’: Scotland’s home of golf takes swing at Saudi Arabian ambitions](118aa557-c375-4988-ae93-f8b1538622e6.md) · *ft*
+- [What to do when the US becomes uninsurable](a801a8e0-c977-449a-af26-a19500820007.md) · *ft*
+- [Ready for short shorts, guys?](90f445bd-1492-4615-bb67-a4658759026c.md) · *ft*
 - [Bank fraud trial tests Ukraine’s efforts to curb corruption](e5fbac2e-f298-4d92-bc97-639bbe8af135.md) · *ft*
+- [Dutch government to screen Chinese tech students on security risks](8609b715-aa2b-41b3-a0db-d0269bb6bd25.md) · *technology*
 - [UK Covid inquiry to launch amid continuing row over evidence](9600dbc8-fa77-491d-97a6-6315d7d7d6f4.md) · *ft*
 - [CSOP AM ETF aims to profit from shift away from China factories](7963afc2-113f-43c4-9e2a-65d6aff0479d.md) · *markets*
 - [Companies rethink consultants as they fret about economic outlook](550db2ea-c732-400d-b2de-3be2cb98e1b8.md) · *ft*
@@ -27,54 +34,82 @@
 - [Why Ukraine is tightening anti-graft rules before aid billions start flowing](cb32b57e-e928-4aab-836c-4215db6ea2f4.md) · *ft*
 - [Crypto regulation reconsidered](9ce95d0f-edd5-4328-8899-95e8d56f4e44.md) · *unhedged* (markets)
 - [FTAV’s further reading](f8956f2e-8331-4029-b1c5-54f38efab171.md) · *alphaville*
+- [Economists posting their Ls](f47b1f8c-73d0-4a7c-b8bf-d3b95b903f09.md) · *alphaville*
 - [Glencore makes cash swoop for Teck Resources’ coal business](02f90e23-5d54-456f-b17b-fc72fcff379d.md) · *ft*
 - [S&P 500 notches highest close in more than a year](4c63b2a8-bce3-4fc4-8466-9de1a36b94b3.md) · *markets* (equities)
 - [Keir Starmer’s outlook brightens, but so does Rishi Sunak’s](fd1dfdf6-7bd3-4c82-9cb1-88fb1fe072f1.md) · *ft*
+- [Italy’s former prime minister Silvio Berlusconi dies aged 86](b73dd3f2-970e-4c65-8688-d2ebc51599ef.md) · *ft*
 - [EU carmakers warn of losses in post-Brexit electric vehicles trade](6495e8fd-f4a9-49a6-97f6-b705a87d0d3e.md) · *ft*
 - [Ex-Samsung executive alleged to have stolen tech to recreate chip plant in China](959f3392-df66-440d-93c1-32dec1dc2b4a.md) · *technology*
+- [Could rum become as collectable as whisky?](91f1d9b4-fd69-4a27-a45d-cfa016a6975c.md) · *ft*
 - [Rishi Sunak and Boris Johnson in war of words over honours list](bb72be88-6ff1-4ec6-9bed-262b870d7135.md) · *ft*
 - [‘It’s all about the curves’: a 1960s vision of a domestic utopia](6d70d7e0-620e-458d-8aec-f8ae98e7b1a2.md) · *ft*
+- [Meredith Whitney returns: ‘There will be many fewer banks’](2e7e50a2-42f1-44e0-b903-d786d932de5c.md) · *ft*
 - [Pimp your pantry: how to contain kitchen chaos](a82b1863-9def-4d8b-84ca-51584a5f2b19.md) · *ft*
 - [London office shake-up as working from home reshapes market](365d49eb-702e-4b1b-aeca-414b1a153e55.md) · *ft*
 - [Nvidia: the new ESG darling](dd5827da-a4c2-4cb7-9a61-766a490097fb.md) · *markets* (technology)
 - [Five senior Credit Suisse executives leave after UBS takeover](a0261a9e-dc13-492d-a4f6-daab6d80b1dc.md) · *ft*
 - [Iran’s car sector buckles under impact of sanctions](f55ab564-7cea-4520-bfa2-a9382b3a8de1.md) · *ft*
+- [JPMorgan to pay up to $290mn to settle Epstein accusers’ lawsuit](c07362da-4c93-43d9-b1fe-ccf5f72213a2.md) · *ft*
 - [The case against Europe matching Biden’s green subsidy splurge](c79aa084-2581-4541-802d-9dcc78df2544.md) · *ft*
 - [Trump, Johnson and a trial for the rule of law](5195d72a-645c-4b17-9ea8-35c5f4ba8acc.md) · *ft*
 - [Ten years of UK IPOs in nine ugly charts](57416f85-92ba-424d-b743-95fe150dc0b3.md) · *alphaville* (markets, equities)
 - [Tech VCs: blockchain shock bounces funds towards AI](5e9ed0cf-9448-4c2f-9953-08663fe8ad78.md) · *markets* (lex, technology)
+- [Chess: test your skills on three classic endgames](e53b3b89-8c7d-41cc-ae5c-726b0502192d.md) · *ft*
 - [Nasdaq to buy Adenza for $10.5bn in US exchange operator’s biggest deal](bf188909-6577-404b-89c2-79a8261e2e0e.md) · *technology*
+- [Silvio Berlusconi, Italian prime minister, 1936-2023](c7b33882-b611-4620-9b8a-c833dbedfe60.md) · *ft*
 - [What went wrong at CNN?](aca9553d-25da-4253-8982-ef0e2e2cfd87.md) · *ft*
 - [Humza Yousaf rejects calls to suspend Nicola Sturgeon from SNP](2b0fec7d-eda0-47a9-bc89-05c57e09b35e.md) · *ft*
 - [EU deal paves way for gig economy workers to receive greater protection](5fb16bfc-b901-408e-8eb0-5dae951044e8.md) · *ft*
+- [Nigeria’s foray into economic orthodoxy cheers investors](d24e40ee-e8c0-47a2-86da-165464e5a272.md) · *markets*
 - [Nato urged to boost Baltic defences against Russian threat](34637de1-54ce-4913-8b89-1f23a0f1a295.md) · *ft*
+- [Pharma: M&A strategy gets dose of bitter medicine](29966f7e-fd2f-499e-9c8f-c89cc467829b.md) · *lex*
+- [Teck: market may hold Glencore to tighter coal deadline even if bid fails](8d9f42b6-6cd5-4c2a-86d7-cabe5bfe9e24.md) · *lex*
+- [Arctic Monkeys spark euphoria with long-awaited return to Sheffield](9668ba30-6ec0-4bba-9c80-cfb1d5a7a618.md) · *ft*
 - [India’s new map ruffles regional feathers](66d6e955-ea7a-4d89-9b17-844394ed75aa.md) · *ft*
 - [Ukraine’s war on corruption is vital for its future](3ac00315-c8ed-40cb-8733-0e42f2014553.md) · *ft*
 - [Fox sends cease-and-desist letter to Tucker Carlson over Twitter show](75fc4371-9ce9-4be4-bcd2-88238335818e.md) · *technology*
+- [Odey AM: hedge fund will struggle to recover from misconduct scandal](d1f1ae60-f047-44fa-8a09-41eabc289f16.md) · *lex*
+- [Introducing Unhedged](c448da80-223e-4752-bc47-26737d9d1d6c.md) · *ft*
+- [Get the Banshees look](977c2695-d463-4fd9-92f9-f8fbc284b6e1.md) · *ft*
 - [Berliner Philharmoniker review — two new works meticulously conducted by Kirill Petrenko](47c416bc-980c-42fc-a9db-3c685ce17ffe.md) · *ft*
 - [Aldeburgh Festival opens with Giant, an otherworldly new opera](1740b2f6-8ce1-4e78-a072-c07ec5e5b0a3.md) · *ft*
 - [Romanian PM steps down as part of power-sharing deal](bea0fd27-f964-46d1-aa59-467fac455cbf.md) · *ft*
+- [There should be no second act for Boris Johnson](a9c3c5f7-c973-453a-b2ef-2c132212186a.md) · *ft-view*
 - [Rishi Sunak faces unwelcome distractions](cbfc939d-3790-436b-b73c-0213479b049d.md) · *ft*
 - [Nasdaq/Adenza: $10.5bn compliance deal lacks investor complicity](bf9897b6-7232-4789-a982-1469ee97bd77.md) · *lex*
+- [Union opens door to axing Heathrow summer strikes after higher pay offer](3774d866-8607-49a2-b425-c5d50bf59aa1.md) · *ft*
 - [Deadline to plug UK state pension gap extended until April 2025](1876d912-7024-4c95-bd24-fbc3e4418217.md) · *ft*
+- [Nicola Sturgeon’s great success is becoming her great failure](c173f519-b1bf-42a6-b806-4ea8c1aa4052.md) · *ft*
 - [Barriers to post-Brexit trade likely to ‘deepen’ further, warns EU](f2434a77-8fa7-4b7c-a86b-d7bf277137d4.md) · *ft*
 - [Goldman Sachs and Morgan Stanley CEOs see ‘green shoots’ on Wall Street](4256b07b-789f-4f87-a10e-db9db951c3c4.md) · *ft*
 - [MPs to grill UK financial watchdog over 2-year probe into Odey Asset Management](9d715383-0af7-465d-bded-6f2883f1f416.md) · *markets*
 - [FTC asks US court to block Microsoft-Activision Blizzard deal](c460fed9-bb17-4ef2-bd41-aaad227dd3a2.md) · *technology*
 - [Jeremy Hunt announces drive to boost UK public sector productivity](36193c36-4cae-4a9f-b950-32f993300523.md) · *ft*
+- [France, Germany and Poland vow long-term support for Ukraine](7a02008d-adbd-4940-9d43-821dc93a6fca.md) · *ft*
 - [US corporate profits look a bit shaky](46f4c713-812e-4b0c-961b-ffbe54b6121e.md) · *alphaville* (markets, equities)
+- [FirstFT: Goldman Sachs and Morgan Stanley chiefs see ‘green shoots’ of recovery](7697bd1d-a442-4c62-a277-252c137c18ee.md) · *ft*
 - [FT Crossword: Number 17,441](e411b38b-5a4a-4558-8860-935b1d673745.md) · *ft*
 - [Judges in England to gain new powers in clampdown on abusive litigation](2a9607c5-c1be-47c8-8fcd-027b5cbf4c42.md) · *ft*
+- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](02320783-9a7f-41db-8717-2fe14f1051e8.md) · *ft*
+- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](070d69dd-c2bd-42dd-b5e3-d3e201706ed1.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](1027e6b2-98af-4b60-9f37-fbd43dfcbb85.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](18e4737f-059e-4a67-9253-1f5f61933d98.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](24b235ff-eb7a-4bc8-a197-6446da7991fd.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](26dbc28e-afa2-41ad-8fe7-9cbf95ed5159.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](26ef0d2c-951a-43c7-8923-c81da4b49660.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](303bae47-21da-4634-b489-f479348f68de.md) · *ft*
+- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](382b13fa-4fa4-4633-8dfd-9ccf85cef1b2.md) · *ft*
+- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](3e677e1f-9cb0-45d1-a1d2-6d8cf6e1fb25.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](3f16ba91-8574-4a6c-803b-429ba3a26372.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](45bf6a15-e765-4e4b-8167-c6ab5acac3e8.md) · *ft*
+- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](596f8009-7c1d-41d2-9c94-a7c07e8fd0d2.md) · *ft*
+- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](694c090a-5d4d-49c5-90c1-aa16572e939f.md) · *ft*
+- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](6b07965c-8c5d-43af-ad75-d89639ab6fd8.md) · *ft*
+- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](7152a029-3dc4-4c8e-9895-10de83b1cbe1.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](730208af-6627-4e25-9b45-750f8c0c63cd.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](73211de4-847b-4310-a262-46770d63a76a.md) · *ft*
+- [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](77262716-bfd5-49a6-9df5-9fc94b8685fa.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](7caa4bb8-9cea-4391-a70e-5626c99f8842.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](8b0ed29f-f0c0-4dad-82ed-29e1c6b0d8fa.md) · *ft*
 - [Live news updates from June 13: Trump pleads not guilty in Miami, China cuts key interest rate](927b2e1e-8143-47c7-943b-7b8f283e8816.md) · *ft*

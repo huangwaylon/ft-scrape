@@ -1,6 +1,6 @@
 # 2023-05-03
 
-173 articles · [May 2023](../README.md)
+174 articles · [May 2023](../README.md)
 
 - [European carmakers play catch-up in China with record investment](aa3472f2-c8d5-4a80-8a24-5b6b7c2fd7bc.md) · *ft*
 - [AI ‘Godfather’ warns of dangers as he quits Google](a3ee6f51-cdbd-46ef-a61b-71e7c5077051.md) · *ft*
@@ -8,6 +8,7 @@
 - [Letter: Why no oil company boss will heed this FT leader](400bf733-ceb9-488c-bb51-01dc70e63820.md) · *ft*
 - [Letter: Hybrid solutions not single technology are way to go](14d32ec8-8145-414b-a55e-81f9db8cc7ce.md) · *ft*
 - [Letter: Time to scrap FRS17 measurement of pension scheme deficits](2caf742f-2100-46e6-b036-b60cd9b00b43.md) · *ft*
+- [Would it be unwise to leave my well-paid job to pursue a career in film?](3e21dd80-4f72-4784-a737-98b64a52a0e1.md) · *ft*
 - [US stocks slip after Fed chair dims hopes for interest rate cuts](ca876068-270d-40bd-8cda-add83bf321ce.md) · *markets* (equities)
 - [AI regulation: controversial forecasts could mean strident oversight](86dddeb7-6f25-4c91-8776-e9249fe5f52d.md) · *lex* (technology)
 - [How EY’s Project Everest collapsed](97d6c187-910c-4275-9eb5-55950e9417fc.md) · *ft*

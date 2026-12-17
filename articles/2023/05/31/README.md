@@ -1,6 +1,6 @@
 # 2023-05-31
 
-142 articles · [May 2023](../README.md)
+150 articles · [May 2023](../README.md)
 
 - [‘Succession’ reaches finale](ccbb50f4-3736-4408-a746-3a887befe59c.md) · *ft*
 - [Bitcoin: crypto backers hope scarcity can solve everything](22ec15e9-7e5e-420b-a109-3f480595d02b.md) · *markets* (lex)
@@ -16,6 +16,7 @@
 - [Letter: Patients in clinical trials should get full disclosure](f94054c6-a006-4736-996e-cb9403ff0b74.md) · *ft*
 - [Letter: Summit offers unique chance to reverse injustices in Africa](8c5ce998-91ea-4e58-965d-be6f204f7fa3.md) · *ft*
 - [How do I leave academia and move into management consultancy?](4f7ded81-7bf0-4354-b02f-e1a37642335c.md) · *ft*
+- [Has China become too cosy with private equity?](fe81e06c-010d-4ddd-ad85-406412ec1bb9.md) · *markets*
 - [Best Of: Inside Johnson & Johnson’s bankruptcy two-step](08388420-cf6d-47e1-bd22-7a2b1504aa89.md) · *ft*
 - [Wall Street gives crypto a chance](f089bd39-951d-4d05-9fc1-f32942cbf0ad.md) · *ft*
 - [Food and Drink mini-series: Tamar Adler on cooking leftovers](ab6dedb4-18bf-445e-8924-3710f2e67ddb.md) · *ft*
@@ -31,6 +32,7 @@
 - [Dyson’s new wheeze? An air purification system you wear on your head](9abdb73b-0991-46ad-9922-05ea4597572a.md) · *technology*
 - [UK’s top private equity executives take home £2.7bn in carried interest](77879c77-5836-4a1b-897e-deadbd303979.md) · *markets*
 - [European leaders gather for security summit on Ukraine’s doorstep](271763ac-f15c-4116-a364-0863c8a552ab.md) · *ft*
+- [Food and Drink mini-series: Tamar Adler on cooking leftovers](5994fa4b-2698-4981-8c97-6373ebfade98.md) · *ft*
 - [How HSBC’s China battle threatens to ‘heat right back up’](025305c1-a515-4f83-8f66-fc91a89e426e.md) · *ft*
 - [Best Of: Inside Johnson & Johnson’s bankruptcy two-step](aae0a7f0-ad08-437d-adba-3fa883b5be66.md) · *ft*
 - [Nato foreign ministers to debate Ukraine’s alliance accession](b1515b11-36be-415b-919a-5839677326dd.md) · *ft*
@@ -60,6 +62,7 @@
 - [Foxconn: party animal is latest tech group to become an AI lister](e950b1f5-f47c-4734-a747-d30badafba69.md) · *lex* (technology)
 - [The Lex Newsletter: Tokyo comes to Wall Street (again)](f26fbf9e-e5d9-410f-b827-223e6173f9b6.md) · *lex*
 - [Falling German and French inflation lifts hopes of an end to eurozone rate rises](1f94b722-05ad-4a65-9df2-05e690e9a3bf.md) · *ft*
+- [Wiener Festwochen’s Lulu is profoundly unsettling — review](59449a98-66ee-4065-854f-33f2d62f487a.md) · *ft*
 - [How to rethink climate change](eef80bc1-c09f-437f-84c7-6feb7a631ba9.md) · *ft*
 - [Peace edges closer in the troubled south Caucasus](0954bb08-c181-4989-b1b6-9df405d0cadd.md) · *ft*
 - [Drax faces formal investigation over wood pellets burnt for power](932d53fc-0a1c-4bda-a82a-a98dece2f956.md) · *ft*
@@ -100,9 +103,12 @@
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](13d89919-e51b-4818-b636-dcdc091039e1.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](1c2b8a30-8f9d-4026-825d-438f5cc83935.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](1d98dadc-61d9-4082-81fa-a082a7e8d069.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](28821aa8-317b-410e-83dc-f2d7d7e107ee.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](28eb03c6-fd33-45e6-a9d1-6787ad0d9199.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](2ef46da6-8e31-4e80-b1cb-ca470f306694.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](35047fb5-6171-4a8b-aca7-9e42548f8174.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](3dca9e9e-bddd-4098-b75c-8706565c00bd.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](440e644f-a841-41d0-a928-f47c6fe50dd7.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](4939b1a5-9c7c-40d5-a752-e75f1c36d13f.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](4f7a25be-ea51-4b54-b6a5-b566d9fce436.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](4fe2f6c2-842f-4e06-a9d4-966adee55c19.md) · *ft*
@@ -110,7 +116,9 @@
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](64acd479-7706-42d6-b485-5c8f0608c69b.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](73955e38-ddb5-4c09-a520-5063b699611e.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](7968a0ad-af20-44b6-b35a-2c5072ac47f6.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](7b938594-6267-4245-aae1-6adc92d4101c.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](7b9f56a2-813b-4da0-a96b-2532528f7216.md) · *ft*
+- [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](82788d01-dbd5-4a3b-83c3-a463314d0c04.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](89abb3c3-8726-418f-a855-efc6a1ba4c34.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](8e50b702-8faf-457a-abb9-2b4acb703201.md) · *ft*
 - [Live news updates from June 1: US retailers warn on consumer spending, SpaceX wins Pentagon contract](91ec81b6-9b17-421a-91b7-40e3eb204e47.md) · *ft*

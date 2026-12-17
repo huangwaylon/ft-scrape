@@ -1,43 +1,79 @@
 # 2023-06-28
 
-39 articles · [June 2023](../README.md)
+75 articles · [June 2023](../README.md)
 
+- [India gears up for multibillion-dollar battery subsidies](d6f827e8-6f4e-4d2d-9f79-57540717d9f6.md) · *ft*
 - [Letter: Politics resembles the 1960s, except the scandals](0773228f-1749-41a8-b70c-0df815af8a8f.md) · *ft*
 - [Letter: Trump’s circus highlights tricky task for his party](aed4c3e0-abdd-403b-9648-d116ba0c264f.md) · *ft*
+- [Letter: Why the EU should make balance sheets account for nature](ada0d95d-b5dd-4b69-8358-4fafbb46134f.md) · *ft*
 - [I have been overlooked at work in favour of a less-qualified outsider — how do I address it?](407895da-9b3a-462d-9ee4-1a447b9c0166.md) · *ft*
 - [US weighs tougher restrictions on AI chip exports to China](a6c6b769-349e-440f-a55b-c92371d00dd9.md) · *technology*
 - [How a big biotech’s start-up gamble went wrong](773ce8d5-0d1d-488b-80fa-27f47f61f1aa.md) · *ft*
+- [Ukraine says ‘main event’ in counteroffensive still to come](a3df689a-74c2-4dec-8736-8e6eef311b43.md) · *ft*
+- [Boldness welcomed as step towards ‘fiscal sanity’ in Nigeria](69b614cf-d7a1-4cd5-b828-989d9d473293.md) · *markets*
 - [US banks step up sales of loan portfolios to private lenders](c8fa8e1c-0e94-461f-9efc-9eb17b2a94c6.md) · *markets*
 - [UK manufacturers warn Brexit is undermining their place in EU supply chains](2f99a9c3-5077-4c31-ada4-1987a1ad6921.md) · *ft*
 - [The return of quantitative easing](6d14cad1-00f2-4d39-969f-c01ae1860d34.md) · *markets*
+- [European airport boss calls for scrutiny of rising airfares](d311bea0-67ff-487f-aa63-48a05ffb6175.md) · *ft*
 - [Working away — an Amy Hwang cartoon](59dc356f-17fb-4962-800f-50024eccc656.md) · *ft*
 - [Pressure to reward savers bears down on boost in UK banks’ profits](b1bcbe73-c24e-4d73-b6f1-d6081b9254a2.md) · *ft*
+- [Fears grow of deepfake ID scams following Progress hack](167befa0-123f-4384-a37e-c8a5b78604b2.md) · *technology*
 - [Wagner’s future in Africa in question after Russian mutiny](93381925-9b2e-4c57-b669-7c592536cffc.md) · *ft*
 - [PwC tells UK staff to expect smaller pay rises and bonuses](aaf983a7-25cf-4db8-b0a1-a96a34e95c88.md) · *ft*
+- [Nigeria’s Bola Tinubu gets off to dramatic start](9cef0346-319d-481d-8037-ea273ae766ee.md) · *markets*
+- [So much for UK savers and homeowners — what about the have-neithers?](1e27d901-d84a-4a93-b866-188e7417674d.md) · *ft*
 - [Am I liable for my company’s tax liabilities?](3758b947-fa9e-41fa-ae01-d26a8d9133ea.md) · *ft*
+- [The tech sector’s free pass must be cancelled](c668bf20-40ea-4eb9-8910-ab63d213a63b.md) · *technology*
+- [Foreign investors in Nigeria look forward to return to orthodoxy](a6909216-c924-4d52-a9b4-4f63f3596932.md) · *markets*
+- [Japan goes all in on chips](154f10f6-54b2-4e0a-b785-7c7d694b3fb4.md) · *ft*
+- [Oceans hit by extreme heatwave](cbc3b7cc-916e-4913-98ae-0bbb78cc8708.md) · *ft*
 - [How the EU trade agenda lags behind what was promised](75854087-5103-420c-8cd0-33b2c03eabb7.md) · *ft*
+- [FTAV’s further reading](cd1c2c90-a70d-4952-be90-eb86c977ed44.md) · *alphaville*
+- [UK government looks at nationalising Thames Water as crisis deepens](deaf19d6-8da1-4241-a1e6-2635535de88e.md) · *ft*
 - [A quick guide to Thames Water’s serpentine capital structure](ee57540b-072c-488e-9eae-8cc11886e2c4.md) · *alphaville*
+- [Can technology make your business more sustainable?](9cfc3e01-6bc3-4aa7-8fac-c0f6c6fd7e2b.md) · *ft*
 - [What’s next on the road from Paris to Dubai for climate finance](c2f2ffba-c2f8-4e80-a19b-44672cb53b2c.md) · *ft*
 - [How heat discrimination divides US cities — right down to the trees](bfd7447a-72c1-4ae7-b508-18b3b5784d2f.md) · *ft*
+- [The Trouble with KanYe, BBC2 review — the disturbing new incarnation of Kanye West](0d3cbcc1-44f3-41f3-b82a-8127748271b3.md) · *ft*
 - [How to avoid the shallow end of pool design](29158444-32d0-4746-b872-87df8e070638.md) · *ft*
 - [Police raid more than 20 offices and premises in Adler Real Estate probe](5d8ae33a-13fc-4db5-b1ba-22d80c80c5e8.md) · *ft*
 - [Food retail: profiteering accusations do not stack up](058da3d9-e12b-40d0-a9d1-11e671fee51d.md) · *lex*
 - [Direct Line to reassess claims after regulator discovers underpayments](810f46d4-8d84-4a51-91ca-96eeabb91ac4.md) · *ft*
 - [Sri Lanka commits to $42bn domestic debt restructuring](c0c47c1d-b86b-43d4-8b51-5fe3bd902a23.md) · *markets*
 - [A surf-lover’s guide to Cornwall](24dea835-d119-4dd5-b8eb-47d806c43925.md) · *ft*
+- [It’s time to rethink the AI threat to white-collar workers](87027a52-9c7c-4bb7-9aa2-671bc2807d36.md) · *ft*
 - [Drax rules out keeping UK coal plants open this winter](e7773701-227f-45d1-bd36-5e52fd3f8bb3.md) · *ft*
+- [US insurers/climate change: less reliable models augur poorly for policyholders](1934a781-1842-42ac-97e0-f1113ce323af.md) · *lex*
 - [Germany’s failure to attract business investment ‘alarming’, say economists](2e3dcd37-954d-49b9-aab5-a2947598d2a4.md) · *ft*
+- [Central bank chiefs warn interest rates will keep rising](75b779bd-4023-4370-9916-adbc4d57ff2f.md) · *ft*
 - [Canary Wharf is changing, not dying](8156bd84-978f-4860-886c-92ce7abba58d.md) · *ft-view*
+- [KKR/Circor: congratulations, your underbid has won the deal](b5e3cf55-5503-4798-9810-334e6486998a.md) · *markets* (lex)
 - [UK water sector faces biggest crisis since Thatcher’s 1989 privatisation](43ab72de-c8c9-4088-bc20-d0301f5b2cfb.md) · *ft*
+- [Watchdog for UK surveyors’ professional body quits amid independence row](9014999c-2c6f-42a8-b18e-373cf9dee93b.md) · *ft*
 - [Jeremy Hunt to review profits in UK food industry supply chain](296a07e5-98a5-44ab-8cbd-58bbd267e319.md) · *ft*
 - [Biden touts ‘Bidenomics’ as antidote to failed trickle-down policies](96e21b89-4768-426a-994d-9d4583f30c41.md) · *ft*
+- [South-east Asia braced for fires and drought brought on by El Niño](cb1c4168-5e4c-4f8b-b271-efcc1c5d6dc1.md) · *markets*
+- [Live news updates from June 29: US Supreme Court curbs racial considerations in admissions, Chinese balloon used US surveillance technology](0850bbb7-ea90-4442-9f87-626bf7221064.md) · *ft*
+- [Live news updates from June 29: US Supreme Court curbs racial considerations in admissions, Chinese balloon used US surveillance technology](133bd3c1-717b-419e-9fdb-235b52072288.md) · *ft*
+- [Live news updates from June 29: US Supreme Court curbs racial considerations in admissions, Chinese balloon used US surveillance technology](34f78951-df2c-4c24-a810-c25e4df0bb78.md) · *ft*
+- [Live news updates from June 29: US Supreme Court curbs racial considerations in admissions, Chinese balloon used US surveillance technology](3698a8a3-3b6e-446c-877a-d667e69f823f.md) · *ft*
+- [Live news updates from June 29: US Supreme Court curbs racial considerations in admissions, Chinese balloon used US surveillance technology](402df619-1cba-4ce5-9dff-181a73059482.md) · *ft*
+- [Live news updates from June 29: US Supreme Court curbs racial considerations in admissions, Chinese balloon used US surveillance technology](462365f4-d11f-4ef9-a037-f8b89ff3d554.md) · *ft*
+- [Live news updates from June 29: US Supreme Court curbs racial considerations in admissions, Chinese balloon used US surveillance technology](4d251b32-8430-48c4-85c8-f373f945cb90.md) · *ft*
+- [Live news updates from June 29: US Supreme Court curbs racial considerations in admissions, Chinese balloon used US surveillance technology](5927284e-b54b-4fc7-aa87-4b5a49c6ae59.md) · *ft*
+- [Live news updates from June 29: US Supreme Court curbs racial considerations in admissions, Chinese balloon used US surveillance technology](62833279-00bb-419d-92a9-e1dc3e4ec0f5.md) · *ft*
+- [Live news updates from June 29: US Supreme Court curbs racial considerations in admissions, Chinese balloon used US surveillance technology](642104d3-a3ee-4e6e-979e-ce1a3cd880da.md) · *ft*
 - [Live news updates from June 29: US Supreme Court curbs racial considerations in admissions, Chinese balloon used US surveillance technology](7df1e6b7-d60a-43cf-8361-9c53729546a5.md) · *ft*
+- [Live news updates from June 29: US Supreme Court curbs racial considerations in admissions, Chinese balloon used US surveillance technology](8833025a-51a9-4458-a8a0-f88eca7f9d9d.md) · *ft*
 - [Live news updates from June 29: US Supreme Court curbs racial considerations in admissions, Chinese balloon used US surveillance technology](8bc12ced-c8a2-4ba8-bc21-ed2798209d74.md) · *ft*
+- [Live news updates from June 29: US Supreme Court curbs racial considerations in admissions, Chinese balloon used US surveillance technology](974538fc-08a8-4dec-baac-765e9b911575.md) · *ft*
 - [Live news updates from June 29: US Supreme Court curbs racial considerations in admissions, Chinese balloon used US surveillance technology](aa8d3697-ff04-4bd2-8d56-77769ebdb93c.md) · *ft*
 - [Live news updates from June 29: US Supreme Court curbs racial considerations in admissions, Chinese balloon used US surveillance technology](d3fe0931-faba-4ba4-9859-63c8b9e894df.md) · *ft*
 - [Live news updates from June 29: US Supreme Court curbs racial considerations in admissions, Chinese balloon used US surveillance technology](ef839545-986e-4a71-878a-83783f33ec76.md) · *ft*
 - [Live news updates from June 29: US Supreme Court curbs racial considerations in admissions, Chinese balloon used US surveillance technology](f6184c49-bfa3-4504-ab19-f65b61a8faf7.md) · *ft*
 - [Live news updates from June 29: US Supreme Court curbs racial considerations in admissions, Chinese balloon used US surveillance technology](f6da91c0-5856-4a02-8ed5-57a46fd7b5aa.md) · *ft*
 - [Live news updates from June 29: US Supreme Court curbs racial considerations in admissions, Chinese balloon used US surveillance technology](fa2e63b4-7ced-4a74-a6b9-94c0b5a78315.md) · *ft*
+- [Letter: Workers pay the price for the mistakes of others](18d731a9-71d2-4c0d-a597-f2870ae77713.md) · *ft*
 - [FT Crossword: Number 17,455](46c03b1a-c90f-486a-928a-08224a5586b2.md) · *ft*
+- [Letter: No call for inspectors when it comes to disease](e7796501-41ed-4426-b3e1-f8785b8ea0c1.md) · *ft*
 - [Letter: Drinks levy could fund more free school meals](ed72aecb-5ed6-4d97-8a73-d341f14afe8a.md) · *ft*

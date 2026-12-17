@@ -1,29 +1,77 @@
 # 2023-07-10
 
-25 articles · [July 2023](../README.md)
+73 articles · [July 2023](../README.md)
 
+- [Correction: Jacque Abron](d219cb30-799e-40b6-87db-6f99a33eddfb.md) · *ft*
+- [Letter: Ivy League credentials of those ruling on education](e156e0b8-3f0e-4d3b-9ad1-0164f9d93ed2.md) · *ft*
+- [Politics class: US Supreme Court curbs consideration of race in university admissions](eb73e687-dffa-4a36-89da-819e881d7a15.md) · *ft*
 - [How Worms turned Debbie Bestwick into a games industry female winner](41f7184f-fb49-4af4-8c9a-7bfb908cab91.md) · *technology*
+- [Letter: Horizon hints at meaning of ‘making Brexit work’](f58c8fe9-8174-4b92-840e-4cb799e179b1.md) · *ft*
+- [Letter: Kazakhstan’s integrity hangs in the balance](903a1dda-8c89-401e-82e1-b0428ad02b74.md) · *ft*
+- [Kering paid €3.5bn for fragrance company Creed](79ca0a2d-4114-425c-8b35-74042838ae6f.md) · *ft*
 - [Banks rush to lock in cheap funding with record sales of ultra-safe debt](246964d5-1209-4bf2-8406-471f217ee4aa.md) · *markets*
+- [The BIG picture: a cycling tour of Copenhagen’s most trailblazing 21st-century buildings](945bc5eb-fa17-4cd5-b642-1133df01bd3d.md) · *ft*
 - [Gary Lineker and his Goalhanger teammates on their podcast empire](5a3c53cb-cad8-4184-9724-21ba236d5f00.md) · *ft*
 - [The Afterparty, Apple TV+ review — genre-bending murder mystery returns](29159a09-1720-4ae5-a481-604899266f72.md) · *ft*
+- [The days of the rock star research analyst are long gone](0407c663-d29c-4928-9cfc-916107022f8b.md) · *markets*
+- [Nato’s dilemma: what to do about Ukraine’s bid to join?](d9899053-5927-4d7e-b7ad-00be42b72a70.md) · *ft*
+- [Netanyahu faces fresh wave of resistance to Israeli judicial reform](6ad4e56f-a511-4359-bad0-547883d2858b.md) · *ft*
+- [Eve Arnold’s forgotten photographs of the 1950s Harlem fashion scene](99feeeca-28e4-45b7-a27a-71a1f3952fb9.md) · *ft*
 - [Glencore boss considers the unthinkable: spinning off coal](0a8b99d3-15d6-4de1-a5db-665a0eea57c2.md) · *markets*
 - [Women denied pain relief tell their stories in podcast The Retrievals — review](81d4d69d-aee1-40cd-adba-32218d0ae8f3.md) · *ft*
 - [Easy riders: an e-bike tour through Turkey’s Taurus Mountains](1d901787-e95e-40cf-b9b4-2baebf83483e.md) · *ft*
 - [Philippe Jabre’s taste for an unexpected second act](273964f5-3bc1-41a8-8aec-d616fc174fa9.md) · *markets*
+- [Forget Farage: who will fight for the genuine unbanked millions?](bed60941-bd7c-4f26-a482-05d84c7650e7.md) · *markets*
+- [Deutsche Bank wins credit card deal for Lufthansa frequent-flyer scheme](640bfae2-fc98-441e-a651-19c4c40112d4.md) · *ft*
 - [Why the economy shrugs at high rates](721f2b94-cdd6-446c-801b-b8344198ddde.md) · *unhedged*
 - [North Korea threatens to shoot down US spy planes](295b00d2-59d4-4268-b75d-fafa878e41e6.md) · *ft*
 - [Politics trumps trade in US and Mexico ahead of 2024 elections](0b7732bf-5937-4763-85fd-0391ee328972.md) · *ft*
+- [Israel: the new ESG flashpoint](81e02475-5ca1-42fa-90e2-e911ebc7f57e.md) · *markets* (gillian-tett)
+- [Why Nato will have to evolve at America’s pace](f8f4cbf9-60fa-4e10-af45-1e33accc1c46.md) · *ft*
 - [China tech/Ant: Beijing tries to fix sector it should not have broken](5e72a2e5-dad2-4bf7-8d44-2341592106f3.md) · *lex* (technology)
+- [Joe Biden says UK-US relationship is ‘rock solid’ as he meets Rishi Sunak](d186e0a8-205b-468d-91e8-a7db1cad8da7.md) · *ft*
+- [Erdoğan agrees to support Sweden’s Nato bid](cf7f5967-a524-4e0c-ab12-b2bf4ca70472.md) · *ft*
+- [Five stars for a triumphant Blur reunion at Wembley Stadium — review](91d8cf71-786a-42f7-a9e9-10bafe5d207a.md) · *ft*
 - [EasyJet cancels 1,700 flights this summer due to ‘air traffic control delays’](5735a40d-219c-4edf-9697-e1e9372d5072.md) · *ft*
+- [Chess: Carlsen scores two maximums in a golden age for grandmasters](de49c71b-2f0a-451d-8314-1873fc9e4a29.md) · *ft*
+- [Vladimir Putin met Yevgeny Prigozhin a few days after failed Russian mutiny](b026a710-ed24-47f2-bf9c-a61e30724b6b.md) · *ft*
+- [EU-US data-sharing deal comes into force amid threats of legal challenge](f54549cc-9eb7-4f98-9eb5-5149238be5e9.md) · *technology*
 - [Baseball tries to beat the clock to appeal to younger fans](7997994d-6ab3-4c94-b61d-91b2ccdf7ed9.md) · *ft*
 - [Carl Icahn restructures personal loan after short seller attack](6e079d39-36eb-4530-8f61-b7701ddaa852.md) · *ft*
 - [Andrew Bailey and Jeremy Hunt join forces to demand UK wage restraint](4973fd9c-641f-4df2-87c3-bff77eb2406f.md) · *markets*
+- [When it comes to counting, Britain is number one](e276e8aa-e515-41cf-96c3-17fc62cca79e.md) · *ft*
+- [Carbon accounting: Scope 3 puts underwriters under pressure](4f5153ad-9d4d-46ad-99b4-5e26287a6f0f.md) · *lex*
 - [Prospect of China deflation fuels concerns over economy](7080e576-c3ac-4fa9-a3e8-d0df6bcf4dac.md) · *martin-wolf*
+- [Qatar Investment Authority takes 5% stake in Washington Wizards owner](e2eb8398-13c5-40e3-8471-f26d617f1ff4.md) · *ft*
+- [Does private equity improve companies?](1e774a0b-146c-47df-bfce-8e867c02cf74.md) · *alphaville* (markets)
+- [BAE Systems secures UK order to boost output of battlefield munitions](e04398d7-b4d4-4951-963c-6bd33665ff8e.md) · *ft*
+- [Covid-19 inquiry still waiting for Boris Johnson phone messages](85759e7d-89f8-4b27-9eb3-37335626283f.md) · *ft*
+- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](016043f8-96bf-44f7-aefb-9eb8adcb1fe5.md) · *ft*
+- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](0903e9f0-7893-4f52-b709-e9a2b2097d32.md) · *ft*
 - [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](108f0603-f37f-4a6a-bc5f-43de78beaa7a.md) · *ft*
+- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](3407c39f-555a-4867-8f6a-4e99dd366163.md) · *ft*
+- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](3ab26338-c23c-45d7-a7d8-e1315deaadac.md) · *ft*
 - [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](4c3cbe06-65f6-45f9-aca6-ad249f757b34.md) · *ft*
+- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](4c577326-f7d5-42c7-9931-4a7fd8537b2a.md) · *ft*
 - [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](6236384a-cbe7-41fb-b436-f5f026b9f90c.md) · *ft*
+- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](6264d610-a1ff-4164-81c3-7caeb9733ad7.md) · *ft*
+- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](68347d28-8e74-4688-aaae-527d1de253bc.md) · *ft*
+- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](694ced66-f1e4-480f-a0cc-310125bc102e.md) · *ft*
+- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](715134cb-bd25-45cd-be9b-decfa2827655.md) · *ft*
+- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](7b923cc9-d47c-4905-bbb4-de25c8baffb7.md) · *ft*
+- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](876a9fb6-4fce-4300-9cdd-79d7f08e2e1e.md) · *ft*
+- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](9118d6b4-b57e-4e39-b1b3-a2df2205a66c.md) · *ft*
 - [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](97822136-1661-451d-a9de-f5d1924b2b48.md) · *ft*
 - [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](9a71e374-f084-4aea-8db4-da5e5121d310.md) · *ft*
 - [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](9c7ab687-230f-4723-95d3-eb3aa1794e3b.md) · *ft*
 - [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](b2c131d8-e717-41ca-8b09-7f17a3764543.md) · *ft*
 - [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](b917b657-c521-425d-9930-6b26a1df3a79.md) · *ft*
+- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](dd0d1963-6b2b-417e-9442-279d692c73da.md) · *ft*
+- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](e1d23d70-02ba-4f05-95e0-e3de12a0ff60.md) · *ft*
+- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](f05d07e0-4ad4-44af-b3f6-38bdc90a1450.md) · *ft*
+- [Live news updates from July 11: Microsoft-Activision deal clears hurdle, Apple to sell products on WeChat](f7471a9d-8c68-43dd-95b9-ff16513fbecd.md) · *ft*
+- [FT Crossword: Number 17,465](fb156c29-e1e1-4df5-9e85-ab8a1d98838d.md) · *ft*
+- [Letter: How water industry can stay private and work for the public](ecbded08-afe6-45a3-90d4-b5605d36b353.md) · *ft*
+- [Letter: NHS needs urgent reform, not a lengthy review](a5548e20-17cf-49e8-add2-69a1f988f72f.md) · *ft*
+- [Warm weather boosts UK consumer spending in June, data shows](e18cd1e9-ef03-453b-9b13-caa0b202c234.md) · *ft*
+- [Thames Water seeks extra funding to stave off collapse](b4fbb30e-5e5a-45b4-b881-b4ecd4362e08.md) · *ft*

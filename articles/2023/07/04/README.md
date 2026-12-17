@@ -1,23 +1,58 @@
 # 2023-07-04
 
-19 articles · [July 2023](../README.md)
+54 articles · [July 2023](../README.md)
 
+- [Meta poised to launch rival to Twitter](23991fcc-7458-436b-8986-5b4bdfd65092.md) · *technology*
 - [Rating the ESG rating agencies](e9eaa11a-31e0-4f60-9a65-b6883546e8da.md) · *markets*
+- [Councils in England and Wales face £2bn shortfall as inflation bites](79493b8d-a3d1-4771-9b08-4e93279a14a2.md) · *ft*
+- [Call for entries: FT Tech Champions 2023](f3bc8380-0380-4f2b-bd1a-31a3e1b301d7.md) · *technology*
 - [France’s policing needs profound and immediate reform](68865ad6-40f2-47c5-9877-3a0638cd6b2f.md) · *ft*
+- [Yahoo plots return to public markets](5c8c15ea-e495-4ab4-b535-e0ceef5030dd.md) · *technology*
+- [Six best films of 2023 so far](e7a4af8a-1fbf-4fe6-a6bc-b98ad9372654.md) · *ft*
+- [Around the world in 20 scents](73f8f13e-e5c5-4675-9f56-ede1f6c217a3.md) · *ft*
+- [Talent agency UTA plans push into sports as UK becomes focal point](cba17016-61a4-4270-b4db-ac4f5a5f8169.md) · *ft*
+- [Protests against warehouse projects rise as demand for storage space rebounds](b1f46792-5bca-405b-a166-22ceea8622d0.md) · *ft*
 - [Turning Over the Pebbles — Mike Brearley on life, leadership and cricket as chess](a63ffe18-4d72-4797-a655-d8bbf14f466f.md) · *ft*
+- [A deep look inside the Congo River Basin](9406f2e9-bf39-4473-a8a0-b2b8004680f2.md) · *ft*
+- [Toyota says solid-state battery breakthrough can halve cost and size](87cb8e92-8e82-4755-8fc3-2943f8f63e1d.md) · *ft*
+- [RMB? NBD - GS](ca1a027b-869f-4bf1-9bd1-4be506e0e0c5.md) · *alphaville* (markets)
 - [Why Ukraine’s accession and EU enlargement loom over Spain’s presidency](984ca745-d73e-426a-978d-1bf617d50edb.md) · *ft*
+- [FTAV’s further reading](da460fef-f0db-4f62-9bc2-0c1421f93f73.md) · *alphaville*
+- [Drone attack on Moscow takes Ukraine war closer to Russian capital](c5b18494-ecba-49c5-b58d-b2d7ad44079d.md) · *ft*
 - [Tories want lower migration while skipping the unsayable on taxes](bfa1f9f1-413c-4357-8d6a-340bd3b94071.md) · *ft*
+- [Average 5-year fixed UK mortgage tops 6% as savings rates lag behind](6958e5be-c197-470d-bda2-131c80fc1e05.md) · *ft*
 - [Outsider threatens to shake up Mexico’s presidential race](5dbbe48e-3fa6-440d-820d-94cf036d8f75.md) · *ft*
+- [Ineos owner Jim Ratcliffe accuses UK regulator of being ‘hostile to business’](2b57dcff-d32c-447b-9a6e-5d23edd07196.md) · *ft*
 - [Turkey and Egypt upgrade diplomatic ties as relations thaw](f8146ff3-e20c-459b-9915-8aaeb4fbee32.md) · *ft*
 - [France on Trial by Julian Jackson — Marshal Pétain in the dock](c55ad897-60d1-4d96-9a0f-87e4ffdb9100.md) · *ft*
 - [Swiss investors in Credit Suisse join class action challenging UBS deal](e3720bd1-0251-4711-88da-eb3c41ec07a2.md) · *ft*
+- [Airbus moves ahead with UK lightweight wing programme](9b5c7c12-3b2b-48d2-b39d-1579240ef6f5.md) · *ft*
+- [Cape Cod’s short-term rental market cools as summer arrives](10668de6-a853-47db-b9aa-415dbb9e92b7.md) · *ft*
+- [Adapting the NHS to the needs of a new era](76cb032d-fe25-4e68-8dce-42e00a047dae.md) · *ft-view*
+- [Sunak admits UK inflation proving ‘more persistent’ than expected](a23272e7-99de-488c-a63c-0897eb13097f.md) · *ft*
 - [Bank of England considers forcing foreign banks to replace branches with subsidiaries](c0fb6b80-0688-4dfa-bba9-087cc3df5e97.md) · *markets*
+- [FirstFT: China warns Russia on using nuclear weapons](61262024-4260-4beb-ac7e-0fabda52c145.md) · *ft*
 - [Men, are you lonely? How your workplace could help](affc3e55-d9d9-47dd-bd35-41df2eb7d804.md) · *ft*
+- [Judge curbs US officials’ liaisons with social media groups](59d197c8-5a5b-43d0-a7ac-10f9f7307e23.md) · *technology*
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](30758f24-f70c-487e-a723-3c36f271c763.md) · *ft*
+- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](38a3936a-a97f-4fdb-b7c4-c61aff9fb231.md) · *ft*
+- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](47290a5b-a23a-444e-ba06-d35bff9998b9.md) · *ft*
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](481eb768-fd10-4edd-a69d-1c8041e56f9c.md) · *ft*
+- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](4894542c-aec6-4332-9c56-4820cf63006b.md) · *ft*
+- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](5b95986e-a93e-45c8-99ea-b619d7d4156a.md) · *ft*
+- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](639d0574-365f-4fef-8680-0574341c8fd8.md) · *ft*
+- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](758e589a-3c07-4be3-8ebe-90f55da56396.md) · *ft*
+- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](7858dbd3-435a-48d4-8710-5322570d75f8.md) · *ft*
+- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](80194028-0caa-4f03-83cc-a611ac63dd4b.md) · *ft*
+- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](80ca18b0-a89a-476e-8d02-c16d29b10195.md) · *ft*
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](94fcbe75-82be-4a9b-8d7a-ceeff6efffca.md) · *ft*
+- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](a88e845b-8dd0-42d4-973a-1d718ec11786.md) · *ft*
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](abfa1b9d-547c-45c6-8937-4086ebd7d8f8.md) · *ft*
+- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](c9ce3755-4e70-4067-abfd-102534222600.md) · *ft*
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](cec3f284-0f5e-4793-b48e-102783dc2a4c.md) · *ft*
+- [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](d9a9519b-2ac6-4706-a116-0b1c92f0f1e0.md) · *ft*
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](e7b20d0c-736b-4890-8ba1-10082aea01d7.md) · *ft*
 - [Live news updates from July 5: Fed signals determination to raise interest rates after June pause, PwC links Google to Australian tax leak scandal](ec3feea9-ccaf-4a8b-a851-660a183104b4.md) · *ft*
 - [Letter: True historic shifts achieve more than Bidenomics](738de31d-6fcb-4ecf-809c-28954903f20b.md) · *gillian-tett*
+- [Letter: Slowdown on net zero is at odds with UK’s stance](632d650e-02af-49ba-aeca-4a00e0abad52.md) · *ft*
+- [UK health agency failed to account for £3.3bn of Covid inventory, say MPs](22e13a5e-132b-4f6c-9edf-dbda8a78fc4d.md) · *ft*

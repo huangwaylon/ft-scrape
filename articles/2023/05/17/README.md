@@ -1,6 +1,6 @@
 # 2023-05-17
 
-146 articles · [May 2023](../README.md)
+158 articles · [May 2023](../README.md)
 
 - [South Korea gets tough on tech leaks to China](9e72a96f-5d92-460f-a154-0715c343e7c9.md) · *technology*
 - [Populist rightwingers hold conference in Westminster](e10bafc3-795c-490b-9147-e33c27fb2c37.md) · *ft*
@@ -22,6 +22,7 @@
 - [IRS sets its sights on tax avoidance by the super-rich and corporations](d354d6fe-175f-4135-9e85-5b115be010e0.md) · *ft*
 - [Estonian PM pleads with companies to resist ‘ghost trade’ with Russia](1a17dacf-9c8d-46fe-860d-36ae9b708987.md) · *ft*
 - [Which DIY investment platform is best for me?](61ddfbb3-e465-4a87-bb7a-38a419fc161d.md) · *markets*
+- [Covert surveillance — an Amy Hwang cartoon](7ccc5da5-80ca-4414-8186-09c0e95a18d4.md) · *ft*
 - [The Scottish castle restored from ruins — and yours for the weekend](83cead86-7b8c-4587-93af-983263e6ebf3.md) · *ft*
 - [Indonesia’s sovereign wealth fund set to boost spending in year ahead](5e170ec5-0d25-4a12-8407-f39480e563d7.md) · *markets*
 - [HSBC abandons plans for UK pensions business](ed53f70a-2c77-4071-b204-09830e68c7d0.md) · *ft*
@@ -47,6 +48,7 @@
 - [Retail’s painful transition](73bcbc2c-4477-47b4-9a43-bcf476414ac4.md) · *unhedged* (markets)
 - [Scottish Mortgage defends strategy after shares take beating](d5b7153a-0d7b-4542-a7fa-7f4199d77035.md) · *markets*
 - [FTAV’s further reading](bda10780-9b0c-4135-b642-5eae7c089bf1.md) · *alphaville*
+- [JD Sports shrugs off profit hit from £550mn charge](71528a64-b7e2-41e3-b347-eec634698fce.md) · *ft*
 - [US stocks advance as debt ceiling concerns ease](2aeb11f6-483d-46cc-ad37-cb8549c318f8.md) · *markets* (equities)
 - [Humanity game review — can a dog save us from ourselves?](73ab3b1f-7d82-4640-b74b-e0e6b4d713fc.md) · *ft*
 - [Cabinet battles over big immigration numbers break out into the open](2f5dee16-5998-403e-80f2-82e9c8e173bc.md) · *ft*
@@ -58,12 +60,14 @@
 - [Global warming likely to exceed 1.5C within five years, says weather agency](3db17cdb-6364-4b9a-9e09-59ef86bd91e6.md) · *ft*
 - [Nicolas Sarkozy loses appeal against bribery scheme conviction](fa288340-5cb8-41cc-ba86-96394303499a.md) · *ft*
 - [Rishi Sunak backtracks on promise to ban Confucius Institutes in the UK](83ab4dc2-2997-43ec-a968-142752ec7ce3.md) · *ft*
+- [Music label BMG appoints 33-year-old scion as chief executive](de588d44-298e-448b-af59-827470a33264.md) · *ft*
 - [Turkish election irregularities did not affect overall results, admits opposition](7051e46f-5744-40aa-85af-d54b0d0878f1.md) · *ft*
 - [Rising tide for $1bn water start-up](9c302655-5529-47a2-ba6b-fcf296eb5327.md) · *markets* (technology)
 - [Kunstenfestivaldesarts, Brussels dance review — queer identities and wild bodies](e75c3ace-e8e3-4b48-ab5e-a0d573f0132d.md) · *ft*
 - [Purplebricks sells itself for £1 as plan to upend estate agents falls flat](3c4159de-87c2-4ebe-88da-7ea54369c3b0.md) · *ft*
 - [Germany’s economy minister sacks close aide in nepotism scandal](f42e5fea-2f3e-471c-93f7-f2b824c9352a.md) · *ft*
 - [The Lex Newsletter: Hiroshi Mikitani should admit Rakuten Mobile has flopped](7bfdfe01-680f-4667-830c-d6f1d57bcbcf.md) · *lex* (technology)
+- [Bridge: Deeper consideration produces small extra chance](ef1461fe-6905-48c5-bb19-d473ba455e00.md) · *ft*
 - [How attempts to cut sewage pollution in England are being undermined by rising costs](3e6fae0a-22b2-4641-a209-41598713fbb0.md) · *ft*
 - [The Kamala Harris question](bc7cd8d2-c7cb-44d3-a2a7-b26e8749beae.md) · *ft*
 - [Bank of England governor admits UK economy suffering from wage-price spiral](f7f4481c-f9d4-4c02-9634-1ac7441faa50.md) · *ft*
@@ -75,14 +79,18 @@
 - [Ex-boss of London Capital & Finance given 10-month suspended jail sentence](148ad7b6-11b6-43c5-899f-382ea4f008c0.md) · *ft*
 - [Wonders and Rarities — encyclopedia of cosmic marvels](473c30d1-7996-47b0-bb5a-be8b3ac36795.md) · *ft*
 - [A decade on, I still wonder if I was wrong to give my daughters a smartphone](da7bd5c6-1d29-4c40-8578-05966b84346b.md) · *gillian-tett* (technology)
+- [Ecuador’s president triggers ‘mutual death’ clause to hold elections](ec4d7d52-afab-4e7a-802b-e4661408b722.md) · *ft*
 - [What is at stake in the EU-UK battery deal?](b579ae23-245f-4f56-adac-412314f201ca.md) · *ft*
+- [Hot property: five homes for sale in Seattle](6f2eb799-a555-48d1-bed2-15d9e334c1ff.md) · *ft*
 - [German carmakers lobby to maintain tariff-free access to UK](429b0889-8b08-4a3f-9936-8c5360fb27b3.md) · *ft*
 - [UBS/Credit Suisse: ‘badwill’ bonanza is prelude to a tough integration](1de2606e-a20a-4177-8ea1-d2b11189edb6.md) · *lex*
 - [British Land/Landsec: price drops raise risk of cash calls](eb394873-aa45-4af3-a0c1-325dd7e654c4.md) · *lex*
 - [Penguin Random House sues Florida school district over book ban](dde3cc89-3463-4980-99df-899f2f5dcbec.md) · *ft*
 - [Of Ashley, Asos, and unconventional sources](4a6d6202-3496-4a27-9d15-424e3fae7007.md) · *alphaville*
 - [Stellantis shows future of UK car sector hangs on more than a Brexit overhaul](06e94086-e3fa-4ec4-8812-a8ae1a21260f.md) · *ft*
+- [Cooking holidays to write home about](bfdf3b75-6b40-4c4f-bd2a-7ee21c26051d.md) · *ft*
 - [Get your Côte on – 21 Riviera-inspired buys](159502c7-f174-4ab0-9f85-a8963a54ab06.md) · *ft*
+- [Meet me in the metaverse?](c49344ff-1d74-4523-b73a-bb055c9c7817.md) · *technology*
 - [Rishi Sunak open to following US lead over curbs on Chinese investment](90e23d86-e4b8-480c-8efa-6d0212a17a37.md) · *ft*
 - [Energy group SSE wins battle with taxman over Scottish power plant](35888561-823a-468a-80f7-384f53790ba3.md) · *ft*
 - [Martin Franklin: blank-cheque vehicle is a bet on a veteran deal maker](5b8a2565-358e-427e-8d8a-ef7284f61768.md) · *lex*
@@ -138,9 +146,13 @@
 - [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](b88ef2fa-efce-47df-a388-22260ba303ed.md) · *ft*
 - [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](c487bd5e-86dc-4f8a-b857-4761d7563dee.md) · *ft*
 - [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](c82afa1c-9e7a-426e-aff7-765f956d34f6.md) · *ft*
+- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](c82cb608-8296-42ca-ad65-1b2cbdcc75cf.md) · *ft*
 - [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](cbc22f64-0e43-4205-a0e0-9af3634dca0c.md) · *ft*
+- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](d69a55c7-1ff6-47ea-a8ef-62b9db02ff24.md) · *ft*
+- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](e140f30a-384a-4077-b647-fe37195cfb58.md) · *ft*
 - [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](e3d42747-06bd-432a-bbbf-9b41e19c8c23.md) · *ft*
 - [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](ea974c00-cda3-4ae4-8bdd-a92d814f73ce.md) · *ft*
+- [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](f28f6af8-9cda-4580-9beb-58e4f67cb7a0.md) · *ft*
 - [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](f2b9ded4-677b-422a-a108-dce9fd08c3a3.md) · *ft*
 - [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](f5bcc998-82d0-43f5-a026-2a90227ed073.md) · *ft*
 - [Live news updates from May 18: Chipmakers signal Japan expansion plans, Walmart exceeds forecasts](f9f29cf3-a146-4823-b748-9ea511a76dff.md) · *ft*

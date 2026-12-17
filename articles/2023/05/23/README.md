@@ -1,6 +1,6 @@
 # 2023-05-23
 
-146 articles · [May 2023](../README.md)
+155 articles · [May 2023](../README.md)
 
 - [China’s fishing fleet embroiled in rising tensions with US](5b3cc3a1-0c42-4679-81ca-be0ca7f448d1.md) · *ft*
 - [China widens foreign access to swaps after $130bn bond sell-off](060aa815-b047-4ec8-9e21-eb28df91160e.md) · *markets*
@@ -42,6 +42,7 @@
 - [FTAV’s further reading](0bc358c8-e0b0-473f-a016-367eb68e165f.md) · *alphaville*
 - [Making US stocks cheap](86e10b0c-d7e7-49a1-973d-dba4aa6c4846.md) · *unhedged* (markets, equities)
 - [UK public borrowing rises on social security and interest payments](45f74e57-7ec7-453e-8cde-d044a9051519.md) · *ft*
+- [Iosco calls on global regulators to be faster and bolder on crypto markets](ea3806e3-d4e2-4823-a391-b84ee17c6039.md) · *markets*
 - [T-bill debt ceiling watch](d6f7564a-2b45-45d6-ba07-a7d84ef4715b.md) · *alphaville* (markets)
 - [John Allan to step down as chair of UK housebuilder Barratt](14e214d7-a7ca-4073-8a89-a8e3669c7fda.md) · *ft*
 - [FT readers: the best breakfasts — and coffee — in Melbourne](62e45854-7cdd-4cb3-bd0b-5fcd9f3801f7.md) · *ft*
@@ -79,6 +80,7 @@
 - [Microsoft launches generative AI tools for developers](b9bb533e-d2cb-492f-89b9-69b26e64ad3a.md) · *technology*
 - [BT: dealmaker Drahi’s unlikely reinvention as yield investor](d392bddf-8009-48fb-b1b5-c401d3b33408.md) · *lex*
 - [Apple expands US chip sourcing with multibillion-dollar Broadcom deal](b1e2c71c-9d70-4d80-b958-90e696c3a756.md) · *technology*
+- [New surgical procedure makes us question what it means to be alive](63583f70-644f-4b58-a3a7-7217909137bb.md) · *ft*
 - [Diamonds: war, not sanctions, has cut prices for Russian gems](24cf360f-1be2-42d5-9872-a24c1214e35b.md) · *lex*
 - [Gillian Anderson wants us to find her G Spot](7d6f03aa-e345-46be-bc15-188bf4be2bbe.md) · *ft*
 - [Rishi Sunak pledges UK’s long-term support for Ukraine](57ee0384-c431-42bf-a119-2c8cd05e436b.md) · *ft*
@@ -95,6 +97,7 @@
 - [Boris Johnson referred to police over further potential Covid breaches](06c28974-8b37-4da9-8f46-73de9cf6d9b3.md) · *ft*
 - [Ron DeSantis to announce US presidential run on Elon Musk’s Twitter](e47cd8c8-900a-4ad5-ae67-80bf6cec72c9.md) · *ft*
 - [White House and Republicans struggle to make headway in debt ceiling talks](2ca1d2b9-e89c-4bcb-b5a1-b5d18b215d7e.md) · *ft*
+- [Branson and creditors of Virgin Orbit raise $36mn from fire sale](5fa945d3-46c2-4e09-9ade-49b12b71dc2a.md) · *ft*
 - [US and EU lawmakers call for UAE to remove Jaber from UN climate role](34fb5016-d9f4-4d4d-9bb4-174bfcadbe77.md) · *markets*
 - [Georgi Gospodinov’s comedy novel ‘Time Shelter’ wins International Booker prize](b5a46eb6-9969-4cad-ae41-30a831562408.md) · *ft*
 - [Rachel Reeves embraces ‘Bidenomics’ as blueprint for a Labour government](87b8e568-70e5-410b-8ded-6cfafb9dcd29.md) · *ft*
@@ -125,18 +128,24 @@
 - [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](7ab31152-eb45-4965-8b27-ee8d3899a81c.md) · *ft*
 - [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](7c1cf8a8-7686-47e2-b406-246aca26d02d.md) · *ft*
 - [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](7c762c96-6579-4f1c-b3ef-3e07ecf60766.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](925a6dd0-7852-4593-b163-5faa0f9d8fb9.md) · *ft*
 - [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](95afe1e9-c1eb-40b4-ae89-57380041527d.md) · *ft*
 - [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](97433ff7-291d-45fa-ad57-e8eb55c8a8d4.md) · *ft*
 - [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](9c00e95a-b47c-4ef3-9912-cc398931903d.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](a7ba3907-0abb-463a-b056-61f9b287587d.md) · *ft*
 - [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](af2cfaa5-cb47-47a2-9b4d-aa1fef6d3998.md) · *ft*
 - [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](b0a1614f-235c-476d-a287-948753a90aeb.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](b7735bef-20d3-44a6-8f99-0dcc0d46b882.md) · *ft*
 - [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](b8f9b7d7-8ea3-404f-8298-136dd2995008.md) · *ft*
 - [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](be437cd8-d279-491e-a678-130b1982d4e4.md) · *ft*
 - [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](c6d359ef-fa2e-4e1f-80ae-0300771e21ad.md) · *ft*
 - [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](c9acd252-2c7a-4c45-905a-2877009f3b05.md) · *ft*
 - [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](d1381f7d-f8a6-47c1-b295-36235ea438a9.md) · *ft*
 - [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](d1dc5edd-57a9-4779-a89b-f8295c933ed6.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](d2a2caeb-1b57-4eec-b368-0f888c80943c.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](d5936238-cef6-4609-9d9e-c44f6c21e4f9.md) · *ft*
 - [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](dae22fda-c71b-42fb-b60d-cda0f34a9c71.md) · *ft*
+- [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](e58489d5-aefe-4a02-b3ab-1dbe4d99fcb2.md) · *ft*
 - [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](f1c4a49a-6e72-4a3e-846d-48885fbdba38.md) · *ft*
 - [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](f44bf7f4-b59f-49e3-8b83-cca0579113d7.md) · *ft*
 - [Live news updates from May 24: Microsoft warns it was hackers, Nvidia forecasts huge AI demand](f95cd82f-157a-4fbb-bbc2-c2416e89400d.md) · *ft*

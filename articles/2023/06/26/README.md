@@ -1,38 +1,70 @@
 # 2023-06-26
 
-34 articles · [June 2023](../README.md)
+66 articles · [June 2023](../README.md)
 
+- [Letter: Hybrids: a distraction on road to full electrification](c2e02aca-c361-45eb-a501-1a3cbe6e273d.md) · *ft*
+- [Letter: Planetary stress will be mainstream economics](28594620-9938-435d-8079-811690ec0177.md) · *ft*
+- [Letter: House of Lords report on BoE looks prescient now](c028fa18-a61c-4707-b9f4-a2069004761f.md) · *ft*
 - [Letter: Please don’t tax those doing closed loop recycling](05b7932e-cfb4-4c24-971a-e91f72d441c9.md) · *ft*
+- [Global stocks weaken and crude gains after revolt in Russia](b184ce59-7753-495e-8b7c-dbc8b0f53cde.md) · *markets* (equities)
 - [Shortage of HGV mechanics threatens UK supply chains, warns sector](a4e70530-4d6f-48cd-ab80-70f2915e2246.md) · *ft*
 - [Letter: Titan sub disaster coverage struck me as excessive](f3cc9c9f-3a9b-4969-9efa-823d7e17d5c9.md) · *ft*
+- [Letter: A ‘backlash against woke marketing’ explainer](08cbceeb-6355-4641-8f77-fe258af0437d.md) · *ft*
+- [‘When the morphine wore off, I realised I had outed myself’: senior executives share their stories for Pride](3644a0a5-dfbd-49da-bf4d-a2f440720b23.md) · *ft*
+- [Scientists and industry leaders warn UK and EU over Horizon delays](e6c41217-71b1-4936-bdf9-619b26dce02d.md) · *ft*
+- [Germany pushes back against EU plan to raid frozen Russian assets](1d54ceae-c41e-41e8-b7f0-790fd148880f.md) · *ft*
+- [Investors still need to adjust to a world of higher interest rates](d3311abc-c8aa-4d3d-a78a-d332180ccde4.md) · *ft*
 - [Silicon Valley braces for the worst as funding dries up](b8a4214f-7f64-4d3a-97c4-4731f2effb0d.md) · *markets* (technology)
 - [Tesla dominates US single-stock leveraged and inverse ETFs](6cae8992-b8ac-47da-afb5-e14769a9e82f.md) · *markets*
 - [The UK mortgage market may need an overhaul, not handouts](936cf22d-24a9-43b4-be2f-4836dbec5164.md) · *ft*
+- [Prigozhin’s insurrection propels Putin’s reign into its final act](70fafa31-f636-4a36-94b4-6fbfbf339588.md) · *ft*
+- [The South Korean ‘master’ of chips accused of sharing secrets with China](fc7f6ea0-08f6-40f3-897f-e723cff9fd8c.md) · *technology*
+- [The celebrity podcast reaches its nadir with The Anna Delvey show — review](31deca47-4c52-427b-b457-5e46a239f052.md) · *ft*
 - [FTAV’s further reading](41438a6a-fc2c-4ef0-8324-b09dacdb63c1.md) · *alphaville*
+- [Investors grapple with rising rates](53cc7e16-162b-42d3-9606-05f87920ec6b.md) · *markets*
 - [Ryan Reynolds and RedBird Capital to invest in Alpine F1 team](d975140a-4629-42d9-b2bb-3ffafaa75579.md) · *ft*
+- [Wagner Group leader Yevgeny Prigozhin still faces charges, says Russian state media](38ffbf18-9640-4694-9ebd-08f1bdb04de1.md) · *ft*
 - [Bundesbank may need recapitalisation to cover bond-buying losses](46d3952a-5ee2-431a-8430-4a71e530cbce.md) · *ft*
 - [Aston Martin aims to hit adjusted profit and revenue targets by 2024-25](35b95284-a432-4418-8e7d-b349cade6f95.md) · *technology*
+- [HSBC set to move global HQ from Canary Wharf to central London](e230a7de-ee30-4c19-8658-028cb2640fa5.md) · *ft*
 - [Silicon Valley chiefs urge Pentagon procurement overhaul](45da39f2-4e05-46f1-96f4-813fbba79b16.md) · *technology*
+- [Some notes on the Russian coup that wasn’t](3fc5ac8d-9081-4d60-84f3-9521044b9258.md) · *alphaville* (markets)
 - [Saving Face is a witty dance-drama of sex and misery in the workplace — review](1eefd0b4-5999-4ba8-94ea-6dcc1e9da713.md) · *ft*
+- [A long-awaited release from Emmanuel Faber’s ISSB](a47da25a-266c-41b7-b2ae-0c6196338671.md) · *markets*
+- [Global Chess League starts in style, but China’s world champion is absent](90f42c39-a6a9-44cb-9c02-daf9fc9ef38a.md) · *ft*
 - [UK lithium group warns it could go bust without £10mn cash injection](0d3413cf-b8f8-40d7-8437-c012ef3de6c9.md) · *markets*
 - [Germany’s global supply chains under scrutiny over forced Chinese labour](b9e82bd6-63ca-4f3c-842f-6cf56dd17195.md) · *ft*
+- [Fenway Sports Group to join Tiger Woods-backed virtual golf league](0d55d030-3367-4d07-8062-13655af09f82.md) · *ft*
 - [Intel’s meaningless margin chart](a7fc2199-c8b7-46a0-b873-f87d11f91b39.md) · *alphaville* (technology)
+- [Guatemala heads for centre-left run-off as anger grows over corruption](632a22f5-f23d-4ea1-bc20-58189083df90.md) · *ft*
+- [Ukraine/Russia: EU should shun rough justice in reparations](5f2ce70a-5f8a-448b-96af-7b080d61f505.md) · *lex*
+- [Vladimir Putin accuses Wagner mutiny leaders of betraying Russia](3bc853e9-30c4-47a8-9d0a-9f9f5b384447.md) · *ft*
+- [Young V&A’s architectural overhaul is striking and joyful](047f8a86-88e9-4ba6-869d-276b388c9704.md) · *ft*
 - [KPMG to axe 5% of US workforce as demand for services slows](16b839ce-8d00-4181-ad41-1be87c8dcc78.md) · *ft*
 - [Ares/PacWest: Barclays is strange bedfellow in $2.3bn loan deal](0c5535b2-21b6-4aa4-bf17-d0dbaff77f0e.md) · *lex*
 - [Hunt demands action from banks to reward savers](ce6be2f9-6e9f-4572-b731-a9b995d7db74.md) · *ft*
 - [FirstFT: China’s premier criticises west’s de-risking drive](e67124d9-fb6a-49b8-87a8-1bde6add00d5.md) · *ft*
 - [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](14c65cbe-dfba-424a-af91-7145cd8c5651.md) · *ft*
+- [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](2911b6f5-ed76-4f09-aeeb-ed6957c10254.md) · *ft*
 - [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](2ade0920-f99e-421d-a8cc-bebf6ec9889e.md) · *ft*
 - [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](2ed100ac-f894-4a92-be6b-89b40279cf62.md) · *ft*
+- [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](3c4e82cc-2ef6-47eb-9d69-0239e5a1a32a.md) · *ft*
 - [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](485ae324-57e8-4705-8803-31439338853f.md) · *ft*
+- [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](4e3a1de3-d7de-4d09-9b74-3823d03ff8bc.md) · *ft*
 - [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](62d85688-6782-4e97-a176-a673fd3c9e12.md) · *ft*
 - [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](7df9a3fa-0349-4998-b6a1-d09b67423f44.md) · *ft*
 - [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](87d65ff8-fe28-4d4b-96f7-d7c4440436fb.md) · *ft*
+- [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](b4d9ff70-d4eb-4b83-b771-b5899d9961b0.md) · *ft*
+- [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](b8c06ee4-aec4-4a9b-a2b3-6f86b3327d46.md) · *ft*
 - [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](bb9507df-3e7b-4c25-a1a6-9be1457440e1.md) · *ft*
 - [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](c0093868-2f79-49c2-80cd-18994faa5b6f.md) · *ft*
 - [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](c8c131f6-a7bd-4ca1-b2f0-4c6595f1ccc4.md) · *ft*
 - [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](cc0c889c-3e76-4dc9-b357-a79503045cd4.md) · *ft*
+- [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](ced4ab5e-1433-4ced-b86e-2c746afdbb43.md) · *ft*
+- [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](cfa0cfdb-db7b-4c60-9782-4abe63bfa754.md) · *ft*
+- [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](d8d143a1-4025-4dbe-adf7-576dfd23cf69.md) · *ft*
 - [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](dc269512-5508-4cc4-8fa1-6c31d7cf0087.md) · *ft*
 - [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](e277e1a3-032f-403a-b0c5-98375439c779.md) · *ft*
 - [News updates from June 27: Russia drops Wagner charges, Lukashenko says Prigozhin is in Belarus](f12fdb0a-ee27-4965-9c42-2862c8e3c3c7.md) · *ft*
+- [Hong Kong’s crypto push puts HSBC and StanChart in a bind](b7d54c86-333b-4bbb-b4b6-c040062b1a6d.md) · *markets*
 - [Ecommerce: TikTok’s high views are no match for Amazon’s logistics](c5f0fa8a-ce24-4885-aab3-22d3ef5ced5f.md) · *lex* (technology)

@@ -1,13 +1,15 @@
 # 2023-06-07
 
-120 articles · [June 2023](../README.md)
+140 articles · [June 2023](../README.md)
 
 - [Correction: Newcastle United](b5c4955c-9257-41e7-934d-51745df9f5a4.md) · *ft*
+- [Letter: They’re really milking it](6cf2dad9-d500-4412-b3b8-66a14d69df41.md) · *ft*
 - [Letter: Fed should look at profit margins as inflation source](7c287c77-4794-4f52-916b-c9fb570d98fb.md) · *ft*
 - [Letter: Is it too much to expect projections to be accurate?](5841e001-9268-478a-91b2-c7f5e6a6954a.md) · *ft*
 - [Letter: Kyiv needs to be reaching out to its minorities now](e0084b7d-84b6-4d4d-86f0-cfc8bc65d34f.md) · *ft*
 - [EU considers mandatory ban on using Huawei to build 5G](a6900b0f-08d5-433d-bfb0-f57b6041e381.md) · *technology*
 - [Apple launches new augmented reality goggles](941610de-51f1-4c3f-b634-5576a8acf58f.md) · *ft*
+- [Letter: Age diversity is one key to intergenerational fairness](7f14b128-6d2f-44e1-a0b9-cb7d1c4e28fb.md) · *ft*
 - [Letter: How public sector schemes can invest in start-ups](f50cc24c-63fe-4604-af95-d26dd608831e.md) · *ft*
 - [Letter: Pension Protection Fund must be left to do its job](25014c0e-65f1-481c-a74b-83f02e3f4f65.md) · *ft*
 - [Tech sector’s hopes dim for quick US-UK digital trade deal](3bef641c-004a-435b-b2bf-6c25b962924b.md) · *technology*
@@ -22,7 +24,9 @@
 - [Teamsters boss vows tougher line in US labour talks](24354b5a-1142-4e7d-8efb-b781c730fed1.md) · *ft*
 - [Ireland rules out ETF share class changes](ef3bc6a3-a255-4f3a-a412-fdd4b0621bcc.md) · *markets*
 - [Why the UK is an attractive destination for economically valuable migrants](c7abd08c-1b5c-4c3b-b9a0-80eec540a79f.md) · *ft*
+- [Revised figures set to show eurozone economy is shrinking](390ae6ae-4713-421d-b550-b677277b563b.md) · *ft*
 - [Six Madrid bars showcasing stellar local wines](a7831360-0a6a-40be-a8ed-6be667c74046.md) · *ft*
+- [Office benefits — an Amy Hwang cartoon](0194d51c-d556-4c47-8a3d-d22cb01d1245.md) · *ft*
 - [Australia talks tough on EU trade while extending ‘olive branch’ to China](c1dfdd55-1119-4cbc-ae3f-235ee426310d.md) · *ft*
 - [Canadian fund to boost London office in show of faith in UK capital](8969bfe2-cbb2-4d7e-86bf-edf927e980f4.md) · *markets*
 - [Nvidia’s rally forces money managers to play catch-up](56df5a8c-6d13-42ca-bf92-49041902b061.md) · *markets* (equities, technology)
@@ -38,9 +42,11 @@
 - [Sequoia Capital to spin off its China business](0114aabb-5da3-4e56-bffd-8fea34d602a3.md) · *ft*
 - [Saudi Arabia proves it can conquer sports with cash](d9aeb5c9-1301-4f39-82a4-f6a55229d8e6.md) · *ft*
 - [Antony Blinken to visit China this month in sign of easing tensions](f2a3ccf6-6019-4497-9b9e-0ff08d75455e.md) · *ft*
+- [FTAV’s further reading](4920307a-2f62-48b0-a7d5-0ae0611c26db.md) · *alphaville*
 - [Libor’s long goodbye](5b203cdf-e798-4856-949a-d78c13688e49.md) · *ft*
 - [Europeans view EU more positively than their home countries](88eb0aa3-5e1c-467e-a591-9e0f89e85d1d.md) · *ft*
 - [Australian tax office explores possible offences abroad in PwC scandal](5f8500fa-ba68-40bb-a00e-56a94149b36a.md) · *ft*
+- [The SEC is wrong about crypto exchanges](59787565-51e6-4b16-a32b-c9d6ac69a97d.md) · *unhedged* (markets)
 - [A (very short) history of global reserve currencies](c967ba48-f21b-4222-9f11-beb61ce710ae.md) · *alphaville* (markets)
 - [New York sues Hyundai and Kia over ‘explosion’ of car thefts](f08f58f9-3084-4de6-92d5-11f4a4f3fe2d.md) · *ft*
 - [Rail freight takes the load amid problems on Britain’s roads](dbfdf118-8942-4645-90de-563d58077dc0.md) · *ft*
@@ -49,15 +55,18 @@
 - [China exports recede in May as economy struggles to mount strong recovery](0e57c286-78a9-4f40-ba38-9c3a65fc9bdb.md) · *ft*
 - [Diageo chief Ivan Menezes dies](00188486-b963-4c5a-9748-41d4f8fd0ddd.md) · *ft*
 - [Thousands race to flee Ukraine towns as flooding spreads](0bd83219-41c5-453f-ac07-681d636f393e.md) · *ft*
+- [Tech sell-off drags US stocks lower](5e3c63b0-00ec-40ee-b2a1-e254b09ddc54.md) · *markets* (equities)
 - [Humza Yousaf, assailed on many fronts, struggles to move on from Sturgeon era](f1b44523-e506-48aa-a4c0-5895d31e71b2.md) · *martin-wolf*
 - [Turkish lira slumps as new economic team starts ‘intentional devaluation’](7795808f-de14-4507-9d51-b57e64c7ed68.md) · *markets*
 - [How many banks does it take to float an ash maker?](1bea38c0-3b1a-441b-8631-f186a54f5674.md) · *alphaville* (markets)
 - [Sleeping on Islands — Andrew Motion reflects on a life in poetry](7c4b633e-8ed5-4795-ba36-b746c4713b07.md) · *ft*
 - [Tomato summer pudding — a Ravinder Bhogal recipe](1069b5b4-c8c5-4697-893e-5c9ba46910f4.md) · *ft*
+- [Charlie Brooker on satirising TV in Black Mirror: ‘If it wasn’t on Netflix, we’d be sued’](63637b80-d811-49e7-8eea-3bc268fcb480.md) · *ft*
 - [Slutty Vegan’s secret sauce brings fresh spin to plant-based burgers](af29250f-4eae-46a7-9b1e-197fb488edad.md) · *markets* (gillian-tett)
 - [Energy crisis drives record profits at commodity trader Trafigura](95e7cdf8-d1c7-41a3-b3e6-291cd316f27f.md) · *markets*
 - [India and Germany in talks on €5bn submarine deal](e74535a8-93da-40c6-ae01-0867f20bda74.md) · *ft*
 - [The paranoid style in American politics](2c0d5ce2-c8bc-42a5-829b-f6a15162bb21.md) · *ft*
+- [Silvia Venturini Fendi: ‘To be noticed, you need to be decorated’](7bd99084-4927-4f93-b237-32741918f7f9.md) · *ft*
 - [The Lex Newsletter: Apple, VR and the $37bn elephant in the room](86b867be-4cf6-47be-baca-3a32efb6f82a.md) · *lex* (technology)
 - [‘Attractive women 16% more likely to secure start-up funding’ — study](bff62e63-6a77-433e-b51f-3c7ce188c684.md) · *alphaville*
 - [Too good to be true? The fake recruiters targeting jobseekers](85768457-67cd-4f80-8a8d-f46f1bc5fa93.md) · *ft*
@@ -84,6 +93,7 @@
 - [Hot property: five homes for sale in Liguria, Italy](5fa4e8e8-a168-4c32-9ae7-89d628fad505.md) · *ft*
 - [Nato plans show of strength with biggest ever air exercise](57e4cabb-9a63-48a1-bcf9-10c4c75ffbbf.md) · *ft*
 - [Scotland delays recycling scheme to late 2025 after London spat](82c33dc7-1bf5-493b-af07-3e1de75fb308.md) · *ft*
+- [How US-China tensions shattered Sequoia’s venture capital empire](fc861ceb-91f5-4372-8877-d24f444c2719.md) · *technology*
 - [Prince Harry attacks Mirror Group for ‘industrial-scale destruction of evidence’](9560d798-ecea-4886-86ad-91f0e4637236.md) · *ft*
 - [Global economy weathers the storm but clouds dot the horizon](13e9a619-e9a8-431f-901d-1c0b245825b2.md) · *martin-wolf*
 - [Dam disaster complicates Ukraine’s counteroffensive](3921ff58-9d38-42a4-9ad9-5540ba5b5450.md) · *ft-view*
@@ -93,19 +103,28 @@
 - [CBI grapples with twin threats to its long-term survival](0788308a-90f8-41cf-8c99-fc854b8f180f.md) · *ft*
 - [Canadian refiner Irving Oil explores options including sale](5da8cad3-e2fc-4b36-9fd5-5c1383feb883.md) · *markets*
 - [Debt servicing costs for EU budget set to double in 2024](ac873585-b49d-438b-b2b0-638fb8c69774.md) · *ft*
+- [Lionel Messi says he will join Major League Soccer’s Inter Miami](52b84c2e-93fe-4954-acea-d31bab99e92c.md) · *ft*
+- [Britain to host first global AI regulation summit in autumn](3929908e-0f6a-4223-9c1c-5cd68d82a828.md) · *technology*
+- [FirstFT: US to link up with Japan and Taiwan in drone supply deal](17923e2b-1d80-4529-bce8-97175f040e8c.md) · *ft*
 - [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](02e85630-ce1b-43b7-a18d-dc5bce3820e0.md) · *ft*
+- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](0463bd42-6e7e-4b96-b970-19b109d34c73.md) · *ft*
 - [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](09afdd35-73a4-4ec8-b6fb-8b9c401ef959.md) · *ft*
 - [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](120eeade-adec-45ce-ae28-392349bf9e42.md) · *ft*
 - [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](1db0b9aa-bd61-43e3-adfa-1efff1381c00.md) · *ft*
 - [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](1e910a0e-dc5a-4ecf-9c88-78911edcbbe4.md) · *ft*
+- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](22418bdb-a2bc-45b2-9b51-f70c5c61a35d.md) · *ft*
 - [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](257f5d33-e087-46c7-b47d-d9979735ebab.md) · *ft*
 - [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](3012b63d-9d03-41bc-b422-784e2425709d.md) · *ft*
 - [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](33f87deb-c9bc-4c10-960c-d07a9d2ba0ac.md) · *ft*
 - [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](35095582-3f5a-4b77-8a66-c242b11525c8.md) · *ft*
+- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](3b9b3526-b8f9-45ef-a3eb-24fb95a9e317.md) · *ft*
 - [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](59a2fa10-f472-4b7c-a1a2-7376f4a22911.md) · *ft*
 - [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](59ab55bf-1c75-48c1-8ad6-c91f49f988c4.md) · *ft*
 - [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](631c9fbb-0d7b-434e-96c0-9effcc61f794.md) · *ft*
+- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](7bd6dadb-2595-4c21-86c7-31d6a10f93ee.md) · *ft*
 - [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](84c9deac-6b33-40fa-a9db-26e1f085ea45.md) · *ft*
+- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](865499e9-4047-45ca-8dbe-5eae6f72a95f.md) · *ft*
+- [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](8c471ed6-6c37-4cce-9fbd-17d3cd7445dd.md) · *ft*
 - [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](8df58e5e-82d9-49fb-9795-57c0e9d0f37b.md) · *ft*
 - [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](934f9465-9a7b-42d8-ba8f-38ef1600d91d.md) · *ft*
 - [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](9b393cf8-50fd-4249-a796-f08b365ad0b7.md) · *ft*
@@ -121,4 +140,5 @@
 - [Live news updates from June 8: Biden and Sunak meet, UK investigates Crispin Odey’s hedge fund](de1baf2f-0cd9-4ce2-84f1-8de6169d6fbb.md) · *ft*
 - [FT Crossword: Number 17,437](e60ccd89-3cff-4a63-9508-140bab0ac89c.md) · *ft*
 - [Crypto ownership doubles in UK before new rules kick in](0de17dc3-5f70-45c2-a933-2f914bac32d2.md) · *markets*
+- [UK data watchdog warns of bias risks from neurotechnology](4545931c-bc25-4ed3-873f-730258be31ec.md) · *technology*
 - [UK wage growth accelerates despite cooling labour market](8dbeb352-9cda-40cf-90b1-ffe95e294fc8.md) · *ft*

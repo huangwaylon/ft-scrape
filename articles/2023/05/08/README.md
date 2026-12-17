@@ -1,6 +1,6 @@
 # 2023-05-08
 
-159 articles · [May 2023](../README.md)
+163 articles · [May 2023](../README.md)
 
 - [Letter: Follow il Duce’s example](f4feac90-6cc0-4274-9286-03cdc5e42d8b.md) · *ft*
 - [Letter: Tibet is right to challenge China’s sovereignty claim](8e2de0b9-5833-4dab-9e36-66279928a7a4.md) · *ft*
@@ -58,6 +58,7 @@
 - [German recession fears resurface as factory output falls](abdb4921-0e93-4e2a-a9fa-95c15af56e0a.md) · *ft*
 - [Metropolitan Opera’s Don Giovanni review — a rich experience with real-world resonance](a9257154-cd50-405e-a4ff-41b6d4298f49.md) · *ft*
 - [Inside Toyota’s next big bet](3f707ace-9250-4de3-8869-1c21d5498c89.md) · *gillian-tett*
+- [Policing of EU market rules drops under von der Leyen’s commission](b81c0d86-4837-42a5-bf01-d4768791f2cf.md) · *ft*
 - [Welcome to Normal: the town that holds the keys to Rivian’s future](ff4002a9-57a3-448c-af49-f665f38340ae.md) · *ft*
 - [The US and Europe fear a new refugee crisis](f408b448-7bff-4837-8505-21e6e994c40e.md) · *ft*
 - [Russia launches barrage of drones at Kyiv as counteroffensive looms](ff169107-a35f-4336-920d-c64fcddbd863.md) · *ft*
@@ -130,11 +131,14 @@
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](775b2d70-92c4-4625-aa00-b2d8b22a759f.md) · *ft*
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](79573c85-f48e-42cc-b008-d2efaaed0526.md) · *ft*
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](7f97b200-62f5-480e-9ffd-53e86a52eb99.md) · *ft*
+- [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](843a70a7-2885-4659-a261-03f79d441fe1.md) · *ft*
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](92161bf5-efd2-4a76-aec0-2381ad23cb54.md) · *ft*
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](97f84846-750f-4123-8acf-bbbca4db5284.md) · *ft*
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](a7a539ac-44e5-4c26-9ad7-1458a8eb6868.md) · *ft*
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](ac6ea45f-0930-46d9-ae19-f295233c084d.md) · *ft*
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](b0645cfe-f193-428d-a080-376f86d00776.md) · *ft*
+- [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](b62d398e-43ca-40dd-a690-bd9bbc197bb1.md) · *ft*
+- [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](bf960e4a-7164-4552-8cd3-22a75392f480.md) · *ft*
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](c653de04-f4f7-4565-b79f-01de041e148f.md) · *ft*
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](c69125e2-a8d2-4ccd-a25b-bceb0c9d8f42.md) · *ft*
 - [Live news updates from May 9: Trump found liable for sexual abuse, Aramco profits fall by almost 20%](c875f8ee-d0f2-4fcd-b3f2-4436655046b8.md) · *ft*

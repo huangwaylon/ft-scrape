@@ -1,42 +1,65 @@
 # 2023-06-27
 
-44 articles · [June 2023](../README.md)
+71 articles · [June 2023](../README.md)
 
+- [Peak social media: Trouble at Twitter](c0593485-77b7-41c8-8e0b-bb6f91d29e1c.md) · *technology*
+- [Mortgage help: your questions answered](92f81375-a828-42cc-8230-e31c55d6c526.md) · *ft*
 - [DR Congo sounds alarm about cobalt prospects](11025069-32ca-402f-bffa-f73621d9e333.md) · *markets*
 - [Liquid oxygen, beauty’s new super-ingredient](04e777ae-990f-449c-8aa1-a5661d4a5516.md) · *ft*
 - [Chaos Kings — the traders who make fortunes from disaster](9d8ee26a-b5f6-4fdf-91e3-e67fda9cdf7e.md) · *ft*
 - [Hong Kong exchange chief upbeat on drawing foreign listings](8472f017-5c92-49fe-82b3-75cf8661b73a.md) · *markets* (equities)
 - [Managed by Macquarie: the Australian group with a grip on global infrastructure](1cdd1b69-3fa5-4561-9e1f-c7100739097b.md) · *markets*
 - [SEC advisory group calls for leveraged ETFs name change](3e81d4f7-8f94-4c73-a7db-1d7c22166a74.md) · *markets*
+- [Vitol and Gunvor help keep Russian refined oil flowing, data shows](ba9754e3-6f4e-4455-b6be-c6c6edf6b853.md) · *markets*
 - [Wagner head downplays attack on Russia](a67b3d8f-238a-47c2-9664-ab5acfe3e434.md) · *ft*
+- [HSBC exit a sign of Canary Wharf’s post-pandemic woes](a54a00b3-cb5b-44d6-a36c-68253d72d7d0.md) · *ft*
 - [Why higher rates risk reigniting intergenerational conflict](4ec2ec87-5f7e-48b2-94b6-e616da36cf88.md) · *ft*
 - [US corporate jet spending jumps as executives keep pandemic-era perks](7523ae93-9667-4eca-a08c-ac9b022b167c.md) · *ft*
 - [‘A danger for democracy’: Germany’s far right scores first local victory](d2eb427f-5e8e-4448-950a-96203e52eb9d.md) · *ft*
+- [Private credit finds its next big target: investment-grade debt](271be286-ac12-449e-96f0-0d3ff9b4d6ee.md) · *markets*
 - [The return of the in-office doctor](9596cf77-6048-411f-994b-33c6c0351229.md) · *ft*
 - [Will Canary Wharf become a financial ghost town?](a584ce17-bb23-4841-b4c3-943e5e652a61.md) · *ft*
 - [Peak social media: Trouble at Twitter](10a7dd73-9db5-4a01-9b49-199105a2d6c4.md) · *ft*
+- [Elton John plays final UK concert at Glastonbury](ee758df0-4ce7-45f4-9f90-c0f841d993f4.md) · *ft*
+- [Why Germany’s far right sees local election victory as the first of many](f8ce48b9-c528-4423-9538-588b612ec9d3.md) · *ft*
+- [Superforecasting with AI promises the best of all future worlds](16c8ac53-9241-43aa-a780-92f5ddb1ce34.md) · *alphaville* (technology)
 - [Tropical forest loss increased by 10% in 2022](1ad02550-f5db-4ba1-a401-23066a1dd0a1.md) · *ft*
 - [China’s premier criticises west’s de-risking drive at ‘Summer Davos’](f57b8408-20c9-4e54-802f-0f5cc03f94d9.md) · *ft*
+- [US electric vehicle start-up Lordstown Motors files for bankruptcy protection](0950465c-b7f9-4cc5-a2b4-4fdc887bbd45.md) · *ft*
 - [China censors financial blogger as economic recovery falters](c3e64c12-cccb-4559-b046-1ea81fbf709a.md) · *ft*
+- [Odey Asset Management suspends flagship hedge funds](26312545-b6d2-4a61-b31a-6e968422d90a.md) · *markets*
 - [Even the Tories’ performative aims of Rwanda scheme struggle to land](7e436e4a-4f39-447d-8c41-1a8b9d201e74.md) · *ft*
 - [Wall Street advances as upbeat economic data eases recession fears](068c8af4-5284-4a2f-8822-dc11a416864c.md) · *markets* (equities)
 - [Naspers and Prosus to exit cross-shareholding](ecf66c10-52fc-40fd-8810-1b1776f6456b.md) · *technology*
 - [Vladimir Putin says Wagner paramilitaries paid billions by Russian state](44947c05-5217-4593-86d7-1ea52dcbafb9.md) · *ft*
+- [Russia and its propagandists strive for normality after Wagner uprising](a6fb9f42-f17b-4d1f-9298-6eb0eed35e86.md) · *ft*
 - [The myth of autocratic competence takes another hit](1c39013b-cc92-41bc-af08-7f518a966f90.md) · *ft*
 - [ECB must persist with high rates to ward off wage-price spiral, says Christine Lagarde](a3dda9bd-4dbd-401c-a9f3-894fe72be8f7.md) · *ft*
+- [Declarer: play off other cards before deciding on best play in key suit](a9782a83-c456-4697-a8b3-4f3d08c5ea14.md) · *ft*
+- [Ebony G Patterson uncovers the nightmare within the garden](90a11d92-9c9a-4449-b7ff-3acf2f5d9852.md) · *ft*
+- [US dollar to maintain dominance over next decade, say central banks](a395a35d-3a3e-4523-90d2-40ff50fec899.md) · *markets*
 - [‘Entrenched inflation’ drives 4mn Nigerians into poverty, says World Bank](ff36f6c5-d4af-4786-b1b3-d0e60e37b669.md) · *ft*
 - [UK rejects claim that EU science programme talks are foundering](98d8db32-a063-446e-a2b1-ee811d9356e9.md) · *ft*
 - [At Paris men’s fashion week, clothes that make you think](31e3e687-4dea-47d5-b1a7-0c245bb5a265.md) · *ft*
 - [Tories will not probe allegations against London mayoral candidate](54ca894a-e7ef-4499-ada8-815688d52d65.md) · *ft*
+- [UK High Court backs Sky’s multimillion-pound claim over leaky roof](2b45d15b-48e5-4079-b259-c5ccff4df85c.md) · *ft*
 - [Silk: A History in Three Metamorphoses — of silkworms and spider webs](f9262d97-fd42-4977-95df-2df38e23947a.md) · *ft*
+- [Thames Water chief in sudden departure amid struggle with £14bn debt pile](08f85b60-7a32-400a-aa91-033890fd0be2.md) · *ft*
+- [Luxury treehouses with grown-up appeal](28c26c7e-1907-4dbe-b5b0-1ff7c66c5a5a.md) · *ft*
+- [Kering/Creed: posh perfume buy embraces luxury gap doctrine](ceb92c27-30de-481a-a94a-3d816f199ea2.md) · *lex*
 - [German bond market signals fears of eurozone recession](0b39104a-3747-4e91-8a77-83ccc1dd306a.md) · *ft*
+- [One question remains about FTX customer funds](3271e867-ba9b-4041-920c-8b64d6ac9d3e.md) · *alphaville*
 - [A spiralling cycle of violence in the West Bank](5cfebf50-fae0-459e-b304-6d0e3d73563b.md) · *ft-view*
+- [Sam Bankman-Fried fails to dismiss criminal charges related to FTX](935ec2fc-ce52-424c-a615-a7d49c26c397.md) · *ft*
 - [Odey Asset Management in talks with SW Mitchell over Oliver Kelton’s funds](0f4b199c-a6a2-4919-844a-6fb498862117.md) · *markets*
+- [ECB’s Fabio Panetta to become head of Italy’s central bank](c13567ba-82a1-44d0-a454-d253a13af096.md) · *ft*
 - [Diageo parts ways with Diddy following racial discrimination claim](ba601d4d-ff2a-4765-ab35-510acca58ea3.md) · *ft*
 - [Does Japan’s stock market rally have legs?](64eafaa2-6224-4eaf-8f9a-5db95ef0c76f.md) · *ft*
+- [Boots and Walgreens to close 450 branches across UK and US](e9f8236e-cd00-40ca-87c2-3210a3301b57.md) · *ft*
 - [FirstFT: Biden’s push to promote economic successes](1835b957-6854-4435-8b02-f0cc49e8a5a2.md) · *martin-wolf*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](06fb3043-0042-4219-a050-d8e200a3aae0.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](0710e11d-6378-4b40-8ca9-14093f19268a.md) · *ft*
+- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](15db6cfc-8ade-4ad8-bdb4-afafdc0e42ec.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](3318cbc5-a197-4689-a780-ccb1035ae61c.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](3ea43551-6c9c-487a-83f6-3defc7dbce5b.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](6c07092b-165c-43de-9425-9c8d543c15be.md) · *ft*
@@ -44,5 +67,9 @@
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](92671e2a-7b7f-4c53-b255-898dce9752cc.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](af034586-a3be-48e5-a303-4da8fe5e4f0e.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](cd72e829-1bf3-4716-9550-f00fc16f89e3.md) · *ft*
+- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](d557ca25-bee9-4816-9f90-783c51b9af00.md) · *ft*
+- [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](ddbead94-3349-4358-9be4-379b3fe59242.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](deefcf10-c56e-41b3-9693-242fd2a847e3.md) · *ft*
 - [News updates from June 28: Switzerland vetoes export of tanks to Ukraine, Korski drops out of London mayoral race](f36b0a92-a66f-445f-a72b-b7a383904fdf.md) · *ft*
+- [Letter: Who incurs pension risk?](dd9434e2-7b32-47a2-9f0d-61c62eca5766.md) · *ft*
+- [Letter: An embarrassment, but Putin’s fate is not certain](1a0744a7-772e-4dc0-8f01-904539bc585d.md) · *ft*

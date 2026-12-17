@@ -1,32 +1,83 @@
 # 2023-07-05
 
-28 articles · [July 2023](../README.md)
+79 articles · [July 2023](../README.md)
 
 - [China’s efforts to understand Europe remain a work in progress](2069b8a8-77a0-4616-95a8-c9dc3dcfb79f.md) · *ft*
 - [India aims to produce first semiconductors within 18 months](4b2dff77-045b-416f-83b1-da7893b1b2b3.md) · *technology*
+- [Letter: The west’s steel tariffs have a material cost](90a51b7d-c079-4577-b1ec-df818ffff571.md) · *ft*
+- [Letter: Anti-ESG warriors are on the march, but funds can fight back](7c3e5d95-6a4b-4511-88ac-d98cf91b7101.md) · *ft*
+- [Hedge funds are bouncing back — but are they better than a simple tracker?](5a5bcb38-e887-4576-b040-216668140f7b.md) · *markets*
+- [NHS doctors’ 35% pay demand ‘not set in stone’, BMA union chief says](78e29ce0-9c83-4304-9b4b-4fa9ffb50b0c.md) · *ft*
+- [Wealth managers need to get with the tech programme](649377b3-056e-42b6-87e2-f3d4e9c57e85.md) · *technology*
+- [How business doctorates can deliver real-world change](38ef6e7d-45e7-4be8-ad65-f00e965bb83e.md) · *ft*
+- [Scaling up or selling out: a German take on a corporate dilemma](648916a1-dec0-43de-9691-73ac40e98b3a.md) · *ft*
 - [Cash buyers snapping up more high-end London property, research shows](3329723c-7ab0-479c-961f-9eddf7ae1aa3.md) · *ft*
 - [New European defence ETF aims for rival’s market with NATO ticker](0e5548cb-0620-4e63-9598-00346d7e7137.md) · *markets*
+- [Military briefing: Ukraine provides ideal ‘testing ground’ for western weaponry](8819b598-7595-47cc-a992-8897b86b57c6.md) · *technology*
 - [US colleges explore alternatives to affirmative action after Supreme Court ruling](afa6af4e-ea1e-4da3-bfa8-6e1d5fb9b5a9.md) · *ft*
+- [Remote AGMs: the death of shareholder interactions](660b5bf5-3d86-410a-b4b4-50759cd137ac.md) · *markets* (equities)
+- [US audit fees that lag inflation squeeze accountants](450bed2a-dcb4-4c7b-9cdd-fc774d11656a.md) · *ft*
 - [Africa fashion – the journey to success](ae231e53-36e0-4ffb-8548-8fb254b10a9b.md) · *ft*
+- [CFA exams: candidates calculate net present hassle outweighs career yield](254276ae-9125-4221-aa3f-180db222802a.md) · *lex*
+- [Eurostar in recovery: is there light at the end of the tunnel?](a34d2fbd-15b8-428c-9070-b953e05cb0fd.md) · *ft*
+- [Best Of: Tracking the mysterious rise of a UAE company](8efe5c6c-64d3-41de-acce-95ea557fdb64.md) · *ft*
+- [‘This is different’: Jenin raid marks escalation in Israeli-Palestinian conflict](4c540c22-6691-438b-92e5-a5b5d9761205.md) · *ft*
+- [Existential recovery — an Amy Hwang cartoon](7b080b73-7484-417c-998e-d262e1b9728d.md) · *ft*
 - [Warnings on sweeteners may leave a bitter taste](afb6fb86-44ef-4665-b116-4fc2f1538aea.md) · *ft*
+- [First service: where to watch the tennis in style](876e0514-548e-4fd6-ba87-87b20641a87d.md) · *ft*
 - [Let’s kill off the City’s old-fashioned paper fetish once and for all](380f4a57-9432-4e8d-8810-cad64c85d893.md) · *markets*
+- [No supermarkets, no sunbeds: Santorini’s wild neighbour](332d57e3-c971-41fc-aad8-a867b646d0b5.md) · *ft*
+- [Tracking the gorillas of the Congo Basin](d44b0e39-733e-4c7a-b473-b4ad9c4aea8e.md) · *ft*
+- [Tracking the gorillas of the Congo Basin](1821f6fd-a7ed-41d5-9859-a8155f844e00.md) · *ft*
+- [CVC raises $800mn loan fund in sign of thaw for corporate borrowers](622d3f81-b2e7-4998-a910-d10439771670.md) · *markets*
+- [Place your bets](c19d0717-e0a0-40e0-9024-8040db0f204c.md) · *unhedged*
 - [Israeli jets strike Hamas targets in Gaza after rocket attacks](996c58e1-015c-4bfd-8342-bd5d4890214e.md) · *ft*
+- [South Korea allows new bank entrants for first time in 30 years](0bc40027-1231-418b-9359-8a4611222459.md) · *ft*
 - [FCA lays out scale of investigation into Crispin Odey](1675cdab-150b-4a5e-8c48-cb5209e5292e.md) · *markets*
+- [Wimbledon spirit: five of the area’s best pubs](402718b0-98e2-4212-a39e-a8992fefdf97.md) · *ft*
+- [Keir Starmer is no Tony Blair. The differences are not all obvious](c1ffd83f-2afd-4fc2-b1dd-cb2fa8a25fc4.md) · *ft*
 - [Volodymyr Zelenskyy warns of Russian threat to ‘attack’ Ukraine nuclear power plant](cd980f56-d41d-46f3-a205-abaaedcb3cdd.md) · *ft*
 - [BattleBit review — cartoony and chaotic video game shakes up the scene](b3dd218b-a98b-4874-94bf-22eb5f0cda88.md) · *ft*
+- [Exploiting the wonderfully weird overnight drift of stocks](5a7e021e-1910-4ba5-8eae-0bd178eabe1b.md) · *alphaville* (markets, equities)
+- [Jacobus Vrel emerges from Vermeer’s shadow at Fondation Custodia — review](c86ba4d5-429e-4225-b3ce-a44c3d350081.md) · *ft*
 - [US biotech Moderna strikes deal to develop mRNA drugs in China](a9e9bc51-34a9-455c-a7ae-7b9f8c4cb15a.md) · *ft*
+- [The Lex Newsletter: rare earth dearth will hurt US and China](889d1cf9-84b4-4b83-8a65-df2b5dc97c5c.md) · *markets* (lex, technology)
+- [EU set to make textile industry pay for waste](6b3a4ff0-c433-4a1c-9239-c22c4c1dfec6.md) · *ft*
 - [The moral bankruptcy of Ivy League America](955ab1bb-f3d6-48a6-bba4-3c59fa5e47bd.md) · *ft*
+- [Badly run Britain needs lessons in management](6ee0cf2a-4e5c-40e2-9838-3e51ed11dc4e.md) · *ft*
+- [UK sells £4bn of debt at highest 2-year borrowing cost this century](ba2b9924-dadb-479d-b825-4fd7ce2937bf.md) · *markets*
 - [The Horror of Dolores Roach review — Amazon’s cannibal comedy is both killer and filler](99943ce3-96ba-4acb-aa02-50b2ee352a47.md) · *ft*
 - [Fast fashion: EU recycling plan unravels on thorny externalities](336487b2-78eb-4e18-b1a4-a1df401fab98.md) · *lex*
+- [Finding meaning in the Fed’s new financial index](b4ae5c43-32f0-4549-ae62-bd0a8640dfac.md) · *alphaville* (markets)
+- [A Strange Loop is a dazzlingly clever multi-layered musical — review](93d2651a-d28d-41e5-afe3-c6fa6fd29b10.md) · *ft*
+- [Video of emaciated Mikheil Saakashvili prompts stand-off between Georgia and Ukraine](64dca9f4-f656-4483-ac96-d27f72a6f4d6.md) · *ft*
 - [L&G/annuities: bulks end their sulks foreseeing £1.2tn opportunity](a4954f0e-dac7-428e-afed-8ca89d7f84ac.md) · *lex*
+- [Are these the best scallops on earth?](f775feed-6aa0-4224-a3bb-a5678822b070.md) · *ft*
 - [Don’t turn your job into “productivity theatre”](f3659c23-2588-42fb-afbf-1eff9bb69a88.md) · *ft*
+- [Former Met Police chief appointed head of UK’s Serious Fraud Office](414ed316-db0f-4b19-8775-97d09e941c72.md) · *ft*
 - [British banks stand accused of profiteering at savers’ expense](cc4c5a1c-a530-4f88-be84-3262723a63e9.md) · *ft-view*
+- [Brookfield/AEL: from awks to talks for policy-writing machine](391b896e-3752-4ea8-9d97-132327766184.md) · *lex*
 - [PwC tipped off Google on timing of Australian tax law](d3db8990-4c08-4a4b-ad15-4516487fdcce.md) · *technology*
 - [Mission: Impossible Dead Reckoning Part One film review — Tom Cruise scales the heights of movie heroism](a4735323-ff3b-497d-9cc3-2ca893e86972.md) · *ft*
 - [Federal Reserve signals determination to raise interest rates after June pause](d3b06ad6-6b96-42bb-9fac-ebe1b8dc7fa6.md) · *ft*
+- [UK and EU edge towards deal for Britain to rejoin Horizon programme](2a697f3a-c692-4bfd-afa3-1e75f5abafe1.md) · *ft*
+- [FirstFT: Meta launches Twitter rival Threads](9c95168b-b874-458a-a60c-73257b825dbe.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](1369ca54-7f68-4a5e-a4c1-6ac25b101c23.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](1a6817bf-0a7e-40b3-8ded-115c59ddcba5.md) · *ft*
+- [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](3d805025-b7df-446a-b7ab-b8b67a633d93.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](60c1a31b-10f8-4021-8a1b-236482b3beaa.md) · *ft*
+- [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](77aa5ac9-e19b-47fa-9767-a19af296f777.md) · *ft*
+- [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](7b602026-d176-4dee-b32c-824ad3f34c18.md) · *ft*
+- [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](85e00cc4-b376-4e68-847c-9b74d439728b.md) · *ft*
+- [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](8758029e-f580-4cae-90c0-4b077a864bab.md) · *ft*
+- [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](9acd2dc9-8887-4bc3-82cb-6b9af2124378.md) · *ft*
+- [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](9c017756-60fa-41ef-8f18-f26b8c184efd.md) · *ft*
+- [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](9da3d109-1fdb-41d6-8986-21a4d43e5fed.md) · *ft*
+- [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](b1690a69-0a8d-4460-b411-354a2715fd34.md) · *ft*
+- [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](b1a96dae-557c-425c-9678-c5a3026bd5a9.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](e7c75011-9331-447f-b92e-645df4f7ce04.md) · *ft*
 - [Live news updates from July 6: Lukashenko says Prigozhin and Wagner fighters not in Belarus, US stocks and bonds recover after job data surprise](f8b08a18-69f5-408f-8954-47ab3dcf107f.md) · *ft*
+- [FCA criticises asset managers’ plans to cope with large-scale redemptions](d97058a6-1de7-4658-8ce8-4d8e1d699a66.md) · *markets*
+- [Letter: Plans for pensions must start with right questions](f14aa0ce-562b-4b62-91d6-ce8d316e94ab.md) · *ft*
+- [Letter: Supreme Court’s ruling is a matter of free speech](4d8c822a-714e-411b-9a70-6d94c2d44325.md) · *ft*
 - [Letter: For reporting on prices, it’s all about the timing](9b63f51e-cb90-4701-ac90-a5a58dfa24d5.md) · *ft*

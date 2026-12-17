@@ -1,6 +1,6 @@
 # 2023-05-15
 
-155 articles · [May 2023](../README.md)
+167 articles · [May 2023](../README.md)
 
 - [Letter: Harmonising accounting practice can create discord](efa516b7-25ac-402b-b250-9864c2f8ea72.md) · *ft*
 - [Letter: On China, don’t elide trade with national security](74d941a9-b48b-46d7-ad67-f4764995ceea.md) · *ft*
@@ -26,6 +26,7 @@
 - [The best diver’s watches (even if you don’t dive)](1e4cd548-4b06-4f3b-9e0a-048c9bad1e56.md) · *ft*
 - [DUP uses Northern Ireland elections as proxy for post-Brexit campaign](2fc5f411-4750-49dc-a960-90fbd5889cd4.md) · *ft*
 - [Cyber risk: Can banks win the arms race?](442bf160-7650-49e3-884c-8a8e638d7f72.md) · *technology*
+- [High Desert, Apple TV Plus — chaotic comedy about an addict-cum-detective](44ad074d-c0e5-4fc5-be10-c63bdeae4803.md) · *ft*
 - [US cities must beware the ‘donut effect’](c7a3b822-0a98-4a95-9b49-63f0b96d9e98.md) · *ft*
 - [US crypto tsar promises crackdown on digital platforms](5aac457e-cc80-44ae-ac40-9b51d9b601a3.md) · *markets*
 - [Trouble in Teesside: a Tory rising star and a divisive property deal](c5c6a3f7-33ea-4973-9b40-d7088470cbb2.md) · *ft*
@@ -35,6 +36,7 @@
 - [Solar start-up secures $250mn in one of Africa’s biggest tech fundraisings](de0a346b-4164-4aad-87a9-b83cd8660262.md) · *ft*
 - [Supply chain managers in demand as businesses hit by shortages](37f898e5-7580-44a2-a204-72f9dc72b085.md) · *ft*
 - [The best new books on climate and the environment](c50d582c-07f4-4ec4-8daf-b391612131bb.md) · *ft*
+- [SVB failure highlights the need to manage interest rate risk carefully](2b38c1cd-65ce-4daf-8a8f-e3604591551b.md) · *ft*
 - [How should regulators react to the new banking risks?](4df15a0d-33f1-485d-94c8-22e9eeccd95a.md) · *markets*
 - [Investors dump mutual funds for equities too, not only ETFs](21b1236e-e767-4f0c-b1d7-6e1bbda6c272.md) · *markets* (equities)
 - [Work and weekend wardrobes — do we need boundaries?](79eb900a-94db-4df0-831b-9090d67783ba.md) · *ft*
@@ -42,6 +44,7 @@
 - [James Anderson returns to investing with Agnelli family backing](b32ae4a2-b302-4b63-a2d9-2ca80084c847.md) · *markets*
 - [Strategic risk failure is what unites Credit Suisse and SVB](c0155638-bd0f-4e0f-9f68-d42f4834a301.md) · *ft*
 - [Is artificial intelligence the right technology for risk management?](ca4e6538-00fe-4c75-b664-90b4b4079863.md) · *technology*
+- [‘Biotech is the ultimate impact investment’ — family offices can’t get enough of it](20d69b46-11fd-4904-8d6c-86927a3f4cd5.md) · *ft*
 - [The DeFi world faces a jarring transition](7bf570af-8507-4919-a23f-0269047b102f.md) · *markets*
 - [A ban on short selling is a bad idea](0e336bf8-9d1c-4716-b288-6a73d21d808c.md) · *markets* (equities)
 - [Industry awaits update to FTC’s ‘green guides’](2e1db10b-c992-48ff-977a-eee86336def6.md) · *markets*
@@ -50,9 +53,11 @@
 - [Asset Management: Agnelli family backs James Anderson’s return](70b821a2-337d-403c-b760-8f404df44590.md) · *markets*
 - [Zelenskyy shores up support in visit to European capitals](faaad3ba-2759-4d4c-b043-616bcb0737d9.md) · *ft*
 - [Platinum market expected to hit record deficit this year](01352385-372f-4b79-9446-a03c518ba28a.md) · *markets*
+- [Growth stocks win again](36b080f7-d5e6-4511-bd9d-5645cd95905d.md) · *unhedged* (markets, equities)
 - [Gold miner Newmont seals $19bn deal for Australia’s Newcrest](047ec397-631e-42b1-baf8-0789fa2cbe10.md) · *markets*
 - [FTAV’s further reading](3ee04ea8-90a3-4b97-8438-46c6059feb72.md) · *alphaville*
 - [Vice Media files for bankruptcy protection ahead of sale](2cbabf66-4cad-4f2a-a197-f22b158579f0.md) · *technology*
+- [Erdoğan holds upper hand as Turkish election goes to run-off](32fb9444-d261-4aa7-97db-97671751bc63.md) · *ft*
 - [Apollo Global ditches months-long plans to delist Wood Group](5d3193e6-0151-456f-ac14-f173481b555d.md) · *markets*
 - [BAT appoints new chief to succeed Jack Bowles immediately](4f824fcc-0f9d-4a9f-a192-2b9e4bdf3cf5.md) · *ft*
 - [Doing Business rankings shocker](9ed9ebde-64f0-4b4c-8842-0bd66930f784.md) · *alphaville*
@@ -88,13 +93,16 @@
 - [Erdoğan’s political momentum puts Turkish democracy to the test](5d819ca2-9468-4591-b491-a0222a33ae25.md) · *ft*
 - [Top Deutsche banker praised ‘Trojan horse’ payments which led to internal investigation](7ec3f2da-f8fd-44e4-bf2a-708c5c2be702.md) · *ft*
 - [UK regulator blames supermarkets for higher petrol and diesel costs](546a6e5b-fc96-487d-aed9-a9ade44ec1c3.md) · *markets*
+- [BAT: Jack hits the road as vapes focus fails to ignite valuation](46009017-f7cd-4685-9629-c0904efab324.md) · *lex*
 - [The scandal of South Africa’s alleged arms to Russia](81295baf-fd12-41e3-a666-bd8d7d2bfa6f.md) · *ft-view*
 - [Downing Street refuses to say when Rishi Sunak will deliver migration pledge](c7873434-e931-4e20-b4ab-4bf9ff2c6d90.md) · *ft*
 - [Brussels praises resilience of EU economy](2b0db6d7-be18-4224-abef-299581e29b68.md) · *ft*
 - [Russian PM to attend business forum in China as bilateral trade rises](7eea8fc0-9243-4619-a9e9-a5666d4aefbb.md) · *ft*
 - [Carmakers’ latest Brexit angst highlights risk of UK falling behind EV battery race](7f2ac36b-241a-4ca9-930b-678ab9e4ef50.md) · *ft*
 - [Oneok/Magellan: pipe dream requires brave assumptions to become reality](e7bd397f-aad4-476a-966c-959157713451.md) · *markets* (lex)
+- [Guy Hands’ property company loses legal case against UK government](2d28cf4f-acf2-41f6-842c-ce69842fae4e.md) · *ft*
 - [Labour set to reject Sadiq Khan’s demand for London rent controls](2bb246d8-53d3-4de4-b76a-eb0557cdaae0.md) · *ft*
+- [Ineos warns UK is taxing North Sea ‘to death’](1e755775-4da0-4507-923b-aec85989a5d2.md) · *markets*
 - [BoE chief economist regrets telling Britons to accept they are poorer](fc31c07b-d2b7-4b67-affe-f05167e307cd.md) · *ft*
 - [‘Rumours and misconceptions’ to blame for SVB failure, claims ex-CEO](39c59015-8fca-42ef-91fd-8bb63c8dd446.md) · *ft*
 - [Syrian leader Assad invited to COP 28 climate summit in Dubai](480181f3-d8f3-458b-a153-73bef6f7a85e.md) · *ft*
@@ -116,9 +124,13 @@
 - [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](229c311e-df52-47c4-9c0c-d50a36966699.md) · *ft*
 - [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](24e0434b-9ad7-4399-8110-67bdc619f0e8.md) · *ft*
 - [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](258f6c54-8a3b-40f5-82b9-7f0c53a5514f.md) · *ft*
+- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](2a19a960-9687-4b5c-9631-89debe14eddf.md) · *ft*
+- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](2e1d3d2a-b993-4fea-bc69-2f8ce4d06925.md) · *ft*
+- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](32fd130b-2a6b-447d-928c-541f729a979d.md) · *ft*
 - [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](3491ce8c-b4ef-4218-8060-60bf03769a3d.md) · *ft*
 - [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](3a3ea049-699f-4f92-8b5e-d0aba9023dce.md) · *ft*
 - [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](45e5ee5e-fcc7-4eff-a9f9-2269d5434056.md) · *ft*
+- [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](55095a3a-85cd-46e4-824d-9db5cab34ec6.md) · *ft*
 - [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](55bff1d3-3250-4466-9c98-6ab267d5b19c.md) · *ft*
 - [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](6247421d-2450-4cfd-a9b1-74427500bc86.md) · *ft*
 - [Live news updates from May 16: Pfizer raises $31bn in bond sale, Russian oil exports hit post-invasion high](695ac9b1-18db-413a-b65e-ddfb2a79557a.md) · *ft*

@@ -1,8 +1,9 @@
 # 2023-05-26
 
-112 articles · [May 2023](../README.md)
+123 articles · [May 2023](../README.md)
 
 - [Correction: German exports to China](76d72696-6d2b-4391-b652-0c05e3f77434.md) · *ft*
+- [Letter: Digitising patient records would help ailing NHS](98a2afc8-0571-4163-9f09-1b7f688d1801.md) · *ft*
 - [Letter: Managers must not overlook the benefits of homeworking](25088cab-6378-43a2-9498-f47e6301c378.md) · *ft*
 - [UK failure to create post-Brexit chemical regulations risks ‘irreparable damage’](2d58ee8e-ee7d-4a05-be86-fab1c5665d74.md) · *ft*
 - [US and China address trade tensions in rare high-level Washington meeting](fd43bb75-cc29-4ba1-9cab-9c0f5dfdb6bb.md) · *ft*
@@ -26,6 +27,7 @@
 - [Britain is not America — and the right shouldn’t forget it](a2050877-124a-472d-925a-fc794737d814.md) · *ft*
 - [Car buyers: how to steer through the labyrinth of choice](1fc3b134-a789-43af-acb0-bdc416d7c80a.md) · *ft*
 - [‘Outraged and furious’: Germans rebel against gas boiler ban](21beeb8d-08de-46db-97c4-a976d3f0b90c.md) · *ft*
+- [Netflix is taking a necessary risk in tackling its 100mn freeloaders](a85f2d38-1889-4108-92af-525ed924b133.md) · *technology*
 - [Why Vice’s bankruptcy is a warning on private equity investment](184327ad-da0d-40e5-ae30-d9536b7c955f.md) · *markets*
 - [Reliance seeks retail dominance in India with comeback deal for Shein](a863317c-9baf-4a6f-9e72-1c976af7dfdd.md) · *technology*
 - [Norway’s oil fund sides with climate activists against ExxonMobil and Chevron](ad012975-0c77-4aba-b0b5-4174290dd2a7.md) · *markets*
@@ -40,9 +42,11 @@
 - [Joy review — reissued album captures melting pot of 1970s London jazz](5840f438-286b-4c41-a333-f422c8c1b1fd.md) · *ft*
 - [Maryland TV review — siblings struggle with secrets and lies](54b1aa74-5287-498e-bc6c-5df527991d3a.md) · *ft*
 - [UK retail sales grew more than expected in April](31298d90-4988-41bf-8d88-b0c73ad21ea5.md) · *ft*
+- [FTAV’s further reading](c1af98e2-b609-4349-91ad-5135e80e6717.md) · *alphaville*
 - [Klarna’s losses halve as Swedish fintech predicts return to profit](2e59f478-7c14-4a70-869b-e6db08512a3c.md) · *markets* (technology)
 - [Credit Suisse ordered to pay $926mn to former prime minister of Georgia](37ff6921-b0a9-471c-846c-af39c7c2e9e7.md) · *ft*
 - [What’s going on with US car insurance?](91342a20-2125-4530-9ccb-52b3efd03078.md) · *alphaville*
+- [US stocks hit 9-month high on solid data and debt ceiling hopes](fe566890-880f-4b41-8f7f-2818ceedc613.md) · *markets* (equities)
 - [Jeremy Hunt backs more UK interest rate rises despite recession risk](bf77df29-babc-4b83-abaf-cc04619a9a9e.md) · *ft*
 - [Inside the Hogwarts for horologists](63317785-6077-480f-b14a-66859080de29.md) · *ft*
 - [Shirley Collins: Archangel Hill album review — a folk star finds her voice again](36042952-f567-4502-9719-1efb368ae514.md) · *ft*
@@ -50,8 +54,10 @@
 - [The old cycle of British immigration policy is unwinding](a04fff00-6f89-4161-9d06-2146c7bfdb84.md) · *ft*
 - [The Michelin-starred McMuffin...](7a3c8b8c-0d7d-4f1b-b5eb-bbbf8e5ac70a.md) · *ft*
 - [The best denim of the season](10373873-251f-4b69-8e15-332ed294d230.md) · *ft*
+- [The cosmic heirs of Hilma af Klint](d74eafd4-ea92-414b-b572-e334abc03c9a.md) · *ft*
 - [Portugal paves way to a Huawei ban on country’s 5G network](4facc4e8-5bcc-4dc3-9a3c-6327927f0b6d.md) · *technology*
 - [Fubar review — Schwarzenegger saves the world (yet again)](1de0f291-d3e2-4a31-9c4b-927df9882e1a.md) · *ft*
+- [BA passengers severely disrupted as 160 flights are cancelled ahead of holiday weekend](9577b1b8-48dd-405a-81e4-e581f2c0be7e.md) · *ft*
 - [Market jitters push Turkish lira to fresh low ahead of presidential vote](2d25afa2-a178-48fb-8974-c0ca32044ac5.md) · *markets*
 - [House museums #18: Sir John Soane’s Museum](dc55bf69-c821-4b3e-8f7a-27f56fa419fd.md) · *ft*
 - [Arlo Parks: My Soft Machine album review — a turn to pop suffocated by high expectations](d0b54ef9-6669-41a2-a096-2a80df8ed8a0.md) · *ft*
@@ -59,7 +65,10 @@
 - [Spain’s century: from dictatorship to modern European democracy](2849553f-54e6-45bf-8668-a1cb42293648.md) · *ft*
 - [Our time-poor lives, lived against a ticking clock](f838eb98-2b2e-45d4-8080-85d4ad6a8886.md) · *ft*
 - [Golden Age — confessions of an everyman](2c040c7b-f6c9-4c2b-9a3c-d4c14a58df29.md) · *ft*
+- [US property developers cheer Supreme Court decision limiting oversight of water pollution](9e22718f-1772-4b80-9356-103abb2623e5.md) · *ft*
+- [Lazard appoints Peter Orszag as chief executive](9fda031a-26b5-45c6-a4ef-85eda799d862.md) · *ft*
 - [Homes on screen: how scouts find the perfect film locations](327f3ee4-d3d4-44d3-8027-9b4db7eb512f.md) · *ft*
+- [Fertile ground for corporate biodiversity goals](d72f66ca-ceff-476d-ae16-ac3cc3fda561.md) · *markets* (gillian-tett)
 - [GCHQ’s Jeremy Fleming: ‘Xi doesn’t want to see Putin humiliated’](7979924f-dfa3-4da2-adda-23c1dceda41c.md) · *ft*
 - [Brussels and Pfizer agree deal to cut supply of Covid vaccines](eb4fe823-66bd-4e1a-8b96-13b8f8c3dce9.md) · *ft*
 - [Crypto’s dark role in the US opioid epidemic](1ba78149-2e45-4c6b-9780-b3ebc2c18e3c.md) · *markets*
@@ -90,12 +99,14 @@
 - [A bureaucratic tangle has replaced the UK’s industrial policy](edce3aaa-2fac-4d02-940e-c4ba559b274b.md) · *ft*
 - [Investors’ Chronicle: Big Yellow, Victorian Plumbing, Severn Trent](b28e7eb7-3ea8-4ad4-90b0-9a19b30e08f4.md) · *markets* (equities)
 - [Directors’ Deals: S4 Capital boss cuts stake](443d3c2c-4738-4083-a334-a4e520756769.md) · *markets* (equities)
+- [Record migration creates a challenge for Sunak](ce9d3419-e2f2-4936-add3-f5f6f410a7e8.md) · *ft*
 - [US airlines: no take-offs for shares despite travel boom](731c9ac2-fc07-49d8-bd04-d1d2aa7bd24f.md) · *markets* (equities, lex)
 - [UK fishing industry gets green light to hire more overseas workers](5a438a26-4046-4df6-b4e1-b49af82cfbe0.md) · *ft*
 - [Drug wars threaten Ecuador’s stability ahead of election](17cd1481-f7f1-408b-bb65-84386964d343.md) · *ft*
 - [Rishi Sunak’s immigration conundrum](6bc69882-0232-4af1-92ad-9a42a2dbc8ee.md) · *ft*
 - [Investors expect higher interest rates as inflation pressures mount](236c2aeb-5dfe-4564-814f-e88044efedad.md) · *markets*
 - [Is COP28 destined to be a flop?](37d14048-f798-4c9d-b872-211447351da1.md) · *markets*
+- [Two trade unions signal potential breakthrough in dispute with government](f4835d19-a855-4b00-b64e-4d2812a1d506.md) · *ft*
 - [Deficits can matter, sometimes](0011fd20-12b6-4eaf-8bd4-e20d532c2228.md) · *markets*
 - [Stalwart of Welsh arts to be appointed as BBC acting chair](8cb1cad5-7d89-45dc-9da8-57afd4bc33e4.md) · *ft*
 - [Letter: Monarchies were equally to blame for social chaos](29c8d57a-18c7-430e-93ae-9fb323e50351.md) · *ft*

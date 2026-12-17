@@ -1,33 +1,55 @@
 # 2023-07-07
 
-29 articles · [July 2023](../README.md)
+51 articles · [July 2023](../README.md)
 
 - [Chinese regulator takes aim at market-moving ‘little essays’ on social media](2d4d1ec2-b7a9-4454-ab2a-46bc159faf5c.md) · *markets* (equities)
 - [‘Keep the blade clean’: Xi Jinping’s corruption investigators turn focus on themselves](2bdcb7ff-facb-43f2-aa75-f0fba1ec0759.md) · *ft*
 - [Samsung forecasts 96% quarterly profit fall to 14-year low due to chip glut](cb8512dc-ee51-413b-b4f7-e41399ba52b0.md) · *technology*
+- [Best Of: The secret lives of MI6’s women spies](76faf0be-4768-4a9d-a3d1-e6e8239e16e9.md) · *ft*
+- [Can the post-pandemic travel boom endure?](f9cb24f5-8da8-4956-966b-a1348b79e151.md) · *ft*
+- [How Rolex status symbols help fund new artists](69fd377a-4b6e-42c5-a926-e1a3a6b08721.md) · *ft*
 - [High jewellery houses benefit from buyers undeterred by inflation](98a7ec07-367d-43b8-a6d4-375a5b320b77.md) · *ft*
 - [How pearls went from bourgeois baubles to boys’ bling](45c9b699-4945-4669-9e8b-8c5f260aab86.md) · *ft*
+- [Andrew Bailey vs the renters?](02f151aa-40a0-4d07-8335-61d02aa6dc4e.md) · *alphaville*
 - [Fashion and design kudos makes Milan a magnet for jewellers](d57174e6-eb6c-4cf7-a4ab-fe75fe74484b.md) · *ft*
 - [US hiring slows more than expected in June](47917712-fbc1-487a-8bec-385c64696c9d.md) · *ft*
 - [Tax tactics for the Bank of Gran and Grandad](2e46832b-bca0-4175-b031-2d2f60f3bb48.md) · *ft*
+- [Ron DeSantis’s bid to out-Trump his rival leaves presidential campaign adrift](ec71f848-78da-4b9e-a575-1042256499dc.md) · *ft*
 - [‘Star’ fund managers jump into ETF space](47ac404b-2aca-4fd8-b321-38f778a9b645.md) · *markets* (equities)
 - [Best Of: The secret lives of MI6’s women spies](c7d8282a-ade2-4bff-8edd-4dbd207001df.md) · *ft*
+- [Investment timing: downhill trend saddles cyclicals with discounts](3e58ca73-94ac-4cd4-99a3-cd2f00792b0e.md) · *ft*
+- [Gouache holds its own in the face of digital rivals](581197ac-3e90-4471-b8b8-3fe89cf8b654.md) · *ft*
+- [Gupta’s landlord and lender push to wind up trading firm](f1ac3698-8688-4da7-bb3a-c72846ae8eda.md) · *ft*
 - [Jewellery industry urged to see the light on sustainability](d8cdeca1-fd9a-4746-971e-af321659b1ec.md) · *ft*
+- [Apple’s headset headache: the tiny and costly displays inside the Vision Pro](632b4ffa-3637-4972-a525-0ddbcd50b463.md) · *technology*
 - [Bremont’s Davide Cerrato: ‘We can be the champion of tool watches’](a249c48a-9ea2-4f27-a474-590387679adc.md) · *ft*
 - [The Chicago private equity firm behind a mega-deal](882a340a-00f3-44ff-8f49-7a943b115598.md) · *markets*
+- [Why Spain’s election threatens the EU’s climate agenda](2f653cc5-1b96-4b26-92bc-7796a4c7917c.md) · *ft*
+- [UK house prices fall 2.6% in biggest annual drop since 2011](681188a5-f508-48de-b09c-b4721cf0a44a.md) · *ft*
+- [Tamara and Natasha Surguladze: ‘In Georgia, a meal can last all day’](44a5385b-05d0-4b34-af59-f81e16063394.md) · *ft*
 - [JJ Martin: ‘I’ve relaxed into the beautiful chaos that is Italy’](5ef08b70-37fa-451a-8f90-36df69b232fe.md) · *ft*
 - [The call of Porquerolles](37e30641-bde5-4007-b54f-dc74d56edd50.md) · *ft*
 - [Margherita Cardelli Cavaliere and Gerardo Cavaliere: ‘You don’t leave the table until the important discussion gets resolved’](bcfceb1e-3664-4bf2-9231-78fc64e66730.md) · *ft*
+- [OSB warns of hit to profit as mortgage customers race for fixed-rate deals](6f41b14f-8785-49ff-a583-5be523af9ff1.md) · *ft*
 - [Dan Jørgensen: A shipping levy is an innovative source of climate finance](b87459be-d1ce-4618-a837-5bd5e9901f3d.md) · *ft*
 - [Is this self-referential enough for you, Wes Anderson?](5b78a122-6577-4dd8-a91a-267dc5c18891.md) · *ft*
 - [Mister, Mister by Guy Gunaratne — the life and times of a jihadi poet](c6f0e7c7-26cf-4718-8b01-31d1a9e250bf.md) · *ft*
+- [FT Weekend Quiz solutions](202892a2-c411-4b03-9bf7-e5214b366829.md) · *ft*
 - [Then You Run review — teenage heroines take on heroin dealers](8693af5e-7beb-47b6-a0d2-4c3c79f58384.md) · *ft*
 - [Non-doms caught up in UK ‘fiscal drag’](6fcdecd1-d8ca-4312-965c-462edd698650.md) · *ft*
+- [The Musk-Zuck ruck — why we need more white-collar rumbles](2b95ecfa-a8e5-4b9c-8651-360f819ff98c.md) · *technology*
 - [The US jobs report in three charts](81510cdd-0475-441b-9e58-c9399323e3af.md) · *alphaville*
+- [More doctors and nurses alone will not heal the NHS](02634081-b598-43ab-994f-5bdbec17e171.md) · *ft*
+- [Ant Group launches $6bn buyback after regulatory crackdown ends](295813d8-edd5-4eaa-8251-70a141209847.md) · *markets* (technology)
 - [Keir Starmer’s bid to smash the class ceiling](bf5e32cb-cf31-4b45-85cc-80de191d5259.md) · *ft*
+- [Barbie is a brand that keeps changing with the times](6d02f389-d1be-4755-9b4f-264d4812c458.md) · *ft*
+- [Investors’ Chronicle: Kitwave, Currys, AO World](3786fbed-9aef-43f6-b354-ecfdade38eb4.md) · *ft*
 - [Markets take stock of mixed messages from US jobs report](92102a44-f9e3-4557-918e-54448f0f9bd4.md) · *gillian-tett*
 - [Everyday inflation clues for investors](5f08eab7-d6c7-496c-866f-268d5aa427b4.md) · *markets*
+- [Letter: Crime risk not mere bump in road for driverless cars](dec6fc55-a475-4ae3-81e7-b85136a1f11f.md) · *ft*
 - [Letter: A lesson from history on dabbling with mercenaries](9bab4cdb-03d9-40e7-92fd-ffa8a4f68c72.md) · *ft*
+- [Letter: Moonshot funders need more grounded ambitions](a82bab0c-3e59-4479-b121-a5d7d45116ec.md) · *ft*
 - [Amanda Staveley: the ‘fearless’ financier easing Saudi drive into sport](3c2c6fef-7f24-4456-8f53-037685616e74.md) · *ft*
 - [OECD pressed Australia to drop plan to reveal where multinationals pay tax](b21cfde0-8940-45db-b3e3-3e9807d7b957.md) · *ft*
 - [Dutch government collapses after immigration dispute](95c66fb5-9cbe-492e-abc9-b2affa2137d3.md) · *ft*
+- [FT Crossword: Polymath number 1,238](3ed6161f-e48a-4228-a277-e35dcdd98506.md) · *ft*

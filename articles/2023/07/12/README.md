@@ -1,13 +1,23 @@
 # 2023-07-12
 
-23 articles · [July 2023](../README.md)
+40 articles · [July 2023](../README.md)
 
+- [Japanese banks accused of ‘gender-washing’ over women in management](242e0c98-c160-4bf2-9a8a-6c529ce73aae.md) · *ft*
 - [Letter: How New York bypassed America’s parking sprawl](65f26d44-e005-4b3f-b51c-362157865d31.md) · *ft*
+- [Julie Charlestein: ‘Nepotism isn’t a good or a bad thing in a family business. It’s simply a fact’](953be1b8-714a-4716-85c3-951fd9bb966a.md) · *ft*
+- [Neurocracy and when Wikipedia leads to murder](001e2bab-0aff-49f9-a105-23279118a627.md) · *ft*
 - [Court ruling changes the game for Microsoft’s $75bn Activision deal](ea080348-349b-4fb2-a18d-3ba35fafddd8.md) · *technology*
+- [Can I use a post-nup to ringfence my inheritance?](04aa16ff-0dbc-40b2-8296-3750c21efd3c.md) · *ft*
 - [The lost artworks of Les Lalanne](fc01e6ca-4de7-4358-90c1-fbc0a2888464.md) · *ft*
+- [The new era of big government: Biden rewrites the rules of economic policy](1c6be863-e147-4799-a650-fe3569549295.md) · *ft*
+- [EU parliament faces crunch vote on nature protection rules](1b39daa2-45c7-4038-a514-4f2a50d603c2.md) · *martin-wolf*
+- [UK estate agent Winkworth warns on profits as housing market cools](1b36b548-a3aa-456b-9c03-ac5e94a5e027.md) · *ft*
+- [Ban on national digital taxes extended to buy time for OECD deal](244429fb-fe2c-41e5-afcc-882ea9a399d4.md) · *ft*
 - [Yen rallies on bets BoJ will tweak yield curve controls](a6f7d06e-ae0d-40b6-a3f5-ffe48a1e03d9.md) · *markets*
 - [Microsoft/Sony: US defeat may force PlayStation into a costly retreat](6f2e696b-3ded-4f4b-8fe4-041d0636bba6.md) · *lex* (technology)
+- [BoE says one of the biggest risks to UK financial stability lurks in the US](15bf1f42-7df2-4f7d-b53d-f8d9f329b35b.md) · *alphaville* (markets)
 - [The great Ron DeSantis campaign train wreck](966af78d-2294-4156-b8b3-fa363b466b13.md) · *ft*
+- [Channel 4 boss says BBC facing a ‘very difficult situation’](11abf4ab-2969-4baf-a1e8-39fd277a37d3.md) · *ft*
 - [The Lex Newsletter: winter ended, the energy supply crisis did not](d18e7dad-2aa1-4b7a-830a-21936d140157.md) · *markets* (lex)
 - [Aix Festival review: The Faggots and Their Friends Between Revolutions — smiley and simplistic](a9d78605-1abc-42c1-a79b-d65ed4d6d52a.md) · *ft*
 - [Milan Kundera, author, 1929-2023](a04837ec-1d74-468a-8c82-ee4593b71880.md) · *ft*
@@ -22,6 +32,13 @@
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](283d4890-400c-4882-8500-f7562c2a2459.md) · *ft*
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](28d0cb88-04a4-4220-85e2-af0546a56817.md) · *ft*
 - [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](9d7ccea3-7f09-4cf1-abac-38b477628450.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](c903a6d8-e059-4501-8db7-ea3ccf956a2d.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](d2377101-6811-4db3-bb95-adca3aec962d.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](e2c16817-3bde-49ed-8930-f1e98c69e99e.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](e654d522-f901-4818-9e29-1ec0f135eb86.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](ec60f8a5-956d-40cd-84fc-c240075313a5.md) · *ft*
+- [News updates from July 13: SEC sues bankrupt crypto lender Celsius, Decline in UK GDP less steep than expected](f95dd532-37a7-4427-8085-e9d24a3e92c9.md) · *ft*
 - [FT Crossword: Number 17,467](a7eae17c-8453-48cc-9464-17f6c7f11155.md) · *ft*
 - [UK women’s football needs ‘strategic’ investor to sustain growth](970d46e5-f5c6-4d6a-a032-2d10a5ec1f3f.md) · *ft*
 - [Letter: City’s unicorn obsession](498bab8d-fdf5-4f58-b2e0-18f40f823feb.md) · *ft*
+- [Letter: Action on energy and finance are vital to success at COP28](07c19641-7214-4000-84a4-6bf0194505f6.md) · *martin-wolf*

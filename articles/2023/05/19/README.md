@@ -1,6 +1,6 @@
 # 2023-05-19
 
-140 articles · [May 2023](../README.md)
+145 articles · [May 2023](../README.md)
 
 - [Letter: It’s well to recall why US set up deposit insurance](b21e4c04-fd6d-48d9-bf40-96a99399a342.md) · *ft*
 - [Letter: Ofgem’s mission is mutually reinforcing](c37f9246-0db5-4b23-850c-2420d6547c45.md) · *ft*
@@ -19,6 +19,7 @@
 - [Can AI be regulated?](8446842c-537a-4fc4-9e02-667d719526ae.md) · *technology*
 - [Equity release sales among over-60s jump by 28 per cent](ffbf82c0-73e8-4cd3-9b42-5f026bccf2e3.md) · *ft*
 - [German right cries foul over return of Benin Bronzes to Nigeria](949fa139-364a-479e-9e0e-2ace83df7000.md) · *ft*
+- [How to demystify the market prophets](fd935f02-88ca-4348-ab88-70c2bd321c9b.md) · *markets* (equities)
 - [M&S and Diageo pension schemes hit by Capita cyber attack](ff150b65-8dc6-48c8-b2e4-6b8fbee4ea03.md) · *technology*
 - [How England’s flats turned into second-class housing](df25ccc7-5dcf-446e-8a07-332ad5612f09.md) · *ft*
 - [TikTok spied on our reporter](dfe58032-be25-42e7-8190-eb1ad211b3f3.md) · *ft*
@@ -61,6 +62,7 @@
 - [Travels with my mom](81b511dc-3e77-4467-bc5b-0df6f7c13574.md) · *ft*
 - [A paw-star review](ce3476b7-452e-4348-beae-886be47fd377.md) · *ft*
 - [G7 leaders call for ‘guardrails’ on development of artificial intelligence](1b9d1e21-ebc1-494d-9cce-97e0afd30c2d.md) · *technology*
+- [Alphawave: omegawhoops](e588dbf8-ba19-4411-8e76-e64e78874853.md) · *alphaville*
 - [LFS labour’s lost](6c92d9cb-d5f6-466d-9aad-3f28ef614f13.md) · *alphaville*
 - [Carmakers face new Brexit angst](33f97c44-c0dc-49b3-8824-4fe93a65845b.md) · *ft*
 - [Red Team Blues by Cory Doctorow — a locked-room mystery for the tech era](c1f01101-8f95-4c64-90c5-c688350a8445.md) · *ft*
@@ -68,6 +70,7 @@
 - [‘Glass is jazz’: finding artistic freedom behind the Iron Curtain](4415ebc7-0710-4545-82a4-be2056c83bfd.md) · *ft*
 - [The Memory of Animals by Claire Fuller — letters to a laboratory octopus](2c5ee503-e946-4d03-971e-efbf2aeca34d.md) · *ft*
 - [How to furnish a garden](98415f98-0e7e-409f-9baa-5d8ee0308caa.md) · *ft*
+- [ECB urges investors to ignore ‘noise’ from hundreds of media leaks](f1437150-f5a5-4056-8a3a-81dbc27a3ed1.md) · *ft*
 - [How far would you fly for football?](bfa01b3e-99fe-4f95-86b5-0b61db751590.md) · *ft*
 - [Will nettles win medals at the Chelsea Flower Show?](79e73306-03f9-41b3-92b9-4eb4af9014e6.md) · *ft*
 - [The Postman of Abruzzo — a foray into feuding and the fantastical](5dd9fefd-d8e2-4b06-a2be-f1407cdb2315.md) · *ft*
@@ -112,6 +115,7 @@
 - [Srichand Hinduja, businessman, 1935-2023](23abdc55-49cb-4372-a012-ce06bd5bfa23.md) · *ft*
 - [Does Rishi Sunak have an industrial strategy?](197acbf3-2766-4526-bbfc-dbfc6253fc0e.md) · *ft*
 - [A global antitrust alliance battles Microsoft and Amgen](5ebd3c7c-56f9-4ee2-a8f1-3cc8955c227b.md) · *technology*
+- [Revolut in shareholder battle with SoftBank as UK licence talks stall](e6ff1184-faae-4674-af4a-95321cf9f37b.md) · *markets* (technology)
 - [US signals support for allies to send their F-16 jets to Ukraine](2b649fbe-5313-48d6-a1f3-6f1ddbb35254.md) · *ft*
 - [Longevity start-ups: hefty funding fails to find fount of youth](ae5020e7-7c0a-4e55-892e-7ef33f546350.md) · *lex*
 - [Network Rail doubles spending on adapting to climate risks](015fe23e-2088-4f2e-958c-5c74f4b8537c.md) · *ft*
@@ -136,6 +140,7 @@
 - [‘Clear answers’ needed from Sunak over childcare policy, Labour says](ae611e3d-428b-4e43-a1db-eaeed926d4b8.md) · *ft*
 - [We’ve all got ADHD symptoms. Right?](815edfa3-aa28-411e-a749-40d0a0d2f744.md) · *ft*
 - [How earphones freed the individual](268a967a-0f8c-4193-a46f-ed794726445f.md) · *technology*
+- [The lessons of parenting — and being parented](f200c25b-7123-4ea4-9b3d-0e82ec54cc11.md) · *ft*
 - [Does Rishi Sunak have an industrial strategy?](0fb0fee2-f16b-4691-b61f-ceda00e317e2.md) · *ft*
 - [G7 prepares unified response to Chinese ‘economic coercion’](cc19f9f6-b3b1-4f19-b112-8dda8da1c0d9.md) · *ft*
 - [US chip supplier Entegris upbeat on Taiwan despite China tension](0be57278-e8bd-4641-8edb-875ef0de05f6.md) · *technology*

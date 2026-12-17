@@ -1,6 +1,6 @@
 # 2023-05-18
 
-171 articles · [May 2023](../README.md)
+175 articles · [May 2023](../README.md)
 
 - [Xi Jinping courts Central Asia as Russian influence weakens](1221b64b-5513-4a1a-9590-6bf79b6ae7b4.md) · *ft*
 - [TikTok faces first US state ban in Montana](743bbea7-2668-47c6-b08a-9c0b6656caa4.md) · *technology*
@@ -79,6 +79,7 @@
 - [Ghana secures $3bn IMF deal after creditors agree to debt restructuring](dcbe7953-334d-4e39-890f-4bbf8d0917b1.md) · *ft*
 - [London’s economic growth outpaces all other UK regions](789406ef-506b-4a06-8acf-4f50c976b868.md) · *ft*
 - [Walmart raises guidance after first-quarter results top expectations](2ecc5567-3b97-4146-9785-0ab021f5f50d.md) · *ft*
+- [Italy’s Mediobanca buys UK-based tech advisory firm](e64c2ff5-ad90-47ad-bea8-d0652b828113.md) · *ft*
 - [Kılıçdaroğlu vows to ‘send refugees home’ as he squares up to Erdoğan](90c920de-d54d-41c1-aacc-5c80eb6e7ea0.md) · *ft*
 - [Eskom chief warns South Africans to prepare for worst-ever blackouts](ed8887a4-21b2-44db-9a67-bc6801c06a70.md) · *ft*
 - [Weight-loss drugs: long-term risks could blunt investors’ appetite for remedies](5b30fe8d-83f6-4e62-a70a-6cebb1d94f13.md) · *lex*
@@ -157,9 +158,12 @@
 - [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](dc131bc6-b5c4-4f80-b4cf-479fd811944f.md) · *ft*
 - [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](dd6949b1-b492-4f61-9543-87b3bf48d2e1.md) · *ft*
 - [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](e4c25290-2780-4f8d-b932-3ea4626cdda4.md) · *ft*
+- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](e92e7fff-616c-44ee-b772-ebec3a29a208.md) · *ft*
 - [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](f1564557-ee2d-4098-8254-a34264fb3ebd.md) · *ft*
 - [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](f2a2e7ca-026c-4b98-ac18-b12cec7805ca.md) · *ft*
+- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](f2f2e358-d0d0-4724-9481-2dfb42c46e27.md) · *ft*
 - [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](f420f5c6-7edb-4f7d-b33a-afe6afddf8c6.md) · *ft*
+- [Live news updates from May 19: Republicans ditch debt ceiling talks, Zelenskyy to attend G7 in person](fa3b713d-244e-4533-a653-9ad5461807d6.md) · *ft*
 - [Letter: AI’s mobile integration is good news for creatives](083d2280-5a90-4368-a5b9-6cff53958e87.md) · *ft*
 - [Letter: What if you call Putin’s bluff and he’s not bluffing?](734e86bc-7d09-4df4-b262-e01391d440fa.md) · *ft*
 - [FT Crossword: Number 17,419](015855eb-59a9-4456-8efa-0598d79b940e.md) · *ft*

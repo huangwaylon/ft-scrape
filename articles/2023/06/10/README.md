@@ -1,20 +1,27 @@
 # 2023-06-10
 
-28 articles · [June 2023](../README.md)
+39 articles · [June 2023](../README.md)
 
 - [Trump indictment’s sharp details seen as ‘daunting for the defence’](aabcf266-bb41-4b78-98a2-08607aa9a53e.md) · *ft*
 - [Martin Wolf on saving democratic capitalism: resisting autocracy](dc289293-c6b6-464e-852f-79e7c0d1b13d.md) · *martin-wolf*
+- [Something for the weekend: what’s in a trillion?](d3373bc2-e5f3-487d-8c72-10c4b921cb4d.md) · *ft*
 - [Food and Drink mini-series: demystifying wine with André Mack](240adfae-d049-4558-b88b-a9093f0ae7f6.md) · *ft*
 - [Robert Philip Hanssen, double agent, 1944-2023](cfed5865-be13-4c21-9df9-fccc6ceba192.md) · *ft*
 - [A meditation on the seven deadly sins | Marlon James x Chris Ofili](1be47bc1-0143-4b17-81c9-0948907b2faf.md) · *ft*
+- [Writer Miriam Toews: ‘I hate rivers. They disturb and frighten me’](eff8db8a-90af-4eef-a40b-107ce891fa6d.md) · *ft*
 - [Jason Okundaye’s fantasy dinner: camp Susan Sontag meets catty James Baldwin — and Carrie Bradshaw gatecrashes](2ad5cd4e-7232-4499-a826-6c9e3557ac65.md) · *ft*
 - [Baby food: a formula for high margins](67cffb71-7b7c-4275-bf86-2bd64de45af7.md) · *lex*
+- [Why I want my name to appear on shareholder registers](fecc0e88-7745-474c-9d79-3030db74afaa.md) · *markets* (equities)
 - [Russian exports shift to ageing oil tankers to carry crude](f7adb227-5756-4f78-b33d-be9dbfc2649f.md) · *markets*
 - [Scrapping the periodic table? An elemental mistake](93aebc4e-114f-46c3-8087-c36d1a62095f.md) · *technology*
+- [On the hunt for California’s ancient, vanishing vines](dfce4894-09a5-46f3-b360-5deeecdf3901.md) · *ft*
+- [Hafize Gaye Erkan, a new central bank governor takes on troubled Turkey](1ea9cf66-ca6b-453d-9e2a-e5ae15877a70.md) · *ft*
+- [Is eating out a luxury again?](2c03d947-52e9-441f-b5d4-4c4aace3faac.md) · *ft*
 - [Moroccan Modernism at Tate St Ives — postcolonial adventures in abstraction](32af0d0f-c311-44ab-be5e-7d48a0dc9e47.md) · *ft*
 - [Martin Wolf on saving democratic capitalism: resisting autocracy](ab711ec6-189f-410b-81d8-4aaf8c0a7a82.md) · *martin-wolf*
 - [Rattan in the stars: natural materials make for beautiful interiors](fb3b60de-2e5f-4fff-bfd8-86ff9e19db68.md) · *ft*
 - [US banks still scrambling to meet Mifid challenge](b5bee977-ba6d-4b12-90a0-1451ff4d5d1f.md) · *markets*
+- [The week that shocked golf](e9fedf49-f193-461d-a40c-41fd63fb5267.md) · *ft*
 - [Barclays warns former staff in bid to stem investment bank exodus](401532c6-06f0-4c7a-8d94-8c6e555c8265.md) · *ft*
 - [We need new tools to predict climate risks](b03691be-19ef-4164-9a74-7592d7c73457.md) · *ft*
 - [Russia’s opposition fails to unite against Putin](17acd2fc-fc81-4238-ac29-ddbf82702c24.md) · *ft*
@@ -27,6 +34,10 @@
 - [Irish developer says up is the only way out of Dublin’s housing shortage](3aed8d33-67ea-4f28-ab27-8f0c0ce36355.md) · *ft*
 - [Boris Johnson goes full Trump in search of one last act](d1fa5e99-028e-4c2e-ba0a-821e94438366.md) · *ft*
 - [Crispin Odey to leave hedge fund after assault claims, partners say](c5529a44-cc41-464f-92d4-f81bc44c6687.md) · *ft*
+- [Bullish US stock market sits on a bed of tranquility](1f01dc70-e472-4139-9d3b-e96715499a34.md) · *markets* (equities)
+- [Sunak faces third by-election after Johnson ally quits parliament](14cbfd07-0032-4c21-84b3-280f9dfedc7e.md) · *ft*
 - [HTSI: The pinnacle of lifestyle news](610b9cf0-741f-4717-be43-132b30d1aaca.md) · *ft*
 - [Economists forecast at least two more US rate rises to quell inflation](d5dcc72e-96eb-403a-a793-c9a8c3a11e30.md) · *ft*
 - [Elon Musk’s refusal to pay rent adds to Goldman Sachs bad property loans](6bf11c8e-c3f3-40cb-9489-157db427602a.md) · *ft*
+- [Donald Trump tries to rally Republicans after indictment](d2c8cecc-f837-4e27-945e-beae2724fcde.md) · *ft*
+- [Manchester City celebrate historic treble after beating Inter Milan](221bee83-ea1e-482d-aec6-5bbb02d3d1bb.md) · *ft*

@@ -1,0 +1,24 @@
+# 2023-07-25
+
+20 articles · [July 2023](../README.md)
+
+- [UK pension funds must broaden investments, new regulator warns](27f7ce62-3f27-44e6-972d-ff27bbe7e8a2.md) · *markets*
+- [UK to run up highest debt interest bill in developed world](b25903fd-2ebe-4f65-aa20-c21d873946f3.md) · *markets*
+- [Visual feasts: five of London’s best gallery restaurants](414bf12e-f0a3-447d-9e96-91eece06ec16.md) · *ft*
+- [Novartis boss warns US drug pricing reform poses risk to public health](46584130-85df-4e63-b197-3ea26bab6809.md) · *ft*
+- [Nazi-era bombs on Baltic seabed threaten wind farms, says EU official](1769ac48-6344-4eb6-884f-dee7096ef2e5.md) · *ft*
+- [Investment masterclass: WTF are ETFs?](6163982b-e81d-4647-a41a-9a8e05456b51.md) · *markets*
+- [Spain in political limbo](7dadcdc6-cb36-4319-bc1c-3021b5cfe9a3.md) · *ft*
+- [European and North American heatwaves ‘virtually impossible’ without climate change](6d8e01c7-2705-498c-86f4-520badb23b6e.md) · *ft*
+- [Virgin Media O2 to axe 2,000 jobs in UK](9146b851-5602-49a5-a905-838321e59e7c.md) · *ft*
+- [‘Oppenheimer’ is a great film about the wrong man](33623f2d-d686-4369-b472-5b3a4df30bc1.md) · *ft*
+- [Toyota/China: job cuts and falling sales show brand is struggling](7b062858-eb90-4a12-9cf6-4d5b5efe2132.md) · *lex*
+- [Dozens die in Algerian wildfires as temperatures soar towards 50C](40ff9f55-cf18-4440-a8d2-002e0bd8ff98.md) · *ft*
+- [3x Tesla ETP fails to deliver promised returns in June](d96911e1-c7d5-4261-8ef9-a5614f117110.md) · *markets* (equities)
+- [EssilorLuxottica to move into hearing aids after buying Israeli start-up](423cf1d4-eab4-45ff-91b8-aa0b8001d768.md) · *ft*
+- [Israeli democracy in peril](61fd0128-b174-4c32-9b60-5bb3f84f396e.md) · *ft-view*
+- [Altice co-founder placed under house arrest in Portugal in corruption probe](20c7d5fa-0eb4-4b40-baef-69c26e9a7669.md) · *ft*
+- [Singapore’s GIC warns of the end of an era for private equity](99e74b43-2e5a-457e-b68a-2a837ea821d8.md) · *markets*
+- [News updates from July 26: Federal Reserve raises rates, Billionaire Joe Lewis surrenders to US authorities over insider trading charges](57a6a74f-5be2-48f7-bb23-d870d02a1e47.md) · *ft*
+- [Letter: Air miles scheme that became a flight of fancy](c8330a5b-6a22-4e4c-ad7f-e5f0ea59e294.md) · *ft*
+- [Letter: Apprenticeships offer new host of valuable skills](44aa2b46-77f6-4b2b-aa03-49ecc9c0ea07.md) · *ft*

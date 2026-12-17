@@ -1,6 +1,6 @@
 # 2023-05-22
 
-141 articles · [May 2023](../README.md)
+146 articles · [May 2023](../README.md)
 
 - [Correction: Executive Education methodology](6a878b1a-f2c6-4319-b2ec-0a1058fae4dd.md) · *ft*
 - [Letter: Virgil’s oft-quoted quip about Greeks and gifts](23e2fc5b-b1fc-4023-9138-065ebe7d8dc7.md) · *ft*
@@ -28,6 +28,7 @@
 - [Rylan: How To Be a Man podcast review — smart questions and sharp insights on masculinity today](ad793bc1-d057-495e-8f95-92984d314d2a.md) · *ft*
 - [You can’t pin workforce problems all on Gen Z](6ae01c4b-9d3c-4eba-ac0e-40b200e4200c.md) · *ft*
 - [Bank of England pins its hopes on falling inflation easing wage growth](219f0b1a-f3ed-43a7-a961-5bc780881a54.md) · *ft*
+- [Credit Suisse staff prepare to sue regulator Finma over lost AT1 bonuses](b93216e7-b54b-42a1-a283-ce0dc5b476b4.md) · *ft*
 - [The crackdown on risky chemicals that could derail the chip industry](76979768-59c0-436f-b731-40ba329a7544.md) · *technology*
 - [China bans Micron’s products from key infrastructure](02208341-344d-4861-be84-bbde91b8ea96.md) · *ft*
 - [Military briefing: how Russia is fortifying its frontline for Ukraine’s counteroffensive](7582506b-1337-4570-abcc-31f5f602bde7.md) · *ft*
@@ -62,6 +63,8 @@
 - [Firebrand review — Alicia Vikander and Jude Law star in a fresh twist on Tudor history](3ed10f3c-0ef7-4be5-9e8b-f0babae1e373.md) · *ft*
 - [The Zone of Interest review — devastating portrait of the commandant of Auschwitz](2934bd7d-8dcc-41ca-8b77-878e68942cfa.md) · *ft*
 - [Killers of the Flower Moon review — Martin Scorsese’s epic of oil and murder is haunting](e0893bdd-9fb2-49f9-b9c1-6daabcb74b97.md) · *ft*
+- [US bank PacWest to sell more than $2bn of loans as it slims down to core business](9e8e09c8-22f0-4bab-9342-7a69a0bf7716.md) · *ft*
+- [Suella Braverman says ‘nothing untoward happened’ in response to speeding claims](93c4ce8e-6d87-4bb4-beed-48ef7075600f.md) · *ft*
 - [Aviation will need €300bn for EU green hydrogen switch, study finds](1245bf5e-03be-4dd3-9326-5673d923d0bd.md) · *ft*
 - [The acid wit and magnificent prose of Martin Amis](c0df7ab3-8512-4241-8a14-89a787ffc1fb.md) · *ft*
 - [What we think about China](7c81a4e0-3c2a-4909-b167-138cdf5a13b7.md) · *ft*
@@ -114,6 +117,7 @@
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](44bf781f-16a2-4f46-b8a4-1664d577a6d2.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](4a6e794c-d082-4846-b84c-8c8f6282fce3.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](5ab09218-d189-45ae-a5ad-1acaf54d68ec.md) · *ft*
+- [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](5ee1a6d6-30cd-4b7f-8120-13208377f0fe.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](5f5eee0d-8322-40e6-9b11-ebf542a35c42.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](5fdaea86-07d8-4736-bb54-a00b9f3dbaf3.md) · *ft*
 - [Live news updates from May 23: DeSantis to launch presidential bid, SoftBank falls deeper into junk territory](60bee3f9-7f4c-4526-bf1f-fc1038250ff0.md) · *ft*
@@ -142,4 +146,5 @@
 - [Letter: South Africa is ignoring its lodestar, siding with Putin](312033b0-77fa-47e9-a7d8-0ed6d5e65cab.md) · *ft*
 - [Letter: Act on the science or give green light to developers?](1022d1be-20c3-47f0-9290-4b6b5611cb97.md) · *ft*
 - [FT Crossword: Number 17,422](4e345b48-7f71-45ff-81f0-cbcc122a46c1.md) · *ft*
+- [Britons among most gloomy on inflation prospects](9a58092a-5ba1-4a44-93b9-4f78da1da7fb.md) · *ft*
 - [Suella Braverman under fire for handling of speeding offence](c83113cb-4bf2-4a86-9a13-2b9c5ef3ee5e.md) · *ft*

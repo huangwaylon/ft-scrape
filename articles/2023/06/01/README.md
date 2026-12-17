@@ -1,6 +1,6 @@
 # 2023-06-01
 
-127 articles · [June 2023](../README.md)
+140 articles · [June 2023](../README.md)
 
 - [Korea Inc’s big battery bet on Indonesia at risk from US restrictions](bf026121-7d97-47d9-8729-a6f78779c40e.md) · *markets*
 - [AI pioneer warns of threat to humanity by AI](88a13c96-230f-4a8d-bf0b-9580d43d1bef.md) · *ft*
@@ -8,7 +8,9 @@
 - [‘Faith in the Speaker’: Kevin McCarthy defies critics with US debt ceiling win](851fb2a0-c77c-44c8-ba11-e2c5ae3f2743.md) · *ft*
 - [French defence companies step up hiring as they grapple with labour shortage](29fae4d9-694e-48e8-a3e5-35db9fd25fa2.md) · *ft*
 - [My First Million: Joanna Jensen, founder of Childs Farm](fc58eb31-e0d5-45c6-84d9-355a4c43a5aa.md) · *ft*
+- [We should stop worshipping at the altar of convenience](0d206e43-26c9-4704-aab6-0783a20b83ad.md) · *technology*
 - [Is the Ukraine war reaching a turning point?](6255e6b4-a82e-4ba3-a954-238464192684.md) · *ft*
+- [Stock exchange for art opens with $55mn Francis Bacon](51a7142f-a771-43fe-ab80-ad84a631aaa6.md) · *ft*
 - [Resilient US junk bond market baffles investors](2ed6fbda-760a-47ee-8b65-32849e44fa00.md) · *markets*
 - [The Comedy of Errors, Shakespeare’s Globe review — daft farce haunted by shadows](ea6c5cd5-4a40-47d7-9764-0cdea4337961.md) · *ft*
 - [Investors turn to AI-guided dealmaking to gain edge over rivals](b3f99975-1846-409b-b0fc-b220c37d51e8.md) · *technology*
@@ -21,6 +23,7 @@
 - [Canadian pension fund CDPQ puts brakes on China investment](95d6eb38-6add-4558-93e9-bdd00af24f5d.md) · *ft*
 - [Private wealth advisers call for tax loopholes to be closed](ae2e04a0-3189-4225-8d43-4b213e1ba583.md) · *ft*
 - [The institutional investors souring on China](19cde502-81bc-4a30-997a-51a1ccd492cd.md) · *ft*
+- [Porsche, Bentley, Armani: Why Miami can’t build enough branded high rises](66476264-bc90-4357-926f-046bcbeac534.md) · *ft*
 - [‘The garden of war’: horseback killers return to Darfur](85148528-e2dc-45d1-9463-4b65b7a1a115.md) · *ft*
 - [Throwaway Britain: what happens to our old tech?](5be1f17f-0242-4ee3-89fa-0c3f0aba01fa.md) · *technology*
 - [An island-hopping idyll in Sweden’s Bohuslän archipelago](b5b8a0d8-acee-4024-a118-102588afb9bd.md) · *ft*
@@ -45,6 +48,7 @@
 - [FirstFT quiz: the week in news](3733a13e-59f7-4a3b-a959-ac8916fc9051.md) · *ft*
 - [Zelenskyy pressures Nato over Ukraine’s bid to join alliance](0dbd02cd-8a7a-4071-8486-4f7387c198e5.md) · *ft*
 - [Beijing calls on Arm to intensify chip co-operation with Chinese companies](c72f4ebd-3b98-4677-b688-6631a6b1cb5a.md) · *technology*
+- [Eurozone inflation falls to lowest level since Russia invaded Ukraine](3f9d97c5-b353-4f27-8c65-8bb2c7db1aed.md) · *ft*
 - [Brexit was built on two irreconcilable visions](dc8bc218-5f9d-48f3-b667-0fdfb47c7699.md) · *ft*
 - [UK house prices extend falls as mortgage repayments soar](23cf2c13-603e-454b-b2ae-74b4ba13fcc5.md) · *ft*
 - [Cousins by Aurora Venturini — cruelty and survival](1103cf89-36a9-4eb3-adf9-a3bc17bb5b72.md) · *ft*
@@ -64,9 +68,11 @@
 - [Beware ‘death by GPT syndrome’](aa78650b-9738-4c71-a4e0-ae5e5c3a9e2d.md) · *technology*
 - [AB InBev: culture war triggers Bud flight from diverse stock](9bb00152-59a9-40f0-a197-75ec93413190.md) · *lex*
 - [How the US is deepening military alliances in China’s backyard](38c13dc2-c2bb-4f56-807a-554310fae483.md) · *ft*
+- [Russia claims it repelled second attack by pro-Kyiv militias](4849150c-eb0c-4b49-ba19-cec90e1a51c9.md) · *ft*
 - [Meta unveils new virtual reality device ahead of Apple headset launch](f42fb901-b728-431a-99da-b881b15519c4.md) · *technology*
 - [EU regulators flag rising greenwashing practices by banks](5d236244-e073-412d-b981-0d2757f60b4b.md) · *markets*
 - [The C suite: tough economy turns CFOs into finance defectors](267c541b-4e5a-41a0-9bea-304de4f23c24.md) · *lex*
+- [The great ‘Brexit’ and ‘coalition’ taboos are holding the Lib Dems back](60c70e9a-1bba-449d-a734-4eaf33d3557d.md) · *ft*
 - [Scandal-hit CBI to slash workforce as member exodus hits income](4d200aa3-f1ed-4fd7-9730-97e2bf5e7278.md) · *ft*
 - [Senegal opposition leader sentenced to prison despite rape acquittal](af1a7917-baa3-4bb3-aae4-a161fa7e294c.md) · *ft*
 - [Refugee children must be exempted from cruel and punitive ban](e35bbfd6-abfe-45f2-b14c-0bad290abe07.md) · *ft*
@@ -78,9 +84,12 @@
 - [Mad About the Boy: the Noël Coward story swooningly told — film review](5c8a4084-3a94-4f97-ad67-0da07db8ec11.md) · *ft*
 - [Culture of secrecy at top of government must change](0c66e5e4-63a6-46cd-a65c-19091cc11e9e.md) · *ft*
 - [US Senate races towards final vote on debt ceiling bill](66d7f0a3-b0dc-42cf-8d7c-af2276861334.md) · *ft*
+- [Goldman warns of new job cuts in ‘tougher environment’ on Wall Street](622d0f0f-9767-4595-be83-b1a806922aaf.md) · *ft*
 - [Polish government faces backlash over pro-Russian activities inquiry](2ea5ae71-9331-4b69-b9ea-ca612c754b3f.md) · *ft*
+- [Why Wall Street is trying to shake up the 2024 race](5f0bfea7-26b6-4fba-8fef-e5f59f2f22e0.md) · *gillian-tett*
 - [PMI should forget wellness and focus on smokers who want to quit](cc3c6611-a632-426b-82ec-43cac3bd1ec6.md) · *ft*
 - [English universities face £125mn hit from pension change](e23f7b19-26e0-460d-b6a1-32a94774e855.md) · *ft*
+- [UK government takes legal action over Boris Johnson’s Covid messages](32b70216-10b6-4153-a19d-f389a48e71fe.md) · *ft*
 - [Casino chief questioned by police over financial manipulation and insider trading allegations](2b9bc663-fb8f-4402-8e1a-46701da5b9e5.md) · *ft*
 - [Culture wars test corporate America’s commitment to Pride month](467f96bc-3f05-48d5-8258-8ef466552c49.md) · *ft*
 - [Elon Musk’s SpaceX wins Pentagon contract for satellite in Ukraine](8503ed5a-5ca2-4d34-8c69-66ae92fa80dd.md) · *technology*
@@ -97,14 +106,18 @@
 - [FirstFT: US Senate passes bill to end debt ceiling](c3b297c7-749a-41ed-801d-070c9f3be18e.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](034059ad-0528-4fce-90d6-15775185bb9b.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](12cd400c-e2b5-4665-b40a-d2b018f91fd7.md) · *ft*
+- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](259b8802-ab30-407b-9ffc-76e83180d6f8.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](2822af0a-2ac9-4f6a-966e-d3c3fb048211.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](2b7b7624-4751-4506-b3b1-44654e80095f.md) · *ft*
+- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](2bdace4e-cd11-49cc-9f8e-059045b13f7c.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](2cac8303-6a04-4a40-9120-b48955c6a73d.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](36413a62-0bcd-4b81-9120-fb5408d54c61.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](42bcd30d-7cab-45d2-bee0-8509bfb0701d.md) · *ft*
+- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](4346a5fa-f3f3-4155-b2f1-4fdd25d3f966.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](4f401049-3f50-4ee6-a171-aef107d9f957.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](4f505bf8-06cb-4c2e-8e3c-771c8f4addc6.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](64057743-0e24-43a4-891a-77834c968695.md) · *ft*
+- [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](762c9c63-5c75-44f8-9a0e-26439ee6635b.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](79f93a82-fff0-4587-aaaa-9395a2eff74d.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](8271a184-193d-428a-94d5-4fbc65e227b8.md) · *ft*
 - [Live news updates from June 2: US adds 339,000 jobs, US defence chief greets Chinese counterpart](82f38a17-5040-4705-a3ce-43fee759ec0f.md) · *ft*

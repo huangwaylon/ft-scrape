@@ -1,6 +1,6 @@
 # 2023-05-12
 
-174 articles · [May 2023](../README.md)
+177 articles · [May 2023](../README.md)
 
 - [Letter: There are alternatives to ripping up the ocean floor](e2d3000f-f25c-43b8-b76d-72a52f49ec56.md) · *ft*
 - [Letter: Graduates should be delivered ‘industry-ready’](5a9cb1e4-70fc-4514-a0bc-a68f9a655433.md) · *ft*
@@ -35,12 +35,14 @@
 - [How to add wings to your tracker portfolio](3dfdd5f7-e5ce-4916-a445-73cbc287a984.md) · *markets* (equities)
 - [Fire Island’s Boffo festival is putting queer artists front and centre](7cf80773-f380-430f-9975-7c27d2f024f7.md) · *ft*
 - [Collapsing social trust is driving American gun violence](3d5a52a8-9180-4e56-92f9-16dfe6d1f397.md) · *ft*
+- [Collector Sarah Arison: ‘There is a real intimidation barrier in the arts’](18111207-424b-43b4-ba9f-2ea5d62d2e1e.md) · *ft*
 - [Silverlens gallery offers stateside visibility to south-east Asian artists](59287850-4c0e-4a05-b1ee-182b9f054f2d.md) · *ft*
 - [How earthquake zone voters could sway Turkey’s election](76f152b9-67a2-4cfa-9e8e-aae4106cea20.md) · *ft*
 - [PwC races to contain widening Australian tax leak scandal](12bc9782-7370-48bb-aba6-6752e5c7e83a.md) · *ft*
 - [The tree, today’s most political of plants](2979dbca-8452-4f15-8c73-2bbf454f1270.md) · *ft*
 - [Green party: a guide to Zürich’s flourishing plant-based dining scene](c4bc6023-48b5-4680-82df-ae4b16483dbe.md) · *ft*
 - [Silver Lake’s playbook attracts scrutiny in Europe](f12213f7-f5d1-439a-89bd-6c713934d94a.md) · *technology*
+- [LA, Miami and Dallas stake their claim in the US art market](2464f662-e58e-42c8-8628-afa73c5c2cac.md) · *ft*
 - [The search for a better investment recipe](2a68c401-83f0-4a16-819a-fbd02624169d.md) · *markets* (equities)
 - [The six-billion-dollar man you've probably never heard of](e1e04d59-5de6-46bd-9daf-76d78f1821d5.md) · *alphaville* (markets)
 - [‘Stranded assets’: investors reckon with obsolete offices](b9fae82d-2612-4d24-971e-ef610d5c701a.md) · *markets*
@@ -76,6 +78,7 @@
 - [Sudanese generals agree to protect civilians after Jeddah talks](d0c244c4-4298-4467-80fa-0b46f01e1869.md) · *ft*
 - [Autonomy founder Mike Lynch extradited to US](4c933c58-b129-4b80-80e7-b198a9d9d5b5.md) · *technology*
 - [US stocks fall as consumers worry over economic outlook](f6d6d637-02c8-4a17-94af-eca35e76463e.md) · *markets* (equities)
+- [Demi Moore’s guide to Sun Valley, Idaho](2290907d-ce57-420d-af10-bf65bd17934d.md) · *ft*
 - [At home with Rose Hanbury and the Marquess of Cholmondeley](cb83f2aa-7f4c-4f35-a1cb-aa4affb82b6e.md) · *ft*
 - [Inflation and NHS waiting lists threaten Rishi Sunak’s five-pledge strategy](2982c4ce-6072-4808-a3d5-ecae4ca444b7.md) · *ft*
 - [The rewilding of Kate Moss](f1e0812b-463c-431d-9d6b-5728fc78c31b.md) · *ft*

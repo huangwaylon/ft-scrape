@@ -1,38 +1,120 @@
 # 2023-06-19
 
-34 articles · [June 2023](../README.md)
+116 articles · [June 2023](../README.md)
 
+- [Letter: Johnson’s intervention and Sir Evelyn’s forewarning](2115af26-93d0-4064-93f9-61dea0dc0b6b.md) · *ft*
+- [Letter: India’s present-day leaders should study this emperor](7a208884-9e09-4b5a-a558-a73f13ee921d.md) · *ft*
+- [China’s university entrance exam promotes Xi Jinping’s cult of personality](4570ab74-f5d8-4d00-9732-b91f29962155.md) · *ft*
 - [Letter: Why policy spillovers are Fed’s moral responsibility](b401bfdb-71ab-4b28-a17c-835f7f66e464.md) · *ft*
 - [Letter: Let’s focus on the future — the £1tn of DC pensions](98dfa3cb-9b64-48c1-b588-d52834115128.md) · *martin-wolf*
+- [Letter: Time to get behind UAE and its COP28 presidency](c52d1e19-5b70-4078-86c5-2fa9efdc32b3.md) · *ft*
 - [Letter: North Macedonia: the case for EU membership](4b10016b-ff69-4829-adff-b0f61a90403c.md) · *ft*
+- [Martin Wolf on saving democratic capitalism: epilogue](699e2412-2a45-4869-a308-867755060d88.md) · *martin-wolf*
+- [AstraZeneca could spin off China business](cbedb2a1-10b1-40ba-8ac0-157419a75f19.md) · *ft*
+- [BlackRock and JPMorgan help set up Ukraine reconstruction bank](3d6041fb-5747-4564-9874-691742aa52a2.md) · *ft*
+- [Trading teams at Crypto.com exchange raise conflict questions](b5d2bf4b-225c-4f30-9f1c-cbe8dc762fa8.md) · *markets*
 - [AstraZeneca could spin off China business](97d7bef8-3b5a-487f-960d-5a1f58458f88.md) · *ft*
+- [Odey’s collapse is only partial justice](a1336e28-485e-4ff4-9b0f-c3ea9e130942.md) · *markets*
+- [UK’s Leading Management Consultancies 2024: call for entries](84b08fe6-4d9a-4d9f-bb99-8abb27bdcaeb.md) · *ft*
+- [Can AI end the era of the fashion super-fake?](cc185a41-5d4c-4121-9adf-4230b8800b71.md) · *technology*
 - [Meddling with regulators’ duties is an unfortunate UK failing](2b6472bc-45d0-498b-8409-bdbb15ac0975.md) · *markets*
 - [Best summer books of 2023: Business](67fb4865-8913-4ae6-85a3-e60e28930fdd.md) · *ft*
+- [Sports deals cement Yasir Al-Rumayyan’s reputation at Saudi wealth fund](b896534f-86a0-40c9-885b-9c7d9ff72845.md) · *ft*
+- [The best Japanese restaurants in New York: an expat’s guide](0c070c76-5f66-4323-9c71-ba5e3af4a208.md) · *ft*
 - [Tate Modern’s Capturing the Moment tells the awkward story of what photography did to painting](e44b074f-6459-4163-b479-885fc2eb00fe.md) · *ft*
+- [Experimental gene therapy tests US system of fast-track drug approval](19d3aa5f-321b-4ec1-a620-6860ad089c55.md) · *ft*
+- [UN pushes EU to help fund Ukraine’s postwar clean-up](5d9c1751-ce62-4f65-9a3d-8f637c792fb1.md) · *ft*
+- [Dr Death review — truth-based drama that cuts deeper than its flippant title](d119de4f-6804-4bb8-9816-06d61d90c935.md) · *ft*
+- [France summons allies in challenge to German-led air defence plan](6fdcc9e6-969b-4f07-aaed-d3702790b926.md) · *ft*
+- [Best summer books of 2023: Environment](48432425-4ee6-43b7-806f-5ce972f22f41.md) · *ft*
+- [Xi Jinping’s dream of a Chinese military-industrial complex](6f388e4b-9c4e-4ca3-8040-49962f1e155d.md) · *ft*
 - [Elon Musk’s stormy Twitter takeover dissected in Flipping the Bird podcast — review](a26b1556-f9ea-479e-9d81-283f5d782e04.md) · *technology*
 - [Assets invested in global exchange traded funds hit record $10.32tn](23b3c88a-3e76-47c1-bda7-0e5bd53b03c6.md) · *markets* (equities)
 - [Best summer books of 2023: Audio books](cc872884-2955-4fcf-872e-0f3ccb7da22f.md) · *ft*
+- [Asset Management: A tale of two hedge funds](54d11dec-404b-4516-905e-165e2e609a9c.md) · *markets*
 - [Why Nato wants a plan, but not a date, for Ukraine’s membership bid](b7fa8854-3e44-44d2-baad-5d92e403ec1d.md) · *ft*
+- [FTAV’s further reading](6ba7959f-d4b8-4ad5-b5e0-c14ebe0bc2fc.md) · *alphaville*
+- [Letter: Wage inflation has uncomfortable echoes of ‘winter of discontent’](061e96ed-2b24-4164-a748-6b33dc4b2efe.md) · *ft*
+- [Xi Jinping sees ‘progress’ in China-US ties at meeting with Antony Blinken](900dcadf-3029-4528-87a3-63c21ec3a21d.md) · *ft*
+- [European stocks fall as healthcare and basic resources weigh on indices](e4050281-6988-44c3-91a1-049fad335665.md) · *markets* (equities)
+- [Defeat looms for Rishi Sunak as perfect Liberal Democrat by-election opportunity opens](9c42b212-70e3-4f80-9c58-4a3bd69441fc.md) · *ft*
 - [Two-year UK mortgage rate rises above 6%](a059277c-a78b-4531-b6bb-d99912974f8c.md) · *ft*
+- [British American Tobacco reshuffles board in strategy shift for new chief](bae12055-68cd-451c-a62c-47b08950337b.md) · *ft*
+- [Labour unveils renewable jobs fund to win back industrial heartlands](d43dc2c4-7dcd-463c-be19-0a112c609425.md) · *ft*
 - [EU deforestation law: root and branch reform is long overdue](49b48de4-439e-4da2-9b23-d7536e637e6c.md) · *lex*
+- [Odey Wealth tells customers it is ‘considering options’ for the business](89404e7e-b5a6-4d9a-bdde-9269237f29c2.md) · *markets*
+- [Best summer books of 2023: Technology](f452a6f3-78c1-4e8d-a70f-d9035fbda87d.md) · *technology*
+- [Lockheed ready to train Ukrainian pilots if Nato allies send F-16s to Kyiv](0c7bc222-f1cd-4751-8ff3-a7227d6863e5.md) · *ft*
+- [‘We can de-risk but not decouple’ from China, says Raytheon chief](d0b94966-d6fa-4042-a918-37e71eb7282e.md) · *ft*
+- [Socotra: rediscovering the ‘island abode of bliss’](37c1ce68-ea4e-4c97-978e-531c11bbbfb6.md) · *ft*
+- [Ukraine makes hard pitch for green reconstruction cash](435a7e86-f144-45d7-827c-79177ae9495c.md) · *markets*
+- [US homebuilders: new construction a rare bright spot in real estate gloom](af5f9490-660e-4eed-b17a-f8395902fee6.md) · *lex*
+- [EU energy ministers lash out at Polish effort to extend coal subsidies](ae78c716-81cc-4350-865c-0c32cf9e3494.md) · *ft*
+- [How green trade regulations help the strong and punish the weak](28b99d14-6c2b-4575-bf88-9ce1a55dcf82.md) · *ft*
 - [Europe has fallen behind America and the gap is growing](80ace07f-3acb-40cb-9960-8bb4a44fd8d9.md) · *ft*
+- [Visa/Mastercard: US market slow to diversify credit card processing](cd39458a-9d76-4ad1-84c3-800293fd161a.md) · *lex*
 - [The humble awning is ready for its time in the sun](9b2b6e80-d079-4724-abad-96cbaca01162.md) · *ft*
+- [Norway will not ‘shy away’ from green transition dilemmas, says PM](4f23b1d7-8b8b-4b1b-90cd-37c949e12117.md) · *ft*
+- [Israeli raid on West Bank city sparks intense battle with Palestinian militants](3950b52f-c3f9-4b8f-848b-eb20fe7621fb.md) · *ft*
+- [Irish neutrality no longer adds up](619652eb-6ae1-428d-ba75-532d3809d32e.md) · *ft*
 - [Other big UK business lobby groups refuse to attend meetings with CBI](19493bee-fb2d-49a3-bc01-89e859b2a4b6.md) · *ft*
+- [Chess: Magnus Carlsen campaigns to cement his legend](61de0346-e283-4604-aec2-45f7884dff05.md) · *ft*
+- [Amazon, Hilton and Starbucks to hire thousands of refugees across Europe](5742a29f-0c8e-44ab-aa5e-a90cbb56593f.md) · *ft*
 - [UK imposes sanctions on Syrian and Congolese officials accused of sexual violence](db7c82cc-a48e-4751-b862-96c9abf0669b.md) · *ft*
+- [Labour/Oil drilling ban: opposition’s plan encourages the wrong flows](7e85c189-4ef6-40f3-9ef3-e37316db9497.md) · *markets* (lex)
+- [Why organisations should sweat the small stuff](7c2c1055-6424-46b0-a313-22bc58a1f964.md) · *ft*
+- [Intel to double its investment in German semiconductor factories](05045524-4ca2-4b82-9412-680c164d4531.md) · *technology*
+- [Next raises profit forecast as salary rises and warm weather spur sales](eda6c20c-d2b8-47fa-b6d2-72f2ae92583b.md) · *ft*
+- [Airbus strikes record deal to sell 500 planes to India’s IndiGo](801133df-3bc8-4a98-8425-13d5c64fd235.md) · *ft*
 - [Boohoo calls for leadership shake-up at Revolution Beauty](7a5094da-6f26-42d5-8f73-aa7ad0e5db8f.md) · *ft*
+- [AstraZeneca/China: break-up deal would reflect necessity not choice](92092f54-62e0-4c32-82a8-c11bffe43d56.md) · *lex*
 - [Scottish government sets out plan for written constitution](0df5ac71-4dc8-4d94-b0a6-a13c9313652a.md) · *ft*
+- [UK focused too much on flu preparedness, Cameron tells Covid inquiry](1ff02f4f-8c70-4268-85b0-a1e099521d3e.md) · *ft*
+- [The great British mortgage squeeze](03835827-a804-41b2-95db-1b4bfa77218d.md) · *ft-view*
+- [Politicians wrestle with the reality of going green](944a4329-909f-49e0-aef5-20ef09cd29ca.md) · *ft*
+- [Inside the great stand-off between French activists and oil investors](3d59f07c-aafa-437f-abac-057f7913ef44.md) · *markets*
+- [UK and Pakistani businessmen aboard missing Titanic submersible](7c254f9c-0c5d-4694-92f6-c5407ca94c47.md) · *ft*
 - [UK military is struggling to recruit tech experts, says report](e8d0000b-6be8-4f2f-b7bc-20a76ab82dcd.md) · *technology*
+- [Marsh sued for $143mn over Greensill insurance](e844ade1-9f97-433f-bffb-d4bd36b497b4.md) · *ft*
 - [Budapest denies consular access to Ukrainian war prisoners](cc46cbb1-613f-4ddc-ad2b-5eb7bb05e1c5.md) · *ft*
 - [UK warned against being ‘overly reliant’ on Chinese EV batteries](9ce55666-91d6-4bb0-9fdf-4de7a8bedc43.md) · *ft*
 - [EU ministers deadlocked on reforms to electricity market](6e7e99ef-05dc-4a08-9ffc-7eb901ce0986.md) · *ft*
+- [UBS faces hit of hundreds of millions of dollars over Credit Suisse’s Archegos failings](a25bc840-c640-4cd3-bd45-4aeb2186ad08.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](026d128a-a4d9-4cfa-83ac-28be83587f3a.md) · *ft*
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](0c4c1c46-b549-45d1-b631-5529c4b680f4.md) · *ft*
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](29964d65-cc6b-4d61-86e0-c226233c8672.md) · *ft*
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](35ffbb68-111b-446a-ae35-cbaaf323ac9b.md) · *ft*
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](3f0b6792-12d2-4892-97d2-6e4808dc167a.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](45ef4431-4bee-4190-bdd0-1578da2ee331.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](4ff79692-31a8-49bb-ba42-be11d02ed11a.md) · *ft*
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](5448152f-94af-4dd2-83a9-ebdf0070030a.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](6361710a-a97d-4ec2-afe1-904820183da8.md) · *ft*
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](6c389db4-66cd-451e-b046-7eab37140d2a.md) · *ft*
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](6fb1d177-9ca3-470d-945c-b97f3c3be97f.md) · *ft*
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](7170d533-4428-4234-b300-a4c73eeade97.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](75fb1203-7782-4ed9-af6b-a09d69fe743d.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](800099a9-7206-4060-a251-2583b9b20ddd.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](87f1bee5-8444-4642-abd0-8111503bcc9b.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](88d0b35c-c884-4260-a043-4a2d2b26114e.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](8e914fc2-5818-465e-ab4e-779e072af240.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](93462102-11ac-4903-a52f-0ed5925e8626.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](99f0255e-e7d7-4f5c-9dd6-2432769b132a.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](9aaf8850-442c-4b32-9e6a-bebe5912d5d2.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](a311247c-7d25-47ba-9353-6489a8130201.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](a4f144ee-ecdd-49e6-9fe5-d179b9ce8555.md) · *ft*
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](aaf6acd1-98c6-49a0-bf7b-29523816d879.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](ac4a8818-d540-44cf-ab1c-bbd715bf71d4.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](ad2a90fb-3fcd-47dd-9da0-5ae68ba2ec07.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](b3cf4e21-617e-4ff0-a6a3-a7a1fc733359.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](bbea7fb9-966f-4347-904d-e67662188d2c.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](c17b3211-015b-49e7-a651-51d2d0f96e6e.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](c17d40be-99f9-4909-9de2-847d316a7ec4.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](c273701b-8446-478c-a806-20fee53a58f5.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](e0910cee-9ecc-4514-9fd7-abddc69695eb.md) · *ft*
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](e94191b3-22ac-4b60-bc1e-fdda46a245aa.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](ecae1493-094b-44b5-88ce-584a94537cab.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](eeca4ebe-358a-4045-813e-bdbc37e6bf13.md) · *ft*
+- [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](eed3c0ea-83b9-4e58-8548-503d1d602d02.md) · *ft*
 - [Live news updates from June 20: Hunter Biden to plead guilty, Missing titanic submersible has limited air supply left](f7b55848-2bc7-4850-be8f-8d3130d739ba.md) · *ft*
+- [Letter: Oil and gas job creation is benchmark for clean tech](9f60a5e8-5685-4b9a-bb2f-9862aeea30a6.md) · *ft*
+- [Partygate report finds PM Johnson deliberately misled parliament](581e28f5-8377-4f26-9650-190c7062803f.md) · *ft*
