@@ -1,5 +1,42 @@
 # 2023-03-17
 
-1 articles · [March 2023](../README.md)
+38 articles · [March 2023](../README.md)
 
+- [Art advisers seize on Asia’s booming markets](bc9469d2-e139-45a4-a28e-d7f4c0250d7c.md) · *ft*
+- [Letter: Schlein’s not a mother, but no less a woman for that](80166304-8e37-43b4-baae-2a7ddd7c862e.md) · *ft*
+- [Republicans urge White House to crack down on Russia-China nuclear co-operation](119b77ad-60b7-4a3f-9dd9-eecb57636e5e.md) · *ft*
+- [Ben Okri on poetry and politics. Plus: graffiti legend 10 Foot](ca48e4ce-b938-4979-a370-658487d34e9d.md) · *ft*
+- [Five exhibitions to put a spring in your step](cccee7b7-3209-4dcd-9a4e-7642fc09f3a8.md) · *ft*
+- [Wall Street banks rescue First Republic](99835e14-ef99-4509-8eb7-e402fbf1057e.md) · *ft*
+- [Deepfake ‘news’ videos ramp up misinformation in Venezuela](3a2b3d54-0954-443e-adef-073a4831cdbd.md) · *technology*
+- [Help, I dress like a British cliché](5d542b18-28ac-4047-9520-398e0ce68ad6.md) · *ft*
+- [Insurers/Prudential: smoke, mirrors and embedded values](414c54fb-5d5f-454d-8886-abc2b4f25f54.md) · *ft*
+- [SVB shows why we should worry about a ‘cool’ bank](08f13d17-bf01-4cb3-a4ee-c1651814c8bf.md) · *technology*
+- [EU climate agenda at risk after German pushback](64ecc598-fdf7-402a-9351-cd821a4ffc01.md) · *ft*
+- [The Anglosphere needs to learn to love apartment living](dca3f034-bfe8-4f21-bcdc-2b274053f0b5.md) · *ft*
+- [Banking goes back to the 1920s](598759cb-0777-4f12-840e-a873b1310f23.md) · *alphaville*
+- [Gilts are becoming munis and no-one seems to have noticed](c0eb7baf-9e77-431e-86c3-89bb0d6a2180.md) · *alphaville* (markets)
+- [Xi Jinping to visit Vladimir Putin in Russia next week](76e578d5-2983-4194-ad60-cb5a47ac6921.md) · *ft*
 - [Inside Politics: Stephen Bush analyses the Tory internal warfare and Sunak’s challengers](b7e2926b-eecc-4e6d-84b0-89b6c98a6b59.md) · *ft*
+- [FT Weekend Quiz solutions](cd419543-dffd-4706-9ab5-7482014f6a59.md) · *ft*
+- [Macron’s risky move on pensions: a gambit too far?](b76b258a-19f9-4b37-9ea1-d7f1d79ceb00.md) · *ft*
+- [HSBC and the City won this round — but hard work lies ahead](165b0a28-23ab-44e6-83f2-596dfd062270.md) · *markets*
+- [Ann Summers tycoon Jacqueline Gold dies](225cfd79-8405-456a-9597-6842e5aae4b2.md) · *ft*
+- [Baupost sues UK developer for breaking Royal Albert Dock ‘deal’](40c9ff3a-345b-4342-9186-5de5ab57637c.md) · *ft*
+- [Crypto to be added to self- assessment tax forms](95be907f-566e-4bd6-b341-654ae68260f0.md) · *markets*
+- [WHO urges China to share more data on possible Covid link to raccoon dogs](939ed85a-2d07-4e11-a3a9-8781f802174f.md) · *ft*
+- [Scottish Mortgage Investment Trust: board shake-up needed](bd00299d-978d-412c-97c8-c902cfbe707e.md) · *markets* (lex)
+- [War crimes court issues arrest warrant for Vladimir Putin](4e1a51ac-3996-43ab-b70a-483f1b4764a2.md) · *ft*
+- [Five stars for saxophonist Chris Potter at Ronnie Scott’s — review](c7b5f4ad-7f96-47d8-bfdf-896973650305.md) · *ft*
+- [Solar industry warns EU rules would hamper clean energy transition](2f876e67-8aa1-4776-a783-bcf5d5ea76eb.md) · *ft*
+- [‘Cracks starting to appear’: how the failure of SVB has rocked European banks](0ebbd142-c060-424b-9f94-056da06c95f6.md) · *ft*
+- [Banking crisis blurs central bank focus on inflation](02d89960-9c45-4de0-b740-3a70411901e7.md) · *ft*
+- [Path to independence ‘starts with respect’ for unionists, says SNP leadership candidate](17a1fffc-d820-49c5-a5a7-d588332dc10a.md) · *ft*
+- [LME finds bags of stones instead of nickel in metal warehouse](a8c4d8d5-7c81-4c54-a90a-9f3f60d1bdd2.md) · *markets*
+- [US regulators open to sharing losses to smooth sale of SVB and Signature](932a7c34-c6bf-40bb-9f9d-1d9100ee8ce2.md) · *markets*
+- [How Silicon Valley learnt to love the government](49f848f7-187f-422f-a4b6-eaa02b46734b.md) · *markets* (technology)
+- [Are banks on the edge of another 2008-style precipice?](b579e2b1-0b9c-49ec-ba28-6834a20b690d.md) · *markets* (technology)
+- [Stagnant UK living standards lay bare the challenge for Jeremy Hunt](85971473-d76a-48fb-ab03-efcad0829044.md) · *ft*
+- [Letter: China is the real driver for west’s embrace of dirigisme](15186232-3dcf-4df9-a55c-3814029d1142.md) · *ft*
+- [US lawmakers urge probe of Goldman’s role in Silicon Valley Bank failure](8941212b-85d6-4bbf-8990-a51e7e4db671.md) · *markets*
+- [The useful fuzziness of liberalism](ce06184e-d206-490b-87cf-ec64f6ac55c8.md) · *ft*

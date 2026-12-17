@@ -1,6 +1,6 @@
 # 2023-02-21
 
-111 articles · [February 2023](../README.md)
+121 articles · [February 2023](../README.md)
 
 - [Five of Hong Kong’s best sustainable restaurants](d9550d1e-e18c-4629-bd48-91a7c30dd6fd.md) · *ft*
 - [China no longer viable as world’s factory, says Kyocera](e21b6f97-3bbb-4223-9916-9f4ac5024953.md) · *technology*
@@ -28,6 +28,7 @@
 - [Vanguard chief defends decision to pull asset manager out of climate alliance](9dab65dd-64c8-40c0-ae6e-fac4689dcc77.md) · *markets*
 - [UK EV charging start-up raises new funds after Spac collapse](8280675b-c81a-425c-b113-8504f4705210.md) · *ft*
 - [Russia’s ‘second front’](5669548f-f0c0-4cc7-b9d7-131ab164639a.md) · *ft*
+- [Investment Masterclass: Stuart Kirk has ‘skin in the game’](ee3cf864-83fe-473d-aea7-ebc09474c0c0.md) · *ft*
 - [Further reading](682e2bf4-0e0c-4c27-acde-cd0decb2fc05.md) · *alphaville*
 - [Will 60/40 trip again?](86687f75-23ef-4051-8727-f9f91e5b9999.md) · *unhedged* (markets)
 - [HSBC boosts dividend to counter Ping An break-up pressure](b160778d-1431-45dd-8fa7-62751e3ef4ac.md) · *ft*
@@ -64,6 +65,7 @@
 - [Pharma: research is worthy of value seekers’ research](5dc16807-b18e-491f-97e6-2894494595de.md) · *lex*
 - [Artist Joan Mitchell’s foundation demands Louis Vuitton ditch ad campaign](c32e2932-a62f-4d3a-9739-e42678a5d925.md) · *ft*
 - [Sci-fi magazine swamped by AI-penned tales as fantasy gets real](4e9e3ccd-26b4-4502-91c0-ee33fee4db37.md) · *technology*
+- [US tech pay: investors will share adjusted pain from rejigs](1f2d574c-b18b-47c0-bd37-2a8678acfdd7.md) · *lex* (technology)
 - [Is an old sandwich shop the future of London’s art scene?](6ef6d65b-e970-40f2-8354-8960c31b10b1.md) · *ft*
 - [Energy industry fails to tackle methane emissions despite soaring profits, IEA says](913e65eb-4813-48d7-b735-41f1d54a3244.md) · *markets*
 - [Beating the Chicago chill](5216d936-7164-48b3-b501-72dc62a59c99.md) · *ft*
@@ -86,27 +88,35 @@
 - [Anti-ESG fund manager Vivek Ramaswamy files for US presidential run](7ae86320-67c2-4edf-a6f0-ff33070e0f3d.md) · *markets*
 - [McKinsey to cut up to 2,000 jobs in back-office restructuring](946d816b-7b67-4f39-94a9-41dd5cc45daa.md) · *ft*
 - [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](22691c26-831d-46ec-a00f-b27a4252ef46.md) · *ft*
+- [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](2b40bcae-6aef-473c-87e2-d797051458e7.md) · *ft*
 - [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](2d0045e2-16b7-45b1-ad6c-328199c7043b.md) · *ft*
 - [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](39a8f2dd-3237-4478-b523-1c94eb54cc21.md) · *ft*
+- [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](48e64e84-c59d-4d91-ab1e-1d977a81331d.md) · *ft*
 - [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](4a80223d-e760-4707-bb50-c6ce4a808e82.md) · *ft*
 - [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](4e53aa41-e792-4913-bb27-8bbe5e38ca38.md) · *ft*
 - [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](515f82d6-d32c-42c8-9685-3b9d495a20b3.md) · *ft*
 - [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](51b2b37f-68fb-402e-8ef2-73ba36c2b006.md) · *ft*
+- [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](55446ad5-8331-4c3e-93ec-720924e9e52e.md) · *ft*
 - [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](5ba9228f-0d4e-4ff4-8546-3cf7ad5b777b.md) · *ft*
 - [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](7200cd75-2e4a-45d2-a811-a19ff19a8f2e.md) · *ft*
 - [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](75168236-7c70-4f17-8baa-a4d9f69eec23.md) · *ft*
 - [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](7719e1b0-6586-4448-b046-0e4ab850eefd.md) · *ft*
 - [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](78afbf7f-30b5-4bce-8ef4-c8cfed389943.md) · *ft*
+- [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](7c09edc5-47e1-4071-9501-5d0b2ac4d736.md) · *ft*
 - [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](7faa02a3-703d-4a4e-943d-a4f2e55fb996.md) · *ft*
 - [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](851f9971-26fc-4ea3-bac8-bf1be5270fff.md) · *ft*
 - [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](8d1142e2-4501-4934-90af-86c2e70e5d13.md) · *ft*
+- [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](8d3174f2-8793-46e9-941e-22c74fa782b8.md) · *ft*
+- [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](904be04b-3edc-480c-8ec3-9fec8e15f85c.md) · *ft*
 - [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](969ec1af-a9a3-4ab4-9623-e4377de1e474.md) · *ft*
+- [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](98e2da07-a0e0-4789-9c15-de14a8e77ad0.md) · *ft*
 - [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](995aa67a-58e0-4f0e-8949-28d867ad4d28.md) · *ft*
 - [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](b44023ac-710f-4661-a7fa-91272b0f46ac.md) · *ft*
 - [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](b9b2b041-1123-4de4-b12f-15855c60ee88.md) · *ft*
 - [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](ba4cfe2f-2a82-402c-98e4-8446ce423a28.md) · *ft*
 - [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](c943e926-a875-4a08-ba77-0863297ca588.md) · *ft*
 - [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](cb9514ac-b0ca-4be3-8d06-ae7bac309d8b.md) · *ft*
+- [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](d4fd37a0-9469-4c54-9005-c1797183643b.md) · *ft*
 - [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](d582a3d2-6835-474d-8741-87de20ace5a7.md) · *ft*
 - [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](dcb3290b-cc14-406d-b7fc-6254f1cc6d4a.md) · *ft*
 - [Live news updates from February 22: Russia and China vow to ‘strengthen’ ties, Pioneer earns record profits](e43faf41-1cfe-4338-93a0-d7850337a4be.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-02-08
 
-142 articles · [February 2023](../README.md)
+158 articles · [February 2023](../README.md)
 
 - [Letter: Here’s an idea to recoup the cost of shadow work](d2b7bd5a-c5ef-4174-a45d-b3d5fce6e30d.md) · *ft*
 - [FT Crossword: Number 17,327](6e5a6715-0094-40db-8aa5-3cc9796a93a9.md) · *ft*
@@ -13,18 +13,23 @@
 - [Letter: Another cultural echo](44cea835-da9f-4604-8ed1-93060219cf01.md) · *ft*
 - [Rishi Sunak’s first cabinet reshuffle](cd08e46c-fd96-4ff9-b5e2-15c0c5beaed1.md) · *ft*
 - [Activision Blizzard chief says UK will lose out if it blocks Microsoft deal](3e128560-b400-471a-bc87-fd010794ee64.md) · *technology*
+- [Letter: War’s too important to be left to generals, FDR said](75f5f28f-999b-4e8c-b8e7-816ab3db0319.md) · *ft*
 - [Letter: Wiener warned about computers, but in 1950!](e9eb9c3e-660c-45cc-ad25-d090539bb55f.md) · *ft*
 - [Letter: It’s time to demystify university spinouts](39cdf5a0-2135-4732-9d85-54ba56bdcc1e.md) · *ft*
 - [Britain set to resume payments for army’s troubled armoured vehicle programme](1bc1d683-6074-4114-ad2d-5e01d7b9526c.md) · *ft*
 - [UK banks have rarely had it so good (and it won’t last)](ef38d5f7-c991-47c7-b6d6-7363da7c3302.md) · *ft*
+- [I have done the same job for years — how do I now move my career on?](b9ee6468-124c-44ae-8d63-5b800e3a5076.md) · *ft*
 - [Allure of abroad palls for Chinese MBA students](bb6cf04d-ee38-4829-bd85-5334aee042f3.md) · *ft*
 - [Inside Vermelho, Christian Louboutin’s new hotel](96953b84-6d82-4e13-b064-3a39ab72bf2a.md) · *ft*
 - [Adani scrambles to reassure investors](5c82da31-5976-4a43-b3f1-6b1374f84394.md) · *ft*
 - [The revenge of the incumbents](ec06ee85-eda6-4351-8c6a-f49056511858.md) · *technology*
+- [‘Dysfunctional’ Berlin holds rerun after election chaos](f3b1ef35-ac5e-4505-9ad7-3c23015f5e31.md) · *ft*
 - [Adani scrambles to reassure investors](d6797a05-a9a2-4e67-8073-6e2c4e0a102f.md) · *ft*
 - [Germany’s biggest value creators and destroyers](84b61e2f-9117-43e7-a77e-b065be86d162.md) · *ft*
 - [Fall in petrol use in gas-guzzling US heralds shift for global markets](aa1a291e-4293-4b8d-8e33-2b6da4664d35.md) · *markets*
+- [How Lula’s government plans to boost racial equality in Brazil](811fff50-a001-48fe-b42b-f84a3118a3bb.md) · *ft*
 - [Binance’s dominance of crypto trading grows after FTX collapse](1fb69ad6-0c1a-4ebd-b2ea-720dc422eeb7.md) · *markets*
+- [Should our son renounce his US citizenship to reduce tax liability?](f46ff763-369a-4aba-8254-e4175d58146e.md) · *ft*
 - [Credit Suisse at a make-or-break moment](4aed8f32-319a-4274-bf14-8d5b4d2a2c6f.md) · *ft*
 - [Peru unrest threatens copper supply](cc40d35c-5c04-4ffe-b604-601be5f0947f.md) · *markets*
 - [Spread of antibiotic resistance revives interest in bacteria-killing viruses](c6df6bc4-f87e-4adb-bc92-97985f031550.md) · *ft*
@@ -32,6 +37,7 @@
 - [Best new audio books — Rushdie’s mesmerising history of medieval India](49be01f5-6198-43d0-9ac7-ca8ed2fe1c6d.md) · *ft*
 - [Climate control — an Amy Hwang cartoon](b4c101b3-0070-4561-8c9e-e963dacb3cec.md) · *ft*
 - [Military briefing: what the west’s shifting red lines mean for Ukraine](47ff595b-7612-486f-b278-f877b30b37a9.md) · *ft*
+- [Ukraine war fallout benefits one of world’s biggest fertiliser groups](850d8c0a-a853-4b0e-aba3-d63d18ab0c93.md) · *markets*
 - [The Rijksmuseum’s Vermeer retrospective is momentous and dizzying](947c7463-88dd-4877-aaf5-0759002b4dd1.md) · *ft*
 - [European wind industry attacks ‘absurd’ Danish halt to approvals](b95220bb-650b-4e99-a688-3d36d53e9152.md) · *ft*
 - [Call for entries: Europe’s Leading Patent Law Firms 2023](b7d6e781-2f68-44ac-b282-83ea598c54f2.md) · *ft*
@@ -41,6 +47,7 @@
 - [The US dollar loses its crown](5bdffe23-787f-48d9-865e-6a50a9f52e3e.md) · *ft*
 - [The QuickBooks and the dead](e3ca0898-4f08-48a3-9588-1819ff61a62c.md) · *alphaville*
 - [Why the EU’s approach to migration is hardening as arrivals soar](f4f89949-c82c-401d-b97a-91f254ea7ce9.md) · *ft*
+- [IEA forecasts power sector set for 2025 ‘tipping point’ on emissions](2c4301bd-6ff7-408b-a8c4-dec6cfd7ad6c.md) · *ft*
 - [Erdoğan visits quake-hit area as Turkey-Syria death toll passes 11,000](1e60cf64-7ef5-4265-8f96-50eb7937e72c.md) · *ft*
 - [Further reading](65148c68-af28-4829-9d8e-7562247eed50.md) · *alphaville*
 - [Is everything the Fed’s fault?](74420aad-11a6-48f6-a772-55fa2c44aaa7.md) · *unhedged* (markets)
@@ -54,6 +61,7 @@
 - [Sunak has less to lose in Whitehall shake-up, but not much to gain](bff63b68-d41e-49fe-8ab0-b86672ec8606.md) · *ft*
 - [A New Power, Oxford review — truth and lies since the dawn of photography](0ed9dc64-8dc6-461d-b2f0-6d03843d6705.md) · *ft*
 - [Popeyes re-enters China to take on KFC in fried-chicken fight](f16d855f-6586-422f-8422-b77b4c914e6e.md) · *ft*
+- [Republicans grill ex-Twitter executives over handling of Hunter Biden story](6c2e7ebe-00e6-4cfa-a2fc-968c641bed53.md) · *technology*
 - [US equities slide as investors turn cautious on outlook for interest rates](1eb8ac84-ce04-4f7e-9d55-937fbc34b72d.md) · *markets* (equities)
 - [Hiring spree dents profits at payments group Adyen](dc4d1699-f74e-493c-9cc7-f5bc345a323e.md) · *technology*
 - [Games industry forced to focus on hit titles in response to weak sales](f157a3dd-f593-4302-a81a-6b958783a5f3.md) · *technology*
@@ -61,8 +69,10 @@
 - [Prune, amaretti and apple tart — a Rowley Leigh recipe](313b0b71-d129-4419-a46a-99354ebd91b5.md) · *ft*
 - [Pirate Enlightenment by David Graeber — sea battles and radical social experiments](7778f497-2004-404e-8844-e82aab10a6d8.md) · *ft*
 - [San Francisco’s drug and homeless crises can’t go on](2303b5ea-bf0f-4193-ae06-ca785a516fff.md) · *ft*
+- [Equinor makes record $75bn profit during energy crisis](0f87e1b6-d46a-4f25-a903-eaafc092f9e7.md) · *markets*
 - [UK housebuilders rally after Barratt flags ‘early signs of improvement’](5d4fc77f-ce5c-429f-a90d-1bdc0416bb9a.md) · *ft*
 - [Wall Street finds it easier to raise money despite rising interest rates](66f6ab7b-3217-4406-9db2-c28cec46ab41.md) · *markets*
+- [Why BP’s Bernard Looney changed his tune](ec2918ab-d144-488d-ba66-e92137181362.md) · *markets*
 - [Sunak is haunted by Tory ghosts and fantasies of cake](e7d7d5e3-1315-4495-a74b-52661f71f0ef.md) · *ft*
 - [Speedy Hire launches probe into £20mn of missing equipment](c59952c6-ac49-428b-a3ab-b8a71a07588f.md) · *ft*
 - [UK regulator deals blow to Microsoft’s $75bn Activision deal](bd046e02-c15d-4f76-a631-be5bd342f4da.md) · *markets* (technology)
@@ -112,13 +122,17 @@
 - [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](117df687-68c0-420b-8012-14995cc0dd28.md) · *ft*
 - [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](1c185f11-efd5-4f07-9053-c15ab1f9ce80.md) · *ft*
 - [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](2444fa83-ab4e-46e5-8c62-54d24a71e3aa.md) · *ft*
+- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](2541e737-3aa7-43f5-8cd8-0b6f7f7609e6.md) · *ft*
 - [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](293d3b98-77a7-4d79-a1d5-ac762bbca321.md) · *ft*
+- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](2af2bb4f-a3dd-4e25-aef7-483df8917c3c.md) · *ft*
 - [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](36d40665-a81a-4c3d-b36a-8bdb5bd758af.md) · *ft*
 - [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](3d5475a1-8bde-4de5-8b80-56e1b2f0e7b6.md) · *ft*
 - [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](3f021df1-4381-4b57-9f1d-60cea4f892ad.md) · *ft*
 - [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](3f296d5f-fd29-4632-8f7c-4af5f236766e.md) · *ft*
 - [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](3fe0c27c-00d2-4e00-b61c-c2149b0c31e6.md) · *ft*
+- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](4a43b40b-c6a3-4596-a59c-c7f484ab2b18.md) · *ft*
 - [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](4d7b5cf0-2850-40ea-98bb-a7006abbc976.md) · *ft*
+- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](4f4e0e42-a6b1-4c17-bce0-c2786d8dd000.md) · *ft*
 - [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](5c8533b7-592c-409f-bd49-156848419a6a.md) · *ft*
 - [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](762405b6-6520-4bcf-a29c-029af294ce92.md) · *ft*
 - [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](849dee5b-19cc-4cfd-8f82-b9b05ba996e8.md) · *ft*
@@ -139,7 +153,9 @@
 - [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](c5979709-57a6-429d-b25e-1e4d06a06337.md) · *ft*
 - [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](ca104755-dbb8-40c1-95b2-2d5c772ce59e.md) · *ft*
 - [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](caed554f-020c-44a8-ab2b-354c719fe168.md) · *ft*
+- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](d4e40168-9411-4842-aeb7-21fbfe88ff01.md) · *ft*
 - [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](d7727ad1-d0a5-4b1c-9ba2-a08f587ed9d1.md) · *ft*
+- [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](e0487f05-8d8c-421d-b709-ea343e65ca79.md) · *ft*
 - [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](e4f778d3-753d-4d60-8403-736c77c5f89d.md) · *ft*
 - [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](e67f0dbf-ecaa-4be9-9bfc-c5c4369b22a7.md) · *ft*
 - [Live news updates from February 9: Peltz ends Disney proxy fight, Adidas faces potential €700mn loss](e70d8a6e-a836-4c00-9a3c-f5ce38865cfa.md) · *ft*

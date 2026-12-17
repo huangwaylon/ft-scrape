@@ -1,40 +1,125 @@
 # 2023-03-06
 
-36 articles · [March 2023](../README.md)
+121 articles · [March 2023](../README.md)
 
 - [FT Crossword: Number 17,350](17d29334-8e82-4752-8bb2-9149513f269b.md) · *ft*
+- [UK businesses urge energy watchdog to act on suppliers’ bad behaviour](3b87d360-7bc5-4462-98e9-8ccd157b73d6.md) · *ft*
 - [Australia regulator explores rule change over pensions fraud risk](1a0db73e-f809-4f08-9dda-85317e69ff1e.md) · *technology*
+- [Melbourne’s top restaurants for power dining](4b62278c-89d5-4d99-a5ff-741847034ab9.md) · *ft*
+- [Hong Kong political elite pressed to give up western passports](be0ac1d9-4cd4-4d0e-ad9e-04e5a19b5a88.md) · *ft*
+- [Letter: Why a long war might not be in Russia’s best interest](93e68bfe-8455-4b70-a6ae-d53edb52b6cf.md) · *martin-wolf*
 - [Letter: A question I had 30 years ago still seems relevant](69383f9d-050c-41ce-aee1-b8837e2373bc.md) · *ft*
+- [Letter: Those whom the gods wish to destroy . . .](87783835-00ea-49e9-95a3-2f9cfdf4f7e7.md) · *ft*
 - [Letter: Here’s another lens to view the cultural left’s fortunes](060fe50a-1f78-4114-96b7-0230dbe5680b.md) · *ft*
 - [Letter: It’s time the retail investor narrative matched reality](3dea4151-0d8a-43e3-b389-503467dfcde9.md) · *ft*
 - [Letter: The IP debate from Shakespeare to Zappa](b753b097-a95c-4e46-a811-bc529efeed78.md) · *ft*
+- [Liberty Global plays down EU hopes of cross-border telecoms deals](ee262b71-4d26-42d9-a25d-6c9b6afc9dfc.md) · *ft*
+- [UK risks wasting huge wind power opportunity, energy boss warns](89ca2e5a-07e1-40d8-8994-48527f996f02.md) · *ft*
+- [German banks accused of short-changing savers with low rates](0b185970-c99d-4a5a-9e84-9dfa98c9bea9.md) · *ft*
+- [Vote on your 2023 Oscars favourites](8ac22db5-b3aa-49ad-95cf-7e445afebb89.md) · *ft*
+- [Becoming Frida Kahlo TV review — new BBC series paints a rich inner life](a3f4d847-c5fe-4e82-aaf5-f793d8f41e59.md) · *ft*
+- [Quarter of funds for UK levelling-up projects goes unspent](bcf0a0d0-5387-4c46-b549-877c239bd1c8.md) · *ft*
+- [Didier William: artist who gouges deep into his heritage](f04660af-a543-4741-8ecf-1f23f1c8a51b.md) · *ft*
+- [Swiss fund manager GAM rushes to find buyer before results](5932e7ed-3d99-4780-a7ee-7863a7da6d1a.md) · *markets*
 - [Russia and Iran hesitate over co-operation as west warns of costs](b9361eae-5b05-4c17-8c59-7fb11e2579fe.md) · *ft*
+- [UK prosecutions of tax evasion enablers drop by 80 per cent](2b571f7c-6ba5-489f-9450-ac952be9e27d.md) · *ft*
+- [Beware the European optimism trap](d9b45e5a-12a1-4674-b7e5-ea630c1e2cf8.md) · *markets* (equities)
 - [Global minimum tax could eat up US green subsidies, say companies](ad60e9e6-cd60-4613-9298-636e053ebb4b.md) · *ft*
+- [Is London’s property market an inheritocracy? FT readers respond](fa292864-c130-4685-839b-1525fbc73bb7.md) · *ft*
+- [How Citadel harnessed the weather to claim hedge fund crown](d92e7f30-b4da-48b2-8fff-fd59fda751e1.md) · *markets*
+- [Real men wear massive checks](73ad9617-ae68-4b06-8ad8-11d6a4b4b36f.md) · *ft*
+- [Fear of ratings downgrades puts companies off debt-driven deals](e0c66ffb-ac0c-417d-b6aa-067fcc05fff4.md) · *markets*
+- [America is toppling the EU from its regulatory throne](ed66a361-58a6-46e9-96c5-43a38f10ac15.md) · *markets*
+- [Why Britcoin would be taking a liberty](4b4a8bf5-b8f4-44b7-aa75-fa2e4fcb808a.md) · *markets*
+- [Iraq, 20 years on](522267f8-5aa3-46bb-b0f3-787b446946d7.md) · *ft*
+- [To split or not to split: EY confronts the question](443cea94-8ded-45fc-93df-8b09a750728d.md) · *ft*
+- [China’s military spending to outpace economic growth](55465d76-6cbd-443e-bfcd-f7af69a03697.md) · *markets*
+- [Law firm DLA Piper poaches data scientists to capitalise on AI boom](f76ba42e-3473-466f-b10e-1e780fd388ab.md) · *technology*
+- [China’s military spending to outpace economic growth](21caeba8-62a0-4ac9-b78a-2d7e910d4694.md) · *ft*
+- [Why Germany has blocked the road to banning EU combustion engines](e146a91e-2a96-4f53-bb18-b080eccd5ba3.md) · *ft*
+- [Eurozone break-evens do what now?](730b4162-05f5-4448-ab21-fef8009d6f5c.md) · *alphaville*
+- [US hails South Korea and Japan for plan to compensate forced labour victims](d0457d3a-2236-41da-80b6-c5147cd30e32.md) · *ft*
+- [Will the Fed scrap 2 per cent?](7a996a63-6502-4bd7-927d-ebe8118f7132.md) · *unhedged*
+- [FTAV’s further reading](70ce1259-8905-4e50-82fd-1fde9b05a3f1.md) · *alphaville*
+- [UBS chief Ralph Hamers’ pay jumps 11% but overall bonus pool falls](23cc973b-49c3-4ba6-aa97-08233e0f771b.md) · *ft*
 - [Estonia’s prime minister wins landslide election victory](4b1d7344-2f55-482b-9320-b20e586feba5.md) · *ft*
+- [WANdisco plans to add a US listing](65426ca3-a95e-4644-ab22-81f2dacf7cf5.md) · *markets* (technology)
 - [US blue-chips cling to gains as traders await interest rate hints](a1b42495-dc41-49b2-949c-957aa8d32bc7.md) · *markets* (equities)
 - [Chronicle of an oil shock foretold](86d18c3f-fe91-46c5-bf3c-732e6ff0e837.md) · *alphaville* (markets)
+- [UK construction hits highest growth rate in 9 months](0b9ac71a-f1fd-42a1-b117-1c57b8f4f49c.md) · *ft*
 - [If a tree doesn’t fall in a forest, should Gabon get paid?](010b2d2d-cdbb-4f67-86f9-149cbcc88632.md) · *ft*
 - [CBI boss Tony Danker to step aside amid conduct probe](0e01d798-ad8c-4661-8b5a-e0cb42ac3546.md) · *ft*
+- [Seattle Opera’s A Thousand Splendid Suns — labour of love finally reaches the stage](6c331ecb-d002-4d72-8b4f-12a8de5fe0bc.md) · *ft*
 - [Local borrowing that’s not enough to stop a global debt crisis](ae73d014-6aaf-4483-85a1-a5fabf2b5876.md) · *ft*
+- [China has a fateful choice to make on Ukraine](30a10c99-fb05-4453-a058-fc4620f161ca.md) · *ft*
+- [Chess: English amateur defeats Ukrainian champion in style](b7603b54-c5cf-4374-8ef7-66357c2d61f0.md) · *ft*
 - [China defence: Taiwan tensions lift arms makers as economy slows](930478b9-d9f0-4323-9231-50ad04036b07.md) · *lex*
+- [Boeing and Airbus join forces in bid for £1bn UK helicopter contract](1dce2785-86e5-45e4-bebf-efec568f1d13.md) · *ft*
+- [New York to investors: drop dead](569d6b91-9d23-41df-a125-532409370986.md) · *alphaville* (markets)
 - [Can Balenciaga change the narrative?](225ceee1-565c-4431-8ddc-9a06650ef43a.md) · *ft*
+- [How to think about Biden’s first two years](3eb247a4-2ca1-4a67-80d2-e473307ee211.md) · *ft*
+- [Greek prime minister under mounting pressure over handling of train crash](790af6e9-036b-48ef-9638-ceeb0ad02965.md) · *ft*
 - [Bakhmut retreat would be no ‘setback’ for Ukraine, says US](b972701d-4165-48bc-8d7f-e737a3831ac0.md) · *ft*
 - [Why don’t Beazley’s numbers add up?](719d1540-ec6a-4dd9-a7a9-f222cd4389f4.md) · *alphaville*
 - [Italy launches money-laundering probe into ‘Qatargate’ associates](20731fa0-3690-4831-8187-04010f55cb26.md) · *ft*
+- [Telegraph owners dragged into Frederick Barclay’s court battle with ex-wife](e9bc569e-c304-42d8-89a6-b01b6bafcb00.md) · *ft*
+- [Speaker Kevin McCarthy to meet Taiwan’s president in US to avoid China’s ire](69b627fc-ab7f-4b19-9ea3-5c308d81c6ef.md) · *ft*
 - [Intel: Chips Act subsidies may impede a return to former glory](8a6f627f-ab8a-4591-9a7a-9c45ff54262a.md) · *lex* (technology)
 - [US defence secretary warns of ‘unthinkable’ Iran-Russia military ties](287e9199-896f-43e4-9437-25f75c833c25.md) · *ft*
+- [Home Reit: ESG flag of convenience distracted from subsidence risk](6df6faa3-a90c-41c6-a668-24f317ef06f7.md) · *markets* (lex)
+- [Have we reached peak Keith Haring?](2605aa4c-780f-4dfe-aaf7-48b16d57ba9c.md) · *ft*
+- [General Atlantic, IHC and Abu Dhabi fund team up on investment firm](01158d67-5ffe-41b7-88c2-54a3cba91f28.md) · *ft*
+- [Make wellbeing central to public policy](d84cdee2-a7f7-4eb1-b812-4bfbd5e8499d.md) · *ft*
+- [A blueprint for central bank intervention](fc8d111e-2f7c-4145-922c-74af6dd4c6d3.md) · *alphaville* (markets)
 - [There’s a new US national security obsession — biotech](cb9cd845-e9b0-4243-97f3-c315dac11fb4.md) · *technology*
 - [NHS consultants back strike action in absence of ‘serious proposals’](589b6127-60a9-4e73-8484-f028f3ba030d.md) · *ft*
+- [DUP panel to review Northern Ireland Brexit deal by end of March](25d4f9f0-dd10-4354-85e9-7efbcb3d5705.md) · *ft*
+- [Tesla cuts prices of some electric vehicles for a second time](7802b9fe-40c7-4365-84a2-7b62e12a0102.md) · *ft*
+- [Activist investor threatens to push for removal of The Restaurant Group boss](3472725b-098f-411a-976f-a559222d381f.md) · *ft*
+- [SAP/Qualtrics: valuation is a victim of market history in the making](a50f7927-4d70-48d2-9637-86c60e427782.md) · *markets* (lex, technology)
+- [It is time for a UK-wide growth strategy](c237d9fa-ffa2-47d2-b6ea-c627bf80ddfd.md) · *ft-view*
+- [Rishi Sunak to reveal plan to remove migrants arriving in small boats](41e25fcc-256e-4a6a-a813-91037f581174.md) · *ft*
 - [ENRC seeks £21mn in legal costs from SFO and Dechert in dispute over fraud probe](8201b127-46e8-4fec-97a5-c95e145f41e6.md) · *ft*
 - [Ramaphosa names new electricity minister in battle to beat power cuts](c549d514-2e27-4c26-b059-fe2e8aae3dfd.md) · *ft*
+- [Gunvor chief says loss of Russian gas will cement US export role](3c52d282-34d1-4926-8046-e4e503018bca.md) · *markets*
 - [UK’s top civil servant Simon Case considers early exit after WhatsApp pressure](028f619b-890a-4179-8a04-fd54db55c0ee.md) · *ft*
+- [Chinese companies choose Switzerland over US and UK to raise money overseas](8bca0a24-0ebb-420e-bc65-447f924c3e23.md) · *markets* (equities)
+- [FTX’s trading affiliate Alameda sues Grayscale over crypto investments](63f0aa40-b640-4f4b-94ad-d420c40bf9b2.md) · *markets*
+- [Adnoc and Gunvor deal talks reach impasse](71277b55-a298-4f63-9a90-3e0e016ff586.md) · *markets*
+- [FirstFT: China warns of clash with the US](185527b9-35af-4d91-b425-e5143b9e9992.md) · *markets*
+- [Labour party to review Britain’s business tax regime](989d5a16-0b5f-4c5d-b401-9951e802a0fb.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](0022fc78-fa8d-412a-b0b3-7abb153c65e7.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](0727c9c8-637f-4c26-85fe-06cc36a011e4.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](0f49b9f4-9751-4d6f-8816-a44cab4c8e48.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](182b7406-1b72-4ab0-abc4-98b9edb6318b.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](1aa1cddd-8468-433f-97e3-2d335e768af9.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](23e1079c-0ee9-45f2-be2b-3e88d9dbe9f6.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](2af230de-ae80-4efa-8b2a-8ad909509083.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](2e5cf3bc-385e-4e8c-a6c6-021798fd29ce.md) · *ft*
 - [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](54e48ddc-48ea-4aa9-8526-fa5fcb5041d4.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](5754b9cd-586d-4e5c-aa58-c9e637bfeb14.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](7238e995-1290-4f83-b04b-8c2358364705.md) · *ft*
 - [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](7bfaab61-ff2e-43a0-b540-08b5248e025e.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](81c0bb50-cfc5-4d3e-be22-4712c4fbecb9.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](83ab3a73-433d-4a11-8242-44bead417463.md) · *ft*
 - [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](83ee5841-4cc0-49fc-b8de-e9f682f7db0a.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](8a5f1905-9679-4590-8676-617c55c2b38d.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](9489a554-e0ef-4cb4-88c9-c2e7190c73e4.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](9a4e531c-75ae-4368-91db-d2e71fbfb052.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](9b0b7ecb-8a2d-478e-b38d-ffb81ccccaeb.md) · *ft*
 - [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](9e921be9-4d7f-4f39-b61a-a19123d6d95f.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](aaff47d9-373c-4a86-8e94-cac5ef09aa31.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](ad248710-ae9b-4d8d-84ca-e6dc8746fea2.md) · *ft*
 - [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](b0293b33-af31-4607-9339-d1c4b0765f04.md) · *ft*
 - [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](b2b9c6b5-f657-4e1b-ac13-d3b342d88e2f.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](c6495281-0a05-4741-8d4e-80221a61334a.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](c740333c-977b-4a4a-bb74-46ea69894b40.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](cad1670f-c267-427c-b2e0-31aa39931e35.md) · *ft*
 - [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](d75b567e-509c-450c-87b7-a8210388296f.md) · *ft*
 - [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](dacbea24-e6c0-4e51-852a-1d937f070507.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](db528c83-9fed-4ce7-bef9-f8744733c614.md) · *ft*
 - [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](f9b46b20-d151-4653-862d-a6a5daccf26d.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](fbca3c1f-261c-4f1f-a700-795ec60db927.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](fc3df42f-e8b2-431b-b2df-49801477d387.md) · *ft*
 - [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](fd7f35ff-7cb2-4192-bc75-cd79f9df2501.md) · *ft*
+- [Live news updates from March 7: Powell takes a hawkish note, Ukraine denies sabotaging Nord Stream](fe7c3834-05e8-49aa-b5a9-79a9d8b4608e.md) · *ft*

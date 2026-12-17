@@ -1,6 +1,6 @@
 # 2023-02-02
 
-121 articles · [February 2023](../README.md)
+139 articles · [February 2023](../README.md)
 
 - [FT Crossword: Number 17,322](bc637efb-abf5-4322-8a2d-875e5d7d7476.md) · *ft*
 - [Beware the great battery industry fallacy](b9a71f90-d28b-4330-adcc-54ca72847ee5.md) · *ft*
@@ -11,6 +11,7 @@
 - [Letter: Try starting meetings with a prayer — I recommend it](b9def745-e025-47fd-8536-b52b84df8ef2.md) · *ft*
 - [Letter: How France’s fighter jet fillip can bolster Zelenskyy](61b67fd6-084e-45b7-9c80-d1b9026e12d5.md) · *ft*
 - [Letter: AI in the right hands can end the scourge of fake news](0c51535f-6ad1-44c9-b6d2-3701c763abae.md) · *ft*
+- [Margot Henderson: ‘I’ve always had fantasies about opening a pub in the countryside’](1133b1be-7147-4209-ad37-90199889d42a.md) · *ft*
 - [How to fix our flawed democracies](553055c9-3690-413c-be77-07746daa9fac.md) · *ft*
 - [Federal Reserve slows pace of rate rises](5a7ac998-c073-4b89-bdb3-5d10f97a5773.md) · *technology*
 - [Australia to replace British monarch on banknotes](3b7e2033-8acf-4951-8cff-2d511329e7a1.md) · *markets*
@@ -22,26 +23,35 @@
 - [The EU will struggle to de-risk its trade with China](5d2a4f26-e9fd-4aaa-9330-7a6139c24c63.md) · *ft*
 - [How the US fell out of love with flying](4341f119-09e4-4644-ab6f-fac585040358.md) · *ft*
 - [New York property tycoon to give worn-out offices ‘back to the bank’](60a67e2b-8f2c-4ca5-af47-efba143b8236.md) · *ft*
+- [Lemons Lemons Lemons Lemons Lemons is an ingenious, absurdist romcom — review](2b9fdb79-a71d-4844-a579-c17a4cffc278.md) · *ft*
 - [How refugees in a UK internment camp put on WWII’s unlikeliest musical](91535782-fa67-44ef-90fb-4f094b1419fb.md) · *ft*
+- [Viktor Orbán comes under Nato scrutiny over purge of Hungarian military’s top brass](95cd008e-f5e6-4f36-a440-88113cb49db3.md) · *ft*
 - [Inkulinati video game review — mischief with monsters in the margins](65daa511-0eb9-4e27-ac71-c7e297dccb52.md) · *ft*
 - [White House optimistic on tech sharing for Aukus security pact](51d4d996-8adf-497a-a07b-b257067d0739.md) · *technology*
 - [Matthews Asia plans to convert $80mn Korea Fund to an ETF](2c9af9b5-89c9-4982-86f5-d11540264c79.md) · *markets*
 - [Economists detect dovish undertones from ‘more optimistic’ Jay Powell](5ffabb5f-4664-4cad-9e93-b09923acaced.md) · *ft*
 - [From marijuana to the metaverse: specialised ETFs underperform](48fd0fd2-f12c-43ac-93f4-a25074fcb35f.md) · *markets*
 - [Battle of Bakhmut nears tipping point as Russia intensifies offensive](0bfe39c1-6d68-4e72-9fe2-9f54b7efa2bd.md) · *ft*
+- [Military briefing: does Ukraine need western fighter jets?](bdcba1a3-9c25-445e-9885-cf6f0b126b7f.md) · *ft*
+- [Dealmakers tackle rising rates with new pitch: take the debt with you](a9279ab6-d0f1-4385-a086-425c262a674e.md) · *markets*
 - [Adani empire rattled by cancelled share sale](838997ef-d400-4b45-8088-f4cb05d96636.md) · *markets* (equities)
 - [Gautam Adani defends ‘robust’ business as stock losses reach $100bn](bce10585-b77e-4b0a-ba0a-f5f1d63580b3.md) · *ft*
 - [Why Finland frets over Turkey’s threat to split its Nato bid from Sweden](9d5adf43-027d-4535-89b3-1224b3902452.md) · *ft*
+- [Is the Fed ignoring market risk?](a40baecd-6ba7-465a-9661-017cb17d0bf1.md) · *unhedged* (markets, equities)
 - [Nobody expects the Spanish arbitration](c7f12d55-2d54-4b87-ae28-65f080f63c29.md) · *alphaville*
 - [Deutsche Bank delays buyback decision as annual profits hit 15-year high](a739a338-997d-4b9a-9aef-dc1bce962065.md) · *ft*
 - [The auto industry’s tech shift speeds up](55572d77-8d36-4a1d-8cf1-1e05add18d9b.md) · *technology*
 - [Shell profits more than double to record $40bn](b929ba6f-9e89-44f1-8f82-a12660bbc2ba.md) · *markets*
 - [Publicis forecasts revenue growth despite gloomy outlook](25f225d9-4bef-4281-a13b-4bd4e9962ddd.md) · *ft*
+- [Further reading](2fc842be-7368-4c75-954c-dbb98c88ed22.md) · *alphaville*
+- [Nasdaq closes 3.3% higher as investors bet rates are close to peak levels](437a0434-7527-471d-bb9d-b5ac7d308886.md) · *markets* (equities)
 - [Dominic Raab affair: Labour’s stick to dent Rishi Sunak’s ratings further](ea718a23-e62c-4263-93d6-bca6b085cf09.md) · *ft*
+- [Heathrow boss John Holland-Kaye to step down after 9 years in charge](328ea10f-4888-4098-bf32-ca67140f20f5.md) · *ft*
 - [Philippines grants US access to four military bases](a82c85ff-4e00-499f-8fde-214988660cab.md) · *ft*
 - [Sony ‘obsessed with growth’ as new president appointed](50794294-bf67-4a74-bbf9-dc05b617a9ae.md) · *technology*
 - [Meta: taking spending back to reality](06b0839c-9b6a-4239-acb7-b2c1baa19812.md) · *lex* (technology)
 - [Peel Hunt agrees deal with rivals to launch RetailBook platform](7519ae54-70e2-4972-ba40-35796e5963ed.md) · *markets*
+- [#EUROBOOM](1e1213a4-69ba-4306-b54f-88fe78e269b1.md) · *alphaville* (markets, equities)
 - [The bad news in the good economic news](469dc33c-4ac6-4696-9cd4-a9d9212cf023.md) · *martin-wolf*
 - [Jugemu, Soho: ‘The best Japanese food in London’ — restaurant review](c249de34-c50f-4411-85a6-225f83fb4d11.md) · *ft*
 - [Retiring at 62? The French have it absolutely right](c1726070-f194-4ad3-8adb-4f0b8fde8391.md) · *ft*
@@ -50,14 +60,19 @@
 - [Carmen, English National Opera review — red-hot revival with fiery singing](98303335-ae3d-41d4-978b-7eb6c88039b2.md) · *ft*
 - [Still Pictures — Janet Malcolm turns the lens on herself](5ff9e63d-d244-4ea6-bc55-e249d1ac61ab.md) · *ft*
 - [Singer Weyes Blood: ‘I’m very typical in fetishising the past. It’s a millennial thing’](85e54a10-69f8-4fbd-816b-33f6913c4dc3.md) · *ft*
+- [Jo Johnson quits as director of UK firm with Adani ties](1a5b9a81-c691-4382-a898-0a5ca15c11b4.md) · *ft*
 - [Jo Johnson, the investment bank and the Adani allegations](5c2c187e-f6dd-4db5-a107-127e11486ce0.md) · *alphaville*
 - [Bank of England raises interest rates by 0.5 percentage points to 4%](6cdb0eaa-0420-41c5-b00c-4514a602346e.md) · *ft*
+- [A changing, weakened Israel should worry everyone](bef33a6d-b108-4e5f-a1aa-7ede50a81216.md) · *ft*
 - [Ferrari raises outlook after record-breaking 2022](e3148243-5a72-4521-93f5-583c0ef0649f.md) · *ft*
 - [Stocks and bonds soar as investors bet that rates are close to peak](596d269c-8ba3-495f-93c5-1af160374da8.md) · *ft*
 - [OK boomer, you’re more generous than we thought](5c482689-76a7-4a62-b042-acd4b4aaecf4.md) · *ft*
 - [US police receive less training than plumbers](0ec78d2e-9a3b-403b-9d5a-fc68c2804e1f.md) · *ft*
+- [China brokerages: easier, faster listings boost earnings outlook](335d4bc6-1737-42b1-bfe5-9bc0a97f8d67.md) · *markets* (equities, lex)
 - [EU officials praise Ukraine for anti-graft raids](53d688ca-482f-41e4-b6a7-7d24a416a9f4.md) · *ft*
 - [US Democrats face dilemma over drilling](5dcb17fb-1044-403f-9590-b85fc6973b0a.md) · *markets*
+- [JD Sports to open up to 1,750 shops over next five years](b9c1a3cc-17f8-4637-a7d7-729f75134a1f.md) · *ft*
+- [Mattress retailers: business hit by sagging demand](ab35d777-4b99-4fa4-a68c-f8485ab72ad1.md) · *lex*
 - [Ukrainian troops to start training on Leopard 2 tanks next week](f7704b8d-eca3-4d32-82d8-6b188607844f.md) · *ft*
 - [The North Will Rise Again by Alex Niven — phoenix rising](d8a2b07b-5a14-497e-bfd7-398bea4906ad.md) · *ft*
 - [Antony Blinken to meet Xi Jinping in first visit to China by a Biden cabinet secretary](663bcc8f-1d44-4131-a9e5-43aeb02a79dc.md) · *ft*
@@ -68,6 +83,8 @@
 - [Donald Trump’s Scottish golf courses trapped in lossmaking bunker](051f699d-3663-454e-a3b1-68531d1c7fcd.md) · *ft*
 - [UK to speed up publication of ministers’ interests amid ethics rows](2e8f3966-9382-4327-9954-d6e039f8968b.md) · *ft*
 - [The perfumer drawing on her Māori heritage](d233ff92-22c4-4082-b20e-466422082d7f.md) · *ft*
+- [FirstFT quiz: the week in news](3e54d1d6-783b-4b1d-a902-5c59bdc5a243.md) · *ft*
+- [Saint Omer film review — courtroom drama without the gavel-banging clichés](4842d116-bb0a-48cc-a4e0-190a260980d0.md) · *ft*
 - [The Whale film review — Brendan Fraser holds together a dislikeable drama](0948c61c-e4bf-4611-83bd-4d72cefadc7a.md) · *ft*
 - [EO film review — vivid meditation on power through the eyes of a donkey](94188de0-e5fa-4a03-9f71-88408e249ab3.md) · *ft*
 - [Knock at the Cabin film review — compelling idea buried in shoddiness](e53b5e23-337f-4901-991b-ca48c95ae054.md) · *ft*
@@ -78,6 +95,7 @@
 - [The world’s biggest bond fund has a new boss](6e38d391-c032-4858-954c-20fe80515bee.md) · *alphaville*
 - [The battle for the Colorado River is a water warning to us all](7737b9fb-37a2-4468-b8d2-ebd6f6eecc80.md) · *markets* (gillian-tett)
 - [Paul Smith to stop trading in Russia](d10a91fd-ccf1-451c-a096-99de965b3a62.md) · *ft*
+- [Bank of England takes pessimistic view of Britain’s prospects](d411a8eb-5fa4-4ae5-86aa-c856c57c6769.md) · *ft*
 - [NatWest boss U-turns on refusal to attend parliamentary hearing](3dae0dee-aff1-4b68-9292-d2800d605652.md) · *ft*
 - [US set to give Ukraine longer-range smart bombs](bb0865cd-e52a-463b-9aae-05264f74e477.md) · *ft*
 - [Was some of last year’s job-market strength “overstated”?](db1b8865-f3c5-42c8-9afa-892c17c12c97.md) · *alphaville*

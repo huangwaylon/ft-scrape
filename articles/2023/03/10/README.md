@@ -1,29 +1,104 @@
 # 2023-03-10
 
-25 articles · [March 2023](../README.md)
+100 articles · [March 2023](../README.md)
 
 - [Letter: Road to eliminating car emissions is mapped out](4694234a-a4f6-475c-b01a-cff784768de3.md) · *ft*
 - [Letter: Kant would be at a loss to grasp postmodern Europe](6592c6de-c1b7-4876-90fb-83d47539cee3.md) · *martin-wolf*
 - [Greener getaways: a trip to Melbourne’s Dandenong Ranges](71423df6-67e9-4d6a-8aef-257b590d6ab8.md) · *ft*
+- [Letter: Rushing financial reform is a drag, not an accelerant](13a8f488-beac-4b6d-b85f-0a3d6b6eb652.md) · *ft*
+- [Letter: Musk’s delight and Tesla’s demand may be shortlived](99e15568-72af-4d80-a9c1-008b9fbb1dbe.md) · *ft*
+- [Is this time different for Japanese government bonds?](5cf73a2b-57e9-4c21-a8e7-3804fb3e7485.md) · *markets*
+- [Due to Brexit, supermarkets rationing fresh fruit and vegetables](041f1d52-915e-498f-8ab6-6c36cfdcf301.md) · *ft*
+- [Unions attack South Korea’s 69-hour work week plan](2ab99a59-3b64-4a1d-b9c2-ea6be50f5a1b.md) · *ft*
+- [Letter: US school pupils could do with a Chinese TikTok](67fa7b32-a3b8-4708-be50-6e92440cf2f5.md) · *ft*
+- [Letter: Scientists dismissed lab leak theory due to conflict of interest](1eafa0dc-1ce3-4a86-a35e-7132b505e7a4.md) · *ft*
+- [Questions over Scottish National party finances cast shadow over leadership contest](2b52b813-2bc1-4b7c-a460-3b6d56fd8157.md) · *ft*
+- [FT Business books: what to read this month](05a9dc4e-63d4-4516-a290-71b43eba99e4.md) · *ft*
 - [Elif Batuman rethinks Russian literature](3eb264d6-8d2a-43f4-8743-e7685996d960.md) · *ft*
+- [Isas: time to take cover from tax](f3991296-4dcc-472b-b213-163ef4082749.md) · *markets*
+- [FT Money’s guide to Junior Isas](6a9fa2bd-d127-46e2-8e69-06d1af686775.md) · *ft*
+- [MPs consider tax-friendly share scheme for the low-paid](61a89cc6-3259-4c2e-b2da-43705882583c.md) · *ft*
+- [Diagnosing London’s listing miasma](6ce6575f-95c8-46da-91f0-9d265adae7b0.md) · *alphaville* (markets, equities)
+- [Boy or man, I’m into inflation-protected bonds](4674ada4-0781-48d0-8c87-56a80c4a53bf.md) · *markets*
 - [Investors nervously watch for impact of ECB shrinking its bond holdings](54b83f83-d7da-4f16-ac5b-5b6ed6db0779.md) · *markets*
+- [Silicon Valley Bank rattles Wall Street](517030ab-f61c-467a-89d3-85d59e654fd5.md) · *ft*
+- [‘Cut stamp duty to boost UK stocks’, brokers urge](4f2bd267-db36-4c89-9fbf-5f13b2d7d3a0.md) · *markets* (equities)
+- [Rafael del Pino: the billionaire road builder taking his toll in Spain](be8269f4-4d6f-4fcb-ba7e-b48d15fcba2b.md) · *ft*
+- [Deadline extended for boosting UK state pension](4cdcf42e-1022-4088-963e-2dca617d8877.md) · *ft*
 - [Reinventing Penn Station: can New York still do big things?](17449e03-7e8e-43cb-bde9-dd8cb584ec79.md) · *ft*
+- [US energy secretary offers olive branch to EU in green subsidies row](22f83d2b-4f91-4012-99a1-638ff6dedbeb.md) · *ft*
 - [Most Budget-day tweaks make the tax system worse. These five wouldn’t](09a01e90-a523-4d0c-a177-dfce0f04918e.md) · *ft*
+- [German states rethink reliance on Palantir technology](790ee3ae-f0d6-4378-9093-fac553c33576.md) · *technology*
+- [Smartphones and social media are destroying children’s mental health](0e2f6f8e-bb03-4fa7-8864-f48f576167d2.md) · *technology*
+- [US adds 311,000 jobs in February but wages cool](4a97448f-2136-403f-9f58-0b7b093d6804.md) · *ft*
 - [‘We are daring to invent the future’ — the generation that rewrote Africa’s story](e1fad84a-903e-44ec-b7c5-920e88a91eac.md) · *ft*
 - [Silicon Valley Bank rattles Wall Street](2e0f37db-6523-490d-b8f8-eab65b2af882.md) · *ft*
+- [Xi Jinping confirmed for unprecedented third term as China’s president](01663ba6-87a9-4fa6-a252-ee25308ba670.md) · *ft*
+- [Haruhiko Kuroda sticks to his guns in last Bank of Japan meeting after ‘bazooka’ decade](72fd0545-180a-4566-9adf-0aeec49aa57d.md) · *markets*
+- [FTAV’s further reading](df50fc10-9000-48ed-8033-e576bcc9e6bb.md) · *alphaville*
+- [SVB is not a canary in the banking coal mine](7cf4eb45-78b7-4e6e-b134-1f0b082ba203.md) · *unhedged* (markets)
+- [Rishi Sunak says ‘confidence is returning’ to UK economy after GDP data beats forecasts](3248741b-b112-43ed-a9af-d75a7916445c.md) · *ft*
+- [Ted Lasso, Season 3 — the football comedy sticks to its usual tactics](0f6d9fa5-de51-4b90-8182-1cfd24486f8f.md) · *ft*
+- [FirstGroup raises full-year profit expectations as travel recovers](66fafdab-4e3a-4a94-8ee0-348574c43ee7.md) · *ft*
 - [Trieste – the comeback kid of Europe](e57bd4cd-5096-4206-90db-39ab12cc2973.md) · *ft*
 - [Elif Batuman rethinks Russian literature](40858c37-9e07-422c-a38b-480a664dbfe2.md) · *gillian-tett*
+- [US and EU launch new talks on critical minerals trade in green tech race](257f7d0d-cf9d-472b-9c49-e9aafa7977de.md) · *ft*
+- [What would you pay for a sustainable home?](48095888-7c4a-47ef-8b41-f086af14e431.md) · *ft*
 - [In Ascension by Martin MacInnes — a far-reaching epic on the planet’s future](fa1ca5b1-75a9-42e1-aa0e-ed77624a8094.md) · *ft*
+- [The Bedfordshire tailor loved by Eric Morecambe, Michael Bublé and Lenny Henry](126e7320-b6ff-41b1-a872-a913d17a1cb1.md) · *ft*
+- [Chile winemaker Concha y Toro heads further upmarket, helped by a French château](4473721e-a055-4178-9d36-adeae8f33dbe.md) · *ft*
+- [House museums #7: Picasso’s Birthplace Museum, Málaga, Spain](779fb68a-d764-4b85-a62d-5a0877dedf11.md) · *ft*
+- [BP chief Bernard Looney’s pay doubled to £10mn last year](04fd481d-45de-4a87-bc72-2ae4c3b07a66.md) · *markets*
+- [Swamp Notes: the intersection of money and power in US politics](adc1b668-26fb-4aa5-8b73-98ed33362b29.md) · *ft*
+- [FT Weekend Quiz solutions](90febf99-bb7c-4a3b-a302-006ceafb9767.md) · *ft*
+- [Female fund managers get more alpha](6132f561-97b8-4bb1-b789-6cf15d014d64.md) · *markets* (gillian-tett)
+- [FT Weekend Magazine Crossword Number 630](9a6c65a8-8439-4458-a0c8-4c81586c2c08.md) · *ft*
+- [UK signs €541mn deal with France to curb cross-Channel migration](b8e8d712-8e19-4935-b4cf-d6c4e30f0dd3.md) · *ft*
+- [Serious Fraud Office abandons case against former G4S executives](93323263-6617-48c4-8567-ad8c32ba0f1f.md) · *ft*
+- [Why I keep an inventory of workplace beastliness](a3dcd909-dbad-4076-99c2-a6679f8b7e4a.md) · *ft*
 - [Equities traders bear cost of US crypto enforcements](e4e078c8-e0c9-465f-bffb-6d289c36c69c.md) · *markets*
 - [Japan/eggs: mayonnaise crisis highlights food price pressures](6b6054b2-66d5-4976-a583-508298daf4e3.md) · *lex*
+- [Gautam Adani seeks to sell stake in cement business for $450mn to reduce debt](7308e842-8f61-45cf-9361-7832ba16eead.md) · *ft*
+- [Consumer brands: battle of the label stables](64ca1c9a-b99d-45cd-8df3-76d052b54bf9.md) · *ft*
+- [Vladimir Putin is much more broke than we think](419f05ec-2273-4b37-9232-f4f7dfdc890c.md) · *markets*
+- [Saudi Arabia and Iran to restore diplomatic ties after seven-year rift](62bdd6d6-4fd0-4df6-9fcc-2be528ab7206.md) · *ft*
+- [Why Europe is struggling to compete with the US on green subsidies](2bc8f6a2-99a1-437e-a382-72908448205d.md) · *ft*
 - [Silicon Valley Bank shut down by US banking regulators](6943e05b-6b0d-4f67-9a35-9664fb456504.md) · *markets* (equities)
 - [Retailer Casino probed over alleged financial manipulation and insider trading](41060b52-fc3b-4b48-97ea-a8c922e101c5.md) · *ft*
+- [Financial Californication](8e86bfdd-98a1-441b-8aaf-67e75b90ef4e.md) · *alphaville*
+- [UK pensions: buy out boom brings benefits](d573baaa-ecd7-4339-8e1e-f896d238a916.md) · *markets* (lex)
+- [Brunello Cucinelli’s Umbria](0fd7bdb5-cf76-4ef9-b8ce-cb2d215f2e71.md) · *ft*
+- [SVB: RIP](cea7e32a-5ea3-4a6f-ab6d-1360a9de9557.md) · *alphaville*
+- [Lessons from a lily lover](3549c400-51d6-4df2-aa3f-72c06d621e45.md) · *ft*
+- [A new Chinese era: security and control](9dca05fb-cfe5-4f48-86f7-fb08b321e719.md) · *ft-view*
+- [UK clampdown on small boat crossings fails to deter Dunkirk’s refugees](59c8cffb-bb0d-45c8-bc6a-e6674eeafe2c.md) · *ft*
 - [Investors’ Chronicle: Greggs, Johnson Service Group, Hammerson](3fd3e7be-9131-4d94-bb1b-dd77bf68caa8.md) · *ft*
+- [US banks: funding pressure, yes. Liquidity crunch, no.](6fcbf33d-85b8-470d-b391-c06d59c190f1.md) · *lex*
+- [US jobs data clouds outlook for Federal Reserve](977cc52f-05c2-4280-b6a4-24344d93a40a.md) · *ft*
 - [UK supermarkets to fund audits on farms to prevent worker exploitation](4d5de1d2-1c0d-4c70-a3ca-3f9298bd77a9.md) · *ft*
 - [Credit Suisse chair avoids regulatory action over outflow claims](5c2e35cb-2f2c-4cd9-ab6d-abafcc482a87.md) · *markets*
 - [Due Diligence: deals and finance. In detail](c6eedc8e-62d5-4794-a5df-10a10441e877.md) · *ft*
 - [Hollywood strikes back against streaming](2fb816e9-7804-4c7c-8223-14a3d9fc2089.md) · *ft*
+- [Sheikh Tahnoon’s IHC reports another year of stellar growth](4bc8a5b1-ce73-497c-bc04-2a424f1edbf6.md) · *ft*
+- [Maestros in uproar over BBC’s classical music cuts](54c5bb19-facd-422f-8c91-025198ccd5c2.md) · *ft*
+- [BBC forces Gary Lineker to ‘step back’ from presenting Match of the Day](ce175eb7-d716-4fd4-b56d-60d09fef7370.md) · *ft*
+- [‘We are full’: the rebirth of Europe’s sleeper trains](c9d92684-8c0a-480c-9b95-d568551fc42d.md) · *ft*
 - [The weather turns for markets](0af48821-c8c7-4209-8c09-066dd9ea28f5.md) · *ft*
+- [Letter: Article on Kennan’s long telegram missed a key fact](04c03525-aba6-4847-a311-ba1295963f2d.md) · *ft*
+- [Letter: Focus on the alpha duck, that’s what nature tells us](27f12c9c-c3b6-4527-acaa-d2a05c063c49.md) · *ft*
+- [Letter: Much as I try, the digital pound still confuses me](8d89f2e3-dfd4-4a9a-bd82-66f7a98a0c91.md) · *ft*
+- [Letter: A wake-up call for the London Stock Exchange](0c0c0776-c003-4a0d-a159-9a5abedea8c0.md) · *ft*
 - [Letter: West needs more positive policy to deal with Russia](482b067f-c0af-47a5-8aa0-dd4c3276e4c5.md) · *ft*
+- [Letter: Serving time was the making of a tennis ace](7bd22cfd-8aca-4abf-950d-8d8df0f35359.md) · *ft*
+- [Letter: How the Geneva Bible fired England’s revolution](5b2c77a4-6925-491a-b577-09ac48ce7073.md) · *ft*
+- [Letter: Neuroscience is scary but don’t catastrophise just yet](772f9449-f147-482a-9430-34ee8b14bc12.md) · *ft*
 - [Letter: Inflation makes the global local and the transitory persistent](1a48d609-4665-4bc0-a875-458202922d3a.md) · *ft*
+- [FC Barcelona pauses €1.5bn Camp Nou stadium financing](b24d333c-4d15-44f5-8b05-a21e8c15ade0.md) · *ft*
+- [Silicon Valley Bank shutdown leaves start-ups anxious about their funds](15b28803-c962-43ee-9f43-50f6463ca63e.md) · *technology*
+- [Whitehall struggles to close its gender pay gap](37d92348-93be-4b45-9fdd-a952f5528a42.md) · *ft*
+- [Ways of seeing, ways of knowing](00dbab95-2fc6-430b-8f63-338c937ecba1.md) · *ft*
+- [Reflections from a thin gourmand](d6b3597d-dde3-4dac-aa4f-00b067d450a2.md) · *ft*
 - [Am I too old for the next big thing?](707a421e-d722-4f7c-941d-d9e37c3b4ec6.md) · *ft*
+- [Silicon Valley Bank’s failure shines light on dangers lurking in higher interest rates](19fd9a50-ced4-460d-85a1-f5faad6b86c6.md) · *ft*
+- [Help for R&D among chancellor’s Budget pledges](35aa0186-b0a7-49c5-b8c5-1e9669544b37.md) · *ft*
+- [Bank of England moves to put UK arm of Silicon Valley Bank into resolution](e74dfe88-b372-4b57-9d7d-1a26004983bd.md) · *ft*

@@ -1,18 +1,45 @@
 # 2023-03-11
 
-14 articles · [March 2023](../README.md)
+41 articles · [March 2023](../README.md)
 
+- [City bosses urge Hunt to boost pension capital into economy](d8525c2c-c063-4415-9f13-438dff44e2ae.md) · *markets* (equities)
+- [Vaccine inequality blamed for boosting global Covid death toll](fcddc944-5112-4e32-be22-6ead2bc06cc7.md) · *ft*
+- [FT Crossword: Number 17,355](e12e06a7-b37c-4734-90e5-c3d7969fb458.md) · *ft*
+- [FT readers: where to eat and drink in Melbourne](530f1b20-7878-4b01-b10d-33d6f3032fe1.md) · *ft*
+- [China’s reform generation is retiring](1a055e69-aa5a-4d96-bf4b-0e6fab3911df.md) · *ft*
+- [SVB’s collapse is not a harbinger of another 2008](0e1c671f-7998-4a55-a44e-edf07193616d.md) · *markets*
+- [Japan’s space ambitions fizzle after rocket failure](ee864bb3-11a3-4d87-9389-91e0d41eb270.md) · *ft*
 - [From wooing Tesla to Xi’s right-hand man: Li Qiang’s road to China’s premiership](ca47b508-d92f-4aae-9299-7141858637ed.md) · *ft*
+- [Gleb Pavlovsky, Russian spin doctor, 1951 — 2023](9a101862-7f39-4894-9bf6-ac0636f2e08f.md) · *ft*
 - [Philippe Martinez, the union leader taking on Macron](28da3bd6-09d1-4f77-9250-deb99c36aa5f.md) · *ft*
+- [‘I absolutely deserve waffles…’ Walter Van Beirendonck talks taste](3ca03cc0-3b93-40d3-a0c9-af96d77b3148.md) · *ft*
+- [The quantum revolution: Q-Day](f869bc55-a8ed-4bda-a02f-ab84fb15d08f.md) · *ft*
 - [Rishi Sunak tackles the small-boat crossings](42c2f064-6557-4a83-9fe1-f4319e34108c.md) · *ft*
+- [From ‘The Woman King’ to Netflix’s ‘African Queens’ — how Africa’s history went pop](fc9abd3e-a80a-4c23-bfca-205f0b7d7ed6.md) · *ft*
+- [West Africa’s art scene: uncovering a long legacy of creativity](65485d98-9715-4be6-aeeb-da1e2bfd6926.md) · *ft*
+- [Climate scientists tell Britons to brace for frequent wild weather](4c8ef550-8023-4ba5-a9ad-588dc716c36c.md) · *ft*
 - [Money Shot: The Pornhub Story review — Netflix documentary lays bare abuse allegations](6491d1ae-7f23-4335-bc49-52977cac39d7.md) · *technology*
+- [Short cuts: fast rail transfers, at last, for Luton airport — plus Georgetown gets London link](f14df6d1-79ea-46d3-9fe1-a91197a564c0.md) · *ft*
+- [Wagner, Homer and Arrested Development’s Lucille Bluth on how to make great art — a Fantasy Dinner Party](708ccdf9-0f0a-49ad-b710-756b39e8db5d.md) · *ft*
 - [Robert Powell: ‘I don’t do anything for the sake of it — or for money’](aa5626c2-1f64-4221-b63f-b48f0f9af75e.md) · *ft*
 - [The $42bn bank run that sunk Silicon Valley Bank](89d2a0dd-71f1-4ece-b345-cf4387bcb9d3.md) · *markets* (technology)
+- [Turbulence: warming planet means bumpier flights](ddfc193f-89fb-4716-a373-d18b704661de.md) · *lex*
+- [Ernest Cole’s photographs of 1960s South Africa during apartheid](9919a741-9115-460c-b541-405b1ef2ab32.md) · *ft*
 - [Highland court saga tests fact vs fiction](dc70c282-2684-4036-a603-579e4fcd1d06.md) · *markets*
 - [Rishi Sunak tackles the small-boat crossings](0d2c075c-6aff-49d2-a7bf-8c2fa40e39ad.md) · *ft*
 - [It gets the green light: sustainable homeware](65aec79c-8d2b-45d7-97cd-b7b912252cfc.md) · *ft*
+- [The playground Prime craze is a lesson in modern marketing](4e9c33f2-deeb-4dbe-a296-3cf44bb2c5de.md) · *technology*
+- [Circle’s stablecoin banked at SVB and guess what happened next](7c9b2234-c298-4508-b59a-fce49f6bc40a.md) · *alphaville* (markets)
 - [Does F1 have a Red Bull problem?](1376d133-6771-4e0b-b7ff-624abc250402.md) · *ft*
 - [HTSI editor’s letter: inside the menswear issue](04419873-e8ac-4cf1-a735-0d3043262388.md) · *ft*
+- [Oil industry struts Texas stage with its old swagger at energy jamboree](f4fb6331-a194-446c-8907-cd817d36d1e4.md) · *markets*
+- [Europe’s troubled centre-right flirts with hardline partners](66dee6bf-2d8f-4825-945e-a35f29ed82bd.md) · *ft*
+- [Is the UK housing market cooling?](3683be01-5fd3-461d-aa46-5cf894399c7d.md) · *ft*
+- [Investors expect smaller rate rise amid cooling wages and market fears](e61c4695-e060-4331-a1cc-63afb60616e6.md) · *ft*
+- [Crypto group Circle admits $3.3bn exposure to failed Silicon Valley Bank](952f0c8f-ef27-48a2-8b21-40b2167bb220.md) · *markets*
+- [Aukus: the industrial challenges of delivering a new defence pact](ad4fd3ec-e07b-4dea-8e9e-38f5d58ad57b.md) · *technology*
+- [Gambian child deaths fuel alarm over rules in ‘world’s biggest pharmacy’ India](72effe2f-988d-4618-bb07-16c96e81b6ee.md) · *ft*
+- [BBC crisis over Gary Lineker suspension mounts as presenters walk out](9fe96099-8017-461f-9b62-cab67412e07f.md) · *ft*
 - [Cheap deposits have become a painful pandemic hangover for US banks](03c44a3e-b644-4dcb-9503-03dac9052044.md) · *ft*
 - [Hunt scrambles to protect UK tech from Silicon Valley Bank collapse](258d0732-d37b-49d6-8de8-b230a6568965.md) · *technology*
 - [Could this jacket help prevent depression?](a979f7b9-f3d2-413e-be55-62eeef218b98.md) · *ft*

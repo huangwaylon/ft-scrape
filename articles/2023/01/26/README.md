@@ -1,6 +1,6 @@
 # 2023-01-26
 
-141 articles · [January 2023](../README.md)
+148 articles · [January 2023](../README.md)
 
 - [Letter: Be warned — transparency on pay causes more misery](93514ad2-e087-463a-b624-5cabd48909d4.md) · *ft*
 - [Amazon workers take industrial action for better pay and conditions](2759bd2a-4c58-4a87-a775-fbe160b6e02f.md) · *ft*
@@ -41,6 +41,7 @@
 - [Can Hindenburg take down Asia’s richest man?](1127bf47-9077-4148-b313-d6e4e75f5e2f.md) · *ft*
 - [Christie’s year-long scheme takes a fresh look at restitution](c6358883-4a9c-4002-9635-b214e4364f64.md) · *ft*
 - [Tesla sees a bumpy road ahead](e8a96770-a71d-4f56-9b74-ed7ecd625c6d.md) · *ft*
+- [How the Ukraine tank approval reignited the fighter jet debate](7f575ae9-bf45-411a-8e0e-37ad86b66a17.md) · *ft*
 - [Further reading](b690249e-41ad-49f1-ac20-0870257c66e9.md) · *alphaville*
 - [The magic of an SDR-denominated bond](60a9e577-0bd3-4898-ac18-6ea9ff3573dd.md) · *alphaville* (markets)
 - [UK equities no longer a ‘must own’ asset class, shareholder group warns](d5b8abf7-cbcc-45e6-9f43-5b0260d995c4.md) · *markets* (equities)
@@ -50,8 +51,10 @@
 - [Provident Financial to ditch 140-year-old name](fd1fac07-a026-4108-955b-d57795848b0c.md) · *ft*
 - [Why Trussonomics was doomed: Tories cannot stomach spending cuts](29e6a376-c45e-4fd2-802e-c160b58fa37c.md) · *ft*
 - [Wall Street stocks rise after data show US economic resilience](38785227-bfcb-4558-b53e-261114a847f6.md) · *markets* (equities)
+- [IMF warns of market impact of abrupt Bank of Japan policy change](701df8c0-aa92-4082-8c30-1060918ee25c.md) · *markets*
 - [Toyota chief Akio Toyoda to step down as world’s biggest carmaker wages EV battle](11e4e53e-d4b0-4de3-b4eb-28c97b52b0a1.md) · *ft*
 - [Kyiv rocked by explosions as Russian barrage targets cities across Ukraine](715854a4-eebe-4249-8c39-d0e9229c100a.md) · *ft*
+- [Norway’s exodus of billionaires](74b99987-74b7-48cd-8edd-9fa1b6da3fcf.md) · *ft*
 - [Lessons of lost worlds](311c58fc-f572-4421-a7db-b2477ed99a56.md) · *ft*
 - [The North Circular’s Ace Cafe is destination dining for the authentic British fry-up — restaurant review](a20e0a48-4d3a-4351-bfad-46a7d2111011.md) · *ft*
 - [Why the world can benefit from contact theory](514617c5-dc74-4438-957f-0bb99535f80f.md) · *ft*
@@ -62,6 +65,7 @@
 - [Advocates for friendshoring have not reckoned with digital trade](04d9c265-b4cd-4cd5-ab83-593fd37d8790.md) · *technology*
 - [Darren Aronofsky on directing Brendan Fraser in The Whale: ‘When actors start, they all want to cry’](c87344d5-7f94-4d6e-a14a-7a2f9172f29f.md) · *ft*
 - [Big Oil’s cash bonanza](2840f454-6203-4c92-882b-d9a0637c61cb.md) · *markets*
+- [Foxtons warns of tough start to 2023 as economic conditions tighten](ac69bf86-5834-4a91-904d-537e1f636b60.md) · *ft*
 - [Blackstone faces $5bn of withdrawal requests from more property funds](c29db9cd-f534-4728-b050-3c8f97f53ad7.md) · *markets*
 - [Wizz Air losses narrow as ticket prices rise](bd369337-8d6f-4a92-b474-55367a85d1af.md) · *ft*
 - [Turkey unveils foreign currency scheme to prop up lira](d168f8ed-7412-471c-a162-b9511cb95fd0.md) · *markets*
@@ -82,11 +86,13 @@
 - [Asda puts 300 jobs at risk and 4,000 face pay cuts](b087d1f2-e04f-415e-a62f-6a40046893dd.md) · *ft*
 - [All the Beauty and the Bloodshed review — unmissable film on Nan Goldin vs the Sacklers](5156e164-e196-4963-8135-9bf20dbe7984.md) · *ft*
 - [Plane film review — Gerard Butler flies out of a storm and into disaster](20de0324-73cf-4ec4-969d-2129fd0b6ca0.md) · *ft*
+- [Shotgun Wedding film review — Jennifer Lopez pirate romcom is an unexpected blast](83f18207-007b-4f33-8fee-8eaab07b90fd.md) · *ft*
 - [How the new fund leaves universities feeling short-changed](4a1faf26-0a6e-4b8d-b167-c5aae528eb60.md) · *ft*
 - [3i: market discounts toppy valuation for European retail investment](704a1f1f-ac5e-49c2-99e2-4c28f030c0df.md) · *lex*
 - [US designates Wagner a ‘transnational criminal organisation’](99ac07c6-7b1e-4e27-a18f-bf80fc502cec.md) · *ft*
 - [Vanguard’s net inflows fall by half to $151bn](9051a45f-c7f4-411f-bc12-aaea4bc21920.md) · *markets*
 - [US dollar hits reverse gear as Fed cedes rate-rise ‘driver’s seat’](84e98e21-0c89-486b-8ec9-b4c56c8af129.md) · *markets*
+- [China’s renewed embrace of the private sector](a4323f72-6a7a-4d71-a9b1-cb79977faf93.md) · *ft-view*
 - [Israeli forces stage deadly raid on West Bank refugee camp](ea0e4301-bfb4-432a-9512-fb4a9d1e768b.md) · *ft*
 - [Russia bans largest independent news website Meduza](bae1d751-f032-4662-a346-873c91740472.md) · *technology*
 - [South African Reserve Bank cuts forecasts after blackouts hit economy](dda4ab82-0af2-482e-80eb-a2980978e94c.md) · *ft*
@@ -99,6 +105,7 @@
 - [Blackstone: Masters of the Universe feel humility](d42c8f17-8e24-4860-ba90-c2b754bcc171.md) · *markets* (lex)
 - [Small UK companies fear ‘brutal’ year as ministers scale back energy subsidies](9d1c15f4-9b1c-466d-96e7-fb52e9e71ca3.md) · *ft*
 - [Nearly £15bn wasted on Covid PPE, says UK spending watchdog](15c3630a-b31a-425a-935b-e07d180a8b58.md) · *ft*
+- [Tories told to focus on ‘narrow path’ to election victory](63682089-9d1a-4419-ae14-fa966370ee34.md) · *ft*
 - [Worsening VAT registration cliff edge prompts calls for UK reform](618bfe59-a1f9-4fc1-b128-acb564eacfe3.md) · *ft*
 - [FirstFT quiz: the week in news](02ed7d33-b422-407d-b08e-c4a827463403.md) · *ft*
 - [Investors pour money into emerging markets at near-record rate](461eb3ab-5d7b-49c5-ac25-a5e06c97cf47.md) · *markets* (equities)

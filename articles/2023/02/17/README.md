@@ -1,9 +1,10 @@
 # 2023-02-17
 
-124 articles · [February 2023](../README.md)
+142 articles · [February 2023](../README.md)
 
 - [Speculation rife as US hunts Chinese balloons](97efe925-94ed-43f8-9099-56b9fbfa83ab.md) · *ft*
 - [FT Crossword: Number 17,335](35feeb6a-86dd-48ff-8036-3c383acdb4fb.md) · *ft*
+- [Letter: Remember context is a friend to understanding](dc5329ae-2360-48da-9780-c2ea3d16f9e3.md) · *ft*
 - [Letter: Consultants’ critique had me nodding in agreement](4a765a36-466d-4aa6-82a9-c32f0580d442.md) · *ft*
 - [Letter: Your reweighting of MBA rankings should go further](b198ed47-1b9e-43c6-b358-ac43803d8987.md) · *ft*
 - [Labour to set out campaign against antisocial behaviour in England](5b065e12-cae6-4008-8d91-5c32a7dbdeab.md) · *ft*
@@ -18,6 +19,7 @@
 - [Letter: Companies are looking to management researchers for answers](0b6ffd9d-4dd2-40f4-87c3-16618a3842a7.md) · *ft*
 - [Restructuring experts gear up as inflation drives insolvencies](237755e6-243d-4daa-a146-f99b5727a79b.md) · *ft*
 - [UK public sector projects under pressure to do more for less](41039b77-beb9-4add-8a29-0cdfd1f3688b.md) · *ft*
+- [Warning signs ahead as UK consultancy growth slows](0ab94089-db63-4f3a-a670-0bfa2889a4c8.md) · *ft*
 - [Consultancy alumni networks focus on mutual benefits](89fbf4cd-978a-4679-b897-48d677a0317f.md) · *ft*
 - [UK’s Leading Management Consultants 2023: the ratings](8f66961e-8792-4f01-972c-90c5bb141385.md) · *ft*
 - [Flexibility is a deal-breaker for consultancies to hire and keep staff](e7b638aa-7f4f-434d-8ffb-54981d99aace.md) · *ft*
@@ -35,6 +37,8 @@
 - [Got the Keys to the Kingdom captures Chris Potter’s warm intensity — album review](d9e294d4-982e-42b5-8e44-266839bec604.md) · *ft*
 - [Nigeria’s ‘democracy generation’ makes its voice heard as polling day looms](14f58930-3aa2-4379-b2fb-af76a3d454a9.md) · *ft*
 - [It’s all about the chips in the AI war](0a16c45f-5739-43ad-abdc-1b91afa83e0d.md) · *technology*
+- [A shot of sotol with Lenny Kravitz](f3d7a307-74a6-4b51-886e-a37495d0950e.md) · *ft*
+- [‘If there’s a war, call it a war’: Russia’s relentless crackdown on free speech](f487fb5a-42c9-4720-8fd7-658d18045520.md) · *ft*
 - [Retirement coaching: coming to a workplace near you?](1ecbc941-01f9-48e7-8b20-a470fa6b9548.md) · *ft*
 - [JPMorgan’s Jeffrey Epstein problem](951e6b88-9704-487a-97b2-b16cf09224f8.md) · *ft*
 - [HMRC chases 4,300 social media influencers and online earners over tax](60e4b99c-4aac-4066-a013-d1070d24b816.md) · *technology*
@@ -43,20 +47,25 @@
 - [US energy groups queue to go public as sector returns to favour](cc7f06a9-c8ab-442d-9879-42c6fd5ca00d.md) · *markets*
 - [Billions pouring into bond ETFs are bright spot for BlackRock](231524e2-fe76-412c-ac84-dbfc365879af.md) · *markets*
 - [Nigeria’s ‘democracy generation’](8572c38c-1cf5-4188-80be-d4ee3000e2df.md) · *ft*
+- [Health data could form the basis of a UK sovereign wealth fund](e9cc9889-5711-4842-8e3c-bcb752e2c598.md) · *technology*
 - [The investing tide is shifting back towards active strategies](50f743da-e72d-41b3-b66b-a5ffa70da4a0.md) · *markets*
+- [Turkey counts massive cost of rebuilding shattered towns and cities](f97c5320-a02f-4f9e-b5fc-c5e9b10c55b2.md) · *ft*
 - [Aviation sector pushes EU for green investment status](96d6d00d-ab3f-45dc-a65d-845f74987561.md) · *ft*
 - [Artist Nick Cave on police violence and history repeating](c1f5f2e4-49ed-4123-ae93-45fa9a39341a.md) · *ft*
 - [Investment bank China Renaissance reassures staff after founder goes missing](5cb6d082-d0e6-45ab-97bf-628111df3cd8.md) · *ft*
 - [Europe goes to Munich seeking China’s ear on Russia’s war](71a9f01c-ab54-4f09-8d4f-ab277b56be6b.md) · *ft*
 - [Airlines say Chinese have ‘unfair advantage’ flying over Russia](21d7272a-af56-492d-ace1-57428c7219b5.md) · *ft*
+- [Why take risk in fixed income?](efe30c0c-c239-4528-a643-0a888b6c897d.md) · *unhedged* (markets)
 - [Slouching towards Britcoin, part 2: Quids Game](8a97c300-ff33-401a-8f45-569515466977.md) · *alphaville* (markets)
 - [Caroline Polachek captivates on Desire, I Want to Turn Into You — album review](69db4e73-8fbd-40d7-b66f-e2d4efaf71fb.md) · *ft*
 - [Further reading](9defb9d9-6364-4478-9d9e-3960da5ddb14.md) · *alphaville*
+- [Uniper takes €4bn hit after losing control of Russian subsidiary](0754d081-09e0-4e0a-867a-dd13c891b6d6.md) · *ft*
 - [The perils of (bond contract) faith](9eb73f7d-df21-43ba-b707-20b1bf61397d.md) · *alphaville* (markets)
 - [Hermès enjoys ‘exceptional’ year after strong demand from China](e928bbcc-b71f-4eee-890e-e42efe4d5cf7.md) · *ft*
 - [Pink’s Trustfall is a catchy but risk-averse pick‘n’mix — album review](54a03ec4-1d0b-4a30-9157-69d910360bbf.md) · *ft*
 - [Shein gives investors lofty revenue projections as it prepares for IPO](9709f1b8-a8b8-4210-bdd8-784a3025758d.md) · *markets* (technology)
 - [Purplebricks seeks buyer as it warns on earnings](1a0f5ea9-40d4-431a-a184-20eab649fb65.md) · *ft*
+- [A surfer’s guide to the Basque Country with Natxo González](d819a76c-aab3-41e8-827c-72a5c9b1691f.md) · *ft*
 - [Rishi Sunak flies blind into Brexit deal carrying big political risks and rewards](bdf6d3bb-b4d8-416d-b34e-47c344b72287.md) · *ft*
 - [UK retail sales unexpectedly rebound in January](320ddec1-a380-4fef-98f3-81e9ad44d6ad.md) · *ft*
 - [S&P 500 ends in second weekly loss on fears Fed will keep rates high](473e461b-f8e9-4769-88a6-2f04b252b612.md) · *markets* (equities)
@@ -70,11 +79,14 @@
 - [How Liz Truss’s Very Powerful Economic Establishment stopped me buying a Lamborghini](9a091fe2-86d8-4187-9491-8f5fdafd26b9.md) · *ft*
 - [Zest for life: the man who grows 480 varieties of citrus](d6c9c2d6-b88c-42b4-9eec-45d5178cb266.md) · *ft*
 - [Hello Tomorrow! — atmospheric sci-fi lands on Apple TV Plus](7f2f1b95-600c-45b4-9b17-30e6be898608.md) · *ft*
+- [Hot property: five homes for sale on the French Riviera](d86638c0-70f6-48e6-ac28-c15dd0972c20.md) · *ft*
 - [European natural gas prices fall to 18-month low as energy crisis ebbs](3bb53193-da20-4860-bed6-c2781dff1ea0.md) · *markets*
+- [Catalyst Quartet: Uncovered Vol 3 album review — gems from neglected African-American composers](c2b25c8a-a523-40e6-b01d-fa328a43845d.md) · *ft*
 - [FT Weekend Quiz solutions](fd14a06a-2a31-49e6-b6a1-1c756a51ffa3.md) · *ft*
 - [FT Weekend Quiz: Mr Knightley, Bavarian secret society and the Ayers Rock](bcbeb984-c6ce-4cee-a002-3001d1e1f72d.md) · *ft*
 - [Can ‘clean’ jet fuel get airborne?](32d9e739-130a-44ea-84e1-c664073ebec2.md) · *markets*
 - [FT Weekend Magazine Crossword Number 627](c2d86f98-d383-4ef4-bd13-c181f3ff4356.md) · *ft*
+- [House museums #4: Edward Linley Sambourne’s house](d35c8c59-bc32-4312-98ae-c3c6c8634f55.md) · *ft*
 - [All Your Children, Scattered — three generations remember Rwanda’s genocide](8ea1bd66-21b8-4d0c-81f5-4f4f6fac2f94.md) · *ft*
 - [Patrick Odier: ‘Switzerland cannot hide behind neutrality’](6e03ab7f-6430-4256-b137-ed34a3989bca.md) · *ft*
 - [US crypto clampdown promises benefits for Coinbase](9326fa1c-197f-4193-be3b-df63c12fc5c0.md) · *markets*
@@ -92,9 +104,11 @@
 - [Who’s to blame for Teleperformance’s woes? Les Anglo-Saxons, bien sûr](9db68afc-42a7-4220-a611-35ecd0652525.md) · *alphaville*
 - [Nurses’ leaders in Scotland back new 6.5% pay offer](800cc0ff-b0a3-49fb-85ad-641c7c0ac2a4.md) · *ft*
 - [The science of gardening](6579ff89-6850-4089-80e4-ddc7ad5fd8cc.md) · *ft*
+- [The Lex Newsletter: conversations with AI friends](fb783df5-5723-4f29-bd03-62c3bd0b8d79.md) · *lex*
 - [US wraps up Chinese spy balloon debris salvage operation](896e2739-8250-4494-be85-70b5fe425199.md) · *ft*
 - [KPMG settles with Carillion liquidators over £1.3bn audit negligence claim](5d0217af-cadf-4fd6-90e9-836fa9aead7a.md) · *ft*
 - [India accuses BBC of tax irregularities after searching offices](1f86d9d3-7616-4533-81d1-60c0cbd29706.md) · *ft*
+- [EU bankruptcy filings jump to 8-year high as pandemic aid ends](c90c3556-3218-47ff-aeda-3f23af217c11.md) · *ft*
 - [‘Fresh perspective’ needed to revive Scottish independence, says John Swinney](5f29f14f-23e2-46a1-8839-2ea71b784188.md) · *ft*
 - [Sit back and let the bots, MBAs and consultants slug it out](b2391b8e-84ac-473f-b9ed-ee9eb884bf45.md) · *markets* (equities)
 - [Investors’ Chronicle: Relx, Barclays, Plus500](179f5256-e700-4071-9cef-d7e18218606c.md) · *ft*
@@ -103,9 +117,12 @@
 - [Sunak gambles on Northern Ireland deal to reset UK-EU relations](0a1d0e42-19cc-45d3-bff6-11d45b496f6b.md) · *ft*
 - [Poverty campaigners call for leadership overhaul at World Bank](7e56b1a1-91b6-4cc4-945b-6b46b6c70553.md) · *ft*
 - [Positive UK retail data nods to tentative consumer confidence](6f16f225-534b-485d-81c8-8259a13b17b8.md) · *ft*
+- [Germany’s bold policy shift remains a work in progress](d1ab1c9e-746f-4122-b86f-0ea95f5c05bc.md) · *ft-view*
 - [What Nicola Sturgeon’s exit means for UK politics](5cbc1db4-de54-4df8-94c6-7eda5438bae3.md) · *ft*
 - [Beyond the balloon: the US-China spy game](35d37c69-170c-4ae2-bde1-62ce0e8609b2.md) · *ft*
 - [Jean-Pascal Tricoire: Misfit who leaves Schneider as global force](1336ccec-3b98-4dd4-a6e5-60dbaf6130de.md) · *ft*
+- [Binance chief says it will pull back on US investments for now](0aa9bee6-559a-46bc-8e72-2a8afe1fe0e4.md) · *markets*
+- [EDF faces shouldering more of soaring bill for Hinkley Point](ae5fb399-08ce-4045-bb70-45a6531ac5f2.md) · *ft*
 - [Nicola Sturgeon’s departure leaves Scotland searching for a new independence flag-bearer](11996ac4-8deb-457a-b1e5-406599cf5584.md) · *ft*
 - [From Haiti to Japan, what happens after film crews leave disaster zones?](0a327bfd-4dca-4ab9-ac90-b215324466bb.md) · *ft*
 - [The contrarian dilemmas in markets for 2023](0f4a00bd-177c-4b54-a67c-a01c3f6948da.md) · *markets*
@@ -125,4 +142,5 @@
 - [Son of former Qatari PM bids to buy Manchester United from Glazers](47caa586-3e0e-432f-b926-17fb1f1761d6.md) · *ft*
 - [UK university strikes called off as talks near deal](0ccc6a83-fb01-45b7-b57a-28b2cdccca39.md) · *ft*
 - [Third high-level FTX executive nears plea deal with US prosecutors](a538befe-ef29-4e48-9373-06573e04e336.md) · *markets* (technology)
+- [Why do we set ourselves impossible goals?](ff71da52-e681-45a9-8128-1a7b9966dcde.md) · *ft*
 - [We need to talk about voice privilege](3b9fee92-e12c-48ba-b58d-6ff2977501dc.md) · *ft*

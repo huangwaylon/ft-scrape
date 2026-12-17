@@ -1,6 +1,6 @@
 # 2023-02-07
 
-138 articles · [February 2023](../README.md)
+151 articles · [February 2023](../README.md)
 
 - [FT Crossword: Number 17,326](9d8e780b-047e-4633-b3bc-fa7b09589092.md) · *ft*
 - [Letter: Could BAT suitor not take a look at my projects too?](19792696-8413-4273-b448-9e99acc9ad79.md) · *ft*
@@ -18,6 +18,7 @@
 - [HS2 faces more delays and cuts as UK government seeks to rein in costs](eab5c7f2-9f3c-4cc3-86f6-c8f3220dc8b8.md) · *ft*
 - [Are CEOs with MBAs good for business?](c9eb1789-b0e1-419b-b4fb-0055020e0b3b.md) · *ft*
 - [What to do about dark spots and pigmentation?](172ad32f-2f44-48d5-8a4d-57cf15d96342.md) · *ft*
+- [What higher interest rates mean for your money](b9b8e15c-daec-4008-9eba-cd2f02cf1f92.md) · *markets*
 - [The jig is up for the Texas two-step](97e11112-3f07-48be-957f-f7341093e072.md) · *markets*
 - [Pollsters aim to bring public insight to Nigeria’s elections for the first time](87f0f606-a36f-4a91-b5f0-169a78c35a0d.md) · *ft*
 - [Fusion energy breakthrough sparks calls for more government backing](55bc9d43-1260-49ca-8a3d-0f25ae712e23.md) · *ft*
@@ -32,6 +33,7 @@
 - [UK consumers hesitate to install heat pumps](5de1a278-9d49-441d-ab67-fe6aa0f3ec9b.md) · *ft*
 - [How Moscow bought a new sphere of influence on the cheap](0c459575-5c72-4558-821e-b495c9db9b6f.md) · *ft*
 - [Wireless charging offers hope for mass electric vehicle use](2401d64e-f23e-48a6-9a0b-9ee5d777e5e4.md) · *ft*
+- [In charts: are governments doing enough to back green energy research?](4bc25fa2-acb3-461f-b1f3-548f82b78b5b.md) · *ft*
 - [Illumina boosts spending on US lobbying amid opposition to Grail acquisition](5298eddf-8ddb-49e5-ad20-df5c2021a053.md) · *ft*
 - [Macron’s pension reform meets stiff resistance in parliament](93ab1203-88ef-4ffe-9cc3-1107e3ce4982.md) · *ft*
 - [Central banks are not here to make profits](31fb4fa6-69ac-4b48-8315-73fda48f07ab.md) · *ft*
@@ -40,6 +42,8 @@
 - [Brussels response to US green push falls short, says top official](6d3e0862-e2e3-4e78-b0b6-a6b549616f5b.md) · *ft*
 - [Iran’s ‘ghost fleet’ switches into Russian oil](955389bf-d01b-4acb-bd15-b764425a8a18.md) · *markets*
 - [Ammunition supply chain crisis: Ukraine war tests Europe in race to rearm](ea5b48b1-61e6-4c91-8778-4cc2edaff0ca.md) · *ft*
+- [Ugo Rondinone and giants of Swiss art in conversation in Geneva](a3bdb39f-9b74-47de-9137-38136905d11b.md) · *ft*
+- [What higher interest rates mean for your money](d5ed19fd-888a-44f5-be64-53aff31406ba.md) · *ft*
 - [Further reading](b46aa452-2e03-4913-af38-5514901a9d72.md) · *alphaville*
 - [BNP Paribas raises profit targets after Bank of the West windfall](f0a4b7ce-3cbc-47d7-bef9-c89d552c40a3.md) · *ft*
 - [Maybe Goldman should just be Goldman](930fc899-ebb4-4155-8189-bf1513167c7b.md) · *unhedged*
@@ -55,7 +59,9 @@
 - [Carlyle fundraising slowed sharply during chief executive hunt](9850634c-5e91-46b1-a9bc-c9255b62250f.md) · *markets*
 - [Most fund managers are above average*](cbe7f48e-1d0d-4dfb-a2ba-88fa919ac253.md) · *alphaville* (markets)
 - [US junk bonds rally on economic ‘soft landing’ bets](15224baf-3b3f-424a-9517-1dca98020f68.md) · *markets*
+- [Pam Tanowitz’s Royal Ballet triple bill is fresh, witty and unique — review](bd5b876b-ef65-4eba-b680-351778dcd5ac.md) · *ft*
 - [Rishi Sunak breaks up UK business department to refocus on energy and science](950c51ce-45f7-4b6b-b01f-19968a2d3bad.md) · *ft*
+- [The green wave coming for red America](176855c1-b86e-416c-8b4c-25939bcb0288.md) · *ft*
 - [Gautam Adani’s ports business to repay $600mn in race to cut debt](adc5307a-b662-4fb7-a861-c8a4add4cd65.md) · *ft*
 - [American Resistance by David Rothkopf — managing the Trump horror show](4e009f85-a5ed-4c3b-aa90-0a18173c5ed6.md) · *ft*
 - [China airlines: turbo fans will be vindicated by demand surge](be012d77-eea0-4fd3-9f39-95928ee46a5f.md) · *lex*
@@ -83,16 +89,20 @@
 - [Jupiter dumps Starling Bank and rules out unlisted stocks](fa4bb826-9ae5-495b-b405-d994cadf5000.md) · *markets* (technology)
 - [Fed chair warns of even higher rates if jobs data stays strong](10b6d4f2-d48f-401f-8407-8d5688d1e226.md) · *ft*
 - [Crying, praying, waiting: a family keeps vigil in a city racked by grief](c71a4837-9df8-4537-997e-3d1f51fe5b01.md) · *ft*
+- [Super Bowl/sports betting: turf war means hard yards for investors](9b97642c-a58f-42f7-ae39-5cd9fe75fe15.md) · *lex*
 - [John Major warns UK government over plans to leave ECHR](c26ff21d-b7e8-4cf8-8c97-261cd1a505ff.md) · *ft*
 - [The puzzle of the US economy](b1068d7b-3d51-4cd3-aca8-9801fc0e1fd0.md) · *ft-view*
 - [Lidl and Tesco square up in High Court logo battle](680e1fad-0ccf-48cb-a2da-1e97e346d748.md) · *ft*
 - [BBC chair under fresh fire over Boris Johnson loan claims](07cfbb5e-fe92-4d61-818a-0492308b4f08.md) · *ft*
 - [Whitehall overhaul fraught with risk, say former ministers](0e3a937a-470b-4345-8b6a-0ff9137d1eb9.md) · *ft*
 - [Ukraine to receive up to 178 German tanks from allies](3c8b79a8-6488-4a44-8be6-ef1783502e43.md) · *ft*
+- [Brussels demands answers after UK abruptly rejects residence for thousands of EU citizens](13026db9-1251-41f2-beea-de8f6c08a44f.md) · *ft*
 - [British banks paid £4.4bn in taxpayers’ money to cover Covid loan scheme losses](377826aa-ed9c-40c0-a366-995e793d7009.md) · *markets*
 - [Treasury bans capital spending by Michael Gove’s Whitehall department](ee18f02c-7fa5-4ddb-aa41-4dd67743548b.md) · *ft*
+- [Leap in efficiency of solar cells predicted by inventor](031bacfe-80df-458c-a00c-25520a99505c.md) · *ft*
 - [Microsoft targets Google’s search dominance with AI-powered Bing](2d48d982-80b2-49f3-8a83-f5afef98e8eb.md) · *technology*
 - [Profit motive to return to British rail network as part of long-awaited shake-up](a67e7e26-73f4-49cb-968e-0d658d7438bf.md) · *ft*
+- [FirstFT: Powell warns of higher rates if jobs data remains strong](91a5b953-1ace-406a-a77e-c9b1c1d57f58.md) · *ft*
 - [Best of: Friendship in the workplace — it’s lonely at the top](68323af2-beca-4338-8894-6fe4891ef6ff.md) · *ft*
 - [Best of: Friendship in the workplace: It’s lonely at the top](6008b34a-e697-4080-bd64-087f7c530940.md) · *ft*
 - [Joe Biden warns China over threats to US sovereignty in State of the Union address](63d9325d-3eff-46e3-9077-c0c3589dd20d.md) · *ft*
@@ -104,6 +114,7 @@
 - [Live news updates from February 8: UK mulls sending jets to Ukraine, Disney stems streaming losses](1981e438-8f6b-4187-8a2e-d278171acde7.md) · *ft*
 - [Live news updates from February 8: UK mulls sending jets to Ukraine, Disney stems streaming losses](1f28add8-a4b7-4e33-a8ca-dd162e5d5a66.md) · *ft*
 - [Live news updates from February 8: UK mulls sending jets to Ukraine, Disney stems streaming losses](28f6c81d-910b-4c36-90bc-6bd799a966c3.md) · *ft*
+- [Live news updates from February 8: UK mulls sending jets to Ukraine, Disney stems streaming losses](2b714779-f6ee-48e6-9810-f465a83d84b2.md) · *ft*
 - [Live news updates from February 8: UK mulls sending jets to Ukraine, Disney stems streaming losses](3403b331-6654-4c4f-8191-6b76ca7844c0.md) · *ft*
 - [Live news updates from February 8: UK mulls sending jets to Ukraine, Disney stems streaming losses](35364e5c-d55e-4df5-b6b2-cdbbaf1fa023.md) · *ft*
 - [Live news updates from February 8: UK mulls sending jets to Ukraine, Disney stems streaming losses](46cd481d-47cc-4a99-a21d-b30cea22231c.md) · *ft*
@@ -114,6 +125,8 @@
 - [Live news updates from February 8: UK mulls sending jets to Ukraine, Disney stems streaming losses](61bb0483-0b3c-4ff3-94ad-a6d98d5ef7bd.md) · *ft*
 - [Live news updates from February 8: UK mulls sending jets to Ukraine, Disney stems streaming losses](66b09d90-1d36-416f-8731-c4efa13fa720.md) · *ft*
 - [Live news updates from February 8: UK mulls sending jets to Ukraine, Disney stems streaming losses](6fae5077-00f6-418f-a510-9fbb473d3fce.md) · *ft*
+- [Live news updates from February 8: UK mulls sending jets to Ukraine, Disney stems streaming losses](707a0094-0102-4568-9213-a8f5927e9b25.md) · *ft*
+- [Live news updates from February 8: UK mulls sending jets to Ukraine, Disney stems streaming losses](78485357-09a5-4412-8e69-c97db151370a.md) · *ft*
 - [Live news updates from February 8: UK mulls sending jets to Ukraine, Disney stems streaming losses](7b2fbf9c-d3e5-4f1f-99c4-4a7eab16fbf7.md) · *ft*
 - [Live news updates from February 8: UK mulls sending jets to Ukraine, Disney stems streaming losses](84121f46-f44d-453d-b37a-a9a39df40d94.md) · *ft*
 - [Live news updates from February 8: UK mulls sending jets to Ukraine, Disney stems streaming losses](859ce289-abd7-4034-a754-cf273dc00021.md) · *ft*

@@ -1,34 +1,126 @@
 # 2023-03-08
 
-30 articles · [March 2023](../README.md)
+122 articles · [March 2023](../README.md)
 
 - [FT Crossword: Number 17,352](fc39a6d0-5f66-47a4-aeb5-0acb47f7c15e.md) · *ft*
 - [Letter: Modi is right to be wary of China as a trade partner](e623ab12-124a-46b0-a2a3-61175cd41711.md) · *ft*
+- [Letter: Just Eat Takeaway’s travails recall that Hovis ad](b67f6051-1657-487d-8157-04759e8511ac.md) · *ft*
+- [Letter: English devolution is key to the productivity puzzle](ac5d1106-0899-42df-a3f4-4d81316eb6c1.md) · *ft*
+- [Letter: Wall Street is late adopter of sustainable investing](6257d234-127c-4d89-8b09-7dd2d57b91f6.md) · *ft*
+- [Letter: Reparation is for states to make, not just individuals](f1117968-0c12-46f4-b7c8-2d6e6409455d.md) · *ft*
+- [Nickel IPOs test Indonesia’s vision of global role in electric vehicles](4e13eb91-1db9-4b27-a58b-dc7109337349.md) · *markets*
+- [SNP leadership candidates clash in heated televised debate](5df99d76-c809-43e6-971c-e1f9db29f987.md) · *ft*
+- [Vedanta chief Agarwal makes ‘zero debt’ pledge after investor sell-off](a7aa1149-c9dc-4255-ad1a-5865ce130963.md) · *ft*
 - [Would sneakers and T-shirts lure workers back to the office?](99ef2bfe-5f83-4ab6-a8a5-4c7ddca260ca.md) · *ft*
+- [Rupert Murdoch predicted ‘riots like never before’ if 2020 US election was overturned](d7c429df-8aff-46cb-b65b-d5341373159a.md) · *ft*
+- [Letter: Prigozhin gas bill story misreads laundering laws](4095d1f1-71e2-4e70-b38d-b3800b4afd28.md) · *ft*
+- [Letter: Electric car revolution is great news for engineers and designers](f5a613ef-6b4a-4a3a-b0a9-a568d0b45b47.md) · *ft*
 - [Ginni Rometty: leadership, legacy and a new mission](beae436b-ce83-43ab-9254-70f9f3b6b1b3.md) · *technology*
+- [Jeremy Hunt set to unveil Budget tax breaks for business investment](ba643f8a-7553-4f92-bebd-9c130f961e2d.md) · *ft*
+- [The first lesson for female financial education? Money is power](c0044f60-3476-4a13-b1ee-15af1a7ac921.md) · *markets*
+- [How mothers shape their daughters’ careers](4c9262a4-7797-44cd-aee3-68412cbf9f49.md) · *ft*
 - [Female founders seek remedies to lack of backers](c1d4b713-77e8-4b74-a5e9-75b0deda82ad.md) · *technology*
+- [Go with the gut or start a spreadsheet? How to become more decisive](9a83927c-a624-4e14-a35d-dff2f0b288c8.md) · *ft*
 - [How Ukraine’s women became part of Poland’s workforce](f7ab2cf3-ac3a-4d90-93b4-10ef51c07159.md) · *ft*
+- [On a mission for the appliance of science to Japanese family life](3efaa373-a728-4c7d-bf60-7f0356beee8a.md) · *technology*
+- [Pay transparency and salary history rules aim to close gender wage gap for women](5de4a95e-c27c-49e1-81ce-6c62fcbb048f.md) · *ft*
+- [Ireland finds a female antidote to banking groupthink](d1b7ed1d-2dff-4099-8465-c4a6ca66e828.md) · *ft*
+- [Is the UK really becoming ‘Death Valley’ for global tech?](024ea2d6-1241-46c1-87db-9b40f9a7383d.md) · *technology*
 - [Is working in finance useful preparation for running your own business?](b3eb9981-e45b-4ca0-a818-ceb048b23189.md) · *ft*
+- [Stephanie Cohen: zigzag steps to the top on Wall Street](eb328d88-e5f4-403a-a2b7-22dc5db8f034.md) · *ft*
+- [The new supers: 14 models changing the face of fashion](6988184e-36df-42b0-ad43-0af66368f15e.md) · *ft*
+- [Tracking the mysterious rise of a UAE company](54609091-aba3-437f-a8b4-2668a58320d0.md) · *ft*
+- [How Hindenburg shorted Adani](eef12c4b-ebe6-40f3-902d-1dbaf04433d4.md) · *ft*
+- [A new generation takes the reins at Nairobi’s polo club](97f1ff7e-9bff-42d6-a0ab-bd2ab9d0d45b.md) · *ft*
 - [Lengthy security checks disrupting UK research, universities warn](e4f43db4-2634-4739-a5b2-c87354cd3f1c.md) · *ft*
+- [The ‘15-minute city’ backlash is part of the great climate change conspiracy theory](93d58155-5a4e-4135-ac6f-00d5a3c8e4d1.md) · *ft*
+- [Rebuilding Pakistan: how much should rich nations help?](70b2f2ed-8826-4ed4-b67a-4880e72e711f.md) · *ft*
+- [Will we ever say goodbye to gorpcore?](21d4ed38-eb59-4bb4-b187-0052bc58cf1d.md) · *ft*
+- [Spy chief’s daughter highlights UN’s tangled relations with Syrian regime](00c4e905-2245-4594-9dee-7ca8e94c8aaf.md) · *ft*
+- [Can any foreign adventurer make it in US retail banking?](a6e3a37c-e652-4a13-83bc-b663f38ad038.md) · *ft*
 - [Fed now on right track to price stability](8c4f27fb-f49a-40de-a9dd-353186ac41a5.md) · *ft*
 - [ASML chief warns of IP theft risks amid chip sanctions](dfef74a7-bcc0-441b-95a5-380e212d9854.md) · *technology*
+- [Should I change my divorce lawyer?](fdc3cd8e-3be0-49fc-99d8-0023b30f50a0.md) · *ft*
 - [Women struggle to close corporate America’s gender gap](d36b850d-e8b2-42d2-b1f6-438e1bf46f85.md) · *ft*
+- [Oil executives warn of higher prices now that Opec is back ‘in charge’](f1674a6e-39ae-4abb-ae2a-40fefb58d6b9.md) · *markets*
+- [The Collaborators — case studies in survival and betrayal](b672719d-32c9-4c22-b062-c6843415da42.md) · *ft*
+- [Yeah, about that active comeback . . .](c331b279-00e5-4e7d-954f-468f4ee44c31.md) · *alphaville* (markets, equities)
 - [EU haggles over more ammunition for Ukraine — and itself](cac1f49b-1f24-4d80-a6b0-1bec84d2647e.md) · *ft*
 - [Jay Powell makes an important change](0208c817-a840-46f7-846b-ef835c41c7ee.md) · *unhedged* (markets, equities, technology)
 - [FTAV’s further reading](cc32c1a8-f8e7-42ca-8492-4f82bd2d21a7.md) · *alphaville*
 - [Adidas to pay ex-chief €15.9mn as it slashes dividend after Kanye West saga](e0fb8912-e80b-4dcc-8989-7d2c1d5fd701.md) · *ft*
+- [Admiral profits hit by claims inflation](2dadf115-36cd-4610-b525-58da8dcccba1.md) · *ft*
+- [What does Xi Jinping’s tighter regulatory grip on China mean for business?](60a7c8ad-eba8-4030-899d-ffb760d005c4.md) · *markets*
+- [FT Globetrotter’s definitive guide to watching live sport in Melbourne](4a5876f4-d2f6-425e-9406-7082107c6f77.md) · *ft*
+- [Self-sabotaging tactics and MP exodus diminish Tory hopes of re-election](d6f4d058-de90-46ce-bdf9-26738cfdcebe.md) · *ft*
+- [Sunak attacks ‘lefty lawyers’ amid criticism of small boats strategy](246232b7-2f83-4698-a2bd-368e396913fe.md) · *ft*
+- [US equities tick higher as investors digest Powell testimony](df85f402-94f8-4049-975e-d1e968f1ea55.md) · *markets* (equities)
+- [Bank of England member makes case for holding interest rate at 4%](8db5593c-d178-4d20-b05f-1f25e67bf7e6.md) · *ft*
+- [Giant walnut, caramel and miso cookies — a Honey & Co recipe](cb99408d-e1be-4f2c-bcc2-cc2df3306148.md) · *ft*
+- [Does Treasury bedlam beckon?](9f4e0875-c1f4-461b-aebd-55b6d0243658.md) · *alphaville* (markets)
 - [How Afrobeats took over the world — and is still evolving](ac0eb5d4-e2f5-419a-ad2e-9c3b74139b3c.md) · *ft*
+- [Violent clashes erupt in Georgia over Russia-modelled media law](a9f1e05f-168c-4623-a94e-990f71891f6e.md) · *ft*
 - [L&G boss laments ‘drift’ away from London’s equity market](f750f88e-866d-4104-9f73-c7f8fe6498c4.md) · *markets* (equities)
+- [EU countries urged to phase out huge energy subsidies](0da204b3-8d39-44d7-aa4f-673c956ef699.md) · *ft*
+- [China is right about US containment](bc6685c1-6f17-4e9e-aaaa-922083c06e70.md) · *ft*
+- [At long last, Dhingra](4f1ef8ca-c5c4-49ea-94b0-33f9810d2fbb.md) · *alphaville*
+- [Abraaj founder fails in final attempt to prevent extradition to the US](006d0089-8046-47ce-bd87-a07239b061cf.md) · *markets*
 - [Thales targets capacity boost to meet growing military demand](e9eca3ca-b998-499b-bae5-768502e8dab3.md) · *ft*
+- [Russian warlord Yevgeny Prigozhin’s mother wins appeal against EU sanctions](9c27dd22-dbfb-444d-af9f-4d56a8016a06.md) · *ft*
+- [Western officials play down claims of Ukraine role in Nord Stream explosions](32e55840-460d-43ff-a9a4-8887437ce77a.md) · *ft*
+- [Italian central banker criticises hawkish ECB colleagues as rift over rates widens](5c349dea-ec7b-4cef-8490-782d5d8b6b5e.md) · *ft*
+- [Britain needs to decide what it wants to be good at](2240fde9-7951-4a2a-aa4d-2230d38c1eae.md) · *ft*
+- [US defence secretary cuts short trip to Israel ahead of mass protests](601801fe-c25b-4060-803d-dc8536dba9e3.md) · *ft*
+- [The time to negotiate rules for AI in nuclear weapons is now](7deb2790-de23-4318-b040-e24907bd9344.md) · *technology*
 - [Five stars for Bavarian State Opera’s stunning War and Peace](2a02a1a5-baee-4282-bbed-c605879d9aaf.md) · *ft*
 - [The Cornish village getting its heat from beneath the street](daa580f1-eed9-456e-8843-e55f8e34385a.md) · *ft*
+- [Central banks going crypto. Is it a good idea?](a75efd5c-ecee-4a55-85b8-68503560c641.md) · *markets* (gillian-tett)
+- [City/pay: American portions may lure CEOs towards NYC](8abd164e-c582-4881-b24a-75f35ffc243a.md) · *lex*
+- [Los Angeles’ homelessness crisis is reaching a tipping point](d038823a-0d0b-4db4-9bd1-0b5601224631.md) · *ft*
+- [The mistakes companies make during job cuts](f1623439-e013-478d-a533-7505d1133fca.md) · *ft*
+- [Adidas: Yeezy come, Yeezy go, Bjørn leader clears up the mess](b5030af7-5e9f-4f49-b2ef-50959474b92d.md) · *lex*
+- [Turkey’s opposition candidate faces uphill battle to challenge Erdoğan](55fc7ac9-30f2-4d08-b704-e7f5a9adec65.md) · *ft*
+- [Top four fragrance groups raided in co-ordinated antitrust probe](ebe2087e-198d-40dd-9615-e090facfb99f.md) · *ft*
+- [VW tempted by US subsidies as EU readies green plans](c10e7102-eec6-421f-bd59-ad4509055ce9.md) · *martin-wolf*
+- [Fiserv: the Steady Eddy that processes America’s readies](13ac6952-9126-44af-a1af-252a9625967a.md) · *markets* (lex, technology)
+- [Rivian Automotive: a green bond to get into the black](4a95e24d-b22f-44a8-8947-7ad6d59f670b.md) · *lex*
+- [The fault in R-stars](a5fa0811-36c3-432f-b8c1-646f9e2c9ca2.md) · *alphaville*
+- [Germany slams the brakes on the EU’s engine ban](c763c4f2-1f1a-40c1-9816-f16af4f6f5be.md) · *ft-view*
+- [FCA contacts banks’ boards over failure to pass on interest rate rises to savers](6f6d44f2-a873-46ce-8797-1dda0d24ff94.md) · *ft*
 - [Cost of gene treatments for once incurable diseases too high, scientists warn](0f3e32bf-10b7-4ec2-b4e0-6792fad10929.md) · *ft*
+- [An angel falls from auto heaven](a68db513-63e0-49de-b398-057a434984bf.md) · *alphaville* (markets)
+- [EY split paused amid partner infighting over fate of tax experts](7d2cddf6-5d5a-4011-b860-7e8d2705d7e4.md) · *markets*
+- [University research ‘spinouts’ to be reviewed by UK government](ddbda3b5-efd9-4ed7-82ec-1f7e1e7b1777.md) · *technology*
 - [Britain plans looser foreign worker rules to plug labour gap](964bd36f-1069-4c34-8059-e6973414ad9a.md) · *ft*
+- [Netherlands to restrict chip exports after US pressure over China threat](e911774c-a048-4ed1-9f90-e4bb684a3156.md) · *technology*
+- [Silvergate to the pearly gates](ac99e3e4-e29a-4620-9cf8-74bc97756d52.md) · *alphaville* (markets)
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](07428f7a-ee56-4d31-9d48-3dfe40e68bb5.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](1957d236-5a0e-4592-81e1-da26fbbcb4cc.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](1f47a2f6-708a-4e9f-a706-465773ff9f26.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](24aabe52-736a-4aff-a5b3-6bb72a36b688.md) · *ft*
 - [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](2e1fcc12-a071-4e13-ac44-0d1bced958c1.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](4b6ebcd8-98ff-4130-9efd-d02e8cacb414.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](51f73efc-975a-448d-ad04-f9a7d3687e42.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](6b745326-b249-4596-8271-616c338e4c86.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](71349650-59f4-42f8-9c63-dd6e9f77a92e.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](8867cab2-4d03-4862-84ef-892090191a74.md) · *ft*
 - [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](983c2174-a6e4-4c4d-83a9-f3ba2ce69a98.md) · *ft*
 - [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](9aa18e28-9f60-4280-9c80-ae99927afd9b.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](a0689c55-e8f1-4caf-befd-97ee0e209c55.md) · *ft*
 - [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](bf4bc392-8fa8-4e4e-a2a4-2adf4655bcf8.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](cb0813f6-7ad9-4837-9eb3-2f392bfda842.md) · *ft*
 - [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](ccbce64c-6382-4501-801c-8bfa88c56b69.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](d8af37b8-cacc-4972-a353-7f5a2f4541a4.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](d9f0f35a-172a-4145-8956-9460e6fc4960.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](dc8399f1-ef2f-49bd-9367-ee726a8268d8.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](e20fd5a3-2adb-4a20-a2aa-c5fc6c37837d.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](e6c81a73-1de7-4d11-b594-67a654a4a611.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](eb69a889-186f-40f8-95a0-1962f19d2e1a.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](f21f81a5-ea37-4dc3-97ed-354b2fa1b07f.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](f454c237-8adb-44fa-8ec4-0be09910ab57.md) · *ft*
 - [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](f4ec07b2-39af-4fda-b8d3-e8ff1374b3d3.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](f53b1682-1ca7-4087-802f-1306fb7febf1.md) · *ft*
+- [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](f7dd9e74-2d2c-4199-b63a-a984af5ed41f.md) · *ft*
 - [Live news updates from March 9: Silicon Valley Bank tumbles, Russian missiles hit Ukraine](f8f3d454-de55-4787-b454-dd478775b4ea.md) · *ft*
+- [JPMorgan sues Jes Staley for damages tied to Epstein lawsuits](329d3fa5-8715-4a8b-a9a8-f8c870adb26f.md) · *ft*
 - [Crypto bank Silvergate to shut down in face of market turmoil](cf88319f-641a-48c6-9925-0d9e6a201466.md) · *markets*

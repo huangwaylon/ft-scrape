@@ -1,6 +1,6 @@
 # 2023-02-03
 
-120 articles · [February 2023](../README.md)
+122 articles · [February 2023](../README.md)
 
 - [Letter: Here’s one suggestion to free Europe’s golden goose](ebf4b885-4eb6-4aa4-a1f7-3bc54547a440.md) · *ft*
 - [FT Crossword: Number 17,323](6cf99e36-a107-4621-9618-49c8df3d2c28.md) · *ft*
@@ -24,6 +24,7 @@
 - [Miriam Toews on her bestseller Women Talking becoming an Oscar contender](fdfaf0d0-3347-426b-80be-af5256014418.md) · *ft*
 - [US investors dump domestic equity ETFs for overseas funds](712272d3-652e-42eb-85be-0f49a5938a16.md) · *markets* (equities)
 - [UK asset managers suffer record outflows in 2022](9674ab3a-f1f8-4a81-a934-d35ffdf2dac8.md) · *markets* (equities)
+- [Britain’s new crypto plans step up competition with EU regulations](4f35c2b2-c021-4468-a757-60b4839253dd.md) · *markets*
 - [Markets’ dove-coloured glasses](b4971b29-292a-4a51-9f16-ce3049549e71.md) · *ft*
 - [Picking sides proves too hard for CEOs in a fragmenting world](2ad51d5c-20ad-4634-9755-778e0347f09e.md) · *ft*
 - [Ukraine’s allies push IMF to approve $14bn-$16bn loan](b703023b-9f19-4647-9f0b-55aef10a9ed0.md) · *ft*
@@ -121,4 +122,5 @@
 - [Teachers’ strike lays bare the heartbreaking plight of schools](b1628f8b-8803-4620-b438-f09ae470f631.md) · *ft*
 - [Middle-class Britons are the ‘new vulnerable’, says Tyrie](c5ebcb99-8288-442c-be45-878e34d181e8.md) · *markets*
 - [Elon Musk wins investor lawsuit over Tesla ‘funding secured’ tweet](f3a1e3d8-e6f2-45df-8856-aec6d069a01c.md) · *technology*
+- [The Premier League is global because it is local](37923de2-a338-4b28-b032-efade88df7ea.md) · *ft*
 - [Letter from Vilnius — partying in the shadow of Putin](183204db-6f90-43f3-ac13-5fb0a08c66fd.md) · *ft*

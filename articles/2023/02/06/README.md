@@ -1,6 +1,6 @@
 # 2023-02-06
 
-134 articles · [February 2023](../README.md)
+142 articles · [February 2023](../README.md)
 
 - [Letter: Oxford-Cambridge cluster report was incomplete](6ac7839f-3ee9-49d2-ad5e-5cd7369aefca.md) · *ft*
 - [FT Crossword: Number 17,325](ccb5080f-7836-429c-b16d-4cc9b58c6329.md) · *ft*
@@ -86,6 +86,7 @@
 - [Hogwarts Legacy review — 1890s-set prequel is a step forward for Harry Potter](4a5f1cdc-82cb-4ddc-83f5-141008d0a0d7.md) · *ft*
 - [Corporate ‘privacy’ concerns must not derail Europe’s Data Act](4a647843-84ce-458b-8494-782166705f07.md) · *technology*
 - [Magistrates in England and Wales told to halt prepayment meter warrants](154bcc7f-20f5-47e8-96ba-467a23611733.md) · *ft*
+- [Fisking the Trussay](290bdbaf-549e-4cca-8628-05bd5768b00f.md) · *alphaville*
 - [Self-storage M&A: US rivals jockey to grow asset bases](81aa7611-e922-4397-a644-f4c505b3f8c3.md) · *lex*
 - [Gold rush continues with $17bn mega-deal](dd0b1be5-8c55-4e32-8b5b-868d3bb81294.md) · *markets*
 - [Why Turkey and Syria’s calamitous earthquakes were decades in the making](2ad5920c-aab6-4446-bcbd-9a5b355eed1b.md) · *ft*
@@ -105,6 +106,7 @@
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](1abb4170-fd12-4aba-a3e7-0ecec5fc3b95.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](1d6798c2-bb47-4e2f-a327-26c34270c4cc.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](1e09314f-6eb5-41ed-9403-4f244a05cfc5.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](1f755e09-2110-4ad4-8e15-c04355a15d93.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](225a2f3a-25a7-44d5-a0de-a426ee55cec9.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](225e77be-6178-4aec-ac70-67db2543e107.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](2647edc9-8011-4fa7-9f88-30aace5e1872.md) · *ft*
@@ -114,17 +116,23 @@
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](31fec701-4646-4cf5-8f1b-3560f402c125.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](381e66f7-b050-46de-8b65-c914c7513a1c.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](38597095-afef-4e9b-ab39-34d61ead0c1f.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](3c683684-c5b0-4fd6-911e-40e341c8c869.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](43de9e6f-1529-4cb3-b6cd-a97bf9f22b4a.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](58839360-ea1f-4b4c-86d1-a3414268a910.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](5d98154c-74c0-41d1-9dfe-9837d65ff116.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](6599364f-0f57-4759-85cb-0ebc00e3ebe4.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](6c3a768c-62b4-41e8-83ce-b8382aaab594.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](76d66f2e-c2d0-4f20-bc11-1b0b040e7d53.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](7927f8ff-8e45-453c-8e00-9134f9db7886.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](81db9877-b76b-4104-98e6-3efcdc7d98a6.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](8ed54d8d-5430-46a7-8946-ff6f025fac3f.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](926e1c05-2521-479c-931f-49d0f0e9109f.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](9d2959ce-d1f0-460e-8735-f16989e8d5c0.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](a4fc28cb-a4b1-4aa6-b239-32fe06060106.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](a60b4ecf-6916-456d-91d6-8660e7429064.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](a694fe36-093a-4208-9ba4-89bd4380269b.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](ab3575d1-1d71-4eb5-9717-ac94c680efa5.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](b4e81a0e-4584-4985-ab54-07f3e2123951.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](b732bbbd-7e41-45c2-bce7-f61826b6292b.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](b7de3448-18f6-4124-920b-064d69fc98df.md) · *ft*
 - [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](cbb8b8e8-f399-4a9a-99aa-21a4676ce5d4.md) · *ft*

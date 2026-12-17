@@ -1,6 +1,6 @@
 # 2023-02-19
 
-55 articles · [February 2023](../README.md)
+61 articles · [February 2023](../README.md)
 
 - [The curious case of Japan’s crime rate](9b722df9-0abf-4bc4-8102-e5726813914e.md) · *ft*
 - [Dollar funding for Chinese start-ups dries up](f9682546-76fb-4b65-9dce-73656aa55491.md) · *markets* (technology)
@@ -31,6 +31,7 @@
 - [The old arguments for debt cancellation in Africa no longer apply](3d486150-238e-4909-8b19-4cec9a68f5a2.md) · *markets*
 - [Early bidders pitch competing visions for Manchester United](78e8c6f0-7351-4bb4-9e0a-cb7ea5a1204d.md) · *ft*
 - [Western pleas over Ukraine fail to sway African and South American leaders](f41949bb-0812-4b43-8ced-e10ca24d2e91.md) · *ft*
+- [Marking a year in the Ukraine war](18705812-b32a-4c78-aa59-b74929cbcd7c.md) · *ft*
 - [Meta to launch subscription service for Facebook and Instagram](9ffe32be-c739-47c3-a196-31dc410482df.md) · *technology*
 - [Pro-Russia party holds protest in Moldova amid coup fears](4b590695-9cba-4719-b7d5-2081449bfb18.md) · *ft*
 - [Poland calls for Nato security guarantees to postwar Ukraine](860aa934-209b-4c17-a47d-178f285dc1e7.md) · *ft*
@@ -53,7 +54,12 @@
 - [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](9618cdb8-be8e-4143-b6c9-ad37734921eb.md) · *ft*
 - [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](a3159840-84d0-4313-9ac9-f14f2a8d72c3.md) · *ft*
 - [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](af755108-10b7-4d5b-a353-ec6f17c7bff3.md) · *ft*
+- [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](bc7e1d5c-6052-4310-800e-b86770515ac9.md) · *ft*
+- [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](c0c06329-555d-4654-9f55-e37d5540715e.md) · *ft*
 - [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](c7f70ff0-d996-455f-a8ea-5028c42233be.md) · *ft*
+- [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](d1e00354-d45f-4c5f-bee1-e205588abaeb.md) · *ft*
 - [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](da6a59b1-b344-4294-ad51-fa544912083a.md) · *ft*
+- [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](e58c7934-3578-4cd6-a709-cfb5358130d5.md) · *ft*
 - [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](e8f1eab9-4fda-4bb3-9fe1-8317a92aea40.md) · *ft*
+- [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](e980c4b1-a526-4563-a126-f13679c32ee2.md) · *ft*
 - [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](ff1b54ac-f02d-4e4d-b836-193d1f27d1c1.md) · *ft*

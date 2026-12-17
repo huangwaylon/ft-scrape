@@ -1,6 +1,6 @@
 # 2023-01-30
 
-152 articles · [January 2023](../README.md)
+155 articles · [January 2023](../README.md)
 
 - [FT Crossword: Number 17,319](a2564dd9-8f20-46b0-bd3b-b350e791f5c8.md) · *ft*
 - [UK company profit warnings up 50% last year](f4a28bd1-ead2-4b68-9270-0586a9925059.md) · *ft*
@@ -27,6 +27,7 @@
 - [Thriller round-up — Midlands Noir to international double crosses](75885131-50f0-43cf-a475-d999b239d5f7.md) · *ft*
 - [Global fixer of corrupt energy deals sentenced to year in US prison](6911fab3-ec10-4bcf-a2c7-a772f5f8ad37.md) · *ft*
 - [UK braced for biggest day of strikes this winter](5308851a-fff5-436f-8f0a-8c84d74fcc7b.md) · *ft*
+- [The growing tensions around spinouts at British universities](a2cb4877-c50e-4353-a697-cd5343eaae2d.md) · *technology*
 - [Deep snow and dumplings: heli-skiing in Georgia](e2241256-996f-4d74-b52b-3d5f6415787b.md) · *ft*
 - [Spain’s biggest banks prepare to challenge windfall tax](64c3fccb-ff6d-4501-a4cf-a8c4147ea52d.md) · *ft*
 - [Putin vs the West TV review — world leaders face up to failures to stop Russian aggression](1403c53e-18a1-4745-bc4f-444e1070c27a.md) · *ft*
@@ -34,6 +35,7 @@
 - [EY came close to uncovering Wirecard fraud in 2016](22df12ef-eec0-43c2-9cb6-3931e6a29285.md) · *ft*
 - [Central banks set to lift interest rates to 15-year highs as investor jitters grow](ef8452ca-f7bb-499f-a67f-51b13a5ad76c.md) · *markets*
 - [Shoshana Zuboff: ‘Privacy has been extinguished. It is now a zombie’](0cca6054-6fc9-4a94-b2e2-890c50d956d5.md) · *technology*
+- [Crypto ETFs roar into life with eye-popping 2023 returns](93b77a70-42cf-4c6c-943e-842b70984720.md) · *markets* (equities)
 - [Blackstone steps up tenant evictions in US with eye on boosting returns](5ac750a5-c454-485d-8974-17627c47ea20.md) · *ft*
 - [The real cost of shadow work](c2913c55-b9f5-44fa-b6dc-7cd7a2659925.md) · *technology*
 - [UK dividends forecast to shrink in 2023](f983434c-dbec-425b-8f20-e20ec5fa74b6.md) · *markets* (equities)
@@ -105,6 +107,7 @@
 - [FirstFT: Washington halts US companies exporting to Huawei](70877867-ed97-40bc-ae7f-7356ee6cfc6a.md) · *martin-wolf*
 - [UK review of EU laws expanded after 1,000 pieces of legislation added](060b957b-97e8-4580-ad48-a538fcc423fd.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](05b5ca4b-541d-4904-b735-9446c9afe0c9.md) · *ft*
+- [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](064d3d63-7614-477f-9d79-e5ddbb83c0a0.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](0ef1f459-f014-4575-9b29-f46765058f05.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](0f8ee226-81b2-4a95-8799-370fec0eb2b0.md) · *ft*
 - [Live news updates from January 31: Eurozone economy grows in Q4, ExxonMobil posts record profit](14facf50-f856-4f0f-8cb3-c317c00a8e0c.md) · *ft*

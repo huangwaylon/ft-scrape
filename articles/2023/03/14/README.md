@@ -1,19 +1,91 @@
 # 2023-03-14
 
-15 articles · [March 2023](../README.md)
+87 articles · [March 2023](../README.md)
 
 - [FT Crossword: Number 17,357](8d3534bd-246d-479d-bd73-4ccb3654a9f9.md) · *ft*
+- [The best Indian restaurants in Hong Kong](b60a650f-e31d-4573-8c6c-9fccc06a45f1.md) · *ft*
+- [Letter: Georgia’s pro-western protest is at a crossroads](896088b3-8ba9-4ab4-841a-81bdc874b9e1.md) · *ft*
+- [The weekend US officials hatched a plan to stave off a banking crisis](56a8df6b-3466-4524-9f02-16bc3276c580.md) · *markets*
+- [Siemens scours south-east Asia for deals to diversify from China](a84b8cf4-53b4-4470-ad92-818978c72b2a.md) · *ft*
+- [Large US banks inundated with new depositors as smaller lenders face turmoil](2b580939-a4b6-48d2-8eb6-629b4cb1e06c.md) · *ft*
+- [US bank shares rebound after rout sparked by SVB failure](8a26a0fa-59a9-4b7c-a86c-38bfa1bcc047.md) · *markets* (equities)
+- [Labour accuses UK government of complacency over Biden’s green plan](7c6cd349-0570-4394-9220-57ab4e6e409a.md) · *ft*
+- [SVB jitters spread to global markets](21f2f77c-0e1c-44b0-bd5f-61e01fc4302d.md) · *ft*
+- [The high-living entrepreneur brought low by his links to Wirecard](a1753466-8924-40b2-8521-d5caa373e828.md) · *ft*
+- [Rare whisky: better than liquid gold for investors](4a3f4e64-2f93-43a9-b9b1-d2b8acda3f74.md) · *ft*
+- [The persistence of the trauma memoir](17c5848a-bfbb-40fb-b499-80eb771faab6.md) · *ft*
+- [Is he wearing foundation?](ce838416-fdd5-4a51-9c53-4c13601baf36.md) · *ft*
+- [Northvolt: the Swedish start-up charging Europe’s battery ambitions](577920d3-1c60-4105-9503-80e655280d3a.md) · *ft*
+- [Silicon Valley Bank crash is a red flag on rate risk](02576e3c-67c8-4a7c-86b3-bc9c270a90b6.md) · *markets*
 - [Jumbo vs Dreamliner: a pilot’s perspective](117845bd-6338-4fc6-a593-ea4046cde087.md) · *ft*
+- [US banking crisis could sway ECB from committing to future interest rate rises](5e3eb3dd-ac53-40e1-beb4-9cfb03a8e253.md) · *ft*
+- [The letter-writing campaign in pursuit of Russian sanctions relief](8f1cb299-dc7e-45f3-9fe2-6dad5b68573e.md) · *alphaville*
+- [What’s the best way to pass money to my grandchildren?](149cdac1-5a2f-4358-a34d-a037f406a5c5.md) · *ft*
+- [The race to revive Silicon Valley Bank](6f10f5d9-2ca6-44b8-811f-c2d71cbf0718.md) · *ft*
+- [How financial stability can be hard-wired more into the UK Budget process](452cd95f-6fe0-43f8-aeb2-498889e9f1d8.md) · *ft*
+- [China casts itself as Middle East peacemaker with global ambition](9d832121-022b-4b56-bf84-95a237e698e8.md) · *ft*
+- [Wealthy cities can breathe cleaner air but India’s air pollution worsens](438562af-d815-4ed5-83ce-c65b85db5782.md) · *ft*
+- [Lebanon’s banks begin strike action over ‘arbitrary’ judicial decisions](bdbfe480-4877-421b-9087-c78fa7094740.md) · *markets*
 - [Will another bank fall?](84dc06d5-2cb7-4c0c-b0a2-5b2ab76e60eb.md) · *unhedged* (markets)
+- [What they don’t teach you about money](9c9af022-d90e-451f-a7a3-5c50d018a2ca.md) · *ft*
 - [Why Europe reckons it is immune to Silicon Valley Bank contagion](4a2ad60b-7338-4b63-83ea-a15273ef887d.md) · *ft*
+- [Credit Suisse finds ‘material weaknesses’ in financial reporting controls](3605c3fb-973d-440d-88e3-9ddf367bbef2.md) · *ft*
+- [FTAV’s further reading](8adfa0e6-3e54-4562-ae22-3dcaf9bfbe23.md) · *alphaville*
 - [The US bank system is more fragile than you’d think](84c4446a-d7aa-4f70-a286-adeb4fc4988c.md) · *alphaville*
 - [Jeremy Hunt to raise UK tax-free pension allowances to discourage early retirement](248b0df9-a594-478d-9466-83cdd1f74617.md) · *ft*
+- [US consumer prices rise 6% at tricky time for Fed amid Silicon Valley Bank fallout](5fe8394f-9a4c-4dad-81c4-9d5c0adae542.md) · *ft*
+- [Vivendi in talks to sell 100% of publishing house Editis](4c776458-6c12-453d-99ff-e015b3c61144.md) · *ft*
+- [Sunak adopts European mainstream with fresh language on defence](111f5065-ecf0-4e64-b10e-b3e17422bc40.md) · *ft*
+- [US clinic offers ketamine therapy to treat alcoholism](2d142cff-1a92-4652-b2d7-86c29ab9566c.md) · *ft*
 - [US set to become world’s largest LNG exporter](2d78c322-ac8a-4595-add6-cf182d1712d7.md) · *markets*
 - [See the canvas. Get the T-shirt](94775aa1-d517-41e8-a505-fab7abfef298.md) · *ft*
+- [Japan banks: US bank woes makes scrapping yield curve control difficult](24aac859-5287-4647-b23e-1cf2ed841b49.md) · *lex*
+- [Key bid can lead to excellent small slam](86be2e9e-154c-45ff-bcf2-87bb70f46d66.md) · *ft*
+- [Japanese ghost stories inspire two very different horror games](925dad08-d850-4631-b6f6-32981ff0aa33.md) · *ft*
+- [US regulators are setting a dangerous precedent on Silicon Valley Bank](b860ebb6-f202-4ec6-a80c-8b1527c949f4.md) · *markets*
+- [Brussels at odds over funding rules for nuclear power](65ad412f-3700-4c5a-8efe-2a4c8c6d6341.md) · *ft*
 - [Britishvolt owed up to £160mn to creditors when it collapsed](461f813e-3421-4a29-b1e9-67b94898bf1a.md) · *ft*
+- [The Signature Bank musical universe](9f5fb420-0481-4804-9971-f1d4ad7fbb1b.md) · *alphaville*
 - [VW ramps up investments in electric car transition with €180bn injection](64b52fa1-6db9-48ae-86fb-69c15f346a9e.md) · *ft*
+- [Dance Your Way Home — our need to boogie on down](66018db3-30bc-41ea-b708-f8437f57c51d.md) · *ft*
+- [Snitching to an empty home hotline won’t help the housing crisis](d3f78931-714c-4a9c-84ef-8ff0e9648e9d.md) · *ft*
+- [Hedge funds stung by bond market fallout from Silicon Valley Bank collapse](36782b7f-cbd2-4fc1-9451-788d7518a278.md) · *markets*
+- [Moody’s blue on banking](612a92e2-cdd0-4a53-a0cf-3c076af5fa5d.md) · *alphaville*
+- [China pharma: sector that tested world takes test of its own](abee902f-c43e-4bec-a3d0-0dbe8b49f749.md) · *lex*
+- [Spain’s tomato and pork prices pushed up by foreign demand, says Mercadona boss](81a9fde7-def7-4741-862a-1d821b595505.md) · *ft*
 - [Lottomatica IPO: listing will boost gambling group’s acquisition pot](719493f1-c847-45ef-a158-a319231282c6.md) · *markets* (lex)
 - [UK power: nuclear plant extensions show need for new capacity](1003be5c-ce8a-4fc2-b575-4b0409d7d068.md) · *lex*
 - [War crimes prosecutor will travel to London next week](83102b3e-bba7-4242-9cf0-cd45c8163081.md) · *ft*
+- [The Budget looks set to ease pension tension for high earners](b4921f2c-9e03-4992-a65f-b12b4eef2780.md) · *ft*
 - [Buyout titans weigh purchases from Silicon Valley Bank loan book](43f8e0ca-f0fb-4ecb-b568-a242398643bc.md) · *markets*
+- [Nina Simone’s life story vividly told in Ballet Black’s Nina: By Whatever Means — review](a85429cd-ef9d-4b1c-85c2-776772e678fa.md) · *ft*
+- [Banks are designed to fail — and they do](09bfbb8d-22f5-4c70-9d85-2df7ed5c516e.md) · *martin-wolf*
+- [US justice department probes Silicon Valley Bank’s collapse](298b558d-b599-4eb6-9c85-3c6b124f47ef.md) · *ft*
+- [Pfizer’s revised EU Covid vaccine contract meets resistance](62c225f5-0652-4acd-977b-99fb357dbd3f.md) · *ft*
+- [China plays peacemaker in the Gulf](bd5c5053-c81b-426e-836b-02c999107224.md) · *ft-view*
+- [Russian jet collided with unmanned American drone over Black Sea, says US](c563ee18-7674-4f00-800e-28662cc4c60d.md) · *ft*
 - [Plan to plough $1bn into sustainable farming in South America misses initial target](9c29a4c4-7adf-4ab2-a05b-21358e737c93.md) · *ft*
+- [England’s regional mayors face greater oversight in exchange for more powers](d22f8bc2-57d1-4a44-ac53-f00235a6f975.md) · *ft*
+- [MPs demand details of Treasury ban on Michael Gove’s Whitehall department spending](8d461a9f-13a7-4db4-88a8-16f0363423da.md) · *ft*
+- [ChatGPT maker OpenAI unveils new model GPT-4](8bed5cd7-9d1e-4653-8673-f28bb8176385.md) · *technology*
+- [Argentina’s inflation rate tops 100% for the first time in three decades](acca94f3-6bad-4832-94fc-563865d4e241.md) · *ft*
+- [KPMG stands by audits of Silicon Valley Bank and Signature Bank](1f21169f-da29-4e74-af79-0f9230eb873e.md) · *gillian-tett*
+- [FirstFT: Fed prepares to tighten rules for midsized banks after SVB collapse](75582c30-acce-4747-8102-04b99d9be983.md) · *martin-wolf*
+- [You’re fired: is there a better way to make lay-offs?](12220c1e-a3f4-4c5d-a71c-eb8bf5564718.md) · *ft*
+- [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](2fb5a8d0-4d50-4f5e-bb22-228a9b4aa420.md) · *ft*
+- [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](462037fc-7610-47fd-9f9d-d396bb87c452.md) · *ft*
+- [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](4f393e16-9487-443b-a0e8-43113b8ced74.md) · *ft*
+- [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](572ac87c-78ad-4c85-b4f8-930c7d47cf2e.md) · *ft*
+- [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](65e6ade1-0e03-465d-9b1a-992efa77cd49.md) · *ft*
+- [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](6a44985d-2a8d-4b24-843a-ef88ee2b6a65.md) · *ft*
+- [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](6c276d8c-eafd-4079-9d37-48a1910a36a2.md) · *ft*
+- [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](6fa2ec30-87b0-425c-9e6f-2f7c2b9769e7.md) · *ft*
+- [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](704746c4-6c92-46e2-8c3e-d5dba8b6b5fd.md) · *ft*
+- [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](7370306d-eebf-4c88-9a09-dc25cfd7b8cb.md) · *ft*
+- [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](77c66b5c-1541-48ed-9803-d064c9f70f7a.md) · *ft*
+- [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](800adb49-728f-4b2a-a64e-3b13b9e80914.md) · *ft*
+- [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](8627a6cc-5d8f-46fb-b294-224ab34a28f8.md) · *ft*
+- [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](98b41c58-7697-42e4-be07-ea79021ff87c.md) · *ft*
+- [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](a09a2d17-613a-45f5-b9bb-f00a8e147334.md) · *ft*
+- [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](ea1fe6df-eb68-4bed-8a58-c5fe567ee235.md) · *ft*
+- [Live news updates from March 15: Swiss central bank pledges to support Credit Suisse, Apple supplier predicts demand decline](f6e81c2f-16f4-407d-b989-03b349c988ff.md) · *ft*

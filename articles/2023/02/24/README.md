@@ -1,9 +1,12 @@
 # 2023-02-24
 
-136 articles · [February 2023](../README.md)
+158 articles · [February 2023](../README.md)
 
 - [Letter: All the news that’s fit to be digitally generated](b2b914d8-b68e-41f2-a12d-fe31a3c0e373.md) · *ft*
+- [Letter: A Big Oil ‘carbon takeback obligation’ makes sense](b3b1c590-49fa-43cf-8186-2231fc536d8f.md) · *ft*
 - [Letter: Yeah yeah, as I was saying](b62620eb-e902-4bfc-9b8e-90676031deaf.md) · *ft*
+- [FT Crossword: Number 17,341](5fe42c7a-873c-40c9-8209-d00d83215d9f.md) · *ft*
+- [UK consumer confidence hits highest level since April 2022](8722b474-fff0-459c-8011-4a6930354e48.md) · *ft*
 - [AI going awry](8d8c6389-d2c0-42cb-8087-3228c703981f.md) · *ft*
 - [Anime and ‘The Last of Us’ are transforming Sony’s business](fb8cbb0e-78aa-4862-b11c-1d33f7d44b09.md) · *technology*
 - [Letter: Singapore savings rate has magical motivational effect](0d1f16a2-116a-4484-bb28-cf0168ca813d.md) · *martin-wolf*
@@ -17,6 +20,9 @@
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](068be107-a189-4ec7-8ec7-bc0232757ada.md) · *ft*
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](0a876266-9860-462d-b285-8b2873d3dfcb.md) · *ft*
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](0a925ebe-1e03-4f3b-90dd-530dfaccd0dd.md) · *ft*
+- [Ukraine war one year on: Updates from the first anniversary of the conflict](0efdba06-fc73-420c-b028-f70fb37b6984.md) · *ft*
+- [Ukraine war one year on: Updates from the first anniversary of the conflict](11675db1-09e5-4750-8bb5-ae317b50c301.md) · *ft*
+- [Ukraine war one year on: Updates from the first anniversary of the conflict](14198f3e-910e-463c-86f7-c10d219cb240.md) · *ft*
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](16fbab02-98f4-4ae2-8b7c-c537c0f9414c.md) · *ft*
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](1e93c3b3-3177-40bc-bb9a-24b4144e9488.md) · *ft*
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](1ec7984b-db8a-43ff-8504-8f59e0016fe7.md) · *ft*
@@ -29,8 +35,10 @@
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](5298cb13-04b3-44ad-b012-502bca19d532.md) · *ft*
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](56876872-2dce-4f06-8090-0555ea9e33ed.md) · *ft*
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](5eb81bf8-47dc-41d1-8a6d-ffb9f39a9891.md) · *ft*
+- [Ukraine war one year on: Updates from the first anniversary of the conflict](777bf308-f403-4b3d-a282-19cb9b190a45.md) · *ft*
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](7985e203-cbf9-481e-9c6c-59e746939497.md) · *ft*
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](7b8ebf6e-7e66-42e1-aaaa-2315af3edf08.md) · *ft*
+- [Ukraine war one year on: Updates from the first anniversary of the conflict](8dd13280-a35f-4051-90ef-05285b0970b2.md) · *ft*
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](91270c5e-d5d0-4874-9f0e-862a5473803a.md) · *ft*
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](a05c3b2e-6893-48b6-94a4-02f35f80d79b.md) · *ft*
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](a51603f2-9a42-45ca-a986-f2ffe194fb9a.md) · *ft*
@@ -42,6 +50,7 @@
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](b4e88c1f-d329-4f1d-8110-2debee14ef52.md) · *ft*
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](b975f8bf-9e5f-4792-8aeb-547981c67f97.md) · *ft*
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](ba171543-b014-4aae-8404-6a7ad7d0e3f2.md) · *ft*
+- [Ukraine war one year on: Updates from the first anniversary of the conflict](ba1e4d6c-15b2-45ad-b23e-0bf8d6e8b192.md) · *ft*
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](ba8c54ff-68d0-4550-9d74-d625225129f1.md) · *ft*
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](c26d54ba-ad0f-4e06-82b4-bf94e39243e5.md) · *ft*
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](c42bc825-0f53-4902-9cb6-af68a0dffc9d.md) · *ft*
@@ -57,11 +66,14 @@
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](f6092446-5921-4adb-872b-b7513a721a27.md) · *ft*
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](fca3963c-2857-4e74-bde4-2ff7e9bea0b5.md) · *ft*
 - [Ukraine war one year on: Updates from the first anniversary of the conflict](fd571f14-502b-40c4-949b-7020cba5a60e.md) · *ft*
+- [Ukraine one year on, with filmmaker Nadia Parfan](0da023d0-a941-4fbb-ac6d-bf6e401e6d00.md) · *ft*
 - [What is it? Do I want to go? The metaverse explained](3045787e-9e03-4d37-9a3e-eb580690de6a.md) · *technology*
 - [Robert Levin and the Academy of Ancient Music’s marvellous return to Mozart — review](f78e4c6f-935e-4035-9faf-e89181efd6b2.md) · *ft*
 - [Metaverse creator Neal Stephenson on the future of virtual reality](0ecab009-6543-4386-b936-0eecc9293d2e.md) · *technology*
 - [US shale oil groups’ record profits threatened by cost inflation](d0c25303-7b69-4c7d-9825-aafecb563fd1.md) · *markets*
+- [Between worlds: a metaverse special](840055e5-a248-4822-b886-5df645123e6e.md) · *technology*
 - [What Gucci and others learnt from the metaverse](d4c3d51f-4568-400e-8ca9-7706539d9cae.md) · *markets* (technology)
+- [In search of the white house of Casablanca](1eda0652-6923-4cc8-985d-69fbbba4ffce.md) · *ft*
 - [Engie urges Europe to boost local energy supply chains](4f18c634-f550-4cc2-b631-8241d3fcc7f4.md) · *markets*
 - [China’s wealthy struggle to find private jets as travel rebounds](a4246f33-8123-4d8e-93a3-82eefa909fc2.md) · *ft*
 - [US makes ‘no apologies’ for prioritising American jobs, clean energy tsar tells EU](cb0a8ddf-6b32-49d8-8870-d1384580e9c9.md) · *ft*
@@ -76,6 +88,7 @@
 - [The trouble with corporate bonds](fd42aacf-e358-47ca-a34d-283f3a550e76.md) · *markets*
 - [Management consultants drop the axe on themselves](1415895e-c4dd-49b4-ae13-3d6152508f6a.md) · *ft*
 - [Russia’s ‘dangerous’ move raises fears of new nuclear arms race](c8ddf2c0-eda5-4956-8a37-8e35f63b75f2.md) · *ft*
+- [Tax year end — don’t forget your spouse](c81860b1-c821-45fd-913c-791270a9292f.md) · *ft*
 - [America’s obsession with big cars has fatal consequences](a75a6623-67f4-41d1-a0ca-cedc9fda4f90.md) · *ft*
 - [Vivek Ramaswamy’s fund manager Strive sticks to its ‘anti-woke’ mission](c7ccc5ea-3e8f-49a1-b250-31365f4f33e0.md) · *markets* (equities)
 - [Ukrainian film-maker Nadia Parfan on art and resistance](01eab288-d971-4b75-967d-5564d36e47f4.md) · *ft*
@@ -83,6 +96,7 @@
 - [Ukraine one year on, with film-maker Nadia Parfan](c4ea3e18-0c9b-448b-8ef9-599664ac87aa.md) · *ft*
 - [Further reading](030508fd-f11b-4002-9af5-1aaf70b0bc01.md) · *alphaville*
 - [How a year of war in Ukraine changed Europe for good](1ce6c381-805b-43f6-90c2-bd8670653e7b.md) · *ft*
+- [Trickery reigns in distressed debt](1ad220ad-124e-49f7-9f06-286274322a65.md) · *unhedged* (markets)
 - [British Airways owner returns to annual profit for first time since pandemic](9803c6ef-8331-418a-b4ba-d01c78ed772f.md) · *ft*
 - [Asset manager Jupiter suffers outflows for fifth consecutive year](55156779-3b88-45d7-a3f1-a29d9d95db00.md) · *markets*
 - [Gorillaz: Cracker Island — where’s the colour and bounce?](33eb562a-ff32-48b1-b5e5-e7de3e9a491b.md) · *ft*
@@ -90,6 +104,7 @@
 - [The countercultural cool of Marin County](4184e1b6-a261-4780-b334-bde491311703.md) · *ft*
 - [Labour weighs pursuit of growth and risk of reawakening voter fears](07486b39-9be0-4f4f-8740-aa35976b9cc8.md) · *ft*
 - [Don McCullin’s Somerset: ‘It’s like the Garden of Eden’](e53ed8ca-9942-4536-ae1f-52f9346ead42.md) · *ft*
+- [Recession fears return after German economy shrank 0.4% in fourth quarter](84d324ac-83b2-4f65-a367-b4b391bff2bb.md) · *ft*
 - [US stocks record worst weekly loss in 2 months on inflation fears](f74f14b4-5de1-4ef6-aa18-b4c0d7cedb69.md) · *markets* (equities)
 - [Grounds for hope after a year of war in Ukraine](31501618-fa2e-428e-a1b7-e9501460e42a.md) · *ft-view*
 - [BASF outlines further cost-cutting and 2,600 job losses as it downsizes in Germany](b0b2b2c2-ee63-4989-afab-6882feab4b73.md) · *ft*
@@ -102,6 +117,7 @@
 - [‘Like Icarus’: Russian mercenary Yevgeny Prigozhin falls foul of Kremlin old guard](ce9723c7-d7e6-4f74-b50e-d145ab8bd5df.md) · *ft*
 - [How does your 2023 bonus measure up?](ed54c5d6-07d0-4204-9c79-2390844d0140.md) · *markets*
 - [From a Jeff Koons to a Roman spoon, the unbearable shame of breaking things](7b6a85c6-d725-43c6-aa91-93e18370380b.md) · *ft*
+- [FT Weekend Quiz solutions](92f59bd8-3042-4fcb-ae7c-384a3997efe6.md) · *ft*
 - [The £1,850 snowdrop — inside the wild world of precious plants](3d95d23f-cb04-4ad6-b399-530b9c874972.md) · *ft*
 - [FT Weekend Quiz: Renovated Church, London Olympics and ‘Chocolate Salty Balls’](c1727b3f-a7d1-4acb-8666-08807d1ff72c.md) · *ft*
 - [The two sides of crypto in Ukraine war](a3b59f3b-d0b3-4047-af71-c8ef61aa8d58.md) · *markets*
@@ -110,7 +126,9 @@
 - [Poland’s affinity with ‘Bidenski’](498f3b3b-c80d-469d-9c81-e6281153947b.md) · *ft*
 - [Fifteen-minute cities are suffering their 15 minutes of fame](abe2314b-d65c-40f4-a148-765de193cd8a.md) · *ft*
 - [The west’s limited support for Ukraine fails to measure up](46d8ddd6-ff6b-4560-96a6-bf795b9fe986.md) · *ft*
+- [Short cuts: Qantas unveils cabins for world’s longest flights](a72e32a7-a27f-4562-8175-ce7cbcf6aac7.md) · *ft*
 - [Puffin to publish original versions of Roald Dahl books after censorship spat](fb4c7ca3-965a-4f75-8d7f-4bb46186a838.md) · *ft*
+- [Quiet luxury takes hold at Prada — and elsewhere in Milan](a01fa8ab-b2e7-48f9-8a9e-41e6b0750dae.md) · *ft*
 - [Rishi Sunak’s high-stakes gamble to finally get Brexit done](94fddf28-59fd-43c2-9e95-53efe47fe506.md) · *ft*
 - [Jupiter: new management counts lucky stars as results surprise](5b92e232-40ed-4861-a816-ec66074114a1.md) · *lex*
 - [That colossal Wreck](913bcf7c-1b27-4d3a-8386-c2797f1087ca.md) · *alphaville*
@@ -119,13 +137,16 @@
 - [Dutch gasfield that caused earthquakes earned oil majors billions](bf4e5a9e-b5bb-44cb-9593-dbe1b56bb9f6.md) · *markets*
 - [UK cars: motor industry shake-up reaches retailers](8b1b4baf-e532-4568-8a79-592ddcce727b.md) · *lex*
 - [The low-profile Qatari heir bidding to own Manchester United](c92a7489-42f0-45a6-bd86-10e342d7dd43.md) · *ft*
+- [Directors’ Deals: Peltz cuts Unilever stake](9d5531b2-2c58-4f88-8e37-7a9ab39d0dfe.md) · *ft*
 - [Beyond Meat: fake steak maker benefits from cost controls and trimmed ambitions](17f173e2-278f-4139-8b27-7f5146b4af72.md) · *lex*
 - [Mobile gallery brings art to England’s culturally starved communities](01c83f00-b805-42cd-a2b8-f4f45f6d5eae.md) · *ft*
 - [NHS strike action escalates as junior doctors set March strike dates](6a805463-48da-44fd-85cf-4d41b3c9e1eb.md) · *ft*
 - [Rishi Sunak to defy Tory right and push ahead with Northern Ireland protocol deal](3379c9fc-31f2-4df6-87b8-9038b3f5da4d.md) · *ft*
 - [The painfully high price of Humira is patently wrong](a8685c8d-60da-4fe8-9bba-ec1ba3bf62cc.md) · *ft*
+- [Upbeat European stocks force a rethink among investors](96d73184-7e4c-4a1a-a446-9614ee17f8b8.md) · *markets* (equities)
 - [Letter: Is the data/datum debate just political correctness?](052af20a-1f10-4072-bfa4-9bf0c9db3dc9.md) · *ft*
 - [Letter: The City’s bright idea needs a dimmer switch](d5700e01-e923-493e-9aa8-9feb674293c2.md) · *ft*
+- [Letter: Iceland jailed bankers — a paragon nation in my book](b2a3792c-a22f-4c22-a279-bf990fdceb90.md) · *ft*
 - [Letter: Gortex-clad frivolity of right to roam movement](2a3151f2-81eb-4368-aeb5-f266b275fc08.md) · *ft*
 - [Letter: When will people address damage green tech does?](a4ab9786-dd24-411d-842f-7c49fe229994.md) · *ft*
 - [Letter: NHS litigation lawyers will ‘delay, deny and defend’](977da4ab-a8af-4e60-9e89-6b8512d12070.md) · *ft*
@@ -136,5 +157,6 @@
 - [Letter: Recalling theatre tours during the cultural boycott of USSR](a900cea7-1e94-458d-b728-f8754fcf890d.md) · *ft*
 - [UK tax authority launches crackdown on holiday let owners](8a120778-520f-49c2-b59b-923849c0c205.md) · *ft*
 - [Stop making fun of managers](48fd4416-b4e1-444e-b89f-041deb7de200.md) · *ft*
+- [Everyone on the red carpet looks terrible. Why?](99b9b37d-0544-492f-ac21-96a637b035d0.md) · *ft*
 - [Trafigura missed red flags in alleged nickel fraud, court papers show](ae651251-0a36-45c5-9fcc-c36c69c5aa2d.md) · *markets*
 - [Boris Becker: ‘I’m still in the game. Just have to play better’](54eb0edb-aa51-4ac1-8451-c356ee217f05.md) · *ft*

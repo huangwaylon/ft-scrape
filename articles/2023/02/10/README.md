@@ -1,10 +1,11 @@
 # 2023-02-10
 
-150 articles · [February 2023](../README.md)
+162 articles · [February 2023](../README.md)
 
 - [FT Crossword: Number 17,329](e3746cd6-bc2c-4ea9-826c-b10d1fb8c0a1.md) · *ft*
 - [Letter: Net zero: ‘as unattainable as it is unaffordable’](db84368d-46ae-4baa-b231-46265f64f40d.md) · *ft*
 - [Letter: Find me a more wasteful way to fund local councils](04397f93-b5bd-4e01-a49e-201cb8d747b9.md) · *ft*
+- [Letter: Whitehall infighting is bedevilling levelling up](117b1003-a68d-460f-b216-5e269e8cfe6b.md) · *ft*
 - [Letter: A piece that displayed that iron law of finance](c80650c3-dc1c-4c08-9bc9-fa84f89b4820.md) · *martin-wolf*
 - [Samsung shifts upmarket to tackle sagging phone sales](bbb5415b-dd3e-4e58-b73f-9fc6a947d303.md) · *technology*
 - [Zelenskyy on European tour pleads for fighter jets](a4d8b72f-ef30-47d9-be08-1706e2aa97db.md) · *ft*
@@ -30,9 +31,11 @@
 - [Inside the Swiss clinic that promises to help you live longer](5836b8e3-f557-42fb-b1a0-3f7cd86284db.md) · *ft*
 - [‘Where’s the aid?’ Families left to bury own dead as Turkey struggles to cope](e92eadda-e19a-4211-8e1f-b50548a95757.md) · *ft*
 - [The death — and rebirth — of the ski resort](e595227f-7f57-4501-97d4-627647b06384.md) · *ft*
+- [Why a Brics currency is a flawed idea](02d6ab99-ea36-41c4-9ad3-9658bb1894a7.md) · *markets*
 - [China pulls back from global subsea cable project as US tensions mount](8f35bf1e-fe32-4998-9e13-a13bac23506d.md) · *technology*
 - [It’s not easy being green when you live in a conservation area](02e104fa-5959-4723-8da0-7b2b072b6474.md) · *ft*
 - [Should retail investors back emerging markets?](b764f5f8-6924-4c9d-b042-6c65750c8297.md) · *markets* (equities)
+- [Barclays probed by UK regulator over anti-money laundering systems](0a1eb38d-7409-42ba-8098-720ce9eef4d5.md) · *markets*
 - [VCTs: buyer beware, the tax benefits may not be worthwhile](4f53fe2d-eaaa-4354-9f28-287b64df8dad.md) · *markets*
 - [Adani hires US legal powerhouse Wachtell in short-seller battle](d0d318ce-b223-4026-8e7a-69bbd55d36f7.md) · *ft*
 - [Putin has ‘lost the energy war’, top trader claims as he ends bets on high gas price](d52bcb07-ba5f-4ffd-a919-53bcf9085690.md) · *markets*
@@ -58,6 +61,7 @@
 - [Code Amber](971d3ce4-7655-4d48-9fd8-3ce5e3b41e0c.md) · *ft*
 - [How to throw a large-scale party](4bdf46b1-862d-4315-a7cf-b0be5f89f953.md) · *ft*
 - [Russia to cut oil output in response to western nations’ price cap](dc898690-653a-47f1-af56-b0216abd7dcd.md) · *markets*
+- [Kelela: Raven — introspection on the dancefloor](28fa0a0c-638a-4c9f-bf9b-141532ef84c5.md) · *ft*
 - [Paramore plug their guitars back in for new album This Is Why — review](c1edb766-dc91-41ed-a540-ad5d8a2bcad0.md) · *ft*
 - [Weyes Blood, Roundhouse review — Laurel Canyon lives on in mellow, subversive songs](1bf04d7f-fab1-46bd-a292-e5b1e2f630a6.md) · *ft*
 - [US stocks register biggest weekly decline in two months](622b92c4-cbe5-43a1-b46f-cd247d7590cd.md) · *markets* (equities)
@@ -65,8 +69,10 @@
 - [Jamaica is doing great, thanks](edbc05a4-7694-4af4-a6f4-0eb4cbd1134a.md) · *alphaville*
 - [Russia launches fresh missile bombardment on Ukraine](3b3433fb-7892-4be3-b04c-c9b7005925ba.md) · *ft*
 - [Animal prints for the urban jungle](2da93ef8-faa3-4b79-802b-2b0caf686e53.md) · *ft*
+- [House museums #3: Charles Rennie Mackintosh’s 78 Derngate](21f87512-4845-438b-9105-c7a0c3aa422c.md) · *ft*
 - [Signal Fires — a powerful tale of human connection](957b14fe-3997-4275-9d76-42e92a4f8c04.md) · *ft*
 - [February blues? Add some yellows, pinks or greens to your decor](92f392ab-c2aa-4bf5-b2d3-1e2adeb3aaf2.md) · *ft*
+- [A Hacker’s Mind — how the elites exploit the system](2c43de1a-6672-4acb-94fb-bf096797a4d5.md) · *technology*
 - [Wise Gals by Nathalia Holt — the female spies who came in from the cold](cdb7ed94-f377-4bbb-b815-6e8f3c65721a.md) · *ft*
 - [Cold Nights of Childhood by Tezer Özlü — a marvel](ebc7140f-b58e-456e-94a4-571ca40d871c.md) · *ft*
 - [Siblings — personal and political schisms in postwar Germany](74a5cebc-2fcd-4bfc-b174-b8702db8cb24.md) · *ft*
@@ -88,6 +94,7 @@
 - [LA’s indie spaces give the mega-galleries a run for their money](483bfa1c-fc4f-4134-8091-e617e2c966a1.md) · *ft*
 - [Henry Taylor, Moca LA review — a visionary painter tackles race, brutality and politics](50ac819c-9f22-4e26-8ecb-2d0ec0a3ce25.md) · *ft*
 - [FT Weekend Quiz: American Sons of Liberty, Nancy Mitford and ‘The Silver Chair’](be92c7f5-2986-4522-a079-9b4c30c3c95c.md) · *ft*
+- [FT Weekend Magazine Crossword Number 626](0ab95ccf-7a37-40b7-bab6-25d6e03aaa68.md) · *ft*
 - [Update: the UK isn’t in recession unless it is, in which case it is](8834f06d-3103-4703-9ed3-61bb959d6365.md) · *alphaville*
 - [Apple/Google: Japan’s regulators focus on high app store fees](29911ba6-2cb4-4e25-97dc-d1073c62897e.md) · *lex* (technology)
 - [Saab chief says Ukraine war will drive new orders for defence group](8106c7cc-61a5-423a-8a5e-791394d73723.md) · *ft*
@@ -105,9 +112,11 @@
 - [Heist drama The Gold is a non-precious piece starring Hugh Bonneville](36a0d796-170f-4023-bee0-96d6b28100b3.md) · *ft*
 - [Adidas: brand set to lose more ground as Yeezy losses widen](ab95f2df-260d-4ec9-87c9-a89886f88448.md) · *lex*
 - [The merry-go-round of business ministry remodelling starts again](0f2bd553-eeeb-46c7-ac4b-bca5744585c5.md) · *ft*
+- [How would a UK digital pound operate and what would it mean for cash?](1247a045-6750-45ee-b3a9-f5144d4efb4d.md) · *markets*
 - [Could a digital pound pay off for consumers?](e0a096c1-4375-4140-a637-08c472659531.md) · *markets* (technology)
 - [MBA 101: Your guide to getting into business school](48ab30ba-7cd2-4a4b-94ec-57de538d32f6.md) · *ft*
 - [We should force companies to be honest about their hidden fees](b7437ee6-695a-4f83-a8d5-c0d00a02a08a.md) · *ft*
+- [Joshua Bell and Lang Lang transcend troubled times in Washington with music — review](2dd58118-1dfb-426a-ba73-d6de031b3f1b.md) · *ft*
 - [UK armed forces would last just ‘five days’ in a war, senior MP warns](4eb1af29-2491-458c-9f69-e065cba58bbb.md) · *ft*
 - [Retreat of buy-to-let investors laid bare in stamp duty data](fdacf9cd-0f46-48bc-a5be-dec780e5e3e0.md) · *ft*
 - [Activist investor ValueAct takes stake in Spotify](5f6b676a-4c3a-410c-98cf-0e96b6544c72.md) · *ft*
@@ -138,6 +147,7 @@
 - [The asset class du jour: corporate bonds](008e02cb-c4a5-4e0d-b2fc-86b533fcab35.md) · *markets*
 - [In search of an Orthodox priest in southern Brazil](a72cc0fd-fe68-49bb-8e2a-e95ac6103239.md) · *ft*
 - [Warning that Scotland faces ‘four difficult years’ of weak growth](f52131aa-7766-4fd7-9445-5ab7d1f5dc32.md) · *ft*
+- [Letter: Wikipedia’s role in court decisions is not a fantasy](2ea63d9d-c592-4363-8a48-7e35803a2359.md) · *ft*
 - [Letter: Graffiti artists are like SOE operatives of yesteryear](2596ba6c-10df-4404-9ada-9f16c71fa635.md) · *ft*
 - [Letter: A ‘hash of the crutch’ and ‘a balls of the fly’](d4cbbb75-588d-41da-b700-ec9d92539f6a.md) · *ft*
 - [Letter: Conscripts, volunteers and the meaning of sacrifice](4a65806d-5be9-4c34-9eee-da43ccb9dfaa.md) · *ft*
@@ -147,7 +157,9 @@
 - [Letter: A jolt of sunlight to this middle-aged American](ad756d1d-b13d-4539-8b6e-93fc461bd4d5.md) · *ft*
 - [Letter: Channelling the ‘late, great’ Graeber and his BS jobs](b26947d3-45ab-46d5-8c2c-a4c7312233a8.md) · *ft*
 - [Letter: Mitterrand’s reforms left France with a retirement timebomb](b13e1332-360f-4ccd-8d6f-6540c903bb61.md) · *ft*
+- [Education secretary to resist Home Office cuts to overseas students](14d97f01-8aa2-4a5a-80d0-fa9c3b05155f.md) · *ft*
 - [Ukraine war turns Russia into a nation of gold bugs](57ecdd80-82a0-4c12-9803-0ce016afdf11.md) · *markets*
+- [After Germany’s fall, which is the paragon nation?](1448eab7-fee8-44bc-a6ea-516bc41e543f.md) · *ft*
 - [I don’t need a lightshow to immerse myself in art](0fa670f4-4fd9-488e-bdf9-774c8e32b9cb.md) · *ft*
 - [Erdoğan, the earthquake and the failings in my homeland](b068a94c-91e2-4e89-8e00-627083dabfe3.md) · *ft*
 - [Taiwan and South Korea to remain key chip hubs, says MKS chief](33702630-41ea-4c60-b186-aa4212729638.md) · *technology*

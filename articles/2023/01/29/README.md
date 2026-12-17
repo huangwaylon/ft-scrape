@@ -1,6 +1,6 @@
 # 2023-01-29
 
-84 articles · [January 2023](../README.md)
+85 articles · [January 2023](../README.md)
 
 - [FT Crossword: Number 17,318 (News Puzzle)](175df2d8-2e31-48ac-8151-497149972288.md) · *ft*
 - [The problem with Kishida’s ‘new capitalism’ philosophy](44846936-4cf0-4cb5-902c-dfe534feb5d8.md) · *ft*
@@ -86,3 +86,4 @@
 - [Live news updates from January 30: Unilever appoints new CEO,](e82606fb-1549-433d-bb64-f7eb7da744c9.md) · *ft*
 - [Live news updates from January 30: Unilever appoints new CEO,](e8edee5e-6e48-4bf8-aa26-9d5dec2d7f40.md) · *ft*
 - [Live news updates from January 30: Unilever appoints new CEO,](ee3e5af5-7d48-4b06-a388-c50bb78116ff.md) · *ft*
+- [Live news updates from January 30: Unilever appoints new CEO,](f831cfb7-ef5c-4168-858e-2ba1609d1714.md) · *ft*
