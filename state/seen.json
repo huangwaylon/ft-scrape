@@ -1843,5 +1843,13 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "ff204306-3043-48f3-b521-2dbd0bdcd169": {
+    "firstSeen": "2026-12-17T06:35:04.923Z",
+    "feed": "home",
+    "title": "Donald Trump vetoes bill to release more Epstein files",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
