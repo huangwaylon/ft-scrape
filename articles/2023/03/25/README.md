@@ -1,20 +1,42 @@
 # 2023-03-25
 
-16 articles · [March 2023](../README.md)
+38 articles · [March 2023](../README.md)
 
+- [FT Crossword: Number 17,367](1fcf76ce-7c09-48cc-a531-cc78f704ee70.md) · *ft*
 - [FT Crossword: Polymath number 1223](092d7045-6eda-4350-8c30-52bb4ce9d526.md) · *ft*
+- [Delay to UK state pension age rise risks costing £60bn, says think-tank](97818be3-a2d9-4e1f-b8a1-c96737a7b8c8.md) · *ft*
 - [A very Swiss identity crisis](e74c0556-5e60-4ab2-9876-7ac687b1d021.md) · *ft*
+- [Where are all the jobs? A sector guide for students](dd59c17e-1bf7-4ad0-9c81-f15d3bc032e1.md) · *ft*
+- [My first job: what I wish I had known](3b25a0a2-7bd4-40fe-b4ab-754898498163.md) · *ft*
+- [Think of your career as a mountain: here’s how to plan your first steps](ed18d85d-5c5e-4a4a-bd17-c9018b9c76d2.md) · *ft*
 - [How to choose a rewarding career](f36c2435-a98d-4e1d-b80b-01dec94323e5.md) · *ft*
+- [How to use your experience for a standout job application](1c41c881-d10b-425a-86b0-eebc4e0122c7.md) · *ft*
 - [Human skills will be vital for future jobs](aa925f98-500f-4fe1-80fe-db1003f935c9.md) · *ft*
+- [The HTSI spring property issue](8dbf8b45-a5a8-4df3-9798-a718e0e608ea.md) · *ft*
+- [Rising rates put investment trust performance under pressure](28844c31-deff-4411-bbc3-94bbd264e706.md) · *markets*
+- [Chef Jacob Kenedy: ‘There’s a limit to how good a run can feel’](c3acb0d2-6fcc-4c6d-a389-5500d8f8c4b0.md) · *ft*
 - [Six Italian antipasti recipes to inspire and delight, by Ravinder Bhogal](4d8fbbbe-cc3d-481d-94cd-f2badeda3e93.md) · *ft*
+- [German wine has transformed itself. Why haven’t buyers noticed?](16282d49-3304-48b7-9c07-5e9f69fb90c7.md) · *ft*
+- [After Impressionism, National Gallery review — an engrossing exploration of the roots of Modernism](a8c68875-b5a5-4371-b27f-99529e9dd07a.md) · *ft*
 - [Nick Grimshaw’s fantasy dinner: Stanley Tucci, Rihanna, Kathy Burke and a karaoke machine](b2a646fe-e962-491d-93f1-3cf48cd43188.md) · *ft*
 - [Rowing Blazers expands its preppy portfolio with Chipp](10b80029-95f3-4c5f-abfc-4f6220083244.md) · *ft*
+- [A year in the life of FT Edit 🎂](dccc1ac9-a324-4345-8432-76948be26cfa.md) · *ft*
+- [Wall Street’s big shift raises case for a new regulatory stance](622e8133-066e-4279-8f83-1380501fb7cc.md) · *markets*
 - [Jiang Yanyong, surgeon and Sars whistleblower, 1931-2023](a038590e-03c0-479c-b3cd-64a678dfaba8.md) · *ft*
+- [My liquid investigation into Italy’s love affair with Tennent’s Extra](095bdb83-12d5-4cb1-8d1a-910cfc7cc685.md) · *ft*
 - [Pension ages: reforms focus attention on longevity gaps](523ffb15-c3b3-4d35-a8bf-6666a9631d4b.md) · *lex*
 - [The quantum revolution: ‘Spooky action’](11402ce1-0caa-4518-9aea-5aab1161f059.md) · *ft*
+- [FT Magazine’s Italy food and drink special](0cd71d28-3637-4be3-a1c7-c3d3e958dec9.md) · *ft*
+- [Luxury brands to capitalise on coronation jubilation](3e698117-3997-4b94-98eb-5be3c3c3bbfc.md) · *ft*
+- [Spring awakening: floral home accessories](001ff273-80e0-463d-a127-ee1734de6b4c.md) · *ft*
 - [The Glazers keep their options open](f222c126-7a0c-4eeb-bcf1-da5c121ae0c1.md) · *ft*
+- [House museums #9: Little Holland House](99585e44-f8c5-4bab-9542-120cf853ca89.md) · *ft*
 - [HTSI editor’s letter: cleaner living with Courteney Cox](a3580ee0-2c55-4464-9cff-f6a23903e377.md) · *ft*
+- [HTSI editor’s letter: from fat-loss diaries to the queen of high-street fashion](ca006ad2-741c-445f-9747-7fc92fa5c3c7.md) · *ft*
 - [Macron confronts a mistrustful France](f4232fa7-7125-4ebc-af89-9be168a7a4e5.md) · *ft*
+- [Traders pile into bets on gold price rally](f2fb5fe0-9c59-40ca-80d9-f536660e8f7f.md) · *markets*
+- [Police draft new guidance to reduce criminalisation of sex workers](07362e21-5ccc-4693-9e33-aeba71be50b0.md) · *ft*
 - [Brussels agrees deal with Germany in spat over combustion engines ban](64e9acf7-985e-4c80-8a7d-5c195398637b.md) · *ft*
+- [Outgoing UK National Lottery tech supplier in stand-off with new operator](9cfd7564-d4c2-4cac-898c-72ea72e9c338.md) · *technology*
 - [Rules for winding up big banks do not work, Swiss finance minister warns](2cfaaf47-101c-4695-92e5-b66b6abe777e.md) · *markets*
 - [Vladimir Putin plans to deploy tactical nuclear weapons in Belarus](32cdce4a-7f89-4c3a-a9b3-fa113d87bef3.md) · *ft*

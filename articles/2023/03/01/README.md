@@ -1,6 +1,6 @@
 # 2023-03-01
 
-132 articles · [March 2023](../README.md)
+144 articles · [March 2023](../README.md)
 
 - [Elon Musk lays off 10% of staff in mass sackings](5f63bac8-55f7-46c5-ad88-9bf2f2f3cc8b.md) · *ft*
 - [Letter: One-China principle red line ‘shall not be crossed’](4953088e-1121-4079-b569-a857c487883b.md) · *ft*
@@ -26,6 +26,7 @@
 - [Manchester Unspun — the story of the city’s resurrection](f818c308-4f5e-4d5e-bb60-d7817106f7a9.md) · *ft*
 - [Why 1997 was a pivotal year for fashion](c4bc6995-6d41-4d15-a09f-2caa93933c3d.md) · *ft*
 - [The perils of office exercise — an Amy Hwang cartoon](7acd4371-8a19-4bd5-b666-5556b57fb5ec.md) · *ft*
+- [My First Million: Edward East of Billion Dollar Boy](54abc776-b6a5-4ee4-b9d2-60083f3463a2.md) · *technology*
 - [John Textor’s football empire: ‘It’s not the Wall Street devil we’re talking about’](f796354a-13aa-4c0b-8ef3-536ec551fee8.md) · *ft*
 - [Why Europe is the next battleground for investor control](ca20ab46-26cf-4af6-af06-0d57f9cceda8.md) · *ft*
 - [UK salad shortages not down to Brexit, says Spain](1d246234-57ff-40af-b7c4-cfe57622890e.md) · *ft*
@@ -44,18 +45,21 @@
 - [Young, bisexual and progressive: meet Italy’s new opposition leader](9fc446fc-c59d-40cd-9883-435aee57f290.md) · *ft*
 - [What really happened with Matt Hancock’s Newcastle shirt](42114a05-384c-4626-bb1f-9379bd78d378.md) · *alphaville*
 - [Bola Tinubu wins tightest Nigerian presidential election in decades](70ec5fa5-f2f3-4e17-8b43-e7199bb89e59.md) · *ft*
+- [The frozen housing market](4e639974-4d78-4114-a3c6-dd7387f3745e.md) · *unhedged* (markets)
 - [US lawmakers increase scrutiny of China with new House committee](8dbf0afb-895b-41bd-9b34-75bc6ac05180.md) · *ft*
 - [Revolut’s auditor warns 2021 revenues ‘may be materially misstated’](ef3a7e6c-67e5-4146-a033-ca00c1640007.md) · *markets* (technology)
 - [FTAV’s Further Reading](91688ce9-5641-496e-8664-fea826a60f95.md) · *alphaville*
 - [Chinese factory activity expands at fastest pace in more than a decade](2426792b-1454-45b8-93d3-320cde3297dc.md) · *ft*
 - [UK house prices suffer biggest fall in more than a decade as higher interest rates bite](c09efd19-9920-4f4c-876b-d1e1a0235852.md) · *ft*
 - [Energy efficiency neglected in fight to cut emissions, warns Danish boss](22dc3a74-5a3f-4559-a9db-76d69f9a8ebf.md) · *ft*
+- [Allfunds shares tumble after Euronext abandons deal](36785899-c0d2-4447-81b5-6fb1828a8a51.md) · *ft*
 - [Ten-year US Treasury yield hits 4% on rate expectations](a6c270d8-78e0-4df8-bf61-24fd6f914924.md) · *markets* (equities)
 - [Aston Martin losses more than double to £495mn in 2022](d1ffc8f0-d72f-46bd-82aa-78e6d97a12d8.md) · *ft*
 - [Sunak’s diplomatic coup may steer him to be bold with his party](402cfbc9-0e79-4d1f-8306-b14233d61782.md) · *ft*
 - [Reckitt Benckiser’s sales volumes slide as demand for disinfectant wanes](063b8139-ccc6-4ead-ac96-64e76b029fdc.md) · *ft*
 - [The surprising effectiveness of crypto regulation](9db8d87c-0e6f-4979-8d30-b1c1ad3c58f0.md) · *alphaville* (markets)
 - [UK government defends handling of Covid in care homes](53fc4cc1-2b76-462f-9834-30572b0a0db6.md) · *ft*
+- [Calf’s kidney with mushrooms — a Rowley Leigh recipe](485fbb8a-d801-499f-9224-53ca20f0512f.md) · *ft*
 - [Andrew Bailey signals no pressing need for more UK interest rate rises](8b2d9a06-14ca-4dc6-9627-83310cfd7720.md) · *ft*
 - [Binance-branded crypto token hit by $6bn outflow after US crackdown](bef586a8-a186-488d-8de1-efdee5248d7f.md) · *markets*
 - [China telcos: the fear of dissident chatbots will retard AI](ca878397-ae56-42ba-9cbd-35f2ede82e1d.md) · *lex* (technology)
@@ -68,6 +72,7 @@
 - [Italian authorities under fire after deadly migrant shipwreck](74bfeddd-eea5-4f69-bd05-c33fcebba8d6.md) · *ft*
 - [America and the China lab leak theory](40628c4e-b856-43d6-9755-f56d35d94a14.md) · *ft*
 - [Just Eat Takeaway hit by €5bn impairment charge over pandemic-era deals](bdba16f1-f7a0-4ea4-89ef-b73fabaaf133.md) · *ft*
+- [GeoGuessr trailblazer hits the ground running](3c3c373b-3be3-46f1-b5e5-5ac62da87d4c.md) · *ft*
 - [Has the US property market turned already?](5e421624-4072-43c4-9ffb-e27b2e86652b.md) · *alphaville*
 - [Cuddy — a risk-taking epic that north-east England deserves](74de887d-5702-44f6-838b-e212a2f00baa.md) · *ft*
 - [Brussels clamps down on ‘greenwashing’ in bond market](560f0634-63fd-4f87-a66b-8d74d518f5b6.md) · *markets*
@@ -89,6 +94,7 @@
 - [Greek transport minister resigns after at least 36 die in train crash](32e71d8d-0057-4491-995d-49a8ad753a8e.md) · *ft*
 - [Dominance of top football teams risks valuations, says buyout boss](f8350f70-585a-4fd0-bf75-0937c6c94ad9.md) · *ft*
 - [Vanguard closes UK financial advice arm after less than two years](236138e6-48b5-4bb6-9d7f-b31ed1fa5682.md) · *markets*
+- [Italy widens budget deficits after revisions to tax credit scheme](46c206c8-1920-4c15-af31-ad5c90b81fb9.md) · *ft*
 - [Bridgewater to cut jobs and cap flagship fund in post-Dalio overhaul](022c57f6-296f-49c9-bc58-bf2c58c0479a.md) · *ft*
 - [The Strays film review — Get Out comes to Suffolk in jagged horror debut](5f4ff680-9aef-4cbe-b7ea-499d6e2222be.md) · *ft*
 - [Swiss prosecutors charge four bankers with helping to hide Vladimir Putin’s millions](7caf49dd-1d44-40b7-825d-01a30e9df822.md) · *ft*
@@ -99,13 +105,16 @@
 - [Northern Ireland Brexit deal offers reset of UK-EU relations](71253bb4-752a-4b88-b759-bb833d48a372.md) · *ft*
 - [AMC Entertainment: disaster movie provides another cliffhanger](03a2fe3d-c582-4f56-be7d-1b43bf344043.md) · *lex*
 - [Novavax: Covid shots became commodities faster than imagined](84ba3eec-899a-4eb2-bd08-69c369401162.md) · *lex*
+- [Salesforce’s Marc Benioff pledges to put profits first amid activist face-off](6d0662ba-b033-49d7-849b-ea03a4689b98.md) · *technology*
 - [Israel opposition condemns minister’s call to ‘wipe out’ Palestinian town](979b8ebe-9568-498c-911a-6eb796388f6b.md) · *ft*
 - [UniCredit’s board proposes 30% salary increase for chief Andrea Orcel](79650769-fa36-4ded-bad4-df6fc4ad1c28.md) · *ft*
 - [Welsh first minister warns Northern Ireland trade deal could hit port traffic](cb602a7b-587e-4767-9c6b-477bf2e29420.md) · *ft*
 - [Joe Biden expected to issue first presidential veto in anti-ESG vote](ba4d0028-eaec-47df-82c4-2c8d9298e9be.md) · *markets*
 - [FirstFT: CRH delivers fresh blow to London’s capital market](797265cc-8a8e-4438-8d3b-75fc2d3dc6ae.md) · *ft*
 - [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](03f751e3-ebcb-40b1-9825-bfbeb26544e6.md) · *ft*
+- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](0bd696ba-be73-4656-8da9-57cf3be70394.md) · *ft*
 - [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](141ac065-2c8b-4ca2-9f8d-c0b44c77504f.md) · *ft*
+- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](2bbd76d6-5e21-4677-8ce7-61d7558e2512.md) · *ft*
 - [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](2fe1d7d5-9920-4478-9a63-c77790598051.md) · *ft*
 - [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](37815c33-ef10-4fdd-ad4c-1be8e86ccd98.md) · *ft*
 - [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](39002f78-aa45-4f51-b056-23100ad7cb7a.md) · *ft*
@@ -122,6 +131,7 @@
 - [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](7d46daf9-968a-406c-b38a-30d420652a95.md) · *ft*
 - [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](891ec5b9-2a62-47d0-b3de-efd5dcc3bfdd.md) · *ft*
 - [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](8e3d7e9c-10c5-44bb-9d5b-06674a004a4c.md) · *ft*
+- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](92f90603-62f8-49d6-b24c-0205a868466a.md) · *ft*
 - [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](98da0731-e7bf-4686-a32d-61d6d797fb64.md) · *ft*
 - [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](a074fb32-ecf4-448d-b3f4-c39152c89c82.md) · *ft*
 - [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](a08ef81d-f1e4-4537-9453-6d7a144a0f40.md) · *ft*
@@ -130,7 +140,9 @@
 - [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](cb1e6b27-1fae-4605-b530-c770a951e3ed.md) · *ft*
 - [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](cdbc071c-7fe3-4132-b8e9-f8320c0d0111.md) · *ft*
 - [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](d0c031a8-60b6-4722-b00a-313a4027bc37.md) · *ft*
+- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](d4c0de45-2a2e-42a5-acc6-788b326e0b2d.md) · *ft*
 - [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](d793f89f-6960-430c-91c1-61cc151085d2.md) · *ft*
 - [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](d96058f5-61e8-4302-8ee2-4031dfd98c86.md) · *ft*
 - [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](e4dad7ed-579f-456c-92cd-62e1ad02b972.md) · *ft*
+- [Live news updates from March 2: Blinken and Lavrov meet at G20, EU inflation hotter than expected](f2da65a5-f18b-4654-9d2e-37b28110b542.md) · *ft*
 - [A theory on the mystery trader who took out Terra’s stablecoin . . .](fe50b2ce-2c14-4919-8efa-dd5866a2ce96.md) · *alphaville* (markets)

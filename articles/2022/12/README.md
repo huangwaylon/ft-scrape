@@ -1,6 +1,6 @@
 # December 2022
 
-3104 articles · [2022](../README.md) · [manifest.jsonl](manifest.jsonl)
+3105 articles · [2022](../README.md) · [manifest.jsonl](manifest.jsonl)
 
 | Day | Articles |
 |---|---|
@@ -13,7 +13,7 @@
 | [2022-12-25](25/) | 8 |
 | [2022-12-24](24/) | 24 |
 | [2022-12-23](23/) | 95 |
-| [2022-12-22](22/) | 116 |
+| [2022-12-22](22/) | 117 |
 | [2022-12-21](21/) | 135 |
 | [2022-12-20](20/) | 131 |
 | [2022-12-19](19/) | 137 |
@@ -36,6 +36,6 @@
 | [2022-12-02](02/) | 137 |
 | [2022-12-01](01/) | 163 |
 
-**By section** (an article can be in several): (none) 2328 · markets 456 · technology 180 · lex 111 · equities 76 · alphaville 68 · martin-wolf 33 · ft-view 23 · gillian-tett 19 · unhedged 15
+**By section** (an article can be in several): (none) 2329 · markets 456 · technology 180 · lex 111 · equities 76 · alphaville 68 · martin-wolf 33 · ft-view 23 · gillian-tett 19 · unhedged 15
 
-**By source**: sweep 3104
+**By source**: sweep 3105

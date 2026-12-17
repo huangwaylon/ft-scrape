@@ -1,6 +1,6 @@
 # 2023-02-22
 
-130 articles · [February 2023](../README.md)
+137 articles · [February 2023](../README.md)
 
 - [Letter: B Corp scores must include supply chain mapping data](8e0f1bb6-f515-4d6c-a2bd-6a9ac2bd339b.md) · *ft*
 - [Letter: Here’s my manifesto for a true democratic capitalism](a4241fa2-b313-439f-bfef-75951982d4e1.md) · *martin-wolf*
@@ -18,6 +18,7 @@
 - [Letter: How not to treat San Francisco’s drug problem](276dff65-316f-47f2-ab2a-921c0665ede6.md) · *ft*
 - [Letter: The FT’s data ruling makes sense to me](b2c3b68f-144e-4687-849d-f2d8dce5fc4b.md) · *ft*
 - [Chinese lithium prices fall 30% as demand for electric vehicles weakens](ab5d74d9-a229-4d7a-8542-74124b782306.md) · *markets*
+- [Letter: Quebec, Catalonia and Scotland: the business case](43f8dd56-fdf0-4376-a6be-0c508b8454ad.md) · *ft*
 - [Letter: Consultants and twitchers, the comparison is obvious](e71d50fc-45fe-4e90-a0bf-4d6b3a747c47.md) · *ft*
 - [Letter: ‘Over-hiking’ today is insurance against a nightmare tomorrow](cfdf61f4-06e8-42c3-8c08-5b5e050e6255.md) · *ft*
 - [US stocks fluctuate as investors assess rate rise talk in Fed minutes](a03cc685-63be-4c62-8dd6-0c63321d31db.md) · *markets* (equities)
@@ -29,6 +30,7 @@
 - [Investors increase bets on ECB lifting rates to all-time high](fba2101e-aa62-4f73-ad8a-958e442234a9.md) · *markets*
 - [QE has become ‘Hotel California’ for central banks](585d63b8-629a-433a-bb24-0c89f5822676.md) · *ft*
 - [Iran’s supreme leader takes centre stage in response to protest movement](a1eb6d07-f105-4232-b171-e4efbc1d5774.md) · *ft*
+- [Quality time — an Amy Hwang cartoon](04e565fc-3bfa-47a7-bfbc-489e67bd863d.md) · *ft*
 - [Bigger & Closer: plunge into the hypnotic world of Hockney](ec6a7860-fe7e-4cca-a0cf-3a6622c9e1d1.md) · *ft*
 - [The economics of Russia’s war in Ukraine](75d5c6dd-afa8-449e-9876-81b25196f0c6.md) · *ft*
 - [French tycoon rolls the dice once more at Casino](f49023a9-cc25-4fa8-8174-06a3ed87a4ba.md) · *ft*
@@ -58,6 +60,7 @@
 - [Future hires US digital entrepreneur Jon Steinberg as new chief executive](853cfb52-2876-471d-bf63-5c46265cbf1e.md) · *technology*
 - [Jane Fonda brings star power to ocean treaty debate](e7fa721d-6192-4aff-b7dc-480c604fb1a6.md) · *markets*
 - [The Lex Newsletter: China turns to foreign investors to revive property sector](73e39bd9-10a7-4bf2-a6e1-30badfc55395.md) · *markets* (lex)
+- [Wheeler of fortune](06fa697f-03bb-464f-9c62-6afd74fcc424.md) · *alphaville*
 - [England chess No 1 Adams conquers Cambridge after scare at start](3638b546-182d-41fc-9065-1b0bc498bae4.md) · *ft*
 - [Conservatives and the sorry state of public patronage](ca5ef37f-2104-4c7a-b7d5-04d2a597a8e9.md) · *ft*
 - [Jimmy Carter has been wronged by history](0bf70e43-45a9-47b2-bdc6-5b2b2392796b.md) · *ft*
@@ -78,11 +81,15 @@
 - [Intel slashes dividend as revenues plunge](b8a6c6e2-79c6-498b-a633-7012b733c236.md) · *technology*
 - [The forever cool of cobalt](7c5f40ea-79af-4cc8-8a84-78bd945a11fd.md) · *ft*
 - [How to find your ‘professional critic’](d69d74c6-8deb-4667-8204-025db303810e.md) · *ft*
+- [Euronext launches €5.5bn bid for Allfunds](27862df7-c47b-4c05-acbc-0ef35c2915b4.md) · *markets*
 - [A vital moment for World Bank reform](4e974d8f-80c8-4ab6-a6d8-597e979787ba.md) · *ft-view*
 - [At London Fashion Week, designers refocus on good clothes](d10a266d-a258-4487-a4d6-66044d753d58.md) · *ft*
+- [Don’t fear the ODTE reaper](0959b7d4-d1d4-4290-a333-d6f643933c16.md) · *alphaville* (markets)
 - [Citi/Jane Fraser: enumeration of remuneration softens indignation](81994fb4-c1ec-4d9b-999d-10af0d35f6e7.md) · *lex*
 - [Wall Street’s top cops entice companies to report own misdeeds](31a24718-549f-4de3-9a62-b63052045836.md) · *markets*
 - [Carmakers prepare for electric future](46c740cf-780d-4118-a0b9-fb4be8a7ddd7.md) · *ft*
+- [Developing countries’ debts mount as pandemic and strong dollar hit finances](107cd26b-7fb0-4ff6-b698-350b8d3bee7a.md) · *markets*
+- [UK’s biggest public sector union plans fresh NHS strike action](18921da9-e3fc-4140-ac2f-91a318bfc896.md) · *ft*
 - [Wood Group rejects three offers from Apollo](88d42130-fcb7-4b5e-8c91-48fcad295461.md) · *markets*
 - [Majority of Federal Reserve officials backed quarter-point rate rise in February](b6ef76c6-b738-4006-8bcf-b2ff794d26d6.md) · *ft*
 - [Rishi Sunak held hostage by Tory ‘malcontents’ on Northern Ireland, says Labour](53e3e30d-537c-4902-9faa-8bb5cd3c1f4b.md) · *ft*

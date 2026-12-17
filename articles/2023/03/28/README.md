@@ -1,0 +1,53 @@
+# 2023-03-28
+
+49 articles · [March 2023](../README.md)
+
+- [Activist investors smoke out South Korea’s undervalued companies](9c58c90d-9a9d-46d5-8e57-5d2fffd8acf0.md) · *ft*
+- [At LVMH, the legendary Gérald Genta brand is born again](a6f65acc-6294-417b-8fe6-4d95798a270c.md) · *ft*
+- [Help! What should I do with my mortgage?](7e3e4f29-00b6-4a58-ad0d-959b1cebb6f3.md) · *ft*
+- [Dredge game review — it’s quietly satisfying, until the fog rolls in](8326cf27-2ab7-422f-8314-08dc26c36347.md) · *ft*
+- [Ravenous by Henry Dimbleby — hungry for change](7f84526a-5b7f-4b72-8cf8-37480737cb0d.md) · *ft*
+- [The jilted ally behind Macron’s pensions crisis](dd967518-1db7-4797-969b-8ffbd812b99f.md) · *ft*
+- [How family-controlled First Citizens became a top-20 US bank](b883e5f6-811e-4fbe-a522-98f7ed098270.md) · *ft*
+- [China’s fake science industry: how ‘paper mills’ threaten progress](32440f74-7804-4637-a662-6cdc8f3fba86.md) · *ft*
+- [A Southern banking dynasty takes on Silicon Valley](91cac69b-3ecc-4741-86a6-d610f3ce846e.md) · *ft*
+- [We are all secretaries now](e30e51b5-2d57-430e-a829-5965313c6c6b.md) · *technology*
+- [Can I get my house back from my daughter?](0e73c650-f578-498e-8d9e-39728633f1d2.md) · *ft*
+- [Cheap FTX crypto tokens were offered to Genesis executives](563a289c-f8f6-427e-9b6d-f4dcfaa1d1ea.md) · *markets*
+- [SVB, resolved](8e9351ea-d4a3-46d5-82ab-c201173b1f4b.md) · *unhedged*
+- [Help! What should I do with my mortgage?](33bf5179-a341-4cd4-91b5-0a16d9b496a3.md) · *ft*
+- [The quantum revolution: First port of call](586b0fe1-90fd-4299-bdc0-925b628703cf.md) · *ft*
+- [That big Chinese bailout loan paper in full](a27aa16a-abbe-4fb0-8fcd-1101973b9165.md) · *alphaville*
+- [North Korea to restart diplomatic activity after three years of Covid isolation](11884489-3b16-4464-bd4c-b03a3fdb670c.md) · *ft*
+- [William Hill hit with record £19.2mn fine](c80ca492-eac9-434c-9d00-b641059c2cff.md) · *ft*
+- [BP teams up with Abu Dhabi oil group in bid for Israel’s NewMed](268eb8ac-f24f-4ef7-8947-cc9a1a6ad758.md) · *markets*
+- [UK food prices rise at record rate, Kantar data shows](9efcc6b4-688b-4004-bb87-440e0438da79.md) · *ft*
+- [A Land Rover, a rooftop tent and the remote beauty of Northumberland](4269da99-c4df-4194-95ab-be5e175bbf16.md) · *ft*
+- [Against the World — a panoramic history of anti-globalisation](d13242a6-503d-432f-96ed-d4d9ce712a15.md) · *ft*
+- [Chess: Poisoned pawn traps So’s queen](43dcb982-a739-4f32-985b-30ca40a2101c.md) · *ft*
+- [Alibaba plans to split into six in radical overhaul](41defa45-5ca5-479d-aef7-9edfbb21b73c.md) · *technology*
+- [Head of Irn-Bru dynasty stands down from board after 58 years](9dd63c38-ff48-4e08-af58-ef17669db094.md) · *ft*
+- [Diageo: tougher trading mixes a whisky sour for new bar captain](b1b48f60-3648-4ce5-a6d8-c3b099db01db.md) · *lex*
+- [Greece calls parliamentary elections for May 21](9f04e068-1bd6-4e4e-8fa3-5acc753a3bdf.md) · *ft*
+- [UK supermarkets: bargain-hunting will put pressure on margins](4efabe16-ac0b-42c8-af42-c6f00dc1a8a4.md) · *lex*
+- [Forcing Afghan refugees from hotels risks homelessness, councils warn](7126595c-a2b4-4414-9b8c-f54bf74f7a34.md) · *ft*
+- [Depositor panic over?](b51b2acd-7021-4e24-8023-13d938ef3299.md) · *alphaville*
+- [At least 40 people dead in fire at Mexico migration detention centre](789f7966-f6bd-4d84-aa62-71c1aae4f8b4.md) · *ft*
+- [Italy at odds with Brussels over using EU money for football stadium](7640e7bc-6006-47d9-bf66-ae3033338618.md) · *ft*
+- [Liontrust directors quit over chair’s 12-year tenure](30d55ae8-782d-4744-9909-e4bfc108e559.md) · *markets*
+- [Junk bond market: securities market may replace bank lending, uneasily](d42564c0-6ead-4e2b-9e6b-dc26068c35be.md) · *markets* (lex)
+- [ECB approves UniCredit’s share buyback plan ahead of AGM](36857e76-8d06-4bc3-a67d-455791a54ca0.md) · *ft*
+- [Official UK report to call for green aviation fuel subsidies](6c7bf312-be0a-4109-ad74-2e8aff72e0e6.md) · *ft*
+- [A battle for the soul of Israel](9e33f942-6125-428c-8a7a-a2dcf85a300e.md) · *ft-view*
+- [Big debt investors dealt blow in mattress maker bankruptcy ruling](3364f0ab-0073-41a0-ad5b-f13cd02ff524.md) · *markets*
+- [Mike Pence must testify before grand jury in Donald Trump probe, judge rules](830c067f-0a88-4c6a-9e2e-09d5c0e55aa5.md) · *ft*
+- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](4b9bd524-2ffd-4f2f-8a36-4d830f67f983.md) · *ft*
+- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](5ecac9cc-ff04-4070-b8e2-b7c3100d5603.md) · *ft*
+- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](a6f71d03-db3b-4a9b-8b9c-cffe82db6309.md) · *ft*
+- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](d39c59a1-b340-4cf7-b8da-6e2d0653f95f.md) · *ft*
+- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](e8f4c42b-0dbc-41dd-a088-467ccaba51ec.md) · *ft*
+- [Live news updates from March 29: UBS names Sergio Ermotti CEO, Pope Francis hospitalised](ee2736fe-18f9-426d-8449-cc312927ba9f.md) · *ft*
+- [Letter: French female union leaders, who was the first?](364b64dc-e32c-47ff-b374-98c58e1b1e66.md) · *ft*
+- [Public satisfaction with NHS plummets to 40-year low, says survey](35ac0276-1c6a-4d4c-9c97-3e9a26d8f7b8.md) · *ft*
+- [Fox’s Rupert Murdoch on Dominion witness list for defamation trial](289721b1-d605-426d-9b52-c31a99e78538.md) · *ft*
+- [Neurodiversity at work: ‘I had to kick doors down to be heard’](5a170849-09f5-4a27-9d3f-9209237eac16.md) · *ft*

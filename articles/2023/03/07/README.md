@@ -1,6 +1,6 @@
 # 2023-03-07
 
-109 articles · [March 2023](../README.md)
+141 articles · [March 2023](../README.md)
 
 - [Magic brews: a guide to Melbourne’s ever-changing coffee scene](cc12d67e-7cf3-453a-a75e-52e38da88b39.md) · *ft*
 - [Letter: London listings vote with their feet on Sox regulation](4d95b2cd-01e9-42fa-9905-0f2a0922e77e.md) · *ft*
@@ -10,6 +10,7 @@
 - [China’s lowest growth target in decades signals era of caution](c51c202e-aff8-4019-a34e-a6f94baca024.md) · *ft*
 - [Letter: Good Friday deal did not cause Stormont stalemate](ab61cf99-a7a5-48c1-85f2-3cbb9fda1a7d.md) · *ft*
 - [Don’t just blame the regulator for London’s failed American dreams](b5fbc43e-3af9-4641-8b2e-f85575a1132b.md) · *markets*
+- [Letter: Reviving equity markets should have been a Brexit priority](02d5e6e4-4784-49e2-b377-1bca1e67660d.md) · *ft*
 - [Former Health Secretary Matt Hancock’s WhatsApp messages leaked](67452117-1f5f-4927-b727-bbaa9a165d75.md) · *ft*
 - [Singapore MP’s tech job triggers questions over politicians’ interests](3d3777cb-2ba2-4a8e-a2dc-ae31cddba7c5.md) · *ft*
 - [Inside El Salvador’s mega-prison: the jail giving inmates less space than livestock](d05a1b0a-f444-4337-99d2-84d9f0b59f95.md) · *ft*
@@ -17,22 +18,29 @@
 - [Top skincare tips for men](292eda1b-e296-474d-b3e4-a0c49a3e9cd1.md) · *ft*
 - [Greece months away from investment-grade rating, says central bank chief](1a568ff6-41ef-4dfe-8bcf-2137eeeb405b.md) · *ft*
 - [Sceptical investors worry whether advances in AI will make money](5671094e-6b09-43a2-9a11-7bc19f382793.md) · *technology*
+- [World Book Day and the curse of adult homework](4ac05e92-db33-49af-8dd8-160896a39cd6.md) · *ft*
 - [The environmental cost of single-use vapes](6d5ed980-8b91-4372-9e7e-14eda5419325.md) · *ft*
 - [The plight of ship crews stranded at sea](663ce136-b7e7-4c2a-b942-1edcf3b41ffb.md) · *ft*
 - [ETFs help drive huge growth in India’s investment market](c7ea27ef-59ad-4d9d-b34b-6c52a2352611.md) · *markets*
 - [How a Saudi prince lost a £250mn ‘London palace’](047965f0-61ab-447d-877b-3636ea3c1655.md) · *ft*
 - [Oil companies line up for billions of dollars in subsidies under US climate law](28b3a8d9-9c5f-4578-a6c6-7b848b3fe700.md) · *markets*
 - [My Isa has suffered — but I’m still a firm believer](c3f5dc49-9019-437b-88ff-28d0e2a60efa.md) · *markets* (equities)
+- [Private credit edges out banks to offer Carlyle largest direct loan of its kind](0d65e8d0-5354-40ed-9cb8-8c3fd1b0a31e.md) · *markets*
 - [FTX trading arm sues Grayscale](c5a828ae-5a44-4100-ad48-12918c794c69.md) · *ft*
+- [French strikes over pension reform move into ‘higher gear’](2023c5ca-b2d4-4cbd-8d7f-4ebbb0f68232.md) · *ft*
+- [Academy CEO Bill Kramer on this year’s Oscars: ‘We’ve spent a lot of time running through scenarios’](36393928-c0fe-4e56-89a1-645bca3d4bf9.md) · *ft*
 - [Good news on the economy could be bad news for markets](ae97b8da-ab40-46e5-a235-d358200961ce.md) · *markets* (equities)
 - [FTX trading arm sues Grayscale](5815c744-096f-4290-91f2-80f4002a84f4.md) · *ft*
 - [The quantum revolution: Q-Day](7073216a-10c0-4645-be53-915616fa1566.md) · *technology*
 - [How to financially survive a divorce](42260c2b-ac35-4fa0-ab51-c2b397e76612.md) · *ft*
 - [Iran cracks down on newspaper that reported on rising price of meat](a5f2b0e3-2198-49b7-9233-c297d5268191.md) · *ft*
 - [How a Saudi Prince lost a £250mn London mansion](98f5c30f-b7b9-4a12-a9dc-802e83371ff9.md) · *ft*
+- [How to financially survive a divorce](0a3c7cc5-25d5-4143-932b-30328a98ea88.md) · *ft*
+- [The quantum revolution: Q-Day](146194c3-afef-4f27-b025-9cb9b16f6dec.md) · *ft*
 - [The FTAV pub quiz needs you](a5881077-21b3-491a-8660-7cb58d9f1d64.md) · *alphaville*
 - [EU critical raw material plan pitches climate against environment](83c00867-8bf2-43e1-b550-87aa423d0c8a.md) · *ft*
 - [China warns of potential conflict with US over containment strategy](dc3ee895-4ae9-4c1f-9dfd-49261220ef1f.md) · *ft*
+- [FTAV’s Further Reading](ff0fb03a-29e8-43c6-9cde-6226090f7996.md) · *alphaville*
 - [All eyes on sales growth](5a2b6079-f335-485c-8af4-5301f02f0795.md) · *unhedged* (markets)
 - [Lego bets on collaboration with Epic Games after outpacing rivals](f66e8bc4-ff52-42f7-b013-59efa6081816.md) · *ft*
 - [High rental prices help Foxtons offset slower UK home sales](e0cf0133-df32-4184-8df0-ceb96abb447e.md) · *ft*
@@ -46,23 +54,32 @@
 - [Examining Russia’s unsanctioned cash pile](ffb95231-0af0-465d-9b6b-1d9ea331818f.md) · *ft*
 - [China overhauls ministries to take on the west in tech](d1b4a726-c50c-452d-b954-d61f87cd16e8.md) · *markets* (technology)
 - [The new energy world order](bd646027-1614-44a0-9be3-da72b86245de.md) · *markets*
+- [Volodymyr Zelenskyy doubles down on defending city of Bakhmut](439aa6b0-2f3c-4eca-b81f-b7e9c8eb286f.md) · *ft*
 - [CTAs are minnows, not whales](68b1e1f7-5a7a-4a97-99ae-4eee83d88812.md) · *alphaville* (markets, equities)
+- [Wincanton shares plummet after it loses post-Brexit customs contract](07c51f6e-5ce5-4e41-be24-b240c2016849.md) · *markets* (equities)
 - [Apollo’s fourth takeover offer ‘continues to undervalue’ Wood Group](34864d5e-4c71-4c10-a5eb-a508a2325905.md) · *markets*
 - [Nigeria’s elections show the youth vote counts](89213ba9-0d06-4e65-9fea-b40673ab9f7b.md) · *ft*
 - [South Africa GDP shrinks 1.3% after power cuts strangle economy](c1168eef-2869-47b3-a597-471f485b7009.md) · *ft*
 - [Social media: start-ups struggle to unseat US giants](25e2f18c-c22e-4d6c-a978-1c3206381302.md) · *lex* (technology)
 - [UK faces legal battle over plans to stop cross-Channel migrants](52ee9ec5-c0df-4d10-a926-36ade59b68b4.md) · *ft*
 - [Mexico’s peso hits five-year high on interest rates and US benefits](45185d78-3f90-4404-a721-55945c4a6841.md) · *markets*
+- [N26’s top executives warned co-founders over ‘dysfunctional’ leadership](167d0b27-ab10-44f0-b82e-52670bbe59a9.md) · *markets*
 - [Spain seeks right to stop Ferrovial from moving to the Netherlands](e61a1fc2-eb8e-4c11-9b18-bc13405ab5d7.md) · *ft*
 - [The Real Work by Adam Gopnik — the mystery of mastery](70f86efe-0299-4ce5-a5ca-e6aa8901435c.md) · *ft*
 - [English Touring Opera’s Il viaggio a Reims is an inspired choice — review](70c19d04-079e-4ddf-91f4-1a0925fc3ba2.md) · *ft*
 - [Orwell’s Animal Farm recast as a shrieking, in-your-face opera — review](1320cba0-2fc9-4043-8509-3915483e007d.md) · *ft*
+- [Germany reviews security risks posed by China’s 5G technology](15ec03b7-9b46-4622-93d8-d0bf5ff340b0.md) · *technology*
 - [British architect David Chipperfield wins the 2023 Pritzker Prize — ‘We can’t deny responsibility any more’](13e3ec51-18b1-4853-964f-a4cb4125d698.md) · *ft*
 - [Bank of Ireland: tight grip on pass-throughs yields fat returns](6e695ff2-5dbf-4519-8f95-1f0084c64c67.md) · *lex*
 - [LVMH: behemoth bets on beauty boss](cc845a58-52f2-4623-9f4b-f5f406a5dbd0.md) · *lex*
+- [Disrupted Times: business and the economy between Covid and conflict](4e3f1078-0428-47f8-bf48-f9bb58535ba9.md) · *ft*
+- [Fed funds rate to 6 per cent?](30478381-bba0-4349-84ee-d8a34a1a7aba.md) · *alphaville*
+- [What makes a drink go viral?](55d33cae-b938-4156-b680-12d7a01382b3.md) · *technology*
+- [PwC and KPMG fall behind in promoting women to run major audit work](1cf31ab4-c34d-48d8-9d0b-9fcdcc45e3cc.md) · *ft*
 - [We need rules before we let the genome-editing genie out of the bottle](8b65ddfb-b4a3-444c-93ca-73dfb881399e.md) · *ft*
 - [Brussels pushes for EU energy cuts and long-term business contracts](d8807b84-3357-4391-8fb9-196dac6f24d1.md) · *ft*
 - [David Attenborough’s Wild Isles hits close to home](a38b0c7a-33f4-4501-a3fb-5f4726d671c8.md) · *ft*
+- [The EU’s future in a world of deep disorder](1107ff75-87b5-4764-82f2-fa450e5cf820.md) · *martin-wolf*
 - [Can bitcoin hedge inflation, and other questions to which the answer is no](f1ec9df0-091f-4e13-b7b7-cb53df3c9478.md) · *alphaville* (markets)
 - [US authorities sue to block JetBlue takeover of Spirit airlines](8257978c-a44e-4628-ba89-6513421d5757.md) · *ft*
 - [Record fish deaths prompt call for halt to expansion of Scottish salmon farming](a30e57a4-71fe-42b3-94e0-1fcc8ca0f1a2.md) · *markets*
@@ -71,28 +88,41 @@
 - [Palestinians condemn latest deadly Israeli West Bank raid](7463269f-3942-469a-9a98-093bf74fac9b.md) · *ft*
 - [Plans for UK investment zones set to be scaled back in Budget](e001d0f4-0c70-4533-a529-f0e9fa5494ef.md) · *ft*
 - [Joe Biden’s ESG rule is sound risk management](4dc4d7b2-ecd5-4c32-9552-be1c94e0545e.md) · *markets* (ft-view)
+- [Closure of HMRC unit puts £5bn of taxpayers’ money at risk, warn MPs](79b88c8c-8d60-4654-90ba-c6bc51d085dd.md) · *ft*
 - [Ukraine denies any involvement in Nord Stream pipeline explosions](e246c590-e0c6-4d07-bf80-f35c22c40d91.md) · *ft*
+- [Hit to UK childcare benefits deters low-income parents from working](f6008f9b-3459-4e25-9219-eeed78f7de75.md) · *ft*
+- [London-based lawyer hired firm linked to ‘Qatargate’ suspects](099b2a50-c427-4ee2-9eab-19740be3a5a2.md) · *ft*
 - [EU tells Elon Musk to hire more staff to moderate Twitter](20141fb1-d8f7-4c9e-a0d0-ded1ac8c7947.md) · *technology*
 - [No ‘magic wand’ for Scottish independence, warns SNP leadership candidate](d612f37f-0485-4bf2-8025-2a003f4c633e.md) · *ft*
 - [Senate bill paves way for US TikTok ban](9c987490-fcf9-4845-b332-33d1b444066d.md) · *technology*
 - [Rail union calls off part of strike action after improved pay offer](566951a8-c004-44ef-ade6-6b4b469cdc58.md) · *ft*
 - [FirstFT: Powell warns Fed is prepared to return to bigger rate rises](7d3f8d10-9140-4f55-abca-ddf6978fc333.md) · *martin-wolf*
+- [‘Overboarding’: the perils of sitting on too many boards](ed7c019e-3e87-4b49-b14e-97a5c9e79afa.md) · *ft*
 - [‘Overboarding’: the perils of sitting on too many boards](a9b2c4b0-8290-42c2-90fd-d5f1b1f84d5e.md) · *ft*
 - [Elon Musk says Twitter may reach positive cash flow by second quarter](ccb40e03-099f-4bfe-ad34-2e6c3ec88c81.md) · *technology*
+- [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](01f2dfbe-5eac-4614-9bc4-e7fc28f3db06.md) · *ft*
+- [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](0f9c5e1e-0e38-43dd-a230-06337bdcd0d0.md) · *ft*
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](1550e8f0-fd92-45d7-b660-ef9bb6fe2252.md) · *ft*
+- [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](163c0377-6488-4c6e-99b9-a81430e7e916.md) · *ft*
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](19fbddba-9e0c-420a-8c92-91249f3c8f78.md) · *ft*
+- [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](2026db44-0f21-4133-9232-ff5e7c4d3094.md) · *ft*
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](22a4f99a-95b0-4352-9ec8-1784600451ea.md) · *ft*
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](2d09e671-227c-4f30-8b9e-97835e801182.md) · *ft*
+- [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](347177af-b433-4d61-9e67-ecf6c099ec2e.md) · *ft*
+- [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](6465191d-f9eb-45a8-8bd4-6393884ccfb9.md) · *ft*
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](69a09235-54db-42df-a58c-fadc3ea4d2af.md) · *ft*
+- [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](72a23359-97ba-423c-9200-271843e4f23c.md) · *ft*
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](73e98589-2255-44cb-926e-8da76cb715a8.md) · *ft*
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](7c5f5ba3-07e8-45fb-8bc8-a7c4cb524ee2.md) · *ft*
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](8747ab1b-6cc6-4daf-9393-f4f3b30f525c.md) · *ft*
+- [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](89df7148-e033-424f-b8ed-d5f001fdd448.md) · *ft*
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](8c8d875f-b5eb-4819-85d1-8177e6108194.md) · *ft*
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](98381868-0f57-4e1c-909b-ba9158c2a183.md) · *ft*
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](9c2fa7ca-4e95-49bd-8796-219e80d392e6.md) · *ft*
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](9c959f92-f09c-43d4-bc2a-3e1da7371662.md) · *ft*
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](9fa8f978-67b2-4411-ab43-752d8c333274.md) · *ft*
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](a024cdbe-ac10-4ca9-9d86-8380cd39585d.md) · *ft*
+- [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](a1b407c2-cfa0-4876-a97b-66fd6b31009b.md) · *ft*
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](aae75547-0907-4f68-a654-1af609addf1b.md) · *ft*
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](ab9dadec-47a1-4e5a-8aec-34ed7c8b275f.md) · *ft*
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](b034a59a-5fe4-4071-96cb-24f220401953.md) · *ft*
@@ -111,3 +141,5 @@
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](f097faa2-8b97-4782-9611-bc37f843b7fc.md) · *ft*
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](f144df2b-df99-4fd2-a153-3e4a54079ceb.md) · *ft*
 - [Live news updates from March 8: EY split paused, Nato warns Bakhmut may fall](fb30b7cb-3da2-43c2-81c7-f11d9de58b0b.md) · *ft*
+- [Correction: Bluestar Group](23637bc9-fd5a-4bd8-8f3d-b6e9547dea07.md) · *ft*
+- [Spanish government split as politicians fix flawed sexual consent law](0b5f4320-e71b-462a-b982-d665ffb4d2de.md) · *ft*

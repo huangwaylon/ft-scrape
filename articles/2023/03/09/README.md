@@ -1,14 +1,19 @@
 # 2023-03-09
 
-103 articles · [March 2023](../README.md)
+145 articles · [March 2023](../README.md)
 
+- [Letter: A drawn-out conflict in Ukraine may suit the west](eb36030c-8f5b-4c75-936b-167b646f5f6b.md) · *martin-wolf*
 - [FT Crossword: Number 17,353](cc1eb543-4c97-4613-b976-f6b7301cbab2.md) · *ft*
 - [Letter: Lego can solve problems while still making a profit](17c71207-db6f-422e-9874-0db2e9b3675f.md) · *ft*
+- [Gig economy: the best live music venues in Melbourne](34407098-adc6-4b79-8ca7-bb1199fc81cb.md) · *ft*
+- [Rishi Sunak launches Illegal Migrant Bill](97f627ae-53cc-4912-8d1d-cc217a9da47d.md) · *ft*
+- [Letter: Sixty years ago, book censorship was on trial](7d078c04-82fd-4e95-9bf3-0fd833e2f599.md) · *ft*
 - [Letter: A more plausible strategy to deal with Venezuela](dad7ec6b-0467-4c55-836b-31ad47c0883e.md) · *ft*
 - [Chinese soyabean subsidies force buyers to shell out more for peanuts](23043a6a-4839-4cf1-9a42-16680bb4a7d6.md) · *markets*
 - [Letter: How quitting the Energy Charter Treaty is a win-win for UK](caeb1757-678b-4523-b6d2-977956f1454f.md) · *ft*
 - [House prices fall across UK with estate agents gloomiest in 14 years](c4f269f3-254c-44bb-92d4-aae5c3b0f5fb.md) · *ft*
 - [Britain to play bigger role in Aukus submarine deal than envisaged](da99da6a-71da-43d1-b1d7-6bab75d85c01.md) · *ft*
+- [Chinese AI groups use cloud services to evade US chip export controls](9706c917-6440-4fa9-b588-b18fbc1503b9.md) · *technology*
 - [Chicken nuggets, tofu and bidets: how 3 items tell the story of Japanese inflation](4a0a12a6-c8c7-418e-9ed5-b1e97de71fe0.md) · *ft*
 - [France and UK aim to draw a line under post-Brexit tensions](2acba84d-f863-42bc-91ef-839c835ce9ac.md) · *ft*
 - [Time to deal with the ‘nastiest, hardest problem in finance’](a0f8a989-978a-48fa-a164-8a8b4ee925b4.md) · *ft*
@@ -16,35 +21,53 @@
 - [Why the new workplace is a work in progress](3a21dff9-2826-4b35-b6b4-69ec30ade739.md) · *ft*
 - [‘Golden hellos’ under scrutiny as employment market cools](e4037776-2950-487d-a376-b855e7a6d20f.md) · *ft*
 - [How in-house training prepares staff to step up](5b962c22-1db7-4fc5-8696-5ca9efd52772.md) · *ft*
+- [Spooks in your machine: rise in WFH monitoring drives dissent](9ad2e0d1-af40-4996-a923-ae4ba01ccab1.md) · *technology*
 - [Britain’s stuck economy](671ba8dd-0d72-4318-b2c0-0c927c340fb4.md) · *ft*
+- [Fund managers call for pensions rule change to revive UK stock market](db531562-73bf-49f8-bc2a-fd2af2911d91.md) · *markets* (equities)
 - [Fix Europe’s ‘women problem’ to ease the jobs crisis](4eb22366-34fc-4e09-89d8-3e1f0b1106de.md) · *ft*
 - [Joe Biden’s budget draws fiscal battle lines with Republicans ahead of 2024](097e605e-524e-4195-aa10-3a99e9707775.md) · *ft*
 - [Investors pull near record sums from corporate bond ETFs](b4ba86a3-d25b-4733-9027-166c04df7500.md) · *markets* (equities)
 - [The quick and easy guide for countries resisting Chinese trade coercion](4d41b642-0e86-4771-8370-827c2d389a8d.md) · *ft*
+- [Big trouble for two West Coast banks](8a7b76e2-f05d-45b9-acd0-cee9602211a4.md) · *markets* (technology)
 - [China’s local governments boost revenue by selling land to their own entities](f68a301a-cdd5-4d9b-aca2-492c6561ebbf.md) · *ft*
 - [How Cal Newport rewrote the productivity gospel](176c104a-32c0-4267-b122-add10e5405f9.md) · *ft*
 - [Fed hurtles towards tough call on size of next interest rate rise](07f6217b-36db-421d-a7b8-f0b347216946.md) · *ft*
+- [Investors warn Japan’s foreign bond buying spree is at risk](7adb8061-e15a-481f-a593-3bae69c0d28d.md) · *markets*
 - [The African designers turning western waste into fashion statements](194da2f9-540f-4dbe-b53e-925fc24565b8.md) · *ft*
+- [Cathie Wood’s flagship Ark fund tops $300mn in fees despite losses](7930fbf7-d2d6-464c-9ffa-20efcf58e21e.md) · *markets*
 - [Romeo and Julie — a radical, funny modern tragedy at the National Theatre](a54b1115-e813-4665-9db5-40ac4a3c5c0d.md) · *ft*
+- [Russia’s energy conflict with Europe is turning attritional](cde8696f-3c48-4f40-8599-79626b903591.md) · *markets*
+- [UK start-up developing hologram technology for in-car monitors valued at $500mn](4e4493b8-8699-48cd-923a-c6af80a53f16.md) · *technology*
 - [Romania’s Danube dispute with Ukraine sparks Russian propaganda claims](c981b929-3955-443c-8ca2-4ac473c3933d.md) · *ft*
+- [Military briefing: Ukraine’s battle of diminishing returns for Bakhmut](4ad0fddd-eba6-4b8a-86d2-df847919969a.md) · *ft*
 - [Private company valuations defy fall in listed stocks, adviser says](7acbc7c6-55c1-4b3a-89c7-129944ac2990.md) · *markets* (equities)
 - [Data rises up the EU antitrust agenda](be2ad18d-7b2b-4237-ae7f-7fac60af5731.md) · *technology*
 - [Why a deadly shipwreck won’t bring a breakthrough in EU migration talks](6131f330-9a47-4044-98fe-456d71c3cccc.md) · *ft*
 - [FTAV’s further reading](2e072970-5a07-45ea-af4e-e208d36aaa88.md) · *alphaville*
 - [The global rally revisited](06aeb2c7-3013-4f2e-9847-16707c5a211a.md) · *unhedged* (markets, equities)
+- [Is Mexico slipping into autocracy?](7eb4eb23-800c-4187-9e11-0863bb370842.md) · *ft*
+- [Blackstone sells London waterfront complex to Singaporean group for £395mn](a0b5b57c-5588-461a-87d1-4c37ee14e39b.md) · *ft*
+- [PageGroup reaps record profits in hot jobs market](34d4204b-dc24-49c5-ae05-732c12e840a7.md) · *ft*
+- [Meanwhile, on AIM…](832db932-5868-43c0-a6db-2f270d64b923.md) · *alphaville*
 - [WANdisco suspends share trading and launches fraud probe](02f88975-b227-4d50-b5e8-1d2a4f31feec.md) · *technology*
 - [Turkey raises $2.25bn in first bond deal since earthquake](34eda0f9-a50a-4292-a138-31cd9f52d0a5.md) · *markets*
+- [Ex-Shell chief Ben van Beurden’s pay jumped to £9.7mn last year](84f5611b-2bb0-4dc1-a13f-f8a4d9d9b357.md) · *markets*
 - [Silicon Valley Tank(s)](c94279a4-4ec2-4a0c-86fb-be8375e12ef2.md) · *alphaville*
 - [Georgia withdraws Russia-inspired bill after violent protests](0cb1cb9a-55c7-45af-88a2-bf5dd5d183d9.md) · *ft*
 - [Humza Yousaf looks most likely to succeed Nicola Sturgeon](d30a62db-305e-4d53-9330-69f2c6756bda.md) · *ft*
+- [Microsoft update: seven more works owned by Paul Allen set for $40mn sale](82bb7618-739a-4447-875c-4fd323599c70.md) · *ft*
 - [Former Goldman Sachs banker Roger Ng sentenced to 10 years for 1MDB fraud](afb3044c-52d9-49d5-9233-84d92b63ae76.md) · *ft*
 - [Ukraine reels from massive Russian missile attack](b3f2a598-7bd5-4de7-a417-bb6fe2950473.md) · *ft*
 - [Van Morrison takes a break from pub-bore lectures with Moving on Skiffle](0ff0c0d3-d2ca-4123-95b9-8863491ff6ac.md) · *ft*
 - [US tells Benjamin Netanyahu that focus on West Bank distracts from Iran threat](25c658b1-8f57-48ee-9d98-a7111e1d75f2.md) · *ft*
+- [Chasing Russia’s shadow reserves](99211a0c-67e3-4a9f-b5be-4611b34b78d9.md) · *martin-wolf*
+- [Dr No by Percival Everett — Bond-esque villainy with added verbal trickery](800da2b5-974d-442d-a2d8-5f9b9f8eb37a.md) · *ft*
 - [EY in disarray as internal war over break-up plan bursts into open](f552d125-3a38-438d-b361-6d8eacbcf45f.md) · *ft*
 - [US solar power installations slow in setback for climate goals](2f8b47f5-c403-4e65-b8d5-18245bd77347.md) · *ft*
 - [Wandisco’s timeline of mystery, intrigue and non-disclosure](3f6aeb3d-f977-4236-afaa-e3127749fa00.md) · *alphaville* (technology)
 - [Chips/ASML: Dutch ban leaves China unequivocally unequipped](c0c6efa7-9a80-4546-ba6c-7a93e78b69b5.md) · *lex* (technology)
+- [‘Fictional intelligence’ can blind us to real-world dangers](66bc46a2-a1f6-496b-a467-25751d6e0f8e.md) · *technology*
+- [Zeitz Mocaa boss Koyo Kouoh: ‘We are building our own voice, our own language’](e687579c-3917-4ca1-a094-76289fab889d.md) · *ft*
 - [‘Crypto has done better than my Lifetime Isa’](2d821943-50b8-4177-9caa-04427ddda83b.md) · *ft*
 - [Informa warns business events in China won’t recover until 2024](6b9153a2-5f98-4ada-925f-ff34dcf68d2d.md) · *ft*
 - [Inflation: it was the weather wot did it](f474230f-387d-47e2-acd7-d194374dfc33.md) · *alphaville*
@@ -55,26 +78,36 @@
 - [Rising singer Raye shows tenacity and vulnerability at the Roundhouse — review](b480c508-7086-4a05-9e5c-4874f0a4d72f.md) · *ft*
 - [M&G chief bats away merger speculation](266624b7-de84-4d54-a7c5-393e3fcfc51e.md) · *markets*
 - [Silvergate: crypto-friendly bank’s failure is led by customers](f242881d-3dfa-4a45-b1ea-a5c2128d5fa6.md) · *markets* (lex)
+- [Japan must lose its Showa mentality](c8fe3824-be95-4e97-b7f8-bd769ca19ca7.md) · *ft*
 - [US taps big trading houses to help move price-capped Russian oil](36c5367b-06f9-48e7-9867-20671665c8a7.md) · *markets*
 - [ECB tells banks to run cyber stress tests after rise in hacker attacks](f03d68a4-fdb9-4312-bda3-3157d369a4a6.md) · *technology*
 - [No dancing around it: WANdisco kicks London when it’s down](bde8c4ef-5ffb-4673-bc99-ba42cf51079d.md) · *markets* (equities, technology)
+- [Taiwan’s president Tsai Ing-wen to receive leadership award in New York](944e7cc6-4954-4557-ae46-f13babb05046.md) · *ft*
 - [‘The Famished Road’ and my quest for the imaginative richness of Africa](04e1f31c-d9bf-4b41-a0c3-bc0380d59719.md) · *ft*
+- [Credit Suisse/SEC: Big Brother may cause big bother for lax lender](8abfb469-0553-4cb3-a1df-7bc3b7e6b145.md) · *markets* (lex)
+- [China’s CATL cements position as EV battery leader with jump in profits](babc6b3d-8339-4a73-b078-c4504cad076f.md) · *ft*
 - [Soho House rebrands as Soho House](cbc925e1-0915-404b-b5ef-ca8bb62793df.md) · *alphaville*
+- [Renewables: the more you have, the more you pay for backups](91d341f8-b945-4f3a-85b2-ba738a5b4f2f.md) · *lex*
 - [‘Constructive’ NHS strike talks to continue into next week](c1720950-0c43-4d58-9860-dccacb8644fe.md) · *ft*
+- [How to reinvent a traditional menswear brand](975a70f5-d515-454c-90f5-4172076ad99c.md) · *ft*
 - [Lunana: A Yak in the Classroom film review — Bhutanese slacker story plays it cool](47af1b3e-20a5-4c6c-a061-a9514371385a.md) · *ft*
 - [Brexit revived Scotland’s independence debate, but its next steps are unclear](a8bbd0d2-fc2e-4317-8353-3651ab3b6021.md) · *ft*
 - [Scream VI film review — genially smartarse sequel stays one step ahead](bf05917b-1691-483c-a058-cd36451ed220.md) · *ft*
+- [The financial markets go down the rabbit hole](481bbc43-550a-4b98-afee-0a87eb3c7513.md) · *markets* (gillian-tett)
 - [Joe Biden proposes big tax rises in budget to shave $3tn off US deficit](a81fa26e-3890-4727-ace7-dc9d16d13a76.md) · *ft*
 - [Deloitte boss rebuts EY’s case for splitting up](bba2428c-62a4-41b0-a35a-13246b6fae94.md) · *ft*
 - [UK poised to redefine atomic power as ‘green’ in bid to pull in private investment](2bef8242-d04b-47b9-84f8-b301692ea2f4.md) · *ft*
 - [Mikhail Fridman and Petr Aven set to offload Alfa-Bank stake in $2.3bn deal](624f7511-2f5a-4066-86b0-3554da0d2910.md) · *ft*
+- [BMW in bumper payout after profit boost from increased stake in China JV](71b59700-15c6-4e7a-8ded-16e5f6c10092.md) · *ft*
 - [Epstein/Staley: JPMorgan should heed the judgment of Solomon](4c7bb491-78f5-4d79-8236-95878c02f092.md) · *lex*
 - [US issues sanctions on Chinese companies for supplying parts in Iranian drones](db510397-6fa5-4480-bcff-e2a6bda2edec.md) · *technology*
 - [HS2 rail project delayed by 2 years to save costs](9eb73676-6f32-48d3-8e37-5f672c640166.md) · *ft*
 - [Africa special](e8815d4f-50bd-46d1-9458-7c197932b071.md) · *ft*
 - [Gary Lineker confident of position despite remarks over UK migration policy](6b09a8bf-9b14-475d-92e7-e4766ba74ba7.md) · *ft*
 - [Australia to buy US submarines to bridge gap before UK-design boats](d5035343-8816-4390-a4dc-04579665849c.md) · *technology*
+- [Boris Johnson told to cut the number of people on his honours list](77b88391-5e75-49a1-b6a2-44d1ee666545.md) · *ft*
 - [New EU arsenic rules catch Northern Ireland between Brussels and London](30d7aae0-49ed-4398-bea3-e2483a882207.md) · *ft*
+- [Falling costs of AI may leave its power in hands of a small group](4fef2245-5559-4661-950d-6eb803fea329.md) · *technology*
 - [Sheikh Tahnoon named chair of $790bn Abu Dhabi sovereign wealth fund](9f965e4f-2447-4f28-8b18-75ddeee36c3e.md) · *ft*
 - [FirstFT quiz: the week in news](e86df0b1-d67e-4c66-9c73-5e56b2e74bf8.md) · *ft*
 - [Investors dump US bank shares amid fears over value of bond portfolios](47e3d4a7-70b6-4a4e-98b0-6322f8e8ba53.md) · *markets* (equities)
@@ -95,13 +128,22 @@
 - [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](2c106cbe-2be4-4704-9cad-0154832dbae9.md) · *ft*
 - [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](3f2bb1d5-f48e-4f75-b0b9-85444d12f19b.md) · *ft*
 - [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](49378f8d-76a8-426e-bba6-cb2c4b10510c.md) · *ft*
+- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](4cec857f-cf45-46aa-a1f8-e0ca36c4b821.md) · *ft*
 - [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](5da44b95-5383-4838-a983-3d8c6c71f2de.md) · *ft*
 - [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](66e8eb90-b1a4-4c0e-bc5a-999af22173bf.md) · *ft*
+- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](6971719d-2eb6-43ee-bfef-b222479b3d62.md) · *ft*
 - [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](7af0cbd7-a7d4-4e10-8ccd-d4a9c84d92ef.md) · *ft*
+- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](88a81d16-3473-4438-9e55-b0385cb04ed1.md) · *ft*
 - [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](8b73d312-04db-4af1-8e59-d411d8af4dcf.md) · *ft*
 - [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](930d3f70-c411-4261-8c5e-927205360029.md) · *ft*
+- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](9aaa6f22-304f-407f-bae5-6c7a9659595c.md) · *ft*
+- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](b4331063-312c-456d-a35d-88d3a487aff6.md) · *ft*
 - [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](c6bd8536-bb20-4e8f-96f6-f3eb61b0d389.md) · *ft*
+- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](ced07026-5d99-42c5-9a31-5b301b5ab744.md) · *ft*
+- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](d730b863-9c45-41ac-b495-665140ec68ad.md) · *ft*
 - [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](e54f49fd-742a-4644-b399-e03bfbfc080f.md) · *ft*
 - [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](ebfb3b5a-f00f-4a4a-b611-9d6aa4ecd710.md) · *ft*
 - [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](ef69bb85-ab4b-4323-a05d-eca0572a65b4.md) · *ft*
+- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](f2803f24-10a8-41b8-8e9f-672d0f3338d0.md) · *ft*
+- [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](fd689690-5adf-45ab-bbdc-e3ac5ae67f54.md) · *ft*
 - [Live news updates from March 10: Silicon Valley Bank falls, Xi Jinping begins third term](fedc8c1c-64c6-400b-8e3f-c56f98be332a.md) · *ft*

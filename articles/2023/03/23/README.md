@@ -1,19 +1,98 @@
 # 2023-03-23
 
-15 articles · [March 2023](../README.md)
+94 articles · [March 2023](../README.md)
 
+- [Letter: England’s high-speed rail project has water solution](dc4d31d7-11c9-4455-8f72-106df4e49b85.md) · *ft*
 - [Starbucks braced for price war in China as rivals pile into coffee market](92b2faa0-f4c3-43fd-bbb3-46c60db5d51a.md) · *ft*
+- [Letter: Energy crisis can provide perfect storm for methane](9238f3ae-86ba-436f-9262-e5d317d03768.md) · *ft*
+- [Letter: PM’s mission statement](be78b985-6743-44a7-b3ba-e3821f641269.md) · *ft*
+- [US businesses shy about attendance at China’s Davos](a4478d7f-3486-4ff0-b6aa-fb8d2e79ed07.md) · *ft*
+- [Ditching Mifid research rules will help London market but is no panacea](a3c424f0-aea7-42e1-bd9c-2032ace7b44c.md) · *markets*
+- [Samuel Ross – master of the multidisciplinary space](0ebd762f-16be-40d6-877e-40b8d3699d78.md) · *ft*
 - [UK to review security at Indian High Commission in London after breach](98753df6-6b8b-4ebb-93f3-3a7767d9adbc.md) · *ft*
 - [Ryanair restarts talks with Boeing over new aircraft order](95ded6d4-2d0c-469b-b7a1-e33aebf87619.md) · *ft*
 - [‘Close to thin ice’: looming credit crunch puts pressure on Fed](92c46ac5-6e67-4620-8798-b95a5a2fba72.md) · *ft*
+- [Broken Chord, Sadler’s Wells review — sublime music for the tale of a South African choir](3eaed309-ea86-42be-a955-e34ea57a36a0.md) · *ft*
+- [Further than the Furthest Thing, Young Vic review — a volcanic contemporary classic](ce8bbfcc-f5e4-4d95-9f18-779f36e5e41a.md) · *ft*
 - [Risk of ‘industrial capture’ looms over AI revolution](e9ebfb8d-428d-4802-8b27-a69314c421ce.md) · *technology*
+- [Germany risks running out of gas next winter, regulator warns](0c305687-45eb-411c-b855-706ff56cec3a.md) · *markets*
+- [Rich People’s Problems: What I learnt from my brother’s death](aa51ac97-9783-435a-a271-8d8597023a14.md) · *ft*
+- [EU seeks to tone down the imperial style in search for critical minerals](fe8d650d-19b9-482d-ab96-be692620e407.md) · *markets*
+- [Iran’s finance minister highlights surge in investment from Russia](c43f7f85-87c3-49f6-85cb-446d1de2bfc6.md) · *ft*
+- [The Fed passes on a pause](1b786957-0084-4b3c-956d-03bdb4d60d7b.md) · *ft*
+- [Post-Brexit UK should pursue short-selling reforms to boost markets](b3bf8331-2e5c-44c3-ac4a-48a2818b6d01.md) · *markets*
+- [Everything I, an Italian, thought I knew about Italian food is wrong](6ac009d5-dbfd-4a86-839e-28bb44b2b64c.md) · *ft*
+- [The Fed passes on a pause](5054f328-cb14-499d-ac97-561ab49a2e83.md) · *ft*
+- [EU leaders meet for surprise package summit](26b0f7f3-8b45-439a-95f2-c870ee976535.md) · *ft*
+- [AT1pocalypse averted](19313dfb-119d-471c-9864-353489d2544d.md) · *alphaville*
+- [Chinese property stocks fall after Evergrande reveals restructuring plan](9e8b0e71-dc12-4c07-b1f0-a203f32d9166.md) · *ft*
+- [Swiss regulator defends $17bn wipeout of AT1 bonds in Credit Suisse deal](4f0c9cc8-192c-4b2b-bd78-4943d23b17a3.md) · *markets*
+- [TikTok chief faces hostile Congress in bid to fight off US ban](6f0b931f-10c3-4f85-9f30-5d9977aab459.md) · *technology*
+- [Rishi Sunak rides high amid Tory fatigue from Boris Johnson’s rolling circus](7b6243dd-95c2-4d72-9069-ee20283a606e.md) · *ft*
+- [Europe is having a better banking crisis than the US](81e811d1-e45e-47f5-b70e-1a4638b43010.md) · *alphaville*
+- [Policymakers are bungling their response to failing banks](33c0d6aa-f6ac-4f2d-929f-09ba4f8f4cf1.md) · *markets* (martin-wolf)
+- [We should regulate SUVs out of existence](7612e3c0-0e10-4cfb-895d-40b2e5d083b9.md) · *ft*
+- [Fears of an energy price surge percolate through sector](9264df51-fcbf-4332-bc1f-52afb7f484f2.md) · *markets*
 - [Ford forecasts electric vehicle division will lose $3bn this year](d91c5e89-b84c-4870-b1f4-a580ded4d428.md) · *ft*
+- [Ferrexpo: cash generation offers hope that group can weather the war](f92cb2d3-dbf4-4287-bfc6-512f881d3fac.md) · *lex*
+- [Israel passes new law that limits when PM can be removed from office](cff12bb1-3118-42d8-bba8-377fa009c3b9.md) · *ft*
 - [Bank of England raises interest rates to 4.25% despite banking turmoil](b3315028-974c-4d03-9ab9-8f8aacc72985.md) · *ft*
+- [Asia needs a more effective financial safety net](146a8c16-b90c-45dd-a4e0-611555c355f7.md) · *markets*
+- [Accenture to axe 19,000 jobs](346357fd-4fb5-4794-9706-807eaf767d06.md) · *ft*
+- [Switzerland presses ahead with interest rate rise despite banking crisis](6280dd51-50dd-4ab4-b4cd-d552de981b78.md) · *ft*
+- [Arm/SoftBank: raising prices will backfire on chip designer](9f81a067-5769-460e-ae77-798f62e4fab3.md) · *lex* (technology)
+- [Souls Grown Deep like the Rivers, Royal Academy, London — revelatory art from the Deep South](e9cdfa31-3c1e-4620-b705-78302e9ce627.md) · *ft*
+- [Credit Suisse ‘merch’ and the rush to buy history](0d8b640a-f5d5-42ba-a397-d9019f3f0e79.md) · *ft*
 - [Red Wall mayor accused of ‘conflict of interest’ over property assets](80e8aec4-35e3-4a12-b202-bd0db7954f69.md) · *ft*
+- [Kazakhstan to step up monitoring of goods re-exported to Russia](b4e8c02a-adb5-4148-9b15-c0cf2845fa0f.md) · *ft*
 - [The Patriarchs — the story of male dominance](ff4ace17-5339-42b1-a147-ad64793e82c7.md) · *ft*
+- [Junior doctors in England announce 96-hour strike after pay talks fail](d0ec99f1-612d-4047-9b95-0a1629df4ec2.md) · *ft*
+- [Owlish — a surreal foray into repression and magical escape](9f20ce25-2d4c-465f-93ac-561b37a25fd1.md) · *ft*
+- [Spanish leader to discuss Ukraine war on Xi visit](d783d352-2151-4c07-a88a-0c6bee660661.md) · *ft*
+- [Credit funds scrutinise ‘mythical, enormous’ Silicon Valley Bank loan book](0db9092d-9f19-43a1-be52-03e375e59eb6.md) · *markets*
+- [Divided Iran makes peace with its neighbours](a9cfd121-0c69-4180-ac8d-a01d04a59e50.md) · *ft*
+- [Hindenburg Research shorts Jack Dorsey’s payments group Block](65ec9e18-d09a-4f6b-a9fb-67cdb43ecff6.md) · *markets* (technology)
+- [Hungary in talks with France over role in Russian-led nuclear plant](52707196-4882-45af-9342-59413472c443.md) · *ft*
+- [China’s billionaires pay the price for Xi Jinping’s Covid crackdown](b730fac4-ca65-4ccf-805e-da1cb0043bb2.md) · *ft*
+- [Credit Suisse’s fate casts a shadow over the European banking sector](2a65f3eb-bb99-4739-870d-0cb77fca39a7.md) · *ft*
+- [Hot property: five homes for sale in the Lake District](bee5433d-6105-47d1-86fa-eaac5bfd33d4.md) · *ft*
+- [Federal Reserve/ECB: credit tightening has not yet done its worst](ef1a3c33-6b45-4e35-8580-02d8ec2157f6.md) · *markets* (lex)
+- [FirstFT quiz: the week in news](4d960844-ae1b-462a-99dc-b4d26239d146.md) · *ft*
 - [Shutterstock has found an unlikely ally in AI](faa4b3ca-d3c7-44a8-aafe-f84ceec785d4.md) · *alphaville* (technology)
+- [UK parliament bans TikTok from official devices](219d7a0e-651c-42a7-a317-3b3e065ec309.md) · *technology*
 - [American banks face a looming credit risk](bb4774dc-0ef0-42c6-9390-20e23809104b.md) · *gillian-tett*
+- [The wonder of woodcuts](752fc962-4ac1-4af6-9711-0e70f5ab8b63.md) · *ft*
+- [The Beasts film review — brilliantly written, superbly acted](a1e26e6f-50d6-422f-8d9f-95fa945483c0.md) · *ft*
+- [Zach Braff sprinkles grief with cuteness in A Good Person](0f6fc467-6628-4fd1-a4aa-53d2537c30f9.md) · *ft*
+- [Infinity Pool film review — exquisitely violent sci-fi from Brandon Cronenberg](6bf8c25f-2ead-4c93-bfb3-1ae0ff5bea67.md) · *ft*
+- [The next leg of the Brexit journey](5eb93571-02cd-48c7-b030-194c112723d6.md) · *ft*
+- [WHO warns over spread of Marburg virus after Tanzania deaths](0fe6bbbb-6993-41c5-900a-77054e4dc4d0.md) · *ft*
 - [Les Echos journalists protest over removal of editor by billionaire owner Bernard Arnault](958cb9d8-b9ff-430a-8074-c3e5a5e33b85.md) · *ft*
+- [Cenkos/FinnCap: merger of City brokers underscores their plight](d3c6697f-387b-464c-93c7-08814c322889.md) · *lex*
+- [French protest against Macron’s ‘provocation’ on pensions](01affae3-be38-4e62-a542-fd05f2e6feca.md) · *ft*
+- [Oleg Deripaska broke promises in Moscow land dispute, court told](902a6ce1-1d2c-480d-b76f-a18b5f505392.md) · *ft*
+- [February inflation surprise sealed Bank of England rate rise](62dee402-9743-4f11-aafc-edcd39b2b13e.md) · *ft*
+- [Divided Iran makes peace with its neighbours](68a830e1-f569-4cae-907b-b5546915a7a2.md) · *ft*
+- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](06822cc2-be15-46f8-93d1-7b2a195ae61c.md) · *ft*
+- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](0d77271c-df50-4bed-bc4f-1a3574fdc559.md) · *ft*
 - [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](0f717ed2-3bed-4c07-99f2-be9b013abcaa.md) · *ft*
 - [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](127c021d-a257-4c17-a46e-3575914595ef.md) · *ft*
+- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](20896ca6-f5db-49ce-87ef-7e12a45ec7b9.md) · *ft*
+- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](541c6ac4-a153-498f-8399-70e663094183.md) · *ft*
+- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](5ab5a9e4-2e62-47d5-a196-242e9065c115.md) · *ft*
+- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](691a7b51-ba1d-464e-b8dc-6a049e0b95ce.md) · *ft*
+- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](89b0eb80-a726-47dc-bb85-758ca2008745.md) · *ft*
+- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](95e5ae88-d889-4d5f-8aec-a36efebc3868.md) · *ft*
+- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](9c4975f2-8e0e-4b50-8d79-d0e95f07e309.md) · *ft*
+- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](b14efb92-b30f-4fc6-bf20-0cfaaecaca5c.md) · *ft*
+- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](b70f4e0e-2386-4355-bf23-f058099660f4.md) · *ft*
 - [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](c1e1d713-3c2c-4ad5-b47e-feb1d3736296.md) · *ft*
+- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](c260afab-e145-4920-815d-1b7f756f7694.md) · *ft*
+- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](d2faf18e-1962-42fc-881b-01f4e905c19e.md) · *ft*
+- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](d52a5103-6d3a-4ac9-bbc9-247970b9da77.md) · *ft*
+- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](d7670787-daf6-4878-af9d-1e2644a4d846.md) · *ft*
+- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](e336ead0-3c9a-41cd-b316-70c139f3aa79.md) · *ft*
+- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](f5f93542-6e82-496a-86d7-6e711765df03.md) · *ft*
+- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](f6f32f7f-1d20-44e6-ae4b-7d2cddbc7911.md) · *ft*
+- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](f91a2bfe-4888-44e0-b85f-3304b1348a71.md) · *ft*
+- [News updates from March 24: Scholz dismisses fears over Deutsche Bank, UK drops key concern on Microsoft’s Activision deal](fb731677-5980-4626-a80f-4e5b57745e24.md) · *ft*

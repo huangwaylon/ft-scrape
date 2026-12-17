@@ -1,6 +1,6 @@
 # 2023-02-07
 
-151 articles · [February 2023](../README.md)
+157 articles · [February 2023](../README.md)
 
 - [FT Crossword: Number 17,326](9d8e780b-047e-4633-b3bc-fa7b09589092.md) · *ft*
 - [Letter: Could BAT suitor not take a look at my projects too?](19792696-8413-4273-b448-9e99acc9ad79.md) · *ft*
@@ -9,6 +9,7 @@
 - [Letter: Ma has self-preservation instinct of a tai chi master](a71c31dd-3556-435c-b85e-46609967da85.md) · *ft*
 - [Letter: Shattering of business certainties makes ESG a priority](cddb98bf-5102-41da-a184-03c97d6fff52.md) · *ft*
 - [Bed Bath & Beyond tries to avoid bankruptcy with $1bn financing plan](9f9098be-78e3-48ec-aca0-f71cb76bfa2b.md) · *ft*
+- [UK regulators failed to spot threat from pension scheme borrowing, says Lords report](4701b6ac-851e-43fd-a2b2-b38dd07c7b0e.md) · *markets*
 - [Indonesia’s Adaro struggles to secure funding for $2bn aluminium project](214da7e7-c858-452c-9aff-e6dab9b805e4.md) · *ft*
 - [Chinese spy balloon furore puts focus on Xi Jinping’s leadership](73bad3ff-b072-4a64-8edd-7dda6a28c253.md) · *ft*
 - [Nurses and ambulance workers in biggest ever NHS strike](3cf3ee68-f085-4cd4-adf8-2575e6a99be6.md) · *ft*
@@ -21,6 +22,7 @@
 - [What higher interest rates mean for your money](b9b8e15c-daec-4008-9eba-cd2f02cf1f92.md) · *markets*
 - [The jig is up for the Texas two-step](97e11112-3f07-48be-957f-f7341093e072.md) · *markets*
 - [Pollsters aim to bring public insight to Nigeria’s elections for the first time](87f0f606-a36f-4a91-b5f0-169a78c35a0d.md) · *ft*
+- [Singapore’s GIC cuts exposure to H2O Asset Management](79f88653-257e-4bcf-a20f-6cb713c4b4ee.md) · *markets*
 - [Fusion energy breakthrough sparks calls for more government backing](55bc9d43-1260-49ca-8a3d-0f25ae712e23.md) · *ft*
 - [In photos: Orkney isles lead the way in wind and tidal power](a2602177-7ba0-470b-abfb-8cae5ef5e4a5.md) · *ft*
 - [Asia ESG fund compliance costs expected to soar](c436431a-436b-4bdb-857b-644237095fb8.md) · *markets*
@@ -37,6 +39,7 @@
 - [Illumina boosts spending on US lobbying amid opposition to Grail acquisition](5298eddf-8ddb-49e5-ad20-df5c2021a053.md) · *ft*
 - [Macron’s pension reform meets stiff resistance in parliament](93ab1203-88ef-4ffe-9cc3-1107e3ce4982.md) · *ft*
 - [Central banks are not here to make profits](31fb4fa6-69ac-4b48-8315-73fda48f07ab.md) · *ft*
+- [Shipping lines return to proven power of wind](50656582-8b42-47d9-9bcf-decb0f976dd3.md) · *ft*
 - [Will Harvey Schwartz prime Carlyle for a sale?](0d684e8e-02cb-4edf-be27-e2234d2c42a8.md) · *markets*
 - [No early retirement for demographic-driven inflation risk](7a118893-1663-461c-9321-74df3cbcd8d7.md) · *markets*
 - [Brussels response to US green push falls short, says top official](6d3e0862-e2e3-4e78-b0b6-a6b549616f5b.md) · *ft*
@@ -49,9 +52,12 @@
 - [Maybe Goldman should just be Goldman](930fc899-ebb4-4155-8189-bf1513167c7b.md) · *unhedged*
 - [SoftBank’s Vision Funds post $5.5bn loss as Masayoshi Son steps back from spotlight](02a249fb-c1ca-4947-a324-d8fd6c2fe517.md) · *technology*
 - [EU dispatches rescue teams in response to Turkey-Syria earthquake](71a1eadb-de5c-4623-9a9f-e4312ebd3631.md) · *ft*
+- [BP slows oil and gas retreat after record $28bn profit](419f137c-3a83-4c9c-9957-34b6609bcdf7.md) · *markets*
 - [Mitsubishi scraps SpaceJet project to focus on fighter jets](c950b628-53b7-41c5-a845-741719cbc9a3.md) · *ft*
 - [Chinese spy balloon incursion reveals past US intelligence failings](3c0564ec-ac64-40e9-b793-0f9e5aa20dd3.md) · *ft*
+- [Carlsberg seeks buyback clause as it nears exit from Russia](7fb0fb4c-1849-49ed-95be-d4bf73a2d486.md) · *ft*
 - [Policy before profits](f383d2e1-7155-48d7-a29a-b8fb16f8f1a9.md) · *alphaville*
+- [US stocks rise after Jay Powell’s comments](470abb91-ed3c-4844-94de-e6978fcd1fe5.md) · *markets* (equities)
 - [Cabinet reshuffle will make Rishi Sunak even weaker](a9933b95-abc0-4906-9cf6-bba6798ad5d8.md) · *ft*
 - [Super Bowl betting expected to hit $16bn](4ae94780-85df-48ff-98f2-7c306a76822e.md) · *ft*
 - [How to ski, shop, sled and sip it in St Moritz](688c3d9a-a90e-428a-b728-57f0c05da0b2.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-02-19
 
-61 articles · [February 2023](../README.md)
+64 articles · [February 2023](../README.md)
 
 - [The curious case of Japan’s crime rate](9b722df9-0abf-4bc4-8102-e5726813914e.md) · *ft*
 - [Dollar funding for Chinese start-ups dries up](f9682546-76fb-4b65-9dce-73656aa55491.md) · *markets* (technology)
@@ -24,12 +24,14 @@
 - [What is the level of dissent within the Federal Reserve?](31bf39a5-9a11-489a-92d0-c83d77fcb2cd.md) · *markets*
 - [First candidates announced in contest to replace Nicola Sturgeon](a15ae789-623f-49fd-b9c6-4f62bbc5d144.md) · *ft*
 - [Britain can learn from Singapore on savings](0f16f087-ef99-4d8d-90b1-d594afc2c85e.md) · *martin-wolf*
+- [Norfolk Southern faces mounting anger over Ohio toxic waste spill](db891d9c-39d2-43d3-8dd7-304dcb72cfa9.md) · *ft*
 - [Rishi Sunak hopes to seal Northern Ireland trade deal early this week](1b5f0644-a22f-48d3-9fca-11ccb3eb0bc6.md) · *ft*
 - [Deutsche Bank criticised by regulators over forex mis-selling probe](ca60f858-4b50-4f9d-a871-274457e79a04.md) · *markets*
 - [The UK must prepare for the biosecurity threats to come](b89d51c4-d148-4565-b9f1-48b1073504f1.md) · *ft*
 - [India’s creeping clampdown on free expression](a17191ec-26fc-4880-9f39-11b9b5f6654f.md) · *ft-view*
 - [The old arguments for debt cancellation in Africa no longer apply](3d486150-238e-4909-8b19-4cec9a68f5a2.md) · *markets*
 - [Early bidders pitch competing visions for Manchester United](78e8c6f0-7351-4bb4-9e0a-cb7ea5a1204d.md) · *ft*
+- [Irish central banker defends runaway economic growth as ‘real’](e1cfecd4-e429-4151-963e-0d172ed0e028.md) · *ft*
 - [Western pleas over Ukraine fail to sway African and South American leaders](f41949bb-0812-4b43-8ced-e10ca24d2e91.md) · *ft*
 - [Marking a year in the Ukraine war](18705812-b32a-4c78-aa59-b74929cbcd7c.md) · *ft*
 - [Meta to launch subscription service for Facebook and Instagram](9ffe32be-c739-47c3-a196-31dc410482df.md) · *technology*
@@ -62,4 +64,5 @@
 - [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](e58c7934-3578-4cd6-a709-cfb5358130d5.md) · *ft*
 - [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](e8f1eab9-4fda-4bb3-9fe1-8317a92aea40.md) · *ft*
 - [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](e980c4b1-a526-4563-a126-f13679c32ee2.md) · *ft*
+- [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](edcb6ef4-9938-4765-b219-9049b76ae705.md) · *ft*
 - [Live news updates from February 20: Biden makes surprise visit to Kyiv, UK junior doctors vote to strike over pay](ff1b54ac-f02d-4e4d-b836-193d1f27d1c1.md) · *ft*

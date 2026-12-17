@@ -1,42 +1,121 @@
 # 2023-03-17
 
-38 articles · [March 2023](../README.md)
+117 articles · [March 2023](../README.md)
 
+- [Bentley chief says UK failing to support electric vehicle transition](10026e6b-e321-4627-bf53-ed1eb11c9e8c.md) · *ft*
+- [Letter: Schools miss a trick limiting parent homework](557bd95f-9fce-402e-9e40-8678678e3327.md) · *ft*
+- [Letter: EU founding principles are far from moribund](15bab9ff-e4a0-49f2-b36e-8817f440c7aa.md) · *martin-wolf*
+- [UK junior doctors striking for better pay and conditions](b983ac9a-7d89-4caf-a4fd-39fdec047ad5.md) · *ft*
 - [Art advisers seize on Asia’s booming markets](bc9469d2-e139-45a4-a28e-d7f4c0250d7c.md) · *ft*
+- [Art Basel Hong Kong 2023](19c33b6e-d48e-4e44-8976-bac41b30d496.md) · *ft*
+- [Collector Li Lin: ‘Art changes the way you think’](1fb33218-149f-4523-9c76-9eda04314cdf.md) · *ft*
+- [Letter: Church of England ‘fulminators’ take note](7f238e9a-3711-4f73-b149-525783677b35.md) · *ft*
+- [When Hong Kong stood still](eda1216f-d91d-4044-8d9b-5b71ffab272e.md) · *ft*
+- [Jes Staley set to be deposed in JPMorgan lawsuits over Epstein ties](545fdb58-f542-41ab-a6a3-8cc549007eea.md) · *ft*
 - [Letter: Schlein’s not a mother, but no less a woman for that](80166304-8e37-43b4-baae-2a7ddd7c862e.md) · *ft*
+- [Letter: Tariff cut for sustainable palm oil is trade and wildlife win-win](cfcf88c5-45e9-44f4-bfd5-916295059ee4.md) · *ft*
+- [SNP admits it has 30,000 fewer members than claimed](141e8956-190c-4ab0-8299-ed13ef41744d.md) · *ft*
 - [Republicans urge White House to crack down on Russia-China nuclear co-operation](119b77ad-60b7-4a3f-9dd9-eecb57636e5e.md) · *ft*
+- [Carl Icahn urges Fed to keep fighting inflation ‘disease’ after SVB collapse](cd923489-1f2e-4b02-9225-ac7bdbc90aec.md) · *ft*
+- [Jeremy Hunt drops plans for sovereign wealth funds to pay UK corporation tax](b0e8c01d-9f6f-47c2-9c00-34f4ea3fab65.md) · *ft*
 - [Ben Okri on poetry and politics. Plus: graffiti legend 10 Foot](ca48e4ce-b938-4979-a370-658487d34e9d.md) · *ft*
 - [Five exhibitions to put a spring in your step](cccee7b7-3209-4dcd-9a4e-7642fc09f3a8.md) · *ft*
 - [Wall Street banks rescue First Republic](99835e14-ef99-4509-8eb7-e402fbf1057e.md) · *ft*
+- [Vanguard attracts under-30s to UK retail platform](3c9eec25-ffef-462b-acf1-1e77e94ea7c8.md) · *markets*
 - [Deepfake ‘news’ videos ramp up misinformation in Venezuela](3a2b3d54-0954-443e-adef-073a4831cdbd.md) · *technology*
 - [Help, I dress like a British cliché](5d542b18-28ac-4047-9520-398e0ce68ad6.md) · *ft*
+- [Ivo Van Hove on the theatre of trauma: ‘It’s devastating, in a good way’](6940b54b-9916-483a-a04b-bcb4e1332f58.md) · *ft*
 - [Insurers/Prudential: smoke, mirrors and embedded values](414c54fb-5d5f-454d-8886-abc2b4f25f54.md) · *ft*
 - [SVB shows why we should worry about a ‘cool’ bank](08f13d17-bf01-4cb3-a4ee-c1651814c8bf.md) · *technology*
 - [EU climate agenda at risk after German pushback](64ecc598-fdf7-402a-9351-cd821a4ffc01.md) · *ft*
+- [The new weather forecast: cloudy with a chance of politicisation](a863f978-21e5-40cd-8158-45020e920b85.md) · *ft*
 - [The Anglosphere needs to learn to love apartment living](dca3f034-bfe8-4f21-bcdc-2b274053f0b5.md) · *ft*
+- [Why children can be better than adults at spotting misinformation](157d516a-51c6-4c09-abb7-da12ba31d65b.md) · *ft*
+- [The demolition of Glasgow’s architectural swagger](fc321e61-e95e-482a-aa11-43f5a1d3b468.md) · *ft*
+- [Exiled son of Iran’s last shah steps up to lead galvanised diaspora](29ce8454-2e17-4fe4-a8d6-be4b74d3bb96.md) · *ft*
+- [Football’s first female super-agent Rafaela Pimenta on dealmaking and discrimination](a618be1a-486c-4f57-9b03-97550be34527.md) · *ft*
+- [Inside Elon Musk’s cost-cutting drive at Twitter](703c3894-3adc-45f1-b280-1a75c4085d60.md) · *technology*
+- [Jamie, Janet and Jay: inside a $30bn bank rescue](2273e0e7-d3bc-40a0-bddb-c818c60fa6d3.md) · *ft*
 - [Banking goes back to the 1920s](598759cb-0777-4f12-840e-a873b1310f23.md) · *alphaville*
+- [Finland hopes for Erdogan’s magic words on Nato membership bid](331dfb47-1e47-44a5-9548-ba7fe20a9762.md) · *ft*
 - [Gilts are becoming munis and no-one seems to have noticed](c0eb7baf-9e77-431e-86c3-89bb0d6a2180.md) · *alphaville* (markets)
+- [FTAV’s further reading](d1eea520-68c4-4602-8b40-ffd27fc2b20f.md) · *alphaville*
 - [Xi Jinping to visit Vladimir Putin in Russia next week](76e578d5-2983-4194-ad60-cb5a47ac6921.md) · *ft*
+- [First Republic: Wall Street deposits are smart attempt to allay panic](4511a396-d8eb-4740-b208-8e5dce69a053.md) · *lex*
+- [German minister to visit Taiwan despite Berlin’s push for dialogue with Beijing](f4470f7d-07b2-436e-988d-578a0ef084f3.md) · *ft*
+- [The rise and rise of the totem pole](1132d046-a913-4bb5-ba86-34167d7d405a.md) · *ft*
+- [Tiger Global had a very cool 2022](f3d59047-0872-4bd7-bbe5-2dd3e00ca3de.md) · *alphaville*
+- [Hyperpop duo 100 Gecs go mainstream with 10,000 Gecs — review](dd47bef0-27e3-4470-96b1-d9dcd3b08e55.md) · *ft*
+- [China suspends Deloitte’s Beijing office over Huarong audit ‘deficiencies’](9c28943f-e7ae-4b28-9e0c-3c654c2f097a.md) · *ft*
 - [Inside Politics: Stephen Bush analyses the Tory internal warfare and Sunak’s challengers](b7e2926b-eecc-4e6d-84b0-89b6c98a6b59.md) · *ft*
+- [Blue Blood — inside the house of Cazenove](773daaee-170b-4248-b35e-bb9e272202d3.md) · *ft*
+- [What to do if your bank decides you are ‘dormant’](95b17a16-3663-4619-b21c-a47091800341.md) · *ft*
+- [Greg Becker, the long-standing SVB chief sunk by a turn in interest rates](e0e47ea1-10c3-4761-a386-97723475ffac.md) · *ft*
+- [My Nemesis — an excitingly barbed portrait of feminist rivalry](e06be276-9efa-4cd0-95f0-06423c42618a.md) · *ft*
+- [Isabel Wilkerson: ‘We have 20 years to figure out what the US stands for’](6cd964e4-612f-40d1-a7a2-58a6f1524d4b.md) · *ft*
+- [Lake Tahoe’s housing market takes a cool dip](f805ab73-7b66-4606-9ccb-9b8750f65f58.md) · *ft*
+- [My mother took huge pride in her job as a nurse. Why did that have to change?](3af0a105-c2fe-4259-b7cd-bba7ddf0de2a.md) · *ft*
+- [Chatsworth’s new seats of power: future design in an ancestral home](a6b513d8-2372-464b-949d-77c61c32fdfb.md) · *ft*
+- [How ‘The Last of Us’ gave zombie horror its heart back](f5fcbb08-259e-4e35-8c78-4ddb3c959036.md) · *ft*
 - [FT Weekend Quiz solutions](cd419543-dffd-4706-9ab5-7482014f6a59.md) · *ft*
+- [FT Weekend Quiz: Miners’ strike, ‘Nineteen Eighty-Four’ and the ‘Good Beer Guide’](5eaa35d6-fd54-4e84-a752-63b4b0120e27.md) · *ft*
+- [FT Weekend Magazine Crossword Number 631](edf2da48-2a3f-4be2-96f4-191a758456e5.md) · *ft*
 - [Macron’s risky move on pensions: a gambit too far?](b76b258a-19f9-4b37-9ea1-d7f1d79ceb00.md) · *ft*
 - [HSBC and the City won this round — but hard work lies ahead](165b0a28-23ab-44e6-83f2-596dfd062270.md) · *markets*
+- [China’s German Shepherd diplomacy](57c9f9e9-2de1-43e5-86db-ccad0ab155eb.md) · *martin-wolf*
+- [Crypto's brush with disaster after SVB collapse](f48999ce-6237-48e9-aaab-3926d0c80797.md) · *markets*
+- [UK public expectations of inflation ease to 16-month low](5b46ab16-a692-4734-8699-1237b527d9bc.md) · *ft*
+- [Time to cut banker pay once and for all](5cda12a6-5296-4bd9-ad6a-28f3b564ea0e.md) · *martin-wolf*
 - [Ann Summers tycoon Jacqueline Gold dies](225cfd79-8405-456a-9597-6842e5aae4b2.md) · *ft*
 - [Baupost sues UK developer for breaking Royal Albert Dock ‘deal’](40c9ff3a-345b-4342-9186-5de5ab57637c.md) · *ft*
+- [Can a rest be as good as a change for the Bank of England?](4d2f9285-a134-4302-8147-bb247c5d1db3.md) · *alphaville*
+- [Deutsche Bank chief’s bonus takes hit from missed governance targets](fb5eb69f-3cd1-4106-a560-2f50e6826da6.md) · *ft*
+- [Slovakia joins Poland in sending Soviet-era jets to Ukraine](4be5f777-9a3a-4b00-837a-91077d0f4e5b.md) · *ft*
+- [Nato and EU chiefs mount show of strength at North Sea gas platform](5ee1636e-563f-4edd-9787-f00c1b3ced89.md) · *markets*
+- [Lizzo unleashes full-power vocals at London’s O2 Arena](18e4357a-43ad-4971-9d33-664e91147417.md) · *ft*
+- [Are Jeremy Hunt’s plans really a ‘Budget for growth’?](7584e6fc-c988-4ec3-af8f-2809d9925504.md) · *ft*
+- [How crazy was Silicon Valley Bank’s zero-hedge strategy?](f9a3adce-1559-4f66-b172-cd45a9fa09d6.md) · *alphaville*
+- [Bitcoin hits nine-month high as traders shift away from banks](80b13108-c3a6-49c8-8b68-79e3efe9f68f.md) · *markets*
+- [Labour and the Tories seem stuck in a big state echo chamber](80d2c86e-bdea-4881-86f5-936716a9a94b.md) · *ft*
 - [Crypto to be added to self- assessment tax forms](95be907f-566e-4bd6-b341-654ae68260f0.md) · *markets*
 - [WHO urges China to share more data on possible Covid link to raccoon dogs](939ed85a-2d07-4e11-a3a9-8781f802174f.md) · *ft*
+- [First Republic shares close down 33% despite $30bn lifeline](0d2977d1-70d0-4a55-9ecb-f649d871b66d.md) · *markets* (equities)
+- [Montenegro president dissolves parliament and calls early election](46318f2a-f919-421f-a53e-6163f2778736.md) · *ft*
 - [Scottish Mortgage Investment Trust: board shake-up needed](bd00299d-978d-412c-97c8-c902cfbe707e.md) · *markets* (lex)
+- [Tata Consultancy Services: well positioned despite a cloudy outlook](4bd0cbe6-b7c0-472c-9981-3b3890b7ede6.md) · *lex*
+- [Eurozone wage growth surges to fresh high](8d795789-59be-45da-aa6a-28a67daaf299.md) · *ft*
 - [War crimes court issues arrest warrant for Vladimir Putin](4e1a51ac-3996-43ab-b70a-483f1b4764a2.md) · *ft*
+- [Rolls-Royce closes AI start-up after talks with buyers collapse](bc175349-57f2-4473-b3a6-e41ff8974f6b.md) · *technology*
+- [Sberbank to send record $4bn dividend to Russian state](7e08fb0f-ebc5-4c43-a356-0875eb25d3e4.md) · *ft*
+- [From Karachi with love: exploring Pakistan’s annual flower show](862f41d1-1b47-4e17-91b8-54fbaaceb427.md) · *ft*
 - [Five stars for saxophonist Chris Potter at Ronnie Scott’s — review](c7b5f4ad-7f96-47d8-bfdf-896973650305.md) · *ft*
 - [Solar industry warns EU rules would hamper clean energy transition](2f876e67-8aa1-4776-a783-bcf5d5ea76eb.md) · *ft*
 - [‘Cracks starting to appear’: how the failure of SVB has rocked European banks](0ebbd142-c060-424b-9f94-056da06c95f6.md) · *ft*
 - [Banking crisis blurs central bank focus on inflation](02d89960-9c45-4de0-b740-3a70411901e7.md) · *ft*
 - [Path to independence ‘starts with respect’ for unionists, says SNP leadership candidate](17a1fffc-d820-49c5-a5a7-d588332dc10a.md) · *ft*
+- [Turkey drops opposition to Finland’s bid to join Nato](0e6be021-6471-4b30-ba72-33fc9fa6ccd5.md) · *ft*
+- [Tory MPs accuse Downing Street of ‘playing fast and loose’ over Brexit deal vote](5359c4c8-8084-413e-aca4-bdaf0e681579.md) · *ft*
+- [Global banks shed $459bn in market rout as Goldman Sachs loses on rate swing](608cd08d-97f9-486d-84f5-b01d57ec3471.md) · *ft*
 - [LME finds bags of stones instead of nickel in metal warehouse](a8c4d8d5-7c81-4c54-a90a-9f3f60d1bdd2.md) · *markets*
 - [US regulators open to sharing losses to smooth sale of SVB and Signature](932a7c34-c6bf-40bb-9f9d-1d9100ee8ce2.md) · *markets*
 - [How Silicon Valley learnt to love the government](49f848f7-187f-422f-a4b6-eaa02b46734b.md) · *markets* (technology)
 - [Are banks on the edge of another 2008-style precipice?](b579e2b1-0b9c-49ec-ba28-6834a20b690d.md) · *markets* (technology)
+- [Labour accused of exaggerating tax benefits of Jeremy Hunt’s pension reform](f053a1df-5fd2-4446-9153-cd2339e8ec8d.md) · *ft*
+- [The tumult in Treasuries: are hedge funds partly to blame?](fa7055ed-c325-481a-ac0b-470d40539396.md) · *markets*
 - [Stagnant UK living standards lay bare the challenge for Jeremy Hunt](85971473-d76a-48fb-ab03-efcad0829044.md) · *ft*
+- [Ulrich Körner, the man trying to hold Credit Suisse together](fa6e2064-fe96-4882-bee0-62f7442b93b4.md) · *ft*
+- [Letter: The black swan ‘bank’](701eea6b-399e-43c9-8619-710183d07677.md) · *ft*
+- [Letter: How would humanitarian visas work in practice?](a4a1fbf1-0ec9-45e0-b4af-f05aca61320f.md) · *ft*
+- [Letter: It’s not just extremists who oppose London traffic plan](6239221e-c2e9-41a8-bba9-c78608870416.md) · *ft*
+- [Letter: What luxury — to go to bed hungry, out of choice](4c0be64a-413c-41b9-829e-7ce3a58e1096.md) · *ft*
 - [Letter: China is the real driver for west’s embrace of dirigisme](15186232-3dcf-4df9-a55c-3814029d1142.md) · *ft*
+- [Letter: Kremlin fails to exploit Ukraine’s language fissures](fe3d27cb-f3b4-4de0-840b-2ec7d3ac70a6.md) · *ft*
+- [Letter: Haldane’s suggestion has an honourable history](086bdde6-3d87-4bf5-9869-4b4654e8b893.md) · *ft*
+- [Letter: Lineker, 1930s Germany and Lord Reith’s diaries](91684eb7-d9ea-4767-9d2f-3c41f6aef43d.md) · *ft*
+- [Letter: Politics of Budget day needs less theatrics and more honesty](1d683d83-5a06-4207-b757-392e9cb48de4.md) · *ft*
+- [UBS in talks to acquire Credit Suisse](17892f24-4ca0-417f-9093-289b019a0852.md) · *ft*
 - [US lawmakers urge probe of Goldman’s role in Silicon Valley Bank failure](8941212b-85d6-4bbf-8990-a51e7e4db671.md) · *markets*
 - [The useful fuzziness of liberalism](ce06184e-d206-490b-87cf-ec64f6ac55c8.md) · *ft*
+- [Have you got zaddy issues?](fba444bb-b605-4dce-9916-4a727a1f0f96.md) · *ft*
+- [Alibaba targets Bangladeshi manufacturers in push to expand](e5eaabbe-56de-40ec-a198-1cc696e5f815.md) · *ft*
+- [Billionaire David Tepper makes wager on Silicon Valley Bank debt](1d2e953c-5ae0-4e80-a894-eb4fbce81d12.md) · *ft*

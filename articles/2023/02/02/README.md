@@ -1,6 +1,6 @@
 # 2023-02-02
 
-139 articles · [February 2023](../README.md)
+152 articles · [February 2023](../README.md)
 
 - [FT Crossword: Number 17,322](bc637efb-abf5-4322-8a2d-875e5d7d7476.md) · *ft*
 - [Beware the great battery industry fallacy](b9a71f90-d28b-4330-adcc-54ca72847ee5.md) · *ft*
@@ -26,6 +26,7 @@
 - [Lemons Lemons Lemons Lemons Lemons is an ingenious, absurdist romcom — review](2b9fdb79-a71d-4844-a579-c17a4cffc278.md) · *ft*
 - [How refugees in a UK internment camp put on WWII’s unlikeliest musical](91535782-fa67-44ef-90fb-4f094b1419fb.md) · *ft*
 - [Viktor Orbán comes under Nato scrutiny over purge of Hungarian military’s top brass](95cd008e-f5e6-4f36-a440-88113cb49db3.md) · *ft*
+- [Water company prosecutions fall in England despite thousands of pollution warnings](f05b7a5e-0445-47ed-968e-ce75ee14ce48.md) · *ft*
 - [Inkulinati video game review — mischief with monsters in the margins](65daa511-0eb9-4e27-ac71-c7e297dccb52.md) · *ft*
 - [White House optimistic on tech sharing for Aukus security pact](51d4d996-8adf-497a-a07b-b257067d0739.md) · *technology*
 - [Matthews Asia plans to convert $80mn Korea Fund to an ETF](2c9af9b5-89c9-4982-86f5-d11540264c79.md) · *markets*
@@ -35,9 +36,12 @@
 - [Military briefing: does Ukraine need western fighter jets?](bdcba1a3-9c25-445e-9885-cf6f0b126b7f.md) · *ft*
 - [Dealmakers tackle rising rates with new pitch: take the debt with you](a9279ab6-d0f1-4385-a086-425c262a674e.md) · *markets*
 - [Adani empire rattled by cancelled share sale](838997ef-d400-4b45-8088-f4cb05d96636.md) · *markets* (equities)
+- [Federal Reserve slows pace of rate rises](f8872cce-497e-4bba-b5ce-69bab8dd0c30.md) · *ft*
+- [How to fix our flawed democracies](fda1caa6-1d4f-4ffc-a9a9-78c444264e62.md) · *martin-wolf*
 - [Gautam Adani defends ‘robust’ business as stock losses reach $100bn](bce10585-b77e-4b0a-ba0a-f5f1d63580b3.md) · *ft*
 - [Why Finland frets over Turkey’s threat to split its Nato bid from Sweden](9d5adf43-027d-4535-89b3-1224b3902452.md) · *ft*
 - [Is the Fed ignoring market risk?](a40baecd-6ba7-465a-9661-017cb17d0bf1.md) · *unhedged* (markets, equities)
+- [Santander doubles provisions for bad loans](e9c2088f-b75c-47fb-9c52-bbaec9c6a636.md) · *ft*
 - [Nobody expects the Spanish arbitration](c7f12d55-2d54-4b87-ae28-65f080f63c29.md) · *alphaville*
 - [Deutsche Bank delays buyback decision as annual profits hit 15-year high](a739a338-997d-4b9a-9aef-dc1bce962065.md) · *ft*
 - [The auto industry’s tech shift speeds up](55572d77-8d36-4a1d-8cf1-1e05add18d9b.md) · *technology*
@@ -59,6 +63,7 @@
 - [Ofgem orders halt to pre-pay meters being forcibly installed](992705c8-634d-4e71-8927-d4d5ec7183e2.md) · *ft*
 - [Carmen, English National Opera review — red-hot revival with fiery singing](98303335-ae3d-41d4-978b-7eb6c88039b2.md) · *ft*
 - [Still Pictures — Janet Malcolm turns the lens on herself](5ff9e63d-d244-4ea6-bc55-e249d1ac61ab.md) · *ft*
+- [The Birthday Party — silent dread turns to violence in rural France](e71f2d99-9c30-47da-b311-17dc55e5ec16.md) · *ft*
 - [Singer Weyes Blood: ‘I’m very typical in fetishising the past. It’s a millennial thing’](85e54a10-69f8-4fbd-816b-33f6913c4dc3.md) · *ft*
 - [Jo Johnson quits as director of UK firm with Adani ties](1a5b9a81-c691-4382-a898-0a5ca15c11b4.md) · *ft*
 - [Jo Johnson, the investment bank and the Adani allegations](5c2c187e-f6dd-4db5-a107-127e11486ce0.md) · *alphaville*
@@ -71,11 +76,13 @@
 - [China brokerages: easier, faster listings boost earnings outlook](335d4bc6-1737-42b1-bfe5-9bc0a97f8d67.md) · *markets* (equities, lex)
 - [EU officials praise Ukraine for anti-graft raids](53d688ca-482f-41e4-b6a7-7d24a416a9f4.md) · *ft*
 - [US Democrats face dilemma over drilling](5dcb17fb-1044-403f-9590-b85fc6973b0a.md) · *markets*
+- [Shell is having a use-of-cash flow crisis](ed9dcba8-4494-41a4-a5e2-c44f5dd5ba8d.md) · *markets*
 - [JD Sports to open up to 1,750 shops over next five years](b9c1a3cc-17f8-4637-a7d7-729f75134a1f.md) · *ft*
 - [Mattress retailers: business hit by sagging demand](ab35d777-4b99-4fa4-a68c-f8485ab72ad1.md) · *lex*
 - [Ukrainian troops to start training on Leopard 2 tanks next week](f7704b8d-eca3-4d32-82d8-6b188607844f.md) · *ft*
 - [The North Will Rise Again by Alex Niven — phoenix rising](d8a2b07b-5a14-497e-bfd7-398bea4906ad.md) · *ft*
 - [Antony Blinken to meet Xi Jinping in first visit to China by a Biden cabinet secretary](663bcc8f-1d44-4131-a9e5-43aeb02a79dc.md) · *ft*
+- [UK to conduct inquiry into deadly 1998 Omagh bombing](ea69e9ea-4604-4dfe-bbaf-ee73d5b618d9.md) · *ft*
 - [Neural implants in rats pave way to treat brain injuries](d8672e07-2276-44cb-b989-7a07790df392.md) · *ft*
 - [Downhill racers and uphill prices at Canada’s Whistler](3e5d890e-cb09-4b83-bb4b-59962f9e74d9.md) · *ft*
 - [Deutsche Bank: market will enforce a lower reliance on investment banking](65e95791-1a3a-4448-96e2-b94a830671db.md) · *lex*
@@ -92,12 +99,14 @@
 - [Long-term benefits of a Northern Ireland deal are obvious but there is short-term risk for Sunak](95296613-d0c5-44a5-9f42-7616760d6841.md) · *ft*
 - [Reality check for Spotify and the podcast boom](d16058e7-03a3-4a34-bea5-590313196dd1.md) · *technology*
 - [British Steel censured over 800 job cuts plan amid state aid talks](3d58d4c6-0233-4122-ab83-11bb307f93d4.md) · *ft*
+- [Trump and the future of the Republicans](d69464d4-de16-488b-8200-29f9f2461532.md) · *ft-view*
 - [The world’s biggest bond fund has a new boss](6e38d391-c032-4858-954c-20fe80515bee.md) · *alphaville*
 - [The battle for the Colorado River is a water warning to us all](7737b9fb-37a2-4468-b8d2-ebd6f6eecc80.md) · *markets* (gillian-tett)
 - [Paul Smith to stop trading in Russia](d10a91fd-ccf1-451c-a096-99de965b3a62.md) · *ft*
 - [Bank of England takes pessimistic view of Britain’s prospects](d411a8eb-5fa4-4ae5-86aa-c856c57c6769.md) · *ft*
 - [NatWest boss U-turns on refusal to attend parliamentary hearing](3dae0dee-aff1-4b68-9292-d2800d605652.md) · *ft*
 - [US set to give Ukraine longer-range smart bombs](bb0865cd-e52a-463b-9aae-05264f74e477.md) · *ft*
+- [Apple posts first revenue fall in three and a half years](07c6e808-d650-44b1-b059-fa589da036e8.md) · *technology*
 - [Was some of last year’s job-market strength “overstated”?](db1b8865-f3c5-42c8-9afa-892c17c12c97.md) · *alphaville*
 - [Amazon posts solid sales but softer cloud growth](0afadddf-5e40-40ea-bcba-683adbeaa1e6.md) · *technology*
 - [Google’s advertising sales fall in sharper than expected slowdown](09d23d8c-654c-44e1-bc4b-2a0ead544773.md) · *technology*
@@ -107,10 +116,14 @@
 - [Carlyle courts ex-Goldman executive Harvey Schwartz for CEO](5381dc9c-2c1d-4b76-82c5-4ac823f5a036.md) · *markets*
 - [Bangladesh smartphone keyboard sparks political controversy](7143d1ae-2c92-4bb5-bf2e-190d9e821aaa.md) · *technology*
 - [US accuses China of flying spy balloon over sensitive military sites](e6f51a97-87ff-44b8-8253-be4128b32171.md) · *ft*
+- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](01438302-cd58-40dd-b5d0-da69a1ef1a1d.md) · *ft*
 - [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](0143cb81-e66f-4b99-8d14-e49b47a00cd2.md) · *ft*
+- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](03803936-1be7-4991-a290-897d5ffb4ec7.md) · *ft*
 - [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](071fcc19-010b-4a82-b2ba-faf0c0b148b9.md) · *ft*
 - [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](0b3de381-8868-47f0-b717-b786d84d2147.md) · *ft*
 - [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](0fa51fb2-84d1-4750-aab8-bed3534c5ad1.md) · *ft*
+- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](1d7ed453-2a6a-4e9e-aa46-cba410848769.md) · *ft*
+- [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](2523f57d-a232-426c-b170-da07dc767f70.md) · *ft*
 - [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](2cca83fd-cbef-4c4a-8064-9e2f61bae3de.md) · *ft*
 - [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](32548906-b04f-48a0-aee1-613fe4165240.md) · *ft*
 - [Live news updates from February 3: US jobs gains surge unexpectedly, FTSE 100 hits record high](3de39467-70fa-4a94-bbf1-33bab19e4dcf.md) · *ft*

@@ -1,31 +1,46 @@
 # 2023-03-05
 
-54 articles · [March 2023](../README.md)
+73 articles · [March 2023](../README.md)
 
 - [Chinese regulators probe large Covid-related writedowns](b0b5a8cb-c769-44ba-807c-52c5c8cb8393.md) · *markets*
 - [The politics of deglobalisation favours the robots](cc7ecf4d-4661-4756-bbee-376f58c2179d.md) · *technology*
+- [China sets 5% growth target to drive economic recovery](842c5f55-5f0c-4ff4-bf5e-fe588236d08a.md) · *ft*
 - [How Venezuela’s Nicolás Maduro outfoxed the west](a868cafb-6ec5-4cb3-9ced-fb832bb2ef86.md) · *ft*
+- [International schools shift to new markets after China boom stalls](3a415e69-4a8e-4f09-a8f6-70e331d70aaa.md) · *ft*
+- [UK and Australia urge Washington to ease secrecy rules in security pact](45b9c2c9-f429-438c-8808-9cd92fdef27d.md) · *ft*
 - [Austrian gamblers struggle to recoup money lost on ‘illegal’ betting sites](f74ad08f-46db-4ae5-aa33-e9c708e94057.md) · *ft*
+- [Upland farmers lose hope for Brexit dividend](75382185-265c-4e6d-874e-b068a9c9e6df.md) · *ft*
+- [Nigeria’s new president inherits fragile nation](25a73a4f-7129-48f0-a61d-e9696f50894a.md) · *ft*
+- [Women have raced into the boardroom, but now comes the hard part](a90cf319-c39c-46e7-9f22-3f79127cc2ce.md) · *ft*
 - [Datawatch: British public U-turn on attitudes to immigration](939d275e-459f-4649-a388-026552049cdc.md) · *ft*
 - [The best boat adventures to book now](b768cf15-3b0b-486b-902d-98fe5d6dc1c7.md) · *ft*
 - [Philip Morris’s CEO on quitting smoking and detoxifying the brand](7e1a3367-e206-4caa-a25e-7cc7a9b50904.md) · *ft*
+- [China’s military budget outpaces other spending in shift to security](66790beb-bd5b-4025-b12e-5d0e7dd8bbfb.md) · *ft*
 - [Wine: high margins point to the ultimate price bottle neck](617e4d45-9540-4177-81bc-588121ba990c.md) · *lex*
+- [European industrialists question focus of energy subsidies](5f147e0e-9613-4eaf-a741-a5fc758df32d.md) · *ft*
 - [Global commodity trading earnings reach record $115bn](f2edc559-2c2c-4bef-9b36-67c4cd19aa67.md) · *markets*
 - [US-listed tech companies face cash crunch after burning through billions from IPOs](eb9b68a4-5a98-425f-8f10-157258eaac7b.md) · *markets* (equities, technology)
 - [The US Chips Act becomes a Christmas tree](15f23ffd-e83a-4c24-b770-91719308957c.md) · *ft-view* (technology)
+- [The UK economy has two regional problems, not one](5b1c5cc4-6961-4bbc-9132-ac6472796395.md) · *martin-wolf*
 - [Is the US jobs market still booming?](d7e8e12b-a5d7-4247-be25-977477da7c22.md) · *markets*
 - [Muddled engagement with China leaves Xinjiang in the lurch](ebcc6b78-2944-4004-bb0e-48924bcfe8a7.md) · *ft*
+- [UN treaty to protect oceans agreed after decades of talks](cb44a5fc-e52a-4ae8-b32a-9b7822b00807.md) · *ft*
 - [Britain must leave the Energy Charter Treaty](98d3d302-116b-4835-8762-fb9f5a71e855.md) · *ft*
+- [New ITM boss targets overconfident culture after profit warnings](a68c9a0d-1968-4e95-9c92-39d42a86d443.md) · *ft*
 - [Meloni denies government failings led to deadly migrant shipwreck](ac982b6a-7c7d-415a-a114-7496c31de0d2.md) · *ft*
 - [Rishi Sunak to introduce new laws to stem cross-Channel migration](e8377e62-a1cd-49f2-ad8d-1e38408c66c7.md) · *ft*
 - [Spain plans to introduce cabinet gender equality law](e64bbf2c-7b77-4658-9285-96328830ec26.md) · *ft*
+- [Inflation hits UK government pledge to build 40 new hospitals](bcb4b4e9-b325-4fe9-a2e1-fc7869678062.md) · *ft*
 - [Kroll and Jones Day accused of conspiracy to protect Wirecard](904a571b-b802-449f-b500-40406ddb38e4.md) · *ft*
 - [Will this liquid change how you drink water?](3230ffa7-3df5-4b83-8fa8-b5beda1700d2.md) · *ft*
 - [Moderate Republican Hogan says he will not challenge Trump in 2024](1b331d61-c3f0-4a43-916a-8cb8b100a00b.md) · *ft*
+- [Let’s talk](b5db5ca6-4c75-4265-bb2a-64c22c6d9a2e.md) · *ft*
 - [ECB must do more to tackle inflation ‘monster’, says Christine Lagarde](83d44991-4988-4e4f-8143-81d34b2b4173.md) · *ft*
 - [Fire Brigades Union backs collective bargaining](37f90ca1-c08b-4818-8125-ba3b1275682a.md) · *ft*
 - [BP insists it is not slowing green transition to cash in on high oil prices](02facf98-e7c3-4973-beda-b1cc6e125d54.md) · *markets*
+- [Former top Credit Suisse shareholder Harris Associates sells out of bank](9eaa4394-3647-4ac3-adbf-3bc73a4413a3.md) · *ft*
 - [Politics class: Northern Ireland Brexit deal offers reset of UK-EU relations](29b43aae-1e81-4269-af4f-71f1ab973f9a.md) · *ft*
+- [Economics class: Tesla touts cost efficiencies as it gears up for more affordable model](997ffe1e-b34e-43cc-b7cb-c3c6e3dfa985.md) · *ft*
 - [Philosophy class: How economic reasoning can find solutions for problems, big and small](8600e390-5501-44a5-9c42-b85594f43715.md) · *ft*
 - [Unite calls off ambulance strikes and agrees to government pay talks](6644d63c-fd1c-458e-aca1-55f1bb63424c.md) · *ft*
 - [Geography class — Climate graphic of the week: Glacial lakes flood risks rise](e1cd9a85-51bc-4184-bdc4-200477f381af.md) · *ft*
@@ -33,13 +48,17 @@
 - [VinFast delivers EVs to US drivers in first for Vietnamese maker](1d450e55-27fc-449b-ac98-3aa830ad6b97.md) · *markets*
 - [Live news updates from March 6: Taiwan’s president to visit US, Tesla enacts second price cut of 2023](001ae812-b25f-4caa-9b6c-ba8c054a1f5c.md) · *ft*
 - [Live news updates from March 6: Taiwan’s president to visit US, Tesla enacts second price cut of 2023](019f9fd5-5733-4141-a6d9-e05bef0dc6aa.md) · *ft*
+- [Live news updates from March 6: Taiwan’s president to visit US, Tesla enacts second price cut of 2023](03d50c88-fbf4-4da2-97b1-8e0c4e6f5939.md) · *ft*
 - [Live news updates from March 6: Taiwan’s president to visit US, Tesla enacts second price cut of 2023](0aa74564-68ca-4f86-9fca-d48093926024.md) · *ft*
+- [Live news updates from March 6: Taiwan’s president to visit US, Tesla enacts second price cut of 2023](0b605f01-4a88-491f-8087-6604390f483b.md) · *ft*
 - [Live news updates from March 6: Taiwan’s president to visit US, Tesla enacts second price cut of 2023](11fd9b7b-3963-4800-b039-794d0053643a.md) · *ft*
 - [Live news updates from March 6: Taiwan’s president to visit US, Tesla enacts second price cut of 2023](193e2933-3880-4c79-a1fa-67cfbeed7d0b.md) · *ft*
 - [Live news updates from March 6: Taiwan’s president to visit US, Tesla enacts second price cut of 2023](265e0328-3dec-480a-af24-a0bceb64555b.md) · *ft*
+- [Live news updates from March 6: Taiwan’s president to visit US, Tesla enacts second price cut of 2023](28274d74-af8d-4fab-9d2b-0dc4ac75efeb.md) · *ft*
 - [Live news updates from March 6: Taiwan’s president to visit US, Tesla enacts second price cut of 2023](2bb51d21-6d7e-4be6-815a-70ccad8f84c6.md) · *ft*
 - [Live news updates from March 6: Taiwan’s president to visit US, Tesla enacts second price cut of 2023](3421599b-4cd7-4cc2-a3d6-14811ba80454.md) · *ft*
 - [Live news updates from March 6: Taiwan’s president to visit US, Tesla enacts second price cut of 2023](34cee04f-1115-476e-876b-07231c00c776.md) · *ft*
+- [Live news updates from March 6: Taiwan’s president to visit US, Tesla enacts second price cut of 2023](4041cfcb-a092-42ae-9ff9-77109e447b10.md) · *ft*
 - [Live news updates from March 6: Taiwan’s president to visit US, Tesla enacts second price cut of 2023](4256b052-4ecb-435d-b7b0-d528305c55c5.md) · *ft*
 - [Live news updates from March 6: Taiwan’s president to visit US, Tesla enacts second price cut of 2023](4f7db95f-738e-46b2-a026-188dd2991ca8.md) · *ft*
 - [Live news updates from March 6: Taiwan’s president to visit US, Tesla enacts second price cut of 2023](5033d83e-0514-4667-8843-1a6acd0fa317.md) · *ft*

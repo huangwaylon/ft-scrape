@@ -1,6 +1,6 @@
 # 2023-02-12
 
-82 articles · [February 2023](../README.md)
+85 articles · [February 2023](../README.md)
 
 - [Deutsche forex mis-selling probe finds staff acted in ‘bad faith’ for years](fdf18808-3d97-4145-b4d8-18323559f3d6.md) · *ft*
 - [‘Brutal’ conditions in Scotland’s NHS increase pressure on Sturgeon](ee216e3e-2a3e-42f9-b6cb-8bd729e06898.md) · *ft*
@@ -8,6 +8,7 @@
 - [Psychological safety: the art of encouraging teams to be open](5d544a25-d7dc-41ad-8b42-fe92406d25d7.md) · *ft*
 - [‘Shrinkflation’ hits Poland’s shoppers after costs soar for manufacturers](ab4e9f46-9cbc-4e12-a53c-bfe6bf5bc1a9.md) · *ft*
 - [German coalition wrestles with national security reform](fe4b9150-bfa0-4bd8-98a6-32b4f234efe7.md) · *ft*
+- [Tech Nation forced into asset fire sale after UK funding pulled](c8e1119d-2436-48f5-9d02-6f59ce1e5179.md) · *technology*
 - [Saudi Arabia goes electric to launch homegrown car industry](30d7f721-94e7-41d5-9d5b-a3ba85b93373.md) · *ft*
 - [It is time to cut Russia out of the global financial system](5ca1f649-8173-4261-9a2c-120487ad0d42.md) · *ft*
 - [Lawyers’ six-figure bonuses dry up as job cuts gather pace](a7d2447c-d951-42b6-aedf-5769ce7d58bd.md) · *ft*
@@ -66,9 +67,11 @@
 - [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](2f808585-84da-4030-9a91-110cfcd4414b.md) · *ft*
 - [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](3e543100-7d09-476a-a1a8-26e8cc7123b3.md) · *ft*
 - [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](408f45ab-d207-4f36-b0e9-b7dd88ff7569.md) · *ft*
+- [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](46b25224-b944-4a4d-8d43-2a413a257663.md) · *ft*
 - [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](4f099e04-e05b-46f8-bf28-efa2e064ccb3.md) · *ft*
 - [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](548f1ca7-5333-4365-9bdc-78746febe62e.md) · *ft*
 - [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](61817bcc-861c-4f5e-b171-b93e8fac276d.md) · *ft*
+- [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](61f81141-16a7-4500-aace-3a4c5193ed50.md) · *ft*
 - [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](755f3374-830f-407c-9031-e4e4fddcf750.md) · *ft*
 - [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](763634c1-f1c6-432e-a440-ec200dbc8b5a.md) · *ft*
 - [Live news updates from February 13: US denies surveilling Chinese airspace, Liberty Global buys Vodafone stake](78844fc8-0093-4a7b-ace0-9f62c3f1cee3.md) · *ft*

@@ -1,75 +1,131 @@
 # 2023-03-13
 
-71 articles · [March 2023](../README.md)
+127 articles · [March 2023](../README.md)
 
+- [FT Crossword: Number 17,356](31f6dc5a-9032-4b49-ac21-149d460360e4.md) · *ft*
+- [Letter: Preventive medicine and the Peckham Experiment](17d3af5c-fec1-4a72-931b-e09e64e1da19.md) · *ft*
+- [Letter: Xi’s tightening of financial controls gets my vote](ba06be27-2034-46eb-870b-d83c09410cb9.md) · *ft*
 - [Letter: Parliament must have its say on the digital pound](003fa20b-5a58-4f86-89aa-91d4361b7254.md) · *ft*
 - [Japan’s new anti-takeover rules could spur protectionism, investors warn](8eac4934-3c7f-460c-a0dc-d249d425de7e.md) · *ft*
+- [China set to tighten grip over global cobalt supply as price hits 32-month low](abf28c9f-54e2-45c2-8dac-c5016bd31423.md) · *markets*
+- [Letter: Haldane’s persuasive piece performed a public service](25898768-e53d-4d6c-bfa1-ece3f2a4dbf6.md) · *ft*
 - [Letter: Chip squeeze on medtech augurs well for no one](028f4501-abea-4880-8568-865675669c06.md) · *ft*
 - [Letter: Removing VAT on fuel bills can be Brexit benefit](f1bd3cb4-8570-453d-85e2-b0492cc3694c.md) · *ft*
 - [Silver Lake to acquire software company Qualtrics in $12.5bn deal](fae1f119-2d45-4285-8b9d-0f119937578f.md) · *markets* (technology)
 - [Letter: Kennan’s vision of rival systems looks out of date](2fc9a8a8-fb87-4d02-b112-528a3e5cba13.md) · *ft*
+- [Letter: EU is not about to cede its lead global regulator role](cf1ba851-83f6-42f6-a33d-19313a56e523.md) · *ft*
 - [Letter: It’s time to reinvent the apprentice experience](bf6fbc0c-6116-4443-9725-15cfdc64595f.md) · *ft*
+- [Xi Jinping vows to make Chinese military ‘great wall of steel’ as tensions rise with west](bdab1b20-fb0a-4961-8524-116bd7da6b61.md) · *ft*
+- [Paris mayor Anne Hidalgo: ‘A city’s creativity doesn’t depend on cars. That’s the 20th century’](8fbad76c-6705-43d8-b57e-292ee3563539.md) · *ft*
+- [Don’t fall for the fashion of the hardcore chief executive](8aa93e20-e636-441d-9417-0d22edb4bf0a.md) · *ft*
+- [Why insurance markets are a game of cat and mouse](6753e33b-ad7b-4ce0-b7ce-f9e7d8457645.md) · *ft*
 - [UK government set to thwart Scottish plan for recycling scheme](25d4a3e9-bc62-4ee0-a814-3b148af57107.md) · *ft*
 - [High yield ETF influence on underlying bond market jumps](d3be00c2-86ed-4848-b652-a0797c8b4aa7.md) · *markets*
+- [EU liberals battle big state role in plans for green economy](e66081bd-c70d-418e-b2e1-13954ebc46b9.md) · *ft*
+- [Protests by Israeli reservists raise stakes in battle over judicial changes](3b4b724d-6deb-49f4-a699-d70bb866cb20.md) · *ft*
+- [Think beige is boring? You’re wrong](6b615973-4fa0-4364-a117-af5bb1b5bfa1.md) · *ft*
 - [Obsessed with: where to enjoy wild garlic in London](45d293c6-2ed9-42d4-aff9-a8e4b19020de.md) · *ft*
 - [Regulators face questions over missed warning signs at Silicon Valley Bank](9321c35b-183b-4df2-8fb1-d50fdb73e849.md) · *markets*
+- [Alpha males plus poor governance equals big pay deals](cd36d850-3319-4480-bd76-3a6d331e5df1.md) · *ft*
+- [History can instruct us on the fallout from SVB’s collapse](907c50c1-74e7-4547-8489-89e738c3c828.md) · *ft*
 - [Crime round-up — return of a Nordic noir master](087ebcfc-cdbf-4c4d-9a5b-b0a3ca5fca66.md) · *ft*
 - [Paul Smith has designs on Picasso](e514be5b-bd08-4422-8587-45b1a73ce095.md) · *ft*
 - [Fincantieri says wind farm work will double offshore revenue](9aae8d8c-1090-444e-9ff8-7da4373d6042.md) · *ft*
+- [Saudi Arabia-Iran detente: old foes stay cautious after decades of mistrust](47e26a9f-0943-4e65-b8a0-604da6289153.md) · *ft*
 - [SVB’s cardinal sin](926dd6a2-7982-4d52-93b4-84b66954292f.md) · *ft*
 - [Britain after Brexit: The surprising surge in skilled migrants](27e77f3b-b50d-47f9-b5b2-278019f8e0f6.md) · *ft*
+- [Asset managers warn too much choice is confusing retail investors](da561eeb-838d-48b6-891a-a87c2dc089e0.md) · *markets* (equities)
 - [Sisters is a compelling and deeply personal new podcast about siblings — review](3f67669d-a11e-43bd-9222-2815edefe2f8.md) · *ft*
+- [SVB’s cardinal sin](7f3815bf-e737-4ac8-95d5-d0ad38bb1bb2.md) · *ft*
+- [‘Everything Everywhere All at Once’ dominates Oscars](9bcfaaf8-ea42-40d7-938b-93513ac99312.md) · *ft*
+- [EU to extend Russia sanctions despite legal fightback](7905646f-cca1-43d0-9b6f-c86b09edd074.md) · *ft*
 - [Domino’s bosses buy an inconceivable amount of pizza](079340c4-e47f-4b58-8bd9-266f929fb775.md) · *alphaville*
 - [Asset Management: We need to talk about London](a856edb7-7603-4811-8ca3-15d903403b20.md) · *markets*
 - [HSBC buys Silicon Valley Bank’s UK unit for £1 in rescue deal](216b193d-62b3-4e5e-8f67-e8eb3d96ebf1.md) · *ft*
 - [You don’t like ties. So what do you wear?](213e58c3-df32-4f83-a085-1c143ef50273.md) · *ft*
 - [FTAV’s further reading](53223848-03a2-4a56-ac8c-57c81782ddca.md) · *alphaville*
 - [Porsche steps up pressure to free e-fuel cars from combustion engine ban](187cdd4b-5360-4e5c-a463-a2489a49bc3b.md) · *ft*
+- [The activist hedge fund who warned early about Silicon Valley Bank](9886dca2-b751-4573-ae2a-d4b4b390dded.md) · *alphaville*
 - [Provide a legal route for asylum seekers](df80d262-d9e9-4220-b037-b225b2c24533.md) · *ft*
 - [US banks: battered by hard reality of bond maths](1335eaef-0060-49c9-a55b-4ed44368f0b6.md) · *markets* (lex)
 - [Silicon Valley Bank collapse forces rethink on interest rates and hits bank stocks](5e444ba2-0afc-49e8-bfec-5fc17ef7ee39.md) · *markets* (equities)
+- [Now keep an eye on US mortgage REITs](a8262584-3ad9-4d8b-9919-bb7ba4e8ac45.md) · *alphaville* (markets)
 - [Great Gatsby ballet puts flapper frocks and jazzy score to the fore — review](c2300066-abf9-4b2b-995c-ad13b7f654e0.md) · *ft*
 - [BBC strikes deal with Gary Lineker to put him back on air](860cb2ef-b121-4c30-b124-f54833a3994d.md) · *ft*
+- [Silicon Valley Bank’s governance red flags](31af4574-a163-4d42-baee-ed286fa9e93a.md) · *markets* (technology)
+- [Maple-pocalypse? Syrup looks like the latest victim of climate change](97360214-2d53-4cdf-b163-1f611295df22.md) · *markets*
 - [Snow leopards and slow trekking in Dolpo, Nepal](f64226e0-d7ea-4b3f-b2c6-ae25e23923ca.md) · *ft*
 - [HSBC/SVB UK: Quinn wins political and financial capital](1f0fd996-bd2c-4ce5-a017-bb7dc2503102.md) · *lex*
 - [Pfizer to buy oncology-focused biotech Seagen for $43bn](bc85eb2a-9a55-4a86-9048-4de696a651bc.md) · *ft*
 - [Bank stocks keep selling off](dff4e577-9282-450c-9ae4-58d6572123e5.md) · *alphaville*
+- [Aukus, the Anglosphere and the return of great power rivalry](e4abd866-54cb-4923-9a66-ebb5b5ed67bf.md) · *ft*
 - [Royal Opera’s Turandot revival is a blazing masterpiece — review](1bcdd946-0d22-4956-93ff-c0844f29859f.md) · *ft*
+- [SVB shows that there are few libertarians in a financial foxhole](ebba73d9-d319-4634-aa09-bbf09ee4a03b.md) · *markets*
+- [Why Biden is wise to reduce the deficit](c99ba51b-3aac-40a4-b393-6fb5f56ba71b.md) · *ft*
+- [China stocks: cross-border expansion widens everyone’s horizons](6e0adb6e-082c-435e-b1bf-80f78cd7fc75.md) · *markets* (equities, lex)
+- [Buy your ‘We have excellent capital and funding!’ t-shirt today](b4d1331a-bf7e-4cbf-b891-b881dd6552ee.md) · *alphaville*
 - [Turkey’s current account deficit hits highest level since records began](b6585cdd-fd60-418d-a838-87b506369624.md) · *ft*
+- [Shares in US regional banks close sharply lower over fears of deposit flight](7b3214e9-aa2e-4d3a-8724-fe71bb8dd006.md) · *markets* (equities)
 - [Let’s hope the start-up world remembers this Great British Tech Rescue](07628c56-f1c9-4da0-95c3-4e6ed0b1b01e.md) · *technology*
 - [A quick run through Silicon Valley Bank’s risk management snafus](63dc908c-d5cd-4b04-b51a-9a9ba3e38b31.md) · *alphaville* (markets)
+- [Five stars for the pyrotechnic Tiler Peck and Friends at Sadler’s Wells](a5cb35a4-8254-4c4e-9792-976bf847b308.md) · *ft*
+- [A wry staging of Tartuffe in Dublin — review](56c10460-9b02-440b-a634-cc7a083b55d7.md) · *ft*
+- [Switzerland’s president digs heels in on arms for Ukraine](c6401565-f3d3-489a-b373-e7d5fee11488.md) · *ft*
 - [Porsche/Ferrari: sports car brand cannot outpace the market cycle](6bd0f2b6-4e91-4eda-a2e8-23a4d00b497a.md) · *lex*
+- [Pfizer/Seagen: post-Covid growth does not come cheaply](34ac188c-b91a-4e4c-97ac-924947ae6c71.md) · *lex*
 - [White House approves Alaska oil project in face of climate criticism](b7dcba4c-a0b4-40e6-89b9-8c28313d6503.md) · *markets*
 - [Recriminations fly as venture capitalists contemplate Silicon Valley Bank’s collapse](7ef8afbe-4bf0-4d0d-b831-6acb0206eeb4.md) · *technology*
+- [UK private companies given targets for ethnic minorities on boards](2f587c64-f4f9-4378-b108-bf07f9ad1c18.md) · *ft*
 - [Cryptocurrency prices soar on support for Silicon Valley Bank depositors](488d22cb-9aa4-44c8-8961-f2be235a868c.md) · *markets*
+- [Carl Icahn takes aim at genome sequencer Illumina over Grail deal](653c4d1c-d5cf-406c-b2e8-fa24ee453153.md) · *ft*
+- [Volkswagen picks Canada for battery plant after being lured by US green incentives](5f78ea02-6ec2-4413-8d77-1565d1c17b38.md) · *ft*
 - [SVB fallout stings exchange traded funds](a3f3a4ae-d1df-4ac7-859d-62bbaa5f5a43.md) · *markets* (equities)
+- [Insurers face ‘mega trial’ over planes stranded in Russia](c46833d5-0935-434a-9b8d-e5f67cb69fcf.md) · *ft*
 - [Silicon Valley Bank collapse leads to questions for regulators](800a6d4a-3989-4465-94d7-3f3d760a4888.md) · *ft*
+- [Silicon Valley Bank’s collapse reveals regulatory flaws](25694f1c-4bee-4b44-bc7b-17b145d680ea.md) · *markets* (ft-view)
 - [US bank chaos: fear drives rational thought from markets](e8cb8b48-4e40-444e-b265-f3eb257e72f9.md) · *markets* (equities, lex)
 - [Project Yeti: How HSBC bought Silicon Valley Bank UK for £1](445e98c2-f124-4113-a9cd-53c448df4790.md) · *ft*
 - [EY US boss signalled wide-ranging concerns over split](a8b3f284-944b-4302-901a-8ddca7ba0243.md) · *ft*
 - [“Underwater bond positions . . . have to be addressed”](bc43e6e6-e328-4190-aa6b-c45673725f4a.md) · *alphaville*
 - [‘We are in an ethical dilemma’: Junior doctors in England walk out as government talks continue](f099be14-c545-4367-ba37-31a93382ef86.md) · *ft*
 - [Silicon Valley Bank shows the perils of regulators fighting the last war](40e48e30-6fc0-494e-8dd4-9b5b3615e570.md) · *markets* (gillian-tett)
+- [Aukus allies unveil plan to supply Australia with nuclear-powered submarines](b4d7a277-095a-4e33-9fbc-d05395885522.md) · *technology*
 - [China exerts control over internet cable projects in South China Sea](89bc954d-64ed-4d80-bb8f-9f1852ec4eb1.md) · *technology*
 - [FirstFT: SVB collapse triggers flow of funds to big US banks](7657d8c6-1df4-4e11-8085-d45c4289f1df.md) · *gillian-tett*
 - [US capitalism is ‘breaking down before our eyes’, says Ken Griffin](aeb9ef58-6fc1-45af-88b2-b46a2a532b3f.md) · *markets*
+- [UK to invest £2.5bn in quantum computing drive](900ba4ee-6c60-4406-963a-810771c2ad7c.md) · *technology*
+- [Chancellor to offer nearly £1bn for new UK low-tax zones](c02ee264-79e1-454f-a774-062e8246476d.md) · *ft*
+- [Venture capitalists weigh Silicon Valley Bank salvage operation](2a54de76-6241-42b7-a654-3b359d3feaaa.md) · *ft*
 - [Joe Biden to visit Ireland on anniversary of Good Friday Agreement](c7504a91-f60a-4f84-a188-0262c309999b.md) · *ft*
 - [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](27c6e3da-c339-41b7-9651-de0ce66ae470.md) · *ft*
 - [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](2d89f327-dc6f-4815-b623-b678395d2fe0.md) · *ft*
 - [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](305455a8-67fa-4e53-9700-0b7313e8462f.md) · *ft*
 - [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](3d547274-18c2-43a1-956a-1f6039619c35.md) · *ft*
+- [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](3d56299d-fcf4-4e5e-848b-0afc5ee39b25.md) · *ft*
+- [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](4249f54b-c31e-4444-9f24-19853f7d0309.md) · *ft*
+- [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](43745bcc-af41-4278-9982-642085b0b865.md) · *ft*
 - [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](437ec6ba-eb94-49d9-a6bf-5cb3d2ae7911.md) · *ft*
 - [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](6373688e-d57c-4a0c-89d6-83d9f9b1de60.md) · *ft*
 - [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](6a5b197a-62bf-4d4a-9d23-b771fcf33a48.md) · *ft*
+- [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](6c11e158-36ae-422e-93ee-818101865c56.md) · *ft*
+- [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](71095eaa-130e-4d64-864a-9f375a1e5cf4.md) · *ft*
+- [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](7374306e-f992-4c61-b3aa-d1e6bc48c193.md) · *ft*
 - [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](811cbeba-b658-48f8-bc88-50363dd7f9ae.md) · *ft*
 - [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](8283d21b-c28f-4ab7-9842-edaaa60ac49d.md) · *ft*
 - [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](8fedf1df-1519-4941-b1f0-6c0750950247.md) · *ft*
 - [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](90ae3be2-3c6e-46b1-bfdf-5cc5a383425f.md) · *ft*
 - [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](95d127fa-8719-4bd0-ac86-7bc493a0acfc.md) · *ft*
+- [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](97f0f9f6-4df7-4051-922a-74a987fcaa8e.md) · *ft*
 - [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](9cf51c6e-6d37-489b-91a9-6c165d32d901.md) · *ft*
 - [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](9e8602fe-45d7-4399-a046-ef05aca0b9cf.md) · *ft*
+- [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](ae212f13-2d6a-4c5a-b7e1-b741f4144c62.md) · *ft*
 - [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](af517691-73ca-48db-bee8-86ff7d84ccfb.md) · *ft*
 - [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](b10b3a28-5a4e-4a95-8e63-6bc8579b419d.md) · *ft*
+- [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](b3bc9faf-5d1d-4fc4-af76-7160902c497a.md) · *ft*
 - [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](b90a0dcd-bfdf-4e34-beee-17d3bd1dacf1.md) · *ft*
 - [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](d6f57c65-a299-4ef6-948d-4e7f0b54f0b0.md) · *ft*
+- [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](dd5bdca2-e420-4d9c-9a73-b2135a2a690d.md) · *ft*
+- [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](e853fef2-3e45-44de-beef-1e2418bad1b7.md) · *ft*
+- [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](ea86e0ac-b76a-48d7-a3e2-cc106fcc8bc0.md) · *ft*
+- [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](edbe11aa-17ce-4063-b952-f8ad0f6eb89e.md) · *ft*
 - [Live news updates from March 14: US DOJ probes SVB collapse, US consumer prices rise 6%](ef8091b4-2e90-41d4-b9b3-cdd9c83054a5.md) · *ft*

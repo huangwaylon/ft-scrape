@@ -1,14 +1,17 @@
 # 2023-02-26
 
-39 articles · [February 2023](../README.md)
+46 articles · [February 2023](../README.md)
 
 - [FT Crossword: Number 17,343 (News Puzzle)](bad9b861-3fc1-4d83-b98e-372fc1811f1f.md) · *ft*
+- [K-pop’s movers and shakers fight to create dominant music agency](19ba707b-4876-4366-8d26-020acb92f4aa.md) · *ft*
 - [Chinese airlines left at the gate as international travel takes off](f39fb0da-fd88-4780-943a-91ae35d011df.md) · *ft*
 - [China’s economy is looking at a new wave of Japanification](ee9ef5bd-2e7d-4618-8f8f-952f721167a2.md) · *ft*
 - [The last dance? Inside the Vienna Ball](7008937d-7a86-43f4-acd2-7c3e165139c5.md) · *ft*
 - [The benefits of revealing neurodiversity in the workplace](3ce77408-34ab-4cbc-b12f-f8b2760c8552.md) · *ft*
 - [The art of getting over an office faux pas](04aefc74-9c01-489c-aa74-fffa0976c1a5.md) · *ft*
 - [What do Ukrainians think about the international response to Russia’s war?](c61517b6-e9f9-4e71-b298-8b4a0d28bc59.md) · *ft*
+- [Bayer embraces activist Ubben with place on its sustainability council](0b4b2908-3f19-46d4-8574-c3d831ad3868.md) · *ft*
+- [Shanghai’s return to business tests China reopening](13de2405-7c7c-41c3-971a-1db230ffa9a0.md) · *ft*
 - [Lex-in-depth: how much is Manchester United really worth?](b41bdc29-3a1f-4ff6-9872-f0625c505b46.md) · *ft*
 - [Record-breaking global bond rally crumbles as fresh inflation fears grip investors](b287997b-a048-426c-bab3-9a6a97486c17.md) · *markets*
 - [The News Puzzle: Test your recall about February’s events](ff9c62a6-6880-4aa1-a1fc-565b926259da.md) · *ft*
@@ -17,9 +20,11 @@
 - [Has the windfall from rising rates already peaked for UK banks?](e661ca72-0b0c-4507-9306-82294db60b48.md) · *ft*
 - [Netherlands raises pressure on farmers over nitrogen emissions](f75460ac-fd50-4bee-9391-ea8083ea096b.md) · *ft*
 - [Big Pharma fights patent disclosure demand from investors](c5498e67-a48f-4adc-b85f-7bf1a0d400f6.md) · *ft*
+- [Colombia’s president returns to his revolutionary roots](398b3e36-b7a6-4ef4-9cf8-96c21f85282f.md) · *ft*
 - [Electric air taxis: end of Spac craze brings fliers down to earth](717efa5e-f824-45c7-a06c-c040a66a67d8.md) · *lex*
 - [LinkedIn scammers step up sophistication of online attacks](a8d262f4-5d52-4464-8714-e21a457aab33.md) · *technology*
 - [Members’ clubs to join now](c9bdd34b-7dc3-4cf5-b77c-b93b1e2851b2.md) · *ft*
+- [Mexico’s hard-won democracy is in danger](4e03a18f-db5e-4ac6-bfa1-3dce06428098.md) · *ft-view*
 - [Adani stock market losses hit $145bn one month after short seller attack](e06b1797-7ac6-49f5-b4c8-cdf47652f65d.md) · *ft*
 - [EU chief to travel to the UK to finalise Brexit deal](93962633-948a-4bee-8fd0-26e9601d3ff9.md) · *ft*
 - [The tragic consequences of the have-a-go detective](a673dead-0ed0-48d9-beac-49f6202ec4d4.md) · *ft*
@@ -27,6 +32,7 @@
 - [America’s chip moonshot should take aim at its education system](00472c7d-e78d-4262-b609-78927fd3e1b8.md) · *technology*
 - [Ukraine is fighting for a way of life as much as for its territory](606da520-1320-431a-b52a-100e805c9e9d.md) · *ft*
 - [Thales steps up hiring as defence spending booms](8edfa356-09a9-4e2f-90c7-624ea65ad9b4.md) · *ft*
+- [Labour secures £2mn donation from Lord David Sainsbury](30ab96fc-727e-4292-bb02-40e8d68938af.md) · *ft*
 - [At least 58 migrants dead after boat shatters off Italian coast](bb31d793-ff4c-44c4-af43-ad3f724d36d5.md) · *ft*
 - [John Motson, football commentator, 1945-2023](9f0c1665-5976-48b9-8500-c323db9328cf.md) · *ft*
 - [China Renaissance says missing founder ‘co-operating’ in government probe](98199b6b-1556-4b7f-8722-fe16a855a8c1.md) · *ft*
@@ -38,6 +44,7 @@
 - [Springing forward](22a92ea8-0812-4949-8637-5950cdd2ff20.md) · *ft*
 - [Indonesia presses UK over corruption probe into Bombardier](c322e872-e3b1-4738-8646-528e1652dfc9.md) · *ft*
 - [‘I want my money back’, says Deutsche Telekom boss about BT stake](86acc9f6-0468-4b30-b612-e52964236ac5.md) · *ft*
+- [FirstFT: US labour market tensions ease](bc7b491b-9a4e-45a5-b6d1-b0e7c753469f.md) · *ft*
 - [Thousands protest in Mexico against cuts to electoral watchdog](6a390bb6-cc39-45f5-bc03-2eb30aa862cc.md) · *ft*
 - [Britain and EU aim to seal Brexit deal on Northern Ireland](a5f7cc85-2ae1-43d9-ab97-338669f5ea5a.md) · *ft*
 - [Killing of Israeli settlers sparks West Bank violence](f8e190aa-17cd-4c5f-ae34-2f6c1d4d702a.md) · *ft*

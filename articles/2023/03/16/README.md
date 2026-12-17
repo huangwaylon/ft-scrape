@@ -1,39 +1,129 @@
 # 2023-03-16
 
-35 articles · [March 2023](../README.md)
+125 articles · [March 2023](../README.md)
 
+- [Letter: UK start-ups feel let down that SVB was able to fail](6d037d3d-c699-4c74-af7b-d97b15f925e1.md) · *ft*
+- [Letter: Wine bottles, cylindrical or square, the great debate](f12219c4-9db8-405f-9b3a-e197003ab416.md) · *ft*
+- [FT Crossword: Number 17,359](b6b7a219-9741-40fe-b6ee-dc775bd7f1f5.md) · *ft*
+- [Parts of the SVB model would not go amiss in Japan](e2bdec1d-9356-4021-a964-120f194eb31d.md) · *ft*
+- [Letter: Genuine asylum seekers have no safe routes to take](b1e1f2c5-00fa-4d9b-999c-35d58f7f18be.md) · *ft*
+- [Letter: Where is your coverage of Cyclone Freddy?](ea468f2c-dea2-4353-8ed0-609adbfeadec.md) · *ft*
 - [Letter: The arrival of natural language search carries a heavy price](38b1ac1d-696c-4ad2-bb00-955138f3f915.md) · *ft*
+- [Airlines struggle to repatriate dollars from crisis-hit Pakistan](e17d8dd4-8c36-4594-bf81-8bf2441386dd.md) · *ft*
+- [TikTok faces potential US ban if Chinese owners do not sell stake](f04319bf-f663-451b-9cac-3015cbfee2ac.md) · *technology*
+- [Credit Suisse shares rally after $54bn lifeline from Swiss central bank](adb74b25-ee03-4bdd-8c7a-4dcc6c95fcac.md) · *ft*
+- [Nobody puts Suissie in a corner](e59e469e-390b-4405-a957-f133c0cb6d44.md) · *alphaville* (markets)
+- [SBF got $2.2bn from Alameda and FTX, court docs say](edee3799-ce16-4608-a5e8-31305e4bcf65.md) · *alphaville*
+- [Sam Bankman-Fried said to have taken $2.2bn from FTX entities](562161ec-c771-46da-9d09-a99620a8e142.md) · *markets*
+- [With an eye to the next election, Chancellor Jeremy Hunt announces help with childcare](f817ae8b-f04b-4b1f-b0a4-bd25c09292e1.md) · *ft*
 - [US stocks rise as central banks reassure nervous investors](5797f192-a22e-4f2c-a6a4-132be15916b0.md) · *markets* (equities)
+- [Investors have wiped $165bn of value from big US bank stocks this month](a7402686-1b14-49b7-a2ff-36b0d15a71c3.md) · *markets* (equities)
 - [Credit Suisse grasps for a lifeline](0ebc9358-c0f7-4004-ba8e-9349468fc429.md) · *ft*
+- [UK ministers’ attacks on civil servants risk ‘worse policy’, warns union chief](163087d1-9d0d-4bf4-b4e5-70e39e349197.md) · *ft*
 - [UK struggles to get its long-term sick people back into work](74d34caa-e540-4ab8-ab11-be42d152abfc.md) · *ft*
 - [Mayors argue more autonomy will solve UK’s low productivity spiral](80920763-6637-4f34-a7b2-ef4cb21992e2.md) · *ft*
+- [Israeli democracy at a crossroads](aff143e2-f6b4-4f31-9e67-cc28abb1e813.md) · *ft*
 - [‘It is not cut-throat like Goldman Sachs’: SVB’s culture in focus](6e23a2fb-484e-418d-b309-bf558b3a6a17.md) · *ft*
+- [Swiss central bank backs Credit Suisse](ebd5a3d5-939c-40a7-8c39-071dc755ea5f.md) · *ft*
+- [Debates over insurance pricing fairness have not gone away](2d66eaba-9f13-4f40-bf9d-50edaba170a9.md) · *ft*
 - [What a 16th-century painting says about beauty and ageing](577f0d6d-da20-4580-984a-887829af7f9f.md) · *ft*
 - [Meryl Streep voicing a whale can’t save eco-crisis drama Extrapolations](300cf049-c22f-4551-9370-08c34572ce3d.md) · *ft*
 - [Emmanuel Macron to force pension reform without vote as protests sweep France](0629e392-5b28-4114-9f52-2a00ed804e47.md) · *ft*
+- [Ireland’s housing crisis leaves refugees and homeless in desperate plight](ff153ed9-c4f5-482f-ae80-2640cb33a32d.md) · *ft*
+- [European regulators criticise US ‘incompetence’ over Silicon Valley Bank collapse](5e4a8dde-c053-4510-8cd9-8aecb9082a6e.md) · *markets*
 - [Why ‘mattering’ in the workplace doesn’t really matter](27f522bb-fc78-4942-91f9-f54e7d9c036a.md) · *ft*
+- [Is 1.5C still realistic? The crumbling consensus over key climate target](450a59bb-7c83-4d04-851f-0bbc120c09f7.md) · *ft*
+- [How Putin’s war destroyed a golden age of Russian culture](4228c0df-4928-4639-a8b0-a22387f48ab2.md) · *ft*
+- [SVB failure raises a question: who gets to create dollars?](f637ec41-8361-4057-b47a-c3c19637e762.md) · *markets*
+- [Musician Jake Shears: ‘I’ve always liked making weirder stuff’](e3107b10-7c9f-4e45-9e41-00d900d944dc.md) · *ft*
+- [Israeli democracy at a crossroads](c16f9d93-86aa-41e8-8446-199c6991409e.md) · *ft*
 - [Credit Suisse under siege](80cb064a-6786-4df7-886f-4a6fb1d5be91.md) · *unhedged* (markets, equities)
 - [Beijing’s grip on tech and TikTok’s woes](1722d0b9-d49d-4e46-89c9-2df7f727537b.md) · *technology*
+- [FTAV’s further reading](dd06807b-52ea-4f76-9dca-142140b409cf.md) · *alphaville*
+- [Baidu shares fall after Ernie AI chatbot demo disappoints](5bf4dab2-b19b-4df9-b410-4df1efe2f2f5.md) · *technology*
+- [It is unlikely pre-election giveaways will come in time to reverse Tory fortunes](8b1d8439-acaa-4529-b590-bab063b8f962.md) · *martin-wolf*
+- [Ukraine war has ‘ushered in a new era’ for German defence contractor](ed4246ad-e8a6-4bee-9164-ec38b2d409d6.md) · *ft*
 - [Novo Nordisk suspended from UK industry group after rule violation](0b29e3f5-e456-44c2-a33a-57f5b0261d7e.md) · *markets*
 - [From ‘no landing’ to crash landing?](397fb877-a1ec-48b5-841d-d646d2891b47.md) · *alphaville*
+- [The Silicon Valley Bank fallout makes the case for digital currencies](c66e6980-2d64-407a-ad79-2d85c3e32e69.md) · *markets*
 - [Hyperinflation Argentina is ready to bloom](154bcd8c-a2ee-461f-83e4-dce1c8269171.md) · *ft*
+- [Why the higher paid should work longer than the rest](b51fb31e-add8-4492-9792-50873d59f8df.md) · *ft*
+- [Seven ways in which Credit Suisse isn’t SVB](5a99e2c3-6e40-4c58-896a-2c573048099e.md) · *alphaville*
+- [Dina Srinivasan: exposing the monopoly power of Facebook and Google](d9a9af52-4cb5-4bfb-92ed-55e301343ff5.md) · *technology*
+- [The V&A’s joyous celebration of the British mosque](41ce985f-a127-42d5-9482-5c9fdcfc712d.md) · *ft*
 - [US releases footage from drone intercepted by Russia over Black Sea](f6fd1fc8-49ba-47e9-9ab9-487626b85019.md) · *technology*
+- [Pay deal for NHS workers in England paves way to end strikes](9e113884-005a-42bb-b76f-1c62483c50cd.md) · *ft*
 - [Rich nations are not looking good in the palm-oil dispute](74b08c37-e242-4af6-84a9-71aec979b3af.md) · *markets*
+- [Richard Branson’s Virgin Orbit in talks about potential buyout](f2c980f1-2311-49da-ad01-dada2b56fc90.md) · *ft*
 - [Credit Suisse: chaos means slow rate rises and simpler rejig are needed](57a889f6-273b-41f1-ba49-a9a86b81a1e7.md) · *lex*
+- [Poland arrests nine suspected of spying for Russia](4b188579-47f8-4203-83d4-be5e8e171b63.md) · *ft*
+- [Poland to send MiG-29 fighter jets to Ukraine ‘in coming days’](48cc62a8-d431-4f53-8f72-c2bd44b4da37.md) · *ft*
 - [Robinhood backs down over Signature Bank bets](0d883afb-1d00-4df3-800e-aa4d1d420526.md) · *markets*
+- [Savills forecasts commercial property rebound in 2024](3332b86e-bb15-49de-beff-75b910725d93.md) · *ft*
+- [The last emperor of China and the $1mn watch](5133917a-5e5a-4791-b7d9-2b5614a2b4da.md) · *ft*
 - [Tomás Nevinson — Javier Marías’s last great novel](2914b63a-8283-4da4-a775-f2b1b72922a7.md) · *ft*
 - [GPT-4 is as astonishing as it is unnerving](262542a7-6616-4f4e-87b0-d0e39b27727f.md) · *technology*
 - [UK regulator attacks ‘unacceptable’ risk posed by payments groups](1fa1139c-faf7-4ce8-b0b9-f32f0d07da44.md) · *markets*
+- [Traders pull $3bn from crypto stablecoin USDC in three days](0171f95c-88da-4e06-a140-a0a187a14854.md) · *markets*
+- [Chechen strongman denies ill health after teenage son meets Vladimir Putin](d6ce74de-0c17-4c9b-bb4b-a45d46919fe7.md) · *ft*
+- [UK Infrastructure Bank on course to deliver fraction of pre-Brexit support](edc9444b-3014-4302-8641-60afb22de9f5.md) · *ft*
+- [Courting India — the unpromising origins of British power](cc27fb20-0b47-409e-a112-ee0c5c9df23e.md) · *ft*
+- [Big Tech races to adapt to AI](40a18997-e3b6-4e9d-bb2a-118d5ce34126.md) · *technology*
+- [Credit Suisse bonds sink further into distress](56108086-cdbf-4874-b827-4adec7f2cd4c.md) · *markets*
+- [Hunt’s workforce plan to cost £70,000 per person entering UK employment](ce2c232b-e340-4075-9899-8fad0d624f7e.md) · *ft*
+- [Hot property: five homes for sale in Kent](b0c6e713-39ce-4771-a010-7dfab45ede05.md) · *ft*
+- [Rentokil shares jump on signs US pest deal is paying off](b4c83965-8d52-4816-8962-d1c1de526bd6.md) · *ft*
 - [Peter Thiel had $50mn in Silicon Valley Bank when it went under](7bc11176-293c-4a89-bb3e-686a6d4d9623.md) · *ft*
+- [CK Hutchison in deal talks with Telenor in Denmark and Sweden](da20b9dc-b229-4a09-a893-11cacb6a090c.md) · *ft*
+- [First Republic shares fall as investors weigh dividend cut and $30bn aid](daf5d4cc-8d0d-47a3-9d10-4526683e8a4e.md) · *ft*
+- [Rye Lane film review — the London romcom updated with Gen Z problems](430eae3f-cf59-4b74-af57-647899cd1e38.md) · *ft*
+- [Pearl film review — Mia Goth claims horror crown with gruesome black comedy](aee67332-e4c1-499d-a9a3-c50ef67d66ea.md) · *ft*
+- [Allelujah film review — starry NHS hospital drama is less than scalpel-sharp](4eb28d0c-4082-484f-abde-053258230b45.md) · *ft*
 - [Northern Ireland’s budget squeeze](3ff71858-2c9d-43e5-b531-359235ea277b.md) · *ft*
 - [European banks: scoring system reveals spectrum of risk](3cffd031-4a29-46c9-8765-20bb34b67cea.md) · *lex*
+- [EU’s net zero plans will fail without more money, warn industry chiefs](c4cf9462-1a42-46de-8ebe-0f586d524694.md) · *ft*
 - [Women’s World Cup prize money triples but still lags behind men’s tournament](5f3e2af8-0d0c-46c4-97a2-b17088590dba.md) · *ft*
 - [Hundreds dead after Cyclone Freddy ravages Malawi and Mozambique](3eb30f5f-1c01-4367-9fd5-f47953ccc376.md) · *ft*
+- [The UK chancellor is caught in a dilemma, as his Budget shows](dc9cacb1-0132-43a1-b8cd-8d1eebe89534.md) · *ft*
+- [Microsoft to add AI co-pilot to its Office software suite](c74c7e48-d439-40d1-a42a-2cd9f1560edb.md) · *technology*
+- [Farmer protest party triumphs in provincial Dutch elections](dd148d90-a361-4d45-bd7c-c17f2f217ce7.md) · *ft*
+- [Can payments eat the world?](47773cdd-98f0-4508-afac-777fcf62d703.md) · *alphaville* (markets, technology)
+- [Credit Suisse falls prey to a crisis of confidence](18278291-772e-4caa-8910-1d7b8563ed42.md) · *markets* (ft-view)
 - [Indian group fights Wirecard fraud claim in London court](64e0d734-9d06-41d3-8a50-51d75aaca0ea.md) · *ft*
+- [Jeremy Hunt accused of gaming his fiscal rules](891a7395-4c6e-4832-b0a6-f08c14a29f90.md) · *ft*
+- [FirstFT quiz: the week in news](c7ecf771-9b29-42ef-a838-bb54d8955e9c.md) · *ft*
+- [FirstFT: Banks scramble to reassure investors and regulators](58e1fb1e-5ec4-420b-aa08-7fb1ec4a15ea.md) · *ft*
+- [Correction: MRC Laboratory](a24c2919-dfc6-4438-bf07-f026e6590742.md) · *ft*
+- [Correction: R&D support](e2f31854-cd64-423c-b8f8-8f502334c90e.md) · *ft*
+- [The ‘three Js’ who put together a rescue deal for First Republic](000405f8-90c5-4b24-9ee8-0d4403b117db.md) · *ft*
+- [Cash pours into US money market funds as investors flee bank turmoil](7177bc70-1cff-46a9-ba87-adae0af276c4.md) · *markets*
 - [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](06a016b5-ad85-44b4-9bbe-6d9025903cbf.md) · *ft*
+- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](0accf4b4-8c6a-4dad-9550-10c78447a0a5.md) · *ft*
+- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](0c59a691-2b72-484d-bfa3-d83b05b40bb8.md) · *ft*
+- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](19bdb881-f653-45d6-a32b-c845f642dc33.md) · *ft*
 - [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](1c3df349-537a-4cb3-a3a6-0ee3e4d50885.md) · *ft*
+- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](23381f2a-17f8-4d60-bca5-8415a5422116.md) · *ft*
 - [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](2964680b-5aa0-4532-bf22-fa8bf0e405a0.md) · *ft*
+- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](352942cb-37c6-4787-8b96-16eb9994a96d.md) · *ft*
+- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](3de15e1c-bc2e-4f33-9859-036e86fca58b.md) · *ft*
+- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](4059238f-9b2b-4b77-a406-36c7626dc52c.md) · *ft*
+- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](49608db8-60c7-42aa-ad92-a9feb64d2f1d.md) · *ft*
+- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](4cc9948b-1d96-4270-9993-66a4818b2550.md) · *ft*
+- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](5188b6f8-cc75-4992-8e83-f7f4ff29fbb3.md) · *ft*
+- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](5775b6d1-5bc4-461c-b86c-1a488e313c8f.md) · *ft*
+- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](58bde7bc-fd68-4242-b08e-8fe7497a30d8.md) · *ft*
 - [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](5c9a4fc2-2618-4154-b8f4-9f6baf6fa702.md) · *ft*
+- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](5e2a93da-cc5d-4fa9-99c3-411601c38de2.md) · *ft*
 - [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](86f05d71-b171-4435-9239-99c128ea38d8.md) · *ft*
+- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](8fb6e668-763e-404a-a992-57261d70996a.md) · *ft*
+- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](901cb8e7-130c-42e1-b019-bb5c949e8082.md) · *ft*
 - [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](9230f155-f4d0-4ca3-8b57-aa78d3bc0845.md) · *ft*
+- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](b3d10d13-42b0-49b9-9fa3-af5b30271ea2.md) · *ft*
+- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](c496dc26-f372-49f7-880d-6aa56999736b.md) · *ft*
+- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](d771dc1e-3e13-4c36-8131-487085af8bb8.md) · *ft*
 - [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](d8dd8e0d-a110-454d-9071-26710c7d25cd.md) · *ft*
+- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](e34e00d2-e6f5-408d-90c8-bb6f7e06741f.md) · *ft*
+- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](e552d2d3-d1e6-4444-b573-25ce0ce07fc0.md) · *ft*
+- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](e8066b4c-0d63-49f7-ade3-3e5a45c577bb.md) · *ft*
+- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](e9dab120-8647-41fe-9c3b-ea7611d61e41.md) · *ft*
+- [Live news updates from March 17: ICC issues arrest warrant for Putin, Goldman loses $200mn in market upheaval](f6078faa-c26c-41b9-b993-e3f4e10b7348.md) · *ft*

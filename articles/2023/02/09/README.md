@@ -1,6 +1,6 @@
 # 2023-02-09
 
-149 articles · [February 2023](../README.md)
+151 articles · [February 2023](../README.md)
 
 - [Letter: Changing insurance trends are evolutionary, not rapid](e4187077-0823-4433-bdc4-277801299f00.md) · *ft*
 - [FT Crossword: Number 17,328](c0306d70-7cd6-4633-9dac-c1dad752a2f2.md) · *ft*
@@ -12,6 +12,8 @@
 - [New deputy chair of Conservatives calls for return of death penalty](aec4f4fa-16ca-45a3-b596-4980e89ef48d.md) · *ft*
 - [UK house prices showing most widespread falls since 2009](3050755d-6b74-4c2c-a398-6ae1acc428ae.md) · *ft*
 - [Letter: Mancunians may feel they speak ‘accentless English’](d1db5613-7530-4e37-9477-a6230555bbf8.md) · *ft*
+- [Letter: Universities serve society by ‘kindling fire’ in their students](59f0db56-09b4-439a-bca8-a1bd57dfc6f1.md) · *ft*
+- [Hong Kong reopens with post-Covid charm offensive](56593f4e-493c-4510-b52f-8083d0e71cfa.md) · *ft*
 - [Foreign investors start 2023 with record $21bn push into China stocks](d2ffd71a-8f18-482f-b232-92855cf52e7a.md) · *markets* (equities)
 - [Chinese tech group’s Nasdaq IPO signals revival for offshore listings](b1a8673a-5f72-49c0-a54e-2df98b4fc2fe.md) · *markets* (equities, technology)
 - [FT business books: What to read this month](4f9b3c8d-c53e-452d-a4f0-b6434771d12f.md) · *ft*

@@ -1,6 +1,6 @@
 # 2023-02-01
 
-173 articles · [February 2023](../README.md)
+177 articles · [February 2023](../README.md)
 
 - [Letter: Government has a role in unlocking small reactors](d4437ad3-1f41-4ac3-8dc8-09e3c57132b7.md) · *ft*
 - [Letter: UK research may take years to restore EU collaboration](748b44d7-4efe-44db-8e9c-004417f544ec.md) · *ft*
@@ -114,6 +114,7 @@
 - [Amazing grace (periods)](3483ef2f-5d5f-4f2d-9c6b-56ae04a5e5ac.md) · *alphaville* (markets)
 - [Goldman to fund meagre payouts to banks hammered by Archegos collapse](ce55c5a1-0156-49eb-9cd0-cd6d29bebb2d.md) · *ft*
 - [Register of UK property held offshore lists 40 owners under sanctions](226ebb6f-2285-474b-94c4-9053a8d54da9.md) · *markets*
+- [Meta shares soar on resilient revenue and $40bn in buybacks](c90c3700-eeca-419d-bd1d-8758142b17b7.md) · *technology*
 - [FirstFT: More dovish Fed chair raises investor hopes](9dcbb432-3ba5-4814-a354-75a86073ba5d.md) · *ft*
 - [KKR offers to buy stake in Telecom Italia’s fixed-line business](ea7e8a8d-7fa9-4654-8312-0e372eea0619.md) · *markets*
 - [White House draws fire from climate groups over Alaska oil project](0ae8c7ac-fcd7-4dad-a96e-dbf46a8a9520.md) · *markets*
@@ -173,5 +174,8 @@
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](e4bb06dd-1446-4915-ba42-7f3e29dacb52.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](e5350916-7e80-4e78-b125-4f4829aec9b5.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](e57f9298-f42c-4c38-a50b-da96618b6fe7.md) · *ft*
+- [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](e8089d12-95d0-458f-8847-18a194e88e1a.md) · *ft*
+- [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](f040951d-fa7c-4e1e-b1d8-61045b049d3a.md) · *ft*
+- [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](f137c4d0-dbc1-4cf6-8260-a694390fd1c9.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](f7c6d35f-9c18-48c9-9c2e-49dcbb82249d.md) · *ft*
 - [Live news updates from February 2: BoE and ECB raise rates, growing pains hit Big Tech earnings](ff9fee48-ebae-4466-99b4-3aa26c819392.md) · *ft*

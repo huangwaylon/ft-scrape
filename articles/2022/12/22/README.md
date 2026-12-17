@@ -1,6 +1,6 @@
 # 2022-12-22
 
-116 articles · [December 2022](../README.md)
+117 articles · [December 2022](../README.md)
 
 - [Letter: Federal powers exist to thwart America’s Nimbies](ad7687a6-b603-4684-a320-de1add5dac8a.md) · *ft*
 - [FT Crossword: Number 17,284](0784af6f-5626-48e2-80ae-50f1c1bb39b9.md) · *ft*
@@ -65,6 +65,7 @@
 - [Let’s fix the dodgy plumbing of our shareholder democracy](24dd9cf3-2dd4-4d58-831b-f65c9f9b6b81.md) · *ft*
 - [Packed houses for two Christmas concerts in London](0b56279b-043b-4e30-b970-e6508484cb7e.md) · *ft*
 - [Octopus/Bulb: falling energy prices reduce cost of government support](401be45d-d993-4de6-a313-775019603d17.md) · *lex*
+- [Lex is more](709eaa5b-3d32-4fb7-b91e-301ccb573a9f.md) · *ft*
 - [Peter von Kant film review — Ozon salutes Fassbinder with gender-swap update](9a92c1a2-20c3-4fb5-b04f-b30bdd19532f.md) · *ft*
 - [Corsage film review — Vicky Krieps crackles as an empress on the edge](8226a51a-d21d-49bf-aed3-9c04697d4666.md) · *ft*
 - [The Pale Blue Eye film review — Christian Bale and Edgar Allan Poe meet in ripe malarkey](8636b03f-5cc0-4563-a591-1444a4c27c86.md) · *ft*

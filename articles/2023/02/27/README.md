@@ -1,6 +1,6 @@
 # 2023-02-27
 
-198 articles · [February 2023](../README.md)
+203 articles · [February 2023](../README.md)
 
 - [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](0b0dcdde-4ff6-4bfe-8541-1f13acddc77d.md) · *ft*
 - [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](1624da29-c014-48e1-bf2f-e9653a220024.md) · *ft*
@@ -40,10 +40,12 @@
 - [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](c0b0ea75-fad6-4a86-aa6a-7b24fae7d2a0.md) · *ft*
 - [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](c128ce02-7f2c-4bfe-ac8c-486a7fd4b1b3.md) · *ft*
 - [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](c2f9b95f-2d6c-4089-bda9-d79048fda798.md) · *ft*
+- [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](d1e265db-62ed-44c0-971e-daef41cdfb90.md) · *ft*
 - [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](d6821806-9369-4b4d-b2c2-b3328662855d.md) · *ft*
 - [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](dfa19efc-226d-477b-ada2-e3cf84d321be.md) · *ft*
 - [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](e0fa7e6e-3faa-4cf0-aeb0-ff63f26d9cc9.md) · *ft*
 - [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](ed5751a1-f2d5-4c1a-b056-1fecc9c5f71b.md) · *ft*
+- [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](f1d9d56d-4f84-4ea1-81c9-5d7157e23f0f.md) · *ft*
 - [Live news updates from February 27: UK and EU reach Northern Ireland deal, Russia launches air strikes](f63799ac-e29b-48a6-b0c8-aeae4a042df7.md) · *ft*
 - [FT Crossword: Number 17,344](03b9daf8-5823-45ff-b272-b647cd93d6e7.md) · *ft*
 - [Letter: Our boardroom biscuits are served up on a plate](b486105e-4452-4142-ba89-a4eac141fc78.md) · *ft*
@@ -90,6 +92,7 @@
 - [US-Europe trade tensions heat up over green subsidies](0f8bf631-f24c-48da-905f-e37f8dc5d5f8.md) · *ft*
 - [The inherent flaws of corporate bond ETFs](8d089edb-1d6d-487a-9a46-4b012a0764b9.md) · *markets*
 - [The markets are alive with the sound of echo bubbles](0c35d878-56c4-4fc2-bb66-979f1247c7ec.md) · *markets* (equities, technology)
+- [JK Rowling has her say in a new podcast — review](f006f13b-f353-4b8d-bfbc-07c47a6d8c4e.md) · *ft*
 - [Debt overhang from Citrix leveraged buyout lures investors despite market sell-off](3a156d68-2b9d-4484-8746-b858bba3f141.md) · *markets* (technology)
 - [Oxy and Anadarko: how the ‘dumbest deal in history’ paid off for Vicki Hollub](67c58425-776c-4ff4-97eb-36a9acd68378.md) · *markets*
 - [Private equity-backed insurers under US scrutiny over risky loans](d4693b91-242a-430b-afed-5034cda5ca48.md) · *markets*
@@ -141,6 +144,8 @@
 - [Two Abu Dhabi state funds agree $1.8bn 1MDB settlement](449dcd72-6610-4c2c-af9c-58860229980b.md) · *ft*
 - [Betty Boothroyd, groundbreaking Speaker of the House of Commons, 1929-2023](6e07edea-6733-4dba-ba87-333fc30b6181.md) · *ft*
 - [World Bank estimates earthquake caused $34bn of damage to Turkey](45ae1f98-90c7-4576-bdf5-2b6582bb3c00.md) · *ft*
+- [Emmanuel Macron must reset France’s Africa policy](d904b666-42b4-4cdf-bd28-5b4ee9996ec6.md) · *ft*
+- [Egyptian official meets Bashar al-Assad as Arab nations re-engage with Syria](fcb1ad37-5835-4fd5-83a1-60c10eeb106a.md) · *ft*
 - [Trafigura: the 10-day unravelling of an alleged $500mn fraud](57396c6f-a14b-4547-a29c-998695ecbb54.md) · *markets*
 - [Senior Carlyle dealmaker to retire after missing top job](c3972a50-d3ac-4669-8ca4-e78ac014d567.md) · *markets*
 - [DUP gives guarded response to Sunak’s Northern Ireland deal](18c0a953-f545-4e1a-93af-6b4b86bf13f5.md) · *ft*

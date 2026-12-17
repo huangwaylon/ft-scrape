@@ -1,6 +1,6 @@
 # 2023-02-14
 
-152 articles · [February 2023](../README.md)
+154 articles · [February 2023](../README.md)
 
 - [FT Crossword: Number 17,332](ee935f7d-ffc3-434e-a7c6-c50a589af9a9.md) · *ft*
 - [Letter: Reimbursing victims may result in more bank scams](c0e75ffd-ddbe-482b-a37f-cc1955453809.md) · *ft*
@@ -134,8 +134,10 @@
 - [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](8bc54df1-b282-4722-87e5-272fc0ba1524.md) · *ft*
 - [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](90132b4b-f62f-4fa7-bd6e-5d8063ca386d.md) · *ft*
 - [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](9b363ae0-f819-4b34-bed9-49e8322fee34.md) · *ft*
+- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](a1a1815c-5d6b-4e13-bd73-237837f14d39.md) · *ft*
 - [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](a1a89183-aa13-4cb5-8c50-1acd96e45943.md) · *ft*
 - [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](a31d9c6a-1824-42c2-bbd3-0a0ebaf6206d.md) · *ft*
+- [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](a5631377-29a8-4688-a0a4-381d60b36a74.md) · *ft*
 - [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](a62f5aa9-e99d-47a0-a343-4d8b204de66a.md) · *ft*
 - [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](aedb58f8-11cf-42e0-b5aa-0f7e4d12612d.md) · *ft*
 - [Live news updates from February 15: World Bank president to step down, Nicola Sturgeon to quit](b9fcecda-d515-404d-9a93-50ab7b4049ea.md) · *ft*

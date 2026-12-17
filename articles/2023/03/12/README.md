@@ -1,9 +1,10 @@
 # 2023-03-12
 
-63 articles · [March 2023](../README.md)
+84 articles · [March 2023](../README.md)
 
 - [Xi Jinping retains China’s central bank head in boost to markets](83148ad9-f9f7-4aa3-8560-12d1618efb3b.md) · *ft*
 - [St John’s nose-to-tail wardrobe](e054dbea-ca5a-481c-a1dc-4bdae363e225.md) · *ft*
+- [JPMorgan faces tough battle to make Jes Staley pay for Epstein ties](0b6d547f-382e-46ed-939f-3f571d90e376.md) · *ft*
 - [Morocco must adapt to growing climate threat, warns finance minister](30ecc8b7-2229-4677-a735-62e070a0e6ba.md) · *ft*
 - [UK pension funds threaten to vote against BP and Shell directors over climate targets](fb180e33-b18d-414d-aa32-3fbba6bc92bb.md) · *markets*
 - [Is WhatsApp making work life more nasty and brutish?](d3dc82df-b325-4ecf-bed2-c04c45c402a3.md) · *technology*
@@ -32,6 +33,8 @@
 - [What Britain should learn from Biden’s IRA plan](faebb418-a0d7-4cd0-927e-b4f34deab951.md) · *ft*
 - [Four fabulous French destinations for summer](734e8661-840e-4bc8-8a34-e1a13308b54b.md) · *ft*
 - [Five things to look out for in Jeremy Hunt’s Budget](4d370f86-4e02-4ef7-b58d-c562607153cf.md) · *ft*
+- [‘Alt MBA’ providers meet demand for cost-effective business learning](4aa77a14-2268-4b6d-8ee6-9edec2a21dea.md) · *ft*
+- [How to pick and apply for an online business course](381d8d5d-4899-460c-b589-9bae85e46ec7.md) · *ft*
 - [Spain’s IE Business School overtakes Warwick as leading Online MBA provider](60b38103-b04f-4665-b716-b896b313ef92.md) · *ft*
 - [Business school rankings must measure the ‘societal value added’](47bb37d1-bf12-4fb5-9cc1-d155ecae6abc.md) · *ft*
 - [Live teaching case: BP’s decision to adjust its climate change targets](b5b21c66-92de-45c0-9621-152aa335d48c.md) · *markets*
@@ -40,9 +43,13 @@
 - [Power to the people](d96f4f02-93c1-407b-b885-509074e7d609.md) · *ft*
 - [Gary Lineker and free speech’s problematic new realm](8bcbdaf6-5fda-49f9-aa94-dec793273a30.md) · *ft*
 - [Iran says prisoner swap deal is close but US disputes claim](0d475c44-3148-427d-bc56-40b86ac8bc5c.md) · *ft*
+- [NHS braced for three-day walkout by junior doctors](a817a341-19f7-409e-89cf-032275005511.md) · *ft*
+- [FirstFT: Silicon Valley Bank fallout](98fb3c72-43ae-4710-b126-8e4e12f5e562.md) · *ft*
+- [US regulators protect Silicon Valley Bank depositors and shore up financial system](8e0be2f4-0b41-4768-b586-49180980ba90.md) · *markets*
 - [Jeremy Hunt pledges to put Britain on the ‘hard road’ to recovery](c3186569-1150-44bd-9a25-8816ed3562e1.md) · *ft*
 - [Rishi Sunak promises to ‘fortify’ Britain against threats from Russia and China](b101a9d7-26ee-41c7-96b7-89d2bfd3177a.md) · *ft*
 - [Geography class: HS2 rail project delayed by 2 years to save costs](75d26e30-316a-4076-88f5-410db4c74808.md) · *ft*
+- [Philosophy class: On your marks, headset, go: my surprising, scary trip to the metaverse](03c3d8b8-0575-4788-915b-015f026450d5.md) · *ft*
 - [SVB depositors will get all their money (feat. SBNY shutdown)](72c25414-aabe-432a-a785-a8b2bd6887f9.md) · *alphaville*
 - [Economics class: UK prosecutions of tax evasion enablers drop by 80 per cent](db94ff51-27e0-4993-8474-663381572c47.md) · *ft*
 - [Politics class: UK faces legal battle over plans to stop cross-Channel migrants](d3c1daee-f957-4523-bdf8-f022da5bb343.md) · *ft*
@@ -52,15 +59,29 @@
 - [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](21d9c4c5-8877-44ef-91ca-12a2708e208e.md) · *ft*
 - [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](222dbdab-d445-4a6e-bf26-d05d1d9ca65a.md) · *ft*
 - [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](2e9cc22c-bf1a-4675-963c-835fe93d33bc.md) · *ft*
+- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](3ee0687a-c82b-4f6e-bc77-48f723c15d1f.md) · *ft*
 - [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](3f973f32-6e2b-4e4e-929e-155dd68850d1.md) · *ft*
 - [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](41d3668a-f68d-48ad-8e25-fdd4444b2319.md) · *ft*
 - [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](4608c4d3-907f-4ae1-a457-5597762f0fc9.md) · *ft*
 - [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](50cc42be-f594-4173-86e7-96da6634d46d.md) · *ft*
+- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](5ec0168d-a96c-4404-b38f-a3666a57e8db.md) · *ft*
+- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](6114e77f-7f22-4320-95e5-d5384dfabbe7.md) · *ft*
 - [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](62714488-11a0-475e-8051-665e67b75dbf.md) · *ft*
 - [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](6751d230-7ffc-4a42-8cdf-59e0d2489f21.md) · *ft*
+- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](67d16ff1-917d-4ded-8bc9-8039e7463f36.md) · *ft*
 - [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](717ed720-3f24-4041-85bf-19a161a78687.md) · *ft*
 - [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](719e87c6-3888-4807-8069-5fe6c8bf82e5.md) · *ft*
+- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](7abd79e8-084a-4b3c-b747-85f3483bea4e.md) · *ft*
+- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](7ad2bff1-d9b4-42cc-ad2f-b06b055db534.md) · *ft*
+- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](7f6fd0d4-83a1-40a7-a98f-eac772e18ce8.md) · *ft*
+- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](8137f5b3-ec00-4d8c-97ec-42db62f70267.md) · *ft*
+- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](82d5f38b-b0c2-437e-b9e1-6af30039ec64.md) · *ft*
+- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](899230e6-9009-4078-8919-d0c12188cad1.md) · *ft*
+- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](8c3002c6-cef5-44db-b3a4-3a40f58908de.md) · *ft*
 - [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](99534bcf-a495-41a1-aa82-f261afab1cae.md) · *ft*
+- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](9f1ed146-4116-4c5e-b58f-e856d128635e.md) · *ft*
+- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](c130a455-cd76-40a5-84d6-47ada3654cea.md) · *ft*
+- [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](d9d20989-76d2-4f01-94f5-3ffe547f6a8d.md) · *ft*
 - [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](db1a59c6-c4bf-48df-b377-84cca91e444b.md) · *ft*
 - [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](dcd4521c-a6e0-4526-a9e5-d28a7cdd649d.md) · *ft*
 - [SVB updates from March 13: Two-year Treasury yield sinks, Biden vows to protect deposits](dec9b63c-7794-4319-97d3-26bce3b6de41.md) · *ft*

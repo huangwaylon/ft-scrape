@@ -1,6 +1,6 @@
 # 2023-02-23
 
-118 articles · [February 2023](../README.md)
+120 articles · [February 2023](../README.md)
 
 - [Letter: Why Latin America is ‘non-aligned’ on Ukraine](b5007740-6dfe-4b64-973d-cfa5271b5ddf.md) · *ft*
 - [PM Sunak in attempt to renegotiate Northern Ireland Protocol](7bcac003-aca6-433e-b58e-fe7d7fa73047.md) · *ft*
@@ -66,6 +66,7 @@
 - [Eni becomes latest energy major to report record profits](d884ec49-b1b8-49ca-843c-19bfcfd3137b.md) · *markets*
 - [China rolls back unconditional support for Russia](7bccd4dd-44a3-4719-8b3d-16a6cd1ea928.md) · *ft*
 - [Deutsche Telekom and Telefónica buoyed by American markets](5e5386d6-b1af-4dfd-bb81-8dbdc8e0dc14.md) · *ft*
+- [European Commission bans staff from using TikTok](e733a3c7-dd0c-4e64-8f69-68f615e52ad5.md) · *technology*
 - [Are awards shows on TV about to get even duller?](9764b2cf-7ec2-440b-b2f5-742f0d7a6f5c.md) · *ft*
 - [Alice Neel, Barbican review — sharp portraits get under the skin](521c9b48-a95e-48ee-8360-16e353d4e533.md) · *ft*
 - [A year of disarray](b4a3002c-d222-4c25-b640-e40a758286cc.md) · *markets*
@@ -79,6 +80,7 @@
 - [Heathrow to stop airlines adding extra flights in summer peak](b9edda5d-f280-4dae-a999-a4b28e2cd48f.md) · *ft*
 - [South Africa’s Russia stance shows it has lost the moral high ground](02085c6c-7ae5-4dd0-817d-7ce3f49ea303.md) · *ft*
 - [Of Cabbages & Kimchi — the fizzy pleasure of fermented food](29ea479e-6bb5-4be9-b13a-58af5e5136ef.md) · *ft*
+- [Nigeria presidential election 2023](37025b7a-2daf-4d4b-9e73-d0205e56da3d.md) · *ft*
 - [Ukraine: a year at war](2126f28b-64dd-402a-b75e-b752e5bfcfd3.md) · *ft*
 - [US nominates former Mastercard chief as World Bank president](b011acc3-5596-426a-8a21-dedbf3112e15.md) · *ft*
 - [Frontrunner Humza Yousaf channels continuity in race to be Scotland’s first minister](7472bd17-429a-4457-a8c5-340c81a910f9.md) · *ft*

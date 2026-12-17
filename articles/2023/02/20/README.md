@@ -1,6 +1,6 @@
 # 2023-02-20
 
-132 articles · [February 2023](../README.md)
+140 articles · [February 2023](../README.md)
 
 - [FT Crossword: Number 17,337](f779ffaa-52b1-4e14-802a-dce952c1a28c.md) · *ft*
 - [BrewDog to expand in China after Budweiser tie-up](00805f38-e020-40fd-b252-18bf79f55654.md) · *ft*
@@ -9,6 +9,7 @@
 - [Letter: Rothschild does such a good job, I’m not selling](aa20618d-88ad-4d26-a222-6e98bb0918ff.md) · *ft*
 - [Australia rattles industry and trading partners with energy interventions](c20ceba4-20d5-44de-8abd-4c48c80df28a.md) · *markets*
 - [China plays catch-up to ChatGPT as hype builds around AI](a4f6c01e-403f-4d43-9c6a-713d49771a4d.md) · *technology*
+- [Disappearance of dealmaker Bao Fan casts chill across China’s tech sector](c1512ef9-0011-410f-bc27-8adb26ae9dbb.md) · *technology*
 - [Letter: Sturgeon’s successor must make economy a priority](45d988fe-94f5-4a99-83c9-ddbb4e824365.md) · *ft*
 - [Letter: New York’s real estate dreams face a new reality](bca797fc-de33-4b3b-be40-c870a46cfd7d.md) · *ft*
 - [Letter: Guterres has no excuse for delays helping Syrian quake victims](63992947-a63c-4ab7-ab92-4f4a3ea6fb6c.md) · *ft*
@@ -18,6 +19,7 @@
 - [Scottish business leaders call for reset with SNP after Sturgeon](9e28c606-2673-498f-9489-2caabab63e69.md) · *ft*
 - [Biden in Poland for Ukraine war anniversary](27da6ee5-1074-4f5f-8571-2a4dd0d57043.md) · *ft*
 - [Guarantee companies unlock African infrastructure finance](f6a39ae2-7ba5-4959-9339-7addd29e8097.md) · *ft*
+- [Place-based investment offers lifeline to left-behind towns](2d8286e9-1b05-4077-ac48-12d137b99f52.md) · *ft*
 - [Impact funds help fight dementia and antibiotic resistance](2730bf0a-91e6-4d5d-8e96-142c8ce8c57c.md) · *ft*
 - [Private equity firms seek piece of the impact investment action](d20ca1f1-ebb2-4ab1-a3ff-8b61191e0186.md) · *markets*
 - [The rise of kitchen table economics](e53e4b14-4653-4b6e-a72f-d50f75e97cb7.md) · *markets*
@@ -78,6 +80,7 @@
 - [Raiffeisen/Russia: fewer links with the west leave remaining ones exposed](a94c91e5-0ddf-4fdc-ae70-319769519003.md) · *lex*
 - [Italian equities: the rally may have further to run](1e183f2a-4484-40cd-9b56-b5b3d7782321.md) · *markets* (equities, lex)
 - [ChatGPT hype sparks hopes and fears around AI](ecda8734-4e3e-4e7e-9c26-ed5cbfde71e5.md) · *technology*
+- [Fresh tremors hit earthquake-devastated province in Turkey](28ad84dc-025d-4eea-b290-1799afab6e54.md) · *ft*
 - [Liverpool FC owner John Henry calls off sale](7fb9cc76-bb7d-475c-adc3-693c664e12e5.md) · *ft*
 - [Private equity payouts: higher rates do not halt dividend recapitalisations](9ba95459-02e0-43c4-a5a8-90098f6a6ab6.md) · *markets* (equities, lex)
 - [The prize of a Northern Ireland deal](b741d8dc-3104-49f5-a49a-f8fdd807dbe2.md) · *ft-view*
@@ -95,16 +98,20 @@
 - [Ukraine waiting for €33bn of pledges from west](d1c11d1f-cba4-4e72-8f79-cf885a5ea1e9.md) · *ft*
 - [BHP looks to China and India growth as it takes $1bn inflation hit](4e086aac-82ce-4052-bf7d-cb947ca3cfda.md) · *markets*
 - [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](01e077a3-f2e8-41c9-baa9-0792614c469f.md) · *ft*
+- [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](0cd105c3-eb51-45d5-ba2b-70d18988d02c.md) · *ft*
 - [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](104b8ac4-741e-47e9-bf02-2012b6397fe3.md) · *ft*
 - [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](113066f7-7d8a-431a-bc06-293ee6f6d525.md) · *ft*
 - [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](1bd340e5-dd6a-4624-8034-5e7516aaa8e0.md) · *ft*
 - [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](2024a5b4-27e3-46e3-b45f-360d349eef30.md) · *ft*
 - [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](24c7a026-37cd-48d5-9f43-6d2d3d8b7e45.md) · *ft*
 - [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](2ad117f2-049b-4da9-9b36-13b9ea66d8ce.md) · *ft*
+- [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](30055c31-c1bd-4bd1-87df-e480182e3ad4.md) · *ft*
 - [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](3109c877-c784-44ed-b0e2-45446ddf9b8f.md) · *ft*
 - [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](3895dc6b-fc11-4747-aaf1-0ac8b560f4a9.md) · *ft*
 - [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](3d2e241f-e28f-4908-8896-06a819e8d9f9.md) · *ft*
 - [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](477bdafe-7dfe-4164-9254-236d3e4ad3d3.md) · *ft*
+- [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](52627ef6-23bd-4a2f-bdbf-6aea26154049.md) · *ft*
+- [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](558c92d3-5130-4433-a20b-7a25f22f79ed.md) · *ft*
 - [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](58846f5c-ad08-4a22-8eb0-921ff5d8a256.md) · *ft*
 - [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](5dc3a18f-1070-4c49-8435-8d0ef20d1c58.md) · *ft*
 - [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](75f2dcc5-bc3a-4c8a-9663-76d93818be24.md) · *ft*
@@ -134,3 +141,4 @@
 - [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](e0a6a074-de0e-4eff-998f-e044bf1827fe.md) · *ft*
 - [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](e0e9f032-f477-4f75-8c40-417c8436de61.md) · *ft*
 - [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](f58d9e67-8ff2-4bd0-aa31-5fff79a1cfd8.md) · *ft*
+- [Live news updates from February 21: Russia ditches arms treaty, SEC charges Mormon church](fa4be0e8-3924-4776-8dfb-129a683b75a0.md) · *ft*

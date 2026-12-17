@@ -1,18 +1,23 @@
 # 2023-03-02
 
-100 articles · [March 2023](../README.md)
+124 articles · [March 2023](../README.md)
 
 - [FT Crossword: Number 17,347](b0be43c4-cefc-47a6-909a-fdf09e0d8b89.md) · *ft*
+- [Letter: Rest assured, bond ETFs are a sound investment](f1167fb0-2d68-49cd-93e0-c6652b70875d.md) · *ft*
+- [Fox News revealed to be spreading 2020 election lies](6bf07d10-758a-4d1b-8629-7b0acf1a7731.md) · *ft*
 - [Jack Dorsey’s Block announces investment in UK not-for-profit lender](0644ce13-c4c4-4685-b9b0-2075c891fff2.md) · *ft*
 - [Letter: It was Carter who ended the ‘two Chinas’ policy](63a53fbf-594a-44e5-a82e-395d0a41f408.md) · *ft*
 - [London’s slowdown to blame for weak UK productivity, says think-tank](e44572e4-9067-4bf7-9802-f8a34fabdc2e.md) · *ft*
+- [Letter: Drugmakers must pay proper return on publicly funded R&D](96a1420d-858a-470e-844c-39dd7221fb11.md) · *ft*
 - [Crypto bank Silvergate plunges after warning on ability to survive](d25c4e79-936e-445b-a664-087af642d2f9.md) · *markets*
+- [Ditching bond yield cap will be tricky task for new Bank of Japan governor](bc1ea6ee-2d4b-4434-bb56-e2148ea5a3ff.md) · *markets*
 - [Chinese brokerages pressured to end overseas investing services](29658827-3955-494b-b023-bba10403004c.md) · *ft*
 - [Tesla touts cost efficiencies as it gears up for more affordable model](0a152c30-72c8-4939-b3f6-a8a0e9b3aadd.md) · *ft*
 - [Plans to disentangle British and EU laws will cause more uncertainty, poll says](bc860e3b-f3b4-41d5-ac1f-39ba8cd1ead0.md) · *ft*
 - [In Bali, paradise is being upcycled](be07595a-2fda-4a2b-9ef8-c320112b6d3c.md) · *ft*
 - [Salesforce catches a break](e0ba95a7-4fa2-44eb-924a-561c9295bb73.md) · *ft*
 - [We Need to Talk about Cosby TV review — a thorny subject handled sensitively](02f1d29f-ad20-48fe-89bf-2b3002c1400a.md) · *ft*
+- [Worldpay and FIS: the ‘original sin’ that tore up a $43bn merger](11655e48-ee33-4d27-b9a4-4f0f1edba8cd.md) · *technology*
 - [Salesforce catches a break](b9a36508-b7da-4b83-98d5-ae9a13ceba70.md) · *ft*
 - [HSBC Russia ETF closure leaves only one in Europe](8524121e-b0f5-4c07-9a39-809997957965.md) · *markets*
 - [Reality check for the FOMO rally in equities](418d51de-3e35-4fbc-8be9-c81b159ff217.md) · *markets* (equities)
@@ -22,6 +27,9 @@
 - [Scholz struggles to reset German defence policy](53adb56a-7233-434d-862e-b3814ea38b00.md) · *ft*
 - [Investors brand US private equity swoop for UK’s Hyve ‘opportunistic’](87bdd6d7-7d2f-4afa-851a-9cf9afbb653b.md) · *ft*
 - [The buyout cash crunch at Carlyle](37497206-d674-4184-b9c5-5e89e7f11345.md) · *ft*
+- [Scandal at South Africa’s Eskom: the CEO and the cyanide-laced coffee](5fe8291d-9895-4272-9e0a-eefa279116f4.md) · *ft*
+- [Sheridan Smith is a transcendent one-woman Shirley Valentine — review](f2c8034b-f6dd-4029-843f-d3487bca3b24.md) · *ft*
+- [Elon Musk’s Twitter is dying a slow and tedious death](8180fb22-60ed-4df1-8f62-3752fae71dc1.md) · *technology*
 - [Anorexia is the deadliest psychiatric disorder. Could psychedelics help?](e8dbeaea-9b65-41ae-a86a-07e9c4058456.md) · *ft*
 - [Insular India’s exporters will struggle to fill Chinese shoes](6b5cee30-3e30-4208-a5ed-fabf27a25cce.md) · *ft*
 - [Bill Gates on Ukraine’s ‘shock to the system’](082da420-c966-4f02-b7de-a9debee7d75c.md) · *ft*
@@ -39,8 +47,11 @@
 - [London Stock Exchange chief shrugs off UK companies switching listings to US](551c8ace-8c5b-44b8-9ea4-cf4521cdd077.md) · *markets* (equities)
 - [US stocks edge higher despite latest economic data and dollar strengthens](ae4b1693-f847-4f62-9589-eff0a7691cea.md) · *markets* (equities)
 - [European banks explore shift to single-day trade settlement](7e236ad9-1ef0-48ff-906a-c4d831347bf0.md) · *markets* (equities)
+- [Eurozone inflation exceeds expectations at 8.5%](bfc32042-6193-48f6-aa5a-481c8e6e2790.md) · *ft*
+- [Lessons in the price of Vice](ee384fe1-51b5-4df4-a527-ffe807ca7377.md) · *technology*
 - [What is it about British hospitality?](af47bf66-a9d6-447f-8ebc-42000f69c146.md) · *ft*
 - [Old God’s Time — Sebastian Barry’s enthralling, haunting new novel](6b2de4a4-d317-4d0e-a70f-0898ae1b7487.md) · *ft*
+- [UK struggles with transition to manufacturing electric cars](97188172-b86d-45d8-8cb1-b14efc215124.md) · *ft*
 - [France is becoming the new Britain](f3ef3af0-83e1-414d-83ee-c860bf19053d.md) · *ft*
 - [N26 head of risk quits due to personal reasons in escalating leadership crisis](bf6ac5ea-6174-447e-a6b3-5b5adccf8a6c.md) · *markets* (technology)
 - [India’s Supreme Court forms panel to probe Adani allegations](578df2dc-71d7-4ca3-aaff-7db4d52a38fc.md) · *ft*
@@ -52,13 +63,20 @@
 - [Hundreds of Iranian schoolgirls targeted by mysterious poison gas attacks](87063128-add4-4b52-96d3-c14478562945.md) · *ft*
 - [ITV warns on falling television advertising revenues](53c6f8b5-395e-4351-9e46-79731cae5d6f.md) · *ft*
 - [Israel risks turning into a shut-down nation](953c45c8-835f-49e6-8fd0-6213afc46e7e.md) · *technology*
+- [Antony Blinken meets Sergei Lavrov for first time since start of Ukraine war](20bf7183-0e1d-4370-9713-886729d13df5.md) · *ft*
 - [Gerhard Schröder keeps his SPD party membership despite Russia ties](a8f90acc-d972-4e04-bffb-c8bf8753c426.md) · *ft*
 - [The UK economy has a London problem — but it’s not what you think](a93e7cff-f2b4-45f7-9c7b-d4a031aaff4b.md) · *ft*
 - [Arm/SoftBank: delays on Chinese joint venture transfer will dent valuation](dfb285ab-4b15-4d23-a005-324c731d435b.md) · *lex* (technology)
 - [Pakistan raises interest rates to 20%, the highest in Asia](be5cad44-89fe-438a-bdf7-42f1d35977fa.md) · *ft*
+- [Brazil fourth-quarter GDP declines as economic challenges mount for Lula](2b1cbe31-a2da-4841-a418-8c10c8cc267d.md) · *ft*
+- [Russia on alert after reconnaissance group crosses over from Ukraine](55a701c1-809e-4431-92e0-06dd124ea5be.md) · *ft*
+- [The new widow-maker trade](30a67f42-798e-4633-b8f1-7a4c41211779.md) · *alphaville* (markets)
 - [Tory anger as head of ‘partygate’ probe quits to become Labour chief of staff](82895536-c57a-41a3-8477-3661325f6a9e.md) · *ft*
 - [The reality shows thriving on feelgood vibes](a791208b-3190-46c7-b743-653ba38d6a6a.md) · *ft*
 - [Pension funds urge UK government to review tax rules for over-55s](4eba3659-7cd0-43a8-b9ac-6618684fceb0.md) · *ft*
+- [Banks should be compelled to pass on rate rises to savers](259fca75-225d-4813-919a-5be5338cfda4.md) · *markets*
+- [FirstFT quiz: the week in news](49822a91-8df4-4a92-8894-c99a2f66ef64.md) · *ft*
+- [UK businesses expect inflation and costs to ease but wages to stay high](2eab829f-73bb-4033-b9f8-24041a714154.md) · *ft*
 - [Hot property: five homes for sale in Austin, Texas](a798c668-c6b1-4050-b851-584a8c89c116.md) · *ft*
 - [Caught between Russia and the west, China is treading a tightrope on Ukraine](c012270e-f89c-4ca8-8533-357204dc432f.md) · *ft*
 - [New Rolls-Royce chief executive in line to earn over £6mn](b8865e78-53f0-4689-9d6f-7781e43d4a12.md) · *ft*
@@ -74,6 +92,8 @@
 - [Macy’s: department store operator faces uphill climb](ed61f11c-0c86-4191-86d2-1fcd057a74a0.md) · *lex*
 - [Salesforce: Software titan shows the range of its acting chops](7dcf5a48-22f7-4fa3-b76a-40b632ef2210.md) · *lex* (technology)
 - [AI will not remedy all our real estate woes](80306709-f26d-4d8f-85b7-652ec17cb7c4.md) · *gillian-tett* (technology)
+- [A shipwreck portends a new EU migrant crisis](74735c34-84f9-41eb-81f0-ba4107ef6879.md) · *ft-view*
+- [UK health unions invited to pay talks as ministers seek to halt strikes](3ee09c9c-d101-4fe8-8238-0a3d9a212463.md) · *ft*
 - [Premier League chief blames Brexit for pushing up transfer fees](aaec21bc-b97e-4577-8258-c9f4f8440083.md) · *ft*
 - [Koch Industries appoints co-chief executive from outside namesake family](d9b994ed-8801-4e84-919b-048536ad0e48.md) · *markets*
 - [FirstFT: US crackdown on sanctions busters](e03bc747-632f-4281-aaaf-3df6675d9a00.md) · *ft*
@@ -82,7 +102,9 @@
 - [Live news updates from March 3: Amazon pauses HQ2 construction, UK regulators launch LME probe](0d024ca7-58e9-434d-ad2d-1556c6d1ba85.md) · *ft*
 - [Live news updates from March 3: Amazon pauses HQ2 construction, UK regulators launch LME probe](156a7925-e8a7-40bc-ac97-e9c41ef5689d.md) · *ft*
 - [Live news updates from March 3: Amazon pauses HQ2 construction, UK regulators launch LME probe](16229865-bc3e-4c5b-8547-1a02c4ab452c.md) · *ft*
+- [Live news updates from March 3: Amazon pauses HQ2 construction, UK regulators launch LME probe](1ff406b4-2fec-4d1e-8d95-1570164c10ae.md) · *ft*
 - [Live news updates from March 3: Amazon pauses HQ2 construction, UK regulators launch LME probe](2ae6af09-a3f4-4784-aaa6-cdcb573f0cdd.md) · *ft*
+- [Live news updates from March 3: Amazon pauses HQ2 construction, UK regulators launch LME probe](2e95565a-a2b0-4bf7-bb41-6dae7969f62e.md) · *ft*
 - [Live news updates from March 3: Amazon pauses HQ2 construction, UK regulators launch LME probe](2fa21892-620e-4005-97b0-ca0d4d45de5a.md) · *ft*
 - [Live news updates from March 3: Amazon pauses HQ2 construction, UK regulators launch LME probe](4fbcc27a-cd83-415a-b225-c8132160227f.md) · *ft*
 - [Live news updates from March 3: Amazon pauses HQ2 construction, UK regulators launch LME probe](535fbc32-7153-4de3-b4fa-b6f98685e49e.md) · *ft*
@@ -96,9 +118,11 @@
 - [Live news updates from March 3: Amazon pauses HQ2 construction, UK regulators launch LME probe](7edcb575-6728-45d5-aa48-80343717cb6f.md) · *ft*
 - [Live news updates from March 3: Amazon pauses HQ2 construction, UK regulators launch LME probe](8c790e8c-2a0f-4edd-9379-9cdf90a9af9f.md) · *ft*
 - [Live news updates from March 3: Amazon pauses HQ2 construction, UK regulators launch LME probe](9239e47c-7860-4b35-8edf-3408fb862acb.md) · *ft*
+- [Live news updates from March 3: Amazon pauses HQ2 construction, UK regulators launch LME probe](b74efa5a-3e0c-4a73-8add-2264a9704759.md) · *ft*
 - [Live news updates from March 3: Amazon pauses HQ2 construction, UK regulators launch LME probe](daa3d5e0-be4f-47df-9903-cc225440eccd.md) · *ft*
 - [Live news updates from March 3: Amazon pauses HQ2 construction, UK regulators launch LME probe](db151e97-677f-4526-b738-04bc9dd35a04.md) · *ft*
 - [Live news updates from March 3: Amazon pauses HQ2 construction, UK regulators launch LME probe](dd37f8f9-32f3-4774-9772-74c428f2dec2.md) · *ft*
 - [Live news updates from March 3: Amazon pauses HQ2 construction, UK regulators launch LME probe](dd6da162-aac1-4bb7-91ce-d2369f62cb8b.md) · *ft*
 - [Live news updates from March 3: Amazon pauses HQ2 construction, UK regulators launch LME probe](f85af0ac-4448-4228-b8b5-dc99bbeb360d.md) · *ft*
+- [Live news updates from March 3: Amazon pauses HQ2 construction, UK regulators launch LME probe](fb0acea8-d4eb-4147-9aea-69abd2bf6b48.md) · *ft*
 - [Live news updates from March 3: Amazon pauses HQ2 construction, UK regulators launch LME probe](fdee3023-9064-4815-84c8-6628b36e6e7b.md) · *ft*

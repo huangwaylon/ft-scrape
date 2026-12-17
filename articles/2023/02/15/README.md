@@ -1,6 +1,6 @@
 # 2023-02-15
 
-142 articles · [February 2023](../README.md)
+146 articles · [February 2023](../README.md)
 
 - [Letter: Republicans could win in 2024, but not with Trump](358f09c6-7a86-456b-9ece-48b596b88c62.md) · *ft*
 - [FT Crossword: Number 17,333](674c3da0-e9e8-4cb0-9acf-9202e610f387.md) · *ft*
@@ -20,6 +20,7 @@
 - [UK audit regulator risks cementing the Big Four’s oligopoly](d9857d2f-7b66-4a8a-84de-5959b688e53f.md) · *markets*
 - [Europe’s Big Tech trust buster](45857293-366a-4347-96dd-f5a37fbc6385.md) · *technology*
 - [Newfoundland rediscovers its pioneer spirit](51dcf86b-d56f-46cc-81a3-ee06760c9354.md) · *ft*
+- [Large Hong Kong-listed ETFs show resilience in 2022](bd791159-d132-44bb-8242-3956bbb7c777.md) · *markets* (equities)
 - [The Big Con — the case against consultancies](ae2a6f5a-68e9-43a1-b313-1664c91e0287.md) · *ft*
 - [Strong dollar fuels wave of emerging market currency devaluations](fcec3adf-e31f-47d6-b846-d956dae17091.md) · *markets*
 - [$50bn credit fund caught on both sides of distressed debt dispute](86041f8f-b6ad-42d8-96c7-9348134e5e11.md) · *markets*
@@ -48,6 +49,7 @@
 - [Bonus cap blues](23c62c9f-a0c7-4b59-a81c-75c070f31143.md) · *alphaville*
 - [The argument for splitting Sweden and Finland’s Nato membership bids](3d71b9d8-64ed-43bb-af46-e050a332768d.md) · *ft*
 - [The goods inflation warning](d2871655-30ad-4a60-98ff-57e5e960a6dd.md) · *unhedged* (markets)
+- [UK inflation falls to five-month low of 10.1%](b03d237e-89ec-4bd7-96b7-71800a16d040.md) · *ft*
 - [China launches corruption probe into football association chief](5df6157d-05e3-4005-810b-59c5e7013923.md) · *ft*
 - [Barclays’ guidance disappoints as bank cuts bonus pool](0c97d93a-bdb1-48a3-8179-b6cbef1f0b4e.md) · *ft*
 - [Further reading](fd1acd9b-71a9-4ea6-a607-da8b9664c7f9.md) · *alphaville*
@@ -58,6 +60,7 @@
 - [Glencore profits hit record $34bn driven by soaring coal demand](114298bc-f965-4e80-91ad-75b16987955e.md) · *markets*
 - [EU to hit Russia with trade bans and tech export controls worth €11bn](0d3babcf-e047-4b5f-bb0f-1c3011bb96e0.md) · *ft*
 - [Hargreaves Lansdown head defends strategy after founder’s criticism](fe8804f0-ce44-46ea-888d-7cb312d53f57.md) · *ft*
+- [Nicola Sturgeon quits as Scotland’s first minister](aa530f3e-fa54-4c75-b8be-62a12fbe2542.md) · *ft*
 - [Anywhere but here — an Amy Hwang cartoon](0bc88ad2-b922-46f7-8424-1bf7728ab08b.md) · *ft*
 - [ASML reveals intellectual property theft by China employee](b686c84a-8d5f-46dc-af67-90cbf635170a.md) · *technology*
 - [Pork meatballs braised in sweet and sour cabbage — a Honey & Co recipe](fb6f522b-a149-4ca4-9db4-69465afa24f6.md) · *ft*
@@ -128,6 +131,7 @@
 - [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](aab5b692-6d63-45c0-a89c-d430a212c3d4.md) · *ft*
 - [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](afe5fee5-8f1f-461d-b7b9-2ae0a25dbd91.md) · *ft*
 - [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](b3d1e315-b419-4ad7-ac45-1670ec48b5e6.md) · *ft*
+- [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](ba6fea90-0e7a-4a43-8909-bfbd7a4d97c0.md) · *ft*
 - [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](bca25368-7dc3-445b-94fe-4b8d00993c77.md) · *ft*
 - [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](c216bf0b-5151-413a-b820-2ef52ffa1f01.md) · *ft*
 - [Live news updates from February 16: Biden to speak with Xi, Swiss rule out confiscating Russian assets](c334a6bc-5847-4e0b-89d8-08456c7fa41e.md) · *ft*
