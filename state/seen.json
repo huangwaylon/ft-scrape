@@ -2091,5 +2091,29 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "76e1fe0b-338c-4afb-9da8-17d5bc9f2f33": {
+    "firstSeen": "2026-12-17T15:15:24.894Z",
+    "feed": "home",
+    "title": "AI’s new model: Breaking windows and then getting paid to fix them",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "3e79b93d-793d-4f27-8f5e-e8aba0977cb1": {
+    "firstSeen": "2026-12-17T15:15:24.894Z",
+    "feed": "technology",
+    "title": "The secrets to entrepreneurial success",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "2fde0608-833b-4b89-97d3-4eb0cf841099": {
+    "firstSeen": "2026-12-17T15:15:24.894Z",
+    "feed": "technology",
+    "title": "The AI Shift: What is AI doing to jobs in China?",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }

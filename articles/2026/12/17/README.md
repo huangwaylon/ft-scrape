@@ -1,6 +1,6 @@
 # 2026-12-17
 
-54 articles · [December 2026](../README.md)
+57 articles · [December 2026](../README.md)
 
 - [Blair fumed after being told bombing Taliban would not be legal, papers show](afd50009-4667-4838-a794-ed05ac4176c0.md) · *world*
 - [Anthropic data centre partner pays steep borrowing cost on $5bn debt sale](6fbf3c08-04f2-4a45-9553-7e4ffdb92c02.md) · *home*
@@ -53,6 +53,9 @@
 - [RBC aims to elbow in to Wall Street’s lucrative hedge fund servicing business](50a3e220-fad2-4be0-b352-70d637bb9e20.md) · *world*
 - [ECB raises interest rates a quarter point to 2.75%](123215b3-f2d6-4384-893d-9215f625a83a.md) · *home*
 - [Auditor BDO admits error in its own accounts](1eb7b2bc-5f50-482b-8d5a-889392d08420.md) · *companies*
+- [The AI Shift: What is AI doing to jobs in China?](2fde0608-833b-4b89-97d3-4eb0cf841099.md) · *technology*
 - [The ECB raises rates again and forecasts higher inflation next year](cf98e7a3-ebf2-4cae-9ddd-8236ce59b7bd.md) · *world*
 - [Howard Lutnick hearing: US lawmakers grill commerce secretary over Nvidia chip scandal](4a7b60ce-8637-4c85-abb7-44bde0c1fb9f.md) · *home*
+- [AI’s new model: Breaking windows and then getting paid to fix them](76e1fe0b-338c-4afb-9da8-17d5bc9f2f33.md) · *home*
+- [The secrets to entrepreneurial success](3e79b93d-793d-4f27-8f5e-e8aba0977cb1.md) · *technology*
 - [Alleged conman inserts himself into US-Iran talks](e44f611b-d37f-4a7d-be80-e13a223b8f09.md) · *world*
