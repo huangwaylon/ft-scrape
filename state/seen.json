@@ -1891,5 +1891,29 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "288408b6-8bec-4e3c-8063-f727bb3b0fdf": {
+    "firstSeen": "2026-12-17T09:34:51.949Z",
+    "feed": "companies",
+    "title": "Poundland bought out of administration in rescue deal",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "fabfd11a-fb87-42d1-b28f-1fe9158394fa": {
+    "firstSeen": "2026-12-17T09:34:51.949Z",
+    "feed": "companies",
+    "title": "Tech’s AI rollercoaster set to ride into 2027",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "6255b8df-ff80-474a-94d7-c616bc00bc0b": {
+    "firstSeen": "2026-12-17T09:34:51.949Z",
+    "feed": "opinion",
+    "title": "BBC funding row is a product of Starmer’s wasted years",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
