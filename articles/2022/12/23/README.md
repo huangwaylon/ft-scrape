@@ -1,14 +1,17 @@
 # 2022-12-23
 
-88 articles · [December 2022](../README.md)
+94 articles · [December 2022](../README.md)
 
 - [Letter: Central banks have just two key variables to watch](c8176e38-e71d-4079-bcdc-fc903298aa2b.md) · *ft*
 - [Letter: Promising an industrial strategy is the easy part](6c618a06-f54a-48ae-a75f-46690982488e.md) · *ft*
+- [FT Crossword: Number 17,285](0b16aad7-9d66-48be-ad8d-7e83d62f8b0e.md) · *ft*
 - [Only two sleeps till Xmas](04569743-ad05-44ec-bf95-038550005a02.md) · *ft*
+- [Letter: Please let’s not mix up crypto and blockchain](33461ad7-48ae-4238-9230-1004eae80db7.md) · *ft*
 - [Tata defence unit arms itself for bigger slice of Indian market](30563821-4eed-4530-9579-824b32faf5f2.md) · *ft*
 - [The hidden costs of investing in US equity ETFs](b28f80ed-9a54-4e2a-a236-0be6a7ed6f23.md) · *markets*
 - [Letter: Global food system is ‘both irrational and destructive’](425f970e-5e38-441c-8720-a2908090bcf6.md) · *ft*
 - [Letter: Ideology is bane of power grids in the UK and Texas](4132b557-0c3b-4943-937c-c9f25ff5ed2d.md) · *ft*
+- [Australians swap beer for wine as ‘amber nectar’ loses its appeal](04c9e2b2-0e98-4f15-a609-0d465b162f60.md) · *ft*
 - [Letter: Wanted: a proper policy to rebalance opera funding](05129f97-418f-4ce3-a0ed-0538492ba6da.md) · *ft*
 - [Letter: Put Le Carré down, this FT report is more gripping](c2750397-c180-4cb6-afec-b6f7e9d957e1.md) · *ft*
 - [Letter: Financial services has an issue when it comes to diversity](b581f294-d30a-4312-bd19-88bde586b777.md) · *ft*
@@ -34,6 +37,7 @@
 - [‘We have no beds, we have no oxygen’: Covid overwhelms Beijing’s hospitals](18f5d2f4-8695-499c-be37-1d5eb8f81329.md) · *ft*
 - [Tim Harford answers your absurd hypothetical questions](b293ab13-7b5e-49bc-b772-8b64cedf05da.md) · *ft*
 - [Chipmaker TSMC in talks with suppliers over first European plant](b006d898-0f46-460b-9abb-3281cdd097de.md) · *technology*
+- [Bolt-on takeovers are better than betting the ranch](09cb9ff8-d778-4553-93d6-9c24fe1f8c0d.md) · *ft*
 - [Bankman-Fried’s $250mn bail](eac39c72-fa64-421b-ba25-4580997bacb0.md) · *ft*
 - [Warner Bros bets on sports with triathlon start-up](243473dc-fbed-4a99-bb84-3d4830337b5f.md) · *ft*
 - [Michael Rubin & SBF’s Bahamas bromance](b2b2660c-f4f1-480b-bf7b-8c553888b189.md) · *markets*
@@ -51,6 +55,7 @@
 - [Republican sceptics question ‘blank cheque’ support for Ukraine](932e333d-021b-46d9-9e78-0de4fe9ad58a.md) · *ft*
 - [How my farfetched predictions for 2022 came true](57525335-359d-49b1-a068-df30b8c0ba4b.md) · *ft*
 - [Checkout.com’s crypto bet: how Europe’s most valuable start-up lost its crown](3080482a-4457-4e9a-9ca4-dc8c3895b638.md) · *markets*
+- [Japan inflation nears 41-year high on weak yen and soaring energy costs](2f70ff36-1bf0-4b2d-8dbe-bff38c15758a.md) · *ft*
 - [Can Stormzy in a cardigan or Raye save the Christmas single?](44502f22-57be-479d-a33c-4ccc9a9d3db5.md) · *ft*
 - [Backstreet Boys and Cliff Richard duke it out for Christmas album dominance](53b77c91-d8df-40d8-a920-59eb7f4e572a.md) · *ft*
 - [FT Weekend Quiz solutions](ef6cf340-49c7-43d0-980d-c77cfe45287c.md) · *ft*
@@ -88,5 +93,6 @@
 - [Wine investors savour top Burgundies and vintage Champagne](e0680958-4d58-4b3e-b0f0-0f87a188226f.md) · *markets*
 - [Company linked to Baroness Mone’s husband buys £9.25mn London house](acb23407-1e91-4677-a7b2-c3135d0a0a12.md) · *ft*
 - [Bankman-Fried associate admits to misuse of FTX customer funds](cc3c3402-785d-4441-9edf-743bb0596ea6.md) · *markets*
+- [Books I plan not to write in 2023](2452cf79-c12e-4ec3-8ad0-60c5c18a013a.md) · *ft*
 - [Wrapping is as valuable as the presents it conceals](a21482ff-f0a0-4c10-83a9-82000347ca94.md) · *ft*
 - [Mary and the quest for peace](a0e81f46-f83a-498c-b2da-70216a154326.md) · *ft*

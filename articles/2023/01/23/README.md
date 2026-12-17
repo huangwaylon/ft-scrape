@@ -1,45 +1,106 @@
 # 2023-01-23
 
-41 articles · [January 2023](../README.md)
+102 articles · [January 2023](../README.md)
 
+- [FT Crossword: Number 17,312](b08366b5-6e76-44c5-9cfa-3e08b0c4b7e3.md) · *ft*
 - [Letter: Shuttling ‘Omai’ between NPG and the Getty is mad](53821057-8c4c-47f4-80f7-a001160badbb.md) · *ft*
+- [Letter: Alas, that’s not how the rich enjoy their retirement](3def158e-6569-4fef-b244-449aa09d3daf.md) · *ft*
+- [Letter: Research papers do more than furnish a room](c74814bb-b567-428c-910a-a74dcede05d6.md) · *ft*
+- [Citadel breaks records with $16bn profit](10cdafc9-c906-45af-bf0f-21776cef3dc1.md) · *markets* (equities)
 - [CBI chief urges UK to counter US and EU ‘arms race’ on green subsidies](35d2b521-f0fc-4cd4-8fc6-81bfa144755b.md) · *ft*
+- [Sunak accused of burdening UK economy with legislative ‘chaos’](08512a03-3163-4c5b-bf86-395e05ddf133.md) · *ft*
 - [Rural China runs short of Covid drugs over lunar new year holiday](af37022e-d8ea-48ef-8cdd-0f1ce99b6b65.md) · *ft*
 - [Letter: CBDCs are just the ‘kick in the pants’ bankers need](15923baf-2b98-41b5-95f7-6f32bdf1f482.md) · *ft*
 - [Letter: Fed chair Powell is right to stick to narrow mandate](010a3a02-6a3a-438d-b1b7-a3d1423273a6.md) · *ft*
+- [Letter: ‘Russia is inalienable part of Europe’ — Putin (2003)](f1cf3ce4-1d05-432e-a08e-277b8cc99cca.md) · *ft*
+- [Geography class: China’s population falls in historic shift](42d51d38-d80f-4e36-9650-e3bbf764a0f2.md) · *ft*
+- [Economics class: The US hit the debt ceiling. What happens next?](2305ccdf-e6c6-49d0-9c88-16fcdf6ea17e.md) · *ft*
 - [Business class: Hotel Chocolat to open 50 new stores as it enjoys best Christmas shop sales](c7bbf7e9-8cb2-4744-9aad-ac2ddbae3232.md) · *ft*
+- [Letter: Nostalgia for London’s lost Jewish food scene](057aed00-b95d-45f9-ba41-72193f704f4c.md) · *ft*
 - [Letter: Science collaborations are Britain’s springboard to the world](23d762a7-3b4b-4cb0-a9e2-a2cb7c435390.md) · *ft*
+- [RIP the cult of the Tiger cub](a7cb8f43-e521-4408-8e18-d4020877a171.md) · *alphaville*
+- [‘Instead of your whole self, can we just have the part of you that does your job properly?’](fc6f678e-4877-4725-81cf-60c77a3a35b4.md) · *ft*
+- [What to do if you hate your job](2e597975-2b80-4d4d-9c32-8792163330db.md) · *ft*
 - [UK begins post-Brexit review of EU’s investor fund regulation](43533cf4-9953-4d33-801e-88b9538833d9.md) · *markets*
+- [Bank of England expected to keep up interest rate rises](1c25a708-c124-43aa-8714-b389994ae530.md) · *ft*
 - [A Latin American common currency?](3c7eb243-b6b1-40c3-9242-db3d8d5ff29c.md) · *ft*
+- [Oil market braces for fresh turmoil as EU prepares to cut off Russian diesel](ea2ea6b2-00ce-4971-858c-bfb1b0f8be4c.md) · *markets*
+- [Extraordinary TV review — quarter-life-crisis sitcom with added magic](2b5574e2-f1f1-47b0-8aba-6e3b76bb6918.md) · *ft*
 - [State Street boss says facts ‘left aside’ in attacks on ESG funds](b235dbfc-b62a-4cbb-9ee0-35bdad1b43e8.md) · *markets*
+- [‘Free the leopards!’: Tank dispute heightens Germany’s isolation over Ukraine](91a9013e-56cf-4068-bb82-ead0cace069a.md) · *ft*
 - [The big soak: three rewarding, watery wellness experiences in Toronto](26c80064-7a26-4714-a1cd-764e1248f680.md) · *ft*
+- [Abu Dhabi’s Adnoc and Gunvor extend talks to reach investment deal](1ad93e45-df18-4419-9080-d41961c817c7.md) · *markets*
 - [Notable new books on climate and the environment](aa70a982-f0fe-4848-b823-1040e415156a.md) · *ft*
+- [New IDB chief sets out plan to boost bank’s performance and morale](34eafdcf-87bd-4047-9c89-6b0b867a744b.md) · *ft*
+- [Jerzy Skolimowski on his Oscar contender EO: ‘Sometimes the donkey appears in my dreams’](b12886e5-1758-4c20-9210-b96238409c6b.md) · *ft*
+- [‘Breakout’ ETF provider Pacer’s assets race past $20bn](a1f95683-9f9c-40cf-b69e-4628ebee6701.md) · *markets*
+- [Luxury boom shows the staying power of the ultra-rich](3e30a1b4-6838-493e-8ad8-a0387f58a272.md) · *ft*
+- [EU to examine seizing confiscated Russian assets for reconstruction](dab0fe80-dae0-4973-88ea-de2d95cd9a4a.md) · *ft*
+- [Nigeria begins UK court bid to overturn $11bn arbitration award](a2f5443d-6437-4042-b0c6-7b4d3f69959a.md) · *ft*
+- [US fund managers turn away from China and look to Europe for growth](ddb4c8c8-f6d9-4b35-b349-1ad8ab4a172c.md) · *markets*
+- [Love, Janessa podcast review — hot on the trail of the catfishers](31724b54-bd04-4c03-b137-b5ff7e6a11b1.md) · *ft*
+- [Europe seeks to revive moribund securitisation market](f6ea9a3c-ff8e-4059-b887-d1296bf7fdaa.md) · *markets*
 - [Highland Europe raises €1bn fund for start-up investing despite slowdown](f854fee7-1657-47e9-80e2-f3fac68c8b3d.md) · *markets* (technology)
 - [Bill Ackman takes stake in Bremont after buying its watches](02a7ba9c-64c3-4074-9935-808e47b3aef8.md) · *ft*
 - [How the EU’s frugals and free-spenders may reach a green subsidy deal](11c6eede-c307-4036-99ed-3b394a01c046.md) · *ft*
 - [Ken Griffin crowned king of the hedgies](f71aee71-f798-4de1-a2e6-5b60813bd405.md) · *markets*
+- [Further reading](5878a993-040e-4315-918a-fa60968ac7f0.md) · *alphaville*
 - [The rest-of-world rally, redux](4fc35b07-eb3d-447d-91bb-689cd60e8cd2.md) · *unhedged* (markets, equities)
+- [Former PwC partner banned for 2 years in Australia for leaking information](11719a4f-3ff4-420b-af94-a532a5b9030f.md) · *ft*
+- [Ex-Treasury official John Kingman to join Barclays board as UK chair](f33c6668-c486-492c-8aeb-02575c06de95.md) · *ft*
+- [Fuller, Smith & Turner pub group warns on profits after UK rail strikes hit sales](c6cefc5f-973b-4a86-ab41-22c8e563ea3e.md) · *ft*
+- [Stocks make gains as investors bet on smaller Fed rate rise](8dcb790f-a78b-4bfc-8755-9ddc2e0d2ca3.md) · *markets* (equities)
 - [Bank of England warns insurers over ability to sell down assets in a crisis](4c27d591-ed41-4a2b-bcd8-afb17f77ce2e.md) · *markets*
+- [Poland to seek Berlin’s approval to send tanks to Ukraine](e3163a03-a2de-48b3-a9c4-3eac02626496.md) · *ft*
 - [Rishi Sunak orders ethics adviser to investigate Nadhim Zahawi’s tax affairs](cbe5c60b-5534-464a-93f2-3914a2a16c38.md) · *ft*
 - [The Russia corporate divestment that never happened](6865cf76-1cfc-430a-8f57-1558ddf852f3.md) · *martin-wolf*
 - [Japan convenience stores: changing buying habits offers revival chance](587ce3ad-ea4d-4631-bce8-63e4edb53006.md) · *lex*
+- [Sound Unwrapped concert series opens with drums, chimes, mallets . . . and moonbathing](41006aff-9dcd-47a2-bf63-4f109888da1f.md) · *ft*
+- [Spotify to axe 600 workers and shake up management](21c72f58-ba7c-4582-ba33-34fe989b4e00.md) · *technology*
+- [Doctrinal battles and intrigue exposed in Gorgeous George’s Vatican memoir](b2ad0c64-75ea-456f-b49c-059733cc0f41.md) · *ft*
+- [An industrial strategy we can all live with](00fd0e71-742d-4a9c-b277-34bc9a20f18f.md) · *martin-wolf*
+- [Sisi cannot ignore the Egyptian military’s economic role forever](1e715e32-c89d-44cb-9cfa-c996cecdb072.md) · *ft*
+- [Investment bankmageddon](8d9af31e-eee2-4064-9f49-76c5b7e063cf.md) · *alphaville*
 - [Ofgem warns energy suppliers to help struggling customers or face penalties](a9bbfc10-a2b8-4104-b941-9c1b77cd3973.md) · *ft*
+- [Paris menswear: ready-to-wear with a couture spirit](a43a893b-f5a2-41fc-8b6d-0e00a6de3742.md) · *ft*
 - [FT Collecting Supplements](d8dab6d8-e7d4-478a-91b1-5d610f7b2597.md) · *ft*
 - [Qatar Investment Authority doubles stake in Credit Suisse](105546bf-3e41-4163-b51c-8f76a85a71a7.md) · *markets* (equities)
+- [Burkina Faso orders French troops to leave the country](2f44351f-87b5-46e2-b3dc-7a0675cbe6ae.md) · *ft*
 - [Labour vows to rebuild international reputation of ‘isolated’ UK](3cc1e97f-df1e-401f-9a73-b4debbe67493.md) · *ft*
+- [Politicians are unhealthily obsessed with getting to zero](16460bd8-4857-4153-a5fa-c215da8a8554.md) · *ft*
+- [Former FBI agent charged with violating sanctions by working for Oleg Deripaska](8821883f-aa14-436b-b71a-df79cdc376b7.md) · *ft*
 - [Economists and consumers join in eurozone optimism](cdb87d52-d150-4f44-8f35-17061c27921f.md) · *ft*
 - [‘Questions need answering’ over Zahawi tax affairs, says Sunak](0178a0dd-f6be-43fc-b847-b4d8abf6a16e.md) · *ft*
+- [UK to propose carbon border tax as part of steel industry aid package](94eab3e5-87dd-424f-9c5a-be0d79d7cb5c.md) · *markets*
 - [US consumer finance: Ally Financial shows how a soft landing offers a springboard](0afa1492-a52a-4136-a933-5e001ccdd4f5.md) · *lex*
+- [Elon Musk says he believed he had funding to take Tesla private](f64e3214-f94f-462b-90a4-e9d35d7143da.md) · *technology*
+- [FirstFT: US states seek to lure European clean tech groups](2de6a50d-2df0-4369-95a1-aeae34720ecc.md) · *martin-wolf*
+- [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](11a686a4-b753-44f1-97d0-9c961e903f78.md) · *ft*
 - [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](12fb9f77-d646-4237-aa31-c77eb56b4087.md) · *ft*
+- [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](19965432-e228-4555-a569-6584c9686746.md) · *ft*
+- [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](1a269ffd-a03d-4426-a768-474784f3c5c6.md) · *ft*
 - [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](1e1f21d4-5863-4b65-824d-6397e62c4617.md) · *ft*
+- [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](1e800aca-fbeb-4169-82bb-f9f1d120e7f9.md) · *ft*
 - [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](20d2262a-ea23-41d5-ae70-8bf563e46da8.md) · *ft*
+- [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](2719e6ae-68e7-41a9-b8df-679d9555949e.md) · *ft*
 - [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](2b0909a6-0cb8-4b97-9780-6b5dd2f03537.md) · *ft*
 - [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](2feb95e6-cae7-49bf-a9f5-b26f70a458fb.md) · *ft*
 - [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](363d5ccc-3bca-4f3a-85bb-2c425e847863.md) · *ft*
+- [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](40e51252-44b6-4231-b351-57ea475499d1.md) · *ft*
+- [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](4b4ae64a-ee6a-4189-9244-c6be8e979bfe.md) · *ft*
 - [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](522ee4d3-65ca-4b2b-8d96-eb86c8a9f5ce.md) · *ft*
 - [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](576f13c9-2c31-4157-9a34-f4cc5bd3784b.md) · *ft*
 - [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](58b0c3a9-5a47-4226-b85b-1a9acd40ca45.md) · *ft*
+- [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](60dccf04-56d3-4304-9d00-31b8b0e70948.md) · *ft*
 - [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](752041ef-42d8-477a-831b-3c9bc9cdb822.md) · *ft*
 - [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](7a68a306-de8a-45a9-ac4e-a6ca7728e964.md) · *ft*
 - [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](81939312-46a6-4cf2-9aba-94e4f72ca336.md) · *ft*
+- [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](85d66214-19ca-4c7c-8bd7-4a4176a0036e.md) · *ft*
+- [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](8b920361-ddc6-413c-8417-f1bd40c7efde.md) · *ft*
+- [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](b000c530-438e-4114-91e9-6c302f7b588d.md) · *ft*
 - [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](d1fc6f93-05ea-459d-a51b-acdb622231e5.md) · *ft*
+- [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](e6505164-2ee5-4a39-ae8e-3fe18e478510.md) · *ft*
+- [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](e70e39e5-4bf7-4611-b524-250ba1d34620.md) · *ft*
+- [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](e7a18a1d-fee0-4717-bd10-ddc9b1717627.md) · *ft*
+- [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](f0ddb810-8c1f-4c38-b8ab-5c5821e5e5b9.md) · *ft*
+- [Live news updates from January 24: Germany to send Ukraine tanks , US sues Google over ad ‘dominance’](f93a7163-372c-414d-80c0-dcdfa6282fd2.md) · *ft*

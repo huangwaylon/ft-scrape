@@ -1,6 +1,6 @@
 # 2023-01-01
 
-28 articles · [January 2023](../README.md)
+29 articles · [January 2023](../README.md)
 
 - [Xi Jinping’s credibility ‘badly wounded’ as China’s Covid death toll mounts](fb879510-c2bb-4a04-8e36-182078ae15ec.md) · *ft*
 - [Year in a word: Polycrisis](f6c4f63c-aa71-46f0-a0a7-c2a4c4a3c0f1.md) · *ft*
@@ -26,6 +26,7 @@
 - [US nuclear enjoys revival as public and private funding pours in](f3c6f333-bc2e-4694-963a-7084e438905a.md) · *ft*
 - [Dubai suspends 30% tax on alcohol sales to boost tourism](1488146c-e7ca-4f4e-a367-9e42afcd31f4.md) · *ft*
 - [Extinction Rebellion abandons disruptive climate protests in UK](0a4dce6d-e773-4db1-8100-6d9143679e42.md) · *ft*
+- [A #MeToo reckoning comes to New York courts](26c78cc7-d995-4fd7-9545-804bfa4791e9.md) · *ft*
 - [The Year Ahead: expect the unexpected](296fe18e-0e53-4d71-b9bf-a6ae75de5a1b.md) · *ft*
 - [Recession will hit a third of the world this year, IMF chief warns](e9c4743b-945d-422b-8f4b-3c2a8a237b70.md) · *ft*
 - [Lawmaker says sale of TikTok to US company could avoid outright ban](14394101-8e7a-4a70-934e-0641e147de92.md) · *technology*

@@ -1,0 +1,60 @@
+# 2023-02-03
+
+56 articles · [February 2023](../README.md)
+
+- [Letter: Here’s one suggestion to free Europe’s golden goose](ebf4b885-4eb6-4aa4-a1f7-3bc54547a440.md) · *ft*
+- [Letter: Persuading the elite to cut emissions, that’s the key](5dd12b1e-6d64-4f53-be97-8620fa94572c.md) · *ft*
+- [Letter: Bad for Party City but maybe good for the planet](816597bf-4923-4144-bce6-d7fc6f9ca2a9.md) · *ft*
+- [Helena Bonham Carter stars as a doyenne of daytime drama in Nolly](a45a3a59-50a0-407b-a06a-74899ac1fc8a.md) · *ft*
+- [Accusations of profiteering as Shell reports record profits](ff9e37f5-d7a2-4d72-9bf1-9f408f1f97b2.md) · *ft*
+- [Letter: Ukraine’s EU bid could do with the Schuman touch](af8db8bb-3b98-4882-9283-453204286fc3.md) · *ft*
+- [Join the pony club this season](dcbae489-ace6-45ba-b3f7-a016db0f19b7.md) · *ft*
+- [‘Tomorrow, and Tomorrow, and Tomorrow’ author Gabrielle Zevin](910cadf9-39d7-4d73-b0b7-2c69f020f4df.md) · *ft*
+- [Why tapestry’s rich traditions are winning over designers](405aac59-84a5-4473-8a01-884c13d9a317.md) · *ft*
+- [The Museum of Other People — who owns history?](9b28cd4c-6504-4291-9c01-0a25dedcef57.md) · *ft*
+- [Madison Square Garden owner battles outcry over ‘dystopian’ blacklisting](7237ceb7-1112-4976-9847-5786fb7640be.md) · *ft*
+- [After hours with 10 Foot, London’s most notorious graffiti writer](45a184ee-b7d9-4c16-b1c2-71def32ccf98.md) · *ft*
+- [Markets’ dove-coloured glasses](b4971b29-292a-4a51-9f16-ce3049549e71.md) · *ft*
+- [Ukraine’s allies push IMF to approve $14bn-$16bn loan](b703023b-9f19-4647-9f0b-55aef10a9ed0.md) · *ft*
+- [How to survive the financial shocks of redundancy](863b71ed-f15b-48bc-9498-7b87d2bf7376.md) · *ft*
+- [Fed and ECB diverge as Lagarde tackles ‘alive and kicking’ inflation](6319f504-d468-4c06-a127-536a00c1b41f.md) · *ft*
+- [US jobs total surges by over half a million in January](c87e1805-c291-4a9f-a43a-f0f187ec9860.md) · *ft*
+- [EY considers handing retired US partners cut of proceeds from spin-off](47088498-50ca-405c-89ce-64cf0c98c6f3.md) · *ft*
+- [A Spell of Good Things — Ayọ̀bámi Adébáyọ̀’s heart-rending second novel](81c3bf97-73c6-494c-89fd-127a776a959c.md) · *ft*
+- [LDI: What happens now?](dd9ecef4-8881-42d2-bdb9-2f017bd286fe.md) · *alphaville* (markets)
+- [Proclamations and promises as the EU caravan rolls into Kyiv](d1180574-20c0-4795-b443-b46e275b0edd.md) · *ft*
+- [Heart of Darktrace](9abdd17a-b34b-4613-b299-fbf341e32d62.md) · *alphaville* (technology)
+- [Stephen Hough brings exquisite playing to Mompou’s Música callada — album review](7f2eb752-0a2f-4c9d-87d3-eab5e6007d65.md) · *ft*
+- [Five stars for Raye’s exhilarating debut My 21st Century Blues — album review](707dedeb-fb5a-4ad0-8c62-e2aece4d6339.md) · *ft*
+- [House museums #2: Musée Édith Piaf, Paris](84bda373-05a6-4b50-a817-86b4aa0321bb.md) · *ft*
+- [Auction hunter: the rare, the strange and the baffling](a978f8be-b70d-408d-9087-1fe5e54b9f2c.md) · *ft*
+- [Centre for British Photography opens with compelling show The English at Home — review](ce8d6ff4-5585-41bb-9d2e-a98c7fbbbd39.md) · *ft*
+- [Bill Gates is probed and baited in BBC interview with Amol Rajan — TV review](df77c2a4-7d12-45fd-ba51-0581378ab7a7.md) · *ft*
+- [FT Weekend Quiz: continental drift, pungi and Enya](ab98ea62-05cb-464b-8cb4-2c0ae171994d.md) · *ft*
+- [FT Weekend Magazine Crossword Number 625](eed38d59-58c0-4926-8499-42b4d4ea9334.md) · *ft*
+- [Big Tech groups disclose $10bn in charges from job culls and cost cutting](9daf27f6-dde7-40d8-b01d-33b70844aa69.md) · *technology*
+- [Bridge: A problem foreseen can be transformed into an advantage](872835ce-da04-4926-b64f-1b9d8ae3caad.md) · *ft*
+- [Rugby superstar Siya Kolisi: ‘I’ve got no ego at all’](3661ab1d-ef3d-4927-9d93-18be3720338c.md) · *ft*
+- [UK at risk of losing healthcare innovation race with European rivals, warns Sanofi boss](62b72543-8160-48e6-90bd-68771afeb19b.md) · *ft*
+- [For love or money: the hidden victims of financial abuse](4439b0e6-ed36-4a8a-859e-40a26c0e33e0.md) · *ft*
+- [Ford to return to Formula 1 with Red Bull deal after two-decade absence](931bde7e-fb64-4d99-aaf2-ce2797162198.md) · *ft*
+- [Big Tech ventures into AI’s uncharted territory](6e116745-bcb6-41fc-b2aa-76234b132e52.md) · *technology*
+- [Missing: the 2022 recession](93ebb4fc-b151-41eb-b79c-688dcd9967c2.md) · *alphaville*
+- [UK’s FTSE 100 share index beats 2018 peak to hit all-time high](7fb06673-bef4-42aa-907d-eea4b23f8ab2.md) · *markets* (equities)
+- [Google invests $300mn in artificial intelligence start-up Anthropic](583ead66-467c-4bd5-84d0-ed5df7b5bf9c.md) · *technology*
+- [UK asset management: falling markets fail to stem active decline](c2d68c0b-ca87-4e98-98f4-af8deb3dcb76.md) · *markets* (lex)
+- [Ruinart’s Frédéric Panaïotis: ‘VEP Chartreuse tastes like eternity’](d4cf86ee-bdc9-4340-865e-a258676b81b0.md) · *ft*
+- [How much of a threat are Chinese spy balloons?](84ca852e-8653-43ac-ae76-023f8829229c.md) · *technology*
+- [The Tate ruling is a victory against rubbernecking](b2c3f312-fec2-4005-b7fe-52988e489cba.md) · *ft*
+- [Swiss authorities open criminal probe into bank data breaches](bf6a8384-6d0b-4574-9b9c-764f0faaf4c0.md) · *ft*
+- [A defining moment for central banks](ce29840d-58e6-454f-9a73-0626ec0e9a73.md) · *ft-view*
+- [Ofgem ‘asleep at the wheel’ while suppliers fitted prepayment meters](5d16b27e-2766-4f10-baf3-f7d64c6a97a0.md) · *markets*
+- [The happy valleys of hepaticas](b33358f8-92e7-4202-8619-53bf1d9a7c07.md) · *ft*
+- [Letter: Building on the greenbelt is no cure for housing crisis](daf43389-4f30-479c-8d8b-0fd816f796fc.md) · *ft*
+- [The Adani affair: the fallout for Modi’s India](9840aa4e-3270-4f3b-abe4-3f6838a542d0.md) · *ft*
+- [Letter: Another reason men are comfortable in shorts](6e62b2fc-9dfa-411e-af3e-739ac07c6438.md) · *ft*
+- [Letter: Don’t gloat over Goldman](66db9837-b50e-4719-afc3-54e5a2d97246.md) · *ft*
+- [Australian battery group selected as preferred bidder for Britishvolt](652409bd-3cda-4663-9983-77039c4d627a.md) · *technology*
+- [Letter: Why so many South Africans feel let down by Ramaphosa](bbb50dae-09e0-493b-a37e-6f74f630157d.md) · *ft*
+- [Teachers’ strike lays bare the heartbreaking plight of schools](b1628f8b-8803-4620-b438-f09ae470f631.md) · *ft*
+- [Middle-class Britons are the ‘new vulnerable’, says Tyrie](c5ebcb99-8288-442c-be45-878e34d181e8.md) · *markets*

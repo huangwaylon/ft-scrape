@@ -1,6 +1,6 @@
 # 2022-12-11
 
-77 articles · [December 2022](../README.md)
+80 articles · [December 2022](../README.md)
 
 - [The punctured global bike boom could yet receive a boost](3925e1d0-a1cc-43a2-8022-5015b67d0b3e.md) · *ft*
 - [France through to World Cup semi-final after missed England penalty](98ed3d6e-dbc0-44f9-9b06-ba494d6a5272.md) · *ft*
@@ -60,13 +60,16 @@
 - [Live news updates from December 12: Von der Leyen to push for EU ethics body, Microsoft to take 4% LSE stake](60e701fa-453e-4948-b2dc-a9661ea5e695.md) · *ft*
 - [Live news updates from December 12: Von der Leyen to push for EU ethics body, Microsoft to take 4% LSE stake](697d6448-c1a7-46c8-8717-49345668164b.md) · *ft*
 - [Live news updates from December 12: Von der Leyen to push for EU ethics body, Microsoft to take 4% LSE stake](75778d3e-0beb-4745-95be-5fbc8fc6c107.md) · *ft*
+- [Live news updates from December 12: Von der Leyen to push for EU ethics body, Microsoft to take 4% LSE stake](7be548e5-35cb-448d-a7b6-04c85504cb61.md) · *ft*
 - [Live news updates from December 12: Von der Leyen to push for EU ethics body, Microsoft to take 4% LSE stake](93a2a2c4-821c-49c0-948f-eb946e7fc880.md) · *ft*
 - [Live news updates from December 12: Von der Leyen to push for EU ethics body, Microsoft to take 4% LSE stake](996c00a7-2b06-4093-a00e-1fb10bac84ef.md) · *ft*
+- [Live news updates from December 12: Von der Leyen to push for EU ethics body, Microsoft to take 4% LSE stake](9bd12c3b-9104-4de7-9a3a-e40db448655b.md) · *ft*
 - [Live news updates from December 12: Von der Leyen to push for EU ethics body, Microsoft to take 4% LSE stake](9d71c3ac-e502-4960-9adb-8ecf54388fce.md) · *ft*
 - [Live news updates from December 12: Von der Leyen to push for EU ethics body, Microsoft to take 4% LSE stake](a275626e-9da0-4ec9-b521-043037628dfd.md) · *ft*
 - [Live news updates from December 12: Von der Leyen to push for EU ethics body, Microsoft to take 4% LSE stake](acd6445e-3745-468f-ae5a-3a957383a433.md) · *ft*
 - [Live news updates from December 12: Von der Leyen to push for EU ethics body, Microsoft to take 4% LSE stake](ad9219db-afff-46e0-b825-69bfb95a4154.md) · *ft*
 - [Live news updates from December 12: Von der Leyen to push for EU ethics body, Microsoft to take 4% LSE stake](afe6af35-1301-4f06-9603-0edd1ef523a6.md) · *ft*
+- [Live news updates from December 12: Von der Leyen to push for EU ethics body, Microsoft to take 4% LSE stake](c174f870-a27f-454d-9296-0bd1bbca4199.md) · *ft*
 - [Live news updates from December 12: Von der Leyen to push for EU ethics body, Microsoft to take 4% LSE stake](c2d9ec48-c79e-4cd8-b15d-da7ad74fa302.md) · *ft*
 - [Live news updates from December 12: Von der Leyen to push for EU ethics body, Microsoft to take 4% LSE stake](c3a485be-cb45-4b13-a2e7-264c5a7b19f0.md) · *ft*
 - [Live news updates from December 12: Von der Leyen to push for EU ethics body, Microsoft to take 4% LSE stake](c5b87dec-1d7d-4e97-bd10-c0cf2cc65ed5.md) · *ft*

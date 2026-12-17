@@ -1,6 +1,6 @@
 # 2022-12-28
 
-51 articles · [December 2022](../README.md)
+52 articles · [December 2022](../README.md)
 
 - [FT Crossword: Number 17,290](b342f3f6-79a9-45c6-9546-69e98fe0f748.md) · *ft*
 - [Letter: Do public sector workers undervalue their pensions?](3a4ae782-654d-4699-a76c-3bf9c00a0ee0.md) · *martin-wolf*
@@ -52,4 +52,5 @@
 - [US to require negative Covid tests for air passengers from China](ab66734d-af9e-4f65-a724-e2994c25ad78.md) · *ft*
 - [Banks are cutting loans to UK oil and gas producers, says energy industry](2fd2fbd3-76f0-4935-9dc1-aa1e7b75022b.md) · *markets*
 - [FirstFT: Job cuts await staff at Goldman Sachs](02f3f623-1788-42b3-90b7-4e6d266625f7.md) · *ft*
+- [Ministers accused of Whitehall pay ploy](ec08b5a0-9954-49ad-9382-e4bc8f938e4f.md) · *ft*
 - [Behind the women billionaires: China receding on gender equality](756a5e98-e451-4c3a-9dc4-e8bb43d1c57b.md) · *ft*

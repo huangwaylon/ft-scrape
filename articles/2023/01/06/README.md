@@ -1,6 +1,6 @@
 # 2023-01-06
 
-104 articles · [January 2023](../README.md)
+120 articles · [January 2023](../README.md)
 
 - [FT Crossword: Number 17,298](bc98beeb-5bbc-49ec-8ca9-3f301eff04d3.md) · *ft*
 - [Letter: Why you shouldn’t call meetings for a Wednesday](9e1b244b-1dc3-4f33-a518-2d916208e1c4.md) · *ft*
@@ -12,17 +12,23 @@
 - [Taiwan plans domestic satellite champion to resist any China attack](07c6e48b-5068-4231-8dcf-fe15cb3d0478.md) · *technology*
 - [Eni calls for south-north energy axis between Europe and Africa](8f00aa32-de56-4c8c-b065-2544ba16a460.md) · *markets*
 - [Samsung profits fall 69% as demand for semiconductors slumps](7790591e-8105-4a57-92f3-6b672b5b88bf.md) · *technology*
+- [Why is falling inflation unlikely to deter the ECB from more rate rises?](dc2b00ff-b7bb-4c2a-af44-ee08ab695ff4.md) · *ft*
 - [HMRC inheritance tax clawbacks rise to £326mn](74312cc4-fbe3-40e4-a935-68ce77d67d14.md) · *ft*
 - [The seven types of email you should never, ever send](5700be75-fc70-4cf3-ab69-e4fdd3c5ae74.md) · *ft*
+- [US jobs growth slows as Fed tightening takes effect](aca45a96-8923-445b-b91a-0b81e093b1cd.md) · *ft*
 - [Whatever happened to Google Search?](228af985-7bf2-4efd-ad73-ae11d1623a58.md) · *technology*
 - [A Moscow diary: fear, loathing and deep denial](fb2186cc-d61d-47f0-8886-abd94c27df96.md) · *ft*
 - [The West Village warehouse reborn as an airy cultural space](ff445dcf-6837-479d-a0c3-b086bf180046.md) · *ft*
 - [Can Swiss industrial group ABB gear up for growth?](2b1c25b2-2908-431f-a190-d4faa7f38687.md) · *ft*
 - [Where’s the elusive productivity boost?](086af93f-2d08-4271-824a-42d614d39d8f.md) · *ft*
+- [The Whitney Museum’s show of Puerto Rican art after Hurricane Maria is searing, angry and mournful](40dafc90-d09c-4cdf-aeeb-67bfc14b173d.md) · *ft*
 - [Perennial threats to library funding stunt our great cities](51899218-1ed3-4bbe-9d7c-6a9f739911cf.md) · *ft*
+- [TSB slashes mortgage rates by up to 1.3 percentage points](a5c50f32-1188-4f13-8939-06a40c0904e5.md) · *ft*
 - [Ruchir Sharma’s investor guide to 2023: from peak dollar to better TV](3e040c2c-f7e4-4121-9dfe-7ba5732707f7.md) · *markets*
 - [A pharma partnership that brought a breakthrough in breast cancer](37edd17b-145c-42ef-a725-c16c4f8861b0.md) · *ft*
 - [Crypto bank’s ‘crisis of confidence’](258dedb9-212d-42c7-90f0-c57ec447287a.md) · *ft*
+- [The secret lives of MI6’s women spies](a9d6a808-8a00-4953-b0e3-fc96aa56c7fd.md) · *ft*
+- [Why Scholz abandoned his long-held refusal to send heavy weapons to Ukraine](ea826b42-9fd7-4610-af8d-dd2979ce4e39.md) · *ft*
 - [The secret lives of MI6’s women spies](422247dc-4e02-4772-a96c-4ccfd35b805a.md) · *ft*
 - [Will QT end early?](9beb79d1-04f2-4a7e-b436-65777f77060d.md) · *unhedged* (markets)
 - [Covid chaos in China and a new Swiss haven](8091e85c-3a3b-42c4-85dd-6749ca02d6d0.md) · *technology*
@@ -31,6 +37,8 @@
 - [Further reading](2e0f7357-7cae-4cf0-b352-324315a9550b.md) · *alphaville*
 - [UK house prices fall for fourth consecutive month](134d164e-813c-44b2-b360-df9652c12c53.md) · *ft*
 - [It’s Kenny G’s world](49cff18f-2472-4d53-9665-7b40ae584e79.md) · *alphaville*
+- [Shell expects $2.4bn hit from UK and EU windfall taxes](def77ebb-3c73-4d9e-8b70-dc92c70c2200.md) · *markets*
+- [Yuzu kosho – the ultimate flavour enhancer](a27742e0-b4bb-4566-a7b0-ad5d33a6d2c7.md) · *ft*
 - [How equine-assisted therapy guided me through grief](be2c0736-f266-4422-9d0f-a3629b6cf254.md) · *ft*
 - [How to sex it](a82353bd-7955-484a-b5d5-e83fb3a19c35.md) · *ft*
 - [Labour’s row over tuition fees kicks off its year of internal battles](223b2f4d-cb1a-4ac5-b7f9-1e0020faa283.md) · *ft*
@@ -43,16 +51,22 @@
 - [Rachel Scott’s house full of woven wonders](1c2edfe9-95ce-4922-82d0-4c3f0ded3068.md) · *ft*
 - [Auction hunter: under the hammer and over my budget](35c345d2-c676-47bf-bf32-1165c808b4b8.md) · *ft*
 - [Why Fido is not a wolf in dog’s clothing](05a300e1-69d2-4143-8a80-a667ec850d12.md) · *ft*
+- [Vista Chinesa by Tatiana Salem Levy — living to tell the tale](ab665481-ef11-4852-b379-ea848085b50d.md) · *ft*
 - [Postcard from Gran Canaria: a ‘gastronomic explosion’ on the holiday island](67c65c33-4b97-4611-a294-123a9eeff704.md) · *ft*
+- [As a teaching assistant, my job is invisible, vital and often joyful](b3952b5b-5d78-4f60-93e1-e22e0e0f0d72.md) · *ft*
 - [London leaseholders win rare victory in battle over service charges](e13979c0-86d6-4c7a-badb-1a360da9f43e.md) · *ft*
 - [Madcap Stonehouse scandal exposes 1970s banking’s corruptible underbelly](6a2925e7-0cd8-44aa-a7ab-35882455131c.md) · *ft*
 - [Modern alchemists: the furniture makers to watch in 2023](651f5dc6-bb5a-48ae-9f31-9a024ad68eea.md) · *ft*
 - [The business case for happy employees](7ffa3b45-4e4b-4bca-8a47-6d751341996b.md) · *markets* (equities)
 - [FT Weekend Quiz solutions](5b46a21d-9eda-474c-bfcf-8b963f7c6d6d.md) · *ft*
+- [Lessons from last year’s gardening roller-coaster ride](d5e709db-1439-4479-9883-e33304067c81.md) · *ft*
 - [FT Weekend Quiz: ‘Animal Farm’, Jay-Z and the Royal Air Force](0a21be09-27c7-49de-bea8-789bcefeff25.md) · *ft*
+- [FT Weekend Magazine Crossword Number 621](fd1ba81e-3aa5-4c65-aa37-8ea70cabcc1f.md) · *ft*
 - [Rishi Sunak proposes talks with UK union leaders in effort to halt strikes](901e383f-b445-454d-8c06-688c62a073eb.md) · *ft*
 - [Rishi Sunak to unveil new energy support scheme for UK businesses](9f1a9af9-c3a5-457d-a51f-86e04be75a59.md) · *ft*
 - [Barbara Kingsolver: ‘Everyone has friends impacted by the opioid crisis’](9a0f18ca-2dd5-470a-a978-d7a7a166c999.md) · *ft*
+- [The dull, high-risk business of yield farming among the European telcos](b0c948e0-9488-4fa9-a54a-3a4e759a3e02.md) · *alphaville*
+- [The Shards — essence of Bret Easton Ellis](f5fd262e-5f43-4e7f-8d8e-8a8f7bba6585.md) · *ft*
 - [New year, new crypto ‘shake out’](1081a584-3e86-4a65-bb31-cc5dc7098e7e.md) · *markets*
 - [Bloodbath Nation — Paul Auster’s polemic on a gun-crazed US](4b42930c-7c7f-4757-82ca-09d6ff9a8e1c.md) · *ft*
 - [Crypto exchange Huobi to cut 20% of its staff as ‘bear market’ strikes](9cdf23ba-8e0a-480e-a5ec-e36297389808.md) · *markets*
@@ -83,10 +97,12 @@
 - [The battering of Brand Windsor](6db67661-0fce-41aa-9812-038d6c0dd35d.md) · *ft-view*
 - [Prince Harry faces British backlash over tell-all royal memoir](6f411c19-409f-43f1-8d5e-712a0e990df4.md) · *ft*
 - [Correction: Twitter subscriptions](3ec35995-3ce8-463d-a315-201ff22d3b8e.md) · *ft*
+- [McDonald’s to up pace of restaurant openings and hold ‘tough’ talks on staffing](a4b8d969-d77c-43fe-baa9-75bd8cc70ec4.md) · *ft*
 - [US approves Alzheimer’s drug that slows rate of cognitive decline](0e9f7ce6-9dc9-4eb7-ae19-4e82f88e24cb.md) · *ft*
 - [Letter: Living in Vienna, it’s the hinterland you appreciate](94527f9c-0e4b-4746-8ea1-675ee7b39a16.md) · *ft*
 - [Letter: The contraptions aesthetes prefer to keep out of sight](824aab7c-fa0b-491d-b7a0-c8300dd3a0f4.md) · *ft*
 - [Letter: Milton Keynes pioneered ideas of urban liveability](af41170f-24f3-4489-b5b0-390775ed3af1.md) · *ft*
+- [Letter: Glorious corrective strikes a chord with this reader](a3a8b80e-29a4-4e37-9708-8abcdb34131c.md) · *ft*
 - [Letter: Your article unleashed a yearning for the mountains](370ff86d-95fe-48ce-a606-0fb6b2adbb5a.md) · *ft*
 - [Letter: Leave rates to the market, not fumbling central banks](711e4fa0-6fc5-4d75-b131-b21508c0dfb4.md) · *ft*
 - [Letter: Who needs miners’ strikes, IRA bombs, and race riots?](263e99e5-3a07-4fc9-98e9-ead3b2eee862.md) · *ft*

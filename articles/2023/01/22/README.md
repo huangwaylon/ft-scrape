@@ -1,28 +1,64 @@
 # 2023-01-22
 
-24 articles · [January 2023](../README.md)
+60 articles · [January 2023](../README.md)
 
+- [All bets are off on Japan’s sports gambling craze](f67c0771-1114-4c6f-9887-083d1b4d8e7f.md) · *ft*
+- [India plots digital diplomacy push during G20 presidency](46760429-a246-4dca-892f-d9a627ea80d7.md) · *ft*
 - [North Korean drone incursion rattles nerves in Seoul over air defences](4fb6a3b0-fea7-4f67-9a6d-bc359c62b5a2.md) · *ft*
 - [Japan’s wage watershed raises economic hopes](bf047712-a597-4634-8de5-f2d789fcec37.md) · *ft*
 - [US authorities find more classified documents at Biden home](aa95e278-8f95-4933-9cb9-2b00cabd412a.md) · *ft*
+- [Five industrial landmarks turned chic hotels](72b69d98-2ff2-48f5-a90f-b0fcd9c02420.md) · *ft*
 - [Forget the central business district](a2d83c32-1c25-4562-8f85-38fabb2b2a0e.md) · *ft*
+- [Cosmetics group Natura embarks on makeover](507aeaf4-75cf-4b11-8bd3-3c60f08973fa.md) · *ft*
 - [Can you predict the year ahead better than superforecasters?](d1172b27-ec24-4c2d-b18e-230d2bfc8fda.md) · *ft*
+- [The rebirth of Notre-Dame: from ashes of lead to ‘symbol of hope’](725ec49e-3977-4cbd-9bc8-9c3ab802879e.md) · *ft*
 - [Pandemic-hit Rolls-Royce hopes for clearer skies as new boss takes helm](9e2924d9-622f-4e60-a5d1-5dfd65ed3671.md) · *ft*
+- [RSK’s Alan Ryder on how to manage rapid expansion](f685282b-ebc5-4b0b-9fe2-c864daa5ddfb.md) · *ft*
 - [Can Big Tech make livestreams safe?](5280535a-4dd5-482d-ad0d-730e47354d4a.md) · *technology*
+- [Dutch government aims to close Europe’s largest gasfield this year](b83066c3-faa6-4654-a8d1-05d2e76f2f39.md) · *markets*
+- [Brazil and Argentina to start preparations for a common currency](5347d263-7f24-4966-8da4-79485d1287b4.md) · *markets*
+- [Visitor attractions: tweaking prices to exploit the fear of missing out](3b04fa92-9f66-4415-9788-dc28a2fbc8c3.md) · *lex*
+- [China celebrates lunar new year as Covid infections hit 80%](50de38e2-b2ae-41ab-b9ab-8d07d009d8a8.md) · *ft*
+- [US warns overdose crisis will spread overseas without action from China](1c3ec359-9799-4217-a7c8-4f842eefcd16.md) · *ft*
+- [Deadly protests spread in Peru: ‘We will be here until Boluarte resigns’](2ee1a6a8-e66c-4e20-a2fb-129709f84db3.md) · *ft*
+- [The EU and US must find common ground on subsidies](a6220fd9-f15b-45e0-add6-3690af0d50d8.md) · *ft-view*
+- [Sweden’s Nato application imperilled after Koran burnt outside Turkish embassy](638a8c10-a184-47b7-9f60-e54f1623879f.md) · *ft*
+- [Eurozone can beat inflation while keeping markets stable](9249f729-f3d2-4391-a286-bca85f455576.md) · *markets*
+- [Putin is launching an assault on the last vestiges of Soviet identity](c24ebf22-9d81-4b2f-bb1b-0f880afdfcde.md) · *ft*
+- [Labour calls for urgent probe into BBC chair’s link in Boris Johnson loan guarantee](e42e1314-2755-4bc5-8842-99d8e6881b10.md) · *ft*
 - [Emmanuel Macron and Olaf Scholz meet in bid to improve strained relations](74d9fa2f-b592-4c1b-a14f-43b708661c03.md) · *ft*
+- [Are train drivers going to prolong the UK rail strikes?](1e96a898-c9a4-4a52-a43e-17a526296dc5.md) · *ft*
 - [The dangers of magical thinking on health policy](602fa4cc-8de9-456c-88b7-480265c911a0.md) · *martin-wolf*
+- [Will US growth have slowed in the fourth quarter of 2022?](1e40a7b3-a481-425e-9f3d-656436bcf4a8.md) · *markets*
 - [Eurozone set to avoid recession this year as economists’ gloom lifts](47082456-0538-4490-855a-bc4589b6b30d.md) · *ft*
 - [Suspected Los Angeles gunman takes own life after 10 killed at dance hall](16a5b2c9-7a39-4da3-9c74-231a7df578ef.md) · *ft*
+- [Happy 30th birthday to the ETF*](e76d3efd-08ee-42b6-b051-07b9fdcc0f41.md) · *alphaville* (markets)
 - [UniCredit chief Andrea Orcel slashes bill for consultants](ab393540-823f-4b8d-9dc2-7dfc14b4a6ab.md) · *ft*
 - [Week Ahead: Nigeria’s $11bn lawsuit comes to court in London](5fc76c78-43cd-4efd-91e4-604253dde199.md) · *ft*
 - [National Grid to pay customers to cut power as freezing weather bites UK](880ed0f9-5ff8-4e8c-bdae-1973b3da6cd5.md) · *ft*
+- [FirstFT: Citadel sets new record](25df05f0-737c-42e9-b515-b9403e602424.md) · *markets*
 - [China’s drug-pricing policy impedes biotech profits](be0c2ec4-f0c3-411c-81d0-86d20058722c.md) · *ft*
 - [Joe Biden set to appoint Jeff Zients as White House chief of staff](91527147-b939-4099-8cf5-68dee341f693.md) · *ft*
+- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](03a2ac03-d7ea-4e29-9df6-a904cdc0a9cc.md) · *ft*
 - [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](05d80aeb-b14f-4e9e-8eea-2f647498e3c3.md) · *ft*
+- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](0affdc00-9d17-4d21-b948-7df6fbf2d28e.md) · *ft*
+- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](0c4bfd11-10d8-400d-8fb6-323061e3f26c.md) · *ft*
+- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](21a137fc-bfdd-4779-8ec1-ff70bb9a649d.md) · *ft*
 - [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](21cf1640-efab-4a8d-b545-a70e6fd142a2.md) · *ft*
+- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](23ad5cf5-7237-4cf5-877a-f3b111dbd926.md) · *ft*
 - [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](525395ea-5c16-4a4d-8256-b23eb27c39c0.md) · *ft*
+- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](5b7e7688-a85f-486d-bb9e-f407bbc1aefa.md) · *ft*
+- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](6e7d6a5a-9c9c-4993-8cc4-083067e10f73.md) · *ft*
+- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](924409d7-a935-4fe6-bc66-28e16ee2ab72.md) · *ft*
+- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](979fa016-18da-47bd-a98b-f9bf2650d621.md) · *ft*
 - [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](98eb167a-30eb-4ed1-91f5-81048ea7cd44.md) · *ft*
 - [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](b3c79e1e-2385-40df-8141-c06ec3b0164d.md) · *ft*
+- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](c24d778c-407b-4ce7-b685-6502bf3d67c2.md) · *ft*
+- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](e497e189-fdd1-4660-9a41-b1221789dd43.md) · *ft*
+- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](e53775f6-573c-49b2-be56-c2b620d83956.md) · *ft*
+- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](ea3b2826-eff3-44a3-8cb4-303e6fd42ea5.md) · *ft*
 - [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](eda0b1e4-f5f8-4d2c-ad51-d8fae51a5b51.md) · *ft*
 - [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](ee287e13-9039-40ee-a7b9-7258648abbc2.md) · *ft*
 - [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](ee385530-31e4-4444-8906-8d762b48b4d0.md) · *ft*
+- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](f3047144-cd7b-49c4-ae24-b1e0a6d99de8.md) · *ft*
+- [Live news updates from January 23: Microsoft invests in OpenAI, Sunak urged to join NHS talks](ffd2bee4-4d87-4041-9719-86ee847212ab.md) · *ft*

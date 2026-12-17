@@ -1,6 +1,6 @@
 # 2022-12-04
 
-82 articles · [December 2022](../README.md)
+83 articles · [December 2022](../README.md)
 
 - [Is Fomo the new greed when it comes to investing?](39e7b887-54d2-4007-9180-24366c83561d.md) · *markets* (technology)
 - [Posco chief warns strong dollar is dragging down profits](b4573496-baaf-4592-b9b5-de194a629f84.md) · *markets*
@@ -49,6 +49,7 @@
 - [Labour to set out plans for devolving UK economic powers](b3351cb1-85f5-4f5c-9e5a-e946507dbad1.md) · *ft*
 - [World Cup: Ruthless England get job done against Senegal](734184d8-1fc1-4aac-9ac2-c5ebed38b27d.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](0d2d0c0c-a863-4db0-bb93-3eb715340f99.md) · *ft*
+- [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](11fe2551-1c62-4228-b3b6-7e78a2748990.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](18e17478-819b-4719-99ea-99f9391b925d.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](26df28bd-9424-4bd2-bbd5-7c6ac649eeb4.md) · *ft*
 - [Live news updates from December 5: Moscow rejects oil price cap, US stocks drop on hot services data](31ec037d-314a-45f8-b24d-1004f327f6c9.md) · *ft*

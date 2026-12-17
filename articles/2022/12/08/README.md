@@ -1,12 +1,13 @@
 # 2022-12-08
 
-138 articles · [December 2022](../README.md)
+146 articles · [December 2022](../README.md)
 
 - [Letter: Why Ukraine should be wary of negotiations](fbf93cd2-d947-4856-b4c8-5a13a7b31256.md) · *ft*
 - [FT Crossword: Number 17,272](043b0535-d484-4bc0-9f9c-fa164a399cd2.md) · *ft*
 - [Letter: Zahawi’s comments show an ignorance of history](e20aaaac-bee8-4c81-a493-f6e50a003fc2.md) · *ft*
 - [Letter: Britain derives its freedom from English common law](7d1c6020-c162-4d53-8569-a3be3bcd0652.md) · *ft*
 - [Letter: Ghana’s plan to swap gold for oil has implications for the dollar](403e39de-dace-4266-a525-5a36185faa82.md) · *ft*
+- [England’s chief medical officer leads new drive to cut air pollution](b52b1c5d-d902-4009-abb6-e82eba5972d9.md) · *ft*
 - [Fosun-owned Lanvin’s future hangs by a thread](fd6ec3b0-95ef-4bd4-bca7-0605dcd4aa30.md) · *ft*
 - [‘What’s the point of buying?’ China’s property woes push young to rent](f737dd05-26ed-452f-8acf-b16139fcea3d.md) · *ft*
 - [UK bank hubs offer lifeline to those struggling in a cashless society](2db87e56-8a45-4dc2-8f3b-227cf4902ca4.md) · *ft*
@@ -29,15 +30,18 @@
 - [Council reviewed £202mn ‘loan to THG’ but lent to ecommerce group’s founder instead](dc9cc06f-367a-4bb1-9c98-4e2baff5ed69.md) · *ft*
 - [UK businesses turn to employee-ownership at record rates](27e25bf9-e1a0-445d-aa90-339eacb0c686.md) · *ft*
 - [Heavy selling of European equity ETFs reverses 2021 inflows](7b783262-2f4f-4260-9ca9-37ea0a12a776.md) · *markets* (equities)
+- [The mysterious disappearance of Kiwi shoe polish](c8cd454c-2cfd-4c9e-a29f-9e9dd20bdd90.md) · *ft*
 - [World Cup 2022 in charts: how football is changing](a7c29bcc-3ce3-4825-953e-b3232db83e5a.md) · *ft*
 - [Auction sales slide in Hong Kong](7b55f8a4-871f-4497-a801-b033e2966ffa.md) · *ft*
 - [Is there no shame anymore?](d146bc7d-b3b4-4074-8235-b228ae194d85.md) · *markets*
 - [Political turmoil in Peru](536f3a88-73a4-4a11-a21d-762588b55d04.md) · *ft*
+- [Bond market points to Fed standing firm in battle against inflation](95854259-a3dd-4c65-bd31-bf9d9802c4a1.md) · *markets*
 - [BT pension scheme warns it may need ‘support’ from company](087f551a-793b-4b20-8f8d-5b49a3b2e5d2.md) · *markets*
 - [Bluebell puts a target on Larry Fink’s back](60a13400-2f1f-45ad-b1ed-19e4442515c1.md) · *ft*
 - [Big cities drive half of global economic growth](24dbcc0f-7974-48d7-9824-ab86b58a3a29.md) · *ft*
 - [How threatened is Australia by the rise of China?](c00b0fb1-b8e8-4c9a-a01f-635444e81d4f.md) · *ft*
 - [Hungary challenges EU to a game of chicken, again](05d0c1e5-1e53-4d8c-9867-9a7fd2760392.md) · *ft*
+- [TSMC’s US push and chaos at ‘iPhone city’](cac1019b-9775-4d5e-b707-5b43242f6bff.md) · *technology*
 - [Unions’ inflation warning?](96a5dba9-da0b-4af9-a7cc-94636ad98698.md) · *unhedged*
 - [Beijing running out of fever medication as Covid outbreak spreads](b44b2a11-9a8e-4676-9fce-ed2d33dc502a.md) · *ft*
 - [Global regulator calls for ‘urgent action’ on clearing houses and insurers](ffc51ab8-5503-4d25-864c-b82bbe2eb1a8.md) · *markets*
@@ -45,6 +49,8 @@
 - [Further reading](cf676008-d77b-4f6a-93d7-e5466d724754.md) · *alphaville*
 - [Tory party is nowhere near ‘peak retirement’](786beda5-ddb7-4408-b420-4e12bcc34705.md) · *ft*
 - [US stocks move higher as investors weigh slowdown risks](76f844f6-7458-48cc-b297-2d2bb8c5f4f3.md) · *markets* (equities)
+- [Systemic inflation drivers (and what to do about them)](a7db7285-ac15-40a6-83c7-ff92295d7b68.md) · *alphaville*
+- [Jack Ma quits as head of leading China business group](c3f0c697-4754-4510-bc00-26940e0b149f.md) · *ft*
 - [Where next for Europe’s industry?](ab5ea968-d725-422e-97ec-f9f5fcb7a40c.md) · *ft*
 - [The robo-cot with a heart](477cd16a-3e5a-4ce4-a34a-fa08eaf02e7b.md) · *technology*
 - [Iran executes 23-year-old protester](42eda2bb-93dc-47c5-9b51-88eeb9941380.md) · *ft*
@@ -60,6 +66,7 @@
 - [Fred Again brings old-school rave up to date at Brixton Academy](0ba1570b-0be3-46ed-af8e-fcfd82201e0c.md) · *ft*
 - [Xi Jinping hails ‘new era’ in China-Saudi Arabia relations](a3ad8e0c-d8e5-4fb3-b3af-39320ecf6b0d.md) · *ft*
 - [Russia frees US basketball star Brittney Griner in prisoner swap for arms dealer](a018bf5c-bd75-4f2f-97aa-a03fbedfdd23.md) · *ft*
+- [MPs call for inquiry into UK sex worker safety](aae3704e-9a8b-426b-8851-c505fc4e8748.md) · *ft*
 - [Neuralgia clashes with exceptionalism in Northern Ireland](8e158e6f-4209-424f-9381-4e3a4eec434b.md) · *ft*
 - [ExxonMobil announces $50bn buyback despite political backlash](cd0c06c6-45f0-4b40-b206-47284176ed48.md) · *markets* (equities)
 - [Little America Season 2 review — idiosyncratic stories of immigrant life](681d117f-b8c7-4d2f-a38c-4e94864abf70.md) · *ft*
@@ -93,6 +100,7 @@
 - [ExxonMobil: oil major is right to focus on pumping shareholder returns](e7e944e4-b705-4b4d-b5c8-4cabf9d1d941.md) · *markets* (lex)
 - [Croatia gets EU approval to enter border-free Schengen zone](5c46bcbb-7b1b-4e4b-827e-a9bc5dda5949.md) · *ft*
 - [Peru’s ousted president appears in court after being charged with rebellion](2057b224-7f84-4fd3-a0ad-9cd022f143f7.md) · *ft*
+- [UK household spending trails industrialised world as cost of living bites](a4efae63-8319-4a61-9547-bfda592bbbbb.md) · *ft*
 - [Reports on alleged corruption in Unite union handed over to police](9abfd8a8-30bf-4087-b264-c70f91f68fc3.md) · *ft*
 - [Inquiry hears of postmaster compensation struggles](98a5c7e2-ffa7-4e04-a508-662970c3d280.md) · *ft*
 - [FTC sues to block Microsoft’s $75bn acquisition of Activision Blizzard](c5a15ebc-4e4f-41b2-bcbe-9b8705cf8c37.md) · *technology*

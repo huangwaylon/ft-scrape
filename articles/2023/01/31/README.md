@@ -1,30 +1,74 @@
 # 2023-01-31
 
-26 articles · [January 2023](../README.md)
+70 articles · [January 2023](../README.md)
 
+- [FT Crossword: Number 17,320](3b6a17c5-ca24-4bb4-b99c-981cd319fbd8.md) · *ft*
+- [UK airlines will be forced to ‘use or lose’ airport slots](5d576259-2767-42bf-8f2a-f8507087a9c9.md) · *ft*
+- [Letter: Britain needs fairer and more sustainable student funding](2e58ea57-ad58-4626-ae1f-8d8aaf736848.md) · *ft*
+- [Nadhim Zahawi sacked in offshore tax row](43202ce4-34f8-496d-a31f-74bb3a36c408.md) · *ft*
+- [IMF raises growth forecasts as China reopens and gas prices fall](043e6c32-0da4-45ba-8c5c-89f53198d7f1.md) · *ft*
 - [UK green industries fear threat from US climate incentives bill](77d3100b-2c43-4896-9b0b-eeef2d24fc46.md) · *ft*
+- [Could you really replace Jeremy Hunt with ChatGPT?](972a5b39-80c4-4613-8aff-dc34c2a506a3.md) · *technology*
+- [Renault and Nissan reach a deal to save alliance](96448361-00cd-4811-8f84-650764fca964.md) · *ft*
+- [The kids are alright after all](c1ac0d9c-0b65-4d7e-9c88-2175d9495841.md) · *ft*
 - [Simon Case: can the head of Britain’s civil service survive?](02ee2e1b-c16c-4623-a5ff-3ed19b07c5c4.md) · *ft*
+- [Too late to pull out now](31d3176d-b2a2-4915-8f37-b74af1691fc8.md) · *alphaville*
+- [The valuation reset rippling through markets](f17bfe4e-d7c7-4105-bc65-7bbdc99de83e.md) · *markets* (equities)
+- [‘Hybrid identities’: why Germany is updating its citizenship rules](9c3782ef-4ae0-4294-8be5-49d37c4867e1.md) · *ft*
+- [US jobs boom in the ‘busiest spot in the busiest oilfield’](ce6d6cb3-d9bc-4571-b0a3-714f95599a10.md) · *markets*
 - [Britishvolt founder to bid for bankrupt battery start-up](2f343513-d7c8-4087-bc9d-c2f8fced3262.md) · *technology*
+- [Hindenburg vs Adani: investors will pick sides](e1b4fc5d-64e8-4884-911c-e218d90b5cd0.md) · *ft*
 - [Why the EU goes to Kyiv with no deal on how to prosecute war crimes](52f2d3bb-812c-45a8-a6f0-d7c6fe0395fc.md) · *ft*
+- [Further reading](87b93a2b-2dd6-4c8b-9a6d-0d79e322a31c.md) · *alphaville*
 - [Eurozone avoids recession as economy expands in fourth quarter](004faaeb-52d2-4b93-aaf7-01b5a9531a90.md) · *ft*
 - [US stocks await Fed decision after strong gains in January](76f01dcb-7a17-4d5d-908e-11bf3ae6ddcd.md) · *markets* (equities)
+- [How to make the BBC a fair arena for UK election fight](67c1dff2-1637-4adb-9f89-afb64c9373e3.md) · *ft*
+- [Why Nissan and Renault’s attempt to reset alliance might herald divorce](2771321b-c8d2-4aeb-92d5-12a138533e81.md) · *ft*
+- [UniCredit raises shareholder payouts by 40% after record profit](35a1fad5-ceea-4c23-95cb-88fc201c661f.md) · *ft*
 - [Norway’s $1.3tn oil fund bounces back after worst year since 2008](69f912e1-4edd-45b7-81c8-2b797072f107.md) · *ft*
+- [Blockbuster AbbVie drug Humira to face competition in US for first time](2a576979-5ec9-4511-8634-08e5731d9f10.md) · *ft*
 - [KPMG partner pay climbs as hot deals market overshadows fines](3fc6ab8e-6b96-4ddf-8415-2179efbf947e.md) · *ft*
+- [J&J: court stops the music for the ‘Texas two-step’](414859e8-fe64-401b-aea4-e08075e0c04e.md) · *lex*
+- [Ask a Stylist: outfits to fall for on Valentine’s Day](bec05eb6-afba-40f1-9bab-3ccce35ed31e.md) · *ft*
+- [Tokyo Disneyland: a kingdom magically immune to Peltz belts](58f305bf-84ca-4fe2-9c1e-98983ae7ccda.md) · *lex*
+- [When showing shortage in partner’s suit is essential for reaching slam](b351f7d2-8f7f-4382-8acf-704ef4612e6b.md) · *ft*
 - [Conservatives are too keen on money to win the culture war](6f84ddaf-bc49-4f28-a423-5d0085980646.md) · *ft*
+- [General Motors invests $650mn in US lithium mine to secure EV battery materials](84840136-d46f-42ff-8b47-3852cb6d8634.md) · *ft*
 - [Surge pricing: algos lift margins and challenge trust busters](4855f64a-3ddb-4f14-ab6e-de6eeeb44962.md) · *lex*
 - [Anish Giri wins at Tata Steel Wijk aan Zee as Magnus Carlsen’s late rally falls short](4f4e22d7-8db3-44e5-8240-5147d8fdd9e8.md) · *ft*
+- [Dead as a dodo? The unsettling bid to bring back extinct species](747f4176-5b63-4103-a5ec-3fb8af4a77db.md) · *ft*
 - [Death toll in Pakistan mosque bombing rises to more than 100](27b97513-d1bc-4751-938a-678de6c6af71.md) · *ft*
+- [Crypto lender Celsius misused customer funds for years, examiner finds](0f2c97de-9c71-4e0c-8848-b5d25eb96599.md) · *markets*
 - [Police chiefs apologise for ‘profound failings’ over Hillsborough disaster](3e88d3a2-6c40-441e-ae9f-736e6a5637ab.md) · *ft*
+- [US says Russia is not complying with New Start nuclear arms treaty](e52ff4e2-9a16-439e-8e00-154a0e40b77f.md) · *ft*
+- [Geely to float arm of carmaker Lotus via $5.4bn deal with Spac vehicle](145914b7-4fbd-47c9-8eb6-f11db6795dbc.md) · *ft*
+- [Hindenburg vs Adani: claim and counterclaim](aa626668-5b7f-4697-9ef0-ba9b2bff5155.md) · *ft*
+- [Nato’s weapons stockpiles need urgent replenishment](55b7ba35-6beb-4775-a97b-4e34d8294438.md) · *ft-view* (technology)
 - [Elliott takes stake in phone mast group Vantage ahead of possible delisting](7e6f1ebe-8aea-4c66-968e-1f10c44abbed.md) · *ft*
+- [UK braced for biggest strike day since 2011 as ministers resist pay rises](f89e0153-5fb9-499f-a7c9-0e0847300a0c.md) · *ft*
 - [Is the IMF right about the UK economy?](7a65901e-1eaa-424b-a96f-ec847cae503d.md) · *ft*
 - [Perella Weinberg banker tied to insider trading probe found dead](6267248b-2051-43a4-b37a-194a8f8ebcc4.md) · *markets*
+- [UK pushes ahead with plans to bring crypto under mainstream regulation](af79c6f8-1696-4c3f-b0f7-4d85a39adebc.md) · *markets*
+- [Correction: Sam Blyth](a6d6af55-649e-4e8f-8ad2-5787058785c9.md) · *ft*
+- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](1a422778-f0c7-4442-96f6-fd2ee0fdefb0.md) · *ft*
 - [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](200e5efd-6f38-4cc4-b1bd-371471e18f20.md) · *ft*
 - [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](2802b248-38dd-4a61-a79e-bff8d1560890.md) · *ft*
+- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](30d88390-02f5-45a1-b560-473d6ebc2517.md) · *ft*
 - [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](43133a6a-414f-410f-aeb0-e24d75f9a272.md) · *ft*
+- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](4412c478-6699-4e0d-b3d8-fc594e1d138e.md) · *ft*
 - [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](4d809f18-8c4a-4297-bf97-6347c0aef62c.md) · *ft*
 - [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](52c69266-33dc-4ec3-bf3c-2fe6f1f9a8de.md) · *ft*
+- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](577ac735-941d-4aff-ba81-5c4bffd0948a.md) · *ft*
 - [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](5926664a-f8b2-477c-ae87-62d60e433303.md) · *ft*
+- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](65183fc9-e90c-45b0-a747-7cfce58960bc.md) · *ft*
 - [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](7147bee5-5361-46ee-8aa8-021c6ddfd294.md) · *ft*
 - [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](727a84c6-51b2-4cc8-abc0-8ff861340c9d.md) · *ft*
 - [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](7d497ad1-c486-4394-91f7-e9a70e785600.md) · *ft*
+- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](a47a27f0-a3bf-4e98-bef2-b6d381c6572a.md) · *ft*
 - [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](a8e282fd-08a4-4b85-8317-95bcfd92f904.md) · *ft*
+- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](abb04852-b6fc-42e1-ae42-00df18b3eb85.md) · *ft*
+- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](ae016133-cc0d-4fe7-9694-311385d4a3a0.md) · *ft*
+- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](af3fca2c-bab3-456a-81fb-31de319535a9.md) · *ft*
+- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](b7e3ee8a-ee54-4be7-b3e7-5d3b785359fc.md) · *ft*
+- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](c21b5614-5784-43ab-adc0-bd8b03a265cf.md) · *ft*
+- [Live news updates from February 1: Fed lifts rates 0.25 points, Eurozone inflation slows sharply](e33fc3c4-bbe7-45ee-8fc4-3ea29fa36851.md) · *ft*

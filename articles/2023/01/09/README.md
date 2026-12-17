@@ -1,12 +1,14 @@
 # 2023-01-09
 
-104 articles · [January 2023](../README.md)
+137 articles · [January 2023](../README.md)
 
 - [Letter: The office ‘meeting bloat’ has a simple solution](c317ba4a-dd6c-4153-b16b-ff9de7eaf296.md) · *ft*
 - [Letter: Taiwan ‘has never been a part of communist China’](ecc8162c-7cbf-451d-b5be-e9667ad9b6c2.md) · *ft*
 - [Letter: Cryptos serve useful social role, particularly in EMs](32f5d50a-8c0f-4a8b-a616-8a2623430c83.md) · *ft*
 - [FT Crossword: Number 17,300](9a79bcb9-0231-417f-a1a1-dab06b4c65f0.md) · *ft*
+- [Letter: How to stop Sturgeon’s bid to break up the union](79780d28-8567-4ebc-b7cf-6105fd2729e1.md) · *ft*
 - [UK manufacturers issue warning over cuts to energy support](f7ad7226-34e9-4408-b9ed-49fdec67461c.md) · *ft*
+- [Women pass 40% mark on European financial services boards but hurdles remain](adb0000b-34d4-46f3-a71a-92ba0aa0c3cf.md) · *ft*
 - [SK Bioscience says ‘national pride’ prevents China from accepting foreign Covid jabs](5c4ea795-6307-4147-b6d3-28022e3dce8a.md) · *ft*
 - [Letter: Title sums up quandary faced by Murdoch heirs](03e8623e-9554-4600-8b04-5643916fc46a.md) · *ft*
 - [Letter: Comparing hospital bed data by country is tricky](72a610bc-5c60-4683-92bf-495336eeb7e9.md) · *ft*
@@ -24,21 +26,28 @@
 - [Seven must-bid-for winter auctions](55cdf532-2669-4449-bea6-ba18d1eb6d12.md) · *ft*
 - [Water security in focus as England faces threat of another summer drought](5c46d8c3-c0bc-4ae6-8b0d-b8721ff28ac6.md) · *ft*
 - [Ronald Lauder’s private collection at the Neue Galerie shows art through the eyes of a billionaire](242eb642-4e95-403b-adc9-48319bd3598b.md) · *ft*
+- [The Murdoch family trust: how the scions could battle for control](58a752a3-0dad-433c-97cd-047b1ff7fe39.md) · *ft*
 - [Why gold is the bright stuff for would-be sanctions busters](c0903d85-f56d-4233-9650-c501ce2bab1a.md) · *markets*
 - [Europe’s independent access to space is at risk, says space agency chief](14b060df-4cfc-4494-a3d2-2af57dc6fa2a.md) · *ft*
 - [Rishi Sunak revives talks with SoftBank on London listing for Arm](e2f9a6f1-10bb-41ea-9b95-ea028ee10e9c.md) · *markets*
+- [Empire of Light film review — Olivia Colman ushers in melancholy ode to cinema](9f90e88a-5da5-431a-a290-0f710d65e158.md) · *ft*
 - [ETF industry storms through 2022’s headwinds](81c4105e-1c3d-4728-8223-204e4ecd5721.md) · *markets* (equities)
 - [We need to pay more attention to misaligned economic signals](2c5af0d1-13df-4b8a-8c31-c20b1f3cabf6.md) · *markets*
+- [Bola Tinubu: Nigeria’s kingmaker eyes chance to become king](9f1d9cc0-7e01-4bcc-812c-96114381bd73.md) · *ft*
 - [‘We must work longer’: Macron prepares for fight over French pensions reform](852db83e-fea6-40cc-ba3e-d89a90c29564.md) · *ft*
 - [Old heroes return — the best new science fiction novels](a4ca098f-efbc-49bd-a4a9-bdaaae6c5e3c.md) · *ft*
 - [Iranian women who risk lives for football tell all in Pink Card podcast](4c881a0a-5109-498f-b708-3dbf7113ae73.md) · *ft*
+- [UK government forced to pay Atos £24mn over Met Office supercomputer procurement](5783d466-ef74-4d8a-bd9d-2f0c4beed69b.md) · *ft*
+- [Russia at risk of becoming failed state, say foreign policy experts](6ceb6331-07a0-4b1f-b777-3034b288a3be.md) · *ft*
 - [Bolsonaro supporters storm Brazil’s capital](713f7d9c-fb71-4501-aa7a-a185a9847e77.md) · *ft*
 - [FT Asset Management: The Year Ahead](2e9de724-881e-475b-8c82-2e8e668df864.md) · *markets*
 - [Meloni hosts von der Leyen with migrants and money on her mind](eebb064b-b2ae-4249-8c50-e8026a3b18a2.md) · *ft*
 - [Wage inflation ain’t dead yet](afb30261-397a-47e5-afab-b656a3064a3f.md) · *unhedged* (markets)
 - [Further reading](3b758042-9e02-4412-9812-9468a38a6d0d.md) · *alphaville*
+- [AstraZeneca to buy US biotech CinCor in $1.8bn deal](9ee6ff98-81df-4c7e-a779-76de108fc6c2.md) · *ft*
 - [The Cult of Musk is creaking](16fedce0-7cdb-4be0-9d60-5ba1a83b9d89.md) · *alphaville* (technology)
 - [Spectre of Reform UK will shape direction of Tory party](acfb81a1-027e-407b-bfcf-5a595135837d.md) · *ft*
+- [US stocks pare gains after hawkish comments from Fed members](6f161eae-d654-45f6-934e-8639ed7c93db.md) · *markets* (equities)
 - [Ministers examine new pay plan for NHS staff in England](6a25b07d-29bc-4a0b-813b-e180e2c0d9ab.md) · *ft*
 - [Fight over scope of attorney-client privilege reaches US Supreme Court](3908d5a9-8fc5-4540-b585-18866baa396d.md) · *ft*
 - [Britishvolt seeks lifeline with sale of majority stake](89d5b56c-cef2-491a-9996-d2cccd4e40a2.md) · *ft*
@@ -51,16 +60,26 @@
 - [Rolls-Royce car sales hit 119-year record as US drives demand](7d4ca641-728e-4b87-ab7c-06d1e6558410.md) · *ft*
 - [Prototype festival of new opera foregrounds pregnancy narratives and prison tales](2c3690f0-3f8c-4c0a-988e-777251647bcb.md) · *ft*
 - [The mixed motives and multiple goals of Joe Biden’s trade policy](5e68893e-a9a7-4bf2-a97d-a152e1598869.md) · *ft*
+- [Joe Biden’s claim to presidential greatness](f1a48a69-83fd-446a-83a1-d48f03e657fd.md) · *ft*
+- [Plan to sort out Britain’s railways is stuck in the sidings](95df5c94-8af4-43c1-b216-6f77075e35af.md) · *ft*
 - [Tesla owners in China protest against price cuts](dc1093f3-fbcb-41a6-bc6b-efd21bb303e3.md) · *ft*
 - [Strong economic data point to shallow eurozone recession](c508fbaf-3469-440c-97bf-49b1a6111670.md) · *ft*
+- [Central banks can’t win when it comes to credibility on inflation](86275542-fe94-4f4e-ab0b-c7325ba7fa4b.md) · *ft*
 - [What we think about when we think about 2023](3737b72f-955f-4ab3-a898-71a3bda6d713.md) · *ft*
+- [Billionaire Czech ex-premier Andrej Babiš acquitted of EU fraud charges](8c55645d-4ee2-42b8-b73c-a4dbff063de1.md) · *ft*
+- [Fay Weldon’s death is a reminder of advertising’s golden age](97002117-03eb-4c3b-860d-e9bf7a90ff07.md) · *ft*
 - [Insurrection in Brazil raises questions over loyalty of security forces](fdfc63e5-4eb8-4e49-b16a-919e33c269e1.md) · *ft*
+- [Chart crimes presents: news you can’t use](74773eda-3fbe-41f3-a6e6-546410fd9e00.md) · *alphaville*
 - [UK exaggerating Brexit dividend from City reforms, says watchdog](ba6d4906-de23-4098-bb62-913ae054c733.md) · *markets*
+- [Europe 2023: outlook for profits is overly optimistic](a52ab9dc-b510-4b63-8edc-8bf77b42b4ec.md) · *markets* (equities, lex)
+- [German prosecutors assess possible corruption probe into finance minister](8c01267b-dab2-477e-b1aa-5cdf505956d1.md) · *ft*
 - [Covid vaccine makers CureVac and Novavax appoint new chiefs](d32ab001-4408-438b-a969-313711365977.md) · *ft*
+- [Impax/ESG stocks: steady inflows support sustainability thesis](97398dd3-5470-4c3f-a65c-1f345ad8b4d3.md) · *markets* (lex)
 - [Brazilian police dismantle anti-government protest camps](c72e506b-70a2-44b0-b219-5b937da73ad4.md) · *ft*
 - [Noma to close in Copenhagen after years as top-ranked restaurant](ad082963-fb65-404b-adc7-6a0dcbf1500d.md) · *ft*
 - [SEC charges former McDonald’s chief with misleading investors](22fe7259-82ad-467f-a7f9-5e91e6c99631.md) · *ft*
 - [UK faces elevated risk of persistently high inflation, says BoE official](b3b9b87e-f1d0-4b59-9efc-8201c5a191ee.md) · *ft*
+- [Why everyone should be able to understand code](61fcbde5-b1b6-4dde-b75b-5eff7b5c7a2a.md) · *technology*
 - [Prominent Chinese ‘wolf warrior’ diplomat moved to obscure role](5197c3ff-3864-4f38-9458-de9e48ea8888.md) · *ft*
 - [UK weighs supplying Ukraine with Challenger tanks](87a94322-23a0-4734-a87a-11e7995743ed.md) · *ft*
 - [AstraZeneca/CinCor: deal may herald start of biotech buying spree](dac6a209-ebf6-4676-8493-3f4b563b5514.md) · *lex*
@@ -68,29 +87,43 @@
 - [World awaits return of Chinese tourists](abc6cdeb-5603-4301-ae8b-34837b9ef424.md) · *ft*
 - [Emerging market stocks jump 20% from October low](35a3fc9f-7c2d-41f9-8a68-4c017ad506c0.md) · *markets* (equities)
 - [Cyril Ramaphosa pledges to move control of Eskom to South Africa’s energy ministry](951f0c90-bf88-4063-9297-e3c61e022024.md) · *ft*
+- [White House under pressure to expel Jair Bolsonaro after Brazil riots](5d27d6ac-9658-43ad-91fc-fe9820db21cd.md) · *ft*
 - [Brazil’s dangerous insurrection](d1d1d91a-7fdc-47ef-9b81-a260432baa51.md) · *ft-view*
 - [Brazil: riots point to Lula’s challenge in governing a divided country](c930f75e-c6eb-4726-abff-70e6c64e30f3.md) · *lex*
 - [WWE: wrestling boss returns to flip the script](0b05edeb-e85c-43bd-a678-d4f04d7b7583.md) · *lex*
+- [Russia’s Lukoil sells Italian refinery to Israeli-backed private equity fund](bef2163a-e730-4967-990b-6b325cab5c76.md) · *markets*
+- [UK and EU make breakthrough in ‘constructive’ talks on Northern Ireland trade](e8244ef7-7f59-4f2a-912e-2910e70294ca.md) · *ft*
 - [Recruitment mogul emerges as major donor to UK Labour party](124e1566-e5dc-4e1e-8ca4-082bf272f6e6.md) · *ft*
 - [UK health leaders question impact of cash on freeing up hospital beds](8e9b70fa-08cc-48e5-9892-5b222e1acb88.md) · *ft*
 - [Mary Daly becomes latest Fed official to raise prospect of 0.25 point rate rise](2194fa38-0326-4aff-9573-63af24dc58c1.md) · *ft*
 - [Energy support scheme for UK business set for big cut](36157986-6483-42b3-9f39-b2c82651a9d9.md) · *ft*
 - [Hedge fund firm Rokos posts loss after bond market turmoil](566df435-e5d0-4ed0-8568-4aeaba86f2eb.md) · *markets*
 - [FirstFT: Calls grow for Bolsonaro to be expelled](63b27809-bc87-43a2-9f90-400313fdcc12.md) · *martin-wolf*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](01c2bd5b-cb27-4d93-9faf-3604e5bd56df.md) · *ft*
 - [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](1051c33a-befa-4f0c-8925-c5864b075073.md) · *ft*
 - [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](124937ec-71ca-401f-b6a0-ce85ae0ee57b.md) · *ft*
 - [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](147cfc67-ac80-4b11-ad4c-54dfd8c22a5f.md) · *ft*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](1560748e-1c19-47ca-b16e-2004e35ba8d2.md) · *ft*
 - [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](184a3180-b4bd-4a2d-b3c2-4297d0b5c5fb.md) · *ft*
 - [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](2fd0d771-9954-4d47-809e-b76382078b7b.md) · *ft*
 - [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](303cb2e4-ff33-49cb-9eb3-cc9623e74958.md) · *ft*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](342975b3-ed96-43fe-a4b1-4fe4beb70665.md) · *ft*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](3db9119e-2aca-41a7-a6de-78d38e3198cd.md) · *ft*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](4a27ff7b-b40e-471f-a57c-ed39724db5ce.md) · *ft*
 - [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](53966ebe-6647-4640-b63a-1f930533574b.md) · *ft*
 - [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](5c08e083-56b4-4116-97b6-aaf4897f4f14.md) · *ft*
 - [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](6a0c74bc-9fd4-474a-923a-9ad6ca92bbab.md) · *ft*
 - [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](76f45336-8c95-404b-ac71-48a61941af0a.md) · *ft*
 - [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](7f79f3d6-01c7-40a3-adf0-a4de4a246894.md) · *ft*
 - [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](84ab18cc-effd-42e9-813b-ce68fa275801.md) · *ft*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](86ecd7c4-45d5-450e-92cf-703cf61581c0.md) · *ft*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](8eafb85d-a4ce-45cd-9c47-6cb1d6eb04e5.md) · *ft*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](8fdbb362-4a05-4716-a31c-a6e74f78f6c6.md) · *ft*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](990fc931-5fc6-4579-9617-e1b88cabc5b5.md) · *ft*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](a1485853-f24f-49f5-adfc-3a76ed3dce04.md) · *ft*
 - [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](aa72aafa-d612-4b17-b98d-59b75435fd7b.md) · *ft*
 - [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](ac8eebc4-4c7b-4286-8382-3bbb5a3e49de.md) · *ft*
+- [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](ad48f599-73f9-4049-8364-b2f017cf2f26.md) · *ft*
 - [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](c098ac89-5e76-479d-9633-a832caf5742e.md) · *ft*
 - [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](c479fe85-6dc0-4a68-920b-aabda8a76f22.md) · *ft*
 - [Live news updates from January 10: World Bank warns on global recession, Coinbase cuts 25% of staff](c9dd96ac-5f08-47b9-93d9-8eacd25be771.md) · *ft*

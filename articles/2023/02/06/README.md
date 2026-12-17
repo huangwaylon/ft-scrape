@@ -1,0 +1,55 @@
+# 2023-02-06
+
+51 articles · [February 2023](../README.md)
+
+- [Letter: Oxford-Cambridge cluster report was incomplete](6ac7839f-3ee9-49d2-ad5e-5cd7369aefca.md) · *ft*
+- [FT Crossword: Number 17,325](ccb5080f-7836-429c-b16d-4cc9b58c6329.md) · *ft*
+- [China’s military keeps rivals on edge with balloon strategy](8a2c77c3-58cc-471d-a187-1823faa4f1b6.md) · *technology*
+- [Unions and ministers trade recriminations ahead of biggest NHS strike](d7d3cbc8-c2eb-42d4-b70c-e8aa3541ba5e.md) · *ft*
+- [Letter: Beyond the Fringe](d02c41b6-468d-4030-8e33-b1a1b2b0923d.md) · *ft*
+- [EU deforestation law triggers ire of its trading partners](c2f2eea9-1eb5-478f-ac53-5666776c0a35.md) · *markets*
+- [Letter: Enough of photo-ops, it’s time to roll ‘down’ sleeves](4ed73976-0561-4437-a6a5-69273fcc691e.md) · *ft*
+- [FT Film: Capture — notes for schools](639add39-2119-44a7-aa86-7185494a35cf.md) · *ft*
+- [Letter: Governments spurn families’ role in education at their peril](cb119717-594f-4ac0-8838-492963d1678c.md) · *ft*
+- [‘You’re a founding partner having a fling with a staff member. How can you not see a problem?’](906d6859-1cd0-4bb9-9d2e-01adef5ade5f.md) · *ft*
+- [Management research: why are so few of its ideas taken up?](7cf1deb9-f8dd-498e-9cab-e8bf3a615ee9.md) · *ft*
+- [How long would you wait for a steak?](78c7f673-eba5-4bbf-a96d-f64b9c05aa34.md) · *ft*
+- [Unhedged’s Rob Armstrong on a puzzling US economy](80ce8363-d99f-471f-9132-c180d61d94fb.md) · *ft*
+- [The paradox of financial conditions](7eb30653-2cfa-4c9e-b968-34749c3116e3.md) · *ft*
+- [Memories from the Dancefloor podcast is a deep dive into queer history — review](e31d76a7-1b79-4289-9694-919c5a902fce.md) · *ft*
+- [Re-opening of Beirut blast probe reignites feud inside Lebanon’s judiciary](6002c06c-dedb-4732-afa7-71af48695f4c.md) · *ft*
+- [Can the NHS be fixed?](ea48ee77-e22f-4c27-bf76-453e44308656.md) · *ft*
+- [How the $3.9bn Americanas scandal has shaken corporate Brazil](e7178ec4-1530-4c51-a5b1-cfacabe6c832.md) · *ft*
+- [Moldova’s PM calls for more EU help to curb Ukraine war smuggling](1ca19554-2b04-49f5-a862-c62c4c82840b.md) · *ft*
+- [Capital gains tax eats away at returns on India ETFs](7648d536-ae2f-43b0-b84e-77b3b6d5fcea.md) · *markets* (equities)
+- [Telecom Italia: KKR’s €20bn offer should not be dismissed](b316d1bf-b1c4-469f-a9d1-20c2ecf8195b.md) · *lex*
+- [Joe Biden starts making his case for a second term](a1a6d4c5-1f04-4543-b5b8-48b8d6e90c51.md) · *ft*
+- [In praise of uniform](ee1d8452-3555-4755-ba19-9ba6fd7b4af4.md) · *ft*
+- [Enel chief defends strategy in crosshairs of Meloni government](c9778450-bb14-419b-9d7b-e67ca82b4b44.md) · *ft*
+- [Unhedged’s Rob Armstrong on a puzzling US economy](8a1ae785-458e-469d-baf5-b0d76840f577.md) · *ft*
+- [Renault and Nissan foresee greater ‘freedom’ in alliance reset](e3a1664b-adb5-48a4-85bf-7bc6d9cee560.md) · *ft*
+- [Further reading](c7279403-c5e5-41b8-934e-4cf2b20b2347.md) · *alphaville*
+- [Stocks and government bonds fall as investors worry over US rate rises](9d3e9713-6cbe-4ddd-a4b7-02a81a4913e7.md) · *markets* (equities)
+- [Truss has a ready and willing audience in Tory party](d39355ee-12b1-45f5-848d-498c08e6a23b.md) · *ft*
+- [Chess: Fide raises profile of women’s game with Grand Prix](07814d7a-1872-45b2-807b-49daf553d754.md) · *ft*
+- [Joe Biden’s green spending awakens Europe’s green-eyed monster](5a1f6df0-e397-4b9d-8eda-e4e2832f13e2.md) · *ft*
+- [Ministers urged to limit ‘generous’ UK pension reliefs for highest earners](c3654ea9-1417-4817-8526-305cc5898a44.md) · *ft*
+- [Search wars reignited by artificial intelligence breakthroughs](b236b70d-82dc-40f8-84be-dc4daff151e4.md) · *technology*
+- [America’s library wars are heating up](dea4318c-6ecc-4dbd-8952-1ee025061a47.md) · *ft*
+- [Ford has bigger problems than an EV price war](752c7ce2-bb2d-4681-811e-3a1a29e0d31a.md) · *alphaville*
+- [Rolls-Royce boss turns to former BP executive to lead overhaul](2c3152b4-e43c-4098-bd0b-32cedabfcde4.md) · *ft*
+- [Information hoarding won’t benefit governments in the long run](defd4e31-6df1-4f08-b949-eabb11dd542e.md) · *technology*
+- [Corporate ‘privacy’ concerns must not derail Europe’s Data Act](4a647843-84ce-458b-8494-782166705f07.md) · *technology*
+- [Self-storage M&A: US rivals jockey to grow asset bases](81aa7611-e922-4397-a644-f4c505b3f8c3.md) · *lex*
+- [Why Turkey and Syria’s calamitous earthquakes were decades in the making](2ad5920c-aab6-4446-bcbd-9a5b355eed1b.md) · *ft*
+- [Russia’s budget deficit soars as energy revenues slump by almost half](3def31b3-ca3d-4d6b-8add-3008ac6dfb44.md) · *markets*
+- [Ministers and unions deadlocked in dispute over NHS pay in England](a68d401a-b414-416f-a1e9-9ce3117fad5f.md) · *ft*
+- [Tackling local crime key to ‘levelling up’, says think-tank](75269641-e615-4aee-908a-c8ad889a0226.md) · *ft*
+- [UK to design ‘digital pound’ that could fend off future private tech rival](5730d761-2a7e-470f-8bee-953b64f7775d.md) · *markets*
+- [Rishi Sunak poised for mini-reshuffle after Nadhim Zahawi’s downfall](f34dc686-205a-41a2-abad-f7431737842a.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](053fe54c-1c94-4269-ade8-f976cdef7c72.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](76d66f2e-c2d0-4f20-bc11-1b0b040e7d53.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](7927f8ff-8e45-453c-8e00-9134f9db7886.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](8ed54d8d-5430-46a7-8946-ff6f025fac3f.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](b732bbbd-7e41-45c2-bce7-f61826b6292b.md) · *ft*
+- [Live news updates from February 7: Ukraine’s allies to send up to 178 tanks, Sunak reshuffles cabinet](d08431fa-b7fb-4135-bf4f-fdf45fc12554.md) · *ft*

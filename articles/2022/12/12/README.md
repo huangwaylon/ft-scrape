@@ -1,6 +1,6 @@
 # 2022-12-12
 
-156 articles · [December 2022](../README.md)
+161 articles · [December 2022](../README.md)
 
 - [A trade unionist’s take on the US working class](c7ec7dab-3219-432a-9608-ea285e01c15f.md) · *ft*
 - [FT Crossword: Number 17,275](dce467d3-bc94-4142-bd29-2146d4be47a7.md) · *ft*
@@ -11,6 +11,7 @@
 - [UK manufacturing investment set to fall as recession looms](9faf9646-0110-407c-9bdb-093fa2d70f71.md) · *ft*
 - [On EU trade, politicians can’t just hope for the best](212f9abd-d02f-4158-9d85-a34973725b14.md) · *ft*
 - [Private schools should be taxed on donations too](97741514-73e0-48eb-9df5-ba5fff113df2.md) · *ft*
+- [Recalling the appeal of ‘decadent’ PG Wodehouse](7caf7ed7-2fcd-432e-af05-b8b06ca7edac.md) · *ft*
 - [More on Lady Susan’s unfortunate question](eb5f4cb2-d307-4117-95e0-f2c41f79453a.md) · *ft*
 - [Why Britain’s SMEs are losing Irish customers in the post](19df5640-af10-4716-b10d-083a1bdf7f44.md) · *ft*
 - [Balancing act of Indonesia’s morality law upsets activists and Islamists](4fd40905-924c-45b7-a0cf-81770fa1f750.md) · *ft*
@@ -19,6 +20,7 @@
 - [Electoral Commission warns of problems with UK’s new voter ID](3f82a61b-4c51-4d84-8997-ec767f2d34cd.md) · *ft*
 - [Bank of England faces finely balanced interest rate decision](ea6edbc9-2ee6-4e8a-8289-4ee071260d60.md) · *ft*
 - [‘Contingency’ coal plants stood down after first big test of UK’s resilience](f7f97bd6-45f7-40c7-904f-0bb2e5862db2.md) · *ft*
+- [Inside the spine-tingling success of The Folio Society](76d1744f-804f-4d0e-ad74-09a0d5df5c88.md) · *ft*
 - [Recalling another twist in the Lloyds HBOS takeover](95f1075b-d118-4561-b501-e5ae647444ea.md) · *ft*
 - [Mars convinces emerging market consumers to eat more chocolate](2e574ffb-c98c-4eb0-a3dc-ce2490f87f2c.md) · *ft*
 - [Japan’s market seen as ready for inverse JGB and Treasury ETFs](fc4b6133-0d6d-4368-98ad-defdefbfb965.md) · *markets*
@@ -48,6 +50,7 @@
 - [Iran hangs second protester for attacks on security forces](8c61c710-8f8b-43b5-bf6c-09df57acd395.md) · *ft*
 - [UK economy rebounds by more than expected in October](88008c07-c39e-4e22-9682-cca1865e55bc.md) · *ft*
 - [Further reading](7fca727e-9c0f-4b3b-8733-b7784cbeac28.md) · *alphaville*
+- [Miner BHP invests in ‘pulsed-power’ rock-crushing group](bdedd7de-94fe-409b-adf3-43c6e201c86f.md) · *ft*
 - [South Korea’s hunt for crypto fugitive Do Kwon leads to Serbia](4b0a1d1f-f6f2-4879-a9a3-e45174a63f27.md) · *markets*
 - [Microsoft to take 4% stake in London Stock Exchange Group](2e613f60-fc0d-48dc-a0ef-b9a7fff06363.md) · *technology*
 - [Metro Bank fined £10mn by UK regulator for misleading investors](871866a4-08a2-4aa5-8cf7-5b668d51bcb1.md) · *markets*
@@ -84,6 +87,7 @@
 - [The west should not walk into Beijing’s Taiwan trap on chips](2408b289-dbf4-40db-87db-eb272aef68b9.md) · *technology*
 - [Forgetting the secrets of ancient crops could threaten our health](5f0c304f-914f-48db-9329-799ad226545d.md) · *markets*
 - [News Corp appoints Emma Tucker as Wall Street Journal editor](d24003a9-a5cf-42a5-a21f-637efdd98d51.md) · *ft*
+- [Vladimir Putin cancels annual press conference as unease grows over Ukraine war](8ab36f0d-d0f9-4700-b9d9-45387873ecea.md) · *ft*
 - [A brief-ish history of crypto audits](d04a50e1-cffd-4712-827a-f554a43d39c5.md) · *alphaville* (markets)
 - [Indian and Chinese troops clash on disputed border](0626bb44-86ad-43ac-a3f2-53f6badf1285.md) · *ft*
 - [Economic and political woes pile up for UK](8c192d2d-fb01-4aee-a944-ee0496478d14.md) · *martin-wolf*
@@ -157,4 +161,5 @@
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](efc915e3-d519-4a08-9ee2-5e28d1212009.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](f4d9fa20-d42e-4d96-a4ef-cf826f98e61e.md) · *ft*
 - [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](fa2e952f-ccfd-4b29-8d9d-e55e40e577ac.md) · *ft*
+- [FTX live news updates from December 13: DOJ charges Bankman-Fried, Ray says ‘embezzlement’ caused collapse](ffca479a-fb51-4037-b689-2044e9292de5.md) · *ft*
 - [EU agrees to unlock €18bn Ukraine aid package as Hungary drops veto](b4c40932-163a-485a-8fff-4ad35d0d1a82.md) · *ft*

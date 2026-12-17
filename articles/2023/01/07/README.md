@@ -1,6 +1,6 @@
 # 2023-01-07
 
-21 articles · [January 2023](../README.md)
+23 articles · [January 2023](../README.md)
 
 - [Eugene Birman’s Russia: Today — a documentary opera with an ear on the present](2775dc1b-6482-4843-b812-3858c5fda020.md) · *ft*
 - [Central banks should sacrifice ambitions of a perfect economic landing](5b208707-3cb9-4410-9dee-1ebd8b5e6c3d.md) · *ft*
@@ -16,9 +16,11 @@
 - [Why 2021 Burgundy will be an unusual vintage](c5b1b903-6885-4101-a7fc-d173bd215c24.md) · *ft*
 - [Kevin McCarthy clinches House Speakership on 15th round of voting](8ba6fca2-b8bc-4567-af97-ee92e749d4b3.md) · *ft*
 - [Banknotes: King Charles notes will have more than face value](98f2e25f-eafe-4584-902c-dd1192c678df.md) · *markets* (lex)
+- [NFL player power back in the spotlight](41c966e2-003e-406a-98c1-64c9689b0b31.md) · *ft*
 - [Jack Ma cedes control of Ant Group](a8d94d9b-ce0f-4924-9183-7cd01d36762c.md) · *markets* (technology)
 - [HTSI editor’s letter: the reboot issue](7d864b4d-f4b5-4ec5-8897-cc1055431220.md) · *ft*
 - [Europe and China in 2023: an agreement to disagree?](f4ff3234-ab50-4ac4-9362-d72b38a10260.md) · *ft*
+- [Scientists study how wavy jet stream plus ‘extra warmth’ fuels extreme weather](81af6ef5-e241-4496-ac36-38d3fcfe0956.md) · *ft*
 - [Companies rush to tap US bond market as credit conditions ease](cf91fc70-75e1-41e0-9c0a-b8a8f300e33b.md) · *markets*
 - [Europe leads pack on LNG imports as global competition for fuel heats up](3b48c327-978d-4a82-9349-c4228fdf99bd.md) · *markets*
 - [New York’s legal cannabis market tries to avoid a bad comedown](9064a708-98e9-4d8e-ba7e-573f6cb675c7.md) · *ft*

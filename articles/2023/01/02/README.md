@@ -1,34 +1,56 @@
 # 2023-01-02
 
-54 articles · [January 2023](../README.md)
+77 articles · [January 2023](../README.md)
 
 - [FT Crossword: Number 17,294](e4aee3d2-03b7-4144-b271-9474aea19565.md) · *ft*
 - [Hong Kong home sales drop to lowest level since 2008 financial crisis](9c595e08-fa26-453c-a91b-ee9412f741ce.md) · *ft*
+- [Taiwan counts on military conscription reform to deter China invasion](c8762364-da8f-4543-a440-1ea72ccfabbf.md) · *ft*
+- [Make work better in 2023](24b26c43-3167-4e41-8d99-909ecb297dd7.md) · *ft*
+- [The business of being Dr Barbara Sturm](a428d6cc-217f-418f-b5a3-3b9afd20859b.md) · *ft*
 - [Hollywood talent agencies seek new deals tied to Netflix ads](c31e104d-0154-4508-b4c2-5c0d643bd9ae.md) · *technology*
+- [Black America’s record employment gains at risk as Fed tightens rates](1e5432a6-a32e-403a-b0f6-c85db854b7ca.md) · *ft*
+- [European asset managers use ‘subadvisory’ to crack the US market](c6756631-706f-4d18-96f5-bfdd66c2554f.md) · *markets*
 - [Brussels plans energy market overhaul to curb cost of renewables](9c92f25d-26ee-40ae-b043-eb6cd7a22211.md) · *markets*
+- [Flink hits €400mn in sales as German grocery app seeks to narrow losses](799ea00d-e01c-4e20-8411-4339cf50a03e.md) · *technology*
+- [Business trends, risks and people to watch in 2023](235dbb88-c019-45a3-97f5-a3b252d44f1e.md) · *markets* (technology)
 - [The start-ups seeking a cure for old age](649b0446-698c-4363-82ad-0be5b5faa68f.md) · *ft*
 - [Favouring trains over planes may be smart for legacy airlines](a3034099-4389-48dd-b836-d2fd65c477f9.md) · *ft*
+- [Beginners’ breakouts — our pick of the best new debut fiction](89274e27-dd01-4cac-831a-ba4655b09533.md) · *ft*
 - [Salesforce: departures hint at changes to M&A strategy](146654ec-5490-44ea-806a-a1dd052077b6.md) · *lex* (technology)
+- [Green bonds: the disappearing greenium is a welcome development](915d12e7-1ff4-48c3-87c2-76b2904d03ce.md) · *markets* (lex)
 - [A resilient Germany is weathering the energy crunch](52a8df8d-6a61-4b42-8b36-35d7e95eb70a.md) · *ft*
+- [The world’s best restaurants for vegans: the readers’ picks](6f947cae-6aae-402b-9952-9543c1f176bd.md) · *ft*
 - [Further Reading](5a1ff989-4cac-4866-a281-dfcc180e4b3d.md) · *alphaville*
 - [The 2023 outlook research report dump](7803704f-8161-4af8-b9b5-1a7ccd5c2cba.md) · *alphaville* (markets)
 - [A&E departments in ‘complete state of crisis’, UK health officials warn](f7e42193-f033-4260-aeeb-659412dfa6fc.md) · *ft*
+- [European stocks kick off 2023 with gains after steep falls last year](ec785cd0-b6cf-4972-ad36-1c0c02c473f6.md) · *markets* (equities)
 - [Shopify in advertising push to fill void left by Apple privacy crackdown](84ea2a9c-c28d-42a6-b3a9-0d6cc0fb37bb.md) · *technology*
+- [First-time senators take their seats as Democrats maintain slim majority](9ebf5b9a-0a23-4f52-8028-b1a8fafafb6f.md) · *ft*
+- [Moderna/BioNTech: cancer vaccines will show mRNA not a one-trick pony](218af626-243f-415d-a643-21aa7d39ccf3.md) · *lex*
 - [Mumbai’s self-cleaning air system breaks down](85f44f38-5947-4e5d-99de-6850959614ff.md) · *ft*
 - [Commodities trading boom raises fear of big losses among retail investors](9b536b78-40a2-4364-b43f-0afade95c008.md) · *markets*
+- [Stopping China’s growth cannot be a goal for the west](05408b5b-5524-46ee-a6a6-771a8f764f2e.md) · *ft*
 - [Russia admits to deadly outcome of Ukrainian strike on military barracks](075cf243-eae5-48ab-9e8c-bf1f108d299d.md) · *ft*
+- [Germany’s hot labour market set to trigger more eurozone rate rises](b303207e-1513-4f01-920a-233dbf1a313d.md) · *ft*
+- [Central bank digital currency: blockchain could upend banking](0f179850-56ec-46d6-9b87-d2734dceb2a2.md) · *markets* (lex)
 - [Shop closures in UK hit highest total for five years](e10af296-000d-4544-b8d9-f45514a417dd.md) · *ft*
 - [We need to talk about Taiwan](75971320-4e77-4725-a191-06e3fd6ad6a0.md) · *ft*
 - [Turkish exports hit record high in 2022](6bdcecc4-67f2-4747-89b0-ebf89f31af18.md) · *markets*
 - [Concord royalty bond: rising rates challenge music valuations](0e5f49d7-2e4d-4c53-a250-ff4fa5ab82ef.md) · *lex*
 - [There is no such thing as a ‘marketplace of ideas’](40582980-8561-493b-ae91-7ceec7e2bfa5.md) · *ft*
+- [Lula tightens Brazil’s gun controls and curbs gold mining in Amazon](730fa48e-9724-4905-97e2-79375fe9eaf4.md) · *ft*
+- [The art of cut-throat shaving](b984c4c7-c9c1-475d-ab0d-050f0115917d.md) · *ft*
+- [Turning the tide in Russia’s war on Ukraine](b120536a-f171-460b-bc1f-6702a321dd81.md) · *ft-view*
 - [Belgian prosecutors seek to lift immunity of 2 more MEPs in corruption probe](2ffab786-e8fd-47e8-ad26-e9e538a1100b.md) · *ft*
 - [Tesla shares slide on delivery fears as Apple’s value dips below $2tn](6abcde58-bff4-4aba-99c9-03582c074877.md) · *markets* (equities, technology)
 - [Winklevii vs Silbert](e445d1ae-950a-4101-a6fe-47f1f6c4aae5.md) · *alphaville* (markets)
 - [ECB rate rises expose fears for Italy as eurozone’s weakest link](10e31210-e750-4f53-b697-2079f2a139b5.md) · *markets*
+- [UK faces worst and longest recession in G7, say economists](81fbdff6-dacb-476b-a4ba-12696e7f7800.md) · *ft*
+- [UK economists’ survey: ‘miserable’ year ahead for households](955b568a-c924-421a-bc0f-caa85d37007b.md) · *ft*
 - [FirstFT: A new era for Congress](ba48fc50-ec0e-4007-9b6f-bfca5b221464.md) · *ft*
 - [Correction: ‘Pushmi-Pullyu’](3c783abb-a5d2-475b-8a2a-67d204e99db2.md) · *ft*
 - [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](05f6e6c2-b341-4afc-bc8a-5ca5154e9990.md) · *ft*
+- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](1056ff8e-7118-48d2-8983-264f754ba038.md) · *ft*
 - [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](1219f5e9-ad03-4eaf-9241-34533562ab9c.md) · *ft*
 - [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](2974fabb-7726-4479-b269-b48468b77029.md) · *ft*
 - [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](2e615b8c-b462-4962-9c94-2a058fa2091a.md) · *ft*
@@ -47,6 +69,7 @@
 - [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](88ecd6fc-6e64-4f5e-b7b7-231503da77b1.md) · *ft*
 - [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](8c3e38d6-8a5c-46c1-841a-8f25c597def6.md) · *ft*
 - [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](95fe339c-a0d6-47b1-a0fe-8ea82352a026.md) · *ft*
+- [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](985345ee-6a83-41f9-998e-a7499c53ea80.md) · *ft*
 - [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](9c58db08-3a6f-491f-a2fa-5091347d6adf.md) · *ft*
 - [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](9f370c1a-8a13-4d76-a810-0184deadb0df.md) · *ft*
 - [Live news updates from January 3: Bankman-Fried pleads not guilty, McCarthy loses three Speaker votes](c5efdcc7-d8b5-47cf-94fc-e7a135b16c9c.md) · *ft*

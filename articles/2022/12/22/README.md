@@ -1,6 +1,6 @@
 # 2022-12-22
 
-101 articles · [December 2022](../README.md)
+106 articles · [December 2022](../README.md)
 
 - [Letter: Federal powers exist to thwart America’s Nimbies](ad7687a6-b603-4684-a320-de1add5dac8a.md) · *ft*
 - [FT Crossword: Number 17,284](0784af6f-5626-48e2-80ae-50f1c1bb39b9.md) · *ft*
@@ -46,6 +46,7 @@
 - [Hong Kong property: developers mourn demise of ‘coffin homes’ boom](fadf2b05-d8a5-4c92-ac04-8752ae5e6cea.md) · *lex*
 - [Revenge of reality: how technology was discounted in 2022](375d6bf1-70c5-4091-810e-4b75bfdc7024.md) · *technology*
 - [Person of interest 2022: the longlist](04f9a614-c4ab-4f60-b615-20592042eb49.md) · *alphaville*
+- [10 Money Clinic episodes to shore up your finances in 2023](520266f7-e10a-4ba5-8e8b-d43813407942.md) · *ft*
 - [Danger and extremism in Israel’s new government](2a1555bd-6831-4c41-9d74-0a3dec994d9c.md) · *ft-view*
 - [Amazon hit by ECJ ruling on online sale of counterfeit goods](cc737061-c03e-4e83-b2e4-a2b5fdaa4611.md) · *technology*
 - [Erdoğan raises Turkey’s minimum wage by 55%](77b615a9-fa88-4194-8949-dc2bba82fb79.md) · *ft*
@@ -83,8 +84,12 @@
 - [Merck antiviral trial shows promising impact on Covid recovery time](9f59f9e8-83d1-4e8f-94e6-dc3aa4aae6dc.md) · *ft*
 - [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](01e86f39-e09c-41f9-863b-04751f31b5d3.md) · *ft*
 - [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](02ace74f-8ebd-4c73-9d19-1b8b7b075ea0.md) · *ft*
+- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](0c5bbda5-2fe7-4a50-b9a9-ba31969841b7.md) · *ft*
 - [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](12e21576-ced7-47ec-9ffa-2473253cc902.md) · *ft*
+- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](34cf7ee4-575a-4167-be76-8dd68a8cc2fe.md) · *ft*
 - [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](3856ac07-2f3d-43c3-8659-4cc204451d32.md) · *ft*
+- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](3c379242-8d66-413e-9678-62f64a33a751.md) · *ft*
+- [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](3c66b9d9-8a42-47ca-8ff5-f500544a3aad.md) · *ft*
 - [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](3ca358a6-7d2c-4d2c-85ec-e092d93b09a1.md) · *ft*
 - [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](521b7640-c030-4d64-9f7b-6986f93749d7.md) · *ft*
 - [News updates from December 23: Congress gives final approval to massive $1.7tn spending bill, Winter storm leaves 1mn US households without power](6a505d16-984f-4d8c-bbf3-ad546f65588b.md) · *ft*

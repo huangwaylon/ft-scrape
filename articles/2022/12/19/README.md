@@ -1,14 +1,17 @@
 # 2022-12-19
 
-113 articles · [December 2022](../README.md)
+127 articles · [December 2022](../README.md)
 
 - [FT Crossword: Number 17,281](0d41c0e3-f0a8-43d7-a99f-5c4b69b9e5b1.md) · *ft*
+- [Letter: Recalling an era when Moscow led space race](4d0dcaf5-9fa3-45ba-a938-903c7a5b49b4.md) · *ft*
 - [Letter: Please, let’s have no more Tory survival tips](e2c270d1-82fb-4355-83f3-5c3154f99fa7.md) · *ft*
+- [Hydrogen’s role in heating UK homes will be ‘limited’, say MPs](46b44bed-5920-4829-b0eb-2918d3a63ab4.md) · *ft*
 - [Crumbling courts in England and Wales exacerbate trial delays, report reveals](03f6a2f4-9d94-4cd8-bff4-65a9b3306dde.md) · *ft*
 - [Elon Musk polls Twitter users on whether he should step down as chief executive](ac421214-e258-43b9-b9df-6357ec139210.md) · *technology*
 - [Letter: Here’s a job for the FT’s investigations team](c7d3b84e-42b7-4ef1-b16b-9812ed590626.md) · *ft*
 - [Letter: Climate adaptation will cut insurance premiums](d6e81b94-22e4-4a66-92c2-7b28ae392489.md) · *ft*
 - [Letter: A plea for a more nuanced debate on the environment](b3e4f814-fc70-4a9a-8b6e-48d4bb1a0346.md) · *ft*
+- [Letter: China sets Taiwan a trap, but not as you envision it](7dd7affc-f15d-47bc-bf06-a2bbd3cf6732.md) · *ft*
 - [Letter: Arm Ukraine and Russia will be forced to review its war aims](3c5d4608-8509-410b-bcc9-e7dc8725e622.md) · *ft*
 - [Investors warn food companies about risk of forced labour on UK farms](8c7ce83d-b0e8-47ef-b4aa-51e369eecd58.md) · *ft*
 - [Nouriel Roubini: ‘I hope I didn’t depress you too much’](b86825e3-5e34-4817-801f-0e0c190bcbbb.md) · *ft*
@@ -26,6 +29,7 @@
 - [Best TV shows of 2022](8f42a2bc-b722-45e7-b09b-95c261763ba2.md) · *ft*
 - [Best world and folk music albums of 2022](a504ae65-ad9b-45ae-beb5-e1808b310e42.md) · *ft*
 - [The Fed needs to stop raising rates](c3cb8378-cac0-4bb1-be7c-170ca002f9fb.md) · *ft*
+- [January 6 Capitol attack panel recommends criminal charges against Donald Trump](65adf18f-5d4d-44fd-8a32-0bf8cbd25833.md) · *ft*
 - [How poor smart kids could help boost the City](b7bdb7c2-0097-4708-b19e-467c0118d0b5.md) · *ft*
 - [How private markets became an escape from reality](7416159d-fa24-4c97-b4a7-302696cd0ede.md) · *markets*
 - [Metaverse storms ETF charts to become industry’s hottest concept](3200612c-6ec7-4667-83e9-1d94568603fa.md) · *markets* (equities, technology)
@@ -38,13 +42,18 @@
 - [India ramps up lending to counter China](81c7bc5a-afd7-4861-8f17-85d7030418d1.md) · *technology*
 - [I Hate Suzie Too review — Billie Piper’s fallen woman falls further](d22d372c-a33e-4d57-840f-9777f1e592e1.md) · *ft*
 - [Corruption scandal risks fracturing pro-EU majority in parliament](165e3ba7-b46e-46af-87fd-55e348838fee.md) · *ft*
+- [Asset Management: Millennium’s secret weapon](76528b99-011c-4bab-8de3-b37047976477.md) · *ft*
 - [What we know about markets in 2023](e4bfc777-aba8-45df-bd15-5017f7ed409f.md) · *unhedged* (markets)
 - [Further reading](9ad25f8c-6ddc-4166-a06a-5b2ccc06bb19.md) · *alphaville*
 - [Australia foreign minister to visit Beijing as tensions ease](c29a3e94-9270-47c9-a33c-6dc5381bbc26.md) · *ft*
 - [US stocks fall as investors assess pace of rate rises to come](d97871cc-7f16-4751-aee4-f9a7a2e35bf6.md) · *markets* (equities)
 - [Margaret Thatcher used a plan to end rolling strikes. Where is Rishi Sunak’s?](a7b5c447-ddcc-4cec-acac-0877b9f54b63.md) · *ft*
+- [UK ministers co-ordinate response to historic strike disruption](74adbd8b-45c9-4d6c-937c-18998e8a819d.md) · *ft*
+- [How to spend a million dollars, by Sam Bankman-Fried](9a3b4b78-b18b-4d1f-b28b-05a73525aa61.md) · *alphaville*
+- [EU energy ministers reach deal on gas price cap](5b2ffae4-04d1-4e09-89ce-b85f575d8422.md) · *ft*
 - [LA’s new mayor steps up the fight to tackle homelessness crisis](da33f15a-2878-4d23-a4d9-0dbb79fdb198.md) · *ft*
 - [What to pack for a winter escape to Morocco?](0456c9df-0673-4f1c-a433-3acfa6f2a791.md) · *ft*
+- [Twitter users vote to remove Elon Musk as chief executive](2003cc06-223f-42e7-9c12-44c35b1fb125.md) · *technology*
 - [What happened at COP15?](3a3d61cd-b1bd-4e27-9c77-5b5f30193bf2.md) · *markets*
 - [Rubio has it wrong on TikTok](de21e06c-13cf-4526-9bcc-eff2f55d0cbf.md) · *gillian-tett* (technology)
 - [UK plan to relocate asylum seekers to Rwanda is lawful, court rules](97cdc53d-02ee-4c56-91b5-717309173793.md) · *ft*
@@ -52,6 +61,7 @@
 - [Lars Windhorst covered bill for Hertha Berlin smear campaign, probe finds](9cf84194-a229-4d26-ac66-3e42c124ef34.md) · *ft*
 - [Old Masters market gets a shot in the arm from the three Rs](b46478cb-a121-447c-8237-1a2467755e1e.md) · *ft*
 - [A hidden gift to Europe’s government bond markets](bf7c1985-648d-46e4-9242-ba2edcf05db3.md) · *alphaville*
+- [Giorgia Meloni scraps plan to allow businesses to refuse digital payments](ae534f8b-24a7-4aa9-891b-6221eb3ce4af.md) · *ft*
 - [Twitter: Elon Musk should replace himself with Sheryl Sandberg or Sarah Friar](57b18b1c-78ce-48f8-9f0f-479d979b7cbe.md) · *lex* (technology)
 - [China/Covid-19: spiralling infections will disrupt supply chains](dce335aa-772a-4df3-b89c-d3f3bce1e154.md) · *lex* (technology)
 - [The year the strongmen stumbled](294056cd-2c03-46ab-8267-00609d3e476c.md) · *ft*
@@ -78,6 +88,7 @@
 - [Elon Musk’s excesses are a test for global regulators](71ad8bd4-bd8d-4653-ac09-ab609057031b.md) · *technology*
 - [The rise and fall of payday lenders](d38efce1-0775-428f-b3e8-3d4dcb45baab.md) · *markets*
 - [China’s botched Covid reopening](ea00d39c-5ec4-49b9-be1f-83d370c1e5a7.md) · *ft-view*
+- [Berlin and Paris urge Biden to extend green subsidy benefits](55848938-8aeb-4776-b733-af6d60e98180.md) · *ft*
 - [L3Harris/Aerojet: small suitor may get greenlight for deal take-off](06b66895-6242-4384-9d9c-d0234d4a3b31.md) · *lex*
 - [South Africa needs to move beyond the ANC](0d55546a-3aa3-4360-a128-252316b30cb0.md) · *ft*
 - [UK digital income tax overhaul delayed for two more years](dd0f067f-3a5d-4f5c-9a49-784f2b174892.md) · *ft*
@@ -86,6 +97,7 @@
 - [UK government to sue PPE supplier over pandemic contracts linked to Tory peer](8a57a680-ea45-4d5b-be82-3cca1e9f305e.md) · *ft*
 - [Second phase of £4.8bn UK levelling-up fund delayed again](d254cca2-122e-4032-912c-52905cf71784.md) · *ft*
 - [FirstFT: The final domino to fall?](2871fa91-56d9-4e16-a4b0-7bccce369dd9.md) · *ft*
+- [Ron Perelman’s Revlon stake to be wiped out in bankruptcy settlement](3ab49585-e0c3-458f-9d1e-9fddd123174d.md) · *ft*
 - [Brazil’s supreme court declares ‘secret budget’ unconstitutional](0b130aa6-73ce-48ff-b627-a2f5a1780135.md) · *ft*
 - [UK mortgage guarantee scheme extended by a year](d0b0988b-2e7e-4b9f-9907-40c9ed9c97ff.md) · *ft*
 - [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](085619e8-9cc9-457f-8b23-ef297e202c34.md) · *ft*
@@ -100,6 +112,7 @@
 - [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](4836825f-a023-4b95-a5da-ab2128061be2.md) · *ft*
 - [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](5a9b2e11-3562-4c89-bdf5-76d0ed46f1c1.md) · *ft*
 - [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](5b64e1a3-c59b-4484-8dd3-5331863dee2b.md) · *ft*
+- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](65b1515f-6475-4044-aa73-46f29d579c5c.md) · *ft*
 - [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](6d870286-a1ec-4840-b078-06d353525e35.md) · *ft*
 - [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](7d8add52-543f-48a4-ad74-0e5360a37c12.md) · *ft*
 - [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](7fd5b981-8d51-4edc-b69c-dede853caa04.md) · *ft*
@@ -115,3 +128,4 @@
 - [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](c6bfc9e5-4c8a-47c2-8177-6c29fba428f2.md) · *ft*
 - [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](cfd38349-847c-41a4-9ee5-275210c4a332.md) · *ft*
 - [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](dc652f3b-47e9-49cf-96e9-d1d02f3251d6.md) · *ft*
+- [Live news updates from December 20: Putin warns Ukraine war becoming complicated, BOJ policy change stuns markets](f466910e-d92b-4dc8-a5f8-8f0d88bd4f66.md) · *ft*

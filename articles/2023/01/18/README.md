@@ -1,40 +1,60 @@
 # 2023-01-18
 
-92 articles · [January 2023](../README.md)
+137 articles · [January 2023](../README.md)
 
 - [Letter: An invitation to the FT to share its quantum insights](67f692b3-7817-4c27-88bc-7f1063887430.md) · *ft*
 - [FT Crossword: Number 17,308](53eb3115-c508-47c1-a2ee-f5f8139be1a1.md) · *ft*
 - [Letter: Freedom and security are part of CBDC debate too](92fb7d93-8705-44a0-850b-65f2ddef1018.md) · *ft*
 - [Letter: What I learnt teaching in Boston and Alaska](5e7f249b-e4d9-49ac-8233-c6fc7d367fdc.md) · *ft*
+- [China tech stocks stage $700bn recovery rally](b7fe7b64-a6ab-4f49-b9a8-a6709cac7c36.md) · *markets* (equities, technology)
+- [China pins growth hopes on struggling small businesses](dba30bf4-c52d-40fc-a4cd-3fc1dc9b879c.md) · *ft*
 - [Letter: Active managers and odious regimes](9f578407-8748-40c8-9faf-313fb5fbf5be.md) · *ft*
 - [Letter: So let’s hear it for tax hypothecation](24e83346-176d-4d43-81f4-f1b0093e3e65.md) · *ft*
 - [Overseas post hit by ransomware attack](b55f4250-9975-4979-ace4-295fe6bbbf3a.md) · *ft*
+- [Letter: London insurance market wants nuanced regulation](bad8050d-d711-41e2-917e-45eb43875d75.md) · *ft*
 - [Letter: The craic in everything — it’s how the light gets in](679155b5-d659-490d-b820-6bf7ce395d98.md) · *ft*
 - [Letter: Germany has no incentive to take up the cudgels for Europe](56c891df-c45a-45f5-95a2-1e0451951fa0.md) · *ft*
 - [Greener together: Grenoble calls on citizens to set climate goals](a36d07ff-3d23-4040-aa0b-dd0c5f406025.md) · *ft*
 - [Where the UK’s ‘world-leading’ online rules lost their way](70c36e06-9727-471b-8fe9-b7fef7e7e47d.md) · *markets* (technology)
+- [Oligarch defends role in disputed enclave as Russia struggles to retain influence](6db56197-49ff-4a78-a656-06193dfcefa3.md) · *ft*
 - [Beijing’s new tech control strategy](a97c2ed2-a5fa-441c-bdd2-9933e63e8b0c.md) · *technology*
 - [US-China relations pursue an ominous path](1a54fa3e-2a7e-49a9-9e83-0b4beedaeefb.md) · *ft*
 - [What’s the bid for this rarest of Bugattis?](c5b14afa-21c3-4670-9fe6-f6b15428f133.md) · *ft*
 - [IT sector jumps to record share of Value index](b4089b0e-3482-4125-ba6a-d5ea098befcc.md) · *markets* (equities)
+- [New Olympique Lyonnais owners plan Spac listing](c74b5e96-c1ab-463e-9c4f-3e469e543d6d.md) · *ft*
 - [Post-pandemic downturn enforces Big Tech ‘correction’](8a27c805-b478-46bf-8990-79c0708cc155.md) · *technology*
 - [Companies parachute accountants in to fix flawed ESG data](98324acb-cce8-44cf-8a9d-87213084ac0c.md) · *markets*
 - [Peltz fixates on $71bn Fox deal in fight against Disney and Iger](900b2972-f98a-43d1-8d99-c24904d00072.md) · *ft*
+- [Davos: There’s life in global capitalism yet](bd2f5c7c-9cbf-4892-bf16-ed9dd90059bd.md) · *martin-wolf*
 - [How Royal Mail’s hacker became the world’s most prolific ransomware group](5d53c9fe-ce36-444b-bcf0-f55f81cff93d.md) · *technology*
 - [Democrats scramble to limit fallout from Biden documents debacle](af38ff10-5777-4b83-a97d-c07da30ec98f.md) · *ft*
 - [Curator’s picks: Cézanne at London’s Tate Modern](7c41846d-8003-4309-9939-9946998810b5.md) · *ft*
+- [Science is losing its ability to disrupt](c8bfd3da-bf9d-4f9b-ab98-e9677f109e6d.md) · *ft*
 - [Business leaders must understand Vuca and Spofs](0f2aae9d-4e96-416c-8142-d03d993726b0.md) · *gillian-tett* (technology)
 - [Third-term Xi Jinping seizes the hour and misses his moment](98b7d48e-4b16-44ae-a839-3936a5ec1063.md) · *ft*
+- [Messina Denaro’s arrest saps strength of the Sicilian mafia](b810bc5b-4cbb-4605-966d-73b1146baa02.md) · *ft*
 - [Defence minister faces ‘Herculean task’ of making Germany combat-ready](72e904f4-9106-4b21-9d3b-be7562bb2f7b.md) · *ft*
 - [How can we avoid being taxed twice?](60c5ac83-e1dc-445d-bafc-ab3ad499ab3a.md) · *ft*
+- [What it would take for Apple to disentangle itself from China](74f7e284-c047-4cc4-9b7a-408d40611bfa.md) · *technology*
+- [Defence industry’s business model transformed by war, says German contractor](d63f7298-f6e8-4b1d-95e1-92437747d67e.md) · *ft*
 - [Danone lawsuit could be test case for new war on plastics](5a575e20-2d49-475e-9936-47c4bf641678.md) · *ft*
+- [‘Me’ time — an Amy Hwang cartoon](98fb1b07-d6e8-470c-950a-5d752686c996.md) · *ft*
 - [Beijing’s new tech control strategy](f0479aae-5ea4-4918-9591-012432751b31.md) · *ft*
+- [A turning point for Tesla?](bfd041ed-c874-4b81-a5b3-cf0bfa6e2f15.md) · *technology*
+- [EU parliament graft scandal to widen as main suspect turns informant](b3699fdd-a7aa-4455-9f60-e87fd9bdf40d.md) · *ft*
 - [Apple/chips: homemade chips does not mean homemade fabs](05f4581a-102c-4acb-8c52-dbfede6198bf.md) · *lex* (technology)
+- [Soft landing?](de5340e7-0912-4a1a-85b1-7f2ce02b6561.md) · *unhedged* (markets, equities)
+- [It’s the currency, stupid](ef56e83b-4e6c-41b9-b404-ab84da34776f.md) · *alphaville* (markets, martin-wolf)
+- [UK inflation falls for second month in a row as fuel prices ease](6cdbacad-be8a-4ea1-be90-a503d8137bd8.md) · *ft*
 - [Condé Nast to move out of Mayfair office Vogue House](872b123f-c12f-431d-b024-2acebb8363e1.md) · *ft*
+- [Burberry and Richemont sales hit after China’s Covid surge hammers demand](d16cd636-70ba-43aa-921a-cb2fdce788ad.md) · *ft*
 - [Further reading](ef94f387-4033-4fa3-b416-cb7918397c91.md) · *alphaville*
 - [Brady bonds 2.0](33ef9a5d-8e28-4f16-b899-7b706dfacb84.md) · *alphaville* (markets, martin-wolf)
+- [Bank of Japan DGAF](8f474231-1463-44cb-b5ef-30823952857a.md) · *alphaville* (markets)
 - [Global oil demand set to reach record high as China reopens, IEA says](fb9dde20-96c2-4001-a37d-931fdcac667a.md) · *markets*
+- [Political interests drive the retained EU bill, not policy](c2128498-7ad9-44ed-a2ae-221a569e616a.md) · *ft*
 - [US stocks sink after disappointing retail sales data](bd8526f1-16a1-48b2-aa6c-53bef23098b1.md) · *markets* (equities)
+- [Bitcoin surges as investors return to riskier assets](a14bc2c5-f9c0-4020-b775-7028f1708cda.md) · *markets*
 - [Deutsche Bank prices ‘panda bond’ to raise Rmb1bn](343851a4-17ac-4b87-a985-c0ecd05de27f.md) · *markets*
 - [Don’t be afraid of the big bad fish: three special Rowley Leigh recipes](1d8be8c9-0741-40f3-8531-54ac7f0c5cd1.md) · *ft*
 - [How a US industrialist created the UK’s most vibrant new photography hub](ed74e1db-9a8a-4783-9181-59d81106a311.md) · *ft*
@@ -47,6 +67,7 @@
 - [There is no path back to a pre-Brexit Northern Ireland](f2e5a5f4-38b8-44ab-8230-ba28c5971ba4.md) · *ft*
 - [Semafor explores options to buy out Sam Bankman-Fried’s interest](0d9984be-a277-4dfa-92bf-bb6cadc8e2cc.md) · *markets* (technology)
 - [Scotland’s R&A joins sports streaming rush to find golf fans](b8431759-6990-4c33-b18f-412f5f8e333e.md) · *ft*
+- [Erdoğan brings date of Turkish general election forward to May](bb92ed04-e710-4e54-a5d9-e9013e604301.md) · *ft*
 - [Pearson beats profit forecasts as digital revamp shows positive signs](dbdbc9ad-2a16-4683-8ab7-df4898fe076e.md) · *ft*
 - [Japan is going to have to start culling its zombies sooner or later](994ef667-84da-4ccc-8921-b8db81576751.md) · *ft*
 - [Activist fund takes aim at South Korean tobacco maker KT&G over dividends](bdbe96b9-3225-4ba6-bbcb-578529087a1f.md) · *ft*
@@ -56,18 +77,29 @@
 - [An AI just passed a university exam (but don’t panic: it was only economics)](6078bcdd-3a83-4db7-9d12-582a58ce203b.md) · *alphaville* (technology)
 - [Pearson: high-flying Bird lifts publishing’s Fallon angel](13663b80-9e4f-4d20-841f-8b2bb83e0fd5.md) · *lex*
 - [UK government warns mobile and broadband groups against 14% price rise](3be8142b-e0ca-475a-a837-a5d8f1f58b7d.md) · *ft*
+- [China to launch state-owned ride-hailing app to take on Didi](dbdcd9fb-e500-48d3-bbba-487289f674d6.md) · *technology*
+- [Just Eat Takeaway shares jump after it returns to profit](d762542b-c3d0-4c7f-a5fd-78c53b31fbe2.md) · *ft*
 - [The Era of Markets ended in 2019. What comes next?](ec1ff146-ab34-49a7-b908-f3deaa68e80e.md) · *gillian-tett*
 - [Shein in talks on fundraising that would slash valuation from $100bn to $64bn](e84a6fcd-0881-47a1-b5dd-610ab72e7fdf.md) · *technology*
+- [Bruno Crastes battles on at H2O following investment ban](810a76ca-33c5-4798-9760-f5f51bcfd2c1.md) · *markets*
+- [Chinese snooker players charged in match-fixing probe](c7ced26a-25fe-4fec-9691-ee1de40c4da2.md) · *ft*
+- [Renault and Nissan near deal to reshape historic alliance](7210f6ec-da8f-42e2-9e90-b31bd49c08db.md) · *ft*
 - [How AI is combatting burnout](0ae4f152-dec1-4d8e-9ffb-656c09e7c83b.md) · *technology*
 - [BASF/Russia: ending Faustian pact creates recurring costs for Germany](29232274-1042-4efd-9241-34681bd61184.md) · *markets* (lex)
+- [UK ambulance strikes could last until Easter, unions warn](c19e9533-9c42-413b-a0d2-7b1e495403e6.md) · *ft*
+- [Buyout firm EQT became ‘a lot more paranoid’ as dealmaking tumbled](f09b0736-7e36-4015-9945-d39a1c07c377.md) · *markets*
 - [Britishvolt site draws interest from more than a dozen companies](1fec5eb5-e2e3-4e26-b613-0b6bfdd2849e.md) · *ft*
 - [US’s Yellen and China’s Liu seek to ease concerns over economic tensions](23717dce-55db-4f3d-a554-379fc24fe843.md) · *ft*
 - [Charles Schwab: the biggest US bank you have never heard of](e941de99-47e6-4d78-95a0-130aa382325b.md) · *lex*
+- [Optimism grows on world economy but business remains wary](75164765-724b-4ccf-8438-92102ffdc8f6.md) · *martin-wolf*
 - [The Bank of Japan’s policy predicament](4b446f30-3681-45f7-b925-ea352ef22c88.md) · *markets* (ft-view)
+- [Israel’s top court rules against appointment of Benjamin Netanyahu ally](a8c2c6ac-bd48-47c0-8d96-ec530b868cb9.md) · *ft*
+- [US prosecutors charge Russian founder of crypto exchange Bitzlato](ccf3817f-8c0f-4654-a37d-a395a1d1c667.md) · *markets*
 - [Dollar touches 7-month low as Fed rate rise expectations slide](44e61671-458b-41bf-bd67-2c1f1e07f72e.md) · *markets*
 - [Questions swirl around tax affairs of former British chancellor](e621ac0e-8aeb-4216-b506-d244a28f3e97.md) · *ft*
 - [Elon Musk made ‘split-second’ decision on Tesla tweet after FT report, lawyer says](3a0fdb51-a65e-4e57-a4c4-649ba3e88097.md) · *technology*
 - [Peter Thiel’s fund wound down 8-year bitcoin bet before market crash](0a1d5597-7145-4035-987b-ff033bba3d75.md) · *markets* (technology)
+- [John Kerry says Europe could do more to match US on green spending](86b5386c-79ff-4aea-81cc-f39efe8ccd7c.md) · *ft*
 - [FirstFT: Ready for Ron](241d801a-a3fa-40f1-8120-8d0b8eb005a5.md) · *martin-wolf*
 - [Keir Starmer to tell Davos he wants to fix post-Brexit relationship with EU](a13f684f-f55c-4e83-b5ee-55bb3ce55712.md) · *ft*
 - [Crypto broker Genesis prepares to file for bankruptcy as soon as this week](2a163bd2-3cd3-4869-bfc0-c0364eb27937.md) · *markets*
@@ -77,19 +109,32 @@
 - [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](08ba099f-082a-42d4-8dd5-ccc2a83245b8.md) · *ft*
 - [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](0a89997a-125f-478f-b0ad-26e2b547150f.md) · *ft*
 - [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](0df74a67-6298-4da3-9ebe-ecace6f1ad13.md) · *ft*
+- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](1341ec77-8e42-4d77-aee5-012025a5ba5a.md) · *ft*
 - [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](1dd3c65b-9e81-4170-a2d8-6edd796e3184.md) · *ft*
 - [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](29011b80-3c27-482b-a953-8c1a7bf63455.md) · *ft*
 - [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](31002ae0-162d-4f84-8a8b-0ccc8835bf55.md) · *ft*
 - [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](3e870f4a-bccc-4804-9af4-aeda38f0ef85.md) · *ft*
+- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](4dfc623e-676a-4745-98a9-58845f2da573.md) · *ft*
+- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](590b28bb-29b6-4efc-b963-e8b3c384d915.md) · *ft*
 - [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](5c45e900-d1c7-4d18-b210-dc533af9c720.md) · *ft*
 - [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](5d60113a-1c32-4fc2-8801-9d42d34ad0eb.md) · *ft*
 - [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](658ee59e-acc3-41f9-a35c-732088f351be.md) · *ft*
 - [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](6b494549-041f-4767-8c79-cac51c746f22.md) · *ft*
+- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](7e1815c4-4d1e-4a22-9970-72ebe04f60e7.md) · *ft*
 - [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](88f271f5-9040-4c4c-9b22-af66f31e6e70.md) · *ft*
+- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](8edbd61a-dc68-4cfe-b342-26d2883f8058.md) · *ft*
 - [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](9d036780-cb9f-463c-82b9-84bc84167513.md) · *ft*
+- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](a3e16256-37ba-445d-9f92-2da525ecc200.md) · *ft*
+- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](a8c09cfd-017a-4b0a-9c9b-b5673a00b468.md) · *ft*
 - [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](a9334899-0f5e-4e10-a85d-7ba640a048f7.md) · *ft*
+- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](b2a91fad-eb57-4759-b7ec-36b2d91d7675.md) · *ft*
+- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](b4b317e2-c095-4500-8b3f-ce2649ffd890.md) · *ft*
 - [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](bd89b3fb-0d4a-430c-b7fc-ae8293627c36.md) · *ft*
+- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](be0ad69d-30c6-4a04-8a61-091b652b06b2.md) · *ft*
+- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](be1cbd14-a098-4da7-b43a-2582a6a1d1fd.md) · *ft*
 - [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](c1dc7ea3-e08a-4b26-9ca2-f646bf6de647.md) · *ft*
+- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](c5b9139e-7213-4f7f-9358-320801180ce2.md) · *ft*
+- [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](c8d98d78-87db-4107-9a80-6dfd202e254d.md) · *ft*
 - [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](d25def82-f14d-48b2-b8b4-31dda2a14c3d.md) · *ft*
 - [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](d48f5059-bff1-408c-a164-f0189ce8020e.md) · *ft*
 - [Live news updates from January 19: Netflix CEO steps down, US hits debt ceiling](e4d5cd16-c561-4b53-a70d-6e3db3f322ab.md) · *ft*

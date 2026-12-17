@@ -1,6 +1,6 @@
 # 2022-12-06
 
-166 articles · [December 2022](../README.md)
+171 articles · [December 2022](../README.md)
 
 - [Investors need to adapt to the new multipolar world](eb438152-c9bd-467b-b468-6a103aa4216c.md) · *markets* (equities)
 - [FT Crossword: Number 17,270](3ddc7149-efa3-4023-a128-5172ead54514.md) · *ft*
@@ -57,6 +57,7 @@
 - [Law firms expand digital skills plans as Big Tech sheds staff](74677e93-4db1-4f3a-bf91-83f0021cca35.md) · *technology*
 - [Practice of law: best practice in legal work](24fd311c-ffa2-46ca-a1aa-60b2a323dfbe.md) · *ft*
 - [EU to deploy border agents in the western Balkans for first time](5cddd3f4-3e6d-414b-b6e5-7c2d2e94129c.md) · *ft*
+- [Could the 4-day work week . . . work?](36c4955f-4fe1-414a-8f1a-00f4d4deb039.md) · *ft*
 - [Could the 4-day work week…work?](9a71b302-a245-4653-820d-179fd44d45fb.md) · *ft*
 - [Schwarzman and Gray really love Breit](c041e414-50b9-445c-9d8b-bab8b7578dd0.md) · *ft*
 - [The White Lotus’s take on Gen Z style is irritating people](77b43813-a69c-452a-bd02-91f8c226663d.md) · *ft*
@@ -125,6 +126,7 @@
 - [Signature says it is ‘not just a crypto bank’ as it sheds deposits](616a6900-43bc-4fa7-bde1-543ae799adfb.md) · *markets*
 - [Trump Organization convicted of tax fraud in Manhattan trial](b6f6dee4-7869-4324-8a19-604bf506fc83.md) · *ft*
 - [Argentina’s Cristina Fernández de Kirchner convicted of corruption](553db204-5f14-4f23-b995-616788973cc7.md) · *ft*
+- [FirstFT: Double blow for Trump](43aeb8b0-34c8-46ec-a888-a6ca36bf0a9a.md) · *martin-wolf*
 - [GSK and Sanofi shares surge after Zantac ruling victory](c52440c6-8309-4d60-810f-512b67cec89c.md) · *ft*
 - [KPMG staff cheated on professional tests, US regulator says](48931bc2-c1de-4b9f-8dcc-3d398d50354e.md) · *markets*
 - [Democrats expand Senate majority after winning Georgia run-off](1c0a2463-6c5b-4896-aff6-fd1624b8815a.md) · *ft*
@@ -137,11 +139,14 @@
 - [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](27783ab5-a564-4128-91da-675fdeb83421.md) · *ft*
 - [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](39dd5fbe-175c-480f-a1d9-e6ee003ca900.md) · *ft*
 - [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](3b6c8dea-bf4b-4b29-a8bb-0fbe720e2ed2.md) · *ft*
+- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](45322c0f-d2af-44dc-a735-3fb20f113ff2.md) · *ft*
 - [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](4a597ab0-d6ef-4d07-a39e-079b0facf5cc.md) · *ft*
 - [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](4e0e748a-f5c7-41a1-a03f-6e46e15abe29.md) · *ft*
+- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](55f4564b-ce71-4c7f-902d-ba5965da4b6d.md) · *ft*
 - [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](58a18776-7da8-4bba-93ff-383284a8db56.md) · *ft*
 - [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](69843563-63a7-4fb9-9611-8bb82bfa3a33.md) · *ft*
 - [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](6b566f00-72f7-4084-a492-a870439ffaa0.md) · *ft*
+- [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](741412e7-2f26-482f-b760-9591d54e324b.md) · *ft*
 - [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](75b0cc1c-3842-4ffe-b3f3-deedc71a9e70.md) · *ft*
 - [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](7b9a8fa0-16e7-4bfa-b800-017fe057461b.md) · *ft*
 - [Live news updates from December 7: China retreats from zero-Covid policies, Democrats expand Senate majority](7e6d09df-6d71-469b-804e-c22f1d492253.md) · *ft*

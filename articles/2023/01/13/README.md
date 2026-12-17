@@ -1,20 +1,25 @@
 # 2023-01-13
 
-113 articles · [January 2023](../README.md)
+133 articles · [January 2023](../README.md)
 
+- [Letter: As executor of a friend’s will, here’s my list of gripes](f0910308-dc9c-40b9-afca-8a46ade6fa08.md) · *ft*
+- [FT Crossword: Number 17,304](dcfe2c17-1fed-4f3a-971f-3c3305aaca3d.md) · *ft*
 - [Letter: City grandee’s take was galling and barely credible](25ce4dbc-faf3-432d-8061-e457baa7d324.md) · *ft*
 - [Letter: An interesting article on UK financial services bill](96230938-05cc-4f9e-9709-1bc8a7037745.md) · *ft*
 - [Growing struggle for owners of flats trading up](a9b2d07b-62b1-4c0b-9b1c-09466b660fb5.md) · *ft*
 - [UK mortgage costs rise to highest proportion of income since financial crisis](59894eb5-cef3-4e77-a683-3803c9358e4e.md) · *ft*
 - [UK paramedics strike over pay and state of health service](95db5155-932b-4efc-8d4c-190cf71a005a.md) · *ft*
+- [Letter: Europe’s single market: UK and Swiss perspectives](5dc09349-6949-413e-944a-1c41c11c763b.md) · *ft*
 - [Letter: Comparing Sub-Saharan Africa and G7 debt ratios](db9215c1-ff8f-4735-8116-59e66293ce98.md) · *martin-wolf*
 - [Apple CEO Tim Cook to take 40% pay cut this year](6c09435a-669c-49b0-af03-b5852d752b8e.md) · *technology*
 - [China moves to take ‘golden shares’ in Alibaba and Tencent units](65e60815-c5a0-4c4a-bcec-4af0f76462de.md) · *technology*
 - [Letter: Why is a Danzig freeport not a model for Ireland?](f556ad4b-3a87-4638-9317-993bf39ecec6.md) · *ft*
+- [Letter: No Americans I know are taken in by Montecito Two](e0e4a5d9-03df-465e-b8c4-49da86acda9a.md) · *ft*
 - [Letter: Don’t let central banks shun the climate crisis](9c350ffc-16c3-4d43-bf4e-6d119adb6516.md) · *ft*
 - [Vodafone plans hundreds of job cuts in bid to rein in costs](ae366c72-a7e6-4ccb-942d-8e5323b4ea5e.md) · *ft*
 - [Can we talk more about my pension this year?](e561454d-e089-4e94-b028-843c23460640.md) · *ft*
 - [Academic alliances aim to put purpose and planet at core of curricula](23988b13-e159-415d-8319-0da5d14fbff4.md) · *markets*
+- [A trillion-dollar blind spot for asset managers](92e9ab44-a852-4c96-86e6-3b10f796e858.md) · *markets*
 - [ESG accounts for 65% of all flows into European ETFs in 2022](a3e9d87f-fa6f-4e5e-be6e-e95b42af2fec.md) · *markets*
 - [Can Netflix’s Break Point revitalise tennis?](573f7826-688b-4373-a7f2-a80e28b126ba.md) · *ft*
 - [Pakistan’s debt crisis](e6eee49f-7b13-4a39-8613-4dff7bd506cd.md) · *ft*
@@ -26,6 +31,7 @@
 - [Questions of privilege](e7d1c638-03d2-469c-915c-f62e2fbd7772.md) · *ft*
 - [‘The best advice I’ve been given’: Cynthia Nixon, Kengo Kuma, Gilbert & George and co share all](80f6e6c6-2ef8-4a0b-9b5e-8b095c8249e8.md) · *ft*
 - [In Dhaka, a prime minister’s ‘vendetta’ is shaping politics](02e9247c-8161-450f-8da1-8fd37eb061ac.md) · *ft*
+- [Private care homes push for sharp rise in prices to take on NHS patients](a2ad1787-eb3c-4f21-b138-a12670d7aaa1.md) · *ft*
 - [Advice plans under scrutiny after Peter Hargreaves’s criticism](684c9311-6d65-49ee-8f0b-ecb80b7062bd.md) · *markets*
 - [Screenwriter Tony Kushner on getting inside Steven Spielberg’s head with The Fabelmans](5c650367-59aa-425d-ace0-3176b5dceeac.md) · *ft*
 - [Emerging market governments raise $40bn in January borrowing binge](ab26195f-dd30-41dc-bea2-21a1c6fe67fe.md) · *markets*
@@ -53,13 +59,16 @@
 - [The rag rug’s new heyday](6f21bc24-0e27-43ab-9bc5-dde9bf0f5aee.md) · *ft*
 - [US stocks notch largest weekly gains in two months](01a1b419-9523-459c-85b0-b856af81f23d.md) · *markets* (equities)
 - [Margo Price: Strays album review — off-piste country music with sharp lyricism](79e76496-53ed-44f9-b71c-3174c33e2987.md) · *ft*
+- [Why Olaf Scholz is reluctant to send battle tanks to Ukraine](9e0e5ed8-a924-469d-bea7-dc0de81f2c82.md) · *technology*
 - [EY probed after breaching term limit on Scottish water company audit](252478b8-10f2-400b-800b-f03e05339f8e.md) · *ft*
 - [888 finance chief to quit as betting group’s revenues fall](1536d8d8-6a2d-4213-a223-18a1f9c67cf7.md) · *ft*
 - [A Mountain to the North by László Krasznahorkai — gardeners’ world](06de3006-6c03-435a-9fba-feb4a746ee61.md) · *ft*
 - [The misery of the always-switched-on parent](43becfbb-8e18-4fe7-a459-fac715e8a578.md) · *technology*
 - [Homebuyers want a piece of the Acton](c1c50a4b-ace0-4541-87b6-b8f138fa385d.md) · *ft*
+- [How to create the dressing room of your dreams](9cc11b41-b145-4dc7-9a77-1f5174e536a7.md) · *ft*
 - [Dungeons & Dragons & fear & loathing](b8f27121-ac91-45c8-9f4d-7a1d86115c19.md) · *alphaville*
 - [Crypto.com to shed 20% of staff in latest industry job cuts](acf7e553-785d-4dec-95a1-a0a310d11fff.md) · *markets*
+- [Tesla cuts electric car prices across Europe and US to bolster demand](e5f8fa7e-c56f-4ec0-bdd5-39ecebb4e741.md) · *ft*
 - [The price-to-fantasy ratio that beguiles investors](569fd812-4725-43b6-b31f-1d4207d6dba2.md) · *markets* (equities)
 - [Prince Harry, ‘Spare’ and a new reckoning between the press and the royals](3c618795-14f8-47c2-a0b2-dad3b8649dec.md) · *ft*
 - [Fears of recession in Germany ease as economy grows 1.9% in 2022](bc663ce9-8c13-4715-a158-41fd200534d5.md) · *ft*
@@ -74,6 +83,8 @@
 - [Revolution Beauty accounts probe flags multiple concerns](f7aaa472-24ed-470c-a13f-d1f40f33c8dc.md) · *ft*
 - [ECB urges lenders to fix risks in trades with hedge funds and family firms](6000e74a-5d2f-4393-b48b-6c5567e60995.md) · *markets*
 - [The 1975 give a house party with a very special guest](e9eb1683-740e-42c6-8d17-f4ac6a2cc032.md) · *ft*
+- [The west has changed its thinking on how to outsmart Putin](f320559c-2e59-426d-86af-31c24d790e0e.md) · *ft*
+- [Coinbase and Binance diverge in outlook for 2023](6817fceb-01c9-4531-9965-2a43b42216be.md) · *markets*
 - [‘Baroque’ approach to fine dining ends as chefs rein in excessive creations](dcd47c9a-c8d8-4c3d-9b55-0f3b12ac6fc7.md) · *ft*
 - [Covert communication in meetings — an Amy Hwang cartoon](5cafb2dd-b38c-4b62-adc6-2feba5ca865a.md) · *ft*
 - [Musk, FTX and the politicisation of everything](383f74ef-86cd-419a-9fce-e79919086bcd.md) · *ft*
@@ -93,22 +104,31 @@
 - [Inflation hits London barber shops with the £10-plus haircut](08542d1a-1228-4e7d-b516-000b92290c85.md) · *alphaville*
 - [The dawning of the quantum age](3282f918-59b7-4c3a-8a78-9346d7915159.md) · *ft-view* (technology)
 - [The retirement revolution is only just beginning](f7cd0458-57a3-486d-86dd-2b515ba95124.md) · *ft*
+- [Investors’ Chronicle: Tesco, J Sainsbury, Marks and Spencer](7afb4393-60b3-49da-8616-5fb26c324a68.md) · *ft*
 - [Directors’ Deals: HeiQ shares face long road back](282bfbdd-49ed-4bf2-b063-4748718ab92e.md) · *ft*
 - [Wall Street issues note of caution after Fed windfalls](ca4f44ac-1156-414b-891b-a1d58c7bc225.md) · *ft*
+- [Janet Yellen warns US will hit $31.4tn debt ceiling next week](d3f91715-8689-4ac7-91bb-2a9b335ccc31.md) · *ft*
+- [US banks: shrinking deposits will add to pressure on funding](ee22caa1-cd94-4482-ac4b-8300de9b5165.md) · *lex*
 - [Disney activist Nelson Peltz faces questions over Trian’s record](2fe0f5b3-28e8-4163-a5f7-f0f2af3ed0e4.md) · *ft*
 - [Anti-strikes legislation is ‘unworkable’, say trade unions](6a5b5c02-3be3-4202-a67e-2ae0b107abc7.md) · *ft*
+- [Rishi Sunak prepares big push to tackle economic inactivity in the UK](730bbd85-3e15-4e06-8602-c516d4b3e52a.md) · *ft*
 - [Britons turn to private healthcare as NHS crisis worsens](a62f6a1e-d742-4bc0-93b3-dde86dd56e03.md) · *ft*
 - [Can Lula put Brazilian democracy back together again?](a6143da4-50ae-4a69-ba29-190a8bfa37c1.md) · *ft*
+- [Culture secretary examines plans to punish tech bosses over online harms](8b8f16ea-9142-4dee-8d84-cfdbf00ec04a.md) · *technology*
 - [Private markets are more likely to deflate than implode in 2023](2b04ccec-035c-4d66-871e-7ecca4e45b2c.md) · *markets*
 - [Scandinavian monarchies struggle with their own royal ‘spares’](56c77833-dc97-4650-a280-5df3f572ad85.md) · *ft*
 - [Letter: Saying yes to a rigid corset, but no to antidepressants](5a57680b-cfa8-4c8d-a2dc-50a63303b1a5.md) · *ft*
 - [Letter: Recalling a deathbed plea](7dd18f8a-32e5-4d77-8c73-2f38e3cd3f1a.md) · *ft*
 - [Letter: 1973 — a year of bleak novels and Depression-era films](7ca9f01d-1747-469a-92ee-2654c4b6d278.md) · *ft*
 - [Letter: The tragedy of Van Gogh’s masterpiece in royal blue](ebe71a98-40bd-474d-b22f-350c775e845e.md) · *ft*
+- [Letter: Dumbing down the engineer’s toolbox — again](9e96c229-71b6-4388-8e31-e21d3e19cf54.md) · *ft*
 - [Letter: Voters won’t tolerate New York’s Pinocchio politics](b09ceaf6-434a-4c9c-b79c-943400cd6886.md) · *ft*
+- [Letter: What makes GCSE maths so unlike a driving test](82c4fd59-15a4-48f7-816f-c964c8910497.md) · *ft*
 - [Letter: Carbon clocks and Gaussian copulas](f855ecb3-f768-4250-a163-afbba9025559.md) · *ft*
 - [Letter: How a UK scientist saved the human genome project](78da1cfc-bd3a-4734-8985-09fb9ed98146.md) · *ft*
 - [Letter: Happiness stats complicate UK’s levelling-up agenda](f5c50015-6f7e-44b3-9029-baad85c9b46f.md) · *ft*
+- [Letter: Whistleblowers present a challenge for Brand Windsor too](8e246f90-f1fd-4717-8cfc-0146dc46eed9.md) · *ft*
+- [Global bond market rebounds strongly as inflation fears recede](da3d4b6d-f454-475c-b886-a93585813bc6.md) · *markets* (equities)
 - [‘Man against fish’: Cornwall could soon be selling the chance to catch tuna](e8d8a5e1-5121-493c-9bda-294cc9dbf089.md) · *ft*
 - [Prada’s new chief tasked with making generational shift smoother](46a6ec26-fa5f-413b-920d-be0e346e2f7c.md) · *ft*
 - [Alibaba enlists academics in lobbying effort to restore reputation](782da062-45c0-46a9-a6c7-65806042ba56.md) · *technology*

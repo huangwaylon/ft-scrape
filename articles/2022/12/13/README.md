@@ -1,6 +1,6 @@
 # 2022-12-13
 
-150 articles · [December 2022](../README.md)
+157 articles · [December 2022](../README.md)
 
 - [FT Crossword: Number 17,276](6b4ba986-9ac0-4d49-918a-2a0315477c07.md) · *ft*
 - [100,000 newborn babies set to have their DNA fully decoded](4792c3b1-c57c-49d5-a027-03bcfe65220e.md) · *ft*
@@ -50,6 +50,7 @@
 - [Sam Bankman-Fried arrested in Bahamas](81b9a61f-797a-45f2-8553-199a56fded50.md) · *ft*
 - [The crypto winter: will my investments ever recover?](92743ab8-71e5-4a26-b344-d85f4f8b9f76.md) · *ft*
 - [Hungary unblocks EU stalemate](2523dda2-c2f3-47ce-b754-e5b61bbf7571.md) · *ft*
+- [An earnings recession without an economic one](ffe3c0ee-932a-450d-83d6-25d7bef93b73.md) · *unhedged* (markets, equities)
 - [Pharma and funeral stocks rally as investors ride China’s Covid exit wave](6803ebd2-e185-4088-9ac7-21a24b4e4d0a.md) · *markets* (equities)
 - [UK private sector wage growth accelerates](2d05cfb9-a39e-4acc-afd2-bb5e8ef2ac46.md) · *ft*
 - [Further reading](bcaebb94-2308-4429-8e28-7f2e3a1b7136.md) · *alphaville*
@@ -71,6 +72,7 @@
 - [Men’s formalwear is becoming jazzier off the red carpet, too](a2273f83-13de-42cd-aab0-1221eee10fdf.md) · *ft*
 - [New handheld consoles are turning gamers into hardware agnostics](1b1b4249-bfcd-4d99-83ef-652f849efc68.md) · *technology*
 - [Moderna’s mRNA cancer vaccine shows promise in early trial](455ef4e3-b870-4baa-9b05-977329e24356.md) · *ft*
+- [A historic breakthrough for fusion energy](13bbe994-345e-4c75-bc49-7f94e1ad5a0c.md) · *markets*
 - [Christian Marclay, Centre Pompidou review — how to remix modern life into engrossing art](c6d0e680-f53d-40b5-a72c-8a2a40e6b5eb.md) · *ft*
 - [Contract bridge: Identify and use all means to isolate threatening opponent](71e06bf3-653a-4645-ae1b-452b048a907f.md) · *ft*
 - [Russian fertiliser billionaire pushes for ammonia exports](c617b4a1-3750-47cc-b4e6-fa963b572f1b.md) · *ft*
@@ -119,6 +121,7 @@
 - [The best business books to read now](2a0a5b1b-eb15-4d59-86d0-da77846c94f3.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](02879483-47f4-4ced-8b0e-e88432144c97.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](08650a03-2a2f-4c8b-9709-6ee26275cd89.md) · *ft*
+- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](09ffd83d-da1c-4530-974f-85e027fb0c0d.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](0e0162b4-9835-4c02-b4f6-d81509a35516.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](1619b495-317b-4225-8a0e-9184b5f90afe.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](186dfc99-0381-4716-8b0a-059bf9c65af0.md) · *ft*
@@ -129,7 +132,9 @@
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](32c16d7c-f7fd-4c3d-925d-432423700983.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](37392049-f523-40d8-9603-efdd76ca8eb3.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](38b86fb6-9ca3-49e8-a442-c4e9fb5c933f.md) · *ft*
+- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](40a6c81e-f2dd-415e-9389-be3017583d56.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](472a2b00-2ef0-4fd5-b52f-fe25fd6d3200.md) · *ft*
+- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](4f263e0d-f4d5-4c0d-a28c-fd9e66f5d9ed.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](4f890671-cc75-4ad7-99b3-7c8297a974d6.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](63d097a8-396e-4e4b-93d3-b59df0ea6e61.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](63f90432-283a-4179-9004-a2ca09584adc.md) · *ft*
@@ -145,9 +150,11 @@
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](a1c15976-e3f2-4f1a-b94f-836ef2a48888.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](a6282798-4512-4788-b8c3-9dd85d804622.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](c0530728-d879-4119-b8f7-848a5cb9de4d.md) · *ft*
+- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](c0f0a562-369f-4fe9-8922-8a10e129f598.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](cbef0dbd-c1f7-4a9a-9367-94ed706f9ebb.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](cf591ead-5597-4b5d-9c84-906aabffe8fa.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](dce7ddc4-978d-4ed0-bfd5-c2270f939297.md) · *ft*
+- [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](dffe704c-0e58-4025-9a1b-9807930ac2c7.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](e3a75f7d-f637-49ec-ba2d-b6a4960dd1f8.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](e62fc6e1-8632-4e1d-a3f0-706fa49865a5.md) · *ft*
 - [Live news updates from December 14: Fed raises rates 0.5%, UK inflation slows to 10.7%](eb3e84df-3b47-4fe9-ab8c-100b6b0f37c8.md) · *ft*

@@ -1,7 +1,8 @@
 # 2023-01-17
 
-87 articles · [January 2023](../README.md)
+142 articles · [January 2023](../README.md)
 
+- [Letter: Another reason insurance has proved technology-shy](c4c9dbac-67cd-4ef2-b6e1-769416bb6245.md) · *ft*
 - [FT Crossword: Number 17,307](1932de25-22a6-4cf0-8f1c-ce19a7962109.md) · *ft*
 - [Letter: How failing GCSE maths left its scars on one pupil](a74d80fb-89b0-4c23-b0ef-95ecf521f04b.md) · *ft*
 - [Letter: The NHS has no reason to fear serious competition](1ea976d6-37bb-46d6-bfbe-bc5156b9639e.md) · *ft*
@@ -11,37 +12,71 @@
 - [UK government plans to curb protests](9b2aeb73-30e4-4eab-be59-5b76a2512a39.md) · *ft*
 - [Meme stock investor Ryan Cohen launches activist campaign at Alibaba](d5d2f8b8-40d1-4a23-998c-72a717eb56d1.md) · *markets* (technology)
 - [China’s population falls in historic shift](00b48183-0854-4513-a388-f5ef1cb86cb6.md) · *ft*
+- [TSX slams Canada over Chinese lithium divestment order](979f1bdc-4524-4111-be45-87d484156eb0.md) · *markets*
 - [Activists criticise insurance industry’s first attempt to measure carbon emissions](628beeaf-1ede-4bd1-8e92-dd70d7636246.md) · *ft*
+- [Burrowed time: rabbit watches for the Chinese new year](90fa298e-fa25-490a-8a02-032cc49f3b6c.md) · *ft*
 - [Berlin beats back Big Tech](e21691d6-b8ef-418b-9b9c-4e9afa0f7c41.md) · *ft*
 - [In labour markets, the devil is often in the detail](d136bbcb-70c4-4976-9368-6cd39d865a89.md) · *ft*
 - [Companies race to work around choke points in world trade](a8ebdf55-1bdf-42da-90cd-73ceb960e60f.md) · *markets* (technology)
 - [BNP Paribas prepares first Irish ETF launches](94ef7a37-d82e-4d2c-803d-ef1d2d8ee78f.md) · *markets*
 - [Looming Twitter interest payment leaves Elon Musk with unpalatable options](25f67d89-2940-43b9-9a42-bfc34d262631.md) · *technology*
+- [Inside the Chelsea Hotel: ‘It has always been a mirror of what is happening outside’](76caa415-42ba-4c11-ac1f-38a99885820d.md) · *ft*
 - [Forget digital resurrection: let the dead stay dead](ff009304-5501-4f89-8893-7909f88509a8.md) · *ft*
+- [Classic menswear is having a comeback](9d5e2850-3c73-4536-86b8-8d75d76ccaf9.md) · *ft*
 - [SSE warns Britain ‘not moving fast enough’ on green economy](1e25ce22-5bf9-4bea-8008-6fc69d0f58ce.md) · *ft*
+- [The downturn in the dollar is not just about rates](4de92f95-9bd6-487d-822c-e3872f2f8da4.md) · *markets*
 - [Philip Lane: ‘We haven’t seen “normal” in Europe for a long time’](8ff6550e-6a58-4c7b-8be9-2c3c07dfd531.md) · *martin-wolf*
+- [How Apple tied its fortunes to China](d5a80891-b27d-4110-90c9-561b7836f11b.md) · *technology*
+- [Italy’s Meloni seeks to resurrect ‘mythical’ Sicily bridge project](c7da8df7-277a-4640-8dd2-50c02c274646.md) · *ft*
 - [Northern Rock mortgage holders take legal action over interest rate charges](f13fae8c-1e3f-4f75-bc1c-707bfb57d69a.md) · *ft*
+- [How do I choose a stocks and shares ISA?](772e46f9-9edb-4da9-82f3-ed4960a4da7d.md) · *ft*
+- [The latest regulator to take on private equity](83208851-9942-4e18-a018-639b2448facf.md) · *markets*
+- [Berlin beats back Big Tech](7b786c07-0e55-46ec-85ff-550b5c53bb92.md) · *ft*
+- [How do I choose a stocks and shares Isa?](52149349-be6d-4884-a37f-0c498828638d.md) · *ft*
+- [The pressing task of improving the EU’s competitiveness](14ff9103-d65f-4686-8567-ed8e87867cc4.md) · *martin-wolf*
 - [Our 2022 stock pick results](e227af1b-4bfa-49c2-aacb-f325733b3fa7.md) · *unhedged* (markets, equities)
+- [PwC resigns as indebted Chinese developer Evergrande’s auditor](625450b5-1440-4720-99d0-02144ae13281.md) · *ft*
+- [Ecommerce group THG warns on profit for fourth time within a year](7088cb2f-b099-4096-9a8f-971b483dbf17.md) · *ft*
 - [Yen traders brace for volatility as BoJ meets](b179bee9-081f-4ed6-b76f-06dae04768ee.md) · *markets*
+- [Ocado earnings forecast falls short of expectations as customers cut back](55dc310b-f2d0-4901-a972-6e2fed015ca7.md) · *ft*
+- [Further reading](18e618da-8274-4587-b1c6-e92ac2e3b255.md) · *alphaville*
+- [UK ‘nuclear option’ over Scotland’s gender bill is not a party-political bid for war](dffcf7b0-2c64-4dde-ad96-b29e6858a711.md) · *ft*
+- [Social media bosses face jail under amendment to UK online safety bill](c77cf855-c727-4ee6-8a52-76459e553fc6.md) · *technology*
+- [Diageo buys Don Papa rum brand for initial €260mn](3345a0d7-1826-443f-834e-47b173c261de.md) · *ft*
 - [For sale: Twitter’s stuff](c593d397-6b2a-41a5-8123-86778a3f13a1.md) · *alphaville* (technology)
+- [Olaf Scholz picks regional ally as new German defence minister](4bd42ba0-a563-4802-b2af-cc609252ffea.md) · *ft*
 - [Total signals $1bn hit from UK windfall tax](0f798698-52bb-4179-b62c-d0ab428ad661.md) · *markets*
 - [Britishvolt collapses into administration as rescue talks fail](aef7acc5-6c4b-47b3-9ff4-e60d70b615bc.md) · *ft*
+- [Clue Clinic](ae416cbb-ce9f-4121-b245-013cd26e54cc.md) · *ft*
 - [Least Like The Other, Linbury Theatre review — new opera tackles the forgotten Kennedy sister](12613602-6458-43f1-ba4b-cb0bf8ed633e.md) · *ft*
 - [Alibaba/Ryan Cohen: China is no country for bold activists](55a90b5a-7da6-4d9e-b4fe-d8dd0653d73c.md) · *markets* (equities, lex)
+- [Liberal Israelis express anguish at new administration’s rightward lurch](8c0e66eb-d9de-4aca-a237-c57d04eae664.md) · *ft*
 - [What the NHS and royal crises in the UK have in common](5741097b-c5f5-4caf-b2a4-4f861cc4cc17.md) · *ft*
 - [The awkward tax conversations Davos needs to have](ed4a5519-cf6b-4a2b-acb0-343024c0baf4.md) · *ft*
 - [UK train drivers to strike in February after union rejects pay deal](91eb1310-5a81-43f3-af07-2fdc101d32be.md) · *ft*
 - [US stocks waver as investors digest mixed data](01e7e47f-bf8b-484e-b299-e6e8abd85c77.md) · *markets* (equities)
+- [The long shadow of Iraq and its lessons today](9ce9ba7c-235d-4c7a-a463-c64cdbb1b8e3.md) · *ft*
 - [Wise shares fall as transfer volumes drop in last quarter of 2022](80694896-d5a1-4eb7-8bc6-167895bfa25b.md) · *markets*
 - [Corporate insolvencies climb in England and Wales as costs bite](0ba02b95-8e25-4fa4-adcf-8d26635761c1.md) · *ft*
 - [Goldman Sachs’ profits plunge two-thirds as dealmaking slumps](a3025390-63f6-4e39-8ce1-b2321148d1b0.md) · *ft*
+- [Teachers do not need to strike to get ‘attention’, says UK education secretary](5b0e7ec5-7089-4fd2-ba45-a19758ad172e.md) · *ft*
+- [US bank Silvergate sinks to $1bn loss as crypto crisis takes a toll](8c372d9c-6e87-4068-953f-cdfb460edf41.md) · *markets*
+- [RIP ample reserve era?](6bab8f9d-bb66-4c9f-8c29-8c8df46424aa.md) · *alphaville*
 - [Britain’s route to grandmaster for rising chess talents](594e7732-936a-4a94-b510-0e2513cc8a6b.md) · *ft*
+- [Contract bridge: knowledge of lead-directional double defeats excellent slam](93d6062d-83fb-4f6a-9a7c-df4aeffb995f.md) · *ft*
 - [Morgan Stanley’s wealth management unit notches record revenue](317fe1ad-ac3e-44c4-adee-79ed08e6b558.md) · *ft*
+- [Taiwan’s Gogoro signs deal to test EV battery-swapping in India](32a1e590-6349-4166-8c3e-e71142ad5f5a.md) · *ft*
 - [German investors turn positive as recession fears wane](e20fda96-5b64-47fe-944f-0c09e0035ba7.md) · *ft*
+- [Five stars for Dialogues des Carmélites, Metropolitan Opera — outstanding ensemble in revolutionary drama](05655bb1-4292-4567-9e9d-96bbededadb2.md) · *ft*
 - [Scholz is a wartime chancellor, whether he likes it or not](d2fdb3cc-de73-4ad5-85fa-b48a6408f669.md) · *ft*
+- [Covid fraud task force ‘not best value’ for UK taxpayers, admits HMRC](23aa22ce-9ece-4daf-b70b-527c1aa8ff36.md) · *ft*
+- [Gucci’s new look, and other highlights from Milan Fashion Week](1a7dd5c6-5a86-4e35-ad8f-d2091eb56f2c.md) · *ft*
 - [China past Covid infections peak, top economic official claims](b5179624-296d-417f-ac82-ec34b6b63cab.md) · *ft*
 - [Ryanair racks up record bookings as airlines defy recession](79ec42b8-d41d-416f-8c45-a04d2d8013ef.md) · *ft*
+- [Investors slash bets on US stocks as they seek returns in Europe and EM](82830f9a-14b5-40ab-96f6-eba143f0d581.md) · *markets* (equities)
 - [Ionos IPO: German web host pins float hopes on cloud growth](f61b6c74-793d-422d-bbcb-4d392e5331fd.md) · *markets* (lex, technology)
+- [Elon Musk’s Tesla ‘funding secured’ trial to begin after jury selected](739be4bb-5bb3-4c3e-b98d-667a84334dfe.md) · *technology*
+- [Is Hanwoo the next Wagyu steak?](d65f1e4e-014d-4e78-af71-72be40a87412.md) · *ft*
 - [We must tackle the looming global debt crisis before it’s too late](889fec5a-cb62-463f-af8c-22c841bddb65.md) · *markets* (martin-wolf)
 - [EU makes green pitch to rival US subsidy splurge](4177cec6-7f93-41da-aa1e-028afb7601f8.md) · *ft*
 - [Butts — the changing shape of beauty standards](cb4a17ba-6969-4d75-bb46-974ac944e6b0.md) · *ft*
@@ -52,15 +87,22 @@
 - [Morgan Stanley retains edge over Goldman Sachs due to booming wealth unit](bea23439-f30c-4d57-9704-0e36118a7268.md) · *ft*
 - [IMF signals upgrade to forecasts as optimism spreads at Davos](e8177fda-7d4e-42d6-83ab-65d2766a32e4.md) · *ft*
 - [Goldman Sachs: market leader’s cyclicality makes it market laggard](21a57049-40af-4c58-88f1-a6ce4aebf4d6.md) · *lex*
+- [Egypt’s deepening economic crisis](d06a05e7-9e00-4a61-a24a-76e9a621f6a9.md) · *ft-view*
 - [Law firm Clifford Chance pays highest earner £4.9mn in 2022](d2546831-dd88-42be-ab1d-64ad9f080315.md) · *ft*
+- [What is the UK’s retained EU law bill and why is it so controversial?](834ca974-440a-4c68-98eb-9fd79733fb3c.md) · *ft*
 - [Braverman urged to shake up oversight of police after rape case](b6f4e0eb-e781-4968-aee9-65b178b25224.md) · *ft*
+- [Nord Stream 2 investor to exit Russia](421982ab-9782-40d5-80ae-4d046c41c17d.md) · *markets*
 - [Republicans target proxy advisers ISS and Glass Lewis in ESG backlash](44323744-b145-4c49-a821-b1546b722aff.md) · *markets*
+- [Covid will ‘taunt us’ for years, says UK health security chief](531bb01b-288b-4d50-9f20-2fb4d774ca72.md) · *ft*
+- [US prosecutors sweeten deal for companies disclosing criminal activity](0c751c3c-d8eb-42e1-9f29-5a53f065e191.md) · *ft*
 - [FirstFT: Wall Street rivals diverge](855c7441-bce7-4757-8581-1975bc271d9c.md) · *martin-wolf*
 - [Is maternity leave still a career killer?](1535c9d6-ee3c-4514-9a20-174c9b37baf1.md) · *ft*
+- [Thailand’s motor industry becomes a Japan-China battleground](abc79606-5b18-4d4c-b63d-928d7e21b0e5.md) · *ft*
 - [Correction: Liu He](e6a27dbf-32b2-410e-b253-ff005a6b4668.md) · *ft*
 - [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](04601530-608d-4bf0-8011-00d8f4c153e8.md) · *ft*
 - [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](0c180a0f-bf6d-4241-97b4-864b7a12e2e5.md) · *ft*
 - [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](0d34ea93-6ea8-43b6-83d1-b1fc4866ccfa.md) · *ft*
+- [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](1099fe1f-32b5-41af-a4f1-0285eded0689.md) · *ft*
 - [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](115c756d-6aae-4649-9159-32c7bed6bba9.md) · *ft*
 - [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](19d94fc7-869a-455f-b410-8f29b9bb85ad.md) · *ft*
 - [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](2ba850aa-be57-44aa-9909-c3edfa21b561.md) · *ft*
@@ -69,6 +111,7 @@
 - [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](44361e56-c012-4ce7-89ea-0da5729954c1.md) · *ft*
 - [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](465c16f7-68db-4287-b9a9-7cba56804070.md) · *ft*
 - [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](4a5bc7fa-1cfc-44a6-80b8-111283b3f487.md) · *ft*
+- [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](59d562d7-6493-43b1-ab07-95cb42ac6288.md) · *ft*
 - [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](5fcf1e98-4d78-44b6-92ee-05dc97595605.md) · *ft*
 - [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](60f8d32e-a38c-47f6-8e9a-1714140b1f55.md) · *ft*
 - [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](65faadfc-be10-4b63-9676-b17664af3300.md) · *ft*
@@ -79,12 +122,24 @@
 - [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](976bc50a-a0e5-4eb2-b06f-f58e9d7d5501.md) · *ft*
 - [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](9930e77e-45a6-41db-acbb-6160f162df59.md) · *ft*
 - [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](9e9ebaa5-6678-4ade-8b2a-7e0fe3781481.md) · *ft*
+- [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](9f9e0e56-6476-4362-91bd-9db156106076.md) · *ft*
+- [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](a4d37579-1d25-4dd3-af28-19727ab93e36.md) · *ft*
+- [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](aab942f3-eb22-42b2-b8c8-3baf898b84ec.md) · *ft*
+- [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](ab7b2d08-e586-4905-a3ac-b52f794df36c.md) · *ft*
+- [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](ab8281ec-cfa9-4f25-8820-98c44c98928e.md) · *ft*
+- [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](ac626fe0-146e-487c-8953-5a9903199a20.md) · *ft*
+- [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](b0afd3b0-2646-4e59-9d7d-0abd76d4bd39.md) · *ft*
+- [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](b18eea60-8cba-4817-ae95-4606da7c6718.md) · *ft*
+- [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](b254e8de-69e1-4537-bd62-1858f0383f6b.md) · *ft*
+- [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](b8959b1f-a772-4c9d-81ca-812ea501bdb8.md) · *ft*
 - [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](b95c1abc-bba1-4c2e-8980-d729b85b9142.md) · *ft*
+- [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](c1bd24d2-009f-4d80-b8c8-d163274919aa.md) · *ft*
 - [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](cfaee59c-7cf0-44b4-a79b-5d014736fcb9.md) · *ft*
 - [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](e3ba4dd9-1aac-4712-9c71-3c121ac2a852.md) · *ft*
 - [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](e9ac0e96-e4fd-409c-ba43-281a65f796ad.md) · *ft*
 - [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](f1160104-0801-49a9-81c6-3c3fadefc92e.md) · *ft*
 - [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](f3920e6e-3623-4240-8651-8a61253ab8ac.md) · *ft*
+- [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](f4bb169d-ef39-4cf4-8b3e-33363823b167.md) · *ft*
 - [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](f687c2b4-ddcf-4ea3-abb1-5731ad919734.md) · *ft*
 - [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](fb46d19f-5fce-4345-a311-658ce91a4cec.md) · *ft*
 - [Live news updates from January 18: Microsoft to lay off 10,000, Japan sticks to yield curve control](fc5f772b-61f5-40bf-94e9-a16e986a6d15.md) · *ft*

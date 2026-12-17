@@ -1,9 +1,10 @@
 # 2022-12-15
 
-133 articles · [December 2022](../README.md)
+145 articles · [December 2022](../README.md)
 
 - [FT Crossword: Number 17,278](187e14d7-54e2-4546-a002-56c10020d629.md) · *ft*
 - [Talk of army being called in as nurses go on strike for fair pay](32629f05-a654-4ed7-a832-ba78a48d3091.md) · *ft*
+- [Letter: Your columnist should’ve used us to close the deal](512d6952-8568-4276-b09c-f37ade05e44f.md) · *ft*
 - [Crypto hangover hits Hong Kong](38cd0fdc-beb0-47dd-a9ef-712435efa645.md) · *markets*
 - [Chinese insurers pull coronavirus coverage as cases mount](7b965b03-c473-47b8-87f9-941ee056ddab.md) · *ft*
 - [Letter: Castillo’s ousting is opportunity for Peru to make a fresh start](a4f60cdc-79eb-4f3c-b74c-8c80aeebd33e.md) · *ft*
@@ -12,7 +13,9 @@
 - [This Nimby charter isn’t only a problem in housing](f5a9cc61-ecdc-44c6-a8c3-0be92440342f.md) · *ft*
 - [Warm banks help thousands survive cold snap as UK fuel poverty soars](6a7be4e3-d35f-419d-9dc4-2cab788fc06e.md) · *ft*
 - [US Senate votes to ban TikTok on government devices](9621803f-2b5e-49b5-a82b-1cd3283e2420.md) · *technology*
+- [Gifts you’re bound to bond over](0dd39dc2-5784-42f3-b151-e203745f7765.md) · *ft*
 - [Fed enters a new phase](cf15f939-e97e-4e17-af7e-61b1122b5358.md) · *ft*
+- [Qatar’s soft power play](13921340-2998-473c-be36-596e5a889ae1.md) · *ft*
 - [SEC urged to rein in single-stock leveraged and inverse ETFs](1d57b241-15ea-4b1b-9576-ac1b6c453ec9.md) · *markets*
 - [UK bank capital plans at odds with post Brexit vision](81949bce-9f0a-4802-a0eb-a3bbd85480c5.md) · *markets*
 - [Falling inflation and smaller rate rises in US give hope to emerging markets](28dd63ac-4e2e-4cdc-ac25-6691902494af.md) · *ft*
@@ -20,11 +23,13 @@
 - [‘Nepo babies’ and the trouble with acting families](63699f81-ed14-43df-a1e3-6875ed94ef21.md) · *ft*
 - [Spies and Lies by Alex Joske — inside China’s intelligence operation](d98af531-6227-4666-aac5-cc286d2ae413.md) · *ft*
 - [Fighter jet alliance with Japan could boost Asian exports, say chiefs](b5b52f71-dace-44d2-a4e3-3afff4779964.md) · *ft*
+- [Mobile games market to decline for first time in over a decade](395ebc6d-4b0c-4e66-903d-5b64a95649a3.md) · *technology*
 - [Letter: Here’s my prescription for the creator economy](ba9b96ae-5b16-4399-bd60-e7d04058525a.md) · *ft*
 - [What if work is making us sick?](3db7b215-a486-4389-8f9f-c6ec4f74b406.md) · *ft*
 - [Be more Michelle](f93588d3-a0ab-486e-85f2-a04e31cc2b98.md) · *ft*
 - [France under pressure to tighten crypto-friendly regulations](188231ef-e2d4-4b1a-8457-24b8b3103def.md) · *markets*
 - [‘Glittering smokescreen’ of auction highs masks a nervous market](5cc5e24b-1e1f-496b-92ff-8751ec237c60.md) · *ft*
+- [‘Emphasise the pain’: Jay Powell keeps hawkish tone even as inflation eases](f7f1d330-e2b5-4177-9060-3eb0f6194198.md) · *ft*
 - [‘The novelty has worn off’: Leo Varadkar’s challenging second term](1f971553-c67a-468b-9ff1-71b3e730ce45.md) · *ft*
 - [Battersea Power Station gets its first hotel](7b3a2c94-36ff-4f26-a238-2028e1731a51.md) · *ft*
 - [FT business books: what to read in the New Year](b47c143f-0aeb-4c82-8c18-ad86d13ee0b3.md) · *ft*
@@ -34,6 +39,7 @@
 - [Fall of the house of Sergei Leontiev](60f608b5-ef23-40b2-a931-2eb5d8faf099.md) · *ft*
 - [Sheila Bair: ‘I feel for the regulators. You’re damned if you do and you’re damned if you don’t’](56d3cd48-0cf7-44aa-9464-356e22b1065e.md) · *markets*
 - [Qatar’s soft power play](43832508-d3ff-400b-a51f-3ba8c65d562a.md) · *ft*
+- [Goldman Sachs’ brutal bonus season](1001ffd6-3ceb-4449-8a3f-68c3bfe36152.md) · *ft*
 - [Letter: A soldier recalls his relief as Ike ended Korean war](25d05fc1-9017-4339-aa93-a72c52b6da4a.md) · *ft*
 - [Fed enters a new phase](fafde5fc-acbd-43e2-be24-2b27ab18f165.md) · *ft*
 - [Beijing urged to roll out Covid boosters to avoid 1mn deaths](5bc62132-e17f-4b36-aad1-c68c0eff20a5.md) · *ft*
@@ -44,6 +50,7 @@
 - [Inside Samsung’s Fold 4 and Japan’s hopes for IBM](847c35ba-cdff-4a1d-a8f2-5f878fdb0c86.md) · *ft*
 - [Elon Musk offloads another $3.6bn of Tesla stock](d6177c0a-b2a7-4de2-ac18-1a6126054666.md) · *technology*
 - [Further reading](623d43d5-ae9d-4df5-ad1e-a6cc8e18b7c2.md) · *alphaville*
+- [Ministers reject nurses’ pay demand amid historic strike](14a4f697-bf53-4883-90d7-12d8ebc1879c.md) · *ft*
 - [Petrobras defends decarbonisation strategy as political pressure rises](3b0f9feb-80c2-4a4d-889e-35126a582a19.md) · *markets*
 - [Global stocks knocked after central banks push interest rates higher](5c12545c-44b1-472a-8139-3863887ff6c6.md) · *markets* (equities)
 - [UK refugee policy has so many holes it frustrates both sides of political spectrum](bb1a7b72-7821-43a4-96f1-9c9a175df741.md) · *ft*
@@ -52,6 +59,7 @@
 - [UK airports to scrap restrictions on liquids and electronics](f1feffaf-85e8-458d-b44b-48b27dddced3.md) · *ft*
 - [The Book of the Most Precious Substance — Sara Gran’s fifty shades of vellum](f2c0f56d-aa24-48f1-9ea5-6a1cd8254a75.md) · *ft*
 - [Brussels buyers find charming houses and relative affordability](18ee6802-461d-4596-a029-8cef25c80f56.md) · *ft*
+- [A Dangerous Business — Jane Smiley’s brothel-based sleuths](40bc96d7-4881-4760-93e0-15614d4e0ec0.md) · *ft*
 - [The west must massively upgrade its financial commitments to Ukraine](16fd6919-c7c2-40fd-87c8-a9a07819ba02.md) · *martin-wolf*
 - [Grant Wahl, the pioneering journalist who got it right on Qatar](fed6b727-421c-4704-ab60-1787e7875818.md) · *ft*
 - [The Seaside Boarding House, Dorset: ‘navigate there at full speed’](909a1cb5-77da-4f17-b473-b1ad66f9413a.md) · *ft*
@@ -69,12 +77,14 @@
 - [ECB raises rates to 2% and warns of more increases to come](c76d26a3-b103-49a3-92fe-ff50f8c9ac72.md) · *ft*
 - [China/US blacklist: chip designer Cambricon becomes tech war casualty](aa6c9b26-153a-4c94-a500-e5e7b9a1a159.md) · *lex* (technology)
 - [US adds 36 Chinese companies to trade blacklist](2ddb2288-6bae-4672-8bf6-e51d79ca29c3.md) · *technology*
+- [US regulators gain access to audits of Chinese companies](2dcc601a-2299-49b0-9f83-c0d4d6be2e84.md) · *markets* (equities)
 - [We need to talk about the CFTC](066a5e46-380c-4f51-b02c-4276d9a869a1.md) · *alphaville* (markets)
 - [Central banks should beware the dangers of over-tightening](78472051-e2f3-4341-9eb5-7a43ce194236.md) · *ft*
 - [Crunch time for TikTok in the US](340e56e4-9db0-4399-b691-41f52decc71e.md) · *technology*
 - [Peter Thiel brands US midterms a ‘depressing disaster’ for Republicans](b6e883cb-6923-4bf4-a884-6de2ae167fcd.md) · *ft*
 - [Currys: impairment confirms costly Dixons deal](0183487b-29f1-42a9-b8d5-8d6e28881387.md) · *lex*
 - [Potentially toxic air pollution hazard identified on London Underground](ea29ae8b-4f0c-4faa-91e1-61f076055ec4.md) · *ft*
+- [Hot property: five homes for sale that offer December sun](03488c9c-03f5-49b7-a3b1-9fb3589170c7.md) · *ft*
 - [Lord David Ivor Young, businessman and politician, 1932-2022](5bbe02d5-c15b-443c-8e4c-71ca82266823.md) · *ft*
 - [Last-minute beauty gifts that look thoughtful](42fa8541-2419-47c8-b96f-74a1c96b1768.md) · *ft*
 - [Homecoming — prescriptions for a post-globalisation economy](2738868e-7457-4985-9721-dd914fdf475f.md) · *ft*
@@ -87,6 +97,8 @@
 - [Nanny film review — everyday horror on Manhattan’s Upper East Side](05038bef-c949-4d61-91e0-c1a32efe8c0b.md) · *ft*
 - [Resurrection film review — Rebecca Hall excels in horror about an abusive ex](4b17900e-83f4-464c-9d7c-65b64154b850.md) · *ft*
 - [Slapdash lawmaking](0d4d67e1-f684-4304-922c-acad38dfbd41.md) · *ft*
+- [Mathematics education in the UK does not add up](fc87d9ce-bd7d-4b6e-bb30-67ae59aa0a60.md) · *ft*
+- [Luxury group Lanvin shares surge in New York listing](12f8362e-8149-48c0-a114-75704ca5ae8c.md) · *markets* (equities)
 - [UK issues ‘serious shortage’ protocol for penicillin](10688692-57c5-4c84-a333-789df699be6e.md) · *ft*
 - [Windfall tax pushes Harbour Energy to snub North Sea licensing round](1a219f8c-5b23-497f-8db6-5fda92caacbd.md) · *markets*
 - [Tesla/Twitter: damage ripples across the Musk multiverse](eebe35a5-a780-4dd2-9915-c14e845ecaea.md) · *lex* (technology)

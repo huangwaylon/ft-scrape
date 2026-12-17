@@ -1,14 +1,16 @@
 # 2022-12-05
 
-140 articles · [December 2022](../README.md)
+144 articles · [December 2022](../README.md)
 
 - [Letter: For years workplaces have been constantly evolving](8970c6d8-1376-4bc9-ad2a-7183e109e8bc.md) · *ft*
 - [FT Crossword: Number 17,269](c7ffb9fc-2dc5-4450-b572-e9c0f09d4f97.md) · *ft*
 - [Letter: Drone warfare: more honoured in the breach](b78ed9d1-e06e-41db-8f37-2ae5bdf55d82.md) · *ft*
 - [UK to fall into year-long recession, CBI warns](d68a4d1a-6ed2-4033-a5f0-e6093fe2799b.md) · *ft*
+- [UK employees to be given more flexible working rights](130407b8-9149-40a0-98f8-f1162797b5d4.md) · *ft*
 - [UK home secretary welcomes report calling for crackdown on asylum seekers](a44efa18-22fd-43a3-9f4d-05421d682e9f.md) · *ft*
 - [Correction: HSBC’s Canadian business](43dc04b2-31d1-4c3f-8214-416cd74c0d91.md) · *ft*
 - [Further reading](7b6e684f-8418-4ade-b163-85b56c8c1d40.md) · *alphaville*
+- [China steps on Washington’s toes as Xi heads to Saudi Arabia](1711614a-6ded-4018-bc2d-d1a7348a4e1b.md) · *ft*
 - [Letter: ‘In Europe, not run by Europe’, was a Tory slogan](18cb6dc3-7c2c-450a-9bb7-46d0c8e5a8b1.md) · *ft*
 - [Letter: The dismal reality of Brexit is eroding the constitution](3db526e7-37b6-4e14-a5b6-a27c1d6d485c.md) · *ft*
 - [Letter: Xi is unwilling to admit defeat in vaccines battle](759f0912-2a16-4346-9eb8-af5208c820f9.md) · *ft*
@@ -33,6 +35,7 @@
 - [‘Wage inflation? What wage inflation?’ ask workers](74be12df-c3a9-4ec8-bb58-f63031d2d620.md) · *ft*
 - [Investors demand end to ‘forever’ chemicals](9d905960-e79d-4bb4-adcf-515997e3d4ae.md) · *markets*
 - [War and adverse weather set to keep food prices high](8fa961a0-1d21-45f6-b15e-3fdc8e16c093.md) · *markets*
+- [My Dad Wrote a Porno podcast finally reaches its climax](17d0b2b1-20b4-4609-8266-384c97228ab3.md) · *ft*
 - [Is Octopus-Bulb a replay of Lloyds-HBOS?](734ac956-7ee2-4d57-81e0-423eb72bf6b3.md) · *ft*
 - [Five of the best tea boutiques in Paris](e2cf6061-488c-4af0-8015-3c9d241c06fb.md) · *ft*
 - [The struggle is real for investors in the high-rate era](4474b358-27b7-4d33-bba4-263444b40663.md) · *ft*
@@ -42,6 +45,7 @@
 - [Financial instability: the hunt for the next market fracture](7f651e23-d545-404f-a137-4f92b6486870.md) · *markets*
 - [There is no alternative to alternative assets](07324c3d-d7a5-4ef4-a724-33ce4625f67f.md) · *markets* (equities)
 - [Spiracle is turning niche literary fiction into audiobooks](0e3b598e-ce49-4b3a-8a54-2acbc2916277.md) · *technology*
+- [Four days work for five days pay: rethinking our working hours](c2a4d2da-e060-4c29-8cb3-4bd781373bc5.md) · *ft*
 - [Canada to send more warships through Taiwan Strait in signal to China](b19721e8-7bfc-44f2-9f72-971a63d2bfac.md) · *ft*
 - [Four days work for five days pay: rethinking our working hours](76e0355d-a53d-40d8-9d9b-2a78bb43ec70.md) · *ft*
 - [Finance ministers to tussle over Hungary funding](f32381a9-8009-467e-a047-3f3e262e38b3.md) · *ft*
