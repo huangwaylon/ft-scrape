@@ -2227,5 +2227,21 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "74f7270a-95e7-4d3d-ab95-21d0ec741f4c": {
+    "firstSeen": "2026-12-17T21:14:36.538Z",
+    "feed": "home",
+    "title": "Block to pay nearly $1bn to settle US money laundering probe",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "df2d51c3-8037-406d-bfb7-0e2219fe1088": {
+    "firstSeen": "2026-12-17T21:14:36.538Z",
+    "feed": "home",
+    "title": "Two top Perella Weinberg rainmakers set to depart for rival Evercore",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
