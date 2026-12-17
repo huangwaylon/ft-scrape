@@ -1,6 +1,6 @@
 # 2026-12-17
 
-24 articles · [December 2026](../README.md)
+28 articles · [December 2026](../README.md)
 
 - [Blair fumed after being told bombing Taliban would not be legal, papers show](afd50009-4667-4838-a794-ed05ac4176c0.md) · *world*
 - [Anthropic data centre partner pays steep borrowing cost on $5bn debt sale](6fbf3c08-04f2-4a45-9553-7e4ffdb92c02.md) · *home*
@@ -25,4 +25,8 @@
 - [Setback for new data centres and power plants as UK grid connections delayed](265a0e68-8330-4d88-839a-99dd73fff373.md) · *world*
 - [The biggest London takeover in a decade?](b0c4b9a6-fd5a-45d7-9542-1eed9b113e85.md) · *world*
 - [Patrick Drahi gives up control of Optimum in $25bn debt restructuring](8405a94f-2308-46b1-a83f-68e268962931.md) · *world*
+- [Miss the short sellers yet?](5c786d9a-fc8a-4a87-a435-9c8f8878bf3f.md) · *world*
+- [Accession progress for Ukraine as Zelenskyy meets EU leaders in Brussels](3bcedc95-8710-4d4c-9ae0-a1534aee889b.md) · *world*
 - [Donald Trump vetoes bill to release more Epstein files](ff204306-3043-48f3-b521-2dbd0bdcd169.md) · *home*
+- [Reliance and Repsol join forces to drill Venezuelan oil](efbbbf96-8920-428d-8816-324e23da71a5.md) · *world*
+- [Europe’s monetary plumbing](d7d65b4f-bce8-44ab-89ef-91538baa852c.md) · *world*

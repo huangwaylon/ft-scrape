@@ -1851,5 +1851,37 @@
     "ok": true,
     "barrier": null,
     "attempts": 0
+  },
+  "d7d65b4f-bce8-44ab-89ef-91538baa852c": {
+    "firstSeen": "2026-12-17T07:34:52.206Z",
+    "feed": "world",
+    "title": "Europe’s monetary plumbing",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "efbbbf96-8920-428d-8816-324e23da71a5": {
+    "firstSeen": "2026-12-17T07:34:52.206Z",
+    "feed": "world",
+    "title": "Reliance and Repsol join forces to drill Venezuelan oil",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "3bcedc95-8710-4d4c-9ae0-a1534aee889b": {
+    "firstSeen": "2026-12-17T07:34:52.206Z",
+    "feed": "world",
+    "title": "Accession progress for Ukraine as Zelenskyy meets EU leaders in Brussels",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
+  },
+  "5c786d9a-fc8a-4a87-a435-9c8f8878bf3f": {
+    "firstSeen": "2026-12-17T07:34:52.206Z",
+    "feed": "world",
+    "title": "Miss the short sellers yet?",
+    "ok": true,
+    "barrier": null,
+    "attempts": 0
   }
 }
